@@ -13,21 +13,21 @@
       "id": "01",
       "text": "Ouch — my shirt is completely soaked.",
       "speaker": "Betty",
-      "ipa": "/aʊtʃ — maɪ ʃɚt ɪz kəmˈplitli soʊkt/",
+      "ipa": "/aʊtʃ maɪ ˈʃɝɾɪz kəmˈpliʔli ˈsoʊkt/",
       "image": "rednote/betty-ep17/01.webp",
       "sourcePanels": [
         3
       ],
       "focus": "soaked",
       "analysis": {
-        "translation": "哎哟——我的衬衫完全湿透了。",
+        "translation": "哎哟——我衬衫全湿透了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'soaked' is the natural American word for wet through and through, far beyond merely 'wet'. 'Ouch' is the standard American pain cry, and 'completely soaked' is a stock pairing.",
+          "status": "shared",
+          "explanation": "Yes — natural in American English and elsewhere; \"Ouch\" fits the sting of hot coffee and \"completely soaked\" is the usual collocation.",
           "evidence": [
-            "'Soaked' (not just 'wet') is what Americans say when clothing is saturated: 'I'm soaked'.",
-            "'Ouch' is the conventional American interjection for sudden pain.",
-            "The intensifier 'completely' before a state adjective is her signature pattern and common American speech."
+            "\"soaked\" is the everyday word for clothing wet all the way through; \"soaking wet\" is a common alternative.",
+            "\"completely soaked\" is a standard intensified pairing; \"totally soaked\" is a slightly more casual American variant.",
+            "\"Ouch\" is the normal reaction to sudden pain, here from the hot drink."
           ]
         },
         "terms": [
@@ -35,46 +35,63 @@
             "term": "soaked",
             "chinese": "湿透的",
             "ipa": "/soʊkt/",
-            "originalMeaning": "Completely saturated with liquid — wet to the point of dripping. 'Soaked' is the past participle of 'soak' (to steep in liquid) used as an adjective; it outranks 'wet' the way 'starving' outranks 'hungry'. 'Drenched' is its closest synonym.",
+            "originalMeaning": "Completely wet through, as from rain or a spill; here her shirt is drenched in coffee.",
             "synonyms": [
               "drenched",
+              "soaking wet",
               "sopping wet"
             ],
             "antonyms": [
-              "bone dry",
-              "dry"
+              "dry",
+              "bone-dry"
             ],
             "examples": [
-              "We got caught in the rain and came home soaked.",
-              "The towels were soaked after mopping the spill."
+              "I forgot my umbrella and got soaked on the way home.",
+              "The kids came back from the water park totally soaked."
             ],
-            "historicalEvolution": "'Soak' comes from Old English 'socian' (to suck, absorb liquid); 'soaked' as the everyday adjective for saturated clothing is long established, and the figurative 'soaked in' (absorbed in) senses grew from it."
+            "historicalEvolution": "Past participle of \"soak\" (Old English \"socian\", to steep in liquid); its use as an adjective for drenched people and clothes is long-standing."
+          },
+          {
+            "term": "Ouch",
+            "chinese": "哎哟（喊疼）",
+            "ipa": "/aʊtʃ/",
+            "originalMeaning": "An exclamation of sudden pain; also used for emotional sting. Here the hot coffee hurts.",
+            "synonyms": [
+              "ow",
+              "ow, ow"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Ouch! I just stubbed my toe on the bed frame.",
+              "Ouch, that price is way more than I expected."
+            ],
+            "historicalEvolution": "Recorded in American English from the 19th century, probably from Pennsylvania German \"autsch\"."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aʊtʃ, maɪ ʃɜrt ɪz kəmˈplitli soʊkt/",
-          "fastIpa": "/aʊtʃ — maɪ ʃɚt ɪz kəmˈplitli soʊkt/",
+          "slowIpa": "/aʊtʃ | maɪ ˈʃɝt ɪz kəmˈplitli ˈsoʊkt/",
+          "fastIpa": "/aʊtʃ maɪ ˈʃɝɾɪz kəmˈpliʔli ˈsoʊkt/",
           "carefulSpeakerGuide": "OUCH / my SHIRT is com-PLETE-ly SOAKED",
           "fastSpeechFeatures": [
-            "The r-colored vowel in 'shirt' stays fully rhotic [ʃɚt].",
-            "The final [kt] cluster of 'soaked' is released crisply as the sentence's last beat.",
-            "'Is' stays short and unstressed before 'completely'."
+            "\"shirt is\": the /t/ flaps before the vowel, /ˈʃɝɾɪz/.",
+            "\"completely\": the /t/ before /l/ is a glottal stop.",
+            "\"soaked\": the ending is /kt/, one syllable."
           ],
-          "intonationAndChunking": "Ouch / my shirt is completely soaked ↘. Focus builds to 'completely soaked', the damage report.",
-          "keyDifference": "Careful speech separates 'shirt is'; fluent speech keeps them linked and throws all the weight onto 'soaked'."
+          "intonationAndChunking": "OUCH ↘ / my shirt is completely SOAKED ↘ — two groups; focus on \"soaked\".",
+          "keyDifference": "Carefully, \"shirt\" ends in a clear /t/ and \"is\" is separate; fluently \"shirt is\" becomes \"shir-dis\" with a flap."
         },
         "grammar": {
-          "structure": "An interjection ('Ouch') followed by a copular clause: subject 'my shirt', copula 'is', intensifier 'completely', and the participial adjective 'soaked'.",
+          "structure": "Interjection \"Ouch\" + dash + main clause: subject \"my shirt\" + linking verb \"is\" + adverb \"completely\" + participial adjective \"soaked\".",
           "points": [
             {
-              "label": "Participial adjective of state",
+              "label": "Participial adjective after a linking verb",
               "excerpt": "is completely soaked",
-              "explanation": "'Soaked' describes the shirt's resulting state, not an action being done to it now. The intensifier 'completely' sits between the copula and the adjective, its usual slot."
+              "explanation": "\"Soaked\" describes a resulting state rather than a passive action; \"completely\" grades it. \"Has been soaked\" would shift attention to the event."
             }
           ]
         },
-        "naturalSpeechIpa": "/aʊtʃ — maɪ ʃɚt ɪz kəmˈplitli soʊkt/",
-        "imagePrompt": "Photorealistic 16:9 photograph, a woman in an office hallway looking down at her white shirt soaked with a large coffee stain, papers in one hand, shocked expression, glass doors behind her, natural light, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman in an office hallway holding her white blouse away from her body, a large brown coffee stain soaking through the front, an empty paper cup in her other hand, wincing, cool fluorescent office light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aʊtʃ maɪ ˈʃɝɾɪz kəmˈpliʔli ˈsoʊkt/"
       }
     },
     {
@@ -82,167 +99,178 @@
       "text": "I walked straight into the glass door.",
       "sourceText": "I walk straight into the glass, ow",
       "speaker": "Betty",
-      "ipa": "/aɪ wɔkt streɪt ˈɪntə ðə ɡlæs dɔr/",
+      "ipa": "/aɪ ˈwɔk ˈstreɪɾɪntə ðə ˈɡlæs ˈdɔr/",
       "image": "rednote/betty-ep17/02.webp",
       "sourcePanels": [
         4
       ],
       "focus": "walked straight into",
       "analysis": {
-        "translation": "我径直撞上了玻璃门。",
+        "translation": "我一头撞上了玻璃门。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — after repairs. The burned-in caption says 'I walk straight into the glass, ow': the verb must be past tense 'walked' (the crash already happened), the object is the 'glass door' (not just 'glass'), and 'ow' is the next beat's pain cry glued onto this caption. The corrected sentence is exactly how an American would report walking into a glass door.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; \"walked straight into\" is exactly how speakers describe an accidental collision while walking.",
           "evidence": [
-            "'Walk straight into' is the fixed American phrase for colliding with something while walking without noticing it.",
-            "Past-tense narration ('walked') is required for a completed accident; the caption's present 'walk' breaks the timeline.",
-            "Americans specify 'glass door' because the joke is that the door was invisible."
+            "\"walk into\" means bump into something by accident while walking.",
+            "\"straight\" adds that she went into it head-on, without noticing.",
+            "\"the glass door\" uses \"the\" for a specific, known door in the setting."
           ]
         },
         "terms": [
           {
-            "term": "walk straight into",
-            "chinese": "径直撞上（毫无防备地）",
-            "ipa": "/wɔk streɪt ˈɪntu/",
-            "originalMeaning": "To walk directly into something without slowing or noticing. 'Straight' emphasizes the unbroken path — no swerve, no hesitation — which is what makes the collision both painful and comic.",
+            "term": "walk (straight) into",
+            "chinese": "（走路时）一头撞上",
+            "ipa": "/ˈwɔk ˈstreɪt ˈɪntu/",
+            "originalMeaning": "To collide with something by accident while walking, often because you didn't see it; \"straight\" stresses a direct, head-on hit. Here she hits a glass door.",
             "synonyms": [
-              "run right into",
-              "smack into"
+              "bump into",
+              "run into",
+              "crash into"
             ],
             "antonyms": [
-              "dodge",
-              "step around"
+              "walk around",
+              "avoid"
             ],
             "examples": [
-              "He was looking at his phone and walked straight into a pole.",
-              "I walked straight into the screen door."
+              "I was texting and walked straight into a lamppost.",
+              "He walked right into the screen door and knocked it off the track."
             ],
-            "historicalEvolution": "'Straight' comes from Old English 'streht' (stretched, extended), the past participle of 'stretch'; its adverbial sense 'directly, without deviation' is centuries old and pairs naturally with motion verbs."
+            "historicalEvolution": "\"Walk\" (Old English \"wealcan\") plus \"into\"; the collision sense is a natural reading of moving into a solid object. \"Walk into\" also has the later figurative sense of falling into a trap."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ wɔkt streɪt ˈɪntu ðə ɡlæs dɔr/",
-          "fastIpa": "/aɪ wɔkt streɪt ˈɪntə ðə ɡlæs dɔr/",
-          "carefulSpeakerGuide": "I WALKED STRAIGHT IN-to the GLASS DOOR",
+          "slowIpa": "/aɪ ˈwɔkt ˈstreɪt ˈɪntu ðə ˈɡlæs ˈdɔr/",
+          "fastIpa": "/aɪ ˈwɔk ˈstreɪɾɪntə ðə ˈɡlæs ˈdɔr/",
+          "carefulSpeakerGuide": "i WALKED STRAIGHT IN-to the GLASS DOOR",
           "fastSpeechFeatures": [
-            "The [kt] cluster ending 'walked' links into 'straight' without a pause.",
-            "'Into' reduces to [ˈɪntə] in fluent speech.",
-            "'Glass door' carries a compound-like stress, heavier on 'glass'."
+            "\"walked straight\": the past-tense /t/ drops between /k/ and /s/, /ˈwɔk ˈstreɪt/.",
+            "\"straight into\": the /t/ flaps before the vowel, /ˈstreɪɾɪntə/.",
+            "\"into\": weakened to /ɪntə/."
           ],
-          "intonationAndChunking": "I walked straight into the glass door ↘. Focus falls on 'straight into', the embarrassing directness of the collision.",
-          "keyDifference": "Careful speech gives 'into' a full second vowel; fluent speech reduces it and runs 'walked straight into' as one motion phrase."
+          "intonationAndChunking": "I walked STRAIGHT into the GLASS door ↘ — one group; focus on \"glass\", with emphatic stress on \"straight\".",
+          "keyDifference": "Carefully, \"walked\" ends in /kt/ and \"into\" is full; fluently the /t/ of \"walked\" disappears and \"straight into\" becomes one flapped unit."
         },
         "grammar": {
-          "structure": "A simple past-tense clause: subject 'I', verb 'walked', directional adverb 'straight', and the prepositional phrase 'into the glass door'.",
+          "structure": "Main clause: subject \"I\" + past-tense verb \"walked\" + adverb \"straight\" + prepositional phrase \"into the glass door\".",
           "points": [
             {
-              "label": "Past tense for a completed accident",
+              "label": "Simple past",
               "excerpt": "I walked",
-              "explanation": "The narrative reports a finished event, so the verb is past 'walked'. The caption's 'walk' would describe a habit, not this crash — tense is what anchors the story in time."
+              "explanation": "The simple past reports a single completed event just before the current moment, explaining why her shirt is wet."
             },
             {
-              "label": "'Into' for collision targets",
-              "excerpt": "straight into the glass door",
-              "explanation": "Motion that ends in contact takes 'into' (walk into, bump into, crash into). 'Straight' intensifies the path between the verb and the preposition."
+              "label": "Intensifying adverb before a preposition",
+              "excerpt": "straight into",
+              "explanation": "\"Straight\" (like \"right\") modifies the preposition, meaning directly and without deviation; \"right into\" is an equally common American choice."
             }
           ]
         },
-        "naturalSpeechIpa": "/aɪ wɔkt streɪt ˈɪntə ðə ɡlæs dɔr/",
-        "imagePrompt": "Photorealistic 16:9 photograph, a woman mid-collision with a spotless glass office door, coffee splashing from her cup, papers flying, colleagues visible through the glass, natural light, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young professional woman bumping into a clear glass office door, coffee splashing from her cup onto her white shirt, her eyes squeezed shut in surprise, bright modern office lobby light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈwɔk ˈstreɪɾɪntə ðə ˈɡlæs ˈdɔr/"
       }
     },
     {
       "id": "03",
       "text": "I look like an absolute mess.",
       "speaker": "Betty",
-      "ipa": "/aɪ lʊk laɪk ən ˈæbsəˌlut mɛs/",
+      "ipa": "/aɪ ˈlʊk laɪkən ˈæbsəluʔ ˈmɛs/",
       "image": "rednote/betty-ep17/03.webp",
       "sourcePanels": [
         5
       ],
       "focus": "an absolute mess",
       "analysis": {
-        "translation": "我看起来狼狈透了。",
+        "translation": "我现在看起来狼狈透了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'look like a mess' is the standard American self-assessment after a spill or disaster, and 'absolute' is the intensifier Americans reach for with 'mess', 'disaster', and 'nightmare'.",
+          "status": "shared",
+          "explanation": "Yes — natural; \"an absolute mess\" is common in both American and British English, and \"a total mess\" or \"a hot mess\" are the more distinctly American variants.",
           "evidence": [
-            "'A mess' describes a person's disheveled appearance as readily as a dirty room in American English.",
-            "'Look like' (not 'look') is required before a noun phrase: 'I look like a mess', 'You look like a movie star'.",
-            "'Absolute mess' is a fixed intensified pairing in everyday speech."
+            "\"look like a mess\" is the idiomatic way to say your appearance is disheveled.",
+            "\"absolute\" as an intensifier is used in American speech but somewhat more typical of British English; \"total\" is the default American choice.",
+            "\"look like\" + noun phrase is the correct pattern; \"look\" + adjective would be \"I look awful\"."
           ]
         },
         "terms": [
           {
-            "term": "a mess",
-            "chinese": "一团糟；狼狈的样子",
-            "ipa": "/ə mɛs/",
-            "originalMeaning": "A state of disorder or untidiness. Applied to a person, it means looking disheveled and out of control — wet shirt, wild hair, ruined makeup. 'I'm a mess' extends it to emotional disarray.",
+            "term": "an absolute mess",
+            "chinese": "一团糟；狼狈不堪",
+            "ipa": "/ən ˈæbsəˌlut ˈmɛs/",
+            "originalMeaning": "A person, place or situation in a very disordered or untidy state; here Betty's stained, wet appearance.",
             "synonyms": [
-              "a disaster",
-              "a wreck"
+              "a total mess",
+              "a wreck",
+              "a disaster"
             ],
             "antonyms": [
-              "put together",
-              "presentable"
+              "put-together",
+              "polished"
             ],
             "examples": [
-              "After the red-eye flight, I looked like a mess.",
-              "Don't mind me — I'm an absolute mess today."
+              "My hair is an absolute mess after that wind.",
+              "The project was an absolute mess until the new manager stepped in."
             ],
-            "historicalEvolution": "'Mess' entered English from Old French 'mes', a portion of food served at a table; the jumble of a shared meal gave rise to the sense 'confused mixture' and then 'disorder', which American English applies freely to people."
+            "historicalEvolution": "\"Mess\" first meant a dish of food, later a confused jumble (19th century); \"absolute\" as a general intensifier became common in the 20th century."
+          },
+          {
+            "term": "look like (something)",
+            "chinese": "看起来像……",
+            "ipa": "/ˈlʊk ˌlaɪk/",
+            "originalMeaning": "To appear to be or resemble something; here, to appear to be a mess.",
+            "synonyms": [
+              "seem like",
+              "resemble"
+            ],
+            "antonyms": [],
+            "examples": [
+              "You look like you haven't slept in days.",
+              "This place looks like a hotel lobby."
+            ],
+            "historicalEvolution": "\"Look\" as a linking verb meaning \"appear\" dates to Middle English; \"look like\" + noun is standard modern usage."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ lʊk laɪk ən ˈæbsəˌlut mɛs/",
-          "fastIpa": "/aɪ lʊk laɪk ən ˈæbsəˌlut mɛs/",
-          "carefulSpeakerGuide": "I LOOK like an AB-so-lute MESS",
+          "slowIpa": "/aɪ ˈlʊk laɪk ən ˈæbsəˌlut ˈmɛs/",
+          "fastIpa": "/aɪ ˈlʊk laɪkən ˈæbsəluʔ ˈmɛs/",
+          "carefulSpeakerGuide": "i LOOK like an AB-so-lute MESS",
           "fastSpeechFeatures": [
-            "'Look like' links as one unit, the [k] releasing into 'like'.",
-            "The article 'an' reduces to [ən] before 'absolute'.",
-            "Final stress lands on 'mess', the verdict."
+            "\"like an\": the /k/ links into \"an\", /laɪkən/.",
+            "\"absolute mess\": the final /t/ becomes a glottal stop before /m/."
           ],
-          "intonationAndChunking": "I look like / an absolute mess ↘. Focus falls on 'absolute mess', the self-verdict.",
-          "keyDifference": "Careful speech separates 'look' and 'like'; fluent speech glues them and reduces 'an' to a schwa."
+          "intonationAndChunking": "I look like an ABsolute MESS ↘ — one group; focus on \"mess\", with emphatic stress on \"absolute\".",
+          "keyDifference": "Carefully, \"like\" and \"an\" are separate and \"absolute\" ends in /t/; fluently they link and the /t/ becomes a glottal stop."
         },
         "grammar": {
-          "structure": "A clause with the linking pattern 'look like': subject 'I', verb 'look', preposition 'like', and the noun phrase 'an absolute mess' as the comparison target.",
+          "structure": "Main clause: subject \"I\" + linking verb \"look\" + preposition \"like\" + noun phrase \"an absolute mess\".",
           "points": [
             {
-              "label": "'Look like' before a noun phrase",
+              "label": "Look like + noun phrase",
               "excerpt": "look like an absolute mess",
-              "explanation": "'Look' alone takes adjectives (I look tired), but before a noun it needs 'like' (I look like a mess). Confusing the two is a common learner error."
-            },
-            {
-              "label": "Intensifying adjective inside the noun phrase",
-              "excerpt": "an absolute mess",
-              "explanation": "'Absolute' functions as a degree adjective meaning 'complete, utter'. It modifies the noun directly, a pattern shared with 'an absolute disaster' and 'an absolute genius'."
+              "explanation": "After \"look\", use \"like\" before a noun phrase (\"look like a mess\") but no \"like\" before an adjective (\"look messy\")."
             }
           ]
         },
-        "naturalSpeechIpa": "/aɪ lʊk laɪk ən ˈæbsəˌlut mɛs/",
-        "imagePrompt": "Photorealistic 16:9 photograph, a disheveled woman in a coffee-soaked white shirt looking down at herself in dismay in an office hallway, natural light, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman looking at her reflection in an office restroom mirror, her white shirt blotched with coffee and her hair slightly disheveled, an unhappy expression, soft overhead light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈlʊk laɪkən ˈæbsəluʔ ˈmɛs/"
       }
     },
     {
       "id": "04",
       "text": "The stain is spreading.",
       "speaker": "Betty",
-      "ipa": "/ðə steɪn ɪz ˈsprɛdɪŋ/",
+      "ipa": "/ðə ˈsteɪnz ˈsprɛɾɪŋ/",
       "image": "rednote/betty-ep17/04.webp",
       "sourcePanels": [
         6
       ],
       "focus": "stain",
       "analysis": {
-        "translation": "污渍还在扩散。",
+        "translation": "污渍还在往外晕开。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'stain' is the everyday American word for a mark left by a spill, and the present progressive 'is spreading' precisely reports a stain visibly growing across fabric.",
+          "status": "shared",
+          "explanation": "Yes — plain, natural English in any variety.",
           "evidence": [
-            "Coffee, wine, and oil marks on clothing are 'stains' in American English.",
-            "'Spread' is the standard verb for a liquid mark expanding through fabric.",
-            "The progressive aspect matches the real-time, watch-it-grow narration."
+            "\"stain\" is the standard word for a mark left by a spill.",
+            "\"is spreading\" in the progressive describes a change happening right now."
           ]
         },
         "terms": [
@@ -250,7 +278,7 @@
             "term": "stain",
             "chinese": "污渍",
             "ipa": "/steɪn/",
-            "originalMeaning": "A mark left on a surface by something spilled or absorbed, which resists ordinary cleaning. The word doubles as a verb: the coffee stains, and the shirt is stained.",
+            "originalMeaning": "A colored mark left by a liquid or other substance that is hard to remove; here the coffee mark on her shirt.",
             "synonyms": [
               "mark",
               "spot",
@@ -258,35 +286,55 @@
             ],
             "antonyms": [],
             "examples": [
-              "There's a coffee stain on your sleeve.",
-              "Red wine will stain the tablecloth."
+              "Soak it in cold water or the wine stain will set.",
+              "There's a grease stain on my favorite jeans."
             ],
-            "historicalEvolution": "'Stain' comes from Old French 'desteindre' (to spoil a color, from Latin 'dis-' + 'tingere', to dye); English shortened it in the Middle Ages, keeping the sense of unwanted coloration."
+            "historicalEvolution": "From Middle English \"steinen\", partly from Old French \"desteindre\", to remove color; the noun for a discolored mark followed."
+          },
+          {
+            "term": "spread",
+            "chinese": "扩散；蔓延",
+            "ipa": "/sprɛd/",
+            "originalMeaning": "To extend over a larger area; here the wet coffee mark is growing across the fabric.",
+            "synonyms": [
+              "expand",
+              "seep",
+              "grow"
+            ],
+            "antonyms": [
+              "shrink",
+              "stay put"
+            ],
+            "examples": [
+              "The fire spread quickly through the dry brush.",
+              "Rumors spread fast in a small office."
+            ],
+            "historicalEvolution": "From Old English \"-sprædan\", to extend; long used for liquids, fire and news."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðə steɪn ɪz ˈsprɛdɪŋ/",
-          "fastIpa": "/ðə steɪn ɪz ˈsprɛdɪŋ/",
+          "slowIpa": "/ðə ˈsteɪn ɪz ˈsprɛdɪŋ/",
+          "fastIpa": "/ðə ˈsteɪnz ˈsprɛɾɪŋ/",
           "carefulSpeakerGuide": "the STAIN is SPREAD-ing",
           "fastSpeechFeatures": [
-            "The d in 'spreading' flaps in fluent American speech: [ˈsprɛɾɪŋ].",
-            "'Stain is' links smoothly, the [n] carrying into the vowel."
+            "\"stain is\": \"is\" contracts to /z/, giving \"stain's\".",
+            "\"spreading\": the /d/ flaps between vowels, /ˈsprɛɾɪŋ/."
           ],
-          "intonationAndChunking": "The stain / is spreading ↘. Focus falls on 'spreading', the ongoing worsening.",
-          "keyDifference": "Careful speech keeps a full [d] in 'spreading'; fluent speech flaps it, as Americans do with most intervocalic d's."
+          "intonationAndChunking": "The stain is SPREADing ↘ — one group; focus on \"spreading\", the worsening problem.",
+          "keyDifference": "Carefully, \"is\" is separate and \"spreading\" has a clear /d/; fluently \"stain's\" contracts and the /d/ flaps."
         },
         "grammar": {
-          "structure": "A present-progressive clause: subject 'The stain', auxiliary 'is', and the participle 'spreading'.",
+          "structure": "Main clause: subject \"The stain\" + present progressive \"is spreading\".",
           "points": [
             {
-              "label": "Progressive for an unfolding change",
+              "label": "Present progressive for a change in progress",
               "excerpt": "is spreading",
-              "explanation": "The progressive frames the spreading as in progress and unfinished — the stain has not reached its final size. The simple present ('spreads') would sound like a general fact about stains."
+              "explanation": "The progressive shows a process unfolding at this moment; \"The stain spreads\" would sound like a general property."
             }
           ]
         },
-        "naturalSpeechIpa": "/ðə steɪn ɪz ˈsprɛdɪŋ/",
-        "imagePrompt": "Photorealistic 16:9 photograph, close view of a dark coffee stain slowly spreading across the front of a white shirt, fabric texture visible, office light, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 close-up of a brown coffee stain slowly widening across the front of a white cotton blouse, a young woman's hand dabbing at it with a paper napkin, soft office lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈsteɪnz ˈsprɛɾɪŋ/"
       }
     },
     {
@@ -294,73 +342,89 @@
       "text": "I can't go into the meeting like this.",
       "sourceText": "I can't go in this meeting like this wait",
       "speaker": "Betty",
-      "ipa": "/aɪ kænt ɡoʊ ˈɪntə ðə ˈmitɪŋ laɪk ðɪs/",
+      "ipa": "/aɪ ˈkænʔ ɡoʊ ɪntə ðə ˈmiɾɪŋ laɪk ˈðɪs/",
       "image": "rednote/betty-ep17/05.webp",
       "sourcePanels": [
         7
       ],
       "focus": "like this",
       "analysis": {
-        "translation": "我不能以这副样子去开会。",
+        "translation": "我这样子可没法进会议室。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — after repairs. The burned-in caption says 'I can't go in this meeting like this wait': the verb phrase must be 'go into the meeting' ('go in this meeting' is not English), and the trailing 'wait' belongs to the next beat, when she notices the witnesses. The corrected sentence, ending in the deictic 'like this', is exactly what an American would say while gesturing at her ruined shirt.",
+          "status": "shared",
+          "explanation": "Yes — natural; Americans would equally say \"go to the meeting\" or \"walk into the meeting like this\".",
           "evidence": [
-            "'Go into the meeting' is the standard phrasing for entering/attending; 'go in' alone cannot take 'meeting' as its object.",
-            "'Like this' meaning 'in this state, looking like this' is a fixed spoken American pattern, usually with a gesture.",
-            "The negative 'can't' states a social impossibility, not a physical one — normal American usage."
+            "\"like this\" is the idiomatic way to mean \"in this state\".",
+            "\"go into the meeting\" stresses physically entering the room; \"go to the meeting\" stresses attending.",
+            "\"can't\" here expresses that it would be unacceptable, not physically impossible."
           ]
         },
         "terms": [
           {
             "term": "like this",
-            "chinese": "以这副样子、这样子",
-            "ipa": "/laɪk ðɪs/",
-            "originalMeaning": "In this manner or condition. Said of oneself, usually with a gesture at one's appearance, it means 'looking the way I look now' — and implies the state is unacceptable for what comes next.",
+            "chinese": "这副样子；这样",
+            "ipa": "/ˈlaɪk ˈðɪs/",
+            "originalMeaning": "In this condition or manner; here, looking stained and soaked.",
             "synonyms": [
               "in this state",
               "looking like this"
             ],
+            "antonyms": [],
+            "examples": [
+              "You can't go to school like this — go change your shirt.",
+              "I've never seen him like this; he's usually so calm."
+            ],
+            "historicalEvolution": "\"Like\" as a preposition of manner goes back to Old English \"gelic\"; \"like this\" is a long-standing everyday phrase."
+          },
+          {
+            "term": "go into a meeting",
+            "chinese": "进去开会",
+            "ipa": "/ˈɡoʊ ˈɪntu ə ˈmitɪŋ/",
+            "originalMeaning": "To enter the room where a meeting is being held, or to begin attending it; here walking in front of colleagues.",
+            "synonyms": [
+              "walk into a meeting",
+              "go to a meeting"
+            ],
             "antonyms": [
-              "presentable",
-              "dressed properly"
+              "skip a meeting",
+              "leave a meeting"
             ],
             "examples": [
-              "I can't meet the client like this.",
-              "Don't let them see you like this."
+              "I'm about to go into a meeting, so I'll call you after.",
+              "She went into the meeting fully prepared."
             ],
-            "historicalEvolution": "'Like' as a comparison word descends from Old English 'gelic' (having the same form); 'like this' as a demonstrative manner phrase is centuries old and gained its appearance-focused spoken use in modern everyday English."
+            "historicalEvolution": "A straightforward combination of \"go into\" and \"meeting\"; the office sense of \"meeting\" is ordinary 20th-century usage."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ kænt ɡoʊ ˈɪntu ðə ˈmitɪŋ laɪk ðɪs/",
-          "fastIpa": "/aɪ kænt ɡoʊ ˈɪntə ðə ˈmitɪŋ laɪk ðɪs/",
-          "carefulSpeakerGuide": "I CAN'T go IN-to the MEET-ing like THIS",
+          "slowIpa": "/aɪ ˈkænt ɡoʊ ˈɪntu ðə ˈmitɪŋ ˈlaɪk ðɪs/",
+          "fastIpa": "/aɪ ˈkænʔ ɡoʊ ɪntə ðə ˈmiɾɪŋ laɪk ˈðɪs/",
+          "carefulSpeakerGuide": "i CAN'T go IN-to the MEET-ing LIKE THIS",
           "fastSpeechFeatures": [
-            "'Into' reduces to [ˈɪntə] before 'the meeting'.",
-            "The t in 'meeting' flaps in American speech: [ˈmitɪŋ] sounds like 'MEE-ding'.",
-            "The negative 'can't' keeps a full [æ] — its vowel is what distinguishes it from 'can' in American English."
+            "\"can't\": the /t/ becomes a glottal stop, but the full stressed /æ/ keeps it distinct from weak \"can\" /kən/.",
+            "\"meeting\": the /t/ flaps, /ˈmiɾɪŋ/.",
+            "\"into\": weakened to /ɪntə/."
           ],
-          "intonationAndChunking": "I can't go into the meeting / like this ↘. Focus falls on 'like this', the unacceptable state, usually with a downward gesture.",
-          "keyDifference": "Careful speech gives 'into' and 'meeting' full consonants; fluent speech reduces 'into' and flaps the t in 'meeting', while keeping 'can't' unmistakable."
+          "intonationAndChunking": "I CAN'T go into the meeting / like THIS ↘ — two groups; focus on \"can't\" and \"this\".",
+          "keyDifference": "Carefully, \"can't\" has a released /t/; fluently the /t/ disappears into a glottal stop, so the stressed vowel alone signals the negative."
         },
         "grammar": {
-          "structure": "A negative modal clause: subject 'I', modal 'can't', verb phrase 'go into the meeting', and the manner adjunct 'like this'.",
+          "structure": "Main clause: subject \"I\" + modal \"can't\" + verb \"go\" + prepositional phrase \"into the meeting\" + manner adjunct \"like this\".",
           "points": [
             {
-              "label": "'Go into' plus an event noun",
-              "excerpt": "go into the meeting",
-              "explanation": "'Into' marks entry — physical or social. 'Go into the meeting' means entering the room and joining it; the caption's 'go in this meeting' breaks the pattern because 'in' cannot introduce the event this way."
+              "label": "Modal can't (impropriety)",
+              "excerpt": "can't go",
+              "explanation": "\"Can't\" here means it would be unacceptable or embarrassing, not physically impossible; \"shouldn't\" would sound like advice rather than a firm judgment."
             },
             {
-              "label": "Manner adjunct at the end",
+              "label": "Adjunct of manner/state",
               "excerpt": "like this",
-              "explanation": "'Like this' is a manner adjunct referring to her visible state. Final position gives it end-weight and lets the gesture do half the work."
+              "explanation": "\"Like this\" describes the state she would be in; placed at the end, it carries the main emphasis."
             }
           ]
         },
-        "naturalSpeechIpa": "/aɪ kænt ɡoʊ ˈɪntə ðə ˈmitɪŋ laɪk ðɪs/",
-        "imagePrompt": "Photorealistic 16:9 photograph, a woman in a soaked shirt gesturing down at herself in despair outside a meeting room door, shaking her head, office hallway, natural light, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman in a coffee-stained white shirt standing outside a glass-walled conference room, colleagues seated inside, her hand hovering near the door handle as she hesitates, bright office light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈkænʔ ɡoʊ ɪntə ðə ˈmiɾɪŋ laɪk ˈðɪs/"
       }
     },
     {
@@ -368,99 +432,94 @@
       "text": "Wait — they just witnessed the whole thing.",
       "sourceText": "they just witnessed the whole thing forget it",
       "speaker": "Betty",
-      "ipa": "/weɪt — ðeɪ dʒʌst ˈwɪtnəst ðə hoʊl θɪŋ/",
+      "ipa": "/weɪʔ ðeɪ dʒəs ˈwɪʔnəst ðə ˈhoʊl ˈθɪŋ/",
       "image": "rednote/betty-ep17/06.webp",
       "sourcePanels": [
         8
       ],
       "focus": "witnessed",
       "analysis": {
-        "translation": "等等——他们刚刚目睹了全过程。",
+        "translation": "等等——他们刚才全程都看见了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'witness' is the natural American verb for seeing an event happen, weightier than plain 'see' and perfect for the social horror of being watched. The caption glues the next sentence's opener ('forget it') onto this one; separated, the sentence is clean. 'The whole thing' is the standard way to say the entire episode.",
+          "status": "shared",
+          "explanation": "Yes — natural; \"witnessed\" is a touch formal for casual speech, which adds a humorous, dramatic note, and \"saw the whole thing\" is the plain equivalent.",
           "evidence": [
-            "'Witness' in everyday American English means to see something happen, especially something notable or embarrassing.",
-            "'The whole thing' is the fixed colloquial phrase for an entire event or affair.",
-            "'Wait —' as a realization marker before bad news is standard spoken American."
+            "\"just\" + simple past (\"just witnessed\") is the normal American way to describe something that happened moments ago.",
+            "\"the whole thing\" is the everyday way to say \"everything that happened\".",
+            "\"witnessed\" is more formal than \"saw\"; using it here mock-dramatizes the embarrassment."
           ]
         },
         "terms": [
           {
             "term": "witness",
-            "chinese": "目睹、亲眼见到",
+            "chinese": "目睹",
             "ipa": "/ˈwɪtnəs/",
-            "originalMeaning": "To see an event happen with one's own eyes. It is more formal and weightier than 'see' — witnesses observe events that matter, from accidents to, here, a colleague's coffee disaster. As a noun it is the person who saw it (and, in law, a courtroom witness).",
+            "originalMeaning": "To see an event happen, especially one that is notable or embarrassing; here her coworkers saw the collision.",
             "synonyms": [
               "see",
-              "watch happen"
+              "watch",
+              "observe"
             ],
             "antonyms": [
-              "miss",
-              "overlook"
+              "miss"
             ],
             "examples": [
-              "Several people witnessed the accident.",
-              "She witnessed the whole argument from the doorway."
+              "Several neighbors witnessed the accident and called 911.",
+              "I can't believe I witnessed my boss dancing at the holiday party."
             ],
-            "historicalEvolution": "'Witness' comes from Old English 'witnes' (knowledge, testimony), from 'wit' (knowledge); the verb developed from the noun in Middle English, keeping its flavor of seeing something that counts."
+            "historicalEvolution": "From Old English \"witnes\", knowledge or testimony; the verb meaning to see an event personally dates from the 16th century."
           },
           {
             "term": "the whole thing",
-            "chinese": "全过程、整件事",
-            "ipa": "/ðə hoʊl θɪŋ/",
-            "originalMeaning": "The entire event or affair, from start to finish. Vague on purpose: the speaker does not need to itemize the crash, the spill, and the faces — 'the whole thing' covers all of it.",
+            "chinese": "整个过程；全部",
+            "ipa": "/ðə ˈhoʊl ˈθɪŋ/",
+            "originalMeaning": "All of something, especially an entire event or situation; here the whole accident from start to finish.",
             "synonyms": [
-              "the entire thing",
-              "everything"
+              "everything",
+              "all of it",
+              "the entire thing"
             ],
             "antonyms": [
-              "part of it",
-              "a glimpse"
+              "part of it"
             ],
             "examples": [
-              "He slept through the whole thing.",
-              "Let's just forget the whole thing."
+              "I watched the whole thing on my phone.",
+              "Honestly, the whole thing was a misunderstanding."
             ],
-            "historicalEvolution": "'Thing' is one of the oldest English nouns (Old English 'thing', an assembly or matter); pairing it with 'whole' to summarize an entire affair is a long-standing colloquial pattern."
+            "historicalEvolution": "A plain combination of \"whole\" (Old English \"hal\", entire) and \"thing\"; a very common everyday phrase."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/weɪt, ðeɪ dʒʌst ˈwɪtnəst ðə hoʊl θɪŋ/",
-          "fastIpa": "/weɪt — ðeɪ dʒʌst ˈwɪtnəst ðə hoʊl θɪŋ/",
-          "carefulSpeakerGuide": "WAIT / they just WIT-nessed the WHOLE THING",
+          "slowIpa": "/weɪt | ðeɪ ˈdʒʌst ˈwɪtnəst ðə ˈhoʊl ˈθɪŋ/",
+          "fastIpa": "/weɪʔ ðeɪ dʒəs ˈwɪʔnəst ðə ˈhoʊl ˈθɪŋ/",
+          "carefulSpeakerGuide": "WAIT / they JUST WIT-nessed the WHOLE THING",
           "fastSpeechFeatures": [
-            "The [st] ending of 'witnessed' links tightly into 'the'.",
-            "'Just' keeps a quick [dʒʌst] with an unreleased t before 'witnessed'.",
-            "The two th-sounds ('they', 'the', 'thing') flow in one breath group without pauses."
+            "\"Wait\": the final /t/ is a glottal stop.",
+            "\"just witnessed\": \"just\" loses its /t/ before /w/, /dʒəs/.",
+            "\"witnessed\": the /t/ before /n/ is a glottal stop, /ˈwɪʔnəst/."
           ],
-          "intonationAndChunking": "Wait ↗ / they just witnessed the whole thing ↘. Focus falls on 'the whole thing' — nothing was missed by the audience.",
-          "keyDifference": "Careful speech separates 'witnessed' from 'the'; fluent speech links them and lets 'the whole thing' land as one heavy chunk."
+          "intonationAndChunking": "WAIT ↗ / they just WITnessed the WHOLE thing ↘ — two groups; focus on \"whole\", with stress on \"witnessed\".",
+          "keyDifference": "Carefully, \"just\" and \"witnessed\" each keep a clear /t/; fluently both turn into a dropped /t/ and a glottal stop."
         },
         "grammar": {
-          "structure": "A discourse marker ('Wait') plus a past-tense clause: subject 'they', adverb 'just', verb 'witnessed', and the object 'the whole thing'.",
+          "structure": "Discourse marker \"Wait\" + dash + main clause: subject \"they\" + adverb \"just\" + simple past \"witnessed\" + object \"the whole thing\".",
           "points": [
             {
-              "label": "'Just' for immediate past",
+              "label": "Just + simple past",
               "excerpt": "they just witnessed",
-              "explanation": "With the simple past, 'just' means a moment ago. American English uses both 'they just witnessed' and 'they've just witnessed'; the simple-past version is especially common in American speech."
-            },
-            {
-              "label": "Transitive 'witness' with an event object",
-              "excerpt": "witnessed the whole thing",
-              "explanation": "'Witness' takes the event itself as its object (witness an accident, witness a signing). It cannot take a person as a direct object in this sense."
+              "explanation": "American English commonly uses the simple past with \"just\" for a very recent event, where British English prefers \"they've just witnessed\"."
             }
           ]
         },
-        "naturalSpeechIpa": "/weɪt — ðeɪ dʒʌst ˈwɪtnəst ðə hoʊl θɪŋ/",
-        "imagePrompt": "Photorealistic 16:9 photograph, a soaked woman freezing in horror as she notices colleagues behind a glass wall who have watched her accident, office setting, natural light, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot over a young woman's shoulder in a coffee-stained shirt, looking through a glass office wall at several coworkers inside who are staring back at her with wide eyes, bright office light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/weɪʔ ðeɪ dʒəs ˈwɪʔnəst ðə ˈhoʊl ˈθɪŋ/"
       }
     },
     {
       "id": "07",
       "text": "Forget it — I'm rescheduling.",
       "speaker": "Betty",
-      "ipa": "/fɚˈɡɛt ɪt — aɪm riˈskɛdʒəlɪŋ/",
+      "ipa": "/fɚˈɡɛɾɪt aɪm riˈskɛdʒəlɪŋ/",
       "image": "rednote/betty-ep17/07.webp",
       "sourcePanels": [
         8,
@@ -468,158 +527,149 @@
       ],
       "focus": "rescheduling",
       "analysis": {
-        "translation": "算了——我要改期。",
+        "translation": "算了——我改期。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Forget it' is the standard American dismissal of a plan, and 'I'm rescheduling' uses the present progressive for an on-the-spot decision, the way Americans announce changed plans ('I'm canceling', 'We're moving it'). In the video the words 'forget it' were glued onto the previous caption; they open this sentence.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere. The wording is shared; Americans pronounce \"rescheduling\" with /sk/, while many British speakers use /ʃ/.",
           "evidence": [
-            "'Forget it' as a standalone dismissal ('never mind, drop it') is fixed American usage.",
-            "'Reschedule' is the everyday workplace verb for moving a meeting; the progressive announces the decision as already in motion.",
-            "The em-dash pivot from dismissal to decision mirrors natural spoken sequencing."
+            "\"Forget it\" is the standard way to give up on a plan abruptly.",
+            "\"I'm rescheduling\" uses the present progressive for a decision being carried out now.",
+            "American pronunciation is \"re-SKED-juling\" /riˈskɛdʒulɪŋ/; \"re-SHED-yuling\" is British."
           ]
         },
         "terms": [
           {
-            "term": "reschedule",
-            "chinese": "改期、重新安排",
-            "ipa": "/riˈskɛdʒuəl/",
-            "originalMeaning": "To move an event to a different time. Built from 're-' (again) + 'schedule'. American pronunciation puts the stress on 'ske-' with a [sk] sound; the British [ˈʃɛdjuːl] style is not used in the US.",
-            "synonyms": [
-              "move",
-              "push back",
-              "postpone"
-            ],
-            "antonyms": [
-              "keep as scheduled",
-              "confirm"
-            ],
-            "examples": [
-              "Can we reschedule Thursday's call to Friday?",
-              "The flight was rescheduled twice."
-            ],
-            "historicalEvolution": "'Schedule' comes from Latin 'schedula' (a small slip of paper) via Old French; the verb 'reschedule' is a modern business formation that became universal with calendar software."
-          },
-          {
-            "term": "forget it",
-            "chinese": "算了、别提了",
-            "ipa": "/fərˈɡɛt ɪt/",
-            "originalMeaning": "A dismissal formula: drop the matter, stop considering it. Said about one's own plan it means 'scrap that idea'; said to another person it can mean 'never mind' or, sharply, 'no way'.",
+            "term": "Forget it",
+            "chinese": "算了",
+            "ipa": "/fɚˈɡɛt ɪt/",
+            "originalMeaning": "Never mind; I'm giving up on that plan or topic; here she abandons going to the meeting.",
             "synonyms": [
               "never mind",
-              "drop it"
+              "screw it",
+              "skip it"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Forget it, I'll just do it myself.",
+              "The line's way too long — forget it, let's eat somewhere else."
+            ],
+            "historicalEvolution": "A simple imperative of \"forget\"; the idiomatic \"never mind\" sense is common in 20th-century American speech."
+          },
+          {
+            "term": "reschedule",
+            "chinese": "改期；重新安排时间",
+            "ipa": "/riˈskɛdʒul/",
+            "originalMeaning": "To move a planned event to a different time; here she pushes back the meeting.",
+            "synonyms": [
+              "push back",
+              "postpone",
+              "move"
             ],
             "antonyms": [
-              "let's do it",
-              "go ahead"
+              "keep",
+              "go ahead with"
             ],
             "examples": [
-              "Forget it — we'll take the train instead.",
-              "You want my last slice? Forget it."
+              "Can we reschedule our call to Thursday afternoon?",
+              "The dentist rescheduled my appointment because of a power outage."
             ],
-            "historicalEvolution": "'Forget' comes from Old English 'forgietan' (to lose grasp of); the imperative dismissal 'forget it' is a 20th-century colloquial crystallization of the longer 'you may forget it'."
+            "historicalEvolution": "Formed from \"re-\" and \"schedule\"; recorded from the mid-20th century. The /sk/ pronunciation of \"schedule\" is American, /ʃ/ traditional British."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/fərˈɡɛt ɪt, aɪm riˈskɛdʒəlɪŋ/",
-          "fastIpa": "/fɚˈɡɛt ɪt — aɪm riˈskɛdʒəlɪŋ/",
-          "carefulSpeakerGuide": "for-GET it / I'm re-SCHED-ul-ing",
+          "slowIpa": "/fɚˈɡɛt ɪt | aɪm riˈskɛdʒulɪŋ/",
+          "fastIpa": "/fɚˈɡɛɾɪt aɪm riˈskɛdʒəlɪŋ/",
+          "carefulSpeakerGuide": "for-GET it / i'm re-SKED-ju-ling",
           "fastSpeechFeatures": [
-            "The t of 'forget' flaps into 'it': 'forget it' sounds like 'fer-GED-it'.",
-            "'I'm rescheduling' runs in one group, with the stress firmly on '-sched-'.",
-            "The r-colored first syllable of 'forget' reduces to [fɚ]."
+            "\"Forget it\": the /t/ flaps before the vowel, /fɚˈɡɛɾɪt/.",
+            "\"rescheduling\": the /u/ reduces to schwa, /riˈskɛdʒəlɪŋ/."
           ],
-          "intonationAndChunking": "Forget it ↘ / I'm rescheduling ↘. Two falling chunks: the dismissal, then the decision. Focus is 'rescheduling', the action replacing the plan.",
-          "keyDifference": "Careful speech keeps the [t] in 'forget it'; fluent speech flaps it and compresses the dismissal into a single beat before the decision."
+          "intonationAndChunking": "forGET it ↘ / I'm reSCHEDuling ↘ — two decisive groups; focus on \"rescheduling\".",
+          "keyDifference": "Carefully, \"Forget it\" has a clear /t/ and \"rescheduling\" a full /u/; fluently the /t/ flaps and the vowel reduces."
         },
         "grammar": {
-          "structure": "An imperative dismissal ('Forget it') followed by a present-progressive clause ('I'm rescheduling') announcing a decision whose object (the meeting) is understood from context.",
+          "structure": "Imperative \"Forget it\" + dash + main clause: subject \"I\" + present progressive \"'m rescheduling\".",
           "points": [
             {
-              "label": "Progressive for an immediate decision",
-              "excerpt": "I'm rescheduling",
-              "explanation": "The progressive here does not describe an action physically underway; it presents the decision as already set in motion. Compare 'I'm leaving' said while still seated — the plan is fixed."
+              "label": "Imperative (fixed expression)",
+              "excerpt": "Forget it",
+              "explanation": "An imperative used as a fixed phrase to abandon a plan; it addresses herself rather than a listener."
             },
             {
-              "label": "Understood object",
-              "excerpt": "rescheduling",
-              "explanation": "'Reschedule' is normally transitive (reschedule the meeting), but the object is omitted because the meeting is the only candidate in context. Spoken English freely drops recoverable objects."
+              "label": "Present progressive for a decision",
+              "excerpt": "I'm rescheduling",
+              "explanation": "The progressive presents a decision made on the spot and already under way; \"I'll reschedule\" would sound slightly less settled."
             }
           ]
         },
-        "naturalSpeechIpa": "/fɚˈɡɛt ɪt — aɪm riˈskɛdʒəlɪŋ/",
-        "imagePrompt": "Photorealistic 16:9 photograph, a woman in a soaked shirt waving off a meeting room and walking away while tapping her phone to move the appointment, office hallway, natural light, no readable text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman in a coffee-stained white shirt walking away from a conference room while typing on her phone with a determined expression, office corridor in soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/fɚˈɡɛɾɪt aɪm riˈskɛdʒəlɪŋ/"
       }
     },
     {
       "id": "08",
       "text": "I can't do this today.",
       "speaker": "Betty",
-      "ipa": "/aɪ kænt du ðɪs təˈdeɪ/",
+      "ipa": "/aɪ ˈkænʔ ˈdu ðɪs təˈdeɪ/",
       "image": "rednote/betty-ep17/08.webp",
       "sourcePanels": [
         10
       ],
       "focus": "I can't do this today",
       "analysis": {
-        "translation": "我今天真的干不了了。",
+        "translation": "今天我是真扛不住了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'I can't do this today' is a recognizable American overwhelm formula: not a literal statement of ability, but a declaration that one's capacity for the day is spent. The limiting 'today' keeps it a temporary surrender, not a resignation.",
+          "status": "shared",
+          "explanation": "Yes — natural, everyday wording for emotional overload in American English and other varieties.",
           "evidence": [
-            "'I can't do this' is a stock American phrase for emotional or practical overload.",
-            "Adding 'today' narrows the refusal to the day, a common softening move in workplace speech.",
-            "The demonstrative 'this' vaguely covers the whole situation — meeting, appearance, day — as in 'I can't deal with this'."
+            "\"I can't do this\" idiomatically means \"I can't cope with this\", not literal inability.",
+            "\"today\" limits the surrender to this day, which makes it sound tired rather than dramatic."
           ]
         },
         "terms": [
           {
             "term": "I can't do this",
-            "chinese": "我干不了这个、我受不了了",
-            "ipa": "/aɪ kænt du ðɪs/",
-            "originalMeaning": "A formula of overload: the speaker declares the task or situation beyond their current capacity. The vague 'this' deliberately covers everything at once — the meeting, the mess, the day itself.",
+            "chinese": "我扛不住了；我不行了",
+            "ipa": "/aɪ ˈkænt ˈdu ðɪs/",
+            "originalMeaning": "A way of saying you can't cope with a situation emotionally or mentally; here Betty gives up on the day.",
             "synonyms": [
+              "I can't deal with this",
               "I can't handle this",
               "I'm done"
             ],
             "antonyms": [
-              "I've got this",
-              "I can handle it"
+              "I've got this"
             ],
             "examples": [
-              "Three meetings before nine? I can't do this today.",
-              "She looked at the inbox and said, 'I can't do this.'"
+              "Three deadlines and a sick kid — I can't do this today.",
+              "I can't do this anymore; I need a vacation."
             ],
-            "historicalEvolution": "The phrase crystallized as a stock line of overwhelm in late 20th-century American speech and screen dialogue, extending the older literal 'cannot do' into an emotional-capacity formula."
+            "historicalEvolution": "A literal statement of inability whose \"I can't cope\" sense is common in modern speech; no specific origin is recorded."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ kænt du ðɪs təˈdeɪ/",
-          "fastIpa": "/aɪ kænt du ðɪs təˈdeɪ/",
-          "carefulSpeakerGuide": "I CAN'T do THIS to-DAY",
+          "slowIpa": "/aɪ ˈkænt ˈdu ðɪs təˈdeɪ/",
+          "fastIpa": "/aɪ ˈkænʔ ˈdu ðɪs təˈdeɪ/",
+          "carefulSpeakerGuide": "i CAN'T DO this to-DAY",
           "fastSpeechFeatures": [
-            "'Can't' carries the full [æ] vowel and a glottalized t — the negation must stay unmistakable.",
-            "The sentence slows down rather than reducing: exhaustion is performed by the pace."
+            "\"can't do\": the /t/ becomes a glottal stop before /d/, while the stressed /æ/ signals the negative.",
+            "\"today\": the first syllable is weak, /tə/."
           ],
-          "intonationAndChunking": "I can't do this / today ↘. Focus splits between 'this' (the whole mess) and 'today' (the limit).",
-          "keyDifference": "Careful and fluent forms are close; fluent delivery is marked by the weary, slowed tempo rather than reduction."
+          "intonationAndChunking": "I CAN'T do this toDAY ↘ — one group; focus on \"can't\", with a weary fall on \"today\".",
+          "keyDifference": "Carefully, \"can't\" ends in a released /t/; fluently it is a glottal stop and the line sounds like a tired sigh."
         },
         "grammar": {
-          "structure": "A negative modal clause: subject 'I', modal phrase 'can't do', demonstrative object 'this', and the time adjunct 'today'.",
+          "structure": "Main clause: subject \"I\" + modal \"can't\" + verb \"do\" + object \"this\" + time adverb \"today\".",
           "points": [
             {
-              "label": "Modal of capacity, not permission",
-              "excerpt": "I can't do this",
-              "explanation": "'Can't' here expresses spent capacity ('I'm not able to face this'), not a rule or a literal physical inability. Context, not grammar, supplies the emotional reading."
-            },
-            {
-              "label": "Final time adjunct as a limiter",
-              "excerpt": "do this today",
-              "explanation": "'Today' at the end scopes the refusal: not forever, just today. Moving it ('Today I can't do this') would foreground the day as a topic instead of a limit."
+              "label": "Demonstrative pronoun for a situation",
+              "excerpt": "do this",
+              "explanation": "\"This\" refers to the whole situation (the day, the mess), not a specific object; \"do this\" means \"deal with all of this\"."
             }
           ]
         },
-        "naturalSpeechIpa": "/aɪ kænt du ðɪs təˈdeɪ/",
-        "imagePrompt": "Photorealistic 16:9 photograph, an exhausted woman in a coffee-stained shirt walking away down an office hallway, shoulders slumped, seen from behind, natural light, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman in a coffee-stained white shirt slumped against an office wall with her eyes closed and head tilted back, an empty paper cup in hand, muted late-afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈkænʔ ˈdu ðɪs təˈdeɪ/"
       }
     }
   ]

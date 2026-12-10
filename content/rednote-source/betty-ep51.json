@@ -13,79 +13,81 @@
       "id": "01",
       "text": "And my boss is a total idiot.",
       "speaker": "Betty",
-      "ipa": "/ənd maɪ bɔs ɪz ə ˈtoʊtəl ˈɪdiət/",
+      "ipa": "/ən maɪ ˈbɔsɪzə ˈtoʊɾl̩ ˈɪdiət/",
       "image": "rednote/betty-ep51/01.webp",
       "sourcePanels": [
         1
       ],
       "focus": "a total idiot",
       "analysis": {
-        "translation": "我的老板是个十足的白痴。",
+        "translation": "而且我老板就是个彻头彻尾的白痴。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a total idiot is the standard American insult stack: total works as an intensifier meaning 'complete, utter' before a contempt noun (a total mess, a total stranger is different — here it is pure contempt). This is the sentence she was secretly recorded saying, which is why it opens the episode mid-thought with And.",
+          "status": "shared",
+          "explanation": "Yes — natural, blunt casual English everywhere; \"a total idiot\" is an everyday insult among friends.",
           "evidence": [
-            "Total + insult noun (idiot, jerk, disaster) is a fixed intensifying pattern in American speech.",
-            "The opening And shows the recording caught her mid-conversation — the sentence is a continuation, not a beginning."
+            "\"total\" before a negative noun (\"a total idiot,\" \"a total mess\") is a common casual intensifier.",
+            "Starting with \"And\" continues a list of complaints, normal in conversation.",
+            "\"my boss is\" is the plain way to vent about a supervisor."
           ]
         },
         "terms": [
           {
             "term": "a total idiot",
-            "chinese": "十足的白痴；彻头彻尾的蠢货",
+            "chinese": "十足的白痴",
             "ipa": "/ə ˈtoʊtəl ˈɪdiət/",
-            "originalMeaning": "A complete fool, with total grading the idiocy at maximum. Idiot is a strong but everyday insult in American English — harsh about competence and judgment, and exactly the kind of line that gets someone in trouble when recorded.",
+            "originalMeaning": "A completely foolish or incompetent person; \"total\" intensifies the insult. Here, Betty vents about her boss.",
             "synonyms": [
               "a complete moron",
-              "a total fool",
-              "an absolute idiot"
+              "a clown",
+              "clueless"
             ],
             "antonyms": [
               "a genius",
-              "a total professional"
+              "sharp"
             ],
             "examples": [
-              "Only a total idiot would reply-all to that email.",
-              "He felt like a total idiot after locking his keys in the car."
+              "I felt like a total idiot when I realized I'd sent the email to the wrong person.",
+              "The guy who cut me off in traffic was a total idiot."
             ],
-            "historicalEvolution": "Idiot comes from Greek idiōtēs, 'private person, layman' — someone outside public life; it slid through 'uneducated' to 'foolish' by the Middle Ages. Total as an intensifier is a 20th-century colloquial growth on the older 'complete' sense."
+            "historicalEvolution": "\"idiot\" comes via Latin from Greek idiōtēs \"private person, layman\"; it came to mean an ignorant person and, later, a foolish one. \"total\" as an intensifier is 20th-century colloquial use."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ænd maɪ bɔs ɪz ə ˈtoʊtəl ˈɪdiət/",
-          "fastIpa": "/ənd maɪ bɔs ɪz ə ˈtoʊtəl ˈɪdiət/",
+          "slowIpa": "/ænd maɪ ˈbɔs ɪz ə ˈtoʊtəl ˈɪdiət/",
+          "fastIpa": "/ən maɪ ˈbɔsɪzə ˈtoʊɾl̩ ˈɪdiət/",
           "carefulSpeakerGuide": "and my BOSS is a TO-tal ID-i-ot",
           "fastSpeechFeatures": [
-            "And weakens to /ənd/ at the head of the fluent run — mid-thought continuations start unstressed.",
-            "Total idiot keeps full vowels: the insult is the payload of the recorded sentence."
+            "\"And\": reduces to /ən/.",
+            "\"boss is a\": links into one stream, /ˈbɔsɪzə/.",
+            "\"total\": the /t/ flaps and the last syllable becomes syllabic /l̩/, /ˈtoʊɾl̩/."
           ],
-          "intonationAndChunking": "And my BOSS is a TOtal IDiot ↘ — the fall lands on idiot, the word that does the damage.",
-          "keyDifference": "Careful speech pronounces and in full; fluent speech clips it to /ənd/ and lets boss and idiot carry the sentence."
+          "intonationAndChunking": "and my BOSS ↗ / is a TOTal IDiot ↘ — focus on \"total idiot.\"",
+          "keyDifference": "Carefully, \"and\" and \"total\" are full; fluently it's \"un my boss-izza TOE-dl idiot.\""
         },
-        "naturalSpeechIpa": "/ənd maɪ bɔs ɪz ə ˈtoʊtəl ˈɪdiət/",
         "grammar": {
-          "structure": "One independent clause: coordinator And + subject my boss + copula is + noun phrase a total idiot.",
+          "structure": "Coordinating conjunction (And) + main clause: subject (my boss) + linking verb (is) + noun-phrase complement (a total idiot).",
           "points": [
             {
-              "label": "Sentence-opening And",
-              "excerpt": "And my boss is a total idiot",
-              "explanation": "And at the front announces that this is one more item in a list already in progress — complaints about work, presumably. A recording that starts with And tells the listener instantly that the speaker did not know the tape was running: nobody opens a performance with a continuation."
+              "label": "Sentence-initial \"And\"",
+              "excerpt": "And my boss",
+              "explanation": "Starting with \"And\" adds one more item to an ongoing complaint; it is normal in speech."
             },
             {
-              "label": "Intensifier total before a noun",
+              "label": "Intensifying adjective",
               "excerpt": "a total idiot",
-              "explanation": "Total sits between the article and the noun as a grader, like complete or absolute. It contributes no information about the boss — only the speaker's total commitment to the judgment, which is precisely what makes the line so damaging on tape."
+              "explanation": "\"total\" means \"complete\" and strengthens the noun; it only works with nouns that can be graded this way."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, warm café light, close-up, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: a smartphone lying on a café table between two coffee cups, screen glowing with a recording in progress, two women blurred in the background mid-conversation."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of two young women at a café table, one leaning in and venting with an exasperated hand gesture while the other listens holding her phone low, coffee cups on the table, warm window light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ən maɪ ˈbɔsɪzə ˈtoʊɾl̩ ˈɪdiət/"
       }
     },
     {
       "id": "02",
       "text": "Wait, you are recording me?",
       "speaker": "Betty",
-      "ipa": "/weɪt jər rɪˈkɔrdɪŋ mi/",
+      "ipa": "/ˈweɪʔ | ju ˈɑr rəˈkɔrɾɪŋ mi/",
       "image": "rednote/betty-ep51/02.webp",
       "sourcePanels": [
         2
@@ -94,64 +96,76 @@
       "analysis": {
         "translation": "等等，你在录我？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — Wait as a standalone 'stop, hold on' opener and the present progressive you are recording me for an action discovered in progress are both exactly how an American would say this. Many speakers would contract it (you're recording me?), but the uncontracted form is natural too, and it sharpens the accusation by giving are its own beat.",
+          "status": "shared",
+          "explanation": "Yes — natural if \"are\" is stressed in shocked disbelief; with ordinary stress Americans would say \"Wait, you're recording me?\"",
           "evidence": [
-            "Wait alone as a discourse marker ('hold on, something's wrong') is universal in American conversation.",
-            "The progressive is the only aspect that fits: the recording is happening now, discovered mid-act."
+            "\"Wait\" at the start signals sudden realization.",
+            "A statement with rising intonation (\"you are recording me?\") works as an incredulous question without inversion.",
+            "Uncontracted \"you are\" sounds natural only with stress on \"are\"; otherwise \"you're\" is the normal spoken form."
           ]
         },
         "terms": [
           {
-            "term": "record",
-            "chinese": "录音；录像；记录",
-            "ipa": "/rɪˈkɔrd/",
-            "originalMeaning": "As a verb, to capture sound or video for later playback — stressed on the second syllable (re-CORD), unlike the noun RE-cord. Here it is audio: the phone is capturing her voice without her knowledge.",
+            "term": "record someone",
+            "chinese": "偷录某人；给某人录音录像",
+            "ipa": "/rɪˈkɔrd ˈsʌmwən/",
+            "originalMeaning": "To capture someone's voice or image on a device; here, secretly taping a private conversation.",
             "synonyms": [
-              "tape",
-              "capture",
-              "film (for video)"
+              "tape someone",
+              "film someone"
             ],
-            "antonyms": [
-              "erase",
-              "delete",
-              "play back"
-            ],
+            "antonyms": [],
             "examples": [
-              "The meeting is being recorded for the minutes.",
-              "She recorded the whole lecture on her phone."
+              "Please don't record me while I'm eating.",
+              "He got in trouble for recording his coworkers without asking."
             ],
-            "historicalEvolution": "Record is from Latin recordari, 'to call back to mind' (cor = heart, the seat of memory); the machine sense arrived with the phonograph in the late 19th century."
+            "historicalEvolution": "From Old French recorder \"to repeat, remember,\" from Latin recordari; the sense of capturing sound mechanically dates from the late 19th century."
+          },
+          {
+            "term": "wait",
+            "chinese": "等等",
+            "ipa": "/ˈweɪt/",
+            "originalMeaning": "Used as an interjection to stop the conversation because you just noticed or realized something; here, Betty catches her friend recording.",
+            "synonyms": [
+              "hold on",
+              "hang on"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Wait, is that my jacket you're wearing?",
+              "Wait, you already knew about this?"
+            ],
+            "historicalEvolution": "\"wait\" is from Old North French waitier \"to watch\"; its use as a discourse interjection signaling realization is modern conversational usage."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/weɪt ju ɑr rɪˈkɔrdɪŋ mi/",
-          "fastIpa": "/weɪt jər rɪˈkɔrdɪŋ mi/",
-          "carefulSpeakerGuide": "WAIT / you are re-CORD-ing me",
+          "slowIpa": "/ˈweɪt | ju ˈɑr rɪˈkɔrdɪŋ mi/",
+          "fastIpa": "/ˈweɪʔ | ju ˈɑr rəˈkɔrɾɪŋ mi/",
+          "carefulSpeakerGuide": "WAIT / you ARE re-CORD-ing me",
           "fastSpeechFeatures": [
-            "You are reduces toward /jər/ in the fluent run even in this careful accusation — but it stays heavier than a full contraction, keeping the charge deliberate.",
-            "Wait is a full stop before the question: a beat of processing, then the charge."
+            "\"Wait\": the final /t/ becomes a glottal stop before the pause.",
+            "\"recording\": the /d/ after /r/ flaps, /rəˈkɔrɾɪŋ/, and \"re-\" weakens to /rə/."
           ],
-          "intonationAndChunking": "WAIT ↘ / you are reCORDing ME ↗ — the rise at the end is disbelief asking for denial.",
-          "keyDifference": "Careful speech gives you are two full words; fluent speech reduces them, and the question lives in the rising intonation on me."
+          "intonationAndChunking": "WAIT ↘ / you ARE recording me ↗ — sharp rise at the end; focus on \"are,\" the disbelief.",
+          "keyDifference": "Carefully, \"recording\" has a clear /d/; fluently it flaps, and stress jumps to \"ARE\" for shock."
         },
-        "naturalSpeechIpa": "/weɪt jər rɪˈkɔrdɪŋ mi/",
         "grammar": {
-          "structure": "Discourse marker Wait followed by one interrogative clause in the present progressive: you + are + recording + object me, with question intonation instead of inversion.",
+          "structure": "Interjection (Wait) + declarative clause used as a question: subject (you) + present progressive (are recording) + object (me).",
           "points": [
             {
-              "label": "Progressive for a discovered act",
-              "excerpt": "you are recording me",
-              "explanation": "The present progressive is chosen because the act is in progress at the moment of discovery. The simple present (you record me) would describe a habit; the progressive catches the phone in the act — which is the whole scandal."
+              "label": "Declarative question",
+              "excerpt": "you are recording me?",
+              "explanation": "Statement word order with rising intonation asks for confirmation of something surprising; \"Are you recording me?\" would be a neutral question."
             },
             {
-              "label": "Declarative word order with question force",
-              "excerpt": "you are recording me?",
-              "explanation": "There is no inversion (are you…?) — the statement order with a rising final intonation does the questioning. This declarative-question shape is the standard American form for shocked verification: You're leaving? You're recording me?"
+              "label": "Present progressive",
+              "excerpt": "are recording",
+              "explanation": "Describes an action going on at this moment."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, warm café light, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: a young woman in a café freezing mid-sentence, eyes locked on a smartphone on the table, one hand half-raised in disbelief."
+        "imagePrompt": "Photorealistic 16:9 photo, medium close-up at a café table of a shocked young woman pointing at a phone lying face-up with its recording light on, her friend across the table frozen mid-reach, warm indoor daylight; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text, phone screen unreadable.",
+        "naturalSpeechIpa": "/ˈweɪʔ | ju ˈɑr rəˈkɔrɾɪŋ mi/"
       }
     },
     {
@@ -159,150 +173,150 @@
       "text": "It's not what it looks like.",
       "sourceText": "it's not what it looks",
       "speaker": "闺蜜",
-      "ipa": "/ɪts nɑt wʌt ɪt lʊks laɪk/",
+      "ipa": "/ɪts ˈnɑʔ wʌɾɪt ˈlʊks laɪk/",
       "image": "rednote/betty-ep51/03.webp",
       "sourcePanels": [
         3
       ],
       "focus": "not what it looks like",
       "analysis": {
-        "translation": "不是你看起来的那样。",
+        "translation": "不是你想的那样。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — It's not what it looks like is the fixed American plea of everyone caught in a compromising scene. The video's burned-in subtitle drops the final word, printing 'it's not what it looks' — that is an error: without like, the idiom is unfinished, because looks like is the complete comparative frame (what it looks like = the way it appears). The spoken line and the platform subtitle track both have like; this card restores it.",
+          "status": "shared",
+          "explanation": "Yes — a fixed, very common line used when caught in an apparently compromising situation, everywhere in English.",
           "evidence": [
-            "It's not what it looks like is a frozen formula — Americans hear the whole phrase as one unit of protested innocence.",
-            "What it looks like is a fused relative clause; like is not optional decoration but the head of the comparison."
+            "\"It's not what it looks like\" is a set phrase, familiar from movies, for denying an obvious appearance.",
+            "\"what it looks like\" is a free relative clause meaning \"the thing it appears to be.\""
           ]
         },
         "terms": [
           {
-            "term": "It's not what it looks like",
-            "chinese": "不是看起来的那样；听我解释，不是你想的那样",
-            "ipa": "/ɪts nɑt wʌt ɪt lʊks laɪk/",
-            "originalMeaning": "The classic denial said by someone caught in a scene that invites the worst interpretation. It concedes the appearance and disputes the reality — which is why it so often sounds guilty.",
+            "term": "it's not what it looks like",
+            "chinese": "不是你想的那样",
+            "ipa": "/ɪts ˈnɑt wʌt ɪt ˈlʊks laɪk/",
+            "originalMeaning": "A stock defense when caught doing something suspicious, claiming the situation has an innocent explanation; here, the friend caught recording.",
             "synonyms": [
-              "it's not what you think",
-              "this isn't what it seems",
-              "I can explain"
+              "I can explain",
+              "this isn't what you think"
             ],
             "antonyms": [
-              "it's exactly what it looks like",
-              "you caught me"
+              "it's exactly what it looks like"
             ],
             "examples": [
-              "It's not what it looks like — I was planning her surprise party.",
-              "He walked in and immediately said, 'It's not what it looks like.'"
+              "It's not what it looks like, I was just borrowing your charger.",
+              "\"It's not what it looks like,\" he said, holding the last slice of cake."
             ],
-            "historicalEvolution": "The formula crystallized in 20th-century stage and screen comedy, where it became the signature line of the caught-in-the-act scene; looks like itself is the old comparative of appearance."
+            "historicalEvolution": "Built from \"look like\" (\"appear to be\"); the full line became a well-known cliché in film and TV in the late 20th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪts nɑt wʌt ɪt lʊks laɪk/",
-          "fastIpa": "/ɪts nɑt wʌt ɪt lʊks laɪk/",
-          "carefulSpeakerGuide": "It's NOT what it LOOKS LIKE",
+          "slowIpa": "/ɪts ˈnɑt wʌt ɪt ˈlʊks laɪk/",
+          "fastIpa": "/ɪts ˈnɑʔ wʌɾɪt ˈlʊks laɪk/",
+          "carefulSpeakerGuide": "it's NOT what it LOOKS like",
           "fastSpeechFeatures": [
-            "No reduction: the denial is delivered as one fixed block, each content word stressed."
+            "\"not\": the /t/ becomes a glottal stop before /w/.",
+            "\"what it\": the /t/ flaps between vowels, /wʌɾɪt/."
           ],
-          "intonationAndChunking": "It's NOT what it LOOKS like ↘ — the fall on like closes the plea; without like the line audibly dangles.",
-          "keyDifference": "Careful and fluent delivery coincide — the idiom is a single stored chunk, and its final like is structural, not decorative."
+          "intonationAndChunking": "it's NOT ↗ / what it LOOKS like ↘ — focus on \"not\" and \"looks.\"",
+          "keyDifference": "Carefully, \"not\" and \"what\" end in clear /t/s; fluently it's \"it's NAH' wha-dit LOOKS like.\""
         },
-        "naturalSpeechIpa": "/ɪts nɑt wʌt ɪt lʊks laɪk/",
         "grammar": {
-          "structure": "One independent clause: subject It + contracted 's (is) + negator not + fused relative clause what it looks like as complement.",
+          "structure": "Main clause: subject (It) + linking verb (is) + not + free relative clause (what it looks like) as complement.",
           "points": [
             {
-              "label": "Fused relative what-clause",
+              "label": "Free relative clause",
               "excerpt": "what it looks like",
-              "explanation": "What here means 'the thing that': the clause what it looks like = 'the way that it appears'. Inside it, looks like keeps its full comparative frame — like compares the appearance to something, and dropping it (as the burned-in subtitle does) leaves looks stranded without its required partner."
+              "explanation": "\"what\" means \"the thing that\"; the clause is the complement of \"is\" and ends with the preposition \"like.\""
             },
             {
-              "label": "Subtitle error: the missing like",
+              "label": "Fixed expression",
               "excerpt": "It's not what it looks like",
-              "explanation": "The on-screen caption printed this line without like. That is not a casual shortening: native speakers do not say *it's not what it looks in this idiom, and the audio itself contains like. The corrected text restores the word the idiom requires."
+              "explanation": "Used as a whole as a stock denial; changing it (\"It doesn't look like this\") loses the set meaning."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, warm café light, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: a blonde young woman at a café table holding both palms up in a pleading gesture, a smartphone between her and her friend, caught and trying to explain."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot at a café table of a flustered young woman holding up both palms defensively, her phone in one hand, while her angry friend stares at her, warm indoor light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text, phone screen unreadable.",
+        "naturalSpeechIpa": "/ɪts ˈnɑʔ wʌɾɪt ˈlʊks laɪk/"
       }
     },
     {
       "id": "04",
       "text": "You were trying to get me fired.",
       "speaker": "Betty",
-      "ipa": "/jə wər ˈtraɪɪŋ tə ɡɛt mi ˈfaɪərd/",
+      "ipa": "/jə wər ˈtraɪɪn tə ˈɡɛʔ mi ˈfaɪərd/",
       "image": "rednote/betty-ep51/04.webp",
       "sourcePanels": [
         4
       ],
       "focus": "get me fired",
       "analysis": {
-        "translation": "你（一直）想害我被开除。",
+        "translation": "你是想让我被炒鱿鱼。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — get someone fired is the everyday American causative for engineering someone's dismissal, and the past progressive you were trying frames it as a scheme that was under way until the moment it was discovered.",
+          "status": "shared",
+          "explanation": "Yes — natural everyday English; \"get someone fired\" is the standard way to say cause someone to lose their job.",
           "evidence": [
-            "Get + person + past participle (fired, arrested, promoted) is the standard American causative of arranged outcomes.",
-            "Were trying accuses an ongoing plot rather than a single act — the recording was a means, not the crime itself."
+            "\"get me fired\" uses causative \"get\" + past participle, the normal informal form.",
+            "\"were trying to\" in the past progressive describes an intention that was underway."
           ]
         },
         "terms": [
           {
             "term": "get someone fired",
-            "chinese": "害某人被开除；使某人被炒",
-            "ipa": "/ɡɛt ˈsʌmwʌn ˈfaɪərd/",
-            "originalMeaning": "To cause someone to lose their job, usually by maneuvering — evidence, complaints, or a recording sent to the boss. Get marks the outcome as arranged by someone's efforts rather than happening on its own.",
+            "chinese": "害某人被炒",
+            "ipa": "/ˈɡɛt ˈsʌmwən ˈfaɪərd/",
+            "originalMeaning": "To cause someone to lose their job; here, the friend's recording could be shown to the boss.",
             "synonyms": [
-              "get someone sacked",
               "cost someone their job",
-              "have someone fired"
+              "get someone canned",
+              "get someone sacked"
             ],
             "antonyms": [
               "get someone hired",
-              "save someone's job"
+              "get someone promoted"
             ],
             "examples": [
-              "Leaking that email could get her fired.",
-              "He tried to get his rival fired with a fake complaint."
+              "Posting that video could get you fired.",
+              "She got him fired by reporting his expense fraud."
             ],
-            "historicalEvolution": "Fired for dismissal is American, from the 19th century (probably from being 'fired' out like a shot from a gun, or discharged as a gun is discharged); the get-causative frame is older Germanic make-it-happen grammar."
+            "historicalEvolution": "\"fire\" meaning \"dismiss from a job\" is American slang from the late 19th century, possibly from the idea of firing someone out like a shot; causative \"get\" + participle is long-standing."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ju wɜr ˈtraɪɪŋ tu ɡɛt mi ˈfaɪərd/",
-          "fastIpa": "/jə wər ˈtraɪɪŋ tə ɡɛt mi ˈfaɪərd/",
-          "carefulSpeakerGuide": "You were TRY-ing to GET me FIRED",
+          "slowIpa": "/ju wər ˈtraɪɪŋ tu ˈɡɛt mi ˈfaɪərd/",
+          "fastIpa": "/jə wər ˈtraɪɪn tə ˈɡɛʔ mi ˈfaɪərd/",
+          "carefulSpeakerGuide": "you were TRY-ing to GET me FIRED",
           "fastSpeechFeatures": [
-            "You were compresses to /jə wər/ and to reduces to /tə/ in the fluent run — the accusation rushes to get me fired.",
-            "Fired keeps its full /ˈfaɪərd/: it is the outcome the whole plot aimed at."
+            "\"You were\": both weaken, /jə wər/.",
+            "\"trying to\": -ing becomes /ɪn/ and \"to\" weakens to /tə/.",
+            "\"get me\": the /t/ becomes a glottal stop before /m/."
           ],
-          "intonationAndChunking": "You were TRYing to get me FIRED ↘ — a level, cold fall: this is a charge, not a question.",
-          "keyDifference": "Careful speech articulates you were trying to in full; fluent speech melts the frame and spends everything on get me fired."
+          "intonationAndChunking": "you were TRYing to get me FIRED ↘ — focus on \"fired.\"",
+          "keyDifference": "Carefully, each /t/ is released; fluently it's \"ya were tryin' tuh ge' me FIRED.\""
         },
-        "naturalSpeechIpa": "/jə wər ˈtraɪɪŋ tə ɡɛt mi ˈfaɪərd/",
         "grammar": {
-          "structure": "One independent clause in the past progressive: subject You + were + trying + infinitive to get + object me + past participle fired (object complement).",
+          "structure": "Main clause: subject (You) + past progressive (were trying) + infinitive complement (to get me fired), containing a causative.",
           "points": [
             {
-              "label": "Past progressive for an uncovered scheme",
-              "excerpt": "You were trying to get me fired",
-              "explanation": "The past progressive places the attempt in progress up to the moment of discovery — she was caught mid-scheme. The simple past (you tried) would report a finished attempt; the progressive is what makes it feel like a plot interrupted."
+              "label": "Past progressive with \"try to\"",
+              "excerpt": "You were trying to",
+              "explanation": "Describes an attempt in progress before it was discovered; the simple past \"You tried to\" would sound more finished."
             },
             {
-              "label": "Get-causative with object complement",
+              "label": "Causative \"get\" + object + past participle",
               "excerpt": "get me fired",
-              "explanation": "Get + object + past participle means 'arrange for the object to be V-ed': get me fired = cause me to be fired (by the boss). The firer is not the friend — the friend is the engineer, and the grammar keeps those roles exactly right."
+              "explanation": "The object (me) undergoes the action (being fired); the subject causes it. \"Make me fired\" is not English."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, warm café light, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: a young woman leaning across a café table, pointing at her friend with cold fury, a smartphone lying between them like evidence."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot at a café table of a young woman standing up angrily, pointing at her seated friend who clutches a phone, coffee cups between them, other patrons blurred behind, warm daylight; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jə wər ˈtraɪɪn tə ˈɡɛʔ mi ˈfaɪərd/"
       }
     },
     {
       "id": "05",
       "text": "I trusted you.",
       "speaker": "Betty",
-      "ipa": "/aɪ ˈtrʌstɪd jə/",
+      "ipa": "/aɪ ˈtrʌstɪdʒu/",
       "image": "rednote/betty-ep51/05.webp",
       "sourcePanels": [
         5
@@ -311,19 +325,19 @@
       "analysis": {
         "translation": "我那么信任你。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — I trusted you in the simple past is the standard American sentence of betrayal: the past tense itself delivers the verdict, because it places the trust in a finished era that the betrayal has ended.",
+          "status": "shared",
+          "explanation": "Yes — a natural, simple statement of betrayal in all varieties of English.",
           "evidence": [
-            "Trust someone needs no preposition or particle — trust is directly transitive (trust you, never *trust to you in this sense).",
-            "Short, flat past-tense sentences are how American English performs a door closing: compare I loved you, I believed you."
+            "\"I trusted you\" in the simple past implies the trust is now broken.",
+            "Short, direct wording fits an emotional confrontation."
           ]
         },
         "terms": [
           {
-            "term": "trust",
-            "chinese": "信任；信赖",
-            "ipa": "/trʌst/",
-            "originalMeaning": "To believe someone is honest and will not harm you. In the past tense after a betrayal, the word measures exactly what was destroyed — she is naming the thing the recording killed.",
+            "term": "trust someone",
+            "chinese": "信任某人",
+            "ipa": "/ˈtrʌst ˈsʌmwən/",
+            "originalMeaning": "To believe someone is honest and will not harm you; here, said in the past to show that trust has been betrayed.",
             "synonyms": [
               "believe in",
               "count on",
@@ -331,371 +345,370 @@
             ],
             "antonyms": [
               "distrust",
-              "suspect",
-              "doubt"
+              "suspect"
             ],
             "examples": [
-              "I trusted him with the house keys.",
-              "You can trust her to keep a secret."
+              "I trust her completely with my kids.",
+              "You can trust him to keep a secret."
             ],
-            "historicalEvolution": "Trust comes from Old Norse traust, 'confidence, help' — a Viking loan into English; its past-tense use as a betrayal verdict is as old as the word's emotional career."
+            "historicalEvolution": "From Old Norse traust \"confidence, help\"; the verb developed in Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ ˈtrʌstəd ju/",
-          "fastIpa": "/aɪ ˈtrʌstɪd jə/",
+          "slowIpa": "/aɪ ˈtrʌstɪd ju/",
+          "fastIpa": "/aɪ ˈtrʌstɪdʒu/",
           "carefulSpeakerGuide": "I TRUST-ed you",
           "fastSpeechFeatures": [
-            "You reduces to /jə/ in the fluent run — after the betrayal, even the pronoun gets less.",
-            "Trusted lands with a heavy /ɪd/ syllable; the sentence refuses to hurry."
+            "\"trusted you\": /d/ + /j/ merge into /dʒ/, \"trust-ih-joo.\""
           ],
-          "intonationAndChunking": "I TRUSTed you ↘ — a slow fall, the quietest line in the argument and the heaviest.",
-          "keyDifference": "Careful speech gives you its full form; fluent speech reduces it, and the whole weight settles on trusted."
+          "intonationAndChunking": "I TRUSTed you ↘ — focus on \"trusted,\" with a heavy fall.",
+          "keyDifference": "Carefully, \"trusted\" and \"you\" are separate; fluently /d j/ blends into \"trustid-joo.\""
         },
-        "naturalSpeechIpa": "/aɪ ˈtrʌstɪd jə/",
         "grammar": {
-          "structure": "One independent clause in the simple past: subject I + verb trusted + object you.",
+          "structure": "Main clause: subject (I) + simple past verb (trusted) + object (you).",
           "points": [
             {
-              "label": "Simple past as a closed era",
+              "label": "Simple past implying a changed state",
               "excerpt": "I trusted you",
-              "explanation": "Nothing in the sentence says the trust is over — the tense does it. Choosing the simple past over the present (I trust you) or the present perfect frames the trust as a completed chapter; the listener hears the ending without a single extra word."
+              "explanation": "The past tense implies \"and I don't anymore\"; the present \"I trust you\" would mean trust still exists."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, warm café light, close-up, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: a young woman's face across a café table, hurt settling into cold disappointment, coffee untouched in front of her."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a young woman at a café with tears welling in her eyes, looking hurt at her friend in the soft-focus foreground, warm muted window light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈtrʌstɪdʒu/"
       }
     },
     {
       "id": "06",
       "text": "Let me explain.",
       "speaker": "闺蜜",
-      "ipa": "/ˈlɛmi ɪkˈspleɪn/",
+      "ipa": "/ˈlɛʔ mi ɪkˈspleɪn/",
       "image": "rednote/betty-ep51/06.webp",
       "sourcePanels": [
         6
       ],
       "focus": "Let me explain",
       "analysis": {
-        "translation": "听我解释。",
+        "translation": "你听我解释。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — Let me explain is the universal American plea for a hearing, the standard first move of anyone caught. Said by the friend in the same breath as Betty's we are done, it arrives exactly one sentence too late — which is the scene's whole point.",
+          "status": "shared",
+          "explanation": "Yes — a standard, natural plea everywhere when someone is upset with you.",
           "evidence": [
-            "Let me + verb is the polite-demand frame for requesting permission to act (let me explain, let me finish, let me help).",
-            "Explain here is intransitive — no object is needed, because what she wants to explain is the entire situation."
+            "\"Let me + verb\" is the normal way to ask for a chance to do something.",
+            "\"explain\" without an object is normal here; what needs explaining is obvious."
           ]
         },
         "terms": [
           {
             "term": "let me explain",
-            "chinese": "听我解释；让我解释一下",
-            "ipa": "/ˈlɛmi ɪkˈspleɪn/",
-            "originalMeaning": "A set plea asking for the floor before judgment lands. It promises that missing context will change the verdict — a promise the listener is free to refuse, as Betty does.",
+            "chinese": "听我解释",
+            "ipa": "/ˈlɛt mi ɪkˈspleɪn/",
+            "originalMeaning": "A plea for a chance to give your side, usually when someone is angry or has misunderstood; here, the friend tries to justify the recording.",
             "synonyms": [
               "hear me out",
-              "let me finish",
-              "I can explain"
+              "I can explain",
+              "just listen"
             ],
-            "antonyms": [
-              "no excuses",
-              "save it"
-            ],
+            "antonyms": [],
             "examples": [
-              "Wait — let me explain before you decide.",
-              "Let me explain what actually happened."
+              "Before you get mad, let me explain what happened.",
+              "Let me explain why the shipment is late."
             ],
-            "historicalEvolution": "Explain is from Latin explanare, 'to flatten out, make plain'; the let-me frame for seizing the floor is a conversational fixture recorded since early modern English."
+            "historicalEvolution": "\"explain\" comes from Latin explanare \"make level, make plain\"; \"let me\" + verb as a polite request is long-established English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/lɛt mi ɪkˈspleɪn/",
-          "fastIpa": "/ˈlɛmi ɪkˈspleɪn/",
+          "slowIpa": "/ˈlɛt mi ɪkˈspleɪn/",
+          "fastIpa": "/ˈlɛʔ mi ɪkˈspleɪn/",
           "carefulSpeakerGuide": "LET me ex-PLAIN",
           "fastSpeechFeatures": [
-            "Let me fuses into /ˈlɛmi/ in fluent speech — the classic American reduction of the plea.",
-            "Explain keeps both syllables with stress on -plain: the promised explanation is the stressed word."
+            "\"Let me\": the /t/ becomes a glottal stop before /m/; often \"lemme,\" /ˈlɛmi/."
           ],
-          "intonationAndChunking": "LET me exPLAIN ↗ — a rising plea, asking for time it is about to be denied.",
-          "keyDifference": "Careful speech separates let and me; fluent speech welds them into lemme-sounding /ˈlɛmi/ and leans on explain."
+          "intonationAndChunking": "let me exPLAIN ↘ — focus on \"explain,\" often said urgently.",
+          "keyDifference": "Carefully, \"let\" ends in /t/; fluently it's \"lemme explain.\""
         },
-        "naturalSpeechIpa": "/ˈlɛmi ɪkˈspleɪn/",
         "grammar": {
-          "structure": "One imperative clause: Let + object me + bare infinitive explain, with the explanation's content (everything) unexpressed.",
+          "structure": "Imperative \"let\" + object (me) + bare infinitive (explain).",
           "points": [
             {
-              "label": "Let-imperative requesting the floor",
+              "label": "\"Let\" + object + bare infinitive",
               "excerpt": "Let me explain",
-              "explanation": "Let + me + bare infinitive asks the listener to permit an action by the speaker — grammatically a request, socially a bid for time. Its power depends entirely on the listener's answer, which is why Betty's overlapping reply can kill it mid-air."
+              "explanation": "\"let\" takes a bare infinitive (no \"to\"); it asks permission or a chance to act. \"Let me to explain\" is wrong."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, warm café light, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: a blonde young woman reaching one hand across a café table in a desperate let-me-explain gesture, her friend already turning away."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot at a café of a young woman reaching across the table pleadingly toward her friend, who has turned away with crossed arms, warm indoor daylight; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlɛʔ mi ɪkˈspleɪn/"
       }
     },
     {
       "id": "07",
       "text": "We are done.",
       "speaker": "Betty",
-      "ipa": "/wir dʌn/",
+      "ipa": "/wi ɚ ˈdʌn/",
       "image": "rednote/betty-ep51/07.webp",
       "sourcePanels": [
         6
       ],
       "focus": "We are done",
       "analysis": {
-        "translation": "我们完了。（关系到此为止。）",
+        "translation": "我们完了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — We are done is the set American sentence for ending a relationship or partnership on the spot: done as a state adjective means finished, over, with nothing left to negotiate. The episode itself teaches this as its phrase of the day, and this dramatic use is exactly the textbook case.",
+          "status": "shared",
+          "explanation": "Yes — natural English for ending a relationship; uncontracted \"We are done\" with stress on \"are\" or \"done\" makes it sound final and emphatic, while \"We're done\" is the everyday form.",
           "evidence": [
-            "Be done, said of people together (we're done, I'm done with you), is the standard American relationship-ending formula.",
-            "The uncontracted we are gives the verdict extra weight; the contracted we're done is the everyday form."
+            "\"be done\" meaning \"the relationship is over\" is common informal English.",
+            "Keeping \"are\" uncontracted slows the line and adds finality."
           ]
         },
         "terms": [
           {
-            "term": "done",
-            "chinese": "结束了；完了（关系、合作终止）",
-            "ipa": "/dʌn/",
-            "originalMeaning": "Finished — and, predicated of two people, it means the relationship itself is finished. Done began as the participle of cooking and tasks; applied to people it declares there is nothing left to work on.",
+            "term": "be done",
+            "chinese": "我们完了；到此为止",
+            "ipa": "/bi ˈdʌn/",
+            "originalMeaning": "\"Done\" means finished; said of people, it ends a relationship or friendship completely. Here, Betty ends the friendship.",
             "synonyms": [
-              "over",
-              "finished",
-              "through"
+              "we're through",
+              "it's over",
+              "we're finished"
             ],
             "antonyms": [
-              "just getting started",
-              "still together"
+              "we're good",
+              "we're fine"
             ],
             "examples": [
-              "After that lie, we are done.",
-              "I'm done with this job."
+              "If you lie to me again, we're done.",
+              "After that fight, they decided they were done."
             ],
-            "historicalEvolution": "Done is the old past participle of do (Old English gedon, 'made, completed'); its career as a relationship verdict is a modern American extension of 'the work here is complete'."
+            "historicalEvolution": "\"done\" as an adjective meaning \"finished\" dates from Middle English; applying it to ending a relationship is modern colloquial usage."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wi ɑr dʌn/",
-          "fastIpa": "/wir dʌn/",
-          "carefulSpeakerGuide": "We are DONE",
+          "slowIpa": "/wi ˈɑr ˈdʌn/",
+          "fastIpa": "/wi ɚ ˈdʌn/",
+          "carefulSpeakerGuide": "we ARE DONE",
           "fastSpeechFeatures": [
-            "We are compresses to /wir/ in the fluent run, throwing the entire weight onto done.",
-            "Done is lengthened slightly — verdicts slow down on their final word."
+            "\"are\": without emphasis it weakens to /ɚ/; with emphasis it stays /ˈɑr/."
           ],
-          "intonationAndChunking": "We are DONE ↘ — one falling gavel strike; no rise, no negotiation.",
-          "keyDifference": "Careful speech can keep we are separate for ceremony; fluent speech contracts it and lets done fall alone."
+          "intonationAndChunking": "we are DONE ↘ — focus on \"done,\" with a flat, final fall.",
+          "keyDifference": "Carefully, three separate stressed words for finality; fluently \"are\" shrinks and only \"done\" is stressed."
         },
-        "naturalSpeechIpa": "/wir dʌn/",
         "grammar": {
-          "structure": "One independent clause: subject We + are + adjective done as subject complement.",
+          "structure": "Main clause: subject (We) + linking verb (are) + adjective complement (done).",
           "points": [
             {
-              "label": "Done as a state adjective",
+              "label": "Uncontracted \"be\" for emphasis",
               "excerpt": "We are done",
-              "explanation": "After are, done functions as an adjective naming the pair's state — finished. The frame we are + done treats the relationship as a task that has reached completion, which is what makes it colder than we are finished arguing or it's over between us: the people themselves are the completed thing."
+              "explanation": "The full form \"are\" makes the statement deliberate and final; \"We're done\" is more casual."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, warm café light, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: a young woman standing up from a café table, chin level, delivering a final verdict to her seated friend, her bag already in her hand."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman grabbing her bag and walking away from a café table, her friend left sitting stunned behind her, warm afternoon light through the window; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wi ɚ ˈdʌn/"
       }
     },
     {
       "id": "08",
       "text": "Don't text me again.",
       "speaker": "Betty",
-      "ipa": "/doʊnt tɛkst mi əˈɡɛn/",
+      "ipa": "/ˈdoʊn ˈtɛks mi əˈɡɛn/",
       "image": "rednote/betty-ep51/08.webp",
       "sourcePanels": [
         7
       ],
       "focus": "text me",
       "analysis": {
-        "translation": "别再给我发短信了。",
+        "translation": "别再给我发消息了。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — text as a verb (text me) is fully standard American English, and Don't…again is the natural final-instruction frame: the again carries the whole history — there will be no next message because there is no relationship left to message within.",
+          "explanation": "Yes — natural, current American English; \"text\" as a verb for sending a phone message is the normal US word.",
           "evidence": [
-            "Text me / I'll text you is the default American verb for messaging; message me is the more formal variant.",
-            "Sentence-final again in a negative imperative means 'not one more time, ever' — the standard closing order after a breakup."
+            "\"text me\" uses \"text\" as a verb, standard in American English (British speakers also say \"message me\").",
+            "\"Don't ... again\" is the standard negative imperative for forbidding a repeat."
           ]
         },
         "terms": [
           {
-            "term": "text",
-            "chinese": "发短信；发消息",
-            "ipa": "/tɛkst/",
-            "originalMeaning": "As a verb, to send someone a written phone message. Text me needs no about or object beyond the person — the message itself is implied by the channel.",
+            "term": "text someone",
+            "chinese": "给某人发短信",
+            "ipa": "/ˈtɛkst ˈsʌmwən/",
+            "originalMeaning": "To send someone a message on a phone; here, Betty cuts off contact.",
             "synonyms": [
-              "message",
-              "DM",
-              "write to"
+              "message someone",
+              "hit someone up"
             ],
-            "antonyms": [
-              "call",
-              "block"
-            ],
+            "antonyms": [],
             "examples": [
-              "Text me when you land.",
-              "He texted the address to the group."
+              "Text me when you get home.",
+              "She texted me a picture of her new puppy."
             ],
-            "historicalEvolution": "The noun text (Latin textus, 'woven fabric', then a written work) became a verb with SMS in the 1990s–2000s — one of the fastest noun-to-verb conversions in modern English."
+            "historicalEvolution": "From the noun \"text\" (Latin textus \"woven\"); the verb \"to text\" arose around 2000 with mobile-phone messaging."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/doʊnt tɛkst mi əˈɡɛn/",
-          "fastIpa": "/doʊnt tɛkst mi əˈɡɛn/",
+          "slowIpa": "/ˈdoʊnt ˈtɛkst mi əˈɡɛn/",
+          "fastIpa": "/ˈdoʊn ˈtɛks mi əˈɡɛn/",
           "carefulSpeakerGuide": "DON'T TEXT me a-GAIN",
           "fastSpeechFeatures": [
-            "No heavy reduction: each word of the order is clipped and separate, a door closing in three beats."
+            "\"Don't text\": the /t/ of \"don't\" drops before /t/, /ˈdoʊn ˈtɛks/.",
+            "\"text me\": the final /t/ of \"text\" drops between /s/ and /m/."
           ],
-          "intonationAndChunking": "DON'T TEXT me aGAIN ↘ — the fall on again makes it final.",
-          "keyDifference": "Careful and fluent delivery coincide; the sentence is already built from stressed monosyllables."
+          "intonationAndChunking": "DON'T TEXT me aGAIN ↘ — focus on \"don't\" and \"again.\"",
+          "keyDifference": "Carefully, \"don't\" and \"text\" end in clear /t/s; fluently it's \"don' tex' me again.\""
         },
-        "naturalSpeechIpa": "/doʊnt tɛkst mi əˈɡɛn/",
         "grammar": {
-          "structure": "One negative imperative clause: Don't + verb text + object me + adverb again, subject (you) unexpressed.",
+          "structure": "Negative imperative: Don't + verb (text) + object (me) + adverb (again).",
           "points": [
             {
-              "label": "Negative imperative with again",
-              "excerpt": "Don't text me again",
-              "explanation": "Again in a negative imperative does not ask for repetition to stop politely — it draws the line at the next occurrence: one more text would itself be the violation. Compare don't call me again, don't come back again — the frame is American English's standard no-contact order."
+              "label": "Negative imperative",
+              "excerpt": "Don't text me",
+              "explanation": "\"Don't\" + base verb forbids an action; no subject is needed."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, warm café light, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: a young woman at a café doorway turning back for one final cold sentence to the friend left at the table, then walking out."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman walking out of a café door, glancing back coldly at her friend inside, holding her phone at her side, late afternoon street light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdoʊn ˈtɛks mi əˈɡɛn/"
       }
     },
     {
       "id": "09",
       "text": "It means the relationship is over.",
       "speaker": "Betty",
-      "ipa": "/ɪt minz ðə rɪˈleɪʃənˌʃɪp ɪz ˈoʊvər/",
+      "ipa": "/ɪʔ ˈminz ðə rəˈleɪʃənʃɪp s ˈoʊvɚ/",
       "image": "rednote/betty-ep51/09.webp",
       "sourcePanels": [
         10
       ],
       "focus": "relationship is over",
       "analysis": {
-        "translation": "它的意思是：这段关系结束了。",
+        "translation": "意思是这段关系结束了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is the teaching segment, and It means… is the standard American frame for glossing a phrase. Over in its 'finished' sense (the relationship is over) is the everyday adjective for ended relationships, games, and eras.",
+          "status": "shared",
+          "explanation": "Yes — natural, clear explanatory English everywhere.",
           "evidence": [
-            "It means + clause is the default dictionary-in-speech frame Americans use when explaining any expression.",
-            "Be over for relationships is the neutral, universally understood wording — the gloss defines we are done with its closest synonym."
+            "\"It means\" introduces a definition of the phrase just taught.",
+            "\"the relationship is over\" is the standard way to say a relationship has ended."
           ]
         },
         "terms": [
           {
-            "term": "over",
-            "chinese": "结束了；完结了",
-            "ipa": "/ˈoʊvər/",
-            "originalMeaning": "Finished, at an end — of events, games, and relationships. The relationship is over states with a dictionary's calm what we are done shouted in the café.",
+            "term": "be over",
+            "chinese": "结束了",
+            "ipa": "/bi ˈoʊvər/",
+            "originalMeaning": "Finished, ended; said of relationships, events or periods. Here, the friendship has ended.",
             "synonyms": [
-              "finished",
-              "ended",
-              "done"
+              "be finished",
+              "be through",
+              "end"
             ],
             "antonyms": [
-              "ongoing",
-              "just beginning"
+              "go on",
+              "continue"
             ],
             "examples": [
-              "When the movie is over, turn the lights on.",
-              "They both knew the marriage was over."
+              "The game was over by the time we got there.",
+              "I thought the drama was over, but it's starting again."
             ],
-            "historicalEvolution": "Over is Old English ofer, 'across, beyond'; the 'finished' sense grows from crossing past an endpoint — the event now lies on the far side of its end."
+            "historicalEvolution": "\"over\" as an adjective meaning \"finished\" dates from Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪt minz ðə rɪˈleɪʃənˌʃɪp ɪz ˈoʊvər/",
-          "fastIpa": "/ɪt minz ðə rɪˈleɪʃənˌʃɪp ɪz ˈoʊvər/",
-          "carefulSpeakerGuide": "It MEANS the re-LA-tion-ship is O-ver",
+          "slowIpa": "/ɪt ˈminz ðə rɪˈleɪʃənˌʃɪp ɪz ˈoʊvər/",
+          "fastIpa": "/ɪʔ ˈminz ðə rəˈleɪʃənʃɪp s ˈoʊvɚ/",
+          "carefulSpeakerGuide": "it MEANS the re-LA-tion-ship is O-ver",
           "fastSpeechFeatures": [
-            "No significant reduction: teaching delivery keeps every word clear, which is itself the fast form here — a lesson, not a quarrel."
+            "\"It means\": the /t/ becomes a glottal stop before /m/.",
+            "\"relationship is\": \"is\" reduces to /s/ or /z/ after the noun.",
+            "\"over\": the final syllable is r-colored /ɚ/."
           ],
-          "intonationAndChunking": "It MEANS / the reLAtionship is Over ↘ — two calm chunks, the gloss delivered like a subtitle.",
-          "keyDifference": "Careful and fluent delivery nearly coincide because this sentence is already in teacher register: clarity is the style."
+          "intonationAndChunking": "it MEANS ↗ / the relationship is OVer ↘ — focus on \"over.\"",
+          "keyDifference": "Carefully, \"it\" and \"is\" are full; fluently it's \"i' means the relationship's over.\""
         },
-        "naturalSpeechIpa": "/ɪt minz ðə rɪˈleɪʃənˌʃɪp ɪz ˈoʊvər/",
         "grammar": {
-          "structure": "One independent clause with an embedded content clause: subject It + verb means + noun clause the relationship is over (subject relationship + is + adjective over).",
+          "structure": "Main clause: subject (It) + verb (means) + content clause with \"that\" omitted (the relationship is over).",
           "points": [
             {
-              "label": "It means + clause as a gloss frame",
-              "excerpt": "It means the relationship is over",
-              "explanation": "Means takes a whole clause as its object with no that required — it means (that) the relationship is over. The frame is how speakers build definitions on the fly: phrase first, then it means, then the plain-language equivalent."
+              "label": "Omitted \"that\" in a content clause",
+              "excerpt": "means the relationship is over",
+              "explanation": "\"that\" can be left out after verbs like \"mean,\" \"say,\" and \"think\"; it is usually dropped in speech."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, warm indoor light, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: a young woman speaking calmly and directly to the camera like a teacher mid-explanation, café table behind her, the drama replaced by a lesson."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young female English teacher speaking to the camera in a bright home studio, gesturing as she explains, a coffee cup on the desk, soft natural light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪʔ ˈminz ðə rəˈleɪʃənʃɪp s ˈoʊvɚ/"
       }
     },
     {
       "id": "10",
       "text": "You don't want to see them again.",
       "speaker": "Betty",
-      "ipa": "/jə doʊnt ˈwɑnə si ðəm əˈɡɛn/",
+      "ipa": "/jə ˈdoʊn ˈwɑnə ˈsi ðəm əˈɡɛn/",
       "image": "rednote/betty-ep51/10.webp",
       "sourcePanels": [
         11
       ],
       "focus": "see them again",
       "analysis": {
-        "translation": "你不想再见到对方了。",
+        "translation": "就是你再也不想见到对方了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — see someone in the social sense (meet, face, spend time with) is standard American usage, and don't want to see them again is the plain-language unpacking of we are done: the definition is given as a consequence the learner can picture.",
+          "status": "shared",
+          "explanation": "Yes — natural explanatory English everywhere, using generic \"you\" and singular-meaning \"them.\"",
           "evidence": [
-            "See = meet socially is the sense in see friends, see a doctor by appointment, and never see them again.",
-            "Them is the natural gender-neutral pronoun for the ex-friend or ex-partner in a general rule like this."
+            "Generic \"you\" means people in general, normal in explanations.",
+            "\"them\" refers to one person of unspecified gender, standard in modern English.",
+            "\"don't want to see ... again\" is the plain way to say you want no more contact."
           ]
         },
         "terms": [
           {
-            "term": "see them again",
-            "chinese": "再见到对方；与对方再有来往",
-            "ipa": "/si ðəm əˈɡɛn/",
-            "originalMeaning": "See here is not eyesight: it is social contact — meeting, facing, being in the same room. To not want to see someone again is to end all contact, which is the human content of we are done.",
+            "term": "not want to see someone again",
+            "chinese": "再也不想见某人",
+            "ipa": "/ˈnɑt ˈwɑnt tu ˈsi ˈsʌmwən əˈɡɛn/",
+            "originalMeaning": "To want no further contact with someone; here, part of explaining what \"We are done\" means.",
             "synonyms": [
-              "meet them again",
-              "have anything to do with them"
+              "cut someone off",
+              "be done with someone"
             ],
             "antonyms": [
               "stay in touch",
-              "keep seeing them"
+              "keep in touch"
             ],
             "examples": [
-              "After the fight, she never wanted to see him again.",
-              "Delete the number if you don't want to see them again."
+              "After how he treated her, she never wants to see him again.",
+              "I don't want to see that movie again; once was enough."
             ],
-            "historicalEvolution": "See's social sense ('meet, visit') is as old as the sight sense — Old English seon covered both looking and encountering; the breakup formula rides on the encounter sense."
+            "historicalEvolution": "A literal combination of common words, standard in English for centuries."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ju doʊnt wɑnt tu si ðɛm əˈɡɛn/",
-          "fastIpa": "/jə doʊnt ˈwɑnə si ðəm əˈɡɛn/",
-          "carefulSpeakerGuide": "You DON'T WANT to SEE them a-GAIN",
+          "slowIpa": "/ju ˈdoʊnt ˈwɑnt tu ˈsi ðəm əˈɡɛn/",
+          "fastIpa": "/jə ˈdoʊn ˈwɑnə ˈsi ðəm əˈɡɛn/",
+          "carefulSpeakerGuide": "you DON'T WANT to SEE them a-GAIN",
           "fastSpeechFeatures": [
-            "Want to compresses to wanna /ˈwɑnə/ and you reduces to /jə/ in the fluent run — the rule is stated at full conversational speed.",
-            "Them weakens to /ðəm/: the person being cut off is grammatically fading already."
+            "\"want to\": reduces to \"wanna,\" /ˈwɑnə/.",
+            "\"don't\": the final /t/ drops before /w/.",
+            "\"them again\": \"them\" weakens to /ðəm/ and links to \"again.\""
           ],
-          "intonationAndChunking": "You don't WANT to SEE them aGAIN ↘ — the general rule falls evenly, like a definition being underlined.",
-          "keyDifference": "Careful speech spells out want to; fluent speech welds it to wanna and reduces you and them, keeping the stress on see and again."
+          "intonationAndChunking": "you DON'T want to SEE them aGAIN ↘ — focus on \"again.\"",
+          "keyDifference": "Carefully, \"want to\" is two words; fluently it's \"ya don' wanna see 'em again.\""
         },
-        "naturalSpeechIpa": "/jə doʊnt ˈwɑnə si ðəm əˈɡɛn/",
         "grammar": {
-          "structure": "One independent clause: subject You + negative auxiliary don't + verb want + infinitive phrase to see them again.",
+          "structure": "Main clause: generic subject (You) + negative present (don't want) + infinitive (to see them again).",
           "points": [
             {
-              "label": "Want + infinitive of desire",
-              "excerpt": "You don't want to see them again",
-              "explanation": "Don't want to + verb states an absent desire, softer in form than a command but used here as a definition: being done is defined by what you no longer want. The negated want is what lets a feeling serve as the meaning of the idiom."
+              "label": "Generic \"you\"",
+              "excerpt": "You don't want",
+              "explanation": "\"You\" means anyone in this situation, not the listener; it makes the explanation general."
+            },
+            {
+              "label": "Singular \"them\"",
+              "excerpt": "see them again",
+              "explanation": "\"them\" refers to one unspecified person, avoiding \"him or her.\""
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, warm indoor light, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: a young woman explaining earnestly to the camera, one hand raised slightly for emphasis, finishing a lesson about a phrase."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman blocking a contact on her phone with a firm, calm expression, sitting alone on a sofa, soft evening lamp light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text, phone screen unreadable.",
+        "naturalSpeechIpa": "/jə ˈdoʊn ˈwɑnə ˈsi ðəm əˈɡɛn/"
       }
     },
     {
@@ -709,59 +722,56 @@
       ],
       "focus": "Got it",
       "analysis": {
-        "translation": "明白了吗？",
+        "translation": "懂了吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — Got it? is the standard American comprehension check, the clipped cousin of Do you understand? A teacher ends an explanation with it; said coldly after a breakup line, it can also be a dismissal — context here is the lesson, so it is the teacher's version.",
+          "status": "shared",
+          "explanation": "Yes — a natural casual check-in everywhere, very common in American speech.",
           "evidence": [
-            "Got it? / Got it. is a matched pair in American speech: the question checks, the statement confirms.",
-            "The clipped form is friendlier and faster than the full Do you got it — which is not standard; the full form is Have you got it? or Do you understand?"
+            "\"Got it?\" is a clipped form of \"Have you got it?\" or \"You got it?\", meaning \"Do you understand?\"",
+            "Its brevity suits the end of a quick lesson."
           ]
         },
         "terms": [
           {
             "term": "got it",
-            "chinese": "明白了；懂了",
-            "ipa": "/ˈɡɑɾɪt/",
-            "originalMeaning": "Understood — it pictures comprehension as catching and holding something. As a question it checks the catch; as a statement it confirms it.",
+            "chinese": "明白了",
+            "ipa": "/ˈɡɑt ɪt/",
+            "originalMeaning": "\"Get\" here means understand; \"Got it?\" asks if someone understood, and \"Got it\" confirms you did.",
             "synonyms": [
-              "understood",
-              "clear",
-              "I see"
+              "understand?",
+              "make sense?",
+              "you follow?"
             ],
-            "antonyms": [
-              "I'm lost",
-              "come again?"
-            ],
+            "antonyms": [],
             "examples": [
-              "No calls after nine — got it?",
-              "Got it, thanks for explaining."
+              "Turn left at the light, then right at the gas station. Got it?",
+              "Got it, I'll send the file by five."
             ],
-            "historicalEvolution": "Get in the 'come to have' sense (Old Norse geta) extended to ideas in the 20th century: to get a joke, get the point, get it — understanding as grabbing hold."
+            "historicalEvolution": "\"get\" meaning \"understand\" dates from the 19th century; the clipped question \"Got it?\" is 20th-century colloquial usage."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɡɑt ɪt/",
+          "slowIpa": "/ˈɡɑt ɪt/",
           "fastIpa": "/ˈɡɑɾɪt/",
           "carefulSpeakerGuide": "GOT it",
           "fastSpeechFeatures": [
-            "The /t/ of got flaps and links into it, fusing the two words into /ˈɡɑɾɪt/ — the phrase is one beat in fluent speech."
+            "\"Got it\": the /t/ flaps before the vowel, /ˈɡɑɾɪt/, sounding like \"GAH-dit.\""
           ],
-          "intonationAndChunking": "GOT it ↗ — a short rising check, eyebrows up.",
-          "keyDifference": "Careful speech separates got and it; fluent speech flaps them into a single two-syllable unit — the difference between reading the phrase and using it."
+          "intonationAndChunking": "GOT it ↗ — rising tone for a question; focus on \"got.\"",
+          "keyDifference": "Carefully, \"got\" ends in /t/; fluently it flaps into \"GAH-dit.\""
         },
-        "naturalSpeechIpa": "/ˈɡɑɾɪt/",
         "grammar": {
-          "structure": "An elliptical interrogative: past-tense verb phrase got it standing alone, with the auxiliary and subject (have you / did you) ellipted.",
+          "structure": "Elliptical question: past form (Got) + object (it), with \"Have you\" or \"You\" left out.",
           "points": [
             {
-              "label": "Ellipted comprehension check",
+              "label": "Ellipsis of the subject and auxiliary",
               "excerpt": "Got it?",
-              "explanation": "The full forms would be Have you got it? or Did you get it?; dropping the front leaves the two content words. The check works because got it as a chunk already means 'grasped it' — the question mark and rising intonation supply everything else."
+              "explanation": "\"Have you\" is dropped; rising intonation alone marks it as a question."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, warm indoor light, close-up, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: a young woman looking directly at the camera with raised eyebrows and a small confirming nod, a teacher checking that the lesson landed."
+        "imagePrompt": "Photorealistic 16:9 photo, medium close-up of a young female English teacher smiling and pointing at the camera with raised eyebrows as if checking understanding, bright home studio, soft natural light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡɑɾɪt/"
       }
     }
   ]

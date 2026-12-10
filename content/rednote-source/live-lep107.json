@@ -13,151 +13,183 @@
       "id": "01",
       "text": "Could you page the owner of that car?",
       "speaker": "路人女",
-      "ipa": "/kʊdʒə peɪdʒ ðə ˈoʊnɚ ʌv ðæt kɑr/",
+      "ipa": "/ˈkʊdʒə ˈpeɪdʒ ði ˈoʊnɚ əv ðæʔ ˈkɑr/",
       "image": "rednote/live-lep107/01.webp",
       "sourcePanels": [
         1
       ],
       "focus": "page the owner",
       "analysis": {
-        "translation": "能请你广播找一下那辆车的车主吗？",
+        "translation": "能帮我广播找一下那辆车的车主吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'page' as a verb, meaning to summon someone over a public-address system, is standard American service vocabulary. Asking a store clerk to page a car owner is exactly the first move an American would make in this situation.",
+          "status": "shared",
+          "explanation": "Yes — natural, especially in an American store or mall where staff announce over the PA system; \"page\" for calling someone over a loudspeaker is used in other varieties too.",
           "evidence": [
-            "Airports, hospitals, and big stores still 'page' people; the verb survived the beeper era.",
-            "'Could you...' is the default polite request frame to a stranger in uniform."
+            "\"page (someone)\" means call for them over a public-address system, a standard request at a store's service desk.",
+            "\"Could you ...?\" is the normal polite request form to a store employee.",
+            "\"the owner of that car\" is clear; staff would typically ask for the make and plate number next."
           ]
         },
         "terms": [
           {
-            "term": "page",
-            "chinese": "广播呼叫、广播寻人",
-            "ipa": "/peɪdʒ/",
-            "originalMeaning": "As a verb: to summon someone by name over a loudspeaker system or by pager. Here she asks the clerk to announce for the car's owner inside the store.",
+            "term": "page (someone)",
+            "chinese": "广播找人；呼叫（某人）",
+            "ipa": "/ˈpeɪdʒ/",
+            "originalMeaning": "Call for someone over a loudspeaker or, formerly, by pager so they come or respond; here she asks the store to announce for the car's owner.",
             "synonyms": [
-              "announce for",
-              "call over the PA",
-              "have them paged"
+              "make an announcement for",
+              "call for",
+              "call over the PA"
             ],
-            "antonyms": [
-              "ignore",
-              "leave a note"
-            ],
+            "antonyms": [],
             "examples": [
-              "Could you page the owner of that car?",
-              "They paged the doctor three times."
+              "They paged Dr. Lee to the emergency room twice in five minutes.",
+              "Can you page my husband? I lost him somewhere in the store."
             ],
-            "historicalEvolution": "The verb comes from the noun 'pager' era but is older: a 'page' was a young attendant sent to fetch people, and 'to page' first meant sending the attendant, then using the loudspeaker that replaced him."
+            "historicalEvolution": "From \"page\" (a young servant), the verb first meant to summon someone through a hotel page boy calling the name (early 1900s); it then extended to loudspeakers and electronic pagers."
+          },
+          {
+            "term": "could you (do something)?",
+            "chinese": "能不能请你……？",
+            "ipa": "/ˈkʊd ju/",
+            "originalMeaning": "A polite way to ask someone to do something, softer than \"can you\"; here it is a request to a store employee.",
+            "synonyms": [
+              "would you",
+              "can you",
+              "would you mind"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Could you send me the file again? I can't find it.",
+              "Could you turn the music down a little?"
+            ],
+            "historicalEvolution": "\"Could\" is the past form of \"can\"; its use as a softened present-tense request is long established in English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/kʊd ju peɪdʒ ðə ˈoʊnɚ ʌv ðæt kɑr/",
-          "fastIpa": "/kʊdʒə peɪdʒ ðə ˈoʊnɚ ʌv ðæt kɑr/",
-          "carefulSpeakerGuide": "Could you PAGE the OWner of that CAR?",
+          "slowIpa": "/ˈkʊd ju ˈpeɪdʒ ði ˈoʊnɚ əv ˈðæt ˈkɑr/",
+          "fastIpa": "/ˈkʊdʒə ˈpeɪdʒ ði ˈoʊnɚ əv ðæʔ ˈkɑr/",
+          "carefulSpeakerGuide": "Could you PAGE the OWN-er / of THAT CAR?",
           "fastSpeechFeatures": [
-            "'Could you' fuses to /kʊdʒə/ in fluent speech, the classic palatalized request opener."
+            "\"Could you\": /d/ + /j/ merge into [dʒ], [ˈkʊdʒə].",
+            "\"the owner\": \"the\" becomes [ði] before a vowel.",
+            "\"that car\": final /t/ is glottalized before /k/, [ðæʔ ˈkɑr]."
           ],
-          "intonationAndChunking": "Could you PAGE / the owner of that CAR ↗? — a polite rise keeps it a request, not a demand.",
-          "keyDifference": "Careful speech separates 'could you'; fluent speech welds them into /kʊdʒə/, so 'page' arrives as the first full word."
+          "intonationAndChunking": "Could you PAGE the owner / of that CAR? ↗ — two groups; rising yes-no question, focus on \"page\" and \"car.\"",
+          "keyDifference": "Careful speech separates \"could\" and \"you\"; fluent speech merges them into \"COOD-juh\" and glottalizes the /t/ of \"that.\""
         },
-        "naturalSpeechIpa": "/kʊdʒə peɪdʒ ðə ˈoʊnɚ ʌv ðæt kɑr/",
         "grammar": {
-          "structure": "A polite-request question: modal 'Could' + subject 'you' + verb 'page' + object 'the owner of that car'.",
+          "structure": "Yes-no question: modal \"Could\" + subject \"you\" + verb \"page\" + object \"the owner\" + postmodifier \"of that car.\"",
           "points": [
             {
-              "label": "Verb 'page' with a human object",
-              "excerpt": "page the owner of that car",
-              "explanation": "The object of 'page' is the person being summoned; the car identifies which owner through the 'of that car' phrase — she does not know his name, so the car is his public identity."
+              "label": "Could for a polite request",
+              "excerpt": "Could you page",
+              "explanation": "\"Could\" is past in form but present in meaning here; it makes the request more polite than \"Can you.\""
+            },
+            {
+              "label": "Of-phrase postmodifier",
+              "excerpt": "the owner of that car",
+              "explanation": "The of-phrase identifies which owner; \"that car's owner\" is grammatical but less common in speech."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman in a light blue dress speaking urgently to a store clerk in a red shirt at a service counter, pointing toward the parking lot, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a supermarket customer service desk: a worried woman points through the front windows toward a parked car while asking a store employee, who reaches for a desk microphone; bright fluorescent store lighting mixed with daylight from the windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkʊdʒə ˈpeɪdʒ ði ˈoʊnɚ əv ðæʔ ˈkɑr/"
       }
     },
     {
       "id": "02",
       "text": "There's a dog inside, and he's panting heavily.",
       "speaker": "路人女",
-      "ipa": "/ðɛrz ə dɔɡ ɪnˈsaɪd, ən hiz ˈpæntɪŋ ˈhɛvəli/",
+      "ipa": "/ðɛrz ə ˈdɑɡ ɪnˈsaɪd | ən iz ˈpænɪŋ ˈhɛvəli/",
       "image": "rednote/live-lep107/02.webp",
       "sourcePanels": [
         2
       ],
       "focus": "panting heavily",
       "analysis": {
-        "translation": "里面有只狗，它正喘得很厉害。",
+        "translation": "车里有只狗，喘得特别厉害。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'panting heavily' is the precise American description of a dog in heat distress. The sentence packs the emergency into two quick clauses: the fact, then the symptom that makes it urgent.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; \"panting heavily\" is the standard description of a dog showing heat stress.",
           "evidence": [
-            "'Panting' is what dogs do; adding 'heavily' upgrades it from normal cooling to a distress sign.",
-            "Presenting the symptom right after the fact is how Americans make a report actionable."
+            "\"pant\" is the exact verb for a dog's fast, open-mouthed breathing to cool down.",
+            "\"heavily\" is the usual intensifier with \"pant\" or \"breathe.\"",
+            "\"There's a dog inside\" uses existential \"there\" to introduce new information, the normal choice."
           ]
         },
         "terms": [
           {
-            "term": "panting heavily",
-            "chinese": "大口喘气、喘得很厉害",
-            "ipa": "/ˈpæntɪŋ ˈhɛvəli/",
-            "originalMeaning": "Breathing fast with the mouth open and tongue out, hard. Dogs pant to cool down, but heavy panting in a hot car is a recognized warning sign of heatstroke.",
+            "term": "pant heavily",
+            "chinese": "喘得厉害；大口喘气",
+            "ipa": "/ˈpænt ˈhɛvəli/",
+            "originalMeaning": "Breathe fast and hard with the mouth open, from heat, effort or excitement; in dogs, heavy panting can signal overheating. Here it is a warning sign.",
             "synonyms": [
-              "breathing hard",
-              "gasping"
+              "breathe hard",
+              "gasp",
+              "huff and puff"
             ],
             "antonyms": [
-              "breathing normally",
-              "sleeping calmly"
+              "breathe easily",
+              "breathe normally"
             ],
             "examples": [
-              "There's a dog inside, and he's panting heavily.",
-              "The puppy was panting heavily after the run."
+              "After the hike, the dog flopped down in the shade, panting heavily.",
+              "I was panting heavily by the time I got to the fifth floor."
             ],
-            "historicalEvolution": "'Pant' is imitative, from Old French pantaisier, 'to be out of breath'; the word has sounded like the act since the 14th century."
+            "historicalEvolution": "\"Pant\" comes from Old French \"pantaisier\" (to gasp, be agitated), recorded in English from the 1400s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðɛrz ə dɔɡ ɪnˈsaɪd, ənd hiz ˈpæntɪŋ ˈhɛvəli/",
-          "fastIpa": "/ðɛrz ə dɔɡ ɪnˈsaɪd, ən hiz ˈpæntɪŋ ˈhɛvəli/",
-          "carefulSpeakerGuide": "There's a DOG inSIDE, / and he's PANTing HEAVily.",
+          "slowIpa": "/ðɛrz ə ˈdɑɡ ɪnˈsaɪd | ænd hiz ˈpæntɪŋ ˈhɛvəli/",
+          "fastIpa": "/ðɛrz ə ˈdɑɡ ɪnˈsaɪd | ən iz ˈpænɪŋ ˈhɛvəli/",
+          "carefulSpeakerGuide": "There's a DOG in-SIDE / and he's PANT-ing HEAV-i-ly.",
           "fastSpeechFeatures": [
-            "'And' reduces to /ən/; the emergency beats are 'inside', 'panting', 'heavily'."
+            "\"There's a\": links as [ðɛrzə].",
+            "\"and he's\": \"and\" weakens to [ən] and the /h/ drops, [ən iz].",
+            "\"panting\": the /t/ after /n/ often drops in American speech, [ˈpænɪŋ]."
           ],
-          "intonationAndChunking": "There's a dog inSIDE ↗, / and he's PANTing HEAVily ↘ — fact, then the alarming detail.",
-          "keyDifference": "Fluent delivery lightens the connectors so the two facts hit in quick succession."
+          "intonationAndChunking": "There's a DOG inside ↗ / and he's panting HEAVILY. ↘ — two groups; focus on \"dog\" and then \"heavily.\"",
+          "keyDifference": "Careful speech keeps the /t/ in \"panting\" and the /h/ in \"he's\"; fluent American speech says \"PAN-ing\" and \"an-iz.\""
         },
-        "naturalSpeechIpa": "/ðɛrz ə dɔɡ ɪnˈsaɪd, ən hiz ˈpæntɪŋ ˈhɛvəli/",
         "grammar": {
-          "structure": "Two coordinated clauses: existential 'There's a dog inside' and present-progressive 'he's panting heavily'.",
+          "structure": "Two coordinated clauses: existential \"There's a dog inside\" + \"and\" + present progressive \"he's panting heavily.\"",
           "points": [
             {
-              "label": "Existential 'there' for a discovered fact",
+              "label": "Existential there",
               "excerpt": "There's a dog inside",
-              "explanation": "'There's' introduces something the listener does not yet know exists — the natural way to report a discovery, where 'A dog is inside' would sound like correcting a known fact."
+              "explanation": "Introduces something new to the listener; \"A dog is inside\" is grammatical but sounds unnatural in speech."
+            },
+            {
+              "label": "Present progressive + manner adverb",
+              "excerpt": "he's panting heavily",
+              "explanation": "The progressive shows the panting is happening now; \"heavily\" describes its intensity."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a dog visible through a car window in a sunny parking lot, panting hard with its tongue out, a worried woman looking in, medium shot, harsh midday light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 close-up through a car's side window in a sunny parking lot: a large dog inside pants hard with its tongue out, the glass slightly fogged, a woman's worried face reflected faintly; harsh midday sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðɛrz ə ˈdɑɡ ɪnˈsaɪd | ən iz ˈpænɪŋ ˈhɛvəli/"
       }
     },
     {
       "id": "03",
       "text": "I'm calling animal control.",
       "speaker": "路人女",
-      "ipa": "/aɪm ˈkɔlɪŋ ˈænəməl kənˈtroʊl/",
+      "ipa": "/aɪm ˈkɔlɪn ˈænəml̩ kənˈtroʊl/",
       "image": "rednote/live-lep107/03.webp",
       "sourcePanels": [
         3
       ],
       "focus": "animal control",
       "analysis": {
-        "translation": "我正在联系动物管理部门。",
+        "translation": "我要打电话给动物管理部门了。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — 'animal control' is the exact American institution: the municipal office that handles stray, dangerous, or endangered animals. Announcing 'I'm calling animal control' is both a plan and a warning that officials are about to be involved.",
+          "explanation": "Yes — natural and characteristically American: \"animal control\" is the US name for the local government agency that handles stray, dangerous or endangered animals.",
           "evidence": [
-            "Every US city and county has an animal control office; the term needs no explanation to an American listener.",
-            "The present progressive announces an action already underway, which raises the stakes for the absent owner."
+            "\"animal control\" is the standard American term; in the UK people would call the RSPCA or the council's dog warden.",
+            "\"I'm calling\" uses the present progressive for an action being done right now or about to be done, typical of a threat or warning.",
+            "No article is used: Americans say \"call animal control,\" like \"call 911.\""
           ]
         },
         "terms": [
@@ -165,1094 +197,1282 @@
             "term": "animal control",
             "chinese": "动物管理部门",
             "ipa": "/ˈænəməl kənˈtroʊl/",
-            "originalMeaning": "The local government service responsible for animal welfare and public safety involving animals — the office you call for a dog locked in a hot car, a stray, or a bite.",
+            "originalMeaning": "In the US, the local government service that deals with stray, dangerous, neglected or endangered animals; here she reports a dog left in a hot car.",
             "synonyms": [
               "animal services",
-              "the humane society (private counterpart)"
+              "the humane society"
             ],
-            "antonyms": [
-              "the fire department",
-              "a veterinarian's office"
-            ],
+            "antonyms": [],
             "examples": [
-              "I'm calling animal control.",
-              "Animal control took the stray to the shelter."
+              "A neighbor called animal control about the dog barking all night.",
+              "Animal control picked up a loose horse on the highway this morning."
             ],
-            "historicalEvolution": "A compound of 'animal' and 'control' in its 'regulation, management' sense; US municipalities formalized such offices in the 20th century as cities took over the older dogcatcher's role."
+            "historicalEvolution": "American municipal \"dog pounds\" were increasingly renamed \"animal control\" agencies in the mid-to-late twentieth century."
+          },
+          {
+            "term": "I'm calling (someone)",
+            "chinese": "我这就打电话给……",
+            "ipa": "/aɪm ˈkɔlɪŋ/",
+            "originalMeaning": "Present progressive used for an action you are starting right now or have firmly decided on, often as a warning; here she is about to phone the agency.",
+            "synonyms": [
+              "I'm going to call",
+              "I'm reporting this to"
+            ],
+            "antonyms": [],
+            "examples": [
+              "If that music doesn't stop, I'm calling the landlord.",
+              "I'm calling Mom — she'll know what to do."
+            ],
+            "historicalEvolution": "\"Call\" in the sense of telephoning someone dates from the late 1800s, after the telephone was invented."
           }
         ],
         "pronunciation": {
           "slowIpa": "/aɪm ˈkɔlɪŋ ˈænəməl kənˈtroʊl/",
-          "fastIpa": "/aɪm ˈkɔlɪŋ ˈænəməl kənˈtroʊl/",
-          "carefulSpeakerGuide": "I'm CALLing Animal conTROL.",
+          "fastIpa": "/aɪm ˈkɔlɪn ˈænəml̩ kənˈtroʊl/",
+          "carefulSpeakerGuide": "I'm CALL-ing AN-i-mal con-TROL.",
           "fastSpeechFeatures": [
-            "The four-beat rhythm — CALL-ing AN-i-mal con-TROL — gives the announcement official weight."
+            "\"calling\": ending often [ɪn].",
+            "\"animal\": last syllable becomes a syllabic L, [ˈænəml̩].",
+            "\"control\": stress on the second syllable, [kənˈtroʊl]."
           ],
-          "intonationAndChunking": "I'm calling Animal conTROL ↘ — stated as a decision already made.",
-          "keyDifference": "Careful and fluent delivery are close; firmness comes from the even, declarative fall."
+          "intonationAndChunking": "I'm CALLING animal conTROL. ↘ — one group; focus on \"animal control.\"",
+          "keyDifference": "Careful speech says \"AN-i-mal\" with three clear syllables; fluent speech reduces it to \"AN-mul\" and keeps a firm falling tone."
         },
-        "naturalSpeechIpa": "/aɪm ˈkɔlɪŋ ˈænəməl kənˈtroʊl/",
         "grammar": {
-          "structure": "A present-progressive statement: 'I'm calling' + institutional noun phrase 'animal control' as object.",
+          "structure": "Single clause: subject \"I\" + contracted \"am\" + present participle \"calling\" + object \"animal control.\"",
           "points": [
             {
-              "label": "Progressive as announcement of intent",
-              "excerpt": "I'm calling animal control",
-              "explanation": "The progressive here is not describing dialing in progress so much as declaring a course of action — a common spoken use that makes the threat of official involvement immediate."
+              "label": "Present progressive for an immediate or decided action",
+              "excerpt": "I'm calling",
+              "explanation": "Announces an action already in motion or just decided; \"I'll call\" sounds like an offer, and \"I'm going to call\" sounds less immediate."
+            },
+            {
+              "label": "Zero article with an agency name",
+              "excerpt": "animal control",
+              "explanation": "Like \"call 911\" or \"call security,\" no article is used before the agency's name."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a determined woman holding a phone to her ear beside a parked car with a dog inside, parking lot in bright sun, medium shot, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a sunny parking lot: a determined woman holds a phone to her ear while standing beside a parked car, glancing at a dog behind the window; heat shimmer above the asphalt, bright midday sun. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪm ˈkɔlɪn ˈænəml̩ kənˈtroʊl/"
       }
     },
     {
       "id": "04",
       "text": "Why are you making a scene?",
       "speaker": "车主",
-      "ipa": "/waɪ ɚ jə ˈmeɪkɪŋ ə sin/",
+      "ipa": "/ˈwaɪ ɚ jə ˈmeɪkɪn ə ˈsin/",
       "image": "rednote/live-lep107/04.webp",
       "sourcePanels": [
         4
       ],
       "focus": "making a scene",
       "analysis": {
-        "translation": "你干嘛把事情闹这么大？",
+        "translation": "你闹什么闹啊？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'making a scene' is the classic American accusation of public overreaction. The owner reframes her rescue effort as embarrassing theater, which is exactly the counterattack this phrase is used for.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; \"make a scene\" is the standard idiom for causing a loud, embarrassing public fuss.",
           "evidence": [
-            "A 'scene' in this idiom is a public display of emotion, not a movie scene.",
-            "The question form pretends to ask a reason while really delivering a rebuke."
+            "\"make a scene\" is a fixed idiom; \"cause a scene\" is an equally common variant.",
+            "\"Why are you ...?\" with the progressive turns the question into an accusation about what the person is doing right now.",
+            "The idiom is typically used by someone who feels embarrassed, as the car owner does here."
           ]
         },
         "terms": [
           {
             "term": "make a scene",
-            "chinese": "把事情闹大、当众大吵大闹",
-            "ipa": "/meɪk ə sin/",
-            "originalMeaning": "To create a public disturbance or embarrassing spectacle. Accusing someone of making a scene attacks their manner, not their facts — it says 'you are overreacting in front of people'.",
+            "chinese": "当众闹事；大吵大闹",
+            "ipa": "/ˈmeɪk ə ˈsin/",
+            "originalMeaning": "Cause a loud, emotional, embarrassing disturbance in public; here the owner accuses the woman of overreacting in front of others.",
             "synonyms": [
               "cause a scene",
               "make a fuss",
-              "make a spectacle of yourself"
+              "kick up a fuss"
             ],
             "antonyms": [
-              "keep it down",
-              "handle it quietly"
+              "keep it low-key",
+              "stay calm"
             ],
             "examples": [
-              "Why are you making a scene?",
-              "Please don't make a scene in the restaurant."
+              "Please don't make a scene — let's just talk about it at home.",
+              "He made a scene at the airport when they lost his luggage."
             ],
-            "historicalEvolution": "'Scene' came from Greek skēnē, 'stage', through Latin and French; the idiom 'make a scene' — staging your feelings in public — dates to the 19th century, when theater metaphors flooded everyday speech."
+            "historicalEvolution": "From the theatrical sense of \"scene\" (a dramatic episode); \"make a scene\" for a public display of emotion is recorded from the 1700s–1800s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/waɪ ɑr ju ˈmeɪkɪŋ ə sin/",
-          "fastIpa": "/waɪ ɚ jə ˈmeɪkɪŋ ə sin/",
-          "carefulSpeakerGuide": "WHY are you MAKing a SCENE?",
+          "slowIpa": "/ˈwaɪ ɑr ju ˈmeɪkɪŋ ə ˈsin/",
+          "fastIpa": "/ˈwaɪ ɚ jə ˈmeɪkɪn ə ˈsin/",
+          "carefulSpeakerGuide": "WHY are you MAK-ing a SCENE?",
           "fastSpeechFeatures": [
-            "'Are you' compresses to /ɚ jə/ in the run-up to 'making'."
+            "\"are you\": both words reduce, [ɚ jə].",
+            "\"making a\": [ˈmeɪkɪn ə], with the ending [ɪn] linking into \"a.\""
           ],
-          "intonationAndChunking": "WHY are you making a SCENE ↗? — the rise sounds incredulous rather than curious.",
-          "keyDifference": "Fluent delivery throws the weight onto 'scene'; the question is an accusation wearing a question's clothes."
+          "intonationAndChunking": "WHY are you making a SCENE? ↘ — one group; wh-question with falling tone, focus on \"scene.\"",
+          "keyDifference": "Careful speech says \"are you\" fully; fluent, annoyed speech becomes \"WHY-er-yuh MAKE-in-a SCENE.\""
         },
-        "naturalSpeechIpa": "/waɪ ɚ jə ˈmeɪkɪŋ ə sin/",
         "grammar": {
-          "structure": "A present-progressive wh-question: 'Why are you making a scene', with 'a scene' as the idiomatic object of 'make'.",
+          "structure": "Wh-question: \"Why\" + auxiliary \"are\" + subject \"you\" + present participle \"making\" + object \"a scene.\"",
           "points": [
             {
-              "label": "Rhetorical why-question",
-              "excerpt": "Why are you making a scene",
-              "explanation": "The speaker does not want an explanation; the question form delivers a judgment. English routinely uses 'Why are you...?' as a rebuke format."
+              "label": "Wh-question with present progressive",
+              "excerpt": "Why are you making",
+              "explanation": "The progressive targets what the person is doing at this moment; with \"why\" it works as a complaint rather than a real request for information."
+            },
+            {
+              "label": "Fixed expression",
+              "excerpt": "making a scene",
+              "explanation": "The idiom keeps the article \"a\" and the verb \"make\"; \"doing a scene\" would be wrong."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of an annoyed car owner in a white polo shirt confronting a woman in a parking lot, gesturing at the small crowd of attention, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a parking lot: a man carrying a shopping bag hurries up to his car and confronts a woman standing by it with her phone, his arms spread in an annoyed gesture; a few onlookers glance over; harsh midday sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwaɪ ɚ jə ˈmeɪkɪn ə ˈsin/"
       }
     },
     {
       "id": "05",
       "text": "I was only gone five minutes.",
       "speaker": "车主",
-      "ipa": "/aɪ wəz ˈoʊnli ɡɔn faɪv ˈmɪnəts/",
+      "ipa": "/aɪ wəz ˈoʊnli ˈɡɑn ˈfaɪv ˈmɪnəts/",
       "image": "rednote/live-lep107/05.webp",
       "sourcePanels": [
         5
       ],
       "focus": "only gone five minutes",
       "analysis": {
-        "translation": "我才离开五分钟。",
+        "translation": "我就走开了五分钟而已。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'I was only gone five minutes' is the standard American defense of a short absence. 'Gone' measures the time away from the car, and 'only' shrinks the five minutes into nothing.",
+          "status": "shared",
+          "explanation": "Yes — natural, casual everywhere; \"be gone (for) + time\" without \"for\" is common in speech and is a typical excuse.",
           "evidence": [
-            "This exact sentence pattern — 'I was only gone...' — is the reflexive reply to any accusation about leaving something or someone.",
-            "Americans routinely underestimate the danger window; five minutes in a hot car is in fact long enough to matter, which the scene goes on to prove."
+            "\"gone\" as an adjective means away or absent.",
+            "Dropping \"for\" before a duration (\"gone five minutes\") is normal in casual American speech.",
+            "\"only\" minimizes the time, a standard way of excusing oneself."
           ]
         },
         "terms": [
           {
-            "term": "gone",
-            "chinese": "离开（了一段时间）",
-            "ipa": "/ɡɔn/",
-            "originalMeaning": "Absent, away from the place. In 'I was gone five minutes', 'gone' is an adjective-like state and the time phrase measures how long the absence lasted.",
+            "term": "be gone (for) + time",
+            "chinese": "离开了（多长时间）",
+            "ipa": "/bi ˈɡɔn/",
+            "originalMeaning": "Be away or absent for a period; here he says he was away from the car only briefly.",
             "synonyms": [
-              "away",
-              "out",
-              "stepped away"
+              "be away",
+              "step away"
             ],
             "antonyms": [
-              "here",
-              "present",
-              "back"
+              "be back",
+              "be here"
             ],
             "examples": [
-              "I was only gone five minutes.",
-              "She was gone all afternoon."
+              "I was gone for two weeks and my plants all died.",
+              "How long were you gone? The pizza's already cold."
             ],
-            "historicalEvolution": "'Gone' is the old past participle of 'go' (Old English gān) that split off to live as an adjective of absence; the duration use — 'gone five minutes' — is a spoken staple."
+            "historicalEvolution": "\"Gone\" is the past participle of \"go\"; its use with \"be\" to mean \"away, departed\" is long established in English."
+          },
+          {
+            "term": "only (minimizing)",
+            "chinese": "只；才",
+            "ipa": "/ˈoʊnli/",
+            "originalMeaning": "No more than; used to make an amount seem small, often as an excuse; here it downplays the five minutes.",
+            "synonyms": [
+              "just",
+              "merely"
+            ],
+            "antonyms": [
+              "a whole",
+              "as much as"
+            ],
+            "examples": [
+              "It's only a scratch — you don't need a bandage.",
+              "I only had one drink, I swear."
+            ],
+            "historicalEvolution": "From Old English \"ānlic\" (unique, solitary), from \"ān\" (one)."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ wəz ˈoʊnli ɡɔn faɪv ˈmɪnəts/",
-          "fastIpa": "/aɪ wəz ˈoʊnli ɡɔn faɪv ˈmɪnəts/",
-          "carefulSpeakerGuide": "I was ONly GONE FIVE MINutes.",
+          "slowIpa": "/aɪ wʌz ˈoʊnli ˈɡɔn ˈfaɪv ˈmɪnɪts/",
+          "fastIpa": "/aɪ wəz ˈoʊnli ˈɡɑn ˈfaɪv ˈmɪnəts/",
+          "carefulSpeakerGuide": "I was ON-ly GONE / FIVE MIN-utes.",
           "fastSpeechFeatures": [
-            "The two numbers-adjacent beats — gone, five minutes — carry the whole defense."
+            "\"was\": weak form [wəz].",
+            "\"gone\": many Americans say [ɡɑn] with the cot-caught merger.",
+            "\"minutes\": second vowel reduced, [ˈmɪnəts]; the /t/ may be unreleased."
           ],
-          "intonationAndChunking": "I was only gone FIVE minutes ↘ — the fall insists the time was trivial.",
-          "keyDifference": "Careful and fluent forms barely differ; the minimizing work is done by 'only'."
+          "intonationAndChunking": "I was ONLY gone / FIVE minutes. ↘ — two groups; focus on \"only\" and \"five.\"",
+          "keyDifference": "Careful speech says \"was\" fully; fluent defensive speech weakens it and puts heavy stress on \"ONLY\" and \"FIVE.\""
         },
-        "naturalSpeechIpa": "/aɪ wəz ˈoʊnli ɡɔn faɪv ˈmɪnəts/",
         "grammar": {
-          "structure": "A past-tense statement: subject 'I' + 'was' + adjective 'gone' + duration phrase 'five minutes', with focus adverb 'only'.",
+          "structure": "Single clause: subject \"I\" + past \"was\" + adverb \"only\" + adjective \"gone\" + duration phrase \"five minutes.\"",
           "points": [
             {
-              "label": "Duration phrase after 'gone'",
+              "label": "Duration without for",
               "excerpt": "gone five minutes",
-              "explanation": "English measures an absence by placing the duration directly after 'gone' — 'gone an hour', 'gone five minutes' — with no preposition needed."
+              "explanation": "In casual speech, \"for\" before a length of time is often dropped after \"be gone\"; \"gone for five minutes\" is the fuller form."
+            },
+            {
+              "label": "Adjectival gone",
+              "excerpt": "was only gone",
+              "explanation": "\"was gone\" describes a state (being absent), not an action; \"I only went for five minutes\" would focus on leaving."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a car owner holding up five fingers in self-defense beside his car in a sunny parking lot, a woman facing him skeptically, medium shot, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium close-up in a parking lot: a man holding a shopping bag and car keys raises his free hand defensively, insisting he was away briefly, while a woman stands near his car; harsh midday sun on the asphalt. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ wəz ˈoʊnli ˈɡɑn ˈfaɪv ˈmɪnəts/"
       }
     },
     {
       "id": "06",
       "text": "I'm worried he's overheating.",
       "speaker": "路人女",
-      "ipa": "/aɪm ˈwɜrid hiz ˌoʊvɚˈhiɾɪŋ/",
+      "ipa": "/aɪm ˈwɚid iz ˌoʊvɚˈhiɾɪŋ/",
       "image": "rednote/live-lep107/06.webp",
       "sourcePanels": [
         6
       ],
       "focus": "overheating",
       "analysis": {
-        "translation": "我担心它已经过热了。",
+        "translation": "我怕它中暑了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'overheating' is the word American vets and hot-car campaigns use for a dog's dangerous rise in body temperature. 'I'm worried he's...' states her fear as a claim about the dog, not an attack on the owner.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; \"overheating\" is the everyday word for a pet getting dangerously hot, and \"I'm worried (that) ...\" is the normal way to voice concern.",
           "evidence": [
-            "Hot-car warnings from US animal organizations use 'overheat' as the headline verb.",
-            "Framing it as her worry keeps the door open for the owner to act rather than argue."
+            "\"overheat\" is used for people, pets and machines getting too hot.",
+            "\"I'm worried he's ...\" omits \"that,\" as conversation usually does.",
+            "Vets and owners would say \"heatstroke\" for the medical condition; \"overheating\" describes the process."
           ]
         },
         "terms": [
           {
-            "term": "overheating",
-            "chinese": "过热（中暑）",
-            "ipa": "/ˌoʊvɚˈhitɪŋ/",
-            "originalMeaning": "Becoming dangerously hot beyond the body's ability to cool down. For a dog in a closed car it is the first stage of heatstroke, a medical emergency.",
+            "term": "overheat",
+            "chinese": "过热；中暑",
+            "ipa": "/ˌoʊvɚˈhit/",
+            "originalMeaning": "Become too hot, to a dangerous or damaging degree; for animals and people, the first stage of heatstroke. Here it is said of the dog in the car.",
             "synonyms": [
-              "getting heatstroke",
-              "overheated"
+              "get too hot",
+              "suffer heatstroke"
             ],
             "antonyms": [
-              "cooling down",
-              "comfortable"
+              "cool down",
+              "stay cool"
             ],
             "examples": [
-              "I'm worried he's overheating.",
-              "Engines and dogs both overheat in summer traffic."
+              "My laptop keeps overheating when I play games on it.",
+              "Bring extra water so the kids don't overheat at the game."
             ],
-            "historicalEvolution": "A transparent compound: 'over-' (excessively) plus 'heat'; the word began with engines and furnaces and was extended to bodies, where the excess-heat sense is literal."
+            "historicalEvolution": "A compound of \"over-\" and \"heat\"; recorded from the 1600s for things, and later used for engines and bodies."
+          },
+          {
+            "term": "be worried (that) ...",
+            "chinese": "担心……",
+            "ipa": "/bi ˈwɚid/",
+            "originalMeaning": "Feel anxious that something bad may be happening or may happen; here she fears the dog is getting too hot.",
+            "synonyms": [
+              "be afraid",
+              "be concerned"
+            ],
+            "antonyms": [
+              "be relieved",
+              "be sure (that it's fine)"
+            ],
+            "examples": [
+              "I'm worried she didn't get my message.",
+              "He was worried the store would be closed by the time he got there."
+            ],
+            "historicalEvolution": "\"Worry\" first meant to strangle (Old English \"wyrgan\"); the sense of feeling anxious developed in the 1800s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm ˈwɜrid hiz ˌoʊvɚˈhitɪŋ/",
-          "fastIpa": "/aɪm ˈwɜrid hiz ˌoʊvɚˈhiɾɪŋ/",
-          "carefulSpeakerGuide": "I'm WORRied he's overHEATing.",
+          "slowIpa": "/aɪm ˈwɚid hiz ˌoʊvɚˈhitɪŋ/",
+          "fastIpa": "/aɪm ˈwɚid iz ˌoʊvɚˈhiɾɪŋ/",
+          "carefulSpeakerGuide": "I'm WOR-ried / he's o-ver-HEAT-ing.",
           "fastSpeechFeatures": [
-            "The final '-ing' of 'overheating' may flap the t in very fast speech, /ˌoʊvɚˈhiɾɪŋ/."
+            "\"worried he's\": the /h/ drops and \"he's\" links, [ˈwɚidiz].",
+            "\"overheating\": the /t/ flaps between vowels, [ˌoʊvɚˈhiɾɪŋ]."
           ],
-          "intonationAndChunking": "I'm WORRied / he's overHEATing ↘ — concern stated as fact-in-progress.",
-          "keyDifference": "Fluent delivery links 'worried he's' into one group, landing on 'overheating', the medical claim."
+          "intonationAndChunking": "I'm WORRIED / he's overHEATING. ↘ — two groups; focus on \"overheating.\"",
+          "keyDifference": "Careful speech keeps the /t/ in \"heating\"; fluent American speech flaps it to \"HEED-ing\" and drops the /h/ in \"he's.\""
         },
-        "naturalSpeechIpa": "/aɪm ˈwɜrid hiz ˌoʊvɚˈhiɾɪŋ/",
         "grammar": {
-          "structure": "A statement of concern: 'I'm worried' + content clause 'he's overheating' in the present progressive, with 'that' omitted.",
+          "structure": "Main clause \"I'm worried\" + content clause (that omitted) \"he's overheating.\"",
           "points": [
             {
-              "label": "Progressive for a developing condition",
+              "label": "Adjective + content clause with that omitted",
+              "excerpt": "I'm worried he's overheating",
+              "explanation": "\"that\" is dropped after \"worried,\" as is usual in conversation; the clause states what she fears."
+            },
+            {
+              "label": "Present progressive for a developing process",
               "excerpt": "he's overheating",
-              "explanation": "The progressive presents overheating as a process underway, not a finished state — which is precisely why acting now can still change the outcome."
+              "explanation": "The progressive shows a process underway right now, more urgent than \"he will overheat.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a worried woman peering through a car window at a dog panting inside, hand shading her eyes against the glare, parking lot, medium shot, harsh sunlight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 close-up of a woman's anxious face as she cups her hand against a car window to look at a panting dog inside; strong midday sun glaring off the car roof. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪm ˈwɚid iz ˌoʊvɚˈhiɾɪŋ/"
       }
     },
     {
       "id": "07",
       "text": "Please unlock the car so we can get him out.",
       "speaker": "路人女",
-      "ipa": "/pliz ʌnˈlɑk ðə kɑr soʊ wi kən ɡɛt ɪm aʊt/",
+      "ipa": "/ˈpliz ənˈlɑk ðə ˈkɑr | soʊ wi kən ˈɡɛɾɪm ˈaʊt/",
       "image": "rednote/live-lep107/07.webp",
       "sourcePanels": [
         7
       ],
       "focus": "unlock the car",
       "analysis": {
-        "translation": "请先把车解锁，我们把它带出来。",
+        "translation": "请把车门打开，好让我们把它弄出来。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a practical, well-formed American request: the action ('unlock the car') plus the shared purpose ('so we can get him out'). Including the owner in 'we' turns an order into teamwork.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; \"unlock the car\" and \"get him out\" are the everyday words, and \"so we can\" is the normal spoken purpose clause.",
           "evidence": [
-            "'So we can...' is the standard way to attach a reason that recruits the listener.",
-            "'Get him out' is the plain phrasal verb for extracting someone from a confined space."
+            "\"unlock the car\" is the usual phrase; people say the car, not \"the car door.\"",
+            "\"so we can\" (without \"that\") is the standard conversational purpose clause.",
+            "\"get him out\" uses \"get\" for moving someone with some effort."
           ]
         },
         "terms": [
           {
-            "term": "unlock",
-            "chinese": "解锁、打开（车锁）",
-            "ipa": "/ʌnˈlɑk/",
-            "originalMeaning": "To open a lock, here the car's doors. The prefix 'un-' reverses the locking; with modern cars it usually means pressing the fob button.",
+            "term": "unlock the car",
+            "chinese": "把车门锁打开",
+            "ipa": "/ʌnˈlɑk ðə ˈkɑr/",
+            "originalMeaning": "Release the locks on a vehicle so its doors can open; here it lets them reach the dog.",
             "synonyms": [
-              "open",
-              "release the locks"
+              "open the car"
             ],
             "antonyms": [
-              "lock",
-              "secure"
+              "lock the car"
             ],
             "examples": [
-              "Please unlock the car so we can get him out.",
-              "I unlocked the door with the app."
+              "Can you unlock the car? My hands are full.",
+              "I unlocked the car with my phone because I forgot my keys."
             ],
-            "historicalEvolution": "'Unlock' is Old English unlūcan — 'un-' plus 'lock', the lock itself being Old English loc, 'a fastening, enclosure'; the word has meant reversing a fastening for a thousand years."
+            "historicalEvolution": "\"Unlock\" combines \"un-\" and \"lock\" and is recorded from the 1400s; the car sense is twentieth century."
           },
           {
-            "term": "get him out",
-            "chinese": "把它带出来、救出来",
-            "ipa": "/ɡɛt hɪm aʊt/",
-            "originalMeaning": "To extract someone from an enclosed or dangerous place. The causative 'get' plus 'out' focuses on the result — the dog outside the car — not the method.",
+            "term": "get (someone) out",
+            "chinese": "把……弄出来",
+            "ipa": "/ˈɡɛt ... ˈaʊt/",
+            "originalMeaning": "Remove a person or animal from an enclosed place, often with effort; here, take the dog out of the car.",
             "synonyms": [
-              "get him out of there",
-              "free him",
-              "let him out"
+              "take out",
+              "pull out",
+              "rescue"
             ],
             "antonyms": [
-              "leave him in",
-              "lock him in"
+              "put in",
+              "leave in"
             ],
             "examples": [
-              "Open the door and get him out.",
-              "Firefighters got the cat out of the tree."
+              "Firefighters got everyone out of the building in minutes.",
+              "Can you get the baby out of the car seat while I grab the bags?"
             ],
-            "historicalEvolution": "The causative 'get + object + out' pattern is a core spoken construction; 'out' carries the rescue direction, from confinement to safety."
+            "historicalEvolution": "Causative \"get\" + object + particle developed in Middle and Early Modern English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/pliz ʌnˈlɑk ðə kɑr soʊ wi kən ɡɛt hɪm aʊt/",
-          "fastIpa": "/pliz ʌnˈlɑk ðə kɑr soʊ wi kən ɡɛt ɪm aʊt/",
-          "carefulSpeakerGuide": "Please unLOCK the CAR / so we can GET him OUT.",
+          "slowIpa": "/ˈpliz ʌnˈlɑk ðə ˈkɑr | soʊ wi kæn ˈɡɛt hɪm ˈaʊt/",
+          "fastIpa": "/ˈpliz ənˈlɑk ðə ˈkɑr | soʊ wi kən ˈɡɛɾɪm ˈaʊt/",
+          "carefulSpeakerGuide": "PLEASE un-LOCK the CAR / so we can GET him OUT.",
           "fastSpeechFeatures": [
-            "'Him' reduces to /ɪm/, and 'can' weakens to /kən/ inside the purpose clause."
+            "\"can\": weak form [kən].",
+            "\"get him\": the /h/ drops and the /t/ flaps, [ˈɡɛɾɪm].",
+            "\"him out\": links into \"OUT,\" [ˈɡɛɾɪˈmaʊt]."
           ],
-          "intonationAndChunking": "Please unLOCK the car ↗ / so we can get him OUT ↘ — request, then shared goal.",
-          "keyDifference": "Fluent delivery keeps 'unlock' and 'out' as the two action beats; everything else is scaffolding."
+          "intonationAndChunking": "Please unLOCK the car ↘ / so we can get him OUT. ↘ — two groups; focus on \"unlock\" and \"out.\"",
+          "keyDifference": "Careful speech says \"get him out\" as three words; fluent speech runs it into \"GED-im-OUT\" with weak \"can.\""
         },
-        "naturalSpeechIpa": "/pliz ʌnˈlɑk ðə kɑr soʊ wi kən ɡɛt ɪm aʊt/",
         "grammar": {
-          "structure": "An imperative 'Please unlock the car' plus a purpose clause 'so we can get him out'.",
+          "structure": "Polite imperative \"Please unlock the car\" + purpose clause \"so we can get him out.\"",
           "points": [
             {
-              "label": "Purpose clause with 'so + can'",
+              "label": "Imperative with please",
+              "excerpt": "Please unlock the car",
+              "explanation": "\"Please\" at the start softens a direct command into an urgent request."
+            },
+            {
+              "label": "Purpose clause with so + can",
               "excerpt": "so we can get him out",
-              "explanation": "'So (that) we can' states the goal that justifies the request; choosing 'we' over 'I' makes the rescue a joint project and lowers the owner's resistance."
+              "explanation": "\"so\" (short for \"so that\") + \"can\" states the purpose; \"to get him out\" would also work but loses the explicit \"we.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman pointing at a car door lock while the owner fumbles for his key fob, a dog waiting inside the car, parking lot, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a parking lot: a woman gestures urgently at the driver's door of a car with a panting dog inside, while the owner holds his key fob, hesitating; bright, hot midday light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpliz ənˈlɑk ðə ˈkɑr | soʊ wi kən ˈɡɛɾɪm ˈaʊt/"
       }
     },
     {
       "id": "08",
       "text": "I left the window open.",
       "speaker": "车主",
-      "ipa": "/aɪ lɛf ðə ˈwɪndoʊ ˈoʊpən/",
+      "ipa": "/aɪ ˈlɛf ðə ˈwɪndoʊ ˈoʊpən/",
       "image": "rednote/live-lep107/08.webp",
       "sourcePanels": [
         8
       ],
       "focus": "left the window open",
       "analysis": {
-        "translation": "我让车窗开着呢。",
+        "translation": "我留了窗缝的。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'I left the window open' uses the everyday 'leave + object + adjective' pattern: he arranged for the window to stay in an open state. It is his main factual defense, and the next line dismantles it.",
+          "status": "shared",
+          "explanation": "Yes — grammatical and natural everywhere, though for a window open only a little (as the next line shows), Americans would more precisely say \"I left the window cracked\" or \"I cracked the window.\"",
           "evidence": [
-            "'Left' here is not 'departed' — it is 'allowed to remain', a sense learners often miss.",
-            "The defense relies on ventilation that hot-car research has shown to be nearly useless, which the scene knows."
+            "\"leave (something) open\" is the standard pattern for keeping something in an open state.",
+            "\"open\" alone suggests the window was fully down, which overstates what the owner did.",
+            "\"I cracked the window\" or \"I left the window cracked\" is the more precise everyday American choice."
           ]
         },
         "terms": [
           {
-            "term": "leave the window open",
-            "chinese": "让车窗开着",
-            "ipa": "/liv ðə ˈwɪndoʊ ˈoʊpən/",
-            "originalMeaning": "To keep or allow the window to remain in an open state. 'Leave' plus an adjective describes a state deliberately maintained, not an action of opening.",
+            "term": "leave (something) open",
+            "chinese": "让……开着",
+            "ipa": "/ˈliv ... ˈoʊpən/",
+            "originalMeaning": "Allow something to stay open rather than closing it; here the owner claims the open window kept the dog safe.",
             "synonyms": [
-              "kept the window open",
-              "had the window open"
+              "keep open",
+              "leave cracked"
             ],
             "antonyms": [
-              "closed the window",
-              "rolled the window up"
+              "close",
+              "shut"
             ],
             "examples": [
-              "I left the window open.",
-              "Don't leave the door open — the dog will get out."
+              "Who left the fridge open all night?",
+              "I always leave my office door open so people can drop by."
             ],
-            "historicalEvolution": "'Leave' in the 'allow to remain' sense is Old English lǣfan, 'to let remain', a causative cousin of 'belave'; the state-keeping pattern 'leave + object + adjective' is centuries old."
+            "historicalEvolution": "\"Leave\" is Old English \"lǣfan\" (to allow to remain); \"leave + object + adjective\" is a long-standing pattern."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ lɛft ðə ˈwɪndoʊ ˈoʊpən/",
-          "fastIpa": "/aɪ lɛf ðə ˈwɪndoʊ ˈoʊpən/",
-          "carefulSpeakerGuide": "I LEFT the WINdow Open.",
+          "slowIpa": "/aɪ ˈlɛft ðə ˈwɪndoʊ ˈoʊpən/",
+          "fastIpa": "/aɪ ˈlɛf ðə ˈwɪndoʊ ˈoʊpən/",
+          "carefulSpeakerGuide": "I LEFT the WIN-dow O-pen.",
           "fastSpeechFeatures": [
-            "'Left the' can clip to /lɛf ðə/ as the /t/ drops before the consonant."
+            "\"left the\": /t/ drops between /f/ and /ð/, [ˈlɛf ðə].",
+            "\"window open\": the vowels link with a glide, [ˈwɪndoʊwˈoʊpən]."
           ],
-          "intonationAndChunking": "I LEFT the window Open ↘ — stated as a settled, sufficient fact.",
-          "keyDifference": "Fluent delivery trims 'left' so 'window open' — the claimed safeguard — carries the sentence."
+          "intonationAndChunking": "I LEFT the window OPEN. ↘ — one group; defensive focus on \"open.\"",
+          "keyDifference": "Careful speech releases the /t/ of \"left\"; fluent speech drops it and glides \"window\" straight into \"open.\""
         },
-        "naturalSpeechIpa": "/aɪ lɛf ðə ˈwɪndoʊ ˈoʊpən/",
         "grammar": {
-          "structure": "A past-tense statement in the 'leave + object + complement' pattern: 'I left the window open'.",
+          "structure": "Single clause: subject \"I\" + past \"left\" + object \"the window\" + object complement \"open.\"",
           "points": [
             {
-              "label": "'Leave + object + adjective' state pattern",
+              "label": "Verb + object + adjective complement",
               "excerpt": "left the window open",
-              "explanation": "'Open' is an object complement describing the window's resulting state; the pattern reports what condition he left things in, which is why it works as a defense about arrangements, not actions."
+              "explanation": "\"open\" describes the state the window stayed in; \"left open the window\" is not used."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a car owner gesturing at his car's slightly lowered window in a sunny parking lot, presenting it as sufficient ventilation, medium shot, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a parking lot: a man points defensively at a car window that is lowered just a couple of inches, a panting dog visible behind the glass, while a woman shakes her head; harsh midday sun. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈlɛf ðə ˈwɪndoʊ ˈoʊpən/"
       }
     },
     {
       "id": "09",
       "text": "It's not your dog!",
       "speaker": "车主",
-      "ipa": "/ɪts nɑt jɚ dɔɡ/",
+      "ipa": "/ɪts ˈnɑtʃɚ ˈdɑɡ/",
       "image": "rednote/live-lep107/09.webp",
       "sourcePanels": [
         9
       ],
       "focus": "not your dog",
       "analysis": {
-        "translation": "这又不是你的狗！",
+        "translation": "又不是你的狗！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'It's not your dog!' is the blunt American boundary claim: ownership invoked to end an outsider's involvement. It is rude in a way both speakers understand, which is why the scene treats it as an escalation.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere as an angry retort meaning \"this is none of your business.\"",
           "evidence": [
-            "The exclamation turns a fact into a dismissal: your concern is illegitimate.",
-            "In American terms it is the 'mind your own business' move, stated through property."
+            "\"It's not your dog!\" uses dummy \"it\" to point at the situation; \"He's not your dog!\" is also common when the owner thinks of the pet as \"he.\"",
+            "The line functions like \"Mind your own business,\" a standard defensive move.",
+            "\"It's not\" rather than \"It isn't\" is the typical emphatic spoken choice."
           ]
         },
         "terms": [
           {
-            "term": "It's not your dog",
-            "chinese": "这不是你的狗（不关你的事）",
-            "ipa": "/ɪts nɑt jɔr dɔɡ/",
-            "originalMeaning": "An ownership-based dismissal. Literally it states whose dog it is; functionally it says the other person has no standing to interfere — the fight's most aggressive line so far.",
+            "term": "It's not your (something)",
+            "chinese": "又不是你的……",
+            "ipa": "/ɪts ˈnɑt jʊr/",
+            "originalMeaning": "A retort that denies someone the right to interfere because the thing doesn't belong to them; here it tells the woman to back off.",
             "synonyms": [
-              "He's my dog",
-              "This is none of your business"
+              "mind your own business",
+              "it's none of your business",
+              "stay out of it"
             ],
             "antonyms": [
-              "He's everyone's concern",
-              "Thanks for looking out for him"
+              "thanks for your concern"
             ],
             "examples": [
-              "'You can't just take him.' 'It's not your dog!'",
-              "It's not your dog, but animal cruelty is everyone's business."
+              "It's not your money, so stop telling me how to spend it.",
+              "It's not your decision — it's mine."
             ],
-            "historicalEvolution": "No idiom history to trace — the force comes from the possessive system itself: 'your' versus the understood 'my', ownership used as a conversational weapon."
+            "historicalEvolution": "A transparent everyday construction; the contracted \"it's not\" and \"it isn't\" both date from Early Modern English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪts nɑt jɔr dɔɡ/",
-          "fastIpa": "/ɪts nɑt jɚ dɔɡ/",
+          "slowIpa": "/ɪts ˈnɑt jʊr ˈdɑɡ/",
+          "fastIpa": "/ɪts ˈnɑtʃɚ ˈdɑɡ/",
           "carefulSpeakerGuide": "It's NOT YOUR DOG!",
           "fastSpeechFeatures": [
-            "'Your' weakens to /jɚ/, leaving 'not your dog' as three hammer beats."
+            "\"not your\": /t/ + /j/ merge into [tʃ], [ˈnɑtʃɚ].",
+            "\"dog\": General American [dɑɡ] or [dɔɡ], with heavy stress."
           ],
-          "intonationAndChunking": "It's not your DOG ↘! — a hard, final fall: discussion closed, by his lights.",
-          "keyDifference": "Fluent delivery only sharpens the contrast; the sentence is built from stress, not reduction."
+          "intonationAndChunking": "It's NOT YOUR dog! ↘ — one angry group; focus on \"not\" and \"your.\"",
+          "keyDifference": "Careful speech separates \"not\" and \"your\"; fluent angry speech fuses them into \"NOT-cher.\""
         },
-        "naturalSpeechIpa": "/ɪts nɑt jɚ dɔɡ/",
         "grammar": {
-          "structure": "A negative statement: 'It's' + negated possessive complement 'not your dog'.",
+          "structure": "Single clause: dummy subject \"It\" + contracted \"is\" + negator \"not\" + noun phrase \"your dog.\"",
           "points": [
             {
-              "label": "Negation placement in a possessive claim",
-              "excerpt": "It's not your dog",
-              "explanation": "The 'not' negates the whole identity claim — the dog's belonging-to-you — which is why the sentence denies her standing rather than describing the dog."
+              "label": "Contrastive stress on a possessive",
+              "excerpt": "your dog",
+              "explanation": "Stressing \"your\" implies \"it's mine,\" so she has no right to act; the meaning comes from stress, not word order."
+            },
+            {
+              "label": "It's not vs. it isn't",
+              "excerpt": "It's not",
+              "explanation": "Contracting \"is\" and keeping \"not\" full puts extra weight on the negation, which suits an angry retort."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a car owner jabbing a finger toward his own chest in a possessive outburst at a woman in a parking lot, his dog visible in the car behind him, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium close-up in a parking lot: a red-faced man jabs a finger toward his own chest and car, angrily confronting a calm but firm woman holding a phone; the car with a dog inside is visible behind them; harsh midday sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪts ˈnɑtʃɚ ˈdɑɡ/"
       }
     },
     {
       "id": "10",
       "text": "Having the window cracked doesn't make it safe.",
       "speaker": "路人女",
-      "ipa": "/ˈhævɪŋ ðə ˈwɪndoʊ krækt ˈdʌzənt meɪk ɪt seɪf/",
+      "ipa": "/ˈhævɪn ðə ˈwɪndoʊ ˈkrækt ˈdʌzn̩ ˈmeɪkɪt ˈseɪf/",
       "image": "rednote/live-lep107/10.webp",
       "sourcePanels": [
         10
       ],
       "focus": "window cracked",
       "analysis": {
-        "translation": "车窗开条缝，不代表这样就安全。",
+        "translation": "开条窗缝也不等于安全。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — this is the factual rebuttal, phrased the way American safety campaigns phrase it. 'Cracked' for a barely-open window is the precise everyday word, and 'doesn't make it safe' denies that the measure achieves its purpose.",
+          "explanation": "Yes — natural, and the bare adjective \"cracked\" for a window open just slightly is especially typical of American speech; British speakers more often say \"open a crack\" or \"slightly open.\"",
           "evidence": [
-            "US hot-car safety messaging says almost these words: cracking the window does not keep a car cool.",
-            "The gerund subject 'Having the window cracked' argues about the measure, not the man — a cooler tone than his last line."
+            "\"crack a window\" / \"have the window cracked\" means open it a little, very common in American English.",
+            "\"Having the window cracked\" is a gerund-phrase subject naming the situation.",
+            "\"doesn't make it safe\" uses \"make + object + adjective\" for causing a state; \"it\" refers to leaving the dog in the car."
           ]
         },
         "terms": [
           {
-            "term": "cracked",
-            "chinese": "开着一条缝的",
-            "ipa": "/krækt/",
-            "originalMeaning": "Opened very slightly, leaving a narrow gap. For windows and doors, 'cracked' means ajar by a small amount — here, the few centimeters he is relying on for ventilation.",
+            "term": "(have) the window cracked",
+            "chinese": "窗户开条缝",
+            "ipa": "/ðə ˈwɪndoʊ ˈkrækt/",
+            "originalMeaning": "With a window opened just slightly, a narrow gap; the literal \"crack\" means a narrow opening. Here it refers to the small gap the owner left.",
             "synonyms": [
+              "open a crack",
               "slightly open",
-              "ajar",
-              "open a crack"
+              "rolled down a little"
             ],
             "antonyms": [
-              "wide open",
-              "sealed shut"
+              "rolled up",
+              "shut tight"
             ],
             "examples": [
-              "Having the window cracked doesn't make it safe.",
-              "She left the door cracked so the cat could slip in."
+              "I always sleep with the window cracked, even in winter.",
+              "Crack a window — it's stuffy in here."
             ],
-            "historicalEvolution": "From 'crack', the narrow opening itself (Middle English crak, a split); the adjective for a window 'opened to a crack's width' is a natural 20th-century extension."
+            "historicalEvolution": "\"Crack\" (a narrow opening) is Old English; the verb \"crack\" meaning to open a door or window slightly is recorded from the early twentieth century, mainly in American English."
           },
           {
-            "term": "doesn't make it safe",
-            "chinese": "并不代表就安全了",
-            "ipa": "/ˈdʌzənt meɪk ɪt seɪf/",
-            "originalMeaning": "The measure fails to produce safety. 'Make it safe' is causative: the claim being denied is that the cracked window causes the car to be safe.",
+            "term": "make (something) safe",
+            "chinese": "使……安全",
+            "ipa": "/ˈmeɪk ... ˈseɪf/",
+            "originalMeaning": "Cause something to be safe; here it denies that a cracked window protects the dog.",
             "synonyms": [
-              "doesn't keep it safe",
-              "isn't enough to make it safe"
+              "render safe",
+              "keep (him) safe"
             ],
             "antonyms": [
-              "makes it safe",
-              "guarantees safety"
+              "make dangerous",
+              "put at risk"
             ],
             "examples": [
-              "A fan doesn't make it safe for a baby to sleep face-down.",
-              "Locking the gate doesn't make the pool safe for toddlers."
+              "A helmet doesn't make it safe to ride without looking.",
+              "We fenced the pool to make the backyard safe for the kids."
             ],
-            "historicalEvolution": "'Make' in the causative sense — causing a state — is Old English macian; the pattern 'X doesn't make it safe' is the standard rebuttal shape for inadequate precautions."
+            "historicalEvolution": "\"Make + object + adjective\" is an old English pattern; \"safe\" comes via Old French from Latin \"salvus\" (unharmed)."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈhævɪŋ ðə ˈwɪndoʊ krækt ˈdʌzənt meɪk ɪt seɪf/",
-          "fastIpa": "/ˈhævɪŋ ðə ˈwɪndoʊ krækt ˈdʌzənt meɪk ɪt seɪf/",
-          "carefulSpeakerGuide": "HAVing the WINdow CRACKED / DOESn't make it SAFE.",
+          "slowIpa": "/ˈhævɪŋ ðə ˈwɪndoʊ ˈkrækt ˈdʌzənt ˈmeɪk ɪt ˈseɪf/",
+          "fastIpa": "/ˈhævɪn ðə ˈwɪndoʊ ˈkrækt ˈdʌzn̩ ˈmeɪkɪt ˈseɪf/",
+          "carefulSpeakerGuide": "HAV-ing the WIN-dow CRACKED / DOES-n't make it SAFE.",
           "fastSpeechFeatures": [
-            "The sentence is delivered evenly, like a citation; little reduces beyond the contraction."
+            "\"cracked\": -ed is [t] after /k/, [krækt].",
+            "\"doesn't\": syllabic n with the final /t/ dropped before /m/, [ˈdʌzn̩].",
+            "\"make it\": links as [ˈmeɪkɪt]."
           ],
-          "intonationAndChunking": "Having the window CRACKED ↗ / doesn't make it SAFE ↘ — the measure named, then dismissed.",
-          "keyDifference": "Careful and fluent forms are close; authority comes from the level, factual tone."
+          "intonationAndChunking": "Having the window CRACKED / DOESN'T make it SAFE. ↘ — two groups; focus on \"doesn't\" and \"safe.\"",
+          "keyDifference": "Careful speech separates every word; fluent speech says \"DUZ-n MAKE-it SAFE\" with a firm, falling rebuttal."
         },
-        "naturalSpeechIpa": "/ˈhævɪŋ ðə ˈwɪndoʊ krækt ˈdʌzənt meɪk ɪt seɪf/",
         "grammar": {
-          "structure": "A statement with a gerund-phrase subject: 'Having the window cracked' + negative verb 'doesn't make' + object 'it' + complement 'safe'.",
+          "structure": "Gerund-phrase subject \"Having the window cracked\" + negative present \"doesn't make\" + object \"it\" + object complement \"safe.\"",
           "points": [
             {
               "label": "Gerund phrase as subject",
               "excerpt": "Having the window cracked",
-              "explanation": "The subject is the whole arrangement — the window being in a cracked state. Using 'having... cracked' (a state he maintains) rather than 'the cracked window' targets his ongoing choice."
+              "explanation": "The -ing phrase names a situation and acts as the subject; \"have + object + past participle\" means the window is in a cracked state."
             },
             {
-              "label": "Causative 'make it safe'",
+              "label": "Make + object + adjective",
               "excerpt": "doesn't make it safe",
-              "explanation": "'Make + object + adjective' claims causation; negating it denies that the precaution produces the result — the exact logic of the rebuttal."
+              "explanation": "\"make\" causes a state; \"it\" refers to leaving the dog in the car. The simple present states a general truth."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman pointing at a car window opened only a crack, shaking her head at the owner in a sun-baked parking lot, medium shot, harsh daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 close-up of a car window lowered only two inches, a dog's nose pressed to the narrow gap, the woman's hand pointing at the gap; strong overhead sun glinting off the glass. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈhævɪn ðə ˈwɪndoʊ ˈkrækt ˈdʌzn̩ ˈmeɪkɪt ˈseɪf/"
       }
     },
     {
       "id": "11",
       "text": "Please get him out of the heat.",
       "speaker": "路人女",
-      "ipa": "/pliz ɡɛt ɪm ˈaʊɾ ʌv ðə hit/",
+      "ipa": "/ˈpliz ˈɡɛɾɪm ˈaʊɾə ðə ˈhit/",
       "image": "rednote/live-lep107/11.webp",
       "sourcePanels": [
         11
       ],
       "focus": "out of the heat",
       "analysis": {
-        "translation": "请先把它带离高温环境。",
+        "translation": "快把它从热的地方弄出来吧。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'get him out of the heat' is the plain American rescue imperative. 'The heat' as a noun phrase means the dangerous hot environment itself, not just warm weather.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; \"get (someone) out of the heat\" is the standard phrase for moving someone to a cooler place.",
           "evidence": [
-            "It repeats the goal from earlier — out — but names the enemy this time: the heat.",
-            "Short imperatives with 'please' are how urgent requests stay civil."
+            "\"out of the heat\" uses \"the heat\" for the hot environment, a common collocation (\"stay out of the heat\").",
+            "\"Please\" + imperative is an urgent but polite request.",
+            "\"get him out\" again uses \"get\" for moving with effort."
           ]
         },
         "terms": [
           {
-            "term": "get him out of the heat",
-            "chinese": "把它带离高温（环境）",
-            "ipa": "/ɡɛt hɪm aʊt ʌv ðə hit/",
-            "originalMeaning": "To remove him from the hot place into safety. The phrase treats 'the heat' as a zone to exit — the car interior — and 'get out' as the extraction.",
+            "term": "get (someone) out of the heat",
+            "chinese": "让……离开高温；把……带到阴凉处",
+            "ipa": "/ˈɡɛt ... ˈaʊt əv ðə ˈhit/",
+            "originalMeaning": "Move a person or animal away from a hot place to somewhere cooler; here, take the dog out of the hot car.",
             "synonyms": [
-              "get him somewhere cool",
-              "bring him out of the heat"
+              "get him into the shade",
+              "cool him down"
             ],
             "antonyms": [
-              "leave him in the heat",
-              "keep him in the car"
+              "leave him in the heat"
             ],
             "examples": [
-              "Please get him out of the heat.",
-              "Get the chocolate out of the heat before it melts."
+              "Let's get the kids out of the heat and grab some ice cream.",
+              "The coach got the players out of the heat during the break."
             ],
-            "historicalEvolution": "'Heat' as an environmental condition is Old English hǣtu; treating it as a place-like zone one can be 'in' or 'out of' is a long-standing English metaphor."
+            "historicalEvolution": "\"Heat\" is Old English \"hǣtu\"; \"out of the heat\" is a transparent, long-standing phrase."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/pliz ɡɛt hɪm ˈaʊt ʌv ðə hit/",
-          "fastIpa": "/pliz ɡɛt ɪm ˈaʊɾ ʌv ðə hit/",
-          "carefulSpeakerGuide": "Please GET him OUT of the HEAT.",
+          "slowIpa": "/ˈpliz ˈɡɛt hɪm ˈaʊt əv ðə ˈhit/",
+          "fastIpa": "/ˈpliz ˈɡɛɾɪm ˈaʊɾə ðə ˈhit/",
+          "carefulSpeakerGuide": "PLEASE GET him OUT of the HEAT.",
           "fastSpeechFeatures": [
-            "'Out of' can flap and fuse to /ˈaʊɾ ʌv/ in fluent American speech."
+            "\"get him\": /h/ drops and /t/ flaps, [ˈɡɛɾɪm].",
+            "\"out of the\": flapped /t/ and \"of\" reduced, [ˈaʊɾə ðə]."
           ],
-          "intonationAndChunking": "Please get him OUT of the HEAT ↘ — the destination logic in two beats: out, heat.",
-          "keyDifference": "Fluent delivery fuses 'out of', so the contrast out-versus-heat carries the plea."
+          "intonationAndChunking": "PLEASE get him OUT of the HEAT. ↘ — one urgent group; focus on \"heat.\"",
+          "keyDifference": "Careful speech says \"get him out of the\" word by word; fluent speech runs it as \"GED-im OUD-a the HEAT.\""
         },
-        "naturalSpeechIpa": "/pliz ɡɛt ɪm ˈaʊɾ ʌv ðə hit/",
         "grammar": {
-          "structure": "An imperative: 'Please' + causative verb phrase 'get him out of the heat'.",
+          "structure": "Polite imperative: \"Please\" + causative \"get\" + object \"him\" + prepositional phrase \"out of the heat.\"",
           "points": [
             {
-              "label": "Causative 'get + object + out of'",
-              "excerpt": "get him out of the heat",
-              "explanation": "'Get him out' arranges the dog's exit; the source phrase 'of the heat' names what he is being extracted from — the pattern for removing anything from a harmful environment."
+              "label": "Imperative with please",
+              "excerpt": "Please get him out",
+              "explanation": "\"Please\" at the start makes the command a plea while keeping urgency."
+            },
+            {
+              "label": "Definite article for an environment",
+              "excerpt": "the heat",
+              "explanation": "\"the heat\" refers to the hot conditions both speakers can feel, not heat in general."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman urgently gesturing for a dog to be lifted out of a hot car into the shade, owner reaching for the door handle, parking lot, medium shot, harsh sunlight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a sun-baked parking lot: a woman gestures from the open car toward the shade of a nearby tree while the owner leans into the back seat toward his panting dog; bright, hot midday light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpliz ˈɡɛɾɪm ˈaʊɾə ðə ˈhit/"
       }
     },
     {
       "id": "12",
       "text": "He's still panting.",
       "speaker": "车主",
-      "ipa": "/hiz stɪl ˈpæntɪŋ/",
+      "ipa": "/hiz ˈstɪl ˈpænɪŋ/",
       "image": "rednote/live-lep107/12.webp",
       "sourcePanels": [
         12
       ],
       "focus": "still panting",
       "analysis": {
-        "translation": "它还在不停地喘。",
+        "translation": "它还在喘。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a quiet, factual American observation that changes the argument: the owner himself now reports the symptom. 'Still' carries the whole weight — the panting has not stopped out of the car.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; a short worried observation with no regional marking.",
           "evidence": [
-            "Owners narrate their pets' visible states in exactly this clipped way.",
-            "The sentence concedes her diagnosis without conceding the argument — yet."
+            "\"still\" shows the panting hasn't stopped, which now worries the owner.",
+            "\"pant\" is the precise verb for a dog's hard breathing."
           ]
         },
         "terms": [
           {
-            "term": "still panting",
-            "chinese": "还在喘",
-            "ipa": "/stɪl ˈpæntɪŋ/",
-            "originalMeaning": "Continuing to breathe hard and fast. 'Still' marks the action as ongoing past the point where it should have stopped — the dog is out of the car, but his body is still in distress.",
+            "term": "still (continuing)",
+            "chinese": "还；仍然",
+            "ipa": "/ˈstɪl/",
+            "originalMeaning": "Continuing up to now, often when you expected it to stop; here the dog is still panting after being taken out.",
             "synonyms": [
-              "still breathing hard",
-              "hasn't calmed down"
+              "even now",
+              "keep (panting)"
             ],
             "antonyms": [
-              "breathing normally now",
-              "settled"
+              "no longer",
+              "not anymore"
             ],
             "examples": [
-              "He's still panting.",
-              "Ten minutes later, the dog was still panting."
+              "It's ten o'clock and he's still asleep.",
+              "Are you still working at that startup?"
             ],
-            "historicalEvolution": "'Still' as a continuative adverb is from Old English stille, 'without motion' — the sense flipped from 'motionless' to 'continuing unchanged', the meaning that matters here."
+            "historicalEvolution": "From Old English \"stille\" (motionless); the sense \"continuing until now\" developed in the 1500s."
+          },
+          {
+            "term": "pant",
+            "chinese": "喘气",
+            "ipa": "/ˈpænt/",
+            "originalMeaning": "Breathe fast in short gasps with the mouth open, from heat or effort; for dogs, the way they cool down. Here it shows the dog is still overheated.",
+            "synonyms": [
+              "gasp",
+              "breathe hard"
+            ],
+            "antonyms": [
+              "breathe normally"
+            ],
+            "examples": [
+              "The dog was panting after chasing the frisbee for an hour.",
+              "She ran up the stairs and arrived panting."
+            ],
+            "historicalEvolution": "From Old French \"pantaisier\" (to gasp), in English from the 1400s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/hiz stɪl ˈpæntɪŋ/",
-          "fastIpa": "/hiz stɪl ˈpæntɪŋ/",
-          "carefulSpeakerGuide": "He's STILL PANTing.",
+          "slowIpa": "/hiz ˈstɪl ˈpæntɪŋ/",
+          "fastIpa": "/hiz ˈstɪl ˈpænɪŋ/",
+          "carefulSpeakerGuide": "He's STILL PANT-ing.",
           "fastSpeechFeatures": [
-            "Two beats — still, panting — and a subdued tempo: this is worry, not argument."
+            "\"panting\": /t/ after /n/ often drops in American speech, [ˈpænɪŋ].",
+            "\"still\": dark L, held slightly for emphasis."
           ],
-          "intonationAndChunking": "He's STILL PANTing ↘ — a low, concerned fall.",
-          "keyDifference": "Careful and fluent forms match; the change is in his tone, not the phonetics."
+          "intonationAndChunking": "He's STILL panting. ↘ — one group; focus on \"still.\"",
+          "keyDifference": "Careful speech keeps the /t/ in \"panting\"; fluent American speech says \"PAN-ing,\" with worried stress on \"STILL.\""
         },
-        "naturalSpeechIpa": "/hiz stɪl ˈpæntɪŋ/",
         "grammar": {
-          "structure": "A present-progressive statement: 'He's still panting', with the continuative adverb 'still' between auxiliary and main verb.",
+          "structure": "Single clause: subject \"He\" + contracted \"is\" + adverb \"still\" + present participle \"panting.\"",
           "points": [
             {
-              "label": "Position of 'still'",
+              "label": "Present progressive with still",
               "excerpt": "He's still panting",
-              "explanation": "'Still' sits after the auxiliary 'is' and before the main verb — its standard slot — and asserts the state persists beyond expectation."
+              "explanation": "\"still\" goes after \"is\" and before the participle; it shows a continuing action that should have stopped."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a dog owner crouching beside his dog on parking lot asphalt, watching it pant hard with a worried expression, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 close-up in a shaded patch of a parking lot: a man kneels beside his large dog, who lies on the pavement panting hard with tongue out, his hand on the dog's side and a worried look on his face; dappled shade, bright sun beyond. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hiz ˈstɪl ˈpænɪŋ/"
       }
     },
     {
       "id": "13",
       "text": "I thought he'd be fine.",
       "speaker": "车主",
-      "ipa": "/aɪ θɔt hid bi faɪn/",
+      "ipa": "/aɪ ˈθɑɾid bi ˈfaɪn/",
       "image": "rednote/live-lep107/13.webp",
       "sourcePanels": [
         13
       ],
       "focus": "he'd be fine",
       "analysis": {
-        "translation": "我以为它会没事的。",
+        "translation": "我还以为它不会有事的。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'I thought he'd be fine' is the standard American confession of a wrong assumption. The past-tense 'thought' plus the conditional 'he'd be' reports a belief that reality has just corrected.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; \"I thought he'd be fine\" is the standard regretful admission that an expectation was wrong.",
           "evidence": [
-            "It is the same admission shape as 'I assumed...' — owning the error without excuses.",
-            "'Be fine' is the all-purpose American prediction of no harm."
+            "\"I thought ...\" implies \"but I was wrong.\"",
+            "\"he'd\" = \"he would,\" the future-in-the-past after a past reporting verb.",
+            "\"be fine\" is the everyday phrase for being okay."
           ]
         },
         "terms": [
           {
-            "term": "be fine",
-            "chinese": "会没事的",
-            "ipa": "/bi faɪn/",
-            "originalMeaning": "To come through unharmed; to be all right. As a prediction about the dog it was the assumption that justified leaving him — now being retracted.",
+            "term": "I thought (someone) would be fine",
+            "chinese": "我还以为……没事",
+            "ipa": "/aɪ ˈθɔt ... wʊd bi ˈfaɪn/",
+            "originalMeaning": "A regretful admission that you expected no problem but were wrong; here the owner finally admits his mistake.",
             "synonyms": [
-              "be okay",
-              "be all right"
+              "I didn't think it would be a problem",
+              "I assumed he'd be okay"
             ],
             "antonyms": [
-              "be in danger",
-              "overheat"
+              "I knew it was risky"
             ],
             "examples": [
-              "I thought he'd be fine.",
-              "Don't worry, the cat will be fine."
+              "I thought the milk would be fine, but it had gone sour.",
+              "We thought she'd be fine on her own, but she got lost."
             ],
-            "historicalEvolution": "'Fine' came from Old French fin, 'end, perfection', through 'of high quality' to the modern all-purpose 'satisfactory, unharmed' — American speech's default reassurance."
+            "historicalEvolution": "A transparent combination of past-tense \"think\" with future-in-the-past \"would\"; \"fine\" meaning \"okay\" is recorded from the 1800s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ θɔt hid bi faɪn/",
-          "fastIpa": "/aɪ θɔt hid bi faɪn/",
+          "slowIpa": "/aɪ ˈθɔt hid bi ˈfaɪn/",
+          "fastIpa": "/aɪ ˈθɑɾid bi ˈfaɪn/",
           "carefulSpeakerGuide": "I THOUGHT he'd be FINE.",
           "fastSpeechFeatures": [
-            "'He'd' is a single syllable /hid/; the retracted belief sits in 'thought' and 'fine'."
+            "\"thought he'd\": the /h/ drops and the /t/ flaps between vowels, [ˈθɑɾid].",
+            "\"thought\": many Americans say [θɑt] with the cot-caught merger."
           ],
-          "intonationAndChunking": "I THOUGHT he'd be FINE ↘ — the fall has regret in it.",
-          "keyDifference": "Little reduces; the confession is carried by the tense contrast, not speed."
+          "intonationAndChunking": "I THOUGHT he'd be fine. ↘ — one group; stress on \"thought\" signals the admission that he was wrong.",
+          "keyDifference": "Careful speech keeps the /t/ and /h/; fluent speech merges \"thought he'd\" into \"THAW-deed\" with a low, regretful fall."
         },
-        "naturalSpeechIpa": "/aɪ θɔt hid bi faɪn/",
         "grammar": {
-          "structure": "A past-tense statement 'I thought' with a reported content clause 'he'd be fine' (would be fine).",
+          "structure": "Main clause \"I thought\" + content clause (that omitted) \"he'd be fine\" with future-in-the-past \"would.\"",
           "points": [
             {
-              "label": "Backshifted 'would' in a reported belief",
-              "excerpt": "thought he'd be fine",
-              "explanation": "His original thought was 'he'll be fine'; reported after 'thought', 'will' backshifts to 'would' ('he'd'). The backshift quietly marks the belief as past — and wrong."
+              "label": "Future in the past",
+              "excerpt": "he'd be fine",
+              "explanation": "After past \"thought,\" \"will\" shifts to \"would\" to express what he expected at that earlier time."
+            },
+            {
+              "label": "Stress on thought implying contrast",
+              "excerpt": "I thought",
+              "explanation": "Stressing \"thought\" implies the belief turned out to be false, a common way to admit a mistake."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a car owner looking down at his panting dog with dawning guilt, hand on his forehead, parking lot, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a remorseful man sitting on the curb of a parking lot with a hand on his forehead, his panting dog beside him in the shade, a woman standing nearby; soft shade against bright sunlit background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈθɑɾid bi ˈfaɪn/"
       }
     },
     {
       "id": "14",
       "text": "Please call an emergency vet now.",
       "speaker": "路人女",
-      "ipa": "/pliz kɔl ən ɪˈmɜrdʒənsi vɛt naʊ/",
+      "ipa": "/ˈpliz ˈkɔlən əˈmɚdʒənsi ˈvɛʔ ˈnaʊ/",
       "image": "rednote/live-lep107/14.webp",
       "sourcePanels": [
         15
       ],
       "focus": "emergency vet",
       "analysis": {
-        "translation": "请现在就联系急诊兽医。",
+        "translation": "现在马上打给急诊兽医。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'emergency vet' is the everyday American short form for an emergency veterinary clinic or on-call veterinarian. The request is direct because the dog's condition has made it a medical matter.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; \"emergency vet\" is the everyday term for an urgent-care animal clinic, common in American speech.",
           "evidence": [
-            "Americans shorten 'veterinarian' to 'vet' in all but formal writing.",
-            "'Now' at the end is the urgency marker — no scheduling language, immediate action."
+            "\"vet\" is the normal clipping of \"veterinarian\" in American English (\"veterinary surgeon\" in British).",
+            "\"emergency vet\" names a clinic that takes urgent cases, often after hours.",
+            "\"now\" at the end adds urgency to the polite imperative."
           ]
         },
         "terms": [
           {
             "term": "emergency vet",
             "chinese": "急诊兽医",
-            "ipa": "/ɪˈmɜrdʒənsi vɛt/",
-            "originalMeaning": "A veterinarian or animal hospital equipped for urgent, after-hours cases. Calling one is the correct escalation when a dog shows heatstroke signs.",
+            "ipa": "/ɪˈmɚdʒənsi ˈvɛt/",
+            "originalMeaning": "A veterinarian or animal clinic that handles urgent cases, often 24 hours; here, for a dog with heat stress.",
             "synonyms": [
-              "an emergency animal hospital",
-              "the on-call vet"
+              "animal ER",
+              "24-hour vet"
             ],
             "antonyms": [
-              "his regular vet (by appointment)",
-              "a pet store"
+              "regular vet"
             ],
             "examples": [
-              "Please call an emergency vet now.",
-              "The emergency vet said to cool him down slowly."
+              "Our cat ate a lily, so we rushed her to the emergency vet.",
+              "The emergency vet charged us three times the normal price."
             ],
-            "historicalEvolution": "'Vet' is a 19th-century clipping of 'veterinarian' (from Latin veterīnārius, 'concerned with cattle'); 'emergency' compounds with professional nouns across American services — emergency plumber, emergency dentist."
+            "historicalEvolution": "\"Vet\" is a clipping of \"veterinarian\" recorded from the 1860s; dedicated emergency animal hospitals spread in the US from the 1970s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/pliz kɔl ən ɪˈmɜrdʒənsi vɛt naʊ/",
-          "fastIpa": "/pliz kɔl ən ɪˈmɜrdʒənsi vɛt naʊ/",
-          "carefulSpeakerGuide": "Please CALL an eMERgency VET NOW.",
+          "slowIpa": "/ˈpliz ˈkɔl ən ɪˈmɚdʒənsi ˈvɛt ˈnaʊ/",
+          "fastIpa": "/ˈpliz ˈkɔlən əˈmɚdʒənsi ˈvɛʔ ˈnaʊ/",
+          "carefulSpeakerGuide": "PLEASE CALL an e-MER-gen-cy VET / NOW.",
           "fastSpeechFeatures": [
-            "The sentence is beat-heavy — call, emergency, vet, now — because it is an instruction to act."
+            "\"call an\": linked, [ˈkɔlən].",
+            "\"emergency\": first vowel often reduced, [əˈmɚdʒənsi].",
+            "\"vet now\": /t/ glottalized before /n/, [ˈvɛʔ ˈnaʊ]."
           ],
-          "intonationAndChunking": "Please CALL an emergency vet NOW ↘ — the final 'now' is the deadline.",
-          "keyDifference": "Careful and fluent forms are nearly identical; urgency keeps every word distinct."
+          "intonationAndChunking": "Please call an emergency VET ↘ / NOW. ↘ — two short groups; strongest focus on \"now.\"",
+          "keyDifference": "Careful speech releases the /t/ of \"vet\"; fluent speech glottalizes it and hits \"NOW\" hard."
         },
-        "naturalSpeechIpa": "/pliz kɔl ən ɪˈmɜrdʒənsi vɛt naʊ/",
         "grammar": {
-          "structure": "An imperative: 'Please call' + object 'an emergency vet' + urgency adverb 'now'.",
+          "structure": "Polite imperative: \"Please\" + verb \"call\" + object \"an emergency vet\" + time adverb \"now.\"",
           "points": [
             {
-              "label": "Sentence-final 'now' as urgency",
-              "excerpt": "call an emergency vet now",
-              "explanation": "Placed after the object, 'now' sets the time of the whole action to immediately; moving it ('Now call...') would sound like a stage direction rather than a plea."
+              "label": "Noun + noun compound",
+              "excerpt": "emergency vet",
+              "explanation": "\"emergency\" acts like an adjective, classifying the type of vet; primary stress is on \"vet\" here since it's a phrase-like compound."
+            },
+            {
+              "label": "Imperative with please + now",
+              "excerpt": "Please call an emergency vet now",
+              "explanation": "\"please\" softens, \"now\" adds urgency; together they make an urgent but civil instruction."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman urgently pointing at a phone while a dog owner crouches by his panting dog, parking lot, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a parking lot: a woman kneels pouring water from a bottle for a panting dog in the shade while urging the owner, who is pulling out his phone; bright sun beyond the shaded area. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpliz ˈkɔlən əˈmɚdʒənsi ˈvɛʔ ˈnaʊ/"
       }
     },
     {
       "id": "15",
       "text": "I'll update animal control and tell them you're back.",
       "speaker": "路人女",
-      "ipa": "/aɪl ʌpˈdeɪt ˈænəməl kənˈtroʊl ən tɛl ðəm jɚ bæk/",
+      "ipa": "/aɪl əpˈdeɪʔ ˈænəml̩ kənˈtroʊl | ən ˈtɛl əm jɚ ˈbæk/",
       "image": "rednote/live-lep107/15.webp",
       "sourcePanels": [
         16
       ],
       "focus": "update animal control",
       "analysis": {
-        "translation": "我会向动物管理部门更新情况，告诉他们你已经回来了。",
+        "translation": "我来跟动物管理部门更新一下情况，告诉他们你回来了。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — 'update' plus an office or agency is standard American bureaucratic speech: to bring an authority up to date on a changed situation. The sentence de-escalates by showing the official process can now work in his favor.",
+          "explanation": "Yes — natural and characteristically American: \"animal control\" is the US agency name, and \"update (someone)\" meaning \"give them the latest information\" is very common in American speech.",
           "evidence": [
-            "Calling back to 'update' an agency is the responsible follow-through Americans expect once a report exists.",
-            "'Tell them you're back' specifies the content of the update — his return changes his standing."
+            "\"animal control\" is the American term; British speakers would name the RSPCA or a council officer.",
+            "\"update (someone)\" takes a person or organization as object, meaning tell them what has changed.",
+            "\"you're back\" means the owner has returned to the car."
           ]
         },
         "terms": [
           {
-            "term": "update",
-            "chinese": "更新情况、通报最新进展",
+            "term": "update (someone)",
+            "chinese": "向（某人）更新情况",
             "ipa": "/ʌpˈdeɪt/",
-            "originalMeaning": "As a verb: to give someone the latest information. With an institution as object, it means filing the new facts into an open matter — here, that the owner has returned and is cooperating.",
+            "originalMeaning": "Give someone the latest information about a situation; here she will tell the agency the owner has come back.",
             "synonyms": [
-              "let them know",
-              "inform",
-              "bring up to date"
+              "fill in",
+              "keep posted",
+              "bring up to speed"
             ],
             "antonyms": [
-              "leave them in the dark",
-              "say nothing"
+              "keep in the dark"
             ],
             "examples": [
-              "I'll update animal control and tell them you're back.",
-              "Please update us when the results come in."
+              "I'll update you as soon as I hear from the doctor.",
+              "Can you update the team on where the project stands?"
             ],
-            "historicalEvolution": "A 20th-century formation from 'up' plus 'date' — bringing something 'up to date'; the verb spread from computing and newsrooms into general bureaucratic speech."
+            "historicalEvolution": "\"Update\" as a verb is recorded from the late 1800s in American English; the sense of informing a person became common in the twentieth century."
           },
           {
-            "term": "animal control",
-            "chinese": "动物管理部门",
-            "ipa": "/ˈænəməl kənˈtroʊl/",
-            "originalMeaning": "The municipal animal-services office she called earlier. Naming it again closes the loop: the same authority that heard the alarm will now hear that the owner returned.",
+            "term": "be back",
+            "chinese": "回来了",
+            "ipa": "/bi ˈbæk/",
+            "originalMeaning": "Have returned to a place after being away; here the car owner has returned.",
             "synonyms": [
-              "animal services",
-              "the shelter's officers"
+              "have returned",
+              "be here again"
             ],
             "antonyms": [
-              "the police (for a crime)",
-              "a private vet"
+              "be gone",
+              "be away"
             ],
             "examples": [
-              "Animal control arrived within the hour.",
-              "You can report a stray to animal control."
+              "I'll be back in ten minutes — don't start without me.",
+              "She's back from her trip and already at work."
             ],
-            "historicalEvolution": "The compound pairs 'animal' with 'control' in its management sense; it is the standard name for the office across US cities and counties."
+            "historicalEvolution": "\"Back\" as an adverb meaning \"to a former place\" developed in Middle English from the noun \"back.\""
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪl ʌpˈdeɪt ˈænəməl kənˈtroʊl ənd tɛl ðəm jɔr bæk/",
-          "fastIpa": "/aɪl ʌpˈdeɪt ˈænəməl kənˈtroʊl ən tɛl ðəm jɚ bæk/",
-          "carefulSpeakerGuide": "I'll upDATE Animal conTROL / and TELL them you're BACK.",
+          "slowIpa": "/aɪl ʌpˈdeɪt ˈænəməl kənˈtroʊl | ænd ˈtɛl ðɛm jʊr ˈbæk/",
+          "fastIpa": "/aɪl əpˈdeɪʔ ˈænəml̩ kənˈtroʊl | ən ˈtɛl əm jɚ ˈbæk/",
+          "carefulSpeakerGuide": "I'll up-DATE AN-i-mal con-TROL / and TELL them you're BACK.",
           "fastSpeechFeatures": [
-            "'And' reduces to /ən/ and 'your' to /jɚ/ in the second half, keeping 'back' prominent."
+            "\"update animal\": /t/ glottalized before the vowel, [əpˈdeɪʔ ˈænəml̩].",
+            "\"and tell them\": \"and\" becomes [ən] and \"them\" reduces to [əm].",
+            "\"you're\": weak [jɚ]."
           ],
-          "intonationAndChunking": "I'll upDATE animal control ↗ / and tell them you're BACK ↘ — the reassurance lands on his return.",
-          "keyDifference": "Fluent delivery links the two verb phrases into one plan, with 'back' as the good news."
+          "intonationAndChunking": "I'll update animal conTROL ↗ / and tell them you're BACK. ↘ — two groups; focus on \"control,\" then \"back.\"",
+          "keyDifference": "Careful speech says \"and tell them\" fully; fluent speech says \"an TELL-em\" and glottalizes \"update.\""
         },
-        "naturalSpeechIpa": "/aɪl ʌpˈdeɪt ˈænəməl kənˈtroʊl ən tɛl ðəm jɚ bæk/",
         "grammar": {
-          "structure": "A future statement with two coordinated verb phrases: 'I'll update animal control' and '(I'll) tell them you're back', the second containing a content clause 'you're back'.",
+          "structure": "Subject \"I\" + \"will\" (contracted) + two coordinated verb phrases \"update animal control\" and \"tell them you're back\"; \"tell\" takes indirect object \"them\" + content clause \"you're back.\"",
           "points": [
             {
-              "label": "Shared auxiliary across coordination",
-              "excerpt": "I'll update animal control and tell them",
-              "explanation": "The 'I'll' of the first verb phrase carries over to 'tell' — English coordinates the bare verb phrases under one auxiliary, which makes the two actions one commitment."
+              "label": "Coordinated verb phrases sharing a subject and modal",
+              "excerpt": "update animal control and tell them",
+              "explanation": "\"I'll\" applies to both verbs; repeating \"I'll\" before \"tell\" isn't necessary."
+            },
+            {
+              "label": "Tell + indirect object + content clause",
+              "excerpt": "tell them you're back",
+              "explanation": "\"tell\" needs the person (\"them\") and then the message; \"that\" before \"you're back\" is omitted, as in normal speech."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman holding her phone and explaining calmly to a car owner that she will call the authorities back with good news, parking lot, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a parking lot: a woman speaks on her phone while looking toward the car owner, who is crouched with his dog in the shade; a parked car with open doors in the background; bright afternoon sun. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪl əpˈdeɪʔ ˈænəml̩ kənˈtroʊl | ən ˈtɛl əm jɚ ˈbæk/"
       }
     },
     {
       "id": "16",
       "text": "Can you stay while I make the call?",
       "speaker": "车主",
-      "ipa": "/kən jə steɪ waɪl aɪ meɪk ðə kɔl/",
+      "ipa": "/kən jə ˈsteɪ | waɪl aɪ ˈmeɪk ðə ˈkɔl/",
       "image": "rednote/live-lep107/16.webp",
       "sourcePanels": [
         17
       ],
       "focus": "make the call",
       "analysis": {
-        "translation": "我打电话的时候，你能留下来吗？",
+        "translation": "我打电话的时候你能留下来吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'make the call' is the standard American phrase for placing a (significant) phone call, and 'Can you stay while I...' is the natural way to ask someone not to leave during it. The former accuser is now asking for her help.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; \"make the call\" is the standard collocation for placing a phone call.",
           "evidence": [
-            "'Make the call' often implies a consequential call — to a vet, a boss, the police — not just any dialing.",
-            "Asking a witness to stay is both practical and a peace gesture."
+            "\"make a call\" / \"make the call\" is the everyday collocation; \"do a call\" would be wrong.",
+            "\"Can you ...?\" is an informal request; \"Could you\" would sound slightly more polite.",
+            "\"stay\" alone means remain here."
           ]
         },
         "terms": [
           {
             "term": "make the call",
-            "chinese": "打这通电话",
-            "ipa": "/meɪk ðə kɔl/",
-            "originalMeaning": "To place a phone call, usually one that matters or that someone has been putting off. In this scene the call is to the emergency vet, and he wants her present while he makes it.",
+            "chinese": "打电话",
+            "ipa": "/ˈmeɪk ðə ˈkɔl/",
+            "originalMeaning": "Place a phone call; also figuratively, make a decision (\"It's your call\"). Here it is the literal phone call to the vet.",
             "synonyms": [
-              "make the phone call",
-              "call them",
+              "call",
+              "phone",
               "place the call"
             ],
             "antonyms": [
-              "put off the call",
               "hang up"
             ],
             "examples": [
-              "Can you stay while I make the call?",
-              "He finally made the call to the insurance company."
+              "I'll make the call once I find the number.",
+              "She was nervous, but she finally made the call to her landlord."
             ],
-            "historicalEvolution": "'Make' plus an event noun ('make a call', 'make a decision') is the Germanic light-verb pattern; the telephone sense dates to the early phone era, when a 'call' was an event you arranged."
+            "historicalEvolution": "\"Make a call\" (a visit) is older; the telephone sense dates from the late 1800s, and the decision sense from twentieth-century sports usage."
+          },
+          {
+            "term": "stay",
+            "chinese": "留下；待着",
+            "ipa": "/ˈsteɪ/",
+            "originalMeaning": "Remain in a place rather than leave; here he asks her not to leave while he calls.",
+            "synonyms": [
+              "stick around",
+              "hang around",
+              "wait"
+            ],
+            "antonyms": [
+              "leave",
+              "go"
+            ],
+            "examples": [
+              "Can you stay a little longer? The movie's almost over.",
+              "Stay here — I'll go get the car."
+            ],
+            "historicalEvolution": "From Old French \"ester\" (to stand), from Latin \"stare\"; in English from the 1400s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/kən ju steɪ waɪl aɪ meɪk ðə kɔl/",
-          "fastIpa": "/kən jə steɪ waɪl aɪ meɪk ðə kɔl/",
+          "slowIpa": "/kæn ju ˈsteɪ | waɪl aɪ ˈmeɪk ðə ˈkɔl/",
+          "fastIpa": "/kən jə ˈsteɪ | waɪl aɪ ˈmeɪk ðə ˈkɔl/",
           "carefulSpeakerGuide": "Can you STAY / while I MAKE the CALL?",
           "fastSpeechFeatures": [
-            "'You' weakens to /jə/; 'stay' and 'call' anchor the two halves."
+            "\"Can you\": [kən jə], both weak.",
+            "\"while I\": linked, [waɪlaɪ].",
+            "\"the call\": weak [ðə]; dark L at the end of \"call.\""
           ],
-          "intonationAndChunking": "Can you STAY ↗ / while I make the CALL ↗? — the double rise keeps it a genuine, slightly vulnerable request.",
-          "keyDifference": "Fluent delivery groups it as stay-versus-call: her staying is the condition, his calling the act."
+          "intonationAndChunking": "Can you STAY ↗ / while I make the CALL? ↗ — two groups; rising yes-no question, focus on \"stay.\"",
+          "keyDifference": "Careful speech says \"can you\" with full vowels; fluent speech reduces it to \"k'n-yuh\" so \"STAY\" stands out."
         },
-        "naturalSpeechIpa": "/kən jə steɪ waɪl aɪ meɪk ðə kɔl/",
         "grammar": {
-          "structure": "A request question: 'Can you stay' + temporal clause 'while I make the call' in the present tense.",
+          "structure": "Yes-no question \"Can you stay\" + adverbial clause of time \"while I make the call.\"",
           "points": [
             {
-              "label": "Present tense in a 'while' clause",
+              "label": "Can for an informal request",
+              "excerpt": "Can you stay",
+              "explanation": "\"Can you\" is the casual request form; it asks about willingness, not ability."
+            },
+            {
+              "label": "Time clause with simple present",
               "excerpt": "while I make the call",
-              "explanation": "Even though the call is in the future, the while-clause uses the present tense ('make', not 'will make') — the standard English rule for time clauses."
+              "explanation": "The call is in the future, but time clauses use the simple present, not \"will make.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a car owner looking up from his phone to ask a woman to stay while he calls, his dog resting between them, parking lot, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a shaded corner of a parking lot: a man holding his phone looks pleadingly at a woman who is kneeling beside his panting dog; the dog drinks from a water bowl; bright sun beyond the shade. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kən jə ˈsteɪ | waɪl aɪ ˈmeɪk ðə ˈkɔl/"
       }
     },
     {
       "id": "17",
       "text": "Yes.",
       "speaker": "路人女",
-      "ipa": "/jɛs/",
+      "ipa": "/ˈjɛs/",
       "image": "rednote/live-lep107/17.webp",
       "sourcePanels": [
         18
       ],
       "focus": "Yes",
       "analysis": {
-        "translation": "可以。",
+        "translation": "好。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — a bare 'Yes' is the complete, sufficient answer to his 'Can you stay?' The one word accepts the request and completes the scene's reversal: the woman he shouted at is now his ally.",
+          "explanation": "Yes — natural everywhere as a one-word reply to a request; many Americans would say the softer \"Sure\" or \"Of course\" here.",
           "evidence": [
-            "Answering a 'Can you...?' request with 'Yes' rather than 'Yes, I can' is the conversational norm.",
-            "Its calm brevity matches her steady role through the scene."
+            "\"Yes\" directly answers \"Can you stay ...?\"",
+            "In casual American speech, \"Sure\" or \"Yeah, of course\" is more common as agreement to a favor; bare \"Yes\" sounds firm and serious, fitting the emergency."
           ]
         },
         "terms": [
           {
-            "term": "Yes",
-            "chinese": "可以、好的",
-            "ipa": "/jɛs/",
-            "originalMeaning": "The affirmative answer particle. As a full turn in answer to a request, it grants the request — here, a promise to stay while he calls the vet.",
+            "term": "yes (agreeing to a request)",
+            "chinese": "好；行",
+            "ipa": "/ˈjɛs/",
+            "originalMeaning": "Used to agree to a request or answer a question positively; here she agrees to stay.",
             "synonyms": [
-              "Of course",
-              "Sure",
-              "Absolutely"
+              "sure",
+              "of course",
+              "yeah"
             ],
             "antonyms": [
-              "No",
-              "I can't"
+              "no"
             ],
             "examples": [
-              "'Can you stay?' 'Yes.'",
-              "Yes, I'll be right here."
+              "\"Can you help me move on Saturday?\" \"Yes, I'm free.\"",
+              "\"Do you want to come?\" \"Yes, definitely.\""
             ],
-            "historicalEvolution": "From Old English gēse, 'so be it'; the word has been English's standard affirmative for over a thousand years."
+            "historicalEvolution": "From Old English \"gēse,\" probably \"gēa\" (so, yea) + \"sī\" (may it be); it became the ordinary affirmative in Early Modern English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/jɛs/",
-          "fastIpa": "/jɛs/",
+          "slowIpa": "/ˈjɛs/",
+          "fastIpa": "/ˈjɛs/",
           "carefulSpeakerGuide": "YES.",
           "fastSpeechFeatures": [
-            "A single syllable; warmth is in its unhurried delivery."
+            "\"Yes\": clear /j/ onset and short /ɛ/; a falling tone, not a rise."
           ],
-          "intonationAndChunking": "YES ↘ — a quiet, settled fall: agreement given.",
-          "keyDifference": "Careful and fluent forms are identical; the scene's calm is in the pause around it."
+          "intonationAndChunking": "YES. ↘ — one group; falling tone signals a firm commitment.",
+          "keyDifference": "Careful and fluent delivery are the same; a quick fall makes it sound sure rather than hesitant."
         },
-        "naturalSpeechIpa": "/jɛs/",
         "grammar": {
-          "structure": "A one-word affirmative turn answering a yes/no request question.",
+          "structure": "One-word answer: \"Yes.\"",
           "points": [
             {
-              "label": "Short answer convention",
+              "label": "Ellipsis in a short answer",
               "excerpt": "Yes",
-              "explanation": "English answers 'Can you...?' with the bare particle in conversation; the full echo 'Yes, I can' is reserved for emphasis or formality."
+              "explanation": "Stands for \"Yes, I can stay\"; the rest is omitted because it is clear from the question."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman nodding a calm yes to a car owner beside his resting dog in a parking lot, reconciled mood, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a woman kneeling beside a dog in the shade of a parking lot, looking up and nodding firmly to a man holding a phone; soft shade with bright sunlight in the background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈjɛs/"
       }
     },
     {
       "id": "18",
       "text": "I'll help you explain what happened.",
       "speaker": "路人女",
-      "ipa": "/aɪl hɛlp jə ɪkˈspleɪn wʌt ˈhæpənd/",
+      "ipa": "/aɪl ˈhɛlp jə ɪkˈspleɪn wʌt ˈhæpn̩d/",
       "image": "rednote/live-lep107/18.webp",
       "sourcePanels": [
         19
       ],
       "focus": "explain what happened",
       "analysis": {
-        "translation": "我会帮你说明刚才发生了什么。",
+        "translation": "我帮你说明一下刚才的情况。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'I'll help you explain what happened' is the natural American offer of backup: she will stand beside him and co-narrate the incident to the vet. 'What happened' is the fixed phrase for an incident's story.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; \"help (someone) explain\" with a bare infinitive and \"what happened\" are standard.",
           "evidence": [
-            "Volunteering to help explain is a concrete act of alliance after a conflict.",
-            "The sentence closes the scene with roles reversed — the reporter becomes the supporter."
+            "\"help you explain\" uses \"help\" + object + bare infinitive, the most common American pattern (\"help you to explain\" is more formal).",
+            "\"what happened\" is the standard noun clause for describing an incident.",
+            "\"I'll\" offers help on the spot."
           ]
         },
         "terms": [
           {
-            "term": "explain what happened",
-            "chinese": "说明事情的经过",
-            "ipa": "/ɪkˈspleɪn wʌt ˈhæpənd/",
-            "originalMeaning": "To give an account of the incident. 'What happened' as an embedded question is the standard way to refer to an event's facts without yet telling them.",
+            "term": "help (someone) do (something)",
+            "chinese": "帮（某人）做（某事）",
+            "ipa": "/ˈhɛlp/",
+            "originalMeaning": "Assist someone in doing something; in American English the bare infinitive (without \"to\") is the usual form. Here she offers to help explain the incident.",
             "synonyms": [
-              "tell them what happened",
-              "walk them through it"
+              "assist (someone) in",
+              "back (someone) up"
             ],
             "antonyms": [
-              "hide what happened",
-              "say nothing"
+              "leave (someone) to do it alone"
             ],
             "examples": [
-              "I'll help you explain what happened.",
-              "The vet will ask what happened, so write down the times."
+              "Can you help me carry these boxes upstairs?",
+              "My sister helped me pick out a suit for the interview."
             ],
-            "historicalEvolution": "'Explain' is from Latin explānāre, 'to make flat, spread out plain'; 'happen' grew from 'hap', chance — what happened is literally what chanced to occur."
+            "historicalEvolution": "\"Help\" is Old English \"helpan\"; \"help\" + bare infinitive grew more common in the twentieth century, especially in American English."
+          },
+          {
+            "term": "explain what happened",
+            "chinese": "说明发生了什么",
+            "ipa": "/ɪkˈspleɪn ˈwʌt ˈhæpənd/",
+            "originalMeaning": "Describe the events of an incident so others understand it, often for an official or someone in charge; here, for the vet or animal control.",
+            "synonyms": [
+              "walk them through it",
+              "tell them what happened",
+              "give an account"
+            ],
+            "antonyms": [
+              "cover up"
+            ],
+            "examples": [
+              "The officer asked me to explain what happened before the crash.",
+              "Just explain what happened — nobody's blaming you."
+            ],
+            "historicalEvolution": "\"Explain\" comes from Latin \"explanare\" (to make level, make plain), in English from the 1400s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪl hɛlp ju ɪkˈspleɪn wʌt ˈhæpənd/",
-          "fastIpa": "/aɪl hɛlp jə ɪkˈspleɪn wʌt ˈhæpənd/",
-          "carefulSpeakerGuide": "I'll HELP you exPLAIN / what HAPPened.",
+          "slowIpa": "/aɪl ˈhɛlp ju ɪkˈspleɪn ˈwʌt ˈhæpənd/",
+          "fastIpa": "/aɪl ˈhɛlp jə ɪkˈspleɪn wʌt ˈhæpn̩d/",
+          "carefulSpeakerGuide": "I'll HELP you ex-PLAIN / what HAP-pened.",
           "fastSpeechFeatures": [
-            "'You' weakens to /jə/ after 'help', keeping 'explain' and 'happened' as the content beats."
+            "\"you\": weak form [jə].",
+            "\"what happened\": the /t/ is unreleased before /h/, [wʌt̚ ˈhæpn̩d].",
+            "\"happened\": second syllable reduces to a syllabic n, [ˈhæpn̩d]."
           ],
-          "intonationAndChunking": "I'll HELP you explain what HAPPened ↘ — a steady, supportive close.",
-          "keyDifference": "Fluent delivery runs 'help you' together so the offer lands as one gesture."
+          "intonationAndChunking": "I'll HELP you exPLAIN / what HAPPENED. ↘ — two groups; focus on \"help\" and \"happened.\"",
+          "keyDifference": "Careful speech says \"HAP-pen-ed\" with clear vowels; fluent speech shortens it to \"HAP-nd\" and weakens \"you.\""
         },
-        "naturalSpeechIpa": "/aɪl hɛlp jə ɪkˈspleɪn wʌt ˈhæpənd/",
         "grammar": {
-          "structure": "A future statement: 'I'll help you explain...' using the 'help + object + bare infinitive' pattern, with the embedded question 'what happened' as the object of 'explain'.",
+          "structure": "Main clause: subject \"I\" + \"will\" (contracted) + \"help\" + object \"you\" + bare infinitive \"explain\" + noun clause object \"what happened.\"",
           "points": [
             {
-              "label": "'Help + object + bare infinitive'",
+              "label": "Help + object + bare infinitive",
               "excerpt": "help you explain",
-              "explanation": "After 'help', the infinitive drops its 'to': 'help you explain', not 'help you to explain' (the 'to' version exists but sounds more formal). The pattern shares the work between helper and speaker."
+              "explanation": "American English usually drops \"to\" after \"help\"; \"help you to explain\" is correct but sounds more formal."
             },
             {
-              "label": "Embedded question as object",
-              "excerpt": "explain what happened",
-              "explanation": "'What happened' is a noun clause — the thing to be explained — keeping its statement word order ('what happened', not 'what did happen')."
+              "label": "Wh-noun clause as object",
+              "excerpt": "what happened",
+              "explanation": "\"what\" is the subject of the clause, so there's no \"did\" and no inversion: \"what happened,\" not \"what did happen.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman standing supportively beside a car owner who is on the phone, both looking at his resting dog, parking lot, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a parking lot: a woman stands beside a man as he talks on his phone, leaning in and gesturing toward the car to help describe the situation, while his dog rests in the shade at their feet; warm afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪl ˈhɛlp jə ɪkˈspleɪn wʌt ˈhæpn̩d/"
       }
     }
   ]

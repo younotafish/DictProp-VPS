@@ -13,210 +13,231 @@
       "id": "01",
       "text": "Oh, he's gorgeous!",
       "speaker": "路人女",
-      "ipa": "/oʊ, hiz ˈɡɔrdʒəs/",
+      "ipa": "/oʊ iz ˈɡɔrdʒəs/",
       "image": "rednote/live-lep105/01.webp",
       "sourcePanels": [
         1
       ],
       "focus": "gorgeous",
       "analysis": {
-        "translation": "哇，它也太好看了吧！",
+        "translation": "哇，它好漂亮啊！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'gorgeous' is the everyday American word for striking good looks, used for people, animals, and weather alike. Applied to a dog it sounds warm and admiring, exactly the stranger's intent here.",
+          "status": "shared",
+          "explanation": "Yes — natural and very common; Americans routinely call a good-looking dog \"gorgeous,\" and the exclamation is equally natural in other varieties.",
           "evidence": [
-            "'Gorgeous' is stronger and more enthusiastic than 'cute' or 'pretty', which is why it works as an opening compliment.",
-            "The contraction 'he's' is the normal spoken form; 'he is gorgeous' would sound stiff."
+            "\"gorgeous\" is a standard enthusiastic compliment for pets, not only for people.",
+            "\"he\" for a stranger's dog is normal once the sex is apparent or guessed; Americans rarely call a dog \"it\" in front of the owner.",
+            "\"Oh,\" signals sudden delight on first seeing the dog."
           ]
         },
         "terms": [
           {
             "term": "gorgeous",
-            "chinese": "极美的、华丽的",
+            "chinese": "超漂亮的；好看极了",
             "ipa": "/ˈɡɔrdʒəs/",
-            "originalMeaning": "Very beautiful or attractive. Here it praises the dog's looks; the word ranges from physical beauty to splendid quality in general.",
+            "originalMeaning": "Extremely beautiful or attractive; used enthusiastically of people, animals, places or things; here it praises the dog's looks.",
             "synonyms": [
               "beautiful",
               "stunning",
-              "lovely"
+              "handsome"
             ],
             "antonyms": [
-              "plain",
-              "ugly"
+              "ugly",
+              "plain"
             ],
             "examples": [
-              "Your daughter looks gorgeous in that dress.",
-              "We had gorgeous weather all weekend."
+              "What a gorgeous view — you can see the whole bay from here.",
+              "Your new haircut looks gorgeous."
             ],
-            "historicalEvolution": "From Middle French gorgias, 'elegant, fashionable', possibly linked to gorge, 'throat', through the idea of a proudly held neck and fine jewelry; it entered English in the 15th century meaning showy splendor and settled into 'very beautiful'."
+            "historicalEvolution": "From Old French gorgias, \"elegant, fashionable,\" of uncertain origin; in English since the late 1400s, first of showy dress, later of beauty generally."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊ, hiz ˈɡɔrdʒəs/",
-          "fastIpa": "/oʊ, hiz ˈɡɔrdʒəs/",
-          "carefulSpeakerGuide": "Oh, he's GORgeous!",
+          "slowIpa": "/ˈoʊ | hiz ˈɡɔrdʒəs/",
+          "fastIpa": "/oʊ iz ˈɡɔrdʒəs/",
+          "carefulSpeakerGuide": "OH, / he's GOR-geous!",
           "fastSpeechFeatures": [
-            "The sentence carries one strong beat on 'gor-'; 'he's' stays light and quick."
+            "\"Oh, he's\": the /h/ of \"he's\" often drops, linking to [oʊ iz].",
+            "\"gorgeous\": the second syllable reduces to [dʒəs]; the /r/ is fully pronounced in General American."
           ],
-          "intonationAndChunking": "Oh ↘, / he's GORgeous ↘! — the whole compliment lands on 'gorgeous'.",
-          "keyDifference": "Careful and fluent delivery are nearly identical here; the enthusiasm comes from the high, wide pitch on 'gorgeous', not from reduction."
+          "intonationAndChunking": "OH ↗ / he's GORgeous! ↘ — an excited high rise-fall on \"gorgeous,\" the focus.",
+          "keyDifference": "Careful speech separates \"Oh\" and \"he's\"; fluent speech runs them together and puts all the energy on the first syllable of \"gorgeous.\""
         },
-        "naturalSpeechIpa": "/oʊ, hiz ˈɡɔrdʒəs/",
         "grammar": {
-          "structure": "An exclamation: the interjection 'Oh' plus a subject-predicate clause 'he's gorgeous' with the adjective as complement.",
+          "structure": "Interjection \"Oh,\" + simple clause: subject \"he\" + linking verb \"is\" (contracted) + adjective \"gorgeous.\"",
           "points": [
             {
-              "label": "Adjective complement after 'be'",
-              "excerpt": "he's gorgeous",
-              "explanation": "'Gorgeous' is a subject complement describing 'he'; the linking verb 'is' carries no action, so the adjective does all the descriptive work."
+              "label": "Interjection + exclamatory statement",
+              "excerpt": "Oh, he's gorgeous!",
+              "explanation": "\"Oh\" expresses sudden delight, and the exclamation mark marks an excited statement; no special exclamatory word order (\"How gorgeous he is!\") is needed in speech."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a smiling blonde woman in a beige coat leaning slightly toward a handsome dog outside a sunny sidewalk cafe, admiration on her face, medium shot, natural daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a sunny outdoor café: a delighted young woman bends toward a handsome dog lying beside a table, eyes lit up, while the owner sits with a coffee cup; warm natural light, street café setting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊ iz ˈɡɔrdʒəs/"
       }
     },
     {
       "id": "02",
       "text": "Wait, please don't touch him!",
       "speaker": "狗主人",
-      "ipa": "/weɪt, pliz doʊnt ˈtʌtʃ ɪm/",
+      "ipa": "/ˈweɪʔ | ˈpliz doʊn ˈtʌtʃ ɪm/",
       "image": "rednote/live-lep105/02.webp",
       "sourcePanels": [
         3
       ],
       "focus": "don't touch",
       "analysis": {
-        "translation": "等等，请别摸它！",
+        "translation": "等一下，请别摸它！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'please don't touch him' is the polite-but-firm American way to stop someone mid-action. 'Wait' buys a second, 'please' softens the command, and the negative imperative does the stopping.",
+          "status": "shared",
+          "explanation": "Yes — natural, urgent American English; the wording is neutral and would sound the same in any variety.",
           "evidence": [
-            "Negative imperatives with 'please' are the standard polite prohibition in American speech.",
-            "Dogs are routinely 'him' or 'her' once their sex is known, not 'it', which is why the owner says 'touch him'."
+            "\"Wait,\" as an interjection stops someone mid-action.",
+            "\"please don't touch him\" is the direct, polite-but-urgent request owners use.",
+            "\"touch\" is the right general verb here; \"pet\" would refer specifically to stroking."
           ]
         },
         "terms": [
           {
+            "term": "wait (interjection)",
+            "chinese": "等一下",
+            "ipa": "/weɪt/",
+            "originalMeaning": "Used alone to stop someone from doing something or to interrupt; here it halts the woman's reaching hand.",
+            "synonyms": [
+              "hold on",
+              "stop",
+              "hang on"
+            ],
+            "antonyms": [
+              "go ahead",
+              "go for it"
+            ],
+            "examples": [
+              "Wait, don't eat that — it's been in the fridge for a week.",
+              "Wait, did you lock the front door?"
+            ],
+            "historicalEvolution": "From Old North French waitier, \"to watch, lie in ambush\"; the sense \"stay until something happens\" developed in Middle English, and the bare interjection is modern conversational use."
+          },
+          {
             "term": "don't touch",
-            "chinese": "别碰、别摸",
-            "ipa": "/doʊnt tʌtʃ/",
-            "originalMeaning": "A negative imperative ordering someone not to make physical contact. 'Touch' here means to put a hand on, the exact action being stopped.",
+            "chinese": "别碰；别摸",
+            "ipa": "/ˈdoʊnt ˈtʌtʃ/",
+            "originalMeaning": "A warning not to make physical contact with something or someone; here it stops a stranger from handling the dog.",
             "synonyms": [
               "hands off",
-              "don't pet",
-              "leave alone"
+              "keep your hands off",
+              "leave (it) alone"
             ],
             "antonyms": [
               "go ahead and pet",
               "feel free to touch"
             ],
             "examples": [
-              "Don't touch the stove — it's hot.",
-              "Please don't touch the paintings in the gallery."
+              "Don't touch the stove — it's still hot.",
+              "The sign at the museum says don't touch the paintings."
             ],
-            "historicalEvolution": "'Touch' comes from Old French tochier, 'to touch, strike lightly'; the contracted negative imperative 'don't' became the default spoken prohibition in English by the 19th century."
+            "historicalEvolution": "Touch comes via Old French tochier from Vulgar Latin; it entered English around 1300."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/weɪt, pliz doʊnt tʌtʃ hɪm/",
-          "fastIpa": "/weɪt, pliz doʊnt ˈtʌtʃ ɪm/",
-          "carefulSpeakerGuide": "WAIT, / please don't TOUCH him!",
+          "slowIpa": "/ˈweɪt | ˈpliz ˈdoʊnt ˈtʌtʃ hɪm/",
+          "fastIpa": "/ˈweɪʔ | ˈpliz doʊn ˈtʌtʃ ɪm/",
+          "carefulSpeakerGuide": "WAIT, / please DON'T TOUCH him!",
           "fastSpeechFeatures": [
-            "'Him' reduces to /ɪm/ after the stressed verb, while 'touch' keeps the beat.",
-            "The /t/ of 'don't' is often barely released before the /t/ of 'touch', so the two words run together."
+            "\"Wait\": final /t/ is a glottal stop or unreleased, [weɪʔ].",
+            "\"don't touch\": the /t/ of \"don't\" merges into the /t/ of \"touch,\" [doʊn ˈtʌtʃ].",
+            "\"touch him\": /h/ drops, [tʌtʃ ɪm]."
           ],
-          "intonationAndChunking": "WAIT ↘, / please don't TOUCH him ↘! — the fall on 'touch' makes it an order, not a request.",
-          "keyDifference": "In careful speech 'him' keeps its /h/; in fluent speech it drops to /ɪm/ and the command sounds faster and more urgent."
+          "intonationAndChunking": "WAIT ↘ / please DON'T TOUCH him! ↘ — a sharp fall on \"Wait,\" then strong stress on \"don't\" and \"touch\"; focus on \"touch.\"",
+          "keyDifference": "Careful speech releases every /t/; urgent fluent speech clips \"Wait\" with a glottal stop and runs \"touch him\" together."
         },
-        "naturalSpeechIpa": "/weɪt, pliz doʊnt ˈtʌtʃ ɪm/",
         "grammar": {
-          "structure": "An imperative sentence: 'Wait' as a one-word command, then the negative imperative 'don't touch him' with 'please' as a politeness marker.",
+          "structure": "Interjection \"Wait,\" + negative imperative \"please don't touch him.\"",
           "points": [
             {
-              "label": "Negative imperative",
-              "excerpt": "don't touch him",
-              "explanation": "'Don't + base verb' is how English forbids an action; the subject 'you' is understood and never stated."
-            },
-            {
-              "label": "Politeness marker placement",
-              "excerpt": "please don't touch",
-              "explanation": "Putting 'please' before the negative imperative softens the order without weakening it — the standard rescue formula when you must stop someone fast but stay civil."
+              "label": "Negative imperative with please",
+              "excerpt": "please don't touch him",
+              "explanation": "\"Please\" before \"don't\" softens the command slightly without weakening it; the base verb \"touch\" follows \"don't.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a dog owner in a dark gray jacket raising one palm in a stop gesture toward a woman reaching for his dog outside a cafe, tense but polite moment, medium shot, natural daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at an outdoor café: a dog owner half-rises from her chair, arm outstretched in a stop gesture, as a young woman's hand freezes just above the head of a tense dog lying by the table; natural daylight, coffee cups on the table. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈweɪʔ | ˈpliz doʊn ˈtʌtʃ ɪm/"
       }
     },
     {
       "id": "03",
       "text": "Why did he growl?",
       "speaker": "路人女",
-      "ipa": "/waɪ dɪd hi ˈɡraʊl/",
+      "ipa": "/ˈwaɪ dɪd i ˈɡraʊl/",
       "image": "rednote/live-lep105/03.webp",
       "sourcePanels": [
         5
       ],
       "focus": "growl",
       "analysis": {
-        "translation": "它干嘛冲我低吼？",
+        "translation": "它干嘛冲我低吼啊？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a short, natural American question. 'Growl' is the precise verb for a dog's low threatening sound, and the past-tense 'did' question is how a surprised person asks for a reason on the spot.",
+          "status": "shared",
+          "explanation": "Yes — natural and neutral; \"growl\" is the standard verb for a dog's warning sound in all varieties.",
           "evidence": [
-            "'Growl' is specific to animals (and stomachs); a person would 'snap' or 'grumble', not 'growl', in this literal sense.",
-            "The question asks about the dog's behavior, not the owner's, which keeps it from sounding like an accusation."
+            "\"growl\" names exactly the low, threatening sound a dog makes.",
+            "\"Why did he ...?\" in the simple past asks about something that just happened."
           ]
         },
         "terms": [
           {
             "term": "growl",
-            "chinese": "（狗）低吼",
+            "chinese": "低吼；咆哮",
             "ipa": "/ɡraʊl/",
-            "originalMeaning": "The low, rumbling sound a dog makes in its throat as a warning. It signals discomfort or threat, not an attack itself.",
+            "originalMeaning": "To make a low, rough sound in the throat as a warning or threat, said of animals and sometimes people; here the dog warns the woman away.",
             "synonyms": [
               "snarl",
-              "rumble"
+              "rumble",
+              "grumble"
             ],
             "antonyms": [
-              "whine",
-              "wag"
+              "purr",
+              "whimper"
             ],
             "examples": [
-              "The dog growled when the stranger came too close.",
-              "Don't reach for a dog that is growling."
+              "Our dog growls at the vacuum cleaner every time we turn it on.",
+              "\"Not now,\" he growled, without looking up from his laptop."
             ],
-            "historicalEvolution": "Imitative in origin: Middle English growlen and Old French grouler both echo the rumbling sound itself; the word has described animal warning sounds since the 14th century."
+            "historicalEvolution": "Recorded from the 1600s, probably imitative of the sound; possibly related to an older verb grolle, \"to rumble.\""
           }
         ],
         "pronunciation": {
-          "slowIpa": "/waɪ dɪd hi ɡraʊl/",
-          "fastIpa": "/waɪ dɪd hi ˈɡraʊl/",
+          "slowIpa": "/ˈwaɪ dɪd hi ˈɡraʊl/",
+          "fastIpa": "/ˈwaɪ dɪd i ˈɡraʊl/",
           "carefulSpeakerGuide": "WHY did he GROWL?",
           "fastSpeechFeatures": [
-            "'Did he' links smoothly, with 'he' reduced to /hi/ without stress."
+            "\"did he\": /h/ drops, so [dɪd i], sometimes heard as [dɪɾi].",
+            "\"growl\": one syllable ending in a dark /l/, [ɡraʊɫ]."
           ],
-          "intonationAndChunking": "WHY did he GROWL ↗? — the rise on 'growl' asks for an explanation.",
-          "keyDifference": "Fluent delivery compresses 'why did he' into a quick run-up; only 'growl' carries full weight."
+          "intonationAndChunking": "WHY did he GROWL? ↘ — a wh-question with a fall; focus on \"growl,\" with surprised stress on \"why.\"",
+          "keyDifference": "Careful speech keeps the /h/ of \"he\"; fluent speech drops it so \"did he\" sounds like one word, [dɪɾi]."
         },
-        "naturalSpeechIpa": "/waɪ dɪd hi ˈɡraʊl/",
         "grammar": {
-          "structure": "A past-tense wh-question: 'Why' + auxiliary 'did' + subject 'he' + base verb 'growl'.",
+          "structure": "Wh-question: \"Why\" + auxiliary \"did\" + subject \"he\" + base verb \"growl.\"",
           "points": [
             {
-              "label": "Do-support in questions",
+              "label": "Wh-question with do-support (simple past)",
               "excerpt": "Why did he growl",
-              "explanation": "The auxiliary 'did' carries the past tense, so the main verb returns to its base form 'growl' — never 'did he growled'."
+              "explanation": "The past is carried by \"did,\" so the main verb stays in base form: \"growl,\" not \"growled.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a startled woman pulling her hand back from a dog that is baring its teeth with a low growl at an outdoor cafe, medium shot, natural daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 close-medium shot at an outdoor café: a dog with lips slightly curled and body tense stares up at a startled young woman who pulls her hand back; natural daylight, shallow depth of field on the dog's face. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwaɪ dɪd i ˈɡraʊl/"
       }
     },
     {
       "id": "04",
       "text": "I was only trying to stroke him.",
       "speaker": "路人女",
-      "ipa": "/aɪ wəz ˈoʊnli ˈtraɪɪŋ tə ˈstroʊk ɪm/",
+      "ipa": "/aɪ wəz ˈoʊnli ˈtʃraɪɪn tə ˈstroʊk ɪm/",
       "image": "rednote/live-lep105/04.webp",
       "sourcePanels": [
         6
@@ -225,89 +246,112 @@
       "analysis": {
         "translation": "我只是想摸摸它而已。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'I was only trying to...' is the classic American self-defense frame: it shrinks the intention to something harmless. 'Stroke' is the gentle, correct verb for running a hand over an animal's fur.",
+          "status": "not_american",
+          "explanation": "No — understandable, but \"stroke him\" for touching a dog is British-leaning; an American would say \"I was just trying to pet him.\"",
           "evidence": [
-            "'Only' does the minimizing: it claims the action was small and innocent.",
-            "'Stroke' is gentler and more deliberate than 'pet'; both are natural, but 'stroke' fits a single slow motion over the head or back."
+            "\"stroke\" is the usual British verb for running your hand over a pet; Americans overwhelmingly say \"pet.\"",
+            "To American ears, \"stroke\" can sound clinical or oddly intimate in this context.",
+            "\"only trying to\" is fine, but \"just trying to\" is the more common American minimizer in speech."
           ]
         },
         "terms": [
           {
             "term": "stroke",
-            "chinese": "抚摸、轻抚",
+            "chinese": "抚摸",
             "ipa": "/stroʊk/",
-            "originalMeaning": "To move a hand slowly and gently over a surface, here a dog's fur. As a verb it describes one smooth, repeated caressing motion.",
+            "originalMeaning": "To move your hand gently over something, usually repeatedly in one direction; here it means petting the dog, where Americans would say \"pet.\"",
             "synonyms": [
               "pet",
               "caress",
-              "run your hand over"
+              "rub"
             ],
             "antonyms": [
-              "grab",
-              "pat roughly"
+              "swat",
+              "slap"
             ],
             "examples": [
-              "She stroked the cat until it fell asleep.",
-              "He stroked the dog's ears gently."
+              "He stroked his beard while he thought about the offer.",
+              "She stroked the baby's back until he fell asleep."
             ],
-            "historicalEvolution": "From Old English strācian, 'to stroke, rub gently', related to 'strike' — the same root split into a violent sense ('a stroke of lightning') and this gentle one."
+            "historicalEvolution": "From Old English strācian, \"to caress\"; it is related to strike, but the gentle sense has been separate since Old English."
           },
           {
-            "term": "only trying to",
+            "term": "be only trying to",
             "chinese": "只是想……而已",
             "ipa": "/ˈoʊnli ˈtraɪɪŋ tu/",
-            "originalMeaning": "A minimizing frame: 'try' presents the act as an attempt, and 'only' insists nothing bigger was intended. Together they plead innocent intent.",
+            "originalMeaning": "Used to defend your intentions, saying you meant no harm; here the woman defends her attempt to touch the dog.",
             "synonyms": [
-              "just wanted to",
-              "was only going to"
+              "be just trying to",
+              "only meant to",
+              "just wanted to"
             ],
             "antonyms": [
-              "deliberately",
-              "meant to"
+              "mean to hurt",
+              "be out to"
             ],
             "examples": [
-              "I was only trying to help.",
-              "She was only trying to make conversation."
+              "I was only trying to help — you don't have to yell.",
+              "He's just trying to make you laugh."
             ],
-            "historicalEvolution": "'Only' descends from Old English ānlīc, 'one-like, unique', and its limiting sense — 'nothing more than' — is what gives this frame its defensive force."
+            "historicalEvolution": "Try comes from Old French trier, \"to sift, pick out\"; the sense \"attempt\" developed in English in the 1300s."
+          },
+          {
+            "term": "pet (verb)",
+            "chinese": "抚摸（宠物）",
+            "ipa": "/pɛt/",
+            "originalMeaning": "The everyday American verb for stroking an animal affectionately; it is the natural replacement for \"stroke\" in this line.",
+            "synonyms": [
+              "stroke",
+              "scratch",
+              "pat"
+            ],
+            "antonyms": [
+              "ignore",
+              "shoo away"
+            ],
+            "examples": [
+              "Can my son pet your dog?",
+              "The cat loves being petted behind the ears."
+            ],
+            "historicalEvolution": "The verb pet, \"to treat as a pet, fondle,\" developed from the noun pet in the 1600s; it is the standard American term for touching animals."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ wəz ˈoʊnli ˈtraɪɪŋ tə stroʊk hɪm/",
-          "fastIpa": "/aɪ wəz ˈoʊnli ˈtraɪɪŋ tə ˈstroʊk ɪm/",
-          "carefulSpeakerGuide": "I was ONly TRYing to STROKE him.",
+          "slowIpa": "/aɪ wəz ˈoʊnli ˈtraɪɪŋ tu ˈstroʊk hɪm/",
+          "fastIpa": "/aɪ wəz ˈoʊnli ˈtʃraɪɪn tə ˈstroʊk ɪm/",
+          "carefulSpeakerGuide": "I was ON-ly TRY-ing / to STROKE him.",
           "fastSpeechFeatures": [
-            "'To' weakens to /tə/ before 'stroke', and 'him' drops its /h/ to /ɪm/.",
-            "'Trying to' often compresses toward 'tryna' in very casual speech, but here it stays clear."
+            "\"was\": weak form [wəz].",
+            "\"trying\": /tr/ affricates to [tʃr], and -ing may become [ɪn].",
+            "\"to stroke him\": \"to\" weakens to [tə] and the /h/ drops, [tə ˈstroʊk ɪm]."
           ],
-          "intonationAndChunking": "I was only TRYing / to STROKE him ↘ — the fall at the end sounds hurt and defensive.",
-          "keyDifference": "Careful speech pronounces 'trying to' fully; fluent speech reduces 'to' and 'him', throwing the stress onto 'stroke', the action being defended."
+          "intonationAndChunking": "I was ONly TRYing ↗ / to STROKE him. ↘ — defensive stress on \"only,\" focus on \"stroke.\"",
+          "keyDifference": "Careful speech gives full \"was\" and \"to\"; fluent speech weakens them and drops the /h/ of \"him,\" leaving \"only\" and \"stroke\" prominent."
         },
-        "naturalSpeechIpa": "/aɪ wəz ˈoʊnli ˈtraɪɪŋ tə ˈstroʊk ɪm/",
         "grammar": {
-          "structure": "A past-progressive statement: subject 'I' + 'was' + 'trying' + infinitive 'to stroke him', with 'only' focusing the attempt.",
+          "structure": "Simple clause: subject \"I\" + past progressive \"was trying\" with focusing adverb \"only\" + infinitive \"to stroke him.\"",
           "points": [
             {
-              "label": "Past progressive for an interrupted attempt",
-              "excerpt": "was only trying to stroke",
-              "explanation": "The progressive frames the stroking as an action in progress when it was stopped; 'try' makes it an attempt rather than a completed act."
+              "label": "Past progressive for an interrupted action",
+              "excerpt": "was only trying",
+              "explanation": "The progressive presents the attempt as in progress when the dog growled; it also softens the action, as if it never got completed."
             },
             {
-              "label": "Focus adverb 'only'",
-              "excerpt": "only trying",
-              "explanation": "Placed before 'trying', 'only' limits the whole claim: nothing more than an attempt happened."
+              "label": "Try + to-infinitive",
+              "excerpt": "trying to stroke him",
+              "explanation": "\"Try to do\" means attempt; \"try stroking\" would mean experiment with stroking to see what happens."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman withdrawing her half-extended hand above a dog's head, palms open in a gesture of innocent explanation, outdoor cafe setting, medium shot, natural daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at an outdoor café: a young woman steps back with her palms raised apologetically, explaining herself to a dog owner who has a protective hand on her dog's harness; warm natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ wəz ˈoʊnli ˈtʃraɪɪn tə ˈstroʊk ɪm/"
       }
     },
     {
       "id": "05",
       "text": "He was wagging his tail, so I assumed he wanted some attention.",
       "speaker": "路人女",
-      "ipa": "/hi wəz ˈwæɡɪŋ ɪz teɪl, soʊ aɪ əˈsumd hi ˈwɑnɪd səm əˈtɛnʃən/",
+      "ipa": "/hi wəz ˈwæɡɪn ɪz ˈteɪl | soʊ aɪ əˈsumd i ˈwɑnɪd səm əˈtɛnʃn̩/",
       "image": "rednote/live-lep105/05.webp",
       "sourcePanels": [
         8,
@@ -315,254 +359,311 @@
       ],
       "focus": "wagging his tail",
       "analysis": {
-        "translation": "它刚才明明在摇尾巴，我还以为它想让人摸摸呢。",
+        "translation": "它在摇尾巴，所以我以为它想让人摸摸它。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — completely natural American reasoning-out-loud. 'Wagging his tail' is the fixed phrase for a dog's side-to-side tail movement, and 'I assumed' honestly labels the guess that turned out wrong.",
+          "status": "shared",
+          "explanation": "Yes — natural, idiomatic English; \"wagging his tail\" and \"wanted some attention\" are exactly how Americans talk about dogs, and the line is neutral across varieties.",
           "evidence": [
-            "A wagging tail is popularly read as friendliness, so the assumption is the natural one an American would report.",
-            "'So' links observation to conclusion the way spoken English prefers — no formal 'therefore' needed."
+            "\"wagging his tail\" is the standard collocation; English uses \"his\" with the dog's body part, not \"the tail.\"",
+            "\"so I assumed\" sets up the mistaken inference the owner will correct.",
+            "\"wanted some attention\" is the usual phrase for a pet seeking petting or play."
           ]
         },
         "terms": [
           {
-            "term": "wagging his tail",
-            "chinese": "摇着尾巴",
-            "ipa": "/ˈwæɡɪŋ hɪz teɪl/",
-            "originalMeaning": "A dog moving its tail quickly from side to side. Owners read it as a body-language signal, though it can mean arousal rather than friendliness — the misunderstanding at the heart of this scene.",
+            "term": "wag one's tail",
+            "chinese": "摇尾巴",
+            "ipa": "/ˈwæɡ wʌnz ˈteɪl/",
+            "originalMeaning": "Of a dog, to move the tail quickly from side to side, often read as friendliness or excitement; here the woman took it as an invitation.",
             "synonyms": [
-              "wagging",
-              "swishing his tail"
+              "swish one's tail",
+              "wiggle"
             ],
             "antonyms": [
-              "tucking his tail",
-              "holding his tail still"
+              "tuck one's tail"
             ],
             "examples": [
-              "The puppy came over, wagging his tail.",
-              "A wagging tail does not always mean a dog is happy."
+              "The puppy wagged her tail so hard her whole body wiggled.",
+              "Our dog always wags his tail when he hears the car pull in."
             ],
-            "historicalEvolution": "'Wag' comes from Old English wagian, 'to move back and forth, shake'; the tail-specific use has been the word's most familiar home for centuries."
+            "historicalEvolution": "Wag is from Middle English waggen, probably of Scandinavian origin; it has been used of dogs' tails since at least the 1500s."
           },
           {
-            "term": "assumed",
-            "chinese": "想当然地以为",
-            "ipa": "/əˈsumd/",
-            "originalMeaning": "Took something to be true without checking. 'I assumed' is the standard way to admit a mistaken inference without blaming anyone.",
+            "term": "assume",
+            "chinese": "以为；想当然地认为",
+            "ipa": "/əˈsum/",
+            "originalMeaning": "To believe something is true without proof; here it marks the woman's mistaken reading of the dog.",
             "synonyms": [
-              "figured",
-              "took it for granted",
-              "guessed"
+              "figure",
+              "take it",
+              "presume"
             ],
             "antonyms": [
-              "verified",
-              "knew for sure"
+              "confirm",
+              "verify",
+              "know"
             ],
             "examples": [
-              "I assumed the store would still be open.",
-              "Don't assume he got the message — check."
+              "I assumed the store would be open on Sunday, but it wasn't.",
+              "Don't assume everyone knows the plan — send a reminder."
             ],
-            "historicalEvolution": "From Latin assumere, 'to take up, take to oneself'; the sense 'suppose without proof' grew from 'taking' an idea into one's head unexamined."
+            "historicalEvolution": "From Latin assumere, \"to take up\"; the sense \"suppose, take for granted\" developed in English in the 1500s."
+          },
+          {
+            "term": "want (some) attention",
+            "chinese": "想要人关注／想被摸",
+            "ipa": "/ˈwɑnt səm əˈtɛnʃən/",
+            "originalMeaning": "To seek interaction or affection from others; of a pet, to want to be petted or played with; here it is the woman's guess about the dog.",
+            "synonyms": [
+              "want affection",
+              "want to be petted",
+              "crave attention"
+            ],
+            "antonyms": [
+              "want to be left alone",
+              "need space"
+            ],
+            "examples": [
+              "The cat keeps sitting on my keyboard — she clearly wants attention.",
+              "Toddlers act out when they want some attention."
+            ],
+            "historicalEvolution": "Attention is from Latin attentio, \"a heeding\"; the sense of affectionate notice given to a person or pet is a modern extension."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/hi wəz ˈwæɡɪŋ hɪz teɪl, soʊ aɪ əˈsumd hi ˈwɑntɪd səm əˈtɛnʃən/",
-          "fastIpa": "/hi wəz ˈwæɡɪŋ ɪz teɪl, soʊ aɪ əˈsumd hi ˈwɑnɪd səm əˈtɛnʃən/",
-          "carefulSpeakerGuide": "He was WAGging his TAIL, / so I aSSUMED he WANTed some aTTENtion.",
+          "slowIpa": "/hi wəz ˈwæɡɪŋ hɪz ˈteɪl | soʊ aɪ əˈsumd hi ˈwɑntɪd səm əˈtɛnʃən/",
+          "fastIpa": "/hi wəz ˈwæɡɪn ɪz ˈteɪl | soʊ aɪ əˈsumd i ˈwɑnɪd səm əˈtɛnʃn̩/",
+          "carefulSpeakerGuide": "He was WAG-ging his TAIL, / so I as-SUMED / he WANT-ed some at-TEN-tion.",
           "fastSpeechFeatures": [
-            "'Wanted' flaps to /ˈwɑnɪd/, the classic American t-flap between vowels.",
-            "'His' loses its /h/ in the tail phrase, running as /ɪz teɪl/."
+            "\"wagging his\": casual -ing and dropped /h/, [ˈwæɡɪn ɪz].",
+            "\"wanted\": the /t/ after /n/ often disappears, [ˈwɑnɪd].",
+            "\"assumed he\": /h/ drops, [əˈsumd i].",
+            "\"attention\": final syllable becomes syllabic /n/, [əˈtɛnʃn̩]."
           ],
-          "intonationAndChunking": "He was WAGging his TAIL ↗, / so I aSSUMED he WANTed some aTTENtion ↘ — the first group rises as the evidence, the second falls as the conclusion.",
-          "keyDifference": "Careful delivery keeps 'wanted' as /ˈwɑntɪd/; fluent delivery flaps the t and weakens 'his' and 'some', so the rhythm groups around 'wagging', 'assumed', and 'attention'."
+          "intonationAndChunking": "He was WAGging his TAIL ↗ / so I asSUMED ↗ / he WANTed some atTENtion. ↘ — three chunks; focus on \"tail\" and \"attention,\" with \"assumed\" stressed as the mistaken step.",
+          "keyDifference": "Careful speech pronounces every /h/ and the /t/ in \"wanted\"; fluent speech drops them, producing [ˈwɑnɪd] and a smooth run through each chunk."
         },
-        "naturalSpeechIpa": "/hi wəz ˈwæɡɪŋ ɪz teɪl, soʊ aɪ əˈsumd hi ˈwɑnɪd səm əˈtɛnʃən/",
         "grammar": {
-          "structure": "Two clauses joined by 'so': a past-progressive observation ('He was wagging his tail') and a past-tense inference ('I assumed...') with a nested content clause 'he wanted some attention'.",
+          "structure": "Main clause \"He was wagging his tail\" + coordinator \"so\" + clause \"I assumed\" + object clause \"(that) he wanted some attention.\"",
           "points": [
             {
-              "label": "Result conjunction 'so'",
-              "excerpt": "so I assumed",
-              "explanation": "'So' marks the second clause as the conclusion drawn from the first — the spoken equivalent of 'therefore' but lighter."
+              "label": "Past progressive for background",
+              "excerpt": "He was wagging his tail",
+              "explanation": "The progressive describes what was going on at the time, the background to her decision."
             },
             {
-              "label": "Content clause after 'assumed'",
-              "excerpt": "assumed he wanted some attention",
-              "explanation": "The clause after 'assumed' drops the complementizer 'that' — normal in speech — and reports the content of the assumption."
+              "label": "Coordinator so (result)",
+              "excerpt": "so I assumed",
+              "explanation": "\"So\" introduces a result or conclusion drawn from the first clause."
+            },
+            {
+              "label": "Backshift in a reported thought",
+              "excerpt": "assumed he wanted",
+              "explanation": "After past \"assumed,\" the content clause uses past \"wanted\" for the same moment; \"that\" is omitted, as usual in speech."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a friendly-looking dog wagging its tail beside a cafe table while a woman watches it with a puzzled, well-meaning expression, medium shot, natural daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at an outdoor café: a dog lying by a table wags its tail loosely while a smiling young woman leans in with her hand reaching toward it, the owner looking up in alarm; warm natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hi wəz ˈwæɡɪn ɪz ˈteɪl | soʊ aɪ əˈsumd i ˈwɑnɪd səm əˈtɛnʃn̩/"
       }
     },
     {
       "id": "06",
       "text": "That doesn't necessarily mean he's comfortable.",
       "speaker": "狗主人",
-      "ipa": "/ðæt ˈdʌzənt ˌnɛsəˈsɛrəli min hiz ˈkʌmftɚbəl/",
+      "ipa": "/ðæt ˈdʌzn̩ ˌnɛsəˈsɛrəli ˈmin iz ˈkʌmftɚbl̩/",
       "image": "rednote/live-lep105/06.webp",
       "sourcePanels": [
         10
       ],
       "focus": "necessarily",
       "analysis": {
-        "translation": "摇尾巴不代表它就愿意（被摸）。",
+        "translation": "那不一定说明它觉得自在。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is the polished, educational way an American corrects a misconception without sounding rude. 'Doesn't necessarily mean' is the standard hedge for 'that sign is not proof'.",
+          "status": "shared",
+          "explanation": "Yes — natural, measured English; \"doesn't necessarily mean\" is the standard polite way to correct an assumption in American and other varieties.",
           "evidence": [
-            "'Necessarily' is the key softener: it denies the automatic inference, not the possibility.",
-            "Owners and trainers use exactly this sentence pattern when teaching dog body language."
+            "\"not necessarily\" softens the correction: it rejects the inference without calling the woman wrong outright.",
+            "\"comfortable\" is the usual word in American dog-behavior talk for a relaxed, unthreatened animal.",
+            "\"That\" refers back to the tail-wagging."
           ]
         },
         "terms": [
           {
-            "term": "necessarily",
-            "chinese": "必然、一定",
-            "ipa": "/ˌnɛsəˈsɛrəli/",
-            "originalMeaning": "In 'doesn't necessarily mean', it blocks a guaranteed conclusion: the sign may point one way, but it does not prove it. The whole phrase is a fixed tool for correcting overconfident readings.",
+            "term": "not necessarily",
+            "chinese": "不一定；未必",
+            "ipa": "/ˈnɑt ˌnɛsəˈsɛrəli/",
+            "originalMeaning": "Used to say that something is not always or automatically true; here it denies that tail-wagging always means a happy dog.",
             "synonyms": [
-              "automatically",
-              "always",
-              "invariably"
+              "not always",
+              "not automatically",
+              "not by definition"
             ],
             "antonyms": [
-              "possibly",
-              "sometimes"
+              "definitely",
+              "always",
+              "inevitably"
             ],
             "examples": [
-              "A wagging tail doesn't necessarily mean a dog is friendly.",
-              "Expensive doesn't necessarily mean better."
+              "Expensive wine isn't necessarily better.",
+              "\"So you're moving?\" \"Not necessarily — I'm just looking.\""
             ],
-            "historicalEvolution": "From Latin necessarius, 'unavoidable, indispensable'; in logic and everyday argument it came to mark what follows by necessity — exactly the link this sentence denies."
+            "historicalEvolution": "Necessarily is from necessary (Latin necessarius, \"unavoidable\"); \"not necessarily\" as a hedging phrase is long established in English."
+          },
+          {
+            "term": "comfortable",
+            "chinese": "自在；放松",
+            "ipa": "/ˈkʌmftɚbəl/",
+            "originalMeaning": "Relaxed and free from worry or fear in a situation; here it describes the dog feeling at ease around a stranger.",
+            "synonyms": [
+              "at ease",
+              "relaxed",
+              "calm"
+            ],
+            "antonyms": [
+              "uncomfortable",
+              "uneasy",
+              "stressed"
+            ],
+            "examples": [
+              "I don't feel comfortable leaving my laptop in the car.",
+              "Take your time — sign up only when you're comfortable with the terms."
+            ],
+            "historicalEvolution": "From Anglo-French confortable, \"strengthening, consoling\"; the sense \"at ease\" developed in the 1700s–1800s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðæt ˈdʌzənt ˌnɛsəˈsɛrəli min hiz ˈkʌmfərtəbəl/",
-          "fastIpa": "/ðæt ˈdʌzənt ˌnɛsəˈsɛrəli min hiz ˈkʌmftɚbəl/",
-          "carefulSpeakerGuide": "That DOESn't NECesSARily mean he's COMfortable.",
+          "slowIpa": "/ðæt ˈdʌzənt ˌnɛsəˈsɛrəli ˈmin hiz ˈkʌmftɚbəl/",
+          "fastIpa": "/ðæt ˈdʌzn̩ ˌnɛsəˈsɛrəli ˈmin iz ˈkʌmftɚbl̩/",
+          "carefulSpeakerGuide": "That DOES-n't nec-es-SAR-i-ly MEAN / he's COM-fort-a-ble.",
           "fastSpeechFeatures": [
-            "'Comfortable' compresses in fluent speech to three syllables, /ˈkʌmftɚbəl/, dropping the middle vowel.",
-            "'Doesn't' keeps a clear /nt/ cluster because it carries the negation."
+            "\"doesn't necessarily\": /t/ drops before /n/, [ˈdʌzn̩ ˌnɛsə-].",
+            "\"necessarily\": American stress on the third syllable, [ˌnɛsəˈsɛrəli], unlike British [ˈnɛsəsərəli].",
+            "\"comfortable\": three syllables, [ˈkʌmftɚbl̩], not four.",
+            "\"mean he's\": /h/ drops, [min iz]."
           ],
-          "intonationAndChunking": "That doesn't NECesSARily mean / he's COMfortable ↘ — stress on 'necessarily' flags the correction.",
-          "keyDifference": "The careful version spells out every syllable of 'comfortable'; the fluent version swallows one, which is how Americans actually say this very common word."
+          "intonationAndChunking": "That DOESn't necesSARily MEAN ↗ / he's COMfortable. ↘ — a fall-rise feel on \"necessarily\" signals a polite correction; focus on \"comfortable.\"",
+          "keyDifference": "Careful speech pronounces \"comfortable\" in four syllables and keeps the /t/ of \"doesn't\"; fluent American speech uses three syllables and drops the /t/."
         },
-        "naturalSpeechIpa": "/ðæt ˈdʌzənt ˌnɛsəˈsɛrəli min hiz ˈkʌmftɚbəl/",
         "grammar": {
-          "structure": "A negative statement: demonstrative subject 'That' (pointing back to the tail-wagging) + 'doesn't necessarily mean' + content clause 'he's comfortable'.",
+          "structure": "Simple clause: subject \"That\" + negative verb \"doesn't mean\" modified by \"necessarily\" + object clause \"(that) he's comfortable.\"",
           "points": [
             {
-              "label": "Negation with a hedge adverb",
+              "label": "Hedging adverb in a negative",
               "excerpt": "doesn't necessarily mean",
-              "explanation": "The negation attaches to 'necessarily', not to 'mean': the sentence denies certainty, leaving room for the dog sometimes being comfortable — precise, non-confrontational logic."
+              "explanation": "\"Necessarily\" after the negative limits the denial: not \"it means the opposite,\" only \"it doesn't prove it.\""
             },
             {
-              "label": "Anaphoric 'That'",
+              "label": "Demonstrative referring back",
               "excerpt": "That doesn't",
-              "explanation": "'That' refers back to the whole preceding observation (the wagging tail), a standard way to comment on a just-described fact."
+              "explanation": "\"That\" points to the whole previous idea (the tail-wagging), a common way to pick up the other speaker's point."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a calm dog owner gesturing gently as he explains something to a woman beside his dog at an outdoor cafe, instructive mood, medium shot, natural daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at an outdoor café: a calm dog owner gently explains to a young woman, pointing toward her dog whose tail is low and body stiff beside the table; natural daylight, coffee on the table. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðæt ˈdʌzn̩ ˌnɛsəˈsɛrəli ˈmin iz ˈkʌmftɚbl̩/"
       }
     },
     {
       "id": "07",
       "text": "He went stiff when you reached over his head.",
       "speaker": "狗主人",
-      "ipa": "/hi wɛn stɪf wɛn jə ritʃt ˈoʊvɚ ɪz hɛd/",
+      "ipa": "/hi wɛn ˈstɪf wɛn jə ˈritʃt ˈoʊvɚ ɪz ˈhɛd/",
       "image": "rednote/live-lep105/07.webp",
       "sourcePanels": [
         11
       ],
       "focus": "went stiff",
       "analysis": {
-        "translation": "你刚才把手伸到它头顶时，它整个身体都僵住了。",
+        "translation": "你手伸到它头顶上的时候，它整个身子都僵住了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'went stiff' is exactly how American dog people describe a dog freezing up. The sentence gives the observable evidence for the warning, which is how trainers teach people to read dogs.",
+          "status": "shared",
+          "explanation": "Yes — natural and precise; \"went stiff\" and \"reached over his head\" are idiomatic in American and other varieties alike.",
           "evidence": [
-            "'Go stiff' is the set phrase for a body suddenly tensing, in dogs and people alike.",
-            "Reaching over a dog's head is the specific trigger named — concrete detail, not vague blame."
+            "\"went stiff\" uses go + adjective for a sudden physical change, the usual pattern for bodies (\"went pale,\" \"went limp\").",
+            "\"reached over his head\" exactly describes the hand moving above the dog, a known trigger for fear.",
+            "American speakers might also say \"he froze up\" or \"he tensed up.\""
           ]
         },
         "terms": [
           {
-            "term": "went stiff",
-            "chinese": "（身体）僵住了",
-            "ipa": "/wɛnt stɪf/",
-            "originalMeaning": "Suddenly became rigid and tense. 'Go' plus an adjective marks a change of state, and for a dog this freeze is a recognized stress signal that can precede a snap.",
+            "term": "go stiff",
+            "chinese": "身体僵住",
+            "ipa": "/ɡoʊ ˈstɪf/",
+            "originalMeaning": "To suddenly become rigid, usually from fear or tension; here it describes the dog's body freezing as a warning sign.",
             "synonyms": [
-              "froze",
-              "tensed up",
-              "went rigid"
+              "tense up",
+              "freeze",
+              "stiffen"
             ],
             "antonyms": [
-              "relaxed",
-              "loosened up"
+              "relax",
+              "loosen up",
+              "go limp"
             ],
             "examples": [
-              "The dog went stiff when the stranger leaned over him.",
-              "She went stiff with fear."
+              "She went stiff when she heard footsteps behind her.",
+              "The cat went stiff and stared at the window."
             ],
-            "historicalEvolution": "'Stiff' is Old English stīf, 'rigid, unbending'; the change-of-state pattern 'go + adjective' (go stiff, go quiet, go red) has been productive in English for centuries."
+            "historicalEvolution": "Stiff is from Old English stīf; go + adjective for a change of state (go bad, go quiet) has been common since Middle English."
           },
           {
-            "term": "reached over",
-            "chinese": "把手伸过……上方",
-            "ipa": "/ritʃt ˈoʊvɚ/",
-            "originalMeaning": "Extended a hand above and toward something. Reaching over a dog's head, rather than toward its chest, is the approach trainers warn against because the dog reads it as looming and threatening.",
+            "term": "reach over",
+            "chinese": "把手伸过（头顶／某物上方）",
+            "ipa": "/ˈritʃ ˈoʊvɚ/",
+            "originalMeaning": "To stretch your arm across or above someone or something; here it describes the woman's hand moving over the dog's head.",
             "synonyms": [
-              "leaned over",
-              "stretched a hand over"
+              "lean over",
+              "stretch over"
             ],
             "antonyms": [
-              "held back",
-              "kept your hand down"
+              "pull back",
+              "withdraw"
             ],
             "examples": [
-              "He reached over the fence to pat the horse.",
-              "Don't reach over a strange dog's head."
+              "He reached over and turned off the alarm without opening his eyes.",
+              "Don't reach over other people's plates at dinner."
             ],
-            "historicalEvolution": "'Reach' is Old English rǣcan, 'to stretch out the hand'; the particle 'over' adds the arc above the head that makes the gesture risky here."
+            "historicalEvolution": "Reach is from Old English rǣcan, \"stretch out, extend\"; over adds the idea of across or above."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/hi wɛnt stɪf wɛn ju ritʃt ˈoʊvɚ hɪz hɛd/",
-          "fastIpa": "/hi wɛn stɪf wɛn jə ritʃt ˈoʊvɚ ɪz hɛd/",
+          "slowIpa": "/hi ˈwɛnt ˈstɪf wɛn ju ˈritʃt ˈoʊvɚ hɪz ˈhɛd/",
+          "fastIpa": "/hi wɛn ˈstɪf wɛn jə ˈritʃt ˈoʊvɚ ɪz ˈhɛd/",
           "carefulSpeakerGuide": "He went STIFF / when you REACHED over his HEAD.",
           "fastSpeechFeatures": [
-            "'Went' often loses its final /t/ before 'stiff', running as /wɛn stɪf/.",
-            "'You' weakens to /jə/ and 'his' drops its /h/ in the unstressed run-up."
+            "\"went stiff\": /t/ drops in the cluster, [wɛn ˈstɪf].",
+            "\"reached over\": the /t/ of -ed links into the vowel, [ritʃtoʊvɚ].",
+            "\"his\": /h/ drops, [ɪz].",
+            "\"you\": weak [jə]."
           ],
-          "intonationAndChunking": "He went STIFF ↘ / when you reached over his HEAD ↘ — the first group states the reaction, the second names the cause.",
-          "keyDifference": "Careful speech keeps the /t/ of 'went' and the /h/ of 'his'; fluent speech drops both, so the sentence pivots on 'stiff' and 'head'."
+          "intonationAndChunking": "He went STIFF ↘ / when you REACHED over his HEAD. ↘ — focus on \"stiff\" and \"head,\" the cause and the effect.",
+          "keyDifference": "Careful speech keeps the /t/ of \"went\" and the /h/ of \"his\"; fluent speech drops them and links \"reached over\" into one sweep."
         },
-        "naturalSpeechIpa": "/hi wɛn stɪf wɛn jə ritʃt ˈoʊvɚ ɪz hɛd/",
         "grammar": {
-          "structure": "A past-tense main clause 'He went stiff' plus a temporal subordinate clause 'when you reached over his head'.",
+          "structure": "Main clause \"He went stiff\" + adverbial clause of time \"when you reached over his head.\"",
           "points": [
             {
-              "label": "Change-of-state 'go + adjective'",
+              "label": "Go + adjective (sudden change)",
               "excerpt": "went stiff",
-              "explanation": "'Go' here is not movement; it marks entering a state, like 'go quiet' or 'go bald'. The past form 'went' keeps the event anchored at the moment she reached."
+              "explanation": "\"Go\" is a linking verb for sudden, often involuntary changes; \"became stiff\" is more formal, and \"got stiff\" suggests gradual stiffness."
             },
             {
-              "label": "'When' clause as evidence",
+              "label": "When-clause in the simple past",
               "excerpt": "when you reached over his head",
-              "explanation": "The when-clause pins the freeze to her exact gesture, turning a general warning into observed fact."
+              "explanation": "Both clauses are simple past, showing two events in sequence: the reach, then the instant reaction."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a dog standing rigid and tense as a woman's hand hovers above its head, owner watching closely, outdoor cafe, close medium shot, natural daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 close-medium shot at an outdoor café: a young woman's hand hovers above a dog's head while the dog freezes rigidly, ears back and eyes wide; natural daylight, café tables blurred in background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hi wɛn ˈstɪf wɛn jə ˈritʃt ˈoʊvɚ ɪz ˈhɛd/"
       }
     },
     {
       "id": "08",
       "text": "He's a rescue, and he's just had an operation.",
       "speaker": "狗主人",
-      "ipa": "/hiz ə ˈrɛskju, ən hiz dʒʌs hæd ən ˌɑpəˈreɪʃən/",
+      "ipa": "/hiz ə ˈrɛskju | ən iz dʒəs ˈhæd ən ˌɑpəˈreɪʃn̩/",
       "image": "rednote/live-lep105/08.webp",
       "sourcePanels": [
         12,
@@ -570,91 +671,91 @@
       ],
       "focus": "rescue",
       "analysis": {
-        "translation": "它是只救助犬，而且刚做完手术。",
+        "translation": "它是救助回来的狗，而且刚做完手术。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'a rescue' is the standard American noun for an adopted shelter or rescue-organization animal. 'He's just had an operation' uses the present perfect exactly as an American would to explain a recent, still-relevant event.",
+          "status": "not_american",
+          "explanation": "No — mostly natural, but \"he's just had an operation\" leans British; an American would usually say \"He's a rescue, and he just had surgery.\"",
           "evidence": [
-            "Calling a dog 'a rescue' instantly tells an American the dog came from a shelter and may have an unknown, possibly rough history.",
-            "The British-tinged alternative would be 'an operation' too — but the whole frame, 'rescue' as a noun for the dog itself, is characteristically American usage."
+            "\"a rescue\" as a noun for a rescued pet is everyday American usage.",
+            "Americans more often say \"had surgery\" than \"had an operation,\" especially for pets.",
+            "\"he's just had\" (present perfect with just) is the British pattern; American speech commonly uses the simple past with just: \"he just had.\""
           ]
         },
         "terms": [
           {
-            "term": "rescue",
-            "chinese": "被救助（收养）的动物",
+            "term": "rescue (noun)",
+            "chinese": "救助犬；领养来的救助动物",
             "ipa": "/ˈrɛskju/",
-            "originalMeaning": "As a noun for an animal: one that was taken in from a shelter, the street, or a bad home. Saying 'he's a rescue' explains both the dog's origin and why he may be wary of strangers.",
+            "originalMeaning": "An animal adopted from a shelter or rescue group, often after neglect or abandonment; here it explains why the dog is wary of strangers.",
             "synonyms": [
-              "a shelter dog",
-              "an adopted dog",
-              "a rescue dog"
+              "rescue dog",
+              "shelter dog",
+              "adopted dog"
             ],
             "antonyms": [
-              "a purebred from a breeder",
-              "a puppy-mill dog"
+              "purebred from a breeder"
             ],
             "examples": [
-              "Our cat is a rescue from the local shelter.",
-              "Rescues sometimes need extra time to trust people."
+              "Both of our cats are rescues from the local shelter.",
+              "She's a rescue, so she's still a little shy around men."
             ],
-            "historicalEvolution": "From Old French rescourre, 'to free, deliver'; the animal sense grew with the modern shelter movement, where 'rescue' shifted from the act of saving to the saved animal itself."
+            "historicalEvolution": "Rescue comes via Old French rescoure from Latin; the noun for a rescued animal became widespread in American English in the late 20th century with the rise of rescue organizations."
           },
           {
-            "term": "had an operation",
-            "chinese": "做了手术",
-            "ipa": "/hæd ən ˌɑpəˈreɪʃən/",
-            "originalMeaning": "Underwent surgery. 'Just' in front of it marks the event as very recent, which is why the dog is still sore and nervous about being touched.",
+            "term": "have an operation",
+            "chinese": "做手术",
+            "ipa": "/ˈhæv ən ˌɑpəˈreɪʃən/",
+            "originalMeaning": "To undergo surgery; here it explains the dog's recent surgery and sensitivity. Americans more often say \"have surgery.\"",
             "synonyms": [
-              "had surgery",
-              "was operated on"
+              "have surgery",
+              "go under the knife",
+              "have a procedure"
             ],
-            "antonyms": [
-              "recovered fully",
-              "got a clean bill of health"
-            ],
+            "antonyms": [],
             "examples": [
-              "He's just had an operation, so he needs rest.",
-              "She had an operation on her knee last spring."
+              "My grandfather had an operation on his knee last spring.",
+              "The vet said our cat might need an operation to remove the lump."
             ],
-            "historicalEvolution": "'Operation' in the surgical sense comes from Latin operatio, 'a working'; the medical use — a deliberate procedure performed on the body — dates to the 17th century."
+            "historicalEvolution": "Operation is from Latin operatio, \"a working\"; the surgical sense dates from the late 1500s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/hiz ə ˈrɛskju, ənd hiz dʒʌst hæd ən ˌɑpəˈreɪʃən/",
-          "fastIpa": "/hiz ə ˈrɛskju, ən hiz dʒʌs hæd ən ˌɑpəˈreɪʃən/",
-          "carefulSpeakerGuide": "He's a REScue, / and he's JUST had an operAtion.",
+          "slowIpa": "/hiz ə ˈrɛskju | ænd hiz ˈdʒʌst ˈhæd ən ˌɑpəˈreɪʃən/",
+          "fastIpa": "/hiz ə ˈrɛskju | ən iz dʒəs ˈhæd ən ˌɑpəˈreɪʃn̩/",
+          "carefulSpeakerGuide": "He's a RES-cue, / and he's JUST HAD an op-er-A-tion.",
           "fastSpeechFeatures": [
-            "'And' reduces to /ən/ and 'just' drops its /t/ before 'had', a routine consonant-cluster simplification.",
-            "'He's' appears twice in its light contracted form."
+            "\"and he's\": \"and\" reduces to [ən] and the /h/ drops, [ən iz].",
+            "\"just had\": /t/ drops before /h/, [dʒəs hæd].",
+            "\"had an\": the /d/ links into \"an,\" [hædən].",
+            "\"operation\": final syllable syllabic /n/, [ˌɑpəˈreɪʃn̩]."
           ],
-          "intonationAndChunking": "He's a REScue ↗, / and he's just had an operAtion ↘ — two facts offered as one explanation.",
-          "keyDifference": "Careful delivery keeps 'just had' fully articulated; fluent delivery clips 'just' to /dʒʌs/, keeping the recency without the extra consonant."
+          "intonationAndChunking": "He's a RESCUE ↗ / and he's just had an opeRAtion. ↘ — two chunks; focus on \"rescue\" and \"operation,\" the two reasons.",
+          "keyDifference": "Careful speech gives full \"and\" and \"just\"; fluent speech reduces them and links \"had an operation\" into a smooth run."
         },
-        "naturalSpeechIpa": "/hiz ə ˈrɛskju, ən hiz dʒʌs hæd ən ˌɑpəˈreɪʃən/",
         "grammar": {
-          "structure": "Two coordinated present-perfect clauses: 'He's a rescue' (contracted 'is' with a noun complement) and 'he's just had an operation' (present perfect).",
+          "structure": "Two independent clauses joined by \"and\": \"He's a rescue\" + \"he's just had an operation.\"",
           "points": [
             {
-              "label": "Present perfect for recent relevance",
+              "label": "Present perfect with just",
               "excerpt": "he's just had an operation",
-              "explanation": "The present perfect plus 'just' ties a finished surgery to the present moment — it explains the dog's current soreness and nerves, which a simple past would not stress."
+              "explanation": "\"Has just + past participle\" marks a very recent event with present relevance (he is still recovering). American English often uses simple past instead: \"he just had.\""
             },
             {
-              "label": "Noun complement identity",
-              "excerpt": "He's a rescue",
-              "explanation": "'A rescue' classifies the dog by origin in one word; no extra clause ('that we adopted') is needed for an American listener."
+              "label": "Contraction ambiguity: he's",
+              "excerpt": "he's just had",
+              "explanation": "Here \"he's\" = \"he has\" (auxiliary before a past participle), whereas in \"He's a rescue\" it = \"he is.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a gentle adopted dog resting beside its owner at an outdoor cafe, a small shaved patch and stitches faintly visible on its side, tender mood, medium shot, natural daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at an outdoor café: a dog with a small shaved patch and bandage on its side rests on a blanket beside a table while its owner gently rests a hand on it and talks to a concerned young woman; soft natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hiz ə ˈrɛskju | ən iz dʒəs ˈhæd ən ˌɑpəˈreɪʃn̩/"
       }
     },
     {
       "id": "09",
       "text": "He's especially nervous about being touched right now.",
       "speaker": "狗主人",
-      "ipa": "/hiz ɪˈspɛʃəli ˈnɜrvəs əˈbaʊ ˈbiɪŋ tʌtʃt raɪt naʊ/",
+      "ipa": "/hiz əˈspɛʃli ˈnɚvəs əˈbaʊ ˈbiɪŋ ˈtʌtʃt ˈraɪʔ ˈnaʊ/",
       "image": "rednote/live-lep105/09.webp",
       "sourcePanels": [
         15,
@@ -664,83 +765,88 @@
       "analysis": {
         "translation": "它现在特别怕别人碰它。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'nervous about being touched' is natural, precise American phrasing: the passive gerund 'being touched' names exactly what the dog fears, and 'right now' limits it to this recovery period rather than the dog's character.",
+          "status": "shared",
+          "explanation": "Yes — natural, idiomatic English; \"nervous about being touched\" and \"right now\" are standard in American and other varieties.",
           "evidence": [
-            "'Especially' front-loads the warning: this is a temporary peak of nervousness, not the dog's normal state.",
-            "'Right now' does real work — it tells the stranger the sensitivity is current and situational."
+            "\"nervous about\" + gerund is the standard pattern for what causes anxiety.",
+            "The passive gerund \"being touched\" focuses on what happens to the dog.",
+            "\"right now\" stresses that this is temporary, tied to the recent surgery."
           ]
         },
         "terms": [
           {
-            "term": "being touched",
-            "chinese": "被（人）触碰",
-            "ipa": "/ˈbiɪŋ tʌtʃt/",
-            "originalMeaning": "The passive gerund form: receiving touch from others. The dog is not afraid of touching things; it is afraid of hands coming at it, and the passive form puts the dog in the receiving role.",
+            "term": "nervous about",
+            "chinese": "对……感到紧张／害怕",
+            "ipa": "/ˈnɚvəs əˈbaʊt/",
+            "originalMeaning": "Anxious about something that might happen; here the dog is anxious about being handled.",
             "synonyms": [
-              "being handled",
-              "being petted by strangers"
+              "anxious about",
+              "wary of",
+              "uneasy about"
             ],
             "antonyms": [
-              "touching",
-              "reaching out"
+              "relaxed about",
+              "fine with",
+              "comfortable with"
             ],
             "examples": [
-              "The kitten is still nervous about being picked up.",
-              "After surgery he was sore about being touched near the stitches."
+              "I'm a little nervous about driving in the snow.",
+              "He's nervous about meeting her parents this weekend."
             ],
-            "historicalEvolution": "The 'being + past participle' passive gerund became standard in English by the 18th century, replacing older constructions, and is now the only natural way to say this."
+            "historicalEvolution": "From Latin nervosus, \"sinewy\"; the sense \"anxious\" developed in the 1700s, and \"nervous about\" became the standard pattern."
           },
           {
-            "term": "nervous",
-            "chinese": "紧张的、忐忑的",
-            "ipa": "/ˈnɜrvəs/",
-            "originalMeaning": "Uneasy and on edge, expecting something unpleasant. For the dog it means stress arousal — watchful, tense, and likely to react if a hand comes closer.",
+            "term": "right now",
+            "chinese": "现在；眼下",
+            "ipa": "/ˈraɪt ˈnaʊ/",
+            "originalMeaning": "At the present time, often implying a temporary situation; here it signals the dog's sensitivity is due to the recent surgery.",
             "synonyms": [
-              "anxious",
-              "on edge",
-              "jumpy"
+              "at the moment",
+              "currently",
+              "these days"
             ],
             "antonyms": [
-              "calm",
-              "relaxed",
-              "at ease"
+              "normally",
+              "usually",
+              "later"
             ],
             "examples": [
-              "She gets nervous about flying.",
-              "The horse was nervous around loud noises."
+              "I can't talk right now — can I call you back?",
+              "Rents are really high right now."
             ],
-            "historicalEvolution": "From Latin nervosus, 'sinewy, strong'; the meaning slid from 'strong-nerved' to 'having weak, excitable nerves' by the 18th century — the sense used here."
+            "historicalEvolution": "Right as an intensifier meaning \"exactly, immediately\" is old in English; \"right now\" is especially frequent in American speech."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/hiz ɪˈspɛʃəli ˈnɜrvəs əˈbaʊt ˈbiɪŋ tʌtʃt raɪt naʊ/",
-          "fastIpa": "/hiz ɪˈspɛʃəli ˈnɜrvəs əˈbaʊ ˈbiɪŋ tʌtʃt raɪt naʊ/",
-          "carefulSpeakerGuide": "He's eSPEcially NERVous / about BEing TOUCHED right NOW.",
+          "slowIpa": "/hiz ɪˈspɛʃəli ˈnɚvəs əˈbaʊt ˈbiɪŋ ˈtʌtʃt ˈraɪt ˈnaʊ/",
+          "fastIpa": "/hiz əˈspɛʃli ˈnɚvəs əˈbaʊ ˈbiɪŋ ˈtʌtʃt ˈraɪʔ ˈnaʊ/",
+          "carefulSpeakerGuide": "He's es-PE-cial-ly NER-vous / a-bout be-ing TOUCHED / right NOW.",
           "fastSpeechFeatures": [
-            "'About' reduces to /əˈbaʊ/ with a weakened final consonant before 'being'.",
-            "'Right now' is spoken as one stress group, both words strong."
+            "\"especially\": often three syllables with a reduced first vowel, [əˈspɛʃli].",
+            "\"about being\": final /t/ unreleased or glottal before /b/, [əˈbaʊʔ ˈbiɪŋ].",
+            "\"touched\": -ed is [t], [tʌtʃt].",
+            "\"right now\": /t/ becomes a glottal stop before /n/, [raɪʔ naʊ]."
           ],
-          "intonationAndChunking": "He's especially NERVous / about being TOUCHED right NOW ↘ — the sentence builds to 'right now', the time limit that matters.",
-          "keyDifference": "Careful speech separates 'about being touched' word by word; fluent speech links them into one stream, so the passive gerund lands as a single chunk."
+          "intonationAndChunking": "He's esPEcially NERvous ↗ / about being TOUCHED ↗ / right NOW. ↘ — focus on \"touched,\" with emphasis on \"especially\" and a final fall on \"now.\"",
+          "keyDifference": "Careful speech keeps four syllables in \"especially\" and releases the /t/s; fluent speech shortens \"especially\" and glottalizes \"about\" and \"right.\""
         },
-        "naturalSpeechIpa": "/hiz ɪˈspɛʃəli ˈnɜrvəs əˈbaʊ ˈbiɪŋ tʌtʃt raɪt naʊ/",
         "grammar": {
-          "structure": "A present-tense statement: subject 'He' + 'is' + adjective phrase 'especially nervous about being touched' + time adverbial 'right now'.",
+          "structure": "Simple clause: subject \"He\" + linking verb \"is\" + adjective phrase \"especially nervous about being touched\" + time adverbial \"right now.\"",
           "points": [
             {
               "label": "Passive gerund after a preposition",
               "excerpt": "about being touched",
-              "explanation": "After 'about', the verb must be a gerund; the passive 'being touched' keeps the dog as the receiver of the action, which is the whole point — the fear is of others' hands."
+              "explanation": "After \"about,\" a verb takes the -ing form; \"being + past participle\" makes it passive, since the dog receives the touching. \"About touching\" would mean the dog touching something."
             },
             {
-              "label": "Degree adverb 'especially'",
+              "label": "Degree adverb modifying an adjective",
               "excerpt": "especially nervous",
-              "explanation": "'Especially' singles out the present degree as beyond the dog's baseline, preparing the listener for 'right now'."
+              "explanation": "\"Especially\" means \"more than usual\"; it implies the dog is a bit nervous normally and more so now."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a recovering dog shrinking slightly from an approaching hand while its owner shields it gently at an outdoor cafe, sympathetic mood, medium shot, natural daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium close-up at an outdoor café: a dog with a surgical bandage on its side lies tensely on a blanket, looking warily up as the owner shields it with an arm and speaks to someone off-frame; soft natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hiz əˈspɛʃli ˈnɚvəs əˈbaʊ ˈbiɪŋ ˈtʌtʃt ˈraɪʔ ˈnaʊ/"
       }
     },
     {
@@ -748,318 +854,350 @@
       "text": "I didn't realize.",
       "sourceText": "I didn't realise.",
       "speaker": "路人女",
-      "ipa": "/aɪ ˈdɪdn̩ ˈriəˌlaɪz/",
+      "ipa": "/aɪ ˈdɪdn̩ ˈriəlaɪz/",
       "image": "rednote/live-lep105/10.webp",
       "sourcePanels": [
         17
       ],
       "focus": "realize",
       "analysis": {
-        "translation": "我不知道（是这样）。",
+        "translation": "我不知道是这样。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — with the American spelling 'realize'. The burned-in caption in the video actually writes the British spelling 'realise'; the sentence as corrected here is the natural American form, and 'I didn't realize' is the standard short apology-admission when you have acted on a wrong assumption.",
+          "status": "shared",
+          "explanation": "Yes — \"I didn't realize\" is a natural, common apology-tinged admission everywhere; the -ize spelling is the American standard, but the wording itself is shared.",
           "evidence": [
-            "The original caption's 'realise' is British spelling; American English writes 'realize' with a z.",
-            "As a standalone turn, the missing object ('that he was a rescue') is supplied by context — normal ellipsis in conversation."
+            "\"I didn't realize\" with no object is a standard reply meaning \"I wasn't aware (of that).\"",
+            "It concedes the point and implies an apology without saying \"sorry.\"",
+            "American spelling is \"realize\"; British often uses \"realise,\" as in the caption."
           ]
         },
         "terms": [
           {
-            "term": "realize",
-            "chinese": "意识到、察觉",
-            "ipa": "/ˈriəˌlaɪz/",
-            "originalMeaning": "To become aware of a fact you had missed. Here it confesses she had not known the dog was a rescue, which reframes her reaching for him as ignorance, not rudeness.",
+            "term": "I didn't realize",
+            "chinese": "我（之前）没意识到；我不知道",
+            "ipa": "/aɪ ˈdɪdənt ˈriəlaɪz/",
+            "originalMeaning": "Used to say you were not aware of something until now, often as a mild apology; here the woman admits she didn't know about the dog's condition.",
             "synonyms": [
-              "had no idea",
-              "didn't know",
-              "wasn't aware"
+              "I had no idea",
+              "I didn't know",
+              "I wasn't aware"
             ],
             "antonyms": [
-              "knew all along",
-              "realized perfectly well"
+              "I knew",
+              "I was aware"
             ],
             "examples": [
-              "I didn't realize the shop closed at six.",
-              "Sorry — I didn't realize you were waiting."
+              "Oh, I didn't realize you were vegetarian — let me order something else.",
+              "I didn't realize how late it was."
             ],
-            "historicalEvolution": "Built from 'real' plus the verb-forming suffix '-ize', from Greek -izein through Latin; the word meant 'to make real' in the 17th century and 'to grasp as real, become aware' by the 19th. American spelling settled on -ize, British usage widely prefers -ise."
+            "historicalEvolution": "Realize was borrowed from French réaliser in the 1600s, first meaning \"make real\"; the sense \"become aware\" developed in the 1700s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ ˈdɪdənt ˈriəˌlaɪz/",
-          "fastIpa": "/aɪ ˈdɪdn̩ ˈriəˌlaɪz/",
-          "carefulSpeakerGuide": "I DIDn't REALize.",
+          "slowIpa": "/aɪ ˈdɪdənt ˈriəlaɪz/",
+          "fastIpa": "/aɪ ˈdɪdn̩ ˈriəlaɪz/",
+          "carefulSpeakerGuide": "I DID-n't RE-al-ize.",
           "fastSpeechFeatures": [
-            "'Didn't' can compress to a syllabic /n̩/ in fast speech, sounding like 'didn'."
+            "\"didn't\": syllabic /n/ and the final /t/ dropped before /r/, [ˈdɪdn̩].",
+            "\"realize\": three syllables, [ˈriəlaɪz]; casual speech may shorten it to [ˈrilaɪz]."
           ],
-          "intonationAndChunking": "I didn't REALize ↘ — a short falling tone of rueful admission.",
-          "keyDifference": "Careful delivery gives 'didn't' two full beats; fluent delivery lightens it so 'realize' carries the admission."
+          "intonationAndChunking": "I DIDn't REalize. ↘ — a soft fall; focus on \"realize,\" said apologetically.",
+          "keyDifference": "Careful speech releases the /t/ of \"didn't\"; fluent speech ends it at the syllabic /n/ and glides into \"realize.\""
         },
-        "naturalSpeechIpa": "/aɪ ˈdɪdn̩ ˈriəˌlaɪz/",
         "grammar": {
-          "structure": "A short negative past-tense statement with an ellipsed content clause: 'I didn't realize (that he was a rescue / that he shouldn't be touched)'.",
+          "structure": "Simple clause: subject \"I\" + negative past \"didn't realize,\" with the object omitted.",
           "points": [
             {
-              "label": "Ellipsis of the content clause",
+              "label": "Ellipsis of the object",
               "excerpt": "I didn't realize",
-              "explanation": "Conversation lets 'realize' stand without its 'that'-clause when both speakers know exactly what was missed; adding the clause would sound like over-explaining."
+              "explanation": "The object (\"that he was nervous / had surgery\") is understood from the previous line; \"realize\" can stand alone in such replies."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman with a sheepish, apologetic expression, shoulders slightly shrugged, facing a dog owner at an outdoor cafe, medium shot, natural daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 close-medium shot at an outdoor café: a young woman puts a hand to her mouth with an embarrassed, apologetic expression as she looks at a bandaged dog resting by its owner's chair; warm natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈdɪdn̩ ˈriəlaɪz/"
       }
     },
     {
       "id": "11",
       "text": "You could have warned me before I got that close.",
       "speaker": "路人女",
-      "ipa": "/jə kʊdəv ˈwɔrnd mi bɪˈfɔr aɪ ɡɑt ðæt kloʊs/",
+      "ipa": "/jə ˈkʊɾəv ˈwɔrnd mi bəˈfɔr aɪ ˈɡɑʔ ðæt ˈkloʊs/",
       "image": "rednote/live-lep105/11.webp",
       "sourcePanels": [
         18
       ],
       "focus": "could have warned",
       "analysis": {
-        "translation": "你本来可以在我靠近之前提醒我啊。",
+        "translation": "那你也可以在我靠那么近之前提醒我一下啊。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'You could have warned me' is the standard American mild reproach: the modal perfect points at a past action that was possible but never happened. It complains, but stays within the bounds of a civil exchange.",
+          "status": "shared",
+          "explanation": "Yes — natural, idiomatic English; \"You could have warned me\" is the standard way to push back with mild reproach in American and other varieties.",
           "evidence": [
-            "'Could have + past participle' is the go-to American formula for a missed chance to prevent trouble.",
-            "'That close' measures her distance to the dog — a spatial detail Americans add to make the complaint concrete."
+            "\"could have warned\" expresses criticism of a missed opportunity in the past.",
+            "\"that close\" uses that as an adverb meaning \"so,\" common in speech.",
+            "\"before I got that close\" uses get + adjective for movement into a position."
           ]
         },
         "terms": [
           {
-            "term": "could have warned",
-            "chinese": "本来可以提醒（却没提醒）",
-            "ipa": "/kʊd hæv wɔrnd/",
-            "originalMeaning": "The modal perfect of reproach: warning was possible in the past and did not happen. It assigns mild blame while staying a statement about the past, not an attack on character.",
+            "term": "could have (done)",
+            "chinese": "本可以……（却没有）",
+            "ipa": "/ˈkʊd əv/",
+            "originalMeaning": "Used to say something was possible in the past but didn't happen, often as a complaint; here the woman says the owner failed to warn her.",
             "synonyms": [
-              "should have told me",
-              "could have said something"
+              "might have",
+              "should have"
             ],
             "antonyms": [
-              "did warn me",
-              "told me in time"
+              "couldn't have"
             ],
             "examples": [
-              "You could have warned me the floor was wet.",
-              "He could have called before showing up."
+              "You could have told me the meeting was canceled!",
+              "We could have taken the train, but we drove instead."
             ],
-            "historicalEvolution": "'Warn' is Old English warnian, 'to give notice, make aware'; the reproach use of 'could have' grew as modal perfects settled into their modern counterfactual roles in the 18th–19th centuries."
+            "historicalEvolution": "Could + perfect infinitive for unrealized past possibility is recorded from Middle English; spelling it \"could of\" reflects the spoken form but is nonstandard."
           },
           {
-            "term": "got that close",
-            "chinese": "靠得那么近",
-            "ipa": "/ɡɑt ðæt kloʊs/",
-            "originalMeaning": "Came within that short distance. 'Get' marks the movement into proximity, and 'that close' points back to the actual distance she reached — close enough to touch the dog.",
+            "term": "warn",
+            "chinese": "提醒；警告",
+            "ipa": "/wɔrn/",
+            "originalMeaning": "To tell someone in advance about a possible danger or problem; here it means telling her not to approach the dog.",
             "synonyms": [
-              "came that close",
-              "got so near"
+              "give (someone) a heads-up",
+              "alert",
+              "caution"
             ],
             "antonyms": [
-              "kept my distance",
-              "stayed back"
+              "surprise",
+              "catch off guard"
             ],
             "examples": [
-              "I didn't notice the cliff edge until I got that close.",
-              "Don't let the toddler get that close to the stove."
+              "The forecast warned us about icy roads tonight.",
+              "I wish someone had warned me the movie was three hours long."
             ],
-            "historicalEvolution": "'Close' as a proximity adverb comes from the adjective 'close' (near), from Latin clausus, 'shut' — near enough that the gap is almost shut."
+            "historicalEvolution": "From Old English warnian, \"to take heed, give notice\"; related to wary and beware."
+          },
+          {
+            "term": "get that close",
+            "chinese": "靠得那么近",
+            "ipa": "/ˈɡɛt ˈðæt ˈkloʊs/",
+            "originalMeaning": "To come so near to something, with \"that\" meaning \"so, to that degree\"; here it refers to her approaching the dog.",
+            "synonyms": [
+              "come so close",
+              "get so near"
+            ],
+            "antonyms": [
+              "keep one's distance",
+              "stay back"
+            ],
+            "examples": [
+              "I've never gotten that close to a wild bear before.",
+              "Don't get that close to the edge — the rocks are loose."
+            ],
+            "historicalEvolution": "That as an adverb meaning \"to such a degree\" is old but was long criticized; it is now standard in conversation."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ju kʊd hæv wɔrnd mi bɪˈfɔr aɪ ɡɑt ðæt kloʊs/",
-          "fastIpa": "/jə kʊdəv ˈwɔrnd mi bɪˈfɔr aɪ ɡɑt ðæt kloʊs/",
-          "carefulSpeakerGuide": "You COULD have WARNED me / beFORE I got THAT CLOSE.",
+          "slowIpa": "/ju ˈkʊd hæv ˈwɔrnd mi bɪˈfɔr aɪ ˈɡɑt ˈðæt ˈkloʊs/",
+          "fastIpa": "/jə ˈkʊɾəv ˈwɔrnd mi bəˈfɔr aɪ ˈɡɑʔ ðæt ˈkloʊs/",
+          "carefulSpeakerGuide": "You COULD have WARNED me / be-FORE I got THAT CLOSE.",
           "fastSpeechFeatures": [
-            "'Could have' contracts to /kʊdəv/, often heard as 'could've' or even 'coulda'.",
-            "'You' weakens to /jə/ at the start of the reproach."
+            "\"could have\": reduces to \"could've\" with a flapped /d/, [ˈkʊɾəv].",
+            "\"warned me\": the /d/ is often weak or dropped before /m/, [wɔrn mi].",
+            "\"got that\": /t/ becomes a glottal stop before /ð/, [ɡɑʔ ðæt].",
+            "\"before\": first vowel reduced, [bəˈfɔr]."
           ],
-          "intonationAndChunking": "You could have WARNED me ↗ / before I got that CLOSE ↘ — the grievance peaks on 'warned' and 'close'.",
-          "keyDifference": "Careful speech separates 'could have warned'; fluent speech fuses 'could have' into one weak syllable, so 'warned' carries the blame."
+          "intonationAndChunking": "You COULD have WARNED me ↗ / beFORE I got THAT CLOSE. ↘ — reproachful stress on \"could\" and \"warned\"; focus on \"that close.\"",
+          "keyDifference": "Careful speech keeps \"have\" as [hæv]; fluent speech says \"could've\" [ˈkʊɾəv], and the stressed \"could\" carries the complaint."
         },
-        "naturalSpeechIpa": "/jə kʊdəv ˈwɔrnd mi bɪˈfɔr aɪ ɡɑt ðæt kloʊs/",
         "grammar": {
-          "structure": "A modal-perfect main clause 'You could have warned me' plus a temporal clause 'before I got that close'.",
+          "structure": "Main clause \"You could have warned me\" + adverbial clause of time \"before I got that close.\"",
           "points": [
             {
-              "label": "Modal perfect of reproach",
+              "label": "Modal perfect of criticism (could have + past participle)",
               "excerpt": "could have warned",
-              "explanation": "'Could have + past participle' describes an unrealized past possibility; aimed at a listener, it conventionally reads as a complaint that they failed to act."
+              "explanation": "States that a past action was possible but didn't happen, implying blame; \"should have warned\" would be more accusatory."
             },
             {
-              "label": "'Before' clause anchoring the deadline",
-              "excerpt": "before I got that close",
-              "explanation": "The before-clause sets the last useful moment for the warning — once she was within reach, warning would have been too late."
+              "label": "That as a degree adverb",
+              "excerpt": "that close",
+              "explanation": "\"That\" means \"so\" or \"as close as I did\"; \"so close\" is slightly more formal."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a mildly indignant woman gesturing at the short distance between herself and a dog while its owner listens, outdoor cafe, medium shot, natural daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium two-shot at an outdoor café: a young woman gestures in mild frustration while talking to a seated dog owner, the owner's dog lying calmly by her feet; natural daylight, café tables around. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jə ˈkʊɾəv ˈwɔrnd mi bəˈfɔr aɪ ˈɡɑʔ ðæt ˈkloʊs/"
       }
     },
     {
       "id": "12",
       "text": "You didn't give me a chance.",
       "speaker": "狗主人",
-      "ipa": "/jə ˈdɪdn̩ ɡɪv mi ə tʃæns/",
+      "ipa": "/jə ˈdɪdn̩ ˈɡɪv mi ə ˈtʃæns/",
       "image": "rednote/live-lep105/12.webp",
       "sourcePanels": [
         19
       ],
       "focus": "give me a chance",
       "analysis": {
-        "translation": "你根本没给我（提醒的）机会。",
+        "translation": "你根本没给我开口的机会啊。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'You didn't give me a chance' is the natural American counter-complaint. The phrasal frame 'give someone a chance to do something' leaves the infinitive unspoken because both sides know the chance would have been to warn her.",
+          "status": "shared",
+          "explanation": "Yes — natural, idiomatic English; \"You didn't give me a chance\" is a standard comeback in American and other varieties.",
           "evidence": [
-            "The omitted 'to warn you' is understood from the previous turn — standard conversational ellipsis.",
-            "The sentence mirrors her complaint in form, which is why the exchange feels like a matched pair."
+            "\"give someone a chance\" (to do something) is a common fixed phrase; the infinitive \"to warn you\" is understood.",
+            "The simple past \"didn't give\" points to the specific moment just now."
           ]
         },
         "terms": [
           {
-            "term": "give me a chance",
-            "chinese": "给我一个机会",
-            "ipa": "/ɡɪv mi ə tʃæns/",
-            "originalMeaning": "To allow someone the opportunity to act. Here the opportunity is the few seconds in which a warning was still possible; the phrase protests that the moment never existed.",
+            "term": "give (someone) a chance (to do)",
+            "chinese": "给（某人）机会（做某事）",
+            "ipa": "/ˈɡɪv ə ˈtʃæns/",
+            "originalMeaning": "To allow someone the time or opportunity to do something; here the owner says the woman moved too fast for her to warn her.",
             "synonyms": [
-              "let me",
-              "give me a second",
-              "allow me the chance"
+              "give (someone) time",
+              "let (someone) get a word in"
             ],
             "antonyms": [
-              "never let me",
-              "gave me no time"
+              "cut (someone) off",
+              "jump the gun"
             ],
             "examples": [
-              "Give me a chance to explain.",
-              "He didn't give me a chance to answer."
+              "Give me a chance to explain before you get mad.",
+              "The new coach never gave him a chance to play."
             ],
-            "historicalEvolution": "'Chance' came from Old French cheance, 'that which falls out, luck', from Latin cadere, 'to fall' — originally the fall of dice; 'give a chance' thus hands someone a turn at the fall."
+            "historicalEvolution": "Chance is from Old French cheance, \"falling (of dice),\" from Latin cadere; the sense \"opportunity\" developed in Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ju ˈdɪdənt ɡɪv mi ə tʃæns/",
-          "fastIpa": "/jə ˈdɪdn̩ ɡɪv mi ə tʃæns/",
-          "carefulSpeakerGuide": "You DIDn't give me a CHANCE.",
+          "slowIpa": "/ju ˈdɪdənt ˈɡɪv mi ə ˈtʃæns/",
+          "fastIpa": "/jə ˈdɪdn̩ ˈɡɪv mi ə ˈtʃæns/",
+          "carefulSpeakerGuide": "You DID-n't GIVE me a CHANCE.",
           "fastSpeechFeatures": [
-            "'Didn't' compresses toward a syllabic n in fluent speech."
+            "\"didn't\": syllabic /n/, the final /t/ dropped before /ɡ/, [ˈdɪdn̩].",
+            "\"me a\": links smoothly, [miə].",
+            "\"You\": weak [jə]."
           ],
-          "intonationAndChunking": "You didn't give me a CHANCE ↘ — the fall lands on 'chance', the thing he says he never got.",
-          "keyDifference": "Fluent delivery lightens 'you' and 'didn't' so the denial hits 'give me a chance' as one unit."
+          "intonationAndChunking": "You DIDn't GIVE me a CHANCE. ↘ — stress on \"didn't\" pushes back; focus on \"chance.\"",
+          "keyDifference": "Careful speech releases the /t/ of \"didn't\"; fluent speech drops it and links \"me a chance\" together."
         },
-        "naturalSpeechIpa": "/jə ˈdɪdn̩ ɡɪv mi ə tʃæns/",
         "grammar": {
-          "structure": "A negative past-tense statement with a double-object pattern: 'give' + indirect object 'me' + direct object 'a chance', with the infinitive of purpose ellipsed.",
+          "structure": "Simple clause: subject \"You\" + negative past \"didn't give\" + indirect object \"me\" + direct object \"a chance,\" with the infinitive \"to warn you\" omitted.",
           "points": [
             {
-              "label": "Ellipsed infinitive after 'chance'",
+              "label": "Double-object verb",
               "excerpt": "give me a chance",
-              "explanation": "The full form is 'a chance to warn you'; conversation drops it because the previous sentence named the action. The pattern 'give someone a chance (to do something)' works with or without the tail."
+              "explanation": "\"Give\" takes an indirect object (me) before the direct object (a chance); \"give a chance to me\" is possible but much less natural here."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a dog owner spreading his hands in a 'you never let me' gesture while explaining himself to a woman at an outdoor cafe, medium shot, natural daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at an outdoor café: a dog owner turns in her chair with a firm, slightly exasperated expression, one hand on her dog's harness, addressing a young woman standing nearby; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jə ˈdɪdn̩ ˈɡɪv mi ə ˈtʃæns/"
       }
     },
     {
       "id": "13",
       "text": "Please ask before you touch someone else's dog.",
       "speaker": "狗主人",
-      "ipa": "/pliz æsk bɪˈfɔr jə tʌtʃ ˈsʌmwʌn ˈɛlsɪz dɔɡ/",
+      "ipa": "/ˈpliz ˈæsk bəˈfɔr jə ˈtʌtʃ ˈsʌmwən ˈɛlsəz ˈdɔɡ/",
       "image": "rednote/live-lep105/13.webp",
       "sourcePanels": [
         21
       ],
       "focus": "someone else's",
       "analysis": {
-        "translation": "摸别人的狗之前，请先问一声。",
+        "translation": "以后摸别人的狗之前，请先问一声。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is the rule as an American would state it, and it is the sentence the whole scene exists to teach. 'Someone else's dog' is the correct possessive, and the imperative with 'please' states a general etiquette rule, not just a complaint about this incident.",
+          "status": "shared",
+          "explanation": "Yes — natural, polite but firm American English; \"ask before you touch someone else's dog\" is common dog-etiquette advice everywhere.",
           "evidence": [
-            "Trainers and shelters phrase the rule exactly this way: ask first, then touch.",
-            "The possessive 'someone else's' puts the 's on 'else', a point learners often misplace."
+            "\"someone else's\" is the standard possessive of \"someone else.\"",
+            "\"Please ask before you ...\" is a common polite instruction form.",
+            "\"Always ask before you pet a dog\" is a common American variant of this etiquette rule."
           ]
         },
         "terms": [
           {
             "term": "someone else's",
             "chinese": "别人的",
-            "ipa": "/ˈsʌmwʌn ˈɛlsɪz/",
-            "originalMeaning": "Belonging to another person. The possessive marker attaches to 'else', not to 'someone': the dog belongs to 'someone else' as a unit.",
+            "ipa": "/ˈsʌmwʌn ˈɛlsəz/",
+            "originalMeaning": "Belonging to another person, not to you; here it marks the dog as not hers to touch.",
             "synonyms": [
               "another person's",
               "other people's"
             ],
             "antonyms": [
-              "your own",
-              "mine"
+              "your own"
             ],
             "examples": [
-              "Never feed someone else's dog without asking.",
-              "I accidentally took someone else's umbrella."
+              "I accidentally took someone else's umbrella from the stand.",
+              "Don't eat food from someone else's shelf in the office fridge."
             ],
-            "historicalEvolution": "'Else' is Old English elles, 'otherwise, other'; the group possessive 'someone else's' — where 's clings to the last word of the phrase — has been standard since Middle English."
+            "historicalEvolution": "Putting the possessive 's on else, not on someone (someone's else), became standard in the 1800s."
           },
           {
-            "term": "ask before you touch",
-            "chinese": "先问再摸",
-            "ipa": "/æsk bɪˈfɔr ju tʌtʃ/",
-            "originalMeaning": "The etiquette sequence in four words: permission first, contact second. 'Ask' here means ask the owner's permission, not ask a question in general.",
+            "term": "ask before you (do)",
+            "chinese": "做……之前先问一声",
+            "ipa": "/ˈæsk bɪˈfɔr ju/",
+            "originalMeaning": "A courtesy rule meaning \"get permission first\"; here it states the basic etiquette for approaching a stranger's dog.",
             "synonyms": [
-              "ask first",
-              "get permission before petting"
+              "check first",
+              "get permission"
             ],
             "antonyms": [
-              "just reach out",
-              "pet without asking"
+              "just go ahead",
+              "help yourself"
             ],
             "examples": [
-              "Always ask before you touch a service dog.",
-              "Kids are taught to ask before they touch any dog."
+              "Please ask before you borrow my car.",
+              "Always ask before you post photos of other people's kids."
             ],
-            "historicalEvolution": "'Ask' is Old English āscian; the permission sense — asking as requesting leave to act — is as old as the word itself."
+            "historicalEvolution": "Ask comes from Old English ascian; the request-first sense is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/pliz æsk bɪˈfɔr ju tʌtʃ ˈsʌmwʌn ˈɛlsɪz dɔɡ/",
-          "fastIpa": "/pliz æsk bɪˈfɔr jə tʌtʃ ˈsʌmwʌn ˈɛlsɪz dɔɡ/",
-          "carefulSpeakerGuide": "Please ASK / beFORE you TOUCH / SOMEone ELSE's DOG.",
+          "slowIpa": "/ˈpliz ˈæsk bɪˈfɔr ju ˈtʌtʃ ˈsʌmwʌn ˈɛlsəz ˈdɔɡ/",
+          "fastIpa": "/ˈpliz ˈæsk bəˈfɔr jə ˈtʌtʃ ˈsʌmwən ˈɛlsəz ˈdɔɡ/",
+          "carefulSpeakerGuide": "Please ASK / be-FORE you TOUCH / SOME-one ELSE'S DOG.",
           "fastSpeechFeatures": [
-            "'You' weakens to /jə/ inside the before-clause, keeping 'touch' prominent."
+            "\"before you\": both reduce, [bəˈfɔr jə].",
+            "\"someone\": second syllable reduces, [ˈsʌmwən].",
+            "\"else's\": two syllables, [ˈɛlsəz]."
           ],
-          "intonationAndChunking": "Please ASK before you touch / someone else's DOG ↘ — a calm, rule-stating fall.",
-          "keyDifference": "Fluent delivery groups the sentence into the rule's two halves — ask first, touch second — with 'someone else's dog' as the weight at the end."
+          "intonationAndChunking": "Please ASK ↘ / before you TOUCH ↗ / someone ELSE'S DOG. ↘ — focus on \"ask\" (the request) and \"else's\" (not yours).",
+          "keyDifference": "Careful speech separates each word; fluent speech weakens \"before you\" and \"someone\" so that \"ask,\" \"touch\" and \"else's\" stand out."
         },
-        "naturalSpeechIpa": "/pliz æsk bɪˈfɔr jə tʌtʃ ˈsʌmwʌn ˈɛlsɪz dɔɡ/",
         "grammar": {
-          "structure": "An imperative with an embedded time clause: 'Please ask' + 'before you touch someone else's dog', where the before-clause contains the possessive noun phrase.",
+          "structure": "Imperative \"Please ask\" + adverbial clause of time \"before you touch someone else's dog.\"",
           "points": [
             {
-              "label": "Group possessive",
-              "excerpt": "someone else's dog",
-              "explanation": "When a possessive phrase has more than one word, English puts 's on the final word: 'someone else's', 'the Queen of England's' — never 'someone's else'."
+              "label": "Imperative with please",
+              "excerpt": "Please ask",
+              "explanation": "A polite command; the instruction is general advice, not just about this moment."
             },
             {
-              "label": "Imperative stating a general rule",
-              "excerpt": "Please ask before you touch",
-              "explanation": "The imperative here is not ordering this listener alone; with 'please' it publishes a standing rule of etiquette, which is why it sounds instructive rather than angry."
+              "label": "Present tense in a time clause",
+              "excerpt": "before you touch",
+              "explanation": "Time clauses use the present for future or general events; \"before you will touch\" is wrong."
+            },
+            {
+              "label": "Possessive of an indefinite + else",
+              "excerpt": "someone else's dog",
+              "explanation": "The 's attaches to \"else,\" the end of the phrase, not to \"someone.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a dog owner calmly instructing a woman to ask permission first, his dog sitting beside him at an outdoor cafe, educational mood, medium shot, natural daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at an outdoor café: a dog owner speaks earnestly, palm open in explanation, to a young woman who listens and nods; the dog lies calmly between them under the table; soft natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpliz ˈæsk bəˈfɔr jə ˈtʌtʃ ˈsʌmwən ˈɛlsəz ˈdɔɡ/"
       }
     },
     {
       "id": "14",
       "text": "You're right.",
       "speaker": "路人女",
-      "ipa": "/jər raɪt/",
+      "ipa": "/jɚ ˈraɪʔ/",
       "image": "rednote/live-lep105/14.webp",
       "sourcePanels": [
         22
@@ -1069,285 +1207,336 @@
         "translation": "你说得对。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'You're right' is the universal short concession in American conversation. As a standalone turn it accepts the other person's point completely and closes the argument; the scene uses it as the turning point toward apology.",
+          "explanation": "Yes — \"You're right\" is the natural concession everywhere.",
           "evidence": [
-            "It concedes the specific rule just stated, not everything said before — a precise, face-saving agreement.",
-            "The contracted 'You're' is the only natural spoken form here."
+            "\"You're right\" concedes the point directly; it is warmer than \"Fair enough.\"",
+            "It sets up the apology that follows."
           ]
         },
         "terms": [
           {
             "term": "You're right",
             "chinese": "你说得对",
-            "ipa": "/jɔr raɪt/",
-            "originalMeaning": "A complete concession formula: the speaker grants that the other's statement or rule is correct. Standing alone, it ends disagreement and opens the way to apology or compliance.",
+            "ipa": "/jʊr ˈraɪt/",
+            "originalMeaning": "Used to agree that what someone said is correct, often conceding a point; here the woman accepts the owner's criticism.",
             "synonyms": [
-              "That's right",
-              "Fair point",
-              "You're correct"
+              "Fair enough",
+              "Good point",
+              "Point taken"
             ],
             "antonyms": [
               "You're wrong",
               "I disagree"
             ],
             "examples": [
-              "'You shouldn't feed him.' 'You're right.'",
-              "You're right — I should have asked first."
+              "You're right — I should have called first.",
+              "\"We need more chairs.\" \"You're right, let me grab a few.\""
             ],
-            "historicalEvolution": "'Right' in the sense 'correct' comes from Old English riht, 'straight, just'; the concession formula 'you're right' has been the standard surrender of a point in English conversation for centuries."
+            "historicalEvolution": "Right is from Old English riht, \"just, correct\"; \"you are right\" as a concession is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/jɔr raɪt/",
-          "fastIpa": "/jər raɪt/",
+          "slowIpa": "/jʊr ˈraɪt/",
+          "fastIpa": "/jɚ ˈraɪʔ/",
           "carefulSpeakerGuide": "You're RIGHT.",
           "fastSpeechFeatures": [
-            "'You're' compresses to /jər/, leaving 'right' to carry the whole turn."
+            "\"You're\": weak form [jɚ].",
+            "\"right\": final /t/ often a glottal stop, [raɪʔ]."
           ],
-          "intonationAndChunking": "You're RIGHT ↘ — a short, settled fall that signals surrender of the argument.",
-          "keyDifference": "There is almost nothing to reduce; the weight sits entirely on 'right', and the falling tone does the conceding."
+          "intonationAndChunking": "You're RIGHT. ↘ — a simple fall conceding the point.",
+          "keyDifference": "Careful speech says [jʊr] and releases the /t/; fluent speech says [jɚ] and ends on a glottal stop."
         },
-        "naturalSpeechIpa": "/jər raɪt/",
         "grammar": {
-          "structure": "A minimal statement: subject 'You' + contracted 'are' + adjective complement 'right', with the conceded proposition understood from context.",
+          "structure": "Simple clause: subject \"You\" + linking verb \"are\" (contracted) + adjective \"right.\"",
           "points": [
             {
-              "label": "Adjective 'right' as complement",
+              "label": "Fixed expression",
               "excerpt": "You're right",
-              "explanation": "'Right' here means 'correct', not 'right-hand'; the pattern 'be right/wrong about something' judges a person's claim, which is why it works as a concession."
+              "explanation": "A set concession formula: linking verb + adjective \"right\" (= correct)."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman nodding in sincere agreement, expression softening as she concedes a point to a dog owner at an outdoor cafe, medium shot, natural daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 close-medium shot at an outdoor café: a young woman nods with a sheepish, accepting smile toward a dog owner off-frame, her hands clasped; warm natural daylight, blurred café background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jɚ ˈraɪʔ/"
       }
     },
     {
       "id": "15",
       "text": "I'm sorry I startled him.",
       "speaker": "路人女",
-      "ipa": "/aɪm ˈsɑri aɪ ˈstɑrdl̩d ɪm/",
+      "ipa": "/aɪm ˈsɑri aɪ ˈstɑrɾl̩d ɪm/",
       "image": "rednote/live-lep105/15.webp",
       "sourcePanels": [
         23
       ],
       "focus": "startled",
       "analysis": {
-        "translation": "对不起，我吓到它了。",
+        "translation": "不好意思，把它吓着了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'I'm sorry I startled him' is the natural American apology with its reason attached. 'Startle' is the exact verb for a sudden fright that makes an animal jump, stronger and more precise than 'scared' here.",
+          "status": "shared",
+          "explanation": "Yes — natural and idiomatic; \"I'm sorry I startled him\" is a standard specific apology everywhere.",
           "evidence": [
-            "Apology plus a named cause ('I startled him') is the form Americans are taught: own the specific act, not a vague 'sorry'.",
-            "'Startled' fits a brief fright; 'terrified' would overstate it."
+            "\"I'm sorry\" + clause with no \"that\" is the usual spoken pattern for apologizing for a specific action.",
+            "\"startle\" precisely names a sudden fright, milder than \"scare.\""
           ]
         },
         "terms": [
           {
-            "term": "startled",
-            "chinese": "吓了一跳的；吓到了",
-            "ipa": "/ˈstɑrtəld/",
-            "originalMeaning": "Suddenly frightened or surprised into a jump. As a verb in 'I startled him', it makes the speaker the cause of the dog's fright — the honest admission the apology needs.",
+            "term": "startle",
+            "chinese": "惊吓；吓一跳",
+            "ipa": "/ˈstɑrtəl/",
+            "originalMeaning": "To surprise someone suddenly so that they jump or feel brief fear; here it describes the woman's sudden approach frightening the dog.",
             "synonyms": [
-              "scared",
-              "frightened",
-              "spooked"
+              "scare",
+              "spook",
+              "make (someone) jump"
             ],
             "antonyms": [
-              "calmed",
-              "soothed"
+              "calm",
+              "soothe",
+              "reassure"
             ],
             "examples": [
-              "The loud bang startled the horses.",
-              "Sorry, I didn't mean to startle you."
+              "Sorry, I didn't mean to startle you — I thought you heard me come in.",
+              "A loud bang startled the birds off the wire."
             ],
-            "historicalEvolution": "From Middle English startlen, 'to move suddenly, leap up', a frequentative of 'start'; the word has always carried the sudden bodily jolt that defines it."
+            "historicalEvolution": "From Old English steartlian, \"to kick, struggle\"; the modern sense \"frighten suddenly\" dates from the 1500s."
+          },
+          {
+            "term": "I'm sorry (that) ...",
+            "chinese": "很抱歉……",
+            "ipa": "/aɪm ˈsɑri/",
+            "originalMeaning": "An apology followed by a clause naming exactly what you regret; here it apologizes for frightening the dog.",
+            "synonyms": [
+              "I apologize for",
+              "Sorry about"
+            ],
+            "antonyms": [
+              "I'm glad"
+            ],
+            "examples": [
+              "I'm sorry I forgot your birthday.",
+              "I'm sorry we kept you waiting."
+            ],
+            "historicalEvolution": "Sorry is from Old English sārig, \"distressed\"; the pattern \"sorry (that) + clause\" is standard modern English."
           }
         ],
         "pronunciation": {
           "slowIpa": "/aɪm ˈsɑri aɪ ˈstɑrtəld hɪm/",
-          "fastIpa": "/aɪm ˈsɑri aɪ ˈstɑrdl̩d ɪm/",
-          "carefulSpeakerGuide": "I'm SORry / I STARTled him.",
+          "fastIpa": "/aɪm ˈsɑri aɪ ˈstɑrɾl̩d ɪm/",
+          "carefulSpeakerGuide": "I'm SOR-ry / I STAR-tled him.",
           "fastSpeechFeatures": [
-            "'Startled' can compress to /ˈstɑrdl̩d/ with a syllabic l in quick speech, and 'him' drops to /ɪm/."
+            "\"startled\": the /t/ after /r/ flaps before the syllabic /l/, [ˈstɑrɾl̩d].",
+            "\"startled him\": the /h/ drops, [ˈstɑrɾl̩d ɪm].",
+            "\"sorry I\": the vowels link smoothly, [ˈsɑriaɪ]."
           ],
-          "intonationAndChunking": "I'm SORry I STARTled him ↘ — the apology falls gently, matching the regret.",
-          "keyDifference": "Careful speech keeps 'startled' at two full syllables; fluent speech lightens it and drops the /h/ of 'him', keeping the rhythm on 'sorry' and 'startled'."
+          "intonationAndChunking": "I'm SORry ↗ / I STARtled him. ↘ — focus on \"startled,\" the specific thing she regrets.",
+          "keyDifference": "Careful speech keeps a clear /t/ in \"startled\" and the /h/ of \"him\"; fluent American speech flaps the /t/ and drops the /h/."
         },
-        "naturalSpeechIpa": "/aɪm ˈsɑri aɪ ˈstɑrdl̩d ɪm/",
         "grammar": {
-          "structure": "An apology formula 'I'm sorry' plus a content clause 'I startled him' giving the reason, with the complementizer 'that' omitted.",
+          "structure": "Main clause \"I'm sorry\" + content clause \"(that) I startled him\" with that omitted.",
           "points": [
             {
-              "label": "Reason clause after 'sorry'",
-              "excerpt": "I'm sorry I startled him",
-              "explanation": "'I'm sorry (that)...' attaches the specific cause; the past tense 'startled' owns a completed act, which is what makes the apology credible."
+              "label": "Adjective + content clause",
+              "excerpt": "sorry I startled him",
+              "explanation": "\"Sorry\" takes a that-clause naming the regretted action; \"that\" is normally dropped in speech. \"Sorry for startling him\" is an alternative."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman apologizing with a hand to her chest, looking down at a dog with genuine regret, outdoor cafe, medium shot, natural daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at an outdoor café: a young woman crouches at a respectful distance with an apologetic expression, hands kept to herself, while a wary dog watches her from beside its owner's chair; soft natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪm ˈsɑri aɪ ˈstɑrɾl̩d ɪm/"
       }
     },
     {
       "id": "16",
       "text": "I'll leave him alone.",
       "speaker": "路人女",
-      "ipa": "/aɪl liv ɪm əˈloʊn/",
+      "ipa": "/al ˈliv ɪm əˈloʊn/",
       "image": "rednote/live-lep105/16.webp",
       "sourcePanels": [
         24
       ],
       "focus": "leave him alone",
       "analysis": {
-        "translation": "我不会再打扰它了。",
+        "translation": "我不碰它了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'leave him alone' is the fixed American phrase for stopping all interference with someone. Promising it with 'I'll' is the natural way to close an incident like this.",
+          "status": "shared",
+          "explanation": "Yes — natural and idiomatic; \"I'll leave him alone\" is the ordinary way to promise not to bother someone, in all varieties.",
           "evidence": [
-            "'Leave alone' means zero further contact — no touching, no feeding, no teasing.",
-            "The phrase works for people and animals identically."
+            "\"leave him alone\" is the standard phrasal expression for not bothering or touching.",
+            "\"I'll\" here makes an on-the-spot promise, the typical use of will for decisions made while speaking."
           ]
         },
         "terms": [
           {
-            "term": "leave him alone",
-            "chinese": "别打扰它、让它安静待着",
-            "ipa": "/liv hɪm əˈloʊn/",
-            "originalMeaning": "To stop bothering or interacting with someone entirely. It promises complete non-interference, stronger than just 'stop touching'.",
+            "term": "leave (someone) alone",
+            "chinese": "不打扰（某人）；别去碰",
+            "ipa": "/ˈliv ... əˈloʊn/",
+            "originalMeaning": "To stop bothering, touching or interfering with someone or something; here the woman promises not to touch the dog again.",
             "synonyms": [
-              "let him be",
-              "leave him be",
-              "stop bothering him"
+              "let (someone) be",
+              "back off",
+              "keep away from"
             ],
             "antonyms": [
-              "keep bothering him",
-              "crowd him"
+              "bother",
+              "pester",
+              "mess with"
             ],
             "examples": [
-              "Leave him alone — he's trying to sleep.",
-              "The kids kept teasing the cat until I told them to leave her alone."
+              "Leave your brother alone — he's trying to do his homework.",
+              "If you see a baby deer, leave it alone; its mother is nearby."
             ],
-            "historicalEvolution": "'Alone' is from Middle English 'al one', 'all one, wholly by oneself'; 'leave alone' — to leave someone in that state — has been the standard idiom since the 16th century."
+            "historicalEvolution": "Alone comes from Middle English al one, \"all one, by oneself\"; \"leave alone\" in the sense \"not interfere with\" dates from the 1500s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪl liv hɪm əˈloʊn/",
-          "fastIpa": "/aɪl liv ɪm əˈloʊn/",
-          "carefulSpeakerGuide": "I'll LEAVE him aLONE.",
+          "slowIpa": "/aɪl ˈliv hɪm əˈloʊn/",
+          "fastIpa": "/al ˈliv ɪm əˈloʊn/",
+          "carefulSpeakerGuide": "I'll LEAVE him a-LONE.",
           "fastSpeechFeatures": [
-            "'Him' reduces to /ɪm/, and 'I'll' is a single quick syllable."
+            "\"I'll\": often reduced to [al] or [əl].",
+            "\"leave him alone\": the /h/ drops and the words link, [ˈlivɪməˈloʊn]."
           ],
-          "intonationAndChunking": "I'll LEAVE him aLONE ↘ — a firm, quiet promise with the fall on 'alone'.",
-          "keyDifference": "Fluent delivery strips the phrase to its frame — leave … alone — with the pronoun barely audible in between."
+          "intonationAndChunking": "I'll LEAVE him aLONE. ↘ — one thought group; focus on \"alone.\"",
+          "keyDifference": "Careful speech separates \"leave,\" \"him\" and \"alone\"; fluent speech runs them together as [ˈlivɪməˈloʊn]."
         },
-        "naturalSpeechIpa": "/aɪl liv ɪm əˈloʊn/",
         "grammar": {
-          "structure": "A future-promise statement: 'I'll' (will contracted) + verb phrase 'leave him alone', where 'alone' is an object complement describing the state he will be left in.",
+          "structure": "Simple clause: subject \"I\" + modal \"will\" (contracted) + verb \"leave\" + object \"him\" + object complement \"alone.\"",
           "points": [
             {
-              "label": "'Leave + object + adjective' pattern",
+              "label": "Will for a spontaneous promise",
+              "excerpt": "I'll leave",
+              "explanation": "\"Will\" expresses a decision or promise made at the moment of speaking; \"I'm going to leave him alone\" would sound pre-planned."
+            },
+            {
+              "label": "Object + complement",
               "excerpt": "leave him alone",
-              "explanation": "'Alone' describes the resulting state of the object, like 'leave the door open'; the pattern promises not just stopping, but leaving him in peace."
+              "explanation": "\"Alone\" describes the state the object is left in; the pronoun must come between the verb and \"alone.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman stepping back with open palms, giving a resting dog plenty of space at an outdoor cafe, respectful mood, medium shot, natural daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at an outdoor café: a young woman steps back with her hands held up in a gentle gesture of retreat, while the dog relaxes at its owner's feet; warm natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/al ˈliv ɪm əˈloʊn/"
       }
     },
     {
       "id": "17",
       "text": "Let me replace your coffee while you stay with him.",
       "speaker": "路人女",
-      "ipa": "/lɛm mi rɪˈpleɪs jɚ ˈkɔfi waɪl jə steɪ wɪð ɪm/",
+      "ipa": "/ˈlɛʔ mi rɪˈpleɪs jɚ ˈkɔfi waɪl jə ˈsteɪ wɪð ɪm/",
       "image": "rednote/live-lep105/17.webp",
       "sourcePanels": [
         25
       ],
       "focus": "replace your coffee",
       "analysis": {
-        "translation": "你在这儿陪它吧，我去重新给你买杯咖啡。",
+        "translation": "你陪着它吧，我再给你买杯咖啡。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Let me replace your coffee' is exactly how an American offers to buy a fresh drink after spoiling one. 'Replace' here means 'buy a new one to make up for it', a service-and-apology sense of the word learners often miss.",
+          "status": "shared",
+          "explanation": "Yes — natural and polite; \"Let me replace your coffee\" is idiomatic, though in casual American speech \"Let me get you another coffee\" is more common.",
           "evidence": [
-            "Offering a replacement drink is the standard small compensation after a disturbance at a cafe.",
-            "'While you stay with him' politely assigns the owner to the dog so the errand feels coordinated, not dismissive."
+            "\"Let me ...\" is a standard offer form.",
+            "\"replace your coffee\" implies the original was spilled or ruined; it sounds slightly more formal than \"get you a new coffee.\"",
+            "\"while you stay with him\" naturally frames the offer around the owner's need to stay with the dog."
           ]
         },
         "terms": [
           {
-            "term": "replace your coffee",
-            "chinese": "重新给你买一杯咖啡",
-            "ipa": "/rɪˈpleɪs jɔr ˈkɔfi/",
-            "originalMeaning": "In cafe and apology contexts, 'replace' means to provide a new one at your own cost to make up for the lost or spoiled item — not to swap parts or refill the same cup.",
+            "term": "Let me (do)",
+            "chinese": "让我来……",
+            "ipa": "/ˈlɛt mi/",
+            "originalMeaning": "A polite offer to do something for someone; here the woman offers to buy a new coffee.",
             "synonyms": [
-              "buy you a new coffee",
-              "get you another coffee"
+              "I'll",
+              "Allow me to",
+              "How about I"
             ],
-            "antonyms": [
-              "refill your cup",
-              "leave it"
-            ],
+            "antonyms": [],
             "examples": [
-              "You spilled it? Let me replace your coffee.",
-              "The waiter replaced my soup without charge."
+              "Let me help you with those bags.",
+              "Let me know if you need anything else."
             ],
-            "historicalEvolution": "From Old French replacer, 'to put back in place'; the commercial sense — supplying a fresh item in place of a ruined one — grew with modern retail and service culture."
+            "historicalEvolution": "Let is from Old English lǣtan, \"allow\"; \"let me\" as an offer formula is long established."
           },
           {
-            "term": "stay with him",
-            "chinese": "陪着它、看着它",
-            "ipa": "/steɪ wɪð hɪm/",
-            "originalMeaning": "To remain beside someone who needs watching. It frames the owner's waiting as an active job — keeping the dog calm — which makes her errand offer easy to accept.",
+            "term": "replace",
+            "chinese": "赔一份新的；替换",
+            "ipa": "/rɪˈpleɪs/",
+            "originalMeaning": "To provide a new thing in place of one that was lost, damaged or used up; here it means buying a new coffee to make up for the spilled or ruined one.",
             "synonyms": [
-              "wait with him",
-              "keep him company"
+              "get (you) another",
+              "make up for",
+              "pay for a new"
             ],
             "antonyms": [
-              "come with me",
-              "leave him"
+              "keep",
+              "leave as is"
             ],
             "examples": [
-              "You stay with the kids; I'll get the car.",
-              "She stayed with the injured hiker until help came."
+              "The airline promised to replace my damaged suitcase.",
+              "I'm so sorry I broke your mug — let me replace it."
             ],
-            "historicalEvolution": "'Stay' is Old English stān's cousin via Old French ester and Latin stare, 'to stand' — remaining in place is its oldest core sense."
+            "historicalEvolution": "From re- + place in the 1500s, originally \"put back in place\"; the sense \"provide a substitute for\" developed in the 1600s."
+          },
+          {
+            "term": "stay with",
+            "chinese": "陪着",
+            "ipa": "/ˈsteɪ wɪð/",
+            "originalMeaning": "To remain beside someone, often to look after or comfort them; here the owner stays with her nervous dog.",
+            "synonyms": [
+              "keep (someone) company",
+              "look after",
+              "sit with"
+            ],
+            "antonyms": [
+              "leave",
+              "walk away from"
+            ],
+            "examples": [
+              "Can you stay with Grandma while I run to the pharmacy?",
+              "The nurse stayed with him until he fell asleep."
+            ],
+            "historicalEvolution": "Stay is from Old French ester, from Latin stare, \"stand\"; \"stay with\" meaning remain beside someone is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/lɛt mi rɪˈpleɪs jɔr ˈkɔfi waɪl ju steɪ wɪð hɪm/",
-          "fastIpa": "/lɛm mi rɪˈpleɪs jɚ ˈkɔfi waɪl jə steɪ wɪð ɪm/",
-          "carefulSpeakerGuide": "LET me rePLACE your COFfee / while you STAY with HIM.",
+          "slowIpa": "/ˈlɛt mi rɪˈpleɪs jʊr ˈkɔfi waɪl ju ˈsteɪ wɪð hɪm/",
+          "fastIpa": "/ˈlɛʔ mi rɪˈpleɪs jɚ ˈkɔfi waɪl jə ˈsteɪ wɪð ɪm/",
+          "carefulSpeakerGuide": "Let me re-PLACE your COF-fee / while you STAY with him.",
           "fastSpeechFeatures": [
-            "'Let me' fuses to /lɛm mi/ in fluent speech, and 'your' weakens to /jɚ/.",
-            "'Him' at the end keeps a light /ɪm/ after 'with'."
+            "\"Let me\": /t/ becomes a glottal stop before /m/, [lɛʔ mi].",
+            "\"your\": weak form [jɚ].",
+            "\"with him\": /h/ drops, [wɪð ɪm].",
+            "\"coffee\": General American [ˈkɔfi] or [ˈkɑfi], depending on the speaker."
           ],
-          "intonationAndChunking": "Let me rePLACE your COFfee ↗ / while you STAY with him ↘ — the offer rises, the arrangement settles.",
-          "keyDifference": "Careful speech keeps 'let me' and 'your' separate and full; fluent speech welds them, throwing weight onto 'replace' and 'coffee', the offer itself."
+          "intonationAndChunking": "Let me rePLACE your COFfee ↗ / while you STAY with him. ↘ — focus on \"coffee\" (the offer), then \"stay\" (the arrangement).",
+          "keyDifference": "Careful speech releases the /t/ of \"let\" and the /h/ of \"him\"; fluent speech glottalizes and drops them, making the offer sound casual and warm."
         },
-        "naturalSpeechIpa": "/lɛm mi rɪˈpleɪs jɚ ˈkɔfi waɪl jə steɪ wɪð ɪm/",
         "grammar": {
-          "structure": "An offer formula 'Let me + verb' with the main verb phrase 'replace your coffee', plus a simultaneous-time clause 'while you stay with him'.",
+          "structure": "Imperative \"Let me replace your coffee\" (an offer) + adverbial clause \"while you stay with him.\"",
           "points": [
             {
-              "label": "'Let me' as an offer, not a command",
-              "excerpt": "Let me replace your coffee",
-              "explanation": "Grammatically an imperative, functionally an offer of help: the speaker volunteers herself. It is politer than 'I'll replace it' because it invites the other to accept."
+              "label": "Let me + bare infinitive (offer)",
+              "excerpt": "Let me replace",
+              "explanation": "Technically an imperative asking permission, but used as a polite offer; the verb is a bare infinitive (no \"to\")."
             },
             {
-              "label": "'While' for simultaneous arrangement",
+              "label": "While-clause for simultaneous action",
               "excerpt": "while you stay with him",
-              "explanation": "The while-clause schedules the two actions in parallel — her errand, his waiting — turning an apology into a small plan."
+              "explanation": "\"While\" links two actions happening at the same time: she gets coffee during the time the owner stays with the dog. The present tense refers to the near future."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman gesturing toward a cafe counter as she offers to buy a replacement coffee, the owner staying seated beside his dog, warm reconciling mood, medium shot, natural daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at an outdoor café: a young woman picks up a tipped-over paper coffee cup from a table and gestures toward the café counter, smiling apologetically at the owner who sits petting her calm dog; warm natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlɛʔ mi rɪˈpleɪs jɚ ˈkɔfi waɪl jə ˈsteɪ wɪð ɪm/"
       }
     },
     {
       "id": "18",
       "text": "Thank you.",
       "speaker": "狗主人",
-      "ipa": "/θæŋk jə/",
+      "ipa": "/ˈθæŋkju/",
       "image": "rednote/live-lep105/18.webp",
       "sourcePanels": [
         26
@@ -1357,121 +1546,122 @@
         "translation": "谢谢你。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'Thank you' is the complete, standard thanks in American English; the fuller form (rather than bare 'Thanks') suits this moment because the offer was generous and the mood has just turned warm.",
+          "explanation": "Yes — \"Thank you\" is the standard full thank-you everywhere; here it accepts the offer graciously.",
           "evidence": [
-            "Choosing 'Thank you' over 'Thanks' adds a degree of sincerity after a conflict.",
-            "As its own turn it accepts the offer — no extra words needed."
+            "\"Thank you\" is slightly warmer and more formal than \"Thanks,\" fitting after a tense exchange.",
+            "It accepts the apology and the offer together."
           ]
         },
         "terms": [
           {
-            "term": "Thank you",
+            "term": "thank you",
             "chinese": "谢谢你",
-            "ipa": "/θæŋk ju/",
-            "originalMeaning": "The standard full expression of gratitude. In this exchange it also functions as acceptance: by thanking her, the owner agrees to the replacement coffee.",
+            "ipa": "/ˈθæŋk ju/",
+            "originalMeaning": "The standard expression of gratitude; here it accepts the woman's apology and offer.",
             "synonyms": [
-              "Thanks",
-              "Thanks so much",
-              "I appreciate it"
+              "thanks",
+              "I appreciate it",
+              "that's kind of you"
             ],
             "antonyms": [
-              "No thanks"
+              "no thanks"
             ],
             "examples": [
-              "'Let me get the door.' 'Thank you.'",
-              "Thank you for understanding."
+              "Thank you for coming on such short notice.",
+              "\"Your table is ready.\" \"Thank you.\""
             ],
-            "historicalEvolution": "From Old English þanc, 'thought, gratitude' — the same root as 'think'; to thank was originally to hold someone in grateful thought."
+            "historicalEvolution": "Shortened from \"I thank you\"; thank is from Old English þancian, related to think."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/θæŋk ju/",
-          "fastIpa": "/θæŋk jə/",
+          "slowIpa": "/ˈθæŋk ju/",
+          "fastIpa": "/ˈθæŋkju/",
           "carefulSpeakerGuide": "THANK you.",
           "fastSpeechFeatures": [
-            "'You' can weaken to /jə/ in quick, soft delivery, though after a pause it usually stays /ju/."
+            "\"Thank you\": the /k/ links directly into /j/, [ˈθæŋkju], and the /æ/ before /ŋ/ is often raised toward [eɪ]."
           ],
-          "intonationAndChunking": "THANK you ↘ — a warm, settled fall that closes the exchange.",
-          "keyDifference": "The careful and fluent forms barely differ; sincerity is carried by the slower tempo and the fall."
+          "intonationAndChunking": "THANK you. ↘ — stress on \"thank\"; a warm fall.",
+          "keyDifference": "Careful speech keeps the two words separate; fluent speech runs them into one unit with all the stress on \"thank.\""
         },
-        "naturalSpeechIpa": "/θæŋk jə/",
         "grammar": {
-          "structure": "A formulaic expression standing as a complete turn; historically an ellipsed clause '(I) thank you'.",
+          "structure": "Minor sentence: verb \"Thank\" + object \"you,\" with the subject \"I\" omitted.",
           "points": [
             {
-              "label": "Ellipsis in formulaic turns",
+              "label": "Ellipsis of the subject",
               "excerpt": "Thank you",
-              "explanation": "The subject 'I' is dropped because the formula is fixed; restoring it ('I thank you') would sound ceremonial or old-fashioned."
+              "explanation": "A fixed formula from \"I thank you\"; the subject is always dropped in everyday use."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a dog owner giving a small grateful nod to a woman at an outdoor cafe, his dog calm beside him, warm mood, medium shot, natural daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 close-medium shot at an outdoor café: a dog owner smiles gratefully up at a young woman, one hand resting on her calm dog's back; soft natural daylight, café table with coffee cups. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈθæŋkju/"
       }
     },
     {
       "id": "19",
       "text": "I appreciate that.",
       "speaker": "狗主人",
-      "ipa": "/aɪ əˈpriʃiˌeɪt ðæt/",
+      "ipa": "/aɪ əˈpriʃieɪʔ ðæt/",
       "image": "rednote/live-lep105/19.webp",
       "sourcePanels": [
         27
       ],
       "focus": "appreciate",
       "analysis": {
-        "translation": "那就麻烦了／很感谢。",
+        "translation": "真的很感谢。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'I appreciate that' is the distinctly American upgrade from 'thank you': it names the kindness itself as valuable and sounds warmer and more considered, a very common way to accept an offer gracefully.",
+          "status": "shared",
+          "explanation": "Yes — \"I appreciate that\" is a natural, sincere thank-you, very common in American speech and natural elsewhere too.",
           "evidence": [
-            "It frequently follows 'Thank you' as a second beat, exactly as here — thanks, then appreciation.",
-            "'That' points at the whole offer, not a physical object."
+            "\"appreciate\" expresses gratitude for a specific gesture, more personal than a bare \"thanks.\"",
+            "\"that\" refers to the offer and apology just made; \"I appreciate it\" is an equally common variant."
           ]
         },
         "terms": [
           {
             "term": "I appreciate that",
-            "chinese": "我很感激（这份好意）",
-            "ipa": "/aɪ əˈpriʃiˌeɪt ðæt/",
-            "originalMeaning": "A gratitude formula that acknowledges the thought behind an act. It accepts the offer while telling the giver their gesture registered — stronger and warmer than 'thanks' alone.",
+            "chinese": "谢谢你的好意；我很感激",
+            "ipa": "/aɪ əˈpriʃieɪt ðæt/",
+            "originalMeaning": "A sincere expression of gratitude for a specific action or gesture; here it thanks the woman for her apology and offer.",
             "synonyms": [
-              "That's very kind of you",
-              "I really appreciate it",
-              "Much appreciated"
+              "I appreciate it",
+              "That's kind of you",
+              "Thanks, I mean it"
             ],
             "antonyms": [
-              "Whatever",
-              "No need"
+              "no need",
+              "don't bother"
             ],
             "examples": [
-              "'I'll drive you to the airport.' 'I appreciate that.'",
-              "I appreciate that you stayed late to help."
+              "Thanks for staying late to help — I really appreciate that.",
+              "I appreciate you letting me know ahead of time."
             ],
-            "historicalEvolution": "'Appreciate' comes from Latin appretiāre, 'to set a price on'; its path ran from valuing goods, to valuing qualities, to feeling grateful for them — the gratitude sense is a 19th-century, largely American development."
+            "historicalEvolution": "Appreciate is from Late Latin appretiare, \"to set a price on\"; the sense \"be grateful for\" developed in the 1700s–1800s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ əˈpriʃiˌeɪt ðæt/",
-          "fastIpa": "/aɪ əˈpriʃiˌeɪt ðæt/",
-          "carefulSpeakerGuide": "I apPREciate THAT.",
+          "slowIpa": "/aɪ əˈpriʃieɪt ðæt/",
+          "fastIpa": "/aɪ əˈpriʃieɪʔ ðæt/",
+          "carefulSpeakerGuide": "I ap-PRE-ci-ate THAT.",
           "fastSpeechFeatures": [
-            "'Appreciate' keeps its four syllables even in fluent speech; only the tempo softens."
+            "\"appreciate that\": the final /t/ becomes a glottal stop before /ð/, [əˈpriʃieɪʔ ðæt].",
+            "\"appreciate\": General American usually [əˈpriʃieɪt]; some speakers use [əˈprisieɪt]."
           ],
-          "intonationAndChunking": "I apPREciate that ↘ — a slow, warm fall that lets the gratitude land.",
-          "keyDifference": "Careful and fluent versions are nearly the same; the phrase's weight comes from the long verb, not from reduction."
+          "intonationAndChunking": "I apPREciate that. ↘ — main stress on \"appreciate\"; a warm fall to close the conversation.",
+          "keyDifference": "Careful speech releases the /t/ of \"appreciate\"; fluent speech glottalizes it and keeps \"that\" light."
         },
-        "naturalSpeechIpa": "/aɪ əˈpriʃiˌeɪt ðæt/",
         "grammar": {
-          "structure": "A statement with a demonstrative object: subject 'I' + verb 'appreciate' + object 'that', the demonstrative standing for the entire preceding offer.",
+          "structure": "Simple clause: subject \"I\" + verb \"appreciate\" + object \"that.\"",
           "points": [
             {
-              "label": "Demonstrative as clause substitute",
+              "label": "Transitive verb needing an object",
               "excerpt": "appreciate that",
-              "explanation": "'That' compresses her whole proposal — replacing the coffee while he stays with the dog — into one word; 'appreciate it' would be slightly cooler and more routine."
+              "explanation": "\"Appreciate\" requires an object (\"I appreciate it/that\"); unlike \"thank,\" it can't stand alone in this sense, so *\"I appreciate\" sounds incomplete."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a dog owner smiling gratefully as a woman heads to a cafe counter to buy him a coffee, his dog resting at his feet, warm closing mood, medium shot, natural daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at an outdoor café: a dog owner smiles warmly and nods as a young woman returns with a fresh coffee, the dog resting peacefully at her feet; golden natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ əˈpriʃieɪʔ ðæt/"
       }
     }
   ]

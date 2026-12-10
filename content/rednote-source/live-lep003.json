@@ -13,171 +13,168 @@
       "id": "01",
       "text": "Whoa, hang on.",
       "speaker": "学员",
-      "ipa": "/woʊ hæŋ ɑn/",
+      "ipa": "/ˈwoʊ hæˈŋɑn/",
       "image": "rednote/live-lep003/01.webp",
       "sourcePanels": [
         1
       ],
       "focus": "hang on",
       "analysis": {
-        "translation": "哇，等一下。",
+        "translation": "哎，等一下。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is completely natural spoken American English for an instant, startled pause; 'Whoa' reacts to the surprise and 'hang on' asks the other person to stop for a moment, exactly what the student needs when a hand lands on her back without warning.",
+          "status": "shared",
+          "explanation": "Yes — a completely natural way to stop someone mid-action in casual American speech; “hang on” is common in both American and British English, so the line as a whole is shared rather than distinctively American.",
           "evidence": [
-            "'Whoa' is a common American interjection for surprise or for slowing something down.",
-            "'hang on' as 'wait a moment' is a fixed spoken phrasal verb, distinct from physically hanging onto something."
+            "“Whoa” is the standard interjection for asking someone to stop or slow down when something happens too fast; it is especially frequent in American speech.",
+            "“hang on” is the everyday spoken way to say “wait a moment”; Americans use it alongside “hold on,” which is slightly more common in the US.",
+            "Pairing the two (“Whoa, hang on”) is a typical, polite-but-firm interruption, not rude."
           ]
         },
         "terms": [
           {
             "term": "hang on",
-            "chinese": "等一下；先停一下",
-            "ipa": "/hæŋ ɑn/",
-            "originalMeaning": "As a phrasal verb it means wait or stop briefly. Here it is not about gripping anything; it buys a second while she reacts and prepares to set a boundary.",
+            "chinese": "等一下；稍等",
+            "ipa": "/ˌhæŋ ˈɑn/",
+            "originalMeaning": "An informal way to tell someone to wait or stop for a moment; here, it halts the instructor before she goes any further with the adjustment. Literally, to keep holding onto something.",
             "synonyms": [
-              "wait",
               "hold on",
-              "one moment"
+              "wait a sec",
+              "just a minute"
             ],
             "antonyms": [
-              "keep going",
-              "go ahead"
+              "go ahead",
+              "carry on"
             ],
             "examples": [
-              "Hang on, I need to check that name again.",
-              "Hang on — did she just say Tuesday?"
+              "Hang on, I think I left my phone in the car.",
+              "Can you hang on a second while I check the schedule?"
             ],
-            "historicalEvolution": "Hang comes from Old English hangian, 'to suspend'; the phrasal sense of pausing developed from the image of holding in place rather than moving forward."
+            "historicalEvolution": "The literal sense “to keep a grip on something” is old; the figurative “wait a moment” developed in informal speech in the 19th and early 20th centuries, likely from the idea of holding on while waiting, as on a telephone line."
+          },
+          {
+            "term": "whoa",
+            "chinese": "哎；喂（示意停下）",
+            "ipa": "/woʊ/",
+            "originalMeaning": "An interjection used to make someone stop or slow down, or to react to surprise; here, a quick reflexive reaction to being touched unexpectedly.",
+            "synonyms": [
+              "wait",
+              "hey",
+              "easy"
+            ],
+            "antonyms": [
+              "go on"
+            ],
+            "examples": [
+              "Whoa, slow down, you're driving way too fast.",
+              "Whoa, I didn't expect the whole team to be here."
+            ],
+            "historicalEvolution": "A variant of “ho,” a call used since Middle English to make horses stop; the spelling “whoa” appears in the 19th century, and the extension to people and to surprise came later."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/woʊ hæŋ ɑn/",
-          "fastIpa": "/woʊ hæŋ ɑn/",
-          "carefulSpeakerGuide": "WHOA, HANG ON",
+          "slowIpa": "/ˈwoʊ, hæŋ ˈɑn/",
+          "fastIpa": "/ˈwoʊ hæˈŋɑn/",
+          "carefulSpeakerGuide": "WHOA / hang ON",
           "fastSpeechFeatures": [
-            "'Whoa' keeps its full diphthong /woʊ/ because it carries the surprise.",
-            "'hang on' runs as two linked beats with stress on 'hang'."
+            "“hang on”: the final /ŋ/ of “hang” links straight into the vowel of “on,” so it sounds like [hæˈŋɑn].",
+            "“on”: General American uses the open vowel [ɑ], not British [ɒ]."
           ],
-          "intonationAndChunking": "Whoa, / hang on ↘ — a short reaction group followed by the request to pause; the focus is 'hang on'.",
-          "keyDifference": "Careful and fluent delivery are close here because the phrase is short; fluent delivery simply tightens the pause after 'Whoa' and stresses 'hang'."
+          "intonationAndChunking": "WHOA ↘ / hang ON ↘ — two short falling chunks; the focus is on ON, which carries the request to stop.",
+          "keyDifference": "Careful delivery pauses after “Whoa” and separates “hang” and “on”; fluent delivery runs them together, with “hang on” sounding like one word, “ha-NGON.”"
         },
-        "naturalSpeechIpa": "/woʊ hæŋ ɑn/",
         "grammar": {
-          "structure": "Two-part spoken structure: interjection 'Whoa' + imperative phrasal verb 'hang on' with understood subject 'you'.",
+          "structure": "Interjection “Whoa” + imperative clause “hang on” with an understood subject “you.”",
           "points": [
             {
-              "label": "Imperative phrasal verb",
+              "label": "Imperative",
               "excerpt": "hang on",
-              "explanation": "'hang on' drops its subject as imperatives do; the particle 'on' must stay with the verb — 'hang' alone would mean something else."
-            },
-            {
-              "label": "Interjection as reaction",
-              "excerpt": "Whoa",
-              "explanation": "'Whoa' is not part of the clause grammar; it frames the imperative as a startled reaction rather than a calm request."
+              "explanation": "The bare verb with no subject gives a direct instruction. In this situation it works as an urgent but not rude request; adding “please” would sound slower and more formal for a split-second reaction."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot in a bright yoga studio, a woman in a burgundy top on a mat recoiling slightly with a raised hand as an instructor's hand hovers near her back, both women clearly visible, natural window light, no text, no logos, no watermarks, no illustration, no animation, no 3D render, no collage, no split screen."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a bright yoga studio with wooden floors: a young woman in a low lunge on a mat lifts one hand and turns her head in surprise as a female instructor kneeling beside her has just placed a hand on her lower back; soft morning daylight through large windows, other mats blurred in the background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwoʊ hæˈŋɑn/"
       }
     },
     {
       "id": "02",
       "text": "Please don't touch me without asking.",
       "speaker": "学员",
-      "ipa": "/pliz doʊn tʌtʃ mi wɪˈðaʊɾ ˈæskɪŋ/",
+      "ipa": "/ˈpliz doʊn ˈtʌtʃ mi wɪˈθaʊɾ ˈæskɪŋ/",
       "image": "rednote/live-lep003/02.webp",
       "sourcePanels": [
         3
       ],
       "focus": "without asking",
       "analysis": {
-        "translation": "请不要没问过我就碰我。",
+        "translation": "请别不问一声就碰我。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is natural, polite but firm American English for setting a physical boundary; 'Please' softens the opening while the negative imperative and 'without asking' leave the condition unmistakable.",
+          "status": "shared",
+          "explanation": "Yes — natural, clear, and polite but firm in present-day American English; it is the standard way to state a physical boundary and is used the same way in other varieties.",
           "evidence": [
-            "'Please don't...' is the standard polite negative imperative in American speech.",
-            "'without asking' is the natural compressed way to mean 'without asking me first', with the object understood from context."
+            "“Please don't …” is the ordinary polite form of a prohibition; it softens the command without weakening it.",
+            "“without asking” leaves the object unstated (“without asking me first”), which is how Americans naturally say it.",
+            "Common alternatives in the same register: “Please ask before you touch me” or “Please don't touch me without asking first.”"
           ]
         },
         "terms": [
           {
             "term": "without asking",
-            "chinese": "没问过（我）就……；未经询问",
-            "ipa": "/wɪðˈaʊt ˈæskɪŋ/",
-            "originalMeaning": "Without plus a gerund names a missing precondition. Here the missing step is asking her; the phrase makes consent, not the touch alone, the issue.",
+            "chinese": "不先问一声；擅自",
+            "ipa": "/wɪˈθaʊt ˈæskɪŋ/",
+            "originalMeaning": "Doing something without first getting permission; here, it names exactly what the instructor did wrong — touching before asking.",
             "synonyms": [
               "without permission",
               "without checking first",
               "unasked"
             ],
             "antonyms": [
-              "after asking",
-              "with permission"
+              "with permission",
+              "after asking"
             ],
             "examples": [
-              "Please don't post the photo without asking.",
-              "He borrowed the car without asking."
+              "My roommate keeps borrowing my car without asking.",
+              "Don't post photos of the kids without asking their parents."
             ],
-            "historicalEvolution": "Without descends from Old English wiðutan, 'outside of'; its use before a gerund to mark an absent condition is a long-established English pattern."
-          },
-          {
-            "term": "touch",
-            "chinese": "碰；触摸",
-            "ipa": "/tʌtʃ/",
-            "originalMeaning": "To make physical contact with someone or something. In a boundary sentence like this, even light instructional contact counts as touching.",
-            "synonyms": [
-              "make contact with",
-              "lay a hand on",
-              "put a hand on"
-            ],
-            "antonyms": [
-              "avoid",
-              "keep hands off"
-            ],
-            "examples": [
-              "Don't touch the wet paint.",
-              "She touched his shoulder to get his attention."
-            ],
-            "historicalEvolution": "Touch comes from Old French tochier, 'to strike lightly, touch'; the physical-contact sense has been central since Middle English."
+            "historicalEvolution": "A regular combination of the preposition “without” with a gerund, a pattern in English since Middle English; the phrase itself has no special history."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/pliz doʊnt tʌtʃ mi wɪðˈaʊt ˈæskɪŋ/",
-          "fastIpa": "/pliz doʊn tʌtʃ mi wɪˈðaʊɾ ˈæskɪŋ/",
-          "carefulSpeakerGuide": "please DON'T TOUCH me with-OUT ASK-ing",
+          "slowIpa": "/ˈpliz ˈdoʊnt ˈtʌtʃ mi wɪˈθaʊt ˈæskɪŋ/",
+          "fastIpa": "/ˈpliz doʊn ˈtʌtʃ mi wɪˈθaʊɾ ˈæskɪŋ/",
+          "carefulSpeakerGuide": "PLEASE don't TOUCH me / with-OUT ASK-ing",
           "fastSpeechFeatures": [
-            "The /t/ at the end of 'don't' is held unreleased before 'touch': /doʊn tʌtʃ/.",
-            "The final /t/ of 'without' flaps into 'asking' in fluent speech: /wɪˈðaʊɾ ˈæskɪŋ/."
+            "“don't touch”: the /t/ of “don't” is absorbed into the following /t/, giving [doʊn ˈtʌtʃ].",
+            "“without asking”: the final /t/ of “without” sits between vowels across the word boundary and becomes a flap, [wɪˈθaʊɾ ˈæskɪŋ].",
+            "“me”: unstressed and short, [mi]."
           ],
-          "intonationAndChunking": "Please don't touch me / without asking ↘ — the first group states the prohibition, the second names the missing condition; the focus is 'without asking'.",
-          "keyDifference": "Careful delivery releases the /t/ in 'don't' and 'without'; fluent delivery holds the first and flaps the second, while keeping 'don't touch me' fully clear because it carries the boundary."
+          "intonationAndChunking": "PLEASE don't TOUCH me ↘ / without ASKing ↘ — the main focus is on ASKing, the condition she is insisting on.",
+          "keyDifference": "Careful speech releases the /t/ in “don't” and “without”; fluent speech drops the first and flaps the second, so “without asking” sounds like “with-ow-dasking.”"
         },
-        "naturalSpeechIpa": "/pliz doʊn tʌtʃ mi wɪˈðaʊɾ ˈæskɪŋ/",
         "grammar": {
-          "structure": "Negative imperative clause: 'Please' + 'don't touch me' + prepositional phrase 'without asking' with a gerund.",
+          "structure": "Negative imperative “Please don't touch me” + prepositional phrase of manner “without asking,” whose gerund has an understood subject (you) and object (me).",
           "points": [
             {
               "label": "Negative imperative",
-              "excerpt": "don't touch me",
-              "explanation": "'don't' plus the base verb forms the direct prohibition; 'me' makes clear the boundary is about her body, not touch in general."
+              "excerpt": "Please don't touch me",
+              "explanation": "“Don't” + base verb forbids an action; “please” makes it polite. Unlike “You shouldn't touch me,” the imperative is a direct request about right now and from now on."
             },
             {
-              "label": "Without + gerund",
+              "label": "Preposition + gerund",
               "excerpt": "without asking",
-              "explanation": "'without asking' compresses 'without asking me first'; the gerund keeps the missing action, not a person, in focus."
+              "explanation": "After a preposition English uses the -ing form, not “to ask.” The gerund's subject is the person being addressed, and its object (me, for permission) is left implied because it is obvious."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot in a bright yoga studio, a woman in a burgundy top kneeling on a mat with one palm raised in a polite stop gesture toward a female instructor who is stepping back with hands raised, natural window light, no text, no logos, no watermarks, no illustration, no animation, no 3D render, no collage, no split screen."
+        "imagePrompt": "Photorealistic 16:9 medium close-up in a sunlit yoga studio: a young woman sitting up on her mat with one palm raised in a calm stop gesture, looking directly at a female instructor who has pulled her hands back and looks taken aback; soft natural window light, plants and rolled mats blurred behind them. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpliz doʊn ˈtʌtʃ mi wɪˈθaʊɾ ˈæskɪŋ/"
       }
     },
     {
       "id": "03",
       "text": "I'm sorry.",
       "speaker": "教练",
-      "ipa": "/aɪm ˈsɑri/",
+      "ipa": "/ɑm ˈsɑri/",
       "image": "rednote/live-lep003/03.webp",
       "sourcePanels": [
         5
@@ -187,89 +184,86 @@
         "translation": "对不起。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'I'm sorry' is natural in American English and shared across English varieties; here it is a brief, sincere apology that accepts fault rather than expressing sympathy for someone else's misfortune.",
+          "explanation": "Yes — the standard sincere apology in every variety of English, fully natural for an instructor who realizes she overstepped.",
           "evidence": [
-            "The contraction 'I'm' is the default spoken form for an apology in the moment.",
-            "Context decides the sense: after causing the startle, 'I'm sorry' apologizes; it is not the sympathy use heard at bad news."
+            "“I'm sorry” with the subject is more sincere than a bare “Sorry,” which can sound quick or reflexive.",
+            "Americans often add the reason in casual speech (“I'm so sorry about that”), but the short form is complete on its own."
           ]
         },
         "terms": [
           {
             "term": "I'm sorry",
-            "chinese": "对不起；抱歉",
-            "ipa": "/aɪm ˈsɑri/",
-            "originalMeaning": "A fixed apology formula: the speaker takes responsibility for a small wrong. Here the coach apologizes for touching without asking, before checking whether the student is okay.",
+            "chinese": "对不起",
+            "ipa": "/ˌaɪm ˈsɑri/",
+            "originalMeaning": "A formula for apologizing, or for expressing sympathy; here, a sincere apology for touching without permission.",
             "synonyms": [
-              "I apologize",
               "my apologies",
-              "sorry about that"
+              "I apologize",
+              "my bad"
             ],
-            "antonyms": [
-              "no apology",
-              "not my fault"
-            ],
+            "antonyms": [],
             "examples": [
-              "I'm sorry — I should have knocked first.",
-              "I'm sorry I'm late; the bus was delayed."
+              "I'm sorry I'm late — the train was delayed.",
+              "I'm sorry, I didn't mean to cut you off."
             ],
-            "historicalEvolution": "Sorry descends from Old English sarig, 'sore, pained'; the word moved from feeling sore to feeling regret, and the formula 'I'm sorry' became the standard short apology."
+            "historicalEvolution": "“Sorry” comes from Old English sārig, “distressed, full of sorrow,” related to “sore,” not to “sorrow”; its use as a routine apology formula grew in modern English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm ˈsɑri/",
-          "fastIpa": "/aɪm ˈsɑri/",
-          "carefulSpeakerGuide": "I'M SOR-ry",
+          "slowIpa": "/ˌaɪm ˈsɑri/",
+          "fastIpa": "/ɑm ˈsɑri/",
+          "carefulSpeakerGuide": "I'm SOR-ry",
           "fastSpeechFeatures": [
-            "'I'm' is a single syllable /aɪm/ with no break before 'sorry'.",
-            "Primary stress falls on the first syllable of 'sorry', /ˈsɑ-/."
+            "“I'm”: the diphthong often shortens to [ɑm] or [əm] when unstressed.",
+            "“sorry”: General American [ˈsɑri], with the open vowel of “father” and a clear /r/, not British [ˈsɒri]."
           ],
-          "intonationAndChunking": "I'm sorry ↘ — one short thought group with a soft falling tone that signals sincerity; the focus is 'sorry'.",
-          "keyDifference": "Careful delivery might expand to 'I am sorry'; fluent delivery keeps the contraction and lets the fall on 'sorry' do the apologizing."
+          "intonationAndChunking": "I'm SORry ↘ — one chunk with a fall on SOR; a softer, lower fall sounds more apologetic.",
+          "keyDifference": "Careful speech gives “I'm” its full diphthong; fluent speech shortens it to “um,” so the line sounds like “um-SAH-ree.”"
         },
-        "naturalSpeechIpa": "/aɪm ˈsɑri/",
         "grammar": {
-          "structure": "Declarative clause: contracted subject and linking verb 'I'm' + adjective 'sorry' as subject complement.",
+          "structure": "Single main clause: subject “I” + contracted linking verb “'m” + predicate adjective “sorry.”",
           "points": [
             {
-              "label": "Contracted apology formula",
+              "label": "Linking verb + predicate adjective",
               "excerpt": "I'm sorry",
-              "explanation": "'I'm' fuses 'I am'; the whole phrase functions as a single apology act, not a report about her emotional state."
+              "explanation": "“Sorry” is an adjective describing the speaker's state, so it needs “am”; learners sometimes say “I sorry,” which drops the required verb."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, close medium shot in a bright yoga studio, a female yoga instructor in a dark green top with an apologetic expression and open palms raised slightly, facing a student on a mat, natural window light, no text, no logos, no watermarks, no illustration, no animation, no 3D render, no collage, no split screen."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a bright yoga studio: a female yoga instructor in athletic wear kneels beside a student's mat with both hands lifted slightly away, her face apologetic and concerned, while the seated student looks at her; soft natural light from tall windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɑm ˈsɑri/"
       }
     },
     {
       "id": "04",
       "text": "Are you okay?",
       "speaker": "教练",
-      "ipa": "/ɑr jə oʊˈkeɪ/",
+      "ipa": "/ər jə oʊˈkeɪ/",
       "image": "rednote/live-lep003/04.webp",
       "sourcePanels": [
         6
       ],
       "focus": "okay",
       "analysis": {
-        "translation": "你还好吗？",
+        "translation": "你没事吧？",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'Are you okay?' is the default caring check-in in American English and is shared widely; after startling someone, it asks about both physical comfort and emotional state at once.",
+          "explanation": "Yes — the most common way to check on someone after a scare or a mistake; “okay” is American in origin but now used everywhere, so the line is shared.",
           "evidence": [
-            "'okay' is the everyday American adjective for being unhurt and reasonably fine.",
-            "The yes/no question with 'Are you...' is the standard frame for checking on someone immediately after an incident."
+            "“Are you okay?” asks about both physical and emotional state, which suits an instructor checking whether she hurt or upset the student.",
+            "The spelling “okay” and “OK” are both standard; the question is identical in British English, which also uses “Are you all right?”"
           ]
         },
         "terms": [
           {
             "term": "okay",
-            "chinese": "还好；没事；可以",
+            "chinese": "没事的；还好",
             "ipa": "/oʊˈkeɪ/",
-            "originalMeaning": "In this question it means unhurt and not distressed. The coach is not asking whether the pose was correct; she is checking the person's state after the surprise.",
+            "originalMeaning": "All right; not hurt, upset, or in trouble; here, the instructor asks whether the student is unhurt and not too shaken.",
             "synonyms": [
               "all right",
               "fine",
-              "unhurt"
+              "good"
             ],
             "antonyms": [
               "hurt",
@@ -278,428 +272,448 @@
             ],
             "examples": [
               "You fell pretty hard — are you okay?",
-              "Take a minute if you're not okay."
+              "She's okay now, just a little tired after the surgery."
             ],
-            "historicalEvolution": "Okay is of uncertain origin, popularized in nineteenth-century American English, possibly from a humorous spelling of 'all correct'; it spread worldwide as a general marker of acceptability."
+            "historicalEvolution": "First recorded in Boston newspapers in 1839 as “O.K.,” a jokey abbreviation of “oll korrect” (all correct); popularized by the 1840 presidential campaign and now used worldwide."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ɑr ju oʊˈkeɪ/",
-          "fastIpa": "/ɑr jə oʊˈkeɪ/",
+          "fastIpa": "/ər jə oʊˈkeɪ/",
           "carefulSpeakerGuide": "are you o-KAY",
           "fastSpeechFeatures": [
-            "Unstressed 'you' reduces to /jə/ in fluent speech.",
-            "Stress lands on the second syllable of 'okay', which carries the question's rise."
+            "“Are”: weak form [ər].",
+            "“you”: reduces to [jə] before the stressed word.",
+            "“you okay”: the vowel of “you” glides into “okay” with no break, [jəoʊˈkeɪ]."
           ],
-          "intonationAndChunking": "Are you okay ↗ — one thought group rising at the end as a genuine check-in; the focus is 'okay'.",
-          "keyDifference": "Careful delivery gives 'you' its full /ju/; fluent delivery reduces it to /jə/ and lets the rising tune on 'okay' carry the concern."
+          "intonationAndChunking": "are you oKAY ↗ — one chunk, rising on KAY as in a typical yes/no question.",
+          "keyDifference": "Careful speech says “are” and “you” in full; fluent speech compresses them to “er-yuh,” leaving only KAY strong."
         },
-        "naturalSpeechIpa": "/ɑr jə oʊˈkeɪ/",
         "grammar": {
-          "structure": "Yes/no interrogative clause: inverted auxiliary 'Are' + subject 'you' + adjective 'okay' as complement.",
+          "structure": "Yes/no question: inverted verb “Are” + subject “you” + predicate adjective “okay.”",
           "points": [
             {
-              "label": "Inversion for a yes/no question",
+              "label": "Subject–verb inversion in a yes/no question",
               "excerpt": "Are you",
-              "explanation": "The verb 'are' moves before the subject to form the question; no extra auxiliary is needed with 'be'."
-            },
-            {
-              "label": "Adjective complement",
-              "excerpt": "okay",
-              "explanation": "'okay' describes the subject's state after the linking verb; it answers 'in what condition?', not 'what are you doing?'."
+              "explanation": "With “be,” the verb moves before the subject to form a question, without “do.” In casual speech “You okay?” drops “are” entirely, but the full form is gentler and clearer."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot in a bright yoga studio, a female instructor in a dark green top leaning forward with a concerned expression toward a student kneeling on a mat, hands open and non-threatening, natural window light, no text, no logos, no watermarks, no illustration, no animation, no 3D render, no collage, no split screen."
+        "imagePrompt": "Photorealistic 16:9 close-up two-shot in a sunlit yoga studio: a concerned female instructor leans toward a young woman sitting on her mat, eyebrows raised in a caring check-in, the student still looking slightly startled; warm natural window light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ər jə oʊˈkeɪ/"
       }
     },
     {
       "id": "05",
       "text": "Yeah, you just surprised me.",
       "speaker": "学员",
-      "ipa": "/jæ jə dʒʌs sɚˈpraɪzd mi/",
+      "ipa": "/ˈjæ jə dʒəs sərˈpraɪz mi/",
       "image": "rednote/live-lep003/05.webp",
       "sourcePanels": [
         9
       ],
       "focus": "surprised me",
       "analysis": {
-        "translation": "嗯，你只是刚才吓了我一跳。",
+        "translation": "嗯，就是被你吓了一跳。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is natural, softening American English: 'Yeah' answers the check-in, and 'just' deliberately minimizes the incident to reassure the coach while still naming what happened.",
+          "status": "shared",
+          "explanation": "Yes — natural casual American speech; “surprised” here means “startled,” and “just” downplays it so the instructor doesn't feel accused.",
           "evidence": [
-            "'Yeah' is the informal American affirmative, warmer and more casual than a bare 'Yes' in conversation.",
-            "'just' before a verb is a common American minimizer that shrinks the blame in 'you surprised me'."
+            "“Yeah” is the normal casual “yes” in American conversation.",
+            "“you just surprised me” uses “just” as a minimizer (only, simply), signaling “I'm fine, it was only the shock.”",
+            "Americans might equally say “you just startled me” or “you caught me off guard”; “surprised” is the softer, more common choice."
           ]
         },
         "terms": [
           {
-            "term": "surprised me",
-            "chinese": "吓了我一跳；让我吃了一惊",
-            "ipa": "/sɚˈpraɪzd mi/",
-            "originalMeaning": "The verb phrase reports a sudden, unintended startle. She is explaining a reaction, not accusing the coach of deliberately frightening her.",
+            "term": "surprise someone",
+            "chinese": "让某人吓一跳；出乎某人意料",
+            "ipa": "/sərˈpraɪz ˈsʌmˌwʌn/",
+            "originalMeaning": "To cause someone a sudden feeling of shock because something was unexpected; here, the unexpected touch startled the student.",
             "synonyms": [
-              "startled me",
-              "caught me off guard",
-              "made me jump"
+              "startle",
+              "catch off guard",
+              "take by surprise"
             ],
             "antonyms": [
-              "reassured me",
-              "calmed me down"
+              "warn",
+              "prepare"
             ],
             "examples": [
-              "The loud bang surprised me.",
-              "You surprised me — I didn't hear you come in."
+              "Sorry, I didn't mean to surprise you — I thought you heard me come in.",
+              "The loud knock surprised me so much I dropped my keys."
             ],
-            "historicalEvolution": "Surprise comes from Old French surprise, 'a taking unawares', from Latin superprehendere; being caught unprepared has been at the core of the word from the start."
+            "historicalEvolution": "From Old French surprendre, “to overtake, seize unexpectedly” (sur- “over” + prendre “take”); in English it first meant a sudden military attack and later the feeling of being caught unawares."
           },
           {
             "term": "just",
-            "chinese": "只是；不过是（弱化语气）",
+            "chinese": "只是；不过是",
             "ipa": "/dʒʌst/",
-            "originalMeaning": "As a minimizer it limits the claim: the only problem was the surprise. It keeps the explanation honest without escalating it into a complaint.",
+            "originalMeaning": "Only or simply, used to make something sound smaller or less serious; here, it reassures the instructor that the reaction was only surprise.",
             "synonyms": [
               "only",
-              "merely",
-              "simply"
+              "simply",
+              "merely"
             ],
             "antonyms": [
-              "seriously",
-              "badly",
-              "really"
+              "really",
+              "seriously"
             ],
             "examples": [
-              "I'm not angry, I'm just tired.",
-              "It just slipped; no one got hurt."
+              "Don't worry, it's just a scratch.",
+              "I'm not mad, I'm just tired."
             ],
-            "historicalEvolution": "Just descends from Latin iustus, 'right, lawful'; its minimizing adverb use grew from the sense of 'exactly, only this and nothing more'."
+            "historicalEvolution": "From Latin iustus, “right, exact,” via Old French; the adverb meaning “exactly” led to “only, merely” in early modern English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/jæ ju dʒʌst sɚˈpraɪzd mi/",
-          "fastIpa": "/jæ jə dʒʌs sɚˈpraɪzd mi/",
-          "carefulSpeakerGuide": "YEAH, you just sur-PRISED me",
+          "slowIpa": "/ˈjæ, ju ˈdʒʌst sərˈpraɪzd mi/",
+          "fastIpa": "/ˈjæ jə dʒəs sərˈpraɪz mi/",
+          "carefulSpeakerGuide": "YEAH / you JUST sur-PRISED me",
           "fastSpeechFeatures": [
-            "Unstressed 'you' reduces to /jə/ in fluent speech.",
-            "The final /t/ of 'just' drops before the consonant that follows in fluent speech: /dʒʌs sɚˈpraɪzd/."
+            "“just surprised”: the /t/ of “just” drops before /s/, giving [dʒəs sər-].",
+            "“surprised me”: the past-tense /d/ is squeezed out between /z/ and /m/, [sərˈpraɪz mi].",
+            "“you”: weak form [jə]."
           ],
-          "intonationAndChunking": "Yeah, / you just surprised me ↘ — a short answer group, then the explanation with a falling tone; the focus is 'surprised me'.",
-          "keyDifference": "Careful delivery pronounces 'just' with a clear /t/; fluent delivery drops that /t/ and reduces 'you', keeping the stress on 'surprised'."
+          "intonationAndChunking": "YEAH ↘ / you just surPRISED me ↘ — focus on PRISED; a light, falling tone signals reassurance.",
+          "keyDifference": "Careful speech keeps the /t/ in “just” and the /d/ in “surprised”; fluent speech drops both, so it sounds like “yuh juss sur-PRIZE me.”"
         },
-        "naturalSpeechIpa": "/jæ jə dʒʌs sɚˈpraɪzd mi/",
         "grammar": {
-          "structure": "Declarative clause with discourse opener 'Yeah': subject 'you' + past-tense verb 'surprised' + object 'me', with adverb 'just' before the verb.",
+          "structure": "Discourse marker “Yeah” + main clause: subject “you” + adverb “just” + simple past verb “surprised” + object “me.”",
           "points": [
             {
-              "label": "Minimizing adverb before the verb",
-              "excerpt": "just surprised",
-              "explanation": "Placed before the verb, 'just' limits the event to a startle and nothing worse — a softening choice, not a time reference here."
-            },
-            {
-              "label": "Simple past for a finished moment",
-              "excerpt": "surprised me",
-              "explanation": "The past tense closes the incident: it happened a moment ago and she is now reporting its effect on her."
+              "label": "Simple past for a completed event",
+              "excerpt": "you just surprised me",
+              "explanation": "The simple past treats the touch as a finished moment. “Just” here is not the time adverb “a moment ago” but the minimizer “only,” so the line means “it was only the surprise,” not “a moment ago you surprised me.”"
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, close medium shot in a bright yoga studio, a woman in a burgundy top kneeling on a mat with a hand on her chest and a relieved half-smile, calming down after being startled, natural window light, no text, no logos, no watermarks, no illustration, no animation, no 3D render, no collage, no split screen."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a bright yoga studio: a young woman sitting cross-legged on her mat smiles slightly and waves a hand to reassure a kneeling female instructor, her shoulders relaxing after a startle; soft natural daylight, wooden floor, blurred plants in the background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈjæ jə dʒəs sərˈpraɪz mi/"
       }
     },
     {
       "id": "06",
       "text": "I should've asked for your permission first.",
       "speaker": "教练",
-      "ipa": "/aɪ ˈʃʊdəv æst fɚ jɚ pɚˈmɪʃən fɚst/",
+      "ipa": "/aɪ ˈʃʊɾəˈvæsk fər jər pərˈmɪʃən ˈfɝst/",
       "image": "rednote/live-lep003/06.webp",
       "sourcePanels": [
         10
       ],
       "focus": "asked for your permission",
       "analysis": {
-        "translation": "我刚才应该先征得你的同意。",
+        "translation": "我应该先征得你的同意的。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is natural, accountable American English: 'should've' expresses regret about a missed obligation, and 'ask for your permission first' is the standard way to name consent-seeking before an action.",
+          "status": "shared",
+          "explanation": "Yes — natural and appropriately responsible for an instructor admitting a mistake; slightly more formal than the everyday “I should've asked first,” but common in professional settings.",
           "evidence": [
-            "The contraction 'should've' for 'should have' is the normal spoken form in a regret statement.",
-            "'ask for permission' is the fixed collocation for requesting consent; 'ask your permission' is possible but less idiomatic."
+            "“should've asked” is the standard way to express regret about something not done; the contraction is how it is spoken.",
+            "“asked for your permission” is correct but a little wordy; casual American speech often shortens it to “asked you first” or “asked permission first.”",
+            "“first” at the end means “before doing it,” which is idiomatic."
           ]
         },
         "terms": [
           {
-            "term": "ask for your permission",
-            "chinese": "征得你的同意；先问你可不可以",
-            "ipa": "/æsk fɔr jɚ pɚˈmɪʃən/",
-            "originalMeaning": "To request consent before acting. The coach names the exact step she skipped, which is what makes the apology concrete rather than vague.",
+            "term": "ask for someone's permission",
+            "chinese": "征得某人同意；请求许可",
+            "ipa": "/ˈæsk fɔr ˈsʌmˌwʌnz pərˈmɪʃən/",
+            "originalMeaning": "To request that someone allow you to do something; here, the instructor admits she should have requested consent before touching.",
             "synonyms": [
-              "ask for consent",
-              "get your permission",
-              "check with you first"
+              "ask permission",
+              "get someone's consent",
+              "check with someone"
             ],
             "antonyms": [
-              "assume it's fine",
-              "go ahead without asking"
+              "act without permission",
+              "barge ahead"
             ],
             "examples": [
-              "Please ask for permission before using my car.",
-              "He asked for permission to leave early."
+              "You need to ask for the owner's permission before you film inside the store.",
+              "He asked for his parents' permission to go on the trip."
             ],
-            "historicalEvolution": "Permission comes from Latin permissio, from permittere, 'to let go through'; asking for it frames the other person's yes as the gate the action must pass through."
+            "historicalEvolution": "“Permission” comes from Latin permissio, from permittere, “to let go through, allow”; it entered English via Old French in the 15th century."
           },
           {
             "term": "should've",
             "chinese": "本应该（却没有）",
             "ipa": "/ˈʃʊdəv/",
-            "originalMeaning": "The contraction of 'should have'. With a past participle it looks back at an unmet obligation and carries regret: the right action was available and was not taken.",
+            "originalMeaning": "The contraction of “should have,” used with a past participle to say that something was the right thing to do but did not happen; here, it expresses the instructor's regret.",
             "synonyms": [
-              "should have",
-              "ought to have"
+              "ought to have",
+              "was supposed to"
             ],
             "antonyms": [
-              "did",
-              "was right to"
+              "shouldn't have"
             ],
             "examples": [
-              "I should've called before I came over.",
-              "We should've left earlier to miss the traffic."
+              "I should've brought a jacket — it's freezing out here.",
+              "We should've left earlier to beat the traffic."
             ],
-            "historicalEvolution": "Should descends from Old English sceolde, the past form of a verb meaning 'to owe, be obliged'; the regret use of 'should have' plus a participle is a long-established pattern."
+            "historicalEvolution": "“Should” is the old past form of “shall”; the contraction “should've” reflects ordinary speech, and its sound led to the common misspelling “should of.”"
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ ˈʃʊd həv æskt fɔr jɔr pɚˈmɪʃən fɚst/",
-          "fastIpa": "/aɪ ˈʃʊdəv æst fɚ jɚ pɚˈmɪʃən fɚst/",
-          "carefulSpeakerGuide": "I SHOULD've ASKED for your per-MIS-sion FIRST",
+          "slowIpa": "/aɪ ˈʃʊd əv ˈæskt fɔr jʊr pərˈmɪʃən ˈfɝst/",
+          "fastIpa": "/aɪ ˈʃʊɾəˈvæsk fər jər pərˈmɪʃən ˈfɝst/",
+          "carefulSpeakerGuide": "I SHOULD-'ve ASKED / for your per-MIS-sion FIRST",
           "fastSpeechFeatures": [
-            "'should have' contracts to /ˈʃʊdəv/, with 'have' reduced to a weak /əv/.",
-            "'for' and 'your' reduce to /fɚ/ and /jɚ/ in fluent speech.",
-            "The /kt/ cluster at the end of 'asked' simplifies to /t/ before 'for': /æst fɚ/."
+            "“should've”: the /d/ flaps before the weak vowel, [ˈʃʊɾəv].",
+            "“should've asked”: the /v/ links into “asked,” [ˈʃʊɾəˈvæsk].",
+            "“asked for”: the /t/ ending of “asked” is usually dropped before /f/, [æsk fər].",
+            "“for your”: both weak, [fər jər]."
           ],
-          "intonationAndChunking": "I should've asked / for your permission first ↘ — the first group owns the mistake, the second names the skipped step; the focus is 'permission first'.",
-          "keyDifference": "Careful delivery expands 'should have' and releases the full cluster in 'asked'; fluent delivery contracts the modal, reduces the small words, and simplifies 'asked' while keeping 'permission first' clear."
+          "intonationAndChunking": "I SHOULD've ASKED ↘ / for your perMISsion FIRST ↘ — main focus on FIRST, which carries the point: before touching.",
+          "keyDifference": "Careful speech gives “should have” and “for your” their full vowels and releases the past-tense /t/; fluent speech becomes “SHOOD-uh-VASK fer yer per-MISH-un FIRST.”"
         },
-        "naturalSpeechIpa": "/aɪ ˈʃʊdəv æst fɚ jɚ pɚˈmɪʃən fɚst/",
         "grammar": {
-          "structure": "Declarative clause: subject 'I' + modal perfect 'should've' + verb phrase 'asked for your permission' + adverb 'first'.",
+          "structure": "Single main clause: subject “I” + modal perfect “should've asked” + prepositional object “for your permission” + time adverb “first.”",
           "points": [
             {
-              "label": "Modal perfect for past regret",
+              "label": "Modal perfect (should have + past participle)",
               "excerpt": "should've asked",
-              "explanation": "'should have' plus the past participle judges a past non-action: asking was the obligation, and it did not happen."
+              "explanation": "“Should have” + past participle criticizes a past non-action: the right thing was to ask, and she didn't. The simple “I should ask” would refer to now or the future, not express regret."
             },
             {
-              "label": "Prepositional object after 'ask'",
+              "label": "Verb + preposition + object",
               "excerpt": "asked for your permission",
-              "explanation": "'ask for' takes the thing requested as its object; here that thing is 'your permission', the student's consent."
-            },
-            {
-              "label": "Sentence-final 'first'",
-              "excerpt": "first",
-              "explanation": "Final 'first' orders the steps: permission should have come before any touch, which is the whole point of the apology."
+              "explanation": "“Ask for” takes the thing requested as its object. Without “for,” “ask your permission” is also correct; “ask you first” would put the person, not the permission, as the object."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot in a bright yoga studio, a female instructor in a dark green top kneeling with a sincere, regretful expression, hands folded, facing a student on a mat, natural window light, no text, no logos, no watermarks, no illustration, no animation, no 3D render, no collage, no split screen."
+        "imagePrompt": "Photorealistic 16:9 medium close-up in a bright yoga studio: a female instructor kneeling beside a student's mat places a hand on her own chest in an apologetic gesture, speaking sincerely to a seated young woman who listens calmly; soft natural light from tall windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈʃʊɾəˈvæsk fər jər pərˈmɪʃən ˈfɝst/"
       }
     },
     {
       "id": "07",
       "text": "I'm not comfortable with hands-on adjustments.",
       "speaker": "学员",
-      "ipa": "/aɪm nɑt ˈkʌmftɚbəl wɪð ˈhændz ɑn əˈdʒʌstmənts/",
+      "ipa": "/əm ˈnɑʔ ˈkʌmftərbl̩ wɪθ ˈhænˈzɑn əˈdʒʌsmənts/",
       "image": "rednote/live-lep003/07.webp",
       "sourcePanels": [
         12
       ],
       "focus": "not comfortable with",
       "analysis": {
-        "translation": "我不太能接受上手调整动作。",
+        "translation": "我不太习惯老师上手帮我调整动作。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is the standard polite boundary formula in present-day American English: 'I'm not comfortable with...' states a personal limit without accusing the other person, and 'hands-on adjustments' is the normal term in yoga and fitness for physical corrections.",
+          "status": "shared",
+          "explanation": "Yes — natural, tactful American phrasing; “I'm not comfortable with …” is the standard polite way to decline something, and “hands-on adjustments” is the usual term in American yoga studios.",
           "evidence": [
-            "'I'm not comfortable with...' is a widely used American soft-boundary frame in workplaces, classes, and healthcare.",
-            "'hands-on' is the established adjective for learning or help given by direct physical contact or practice."
+            "“I'm not comfortable with” states a personal boundary without accusing anyone, which is the expected register in the US.",
+            "“hands-on adjustments” is the established studio term for an instructor physically correcting a pose; many studios even offer consent cards for it.",
+            "The sentence is equally natural in British English, so “shared” rather than distinctively American."
           ]
         },
         "terms": [
           {
-            "term": "not comfortable with",
-            "chinese": "不太能接受；对……感到不自在",
-            "ipa": "/nɑt ˈkʌmftɚbəl wɪð/",
-            "originalMeaning": "A polite way to state a limit: the speaker reports her own comfort level rather than blaming the other person, which keeps the boundary firm but non-confrontational.",
+            "term": "be not comfortable with",
+            "chinese": "对……不自在；不太能接受",
+            "ipa": "/bi ˈnɑt ˈkʌmftərbəl wɪð/",
+            "originalMeaning": "To feel uneasy about something or not want to accept it; here, a polite way of refusing physical corrections.",
             "synonyms": [
-              "not okay with",
-              "uneasy about",
-              "not at ease with"
+              "be uneasy about",
+              "not be okay with",
+              "prefer not to"
             ],
             "antonyms": [
-              "comfortable with",
-              "fine with",
-              "happy with"
+              "be fine with",
+              "be okay with"
             ],
             "examples": [
-              "I'm not comfortable with sharing my phone number.",
-              "She's not comfortable with being photographed."
+              "I'm not comfortable with sharing my salary with coworkers.",
+              "She wasn't comfortable with the idea of leaving her dog at a kennel."
             ],
-            "historicalEvolution": "Comfortable comes from Late Latin confortabilis, from confortare, 'to strengthen'; the modern sense of feeling at ease developed in English, and the negative frame became a standard polite refusal."
+            "historicalEvolution": "“Comfortable” first meant “strengthening, consoling” (from comfort, Latin confortare “to strengthen”); the sense “at ease” developed in the 18th century, and “comfortable with” for accepting an idea is modern usage."
           },
           {
-            "term": "hands-on adjustments",
-            "chinese": "上手调整（动作）；亲手纠正",
-            "ipa": "/ˈhændz ɑn əˈdʒʌstmənts/",
-            "originalMeaning": "In yoga and fitness, physical corrections a teacher makes by moving a student's body into position. The phrase names exactly the kind of help she is declining.",
+            "term": "hands-on",
+            "chinese": "亲自动手的；上手的",
+            "ipa": "/ˈhændz ˌɑn/",
+            "originalMeaning": "Involving direct physical contact or direct practical involvement; here, it means the instructor physically touching to guide the body.",
             "synonyms": [
-              "physical adjustments",
-              "manual corrections",
-              "hands-on assists"
+              "physical",
+              "tactile",
+              "in-person"
             ],
             "antonyms": [
-              "verbal cues",
-              "spoken instructions",
-              "demonstrations"
+              "hands-off",
+              "verbal"
             ],
             "examples": [
-              "Some students love hands-on adjustments; others prefer verbal cues.",
-              "The teacher asked before offering hands-on adjustments."
+              "The museum has a hands-on exhibit where kids can build simple circuits.",
+              "She's a very hands-on manager who likes to help with every project."
             ],
-            "historicalEvolution": "Hands-on is a compound built from the literal image of putting hands on the work; its use for direct, practical involvement is recorded from the mid-twentieth century."
+            "historicalEvolution": "Recorded from the mid-20th century, first for practical training with machines and computers; later extended to direct personal involvement and physical contact."
+          },
+          {
+            "term": "adjustment",
+            "chinese": "（瑜伽等的）动作调整",
+            "ipa": "/əˈdʒʌstmənt/",
+            "originalMeaning": "A small change made to improve or correct something; in yoga and fitness, a correction to a student's posture, often made by touch.",
+            "synonyms": [
+              "correction",
+              "assist",
+              "tweak"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The physical therapist made a small adjustment to my stance.",
+              "After a few adjustments, the new chair felt much better."
+            ],
+            "historicalEvolution": "From the verb “adjust,” via Old French ajuster “to make conform”; “adjustment” appears in the 17th century, and the fitness sense is recent."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm nɑt ˈkʌmftɚbəl wɪð ˈhændz ɑn əˈdʒʌstmənts/",
-          "fastIpa": "/aɪm nɑt ˈkʌmftɚbəl wɪð ˈhændz ɑn əˈdʒʌstmənts/",
-          "carefulSpeakerGuide": "I'M NOT COM-fort-a-ble with HANDS-ON ad-JUST-ments",
+          "slowIpa": "/aɪm ˈnɑt ˈkʌmftərbəl wɪð ˈhændz ˈɑn əˈdʒʌstmənts/",
+          "fastIpa": "/əm ˈnɑʔ ˈkʌmftərbl̩ wɪθ ˈhænˈzɑn əˈdʒʌsmənts/",
+          "carefulSpeakerGuide": "I'm NOT COMF-ter-ble with / HANDS-ON ad-JUST-ments",
           "fastSpeechFeatures": [
-            "'comfortable' compresses to three clear beats, /ˈkʌmftɚbəl/, in fluent speech.",
-            "The /t/ at the end of 'not' is unreleased before the consonant of 'comfortable'."
+            "“comfortable”: usually three syllables in fluent American speech, [ˈkʌmftərbl̩], not four.",
+            "“not comfortable”: the /t/ of “not” becomes a glottal stop before /k/, [nɑʔ].",
+            "“hands-on”: the /d/ drops and the /z/ links into “on,” [hænˈzɑn].",
+            "“adjustments”: the middle /t/ is dropped between /s/ and /m/, [əˈdʒʌsmənts].",
+            "“with hands”: the /ð/ of “with” devoices to [θ] before /h/."
           ],
-          "intonationAndChunking": "I'm not comfortable / with hands-on adjustments ↘ — the first group states the limit, the second specifies exactly what it covers; the focus is 'hands-on adjustments'.",
-          "keyDifference": "Careful delivery articulates every syllable of 'comfortable'; fluent delivery compresses its middle syllables while keeping 'not' stressed, because the negation carries the boundary."
+          "intonationAndChunking": "I'm NOT COMFortable with ↘ / HANDS-on adJUSTments ↘ — focus on HANDS-on, the specific thing being declined; NOT carries secondary stress.",
+          "keyDifference": "Careful speech gives four syllables to “comfortable” and releases every consonant; fluent speech says “COMF-ter-ble,” “han-ZON,” and “a-JUSS-mints.”"
         },
-        "naturalSpeechIpa": "/aɪm nɑt ˈkʌmftɚbəl wɪð ˈhændz ɑn əˈdʒʌstmənts/",
         "grammar": {
-          "structure": "Declarative clause: contracted subject and verb 'I'm' + negated adjective phrase 'not comfortable' + prepositional phrase 'with hands-on adjustments'.",
+          "structure": "Single main clause: subject “I” + negated linking verb “'m not” + predicate adjective “comfortable” + prepositional complement “with hands-on adjustments.”",
           "points": [
             {
-              "label": "Negated adjective of comfort",
-              "excerpt": "not comfortable",
-              "explanation": "The negation attaches to her comfort, not to the coach's character — the grammar itself performs the politeness of the boundary."
+              "label": "Adjective + dependent preposition",
+              "excerpt": "comfortable with",
+              "explanation": "“Comfortable” takes “with” before the thing one accepts or rejects. Using “about” or “to” here would be unidiomatic; “with” can also take a gerund (“comfortable with being touched”)."
             },
             {
-              "label": "Preposition 'with' after 'comfortable'",
-              "excerpt": "comfortable with",
-              "explanation": "'comfortable' takes 'with' for the thing accepted or not accepted; 'comfortable about' is possible for topics, but 'with' is the natural choice for a practice like this."
+              "label": "Compound adjective",
+              "excerpt": "hands-on adjustments",
+              "explanation": "“Hands-on” is hyphenated because the two words work as one adjective before the noun. After a noun it often loses the hyphen (“the adjustments are hands on”), but before a noun the hyphen is standard."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot in a bright yoga studio, a woman in a burgundy top kneeling upright on a mat speaking calmly and firmly, a female instructor listening attentively across from her, natural window light, no text, no logos, no watermarks, no illustration, no animation, no 3D render, no collage, no split screen."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a calm yoga studio: a young woman seated on her mat speaks gently but firmly to a kneeling female instructor, one hand resting flat on her own chest to signal a personal boundary, the instructor nodding attentively; soft diffuse daylight, wooden floor, minimal decor. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əm ˈnɑʔ ˈkʌmftərbl̩ wɪθ ˈhænˈzɑn əˈdʒʌsmənts/"
       }
     },
     {
       "id": "08",
       "text": "Could you just tell me what to do instead?",
       "speaker": "学员",
-      "ipa": "/kʊdʒə dʒʌs tɛl mi wʌɾə du ɪnˈstɛd/",
+      "ipa": "/kʊdʒə dʒəs ˈtɛl mi wʌɾə ˈdu ɪnˈstɛd/",
       "image": "rednote/live-lep003/08.webp",
       "sourcePanels": [
         14
       ],
       "focus": "tell me what to do",
       "analysis": {
-        "translation": "你能不能就口头告诉我该怎么做？",
+        "translation": "你能不能直接口头告诉我怎么做？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is a natural, polite American request: 'Could you...' softens the ask, 'just' narrows it to the simpler alternative, and 'instead' makes clear she wants a replacement method, not no help at all.",
+          "status": "shared",
+          "explanation": "Yes — a natural, polite American request; “Could you just …?” softens it, and “instead” clearly offers the alternative to being touched.",
           "evidence": [
-            "'Could you...' plus a base verb is the default polite request frame in American English.",
-            "'tell me what to do' is the everyday embedded-question pattern after 'tell me', with no inversion."
+            "“Could you …?” is the standard polite request form, more courteous than “Can you …?”",
+            "“just” here softens the request and frames it as simple and easy, a very common American politeness move.",
+            "“tell me what to do” is neutral in this context; on its own it can sound bossy (“Don't tell me what to do”), but “instead” makes the meaning “give me verbal instructions.”"
           ]
         },
         "terms": [
           {
-            "term": "tell me what to do",
-            "chinese": "告诉我该怎么做",
-            "ipa": "/tɛl mi wʌt tə du/",
-            "originalMeaning": "An embedded instruction request: she wants spoken directions she can follow herself. The phrase asks for guidance, not for the other person to do the action for her.",
+            "term": "tell someone what to do",
+            "chinese": "告诉某人该怎么做",
+            "ipa": "/ˈtɛl ˈsʌmˌwʌn ˈwʌt tə ˈdu/",
+            "originalMeaning": "To give someone instructions; often used negatively for being bossy (“Nobody tells me what to do”), but here it simply means giving verbal cues.",
             "synonyms": [
-              "walk me through it",
-              "give me verbal cues",
-              "explain what to do"
+              "walk someone through it",
+              "talk someone through it",
+              "instruct"
             ],
             "antonyms": [
-              "do it for me",
-              "adjust me yourself"
+              "show someone",
+              "leave someone to it"
             ],
             "examples": [
-              "Just tell me what to do and I'll try it.",
-              "The app tells you what to do step by step."
+              "I've never changed a tire, so just tell me what to do.",
+              "My older brother still tries to tell me what to do."
             ],
-            "historicalEvolution": "Tell descends from Old English tellan, 'to count, recount'; the pattern 'tell me what to do' embeds a question inside the request, a structure English has used for centuries."
+            "historicalEvolution": "A regular combination of “tell” with a wh-infinitive clause; the bossy connotation comes from common use in arguments rather than from any special origin."
           },
           {
             "term": "instead",
-            "chinese": "改成……；代替（那样）",
+            "chinese": "反而；改为",
             "ipa": "/ɪnˈstɛd/",
-            "originalMeaning": "It marks a substitution: verbal guidance in place of physical adjustment. Without it, the request could sound like she wants instructions in addition to touch.",
+            "originalMeaning": "As an alternative or replacement; here, verbal instructions in place of hands-on adjustments.",
             "synonyms": [
               "as an alternative",
-              "in place of that",
-              "rather than that"
+              "rather",
+              "in its place"
             ],
             "antonyms": [
               "as well",
-              "in addition"
+              "too"
             ],
             "examples": [
-              "Let's meet on Friday instead.",
-              "She took the train instead of driving."
+              "We were going to eat out, but we cooked at home instead.",
+              "If coffee keeps you up, try herbal tea instead."
             ],
-            "historicalEvolution": "Instead is built from 'in' plus 'stead', the old word for place (as in 'homestead'); the phrase originally meant 'in the place of'."
+            "historicalEvolution": "From the Middle English phrase “in stead,” meaning “in the place”; the two words were written as one from about the 17th century."
+          },
+          {
+            "term": "Could you just …?",
+            "chinese": "你能不能就……？",
+            "ipa": "/ˈkʊd ju ˈdʒʌst/",
+            "originalMeaning": "A polite request frame in which “just” makes the request sound small and easy; here, it softens the alternative the student is proposing.",
+            "synonyms": [
+              "Would you mind …?",
+              "Can you …?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Could you just send me the file when you get a chance?",
+              "Could you just hold the door for a second?"
+            ],
+            "historicalEvolution": "“Could” as a polite past-form modal in requests is well established in modern English; softening “just” in requests is a common feature of present-day conversational English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/kʊd ju dʒʌst tɛl mi wʌt tu du ɪnˈstɛd/",
-          "fastIpa": "/kʊdʒə dʒʌs tɛl mi wʌɾə du ɪnˈstɛd/",
-          "carefulSpeakerGuide": "COULD you just TELL me what to DO in-STEAD",
+          "slowIpa": "/kʊd ju ˈdʒʌst ˈtɛl mi ˈwʌt tə ˈdu ɪnˈstɛd/",
+          "fastIpa": "/kʊdʒə dʒəs ˈtɛl mi wʌɾə ˈdu ɪnˈstɛd/",
+          "carefulSpeakerGuide": "could you JUST TELL me / what to DO in-STEAD",
           "fastSpeechFeatures": [
-            "'Could you' links into /kʊdʒə/ in fluent speech, with 'you' reduced.",
-            "The final /t/ of 'just' drops before 'tell': /dʒʌs tɛl/.",
-            "'what to' flaps into /wʌɾə/ in fluent speech."
+            "“Could you”: /d/ + /j/ merge into [dʒ], giving [kʊdʒə].",
+            "“just tell”: the /t/ of “just” disappears before /t/, [dʒəs ˈtɛl].",
+            "“what to”: the two /t/ sounds merge into one flap, [wʌɾə].",
+            "“do instead”: the vowel of “do” glides into “instead” with a slight [w], [ˈduwɪnˈstɛd]."
           ],
-          "intonationAndChunking": "Could you just tell me / what to do instead ↗ — the first group makes the request, the second specifies the replacement; the focus is 'instead'.",
-          "keyDifference": "Careful delivery separates 'could' and 'you' and pronounces 'what to' word by word; fluent delivery links and flaps those small joins while keeping the rising request tune."
+          "intonationAndChunking": "could you just TELL me ↗ / what to do inSTEAD ↗ — the main focus is on TELL, contrasting telling with touching; a gentle rise at the end keeps it a polite question.",
+          "keyDifference": "Careful speech keeps “could you” and “what to” as separate words; fluent speech produces “KOOD-juh juss TELL me wudda DO in-STEAD.”"
         },
-        "naturalSpeechIpa": "/kʊdʒə dʒʌs tɛl mi wʌɾə du ɪnˈstɛd/",
         "grammar": {
-          "structure": "Interrogative request: modal 'Could' + subject 'you' + verb phrase 'tell me' + embedded question 'what to do' + adverb 'instead'.",
+          "structure": "Yes/no question used as a request: modal “Could” + subject “you” + softener “just” + verb “tell” + indirect object “me” + wh-infinitive clause “what to do” + adverb “instead.”",
           "points": [
             {
-              "label": "Polite modal request",
-              "excerpt": "Could you",
-              "explanation": "'Could' plus the subject inverts to form a request; it is softer than 'Can you' and much softer than a direct imperative."
+              "label": "Modal request with could",
+              "excerpt": "Could you just tell me",
+              "explanation": "“Could you” forms a polite request, not a question about ability. The past-form modal sounds more tentative and courteous than “Can you” or the imperative “Just tell me.”"
             },
             {
-              "label": "Embedded question with infinitive",
+              "label": "Wh-word + infinitive",
               "excerpt": "what to do",
-              "explanation": "After 'tell me', the question becomes an infinitive phrase 'what to do' — no inversion and no extra subject, because the doer is understood to be the student."
-            },
-            {
-              "label": "Substitution adverb",
-              "excerpt": "instead",
-              "explanation": "Sentence-final 'instead' points back to the rejected method and installs verbal instruction in its place."
+              "explanation": "“What to do” is a reduced clause meaning “what I should do.” It is the direct object of “tell,” after the indirect object “me.”"
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot in a bright yoga studio, a woman in a burgundy top on a mat gesturing toward herself with an open, hopeful expression as she asks a female instructor for verbal directions, natural window light, no text, no logos, no watermarks, no illustration, no animation, no 3D render, no collage, no split screen."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a bright yoga studio: a young woman standing on her mat gestures toward her own ear and then toward the instructor with an open palm, asking a question, while a female instructor stands a respectful arm's length away and listens; soft natural daylight through large windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kʊdʒə dʒəs ˈtɛl mi wʌɾə ˈdu ɪnˈstɛd/"
       }
     },
     {
       "id": "09",
       "text": "Absolutely.",
       "speaker": "教练",
-      "ipa": "/ˌæbsəˈlutli/",
+      "ipa": "/ˌæbsəˈluʔli/",
       "image": "rednote/live-lep003/09.webp",
       "sourcePanels": [
         15
@@ -709,10 +723,10 @@
         "translation": "当然可以。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — a single-word 'Absolutely.' is a natural, enthusiastic American agreement, stronger than 'Okay' or 'Sure'; it tells the student her request is not a burden at all.",
+          "explanation": "Yes — “Absolutely” as a one-word enthusiastic “yes” is characteristically American, especially in service and teaching contexts; British speakers use it too, but more often say “Of course.”",
           "evidence": [
-            "Bare 'Absolutely.' as a complete conversational turn is a fixed American affirmative for requests.",
-            "Its strength does reassurance work here: the coach accepts the new rule without hesitation or negotiation."
+            "A standalone “Absolutely” signals warm, wholehearted agreement, stronger than “Sure” or “Okay.”",
+            "It is a hallmark of American customer-service and professional friendliness, which suits an instructor eager to make amends."
           ]
         },
         "terms": [
@@ -720,53 +734,53 @@
             "term": "absolutely",
             "chinese": "当然；完全可以",
             "ipa": "/ˌæbsəˈlutli/",
-            "originalMeaning": "As a standalone answer it means an unqualified yes. The word removes all conditions, which is why it reassures more than a plain 'yes' would.",
+            "originalMeaning": "Completely, totally; used alone as an emphatic “yes”; here, it shows the instructor fully agrees to give only verbal instructions.",
             "synonyms": [
               "definitely",
               "of course",
-              "certainly"
+              "for sure"
             ],
             "antonyms": [
-              "not really",
-              "absolutely not (opposite standalone use)"
+              "absolutely not",
+              "no way"
             ],
             "examples": [
-              "Can you send it tonight? — Absolutely.",
-              "Absolutely, I'd be happy to help."
+              "“Can I bring a friend to the party?” “Absolutely, the more the merrier.”",
+              "I absolutely loved the new season of that show."
             ],
-            "historicalEvolution": "Absolutely comes from Latin absolutus, 'set free, completed'; the emphatic standalone 'yes' use is a modern conversational development of the older sense 'completely'."
+            "historicalEvolution": "From “absolute,” Latin absolutus “freed, complete”; “absolutely” meant “completely” from the 15th century, and its use as a one-word “yes” spread in 20th-century American speech."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ˌæbsəˈlutli/",
-          "fastIpa": "/ˌæbsəˈlutli/",
+          "fastIpa": "/ˌæbsəˈluʔli/",
           "carefulSpeakerGuide": "ab-so-LUTE-ly",
           "fastSpeechFeatures": [
-            "Stress falls on '-lute-', giving the word its emphatic punch.",
-            "The word is delivered as one full beat with no reduction, matching its unqualified meaning."
+            "“-lutely”: the /t/ before /l/ is usually a glottal stop, [ˈluʔli].",
+            "“abso-”: the second syllable reduces to a schwa, [ˌæbsə-]."
           ],
-          "intonationAndChunking": "Absolutely ↘ — one word, one thought group, with a firm fall that closes the question; the focus is the whole word.",
-          "keyDifference": "Careful and fluent delivery barely differ for this single emphatic word; fluent delivery keeps the stress heavy rather than reducing any syllable."
+          "intonationAndChunking": "abso LUTEly ↘ — a single chunk with a high fall on LUTE; a big pitch drop sounds enthusiastic.",
+          "keyDifference": "Careful speech releases a clear /t/ in “-lutely”; fluent speech replaces it with a catch in the throat, “ab-suh-LOO-ly.”"
         },
-        "naturalSpeechIpa": "/ˌæbsəˈlutli/",
         "grammar": {
-          "structure": "Minor sentence: a single adverb functioning as a complete conversational turn, with the requested action understood from the previous question.",
+          "structure": "One-word reply: the adverb “Absolutely” standing for a full answer (“Absolutely, I can tell you what to do instead”).",
           "points": [
             {
-              "label": "Standalone adverb as a full answer",
+              "label": "Ellipsis in a reply",
               "excerpt": "Absolutely",
-              "explanation": "The adverb answers 'Could you...?' by ellipsis: the full form 'Absolutely, I can do that' is recoverable, so the one word is a complete turn, not a fragment error."
+              "explanation": "The adverb stands in for a whole affirmative answer, with the rest understood from the question. It is stronger and warmer than a plain “Yes.”"
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, close medium shot in a bright yoga studio, a female instructor in a dark green top nodding warmly with an open, agreeable smile toward a student on a mat, natural window light, no text, no logos, no watermarks, no illustration, no animation, no 3D render, no collage, no split screen."
+        "imagePrompt": "Photorealistic 16:9 medium close-up in a sunlit yoga studio: a smiling female yoga instructor nods warmly with both hands open at her sides, standing a respectful distance from a young woman on her mat who looks relieved; soft natural window light, blurred plants in the background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌæbsəˈluʔli/"
       }
     },
     {
       "id": "10",
       "text": "I'll stick to spoken instructions.",
       "speaker": "教练",
-      "ipa": "/aɪl stɪktə ˈspoʊkən ɪnˈstrʌkʃənz/",
+      "ipa": "/ɑl ˈstɪk tə ˈspoʊkn̩ ɪnˈstrʌkʃənz/",
       "image": "rednote/live-lep003/10.webp",
       "sourcePanels": [
         17,
@@ -774,93 +788,94 @@
       ],
       "focus": "stick to",
       "analysis": {
-        "translation": "我就只用口头指导。",
+        "translation": "那我就只用口头指导。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is natural American English for committing to a method: 'stick to' promises disciplined consistency, and 'spoken instructions' is the clear, plain term for verbal guidance as opposed to physical adjustment.",
+          "status": "shared",
+          "explanation": "Yes — natural and clear; “stick to” is everyday American and British usage. American yoga teachers would also call these “verbal cues,” but “spoken instructions” is perfectly idiomatic.",
           "evidence": [
-            "'stick to' plus a noun is the standard American phrasal verb for adhering to a plan or rule.",
-            "'spoken instructions' contrasts naturally with 'hands-on adjustments' earlier in the conversation."
+            "“I'll stick to …” is the common spoken way to promise to limit oneself to one approach.",
+            "“spoken instructions” is clear plain English; studio jargon would be “I'll stick to verbal cues.”",
+            "“I'll” makes it an on-the-spot promise rather than a plan."
           ]
         },
         "terms": [
           {
             "term": "stick to",
-            "chinese": "坚持只用；遵守（约定/方法）",
-            "ipa": "/stɪk tu/",
-            "originalMeaning": "To keep to a chosen course without drifting back to the old one. The coach promises that verbal guidance will be her only method with this student.",
+            "chinese": "坚持（只用）；只限于",
+            "ipa": "/ˈstɪk tu/",
+            "originalMeaning": "To limit yourself to one thing or keep doing it without changing; here, the instructor promises to use only spoken instructions. Literally, to stay attached to something.",
             "synonyms": [
               "keep to",
-              "follow",
-              "stick with"
+              "limit oneself to",
+              "stay with"
             ],
             "antonyms": [
-              "drift from",
-              "go back on",
-              "ignore"
+              "switch to",
+              "stray from"
             ],
             "examples": [
-              "Let's stick to the plan we agreed on.",
-              "She stuck to water all evening."
+              "I'm trying to stick to a budget this month.",
+              "Let's stick to the main roads — it's getting dark."
             ],
-            "historicalEvolution": "Stick descends from Old English stician, 'to pierce, remain fixed'; 'stick to' extends the physical idea of adhering to a surface into keeping to a decision."
+            "historicalEvolution": "“Stick” goes back to Old English stician, “to pierce, to be fixed”; the figurative “keep to a plan or rule” is recorded from the 17th century."
           },
           {
             "term": "spoken instructions",
-            "chinese": "口头指导；口头说明",
+            "chinese": "口头指导",
             "ipa": "/ˈspoʊkən ɪnˈstrʌkʃənz/",
-            "originalMeaning": "Directions given in words rather than by demonstration or touch. Here it is the agreed replacement for hands-on adjustment.",
+            "originalMeaning": "Directions given in words, out loud, rather than in writing or by demonstration or touch; here, the alternative to hands-on adjustments.",
             "synonyms": [
-              "verbal instructions",
               "verbal cues",
-              "spoken guidance"
+              "verbal instructions",
+              "oral directions"
             ],
             "antonyms": [
               "hands-on adjustments",
-              "physical corrections"
+              "written instructions"
             ],
             "examples": [
-              "The kit comes with spoken instructions from the app.",
-              "Pilates teachers often give spoken instructions over music."
+              "The app gives spoken instructions so you don't have to look at your phone while driving.",
+              "Some kids learn better from spoken instructions than from a worksheet."
             ],
-            "historicalEvolution": "Instruction comes from Latin instructio, from instruere, 'to build, equip'; the word moved from arranging things to arranging knowledge in someone's mind."
+            "historicalEvolution": "A transparent modern combination of the past participle “spoken” and “instructions”; “instruction” comes from Latin instructio, “building up, teaching.”"
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪl stɪk tu ˈspoʊkən ɪnˈstrʌkʃənz/",
-          "fastIpa": "/aɪl stɪktə ˈspoʊkən ɪnˈstrʌkʃənz/",
-          "carefulSpeakerGuide": "I'LL STICK to SPO-ken in-STRUC-tions",
+          "slowIpa": "/aɪl ˈstɪk tə ˈspoʊkən ɪnˈstrʌkʃənz/",
+          "fastIpa": "/ɑl ˈstɪk tə ˈspoʊkn̩ ɪnˈstrʌkʃənz/",
+          "carefulSpeakerGuide": "I'll STICK to / SPO-ken in-STRUC-tions",
           "fastSpeechFeatures": [
-            "'stick to' links into /stɪktə/, with 'to' reduced to /tə/.",
-            "'I'll' is a single syllable /aɪl/ carrying the commitment lightly before the stressed verb."
+            "“I'll”: shortens to [ɑl] or [əl] when unstressed.",
+            "“to”: weak form [tə].",
+            "“spoken”: the second syllable becomes a syllabic [n̩], [ˈspoʊkn̩]."
           ],
-          "intonationAndChunking": "I'll stick to / spoken instructions ↘ — the first group makes the promise, the second names the method; the focus is 'spoken instructions'.",
-          "keyDifference": "Careful delivery gives 'to' its full /tu/; fluent delivery reduces it and links it to 'stick', while the method words stay fully stressed."
+          "intonationAndChunking": "I'll STICK to ↘ / SPOken inSTRUCtions ↘ — focus on SPOken, which contrasts with hands-on.",
+          "keyDifference": "Careful speech says “I'll” and “to” fully and gives “spoken” two clear syllables; fluent speech is “ahl STICK-tuh SPOKE-n in-STRUCK-shunz.”"
         },
-        "naturalSpeechIpa": "/aɪl stɪktə ˈspoʊkən ɪnˈstrʌkʃənz/",
         "grammar": {
-          "structure": "Declarative clause: contracted subject and future auxiliary 'I'll' + phrasal verb 'stick to' + noun phrase 'spoken instructions' as its object.",
+          "structure": "Single main clause: subject “I” + modal “'ll” + phrasal-prepositional verb “stick to” + object noun phrase “spoken instructions.”",
           "points": [
             {
-              "label": "Contracted future as a commitment",
+              "label": "Will for a spontaneous promise",
               "excerpt": "I'll stick to",
-              "explanation": "'I'll' plus the base verb here is less a prediction than a promise made in response to the request."
+              "explanation": "Contracted “will” expresses a decision made at the moment of speaking and works as a promise. “I'm going to stick to” would sound more like a pre-existing plan."
             },
             {
-              "label": "Phrasal verb with a noun object",
+              "label": "Prepositional verb + object",
               "excerpt": "stick to spoken instructions",
-              "explanation": "'stick to' takes the method as its object; the particle 'to' cannot be dropped without losing the adherence meaning."
+              "explanation": "“Stick to” takes a noun object right after the preposition; the preposition cannot be dropped or moved after the object (not “stick spoken instructions to”)."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, wide shot in a bright yoga studio, a female instructor in a dark green top kneeling across from a student and speaking with open hands, clearly guiding with words only, both on separate mats, natural window light, no text, no logos, no watermarks, no illustration, no animation, no 3D render, no collage, no split screen."
+        "imagePrompt": "Photorealistic 16:9 wide shot in a bright yoga studio: a female instructor stands a few feet from a young woman on her mat, gesturing with her hands in the air as she explains a pose aloud without touching her, the student listening and preparing to move; soft natural daylight through tall windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɑl ˈstɪk tə ˈspoʊkn̩ ɪnˈstrʌkʃənz/"
       }
     },
     {
       "id": "11",
       "text": "Thanks.",
       "speaker": "学员",
-      "ipa": "/θæŋks/",
+      "ipa": "/ˈθæŋks/",
       "image": "rednote/live-lep003/11.webp",
       "sourcePanels": [
         20
@@ -870,10 +885,10 @@
         "translation": "谢谢。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — bare 'Thanks.' is the everyday informal gratitude formula in American English and beyond; after the coach's immediate agreement, its brevity signals relief rather than formality.",
+          "explanation": "Yes — the everyday casual “thank you” in all varieties of English; natural for a quick acknowledgment.",
           "evidence": [
-            "'Thanks' without 'you' is the casual default among people in an ongoing interaction.",
-            "As a complete turn it closes the negotiation warmly before she adds what she still wants."
+            "“Thanks” is less formal than “Thank you” and fits a relaxed exchange after the tension is resolved.",
+            "Americans might add warmth with “Thanks, I appreciate it,” but the bare form is complete."
           ]
         },
         "terms": [
@@ -881,236 +896,252 @@
             "term": "thanks",
             "chinese": "谢谢",
             "ipa": "/θæŋks/",
-            "originalMeaning": "A short gratitude formula, originally a clipped form of 'thank you'. In this turn it thanks the coach for accepting the boundary without argument.",
+            "originalMeaning": "An informal expression of gratitude; here, the student thanks the instructor for agreeing to her request.",
             "synonyms": [
               "thank you",
-              "thanks so much",
-              "appreciate it"
+              "appreciate it",
+              "cheers"
             ],
-            "antonyms": [
-              "no thanks (refusal use)"
-            ],
+            "antonyms": [],
             "examples": [
-              "Thanks — that was exactly what I needed.",
-              "Thanks for covering my shift."
+              "Thanks for picking me up from the airport.",
+              "“Here's your coffee.” “Thanks!”"
             ],
-            "historicalEvolution": "Thanks descends from Old English thanc, 'thought, gratitude'; the plural form became the standard short expression of gratitude in modern English."
+            "historicalEvolution": "From Old English þancas, plural of þanc, “thought, gratitude”; used as a short form of “I give thanks” since the 16th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/θæŋks/",
-          "fastIpa": "/θæŋks/",
+          "slowIpa": "/ˈθæŋks/",
+          "fastIpa": "/ˈθæŋks/",
           "carefulSpeakerGuide": "THANKS",
           "fastSpeechFeatures": [
-            "The final cluster /ŋks/ is pronounced as one compact beat.",
-            "No syllable is reduced; the word's brevity is itself the casual signal."
+            "“Thanks”: the /æ/ is raised and nasalized before /ŋ/ in General American, sounding close to [θeɪŋks].",
+            "“th-”: a true dental [θ], not [s] or [t]."
           ],
-          "intonationAndChunking": "Thanks ↘ — one word with a warm falling tone; the focus is the gratitude itself.",
-          "keyDifference": "Careful delivery might use the fuller 'Thank you'; fluent, relaxed delivery uses this single clipped word."
+          "intonationAndChunking": "THANKS ↘ — one syllable with a gentle fall; a rise would sound casual or slightly questioning.",
+          "keyDifference": "There is little difference in this one-word line; fluent speech simply makes the vowel more nasal and the ending crisper, [θẽɪŋks]."
         },
-        "naturalSpeechIpa": "/θæŋks/",
         "grammar": {
-          "structure": "Minor sentence: a single noun functioning as a complete gratitude turn, with the fuller 'Thank you' understood.",
+          "structure": "One-word formula: the plural noun “Thanks” used as a complete utterance (short for “I give you thanks”).",
           "points": [
             {
-              "label": "Standalone gratitude formula",
+              "label": "Fixed expression",
               "excerpt": "Thanks",
-              "explanation": "'Thanks' works as a complete turn by convention; no verb is needed because the speech act — thanking — is performed by the word itself."
+              "explanation": "“Thanks” is a noun used alone as a formula, so it needs no subject or verb. It is always plural in this use; “Thank” alone is not possible."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, close medium shot in a bright yoga studio, a woman in a burgundy top on a mat smiling with relief toward a female instructor, shoulders visibly relaxing, natural window light, no text, no logos, no watermarks, no illustration, no animation, no 3D render, no collage, no split screen."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a bright yoga studio: a young woman on her mat gives a small grateful smile and nod to a female instructor standing nearby, both looking relaxed; soft natural daylight, wooden floor, blurred mats and plants. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈθæŋks/"
       }
     },
     {
       "id": "12",
       "text": "I still want help with the pose.",
       "speaker": "学员",
-      "ipa": "/aɪ stɪl wɑn hɛlp wɪð ðə poʊz/",
+      "ipa": "/aɪ ˈstɪl ˈwɑn ˈhɛlp wɪðə ˈpoʊz/",
       "image": "rednote/live-lep003/12.webp",
       "sourcePanels": [
         22
       ],
       "focus": "want help with",
       "analysis": {
-        "translation": "我还是想请你指导这个动作。",
+        "translation": "我还是需要你帮我看看这个体式。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is natural American English, and 'still' does the key work: it reassures the coach that the boundary was about method, not rejection — she wants the help, just delivered differently.",
+          "status": "shared",
+          "explanation": "Yes — natural and clear; “want help with” is the everyday American way to say what you need assistance on, and “still” makes clear she isn't rejecting the instructor altogether.",
           "evidence": [
-            "'still' before the verb is the standard American way to mark that a desire survives a complication.",
-            "'want help with' plus a noun is the everyday pattern for requesting assistance with a specific task."
+            "“I still want …” uses “still” to say “despite what I just said,” heading off a misunderstanding.",
+            "“want help with” is plain and natural; “I'd still like help with the pose” would be a touch more polite.",
+            "“the pose” is the standard word for a yoga posture in American studios."
           ]
         },
         "terms": [
           {
             "term": "want help with",
-            "chinese": "想请人帮忙处理/指导……",
-            "ipa": "/wɑnt hɛlp wɪð/",
-            "originalMeaning": "To request assistance with a particular thing. Naming 'the pose' keeps the request narrow and concrete: one posture, not the whole class.",
+            "chinese": "想要（在……上）得到帮助",
+            "ipa": "/ˈwɑnt ˈhɛlp wɪð/",
+            "originalMeaning": "To wish for assistance on a particular task; here, the student still wants guidance on the yoga pose.",
             "synonyms": [
               "need help with",
-              "want guidance on",
-              "could use help with"
+              "could use help with",
+              "want guidance on"
             ],
             "antonyms": [
-              "want no help with",
-              "handle alone"
+              "manage on one's own"
             ],
             "examples": [
-              "I want help with the application form.",
-              "Do you want help with that box?"
+              "Do you want help with those boxes?",
+              "I want help with my résumé before I apply."
             ],
-            "historicalEvolution": "Help descends from Old English helpan, 'to aid'; the pattern 'help with' plus a noun for the task at hand is a long-standing, everyday construction."
+            "historicalEvolution": "A regular combination: “help with” for the task assisted dates back to early modern English; nothing special in its history."
           },
           {
             "term": "pose",
             "chinese": "（瑜伽）体式；姿势",
             "ipa": "/poʊz/",
-            "originalMeaning": "In yoga, a deliberate body position held as part of practice. The definite article points to the specific posture they have been working on.",
+            "originalMeaning": "A particular position of the body held on purpose, as in yoga or for a photo; here, the yoga posture the class is working on.",
             "synonyms": [
               "posture",
               "position",
-              "asana (yoga term)"
+              "asana"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Hold the pose for five deep breaths.",
+              "The photographer asked us to try a more relaxed pose."
+            ],
+            "historicalEvolution": "From French poser, “to place,” from Late Latin pausare; the noun meaning a deliberate posture is recorded from the early 19th century, first of artists' models."
+          },
+          {
+            "term": "still",
+            "chinese": "仍然；还是",
+            "ipa": "/stɪl/",
+            "originalMeaning": "Even now, or in spite of what has been said; here, it signals that refusing touch doesn't mean refusing help.",
+            "synonyms": [
+              "nevertheless",
+              "even so",
+              "nonetheless"
             ],
             "antonyms": [
-              "movement",
-              "transition"
+              "no longer",
+              "anymore"
             ],
             "examples": [
-              "Hold the pose for five slow breaths.",
-              "This pose opens the hips."
+              "It's raining, but I still want to go for a run.",
+              "We broke up, but we're still friends."
             ],
-            "historicalEvolution": "Pose comes from Old French poser and Late Latin pausare, 'to rest, place'; the yoga sense treats the body as deliberately placed and held."
+            "historicalEvolution": "From Old English stille, “motionless, quiet”; the sense “up to this time” arose in the 16th century, and the concessive “nevertheless” sense followed."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ stɪl wɑnt hɛlp wɪð ðə poʊz/",
-          "fastIpa": "/aɪ stɪl wɑn hɛlp wɪð ðə poʊz/",
-          "carefulSpeakerGuide": "I STILL want HELP with the POSE",
+          "slowIpa": "/aɪ ˈstɪl ˈwɑnt ˈhɛlp wɪð ðə ˈpoʊz/",
+          "fastIpa": "/aɪ ˈstɪl ˈwɑn ˈhɛlp wɪðə ˈpoʊz/",
+          "carefulSpeakerGuide": "I STILL WANT HELP / with the POSE",
           "fastSpeechFeatures": [
-            "The final /t/ of 'want' drops before 'help' in fluent speech: /wɑn hɛlp/.",
-            "The article 'the' reduces to /ðə/ before 'pose'."
+            "“want help”: the /t/ of “want” drops between /n/ and /h/, [wɑn hɛlp].",
+            "“with the”: the two /ð/ sounds merge into one, [wɪðə].",
+            "“still”: a dark [ɫ] at the end, [stɪɫ]."
           ],
-          "intonationAndChunking": "I still want help / with the pose ↘ — the first group restates the desire, the second narrows it to this posture; the focus is 'still' and 'pose'.",
-          "keyDifference": "Careful delivery releases the /t/ in 'want'; fluent delivery drops it into 'help' and keeps the emphasis on 'still', the word that repairs the relationship."
+          "intonationAndChunking": "I STILL want HELP ↘ / with the POSE ↘ — contrastive focus on STILL, with secondary focus on HELP.",
+          "keyDifference": "Careful speech releases the /t/ in “want” and separates “with the”; fluent speech says “I STILL wan HELP with-uh POSE.”"
         },
-        "naturalSpeechIpa": "/aɪ stɪl wɑn hɛlp wɪð ðə poʊz/",
         "grammar": {
-          "structure": "Declarative clause: subject 'I' + adverb 'still' + verb phrase 'want help' + prepositional phrase 'with the pose'.",
+          "structure": "Single main clause: subject “I” + adverb “still” + verb “want” + object “help” + prepositional phrase “with the pose.”",
           "points": [
             {
-              "label": "Persistence adverb",
-              "excerpt": "still want",
-              "explanation": "'still' signals the desire continues despite the boundary just set — it answers the worry that she might want no help at all."
+              "label": "Adverb position (still)",
+              "excerpt": "I still want",
+              "explanation": "“Still” goes between the subject and a main verb. Here it is concessive: despite refusing touch, she wants help. “I want still help” is ungrammatical."
             },
             {
-              "label": "Help with a specific task",
+              "label": "Noun + dependent preposition",
               "excerpt": "help with the pose",
-              "explanation": "'with' after 'help' attaches the assistance to a particular object; the pattern is 'help with something', not 'help to something'."
+              "explanation": "“Help” takes “with” before the task. “Help for the pose” would be unidiomatic, and “help on the pose” is possible but less common."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot in a bright yoga studio, a woman in a burgundy top kneeling on a mat gesturing toward her own posture with an earnest expression, a female instructor watching and listening, natural window light, no text, no logos, no watermarks, no illustration, no animation, no 3D render, no collage, no split screen."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a bright yoga studio: a young woman holding a slightly wobbly warrior pose on her mat looks toward a female instructor standing nearby and points at her own front knee as if asking for guidance; soft natural daylight from big windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈstɪl ˈwɑn ˈhɛlp wɪðə ˈpoʊz/"
       }
     },
     {
       "id": "13",
       "text": "I'd just rather try it myself.",
       "speaker": "学员",
-      "ipa": "/aɪd dʒʌs ˈræðɚ traɪ ɪɾ maɪˈsɛlf/",
+      "ipa": "/aɪ dʒəs ˈræðər ˈtraɪɪʔ məˈsɛlf/",
       "image": "rednote/live-lep003/13.webp",
       "sourcePanels": [
         23
       ],
       "focus": "just rather",
       "analysis": {
-        "translation": "我只是更希望自己试着调整。",
+        "translation": "只是我更想自己来试试。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is natural, gentle American English for stating a preference: 'I'd rather' is the standard preference frame, and 'just' softens it so the preference does not sound like a criticism of the coach.",
+          "status": "shared",
+          "explanation": "Yes — natural, soft American phrasing; “I'd just rather …” expresses a preference politely, and “myself” means “on my own, with my own body.”",
           "evidence": [
-            "'I'd rather' plus a base verb is the default American way to state a preference between two options.",
-            "'try it myself' with the reflexive at the end is the natural way to claim the attempt as her own."
+            "“I'd rather” is the standard spoken way to state a preference; “just” softens it further.",
+            "“try it myself” means do it without physical help, which fits after “I still want help with the pose.”",
+            "Equally natural alternatives: “I'd just rather do it on my own” or “I'd rather figure it out myself.”"
           ]
         },
         "terms": [
           {
-            "term": "just rather",
-            "chinese": "只是更愿意/更希望",
-            "ipa": "/dʒʌst ˈræðɚ/",
-            "originalMeaning": "The combination softens a preference: 'rather' chooses one option over another, and 'just' shrinks the claim to a mild personal leaning.",
+            "term": "would rather",
+            "chinese": "宁愿；更想",
+            "ipa": "/wʊd ˈræðər/",
+            "originalMeaning": "To prefer to do one thing rather than another, followed by a bare verb; here, with “just,” it gently states the student's preference to move into the pose without being touched.",
             "synonyms": [
               "would prefer to",
-              "would sooner",
-              "would like to instead"
+              "had rather"
             ],
             "antonyms": [
-              "would refuse to",
-              "insist on"
+              "would hate to"
             ],
             "examples": [
-              "I'd just rather walk than wait for the bus.",
-              "I'd just rather try the first draft myself."
+              "I'd rather stay in tonight — I'm exhausted.",
+              "Honestly, I'd just rather not talk about it."
             ],
-            "historicalEvolution": "Rather descends from Old English hrathor, 'more quickly, sooner'; preferring the sooner, more ready option developed into the general preference sense."
+            "historicalEvolution": "“Rather” is the comparative of Old English hrathe, “quickly”; “sooner” led to “preferably.” “Would rather” replaced the older “had rather” in common use."
           },
           {
-            "term": "try it myself",
-            "chinese": "自己试着做",
-            "ipa": "/traɪ ɪt maɪˈsɛlf/",
-            "originalMeaning": "To make the attempt personally rather than be moved through it. The reflexive 'myself' stresses that her own body should do the learning.",
+            "term": "try something yourself",
+            "chinese": "自己试试",
+            "ipa": "/ˈtraɪ ˈsʌmˌθɪŋ jərˈsɛlf/",
+            "originalMeaning": "To attempt something on your own, without someone else doing it for you; here, to get into the pose with her own body.",
             "synonyms": [
-              "do it myself",
-              "try on my own",
-              "give it a try myself"
+              "do it on your own",
+              "figure it out yourself",
+              "give it a go yourself"
             ],
             "antonyms": [
-              "have it done for me",
-              "be adjusted"
+              "have someone do it for you"
             ],
             "examples": [
-              "Let me try it myself first.",
-              "She fixed the bike herself."
+              "Don't fix it for him — let him try it himself first.",
+              "I watched the tutorial and then tried it myself."
             ],
-            "historicalEvolution": "Myself is built from 'my' plus 'self'; its emphatic use after a verb phrase to stress personal agency is standard modern English."
+            "historicalEvolution": "A regular combination of “try” with an emphatic reflexive pronoun; “try,” from Old French trier “to sift,” came to mean “attempt” in the 14th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪd dʒʌst ˈræðɚ traɪ ɪt maɪˈsɛlf/",
-          "fastIpa": "/aɪd dʒʌs ˈræðɚ traɪ ɪɾ maɪˈsɛlf/",
-          "carefulSpeakerGuide": "I'D just RATH-er TRY it my-SELF",
+          "slowIpa": "/aɪd ˈdʒʌst ˈræðər ˈtraɪ ɪt maɪˈsɛlf/",
+          "fastIpa": "/aɪ dʒəs ˈræðər ˈtraɪɪʔ məˈsɛlf/",
+          "carefulSpeakerGuide": "I'd just RATH-er TRY it my-SELF",
           "fastSpeechFeatures": [
-            "The final /t/ of 'just' drops before 'rather': /dʒʌs ˈræðɚ/.",
-            "'try it' links with a flap in fluent speech: /traɪ ɪɾ/."
+            "“I'd just”: the /d/ of “I'd” is swallowed before /dʒ/, so it sounds like [aɪ dʒəs].",
+            "“just rather”: the /t/ of “just” drops before /r/, [dʒəs ˈræðər].",
+            "“try it myself”: “try it” links with a glide and the /t/ becomes a glottal stop before /m/, [ˈtraɪɪʔ].",
+            "“myself”: the first vowel reduces, [məˈsɛlf]."
           ],
-          "intonationAndChunking": "I'd just rather / try it myself ↘ — the first group states the preference, the second names the self-directed action; the focus is 'myself'.",
-          "keyDifference": "Careful delivery pronounces 'just' in full and separates 'try' and 'it'; fluent delivery drops the /t/ and flaps 'it' onto 'try', throwing the final stress onto 'myself'."
+          "intonationAndChunking": "I'd just RATHer ↘ / try it mySELF ↘ — focus on SELF, contrasting doing it herself with being moved by the teacher.",
+          "keyDifference": "Careful speech keeps the /d/ in “I'd” and the /t/ in “just” and “it”; fluent speech is “I juss RATH-er TRY-ih muh-SELF.”"
         },
-        "naturalSpeechIpa": "/aɪd dʒʌs ˈræðɚ traɪ ɪɾ maɪˈsɛlf/",
         "grammar": {
-          "structure": "Declarative clause: contracted subject and modal 'I'd' + adverb 'just' + 'rather' + base verb phrase 'try it myself'.",
+          "structure": "Single main clause: subject “I” + contracted modal “'d” + softener “just” + “rather” + bare infinitive “try” + object “it” + emphatic reflexive “myself.”",
           "points": [
             {
-              "label": "Preference construction",
-              "excerpt": "I'd just rather",
-              "explanation": "'would rather' plus a bare infinitive states a preference; 'just' sits between the modal and 'rather' as a softener."
+              "label": "Would rather + bare infinitive",
+              "excerpt": "I'd just rather try",
+              "explanation": "“Would rather” is followed by the base verb with no “to” (not “rather to try”). The “'d” here is “would,” not “had.” “Just” can sit before “rather” to soften the preference."
             },
             {
-              "label": "Emphatic reflexive",
+              "label": "Emphatic reflexive pronoun",
               "excerpt": "myself",
-              "explanation": "Final 'myself' does not receive the action; it emphasizes that the subject herself, not the coach, will make the attempt."
+              "explanation": "“Myself” at the end is not an object; it emphasizes that she will do it alone, meaning “on my own,” with no one else's hands involved."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot in a bright yoga studio, a woman in a burgundy top on a mat adjusting her own posture with her own hands while a female instructor watches supportively without touching her, natural window light, no text, no logos, no watermarks, no illustration, no animation, no 3D render, no collage, no split screen."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a bright yoga studio: a young woman on her mat concentrates as she carefully lowers herself into a pose on her own, while a female instructor stands a few feet back with hands clasped, watching respectfully; soft natural daylight through tall windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ dʒəs ˈræðər ˈtraɪɪʔ məˈsɛlf/"
       }
     },
     {
       "id": "14",
       "text": "And if I try hands-on adjustments another time, could you check with me before each one?",
       "speaker": "学员",
-      "ipa": "/ən ɪf aɪ traɪ ˈhændz ɑn əˈdʒʌstmənts əˈnʌðɚ taɪm kʊdʒə tʃɛk wɪð mi bɪˈfɔr itʃ wʌn/",
+      "ipa": "/ən ɪf aɪ ˈtraɪ ˈhænˈzɑn əˈdʒʌsmənts əˈnʌðər ˈtaɪm kʊdʒə ˈtʃɛk wɪð mi bəˈfɔr ˈitʃ ˈwʌn/",
       "image": "rednote/live-lep003/14.webp",
       "sourcePanels": [
         26,
@@ -1118,598 +1149,608 @@
       ],
       "focus": "check with me",
       "analysis": {
-        "translation": "而且如果我下次再尝试上手调整，你能每次都先问问我吗？",
+        "translation": "还有，如果我以后哪次想试试上手调整，你能每次调整前都先问问我吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is natural American English, a conditional clause setting up a polite request: the fronted 'if' clause leaves the door open to future hands-on help, and 'could you check with me before each one' asks for consent every single time, not just once. The sentence was shown across two split captions in the video, with the second half beginning in lowercase; joined here, it reads as the single complete sentence it was spoken as.",
+          "status": "shared",
+          "explanation": "Yes — natural American wording; “check with me” is the idiomatic way to ask for consultation first. “if I try hands-on adjustments” means “if I give them a try,” which is fine; “some other time” would be slightly more common than “another time.”",
           "evidence": [
-            "A fronted 'if' clause followed by a 'could you' request is a standard American pattern for conditional, face-saving asks.",
-            "'check with me' is the everyday American phrasal pattern for confirming with a person before proceeding."
+            "“check with me before each one” is the standard way to ask someone to get your okay every time.",
+            "“try” in “if I try hands-on adjustments” means “give them a try,” as in “try acupuncture”; Americans might also say “if I'm open to hands-on adjustments.”",
+            "“another time” is natural; “some other time” or “down the road” are equally common in the US.",
+            "Starting with “And” is ordinary in speech when adding a further request."
           ]
         },
         "terms": [
           {
-            "term": "check with me",
-            "chinese": "先问问我；跟我确认一下",
-            "ipa": "/tʃɛk wɪð mi/",
-            "originalMeaning": "To confirm with a person before acting. Here it turns consent into a repeated procedure: ask before each adjustment, every time the situation arises.",
+            "term": "check with someone",
+            "chinese": "先问问某人；跟某人确认",
+            "ipa": "/ˈtʃɛk wɪð ˈsʌmˌwʌn/",
+            "originalMeaning": "To ask someone for approval or information before acting; here, to ask the student's permission before each adjustment.",
             "synonyms": [
-              "confirm with me",
-              "ask me first",
-              "run it by me"
+              "ask someone first",
+              "run it by someone",
+              "get someone's okay"
             ],
             "antonyms": [
-              "go ahead without asking",
-              "assume it's okay"
+              "go ahead without asking"
             ],
             "examples": [
-              "Please check with me before you book anything.",
-              "Check with me before each dose if you're unsure."
+              "Let me check with my wife before I say yes to dinner.",
+              "Please check with IT before installing any new software."
             ],
-            "historicalEvolution": "Check comes through Old French eschec, originally the chess term; its sense of verifying or consulting developed from stopping to examine, as in holding something in check."
+            "historicalEvolution": "“Check” comes from the chess call via Old French eschec, from Persian shāh “king”; the sense “verify” developed in the 18th–19th centuries, and “check with” for consulting a person is 20th-century, especially American."
           },
           {
             "term": "another time",
-            "chinese": "下一次；另一次",
-            "ipa": "/əˈnʌðɚ taɪm/",
-            "originalMeaning": "On a future occasion. The phrase keeps future hands-on help possible while moving it to a different, consent-first occasion.",
+            "chinese": "改天；以后某次",
+            "ipa": "/əˈnʌðər ˈtaɪm/",
+            "originalMeaning": "On some other occasion in the future; here, a future class where the student might be open to being touched.",
             "synonyms": [
-              "next time",
-              "on another occasion",
-              "some other time"
+              "some other time",
+              "in the future",
+              "down the road"
             ],
             "antonyms": [
-              "this time",
-              "right now"
+              "right now",
+              "this time"
             ],
             "examples": [
-              "Let's try the harder trail another time.",
-              "Call me another time when it's quieter."
+              "I can't make it tonight, but let's grab coffee another time.",
+              "We'll save the museum for another time."
             ],
-            "historicalEvolution": "Another is a fusion of 'an' plus 'other', written as one word since Middle English; with 'time' it picks out a different occasion from the present one."
+            "historicalEvolution": "A regular combination of “another” (from “an other,” written as one word since Middle English) and “time.”"
           },
           {
-            "term": "hands-on adjustments",
-            "chinese": "上手调整（动作）；亲手纠正",
-            "ipa": "/ˈhændz ɑn əˈdʒʌstmənts/",
-            "originalMeaning": "Physical corrections made by touching and moving a student's body into position. In this conditional she treats them as a future possibility, not a present permission.",
+            "term": "give something a try",
+            "chinese": "尝试一下",
+            "ipa": "/ˈɡɪv ˈsʌmˌθɪŋ ə ˈtraɪ/",
+            "originalMeaning": "To try an experience to see whether you like it; this is the sense of “try” in “if I try hands-on adjustments,” meaning “if I agree to experience them.”",
             "synonyms": [
-              "physical adjustments",
-              "manual corrections",
-              "hands-on assists"
+              "try out",
+              "experiment with",
+              "be open to"
             ],
             "antonyms": [
-              "verbal cues",
-              "spoken instructions"
+              "avoid",
+              "rule out"
             ],
             "examples": [
-              "Hands-on adjustments are optional in this studio.",
-              "She declined hands-on adjustments for her shoulders."
+              "I've never had Ethiopian food, but I'm willing to give it a try.",
+              "She gave hot yoga a try and loved it."
             ],
-            "historicalEvolution": "Hands-on is a compound built from the literal image of putting hands on the work; its use for direct physical involvement is recorded from the mid-twentieth century."
+            "historicalEvolution": "“Try” comes from Old French trier, “to sift, pick out”; the sense “test by experience” is from Middle English, and the noun phrase “give it a try” is modern colloquial English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ænd ɪf aɪ traɪ ˈhændz ɑn əˈdʒʌstmənts əˈnʌðɚ taɪm kʊd ju tʃɛk wɪð mi bɪˈfɔr itʃ wʌn/",
-          "fastIpa": "/ən ɪf aɪ traɪ ˈhændz ɑn əˈdʒʌstmənts əˈnʌðɚ taɪm kʊdʒə tʃɛk wɪð mi bɪˈfɔr itʃ wʌn/",
-          "carefulSpeakerGuide": "and if I TRY HANDS-ON ad-JUST-ments an-OTH-er TIME, / COULD you CHECK with me be-FORE EACH ONE",
+          "slowIpa": "/ənd ɪf aɪ ˈtraɪ ˈhændz ˈɑn əˈdʒʌstmənts əˈnʌðər ˈtaɪm, kʊd ju ˈtʃɛk wɪð mi bɪˈfɔr ˈitʃ ˈwʌn/",
+          "fastIpa": "/ən ɪf aɪ ˈtraɪ ˈhænˈzɑn əˈdʒʌsmənts əˈnʌðər ˈtaɪm kʊdʒə ˈtʃɛk wɪð mi bəˈfɔr ˈitʃ ˈwʌn/",
+          "carefulSpeakerGuide": "and if I TRY / HANDS-ON ad-JUST-ments / a-NOTH-er TIME, / could you CHECK with me / be-FORE EACH ONE",
           "fastSpeechFeatures": [
-            "Sentence-initial 'And' reduces to /ən/ in fluent speech.",
-            "'Could you' links into /kʊdʒə/ in the request clause.",
-            "A clear pause at the comma separates the condition from the request."
+            "“And if”: “and” loses its /d/ and links into “if,” [ənɪf].",
+            "“hands-on”: /d/ drops and /z/ links into “on,” [hænˈzɑn].",
+            "“adjustments”: the middle /t/ disappears, [əˈdʒʌsmənts].",
+            "“Could you”: /d/ + /j/ merge into [dʒ], [kʊdʒə].",
+            "“before”: the first vowel reduces to schwa, [bəˈfɔr]."
           ],
-          "intonationAndChunking": "And if I try hands-on adjustments another time, / could you check with me before each one ↗ — the condition group stays level, then the request rises; the focus is 'before each one'.",
-          "keyDifference": "Careful delivery pronounces 'And' in full and separates 'could' and 'you'; fluent delivery reduces both joins and relies on the comma pause to keep the two clauses distinct."
+          "intonationAndChunking": "and if I TRY hands-on adJUSTments ↗ / another TIME ↗ / could you CHECK with me ↗ / before EACH one ↗ — the if-clause rises to show more is coming; the main focus is on EACH, stressing every single time.",
+          "keyDifference": "Careful speech pauses after “time” and pronounces “and,” “could you,” and “before” fully; fluent speech runs it in two breaths: “n-if-I TRY han-ZON a-JUSS-mints a-NOTH-er TIME, KOOD-juh CHECK with me b'FOR EACH one.”"
         },
-        "naturalSpeechIpa": "/ən ɪf aɪ traɪ ˈhændz ɑn əˈdʒʌstmənts əˈnʌðɚ taɪm kʊdʒə tʃɛk wɪð mi bɪˈfɔr itʃ wʌn/",
         "grammar": {
-          "structure": "Complex sentence: sentence-initial conjunction 'And' + subordinate conditional clause 'if I try hands-on adjustments another time' + main interrogative clause 'could you check with me before each one'.",
+          "structure": "Coordinator “And” + conditional clause “if I try hands-on adjustments another time” + main clause as a yes/no request “could you check with me before each one,” ending in the prepositional phrase “before each one.”",
           "points": [
             {
-              "label": "Fronted conditional clause",
+              "label": "First conditional with present tense in the if-clause",
               "excerpt": "if I try hands-on adjustments another time",
-              "explanation": "The 'if' clause sets the only situation the request covers — a future occasion — so the permission being discussed is hypothetical, not granted now."
+              "explanation": "The if-clause uses the simple present for a possible future event; English does not use “will” here (not “if I will try”)."
             },
             {
-              "label": "Polite request in the main clause",
+              "label": "Modal request with could",
               "excerpt": "could you check with me",
-              "explanation": "After the condition, the main clause inverts 'could' and 'you' to form the request; this is the sentence's real speech act."
+              "explanation": "“Could you” makes a polite request about a future habit; it is softer than “Will you” or an imperative like “Check with me.”"
             },
             {
-              "label": "Distributive 'each'",
-              "excerpt": "before each one",
-              "explanation": "'each one' distributes the checking over every individual adjustment, blocking a reading where one early yes covers all later touches."
+              "label": "Pronoun one replacing a noun",
+              "excerpt": "each one",
+              "explanation": "“One” stands for “adjustment,” avoiding repetition. “Each” stresses every individual adjustment, stronger than “before them.”"
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, wide shot in a bright yoga studio, a woman in a burgundy top speaking thoughtfully with one hand raised in explanation, a female instructor listening across from her on a separate mat, natural window light, no text, no logos, no watermarks, no illustration, no animation, no 3D render, no collage, no split screen."
+        "imagePrompt": "Photorealistic 16:9 medium two-shot in a bright yoga studio: a young woman sitting on her mat talks with a female instructor crouched at eye level beside her, the student holding up one finger as if making a clear request and the instructor listening carefully, hands resting on her own knees; soft natural daylight through big windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ən ɪf aɪ ˈtraɪ ˈhænˈzɑn əˈdʒʌsmənts əˈnʌðər ˈtaɪm kʊdʒə ˈtʃɛk wɪð mi bəˈfɔr ˈitʃ ˈwʌn/"
       }
     },
     {
       "id": "15",
       "text": "Definitely.",
       "speaker": "教练",
-      "ipa": "/ˈdɛfənətli/",
+      "ipa": "/ˈdɛfnəʔli/",
       "image": "rednote/live-lep003/15.webp",
       "sourcePanels": [
         29
       ],
       "focus": "Definitely",
       "analysis": {
-        "translation": "一定会的。",
+        "translation": "没问题。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a standalone 'Definitely.' is a natural, wholehearted American commitment, stronger than 'Okay'; answering the 'each one' condition with it accepts the repeated checking without qualification.",
+          "status": "shared",
+          "explanation": "Yes — “Definitely” as a one-word emphatic “yes” is very common in American speech and natural elsewhere too; it signals firm commitment to the student's request.",
           "evidence": [
-            "Bare 'Definitely.' as a complete turn is a common American affirmative for promises and agreements.",
-            "Its certainty matches the request's strictness: consent before every adjustment, every time."
+            "A standalone “Definitely” means “yes, without doubt,” and here works as a promise.",
+            "It is slightly less effusive than “Absolutely,” and more committed than “Sure” or “Okay.”"
           ]
         },
         "terms": [
           {
             "term": "definitely",
-            "chinese": "一定；肯定会",
+            "chinese": "一定；当然",
             "ipa": "/ˈdɛfənətli/",
-            "originalMeaning": "Without any doubt or exception. As a standalone answer it commits the speaker fully, which is exactly what a consent rule needs.",
+            "originalMeaning": "Without any doubt; used alone as an emphatic “yes”; here, the instructor firmly agrees to ask before every adjustment.",
             "synonyms": [
               "absolutely",
-              "certainly",
-              "without fail"
+              "for sure",
+              "of course"
             ],
             "antonyms": [
-              "maybe",
-              "probably not"
+              "definitely not",
+              "maybe"
             ],
             "examples": [
-              "Will you ask first? — Definitely.",
-              "Definitely, I'll be there at nine."
+              "“Are you coming to the game Saturday?” “Definitely.”",
+              "That was definitely the best pizza I've had all year."
             ],
-            "historicalEvolution": "Definitely comes from Latin definitus, 'bounded, fixed', from definire, 'to set limits'; a definite answer is one whose limits leave no room for doubt."
+            "historicalEvolution": "From “definite,” Latin definitus “bounded, limited”; “definitely” meant “precisely” from the 16th century, and the emphatic “certainly, yes” use is 20th-century."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ˈdɛfənətli/",
-          "fastIpa": "/ˈdɛfənətli/",
+          "fastIpa": "/ˈdɛfnəʔli/",
           "carefulSpeakerGuide": "DEF-i-nite-ly",
           "fastSpeechFeatures": [
-            "Stress falls on the first syllable, /ˈdɛf-/, giving the word its firmness.",
-            "No syllable is reduced; the full shape supports the unqualified commitment."
+            "“-nitely”: the /t/ before /l/ becomes a glottal stop, [-nəʔli].",
+            "“defin-”: the second syllable is often dropped in fluent speech, [ˈdɛfnəʔli]."
           ],
-          "intonationAndChunking": "Definitely ↘ — one word with a decisive falling tone; the focus is the commitment itself.",
-          "keyDifference": "Careful and fluent delivery are nearly identical for this emphatic single word; fluent delivery keeps the first-syllable stress heavy."
+          "intonationAndChunking": "DEFinitely ↘ — one chunk with a strong fall from DEF, which sounds confident.",
+          "keyDifference": "Careful speech gives four syllables with a released /t/; fluent speech uses three syllables and a glottal stop, “DEF-nuh-ly.”"
         },
-        "naturalSpeechIpa": "/ˈdɛfənətli/",
         "grammar": {
-          "structure": "Minor sentence: a single adverb functioning as a complete commitment, with the promised action understood from the previous request.",
+          "structure": "One-word reply: the adverb “Definitely” standing for a full answer (“Definitely, I'll check with you”).",
           "points": [
             {
-              "label": "Standalone adverb as a commitment",
+              "label": "Ellipsis in a reply",
               "excerpt": "Definitely",
-              "explanation": "The adverb answers the 'could you' request by ellipsis; the full promise 'Definitely, I will check with you' is recoverable from context."
+              "explanation": "The adverb replaces a full affirmative answer to the request, with the rest understood. It commits more strongly than “Yes” or “Okay.”"
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, close medium shot in a bright yoga studio, a female instructor in a dark green top nodding firmly with a reassuring smile toward a student on a mat, natural window light, no text, no logos, no watermarks, no illustration, no animation, no 3D render, no collage, no split screen."
+        "imagePrompt": "Photorealistic 16:9 medium close-up in a bright yoga studio: a female yoga instructor nods firmly with a reassuring smile and an open hand gesture toward a seated student on a mat; soft natural window light, blurred plants and rolled mats behind. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdɛfnəʔli/"
       }
     },
     {
       "id": "16",
       "text": "I'll explain what I'm doing and ask first, every time.",
       "speaker": "教练",
-      "ipa": "/aɪl ɪkˈspleɪn wʌɾ aɪm ˈduɪŋ ən æs fɚst ˈɛvri taɪm/",
+      "ipa": "/ɑl ɪkˈspleɪn wʌɾaɪm ˈduɪn ən ˈæsk ˈfɝst ˈɛvri ˈtaɪm/",
       "image": "rednote/live-lep003/16.webp",
       "sourcePanels": [
         30
       ],
       "focus": "every time",
       "analysis": {
-        "translation": "我会先说明我在做什么，每次都先问。",
+        "translation": "我每次都会先跟你说我要做什么，问过你再动手。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is natural American English for spelling out a procedure: the coach lists the two steps in order — explain, then ask — and the trailing 'every time' turns the promise into a standing rule rather than a one-off.",
+          "status": "shared",
+          "explanation": "Yes — natural and reassuring American phrasing; “ask first” and “every time” at the end make a clear, emphatic promise.",
           "evidence": [
-            "Coordinating two bare verbs after 'I'll' ('explain... and ask...') is the natural way to lay out a short procedure.",
-            "A trailing 'every time' after a comma is a common spoken American afterthought that universalizes the promise."
+            "“explain what I'm doing” is the natural way to describe narrating your actions as you do them.",
+            "“ask first” is the idiomatic short form of “ask for permission before doing it.”",
+            "Placing “every time” at the end after a comma gives it extra weight, like an afterthought that seals the promise."
           ]
         },
         "terms": [
           {
             "term": "every time",
-            "chinese": "每一次；每次都",
-            "ipa": "/ˈɛvri taɪm/",
-            "originalMeaning": "On every occasion, with no exceptions. Placed at the end, it converts a single promise into a rule covering all future adjustments.",
+            "chinese": "每次",
+            "ipa": "/ˈɛvri ˈtaɪm/",
+            "originalMeaning": "On each occasion, without exception; here, the instructor promises to ask before each adjustment, not just once.",
             "synonyms": [
               "each time",
               "always",
-              "without exception"
+              "without fail"
             ],
             "antonyms": [
-              "this once",
-              "sometimes"
+              "never",
+              "once in a while"
             ],
             "examples": [
-              "Lock the door every time you leave.",
-              "Every time I call, she's in a meeting."
+              "Every time I wash my car, it rains the next day.",
+              "She calls her mom every time she lands safely."
             ],
-            "historicalEvolution": "Every descends from Old English æfre ælc, 'ever each'; paired with 'time' it has long meant each individual occasion without exception."
+            "historicalEvolution": "A regular combination of “every” (Old English ǣfre ǣlc, “ever each”) and “time”; also used as a conjunction (“every time I go…”) since early modern English."
           },
           {
             "term": "ask first",
-            "chinese": "先问一下；事先征求意见",
-            "ipa": "/æsk fɚst/",
-            "originalMeaning": "To request permission before acting rather than after. The order is the substance of the promise: asking comes before any touch.",
+            "chinese": "先问一声",
+            "ipa": "/ˈæsk ˈfɝst/",
+            "originalMeaning": "To ask permission before doing something; here, before touching the student.",
             "synonyms": [
+              "ask permission",
               "check first",
-              "ask beforehand",
-              "get permission first"
+              "get the okay first"
             ],
             "antonyms": [
-              "act first",
-              "apologize later"
+              "just go ahead"
             ],
             "examples": [
-              "Always ask first before borrowing equipment.",
-              "He learned to ask first and assume nothing."
+              "You can borrow my laptop, just ask first.",
+              "Always ask first before petting someone's dog."
             ],
-            "historicalEvolution": "First descends from Old English fyrest, the superlative of the word for 'before'; in 'ask first' it fixes the asking at the head of the sequence."
+            "historicalEvolution": "A regular combination of “ask” (Old English āscian) and the adverb “first,” “before anything else.”"
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪl ɪkˈspleɪn wʌt aɪm ˈduɪŋ ænd æsk fɚst ˈɛvri taɪm/",
-          "fastIpa": "/aɪl ɪkˈspleɪn wʌɾ aɪm ˈduɪŋ ən æs fɚst ˈɛvri taɪm/",
-          "carefulSpeakerGuide": "I'LL ex-PLAIN what I'm DO-ing and ASK FIRST, EV-ery TIME",
+          "slowIpa": "/aɪl ɪkˈspleɪn ˈwʌt aɪm ˈduɪŋ ənd ˈæsk ˈfɝst, ˈɛvri ˈtaɪm/",
+          "fastIpa": "/ɑl ɪkˈspleɪn wʌɾaɪm ˈduɪn ən ˈæsk ˈfɝst ˈɛvri ˈtaɪm/",
+          "carefulSpeakerGuide": "I'll ex-PLAIN / what I'm DO-ing / and ASK FIRST, / EV-ery TIME",
           "fastSpeechFeatures": [
-            "'what' links into 'I'm' with a flap in fluent speech: /wʌɾ aɪm/.",
-            "'and' reduces to /ən/, and the /k/ at the end of 'ask' drops before 'first': /æs fɚst/."
+            "“what I'm”: the /t/ of “what” flaps between vowels, [wʌɾaɪm].",
+            "“doing”: the ending is often [ɪn] in relaxed speech, [ˈduɪn].",
+            "“and ask”: “and” loses its /d/ and links into “ask,” [ənˈæsk].",
+            "“first, every”: the /t/ of “first” is often unreleased before the pause."
           ],
-          "intonationAndChunking": "I'll explain what I'm doing / and ask first, every time ↘ — the first group names the explanation step, the second the asking step and its scope; the focus is 'every time'.",
-          "keyDifference": "Careful delivery pronounces 'and' in full and releases the /k/ in 'ask'; fluent delivery reduces both, while keeping the final 'every time' fully stressed as the rule's guarantee."
+          "intonationAndChunking": "I'll exPLAIN what I'm DOing ↗ / and ASK FIRST ↘ / EVery TIME ↘ — the final focus is on TIME, with EVery also stressed for emphasis.",
+          "keyDifference": "Careful speech releases the /t/ in “what” and pronounces “and” fully; fluent speech says “ahl ex-PLAIN wuh-dime DOO-in n ASK FIRST, EV-ree TIME.”"
         },
-        "naturalSpeechIpa": "/aɪl ɪkˈspleɪn wʌɾ aɪm ˈduɪŋ ən æs fɚst ˈɛvri taɪm/",
         "grammar": {
-          "structure": "Declarative clause: contracted 'I'll' + coordinated verb phrases 'explain what I'm doing' and 'ask first', with trailing adverbial 'every time'.",
+          "structure": "Main clause with two coordinated verb phrases sharing the subject “I” and modal “'ll”: “explain what I'm doing” (with an embedded wh-clause as object) “and ask first,” followed by the adverbial “every time.”",
           "points": [
             {
-              "label": "Coordinated verb phrases under one auxiliary",
+              "label": "Embedded wh-clause as object",
+              "excerpt": "explain what I'm doing",
+              "explanation": "“What I'm doing” is the object of “explain” and keeps statement word order (not “what am I doing”). The present progressive refers to the action at the moment it happens."
+            },
+            {
+              "label": "Coordinated verb phrases",
               "excerpt": "explain what I'm doing and ask first",
-              "explanation": "Both verbs share 'I'll', laying out two promised steps in sequence without repeating the subject or auxiliary."
+              "explanation": "“And” joins two actions under one “I'll,” so “will” applies to both without being repeated."
             },
             {
-              "label": "Embedded question as object",
-              "excerpt": "what I'm doing",
-              "explanation": "'explain' takes the embedded question 'what I'm doing' as its object, with statement word order — no inversion inside the embedded clause."
-            },
-            {
-              "label": "Trailing universal adverbial",
+              "label": "Adverbial of frequency at the end",
               "excerpt": "every time",
-              "explanation": "Set off by a comma at the end, 'every time' widens the promise from this class to every future occasion."
+              "explanation": "Placing “every time” last, after a comma, makes it the emphasized new information: the promise covers every occasion."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot in a bright yoga studio, a female instructor in a dark green top gesturing as if explaining a movement, speaking to a student who watches from her own mat, natural window light, no text, no logos, no watermarks, no illustration, no animation, no 3D render, no collage, no split screen."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a bright yoga studio: a female instructor stands beside a student's mat with her hands held up and visibly not touching, speaking and gesturing toward the student's shoulder as if describing what she would do, the student nodding; soft natural daylight through big windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɑl ɪkˈspleɪn wʌɾaɪm ˈduɪn ən ˈæsk ˈfɝst ˈɛvri ˈtaɪm/"
       }
     },
     {
       "id": "17",
       "text": "Would you like to watch me do it first?",
       "speaker": "教练",
-      "ipa": "/wʊdʒə laɪktə wɑtʃ mi du ɪɾ fɚst/",
+      "ipa": "/wʊdʒə ˈlaɪk tə ˈwɑtʃ mi ˈduwɪʔ ˈfɝst/",
       "image": "rednote/live-lep003/17.webp",
       "sourcePanels": [
         32
       ],
       "focus": "watch me do it",
       "analysis": {
-        "translation": "你想先看我做一遍吗？",
+        "translation": "要不要我先做一遍给你看？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Would you like to...?' is the polite American offer frame, softer than 'Do you want to...?'; offering a demonstration respects the new rule because watching involves no touch at all.",
+          "status": "shared",
+          "explanation": "Yes — the natural, polite way to offer a demonstration in American English and elsewhere.",
           "evidence": [
-            "'Would you like to' plus a base verb is the standard courteous offer in American English.",
-            "'watch me do it' with a bare infinitive after 'watch' is the natural perception-verb pattern."
+            "“Would you like to …?” is the standard polite offer form, softer than “Do you want to …?”",
+            "“watch me do it” uses the bare infinitive after a perception verb, the most natural way to describe watching a whole action.",
+            "A more casual American alternative: “Want me to show you first?”"
           ]
         },
         "terms": [
           {
-            "term": "watch me do it",
-            "chinese": "看我做一遍",
-            "ipa": "/wɑtʃ mi du ɪt/",
-            "originalMeaning": "To observe a demonstration before attempting something. The coach offers her own body as the example, keeping the student's boundary fully intact.",
+            "term": "watch someone do something",
+            "chinese": "看某人做某事",
+            "ipa": "/ˈwɑtʃ ˈsʌmˌwʌn ˈdu ˈsʌmˌθɪŋ/",
+            "originalMeaning": "To observe someone perform a whole action from start to finish; here, to observe the instructor demonstrate the pose.",
             "synonyms": [
-              "watch a demonstration",
-              "see how it's done",
-              "observe first"
-            ],
-            "antonyms": [
-              "try it blind",
-              "be adjusted into it"
-            ],
-            "examples": [
-              "Watch me do it once, then try it slowly.",
-              "He watched the chef do it, then copied each step."
-            ],
-            "historicalEvolution": "Watch descends from Old English wæccan, 'to be awake, keep guard'; its demonstration sense relies on sustained, attentive looking rather than a glance."
-          },
-          {
-            "term": "would you like to",
-            "chinese": "你想……吗？（礼貌提议）",
-            "ipa": "/wʊdʒə laɪk tə/",
-            "originalMeaning": "A courteous way to offer a choice. It presents the demonstration as an option the student can decline, not an instruction she must follow.",
-            "synonyms": [
-              "do you want to",
-              "would you prefer to",
-              "shall I"
+              "see someone do something",
+              "observe a demonstration"
             ],
             "antonyms": [],
             "examples": [
-              "Would you like to sit near the window?",
-              "Would you like to hear the other version?"
+              "Can I watch you make the dough before I try it?",
+              "We watched the kids build a sandcastle all afternoon."
             ],
-            "historicalEvolution": "Would is the past form of 'will' from Old English willan, 'to wish'; using the past form for present offers is the classic English politeness strategy of softening with distance."
+            "historicalEvolution": "“Watch” comes from Old English wæccan, “to stay awake, keep vigil”; perception verbs followed by an object and a bare infinitive are an old English pattern."
+          },
+          {
+            "term": "Would you like to …?",
+            "chinese": "你想不想……？；要不要……？",
+            "ipa": "/ˈwʊd ju ˈlaɪk tu/",
+            "originalMeaning": "A polite way to offer something or invite someone; here, the instructor offers a demonstration.",
+            "synonyms": [
+              "Do you want to …?",
+              "How about …?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Would you like to join us for lunch?",
+              "Would you like to see the menu?"
+            ],
+            "historicalEvolution": "“Would like” as a polite form of “want” became standard in the 19th and 20th centuries; “would” softens the request by making it hypothetical."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wʊd ju laɪk tu wɑtʃ mi du ɪt fɚst/",
-          "fastIpa": "/wʊdʒə laɪktə wɑtʃ mi du ɪɾ fɚst/",
-          "carefulSpeakerGuide": "WOULD you LIKE to WATCH me DO it FIRST",
+          "slowIpa": "/wʊd ju ˈlaɪk tə ˈwɑtʃ mi ˈdu ɪt ˈfɝst/",
+          "fastIpa": "/wʊdʒə ˈlaɪk tə ˈwɑtʃ mi ˈduwɪʔ ˈfɝst/",
+          "carefulSpeakerGuide": "would you LIKE to / WATCH me DO it FIRST",
           "fastSpeechFeatures": [
-            "'Would you' links into /wʊdʒə/ in fluent speech.",
-            "'like to' reduces to /laɪktə/, and the /t/ of 'it' flaps before 'first' in the linked run /du ɪɾ fɚst/."
+            "“Would you”: /d/ + /j/ merge into [dʒ], [wʊdʒə].",
+            "“to”: weak form [tə].",
+            "“do it”: a [w] glide links the vowels, and the /t/ becomes a glottal stop before /f/, [ˈduwɪʔ]."
           ],
-          "intonationAndChunking": "Would you like / to watch me do it first ↗ — the first group makes the offer, the second names the demonstration; the focus is 'first'.",
-          "keyDifference": "Careful delivery separates 'would' and 'you' and gives 'to' its full shape; fluent delivery links and reduces those small words, keeping the offer's rise at the end."
+          "intonationAndChunking": "would you LIKE to WATCH me ↗ / do it FIRST ↗ — a polite rising yes/no question; focus on WATCH, contrasted with being touched or doing it alone.",
+          "keyDifference": "Careful speech separates “would you” and releases the /t/ in “it”; fluent speech says “WOOD-juh LIKE-tuh WATCH me DOO-ih FIRST.”"
         },
-        "naturalSpeechIpa": "/wʊdʒə laɪktə wɑtʃ mi du ɪɾ fɚst/",
         "grammar": {
-          "structure": "Interrogative offer: modal 'Would' + subject 'you' + 'like' + infinitive phrase 'to watch me do it first'.",
+          "structure": "Yes/no question as an offer: modal “Would” + subject “you” + verb “like” + to-infinitive “to watch” + object “me” + bare infinitive phrase “do it” + adverb “first.”",
           "points": [
             {
-              "label": "Polite offer frame",
-              "excerpt": "Would you like to",
-              "explanation": "The modal inverts with the subject and 'like to' introduces the offered action; the past-form modal softens the offer into a genuine choice."
+              "label": "Would like + to-infinitive",
+              "excerpt": "Would you like to watch",
+              "explanation": "“Would like” is a polite “want” and takes a to-infinitive. It makes the line an offer rather than a question about the student's general preferences."
             },
             {
-              "label": "Bare infinitive after a perception verb",
+              "label": "Perception verb + object + bare infinitive",
               "excerpt": "watch me do it",
-              "explanation": "After 'watch', the pattern is object plus bare infinitive: 'watch me do it', not 'watch me to do it' — the whole action is observed as it unfolds."
+              "explanation": "After “watch,” the action verb has no “to” (not “watch me to do it”). The bare form presents the complete demonstration; “watch me doing it” would focus on the action in progress."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot in a bright yoga studio, a female instructor in a dark green top beginning to demonstrate a yoga posture on her own mat while a student watches attentively from a neighboring mat, natural window light, no text, no logos, no watermarks, no illustration, no animation, no 3D render, no collage, no split screen."
+        "imagePrompt": "Photorealistic 16:9 wide shot in a bright yoga studio: a female instructor on her own mat begins demonstrating a warrior pose while a young woman sits on a nearby mat watching attentively; soft natural daylight from large windows, wooden floor, calm atmosphere. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wʊdʒə ˈlaɪk tə ˈwɑtʃ mi ˈduwɪʔ ˈfɝst/"
       }
     },
     {
       "id": "18",
       "text": "Yeah, that'd help.",
       "speaker": "学员",
-      "ipa": "/jæ ðæɾəd hɛlp/",
+      "ipa": "/ˈjæ ˈðæɾəd ˈhɛlp/",
       "image": "rednote/live-lep003/18.webp",
       "sourcePanels": [
         34
       ],
       "focus": "that'd help",
       "analysis": {
-        "translation": "好啊，那会有帮助的。",
+        "translation": "好啊，那会很有帮助。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is natural, relaxed American English: 'Yeah' accepts the offer, and the contraction 'that'd' for 'that would' is the normal spoken form for judging that something would be useful.",
+          "status": "shared",
+          "explanation": "Yes — natural casual American speech; the contraction “that'd” is extremely common in spoken American English for “that would.”",
           "evidence": [
-            "Double contraction in speech ('that'd' = 'that would') is routine in informal American conversation.",
-            "'that'd help' with 'help' as an intransitive verb is the everyday way to say an offer would make things easier."
+            "“Yeah” is the everyday casual “yes.”",
+            "“that'd help” uses conditional “would”: the help is hypothetical until the demonstration happens.",
+            "Common equivalents: “Yeah, that would be great” or “Yeah, that'd be helpful.”"
           ]
         },
         "terms": [
           {
             "term": "that'd help",
-            "chinese": "那会有帮助的",
-            "ipa": "/ðæɾəd hɛlp/",
-            "originalMeaning": "A compact acceptance-plus-judgment: the proposed demonstration would be useful. It accepts the offer by evaluating it, rather than with a bare 'yes'.",
+            "chinese": "那会有帮助",
+            "ipa": "/ˈðæɾəd ˈhɛlp/",
+            "originalMeaning": "Short for “that would help,” used to accept an offer by saying it would be useful; here, the student accepts the demonstration.",
             "synonyms": [
-              "that would help",
+              "that would be helpful",
               "that'd be great",
-              "that would make it easier"
+              "that works"
             ],
             "antonyms": [
-              "that wouldn't help",
-              "no need"
+              "no need",
+              "that's okay"
             ],
             "examples": [
-              "A map? Yeah, that'd help a lot.",
-              "That'd help — thanks for offering."
+              "“Want me to print the directions?” “Yeah, that'd help.”",
+              "If you could bring extra chairs, that'd really help."
             ],
-            "historicalEvolution": "That descends from Old English thæt, the neuter demonstrative; its contraction with 'would' reflects how routinely the pair occurs in spoken judgments."
+            "historicalEvolution": "“That'd” is a modern spoken contraction of “that would” (or “that had”); contractions with “'d” have been common in speech since early modern English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/jæ ðæt wʊd hɛlp/",
-          "fastIpa": "/jæ ðæɾəd hɛlp/",
-          "carefulSpeakerGuide": "YEAH, THAT'D HELP",
+          "slowIpa": "/ˈjæ, ˈðæt əd ˈhɛlp/",
+          "fastIpa": "/ˈjæ ˈðæɾəd ˈhɛlp/",
+          "carefulSpeakerGuide": "YEAH / THAT'D HELP",
           "fastSpeechFeatures": [
-            "'that would' contracts and links into /ðæɾəd/ in fluent speech.",
-            "'Yeah' keeps its full vowel as the acceptance beat before the judgment."
+            "“that'd”: the /t/ flaps between vowels, making it two syllables, [ˈðæɾəd].",
+            "“that'd help”: the final /d/ is often unreleased before /h/."
           ],
-          "intonationAndChunking": "Yeah, / that'd help ↘ — a short acceptance group, then the judgment with a warm fall; the focus is 'help'.",
-          "keyDifference": "Careful delivery expands to 'that would help'; fluent delivery contracts it into one linked run, which is what makes the acceptance sound easy and unhesitating."
+          "intonationAndChunking": "YEAH ↘ / that'd HELP ↘ — focus on HELP, with a friendly fall.",
+          "keyDifference": "Careful speech may say “that would help”; fluent speech turns it into “THA-dud HELP” with a flap."
         },
-        "naturalSpeechIpa": "/jæ ðæɾəd hɛlp/",
         "grammar": {
-          "structure": "Declarative clause: discourse opener 'Yeah' + subject 'that' + contracted modal 'that'd' (that would) + base verb 'help'.",
+          "structure": "Discourse marker “Yeah” + main clause: subject “that” + contracted modal “'d” + bare verb “help.”",
           "points": [
             {
-              "label": "Contracted modal after a demonstrative subject",
-              "excerpt": "that'd",
-              "explanation": "'that'd' fuses the subject 'that', pointing at the offered demonstration, with the modal 'would'; the conditional softens the judgment to 'it would help if we did that'."
+              "label": "Conditional would without an if-clause",
+              "excerpt": "that'd help",
+              "explanation": "“'d” is “would,” with an implied condition (“if you showed me first”). It is softer and more natural for accepting an offer than “that will help.”"
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, close medium shot in a bright yoga studio, a woman in a burgundy top smiling and nodding toward a female instructor who is about to demonstrate a posture, natural window light, no text, no logos, no watermarks, no illustration, no animation, no 3D render, no collage, no split screen."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a bright yoga studio: a young woman sitting on her mat smiles and nods eagerly at a female instructor who is standing on the next mat, ready to demonstrate a pose; soft natural daylight through big windows, relaxed mood. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈjæ ˈðæɾəd ˈhɛlp/"
       }
     },
     {
       "id": "19",
       "text": "I feel more relaxed when I know what to expect.",
       "speaker": "学员",
-      "ipa": "/aɪ fil mɔr rɪˈlækst wɛn aɪ noʊ wʌɾə ɪkˈspɛkt/",
+      "ipa": "/aɪ ˈfil mɔr rɪˈlæks wɛnaɪ ˈnoʊ wʌʔ tu ɪkˈspɛkt/",
       "image": "rednote/live-lep003/19.webp",
       "sourcePanels": [
         36
       ],
       "focus": "what to expect",
       "analysis": {
-        "translation": "当我知道接下来会发生什么时，我会更放松。",
+        "translation": "我知道接下来会怎么样，就会放松很多。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is natural American English explaining the reason behind her preference: 'know what to expect' is the fixed phrase for being mentally prepared, and the 'when' clause ties her relaxation directly to that predictability.",
+          "status": "shared",
+          "explanation": "Yes — natural, clear American English; “know what to expect” is the idiomatic phrase for being prepared for what is coming.",
           "evidence": [
-            "'what to expect' is a set American phrase for the shape of coming events.",
-            "'feel more relaxed' with a comparative after 'feel' is the standard way to report a change in one's state."
+            "“know what to expect” is a fixed, very common collocation in American speech, used for medical visits, trips, new jobs, and so on.",
+            "“feel more relaxed” is natural; “I'm more relaxed” would also work.",
+            "The present-tense “when” clause states a general truth about the speaker, not a single event."
           ]
         },
         "terms": [
           {
-            "term": "what to expect",
-            "chinese": "接下来会发生什么；要有个预期",
-            "ipa": "/wʌt tə ɪkˈspɛkt/",
-            "originalMeaning": "The events that are likely to happen, known in advance. Knowing them removes surprise — the very thing that startled her at the start of the class.",
+            "term": "know what to expect",
+            "chinese": "知道会发生什么；心里有数",
+            "ipa": "/ˈnoʊ ˈwʌt tu ɪkˈspɛkt/",
+            "originalMeaning": "To be prepared because you understand what is going to happen; here, knowing in advance what the instructor will do.",
             "synonyms": [
-              "what's coming",
-              "what will happen",
-              "the plan ahead"
+              "know what's coming",
+              "be prepared",
+              "know what's in store"
             ],
             "antonyms": [
-              "a total surprise",
-              "the unknown"
+              "be caught off guard",
+              "be in the dark"
             ],
             "examples": [
-              "The email explains what to expect on your first day.",
-              "Once I knew what to expect, the test felt easier."
+              "The nurse walked me through the procedure, so I knew what to expect.",
+              "It's my first time camping, and I honestly don't know what to expect."
             ],
-            "historicalEvolution": "Expect comes from Latin expectare, 'to look out for'; knowing what to expect literally means knowing what to watch for as it comes."
+            "historicalEvolution": "“Expect” comes from Latin exspectare, “to look out for, await”; the phrase “what to expect” is a regular wh-infinitive combination common in modern English."
           },
           {
             "term": "relaxed",
-            "chinese": "放松的；不紧张的",
+            "chinese": "放松的",
             "ipa": "/rɪˈlækst/",
-            "originalMeaning": "Free of physical and mental tension. Here the comparative 'more relaxed' measures her state against how she felt when the touch came without warning.",
+            "originalMeaning": "Calm and free from tension or worry; here, the student's body and mind are less tense when nothing surprises her.",
             "synonyms": [
               "at ease",
               "calm",
-              "loose"
+              "comfortable"
             ],
             "antonyms": [
               "tense",
-              "startled",
-              "on edge"
+              "on edge",
+              "anxious"
             ],
             "examples": [
-              "She felt more relaxed after the briefing.",
-              "A relaxed class makes questions easier to ask."
+              "I always feel more relaxed after a long walk.",
+              "The office has a pretty relaxed dress code."
             ],
-            "historicalEvolution": "Relaxed comes from Latin relaxare, 'to loosen again'; the word pictures tension as something tight that can be let slack."
+            "historicalEvolution": "From the verb “relax,” Latin relaxare “to loosen”; the participle meaning “at ease, not tense” is recorded from the 20th century in this emotional sense."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ fil mɔr rɪˈlækst wɛn aɪ noʊ wʌt tu ɪkˈspɛkt/",
-          "fastIpa": "/aɪ fil mɔr rɪˈlækst wɛn aɪ noʊ wʌɾə ɪkˈspɛkt/",
-          "carefulSpeakerGuide": "I feel MORE re-LAXED / when I know what to EX-PECT",
+          "slowIpa": "/aɪ ˈfil ˈmɔr rɪˈlækst wɛn aɪ ˈnoʊ ˈwʌt tu ɪkˈspɛkt/",
+          "fastIpa": "/aɪ ˈfil mɔr rɪˈlæks wɛnaɪ ˈnoʊ wʌʔ tu ɪkˈspɛkt/",
+          "carefulSpeakerGuide": "I feel MORE re-LAXED / when I KNOW what to ex-PECT",
           "fastSpeechFeatures": [
-            "'what to' flaps into /wʌɾə/ before 'expect' in fluent speech.",
-            "Stress builds toward 'relaxed' in the main clause and 'expect' at the end."
+            "“relaxed when”: the past-tense /t/ drops between /s/ and /w/, [rɪˈlæks wɛn].",
+            "“when I”: /n/ links into “I,” [wɛnaɪ].",
+            "“what to”: the /t/ of “what” becomes a glottal stop before the /t/ of “to,” [wʌʔ tu].",
+            "“to expect”: before a vowel, “to” keeps its full vowel [tu]."
           ],
-          "intonationAndChunking": "I feel more relaxed / when I know what to expect ↘ — the first group states the state, the second gives its condition; the focus is 'what to expect'.",
-          "keyDifference": "Careful delivery pronounces 'what to' word by word; fluent delivery flaps the join into /wʌɾə/ and lets the sentence settle on 'expect'."
+          "intonationAndChunking": "I feel MORE reLAXED ↘ / when I KNOW what to exPECT ↘ — two chunks; the first focus is reLAXED, the main focus is KNOW.",
+          "keyDifference": "Careful speech releases every /t/ and pauses at the clause boundary; fluent speech runs “re-LAX when-I KNOW wuh' tu ex-PECT” in one breath."
         },
-        "naturalSpeechIpa": "/aɪ fil mɔr rɪˈlækst wɛn aɪ noʊ wʌɾə ɪkˈspɛkt/",
         "grammar": {
-          "structure": "Complex sentence: main clause 'I feel more relaxed' + subordinate time/condition clause 'when I know what to expect' containing an embedded infinitive question.",
+          "structure": "Main clause “I feel more relaxed” (linking verb + comparative adjective) + adverbial clause of time/condition “when I know what to expect,” which contains the wh-infinitive “what to expect” as object of “know.”",
           "points": [
             {
-              "label": "When-clause of condition",
-              "excerpt": "when I know",
-              "explanation": "The 'when' clause names the circumstance under which the main clause holds true: predictability is the condition for relaxation."
+              "label": "Linking verb + comparative adjective",
+              "excerpt": "feel more relaxed",
+              "explanation": "“Feel” links the subject to an adjective (not an adverb: not “feel more relaxedly”). “More” makes it comparative, against how she feels when surprised."
             },
             {
-              "label": "Embedded infinitive question",
+              "label": "When-clause in the simple present for a general truth",
+              "excerpt": "when I know what to expect",
+              "explanation": "Both clauses use the simple present to describe a general pattern: whenever she knows, she relaxes. Here “when” is close to “whenever.”"
+            },
+            {
+              "label": "Wh-word + infinitive",
               "excerpt": "what to expect",
-              "explanation": "Inside 'know', the question 'what should I expect' compresses to 'what to expect', with the subject and modal understood."
+              "explanation": "A reduced clause meaning “what I should expect,” the object of “know.” It is shorter and more idiomatic than “what will happen.”"
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, wide shot in a bright yoga studio, a woman in a burgundy top breathing calmly with shoulders lowered on her mat while a female instructor demonstrates a posture nearby, natural window light, no text, no logos, no watermarks, no illustration, no animation, no 3D render, no collage, no split screen."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a bright yoga studio: a young woman on her mat breathes out with relaxed shoulders and a calm smile while a female instructor nearby shows the next pose with clear hand gestures, both at ease; soft natural daylight, warm wooden floor. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈfil mɔr rɪˈlæks wɛnaɪ ˈnoʊ wʌʔ tu ɪkˈspɛkt/"
       }
     },
     {
       "id": "20",
       "text": "Sure.",
       "speaker": "教练",
-      "ipa": "/ʃʊr/",
+      "ipa": "/ʃɝ/",
       "image": "rednote/live-lep003/20.webp",
       "sourcePanels": [
         38
       ],
       "focus": "Sure",
       "analysis": {
-        "translation": "好的。",
+        "translation": "那当然。",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "Yes — bare 'Sure.' is a natural, easygoing American agreement, shared across varieties; said while demonstrating, it accepts the student's explanation without interrupting the flow of the class.",
+          "status": "american",
+          "explanation": "Yes — “Sure” used alone as an understanding acknowledgment (“of course, that makes sense”) is characteristically American; British speakers more often say “Of course” here.",
           "evidence": [
-            "Single-word 'Sure.' is a routine American affirmative for small agreements and offers.",
-            "Its lightness fits the moment: acknowledgment, not a new negotiation."
+            "After the student explains her feelings, “Sure” means “that's completely understandable,” not just “yes.”",
+            "This all-purpose, easygoing “Sure” is a well-known American conversational habit.",
+            "A warmer alternative in the same situation: “Of course, that makes total sense.”"
           ]
         },
         "terms": [
           {
             "term": "sure",
-            "chinese": "好的；当然",
+            "chinese": "当然；理解",
             "ipa": "/ʃʊr/",
-            "originalMeaning": "As a standalone answer it means yes, willingly. It carries none of the doubt of the adjective in 'I'm not sure'; as an answer it is pure agreement.",
+            "originalMeaning": "Used alone to agree, accept, or show understanding; here, the instructor acknowledges that the student's feeling makes sense.",
             "synonyms": [
               "of course",
-              "okay",
-              "certainly"
+              "absolutely",
+              "makes sense"
             ],
             "antonyms": [
-              "no",
-              "not really"
+              "no way"
             ],
             "examples": [
-              "Can I try that again? — Sure.",
-              "Sure, take your time."
+              "“Can I sit here?” “Sure.”",
+              "“I needed a minute to think.” “Sure, no rush.”"
             ],
-            "historicalEvolution": "Sure comes from Old French seur and Latin securus, 'free from care'; the standalone agreement use is a modern shortening of fuller assurances."
+            "historicalEvolution": "From Old French seür, Latin securus “free from care”; the adverbial “sure” for “certainly” is especially associated with American English from the 19th century."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ʃʊr/",
-          "fastIpa": "/ʃʊr/",
+          "fastIpa": "/ʃɝ/",
           "carefulSpeakerGuide": "SURE",
           "fastSpeechFeatures": [
-            "The single syllable is delivered whole, with the rhotic ending /r/ clear.",
-            "No reduction applies; brevity itself signals easy agreement."
+            "“Sure”: many Americans say [ʃɝ], with the vowel merging into the /r/, instead of [ʃʊr]."
           ],
-          "intonationAndChunking": "Sure ↘ — one word with a relaxed falling tone; the focus is the agreement itself.",
-          "keyDifference": "Careful and fluent delivery coincide for this one-word turn; fluent delivery keeps the tone light rather than formal."
+          "intonationAndChunking": "SURE ↘ — a soft fall-rise or gentle fall sounds understanding; a sharp fall can sound dismissive.",
+          "keyDifference": "Careful speech has a distinct vowel before /r/, [ʃʊr]; fluent American speech often reduces it to an r-colored [ʃɝ], “shur.”"
         },
-        "naturalSpeechIpa": "/ʃʊr/",
         "grammar": {
-          "structure": "Minor sentence: a single adjective functioning as a complete agreement turn, with the agreed content understood from context.",
+          "structure": "One-word reply: the adverb/adjective “Sure” as a complete response (short for “Sure, that makes sense”).",
           "points": [
             {
-              "label": "Standalone agreement formula",
+              "label": "Ellipsis in a reply",
               "excerpt": "Sure",
-              "explanation": "'Sure' performs the agreement by itself; the full form 'Sure, I understand' is recoverable and unnecessary in the flow of the demonstration."
+              "explanation": "“Sure” stands for a full acknowledgment, with the rest understood. In replies like this it works as an informal adverb meaning “certainly.”"
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot in a bright yoga studio, a female instructor in a dark green top mid-demonstration on all fours on her mat, glancing over with an easy, agreeable nod, natural window light, no text, no logos, no watermarks, no illustration, no animation, no 3D render, no collage, no split screen."
+        "imagePrompt": "Photorealistic 16:9 medium close-up in a bright yoga studio: a female yoga instructor gives an understanding nod and a warm smile to a young woman seated on her mat, the instructor standing at a respectful distance; soft natural daylight from tall windows, blurred plants behind. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʃɝ/"
       }
     },
     {
       "id": "21",
       "text": "Take your time.",
       "speaker": "教练",
-      "ipa": "/teɪk jɚ taɪm/",
+      "ipa": "/ˈteɪk jər ˈtaɪm/",
       "image": "rednote/live-lep003/21.webp",
       "sourcePanels": [
         39
@@ -1718,58 +1759,59 @@
       "analysis": {
         "translation": "慢慢来，不着急。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Take your time' is the standard American reassurance against rushing; as the class resumes, it removes any time pressure so the student can attempt the pose at her own pace.",
+          "status": "shared",
+          "explanation": "Yes — a standard, kind phrase in all varieties of English; very natural from a yoga instructor encouraging a student.",
           "evidence": [
-            "The fixed imperative 'Take your time' is the default American formula for 'there is no hurry'.",
-            "It does not mean literally seizing time; the idiom grants the listener full control of the pace."
+            "“Take your time” is the fixed way to tell someone there is no hurry.",
+            "It reassures without pressure, which suits the end of a conversation about boundaries.",
+            "Casual American alternatives: “No rush” or “No hurry.”"
           ]
         },
         "terms": [
           {
             "term": "take your time",
             "chinese": "慢慢来；不着急",
-            "ipa": "/teɪk jɚ taɪm/",
-            "originalMeaning": "An idiom granting someone as much time as they need. After the boundary conversation, it reassures the student that care matters more than speed.",
+            "ipa": "/ˈteɪk jʊr ˈtaɪm/",
+            "originalMeaning": "To do something without hurrying; said to someone, it means “there is no rush”; here, the instructor encourages the student to move into the pose at her own pace.",
             "synonyms": [
               "no rush",
-              "go at your own pace",
-              "whenever you're ready"
+              "no hurry",
+              "go at your own pace"
             ],
             "antonyms": [
               "hurry up",
-              "make it quick"
+              "get a move on"
             ],
             "examples": [
-              "Take your time — there's no train to catch.",
-              "Take your time with the form; accuracy matters."
+              "Take your time filling out the form — we're not closing until six.",
+              "There's no deadline, so take your time with the design."
             ],
-            "historicalEvolution": "Time descends from Old English tima; the idiom 'take your time' treats time as something the listener may claim for herself, a usage established in modern English."
+            "historicalEvolution": "“Take one's time” in the sense of “not hurry” is recorded from the 17th–18th centuries; “take” here means “use, occupy,” as in “take a break.”"
           }
         ],
         "pronunciation": {
-          "slowIpa": "/teɪk jɔr taɪm/",
-          "fastIpa": "/teɪk jɚ taɪm/",
+          "slowIpa": "/ˈteɪk jʊr ˈtaɪm/",
+          "fastIpa": "/ˈteɪk jər ˈtaɪm/",
           "carefulSpeakerGuide": "TAKE your TIME",
           "fastSpeechFeatures": [
-            "'your' reduces to /jɚ/ in fluent speech.",
-            "Stress falls on 'take' and 'time', framing the unstressed possessive between them."
+            "“your”: weak form [jər].",
+            "“take your”: the /k/ is lightly released straight into the glide, [ˈteɪkjər]."
           ],
-          "intonationAndChunking": "Take your time ↘ — one thought group with a calm, unhurried fall; the focus is 'time', the thing being granted.",
-          "keyDifference": "Careful delivery gives 'your' its full /jɔr/; fluent delivery reduces it to /jɚ/ and stretches the pace slightly, matching the message."
+          "intonationAndChunking": "TAKE your TIME ↘ — one chunk with the main fall on TIME; a slower, lower pitch sounds calming.",
+          "keyDifference": "Careful speech gives “your” a full vowel, [jʊr]; fluent speech reduces it to “yer,” so it sounds like “TAKE-yer TIME.”"
         },
-        "naturalSpeechIpa": "/teɪk jɚ taɪm/",
         "grammar": {
-          "structure": "Imperative clause: verb 'take' + possessive noun phrase 'your time', with understood subject 'you'.",
+          "structure": "Imperative clause with understood subject “you”: verb “Take” + object noun phrase “your time.”",
           "points": [
             {
-              "label": "Idiomatic imperative",
+              "label": "Imperative as reassurance",
               "excerpt": "Take your time",
-              "explanation": "The imperative drops its subject and the phrase works as a unit: it grants time rather than ordering an act of taking."
+              "explanation": "Though imperative in form, this fixed expression gives permission rather than a command. The possessive “your” is required; “take the time” means something different (make time for something)."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, wide shot in a bright yoga studio, a woman in a burgundy top beginning a yoga posture slowly on her mat at her own pace while a female instructor demonstrates calmly beside her, natural window light, no text, no logos, no watermarks, no illustration, no animation, no 3D render, no collage, no split screen."
+        "imagePrompt": "Photorealistic 16:9 wide shot in a calm yoga studio: a young woman slowly and carefully moves into a pose on her mat while a female instructor stands a few feet away with a patient smile and a gentle open-palm gesture, not touching her; soft golden natural daylight through large windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈteɪk jər ˈtaɪm/"
       }
     }
   ]

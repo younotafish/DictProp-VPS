@@ -13,84 +13,88 @@
       "id": "01",
       "text": "Uh, it smells like pure chemicals.",
       "speaker": "Betty",
-      "ipa": "/ə ɪt smɛlz laɪk pjʊr ˈkɛmɪkəlz/",
+      "ipa": "/ʌ | ɪʔ ˈsmɛlz laɪk ˈpjʊr ˈkɛmɪklz/",
       "image": "rednote/betty-ep23/01.webp",
       "sourcePanels": [
         2
       ],
       "focus": "smells like",
       "analysis": {
-        "translation": "呃，闻起来全是化学制品的味道。",
+        "translation": "呃，一股纯化学品的味儿。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — “smells like pure chemicals” is the natural American verdict on a cheap synthetic garment; pure before a nasty noun is a routine intensifier ('pure plastic', 'pure garbage').",
+          "status": "shared",
+          "explanation": "Yes — natural casual wording everywhere; Americans might also say \"it smells like straight chemicals\" or \"it has a chemical smell.\"",
           "evidence": [
-            "Smell like + noun is the standard frame for identifying an odor by comparison.",
-            "“Pure chemicals” with pure as an intensifier of something bad is idiomatic American understatement."
+            "\"smells like\" + noun is the standard way to describe an odor by comparison.",
+            "\"pure\" as an intensifier (\"nothing but\") is idiomatic before a noun.",
+            "\"Uh,\" as an opener signals hesitation and mild disgust, as in natural speech."
           ]
         },
         "terms": [
           {
             "term": "smell like",
             "chinese": "闻起来像……",
-            "ipa": "/smɛl laɪk/",
-            "originalMeaning": "To give off an odor resembling something; like introduces the comparison. The subject is the thing smelled, and the verb agrees with it (it smells).",
+            "ipa": "/ˈsmɛl laɪk/",
+            "originalMeaning": "To have an odor similar to something; with a noun after it, it names the source of the smell. Here, the new shirt gives off a chemical odor.",
             "synonyms": [
+              "smell of",
               "reek of",
-              "smell of"
+              "give off a smell of"
             ],
             "antonyms": [
-              "smell like nothing",
               "be odorless"
             ],
             "examples": [
-              "The new car smells like leather.",
-              "This candle smells like vanilla."
+              "The whole house smells like fresh bread.",
+              "Your jacket smells like smoke; were you near a campfire?"
             ],
-            "historicalEvolution": "Smell is Old English smellen (noun first); the smell like comparison frame is the everyday descendant of older smell of constructions."
+            "historicalEvolution": "\"smell\" is of uncertain origin, attested from the twelfth century; \"smell like\" + noun is a common modern pattern alongside the older \"smell of.\""
           },
           {
-            "term": "pure",
-            "chinese": "纯粹的（全是……）",
-            "ipa": "/pjʊr/",
-            "originalMeaning": "Here pure intensifies rather than praises: the smell is nothing but chemicals, undiluted by anything natural. Tone depends entirely on the noun it modifies.",
+            "term": "pure (intensifier)",
+            "chinese": "纯粹的",
+            "ipa": "/ˈpjʊr/",
+            "originalMeaning": "Used before a noun to mean \"nothing but, completely\"; here, the smell is entirely chemical, not just a hint.",
             "synonyms": [
               "sheer",
+              "straight",
               "nothing but"
             ],
             "antonyms": [
-              "mixed",
-              "diluted"
+              "a hint of",
+              "slightly"
             ],
             "examples": [
-              "The soup tastes like pure salt.",
-              "That was pure luck, nothing else."
+              "Winning that game was pure luck.",
+              "This frosting is pure sugar."
             ],
-            "historicalEvolution": "From Latin purus, 'clean, unmixed'; the negative intensifier use (pure nonsense, pure chemicals) is a natural branch of the 'unmixed' core."
+            "historicalEvolution": "From Latin purus \"clean, unmixed\" via French; the intensifying sense \"sheer, utter\" dates from Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ə ɪt smɛlz laɪk pjʊr ˈkɛmɪkəlz/",
-          "fastIpa": "/ə ɪt smɛlz laɪk pjʊr ˈkɛmɪkəlz/",
+          "slowIpa": "/ʌ | ɪt ˈsmɛlz laɪk ˈpjʊr ˈkɛmɪkəlz/",
+          "fastIpa": "/ʌ | ɪʔ ˈsmɛlz laɪk ˈpjʊr ˈkɛmɪklz/",
           "carefulSpeakerGuide": "UH / it SMELLS like PURE CHEM-i-cals",
           "fastSpeechFeatures": [
-            "The filler uh is a quick schwa beat before the verdict; smells like runs together as one chunk."
+            "\"it smells\": the /t/ of \"it\" becomes a glottal stop before /s/.",
+            "\"chemicals\": the last syllable reduces to a syllabic /l̩/, /ˈkɛmɪklz/.",
+            "\"pure\": General American /pjʊr/ (often /pjɝ/), fully rhotic."
           ],
-          "intonationAndChunking": "UH / it smells like PURE CHEMicals ↘ — a disgusted fall on chemicals.",
-          "keyDifference": "Careful speech might drop the filler entirely; fluent speech keeps the uh as the honest sound of her recoiling from the shirt."
+          "intonationAndChunking": "UH ↘ / it SMELLS like PURE CHEMICALS ↘ — focus on \"pure chemicals\", said with disgust.",
+          "keyDifference": "Carefully, \"chemicals\" has three clear syllables and \"it\" a released /t/; fluently it is \"i' smells like pure CHEM-ic'ls.\""
         },
-        "naturalSpeechIpa": "/ə ɪt smɛlz laɪk pjʊr ˈkɛmɪkəlz/",
         "grammar": {
-          "structure": "A filler (Uh) plus one independent clause: subject It + verb smells + comparative phrase like pure chemicals.",
+          "structure": "Hesitation marker (Uh) + main clause: subject (it) + sensory linking verb (smells) + preposition phrase (like pure chemicals).",
           "points": [
             {
-              "label": "Linking verb smell + like",
+              "label": "Sensory verb + \"like\" + noun",
               "excerpt": "smells like pure chemicals",
-              "explanation": "Smell works as a linking verb here: it connects the shirt to a characterization of its odor. Like is a preposition introducing the comparison noun phrase; the pattern smell like + noun is the productive frame (taste like, feel like, look like work the same way)."
+              "explanation": "Sensory verbs take \"like\" before a noun (\"smells like chemicals\") but a bare adjective otherwise (\"smells chemical\"); \"smells pure chemicals\" would be ungrammatical."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, natural indoor light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a young woman in a living room holding a new black T-shirt up to her nose, recoiling with a wrinkled face and covering her mouth."
+        "imagePrompt": "Photorealistic 16:9 photo, medium close-up of a young woman in her bedroom holding a newly unboxed T-shirt up to her nose and recoiling with a scrunched face, an opened delivery package on the bed, soft natural daylight; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text, packaging unmarked.",
+        "naturalSpeechIpa": "/ʌ | ɪʔ ˈsmɛlz laɪk ˈpjʊr ˈkɛmɪklz/"
       }
     },
     {
@@ -98,7 +102,7 @@
       "text": "A hundred percent polyester.",
       "sourceText": "hundred percent polyester",
       "speaker": "Betty",
-      "ipa": "/ə ˈhʌndrəd pərˈsɛnt ˌpɑliˈɛstər/",
+      "ipa": "/ə ˈhʌndrə pɚˈsɛnt ˈpɑliɛstɚ/",
       "image": "rednote/betty-ep23/02.webp",
       "sourcePanels": [
         3
@@ -107,169 +111,201 @@
       "analysis": {
         "translation": "百分之百聚酯纤维。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes, as a label-reading fragment: the caption “hundred percent polyester” is the garment tag read aloud, missing the article a. Reading a composition label aloud, Americans say “a hundred percent polyester” or simply “100% polyester.” This card restores the article; the utterance remains an elliptical label statement rather than a full clause, which is normal when reading tags.",
+          "status": "shared",
+          "explanation": "Yes — natural verbless exclamation, exactly how anyone reading a clothing label aloud in disgust would say it.",
           "evidence": [
-            "Composition labels are read with a hundred percent or the numeral form; bare *hundred percent without a is a caption slip.",
-            "Polyester said with a sigh is a recognized American shorthand for cheap, plasticky clothing."
+            "\"A hundred percent\" is the normal spoken form; \"one hundred percent\" is more formal.",
+            "\"polyester\" is the standard fabric name used on American clothing labels.",
+            "Dropping \"It's\" turns the label reading into a pointed exclamation."
           ]
         },
         "terms": [
           {
             "term": "polyester",
             "chinese": "聚酯纤维；涤纶",
-            "ipa": "/ˌpɑliˈɛstər/",
-            "originalMeaning": "A synthetic fabric made from petroleum-based polymers; cheap polyester feels plasticky, traps heat, and builds static — the episode's whole complaint.",
+            "ipa": "/ˈpɑliˌɛstɚ/",
+            "originalMeaning": "A synthetic fabric made from plastic-based fibers, durable and cheap but not breathable; here, the disappointing material of the shirt.",
             "synonyms": [
               "synthetic fabric",
-              "poly blend (when mixed)"
+              "poly"
             ],
             "antonyms": [
               "cotton",
-              "wool",
-              "linen"
+              "natural fiber"
             ],
             "examples": [
-              "Cheap polyester shirts cling in winter.",
-              "Check the tag — it's polyester, not silk."
+              "Polyester dries fast, which is why a lot of gym clothes use it.",
+              "I sweat like crazy in polyester shirts during the summer."
             ],
-            "historicalEvolution": "A 20th-century chemistry coinage (poly- 'many' + ester, a class of compounds); the fabric was commercialized in the 1950s and became the emblem of cheap clothing."
+            "historicalEvolution": "Formed from \"poly-\" + \"ester,\" the chemical class; the fiber was developed in the 1940s and became a mass-market fabric in the 1950s and 1970s."
           },
           {
             "term": "a hundred percent",
             "chinese": "百分之百",
-            "ipa": "/ə ˈhʌndrəd pərˈsɛnt/",
-            "originalMeaning": "The complete spoken form of 100%; the indefinite article a belongs with hundred (a hundred, a thousand), and percent is invariable — never *percents in this use.",
+            "ipa": "/ə ˈhʌndrəd pɚˈsɛnt/",
+            "originalMeaning": "Entirely, with nothing else mixed in; on labels it gives fabric content, and in speech it also means \"completely\" (\"I agree a hundred percent\").",
             "synonyms": [
-              "100%",
+              "entirely",
+              "pure",
               "completely"
             ],
             "antonyms": [
               "partly",
-              "half"
+              "blended"
             ],
             "examples": [
-              "I'm a hundred percent sure.",
-              "The jacket is a hundred percent wool."
+              "This juice is a hundred percent orange, no sugar added.",
+              "I'm a hundred percent sure I locked the door."
             ],
-            "historicalEvolution": "Percent is Latin per centum, 'by the hundred'; a hundred percent as an emphatic completeness formula is standard from the 19th century."
+            "historicalEvolution": "\"percent\" comes from Latin per centum \"by the hundred\"; \"a hundred percent\" as an everyday intensifier meaning \"totally\" is a twentieth-century American-led usage."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ə ˈhʌndrəd pərˈsɛnt ˌpɑliˈɛstər/",
-          "fastIpa": "/ə ˈhʌndrəd pərˈsɛnt ˌpɑliˈɛstər/",
-          "carefulSpeakerGuide": "a HUN-dred per-CENT / pol-y-ES-ter",
+          "slowIpa": "/ə ˈhʌndrəd pɚˈsɛnt ˈpɑliˌɛstɚ/",
+          "fastIpa": "/ə ˈhʌndrə pɚˈsɛnt ˈpɑliɛstɚ/",
+          "carefulSpeakerGuide": "a HUN-dred per-CENT / POL-y-es-ter",
           "fastSpeechFeatures": [
-            "A reduces to /ə/; the two content blocks (a hundred percent / polyester) each carry one main stress."
+            "\"hundred percent\": the /d/ of \"hundred\" drops before /p/, /ˈhʌndrə pɚˈsɛnt/.",
+            "\"percent\": the first syllable is rhotic and reduced, /pɚ/.",
+            "\"percent polyester\": the /t/ is unreleased before /p/."
           ],
-          "intonationAndChunking": "A HUNdred perCENT polyESter ↘ — read off a label, flat and damning.",
-          "keyDifference": "Careful and fluent versions are close; the fluent one simply runs the label as a single breath group."
+          "intonationAndChunking": "A HUNDRED percent ↗ / POLYESTER ↘ — focus on \"polyester\", the damning detail.",
+          "keyDifference": "Carefully, \"hundred\" keeps its /d/ and \"percent\" a released /t/; fluently it is \"a hundre' percen' polyester.\""
         },
-        "naturalSpeechIpa": "/ə ˈhʌndrəd pərˈsɛnt ˌpɑliˈɛstər/",
         "grammar": {
-          "structure": "An elliptical noun phrase standing as an utterance: quantifier phrase a hundred percent + noun polyester (the shirt's composition, with 'it is' understood). The caption omits the article a, restored here.",
+          "structure": "Verbless noun phrase: quantifier phrase (A hundred percent) + noun (polyester), standing for \"It's a hundred percent polyester.\"",
           "points": [
             {
-              "label": "Elliptical label statement",
+              "label": "Ellipsis of subject and verb",
               "excerpt": "A hundred percent polyester",
-              "explanation": "Reading a tag aloud licenses ellipsis: the full clause would be It is a hundred percent polyester, but label-reading conventionally drops the clause frame. The article a, however, is not optional inside the quantifier — *hundred percent without a or one is not standard."
+              "explanation": "\"It's\" is omitted, leaving a bare noun phrase that works as an exclamation; this is normal when reading or reacting to something."
+            },
+            {
+              "label": "Article with \"hundred\"",
+              "excerpt": "A hundred",
+              "explanation": "\"hundred\" needs \"a\" or \"one\" before it; \"hundred percent\" alone, as in the caption, is clipped and less standard."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, natural indoor light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a young woman unfolding a black T-shirt and squinting at the small fabric composition tag inside the collar, unimpressed."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a young woman's fingers pulling out the inner care tag of a shiny synthetic T-shirt, her unimpressed face slightly out of focus behind it, bedroom background, soft natural daylight; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text, tag text unreadable.",
+        "naturalSpeechIpa": "/ə ˈhʌndrə pɚˈsɛnt ˈpɑliɛstɚ/"
       }
     },
     {
       "id": "03",
       "text": "I paid 300 bucks for this cheap plastic.",
       "speaker": "Betty",
-      "ipa": "/aɪ peɪd θri ˈhʌndrəd bʌks fər ðɪs tʃip ˈplæstɪk/",
+      "ipa": "/aɪ ˈpeɪd ˈθri ˈhʌndrəd ˈbʌks fɚ ðɪs ˈtʃip ˈplæstɪk/",
       "image": "rednote/betty-ep23/03.webp",
       "sourcePanels": [
         4
       ],
       "focus": "bucks",
       "analysis": {
-        "translation": "我花了 300 块买了这件廉价的塑料货。",
+        "translation": "我花了300块买这块破塑料。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — bucks is the everyday American slang for dollars, and calling a polyester shirt 'cheap plastic' is natural contemptuous shorthand. One register note: the scene is Chinese online shopping, and the next line prices return shipping in yuan — the creator deliberately uses the American slang bucks for the big number anyway.",
+          "explanation": "Yes — natural and very American; but \"bucks\" means dollars to an American listener, so for yuan it is a loose transfer; Americans would say \"300 yuan\" or \"300 RMB.\"",
           "evidence": [
-            "“Bucks” for dollars is core American slang, used at all ages in casual speech.",
-            "“Cheap plastic” as a noun phrase for a synthetic garment is a natural insult extension — the shirt is demoted from clothing to material."
+            "\"bucks\" is distinctively American (and Canadian/Australian) slang for dollars.",
+            "\"paid X for Y\" is the standard pattern for price.",
+            "\"this cheap plastic\" calls polyester plastic in contempt, a natural exaggeration (polyester is in fact a plastic-based fiber)."
           ]
         },
         "terms": [
           {
-            "term": "buck",
-            "chinese": "一美元（俚语）",
-            "ipa": "/bʌk/",
-            "originalMeaning": "Slang for one US dollar; 300 bucks = 300 dollars. It is informal but universal in American speech, and it has no plural -s problem: bucks is the regular plural.",
+            "term": "bucks",
+            "chinese": "块（钱）",
+            "ipa": "/ˈbʌks/",
+            "originalMeaning": "Informal American word for dollars; speakers abroad sometimes stretch it to their local currency. Here, it stands for yuan.",
             "synonyms": [
-              "dollar",
-              "smacker (dated slang)"
+              "dollars",
+              "money"
             ],
             "antonyms": [],
             "examples": [
-              "The repair cost me 200 bucks.",
-              "Can I borrow five bucks till Friday?"
+              "Can I borrow twenty bucks until Friday?",
+              "Parking downtown cost me fifteen bucks."
             ],
-            "historicalEvolution": "From buckskin: deerskins were a frontier trade currency, and buck transferred to the dollar in the 19th century — the origin of 'pass the buck' era slang."
+            "historicalEvolution": "Probably from \"buckskin,\" a unit of trade on the American frontier in the eighteenth century; \"buck\" for a dollar is attested from the mid-1800s."
           },
           {
-            "term": "cheap plastic",
-            "chinese": "廉价塑料货",
-            "ipa": "/tʃip ˈplæstɪk/",
-            "originalMeaning": "A contemptuous renaming of the shirt by its worst quality: cheap (low quality, not just low price) + plastic (synthetic, artificial). The phrase complains about value, not just cost.",
+            "term": "pay ... for",
+            "chinese": "花……买",
+            "ipa": "/ˈpeɪ fɔr/",
+            "originalMeaning": "To give a sum of money in exchange for something; the amount follows \"pay\" and the item follows \"for.\" Here, the price of the shirt.",
             "synonyms": [
-              "cheap synthetic",
-              "plastic junk"
+              "spend ... on",
+              "shell out ... for"
             ],
             "antonyms": [
-              "quality fabric",
-              "the real thing"
+              "get ... for free",
+              "get a refund for"
             ],
             "examples": [
-              "The case feels like cheap plastic.",
-              "I paid good money for what turned out to be cheap plastic."
+              "We paid way too much for these concert tickets.",
+              "How much did you pay for your bike?"
             ],
-            "historicalEvolution": "Plastic as a noun for the material is early 20th century (Greek plastikos, 'moldable'); cheap plastic as an insult formula spread with mass-produced synthetics."
+            "historicalEvolution": "\"pay\" comes via French from Latin pacare \"to pacify\" (by settling a debt); \"pay X for Y\" has been the standard pattern since Middle English."
+          },
+          {
+            "term": "cheap",
+            "chinese": "廉价的；劣质的",
+            "ipa": "/ˈtʃip/",
+            "originalMeaning": "Low in price, and often by implication poor in quality; here, the second sense: shoddy material.",
+            "synonyms": [
+              "low-quality",
+              "flimsy",
+              "shoddy"
+            ],
+            "antonyms": [
+              "high-quality",
+              "well-made",
+              "premium"
+            ],
+            "examples": [
+              "The handle broke on day one; it's such a cheap suitcase.",
+              "Don't buy cheap sneakers if you're going to run in them every day."
+            ],
+            "historicalEvolution": "From Old English ceap \"trade, price\"; the adjective \"cheap\" meaning \"inexpensive\" arose in the sixteenth century, with the \"poor quality\" sense following."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ peɪd θri ˈhʌndrəd bʌks fɔr ðɪs tʃip ˈplæstɪk/",
-          "fastIpa": "/aɪ peɪd θri ˈhʌndrəd bʌks fər ðɪs tʃip ˈplæstɪk/",
-          "carefulSpeakerGuide": "I PAID three HUN-dred BUCKS / for this CHEAP PLAS-tic",
+          "slowIpa": "/aɪ ˈpeɪd ˈθri ˈhʌndrəd ˈbʌks fɔr ˈðɪs ˈtʃip ˈplæstɪk/",
+          "fastIpa": "/aɪ ˈpeɪd ˈθri ˈhʌndrəd ˈbʌks fɚ ðɪs ˈtʃip ˈplæstɪk/",
+          "carefulSpeakerGuide": "i PAID three HUN-dred BUCKS / for this CHEAP PLAS-tic",
           "fastSpeechFeatures": [
-            "For reduces to /fər/; three hundred bucks runs as one money chunk with stress on bucks."
+            "\"for this\": \"for\" weakens to /fɚ/.",
+            "\"cheap plastic\": the /p/ of \"cheap\" is unreleased before the /p/ of \"plastic\".",
+            "\"hundred bucks\": the /d/ is often barely released before /b/."
           ],
-          "intonationAndChunking": "I PAID 300 BUCKS for this cheap PLAStic ↘ — the money lands first, the insult second.",
-          "keyDifference": "Careful speech gives for its full vowel; fluent speech reduces it and drives the stress onto bucks and plastic."
+          "intonationAndChunking": "I PAID three HUNDRED BUCKS ↗ / for this CHEAP PLASTIC ↘ — focus on \"three hundred\" and \"cheap plastic\", the contrast.",
+          "keyDifference": "Carefully, \"for\" is /fɔr/ and \"cheap plastic\" has two released /p/s; fluently \"fer this\" and \"chea-plastic\" with a single held /p/."
         },
-        "naturalSpeechIpa": "/aɪ peɪd θri ˈhʌndrəd bʌks fər ðɪs tʃip ˈplæstɪk/",
         "grammar": {
-          "structure": "One independent clause in the simple past: subject I + verb paid + amount object 300 bucks + beneficiary/material phrase for this cheap plastic.",
+          "structure": "Main clause: subject (I) + past verb (paid) + amount (300 bucks) + prepositional phrase of exchange (for this cheap plastic).",
           "points": [
             {
-              "label": "Pay + amount + for",
+              "label": "\"pay\" + amount + \"for\" + item",
               "excerpt": "paid 300 bucks for this cheap plastic",
-              "explanation": "The frame pay + money + for + goods is the complete transaction pattern: the amount is the direct object and the goods sit in a for-phrase. Omitting for (*paid 300 bucks this shirt) is a classic learner error."
+              "explanation": "The sum is the direct object and \"for\" introduces what was bought; \"paid this cheap plastic 300 bucks\" would be wrong."
             },
             {
-              "label": "Demonstrative of contempt",
+              "label": "Mass noun used contemptuously",
               "excerpt": "this cheap plastic",
-              "explanation": "This points at the shirt in her hands and, combined with the downgrading noun plastic, performs disgust — the same this used for outfits and situations throughout these episodes."
+              "explanation": "\"plastic\" is uncountable here and describes the shirt by its material, which is more insulting than \"this cheap shirt.\""
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, natural indoor light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a young woman holding up a black T-shirt at arm's length with two fingers, looking at it like it has personally cheated her, in a living room with delivery packaging."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman sitting on her bed holding up a shiny synthetic T-shirt between two fingers at arm's length, disgusted expression, an opened delivery bag beside her, soft afternoon window light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text, packaging unmarked.",
+        "naturalSpeechIpa": "/aɪ ˈpeɪd ˈθri ˈhʌndrəd ˈbʌks fɚ ðɪs ˈtʃip ˈplæstɪk/"
       }
     },
     {
       "id": "04",
       "text": "And the static.",
       "speaker": "Betty",
-      "ipa": "/ənd ðə ˈstætɪk/",
+      "ipa": "/ən ðə ˈstæɾɪk/",
       "image": "rednote/betty-ep23/04.webp",
       "sourcePanels": [
         5
@@ -278,145 +314,152 @@
       "analysis": {
         "translation": "还有这静电。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — as a list-continuing fragment, “And the static” is natural spoken American English: she is adding one more defect to the charge sheet, and static alone is the everyday word for static electricity on clothes.",
+          "status": "shared",
+          "explanation": "Yes — a natural elliptical exclamation used everywhere to add one more complaint; Americans often call this \"static cling.\"",
           "evidence": [
-            "Bare static for static electricity is the standard American shortening in clothing contexts (static cling is its partner term).",
-            "Sentence fragments that continue a complaint list are a normal spoken pattern, not an error."
+            "\"And the ...\" with no verb is a common spoken way to pile on a grievance.",
+            "\"static\" is the everyday short form of \"static electricity\"; for clothes sticking to skin, \"static cling\" is the usual American term."
           ]
         },
         "terms": [
           {
             "term": "static",
             "chinese": "静电",
-            "ipa": "/ˈstætɪk/",
-            "originalMeaning": "Static electricity — the charge that builds on synthetic fabrics and makes them cling and crackle; in laundry talk, static by itself names the whole nuisance.",
+            "ipa": "/ˈstæɾɪk/",
+            "originalMeaning": "Short for static electricity, the charge that builds up on surfaces and makes fabric cling or give small shocks; also the crackle on a radio. Here, the polyester shirt is charged.",
             "synonyms": [
               "static electricity",
               "static cling"
             ],
             "antonyms": [],
             "examples": [
-              "Dryer sheets cut down on static.",
-              "The static in this sweater is driving me crazy."
+              "My hair stands up from all the static when I take off my hat.",
+              "Dryer sheets help cut down on static in the laundry."
             ],
-            "historicalEvolution": "From Greek statikos, 'causing to stand'; static electricity was named in the 19th century for charge that stays put instead of flowing as current."
+            "historicalEvolution": "From Greek statikos \"causing to stand\"; \"static electricity\" dates from the nineteenth century, and the noun \"static\" for it, and for radio noise, from the early twentieth."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ænd ðə ˈstætɪk/",
-          "fastIpa": "/ənd ðə ˈstætɪk/",
+          "fastIpa": "/ən ðə ˈstæɾɪk/",
           "carefulSpeakerGuide": "and the STAT-ic",
           "fastSpeechFeatures": [
-            "And reduces to /ənd/; the fragment is a single stressed beat on static."
+            "\"And the\": \"and\" weakens to /ən/, its /d/ lost before /ð/.",
+            "\"static\": the /t/ between vowels is flapped, /ˈstæɾɪk/."
           ],
-          "intonationAndChunking": "And the STATic ↘ — an item ticked off a list, with a small disgusted fall.",
-          "keyDifference": "The fluent version clips and to a syllabic murmur; the careful version gives it a full vowel but the same list rhythm."
+          "intonationAndChunking": "And the STATIC ↘ — focus on \"static\", often said with an exasperated rise-fall.",
+          "keyDifference": "Carefully, \"static\" has a crisp /t/; fluently it is \"STA-dik\" and \"and the\" shrinks to \"un the.\""
         },
-        "naturalSpeechIpa": "/ənd ðə ˈstætɪk/",
         "grammar": {
-          "structure": "A noun-phrase fragment coordinated by And to the previous complaint: conjunction And + noun phrase the static (with 'there is / I hate' material ellipted).",
+          "structure": "Coordinator (And) + noun phrase (the static), with the rest of the clause understood (\"And the static is terrible\").",
           "points": [
             {
-              "label": "Complaint-list fragment",
-              "excerpt": "And the static",
-              "explanation": "Spoken English freely continues a list with And + noun phrase, leaving the repeated verb unspoken: (I paid too much for it, it smells,) and the static (is awful too). The fragment works because the previous sentences supply the frame."
+              "label": "Verbless elliptical fragment",
+              "excerpt": "And the static.",
+              "explanation": "The predicate is left unsaid because tone carries it; this fragment adds a new complaint to a list, common in speech."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, natural indoor light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a close-up of a woman's forearm with a black synthetic sleeve clinging tightly to her skin, faint stylized sparks of static electricity around the fabric."
+        "imagePrompt": "Photorealistic 16:9 photo, medium close-up of a young woman wearing a shiny synthetic T-shirt, strands of her hair standing up and sticking to the fabric from static, irritated grimace as she tugs the shirt away from her body, dry indoor bedroom, soft natural light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ən ðə ˈstæɾɪk/"
       }
     },
     {
       "id": "05",
       "text": "It's clinging to my skin like a spider web.",
       "speaker": "Betty",
-      "ipa": "/ɪts ˈklɪŋɪŋ tə maɪ skɪn laɪk ə ˈspaɪdər wɛb/",
+      "ipa": "/ɪts ˈklɪŋɪn tə mə ˈskɪn laɪkə ˈspaɪɾɚ wɛb/",
       "image": "rednote/betty-ep23/05.webp",
       "sourcePanels": [
         6
       ],
       "focus": "clinging to my skin",
       "analysis": {
-        "translation": "它像蜘蛛网一样粘在我皮肤上。",
+        "translation": "它跟蜘蛛网似的粘在我皮肤上。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — cling is the precise American verb for static-charged fabric sticking to the body (static cling is the laundry term), and the spider-web simile is vivid, natural complaint language.",
+          "status": "shared",
+          "explanation": "Yes — natural, vivid wording; \"cling to\" is the right verb for static-charged fabric, and American spelling usually prefers \"spiderweb\" as one word.",
           "evidence": [
-            "“Clinging to my skin” is exactly how Americans describe static-charged synthetics; cling to is the set verb phrase.",
-            "A like-simile with an everyday image (a spider web) is standard spoken rhetoric."
+            "\"clinging to my skin\" is the standard collocation for fabric that sticks to the body.",
+            "\"like a spider web\" is a fresh but clear simile for something light and sticky you can't shake off.",
+            "The progressive \"It's clinging\" describes what is happening as she wears it."
           ]
         },
         "terms": [
           {
             "term": "cling to",
-            "chinese": "紧贴；粘附在……上",
-            "ipa": "/klɪŋ tu/",
-            "originalMeaning": "To stick closely to a surface, often unwantedly; fabric clings to skin, plastic wrap clings to itself, and figuratively people cling to habits or hope.",
+            "chinese": "紧贴；粘着",
+            "ipa": "/ˈklɪŋ tu/",
+            "originalMeaning": "To stick closely to a surface or hold on tightly; figuratively, to refuse to give up (cling to hope). Here, the charged fabric sticks to her skin.",
             "synonyms": [
               "stick to",
-              "adhere to"
+              "adhere to",
+              "hug"
             ],
             "antonyms": [
-              "fall away from",
-              "let go of"
+              "hang loose",
+              "come away from"
             ],
             "examples": [
-              "The wet shirt clung to his back.",
-              "Plastic wrap always clings to itself instead of the bowl."
+              "My wet shirt was clinging to my back after the run.",
+              "She still clings to the idea that he'll call her back."
             ],
-            "historicalEvolution": "Old English clingan meant 'to shrink up or stick together'; the fabric sense is the direct modern heir, boosted by the 20th-century term static cling."
+            "historicalEvolution": "From Old English clingan \"to stick together, shrivel\"; the sense \"hold on tightly\" developed in Middle English."
           },
           {
             "term": "spider web",
             "chinese": "蜘蛛网",
-            "ipa": "/ˈspaɪdər wɛb/",
-            "originalMeaning": "The silk net a spider spins; as a comparison it suggests something thin, sticky, and impossible to peel off cleanly.",
+            "ipa": "/ˈspaɪdɚ ˌwɛb/",
+            "originalMeaning": "The silk net a spider spins; often used in similes for something fine, sticky, and hard to brush off. Here, how the clingy shirt feels.",
             "synonyms": [
-              "cobweb (an old, dusty one)"
+              "spiderweb",
+              "cobweb"
             ],
             "antonyms": [],
             "examples": [
-              "The old house was full of spider webs.",
-              "Her hair stuck to her face like a spider web."
+              "I walked face-first into a spider web on the porch this morning.",
+              "The cracks spread across the windshield like a spider web."
             ],
-            "historicalEvolution": "A transparent compound (spider + web, Old English webb, 'woven fabric'); cobweb preserves the older word coppe for spider."
+            "historicalEvolution": "\"spider\" is from Old English spithra, related to \"spin\"; \"web\" from Old English webb \"woven fabric\"; the compound has been used since Early Modern English, and \"spiderweb\" as one word is common in American spelling."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪts ˈklɪŋɪŋ tu maɪ skɪn laɪk ə ˈspaɪdər wɛb/",
-          "fastIpa": "/ɪts ˈklɪŋɪŋ tə maɪ skɪn laɪk ə ˈspaɪdər wɛb/",
-          "carefulSpeakerGuide": "it's CLING-ing to my SKIN / like a SPI-der WEB",
+          "slowIpa": "/ɪts ˈklɪŋɪŋ tu maɪ ˈskɪn laɪk ə ˈspaɪdɚ ˌwɛb/",
+          "fastIpa": "/ɪts ˈklɪŋɪn tə mə ˈskɪn laɪkə ˈspaɪɾɚ wɛb/",
+          "carefulSpeakerGuide": "it's CLING-ing to my SKIN / like a SPI-der web",
           "fastSpeechFeatures": [
-            "To reduces to /tə/ inside clinging to; like a links into the simile without a break."
+            "\"clinging to\": -ing reduces to /ɪn/ and \"to\" to /tə/.",
+            "\"my skin\": \"my\" weakens to /mə/.",
+            "\"like a\": /k/ links into the schwa, /laɪkə/.",
+            "\"spider\": the /d/ between vowels is flapped, /ˈspaɪɾɚ/."
           ],
-          "intonationAndChunking": "It's CLINGing to my SKIN / like a SPider WEB ↘ — the simile gets its own thought group and the final fall.",
-          "keyDifference": "Careful speech separates clinging to my skin word by word; fluent speech compresses the function words and lets skin and web carry the image."
+          "intonationAndChunking": "It's CLINGING to my SKIN ↗ / like a SPIDER web ↘ — focus on \"clinging\" and \"spider\"; the compound's stress falls on its first word.",
+          "keyDifference": "Carefully, \"spider\" has a clear /d/ and \"to\" is full; fluently \"clingin' tuh muh skin, like-uh SPY-der web\" with a flap."
         },
-        "naturalSpeechIpa": "/ɪts ˈklɪŋɪŋ tə maɪ skɪn laɪk ə ˈspaɪdər wɛb/",
         "grammar": {
-          "structure": "One independent clause in the present progressive: subject It + 's clinging + phrase to my skin + simile phrase like a spider web.",
+          "structure": "Main clause: subject (It) + present progressive (is clinging) + prepositional phrase (to my skin) + simile (like a spider web).",
           "points": [
             {
-              "label": "Progressive for an ongoing nuisance",
-              "excerpt": "It's clinging to my skin",
-              "explanation": "The progressive presents the sticking as a continuing state she is suffering right now; the simple present it clings would describe a general property of the fabric instead."
+              "label": "Present progressive for a current state",
+              "excerpt": "It's clinging",
+              "explanation": "The progressive describes what the shirt is doing while she wears it; \"It clings\" would describe a general tendency."
             },
             {
-              "label": "Simile with like",
+              "label": "Simile with \"like\"",
               "excerpt": "like a spider web",
-              "explanation": "Like + noun phrase builds the comparison explicitly. The simile is chosen for texture — thin, sticky, everywhere at once — which is why it explains the sensation better than a plain adjective could."
+              "explanation": "\"like\" + noun phrase compares the sensation to a web; \"as a spider web\" would wrongly mean \"in the role of a spider web.\""
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, natural indoor light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a young woman with her hair standing up from static, peeling a black T-shirt away from her arm where it clings tightly to her skin, wincing."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a young woman pulling a thin shiny synthetic T-shirt away from her shoulder, the fabric clinging back to her skin, a few hair strands stuck to it, grimacing, bedroom background softly blurred, soft daylight; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪts ˈklɪŋɪn tə mə ˈskɪn laɪkə ˈspaɪɾɚ wɛb/"
       }
     },
     {
       "id": "06",
       "text": "Uh, forget it.",
       "speaker": "Betty",
-      "ipa": "/ə fərˈɡɛt ɪt/",
+      "ipa": "/ʌ | fɚˈɡɛɾɪt/",
       "image": "rednote/betty-ep23/06.webp",
       "sourcePanels": [
         7
@@ -425,73 +468,58 @@
       "analysis": {
         "translation": "呃，算了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — filler plus surrender formula is a complete, natural American speech act: the uh is the sound of the decision forming, and Forget it executes it.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; \"Uh, forget it\" is how people drop an idea they've just considered and rejected.",
           "evidence": [
-            "Prefacing a decision with uh is ordinary unscripted American delivery, not an error.",
-            "Forget it here abandons the shirt entirely — she is done evaluating it."
+            "\"Uh\" adds a beat of hesitation before the decision.",
+            "\"forget it\" means \"never mind, I'm giving up on that\"; here she abandons the idea of returning the shirt."
           ]
         },
         "terms": [
           {
             "term": "forget it",
-            "chinese": "算了；拉倒",
-            "ipa": "/fərˈɡɛt ɪt/",
-            "originalMeaning": "A fixed imperative idiom meaning 'drop it, stop bothering with it'; here it ends the inspection and starts the return process.",
+            "chinese": "算了",
+            "ipa": "/fɚˈɡɛt ɪt/",
+            "originalMeaning": "A spoken formula for giving up on an action or idea; here, she rejects the hassle of a return.",
             "synonyms": [
               "never mind",
-              "drop it",
-              "let it go"
+              "not worth it",
+              "screw it"
             ],
             "antonyms": [
-              "keep at it",
-              "don't give up"
+              "let's do it",
+              "go for it"
             ],
             "examples": [
-              "The screen's cracked — uh, forget it, I'll use my laptop.",
-              "Forget it, this recipe takes three hours."
+              "Forget it, the line at the post office is way too long.",
+              "I was going to complain to the manager, but forget it."
             ],
-            "historicalEvolution": "Forget is Old English forgietan, 'to lose hold of in the mind'; the dismissive imperative idiom is first recorded in American English in the early 20th century."
-          },
-          {
-            "term": "uh",
-            "chinese": "呃（语气填充词）",
-            "ipa": "/ə/",
-            "originalMeaning": "A filled pause marking hesitation or a decision in progress; in captions it is honest transcription of speech, and learners should recognize it rather than imitate it in formal settings.",
-            "synonyms": [
-              "um",
-              "well"
-            ],
-            "antonyms": [],
-            "examples": [
-              "Uh, I think we took a wrong turn.",
-              "Uh, let's just order pizza."
-            ],
-            "historicalEvolution": "Filled pauses are as old as speech; English uh and um are documented from the 17th century, with uh the more clipped American variant."
+            "historicalEvolution": "From Old English forgietan; the dismissive imperative \"forget it\" is well established in twentieth-century speech, especially American."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ə fɔrˈɡɛt ɪt/",
-          "fastIpa": "/ə fərˈɡɛt ɪt/",
+          "slowIpa": "/ʌ | fɚˈɡɛt ɪt/",
+          "fastIpa": "/ʌ | fɚˈɡɛɾɪt/",
           "carefulSpeakerGuide": "UH / for-GET it",
           "fastSpeechFeatures": [
-            "Forget it reduces its first syllable to /fər/; the uh is a separate schwa beat."
+            "\"Uh\": a short, flat hesitation vowel /ʌ/.",
+            "\"get it\": the /t/ of \"get\" is flapped between vowels, /ɡɛɾɪt/."
           ],
-          "intonationAndChunking": "UH / forGET it ↘ — hesitation, then the falling verdict.",
-          "keyDifference": "Careful speech would likely omit the uh and pronounce for- fully; fluent speech keeps both reductions because they are the sound of a real decision."
+          "intonationAndChunking": "UH → / for-GET it ↘ — level hesitation, then a decisive fall on \"get.\"",
+          "keyDifference": "Carefully, \"get it\" has a released /t/; fluently it is \"GEH-dit\" after a quick, flat \"uh.\""
         },
-        "naturalSpeechIpa": "/ə fərˈɡɛt ɪt/",
         "grammar": {
-          "structure": "A filler (Uh) plus a single imperative idiom (Forget it) functioning as a complete utterance.",
+          "structure": "Hesitation marker (Uh) + imperative clause: verb (forget) + object pronoun (it).",
           "points": [
             {
-              "label": "Imperative idiom",
+              "label": "Fixed imperative expression",
               "excerpt": "forget it",
-              "explanation": "Forget it is a frozen formula: its it refers to the whole purchase, not an object of memory. The filler before it does not join the grammar — it is a discourse signal that the verdict is being reached."
+              "explanation": "A formulaic imperative used as self-talk; \"it\" refers to the idea of returning the shirt."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, natural indoor light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a young woman balling up a black T-shirt and stuffing it back into a return shipping bag on a coffee table, shaking her head."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman tossing a shiny synthetic T-shirt onto a pile of clothes on a chair and turning away with a dismissive wave, an open delivery bag on the floor, soft afternoon window light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʌ | fɚˈɡɛɾɪt/"
       }
     },
     {
@@ -499,87 +527,91 @@
       "text": "I'm not paying 12 yuan for return shipping.",
       "sourceText": "I'm not paying 12 yuan for return shipping uh",
       "speaker": "Betty",
-      "ipa": "/aɪm nɑt ˈpeɪɪŋ twɛlv ˈjuɑn fər rɪˈtɜrn ˈʃɪpɪŋ/",
+      "ipa": "/əm ˈnɑʔ ˈpeɪɪn ˈtwɛlv ˈjuɑn fɚ rəˈtɝn ʃɪpɪn/",
       "image": "rednote/betty-ep23/07.webp",
       "sourcePanels": [
         8
       ],
       "focus": "return shipping",
       "analysis": {
-        "translation": "我才不会付 12 块钱的退货运费。",
+        "translation": "我才不花12块钱运费退货呢。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — “I'm not paying X for Y” is the standard American refusal-to-pay formula, and return shipping is the correct e-commerce term. The caption trails off with a filler uh after shipping, trimmed here; note also the scene's mixed currency play — 300 'bucks' for the shirt, 12 yuan for the return — which the creator keeps as part of the joke.",
+          "status": "shared",
+          "explanation": "Yes — natural and idiomatic; \"return shipping\" is the standard American e-commerce term, and naming the currency as \"yuan\" is what an American would do for Chinese money.",
           "evidence": [
-            "“Return shipping” is the set term in American online shopping (free return shipping is the advertised perk).",
-            "The negated progressive I'm not paying states a refusal in progress, stronger than a neutral future statement."
+            "\"I'm not paying X for Y\" is the normal spoken frame for refusing a cost.",
+            "\"return shipping\" is the usual term in American online shopping; British speakers often say \"return postage.\"",
+            "The progressive \"I'm not paying\" signals a firm refusal, stronger than \"I won't pay.\""
           ]
         },
         "terms": [
           {
             "term": "return shipping",
             "chinese": "退货运费",
-            "ipa": "/rɪˈtɜrn ˈʃɪpɪŋ/",
-            "originalMeaning": "The cost of sending a purchased item back to the seller; whether the buyer or seller pays it is a standard point of online-shopping friction.",
+            "ipa": "/rɪˈtɝn ˌʃɪpɪŋ/",
+            "originalMeaning": "The cost or service of sending a purchased item back to the seller; here, the 12-yuan fee she refuses to pay.",
             "synonyms": [
               "return postage",
-              "return label cost"
-            ],
-            "antonyms": [],
-            "examples": [
-              "The store offers free return shipping within 30 days.",
-              "Return shipping cost more than the shirt itself."
-            ],
-            "historicalEvolution": "Shipping as 'transport of goods' is a 19th-century extension of ship; return shipping as a fixed consumer term belongs to the mail-order and e-commerce era."
-          },
-          {
-            "term": "I'm not paying",
-            "chinese": "我才不付（这笔钱）",
-            "ipa": "/aɪm nɑt ˈpeɪɪŋ/",
-            "originalMeaning": "A refusal formula: the negated progressive presents the non-payment as her active stance, not a prediction. Followed by amount + for + thing, it draws a line.",
-            "synonyms": [
-              "no way I'm paying",
-              "I refuse to pay"
+              "return delivery fee"
             ],
             "antonyms": [
-              "I'm happy to pay",
-              "I'll cover it"
+              "free returns"
             ],
             "examples": [
-              "I'm not paying $8 for a bottle of water.",
-              "I'm not paying extra for a paper bag."
+              "The store offers free return shipping within 30 days.",
+              "I'd send the shoes back, but return shipping costs almost as much as they did."
             ],
-            "historicalEvolution": "Pay is from Latin pacare, 'to pacify' (a creditor); the refusal formula is a modern conversational crystallization of the pay-frame."
+            "historicalEvolution": "\"shipping\" for sending goods by any carrier (not just by ship) is an American extension from the nineteenth century; \"return shipping\" became everyday vocabulary with online retail."
+          },
+          {
+            "term": "I'm not paying ... for",
+            "chinese": "我才不花……买",
+            "ipa": "/aɪm ˈnɑt ˈpeɪɪŋ fɔr/",
+            "originalMeaning": "A firm spoken refusal to spend money on something, using the progressive for a decision already made; here, she refuses the return fee.",
+            "synonyms": [
+              "I refuse to pay ... for",
+              "no way I'm paying ... for"
+            ],
+            "antonyms": [
+              "I'm happy to pay for"
+            ],
+            "examples": [
+              "I'm not paying eight dollars for a bottle of water.",
+              "I'm not paying extra for a seat that doesn't even recline."
+            ],
+            "historicalEvolution": "Using the present progressive for a firm decision or refusal is a well-established pattern in modern English conversation."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm nɑt ˈpeɪɪŋ twɛlv ˈjuɑn fɔr rɪˈtɜrn ˈʃɪpɪŋ/",
-          "fastIpa": "/aɪm nɑt ˈpeɪɪŋ twɛlv ˈjuɑn fər rɪˈtɜrn ˈʃɪpɪŋ/",
-          "carefulSpeakerGuide": "I'm NOT PAY-ing TWELVE YUAN / for re-TURN SHIP-ping",
+          "slowIpa": "/aɪm ˈnɑt ˈpeɪɪŋ ˈtwɛlv ˈjuɑn fɔr rɪˈtɝn ˌʃɪpɪŋ/",
+          "fastIpa": "/əm ˈnɑʔ ˈpeɪɪn ˈtwɛlv ˈjuɑn fɚ rəˈtɝn ʃɪpɪn/",
+          "carefulSpeakerGuide": "I'm NOT PAY-ing TWELVE YU-an / for re-TURN ship-ping",
           "fastSpeechFeatures": [
-            "For reduces to /fər/; not and paying carry the refusal's stress.",
-            "The caption's trailing filler uh is dropped in the text; fluent delivery ends cleanly on shipping."
+            "\"not paying\": the /t/ of \"not\" is a glottal stop before /p/.",
+            "\"paying\" and \"shipping\": -ing reduces to /ɪn/.",
+            "\"for return\": \"for\" weakens to /fɚ/ and the first vowel of \"return\" to /ə/.",
+            "\"yuan\": Americans usually say /ˈjuɑn/ (yoo-AHN), an anglicized version of the Mandarin."
           ],
-          "intonationAndChunking": "I'm NOT paying 12 yuan / for return SHIPping ↘ — the refusal falls on the fee itself.",
-          "keyDifference": "Careful speech gives for its full vowel and enunciates return shipping; fluent speech compresses for and lets the amount and the fee carry the line."
+          "intonationAndChunking": "I'm NOT paying TWELVE YUAN ↗ / for reTURN shipping ↘ — focus on \"not\" and \"twelve yuan\".",
+          "keyDifference": "Carefully, \"not\" has a released /t/ and \"for\" is full; fluently \"um no' payin' twelve yuan fer return shippin'.\""
         },
-        "naturalSpeechIpa": "/aɪm nɑt ˈpeɪɪŋ twɛlv ˈjuɑn fər rɪˈtɜrn ˈʃɪpɪŋ/",
         "grammar": {
-          "structure": "One independent clause: subject I + negated progressive 'm not paying + amount 12 yuan + for-phrase for return shipping. The caption's trailing filler uh is trimmed from the sentence text.",
+          "structure": "Main clause: subject (I) + negative present progressive (am not paying) + amount (12 yuan) + prepositional phrase (for return shipping).",
           "points": [
             {
-              "label": "Pay-frame with for",
-              "excerpt": "paying 12 yuan for return shipping",
-              "explanation": "As in the earlier paid … for line, the money is the direct object and the thing paid for sits in a for-phrase. Here the for-phrase names a service (return shipping) rather than goods, showing the frame's full range."
+              "label": "Present progressive for a firm refusal",
+              "excerpt": "I'm not paying",
+              "explanation": "The progressive presents the refusal as a settled decision; \"I won't pay\" is also natural but sounds more like a declaration of principle."
             },
             {
-              "label": "Negated progressive as refusal",
-              "excerpt": "I'm not paying",
-              "explanation": "The present progressive under negation performs a stance: she is, right now, a person not paying this. Compare the weaker prediction I won't pay, which leaves room for negotiation; this form closes it."
+              "label": "Noun + noun compound",
+              "excerpt": "return shipping",
+              "explanation": "\"return\" classifies the type of shipping; stress falls on the first element's stressed syllable, \"reTURN shipping.\""
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, natural indoor light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a young woman sitting back on a couch with her arms folded, glaring at a return shipping label on a package, refusing to touch it."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman sitting cross-legged on her bed with a phone in one hand and a crumpled synthetic T-shirt in the other, shaking her head firmly, an unsealed delivery bag beside her, warm evening lamp light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text, phone screen not visible.",
+        "naturalSpeechIpa": "/əm ˈnɑʔ ˈpeɪɪn ˈtwɛlv ˈjuɑn fɚ rəˈtɝn ʃɪpɪn/"
       }
     }
   ]

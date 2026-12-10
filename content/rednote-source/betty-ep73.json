@@ -13,70 +13,73 @@
       "id": "01",
       "text": "Oh no!",
       "speaker": "Betty",
-      "ipa": "/oʊ noʊ/",
+      "ipa": "/oʊˈnoʊ/",
       "image": "rednote/betty-ep73/01.webp",
       "sourcePanels": [
         5
       ],
       "focus": "Oh no",
       "analysis": {
-        "translation": "哦不！",
+        "translation": "糟了！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the universal two-word disaster announcement, said at the sight of the phone clock: 8:32, twenty minutes past the alarm clock’s 8:12. “Oh no” is the minimal complete reaction in American English — no verb, no object, all verdict.",
+          "status": "shared",
+          "explanation": "Yes — the universal spoken reaction to suddenly noticing a problem; natural in American English and every other variety, not distinctively American.",
           "evidence": [
-            "“Oh no” is the default American exclamation at the discovery of a mishap."
+            "\"Oh no\" is the default exclamation of dismay in all varieties of English.",
+            "Americans also say \"Shoot!\" or \"Crap!\" in the same spot; \"Oh no!\" is the clean, neutral choice."
           ]
         },
         "terms": [
           {
             "term": "oh no",
-            "chinese": "哦不；糟了",
-            "ipa": "/oʊ noʊ/",
-            "originalMeaning": "An exclamation of dismay at bad news just discovered. It is the negative twin of “oh yes” and the opener of a thousand bad mornings: the eyes read the clock, and the mouth produces this before any plan exists.",
+            "chinese": "糟了；不好",
+            "ipa": "/oʊ ˈnoʊ/",
+            "originalMeaning": "An exclamation of dismay when you suddenly realize something has gone wrong; here, the reaction to seeing how late it is.",
             "synonyms": [
-              "oh no",
-              "uh oh (for a mishap in progress)"
+              "uh-oh",
+              "oh shoot",
+              "oh dear"
             ],
             "antonyms": [
-              "oh yes (the opposite discovery)"
+              "phew",
+              "thank goodness"
             ],
             "examples": [
-              "Oh no — my phone says 8:32.",
-              "Oh no, the meeting started without me."
+              "Oh no, I left my keys in the car again.",
+              "Oh no — did the game already start?"
             ],
-            "historicalEvolution": "“Oh” is an ancient interjection (Old English ea, o); the pairing with “no” as the standard dismay formula is a modern conversational fixture."
+            "historicalEvolution": "Built from the long-standing interjection oh plus no; as a set exclamation of dismay it is long established, though its first use is not documented."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊ noʊ/",
-          "fastIpa": "/oʊ noʊ/",
-          "carefulSpeakerGuide": "OH NO",
+          "slowIpa": "/oʊ ˈnoʊ/",
+          "fastIpa": "/oʊˈnoʊ/",
+          "carefulSpeakerGuide": "oh NO!",
           "fastSpeechFeatures": [
-            "A single gasped unit, staring at the phone screen."
+            "\"Oh no\": the two diphthongs run together with no break, [oʊˈnoʊ], the second one stretched and higher."
           ],
-          "intonationAndChunking": "OH NO ↗↘ — up in discovery, down in doom.",
-          "keyDifference": "Careful and fluent delivery are identical; the exclamation has nothing to reduce."
+          "intonationAndChunking": "Oh NO! ↘ — one thought group; a high start on NO falling sharply signals alarm.",
+          "keyDifference": "Careful delivery separates the two words evenly; a real panicked reaction blends them into one stretched, falling burst."
         },
-        "naturalSpeechIpa": "/oʊ noʊ/",
         "grammar": {
-          "structure": "A verbless exclamation functioning as a complete utterance.",
+          "structure": "Interjection phrase: interjection \"Oh\" + \"no\" used exclamatorily; no clause.",
           "points": [
             {
-              "label": "Exclamation as utterance",
+              "label": "Interjection",
               "excerpt": "Oh no",
-              "explanation": "Like “Oh my God,” the phrase registers a reaction rather than stating a claim. Its completeness is pragmatic: anyone hearing it knows a mishap has been discovered."
+              "explanation": "\"Oh no\" is a fixed exclamation, not a negative answer to a question; it stands alone as a complete utterance expressing dismay, so no subject or verb is needed."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, early morning bedroom light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a phone on a nightstand showing a morning time, a hand reaching for it as the owner realizes she has overslept."
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a young Asian woman sitting bolt upright in bed in a dim bedroom, hair messy, staring wide-eyed at her smartphone with one hand over her mouth; soft early-morning light through half-closed curtains. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊˈnoʊ/"
       }
     },
     {
       "id": "02",
       "text": "I hit snooze and overslept again.",
       "speaker": "Betty",
-      "ipa": "/aɪ hɪt snuz n ˌoʊvərˈslɛpt əˈɡɛn/",
+      "ipa": "/aɪ ˈhɪʔ ˈsnuzən ˌoʊvərˈslɛptəˈɡɛn/",
       "image": "rednote/betty-ep73/02.webp",
       "sourcePanels": [
         7,
@@ -84,146 +87,154 @@
       ],
       "focus": "hit snooze",
       "analysis": {
-        "translation": "我按了贪睡，又睡过头了。",
+        "translation": "我按了贪睡，结果又睡过头了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the confession in the standard vocabulary of the crime: “hit snooze” is the fixed American phrase for pressing the alarm’s snooze button, and “overslept again” files it as a repeat offense. The caption splits the line across two states (“i hit snooze” / “and overslept again”); consolidated here. The caption’s lower-case i is the creator’s caption style in this episode, not an error.",
+          "status": "shared",
+          "explanation": "Yes — completely natural everyday American English; \"hit snooze\" is the standard way to say it, and the line works equally well in British English.",
           "evidence": [
-            "“Hit snooze” is the standard collocation — the button is “hit,” not “pressed,” in everyday speech.",
-            "“Again” marks the habit: the sentence is a confession of a pattern, not an accident."
+            "\"hit snooze\" (short for \"hit the snooze button\") is the usual collocation; \"press snooze\" is possible but less idiomatic.",
+            "\"overslept\" is the normal single verb for sleeping past the time you meant to get up.",
+            "\"again\" at the end marks a recurring habit, a common self-scolding pattern."
           ]
         },
         "terms": [
           {
             "term": "hit snooze",
-            "chinese": "按下贪睡按钮（再睡几分钟）",
-            "ipa": "/hɪt snuz/",
-            "originalMeaning": "To press the alarm’s snooze button to buy a few more minutes of sleep. “Snooze” as a noun names both the button and the short sleep it grants; the verb “hit” is the collocation Americans actually use.",
+            "chinese": "按贪睡键",
+            "ipa": "/ˈhɪt ˈsnuz/",
+            "originalMeaning": "To press the button on an alarm that silences it for a few minutes before it rings again; here, the move that made her sleep too long.",
             "synonyms": [
-              "press snooze",
-              "snooze the alarm"
+              "hit the snooze button",
+              "press snooze"
             ],
             "antonyms": [
               "get up at the first alarm"
             ],
             "examples": [
-              "I hit snooze three times and overslept.",
-              "Don’t hit snooze — just get up."
+              "I hit snooze three times this morning and had to skip breakfast.",
+              "If you put your phone across the room, you can't just hit snooze from bed."
             ],
-            "historicalEvolution": "“Snooze” is 18th-century slang for a nap (origin uncertain, possibly Scandinavian); the button sense arrived with digital alarm clocks in the 20th century."
+            "historicalEvolution": "Snooze, of uncertain origin, has meant a short nap since the late 1700s; snooze buttons on alarm clocks appeared in the mid-20th century, and \"hit snooze\" followed as everyday shorthand."
           },
           {
             "term": "oversleep",
             "chinese": "睡过头",
             "ipa": "/ˌoʊvərˈslip/",
-            "originalMeaning": "To sleep past the intended waking time — its past tense is “overslept.” The over- prefix marks the excess: sleep itself is innocent; sleeping beyond the line is the offense. It takes no object — the alarm clock is the understood victim.",
+            "originalMeaning": "To sleep longer than you intended and wake up too late; here (past tense overslept), she woke after the time she needed to leave.",
             "synonyms": [
-              "sleep in (deliberately, on a day off)",
-              "sleep through the alarm"
+              "sleep through the alarm",
+              "sleep late"
             ],
             "antonyms": [
-              "wake up on time",
-              "get up early"
+              "wake up on time"
             ],
             "examples": [
-              "I overslept again and missed the standup.",
-              "She overslept her flight — the plane left without her."
+              "I overslept and missed my eight o'clock class.",
+              "Set two alarms so you don't oversleep before the flight."
             ],
-            "historicalEvolution": "A transparent compound of “over” + “sleep,” recorded since the 15th century; the alarm-clock era made it a daily confession."
+            "historicalEvolution": "Formed in Middle English from over- (too much, beyond) + sleep; the sense of sleeping past an intended time has been stable since then."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ hɪt snuz ənd ˌoʊvərˈslɛpt əˈɡɛn/",
-          "fastIpa": "/aɪ hɪt snuz n ˌoʊvərˈslɛpt əˈɡɛn/",
-          "carefulSpeakerGuide": "I HIT SNOOZE / and o-ver-SLEPT a-GAIN",
+          "slowIpa": "/aɪ ˈhɪt ˈsnuz ænd ˌoʊvərˈslɛpt əˈɡɛn/",
+          "fastIpa": "/aɪ ˈhɪʔ ˈsnuzən ˌoʊvərˈslɛptəˈɡɛn/",
+          "carefulSpeakerGuide": "i HIT SNOOZE / and o-ver-SLEPT a-GAIN",
           "fastSpeechFeatures": [
-            "“And” reduces to /n/ in the fluent run, chaining crime and consequence into one breath."
+            "\"hit snooze\": the /t/ before /s/ is glottalized or unreleased, [hɪʔ snuz].",
+            "\"and\": weak form [ən], linked to \"snooze\" as [ˈsnuzən].",
+            "\"overslept again\": the final /t/ links into the first vowel of \"again\", [ˈslɛptəˈɡɛn]."
           ],
-          "intonationAndChunking": "I HIT SNOOZE and o-ver-SLEPT a-GAIN ↘ — the confession falls twice: once on the act, once on “again.”",
-          "keyDifference": "Careful delivery separates the two clauses; fluent delivery compresses “and” and lets the pattern-word “again” carry the self-accusation."
+          "intonationAndChunking": "I hit SNOOZE ↗ / and overSLEPT aGAIN. ↘ — the first group stays up because the story continues; the main focus falls on aGAIN, the frustrating part.",
+          "keyDifference": "Careful speech releases the /t/ in \"hit\" and says \"and\" fully; fluent speech catches that /t/ in the throat, shrinks \"and\" to [ən], and runs \"overslept again\" together."
         },
-        "naturalSpeechIpa": "/aɪ hɪt snuz n ˌoʊvərˈslɛpt əˈɡɛn/",
         "grammar": {
-          "structure": "A compound declarative clause in the simple past: subject (I) + [hit snooze] and [overslept again], two verb phrases sharing one subject, joined by “and.”",
+          "structure": "Two coordinated main clauses sharing the subject \"I\": \"I hit snooze\" + \"and\" + \"overslept again\", with the subject ellipted in the second clause.",
           "points": [
             {
-              "label": "Shared subject across and",
+              "label": "Simple past",
               "excerpt": "hit snooze and overslept",
-              "explanation": "The second verb phrase drops the repeated subject: “I hit snooze and (I) overslept.” English coordination allows the sharing, and the caption split falls exactly at the seam."
+              "explanation": "Both verbs are simple past for a completed sequence this morning. \"Hit\" has the same form in present and past; the irregular past \"overslept\" makes the time clear."
+            },
+            {
+              "label": "Ellipsis of the subject",
+              "excerpt": "and overslept",
+              "explanation": "The second clause drops the repeated \"I\" because both verbs share the same subject; \"and I overslept\" is also correct but heavier."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, early morning bedroom light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a close-up of a woman’s shocked face in bed, hand raised, as she realizes she pressed snooze and overslept again."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young Asian woman lying in bed under a white duvet, eyes half shut, tapping the snooze on her phone alarm on the nightstand while bright morning sunlight already floods through the curtains; natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈhɪʔ ˈsnuzən ˌoʊvərˈslɛptəˈɡɛn/"
       }
     },
     {
       "id": "03",
       "text": "Oh my God!",
       "speaker": "Betty",
-      "ipa": "/oʊ maɪ ɡɑd/",
+      "ipa": "/oʊməˈɡɑd/",
       "image": "rednote/betty-ep73/03.webp",
       "sourcePanels": [
         10
       ],
       "focus": "Oh my God",
       "analysis": {
-        "translation": "我的天啊！",
+        "translation": "天哪！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the second-stage exclamation, bigger than “Oh no”: said from above, barefoot, stuffing things into a bag. The escalation from “Oh no” (discovery) to “Oh my God” (mobilization) tracks the morning’s rising panic.",
+          "status": "shared",
+          "explanation": "Yes — extremely common in American speech and used across the English-speaking world; some Americans avoid it as irreverent and say \"Oh my gosh\" or \"Oh my goodness\" instead.",
           "evidence": [
-            "“Oh my God” is the standard American shock exclamation; sequenced after “Oh no,” it marks the panic going up a level."
+            "\"Oh my God\" is the standard strong exclamation of shock, stronger than \"Oh no\".",
+            "In polite or religious company, Americans often soften it to \"Oh my gosh\" or \"Oh my goodness\"."
           ]
         },
         "terms": [
           {
             "term": "oh my God",
-            "chinese": "我的天啊；天哪",
-            "ipa": "/oʊ maɪ ɡɑd/",
-            "originalMeaning": "The all-purpose exclamation of shock and disbelief. In a rush it is less a statement than a starter motor: the words the body says while the hands begin to move.",
+            "chinese": "天哪；我的天",
+            "ipa": "/oʊ maɪ ˈɡɑd/",
+            "originalMeaning": "An exclamation of shock, alarm, or amazement; here, panic as she realizes how late it is.",
             "synonyms": [
-              "oh my gosh (softened)",
-              "oh no (the smaller first reaction)"
+              "oh my gosh",
+              "oh my goodness",
+              "holy cow"
             ],
-            "antonyms": [
-              "all calm (the state she is not in)"
-            ],
+            "antonyms": [],
             "examples": [
-              "Oh my God, I’m going to be so late.",
-              "Oh my God, where are my shoes?"
+              "Oh my God, is that a snake under the porch?",
+              "Oh my God, I can't believe you remembered my birthday."
             ],
-            "historicalEvolution": "A prayer formula worn into an interjection over centuries; the exclamatory use is attested from the 19th century."
+            "historicalEvolution": "Originally an invocation of God; as a general exclamation of surprise it is centuries old, and the abbreviation OMG became widespread with texting from the 1990s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊ maɪ ɡɑd/",
-          "fastIpa": "/oʊ maɪ ɡɑd/",
-          "carefulSpeakerGuide": "OH my GOD",
+          "slowIpa": "/oʊ maɪ ˈɡɑd/",
+          "fastIpa": "/oʊməˈɡɑd/",
+          "carefulSpeakerGuide": "oh my GOD!",
           "fastSpeechFeatures": [
-            "Shouted downward at a bag being stuffed — the exclamation is physical now, not just verbal."
+            "\"my\": often reduced to [mə], so the phrase sounds like \"oh-muh-GOD\".",
+            "\"God\": General American uses the open vowel [ɑ], not British [ɒ]."
           ],
-          "intonationAndChunking": "OH my GOD ↗↘ — a bigger arc than “Oh no”: the morning has escalated.",
-          "keyDifference": "Careful and fluent delivery coincide; exclamations are performed whole."
+          "intonationAndChunking": "Oh my GOD! ↘ — one thought group; the pitch peak and fall land on GOD.",
+          "keyDifference": "Careful speech gives \"my\" its full diphthong [maɪ]; excited fluent speech squeezes it to [mə] and stretches GOD."
         },
-        "naturalSpeechIpa": "/oʊ maɪ ɡɑd/",
         "grammar": {
-          "structure": "A verbless exclamation functioning as a complete utterance.",
+          "structure": "Interjection phrase: \"Oh\" + the noun phrase \"my God\" used as an exclamation; no verb.",
           "points": [
             {
-              "label": "Exclamation escalation",
+              "label": "Fixed expression",
               "excerpt": "Oh my God",
-              "explanation": "Speakers grade their exclamations: “Oh no” registers the fact, “Oh my God” registers its scale. The sequence in this episode is a small scale of panic, told in interjections."
+              "explanation": "Used as a whole exclamation, not as a real address to God; it stands alone as a complete utterance and its words are not rearranged or expanded."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, early morning bedroom light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a top-down view of bare feet and hands frantically stuffing a blanket and clothes into a backpack on a bedroom floor."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young Asian woman in pajamas leaping out of bed with both hands on her head, staring in alarm at a wall clock in a sunlit bedroom; natural morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊməˈɡɑd/"
       }
     },
     {
       "id": "04",
       "text": "I'm definitely gonna be late for work.",
       "speaker": "Betty",
-      "ipa": "/aɪm ˈdɛfɪnətli ˈɡʌnə bi leɪt fər wɜrk/",
+      "ipa": "/aɪm ˈdɛfənəʔli ɡənə bi ˈleɪʔ fər ˈwɝk/",
       "image": "rednote/betty-ep73/04.webp",
       "sourcePanels": [
         11,
@@ -233,98 +244,88 @@
       "analysis": {
         "translation": "我上班肯定要迟到了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the forecast in everyday American form: “gonna” (the spoken reduction of “going to”) plus “definitely” for certainty, and “be late for work” as the standard phrase. The caption splits it (“i’m definitely gonna” / “be late for work”); consolidated here. Written English would spell “going to”; speech says “gonna,” and the caption is honest about it.",
+          "status": "shared",
+          "explanation": "Yes — natural, casual American speech; \"gonna\" is the ordinary spoken form of \"going to\", and \"late for work\" is the standard collocation everywhere.",
           "evidence": [
-            "“Gonna” is the standard spoken future marker in American English (informal; avoided in formal writing).",
-            "“Be late for work” is the fixed phrase — late for + the obligation."
+            "\"be late for work\" is the established collocation; Americans also say \"late to work\", but \"late for work\" is the more standard.",
+            "\"definitely gonna\" is the usual casual way to state a confident prediction based on what you can see now.",
+            "\"gonna\" spells how \"going to\" is actually pronounced in casual speech; it is informal, not an error."
           ]
         },
         "terms": [
           {
-            "term": "gonna",
-            "chinese": "要；将要（going to 的口语缩减）",
-            "ipa": "/ˈɡʌnə/",
-            "originalMeaning": "The spoken form of “going to” before a verb: I’m gonna be late. It exists only in speech and informal writing — never write it in a report — but failing to recognize it means failing to understand most spoken American futures.",
-            "synonyms": [
-              "going to (the full form)"
-            ],
-            "antonyms": [
-              "will (the other future)"
-            ],
-            "examples": [
-              "I’m gonna be late for work.",
-              "Are you gonna eat that?"
-            ],
-            "historicalEvolution": "A phonetic spelling of the natural reduction of “going to,” in American print since the early 20th century and surely older in speech."
-          },
-          {
             "term": "be late for work",
             "chinese": "上班迟到",
-            "ipa": "/bi leɪt fər wɜrk/",
-            "originalMeaning": "To arrive at work after the expected time. “Late” takes “for” before the event or obligation: late for work, late for the meeting, late for school. The preposition is not optional and not interchangeable with “to.”",
+            "ipa": "/bi ˈleɪt fər ˈwɝk/",
+            "originalMeaning": "To arrive at your job after the time you're supposed to start; here, the consequence she sees coming.",
             "synonyms": [
-              "be late to work (also heard, less standard)"
+              "be late to work",
+              "not make it in on time"
             ],
             "antonyms": [
-              "be on time",
-              "be early"
+              "be on time for work",
+              "be early for work"
             ],
             "examples": [
-              "If the bus is late, I’ll be late for work.",
-              "He was late for work three times this month."
+              "If the train's delayed again, I'll be late for work.",
+              "He was late for work twice last week, and his manager noticed."
             ],
-            "historicalEvolution": "“Late” is Old English læt, “slow, tardy” — the word began as slowness and became the state of missing a time."
+            "historicalEvolution": "Late in the sense of after the expected time goes back to Old English læt (slow, tardy); \"late for\" + an event or duty is long-established standard usage."
           },
           {
-            "term": "definitely",
-            "chinese": "肯定；毫无疑问",
-            "ipa": "/ˈdɛfɪnətli/",
-            "originalMeaning": "Certainly, without doubt. In the forecast it forecloses hope: not “might be late” but a settled outcome. One of the most commonly misspelled words in English (never “definately”).",
+            "term": "gonna",
+            "chinese": "要；将要",
+            "ipa": "/ˈɡɑnə/",
+            "originalMeaning": "The casual spoken form of \"going to\" for future plans or predictions; here, a confident prediction.",
             "synonyms": [
-              "certainly",
-              "for sure"
+              "going to",
+              "about to"
             ],
-            "antonyms": [
-              "maybe",
-              "probably not"
-            ],
+            "antonyms": [],
             "examples": [
-              "I’m definitely gonna need coffee.",
-              "This is definitely the wrong train."
+              "It's gonna rain later, so grab a jacket.",
+              "We're gonna order pizza tonight — you in?"
             ],
-            "historicalEvolution": "From Latin definitus, “bounded, determined” — what is definite has its borders fixed; the adverb promises the same fixedness about the future."
+            "historicalEvolution": "Represents the reduced pronunciation of \"going to\"; the spelling appears in written dialogue from the early 20th century, while the pronunciation itself is older."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm ˈdɛfɪnətli ˈɡʌnə bi leɪt fər wɜrk/",
-          "fastIpa": "/aɪm ˈdɛfɪnətli ˈɡʌnə bi leɪt fər wɜrk/",
-          "carefulSpeakerGuide": "I'M DEF-i-nite-ly / GON-na be LATE / for WORK",
+          "slowIpa": "/aɪm ˈdɛfənətli ˈɡʌnə bi ˈleɪt fɔr ˈwɝk/",
+          "fastIpa": "/aɪm ˈdɛfənəʔli ɡənə bi ˈleɪʔ fər ˈwɝk/",
+          "carefulSpeakerGuide": "i'm DEF-i-nite-ly gon-na be LATE for WORK",
           "fastSpeechFeatures": [
-            "“Gonna” is already the reduced form — the fluent and careful versions meet there; “for” reduces to /fər/ in both."
+            "\"definitely\": the /t/ before /l/ is glottalized, [ˈdɛfənəʔli].",
+            "\"gonna\": unstressed and reduced to [ɡənə].",
+            "\"late for\": the /t/ is glottalized or unreleased before /f/, [ˈleɪʔ fər].",
+            "\"for\": weak form [fər]."
           ],
-          "intonationAndChunking": "I'M DEF-i-nite-ly gon-na be LATE for WORK ↘ — certainty first, then the sentence lands on “work,” the obligation being missed.",
-          "keyDifference": "Careful delivery might expand “gonna” to “going to”; fluent delivery never does. The rest of the sentence is a forecast and is read plainly."
+          "intonationAndChunking": "I'm DEFinitely gonna be LATE for work. ↘ — one thought group; strong stress on DEFinitely, with the main fall on LATE, the new point.",
+          "keyDifference": "Careful speech pronounces every /t/ and gives \"for\" a full vowel; fluent speech glottalizes the /t/s in \"definitely\" and \"late\" and slides through \"gonna be\" and \"for\" on schwas."
         },
-        "naturalSpeechIpa": "/aɪm ˈdɛfɪnətli ˈɡʌnə bi leɪt fər wɜrk/",
         "grammar": {
-          "structure": "A declarative clause with a future construction: subject (I) + ’m + definitely (adverb) + gonna (= going to) + be late for work (verb phrase with prepositional complement).",
+          "structure": "Single main clause: subject \"I\" + contracted \"am\" + adverb \"definitely\" + \"gonna\" (going to) + bare infinitive phrase \"be late for work\".",
           "points": [
             {
-              "label": "Gonna inside the clause",
-              "excerpt": "I'm definitely gonna be late",
-              "explanation": "The adverb “definitely” sits between the auxiliary and “gonna,” grading the prediction. “Gonna” itself then behaves like an auxiliary: it takes the bare verb “be” directly."
+              "label": "Be going to for prediction",
+              "excerpt": "gonna be late",
+              "explanation": "\"Be going to\" (spoken \"gonna\") predicts a result from evidence she can see right now — the clock. \"I will be late\" is grammatical but sounds less like a reaction to present evidence."
+            },
+            {
+              "label": "Adverb position",
+              "excerpt": "I'm definitely gonna",
+              "explanation": "The certainty adverb sits after the auxiliary \"am\" and before \"gonna\", its normal mid position; \"I'm gonna definitely be late\" is heard but less standard."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, early morning bedroom light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman crouches to force her feet into sneakers without untying them, already sure she will be late for work."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young Asian woman hurriedly buttoning a white blouse while glancing anxiously at her phone in a messy bedroom; bright morning light from a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪm ˈdɛfənəʔli ɡənə bi ˈleɪʔ fər ˈwɝk/"
       }
     },
     {
       "id": "05",
       "text": "Grab my bag.",
       "speaker": "Betty",
-      "ipa": "/ɡræb maɪ bæɡ/",
+      "ipa": "/ˈɡræb mə ˈbæɡ/",
       "image": "rednote/betty-ep73/05.webp",
       "sourcePanels": [
         13
@@ -333,62 +334,65 @@
       "analysis": {
         "translation": "拿上我的包。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a self-directed imperative from the rush checklist: “grab” is the hurried American verb for seizing something on the move — faster and rougher than “take” or “get.” The caption fires before the bag even enters the frame; the next (silent) panel shows the grab itself.",
+          "status": "shared",
+          "explanation": "Yes — natural as self-talk while rushing; \"grab\" is the everyday verb for picking something up quickly on the way out, used constantly in American speech and elsewhere.",
           "evidence": [
-            "“Grab” is the standard verb for a quick, one-handed seize — the rush-hour choice.",
-            "Self-directed imperatives are how people talk themselves through an emergency routine."
+            "\"grab\" (rather than \"take\" or \"get\") conveys speed and casualness.",
+            "A bare imperative with \"my\" is a normal way to narrate your own steps under pressure."
           ]
         },
         "terms": [
           {
             "term": "grab",
-            "chinese": "抓起；一把拿上",
+            "chinese": "抓起；顺手拿",
             "ipa": "/ɡræb/",
-            "originalMeaning": "To seize quickly and roughly. In departure language (“grab my bag,” “grab your keys”) it marks the no-time-to-be-careful mode: one motion, no ceremony. Compare “take my bag” (neutral) and “pick up my bag” (deliberate).",
+            "originalMeaning": "To take or pick up something quickly, often on the way somewhere; here, snatching her bag as she heads out.",
             "synonyms": [
               "snatch",
-              "take (neutral)"
+              "pick up",
+              "take"
             ],
             "antonyms": [
-              "set down carefully"
+              "leave behind",
+              "put down"
             ],
             "examples": [
-              "Grab my bag — we’re leaving now.",
-              "He grabbed his coat and ran for the train."
+              "Let me grab my keys and I'll meet you downstairs.",
+              "Can you grab some milk on your way home?"
             ],
-            "historicalEvolution": "From Middle Dutch or Low German grabben, “to seize” — an imitative, grasping word that has always sounded like the act."
+            "historicalEvolution": "Borrowed in the 1500s, probably from Middle Dutch or Low German grabben; the casual sense 'get or take quickly' (grab a coffee) became very common in 20th-century American English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɡræb maɪ bæɡ/",
-          "fastIpa": "/ɡræb maɪ bæɡ/",
+          "slowIpa": "/ˈɡræb maɪ ˈbæɡ/",
+          "fastIpa": "/ˈɡræb mə ˈbæɡ/",
           "carefulSpeakerGuide": "GRAB my BAG",
           "fastSpeechFeatures": [
-            "Three clipped beats — the checklist voice, one item per breath."
+            "\"grab my\": the /b/ is unreleased before /m/; the lips close once and move straight into \"my\".",
+            "\"my\": reduced to [mə] when unstressed."
           ],
-          "intonationAndChunking": "GRAB my BAG ↘ — an order issued to her own hands.",
-          "keyDifference": "Careful and fluent delivery coincide; rush imperatives are already minimal."
+          "intonationAndChunking": "GRAB my BAG. ↘ — one quick group; stress on GRAB and BAG, with the fall on BAG.",
+          "keyDifference": "Careful speech releases the /b/ in \"grab\" and gives \"my\" a full diphthong; fluent speech holds the /b/ and reduces \"my\" to [mə]."
         },
-        "naturalSpeechIpa": "/ɡræb maɪ bæɡ/",
         "grammar": {
-          "structure": "A bare imperative: verb (Grab) + object (my bag), subject “you” (herself) understood.",
+          "structure": "Imperative clause addressed to herself: base verb \"Grab\" + object noun phrase \"my bag\"; no subject.",
           "points": [
             {
-              "label": "Imperative checklist",
+              "label": "Imperative",
               "excerpt": "Grab my bag",
-              "explanation": "In a rush, people narrate their own actions as imperatives — the mind issuing orders to the body one item at a time. The following lines (“Hurry up,” “I have to rush out”) continue the same internal roll call."
+              "explanation": "The base verb with no subject gives an instruction; because she is directing herself, the possessive is \"my\", not \"your\"."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, early morning light in a hallway, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a hand reaching toward a white door, about to grab a bag and leave, motion in the frame."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young Asian woman in office clothes snatching a black handbag off a chair while half-running toward her apartment door; bright morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡræb mə ˈbæɡ/"
       }
     },
     {
       "id": "06",
       "text": "Hurry up!",
       "speaker": "Betty",
-      "ipa": "/ˈhɜri ʌp/",
+      "ipa": "/ˌhɝiˈjʌp/",
       "image": "rednote/betty-ep73/06.webp",
       "sourcePanels": [
         15
@@ -397,63 +401,65 @@
       "analysis": {
         "translation": "快点！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the universal urgency command, here aimed at herself in a hallway. “Hurry up” is the standard American phrasal imperative; without the “up” it would be a different, weaker sentence (“Hurry!” exists but is rarer and more literary).",
+          "status": "shared",
+          "explanation": "Yes — the standard way to urge speed in every variety of English; here she says it to herself.",
           "evidence": [
-            "“Hurry up” is the default American command for speeding up — said to children, teammates, and oneself."
+            "\"Hurry up\" is the default phrasal verb for urging someone, or yourself, to move faster.",
+            "Americans also say \"Come on, come on!\" or \"Move it!\" in the same moment."
           ]
         },
         "terms": [
           {
             "term": "hurry up",
-            "chinese": "快点；抓紧时间",
-            "ipa": "/ˈhɜri ʌp/",
-            "originalMeaning": "Move faster; waste no time. The particle “up” is completive — it turns hurrying into a state to be fully entered. The phrase ranges from cheerful (a coach) to desperate (this hallway).",
+            "chinese": "快点；赶紧",
+            "ipa": "/ˌhɝi ˈʌp/",
+            "originalMeaning": "To move or act faster; as an imperative, an urgent call for speed; here, she is pushing herself to go.",
             "synonyms": [
-              "come on",
-              "move it",
-              "get a move on"
+              "get a move on",
+              "hustle",
+              "step on it"
             ],
             "antonyms": [
               "take your time",
               "slow down"
             ],
             "examples": [
-              "Hurry up — the taxi is waiting.",
-              "Hurry up or we’ll miss the train."
+              "Hurry up or we'll miss the opening scene.",
+              "I told the kids to hurry up and put their shoes on."
             ],
-            "historicalEvolution": "“Hurry” is probably imitative (a buzzing, rushing sound, related to “hurly-burly”); the phrasal “hurry up” fixed itself in the 19th century."
+            "historicalEvolution": "Hurry, of uncertain origin (possibly imitative), appears around 1600; the phrasal \"hurry up\", with intensifying up, is attested from the 19th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈhɜri ʌp/",
-          "fastIpa": "/ˈhɜri ʌp/",
-          "carefulSpeakerGuide": "HUR-ry UP",
+          "slowIpa": "/ˈhɝi ˈʌp/",
+          "fastIpa": "/ˌhɝiˈjʌp/",
+          "carefulSpeakerGuide": "hur-ry UP!",
           "fastSpeechFeatures": [
-            "Two quick beats, said while already moving — the words chase the body."
+            "\"hurry up\": a [j] glide links the final vowel of \"hurry\" to \"up\", [hɝiˈjʌp].",
+            "\"up\": the final /p/ is usually unreleased."
           ],
-          "intonationAndChunking": "HUR-ry UP ↗↘ — a barked rise-fall: urgency in two syllables.",
-          "keyDifference": "Careful and fluent delivery coincide; the command is already at minimum size."
+          "intonationAndChunking": "Hurry UP! ↘ — one group with the stress and fall on UP.",
+          "keyDifference": "Careful speech separates \"hurry\" and \"up\"; fluent speech glides them into one word with a [j] in between."
         },
-        "naturalSpeechIpa": "/ˈhɜri ʌp/",
         "grammar": {
-          "structure": "A bare imperative with a phrasal verb (hurry up); subject understood.",
+          "structure": "Imperative clause: phrasal verb \"hurry up\" with no subject.",
           "points": [
             {
-              "label": "Completive up",
+              "label": "Imperative phrasal verb",
               "excerpt": "Hurry up",
-              "explanation": "The particle “up” adds totality: not just hurry, but hurry completely, now. English uses this completive “up” across phrasal verbs — eat up, hurry up, listen up."
+              "explanation": "\"Up\" is a particle that adds urgency and completeness; \"Hurry!\" alone also works, but \"Hurry up!\" is the more common spoken command."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, early morning light in a hallway, no text, no captions, no logos, no watermarks, not an illustration or 3D render: view down a hallway toward an open front door with morning light beyond, the resident urging herself onward."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young Asian woman hopping on one foot while yanking on a shoe by her apartment door, bag over her shoulder, frantic expression; natural morning light from a hallway window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌhɝiˈjʌp/"
       }
     },
     {
       "id": "07",
       "text": "I have to rush out.",
       "speaker": "Betty",
-      "ipa": "/aɪ hæftə rʌʃ aʊt/",
+      "ipa": "/aɪ ˈhæftə ˈrʌʃˈaʊt/",
       "image": "rednote/betty-ep73/07.webp",
       "sourcePanels": [
         16,
@@ -463,75 +469,83 @@
       "analysis": {
         "translation": "我得赶紧冲出门了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the obligation stated in standard form: “have to” for necessity, “rush out” for the manner of leaving. The caption splits it (“I have to” / “rush out”); consolidated here, with the completing panel (backpack on, charging for the door) as the image.",
+          "status": "shared",
+          "explanation": "Yes — natural and clear in American and other English; in casual American speech \"I gotta run\" or \"I have to rush out the door\" is equally likely.",
           "evidence": [
-            "“Have to + verb” is the everyday American obligation form.",
-            "“Rush out” is the natural phrasal verb for leaving in a hurry."
+            "\"rush out\" is a standard phrasal verb for leaving in a great hurry.",
+            "\"have to\" expresses an obligation imposed by the situation; casual American speech often says \"hafta\" or swaps in \"gotta\"."
           ]
         },
         "terms": [
           {
             "term": "rush out",
-            "chinese": "冲出门；赶紧出去",
-            "ipa": "/rʌʃ aʊt/",
-            "originalMeaning": "To leave a place hurriedly. “Rush” supplies the speed and disorder; “out” the direction through the door. It is the exit counterpart of “rush in” and the whole episode’s thesis in two words.",
+            "chinese": "匆忙出门；冲出去",
+            "ipa": "/ˌrʌʃ ˈaʊt/",
+            "originalMeaning": "To leave a place very quickly, usually because you're late or something urgent has come up; here, dashing out of her apartment.",
             "synonyms": [
               "dash out",
-              "run out"
+              "run out",
+              "hurry out"
             ],
             "antonyms": [
-              "drift out",
+              "linger",
               "take your time leaving"
             ],
             "examples": [
-              "I have to rush out — I overslept.",
-              "She rushed out without her umbrella."
+              "She rushed out of the meeting to take a call from the school.",
+              "I rushed out this morning and left my lunch on the counter."
             ],
-            "historicalEvolution": "“Rush” is from Old French russer, to drive back or charge — the word has always had a headlong quality, first of attacks, then of mornings."
+            "historicalEvolution": "Rush, from Anglo-French russher (to drive back, push), has meant moving with haste since late Middle English; \"rush out\" adds the directional particle out."
           },
           {
             "term": "have to",
             "chinese": "必须；得",
-            "ipa": "/hæv tu/",
-            "originalMeaning": "Obligation imposed by circumstances: the clock, not a boss, is the authority here. In fluent speech it reduces toward /hæftə/ — one of the most common reductions in American English.",
+            "ipa": "/ˈhæftə/",
+            "originalMeaning": "To be required to do something, usually because of circumstances; here, being late forces her to leave at once.",
             "synonyms": [
-              "must",
               "need to",
-              "got to (informal)"
+              "gotta",
+              "must"
             ],
             "antonyms": [
-              "don’t have to (no obligation)"
+              "don't have to"
             ],
             "examples": [
-              "I have to rush out or I’ll miss the bus.",
-              "We have to leave by eight."
+              "I have to pick up my sister at six.",
+              "You don't have to come, but we'd love it if you did."
             ],
-            "historicalEvolution": "From possession (“have a duty to discharge”) into obligation in Middle English; the reduced pronunciation “hafta” is its spoken badge."
+            "historicalEvolution": "Have + to-infinitive for obligation developed in Middle English and has become the everyday spoken alternative to must."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ hæv tu rʌʃ aʊt/",
-          "fastIpa": "/aɪ hæftə rʌʃ aʊt/",
-          "carefulSpeakerGuide": "I HAVE to / RUSH OUT",
+          "slowIpa": "/aɪ ˈhæv tu ˈrʌʃ ˈaʊt/",
+          "fastIpa": "/aɪ ˈhæftə ˈrʌʃˈaʊt/",
+          "carefulSpeakerGuide": "i HAVE to / RUSH OUT",
           "fastSpeechFeatures": [
-            "“Have to” reduces to /hæftə/ in the fluent run — the voicing assimilation (v → f before t) is automatic for American speakers."
+            "\"have to\": the /v/ devoices before /t/ and \"to\" weakens, giving [ˈhæftə].",
+            "\"rush out\": the /ʃ/ links straight into \"out\", [ˈrʌʃaʊt].",
+            "\"out\": the final /t/ is usually unreleased."
           ],
-          "intonationAndChunking": "I HAVE to RUSH OUT ↘ — obligation first, then the direction of escape.",
-          "keyDifference": "Careful delivery says “have to” in full; fluent delivery fuses it to “hafta” and throws the stress onto “rush out,” the action."
+          "intonationAndChunking": "I have to RUSH OUT. ↘ — usually one group; stress on RUSH and the final fall on OUT, the information focus.",
+          "keyDifference": "Careful speech keeps a voiced /v/ and a full \"to\"; fluent speech says \"hafta\" and links \"rush out\" into one beat."
         },
-        "naturalSpeechIpa": "/aɪ hæftə rʌʃ aʊt/",
         "grammar": {
-          "structure": "A declarative clause: subject (I) + semi-modal (have to) + verb phrase (rush out).",
+          "structure": "Single main clause: subject \"I\" + semi-modal \"have to\" + bare infinitive phrasal verb \"rush out\".",
           "points": [
             {
-              "label": "Have to + base verb",
-              "excerpt": "have to rush out",
-              "explanation": "“Have to” is followed by the bare infinitive, like a modal — but unlike “must,” it conjugates (has to, had to) and negates with do (don’t have to). It is the flexible, everyday obligation form."
+              "label": "Semi-modal of obligation",
+              "excerpt": "have to",
+              "explanation": "\"Have to\" presents the need as coming from circumstances (she's late), which is why it's more natural here than \"must\", which sounds formal or self-imposed."
+            },
+            {
+              "label": "Intransitive phrasal verb",
+              "excerpt": "rush out",
+              "explanation": "\"Out\" is a particle of direction and the verb takes no object; to name the place, add \"of\" + noun (\"rush out of the house\") or say \"rush out the door\"."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, early morning light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a backpack entering the bottom of the frame as its owner charges down a hallway toward the front door."
+        "imagePrompt": "Photorealistic 16:9 wide shot of a young Asian woman in a work blazer bursting out of her apartment building's front door onto the sidewalk, bag swinging and hair flying; bright morning daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈhæftə ˈrʌʃˈaʊt/"
       }
     },
     {
@@ -547,11 +561,12 @@
       "analysis": {
         "translation": "出租车！出租车！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the street hail in its universal form: the word itself, shouted twice with an arm up. Repetition is the grammar of hailing — one call is a statement, two is a signal. The caption doubles the word exactly as shouted.",
+          "status": "shared",
+          "explanation": "Yes — the conventional shout for hailing a cab in the US and elsewhere; in American cities people also yell \"Cab!\" or simply wave an arm.",
           "evidence": [
-            "Shouting “Taxi!” is the standard hail in American cities (New York above all).",
-            "Doubling a call word is the natural way to project it over street noise."
+            "Shouting the bare noun \"Taxi!\" is the standard call to a passing taxi.",
+            "Americans use \"taxi\" and \"cab\" interchangeably; \"cab\" is somewhat more common in everyday conversation.",
+            "Repeating the word conveys urgency as the car goes by."
           ]
         },
         "terms": [
@@ -559,49 +574,49 @@
             "term": "taxi",
             "chinese": "出租车",
             "ipa": "/ˈtæksi/",
-            "originalMeaning": "A car for hire with a driver — and, shouted, the act of summoning one. The word is short for “taxicab,” itself from “taximeter” (the meter that charges the tax/fare) + “cab” (a light carriage).",
+            "originalMeaning": "A car with a driver that you pay to take you somewhere; shouted here to hail one.",
             "synonyms": [
-              "cab"
+              "cab",
+              "taxicab"
             ],
-            "antonyms": [
-              "rideshare (the app-summoned rival)"
-            ],
+            "antonyms": [],
             "examples": [
-              "Taxi! Taxi! — over here!",
-              "We took a taxi to the airport."
+              "We took a taxi from the airport because the trains had stopped running.",
+              "It's almost impossible to find a taxi downtown when it's raining."
             ],
-            "historicalEvolution": "From French taxi + English cabriolet shortened to cab; the compound “taxicab” dates to the first metered cars around 1907."
+            "historicalEvolution": "Short for taximeter cab (early 1900s), from taximeter, the fare-measuring device, based on French taxe (charge, rate)."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ˈtæksi ˈtæksi/",
           "fastIpa": "/ˈtæksi ˈtæksi/",
-          "carefulSpeakerGuide": "TAX-i / TAX-i",
+          "carefulSpeakerGuide": "TAX-i! / TAX-i!",
           "fastSpeechFeatures": [
-            "Two identical shouts, arm raised — volume is the only feature that matters."
+            "\"Taxi\": the /ks/ cluster stays crisp even when shouted, and the stress always stays on the first syllable, [ˈtæksi].",
+            "The second \"Taxi!\" is usually louder and higher-pitched as the call becomes more urgent."
           ],
-          "intonationAndChunking": "TAX-i ↗ / TAX-i ↗ — each call rises: a signal searching for a receiver.",
-          "keyDifference": "Careful and fluent delivery are identical; a hail is a hail."
+          "intonationAndChunking": "TAXi! ↗↘ / TAXi! ↗↘ — two separate calls, each with a high rise-fall to catch the driver's attention; the second is louder.",
+          "keyDifference": "Read aloud, the two words sound even; in a real hail the vowel of the second \"TAX-\" is stretched and pitched higher as a call."
         },
-        "naturalSpeechIpa": "/ˈtæksi ˈtæksi/",
         "grammar": {
-          "structure": "A one-word vocative utterance, repeated: the noun alone performs the summons, with the understood clause “Taxi, stop for me.”",
+          "structure": "Two one-word exclamations: the noun \"Taxi\" used as a call, repeated; no verb.",
           "points": [
             {
-              "label": "Repetition as signal",
-              "excerpt": "Taxi! Taxi!",
-              "explanation": "Doubling a call word is not redundancy — the first call announces, the second confirms and locates. English hails, warnings, and cheers all use the pattern."
+              "label": "Vocative noun",
+              "excerpt": "Taxi!",
+              "explanation": "The bare noun addresses the cab directly, like calling a person's name; it stands for \"Taxi, stop for me!\" and needs no article."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright morning street light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: an arm raised high at a city curb hailing a taxi, morning street and sidewalk beyond."
+        "imagePrompt": "Photorealistic 16:9 medium-wide shot of a young Asian woman in office clothes at a city curb, one arm stretched high toward passing traffic and mouth open mid-shout, a taxi driving past without stopping; bright morning daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtæksi ˈtæksi/"
       }
     },
     {
       "id": "09",
       "text": "Where on earth are you?",
       "speaker": "Betty",
-      "ipa": "/wɛr ɑn ɜrθ ɑr jə/",
+      "ipa": "/ˈwɛrɑˈnɝθ ər jə/",
       "image": "rednote/betty-ep73/09.webp",
       "sourcePanels": [
         20,
@@ -611,55 +626,61 @@
       "analysis": {
         "translation": "你到底在哪儿啊？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the exasperated closer: “on earth” is the standard American intensifier inside a wh-question, turning a location question into a complaint — the taxi is nowhere, and the question is really about the unfairness. The caption splits it (“Where on earth” / “are you”); consolidated here, and the video ends inside this question — there is no closing card.",
+          "status": "shared",
+          "explanation": "Yes — natural in all varieties; \"on earth\" is a standard intensifier after question words, and Americans also say \"Where the heck are you?\" in the same frustrated tone.",
           "evidence": [
-            "“What/where/who on earth…?” is the fixed exasperation pattern in questions.",
-            "The intensifier adds no information about geography — only about the asker’s feelings."
+            "\"on earth\" after \"where\" adds exasperation and impatience; it is common in American speech, though milder than \"the heck\" or \"the hell\".",
+            "Speaking to an absent taxi as \"you\" is ordinary frustrated self-talk."
           ]
         },
         "terms": [
           {
             "term": "on earth",
-            "chinese": "到底；究竟（疑问句中的加强语气）",
-            "ipa": "/ɑn ɜrθ/",
-            "originalMeaning": "An intensifier for questions expressing impatience or bafflement: where on earth, what on earth, who on earth. It claims the search has covered the whole planet and still failed — the scale is the complaint.",
+            "chinese": "到底；究竟",
+            "ipa": "/ɑn ˈɝθ/",
+            "originalMeaning": "An intensifier used right after a question word (what, where, why, how) to show surprise, confusion, or frustration; here, exasperation that no taxi is coming.",
             "synonyms": [
+              "the heck",
               "in the world",
-              "the heck (in “where the heck”)"
+              "the hell"
             ],
-            "antonyms": [
-              "(plain where — no complaint)"
-            ],
+            "antonyms": [],
             "examples": [
-              "Where on earth are you? I’ve been waiting ten minutes.",
-              "What on earth is that sound?"
+              "What on earth is that noise coming from the kitchen?",
+              "How on earth did you finish the whole project in one night?"
             ],
-            "historicalEvolution": "A mild oath-substitute from the 18th–19th centuries: swearing “by earth” softened into a general intensifier for baffled questions."
+            "historicalEvolution": "From earth meaning the world we live in; the intensifying use after question words, parallel to \"in the world\", is recorded by the 18th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wɛr ɑn ɜrθ ɑr ju/",
-          "fastIpa": "/wɛr ɑn ɜrθ ɑr jə/",
-          "carefulSpeakerGuide": "WHERE on EARTH / are YOU",
+          "slowIpa": "/ˈwɛr ɑn ˈɝθ ɑr ju/",
+          "fastIpa": "/ˈwɛrɑˈnɝθ ər jə/",
+          "carefulSpeakerGuide": "WHERE on EARTH / are you?",
           "fastSpeechFeatures": [
-            "“You” reduces to /jə/; the exasperation concentrates in “on earth,” delivered at full weight."
+            "\"Where on\": the /r/ links into the vowel of \"on\", [ˈwɛrɑn].",
+            "\"on earth\": the /n/ carries over into \"earth\", sounding like [ɑˈnɝθ].",
+            "\"are you\": reduced to [ər jə]."
           ],
-          "intonationAndChunking": "WHERE on EARTH are you ↗↘ — arm still raised to an empty street; the rise searches, the fall despairs.",
-          "keyDifference": "Careful delivery gives “where on earth are you” even weight; fluent delivery shrinks the ends and lets the intensifier “on earth” carry the feeling."
+          "intonationAndChunking": "Where on EARTH are you? ↘ — a wh-question with the main stress and fall on EARTH, the emphatic part.",
+          "keyDifference": "Careful speech pronounces \"are you\" in full; fluent, exasperated speech links \"where-on-earth\" and mumbles \"are you\" to [ər jə]."
         },
-        "naturalSpeechIpa": "/wɛr ɑn ɜrθ ɑr jə/",
         "grammar": {
-          "structure": "A wh-question: Where (adverb) + on earth (intensifying phrase) + are (copula) + you (subject) — subject–auxiliary inversion after the fronted question word.",
+          "structure": "Wh-question: wh-word \"Where\" + intensifier \"on earth\" + inverted verb \"are\" + subject \"you\".",
           "points": [
             {
-              "label": "On earth inside the question",
-              "excerpt": "Where on earth are you",
-              "explanation": "“On earth” inserts after the question word and before the inversion — it cannot end the sentence (“Where are you on earth?” asks about a location on the planet, a different question). Position is what makes it an intensifier rather than a place."
+              "label": "Intensifier after a wh-word",
+              "excerpt": "Where on earth",
+              "explanation": "\"On earth\" must sit directly after the question word to add frustration; \"Where are you on earth?\" is wrong."
+            },
+            {
+              "label": "Subject–verb inversion",
+              "excerpt": "are you",
+              "explanation": "In a wh-question with \"be\", the verb comes before the subject: \"Where are you?\", not \"Where you are?\"."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright morning street light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a hand raised toward the rising sun at an empty curb, still waiting for a taxi that has not come."
+        "imagePrompt": "Photorealistic 16:9 wide shot of a young Asian woman in work clothes standing alone at the edge of an empty city street, arms flung out in exasperation as she looks up the road for a cab that isn't there; soft morning daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwɛrɑˈnɝθ ər jə/"
       }
     }
   ]

@@ -13,84 +13,112 @@
       "id": "01",
       "text": "Hi! Are you dining in or taking out?",
       "speaker": "服务员",
-      "ipa": "/haɪ ər jə ˈdaɪnɪŋ ɪn ɔr ˈteɪkɪŋ aʊt/",
+      "ipa": "/haɪ ɚ jə ˈdaɪnɪŋ ˈɪn ɚ ˈteɪkɪŋ ˈaʊt/",
       "image": "rednote/live-lep078/01.webp",
       "sourcePanels": [
         2
       ],
       "focus": "dining in or taking out",
       "analysis": {
-        "translation": "您好！请问您是堂食还是外带？",
+        "translation": "您好！请问是堂食还是外带？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Are you dining in or taking out?' is the standard American host-stand question; the gerund pair dine-in/take-out is the fixed frame (the episode's recap card writes the base forms 'dine in / take out').",
+          "status": "shared",
+          "explanation": "Yes — natural and polite, though a bit more formal than the everyday American counter question, which is \"For here or to go?\"",
           "evidence": [
-            "US restaurants sort arrivals with exactly this either/or question.",
-            "Fast-food counters compress it further: 'For here or to go?'"
+            "\"dining in\" is the standard verb form for eating at the restaurant, used on menus and by staff.",
+            "\"taking out\" is understood everywhere, but Americans mostly use \"takeout\" as a noun and say \"to go\" in the question itself.",
+            "At a fast-food or coffee counter the characteristic American line is \"For here or to go?\"; \"Dine in or carry out?\" is also common in the Midwest and South."
           ]
         },
         "terms": [
           {
             "term": "dine in",
-            "chinese": "堂食；在店里吃",
-            "ipa": "/daɪn ɪn/",
-            "originalMeaning": "To eat at the restaurant itself. 'Dine' is the slightly elevated verb for eating a meal; with 'in' it names the stay-and-eat option.",
+            "chinese": "堂食",
+            "ipa": "/ˌdaɪn ˈɪn/",
+            "originalMeaning": "To eat your meal at the restaurant rather than taking it away; here the server asks which the customer wants.",
             "synonyms": [
               "eat in",
-              "for here (counter shorthand)"
+              "eat here",
+              "have it here"
             ],
             "antonyms": [
               "take out",
-              "to go"
+              "get it to go",
+              "carry out"
             ],
             "examples": [
-              "Are you dining in or taking out?",
-              "We'll dine in tonight — it's too cold to carry food home."
+              "We decided to dine in because it was pouring outside.",
+              "The café only lets you dine in after 5 p.m."
             ],
-            "historicalEvolution": "From Old French disner ('breakfast', from Latin disjejunare, 'break the fast'); the in/out restaurant contrast is a 20th-century American service formation."
+            "historicalEvolution": "Dine has been used since Middle English (from Old French disner); dine in for eating at home or on the premises dates from the 19th century, and its restaurant sense spread with fast-food service in the 20th century."
           },
           {
             "term": "take out",
             "chinese": "外带；打包带走",
-            "ipa": "/teɪk aʊt/",
-            "originalMeaning": "To buy food to eat elsewhere. As a noun/adjective ('takeout food', 'a takeout place') it names the whole category in American English.",
+            "ipa": "/ˌteɪk ˈaʊt/",
+            "originalMeaning": "To buy prepared food and carry it away to eat elsewhere; here it is the alternative to eating in. Americans more often say \"get it to go\" or use the noun \"takeout.\"",
             "synonyms": [
-              "to go",
-              "takeaway (British)"
+              "get it to go",
+              "carry out",
+              "pick up"
             ],
             "antonyms": [
               "dine in",
-              "for here"
+              "eat in"
             ],
             "examples": [
-              "Taking out, please.",
-              "Let's get takeout tonight."
+              "Let's just get takeout tonight; I'm too tired to cook.",
+              "Is this place good for takeout, or should we sit down?"
             ],
-            "historicalEvolution": "The phrasal verb 'take out' (remove) specialized into the food sense as American restaurants began packaging meals in the early 20th century."
+            "historicalEvolution": "The noun takeout for restaurant food bought to eat elsewhere is American, attested from the mid-20th century; British English prefers takeaway."
+          },
+          {
+            "term": "For here or to go?",
+            "chinese": "在这儿吃还是带走？",
+            "ipa": "/fɚ ˈhɪr ɔr tə ˈɡoʊ/",
+            "originalMeaning": "The everyday American counter question asking whether the customer will eat on site or take the food away; a more casual equivalent of the server's line.",
+            "synonyms": [
+              "Dine in or take out?",
+              "Eat in or carry out?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "\"For here or to go?\" \"To go, please—I'm in a hurry.\"",
+              "The barista asked for here or to go before I'd even ordered."
+            ],
+            "historicalEvolution": "To go for food taken away is American usage from the early-to-mid 20th century; the full counter formula became standard with fast-food chains."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/haɪ ɑr ju ˈdaɪnɪŋ ɪn ɔr ˈteɪkɪŋ aʊt/",
-          "fastIpa": "/haɪ ər jə ˈdaɪnɪŋ ɪn ɔr ˈteɪkɪŋ aʊt/",
-          "carefulSpeakerGuide": "HI / Are you DIN-ing IN or TAK-ing OUT",
+          "slowIpa": "/haɪ | ɑr ju ˈdaɪnɪŋ ˈɪn | ɔr ˈteɪkɪŋ ˈaʊt/",
+          "fastIpa": "/haɪ ɚ jə ˈdaɪnɪŋ ˈɪn ɚ ˈteɪkɪŋ ˈaʊt/",
+          "carefulSpeakerGuide": "HI! / Are you DIN-ing IN / or TAK-ing OUT?",
           "fastSpeechFeatures": [
-            "'Are you' compresses to /ər jə/ in the greeter's well-worn question."
+            "\"Are you\": both weaken, [ɚ jə].",
+            "\"or\": reduced to a syllabic [ɚ] between the two options.",
+            "\"dining in\": the final /ŋ/ links straight into \"in,\" [ˈdaɪnɪŋˈɪn].",
+            "\"taking out\": the /ŋ/ links into \"out,\" [ˈteɪkɪŋˈaʊt]."
           ],
-          "intonationAndChunking": "Hi! / Are you dining in / or taking out? ↗ — the two options get balanced beats, rise at the end.",
-          "keyDifference": "Fluent service speech shrinks 'are you'; the option pair itself is pronounced in full."
+          "intonationAndChunking": "HI! ↘ / are you dining IN ↗ / or taking OUT? ↘ — a closed-choice question: rise on the first option, fall on the last; focus on \"in\" and \"out.\"",
+          "keyDifference": "Careful speech gives \"are\" and \"or\" full vowels; fluent speech shrinks both to [ɚ], leaving only \"in\" and \"out\" strongly stressed."
         },
         "grammar": {
-          "structure": "Are you + gerund pair (dining in / taking out) — present continuous for the plan being decided now.",
+          "structure": "Greeting \"Hi!\" + yes/no-style alternative question: auxiliary \"Are\" + subject \"you\" + two coordinated progressive verb phrases \"dining in\" / \"taking out\" joined by \"or.\"",
           "points": [
             {
-              "label": "dine-in 的连字符与词性",
+              "label": "Alternative question",
               "excerpt": "dining in or taking out",
-              "explanation": "动词短语是 dine in / take out；作形容词修饰名词时加连字符：a dine-in restaurant、takeout food。字幕里的 dining in 是进行时形态，不是拼写错误。"
+              "explanation": "Two options joined by or turn the question into a choice rather than a yes/no question; the voice rises on the first option and falls on the last."
+            },
+            {
+              "label": "Present progressive for a near-future plan",
+              "excerpt": "Are you dining in",
+              "explanation": "The progressive asks about an arrangement already in the customer's mind; it sounds softer and more natural than \"Will you dine in?\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a smiling waiter at a restaurant entrance asking a guest whether she will dine in or take out, no text.",
-        "naturalSpeechIpa": "/haɪ ər jə ˈdaɪnɪŋ ɪn ɔr ˈteɪkɪŋ aʊt/"
+        "imagePrompt": "Photorealistic 16:9 medium shot at the order counter of a bright casual American restaurant: a smiling young server in an apron greets a female customer, gesturing toward the dining room on one side and a stack of paper takeout bags on the other; warm natural daylight from front windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/haɪ ɚ jə ˈdaɪnɪŋ ˈɪn ɚ ˈteɪkɪŋ ˈaʊt/"
       }
     },
     {
@@ -98,7 +126,7 @@
       "text": "Dine-in, please.",
       "speaker": "顾客",
       "sourceText": "Can I stay here?",
-      "ipa": "/daɪn ɪn pliz/",
+      "ipa": "/ˈdaɪˌnɪn pliz/",
       "image": "rednote/live-lep078/02.webp",
       "sourcePanels": [
         3
@@ -107,125 +135,175 @@
       "analysis": {
         "translation": "堂食，谢谢。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "No — not her original answer: asked 'dining in or taking out?', she replied 'Can I stay here?' — a grammatically fine sentence that answers the wrong question, since 'stay here' could mean waiting, loitering, anything. The native answer picks one of the two offered options: 'Dine-in, please.' This card teaches the answer the server was listening for.",
+          "status": "shared",
+          "explanation": "Yes — a natural short answer that echoes the server's wording; at an American counter \"For here, please\" is just as common. It replaces the learner's \"Can I stay here?\", which sounds like asking permission to remain.",
           "evidence": [
-            "Either/or service questions are answered by choosing an option, not by describing it.",
-            "The server's reply ('Got it, dine-in it is!') shows he had to translate her answer into the option himself."
+            "\"Dine-in\" works as a clipped answer because it repeats the server's own option.",
+            "\"please\" turns the bare choice into a polite request.",
+            "\"For here, please\" is the everyday American alternative, especially after \"For here or to go?\""
           ]
         },
         "terms": [
           {
             "term": "dine-in",
-            "chinese": "堂食（作答时的选项词）",
-            "ipa": "/daɪn ɪn/",
-            "originalMeaning": "As a one-word answer it selects the eat-here option. The hyphenated form is the adjective/answer form; the verb phrase is 'dine in'.",
+            "chinese": "堂食",
+            "ipa": "/ˈdaɪn ˌɪn/",
+            "originalMeaning": "As a noun or adjective, eating at the restaurant rather than taking food away (a dine-in order, dine-in only); here the customer names her choice.",
             "synonyms": [
               "for here",
-              "eat in"
+              "eat-in"
             ],
             "antonyms": [
               "takeout",
-              "to go"
+              "to go",
+              "carryout"
             ],
             "examples": [
-              "Dining in or taking out? — Dine-in, please.",
-              "Dine-in for two, please."
+              "The new ramen place is dine-in only for now.",
+              "Dine-in customers get free refills on soda."
             ],
-            "historicalEvolution": "The phrasal verb 'dine in' hyphenated into an option label as American restaurants standardized the host-stand script."
+            "historicalEvolution": "The compound dine-in, formed from the phrasal verb dine in, became common in American restaurant and fast-food usage in the later 20th century."
+          },
+          {
+            "term": "For here, please.",
+            "chinese": "在这儿吃，谢谢。",
+            "ipa": "/fɚ ˈhɪr pliz/",
+            "originalMeaning": "The everyday American answer meaning you'll eat on site; the casual counterpart of \"Dine-in, please.\"",
+            "synonyms": [
+              "Dine-in, please.",
+              "I'll eat here."
+            ],
+            "antonyms": [
+              "To go, please."
+            ],
+            "examples": [
+              "\"For here, please, and can I get a glass of water?\"",
+              "I said for here, but they still packed it in a bag."
+            ],
+            "historicalEvolution": "Paired with to go in American counter service since the mid-20th century; the exact first use is uncertain."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/daɪn ɪn pliz/",
-          "fastIpa": "/daɪn ɪn pliz/",
-          "carefulSpeakerGuide": "DINE-in / PLEASE",
+          "slowIpa": "/ˈdaɪn ˈɪn | pliz/",
+          "fastIpa": "/ˈdaɪˌnɪn pliz/",
+          "carefulSpeakerGuide": "DINE-IN, / PLEASE.",
           "fastSpeechFeatures": [
-            "Three crisp beats — option answers are never mumbled."
+            "\"Dine-in\": the /n/ links across into the vowel, [ˈdaɪˌnɪn].",
+            "\"please\": final /z/ is partly devoiced at the end of the phrase, [pliz̥]."
           ],
-          "intonationAndChunking": "Dine-in, please. ↘ — short, decisive, polite.",
-          "keyDifference": "None; the answer is a formula."
+          "intonationAndChunking": "DINE-in, ↘ / please. ↘ — focus on \"dine,\" with \"please\" as a light tag.",
+          "keyDifference": "Careful speech separates \"dine\" and \"in\"; fluent speech links them into one word with the /n/ starting the second syllable."
         },
         "grammar": {
-          "structure": "Option + please — the minimal complete answer to an either/or service question.",
+          "structure": "Elliptical answer: noun/adjective \"Dine-in\" standing for \"I'd like to dine in\" + politeness marker \"please.\"",
           "points": [
             {
-              "label": "二选一问题要用选项回答",
-              "excerpt": "Dine-in, please",
-              "explanation": "被问 A or B 时，母语者直接报选项：Dine-in, please. / To go. 原句 Can I stay here? 语法没错，但把「选堂食」说成了「我能待在这儿吗」，答非所问——这是语用错误，不是语法错误。"
+              "label": "Elliptical answer",
+              "excerpt": "Dine-in, please.",
+              "explanation": "The reply keeps only the chosen option from the server's question and drops the subject and verb, which is normal in service exchanges; a full sentence would sound overly formal."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a customer at a restaurant entrance answering the host's question with a simple choice, no text.",
-        "naturalSpeechIpa": "/daɪn ɪn pliz/"
+        "imagePrompt": "Photorealistic 16:9 medium shot at a casual restaurant counter: a young woman with a shoulder bag smiles and points toward the tables in the dining room while a server nods and picks up a menu; soft daylight through large windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdaɪˌnɪn pliz/"
       }
     },
     {
       "id": "03",
       "text": "Got it, dine-in it is!",
       "speaker": "服务员",
-      "ipa": "/ɡɑt ɪt daɪn ɪn ɪt ɪz/",
+      "ipa": "/ˈɡɑɾɪt ˈdaɪˌnɪn ɪɾ ˈɪz/",
       "image": "rednote/live-lep078/03.webp",
       "sourcePanels": [
         4
       ],
       "focus": "dine-in it is",
       "analysis": {
-        "translation": "明白，那就为您安排堂食！",
+        "translation": "好嘞，那就堂食！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'X it is!' is the server's confirmation chant in the US ('Tap water it is!' returns later in this episode): it ratifies the choice with a little ceremony.",
+          "status": "shared",
+          "explanation": "Yes — natural, upbeat service talk. \"Got it\" plus the \"X it is\" formula is exactly how a friendly server confirms a choice.",
           "evidence": [
-            "The frame works for any confirmed choice: 'Window seat it is!', 'Tuesday it is!'",
-            "'Got it' up front receipts her answer before he restates it."
+            "\"Got it\" is the standard casual acknowledgment of an instruction.",
+            "\"dine-in it is\" uses the fixed \"X it is\" pattern for accepting someone's choice.",
+            "Both pieces are used in American and British English alike."
           ]
         },
         "terms": [
           {
-            "term": "…it is!",
-            "chinese": "那就……了！（确认选择）",
-            "ipa": "/ɪt ɪz/",
-            "originalMeaning": "The ratification formula: take the chosen option and declare it settled — 'Dine-in it is' = 'dine-in is the decision'. Warm, brisk, final.",
+            "term": "got it",
+            "chinese": "明白了；好的",
+            "ipa": "/ˈɡɑt ɪt/",
+            "originalMeaning": "A casual way to say you've understood or will do what was asked; here the server confirms the order.",
             "synonyms": [
-              "…it'll be",
-              "…coming up (for food orders)"
+              "understood",
+              "sure thing",
+              "will do"
+            ],
+            "antonyms": [
+              "sorry, what?",
+              "I don't follow"
+            ],
+            "examples": [
+              "\"Meet me at the side entrance.\" \"Got it.\"",
+              "Got it—I'll send the file before lunch."
+            ],
+            "historicalEvolution": "A clipped form of I've got it, using get in the sense 'understand'; it became a common spoken acknowledgment in the 20th century."
+          },
+          {
+            "term": "X it is",
+            "chinese": "那就……吧；就这么定了",
+            "ipa": "/ɪt ˈɪz/",
+            "originalMeaning": "A fixed formula for accepting or confirming a choice (\"Pizza it is\"); here it confirms dine-in. The chosen item is fronted and \"it is\" follows.",
+            "synonyms": [
+              "X, then",
+              "X, coming up",
+              "X—you got it"
             ],
             "antonyms": [],
             "examples": [
-              "Got it, dine-in it is!",
-              "The red one? — Red it is!"
+              "\"Can we watch a comedy?\" \"Okay, comedy it is.\"",
+              "Nobody wanted to drive, so the train it is."
             ],
-            "historicalEvolution": "An inverted survival of older English word order ('settled it is'); modern service English keeps it as a cheerful stamp of confirmation."
+            "historicalEvolution": "The pattern fronts the complement of it is for emphasis, a word order English has long allowed; its use as a breezy confirmation formula is modern colloquial English, of uncertain first date."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɡɑt ɪt daɪn ɪn ɪt ɪz/",
-          "fastIpa": "/ɡɑt ɪt daɪn ɪn ɪt ɪz/",
-          "carefulSpeakerGuide": "GOT it / DINE-in it IS",
+          "slowIpa": "/ˈɡɑt ɪt | ˈdaɪn ˈɪn ɪt ˈɪz/",
+          "fastIpa": "/ˈɡɑɾɪt ˈdaɪˌnɪn ɪɾ ˈɪz/",
+          "carefulSpeakerGuide": "GOT it, / DINE-IN it IS!",
           "fastSpeechFeatures": [
-            "The two 'it' syllables bounce lightly around the stressed option word."
+            "\"Got it\": the /t/ of got is flapped before the vowel, [ˈɡɑɾɪt].",
+            "\"it is\": the /t/ flaps between vowels, [ɪɾ ˈɪz].",
+            "\"Got it\": the final /t/ of it is unreleased before the pause, [ɪt̚]."
           ],
-          "intonationAndChunking": "Got it, / dine-in it IS! ↗ — receipt, then the ceremonial confirmation.",
-          "keyDifference": "None — service formulas are pronounced whole."
+          "intonationAndChunking": "GOT it, ↘ / DINE-in it IS! ↘ — two falling groups; stress on \"dine\" and a cheerful final stress on \"is.\"",
+          "keyDifference": "Careful speech keeps clear /t/ sounds in \"got it\" and \"it is\"; fluent speech flaps both into a quick [ɾ]."
         },
         "grammar": {
-          "structure": "Got it + option + it is — an inverted confirmation construction.",
+          "structure": "Ellipted acknowledgment \"Got it\" (for \"I've got it\") + clause with fronted complement \"dine-in\" + subject \"it\" + verb \"is.\"",
           "points": [
             {
-              "label": "…it is 的确认语序",
+              "label": "Ellipsis of the subject",
+              "excerpt": "Got it",
+              "explanation": "\"I've\" is dropped, as is normal in quick spoken replies; the full form \"I've got it\" sounds more deliberate."
+            },
+            {
+              "label": "Fronted complement",
               "excerpt": "dine-in it is",
-              "explanation": "把选项提到前面再加 it is，是「就它了」的仪式感句式。语序是固定的：选项 + it is，不能说 it is dine-in（那只是陈述）。"
+              "explanation": "The chosen option moves before \"it is\" to put it in focus; the ordinary order \"it is dine-in\" would not work as a confirmation formula."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a waiter cheerfully confirming a guest's dine-in choice and preparing to lead her to a table, no text.",
-        "naturalSpeechIpa": "/ɡɑt ɪt daɪn ɪn ɪt ɪz/"
+        "imagePrompt": "Photorealistic 16:9 medium shot inside a cozy casual restaurant: a cheerful male server picks up a menu and gives a thumbs-up to a young female customer standing near the host stand; warm late-afternoon light through the windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡɑɾɪt ˈdaɪˌnɪn ɪɾ ˈɪz/"
       }
     },
     {
       "id": "04",
       "text": "Please follow me to the window seat, best view there.",
       "speaker": "服务员",
-      "ipa": "/pliz ˈfɑloʊ mi tə ðə ˈwɪndoʊ sit bɛst vju ðɛr/",
+      "ipa": "/pliz ˈfɑloʊ mi ɾə ðə ˈwɪndoʊ ˈsit ˈbɛs ˈvju ðɛr/",
       "image": "rednote/live-lep078/04.webp",
       "sourcePanels": [
         5,
@@ -233,80 +311,108 @@
       ],
       "focus": "window seat",
       "analysis": {
-        "translation": "请跟我来坐窗边的位置，那里景观最好。",
+        "translation": "请跟我来，带您去靠窗的位子，那儿视野最好。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Please follow me' is the host's standard escort line, and the tag-on praise 'best view there' (with 'it's the' dropped) is natural spoken salesmanship.",
+          "status": "not_american",
+          "explanation": "No — understandable, but the tacked-on fragment \"best view there\" sounds clipped, and American hosts usually say \"table\" rather than \"seat\" for a restaurant spot. Natural: \"Right this way—I'll put you at a window table. It's got the best view.\"",
           "evidence": [
-            "US hosts seat guests with 'Please follow me' hundreds of times a day.",
-            "'Window seat' is a fixed compound for tables and planes alike."
+            "\"best view there\" drops both subject and verb; a host would say \"it has the best view\" or \"best view in the house.\"",
+            "\"window seat\" is the usual term on planes and trains; in American restaurants \"window table\" is more typical.",
+            "\"Please follow me\" is correct but formal; hosts more often say \"Right this way\" or \"Follow me.\""
           ]
         },
         "terms": [
           {
-            "term": "window seat",
-            "chinese": "靠窗的座位",
-            "ipa": "/ˈwɪndoʊ sit/",
-            "originalMeaning": "The seat beside a window — in a restaurant, the prized table with the view; on a plane, the seat with the wall and the scenery.",
+            "term": "window table",
+            "chinese": "靠窗的桌子",
+            "ipa": "/ˈwɪndoʊ ˌteɪbəl/",
+            "originalMeaning": "A restaurant table next to a window, usually considered a good spot; the line says \"window seat,\" the term Americans more often use on planes, trains, and buses.",
             "synonyms": [
-              "seat by the window"
+              "window seat",
+              "table by the window"
             ],
             "antonyms": [
+              "table in the back",
               "aisle seat"
             ],
             "examples": [
-              "Please follow me to the window seat.",
-              "I always book a window seat on flights."
+              "I called ahead and asked for a window table.",
+              "On the flight I always try to grab a window seat."
             ],
-            "historicalEvolution": "A transparent compound that became a fixed term with railway and restaurant seating in the 19th century."
+            "historicalEvolution": "A transparent compound of window + table/seat; window seat for a seat in a vehicle became common with railway and later air travel."
           },
           {
-            "term": "best view",
-            "chinese": "最好的景观（视野）",
-            "ipa": "/bɛst vju/",
-            "originalMeaning": "The superlative selling point of the seat: from here the scene looks best. Servers use such tag-on compliments to make an assigned table feel chosen.",
+            "term": "Right this way",
+            "chinese": "这边请",
+            "ipa": "/ˈraɪt ðɪs ˈweɪ/",
+            "originalMeaning": "A polite phrase hosts use to lead guests to their table; the more natural American counterpart of \"Please follow me.\"",
             "synonyms": [
-              "the best seat in the house"
+              "Follow me",
+              "This way, please"
+            ],
+            "antonyms": [],
+            "examples": [
+              "\"Party of four? Right this way.\"",
+              "The receptionist smiled and said, \"Right this way—the doctor will see you now.\""
+            ],
+            "historicalEvolution": "Right as an intensifier meaning 'directly' is old in English; this hospitality formula is standard modern service language."
+          },
+          {
+            "term": "best view in the house",
+            "chinese": "全场视野最好的位置",
+            "ipa": "/ˈbɛst ˈvju ɪn ðə ˈhaʊs/",
+            "originalMeaning": "The best-placed seat in a restaurant, theater, or venue; what the fragment \"best view there\" is trying to say.",
+            "synonyms": [
+              "the best seat",
+              "the best spot"
             ],
             "antonyms": [
-              "the worst table (by the kitchen door)"
+              "the worst seat",
+              "an obstructed view"
             ],
             "examples": [
-              "Window seat — best view there.",
-              "The corner table has the best view of the bay."
+              "Our tickets were cheap, but we somehow got the best view in the house.",
+              "Sit here—it's the best view in the house."
             ],
-            "historicalEvolution": "'View' (from Latin videre, 'see') in the scenery sense is 16th century; 'best view' as a real-estate and hospitality selling phrase is modern."
+            "historicalEvolution": "House for a theater's audience space dates from the 1600s; best seat in the house was extended from theaters to restaurants and other venues."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/pliz ˈfɑloʊ mi tu ðə ˈwɪndoʊ sit bɛst vju ðɛr/",
-          "fastIpa": "/pliz ˈfɑloʊ mi tə ðə ˈwɪndoʊ sit bɛst vju ðɛr/",
-          "carefulSpeakerGuide": "PLEASE FOL-low me to the WIN-dow SEAT / BEST VIEW there",
+          "slowIpa": "/pliz ˈfɑloʊ mi tə ðə ˈwɪndoʊ ˈsit | ˈbɛst ˈvju ðɛr/",
+          "fastIpa": "/pliz ˈfɑloʊ mi ɾə ðə ˈwɪndoʊ ˈsit ˈbɛs ˈvju ðɛr/",
+          "carefulSpeakerGuide": "Please FOL-low me / to the WIN-dow SEAT, / BEST VIEW THERE.",
           "fastSpeechFeatures": [
-            "'to the' reduces to /tə ðə/ in the escort formula; the praise tag keeps full stress."
+            "\"to the\": \"to\" weakens and its /t/ flaps after the vowel of me, [ɾə ðə].",
+            "\"best view\": the /t/ of best drops between /s/ and /v/, [ˈbɛs ˈvju].",
+            "\"seat\": final /t/ is unreleased before the pause, [sit̚]."
           ],
-          "intonationAndChunking": "Please follow me to the window seat, / best view there. ↘ — instruction first, selling point as the afterglow.",
-          "keyDifference": "Only the connective 'to the' shrinks in fluent delivery."
+          "intonationAndChunking": "Please FOLlow me / to the window SEAT, ↘ / BEST view THERE. ↘ — two falling groups; focus first on \"seat,\" then on \"best view.\"",
+          "keyDifference": "Careful speech keeps \"to\" and the /t/ of \"best\"; fluent speech reduces \"to\" to [ɾə] and drops the /t/ before \"view.\""
         },
         "grammar": {
-          "structure": "Imperative (Please follow me to the window seat) + elliptical tag (best view there = it has the best view there).",
+          "structure": "Imperative \"Please follow me\" + directional prepositional phrase \"to the window seat\" + verbless fragment \"best view there\" (for \"it has the best view\").",
           "points": [
             {
-              "label": "省略主语的补充句",
+              "label": "Polite imperative",
+              "excerpt": "Please follow me",
+              "explanation": "\"Please\" softens a direct command; in service settings this is courteous rather than bossy."
+            },
+            {
+              "label": "Verbless fragment",
               "excerpt": "best view there",
-              "explanation": "口语常把 It's the 省掉，直接甩出名词短语作补充：best view there / great price too。这种「标签式补充」在介绍、推销时特别常见。"
+              "explanation": "The subject and verb are dropped, leaving a noun phrase plus adverb; natural speech would add them (\"it's got the best view\") or use the set phrase \"best view in the house.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a waiter leading a guest to a window table in a bright restaurant, gesturing at the view, no text.",
-        "naturalSpeechIpa": "/pliz ˈfɑloʊ mi tə ðə ˈwɪndoʊ sit bɛst vju ðɛr/"
+        "imagePrompt": "Photorealistic 16:9 wide shot of a stylish restaurant: a host holding menus leads a young woman past the tables toward an empty table beside a large window overlooking a city street; bright natural daylight floods the window side. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/pliz ˈfɑloʊ mi ɾə ðə ˈwɪndoʊ ˈsit ˈbɛs ˈvju ðɛr/"
       }
     },
     {
       "id": "05",
       "text": "Can I have some water?",
       "speaker": "顾客",
-      "ipa": "/kən aɪ hæv səm ˈwɔtər/",
+      "ipa": "/kənaɪ hæv səm ˈwɑɾɚ/",
       "image": "rednote/live-lep078/05.webp",
       "sourcePanels": [
         8
@@ -316,61 +422,68 @@
         "translation": "能给我来点水吗？",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'Can I have some…?' is the plain, correct request; the episode's lesson is that it is only the first step, because the server will ask which kind.",
+          "explanation": "Yes — a natural, polite request anywhere English is spoken. In an American restaurant \"Could I get some water?\" is equally common.",
           "evidence": [
-            "'Some' with uncountable 'water' is the correct quantifier in requests.",
-            "The question sets up the still/sparkling/tap choice that follows."
+            "\"Can I have\" is the standard polite request formula.",
+            "\"some\" is used in an offer or request question because the speaker expects a yes.",
+            "Americans also often say \"Can I get ...\" when ordering."
           ]
         },
         "terms": [
           {
-            "term": "some",
-            "chinese": "一些；一点（请求时的量词）",
-            "ipa": "/səm/",
-            "originalMeaning": "In requests and offers, English uses 'some' (not 'any') for an unspecified amount: 'Can I have some water?' expects a yes.",
+            "term": "Can I have ...?",
+            "chinese": "能给我……吗？",
+            "ipa": "/kən aɪ ˈhæv/",
+            "originalMeaning": "A polite formula for asking someone to give or bring you something; here the customer asks for water.",
             "synonyms": [
-              "a little",
-              "a bit of"
+              "Could I get ...?",
+              "May I have ...?",
+              "I'd like ..."
             ],
-            "antonyms": [
-              "any (in questions expecting no/neutral)"
-            ],
+            "antonyms": [],
             "examples": [
-              "Can I have some water?",
-              "Would you like some bread?"
+              "Can I have the check when you get a chance?",
+              "Could I get a refill on my coffee?"
             ],
-            "historicalEvolution": "Old English sum ('a certain one'); the some/any politeness split is a well-established modern usage rule."
+            "historicalEvolution": "Can for asking permission or making requests was once criticized in favor of may, but it has been standard in everyday speech since the 19th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/kæn aɪ hæv sʌm ˈwɔtər/",
-          "fastIpa": "/kən aɪ hæv səm ˈwɔtər/",
-          "carefulSpeakerGuide": "Can I HAVE some WA-ter",
+          "slowIpa": "/kæn aɪ ˈhæv sʌm ˈwɔtɚ/",
+          "fastIpa": "/kənaɪ hæv səm ˈwɑɾɚ/",
+          "carefulSpeakerGuide": "Can I HAVE some WA-ter?",
           "fastSpeechFeatures": [
-            "'Can' and 'some' both reduce to schwa forms; the flap in 'water' closes the request."
+            "\"Can I\": \"can\" weakens to [kən] and links into \"I,\" [kənaɪ].",
+            "\"some\": weak form [səm].",
+            "\"water\": flapped /t/ and rhotic ending, [ˈwɑɾɚ] or [ˈwɔɾɚ]."
           ],
-          "intonationAndChunking": "Can I have some WATER? ↗ — a simple, polite rise.",
-          "keyDifference": "Fluent speech weakens 'can' and 'some'; careful speech restores both vowels."
+          "intonationAndChunking": "Can I have some WAter? ↗ — one thought group with a yes/no rise; focus on \"water.\"",
+          "keyDifference": "Careful speech gives \"can\" and \"some\" full vowels and a clear /t/ in water; fluent speech weakens both and flaps the /t/."
         },
         "grammar": {
-          "structure": "Can I have + some + uncountable noun (water) — request with the affirmative-expectation quantifier.",
+          "structure": "Yes/no question used as a request: modal \"Can\" + subject \"I\" + verb \"have\" + object \"some water.\"",
           "points": [
             {
-              "label": "请求里用 some 不用 any",
+              "label": "Modal question as a polite request",
+              "excerpt": "Can I have",
+              "explanation": "A question about possibility functions as a request; it is softer than the imperative \"Give me some water.\""
+            },
+            {
+              "label": "\"Some\" in a request",
               "excerpt": "some water",
-              "explanation": "请求和邀请里即使句子是问句，也用 some：Can I have some water? / Would you like some tea? 因为说话人预期答案是肯定的。any 留给真正不确定的询问。"
+              "explanation": "Some, not any, is used in offers and requests because a yes is expected; \"any water\" would sound like doubt that water exists."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a seated customer asking her waiter for water at a restaurant table, no text.",
-        "naturalSpeechIpa": "/kən aɪ hæv səm ˈwɔtər/"
+        "imagePrompt": "Photorealistic 16:9 medium shot at a window table in a sunny restaurant: a young woman looks up and politely raises her hand to a passing server, an empty glass beside her menu; soft natural daylight from the window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kənaɪ hæv səm ˈwɑɾɚ/"
       }
     },
     {
       "id": "06",
       "text": "Sure, would you like still, sparkling, or tap water?",
       "speaker": "服务员",
-      "ipa": "/ʃʊr wʊd jə laɪk stɪl ˈspɑrklɪŋ ɔr tæp ˈwɔtər/",
+      "ipa": "/ʃʊr wʊdʒə ˈlaɪk ˈstɪl ˈspɑrklɪŋ ɚ ˈtæp ˌwɑɾɚ/",
       "image": "rednote/live-lep078/06.webp",
       "sourcePanels": [
         9,
@@ -378,54 +491,83 @@
       ],
       "focus": "still, sparkling, or tap water",
       "analysis": {
-        "translation": "好的，您想要无气泡水、气泡水，还是自来水？",
+        "translation": "好的，您要无气的、气泡水，还是自来水？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this three-way offer is the upscale-American water script (compare LEP.73's whole taxonomy lesson): still and sparkling are the bottled options, tap is the free one.",
+          "status": "shared",
+          "explanation": "Yes — natural, though offering \"still, sparkling, or tap\" is upscale-restaurant or British-leaning; in an ordinary American restaurant ice water arrives by default, and a nicer place may ask \"Still or sparkling?\" or \"Is tap okay?\"",
           "evidence": [
-            "The list order matters: the paid bottled choices come first, the free tap last.",
-            "'Would you like…?' is the polite offer form servers use."
+            "\"would you like\" is the standard polite offer.",
+            "\"still\" and \"sparkling\" are the restaurant terms for bottled water without and with bubbles.",
+            "\"tap water\" is the free option; American servers often call it \"regular water\" or \"ice water.\""
           ]
         },
         "terms": [
           {
-            "term": "still, sparkling, or tap",
-            "chinese": "无气泡 / 气泡 / 自来水（点水三选项）",
-            "ipa": "/stɪl ˈspɑrklɪŋ ɔr tæp/",
-            "originalMeaning": "The complete American water menu in three words: still (no bubbles, bottled), sparkling (bubbles, bottled), tap (from the faucet, free).",
+            "term": "still or sparkling",
+            "chinese": "无气的还是气泡的",
+            "ipa": "/ˈstɪl ɔr ˈspɑrklɪŋ/",
+            "originalMeaning": "A restaurant's question about water: still means without bubbles, sparkling means carbonated; here the server lists these alongside tap water.",
             "synonyms": [
-              "flat, fizzy, or regular (loose paraphrase)"
+              "flat or fizzy",
+              "plain or carbonated"
             ],
             "antonyms": [],
             "examples": [
-              "Would you like still, sparkling, or tap water?",
-              "Just tap, thanks."
+              "The waiter asked if we wanted still or sparkling, and we went with sparkling.",
+              "I'll take a bottle of sparkling for the table."
             ],
-            "historicalEvolution": "The trio crystallized as bottled-water culture spread through US restaurants from the 1990s onward."
+            "historicalEvolution": "Still meaning 'not effervescent' is attested for wines from the 19th century; the paired restaurant offer became widespread with bottled mineral water in the later 20th century."
+          },
+          {
+            "term": "tap water",
+            "chinese": "自来水",
+            "ipa": "/ˈtæp ˌwɔtɚ/",
+            "originalMeaning": "Water from a faucet, served free in restaurants; here it is the no-cost option the customer actually wants.",
+            "synonyms": [
+              "regular water",
+              "ice water",
+              "water from the faucet"
+            ],
+            "antonyms": [
+              "bottled water",
+              "mineral water"
+            ],
+            "examples": [
+              "Tap water is fine for me, thanks.",
+              "The tap water here tastes a little like chlorine."
+            ],
+            "historicalEvolution": "Tap for a faucet goes back to Old English tæppa, a peg or spout; tap water is attested from the 19th century as piped supplies spread."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ʃʊr wʊd ju laɪk stɪl ˈspɑrklɪŋ ɔr tæp ˈwɔtər/",
-          "fastIpa": "/ʃʊr wʊd jə laɪk stɪl ˈspɑrklɪŋ ɔr tæp ˈwɔtər/",
-          "carefulSpeakerGuide": "SURE / would you like STILL / SPARK-ling / or TAP WA-ter",
+          "slowIpa": "/ʃʊr | wʊd ju ˈlaɪk ˈstɪl | ˈspɑrklɪŋ | ɔr ˈtæp ˌwɔtɚ/",
+          "fastIpa": "/ʃʊr wʊdʒə ˈlaɪk ˈstɪl ˈspɑrklɪŋ ɚ ˈtæp ˌwɑɾɚ/",
+          "carefulSpeakerGuide": "SURE, / would you LIKE / STILL, / SPAR-kling, / or TAP wa-ter?",
           "fastSpeechFeatures": [
-            "'you' reduces to /jə/ after 'would'; each option keeps its own clear beat."
+            "\"would you\": /d/ + /j/ merge into [dʒ], [wʊdʒə].",
+            "\"or\": weak syllabic [ɚ] before the last option.",
+            "\"tap water\": the /p/ is unreleased before /w/ and water's /t/ is flapped, [ˈtæp̚ ˌwɑɾɚ]."
           ],
-          "intonationAndChunking": "Sure, / would you like still ↗, sparkling ↗, or tap water? ↗ — list melody: each option rises slightly, the question stays open.",
-          "keyDifference": "Only 'would you' compresses; menu options are always pronounced in full."
+          "intonationAndChunking": "SURE, ↘ / would you like STILL, ↗ / SPARkling, ↗ / or TAP water? ↘ — a list question: rises on each option and a fall on the last; focus on the three choices.",
+          "keyDifference": "Careful speech separates \"would you\" and says \"or\" fully; fluent speech merges them into [wʊdʒə] and reduces \"or\" to [ɚ]."
         },
         "grammar": {
-          "structure": "Would you like + three coordinated adjectives + water — an offer with an option list.",
+          "structure": "Acknowledgment \"Sure,\" + alternative question: modal \"would\" + subject \"you\" + verb \"like\" + three coordinated options \"still, sparkling, or tap water,\" all modifying \"water.\"",
           "points": [
             {
-              "label": "选项清单的语序",
+              "label": "Would like for polite offers",
+              "excerpt": "would you like",
+              "explanation": "Would like is the polite way to offer something; \"do you want\" is fine among friends but blunter from a server."
+            },
+            {
+              "label": "Coordinated modifiers sharing one head noun",
               "excerpt": "still, sparkling, or tap water",
-              "explanation": "三个选项共享最后的名词 water：still (water), sparkling (water), or tap water。英语清单里共享成分只说一次，听的时候要把名词补给每个选项。"
+              "explanation": "\"Still\" and \"sparkling\" are adjectives and \"tap\" is a noun modifier, but all three share the head \"water,\" so it is said only once at the end."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a waiter offering a seated guest three kinds of water, counting the options off pleasantly, no text.",
-        "naturalSpeechIpa": "/ʃʊr wʊd jə laɪk stɪl ˈspɑrklɪŋ ɔr tæp ˈwɔtər/"
+        "imagePrompt": "Photorealistic 16:9 medium shot at a window table in an upscale restaurant: a server holds a glass bottle of sparkling water and a plain water carafe, offering them to a seated young woman who considers the choice; soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʃʊr wʊdʒə ˈlaɪk ˈstɪl ˈspɑrklɪŋ ɚ ˈtæp ˌwɑɾɚ/"
       }
     },
     {
@@ -433,133 +575,137 @@
       "text": "Tap water, please.",
       "speaker": "顾客",
       "sourceText": "I'd like free water.",
-      "ipa": "/tæp ˈwɔtər pliz/",
+      "ipa": "/ˈtæp̚ ˌwɑɾɚ pliz/",
       "image": "rednote/live-lep078/07.webp",
       "sourcePanels": [
         12
       ],
       "focus": "Tap water",
       "analysis": {
-        "translation": "自来水就好，谢谢。",
+        "translation": "自来水就行，谢谢。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "No — not her original wording: 'I'd like free water' names the price instead of the product, which in an American restaurant sounds like angling for something free. The native move is to name the free option itself: 'Tap water, please.' The server's teasing reply shows he understood perfectly — and that she said the quiet part out loud.",
+          "status": "shared",
+          "explanation": "Yes — a natural answer that picks the server's option. It replaces the learner's \"I'd like free water,\" which sounds blunt about cost; Americans also say \"Tap is fine\" or \"Just regular water, please.\"",
           "evidence": [
-            "Everyone at the table knows tap is free; saying 'free' makes the saving the headline.",
-            "Menus and servers never list a product called 'free water' — the category is tap."
+            "\"Tap water\" is the accepted name for the free option; \"free water\" is not how anyone orders.",
+            "The bare noun + \"please\" is the normal short-answer form in ordering.",
+            "\"Tap is fine\" or \"Just tap, thanks\" are common, slightly more casual alternatives."
           ]
         },
         "terms": [
           {
-            "term": "tap water",
-            "chinese": "自来水（餐厅里的免费水）",
-            "ipa": "/tæp ˈwɔtər/",
-            "originalMeaning": "Water from the faucet — in US restaurants served free, usually iced. Naming it is the polite way to choose the free option without mentioning money.",
+            "term": "Tap is fine.",
+            "chinese": "自来水就行。",
+            "ipa": "/ˈtæp ɪz ˈfaɪn/",
+            "originalMeaning": "A relaxed way to choose tap water when offered bottled options; the casual alternative to \"Tap water, please.\"",
             "synonyms": [
-              "regular water",
-              "ice water (as served)"
+              "Just tap, thanks.",
+              "Regular water is fine."
             ],
             "antonyms": [
-              "bottled water"
+              "I'll take sparkling."
             ],
             "examples": [
-              "Tap water, please.",
-              "Just tap for the table."
+              "\"Still or sparkling?\" \"Tap is fine, thanks.\"",
+              "We don't need bottled water—tap is fine for the table."
             ],
-            "historicalEvolution": "'Tap' (the spigot, Old English tæppa) plus 'water'; the restaurant sense of the free default is a 20th-century American custom."
+            "historicalEvolution": "X is fine for accepting the simplest option is ordinary modern usage; clipping tap water to tap is a recent restaurant colloquialism."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/tæp ˈwɔtər pliz/",
-          "fastIpa": "/tæp ˈwɔtər pliz/",
-          "carefulSpeakerGuide": "TAP WA-ter / PLEASE",
+          "slowIpa": "/ˈtæp ˌwɔtɚ | pliz/",
+          "fastIpa": "/ˈtæp̚ ˌwɑɾɚ pliz/",
+          "carefulSpeakerGuide": "TAP wa-ter, / PLEASE.",
           "fastSpeechFeatures": [
-            "The flap in 'water' and a clean 'please' — option answers are crisp."
+            "\"tap water\": the /p/ is unreleased before /w/, [ˈtæp̚ ˌwɑɾɚ].",
+            "\"water\": the /t/ is flapped and the ending is rhotic, [ˈwɑɾɚ]."
           ],
-          "intonationAndChunking": "Tap water, please. ↘ — decisive and graceful.",
-          "keyDifference": "None; a formula answer."
+          "intonationAndChunking": "TAP water, ↘ / please. ↘ — focus on \"tap,\" the contrastive choice.",
+          "keyDifference": "Careful speech releases the /p/ and keeps a clear /t/ in water; fluent speech holds the /p/ and flaps the /t/."
         },
         "grammar": {
-          "structure": "Option noun phrase + please — same minimal answer pattern as 'Dine-in, please.'",
+          "structure": "Elliptical answer: noun phrase \"Tap water\" (for \"I'd like tap water\") + \"please.\"",
           "points": [
             {
-              "label": "点名产品，别点名价格",
-              "excerpt": "Tap water, please",
-              "explanation": "想要免费的东西时，英语的得体做法是直接说出那个免费选项的名字（tap water），而不是强调 free。说 I'd like free water 等于把「我想省钱」写在脸上——这正是本集标题的笑点。"
+              "label": "Contrastive stress in a compound noun",
+              "excerpt": "Tap water",
+              "explanation": "Compound nouns normally stress the first element, and here that stress also marks the contrast with still and sparkling."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a customer choosing tap water from a waiter's list of options with a polite smile, no text.",
-        "naturalSpeechIpa": "/tæp ˈwɔtər pliz/"
+        "imagePrompt": "Photorealistic 16:9 close-medium shot at a sunny window table: a server pours water from a simple glass carafe into a young woman's glass as she smiles and nods; a bottle of sparkling water stays unopened on the server's tray; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtæp̚ ˌwɑɾɚ pliz/"
       }
     },
     {
       "id": "08",
       "text": "Tap water it is!",
       "speaker": "服务员",
-      "ipa": "/tæp ˈwɔtər ɪt ɪz/",
+      "ipa": "/ˈtæp̚ ˌwɑɾɚrɪɾ ˈɪz/",
       "image": "rednote/live-lep078/08.webp",
       "sourcePanels": [
         13
       ],
       "focus": "Tap water it is",
       "analysis": {
-        "translation": "那就自来水啦！",
+        "translation": "那就自来水！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — he repeats his '…it is!' confirmation, now with a wink: by naming her choice so ceremoniously, he teases her about the 'free water' phrasing without ever being rude.",
+          "status": "shared",
+          "explanation": "Yes — the natural \"X it is\" confirmation formula, friendly and casual, used on both sides of the Atlantic.",
           "evidence": [
-            "The same frame as 'dine-in it is' — the episode drills the pattern twice on purpose.",
-            "The teasing lives in the delivery, not the words."
+            "\"Tap water it is\" fronts the chosen item before \"it is,\" the standard way to accept a choice.",
+            "The exclamation keeps the server's tone upbeat."
           ]
         },
         "terms": [
           {
-            "term": "…it is!",
-            "chinese": "那就……啦！（带仪式感的确认）",
-            "ipa": "/ɪt ɪz/",
-            "originalMeaning": "The confirmation stamp again — here with comic emphasis on the humblest option on the menu, which is exactly the joke.",
+            "term": "X it is",
+            "chinese": "那就……吧",
+            "ipa": "/ɪt ˈɪz/",
+            "originalMeaning": "A fixed formula for confirming someone's choice (\"Pasta it is\"); here the server confirms tap water.",
             "synonyms": [
-              "…coming right up",
-              "…it'll be"
+              "X, coming right up",
+              "X, then",
+              "You got it"
             ],
             "antonyms": [],
             "examples": [
-              "Tap water it is!",
-              "The cheap seats? — Cheap seats it is!"
+              "\"Let's do Thai tonight.\" \"Thai it is.\"",
+              "The kids voted for the beach, so the beach it is."
             ],
-            "historicalEvolution": "The inverted confirmation survives from older English; service culture keeps it as a cheerful rubber stamp."
+            "historicalEvolution": "Built on English's long-standing option to front the complement of it is for emphasis; its use as a cheerful confirmation is modern colloquial English, origin uncertain."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/tæp ˈwɔtər ɪt ɪz/",
-          "fastIpa": "/tæp ˈwɔtər ɪt ɪz/",
-          "carefulSpeakerGuide": "TAP WA-ter it IS",
+          "slowIpa": "/ˈtæp ˌwɔtɚ ɪt ˈɪz/",
+          "fastIpa": "/ˈtæp̚ ˌwɑɾɚrɪɾ ˈɪz/",
+          "carefulSpeakerGuide": "TAP wa-ter it IS!",
           "fastSpeechFeatures": [
-            "A playful stress on 'is' stretches the ceremony half a beat longer than usual."
+            "\"water it\": the /r/ links into \"it,\" [ˈwɑɾɚrɪt].",
+            "\"it is\": the /t/ flaps between vowels, [ɪɾ ˈɪz]."
           ],
-          "intonationAndChunking": "Tap water it IS! ↗ — the confirmation with a grin in it.",
-          "keyDifference": "None in sounds; the tease is pure tone."
+          "intonationAndChunking": "TAP water it IS! ↘ — one group; stress on \"tap\" and a bright final stress on \"is.\"",
+          "keyDifference": "Careful speech separates \"water\" from \"it is\"; fluent speech links the /r/ and flaps the /t/, so it runs together as one smooth unit."
         },
         "grammar": {
-          "structure": "Option (Tap water) + it is — the inverted confirmation frame, second use.",
+          "structure": "Clause with fronted complement: \"Tap water\" + subject \"it\" + verb \"is.\"",
           "points": [
             {
-              "label": "同句式复现即教学",
+              "label": "Fronted complement",
               "excerpt": "Tap water it is",
-              "explanation": "和 dine-in it is 对照着看：选项 + it is = 「就它了」。服务员在同一集里用两次，就是让你把这个确认句式一次记牢。"
+              "explanation": "The complement comes first to spotlight the choice; \"It is tap water\" would be a plain statement of fact, not a confirmation."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a waiter confirming a guest's tap water order with a barely suppressed grin, no text.",
-        "naturalSpeechIpa": "/tæp ˈwɔtər ɪt ɪz/"
+        "imagePrompt": "Photorealistic 16:9 medium shot in a bright restaurant: a smiling server sets down a glass of plain water at a window table in front of a young woman, with a playful grin; natural afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtæp̚ ˌwɑɾɚrɪɾ ˈɪz/"
       }
     },
     {
       "id": "09",
       "text": "I almost thought you came here just to drink our tap water and skip dinner.",
       "speaker": "服务员",
-      "ipa": "/aɪ ˈɔlmoʊst θɔt jə keɪm hɪr dʒəst tə drɪŋk ɑr tæp ˈwɔtər ən skɪp ˈdɪnər/",
+      "ipa": "/aɪ ˈɔlmoʊs ˈθɑtʃə ˈkeɪm hɪr ˈdʒʌs tə ˈdrɪŋk ɑr ˈtæp̚ ˌwɑɾɚrən ˈskɪp ˈdɪnɚ/",
       "image": "rednote/live-lep078/09.webp",
       "sourcePanels": [
         14,
@@ -567,147 +713,203 @@
       ],
       "focus": "skip dinner",
       "analysis": {
-        "translation": "我差点以为你来这儿就是为了喝我们的自来水、连饭都不吃的。",
+        "translation": "我还差点以为你就是来喝我们的自来水、晚饭都不打算吃呢。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'I almost thought you came here just to…' is playful American teasing: a mock accusation so exaggerated it can only be a joke, capped by 'skip dinner'.",
+          "status": "not_american",
+          "explanation": "No — clear in meaning, but \"I almost thought\" is an awkward hedge. An American server teasing a customer would say \"For a second there, I thought you just came in for the free water!\"",
           "evidence": [
-            "'Skip' a meal is the everyday verb for deliberately missing it.",
-            "The mock-suspicion frame ('I almost thought…') is a standard friendly rib in US service banter."
+            "\"I almost thought\" hedges a thought that either happened or didn't; Americans say \"For a second I thought\" or \"I was starting to think.\"",
+            "\"skip dinner\" is a natural collocation for not eating a meal.",
+            "\"just to drink our tap water\" is fine, though \"just for the free water\" states the tease more naturally.",
+            "Natural version: \"For a second there, I thought you came in just for the free water and were skipping dinner!\""
           ]
         },
         "terms": [
           {
             "term": "skip dinner",
-            "chinese": "不吃晚饭；跳过正餐",
-            "ipa": "/skɪp ˈdɪnər/",
-            "originalMeaning": "'Skip' = deliberately omit something scheduled: skip dinner, skip class, skip the meeting. Here it's the absurd conclusion of his joke — she came only for free water.",
+            "chinese": "不吃晚饭",
+            "ipa": "/ˈskɪp ˈdɪnɚ/",
+            "originalMeaning": "To not eat a meal you would normally have; here the server jokes that the customer might not order food.",
             "synonyms": [
-              "miss dinner",
-              "go without dinner"
+              "go without dinner",
+              "miss dinner"
             ],
             "antonyms": [
               "have dinner",
-              "sit down to dinner"
+              "eat dinner"
             ],
             "examples": [
-              "I almost thought you came here just to skip dinner.",
-              "Don't skip breakfast before the exam."
+              "I skipped lunch today, so I'm starving.",
+              "Don't skip breakfast before a long drive."
             ],
-            "historicalEvolution": "'Skip' (Old Norse skopa, 'run, leap') moved from leaping over to leaving out — you 'jump over' the event."
+            "historicalEvolution": "Skip meaning 'leap' dates from Middle English; the sense 'pass over, omit' developed by the 1500s and now covers meals, classes, and steps."
           },
           {
-            "term": "almost thought",
-            "chinese": "差点以为；还以为",
-            "ipa": "/ˈɔlmoʊst θɔt/",
-            "originalMeaning": "'I almost thought X' introduces a suspicion the speaker doesn't really hold — a teasing device that lets you say the outrageous thing safely.",
+            "term": "for a second (there)",
+            "chinese": "有那么一瞬间",
+            "ipa": "/fɚ ə ˈsɛkənd ðɛr/",
+            "originalMeaning": "Briefly, for a moment; the natural American way to introduce a mistaken thought, replacing \"I almost thought.\"",
             "synonyms": [
-              "for a second I thought",
-              "I was starting to think"
+              "for a moment",
+              "for a minute"
             ],
             "antonyms": [
-              "I knew all along"
+              "all along"
             ],
             "examples": [
-              "I almost thought you came here just to drink our tap water.",
-              "For a second I thought you'd forgotten."
+              "For a second there, I thought I'd lost my keys.",
+              "She looked so serious that for a second I believed her."
             ],
-            "historicalEvolution": "'Almost' as a hedge before mental verbs ('almost forgot', 'almost thought') is a modern conversational softener."
+            "historicalEvolution": "Second as a unit of time comes via Medieval Latin secunda minuta; the hedging phrase for a second is ordinary modern spoken usage."
+          },
+          {
+            "term": "just to",
+            "chinese": "只是为了",
+            "ipa": "/ˈdʒʌst tu/",
+            "originalMeaning": "Only for the purpose of; here it suggests the customer's sole reason for coming was the water.",
+            "synonyms": [
+              "only to",
+              "simply to"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He drove all the way over just to return my charger.",
+              "I called just to say happy birthday."
+            ],
+            "historicalEvolution": "Just in the sense 'merely, only' developed in the 1600s–1700s from its earlier sense 'exactly.'"
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ ˈɔlmoʊst θɔt ju keɪm hɪr dʒʌst tu drɪŋk aʊər tæp ˈwɔtər ænd skɪp ˈdɪnər/",
-          "fastIpa": "/aɪ ˈɔlmoʊst θɔt jə keɪm hɪr dʒəst tə drɪŋk ɑr tæp ˈwɔtər ən skɪp ˈdɪnər/",
-          "carefulSpeakerGuide": "I AL-most THOUGHT you came here just to DRINK our TAP WA-ter and SKIP DIN-ner",
+          "slowIpa": "/aɪ ˈɔlmoʊst ˈθɔt ju ˈkeɪm hɪr ˈdʒʌst tə ˈdrɪŋk ˈaʊr ˈtæp ˌwɔtɚ ənd ˈskɪp ˈdɪnɚ/",
+          "fastIpa": "/aɪ ˈɔlmoʊs ˈθɑtʃə ˈkeɪm hɪr ˈdʒʌs tə ˈdrɪŋk ɑr ˈtæp̚ ˌwɑɾɚrən ˈskɪp ˈdɪnɚ/",
+          "carefulSpeakerGuide": "I AL-most THOUGHT / you CAME here JUST to DRINK our TAP wa-ter / and SKIP DIN-ner.",
           "fastSpeechFeatures": [
-            "'you' and 'just to' shrink to /jə/ and /dʒəst tə/; 'and' fades to /ən/ before 'skip'."
+            "\"almost thought\": the /t/ of almost drops before /θ/, [ˈɔlmoʊs ˈθɑt].",
+            "\"thought you\": /t/ + /j/ merge into [tʃ], [ˈθɑtʃə].",
+            "\"just to\": the two /t/ sounds merge into one, [ˈdʒʌs tə].",
+            "\"our\": reduced to [ɑr].",
+            "\"water and\": linking /r/ and weak \"and,\" [ˈwɑɾɚrən]."
           ],
-          "intonationAndChunking": "I almost thought / you came here just to drink our tap water / and skip dinner. ↘ — the joke builds in three beats to the absurd conclusion.",
-          "keyDifference": "Fluent teasing compresses the connective words; careful speech would make the joke sound like an accusation."
+          "intonationAndChunking": "I ALmost THOUGHT ↗ / you came here JUST to drink our TAP water ↗ / and SKIP DINner. ↘ — teasing tone; focus on \"just\" and \"skip dinner.\"",
+          "keyDifference": "Careful speech keeps every /t/ and a full \"and\"; fluent speech merges \"thought you\" into [θɑtʃə], drops the /t/ in almost and just, and reduces \"and\" to [ən]."
         },
         "grammar": {
-          "structure": "I almost thought + clause (you came here just to drink… and skip dinner) — two coordinated purpose infinitives (drink / skip).",
+          "structure": "Main clause \"I almost thought\" + object clause (zero \"that\") \"you came here\" + purpose infinitive \"just to drink our tap water and skip dinner,\" with two coordinated verbs sharing \"to.\"",
           "points": [
             {
-              "label": "came here just to… 的调侃",
-              "excerpt": "you came here just to drink",
-              "explanation": "「你来这儿就为了……」用 came here just to + 动词，just 把目的缩到最小、显得可笑。这是美式玩笑的常用句式，语气全靠夸张，真指责不会这么说。"
+              "label": "Zero \"that\" in an object clause",
+              "excerpt": "thought you came here",
+              "explanation": "That is routinely omitted after think in speech; \"thought that you came\" is correct but more formal."
+            },
+            {
+              "label": "Infinitive of purpose",
+              "excerpt": "just to drink our tap water",
+              "explanation": "To + verb gives the reason for coming, and \"just\" restricts it to that one purpose; \"in order to\" would sound too formal."
+            },
+            {
+              "label": "Coordinated infinitives sharing \"to\"",
+              "excerpt": "drink our tap water and skip dinner",
+              "explanation": "\"Skip\" is understood as \"to skip\"; repeating \"to\" is unnecessary when both verbs belong to one purpose."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a waiter teasing a guest with a mock-serious expression, pretending to suspect she came only for free water, no text.",
-        "naturalSpeechIpa": "/aɪ ˈɔlmoʊst θɔt jə keɪm hɪr dʒəst tə drɪŋk ɑr tæp ˈwɔtər ən skɪp ˈdɪnər/"
+        "imagePrompt": "Photorealistic 16:9 medium shot at a window table in a casual restaurant: a grinning server leans in with a teasing look, holding a notepad, while a young woman holding only a glass of water laughs in embarrassment; warm natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈɔlmoʊs ˈθɑtʃə ˈkeɪm hɪr ˈdʒʌs tə ˈdrɪŋk ɑr ˈtæp̚ ˌwɑɾɚrən ˈskɪp ˈdɪnɚ/"
       }
     },
     {
       "id": "10",
       "text": "No no! I really want dinner!",
       "speaker": "顾客",
-      "ipa": "/noʊ noʊ aɪ ˈrɪli wɑnt ˈdɪnər/",
+      "ipa": "/noʊ ˈnoʊ aɪ ˈrili ˈwɑn ˈdɪnɚ/",
       "image": "rednote/live-lep078/10.webp",
       "sourcePanels": [
         17
       ],
       "focus": "really want dinner",
       "analysis": {
-        "translation": "不是不是！我真的要点餐的！",
+        "translation": "不不不！我是真的要吃晚饭！",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "Yes — the doubled 'No no!' plus a stressed 'really' is the universal flustered denial; she protests the joke a little too hard, which is the comedy.",
+          "status": "not_american",
+          "explanation": "No — understandable, but \"I really want dinner\" sounds like a craving rather than a reassurance that she's ordering. An American would say \"No, no! I'm definitely eating!\" or \"I'm totally ordering dinner!\"",
           "evidence": [
-            "Doubled negation for protest ('No no, that's not what I meant') is everyday English.",
-            "'I really want dinner' insists on the meal as proof of good faith."
+            "\"I really want dinner\" expresses desire; the situation calls for a statement of intent, like \"I'm definitely having dinner.\"",
+            "\"No no!\" as a quick double denial is natural; in writing it takes a comma, \"No, no!\"",
+            "\"I'm here for dinner!\" also fits the server's joke naturally."
           ]
         },
         "terms": [
           {
-            "term": "no no",
-            "chinese": "不是不是（慌忙否认）",
-            "ipa": "/noʊ noʊ/",
-            "originalMeaning": "The doubled 'no' denies a misunderstanding, not a fact: 'you've got me wrong'. Softer and more flustered than a single firm 'No.'",
+            "term": "No, no!",
+            "chinese": "不不不！",
+            "ipa": "/ˈnoʊ ˈnoʊ/",
+            "originalMeaning": "A quick, emphatic denial used to correct a misunderstanding; here the customer rejects the server's teasing guess.",
             "synonyms": [
-              "no, no, no",
-              "that's not it"
+              "Not at all!",
+              "No way!"
             ],
             "antonyms": [
-              "yes yes (eager agreement)"
+              "Yes, exactly.",
+              "You got me."
             ],
             "examples": [
-              "No no! I really want dinner!",
-              "No no, let me explain."
+              "\"Am I bothering you?\" \"No, no, come on in.\"",
+              "No, no, I didn't mean it like that."
             ],
-            "historicalEvolution": "Reduplication for urgency is as old as speech; English uses it for protests, warnings ('no no no, don't touch') and reassurance alike."
+            "historicalEvolution": "Repeating no for emphasis is long-standing in spoken English; it signals eagerness to correct rather than rudeness."
+          },
+          {
+            "term": "be here for (something)",
+            "chinese": "是为了……来的",
+            "ipa": "/bi ˈhɪr fɔr/",
+            "originalMeaning": "To have come in order to get or do something; the natural American way to make the customer's point (\"I'm here for dinner\").",
+            "synonyms": [
+              "have come for",
+              "be here to"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'm here for the 3 o'clock appointment.",
+              "Honestly, I'm just here for the snacks."
+            ],
+            "historicalEvolution": "A transparent combination of be here and purposive for; its jokey use (\"I'm just here for the food\") is recent colloquial usage."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/noʊ noʊ aɪ ˈrɪli wɑnt ˈdɪnər/",
-          "fastIpa": "/noʊ noʊ aɪ ˈrɪli wɑnt ˈdɪnər/",
-          "carefulSpeakerGuide": "NO no / I REAL-ly WANT DIN-ner",
+          "slowIpa": "/ˈnoʊ ˈnoʊ | aɪ ˈrili ˈwɑnt ˈdɪnɚ/",
+          "fastIpa": "/noʊ ˈnoʊ aɪ ˈrili ˈwɑn ˈdɪnɚ/",
+          "carefulSpeakerGuide": "NO NO! / I REAL-ly WANT DIN-ner!",
           "fastSpeechFeatures": [
-            "The two 'no's tumble out fast; 'really' stretches with sincerity."
+            "\"want dinner\": the /t/ drops between /n/ and /d/, [ˈwɑn ˈdɪnɚ].",
+            "\"No no\": the first \"no\" is lighter, the second carries the stress, [noʊ ˈnoʊ]."
           ],
-          "intonationAndChunking": "No no! ↗ / I really want DINNER! ↗ — flustered, rising protests.",
-          "keyDifference": "None — protest speech is fully articulated."
+          "intonationAndChunking": "No NO! ↘ / I REALly want DINner! ↘ — urgent and emphatic; focus on \"really\" and \"dinner.\"",
+          "keyDifference": "Careful speech pronounces the /t/ in \"want\"; fluent speech drops it so \"want dinner\" sounds like [wɑn dɪnɚ]."
         },
         "grammar": {
-          "structure": "Doubled interjection (No no!) + emphatic statement (I really want dinner).",
+          "structure": "Repeated interjection \"No no!\" + simple present clause: subject \"I\" + intensifier \"really\" + verb \"want\" + object \"dinner.\"",
           "points": [
             {
-              "label": "really 的位置与重读",
-              "excerpt": "really want dinner",
-              "explanation": "really 放在动词前加强真实性：I really want… / I really didn't know…。重读 really 就是「我真的……」，是辩解时的标配。"
+              "label": "Intensifying adverb before the verb",
+              "excerpt": "I really want",
+              "explanation": "Really before the verb adds emphasis to the desire; the result states a wish, whereas \"I'm really having dinner\" or \"I'm definitely eating\" would state an intention."
+            },
+            {
+              "label": "Zero article with meal nouns",
+              "excerpt": "want dinner",
+              "explanation": "Meal names like dinner and lunch usually take no article in general reference; \"a dinner\" would suggest a particular event or a formal meal."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a flustered customer waving both hands at a restaurant table, protesting that she really did come to eat dinner, no text.",
-        "naturalSpeechIpa": "/noʊ noʊ aɪ ˈrɪli wɑnt ˈdɪnər/"
+        "imagePrompt": "Photorealistic 16:9 medium shot at a window table in a casual restaurant: a young woman waves both hands and laughs, eagerly opening the menu, while a server with a notepad smiles at her reaction; warm natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/noʊ ˈnoʊ aɪ ˈrili ˈwɑn ˈdɪnɚ/"
       }
     },
     {
       "id": "11",
       "text": "I will have a Caesar salad.",
       "speaker": "顾客",
-      "ipa": "/aɪl hæv ə ˈsizər ˈsæləd/",
+      "ipa": "/aɪ wəl ˈhæv ə ˌsizɚ ˈsæləd/",
       "image": "rednote/live-lep078/11.webp",
       "sourcePanels": [
         19
@@ -716,70 +918,77 @@
       "analysis": {
         "translation": "我要一份凯撒沙拉。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'I'll have…' is the classic American ordering formula. The full, uncontracted 'I will have' in the caption is grammatically fine but sounds slightly stiff aloud; natives almost always contract it to 'I'll have'.",
+          "status": "shared",
+          "explanation": "Yes — \"I'll have ...\" is the standard ordering formula, but the uncontracted \"I will\" sounds stiff or emphatic in speech. Americans say \"I'll have the Caesar salad\" (or \"I'll get the Caesar\").",
           "evidence": [
-            "'I'll have the Caesar salad' is heard at every American table.",
-            "'Have' for ordering food (not 'want' or 'need') is the polite default."
+            "\"I will have\" spelled out is grammatical but sounds deliberate; ordering normally uses \"I'll.\"",
+            "\"have\" in the sense 'order, eat' is the usual restaurant verb.",
+            "When ordering a menu item, \"the Caesar salad\" is more typical than \"a Caesar salad.\""
           ]
         },
         "terms": [
           {
-            "term": "Caesar salad",
-            "chinese": "凯撒沙拉",
-            "ipa": "/ˈsizər ˈsæləd/",
-            "originalMeaning": "Romaine lettuce with a garlicky anchovy-parmesan dressing, croutons and shaved parmesan — invented in Tijuana in 1924 by Caesar Cardini, not by Julius Caesar, despite the name.",
+            "term": "I'll have (the) ...",
+            "chinese": "我要……（点餐）",
+            "ipa": "/aɪl ˈhæv/",
+            "originalMeaning": "The standard formula for ordering food or drink; here the customer orders a salad.",
             "synonyms": [
-              "a Caesar (short form)"
+              "I'll get ...",
+              "Can I get ...?",
+              "I'd like ..."
             ],
             "antonyms": [],
             "examples": [
-              "I'll have a Caesar salad.",
-              "A chicken Caesar is the safe lunch order."
+              "I'll have the salmon and a side of fries.",
+              "I'll have what she's having."
             ],
-            "historicalEvolution": "Named for restaurateur Caesar Cardini (1924); the pronunciation follows the Italian-American 'SEE-zer', not the Latin 'KAI-sar'."
+            "historicalEvolution": "Have meaning 'eat or drink' has been in use since at least the 1500s; the contracted ordering formula is modern conversational English."
           },
           {
-            "term": "I'll have…",
-            "chinese": "我要来一份……（点单句式）",
-            "ipa": "/aɪl hæv/",
-            "originalMeaning": "The ordering formula: 'have' here means 'be served and eat/drink'. Softer than 'I want' and more decisive than 'I'd like' — the default at American tables.",
+            "term": "Caesar salad",
+            "chinese": "凯撒沙拉",
+            "ipa": "/ˌsizɚ ˈsæləd/",
+            "originalMeaning": "A salad of romaine lettuce, croutons, Parmesan, and a creamy garlic-anchovy dressing; here it is the customer's order.",
             "synonyms": [
-              "I'd like… (gentler)",
-              "I'll take…",
-              "I'll go with… (casual)"
+              "Caesar"
             ],
             "antonyms": [],
             "examples": [
-              "I'll have a Caesar salad.",
-              "I'll have the soup, please."
+              "I'll get a Caesar with grilled chicken on top.",
+              "The Caesar salad here comes with homemade croutons."
             ],
-            "historicalEvolution": "'Have' for consuming food is medieval; the future-form ordering use ('I'll have…') standardized with restaurant culture."
+            "historicalEvolution": "Usually credited to restaurateur Caesar Cardini in Tijuana, Mexico, in the 1920s; it is named after him, not Julius Caesar, though details of its invention are disputed."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ wɪl hæv ə ˈsizər ˈsæləd/",
-          "fastIpa": "/aɪl hæv ə ˈsizər ˈsæləd/",
-          "carefulSpeakerGuide": "I'll HAVE a CAE-sar SAL-ad",
+          "slowIpa": "/aɪ ˈwɪl ˈhæv ə ˈsizɚ ˈsæləd/",
+          "fastIpa": "/aɪ wəl ˈhæv ə ˌsizɚ ˈsæləd/",
+          "carefulSpeakerGuide": "I WILL HAVE / a CAE-sar SAL-ad.",
           "fastSpeechFeatures": [
-            "'I will' contracts to 'I'll' — the natural spoken form of this order.",
-            "'Caesar' is two syllables, SEE-zer."
+            "\"will\": unless stressed for emphasis, it weakens to [wəl]; most speakers would contract to \"I'll\" [aɪl].",
+            "\"have a\": links into one unit, [ˈhævə].",
+            "\"Caesar\": rhotic ending, [ˈsizɚ]."
           ],
-          "intonationAndChunking": "I'll have a Caesar salad. ↘ — a clean, decisive order.",
-          "keyDifference": "Careful reading keeps 'I will' separate (as captioned); real fluent speech contracts it to 'I'll'."
+          "intonationAndChunking": "I'll HAVE / a Caesar SALad. ↘ — statement fall; focus on \"Caesar salad.\"",
+          "keyDifference": "Careful speech says \"I will\" with a full vowel, which sounds formal; fluent speech weakens it or contracts it to \"I'll.\""
         },
         "grammar": {
-          "structure": "I will have + a + dish — future form used as a present decision at the table.",
+          "structure": "Simple future clause: subject \"I\" + modal \"will\" + verb \"have\" + object \"a Caesar salad.\"",
           "points": [
             {
-              "label": "点单的 have 与缩读",
-              "excerpt": "have a Caesar salad",
-              "explanation": "点单说 I'll have + 菜名：have 在这里是「吃、喝」的意思。字幕写全 I will have 不算错，但真人说话几乎都缩成 I'll have——照字幕全读会显得在念课文。"
+              "label": "Will for a decision made at the moment",
+              "excerpt": "I will have",
+              "explanation": "Will expresses a choice made while speaking, which is why it is used for ordering; in speech it is contracted to \"I'll,\" and the full form sounds emphatic."
+            },
+            {
+              "label": "Article with a menu item",
+              "excerpt": "a Caesar salad",
+              "explanation": "\"A\" treats it as one serving; \"the Caesar salad\" points to the specific item on this menu and is what most diners say."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a customer decisively ordering a Caesar salad from her waiter at a restaurant table, no text.",
-        "naturalSpeechIpa": "/aɪl hæv ə ˈsizər ˈsæləd/"
+        "imagePrompt": "Photorealistic 16:9 medium shot at a window table in a casual American restaurant: a young woman points at a menu item as a server writes on a notepad; natural daylight from the window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ wəl ˈhæv ə ˌsizɚ ˈsæləd/"
       }
     },
     {
@@ -787,471 +996,523 @@
       "text": "And can I have the dressing on the side?",
       "speaker": "顾客",
       "sourceText": "And can I have the sauce... separately?",
-      "ipa": "/ən kən aɪ hæv ðə ˈdrɛsɪŋ ɑn ðə saɪd/",
+      "ipa": "/ən kənaɪ hæv ðə ˈdrɛsɪŋ ɑn ðə ˈsaɪd/",
       "image": "rednote/live-lep078/12.webp",
       "sourcePanels": [
         20
       ],
       "focus": "dressing on the side",
       "analysis": {
-        "translation": "还有，沙拉酱能分开放吗？",
+        "translation": "还有，酱汁能单独放一边吗？",
         "americanEnglish": {
           "status": "american",
-          "explanation": "No — not her original phrasing: 'the sauce... separately' is understandable but not what Americans say. Salad sauce is 'dressing', and the fixed restaurant phrase for 'in a separate little dish' is 'on the side' — exactly the correction the waiter makes next. This card teaches the corrected sentence.",
+          "explanation": "Yes — exactly how Americans ask for salad dressing served separately; \"dressing on the side\" is a staple of American ordering. It replaces the learner's \"the sauce separately,\" which uses the wrong word for salad and an unidiomatic adverb.",
           "evidence": [
-            "Every US menu and server uses 'dressing on the side' — it's practically one word.",
-            "'Separately' is the logical adverb a learner reaches for; English instead names the position: on the side."
+            "\"dressing,\" not \"sauce,\" is the word for what goes on salad.",
+            "\"on the side\" is the fixed restaurant phrase for served separately; \"separately\" is understood but not what diners say.",
+            "Requesting \"dressing on the side\" is a characteristic American diner habit, though the phrase is understood elsewhere.",
+            "\"And can I have\" chains the request naturally onto the order."
           ]
         },
         "terms": [
           {
-            "term": "dressing on the side",
-            "chinese": "酱料分开放；另碟装酱",
-            "ipa": "/ˈdrɛsɪŋ ɑn ðə saɪd/",
-            "originalMeaning": "The complete order instruction: salad dressing served in a small separate dish so you add it yourself. 'On the side' works for any sauce or accompaniment.",
+            "term": "on the side",
+            "chinese": "单独放一边",
+            "ipa": "/ɑn ðə ˈsaɪd/",
+            "originalMeaning": "Served separately in its own dish rather than mixed in or poured on; here it describes the salad dressing.",
             "synonyms": [
-              "sauce on the side",
-              "dressing separate (understood, less idiomatic)"
+              "separately",
+              "in a separate dish"
             ],
             "antonyms": [
-              "dressing on top",
-              "already mixed in"
+              "mixed in",
+              "tossed in",
+              "poured on top"
             ],
             "examples": [
-              "Can I have the dressing on the side?",
-              "Fries with the sauce on the side, please."
+              "Can I get the gravy on the side?",
+              "I always ask for sour cream on the side."
             ],
-            "historicalEvolution": "'Dressing' for salad sauce (from 'dressing' a dish = preparing it) is 19th century; 'on the side' as a service phrase grew with American diner culture."
+            "historicalEvolution": "Side for a side dish dates to the late 19th century; on the side for condiments served separately became a common American ordering phrase in the 20th century. (A separate sense, 'as an extra job,' also exists.)"
           },
           {
             "term": "dressing",
-            "chinese": "沙拉酱；调味汁",
+            "chinese": "沙拉酱",
             "ipa": "/ˈdrɛsɪŋ/",
-            "originalMeaning": "The seasoned sauce for a salad — ranch, Caesar, vinaigrette are all 'dressings'. Not the generic word 'sauce', which in salads sounds like something hot from a pan.",
+            "originalMeaning": "A sauce for salads, such as ranch, vinaigrette, or Caesar; here it is what the customer wants served separately.",
             "synonyms": [
               "salad dressing",
-              "vinaigrette (oil-based type)"
+              "vinaigrette"
             ],
             "antonyms": [],
             "examples": [
-              "What dressings do you have?",
-              "Ranch dressing on the side."
+              "What kind of dressing would you like—ranch or balsamic?",
+              "This dressing is way too salty."
             ],
-            "historicalEvolution": "From 'dress' in its old kitchen sense 'prepare, season' (the same root as 'dress a chicken'); the salad sense is American-standard."
+            "historicalEvolution": "From dress in the sense 'prepare (food),' attested since late Middle English; dressing for a salad sauce dates from the 19th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ænd kæn aɪ hæv ðə ˈdrɛsɪŋ ɑn ðə saɪd/",
-          "fastIpa": "/ən kən aɪ hæv ðə ˈdrɛsɪŋ ɑn ðə saɪd/",
-          "carefulSpeakerGuide": "And can I HAVE the DRESS-ing on the SIDE",
+          "slowIpa": "/ænd kæn aɪ ˈhæv ðə ˈdrɛsɪŋ ɑn ðə ˈsaɪd/",
+          "fastIpa": "/ən kənaɪ hæv ðə ˈdrɛsɪŋ ɑn ðə ˈsaɪd/",
+          "carefulSpeakerGuide": "And can I HAVE / the DRESS-ing / on the SIDE?",
           "fastSpeechFeatures": [
-            "'And can' compresses to /ən kən/; the fixed phrase 'on the side' runs as one unit."
+            "\"And\": reduced to [ən].",
+            "\"can I\": weak [kən] linked into \"I,\" [kənaɪ].",
+            "\"dressing on\": the /ŋ/ links into \"on,\" [ˈdrɛsɪŋɑn]."
           ],
-          "intonationAndChunking": "And can I have the dressing / on the side? ↗ — the request rises politely on the key phrase.",
-          "keyDifference": "Fluent speech shrinks the question frame; 'dressing on the side' is pronounced as one inseparable chunk."
+          "intonationAndChunking": "And can I have the DRESSing / on the SIDE? ↗ — polite yes/no rise; focus on \"side.\"",
+          "keyDifference": "Careful speech gives \"and\" and \"can\" full vowels; fluent speech reduces them so the stresses fall only on \"dressing\" and \"side.\""
         },
         "grammar": {
-          "structure": "And + can I have + the dressing + on the side (position phrase) — the corrected form of her 'sauce... separately'.",
+          "structure": "Additive conjunction \"And\" + yes/no request: modal \"can\" + subject \"I\" + verb \"have\" + object \"the dressing\" + prepositional phrase \"on the side\" describing how it is served.",
           "points": [
             {
-              "label": "on the side 替代 separately",
-              "excerpt": "dressing on the side",
-              "explanation": "「分开装」在餐厅英语里不说 separately，而说 on the side：酱、配菜、酱汁都能 on the side。这是固定搭配，背整个短语，不要逐词翻译。"
+              "label": "Object + prepositional complement",
+              "excerpt": "have the dressing on the side",
+              "explanation": "The prepositional phrase states the condition the object should be in when it arrives; it attaches to the whole request, not just to \"dressing.\""
             },
             {
-              "label": "sauce 与 dressing 的分工",
-              "excerpt": "the dressing",
-              "explanation": "沙拉的汁叫 dressing（ranch、Caesar、vinaigrette），sauce 多指热的、浇在菜上的酱汁（tomato sauce、BBQ sauce）。点沙拉说 sauce 会被服务员自动「翻译」成 dressing。"
+              "label": "Sentence-initial \"And\"",
+              "excerpt": "And can I have",
+              "explanation": "Starting with and links the request to the previous order, signaling an add-on; it is normal in speech."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a customer asking for her salad dressing in a small separate dish on the side, no text.",
-        "naturalSpeechIpa": "/ən kən aɪ hæv ðə ˈdrɛsɪŋ ɑn ðə saɪd/"
+        "imagePrompt": "Photorealistic 16:9 close-medium shot at a restaurant table: a Caesar salad in a white bowl with a small separate ramekin of creamy dressing beside it, as a customer's hand reaches for a fork; soft natural window light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ən kənaɪ hæv ðə ˈdrɛsɪŋ ɑn ðə ˈsaɪd/"
       }
     },
     {
       "id": "13",
       "text": "Got it, dressing on the side.",
       "speaker": "服务员",
-      "ipa": "/ɡɑt ɪt ˈdrɛsɪŋ ɑn ðə saɪd/",
+      "ipa": "/ˈɡɑɾɪt ˈdrɛsɪŋɑn ðə ˈsaɪd/",
       "image": "rednote/live-lep078/13.webp",
       "sourcePanels": [
         22
       ],
       "focus": "dressing on the side",
       "analysis": {
-        "translation": "好的，沙拉酱分开放。",
+        "translation": "好的，酱汁单独放。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the server repeats her order back in the corrected words ('dressing on the side'), which is both good service and the episode's teaching device: the learner hears her own request translated.",
+          "status": "shared",
+          "explanation": "Yes — the natural way a server reads back a special request: \"Got it\" plus the key phrase.",
           "evidence": [
-            "Repeating the order back is standard US server practice — and the safest way to catch errors.",
-            "His version silently replaces both of her words (sauce, separately) with the fixed phrase."
+            "\"Got it\" acknowledges the request casually.",
+            "Repeating \"dressing on the side\" as a fragment is standard read-back practice in restaurants."
           ]
         },
         "terms": [
           {
-            "term": "got it",
-            "chinese": "明白了；记下了",
-            "ipa": "/ɡɑt ɪt/",
-            "originalMeaning": "In order-taking, 'Got it' means 'recorded and understood' — the server's receipt before writing the order down.",
+            "term": "dressing on the side",
+            "chinese": "沙拉酱单独放",
+            "ipa": "/ˈdrɛsɪŋ ɑn ðə ˈsaɪd/",
+            "originalMeaning": "A common restaurant request to serve salad dressing in a separate container so the diner controls how much to use; here the server confirms it.",
             "synonyms": [
-              "noted",
-              "you got it (granting form)"
+              "dressing separately"
             ],
             "antonyms": [
-              "come again? (didn't catch it)"
+              "dressing tossed in",
+              "pre-dressed salad"
             ],
             "examples": [
-              "Got it, dressing on the side.",
-              "One Caesar, dressing on the side. Got it."
+              "She orders every salad with dressing on the side.",
+              "Do you want the dressing on the side or mixed in?"
             ],
-            "historicalEvolution": "'Get' as mental grasp (19th century) plus the past-tense receipt: the information has already landed."
+            "historicalEvolution": "A fixed ordering phrase in American restaurants from the later 20th century, associated with diners watching calories."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɡɑt ɪt ˈdrɛsɪŋ ɑn ðə saɪd/",
-          "fastIpa": "/ɡɑt ɪt ˈdrɛsɪŋ ɑn ðə saɪd/",
-          "carefulSpeakerGuide": "GOT it / DRESS-ing on the SIDE",
+          "slowIpa": "/ˈɡɑt ɪt | ˈdrɛsɪŋ ɑn ðə ˈsaɪd/",
+          "fastIpa": "/ˈɡɑɾɪt ˈdrɛsɪŋɑn ðə ˈsaɪd/",
+          "carefulSpeakerGuide": "GOT it, / DRESS-ing on the SIDE.",
           "fastSpeechFeatures": [
-            "The order phrase is repeated at full clarity — he's writing it down as he speaks."
+            "\"Got it\": flapped /t/, [ˈɡɑɾɪt].",
+            "\"dressing on\": the /ŋ/ links into the vowel of \"on.\""
           ],
-          "intonationAndChunking": "Got it, / dressing on the side. ↘ — receipt, then the order echoed verbatim.",
-          "keyDifference": "None — order read-backs are careful speech by design."
+          "intonationAndChunking": "GOT it, ↘ / DRESSing on the SIDE. ↘ — a confirming fall; focus on \"side.\"",
+          "keyDifference": "Careful speech separates the words; fluent speech flaps \"got it\" and links \"dressing on.\""
         },
         "grammar": {
-          "structure": "Got it + noun phrase (the corrected order) — an echo confirmation, verb phrase ellipted.",
+          "structure": "Ellipted acknowledgment \"Got it\" + verbless read-back noun phrase \"dressing on the side.\"",
           "points": [
             {
-              "label": "复述确认订单",
+              "label": "Ellipsis of the subject",
+              "excerpt": "Got it",
+              "explanation": "\"I've\" is omitted, normal in quick acknowledgments."
+            },
+            {
+              "label": "Verbless read-back",
               "excerpt": "dressing on the side",
-              "explanation": "服务员复述时用的是纠正后的说法——这就是「意会纠正」：不打断、不说教，把正确表达原样说回去。学习者要竖起耳朵听复述版，那才是能直接偷走的句子。"
+              "explanation": "The server repeats only the key content to confirm the order; adding a verb (\"You want the dressing on the side\") would be slower and unnecessary."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a waiter writing an order on a notepad, repeating the salad order back to his guest, no text.",
-        "naturalSpeechIpa": "/ɡɑt ɪt ˈdrɛsɪŋ ɑn ðə saɪd/"
+        "imagePrompt": "Photorealistic 16:9 medium shot in a bright restaurant: a server writes on a small notepad and nods to a seated young woman at a window table; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡɑɾɪt ˈdrɛsɪŋɑn ðə ˈsaɪd/"
       }
     },
     {
       "id": "14",
       "text": "Many internationals mix this up.",
       "speaker": "服务员",
-      "ipa": "/ˈmɛni ˌɪntərˈnæʃənəlz mɪks ðɪs ʌp/",
+      "ipa": "/ˈmɛni ˌɪnɚˈnæʃnəlz ˈmɪks ðɪˈsʌp/",
       "image": "rednote/live-lep078/14.webp",
       "sourcePanels": [
         23
       ],
       "focus": "mix this up",
       "analysis": {
-        "translation": "很多外国人都会把这个搞混。",
+        "translation": "很多外国人都会搞混这个。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'mix up' is the everyday American phrasal verb for confusing two things, and 'internationals' is campus-and-city shorthand for international students and visitors.",
+          "status": "not_american",
+          "explanation": "No — \"internationals\" as a plural noun for foreigners is niche jargon (campus and church programs) and sounds odd from a server. Natural: \"A lot of people from overseas mix that up\" or \"Lots of international visitors mix that up.\"",
           "evidence": [
-            "'Mix this up' (confuse X with Y) is heard constantly: 'I always mix up their names.'",
-            "The kind framing — everyone does it — softens the correction."
+            "\"internationals\" is used mainly in campus or ministry settings; in everyday speech Americans say \"international students,\" \"people from abroad,\" or \"visitors.\"",
+            "\"Many\" is correct but slightly formal in speech; \"a lot of\" is more conversational.",
+            "\"mix this up\" is natural, though \"mix that up\" fits better when referring back to what was just said."
           ]
         },
         "terms": [
           {
             "term": "mix up",
-            "chinese": "搞混；弄混",
-            "ipa": "/mɪks ʌp/",
-            "originalMeaning": "To confuse one thing with another: mix up names, dates, words. The particle 'up' adds the sense of things getting tangled.",
+            "chinese": "弄混；搞混",
+            "ipa": "/ˌmɪks ˈʌp/",
+            "originalMeaning": "To confuse one thing with another or get something wrong; here it refers to using the wrong phrases when ordering. Literally, to stir things together.",
             "synonyms": [
               "confuse",
-              "get mixed up (state form)",
-              "mess up (a different mistake: spoil)"
+              "get wrong",
+              "get mixed up"
             ],
             "antonyms": [
-              "keep straight",
-              "tell apart"
+              "tell apart",
+              "get right"
             ],
             "examples": [
-              "Many internationals mix this up.",
-              "I always mix up 'desert' and 'dessert'."
+              "I always mix up the twins' names.",
+              "Sorry, I mixed up the dates—the party is next Saturday."
             ],
-            "historicalEvolution": "'Mix' (Old English miscian) plus completive 'up'; the confusion sense is a natural extension of physical tangling."
+            "historicalEvolution": "Mix up in the literal sense 'mix thoroughly' dates from the 1600s; the sense 'confuse' is attested from the 19th century, and the noun mix-up followed."
+          },
+          {
+            "term": "people from abroad",
+            "chinese": "外国人；来自国外的人",
+            "ipa": "/ˈpipəl frəm əˈbrɔd/",
+            "originalMeaning": "People from other countries; a natural replacement for the uncommon noun \"internationals.\"",
+            "synonyms": [
+              "people from overseas",
+              "international visitors",
+              "foreigners"
+            ],
+            "antonyms": [
+              "locals"
+            ],
+            "examples": [
+              "A lot of people from abroad are surprised by how big the portions are here.",
+              "The tour is popular with visitors from overseas."
+            ],
+            "historicalEvolution": "Abroad, originally 'widely, out of doors' in Middle English, came to mean 'in or to foreign countries' by the 1500s. Plain foreigners can sound blunt, so softer phrasing is often preferred."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈmɛni ˌɪntərˈnæʃənəlz mɪks ðɪs ʌp/",
-          "fastIpa": "/ˈmɛni ˌɪntərˈnæʃənəlz mɪks ðɪs ʌp/",
-          "carefulSpeakerGuide": "MA-ny in-ter-NA-tion-als MIX this UP",
+          "slowIpa": "/ˈmɛni ˌɪntɚˈnæʃənəlz ˈmɪks ðɪs ˈʌp/",
+          "fastIpa": "/ˈmɛni ˌɪnɚˈnæʃnəlz ˈmɪks ðɪˈsʌp/",
+          "carefulSpeakerGuide": "MAN-y in-ter-NA-tion-als / MIX this UP.",
           "fastSpeechFeatures": [
-            "'mix this up' runs as one verb unit with stress on 'up'."
+            "\"internationals\": the /t/ after /n/ is often dropped, [ˌɪnɚˈnæʃnəlz], and the middle vowel reduces.",
+            "\"this up\": the /s/ links into \"up,\" [ðɪˈsʌp]."
           ],
-          "intonationAndChunking": "Many internationals / mix this up. ↘ — a general truth, delivered kindly.",
-          "keyDifference": "None beyond the natural linking of the phrasal verb."
+          "intonationAndChunking": "MANy interNAtionals / MIX this UP. ↘ — statement fall; focus on \"mix up.\"",
+          "keyDifference": "Careful speech keeps the /t/ in \"internationals\" and separates \"this\" from \"up\"; fluent speech drops the /t/ and links the /s/ into \"up.\""
         },
         "grammar": {
-          "structure": "Subject (Many internationals) + mix up (separable phrasal verb) + this — present simple for a general habit.",
+          "structure": "Simple present clause: subject \"Many internationals\" + phrasal verb \"mix ... up\" with pronoun object \"this\" between verb and particle.",
           "points": [
             {
-              "label": "mix up 与 mess up 别混",
+              "label": "Separable phrasal verb with pronoun object",
               "excerpt": "mix this up",
-              "explanation": "mix up 是「把 A 和 B 搞混」，mess up 是「把事情搞砸」。本集的错误（sauce/separately）是 mix up；说错成 mess up 意思就变了——这对短语动词本身就最容易被 mix up。"
+              "explanation": "With a pronoun object the particle must follow it: \"mix this up,\" never \"mix up this.\" A noun object can go either place (\"mix up the words\")."
+            },
+            {
+              "label": "Simple present for a general truth",
+              "excerpt": "Many internationals mix",
+              "explanation": "The simple present describes something that happens regularly, not one occasion."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a waiter kindly reassuring a customer that many people confuse the same expression, no text.",
-        "naturalSpeechIpa": "/ˈmɛni ˌɪntərˈnæʃənəlz mɪks ðɪs ʌp/"
+        "imagePrompt": "Photorealistic 16:9 medium shot in a casual restaurant: a friendly server leans slightly toward a young woman at a window table, speaking with a reassuring smile and a small shrug as she listens; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmɛni ˌɪnɚˈnæʃnəlz ˈmɪks ðɪˈsʌp/"
       }
     },
     {
       "id": "15",
       "text": "Uh, you know what?",
       "speaker": "服务员",
-      "ipa": "/ʌ jə noʊ wʌt/",
+      "ipa": "/ʌ jə ˈnoʊ ˈwʌt̚/",
       "image": "rednote/live-lep078/15.webp",
       "sourcePanels": [
         27
       ],
       "focus": "you know what",
       "analysis": {
-        "translation": "呃，话说回来——",
+        "translation": "呃，你知道吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'You know what?' as a standalone opener signals a playful swerve coming; here it launches his fake 'extra charge' prank.",
+          "status": "shared",
+          "explanation": "Yes — \"You know what?\" is a natural attention-getter that signals something surprising or a change of mind is coming; it is very common in American speech but used in other varieties too.",
           "evidence": [
-            "The phrase promises a revelation and buys a beat of suspense.",
-            "Among friends and friendly staff it often introduces a joke or a change of plan."
+            "\"You know what?\" is a set discourse marker, not a real question; no answer is expected.",
+            "\"Uh\" is the normal American hesitation filler before it."
           ]
         },
         "terms": [
           {
             "term": "you know what?",
-            "chinese": "跟你说啊；话说回来（引出下文）",
-            "ipa": "/jə noʊ wʌt/",
-            "originalMeaning": "A discourse opener meaning 'here comes something you should hear' — a joke, a decision, a confession. It is not a real question and needs no answer.",
+            "chinese": "你知道吗？；跟你说哦",
+            "ipa": "/ju ˈnoʊ ˈwʌt/",
+            "originalMeaning": "A discourse marker that grabs attention before a surprising statement, a decision, or a joke; here it sets up the server's tease.",
             "synonyms": [
               "guess what?",
-              "tell you what"
+              "here's the thing",
+              "actually"
             ],
             "antonyms": [],
             "examples": [
-              "Uh, you know what? Dressing on the side costs extra. — What?!",
-              "You know what? Let's just order pizza."
+              "You know what? Let's just order pizza.",
+              "You know what, you're right—I should call her."
             ],
-            "historicalEvolution": "Shortened from 'Do you know what (I'm going to tell you)?'; the rhetorical opener is a 20th-century conversational fixture."
+            "historicalEvolution": "Grew out of the literal question do you know what?; its use as a pure attention-getter is well established in 20th-century speech."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ʌ ju noʊ wʌt/",
-          "fastIpa": "/ʌ jə noʊ wʌt/",
-          "carefulSpeakerGuide": "UH / you KNOW what",
+          "slowIpa": "/ʌ | ju ˈnoʊ ˈwʌt/",
+          "fastIpa": "/ʌ jə ˈnoʊ ˈwʌt̚/",
+          "carefulSpeakerGuide": "UH, / you KNOW WHAT?",
           "fastSpeechFeatures": [
-            "'you' reduces to /jə/; a deliberate pause follows — suspense is the point."
+            "\"you\": weak form [jə].",
+            "\"what\": the final /t/ is unreleased, [wʌt̚]."
           ],
-          "intonationAndChunking": "Uh, / you know WHAT? ↗ — the rise hangs in the air, waiting.",
-          "keyDifference": "Only 'you' shrinks; the suspense is in the pause."
+          "intonationAndChunking": "Uh, / you know WHAT? ↘ — usually a fall on \"what,\" since it isn't a real question; focus on \"what.\"",
+          "keyDifference": "Careful speech says a full \"you\" and a released /t/; fluent speech weakens \"you\" to [jə] and holds the /t/."
         },
         "grammar": {
-          "structure": "Discourse marker: (Do) you know what? — an elliptical rhetorical question introducing a new move.",
+          "structure": "Filler \"Uh,\" + fixed discourse-marker question \"you know what?\"",
           "points": [
             {
-              "label": "you know what 不是提问",
+              "label": "Fixed expression as a discourse marker",
               "excerpt": "you know what?",
-              "explanation": "听到 You know what? 不用回答——它是「我跟你说个事」的开场白，后面必有下文（玩笑、决定或爆料）。答 I don't know 就接错了。"
+              "explanation": "Though shaped like a question, it announces that a surprising remark follows; the speaker does not wait for an answer."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a waiter pausing with a mischievous look, about to tell his guest something surprising, no text.",
-        "naturalSpeechIpa": "/ʌ jə noʊ wʌt/"
+        "imagePrompt": "Photorealistic 16:9 medium close-up in a restaurant: a server pauses mid-step with a mischievous half-smile and raised eyebrow, turning back toward a seated customer at a window table; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʌ jə ˈnoʊ ˈwʌt̚/"
       }
     },
     {
       "id": "16",
       "text": "Dressing on the side costs a little extra.",
       "speaker": "服务员",
-      "ipa": "/ˈdrɛsɪŋ ɑn ðə saɪd kɔsts ə ˈlɪtəl ˈɛkstrə/",
+      "ipa": "/ˈdrɛsɪŋɑn ðə ˈsaɪd ˈkɑsts ə ˈlɪɾl̩ ˈɛkstrə/",
       "image": "rednote/live-lep078/16.webp",
       "sourcePanels": [
         28
       ],
       "focus": "costs a little extra",
       "analysis": {
-        "translation": "酱料分开放可是要额外收费的哦。",
+        "translation": "酱汁单独放要额外加一点钱哦。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'costs a little extra' is the standard phrase for a small surcharge; delivered deadpan, it's the setup of his prank (he's kidding — it doesn't).",
+          "status": "shared",
+          "explanation": "Yes — natural and idiomatic; \"costs a little extra\" is exactly how Americans mention a small surcharge.",
           "evidence": [
-            "Menus phrase surcharges exactly this way: 'substitutions cost extra'.",
-            "The recap card's noun form 'extra cost' is the same idea in label form."
+            "\"costs a little extra\" is a standard collocation for a small additional charge.",
+            "Using the request \"Dressing on the side\" as the subject is natural shorthand for \"having the dressing on the side.\""
           ]
         },
         "terms": [
           {
-            "term": "cost a little extra",
-            "chinese": "要多收一点钱；额外收费一点",
-            "ipa": "/kɔst ə ˈlɪtəl ˈɛkstrə/",
-            "originalMeaning": "'Extra' as a noun-like add-on: an amount beyond the base price. 'A little' shrinks it — the standard softener for any surcharge.",
+            "term": "cost (a little) extra",
+            "chinese": "要额外加（一点）钱",
+            "ipa": "/ˈkɔst ə ˈlɪɾəl ˈɛkstrə/",
+            "originalMeaning": "To require an additional charge beyond the normal price; here the server pretends the request has a surcharge.",
             "synonyms": [
-              "cost a bit more",
-              "come with a small surcharge (formal)"
+              "be extra",
+              "come with an extra charge",
+              "cost more"
             ],
             "antonyms": [
-              "be included",
-              "come free with it"
+              "be free",
+              "come at no extra charge",
+              "be included"
             ],
             "examples": [
-              "Dressing on the side costs a little extra. (He's kidding.)",
-              "Oat milk costs a little extra."
+              "Guacamole costs extra, just so you know.",
+              "Delivery is free, but express shipping costs a little extra."
             ],
-            "historicalEvolution": "'Extra' (Latin, 'outside') became the commercial word for anything beyond the standard — extra charge, extra shot, extra legroom."
+            "historicalEvolution": "Extra, a shortening of extraordinary, appeared in the 1600s; as an adverb or noun for an additional charge it is common from the 19th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈdrɛsɪŋ ɑn ðə saɪd kɔsts ə ˈlɪtəl ˈɛkstrə/",
-          "fastIpa": "/ˈdrɛsɪŋ ɑn ðə saɪd kɔsts ə ˈlɪtəl ˈɛkstrə/",
-          "carefulSpeakerGuide": "DRESS-ing on the SIDE costs a LIT-tle EX-tra",
+          "slowIpa": "/ˈdrɛsɪŋ ɑn ðə ˈsaɪd ˈkɔsts ə ˈlɪtəl ˈɛkstrə/",
+          "fastIpa": "/ˈdrɛsɪŋɑn ðə ˈsaɪd ˈkɑsts ə ˈlɪɾl̩ ˈɛkstrə/",
+          "carefulSpeakerGuide": "DRESS-ing on the SIDE / COSTS a LIT-tle EX-tra.",
           "fastSpeechFeatures": [
-            "'little' flaps its double-t: /ˈlɪtəl/ — deadpan delivery keeps everything else straight."
+            "\"little\": flapped /t/ and syllabic /l/, [ˈlɪɾl̩].",
+            "\"costs a\": the cluster /sts/ is often simplified toward [kɑs ə] in fast speech.",
+            "\"dressing on\": the /ŋ/ links into \"on.\""
           ],
-          "intonationAndChunking": "Dressing on the side / costs a little extra. ↘ — flat and serious: the poker face is the joke.",
-          "keyDifference": "Only the flap in 'little'; the prank depends on sounding perfectly sincere."
+          "intonationAndChunking": "DRESSing on the SIDE ↗ / costs a little EXtra. ↘ — topic first with a slight rise, then a fall; focus on \"extra.\"",
+          "keyDifference": "Careful speech keeps the full /sts/ cluster and a clear /t/ in \"little\"; fluent speech simplifies the cluster and flaps the /t/."
         },
         "grammar": {
-          "structure": "Subject (Dressing on the side, the whole arrangement) + costs + a little extra — present simple for a stated policy.",
+          "structure": "Simple present clause: noun-phrase subject \"Dressing on the side\" + verb \"costs\" + adverbial \"a little extra.\"",
           "points": [
             {
-              "label": "cost 的主语可以是服务本身",
-              "excerpt": "costs a little extra",
-              "explanation": "cost 的主语不只是物品，也可以是「做法」本身：Dressing on the side costs extra（分开放要加钱）。整个短语作主语时动词用单数 costs。"
+              "label": "Noun phrase as subject standing for an action",
+              "excerpt": "Dressing on the side costs",
+              "explanation": "The ordered item stands for the act of requesting it, and takes a singular verb, \"costs.\""
+            },
+            {
+              "label": "Degree modifier + adverb",
+              "excerpt": "a little extra",
+              "explanation": "\"A little\" softens \"extra,\" making the charge sound small; dropping it (\"costs extra\") is more matter-of-fact."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a waiter deadpanning that a special request costs extra, watching his guest's shocked face, no text.",
-        "naturalSpeechIpa": "/ˈdrɛsɪŋ ɑn ðə saɪd kɔsts ə ˈlɪtəl ˈɛkstrə/"
+        "imagePrompt": "Photorealistic 16:9 medium shot in a casual restaurant: a server with a mock-serious expression taps his notepad while a young woman at the window table looks surprised and slightly worried; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdrɛsɪŋɑn ðə ˈsaɪd ˈkɑsts ə ˈlɪɾl̩ ˈɛkstrə/"
       }
     },
     {
       "id": "17",
       "text": "Just kidding!",
       "speaker": "服务员",
-      "ipa": "/dʒəst ˈkɪdɪŋ/",
+      "ipa": "/ˈdʒʌs ˈkɪɾɪŋ/",
       "image": "rednote/live-lep078/17.webp",
       "sourcePanels": [
         29
       ],
       "focus": "Just kidding",
       "analysis": {
-        "translation": "开玩笑的！",
+        "translation": "开玩笑的啦！",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — 'Just kidding!' is the mandatory American all-clear after a prank, delivered fast before the other person's shock hardens.",
+          "explanation": "Yes — the standard way to take back a joke; \"kidding\" is especially characteristic of American English, where British speakers often say \"Only joking!\"",
           "evidence": [
-            "The phrase retracts the previous statement completely: the charge was never real.",
-            "Timing is the etiquette: the reveal comes within seconds."
+            "\"Just kidding\" is the everyday American retraction of a tease (texted as \"jk\").",
+            "\"kidding\" is used in British English too, but \"only joking\" is more typical there."
           ]
         },
         "terms": [
           {
             "term": "just kidding",
-            "chinese": "开玩笑的；逗你呢",
-            "ipa": "/dʒəst ˈkɪdɪŋ/",
-            "originalMeaning": "'Kid' as a verb means tease or deceive playfully. 'Just kidding' cancels the joke's content while keeping its fun.",
+            "chinese": "开玩笑的",
+            "ipa": "/ˈdʒʌst ˈkɪdɪŋ/",
+            "originalMeaning": "Said right after a statement to show it was a joke and not meant seriously; here it retracts the fake surcharge.",
             "synonyms": [
-              "just joking",
-              "just messing with you",
-              "kidding!"
+              "only joking",
+              "I'm kidding",
+              "just messing with you"
             ],
             "antonyms": [
-              "I'm serious",
-              "no, really"
+              "seriously",
+              "I'm not kidding",
+              "no joke"
             ],
             "examples": [
-              "It costs extra. — What?! — Just kidding!",
-              "Just kidding — it's free."
+              "\"I ate all the cake.\" \"What?!\" \"Just kidding, there's half left.\"",
+              "We're out of coffee—just kidding, there's a fresh pot."
             ],
-            "historicalEvolution": "'Kid' (young goat) became slang for a child, then a verb 'to hoax' in the 19th century; 'just kidding' is its modern retraction formula."
+            "historicalEvolution": "Kid meaning 'to tease, hoax' is 19th-century slang of uncertain origin, possibly from treating someone like a child (a kid); just kidding became a fixed retraction in 20th-century American speech."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/dʒʌst ˈkɪdɪŋ/",
-          "fastIpa": "/dʒəst ˈkɪdɪŋ/",
-          "carefulSpeakerGuide": "Just KID-ding",
+          "slowIpa": "/ˈdʒʌst ˈkɪdɪŋ/",
+          "fastIpa": "/ˈdʒʌs ˈkɪɾɪŋ/",
+          "carefulSpeakerGuide": "JUST KID-ding!",
           "fastSpeechFeatures": [
-            "'just' reduces to /dʒəst/; 'kidding' flaps its /d/ lightly."
+            "\"just kidding\": the /t/ drops between /s/ and /k/, [ˈdʒʌs ˈkɪɾɪŋ].",
+            "\"kidding\": the /d/ is flapped between vowels, [ˈkɪɾɪŋ]."
           ],
-          "intonationAndChunking": "Just KIDDING! ↗ — bright and quick: the all-clear.",
-          "keyDifference": "Fluent speech shrinks 'just'; the reveal word stays big."
+          "intonationAndChunking": "JUST KIDding! ↘ — a bright fall; focus on \"kidding.\"",
+          "keyDifference": "Careful speech says the /t/ of \"just\" and a full /d/; fluent speech drops the /t/ and flaps the /d/, so it sounds like \"jus-kiddin'.\""
         },
         "grammar": {
-          "structure": "Elliptical: (I'm) just kidding — subject and auxiliary dropped in the formula.",
+          "structure": "Elliptical clause \"Just kidding\" for \"I'm just kidding\": adverb \"just\" + present participle \"kidding.\"",
           "points": [
             {
-              "label": "玩笑后的撤销键",
+              "label": "Ellipsis of subject and auxiliary",
               "excerpt": "Just kidding",
-              "explanation": "开完玩笑必须及时按 Just kidding! 撤销，不然对方会当真。变体：Just messing with you（逗你玩呢）、Kidding!（更短）。这是美式幽默的安全绳。"
+              "explanation": "\"I'm\" is dropped, leaving adverb + -ing; the full \"I'm just kidding\" is also common but less snappy."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a waiter bursting into a grin, revealing he was only joking, hands raised in surrender, no text.",
-        "naturalSpeechIpa": "/dʒəst ˈkɪdɪŋ/"
+        "imagePrompt": "Photorealistic 16:9 medium shot in a bright restaurant: a server laughs and holds up his hands playfully while a young woman at a window table breaks into a relieved laugh; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdʒʌs ˈkɪɾɪŋ/"
       }
     },
     {
       "id": "18",
       "text": "Oh! Thank you!",
       "speaker": "顾客",
-      "ipa": "/oʊ θæŋk ju/",
+      "ipa": "/oʊ ˈθæŋkjə/",
       "image": "rednote/live-lep078/18.webp",
       "sourcePanels": [
         31
       ],
       "focus": "Thank you",
       "analysis": {
-        "translation": "哦！那谢谢你啦！",
+        "translation": "哦！谢谢你！",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — relief converts instantly into thanks: she thanks him for the joke's mercy and the lesson alike. The 'Oh!' marks the emotional turn from shock to relief.",
+          "explanation": "Yes — natural everywhere. After a tease, Americans might add a laugh, as in \"Oh, phew! Thanks!\", but \"Oh! Thank you!\" is perfectly normal.",
           "evidence": [
-            "After a prank reveal, 'Oh! Thank you!' (with a laugh) is the standard good-sport response.",
-            "The thanks also covers the free English lesson embedded in the order."
+            "\"Oh!\" marks relief or surprise.",
+            "\"Thank you\" is the standard expression of gratitude in every variety of English."
           ]
         },
         "terms": [
           {
             "term": "thank you",
             "chinese": "谢谢你",
-            "ipa": "/θæŋk ju/",
-            "originalMeaning": "The full gratitude formula; after relief it doubles as 'you scared me — and I forgive you', which is why it pairs with laughter here.",
+            "ipa": "/ˈθæŋk ju/",
+            "originalMeaning": "The standard expression of gratitude; here it shows relief and appreciation after the server's joke.",
             "synonyms": [
               "thanks",
-              "thank you so much (stronger)"
+              "I appreciate it"
             ],
-            "antonyms": [],
+            "antonyms": [
+              "no thanks"
+            ],
             "examples": [
-              "Just kidding! — Oh! Thank you!",
-              "Oh! Thank you — you had me worried."
+              "Thank you for waiting—your table's ready.",
+              "\"Here's your change.\" \"Thank you!\""
             ],
-            "historicalEvolution": "From Old English þanc ('gratitude'); the interjection-led 'Oh! Thank you!' pattern is a modern conversational rhythm."
+            "historicalEvolution": "A shortening of I thank you, from Old English þancian; the short form has been standard since the 1400s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊ θæŋk ju/",
-          "fastIpa": "/oʊ θæŋk ju/",
-          "carefulSpeakerGuide": "OH / THANK you",
+          "slowIpa": "/oʊ | ˈθæŋk ju/",
+          "fastIpa": "/oʊ ˈθæŋkjə/",
+          "carefulSpeakerGuide": "OH! / THANK you!",
           "fastSpeechFeatures": [
-            "The 'oh' exhales the shock; 'thank you' follows warm and full."
+            "\"Thank you\": the /k/ links directly into /j/ and \"you\" weakens, [ˈθæŋkjə]."
           ],
-          "intonationAndChunking": "Oh! ↗ / Thank you! ↘ — startle up, gratitude down.",
-          "keyDifference": "None — relief is pronounced in full."
+          "intonationAndChunking": "OH! ↘ / THANK you! ↘ — two short falling groups; focus on \"thank.\"",
+          "keyDifference": "Careful speech gives \"you\" a full vowel; fluent speech weakens it to [jə] and runs \"thank you\" together."
         },
         "grammar": {
-          "structure": "Interjection (Oh!) + gratitude formula (Thank you!) — two speech acts in sequence: reaction, then thanks.",
+          "structure": "Interjection \"Oh!\" + fixed expression \"Thank you!\" (subject \"I\" understood).",
           "points": [
             {
-              "label": "Oh 的情绪转弯",
-              "excerpt": "Oh! Thank you!",
-              "explanation": "Oh! 在这里是从惊吓到释然的转弯点：先 Oh（吓一跳/反应过来），再接正题。英语对话里大量情绪转弯都靠这个小词领头。"
+              "label": "Fixed expression with an understood subject",
+              "excerpt": "Thank you!",
+              "explanation": "It is historically \"I thank you\" with the subject dropped; the short form is the standard way to express thanks."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a relieved customer laughing and thanking her waiter after learning his charge was a joke, no text.",
-        "naturalSpeechIpa": "/oʊ θæŋk ju/"
+        "imagePrompt": "Photorealistic 16:9 medium shot at a window table in a restaurant: a relieved young woman smiles and puts a hand on her chest while a grinning server walks away with his notepad; warm natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊ ˈθæŋkjə/"
       }
     }
   ]

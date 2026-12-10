@@ -1,1907 +1,1872 @@
 {
- "id": "live-lep055",
- "source": "live",
- "title": "国外点餐，说这句话服务生直接敷衍你 🥲",
- "eyebrow": "Live English 身临其境学英语",
- "description": "同一场点餐演三遍：生硬的「这里什么好吃」换来敷衍；礼貌地问推荐、按口味二选一；高情商版先问今日特色、再礼貌提出少盐请求并提前致谢。",
- "level": "B1–B2",
- "accent": "sky",
- "sourceUrl": "https://www.rednote.com/discovery/item/6a3a48a5000000001101681f?type=video&xsec_token=ABZOtLqA-kkqqUHJrJnyh4phSFwuaVZqGaifyeeyPPYhI=&xsec_source=pc_share",
- "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
- "sentences": [
-  {
-   "id": "01",
-   "text": "Hey, what's good here?",
-   "speaker": "女客",
-   "ipa": "/heɪ, wʌts ɡʊd hɪr/",
-   "image": "rednote/live-lep055/01.webp",
-   "sourcePanels": [
-    2
-   ],
-   "focus": "what's good here",
-   "analysis": {
-    "translation": "嘿，这里什么好吃？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "No — not as an effective restaurant recommendation request, although the words themselves are ordinary casual American English. The video marks it with a red X because 'Hey' plus the bare 'What's good here?' sounds abrupt and gives the server no information about taste, budget, or appetite, so it invites the curt answer that follows. A natural American upgrade is 'What do you recommend?' or the more specific versions taught later in the episode.",
-     "evidence": [
-      "The wording is grammatically natural but socially under-specified for a sit-down restaurant.",
-      "The scene's point is pragmatic: a vague question earns a vague answer."
-     ]
+  "id": "live-lep055",
+  "source": "live",
+  "title": "国外点餐，说这句话服务生直接敷衍你 🥲",
+  "eyebrow": "Live English 身临其境学英语",
+  "description": "同一场点餐演三遍：生硬的「这里什么好吃」换来敷衍；礼貌地问推荐、按口味二选一；高情商版先问今日特色、再礼貌提出少盐请求并提前致谢。",
+  "level": "B1–B2",
+  "accent": "sky",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6a3a48a5000000001101681f?type=video&xsec_token=ABZOtLqA-kkqqUHJrJnyh4phSFwuaVZqGaifyeeyPPYhI=&xsec_source=pc_share",
+  "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
+  "sentences": [
+    {
+      "id": "01",
+      "text": "Hey, what's good here?",
+      "speaker": "女客",
+      "ipa": "/ˈheɪ wʌts ɡʊd ˈhɪr/",
+      "image": "rednote/live-lep055/01.webp",
+      "sourcePanels": [
+        2
+      ],
+      "focus": "what's good here",
+      "analysis": {
+        "translation": "嘿，你们这儿有什么好吃的？",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — \"What's good here?\" is an everyday American way to ask a server for suggestions, but opening with \"Hey\" and nothing else is very casual; at a sit-down restaurant it can come across as abrupt. \"Hi, what would you recommend?\" sounds warmer.",
+          "evidence": [
+            "\"What's good here?\" is idiomatic American ordering talk: good = worth ordering, here = at this restaurant.",
+            "\"Hey\" as a greeting to a server is fine at a diner or bar but casual for a nicer restaurant.",
+            "The bare question asks the server to sum up the whole menu, which invites a short, generic answer; \"What do you recommend?\" or \"What's popular?\" gives them something to work with."
+          ]
+        },
+        "terms": [
+          {
+            "term": "what's good here",
+            "chinese": "这儿什么好吃",
+            "ipa": "/ˌwʌts ˈɡʊd ˌhɪr/",
+            "originalMeaning": "A casual request for a recommendation at a restaurant, café or bar, asking which items are worth getting; here the guest asks it with no other warm-up.",
+            "synonyms": [
+              "what do you recommend",
+              "what's popular",
+              "what should I get"
+            ],
+            "antonyms": [],
+            "examples": [
+              "First time at this taco place — what's good here?",
+              "I asked the bartender what's good here, and she pointed me to the house IPA."
+            ],
+            "historicalEvolution": "A plain combination of ordinary words; using \"good\" to mean worth ordering at a particular place is long-standing colloquial American usage."
+          },
+          {
+            "term": "hey",
+            "chinese": "嘿",
+            "ipa": "/heɪ/",
+            "originalMeaning": "An informal greeting or attention-getter, more casual than hi or hello; here it opens the guest's request to the server.",
+            "synonyms": [
+              "hi",
+              "hello"
+            ],
+            "antonyms": [
+              "bye"
+            ],
+            "examples": [
+              "Hey, do you have a second to look at this?",
+              "She waved and said hey as she walked past my desk."
+            ],
+            "historicalEvolution": "Recorded as a call for attention since Middle English; its use as a general greeting became common in American English in the twentieth century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈheɪ | ˈwʌts ˈɡʊd ˈhɪr/",
+          "fastIpa": "/ˈheɪ wʌts ɡʊd ˈhɪr/",
+          "carefulSpeakerGuide": "HEY, / what's GOOD HERE?",
+          "fastSpeechFeatures": [
+            "\"what's\": the contracted is fuses into one syllable, [wʌts].",
+            "\"good here\": the /d/ is often unreleased before /h/, [ɡʊd̚ hɪr].",
+            "\"here\": rhotic General American [hɪr], with a clear final r."
+          ],
+          "intonationAndChunking": "HEY, ↗ / what's good HERE? ↘ — a wh-question with a falling end; focus on \"good\" and \"here.\"",
+          "keyDifference": "Careful speech pauses after \"Hey\" and releases the /d/ of \"good\"; fluent speech runs it together with an unreleased /d/."
+        },
+        "grammar": {
+          "structure": "Interjection \"Hey,\" + wh-question \"what's good here?\" with \"what\" as subject.",
+          "points": [
+            {
+              "label": "Subject wh-question",
+              "excerpt": "what's good here",
+              "explanation": "\"What\" is the subject, so there is no do-support and no inversion: what + is + good. Compare an object question like \"What do you like here?\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a casual modern restaurant: a young woman seated at a table glances up from a menu and calls to a passing server with a slight wave, while the server pauses with a notepad, looking a little distracted; warm natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈheɪ wʌts ɡʊd ˈhɪr/"
+      }
     },
-    "terms": [
-     {
-      "term": "what's good here",
-      "chinese": "这里什么好吃、有什么值得点的",
-      "ipa": "/wʌts ɡʊd hɪr/",
-      "originalMeaning": "A very casual way to ask what food is worth ordering at a place. 'Good' is doing all the work: tasty, popular, or worth the money.",
-      "synonyms": [
-       "what's worth ordering here",
-       "what do people usually get here"
+    {
+      "id": "02",
+      "text": "Pasta and steak...",
+      "speaker": "服务员",
+      "ipa": "/ˈpɑstə n̩ ˈsteɪk/",
+      "image": "rednote/live-lep055/02.webp",
+      "sourcePanels": [
+        3
       ],
-      "antonyms": [
-       "what should I avoid here"
-      ],
-      "examples": [
-       "What's good here for a first visit?",
-       "Ask the bartender what's good here tonight."
-      ],
-      "historicalEvolution": "A modern conversational shortening of 'What is good here?'; its restaurant sense depends on context rather than a special historical meaning."
-     },
-     {
-      "term": "hey",
-      "chinese": "嘿、喂（招呼语）",
-      "ipa": "/heɪ/",
-      "originalMeaning": "A casual attention-getter. Between friends it is friendly; to a server it can sound like summoning rather than greeting, especially without a following 'excuse me' or a smile in the words.",
-      "synonyms": [
-       "hi",
-       "hello",
-       "excuse me (politer to staff)"
-      ],
-      "antonyms": [],
-      "examples": [
-       "Hey, can I get a menu?",
-       "Hey, long time no see."
-      ],
-      "historicalEvolution": "An old interjection for calling attention, later softened into an informal greeting in American English."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/heɪ, wʌts ɡʊd hɪr/",
-     "fastIpa": "/heɪ, wʌts ɡʊd hɪr/",
-     "carefulSpeakerGuide": "HEY, / WHAT'S GOOD HERE?",
-     "fastSpeechFeatures": [
-      "'What's' is a single compact syllable.",
-      "Stress lands on 'good' and 'here', the two vague content words."
-     ],
-     "intonationAndChunking": "Hey ↘, what's GOOD here ↗?",
-     "keyDifference": "Fluent delivery is brisk and casual; the problem is not pronunciation but the lack of a polite frame and useful criteria."
+      "focus": "Pasta and steak",
+      "analysis": {
+        "translation": "意面和牛排……",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a bare noun phrase is a normal clipped reply, though trailing off like this sounds noncommittal; a helpful server would add a reason, as in \"Our pasta and steak are really popular.\"",
+          "evidence": [
+            "\"Pasta and steak\" is ordinary menu vocabulary everywhere.",
+            "Answering with just two nouns, without \"our\" or a verb, signals low effort.",
+            "The trailing ellipsis marks a flat, unfinished delivery."
+          ]
+        },
+        "terms": [
+          {
+            "term": "steak",
+            "chinese": "牛排",
+            "ipa": "/steɪk/",
+            "originalMeaning": "A thick slice of meat, usually beef, cooked by grilling or pan-frying; here it is one of the two dishes the server names.",
+            "synonyms": [
+              "beef steak",
+              "cut of beef"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He ordered his steak medium-rare with a side of fries.",
+              "We grilled steaks in the backyard for his birthday."
+            ],
+            "historicalEvolution": "From Old Norse steik, related to steikja \"to roast on a spit\"; in English since the 1400s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈpɑstə ænd ˈsteɪk/",
+          "fastIpa": "/ˈpɑstə n̩ ˈsteɪk/",
+          "carefulSpeakerGuide": "PAS-ta and STEAK...",
+          "fastSpeechFeatures": [
+            "\"and\": reduces to a syllabic [n̩], with the /d/ dropped before /s/.",
+            "\"Pasta\": General American [ˈpɑstə], with the broad a of father.",
+            "\"steak\": rhymes with make, [steɪk], not with speak."
+          ],
+          "intonationAndChunking": "PASta and STEAK... → — a level or slightly falling list with no final drop, suggesting more could follow; focus on both nouns.",
+          "keyDifference": "Careful speech says a full \"and\"; fluent speech shrinks it to [n̩]."
+        },
+        "grammar": {
+          "structure": "Coordinated noun phrase \"Pasta and steak\" used as an elliptical answer.",
+          "points": [
+            {
+              "label": "Ellipsis in an answer",
+              "excerpt": "Pasta and steak",
+              "explanation": "The full clause (\"Pasta and steak are good\") is understood from the question, so only the new information is said."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a casual restaurant: a bored-looking server stands by a table, eyes half on the room, giving a quick shrug-like answer to a seated woman holding a menu; soft afternoon window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpɑstə n̩ ˈsteɪk/"
+      }
     },
-    "naturalSpeechIpa": "/heɪ, wʌts ɡʊd hɪr/",
-    "grammar": {
-     "structure": "A one-clause casual question: the greeting 'Hey' plus the contracted interrogative clause 'what's good here'.",
-     "points": [
-      {
-       "label": "Contracted question",
-       "excerpt": "what's good here",
-       "explanation": "'What's' contracts 'what is'; the subject 'what' asks the server to identify the good items, but no standard of 'good' is supplied."
+    {
+      "id": "03",
+      "text": "That's... it?",
+      "speaker": "女客",
+      "ipa": "/ˈðæts ˈɪt/",
+      "image": "rednote/live-lep055/03.webp",
+      "sourcePanels": [
+        4
+      ],
+      "focus": "That's... it?",
+      "analysis": {
+        "translation": "就……这些？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"That's it?\" is a natural, common way to show surprise that a list or answer is so short; the pause before \"it\" adds mild disbelief.",
+          "evidence": [
+            "\"That's it\" means \"that is all\"; with a rising question it becomes \"Is that all?\"",
+            "The hesitation in \"That's... it?\" signals disappointment without being rude.",
+            "Used the same way in all major varieties of English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "that's it",
+            "chinese": "就这些",
+            "ipa": "/ˌðæts ˈɪt/",
+            "originalMeaning": "A fixed phrase meaning \"that is everything\" or \"that is all there is\"; asked as a question here, it voices surprise that the answer was so short.",
+            "synonyms": [
+              "that's all",
+              "is that all",
+              "nothing else"
+            ],
+            "antonyms": [
+              "there's more"
+            ],
+            "examples": [
+              "\"Anything else?\" \"No, that's it, thanks.\"",
+              "We drove three hours for the waterfall, and that's it? It's tiny."
+            ],
+            "historicalEvolution": "A combination of common words; the sense \"that's all\" is well established in twentieth-century colloquial English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈðæts | ˈɪt/",
+          "fastIpa": "/ˈðæts ˈɪt/",
+          "carefulSpeakerGuide": "THAT'S... IT?",
+          "fastSpeechFeatures": [
+            "\"That's... it\": the pause blocks linking; without it, the /s/ would run straight into \"it,\" [ðætsɪt].",
+            "\"it\": final /t/ is often unreleased or glottalized, [ɪʔ]."
+          ],
+          "intonationAndChunking": "THAT'S... / IT? ↗ — a pause, then a sharp rise on \"it\"; focus on \"it.\"",
+          "keyDifference": "Spoken as a quick question it would link into one unit; here the deliberate pause splits it in two for effect."
+        },
+        "grammar": {
+          "structure": "Declarative clause \"That's it\" spoken as a question by rising intonation.",
+          "points": [
+            {
+              "label": "Declarative question",
+              "excerpt": "That's... it?",
+              "explanation": "Statement word order with rising pitch turns it into a question that expresses surprise, rather than a neutral \"Is that it?\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up in a restaurant: a young woman at a table holds an open menu and raises her eyebrows at an unseen server, her expression mildly disappointed and surprised; warm, soft indoor light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈðæts ˈɪt/"
+      }
+    },
+    {
+      "id": "04",
+      "text": "Those are our most popular items.",
+      "speaker": "服务员",
+      "ipa": "/ˈðoʊz ər ɑr ˈmoʊs ˈpɑpjələr ˈaɪɾəmz/",
+      "image": "rednote/live-lep055/04.webp",
+      "sourcePanels": [
+        5
+      ],
+      "focus": "most popular items",
+      "analysis": {
+        "translation": "这是我们最受欢迎的菜。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, standard wording. Servers commonly say \"our most popular items\" or \"our most popular dishes\"; \"items\" sounds a bit like menu or business language.",
+          "evidence": [
+            "\"most popular\" is the usual superlative for what customers order most.",
+            "\"items\" (menu items) is common restaurant vocabulary; \"dishes\" sounds slightly warmer.",
+            "\"Those are\" points back to the two dishes just named."
+          ]
+        },
+        "terms": [
+          {
+            "term": "most popular items",
+            "chinese": "最受欢迎的菜品",
+            "ipa": "/ˌmoʊst ˈpɑpjələr ˈaɪtəmz/",
+            "originalMeaning": "The products or menu entries that customers choose most often; here the server's justification for naming only two dishes.",
+            "synonyms": [
+              "best sellers",
+              "top sellers",
+              "most-ordered dishes"
+            ],
+            "antonyms": [
+              "least popular items"
+            ],
+            "examples": [
+              "These sneakers are one of our most popular items this season.",
+              "The breakfast burrito is easily the most popular item on the menu."
+            ],
+            "historicalEvolution": "Popular came from Latin popularis \"of the people\"; the sense \"widely liked\" developed in the 1600s, and \"item\" for an article on a list or menu is modern."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈðoʊz ɑr ˈaʊər ˈmoʊst ˈpɑpjələr ˈaɪtəmz/",
+          "fastIpa": "/ˈðoʊz ər ɑr ˈmoʊs ˈpɑpjələr ˈaɪɾəmz/",
+          "carefulSpeakerGuide": "THOSE are our MOST POP-u-lar I-tems.",
+          "fastSpeechFeatures": [
+            "\"are our\": both weaken and merge, [ər ɑr], and many speakers say \"our\" as [ɑr].",
+            "\"most popular\": the /t/ drops between /s/ and /p/, [moʊs ˈpɑpjələr].",
+            "\"items\": the /t/ flaps between vowels, [ˈaɪɾəmz]."
+          ],
+          "intonationAndChunking": "THOSE are / our most POPular items. ↘ — falling statement; focus on \"popular.\"",
+          "keyDifference": "Careful speech keeps the /t/ in \"most\" and \"items\"; fluent speech drops one and flaps the other."
+        },
+        "grammar": {
+          "structure": "Main clause: subject \"Those\" + linking verb \"are\" + noun phrase complement \"our most popular items.\"",
+          "points": [
+            {
+              "label": "Superlative adjective",
+              "excerpt": "our most popular items",
+              "explanation": "Long adjectives form the superlative with most rather than -est; the possessive \"our\" replaces \"the.\""
+            },
+            {
+              "label": "Demonstrative pronoun",
+              "excerpt": "Those",
+              "explanation": "\"Those\" refers back to the pasta and steak just mentioned, as a plural pronoun."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a restaurant: a server stands beside a table and gestures briefly toward the menu while a seated woman listens, unimpressed; warm, natural indoor lighting with soft background blur. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈðoʊz ər ɑr ˈmoʊs ˈpɑpjələr ˈaɪɾəmz/"
+      }
+    },
+    {
+      "id": "05",
+      "text": "OK, I'll take the pasta.",
+      "speaker": "女客",
+      "ipa": "/oʊˈkeɪ əl ˈteɪk ðə ˈpɑstə/",
+      "image": "rednote/live-lep055/05.webp",
+      "sourcePanels": [
+        6
+      ],
+      "focus": "I'll take the pasta",
+      "analysis": {
+        "translation": "好吧，那我要意面。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — \"I'll take the ...\" is a standard American way to order; \"OK\" here signals settling for an option rather than enthusiasm.",
+          "evidence": [
+            "\"I'll take\" + a menu item is very common in American ordering, alongside \"I'll have\" and \"Can I get.\"",
+            "\"the pasta\" uses the definite article because the dish was just mentioned.",
+            "\"OK\" here sounds like resignation, not delight."
+          ]
+        },
+        "terms": [
+          {
+            "term": "I'll take",
+            "chinese": "我要",
+            "ipa": "/aɪl ˈteɪk/",
+            "originalMeaning": "A common way to order or choose something in a shop or restaurant; here the guest picks the pasta.",
+            "synonyms": [
+              "I'll have",
+              "I'll get",
+              "I'll go with"
+            ],
+            "antonyms": [
+              "I'll pass on"
+            ],
+            "examples": [
+              "I'll take a large iced coffee with oat milk.",
+              "I'll take the blue one — it goes with everything."
+            ],
+            "historicalEvolution": "Take has meant \"accept, choose\" since Middle English; \"I'll take\" as an ordering formula is long-standing and especially frequent in American English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˌoʊˈkeɪ | aɪl ˈteɪk ðə ˈpɑstə/",
+          "fastIpa": "/oʊˈkeɪ əl ˈteɪk ðə ˈpɑstə/",
+          "carefulSpeakerGuide": "o-KAY, / I'll TAKE the PAS-ta.",
+          "fastSpeechFeatures": [
+            "\"I'll\": reduces to [aɫ] or [əl] before the stressed verb.",
+            "\"take the\": the /k/ is often unreleased before /ð/.",
+            "\"the\": weak [ðə] before a consonant."
+          ],
+          "intonationAndChunking": "oKAY, → / I'll take the PASta. ↘ — a flat \"OK,\" then a falling decision; focus on \"pasta.\"",
+          "keyDifference": "Careful speech gives \"I'll\" its full diphthong; fluent speech reduces it and runs it into \"take.\""
+        },
+        "grammar": {
+          "structure": "Discourse marker \"OK,\" + main clause \"I'll take the pasta\" (will + base verb + object).",
+          "points": [
+            {
+              "label": "Will for an on-the-spot decision",
+              "excerpt": "I'll take",
+              "explanation": "\"Will\" signals a choice made right now; \"I'm going to take\" would suggest a decision made earlier."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a casual restaurant: a young woman hands her menu back to a server with a resigned half-smile while the server jots on a notepad; warm natural light from a nearby window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊˈkeɪ əl ˈteɪk ðə ˈpɑstə/"
       },
-      {
-       "label": "Locative focus",
-       "excerpt": "here",
-       "explanation": "The final 'here' limits the question to this restaurant, yet the sentence still does not specify cuisine, course, spice, price, or popularity."
+      "sourceText": "Ok, I'll take the pasta."
+    },
+    {
+      "id": "06",
+      "text": "Hi, I'm not quite sure what to order.",
+      "speaker": "女客",
+      "ipa": "/ˈhaɪ əm ˈnɑʔ kwaɪt ˈʃʊr wʌt̚ tə ˈɔrdər/",
+      "image": "rednote/live-lep055/06.webp",
+      "sourcePanels": [
+        7
+      ],
+      "focus": "not quite sure what to order",
+      "analysis": {
+        "translation": "你好，我不太确定该点什么。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural, polite opener that invites the server to help; \"not quite sure\" softens it nicely.",
+          "evidence": [
+            "\"not quite sure\" is a soft hedge, gentler than \"I don't know.\"",
+            "\"what to order\" is the standard infinitive phrase for this situation.",
+            "Greeting with \"Hi\" first sounds friendly in any English-speaking restaurant."
+          ]
+        },
+        "terms": [
+          {
+            "term": "not quite sure",
+            "chinese": "不太确定",
+            "ipa": "/ˌnɑt ˌkwaɪt ˈʃʊr/",
+            "originalMeaning": "A polite, softened way of saying one is uncertain; here the guest admits she hasn't decided.",
+            "synonyms": [
+              "not really sure",
+              "a little unsure",
+              "undecided"
+            ],
+            "antonyms": [
+              "certain",
+              "positive"
+            ],
+            "examples": [
+              "I'm not quite sure how this printer works.",
+              "She wasn't quite sure whether to call or text him."
+            ],
+            "historicalEvolution": "Quite originally meant \"completely\"; in negatives like \"not quite\" it now softens a statement, a usage well established by the 1800s."
+          },
+          {
+            "term": "what to order",
+            "chinese": "点什么",
+            "ipa": "/ˌwʌt tə ˈɔrdər/",
+            "originalMeaning": "A wh-word + infinitive phrase meaning \"what I should order\"; here it names the decision the guest is stuck on.",
+            "synonyms": [
+              "what to get",
+              "what to choose"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I never know what to order at sushi places.",
+              "Can you help me figure out what to order for the party?"
+            ],
+            "historicalEvolution": "Order meaning \"request food or goods\" dates from the 1800s; the wh- + infinitive pattern is much older."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈhaɪ | aɪm ˈnɑt ˈkwaɪt ˈʃʊr ˈwʌt tu ˈɔrdər/",
+          "fastIpa": "/ˈhaɪ əm ˈnɑʔ kwaɪt ˈʃʊr wʌt̚ tə ˈɔrdər/",
+          "carefulSpeakerGuide": "HI, / I'm NOT quite SURE / what to OR-der.",
+          "fastSpeechFeatures": [
+            "\"not quite\": the /t/ is glottalized before /k/, [nɑʔ kwaɪt].",
+            "\"what to\": the two t's merge into one held stop, and \"to\" weakens to [tə].",
+            "\"order\": rhotic [ˈɔrdər], both r's pronounced."
+          ],
+          "intonationAndChunking": "HI, ↗ / I'm not quite SURE / what to ORder. ↘ — friendly rise on \"Hi,\" then a falling statement; focus on \"sure\" and \"order.\"",
+          "keyDifference": "Careful speech separates \"what to\" with two t's and a full \"to\"; fluent speech fuses them and reduces \"to\" to [tə]."
+        },
+        "grammar": {
+          "structure": "Greeting \"Hi,\" + main clause \"I'm not quite sure\" + wh-infinitive complement \"what to order.\"",
+          "points": [
+            {
+              "label": "Wh-word + to-infinitive",
+              "excerpt": "what to order",
+              "explanation": "A compact equivalent of \"what I should order\"; it works only when the subject is the same as the main clause's."
+            },
+            {
+              "label": "Hedging adverb",
+              "excerpt": "not quite sure",
+              "explanation": "\"Quite\" in the negative softens the uncertainty, sounding more polite than plain \"not sure.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a cozy restaurant: a young woman looks up from an open menu with a friendly, slightly uncertain smile at a server approaching her table; soft evening lighting with warm tones. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈhaɪ əm ˈnɑʔ kwaɪt ˈʃʊr wʌt̚ tə ˈɔrdər/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph inside a casual restaurant, a young woman at a table holding a menu and calling vaguely toward a server with an uncertain expression, medium shot, natural window light, menu kept illegible, no readable text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "02",
-   "text": "Pasta and steak...",
-   "speaker": "服务员",
-   "ipa": "/ˈpɑstə ən steɪk/",
-   "image": "rednote/live-lep055/02.webp",
-   "sourcePanels": [
-    3
-   ],
-   "focus": "Pasta and steak",
-   "analysis": {
-    "translation": "意面、牛排……",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "No — not as helpful service language. 'Pasta and steak...' is understandable and natural as a fragment, but the trailing-off delivery and bare category names are dismissive: no dish names, no description, and no recommendation. The video marks the answer with a red X to show the consequence of the customer's vague opener.",
-     "evidence": [
-      "American servers normally name specific dishes and add one selling detail.",
-      "The ellipsis in the caption captures a trailing, unenthusiastic tone rather than missing grammar."
-     ]
-    },
-    "terms": [
-     {
-      "term": "pasta and steak",
-      "chinese": "意面和牛排",
-      "ipa": "/ˈpɑstə ən steɪk/",
-      "originalMeaning": "Two broad food categories rather than specific menu items. In context, naming categories alone is the verbal equivalent of shrugging.",
-      "synonyms": [
-       "noodles and beef (broader, less menu-like)",
-       "the pasta and the steak dishes"
+    {
+      "id": "07",
+      "text": "What do you recommend?",
+      "speaker": "女客",
+      "ipa": "/ˈwʌɾə jə ˌrɛkəˈmɛnd/",
+      "image": "rednote/live-lep055/07.webp",
+      "sourcePanels": [
+        8
       ],
-      "antonyms": [],
-      "examples": [
-       "The menu is mostly pasta and steak.",
-       "For dinner we had pasta and steak."
-      ],
-      "historicalEvolution": "Both words entered English through food borrowing: 'pasta' from Italian and 'steak' from Old Norse through Middle English."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈpɑstə ənd steɪk/",
-     "fastIpa": "/ˈpɑstə ən steɪk/",
-     "carefulSpeakerGuide": "PASta and STEAK...",
-     "fastSpeechFeatures": [
-      "'And' reduces to /ən/.",
-      "The voice trails off rather than landing with a helpful final fall."
-     ],
-     "intonationAndChunking": "PASta and steak ↗... (trailing, unfinished rise)",
-     "keyDifference": "Fluent delivery is clipped and flat; the unfinished intonation is the service failure made audible."
-    },
-    "naturalSpeechIpa": "/ˈpɑstə ən steɪk/",
-    "grammar": {
-     "structure": "A noun-phrase fragment: 'Pasta' coordinated with 'steak', followed by ellipsis; the verb and recommendation frame are omitted.",
-     "points": [
-      {
-       "label": "Fragment answer",
-       "excerpt": "Pasta and steak",
-       "explanation": "The fragment relies on the previous question for its missing frame ('What's good here is...'), so it is conversationally possible but deliberately minimal."
-      },
-      {
-       "label": "Coordination without detail",
-       "excerpt": "Pasta and steak",
-       "explanation": "The plain 'and' joins two categories at the same level; there is no modifier, dish name, or evaluative word to turn the list into a recommendation."
+      "focus": "What do you recommend",
+      "analysis": {
+        "translation": "你有什么推荐的吗？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — the standard, polite way to ask a server for a suggestion; \"What would you recommend?\" is slightly softer still.",
+          "evidence": [
+            "\"recommend\" without an object is normal in this question.",
+            "\"you\" asks for the server's personal opinion, which servers respond to warmly.",
+            "Common in every English-speaking country."
+          ]
+        },
+        "terms": [
+          {
+            "term": "What do you recommend?",
+            "chinese": "你推荐什么？",
+            "ipa": "/ˌwʌt də jə ˌrɛkəˈmɛnd/",
+            "originalMeaning": "A standard question asking someone for advice on what to choose; here the guest asks the server for a dish.",
+            "synonyms": [
+              "What would you suggest?",
+              "What's good here?",
+              "What's your favorite?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I've never been to Chicago — what do you recommend I see first?",
+              "What do you recommend for a beginner's running shoe?"
+            ],
+            "historicalEvolution": "Recommend comes via Medieval Latin recommendare \"to commend\"; the sense \"suggest as suitable\" is recorded from the 1600s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈwʌt du ju ˌrɛkəˈmɛnd/",
+          "fastIpa": "/ˈwʌɾə jə ˌrɛkəˈmɛnd/",
+          "carefulSpeakerGuide": "WHAT do you rec-om-MEND?",
+          "fastSpeechFeatures": [
+            "\"What do you\": collapses to [ˈwʌɾəjə], with a flap for t/d and both function words reduced.",
+            "\"recommend\": primary stress on the last syllable, [ˌrɛkəˈmɛnd]."
+          ],
+          "intonationAndChunking": "What do you recomMEND? ↘ — one chunk, falling on the final stressed syllable; focus on \"recommend.\"",
+          "keyDifference": "Careful speech says \"what do you\" as three words; fluent speech squeezes it into \"whaddaya.\""
+        },
+        "grammar": {
+          "structure": "Object wh-question: \"What\" + do-support \"do\" + subject \"you\" + verb \"recommend.\"",
+          "points": [
+            {
+              "label": "Wh-question with do-support",
+              "excerpt": "What do you recommend",
+              "explanation": "\"What\" is the object of \"recommend,\" so the question needs \"do\" before the subject."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a restaurant: a young woman holding a menu looks up at a smiling server and gestures toward the page, asking for advice, while the server leans in attentively; warm natural indoor light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwʌɾə jə ˌrɛkəˈmɛnd/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of a restaurant server giving a bored, minimal answer while holding an order pad, a customer waiting at a nearby table, medium shot, natural restaurant light, pad kept blank, no readable text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "03",
-   "text": "That's... it?",
-   "speaker": "女客",
-   "ipa": "/ðæts ɪt/",
-   "image": "rednote/live-lep055/03.webp",
-   "sourcePanels": [
-    4
-   ],
-   "focus": "That's... it?",
-   "analysis": {
-    "translation": "就……这样？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'That's it?' is a natural American reaction when an answer feels surprisingly short or incomplete. The pause written into the caption makes the disbelief audible. It is not a request for more detail in polished form, but it clearly signals that the customer expected more.",
-     "evidence": [
-      "The rising intonation turns a statement-shaped fragment into a check: 'Surely there is more?'",
-      "In service settings it can sound incredulous, so tone matters."
-     ]
-    },
-    "terms": [
-     {
-      "term": "that's it",
-      "chinese": "就这些、就这样",
-      "ipa": "/ðæts ɪt/",
-      "originalMeaning": "A formula meaning nothing more exists or follows. As a question, it challenges the completeness of what was just offered.",
-      "synonyms": [
-       "that's all",
-       "is that everything"
+    {
+      "id": "08",
+      "text": "If you're into pasta, our truffle cream pasta is one of our most-ordered dishes.",
+      "speaker": "服务员",
+      "ipa": "/ɪf jər ˈɪntə ˈpɑstə | ɑr ˈtrʌfəl krim ˈpɑstə z ˈwʌn əv ɑr ˈmoʊst ˈɔrdərd ˈdɪʃɪz/",
+      "image": "rednote/live-lep055/08.webp",
+      "sourcePanels": [
+        9,
+        10,
+        11
       ],
-      "antonyms": [
-       "there's much more",
-       "and that's just the start"
-      ],
-      "examples": [
-       "Two dishes? That's it?",
-       "That's it for the specials today."
-      ],
-      "historicalEvolution": "The totality use of 'it' in 'that's it' is a modern conversational idiom built from ordinary demonstrative grammar."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ðæts ɪt/",
-     "fastIpa": "/ðæts ɪt/",
-     "carefulSpeakerGuide": "THAT'S... IT?",
-     "fastSpeechFeatures": [
-      "A hesitation gap separates 'That's' from 'it'.",
-      "The final word rises sharply."
-     ],
-     "intonationAndChunking": "That's... IT ↗?",
-     "keyDifference": "Careful and fluent delivery are nearly the same here; the pause and rise, not speed, carry the disbelief."
-    },
-    "naturalSpeechIpa": "/ðæts ɪt/",
-    "grammar": {
-     "structure": "An elliptical question built from the demonstrative clause 'That's it', interrupted by a hesitation pause.",
-     "points": [
-      {
-       "label": "Demonstrative summary",
-       "excerpt": "That's",
-       "explanation": "'That' points back to the server's whole answer and packages it as one disappointing object."
-      },
-      {
-       "label": "Completeness pronoun",
-       "excerpt": "it?",
-       "explanation": "The pronoun 'it' stands for the entire list just given; with rising intonation it asks whether that list is really complete."
+      "focus": "you're into pasta",
+      "analysis": {
+        "translation": "如果你喜欢意面的话，我们的松露奶油意面是点单最多的菜之一。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural and friendly server talk. \"If you're into pasta\" is casual but perfectly fine, and \"one of our most-ordered dishes\" is a common way to say a dish is popular.",
+          "evidence": [
+            "\"be into\" + noun is casual everyday English for \"like a lot.\"",
+            "\"one of our most-ordered dishes\" correctly uses a plural noun after \"one of.\"",
+            "Framing the suggestion with \"If you're into ...\" tailors it to the guest's taste."
+          ]
+        },
+        "terms": [
+          {
+            "term": "be into",
+            "chinese": "喜欢；对……感兴趣",
+            "ipa": "/bi ˈɪntu/",
+            "originalMeaning": "To like or be enthusiastic about something; here the server conditions the recommendation on the guest liking pasta.",
+            "synonyms": [
+              "like",
+              "be a fan of",
+              "enjoy"
+            ],
+            "antonyms": [
+              "not be big on",
+              "dislike"
+            ],
+            "examples": [
+              "He's really into rock climbing these days.",
+              "If you're into true crime, you'll love this podcast."
+            ],
+            "historicalEvolution": "This informal sense of \"into\" spread from American slang in the 1960s and is now ordinary casual English."
+          },
+          {
+            "term": "most-ordered",
+            "chinese": "点单最多的",
+            "ipa": "/ˌmoʊst ˈɔrdərd/",
+            "originalMeaning": "Ordered more often than any other items; here it marks the truffle pasta as a top seller.",
+            "synonyms": [
+              "best-selling",
+              "most popular",
+              "top-selling"
+            ],
+            "antonyms": [
+              "least-ordered"
+            ],
+            "examples": [
+              "The chicken sandwich is our most-ordered item on weekends.",
+              "Pad thai is the most-ordered dish on the delivery app in our area."
+            ],
+            "historicalEvolution": "A modern compound modeled on patterns like most-watched and most-read."
+          },
+          {
+            "term": "truffle cream pasta",
+            "chinese": "松露奶油意面",
+            "ipa": "/ˈtrʌfəl ˌkrim ˈpɑstə/",
+            "originalMeaning": "Pasta in a cream sauce flavored with truffle, an aromatic underground fungus; here the specific dish recommended.",
+            "synonyms": [
+              "truffle pasta"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The truffle cream pasta was so rich I could only finish half.",
+              "We split a truffle cream pasta and a salad."
+            ],
+            "historicalEvolution": "Truffle came into English in the late 1500s from French, ultimately from Latin tuber; truffle cream pasta is a modern menu name."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪf jʊr ˈɪntu ˈpɑstə | ˈaʊər ˈtrʌfəl ˈkrim ˈpɑstə ɪz ˈwʌn əv ˈaʊər ˈmoʊst ˈɔrdərd ˈdɪʃɪz/",
+          "fastIpa": "/ɪf jər ˈɪntə ˈpɑstə | ɑr ˈtrʌfəl krim ˈpɑstə z ˈwʌn əv ɑr ˈmoʊst ˈɔrdərd ˈdɪʃɪz/",
+          "carefulSpeakerGuide": "If you're IN-to PAS-ta, / our TRUF-fle cream PAS-ta / is ONE of our MOST-OR-dered DISH-es.",
+          "fastSpeechFeatures": [
+            "\"you're\": weakens to [jər].",
+            "\"into\": the second syllable reduces, [ˈɪntə].",
+            "\"pasta is\": \"is\" shrinks to [z] and links to the vowel, [ˈpɑstəz].",
+            "\"one of our\": links into [ˈwʌnəvɑr]."
+          ],
+          "intonationAndChunking": "If you're into PASta, ↗ / our TRUFfle cream pasta / is one of our MOST-ordered DISHes. ↘ — rising condition, then a falling main clause; focus on \"truffle\" and \"most-ordered.\"",
+          "keyDifference": "Careful speech keeps \"is\" and \"our\" full; fluent speech reduces \"is\" to [z] and \"our\" to [ɑr]."
+        },
+        "grammar": {
+          "structure": "Conditional clause \"If you're into pasta,\" + main clause: subject \"our truffle cream pasta\" + \"is\" + complement \"one of our most-ordered dishes.\"",
+          "points": [
+            {
+              "label": "First conditional",
+              "excerpt": "If you're into pasta",
+              "explanation": "A present-tense if-clause sets up a real possibility; the server offers the dish only to guests who like pasta."
+            },
+            {
+              "label": "One of + plural noun",
+              "excerpt": "one of our most-ordered dishes",
+              "explanation": "\"One of\" takes a plural noun (dishes), while the verb agrees with \"one\" — here the subject \"pasta\" is singular, so \"is.\""
+            },
+            {
+              "label": "Compound adjective",
+              "excerpt": "most-ordered",
+              "explanation": "The hyphen joins \"most\" and the participle \"ordered\" into one modifier before the noun."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in an upscale-casual restaurant: a friendly server leans toward a seated woman and points to an item on her menu, smiling as he explains; a plate of creamy pasta is visible on a nearby table; warm evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪf jər ˈɪntə ˈpɑstə | ɑr ˈtrʌfəl krim ˈpɑstə z ˈwʌn əv ɑr ˈmoʊst ˈɔrdərd ˈdɪʃɪz/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of a restaurant customer looking surprised and underwhelmed after hearing a very short answer, eyebrows raised across the table from a server, medium close shot, natural light, no readable text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "04",
-   "text": "Those are our most popular items.",
-   "speaker": "服务员",
-   "ipa": "/ðoʊz ər aʊr moʊst ˈpɑpjələr ˈaɪtəmz/",
-   "image": "rednote/live-lep055/04.webp",
-   "sourcePanels": [
-    5
-   ],
-   "focus": "most popular items",
-   "analysis": {
-    "translation": "这些是我们最受欢迎的菜品。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the sentence is natural American service English, although in this scene it functions as a brush-off because it adds no new information. 'Most popular items' is standard menu language: dishes ordered most often, presented as a safe recommendation.",
-     "evidence": [
-      "'Popular' here means frequently ordered, not socially liked.",
-      "The grammar is polished; the helpfulness is not."
-     ]
-    },
-    "terms": [
-     {
-      "term": "most popular items",
-      "chinese": "最受欢迎的菜品/商品",
-      "ipa": "/moʊst ˈpɑpjələr ˈaɪtəmz/",
-      "originalMeaning": "The products or dishes chosen most often by customers. On menus, popularity is used as social proof that an item is a safe choice.",
-      "synonyms": [
-       "best-selling items",
-       "customer favorites",
-       "most-ordered dishes"
+    {
+      "id": "09",
+      "text": "And if you're in the mood for something lighter, the grilled salmon is always a solid choice.",
+      "speaker": "服务员",
+      "ipa": "/ən ɪf jər ɪn ðə ˈmud fər ˈsʌmθɪŋ ˈlaɪɾər | ðə ˈɡrɪl ˈsæmən z ˈɔlweɪz ə ˈsɑlɪ ˈtʃɔɪs/",
+      "image": "rednote/live-lep055/09.webp",
+      "sourcePanels": [
+        12,
+        13
       ],
-      "antonyms": [
-       "least popular items",
-       "slow sellers"
-      ],
-      "examples": [
-       "The tacos are one of our most popular items.",
-       "She showed us the store's most popular items."
-      ],
-      "historicalEvolution": "'Popular' comes from Latin 'popularis' (of the people); its commercial sense—favored by many buyers—developed naturally from that root."
-     },
-     {
-      "term": "those are",
-      "chinese": "那些是",
-      "ipa": "/ðoʊz ər/",
-      "originalMeaning": "A demonstrative identification frame for things already mentioned or physically present. It points backward to the pasta and steak just named.",
-      "synonyms": [
-       "these are (nearer)",
-       "they are"
-      ],
-      "antonyms": [],
-      "examples": [
-       "Those are our most popular items.",
-       "Those are the tables by the window."
-      ],
-      "historicalEvolution": "'Those' is the plural distal form of the old demonstrative system that also gives 'that' and 'this'."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ðoʊz ɑr aʊr moʊst ˈpɑpjələr ˈaɪtəmz/",
-     "fastIpa": "/ðoʊz ər aʊr moʊst ˈpɑpjələr ˈaɪtəmz/",
-     "carefulSpeakerGuide": "THOSE are / our MOST POPular Items.",
-     "fastSpeechFeatures": [
-      "'Are' reduces to /ər/ after 'Those'.",
-      "Stress peaks on 'most', 'popular', and 'items'."
-     ],
-     "intonationAndChunking": "Those are our most popular IT ems ↘.",
-     "keyDifference": "Fluent delivery smooths 'Those are' but keeps the sales words fully stressed; it sounds like a script rather than a real recommendation."
-    },
-    "naturalSpeechIpa": "/ðoʊz ər aʊr moʊst ˈpɑpjələr ˈaɪtəmz/",
-    "grammar": {
-     "structure": "A simple copular clause: subject 'Those' + 'are' + the subject complement 'our most popular items'.",
-     "points": [
-      {
-       "label": "Superlative modifier",
-       "excerpt": "most popular",
-       "explanation": "The superlative ranks the items at the top of the restaurant's implicit popularity scale without naming a comparison group."
-      },
-      {
-       "label": "Possessive scope",
-       "excerpt": "our most popular items",
-       "explanation": "'Our' attaches the ranking to this restaurant, making the claim local rather than universal."
+      "focus": "in the mood for something lighter",
+      "analysis": {
+        "translation": "如果你想吃点清淡的，烤三文鱼一直都是不错的选择。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural American server talk. \"in the mood for\" is standard everywhere, and \"a solid choice\" in the sense of a reliable, good option is especially characteristic of casual American speech.",
+          "evidence": [
+            "\"in the mood for something lighter\" is the idiomatic way to describe a craving for a less heavy dish.",
+            "\"solid\" meaning dependable or good is a common American colloquial use.",
+            "Opening with \"And if ...\" offers a second option parallel to the first."
+          ]
+        },
+        "terms": [
+          {
+            "term": "in the mood for",
+            "chinese": "想要；有心情做",
+            "ipa": "/ɪn ðə ˈmud fɔr/",
+            "originalMeaning": "Wanting or feeling like having or doing something at the moment; here it describes a guest who wants a lighter meal.",
+            "synonyms": [
+              "feel like",
+              "craving",
+              "up for"
+            ],
+            "antonyms": [
+              "not in the mood for",
+              "put off by"
+            ],
+            "examples": [
+              "I'm not really in the mood for a movie tonight.",
+              "Are you in the mood for Thai or Mexican?"
+            ],
+            "historicalEvolution": "Mood comes from Old English mod \"mind, spirit\"; \"in the mood for\" in this sense is recorded from the 1800s."
+          },
+          {
+            "term": "something lighter",
+            "chinese": "清淡一点的",
+            "ipa": "/ˌsʌmθɪŋ ˈlaɪtər/",
+            "originalMeaning": "Food that is less heavy, rich or filling; here it contrasts the salmon with the creamy pasta.",
+            "synonyms": [
+              "something less heavy",
+              "something healthier"
+            ],
+            "antonyms": [
+              "something heavier",
+              "something richer"
+            ],
+            "examples": [
+              "It's so hot out — let's get something lighter for lunch.",
+              "After the holidays, I've been craving something lighter."
+            ],
+            "historicalEvolution": "Light meaning \"not heavy to digest\" has been used of food since Middle English."
+          },
+          {
+            "term": "a solid choice",
+            "chinese": "稳妥的选择；不错的选择",
+            "ipa": "/ə ˈsɑlɪd ˈtʃɔɪs/",
+            "originalMeaning": "A reliable, good option that rarely disappoints; literally, solid means firm and sturdy. Here it vouches for the salmon.",
+            "synonyms": [
+              "a safe bet",
+              "a good pick",
+              "a reliable option"
+            ],
+            "antonyms": [
+              "a risky choice",
+              "a poor choice"
+            ],
+            "examples": [
+              "For a first date, that Italian place is a solid choice.",
+              "The base model laptop is a solid choice for students."
+            ],
+            "historicalEvolution": "Solid has meant \"dependable, substantial\" since the 1600s; its casual use as general praise is common in recent American English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ænd ɪf jʊr ɪn ðə ˈmud fɔr ˈsʌmθɪŋ ˈlaɪtər | ðə ˈɡrɪld ˈsæmən ɪz ˈɔlweɪz ə ˈsɑlɪd ˈtʃɔɪs/",
+          "fastIpa": "/ən ɪf jər ɪn ðə ˈmud fər ˈsʌmθɪŋ ˈlaɪɾər | ðə ˈɡrɪl ˈsæmən z ˈɔlweɪz ə ˈsɑlɪ ˈtʃɔɪs/",
+          "carefulSpeakerGuide": "And if you're in the MOOD for something LIGHT-er, / the GRILLED SAL-mon / is AL-ways a SOL-id CHOICE.",
+          "fastSpeechFeatures": [
+            "\"lighter\": the /t/ flaps, [ˈlaɪɾər].",
+            "\"grilled salmon\": the /d/ drops before /s/, [ɡrɪl ˈsæmən].",
+            "\"salmon\": the l is silent, [ˈsæmən].",
+            "\"solid choice\": the /d/ is unreleased or dropped before /tʃ/."
+          ],
+          "intonationAndChunking": "And if you're in the mood for something LIGHTer, ↗ / the grilled SALmon / is always a solid CHOICE. ↘ — rising condition, falling recommendation; focus on \"lighter\" and \"choice.\"",
+          "keyDifference": "Careful speech keeps the /d/ of \"grilled\" and \"solid\"; fluent speech drops them before the next consonant and flaps \"lighter.\""
+        },
+        "grammar": {
+          "structure": "Conjunction \"And\" + conditional clause \"if you're in the mood for something lighter,\" + main clause \"the grilled salmon is always a solid choice.\"",
+          "points": [
+            {
+              "label": "Indefinite pronoun + comparative adjective",
+              "excerpt": "something lighter",
+              "explanation": "Adjectives follow indefinite pronouns like something; the comparative \"lighter\" implies \"lighter than the pasta.\""
+            },
+            {
+              "label": "Present simple with always",
+              "excerpt": "is always a solid choice",
+              "explanation": "The present simple with \"always\" states a general, reliable truth about the dish, not just today."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a bright restaurant: a server gestures toward a plate of grilled salmon with vegetables on a nearby tray while a seated woman with a menu listens and nods; natural daylight through large windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ən ɪf jər ɪn ðə ˈmud fər ˈsʌmθɪŋ ˈlaɪɾər | ðə ˈɡrɪl ˈsæmən z ˈɔlweɪz ə ˈsɑlɪ ˈtʃɔɪs/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of a server gesturing vaguely toward a dining room while describing dishes as popular, a customer listening without enthusiasm, medium shot, warm restaurant light, no readable text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "05",
-   "text": "OK, I'll take the pasta.",
-   "speaker": "女客",
-   "ipa": "/oʊˈkeɪ, aɪl teɪk ðə ˈpɑstə/",
-   "image": "rednote/live-lep055/05.webp",
-   "sourcePanels": [
-    6
-   ],
-   "focus": "I'll take the pasta",
-   "analysis": {
-    "translation": "好吧，我要意面。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'I'll take the pasta' is a standard American ordering formula: 'I'll take...' announces a choice as if accepting an offered item. The burned caption writes 'Ok'; the card normalizes the spelling to 'OK' and keeps the original in sourceText. The line ends the weak Beginner exchange with a resigned choice.",
-     "evidence": [
-      "'I'll take' is more idiomatic for ordering than a literal 'I want' in many American restaurants.",
-      "The future contraction makes the decision sound immediate."
-     ]
-    },
-    "terms": [
-     {
-      "term": "I'll take...",
-      "chinese": "我就要……（点餐决定）",
-      "ipa": "/aɪl teɪk/",
-      "originalMeaning": "A decision formula used when choosing food, goods, or an option. It frames the choice as taking one of the things available.",
-      "synonyms": [
-       "I'll have...",
-       "I'll go with...",
-       "I'll get..."
+    {
+      "id": "10",
+      "text": "That sounds great.",
+      "speaker": "女客",
+      "ipa": "/ðæʔ ˈsaʊnz ˈɡreɪt/",
+      "image": "rednote/live-lep055/10.webp",
+      "sourcePanels": [
+        14
       ],
-      "antonyms": [
-       "I'll pass on that"
-      ],
-      "examples": [
-       "I'll take the pasta, please.",
-       "I'll take the blue one."
-      ],
-      "historicalEvolution": "The commercial use of 'take'—accept and receive—extends the basic physical sense of taking into the hand."
-     },
-     {
-      "term": "OK",
-      "chinese": "好、行",
-      "ipa": "/oʊˈkeɪ/",
-      "originalMeaning": "An acceptance marker. Here it is resigned rather than enthusiastic: the customer accepts the limited outcome.",
-      "synonyms": [
-       "all right",
-       "fine",
-       "sounds good (warmer)"
-      ],
-      "antonyms": [
-       "no",
-       "not OK"
-      ],
-      "examples": [
-       "OK, I'll take the pasta.",
-       "OK, let's start."
-      ],
-      "historicalEvolution": "The origin of 'OK' is famously debated; the best-supported account traces it to an 1839 Boston newspaper abbreviation fad, 'oll korrect' for 'all correct'."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/oʊˈkeɪ, aɪl teɪk ðə ˈpɑstə/",
-     "fastIpa": "/oʊˈkeɪ, aɪl teɪk ðə ˈpɑstə/",
-     "carefulSpeakerGuide": "O-KAY, / I'll TAKE the PASta.",
-     "fastSpeechFeatures": [
-      "'I'll' is one syllable.",
-      "Stress falls on 'take' and 'pasta'—decision and dish."
-     ],
-     "intonationAndChunking": "OK ↘, I'll take the PASta ↘.",
-     "keyDifference": "Fluent delivery is resigned and final; adding 'please' would soften the same grammar."
-    },
-    "naturalSpeechIpa": "/oʊˈkeɪ, aɪl teɪk ðə ˈpɑstə/",
-    "grammar": {
-     "structure": "A decision clause: the discourse marker 'OK' followed by subject 'I' + contracted future ''ll' + verb 'take' + object 'the pasta'.",
-     "points": [
-      {
-       "label": "Contracted future decision",
-       "excerpt": "I'll take",
-       "explanation": "The ''ll' contraction suits a decision made at the moment of speaking; a full 'I will take' would sound oddly formal or emphatic."
-      },
-      {
-       "label": "Definite menu item",
-       "excerpt": "the pasta",
-       "explanation": "The definite article treats the pasta as the identifiable option just discussed, not pasta in general."
+      "focus": "That sounds great",
+      "analysis": {
+        "translation": "听起来很不错。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural, very common reply to a suggestion in all varieties of English.",
+          "evidence": [
+            "\"sounds\" + adjective is the standard way to react to something just described.",
+            "\"That\" refers to the server's suggestions as a whole.",
+            "Warmer than a bare \"OK.\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "that sounds great",
+            "chinese": "听起来很棒",
+            "ipa": "/ˌðæt ˌsaʊndz ˈɡreɪt/",
+            "originalMeaning": "A stock positive reaction to a suggestion, plan or description; here the guest welcomes the server's recommendations.",
+            "synonyms": [
+              "sounds good",
+              "that sounds perfect",
+              "I like the sound of that"
+            ],
+            "antonyms": [
+              "that doesn't sound great",
+              "I'm not sure about that"
+            ],
+            "examples": [
+              "\"Want to grab dinner Friday?\" \"That sounds great.\"",
+              "Brunch at eleven? That sounds great to me."
+            ],
+            "historicalEvolution": "Sound as a linking verb meaning \"seem when heard about\" dates from the 1500s; the formula is a modern conversational staple."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈðæt ˈsaʊndz ˈɡreɪt/",
+          "fastIpa": "/ðæʔ ˈsaʊnz ˈɡreɪt/",
+          "carefulSpeakerGuide": "That SOUNDS GREAT.",
+          "fastSpeechFeatures": [
+            "\"That\": final /t/ glottalized before /s/, [ðæʔ].",
+            "\"sounds\": the /d/ often drops between /n/ and /z/, [saʊnz]."
+          ],
+          "intonationAndChunking": "That sounds GREAT. ↘ — one chunk, falling on \"great\"; focus on \"great.\"",
+          "keyDifference": "Careful speech pronounces the /d/ in \"sounds\" and the /t/ in \"that\"; fluent speech drops the /d/ and glottalizes the /t/."
+        },
+        "grammar": {
+          "structure": "Subject \"That\" + linking verb \"sounds\" + adjective complement \"great.\"",
+          "points": [
+            {
+              "label": "Linking verb + adjective",
+              "excerpt": "sounds great",
+              "explanation": "\"Sound\" works like \"seem\" and takes an adjective, not an adverb: \"sounds great,\" not \"sounds greatly.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a restaurant: a young woman smiles brightly and nods at a server standing beside her table, closing her menu; warm, soft indoor lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðæʔ ˈsaʊnz ˈɡreɪt/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of a restaurant customer making a resigned food choice while a server writes on an order pad, medium shot, natural light, pad kept blank, no readable text, no logos, no watermark."
-   },
-   "sourceText": "Ok, I'll take the pasta."
-  },
-  {
-   "id": "06",
-   "text": "Hi, I'm not quite sure what to order.",
-   "speaker": "女客",
-   "ipa": "/haɪ, aɪm nɑt kwaɪt ʃʊr wʌt tə ˈɔrdər/",
-   "image": "rednote/live-lep055/06.webp",
-   "sourcePanels": [
-    7
-   ],
-   "focus": "not quite sure what to order",
-   "analysis": {
-    "translation": "你好，我还不太确定要点什么。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — this is the polite Intermediate opener. 'I'm not quite sure what to order' admits indecision without sounding helpless, and it naturally invites the server to help. 'Not quite sure' is softer than 'I don't know what to order'.",
-     "evidence": [
-      "The sentence gives the server a role: adviser, not interrogation target.",
-      "'Quite' softens the uncertainty in American usage here."
-     ]
-    },
-    "terms": [
-     {
-      "term": "not quite sure",
-      "chinese": "还不太确定",
-      "ipa": "/nɑt kwaɪt ʃʊr/",
-      "originalMeaning": "Somewhat uncertain; not fully decided. The double softening ('not quite') makes the admission gentle and open to help.",
-      "synonyms": [
-       "not entirely sure",
-       "still deciding",
-       "not sure yet"
+    {
+      "id": "11",
+      "text": "I'll go with the truffle pasta, please.",
+      "speaker": "女客",
+      "ipa": "/əl ˈɡoʊ wɪ ðə ˈtrʌfəl ˈpɑstə ˈpliz/",
+      "image": "rednote/live-lep055/11.webp",
+      "sourcePanels": [
+        15
       ],
-      "antonyms": [
-       "absolutely certain",
-       "completely sure"
-      ],
-      "examples": [
-       "I'm not quite sure what to order.",
-       "She's not quite sure which train to take."
-      ],
-      "historicalEvolution": "'Quite' comes from an old word meaning completely; in modern negation it often means 'not completely', which is exactly the softening at work."
-     },
-     {
-      "term": "what to order",
-      "chinese": "要点什么",
-      "ipa": "/wʌt tə ˈɔrdər/",
-      "originalMeaning": "An embedded question reduced to 'what + to-infinitive'. It names the decision the speaker has not yet made.",
-      "synonyms": [
-       "what to get",
-       "what to choose",
-       "which dish to order"
-      ],
-      "antonyms": [],
-      "examples": [
-       "I'm not sure what to order.",
-       "He asked what to order for the table."
-      ],
-      "historicalEvolution": "The 'question word + to-infinitive' pattern is a compact descendant of full embedded clauses such as 'what I should order'."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/haɪ, aɪm nɑt kwaɪt ʃʊr wʌt tə ˈɔrdər/",
-     "fastIpa": "/haɪ, aɪm nɑt kwaɪt ʃʊr wʌt tə ˈɔrdər/",
-     "carefulSpeakerGuide": "HI, / I'm NOT QUITE SURE / WHAT to ORder.",
-     "fastSpeechFeatures": [
-      "'I'm' is one syllable.",
-      "'What to' compresses to /wʌt tə/."
-     ],
-     "intonationAndChunking": "Hi ↗, I'm not quite sure what to ORder ↘.",
-     "keyDifference": "Fluent delivery keeps the admission light and open; the sentence is an invitation, and the intonation leaves room for the server to step in."
-    },
-    "naturalSpeechIpa": "/haɪ, aɪm nɑt kwaɪt ʃʊr wʌt tə ˈɔrdər/",
-    "grammar": {
-     "structure": "A main clause 'I'm not quite sure' embedding the reduced interrogative phrase 'what to order'.",
-     "points": [
-      {
-       "label": "Embedded reduced question",
-       "excerpt": "what to order",
-       "explanation": "The phrase omits the subject and modal of the fuller 'what I should order'; the main-clause subject supplies both."
-      },
-      {
-       "label": "Softened negation",
-       "excerpt": "not quite sure",
-       "explanation": "The negation is partial rather than total: the speaker is undecided, not incapable."
+      "focus": "I'll go with the truffle pasta",
+      "analysis": {
+        "translation": "那我要松露意面吧，谢谢。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — \"I'll go with ...\" is a very common American way to announce a choice from options someone has offered; adding \"please\" keeps it polite.",
+          "evidence": [
+            "\"go with\" meaning \"choose\" is especially frequent in American ordering talk.",
+            "\"the truffle pasta\" shortens the dish name once it is known, as people naturally do.",
+            "\"please\" at the end is the normal polite tag in a restaurant order."
+          ]
+        },
+        "terms": [
+          {
+            "term": "go with",
+            "chinese": "选；就要",
+            "ipa": "/ˈɡoʊ wɪð/",
+            "originalMeaning": "To choose one option among several; here the guest picks the truffle pasta from the two suggestions.",
+            "synonyms": [
+              "choose",
+              "pick",
+              "opt for"
+            ],
+            "antonyms": [
+              "pass on",
+              "rule out"
+            ],
+            "examples": [
+              "I think I'll go with the gray couch instead of the blue one.",
+              "We went with a smaller venue to keep costs down."
+            ],
+            "historicalEvolution": "A phrasal use of go; the sense \"choose, decide on\" is recorded from the twentieth century and is now common colloquial English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪl ˈɡoʊ wɪð ðə ˈtrʌfəl ˈpɑstə | ˈpliz/",
+          "fastIpa": "/əl ˈɡoʊ wɪ ðə ˈtrʌfəl ˈpɑstə ˈpliz/",
+          "carefulSpeakerGuide": "I'll GO with the TRUF-fle PAS-ta, / PLEASE.",
+          "fastSpeechFeatures": [
+            "\"with the\": the two /ð/ sounds merge into one, [wɪðə].",
+            "\"I'll\": weakens to [əl] before the stressed verb.",
+            "\"truffle\": dark syllabic l at the end, [ˈtrʌfɫ̩]."
+          ],
+          "intonationAndChunking": "I'll go with the TRUFfle pasta, ↘ / PLEASE. ↘ — falling decision, then a light falling \"please\"; focus on \"truffle.\"",
+          "keyDifference": "Careful speech says \"with the\" with two th sounds; fluent speech merges them into one."
+        },
+        "grammar": {
+          "structure": "Main clause \"I'll go with the truffle pasta\" (will + phrasal verb + object) + politeness tag \"please.\"",
+          "points": [
+            {
+              "label": "Will for an on-the-spot decision",
+              "excerpt": "I'll go with",
+              "explanation": "\"Will\" marks a choice made at this moment, the usual form when ordering."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a cozy restaurant: a smiling young woman hands her menu to a server, who writes on a small notepad; warm evening light and soft background bokeh. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əl ˈɡoʊ wɪ ðə ˈtrʌfəl ˈpɑstə ˈpliz/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of a customer smiling uncertainly over an open menu while a server approaches to help, medium shot, warm restaurant light, menu kept illegible, no readable text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "07",
-   "text": "What do you recommend?",
-   "speaker": "女客",
-   "ipa": "/wʌt də jə ˌrɛkəˈmɛnd/",
-   "image": "rednote/live-lep055/07.webp",
-   "sourcePanels": [
-    8
-   ],
-   "focus": "What do you recommend",
-   "analysis": {
-    "translation": "你有什么推荐的吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'What do you recommend?' is the universal American restaurant question and the episode's first recap phrase. Unlike 'What's good here?', it asks the server for a judgment and implicitly trusts their expertise.",
-     "evidence": [
-      "It is short, polite, and open enough to work in restaurants, shops, and hotels.",
-      "Adding a constraint ('something light', 'for kids') makes it even stronger."
-     ]
-    },
-    "terms": [
-     {
-      "term": "recommend",
-      "chinese": "推荐、建议",
-      "ipa": "/ˌrɛkəˈmɛnd/",
-      "originalMeaning": "To suggest something as worthy of choice based on experience or authority. A recommendation is stronger than a mere opinion because the recommender stands behind it.",
-      "synonyms": [
-       "suggest",
-       "advise",
-       "point to"
+    {
+      "id": "12",
+      "text": "Great choice.",
+      "speaker": "服务员",
+      "ipa": "/ˈɡreɪʔ ˈtʃɔɪs/",
+      "image": "rednote/live-lep055/12.webp",
+      "sourcePanels": [
+        16
       ],
-      "antonyms": [
-       "warn against",
-       "advise against"
-      ],
-      "examples": [
-       "What do you recommend for a first visit?",
-       "The chef recommends the salmon."
-      ],
-      "historicalEvolution": "From Latin 'recommendare' (to commend again, entrust to praise); the modern advice sense grew from formally commending a person or thing."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/wʌt du ju ˌrɛkəˈmɛnd/",
-     "fastIpa": "/wʌt də jə ˌrɛkəˈmɛnd/",
-     "carefulSpeakerGuide": "WHAT do you recomMEND?",
-     "fastSpeechFeatures": [
-      "'Do you' compresses to /də jə/.",
-      "The main stress lands on 'recommend'."
-     ],
-     "intonationAndChunking": "What do you recomMEND ↗?",
-     "keyDifference": "Fluent delivery hurries the frame 'What do you' and gives the verb full weight—the expertise being requested."
-    },
-    "naturalSpeechIpa": "/wʌt də jə ˌrɛkəˈmɛnd/",
-    "grammar": {
-     "structure": "A direct wh-question: object question word 'What' + auxiliary 'do' + subject 'you' + base verb 'recommend', with the recommended thing left as the missing object.",
-     "points": [
-      {
-       "label": "Object question",
-       "excerpt": "What do you recommend",
-       "explanation": "The word 'what' is the object of 'recommend' moved to the front; the auxiliary 'do' carries the question because the main verb is lexical."
-      },
-      {
-       "label": "Open answer space",
-       "excerpt": "recommend?",
-       "explanation": "No candidate item is named, so the server can answer with a dish, a category, or a question about preferences."
+      "focus": "Great choice",
+      "analysis": {
+        "translation": "好眼光。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a very common, friendly server response to an order; Americans also say \"Good choice\" or \"Excellent choice.\"",
+          "evidence": [
+            "The subjectless \"Great choice\" is a normal clipped compliment.",
+            "Servers routinely use it to affirm a guest's order.",
+            "Used across English-speaking countries."
+          ]
+        },
+        "terms": [
+          {
+            "term": "great choice",
+            "chinese": "选得好",
+            "ipa": "/ˌɡreɪt ˈtʃɔɪs/",
+            "originalMeaning": "A short compliment approving someone's selection; here the server affirms the guest's order.",
+            "synonyms": [
+              "good choice",
+              "excellent choice",
+              "good call"
+            ],
+            "antonyms": [
+              "bad choice",
+              "poor choice"
+            ],
+            "examples": [
+              "\"I'll have the chocolate cake.\" \"Great choice — it's my favorite.\"",
+              "Taking the train instead of driving was a great choice."
+            ],
+            "historicalEvolution": "Choice entered English from Old French chois in the 1300s; the clipped compliment is a modern service formula."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɡreɪt ˈtʃɔɪs/",
+          "fastIpa": "/ˈɡreɪʔ ˈtʃɔɪs/",
+          "carefulSpeakerGuide": "GREAT CHOICE.",
+          "fastSpeechFeatures": [
+            "\"Great choice\": the /t/ is glottalized or unreleased before /tʃ/, [ɡreɪʔ tʃɔɪs]."
+          ],
+          "intonationAndChunking": "Great CHOICE. ↘ — one falling chunk; focus on \"choice.\"",
+          "keyDifference": "Careful speech releases the /t/ in \"great\"; fluent speech holds it as a glottal stop."
+        },
+        "grammar": {
+          "structure": "Noun phrase \"Great choice\" used as a complete utterance.",
+          "points": [
+            {
+              "label": "Ellipsis of the subject and verb",
+              "excerpt": "Great choice",
+              "explanation": "Short for \"That's a great choice\"; the subject, verb and article are dropped in casual speech."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a restaurant: a cheerful server smiles and gives a small approving nod while taking a menu from a seated woman; soft, warm indoor light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡreɪʔ ˈtʃɔɪs/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of a customer politely asking a server for a recommendation, menu open between them, server attentive, medium shot, warm natural light, menu kept illegible, no readable text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "08",
-   "text": "If you're into pasta, our truffle cream pasta is one of our most-ordered dishes.",
-   "speaker": "服务员",
-   "ipa": "/ɪf jər ˈɪntə ˈpɑstə, aʊr ˈtrʌfəl krim ˈpɑstə ɪz wʌn əv aʊr moʊst ˈɔrdərd ˈdɪʃəz/",
-   "image": "rednote/live-lep055/08.webp",
-   "sourcePanels": [
-    9,
-    10,
-    11
-   ],
-   "focus": "you're into pasta",
-   "analysis": {
-    "translation": "如果你喜欢意面，我们的黑松露奶油意面是我们这儿点得最多的菜之一。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — this is natural, helpful American service English. The server first checks taste ('If you're into pasta') and then recommends a specific dish with social proof ('one of our most-ordered dishes'). The caption unrolls it over three frames; the card merges it into the single sentence spoken.",
-     "evidence": [
-      "'Be into' is the casual American way to ask about enthusiasms, not just tolerance.",
-      "'Most-ordered' is a menu-specific compound that turns popularity into a countable fact."
-     ]
-    },
-    "terms": [
-     {
-      "term": "be into",
-      "chinese": "喜欢、热衷于",
-      "ipa": "/bi ˈɪntu/",
-      "originalMeaning": "To like or be enthusiastic about something. It suggests active interest—someone 'into pasta' chooses it gladly, not merely accepts it.",
-      "synonyms": [
-       "like",
-       "enjoy",
-       "be a fan of"
+    {
+      "id": "13",
+      "text": "I'll get that right out for you.",
+      "speaker": "服务员",
+      "ipa": "/əl ˈɡɛʔ ðæt ˈraɪɾ ˈaʊt fər jə/",
+      "image": "rednote/live-lep055/13.webp",
+      "sourcePanels": [
+        17
       ],
-      "antonyms": [
-       "not care for",
-       "be off (British-leaning)"
-      ],
-      "examples": [
-       "If you're into pasta, try the truffle cream.",
-       "He's really into jazz."
-      ],
-      "historicalEvolution": "The enthusiasm sense of 'into' developed in mid-20th-century American slang from the spatial idea of being inside an interest."
-     },
-     {
-      "term": "truffle cream pasta",
-      "chinese": "黑松露奶油意面",
-      "ipa": "/ˈtrʌfəl krim ˈpɑstə/",
-      "originalMeaning": "Pasta served in a cream sauce flavored with truffle. The stacked nouns name the dish as a menu item.",
-      "synonyms": [
-       "truffle pasta",
-       "pasta with truffle cream sauce"
-      ],
-      "antonyms": [],
-      "examples": [
-       "The truffle cream pasta is rich and earthy.",
-       "We ordered the truffle cream pasta to share."
-      ],
-      "historicalEvolution": "'Truffle' entered English from French and Italian food words; 'pasta' is a direct Italian borrowing that became fully naturalized in American English."
-     },
-     {
-      "term": "one of our most-ordered dishes",
-      "chinese": "我们点得最多的菜之一",
-      "ipa": "/wʌn əv aʊr moʊst ˈɔrdərd ˈdɪʃəz/",
-      "originalMeaning": "A dish that ranks among the restaurant's most frequently ordered items. The 'one of' frame claims top-tier popularity without claiming the single top spot.",
-      "synonyms": [
-       "one of our most popular dishes",
-       "one of our best sellers",
-       "a customer favorite"
-      ],
-      "antonyms": [
-       "one of our least-ordered dishes"
-      ],
-      "examples": [
-       "The soup is one of our most-ordered dishes.",
-       "It's one of their most-ordered dishes for a reason."
-      ],
-      "historicalEvolution": "The passive-based compound 'most-ordered' is a modern menu and e-commerce formation, parallel to 'most-watched' and 'best-selling'."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɪf jʊr ˈɪntu ˈpɑstə, aʊr ˈtrʌfəl krim ˈpɑstə ɪz wʌn əv aʊr moʊst ˈɔrdərd ˈdɪʃəz/",
-     "fastIpa": "/ɪf jər ˈɪntə ˈpɑstə, aʊr ˈtrʌfəl krim ˈpɑstə ɪz wʌn əv aʊr moʊst ˈɔrdərd ˈdɪʃəz/",
-     "carefulSpeakerGuide": "If you're INto PASta, / our TRUFfle CREAM PASta / is ONE of our MOST-ORdered DISHes.",
-     "fastSpeechFeatures": [
-      "'You're' compresses to /jər/ and 'into' weakens to /ˈɪntə/.",
-      "The sentence has two rises: the condition opens, the recommendation lands."
-     ],
-     "intonationAndChunking": "If you're into pasta ↗, our truffle cream pasta is one of our most-ordered DISHes ↘.",
-     "keyDifference": "Fluent delivery treats the condition as a quick check and gives the dish name and popularity claim full, appetizing weight."
-    },
-    "naturalSpeechIpa": "/ɪf jər ˈɪntə ˈpɑstə, aʊr ˈtrʌfəl krim ˈpɑstə ɪz wʌn əv aʊr moʊst ˈɔrdərd ˈdɪʃəz/",
-    "grammar": {
-     "structure": "A conditional sentence: the 'If...' protasis checks the customer's taste, and the main clause recommends a specific dish with a popularity claim.",
-     "points": [
-      {
-       "label": "Conditional taste check",
-       "excerpt": "If you're into pasta",
-       "explanation": "The if-clause makes the recommendation contingent on preference, so the advice feels personal rather than scripted."
-      },
-      {
-       "label": "Partitive superlative",
-       "excerpt": "one of our most-ordered dishes",
-       "explanation": "'One of' plus a superlative group places the dish inside the top set without overclaiming first place."
+      "focus": "I'll get that right out for you",
+      "analysis": {
+        "translation": "我马上给您上。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — classic American server phrasing; \"get that right out for you\" is a stock line promising quick service.",
+          "evidence": [
+            "\"get ... out\" means bring food out from the kitchen to the table.",
+            "\"right\" intensifies to mean immediately.",
+            "\"for you\" is the friendly service-industry add-on typical of American hospitality talk."
+          ]
+        },
+        "terms": [
+          {
+            "term": "get something right out",
+            "chinese": "马上送出来",
+            "ipa": "/ˈɡɛt ˌsʌmθɪŋ ˌraɪt ˈaʊt/",
+            "originalMeaning": "To bring or send something out very soon, typically food from a kitchen; here the server promises the pasta quickly.",
+            "synonyms": [
+              "bring it right out",
+              "have it out shortly",
+              "get it out ASAP"
+            ],
+            "antonyms": [
+              "keep someone waiting"
+            ],
+            "examples": [
+              "Your drinks are ready — I'll get them right out.",
+              "Let me get that refund right out to you."
+            ],
+            "historicalEvolution": "Right meaning \"immediately\" (right away) is old; this service phrase is a modern American restaurant formula."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪl ˈɡɛt ˈðæt ˈraɪt ˈaʊt fɔr ˈju/",
+          "fastIpa": "/əl ˈɡɛʔ ðæt ˈraɪɾ ˈaʊt fər jə/",
+          "carefulSpeakerGuide": "I'll GET that RIGHT OUT for you.",
+          "fastSpeechFeatures": [
+            "\"get that\": the /t/ is glottalized before /ð/, [ɡɛʔ ðæt].",
+            "\"right out\": the /t/ flaps between vowels across the word boundary, [raɪɾaʊt].",
+            "\"for you\": both reduce, [fər jə]."
+          ],
+          "intonationAndChunking": "I'll get that right OUT for you. ↘ — one chunk, falling after \"out\"; focus on \"right out.\"",
+          "keyDifference": "Careful speech separates \"right\" and \"out\"; fluent speech flaps the /t/ and links them into [raɪɾaʊt]."
+        },
+        "grammar": {
+          "structure": "Main clause: \"I'll get\" + object \"that\" + particle \"out\" (intensified by \"right\") + beneficiary \"for you.\"",
+          "points": [
+            {
+              "label": "Separable phrasal verb with object pronoun",
+              "excerpt": "get that right out",
+              "explanation": "With a pronoun object, it must go between the verb and the particle: \"get that out,\" not \"get out that\"; \"right\" sits before the particle."
+            },
+            {
+              "label": "Will for a promise",
+              "excerpt": "I'll",
+              "explanation": "\"Will\" here offers a promise of action, typical in service talk."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a busy restaurant: a server turns toward the open kitchen pass with a notepad in hand, smiling back over his shoulder at a seated guest; warm, bustling evening lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əl ˈɡɛʔ ðæt ˈraɪɾ ˈaʊt fər jə/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of a server recommending a creamy truffle pasta dish to a customer in a restaurant, a plated pasta dish visible on a nearby tray, medium shot, warm light, no readable text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "09",
-   "text": "And if you're in the mood for something lighter, the grilled salmon is always a solid choice.",
-   "speaker": "服务员",
-   "ipa": "/ən ɪf jər ɪn ðə mud fər ˈsʌmθɪŋ ˈlaɪtər, ðə ɡrɪld ˈsæmən ɪz ˈɔlweɪz ə ˈsɑləd tʃɔɪs/",
-   "image": "rednote/live-lep055/09.webp",
-   "sourcePanels": [
-    12,
-    13
-   ],
-   "focus": "in the mood for something lighter",
-   "analysis": {
-    "translation": "如果你想吃点清淡的，烤三文鱼永远是个稳妥的选择。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — a model second recommendation: the server offers an alternative keyed to a different appetite ('in the mood for something lighter') and certifies it with 'always a solid choice'. The caption splits it across two frames; the card merges the sentence.",
-     "evidence": [
-      "Offering two tracks—rich pasta, lighter salmon—covers the customer's unknown mood.",
-      "'Lighter' for food means less heavy or rich, not less weight on the plate."
-     ]
-    },
-    "terms": [
-     {
-      "term": "in the mood for",
-      "chinese": "有点想来点……、有兴致吃……",
-      "ipa": "/ɪn ðə mud fər/",
-      "originalMeaning": "Feeling like having or doing something right now. It names a temporary appetite or inclination, not a permanent preference.",
-      "synonyms": [
-       "feel like",
-       "be craving (stronger)",
-       "be up for"
+    {
+      "id": "14",
+      "text": "Excuse me?",
+      "speaker": "女客",
+      "ipa": "/skjuz mi/",
+      "image": "rednote/live-lep055/14.webp",
+      "sourcePanels": [
+        19
       ],
-      "antonyms": [
-       "not feel like",
-       "be in no mood for"
-      ],
-      "examples": [
-       "I'm in the mood for something spicy.",
-       "She's in the mood for a walk."
-      ],
-      "historicalEvolution": "'Mood' comes from Old English 'mod' (mind, spirit, courage); the appetite sense treats a passing state of mind as the guide."
-     },
-     {
-      "term": "something lighter",
-      "chinese": "清淡一点的东西",
-      "ipa": "/ˈsʌmθɪŋ ˈlaɪtər/",
-      "originalMeaning": "Food that is less rich, heavy, or filling. The comparative 'lighter' is measured against the richer option just offered.",
-      "synonyms": [
-       "something light",
-       "a lighter option",
-       "something less rich"
-      ],
-      "antonyms": [
-       "something heavy",
-       "something richer"
-      ],
-      "examples": [
-       "I'd like something lighter for lunch.",
-       "Is there something lighter than the cream pasta?"
-      ],
-      "historicalEvolution": "The food sense of 'light'—easy to digest, not heavy—has been part of English dietary language for centuries."
-     },
-     {
-      "term": "a solid choice",
-      "chinese": "稳妥不出错的选择",
-      "ipa": "/ə ˈsɑləd tʃɔɪs/",
-      "originalMeaning": "A dependable, good-quality option that is unlikely to disappoint. 'Solid' borrows the physical sense—firm, reliable, no hidden weakness.",
-      "synonyms": [
-       "a safe bet",
-       "a reliable choice",
-       "a good pick"
-      ],
-      "antonyms": [
-       "a risky choice",
-       "a bad bet"
-      ],
-      "examples": [
-       "The salmon is always a solid choice.",
-       "For beginners, it's a solid choice."
-      ],
-      "historicalEvolution": "'Solid' (Latin 'solidus', firm) extended from physical firmness to reliability; the choice sense is a modern everyday metaphor."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ənd ɪf jʊr ɪn ðə mud fər ˈsʌmθɪŋ ˈlaɪtər, ðə ɡrɪld ˈsæmən ɪz ˈɔlweɪz ə ˈsɑləd tʃɔɪs/",
-     "fastIpa": "/ən ɪf jər ɪn ðə mud fər ˈsʌmθɪŋ ˈlaɪtər, ðə ɡrɪld ˈsæmən ɪz ˈɔlweɪz ə ˈsɑləd tʃɔɪs/",
-     "carefulSpeakerGuide": "And if you're / in the MOOD for SOMEthing LIGHTer, / the GRILLED SAMon / is ALways a SOLid CHOICE.",
-     "fastSpeechFeatures": [
-      "'And' reduces to /ən/ and 'you're' to /jər/.",
-      "'For' weakens to /fər/ inside 'in the mood for'."
-     ],
-     "intonationAndChunking": "And if you're in the mood for something lighter ↗, the grilled salmon is always a solid CHOICE ↘.",
-     "keyDifference": "Fluent delivery makes the condition a quick, friendly check and lands firmly on 'solid choice'—the guarantee is the point."
-    },
-    "naturalSpeechIpa": "/ən ɪf jər ɪn ðə mud fər ˈsʌmθɪŋ ˈlaɪtər, ðə ɡrɪld ˈsæmən ɪz ˈɔlweɪz ə ˈsɑləd tʃɔɪs/",
-    "grammar": {
-     "structure": "A conditional sentence coordinated loosely to the previous recommendation by initial 'And': an if-clause naming the appetite, then a main clause certifying the salmon.",
-     "points": [
-      {
-       "label": "Sentence-initial 'And'",
-       "excerpt": "And if you're in the mood",
-       "explanation": "The initial 'And' chains this recommendation to the previous one as the next item in a spoken list—natural in speech, optional in writing."
-      },
-      {
-       "label": "Timeless certification",
-       "excerpt": "is always a solid choice",
-       "explanation": "The adverb 'always' plus the present tense turns one dish into a standing guarantee."
+      "focus": "Excuse me",
+      "analysis": {
+        "translation": "不好意思？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"Excuse me\" is the standard polite way to get a server's attention, but intonation matters: Americans say it with a light rise or level tone; a sharp rising \"Excuse me?\" can sound like \"Pardon?\" or indignation.",
+          "evidence": [
+            "\"Excuse me\" is the normal attention-getter in restaurants and shops.",
+            "A strongly rising \"Excuse me?\" often means \"What did you say?\" or signals offense.",
+            "Snapping fingers or calling \"Waiter!\" would be rude; this is the polite option."
+          ]
+        },
+        "terms": [
+          {
+            "term": "excuse me",
+            "chinese": "打扰一下",
+            "ipa": "/ɪkˈskjuz mi/",
+            "originalMeaning": "A polite phrase used to get attention, interrupt, apologize or ask someone to repeat; here the guest calls a server over.",
+            "synonyms": [
+              "pardon me",
+              "sorry to bother you"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Excuse me, do you know where the restrooms are?",
+              "Excuse me — I think you dropped your keys."
+            ],
+            "historicalEvolution": "Excuse comes from Latin excusare \"to free from blame\"; \"excuse me\" as a polite formula dates back several centuries."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪkˈskjuz mi/",
+          "fastIpa": "/skjuz mi/",
+          "carefulSpeakerGuide": "ex-CUSE me?",
+          "fastSpeechFeatures": [
+            "\"Excuse\": the unstressed first syllable often nearly disappears, [ˈskjuz].",
+            "\"Excuse me\": the verb ends in /z/, not /s/, [kjuz]."
+          ],
+          "intonationAndChunking": "exCUSE me? ↗ — a gentle rise to call attention; focus on \"cuse.\"",
+          "keyDifference": "Careful speech keeps the [ɪk] syllable; fluent speech clips it to \"'scuse me.\""
+        },
+        "grammar": {
+          "structure": "Imperative \"Excuse\" + object \"me,\" used as a fixed expression.",
+          "points": [
+            {
+              "label": "Fixed expression (imperative form)",
+              "excerpt": "Excuse me",
+              "explanation": "Grammatically an imperative, but it works as a set politeness formula, not a real command."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in an elegant restaurant: a young woman seated at a table politely raises her hand slightly to catch the eye of a server walking past; soft, warm evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/skjuz mi/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of a server presenting grilled salmon as a lighter alternative in a restaurant, the fish plated with vegetables, a customer considering it, medium shot, warm natural light, no readable text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "10",
-   "text": "That sounds great.",
-   "speaker": "女客",
-   "ipa": "/ðæt saʊndz ɡreɪt/",
-   "image": "rednote/live-lep055/10.webp",
-   "sourcePanels": [
-    14
-   ],
-   "focus": "That sounds great",
-   "analysis": {
-    "translation": "听起来不错。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'That sounds great' is the standard American acceptance reaction to a suggestion. 'Sounds' evaluates the description rather than the food itself, which the customer has not tasted yet.",
-     "evidence": [
-      "It is warmer than a bare 'OK' and keeps the exchange moving toward a decision.",
-      "The same frame grades plans, prices, and invitations: 'That sounds fun / expensive / perfect.'"
-     ]
-    },
-    "terms": [
-     {
-      "term": "that sounds...",
-      "chinese": "听起来……",
-      "ipa": "/ðæt saʊndz/",
-      "originalMeaning": "A reaction frame judging something by its description. The speaker evaluates the report, not the thing itself.",
-      "synonyms": [
-       "that seems...",
-       "that looks... (for visible things)"
+    {
+      "id": "15",
+      "text": "I was wondering if you could tell me what today's specialty is.",
+      "speaker": "女客",
+      "ipa": "/aɪ wəz ˈwʌndərɪŋ ɪf jə kəd ˈtɛl mi wʌt̚ təˈdeɪz ˈspɛʃəlti ɪz/",
+      "image": "rednote/live-lep055/15.webp",
+      "sourcePanels": [
+        20,
+        21
       ],
-      "antonyms": [],
-      "examples": [
-       "That sounds great—I'll try it.",
-       "That sounds like a long drive."
-      ],
-      "historicalEvolution": "'Sound' as a verb of seeming comes from the idea that reports reach us through hearing; the evaluative frame is centuries old."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ðæt saʊndz ɡreɪt/",
-     "fastIpa": "/ðæt saʊndz ɡreɪt/",
-     "carefulSpeakerGuide": "That SOUNDS GREAT.",
-     "fastSpeechFeatures": [
-      "No reductions; the two content words carry equal weight.",
-      "A warm final fall performs agreement."
-     ],
-     "intonationAndChunking": "That sounds GREAT ↘.",
-     "keyDifference": "Fluent delivery is compact and warm—an acceptance token, not an analysis."
-    },
-    "naturalSpeechIpa": "/ðæt saʊndz ɡreɪt/",
-    "grammar": {
-     "structure": "A simple clause: subject 'That' + linking verb 'sounds' + adjective complement 'great'.",
-     "points": [
-      {
-       "label": "Perception linking verb",
-       "excerpt": "sounds great",
-       "explanation": "'Sounds' links the suggestion to its evaluation; the adjective, not an adverb, completes the structure because it describes 'that', not the manner of sounding."
+      "focus": "I was wondering if you could tell me",
+      "analysis": {
+        "translation": "我想问一下，你能告诉我今天的特色菜是什么吗？",
+        "americanEnglish": {
+          "status": "not_american",
+          "explanation": "No — the frame \"I was wondering if you could tell me\" is perfectly polite American English, but \"today's specialty\" is the wrong word: a specialty is a dish a restaurant is known for, while the dish of the day is a special. Americans say \"I was wondering if you could tell me what today's special is\" or \"... what the specials are today.\"",
+          "evidence": [
+            "\"I was wondering if you could ...\" is a standard, very polite American request frame.",
+            "\"specialty\" means a signature dish (\"Their specialty is barbecue\"), not a daily offer.",
+            "\"today's special\" or \"the specials\" is the restaurant term — as the server's reply shows.",
+            "The embedded question correctly uses statement order: \"what today's specialty is.\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "I was wondering if you could",
+            "chinese": "不知道您能不能……",
+            "ipa": "/aɪ wəz ˈwʌndərɪŋ ɪf ju kʊd/",
+            "originalMeaning": "A very polite, indirect frame for making a request; here the guest softens her question to the server.",
+            "synonyms": [
+              "could you",
+              "would you mind",
+              "do you think you could"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I was wondering if you could send me the slides after the meeting.",
+              "I was wondering if you could cover my shift on Saturday."
+            ],
+            "historicalEvolution": "Wonder comes from Old English wundrian; the past progressive as a politeness softener is well established in modern English."
+          },
+          {
+            "term": "today's special",
+            "chinese": "今日特色菜",
+            "ipa": "/təˌdeɪz ˈspɛʃəl/",
+            "originalMeaning": "A dish a restaurant offers only on a particular day, often not on the regular menu; the line says \"today's specialty,\" but this is the term that fits.",
+            "synonyms": [
+              "the special",
+              "dish of the day",
+              "daily special"
+            ],
+            "antonyms": [
+              "regular menu item"
+            ],
+            "examples": [
+              "Today's special is a mushroom risotto for eighteen dollars.",
+              "I always ask about the specials before I look at the menu."
+            ],
+            "historicalEvolution": "Special as a noun for a featured item or offer dates from the early twentieth century in American English."
+          },
+          {
+            "term": "specialty",
+            "chinese": "招牌菜",
+            "ipa": "/ˈspɛʃəlti/",
+            "originalMeaning": "A product or dish a place or person is especially known for; it does not mean the dish of the day, which is why it misfires here.",
+            "synonyms": [
+              "signature dish",
+              "house specialty"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The diner's specialty is chicken-fried steak.",
+              "Homemade pie is my grandmother's specialty."
+            ],
+            "historicalEvolution": "From Old French especialte; the sense \"a product one is noted for\" developed in the 1800s. British English often uses speciality."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪ wəz ˈwʌndərɪŋ ɪf ju kʊd ˈtɛl mi ˈwʌt təˈdeɪz ˈspɛʃəlti ɪz/",
+          "fastIpa": "/aɪ wəz ˈwʌndərɪŋ ɪf jə kəd ˈtɛl mi wʌt̚ təˈdeɪz ˈspɛʃəlti ɪz/",
+          "carefulSpeakerGuide": "I was WON-der-ing / if you could TELL me / what to-DAY'S SPE-cial-ty is.",
+          "fastSpeechFeatures": [
+            "\"was\": weak form [wəz].",
+            "\"you could\": reduces to [jə kəd].",
+            "\"what today's\": the /t/ of \"what\" merges with the /t/ of \"today's\" as one held stop.",
+            "\"wondering\": three syllables with rhotic [ər], [ˈwʌndərɪŋ]."
+          ],
+          "intonationAndChunking": "I was WONdering / if you could TELL me / what today's SPEcialty is. ↘ — falling, as an indirect question; focus on \"specialty.\"",
+          "keyDifference": "Careful speech gives \"you could\" full vowels; fluent speech reduces them and merges the t's in \"what today's.\""
+        },
+        "grammar": {
+          "structure": "Main clause \"I was wondering\" + if-clause \"if you could tell me\" + embedded wh-clause \"what today's specialty is.\"",
+          "points": [
+            {
+              "label": "Past progressive for politeness",
+              "excerpt": "I was wondering",
+              "explanation": "The past progressive distances the request from the present, making it softer than \"I wonder\" or \"Can you tell me.\""
+            },
+            {
+              "label": "Embedded question",
+              "excerpt": "what today's specialty is",
+              "explanation": "Inside another clause, a wh-question uses statement order (subject + verb), so \"is\" comes last, not \"what is today's specialty.\""
+            },
+            {
+              "label": "Modal could in a request",
+              "excerpt": "if you could tell me",
+              "explanation": "\"Could\" is more tentative than \"can,\" adding another layer of politeness."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a refined restaurant: a young woman looks up courteously at a server who has just stopped at her table, her hands resting on a closed menu as she asks a question; soft, warm evening lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ wəz ˈwʌndərɪŋ ɪf jə kəd ˈtɛl mi wʌt̚ təˈdeɪz ˈspɛʃəlti ɪz/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of a restaurant customer smiling with approval at a server's suggestion, menu lowered, medium close shot, warm natural light, no readable text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "11",
-   "text": "I'll go with the truffle pasta, please.",
-   "speaker": "女客",
-   "ipa": "/aɪl ɡoʊ wɪð ðə ˈtrʌfəl ˈpɑstə, pliz/",
-   "image": "rednote/live-lep055/11.webp",
-   "sourcePanels": [
-    15
-   ],
-   "focus": "I'll go with the truffle pasta",
-   "analysis": {
-    "translation": "我就要黑松露意面，谢谢。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'I'll go with...' is the friendliest American ordering formula, and the recap card teaches it as a target phrase. It presents the decision as settling on one option after hearing the choices, and the trailing 'please' completes the politeness.",
-     "evidence": [
-      "'Go with' suits a choice among discussed options better than 'take', which can sound more transactional.",
-      "It is the Intermediate counterpart to the Beginner's bare 'I'll take the pasta.'"
-     ]
-    },
-    "terms": [
-     {
-      "term": "go with",
-      "chinese": "选定、决定要（某选项）",
-      "ipa": "/ɡoʊ wɪð/",
-      "originalMeaning": "To choose one option after considering alternatives. The motion image is of accompanying the chosen option forward.",
-      "synonyms": [
-       "choose",
-       "pick",
-       "settle on"
+    {
+      "id": "16",
+      "text": "Today's special is slow-roasted lamb chops.",
+      "speaker": "服务员",
+      "ipa": "/təˈdeɪz ˈspɛʃəl z ˌsloʊ ˈroʊstɪd ˈlæm ˈtʃɑps/",
+      "image": "rednote/live-lep055/16.webp",
+      "sourcePanels": [
+        22
       ],
-      "antonyms": [
-       "pass on",
-       "skip"
-      ],
-      "examples": [
-       "I'll go with the truffle pasta.",
-       "Let's go with the earlier design."
-      ],
-      "historicalEvolution": "The choice sense of 'go with' extends the accompaniment sense (go along with a person) to options—modern conversational American usage."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪl ɡoʊ wɪð ðə ˈtrʌfəl ˈpɑstə, pliz/",
-     "fastIpa": "/aɪl ɡoʊ wɪð ðə ˈtrʌfəl ˈpɑstə, pliz/",
-     "carefulSpeakerGuide": "I'll GO with / the TRUFfle PASta, / PLEASE.",
-     "fastSpeechFeatures": [
-      "'I'll' is one syllable.",
-      "Stress lands on 'go', the dish name, and the final courtesy word."
-     ],
-     "intonationAndChunking": "I'll go with the truffle PASta ↘, please ↘.",
-     "keyDifference": "Fluent delivery is decisive but warm—the courtesy tail keeps the decision from sounding like a command."
-    },
-    "naturalSpeechIpa": "/aɪl ɡoʊ wɪð ðə ˈtrʌfəl ˈpɑstə, pliz/",
-    "grammar": {
-     "structure": "A decision clause: subject 'I' + contracted ''ll' + phrasal verb 'go with' + the chosen dish, closed by the politeness marker 'please'.",
-     "points": [
-      {
-       "label": "Phrasal decision verb",
-       "excerpt": "go with the truffle pasta",
-       "explanation": "'Go with' functions as a single choice verb; its object is the selected item, and the earlier discussion supplies the rejected alternatives."
-      },
-      {
-       "label": "Trailing politeness marker",
-       "excerpt": "please",
-       "explanation": "The final 'please' is set off by a comma in writing and a small intonation break in speech; it softens the decision into a request."
+      "focus": "slow-roasted lamb chops",
+      "analysis": {
+        "translation": "今天的特色菜是慢烤羊排。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural restaurant wording; \"today's special\" and \"slow-roasted\" are standard menu language.",
+          "evidence": [
+            "\"Today's special is ...\" is the usual way servers announce the dish of the day.",
+            "\"slow-roasted\" is common menu vocabulary for meat cooked at low heat for a long time.",
+            "\"lamb chops\" is the standard name for this cut."
+          ]
+        },
+        "terms": [
+          {
+            "term": "slow-roasted",
+            "chinese": "慢烤的",
+            "ipa": "/ˌsloʊ ˈroʊstɪd/",
+            "originalMeaning": "Cooked in an oven at low temperature for a long time, making meat tender; here it describes the lamb.",
+            "synonyms": [
+              "slow-cooked",
+              "low-and-slow"
+            ],
+            "antonyms": [
+              "flash-seared",
+              "quick-cooked"
+            ],
+            "examples": [
+              "The slow-roasted pork falls apart when you touch it with a fork.",
+              "She served slow-roasted tomatoes over pasta."
+            ],
+            "historicalEvolution": "A modern culinary compound; slow cooking terms spread on menus in the late twentieth century."
+          },
+          {
+            "term": "lamb chops",
+            "chinese": "羊排",
+            "ipa": "/ˈlæm ˌtʃɑps/",
+            "originalMeaning": "Cuts of lamb that include a rib or loin bone; here the special dish.",
+            "synonyms": [
+              "lamb cutlets",
+              "rack of lamb"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He grilled lamb chops with rosemary and garlic.",
+              "The lamb chops come with mashed potatoes and green beans."
+            ],
+            "historicalEvolution": "Chop in the sense \"a cut of meat\" dates from the 1600s, from the verb chop."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/təˈdeɪz ˈspɛʃəl ɪz ˈsloʊ ˈroʊstɪd ˈlæm ˈtʃɑps/",
+          "fastIpa": "/təˈdeɪz ˈspɛʃəl z ˌsloʊ ˈroʊstɪd ˈlæm ˈtʃɑps/",
+          "carefulSpeakerGuide": "to-DAY'S SPE-cial / is SLOW-ROAST-ed LAMB CHOPS.",
+          "fastSpeechFeatures": [
+            "\"special is\": \"is\" reduces to [z] and links to the dark l, [ˈspɛʃəlz].",
+            "\"lamb\": the b is silent, [læm].",
+            "\"chops\": General American [tʃɑps], unrounded vowel."
+          ],
+          "intonationAndChunking": "Today's SPEcial / is slow-roasted LAMB chops. ↘ — falling announcement; focus on \"lamb chops.\"",
+          "keyDifference": "Careful speech says \"is\" as a separate word; fluent speech shrinks it to [z] attached to \"special.\""
+        },
+        "grammar": {
+          "structure": "Subject \"Today's special\" + linking verb \"is\" + noun phrase complement \"slow-roasted lamb chops.\"",
+          "points": [
+            {
+              "label": "Compound participial adjective",
+              "excerpt": "slow-roasted",
+              "explanation": "Adverb + past participle, hyphenated before the noun, describing how the meat was cooked."
+            },
+            {
+              "label": "Possessive with a time noun",
+              "excerpt": "Today's special",
+              "explanation": "Time nouns take the possessive 's (today's, tomorrow's) to mean \"the special of today.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in an upscale restaurant: a server stands beside a table describing the day's dish to a seated woman, with a plate of glistening roasted lamb chops on a nearby serving station; warm, natural evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/təˈdeɪz ˈspɛʃəl z ˌsloʊ ˈroʊstɪd ˈlæm ˈtʃɑps/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of a customer confidently ordering a pasta dish while a server nods and writes, medium shot, warm restaurant light, order pad kept blank, no readable text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "12",
-   "text": "Great choice.",
-   "speaker": "服务员",
-   "ipa": "/ɡreɪt tʃɔɪs/",
-   "image": "rednote/live-lep055/12.webp",
-   "sourcePanels": [
-    16
-   ],
-   "focus": "Great choice",
-   "analysis": {
-    "translation": "好选择。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Great choice' is the standard American server compliment for an order. It validates the customer's decision and costs the server nothing; contrast the Beginner segment, where no such warmth appears.",
-     "evidence": [
-      "Servers use it for almost any order—it is a ritual compliment, not a literal ranking.",
-      "The fuller form would be 'That's a great choice.'"
-     ]
-    },
-    "terms": [
-     {
-      "term": "great choice",
-      "chinese": "好选择、选得好",
-      "ipa": "/ɡreɪt tʃɔɪs/",
-      "originalMeaning": "A praise formula for a decision just made. In service settings it reassures the chooser that they chose well.",
-      "synonyms": [
-       "good choice",
-       "excellent choice",
-       "nice pick"
+    {
+      "id": "17",
+      "text": "The lamb is sourced fresh this morning, incredibly tender.",
+      "speaker": "服务员",
+      "ipa": "/ðə ˈlæm z ˈsɔrs ˈfrɛʃ ðɪs ˈmɔrnɪŋ | ɪnˈkrɛdəbli ˈtɛndər/",
+      "image": "rednote/live-lep055/17.webp",
+      "sourcePanels": [
+        23,
+        24
       ],
-      "antonyms": [
-       "bad choice (rarely said to a customer)"
-      ],
-      "examples": [
-       "The salmon? Great choice.",
-       "Great choice—it's our most popular dish."
-      ],
-      "historicalEvolution": "'Choice' comes from Old French 'chois', from a Germanic verb of testing and selecting; the praise formula is modern service English."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɡreɪt tʃɔɪs/",
-     "fastIpa": "/ɡreɪt tʃɔɪs/",
-     "carefulSpeakerGuide": "GREAT CHOICE.",
-     "fastSpeechFeatures": [
-      "Both words are stressed, with the peak on 'great'."
-     ],
-     "intonationAndChunking": "GREAT choice ↘ (warm, approving fall)",
-     "keyDifference": "Nothing reduces; the compliment is delivered as a small, complete reward."
-    },
-    "naturalSpeechIpa": "/ɡreɪt tʃɔɪs/",
-    "grammar": {
-     "structure": "A verbless praise fragment: adjective 'Great' + noun 'choice', with 'That's a' ellipsed.",
-     "points": [
-      {
-       "label": "Elliptical compliment",
-       "excerpt": "Great choice",
-       "explanation": "The missing frame is recovered from the situation—the order just placed is the choice being praised."
+      "focus": "sourced fresh this morning",
+      "analysis": {
+        "translation": "羊肉是今天早上新鲜采购的，特别嫩。",
+        "americanEnglish": {
+          "status": "not_american",
+          "explanation": "No — the present tense clashes with \"this morning\" (it should be \"was sourced\"), and \"sourced\" is menu jargon rather than speech. An American server would say \"We got the lamb in fresh this morning, and it's incredibly tender.\"",
+          "evidence": [
+            "A finished event \"this morning\" needs the past: \"was sourced,\" not \"is sourced.\"",
+            "\"sourced\" fits menus and marketing; in conversation \"we got it in\" or \"it came in\" is natural.",
+            "The tacked-on \"incredibly tender\" works in speech but sounds smoother as \"and it's incredibly tender.\"",
+            "\"incredibly tender\" itself is a natural, common way to praise meat."
+          ]
+        },
+        "terms": [
+          {
+            "term": "sourced fresh",
+            "chinese": "新鲜采购",
+            "ipa": "/ˌsɔrst ˈfrɛʃ/",
+            "originalMeaning": "Obtained from a supplier while still fresh; \"source\" as a verb is a business and menu word. Here it claims the lamb arrived fresh that morning.",
+            "synonyms": [
+              "delivered fresh",
+              "came in fresh",
+              "freshly bought"
+            ],
+            "antonyms": [
+              "frozen",
+              "stale"
+            ],
+            "examples": [
+              "All our seafood is sourced fresh from local fishermen.",
+              "The bakery sources its flour from a mill upstate."
+            ],
+            "historicalEvolution": "Source as a verb meaning \"obtain from a supplier\" became common in business English in the late twentieth century."
+          },
+          {
+            "term": "incredibly tender",
+            "chinese": "特别嫩",
+            "ipa": "/ɪnˈkrɛdəbli ˈtɛndər/",
+            "originalMeaning": "Extremely soft and easy to cut or chew; tender describes meat that isn't tough. Here it praises the lamb.",
+            "synonyms": [
+              "melt-in-your-mouth",
+              "super tender",
+              "fall-off-the-bone"
+            ],
+            "antonyms": [
+              "tough",
+              "chewy"
+            ],
+            "examples": [
+              "The brisket was incredibly tender after twelve hours in the smoker.",
+              "Marinate the chicken overnight and it'll be incredibly tender."
+            ],
+            "historicalEvolution": "Tender comes from Old French tendre, from Latin tener \"soft, delicate\"; incredibly as a plain intensifier is modern."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ðə ˈlæm ɪz ˈsɔrst ˈfrɛʃ ðɪs ˈmɔrnɪŋ | ɪnˈkrɛdəbli ˈtɛndər/",
+          "fastIpa": "/ðə ˈlæm z ˈsɔrs ˈfrɛʃ ðɪs ˈmɔrnɪŋ | ɪnˈkrɛdəbli ˈtɛndər/",
+          "carefulSpeakerGuide": "The LAMB is SOURCED FRESH this MORN-ing, / in-CRED-i-bly TEN-der.",
+          "fastSpeechFeatures": [
+            "\"lamb is\": \"is\" reduces to [z], [læmz].",
+            "\"sourced fresh\": the /t/ ending of sourced drops before /f/, [sɔrs frɛʃ].",
+            "\"incredibly\": the middle vowel reduces, [ɪnˈkrɛdəbli]."
+          ],
+          "intonationAndChunking": "The LAMB is sourced FRESH this MORNing, ↘ / inCREDibly TENder. ↘ — two falling groups; focus on \"fresh\" and \"tender.\"",
+          "keyDifference": "Careful speech keeps the past-tense /t/ in \"sourced\"; fluent speech drops it before \"fresh,\" so it sounds like \"source fresh.\""
+        },
+        "grammar": {
+          "structure": "Main clause \"The lamb is sourced fresh this morning\" (passive + adjective + time phrase) + loosely attached adjective phrase \"incredibly tender.\"",
+          "points": [
+            {
+              "label": "Present passive with a past time phrase",
+              "excerpt": "is sourced fresh this morning",
+              "explanation": "The present simple passive \"is sourced\" describes a habit, but \"this morning\" names a finished event, so the past passive \"was sourced\" is needed."
+            },
+            {
+              "label": "Depictive adjective",
+              "excerpt": "sourced fresh",
+              "explanation": "\"Fresh\" describes the lamb's state when it was obtained, not the manner of sourcing, so it stays an adjective, not \"freshly.\""
+            },
+            {
+              "label": "Verbless supplementary phrase",
+              "excerpt": "incredibly tender",
+              "explanation": "An adjective phrase added after a comma, describing the lamb; fuller speech would say \"and it's incredibly tender.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up in a restaurant: a server's hand gestures toward a plate of perfectly cooked, juicy lamb chops on a white plate as a seated guest leans in with interest; warm, natural evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈlæm z ˈsɔrs ˈfrɛʃ ðɪs ˈmɔrnɪŋ | ɪnˈkrɛdəbli ˈtɛndər/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of a server smiling approval at a customer's order, nodding over an order pad, medium close shot, warm restaurant light, pad kept blank, no readable text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "13",
-   "text": "I'll get that right out for you.",
-   "speaker": "服务员",
-   "ipa": "/aɪl ɡɛt ðæt raɪt aʊt fər jə/",
-   "image": "rednote/live-lep055/13.webp",
-   "sourcePanels": [
-    17
-   ],
-   "focus": "I'll get that right out for you",
-   "analysis": {
-    "translation": "我马上就给您上（这道菜）。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'I'll get that right out for you' is classic American server language promising prompt delivery. 'Right out' means out from the kitchen immediately; 'for you' adds the personal-service warmth the Beginner segment lacked.",
-     "evidence": [
-      "The promise concerns speed of service, not cooking quality.",
-      "The same frame works for drinks, checks, and refills."
-     ]
-    },
-    "terms": [
-     {
-      "term": "get something right out",
-      "chinese": "马上把……端出来/送出来",
-      "ipa": "/ɡɛt ˈsʌmθɪŋ raɪt aʊt/",
-      "originalMeaning": "To bring something out promptly, especially food or drink from a kitchen. 'Right' intensifies the immediacy: without delay.",
-      "synonyms": [
-       "bring that right out",
-       "have that out in a minute"
+    {
+      "id": "18",
+      "text": "That sounds wonderful.",
+      "speaker": "女客",
+      "ipa": "/ðæʔ ˈsaʊnz ˈwʌndərfəl/",
+      "image": "rednote/live-lep055/18.webp",
+      "sourcePanels": [
+        25
       ],
-      "antonyms": [
-       "make you wait",
-       "take a while"
-      ],
-      "examples": [
-       "I'll get that right out for you.",
-       "Can you get the check right out?"
-      ],
-      "historicalEvolution": "'Right' as an intensifier of immediacy ('right away', 'right out') is an old adverbial use meaning directly or exactly."
-     },
-     {
-      "term": "for you",
-      "chinese": "为您（服务对象标记）",
-      "ipa": "/fər jə/",
-      "originalMeaning": "A benefactive phrase naming the person served. In service formulas it personalizes an otherwise routine action.",
-      "synonyms": [
-       "for your table",
-       "coming right up (the alternative formula)"
-      ],
-      "antonyms": [],
-      "examples": [
-       "I'll get that right out for you.",
-       "Let me check that for you."
-      ],
-      "historicalEvolution": "The benefactive 'for' is one of English's oldest prepositional uses; its service-formula role is a modern politeness routine."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪl ɡɛt ðæt raɪt aʊt fər ju/",
-     "fastIpa": "/aɪl ɡɛt ðæt raɪt aʊt fər jə/",
-     "carefulSpeakerGuide": "I'll GET that / RIGHT OUT / for YOU.",
-     "fastSpeechFeatures": [
-      "'For you' compresses to /fər jə/.",
-      "Stress peaks on 'get', 'right out', and 'you'."
-     ],
-     "intonationAndChunking": "I'll get that right OUT for you ↘.",
-     "keyDifference": "Fluent delivery is brisk and reassuring—the speed of the sentence backs up the promise it makes."
-    },
-    "naturalSpeechIpa": "/aɪl ɡɛt ðæt raɪt aʊt fər jə/",
-    "grammar": {
-     "structure": "A service-promise clause: subject 'I' + contracted ''ll' + verb 'get' + object 'that' + particle phrase 'right out' + benefactive 'for you'.",
-     "points": [
-      {
-       "label": "Promptness particle phrase",
-       "excerpt": "right out",
-       "explanation": "'Right out' compresses direction and speed into one phrase: out of the kitchen, right away."
-      },
-      {
-       "label": "Deictic object",
-       "excerpt": "that",
-       "explanation": "'That' points to the dish just ordered without repeating its name—the shared context carries the reference."
+      "focus": "That sounds wonderful",
+      "analysis": {
+        "translation": "听起来太棒了。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural, warm reaction; \"wonderful\" sounds a little more refined than \"great,\" fitting a nicer restaurant.",
+          "evidence": [
+            "\"That sounds\" + adjective is the standard reaction to a description.",
+            "\"wonderful\" adds enthusiasm with a slightly polished register.",
+            "Common across English-speaking countries."
+          ]
+        },
+        "terms": [
+          {
+            "term": "that sounds wonderful",
+            "chinese": "听起来太好了",
+            "ipa": "/ˌðæt ˌsaʊndz ˈwʌndərfəl/",
+            "originalMeaning": "An enthusiastic, polite response to a description or suggestion; here the guest welcomes the special.",
+            "synonyms": [
+              "that sounds amazing",
+              "that sounds lovely",
+              "that sounds great"
+            ],
+            "antonyms": [
+              "that doesn't sound appealing"
+            ],
+            "examples": [
+              "A week at the lake? That sounds wonderful.",
+              "\"We're having homemade lasagna tonight.\" \"That sounds wonderful.\""
+            ],
+            "historicalEvolution": "Wonderful, from Old English wundorfull, originally meant \"causing wonder\"; its use as general warm praise is long established."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈðæt ˈsaʊndz ˈwʌndərfəl/",
+          "fastIpa": "/ðæʔ ˈsaʊnz ˈwʌndərfəl/",
+          "carefulSpeakerGuide": "That SOUNDS WON-der-ful.",
+          "fastSpeechFeatures": [
+            "\"That\": glottal stop before /s/, [ðæʔ].",
+            "\"sounds\": the /d/ often drops, [saʊnz].",
+            "\"wonderful\": rhotic [ər], stress on the first syllable, [ˈwʌndərfəl]."
+          ],
+          "intonationAndChunking": "That sounds WONderful. ↘ — one falling chunk with a high start on \"won\"; focus on \"wonderful.\"",
+          "keyDifference": "Careful speech releases the /t/ and /d/; fluent speech glottalizes the /t/ and drops the /d/ in \"sounds.\""
+        },
+        "grammar": {
+          "structure": "Subject \"That\" + linking verb \"sounds\" + adjective complement \"wonderful.\"",
+          "points": [
+            {
+              "label": "Linking verb + adjective",
+              "excerpt": "sounds wonderful",
+              "explanation": "\"Sound\" takes an adjective describing the impression, not an adverb."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in an elegant restaurant: a young woman smiles warmly and places a hand on her chest in delight as a server describes a dish; soft candlelit evening lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðæʔ ˈsaʊnz ˈwʌndərfəl/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of a server turning briskly toward a restaurant kitchen to place an order, customer relaxing at the table, medium shot, warm natural light, no readable text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "14",
-   "text": "Excuse me?",
-   "speaker": "女客",
-   "ipa": "/ɪkˈskjuz mi/",
-   "image": "rednote/live-lep055/14.webp",
-   "sourcePanels": [
-    19
-   ],
-   "focus": "Excuse me",
-   "analysis": {
-    "translation": "你好？（招呼服务员）",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — with a polite rising tone, 'Excuse me?' is the standard American way to summon a server without snapping or shouting. The question intonation makes it a request for attention rather than an apology.",
-     "evidence": [
-      "Volume and tone decide politeness here; the words themselves are the correct tool.",
-      "It contrasts with the Beginner opener 'Hey', which grabs attention without courtesy."
-     ]
-    },
-    "terms": [
-     {
-      "term": "excuse me",
-      "chinese": "劳驾、不好意思（招呼/致歉）",
-      "ipa": "/ɪkˈskjuz mi/",
-      "originalMeaning": "A fixed politeness formula used to get attention, apologize lightly, or pass through. Context and intonation decide which job it does.",
-      "synonyms": [
-       "pardon me",
-       "sorry (British-leaning for attention)"
+    {
+      "id": "19",
+      "text": "Is it possible to make it slightly less salty?",
+      "speaker": "女客",
+      "ipa": "/ɪz ɪt ˈpɑsəbəl tə ˈmeɪk ɪt ˈslaɪʔli lɛs ˈsɔlti/",
+      "image": "rednote/live-lep055/19.webp",
+      "sourcePanels": [
+        26
       ],
-      "antonyms": [],
-      "examples": [
-       "Excuse me? Could we get the check?",
-       "Excuse me, coming through."
-      ],
-      "historicalEvolution": "Short for 'excuse me for interrupting'; 'excuse' comes from Latin 'excusare' (to free from blame)."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɪkˈskjuz mi/",
-     "fastIpa": "/ɪkˈskjuz mi/",
-     "carefulSpeakerGuide": "ExCUSE me?",
-     "fastSpeechFeatures": [
-      "Stress falls on 'Excuse'.",
-      "The rise at the end does the requesting."
-     ],
-     "intonationAndChunking": "Excuse ME ↗?",
-     "keyDifference": "Fluent delivery is short and rising; a falling tone would turn it into an apology or a challenge."
-    },
-    "naturalSpeechIpa": "/ɪkˈskjuz mi/",
-    "grammar": {
-     "structure": "A fixed formula fragment: verb 'Excuse' + object 'me', functioning as a complete attention request.",
-     "points": [
-      {
-       "label": "Formulaic imperative",
-       "excerpt": "Excuse me",
-       "explanation": "Although built like an imperative, the phrase is a ritual formula; its question mark records the rising, attention-seeking delivery rather than a literal question."
+      "focus": "Is it possible to make it slightly less salty",
+      "analysis": {
+        "translation": "可以稍微做得淡一点吗？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — clear and polite, though a bit formal; Americans more often say \"Could I get it with a little less salt?\" or \"Would it be possible to go light on the salt?\"",
+          "evidence": [
+            "\"Is it possible to ...\" is a correct, polite request frame; \"Would it be possible\" is softer.",
+            "\"slightly less salty\" is understandable, but ordering talk usually names the ingredient: \"less salt.\"",
+            "\"go light on the salt\" is the idiomatic American restaurant phrase."
+          ]
+        },
+        "terms": [
+          {
+            "term": "Is it possible to",
+            "chinese": "能不能……",
+            "ipa": "/ɪz ɪt ˈpɑsəbəl tu/",
+            "originalMeaning": "A polite frame for asking whether something can be done; here it introduces a request to change a dish.",
+            "synonyms": [
+              "Would it be possible to",
+              "Could you",
+              "Can you"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Is it possible to move my appointment to Thursday?",
+              "Is it possible to get a window seat?"
+            ],
+            "historicalEvolution": "Possible came from Latin possibilis via Old French; the request frame is a long-standing polite construction."
+          },
+          {
+            "term": "go light on",
+            "chinese": "少放",
+            "ipa": "/ˌɡoʊ ˈlaɪt ɑn/",
+            "originalMeaning": "To use only a small amount of something, especially an ingredient; the more idiomatic way to make this line's request.",
+            "synonyms": [
+              "easy on",
+              "cut back on",
+              "use less"
+            ],
+            "antonyms": [
+              "go heavy on",
+              "load up on"
+            ],
+            "examples": [
+              "Can you go light on the ice in my drink?",
+              "I asked them to go light on the dressing."
+            ],
+            "historicalEvolution": "Light in the sense \"small in amount\" is old; the phrase \"go light on\" is modern informal usage, common in American ordering."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪz ɪt ˈpɑsəbəl tu ˈmeɪk ɪt ˈslaɪtli lɛs ˈsɔlti/",
+          "fastIpa": "/ɪz ɪt ˈpɑsəbəl tə ˈmeɪk ɪt ˈslaɪʔli lɛs ˈsɔlti/",
+          "carefulSpeakerGuide": "Is it POS-si-ble / to MAKE it SLIGHT-ly LESS SALT-y?",
+          "fastSpeechFeatures": [
+            "\"Is it\": links into one unit, [ɪzɪt].",
+            "\"make it\": links, [meɪkɪt].",
+            "\"slightly\": the /t/ is glottalized before /l/, [ˈslaɪʔli].",
+            "\"salty\": the /t/ after /l/ stays a stop or weakens, never a full flap, [ˈsɔlti]."
+          ],
+          "intonationAndChunking": "Is it POSsible / to make it slightly less SALty? ↗ — a yes/no question ending with a rise; focus on \"less salty.\"",
+          "keyDifference": "Careful speech separates \"is it\" and \"make it\" and releases the /t/ of \"slightly\"; fluent speech links them and glottalizes the /t/."
+        },
+        "grammar": {
+          "structure": "Yes/no question: \"Is it possible\" + extraposed infinitive \"to make it slightly less salty.\"",
+          "points": [
+            {
+              "label": "Dummy it with extraposed infinitive",
+              "excerpt": "Is it possible to make it",
+              "explanation": "The first \"it\" is a placeholder subject; the real subject is the infinitive \"to make it slightly less salty.\""
+            },
+            {
+              "label": "Make + object + adjective",
+              "excerpt": "make it slightly less salty",
+              "explanation": "\"Make\" + object + adjective means cause it to have that quality; \"slightly less\" grades the comparison."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a restaurant: a young woman makes a small pinching gesture with her fingers while politely speaking to a server, who nods and writes on a notepad; warm, soft evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪz ɪt ˈpɑsəbəl tə ˈmeɪk ɪt ˈslaɪʔli lɛs ˈsɔlti/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of a restaurant customer politely raising a hand and saying excuse me to catch a server's attention, medium shot, warm natural light, no readable text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "15",
-   "text": "I was wondering if you could tell me what today's specialty is.",
-   "speaker": "女客",
-   "ipa": "/aɪ wəz ˈwʌndərɪŋ ɪf jə kʊd tɛl mi wʌt təˈdeɪz ˈspɛʃəlti ɪz/",
-   "image": "rednote/live-lep055/15.webp",
-   "sourcePanels": [
-    20,
-    21
-   ],
-   "focus": "I was wondering if you could tell me",
-   "analysis": {
-    "translation": "我想请问一下，今天的特色菜是什么？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — this is the episode's Advanced opener and a model of polished American politeness: the past-tense 'I was wondering' plus 'if you could' builds two layers of softness around the request. One production note: the yellow vocabulary sticker in the video misspells the key word as 'sepcialty'; the caption and recap card both have the correct 'specialty', which this card follows.",
-     "evidence": [
-      "The past tense here is politeness, not past time—the 'tentative past' makes the request easy to decline.",
-      "Asking for the 'specialty' sounds more refined than asking what's good."
-     ]
-    },
-    "terms": [
-     {
-      "term": "I was wondering if you could...",
-      "chinese": "我想请问能不能麻烦您……",
-      "ipa": "/aɪ wəz ˈwʌndərɪŋ ɪf jə kʊd/",
-      "originalMeaning": "A layered polite-request frame: a tentative past ('was wondering') plus a conditional ability question ('if you could'). It asks while pretending merely to wonder.",
-      "synonyms": [
-       "I wonder if you could...",
-       "could you possibly...",
-       "would you mind..."
+    {
+      "id": "20",
+      "text": "I'd really appreciate it.",
+      "speaker": "女客",
+      "ipa": "/aɪd ˈrili əˈpriʃiˌeɪɾɪt/",
+      "image": "rednote/live-lep055/20.webp",
+      "sourcePanels": [
+        27
       ],
-      "antonyms": [
-       "tell me (bare imperative)"
-      ],
-      "examples": [
-       "I was wondering if you could check on our table.",
-       "I was wondering if you could send the file today."
-      ],
-      "historicalEvolution": "The politeness use of past forms—the 'attitudinal past'—is a well-documented English strategy: distance in tense creates distance in imposition."
-     },
-     {
-      "term": "today's specialty",
-      "chinese": "今日特色菜",
-      "ipa": "/təˈdeɪz ˈspɛʃəlti/",
-      "originalMeaning": "The dish a restaurant presents as its special offering for the day. 'Specialty' names what the house is known or proud of, slightly more elevated than 'special'.",
-      "synonyms": [
-       "today's special",
-       "the house specialty",
-       "the chef's special"
-      ],
-      "antonyms": [],
-      "examples": [
-       "What is today's specialty?",
-       "Their specialty is slow-roasted lamb."
-      ],
-      "historicalEvolution": "From Latin 'specialis' (particular) through French; the restaurant sense—what a house does distinctively—is modern menu English."
-     },
-     {
-      "term": "tell me what...",
-      "chinese": "告诉我……是什么",
-      "ipa": "/tɛl mi wʌt/",
-      "originalMeaning": "A request frame embedding a question as the thing to be told. The embedded question keeps statement word order.",
-      "synonyms": [
-       "let me know what...",
-       "explain what..."
-      ],
-      "antonyms": [],
-      "examples": [
-       "Tell me what today's specialty is.",
-       "Tell me what changed."
-      ],
-      "historicalEvolution": "The embedding pattern follows the general rule that reported questions drop inversion, a structure stable in English for centuries."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪ wəz ˈwʌndərɪŋ ɪf ju kʊd tɛl mi wʌt təˈdeɪz ˈspɛʃəlti ɪz/",
-     "fastIpa": "/aɪ wəz ˈwʌndərɪŋ ɪf jə kʊd tɛl mi wʌt təˈdeɪz ˈspɛʃəlti ɪz/",
-     "carefulSpeakerGuide": "I was WONdering / if you COULD TELL me / what toDAY'S SPEcialty IS.",
-     "fastSpeechFeatures": [
-      "'You' reduces to /jə/ inside 'if you could'.",
-      "Each politeness layer is unstressed; the content lands at the end."
-     ],
-     "intonationAndChunking": "I was wondering if you could tell me ↗ / what today's specialty IS ↘?",
-     "keyDifference": "Fluent delivery glides through the softening frame and gives the actual question—specialty—its full weight at the end."
-    },
-    "naturalSpeechIpa": "/aɪ wəz ˈwʌndərɪŋ ɪf jə kʊd tɛl mi wʌt təˈdeɪz ˈspɛʃəlti ɪz/",
-    "grammar": {
-     "structure": "A complex sentence: the tentative frame 'I was wondering' takes an if-clause ('if you could tell me...'), which itself embeds the content question 'what today's specialty is'.",
-     "points": [
-      {
-       "label": "Tentative past frame",
-       "excerpt": "I was wondering",
-       "explanation": "The past progressive presents the request as a pre-existing, gentle thought rather than a fresh demand—politeness through temporal distance."
-      },
-      {
-       "label": "Conditional request clause",
-       "excerpt": "if you could tell me",
-       "explanation": "'Could' is the polite modal of ability and willingness; the if-clause makes the whole request hypothetical and therefore easy to refuse."
-      },
-      {
-       "label": "Embedded question order",
-       "excerpt": "what today's specialty is",
-       "explanation": "Inside 'tell me', the embedded question keeps statement order ('specialty is'), not the inverted order of the direct question ('What is today's specialty?')."
+      "focus": "I'd really appreciate it",
+      "analysis": {
+        "translation": "那就太感谢了。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural, polite way to thank someone in advance for a favor; common in all varieties of English.",
+          "evidence": [
+            "\"I'd appreciate it\" thanks someone for something they are about to do.",
+            "\"really\" adds warmth without overdoing it.",
+            "\"it\" refers back to the request just made."
+          ]
+        },
+        "terms": [
+          {
+            "term": "I'd really appreciate it",
+            "chinese": "那就太感谢了",
+            "ipa": "/aɪd ˈrili əˈpriʃiˌeɪt ɪt/",
+            "originalMeaning": "A polite expression of thanks for a favor not yet done, gently encouraging it; here the guest thanks the server in advance.",
+            "synonyms": [
+              "I'd be grateful",
+              "thanks in advance",
+              "that would be great"
+            ],
+            "antonyms": [],
+            "examples": [
+              "If you could proofread my cover letter, I'd really appreciate it.",
+              "I'd really appreciate it if you kept this between us."
+            ],
+            "historicalEvolution": "Appreciate came from Late Latin appretiare \"to set a price on\"; the sense \"be grateful for\" developed in the 1700s–1800s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪd ˈrili əˈpriʃiˌeɪt ɪt/",
+          "fastIpa": "/aɪd ˈrili əˈpriʃiˌeɪɾɪt/",
+          "carefulSpeakerGuide": "I'd REAL-ly ap-PRE-ci-ate it.",
+          "fastSpeechFeatures": [
+            "\"appreciate it\": the /t/ flaps between vowels across words, [əˈpriʃieɪɾɪt].",
+            "\"I'd\": the /d/ links lightly into \"really.\""
+          ],
+          "intonationAndChunking": "I'd REALly apPREciate it. ↘ — one falling chunk; focus on \"really\" and \"appreciate.\"",
+          "keyDifference": "Careful speech separates \"appreciate\" and \"it\" with a clear /t/; fluent speech flaps it into one word."
+        },
+        "grammar": {
+          "structure": "Main clause: \"I'd\" (would) + adverb \"really\" + verb \"appreciate\" + object \"it.\"",
+          "points": [
+            {
+              "label": "Would for a hypothetical",
+              "excerpt": "I'd really appreciate it",
+              "explanation": "\"Would\" frames the thanks as conditional on the favor being done, which sounds more polite than \"I appreciate it.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a restaurant: a young woman smiles gratefully at a server who nods reassuringly beside her table; warm evening lighting and soft background bokeh. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪd ˈrili əˈpriʃiˌeɪɾɪt/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of a customer asking a server a polished question with a raised hand and friendly expression in an upscale restaurant, medium shot, warm natural light, no readable text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "16",
-   "text": "Today's special is slow-roasted lamb chops.",
-   "speaker": "服务员",
-   "ipa": "/təˈdeɪz ˈspɛʃəl ɪz sloʊ ˈroʊstɪd læm tʃɑps/",
-   "image": "rednote/live-lep055/16.webp",
-   "sourcePanels": [
-    22
-   ],
-   "focus": "slow-roasted lamb chops",
-   "analysis": {
-    "translation": "今天的招牌菜是慢烤羊排。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — natural American menu language. Note the server's answer uses 'special' where the customer asked about the 'specialty'; the two words are near-interchangeable for a daily dish, with 'special' the everyday form and 'specialty' the more elevated one.",
-     "evidence": [
-      "'Slow-roasted' promises tenderness before the server even describes the meat.",
-      "The hyphenated compound is standard menu spelling."
-     ]
-    },
-    "terms": [
-     {
-      "term": "today's special",
-      "chinese": "今日特餐、今日招牌菜",
-      "ipa": "/təˈdeɪz ˈspɛʃəl/",
-      "originalMeaning": "The dish featured for one day, often not on the regular menu or offered at a feature price. It is the everyday counterpart of 'today's specialty'.",
-      "synonyms": [
-       "the special of the day",
-       "today's feature"
+    {
+      "id": "21",
+      "text": "Certainly, I'll let the kitchen know right away.",
+      "speaker": "服务员",
+      "ipa": "/ˈsɝʔn̩li | əl ˈlɛʔ ðə ˈkɪtʃən ˈnoʊ ˈraɪɾ əˈweɪ/",
+      "image": "rednote/live-lep055/21.webp",
+      "sourcePanels": [
+        28
       ],
-      "antonyms": [
-       "a regular menu item"
-      ],
-      "examples": [
-       "Today's special is slow-roasted lamb chops.",
-       "Ask about today's special."
-      ],
-      "historicalEvolution": "The noun use of 'special' for a featured dish is 20th-century restaurant English built on the adjective 'special' (Latin 'specialis')."
-     },
-     {
-      "term": "slow-roasted",
-      "chinese": "慢烤的",
-      "ipa": "/sloʊ ˈroʊstɪd/",
-      "originalMeaning": "Cooked slowly at moderate heat until tender. In menu language it signals patience and depth of flavor.",
-      "synonyms": [
-       "slow-cooked",
-       "long-roasted"
-      ],
-      "antonyms": [
-       "flash-fried",
-       "quick-seared"
-      ],
-      "examples": [
-       "Slow-roasted lamb falls off the bone.",
-       "Try the slow-roasted vegetables."
-      ],
-      "historicalEvolution": "A transparent modern compound: 'slow' plus the past participle 'roasted' (from Old English 'rostan' through French influence)."
-     },
-     {
-      "term": "lamb chops",
-      "chinese": "羊排",
-      "ipa": "/læm tʃɑps/",
-      "originalMeaning": "Small cuts of lamb, usually rib or loin, served on the bone. A standard American menu item, more specific than 'lamb'.",
-      "synonyms": [
-       "lamb cutlets",
-       "rack of lamb (the uncut form)"
-      ],
-      "antonyms": [],
-      "examples": [
-       "The lamb chops come with rosemary.",
-       "He ordered lamb chops medium rare."
-      ],
-      "historicalEvolution": "'Chop' as a cut of meat comes from the verb 'chop'—the cut is what the cleaver produces."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/təˈdeɪz ˈspɛʃəl ɪz sloʊ ˈroʊstɪd læm tʃɑps/",
-     "fastIpa": "/təˈdeɪz ˈspɛʃəl ɪz sloʊ ˈroʊstɪd læm tʃɑps/",
-     "carefulSpeakerGuide": "ToDAY'S SPEcial / is SLOW-ROASTed LAMB CHOPS.",
-     "fastSpeechFeatures": [
-      "Stress crowns the cooking method and the cut.",
-      "The frame 'Today's special is' runs quickly."
-     ],
-     "intonationAndChunking": "Today's special is slow-roasted lamb CHOPS ↘.",
-     "keyDifference": "Fluent delivery hurries the announcement frame and savors the dish name—the menu item is the news."
-    },
-    "naturalSpeechIpa": "/təˈdeɪz ˈspɛʃəl ɪz sloʊ ˈroʊstɪd læm tʃɑps/",
-    "grammar": {
-     "structure": "A simple copular clause: subject 'Today's special' + 'is' + the noun-phrase complement 'slow-roasted lamb chops'.",
-     "points": [
-      {
-       "label": "Possessive time subject",
-       "excerpt": "Today's special",
-       "explanation": "The possessive 'today's' anchors the dish to this day only—tomorrow the special may change."
-      },
-      {
-       "label": "Compound premodifier",
-       "excerpt": "slow-roasted lamb chops",
-       "explanation": "The hyphenated participle compound modifies the head noun 'chops' as one unit, naming the cooking method before the cut."
+      "focus": "I'll let the kitchen know right away",
+      "analysis": {
+        "translation": "当然，我马上跟厨房说。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, professional server wording; \"Certainly\" sounds polished, and \"let the kitchen know\" is standard restaurant talk.",
+          "evidence": [
+            "\"Certainly\" is a formal-polite yes, common in good service.",
+            "\"let the kitchen know\" uses the kitchen to mean the cooks, a natural metonymy.",
+            "\"right away\" is the everyday phrase for immediately."
+          ]
+        },
+        "terms": [
+          {
+            "term": "let someone know",
+            "chinese": "告诉；通知",
+            "ipa": "/ˈlɛt ˌsʌmwʌn ˈnoʊ/",
+            "originalMeaning": "To tell or inform someone; here the server will pass the request to the cooks.",
+            "synonyms": [
+              "tell",
+              "inform",
+              "give someone a heads-up"
+            ],
+            "antonyms": [
+              "keep from"
+            ],
+            "examples": [
+              "Let me know when you get home.",
+              "I'll let the landlord know the sink is leaking."
+            ],
+            "historicalEvolution": "A combination of let and know used since Middle English; it is now the everyday alternative to inform."
+          },
+          {
+            "term": "right away",
+            "chinese": "马上",
+            "ipa": "/ˌraɪt əˈweɪ/",
+            "originalMeaning": "Immediately, without delay; here it promises prompt action.",
+            "synonyms": [
+              "immediately",
+              "right now",
+              "straightaway"
+            ],
+            "antonyms": [
+              "later",
+              "eventually"
+            ],
+            "examples": [
+              "Call me right away if anything changes.",
+              "She recognized him right away."
+            ],
+            "historicalEvolution": "Right away is recorded from the early 1800s and is especially associated with American English; British speakers also say straightaway."
+          },
+          {
+            "term": "certainly",
+            "chinese": "当然",
+            "ipa": "/ˈsɝtənli/",
+            "originalMeaning": "A polite, formal way to say yes to a request; here the server agrees to the guest's request.",
+            "synonyms": [
+              "of course",
+              "absolutely",
+              "sure"
+            ],
+            "antonyms": [
+              "certainly not"
+            ],
+            "examples": [
+              "\"Could I see the wine list?\" \"Certainly.\"",
+              "\"May I sit here?\" \"Certainly, go ahead.\""
+            ],
+            "historicalEvolution": "From certain, via Old French from Latin certus \"sure\"; its use as a polite reply is long established."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈsɝtənli | aɪl ˈlɛt ðə ˈkɪtʃən ˈnoʊ ˈraɪt əˈweɪ/",
+          "fastIpa": "/ˈsɝʔn̩li | əl ˈlɛʔ ðə ˈkɪtʃən ˈnoʊ ˈraɪɾ əˈweɪ/",
+          "carefulSpeakerGuide": "CER-tain-ly, / I'll LET the KITCH-en KNOW / RIGHT a-WAY.",
+          "fastSpeechFeatures": [
+            "\"Certainly\": the /t/ becomes a glottal stop with a syllabic n, [ˈsɝʔn̩li].",
+            "\"let the\": the /t/ is glottalized before /ð/, [lɛʔ ðə].",
+            "\"right away\": the /t/ flaps between vowels, [raɪɾəˈweɪ]."
+          ],
+          "intonationAndChunking": "CERtainly, ↘ / I'll let the KITCHen know / right aWAY. ↘ — falling yes, then a falling promise; focus on \"kitchen\" and \"right away.\"",
+          "keyDifference": "Careful speech releases the /t/ in \"certainly\" and \"right\"; fluent speech glottalizes the first and flaps the second."
+        },
+        "grammar": {
+          "structure": "Response word \"Certainly,\" + main clause \"I'll let the kitchen know\" + adverbial \"right away.\"",
+          "points": [
+            {
+              "label": "Causative let + object + bare infinitive",
+              "excerpt": "let the kitchen know",
+              "explanation": "\"Let\" takes an object and a bare infinitive without \"to\": \"let them know,\" not \"let them to know.\""
+            },
+            {
+              "label": "Will for a promise",
+              "excerpt": "I'll",
+              "explanation": "\"Will\" commits the server to action in response to the request."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a restaurant: a professional server nods courteously to a seated guest while turning toward the kitchen doors, notepad in hand; warm, natural evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɝʔn̩li | əl ˈlɛʔ ðə ˈkɪtʃən ˈnoʊ ˈraɪɾ əˈweɪ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of a server presenting slow-roasted lamb chops on a plate in a restaurant, steam rising gently, a customer looking pleased, medium shot, warm natural light, no readable text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "17",
-   "text": "The lamb is sourced fresh this morning, incredibly tender.",
-   "speaker": "服务员",
-   "ipa": "/ðə læm ɪz sɔrst frɛʃ ðɪs ˈmɔrnɪŋ, ɪnˈkrɛdəbli ˈtɛndər/",
-   "image": "rednote/live-lep055/17.webp",
-   "sourcePanels": [
-    23,
-    24
-   ],
-   "focus": "sourced fresh this morning",
-   "analysis": {
-    "translation": "这羊肉是今天早上新鲜采购的，特别鲜嫩。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — elevated American menu-and-server language. 'Sourced fresh' belongs to the modern farm-to-table register, and the verbless tail 'incredibly tender' adds the payoff description. The caption splits it across two frames; the card merges it. The platform ASR misheard 'sourced fresh' as 'sore fresh'—the burned caption is correct and is followed here.",
-     "evidence": [
-      "'Sourced' tells the customer where the ingredient came from and when—provenance as a selling point.",
-      "The sentence sells freshness first, texture second."
-     ]
-    },
-    "terms": [
-     {
-      "term": "sourced fresh",
-      "chinese": "新鲜采购的、源头新鲜的",
-      "ipa": "/sɔrst frɛʃ/",
-      "originalMeaning": "Obtained from its source in fresh condition, recently. Restaurants use 'sourced' to claim care about where ingredients come from.",
-      "synonyms": [
-       "freshly sourced",
-       "brought in fresh",
-       "locally sourced (origin variant)"
+    {
+      "id": "22",
+      "text": "Thank you so much!",
+      "speaker": "女客",
+      "ipa": "/ˈθæŋkjə soʊ ˈmʌtʃ/",
+      "image": "rednote/live-lep055/22.webp",
+      "sourcePanels": [
+        29
       ],
-      "antonyms": [
-       "frozen",
-       "stored for weeks"
-      ],
-      "examples": [
-       "The lamb is sourced fresh this morning.",
-       "Our fish is sourced fresh daily."
-      ],
-      "historicalEvolution": "'Source' as a verb is a late-20th-century business and food-industry development from the noun (Latin 'surgere', to rise—the spring where a stream rises)."
-     },
-     {
-      "term": "incredibly tender",
-      "chinese": "特别鲜嫩",
-      "ipa": "/ɪnˈkrɛdəbli ˈtɛndər/",
-      "originalMeaning": "Extremely soft and easy to eat, the key praise for well-cooked meat. 'Incredibly' is an everyday intensifier meaning beyond what you'd expect.",
-      "synonyms": [
-       "amazingly tender",
-       "melt-in-your-mouth tender"
-      ],
-      "antonyms": [
-       "incredibly tough"
-      ],
-      "examples": [
-       "The short ribs are incredibly tender.",
-       "Slow cooking makes it incredibly tender."
-      ],
-      "historicalEvolution": "'Tender' for meat softness comes through French 'tendre' from Latin 'tener' (soft, delicate); 'incredibly' is its modern conversational amplifier."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ðə læm ɪz sɔrst frɛʃ ðɪs ˈmɔrnɪŋ, ɪnˈkrɛdəbli ˈtɛndər/",
-     "fastIpa": "/ðə læm ɪz sɔrst frɛʃ ðɪs ˈmɔrnɪŋ, ɪnˈkrɛdəbli ˈtɛndər/",
-     "carefulSpeakerGuide": "The LAMB / is SOURCED FRESH / this MORNing, / inCREdibly TENder.",
-     "fastSpeechFeatures": [
-      "The sentence is chunked into provenance, time, and texture.",
-      "Stress builds to 'tender', the payoff word."
-     ],
-     "intonationAndChunking": "The lamb is sourced fresh this morning ↗, incredibly TENder ↘.",
-     "keyDifference": "Fluent delivery gives the sourcing facts a factual tone, then warms noticeably on 'incredibly tender'—the description is meant to be tasted in the voice."
-    },
-    "naturalSpeechIpa": "/ðə læm ɪz sɔrst frɛʃ ðɪs ˈmɔrnɪŋ, ɪnˈkrɛdəbli ˈtɛndər/",
-    "grammar": {
-     "structure": "A passive main clause 'The lamb is sourced fresh this morning' followed by a verbless descriptive tail 'incredibly tender'.",
-     "points": [
-      {
-       "label": "Present passive of provenance",
-       "excerpt": "is sourced fresh this morning",
-       "explanation": "The passive focuses on the lamb, not the buyer; 'this morning' pins the sourcing to today, which is the freshness claim."
-      },
-      {
-       "label": "Verbless descriptive tail",
-       "excerpt": "incredibly tender",
-       "explanation": "The tail omits 'and it is', letting the texture verdict arrive as an appended flourish—a spoken-menu rhythm."
+      "focus": "Thank you so much",
+      "analysis": {
+        "translation": "太谢谢你了！",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a warm, very common thank-you in all varieties, used especially often in American speech.",
+          "evidence": [
+            "\"so much\" intensifies thanks naturally.",
+            "More heartfelt than a plain \"Thanks.\"",
+            "Suits a polite restaurant exchange."
+          ]
+        },
+        "terms": [
+          {
+            "term": "thank you so much",
+            "chinese": "太谢谢了",
+            "ipa": "/ˈθæŋk ju ˌsoʊ ˈmʌtʃ/",
+            "originalMeaning": "An emphatic, warm expression of gratitude; here the guest thanks the server for accommodating her.",
+            "synonyms": [
+              "thanks a lot",
+              "thank you very much",
+              "I really appreciate it"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Thank you so much for driving me to the airport.",
+              "Thank you so much — the flowers are beautiful."
+            ],
+            "historicalEvolution": "Thank comes from Old English thancian; \"so much\" as an intensifier with thanks is common modern usage."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈθæŋk ju ˈsoʊ ˈmʌtʃ/",
+          "fastIpa": "/ˈθæŋkjə soʊ ˈmʌtʃ/",
+          "carefulSpeakerGuide": "THANK you so MUCH!",
+          "fastSpeechFeatures": [
+            "\"Thank you\": the /k/ links into /j/ and \"you\" weakens, [ˈθæŋkjə].",
+            "\"Thank\": the n becomes [ŋ] before /k/."
+          ],
+          "intonationAndChunking": "THANK you so MUCH! ↘ — high start, falling on \"much\"; focus on \"much.\"",
+          "keyDifference": "Careful speech gives \"you\" a full vowel; fluent speech reduces it to [jə]."
+        },
+        "grammar": {
+          "structure": "Formula \"Thank you\" (subject \"I\" omitted) + intensifier \"so much.\"",
+          "points": [
+            {
+              "label": "Fixed expression with an implied subject",
+              "excerpt": "Thank you so much",
+              "explanation": "Short for \"I thank you so much\"; the subject is never said in this formula."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a restaurant: a young woman beams and presses her palms together in thanks toward a server, who smiles back; warm, soft evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈθæŋkjə soʊ ˈmʌtʃ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of tender sliced lamb on a plate with rosemary in a restaurant, a server describing it proudly to a customer, medium shot, warm natural light, no readable text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "18",
-   "text": "That sounds wonderful.",
-   "speaker": "女客",
-   "ipa": "/ðæt saʊndz ˈwʌndərfəl/",
-   "image": "rednote/live-lep055/18.webp",
-   "sourcePanels": [
-    25
-   ],
-   "focus": "That sounds wonderful",
-   "analysis": {
-    "translation": "听起来太棒了。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the Advanced counterpart of 'That sounds great': 'wonderful' raises the warmth a register, matching the more polished exchange. The frame is identical; the adjective does the upgrading.",
-     "evidence": [
-      "Upgrading one word is the episode's whole method in miniature.",
-      "'Wonderful' suits food descriptions and good news without sounding formal."
-     ]
-    },
-    "terms": [
-     {
-      "term": "wonderful",
-      "chinese": "极好的、太棒了",
-      "ipa": "/ˈwʌndərfəl/",
-      "originalMeaning": "Very good in a way that gives pleasure or admiration. Warmer and slightly more elevated than 'great', less intense than 'amazing'.",
-      "synonyms": [
-       "great",
-       "lovely",
-       "fantastic"
+    {
+      "id": "23",
+      "text": "You've been very helpful!",
+      "speaker": "女客",
+      "ipa": "/jəv bɪn ˈvɛri ˈhɛlpfəl/",
+      "image": "rednote/live-lep055/23.webp",
+      "sourcePanels": [
+        30
       ],
-      "antonyms": [
-       "terrible",
-       "awful"
-      ],
-      "examples": [
-       "That sounds wonderful.",
-       "We had a wonderful dinner."
-      ],
-      "historicalEvolution": "A compound of 'wonder' plus '-ful': originally 'full of wonder', then generalized to anything that inspires it."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ðæt saʊndz ˈwʌndərfəl/",
-     "fastIpa": "/ðæt saʊndz ˈwʌndərfəl/",
-     "carefulSpeakerGuide": "That SOUNDS WONderful.",
-     "fastSpeechFeatures": [
-      "The three syllables of 'wonderful' carry the sentence's warmth.",
-      "Stress peaks on 'won-'."
-     ],
-     "intonationAndChunking": "That sounds WONderful ↘.",
-     "keyDifference": "Fluent delivery lingers slightly on 'wonderful'—the upgraded adjective gets an upgraded delivery."
-    },
-    "naturalSpeechIpa": "/ðæt saʊndz ˈwʌndərfəl/",
-    "grammar": {
-     "structure": "A simple clause: subject 'That' + linking verb 'sounds' + adjective complement 'wonderful'.",
-     "points": [
-      {
-       "label": "Perception linking verb",
-       "excerpt": "sounds wonderful",
-       "explanation": "As in the Intermediate version, 'sounds' evaluates the description; the stronger adjective is the only structural change, which is the lesson."
+      "focus": "You've been very helpful",
+      "analysis": {
+        "translation": "你帮了大忙了！",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural compliment to a server or clerk; \"You've been so helpful\" or \"You've been a big help\" are equally common.",
+          "evidence": [
+            "The present perfect \"You've been\" covers the help given up to now.",
+            "\"very helpful\" is a standard compliment for service.",
+            "Used in all varieties of English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "you've been very helpful",
+            "chinese": "你帮了大忙",
+            "ipa": "/juv bɪn ˈvɛri ˈhɛlpfəl/",
+            "originalMeaning": "A compliment thanking someone for assistance given so far; here the guest praises the server's service.",
+            "synonyms": [
+              "you've been a big help",
+              "you've been so helpful",
+              "thanks for all your help"
+            ],
+            "antonyms": [
+              "you've been no help"
+            ],
+            "examples": [
+              "Thanks for walking me through the forms — you've been very helpful.",
+              "You've been very helpful; I'll mention you in my review."
+            ],
+            "historicalEvolution": "Helpful dates from the 1300s, from help + -ful; the compliment formula is modern conversational English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/juv ˈbɪn ˈvɛri ˈhɛlpfəl/",
+          "fastIpa": "/jəv bɪn ˈvɛri ˈhɛlpfəl/",
+          "carefulSpeakerGuide": "You've BEEN VER-y HELP-ful!",
+          "fastSpeechFeatures": [
+            "\"You've\": reduces to [jəv] in fast speech.",
+            "\"been\": General American [bɪn], unstressed.",
+            "\"helpful\": dark l in both syllables, [ˈhɛɫpfəɫ]."
+          ],
+          "intonationAndChunking": "You've been VERy HELPful! ↘ — one falling chunk; focus on \"helpful.\"",
+          "keyDifference": "Careful speech keeps \"You've\" as [juv]; fluent speech weakens it to [jəv]."
+        },
+        "grammar": {
+          "structure": "Subject \"You\" + present perfect \"'ve been\" + adjective phrase \"very helpful.\"",
+          "points": [
+            {
+              "label": "Present perfect",
+              "excerpt": "You've been",
+              "explanation": "The present perfect sums up behavior from the start of the visit until now; \"You were helpful\" would sound like the interaction is over."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a restaurant: a young woman smiles appreciatively up at a server standing beside her table, who modestly smiles back; warm, natural evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jəv bɪn ˈvɛri ˈhɛlpfəl/"
       }
-     ]
-    },
-    "imagePrompt": "Photorealistic 16:9 photograph of a customer smiling with delight at a server's description of a dish in an upscale restaurant, medium close shot, warm natural light, no readable text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "19",
-   "text": "Is it possible to make it slightly less salty?",
-   "speaker": "女客",
-   "ipa": "/ɪz ɪt ˈpɑsəbəl tə meɪk ɪt ˈslaɪtli lɛs ˈsɔlti/",
-   "image": "rednote/live-lep055/19.webp",
-   "sourcePanels": [
-    26
-   ],
-   "focus": "Is it possible to make it slightly less salty",
-   "analysis": {
-    "translation": "能不能做得稍微淡一点？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the model polite special request. Instead of commanding 'Less salt!', the customer asks about possibility ('Is it possible...') and shrinks the change ('slightly'), making it easy for the kitchen to say yes. The recap card teaches the full sentence.",
-     "evidence": [
-      "'Slightly' is doing diplomatic work: it promises the change is small.",
-      "The impersonal 'it' frame avoids blaming the server or the cook."
-     ]
-    },
-    "terms": [
-     {
-      "term": "is it possible to...",
-      "chinese": "能不能……、可以……吗",
-      "ipa": "/ɪz ɪt ˈpɑsəbəl tə/",
-      "originalMeaning": "A possibility-framed request: instead of asking someone to do something, it asks whether the thing can be done at all. The indirection is the politeness.",
-      "synonyms": [
-       "could you possibly...",
-       "would it be possible to...",
-       "can you..."
-      ],
-      "antonyms": [],
-      "examples": [
-       "Is it possible to make it slightly less salty?",
-       "Is it possible to sit by the window?"
-      ],
-      "historicalEvolution": "The dummy-'it' possibility frame is a long-established English politeness strategy built on Latin-derived 'possible' (from 'posse', to be able)."
-     },
-     {
-      "term": "slightly less salty",
-      "chinese": "稍微淡一点",
-      "ipa": "/ˈslaɪtli lɛs ˈsɔlti/",
-      "originalMeaning": "A little lower in saltiness. The double softening—'slightly' plus 'less'—keeps the request minimal and non-critical.",
-      "synonyms": [
-       "a little less salty",
-       "not too salty",
-       "lighter on the salt"
-      ],
-      "antonyms": [
-       "much less salty",
-       "bland (the overshoot)"
-      ],
-      "examples": [
-       "Make it slightly less salty, please.",
-       "I like my soup slightly less salty."
-      ],
-      "historicalEvolution": "'Slight' comes from an old word for smooth or level; its degree sense—by a small amount—makes it the diplomat of adverbs."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɪz ɪt ˈpɑsəbəl tə meɪk ɪt ˈslaɪtli lɛs ˈsɔlti/",
-     "fastIpa": "/ɪz ɪt ˈpɑsəbəl tə meɪk ɪt ˈslaɪtli lɛs ˈsɔlti/",
-     "carefulSpeakerGuide": "Is it POSsible / to MAKE it / SLIGHTly LESS SALTy?",
-     "fastSpeechFeatures": [
-      "'To' reduces to /tə/.",
-      "Stress lands on 'possible' and the doubled softener 'slightly less salty'."
-     ],
-     "intonationAndChunking": "Is it possible to make it slightly less SALty ↗?",
-     "keyDifference": "Fluent delivery keeps the frame light and lets the smallness of the request—'slightly'—be heard clearly."
-    },
-    "naturalSpeechIpa": "/ɪz ɪt ˈpɑsəbəl tə meɪk ɪt ˈslaɪtli lɛs ˈsɔlti/",
-    "grammar": {
-     "structure": "A yes/no question with dummy subject 'it': 'Is it possible' + the infinitive clause 'to make it slightly less salty', where the second 'it' is the real object—the dish.",
-     "points": [
-      {
-       "label": "Dummy-it possibility frame",
-       "excerpt": "Is it possible to make",
-       "explanation": "The first 'it' has no referent; it exists so the request can be about feasibility rather than about the server's willingness."
-      },
-      {
-       "label": "Comparative softening",
-       "excerpt": "slightly less salty",
-       "explanation": "The comparative 'less salty' requests a direction of change, and 'slightly' caps its size—two hedges in one phrase."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic 16:9 photograph of a customer making a small polite request about seasoning while a server listens attentively in a restaurant, medium shot, warm natural light, no readable text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "20",
-   "text": "I'd really appreciate it.",
-   "speaker": "女客",
-   "ipa": "/aɪd ˈrɪli əˈpriʃiˌeɪt ɪt/",
-   "image": "rednote/live-lep055/20.webp",
-   "sourcePanels": [
-    27
-   ],
-   "focus": "I'd really appreciate it",
-   "analysis": {
-    "translation": "那我会非常感激的。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'I'd really appreciate it' is the standard American gratitude booster attached to a request: it thanks the person in advance and raises the social value of saying yes. The recap card closes the episode's phrase list with it.",
-     "evidence": [
-      "Placed after the request, it is a softener; placed after a favor, it is a thank-you.",
-      "'Really' keeps it warm without tipping into formality."
-     ]
-    },
-    "terms": [
-     {
-      "term": "appreciate it",
-      "chinese": "感激这件事",
-      "ipa": "/əˈpriʃiˌeɪt ɪt/",
-      "originalMeaning": "To be grateful for a favor, usually one just requested or just done. The 'it' points to the favor without naming it again.",
-      "synonyms": [
-       "be grateful",
-       "thank you for it"
-      ],
-      "antonyms": [
-       "take it for granted"
-      ],
-      "examples": [
-       "I'd really appreciate it.",
-       "We appreciate it—thanks for the help."
-      ],
-      "historicalEvolution": "'Appreciate' comes from Latin 'appretiare' (to set a price on); the gratitude sense grew from valuing something at its true worth."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪd ˈrɪli əˈpriʃiˌeɪt ɪt/",
-     "fastIpa": "/aɪd ˈrɪli əˈpriʃiˌeɪt ɪt/",
-     "carefulSpeakerGuide": "I'd REALly / apPREciate it.",
-     "fastSpeechFeatures": [
-      "'I'd' is one syllable.",
-      "Stress peaks on 'really' and 'appreciate'."
-     ],
-     "intonationAndChunking": "I'd really apPREciate it ↘.",
-     "keyDifference": "Fluent delivery is warm and unhurried—advance gratitude should sound sincere, not transactional."
-    },
-    "naturalSpeechIpa": "/aɪd ˈrɪli əˈpriʃiˌeɪt ɪt/",
-    "grammar": {
-     "structure": "A conditional gratitude clause: subject 'I' + contracted ''d' (would) + intensifier 'really' + verb 'appreciate' + object 'it'.",
-     "points": [
-      {
-       "label": "Hypothetical 'would'",
-       "excerpt": "I'd really appreciate",
-       "explanation": "The 'would' keeps the gratitude conditional on the favor being granted—thanks offered in advance, without presuming the answer."
-      },
-      {
-       "label": "Favor pronoun",
-       "excerpt": "appreciate it",
-       "explanation": "The object 'it' refers to the requested adjustment as a whole; naming it again would sound heavier."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic 16:9 photograph of a customer expressing warm gratitude to a server in a restaurant, hands lightly clasped, medium close shot, warm natural light, no readable text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "21",
-   "text": "Certainly, I'll let the kitchen know right away.",
-   "speaker": "服务员",
-   "ipa": "/ˈsərtənli, aɪl lɛt ðə ˈkɪtʃən noʊ raɪt əˈweɪ/",
-   "image": "rednote/live-lep055/21.webp",
-   "sourcePanels": [
-    28
-   ],
-   "focus": "I'll let the kitchen know right away",
-   "analysis": {
-    "translation": "当然，我马上通知厨房。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — a model service acceptance: 'Certainly' grants the request without hesitation, and 'I'll let the kitchen know right away' names the exact action and its timing. Every element answers the customer's polite request in kind.",
-     "evidence": [
-      "'Certainly' is the upscale service cousin of 'sure'.",
-      "'The kitchen' stands for the cooking staff as a unit—standard restaurant metonymy."
-     ]
-    },
-    "terms": [
-     {
-      "term": "let someone know",
-      "chinese": "通知某人、告诉某人",
-      "ipa": "/lɛt ˈsʌmwʌn noʊ/",
-      "originalMeaning": "To inform someone. The structure is 'let + person + know': permission grammar repurposed as communication.",
-      "synonyms": [
-       "tell",
-       "inform",
-       "pass along to"
-      ],
-      "antonyms": [
-       "keep from",
-       "not tell"
-      ],
-      "examples": [
-       "I'll let the kitchen know right away.",
-       "Let me know when you arrive."
-      ],
-      "historicalEvolution": "The construction grows from 'let' (allow) plus a bare infinitive: to allow someone to know, hence to inform—a very old English pattern."
-     },
-     {
-      "term": "right away",
-      "chinese": "马上、立刻",
-      "ipa": "/raɪt əˈweɪ/",
-      "originalMeaning": "Immediately, without delay. In service promises it commits to instant action.",
-      "synonyms": [
-       "right now",
-       "immediately",
-       "at once"
-      ],
-      "antonyms": [
-       "later",
-       "eventually",
-       "when I get a chance"
-      ],
-      "examples": [
-       "I'll do it right away.",
-       "She replied right away."
-      ],
-      "historicalEvolution": "'Right' here is the old intensifier meaning directly or exactly; the phrase 'right away' has meant 'immediately' since the 19th century."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈsərtənli, aɪl lɛt ðə ˈkɪtʃən noʊ raɪt əˈweɪ/",
-     "fastIpa": "/ˈsərtənli, aɪl lɛt ðə ˈkɪtʃən noʊ raɪt əˈweɪ/",
-     "carefulSpeakerGuide": "CERtainly, / I'll LET the KITchen KNOW / RIGHT aWAY.",
-     "fastSpeechFeatures": [
-      "Stress peaks on 'certainly', 'know', and 'right away'.",
-      "The promise accelerates toward its timing word."
-     ],
-     "intonationAndChunking": "Certainly ↘, I'll let the kitchen know right aWAY ↘.",
-     "keyDifference": "Fluent delivery is crisp and immediate—the rhythm itself promises speed."
-    },
-    "naturalSpeechIpa": "/ˈsərtənli, aɪl lɛt ðə ˈkɪtʃən noʊ raɪt əˈweɪ/",
-    "grammar": {
-     "structure": "An acceptance marker 'Certainly' plus a promise clause: subject 'I' + ''ll' + 'let the kitchen know' + the time phrase 'right away'.",
-     "points": [
-      {
-       "label": "Causative-informative 'let'",
-       "excerpt": "let the kitchen know",
-       "explanation": "'Let' takes the object 'the kitchen' and the bare infinitive 'know'—the server will cause the kitchen to know."
-      },
-      {
-       "label": "Institutional metonymy",
-       "excerpt": "the kitchen",
-       "explanation": "The place noun stands for the people who work there; the definite article treats it as the restaurant's single known unit."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic 16:9 photograph of a server nodding assurance and turning toward a restaurant kitchen to relay a request, customer smiling at the table, medium shot, warm natural light, no readable text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "22",
-   "text": "Thank you so much!",
-   "speaker": "女客",
-   "ipa": "/ˈθæŋk jə soʊ mʌtʃ/",
-   "image": "rednote/live-lep055/22.webp",
-   "sourcePanels": [
-    29
-   ],
-   "focus": "Thank you so much",
-   "analysis": {
-    "translation": "太感谢你了！",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Thank you so much' is the standard intensified American thank-you, warmer than the plain form and short of gushing. In the Advanced segment it lands after the server has granted the special request.",
-     "evidence": [
-      "'So much' upgrades gratitude for a favor that took effort.",
-      "It pairs naturally with the next line, which names the help received."
-     ]
-    },
-    "terms": [
-     {
-      "term": "thank you so much",
-      "chinese": "非常感谢",
-      "ipa": "/ˈθæŋk jə soʊ mʌtʃ/",
-      "originalMeaning": "An intensified thank-you for a real favor. 'So much' measures the gratitude as large without specifying a gift or debt.",
-      "synonyms": [
-       "thanks so much",
-       "thank you very much",
-       "thanks a lot"
-      ],
-      "antonyms": [],
-      "examples": [
-       "Thank you so much for your help.",
-       "Thank you so much!"
-      ],
-      "historicalEvolution": "'Thank' descends from Old English 'thanc' (thought, goodwill)—gratitude as kindly thought; the 'so much' intensifier is modern conversational layering."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/θæŋk ju soʊ mʌtʃ/",
-     "fastIpa": "/ˈθæŋk jə soʊ mʌtʃ/",
-     "carefulSpeakerGuide": "THANK you SO MUCH!",
-     "fastSpeechFeatures": [
-      "'Thank you' compresses to /ˈθæŋk jə/.",
-      "Stress peaks on 'so much'."
-     ],
-     "intonationAndChunking": "Thank you so MUCH ↘!",
-     "keyDifference": "Fluent delivery puts the weight at the end—the size of the gratitude is the message."
-    },
-    "naturalSpeechIpa": "/ˈθæŋk jə soʊ mʌtʃ/",
-    "grammar": {
-     "structure": "A gratitude formula: the verb phrase 'Thank you' plus the degree phrase 'so much'.",
-     "points": [
-      {
-       "label": "Intensified formula",
-       "excerpt": "so much",
-       "explanation": "The degree phrase upgrades the fixed formula; the exclamation point records the warmth, which delivery must supply."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic 16:9 photograph of a customer thanking a server warmly in a restaurant, both smiling, medium close shot, warm natural light, no readable text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "23",
-   "text": "You've been very helpful!",
-   "speaker": "女客",
-   "ipa": "/juv bɪn ˈvɛri ˈhɛlpfəl/",
-   "image": "rednote/live-lep055/23.webp",
-   "sourcePanels": [
-    30
-   ],
-   "focus": "You've been very helpful",
-   "analysis": {
-    "translation": "你真的帮了我很多！",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'You've been very helpful' is the polished American closing compliment for good service. The present perfect judges the whole interaction, not just the last act, which is why it lands as the final line of the Advanced segment.",
-     "evidence": [
-      "It compliments the person's conduct over time—warmer than thanking for a single item.",
-      "Servers hear it as the verbal equivalent of a good tip's intention."
-     ]
-    },
-    "terms": [
-     {
-      "term": "you've been very helpful",
-      "chinese": "你一直非常帮忙/你帮了大忙",
-      "ipa": "/juv bɪn ˈvɛri ˈhɛlpfəl/",
-      "originalMeaning": "A compliment on someone's helpfulness across an interaction. The perfect aspect stretches the praise from the first moment to now.",
-      "synonyms": [
-       "you've been a great help",
-       "you were so helpful",
-       "thanks for all your help"
-      ],
-      "antonyms": [
-       "you've been no help at all"
-      ],
-      "examples": [
-       "You've been very helpful—thank you.",
-       "The staff have been very helpful."
-      ],
-      "historicalEvolution": "'Helpful' is a transparent compound of 'help' plus '-ful'; the perfect-aspect compliment frame is a modern service ritual."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/juv bɪn ˈvɛri ˈhɛlpfəl/",
-     "fastIpa": "/juv bɪn ˈvɛri ˈhɛlpfəl/",
-     "carefulSpeakerGuide": "You've BEEN / VERy HELPful!",
-     "fastSpeechFeatures": [
-      "'You've' is one syllable.",
-      "Stress peaks on 'been', 'very', and 'helpful'."
-     ],
-     "intonationAndChunking": "You've been very HELPful ↘!",
-     "keyDifference": "Fluent delivery is expansive and warm—the compliment is meant to be heard across the whole exchange it praises."
-    },
-    "naturalSpeechIpa": "/juv bɪn ˈvɛri ˈhɛlpfəl/",
-    "grammar": {
-     "structure": "A present-perfect compliment clause: subject 'You' + contracted ''ve been' + the adjective phrase 'very helpful'.",
-     "points": [
-      {
-       "label": "Perfect of the whole encounter",
-       "excerpt": "You've been",
-       "explanation": "The present perfect evaluates the server's conduct across the entire interaction up to the moment of speaking—a single 'you were helpful' would point at one past act instead."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic 16:9 photograph of a customer giving a server a warm closing compliment at the end of a restaurant interaction, both smiling, medium shot, warm natural light, no readable text, no logos, no watermark."
-   }
-  }
- ]
+    }
+  ]
 }

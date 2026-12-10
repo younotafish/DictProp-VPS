@@ -13,7 +13,7 @@
       "id": "01",
       "text": "It went down the wrong pipe.",
       "speaker": "Betty",
-      "ipa": "/ɪt wɛnʔ daʊn ðə rɔŋ paɪp/",
+      "ipa": "/ɪʔ wɛn ˈdaʊn ðə ˈrɔŋ ˈpaɪp/",
       "image": "rednote/betty-ep04/01.webp",
       "sourcePanels": [
         3,
@@ -21,70 +21,72 @@
       ],
       "focus": "the wrong pipe",
       "analysis": {
-        "translation": "（水）呛进气管里去了，走错道儿了。",
+        "translation": "呛到气管里去了。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — this is the standard everyday American way to say that food or drink entered your windpipe instead of your esophagus. It is informal, instantly understood by any American listener, and exactly what a native speaker blurts out while coughing after a sip goes wrong.",
+          "explanation": "Yes — the standard American idiom for choking on a drink or food that slips toward the windpipe; British speakers more often say \"It went down the wrong way.\"",
           "evidence": [
-            "'Go down the wrong pipe' is a fixed American idiom for choking on food or drink; speakers do not say 'it entered the wrong tube' or 'it went to my trachea' in casual speech.",
-            "'Pipe' here is the long-standing informal name for the windpipe (trachea), as in the compound 'windpipe' itself.",
-            "The vague subject 'it' is natural because the drink itself does not need naming — the mishap is the whole point of the sentence."
+            "\"went down the wrong pipe\" is the everyday American expression; \"the wrong way\" is the usual British version, also heard in the U.S.",
+            "\"It\" refers to the water she was drinking, understood from context.",
+            "The simple past reports what just happened, which is normal in American English."
           ]
         },
         "terms": [
           {
             "term": "go down the wrong pipe",
-            "chinese": "（吃喝时）呛进气管；走错道儿",
-            "ipa": "/ɡoʊ daʊn ðə rɔŋ paɪp/",
-            "originalMeaning": "In this context: food or drink slides into the trachea (windpipe) instead of the esophagus, triggering coughing. 'Pipe' is the informal word for the windpipe — the body is pictured as having two tubes side by side, one for air and one for food, and the bite or sip picks the wrong one.",
+            "chinese": "呛到气管里",
+            "ipa": "/goʊ ˈdaʊn ðə ˈrɔŋ ˈpaɪp/",
+            "originalMeaning": "Of food or drink: to slip into the windpipe instead of the esophagus, making you choke and cough. Literally \"the wrong tube\" in the throat. Here, the water she swallowed while laughing.",
             "synonyms": [
               "go down the wrong way",
-              "go down the wrong hole"
+              "choke on"
             ],
-            "antonyms": [],
+            "antonyms": [
+              "go down easy"
+            ],
             "examples": [
-              "He took a sip of soda while talking and it went down the wrong pipe, so he coughed for a full minute.",
-              "Don't make me laugh while I'm eating — everything will go down the wrong pipe."
+              "I laughed mid-sip and the soda went down the wrong pipe.",
+              "A crumb went down the wrong pipe and I coughed through half the meeting."
             ],
-            "historicalEvolution": "'Pipe' has meant a tube since Middle English (from Old French pipe, ultimately Latin pipare, 'to chirp', imitating a simple flute), and 'windpipe' has named the trachea since the Middle Ages. The fixed phrase 'go down the wrong pipe' is an American colloquialism recorded from the early twentieth century; its exact coinage is uncertain."
+            "historicalEvolution": "Pipe has referred to tubes in the body since Middle English; the informal idiom is recorded in the 20th century, and its exact origin is uncertain."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪt wɛnt daʊn ðə rɔŋ paɪp/",
-          "fastIpa": "/ɪt wɛnʔ daʊn ðə rɔŋ paɪp/",
-          "carefulSpeakerGuide": "it went DOWN / the WRONG PIPE",
+          "slowIpa": "/ɪt ˈwɛnt ˈdaʊn ðə ˈrɔŋ ˈpaɪp/",
+          "fastIpa": "/ɪʔ wɛn ˈdaʊn ðə ˈrɔŋ ˈpaɪp/",
+          "carefulSpeakerGuide": "it WENT DOWN / the WRONG PIPE",
           "fastSpeechFeatures": [
-            "The final /t/ of 'went' is glottalized to [ʔ] before the /d/ of 'down': went‿down [wɛnʔ daʊn].",
-            "'the' stays a weak /ðə/ because it is unstressed before a consonant.",
-            "'wrong pipe' keeps a clear /ŋ/ plus /p/ cluster with the main stress falling on 'pipe'."
+            "\"went down\": the /t/ is dropped between /n/ and /d/, [wɛn ˈdaʊn].",
+            "\"It went\": the /t/ of \"it\" is glottalized before /w/, [ɪʔ wɛn].",
+            "\"wrong\": many Americans say [rɔŋ], others with the cot–caught merger say [rɑŋ]."
           ],
-          "intonationAndChunking": "It went down / the WRONG PIPE ↘ — two short thought groups, with the information focus on 'wrong pipe', the part that explains the coughing.",
-          "keyDifference": "Careful delivery releases the /t/ in 'went' fully; fluent delivery glottalizes it and pushes straight into 'down', so the sentence sounds like one smooth run ending on the stressed 'PIPE'."
+          "intonationAndChunking": "It went DOWN / the WRONG PIPE. ↘ — stress on WRONG with the final fall on PIPE.",
+          "keyDifference": "Careful speech keeps the /t/ in \"went\"; fluent speech drops it, so it sounds like \"i' wen DOWN\"."
         },
-        "naturalSpeechIpa": "/ɪt wɛnʔ daʊn ðə rɔŋ paɪp/",
         "grammar": {
-          "structure": "Simple past-tense clause: subject 'It' + phrasal verb 'went down' + noun phrase 'the wrong pipe' as the path/destination complement.",
+          "structure": "Single main clause: subject \"It\" + simple past \"went\" + adverb particle \"down\" + noun phrase \"the wrong pipe\" (path).",
           "points": [
             {
-              "label": "Phrasal verb 'went down'",
-              "excerpt": "went down",
-              "explanation": "'Went' is the irregular past tense of 'go', and 'down' turns it into a phrasal verb of downward motion through a passage — the natural verb choice for swallowing gone wrong."
+              "label": "Fixed idiom with definite article",
+              "excerpt": "the wrong pipe",
+              "explanation": "\"The\" is fixed in the idiom: there is one wrong path in the throat. \"A wrong pipe\" would break the idiom."
             },
             {
-              "label": "Idiomatic noun phrase",
-              "excerpt": "the wrong pipe",
-              "explanation": "'The wrong pipe' is not a literal plumbing reference: the definite article works because speaker and listener share the idiom's picture of two body tubes, and 'wrong' carries the whole meaning of the mishap."
+              "label": "Simple past for a just-finished event",
+              "excerpt": "went down",
+              "explanation": "The simple past reports what happened a moment ago; American speech rarely uses \"has gone down\" here."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium close-up of a young woman at a home dining table holding a glass of water, caught mid-cough with one hand pressed to her throat and eyes watering, a plate of food beside her, soft natural window light, candid everyday moment, no text, no illustration, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a young woman bent forward on a couch, one hand over her mouth mid-cough and the other holding a glass of water, eyes watering, as a friend beside her stops laughing in concern; soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪʔ wɛn ˈdaʊn ðə ˈrɔŋ ˈpaɪp/"
       }
     },
     {
       "id": "02",
       "text": "I'm having a coughing fit.",
       "speaker": "Betty",
-      "ipa": "/aɪm ˈhævɪŋ ə ˈkɔfɪŋ fɪʔ/",
+      "ipa": "/aɪm ˈhævɪn ə ˈkɔfɪŋ ˌfɪt̚/",
       "image": "rednote/betty-ep04/02.webp",
       "sourcePanels": [
         5,
@@ -92,90 +94,89 @@
       ],
       "focus": "coughing fit",
       "analysis": {
-        "translation": "我正咳得停不下来，一阵猛咳。",
+        "translation": "我咳得停不下来了。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — this is completely natural, everyday American English, and equally at home in other varieties. It is the ordinary informal way to announce, mid-episode, that an uncontrollable bout of coughing has taken over; a doctor would say the same words to describe a patient.",
+          "explanation": "Yes — natural, idiomatic English everywhere; \"having a coughing fit\" is the standard way to describe uncontrollable coughing.",
           "evidence": [
-            "'Fit' meaning a sudden, uncontrollable bout is standard American usage in fixed phrases like 'a coughing fit', 'a sneezing fit', and 'a fit of laughter'.",
-            "The present continuous 'I'm having' marks an episode happening right now, which is the natural tense for announcing a symptom as it unfolds.",
-            "'Have' with an episode noun ('have a coughing fit', 'have a headache', 'have a panic attack') is the default American pattern for experiencing a temporary condition."
+            "\"coughing fit\" is a fixed collocation for a sudden bout of coughing you cannot stop.",
+            "\"I'm having ...\" in the progressive describes something happening right now.",
+            "\"a fit of coughing\" is also possible but sounds more formal."
           ]
         },
         "terms": [
           {
             "term": "coughing fit",
-            "chinese": "一阵剧烈咳嗽；咳作一团",
-            "ipa": "/ˈkɔfɪŋ fɪt/",
-            "originalMeaning": "A sudden, intense, hard-to-control bout of coughing. 'Fit' here does not mean 'suitable' or 'in shape'; it is the older noun meaning a sudden attack or spell of an activity or symptom, so a coughing fit is coughing that seizes you all at once.",
+            "chinese": "一阵剧烈咳嗽",
+            "ipa": "/ˈkɔfɪŋ ˌfɪt/",
+            "originalMeaning": "A sudden, uncontrollable spell of coughing; \"fit\" means a short burst of something you cannot control. Here, she cannot stop coughing after choking on water.",
             "synonyms": [
-              "fit of coughing",
               "coughing spell",
+              "bout of coughing",
               "coughing attack"
             ],
             "antonyms": [],
             "examples": [
-              "The dusty attic set off a coughing fit that took her a few minutes to shake.",
-              "He had to step out of the quiet library during a coughing fit so he wouldn't disturb everyone."
+              "He had a coughing fit right in the middle of his speech.",
+              "The smoke from the grill sent me into a coughing fit."
             ],
-            "historicalEvolution": "'Fit' in the sense of a sudden bout of illness or emotion is attested from the seventeenth century ('a fit of coughing', 'a fit of anger'); the word's deeper origin is uncertain — it may be related to an Old English word for a struggle or contest, but this is not firmly established."
+            "historicalEvolution": "Fit, from Old English fitt (conflict), came to mean a sudden attack of illness or emotion by the 1500s; coughing fit follows the pattern of fit of laughter and fit of rage."
           },
           {
-            "term": "have",
-            "chinese": "（病症、发作）正在经历；发作",
-            "ipa": "/hæv/",
-            "originalMeaning": "Here 'have' means to be experiencing an episode, not to own or possess something: 'I'm having a coughing fit' reports a temporary condition unfolding in the speaker's body, the same use as 'have a fever' or 'have a meltdown'.",
+            "term": "have a fit (of something)",
+            "chinese": "突然一阵（发作）",
+            "ipa": "/hæv ə ˈfɪt/",
+            "originalMeaning": "To experience a sudden, uncontrollable burst of something such as coughing, laughing, or anger; \"have a fit\" alone often means to get very angry. Here, the coughing has taken over.",
             "synonyms": [
-              "be in the middle of",
-              "be experiencing"
+              "have an attack of",
+              "be seized by"
             ],
             "antonyms": [
-              "get over",
-              "recover from"
+              "calm down"
             ],
             "examples": [
-              "She's having a migraine, so she needs to lie down in a dark, quiet room.",
-              "The baby had a crying fit in the middle of the night and nothing would settle him."
+              "We had a fit of giggles during the quiet part of the movie.",
+              "My mom will have a fit when she sees my haircut."
             ],
-            "historicalEvolution": "'Have' descends from Old English habban, 'to hold, possess'. Its use for experiencing states, illnesses, and episodes ('have a cold', 'have a fit') is a very old extension of the possession sense — the condition is pictured as something that has taken hold of you."
+            "historicalEvolution": "Based on fit meaning a sudden attack, used since the 1500s; have a fit for an angry outburst became common in the 1800s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm ˈhævɪŋ ə ˈkɔfɪŋ fɪt/",
-          "fastIpa": "/aɪm ˈhævɪŋ ə ˈkɔfɪŋ fɪʔ/",
-          "carefulSpeakerGuide": "I'm HAV-ing / a COUGH-ing FIT",
+          "slowIpa": "/aɪm ˈhævɪŋ ə ˈkɔfɪŋ ˌfɪt/",
+          "fastIpa": "/aɪm ˈhævɪn ə ˈkɔfɪŋ ˌfɪt̚/",
+          "carefulSpeakerGuide": "i'm HAV-ing a / COUGH-ing fit",
           "fastSpeechFeatures": [
-            "The final /t/ of 'fit' is glottalized to [ʔ] at the end of the utterance: fit [fɪʔ].",
-            "'a' is reduced to the weak schwa /ə/ between the two stressed content phrases.",
-            "The two -ing forms link smoothly with no pause: having‿a‿coughing runs as one rhythmic stream."
+            "\"having a\": the ending reduces to [-ɪn] and links to the weak article, [ˈhævɪnə].",
+            "\"coughing\": many speakers with the cot–caught merger say [ˈkɑfɪŋ].",
+            "\"fit\": the final /t/ is unreleased, [fɪt̚]."
           ],
-          "intonationAndChunking": "I'm HAVING / a COUGHING FIT ↘ — the focus falls on 'coughing fit', the new information; the tone drops at the end like an announcement of her current state.",
-          "keyDifference": "Careful delivery ends 'fit' with a released /t/; fluent delivery glottalizes that /t/ and weakens 'a' to a schwa, so the sentence is carried almost entirely by the three stressed syllables HAV-, COUGH-, FIT."
+          "intonationAndChunking": "I'm having a COUGHing fit. ↘ — compound stress puts the main fall on COUGH.",
+          "keyDifference": "Careful speech says \"having a\" with full -ing; fluent speech glides \"havin'-a\" together and swallows the final /t/."
         },
-        "naturalSpeechIpa": "/aɪm ˈhævɪŋ ə ˈkɔfɪŋ fɪʔ/",
         "grammar": {
-          "structure": "Present continuous clause: contracted subject + auxiliary 'I'm' + main verb 'having' + noun phrase object 'a coughing fit'.",
+          "structure": "Single main clause: subject \"I\" + present progressive \"'m having\" + object noun phrase \"a coughing fit\".",
           "points": [
             {
-              "label": "Present continuous for an episode in progress",
+              "label": "Present progressive of have for an experience",
               "excerpt": "I'm having",
-              "explanation": "The continuous form presents the coughing as happening at this very moment rather than as a general fact; simple present 'I have a coughing fit' would sound like a schedule or a habit, not a live announcement."
+              "explanation": "\"Have\" here means experience, not possess, so it can take the progressive. \"I have a coughing fit\" would sound wrong for something happening right now."
             },
             {
-              "label": "Episode noun as object",
-              "excerpt": "a coughing fit",
-              "explanation": "The -ing form 'coughing' works as a noun modifier inside the noun phrase, and the indefinite article 'a' treats the fit as one countable episode — the same pattern as 'a sneezing fit' or 'a laughing fit'."
+              "label": "Gerund as noun modifier",
+              "excerpt": "coughing fit",
+              "explanation": "\"Coughing\" tells what kind of fit it is. Like other compounds, the stress falls on the first word."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a young woman sitting at a kitchen table, bent slightly forward and coughing hard into her elbow with her other hand on her chest, a glass of water pushed aside, natural daylight from a nearby window, candid and unposed, no text, no illustration, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman doubled over on a sofa coughing hard into her elbow, face flushed and eyes teary, a half-full glass of water on the coffee table; warm natural indoor light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪm ˈhævɪn ə ˈkɔfɪŋ ˌfɪt̚/"
       }
     },
     {
       "id": "03",
       "text": "I literally couldn't gasp for air.",
       "speaker": "Betty",
-      "ipa": "/aɪ ˈlɪɾɚəli ˈkʊdn̩ ɡæsp fɚ ɛr/",
+      "ipa": "/aɪ ˈlɪɾərəli ˈkʊdn̩ ˈgæsp fər ˈɛr/",
       "image": "rednote/betty-ep04/03.webp",
       "sourcePanels": [
         8,
@@ -183,98 +184,117 @@
       ],
       "focus": "gasp for air",
       "analysis": {
-        "translation": "我当时真的是连气都喘不上来。",
+        "translation": "我真的喘不上气来了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is natural, vivid American speech for describing a moment of real breathlessness. The intensifier 'literally' is used exactly the way contemporary Americans use it: to insist 'this is not an exaggeration', which fits a choking episode where she genuinely could not draw breath.",
+          "status": "not_american",
+          "explanation": "No — \"couldn't gasp for air\" is a semantic mismatch: gasping for air IS the struggle to breathe, so you can't fail to do it. Americans would say \"I literally couldn't breathe\" or \"I couldn't catch my breath.\"",
           "evidence": [
-            "'Gasp for air' (also 'gasp for breath') is the standard American collocation for desperate, labored breathing; no native speaker would say 'breathe with difficulty' in this storytelling register.",
-            "'Literally' as an emphatic truth-marker before a literally true statement is uncontroversial and extremely common in American conversation.",
-            "The contracted negative 'couldn't' plus the bare infinitive 'gasp' is the natural spoken way to report a past inability; 'was not able to gasp' would sound stiff and written."
+            "\"gasp for air\" means to breathe in desperately because you can't breathe normally; negating it says the opposite of what she means.",
+            "Natural American versions: \"I literally couldn't breathe\", \"I couldn't catch my breath\", or \"I was gasping for air.\"",
+            "\"literally\" as an emphasizer is natural and very common in casual American speech."
           ]
         },
         "terms": [
           {
             "term": "gasp for air",
-            "chinese": "大口喘气；张着嘴拼命呼吸",
-            "ipa": "/ɡæsp fɚ ɛr/",
-            "originalMeaning": "To breathe in short, desperate, open-mouthed bursts because air is hard to get. 'Gasp' paints the sound and effort of the breath itself — a sudden, strained intake — and 'for air' names what the body is struggling to obtain.",
+            "chinese": "大口喘气，拼命喘气",
+            "ipa": "/ˈgæsp fər ˈɛr/",
+            "originalMeaning": "To breathe in quickly and desperately because you can't get enough air; it describes the struggle itself, not success or failure. Here, she means she couldn't breathe properly.",
             "synonyms": [
               "gasp for breath",
-              "struggle to breathe"
+              "struggle to breathe",
+              "pant"
             ],
             "antonyms": [
               "breathe easily",
-              "breathe normally"
+              "catch one's breath"
             ],
             "examples": [
-              "He surfaced from the deep end of the pool gasping for air.",
-              "At that altitude, even walking up one flight of stairs left us gasping for air."
+              "He came up from the deep end gasping for air.",
+              "After sprinting up five flights of stairs, I was gasping for air."
             ],
-            "historicalEvolution": "'Gasp' comes from Old Norse geispa, 'to yawn', and entered Middle English as gaspen, 'to gape or pant with the mouth open'. The collocation with 'for air/breath' grew naturally out of that open-mouthed, desperate sense."
+            "historicalEvolution": "Gasp is from Old Norse geispa (to yawn), recorded in English from the 1300s; gasp for air or breath is common from the 1600s."
           },
           {
             "term": "literally",
-            "chinese": "真的；确实（强调并非夸张）",
-            "ipa": "/ˈlɪtɚəli/",
-            "originalMeaning": "In this sentence it insists the statement is factually true, not a figure of speech: she really could not get air. Its original meaning is 'word for word, in the exact literal sense', and modern speakers extend it into a general truth-intensifier.",
+            "chinese": "简直，真的",
+            "ipa": "/ˈlɪɾərəli/",
+            "originalMeaning": "Strictly \"in the exact sense of the words\", but often used as an intensifier meaning \"really, truly\"; here it emphasizes how bad the choking was.",
             "synonyms": [
+              "really",
               "actually",
-              "truly",
-              "in fact"
+              "seriously"
             ],
             "antonyms": [
-              "figuratively",
-              "metaphorically"
+              "figuratively"
             ],
             "examples": [
-              "I literally ran out of the house in my slippers because the bus was already at the corner.",
-              "The soup was literally boiling when it splashed on my hand, so the burn was no joke."
+              "I literally ran into my old teacher at the grocery store yesterday.",
+              "The line was literally around the block."
             ],
-            "historicalEvolution": "From Latin littera, 'a letter', 'literally' first meant 'letter for letter, word for word' (attested in the fifteenth–sixteenth centuries). The emphatic use — 'actually, without exaggeration' — is attested from the eighteenth and nineteenth centuries and, despite long-standing criticism, is now a settled feature of informal American speech."
+            "historicalEvolution": "From Late Latin litteralis (of letters); in English from the 1500s meaning \"word for word\", and used as an intensifier since at least the 1700s."
+          },
+          {
+            "term": "catch one's breath",
+            "chinese": "喘口气，缓过气来",
+            "ipa": "/ˈkætʃ wʌnz ˈbrɛθ/",
+            "originalMeaning": "To breathe normally again after exertion or a shock; the natural expression for what she couldn't do here.",
+            "synonyms": [
+              "get one's breath back",
+              "recover"
+            ],
+            "antonyms": [
+              "lose one's breath",
+              "gasp for air"
+            ],
+            "examples": [
+              "Give me a second to catch my breath after that hill.",
+              "She sat on the steps to catch her breath before going inside."
+            ],
+            "historicalEvolution": "Catch in the sense of getting hold of something; catch one's breath is recorded from the 1500s, earlier also meaning to stop breathing briefly from surprise."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ ˈlɪtɚəli ˈkʊdənt ɡæsp fɚ ɛr/",
-          "fastIpa": "/aɪ ˈlɪɾɚəli ˈkʊdn̩ ɡæsp fɚ ɛr/",
-          "carefulSpeakerGuide": "I LIT-er-al-ly / COULDN'T GASP for AIR",
+          "slowIpa": "/aɪ ˈlɪtərəli ˈkʊdənt ˈgæsp fɔr ˈɛr/",
+          "fastIpa": "/aɪ ˈlɪɾərəli ˈkʊdn̩ ˈgæsp fər ˈɛr/",
+          "carefulSpeakerGuide": "i LIT-er-al-ly / COULD-n't / GASP for AIR",
           "fastSpeechFeatures": [
-            "The /t/ in 'literally' is flapped in fluent American speech: literally [ˈlɪɾɚəli].",
-            "'couldn't' compresses to a syllabic nasal with no vowel in the second syllable: [ˈkʊdn̩].",
-            "'for' is reduced to its weak form /fɚ/ because it is unstressed before 'air'."
+            "\"literally\": the /t/ is flapped, [ˈlɪɾərəli].",
+            "\"couldn't\": the /d/ is released through the nose into syllabic [n̩], and the final /t/ is usually dropped before /g/, [ˈkʊdn̩].",
+            "\"for air\": \"for\" weakens to [fər] and its /r/ links to \"air\", [fər‿ˈɛr]."
           ],
-          "intonationAndChunking": "I LITERALLY couldn't / GASP for AIR ↘ — 'literally' gets an early emphatic peak, then the voice falls through the main point, 'gasp for air', which carries the information focus.",
-          "keyDifference": "Careful delivery pronounces 'literally' with a clear /t/ and gives 'couldn't' a full second syllable /dənt/; fluent delivery flaps the /t/, squeezes 'couldn't' down to [ˈkʊdn̩], and weakens 'for' to /fɚ/."
+          "intonationAndChunking": "I LITerally / COULDn't / gasp for AIR. ↘ — strong stress on LIT and COULD, with the final fall on AIR.",
+          "keyDifference": "Careful speech keeps every syllable of \"literally\" and the /t/ of \"couldn't\"; fluent speech flaps the first and swallows the second, making \"couldn't\" sound like \"COOD-n\"."
         },
-        "naturalSpeechIpa": "/aɪ ˈlɪɾɚəli ˈkʊdn̩ ɡæsp fɚ ɛr/",
         "grammar": {
-          "structure": "Past-tense clause: subject 'I' + adverb 'literally' + negative modal 'couldn't' + bare infinitive verb phrase 'gasp for air'.",
+          "structure": "Single main clause: subject \"I\" + emphasizing adverb \"literally\" + past modal negative \"couldn't\" + bare infinitive \"gasp\" + prepositional phrase \"for air\".",
           "points": [
             {
-              "label": "Negative modal + bare infinitive",
+              "label": "Past ability with couldn't",
               "excerpt": "couldn't gasp",
-              "explanation": "'Couldn't' is the past negative of the modal 'can', expressing inability in that past moment, and modals are followed by the bare infinitive — 'gasp', never 'to gasp' or 'gasped'."
+              "explanation": "\"Couldn't\" expresses inability in the past. The problem is the verb it negates: \"couldn't breathe\" says what she means."
             },
             {
-              "label": "Pre-verbal intensifier placement",
-              "excerpt": "literally",
-              "explanation": "Placed between the subject and the modal, 'literally' scopes over the whole claim that follows — it certifies the entire event as non-figurative rather than modifying 'gasp' alone."
-            },
-            {
-              "label": "Verb + preposition chunk",
+              "label": "Verb + for + purpose noun",
               "excerpt": "gasp for air",
-              "explanation": "'For' after 'gasp' marks the thing being desperately sought, the same pattern as 'reach for', 'fish for', and 'fight for'; dropping it would change the meaning to a single startled intake of breath."
+              "explanation": "\"For\" introduces what you are trying to get, as in \"reach for\" or \"fight for\"; \"gasp for air\" = breathe in hard trying to get air."
+            },
+            {
+              "label": "Adverb position before a modal",
+              "excerpt": "I literally couldn't",
+              "explanation": "\"Literally\" comes before the negative modal, so it emphasizes the whole statement of inability."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, close medium shot of a young woman at home leaning forward with her mouth open, struggling to catch her breath after coughing, one hand clutching the edge of a table and the other fanning her face, natural indoor daylight, tense candid moment, no text, no illustration, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young woman on a couch, one hand on her chest and the other on her throat, mouth open as she struggles to breathe, eyes wide and watering, a glass of water tipped on the cushion beside her; natural indoor daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈlɪɾərəli ˈkʊdn̩ ˈgæsp fər ˈɛr/"
       }
     },
     {
       "id": "04",
       "text": "Wait, my chest hurts so much.",
       "speaker": "Betty",
-      "ipa": "/weɪʔ maɪ tʃɛs hɝts soʊ mʌtʃ/",
+      "ipa": "/ˈweɪʔ maɪ ˈtʃɛs ˈhɝts soʊ ˈmʌtʃ/",
       "image": "rednote/betty-ep04/04.webp",
       "sourcePanels": [
         10,
@@ -282,94 +302,74 @@
       ],
       "focus": "hurts so much",
       "analysis": {
-        "translation": "等等，我胸口疼得厉害。",
+        "translation": "等等，我胸口好疼。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — this is completely natural spoken American English, and the wording is shared across English varieties. 'Wait' as a one-word interruption of her own story and the simple body-part-plus-'hurts' report are exactly how Americans narrate a sudden symptom in real time.",
+          "explanation": "Yes — natural everyday English everywhere for complaining about pain after coughing.",
           "evidence": [
-            "'Wait,' used alone to pause and flag a new realization is a staple of American conversation ('Wait, that's not right').",
-            "Body part + 'hurts' ('my chest hurts', 'my head hurts', 'my feet hurt') is the default American way to report pain — simpler and more common in speech than 'I have pain in my chest'.",
-            "The degree phrase 'so much' after a verb is a natural spoken intensifier ('it hurts so much', 'I miss her so much')."
+            "\"my chest hurts\" uses hurt as an intransitive verb, the normal way to say a body part is painful.",
+            "\"so much\" is a natural intensifier with a verb; casual American speech also says \"hurts so bad\".",
+            "\"Wait,\" marks a sudden new sensation."
           ]
         },
         "terms": [
           {
-            "term": "hurt",
-            "chinese": "疼；痛",
-            "ipa": "/hɝt/",
-            "originalMeaning": "Here 'hurt' is an intransitive verb meaning to be a source of physical pain: the chest itself is doing the hurting. The word's older core meaning was to strike or wound, and the modern pain sense still carries that idea of damage being felt from inside.",
+            "term": "hurt (so much)",
+            "chinese": "（某部位）很疼",
+            "ipa": "/hɝt soʊ ˈmʌtʃ/",
+            "originalMeaning": "Used without an object, \"hurt\" means to be painful; \"so much\" intensifies it. Here, her chest aches from coughing so hard.",
             "synonyms": [
               "ache",
-              "be sore"
+              "be sore",
+              "kill (informal)"
             ],
             "antonyms": [
               "feel fine",
               "feel better"
             ],
             "examples": [
-              "My ankle still hurts whenever I climb stairs too fast.",
-              "It hurts to take a deep breath after running in cold winter air."
+              "My feet hurt so much after walking around the city all day.",
+              "Does your shoulder still hurt?"
             ],
-            "historicalEvolution": "'Hurt' entered Middle English from Old French hurter, 'to strike, ram against' — originally used of animals butting or knights charging. From 'strike and wound' it broadened to 'cause pain', and the intransitive use ('my chest hurts') developed as the standard way to report pain."
-          },
-          {
-            "term": "chest",
-            "chinese": "胸口；胸部",
-            "ipa": "/tʃɛst/",
-            "originalMeaning": "The front part of the torso between the neck and the stomach — here specifically the inside of it, where coughing has strained the muscles and airways so that breathing and coughing ache.",
-            "synonyms": [
-              "thorax",
-              "breast"
-            ],
-            "antonyms": [],
-            "examples": [
-              "He felt a tightness in his chest and decided to sit down for a minute.",
-              "She pressed both hands to her chest, still laughing too hard to speak."
-            ],
-            "historicalEvolution": "'Chest' comes from Old English cest/cist, 'a box or coffin', borrowed from Latin cista, 'box'. The torso sense is a very old metaphor: the rib cage is the box that holds the heart and lungs, and English has used the word for that body part since the Old English period."
+            "historicalEvolution": "From Old French hurter (to knock, strike); in Middle English it meant to injure, and the intransitive sense \"to be painful\" developed later."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/weɪt maɪ tʃɛst hɝts soʊ mʌtʃ/",
-          "fastIpa": "/weɪʔ maɪ tʃɛs hɝts soʊ mʌtʃ/",
-          "carefulSpeakerGuide": "WAIT / my CHEST HURTS so MUCH",
+          "slowIpa": "/ˈweɪt | maɪ ˈtʃɛst ˈhɝts ˈsoʊ ˈmʌtʃ/",
+          "fastIpa": "/ˈweɪʔ maɪ ˈtʃɛs ˈhɝts soʊ ˈmʌtʃ/",
+          "carefulSpeakerGuide": "WAIT / my CHEST / HURTS so MUCH",
           "fastSpeechFeatures": [
-            "The final /t/ of 'Wait' is glottalized to [ʔ] before the pause: Wait [weɪʔ].",
-            "In 'chest hurts', the /t/ at the end of 'chest' is dropped inside the heavy consonant cluster before /h/: chest‿hurts [tʃɛs hɝts].",
-            "'so' keeps its full vowel /oʊ/ because it carries degree stress, while 'my' stays light and quick."
+            "\"chest hurts\": the /t/ of \"chest\" is dropped between /s/ and /h/, [ˈtʃɛs ˈhɝts].",
+            "\"hurts\": rhotic r-colored vowel [ɝ], not a British [ɜː].",
+            "\"hurts so\": the final /s/ blends into the /s/ of \"so\"."
           ],
-          "intonationAndChunking": "WAIT ↑ / my CHEST hurts so MUCH ↘ — 'Wait' rises as an attention-grabbing interruption, then the main clause falls, with the focus and strongest stress on 'so much'.",
-          "keyDifference": "Careful delivery releases both /t/ sounds in 'wait' and 'chest'; fluent delivery glottalizes the first and drops the second inside the cluster, so 'chest hurts' comes out as a smooth [tʃɛs hɝts]."
+          "intonationAndChunking": "WAIT, ↗ / my CHEST / hurts so MUCH. ↘ — a holding rise on WAIT, stress on CHEST, final fall on MUCH.",
+          "keyDifference": "Careful speech says the /t/ in \"chest\"; fluent speech drops it and merges \"hurts so\"."
         },
-        "naturalSpeechIpa": "/weɪʔ maɪ tʃɛs hɝts soʊ mʌtʃ/",
         "grammar": {
-          "structure": "Discourse marker 'Wait' + simple present clause: subject 'my chest' + verb 'hurts' + degree adverb phrase 'so much'.",
+          "structure": "Discourse marker \"Wait,\" + main clause: subject \"my chest\" + intransitive verb \"hurts\" + degree adverb phrase \"so much\".",
           "points": [
             {
-              "label": "Discourse marker 'Wait'",
-              "excerpt": "Wait",
-              "explanation": "Detached from the clause by a comma, 'Wait' is not a command here — it interrupts her own narration to flag a new, urgent observation, a classic spoken-English move."
-            },
-            {
-              "label": "Third-person singular present",
+              "label": "Intransitive hurt with a body-part subject",
               "excerpt": "my chest hurts",
-              "explanation": "The subject is the body part, not the person, so the verb takes the third-person -s: 'my chest hurts'. Compare 'I hurt' (I feel pain / I injure someone) with the body-part pattern used here."
+              "explanation": "The body part is the subject and there is no object. Chinese speakers sometimes say \"I hurt my chest\", which means she injured it, a different meaning."
             },
             {
-              "label": "Degree phrase 'so much'",
-              "excerpt": "hurts so much",
-              "explanation": "Post-verbal 'so much' measures the intensity of the hurting. It cannot be replaced by 'so many' (for countable nouns) or moved before the verb in this pattern — its fixed place is right after the verb phrase it intensifies."
+              "label": "Degree adverb so much",
+              "excerpt": "so much",
+              "explanation": "\"So much\" modifies the verb, showing intensity; \"so\" alone cannot modify a verb (\"hurts so\" is incomplete)."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a young woman sitting at a home table wincing with one hand pressed flat against her chest, eyebrows raised in alarm as she catches her breath, a glass of water and a tissue nearby, soft natural window light, candid documentary feel, no text, no illustration, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a young woman sitting upright on a couch pressing a hand flat against her chest with a pained grimace, a glass of water on the table in front of her; soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈweɪʔ maɪ ˈtʃɛs ˈhɝts soʊ ˈmʌtʃ/"
       }
     },
     {
       "id": "05",
       "text": "That was a near death experience.",
       "speaker": "Betty",
-      "ipa": "/ðæʔ wəz ə nɪr dɛθ ɪkˈspɪriəns/",
+      "ipa": "/ðæʔ wəz ə ˌnɪr ˈdɛθ ɪkˈspɪriəns/",
       "image": "rednote/betty-ep04/05.webp",
       "sourcePanels": [
         13,
@@ -377,144 +377,135 @@
       ],
       "focus": "near death experience",
       "analysis": {
-        "translation": "那简直是一次濒死体验。",
+        "translation": "刚才简直是一次濒死体验。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — the sentence is natural in present-day American English and shared internationally. One writing note: when 'near-death' works as an adjective in front of a noun it is conventionally hyphenated ('a near-death experience'), and in the subtitle's phrasing the unhyphenated form is also widely accepted because the phrase is read as a fixed unit after the article; in careful edited American prose the hyphenated 'near-death experience' is the safer default.",
+          "explanation": "Yes — natural humorous hyperbole in American and other English; calling a minor scare a \"near-death experience\" is a common joke. In writing it is hyphenated: near-death.",
           "evidence": [
-            "'Near-death experience' is the established term in American media, medicine, and everyday speech, popularized by Raymond Moody's 1975 book 'Life After Life'.",
-            "Using it hyperbolically for a frightening non-fatal moment ('That meeting was a near-death experience') is a normal American joking pattern.",
-            "The past-tense summary 'That was a...' is the standard way Americans label an episode right after it ends."
+            "\"near-death experience\" is an established term, borrowed jokingly for a small scare.",
+            "\"That was\" sums up the episode that just ended.",
+            "Standard spelling hyphenates \"near-death\" as a compound modifier; the spoken line is unaffected."
           ]
         },
         "terms": [
           {
             "term": "near-death experience",
             "chinese": "濒死体验",
-            "ipa": "/nɪr dɛθ ɪkˈspɪriəns/",
-            "originalMeaning": "An unusual experience reported by someone who came very close to dying — often involving calm, light, or a sense of leaving the body. Here it is a deliberate comic exaggeration: a choking fit felt, for a few seconds, like dying. Note the spelling rule: as a modifier before a noun it is written with a hyphen, 'near-death'; the subtitle's unhyphenated 'near death experience' is a common informal variant.",
+            "ipa": "/ˌnɪr ˈdɛθ ɪkˌspɪriəns/",
+            "originalMeaning": "A real experience of almost dying, often with reported visions; used jokingly, any frightening moment that felt life-threatening. Here, choking on water.",
             "synonyms": [
+              "close call",
               "brush with death",
-              "close call"
+              "narrow escape"
             ],
             "antonyms": [],
             "examples": [
-              "After the car spun on the icy bridge, he joked that it was his first near-death experience and his hands shook for an hour.",
-              "Survivors of cardiac arrest sometimes describe a near-death experience of moving toward a bright light."
+              "That roller coaster was basically a near-death experience.",
+              "After his near-death experience in the car crash, he changed careers."
             ],
-            "historicalEvolution": "The underlying idea is old, but the fixed term 'near-death experience' entered wide English use in the 1970s after psychiatrist Raymond Moody's 1975 bestseller 'Life After Life' collected and named such accounts; the abbreviation NDE followed in the research literature."
+            "historicalEvolution": "The term was popularized in the 1970s by Raymond Moody's book Life After Life; the joking everyday use came afterward."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðæt wʌz ə nɪr dɛθ ɪkˈspɪriəns/",
-          "fastIpa": "/ðæʔ wəz ə nɪr dɛθ ɪkˈspɪriəns/",
-          "carefulSpeakerGuide": "THAT was a NEAR-DEATH ex-PE-ri-ence",
+          "slowIpa": "/ðæt wʌz ə ˌnɪr ˈdɛθ ɪkˈspɪriəns/",
+          "fastIpa": "/ðæʔ wəz ə ˌnɪr ˈdɛθ ɪkˈspɪriəns/",
+          "carefulSpeakerGuide": "THAT was a / near-DEATH ex-PER-i-ence",
           "fastSpeechFeatures": [
-            "The final /t/ of 'That' is glottalized before 'was': That [ðæʔ].",
-            "'was' is reduced to its weak form /wəz/ because it is unstressed.",
-            "'near death' runs together with a single smooth stress pattern, the /r/ of 'near' linking into the /d/ of 'death'."
+            "\"That was\": the /t/ is glottalized before /w/, and \"was\" weakens to [wəz].",
+            "\"was a\": the /z/ links into the weak article, [wəzə].",
+            "\"experience\": the first syllable reduces to [ɪk-], [ɪkˈspɪriəns]."
           ],
-          "intonationAndChunking": "THAT was / a NEAR-DEATH EXPERIENCE ↘ — a summing-up tone: a short setup group, then the whole label delivered as one falling group, with the focus on 'near-death experience'.",
-          "keyDifference": "Careful delivery gives 'that' a released /t/ and 'was' its full vowel /ʌ/; fluent delivery glottalizes the /t/ and reduces 'was' to /wəz/, throwing all the weight onto the final label."
+          "intonationAndChunking": "THAT was a / near-DEATH exPERience. ↘ — main stress on DEATH; a secondary peak on PER before the fall.",
+          "keyDifference": "Careful speech says a full \"was\" and separates \"was a\"; fluent speech reduces it to \"wuz-uh\" and puts the energy on \"DEATH\"."
         },
-        "naturalSpeechIpa": "/ðæʔ wəz ə nɪr dɛθ ɪkˈspɪriəns/",
         "grammar": {
-          "structure": "Past-tense copular clause: subject 'That' + linking verb 'was' + noun phrase predicate 'a near death experience' that classifies the whole preceding episode.",
+          "structure": "Single main clause: subject \"That\" + simple past \"was\" + complement noun phrase \"a near death experience\" (compound modifier + noun).",
           "points": [
             {
-              "label": "Demonstrative subject summing up an event",
-              "excerpt": "That was",
-              "explanation": "'That' points back to the entire choking episode, not to any single object, and past-tense 'was' closes it off as finished — the classic formula for delivering a verdict on something that just happened."
+              "label": "Compound modifier",
+              "excerpt": "near death experience",
+              "explanation": "\"Near death\" works as one adjective describing \"experience\"; in writing it is hyphenated (near-death) to show the two words go together."
             },
             {
-              "label": "Compound modifier and hyphenation",
-              "excerpt": "near death experience",
-              "explanation": "'Near death' modifies 'experience' as one unit; in standard edited American English that pre-noun modifier is hyphenated — 'a near-death experience' — while the subtitle's unhyphenated version is a common informal spelling of the same fixed phrase."
+              "label": "Demonstrative that for a just-finished event",
+              "excerpt": "That was",
+              "explanation": "\"That\" refers back to the whole choking episode, now over; the simple past \"was\" marks it as finished."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a young woman at home slumped back in a chair with a hand over her heart and an exhausted, wide-eyed expression of relief after a coughing fit, glass of water on the table in front of her, soft natural light, candid storytelling moment, no text, no illustration, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman slumped back on a couch with a hand on her forehead and an exaggerated exhausted expression, a glass of water on the coffee table; soft warm natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðæʔ wəz ə ˌnɪr ˈdɛθ ɪkˈspɪriəns/"
       }
     },
     {
       "id": "06",
       "text": "Problem solved.",
       "speaker": "Betty",
-      "ipa": "/ˈprɑbləm sɑlvd/",
+      "ipa": "/ˈprɑbləm ˈsɑlvd/",
       "image": "rednote/betty-ep04/06.webp",
       "sourcePanels": [
         16
       ],
       "focus": "Problem solved",
       "analysis": {
-        "translation": "搞定，问题解决了。",
+        "translation": "问题解决。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'Problem solved.' is a completely natural, punchy announcement in American English, used whenever a fix lands. It is informal and often slightly triumphant or tongue-in-cheek, and it works both as genuine relief and as a joke right after a dramatic overreaction, which is exactly the tone here.",
+          "explanation": "Yes — a natural, common elliptical phrase everywhere for announcing a simple fix; Americans also say \"Problem solved!\" playfully, as here.",
           "evidence": [
-            "The two-word clipped announcement is a fixed conversational formula in American speech, comparable to 'All set' or 'Done and done'.",
-            "Dropping the subject and auxiliary ('The problem is solved') is standard ellipsis for headlines, announcements, and spoken wrap-ups.",
-            "The past participle 'solved' after a noun is the same reduced pattern as 'Mission accomplished' and 'Case closed'."
+            "\"Problem solved\" is a fixed short form of \"The problem is solved\".",
+            "It is often used with mock confidence after announcing an obvious solution."
           ]
         },
         "terms": [
           {
             "term": "problem solved",
-            "chinese": "搞定；问题解决了",
-            "ipa": "/ˈprɑbləm sɑlvd/",
-            "originalMeaning": "A clipped announcement that a difficulty has been dealt with — short for 'the problem has been solved'. Said as a standalone sentence, it does more than report a fact: it closes the topic with a note of satisfaction, and speakers often use it with comic pride after a trivial fix.",
+            "chinese": "搞定，问题解决",
+            "ipa": "/ˈprɑbləm ˈsɑlvd/",
+            "originalMeaning": "A short exclamation announcing that a difficulty has been fixed, often with a simple or tongue-in-cheek solution; here, she declares she has found the answer to choking.",
             "synonyms": [
-              "all set",
-              "taken care of",
-              "done"
+              "done",
+              "sorted",
+              "fixed"
             ],
-            "antonyms": [
-              "still unresolved",
-              "back to square one"
-            ],
+            "antonyms": [],
             "examples": [
-              "The Wi-Fi kept dropping, so I restarted the router — problem solved.",
-              "No chairs for the extra guests? We borrowed the neighbors' folding chairs. Problem solved."
+              "The Wi-Fi was down, so I restarted the router. Problem solved.",
+              "No milk? Black coffee it is. Problem solved."
             ],
-            "historicalEvolution": "'Solve' comes from Latin solvere, 'to loosen, release, dissolve' — a problem is pictured as a knot to be untied, and English has used 'solve' for questions and difficulties since the fifteenth century. The clipped standalone announcement 'Problem solved.' is a modern informal shortening of the full passive sentence; its exact moment of coinage is not documented."
+            "historicalEvolution": "An ellipsis of \"the problem is solved\"; its use as a stand-alone catchphrase is modern and informal."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈprɑbləm sɑlvd/",
-          "fastIpa": "/ˈprɑbləm sɑlvd/",
+          "slowIpa": "/ˈprɑbləm ˈsɑlvd/",
+          "fastIpa": "/ˈprɑbləm ˈsɑlvd/",
           "carefulSpeakerGuide": "PROB-lem SOLVED",
           "fastSpeechFeatures": [
-            "The stress pattern does the work: a heavy first stress on 'PROB-' and a second, decisive stress on 'SOLVED', with nothing reduced in between.",
-            "The final cluster /lvd/ in 'solved' is released crisply, which gives the announcement its punchy, finished sound.",
-            "Because the phrase is only two words, fluent delivery changes almost nothing — no weak forms appear."
+            "\"problem\": the second syllable reduces to [ləm], sometimes syllabic [bl̩m].",
+            "\"solved\": General American [sɑlvd] with a dark /l/; the -ed is a voiced [d] after /v/."
           ],
-          "intonationAndChunking": "PROBLEM SOLVED ↘ — one single thought group with a firm falling tone that performs finality; a slight pause before it in conversation adds comic timing.",
-          "keyDifference": "There is almost no difference between careful and fluent delivery in this sentence: both keep full vowels and both stresses, and only the speed and the finality of the fall change."
+          "intonationAndChunking": "PROBlem SOLVED. ↘ — two strong stresses and a confident final fall on SOLVED.",
+          "keyDifference": "Careful speech says both syllables of \"problem\" fully; fluent speech reduces the second and lands firmly on \"SOLVED\"."
         },
-        "naturalSpeechIpa": "/ˈprɑbləm sɑlvd/",
         "grammar": {
-          "structure": "Verbless announcement: noun 'Problem' + past participle 'solved', with the subject and auxiliary of the full passive ('The problem has been solved') ellipted.",
+          "structure": "Verbless clause: noun \"Problem\" + past participle \"solved\"; the article and \"is\" are omitted.",
           "points": [
             {
-              "label": "Elliptical passive",
+              "label": "Ellipsis of article and be",
               "excerpt": "Problem solved",
-              "explanation": "The full form is 'The problem has been solved'. Announcements drop predictable grammar words, leaving the two information-carrying words; the participle 'solved' still implies the passive, so no agent ('by me') is needed."
-            },
-            {
-              "label": "Sentence fragment used as a complete utterance",
-              "excerpt": "solved",
-              "explanation": "On its own 'solved' is a participle, not a finite verb, so the sentence is technically a fragment — but as a spoken announcement the fragment is the point: brevity itself signals that the matter is closed."
+              "explanation": "The full form \"The problem is solved\" is shortened, like a headline. The participle \"solved\" describes the resulting state."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a young woman at a home table sitting back with a satisfied little smile and relaxed shoulders, the glass of water now safely set down and her hands folded, calm natural daylight, a lighthearted sense of relief, no text, no illustration, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman on a couch giving a confident thumbs-up and a playful smile while setting a glass of water firmly down on the coffee table; bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈprɑbləm ˈsɑlvd/"
       }
     },
     {
       "id": "07",
       "text": "I'm never drinking water while laughing again.",
       "speaker": "Betty",
-      "ipa": "/aɪm ˈnɛvɚ ˈdrɪŋkɪŋ ˈwɔɾɚ waɪl ˈlæfɪŋ əˈɡɛn/",
+      "ipa": "/aɪm ˈnɛvər ˈdrɪŋkɪn ˈwɔɾər waɪl ˈlæfɪn əˈgɛn/",
       "image": "rednote/betty-ep04/07.webp",
       "sourcePanels": [
         17,
@@ -524,93 +515,96 @@
       "analysis": {
         "translation": "我再也不边笑边喝水了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is natural, idiomatic American English: a mock-solemn vow made after a scare. The present continuous with 'never ... again' is the standard American way to swear off a behavior for the future, and everyone understands it as a humorous resolution rather than a literal lifetime guarantee.",
+          "status": "shared",
+          "explanation": "Yes — completely natural English everywhere; \"I'm never ... again\" is the standard way to make a vow after a bad experience.",
           "evidence": [
-            "'Never ... again' framing a present continuous verb ('I'm never eating gas-station sushi again') is the default American vow formula after a bad experience.",
-            "'While laughing' is a standard reduced time clause; expanding it to 'while I am laughing' is grammatical but heavier than natural speech.",
-            "The activity pairing 'drinking water while laughing' names the exact risky combination, which is how Americans phrase these resolutions — aimed at the situation, not at water itself."
+            "\"I'm never + -ing ... again\" is a typical spoken vow, more emphatic than \"I'll never\".",
+            "\"while laughing\" is a natural reduced clause; \"while I'm laughing\" is also possible.",
+            "Stress on \"never\" carries the vow."
           ]
         },
         "terms": [
           {
-            "term": "never ... again",
-            "chinese": "再也不……了（发誓句式）",
-            "ipa": "/ˈnɛvɚ əˈɡɛn/",
-            "originalMeaning": "A vow formula split around the verb phrase: 'never' up front plus 'again' at the end together mean 'at no future time will this happen once more'. The two parts reinforce each other, turning a simple negative into a dramatic promise to oneself.",
+            "term": "I'm never doing (something) again",
+            "chinese": "我再也不（做某事）了",
+            "ipa": "/aɪm ˈnɛvər ... əˈgɛn/",
+            "originalMeaning": "A present-progressive pattern used to vow you will not repeat something after a bad experience; here, never drinking water while laughing.",
             "synonyms": [
-              "never again",
-              "not ever again",
-              "no more"
+              "I'll never ... again",
+              "never again"
             ],
             "antonyms": [
-              "again and again",
-              "over and over"
+              "I'll do it again"
             ],
             "examples": [
-              "After that sunburn, I'm never falling asleep on the beach again.",
-              "He locked his keys in the car for the second time and muttered, 'Never again.'"
+              "I'm never eating gas station sushi again.",
+              "I'm never booking a 6 a.m. flight again."
             ],
-            "historicalEvolution": "'Never' descends from Old English næfre, a fusion of ne ('not') + æfre ('ever'), literally 'not ever'. 'Again' comes from Old English ongean, 'back, in return'. The doubled frame 'never ... again' as an emphatic vow is a long-established English pattern built from those two old words."
+            "historicalEvolution": "Uses the present progressive with future, decided meaning, common in English since the 1600s; the vow pattern is an everyday conversational formula."
           },
           {
-            "term": "while laughing",
-            "chinese": "一边笑一边（做某事）的时候",
-            "ipa": "/waɪl ˈlæfɪŋ/",
-            "originalMeaning": "A shortened time clause meaning 'while I am laughing': when the subject of the while-clause is the same as the main clause's subject, English deletes the subject and the form of 'be', leaving 'while' plus the -ing form.",
+            "term": "while (doing something)",
+            "chinese": "一边……一边……",
+            "ipa": "/waɪl/",
+            "originalMeaning": "\"While\" + -ing means \"during the time you are doing something\"; here, drinking at the same moment she is laughing.",
             "synonyms": [
-              "as I laugh",
-              "at the same time as laughing"
+              "as",
+              "when",
+              "in the middle of"
             ],
-            "antonyms": [],
+            "antonyms": [
+              "before",
+              "after"
+            ],
             "examples": [
-              "Please don't try to talk while chewing — you'll choke.",
-              "She checked her phone while waiting for the train, the way everyone does."
+              "Don't text while driving.",
+              "I fell asleep while watching the movie."
             ],
-            "historicalEvolution": "'While' began as the Old English noun hwīl, 'a stretch of time' (as in 'a long while'). It developed into a conjunction meaning 'during the time that' in Middle English, and the reduced 'while + -ing' pattern — dropping the repeated subject and 'be' — has been standard English for centuries."
+            "historicalEvolution": "From Old English hwile (a period of time); the conjunction sense \"during the time that\" developed in Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm ˈnɛvɚ ˈdrɪŋkɪŋ ˈwɔtɚ waɪl ˈlæfɪŋ əˈɡɛn/",
-          "fastIpa": "/aɪm ˈnɛvɚ ˈdrɪŋkɪŋ ˈwɔɾɚ waɪl ˈlæfɪŋ əˈɡɛn/",
-          "carefulSpeakerGuide": "I'm NEV-er DRINK-ing WA-ter / while LAUGH-ing a-GAIN",
+          "slowIpa": "/aɪm ˈnɛvər ˈdrɪŋkɪŋ ˈwɔtər waɪl ˈlæfɪŋ əˈgɛn/",
+          "fastIpa": "/aɪm ˈnɛvər ˈdrɪŋkɪn ˈwɔɾər waɪl ˈlæfɪn əˈgɛn/",
+          "carefulSpeakerGuide": "i'm NEV-er / DRINK-ing WA-ter / while LAUGH-ing a-GAIN",
           "fastSpeechFeatures": [
-            "The /t/ in 'water' is flapped, the signature American move: water [ˈwɔɾɚ].",
-            "'drinking water' links across the boundary with the /ŋ/ carrying straight into the next word.",
-            "'again' begins with a reduced schwa /ə/ and takes the final stress of the whole vow."
+            "\"water\": the /t/ is flapped, [ˈwɔɾər] (or [ˈwɑɾər] with the cot–caught merger).",
+            "\"drinking\", \"laughing\": the -ing endings often reduce to [-ɪn].",
+            "\"laughing again\": the ending links to the vowel of \"again\", [ˈlæfɪn‿əˈgɛn].",
+            "\"again\": General American usually [əˈgɛn]."
           ],
-          "intonationAndChunking": "I'm NEVER drinking water / while LAUGHING again ↘ — two thought groups: the vow itself, then the condition; the focus and the firmest fall land on 'again', which seals the promise.",
-          "keyDifference": "Careful delivery keeps a crisp /t/ in 'water' and even pacing; fluent delivery flaps that /t/ to [ɾ] and lets 'never' and 'again' frame the sentence as the two emphatic bookends."
+          "intonationAndChunking": "I'm NEVer / drinking WAter / while LAUGHing aGAIN. ↘ — stress on NEV, WA and LAUGH; the final fall on GAIN seals the vow.",
+          "keyDifference": "Careful speech releases the /t/ in \"water\" and says full -ing; fluent American speech flaps \"water\" to \"WAH-der\" and clips the -ing endings."
         },
-        "naturalSpeechIpa": "/aɪm ˈnɛvɚ ˈdrɪŋkɪŋ ˈwɔɾɚ waɪl ˈlæfɪŋ əˈɡɛn/",
         "grammar": {
-          "structure": "Present continuous main clause with a negative vow frame ('I'm never ... again') + reduced adverbial clause 'while laughing' inserted before the final 'again'.",
+          "structure": "Main clause: subject \"I\" + \"'m never drinking\" (present progressive) + object \"water\" + reduced adverbial clause \"while laughing\" + adverb \"again\".",
           "points": [
             {
-              "label": "Present continuous as a future resolution",
-              "excerpt": "I'm never drinking water",
-              "explanation": "Although the form is present continuous, with 'never ... again' it does not describe something happening now — it announces a decision about all future occasions, like 'I'm never flying that airline again'."
+              "label": "Present progressive for a firm future decision",
+              "excerpt": "I'm never drinking",
+              "explanation": "The present progressive with \"never\" states a decision already made about the future; \"I'll never drink\" is similar but sounds less like a personal vow."
             },
             {
-              "label": "Split negative frame",
-              "excerpt": "never drinking water while laughing again",
-              "explanation": "'Never' and 'again' belong to one formula but sit at opposite ends of the verb phrase, with the whole activity — including the while-clause — inside the frame they create."
-            },
-            {
-              "label": "Reduced while-clause",
+              "label": "Reduced adverbial clause",
               "excerpt": "while laughing",
-              "explanation": "The subject 'I' and auxiliary 'am' are deleted because they are identical to the main clause's; what remains, 'while' + -ing, still clearly means 'while I am laughing'."
+              "explanation": "The subject and \"am\" are left out of \"while I'm laughing\"; this works because the subject is the same as the main clause's."
+            },
+            {
+              "label": "End-position again",
+              "excerpt": "again",
+              "explanation": "\"Again\" comes at the very end, after the reduced clause, scoping over the whole action; this is the normal position in vows."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a young woman at a home table holding up one finger in a mock-serious vow, shaking her head at a glass of water with a half-smile, shoulders still shaking with leftover laughter, natural window light, playful candid mood, no text, no illustration, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman on a couch holding up a glass of water and raising her other hand as if taking a solemn oath, serious mock-dramatic expression; soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪm ˈnɛvər ˈdrɪŋkɪn ˈwɔɾər waɪl ˈlæfɪn əˈgɛn/"
       }
     },
     {
       "id": "08",
       "text": "I'll stick to sipping coffee like a lady.",
       "speaker": "Betty",
-      "ipa": "/aɪl stɪk tə ˈsɪpɪŋ ˈkɔfi laɪk ə ˈleɪdi/",
+      "ipa": "/aɪl ˈstɪk tə ˈsɪpɪn ˈkɔfi laɪk ə ˈleɪɾi/",
       "image": "rednote/betty-ep04/08.webp",
       "sourcePanels": [
         19,
@@ -618,44 +612,44 @@
       ],
       "focus": "stick to",
       "analysis": {
-        "translation": "我还是老老实实像个淑女一样小口抿咖啡吧。",
+        "translation": "我以后还是像个淑女一样小口抿咖啡吧。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is natural, playful American English, and the humor depends on it: after the undignified choking fit she casts herself as a refined lady delicately sipping coffee. 'Stick to' for keeping to a safer choice and the self-mocking simile 'like a lady' are both everyday American moves.",
+          "status": "shared",
+          "explanation": "Yes — natural, playful English everywhere; \"stick to + -ing\" is the normal way to say you will limit yourself to one safe option.",
           "evidence": [
-            "'Stick to' meaning 'keep to one choice and not switch' is a core American phrasal verb ('I'll stick to water', 'stick to the plan').",
-            "'I'll' plus a verb is the natural form for a decision announced on the spot, which is exactly this closing resolution.",
-            "The simile 'like a lady' plays on the traditional American cultural shorthand of the dainty, well-mannered lady — the joke only works because listeners share that picture."
+            "\"I'll stick to\" announces a decision to keep to one choice, a very common spoken pattern.",
+            "\"sipping\" (drinking in small amounts) contrasts with gulping water while laughing.",
+            "\"like a lady\" is a lighthearted, slightly old-fashioned way to say \"daintily, properly\"."
           ]
         },
         "terms": [
           {
-            "term": "stick to",
-            "chinese": "坚持只做；只选；不换",
-            "ipa": "/stɪk tu/",
-            "originalMeaning": "Here: to keep to a chosen, safer option and not switch away from it. The literal image is adhesion — something stuck fast to a surface — transferred to plans and choices: what you stick to, you stay attached to.",
+            "term": "stick to (doing something)",
+            "chinese": "只做……，坚持（某种做法）",
+            "ipa": "/ˈstɪk tu/",
+            "originalMeaning": "To keep to one thing or way of doing something and not change; here, she will limit herself to sipping coffee.",
             "synonyms": [
               "keep to",
               "stay with",
               "limit oneself to"
             ],
             "antonyms": [
-              "switch away from",
-              "give up on"
+              "switch to",
+              "branch out"
             ],
             "examples": [
-              "I'll stick to water tonight — I'm the one driving home.",
-              "Stick to the recipe the first time you make it; improvise on the second try."
+              "I'll stick to water tonight since I'm driving.",
+              "Let's stick to the plan and leave by eight."
             ],
-            "historicalEvolution": "'Stick' comes from Old English stician, 'to pierce, be fixed in place'. The phrasal 'stick to' in the figurative sense of adhering to a course of action or a promise is attested from the seventeenth–eighteenth centuries, a natural extension of the physical adhesion sense."
+            "historicalEvolution": "Stick, from Old English stician (to pierce, be fixed), developed the figurative sense of remaining faithful to something by the 1500s."
           },
           {
             "term": "sip",
-            "chinese": "小口喝；抿",
+            "chinese": "小口喝，抿",
             "ipa": "/sɪp/",
-            "originalMeaning": "To drink in very small mouthfuls, taking in only a little liquid at a time. In this sentence it is the whole joke's mechanism: sipping is the slow, controlled opposite of the big laughing gulp that made her choke.",
+            "originalMeaning": "To drink a little at a time, in small mouthfuls; here, the careful opposite of gulping.",
             "synonyms": [
-              "drink slowly",
+              "take small sips",
               "nurse"
             ],
             "antonyms": [
@@ -664,66 +658,67 @@
               "guzzle"
             ],
             "examples": [
-              "She sipped her tea quietly and listened to the rain.",
-              "He sipped the hot broth a little at a time so he wouldn't burn his mouth."
+              "She sipped her tea while reading the news.",
+              "Sip it slowly, it's still really hot."
             ],
-            "historicalEvolution": "'Sip' appears in Middle English as sippen, 'to drink in small amounts'; it is probably an expressive formation related to 'sup' and 'sop' (words for taking in liquid and soaked bread), though its exact origin is uncertain."
+            "historicalEvolution": "Recorded from the 1300s, possibly a variant of sup; the exact origin is uncertain."
           },
           {
             "term": "like a lady",
-            "chinese": "像个淑女一样（端庄优雅地）",
+            "chinese": "像个淑女一样",
             "ipa": "/laɪk ə ˈleɪdi/",
-            "originalMeaning": "In a dainty, refined, well-mannered way — the traditional picture of a 'lady' who takes tiny sips and never gulps, laughs with her mouth full, or coughs at the table. Betty uses it self-mockingly: the phrase measures the gap between that elegant ideal and the choking fit she just had.",
+            "originalMeaning": "In a refined, polite, or dainty way traditionally expected of a woman; often used humorously or ironically, as here.",
             "synonyms": [
               "daintily",
-              "gracefully",
-              "prim and proper"
+              "properly",
+              "gracefully"
             ],
             "antonyms": [
               "sloppily",
-              "ungracefully"
+              "messily"
             ],
             "examples": [
-              "After splashing soup on her blouse, she dabbed her chin and announced she would eat like a lady from now on.",
-              "He joked that at the fancy restaurant he had to sit up straight and sip his wine like a gentleman."
+              "She held her pinky out and drank her soda like a lady.",
+              "I tried to eat the spaghetti like a lady, but sauce got everywhere."
             ],
-            "historicalEvolution": "'Lady' comes from Old English hlæfdige, literally 'loaf-kneader' (hlāf, 'loaf', plus a root meaning 'to knead') — originally the mistress of a household who oversaw its bread. By Middle English it meant a woman of rank, and later polite society made 'lady' and 'ladylike' shorthand for refined manners, which is the stereotype this joke leans on."
+            "historicalEvolution": "Lady is from Old English hlæfdige (loaf-kneader, mistress of a household); the ideal of ladylike behavior is from later centuries, and the phrase is now often playful."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪl stɪk tu ˈsɪpɪŋ ˈkɔfi laɪk ə ˈleɪdi/",
-          "fastIpa": "/aɪl stɪk tə ˈsɪpɪŋ ˈkɔfi laɪk ə ˈleɪdi/",
-          "carefulSpeakerGuide": "I'll STICK to / SIP-ping COF-fee / like a LA-dy",
+          "slowIpa": "/aɪl ˈstɪk tu ˈsɪpɪŋ ˈkɔfi laɪk ə ˈleɪdi/",
+          "fastIpa": "/aɪl ˈstɪk tə ˈsɪpɪn ˈkɔfi laɪk ə ˈleɪɾi/",
+          "carefulSpeakerGuide": "i'll STICK to / SIP-ping COF-fee / like a LA-dy",
           "fastSpeechFeatures": [
-            "The 'to' of 'stick to' reduces to weak /tə/ in fluent speech: stick‿to [stɪk tə].",
-            "'like a' links into a smooth two-syllable run [laɪk ə] with 'a' as a plain schwa.",
-            "'I'll' is a single compact syllable /aɪl/, keeping the decision light and quick before the stressed 'STICK'."
+            "\"stick to\": \"to\" weakens to [tə], and the /k/ is unreleased before /t/.",
+            "\"lady\": the /d/ is flapped between vowels, [ˈleɪɾi].",
+            "\"coffee\": many Americans say [ˈkɔfi]; speakers with the cot–caught merger say [ˈkɑfi].",
+            "\"like a\": the /k/ links into the weak article, [laɪkə]."
           ],
-          "intonationAndChunking": "I'll STICK to sipping COFFEE / like a LADY ↘ — the final thought group drops with a playful, self-aware fall; the focus lands on 'lady', the punchline of the whole story.",
-          "keyDifference": "Careful delivery gives 'to' its full vowel /tu/ and separates every word; fluent delivery weakens 'to' to /tə/, links 'like a', and saves the emphasis for 'STICK' and the comic landing on 'LADY'."
+          "intonationAndChunking": "I'll STICK to / SIPping COFfee / like a LAdy. ↘ — a slight rise on COFfee, then a final, prim fall on LA.",
+          "keyDifference": "Careful speech says \"to\" and the /d/ in \"lady\" fully; fluent speech weakens \"to\" to \"tuh\" and flaps \"lady\" to \"LAY-dee\" with a soft tap."
         },
-        "naturalSpeechIpa": "/aɪl stɪk tə ˈsɪpɪŋ ˈkɔfi laɪk ə ˈleɪdi/",
         "grammar": {
-          "structure": "Future-decision clause: contracted 'I'll' + phrasal verb 'stick to' + gerund phrase 'sipping coffee' as its object + simile phrase 'like a lady' as a manner adjunct.",
+          "structure": "Main clause: subject \"I\" + \"'ll\" (will) + phrasal-prepositional verb \"stick to\" + gerund phrase \"sipping coffee\" + manner phrase \"like a lady\".",
           "points": [
-            {
-              "label": "'Will' for an on-the-spot decision",
-              "excerpt": "I'll stick to",
-              "explanation": "Contracted 'I'll' announces a decision made at the moment of speaking — a resolution, not a prediction; 'I'm going to stick to' would sound like a pre-existing plan instead of a vow born from the choking fit."
-            },
             {
               "label": "Gerund after a preposition",
               "excerpt": "stick to sipping",
-              "explanation": "The 'to' in 'stick to' is a preposition, not part of an infinitive, so the following verb must be a gerund: 'sipping', not 'sip'. The same pattern gives 'look forward to seeing' and 'be used to doing'."
+              "explanation": "\"To\" here is a preposition, not part of an infinitive, so it is followed by the -ing form. \"Stick to sip\" would be wrong."
             },
             {
-              "label": "Simile as manner adjunct",
+              "label": "Will for a spontaneous decision",
+              "excerpt": "I'll stick",
+              "explanation": "The contracted \"will\" announces a decision made at the moment of speaking."
+            },
+            {
+              "label": "Preposition like for manner",
               "excerpt": "like a lady",
-              "explanation": "'Like' + noun phrase compares her intended manner of sipping to a stereotype rather than describing the coffee; placed at the end, it gets the final stress and lands as the punchline."
+              "explanation": "\"Like\" + noun phrase means \"in the way a lady would\". \"As a lady\" would mean \"in the role of a lady\", a different sense."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a young woman at a bright home table sitting up very straight with exaggerated elegance, delicately holding a small cup of coffee with pinky raised and a sly smile, the abandoned glass of water beside her, soft natural light, humorous and candid, no text, no illustration, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a young woman sitting upright at a café table, delicately sipping from a small coffee cup with her pinky raised and a prim, playful expression; soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪl ˈstɪk tə ˈsɪpɪn ˈkɔfi laɪk ə ˈleɪɾi/"
       }
     }
   ]

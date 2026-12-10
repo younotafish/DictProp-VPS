@@ -11,907 +11,1047 @@
     {
       "id": "01",
       "word": "spaghetti",
-      "chinese": "意大利细面",
-      "ipa": "spəˈɡɛɾi",
+      "chinese": "意大利细面；意面",
+      "ipa": "/spəˈɡɛɾi/",
       "image": "vocab/pasta-shapes/01.webp",
       "analysis": {
-        "sense": "Long, thin, round strands of pasta; the classic noodle served with tomato or meat sauce.",
-        "definition": "A pasta made of long, thin, solid cylindrical strands, originally from Italy, typically served with a sauce such as marinara or Bolognese.",
+        "sense": "noun: long, thin, round strands of pasta",
+        "definition": "Pasta made in long, thin, solid round strands, usually boiled and served with a sauce such as marinara or meat sauce.",
         "forms": [],
         "wordFamily": [
           {
             "word": "spaghettini",
             "pos": "noun",
-            "chinese": "更细的意大利细面"
+            "chinese": "细版意大利面"
+          },
+          {
+            "word": "spaghetti strap",
+            "pos": "noun",
+            "chinese": "（衣服的）细吊带"
+          },
+          {
+            "word": "spaghetti western",
+            "pos": "noun",
+            "chinese": "意大利式西部片"
           }
         ],
         "synonyms": [],
         "antonyms": [],
         "confusables": [
-          "linguine",
-          "bucatini",
-          "fettuccine"
+          "linguine — also long, but flattened in cross-section rather than round",
+          "noodles — the general word for long strips of dough, Asian or Western; spaghetti is one specific Italian kind",
+          "angel hair — far thinner long strands (capellini), not just a nickname for spaghetti"
         ],
         "examples": [
-          "The kids slurped their spaghetti and got tomato sauce all over their shirts.",
-          "I'll have the spaghetti with meatballs, please."
+          "Spaghetti and meatballs is basically the only thing my kids will eat without a fight.",
+          "I slurped up my spaghetti so fast I got sauce all over my shirt."
         ],
-        "history": "源自意大利语 spago（细绳、麻线）的指小复数形式，字面意思就是『小细绳们』——spago 又可追溯到拉丁语 spacus（绳索）。英语在 19 世纪下半叶随意大利移民把它借入，如今已是全世界最知名的意面名。",
+        "history": "From Italian spaghetti, the plural of spaghetto, a diminutive of spago, 'string, twine' — literally 'little strings.' English borrowed it in the mid-19th century, and Italian immigrants made spaghetti with tomato sauce an everyday American dish by the early 20th century.",
         "register": {
-          "level": "中性",
-          "explanation": "菜单、超市、日常对话都通用，没有任何语域限制；是英语里最日常、最基础的意面词。"
+          "level": "日常口语",
+          "explanation": "One of the most common food words in American English, used everywhere from home kitchens to restaurant menus."
         },
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英完全通用，拼写和用法没有任何差别，是两地共同的默认意面词。",
+          "explanation": "Yes — Americans say spaghetti for exactly this, and also loosely use 'spaghetti' or just 'pasta' for any long-strand pasta dinner.",
           "evidence": [
-            "美国超市和餐厅菜单上的默认意面品类之一",
-            "spaghetti and meatballs（意面配肉丸）是美式意餐的标志性搭配"
+            "'Spaghetti and meatballs' is a staple Italian-American dish found on US menus and in school cafeterias.",
+            "US grocery boxes from Barilla, Ronzoni and store brands label it simply 'Spaghetti.'",
+            "Americans often say 'spaghetti night' or 'spaghetti dinner' for a casual pasta meal, including church and school fundraisers."
           ]
         },
-        "mnemonic": "把 spaghetti 想成一团打结的『细绳』（spago）：一叉子卷起来的样子，就是一团小绳子盘在盘子里。",
+        "mnemonic": "Spago means 'string' in Italian, and the -etti ending means 'little ones': spaghetti are 'little strings' — picture a ball of twine unraveling into your bowl.",
         "pronunciation": {
-          "slowIpa": "spə ˈɡɛ ti",
-          "fastIpa": "spəˈɡɛɾi",
-          "notes": "重音在第二音节；美式口语里中间的 t 常弱化成闪音 ɾ，听起来接近『斯巴盖瑞』；词尾 -i 读 /i/，别读成『太』。"
+          "slowIpa": "/spə.ˈɡɛ.ti/",
+          "fastIpa": "/spəˈɡɛɾi/",
+          "notes": "Stress the middle syllable: spuh-GET-ee. The first vowel is a weak schwa, not a full 'spa.' In American speech the t becomes a quick flap, so it sounds close to 'spuh-GEDDY.' Don't add a vowel between s and p."
         },
-        "usageNotes": "在英语里是不可数名词：a bowl of spaghetti，不说 a spaghetti；意大利语里它本身是复数形式（单数 spaghetto 几乎不用）。",
-        "imagePrompt": "A neat nest of uncooked long, thin, round spaghetti strands on a white background, photographed so the bundle of straw-like noodles is clearly visible."
+        "usageNotes": "Usually uncountable and singular: 'The spaghetti is ready,' not 'are ready.' Common phrases: spaghetti and meatballs, spaghetti with meat sauce, a plate/bowl of spaghetti, twirl spaghetti on a fork. Figurative uses include 'spaghetti code' (tangled programming) and 'spaghetti straps' (thin dress straps).",
+        "imagePrompt": "Photorealistic overhead photo of a white bowl of spaghetti twirled with red marinara sauce and two meatballs, a fork resting on the rim, grated parmesan on top, on a wooden kitchen table in warm natural light"
       }
     },
     {
       "id": "02",
       "word": "fettuccine",
-      "chinese": "意式宽扁面",
-      "ipa": "ˌfɛɾəˈtʃini",
+      "chinese": "意式宽扁面（宽面条）",
+      "ipa": "/ˌfɛɾəˈtʃini/",
       "image": "vocab/pasta-shapes/02.webp",
       "analysis": {
-        "sense": "Flat, thick ribbon noodles, wider than linguine, classically served with a creamy Alfredo sauce.",
-        "definition": "A type of pasta made of flat, thick ribbons about a quarter inch wide, traditionally served with rich cream- or cheese-based sauces.",
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "tagliatelle",
-          "pappardelle",
-          "linguine"
-        ],
-        "examples": [
-          "Fettuccine Alfredo is rich, creamy, and definitely not an everyday lunch.",
-          "The fettuccine comes with a Parmesan cream sauce."
-        ],
-        "history": "源自意大利语 fetta（薄片、切片）加指小后缀，字面是『小薄片、小缎带』，描摹它扁平带状的外形；fetta 一词可上溯到拉丁语 offa（一块食物）。",
-        "register": {
-          "level": "中性",
-          "explanation": "餐厅菜单和超市包装上的标准词，日常点餐直接使用，没有语域限制。"
-        },
-        "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；在美国它几乎和 Alfredo 奶油白酱绑定出现，是美式意餐厅的招牌组合。",
-          "evidence": [
-            "Fettuccine Alfredo 是美式意餐厅的经典菜",
-            "美国超市干面区常备品类"
-          ]
-        },
-        "mnemonic": "fettuccine 的开头 fett- 像 fat 的亲戚：又宽又扁的『胖缎带』，还专配最『肥』的奶油酱，一次记住形和味。",
-        "pronunciation": {
-          "slowIpa": "ˌfɛ tə ˈtʃi ni",
-          "fastIpa": "ˌfɛɾəˈtʃini",
-          "notes": "双 t 在美式口语里弱化成闪音；-cc- 读 /tʃ/（接近『奇』的音），别按字母读成 k。"
-        },
-        "usageNotes": "在美国说 fettuccine，十有八九默认配 Alfredo 奶油白酱；拼写注意双 t、双 c，别漏写。",
-        "imagePrompt": "A bundle of uncooked flat, wide ribbon pasta strands on a white background, clearly wider and flatter than round spaghetti noodles."
-      }
-    },
-    {
-      "id": "03",
-      "word": "penne",
-      "chinese": "斜管面",
-      "ipa": "ˈpɛneɪ",
-      "image": "vocab/pasta-shapes/03.webp",
-      "analysis": {
-        "sense": "Short tube-shaped pasta cut diagonally at both ends, like quill pen tips.",
-        "definition": "A type of pasta in the form of short, medium-length tubes with ridges, cut at an angle at both ends, resembling the nib of a quill pen.",
-        "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
-        "antonyms": [],
-        "confusables": [
-          "rigatoni",
-          "ziti",
-          "macaroni"
-        ],
-        "examples": [
-          "Penne holds chunky sauces really well because of the hollow center.",
-          "We're having baked penne with vodka sauce tonight."
-        ],
-        "history": "源自意大利语 penna（羽毛；羽毛笔）的复数形式。19 世纪热那亚人把面管斜切成羽毛笔尖的形状，因此得名；penna 本身来自拉丁语 penna（羽毛）。",
-        "register": {
-          "level": "中性",
-          "explanation": "菜单和超市的标准词，日常通用，无语域限制。"
-        },
-        "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；penne alla vodka（伏特加酱斜管面）是它在美式意餐厅里最出名的吃法。",
-          "evidence": [
-            "penne alla vodka 是美式意餐厅的经典菜",
-            "美国超市意面区常备品类，带棱纹版最常见"
-          ]
-        },
-        "mnemonic": "penne 里藏着 pen（笔）：每根面管的两头都斜削成羽毛笔的笔尖模样，看一眼形状就记住名字。",
-        "pronunciation": {
-          "slowIpa": "ˈpɛ neɪ",
-          "fastIpa": "ˈpɛneɪ",
-          "notes": "读作接近『派内』：词尾 -e 在英语里读 /eɪ/，不要读成 pen（钢笔）再加尾音。"
-        },
-        "usageNotes": "表面带棱纹的叫 penne rigate，光滑的叫 penne lisce；带棱纹的更挂酱，是美国超市的主流版本。",
-        "imagePrompt": "A pile of short, ridged tube pasta pieces cut diagonally at both ends like quill pen tips, arranged on a plain white background."
-      }
-    },
-    {
-      "id": "04",
-      "word": "macaroni",
-      "chinese": "通心粉",
-      "ipa": "ˌmækəˈroʊni",
-      "image": "vocab/pasta-shapes/04.webp",
-      "analysis": {
-        "sense": "Small curved tube pasta, best known in the US as the base of mac and cheese.",
-        "definition": "A type of pasta in short, usually curved, hollow tubes; in American English it most often refers to elbow macaroni, the kind used in macaroni and cheese.",
+        "sense": "noun: flat, fairly wide ribbon noodles",
+        "definition": "Long, flat egg-pasta ribbons about a quarter inch wide, best known in the US as the base of creamy fettuccine Alfredo.",
         "forms": [],
         "wordFamily": [
           {
-            "word": "mac and cheese",
-            "pos": "noun phrase",
-            "chinese": "奶酪通心粉，美式国民 comfort food"
+            "word": "fettuccine Alfredo",
+            "pos": "noun",
+            "chinese": "阿尔弗雷多奶油宽面"
           }
         ],
         "synonyms": [],
         "antonyms": [],
         "confusables": [
-          "penne",
-          "ziti"
+          "tagliatelle — nearly the same ribbon, slightly narrower, the name used in northern Italy and on upscale menus",
+          "linguine — much narrower and thicker, closer to flattened spaghetti",
+          "pappardelle — a much wider ribbon, about an inch across"
         ],
         "examples": [
-          "Nothing says American comfort food like a box of macaroni and cheese.",
-          "She boiled the macaroni until it was just tender."
+          "I always tell myself I'll order something light, and then I get the fettuccine Alfredo.",
+          "Toss the fettuccine with a little pasta water so the sauce doesn't clump."
         ],
-        "history": "源自意大利语 maccheroni，其源头有争议：一般认为经南意大利方言来自希腊语 makaria（麦食、福食，与 makar『有福的』同源）。18 世纪它在英国曾是『时髦绅士』的代称，美国民谣 Yankee Doodle 里把羽毛插在帽子上自称 macaroni，说的就是这股时髦劲。",
+        "history": "Italian fettuccine is the plural of fettuccina, 'little ribbon,' from fetta, 'slice, band.' The rich butter-and-parmesan version was made famous by the Roman restaurateur Alfredo di Lelio, whose dish became a hit with American tourists in the 1920s; Americans later added cream and made 'fettuccine Alfredo' a chain-restaurant classic.",
         "register": {
           "level": "中性",
-          "explanation": "日常口语和菜单都通用；在美国语境里自带家庭菜、童年食物的亲切感。"
+          "explanation": "A common menu and grocery word in the US, mostly heard in the set phrase 'fettuccine Alfredo.'"
         },
         "americanEnglish": {
           "status": "shared",
-          "explanation": "词本身美英通用，但在美国的文化分量特别重：mac and cheese 是国民 comfort food，盒装速食版是几代美国人的童年记忆。",
+          "explanation": "Yes — this is the standard American name, and it's far more familiar to Americans than tagliatelle.",
           "evidence": [
-            "mac and cheese 是美式家庭餐桌的标志性食物",
-            "民谣 Yankee Doodle 的歌词 'stuck a feather in his cap and called it macaroni' 是美国文化典故"
+            "'Fettuccine Alfredo' is a fixture of Italian-American chains like Olive Garden.",
+            "US menus and jars also spell it 'fettucine' or 'fettuccini'; 'fettuccine' is the standard spelling.",
+            "Supermarkets sell both dried and refrigerated fresh fettuccine under that name."
           ]
         },
-        "mnemonic": "记住 Yankee Doodle 把羽毛插在帽子上自称 macaroni——通心粉当年就是『洋气、时髦』的代名词，歌一哼就想起这个词。",
+        "mnemonic": "Fetta means 'slice' or 'band' in Italian (think of a cut ribbon): fettuccine are 'little bands' — flat ribbons, unlike round spaghetti.",
         "pronunciation": {
-          "slowIpa": "ˌmæ kə ˈroʊ ni",
-          "fastIpa": "ˌmækəˈroʊni",
-          "notes": "重音在 ro 上；开头 ma 读短音 /æ/，不是『妈』的音。"
+          "slowIpa": "/ˌfɛ.tə.ˈtʃi.ni/",
+          "fastIpa": "/ˌfɛɾəˈtʃini/",
+          "notes": "Main stress on the third syllable: feh-tuh-CHEE-nee. The double c is 'ch,' not 'k' or 's.' The first t flaps in American speech, so it sounds like 'feddah-CHEE-nee.' End with a clear 'ee,' not 'eh.'"
         },
-        "usageNotes": "在美国单说 macaroni，多数人脑子里浮现的是弯管的 elbow macaroni 和奶酪通心粉；菜单上写 macaroni 时通常不是泛指所有通心粉类意面。",
-        "imagePrompt": "A pile of small, curved elbow-shaped tube pasta pieces on a white background, the classic macaroni used for macaroni and cheese."
+        "usageNotes": "Usually uncountable: 'The fettuccine is homemade.' Common phrases: fettuccine Alfredo, chicken fettuccine, shrimp fettuccine, fresh fettuccine. Watch the spelling: double t, double c, final e.",
+        "imagePrompt": "Photorealistic close-up photo of creamy fettuccine Alfredo in a shallow white bowl, flat ribbons coated in a glossy parmesan cream sauce, cracked black pepper and parsley on top, restaurant table in soft light"
+      }
+    },
+    {
+      "id": "03",
+      "word": "penne",
+      "chinese": "斜管面；笔管面",
+      "ipa": "/ˈpɛneɪ/",
+      "image": "vocab/pasta-shapes/03.webp",
+      "analysis": {
+        "sense": "noun: short tube pasta cut on a slant at both ends",
+        "definition": "Short, medium-width pasta tubes whose ends are cut diagonally like a quill pen's nib, often ridged on the outside.",
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "penne rigate",
+            "pos": "noun",
+            "chinese": "带纹斜管面"
+          },
+          {
+            "word": "penne alla vodka",
+            "pos": "noun",
+            "chinese": "伏特加酱斜管面"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "ziti — a similar tube but cut straight across and usually smooth",
+          "rigatoni — a wider, larger ridged tube with straight-cut ends",
+          "penny — the one-cent coin; penne is two syllables, PEN-ay, not 'penny'"
+        ],
+        "examples": [
+          "Penne alla vodka is my go-to when I want something cozy but don't feel like cooking much.",
+          "We made a huge tray of baked penne for the potluck and it was gone in twenty minutes."
+        ],
+        "history": "Italian penne is the plural of penna, 'feather, quill,' from Latin penna — the same root behind English 'pen.' The slanted ends look like the cut tip of a quill pen. It became a fixture of American menus in the late 20th century, especially as penne alla vodka.",
+        "register": {
+          "level": "中性",
+          "explanation": "A very common pasta name in the US, used on menus, recipes and grocery boxes."
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — Americans call it penne; it's one of the best-selling short pastas in the US.",
+          "evidence": [
+            "US grocery boxes sell both 'Penne' (smooth) and 'Penne Rigate' (ridged).",
+            "'Penne alla vodka' is a standard Italian-American restaurant dish.",
+            "Americans sometimes mispronounce it 'penny,' but restaurant staff and recipes use 'PEN-ay.'"
+          ]
+        },
+        "mnemonic": "Penne shares its root with English 'pen': Latin penna meant 'feather, quill.' Each slanted tube looks like a sharpened quill pen.",
+        "pronunciation": {
+          "slowIpa": "/ˈpɛ.neɪ/",
+          "fastIpa": "/ˈpɛneɪ/",
+          "notes": "Stress the first syllable: PEN-ay. The final vowel is 'ay' as in 'day' — saying 'penny' is a common mistake, and in Italian a wrong vowel turns it into a crude word. Keep the first vowel short, as in 'pen.'"
+        },
+        "usageNotes": "Uncountable as food: 'Add the penne to boiling water.' Common phrases: penne alla vodka, penne arrabbiata, baked penne, chicken penne, penne with pesto. 'Penne rigate' means the ridged kind, which grips sauce better.",
+        "imagePrompt": "Photorealistic photo of penne alla vodka in a white bowl, short ridged tubes with diagonal ends coated in a creamy pink tomato sauce, fresh basil leaves and grated parmesan, on a rustic wooden table"
+      }
+    },
+    {
+      "id": "04",
+      "word": "macaroni",
+      "chinese": "通心粉；弯管面",
+      "ipa": "/ˌmækəˈroʊni/",
+      "image": "vocab/pasta-shapes/04.webp",
+      "analysis": {
+        "sense": "noun: short hollow tube pasta, especially the curved 'elbow' kind",
+        "definition": "Pasta in short hollow tubes; in American use usually small curved elbow tubes, the kind used in macaroni and cheese and macaroni salad.",
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "mac and cheese",
+            "pos": "noun",
+            "chinese": "芝士通心粉"
+          },
+          {
+            "word": "macaroni salad",
+            "pos": "noun",
+            "chinese": "通心粉沙拉"
+          },
+          {
+            "word": "mac",
+            "pos": "noun",
+            "chinese": "（口语）通心粉；芝士通心粉"
+          }
+        ],
+        "synonyms": [
+          "elbow macaroni",
+          "elbows"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "macaron — a French almond meringue sandwich cookie, mah-kuh-ROHN",
+          "macaroon — a chewy coconut cookie, mak-uh-ROON",
+          "pasta — the general word; macaroni names one shape, though older Americans sometimes used it for all pasta"
+        ],
+        "examples": [
+          "There's nothing like homemade macaroni and cheese with the crispy bits on top.",
+          "My grandma's macaroni salad shows up at every Fourth of July cookout."
+        ],
+        "history": "From Italian maccheroni (dialect maccaroni), a word of uncertain origin. English had it by the late 16th century; in 18th-century England 'macaroni' also meant an overdressed dandy, which explains the line in 'Yankee Doodle.' In the US, boxed macaroni and cheese, sold by Kraft from 1937, made elbow macaroni the default meaning.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "An everyday household word in the US, especially in 'mac and cheese.'"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — Americans use macaroni for elbow pasta and almost always say 'mac and cheese' for the dish, where British speakers say 'macaroni cheese.'",
+          "evidence": [
+            "US boxes label the small curved tubes 'Elbow Macaroni' or just 'Elbows.'",
+            "The American dish name is 'macaroni and cheese' or 'mac and cheese'; 'macaroni cheese' sounds British.",
+            "Kraft Macaroni & Cheese (called Kraft Dinner in Canada) is an iconic American pantry item."
+          ]
+        },
+        "mnemonic": "Sounds like 'mack-a-RONI' — think of 'mac and cheese' and the 'roni' in Rice-A-Roni and Pasta Roni boxes: a little elbow tube.",
+        "pronunciation": {
+          "slowIpa": "/ˌmæ.kə.ˈroʊ.ni/",
+          "fastIpa": "/ˌmækəˈroʊni/",
+          "notes": "Main stress on the third syllable: mack-uh-ROH-nee. The first vowel is the open 'a' of 'cat.' The second syllable is a weak schwa. Use an American r and a full 'oh' diphthong."
+        },
+        "usageNotes": "Usually uncountable: 'a box of macaroni.' Common phrases: macaroni and cheese / mac and cheese, elbow macaroni, macaroni salad, baked mac, 'mac 'n' cheese' on menus. 'Macaroni art' is the classic kids' craft of gluing dry pasta onto paper.",
+        "imagePrompt": "Photorealistic photo of a cast-iron skillet of baked macaroni and cheese, golden bubbling cheddar over curved elbow pasta, one spoonful lifted out showing stretchy cheese, on a kitchen counter in warm light"
       }
     },
     {
       "id": "05",
       "word": "lasagna",
       "chinese": "千层面",
-      "ipa": "ləˈzɑnjə",
+      "ipa": "/ləˈzɑnjə/",
       "image": "vocab/pasta-shapes/05.webp",
       "analysis": {
-        "sense": "Wide, flat pasta sheets, and the baked layered dish made with them, sauce, cheese, and meat.",
-        "definition": "Very wide, flat sheets of pasta; also the baked Italian dish made by layering those sheets with sauce, cheese, and usually meat or vegetables.",
+        "sense": "noun: wide flat pasta sheets, or the baked layered dish made with them",
+        "definition": "Wide, flat pasta sheets; more often, the baked dish of those sheets layered with sauce, cheese such as ricotta and mozzarella, and usually meat.",
         "forms": [
-          "lasagne"
+          "lasagnas"
         ],
-        "wordFamily": [],
+        "wordFamily": [
+          {
+            "word": "lasagne",
+            "pos": "noun",
+            "chinese": "千层面（英式拼法/意大利复数）"
+          }
+        ],
         "synonyms": [],
         "antonyms": [],
         "confusables": [
-          "cannelloni",
-          "fettuccine"
+          "lasagne — the same thing in British spelling (and the Italian plural); Americans write lasagna",
+          "casserole — any baked dish in a deep pan; lasagna is one specific layered pasta bake",
+          "baked ziti — a similar baked pasta, but made with tubes tossed in sauce, not stacked sheets"
         ],
         "examples": [
-          "My mom's lasagna needs to rest for fifteen minutes before you cut it.",
-          "We're making a vegetable lasagna for Sunday dinner."
+          "My mom makes a giant lasagna every Christmas Eve and we eat it for three days.",
+          "I always bring a pan of lasagna when a friend has a baby — it freezes great."
         ],
-        "history": "源自拉丁语 lasanum（烹饪锅），再上溯希腊语 lasanon（锅、盆）。最初指的是盛食物的锅，后来转指用这种宽面片层层叠烤的菜本身——是少有的『以容器得名』的意面。",
+        "history": "From Italian lasagna, which goes back through Latin lasanum, 'cooking pot,' to Greek lasanon, a word for a pot or chamber pot; the name shifted from the vessel to the food cooked in it. English borrowed it in the 19th century, and Italian-American cooking made the meat-and-ricotta version a US comfort food.",
         "register": {
-          "level": "中性",
-          "explanation": "菜单、食谱、日常对话都通用，无语域限制。"
+          "level": "日常口语",
+          "explanation": "An everyday American food word, used for both homemade and frozen versions."
         },
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "词本身美英通用，但拼写有别：美式拼 lasagna（既指面片也指整道菜），英式更常用 lasagne。",
+          "status": "american",
+          "explanation": "Yes — 'lasagna' with an a is the American spelling for both the noodles and the dish; 'lasagne' is the British spelling.",
           "evidence": [
-            "美国菜单与超市一律拼作 lasagna",
-            "英国食谱里多拼作 lasagne"
+            "US boxes say 'Lasagna' or 'Oven-Ready Lasagna'; British supermarkets sell 'Lasagne.'",
+            "American menus list 'lasagna' and 'meat lasagna' with the a ending.",
+            "Garfield, the American comic-strip cat, is famous for loving lasagna."
           ]
         },
-        "mnemonic": "lasagna 就是一层一层『叠被子』：面片、酱、芝士轮流叠，叠到锅（lasanum）满为止——名字记住锅，菜的样子就出来了。",
+        "mnemonic": "Sounds like 'luh-ZAHN-yuh.' Picture the layers as a stack of pages in a 'zany' book: luh-ZAHN-yuh, layer after layer.",
         "pronunciation": {
-          "slowIpa": "lə ˈzɑn jə",
-          "fastIpa": "ləˈzɑnjə",
-          "notes": "词中 -gn- 读 /nj/（类似『尼亚』连读），不要读成 g 加 n 两个音；重音在第二音节。"
+          "slowIpa": "/lə.ˈzɑn.jə/",
+          "fastIpa": "/ləˈzɑnjə/",
+          "notes": "Stress the second syllable: luh-ZAHN-yuh. The s is a z sound. The 'gn' is 'ny' as in 'canyon' — don't pronounce a hard g. The first and last vowels are weak schwas."
         },
-        "usageNotes": "英语里 lasagna 既是面片名也是菜名；指单张面片时说 a sheet of lasagna。在美国请一律用美式拼写 lasagna。",
-        "imagePrompt": "A stack of wide, flat pasta sheets with wavy edges layered with tomato sauce and melted cheese, photographed on a white background."
+        "usageNotes": "As a dish it's countable: 'She made two lasagnas.' A serving is 'a piece/slice/square of lasagna.' Common phrases: meat lasagna, vegetable lasagna, a pan/tray of lasagna, lasagna noodles, no-boil lasagna sheets.",
+        "imagePrompt": "Photorealistic photo of a square slice of meat lasagna lifted from a glass baking dish, showing distinct layers of pasta, ricotta, red meat sauce and melted mozzarella, steam rising, on a home dinner table"
       }
     },
     {
       "id": "06",
       "word": "ravioli",
-      "chinese": "意式方形饺子",
-      "ipa": "ˌræviˈoʊli",
+      "chinese": "意式方饺；意大利饺子",
+      "ipa": "/ˌræviˈoʊli/",
       "image": "vocab/pasta-shapes/06.webp",
       "analysis": {
-        "sense": "Small square pasta pillows stuffed with cheese, meat, or vegetables.",
-        "definition": "Small cases of pasta, usually square with crimped edges, filled with cheese, meat, or vegetables and served with sauce or in broth.",
+        "sense": "noun: small square or round pasta pockets with a filling",
+        "definition": "Small pasta pockets, usually square with crimped edges, filled with cheese, meat or vegetables and served in sauce or broth.",
         "forms": [],
-        "wordFamily": [],
+        "wordFamily": [
+          {
+            "word": "raviolo",
+            "pos": "noun",
+            "chinese": "（单个）意式饺子"
+          }
+        ],
         "synonyms": [],
         "antonyms": [],
         "confusables": [
-          "tortellini",
-          "pierogi"
+          "tortellini — also stuffed, but folded and twisted into small rings",
+          "dumplings — the broad English word for filled dough; ravioli is the specific Italian pasta kind",
+          "pierogi — Polish half-moon dumplings, thicker and often fried"
         ],
         "examples": [
-          "The cheese ravioli comes in a brown butter sage sauce.",
-          "He opened a can of ravioli for a quick lunch."
+          "We grabbed some fresh butternut squash ravioli at Trader Joe's and just tossed it with brown butter.",
+          "When I was a kid, canned ravioli was basically my favorite lunch."
         ],
-        "history": "源头有争议：一说来自意大利语 riavvolgere（包裹起来）的缩略，指『把馅料裹进面皮』；热那亚方言里也有 rabiole（剩菜）一说，因为最早的馅料常用剩菜做成。14 世纪的意大利文献里已经出现这种带馅面食。",
+        "history": "Italian ravioli is the plural of raviolo; the word's origin is uncertain, and a link to dialect rava, 'turnip,' is only a guess. Filled pasta of this kind is recorded in Italy since the Middle Ages. In the US, canned Chef Boyardee ravioli made it a familiar childhood food in the 20th century.",
         "register": {
-          "level": "中性",
-          "explanation": "餐厅菜单和超市都通用；罐头版在美国是速食代名词，语境上偏家常。"
+          "level": "日常口语",
+          "explanation": "A common, everyday food word in the US, found on menus, in freezers and on canned-food shelves."
         },
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；在美国，罐头 ravioli 是国民速食，餐厅里则是正经的一道主菜，两种形象并存。",
+          "explanation": "Yes — Americans say ravioli, and it's treated as a regular English word.",
           "evidence": [
-            "Chef Boyardee 罐头 ravioli 是美国国民速食",
-            "美国意餐厅菜单上的常见主菜"
+            "US grocery stores sell fresh, frozen and canned 'ravioli,' e.g. Chef Boyardee and Rana.",
+            "Menus describe fillings like 'cheese ravioli' or 'lobster ravioli.'",
+            "In English 'ravioli' is used for one or many; the singular 'raviolo' is rare outside upscale menus."
           ]
         },
-        "mnemonic": "ravioli 是『小枕头』：方形面皮四边压出花边，馅鼓在中间——和中国方形馄饨皮的包法异曲同工，看图就能记。",
+        "mnemonic": "Sounds like 'rav-ee-OH-lee' — 'rave over the little pillows': each square is a tiny stuffed pillow worth raving about.",
         "pronunciation": {
-          "slowIpa": "ˌræ vi ˈoʊ li",
-          "fastIpa": "ˌræviˈoʊli",
-          "notes": "重音在 o 上；开头 ra 读 /ræ/（接近『芮』），不要读成『拉』。"
+          "slowIpa": "/ˌræ.vi.ˈoʊ.li/",
+          "fastIpa": "/ˌræviˈoʊli/",
+          "notes": "Main stress on the third syllable: rav-ee-OH-lee. The first vowel is the 'a' of 'cat.' Make the v with teeth on the lower lip, not a w. Four syllables — don't drop the 'ee' before 'OH.'"
         },
-        "usageNotes": "ravioli 在意大利语里是复数，英语里多当集合名词用：a plate of ravioli；指单个可说 a raviolo，但日常很少用。",
-        "imagePrompt": "Several square pasta pillows with crimped, sealed edges and a visible filling bulge in the center, arranged on a white background."
+        "usageNotes": "Treated as uncountable or plural in English: 'The ravioli is/are delicious' are both heard; for one piece people say 'a ravioli' or 'one piece of ravioli.' Common phrases: cheese ravioli, meat ravioli, toasted ravioli (a St. Louis appetizer), canned ravioli.",
+        "imagePrompt": "Photorealistic close-up of square cheese ravioli with crimped edges in a pan of brown butter and fried sage leaves, a few pieces cut open to show ricotta filling, on a dark kitchen counter"
       }
     },
     {
       "id": "07",
       "word": "linguine",
-      "chinese": "意式扁细面",
-      "ipa": "lɪŋˈɡwini",
+      "chinese": "扁意面；细扁面",
+      "ipa": "/lɪŋˈɡwini/",
       "image": "vocab/pasta-shapes/07.webp",
       "analysis": {
-        "sense": "Long, flat, narrow ribbon pasta, slightly wider than spaghetti and flattened in cross-section.",
-        "definition": "A type of pasta similar to spaghetti but flattened: long, thin, flat ribbons, traditionally paired with seafood and pesto sauces.",
-        "forms": [
-          "linguini"
+        "sense": "noun: long, narrow, flattened strands of pasta",
+        "definition": "Long pasta like spaghetti but flattened into narrow, slightly oval ribbons, classically served with clam sauce or other seafood.",
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "linguini",
+            "pos": "noun",
+            "chinese": "扁意面（常见美式变体拼法）"
+          }
         ],
-        "wordFamily": [],
         "synonyms": [],
         "antonyms": [],
         "confusables": [
-          "spaghetti",
-          "fettuccine"
+          "spaghetti — round in cross-section rather than flattened",
+          "fettuccine — a wider, flat ribbon, usually egg pasta",
+          "linguistics — the study of language; same Latin root lingua 'tongue,' unrelated food"
         ],
         "examples": [
-          "Linguine with clam sauce is a staple of Italian-American restaurants.",
-          "The linguine was tossed with garlic, olive oil, and shrimp."
+          "Linguine with clam sauce is the first thing I order at any Italian place by the beach.",
+          "I didn't have spaghetti, so I just used linguine and honestly it was better."
         ],
-        "history": "源自意大利语 lingua（舌头）的指小复数形式，字面意思是『小舌头们』，形容它扁扁窄窄的截面像小舌头；lingua 本身来自拉丁语 lingua（舌头、语言）。",
+        "history": "Italian linguine means 'little tongues,' plural of linguina, a diminutive of lingua, 'tongue' — the flat strands were compared to tongues. It reached American menus with Italian immigrants, and 'linguine with clam sauce' became a classic of Italian-American seafood cooking.",
         "register": {
           "level": "中性",
-          "explanation": "菜单和超市的标准词，日常通用，无语域限制。"
+          "explanation": "A common menu and grocery word in the US, especially for seafood pasta."
         },
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国菜单上也常拼作 linguini，两种拼写在美国都能见到，linguine 是标准拼法。",
+          "explanation": "Yes — Americans call it linguine, often spelled 'linguini' on menus.",
           "evidence": [
-            "美式意餐厅的 linguine with clam sauce（蛤蜊酱扁面）是经典菜",
-            "美国菜单上常见拼写变体 linguini"
+            "'Linguine with clam sauce' (white or red) is a long-standing Italian-American restaurant dish.",
+            "US boxes from Barilla and Ronzoni label it 'Linguine'; 'linguini' is a common American variant spelling.",
+            "In Pixar's Ratatouille, the hero is named Linguini."
           ]
         },
-        "mnemonic": "linguine 和 language 同根（都来自 lingua『舌头』）：扁扁的小舌头面——吃意面之前，先让『舌头』记住这个词。",
+        "mnemonic": "Linguine shares its root with 'linguistics' and 'bilingual': Latin lingua, 'tongue.' The flat strands are 'little tongues.'",
         "pronunciation": {
-          "slowIpa": "lɪŋ ˈɡwi ni",
-          "fastIpa": "lɪŋˈɡwini",
-          "notes": "-gu- 读 /ɡw/；词尾 -e 不发音，-ni 读 /ni/，不要读成『林滚内』。"
+          "slowIpa": "/lɪŋ.ˈɡwi.ni/",
+          "fastIpa": "/lɪŋˈɡwini/",
+          "notes": "Stress the middle syllable: ling-GWEE-nee. The 'gu' is 'gw' as in 'Guatemala.' The first syllable has the short 'i' of 'sit' and an 'ng' sound. End with 'ee.'"
         },
-        "usageNotes": "⚠️ 本条来源视频把 linguine 误标成了 crunchy——crunchy 不是任何意面的名字（意思是『脆的』），本卡已按正确名称 linguine 收录，配图也专门去掉了错误标注，只保留面条照片和中文标注。linguine 比 spaghetti 扁、比 fettuccine 窄，最经典的搭配是蛤蜊酱和各类海鲜。",
-        "imagePrompt": "A bundle of long, flat, narrow ribbon pasta strands on a white background, visibly flattened rather than round like spaghetti. The card image keeps only the pasta photo and the Chinese label from the source frame, because the source video mislabeled this pasta with a wrong English word."
+        "usageNotes": "Uncountable: 'The linguine needs another minute.' Common phrases: linguine with clam sauce, linguine alle vongole, shrimp linguine, linguine with pesto.",
+        "imagePrompt": "Photorealistic photo of linguine with clams in a white bowl, flat narrow pasta strands glistening with olive oil, garlic and parsley, open clam shells on top, lemon wedge, seaside restaurant table"
       }
     },
     {
       "id": "08",
       "word": "farfalle",
       "chinese": "蝴蝶面",
-      "ipa": "fɑrˈfɑleɪ",
+      "ipa": "/fɑrˈfɑleɪ/",
       "image": "vocab/pasta-shapes/08.webp",
       "analysis": {
-        "sense": "Bow-tie-shaped pasta, pinched in the middle and flared at the sides like butterfly wings.",
-        "definition": "A type of pasta shaped like a bow tie or butterfly, made by pinching a small rectangle of dough in the center.",
-        "forms": [
-          "farfalline"
+        "sense": "noun: bow-tie-shaped pasta",
+        "definition": "Pasta made from small rectangles of dough pinched in the middle so the sides flare out like a bow tie or butterfly's wings.",
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "farfalline",
+            "pos": "noun",
+            "chinese": "迷你蝴蝶面"
+          }
         ],
-        "wordFamily": [],
-        "synonyms": [],
+        "synonyms": [
+          "bow ties",
+          "bow tie pasta"
+        ],
         "antonyms": [],
         "confusables": [
-          "conchiglie",
-          "fusilli"
+          "bow tie — the neckwear; Americans also call this pasta 'bow ties'",
+          "fusilli — another short shape good for pasta salad, but spiral rather than pinched"
         ],
         "examples": [
-          "The kids love farfalle because it looks like little bow ties.",
-          "This farfalle salad with peas and ham is perfect for a picnic."
+          "My niece won't eat pasta unless it's the bow ties, so we buy farfalle in bulk.",
+          "Farfalle holds up really well in a cold pasta salad with cherry tomatoes and mozzarella."
         ],
-        "history": "源自意大利语 farfalla（蝴蝶）的复数形式，字面就是『蝴蝶们』——面片中间一捏、两边展开，正像蝴蝶的翅膀；这种形状 16 世纪就已在意大利北部出现。",
+        "history": "Italian farfalle means 'butterflies,' the plural of farfalla, 'butterfly'; the pinched shape suggested wings. It comes from northern Italy. English speakers, especially in the US, more often see it as a bow tie, hence the everyday name 'bow tie pasta.'",
         "register": {
           "level": "中性",
-          "explanation": "菜单和超市通用；在美国口语里常被直呼 bow-tie pasta，正式程度相当。"
+          "explanation": "Common on boxes and menus, but in casual American speech people usually say 'bow ties' or 'bow tie pasta.'"
         },
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；在美国它更常被叫作 bow-tie pasta，两个名字在超市和食谱里并行使用。",
+          "explanation": "Americans understand farfalle from boxes and menus, but in everyday talk most say 'bow tie pasta' or 'bow ties.'",
           "evidence": [
-            "美国超市货架上常标注 farfalle (bow tie)",
-            "美式食谱里 bow-tie pasta 的叫法非常普遍"
+            "US boxes often print 'Farfalle' with 'Bow Ties' underneath, or use 'Bow Ties' as the main name.",
+            "Recipes aimed at families typically say 'bow tie pasta salad.'",
+            "Many Americans aren't sure how to pronounce 'farfalle,' which is one reason 'bow ties' wins in speech."
           ]
         },
-        "mnemonic": "不用硬记：farfalle 就是蝴蝶，捏住中间、两边是翅膀——和它的中文名『蝴蝶面』完全对应，看一眼就忘不掉。",
+        "mnemonic": "Farfalla is Italian for 'butterfly' — picture a butterfly flying 'far, far' away: farfalle are pasta butterflies, which Americans see as bow ties.",
         "pronunciation": {
-          "slowIpa": "fɑr ˈfɑ leɪ",
-          "fastIpa": "fɑrˈfɑleɪ",
-          "notes": "重音在第二音节；词尾 -e 读 /eɪ/。美国人日常更常直接叫它 bow ties。"
+          "slowIpa": "/fɑr.ˈfɑ.leɪ/",
+          "fastIpa": "/fɑrˈfɑleɪ/",
+          "notes": "Stress the middle syllable: far-FAH-lay. Both a's are the open 'ah' of 'father,' and the first one is followed by an American r. The ending is 'lay,' not 'lee' or 'fall.'"
         },
-        "usageNotes": "在美国超市和食谱里 farfalle 常与 bow-tie pasta 混用，指同一种面；中间捏紧处较厚，煮时要注意中心是否熟透。",
-        "imagePrompt": "A pile of bow-tie-shaped pasta pieces pinched in the center like butterfly wings, photographed on a plain white background."
+        "usageNotes": "Uncountable: 'a box of farfalle.' Common phrases: bow tie pasta, farfalle pasta salad, farfalle with pesto. In speech, 'bow ties' is more natural than 'farfalle' for most Americans.",
+        "imagePrompt": "Photorealistic photo of a bowl of farfalle bow-tie pasta salad with cherry tomatoes, mozzarella pearls, basil and olive oil, on a picnic table outdoors in bright daylight"
       }
     },
     {
       "id": "09",
       "word": "rigatoni",
-      "chinese": "粗管面",
-      "ipa": "ˌrɪɡəˈtoʊni",
+      "chinese": "粗管面；大通心粉",
+      "ipa": "/ˌrɪɡəˈtoʊni/",
       "image": "vocab/pasta-shapes/09.webp",
       "analysis": {
-        "sense": "Large, wide tube pasta with ridges running along the outside, cut straight across.",
-        "definition": "A type of pasta in large, wide tubes with ridges on the surface and straight-cut ends, bigger and sturdier than penne.",
+        "sense": "noun: large, ridged tube pasta with straight-cut ends",
+        "definition": "Large, wide pasta tubes with ridges running lengthwise and ends cut straight across, sturdy enough for chunky meat sauces and baking.",
         "forms": [],
         "wordFamily": [],
         "synonyms": [],
         "antonyms": [],
         "confusables": [
-          "penne",
-          "ziti"
+          "penne — a narrower tube with slanted ends",
+          "ziti — a smooth, narrower tube with straight ends",
+          "rotini — a short spiral pasta; the names sound alike but the shapes differ"
         ],
         "examples": [
-          "Rigatoni is the best shape for a hearty baked pasta with sausage.",
-          "The rigatoni alla vodka was the highlight of the menu."
+          "The spicy rigatoni at that place is so good I'd wait an hour for a table.",
+          "Rigatoni is perfect for this sauce because the chunks of sausage get stuck inside the tubes."
         ],
-        "history": "源自意大利语 rigato（带条纹的、划线的，是动词 rigare『划线』的过去分词）加放大后缀，字面意思是『大号的带纹管子』，指它外壁一道道的棱纹。",
+        "history": "Italian rigatoni comes from rigato, 'ridged, lined,' from riga, 'line' — the name describes the grooves on the outside. It is a southern and central Italian shape. In recent years 'spicy rigatoni' and 'rigatoni alla vodka' have become trendy dishes on American restaurant menus.",
         "register": {
           "level": "中性",
-          "explanation": "菜单和超市的标准词，日常通用，无语域限制。"
+          "explanation": "A common menu and recipe word in the US, a little less everyday than penne or spaghetti."
         },
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是美式意餐厅烤制类意面的常用形状。",
+          "explanation": "Yes — Americans call it rigatoni, and the name is well known from Italian-American menus.",
           "evidence": [
-            "美式意餐厅的 baked rigatoni 是常见主菜",
-            "美国超市意面区常备品类"
+            "US boxes from Barilla, De Cecco and store brands are labeled 'Rigatoni.'",
+            "'Spicy rigatoni' and 'rigatoni alla vodka' are popular dishes at American Italian restaurants.",
+            "Recipes often present rigatoni and penne as interchangeable for baked pasta."
           ]
         },
-        "mnemonic": "rigatoni 里有个 rig-（条纹、棱）：粗管子外面刻满一道道棱，酱就挂在棱里——摸着棱纹就想起名字。",
+        "mnemonic": "Riga means 'line' in Italian — rigatoni are 'big lined ones,' with ridges like the lines on ruled paper.",
         "pronunciation": {
-          "slowIpa": "ˌrɪ ɡə ˈtoʊ ni",
-          "fastIpa": "ˌrɪɡəˈtoʊni",
-          "notes": "重音在 to 上；开头的 ri 读短音 /ɪ/，别读成『瑞』。"
+          "slowIpa": "/ˌrɪ.ɡə.ˈtoʊ.ni/",
+          "fastIpa": "/ˌrɪɡəˈtoʊni/",
+          "notes": "Main stress on the third syllable: rig-uh-TOH-nee. The first vowel is the short 'i' of 'big.' Start with an American r, lips slightly rounded, not a trilled or l-like sound."
         },
-        "usageNotes": "与 penne 的区别：rigatoni 更粗、更长，管口是直切而非斜切，外壁带棱；适合浓稠肉酱和烤制菜肴。",
-        "imagePrompt": "A pile of large, wide ridged tube pasta pieces with straight-cut ends, noticeably bigger and sturdier than penne, on a white background."
+        "usageNotes": "Uncountable: 'The rigatoni is al dente.' Common phrases: spicy rigatoni, rigatoni alla vodka, baked rigatoni, rigatoni with sausage. Its wide ridged tubes are chosen for thick, chunky sauces.",
+        "imagePrompt": "Photorealistic photo of rigatoni with spicy tomato vodka sauce in a white bowl, large ridged tubes, torn burrata and basil on top, close-up on a restaurant table in warm evening light"
       }
     },
     {
       "id": "10",
       "word": "tortellini",
-      "chinese": "意式环形饺子",
-      "ipa": "ˌtɔrɾəˈlini",
+      "chinese": "意式小馄饨；环形饺子",
+      "ipa": "/ˌtɔrtəˈlini/",
       "image": "vocab/pasta-shapes/10.webp",
       "analysis": {
-        "sense": "Small ring-shaped stuffed pasta, twisted into a navel-like ring, usually filled with meat or cheese.",
-        "definition": "A type of pasta made by wrapping a small circle of dough around a filling and twisting it into a ring shape, traditionally served in broth or with cream sauce.",
-        "forms": [
-          "tortelloni"
+        "sense": "noun: small ring-shaped stuffed pasta",
+        "definition": "Small stuffed pasta made by folding a square of dough over a filling and twisting it into a ring, often served in broth or cream sauce.",
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "tortelloni",
+            "pos": "noun",
+            "chinese": "大号意式环形饺子"
+          },
+          {
+            "word": "tortellino",
+            "pos": "noun",
+            "chinese": "（单个）意式环形饺子"
+          }
         ],
-        "wordFamily": [],
         "synonyms": [],
         "antonyms": [],
         "confusables": [
-          "ravioli",
-          "tortelloni"
+          "tortelloni — a larger version, usually stuffed with ricotta and greens",
+          "ravioli — stuffed pasta left flat and square, not twisted into a ring",
+          "tortillas — Mexican flatbreads; similar start, unrelated food"
         ],
         "examples": [
-          "In Bologna, tortellini is traditionally served in a rich broth.",
-          "We had cheese tortellini with a creamy tomato sauce."
+          "When I'm sick, I just want my dad's tortellini soup with a ton of parmesan.",
+          "Grab a pack of cheese tortellini — it cooks in like three minutes."
         ],
-        "history": "源自意大利语 torta（馅饼、蛋糕）的指小形式 tortello 再加指小，字面是『小小馅饼』；torta 可上溯到晚期拉丁语 torta（拧转的面团）。博洛尼亚的传说里，它的环形模仿的是人的肚脐。",
+        "history": "Italian tortellini is a double diminutive of torta, 'cake, pie,' through tortello, 'small pie.' The shape comes from Bologna and Modena, where a local legend says it copies Venus's navel. The classic Bolognese dish is tortellini in brodo, served in broth; Americans know it mostly as packaged cheese tortellini.",
         "register": {
           "level": "中性",
-          "explanation": "菜单和超市通用，无语域限制。"
+          "explanation": "A familiar grocery and menu word in the US, common for quick weeknight meals and soups."
         },
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；干货和冷冻版在美国超市都很常见。",
+          "explanation": "Yes — Americans say tortellini; packaged fresh tortellini is a supermarket staple.",
           "evidence": [
-            "美国超市冷冻区常备 cheese tortellini",
-            "美式意餐厅菜单上的常见主菜"
+            "US refrigerated cases sell 'Three Cheese Tortellini' from brands like Buitoni.",
+            "American recipes for 'tortellini soup' and 'tortellini pasta salad' are very common.",
+            "In English 'tortellini' is used for one or many; 'tortellino' is rare."
           ]
         },
-        "mnemonic": "tortellini 是把 ravioli 卷成圈：小馅饼（tortello）拧成一个指环大小的圈，记住『环形小馅饼』就不会和方形 ravioli 搞混。",
+        "mnemonic": "Torta means 'cake' or 'pie' — tortellini are 'tiny little pies,' each a stuffed ring of pasta.",
         "pronunciation": {
-          "slowIpa": "ˌtɔr tə ˈli ni",
-          "fastIpa": "ˌtɔrɾəˈlini",
-          "notes": "美式口语中间的 t 弱化成闪音；重音在 li 上，整体接近『托尔特里尼』的连读。"
+          "slowIpa": "/ˌtɔr.tə.ˈli.ni/",
+          "fastIpa": "/ˌtɔrtəˈlini/",
+          "notes": "Main stress on the third syllable: tor-tuh-LEE-nee. The first syllable is 'tor' with an American r. The second vowel is a weak schwa. Keep the l clear, not an n."
         },
-        "usageNotes": "和 ravioli 的区别：tortellini 更小、是环形拧合的，ravioli 是方形压边的；大一号的环形版叫 tortelloni，买的时候别拿错。",
-        "imagePrompt": "A pile of small ring-shaped stuffed pasta pieces twisted into little navel-like rings, photographed on a plain white background."
+        "usageNotes": "Uncountable or plural: 'The tortellini is/are cooking.' Common phrases: cheese tortellini, tortellini soup, tortellini in brodo, tortellini salad, tortellini Alfredo.",
+        "imagePrompt": "Photorealistic photo of a bowl of tortellini in clear golden chicken broth, small ring-shaped stuffed pasta floating with parsley and grated parmesan, a spoon beside it, cozy kitchen setting"
       }
     },
     {
       "id": "11",
       "word": "orzo",
-      "chinese": "米粒面",
-      "ipa": "ˈɔrzoʊ",
+      "chinese": "米粒面；米形意面",
+      "ipa": "/ˈɔrzoʊ/",
       "image": "vocab/pasta-shapes/11.webp",
       "analysis": {
-        "sense": "Tiny pasta shaped like grains of rice or barley, used in soups, salads, and pilaf-style dishes.",
-        "definition": "A type of pasta in the shape of small grains of rice or barley, often cooked in soups and salads or served as a rice-like side dish.",
+        "sense": "noun: tiny pasta shaped like grains of rice",
+        "definition": "Small pasta shaped like large grains of rice or barley, used in soups and salads or cooked like rice as a side dish.",
         "forms": [],
         "wordFamily": [],
-        "synonyms": [],
+        "synonyms": [
+          "risoni"
+        ],
         "antonyms": [],
         "confusables": [
-          "risotto",
-          "couscous"
+          "rice — orzo looks like rice but is made from wheat, so it isn't gluten-free",
+          "couscous — tiny granules of semolina, rounder and finer than orzo",
+          "risotto — a creamy rice dish; orzo cooked that way is sometimes called 'orzotto'"
         ],
         "examples": [
-          "This lemon orzo with feta and spinach makes an easy side dish.",
-          "She stirred some orzo into the chicken soup."
+          "I made a lemony orzo salad with feta and cucumbers for the barbecue.",
+          "Throw a handful of orzo into the chicken soup so it's a little more filling."
         ],
-        "history": "orzo 在意大利语里就是『大麦』，来自拉丁语 hordeum（大麦）；因为这种小面粒长得像大麦粒和米粒而得名——名字说的就是它的长相。",
+        "history": "Italian orzo means 'barley,' from Latin hordeum. In Italy the word usually means barley itself, and the pasta is called risoni or puntine. American (and Greek-American) cooking adopted 'orzo' as the pasta's name, and it became popular here in salads and soups.",
         "register": {
           "level": "中性",
-          "explanation": "菜单、超市、食谱都通用，无语域限制。"
+          "explanation": "A common grocery and recipe word in the US, especially in salads and soups."
         },
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "美英通用；在美国尤其常用，常出现在地中海风味的沙拉和配菜里，明明是面却常被当『米』用。",
+          "status": "american",
+          "explanation": "Yes — 'orzo' is the American name for this pasta; in Italy it would be called risoni, and orzo there means barley.",
           "evidence": [
-            "美国超市意面区常备品类",
-            "美式食谱里 orzo salad 是常见的夏日配菜"
+            "US boxes from Barilla and Ronzoni label it 'Orzo'; Australian and British stores often say 'risoni.'",
+            "American recipe sites feature orzo salad, lemon orzo and one-pan orzo dishes.",
+            "Greek-American cooking uses orzo (Greek kritharaki) in soups like avgolemono."
           ]
         },
-        "mnemonic": "orzo = 长得像米的面：名字在意大利语里是『大麦』，记住『披着米皮的意面』，在菜单上就不会认错。",
+        "mnemonic": "Orzo literally means 'barley' in Italian — tiny pasta grains dressed up as barley or rice.",
         "pronunciation": {
-          "slowIpa": "ˈɔr zoʊ",
-          "fastIpa": "ˈɔrzoʊ",
-          "notes": "只有两个音节；z 读 /z/ 不是 /ts/，别按意大利语读成『奥尔措』。"
+          "slowIpa": "/ˈɔr.zoʊ/",
+          "fastIpa": "/ˈɔrzoʊ/",
+          "notes": "Stress the first syllable: OR-zoh. Use a voiced z, not 'ts' as in Italian 'pizza.' Pronounce the American r after the 'o,' and end with the 'oh' diphthong."
         },
-        "usageNotes": "orzo 是面不是米：煮的时间比米短得多（约 8–10 分钟），做沙拉时煮好要过凉水防粘；菜单上看到 orzo 别当成米饭点。",
-        "imagePrompt": "A small mound of tiny rice-grain-shaped pasta pieces on a white background, each piece the size and shape of a grain of barley."
+        "usageNotes": "Uncountable: 'a cup of orzo.' Common phrases: orzo salad, lemon orzo, chicken orzo soup, orzo with spinach and feta. Note it isn't gluten-free despite looking like rice.",
+        "imagePrompt": "Photorealistic overhead photo of a lemon orzo salad in a ceramic bowl, rice-shaped pasta mixed with cucumber, cherry tomatoes, crumbled feta and dill, lemon halves beside it on a bright kitchen counter"
       }
     },
     {
       "id": "12",
       "word": "fusilli",
       "chinese": "螺旋面",
-      "ipa": "fjuˈsili",
+      "ipa": "/fjuˈsili/",
       "image": "vocab/pasta-shapes/12.webp",
       "analysis": {
-        "sense": "Corkscrew-shaped spiral pasta that traps sauce in its twists.",
-        "definition": "A type of pasta formed into corkscrew spirals, traditionally made by wrapping strands around a thin rod; its grooves hold onto sauces well.",
+        "sense": "noun: short corkscrew-shaped spiral pasta",
+        "definition": "Short pasta twisted into corkscrew spirals whose grooves hold sauce, common in pasta salads and with pesto.",
         "forms": [],
         "wordFamily": [],
-        "synonyms": [],
+        "synonyms": [
+          "spirals"
+        ],
         "antonyms": [],
         "confusables": [
-          "rotini",
-          "gemelli"
+          "rotini — the name more US boxes use for a similar, more tightly twisted spiral",
+          "farfalle — another short shape for pasta salad, but bow-tie shaped",
+          "rotelle — wagon-wheel pasta, not spirals"
         ],
         "examples": [
-          "The fusilli's spirals catch every bit of the pesto.",
-          "We're making a fusilli pasta salad for the barbecue."
+          "Fusilli is the best for pesto because the sauce gets caught in all the twists.",
+          "I tossed some fusilli with olive oil, veggies and Italian dressing for a quick lunch."
         ],
-        "history": "源自意大利语 fuso（纺锤）的指小形式，字面是『小纺锤』；fuso 来自拉丁语 fusus（纺锤）。传统做法是把面条绕在细杆上搓出螺旋，像绕线一样，因此得名。",
+        "history": "Italian fusilli comes from fuso, 'spindle,' because the pasta was traditionally made by wrapping strands of dough around a thin rod, like thread on a spindle. It is a southern Italian shape. In the US, a similar spiral is often sold as 'rotini.'",
         "register": {
           "level": "中性",
-          "explanation": "菜单和超市通用，无语域限制。"
+          "explanation": "A common pasta name in the US, though many Americans call the spiral shape 'rotini.'"
         },
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国超市里它的近亲 rotini 更常见，两者在日常使用中经常被混用。",
+          "explanation": "Americans do say fusilli, but for the common supermarket spiral 'rotini' is at least as familiar, and some just say 'spirals.'",
           "evidence": [
-            "美式超市货架上 rotini 与 fusilli 并列出售",
-            "美式食谱常把 fusilli 和 rotini 互换使用"
+            "US store shelves carry both 'Fusilli' and 'Rotini,' and many shoppers treat them as the same.",
+            "American pasta-salad recipes more often call for rotini.",
+            "Italian imports such as De Cecco and Barilla label the shape 'Fusilli.'"
           ]
         },
-        "mnemonic": "fusilli 是『小螺丝钉』：一圈圈螺旋纹，酱汁全藏在螺纹里——和中文名『螺旋面』正好对上，看形状记名字。",
+        "mnemonic": "Fuso means 'spindle' — fusilli are dough wound around a spindle, so they come off in spirals like thread.",
         "pronunciation": {
-          "slowIpa": "fju ˈsi li",
-          "fastIpa": "fjuˈsili",
-          "notes": "开头读 /fju/（接近『菲乌』连读），重音在 si 上；也有人读 /fuˈsili/，两种都常见。"
+          "slowIpa": "/fju.ˈsi.li/",
+          "fastIpa": "/fjuˈsili/",
+          "notes": "Stress the middle syllable: fyoo-SEE-lee (many Americans also say foo-SEE-lee or fyoo-SIL-ee). The s is unvoiced, not z. Keep the l clear."
         },
-        "usageNotes": "与 rotini 的区别很细：fusilli 传统上是绕杆成型的螺旋弹簧状，rotini 是机器压出的螺纹状；美国日常使用中两者基本混用，不必纠结。",
-        "imagePrompt": "A pile of corkscrew-shaped spiral pasta pieces on a white background, each piece twisted like a small spring or screw."
+        "usageNotes": "Uncountable: 'a box of fusilli.' Common phrases: fusilli with pesto, fusilli pasta salad, whole-wheat fusilli. Often swapped with rotini in US recipes.",
+        "imagePrompt": "Photorealistic close-up of fusilli spiral pasta tossed in bright green basil pesto in a white bowl, pine nuts and parmesan shavings on top, fresh basil leaves, natural window light"
       }
     },
     {
       "id": "13",
       "word": "bucatini",
-      "chinese": "空心长面",
-      "ipa": "ˌbukəˈtini",
+      "chinese": "吸管面；空心长面",
+      "ipa": "/ˌbukəˈtini/",
       "image": "vocab/pasta-shapes/13.webp",
       "analysis": {
-        "sense": "Long, thick spaghetti-like strands with a hole running through the center.",
-        "definition": "A type of pasta like very thick spaghetti but hollow, with a hole running through the center of each strand, famously used in bucatini all'amatriciana.",
+        "sense": "noun: thick, long, hollow spaghetti-like pasta",
+        "definition": "Long pasta strands thicker than spaghetti with a narrow hole running through the center, classically served all'amatriciana.",
         "forms": [],
         "wordFamily": [],
-        "synonyms": [],
+        "synonyms": [
+          "perciatelli"
+        ],
         "antonyms": [],
         "confusables": [
-          "spaghetti",
-          "linguine"
+          "spaghetti — solid and thinner",
+          "ziti — also hollow, but short tubes rather than long strands",
+          "bucatino — the rarely used singular; English almost always says bucatini"
         ],
         "examples": [
-          "Bucatini all'amatriciana is a Roman classic with tomato, guanciale, and pecorino.",
-          "The bucatini's hollow center soaks up the sauce as you eat."
+          "Bucatini is fun to eat, but the sauce flies everywhere when you slurp it.",
+          "That little Roman place downtown does an amazing bucatini all'amatriciana."
         ],
-        "history": "源自意大利语 buco（洞、孔）与 bucato（被穿孔的），字面意思是『带孔的小面』——整根面条中心有一条贯通的细孔，是它区别于普通细面的标志。",
+        "history": "Italian bucatini comes from bucato, 'pierced, holed,' from buco, 'hole' — the name points to the hole down the middle. It is closely tied to Roman cooking, especially bucatini all'amatriciana. It became a trendy pasta in the US in the 2010s; in New York it is also sold as perciatelli.",
         "register": {
           "level": "中性",
-          "explanation": "菜单词，在罗马风味餐厅和美食语境里常见，日常超市也有售。"
+          "explanation": "A foodie and menu word in the US; well known to restaurant-goers, less so to the average shopper."
         },
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；在美国的知名度近几年明显上升，是都市意餐厅菜单上的常客。",
+          "explanation": "Yes — Americans call it bucatini, though it's a less everyday shape than spaghetti or penne.",
           "evidence": [
-            "美国意餐厅菜单上的罗马经典菜 bucatini all'amatriciana",
-            "它在美国的普及度高到曾引发过关于 bucatini 供应的新闻话题"
+            "It appears on menus at Italian and Roman-style restaurants in US cities.",
+            "Some Italian-American brands and older New York shops sell the same shape as 'perciatelli.'",
+            "It became a social-media and food-press favorite in the late 2010s."
           ]
         },
-        "mnemonic": "buco = 洞：bucatini 就是『吸管面』——粗面条中间藏着一根吸管，酱会从孔里钻出来，画面感拉满。",
+        "mnemonic": "Buco means 'hole' in Italian — bucatini are the 'holey' noodles, each strand a tiny straw.",
         "pronunciation": {
-          "slowIpa": "ˌbu kə ˈti ni",
-          "fastIpa": "ˌbukəˈtini",
-          "notes": "重音在 ti 上；开头 bu 读 /bu/ 长音，不要读成『巴卡』。"
+          "slowIpa": "/ˌbu.kə.ˈti.ni/",
+          "fastIpa": "/ˌbukəˈtini/",
+          "notes": "Main stress on the third syllable: boo-kuh-TEE-nee. The first vowel is 'oo' as in 'boot,' not 'buck.' Keep the t crisp because it starts the stressed syllable."
         },
-        "usageNotes": "比 spaghetti 粗且带中心孔，煮的时间更长（约 9–11 分钟）；吃的时候不容易卷上叉子，罗马人常用它配 amatriciana 番茄培根酱。",
-        "imagePrompt": "A bundle of long, thick pasta strands on a white background, with a visible hollow hole through the center of the cut ends."
+        "usageNotes": "Uncountable: 'The bucatini is homemade.' Common phrases: bucatini all'amatriciana, bucatini cacio e pepe, bucatini with clams. Because it's thick and hollow, it needs a little longer to cook than spaghetti.",
+        "imagePrompt": "Photorealistic close-up of bucatini all'amatriciana twirled on a fork above a bowl, thick hollow strands visible at the cut ends, red tomato sauce with crispy guanciale and pecorino, rustic trattoria table"
       }
     },
     {
       "id": "14",
       "word": "ziti",
       "chinese": "直管面",
-      "ipa": "ˈziɾi",
+      "ipa": "/ˈziɾi/",
       "image": "vocab/pasta-shapes/14.webp",
       "analysis": {
-        "sense": "Medium-sized smooth tube pasta, famous in the baked ziti of Italian-American cooking.",
-        "definition": "A type of pasta in medium, smooth tubes with straight-cut ends, best known as the base of baked ziti, a casserole with tomato sauce and melted cheese.",
+        "sense": "noun: medium smooth tube pasta with straight-cut ends",
+        "definition": "Medium-width, smooth pasta tubes cut straight across, best known in the US from baked ziti, a cheesy casserole with tomato sauce.",
         "forms": [],
-        "wordFamily": [],
+        "wordFamily": [
+          {
+            "word": "baked ziti",
+            "pos": "noun",
+            "chinese": "焗烤直管面"
+          }
+        ],
         "synonyms": [],
         "antonyms": [],
         "confusables": [
-          "penne",
-          "rigatoni"
+          "penne — a similar tube but with diagonal ends and often ridges",
+          "rigatoni — a wider, ridged tube",
+          "mostaccioli — an American name for smooth penne, sometimes used in baked dishes instead of ziti"
         ],
         "examples": [
-          "Baked ziti is a potluck favorite — cheesy, saucy, and easy to make ahead.",
-          "The ziti came bubbling out of the oven with a golden cheese crust."
+          "Every family party at my aunt's house has the same two trays: meatballs and baked ziti.",
+          "I couldn't find ziti at the store, so I used penne and nobody noticed."
         ],
-        "history": "源自西西里方言 zita（新娘）：传统上这种管面是婚礼宴席上的主食，因此得了『新娘面』的名字；它在美国的走红主要靠意裔移民社区的家庭菜谱。",
+        "history": "Italian ziti is often linked to Neapolitan zita, 'bride,' because the pasta was traditionally served at weddings; the exact story is uncertain. It is a southern Italian shape. In the US, baked ziti became an Italian-American party staple, and the TV show The Sopranos made it a running joke.",
         "register": {
-          "level": "中性",
-          "explanation": "日常口语和菜单通用；在美国自带家庭聚餐、社区 potluck 的亲切感。"
+          "level": "日常口语",
+          "explanation": "Well known in the US mainly through 'baked ziti,' a common home and catering dish."
         },
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "词源是意大利的，但在美国的文化存在感远高于意大利本土——baked ziti 是美式意裔家庭和聚餐的标志菜。",
+          "status": "american",
+          "explanation": "Yes — Americans say ziti, and 'baked ziti' is a distinctly Italian-American dish name.",
           "evidence": [
-            "baked ziti 是美式 potluck 和家庭聚餐的经典菜",
-            "美剧《黑道家族》里 ziti 是反复出现的家庭菜符号"
+            "'Baked ziti' is a standard item on Italian-American catering menus and at family gatherings, especially in the Northeast.",
+            "US brands like Ronzoni and Barilla sell boxes labeled 'Ziti.'",
+            "Characters on The Sopranos repeatedly bring or mention ziti at gatherings."
           ]
         },
-        "mnemonic": "ziti = 新娘面：西西里婚礼上端出来的管面——记住『结婚吃 ziti』，两个音节脱口而出。",
+        "mnemonic": "Sounds like 'ZEE-dee.' Picture a wedding (zita means 'bride' in Neapolitan) with a huge tray of baked ziti at the buffet.",
         "pronunciation": {
-          "slowIpa": "ˈzi ti",
-          "fastIpa": "ˈziɾi",
-          "notes": "美式口语里 t 弱化成闪音，听起来像『ZEE-dee』；只有两个音节，别读成三段。"
+          "slowIpa": "/ˈzi.ti/",
+          "fastIpa": "/ˈziɾi/",
+          "notes": "Stress the first syllable: ZEE-tee. Start with a voiced z, not 'ts.' In American speech the t is flapped, so it sounds like 'ZEE-dee.'"
         },
-        "usageNotes": "与 penne 的区别：ziti 表面光滑、管口直切，penne 斜切且多带棱纹；说 baked ziti 时默认是番茄酱加芝士烤制的那道菜。",
-        "imagePrompt": "A pile of medium-sized smooth tube pasta pieces with straight-cut ends on a white background, the kind used in baked ziti."
+        "usageNotes": "Uncountable: 'a tray of ziti.' Almost always heard in 'baked ziti'; also ziti with sausage, ziti with vodka sauce. Use it as a near-synonym of penne in baked dishes.",
+        "imagePrompt": "Photorealistic photo of a large aluminum tray of baked ziti fresh from the oven, smooth tube pasta in red sauce under browned bubbling mozzarella, a serving spoon digging in, at a family party"
       }
     },
     {
       "id": "15",
       "word": "orecchiette",
       "chinese": "猫耳朵面",
-      "ipa": "oʊˌrɛkiˈɛteɪ",
+      "ipa": "/ˌɔrəkiˈɛteɪ/",
       "image": "vocab/pasta-shapes/15.webp",
       "analysis": {
-        "sense": "Small, round, concave pasta discs that look like little ears, a specialty of Puglia.",
-        "definition": "A type of pasta from Puglia in southern Italy, shaped as small, thin, domed discs with a dimpled center, resembling tiny ears.",
+        "sense": "noun: small, dome-shaped pasta discs like little ears",
+        "definition": "Small, thin, slightly domed pasta discs from Puglia, shaped by thumb so each looks like a tiny ear and cups sauce.",
         "forms": [],
         "wordFamily": [],
         "synonyms": [],
         "antonyms": [],
         "confusables": [
-          "conchiglie",
-          "cavatelli"
+          "conchiglie — shell-shaped pasta, which cups sauce too but is curled and ridged",
+          "gnocchi — small dumplings, not thin pasta discs"
         ],
         "examples": [
-          "Orecchiette with broccoli rabe and sausage is a classic Puglia dish.",
-          "The little ear-shaped pasta cups the sauce perfectly."
+          "Orecchiette with sausage and broccoli rabe is one of those dishes I'd order every time.",
+          "Each little piece of orecchiette scooped up a pea, which my kids thought was hilarious."
         ],
-        "history": "源自意大利语 orecchia（耳朵）的指小复数形式，字面就是『小耳朵们』；orecchia 上溯拉丁语 auricula（小耳朵）。普利亚的巴里老城至今有老奶奶在街边手工捏制这种面。",
+        "history": "Italian orecchiette means 'little ears,' a diminutive of orecchia/orecchio, 'ear.' The shape belongs to Puglia in southern Italy, where it is made by dragging bits of dough with a knife and thumb, and is classically eaten with turnip greens. American restaurants made it popular in recent decades.",
         "register": {
           "level": "中性",
-          "explanation": "菜单词，在意餐厅和美食语境里常见，无语域限制。"
+          "explanation": "A menu and foodie word in the US; known to people who cook or eat out often."
         },
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用，是美国都市意餐厅菜单上辨识度很高的手工意面。",
+          "explanation": "Yes — Americans use the Italian name orecchiette; there's no common English nickname, though people describe it as 'little ears.'",
           "evidence": [
-            "美国意餐厅的 orecchiette with broccoli rabe 是经典搭配",
-            "美国超市有干制和冷冻版出售"
+            "US restaurant menus list 'orecchiette with sausage and broccoli rabe' or 'with peas and pancetta.'",
+            "Imported brands sell boxes labeled 'Orecchiette' in American supermarkets.",
+            "Many Americans aren't sure how to say it, which is common with less familiar pasta names."
           ]
         },
-        "mnemonic": "orecchiette 和 ear 是远亲（同源于原始印欧语的『耳』根）：一碟小耳朵——中文名『猫耳朵面』正好对上，形状和名字一起记。",
+        "mnemonic": "The 'orecchi' part is Italian for 'ear' (it comes from the same Latin root as English 'aural'): orecchiette are 'little ears.'",
         "pronunciation": {
-          "slowIpa": "oʊ ˌrɛ ki ˈɛ teɪ",
-          "fastIpa": "oʊˌrɛkiˈɛteɪ",
-          "notes": "本组最长最难读的一个：-cch- 读 /k/，重音在倒数第二个音节 te 上；慢慢拆成 oh-reh-kee-EH-teh 来记。"
+          "slowIpa": "/ˌɔ.rə.ki.ˈɛ.teɪ/",
+          "fastIpa": "/ˌɔrəkiˈɛteɪ/",
+          "notes": "Main stress on the fourth syllable: or-uh-kee-ET-ay (some Americans end it with 'ee'). The 'cch' is a k sound, not 'ch.' Keep all five syllables; don't swallow the 'kee.'"
         },
-        "usageNotes": "手工感是它的标志：中间薄、边缘厚，口感有层次；经典搭配是西兰花苗（broccoli rabe）加香肠，在美国意餐厅菜单上很常见。",
-        "imagePrompt": "A pile of small, round, concave pasta discs shaped like tiny ears with dimpled centers, photographed on a plain white background."
+        "usageNotes": "Uncountable: 'The orecchiette is handmade.' Common phrases: orecchiette with broccoli rabe, orecchiette with sausage, handmade orecchiette. Good with chunky sauces and small vegetables that nestle into the cups.",
+        "imagePrompt": "Photorealistic close-up of orecchiette pasta tossed with crumbled Italian sausage and broccoli rabe in a shallow bowl, small ear-shaped domed discs, olive oil sheen, chili flakes, rustic table"
       }
     },
     {
       "id": "16",
       "word": "tagliatelle",
-      "chinese": "意式宽面",
-      "ipa": "ˌtɑljəˈtɛli",
+      "chinese": "意式宽面；鸡蛋宽面",
+      "ipa": "/ˌtɑljəˈtɛli/",
       "image": "vocab/pasta-shapes/16.webp",
       "analysis": {
-        "sense": "Long, flat ribbon noodles from Emilia-Romagna, the classic partner for Bolognese sauce.",
-        "definition": "A type of pasta in long, flat ribbons, slightly narrower than fettuccine, traditionally served with meat ragù in its home region of Emilia-Romagna.",
+        "sense": "noun: long, flat egg-pasta ribbons from northern Italy",
+        "definition": "Long, flat ribbons of egg pasta, about a quarter inch wide, traditionally served with ragù in Bologna and the Emilia-Romagna region.",
         "forms": [],
-        "wordFamily": [],
+        "wordFamily": [
+          {
+            "word": "tagliolini",
+            "pos": "noun",
+            "chinese": "细版鸡蛋面"
+          }
+        ],
         "synonyms": [],
         "antonyms": [],
         "confusables": [
-          "fettuccine",
-          "pappardelle",
-          "linguine"
+          "fettuccine — nearly the same ribbon and name more Americans know",
+          "pappardelle — a much wider ribbon",
+          "egg noodles — the American grocery word for curly dried egg pasta, used in casseroles and soups"
         ],
         "examples": [
-          "In Bologna, ragù is served with tagliatelle, never with spaghetti.",
-          "The fresh tagliatelle only needs three minutes in the pot."
+          "Real Bolognese is served with tagliatelle, not spaghetti — at least that's what my Italian roommate swears.",
+          "We rolled out fresh tagliatelle on Sunday, and flour got absolutely everywhere."
         ],
-        "history": "源自意大利语动词 tagliare（切），字面意思是『切出来的面带』——宽面片做好后用刀切成一条条，因此得名；tagliare 可上溯到晚期拉丁语 taliare（切割）。",
+        "history": "Italian tagliatelle comes from tagliare, 'to cut,' because the sheet of dough is rolled up and cut into ribbons. It is the signature pasta of Bologna, where tagliatelle al ragù is the traditional way to serve meat sauce. In the US the name appears mostly on upscale and regional Italian menus.",
         "register": {
           "level": "中性",
-          "explanation": "菜单和超市的标准词，日常通用，无语域限制。"
+          "explanation": "A menu and cookbook word in the US, less familiar to the average American than fettuccine."
         },
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；在美国菜单上常和 fettuccine 互换出现，配肉酱时 tagliatelle 被认为更正宗。",
+          "explanation": "Americans who cook or eat at Italian restaurants know tagliatelle, but for the same shape most Americans would say fettuccine.",
           "evidence": [
-            "博洛尼亚官方食谱指定 ragù 配 tagliatelle",
-            "美国意餐厅菜单上的常见主菜面形"
+            "Chain restaurants and supermarkets mostly sell 'fettuccine'; 'tagliatelle' shows up on imported brands and regional Italian menus.",
+            "Food writing in the US often notes that authentic Bolognese is served on tagliatelle.",
+            "Fresh-pasta shops in US cities sell tagliatelle by weight."
           ]
         },
-        "mnemonic": "tagliare = 切：tagliatelle 就是『一刀一刀切出来的宽带子』，和中国手擀宽面的逻辑一模一样，动作画面帮你记词。",
+        "mnemonic": "Tagliare means 'to cut' — the same root as English 'tailor,' who cuts cloth: tagliatelle are dough cut into ribbons.",
         "pronunciation": {
-          "slowIpa": "ˌtɑl jə ˈtɛ li",
-          "fastIpa": "ˌtɑljəˈtɛli",
-          "notes": "-gl- 在英语里读 /lj/（带一点『利』的连读感），不要读成 g 加 l 两个音；重音在 te 上。"
+          "slowIpa": "/ˌtɑl.jə.ˈtɛ.li/",
+          "fastIpa": "/ˌtɑljəˈtɛli/",
+          "notes": "Main stress on the third syllable: tahl-yuh-TEL-ee. The 'gli' is 'ly' as in 'million' — don't pronounce a hard g. The stressed t stays crisp."
         },
-        "usageNotes": "和 fettuccine 几乎是同一种面：tagliatelle 是艾米利亚-罗马涅的叫法、略窄，fettuccine 是罗马的叫法；在美国菜单上两者经常互换，配肉酱认 tagliatelle 最正宗。",
-        "imagePrompt": "A plate of long, flat ribbon pasta twirled into a nest and topped with meat sauce and grated cheese, on a white background."
+        "usageNotes": "Uncountable: 'fresh tagliatelle.' Common phrases: tagliatelle Bolognese, tagliatelle al ragù, fresh/homemade tagliatelle, tagliatelle with mushrooms.",
+        "imagePrompt": "Photorealistic photo of fresh tagliatelle with rich meat ragù in a ceramic bowl, golden flat egg-pasta ribbons, grated parmesan on top, a nest of uncooked fresh tagliatelle dusted with flour nearby"
       }
     },
     {
       "id": "17",
       "word": "cannelloni",
-      "chinese": "大管面",
-      "ipa": "ˌkænəˈloʊni",
+      "chinese": "意式大管面；面卷",
+      "ipa": "/ˌkænəˈloʊni/",
       "image": "vocab/pasta-shapes/17.webp",
       "analysis": {
-        "sense": "Large tube pasta meant to be stuffed with meat or cheese filling and baked under sauce.",
-        "definition": "A type of pasta in large, wide tubes that are stuffed with a filling such as ricotta or ground meat, covered with sauce, and baked.",
+        "sense": "noun: large pasta tubes for stuffing and baking, or the dish",
+        "definition": "Large pasta tubes stuffed with a filling such as ricotta and spinach or ground meat, covered in sauce and baked; also the finished dish.",
         "forms": [],
         "wordFamily": [],
         "synonyms": [],
         "antonyms": [],
         "confusables": [
-          "manicotti",
-          "lasagna"
+          "manicotti — the more common Italian-American name for nearly the same stuffed, baked tubes, usually ridged",
+          "cannoli — Sicilian fried pastry tubes filled with sweet ricotta, a dessert",
+          "rigatoni — tubes eaten tossed in sauce, not stuffed"
         ],
         "examples": [
-          "The cannelloni were stuffed with spinach and ricotta and baked in tomato sauce.",
-          "Stuffing cannelloni takes patience, but it's worth it."
+          "I made spinach and ricotta cannelloni for my vegetarian friends and they went back for seconds.",
+          "Stuffing cannelloni with a piping bag is way less messy than using a spoon."
         ],
-        "history": "源自意大利语 canna（芦苇、管子）的派生形式，字面是『大管子们』（-oni 是放大后缀）；canna 来自拉丁语 canna（芦苇）。它天生就是为了『往管子里塞馅再烤』而设计的面形。",
+        "history": "Italian cannelloni means 'big tubes,' from cannello, 'tube,' a diminutive of canna, 'cane, reed' — the same root as English 'cannon.' Baked stuffed tubes became popular in Italy in the early 20th century and reached American Italian restaurants through immigrant cooking.",
         "register": {
           "level": "中性",
-          "explanation": "菜单词，餐厅和食谱里常见，无语域限制。"
+          "explanation": "Understood by Americans who cook Italian food, but less common in the US than 'manicotti' for this kind of dish."
         },
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；在美国意餐厅里，功能相同的 manicotti 更常见，两者在日常点餐中经常被混指。",
+          "explanation": "Americans know cannelloni from menus, but in Italian-American home cooking the stuffed tube dish is more often called manicotti.",
           "evidence": [
-            "美国菜单上 manicotti 出现的频率高于 cannelloni",
-            "两者都是塞馅烤管面，美式用法中常互换"
+            "US supermarket boxes of large stuffing tubes are usually labeled 'Manicotti.'",
+            "Frozen-food aisles carry 'cheese manicotti' far more often than 'cannelloni.'",
+            "Upscale menus and cookbooks use 'cannelloni,' especially for crêpe-based or fresh-pasta versions."
           ]
         },
-        "mnemonic": "canna = 管子：cannelloni 就是一排待塞馅的『大炮筒』，塞满芝士肉馅再进烤箱——画面越夸张记得越牢。",
+        "mnemonic": "Canna means 'reed' or 'cane' (as in sugar cane) — cannelloni are big hollow reeds, the same root as 'cannon,' a big tube.",
         "pronunciation": {
-          "slowIpa": "ˌkæ nə ˈloʊ ni",
-          "fastIpa": "ˌkænəˈloʊni",
-          "notes": "双 n、双 l 都只读一个音；重音在 lo 上，整体节奏是『坎呢-楼-尼』的连读。"
+          "slowIpa": "/ˌkæ.nə.ˈloʊ.ni/",
+          "fastIpa": "/ˌkænəˈloʊni/",
+          "notes": "Main stress on the third syllable: kan-uh-LOH-nee. The first vowel is the 'a' of 'cat.' The second syllable is a weak schwa. Don't confuse it with 'cannoli' (kuh-NOH-lee)."
         },
-        "usageNotes": "与美式 manicotti 的区别：cannelloni 的管身光滑、多由面皮卷成，manicotti 的干管带棱纹；在美国日常点餐时两者基本可互换。",
-        "imagePrompt": "A large stuffed pasta tube filled with seasoned ground meat and cheese, shown in cross-section on a plain white background."
+        "usageNotes": "Usually plural or uncountable: 'The cannelloni are baking.' Common phrases: spinach and ricotta cannelloni, beef cannelloni, baked cannelloni. Expect to hear 'manicotti' for the American version.",
+        "imagePrompt": "Photorealistic photo of baked cannelloni in a ceramic dish, large stuffed pasta tubes with ricotta and spinach peeking out, covered in tomato sauce and browned melted cheese, one serving plated beside it"
       }
     },
     {
       "id": "18",
       "word": "conchiglie",
       "chinese": "贝壳面",
-      "ipa": "kɔnˈkiljeɪ",
+      "ipa": "/kɑnˈkiljeɪ/",
       "image": "vocab/pasta-shapes/18.webp",
       "analysis": {
-        "sense": "Shell-shaped pasta whose hollow curve scoops up sauce and small ingredients.",
-        "definition": "A type of pasta shaped like a small seashell, with a ridged outside and a hollow opening that traps sauce, peas, and other small ingredients.",
-        "forms": [
-          "conchiglioni"
+        "sense": "noun: seashell-shaped pasta",
+        "definition": "Pasta shaped like small seashells, ridged outside and hollow inside, so it scoops up sauce, cheese and small bits of food.",
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "conchiglioni",
+            "pos": "noun",
+            "chinese": "大贝壳面（用于填馅）"
+          }
         ],
-        "wordFamily": [],
-        "synonyms": [],
+        "synonyms": [
+          "shells",
+          "pasta shells",
+          "seashell pasta"
+        ],
         "antonyms": [],
         "confusables": [
-          "orecchiette",
-          "farfalle"
+          "conch — the large sea snail and its shell (konk), which shares the Latin root",
+          "orecchiette — another cup-like shape, but flat 'ears' rather than curled shells",
+          "stuffed shells — the Italian-American dish made with jumbo shells, not the small kind"
         ],
         "examples": [
-          "The kids picked the little shells because the peas hide inside them.",
-          "Jumbo shells stuffed with ricotta are on the menu tonight."
+          "My kids love shells and cheese, but I just tell them it's conchiglie to sound fancy.",
+          "Conchiglie works great in this salad because the peas get trapped inside the shells."
         ],
-        "history": "源自意大利语 conchiglia（贝壳），上溯拉丁语 concha、希腊语 konchē（贻贝、贝壳）——和英语 conch（海螺壳）是同源亲戚，名字直接描摹它贝壳般的造型。",
+        "history": "Italian conchiglie is the plural of conchiglia, 'seashell,' from Latin conchylium, ultimately from Greek konkhē, 'shell' — related to English 'conch.' The shapes range from tiny shells for soup to jumbo shells for stuffing. In the US, the Italian name is mostly seen on imported boxes; Americans just say 'shells.'",
         "register": {
           "level": "中性",
-          "explanation": "正式名偏菜单化；美国日常口语里通常简化为 shells，反而更常用。"
+          "explanation": "The Italian name is mostly a label and menu word in the US; everyday speech uses 'shells.'"
         },
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；美国人日常直接叫它 shells，正式名 conchiglie 出现的频率低得多。",
+          "explanation": "Americans rarely say conchiglie; the everyday American word is 'shells' or 'pasta shells,' as in 'shells and cheese' and 'stuffed shells.'",
           "evidence": [
-            "美国超市和食谱里普遍简称为 shells 或 pasta shells",
-            "美式 mac and cheese 也有 shells 版本，常写作 shells and cheese"
+            "US store brands label this shape 'Medium Shells,' 'Small Shells' and 'Jumbo Shells.'",
+            "Velveeta sells 'Shells & Cheese,' and 'stuffed shells' is a common Italian-American baked dish.",
+            "'Conchiglie' appears mainly on Italian-made boxes like Barilla and De Cecco."
           ]
         },
-        "mnemonic": "conchiglie 里藏着 conch（海螺）：英语里的大海螺 conch 和它同根，记住『贝壳里能听海』，这串难拼的字母就顺了。",
+        "mnemonic": "Conchiglie shares its root with 'conch,' the big seashell: Greek konkhē, 'shell.' Hear 'conch' at the start and picture a pile of tiny pasta seashells.",
         "pronunciation": {
-          "slowIpa": "kɔn ˈki ljeɪ",
-          "fastIpa": "kɔnˈkiljeɪ",
-          "notes": "-ch- 在意大利语来源词里读 /k/ 不是 /tʃ/；-gli- 连读成 /li/。美国人嫌难，日常多直接说 shells。"
+          "slowIpa": "/kɑn.ˈki.ljeɪ/",
+          "fastIpa": "/kɑnˈkiljeɪ/",
+          "notes": "Stress the middle syllable: kahn-KEEL-yay. The 'ch' is a hard k, as in Italian. The 'gli' is 'ly' as in 'million,' so don't pronounce the g. End with 'yay.'"
         },
-        "usageNotes": "尺寸分三档：迷你的 conchigliette 常下汤，中号日常用，能塞馅的大号 conchiglioni 在美国叫 jumbo shells，是派对菜常客。",
-        "imagePrompt": "A pile of small seashell-shaped pasta pieces with ridged backs and hollow openings, photographed on a plain white background."
+        "usageNotes": "Uncountable: 'a box of conchiglie.' In ordinary American speech say 'shells': medium shells, pasta shells, shells and cheese, jumbo stuffed shells.",
+        "imagePrompt": "Photorealistic photo of medium shell-shaped conchiglie pasta in a creamy cheese sauce with green peas caught inside the shells, served in a white bowl on a kitchen table in natural light"
       }
     },
     {
       "id": "19",
       "word": "gnocchi",
-      "chinese": "意式土豆团子",
-      "ipa": "ˈnjoʊki",
+      "chinese": "意式土豆团子；意式面疙瘩",
+      "ipa": "/ˈnjɑki/",
       "image": "vocab/pasta-shapes/19.webp",
       "analysis": {
-        "sense": "Small soft dumplings made from potato (or semolina) dough, rolled with ridges and served with sauce.",
-        "definition": "A type of Italian dumpling made from mashed potato, flour, and egg, formed into small ridged ovals and boiled briefly until they float.",
+        "sense": "noun: small soft Italian dumplings, usually made with potato",
+        "definition": "Small, soft Italian dumplings, usually of mashed potato, flour and egg, often ridged with a fork and boiled until they float.",
         "forms": [],
-        "wordFamily": [],
-        "synonyms": [],
+        "wordFamily": [
+          {
+            "word": "gnocco",
+            "pos": "noun",
+            "chinese": "（单个）意式团子"
+          }
+        ],
+        "synonyms": [
+          "potato dumplings"
+        ],
         "antonyms": [],
         "confusables": [
-          "tortellini",
-          "spaetzle"
+          "pasta — gnocchi are sold beside pasta but are dumplings, not shaped noodle dough",
+          "dumplings — the broad English word; gnocchi are a specific Italian kind with no filling",
+          "gnudi — similar soft dumplings made mostly from ricotta"
         ],
         "examples": [
-          "The gnocchi were light and pillowy, tossed in a simple tomato sauce.",
-          "When the gnocchi float to the top, they're done."
+          "I pan-fried some gnocchi in butter until they got crispy and wow, game changer.",
+          "Making gnocchi from scratch takes forever, but they're so pillowy it's worth it."
         ],
-        "history": "源头有争议：一说来自意大利语 nocchio（木头上的节疤、疙瘩），一说来自伦巴第语里表示『指节』的词（与日耳曼语根有关）——两种说法都指向它疙瘩团块的形状。土豆版本是土豆从美洲传入欧洲之后才出现的。",
+        "history": "Italian gnocchi is the plural of gnocco, which may come from nocchio, 'knot in wood,' or nocca, 'knuckle'; the exact origin is uncertain. Italian dumplings of this name are older than the potato, which was added after it came from the Americas. In the US, shelf-stable and frozen gnocchi, like Trader Joe's cauliflower gnocchi, made it a mainstream item.",
         "register": {
           "level": "中性",
-          "explanation": "菜单和超市通用，无语域限制。"
+          "explanation": "A common grocery and menu word in the US, though many Americans are unsure how to pronounce it."
         },
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；是美国意餐厅菜单上的常见主菜，超市有冷藏和冷冻版。",
+          "explanation": "Yes — Americans call them gnocchi; there's no everyday English alternative except describing them as 'potato dumplings.'",
           "evidence": [
-            "美国意餐厅菜单上的常见主菜",
-            "美国超市冷藏区常备新鲜 gnocchi"
+            "US grocery stores sell 'potato gnocchi' in the pasta aisle and freezer, including Trader Joe's popular cauliflower gnocchi.",
+            "Restaurant menus list gnocchi with brown butter, pesto or tomato sauce.",
+            "Americans commonly say NYOH-kee or NOH-kee; 'guh-NOCK-ee' is a recognized mispronunciation."
           ]
         },
-        "mnemonic": "gnocchi 的 gn- 不发 g 音——记住『见到 gn 就把 g 吞掉』，读成『尼奥基』，点餐时不会闹笑话。",
+        "mnemonic": "Possibly from nocca, 'knuckle' — picture each gnocco as a soft little knuckle of dough. Remember the g is silent, like the g in 'gnome.'",
         "pronunciation": {
-          "slowIpa": "ˈnjoʊ ki",
-          "fastIpa": "ˈnjoʊki",
-          "notes": "意大利语式读法在英语里简化为 NYOH-kee：字母 g 不发音。也有美国人读成 NOH-kee，两种都能听懂。"
+          "slowIpa": "/ˈnjɑ.ki/",
+          "fastIpa": "/ˈnjɑki/",
+          "notes": "Stress the first syllable: NYAH-kee (many Americans say NYOH-kee or NOH-kee). The g is silent; 'gn' is a 'ny' sound. The 'cch' is k, never 'ch.'"
         },
-        "usageNotes": "gnocchi 严格说不是『面条』而是面团团子，主要原料是土豆；熟的标志是浮上水面，浮起后几十秒就要捞出，久煮会散。",
-        "imagePrompt": "A plate of small, soft, ridged potato dumplings sprinkled with grated cheese, photographed on a plain white background."
+        "usageNotes": "Plural or uncountable: 'The gnocchi are/is ready.' Common phrases: potato gnocchi, ricotta gnocchi, cauliflower gnocchi, gnocchi with brown butter and sage, pan-fried gnocchi.",
+        "imagePrompt": "Photorealistic photo of pan-fried potato gnocchi in a skillet with brown butter and crispy sage leaves, small ridged golden dumplings, grated parmesan, wooden spoon, rustic kitchen lighting"
       }
     },
     {
       "id": "20",
       "word": "pappardelle",
-      "chinese": "意式宽带面",
-      "ipa": "ˌpɑpərˈdɛleɪ",
+      "chinese": "意式宽带面；超宽面",
+      "ipa": "/ˌpɑpɚˈdɛleɪ/",
       "image": "vocab/pasta-shapes/20.webp",
       "analysis": {
-        "sense": "Very wide, flat ribbon pasta, the widest of the ribbon family, made for hearty meat sauces.",
-        "definition": "A type of pasta in very long, very wide flat ribbons, typically two to three centimeters across, traditionally served with rich, slow-cooked meat sauces.",
+        "sense": "noun: very wide, flat ribbon pasta",
+        "definition": "Very wide, flat ribbons of egg pasta, about an inch across, traditionally served with rich, slow-cooked meat sauces like wild boar ragù.",
         "forms": [],
         "wordFamily": [],
         "synonyms": [],
         "antonyms": [],
         "confusables": [
-          "tagliatelle",
-          "fettuccine"
+          "fettuccine — a much narrower ribbon",
+          "tagliatelle — a narrower egg ribbon used with ragù in Bologna",
+          "lasagna — wider still, flat sheets that are layered and baked, not twirled"
         ],
         "examples": [
-          "The pappardelle with slow-braised beef ragù is worth every penny.",
-          "Wide pappardelle ribbons are perfect for a hearty mushroom sauce."
+          "The short rib pappardelle was so rich I could only eat half and took the rest home.",
+          "Pappardelle is perfect for a chunky mushroom sauce because it's so wide and sturdy."
         ],
-        "history": "源自意大利语方言动词 pappare（狼吞虎咽地吃，本是幼儿语），字面意思带着『让人大口猛吃』的画面感——面做得这么宽，就是为了裹满肉酱大口吃用的。",
+        "history": "Italian pappardelle comes from the Tuscan verb pappare, 'to gobble up, eat greedily,' a nod to how enjoyable the dish is. It is a Tuscan pasta, classically served with wild boar or hare ragù. In the US it is a staple of upscale and 'Tuscan' restaurant menus.",
         "register": {
           "level": "中性",
-          "explanation": "菜单词，在都市意餐厅里偏『高级感』，日常超市也有售。"
+          "explanation": "A menu and foodie word in the US, known to people who eat at Italian restaurants rather than from supermarket shelves."
         },
         "americanEnglish": {
           "status": "shared",
-          "explanation": "美英通用；近几年在美国餐厅菜单上非常流行，是高级意面的常客。",
+          "explanation": "Yes — Americans use the Italian name pappardelle; there's no common English nickname for it.",
           "evidence": [
-            "美国都市意餐厅菜单上 pappardelle 是高频词",
-            "常与 short rib ragù 等慢炖肉酱搭配出现"
+            "American restaurant menus list dishes like 'short rib pappardelle' and 'pappardelle Bolognese.'",
+            "It's sold mostly as imported dried nests or fresh pasta, not as a mainstream US store brand.",
+            "Food writers often describe it to American readers as 'wide egg noodles.'"
           ]
         },
-        "mnemonic": "pappare = 大口猛吃：pappardelle 是缎带面家族里最宽的『大胃王』，专为裹满肉酱大口吃而生，宽度就是记忆点。",
+        "mnemonic": "Pappare means 'to gobble up' in Tuscan dialect — like English 'pap,' baby food. Pappardelle is pasta so good you gobble it.",
         "pronunciation": {
-          "slowIpa": "ˌpɑ pər ˈdɛ leɪ",
-          "fastIpa": "ˌpɑpərˈdɛleɪ",
-          "notes": "重音在 de 上；中间的 -ar- 弱读成 /ər/，不要逐字读成『帕帕戴尔』。"
+          "slowIpa": "/ˌpɑ.pɚ.ˈdɛ.leɪ/",
+          "fastIpa": "/ˌpɑpɚˈdɛleɪ/",
+          "notes": "Main stress on the third syllable: pah-per-DEL-ay. The first vowel is 'ah' as in 'father.' The second syllable is an unstressed 'er' with an American r. End with 'ay,' not 'ee.'"
         },
-        "usageNotes": "缎带面宽度排序：linguine（最窄）< fettuccine ≈ tagliatelle < pappardelle（最宽）；越宽配的酱越浓稠厚重，点餐时按酱选面不会错。",
-        "imagePrompt": "A plate of very wide flat ribbon pasta twirled with a rich meat ragù and grated cheese, photographed on a white background."
+        "usageNotes": "Uncountable: 'The pappardelle is fresh.' Common phrases: pappardelle with wild boar ragù, short rib pappardelle, pappardelle Bolognese, mushroom pappardelle.",
+        "imagePrompt": "Photorealistic photo of wide pappardelle ribbons with slow-braised short rib ragù in a shallow bowl, glossy dark meat sauce, parmesan shavings and parsley, warmly lit upscale restaurant table"
       }
     }
   ]

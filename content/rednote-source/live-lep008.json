@@ -13,152 +13,149 @@
       "id": "01",
       "text": "Hey, good to see you!",
       "speaker": "男",
-      "ipa": "/heɪ ɡʊdə si ju/",
+      "ipa": "/heɪ ˈɡʊɾə ˈsijə/",
       "image": "rednote/live-lep008/01.webp",
       "sourcePanels": [
         1
       ],
       "focus": "good to see you",
       "analysis": {
-        "translation": "嘿，见到你真高兴！",
+        "translation": "嘿，见到你真好！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is the standard warm greeting between acquaintances who run into each other in present-day American English; it says the speaker is pleased, without claiming they have been apart for years.",
+          "status": "shared",
+          "explanation": "Yes — a standard, warm greeting for someone you already know, natural in American English and in every other variety.",
           "evidence": [
-            "'good to see you' is the fixed American greeting formula for meeting someone you know in person, as opposed to 'nice to meet you', which is for first introductions.",
-            "Sentence-initial 'Hey' is the casual, friendly attention-getter typical of informal American speech."
+            "\"Good to see you\" is the usual greeting for an acquaintance; \"Nice to meet you\" is reserved for a first meeting.",
+            "Dropping \"It's\" before \"good to see you\" is the normal spoken form; the full \"It's good to see you\" sounds a little more earnest.",
+            "\"Hey\" is the default casual American opener, warmer than \"Hello\" and less clipped than \"Hi\"."
           ]
         },
         "terms": [
           {
             "term": "good to see you",
-            "chinese": "见到你真高兴（熟人见面问候语）",
-            "ipa": "/ɡʊd tə si ju/",
-            "originalMeaning": "A fixed greeting formula used when meeting someone you already know in person. It expresses pleasure at the encounter itself; it does not require a long separation, despite the 'again'-like feeling learners sometimes read into it.",
+            "chinese": "见到你真好",
+            "ipa": "/ˈɡʊd tə ˈsi ju/",
+            "originalMeaning": "A friendly greeting used when you run into someone you already know; here, he greets a familiar face at the gym.",
             "synonyms": [
-              "great to see you",
               "nice to see you",
-              "good seeing you"
+              "great to see you",
+              "long time no see"
             ],
             "antonyms": [
-              "goodbye",
-              "see you around (as a farewell)"
+              "nice to meet you"
             ],
             "examples": [
-              "Good to see you! It has been ages since the conference.",
-              "Hey, good to see you — are you working out here now too?"
+              "Good to see you, man — how's the new job treating you?",
+              "Oh, good to see you! I didn't know you'd be at the party."
             ],
-            "historicalEvolution": "See in this formula keeps its older sense of 'meet, encounter' from Old English sēon; the elliptical greeting (dropping 'It is') became a fixed social formula in modern spoken English."
+            "historicalEvolution": "A shortening of \"It is good to see you,\" a pattern found in English for centuries; the subjectless form became the standard casual greeting in the twentieth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/heɪ ɡʊd tu si ju/",
-          "fastIpa": "/heɪ ɡʊdə si ju/",
-          "carefulSpeakerGuide": "HEY, GOOD to SEE you",
+          "slowIpa": "/ˈheɪ ˈɡʊd tə ˈsi ju/",
+          "fastIpa": "/heɪ ˈɡʊɾə ˈsijə/",
+          "carefulSpeakerGuide": "HEY / GOOD to SEE you",
           "fastSpeechFeatures": [
-            "The 'to' of 'good to see you' reduces to /ə/ and links onto 'good', giving /ɡʊdə/.",
-            "Stress falls on 'good' and 'see', the two words carrying the warmth of the greeting."
+            "\"good to\": the /d/ and /t/ merge into one flap between vowels, giving [ˈɡʊɾə].",
+            "\"to\": weak form [tə], never [tu] in this greeting.",
+            "\"see you\": a [j] glide links the two words and \"you\" weakens to [jə]."
           ],
-          "intonationAndChunking": "Hey, / good to see you ↗ — the greeting opens with a light rise on 'Hey' and finishes warmly; the focus is 'good to see you'.",
-          "keyDifference": "Careful delivery gives 'to' its full /tu/; fluent delivery reduces it to a linking /ə/, so 'good to' runs as one gesture."
+          "intonationAndChunking": "HEY ↗ / good to SEE you ↘ — a bright rise on the greeting, then a fall with the focus on SEE.",
+          "keyDifference": "Careful speech keeps \"good\" and \"to\" apart with a full /d/; fluent speech runs them together as \"goodda\" and shrinks \"you\" to \"ya\"."
         },
-        "naturalSpeechIpa": "/heɪ ɡʊdə si ju/",
         "grammar": {
-          "structure": "Elliptical greeting: discourse marker 'Hey' + adjective phrase 'good to see you', with the subject and verb of the full form 'It's good to see you' omitted.",
+          "structure": "Interjection \"Hey\" + elliptical exclamation \"(It's) good to see you\", with the subject and verb dropped.",
           "points": [
             {
-              "label": "Ellipsis of 'It's' in a fixed greeting",
+              "label": "Ellipsis of the subject and verb",
               "excerpt": "good to see you",
-              "explanation": "The full form is 'It is good to see you', but in the spoken formula the dummy subject and verb are dropped because the situation makes them obvious; what remains is the evaluative core."
+              "explanation": "The dummy subject and verb \"It's\" are dropped, leaving adjective + to-infinitive. This is the normal form of the greeting; the full sentence is grammatical but sounds more formal or emphatic."
             },
             {
-              "label": "Infinitive phrase after the adjective",
-              "excerpt": "to see you",
-              "explanation": "'to see you' completes 'good': the adjective alone cannot say what is good, so the infinitive names the pleasing event — seeing the person in front of the speaker."
+              "label": "Adjective + to-infinitive",
+              "excerpt": "good to see",
+              "explanation": "The infinitive \"to see you\" says what is good. The same frame gives \"nice to meet you\" and \"glad to hear it\"."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a smiling man in a gray T-shirt greeting a woman in a burgundy workout top as they meet between exercise machines in a bright modern gym, natural window light, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph in a bright modern gym: a smiling man in a workout T-shirt greets a woman friend with a quick handshake-hug near the dumbbell rack, medium shot at eye level, natural daylight from tall windows, other gym-goers softly blurred in the background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/heɪ ˈɡʊɾə ˈsijə/"
       }
     },
     {
       "id": "02",
       "text": "What are you hitting today?",
       "speaker": "男",
-      "ipa": "/wʌɾɑr jə ˈhɪɾɪŋ təˈdeɪ/",
+      "ipa": "/wʌɾɚjə ˈhɪɾɪn təˈdeɪ/",
       "image": "rednote/live-lep008/02.webp",
       "sourcePanels": [
         3
       ],
       "focus": "hitting",
       "analysis": {
-        "translation": "你今天练哪个部位？",
+        "translation": "你今天练哪儿？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — in a gym this is completely natural American English, but only because of the setting: 'hit' plus a body part or workout is established gym slang for training that muscle group, and outside the gym the same sentence would sound like a question about violence.",
+          "status": "shared",
+          "explanation": "Yes — natural gym talk among people who lift; \"hit\" for training a body part is common lifting slang in the US and elsewhere, not uniquely American.",
           "evidence": [
-            "In American gym slang, 'hit legs', 'hit back', 'hit chest' are routine ways to say which muscle group a workout targets.",
-            "The present continuous 'are you hitting' asks about today's planned session, the normal way Americans ask about an arrangement in progress or about to happen."
+            "\"hitting\" means training a muscle group in a session, as in \"hit legs\" or \"hit chest\"; outside the gym it would be unclear.",
+            "The present progressive \"are you hitting today\" asks about today's plan; \"What are you training today?\" or \"What are you working on today?\" are neutral alternatives.",
+            "The reduced \"What're you\" is how Americans actually say it."
           ]
         },
         "terms": [
           {
-            "term": "hit",
-            "chinese": "（健身口语）练（某个部位）；打、击打",
+            "term": "hit (a body part)",
+            "chinese": "练（某个部位）",
             "ipa": "/hɪt/",
-            "originalMeaning": "In gym slang, to train a muscle group in a session: 'hit legs' means do a leg workout. The literal, older meaning is to strike something with force; the gym sense borrows the image of attacking one target hard and moving on.",
+            "originalMeaning": "Gym slang: to train a particular muscle group in a workout; here, he asks which body part she is training today. Literally, to strike.",
             "synonyms": [
               "train",
               "work",
-              "do (a body part)"
+              "do"
             ],
             "antonyms": [
               "skip",
               "rest"
             ],
             "examples": [
-              "We hit shoulders twice a week.",
-              "I hit legs yesterday, so today is upper body."
+              "I'm going to hit legs tonight if the squat racks are free.",
+              "We hit shoulders hard on Monday, so my arms are still sore."
             ],
-            "historicalEvolution": "Hit descends from Old Norse hitta, 'to meet with, come upon', which in English developed the sense of striking a target; the gym usage extends 'striking a target' to targeting one muscle group per session."
+            "historicalEvolution": "Extends the long-standing informal sense of \"hit\" as \"go to or tackle\" (hit the books, hit the gym); the body-part use spread through bodybuilding culture in the late twentieth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wʌt ɑr ju ˈhɪtɪŋ təˈdeɪ/",
-          "fastIpa": "/wʌɾɑr jə ˈhɪɾɪŋ təˈdeɪ/",
-          "carefulSpeakerGuide": "WHAT are you HIT-ting to-DAY",
+          "slowIpa": "/ˈwʌt ɑr ju ˈhɪtɪŋ təˈdeɪ/",
+          "fastIpa": "/wʌɾɚjə ˈhɪɾɪn təˈdeɪ/",
+          "carefulSpeakerGuide": "WHAT are you / HIT-ting to-DAY",
           "fastSpeechFeatures": [
-            "The /t/ ending 'What' flaps into 'are', so 'What are' surfaces as /wʌɾɑr/.",
-            "'you' reduces to /jə/ in its unstressed position.",
-            "The /t/ inside 'hitting' flaps between vowels: /ˈhɪɾɪŋ/."
+            "\"What are\": the /t/ flaps and \"are\" shrinks to [ɚ], giving [wʌɾɚ].",
+            "\"you\": weak form [jə].",
+            "\"hitting\": the /t/ flaps to [ɾ] and the ending is often [ɪn], giving [ˈhɪɾɪn]."
           ],
-          "intonationAndChunking": "What are you hitting / today ↗ — the question rises at the end; the focus is 'hitting', the gym verb the whole question turns on.",
-          "keyDifference": "Careful delivery keeps a crisp /t/ in 'what' and 'hitting' and a full 'you'; fluent delivery flaps both /t/s and shrinks 'you' to /jə/."
+          "intonationAndChunking": "What are you HITting today? ↘ — one chunk with a falling wh-question contour; the focus is on HITting.",
+          "keyDifference": "Careful speech says \"what are you\" as three clear words; fluent speech blurs them into \"whaddaya\" and flaps both t's."
         },
-        "naturalSpeechIpa": "/wʌɾɑr jə ˈhɪɾɪŋ təˈdeɪ/",
         "grammar": {
-          "structure": "Interrogative clause: question word 'What' as object + inverted auxiliary 'are' + subject 'you' + present participle 'hitting' + time adverb 'today'.",
+          "structure": "Wh-question: object \"What\" + auxiliary \"are\" + subject \"you\" + present participle \"hitting\" + time adverb \"today\".",
           "points": [
             {
-              "label": "Object question with 'be' inversion",
-              "excerpt": "What are you hitting",
-              "explanation": "'What' is the object of 'hitting' (the body part), fronted to open the question; 'are' inverts with 'you' on its own because 'be' needs no do-support."
-            },
-            {
-              "label": "Present continuous for today's plan",
-              "excerpt": "are you hitting",
-              "explanation": "The continuous form asks about the session planned for today, not a habit — 'What do you hit on Tuesdays?' would be the habitual version."
+              "label": "Present progressive for a current plan",
+              "excerpt": "are you hitting today",
+              "explanation": "The present progressive asks about an activity already underway or arranged for today. \"What do you hit today?\" would wrongly sound like a habit."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a man in a gray T-shirt asking a woman a question with an open, curious expression, dumbbell racks behind them in a bright modern gym, natural window light, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a man with a gym towel over his shoulder talks casually to a woman friend beside a row of weight benches, both relaxed and smiling, medium two-shot at chest height, soft natural light from skylights in a modern gym. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wʌɾɚjə ˈhɪɾɪn təˈdeɪ/"
       }
     },
     {
       "id": "03",
       "text": "I'm hitting glutes.",
       "speaker": "女",
-      "ipa": "/aɪm ˈhɪɾɪŋ ɡluts/",
+      "ipa": "/ʌm ˈhɪɾɪn ˈɡluts/",
       "image": "rednote/live-lep008/03.webp",
       "sourcePanels": [
         5
@@ -167,69 +164,63 @@
       "analysis": {
         "translation": "我今天练臀。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American gym speech: 'glutes' is the everyday short form for the gluteal muscles that American gym-goers use, and pairing it with 'hitting' keeps the same slang frame as the question it answers.",
+          "status": "shared",
+          "explanation": "Yes — natural gym shorthand; \"glutes\" is the everyday word for the buttock muscles among people who work out, in the US and elsewhere.",
           "evidence": [
-            "'glutes' is the standard clipped plural in American fitness speech; the full anatomical 'gluteal muscles' would sound like a textbook.",
-            "Answering with the same verb 'hitting' as the question is the natural conversational echo in American English."
+            "\"glutes\" is the clipped, informal form of \"gluteal muscles\"; in fitness talk it is far more common than \"buttocks\".",
+            "The bare noun with no \"my\" (\"hitting glutes\") is standard gym phrasing, like \"doing legs\".",
+            "Echoing the question's verb \"hitting\" in the answer is a typical, natural reply pattern."
           ]
         },
         "terms": [
           {
             "term": "glutes",
-            "chinese": "臀肌（臀部肌肉）",
+            "chinese": "臀肌",
             "ipa": "/ɡluts/",
-            "originalMeaning": "The muscles of the buttocks, mainly the gluteus maximus and its neighbors. In gym speech the short plural 'glutes' names a training target, the way 'legs' or 'back' does, and a 'glute day' is a session built around them.",
+            "originalMeaning": "The muscles of the buttocks, especially the gluteus maximus; here, the muscle group she is training today.",
             "synonyms": [
               "gluteal muscles",
-              "butt muscles (informal)"
+              "butt muscles"
             ],
-            "antonyms": [
-              "hamstrings (back of thigh)",
-              "quads (front of thigh)"
-            ],
+            "antonyms": [],
             "examples": [
-              "Squats and hip thrusts both target the glutes.",
-              "Her glutes were sore for two days after the workout."
+              "Hip thrusts are one of the best exercises for your glutes.",
+              "Sitting all day can make your glutes weak and your lower back tight."
             ],
-            "historicalEvolution": "Glutes is a clipping of gluteal, from Greek gloutos, 'buttock', which entered anatomy through Latin; the short gym form spread with modern fitness culture."
+            "historicalEvolution": "A clipping of \"gluteus\" (from Greek gloutos, rump) that became common in fitness speech in the late twentieth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm ˈhɪtɪŋ ɡluts/",
-          "fastIpa": "/aɪm ˈhɪɾɪŋ ɡluts/",
-          "carefulSpeakerGuide": "I'm HIT-ting GLUTES",
+          "slowIpa": "/aɪm ˈhɪtɪŋ ˈɡluts/",
+          "fastIpa": "/ʌm ˈhɪɾɪn ˈɡluts/",
+          "carefulSpeakerGuide": "I'm HIT-ting / GLUTES",
           "fastSpeechFeatures": [
-            "The /t/ of 'hitting' flaps between vowels in fluent speech: /ˈhɪɾɪŋ/.",
-            "'glutes' begins with the tight cluster /ɡl/ and ends in a crisp /ts/, kept clear because it is the answer's key word."
+            "\"I'm\": often reduced to [ʌm] or [əm] in quick speech.",
+            "\"hitting\": flapped /t/ and an [ɪn] ending, giving [ˈhɪɾɪn].",
+            "\"glutes\": the final /ts/ cluster stays clear, [ɡluts]."
           ],
-          "intonationAndChunking": "I'm hitting glutes ↘ — one thought group with a falling tone of a settled answer; the focus is 'glutes', the new information.",
-          "keyDifference": "Careful delivery articulates the /t/ in 'hitting'; fluent delivery flaps it, while 'glutes' stays fully stressed as the point of the answer."
+          "intonationAndChunking": "I'm hitting GLUTES. ↘ — a single fall; the new information, GLUTES, carries the focus.",
+          "keyDifference": "Careful speech gives \"I'm\" a full diphthong and a clear /t/ in \"hitting\"; fluent speech says \"um HIDDin' GLUTES\"."
         },
-        "naturalSpeechIpa": "/aɪm ˈhɪɾɪŋ ɡluts/",
         "grammar": {
-          "structure": "Declarative clause in the present continuous: contracted subject + auxiliary 'I'm' + present participle 'hitting' + object noun 'glutes'.",
+          "structure": "Simple clause: subject \"I\" + auxiliary \"'m\" + present participle \"hitting\" + bare-noun object \"glutes\".",
           "points": [
             {
-              "label": "Present continuous for the session under way",
-              "excerpt": "I'm hitting",
-              "explanation": "The continuous presents her workout as the plan now in force for today, matching the frame of the question she is answering."
-            },
-            {
-              "label": "Bare plural as a training target",
-              "excerpt": "glutes",
-              "explanation": "Muscle-group names in gym speech appear as bare plurals with no article — 'glutes', 'delts', 'lats' — because they name a category of training, not specific objects."
+              "label": "Bare noun as object",
+              "excerpt": "hitting glutes",
+              "explanation": "Gym talk names the muscle group with no article or possessive (\"hitting glutes\", not \"hitting my glutes\") because it means the type of workout, not her particular muscles. \"My glutes\" is also fine but less idiomatic in this register."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a woman in a burgundy workout top answering with a small smile, hip-thrust machine and weight plates visible behind her in a bright modern gym, natural window light, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a fit woman in leggings stands by a hip-thrust bench with a loaded barbell, answering a friend with a confident smile, medium shot from a slight angle, warm natural light in a clean modern gym. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʌm ˈhɪɾɪn ˈɡluts/"
       }
     },
     {
       "id": "04",
       "text": "What about you?",
       "speaker": "女",
-      "ipa": "/wʌɾəˈbaʊtʃə/",
+      "ipa": "/wʌɾəˈbaʊtʃu/",
       "image": "rednote/live-lep008/04.webp",
       "sourcePanels": [
         6
@@ -238,345 +229,353 @@
       "analysis": {
         "translation": "你呢？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is the universal American return-question: after answering about herself, she throws the same question back with three words, and no American listener needs the missing verb spelled out.",
+          "status": "shared",
+          "explanation": "Yes — the standard way to turn a question back to the other person, natural in every variety of English.",
           "evidence": [
-            "'What about you?' is the fixed formula for returning a just-answered question to the asker in American conversation.",
-            "The fragment works because the full question ('What are you hitting today?') is still active in the shared context."
+            "\"What about you?\" bounces the same question back after answering it.",
+            "\"How about you?\" is an equally common American alternative; \"And you?\" is shorter and a bit more clipped."
           ]
         },
         "terms": [
           {
-            "term": "what about you",
-            "chinese": "你呢？（把刚被问的问题原样抛回）",
-            "ipa": "/wʌt əˈbaʊt ju/",
-            "originalMeaning": "A fixed elliptical formula that returns the previous question to the other person: 'same question, your turn'. Here it means 'And which body part are you hitting today?' — the content is entirely borrowed from the question she just answered.",
+            "term": "What about you?",
+            "chinese": "你呢？",
+            "ipa": "/ˈwʌt əˌbaʊt ˈju/",
+            "originalMeaning": "A short question that asks the other person the same thing you were just asked; here, she asks which body part he is training.",
             "synonyms": [
-              "and you",
-              "how about you",
-              "your turn"
+              "How about you?",
+              "And you?",
+              "You?"
             ],
             "antonyms": [],
             "examples": [
-              "I had the salad — what about you?",
-              "I'm free on Friday. What about you?"
+              "I'm having the salmon. What about you?",
+              "I grew up in Ohio — what about you?"
             ],
-            "historicalEvolution": "The formula grows out of 'what' plus the preposition 'about' ('concerning') from Old English abūtan, 'around'; the turn-returning use is a modern conversational specialization of asking what holds 'concerning you'."
+            "historicalEvolution": "\"What about\" + noun phrase, meaning \"what is the situation regarding,\" has been used in English since at least the eighteenth century; the turn-it-back use is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wʌt əˈbaʊt ju/",
-          "fastIpa": "/wʌɾəˈbaʊtʃə/",
-          "carefulSpeakerGuide": "WHAT a-BOUT you",
+          "slowIpa": "/ˈwʌt əˈbaʊt ˈju/",
+          "fastIpa": "/wʌɾəˈbaʊtʃu/",
+          "carefulSpeakerGuide": "what a-BOUT YOU",
           "fastSpeechFeatures": [
-            "In fluent speech the whole phrase compresses: 'what' flaps into 'about' and 'about you' palatalizes to /əˈbaʊtʃə/, sounding like 'wha-da-BOUT-cha'.",
-            "Stress lands on '-bout', the pivot of the return-question."
+            "\"What about\": the /t/ flaps before the vowel, giving [wʌɾə].",
+            "\"about you\": /t/ + /j/ merge into [tʃ], giving [əˈbaʊtʃu]."
           ],
-          "intonationAndChunking": "What about you ↗ — one short group with a clear rise, inviting the other person to answer; the focus is 'you', the new answerer.",
-          "keyDifference": "Careful delivery separates all three words; fluent delivery fuses them into a single rhythmic unit with flapping and palatalization."
+          "intonationAndChunking": "What about YOU? ↗ — one chunk; contrastive stress on YOU, usually with a rise or a rise-fall.",
+          "keyDifference": "Careful speech keeps \"about\" and \"you\" separate; fluent speech fuses them into \"abouchu\" and stresses YOU."
         },
-        "naturalSpeechIpa": "/wʌɾəˈbaʊtʃə/",
         "grammar": {
-          "structure": "Elliptical interrogative fragment: question word 'What' + prepositional phrase 'about you'; the verb phrase is omitted and recovered from the preceding question.",
+          "structure": "Elliptical wh-question: \"What about\" + pronoun object \"you\", standing for the full repeated question.",
           "points": [
             {
-              "label": "Ellipsis of the repeated verb phrase",
-              "excerpt": "What about you",
-              "explanation": "The understood full form is 'What are you hitting today?' — repeating it in full would sound robotic, so conversation keeps only the part that changes: the person asked."
+              "label": "Elliptical question",
+              "excerpt": "What about you?",
+              "explanation": "The phrase replaces the whole earlier question (\"What are you hitting today?\") so it doesn't have to be repeated. The object pronoun \"you\" follows the preposition \"about\"."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium two-shot of a woman in a burgundy workout top turning the question back to a man in a gray T-shirt with raised eyebrows and an inviting expression in a bright modern gym, natural window light, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: in a sunlit gym, a woman gestures toward a male friend with an open hand and a curious smile as if asking him a question, medium two-shot at eye level, racks of dumbbells softly blurred behind them. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wʌɾəˈbaʊtʃu/"
       }
     },
     {
       "id": "05",
       "text": "Chest and delts.",
       "speaker": "男",
-      "ipa": "/tʃɛst ən dɛlts/",
+      "ipa": "/ˈtʃɛsn̩ ˈdɛlts/",
       "image": "rednote/live-lep008/05.webp",
       "sourcePanels": [
         8
       ],
       "focus": "delts",
       "analysis": {
-        "translation": "胸和肩（三角肌）。",
+        "translation": "胸和肩。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — as a gym answer this fragment is exactly how an American replies: two bare muscle-group nouns joined by 'and', with 'delts' the standard clipped form of deltoids that every American gym-goer uses.",
+          "status": "shared",
+          "explanation": "Yes — a natural clipped answer in gym talk; \"delts\" is standard lifting slang for the shoulder muscles in American English and beyond.",
           "evidence": [
-            "'delts' is the routine American clipping of 'deltoids' in fitness speech.",
-            "Fragment answers naming just the requested information are the norm in quick American exchanges like this one."
+            "\"delts\" is the clipped form of \"deltoids\"; lifters say \"chest and delts\" or \"chest and shoulders\".",
+            "A bare noun-phrase answer with no verb is normal after a direct question.",
+            "\"Chest and delts\" names a common split, where pushing muscles are trained together."
           ]
         },
         "terms": [
           {
             "term": "delts",
-            "chinese": "三角肌（肩部肌肉）",
+            "chinese": "三角肌；肩部",
             "ipa": "/dɛlts/",
-            "originalMeaning": "The deltoid muscles that cap the shoulders. Gym speech clips the anatomical name to 'delts' and treats them as one training target, often split in talk into front, side, and rear delts.",
+            "originalMeaning": "The deltoid muscles that cap the shoulders; here, the second muscle group he is training.",
             "synonyms": [
               "deltoids",
-              "shoulder muscles"
+              "shoulders"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Lateral raises really light up your side delts.",
+              "He has huge delts from years of overhead pressing."
+            ],
+            "historicalEvolution": "A clipping of \"deltoid\" (from the Greek letter delta, for the muscle's triangular shape), common in bodybuilding slang since the mid-twentieth century."
+          },
+          {
+            "term": "chest (day)",
+            "chinese": "练胸",
+            "ipa": "/tʃɛst/",
+            "originalMeaning": "In gym talk, the chest muscles as a training target, or a workout devoted to them; here, the first muscle group he is hitting.",
+            "synonyms": [
+              "pecs",
+              "chest workout"
             ],
             "antonyms": [
-              "traps (upper back)",
-              "lats (side back)"
+              "back"
             ],
             "examples": [
-              "Overhead presses build the delts.",
-              "His delts looked bigger after a month of lateral raises."
+              "Mondays are always crowded because everyone does chest.",
+              "I'll do chest today and legs tomorrow."
             ],
-            "historicalEvolution": "Deltoid comes from Greek delta, the triangular letter Δ, plus -oid, 'shaped like' — the muscle is named for its triangle shape; the clipped plural 'delts' is modern gym shorthand."
+            "historicalEvolution": "\"Chest\" for the front of the torso dates to Old English; the clipped training-target sense comes from modern bodybuilding talk."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/tʃɛst ənd dɛlts/",
-          "fastIpa": "/tʃɛst ən dɛlts/",
-          "carefulSpeakerGuide": "CHEST and DELTS",
+          "slowIpa": "/ˈtʃɛst ænd ˈdɛlts/",
+          "fastIpa": "/ˈtʃɛsn̩ ˈdɛlts/",
+          "carefulSpeakerGuide": "CHEST / and DELTS",
           "fastSpeechFeatures": [
-            "'and' reduces to /ən/ between the two stressed nouns.",
-            "Both content words keep full stress because the list itself is the whole message."
+            "\"chest and\": the /t/ drops between consonants and \"and\" becomes a syllabic [n̩], giving [ˈtʃɛsn̩].",
+            "\"delts\": the final /lts/ cluster is kept, with a dark [ɫ]."
           ],
-          "intonationAndChunking": "Chest / and delts ↘ — a two-item list with a slight pause and a final fall; the focus is shared by both muscle groups.",
-          "keyDifference": "Careful delivery gives 'and' its full form; fluent delivery shrinks it to /ən/ so the two targets land as two clean beats."
+          "intonationAndChunking": "CHEST ↗ / and DELTS ↘ — a list contour: slight rise on the first item, fall on the last.",
+          "keyDifference": "Careful speech says \"chest\" with a full /t/ and a clear \"and\"; fluent speech says \"chess'n DELTS\"."
         },
-        "naturalSpeechIpa": "/tʃɛst ən dɛlts/",
         "grammar": {
-          "structure": "Noun-phrase fragment: two bare nouns 'Chest' and 'delts' coordinated by 'and', standing as the elliptical answer to 'What are you hitting today?'",
+          "structure": "Verbless answer: coordinated noun phrase \"Chest and delts\", standing for \"I'm hitting chest and delts\".",
           "points": [
             {
-              "label": "Fragment answer with recoverable predicate",
-              "excerpt": "Chest and delts",
-              "explanation": "The missing predicate is 'I'm hitting'; conversation allows the answer to carry only the new information, the two muscle groups."
-            },
-            {
-              "label": "Coordination of two training targets",
-              "excerpt": "Chest and delts",
-              "explanation": "'and' simply adds the second target to the session; no verb needs repeating because both nouns share the same understood predicate."
+              "label": "Ellipsis in an answer",
+              "excerpt": "Chest and delts.",
+              "explanation": "Only the new information is said; the subject and verb are understood from the question. This is the normal way to answer in conversation."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a man in a gray T-shirt gesturing toward his own chest and shoulder as he names his workout targets, weight machines behind him in a bright modern gym, natural window light, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a muscular man in a sleeveless shirt sits on an incline bench beside a barbell, pointing at his chest and shoulder while chatting with a friend, medium shot at eye level, soft natural light in a modern gym. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtʃɛsn̩ ˈdɛlts/"
       }
     },
     {
       "id": "06",
       "text": "I did back yesterday.",
       "speaker": "男",
-      "ipa": "/aɪ dɪd bæk ˈjɛstɚdeɪ/",
+      "ipa": "/aɪ ˈdɪd̚ ˈbæk ˈjɛstɚˌdeɪ/",
       "image": "rednote/live-lep008/06.webp",
       "sourcePanels": [
         9
       ],
       "focus": "back",
       "analysis": {
-        "translation": "我昨天练了背。",
+        "translation": "我昨天练的背。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American gym speech: 'do back' with the simple past 'did' is the everyday way to report a finished session, and 'back' needs no article or plural because it names a training category, not a body part being pointed at.",
+          "status": "shared",
+          "explanation": "Yes — natural lifter's shorthand; \"do\" + muscle group with no article is ordinary gym English in the US and elsewhere.",
           "evidence": [
-            "In American gym talk, 'do' plus a muscle group ('do legs', 'did back') is the plain alternative to the slangier 'hit'.",
-            "The time adverb 'yesterday' at the end is the unmarked American position for a completed past event."
+            "\"did back\" uses \"do\" to mean \"train\", as in \"do legs\" or \"do arms\".",
+            "\"back\" without \"my\" names the workout type, matching \"Chest and delts\" before it.",
+            "Simple past \"did\" with \"yesterday\" is the expected tense for a finished session."
           ]
         },
         "terms": [
           {
-            "term": "back",
-            "chinese": "背（部肌群）；背部、后面",
-            "ipa": "/bæk/",
-            "originalMeaning": "As a training target, the whole musculature of the back — lats, traps, and spinal muscles — treated as one session category. The word's basic meaning is the rear surface of the body, and the gym use simply names a workout by that region.",
+            "term": "do (a body part)",
+            "chinese": "练（某个部位）",
+            "ipa": "/du/",
+            "originalMeaning": "Informal: to train a particular muscle group in a workout; here, he explains he trained his back the day before.",
             "synonyms": [
-              "back muscles",
-              "posterior chain (broader)"
+              "train",
+              "hit",
+              "work"
             ],
             "antonyms": [
-              "chest",
-              "front (of the body)"
+              "skip",
+              "rest"
             ],
             "examples": [
-              "Rows and pull-ups are classic back exercises.",
-              "He always trains back on Mondays."
+              "I usually do legs on Fridays so I can rest all weekend.",
+              "Did you do arms today? You look pumped."
             ],
-            "historicalEvolution": "Back descends from Old English bæc, the rear of the body; its use as a workout category is a modern extension of naming training days by body region."
+            "historicalEvolution": "An extension of the very old general-purpose verb \"do\"; the workout sense is modern gym usage."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ dɪd bæk ˈjɛstɚˌdeɪ/",
-          "fastIpa": "/aɪ dɪd bæk ˈjɛstɚdeɪ/",
-          "carefulSpeakerGuide": "I DID BACK YES-ter-day",
+          "slowIpa": "/aɪ ˈdɪd ˈbæk ˈjɛstɚdeɪ/",
+          "fastIpa": "/aɪ ˈdɪd̚ ˈbæk ˈjɛstɚˌdeɪ/",
+          "carefulSpeakerGuide": "I DID BACK / YES-ter-day",
           "fastSpeechFeatures": [
-            "The /d/ ending 'did' links lightly into 'back' without a pause in fluent speech.",
-            "Secondary stress on the first syllable of 'yesterday' keeps the time word clear at the end."
+            "\"did back\": the final /d/ is unreleased before /b/, giving [dɪd̚ bæk].",
+            "\"yesterday\": rhotic [ɚ] in the middle syllable, with light secondary stress on \"day\"."
           ],
-          "intonationAndChunking": "I did back / yesterday ↘ — the second group pins the event in time; the focus is 'back', with 'yesterday' closing the report.",
-          "keyDifference": "Careful delivery gives 'yesterday' a fuller secondary stress; fluent delivery compresses it slightly while 'did back' carries the main beat."
+          "intonationAndChunking": "I did BACK ↘ / yesterday. — focus on BACK; \"yesterday\" trails off low as background.",
+          "keyDifference": "Careful speech releases the /d/ in \"did\"; fluent speech holds it silently and goes straight into \"back\"."
         },
-        "naturalSpeechIpa": "/aɪ dɪd bæk ˈjɛstɚdeɪ/",
         "grammar": {
-          "structure": "Declarative clause in the simple past: subject 'I' + past verb 'did' + object 'back' + time adverb 'yesterday'.",
+          "structure": "Simple clause: subject \"I\" + past-tense verb \"did\" + bare-noun object \"back\" + time adverb \"yesterday\".",
           "points": [
             {
-              "label": "Simple past for a finished session",
-              "excerpt": "did",
-              "explanation": "'did' — the past of the gym verb 'do' — presents yesterday's workout as complete and closed, which is why the continuous form is not used."
+              "label": "Simple past",
+              "excerpt": "did back yesterday",
+              "explanation": "A finished action at a stated past time takes the simple past; \"I've done back yesterday\" is ungrammatical because the present perfect can't take a specific past time like \"yesterday\"."
             },
             {
-              "label": "Bare body-region noun as object",
+              "label": "Bare noun as object",
               "excerpt": "back",
-              "explanation": "'back' takes no article because it names a training category ('back day'), not one specific anatomical back."
+              "explanation": "No article or possessive: \"back\" names the kind of workout, the way \"legs\" or \"chest\" do in gym talk."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a man in a gray T-shirt casually reporting yesterday's workout, one hand resting on a lat-pulldown machine in a bright modern gym, natural window light, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a man performing a lat pulldown on a cable machine, his back muscles visible through a fitted shirt, shot from behind at a slight angle, medium-wide framing, natural window light in a modern gym. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈdɪd̚ ˈbæk ˈjɛstɚˌdeɪ/"
       }
     },
     {
       "id": "07",
       "text": "You look massive!",
       "speaker": "女",
-      "ipa": "/ju lʊk ˈmæsɪv/",
+      "ipa": "/jə lʊk ˈmæsɪv/",
       "image": "rednote/live-lep008/07.webp",
       "sourcePanels": [
         11
       ],
       "focus": "massive",
       "analysis": {
-        "translation": "你看着壮了好多！",
+        "translation": "你看着好壮啊！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — in American gym culture this is a compliment, not an insult: 'massive' applied to a person in this setting praises visible muscular size, and 'you look' frames it as an impression, which softens the judgment into friendly admiration.",
+          "status": "shared",
+          "explanation": "Yes — a natural, enthusiastic gym compliment; \"massive\" for very muscular is common informal usage in American English and elsewhere.",
           "evidence": [
-            "Among American lifters, calling someone 'massive', 'huge', or 'jacked' is praise for muscle gained.",
-            "'look' plus an adjective is the standard American frame for commenting on someone's appearance."
+            "\"massive\" here means big and muscular, a compliment; Americans also say \"huge\" or \"jacked\".",
+            "\"look\" + adjective is the normal frame for a comment on appearance.",
+            "Outside a gym, \"You look massive\" could sound like a comment on weight, so the setting matters."
           ]
         },
         "terms": [
           {
             "term": "massive",
-            "chinese": "块头很大的；壮硕的；（事物）巨大的",
+            "chinese": "壮硕的；肌肉很大的",
             "ipa": "/ˈmæsɪv/",
-            "originalMeaning": "Literally, very large and heavy. Said to a person in a gym, it means impressively muscular and broad — a compliment about size gained through training. Outside the gym the same word usually describes objects or abstract scale, not bodies.",
+            "originalMeaning": "Very large and heavy; in gym slang, very muscular, said as praise. Here, she compliments how much muscle he has gained.",
             "synonyms": [
               "huge",
-              "jacked (slang)",
-              "built"
+              "jacked",
+              "swole"
             ],
             "antonyms": [
-              "tiny",
-              "slim",
+              "skinny",
               "scrawny"
             ],
             "examples": [
-              "After a year of training, his shoulders looked massive.",
-              "A massive oak table filled the dining room."
+              "Your arms are massive — what have you been eating?",
+              "He came back from the off-season absolutely massive."
             ],
-            "historicalEvolution": "Massive comes from French massif, from masse, 'mass, lump', from Latin massa; the complimentary use for muscular people is a recent gym-culture extension of the size sense."
+            "historicalEvolution": "From French massif, from masse (mass), in English since the fifteenth century; the informal \"impressively big\" sense, including for physique, grew in the twentieth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ju lʊk ˈmæsɪv/",
-          "fastIpa": "/ju lʊk ˈmæsɪv/",
-          "carefulSpeakerGuide": "you LOOK MAS-sive",
+          "slowIpa": "/ju ˈlʊk ˈmæsɪv/",
+          "fastIpa": "/jə lʊk ˈmæsɪv/",
+          "carefulSpeakerGuide": "you LOOK / MASS-ive",
           "fastSpeechFeatures": [
-            "The sentence's energy peaks on the first syllable of 'massive', the compliment word.",
-            "'you' stays light and unreduced because it opens the remark as its topic."
+            "\"You\": weak form [jə] in unstressed position.",
+            "\"look massive\": the /k/ is unreleased before /m/, so the words run together."
           ],
-          "intonationAndChunking": "You look massive ↗↘ — a wide, enthusiastic pitch movement fits the exclamation; the focus is 'massive'.",
-          "keyDifference": "Careful and fluent delivery differ little here: the exclamation keeps its words clear, and only the pitch range widens in natural speech."
+          "intonationAndChunking": "You look MASSive! ↘ — one chunk, a high fall on MASS for enthusiasm.",
+          "keyDifference": "Careful speech gives \"you\" a full vowel and stresses \"look\"; fluent speech says \"ya look MASSive\" with all the energy on MASS."
         },
-        "naturalSpeechIpa": "/ju lʊk ˈmæsɪv/",
         "grammar": {
-          "structure": "Declarative exclamation: subject 'You' + linking verb 'look' + adjective 'massive' as subject complement.",
+          "structure": "Simple clause: subject \"You\" + linking verb \"look\" + adjective complement \"massive\".",
           "points": [
             {
-              "label": "Linking 'look' + adjective",
+              "label": "Linking verb + adjective",
               "excerpt": "look massive",
-              "explanation": "'look' is a linking verb here, not an action: it reports the visual impression the man gives, and the adjective carries the actual compliment."
+              "explanation": "\"Look\" works like \"seem\" here and takes an adjective, not an adverb: \"look massive\", not \"look massively\"."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a woman in a burgundy workout top looking at a muscular man in a gray T-shirt with an impressed, admiring expression, flexing-arm gesture implied by her raised hands in a bright modern gym, natural window light, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a woman in workout clothes laughs and gestures admiringly at a broad-shouldered male friend who flexes playfully beside a mirror-free gym wall, medium two-shot, warm natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jə lʊk ˈmæsɪv/"
       }
     },
     {
       "id": "08",
       "text": "Are you on a bulk?",
       "speaker": "女",
-      "ipa": "/ɑr jə ɑn ə bʌlk/",
+      "ipa": "/ɚjə ɑnə ˈbʌlk/",
       "image": "rednote/live-lep008/08.webp",
       "sourcePanels": [
         12
       ],
       "focus": "on a bulk",
       "analysis": {
-        "translation": "你最近在增肌吗？",
+        "translation": "你在增肌期吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is precise American gym vocabulary: a 'bulk' is the phase of deliberately eating in a calorie surplus to gain muscle, and 'on a bulk' with 'on' is the fixed way Americans ask whether someone is currently in that phase.",
+          "status": "shared",
+          "explanation": "Yes — natural fitness slang; \"on a bulk\" is standard among lifters in the US and elsewhere, alongside the more common verb form \"bulking\".",
           "evidence": [
-            "'on a bulk' parallels 'on a diet' or 'on a cut': 'on' marks an ongoing regimen or phase a person is following.",
-            "The yes/no question form with 'Are you' is the natural way to check a current state like this."
+            "\"on a bulk\" means in a planned phase of eating extra to gain muscle; \"Are you bulking?\" is the more common way to ask.",
+            "The frame \"be on a + noun\" for a temporary regimen matches \"on a diet\" and \"on a cut\".",
+            "Following \"You look massive!\", it reads as a friendly guess, not a criticism."
           ]
         },
         "terms": [
           {
-            "term": "on a bulk",
-            "chinese": "在增肌期（热量盈余、增肌增重阶段）",
-            "ipa": "/ɑn ə bʌlk/",
-            "originalMeaning": "In the bulking phase of training: eating more than maintenance calories so the body can build muscle, accepting some fat gain along the way. 'Bulk' as a noun names the phase itself; the basic word means large size or mass.",
+            "term": "be on a bulk",
+            "chinese": "在增肌期",
+            "ipa": "/bi ɑn ə ˈbʌlk/",
+            "originalMeaning": "To be in a training phase of eating more calories to build muscle size; here, she guesses that is why he looks bigger.",
             "synonyms": [
-              "bulking",
-              "in a gaining phase",
-              "on a mass phase"
+              "be bulking",
+              "be in a bulking phase"
             ],
             "antonyms": [
-              "on a cut",
-              "cutting",
-              "in a deficit"
+              "be on a cut",
+              "be cutting"
             ],
             "examples": [
-              "He is on a bulk until March, then he will cut for summer.",
-              "Being on a bulk means eating even when you are not hungry."
+              "I'm on a bulk, so I'm eating like five meals a day.",
+              "He went on a bulk over the winter and put on ten pounds."
             ],
-            "historicalEvolution": "Bulk comes from Old Norse bulki, 'cargo, heap'; bodybuilding adopted 'bulk' for sheer body mass in the twentieth century, and 'bulking' became the name of the gaining phase."
+            "historicalEvolution": "From the noun \"bulk\" (size, volume); \"bulk up\" and \"bulking\" became bodybuilding terms in the twentieth century, and the noun phrase \"a bulk\" for the phase is more recent gym slang."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɑr ju ɑn ə bʌlk/",
-          "fastIpa": "/ɑr jə ɑn ə bʌlk/",
+          "slowIpa": "/ɑr ju ɑn ə ˈbʌlk/",
+          "fastIpa": "/ɚjə ɑnə ˈbʌlk/",
           "carefulSpeakerGuide": "are you ON a BULK",
           "fastSpeechFeatures": [
-            "'you' reduces to /jə/ in fluent speech.",
-            "The weak article 'a' is a bare /ə/ before the stressed noun 'bulk'."
+            "\"Are you\": \"are\" reduces to [ɚ] and \"you\" to [jə], giving [ɚjə].",
+            "\"on a\": the /n/ links into the weak article, giving [ɑnə].",
+            "\"bulk\": dark [ɫ] before the final /k/."
           ],
-          "intonationAndChunking": "Are you on a bulk ↗ — a genuine yes/no question with a final rise; the focus is 'bulk', the phase being checked.",
-          "keyDifference": "Careful delivery gives 'you' its full /ju/; fluent delivery reduces it and lets the sentence coast onto the stressed final word 'bulk'."
+          "intonationAndChunking": "Are you on a BULK? ↗ — a yes/no question with a rise on BULK, the focus.",
+          "keyDifference": "Careful speech gives four clear words before \"bulk\"; fluent speech compresses them to \"erya-onna BULK\"."
         },
-        "naturalSpeechIpa": "/ɑr jə ɑn ə bʌlk/",
         "grammar": {
-          "structure": "Interrogative clause: inverted auxiliary 'Are' + subject 'you' + prepositional phrase 'on a bulk' as subject complement.",
+          "structure": "Yes/no question: verb \"Are\" + subject \"you\" + prepositional phrase \"on a bulk\" as complement.",
           "points": [
             {
-              "label": "State phrase 'on a bulk' as complement",
+              "label": "Be + prepositional phrase (state)",
               "excerpt": "on a bulk",
-              "explanation": "The prepositional phrase after 'are' describes the man's current training state, the way 'on a diet' does; 'in a bulk' would not be idiomatic."
-            },
-            {
-              "label": "Yes/no question by inversion",
-              "excerpt": "Are you",
-              "explanation": "Fronting 'are' before the subject turns the statement 'You are on a bulk' into a question without any added question word."
+              "explanation": "\"On a\" + noun names a temporary regimen someone is following, as in \"on a diet\" or \"on a cut\"; the indefinite article marks it as one phase among others."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a woman in a burgundy workout top asking a muscular man a curious follow-up question, tilting her head in a bright modern gym, natural window light, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: in a gym, a curious woman asks a muscular male friend a question while he holds a large meal-prep container and a protein shaker, medium two-shot at eye level, natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɚjə ɑnə ˈbʌlk/"
       }
     },
     {
       "id": "09",
       "text": "Yeah, finally making some progress.",
       "speaker": "男",
-      "ipa": "/jæ ˈfaɪnli ˈmeɪkɪŋ səm ˈprɑɡrɛs/",
+      "ipa": "/jæ ˈfaɪnli ˈmeɪkɪn səm ˈprɑɡrɛs/",
       "image": "rednote/live-lep008/09.webp",
       "sourcePanels": [
         14,
@@ -584,391 +583,402 @@
       ],
       "focus": "making some progress",
       "analysis": {
-        "translation": "嗯，总算练出点进步了。",
+        "translation": "对，总算有点进步了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural, modest American speech: the elliptical '(I'm) finally making some progress' understates a compliment-worthy change, and 'some progress' deliberately keeps the claim small, which is the socially comfortable way to accept praise.",
+          "status": "shared",
+          "explanation": "Yes — natural casual speech; dropping \"I'm\" before \"finally making\" is ordinary in relaxed American conversation.",
           "evidence": [
-            "Dropping the subject and auxiliary ('I'm') in a quick reply is routine in informal American conversation.",
-            "'make progress' is the fixed American collocation; 'do progress' or 'have progress' would be errors.",
-            "'finally' signals a long wait behind the result, a common self-deprecating touch."
+            "\"making some progress\" is the standard collocation; \"doing progress\" would be wrong.",
+            "\"finally\" signals relief after a long wait, which suits a slow muscle-building phase.",
+            "The missing \"I'm\" is normal in casual answers but would be added in writing."
           ]
         },
         "terms": [
           {
             "term": "make progress",
-            "chinese": "取得进步；有进展",
-            "ipa": "/meɪk ˈprɑɡrɛs/",
-            "originalMeaning": "To move forward toward a goal in a measurable way. Here it means his physique and strength are visibly improving after sustained effort. English uses 'make', not 'do', with progress — a classic collocation trap for Chinese learners.",
+            "chinese": "取得进步",
+            "ipa": "/ˈmeɪk ˈprɑɡrɛs/",
+            "originalMeaning": "To improve or move closer to a goal over time; here, he says his training is finally showing results.",
             "synonyms": [
-              "get results",
+              "get somewhere",
               "improve",
               "move forward"
             ],
             "antonyms": [
               "stall",
               "plateau",
-              "go backwards"
+              "go backward"
             ],
             "examples": [
-              "She is making steady progress in her recovery.",
-              "We made real progress on the report today."
+              "We're making progress on the kitchen remodel, but it's slow.",
+              "She's made a lot of progress with her Spanish this year."
             ],
-            "historicalEvolution": "Progress comes from Latin progressus, 'a going forward', from pro- 'forward' and gradi, 'to step'; 'make progress' has been the standard English collocation for centuries."
+            "historicalEvolution": "\"Progress\" comes from Latin progressus (a going forward); the collocation \"make progress\" has been standard since at least the eighteenth century."
           },
           {
             "term": "finally",
-            "chinese": "终于；总算",
+            "chinese": "终于",
             "ipa": "/ˈfaɪnəli/",
-            "originalMeaning": "At last, after a long wait or much effort. Here it colors the progress as overdue: he has trained a long time before seeing visible change, and the word quietly explains his patience.",
+            "originalMeaning": "After a long time or much effort, usually with relief; here, it shows the progress was slow in coming.",
             "synonyms": [
               "at last",
-              "in the end",
-              "eventually (neutral)"
+              "at long last"
             ],
             "antonyms": [
-              "already (opposite timing)",
-              "not yet"
+              "already",
+              "right away"
             ],
             "examples": [
-              "The package finally arrived after three weeks.",
-              "She finally beat her old bench-press record."
+              "The package finally showed up after two weeks.",
+              "I finally got my sleep schedule back on track."
             ],
-            "historicalEvolution": "Finally is built on final, from Latin finis, 'end'; the adverb has carried the sense 'after a long wait' since the early modern period."
+            "historicalEvolution": "From \"final\" (Latin finalis, from finis, end) + -ly, used since late Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/jæ ˈfaɪnəli ˈmeɪkɪŋ sʌm ˈprɑˌɡrɛs/",
-          "fastIpa": "/jæ ˈfaɪnli ˈmeɪkɪŋ səm ˈprɑɡrɛs/",
-          "carefulSpeakerGuide": "YEAH, FI-nal-ly MAK-ing some PROG-ress",
+          "slowIpa": "/ˈjɛə ˈfaɪnəli ˈmeɪkɪŋ səm ˈprɑɡrɛs/",
+          "fastIpa": "/jæ ˈfaɪnli ˈmeɪkɪn səm ˈprɑɡrɛs/",
+          "carefulSpeakerGuide": "YEAH / FI-nal-ly MAK-ing some PROG-ress",
           "fastSpeechFeatures": [
-            "'finally' compresses from three syllables toward two in fluent speech: /ˈfaɪnli/.",
-            "'some' reduces to /səm/ before the stressed noun 'progress'."
+            "\"finally\": the middle vowel often drops, giving two syllables [ˈfaɪnli].",
+            "\"making\": the ending is often [ɪn], giving [ˈmeɪkɪn].",
+            "\"some\": weak form [səm]."
           ],
-          "intonationAndChunking": "Yeah, / finally making some progress ↘ — a short acknowledgment, then a modest falling statement; the focus is 'finally' and 'progress' together.",
-          "keyDifference": "Careful delivery pronounces every syllable of 'finally' and a full 'some'; fluent delivery compresses both, keeping the weight on 'making progress'."
+          "intonationAndChunking": "YEAH ↘ / FINally making some PROGress ↘ — a short fall on YEAH, then a fall on PROG, the focus.",
+          "keyDifference": "Careful speech says \"fi-nal-ly\" in three syllables with a full \"-ing\"; fluent speech says \"FINE-ly MAKin' sm PROGress\"."
         },
-        "naturalSpeechIpa": "/jæ ˈfaɪnli ˈmeɪkɪŋ səm ˈprɑɡrɛs/",
         "grammar": {
-          "structure": "Elliptical declarative: response particle 'Yeah' + adverb 'finally' + present participle phrase 'making some progress', with subject and auxiliary 'I'm' omitted.",
+          "structure": "Response word \"Yeah\" + elliptical clause \"(I'm) finally making some progress\", with the subject and auxiliary dropped.",
           "points": [
             {
-              "label": "Subject-and-auxiliary ellipsis in a reply",
+              "label": "Ellipsis of the subject and auxiliary",
               "excerpt": "finally making some progress",
-              "explanation": "The understood full form is 'I'm finally making some progress'; because the question just established who and what, the reply keeps only the new content."
+              "explanation": "\"I'm\" is dropped, leaving the present participle phrase. Casual speech allows this when the subject is obvious; writing would restore \"I'm\"."
             },
             {
-              "label": "Present continuous for change in progress",
+              "label": "Present progressive for an ongoing change",
               "excerpt": "making some progress",
-              "explanation": "The continuous form presents the improvement as an ongoing process rather than a finished achievement, matching his modest tone."
+              "explanation": "The progressive presents the improvement as happening now and continuing; \"some\" keeps the claim modest."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a man in a gray T-shirt smiling modestly and looking down at his own arm as he answers a compliment in a bright modern gym, natural window light, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a muscular man in a gym looks at his arm in satisfaction and smiles modestly while a friend watches, medium shot at eye level, soft natural light, weight plates and benches blurred behind. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jæ ˈfaɪnli ˈmeɪkɪn səm ˈprɑɡrɛs/"
       }
     },
     {
       "id": "10",
       "text": "What about you?",
       "speaker": "男",
-      "ipa": "/wʌɾəˈbaʊtʃə/",
+      "ipa": "/wʌɾəˈbaʊtʃu/",
       "image": "rednote/live-lep008/10.webp",
       "sourcePanels": [
         16
       ],
       "focus": "What about you",
       "analysis": {
-        "translation": "你呢？（你是在增肌还是减脂？）",
+        "translation": "那你呢？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the same three-word return-question is completely natural here, but it now points at a different topic: having reported his own bulking phase, he asks about hers, and American conversation reuses the identical formula without repeating the subject matter.",
+          "status": "shared",
+          "explanation": "Yes — the everyday way to return a question, natural in American English and every other variety.",
           "evidence": [
-            "American English recycles 'What about you?' across topics within one conversation; the words stay the same while the understood question changes.",
-            "Here the recovered question is 'Are you on a bulk or a cut?', which is why her answer names her phase."
+            "\"What about you?\" asks her the same thing he was asked — whether she is on a bulk.",
+            "\"How about you?\" or \"And you?\" would work just as naturally here."
           ]
         },
         "terms": [
           {
-            "term": "what about you",
-            "chinese": "你呢？（把话题转回对方）",
-            "ipa": "/wʌt əˈbaʊt ju/",
-            "originalMeaning": "The fixed turn-returning formula, used this time to ask about the other person's training phase after the speaker has described his own. Its meaning is entirely supplied by the immediately preceding exchange.",
+            "term": "What about you?",
+            "chinese": "那你呢？",
+            "ipa": "/ˈwʌt əˌbaʊt ˈju/",
+            "originalMeaning": "A short question that passes the same topic back to the other person; here, he asks what phase of training she is in.",
             "synonyms": [
-              "and you",
-              "how about you",
-              "what about yourself"
+              "How about you?",
+              "And you?",
+              "You?"
             ],
             "antonyms": [],
             "examples": [
-              "I'm bulking this winter — what about you?",
-              "I train in the mornings. What about you?"
+              "I'm off on Friday. What about you?",
+              "I'm terrible at remembering names — what about you?"
             ],
-            "historicalEvolution": "Built from 'what' plus 'about' in its old sense 'concerning' (Old English abūtan, 'around'); the conversational use that hands a question back is a modern specialization."
+            "historicalEvolution": "\"What about\" + noun phrase, meaning \"what is the situation regarding,\" has been used in English since at least the eighteenth century; the turn-it-back use is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wʌt əˈbaʊt ju/",
-          "fastIpa": "/wʌɾəˈbaʊtʃə/",
-          "carefulSpeakerGuide": "WHAT a-BOUT you",
+          "slowIpa": "/ˈwʌt əˈbaʊt ˈju/",
+          "fastIpa": "/wʌɾəˈbaʊtʃu/",
+          "carefulSpeakerGuide": "what a-BOUT YOU",
           "fastSpeechFeatures": [
-            "Fluent delivery fuses the phrase: 'what' flaps into 'about', and 'about you' palatalizes to /əˈbaʊtʃə/.",
-            "A friendly rise on the final beat invites her status report."
+            "\"What about\": the /t/ flaps before the vowel, giving [wʌɾə].",
+            "\"about you\": /t/ + /j/ merge into [tʃ], giving [əˈbaʊtʃu]."
           ],
-          "intonationAndChunking": "What about you ↗ — one rising group; the focus is 'you', shifting the topic to her phase.",
-          "keyDifference": "Careful delivery keeps three separate words; fluent delivery compresses them into the single run 'wha-da-BOUT-cha'."
+          "intonationAndChunking": "What about YOU? ↗ — one chunk with contrastive stress on YOU, shifting the topic from him to her.",
+          "keyDifference": "Careful speech separates \"about\" and \"you\"; fluent speech fuses them into \"abouchu\"."
         },
-        "naturalSpeechIpa": "/wʌɾəˈbaʊtʃə/",
         "grammar": {
-          "structure": "Elliptical interrogative fragment: 'What' + prepositional phrase 'about you', with the verb phrase recovered from the speaker's own preceding statement.",
+          "structure": "Elliptical wh-question: \"What about\" + pronoun object \"you\", standing for \"Are you on a bulk?\".",
           "points": [
             {
-              "label": "Ellipsis resolved by the speaker's own turn",
-              "excerpt": "What about you",
-              "explanation": "Unlike the earlier use, the missing content here is 'Are you on a bulk?', taken from the topic he just reported about himself — the formula points backward to whatever was just established."
+              "label": "Elliptical question",
+              "excerpt": "What about you?",
+              "explanation": "The phrase stands in for the earlier question, so \"Are you on a bulk?\" doesn't have to be repeated. Stress on \"you\" marks the change of person."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium two-shot of a man in a gray T-shirt turning the question back to a woman in a burgundy workout top with an expectant look in a bright modern gym, natural window light, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a muscular man smiles and nods toward a woman friend as he turns the conversation to her, both standing near a squat rack, medium two-shot at eye level, natural daylight in a modern gym. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wʌɾəˈbaʊtʃu/"
       }
     },
     {
       "id": "11",
       "text": "I'm on a cut right now.",
       "speaker": "女",
-      "ipa": "/aɪm ɑn ə kʌt raɪt naʊ/",
+      "ipa": "/aɪm ɑnə ˈkʌʔ raɪʔ ˈnaʊ/",
       "image": "rednote/live-lep008/11.webp",
       "sourcePanels": [
         18
       ],
       "focus": "on a cut",
       "analysis": {
-        "translation": "我最近在减脂。",
+        "translation": "我现在在减脂期。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — exact American gym vocabulary, the mirror image of 'on a bulk': a 'cut' is the phase of eating in a calorie deficit to lose fat while keeping muscle, and 'right now' pins the phase to the present period rather than today alone.",
+          "status": "shared",
+          "explanation": "Yes — natural fitness slang used by lifters in the US and elsewhere; \"on a cut\" is the standard opposite of \"on a bulk\".",
           "evidence": [
-            "'on a cut' and 'on a bulk' form the standard opposing pair in American fitness speech.",
-            "'right now' in American speech often means 'at this stage, currently', not 'at this exact second'."
+            "\"on a cut\" means in a phase of eating less to lose fat while keeping muscle; \"I'm cutting right now\" is an equally common variant.",
+            "\"right now\" marks the phase as temporary, which fits the meaning.",
+            "Outside fitness circles, Americans would say \"I'm trying to lose some weight\" or \"I'm dieting\"."
           ]
         },
         "terms": [
           {
-            "term": "on a cut",
-            "chinese": "在减脂期（热量缺口、减脂保肌阶段）",
-            "ipa": "/ɑn ə kʌt/",
-            "originalMeaning": "In the cutting phase: eating fewer calories than maintenance to shed body fat while trying to keep muscle and strength. 'Cut' here names the phase; the image is of trimming fat away, as with a knife.",
+            "term": "be on a cut",
+            "chinese": "在减脂期",
+            "ipa": "/bi ɑn ə ˈkʌt/",
+            "originalMeaning": "To be in a training phase of eating fewer calories to lose fat while trying to keep muscle; here, her answer contrasts with his bulk.",
             "synonyms": [
-              "cutting",
-              "in a deficit",
-              "on a fat-loss phase"
+              "be cutting",
+              "be leaning out"
             ],
             "antonyms": [
-              "on a bulk",
-              "bulking",
-              "in a surplus"
+              "be on a bulk",
+              "be bulking"
             ],
             "examples": [
-              "She is on a cut, so desserts are off the table for now.",
-              "On a cut, protein matters more than ever."
+              "I'm on a cut until the wedding, so no dessert for me.",
+              "She's been on a cut for six weeks and looks really lean."
             ],
-            "historicalEvolution": "Cut descends from Old English-related Germanic roots for slicing; bodybuilding borrowed the image of cutting away fat in the twentieth century, pairing 'cut' with 'bulk' as the two seasonal phases."
+            "historicalEvolution": "From bodybuilding's use of \"cut\" (and \"cut up\") for a lean, defined physique; \"a cut\" as the name of the phase is recent gym slang."
+          },
+          {
+            "term": "right now",
+            "chinese": "目前；现在",
+            "ipa": "/ˌraɪt ˈnaʊ/",
+            "originalMeaning": "At the present time, often implying a temporary situation; here, it marks her cut as a current phase.",
+            "synonyms": [
+              "at the moment",
+              "currently",
+              "for now"
+            ],
+            "antonyms": [
+              "later",
+              "eventually"
+            ],
+            "examples": [
+              "I can't talk right now — I'm about to get on a call.",
+              "Gas is really expensive right now."
+            ],
+            "historicalEvolution": "\"Right\" as an intensifier meaning \"exactly\" combined with \"now\"; in common use since the nineteenth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm ɑn ə kʌt raɪt naʊ/",
-          "fastIpa": "/aɪm ɑn ə kʌt raɪt naʊ/",
-          "carefulSpeakerGuide": "I'm ON a CUT right NOW",
+          "slowIpa": "/aɪm ɑn ə ˈkʌt raɪt ˈnaʊ/",
+          "fastIpa": "/aɪm ɑnə ˈkʌʔ raɪʔ ˈnaʊ/",
+          "carefulSpeakerGuide": "I'm on a CUT / right NOW",
           "fastSpeechFeatures": [
-            "The /t/ ending 'cut' is unreleased before the /r/ of 'right', held back rather than fully popped.",
-            "'right now' keeps both stresses, giving the sentence a firm two-beat ending."
+            "\"on a\": linked into [ɑnə].",
+            "\"cut right\": the /t/ becomes a glottal stop before /r/, giving [kʌʔ raɪʔ].",
+            "\"right now\": the second /t/ is also a glottal stop before /n/."
           ],
-          "intonationAndChunking": "I'm on a cut / right now ↘ — the second group anchors the phase in the present; the focus is 'cut', the contrast with his bulk.",
-          "keyDifference": "Careful delivery releases the /t/ of 'cut' cleanly; fluent delivery holds it unreleased and links straight into 'right now'."
+          "intonationAndChunking": "I'm on a CUT ↘ / right now. — main focus on CUT, set against his bulk; \"right now\" is a low tail.",
+          "keyDifference": "Careful speech releases the /t/ in \"cut\" and \"right\"; fluent speech swaps both for glottal stops: \"onna CUH' rye' NOW\"."
         },
-        "naturalSpeechIpa": "/aɪm ɑn ə kʌt raɪt naʊ/",
         "grammar": {
-          "structure": "Declarative clause in the present simple state pattern: contracted subject + verb 'I'm' + prepositional phrase 'on a cut' as complement + time adverbial 'right now'.",
+          "structure": "Simple clause: subject \"I\" + linking \"'m\" + prepositional phrase \"on a cut\" + time adverbial \"right now\".",
           "points": [
             {
-              "label": "State phrase 'on a cut' as complement",
+              "label": "Be + prepositional phrase (state)",
               "excerpt": "on a cut",
-              "explanation": "As with 'on a bulk', the prepositional phrase after 'am' states the regimen she is currently following; the verb 'be' plus 'on' is the fixed frame for phases and diets."
-            },
-            {
-              "label": "Present-period adverbial",
-              "excerpt": "right now",
-              "explanation": "'right now' widens the present from this second to this stage of her training, which is why the simple state form, not the continuous, is used."
+              "explanation": "\"On a\" + noun names a temporary regimen, parallel to \"on a bulk\" in the previous question, which makes the contrast clear."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a woman in a burgundy workout top explaining her current training phase with a matter-of-fact expression in a bright modern gym, natural window light, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a lean, fit woman in a gym holds a water bottle and a small container of vegetables and chicken, explaining her diet to a friend with a relaxed smile, medium shot, soft natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪm ɑnə ˈkʌʔ raɪʔ ˈnaʊ/"
       }
     },
     {
       "id": "12",
       "text": "Still lifting, though.",
       "speaker": "女",
-      "ipa": "/stɪl ˈlɪftɪŋ ðoʊ/",
+      "ipa": "/stɪɫ ˈlɪftɪn ðoʊ/",
       "image": "rednote/live-lep008/12.webp",
       "sourcePanels": [
         21
       ],
       "focus": "lifting",
       "analysis": {
-        "translation": "不过力量训练我还是照练。",
+        "translation": "不过还在练力量。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — very natural American gym speech: 'lifting' alone means weight training, and sentence-final 'though' is the classic spoken softener that adds 'but still' without the weight of a formal 'however'.",
+          "status": "shared",
+          "explanation": "Yes — natural, clipped casual speech; sentence-final \"though\" and the dropped \"I'm\" are both ordinary in American conversation.",
           "evidence": [
-            "In American fitness talk, 'lifting' by itself defaults to lifting weights; no one hears it as moving boxes.",
-            "Final 'though' is a hallmark of informal American conversation, adding a qualifying afterthought."
+            "\"lifting\" alone means lifting weights; Americans say \"I lift\" or \"Do you lift?\" without an object.",
+            "Sentence-final \"though\" adds a light contrast with the previous line — she is cutting, but still training — and is very common in spoken American English.",
+            "The missing \"I'm\" is normal in a follow-up remark."
           ]
         },
         "terms": [
           {
-            "term": "lifting",
-            "chinese": "力量训练；举重训练",
-            "ipa": "/ˈlɪftɪŋ/",
-            "originalMeaning": "Short for weightlifting in the everyday sense: training with barbells, dumbbells, and machines to build strength and muscle — not the Olympic sport specifically. Her point is that cutting calories has not stopped her strength training.",
+            "term": "lift",
+            "chinese": "举铁；练力量",
+            "ipa": "/lɪft/",
+            "originalMeaning": "Used without an object: to lift weights as regular exercise; here, she says she keeps strength training during her cut.",
             "synonyms": [
-              "weight training",
-              "resistance training",
-              "strength training"
+              "lift weights",
+              "strength train",
+              "work out"
             ],
             "antonyms": [
-              "cardio",
-              "resting",
-              "skipping workouts"
+              "slack off"
             ],
             "examples": [
               "He started lifting in college and never stopped.",
-              "Lifting three times a week keeps her strong on a cut."
+              "Do you lift, or do you mostly run?"
             ],
-            "historicalEvolution": "Lift comes from Old Norse lypta, 'to raise'; the clipped noun use for weight training grew with twentieth-century gym culture."
+            "historicalEvolution": "From Old Norse lypta (raise); the objectless \"lift\" meaning \"lift weights\" became common in American gym speech in the late twentieth century."
           },
           {
-            "term": "though",
-            "chinese": "不过；还是（句尾转折）",
+            "term": "though (sentence-final)",
+            "chinese": "不过",
             "ipa": "/ðoʊ/",
-            "originalMeaning": "Placed at the end of the sentence, 'though' works like a soft 'but': it qualifies what came before — she is dieting down, but her training continues. It is milder and more conversational than clause-initial 'although'.",
+            "originalMeaning": "Placed at the end of a sentence, it means \"however\" and softens a contrast with what was just said; here, it qualifies her cut.",
             "synonyms": [
-              "but still",
-              "even so",
-              "yet"
+              "however",
+              "but",
+              "still"
             ],
-            "antonyms": [
-              "therefore",
-              "as expected"
-            ],
+            "antonyms": [],
             "examples": [
-              "It is expensive, though.",
-              "She was tired. She finished the workout, though."
+              "The hotel was pricey. The view was amazing, though.",
+              "I don't love running. I do it every morning, though."
             ],
-            "historicalEvolution": "Though descends from Old English þēah, 'nevertheless'; the sentence-final position developed in spoken English as an afterthought softener and is now standard in informal American speech."
+            "historicalEvolution": "From Old Norse thó; the adverbial, end-of-clause use meaning \"however\" has been common in spoken English for centuries."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/stɪl ˈlɪftɪŋ ðoʊ/",
-          "fastIpa": "/stɪl ˈlɪftɪŋ ðoʊ/",
-          "carefulSpeakerGuide": "STILL LIFT-ing, though",
+          "slowIpa": "/ˈstɪl ˈlɪftɪŋ ðoʊ/",
+          "fastIpa": "/stɪɫ ˈlɪftɪn ðoʊ/",
+          "carefulSpeakerGuide": "STILL LIFT-ing / though",
           "fastSpeechFeatures": [
-            "The final /ŋ/ of 'lifting' links lightly into the soft /ð/ of 'though'.",
-            "'though' is unstressed and trails off, matching its afterthought function."
+            "\"Still lifting\": the dark [ɫ] of \"still\" links into the [l] of \"lifting\", nearly one long l.",
+            "\"lifting\": often [ɪn] at the end, giving [ˈlɪftɪn].",
+            "\"though\": unstressed and low in pitch, [ðoʊ]."
           ],
-          "intonationAndChunking": "Still lifting, / though ↘ — a brief pause before the trailing qualifier; the focus is 'still lifting', the reassurance itself.",
-          "keyDifference": "Careful and fluent delivery are close here; the natural version simply lets 'though' fall away quietly instead of giving it equal weight."
+          "intonationAndChunking": "Still LIFTing ↘ / though. — focus on LIFT, then a low, level tail on \"though\".",
+          "keyDifference": "Careful speech separates the two l's and says \"though\" clearly; fluent speech glides \"still-lifting\" together and mumbles \"though\" low."
         },
-        "naturalSpeechIpa": "/stɪl ˈlɪftɪŋ ðoʊ/",
         "grammar": {
-          "structure": "Elliptical declarative: adverb 'Still' + present participle 'lifting' + sentence-final discourse adverb 'though', with subject and auxiliary '(I'm)' omitted.",
+          "structure": "Elliptical clause \"(I'm) still lifting\" + sentence-final concessive adverb \"though\".",
           "points": [
             {
-              "label": "Ellipsis of '(I'm)' in a follow-up remark",
+              "label": "Ellipsis of the subject and auxiliary",
               "excerpt": "Still lifting",
-              "explanation": "The full form is 'I'm still lifting'; the follow-up keeps only the contrast-bearing words because the subject and state were just established."
+              "explanation": "\"I'm\" is dropped because it is clear from the previous line. \"Still\" stresses that the activity continues despite the cut."
             },
             {
-              "label": "Sentence-final 'though' as a soft contrast",
-              "excerpt": "though",
-              "explanation": "Final 'though' adds the qualification after the main point is already made — the spoken equivalent of appending 'but that hasn't changed' — softer than opening a new clause with 'but'."
+              "label": "Sentence-final though",
+              "excerpt": "though.",
+              "explanation": "\"Though\" at the end works as an adverb meaning \"however\", contrasting with \"I'm on a cut\". Putting \"But\" at the start would make the contrast sharper and less casual."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a woman in a burgundy workout top shrugging lightly with a determined smile, dumbbells racked behind her in a bright modern gym, natural window light, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a lean woman in a gym does a dumbbell row on a bench with steady form while a friend looks on, medium-wide shot from the side, natural light from large windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/stɪɫ ˈlɪftɪn ðoʊ/"
       }
     },
     {
       "id": "13",
       "text": "What's your routine today?",
       "speaker": "男",
-      "ipa": "/wʌtʃɚ ruˈtin təˈdeɪ/",
+      "ipa": "/wʌts jɚ ruˈtin təˈdeɪ/",
       "image": "rednote/live-lep008/13.webp",
       "sourcePanels": [
         23
       ],
       "focus": "routine",
       "analysis": {
-        "translation": "你今天的训练计划是什么？",
+        "translation": "你今天练什么？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American English: in a gym, 'routine' is the standard word for the planned set of exercises in a session, and 'What's your routine today?' is the ordinary way to ask someone to walk you through it.",
+          "status": "shared",
+          "explanation": "Yes — natural, though \"routine\" usually means a regular program; for one day's plan, Americans equally say \"What's your workout today?\" or \"What are you doing today?\".",
           "evidence": [
-            "American gym-goers routinely call a session plan a 'routine' or 'workout'; 'program' would mean the longer multi-week plan.",
-            "The contraction 'What's' is the default spoken form of the question."
+            "\"routine\" in fitness talk is a planned set of exercises; pairing it with \"today\" asks for today's version of it.",
+            "\"What's\" is the normal contraction of \"What is\" in speech.",
+            "The wording is neutral across varieties of English."
           ]
         },
         "terms": [
           {
             "term": "routine",
-            "chinese": "训练计划；日常惯例",
+            "chinese": "训练安排；训练计划",
             "ipa": "/ruˈtin/",
-            "originalMeaning": "Here, the planned sequence of exercises for one session — which movements, in what order. Its general meaning is a regular pattern of activities; in the gym it narrows to the session's exercise list.",
+            "originalMeaning": "A regular, set sequence of actions; in fitness, a planned list of exercises for a workout. Here, he asks which exercises she is doing today.",
             "synonyms": [
-              "workout plan",
-              "session plan",
-              "program (long-term)"
+              "workout",
+              "program",
+              "plan"
             ],
-            "antonyms": [
-              "improvisation",
-              "random workout"
-            ],
+            "antonyms": [],
             "examples": [
-              "My routine today is legs and core.",
-              "She follows the same routine every Monday."
+              "My morning routine is coffee, a short walk, then email.",
+              "She found a ten-minute ab routine she does before bed."
             ],
-            "historicalEvolution": "Routine comes from French routine, from route, 'a beaten path' — the image is of a path walked so often it becomes the regular way; the fitness sense specializes the daily-pattern meaning."
+            "historicalEvolution": "From French routine, from route (a beaten path); in English since the seventeenth century, with the exercise-program sense common from the twentieth."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wʌts jɚ ruˈtin təˈdeɪ/",
-          "fastIpa": "/wʌtʃɚ ruˈtin təˈdeɪ/",
-          "carefulSpeakerGuide": "WHAT'S your rou-TINE to-DAY",
+          "slowIpa": "/ˈwʌts jʊr ruˈtin təˈdeɪ/",
+          "fastIpa": "/wʌts jɚ ruˈtin təˈdeɪ/",
+          "carefulSpeakerGuide": "WHAT'S your rou-TINE / to-DAY",
           "fastSpeechFeatures": [
-            "'What's your' palatalizes in fluent speech: the /s/ and /j/ merge toward /tʃ/, giving /wʌtʃɚ/.",
-            "Stress falls on the second syllable of 'routine', /ruˈtin/, not the first."
+            "\"your\": weak form [jɚ].",
+            "\"routine\": stress on the second syllable, [ruˈtin], with a long [i].",
+            "\"today\": first syllable reduced to [tə]."
           ],
-          "intonationAndChunking": "What's your routine / today ↗ — the rise invites her to list the plan; the focus is 'routine', the thing being requested.",
-          "keyDifference": "Careful delivery keeps 'what's' and 'your' separate; fluent delivery fuses them into /wʌtʃɚ/ and coasts into the stressed 'routine'."
+          "intonationAndChunking": "What's your rouTINE today? ↘ — wh-question fall; focus on TINE.",
+          "keyDifference": "Careful speech says \"your\" as [jʊr]; fluent speech reduces it to \"yer\" and moves straight to rou-TINE."
         },
-        "naturalSpeechIpa": "/wʌtʃɚ ruˈtin təˈdeɪ/",
         "grammar": {
-          "structure": "Interrogative clause: question word 'What' as complement + contracted verb ''s' (is) + subject noun phrase 'your routine' + time adverb 'today'.",
+          "structure": "Wh-question: complement \"What\" + contracted verb \"'s\" + subject noun phrase \"your routine\" + time adverb \"today\".",
           "points": [
             {
-              "label": "Fronted complement with contracted 'is'",
+              "label": "Wh-question with be",
               "excerpt": "What's your routine",
-              "explanation": "The statement order 'Your routine is X' is rearranged so 'what' comes first and 'is' contracts onto it; the possessive 'your' keeps the question personal — her plan, not plans in general."
+              "explanation": "\"What\" is the complement of \"is\", and the subject \"your routine\" follows the verb. No auxiliary \"do\" is needed with \"be\"."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a man in a gray T-shirt asking about a workout plan while a woman in a burgundy top glances at her phone in a bright modern gym, natural window light, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a man leaning on a weight rack asks a woman friend about her workout as she adjusts her lifting gloves, medium two-shot at eye level, soft natural light in a modern gym. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wʌts jɚ ruˈtin təˈdeɪ/"
       }
     },
     {
       "id": "14",
       "text": "Squats with a kettlebell, then dumbbell lunges.",
       "speaker": "女",
-      "ipa": "/skwɑts wɪðə ˈkɛɾəlˌbɛl ðɛn ˈdʌmˌbɛl ˈlʌndʒɪz/",
+      "ipa": "/ˈskwɑts wɪðə ˈkɛɾl̩ˌbɛl ðɛn ˈdʌmˌbɛl ˈlʌndʒɪz/",
       "image": "rednote/live-lep008/14.webp",
       "sourcePanels": [
         26,
@@ -976,114 +986,100 @@
       ],
       "focus": "kettlebell",
       "analysis": {
-        "translation": "先做壶铃深蹲，然后哑铃弓步。",
+        "translation": "先用壶铃做深蹲，然后做哑铃弓步。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this list-style answer is exactly how an American gym-goer reports a routine: exercise names as bare noun phrases in order, with 'then' marking the sequence, and no verb repeated because the question already supplied it.",
+          "status": "shared",
+          "explanation": "Yes — a natural, list-like answer; the equipment and exercise names are standard in American English and beyond.",
           "evidence": [
-            "'kettlebell' is written as one word in American English; the platform's auto-captions split it as 'kettle bell', but the burned-in caption and standard spelling are the single word.",
-            "Exercise names in American gym speech appear as plural count nouns ('squats', 'lunges') when listing a routine."
+            "\"Squats with a kettlebell\" is natural; lifters also say \"kettlebell squats\" or \"goblet squats\".",
+            "\"dumbbell lunges\" uses a noun as a modifier, the usual way to name a weighted exercise.",
+            "\"then\" alone links the two items in a casual sequence; \"and then\" is equally common."
           ]
         },
         "terms": [
           {
-            "term": "squats",
-            "chinese": "深蹲",
-            "ipa": "/skwɑts/",
-            "originalMeaning": "The foundational lower-body exercise: bending the knees to lower the body and standing back up, here loaded with a kettlebell. As a routine item the plural names the exercise category rather than a counted number of repetitions.",
-            "synonyms": [
-              "bodyweight squats (unloaded)",
-              "goblet squats (with a held weight)"
-            ],
-            "antonyms": [
-              "lunges",
-              "deadlifts"
-            ],
-            "examples": [
-              "She finishes every leg day with squats.",
-              "His squats got deeper as his mobility improved."
-            ],
-            "historicalEvolution": "Squat comes from Old French esquatir, 'to crush, crouch down'; the exercise sense follows directly from the crouching posture."
-          },
-          {
             "term": "kettlebell",
             "chinese": "壶铃",
-            "ipa": "/ˈkɛtəlˌbɛl/",
-            "originalMeaning": "A cast-iron weight shaped like a cannonball with a single loop handle, named for its resemblance to a kettle. It is held in front of the body for squats and swings, loading the movement differently from a barbell.",
+            "ipa": "/ˈkɛtl̩ˌbɛl/",
+            "originalMeaning": "A cast-iron ball-shaped weight with a flat base and a handle on top; here, the weight she holds for her squats.",
             "synonyms": [
-              "free weight",
-              "iron bell (descriptive)"
+              "girya"
             ],
-            "antonyms": [
-              "dumbbell",
-              "barbell"
-            ],
+            "antonyms": [],
             "examples": [
-              "She held a kettlebell at her chest for goblet squats.",
-              "Kettlebell swings build power in the hips."
+              "Kettlebell swings get your heart rate up fast.",
+              "I keep a kettlebell under my desk for quick workouts at home."
             ],
-            "historicalEvolution": "A modern compound of 'kettle' and 'bell', describing the implement's shape; the training style spread from Russian strongman practice, where the weight is called a girya."
+            "historicalEvolution": "A translation of Russian girya, named in English for its resemblance to a kettle with a handle; widely popular in American fitness since the early 2000s."
           },
           {
-            "term": "dumbbell lunges",
-            "chinese": "哑铃弓步",
-            "ipa": "/ˈdʌmˌbɛl ˈlʌndʒɪz/",
-            "originalMeaning": "Lunges performed while holding a dumbbell in each hand: stepping forward into a deep split stance and pushing back up. The lunge trains one leg at a time, and the dumbbells add load without a barbell.",
+            "term": "squat",
+            "chinese": "深蹲",
+            "ipa": "/skwɑt/",
+            "originalMeaning": "An exercise in which you bend your knees and hips to lower your body, then stand back up; here, the first exercise in her plan.",
             "synonyms": [
-              "walking lunges",
-              "weighted lunges"
+              "knee bend"
             ],
-            "antonyms": [
-              "squats (both legs together)",
-              "leg press"
-            ],
+            "antonyms": [],
             "examples": [
-              "Dumbbell lunges left her glutes burning.",
-              "He does dumbbell lunges down the hallway of the gym."
+              "Keep your chest up when you squat.",
+              "My trainer added front squats to my leg day."
             ],
-            "historicalEvolution": "Lunge in the exercise sense comes from fencing, from French allonger, 'to extend' — the long reaching step of a sword thrust; dumbbell itself is an old compound of 'dumb' (silent) and 'bell', from an early silent bell-shaped exercise apparatus."
+            "historicalEvolution": "From Old French esquatir (to crush, flatten); the sense of crouching dates to Middle English, and the exercise name to the twentieth century."
+          },
+          {
+            "term": "dumbbell lunge",
+            "chinese": "哑铃弓步",
+            "ipa": "/ˈdʌmˌbɛl ˈlʌndʒ/",
+            "originalMeaning": "An exercise in which you step forward or back into a deep split stance while holding a dumbbell in each hand; here, the second exercise.",
+            "synonyms": [
+              "weighted lunge"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Walking dumbbell lunges always leave my legs shaking.",
+              "Do three sets of dumbbell lunges, ten on each leg."
+            ],
+            "historicalEvolution": "\"Dumbbell\" first named an eighteenth-century bell-ringing practice device without the clapper, hence \"dumb\"; \"lunge\" comes from fencing, from French allonger (to lengthen)."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/skwɑts wɪð ə ˈkɛtəlˌbɛl ðɛn ˈdʌmˌbɛl ˈlʌndʒɪz/",
-          "fastIpa": "/skwɑts wɪðə ˈkɛɾəlˌbɛl ðɛn ˈdʌmˌbɛl ˈlʌndʒɪz/",
-          "carefulSpeakerGuide": "SQUATS with a KET-tle-bell, then DUMB-bell LUNG-es",
+          "slowIpa": "/ˈskwɑts wɪð ə ˈkɛtl̩bɛl ðɛn ˈdʌmbɛl ˈlʌndʒɪz/",
+          "fastIpa": "/ˈskwɑts wɪðə ˈkɛɾl̩ˌbɛl ðɛn ˈdʌmˌbɛl ˈlʌndʒɪz/",
+          "carefulSpeakerGuide": "SQUATS with a KET-tle-bell / then DUMB-bell LUNG-es",
           "fastSpeechFeatures": [
-            "'with a' links into a single light run, /wɪðə/.",
-            "The /t/ of 'kettlebell' flaps in fluent American speech: /ˈkɛɾəlˌbɛl/."
+            "\"with a\": the article links on as [wɪðə].",
+            "\"kettlebell\": the /t/ before syllabic /l/ flaps to [ɾ], giving [ˈkɛɾl̩ˌbɛl].",
+            "\"dumbbell\": the b in \"dumb\" is silent, so it's [ˈdʌmˌbɛl] with one /b/.",
+            "\"lunges\": [ɪz] ending after /dʒ/."
           ],
-          "intonationAndChunking": "Squats with a kettlebell, / then dumbbell lunges ↘ — two list groups in sequence, a level tone on the first and a closing fall on the second; the focus is the two exercises in order.",
-          "keyDifference": "Careful delivery gives 'with a' two clear words and a crisp /t/ in 'kettlebell'; fluent delivery links 'with a' and flaps the /t/, keeping the exercise names as the beats."
+          "intonationAndChunking": "SQUATS with a KETtlebell ↗ / then DUMBbell LUNGes ↘ — a list contour: rise on the first item, fall on the last.",
+          "keyDifference": "Careful speech says \"ket-tle-bell\" with a clear /t/ and a pause before \"then\"; fluent speech says \"KEDDle-bell\" and runs straight on."
         },
-        "naturalSpeechIpa": "/skwɑts wɪðə ˈkɛɾəlˌbɛl ðɛn ˈdʌmˌbɛl ˈlʌndʒɪz/",
         "grammar": {
-          "structure": "Noun-phrase list fragment: exercise noun phrase 'Squats with a kettlebell' + sequencer 'then' + exercise noun phrase 'dumbbell lunges', with the predicate '(I'm doing)' omitted.",
+          "structure": "Verbless answer: noun phrase \"Squats with a kettlebell\" + sequencing adverb \"then\" + noun phrase \"dumbbell lunges\".",
           "points": [
             {
-              "label": "Fragment list as a routine report",
+              "label": "Noun phrase with a prepositional modifier",
               "excerpt": "Squats with a kettlebell",
-              "explanation": "The understood predicate is 'I'm doing'; the answer lists only the exercises because the question 'What's your routine today?' already fixed the frame."
+              "explanation": "\"With a kettlebell\" tells what equipment is used. The compound \"kettlebell squats\" means the same and is a little more compact."
             },
             {
-              "label": "Instrument phrase with 'with'",
-              "excerpt": "with a kettlebell",
-              "explanation": "'with' plus the implement names the equipment the squats are loaded with, the standard way to specify a loaded variation of a basic movement."
-            },
-            {
-              "label": "Sequence marker 'then'",
-              "excerpt": "then dumbbell lunges",
-              "explanation": "'then' orders the routine: lunges follow squats, so the list is a plan in time, not just a set of items."
+              "label": "Noun as modifier",
+              "excerpt": "dumbbell lunges",
+              "explanation": "\"Dumbbell\" works like an adjective in front of \"lunges\"; only the head noun takes the plural, so not \"dumbbells lunges\"."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a woman in a burgundy workout top holding a kettlebell at chest height at the top of a squat, dumbbells resting on the floor beside her in a bright modern gym, natural window light, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a woman in athletic wear does a goblet squat holding a black kettlebell at her chest, a pair of dumbbells waiting on the floor beside her, medium-wide shot at hip height, natural morning light in a modern gym. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈskwɑts wɪðə ˈkɛɾl̩ˌbɛl ðɛn ˈdʌmˌbɛl ˈlʌndʒɪz/"
       }
     },
     {
       "id": "15",
       "text": "I'm keeping it pretty simple today.",
       "speaker": "女",
-      "ipa": "/aɪm ˈkipɪn ɪt ˈprɪɾi ˈsɪmpəl təˈdeɪ/",
+      "ipa": "/aɪm ˈkipɪnɪʔ ˈprɪɾi ˈsɪmpl̩ təˈdeɪ/",
       "image": "rednote/live-lep008/15.webp",
       "sourcePanels": [
         29
@@ -1092,83 +1088,86 @@
       "analysis": {
         "translation": "我今天就练得简单点。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural, relaxed American speech: 'keep it simple' is a fixed formula, and 'pretty' as an intensifier meaning 'fairly, quite' is characteristic of informal American English, far more common than in British usage.",
+          "status": "shared",
+          "explanation": "Yes — natural, relaxed everyday English; \"keep it simple\" with \"pretty\" as a softener is very common in American speech.",
           "evidence": [
-            "'keep it simple' is a set American phrase for deliberately not complicating something.",
-            "'pretty' before an adjective ('pretty simple', 'pretty good') is a hallmark informal American intensifier."
+            "\"keeping it simple\" is the set phrase for not overcomplicating something.",
+            "\"pretty\" as an adverb meaning \"fairly\" is informal and especially frequent in American conversation.",
+            "The progressive \"I'm keeping\" describes today's choice, not a habit."
           ]
         },
         "terms": [
           {
             "term": "keep it simple",
-            "chinese": "就简单点；不搞复杂",
-            "ipa": "/kip ɪt ˈsɪmpəl/",
-            "originalMeaning": "To deliberately hold something to a plain, uncomplicated form. Here 'it' is her workout: two exercises, no elaborate plan. The formula is often expanded in advice as 'keep it simple' across cooking, design, and training.",
+            "chinese": "简单点；不搞复杂",
+            "ipa": "/ˈkip ɪt ˈsɪmpəl/",
+            "originalMeaning": "To avoid making something complicated; here, she means her workout today has only a few basic exercises.",
             "synonyms": [
               "keep it basic",
-              "not overcomplicate it",
-              "keep things simple"
+              "not overdo it",
+              "keep it low-key"
             ],
             "antonyms": [
-              "make it complicated",
-              "go all out"
+              "go all out",
+              "overcomplicate it"
             ],
             "examples": [
-              "For weeknight dinners, I keep it simple: rice, eggs, greens.",
-              "Keep it simple — three exercises is plenty today."
+              "We're keeping it simple for dinner — just pasta and a salad.",
+              "When you write your résumé, keep it simple and easy to scan."
             ],
-            "historicalEvolution": "Simple comes from Latin simplex, 'single, plain'; the formula 'keep it simple' is a modern American advice idiom, sometimes expanded into the engineering slogan 'keep it simple, stupid'."
+            "historicalEvolution": "An ordinary verb + object + adjective combination; it became a catchphrase partly through the twentieth-century American design and engineering motto \"Keep it simple, stupid\" (KISS)."
           },
           {
-            "term": "pretty",
-            "chinese": "挺；相当（程度副词）",
+            "term": "pretty (adverb)",
+            "chinese": "挺；相当",
             "ipa": "/ˈprɪti/",
-            "originalMeaning": "As an adverb, 'pretty' means fairly or quite — stronger than 'a little', weaker than 'very'. It has nothing to do with beauty in this use, which is the trap for learners who only know the adjective.",
+            "originalMeaning": "Informal adverb meaning \"fairly\" or \"rather\"; here, it softens \"simple\".",
             "synonyms": [
               "fairly",
-              "quite",
-              "rather"
+              "rather",
+              "kind of"
             ],
             "antonyms": [
               "extremely",
-              "barely"
+              "very"
             ],
             "examples": [
-              "The hike was pretty steep near the top.",
-              "I'm pretty sure I locked the door."
+              "The test was pretty easy, honestly.",
+              "It's pretty cold out, so bring a jacket."
             ],
-            "historicalEvolution": "Pretty the adjective comes from Old English prættig, 'crafty, cunning', which softened to 'pleasing'; the degree-adverb use developed later in colloquial English and is now especially American."
+            "historicalEvolution": "The adjective \"pretty\" (Old English prættig, crafty) developed the adverb sense \"fairly\" by the sixteenth century; it is now very common in casual speech."
           }
         ],
         "pronunciation": {
           "slowIpa": "/aɪm ˈkipɪŋ ɪt ˈprɪti ˈsɪmpəl təˈdeɪ/",
-          "fastIpa": "/aɪm ˈkipɪn ɪt ˈprɪɾi ˈsɪmpəl təˈdeɪ/",
-          "carefulSpeakerGuide": "I'm KEEP-ing it PRET-ty SIM-ple to-DAY",
+          "fastIpa": "/aɪm ˈkipɪnɪʔ ˈprɪɾi ˈsɪmpl̩ təˈdeɪ/",
+          "carefulSpeakerGuide": "I'm KEEP-ing it / PRET-ty SIM-ple to-DAY",
           "fastSpeechFeatures": [
-            "The final -ing of 'keeping' surfaces as /-ɪn/ in casual fluent speech.",
-            "The /t/ of 'pretty' flaps between vowels: /ˈprɪɾi/."
+            "\"keeping it\": [ɪn] ending links into \"it\", giving [ˈkipɪnɪt].",
+            "\"it pretty\": the /t/ of \"it\" becomes a glottal stop before /p/.",
+            "\"pretty\": the /t/ flaps, giving [ˈprɪɾi].",
+            "\"simple\": syllabic [l̩], giving [ˈsɪmpl̩]."
           ],
-          "intonationAndChunking": "I'm keeping it / pretty simple today ↘ — two easy groups; the focus is 'pretty simple', the character of the session.",
-          "keyDifference": "Careful delivery keeps a full -ing ending and a crisp /t/ in 'pretty'; fluent delivery relaxes both, letting the sentence sound as unhurried as its meaning."
+          "intonationAndChunking": "I'm keeping it PRETty SIMple ↘ / today. — focus on SIMple; \"today\" trails off low.",
+          "keyDifference": "Careful speech releases every /t/; fluent speech glottalizes \"it\", flaps \"pretty\" to \"priddy\" and says \"keepin'-it\"."
         },
-        "naturalSpeechIpa": "/aɪm ˈkipɪn ɪt ˈprɪɾi ˈsɪmpəl təˈdeɪ/",
         "grammar": {
-          "structure": "Declarative clause in the present continuous: contracted subject + auxiliary 'I'm' + participle 'keeping' + object 'it' + object complement 'pretty simple' + time adverb 'today'.",
+          "structure": "Simple clause: subject \"I\" + \"'m keeping\" (present progressive) + object \"it\" + adjective complement \"pretty simple\" + time adverb \"today\".",
           "points": [
             {
-              "label": "Keep + object + adjective complement",
+              "label": "Verb + object + adjective complement",
               "excerpt": "keeping it pretty simple",
-              "explanation": "'keep' here is causative: she is holding the workout in a simple state by choice. The adjective after the object describes the state she maintains, not the object alone."
+              "explanation": "\"Keep\" takes an object and an adjective describing the state it stays in: keep it simple. The adjective, not an adverb, follows the object."
             },
             {
-              "label": "Referential 'it' for the routine",
-              "excerpt": "it",
-              "explanation": "'it' points back to the routine she just listed; the sentence comments on that plan as a whole rather than on any single exercise."
+              "label": "Present progressive for today's choice",
+              "excerpt": "I'm keeping",
+              "explanation": "The progressive limits the statement to today; \"I keep it pretty simple\" would describe her usual habit."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a woman in a burgundy workout top smiling easily as she describes a light workout day, kettlebell at her feet in a bright modern gym, natural window light, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a relaxed woman in a quiet corner of a gym with just one kettlebell and a pair of dumbbells on a mat, shrugging with an easy smile, medium shot at eye level, soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪm ˈkipɪnɪʔ ˈprɪɾi ˈsɪmpl̩ təˈdeɪ/"
       }
     },
     {
@@ -1184,64 +1183,63 @@
       "analysis": {
         "translation": "不错。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a single-word 'Nice.' is a completely standard American acknowledgment: it approves what was just said and keeps the conversation moving, without committing to anything more specific.",
+          "status": "shared",
+          "explanation": "Yes — a standard casual reaction of approval, natural in American English and elsewhere.",
           "evidence": [
-            "Bare adjective responses like 'Nice.', 'Cool.', and 'Perfect.' are routine in American small talk.",
-            "The falling tone makes it a settled approval rather than the start of a longer comment."
+            "\"Nice\" alone is the usual brief approval of someone's plan or news.",
+            "Americans also say \"Cool\" or \"Sounds good\" in the same slot."
           ]
         },
         "terms": [
           {
-            "term": "nice",
-            "chinese": "不错；很好（简短肯定回应）",
+            "term": "Nice.",
+            "chinese": "不错。",
             "ipa": "/naɪs/",
-            "originalMeaning": "As a one-word reply, a general stamp of approval: the plan sounds good. Its core meaning is pleasant or agreeable; as a response it is deliberately lightweight and noncommittal.",
+            "originalMeaning": "A one-word reply showing approval or mild enthusiasm; here, he approves of her simple plan.",
             "synonyms": [
-              "cool",
-              "great",
-              "sounds good"
+              "Cool.",
+              "Sounds good.",
+              "Good call."
             ],
             "antonyms": [
-              "rough",
-              "too bad"
+              "Yikes."
             ],
             "examples": [
-              "You got the promotion? Nice.",
-              "Two exercises and done by six — nice."
+              "\"I got the job.\" \"Nice! Congrats!\"",
+              "\"I'm done with the dishes.\" \"Nice, thanks.\""
             ],
-            "historicalEvolution": "Nice comes from Old French nice, 'foolish, simple', from Latin nescius, 'not knowing'; the meaning traveled from foolish to delicate to pleasant over centuries — a famous case of a word's sense softening completely."
+            "historicalEvolution": "\"Nice\" originally meant \"foolish\" (from Latin nescius, ignorant) and shifted over centuries to \"pleasant\"; its use as a stand-alone reply of approval is modern informal speech."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/naɪs/",
+          "slowIpa": "/ˈnaɪs/",
           "fastIpa": "/naɪs/",
           "carefulSpeakerGuide": "NICE",
           "fastSpeechFeatures": [
-            "The diphthong /aɪ/ is given its full glide because the single word carries the whole utterance."
+            "\"Nice\": the diphthong [aɪ] is shortened before voiceless /s/."
           ],
-          "intonationAndChunking": "Nice ↘ — one falling beat; the focus is the approval itself.",
-          "keyDifference": "There is almost no difference between careful and fluent delivery of a single stressed word; fluency shows only in the relaxed, final fall."
+          "intonationAndChunking": "NICE. ↘ — a single fall; a rise-fall adds enthusiasm.",
+          "keyDifference": "There's little difference: careful speech may stretch the vowel; fluent speech keeps it short and clipped."
         },
-        "naturalSpeechIpa": "/naɪs/",
         "grammar": {
-          "structure": "One-word elliptical response: adjective 'Nice' standing for the full clause '(That's) nice'.",
+          "structure": "One-word response: adjective \"Nice\" used as an exclamation, standing for \"That's nice\".",
           "points": [
             {
-              "label": "Bare adjective as a complete response",
-              "excerpt": "Nice",
-              "explanation": "The subject and verb are omitted because the evaluated thing — her simple routine — is the live topic; the adjective alone performs the whole speech act of approving."
+              "label": "Ellipsis of the subject and verb",
+              "excerpt": "Nice.",
+              "explanation": "\"That's\" is dropped; the bare adjective works as a reaction to what was just said."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a man in a gray T-shirt nodding with a small approving smile in a bright modern gym, natural window light, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a man in a gym gives a woman friend an approving nod and a small thumbs-up as she describes her plan, medium two-shot at eye level, natural daylight, equipment blurred behind. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/naɪs/"
       }
     },
     {
       "id": "17",
       "text": "Are you doing any cardio after that?",
       "speaker": "男",
-      "ipa": "/ɑr jə ˈduɪn ˈɛni ˈkɑrdioʊ ˈæftɚ ðæt/",
+      "ipa": "/ɚjə ˈduɪn ɛni ˈkɑrdioʊ ˈæftɚ ðæʔ/",
       "image": "rednote/live-lep008/17.webp",
       "sourcePanels": [
         32
@@ -1250,11 +1248,12 @@
       "analysis": {
         "translation": "那之后你还做有氧吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American gym speech: 'cardio' is the universal clipped noun for cardiovascular exercise, 'do cardio' is its fixed verb pairing, and 'after that' ties the question to the routine she just described.",
+          "status": "shared",
+          "explanation": "Yes — natural everyday gym talk; \"cardio\" is the normal casual word for aerobic exercise in American English and elsewhere.",
           "evidence": [
-            "Americans 'do cardio' the way they 'do legs' — 'do' plus the activity noun is the default frame.",
-            "'any' in a yes/no question about plans is standard American usage, expecting an open answer rather than pressing for yes."
+            "\"cardio\" is the clipped form of \"cardiovascular exercise\"; \"aerobic exercise\" sounds technical in conversation.",
+            "\"any cardio\" uses \"any\" in a question for an unspecified amount.",
+            "The progressive \"Are you doing\" asks about a plan for later today."
           ]
         },
         "terms": [
@@ -1262,62 +1261,79 @@
             "term": "cardio",
             "chinese": "有氧运动",
             "ipa": "/ˈkɑrdioʊ/",
-            "originalMeaning": "Exercise that raises the heart rate for a sustained period — cycling, running, rowing, the elliptical. It is a clipping of 'cardiovascular exercise' and functions as an uncountable activity noun in gym speech.",
+            "originalMeaning": "Exercise that raises your heart rate for a sustained period, like running or cycling; here, he asks whether she will add some after lifting.",
             "synonyms": [
               "aerobic exercise",
-              "conditioning work"
+              "conditioning"
             ],
             "antonyms": [
-              "lifting",
-              "strength training"
+              "strength training",
+              "lifting"
             ],
             "examples": [
-              "I do twenty minutes of cardio after lifting.",
-              "He hates cardio but loves the bike."
+              "I do thirty minutes of cardio three times a week.",
+              "The treadmills are always packed with people doing cardio in January."
             ],
-            "historicalEvolution": "Cardio is clipped from cardiovascular, built on Greek kardia, 'heart'; the short form spread through gym and fitness-media usage in the late twentieth century."
+            "historicalEvolution": "A clipping of \"cardiovascular\" (from Greek kardia, heart), common in American fitness language since the 1980s."
+          },
+          {
+            "term": "after that",
+            "chinese": "那之后",
+            "ipa": "/ˈæftɚ ˌðæt/",
+            "originalMeaning": "Following the thing just mentioned; here, after her squats and lunges.",
+            "synonyms": [
+              "afterward",
+              "then",
+              "next"
+            ],
+            "antonyms": [
+              "before that",
+              "first"
+            ],
+            "examples": [
+              "We grabbed lunch, and after that we went to the beach.",
+              "Finish the report first; after that, you can head home."
+            ],
+            "historicalEvolution": "A plain combination of \"after\" and the demonstrative \"that\", in use since Old English times."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ɑr ju ˈduɪŋ ˈɛni ˈkɑrdioʊ ˈæftɚ ðæt/",
-          "fastIpa": "/ɑr jə ˈduɪn ˈɛni ˈkɑrdioʊ ˈæftɚ ðæt/",
-          "carefulSpeakerGuide": "are you DO-ing AN-y CAR-di-o AF-ter that",
+          "fastIpa": "/ɚjə ˈduɪn ɛni ˈkɑrdioʊ ˈæftɚ ðæʔ/",
+          "carefulSpeakerGuide": "are you DO-ing any CAR-di-o / AF-ter that",
           "fastSpeechFeatures": [
-            "'you' reduces to /jə/ and 'doing' relaxes its ending to /ˈduɪn/ in fluent speech.",
-            "The final /t/ of 'that' is unreleased at the end of the question."
+            "\"Are you\": reduced to [ɚjə].",
+            "\"doing\": [ɪn] ending, giving [ˈduɪn].",
+            "\"after\": rhotic [ɚ] in the second syllable.",
+            "\"that\": final /t/ often a glottal stop at the end of the question."
           ],
-          "intonationAndChunking": "Are you doing any cardio / after that ↗ — the question rises at the end; the focus is 'cardio', the possible addition to her plan.",
-          "keyDifference": "Careful delivery keeps 'doing' with a full -ing and a full 'you'; fluent delivery reduces both while 'cardio' keeps its stress."
+          "intonationAndChunking": "Are you doing any CARdio ↗ / after that? — yes/no rise centered on CARdio; \"after that\" stays in the rising tail.",
+          "keyDifference": "Careful speech gives \"are you\" and \"doing\" full forms; fluent speech says \"erya DOOin' any CARdio\"."
         },
-        "naturalSpeechIpa": "/ɑr jə ˈduɪn ˈɛni ˈkɑrdioʊ ˈæftɚ ðæt/",
         "grammar": {
-          "structure": "Interrogative clause in the present continuous: inverted auxiliary 'Are' + subject 'you' + participle 'doing' + object phrase 'any cardio' + time phrase 'after that'.",
+          "structure": "Yes/no question: auxiliary \"Are\" + subject \"you\" + \"doing\" + object \"any cardio\" + time adverbial \"after that\".",
           "points": [
             {
-              "label": "Present continuous for the plan ahead",
-              "excerpt": "Are you doing",
-              "explanation": "The continuous asks about the arrangement for later in this same session — not whether she is on the bike at this moment."
+              "label": "Present progressive for a future plan",
+              "excerpt": "Are you doing any cardio",
+              "explanation": "The present progressive asks about something arranged for later today. \"Will you do\" sounds more like asking for a decision or a favor."
             },
             {
-              "label": "'any' in a neutral question",
+              "label": "Any in questions",
               "excerpt": "any cardio",
-              "explanation": "'any' leaves the amount open — some cardio or none — where 'some cardio' would lean toward expecting yes."
-            },
-            {
-              "label": "Anaphoric time phrase",
-              "excerpt": "after that",
-              "explanation": "'that' points back to the routine she just listed, so 'after that' means after the squats and lunges, with no need to repeat them."
+              "explanation": "\"Any\" with an uncountable noun asks whether there is some amount at all; \"some cardio\" would suggest he expects a yes."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a man in a gray T-shirt asking a follow-up question, stationary bikes visible in the background in a bright modern gym, natural window light, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a man gestures toward a row of treadmills and stationary bikes while asking a woman friend a question, both standing near the cardio area of a bright gym, medium-wide shot, natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɚjə ˈduɪn ɛni ˈkɑrdioʊ ˈæftɚ ðæʔ/"
       }
     },
     {
       "id": "18",
       "text": "Twenty minutes on the bike, then stretching.",
       "speaker": "女",
-      "ipa": "/ˈtwɛni ˈmɪnɪts ɑn ðə baɪk ðɛn ˈstrɛtʃɪŋ/",
+      "ipa": "/ˈtwɛni ˈmɪnəts ɑn ðə ˈbaɪk ðɛn ˈstrɛtʃɪn/",
       "image": "rednote/live-lep008/18.webp",
       "sourcePanels": [
         33,
@@ -1325,143 +1341,157 @@
       ],
       "focus": "on the bike",
       "analysis": {
-        "translation": "骑车二十分钟，然后拉伸。",
+        "translation": "骑二十分钟单车，然后拉伸。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American gym shorthand: in a gym, 'the bike' unambiguously means the stationary exercise bike, and 'twenty minutes on the bike' is the standard way to state a cardio dose — time plus 'on' plus the machine.",
+          "status": "shared",
+          "explanation": "Yes — a natural clipped answer; \"on the bike\" for a stationary bike at the gym is ordinary usage in the US and elsewhere.",
           "evidence": [
-            "Americans measure machine cardio in minutes 'on' the device: 'on the bike', 'on the treadmill', 'on the rower'.",
-            "The list fragment mirrors the structure of her earlier routine answer, keeping the exchange brisk."
+            "\"on the bike\" in a gym context means on the exercise bike; \"the\" refers to the gym's bikes, not a road bike.",
+            "\"Twenty minutes on the bike\" uses duration + place, a common way to describe cardio.",
+            "\"then stretching\" adds the next activity as a gerund, matching the verbless style of the answer."
           ]
         },
         "terms": [
           {
             "term": "on the bike",
-            "chinese": "骑（健身）车；在健身车上",
-            "ipa": "/ɑn ðə baɪk/",
-            "originalMeaning": "Spending time on the stationary exercise bike. The preposition 'on' treats the machine as the platform you sit and work on; 'the' works because the gym's bikes are the known, shared equipment in the scene.",
+            "chinese": "骑动感单车；骑健身车",
+            "ipa": "/ɑn ðə ˈbaɪk/",
+            "originalMeaning": "In a gym, riding a stationary exercise bike; here, her cardio plan.",
             "synonyms": [
               "on the stationary bike",
-              "cycling (indoors)"
+              "cycling"
             ],
-            "antonyms": [
-              "on the treadmill",
-              "on the rower"
-            ],
+            "antonyms": [],
             "examples": [
-              "He warms up with ten minutes on the bike.",
-              "On the bike, she keeps her heart rate around 130."
+              "I warm up with ten minutes on the bike before I lift.",
+              "My knee hurts when I run, so I do my cardio on the bike."
             ],
-            "historicalEvolution": "Bike is a shortening of bicycle, from Latin bi- 'two' and Greek kyklos, 'wheel'; the machine sense is a twentieth-century gym extension of the vehicle word."
+            "historicalEvolution": "\"Bike\" is a late-nineteenth-century clipping of \"bicycle\"; the gym sense comes from stationary exercise bikes, common since the mid-twentieth century."
+          },
+          {
+            "term": "stretching",
+            "chinese": "拉伸",
+            "ipa": "/ˈstrɛtʃɪŋ/",
+            "originalMeaning": "Lengthening your muscles through slow, held movements to improve flexibility and recovery; here, what she plans to do last.",
+            "synonyms": [
+              "flexibility work",
+              "mobility work",
+              "cooldown"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A few minutes of stretching after a run helps with soreness.",
+              "She does yoga-style stretching every night before bed."
+            ],
+            "historicalEvolution": "From Old English streccan (to extend); the exercise sense of \"stretching\" became common in the twentieth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈtwɛnti ˈmɪnɪts ɑn ðə baɪk ðɛn ˈstrɛtʃɪŋ/",
-          "fastIpa": "/ˈtwɛni ˈmɪnɪts ɑn ðə baɪk ðɛn ˈstrɛtʃɪŋ/",
-          "carefulSpeakerGuide": "TWEN-ty MIN-utes on the BIKE, then STRETCH-ing",
+          "slowIpa": "/ˈtwɛnti ˈmɪnɪts ɑn ðə ˈbaɪk ðɛn ˈstrɛtʃɪŋ/",
+          "fastIpa": "/ˈtwɛni ˈmɪnəts ɑn ðə ˈbaɪk ðɛn ˈstrɛtʃɪn/",
+          "carefulSpeakerGuide": "TWEN-ty MIN-utes on the BIKE / then STRETCH-ing",
           "fastSpeechFeatures": [
-            "The /t/ of 'twenty' is dropped in normal American speech: /ˈtwɛni/.",
-            "'on the' runs as a light unstressed bridge between 'minutes' and the stressed 'bike'."
+            "\"Twenty\": the /t/ after /n/ is often dropped in American speech, giving [ˈtwɛni].",
+            "\"minutes\": unstressed vowel reduces, giving [ˈmɪnəts].",
+            "\"stretching\": [ɪn] ending is common, giving [ˈstrɛtʃɪn]."
           ],
-          "intonationAndChunking": "Twenty minutes on the bike, / then stretching ↘ — two list groups, the second closing the plan; the focus is the bike time, the answer to his question.",
-          "keyDifference": "Careful delivery pronounces 'twenty' with its /t/; fluent delivery drops it, the classic American reduction, while the numbers stay clear."
+          "intonationAndChunking": "TWENty minutes on the BIKE ↗ / then STRETCHing ↘ — list-like rise then fall; focus on BIKE and STRETCH.",
+          "keyDifference": "Careful speech says \"twen-ty\" with a clear /t/; fluent American speech says \"twenny MINits on the BIKE\"."
         },
-        "naturalSpeechIpa": "/ˈtwɛni ˈmɪnɪts ɑn ðə baɪk ðɛn ˈstrɛtʃɪŋ/",
         "grammar": {
-          "structure": "Noun-phrase list fragment: duration phrase 'Twenty minutes on the bike' + sequencer 'then' + activity noun 'stretching', with the predicate '(I'll do)' omitted.",
+          "structure": "Verbless answer: noun phrase \"Twenty minutes\" + locative phrase \"on the bike\" + sequencing adverb \"then\" + gerund \"stretching\".",
           "points": [
             {
-              "label": "Duration before the activity phrase",
+              "label": "Ellipsis in an answer",
               "excerpt": "Twenty minutes on the bike",
-              "explanation": "The time phrase comes first because the quantity is the news: the answer to 'any cardio?' is measured in minutes, then located on the machine."
+              "explanation": "The full sentence would be \"I'm doing twenty minutes on the bike\"; in a quick answer only the content is said."
             },
             {
-              "label": "Gerund as a listed activity",
-              "excerpt": "stretching",
-              "explanation": "'stretching' is a gerund naming the activity itself, parallel to the bike phrase — both are items in the same plan list."
+              "label": "Gerund as a noun",
+              "excerpt": "then stretching",
+              "explanation": "\"Stretching\" names the activity as a noun, parallel to \"twenty minutes on the bike\"; \"then I'll stretch\" would be the full-clause version."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a woman in a burgundy workout top describing her cool-down plan, a row of stationary bikes behind her in a bright modern gym, natural window light, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a woman pedaling on a stationary bike in a bright gym, a yoga mat laid out on the floor nearby for stretching afterward, medium-wide shot from the side, natural daylight through large windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtwɛni ˈmɪnəts ɑn ðə ˈbaɪk ðɛn ˈstrɛtʃɪn/"
       }
     },
     {
       "id": "19",
       "text": "You're actually going to stretch today?",
       "speaker": "男",
-      "ipa": "/jɚ ˈæktʃəli ɡənə strɛtʃ təˈdeɪ/",
+      "ipa": "/jɚ ˈæktʃəli ɡənə ˈstrɛtʃ təˈdeɪ/",
       "image": "rednote/live-lep008/19.webp",
       "sourcePanels": [
         37
       ],
       "focus": "actually",
       "analysis": {
-        "translation": "你今天居然真的会拉伸？",
+        "translation": "你今天还真打算拉伸啊？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is classic friendly American teasing: the sentence keeps statement word order and lets the rising intonation make it a question, while 'actually' carries the mock disbelief — he knows she normally skips stretching.",
+          "status": "shared",
+          "explanation": "Yes — natural teasing in casual American speech; a statement said as a question with \"actually\" signals friendly surprise.",
           "evidence": [
-            "Declarative questions ('You're coming?') are a routine American way to react to surprising news.",
-            "'actually' here does not correct a fact; it spotlights the gap between her plan and her known habit."
+            "\"actually\" here signals surprise that something will really happen, implying she usually skips it.",
+            "Declarative word order (\"You're actually going to\") with a rising tone is a common way to show disbelief.",
+            "\"going to\" is pronounced \"gonna\" in fluent speech."
           ]
         },
         "terms": [
           {
-            "term": "actually",
-            "chinese": "居然；真的（表示意外、调侃）",
+            "term": "actually (surprise)",
+            "chinese": "真的；居然",
             "ipa": "/ˈæktʃuəli/",
-            "originalMeaning": "In this teasing use, 'actually' flags something as contrary to expectation: she, of all people, is going to stretch. Its basic sense is 'in fact, really', and the surprise reading comes from contrasting the fact with what everyone assumed.",
+            "originalMeaning": "In fact, really; used to express surprise that something is true or will happen. Here, he teases her because she usually skips stretching.",
             "synonyms": [
               "really",
-              "seriously",
-              "for once"
+              "for real"
             ],
-            "antonyms": [
-              "as usual",
-              "predictably"
-            ],
+            "antonyms": [],
             "examples": [
-              "You're actually cooking tonight? That is new.",
-              "He actually finished his homework before dinner."
+              "Wait, you actually finished the whole book?",
+              "He actually showed up on time for once."
             ],
-            "historicalEvolution": "Actually derives from 'actual', from Late Latin actualis, 'active, pertaining to action', from actus, 'a doing'; the surprise-marking discourse use is a modern conversational development."
+            "historicalEvolution": "From \"actual\" (Latin actualis, active, practical) + -ly; the surprise sense grew in modern conversational English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/jɚ ˈæktʃuəli ˈɡoʊɪŋ tə strɛtʃ təˈdeɪ/",
-          "fastIpa": "/jɚ ˈæktʃəli ɡənə strɛtʃ təˈdeɪ/",
-          "carefulSpeakerGuide": "you're AC-tu-al-ly GO-ing to STRETCH to-DAY",
+          "slowIpa": "/jʊr ˈæktʃuəli ˈɡoʊɪŋ tu ˈstrɛtʃ təˈdeɪ/",
+          "fastIpa": "/jɚ ˈæktʃəli ɡənə ˈstrɛtʃ təˈdeɪ/",
+          "carefulSpeakerGuide": "you're AC-tu-al-ly GO-ing to / STRETCH to-DAY",
           "fastSpeechFeatures": [
-            "'going to' reduces to the classic /ɡənə/ in fluent speech.",
-            "'actually' compresses from four syllables to three: /ˈæktʃəli/."
+            "\"You're\": weak form [jɚ].",
+            "\"actually\": the [u] drops, giving three syllables [ˈæktʃəli].",
+            "\"going to\": reduces to \"gonna\" [ɡənə] before a verb."
           ],
-          "intonationAndChunking": "You're actually going to stretch / today ↗ — the rise runs through the whole sentence, turning a statement into a teasing question; the focus is 'actually' and 'stretch'.",
-          "keyDifference": "Careful delivery says 'going to' in full with four-syllable 'actually'; fluent delivery swaps in /ɡənə/ and compresses 'actually', sharpening the playful tone."
+          "intonationAndChunking": "You're ACtually going to STRETCH today? ↗ — high stress on ACtually, a final rise for disbelief.",
+          "keyDifference": "Careful speech says \"going to\" in full and \"ac-tu-al-ly\" in four syllables; fluent speech says \"yer ACKshly gonna STRETCH\"."
         },
-        "naturalSpeechIpa": "/jɚ ˈæktʃəli ɡənə strɛtʃ təˈdeɪ/",
         "grammar": {
-          "structure": "Declarative question: subject 'You' + contracted verb ''re' + adverb 'actually' + 'going to' + verb 'stretch' + time adverb 'today', with interrogative force carried by intonation alone.",
+          "structure": "Declarative question: subject \"You\" + \"'re going to stretch\" + adverb \"actually\" + time adverb \"today\", spoken with a rise.",
           "points": [
             {
-              "label": "Statement word order as a question",
-              "excerpt": "You're actually going to stretch today",
-              "explanation": "Nothing is inverted and no question word appears; the rising tune does the questioning, and the form itself echoes her statement back at her — the grammar of disbelief."
+              "label": "Declarative question",
+              "excerpt": "You're actually going to stretch today?",
+              "explanation": "Statement word order with rising intonation turns it into a question that shows surprise or checks something unexpected. \"Are you going to stretch today?\" would be a neutral request for information."
             },
             {
-              "label": "'going to' for a stated intention",
+              "label": "Be going to future",
               "excerpt": "going to stretch",
-              "explanation": "'going to' presents the stretching as her announced plan, which is exactly what he is expressing surprise at; 'will' would sound like a neutral prediction instead."
+              "explanation": "\"Be going to\" refers to her stated plan; \"will stretch\" would sound more like a prediction or promise."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a man in a gray T-shirt grinning in mock disbelief at a woman in a burgundy workout top, eyebrows raised in a bright modern gym, natural window light, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a man raises his eyebrows with a teasing grin at a woman friend in a gym, who laughs and rolls her eyes, medium two-shot at eye level, warm natural light, a stretching area with mats in the background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jɚ ˈæktʃəli ɡənə ˈstrɛtʃ təˈdeɪ/"
       }
     },
     {
       "id": "20",
       "text": "Okay, okay.",
       "speaker": "女",
-      "ipa": "/oʊˈkeɪ oʊˈkeɪ/",
+      "ipa": "/oʊˈkeɪjoʊˈkeɪ/",
       "image": "rednote/live-lep008/20.webp",
       "sourcePanels": [
         39
@@ -1470,65 +1500,61 @@
       "analysis": {
         "translation": "好啦好啦。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — doubling 'okay' is a fixed American conversational move: it concedes the teasing point with good humor, roughly 'fine, fine, you got me', and the repetition, not the word itself, does the work.",
+          "status": "shared",
+          "explanation": "Yes — natural; repeating \"okay\" to concede a teasing point is common in casual speech. \"Okay\" is American in origin but now used everywhere.",
           "evidence": [
-            "Repeated response words ('okay, okay', 'fine, fine', 'I know, I know') are a standard American pattern for playful surrender.",
-            "The tone is amused, not annoyed — the doubling signals she accepts the joke about her stretching habit."
+            "Saying \"okay\" twice signals giving in or brushing off teasing, roughly \"fine, fine\".",
+            "\"OK\" began in 1830s American slang and is now international."
           ]
         },
         "terms": [
           {
-            "term": "okay",
-            "chinese": "好啦；行了行了（重复使用=认了、别说了）",
-            "ipa": "/oʊˈkeɪ/",
-            "originalMeaning": "Literally agreement or acknowledgment. Said twice with a smile, it becomes a concession formula: 'you are right, stop teasing'. The single word accepts information; the doubled word accepts the joke at her expense.",
+            "term": "okay, okay",
+            "chinese": "好啦好啦",
+            "ipa": "/oʊˈkeɪ oʊˈkeɪ/",
+            "originalMeaning": "Repeated \"okay\" used to concede a point, calm someone down, or get them to stop pushing; here, she admits his teasing is fair.",
             "synonyms": [
               "all right, all right",
               "fine, fine",
-              "you got me"
+              "point taken"
             ],
-            "antonyms": [
-              "no way",
-              "absolutely not"
-            ],
+            "antonyms": [],
             "examples": [
-              "Okay, okay, I will call him tonight.",
-              "Okay, okay — you were right about the shortcut."
+              "Okay, okay, I'll take out the trash — you don't have to keep asking.",
+              "Okay, okay, you were right about the restaurant."
             ],
-            "historicalEvolution": "Okay is famously of uncertain origin; the leading account traces it to the 1839 Boston abbreviation fad spelling 'oll korrect' as O.K., after which it spread worldwide as the universal agreement word."
+            "historicalEvolution": "\"OK\" began in 1839 Boston newspapers as a joke abbreviation of \"oll korrect\"; the repeated conceding form is ordinary modern speech."
           }
         ],
         "pronunciation": {
           "slowIpa": "/oʊˈkeɪ oʊˈkeɪ/",
-          "fastIpa": "/oʊˈkeɪ oʊˈkeɪ/",
-          "carefulSpeakerGuide": "o-KAY, o-KAY",
+          "fastIpa": "/oʊˈkeɪjoʊˈkeɪ/",
+          "carefulSpeakerGuide": "o-KAY / o-KAY",
           "fastSpeechFeatures": [
-            "The second 'okay' is typically a touch lower and quieter than the first, a wind-down contour.",
-            "A micro-pause between the two copies separates concession from echo."
+            "\"okay, okay\": a [j] glide links the end of the first \"okay\" to the start of the second, giving [oʊˈkeɪjoʊˈkeɪ]."
           ],
-          "intonationAndChunking": "Okay, / okay ↘ — two short falling beats; the focus is the concession itself.",
-          "keyDifference": "Careful and fluent forms match segmentally; what fluency adds is the relaxed two-beat rhythm that marks the phrase as a formula, not two separate answers."
+          "intonationAndChunking": "oKAY ↘ / oKAY ↘ — two falls, often the second lower, signaling giving in.",
+          "keyDifference": "Careful speech separates the two words; fluent speech runs them together with a glide and a quick laugh-like rhythm."
         },
-        "naturalSpeechIpa": "/oʊˈkeɪ oʊˈkeɪ/",
         "grammar": {
-          "structure": "Doubled discourse marker: the response word 'Okay' repeated, functioning as a complete turn with no clause structure.",
+          "structure": "Repeated discourse marker: \"Okay\" + \"okay\", with no clause.",
           "points": [
             {
-              "label": "Repetition as a concession formula",
-              "excerpt": "Okay, okay",
-              "explanation": "Repeating a response word upgrades it: the first 'okay' acknowledges his tease, the second closes the topic — together they perform amused surrender, which a single 'okay' would not convey."
+              "label": "Repetition for emphasis",
+              "excerpt": "Okay, okay.",
+              "explanation": "Repeating the response word turns simple agreement into a concession, roughly \"Fine, you've made your point.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a woman in a burgundy workout top laughing with both hands raised in playful surrender in a bright modern gym, natural window light, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a woman in a gym holds up both palms with a sheepish laugh, conceding to a grinning male friend, medium two-shot at eye level, soft natural light, a stationary bike behind them. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊˈkeɪjoʊˈkeɪ/"
       }
     },
     {
       "id": "21",
       "text": "Remind me before I leave.",
       "speaker": "女",
-      "ipa": "/rɪˈmaɪn mi bɪˈfɔr aɪ liv/",
+      "ipa": "/rɪˈmaɪn mi bəˈfɔraɪ ˈliv/",
       "image": "rednote/live-lep008/21.webp",
       "sourcePanels": [
         41
@@ -1537,70 +1563,69 @@
       "analysis": {
         "translation": "我走之前提醒我一下。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Remind me' plus a time clause is the standard American way to delegate a memory task, and it is the correct verb choice: English 'remind' takes the person who must remember as its object, where Chinese learners often reach for 'remember me', which would mean something entirely different.",
+          "status": "shared",
+          "explanation": "Yes — a natural, friendly request; the object of the reminder (to stretch) is understood from context, which is normal in speech.",
           "evidence": [
-            "'Remind me to...' and 'Remind me before...' are the fixed American request frames.",
-            "'remember' is what the reminder makes her do; 'remind' is what she asks him to do — the contrast is a classic learner trap."
+            "\"Remind me\" can stand without \"to stretch\" when the topic is clear.",
+            "\"before I leave\" uses the present tense for a future event, which is required in English time clauses.",
+            "A bare imperative between friends is polite enough; \"Can you remind me\" would be slightly softer."
           ]
         },
         "terms": [
           {
-            "term": "remind",
-            "chinese": "提醒（某人）",
+            "term": "remind someone (to do something)",
+            "chinese": "提醒某人（做某事）",
             "ipa": "/rɪˈmaɪnd/",
-            "originalMeaning": "To cause someone to remember something, or to prompt them at the right moment. The pattern is remind + person + (to do / before / about): the person reminded is the object, and the thing remembered follows. She is outsourcing the remembering to him.",
+            "originalMeaning": "To help someone remember something they need to do; here, she asks him to make sure she stretches before she goes.",
             "synonyms": [
-              "prompt",
-              "give me a heads-up",
-              "nudge me"
+              "give someone a heads-up",
+              "jog someone's memory",
+              "nudge"
             ],
-            "antonyms": [
-              "let me forget",
-              "distract"
-            ],
+            "antonyms": [],
             "examples": [
-              "Remind me to lock up when we leave.",
-              "This song reminds me of summer camp."
+              "Can you remind me to call my mom tonight?",
+              "My phone reminds me to drink water every hour."
             ],
-            "historicalEvolution": "Remind is re- 'again' plus 'mind': literally to bring back to mind. The word 'mind' itself descends from Old English gemynd, 'memory, thought'."
+            "historicalEvolution": "Formed in the seventeenth century from re- + \"mind\" (to bring to mind); the \"remind someone to do\" pattern followed."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/rɪˈmaɪnd mi bɪˈfɔr aɪ liv/",
-          "fastIpa": "/rɪˈmaɪn mi bɪˈfɔr aɪ liv/",
-          "carefulSpeakerGuide": "re-MIND me be-FORE I LEAVE",
+          "slowIpa": "/rɪˈmaɪnd mi bɪˈfɔr aɪ ˈliv/",
+          "fastIpa": "/rɪˈmaɪn mi bəˈfɔraɪ ˈliv/",
+          "carefulSpeakerGuide": "re-MIND me / be-FORE I LEAVE",
           "fastSpeechFeatures": [
-            "The final /d/ of 'remind' is unreleased or dropped before the /m/ of 'me' in fluent speech: /rɪˈmaɪn mi/.",
-            "'before' keeps its stress on the second syllable, anchoring the deadline."
+            "\"remind me\": the /d/ drops between /n/ and /m/, giving [rɪˈmaɪn mi].",
+            "\"before I\": the /r/ links into \"I\", giving [bəˈfɔraɪ].",
+            "\"before\": the first vowel reduces to [ə]."
           ],
-          "intonationAndChunking": "Remind me / before I leave ↘ — the request falls with the weight of an instruction; the focus is 'before I leave', the deadline.",
-          "keyDifference": "Careful delivery releases the /d/ of 'remind'; fluent delivery swallows it into 'me', and the request runs in one smooth gesture."
+          "intonationAndChunking": "reMIND me ↘ / before I LEAVE ↘ — two chunks; the main focus is on LEAVE.",
+          "keyDifference": "Careful speech releases the /d/ in \"remind\"; fluent speech drops it and links \"before-I\" into one unit."
         },
-        "naturalSpeechIpa": "/rɪˈmaɪn mi bɪˈfɔr aɪ liv/",
         "grammar": {
-          "structure": "Imperative clause: verb 'Remind' + object 'me' + subordinate time clause 'before I leave'.",
+          "structure": "Imperative main clause \"Remind me\" + adverbial time clause \"before I leave\".",
           "points": [
             {
-              "label": "Imperative with a personal object",
+              "label": "Imperative",
               "excerpt": "Remind me",
-              "explanation": "The imperative drops its subject 'you' and puts the beneficiary 'me' right after the verb — the remind + person frame that this verb requires."
+              "explanation": "The base form with no subject makes a request; between friends it sounds casual, not bossy."
             },
             {
-              "label": "Time clause with 'before'",
+              "label": "Present simple in a time clause",
               "excerpt": "before I leave",
-              "explanation": "'before' plus a present-tense clause sets the deadline: the reminding must happen at some point prior to her leaving, and the present 'leave' is used even though the leaving is future."
+              "explanation": "After \"before\", \"when\" or \"after\", English uses the present for a future event; \"before I will leave\" is wrong."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a woman in a burgundy workout top pointing a finger as she asks a man in a gray T-shirt to remind her later, gym bags nearby in a bright modern gym, natural window light, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a woman in a gym taps her temple and points at a male friend as she asks him to remind her of something, her gym bag over one shoulder, medium two-shot at eye level, natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rɪˈmaɪn mi bəˈfɔraɪ ˈliv/"
       }
     },
     {
       "id": "22",
       "text": "I always forget.",
       "speaker": "女",
-      "ipa": "/aɪ ˈɔlweɪz fɚˈɡɛt/",
+      "ipa": "/aɪ ˈɔlwɪz fɚˈɡɛʔ/",
       "image": "rednote/live-lep008/22.webp",
       "sourcePanels": [
         42
@@ -1609,323 +1634,303 @@
       "analysis": {
         "translation": "我老是忘。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — completely natural American self-deprecation: 'always' with the simple present states a personal habit, and exaggerating it to 'always' is the normal spoken way to admit a recurring weakness.",
+          "status": "shared",
+          "explanation": "Yes — natural everyday English; \"forget\" with no object, when the thing forgotten is clear, is normal everywhere.",
           "evidence": [
-            "Frequency adverbs like 'always' sit before the main verb in the standard American pattern 'I always forget'.",
-            "Americans routinely overstate habits with 'always' and 'never' in casual confession; no listener takes the 100 percent literally."
+            "\"forget\" without an object means \"forget to do it\", referring back to stretching.",
+            "\"always\" with the present simple describes a habit, often a mildly self-critical one."
           ]
         },
         "terms": [
           {
-            "term": "forget",
-            "chinese": "忘记；忘做（某事）",
-            "ipa": "/fɚˈɡɛt/",
-            "originalMeaning": "To fail to remember, or to fail to do something intended. Here it means she reliably fails to stretch because it slips her mind — forgetting an intention, not forgetting a fact, which is the sense that takes 'forget to do' in fuller sentences.",
+            "term": "always forget",
+            "chinese": "老是忘",
+            "ipa": "/ˈɔlweɪz fɚˈɡɛt/",
+            "originalMeaning": "To regularly fail to remember something; here, she admits she habitually forgets to stretch.",
             "synonyms": [
-              "blank on",
-              "let it slip my mind",
-              "forget to do"
+              "never remember",
+              "keep forgetting"
             ],
             "antonyms": [
-              "remember",
-              "keep in mind"
+              "always remember",
+              "never forget"
             ],
             "examples": [
-              "I always forget his name at parties.",
-              "She forgot to water the plants again."
+              "I always forget where I parked at the mall.",
+              "She always forgets her password, so she writes it down."
             ],
-            "historicalEvolution": "Forget comes from Old English forgietan, 'to lose one's grip on' — for- 'away' plus a root meaning 'to grasp'; the mind's grip slipping is the word's original image."
+            "historicalEvolution": "\"Forget\" goes back to Old English forgietan; \"always\" + present simple for habits is long-standing English usage."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ ˈɔlˌweɪz fɚˈɡɛt/",
-          "fastIpa": "/aɪ ˈɔlweɪz fɚˈɡɛt/",
+          "slowIpa": "/aɪ ˈɔlweɪz fɚˈɡɛt/",
+          "fastIpa": "/aɪ ˈɔlwɪz fɚˈɡɛʔ/",
           "carefulSpeakerGuide": "I AL-ways for-GET",
           "fastSpeechFeatures": [
-            "The r-colored vowel in 'forget' /fɚˈɡɛt/ is the General American rhotic schwa.",
-            "Stress builds through the sentence and lands on '-get', the confession's payload."
+            "\"always\": the second syllable often reduces to [wɪz]; many Americans say [ˈɑl-] for the first.",
+            "\"forget\": first syllable reduced to [fɚ]; the final /t/ is often a glottal stop."
           ],
-          "intonationAndChunking": "I always forget ↘ — one group with a rueful fall; the focus is 'always', the scale of the habit.",
-          "keyDifference": "Careful delivery gives 'always' a slight secondary stress; fluent delivery smooths it into a single rising run into 'forget'."
+          "intonationAndChunking": "I ALways forGET. ↘ — stress on AL and GET; the fall on GET carries a self-mocking tone.",
+          "keyDifference": "Careful speech says \"al-ways\" with a full [eɪ] and a released /t/; fluent speech says \"I ALwiz fer-GEH'\"."
         },
-        "naturalSpeechIpa": "/aɪ ˈɔlweɪz fɚˈɡɛt/",
         "grammar": {
-          "structure": "Declarative clause in the simple present: subject 'I' + frequency adverb 'always' + verb 'forget'.",
+          "structure": "Simple clause: subject \"I\" + frequency adverb \"always\" + intransitive verb \"forget\".",
           "points": [
             {
-              "label": "Frequency adverb in mid position",
+              "label": "Present simple for habit",
               "excerpt": "always forget",
-              "explanation": "'always' sits between the subject and the verb, the fixed slot for frequency adverbs, and with the simple present it turns one failure into a stated habit."
+              "explanation": "The present simple with \"always\" states a habit. The adverb goes before the main verb, not after it."
             },
             {
-              "label": "Simple present for a personal habit",
+              "label": "Omitted object",
               "excerpt": "forget",
-              "explanation": "The simple present presents the forgetting as a stable trait of hers, which is precisely why she needs the reminder arranged in the previous sentence."
+              "explanation": "\"Forget\" can drop its object when it is clear from context (here, to stretch); adding \"it\" would also be natural."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a woman in a burgundy workout top giving a sheepish smile and tapping her forehead in a bright modern gym, natural window light, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a woman in a gym laughs and covers her face with one hand in mock embarrassment while a male friend shakes his head with a smile, medium two-shot at eye level, soft natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈɔlwɪz fɚˈɡɛʔ/"
       }
     },
     {
       "id": "23",
       "text": "Need a spot?",
       "speaker": "女",
-      "ipa": "/nidə spɑt/",
+      "ipa": "/ˈnidə ˈspɑʔ/",
       "image": "rednote/live-lep008/23.webp",
       "sourcePanels": [
         48
       ],
       "focus": "a spot",
       "analysis": {
-        "translation": "需要我帮你保护一下吗？",
+        "translation": "要我帮你保护吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is authentic American gym etiquette in three words: offering a 'spot' means offering to stand by and assist on a heavy lift, and the clipped question 'Need a spot?' is the standard offer between gym-goers, especially before a bench press.",
+          "status": "shared",
+          "explanation": "Yes — the standard, casual gym offer; \"spot\" for safety help on a lift is normal in American English and elsewhere.",
           "evidence": [
-            "In American gyms, 'spot' as a noun and verb is the universal term for assisted-lift supervision; asking for or offering one is routine courtesy.",
-            "The clipped form drops 'Do you' because offers in a shared activity space are conventionally brief."
+            "\"a spot\" means a person standing by to help if a lift fails, especially on the bench press.",
+            "Dropping \"Do you\" is normal in short casual offers.",
+            "\"Want a spot?\" is an equally common variant; \"Do you need me to spot you?\" is fuller."
           ]
         },
         "terms": [
           {
-            "term": "spot",
-            "chinese": "（力量训练的）保护；帮扶",
+            "term": "spot (gym)",
+            "chinese": "保护（帮人护杠）",
             "ipa": "/spɑt/",
-            "originalMeaning": "As a gym noun, the service of standing ready to help a lifter who may fail a rep — taking weight off the bar or guiding it back to the rack. As a verb, 'to spot someone' is to provide that help. The underlying word means a small marked place, and the gym sense grew from the idea of standing in the exact place where help is needed.",
+            "originalMeaning": "As a noun, help from a partner who stands by during a lift and grabs the bar if needed; as a verb, to give that help. Here, she offers to watch his bench press.",
             "synonyms": [
-              "spotting",
-              "a hand (informal)",
-              "assistance on a lift"
+              "a hand",
+              "backup"
             ],
-            "antonyms": [
-              "lifting solo",
-              "no backup"
-            ],
+            "antonyms": [],
             "examples": [
-              "Can you give me a spot on my last set?",
-              "She spotted him while he attempted a new max."
+              "Can you spot me on this last set?",
+              "Never max out on the bench without a spot."
             ],
-            "historicalEvolution": "Spot descends from Middle English spotte, a small mark or place; the gym sense is a twentieth-century American development, plausibly from the spotter's assigned standing place beside the lifter."
+            "historicalEvolution": "The gym sense probably comes from gymnastics and acrobatics, where a \"spotter\" watches a performer; it is of uncertain origin beyond that."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/nid ə spɑt/",
-          "fastIpa": "/nidə spɑt/",
+          "slowIpa": "/ˈnid ə ˈspɑt/",
+          "fastIpa": "/ˈnidə ˈspɑʔ/",
           "carefulSpeakerGuide": "NEED a SPOT",
           "fastSpeechFeatures": [
-            "'Need a' links into one light run, /nidə/, in fluent speech.",
-            "The final /t/ of 'spot' is unreleased or lightly glottalized at the end of the offer."
+            "\"Need a\": the /d/ links into the weak article, giving [ˈnidə].",
+            "\"spot\": the final /t/ is often a glottal stop, [spɑʔ]."
           ],
-          "intonationAndChunking": "Need a spot ↗ — a short rising offer; the focus is 'spot', the service being offered.",
-          "keyDifference": "Careful delivery separates 'need' and 'a'; fluent delivery links them, keeping all the weight on the two content words."
+          "intonationAndChunking": "Need a SPOT? ↗ — a yes/no rise on SPOT, the focus.",
+          "keyDifference": "Careful speech releases the final /t/; fluent speech says \"NEEDa SPAH'?\""
         },
-        "naturalSpeechIpa": "/nidə spɑt/",
         "grammar": {
-          "structure": "Elliptical interrogative: verb 'Need' + object noun phrase 'a spot', with the auxiliary and subject 'Do you' omitted.",
+          "structure": "Elliptical yes/no question: \"(Do you) need a spot?\", with the auxiliary and subject dropped.",
           "points": [
             {
-              "label": "Omission of 'Do you' in a quick offer",
-              "excerpt": "Need a spot",
-              "explanation": "The full question is 'Do you need a spot?' — in fast, situation-clear exchanges, English drops the unstressed auxiliary and subject, leaving the verb and its object to carry the offer; the rising intonation preserves the question force."
-            },
-            {
-              "label": "Indefinite article for a service instance",
-              "excerpt": "a spot",
-              "explanation": "'a spot' treats the help as one countable occasion of assistance — one set's worth of protection — which is how the gym term is conventionally packaged."
+              "label": "Ellipsis of the auxiliary and subject",
+              "excerpt": "Need a spot?",
+              "explanation": "\"Do you\" is dropped, a common shortcut in quick offers and questions (\"Want some?\", \"Need a hand?\"). Rising intonation shows it's a question."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a woman in a burgundy workout top standing beside a bench-press station and offering help to a man preparing to lift, hands ready near the barbell in a bright modern gym, natural window light, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a man lies on a flat bench under a loaded barbell while a woman friend steps up behind the bench with her hands ready near the bar, medium shot from the side, natural light in a modern gym. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈnidə ˈspɑʔ/"
       }
     },
     {
       "id": "24",
       "text": "Yeah, thanks.",
       "speaker": "男",
-      "ipa": "/jæ θæŋks/",
+      "ipa": "/jæ ˈθæŋks/",
       "image": "rednote/live-lep008/24.webp",
       "sourcePanels": [
         49
       ],
       "focus": "Yeah",
       "analysis": {
-        "translation": "需要，谢谢。",
+        "translation": "好啊，谢了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the natural American acceptance of an offer: 'Yeah' does the accepting (softer and more casual than a bare 'Yes'), and 'thanks' closes the exchange in the same breath.",
+          "status": "shared",
+          "explanation": "Yes — the ordinary casual way to accept an offer, natural everywhere English is spoken.",
           "evidence": [
-            "'Yeah' is the default informal affirmative in American speech; 'yes' would sound oddly formal between gym partners.",
-            "Acceptance plus thanks in one short turn is the standard American politeness pattern for a small favor."
+            "\"Yeah\" is the casual form of \"yes\"; it's normal among friends but too informal for a job interview.",
+            "\"thanks\" is lighter than \"thank you\" and suits a quick gym exchange."
           ]
         },
         "terms": [
           {
             "term": "yeah",
-            "chinese": "嗯；对；需要（非正式的肯定）",
-            "ipa": "/jæ/",
-            "originalMeaning": "The informal American 'yes'. Here it answers the offer, not a factual question: it means 'yes, please do'. Its looseness matches the casual relationship between training partners.",
+            "chinese": "嗯；好啊",
+            "ipa": "/jɛə/",
+            "originalMeaning": "The informal spoken form of \"yes\"; here, he accepts her offer to spot him.",
             "synonyms": [
-              "yep",
-              "yes (more formal)",
-              "sure"
+              "yes",
+              "sure",
+              "yep"
             ],
             "antonyms": [
-              "no",
-              "nah (informal)"
+              "nah",
+              "no"
             ],
             "examples": [
-              "Yeah, I would love a coffee.",
-              "Yeah, thanks — just grab the bar if I stall."
+              "\"Want to grab coffee?\" \"Yeah, I'd love to.\"",
+              "Yeah, I saw the email — I'll reply tonight."
             ],
-            "historicalEvolution": "Yeah is a variant of 'yea', from Old English gēa, 'yes'; the relaxed modern form spread through American speech in the nineteenth and twentieth centuries."
+            "historicalEvolution": "A casual variant of \"yes\", recorded in American English from the early twentieth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/jæ θæŋks/",
-          "fastIpa": "/jæ θæŋks/",
-          "carefulSpeakerGuide": "YEAH, THANKS",
+          "slowIpa": "/ˈjɛə ˈθæŋks/",
+          "fastIpa": "/jæ ˈθæŋks/",
+          "carefulSpeakerGuide": "YEAH / THANKS",
           "fastSpeechFeatures": [
-            "A short pause after 'yeah' separates the acceptance from the thanks.",
-            "The /θ/ opening 'thanks' is articulated clearly because the word carries the politeness."
+            "\"Yeah\": often shortened to a single vowel [jæ].",
+            "\"thanks\": the /n/ becomes [ŋ] before /k/, giving [θæŋks]."
           ],
-          "intonationAndChunking": "Yeah, / thanks ↘ — acceptance first, gratitude second, both falling; the focus is the acceptance, 'yeah'.",
-          "keyDifference": "Careful and fluent delivery are nearly identical in this short turn; fluency shows in the easy, unhesitating two-beat rhythm."
+          "intonationAndChunking": "YEAH ↘ / THANKS ↘ — two short falls, the second carrying the main stress.",
+          "keyDifference": "Careful speech separates the two words with a pause; fluent speech runs \"yeah-thanks\" together quickly."
         },
-        "naturalSpeechIpa": "/jæ θæŋks/",
         "grammar": {
-          "structure": "Elliptical response turn: affirmative particle 'Yeah' + elliptical thanks formula 'thanks', standing for '(Yes, I do need one,) thank you'.",
+          "structure": "Response word \"Yeah\" + formulaic thanks \"thanks\", with no full clause.",
           "points": [
             {
-              "label": "Two speech acts in one turn",
-              "excerpt": "Yeah, thanks",
-              "explanation": "The turn performs acceptance and gratitude back to back with no full clause; the missing content — 'I need a spot' and 'thank you for offering' — is fully recovered from the offer it answers."
+              "label": "Fixed expression",
+              "excerpt": "thanks",
+              "explanation": "\"Thanks\" is a plural noun used as a complete formula, short for \"thank you\"; no subject or verb is needed."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a man in a gray T-shirt nodding gratefully beside a bench-press bench, a woman standing by the barbell in a bright modern gym, natural window light, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a man lying on a bench press nods and smiles up at a woman friend who stands ready to spot him behind the barbell, medium shot from a low angle near the bench, soft natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jæ ˈθæŋks/"
       }
     },
     {
       "id": "25",
       "text": "I'm going for five reps on this set.",
       "speaker": "男",
-      "ipa": "/aɪm ˈɡoʊɪn fɚ faɪv rɛps ɑn ðɪs sɛt/",
+      "ipa": "/aɪm ˈɡoʊɪn fɚ ˈfaɪv ˈrɛps ɑn ðɪs ˈsɛʔ/",
       "image": "rednote/live-lep008/25.webp",
       "sourcePanels": [
         50
       ],
       "focus": "five reps",
       "analysis": {
-        "translation": "这组我打算做五次。",
+        "translation": "这组我打算做五个。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — precise American gym language: 'go for' states the target he is attempting, and 'reps' and 'set' are the two counting units every American lifter uses — a rep is one repetition, a set is one block of them.",
+          "status": "shared",
+          "explanation": "Yes — natural gym English; \"going for\" + number of reps and \"on this set\" are standard lifting phrases in American English and elsewhere.",
           "evidence": [
-            "'go for' plus a number is the standard way Americans announce an attempt target in sports and training.",
-            "The information matters practically: his spotter now knows exactly how many reps to stay ready for."
+            "\"going for\" means aiming at a target, here five repetitions.",
+            "\"reps\" is the universal gym clipping of \"repetitions\".",
+            "\"on this set\" uses \"on\" for the set being performed, as lifters say."
           ]
         },
         "terms": [
           {
-            "term": "go for",
-            "chinese": "目标是做到；冲（某个数量）",
-            "ipa": "/ɡoʊ fɚ/",
-            "originalMeaning": "To aim at and attempt a target. Here the target is five repetitions: he is announcing his intention before the set so the spotter knows the plan. The phrase carries effort — the target is a goal, not a guarantee.",
+            "term": "go for (a target)",
+            "chinese": "冲（某个目标）",
+            "ipa": "/ˈɡoʊ fɔr/",
+            "originalMeaning": "To try to achieve or reach a goal; here, he tells his spotter he will aim for five repetitions.",
             "synonyms": [
               "aim for",
               "shoot for",
               "try for"
             ],
             "antonyms": [
-              "settle for (less)",
-              "avoid"
+              "settle for"
             ],
             "examples": [
-              "She is going for ten pull-ups today.",
-              "Let us go for the earlier train."
+              "I'm going for a personal best in the half marathon this year.",
+              "She went for the promotion even though she felt underqualified."
             ],
-            "historicalEvolution": "The phrasal verb builds on the old motion sense of 'go' plus 'for' marking the object pursued; the attempt sense is long established in English."
+            "historicalEvolution": "\"Go for\" in the sense of \"try to get\" has been used since at least the nineteenth century."
           },
           {
             "term": "rep",
-            "chinese": "一次（动作重复）",
+            "chinese": "次（动作重复次数）",
             "ipa": "/rɛp/",
-            "originalMeaning": "One complete repetition of an exercise movement — one bench press from chest to lockout. 'Rep' is the universal clipping of 'repetition' in gym speech, and sets are always counted in reps.",
+            "originalMeaning": "One complete performance of an exercise movement; here, he plans five lifts of the bar.",
             "synonyms": [
-              "repetition",
-              "one (in counting)"
+              "repetition"
             ],
-            "antonyms": [
-              "set (a block of reps)"
-            ],
+            "antonyms": [],
             "examples": [
-              "Do three more reps before you rack it.",
-              "His last rep was the slowest."
+              "Do twelve reps, rest, then do it again.",
+              "The last two reps were brutal."
             ],
-            "historicalEvolution": "Rep is a twentieth-century clipping of repetition, from Latin repetere, 'to seek again, do again' — the movement is literally done again and again."
+            "historicalEvolution": "A clipping of \"repetition\", common in weight-training talk since the mid-twentieth century."
           },
           {
             "term": "set",
-            "chinese": "一组（连续做的若干次）",
+            "chinese": "组",
             "ipa": "/sɛt/",
-            "originalMeaning": "A block of consecutive repetitions done before resting. A workout is organized as sets of reps: here, one set containing five reps. The word's core sense is a fixed group of related things treated as a unit.",
+            "originalMeaning": "A group of consecutive repetitions done without resting; here, the round of five reps he is about to do.",
             "synonyms": [
-              "round (in circuits)",
-              "block of reps"
+              "round"
             ],
-            "antonyms": [
-              "single rep",
-              "the whole workout"
-            ],
+            "antonyms": [],
             "examples": [
-              "That was my third set of squats.",
-              "Rest two minutes between sets."
+              "I do three sets of ten on most exercises.",
+              "Take a two-minute break between sets."
             ],
-            "historicalEvolution": "Set in the group sense comes from Old French sette, from Latin secta, 'a following, a group'; the exercise sense treats a run of reps as one grouped unit."
+            "historicalEvolution": "From the very old noun \"set\" (a group of things that belong together); the training sense developed with modern weightlifting."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm ˈɡoʊɪŋ fɚ faɪv rɛps ɑn ðɪs sɛt/",
-          "fastIpa": "/aɪm ˈɡoʊɪn fɚ faɪv rɛps ɑn ðɪs sɛt/",
-          "carefulSpeakerGuide": "I'm GO-ing for FIVE REPS on this SET",
+          "slowIpa": "/aɪm ˈɡoʊɪŋ fɔr ˈfaɪv ˈrɛps ɑn ðɪs ˈsɛt/",
+          "fastIpa": "/aɪm ˈɡoʊɪn fɚ ˈfaɪv ˈrɛps ɑn ðɪs ˈsɛʔ/",
+          "carefulSpeakerGuide": "I'm GO-ing for FIVE REPS / on THIS SET",
           "fastSpeechFeatures": [
-            "'going' relaxes its ending to /ˈɡoʊɪn/ in fluent speech.",
-            "The numbers and units — 'five reps', 'set' — keep full stress because they are the operational information for the spotter."
+            "\"going for\": not \"gonna\" here, because \"go for\" is a lexical verb; it's [ˈɡoʊɪn fɚ].",
+            "\"for\": weak form [fɚ].",
+            "\"set\": final /t/ often a glottal stop."
           ],
-          "intonationAndChunking": "I'm going for five reps / on this set ↘ — the second group narrows to this specific set; the focus is 'five reps', the target count.",
-          "keyDifference": "Careful delivery keeps the full -ing on 'going'; fluent delivery relaxes it, while the counting words stay crisp and unambiguous."
+          "intonationAndChunking": "I'm going for FIVE REPS ↘ / on this SET. ↘ — main focus on FIVE; \"on this set\" is a lower second chunk.",
+          "keyDifference": "Careful speech says \"for\" as [fɔr] and releases the /t/ of \"set\"; fluent speech says \"goin' fer FIVE reps on this SEH'\"."
         },
-        "naturalSpeechIpa": "/aɪm ˈɡoʊɪn fɚ faɪv rɛps ɑn ðɪs sɛt/",
         "grammar": {
-          "structure": "Declarative clause in the present continuous: contracted subject + auxiliary 'I'm' + participle 'going' + prepositional phrase 'for five reps' + prepositional phrase 'on this set'.",
+          "structure": "Simple clause: subject \"I\" + \"'m going for\" (present progressive of a phrasal verb) + object \"five reps\" + prepositional phrase \"on this set\".",
           "points": [
             {
-              "label": "'go for' as an attempt predicate",
-              "excerpt": "going for five reps",
-              "explanation": "'go for' with a quantity states the attempted target; the continuous form presents the attempt as the plan now in force for the imminent set."
+              "label": "Present progressive for an immediate plan",
+              "excerpt": "I'm going for five reps",
+              "explanation": "The progressive announces what he is about to do. Here \"going\" is the main verb of \"go for\", not the future marker \"going to\"."
             },
             {
-              "label": "Counting phrase with a clipped unit",
-              "excerpt": "five reps",
-              "explanation": "The numeral plus 'reps' gives the set's size; the full 'repetitions' would sound like a manual, not gym speech."
-            },
-            {
-              "label": "Demonstrative limiting the occasion",
+              "label": "Prepositional phrase",
               "excerpt": "on this set",
-              "explanation": "'this set' anchors the target to the set about to happen, not his sets in general — the precision his spotter needs."
+              "explanation": "Lifters use \"on\" for the set in which something happens; \"in this set\" is understandable but less idiomatic."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a man in a gray T-shirt sitting on a bench-press bench holding up five fingers to a woman standing behind the barbell, telling her his target in a bright modern gym, natural window light, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a man gripping a barbell on a flat bench, focused and taking a breath before lifting, a woman spotter standing behind his head with hands near the bar, medium shot from the side, natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪm ˈɡoʊɪn fɚ ˈfaɪv ˈrɛps ɑn ðɪs ˈsɛʔ/"
       }
     },
     {
       "id": "26",
       "text": "Got it.",
       "speaker": "女",
-      "ipa": "/ˈɡɑɾɪt/",
+      "ipa": "/ˈɡɑɾɪʔ/",
       "image": "rednote/live-lep008/26.webp",
       "sourcePanels": [
         51
@@ -1934,223 +1939,220 @@
       "analysis": {
         "translation": "明白。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Got it.' is the standard American acknowledgment that an instruction has been received and understood; as his spotter, her two words confirm she knows the plan: five reps, stay ready.",
+          "status": "shared",
+          "explanation": "Yes — the standard casual way to say you understand an instruction, natural in American English and elsewhere.",
           "evidence": [
-            "'Got it' is the default American receipt-confirmation, warmer and brisker than 'I understand'.",
-            "In task settings it also implies acceptance of the role the information assigns — here, spotting duties."
+            "\"Got it\" means \"I understand\" and is very common in American speech, at work and among friends.",
+            "Dropping \"I've\" is the normal form of the phrase."
           ]
         },
         "terms": [
           {
-            "term": "got it",
-            "chinese": "明白了；收到",
-            "ipa": "/ˈɡɑɾɪt/",
-            "originalMeaning": "A fixed acknowledgment formula: the message landed and is understood. Literally 'I have grasped it' — 'get' in its sense of receiving and taking in information, stated in the past form because the understanding is already complete.",
+            "term": "Got it.",
+            "chinese": "明白了。",
+            "ipa": "/ˈɡɑt ɪt/",
+            "originalMeaning": "\"I understand\" or \"I'll do that\"; here, she confirms she knows he's aiming for five reps.",
             "synonyms": [
-              "understood",
-              "copy that",
-              "I hear you"
+              "Understood.",
+              "Gotcha.",
+              "Will do."
             ],
             "antonyms": [
-              "what?",
-              "I don't follow"
+              "I don't follow."
             ],
             "examples": [
-              "Five reps, stay close — got it.",
-              "Got it, I will bring the forms tomorrow."
+              "\"Turn left at the gas station.\" \"Got it.\"",
+              "Got it — I'll send the file by noon."
             ],
-            "historicalEvolution": "Get descends from Old Norse geta, 'to obtain, reach'; the acknowledgment formula 'got it' is a modern American conversational staple built on the receiving sense."
+            "historicalEvolution": "Short for \"I've got it\", where \"get\" means \"understand\"; this sense of \"get\" has been used since at least the nineteenth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɡɑt ɪt/",
-          "fastIpa": "/ˈɡɑɾɪt/",
+          "slowIpa": "/ˈɡɑt ɪt/",
+          "fastIpa": "/ˈɡɑɾɪʔ/",
           "carefulSpeakerGuide": "GOT it",
           "fastSpeechFeatures": [
-            "The /t/ of 'got' flaps into 'it' in fluent speech, giving the single run /ˈɡɑɾɪt/.",
-            "Stress sits on 'got', with 'it' reduced to a light tail."
+            "\"Got it\": the first /t/ flaps between vowels, giving [ˈɡɑɾɪ-].",
+            "\"it\": the final /t/ is a glottal stop, [ɪʔ]."
           ],
-          "intonationAndChunking": "Got it ↘ — one short falling group; the focus is the confirmation itself.",
-          "keyDifference": "Careful delivery separates the words with a clear /t/; fluent delivery flaps it, producing the two-syllable blur Americans actually say."
+          "intonationAndChunking": "GOT it. ↘ — one chunk, a quick fall on GOT.",
+          "keyDifference": "Careful speech separates \"got\" and \"it\"; fluent speech says \"GAH-di'\" as one word."
         },
-        "naturalSpeechIpa": "/ˈɡɑɾɪt/",
         "grammar": {
-          "structure": "Elliptical declarative: past-tense verb phrase 'Got it', with subject 'I' and auxiliary 'have' of the full form '(I've) got it' omitted.",
+          "structure": "Elliptical clause: \"(I've) got it\", with the subject and auxiliary dropped.",
           "points": [
             {
-              "label": "Subject-and-auxiliary ellipsis in an acknowledgment",
-              "excerpt": "Got it",
-              "explanation": "The full form is 'I've got it' — the understanding is already secured, so the reply keeps only the verb and object; the past form 'got' marks the receipt as complete, not ongoing."
+              "label": "Ellipsis of the subject and auxiliary",
+              "excerpt": "Got it.",
+              "explanation": "\"I've\" is dropped in this fixed expression. \"It\" refers to the information just given."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot over the shoulder of a man on a bench-press bench, a woman in a burgundy workout top nodding in confirmation with her hands near the barbell in a bright modern gym, natural window light, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a woman standing behind a bench press gives a short confident nod, hands hovering near the barbell as a man lies ready to lift, medium shot from slightly above, soft natural gym light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡɑɾɪʔ/"
       }
     },
     {
       "id": "27",
       "text": "But don't let me skip stretching again.",
       "speaker": "男",
-      "ipa": "/bət doʊn lɛt mi skɪp ˈstrɛtʃɪn əˈɡɛn/",
+      "ipa": "/bəʔ ˈdoʊn lɛʔ mi ˈskɪp̚ ˈstrɛtʃɪn əˈɡɛn/",
       "image": "rednote/live-lep008/27.webp",
       "sourcePanels": [
         53
       ],
       "focus": "skip stretching",
       "analysis": {
-        "translation": "不过别让我又把拉伸给跳过了。",
+        "translation": "不过别再让我跳过拉伸了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American English with a playful twist of accountability: 'don't let me' hands the other person policing power over your own bad habit, and 'skip' is the everyday verb for omitting something you were supposed to do.",
+          "status": "shared",
+          "explanation": "Yes — natural, casual everyday English; \"don't let me\" + \"skip\" is a common way to ask a friend to hold you accountable.",
           "evidence": [
-            "'Don't let me...' is the standard American formula for asking someone to hold you to a resolution.",
-            "'skip' plus an activity ('skip class', 'skip the warm-up') is the routine American way to say it was left undone."
+            "\"skip\" means to not do something you should do, as in \"skip breakfast\" or \"skip class\".",
+            "\"don't let me\" + verb asks someone to stop you from doing something.",
+            "\"again\" admits it has happened before; \"But\" opens a condition on top of the agreement."
           ]
         },
         "terms": [
           {
             "term": "skip",
-            "chinese": "跳过；漏掉（该做的事）",
+            "chinese": "跳过；不做",
             "ipa": "/skɪp/",
-            "originalMeaning": "To omit or pass over something, deliberately or by drift. Here, leaving stretching out of the session — again. The word's physical sense is hopping lightly over something, and the omission sense keeps that image: jumping past a step in the sequence.",
+            "originalMeaning": "To leave out or not do something you normally should; here, to not do the stretching. Literally, to jump lightly.",
             "synonyms": [
-              "miss",
-              "leave out",
-              "blow off (slang)"
+              "skip out on",
+              "blow off",
+              "miss"
             ],
             "antonyms": [
-              "do",
-              "get in",
-              "complete"
+              "stick with",
+              "do"
             ],
             "examples": [
-              "Do not skip the last page of the instructions.",
-              "He skipped breakfast and regretted it by ten."
+              "I skipped lunch today and now I'm starving.",
+              "Don't skip the warm-up, or you'll pull something."
             ],
-            "historicalEvolution": "Skip comes from Old Norse skopa, 'to run, leap'; the sense of passing over a step or item developed from the physical leap over something in one's path."
+            "historicalEvolution": "From Middle English skippen (to leap); the sense of passing over or omitting something developed by the sixteenth century."
           },
           {
-            "term": "don't let me",
-            "chinese": "别让我……（请你拦着我）",
-            "ipa": "/doʊnt lɛt mi/",
-            "originalMeaning": "A request formula that gives the listener authority over the speaker's own behavior: stop me if I try. It is used for habits the speaker does not trust themselves to control — here, his known tendency to skip stretching.",
+            "term": "don't let me (do something)",
+            "chinese": "别让我（做某事）",
+            "ipa": "/ˈdoʊnt ˈlɛt mi/",
+            "originalMeaning": "A request for someone to stop you from doing something you might do; here, the speaker asks for help remembering to stretch.",
             "synonyms": [
-              "stop me if I",
-              "hold me to it",
-              "don't allow me to"
+              "make sure I don't",
+              "stop me from"
             ],
             "antonyms": [
-              "let me (permission for myself)",
-              "encourage me to"
+              "let me"
             ],
             "examples": [
-              "Don't let me order dessert — I am on a cut.",
-              "Don't let me leave without my keys again."
+              "Don't let me order dessert tonight.",
+              "Don't let me forget my keys when we leave."
             ],
-            "historicalEvolution": "Let descends from Old English lǣtan, 'to allow, leave'; the self-policing request 'don't let me' is a long-standing conversational use of the permission verb turned inward."
+            "historicalEvolution": "An ordinary negative imperative of \"let\" + object + base verb, a pattern long established in English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/bʌt doʊnt lɛt mi skɪp ˈstrɛtʃɪŋ əˈɡɛn/",
-          "fastIpa": "/bət doʊn lɛt mi skɪp ˈstrɛtʃɪn əˈɡɛn/",
-          "carefulSpeakerGuide": "but DON'T LET me SKIP STRETCH-ing a-GAIN",
+          "slowIpa": "/bʌt ˈdoʊnt ˈlɛt mi ˈskɪp ˈstrɛtʃɪŋ əˈɡɛn/",
+          "fastIpa": "/bəʔ ˈdoʊn lɛʔ mi ˈskɪp̚ ˈstrɛtʃɪn əˈɡɛn/",
+          "carefulSpeakerGuide": "but DON'T let me / SKIP STRETCH-ing a-GAIN",
           "fastSpeechFeatures": [
-            "Sentence-initial 'But' reduces to /bət/ in fluent speech.",
-            "The /t/ of 'don't' drops before the following consonant: /doʊn lɛt/.",
-            "'stretching' relaxes its ending to /ˈstrɛtʃɪn/."
+            "\"But\": weak [bə] with a glottal stop.",
+            "\"don't let\": the /t/ of \"don't\" drops before /l/, giving [doʊn lɛʔ].",
+            "\"skip stretching\": the /p/ is unreleased before /s/.",
+            "\"stretching\": [ɪn] ending."
           ],
-          "intonationAndChunking": "But don't let me / skip stretching again ↘ — the second group names the forbidden omission; the focus is 'skip stretching again', the recurring failure.",
-          "keyDifference": "Careful delivery keeps 'but' and 'don't' in full; fluent delivery reduces both and relaxes 'stretching', while the command's key words stay stressed."
+          "intonationAndChunking": "But DON'T let me ↗ / SKIP stretching aGAIN ↘ — stress on DON'T and SKIP; \"again\" carries a final fall.",
+          "keyDifference": "Careful speech releases every /t/ and /p/; fluent speech says \"buh' DOAN le' me SKIP STRETCHin' aGEN\"."
         },
-        "naturalSpeechIpa": "/bət doʊn lɛt mi skɪp ˈstrɛtʃɪn əˈɡɛn/",
         "grammar": {
-          "structure": "Negative imperative clause: conjunction 'But' + negative imperative 'don't let' + object 'me' + bare infinitive 'skip' + gerund object 'stretching' + adverb 'again'.",
+          "structure": "Conjunction \"But\" + negative imperative \"don't let\" + object \"me\" + bare infinitive \"skip\" + gerund object \"stretching\" + adverb \"again\".",
           "points": [
             {
-              "label": "Let-causative in a negative imperative",
-              "excerpt": "don't let me skip",
-              "explanation": "'let me skip' would grant permission; negated and addressed to her, it reverses the flow: he asks her to withhold that permission from him. The verb after 'me' is the bare infinitive 'skip', the form the let-construction requires."
+              "label": "Negative imperative",
+              "excerpt": "don't let me",
+              "explanation": "\"Don't\" + base verb makes a negative request; with \"let me\" it asks the listener to prevent the speaker's own action."
             },
             {
-              "label": "Gerund as the object of 'skip'",
+              "label": "Let + object + bare infinitive",
+              "excerpt": "let me skip",
+              "explanation": "\"Let\" takes a bare infinitive, not \"to\": \"let me skip\", not \"let me to skip\"."
+            },
+            {
+              "label": "Verb + gerund",
               "excerpt": "skip stretching",
-              "explanation": "'stretching' is a gerund naming the activity as a whole, so 'skip' omits the activity itself rather than one specific stretch."
-            },
-            {
-              "label": "Sentence-final 'again' marking recurrence",
-              "excerpt": "again",
-              "explanation": "'again' converts the request from one-time to corrective: this has happened before, and the word quietly admits it."
+              "explanation": "\"Skip\" takes a gerund or a noun as its object; \"skip to stretch\" would mean something else (jump ahead to stretching)."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a man in a gray T-shirt lying on a bench-press bench looking up and pleading playfully, a woman in a burgundy top standing behind the barbell as spotter in a bright modern gym, natural window light, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a man sitting up on a bench press points playfully at a woman friend as he makes a request, while she smiles and crosses her arms, a stretching mat visible nearby, medium two-shot at eye level, natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/bəʔ ˈdoʊn lɛʔ mi ˈskɪp̚ ˈstrɛtʃɪn əˈɡɛn/"
       }
     },
     {
       "id": "28",
       "text": "Deal.",
       "speaker": "女",
-      "ipa": "/dil/",
+      "ipa": "/diɫ/",
       "image": "rednote/live-lep008/28.webp",
       "sourcePanels": [
         54
       ],
       "focus": "Deal",
       "analysis": {
-        "translation": "说定了。",
+        "translation": "一言为定。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — one-word 'Deal.' is the standard American way to seal a small informal agreement on the spot; it accepts his condition — she will police his stretching — and closes the negotiation.",
+          "status": "shared",
+          "explanation": "Yes — a natural, casual way to accept a proposal or arrangement, common in American English and elsewhere.",
           "evidence": [
-            "Bare 'Deal.' mirrors the handshake formula 'It's a deal' with everything predictable stripped away.",
-            "Between training partners it carries a light, playful formality, treating a stretching pact like a business contract."
+            "\"Deal.\" alone means \"It's a deal\" — agreement to what was just proposed.",
+            "It sounds friendly and slightly playful; \"Okay\" would be more neutral."
           ]
         },
         "terms": [
           {
-            "term": "deal",
-            "chinese": "说定了；成交",
+            "term": "Deal.",
+            "chinese": "一言为定。",
             "ipa": "/dil/",
-            "originalMeaning": "As a one-word reply, the acceptance of proposed terms: agreed. The noun's core meaning is an arrangement or bargain between parties; the clipped reply performs the moment the bargain is struck.",
+            "originalMeaning": "Short for \"It's a deal\": used to accept an offer or agree to an arrangement; here, she agrees to make sure he stretches.",
             "synonyms": [
-              "agreed",
-              "done",
-              "you got it"
+              "It's a deal.",
+              "You're on.",
+              "Sounds good."
             ],
             "antonyms": [
-              "no deal",
-              "forget it"
+              "No deal."
             ],
             "examples": [
-              "You drive, I pay for gas — deal.",
-              "Deal. But you owe me coffee."
+              "\"I'll cook if you do the dishes.\" \"Deal.\"",
+              "\"Loser buys coffee?\" \"Deal.\""
             ],
-            "historicalEvolution": "Deal comes from Old English dǣl, 'a part, portion', which developed through 'distribution' into 'a business arrangement'; the one-word acceptance is modern conversational shorthand."
+            "historicalEvolution": "\"Deal\" as a business transaction dates to the nineteenth century; the one-word acceptance comes from \"It's a deal\" in twentieth-century American speech."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/dil/",
-          "fastIpa": "/dil/",
+          "slowIpa": "/ˈdil/",
+          "fastIpa": "/diɫ/",
           "carefulSpeakerGuide": "DEAL",
           "fastSpeechFeatures": [
-            "The single syllable is given a firm, slightly lengthened vowel, matching the finality of the agreement."
+            "\"Deal\": the final /l/ is dark [ɫ], and the vowel often develops a slight glide before it, [diəɫ]."
           ],
-          "intonationAndChunking": "Deal ↘ — one decisive falling beat; the focus is the agreement itself.",
-          "keyDifference": "Careful and fluent delivery coincide in a single word; the natural version adds a confident final fall that closes the exchange."
+          "intonationAndChunking": "DEAL. ↘ — a single firm fall.",
+          "keyDifference": "There's little difference; fluent speech may stretch the vowel slightly before the dark l."
         },
-        "naturalSpeechIpa": "/dil/",
         "grammar": {
-          "structure": "One-word elliptical response: noun 'Deal' standing for the full clause 'It's a deal'.",
+          "structure": "One-word response: noun \"Deal\", standing for \"It's a deal\".",
           "points": [
             {
-              "label": "Bare noun as agreement acceptance",
-              "excerpt": "Deal",
-              "explanation": "The copula and subject are omitted because the proposal is on the table; uttering the noun alone performs the acceptance, the way a handshake would."
+              "label": "Ellipsis of the subject and verb",
+              "excerpt": "Deal.",
+              "explanation": "\"It's a\" is dropped; the bare noun works as a complete acceptance, like \"Done.\" or \"Agreed.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a woman in a burgundy workout top standing behind a bench-press barbell with open hands in a sealing-the-pact gesture, smiling in a bright modern gym, natural window light, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a man and a woman in workout clothes shake hands firmly and grin beside a bench press, sealing a friendly agreement, medium two-shot at eye level, warm natural light in a modern gym. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/diɫ/"
       }
     }
   ]

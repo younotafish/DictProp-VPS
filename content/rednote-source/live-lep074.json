@@ -13,72 +13,74 @@
       "id": "01",
       "text": "Yes! That's a goal!",
       "speaker": "男",
-      "ipa": "/jɛs ðæts ə ɡoʊl/",
+      "ipa": "/ˈjɛs ðætsə ˈɡoʊɫ/",
       "image": "rednote/live-lep074/01.webp",
       "sourcePanels": [
         2
       ],
       "focus": "goal",
       "analysis": {
-        "translation": "耶！进球了！",
+        "translation": "好耶！进球了！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'That's a goal!' is the universal shout in American soccer viewing too; note that in the US the sport itself is 'soccer', while this episode's title uses the international word 'football'.",
+          "status": "shared",
+          "explanation": "Yes — a natural celebration in any English-speaking country when a team scores; American soccer fans say exactly this, often shortened to just \"Goal!\"",
           "evidence": [
-            "American fans say 'That's a goal!' (or 'Goal!') for a score in soccer and hockey.",
-            "In everyday US English the game is 'soccer'; 'football' means the American gridiron game."
+            "\"That's a goal!\" is the standard way to announce that a shot counted.",
+            "\"Yes!\" as a one-word cheer is universal and not regionally marked.",
+            "Nothing here is distinctively American; a British fan would say the same thing."
           ]
         },
         "terms": [
           {
             "term": "goal",
-            "chinese": "进球；球门",
+            "chinese": "进球；得分",
             "ipa": "/ɡoʊl/",
-            "originalMeaning": "Two senses in one word: the physical frame you aim at, and the score you get for putting the ball in it. Context decides which one is meant.",
+            "originalMeaning": "In soccer, hockey and similar games, a point scored by getting the ball or puck into the net; also the net or frame itself. Here it means the shot that just went in and counted.",
             "synonyms": [
-              "score (the point)",
-              "net (the frame, informal)"
+              "score",
+              "point"
             ],
             "antonyms": [
               "miss",
-              "save (by the keeper)"
+              "save"
             ],
             "examples": [
-              "That's a goal — it crossed the line completely.",
-              "He aimed for the top corner of the goal."
+              "She scored the winning goal in the last minute of overtime.",
+              "Our team only needs one more goal to tie the game."
             ],
-            "historicalEvolution": "Origin uncertain, possibly from Old English gol ('boundary, limit') — the goal was originally the boundary mark a ball had to reach."
+            "historicalEvolution": "Goal appears in the 1500s meaning 'boundary, end point of a race'; the sporting sense of the target and of a point scored developed later in football games. Its earlier origin is uncertain."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/jɛs ðæts ə ɡoʊl/",
-          "fastIpa": "/jɛs ðæts ə ɡoʊl/",
-          "carefulSpeakerGuide": "YES / That's a GOAL",
+          "slowIpa": "/ˈjɛs ðæts ə ˈɡoʊl/",
+          "fastIpa": "/ˈjɛs ðætsə ˈɡoʊɫ/",
+          "carefulSpeakerGuide": "YES! / That's a GOAL!",
           "fastSpeechFeatures": [
-            "A shouted exclamation: 'goal' is lengthened and pitched high."
+            "\"That's a\": linked into one unit, [ðætsə].",
+            "\"goal\": final dark l, [ɡoʊɫ], often stretched out in excitement."
           ],
-          "intonationAndChunking": "YES! ↗ / That's a GOAL! ↗ — both bursts rise with excitement.",
-          "keyDifference": "No reductions — celebration speech is loud and fully articulated."
+          "intonationAndChunking": "YES! ↘ / That's a GOAL! ↘ — two sharp falls; focus on \"goal.\"",
+          "keyDifference": "Careful speech gives \"That's\" and \"a\" separate beats; an excited fan runs them together and lands all the force on a long \"GOAL.\""
         },
         "grammar": {
-          "structure": "Exclamation (Yes!) + that's + noun phrase (a goal).",
+          "structure": "Interjection \"Yes!\" + main clause: subject \"That\" + \"'s\" (is) + complement \"a goal.\"",
           "points": [
             {
-              "label": "That's a… 的判定句",
+              "label": "Demonstrative that for something just seen",
               "excerpt": "That's a goal",
-              "explanation": "对眼前发生的事下判断，英语习惯用 That's a + 名词：That's a foul（那是犯规）、That's a strike。看球、看比赛时满场都是这个句式。"
+              "explanation": "\"That\" points to the play everyone just watched; \"It's a goal\" is also possible, but \"That's\" sounds more like a reaction to a visible event."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a man in a soccer jersey jumping up from a couch, fist raised, celebrating a goal on TV, no text.",
-        "naturalSpeechIpa": "/jɛs ðæts ə ɡoʊl/"
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young man leaping up from a living-room couch with both fists raised in celebration, a soccer match glowing on the large TV behind him, his girlfriend beside him looking startled; warm evening lamplight mixed with screen glow. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈjɛs ðætsə ˈɡoʊɫ/"
       }
     },
     {
       "id": "02",
       "text": "So... they put the ball into that... net thing, that's \"goal\", right?",
       "speaker": "女",
-      "ipa": "/soʊ ðeɪ pʊt ðə bɔl ˈɪntə ðæt nɛt θɪŋ ðæts ɡoʊl raɪt/",
+      "ipa": "/soʊ ðeɪ ˈpʊt̚ ðə ˈbɔl ˈɪntə ðæʔ ˈnɛʔ θɪŋ ðæts ˈɡoʊl ˈraɪt/",
       "image": "rednote/live-lep074/02.webp",
       "sourcePanels": [
         4,
@@ -86,129 +88,160 @@
       ],
       "focus": "net thing",
       "analysis": {
-        "translation": "就是说……他们把球踢进那个……网兜兜里，就算进球了，对吗？",
+        "translation": "所以……他们把球踢进那个……网一样的东西里，那就叫“goal”，对吧？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — groping for a word with 'that… net thing' is exactly how Americans improvise around a missing noun, and ending with 'right?' invites rescue. (The original captions split this sentence across two screens and started the second half with a lowercase 'that's' [sic]; merged, it reads naturally.)",
+          "status": "shared",
+          "explanation": "Yes — natural, hesitant speech from someone groping for a word; the run-on \"..., that's ..., right?\" is how people really talk, though a smoother version would be \"that's called a goal, right?\"",
           "evidence": [
-            "'Thing' is the universal placeholder noun in American speech: 'the round thing', 'that metal thing'.",
-            "Trailing 'right?' after a guess asks the expert to confirm — a classic learner move natives also make."
+            "\"that... net thing\" uses \"thing\" as a placeholder when the speaker doesn't know or can't find the word.",
+            "Bare \"goal\" works because she is naming the term itself, not describing one event.",
+            "The comma splice before \"that's\" and the tag \"right?\" are normal in casual spoken English everywhere."
           ]
         },
         "terms": [
           {
-            "term": "thing",
-            "chinese": "那个东西（想不起名字时的万能词）",
-            "ipa": "/θɪŋ/",
-            "originalMeaning": "The all-purpose placeholder: when a word escapes you, 'the … thing' plus a description ('net thing') keeps the conversation alive until someone supplies the real term.",
+            "term": "net thing",
+            "chinese": "网那样的东西",
+            "ipa": "/ˈnɛt θɪŋ/",
+            "originalMeaning": "Noun + \"thing\" is a casual way to name something vaguely when you lack the exact word (\"that tube thing\"); here it refers to the goal's net.",
             "synonyms": [
-              "thingy (very informal)",
-              "what's-it-called"
+              "net-looking thing",
+              "whatchamacallit"
             ],
             "antonyms": [],
             "examples": [
-              "Pass me that… screwdriver thing.",
-              "You know, the thing you open cans with."
+              "Can you hand me that clip thing on the counter?",
+              "He bought one of those standing desk things for his home office."
             ],
-            "historicalEvolution": "Old English þing meant an assembly or meeting; it slid into 'matter, affair' and finally into the universal object word — one of the most useful nouns in English."
+            "historicalEvolution": "Thing has been used as a vague stand-in for an unnamed object since Old English; the casual \"noun + thing\" pattern for half-remembered objects is a modern colloquial habit."
+          },
+          {
+            "term": "right?",
+            "chinese": "对吧？",
+            "ipa": "/raɪt/",
+            "originalMeaning": "A tag added to the end of a statement to ask the listener to confirm it; here she checks whether her guess about the word is correct.",
+            "synonyms": [
+              "isn't it?",
+              "correct?",
+              "yeah?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We're meeting at seven, right?",
+              "You already sent the invoice, right?"
+            ],
+            "historicalEvolution": "Right as an adjective meaning 'correct' goes back to Old English; its use as a one-word confirmation tag is a common modern conversational development."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/soʊ ðeɪ pʊt ðə bɔl ˈɪntu ðæt nɛt θɪŋ ðæts ɡoʊl raɪt/",
-          "fastIpa": "/soʊ ðeɪ pʊt ðə bɔl ˈɪntə ðæt nɛt θɪŋ ðæts ɡoʊl raɪt/",
-          "carefulSpeakerGuide": "SO / they put the ball IN-to that NET thing / that's GOAL / RIGHT",
+          "slowIpa": "/soʊ ðeɪ ˈpʊt ðə ˈbɔl ˈɪntu ðæt ˈnɛt θɪŋ ðæts ˈɡoʊl ˈraɪt/",
+          "fastIpa": "/soʊ ðeɪ ˈpʊt̚ ðə ˈbɔl ˈɪntə ðæʔ ˈnɛʔ θɪŋ ðæts ˈɡoʊl ˈraɪt/",
+          "carefulSpeakerGuide": "So... / they PUT the BALL in-to that... / NET thing, / that's GOAL, / RIGHT?",
           "fastSpeechFeatures": [
-            "The pauses marked '...' are thinking gaps, not reductions — she is searching for words.",
-            "'into that' runs together as /ˈɪntə ðæt/."
+            "\"put the\": the t is held without release before th, [pʊt̚ ðə].",
+            "\"into\": the second vowel weakens, [ˈɪntə].",
+            "\"that net\": the t of \"that\" becomes a glottal stop before n, [ðæʔ ˈnɛt].",
+            "\"net thing\": t becomes a glottal stop before th, [nɛʔ θɪŋ]."
           ],
-          "intonationAndChunking": "So... / they put the ball into that... net thing, / that's 'goal', right? ↗ — hesitant chunks, ending in a checking rise.",
-          "keyDifference": "Careful delivery would remove the hesitations; the fluent (natural) version keeps them — they are part of how real people talk."
+          "intonationAndChunking": "So... → / they put the BALL into that... → / NET thing, ↗ / that's GOAL, ↘ / RIGHT? ↗ — hesitant, level pieces; focus on \"goal,\" then a rising check.",
+          "keyDifference": "Careful speech releases every t and says \"into\" fully; fluent speech swallows the t's in \"put,\" \"that\" and \"net\" and reduces \"into\" to [ɪntə]."
         },
         "grammar": {
-          "structure": "Hedged restatement: So… + clause (they put the ball into that net thing) + that's 'goal' + confirmation tag (right?).",
+          "structure": "Discourse marker \"So\" + main clause \"they put the ball into that net thing\" + spliced clause \"that's 'goal'\" + confirmation tag \"right?\"",
           "points": [
             {
-              "label": "So… 复述确认",
-              "excerpt": "So... they put the ball into",
-              "explanation": "把刚听懂的内容用自己的话复述一遍、并以 So 开头，是英语里确认理解的固定动作：So, you're saying… / So that means…，后面常接 right? 求证。"
+              "label": "Generic they",
+              "excerpt": "they put the ball",
+              "explanation": "\"They\" means the players in general, not specific people; simple present describes how the game works rather than one moment."
+            },
+            {
+              "label": "Comma splice in speech",
+              "excerpt": "net thing, that's",
+              "explanation": "Two clauses are joined with only a comma, as is normal in talk; \"that\" refers back to the whole action. Writing would use \"and that's called\" or a period."
+            },
+            {
+              "label": "Tag question",
+              "excerpt": "right?",
+              "explanation": "The invariable tag \"right?\" turns the statement into a request for confirmation, simpler than \"isn't it?\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a puzzled woman on a couch gesturing toward a TV soccer match, trying to describe the goal net, no text.",
-        "naturalSpeechIpa": "/soʊ ðeɪ pʊt ðə bɔl ˈɪntə ðæt nɛt θɪŋ ðæts ɡoʊl raɪt/"
+        "imagePrompt": "Photorealistic 16:9 medium shot in a cozy living room at night: a young woman on the couch points uncertainly at a TV showing a soccer ball in the back of the net, looking questioningly at her boyfriend; soft lamplight and blue screen glow. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/soʊ ðeɪ ˈpʊt̚ ðə ˈbɔl ˈɪntə ðæʔ ˈnɛʔ θɪŋ ðæts ˈɡoʊl ˈraɪt/"
       }
     },
     {
       "id": "03",
       "text": "Exactly! Goal.",
       "speaker": "男",
-      "ipa": "/ɪɡˈzæktli ɡoʊl/",
+      "ipa": "/ɪɡˈzækli ˈɡoʊɫ/",
       "image": "rednote/live-lep074/03.webp",
       "sourcePanels": [
         7
       ],
       "focus": "Exactly",
       "analysis": {
-        "translation": "完全正确！就是进球。",
+        "translation": "没错！就是 goal。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'Exactly!' is the standard enthusiastic confirmation in American English, warmer and stronger than a plain 'right'.",
+          "explanation": "Yes — natural everywhere: an emphatic \"Exactly!\" to confirm, then repeating the key word like a teacher.",
           "evidence": [
-            "Americans use 'Exactly!' to reward a correct restatement, in classrooms and living rooms alike.",
-            "Repeating the key word ('Goal.') after confirming is a natural teaching rhythm."
+            "\"Exactly!\" is a standard strong agreement with what someone just said.",
+            "Repeating the bare word \"Goal.\" confirms the vocabulary item, as people do when teaching a term."
           ]
         },
         "terms": [
           {
-            "term": "exactly",
-            "chinese": "完全正确；正是如此",
+            "term": "Exactly!",
+            "chinese": "没错！完全正确！",
             "ipa": "/ɪɡˈzæktli/",
-            "originalMeaning": "As a standalone answer: 'your words match the truth precisely'. It confirms not just the facts but the exact wording.",
+            "originalMeaning": "Used alone as a reply to say that what someone just said is completely right; here it confirms her guess.",
             "synonyms": [
-              "precisely",
-              "that's right",
-              "you got it"
+              "Precisely!",
+              "That's right!",
+              "You got it!"
             ],
             "antonyms": [
-              "not exactly",
-              "not quite"
+              "Not quite.",
+              "Not really."
             ],
             "examples": [
-              "So the meeting moved to Friday? — Exactly!",
-              "That's exactly what I was trying to say."
+              "\"So we just need his signature?\" \"Exactly.\"",
+              "\"You're saying the deadline moved up?\" \"Exactly, to Friday.\""
             ],
-            "historicalEvolution": "From Latin exactus ('precise, driven out to the last detail'); the standalone agreement use is a modern conversational shortening."
+            "historicalEvolution": "Exactly comes from exact (from Latin exactus, 'precise'); its use as a standalone reply meaning 'quite so' became common in the 1800s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪɡˈzæktli ɡoʊl/",
-          "fastIpa": "/ɪɡˈzæktli ɡoʊl/",
-          "carefulSpeakerGuide": "Ex-ACT-ly / GOAL",
+          "slowIpa": "/ɪɡˈzæktli ˈɡoʊl/",
+          "fastIpa": "/ɪɡˈzækli ˈɡoʊɫ/",
+          "carefulSpeakerGuide": "ig-ZACT-ly! / GOAL.",
           "fastSpeechFeatures": [
-            "The /ktl/ cluster stays crisp — 'exactly' is a stress-carrying confirmation."
+            "\"Exactly\": the t between k and l usually drops, [ɪɡˈzækli].",
+            "\"Exactly\": x is voiced, [ɡz], not [ks]."
           ],
-          "intonationAndChunking": "EXACTLY! ↗ / GOAL. ↘ — praise rises, the repeated keyword lands.",
-          "keyDifference": "No meaningful contrast; emphasis does the work."
+          "intonationAndChunking": "eXACTly! ↘ / GOAL. ↘ — two falls; the second, slower, focuses the word being taught.",
+          "keyDifference": "Careful speech says the t in \"exactly\"; fluent speech drops it, giving [ɪɡˈzækli]."
         },
         "grammar": {
-          "structure": "Adverb as a complete answer + repeated keyword as a fragment.",
+          "structure": "Adverb used as a full reply \"Exactly!\" + one-word fragment \"Goal.\"",
           "points": [
             {
-              "label": "副词单独成句",
+              "label": "Adverb as a complete reply",
               "excerpt": "Exactly!",
-              "explanation": "Exactly! / Absolutely! / Definitely! 都能单独成句表示强烈肯定，是英语口语里最省力的「说得太对了」。"
+              "explanation": "The adverb stands for a whole clause (\"That's exactly right\"); it is the usual short form of strong agreement."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a man grinning and nodding enthusiastically at his friend on a couch during a soccer match, no text.",
-        "naturalSpeechIpa": "/ɪɡˈzæktli ɡoʊl/"
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young man on a couch turning to his girlfriend with an enthusiastic nod and a pointing gesture, as if confirming she got the answer right, a soccer game on the TV behind them; warm living-room lighting at night. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪɡˈzækli ˈɡoʊɫ/"
       }
     },
     {
       "id": "04",
       "text": "Wait, he scored, but... why is that guy waving the flag?",
       "speaker": "女",
-      "ipa": "/weɪt hi skɔrd bət waɪ ɪz ðæt ɡaɪ ˈweɪvɪŋ ðə flæɡ/",
+      "ipa": "/ˈweɪʔ hi ˈskɔrd bət ˈwaɪz ðæʔ ˈɡaɪ ˈweɪvɪŋ ðə ˈflæɡ/",
       "image": "rednote/live-lep074/04.webp",
       "sourcePanels": [
         9,
@@ -216,84 +249,107 @@
       ],
       "focus": "waving the flag",
       "analysis": {
-        "translation": "等等，他明明进球了，可那个人为什么在挥旗子？",
+        "translation": "等等，他进球了，可是……那个人干嘛在挥旗子？",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'he scored' is the standard verb for a goal, and 'that guy' is the natural way to point at an official whose title you don't know.",
+          "explanation": "Yes — natural casual speech from a newcomer; \"that guy\" and \"wait\" are everyday American, though not uniquely so. Strictly, an assistant referee raises the flag for offside, but a non-fan saying \"waving the flag\" sounds perfectly normal.",
           "evidence": [
-            "In sports English, 'score' as an intransitive verb means the player made the goal.",
-            "'That guy waving the flag' describes the linesman by action because she lacks the word — a universal strategy."
+            "\"Wait,\" as a sentence opener signals sudden confusion or an objection.",
+            "\"he scored\" is the standard verb for getting a goal.",
+            "\"that guy\" is the usual casual way to refer to a man whose role you don't know (here, the assistant referee)."
           ]
         },
         "terms": [
           {
+            "term": "wait",
+            "chinese": "等等",
+            "ipa": "/weɪt/",
+            "originalMeaning": "As a discourse marker, used at the start of a remark to stop the flow because something seems confusing or contradictory; here she notices something odd after the goal.",
+            "synonyms": [
+              "hold on",
+              "hang on"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Wait, didn't you say the store closes at nine?",
+              "Wait, so who's picking up the kids today?"
+            ],
+            "historicalEvolution": "The verb wait came into English from Old North French in the Middle Ages; its use as an interjection meaning 'hold on, something's off' is a modern conversational extension."
+          },
+          {
             "term": "score",
             "chinese": "得分；进球",
             "ipa": "/skɔr/",
-            "originalMeaning": "As a verb: to make a point or goal. 'He scored' needs no object — the sport supplies it. As a noun it is the tally itself ('What's the score?').",
+            "originalMeaning": "To win a point, goal or run in a game; here, he put the ball in the net.",
             "synonyms": [
-              "net (a goal, informal)",
-              "put it in (casual)"
+              "put one in",
+              "find the net"
             ],
             "antonyms": [
-              "miss",
-              "concede (allow a goal)"
+              "miss"
             ],
             "examples": [
               "He scored twice in the second half.",
-              "Who scored the winning goal?"
+              "Nobody scored until the very end of the game."
             ],
-            "historicalEvolution": "From Old Norse skor, a notch cut in a tally stick to count twenty — scoring was literally cutting notches; the sports sense grew from keeping count."
+            "historicalEvolution": "Score comes from Old Norse skor, 'notch'; tallies were once kept by cutting notches, so 'record a point' and then 'win a point' followed."
           },
           {
-            "term": "wave the flag",
-            "chinese": "挥旗（边裁举旗示意）",
-            "ipa": "/weɪv ðə flæɡ/",
-            "originalMeaning": "Here literally: the assistant referee waves his flag to signal something (usually offside or a foul). Not the idiom 'wave the flag' meaning show patriotism.",
+            "term": "wave a flag",
+            "chinese": "挥旗",
+            "ipa": "/ˈweɪv ə ˈflæɡ/",
+            "originalMeaning": "To move a flag back and forth to signal something; in soccer, the assistant referee raises or waves a flag to signal offside, a foul or the ball going out.",
             "synonyms": [
               "raise the flag",
-              "flag (as a verb: to signal)"
+              "flag"
             ],
             "antonyms": [
               "keep the flag down"
             ],
             "examples": [
-              "The linesman is waving the flag — the play is dead.",
-              "She waved the flag to get the driver's attention."
+              "The race official waved the checkered flag as the first car crossed the line.",
+              "The linesman waved his flag, and the referee stopped play."
             ],
-            "historicalEvolution": "'Wave' is Old English wafian ('move to and fro'); officials' flag signals date to the late 19th century, when referees' assistants were given flags to catch the referee's eye."
+            "historicalEvolution": "Waving flags as signals is long established in military and maritime use; in soccer, assistant referees with flags became standard in the late 1800s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/weɪt hi skɔrd bʌt waɪ ɪz ðæt ɡaɪ ˈweɪvɪŋ ðə flæɡ/",
-          "fastIpa": "/weɪt hi skɔrd bət waɪ ɪz ðæt ɡaɪ ˈweɪvɪŋ ðə flæɡ/",
-          "carefulSpeakerGuide": "WAIT / he SCORED / but WHY is that guy WAV-ing the FLAG",
+          "slowIpa": "/ˈweɪt hi ˈskɔrd bʌt waɪ ɪz ðæt ˈɡaɪ ˈweɪvɪŋ ðə ˈflæɡ/",
+          "fastIpa": "/ˈweɪʔ hi ˈskɔrd bət ˈwaɪz ðæʔ ˈɡaɪ ˈweɪvɪŋ ðə ˈflæɡ/",
+          "carefulSpeakerGuide": "WAIT, / he SCORED, / but... / WHY is that GUY / WAV-ing the FLAG?",
           "fastSpeechFeatures": [
-            "'but' weakens to /bət/ before the question it introduces.",
-            "The present continuous 'is waving' keeps both beats — the action is happening now."
+            "\"Wait, he\": final t becomes a glottal stop, [weɪʔ hi].",
+            "\"but\": weak form [bət].",
+            "\"why is\": contracted to [waɪz].",
+            "\"that guy\": t becomes a glottal stop before g, [ðæʔ ˈɡaɪ]."
           ],
-          "intonationAndChunking": "Wait, he scored, / but... why is that guy waving the FLAG? ↗ — confusion pivots on 'but'.",
-          "keyDifference": "Only 'but' reduces; the puzzled question itself stays fully formed."
+          "intonationAndChunking": "WAIT, ↗ / he SCORED, ↘ / but... → / why is that GUY / waving the FLAG? ↘ — a wh-question with a final fall; focus on \"flag.\"",
+          "keyDifference": "Careful speech keeps \"why is\" as two words and releases the t's; fluent speech says [waɪz] and swallows the t's in \"wait\" and \"that.\""
         },
         "grammar": {
-          "structure": "Two-part utterance: observation (he scored) + contrast question (but why is that guy waving the flag?) in present continuous.",
+          "structure": "Discourse marker \"Wait\" + clause \"he scored\" + contrastive \"but\" + wh-question \"why is that guy waving the flag?\"",
           "points": [
             {
-              "label": "现在进行时描述画面",
-              "excerpt": "is that guy waving the flag",
-              "explanation": "描述眼前正在发生的动作要用现在进行时：is waving。她不知道边裁这个词，就用「that guy + 正在做的动作」把人指出来——这是词汇不够时最实用的指代法。"
+              "label": "Simple past for a completed event",
+              "excerpt": "he scored",
+              "explanation": "Simple past reports the goal as a finished event; \"he has scored\" would sound like commentary rather than a viewer's reaction."
+            },
+            {
+              "label": "Present progressive in a wh-question",
+              "excerpt": "why is that guy waving the flag",
+              "explanation": "The progressive describes an action happening right now on screen; \"why does he wave\" would ask about a habit."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a confused woman pointing at a TV screen where a linesman waves a flag during a soccer match, no text.",
-        "naturalSpeechIpa": "/weɪt hi skɔrd bət waɪ ɪz ðæt ɡaɪ ˈweɪvɪŋ ðə flæɡ/"
+        "imagePrompt": "Photorealistic 16:9 medium shot over the shoulders of a couple on a couch watching a TV that shows a soccer assistant referee on the sideline holding up a flag; the young woman points at the screen with a puzzled frown; dim living room lit by the screen. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈweɪʔ hi ˈskɔrd bət ˈwaɪz ðæʔ ˈɡaɪ ˈweɪvɪŋ ðə ˈflæɡ/"
       }
     },
     {
       "id": "05",
       "text": "That's offside.",
       "speaker": "男",
-      "ipa": "/ðæts ˌɔfˈsaɪd/",
+      "ipa": "/ðætsˌɔfˈsaɪd/",
       "image": "rednote/live-lep074/05.webp",
       "sourcePanels": [
         11
@@ -303,10 +359,11 @@
         "translation": "那是越位。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'offside' is the same word in American soccer English (and hockey and football have their own offside/offsides rules). The verdict-style 'That's offside' is how fans announce the call.",
+          "explanation": "Yes — the standard soccer call in all varieties of English; many Americans say \"offsides\" with an s, borrowed from American football, but \"offside\" is the official soccer term and is used in the US too.",
           "evidence": [
-            "MLS and US broadcasts say 'offside' exactly this way.",
-            "Short verdict sentences ('That's a foul', 'That's offside') are the grammar of live sports talk."
+            "\"That's offside\" is the normal way to say a play broke the offside rule.",
+            "\"offside\" works as a predicate adjective here, describing the play or the player.",
+            "Casual American speech often has \"offsides\"; soccer commentators in the US mostly say \"offside.\""
           ]
         },
         "terms": [
@@ -314,107 +371,116 @@
             "term": "offside",
             "chinese": "越位",
             "ipa": "/ˌɔfˈsaɪd/",
-            "originalMeaning": "In soccer: an attacking player is beyond the second-to-last defender when the ball is played to them. The position itself is the offense — no contact needed.",
+            "originalMeaning": "In soccer and some other sports, illegally positioned ahead of the ball or the last defender when the ball is played; here it explains why the referee's assistant flagged the goal.",
             "synonyms": [
-              "in an offside position"
+              "offsides"
             ],
             "antonyms": [
               "onside"
             ],
             "examples": [
-              "The goal was disallowed — he was offside.",
-              "She timed her run perfectly and stayed onside."
+              "The striker was a step offside, so the goal was called back.",
+              "He timed his run perfectly and stayed onside, not offside."
             ],
-            "historicalEvolution": "From 'off the side (of the ball)' in 19th-century English football codes; the rule is older than the professional game itself."
+            "historicalEvolution": "Literally 'off (one's own) side'; the term comes from 1800s English school football rules, where a player ahead of the ball was out of his side and not allowed to play it."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ðæts ˌɔfˈsaɪd/",
-          "fastIpa": "/ðæts ˌɔfˈsaɪd/",
-          "carefulSpeakerGuide": "That's off-SIDE",
+          "fastIpa": "/ðætsˌɔfˈsaɪd/",
+          "carefulSpeakerGuide": "That's off-SIDE.",
           "fastSpeechFeatures": [
-            "Stress falls on 'side'; the first syllable is light."
+            "\"That's offside\": the s links straight into the vowel, [ðætsɔf-].",
+            "\"offside\": many speakers merge the vowel with [ɑ], [ˌɑfˈsaɪd]."
           ],
-          "intonationAndChunking": "That's OFFSIDE. ↘ — a flat verdict, no appeal.",
-          "keyDifference": "A three-beat verdict; identical in both registers."
+          "intonationAndChunking": "That's offSIDE. ↘ — one group; focus on \"offside.\"",
+          "keyDifference": "Careful speech pauses slightly after \"That's\"; fluent speech links the s directly onto \"offside.\""
         },
         "grammar": {
-          "structure": "That's + adjective (offside) as a ruling on the play.",
+          "structure": "Single clause: subject \"That\" + \"'s\" (is) + predicate adjective \"offside.\"",
           "points": [
             {
-              "label": "offside 作表语形容词",
+              "label": "Adjective as complement",
               "excerpt": "That's offside",
-              "explanation": "offside 既可作形容词（an offside position）也可作名词（判越位）。注意主语是球员时说 He was offside，指这次判罚时说 That's offside。"
+              "explanation": "\"Offside\" is used as an adjective without an article; \"That's an offside\" is heard too, but the bare adjective is the usual call."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a man on a couch explaining a referee's flag to his friend, soccer match on TV, no text.",
-        "naturalSpeechIpa": "/ðæts ˌɔfˈsaɪd/"
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young man on a couch explaining to his girlfriend with a flat hand gesture, as if marking a line, while a soccer replay plays on the TV in front of them; warm evening living-room lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðætsˌɔfˈsaɪd/"
       }
     },
     {
       "id": "06",
       "text": "The goal doesn't count.",
       "speaker": "男",
-      "ipa": "/ðə ɡoʊl ˈdʌzənt kaʊnt/",
+      "ipa": "/ðə ˈɡoʊl ˈdʌzn̩ ˈkaʊnt/",
       "image": "rednote/live-lep074/06.webp",
       "sourcePanels": [
         13
       ],
       "focus": "doesn't count",
       "analysis": {
-        "translation": "这个进球不算。",
+        "translation": "这个球不算。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'doesn't count' is the universal English verdict for something invalid, from playground games to refereeing; Americans use it identically.",
+          "explanation": "Yes — natural and common everywhere; \"doesn't count\" is how fans explain a disallowed goal. Commentators might say \"The goal is disallowed\" or \"It's been called back.\"",
           "evidence": [
-            "'That doesn't count!' is heard in every American schoolyard and sports bar.",
-            "The phrase extends beyond sports: 'That try doesn't count — start over.'"
+            "\"count\" in the sense 'be officially valid' is everyday English.",
+            "Simple present \"doesn't count\" states the ruling as a fact.",
+            "\"called back\" or \"waved off\" are more fan-specific American alternatives."
           ]
         },
         "terms": [
           {
-            "term": "count",
-            "chinese": "算数；作数",
-            "ipa": "/kaʊnt/",
-            "originalMeaning": "Beyond 'count numbers': to be valid, to be included in the result. 'Doesn't count' = officially worth zero, as if it never happened.",
+            "term": "not count",
+            "chinese": "不算数",
+            "ipa": "/nɑt ˈkaʊnt/",
+            "originalMeaning": "To not be accepted as valid under the rules; here the goal is not added to the score.",
             "synonyms": [
-              "stand (the goal won't stand)",
-              "be valid"
+              "be disallowed",
+              "be called back",
+              "be ruled out"
             ],
             "antonyms": [
               "count",
               "stand"
             ],
             "examples": [
-              "He was offside, so the goal doesn't count.",
-              "Practice rounds don't count toward your score."
+              "Practice tests don't count toward your final grade.",
+              "That throw doesn't count because your foot crossed the line."
             ],
-            "historicalEvolution": "From Latin computare ('reckon together') via Old French conter; the 'be valid' sense grew out of score-keeping in games."
+            "historicalEvolution": "Count comes from Old French conter, 'to add up'; the sense 'to be taken into account, matter' developed in the 1800s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðə ɡoʊl ˈdʌzənt kaʊnt/",
-          "fastIpa": "/ðə ɡoʊl ˈdʌzənt kaʊnt/",
-          "carefulSpeakerGuide": "The GOAL DOES-n't COUNT",
+          "slowIpa": "/ðə ˈɡoʊl ˈdʌzənt ˈkaʊnt/",
+          "fastIpa": "/ðə ˈɡoʊl ˈdʌzn̩ ˈkaʊnt/",
+          "carefulSpeakerGuide": "The GOAL DOES-n't COUNT.",
           "fastSpeechFeatures": [
-            "'doesn't' contracts tightly; the negative carries the verdict's weight."
+            "\"doesn't\": syllabic n, and the t drops before k, [ˈdʌzn̩ ˈkaʊnt].",
+            "\"The\": weak form [ðə] before a consonant."
           ],
-          "intonationAndChunking": "The goal doesn't COUNT. ↘ — final, regretful fall.",
-          "keyDifference": "No reduction beyond the standard contraction; the sentence is a verdict, delivered plainly."
+          "intonationAndChunking": "The GOAL / doesn't COUNT. ↘ — focus on \"count,\" with extra stress on \"doesn't\" if contradicting.",
+          "keyDifference": "Careful speech says the t in \"doesn't\"; fluent speech drops it and runs straight into \"count.\""
         },
         "grammar": {
-          "structure": "Subject (The goal) + doesn't count — present simple for an official status.",
+          "structure": "Single clause: subject \"The goal\" + negated present verb \"doesn't count.\"",
           "points": [
             {
-              "label": "count 的「作数」义",
+              "label": "Simple present for a ruling",
               "excerpt": "doesn't count",
-              "explanation": "count 不只是「数数」：It counts 算数 / It doesn't count 不算 / What counts is… 真正重要的是……。这是 B2 之后必须解锁的高频义项。"
+              "explanation": "Simple present states the status under the rules as a fact; \"didn't count\" would also work for a past event, but present keeps it immediate."
+            },
+            {
+              "label": "Intransitive count",
+              "excerpt": "The goal doesn't count",
+              "explanation": "\"Count\" here has no object and means 'be valid'; compare transitive \"count the votes.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a disappointed man on a couch explaining that a goal was disallowed, TV showing a soccer match, no text.",
-        "naturalSpeechIpa": "/ðə ɡoʊl ˈdʌzənt kaʊnt/"
+        "imagePrompt": "Photorealistic 16:9 close-up of a young man on a couch shaking his head and making a crossing-out hand gesture toward a TV showing a soccer referee waving off a goal; his girlfriend listens beside him; warm evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈɡoʊl ˈdʌzn̩ ˈkaʊnt/"
       }
     },
     {
@@ -432,52 +498,53 @@
         "translation": "越位？",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — repeating a new term as a question is the natural way to ask for a definition. One spelling note: the original caption wrote 'Off-side?' with a hyphen [sic], while the same video elsewhere writes 'offside' — the standard spelling is one word, no hyphen: offside.",
+          "explanation": "Yes — a one-word echo question repeating an unfamiliar term, natural in any English.",
           "evidence": [
-            "Echo questions ('Offside?') request explanation without a full sentence.",
-            "FIFA and MLS style both write 'offside' solid; the hyphenated form in the caption is an inconsistency, not a variant."
+            "Echoing a word with rising pitch is the standard way to ask what it means.",
+            "\"Offside\" is the normal soccer term on both sides of the Atlantic."
           ]
         },
         "terms": [
           {
             "term": "offside",
-            "chinese": "越位（回声问句：越位是什么意思？）",
+            "chinese": "越位",
             "ipa": "/ˌɔfˈsaɪd/",
-            "originalMeaning": "Repeated back as a question, the word means 'explain that term to me'. The concept: position beyond the second-to-last defender when the pass is played.",
+            "originalMeaning": "In soccer, being illegally ahead of the ball or the second-to-last defender when a teammate passes to you; here she repeats the word because she doesn't know it.",
             "synonyms": [
-              "in an offside position"
+              "offsides"
             ],
             "antonyms": [
               "onside"
             ],
             "examples": [
-              "'Offside?' — 'Yeah, he was past the last defender.'",
-              "She asked what offside meant three times during the match."
+              "The flag went up for offside just as he took the shot.",
+              "Coaches spend hours teaching defenders to set an offside trap."
             ],
-            "historicalEvolution": "From 'off the side' in early football codes; the hyphenated spelling 'off-side' was common in 19th-century print but the solid form won."
+            "historicalEvolution": "From 'off (one's) side' in 1800s English school football rules, where a player in front of the ball was out of play."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ˌɔfˈsaɪd/",
           "fastIpa": "/ˌɔfˈsaɪd/",
-          "carefulSpeakerGuide": "Off-SIDE",
+          "carefulSpeakerGuide": "off-SIDE?",
           "fastSpeechFeatures": [
-            "A single word with a questioning rise — no reduction possible."
+            "\"Offside?\": final d is often unreleased at the end of the question, [ˌɔfˈsaɪd̚].",
+            "\"Offside\": cot-caught merged speakers use [ɑ], [ˌɑfˈsaɪd]."
           ],
-          "intonationAndChunking": "OFFSIDE? ↗ — pure request for a definition.",
-          "keyDifference": "None; the rise is the whole utterance."
+          "intonationAndChunking": "offSIDE? ↗ — one group with a high rise of puzzlement; focus on the whole word.",
+          "keyDifference": "There is little difference: careful speech releases the final d, fluent speech may leave it unreleased."
         },
         "grammar": {
-          "structure": "One-word echo question standing for 'What does offside mean?'",
+          "structure": "One-word echo question repeating the previous speaker's term.",
           "points": [
             {
-              "label": "回声问句求解释",
+              "label": "Echo question",
               "excerpt": "Offside?",
-              "explanation": "把没听懂的词原样重复并上扬，就是最省力的「什么意思？」。比 What does it mean 更快、更口语，课堂和生活中都通用。"
+              "explanation": "Repeating a word with rising intonation asks for an explanation without a full question like \"What does offside mean?\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a woman on a couch repeating a new sports word with a puzzled look, asking what it means, no text.",
+        "imagePrompt": "Photorealistic 16:9 close-up of a young woman on a living-room couch tilting her head with a confused, questioning look toward her boyfriend, a blurred soccer match on the TV behind; soft lamplight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
         "naturalSpeechIpa": "/ˌɔfˈsaɪd/"
       }
     },
@@ -485,399 +552,584 @@
       "id": "08",
       "text": "Like, he went out of bounds?",
       "speaker": "女",
-      "ipa": "/laɪk hi wɛnt aʊt əv baʊndz/",
+      "ipa": "/laɪk hi ˈwɛn ˈaʊɾə ˈbaʊnz/",
       "image": "rednote/live-lep074/08.webp",
       "sourcePanels": [
         16
       ],
       "focus": "out of bounds",
       "analysis": {
-        "translation": "就是说，他跑出界了？",
+        "translation": "就是说，他出界了？",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — opening a guess with 'Like,' is a distinctly American conversational habit, and 'out of bounds' is the US term (also used in basketball and golf).",
+          "explanation": "Yes — natural casual American speech: tentative \"Like,\" to offer a guess, and \"out of bounds,\" the term Americans know from basketball and football; in soccer the usual phrase is that the ball \"went out\" or \"out of play.\"",
           "evidence": [
-            "Sentence-initial 'Like,' marks 'here's my guess' in casual American speech.",
-            "'Out of bounds' is the standard American phrase — she is applying the wrong concept, not the wrong words."
+            "\"Like,\" at the start of a guess is a hallmark of casual American speech.",
+            "\"out of bounds\" is standard American sports vocabulary, especially in basketball and American football.",
+            "A soccer fan would more often say the ball \"went out,\" and a player himself doesn't go out of bounds."
           ]
         },
         "terms": [
           {
-            "term": "out of bounds",
-            "chinese": "出界；在界外",
-            "ipa": "/aʊt əv baʊndz/",
-            "originalMeaning": "Outside the playing area's boundary lines. In soccer it describes the BALL crossing the line, not a player's position — the confusion at the heart of this episode.",
+            "term": "like",
+            "chinese": "就是说；好像是",
+            "ipa": "/laɪk/",
+            "originalMeaning": "A casual discourse marker that introduces a guess, example or rough paraphrase; here it softens her attempt to interpret \"offside.\"",
             "synonyms": [
-              "out of play",
-              "past the line"
+              "so",
+              "you mean",
+              "as in"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Like, are we talking ten people or fifty?",
+              "She was, like, really upset about it."
+            ],
+            "historicalEvolution": "Like as a conversational filler and hedge has existed for over a century but spread widely in American youth speech from the 1970s–80s."
+          },
+          {
+            "term": "go out of bounds",
+            "chinese": "出界",
+            "ipa": "/ɡoʊ ˈaʊt əv ˈbaʊndz/",
+            "originalMeaning": "To move outside the legal playing area; figuratively, to go beyond what is allowed or acceptable. Here she guesses that offside means a player went over a line.",
+            "synonyms": [
+              "go out",
+              "go out of play",
+              "cross the line"
             ],
             "antonyms": [
-              "in bounds",
-              "in play"
+              "stay in bounds",
+              "stay in play"
             ],
             "examples": [
-              "The ball went out of bounds — throw-in to the other team.",
-              "That area is out of bounds for visitors."
+              "He caught the pass but stepped out of bounds.",
+              "Asking about her salary was a little out of bounds."
             ],
-            "historicalEvolution": "'Bounds' are the marked limits of a field (from Old French bodne, 'boundary'); the phrase also became a general metaphor for forbidden territory."
+            "historicalEvolution": "Bounds 'limits' dates from Middle English; \"out of bounds\" first meant areas students or soldiers were forbidden to enter, then the edge of a playing field."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/laɪk hi wɛnt aʊt ʌv baʊndz/",
-          "fastIpa": "/laɪk hi wɛnt aʊt əv baʊndz/",
-          "carefulSpeakerGuide": "LIKE / he went OUT of BOUNDS",
+          "slowIpa": "/ˈlaɪk hi ˈwɛnt ˈaʊt əv ˈbaʊndz/",
+          "fastIpa": "/laɪk hi ˈwɛn ˈaʊɾə ˈbaʊnz/",
+          "carefulSpeakerGuide": "LIKE, / he WENT OUT of BOUNDS?",
           "fastSpeechFeatures": [
-            "'of' reduces to /əv/ inside the fixed phrase."
+            "\"went out\": the t after n drops before the vowel, [wɛn aʊt].",
+            "\"out of\": t flaps and \"of\" reduces, [ˈaʊɾə].",
+            "\"bounds\": d drops between n and s, [baʊnz]."
           ],
-          "intonationAndChunking": "Like, / he went out of BOUNDS? ↗ — a guess offered for correction.",
-          "keyDifference": "Only 'of' weakens; the guess itself is clearly articulated."
+          "intonationAndChunking": "LIKE, → / he went out of BOUNDS? ↗ — a statement-form guess with a rise; focus on \"bounds.\"",
+          "keyDifference": "Careful speech says \"went out of\" as three clear words; fluent speech fuses them into [wɛn aʊɾə]."
         },
         "grammar": {
-          "structure": "Like + clause (he went out of bounds) + question intonation — a hypothesis, not an assertion.",
+          "structure": "Discourse marker \"Like\" + declarative clause \"he went out of bounds\" spoken as a question.",
           "points": [
             {
-              "label": "Like 引导猜测",
-              "excerpt": "Like, he went out of bounds?",
-              "explanation": "句首的 Like 在这里不是「喜欢」，而是「比如说、是不是像这样」的试探标记，相当于 So you mean…? 的随口版，后面跟上扬语调等对方纠正。"
+              "label": "Declarative question",
+              "excerpt": "he went out of bounds?",
+              "explanation": "Statement word order with rising pitch checks a guess; \"Did he go out of bounds?\" would be a neutral question without the sense of offering an interpretation."
+            },
+            {
+              "label": "Prepositional phrase as complement",
+              "excerpt": "out of bounds",
+              "explanation": "\"Out of bounds\" acts like an adjective of location after \"went,\" as in \"went out of sight.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a woman guessing at a soccer rule, gesturing toward the field lines on a TV screen, no text.",
-        "naturalSpeechIpa": "/laɪk hi wɛnt aʊt əv baʊndz/"
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman on a couch tracing an imaginary sideline in the air with her finger while asking her boyfriend a question, a soccer match on the TV in the background; warm evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/laɪk hi ˈwɛn ˈaʊɾə ˈbaʊnz/"
       }
     },
     {
       "id": "09",
       "text": "No, out of bounds is when the ball leaves the field.",
       "speaker": "男",
-      "ipa": "/noʊ aʊt əv baʊndz ɪz wɛn ðə bɔl livz ðə fild/",
+      "ipa": "/ˈnoʊ ˈaʊɾə ˈbaʊndzɪz wɛn ðə ˈbɔl ˈlivz ðə ˈfiɫd/",
       "image": "rednote/live-lep074/09.webp",
       "sourcePanels": [
         17
       ],
       "focus": "leaves the field",
       "analysis": {
-        "translation": "不对，「出界」是指球飞出场地外。",
+        "translation": "不是，出界是球出了场地。",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "Yes — 'X is when…' is the standard spoken definition frame in American English, and 'the ball leaves the field' states the rule in the plainest words.",
+          "status": "american",
+          "explanation": "Yes — natural casual American: the informal definition \"X is when ...\" and \"field\" where British English would say \"pitch\"; in soccer specifically, Americans might also say the ball \"goes out of play.\"",
           "evidence": [
-            "Spoken definitions favor 'is when / is where' over dictionary style.",
-            "'The field' is the American word for the playing surface (also 'the pitch' in British usage)."
+            "\"out of bounds is when...\" is the everyday spoken way to define a term, though teachers flag it in formal writing.",
+            "\"the field\" is the American word for the playing area; British speakers say \"the pitch.\"",
+            "\"leaves the field\" correctly makes the ball, not the player, the thing that goes out."
           ]
         },
         "terms": [
           {
-            "term": "field",
-            "chinese": "（比赛）场地；球场",
-            "ipa": "/fild/",
-            "originalMeaning": "The marked playing area. In American sports talk, 'on the field' covers soccer, football and baseball alike; soccer purists also borrow British 'pitch'.",
+            "term": "out of bounds",
+            "chinese": "出界",
+            "ipa": "/ˈaʊt əv ˈbaʊndz/",
+            "originalMeaning": "Outside the legal playing area; here it is used as a noun phrase naming that situation.",
             "synonyms": [
-              "pitch (soccer, British-leaning)",
-              "playing surface"
+              "out of play",
+              "out"
             ],
             "antonyms": [
-              "stands",
-              "sideline (edge area)"
+              "in bounds",
+              "in play"
             ],
             "examples": [
-              "The ball leaves the field — it's a throw-in.",
-              "Players are coming back onto the field."
+              "The ref ruled the ball out of bounds off the defender.",
+              "The cliffs past the fence are out of bounds for hikers."
             ],
-            "historicalEvolution": "Old English feld ('open land'); when games were formalized in the 19th century, the open land became the marked field of play."
+            "historicalEvolution": "First used for areas off-limits to students or soldiers; the sports sense of the edge of a field became common in the late 1800s and 1900s."
+          },
+          {
+            "term": "leave the field",
+            "chinese": "出场地；离开场地",
+            "ipa": "/ˈliv ðə ˈfild/",
+            "originalMeaning": "To go outside the boundaries of the playing area, or for a player, to exit the game; here the ball crosses the outer lines.",
+            "synonyms": [
+              "go out of play",
+              "cross the sideline"
+            ],
+            "antonyms": [
+              "stay in play"
+            ],
+            "examples": [
+              "The ball left the field and landed in the stands.",
+              "He had to leave the field after twisting his ankle."
+            ],
+            "historicalEvolution": "Field 'open land' is Old English; its sports sense of a marked playing area dates from the 1800s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/noʊ aʊt ʌv baʊndz ɪz wɛn ðə bɔl livz ðə fild/",
-          "fastIpa": "/noʊ aʊt əv baʊndz ɪz wɛn ðə bɔl livz ðə fild/",
-          "carefulSpeakerGuide": "NO / out of BOUNDS is when the BALL leaves the FIELD",
+          "slowIpa": "/ˈnoʊ ˈaʊt əv ˈbaʊndz ɪz wɛn ðə ˈbɔl ˈlivz ðə ˈfild/",
+          "fastIpa": "/ˈnoʊ ˈaʊɾə ˈbaʊndzɪz wɛn ðə ˈbɔl ˈlivz ðə ˈfiɫd/",
+          "carefulSpeakerGuide": "NO, / OUT of BOUNDS / is when the BALL / LEAVES the FIELD.",
           "fastSpeechFeatures": [
-            "'of' reduces to /əv/; 'leaves the' links without a break."
+            "\"out of\": t flaps and \"of\" reduces, [ˈaʊɾə].",
+            "\"bounds is\": linked, [ˈbaʊndzɪz].",
+            "\"field\": dark l before final d, [fiɫd]."
           ],
-          "intonationAndChunking": "No, / out of bounds is when the ball leaves the field. ↘ — correction first, then the definition.",
-          "keyDifference": "The fluent version only weakens 'of'; the definition is delivered at teaching pace."
+          "intonationAndChunking": "NO, ↘ / OUT of BOUNDS ↗ / is when the BALL / leaves the FIELD. ↘ — topic rises, definition falls; focus on \"ball\" (contrasting with the player).",
+          "keyDifference": "Careful speech separates \"out of bounds is\"; fluent speech runs it into [aʊɾə baʊndzɪz]."
         },
         "grammar": {
-          "structure": "Definition: subject (out of bounds) + is + when-clause (when the ball leaves the field).",
+          "structure": "Reply \"No,\" + main clause: subject \"out of bounds\" + \"is\" + when-clause \"when the ball leaves the field\" as complement.",
           "points": [
             {
-              "label": "is when 口头定义式",
+              "label": "Phrase used as a noun subject",
+              "excerpt": "out of bounds is",
+              "explanation": "The phrase is quoted as a term and treated as a singular noun, so it takes \"is.\""
+            },
+            {
+              "label": "Informal \"is when\" definition",
               "excerpt": "is when the ball leaves the field",
-              "explanation": "给人讲规则时最自然的定义句式是 X is when…（X 是指当……的时候），比词典式定义好懂十倍：A throw-in is when the ball goes out on the side。"
+              "explanation": "A when-clause gives the situation the term names; common in speech, while formal writing prefers \"means that\" or \"occurs when.\""
+            },
+            {
+              "label": "Simple present for a general rule",
+              "excerpt": "leaves",
+              "explanation": "Present tense states what always happens under the rules, not a single event."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a man explaining a soccer rule with hand gestures while a match plays on TV, no text.",
-        "naturalSpeechIpa": "/noʊ aʊt əv baʊndz ɪz wɛn ðə bɔl livz ðə fild/"
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young man on a couch explaining with his hands, one hand flat as a boundary and the other moving past it, while his girlfriend watches attentively; a soccer ball rolling over the sideline is visible on the TV; warm lamplight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈnoʊ ˈaʊɾə ˈbaʊndzɪz wɛn ðə ˈbɔl ˈlivz ðə ˈfiɫd/"
       }
     },
     {
       "id": "10",
       "text": "Offside is about where you're standing when the ball is played.",
       "speaker": "男",
-      "ipa": "/ˌɔfˈsaɪd ɪz əˈbaʊt wɛr jər ˈstændɪŋ wɛn ðə bɔl ɪz pleɪd/",
+      "ipa": "/ˌɔfˈsaɪdz əˈbaʊʔ wɛr jər ˈstændɪŋ wɛn ðə ˈbɔlz ˈpleɪd/",
       "image": "rednote/live-lep074/10.webp",
       "sourcePanels": [
         18
       ],
       "focus": "where you're standing",
       "analysis": {
-        "translation": "越位说的是传球那一刻你站的位置。",
+        "translation": "越位看的是球传出那一刻你站在哪儿。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'X is about…' is the plain American way to state what a rule really concerns, and 'when the ball is played' is the exact phrase commentators use for the moment of the pass.",
+          "explanation": "Yes — a natural, accurate lay explanation in any variety; \"when the ball is played\" is standard soccer wording for the moment a teammate passes.",
           "evidence": [
-            "'It's about timing/position' is how US coaches simplify rules.",
-            "Broadcast English: 'He was offside when the ball was played.'"
+            "\"X is about...\" is the usual casual way to say what something depends on.",
+            "Generic \"you\" makes the rule sound like advice to any player.",
+            "\"the ball is played\" is soccer jargon for the moment of a pass, used in the US and UK alike."
           ]
         },
         "terms": [
           {
-            "term": "when the ball is played",
-            "chinese": "传球的那一刻（出脚瞬间）",
-            "ipa": "/wɛn ðə bɔl ɪz pleɪd/",
-            "originalMeaning": "The instant a teammate kicks the ball toward you — offside position is judged at that moment, not when you receive it. 'Played' here means kicked/passed.",
+            "term": "be about",
+            "chinese": "关键在于；讲的是",
+            "ipa": "/bi əˈbaʊt/",
+            "originalMeaning": "To have something as its main point or deciding factor; here, offside is decided by position.",
             "synonyms": [
-              "at the moment of the pass",
-              "when the pass is made"
+              "come down to",
+              "depend on",
+              "have to do with"
             ],
-            "antonyms": [
-              "when the ball arrives"
-            ],
+            "antonyms": [],
             "examples": [
-              "You judge offside when the ball is played, not when it lands.",
-              "She was onside when the ball was played through."
+              "Good negotiating is about knowing when to walk away.",
+              "This isn't about the money; it's about respect."
             ],
-            "historicalEvolution": "'Play' the ball (kick it into action) is as old as organized football; the passive 'is played' became the rulebook's fixed phrase for the pass moment."
+            "historicalEvolution": "About meant 'around, on the outside of' in Old English; the sense 'concerning' developed in Middle English, and 'having as its essence' is a later extension."
+          },
+          {
+            "term": "where you're standing",
+            "chinese": "你站的位置",
+            "ipa": "/wɛr jʊr ˈstændɪŋ/",
+            "originalMeaning": "Your physical position at a given moment; figuratively, also your viewpoint (\"from where I'm standing\"). Here it is literal: the player's position on the field.",
+            "synonyms": [
+              "your position",
+              "where you are"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can you see the stage from where you're standing?",
+              "From where I'm standing, the deal looks pretty fair."
+            ],
+            "historicalEvolution": "A transparent combination of where and stand, both Old English; the figurative 'point of view' use is modern."
+          },
+          {
+            "term": "the ball is played",
+            "chinese": "球被传出",
+            "ipa": "/ðə ˈbɔl ɪz ˈpleɪd/",
+            "originalMeaning": "In soccer, the moment a player passes or touches the ball; offside is judged at that instant.",
+            "synonyms": [
+              "the ball is passed",
+              "the pass is made"
+            ],
+            "antonyms": [],
+            "examples": [
+              "You have to be level with the defender when the ball is played.",
+              "He started his run a split second before the ball was played."
+            ],
+            "historicalEvolution": "Play with a ball as its object dates back centuries; this passive phrase is the wording of modern soccer's offside law."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˌɔfˈsaɪd ɪz əˈbaʊt wɛr ju ɑr ˈstændɪŋ wɛn ðə bɔl ɪz pleɪd/",
-          "fastIpa": "/ˌɔfˈsaɪd ɪz əˈbaʊt wɛr jər ˈstændɪŋ wɛn ðə bɔl ɪz pleɪd/",
-          "carefulSpeakerGuide": "Off-SIDE is a-BOUT where you're STAND-ing when the ball is PLAYED",
+          "slowIpa": "/ˌɔfˈsaɪd ɪz əˈbaʊt wɛr jʊr ˈstændɪŋ wɛn ðə ˈbɔl ɪz ˈpleɪd/",
+          "fastIpa": "/ˌɔfˈsaɪdz əˈbaʊʔ wɛr jər ˈstændɪŋ wɛn ðə ˈbɔlz ˈpleɪd/",
+          "carefulSpeakerGuide": "OFF-side is a-BOUT / where you're STAND-ing / when the BALL is PLAYED.",
           "fastSpeechFeatures": [
-            "'you're' compresses to /jər/ inside the where-clause."
+            "\"Offside is\": contracted to [ˌɔfˈsaɪdz].",
+            "\"about where\": t becomes a glottal stop, [əˈbaʊʔ wɛr].",
+            "\"you're\": weak form [jər].",
+            "\"ball is\": contracted to [bɔlz]."
           ],
-          "intonationAndChunking": "Offside is about / where you're standing / when the ball is played. ↘ — three chunks: topic, position, moment.",
-          "keyDifference": "Fluent speech shrinks 'you are'; careful speech keeps the full form for teaching clarity."
+          "intonationAndChunking": "OFFside is aBOUT / where you're STANDing ↗ / when the ball is PLAYED. ↘ — focus on \"standing\" and \"played\": position and timing.",
+          "keyDifference": "Careful speech keeps both \"is\" forms full; fluent speech contracts them to [z] and reduces \"you're\" to [jər]."
         },
         "grammar": {
-          "structure": "Offside + is about + where-clause (where you're standing) + when-clause (when the ball is played, passive).",
+          "structure": "Main clause \"Offside is about\" + object clause \"where you're standing\" + time clause \"when the ball is played.\"",
           "points": [
             {
-              "label": "is about 讲规则本质",
-              "excerpt": "Offside is about",
-              "explanation": "「X 的关键在于……」用 X is about + 名词/从句：Offside is about position and timing。比 The rule of offside is… 口语得多，是解说和教学的常用开场。"
+              "label": "Wh-clause as object of a preposition",
+              "excerpt": "about where you're standing",
+              "explanation": "The embedded question \"where you're standing\" uses statement word order (not \"where are you standing\") because it acts as a noun after \"about.\""
             },
             {
-              "label": "被动语态 is played",
-              "excerpt": "when the ball is played",
-              "explanation": "规则描述里常用被动：when the ball is played（球被传出的那一刻），因为重点是球和时机，不是传球的人是谁。"
+              "label": "Generic you",
+              "excerpt": "you're",
+              "explanation": "\"You\" means any player, making the rule general and conversational."
+            },
+            {
+              "label": "Passive voice",
+              "excerpt": "the ball is played",
+              "explanation": "The passive focuses on the moment of the pass, not on who passes; \"when your teammate plays the ball\" would be longer."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a man explaining the offside rule with a diagram-like gesture, soccer match frozen on TV, no text.",
-        "naturalSpeechIpa": "/ˌɔfˈsaɪd ɪz əˈbaʊt wɛr jər ˈstændɪŋ wɛn ðə bɔl ɪz pleɪd/"
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young man on a couch holding up two fingers on one hand and one on the other, mimicking a player's position relative to a defender, as he explains to his attentive girlfriend; soccer match paused on the TV; warm evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌɔfˈsaɪdz əˈbaʊʔ wɛr jər ˈstændɪŋ wɛn ðə ˈbɔlz ˈpleɪd/"
       }
     },
     {
       "id": "11",
       "text": "Oh! So it's not about the lines on the ground.",
       "speaker": "女",
-      "ipa": "/oʊ soʊ ɪts nɑt əˈbaʊt ðə laɪnz ɑn ðə ɡraʊnd/",
+      "ipa": "/ˈoʊ soʊ ɪts ˈnɑɾəˈbaʊt ðə ˈlaɪnz ɑn ðə ˈɡraʊnd/",
       "image": "rednote/live-lep074/11.webp",
       "sourcePanels": [
         19
       ],
       "focus": "lines on the ground",
       "analysis": {
-        "translation": "噢！所以跟地上的线没关系。",
+        "translation": "哦！所以跟地上的线没关系。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'So it's not about…' is the standard 'aha' restatement: she repeats the rule's logic in negative form to check she has it.",
+          "explanation": "Yes — natural for a newcomer working it out; a fan would say \"the lines on the field\" rather than \"on the ground,\" but the line is fine coming from a non-fan.",
           "evidence": [
-            "Learners and natives alike confirm understanding with 'So it's not about X, it's about Y.'",
-            "'The lines on the ground' is a plain description of field markings."
+            "\"Oh! So...\" marks a sudden realization followed by a conclusion.",
+            "\"it's not about\" naturally echoes the previous speaker's \"is about.\"",
+            "\"on the field\" is the usual sports wording; \"on the ground\" sounds like an outsider's description."
           ]
         },
         "terms": [
           {
-            "term": "not about",
-            "chinese": "关键不在……；与……无关",
-            "ipa": "/nɑt əˈbaʊt/",
-            "originalMeaning": "The negative half of the 'is about' frame: it rules out the wrong explanation. 'It's not about the lines' = the lines are irrelevant to this rule.",
+            "term": "so",
+            "chinese": "所以说",
+            "ipa": "/soʊ/",
+            "originalMeaning": "A discourse marker introducing a conclusion the speaker has just drawn; here she sums up what she understood.",
             "synonyms": [
-              "not a question of",
-              "nothing to do with"
+              "so then",
+              "in other words"
+            ],
+            "antonyms": [],
+            "examples": [
+              "So you're not coming tonight?",
+              "So the meeting's been moved to Thursday."
+            ],
+            "historicalEvolution": "So is Old English swā; its use to open a conclusion or summary in conversation is long established."
+          },
+          {
+            "term": "not about",
+            "chinese": "跟……无关；重点不在",
+            "ipa": "/ˈnɑt əˈbaʊt/",
+            "originalMeaning": "Used to say that something is not the key factor or point; here the lines are not what decides offside.",
+            "synonyms": [
+              "has nothing to do with",
+              "doesn't depend on"
             ],
             "antonyms": [
-              "all about"
+              "all about",
+              "comes down to"
             ],
             "examples": [
-              "It's not about the lines — it's about where the players are.",
-              "Winning isn't about luck here; it's about timing."
+              "It's not about winning; it's about having fun.",
+              "This job isn't about the title, it's about the experience."
             ],
-            "historicalEvolution": "'About' (Old English onbūtan, 'around') developed the 'concerning' sense in Middle English; the 'not about X' dismissal is its modern argumentative use."
+            "historicalEvolution": "The negative of \"be about\" in the 'having as its essence' sense; both are modern conversational uses of about."
+          },
+          {
+            "term": "lines on the ground",
+            "chinese": "地上的线",
+            "ipa": "/ˈlaɪnz ɑn ðə ˈɡraʊnd/",
+            "originalMeaning": "Painted markings on a playing surface; fans and coaches usually call them \"the lines on the field\" or \"the markings.\"",
+            "synonyms": [
+              "field markings",
+              "lines on the field"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The lines on the court were freshly painted for the tournament.",
+              "Kids used chalk to draw lines on the driveway for a game."
+            ],
+            "historicalEvolution": "A literal description; marked boundary lines on sports fields became standard in the 1800s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊ soʊ ɪts nɑt əˈbaʊt ðə laɪnz ɑn ðə ɡraʊnd/",
-          "fastIpa": "/oʊ soʊ ɪts nɑt əˈbaʊt ðə laɪnz ɑn ðə ɡraʊnd/",
-          "carefulSpeakerGuide": "OH / so it's NOT a-BOUT the LINES on the GROUND",
+          "slowIpa": "/ˈoʊ ˈsoʊ ɪts ˈnɑt əˈbaʊt ðə ˈlaɪnz ɑn ðə ˈɡraʊnd/",
+          "fastIpa": "/ˈoʊ soʊ ɪts ˈnɑɾəˈbaʊt ðə ˈlaɪnz ɑn ðə ˈɡraʊnd/",
+          "carefulSpeakerGuide": "OH! / So it's NOT a-BOUT / the LINES on the GROUND.",
           "fastSpeechFeatures": [
-            "'it's not' stays firm — the negation carries her correction of herself."
+            "\"not about\": t flaps before the vowel, [ˈnɑɾəˈbaʊt].",
+            "\"lines on\": linked, [laɪnzɑn].",
+            "\"the\": weak [ðə] in both places."
           ],
-          "intonationAndChunking": "Oh! / So it's not about the lines on the ground. ↘ — realization lands with a fall.",
-          "keyDifference": "Delivered at thinking-aloud pace in both registers; no reductions to speak of."
+          "intonationAndChunking": "OH! ↘ / so it's NOT about ↗ / the LINES on the ground. ↘ — focus on \"not\" and \"lines.\"",
+          "keyDifference": "Careful speech separates \"not about\"; fluent speech flaps the t, [nɑɾəbaʊt]."
         },
         "grammar": {
-          "structure": "So + it's not about + noun phrase — negative restatement of the previous explanation.",
+          "structure": "Interjection \"Oh!\" + discourse marker \"So\" + negative clause \"it's not about the lines on the ground.\"",
           "points": [
             {
-              "label": "So 引出推论",
-              "excerpt": "So it's not about",
-              "explanation": "听完讲解后用 So 开头复述推论（「所以……」），是确认理解的标准动作；用否定式复述（not about the lines）能同时排除掉自己的错误假设。"
+              "label": "Dummy it referring to the rule",
+              "excerpt": "it's not about",
+              "explanation": "\"It\" refers to offside as a concept; the negative contradicts her earlier guess."
+            },
+            {
+              "label": "Prepositional phrase as postmodifier",
+              "excerpt": "the lines on the ground",
+              "explanation": "\"on the ground\" follows and identifies which lines are meant."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a woman on a couch having a realization about a soccer rule, finger raised, no text.",
-        "naturalSpeechIpa": "/oʊ soʊ ɪts nɑt əˈbaʊt ðə laɪnz ɑn ðə ɡraʊnd/"
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman on a couch with a dawning look of understanding, one finger raised, while her boyfriend nods; a soccer field with white lines is visible on the TV behind; warm living-room light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈoʊ soʊ ɪts ˈnɑɾəˈbaʊt ðə ˈlaɪnz ɑn ðə ˈɡraʊnd/"
       }
     },
     {
       "id": "12",
       "text": "It's about where the players are standing at that moment.",
       "speaker": "女",
-      "ipa": "/ɪts əˈbaʊt wɛr ðə ˈpleɪərz ər ˈstændɪŋ ət ðæt ˈmoʊmənt/",
+      "ipa": "/ɪtsəˈbaʊʔ wɛr ðə ˈpleɪərz ər ˈstændɪŋ əʔ ˈðæʔ ˈmoʊmənt/",
       "image": "rednote/live-lep074/12.webp",
       "sourcePanels": [
         20
       ],
       "focus": "at that moment",
       "analysis": {
-        "translation": "是关于球员在那一刻所站的位置。",
+        "translation": "关键是那一刻球员们站在哪儿。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — her positive restatement mirrors his wording almost exactly, which is how people lock in a new rule; 'at that moment' pins the judgment to the instant of the pass.",
+          "explanation": "Yes — natural everywhere; she restates the rule in her own words using the same \"It's about where...\" frame.",
           "evidence": [
-            "Repeating the teacher's frame ('It's about where…') is natural confirmation behavior.",
-            "'At that moment' (not 'in that moment') is the standard American collocation for a point in time."
+            "\"It's about where...\" parallels the previous line's \"it's not about,\" a natural correction pattern.",
+            "\"at that moment\" pins the position to one instant, which is the heart of the rule.",
+            "No regional marking; this would sound the same in British or Australian English."
           ]
         },
         "terms": [
           {
             "term": "at that moment",
-            "chinese": "在那一刻；在当时那一瞬间",
-            "ipa": "/ət ðæt ˈmoʊmənt/",
-            "originalMeaning": "The precise instant being referenced — for offside, the instant the pass is struck. 'At' treats the moment as a point on the timeline.",
+            "chinese": "在那一刻",
+            "ipa": "/æt ˈðæt ˈmoʊmənt/",
+            "originalMeaning": "At one specific point in time already mentioned or understood; here, the instant the ball is passed.",
             "synonyms": [
               "at that instant",
-              "right then"
+              "right then",
+              "at that point"
             ],
             "antonyms": [
-              "later",
-              "by the end"
+              "at all times",
+              "throughout"
             ],
             "examples": [
-              "What matters is where he was at that moment.",
-              "At that moment, the whistle blew."
+              "At that moment, I realized I'd left my keys inside.",
+              "She happened to be looking out the window at that moment."
             ],
-            "historicalEvolution": "'Moment' comes from Latin momentum ('movement, instant'); the phrase 'at the moment' has marked precise instants since the 17th century."
+            "historicalEvolution": "Moment comes from Latin momentum, 'movement, instant'; the phrase \"at that moment\" has been standard since early modern English."
+          },
+          {
+            "term": "it's about",
+            "chinese": "关键在于",
+            "ipa": "/ɪts əˈbaʊt/",
+            "originalMeaning": "Introduces what something really depends on or is centered on; here, what offside is judged by.",
+            "synonyms": [
+              "it comes down to",
+              "it depends on"
+            ],
+            "antonyms": [
+              "it has nothing to do with"
+            ],
+            "examples": [
+              "It's about showing up every day, even when you don't feel like it.",
+              "For him, it's about the people, not the paycheck."
+            ],
+            "historicalEvolution": "A modern conversational use of about in the sense 'having as its essence.'"
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪts əˈbaʊt wɛr ðə ˈpleɪərz ɑr ˈstændɪŋ æt ðæt ˈmoʊmənt/",
-          "fastIpa": "/ɪts əˈbaʊt wɛr ðə ˈpleɪərz ər ˈstændɪŋ ət ðæt ˈmoʊmənt/",
-          "carefulSpeakerGuide": "It's a-BOUT where the PLAY-ers are STAND-ing at that MO-ment",
+          "slowIpa": "/ɪts əˈbaʊt wɛr ðə ˈpleɪərz ɑr ˈstændɪŋ æt ˈðæt ˈmoʊmənt/",
+          "fastIpa": "/ɪtsəˈbaʊʔ wɛr ðə ˈpleɪərz ər ˈstændɪŋ əʔ ˈðæʔ ˈmoʊmənt/",
+          "carefulSpeakerGuide": "It's a-BOUT / where the PLAY-ers are STAND-ing / at THAT MO-ment.",
           "fastSpeechFeatures": [
-            "'are' and 'at' both reduce to schwa forms around the stressed words."
+            "\"It's about\": linked, [ɪtsəˈbaʊt], with a glottal t before \"where.\"",
+            "\"are\": weak form [ər].",
+            "\"at that\": both t's become glottal stops, [əʔ ˈðæʔ]."
           ],
-          "intonationAndChunking": "It's about where the players are standing / at that moment. ↘ — the time phrase closes the rule neatly.",
-          "keyDifference": "Fluent speech weakens 'are' and 'at'; the content words keep full stress in both."
+          "intonationAndChunking": "It's about where the PLAYers are STANDing ↗ / at THAT moment. ↘ — focus on \"that,\" stressing the precise instant.",
+          "keyDifference": "Careful speech says \"at that\" with released t's; fluent speech turns both into glottal stops and weakens \"are\" to [ər]."
         },
         "grammar": {
-          "structure": "It's about + where-clause (where the players are standing) + time phrase (at that moment).",
+          "structure": "Main clause \"It's about\" + object wh-clause \"where the players are standing\" + time adverbial \"at that moment.\"",
           "points": [
             {
-              "label": "at that moment 的介词",
-              "excerpt": "at that moment",
-              "explanation": "表示「在某个瞬间」用 at：at that moment / at the moment / at 3 p.m.。中国学生常误用 in——in 多用于较长的时间段（in the morning, in 2024）。"
+              "label": "Present progressive for position at a moment",
+              "excerpt": "are standing",
+              "explanation": "The progressive frames position as a temporary state at one instant; \"stand\" would sound like a habit."
+            },
+            {
+              "label": "Embedded wh-clause",
+              "excerpt": "where the players are standing",
+              "explanation": "Statement word order inside a clause that functions as the object of \"about.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a woman summarizing a soccer rule back to her friend, nodding as she speaks, no text.",
-        "naturalSpeechIpa": "/ɪts əˈbaʊt wɛr ðə ˈpleɪərz ər ˈstændɪŋ ət ðæt ˈmoʊmənt/"
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman on a couch confidently explaining back to her boyfriend, holding her hand still in mid-air as if freezing a moment, a paused soccer replay on the TV behind; warm evening lamplight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪtsəˈbaʊʔ wɛr ðə ˈpleɪərz ər ˈstændɪŋ əʔ ˈðæʔ ˈmoʊmənt/"
       }
     },
     {
       "id": "13",
       "text": "Exactly. It's a timing thing.",
       "speaker": "男",
-      "ipa": "/ɪɡˈzæktli ɪts ə ˈtaɪmɪŋ θɪŋ/",
+      "ipa": "/ɪɡˈzækli ɪtsə ˈtaɪmɪŋ θɪŋ/",
       "image": "rednote/live-lep074/13.webp",
       "sourcePanels": [
         22
       ],
       "focus": "timing thing",
       "analysis": {
-        "translation": "对，这就是个时机的问题。",
+        "translation": "对。关键在时机。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — 'It's a … thing' ('It's a timing thing', 'It's a money thing') is a very American way to name the essence of an issue in two words.",
+          "explanation": "Yes — natural casual American: \"a ___ thing\" is a very common colloquial way to name the kind of issue something is.",
           "evidence": [
-            "The frame 'It's a X thing' summarizes any topic: 'It's a trust thing.'",
-            "It lets a speaker sound conclusive without a technical lecture."
+            "\"a timing thing\" uses \"thing\" to mean 'a matter of,' typical of relaxed American speech.",
+            "\"Exactly.\" confirms she has restated it correctly.",
+            "More neutral wording would be \"It's all about timing.\""
           ]
         },
         "terms": [
           {
             "term": "a timing thing",
-            "chinese": "时机问题；关键看时机",
+            "chinese": "时机的问题",
             "ipa": "/ə ˈtaɪmɪŋ θɪŋ/",
-            "originalMeaning": "The issue boils down to when something happens, not where or how. Offside is judged at one instant, so the whole rule is 'a timing thing'.",
+            "originalMeaning": "\"A ___ thing\" means 'a matter of ___' (\"It's a money thing\"); here, offside is a matter of timing.",
             "synonyms": [
-              "a question of timing",
+              "a matter of timing",
               "all about timing"
             ],
+            "antonyms": [],
+            "examples": [
+              "It's not personal; it's a scheduling thing.",
+              "I don't drink coffee late. It's a sleep thing."
+            ],
+            "historicalEvolution": "Thing meaning 'matter, issue' is old; the colloquial \"a [noun] thing\" pattern became especially common in American speech in the late 1900s."
+          },
+          {
+            "term": "Exactly.",
+            "chinese": "没错。",
+            "ipa": "/ɪɡˈzæktli/",
+            "originalMeaning": "A one-word reply confirming that what was just said is completely right.",
+            "synonyms": [
+              "Precisely.",
+              "Right.",
+              "You got it."
+            ],
             "antonyms": [
-              "a position thing (in this contrast)"
+              "Not quite."
             ],
             "examples": [
-              "Comedy is a timing thing — pause half a second and the joke dies.",
-              "Don't worry about the place; it's a timing thing."
+              "\"So it's cheaper to book early?\" \"Exactly.\"",
+              "\"You mean we skip the first step?\" \"Exactly.\""
             ],
-            "historicalEvolution": "'Timing' as a noun (the choice of when) is a 19th-century coinage from sports and theater; 'a … thing' as an essence-label is late-20th-century American speech."
+            "historicalEvolution": "From exact (Latin exactus, 'precise'); used alone as an agreeing reply since the 1800s."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ɪɡˈzæktli ɪts ə ˈtaɪmɪŋ θɪŋ/",
-          "fastIpa": "/ɪɡˈzæktli ɪts ə ˈtaɪmɪŋ θɪŋ/",
-          "carefulSpeakerGuide": "Ex-ACT-ly / It's a TIM-ing thing",
+          "fastIpa": "/ɪɡˈzækli ɪtsə ˈtaɪmɪŋ θɪŋ/",
+          "carefulSpeakerGuide": "ig-ZACT-ly. / It's a TIM-ing thing.",
           "fastSpeechFeatures": [
-            "Two tidy chunks; 'it's a' links into one beat."
+            "\"Exactly\": t drops between k and l, [ɪɡˈzækli].",
+            "\"It's a\": linked, [ɪtsə].",
+            "\"thing\": unstressed after \"timing,\" which carries the focus."
           ],
-          "intonationAndChunking": "Exactly. ↘ / It's a TIMING thing. ↘ — two falling beats: verdict, then summary.",
-          "keyDifference": "None — a summary sentence delivered the same way in both registers."
+          "intonationAndChunking": "eXACTly. ↘ / It's a TIMing thing. ↘ — focus on \"timing\"; \"thing\" stays low.",
+          "keyDifference": "Careful speech stresses both \"timing\" and \"thing\"; fluent speech keeps \"thing\" light and drops the t of \"exactly.\""
         },
         "grammar": {
-          "structure": "It's + a + noun-modifier (timing) + thing — a classifying summary.",
+          "structure": "Reply \"Exactly.\" + clause: subject \"It\" + \"'s\" + complement \"a timing thing.\"",
           "points": [
             {
-              "label": "It's a … thing 句式",
-              "excerpt": "It's a timing thing",
-              "explanation": "把任何复杂问题归结为「这是个 X 问题」：It's a money thing（钱的问题）、It's a guy thing（男生才懂的事）。名词放 thing 前面作定语即可。"
+              "label": "Noun used as a modifier",
+              "excerpt": "a timing thing",
+              "explanation": "\"Timing\" modifies \"thing\" like an adjective, naming the type of issue; the stress falls on the modifier, not on \"thing.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a man smiling and nodding, summing up a sports rule for his friend on a couch, no text.",
-        "naturalSpeechIpa": "/ɪɡˈzæktli ɪts ə ˈtaɪmɪŋ θɪŋ/"
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young man on a couch tapping his wrist where a watch would be while smiling at his girlfriend, a soccer game on the TV behind them; warm living-room lighting at night. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪɡˈzækli ɪtsə ˈtaɪmɪŋ θɪŋ/"
       }
     },
     {
       "id": "14",
       "text": "I know this one!",
       "speaker": "女",
-      "ipa": "/aɪ noʊ ðɪs wʌn/",
+      "ipa": "/aɪ ˈnoʊ ðɪs ˈwʌn/",
       "image": "rednote/live-lep074/14.webp",
       "sourcePanels": [
         26
@@ -887,54 +1139,56 @@
         "translation": "这个我知道！",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'I know this one!' is the universal eager-student cry, in American classrooms and game nights alike.",
+          "explanation": "Yes — the natural way, in any English, to claim the answer to a quiz-like question before giving it.",
           "evidence": [
-            "The exclamation claims the coming question before it is asked.",
-            "'This one' (not 'this') points at the specific item on screen."
+            "\"this one\" refers to the question or item being asked about, as in a quiz.",
+            "The exclamation signals eagerness, like a student raising a hand."
           ]
         },
         "terms": [
           {
-            "term": "this one",
-            "chinese": "这一个（特指眼下这个）",
-            "ipa": "/ðɪs wʌn/",
-            "originalMeaning": "'One' substitutes for the noun (this play, this rule), letting 'this one' single out the item in front of you.",
+            "term": "I know this one",
+            "chinese": "这个我知道",
+            "ipa": "/aɪ ˈnoʊ ðɪs ˈwʌn/",
+            "originalMeaning": "Said when you recognize a question and are sure of the answer, especially in a quiz or game; here she is eager to name the next term.",
             "synonyms": [
-              "this",
-              "that one (farther away)"
+              "Ooh, I've got this",
+              "I've got this one"
             ],
             "antonyms": [
-              "the other one"
+              "No idea",
+              "You've got me"
             ],
             "examples": [
-              "Wait — I know this one! That's the goalkeeper.",
-              "Not that one, this one."
+              "\"What's the capital of Australia?\" \"Wait, I know this one!\"",
+              "She hit the buzzer and shouted, \"I know this one!\""
             ],
-            "historicalEvolution": "'One' as a noun substitute is Old English ān; 'this one' as an eager claim is its modern conversational form."
+            "historicalEvolution": "A transparent everyday phrase; its association with quiz games and classroom questions is modern."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ noʊ ðɪs wʌn/",
-          "fastIpa": "/aɪ noʊ ðɪs wʌn/",
-          "carefulSpeakerGuide": "I KNOW this one",
+          "slowIpa": "/aɪ ˈnoʊ ˈðɪs wʌn/",
+          "fastIpa": "/aɪ ˈnoʊ ðɪs ˈwʌn/",
+          "carefulSpeakerGuide": "I KNOW this one!",
           "fastSpeechFeatures": [
-            "Excitement raises pitch and lengthens 'know'."
+            "\"I know\": smooth glide between the diphthongs, [aɪ ˈnoʊ].",
+            "\"this one\": s links directly into w, [ðɪs wʌn]."
           ],
-          "intonationAndChunking": "I know THIS one! ↗ — eager rise, hand-up energy.",
-          "keyDifference": "No reductions; enthusiasm is the whole signal."
+          "intonationAndChunking": "I KNOW this one! ↘ — one group; focus on \"know,\" said brightly.",
+          "keyDifference": "Careful speech may stress \"this\"; fluent eager speech puts the peak on \"know\" and glides through \"this one.\""
         },
         "grammar": {
-          "structure": "I know + demonstrative phrase (this one).",
+          "structure": "Single clause: subject \"I\" + verb \"know\" + object \"this one.\"",
           "points": [
             {
-              "label": "this one 的 one 代词用法",
+              "label": "Pronoun one",
               "excerpt": "this one",
-              "explanation": "one 在这里代替前面的名词（这个画面/这条规则），避免重复：this one / that one / the red one。特指某个具体物件时比单独 this 更明确。"
+              "explanation": "\"One\" stands in for \"question\" or \"item,\" avoiding repetition of the noun."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: an excited woman pointing at a TV screen, eager to answer, during a soccer match, no text.",
-        "naturalSpeechIpa": "/aɪ noʊ ðɪs wʌn/"
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman on a living-room couch eagerly raising her hand like a student, grinning at her boyfriend, a soccer goalkeeper visible on the TV behind; warm evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈnoʊ ðɪs ˈwʌn/"
       }
     },
     {
@@ -942,7 +1196,7 @@
       "text": "It's goalkeeper.",
       "speaker": "男",
       "sourceText": "That's the goal guard, right?",
-      "ipa": "/ɪts ˈɡoʊlˌkipər/",
+      "ipa": "/ɪts ˈɡoʊɫˌkipɚ/",
       "image": "rednote/live-lep074/15.webp",
       "sourcePanels": [
         27,
@@ -951,13 +1205,13 @@
       ],
       "focus": "goalkeeper",
       "analysis": {
-        "translation": "那是守门员（goalkeeper）。",
+        "translation": "是 goalkeeper。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'goalkeeper' is the correct word everywhere in English. The learner's guess in the original line, 'goal guard', is not an English word at all: she built it by translating 守门员 piece by piece. The video itself flags it with a red ✗ and the man corrects it here; his echo 'Goal... guard?' (the middle panel) is pure disbelief.",
+          "explanation": "Yes — natural as a correction that names the word itself (\"It's 'goalkeeper'\"); without that naming sense it would need an article, \"It's the goalkeeper.\" Americans also often say \"goalie.\"",
           "evidence": [
-            "Dictionaries list goalkeeper (and the short form keeper); 'goal guard' appears in no dictionary.",
-            "The correction pattern 'It's X' (not 'It is called X') is the natural way to supply the right term."
+            "The bare noun works because the speaker is citing the term, as in \"It's called goalkeeper.\"",
+            "\"goalkeeper\" is the official term everywhere; \"goalie\" is very common in casual American speech."
           ]
         },
         "terms": [
@@ -965,190 +1219,216 @@
             "term": "goalkeeper",
             "chinese": "守门员",
             "ipa": "/ˈɡoʊlˌkipər/",
-            "originalMeaning": "The one player allowed to handle the ball, defending the goal. A compound of 'goal' + 'keeper' — the person who keeps (guards) the goal; often shortened to 'keeper'.",
+            "originalMeaning": "The player who defends the goal and, in soccer, is allowed to use their hands inside the penalty area; here it corrects an invented word.",
             "synonyms": [
-              "keeper",
-              "goalie (North American, informal)"
+              "goalie",
+              "keeper"
             ],
             "antonyms": [
               "striker",
-              "outfield player"
+              "forward"
             ],
             "examples": [
-              "It's goalkeeper — there's no such word as 'goal guard'.",
-              "The goalkeeper is the only one who can use his hands."
+              "Their goalkeeper made three incredible saves in the first half.",
+              "My son wants to try out as goalkeeper this season."
             ],
-            "historicalEvolution": "'Keep' in the sense 'guard, defend' is Old English cēpan's cousin sense via Middle English kepen ('watch over'); 'goalkeeper' was fixed as the position name when football positions were codified in the 19th century."
+            "historicalEvolution": "A compound of goal and keeper, in use since the 1800s as football rules were codified; \"goalie\" is a 1900s informal shortening."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ɪts ˈɡoʊlˌkipər/",
-          "fastIpa": "/ɪts ˈɡoʊlˌkipər/",
-          "carefulSpeakerGuide": "It's GOAL-keep-er",
+          "fastIpa": "/ɪts ˈɡoʊɫˌkipɚ/",
+          "carefulSpeakerGuide": "It's GOAL-keep-er.",
           "fastSpeechFeatures": [
-            "Primary stress on 'goal', secondary on 'keep'; both /r/ endings are rhotic."
+            "\"goalkeeper\": dark l before k, [ɡoʊɫ].",
+            "\"-keeper\": final syllable reduces to [pɚ]."
           ],
-          "intonationAndChunking": "It's GOALKEEPER. ↘ — the correction lands flat and final.",
-          "keyDifference": "None — a correction is pronounced with full clarity on purpose."
+          "intonationAndChunking": "It's GOALkeeper. ↘ — one group; primary stress on \"goal.\"",
+          "keyDifference": "Careful speech may give \"keep\" nearly equal weight; fluent speech keeps the main stress on \"goal\" and reduces \"-er.\""
         },
         "grammar": {
-          "structure": "It's + noun (goalkeeper) — the term-supplying sentence, with the article dropped in quick correction speech (fuller: He's the goalkeeper).",
+          "structure": "Single clause: subject \"It\" + \"'s\" + bare noun complement \"goalkeeper,\" used as the name of a term.",
           "points": [
             {
-              "label": "生造词的典型来源",
+              "label": "Bare noun naming a word",
               "excerpt": "It's goalkeeper",
-              "explanation": "goal guard 是把「守-门-员」逐字直译的产物：英语里守门员是 goalkeeper（keep = 守护），而 guard 多指保安/警卫。纠正时记住整个词块，不要拆开重组。"
+              "explanation": "No article because the noun is cited as a word (the answer to \"What's it called?\"); describing the person would need \"It's the goalkeeper.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a man correcting his friend with the right soccer word while a goalkeeper makes a save on TV, no text.",
-        "naturalSpeechIpa": "/ɪts ˈɡoʊlˌkipər/"
+        "imagePrompt": "Photorealistic 16:9 medium shot of a couple on a couch, the young man pointing at a TV that shows a soccer goalkeeper in gloves diving to make a save, his girlfriend following his gesture; warm evening living-room light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪts ˈɡoʊɫˌkipɚ/"
       }
     },
     {
       "id": "16",
       "text": "The one who uses hands.",
       "speaker": "女",
-      "ipa": "/ðə wʌn hu ˈjuzɪz hændz/",
+      "ipa": "/ðə ˈwʌn u ˈjuzɪz ˈhænz/",
       "image": "rednote/live-lep074/16.webp",
       "sourcePanels": [
         30
       ],
       "focus": "uses hands",
       "analysis": {
-        "translation": "就是那个可以用手（拦球）的。",
+        "translation": "就是可以用手的那个。",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "Yes — defining a player as 'the one who…' is the natural fallback when you have just learned (or half-forgotten) the exact title.",
+          "status": "not_american",
+          "explanation": "No — \"uses hands\" without a possessive sounds non-native; Americans say \"The one who can use his hands\" or \"The one who's allowed to use their hands.\"",
           "evidence": [
-            "'The one who…' descriptions are how Americans identify people without names or titles.",
-            "The defining fact is right: the keeper is the only player who may use hands (inside the box)."
+            "English normally needs a possessive with body parts after use: \"use his hands,\" not \"use hands.\"",
+            "The point is permission, so \"can\" or \"is allowed to\" fits better than plain \"uses.\"",
+            "\"The one who...\" as a fragment identifying someone is natural."
           ]
         },
         "terms": [
           {
-            "term": "the one who…",
-            "chinese": "那个……的人（用特征指人）",
-            "ipa": "/ðə wʌn hu/",
-            "originalMeaning": "The identification frame: pick the person out by what they do — 'the one who uses hands', 'the one who scored'.",
+            "term": "the one who",
+            "chinese": "……的那个人",
+            "ipa": "/ðə ˈwʌn hu/",
+            "originalMeaning": "Used to identify a person by what they do or did; here it picks out the goalkeeper among the players.",
             "synonyms": [
-              "the player that…",
-              "the guy who… (casual)"
+              "the person who",
+              "the guy who"
             ],
             "antonyms": [],
             "examples": [
-              "The goalkeeper — the one who uses hands.",
-              "Ask the one who works at the front desk."
+              "She's the one who organized the whole fundraiser.",
+              "Is he the one who fixed your car last time?"
             ],
-            "historicalEvolution": "'One' as a person-substitute plus a relative clause is centuries old; it remains the universal repair strategy when a title is missing."
+            "historicalEvolution": "One as a pronoun standing for a person dates to Middle English; \"the one who\" is a long-standing identifying formula."
+          },
+          {
+            "term": "use one's hands",
+            "chinese": "用手",
+            "ipa": "/ˈjuz wʌnz ˈhændz/",
+            "originalMeaning": "To touch or handle something with your hands; in soccer, only the goalkeeper may do this, within the penalty area.",
+            "synonyms": [
+              "handle the ball",
+              "touch it with your hands"
+            ],
+            "antonyms": [
+              "use your feet"
+            ],
+            "examples": [
+              "In soccer, you can't use your hands unless you're the goalie.",
+              "He loves jobs where he gets to use his hands."
+            ],
+            "historicalEvolution": "Transparent; the hand-ball restriction that makes this phrase central to soccer dates from the 1860s rules."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðə wʌn hu ˈjuzɪz hændz/",
-          "fastIpa": "/ðə wʌn hu ˈjuzɪz hændz/",
-          "carefulSpeakerGuide": "The ONE who USES HANDS",
+          "slowIpa": "/ðə ˈwʌn hu ˈjuzɪz ˈhændz/",
+          "fastIpa": "/ðə ˈwʌn u ˈjuzɪz ˈhænz/",
+          "carefulSpeakerGuide": "The ONE who USES HANDS.",
           "fastSpeechFeatures": [
-            "'uses' is pronounced /ˈjuzɪz/ — the verb's s voices to /z/ (compare the noun 'use' /jus/)."
+            "\"one who\": h of \"who\" drops after n, [wʌn u].",
+            "\"hands\": d drops between n and s, [hænz]."
           ],
-          "intonationAndChunking": "The one who uses HANDS. ↘ — the defining feature gets the final stress.",
-          "keyDifference": "Almost none; the /z/ in 'uses' is present in both careful and fluent speech."
+          "intonationAndChunking": "The ONE who uses HANDS. ↘ — one group; focus on \"hands.\"",
+          "keyDifference": "Careful speech keeps the h in \"who\" and the d in \"hands\"; fluent speech drops both."
         },
         "grammar": {
-          "structure": "Fragment: the one + relative clause (who uses hands) — a definition, not a full sentence.",
+          "structure": "Noun-phrase fragment: head \"The one\" + relative clause \"who uses hands.\"",
           "points": [
             {
-              "label": "use 的动词读音",
+              "label": "Defining relative clause",
+              "excerpt": "The one who uses hands",
+              "explanation": "\"who uses hands\" identifies which player is meant; no commas because it is essential to the meaning."
+            },
+            {
+              "label": "Missing possessive with a body part",
               "excerpt": "uses hands",
-              "explanation": "use 作动词读 /juz/（浊音 z），作名词读 /jus/（清音 s）：uses hands /juːzɪz/，但 a use /ə jus/。这是考试和听力都爱考的 s 浊化对。"
+              "explanation": "English normally marks body parts with a possessive (\"uses his hands\"); the bare plural sounds like a learner's form."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a woman describing the goalkeeper by his gloves and hands while watching soccer on TV, no text.",
-        "naturalSpeechIpa": "/ðə wʌn hu ˈjuzɪz hændz/"
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman on a couch holding up both open palms and miming a catch, looking to her boyfriend for confirmation, a soccer goalkeeper catching the ball on the TV behind; warm lamplight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈwʌn u ˈjuzɪz ˈhænz/"
       }
     },
     {
       "id": "17",
       "text": "Okay, keeper. Got it.",
       "speaker": "女",
-      "ipa": "/oʊˈkeɪ ˈkipər ɡɑt ɪt/",
+      "ipa": "/oʊˈkeɪ ˈkipər ˈɡɑɾɪt/",
       "image": "rednote/live-lep074/17.webp",
       "sourcePanels": [
         31
       ],
       "focus": "keeper",
       "analysis": {
-        "translation": "好的，keeper（守门员），记住了。",
+        "translation": "好，keeper。懂了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — repeating the new word in its short form ('keeper') and closing with 'Got it' is exactly how an American learner seals a vocabulary lesson.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere: repeating a key word and saying \"Got it\" to show you've understood. In American soccer talk \"goalie\" is more common than \"keeper,\" which leans British and international, but US fans use both.",
           "evidence": [
-            "'Keeper' alone is the everyday short form in US soccer talk.",
-            "'Got it.' is the standard American receipt signal for new information."
+            "\"Got it.\" is the everyday short form of \"I've got it\" meaning 'I understand.'",
+            "\"keeper\" is the standard short form of \"goalkeeper\" in soccer commentary.",
+            "Casual Americans would often say \"goalie.\""
           ]
         },
         "terms": [
           {
             "term": "keeper",
-            "chinese": "守门员（goalkeeper 的简称）",
+            "chinese": "守门员",
             "ipa": "/ˈkipər/",
-            "originalMeaning": "Short for goalkeeper — the common in-game word ('The keeper saved it!'). Beware the other 'keeper': 'a keeper' can also mean something worth keeping, including a great partner.",
+            "originalMeaning": "Short for goalkeeper in soccer and hockey; more generally, a person who guards or looks after something.",
             "synonyms": [
-              "goalkeeper",
-              "goalie (informal, North American)"
+              "goalie",
+              "goalkeeper"
             ],
-            "antonyms": [
-              "striker"
-            ],
+            "antonyms": [],
             "examples": [
-              "Okay, keeper. Got it.",
-              "The keeper came out and caught the cross."
+              "The keeper came off his line to grab the cross.",
+              "Our keeper is out with a hand injury this week."
             ],
-            "historicalEvolution": "'Keep' (guard, hold) + '-er'; clipped compounds like keeper for goalkeeper are typical of sports English's economy."
+            "historicalEvolution": "Keeper 'one who guards' dates to Middle English; the soccer shortening of goalkeeper is from the late 1800s or early 1900s."
           },
           {
-            "term": "got it",
-            "chinese": "明白了；记住了",
-            "ipa": "/ɡɑt ɪt/",
-            "originalMeaning": "The receipt formula: information received and stored. With a nod it closes the teaching exchange; with 'I got it' it can also mean 'I'll handle it'.",
+            "term": "Got it.",
+            "chinese": "懂了；明白了",
+            "ipa": "/ˈɡɑt ɪt/",
+            "originalMeaning": "A short informal reply meaning 'I understand' or 'I'll do it'; here she confirms she has learned the word.",
             "synonyms": [
-              "understood",
-              "noted",
-              "I see"
+              "Understood.",
+              "Gotcha.",
+              "Makes sense."
             ],
             "antonyms": [
-              "I'm lost",
-              "didn't catch that"
+              "I don't get it.",
+              "I'm lost."
             ],
             "examples": [
-              "Keeper, not guard. — Got it.",
-              "Send it by Friday. — Got it."
+              "\"Turn left at the second light.\" \"Got it.\"",
+              "\"Send it before noon, okay?\" \"Got it.\""
             ],
-            "historicalEvolution": "'Get' in the sense 'grasp mentally' is a 19th-century extension; 'Got it' as a fixed receipt is modern service-and-classroom English."
+            "historicalEvolution": "Clipped from \"I've got it,\" using get in its 'understand' sense, which is attested from the 1800s; the short reply is very common in modern American speech."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊˈkeɪ ˈkipər ɡɑt ɪt/",
-          "fastIpa": "/oʊˈkeɪ ˈkipər ɡɑt ɪt/",
-          "carefulSpeakerGuide": "O-KAY / KEEP-er / GOT it",
+          "slowIpa": "/oʊˈkeɪ ˈkipər ˈɡɑt ɪt/",
+          "fastIpa": "/oʊˈkeɪ ˈkipər ˈɡɑɾɪt/",
+          "carefulSpeakerGuide": "o-KAY, / KEEP-er. / GOT it.",
           "fastSpeechFeatures": [
-            "'Got it' links as one unit; the /t/ may flap lightly in very fast speech but stays clear here."
+            "\"Got it\": t flaps before the vowel, [ˈɡɑɾɪt].",
+            "\"it\": final t often unreleased or glottal, [ɪʔ]."
           ],
-          "intonationAndChunking": "Okay, keeper. ↘ / Got it. ↘ — two falling beats: word stored, lesson closed.",
-          "keyDifference": "No real contrast — receipt formulas are pronounced in full."
+          "intonationAndChunking": "oKAY, → / KEEPer. ↘ / GOT it. ↘ — three short groups; focus on \"keeper.\"",
+          "keyDifference": "Careful speech says \"got\" and \"it\" separately; fluent speech flaps them into [ɡɑɾɪt]."
         },
         "grammar": {
-          "structure": "Acknowledgment fragments: Okay + repeated term (keeper) + Got it (past-tense receipt used as a present confirmation).",
+          "structure": "Discourse marker \"Okay,\" + one-word fragment \"keeper\" + elliptical clause \"Got it\" (I've got it).",
           "points": [
             {
-              "label": "Got it 的时态",
+              "label": "Ellipsis of the subject",
               "excerpt": "Got it",
-              "explanation": "Got it 用过去式表「刚刚已经接收到了」，所以是完成感而不是将来时。同类：Got it（懂了）、On it（这就去办）、Consider it done（包在我身上）。"
+              "explanation": "The subject and auxiliary (\"I've\") are dropped, as is usual in this fixed casual reply."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a woman nodding with a satisfied smile, repeating a new word to herself during a soccer match, no text.",
-        "naturalSpeechIpa": "/oʊˈkeɪ ˈkipər ɡɑt ɪt/"
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman on a couch giving a satisfied nod and a thumbs-up to her boyfriend, a soccer match continuing on the TV behind them; warm, relaxed living-room lighting at night. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊˈkeɪ ˈkipər ˈɡɑɾɪt/"
       }
     }
   ]

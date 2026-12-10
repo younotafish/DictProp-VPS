@@ -1,1987 +1,2194 @@
 {
- "id": "live-lep020",
- "source": "live",
- "title": "赛百味点单",
- "eyebrow": "Live English 身临其境学英语",
- "description": "在赛百味柜台从零拼一个火鸡长三明治：选尺寸、切两半、选面包芝士、加蔬菜、问牛油果另收费、酱料推荐、拒绝套餐、分开打包——美式快餐点单的完整流程。",
- "level": "B1",
- "accent": "sky",
- "sourceUrl": "https://www.rednote.com/discovery/item/6b052a7e000000001f01571c?type=video&xsec_token=ABQSXPqUQyTYfDpu-gB-gUqEbnIyknxZFnIz2I1vqPy38=&xsec_source=pc_share",
- "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
- "sentences": [
-  {
-   "id": "01",
-   "text": "Hey, can I get a turkey sub?",
-   "speaker": "顾客",
-   "ipa": "/heɪ kən aɪ ɡɛt ə ˈtɚki sʌb/",
-   "image": "rednote/live-lep020/01.webp",
-   "sourcePanels": [
-    2
-   ],
-   "focus": "turkey sub",
-   "analysis": {
-    "translation": "嗨，我要一个火鸡三明治。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Can I get...?' is the dominant American fast-food ordering opener, and 'sub' is the standard word for a long sandwich.",
-     "evidence": [
-      "'Can I get' has largely replaced 'I would like' at US counters.",
-      "'Sub' (from submarine sandwich) is understood everywhere in the US."
-     ]
-    },
-    "terms": [
-     {
-      "term": "turkey sub",
-      "chinese": "火鸡长三明治",
-      "ipa": "/ˈtɚki sʌb/",
-      "originalMeaning": "A submarine sandwich filled with turkey.",
-      "synonyms": [
-       "turkey sandwich",
-       "turkey hoagie (regional)"
+  "id": "live-lep020",
+  "source": "live",
+  "title": "赛百味点单",
+  "eyebrow": "Live English 身临其境学英语",
+  "description": "在赛百味柜台从零拼一个火鸡长三明治：选尺寸、切两半、选面包芝士、加蔬菜、问牛油果另收费、酱料推荐、拒绝套餐、分开打包——美式快餐点单的完整流程。",
+  "level": "B1",
+  "accent": "sky",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6b052a7e000000001f01571c?type=video&xsec_token=ABQSXPqUQyTYfDpu-gB-gUqEbnIyknxZFnIz2I1vqPy38=&xsec_source=pc_share",
+  "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
+  "sentences": [
+    {
+      "id": "01",
+      "text": "Hey, can I get a turkey sub?",
+      "speaker": "顾客",
+      "ipa": "/heɪ kənaɪ ˈɡɛɾə ˈtɝki ˈsʌb/",
+      "image": "rednote/live-lep020/01.webp",
+      "sourcePanels": [
+        2
       ],
-      "antonyms": [
-       "turkey wrap",
-       "turkey melt"
-      ],
-      "examples": [
-       "Can I get a turkey sub?",
-       "A turkey sub with everything on it."
-      ],
-      "historicalEvolution": "From 'submarine sandwich', named for its shape in early-1900s New England."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/heɪ kən aɪ ɡɛt ə ˈtɚki sʌb/",
-     "fastIpa": "/heɪ kən aɪ ɡɛt ə ˈtɚki sʌb/",
-     "carefulSpeakerGuide": "HEY, / can I GET a TURkey SUB?",
-     "fastSpeechFeatures": [
-      "'can I' runs together lightly."
-     ],
-     "intonationAndChunking": "Hey, / can I get a turkey sub? ↗ — the order opens.",
-     "keyDifference": "Fluent delivery compresses 'can I get'; the item name stays clear."
-    },
-    "naturalSpeechIpa": "/heɪ kən aɪ ɡɛt ə ˈtɚki sʌb/",
-    "grammar": {
-     "structure": "An ordering question: 'Can I get a turkey sub?' — request frame plus menu item.",
-     "points": [
-      {
-       "label": "Counter request frame",
-       "excerpt": "can I get a turkey sub",
-       "explanation": "'Can I get' asks for the item as a routine transaction; the question form is a courtesy shell over an order."
+      "focus": "turkey sub",
+      "analysis": {
+        "translation": "嘿，我要一个火鸡潜艇三明治。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — this is exactly how an American orders at a sandwich counter: friendly, casual and direct.",
+          "evidence": [
+            "\"Can I get...?\" is the standard American way to order food; British speakers more often say \"Could I have...?\" or \"I'll have...\".",
+            "\"Sub\" (short for submarine sandwich) is an American term; in the UK the same thing is usually a \"baguette\" or \"roll\".",
+            "Opening with \"Hey\" is a normal, polite greeting to counter staff in the US, not rude."
+          ]
+        },
+        "terms": [
+          {
+            "term": "turkey sub",
+            "chinese": "火鸡潜艇三明治",
+            "ipa": "/ˈtɝki ˈsʌb/",
+            "originalMeaning": "A long sandwich on a split roll filled with sliced turkey; \"sub\" is short for submarine sandwich, named for the roll's shape. Here it is the customer's basic order.",
+            "synonyms": [
+              "turkey hoagie",
+              "turkey hero",
+              "turkey grinder"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I grabbed a turkey sub from the deli on my way to the game.",
+              "The kids split a turkey sub and a bag of chips for lunch."
+            ],
+            "historicalEvolution": "\"Submarine sandwich\" appears in the northeastern US by the 1940s, often linked to shops near naval yards; the clipped \"sub\" followed and spread nationally with chains such as Subway from the 1960s on."
+          },
+          {
+            "term": "Can I get...?",
+            "chinese": "我要……／能给我来个……吗？",
+            "ipa": "/kən aɪ ˈɡɛt/",
+            "originalMeaning": "A polite, casual formula for ordering or requesting something from a server or clerk; here it opens the food order.",
+            "synonyms": [
+              "Could I have...?",
+              "I'll have...",
+              "Can I have...?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can I get an iced coffee with oat milk?",
+              "Can I get the check when you have a second?"
+            ],
+            "historicalEvolution": "Get in the sense \"obtain\" is centuries old; its use in service requests (\"Can I get a...\") became very common in American speech in the late 20th century and was once criticized as less polite than \"May I have\", though it is now standard."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/heɪ, kæn aɪ ɡɛt ə ˈtɝki ˈsʌb/",
+          "fastIpa": "/heɪ kənaɪ ˈɡɛɾə ˈtɝki ˈsʌb/",
+          "carefulSpeakerGuide": "HEY / can-i-get-a TUR-key SUB?",
+          "fastSpeechFeatures": [
+            "\"can I\": can weakens to /kən/ and links straight into I, giving [kənaɪ].",
+            "\"get a\": the t falls between vowels and flaps, so it sounds like \"geddə\" [ɡɛɾə].",
+            "\"turkey\": rhotic stressed vowel /ɝ/, not British [ɜː]."
+          ],
+          "intonationAndChunking": "Hey ↘ / can I get a turkey SUB? ↗ — two groups; the main stress and rise fall on \"sub\", the new information.",
+          "keyDifference": "Carefully, each word is separate with full \"can\" and a clear t in \"get\"; fluently, \"can I get a\" collapses into one quick run [kənaɪɡɛɾə] before the stressed \"turkey sub\"."
+        },
+        "grammar": {
+          "structure": "Interjection \"Hey\" + yes/no question with modal \"can\" used as a polite request: subject \"I\" + verb \"get\" + object \"a turkey sub\".",
+          "points": [
+            {
+              "label": "Modal can in a request",
+              "excerpt": "can I get",
+              "explanation": "Formally a question about ability, \"can I get\" works as a request; it is the everyday ordering formula, less formal than \"May I have\" and more natural at a counter."
+            },
+            {
+              "label": "Noun as modifier",
+              "excerpt": "turkey sub",
+              "explanation": "\"Turkey\" acts like an adjective naming the filling; English stacks nouns this way instead of saying \"a sub with turkey\"."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot at a sandwich shop counter: a casually dressed young man smiles and gestures toward the glass sneeze guard while a staff member in gloves and a visor holds up a long bread roll; trays of sliced turkey and vegetables visible below; bright natural daylight from storefront windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/heɪ kənaɪ ˈɡɛɾə ˈtɝki ˈsʌb/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a sandwich shop counter, a staff member building a long sub sandwich behind glass while a customer points at ingredients, bright fast-food lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "02",
-   "text": "Six-inch or footlong?",
-   "speaker": "店员",
-   "ipa": "/sɪks ɪntʃ ɔr ˈfʊtˌlɔŋ/",
-   "image": "rednote/live-lep020/02.webp",
-   "sourcePanels": [
-    3
-   ],
-   "focus": "footlong",
-   "analysis": {
-    "translation": "六英寸的还是十二英寸的？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the two Subway sizes are fixed menu terms in the US; staff ask this verbatim.",
-     "evidence": [
-      "Sizes are named, not measured out loud in centimeters.",
-      "The either/or question expects a one-word answer."
-     ]
-    },
-    "terms": [
-     {
-      "term": "footlong",
-      "chinese": "十二英寸长的（三明治）",
-      "ipa": "/ˈfʊtˌlɔŋ/",
-      "originalMeaning": "A sandwich about twelve inches long; also a long hot dog.",
-      "synonyms": [
-       "12-inch",
-       "large sub"
+    {
+      "id": "02",
+      "text": "Six-inch or footlong?",
+      "speaker": "店员",
+      "ipa": "/ˈsɪksɪntʃ ɚ ˈfʊtlɔŋ/",
+      "image": "rednote/live-lep020/02.webp",
+      "sourcePanels": [
+        3
       ],
-      "antonyms": [
-       "six-inch",
-       "half"
-      ],
-      "examples": [
-       "Six-inch or footlong?",
-       "He ordered a footlong to share."
-      ],
-      "historicalEvolution": "A Subway-era menu word built on the imperial foot."
-     },
-     {
-      "term": "six-inch",
-      "chinese": "六英寸的",
-      "ipa": "/sɪks ɪntʃ/",
-      "originalMeaning": "The smaller sub size, about 15 cm.",
-      "synonyms": [
-       "half sub",
-       "small"
-      ],
-      "antonyms": [
-       "footlong",
-       "double"
-      ],
-      "examples": [
-       "A six-inch is enough for lunch.",
-       "Six-inch or footlong — the six-inch, please."
-      ],
-      "historicalEvolution": "Inch-based naming is standard on US menus."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/sɪks ɪntʃ ɔr ˈfʊtˌlɔŋ/",
-     "fastIpa": "/sɪks ɪntʃ ɔr ˈfʊtˌlɔŋ/",
-     "carefulSpeakerGuide": "SIX-inch / or FOOTlong?",
-     "fastSpeechFeatures": [
-      "Rise on the first option, fall on the second — a closed choice."
-     ],
-     "intonationAndChunking": "Six-inch or footlong? — pick one.",
-     "keyDifference": "No reduction; menu terms stay exact."
-    },
-    "naturalSpeechIpa": "/sɪks ɪntʃ ɔr ˈfʊtˌlɔŋ/",
-    "grammar": {
-     "structure": "An elliptical either/or question: '(Do you want the) six-inch or (the) footlong?'",
-     "points": [
-      {
-       "label": "Alternative question",
-       "excerpt": "Six-inch or footlong",
-       "explanation": "Only the two options are spoken; 'or' plus falling-then-rising intonation offers the choice."
+      "focus": "footlong",
+      "analysis": {
+        "translation": "六英寸的还是一英尺的？",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — the standard clipped question a Subway-style server asks; natural and distinctly American.",
+          "evidence": [
+            "\"Footlong\" is an American food term for a twelve-inch sandwich (or hot dog), tied to US measurement in inches and feet.",
+            "Servers routinely drop \"Do you want a...\" and offer just the two options, which is normal in fast service.",
+            "\"Six-inch\" uses a hyphenated compound with a singular unit, the normal form before a noun or as a size label."
+          ]
+        },
+        "terms": [
+          {
+            "term": "footlong",
+            "chinese": "一英尺长的（三明治）",
+            "ipa": "/ˈfʊtˌlɔŋ/",
+            "originalMeaning": "A sandwich or hot dog about twelve inches (one foot) long; here it is one of the two size options.",
+            "synonyms": [
+              "twelve-inch",
+              "full-size sub"
+            ],
+            "antonyms": [
+              "six-inch"
+            ],
+            "examples": [
+              "He ate a whole footlong before the movie even started.",
+              "The ballpark sells footlong hot dogs for eight bucks."
+            ],
+            "historicalEvolution": "Formed from foot + long; used in the US for long hot dogs by the mid-20th century and later made familiar by Subway's sandwich sizes."
+          },
+          {
+            "term": "six-inch",
+            "chinese": "六英寸的",
+            "ipa": "/ˈsɪks ˈɪntʃ/",
+            "originalMeaning": "Measuring six inches; at a sub shop, the half-size sandwich. Here it is the smaller size option.",
+            "synonyms": [
+              "half-size",
+              "small"
+            ],
+            "antonyms": [
+              "footlong"
+            ],
+            "examples": [
+              "I'll just do a six-inch since I had a big breakfast.",
+              "We need a six-inch pan for this cake recipe."
+            ],
+            "historicalEvolution": "A regular English number + unit compound; the singular \"inch\" is used because it modifies or names a size, as in \"a two-hour meeting\"."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈsɪks ˈɪntʃ ɔr ˈfʊtˌlɔŋ/",
+          "fastIpa": "/ˈsɪksɪntʃ ɚ ˈfʊtlɔŋ/",
+          "carefulSpeakerGuide": "SIX-INCH / or FOOT-long?",
+          "fastSpeechFeatures": [
+            "\"six-inch\": the final s of six links to the vowel of inch, giving [sɪksɪntʃ].",
+            "\"or\": in a quick choice question it weakens to a syllabic r, [ɚ].",
+            "\"footlong\": the t is held without a puff of air before l."
+          ],
+          "intonationAndChunking": "Six-inch ↗ / or FOOTlong? ↘ — rise on the first option, fall on the last, which signals a closed either-or choice.",
+          "keyDifference": "Carefully, \"or\" is a full /ɔr/ and the options are separated; fluently, \"or\" shrinks to [ɚ] and the line becomes a fast two-beat question."
+        },
+        "grammar": {
+          "structure": "Verbless alternative question: two noun-phrase options joined by \"or\", with \"Do you want a...\" understood.",
+          "points": [
+            {
+              "label": "Alternative question with ellipsis",
+              "excerpt": "Six-inch or footlong?",
+              "explanation": "Only the options are spoken; the context supplies \"Do you want a ... sub?\". With a fall on the last option, it asks the listener to pick one, not answer yes or no."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-medium shot behind a sandwich counter: a smiling employee in gloves holds a short bread roll in one hand and a roll twice as long in the other, looking up at a customer across the counter; warm overhead lighting, vegetable bins softly blurred in the foreground. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɪksɪntʃ ɚ ˈfʊtlɔŋ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a sandwich shop counter, a staff member building a long sub sandwich behind glass while a customer points at ingredients, bright fast-food lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "03",
-   "text": "Footlong, please.",
-   "speaker": "顾客",
-   "ipa": "/ˈfʊtˌlɔŋ pliz/",
-   "image": "rednote/live-lep020/03.webp",
-   "sourcePanels": [
-    4
-   ],
-   "focus": "Footlong",
-   "analysis": {
-    "translation": "十二英寸的，谢谢。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — answering with the option word plus 'please' is the complete, polite counter reply.",
-     "evidence": [
-      "One-word answers are the norm in build-your-own lines.",
-      "'Please' keeps the fragment courteous."
-     ]
-    },
-    "terms": [
-     {
-      "term": "footlong, please",
-      "chinese": "来个十二英寸的",
-      "ipa": "/ˈfʊtˌlɔŋ pliz/",
-      "originalMeaning": "Choosing the footlong size as a complete answer.",
-      "synonyms": [
-       "the footlong",
-       "a footlong, please"
+    {
+      "id": "03",
+      "text": "Footlong, please.",
+      "speaker": "顾客",
+      "ipa": "/ˈfʊtlɔŋ pliz/",
+      "image": "rednote/live-lep020/03.webp",
+      "sourcePanels": [
+        4
       ],
-      "antonyms": [
-       "the six-inch",
-       "half"
-      ],
-      "examples": [
-       "Six-inch or footlong? — Footlong, please.",
-       "Footlong, please — and cut it in half."
-      ],
-      "historicalEvolution": "The answer echoes the menu word — echo answers are the fast-food norm."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈfʊtˌlɔŋ pliz/",
-     "fastIpa": "/ˈfʊtˌlɔŋ pliz/",
-     "carefulSpeakerGuide": "FOOTlong, PLEASE",
-     "fastSpeechFeatures": [
-      "A decisive fall — choice made."
-     ],
-     "intonationAndChunking": "Footlong, please ↘ — size settled.",
-     "keyDifference": "No reduction; the choice word is the message."
-    },
-    "naturalSpeechIpa": "/ˈfʊtˌlɔŋ pliz/",
-    "grammar": {
-     "structure": "A fragment answer echoing the chosen option.",
-     "points": [
-      {
-       "label": "Echo answer",
-       "excerpt": "Footlong, please",
-       "explanation": "She repeats the option instead of building a sentence ('I would like the footlong'); echoing is faster and unambiguous in a noisy line."
+      "focus": "Footlong",
+      "analysis": {
+        "translation": "要一英尺的，谢谢。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — a natural, polite short answer; repeating the chosen option plus \"please\" is how Americans answer a size question.",
+          "evidence": [
+            "Answering with just the option (\"Footlong\") instead of a full sentence is normal and not curt when \"please\" follows.",
+            "\"Footlong\" is the American sub-shop size term."
+          ]
+        },
+        "terms": [
+          {
+            "term": "footlong",
+            "chinese": "一英尺长的（三明治）",
+            "ipa": "/ˈfʊtˌlɔŋ/",
+            "originalMeaning": "A twelve-inch sandwich or hot dog; here the customer chooses the larger size.",
+            "synonyms": [
+              "twelve-inch",
+              "full-size sub"
+            ],
+            "antonyms": [
+              "six-inch"
+            ],
+            "examples": [
+              "Split a footlong with me and we'll both have room for cookies.",
+              "She ordered a footlong meatball sub and saved half for dinner."
+            ],
+            "historicalEvolution": "From foot + long; an American food term from the mid-20th century, popularized for sandwiches by Subway."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈfʊtˌlɔŋ, pliz/",
+          "fastIpa": "/ˈfʊtlɔŋ pliz/",
+          "carefulSpeakerGuide": "FOOT-long, / PLEASE.",
+          "fastSpeechFeatures": [
+            "\"footlong\": the t is unreleased before l, so there is no burst of air.",
+            "\"please\": the final s is voiced, [pliz], not [plis]."
+          ],
+          "intonationAndChunking": "FOOTlong ↘ / please ↘ — a falling answer on the choice, with \"please\" as a light, low tag.",
+          "keyDifference": "Careful speech puts a small pause before \"please\"; fluent speech runs the two words together with \"please\" lower and softer."
+        },
+        "grammar": {
+          "structure": "Noun-phrase answer + politeness marker; elliptical for \"I'd like a footlong, please.\"",
+          "points": [
+            {
+              "label": "Elliptical answer",
+              "excerpt": "Footlong, please.",
+              "explanation": "Repeating only the chosen option from the question is the natural reply; \"please\" makes the bare noun polite."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a woman at a sandwich counter holding up her hands about a foot apart while smiling at an employee who holds a long bread roll; bright, even daylight from shop windows, counter bins in soft focus. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈfʊtlɔŋ pliz/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a sandwich shop counter, a staff member building a long sub sandwich behind glass while a customer points at ingredients, bright fast-food lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "04",
-   "text": "Could you cut it in half?",
-   "speaker": "顾客",
-   "ipa": "/kʊdʒə kʌt ɪt ɪn hæf/",
-   "image": "rednote/live-lep020/04.webp",
-   "sourcePanels": [
-    5
-   ],
-   "focus": "cut it in half",
-   "analysis": {
-    "translation": "能帮我切成两半吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'cut it in half' is the standard request; sandwich shops do it routinely for sharing or saving.",
-     "evidence": [
-      "'Could you...?' is the polite service-request frame.",
-      "'In half' (not 'into halves') is the idiomatic phrase."
-     ]
-    },
-    "terms": [
-     {
-      "term": "cut it in half",
-      "chinese": "把它切成两半",
-      "ipa": "/kʌt ɪt ɪn hæf/",
-      "originalMeaning": "To divide something into two equal parts with one cut.",
-      "synonyms": [
-       "cut it in two",
-       "split it"
+    {
+      "id": "04",
+      "text": "Could you cut it in half?",
+      "speaker": "顾客",
+      "ipa": "/kʊdʒə ˈkʌɾɪɾɪn ˈhæf/",
+      "image": "rednote/live-lep020/04.webp",
+      "sourcePanels": [
+        5
       ],
-      "antonyms": [
-       "leave it whole",
-       "slice it thin"
-      ],
-      "examples": [
-       "Could you cut it in half?",
-       "Cut the footlong in half so we can share."
-      ],
-      "historicalEvolution": "An old phrase; 'in half' treats the result as a state, not a count of pieces."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/kʊd ju kʌt ɪt ɪn hæf/",
-     "fastIpa": "/kʊdʒə kʌt ɪt ɪn hæf/",
-     "carefulSpeakerGuide": "Could you CUT it in HALF?",
-     "fastSpeechFeatures": [
-      "'could you' blends toward /kʊdʒə/."
-     ],
-     "intonationAndChunking": "Could you cut it in half? ↗ — a routine favor.",
-     "keyDifference": "Fluent delivery blends 'could you'; careful delivery separates them."
-    },
-    "naturalSpeechIpa": "/kʊdʒə kʌt ɪt ɪn hæf/",
-    "grammar": {
-     "structure": "A polite request question: 'Could you cut it in half?'",
-     "points": [
-      {
-       "label": "Result phrase 'in half'",
-       "excerpt": "cut it in half",
-       "explanation": "'In half' names the resulting state (two halves); learners often say 'cut into two pieces', which is understood but less idiomatic."
+      "focus": "cut it in half",
+      "analysis": {
+        "translation": "能帮我从中间切开吗？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural, polite request used across English; nothing here is specifically American.",
+          "evidence": [
+            "\"Cut it in half\" is the fixed English phrase for dividing something into two equal parts; Chinese-influenced alternatives like \"cut it into two\" sound less idiomatic.",
+            "\"Could you...?\" is a polite request, slightly softer than \"Can you...?\"."
+          ]
+        },
+        "terms": [
+          {
+            "term": "cut something in half",
+            "chinese": "把……切成两半",
+            "ipa": "/ˈkʌt ˈsʌmθɪŋ ɪn ˈhæf/",
+            "originalMeaning": "To divide something into two equal pieces; figuratively, to reduce something by fifty percent. Here the customer wants the footlong cut into two pieces.",
+            "synonyms": [
+              "halve",
+              "cut into two pieces",
+              "split down the middle"
+            ],
+            "antonyms": [
+              "leave whole"
+            ],
+            "examples": [
+              "Can you cut the brownie in half so we can share?",
+              "The new route cut my commute in half."
+            ],
+            "historicalEvolution": "\"In half\" (earlier \"in halves\", \"in two\") has been used with cut, break and tear since Middle English; the figurative \"reduce by half\" sense is modern."
+          },
+          {
+            "term": "Could you...?",
+            "chinese": "能不能请你……？",
+            "ipa": "/ˈkʊd ju/",
+            "originalMeaning": "A polite way to ask someone to do something; here it frames a request to the sandwich maker.",
+            "synonyms": [
+              "Would you...?",
+              "Can you...?",
+              "Would you mind...?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Could you send me that file before lunch?",
+              "Could you turn the music down a little?"
+            ],
+            "historicalEvolution": "Could is the past form of can; its use as a softer, more tentative present-tense request is long established in English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/kʊd ju kʌt ɪt ɪn ˈhæf/",
+          "fastIpa": "/kʊdʒə ˈkʌɾɪɾɪn ˈhæf/",
+          "carefulSpeakerGuide": "could-you CUT-it in HALF?",
+          "fastSpeechFeatures": [
+            "\"Could you\": d + y merge into [dʒ], and you weakens: \"cooja\" [kʊdʒə].",
+            "\"cut it in\": both t's fall between vowels and flap, so it sounds like \"cuh-di-din\" [kʌɾɪɾɪn].",
+            "\"half\": General American /hæf/ with the TRAP vowel, not British [hɑːf]."
+          ],
+          "intonationAndChunking": "Could you cut it in HALF? ↗ — one thought group; main stress on \"half\" with a gentle rise for a polite request.",
+          "keyDifference": "Careful speech keeps \"could you\" and each t distinct; fluent speech blends to [kʊdʒə] and flaps \"cut it in\" into one smooth chain."
+        },
+        "grammar": {
+          "structure": "Yes/no question used as a request: modal \"Could\" + subject \"you\" + verb \"cut\" + object \"it\" + prepositional phrase \"in half\".",
+          "points": [
+            {
+              "label": "Modal could for a polite request",
+              "excerpt": "Could you",
+              "explanation": "The past form \"could\" adds distance and politeness; it is a request, not a question about past ability."
+            },
+            {
+              "label": "Fixed expression",
+              "excerpt": "cut it in half",
+              "explanation": "The object \"it\" (the sandwich) goes between the verb and \"in half\"; \"in half\" names the result of the cutting."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close shot over a sandwich counter: gloved hands slice a long sub diagonally across the middle with a knife on a cutting board while a customer watches in the soft-focus background; bright warm shop lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kʊdʒə ˈkʌɾɪɾɪn ˈhæf/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a sandwich shop counter, a staff member building a long sub sandwich behind glass while a customer points at ingredients, bright fast-food lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "05",
-   "text": "I'll save the other half for later.",
-   "speaker": "顾客",
-   "ipa": "/aɪl seɪv ði ˈʌðɚ hæf fɚ ˈleɪɾɚ/",
-   "image": "rednote/live-lep020/05.webp",
-   "sourcePanels": [
-    6
-   ],
-   "focus": "the other half",
-   "analysis": {
-    "translation": "另一半我留着晚点吃。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'save the other half for later' is the everyday American way to explain taking half home.",
-     "evidence": [
-      "'The other half' presupposes exactly two halves — correct after the cut.",
-      "'For later' needs no specific time."
-     ]
-    },
-    "terms": [
-     {
-      "term": "save for later",
-      "chinese": "留着以后（吃/用）",
-      "ipa": "/seɪv fɚ ˈleɪtɚ/",
-      "originalMeaning": "To keep something for a future time instead of using it now.",
-      "synonyms": [
-       "keep for later",
-       "save it for tonight"
+    {
+      "id": "05",
+      "text": "I'll save the other half for later.",
+      "speaker": "顾客",
+      "ipa": "/ɑl ˈseɪv ði ˈʌðɚ ˈhæf fɚ ˈleɪɾɚ/",
+      "image": "rednote/live-lep020/05.webp",
+      "sourcePanels": [
+        6
       ],
-      "antonyms": [
-       "eat it now",
-       "throw it out"
-      ],
-      "examples": [
-       "I'll save the other half for later.",
-       "Save some cake for later."
-      ],
-      "historicalEvolution": "A modern everyday formula built on 'save' (Latin 'salvare', to keep safe)."
-     },
-     {
-      "term": "the other half",
-      "chinese": "另一半",
-      "ipa": "/ði ˈʌðɚ hæf/",
-      "originalMeaning": "The second of two equal parts.",
-      "synonyms": [
-       "the second half",
-       "the rest"
-      ],
-      "antonyms": [
-       "this half",
-       "a third"
-      ],
-      "examples": [
-       "I'll save the other half for later.",
-       "He ate one half; the other half went home."
-      ],
-      "historicalEvolution": " 'Other' marks the complement of a known pair — Old English 'oþer', 'second of two'."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪl seɪv ði ˈʌðɚ hæf fɔr ˈleɪtɚ/",
-     "fastIpa": "/aɪl seɪv ði ˈʌðɚ hæf fɚ ˈleɪɾɚ/",
-     "carefulSpeakerGuide": "I'll SAVE the OTHer HALF / for LAter",
-     "fastSpeechFeatures": [
-      "'later' flaps to /ˈleɪɾɚ/ in fluent speech."
-     ],
-     "intonationAndChunking": "I'll save the other half / for later ↘ — plan stated.",
-     "keyDifference": "Fluent delivery flaps 'later'; careful delivery keeps the /t/."
-    },
-    "naturalSpeechIpa": "/aɪl seɪv ði ˈʌðɚ hæf fɚ ˈleɪɾɚ/",
-    "grammar": {
-     "structure": "A future statement with 'I'll' + 'save the other half for later'.",
-     "points": [
-      {
-       "label": "Definite 'the other'",
-       "excerpt": "the other half",
-       "explanation": "'The other' (not 'another') is required when exactly two halves exist and one is already spoken for."
+      "focus": "the other half",
+      "analysis": {
+        "translation": "另一半我留着待会儿吃。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — completely natural everyday English in the US and elsewhere.",
+          "evidence": [
+            "\"Save ... for later\" is the normal collocation for keeping food to eat afterward.",
+            "\"I'll\" here announces a decision made on the spot, the typical use of will in conversation.",
+            "\"The other half\" uses the definite article because there are exactly two halves."
+          ]
+        },
+        "terms": [
+          {
+            "term": "save something for later",
+            "chinese": "留着以后再……",
+            "ipa": "/ˈseɪv ˈsʌmθɪŋ fɚ ˈleɪɾɚ/",
+            "originalMeaning": "To keep something instead of using or eating it now, so you can have it afterward; here, half the sandwich.",
+            "synonyms": [
+              "keep for later",
+              "set aside",
+              "put aside"
+            ],
+            "antonyms": [
+              "eat right away",
+              "use up"
+            ],
+            "examples": [
+              "I'm saving this episode for later so we can watch it together.",
+              "Save some of that pizza for later; your brother isn't home yet."
+            ],
+            "historicalEvolution": "Save in the sense \"keep, store up\" developed from its older meaning \"rescue, protect\" in Middle English; \"for later\" is a modern everyday phrase."
+          },
+          {
+            "term": "the other half",
+            "chinese": "另一半",
+            "ipa": "/ði ˈʌðɚ ˈhæf/",
+            "originalMeaning": "The remaining one of two halves; informally also \"my other half\" means a spouse or partner. Here it is literally the second half of the sandwich.",
+            "synonyms": [
+              "the rest",
+              "the remaining half"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I read half the report last night and I'll finish the other half today.",
+              "One team set up chairs while the other half handled the food."
+            ],
+            "historicalEvolution": "A regular phrase with \"other\" meaning \"the second of two\"; the jocular \"my other half\" for a partner dates from the 16th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪl ˈseɪv ði ˈʌðɚ ˈhæf fɔr ˈleɪtɚ/",
+          "fastIpa": "/ɑl ˈseɪv ði ˈʌðɚ ˈhæf fɚ ˈleɪɾɚ/",
+          "carefulSpeakerGuide": "I'll SAVE the OTH-er HALF / for LA-ter.",
+          "fastSpeechFeatures": [
+            "\"I'll\": often reduced to [ɑl], close to \"all\".",
+            "\"the other\": before a vowel, the is [ði] and glides into other.",
+            "\"for later\": for weakens to [fɚ], and the t in later flaps: \"lay-der\" [leɪɾɚ]."
+          ],
+          "intonationAndChunking": "I'll save the other HALF ↗ / for LATer ↘ — stress on \"half\" and \"later\", falling at the end.",
+          "keyDifference": "Carefully, \"I'll\" is a full diphthong and \"for later\" has a clear t; fluently, \"I'll\" becomes [ɑl], \"for\" becomes [fɚ] and later is flapped."
+        },
+        "grammar": {
+          "structure": "Single clause: subject \"I\" + \"'ll save\" + object \"the other half\" + prepositional phrase \"for later\".",
+          "points": [
+            {
+              "label": "Will for a spontaneous decision",
+              "excerpt": "I'll save",
+              "explanation": "Contracted will expresses a decision made at the moment of speaking; \"I'm going to save\" would suggest a plan made earlier."
+            },
+            {
+              "label": "Adverb as object of a preposition",
+              "excerpt": "for later",
+              "explanation": "\"Later\" is normally an adverb, but after \"for\" it works like a noun meaning \"a later time\", as in \"for now\"."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a sandwich shop: a young woman points to one half of a sub cut in two on the counter while the employee nods, holding wrapping paper; bright daylight through the front windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɑl ˈseɪv ði ˈʌðɚ ˈhæf fɚ ˈleɪɾɚ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a sandwich shop counter, a staff member building a long sub sandwich behind glass while a customer points at ingredients, bright fast-food lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "06",
-   "text": "Any preference on bread?",
-   "speaker": "店员",
-   "ipa": "/ˈɛni ˈprɛfrəns ɑn brɛd/",
-   "image": "rednote/live-lep020/06.webp",
-   "sourcePanels": [
-    7
-   ],
-   "focus": "Any preference on bread",
-   "analysis": {
-    "translation": "面包想选哪种？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Any preference on...?' is a polished service question; sandwich lines ask it about bread, cheese, and dressing.",
-     "evidence": [
-      "'Preference on' is the staff phrasing; customers say 'I'd like...'.",
-      "The fragment omits 'do you have' without losing clarity."
-     ]
-    },
-    "terms": [
-     {
-      "term": "any preference",
-      "chinese": "有什么偏好吗",
-      "ipa": "/ˈɛni ˈprɛfrəns/",
-      "originalMeaning": "Asking whether someone favors a particular option.",
-      "synonyms": [
-       "any choice",
-       "what kind would you like"
+    {
+      "id": "06",
+      "text": "Any preference on bread?",
+      "speaker": "店员",
+      "ipa": "/ˈɛni ˈprɛfrəns ɑn ˈbrɛd/",
+      "image": "rednote/live-lep020/06.webp",
+      "sourcePanels": [
+        7
       ],
-      "antonyms": [
-       "no preference",
-       "surprise me"
-      ],
-      "examples": [
-       "Any preference on bread?",
-       "Any preference on seating?"
-      ],
-      "historicalEvolution": "Latin 'praeferre', 'to carry before'; the service-question use is modern hospitality."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈɛni ˈprɛfərəns ɑn brɛd/",
-     "fastIpa": "/ˈɛni ˈprɛfrəns ɑn brɛd/",
-     "carefulSpeakerGuide": "ANY PREFerence on BREAD?",
-     "fastSpeechFeatures": [
-      "'preference' compresses to two syllables in fluent speech."
-     ],
-     "intonationAndChunking": "Any preference on bread? ↗ — next choice.",
-     "keyDifference": "Fluent delivery syncopates 'preference'; careful delivery gives it three syllables."
-    },
-    "naturalSpeechIpa": "/ˈɛni ˈprɛfrəns ɑn brɛd/",
-    "grammar": {
-     "structure": "An elliptical question: '(Do you have) any preference on bread?'",
-     "points": [
-      {
-       "label": "Elliptical service question",
-       "excerpt": "Any preference on bread",
-       "explanation": "The verb is dropped because the counter context supplies it; 'on bread' names the decision category."
+      "focus": "Any preference on bread",
+      "analysis": {
+        "translation": "面包想要哪种？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, slightly clipped server talk; \"What kind of bread?\" is the most common American phrasing, but this works fine.",
+          "evidence": [
+            "Dropping \"Do you have\" (\"Any preference on bread?\") is normal in quick service questions.",
+            "\"Preference on\" is informal but common in speech; \"preference for\" is the more standard written form.",
+            "At Subway-style counters Americans most often hear \"What kind of bread?\" or \"What bread would you like?\"."
+          ]
+        },
+        "terms": [
+          {
+            "term": "any preference on...?",
+            "chinese": "……有什么偏好吗？／想要哪种？",
+            "ipa": "/ˈɛni ˈprɛfrəns ɑn/",
+            "originalMeaning": "A polite question asking which option someone would like, implying any choice is fine; here the server asks which bread to use.",
+            "synonyms": [
+              "What kind of...?",
+              "Any preference for...?",
+              "Which ... would you like?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Any preference on where we eat tonight?",
+              "We can meet Tuesday or Thursday. Any preference?"
+            ],
+            "historicalEvolution": "Preference comes via French from Latin praeferre, \"to carry before, put first\"; \"preference for\" is the older standard pairing, while \"preference on\" is a later, informal spoken variant."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɛni ˈprɛfərəns ɑn ˈbrɛd/",
+          "fastIpa": "/ˈɛni ˈprɛfrəns ɑn ˈbrɛd/",
+          "carefulSpeakerGuide": "AN-y PREF-er-ence / on BREAD?",
+          "fastSpeechFeatures": [
+            "\"preference\": the middle vowel drops, so three syllables become two: \"PREF-rence\" [prɛfrəns].",
+            "\"preference on\": the s links into on, [prɛfrənsɑn]."
+          ],
+          "intonationAndChunking": "Any PREFerence on BREAD? ↗ — one group, rising on \"bread\", the topic of the question.",
+          "keyDifference": "Careful speech pronounces all three syllables of preference; fluent speech compresses it to [ˈprɛfrəns] and links it to \"on\"."
+        },
+        "grammar": {
+          "structure": "Verbless question: determiner \"Any\" + noun \"preference\" + prepositional phrase \"on bread\"; \"Do you have\" is understood.",
+          "points": [
+            {
+              "label": "Ellipsis of auxiliary and subject",
+              "excerpt": "Any preference",
+              "explanation": "\"Do you have\" is left out, as is common in quick spoken questions; \"any\" signals an open question where no answer is assumed."
+            },
+            {
+              "label": "Noun + preposition",
+              "excerpt": "preference on bread",
+              "explanation": "\"On\" here means \"regarding\"; \"preference for bread\" would be the textbook form, but \"on\" is common in speech when asking about a topic."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot behind a sandwich counter: an employee gestures toward a rack of several kinds of long bread rolls while looking at a customer, who studies the options; bright natural shop light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɛni ˈprɛfrəns ɑn ˈbrɛd/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a sandwich shop counter, a staff member building a long sub sandwich behind glass while a customer points at ingredients, bright fast-food lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "07",
-   "text": "Italian herbs and cheese, please.",
-   "speaker": "顾客",
-   "ipa": "/ɪˈtæljən ɚbz ən tʃiz pliz/",
-   "image": "rednote/live-lep020/07.webp",
-   "sourcePanels": [
-    8
-   ],
-   "focus": "Italian herbs and cheese",
-   "analysis": {
-    "translation": "意式香草芝士面包，谢谢。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Italian herbs and cheese' is an actual Subway bread name; answering with the menu name plus 'please' is the complete reply.",
-     "evidence": [
-      "Menu names are quoted, not described.",
-      "The silent 'h' in 'herbs' is standard American pronunciation."
-     ]
-    },
-    "terms": [
-     {
-      "term": "Italian herbs and cheese",
-      "chinese": "意式香草芝士（面包）",
-      "ipa": "/ɪˈtæljən ɚbz ənd tʃiz/",
-      "originalMeaning": "A Subway bread topped with herbs and cheese.",
-      "synonyms": [
-       "herb and cheese bread",
-       "Italian herb bread"
+    {
+      "id": "07",
+      "text": "Italian herbs and cheese, please.",
+      "speaker": "顾客",
+      "ipa": "/ɪˈtæljən ˈɝbzən ˈtʃiz pliz/",
+      "image": "rednote/live-lep020/07.webp",
+      "sourcePanels": [
+        8
       ],
-      "antonyms": [
-       "white bread",
-       "wheat bread"
-      ],
-      "examples": [
-       "Italian herbs and cheese, please.",
-       "The Italian herbs and cheese bread toasts well."
-      ],
-      "historicalEvolution": "American English drops the 'h' in 'herb' (unlike British English) — a classic dialect marker."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɪˈtæljən ɚbz ənd tʃiz pliz/",
-     "fastIpa": "/ɪˈtæljən ɚbz ən tʃiz pliz/",
-     "carefulSpeakerGuide": "iTALian HERBS and CHEESE, PLEASE",
-     "fastSpeechFeatures": [
-      "The 'h' in 'herbs' is silent in American English."
-     ],
-     "intonationAndChunking": "Italian herbs and cheese, please ↘ — bread chosen.",
-     "keyDifference": "Careful and fluent forms match; the silent h is in both."
-    },
-    "naturalSpeechIpa": "/ɪˈtæljən ɚbz ən tʃiz pliz/",
-    "grammar": {
-     "structure": "A noun-phrase answer naming the bread, closed by 'please'.",
-     "points": [
-      {
-       "label": "Menu-name answer",
-       "excerpt": "Italian herbs and cheese, please",
-       "explanation": "The whole answer is the product's name; no verb is needed because the question ('any preference?') frames it."
+      "focus": "Italian herbs and cheese",
+      "analysis": {
+        "translation": "意式香草芝士面包，谢谢。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural; the customer simply names a bread on the menu (Subway's \"Italian Herbs & Cheese\") and adds \"please\".",
+          "evidence": [
+            "Ordering by the menu item's name plus \"please\" is the normal short answer.",
+            "\"Herbs\" is pronounced without h in American English (/ɝbz/), unlike British /hɜːbz/."
+          ]
+        },
+        "terms": [
+          {
+            "term": "Italian herbs and cheese",
+            "chinese": "意式香草芝士（面包）",
+            "ipa": "/ɪˈtæljən ˈɝbz ən ˈtʃiz/",
+            "originalMeaning": "A bread flavored with an Italian-style herb blend and topped with cheese; the name of a bread option at sub shops. Here it is the customer's bread choice.",
+            "synonyms": [
+              "herb and cheese bread",
+              "Italian herb bread"
+            ],
+            "antonyms": [
+              "plain white bread"
+            ],
+            "examples": [
+              "The Italian herbs and cheese bread smells amazing when it's toasted.",
+              "I usually get wheat, but today I went with Italian herbs and cheese."
+            ],
+            "historicalEvolution": "A descriptive menu name popularized by Subway in the US; \"herb\" lost its h sound in American English, keeping an older pronunciation from French herbe."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪˈtæljən ˈɝbz ænd ˈtʃiz, pliz/",
+          "fastIpa": "/ɪˈtæljən ˈɝbzən ˈtʃiz pliz/",
+          "carefulSpeakerGuide": "i-TAL-ian HERBS and CHEESE, / PLEASE.",
+          "fastSpeechFeatures": [
+            "\"herbs\": no h in General American, [ɝbz].",
+            "\"and\": reduces to [ən] and links to herbs: \"erbz-un\".",
+            "\"Italian\": first syllable is [ɪ], never \"Eye-talian\" in educated speech."
+          ],
+          "intonationAndChunking": "Italian herbs and CHEESE ↘ / please ↘ — the name is one chunk with stress on \"cheese\"; \"please\" is a low tag.",
+          "keyDifference": "Careful speech says a full \"and\"; fluent speech reduces it to [ən] so the whole name flows as one menu item."
+        },
+        "grammar": {
+          "structure": "Noun-phrase answer (\"Italian herbs and cheese\", a menu name with coordination) + \"please\"; elliptical for \"I'd like...\".",
+          "points": [
+            {
+              "label": "Coordinated noun phrase as a name",
+              "excerpt": "Italian herbs and cheese",
+              "explanation": "The coordination names one bread, not two items; \"Italian\" modifies \"herbs\", and the whole phrase acts as a single menu label."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-medium shot of a sandwich maker lifting a long bread roll speckled with herbs and baked cheese from a bread rack, the customer pointing to it from across the counter; warm natural lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪˈtæljən ˈɝbzən ˈtʃiz pliz/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a sandwich shop counter, a staff member building a long sub sandwich behind glass while a customer points at ingredients, bright fast-food lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "08",
-   "text": "Can I get provolone and have it toasted?",
-   "speaker": "顾客",
-   "ipa": "/kən aɪ ɡɛt ˈproʊvəˌloʊn ən hæv ɪt ˈtoʊstəd/",
-   "image": "rednote/live-lep020/08.webp",
-   "sourcePanels": [
-    9
-   ],
-   "focus": "have it toasted",
-   "analysis": {
-    "translation": "能加普罗沃洛内芝士，再帮我烤一下吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'have it toasted' is the standard causative for getting a sandwich toasted; 'provolone' is a default US deli cheese.",
-     "evidence": [
-      "'Have it + participle' arranges for someone else to do the action.",
-      "Combining cheese and toasting in one request is normal counter flow."
-     ]
-    },
-    "terms": [
-     {
-      "term": "have it toasted",
-      "chinese": "让（店员）把它烤一下",
-      "ipa": "/hæv ɪt ˈtoʊstəd/",
-      "originalMeaning": "To have something toasted by the staff.",
-      "synonyms": [
-       "get it toasted",
-       "toast it"
+    {
+      "id": "08",
+      "text": "Can I get provolone and have it toasted?",
+      "speaker": "顾客",
+      "ipa": "/kənaɪ ɡɛt ˈproʊvəloʊn ən ˈhævɪt ˈtoʊstɪd/",
+      "image": "rednote/live-lep020/08.webp",
+      "sourcePanels": [
+        9
       ],
-      "antonyms": [
-       "leave it untoasted",
-       "skip the toaster"
-      ],
-      "examples": [
-       "Can I get provolone and have it toasted?",
-       "Have it toasted with the cheese on."
-      ],
-      "historicalEvolution": "The causative 'have + object + participle' is an old English pattern, standard in service requests."
-     },
-     {
-      "term": "provolone",
-      "chinese": "普罗沃洛内芝士",
-      "ipa": "/ˈproʊvəˌloʊn/",
-      "originalMeaning": "A mild Italian cow's-milk cheese, a US deli staple.",
-      "synonyms": [
-       "mozzarella",
-       "Swiss"
-      ],
-      "antonyms": [
-       "cheddar (sharper)",
-       "pepper jack"
-      ],
-      "examples": [
-       "Provolone and have it toasted.",
-       "Provolone melts smoothly on a sub."
-      ],
-      "historicalEvolution": "From Italian 'provola'; American pronunciation anglicizes the ending to /loʊn/."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/kən aɪ ɡɛt ˈproʊvəˌloʊn ənd hæv ɪt ˈtoʊstəd/",
-     "fastIpa": "/kən aɪ ɡɛt ˈproʊvəˌloʊn ən hæv ɪt ˈtoʊstəd/",
-     "carefulSpeakerGuide": "Can I get PROvo-lone / and HAVE it TOASTed?",
-     "fastSpeechFeatures": [
-      "'and' reduces to /ən/ between the two requests."
-     ],
-     "intonationAndChunking": "Can I get provolone / and have it toasted? ↗ — cheese plus heat.",
-     "keyDifference": "Fluent delivery lightens 'and'; careful delivery names each item fully."
-    },
-    "naturalSpeechIpa": "/kən aɪ ɡɛt ˈproʊvəˌloʊn ən hæv ɪt ˈtoʊstəd/",
-    "grammar": {
-     "structure": "A compound request: 'Can I get provolone' + 'have it toasted'.",
-     "points": [
-      {
-       "label": "Causative 'have'",
-       "excerpt": "have it toasted",
-       "explanation": "'Have it toasted' means 'cause it to be toasted (by you)'; the customer requests the result, not the labor — the polite service pattern."
+      "focus": "have it toasted",
+      "analysis": {
+        "translation": "可以加波萝伏洛芝士，再帮我烤一下吗？",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — a natural American ordering line; \"Can I get\" and \"have it toasted\" are both standard counter phrasing.",
+          "evidence": [
+            "\"Can I get...\" is the typical American ordering formula.",
+            "\"Have it toasted\" uses causative have for a service someone else performs, exactly as Americans say it at a sub shop.",
+            "Provolone is a standard American deli and sandwich-shop cheese choice."
+          ]
+        },
+        "terms": [
+          {
+            "term": "have it toasted",
+            "chinese": "（让人）把它烤一下",
+            "ipa": "/ˈhæv ɪt ˈtoʊstɪd/",
+            "originalMeaning": "Causative have + object + past participle: to get someone else to toast something for you; here the customer asks the staff to heat the sandwich.",
+            "synonyms": [
+              "get it toasted",
+              "toast it"
+            ],
+            "antonyms": [
+              "have it cold"
+            ],
+            "examples": [
+              "I'd like to have my suit cleaned before the interview.",
+              "We had the car checked before the road trip."
+            ],
+            "historicalEvolution": "The causative \"have something done\" pattern dates back to Middle English; \"toasted\" comes from toast, ultimately Latin tostus, \"parched\"."
+          },
+          {
+            "term": "provolone",
+            "chinese": "波萝伏洛芝士",
+            "ipa": "/ˌproʊvəˈloʊni/",
+            "originalMeaning": "A mild, firm Italian cheese often sliced for sandwiches; here it is the cheese the customer picks.",
+            "synonyms": [
+              "provolone cheese"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Add a slice of provolone to the burger for an extra dollar.",
+              "The deli stacks ham, salami and provolone on a hard roll."
+            ],
+            "historicalEvolution": "From Italian provolone, an augmentative of provola, a type of cheese; in American English it is often said with the final e silent, /ˈproʊvəloʊn/."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/kæn aɪ ɡɛt ˈproʊvəˌloʊn ænd hæv ɪt ˈtoʊstɪd/",
+          "fastIpa": "/kənaɪ ɡɛt ˈproʊvəloʊn ən ˈhævɪt ˈtoʊstɪd/",
+          "carefulSpeakerGuide": "can-i-get PRO-vo-lone / and HAVE-it TOAST-ed?",
+          "fastSpeechFeatures": [
+            "\"can I\": [kənaɪ], with can weakened.",
+            "\"get provolone\": the t is unreleased before p, a short silent stop.",
+            "\"have it\": links as one word, \"HAV-it\" [hævɪt].",
+            "\"provolone\": many Americans drop the final vowel, [ˈproʊvəloʊn]."
+          ],
+          "intonationAndChunking": "Can I get PROvolone ↗ / and have it TOASTed? ↗ — two requests in two groups, each stressing its new item.",
+          "keyDifference": "Careful speech separates the two requests with a full \"and\"; fluent speech reduces \"and\" to [ən] and links \"have it\" so it sounds like one smooth request."
+        },
+        "grammar": {
+          "structure": "Request question: \"Can I\" + two coordinated verb phrases: \"get provolone\" and \"have it toasted\" (causative have + object + past participle).",
+          "points": [
+            {
+              "label": "Causative have",
+              "excerpt": "have it toasted",
+              "explanation": "\"Have + object + past participle\" means someone else does the action; \"toast it\" would be odd from the customer, who isn't doing the toasting."
+            },
+            {
+              "label": "Coordinated verb phrases",
+              "excerpt": "get provolone and have it toasted",
+              "explanation": "Both verbs share the subject \"I\" and the modal \"can\", so two requests fit into one question."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a sandwich maker laying slices of pale provolone over a sub and sliding it into a small countertop toaster oven while the customer watches; warm glow from the oven, bright shop lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kənaɪ ɡɛt ˈproʊvəloʊn ən ˈhævɪt ˈtoʊstɪd/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a sandwich shop counter, a staff member building a long sub sandwich behind glass while a customer points at ingredients, bright fast-food lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "09",
-   "text": "You got it.",
-   "speaker": "店员",
-   "ipa": "/ju ɡɑt ɪt/",
-   "image": "rednote/live-lep020/09.webp",
-   "sourcePanels": [
-    10
-   ],
-   "focus": "You got it",
-   "analysis": {
-    "translation": "没问题，照办。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'You got it' is the classic American staff confirmation: consider it done.",
-     "evidence": [
-      "It promises the result, not just agreement.",
-      "Used for requests of every size at counters."
-     ]
-    },
-    "terms": [
-     {
-      "term": "you got it",
-      "chinese": "没问题；包在我身上",
-      "ipa": "/ju ɡɑt ɪt/",
-      "originalMeaning": "A confirmation that a request will be carried out.",
-      "synonyms": [
-       "will do",
-       "coming right up"
+    {
+      "id": "09",
+      "text": "You got it.",
+      "speaker": "店员",
+      "ipa": "/jə ˈɡɑɾɪt/",
+      "image": "rednote/live-lep020/09.webp",
+      "sourcePanels": [
+        10
       ],
-      "antonyms": [
-       "no can do",
-       "sorry, can't"
-      ],
-      "examples": [
-       "Can I have it toasted? — You got it.",
-       "Extra napkins? You got it."
-      ],
-      "historicalEvolution": "A 20th-century American service formula; 'got' = 'your wish is secured'."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ju ɡɑt ɪt/",
-     "fastIpa": "/ju ɡɑt ɪt/",
-     "carefulSpeakerGuide": "You GOT it",
-     "fastSpeechFeatures": [
-      "Brisk, confident stress on 'got'."
-     ],
-     "intonationAndChunking": "You got it ↘ — considered done.",
-     "keyDifference": "No reduction; the formula is fixed."
-    },
-    "naturalSpeechIpa": "/ju ɡɑt ɪt/",
-    "grammar": {
-     "structure": "A formulaic confirmation with past-form 'got' used for a future action.",
-     "points": [
-      {
-       "label": "Formulaic 'got'",
-       "excerpt": "You got it",
-       "explanation": "'Got' here is not past time — the formula treats the request as already fulfilled the moment it is accepted."
+      "focus": "You got it",
+      "analysis": {
+        "translation": "好嘞，没问题。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — a very common, friendly American service reply meaning \"Sure, I'll do that.\"",
+          "evidence": [
+            "\"You got it\" as an agreement to a request is especially characteristic of American service talk.",
+            "It uses \"got\" informally for \"have got\"; in this fixed phrase it is fully acceptable in speech."
+          ]
+        },
+        "terms": [
+          {
+            "term": "You got it",
+            "chinese": "好嘞／没问题",
+            "ipa": "/ju ˈɡɑt ɪt/",
+            "originalMeaning": "An informal, upbeat way to agree to a request, meaning \"Certainly, I'll do it\"; it can also mean \"You're right.\" Here the server agrees to the cheese and toasting.",
+            "synonyms": [
+              "Sure thing",
+              "Coming right up",
+              "No problem"
+            ],
+            "antonyms": [
+              "Sorry, we can't do that"
+            ],
+            "examples": [
+              "\"Can you grab me a water?\" \"You got it.\"",
+              "\"Extra pickles on mine?\" \"You got it.\""
+            ],
+            "historicalEvolution": "An informal American phrase from the 20th century, short for \"you've got it\" (you will have what you asked for)."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ju ˈɡɑt ɪt/",
+          "fastIpa": "/jə ˈɡɑɾɪt/",
+          "carefulSpeakerGuide": "you GOT it.",
+          "fastSpeechFeatures": [
+            "\"got it\": the t of got flaps before it, \"GAH-dit\" [ɡɑɾɪt].",
+            "\"You\": unstressed and reduced to [jə]."
+          ],
+          "intonationAndChunking": "You GOT it ↘ — one group, stress on \"got\", a confident fall.",
+          "keyDifference": "Carefully each word is clear; fluently it shrinks to a quick \"yuh-GAH-dit\" with a flap."
+        },
+        "grammar": {
+          "structure": "Fixed expression: subject \"You\" + \"got\" + object \"it\" (informal for \"you've got it\").",
+          "points": [
+            {
+              "label": "Fixed expression",
+              "excerpt": "You got it",
+              "explanation": "Though it looks like a past-tense statement, it works as an acceptance of the request; the reduced \"got\" stands for \"have got\"."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a cheerful sandwich-shop employee giving a quick nod and thumbs-up to a customer across the counter while reaching for a tray of cheese; bright natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jə ˈɡɑɾɪt/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a sandwich shop counter, a staff member building a long sub sandwich behind glass while a customer points at ingredients, bright fast-food lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "10",
-   "text": "What veggies?",
-   "speaker": "店员",
-   "ipa": "/wʌt ˈvɛdʒiz/",
-   "image": "rednote/live-lep020/10.webp",
-   "sourcePanels": [
-    11
-   ],
-   "focus": "veggies",
-   "analysis": {
-    "translation": "要哪些蔬菜？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'veggies' is the universal American short form for vegetables, and the fragment question is standard counter speed. (The platform transcript expands it to 'what veggies would you like'; the burned caption is just 'What veggies?' and is what we follow.)",
-     "evidence": [
-      "'Veggies' is casual but fully standard in food contexts.",
-      "Staff fragments keep the line moving."
-     ]
-    },
-    "terms": [
-     {
-      "term": "veggies",
-      "chinese": "蔬菜（口语）",
-      "ipa": "/ˈvɛdʒiz/",
-      "originalMeaning": "Vegetables, in casual speech.",
-      "synonyms": [
-       "vegetables",
-       "produce"
+    {
+      "id": "10",
+      "text": "What veggies?",
+      "speaker": "店员",
+      "ipa": "/wət ˈvɛdʒiz/",
+      "image": "rednote/live-lep020/10.webp",
+      "sourcePanels": [
+        11
       ],
-      "antonyms": [
-       "meats",
-       "cheeses"
-      ],
-      "examples": [
-       "What veggies?",
-       "Load up the veggies."
-      ],
-      "historicalEvolution": "A 20th-century clipping of 'vegetables' with the friendly -ie ending."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/wʌt ˈvɛdʒiz/",
-     "fastIpa": "/wʌt ˈvɛdʒiz/",
-     "carefulSpeakerGuide": "What VEGgies?",
-     "fastSpeechFeatures": [
-      "A quick rise — list, please."
-     ],
-     "intonationAndChunking": "What veggies? ↗ — the build continues.",
-     "keyDifference": "No reduction; the fragment is the speed."
-    },
-    "naturalSpeechIpa": "/wʌt ˈvɛdʒiz/",
-    "grammar": {
-     "structure": "A fragment question: 'What veggies?' for 'What veggies would you like?'",
-     "points": [
-      {
-       "label": "Elliptical what-question",
-       "excerpt": "What veggies",
-       "explanation": "The verb phrase is dropped; the ingredient bar in front of both speakers supplies it."
+      "focus": "veggies",
+      "analysis": {
+        "translation": "要什么蔬菜？",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural, casual counter talk; \"veggies\" is the everyday American word here.",
+          "evidence": [
+            "\"Veggies\" is the common informal American word for vegetables; British speakers tend to say \"veg\".",
+            "The clipped question drops \"would you like\", normal in fast service."
+          ]
+        },
+        "terms": [
+          {
+            "term": "veggies",
+            "chinese": "蔬菜",
+            "ipa": "/ˈvɛdʒiz/",
+            "originalMeaning": "An informal word for vegetables; here the sandwich toppings like lettuce and tomato.",
+            "synonyms": [
+              "vegetables",
+              "greens",
+              "toppings"
+            ],
+            "antonyms": [
+              "meats"
+            ],
+            "examples": [
+              "Try to eat more veggies and fewer chips this week.",
+              "I like my pizza loaded with veggies."
+            ],
+            "historicalEvolution": "A clipping of vegetable with the diminutive -ie; recorded from the mid-20th century and now common in American speech."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/wʌt ˈvɛdʒiz/",
+          "fastIpa": "/wət ˈvɛdʒiz/",
+          "carefulSpeakerGuide": "what VEG-gies?",
+          "fastSpeechFeatures": [
+            "\"What\": unstressed [wət], with the t held and unreleased before v.",
+            "\"veggies\": the gg is [dʒ], and the final s is [z]."
+          ],
+          "intonationAndChunking": "What VEGgies? ↘ — a wh-question with a fall on \"veggies\".",
+          "keyDifference": "Careful speech gives \"what\" a full vowel and t; fluent speech reduces it to a quick [wət] with no audible t."
+        },
+        "grammar": {
+          "structure": "Verbless wh-question: \"What\" as a determiner + noun \"veggies\"; \"do you want\" is understood.",
+          "points": [
+            {
+              "label": "Wh-question with ellipsis",
+              "excerpt": "What veggies?",
+              "explanation": "\"What\" modifies the noun, asking which ones; the rest (\"do you want\") is dropped because the context is clear."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot over a sandwich counter showing bins of lettuce, tomatoes, cucumbers, pickles and onions, a gloved employee hovering a hand above them while glancing up at the customer; bright overhead daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wət ˈvɛdʒiz/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a sandwich shop counter, a staff member building a long sub sandwich behind glass while a customer points at ingredients, bright fast-food lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "11",
-   "text": "Lettuce, tomatoes, pickles, and a little red onion.",
-   "speaker": "顾客",
-   "ipa": "/ˈlɛtəs təˈmeɪɾoʊz ˈpɪkəlz ən ə ˈlɪɾəl rɛd ˈʌnjən/",
-   "image": "rednote/live-lep020/11.webp",
-   "sourcePanels": [
-    13,
-    14
-   ],
-   "focus": "a little red onion",
-   "analysis": {
-    "translation": "生菜、番茄、酸黄瓜，再加一点紫洋葱。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — listing toppings is the expected answer format; 'a little red onion' correctly doses a strong ingredient.",
-     "evidence": [
-      "American 'tomatoes' is pronounced /təˈmeɪɾoʊz/ — the famous dialect word.",
-      "'A little' before onion shows quantity control, a real ordering skill."
-     ]
-    },
-    "terms": [
-     {
-      "term": "a little",
-      "chinese": "一点点",
-      "ipa": "/ə ˈlɪtəl/",
-      "originalMeaning": "A small amount of something.",
-      "synonyms": [
-       "a bit of",
-       "some"
+    {
+      "id": "11",
+      "text": "Lettuce, tomatoes, pickles, and a little red onion.",
+      "speaker": "顾客",
+      "ipa": "/ˈlɛɾəs təˈmeɪɾoʊz ˈpɪkl̩z ən ə ˈlɪɾl̩ ˌrɛd ˈʌnjən/",
+      "image": "rednote/live-lep020/11.webp",
+      "sourcePanels": [
+        13,
+        14
       ],
-      "antonyms": [
-       "a lot of",
-       "extra"
-      ],
-      "examples": [
-       "Pickles, and a little red onion.",
-       "Just a little mayo, please."
-      ],
-      "historicalEvolution": "Old English 'lytel'; the quantity use with uncountables is standard."
-     },
-     {
-      "term": "pickles",
-      "chinese": "酸黄瓜",
-      "ipa": "/ˈpɪkəlz/",
-      "originalMeaning": "In the US, 'pickles' alone means pickled cucumber slices.",
-      "synonyms": [
-       "dill pickles",
-       "gherkins"
-      ],
-      "antonyms": [
-       "olives",
-       "jalapeños"
-      ],
-      "examples": [
-       "Lettuce, tomatoes, pickles, and a little red onion.",
-       "Extra pickles on mine."
-      ],
-      "historicalEvolution": "From Dutch 'pekel', brine; the cucumber default is American usage."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈlɛtəs təˈmeɪtoʊz ˈpɪkəlz ənd ə ˈlɪtəl rɛd ˈʌnjən/",
-     "fastIpa": "/ˈlɛtəs təˈmeɪɾoʊz ˈpɪkəlz ən ə ˈlɪɾəl rɛd ˈʌnjən/",
-     "carefulSpeakerGuide": "LETtuce, toMAtoes, PICKles, / and a LITtle red ONion",
-     "fastSpeechFeatures": [
-      "'tomatoes' and 'little' flap in fluent American speech."
-     ],
-     "intonationAndChunking": "Lettuce, tomatoes, pickles, / and a little red onion ↘ — toppings listed.",
-     "keyDifference": "Fluent delivery flaps twice; careful delivery keeps clean /t/s."
-    },
-    "naturalSpeechIpa": "/ˈlɛtəs təˈmeɪɾoʊz ˈpɪkəlz ən ə ˈlɪɾəl rɛd ˈʌnjən/",
-    "grammar": {
-     "structure": "A coordinated list answer across two caption halves: three items plus a measured fourth.",
-     "points": [
-      {
-       "label": "List with measured tail",
-       "excerpt": "and a little red onion",
-       "explanation": "The list's last item carries a quantity ('a little') because onion is strong — the grammar of the list encodes the dose."
+      "focus": "a little red onion",
+      "analysis": {
+        "translation": "生菜、番茄、酸黄瓜，再加一点红洋葱。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural American ordering; listing toppings with \"a little\" for the last one is exactly how people order.",
+          "evidence": [
+            "\"Pickles\" for dill pickle slices is American; British English would usually say \"gherkins\".",
+            "\"A little red onion\" uses onion as a mass noun (an amount, not one whole onion), which is standard for toppings.",
+            "The comma before \"and\" in a list is common American style."
+          ]
+        },
+        "terms": [
+          {
+            "term": "a little",
+            "chinese": "一点儿",
+            "ipa": "/ə ˈlɪɾl̩/",
+            "originalMeaning": "A small amount of something uncountable; here it limits the onion to a light portion.",
+            "synonyms": [
+              "a bit of",
+              "a touch of",
+              "some"
+            ],
+            "antonyms": [
+              "a lot of",
+              "extra"
+            ],
+            "examples": [
+              "Add a little salt and taste it again.",
+              "I could use a little help with these boxes."
+            ],
+            "historicalEvolution": "\"Little\" goes back to Old English lȳtel; the quantifier \"a little\" with mass nouns is long established."
+          },
+          {
+            "term": "pickles",
+            "chinese": "酸黄瓜",
+            "ipa": "/ˈpɪkl̩z/",
+            "originalMeaning": "In American English, cucumbers preserved in brine or vinegar, often sliced; here pickle slices as a sandwich topping.",
+            "synonyms": [
+              "dill pickles",
+              "pickle slices",
+              "gherkins"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Hold the pickles on my burger, please.",
+              "This deli gives you a whole pickle with every sandwich."
+            ],
+            "historicalEvolution": "From Middle Dutch pekel, \"brine\"; in American English \"pickle\" alone came to mean a pickled cucumber, while in Britain \"pickle\" often means a chunky relish."
+          },
+          {
+            "term": "red onion",
+            "chinese": "红洋葱",
+            "ipa": "/ˌrɛd ˈʌnjən/",
+            "originalMeaning": "A purple-skinned onion that is milder and often eaten raw; here a sandwich topping.",
+            "synonyms": [
+              "purple onion"
+            ],
+            "antonyms": [
+              "white onion"
+            ],
+            "examples": [
+              "Thin slices of red onion make the salad pop.",
+              "Pickled red onion goes great on tacos."
+            ],
+            "historicalEvolution": "A descriptive compound; onion comes via Old French from Latin unio, a kind of onion."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈlɛtəs, təˈmeɪtoʊz, ˈpɪkəlz, ænd ə ˈlɪtəl rɛd ˈʌnjən/",
+          "fastIpa": "/ˈlɛɾəs təˈmeɪɾoʊz ˈpɪkl̩z ən ə ˈlɪɾl̩ ˌrɛd ˈʌnjən/",
+          "carefulSpeakerGuide": "LET-tuce, / to-MA-toes, / PICK-les, / and a LIT-tle red ON-ion.",
+          "fastSpeechFeatures": [
+            "\"lettuce\": the t flaps, \"LED-us\" [lɛɾəs].",
+            "\"tomatoes\": American /təˈmeɪɾoʊz/ with a flap and the FACE vowel, not British /təˈmɑːtəʊz/.",
+            "\"little\": flapped t plus syllabic l, \"LID-l\" [lɪɾl̩].",
+            "\"and a\": reduces to [ənə]."
+          ],
+          "intonationAndChunking": "LETtuce ↗ / toMAtoes ↗ / PICKles ↗ / and a little red ONion ↘ — list intonation: rises on each item, a final fall on the last.",
+          "keyDifference": "Careful speech separates every item with clear t's; fluent speech flaps lettuce, tomatoes and little and runs \"and a\" together as [ənə]."
+        },
+        "grammar": {
+          "structure": "Verbless list answer: four coordinated noun phrases (\"Lettuce, tomatoes, pickles, and a little red onion\"), with \"I'd like\" understood.",
+          "points": [
+            {
+              "label": "List coordination",
+              "excerpt": "Lettuce, tomatoes, pickles, and a little red onion",
+              "explanation": "Commas separate the items and \"and\" introduces the last; the comma before \"and\" (serial comma) is common in American writing."
+            },
+            {
+              "label": "Quantifier with a mass noun",
+              "excerpt": "a little red onion",
+              "explanation": "\"Onion\" is treated as an uncountable amount, so \"a little\" (not \"a few\") limits the portion; \"a red onion\" would mean one whole onion."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close shot of gloved hands placing lettuce, tomato slices, pickle chips and a few thin rings of red onion on an open toasted sub, the customer pointing at the onion bin in the background; bright natural shop lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlɛɾəs təˈmeɪɾoʊz ˈpɪkl̩z ən ə ˈlɪɾl̩ ˌrɛd ˈʌnjən/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a sandwich shop counter, a staff member building a long sub sandwich behind glass while a customer points at ingredients, bright fast-food lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "12",
-   "text": "Want to add avocado to that?",
-   "speaker": "店员",
-   "ipa": "/wɑnə æd ˌævəˈkɑdoʊ tə ðæt/",
-   "image": "rednote/live-lep020/12.webp",
-   "sourcePanels": [
-    15
-   ],
-   "focus": "add avocado",
-   "analysis": {
-    "translation": "要再加点牛油果吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the upsell question is standard counter practice; 'want to add X to that?' is its fixed form.",
-     "evidence": [
-      "Staff drop 'Do you' in fast service questions.",
-      "Avocado is the classic premium add-on in US sandwich shops."
-     ]
-    },
-    "terms": [
-     {
-      "term": "add to that",
-      "chinese": "再往里面加",
-      "ipa": "/æd tə ðæt/",
-      "originalMeaning": "To include an extra item in an order already being built.",
-      "synonyms": [
-       "add on",
-       "throw in"
+    {
+      "id": "12",
+      "text": "Want to add avocado to that?",
+      "speaker": "店员",
+      "ipa": "/ˈwɑnə ˈæd ˌævəˈkɑdoʊ tə ˈðæt/",
+      "image": "rednote/live-lep020/12.webp",
+      "sourcePanels": [
+        15
       ],
-      "antonyms": [
-       "take off",
-       "skip"
-      ],
-      "examples": [
-       "Want to add avocado to that?",
-       "Add cheese to that, please."
-      ],
-      "historicalEvolution": "The upsell use of 'add' is modern service English."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/wɑnt tə æd ˌævəˈkɑdoʊ tə ðæt/",
-     "fastIpa": "/wɑnə æd ˌævəˈkɑdoʊ tə ðæt/",
-     "carefulSpeakerGuide": "WANT to ADD avoCAdo to THAT?",
-     "fastSpeechFeatures": [
-      "'want to' can compress toward /wɑnə/ in fluent speech."
-     ],
-     "intonationAndChunking": "Want to add avocado to that? ↗ — the upsell.",
-     "keyDifference": "Fluent delivery may compress 'want to'; careful delivery keeps 'want to' full."
-    },
-    "naturalSpeechIpa": "/wɑnə æd ˌævəˈkɑdoʊ tə ðæt/",
-    "grammar": {
-     "structure": "An elliptical question: '(Do you) want to add avocado to that?'",
-     "points": [
-      {
-       "label": "Subject-auxiliary drop",
-       "excerpt": "Want to add avocado to that",
-       "explanation": "Casual service speech drops 'Do you'; the rising intonation alone marks the question."
+      "focus": "add avocado",
+      "analysis": {
+        "translation": "要不要加牛油果？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural, casual upsell question; dropping \"Do you\" is normal in friendly American service talk.",
+          "evidence": [
+            "\"Want to...?\" with the auxiliary and subject dropped is standard casual speech, usually said \"wanna\".",
+            "\"Add X to that\" is the usual upsell phrasing for extra toppings."
+          ]
+        },
+        "terms": [
+          {
+            "term": "add something to that",
+            "chinese": "在那个上面加……",
+            "ipa": "/ˈæd ˈsʌmθɪŋ tə ˈðæt/",
+            "originalMeaning": "To put something extra onto an order or item; here the server offers avocado as an extra topping.",
+            "synonyms": [
+              "put something on that",
+              "throw in"
+            ],
+            "antonyms": [
+              "leave off",
+              "hold"
+            ],
+            "examples": [
+              "Do you want to add fries to that?",
+              "I'll add a note to that email before I send it."
+            ],
+            "historicalEvolution": "Add comes from Latin addere, \"to put to\"; the fast-food upsell \"add ... to that?\" became a familiar service formula in the late 20th century."
+          },
+          {
+            "term": "Want to...?",
+            "chinese": "要不要……？",
+            "ipa": "/ˈwɑnə/",
+            "originalMeaning": "A casual offer or suggestion, short for \"Do you want to...?\"; here it offers an add-on.",
+            "synonyms": [
+              "Would you like to...?",
+              "Do you want to...?",
+              "Care to...?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Want to grab lunch after the meeting?",
+              "Want to try a sample before you decide?"
+            ],
+            "historicalEvolution": "Ellipsis of \"Do you\" in questions is long common in informal speech; the spoken form \"wanna\" is recorded from the late 19th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/wɑnt tu æd ˌævəˈkɑdoʊ tu ðæt/",
+          "fastIpa": "/ˈwɑnə ˈæd ˌævəˈkɑdoʊ tə ˈðæt/",
+          "carefulSpeakerGuide": "WANT to ADD av-o-CA-do / to THAT?",
+          "fastSpeechFeatures": [
+            "\"Want to\": the t's drop and it becomes \"wanna\" [wɑnə].",
+            "\"add avocado\": the d links into the vowel, [ædævəˈkɑdoʊ].",
+            "\"to that\": to weakens to [tə]."
+          ],
+          "intonationAndChunking": "Wanna add avoCAdo to that? ↗ — one group, stress on \"avocado\", rising for a yes/no offer.",
+          "keyDifference": "Careful speech says \"want to\" fully; fluent speech uses \"wanna\" and links \"add avocado\" into one stream."
+        },
+        "grammar": {
+          "structure": "Yes/no question with ellipsis of \"Do you\": \"Want\" + to-infinitive \"to add avocado\" + prepositional phrase \"to that\".",
+          "points": [
+            {
+              "label": "Ellipsis of the auxiliary and subject",
+              "excerpt": "Want to add",
+              "explanation": "\"Do you\" is dropped, giving a casual offer; the rising tone still marks it as a question."
+            },
+            {
+              "label": "Verb + object + to-phrase",
+              "excerpt": "add avocado to that",
+              "explanation": "\"Add\" takes the thing added as object and the target with \"to\"; \"that\" points back to the sandwich being made."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a sandwich-shop employee holding up a scoop of sliced green avocado over a nearly finished sub, eyebrows raised in a question toward the customer; bright natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwɑnə ˈæd ˌævəˈkɑdoʊ tə ˈðæt/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a sandwich shop counter, a staff member building a long sub sandwich behind glass while a customer points at ingredients, bright fast-food lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "13",
-   "text": "Is that included, or does it cost extra?",
-   "speaker": "顾客",
-   "ipa": "/ɪz ðæt ɪnˈkludəd ɔr dʌz ɪt kɔst ˈɛkstrə/",
-   "image": "rednote/live-lep020/13.webp",
-   "sourcePanels": [
-    16,
-    17
-   ],
-   "focus": "cost extra",
-   "analysis": {
-    "translation": "这个包含在价格里，还是要另外收费？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the exact question to ask about any add-on in the US: 'included, or does it cost extra?' covers both outcomes.",
-     "evidence": [
-      "'Cost extra' is the standard phrase for an added charge.",
-      "The two-option question forces a clear answer."
-     ]
-    },
-    "terms": [
-     {
-      "term": "cost extra",
-      "chinese": "另外收费",
-      "ipa": "/kɔst ˈɛkstrə/",
-      "originalMeaning": "To require an additional payment beyond the base price.",
-      "synonyms": [
-       "be an extra charge",
-       "cost more"
+    {
+      "id": "13",
+      "text": "Is that included, or does it cost extra?",
+      "speaker": "顾客",
+      "ipa": "/ɪz ðæt ɪnˈkluɾɪd ɚ dəzɪt ˈkɔst ˈɛkstrə/",
+      "image": "rednote/live-lep020/13.webp",
+      "sourcePanels": [
+        16,
+        17
       ],
-      "antonyms": [
-       "be included",
-       "be free"
-      ],
-      "examples": [
-       "Is that included, or does it cost extra?",
-       "Avocado costs extra."
-      ],
-      "historicalEvolution": "Latin 'constare', 'to stand firm' in price; 'extra' as a noun/adverb is 17th-century."
-     },
-     {
-      "term": "included",
-      "chinese": "包含在内的",
-      "ipa": "/ɪnˈkludəd/",
-      "originalMeaning": "Part of the base price, with no extra charge.",
-      "synonyms": [
-       "part of the price",
-       "covered"
-      ],
-      "antonyms": [
-       "extra",
-       "additional"
-      ],
-      "examples": [
-       "Is that included?",
-       "Breakfast is included in the rate."
-      ],
-      "historicalEvolution": "Latin 'includere', 'to shut in'."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɪz ðæt ɪnˈkludəd ɔr dʌz ɪt kɔst ˈɛkstrə/",
-     "fastIpa": "/ɪz ðæt ɪnˈkludəd ɔr dʌz ɪt kɔst ˈɛkstrə/",
-     "carefulSpeakerGuide": "Is that inCLUDed, / or does it cost EXtra?",
-     "fastSpeechFeatures": [
-      "Rise on 'included', fall on 'extra' — the choice is audible."
-     ],
-     "intonationAndChunking": "Is that included, / or does it cost extra? — price check before yes.",
-     "keyDifference": "Little reduction; money questions stay precise."
-    },
-    "naturalSpeechIpa": "/ɪz ðæt ɪnˈkludəd ɔr dʌz ɪt kɔst ˈɛkstrə/",
-    "grammar": {
-     "structure": "An alternative question joining two clauses: 'Is that included, or does it cost extra?'",
-     "points": [
-      {
-       "label": "Alternative question structure",
-       "excerpt": "Is that included, or does it cost extra",
-       "explanation": "Two full questions are coordinated by 'or'; the answer must pick one side — a model question for any upsell."
+      "focus": "cost extra",
+      "analysis": {
+        "translation": "这个是包含在里面的，还是要另外加钱？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural, polite way to ask about price, used across English.",
+          "evidence": [
+            "\"Cost extra\" is the standard phrase for an additional charge.",
+            "\"Is that included\" uses the passive naturally to ask whether the price covers it.",
+            "The \"A, or B?\" structure presents two alternatives clearly."
+          ]
+        },
+        "terms": [
+          {
+            "term": "cost extra",
+            "chinese": "额外收费",
+            "ipa": "/ˈkɔst ˈɛkstrə/",
+            "originalMeaning": "To require an additional payment beyond the basic price; here the customer asks whether avocado is an add-on charge.",
+            "synonyms": [
+              "be an extra charge",
+              "cost more",
+              "be additional"
+            ],
+            "antonyms": [
+              "be included",
+              "be free"
+            ],
+            "examples": [
+              "Does it cost extra to check a bag?",
+              "Guac costs extra, but it's worth it."
+            ],
+            "historicalEvolution": "\"Extra\" is probably shortened from extraordinary in the 17th century; its use as an adverb meaning \"for an additional charge\" is modern."
+          },
+          {
+            "term": "be included",
+            "chinese": "包含在内",
+            "ipa": "/bi ɪnˈkludɪd/",
+            "originalMeaning": "To be part of a price, package or group without separate charge; here, whether avocado comes with the base price.",
+            "synonyms": [
+              "come with",
+              "be part of",
+              "be covered"
+            ],
+            "antonyms": [
+              "cost extra",
+              "be excluded"
+            ],
+            "examples": [
+              "Is breakfast included with the room?",
+              "Tax isn't included in the price on the tag."
+            ],
+            "historicalEvolution": "Include comes from Latin includere, \"to shut in\"; the commercial sense of \"part of the price\" is a later extension."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪz ðæt ɪnˈkludɪd, ɔr dʌz ɪt kɔst ˈɛkstrə/",
+          "fastIpa": "/ɪz ðæt ɪnˈkluɾɪd ɚ dəzɪt ˈkɔst ˈɛkstrə/",
+          "carefulSpeakerGuide": "is that in-CLUD-ed, / or does it cost EX-tra?",
+          "fastSpeechFeatures": [
+            "\"included\": the d between vowels flaps, [ɪnˈkluɾɪd].",
+            "\"or\": weakens to [ɚ].",
+            "\"does it\": reduces and links to [dəzɪt].",
+            "\"cost extra\": the t links into extra, so the two words run together."
+          ],
+          "intonationAndChunking": "Is that inCLUDed ↗ / or does it cost EXtra? ↘ — rise on the first option, fall on the second, signaling an either-or question.",
+          "keyDifference": "Careful speech has full \"or\" and \"does it\"; fluent speech reduces them to [ɚ dəzɪt] and keeps the stress on \"included\" and \"extra\"."
+        },
+        "grammar": {
+          "structure": "Alternative question: two yes/no clauses joined by \"or\": \"Is that included\" (passive) and \"does it cost extra\".",
+          "points": [
+            {
+              "label": "Passive with be + past participle",
+              "excerpt": "Is that included",
+              "explanation": "The passive focuses on the avocado and its status, not on who includes it; the agent (the shop) is obvious."
+            },
+            {
+              "label": "Alternative question",
+              "excerpt": "or does it cost extra",
+              "explanation": "\"Or\" joins two full questions, so the listener chooses between them; the auxiliary \"does\" is needed again because the verb changes."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a customer at a sandwich counter tilting her head with a questioning look and one hand raised, as the employee holds a scoop of avocado over the sandwich; bright, even daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪz ðæt ɪnˈkluɾɪd ɚ dəzɪt ˈkɔst ˈɛkstrə/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a sandwich shop counter, a staff member building a long sub sandwich behind glass while a customer points at ingredients, bright fast-food lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "14",
-   "text": "That's extra.",
-   "speaker": "店员",
-   "ipa": "/ðæts ˈɛkstrə/",
-   "image": "rednote/live-lep020/14.webp",
-   "sourcePanels": [
-    18
-   ],
-   "focus": "That's extra",
-   "analysis": {
-    "translation": "那个要另外收费。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the staff's minimal answer picks the second option she offered; 'extra' alone carries the price consequence.",
-     "evidence": [
-      "Short answers mirror the question's own words.",
-      "No apology is needed; add-on pricing is routine."
-     ]
-    },
-    "terms": [
-     {
-      "term": "extra",
-      "chinese": "额外的（费用）",
-      "ipa": "/ˈɛkstrə/",
-      "originalMeaning": "An additional charge beyond the included price.",
-      "synonyms": [
-       "an upcharge",
-       "an add-on fee"
+    {
+      "id": "14",
+      "text": "That's extra.",
+      "speaker": "店员",
+      "ipa": "/ðæts ˈɛkstrə/",
+      "image": "rednote/live-lep020/14.webp",
+      "sourcePanels": [
+        18
       ],
-      "antonyms": [
-       "included",
-       "free"
-      ],
-      "examples": [
-       "That's extra.",
-       "Guacamole is extra."
-      ],
-      "historicalEvolution": "Latin 'extra', 'outside'; the pricing sense is commercial-era."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ðæts ˈɛkstrə/",
-     "fastIpa": "/ðæts ˈɛkstrə/",
-     "carefulSpeakerGuide": "That's EXtra",
-     "fastSpeechFeatures": [
-      "A flat fall — a fact, not a negotiation."
-     ],
-     "intonationAndChunking": "That's extra ↘ — option two confirmed.",
-     "keyDifference": "No reduction; the price word is stressed."
-    },
-    "naturalSpeechIpa": "/ðæts ˈɛkstrə/",
-    "grammar": {
-     "structure": "An elliptical answer: 'That' (= adding avocado) + 'is extra'.",
-     "points": [
-      {
-       "label": "Echoic short answer",
-       "excerpt": "That's extra",
-       "explanation": "The answer reuses the question's word 'extra', closing the either/or with one of its own options."
+      "focus": "That's extra",
+      "analysis": {
+        "translation": "那个要另外收费。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a short, natural answer meaning there is an additional charge.",
+          "evidence": [
+            "\"Extra\" as a predicate adjective meaning \"costs more\" is normal everyday English.",
+            "The clipped answer matches the customer's word \"extra\", which is natural in conversation."
+          ]
+        },
+        "terms": [
+          {
+            "term": "extra",
+            "chinese": "另外收费的",
+            "ipa": "/ˈɛkstrə/",
+            "originalMeaning": "Beyond the usual amount; in prices, charged in addition to the base price. Here it means avocado costs more.",
+            "synonyms": [
+              "additional",
+              "an add-on",
+              "not included"
+            ],
+            "antonyms": [
+              "included",
+              "free"
+            ],
+            "examples": [
+              "Delivery is extra if you live outside the city.",
+              "Sorry, the dipping sauce is extra."
+            ],
+            "historicalEvolution": "Probably a 17th-century shortening of extraordinary; the pricing sense developed in commercial use later."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ðæts ˈɛkstrə/",
+          "fastIpa": "/ðæts ˈɛkstrə/",
+          "carefulSpeakerGuide": "that's EX-tra.",
+          "fastSpeechFeatures": [
+            "\"That's extra\": the s of that's links into extra, [ðætsɛkstrə].",
+            "\"extra\": the x is [ks], and the final syllable is a weak [rə]."
+          ],
+          "intonationAndChunking": "That's EXtra ↘ — one group with a falling, matter-of-fact tone.",
+          "keyDifference": "Almost no sound change; fluent delivery simply links \"that's\" and \"extra\" without a break."
+        },
+        "grammar": {
+          "structure": "Subject \"That\" + contracted \"is\" + predicate adjective \"extra\".",
+          "points": [
+            {
+              "label": "Predicate adjective",
+              "excerpt": "That's extra",
+              "explanation": "\"Extra\" describes the avocado's price status; it is a short way of saying \"That costs extra.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a sandwich-shop employee pointing apologetically toward a price board on the wall while holding a tub of avocado, the customer looking up at it; bright shop lighting, board blurred so no text is legible. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðæts ˈɛkstrə/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a sandwich shop counter, a staff member building a long sub sandwich behind glass while a customer points at ingredients, bright fast-food lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "15",
-   "text": "I'll skip it, then.",
-   "speaker": "顾客",
-   "ipa": "/aɪl skɪp ɪt ðɛn/",
-   "image": "rednote/live-lep020/15.webp",
-   "sourcePanels": [
-    19
-   ],
-   "focus": "skip it",
-   "analysis": {
-    "translation": "那我就不加了。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'I'll skip it' is the standard polite decline of an add-on; final 'then' ties the decision to the price answer.",
-     "evidence": [
-      "'Skip it' declines without criticizing the offer.",
-      "'Then' marks the decision as a consequence: since it costs extra, no."
-     ]
-    },
-    "terms": [
-     {
-      "term": "skip it",
-      "chinese": "跳过它；不要了",
-      "ipa": "/skɪp ɪt/",
-      "originalMeaning": "To decide not to take or do something optional.",
-      "synonyms": [
-       "pass on it",
-       "leave it"
+    {
+      "id": "15",
+      "text": "I'll skip it, then.",
+      "speaker": "顾客",
+      "ipa": "/ɑl ˈskɪpɪt ðɛn/",
+      "image": "rednote/live-lep020/15.webp",
+      "sourcePanels": [
+        19
       ],
-      "antonyms": [
-       "add it",
-       "go for it"
-      ],
-      "examples": [
-       "I'll skip it, then.",
-       "Skipping dessert tonight."
-      ],
-      "historicalEvolution": "From Old Norse 'skopa', to leap; the 'omit' sense is 20th-century."
-     },
-     {
-      "term": "then (final)",
-      "chinese": "那就；那么",
-      "ipa": "/ðɛn/",
-      "originalMeaning": "At the end, marks a conclusion drawn from what was just said.",
-      "synonyms": [
-       "in that case",
-       "so"
-      ],
-      "antonyms": [
-       "anyway",
-       "instead"
-      ],
-      "examples": [
-       "It costs extra? I'll skip it, then.",
-       "No avocado, then."
-      ],
-      "historicalEvolution": "The inferential 'then' is an old discourse use, still the standard decision marker."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪl skɪp ɪt ðɛn/",
-     "fastIpa": "/aɪl skɪp ɪt ðɛn/",
-     "carefulSpeakerGuide": "I'll SKIP it, THEN",
-     "fastSpeechFeatures": [
-      "'then' gets a small conclusive stress."
-     ],
-     "intonationAndChunking": "I'll skip it, then ↘ — upsell declined.",
-     "keyDifference": "No reduction; the logic is in 'then'."
-    },
-    "naturalSpeechIpa": "/aɪl skɪp ɪt ðɛn/",
-    "grammar": {
-     "structure": "A decision statement: 'I'll skip it, then' — future form plus inferential 'then'.",
-     "points": [
-      {
-       "label": "Decision 'I'll'",
-       "excerpt": "I'll skip it",
-       "explanation": "'I'll' here announces a decision made at this moment (not a prior plan) — the classic spontaneous-decision use of 'will'."
+      "focus": "skip it",
+      "analysis": {
+        "translation": "那就不要了。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural, polite way to decline an add-on once you hear it costs more.",
+          "evidence": [
+            "\"Skip\" for choosing not to have something is common everyday English.",
+            "Sentence-final \"then\" marks the decision as a result of what was just said."
+          ]
+        },
+        "terms": [
+          {
+            "term": "skip",
+            "chinese": "不要了／跳过",
+            "ipa": "/ˈskɪp/",
+            "originalMeaning": "To leave something out or choose not to have or do it; here the customer declines the avocado.",
+            "synonyms": [
+              "pass on",
+              "leave out",
+              "go without"
+            ],
+            "antonyms": [
+              "add",
+              "go for"
+            ],
+            "examples": [
+              "I'm going to skip dessert tonight.",
+              "Let's skip the small talk and get to the point."
+            ],
+            "historicalEvolution": "Skip first meant \"to jump lightly\" in Middle English; the sense \"to pass over, omit\" grew from jumping over something."
+          },
+          {
+            "term": "then",
+            "chinese": "那么／那就",
+            "ipa": "/ðɛn/",
+            "originalMeaning": "A discourse marker meaning \"in that case\", tying a decision to what someone just said; here the extra charge leads to declining.",
+            "synonyms": [
+              "in that case",
+              "so"
+            ],
+            "antonyms": [],
+            "examples": [
+              "It's raining? I'll drive, then.",
+              "Okay, see you tomorrow, then."
+            ],
+            "historicalEvolution": "From Old English þanne; the \"in that case\" sense is old, and placing it at the end of a sentence is typical of conversation."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪl ˈskɪp ɪt, ðɛn/",
+          "fastIpa": "/ɑl ˈskɪpɪt ðɛn/",
+          "carefulSpeakerGuide": "I'll SKIP it, / THEN.",
+          "fastSpeechFeatures": [
+            "\"I'll\": reduces to [ɑl].",
+            "\"skip it\": the p links straight into it, [skɪpɪt].",
+            "\"then\": stays a full word but low in pitch."
+          ],
+          "intonationAndChunking": "I'll SKIP it ↘ / then ↘ — main stress on \"skip\"; \"then\" is a low, falling tag.",
+          "keyDifference": "Careful speech pauses before \"then\"; fluent speech links \"skip it\" and tucks \"then\" on with little or no pause."
+        },
+        "grammar": {
+          "structure": "Clause \"I'll skip it\" (subject + will + verb + object) + sentence-final discourse marker \"then\".",
+          "points": [
+            {
+              "label": "Will for a spontaneous decision",
+              "excerpt": "I'll skip it",
+              "explanation": "The decision is made right after hearing the price, so contracted will is the natural choice."
+            },
+            {
+              "label": "Sentence-final discourse marker",
+              "excerpt": "then",
+              "explanation": "Placed at the end, \"then\" means \"in that case\", linking the choice to the previous line rather than marking time."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a customer at a sandwich counter giving a small polite wave of the hand and a smile to decline, while the employee sets a tub of avocado back in its bin; bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɑl ˈskɪpɪt ðɛn/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a sandwich shop counter, a staff member building a long sub sandwich behind glass while a customer points at ingredients, bright fast-food lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "16",
-   "text": "Any sauces?",
-   "speaker": "店员",
-   "ipa": "/ˈɛni ˈsɔsəz/",
-   "image": "rednote/live-lep020/16.webp",
-   "sourcePanels": [
-    20
-   ],
-   "focus": "sauces",
-   "analysis": {
-    "translation": "要什么酱吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the one-word-category question continues the build; 'sauces' covers mayo, mustard, and dressings at a sub shop.",
-     "evidence": [
-      "Category questions ('Any sauces?') are the rhythm of build-your-own counters.",
-      "The plural invites more than one."
-     ]
-    },
-    "terms": [
-     {
-      "term": "sauces",
-      "chinese": "酱料",
-      "ipa": "/ˈsɔsəz/",
-      "originalMeaning": "Liquid or creamy flavorings added to a sandwich.",
-      "synonyms": [
-       "dressings",
-       "spreads"
+    {
+      "id": "16",
+      "text": "Any sauces?",
+      "speaker": "店员",
+      "ipa": "/ˈɛni ˈsɔsɪz/",
+      "image": "rednote/live-lep020/16.webp",
+      "sourcePanels": [
+        20
       ],
-      "antonyms": [
-       "toppings",
-       "fillings"
-      ],
-      "examples": [
-       "Any sauces?",
-       "What sauces do you have?"
-      ],
-      "historicalEvolution": "From Latin 'salsus', 'salted', via French; the sandwich sense is everyday."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈɛni ˈsɔsəz/",
-     "fastIpa": "/ˈɛni ˈsɔsəz/",
-     "carefulSpeakerGuide": "ANY SAUCes?",
-     "fastSpeechFeatures": [
-      "A quick rise invites a list."
-     ],
-     "intonationAndChunking": "Any sauces? ↗ — next station.",
-     "keyDifference": "No reduction; the checklist moves on."
-    },
-    "naturalSpeechIpa": "/ˈɛni ˈsɔsəz/",
-    "grammar": {
-     "structure": "A fragment question: 'Any sauces?' for 'Do you want any sauces?'",
-     "points": [
-      {
-       "label": "Category fragment",
-       "excerpt": "Any sauces",
-       "explanation": "'Any + plural noun' is the counter's checklist style — the same shape as 'Any liquids?' at security."
+      "focus": "sauces",
+      "analysis": {
+        "translation": "要加酱吗？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural clipped service question; Americans at Subway hear exactly this.",
+          "evidence": [
+            "\"Any + plural noun?\" with \"Do you want\" dropped is standard quick-service phrasing.",
+            "The plural \"sauces\" invites one or more choices."
+          ]
+        },
+        "terms": [
+          {
+            "term": "Any sauces?",
+            "chinese": "要加酱吗？",
+            "ipa": "/ˈɛni ˈsɔsɪz/",
+            "originalMeaning": "A short service question asking whether the customer wants any condiments or dressings; here the next step in building the sub.",
+            "synonyms": [
+              "Any dressing?",
+              "Any condiments?",
+              "Want any sauce on that?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "\"Any sauces?\" \"Just a little ranch, please.\"",
+              "They asked if I wanted any sauces with my nuggets."
+            ],
+            "historicalEvolution": "Sauce comes via Old French from Latin salsa, \"salted\"; the clipped \"Any ...?\" service question is ordinary conversational ellipsis."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɛni ˈsɔsɪz/",
+          "fastIpa": "/ˈɛni ˈsɔsɪz/",
+          "carefulSpeakerGuide": "AN-y SAU-ces?",
+          "fastSpeechFeatures": [
+            "\"sauces\": the plural ending is a separate syllable, [ɪz], because sauce ends in s.",
+            "\"sauce\": many Americans use [ɔ]; speakers with the cot-caught merger say [ˈsɑsɪz]."
+          ],
+          "intonationAndChunking": "Any SAUces? ↗ — one group, rising on \"sauces\".",
+          "keyDifference": "Little changes; fluent speech just runs the two words together with a quick rise."
+        },
+        "grammar": {
+          "structure": "Verbless question: determiner \"Any\" + plural noun \"sauces\"; \"Do you want\" is understood.",
+          "points": [
+            {
+              "label": "Ellipsis in a yes/no question",
+              "excerpt": "Any sauces?",
+              "explanation": "\"Any\" is used in questions where the answer is open; the dropped \"Do you want\" is recovered from context."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-medium shot of a sandwich-shop employee holding up two squeeze bottles of sauce over an open sub, looking at the customer for an answer; bright, warm shop lighting, bottles unlabeled. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɛni ˈsɔsɪz/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a sandwich shop counter, a staff member building a long sub sandwich behind glass while a customer points at ingredients, bright fast-food lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "17",
-   "text": "Any recommendations?",
-   "speaker": "顾客",
-   "ipa": "/ˈɛni ˌrɛkəmənˈdeɪʃənz/",
-   "image": "rednote/live-lep020/17.webp",
-   "sourcePanels": [
-    21
-   ],
-   "focus": "recommendations",
-   "analysis": {
-    "translation": "有什么推荐吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Any recommendations?' is the standard customer question when the menu is wide open.",
-     "evidence": [
-      "Asking staff for a recommendation is normal and welcomed in the US.",
-      "The fragment mirrors the staff's own fragment style."
-     ]
-    },
-    "terms": [
-     {
-      "term": "recommendations",
-      "chinese": "推荐；建议",
-      "ipa": "/ˌrɛkəmənˈdeɪʃənz/",
-      "originalMeaning": "Suggestions about what to choose, based on knowledge or taste.",
-      "synonyms": [
-       "suggestions",
-       "picks"
+    {
+      "id": "17",
+      "text": "Any recommendations?",
+      "speaker": "顾客",
+      "ipa": "/ˈɛni ˌrɛkəmənˈdeɪʃn̩z/",
+      "image": "rednote/live-lep020/17.webp",
+      "sourcePanels": [
+        21
       ],
-      "antonyms": [
-       "warnings",
-       "complaints"
-      ],
-      "examples": [
-       "Any recommendations?",
-       "The chef's recommendation is the turkey club."
-      ],
-      "historicalEvolution": "Latin 're-' + 'commendare', 'to entrust'; the advice sense is 18th-century."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈɛni ˌrɛkəmənˈdeɪʃənz/",
-     "fastIpa": "/ˈɛni ˌrɛkəmənˈdeɪʃənz/",
-     "carefulSpeakerGuide": "ANY recommenDAtions?",
-     "fastSpeechFeatures": [
-      "Stress on '-da-' — the ask is for expertise."
-     ],
-     "intonationAndChunking": "Any recommendations? ↗ — expertise requested.",
-     "keyDifference": "No reduction; the long word is the point."
-    },
-    "naturalSpeechIpa": "/ˈɛni ˌrɛkəmənˈdeɪʃənz/",
-    "grammar": {
-     "structure": "A fragment question: 'Any recommendations?' for 'Do you have any recommendations?'",
-     "points": [
-      {
-       "label": "Mirrored ellipsis",
-       "excerpt": "Any recommendations",
-       "explanation": "The customer adopts the staff's fragment style — conversational matching that keeps the exchange brisk and friendly."
+      "focus": "recommendations",
+      "analysis": {
+        "translation": "你有什么推荐吗？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural, friendly way to ask staff for a suggestion.",
+          "evidence": [
+            "\"Any recommendations?\" is a common clipped form of \"Do you have any recommendations?\".",
+            "The plural \"recommendations\" is the usual form in this question, even if one answer is expected."
+          ]
+        },
+        "terms": [
+          {
+            "term": "Any recommendations?",
+            "chinese": "有什么推荐吗？",
+            "ipa": "/ˈɛni ˌrɛkəmənˈdeɪʃənz/",
+            "originalMeaning": "A short request for suggestions about what to choose; here the customer asks which sauce to get.",
+            "synonyms": [
+              "What do you recommend?",
+              "What would you suggest?",
+              "What's good?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We're new in town. Any recommendations for brunch?",
+              "\"Any recommendations?\" \"The fish tacos are our best seller.\""
+            ],
+            "historicalEvolution": "Recommendation comes via Old French from Medieval Latin recommendare, \"to commend\"; the clipped question is everyday conversational ellipsis."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɛni ˌrɛkəmɛnˈdeɪʃənz/",
+          "fastIpa": "/ˈɛni ˌrɛkəmənˈdeɪʃn̩z/",
+          "carefulSpeakerGuide": "AN-y rec-om-men-DA-tions?",
+          "fastSpeechFeatures": [
+            "\"recommendations\": the third syllable weakens from [mɛn] to [mən].",
+            "\"-tions\": the final syllable becomes a syllabic n, [ʃn̩z]."
+          ],
+          "intonationAndChunking": "Any recommenDAtions? ↗ — one group, stress on \"-da-\" with a rise.",
+          "keyDifference": "Careful speech keeps every vowel in recommendations; fluent speech reduces the unstressed ones, so it sounds like \"rek-uh-mun-DAY-shnz\"."
+        },
+        "grammar": {
+          "structure": "Verbless question: \"Any\" + plural noun \"recommendations\"; \"Do you have\" is understood.",
+          "points": [
+            {
+              "label": "Ellipsis in a yes/no question",
+              "excerpt": "Any recommendations?",
+              "explanation": "Leaving out \"Do you have\" keeps it light and friendly; \"any\" signals an open question."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a customer leaning slightly toward a sandwich counter with an open, curious expression, gesturing toward a row of unlabeled sauce bottles while the employee considers them; bright natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɛni ˌrɛkəmənˈdeɪʃn̩z/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a sandwich shop counter, a staff member building a long sub sandwich behind glass while a customer points at ingredients, bright fast-food lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "18",
-   "text": "Nothing too spicy.",
-   "speaker": "顾客",
-   "ipa": "/ˈnʌθɪŋ tu ˈspaɪsi/",
-   "image": "rednote/live-lep020/18.webp",
-   "sourcePanels": [
-    22
-   ],
-   "focus": "too spicy",
-   "analysis": {
-    "translation": "不要太辣的。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — a preference stated as a limit: 'nothing too spicy' tells the staff the boundary without naming a sauce.",
-     "evidence": [
-      "Negative preferences ('nothing too...') are a standard ordering move.",
-      "'Too' marks excess, not simple presence."
-     ]
-    },
-    "terms": [
-     {
-      "term": "nothing too spicy",
-      "chinese": "不要太辣的（东西）",
+    {
+      "id": "18",
+      "text": "Nothing too spicy.",
+      "speaker": "顾客",
       "ipa": "/ˈnʌθɪŋ tu ˈspaɪsi/",
-      "originalMeaning": "A constraint: any sauce is fine as long as it is not very spicy.",
-      "synonyms": [
-       "nothing spicy",
-       "mild only"
+      "image": "rednote/live-lep020/18.webp",
+      "sourcePanels": [
+        22
       ],
-      "antonyms": [
-       "extra spicy",
-       "the hottest"
-      ],
-      "examples": [
-       "Nothing too spicy.",
-       "Nothing too sweet for me."
-      ],
-      "historicalEvolution": "The 'nothing too + adjective' frame sets a ceiling — a useful ordering pattern."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈnʌθɪŋ tu ˈspaɪsi/",
-     "fastIpa": "/ˈnʌθɪŋ tu ˈspaɪsi/",
-     "carefulSpeakerGuide": "NOthing too SPIcy",
-     "fastSpeechFeatures": [
-      "Stress on 'nothing' and 'spicy' — the boundary words."
-     ],
-     "intonationAndChunking": "Nothing too spicy ↘ — constraint set.",
-     "keyDifference": "No reduction; limits are stated clearly."
-    },
-    "naturalSpeechIpa": "/ˈnʌθɪŋ tu ˈspaɪsi/",
-    "grammar": {
-     "structure": "A fragment stating a negative preference: 'Nothing too spicy'.",
-     "points": [
-      {
-       "label": "Ceiling with 'too'",
-       "excerpt": "too spicy",
-       "explanation": "'Too' means 'more than I want', not 'very' — 'nothing too spicy' allows mild heat and bans the rest."
+      "focus": "too spicy",
+      "analysis": {
+        "translation": "别太辣的就行。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural fragment that sets a limit on the recommendation.",
+          "evidence": [
+            "\"Nothing too + adjective\" is a standard way to state what you don't want.",
+            "\"Spicy\" is the normal American word for hot-tasting food; \"hot\" also works but can be confused with temperature."
+          ]
+        },
+        "terms": [
+          {
+            "term": "nothing too...",
+            "chinese": "别太……的",
+            "ipa": "/ˈnʌθɪŋ ˈtu/",
+            "originalMeaning": "A short way of saying \"I don't want anything that is excessively...\"; here it rules out very spicy sauces.",
+            "synonyms": [
+              "not anything too...",
+              "nothing overly..."
+            ],
+            "antonyms": [],
+            "examples": [
+              "Let's watch a comedy tonight, nothing too heavy.",
+              "I'd like a gift for my boss, nothing too personal."
+            ],
+            "historicalEvolution": "A regular combination of nothing + too + adjective; such verbless fragments are common in conversation."
+          },
+          {
+            "term": "spicy",
+            "chinese": "辣的",
+            "ipa": "/ˈspaɪsi/",
+            "originalMeaning": "Having a hot, peppery taste; it can also mean flavored with spices or, informally, racy. Here it means hot-tasting.",
+            "synonyms": [
+              "hot",
+              "fiery",
+              "peppery"
+            ],
+            "antonyms": [
+              "mild",
+              "bland"
+            ],
+            "examples": [
+              "This salsa is way too spicy for me.",
+              "Do you want the mild or the spicy wings?"
+            ],
+            "historicalEvolution": "From spice + -y; the sense \"full of spices\" dates from the 16th century, and \"hot-tasting\" became the main everyday meaning in modern American English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈnʌθɪŋ ˈtu ˈspaɪsi/",
+          "fastIpa": "/ˈnʌθɪŋ tu ˈspaɪsi/",
+          "carefulSpeakerGuide": "NOTH-ing TOO SPI-cy.",
+          "fastSpeechFeatures": [
+            "\"too\": as a degree word it keeps its full vowel [u] and is not reduced like the preposition to.",
+            "\"spicy\": the s + p cluster has no puff of air after p, [ˈspaɪsi]."
+          ],
+          "intonationAndChunking": "NOTHing too SPIcy ↘ — one group; stress on \"nothing\" and \"spicy\", falling at the end.",
+          "keyDifference": "Careful speech stresses all three words equally; fluent speech keeps \"too\" full but lighter, so the beats fall on \"nothing\" and \"spicy\"."
+        },
+        "grammar": {
+          "structure": "Verbless noun phrase: pronoun \"Nothing\" postmodified by the adjective phrase \"too spicy\"; elliptical for \"I want nothing too spicy\".",
+          "points": [
+            {
+              "label": "Adjective after an indefinite pronoun",
+              "excerpt": "Nothing too spicy",
+              "explanation": "With -thing pronouns, the adjective comes after the pronoun (\"nothing spicy\", not \"spicy nothing\")."
+            },
+            {
+              "label": "Degree adverb too",
+              "excerpt": "too spicy",
+              "explanation": "\"Too\" means \"more than I want\", so some spice is acceptable; \"not spicy\" would rule out all heat."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a customer at a sandwich counter shaking her head with a small grimace and waving off a bottle of red chili sauce the employee holds up; bright natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈnʌθɪŋ tu ˈspaɪsi/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a sandwich shop counter, a staff member building a long sub sandwich behind glass while a customer points at ingredients, bright fast-food lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "19",
-   "text": "Mayo and mustard are a good combination.",
-   "speaker": "店员",
-   "ipa": "/ˈmeɪoʊ ən ˈmʌstɚd ɑr ə ɡʊd ˌkɑmbəˈneɪʃən/",
-   "image": "rednote/live-lep020/19.webp",
-   "sourcePanels": [
-    23
-   ],
-   "focus": "a good combination",
-   "analysis": {
-    "translation": "蛋黄酱配黄芥末酱就不错。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the staff's recommendation names the classic pairing; 'a good combination' is the standard endorsement phrase.",
-     "evidence": [
-      "Mayo + mustard is a canonical American sandwich pairing.",
-      "Recommending a combination answers her constraint (not too spicy) directly."
-     ]
-    },
-    "terms": [
-     {
-      "term": "combination",
-      "chinese": "搭配；组合",
-      "ipa": "/ˌkɑmbəˈneɪʃən/",
-      "originalMeaning": "Two or more things used together, here flavors that work as a pair.",
-      "synonyms": [
-       "pairing",
-       "combo"
+    {
+      "id": "19",
+      "text": "Mayo and mustard are a good combination.",
+      "speaker": "店员",
+      "ipa": "/ˈmeɪoʊ ən ˈmʌstɚd ɚ ə ˈɡʊd ˌkɑmbəˈneɪʃn̩/",
+      "image": "rednote/live-lep020/19.webp",
+      "sourcePanels": [
+        23
       ],
-      "antonyms": [
-       "single item",
-       "mismatch"
-      ],
-      "examples": [
-       "Mayo and mustard are a good combination.",
-       "A classic combination of flavors."
-      ],
-      "historicalEvolution": "Latin 'combinare', 'to join two'; the food-pairing sense is modern."
-     },
-     {
-      "term": "mayo",
-      "chinese": "蛋黄酱",
-      "ipa": "/ˈmeɪoʊ/",
-      "originalMeaning": "Mayonnaise, in everyday short form.",
-      "synonyms": [
-       "mayonnaise",
-       "aioli (garlic)"
-      ],
-      "antonyms": [
-       "mustard",
-       "ketchup"
-      ],
-      "examples": [
-       "Mayo and mustard are a good combination.",
-       "Go easy on the mayo."
-      ],
-      "historicalEvolution": "A 20th-century clipping of 'mayonnaise' (French, possibly from Mahón, Spain)."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈmeɪoʊ ənd ˈmʌstɚd ɑr ə ɡʊd ˌkɑmbəˈneɪʃən/",
-     "fastIpa": "/ˈmeɪoʊ ən ˈmʌstɚd ɑr ə ɡʊd ˌkɑmbəˈneɪʃən/",
-     "carefulSpeakerGuide": "MAyo and MUStard / are a good combiNAtion",
-     "fastSpeechFeatures": [
-      "'and' reduces to /ən/ in the flow."
-     ],
-     "intonationAndChunking": "Mayo and mustard / are a good combination ↘ — recommendation made.",
-     "keyDifference": "Fluent delivery lightens 'and'; careful delivery separates the pair."
-    },
-    "naturalSpeechIpa": "/ˈmeɪoʊ ən ˈmʌstɚd ɑr ə ɡʊd ˌkɑmbəˈneɪʃən/",
-    "grammar": {
-     "structure": "A declarative with a compound subject: 'Mayo and mustard are a good combination'.",
-     "points": [
-      {
-       "label": "Compound subject, plural verb",
-       "excerpt": "Mayo and mustard are",
-       "explanation": "Two sauces joined by 'and' take the plural 'are', even though the result is one combination — grammar follows the subject, not the outcome."
+      "focus": "a good combination",
+      "analysis": {
+        "translation": "蛋黄酱配芥末酱挺搭的。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — correct and understandable, though a little stiff for counter talk; a server would more naturally say \"Mayo and mustard go well together\" or \"are a good combo\".",
+          "evidence": [
+            "\"Mayo\" is the everyday clipped form of mayonnaise in American speech.",
+            "\"A good combination\" is fine but slightly formal here; \"a good combo\" or \"go great together\" sounds more casual.",
+            "The plural verb \"are\" agrees with the two coordinated subjects."
+          ]
+        },
+        "terms": [
+          {
+            "term": "mayo",
+            "chinese": "蛋黄酱",
+            "ipa": "/ˈmeɪoʊ/",
+            "originalMeaning": "Short for mayonnaise, a creamy sauce of egg yolk and oil; here a sandwich condiment.",
+            "synonyms": [
+              "mayonnaise"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can you hold the mayo on my burger?",
+              "She mixes mayo with sriracha for a quick dip."
+            ],
+            "historicalEvolution": "A clipping of mayonnaise (from French, of disputed origin, often linked to Mahón in Menorca); \"mayo\" is recorded from the 20th century in American English."
+          },
+          {
+            "term": "go well together",
+            "chinese": "很搭",
+            "ipa": "/ɡoʊ ˈwɛl təˈɡɛðɚ/",
+            "originalMeaning": "To combine pleasantly or suit each other; this is the more idiomatic way to say what \"are a good combination\" says in this line.",
+            "synonyms": [
+              "be a good combination",
+              "be a good combo",
+              "pair well"
+            ],
+            "antonyms": [
+              "clash"
+            ],
+            "examples": [
+              "Those shoes go well together with that jacket.",
+              "Peanut butter and banana go really well together."
+            ],
+            "historicalEvolution": "\"Go\" in the sense \"match, suit\" (as in \"go with\") is an established English use; \"go well together\" is a common everyday collocation."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈmeɪoʊ ænd ˈmʌstɚd ɑr ə ɡʊd ˌkɑmbəˈneɪʃən/",
+          "fastIpa": "/ˈmeɪoʊ ən ˈmʌstɚd ɚ ə ˈɡʊd ˌkɑmbəˈneɪʃn̩/",
+          "carefulSpeakerGuide": "MAY-o and MUS-tard / are a GOOD com-bi-NA-tion.",
+          "fastSpeechFeatures": [
+            "\"and\": reduces to [ən].",
+            "\"are a\": are weakens to [ɚ] and links to a: [ɚə].",
+            "\"combination\": the first vowel is American [ɑ], and -tion becomes a syllabic n [ʃn̩]."
+          ],
+          "intonationAndChunking": "MAYo and MUStard ↗ / are a good combiNAtion ↘ — subject group rises, predicate falls on \"-na-\".",
+          "keyDifference": "Careful speech keeps full \"and\" and \"are\"; fluent speech reduces them to [ən] and [ɚ], so the line has just a few strong beats."
+        },
+        "grammar": {
+          "structure": "Compound subject \"Mayo and mustard\" + linking verb \"are\" + noun-phrase complement \"a good combination\".",
+          "points": [
+            {
+              "label": "Subject-verb agreement with a compound subject",
+              "excerpt": "Mayo and mustard are",
+              "explanation": "Two subjects joined by \"and\" take the plural verb \"are\"."
+            },
+            {
+              "label": "Linking verb + noun complement",
+              "excerpt": "are a good combination",
+              "explanation": "The noun phrase describes the two sauces as one pairing; the singular \"a combination\" refers to them together."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close shot of a sandwich-shop employee drizzling white mayo and yellow mustard in zigzags over a sub's fillings, smiling up at the customer; bright warm lighting, unlabeled squeeze bottles. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmeɪoʊ ən ˈmʌstɚd ɚ ə ˈɡʊd ˌkɑmbəˈneɪʃn̩/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a sandwich shop counter, a staff member building a long sub sandwich behind glass while a customer points at ingredients, bright fast-food lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "20",
-   "text": "Sounds good.",
-   "speaker": "顾客",
-   "ipa": "/saʊndz ɡʊd/",
-   "image": "rednote/live-lep020/20.webp",
-   "sourcePanels": [
-    24
-   ],
-   "focus": "Sounds good",
-   "analysis": {
-    "translation": "听起来不错。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Sounds good' is the standard American acceptance of a suggestion, used for plans, ideas, and recommendations.",
-     "evidence": [
-      "It accepts without committing to details.",
-      "One of the most frequent phrases in American conversation."
-     ]
-    },
-    "terms": [
-     {
-      "term": "sounds good",
-      "chinese": "听起来不错；就这么定了",
-      "ipa": "/saʊndz ɡʊd/",
-      "originalMeaning": "An acceptance formula for a proposal or suggestion.",
-      "synonyms": [
-       "works for me",
-       "perfect"
+    {
+      "id": "20",
+      "text": "Sounds good.",
+      "speaker": "顾客",
+      "ipa": "/ˈsaʊnz ˈɡʊd/",
+      "image": "rednote/live-lep020/20.webp",
+      "sourcePanels": [
+        24
       ],
-      "antonyms": [
-       "sounds bad",
-       "not for me"
-      ],
-      "examples": [
-       "Mayo and mustard? — Sounds good.",
-       "Tuesday at three? Sounds good."
-      ],
-      "historicalEvolution": "Built on 'sound' = 'seem when heard'; the acceptance formula is 20th-century American."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/saʊndz ɡʊd/",
-     "fastIpa": "/saʊndz ɡʊd/",
-     "carefulSpeakerGuide": "SOUNDS GOOD",
-     "fastSpeechFeatures": [
-      "A warm, agreeing fall."
-     ],
-     "intonationAndChunking": "Sounds good ↘ — suggestion accepted.",
-     "keyDifference": "No reduction; the formula is fixed."
-    },
-    "naturalSpeechIpa": "/saʊndz ɡʊd/",
-    "grammar": {
-     "structure": "An elliptical acceptance: '(That) sounds good' with the subject dropped.",
-     "points": [
-      {
-       "label": "Subject drop in replies",
-       "excerpt": "Sounds good",
-       "explanation": "The proposal is so present in context that 'that' can vanish; the formula is stored whole by native speakers."
+      "focus": "Sounds good",
+      "analysis": {
+        "translation": "听起来不错。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a very common way to accept a suggestion; especially frequent in American speech.",
+          "evidence": [
+            "\"Sounds good\" drops the subject \"That\", a normal ellipsis in this fixed reply.",
+            "It signals agreement or acceptance, not literally that something has a pleasant sound."
+          ]
+        },
+        "terms": [
+          {
+            "term": "Sounds good",
+            "chinese": "好的／听起来不错",
+            "ipa": "/ˈsaʊndz ˈɡʊd/",
+            "originalMeaning": "An informal way to agree to a suggestion or plan; here the customer accepts the mayo-and-mustard recommendation.",
+            "synonyms": [
+              "Sounds great",
+              "Works for me",
+              "Okay, let's do that"
+            ],
+            "antonyms": [
+              "I'll pass",
+              "Not for me"
+            ],
+            "examples": [
+              "\"Meet at seven?\" \"Sounds good.\"",
+              "Sounds good, I'll send the slides tonight."
+            ],
+            "historicalEvolution": "From \"That sounds good\", with sound meaning \"seem when heard or described\"; the subjectless reply became a fixed phrase in 20th-century conversation."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈsaʊndz ˈɡʊd/",
+          "fastIpa": "/ˈsaʊnz ˈɡʊd/",
+          "carefulSpeakerGuide": "SOUNDS GOOD.",
+          "fastSpeechFeatures": [
+            "\"sounds\": the d in the cluster -ndz usually drops, giving [saʊnz].",
+            "\"good\": the final d is often unreleased."
+          ],
+          "intonationAndChunking": "Sounds GOOD ↘ — one group, a warm fall on \"good\".",
+          "keyDifference": "Careful speech pronounces the d in sounds; fluent speech simplifies the cluster to [saʊnz]."
+        },
+        "grammar": {
+          "structure": "Elliptical clause: subject \"That\" omitted + linking verb \"sounds\" + adjective \"good\".",
+          "points": [
+            {
+              "label": "Ellipsis of the subject",
+              "excerpt": "Sounds good",
+              "explanation": "The subject \"That\" is dropped; \"sounds\" keeps its -s because the understood subject is singular."
+            },
+            {
+              "label": "Linking verb + adjective",
+              "excerpt": "Sounds good",
+              "explanation": "\"Sound\" works like \"seem\" here, so it takes an adjective (good), not an adverb (well)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a smiling customer nodding and giving a relaxed okay hand sign across a sandwich counter as the employee holds up sauce bottles; bright natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsaʊnz ˈɡʊd/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a sandwich shop counter, a staff member building a long sub sandwich behind glass while a customer points at ingredients, bright fast-food lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "21",
-   "text": "Go easy on the mayo, though.",
-   "speaker": "顾客",
-   "ipa": "/ɡoʊ ˈizi ɑn ðə ˈmeɪoʊ ðoʊ/",
-   "image": "rednote/live-lep020/21.webp",
-   "sourcePanels": [
-    25
-   ],
-   "focus": "Go easy on",
-   "analysis": {
-    "translation": "不过蛋黄酱少放点。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'go easy on X' is the standard American way to ask for a light amount of an ingredient; trailing 'though' adds the caveat to her acceptance.",
-     "evidence": [
-      "'Go easy on' is used for mayo, salt, spice — anything that can be overdone.",
-      "The recap card lists the phrase alone ('Go easy on'), confirming it is the episode's target expression."
-     ]
-    },
-    "terms": [
-     {
-      "term": "go easy on",
-      "chinese": "少放一点；对……手下留情",
-      "ipa": "/ɡoʊ ˈizi ɑn/",
-      "originalMeaning": "To use only a little of something; also, to be gentle with a person.",
-      "synonyms": [
-       "light on",
-       "easy on"
+    {
+      "id": "21",
+      "text": "Go easy on the mayo, though.",
+      "speaker": "顾客",
+      "ipa": "/ˈɡoʊ ˈizi ɑn ðə ˈmeɪoʊ ðoʊ/",
+      "image": "rednote/live-lep020/21.webp",
+      "sourcePanels": [
+        25
       ],
-      "antonyms": [
-       "heavy on",
-       "extra"
-      ],
-      "examples": [
-       "Go easy on the mayo, though.",
-       "Go easy on the salt."
-      ],
-      "historicalEvolution": "From 'easy' in its 'gentle' sense; the portion-control use is American diner English."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɡoʊ ˈizi ɑn ðə ˈmeɪoʊ ðoʊ/",
-     "fastIpa": "/ɡoʊ ˈizi ɑn ðə ˈmeɪoʊ ðoʊ/",
-     "carefulSpeakerGuide": "Go EAsy on the MAyo, THOUGH",
-     "fastSpeechFeatures": [
-      "Stress on 'easy' and the caveat tail."
-     ],
-     "intonationAndChunking": "Go easy on the mayo, / though ↘ — yes, but lightly.",
-     "keyDifference": "No heavy reduction; the instruction must be unmistakable."
-    },
-    "naturalSpeechIpa": "/ɡoʊ ˈizi ɑn ðə ˈmeɪoʊ ðoʊ/",
-    "grammar": {
-     "structure": "An imperative with a trailing caveat: 'Go easy on the mayo, though'.",
-     "points": [
-      {
-       "label": "Trailing 'though' as caveat",
-       "excerpt": "though",
-       "explanation": "After accepting the combination, final 'though' attaches her one condition — the same softening 'though' as in the hotspot episode."
+      "focus": "Go easy on",
+      "analysis": {
+        "translation": "不过蛋黄酱少放点。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural, idiomatic way to ask for less of an ingredient; common in American ordering.",
+          "evidence": [
+            "\"Go easy on the mayo\" is the standard idiom for \"use only a little mayo\".",
+            "Sentence-final \"though\" adds a mild contrast after \"Sounds good\", which is typical of casual speech."
+          ]
+        },
+        "terms": [
+          {
+            "term": "go easy on something",
+            "chinese": "少放点……／别用太多……",
+            "ipa": "/ɡoʊ ˈizi ɑn ˈsʌmθɪŋ/",
+            "originalMeaning": "To use only a small amount of something; with a person, to treat them gently. Here it asks for a light amount of mayo.",
+            "synonyms": [
+              "use only a little",
+              "don't overdo",
+              "take it easy on"
+            ],
+            "antonyms": [
+              "load up on",
+              "pile on"
+            ],
+            "examples": [
+              "Go easy on the salt; Grandpa's watching his blood pressure.",
+              "Go easy on him, it's his first week."
+            ],
+            "historicalEvolution": "Built on the adverbial \"easy\" meaning \"gently, without force\"; \"go easy on\" is recorded from the 19th century."
+          },
+          {
+            "term": "though",
+            "chinese": "不过",
+            "ipa": "/ðoʊ/",
+            "originalMeaning": "At the end of a sentence, an adverb meaning \"however\", softening a contrast with what came before; here it adds a condition after agreeing.",
+            "synonyms": [
+              "however",
+              "but",
+              "still"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The movie was long. I loved it, though.",
+              "It's a great apartment. Kind of pricey, though."
+            ],
+            "historicalEvolution": "From Old Norse þó; the sentence-final adverb use meaning \"however\" is well established in conversational English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɡoʊ ˈizi ɑn ðə ˈmeɪoʊ, ðoʊ/",
+          "fastIpa": "/ˈɡoʊ ˈizi ɑn ðə ˈmeɪoʊ ðoʊ/",
+          "carefulSpeakerGuide": "GO EAS-y on the MAY-o, / THOUGH.",
+          "fastSpeechFeatures": [
+            "\"go easy\": a w glide links the two vowels, \"go-weezy\".",
+            "\"easy on\": the y sound links into on, \"EE-zee-yon\".",
+            "\"the mayo\": the is weak [ðə] before the consonant m."
+          ],
+          "intonationAndChunking": "Go easy on the MAYo ↘ / though ↘ — main stress on \"mayo\"; \"though\" is a low tag with a slight fall.",
+          "keyDifference": "Careful speech separates every word and pauses before \"though\"; fluent speech glides \"go easy on\" into one unit and tacks \"though\" on quietly."
+        },
+        "grammar": {
+          "structure": "Imperative \"Go easy on the mayo\" (phrasal expression + object) + sentence-final adverb \"though\".",
+          "points": [
+            {
+              "label": "Imperative as a polite request",
+              "excerpt": "Go easy on the mayo",
+              "explanation": "The bare verb gives an instruction; in service talk it is not rude because it is a routine customization."
+            },
+            {
+              "label": "Sentence-final though",
+              "excerpt": "though",
+              "explanation": "Placed at the end, \"though\" means \"however\" and qualifies the earlier \"Sounds good\" without starting a new contrast clause with \"but\"."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-medium shot of a customer holding up a thumb and finger close together to signal a small amount while the employee carefully squeezes a thin line of mayo onto a sub; bright natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡoʊ ˈizi ɑn ðə ˈmeɪoʊ ðoʊ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a sandwich shop counter, a staff member building a long sub sandwich behind glass while a customer points at ingredients, bright fast-food lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "22",
-   "text": "Want to make it a meal?",
-   "speaker": "店员",
-   "ipa": "/wɑnə meɪk ɪt ə mil/",
-   "image": "rednote/live-lep020/22.webp",
-   "sourcePanels": [
-    26
-   ],
-   "focus": "make it a meal",
-   "analysis": {
-    "translation": "要配成套餐吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'make it a meal' is the fixed upsell at US sandwich and burger counters: add a drink and a side for a bundle price. (The transcript's 'Wanna make it a meal' is not what the caption says; the burned text is 'Want to make it a meal?'.)",
-     "evidence": [
-      "Combo meals are a US fast-food institution.",
-      "The question drops 'Do you' in standard counter style."
-     ]
-    },
-    "terms": [
-     {
-      "term": "make it a meal",
-      "chinese": "配成套餐",
-      "ipa": "/meɪk ɪt ə mil/",
-      "originalMeaning": "To upgrade an item into a combo with a drink and a side.",
-      "synonyms": [
-       "make it a combo",
-       "upgrade to a meal"
+    {
+      "id": "22",
+      "text": "Want to make it a meal?",
+      "speaker": "店员",
+      "ipa": "/ˈwɑnə ˈmeɪkɪɾə ˈmil/",
+      "image": "rednote/live-lep020/22.webp",
+      "sourcePanels": [
+        26
       ],
-      "antonyms": [
-       "just the sandwich",
-       "à la carte"
-      ],
-      "examples": [
-       "Want to make it a meal?",
-       "Make it a meal with a soda and chips."
-      ],
-      "historicalEvolution": "The combo sense of 'meal' is fast-food-era American."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/wɑnt tə meɪk ɪt ə mil/",
-     "fastIpa": "/wɑnə meɪk ɪt ə mil/",
-     "carefulSpeakerGuide": "WANT to MAKE it a MEAL?",
-     "fastSpeechFeatures": [
-      "'want to' may compress toward /wɑnə/ in fluent speech."
-     ],
-     "intonationAndChunking": "Want to make it a meal? ↗ — the second upsell.",
-     "keyDifference": "Fluent delivery compresses 'want to'; careful delivery keeps both words."
-    },
-    "naturalSpeechIpa": "/wɑnə meɪk ɪt ə mil/",
-    "grammar": {
-     "structure": "An elliptical upsell question: '(Do you) want to make it a meal?'",
-     "points": [
-      {
-       "label": "Meal as bundle",
-       "excerpt": "make it a meal",
-       "explanation": "'Meal' here is a pricing bundle, not just food — 'it' (the sandwich) becomes a meal by adding drink and side."
+      "focus": "make it a meal",
+      "analysis": {
+        "translation": "要不要配成套餐？",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — a standard American fast-food upsell question.",
+          "evidence": [
+            "\"Make it a meal\" (adding a drink and side for a combo price) is characteristic American fast-food language.",
+            "\"Want to...?\" without \"Do you\" is normal casual service speech."
+          ]
+        },
+        "terms": [
+          {
+            "term": "make it a meal",
+            "chinese": "配成套餐",
+            "ipa": "/ˈmeɪk ɪt ə ˈmil/",
+            "originalMeaning": "In fast food, to turn a single item into a combo with a side and a drink; here the server offers the combo upgrade.",
+            "synonyms": [
+              "make it a combo",
+              "get the combo",
+              "upgrade to a meal"
+            ],
+            "antonyms": [
+              "just the sandwich",
+              "à la carte"
+            ],
+            "examples": [
+              "Make it a meal for two dollars more and you get chips and a drink.",
+              "I'll take the chicken sandwich, and can you make it a meal?"
+            ],
+            "historicalEvolution": "\"Make it\" meaning \"turn the order into\" is ordinary speech; the meal or combo deal spread in US fast-food chains from the 1980s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/wɑnt tu meɪk ɪt ə ˈmil/",
+          "fastIpa": "/ˈwɑnə ˈmeɪkɪɾə ˈmil/",
+          "carefulSpeakerGuide": "WANT to MAKE it a MEAL?",
+          "fastSpeechFeatures": [
+            "\"Want to\": becomes \"wanna\" [wɑnə].",
+            "\"make it a\": k links into it and the t flaps before a: \"MAY-ki-də\" [meɪkɪɾə].",
+            "\"meal\": a dark l at the end, [mil]."
+          ],
+          "intonationAndChunking": "Wanna make it a MEAL? ↗ — one group, rising on \"meal\".",
+          "keyDifference": "Careful speech says each word; fluent speech compresses \"want to make it a\" to [wɑnə meɪkɪɾə] before the stressed \"meal\"."
+        },
+        "grammar": {
+          "structure": "Yes/no question with ellipsis of \"Do you\": \"Want\" + to-infinitive \"to make it a meal\" (verb + object + object complement).",
+          "points": [
+            {
+              "label": "Verb + object + noun complement",
+              "excerpt": "make it a meal",
+              "explanation": "\"Make\" takes an object (\"it\", the sandwich) and a noun saying what it becomes (\"a meal\"), like \"make him captain\"."
+            },
+            {
+              "label": "Ellipsis of the auxiliary and subject",
+              "excerpt": "Want to make",
+              "explanation": "\"Do you\" is dropped for a casual offer; the rising tone keeps it a question."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot at a sandwich shop register: the employee gestures toward an empty fountain-drink cup and a bag of chips placed next to a wrapped sub, looking at the customer for an answer; bright daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwɑnə ˈmeɪkɪɾə ˈmil/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a sandwich shop counter, a staff member building a long sub sandwich behind glass while a customer points at ingredients, bright fast-food lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "23",
-   "text": "Just the sandwich.",
-   "speaker": "顾客",
-   "ipa": "/dʒʌs ðə ˈsændwɪtʃ/",
-   "image": "rednote/live-lep020/23.webp",
-   "sourcePanels": [
-    27
-   ],
-   "focus": "Just the sandwich",
-   "analysis": {
-    "translation": "只要三明治。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the standard minimal decline of a combo upsell; 'just' limits the order to the one item.",
-     "evidence": [
-      "No explanation is owed for declining an upsell.",
-      "The fragment names exactly what she wants and nothing more."
-     ]
-    },
-    "terms": [
-     {
-      "term": "just the sandwich",
-      "chinese": "只要三明治",
-      "ipa": "/dʒʌs ðə ˈsændwɪtʃ/",
-      "originalMeaning": "An order limited to the sandwich alone, declining extras.",
-      "synonyms": [
-       "just the sub",
-       "only the sandwich"
+    {
+      "id": "23",
+      "text": "Just the sandwich.",
+      "speaker": "顾客",
+      "ipa": "/dʒəs ðə ˈsænwɪtʃ/",
+      "image": "rednote/live-lep020/23.webp",
+      "sourcePanels": [
+        27
       ],
-      "antonyms": [
-       "the meal",
-       "the combo"
-      ],
-      "examples": [
-       "Want to make it a meal? — Just the sandwich.",
-       "Just the sandwich, thanks."
-      ],
-      "historicalEvolution": "The limiting 'just' (Latin 'justus' via 'exactly, only') is the workhorse of minimal orders."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/dʒʌst ðə ˈsændwɪtʃ/",
-     "fastIpa": "/dʒʌs ðə ˈsændwɪtʃ/",
-     "carefulSpeakerGuide": "JUST the SANDwich",
-     "fastSpeechFeatures": [
-      "'just' clips its /t/ before 'the'."
-     ],
-     "intonationAndChunking": "Just the sandwich ↘ — upsell declined.",
-     "keyDifference": "Fluent delivery clips 'just'; careful delivery restores the /t/."
-    },
-    "naturalSpeechIpa": "/dʒʌs ðə ˈsændwɪtʃ/",
-    "grammar": {
-     "structure": "A fragment answer limiting the order: 'Just the sandwich'.",
-     "points": [
-      {
-       "label": "Limiting fragment",
-       "excerpt": "Just the sandwich",
-       "explanation": "'Just' does the declining: it accepts the sandwich and excludes the bundle in a single word."
+      "focus": "Just the sandwich",
+      "analysis": {
+        "translation": "只要三明治就行。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural, polite way to turn down a combo.",
+          "evidence": [
+            "\"Just the + noun\" is the standard short reply for declining extras.",
+            "Answering without \"No\" is still clear and polite, since \"just\" signals the refusal."
+          ]
+        },
+        "terms": [
+          {
+            "term": "just the...",
+            "chinese": "只要……",
+            "ipa": "/ˈdʒʌst ðə/",
+            "originalMeaning": "\"Only this item and nothing more\"; here the customer declines the side and drink.",
+            "synonyms": [
+              "only the...",
+              "just the... by itself"
+            ],
+            "antonyms": [
+              "the whole combo"
+            ],
+            "examples": [
+              "\"Fries with that?\" \"No, just the burger.\"",
+              "I don't need a bag, just the receipt."
+            ],
+            "historicalEvolution": "\"Just\" in the sense \"only, merely\" developed in English from the 17th century; the clipped reply is ordinary conversational ellipsis."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/dʒʌst ðə ˈsændwɪtʃ/",
+          "fastIpa": "/dʒəs ðə ˈsænwɪtʃ/",
+          "carefulSpeakerGuide": "JUST the SAND-wich.",
+          "fastSpeechFeatures": [
+            "\"just the\": the t drops between s and th: \"jus' the\" [dʒəsðə].",
+            "\"sandwich\": the d is usually silent, [ˈsænwɪtʃ]."
+          ],
+          "intonationAndChunking": "Just the SANDwich ↘ — one group, falling on \"sandwich\".",
+          "keyDifference": "Careful speech pronounces the t in just and the d in sandwich; fluent speech drops both."
+        },
+        "grammar": {
+          "structure": "Verbless reply: focusing adverb \"Just\" + noun phrase \"the sandwich\"; elliptical for \"I'll just have the sandwich.\"",
+          "points": [
+            {
+              "label": "Focusing adverb just",
+              "excerpt": "Just the sandwich",
+              "explanation": "\"Just\" means \"only\" and limits the order; \"the\" refers to the sandwich already being made."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a customer at a sandwich shop register politely shaking her head and pointing only at a wrapped sub, as the employee pulls back a drink cup; bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dʒəs ðə ˈsænwɪtʃ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a sandwich shop counter, a staff member building a long sub sandwich behind glass while a customer points at ingredients, bright fast-food lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "24",
-   "text": "Could you wrap the halves separately?",
-   "speaker": "顾客",
-   "ipa": "/kʊdʒə ræp ðə hævz ˈsɛprətli/",
-   "image": "rednote/live-lep020/24.webp",
-   "sourcePanels": [
-    28
-   ],
-   "focus": "wrap the halves separately",
-   "analysis": {
-    "translation": "能把两半分开包吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'wrap the halves separately' is the precise request; the burned caption says 'the halves' (the transcript's 'the half' is wrong, and we follow the caption).",
-     "evidence": [
-      "'Separately' is the key word — two packages, not one.",
-      "The request connects to her plan to save one half."
-     ]
-    },
-    "terms": [
-     {
-      "term": "separately",
-      "chinese": "分开地；各自",
-      "ipa": "/ˈsɛprətli/",
-      "originalMeaning": "Individually, not together.",
-      "synonyms": [
-       "individually",
-       "apart"
+    {
+      "id": "24",
+      "text": "Could you wrap the halves separately?",
+      "speaker": "顾客",
+      "ipa": "/kʊdʒə ˈræp ðə ˈhævz ˈsɛprətli/",
+      "image": "rednote/live-lep020/24.webp",
+      "sourcePanels": [
+        28
       ],
-      "antonyms": [
-       "together",
-       "in one bag"
-      ],
-      "examples": [
-       "Could you wrap the halves separately?",
-       "Wrap the gifts separately, please."
-      ],
-      "historicalEvolution": "Latin 'separatus'; the adverb is standard in packaging requests."
-     },
-     {
-      "term": "halves",
-      "chinese": "（切开的）两半",
-      "ipa": "/hævz/",
-      "originalMeaning": "The plural of 'half', with the f→v change.",
-      "synonyms": [
-       "two halves",
-       "pieces"
-      ],
-      "antonyms": [
-       "a half",
-       "quarters"
-      ],
-      "examples": [
-       "Wrap the halves separately.",
-       "Both halves are the same size."
-      ],
-      "historicalEvolution": "Old English 'healf'; the voiced plural 'halves' preserves an ancient sound change."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/kʊd ju ræp ðə hævz ˈsɛprətli/",
-     "fastIpa": "/kʊdʒə ræp ðə hævz ˈsɛprətli/",
-     "carefulSpeakerGuide": "Could you WRAP the HALVES / SEP-arate-ly?",
-     "fastSpeechFeatures": [
-      "'could you' blends toward /kʊdʒə/."
-     ],
-     "intonationAndChunking": "Could you wrap the halves / separately? ↗ — two packages, please.",
-     "keyDifference": "Fluent delivery blends 'could you'; careful delivery keeps the request formal."
-    },
-    "naturalSpeechIpa": "/kʊdʒə ræp ðə hævz ˈsɛprətli/",
-    "grammar": {
-     "structure": "A polite request question: 'Could you wrap the halves separately?'",
-     "points": [
-      {
-       "label": "Irregular plural in use",
-       "excerpt": "the halves",
-       "explanation": "'Halves' shows the f→v plural rule (half/halves, knife/knives) inside a real request — the caption's 'halves' is correct and specific."
+      "focus": "wrap the halves separately",
+      "analysis": {
+        "translation": "能把两半分开包吗？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural, clear request used across English.",
+          "evidence": [
+            "\"Wrap ... separately\" is the usual phrasing for packing items individually.",
+            "\"The halves\" is the correct plural of half and refers back to the sandwich cut earlier."
+          ]
+        },
+        "terms": [
+          {
+            "term": "wrap something separately",
+            "chinese": "分开包",
+            "ipa": "/ˈræp ˈsʌmθɪŋ ˈsɛprətli/",
+            "originalMeaning": "To pack each item in its own wrapping instead of together; here each half of the sub gets its own wrap.",
+            "synonyms": [
+              "wrap individually",
+              "pack separately",
+              "bag separately"
+            ],
+            "antonyms": [
+              "wrap together"
+            ],
+            "examples": [
+              "Could you wrap the gifts separately? They're for different people.",
+              "They wrap the sauces separately so the fries don't get soggy."
+            ],
+            "historicalEvolution": "Wrap is from Middle English wrappen, of uncertain origin; separately is from separate (Latin separare, \"to divide\") + -ly."
+          },
+          {
+            "term": "halves",
+            "chinese": "两半",
+            "ipa": "/hævz/",
+            "originalMeaning": "Plural of half: the two equal parts of something; here the two pieces of the cut sandwich.",
+            "synonyms": [
+              "pieces",
+              "two parts"
+            ],
+            "antonyms": [
+              "whole"
+            ],
+            "examples": [
+              "Cut the peaches into halves and remove the pits.",
+              "The two halves of the game felt totally different."
+            ],
+            "historicalEvolution": "From Old English healf; the f changes to v in the plural, as in leaf/leaves and knife/knives."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/kʊd ju ræp ðə ˈhævz ˈsɛpərətli/",
+          "fastIpa": "/kʊdʒə ˈræp ðə ˈhævz ˈsɛprətli/",
+          "carefulSpeakerGuide": "could-you WRAP the HALVES / SEP-a-rate-ly?",
+          "fastSpeechFeatures": [
+            "\"Could you\": merges to \"cooja\" [kʊdʒə].",
+            "\"wrap\": the w is silent, [ræp], and the p is unreleased before the.",
+            "\"separately\": the second syllable drops: \"SEP-rit-lee\" [ˈsɛprətli]."
+          ],
+          "intonationAndChunking": "Could you wrap the HALVES / SEParately? ↗ — two beats, the main stress on \"separately\", with a polite rise.",
+          "keyDifference": "Careful speech keeps four syllables in separately and says \"could you\" fully; fluent speech uses [kʊdʒə] and three-syllable [ˈsɛprətli]."
+        },
+        "grammar": {
+          "structure": "Request question: modal \"Could\" + subject \"you\" + verb \"wrap\" + object \"the halves\" + adverb \"separately\".",
+          "points": [
+            {
+              "label": "Modal could for a polite request",
+              "excerpt": "Could you",
+              "explanation": "\"Could\" makes the request polite and tentative; it is a request, not a question about ability."
+            },
+            {
+              "label": "Irregular plural",
+              "excerpt": "the halves",
+              "explanation": "Half becomes halves in the plural; \"the\" points back to the two pieces already cut."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close shot of gloved hands wrapping one half of a sub in paper while the other half sits already wrapped beside it on the counter, the customer watching; bright natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kʊdʒə ˈræp ðə ˈhævz ˈsɛprətli/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a sandwich shop counter, a staff member building a long sub sandwich behind glass while a customer points at ingredients, bright fast-food lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "25",
-   "text": "It's to go.",
-   "speaker": "顾客",
-   "ipa": "/ɪts tə ɡoʊ/",
-   "image": "rednote/live-lep020/25.webp",
-   "sourcePanels": [
-    29
-   ],
-   "focus": "to go",
-   "analysis": {
-    "translation": "我要带走。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'to go' is the American term for takeaway food; 'It's to go' tells the staff to package everything for carrying out.",
-     "evidence": [
-      "British 'takeaway' corresponds to American 'to go'.",
-      "The phrase answers the packaging question before it is asked."
-     ]
-    },
-    "terms": [
-     {
-      "term": "to go",
-      "chinese": "带走；外带",
-      "ipa": "/tə ɡoʊ/",
-      "originalMeaning": "For food ordered to be taken away and eaten elsewhere.",
-      "synonyms": [
-       "takeout",
-       "to-go"
+    {
+      "id": "25",
+      "text": "It's to go.",
+      "speaker": "顾客",
+      "ipa": "/ɪts tə ˈɡoʊ/",
+      "image": "rednote/live-lep020/25.webp",
+      "sourcePanels": [
+        29
       ],
-      "antonyms": [
-       "for here",
-       "dine-in"
-      ],
-      "examples": [
-       "It's to go.",
-       "A coffee to go, please."
-      ],
-      "historicalEvolution": "The restaurant sense spread with American fast food in the mid-20th century."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɪts tə ɡoʊ/",
-     "fastIpa": "/ɪts tə ɡoʊ/",
-     "carefulSpeakerGuide": "It's to GO",
-     "fastSpeechFeatures": [
-      "Stress on 'go' — the packaging instruction."
-     ],
-     "intonationAndChunking": "It's to go ↘ — wrap it for the road.",
-     "keyDifference": "No reduction beyond the light 'to'."
-    },
-    "naturalSpeechIpa": "/ɪts tə ɡoʊ/",
-    "grammar": {
-     "structure": "A short declarative classifying the order: 'It's to go'.",
-     "points": [
-      {
-       "label": "Order classification",
-       "excerpt": "It's to go",
-       "explanation": "'To go' functions as a predicate describing the order's destination — the opposite pole is 'for here', the pair every US counter uses."
+      "focus": "to go",
+      "analysis": {
+        "translation": "我要打包带走。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — the standard American way to say the food will be taken out, not eaten in.",
+          "evidence": [
+            "\"To go\" is the American term; British English says \"to take away\" or \"takeaway\".",
+            "\"It's to go\" is a natural short statement; \"For here or to go?\" is the matching staff question."
+          ]
+        },
+        "terms": [
+          {
+            "term": "to go",
+            "chinese": "打包带走／外带",
+            "ipa": "/tə ˈɡoʊ/",
+            "originalMeaning": "Of food or drink: bought to take away and eat elsewhere; here it explains why the halves should be wrapped.",
+            "synonyms": [
+              "takeout",
+              "for takeout",
+              "to take away"
+            ],
+            "antonyms": [
+              "for here",
+              "dine-in"
+            ],
+            "examples": [
+              "I'll have a large coffee to go.",
+              "Can we get the rest of this to go?"
+            ],
+            "historicalEvolution": "An American usage recorded from the early-to-mid 20th century in diners and lunch counters."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪts tu ˈɡoʊ/",
+          "fastIpa": "/ɪts tə ˈɡoʊ/",
+          "carefulSpeakerGuide": "it's to GO.",
+          "fastSpeechFeatures": [
+            "\"to\": unstressed and reduced to [tə].",
+            "\"It's\": weak and quick, [ɪts]."
+          ],
+          "intonationAndChunking": "It's to GO ↘ — one group, all the stress on \"go\".",
+          "keyDifference": "Careful speech has a full [tu]; fluent speech reduces it to [tə], so only \"go\" stands out."
+        },
+        "grammar": {
+          "structure": "Subject \"It\" + contracted \"is\" + fixed phrase \"to go\" as a complement.",
+          "points": [
+            {
+              "label": "Fixed expression",
+              "excerpt": "to go",
+              "explanation": "Though it looks like an infinitive, \"to go\" works as a fixed adjective phrase meaning \"for takeout\"."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a customer at a sandwich shop counter holding car keys and gesturing toward the door while the employee places two wrapped sub halves into a paper bag; bright daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪts tə ˈɡoʊ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a sandwich shop counter, a staff member building a long sub sandwich behind glass while a customer points at ingredients, bright fast-food lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "26",
-   "text": "Of course.",
-   "speaker": "店员",
-   "ipa": "/əv kɔrs/",
-   "image": "rednote/live-lep020/26.webp",
-   "sourcePanels": [
-    30
-   ],
-   "focus": "Of course",
-   "analysis": {
-    "translation": "当然可以。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Of course' is the warm standard confirmation that a request is no trouble at all.",
-     "evidence": [
-      "It reassures the customer the request is routine.",
-      "Stronger than 'okay', lighter than a speech."
-     ]
-    },
-    "terms": [
-     {
-      "term": "of course",
-      "chinese": "当然",
-      "ipa": "/əv kɔrs/",
-      "originalMeaning": "A confirmation meaning 'certainly, naturally'.",
-      "synonyms": [
-       "sure thing",
-       "absolutely"
+    {
+      "id": "26",
+      "text": "Of course.",
+      "speaker": "店员",
+      "ipa": "/əˈkɔrs/",
+      "image": "rednote/live-lep020/26.webp",
+      "sourcePanels": [
+        30
       ],
-      "antonyms": [
-       "of course not",
-       "no way"
-      ],
-      "examples": [
-       "Can you wrap them separately? — Of course.",
-       "Of course — it's to go."
-      ],
-      "historicalEvolution": "From 'course' in its 'natural path' sense: the thing follows its natural course."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/əv kɔrs/",
-     "fastIpa": "/əv kɔrs/",
-     "carefulSpeakerGuide": "Of COURSE",
-     "fastSpeechFeatures": [
-      "A warm fall — no hesitation."
-     ],
-     "intonationAndChunking": "Of course ↘ — gladly.",
-     "keyDifference": "No reduction; warmth is in the tone."
-    },
-    "naturalSpeechIpa": "/əv kɔrs/",
-    "grammar": {
-     "structure": "A formulaic confirmation fragment standing as a complete turn.",
-     "points": [
-      {
-       "label": "Confirmation formula",
-       "excerpt": "Of course",
-       "explanation": "The phrase grants the request and compliments it as reasonable in one breath — a service-culture staple."
+      "focus": "Of course",
+      "analysis": {
+        "translation": "当然可以。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural, polite agreement to a request in any English variety.",
+          "evidence": [
+            "\"Of course\" is a warm yes to a request.",
+            "Used to answer a factual question it can sound like \"obviously\", so it fits requests better than questions of fact."
+          ]
+        },
+        "terms": [
+          {
+            "term": "Of course",
+            "chinese": "当然",
+            "ipa": "/əv ˈkɔrs/",
+            "originalMeaning": "\"Certainly, yes\"; agreeing readily to a request. Here the server agrees to wrap the halves separately.",
+            "synonyms": [
+              "Sure",
+              "Absolutely",
+              "No problem"
+            ],
+            "antonyms": [
+              "Sorry, I can't"
+            ],
+            "examples": [
+              "\"Can I borrow a pen?\" \"Of course.\"",
+              "Of course you can bring a friend."
+            ],
+            "historicalEvolution": "Originally \"of course\" meant \"in the ordinary course of things\"; by the 18th century it had become a reply meaning \"naturally, certainly\"."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ʌv ˈkɔrs/",
+          "fastIpa": "/əˈkɔrs/",
+          "carefulSpeakerGuide": "of COURSE.",
+          "fastSpeechFeatures": [
+            "\"of\": weakens to [əv], and in quick speech the v often drops: \"uh-COURSE\".",
+            "\"course\": rhotic, [kɔrs]."
+          ],
+          "intonationAndChunking": "Of COURSE ↘ — one group, a friendly fall on \"course\".",
+          "keyDifference": "Careful speech keeps the v in of; fluent speech often reduces it to just [ə] before \"course\"."
+        },
+        "grammar": {
+          "structure": "Fixed prepositional phrase used as a complete reply.",
+          "points": [
+            {
+              "label": "Fixed expression",
+              "excerpt": "Of course",
+              "explanation": "A set phrase working as a sentence adverb meaning \"certainly\"; it stands alone as a yes."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a smiling sandwich-shop employee nodding warmly while tearing a fresh sheet of wrapping paper, the customer visible across the counter; bright natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈkɔrs/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a sandwich shop counter, a staff member building a long sub sandwich behind glass while a customer points at ingredients, bright fast-food lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "27",
-   "text": "Anything else?",
-   "speaker": "店员",
-   "ipa": "/ˈɛniˌθɪŋ ɛls/",
-   "image": "rednote/live-lep020/27.webp",
-   "sourcePanels": [
-    32
-   ],
-   "focus": "Anything else",
-   "analysis": {
-    "translation": "还需要别的吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Anything else?' is the universal closing question at US counters; it opens the last chance to add items.",
-     "evidence": [
-      "It appears at every register, deli, and drive-thru.",
-      "The caption sits over the customer's shot, but the speaker is the staff member — beats confirm the attribution."
-     ]
-    },
-    "terms": [
-     {
-      "term": "anything else",
-      "chinese": "还要别的吗",
-      "ipa": "/ˈɛniˌθɪŋ ɛls/",
-      "originalMeaning": "A closing question offering one more chance to add something.",
-      "synonyms": [
-       "anything more",
-       "that all"
+    {
+      "id": "27",
+      "text": "Anything else?",
+      "speaker": "店员",
+      "ipa": "/ˈɛniθɪŋ ˈɛls/",
+      "image": "rednote/live-lep020/27.webp",
+      "sourcePanels": [
+        32
       ],
-      "antonyms": [
-       "nothing else",
-       "that's it"
-      ],
-      "examples": [
-       "Anything else?",
-       "Anything else with your order?"
-      ],
-      "historicalEvolution": "A fixed retail formula; 'else' (Old English 'elles', otherwise) does the adding."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈɛniˌθɪŋ ɛls/",
-     "fastIpa": "/ˈɛniˌθɪŋ ɛls/",
-     "carefulSpeakerGuide": "ANYthing ELSE?",
-     "fastSpeechFeatures": [
-      "A rising, open-door intonation."
-     ],
-     "intonationAndChunking": "Anything else? ↗ — last chance to add.",
-     "keyDifference": "No reduction; the formula is universal."
-    },
-    "naturalSpeechIpa": "/ˈɛniˌθɪŋ ɛls/",
-    "grammar": {
-     "structure": "A fragment closing question: 'Anything else?' for 'Would you like anything else?'",
-     "points": [
-      {
-       "label": "Closing fragment",
-       "excerpt": "Anything else",
-       "explanation": "The fragment signals the transaction is nearly complete; the customer's answer ('That's everything') is its pair."
+      "focus": "Anything else",
+      "analysis": {
+        "translation": "还要别的吗？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — the standard closing question at any service counter.",
+          "evidence": [
+            "\"Anything else?\" is the clipped form of \"Will there be anything else?\" or \"Do you need anything else?\".",
+            "\"Anything\" (not \"something\") fits an open question with no expected answer."
+          ]
+        },
+        "terms": [
+          {
+            "term": "Anything else?",
+            "chinese": "还要别的吗？",
+            "ipa": "/ˈɛniθɪŋ ˈɛls/",
+            "originalMeaning": "A short question asking whether the person wants or needs something more; here the server checks whether the order is complete.",
+            "synonyms": [
+              "Will that be all?",
+              "Is that everything?",
+              "Can I get you anything else?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "\"Anything else?\" \"Yeah, a bottle of water, please.\"",
+              "The pharmacist asked if there was anything else I needed."
+            ],
+            "historicalEvolution": "\"Else\" comes from Old English elles, \"otherwise\"; the clipped question is everyday ellipsis."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɛniθɪŋ ˈɛls/",
+          "fastIpa": "/ˈɛniθɪŋ ˈɛls/",
+          "carefulSpeakerGuide": "AN-y-thing ELSE?",
+          "fastSpeechFeatures": [
+            "\"anything else\": the ng links straight into else, [ɛniθɪŋɛls].",
+            "\"else\": the l is dark before s."
+          ],
+          "intonationAndChunking": "Anything ELSE? ↗ — one group, rising on \"else\".",
+          "keyDifference": "The sounds stay the same; fluent speech simply links the two words with no gap and a quick rise."
+        },
+        "grammar": {
+          "structure": "Verbless question: indefinite pronoun \"Anything\" + postmodifier \"else\"; \"Do you want\" is understood.",
+          "points": [
+            {
+              "label": "Else after an indefinite pronoun",
+              "excerpt": "Anything else",
+              "explanation": "\"Else\" follows -thing words and means \"other, additional\"; \"other anything\" is impossible."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a sandwich-shop employee at the register holding a paper bag with the wrapped order, looking at the customer with an attentive, open expression; bright natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɛniθɪŋ ˈɛls/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a sandwich shop counter, a staff member building a long sub sandwich behind glass while a customer points at ingredients, bright fast-food lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "28",
-   "text": "That's everything, thanks.",
-   "speaker": "顾客",
-   "ipa": "/ðæts ˈɛvriˌθɪŋ θæŋks/",
-   "image": "rednote/live-lep020/28.webp",
-   "sourcePanels": [
-    33
-   ],
-   "focus": "That's everything",
-   "analysis": {
-    "translation": "就这些了，谢谢。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'That's everything' is the standard closing line that ends an order; variants 'That's all' and 'That'll be all' are equally common.",
-     "evidence": [
-      "It answers 'Anything else?' with finality.",
-      "Adding 'thanks' closes politely."
-     ]
-    },
-    "terms": [
-     {
-      "term": "that's everything",
-      "chinese": "就这些了",
-      "ipa": "/ðæts ˈɛvriˌθɪŋ/",
-      "originalMeaning": "A closing formula meaning the order is complete.",
-      "synonyms": [
-       "that's all",
-       "that'll be all"
+    {
+      "id": "28",
+      "text": "That's everything, thanks.",
+      "speaker": "顾客",
+      "ipa": "/ðæts ˈɛvriθɪŋ θæŋks/",
+      "image": "rednote/live-lep020/28.webp",
+      "sourcePanels": [
+        33
       ],
-      "antonyms": [
-       "one more thing",
-       "also"
-      ],
-      "examples": [
-       "Anything else? — That's everything, thanks.",
-       "That's everything for today."
-      ],
-      "historicalEvolution": "A modern retail formula built on 'everything' = the whole order."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ðæts ˈɛvriˌθɪŋ θæŋks/",
-     "fastIpa": "/ðæts ˈɛvriˌθɪŋ θæŋks/",
-     "carefulSpeakerGuide": "That's EVerything, THANKS",
-     "fastSpeechFeatures": [
-      "A settled, final fall."
-     ],
-     "intonationAndChunking": "That's everything, thanks ↘ — order complete.",
-     "keyDifference": "No reduction; finality is the feature."
-    },
-    "naturalSpeechIpa": "/ðæts ˈɛvriˌθɪŋ θæŋks/",
-    "grammar": {
-     "structure": "A closing declarative pairing the completion formula with thanks.",
-     "points": [
-      {
-       "label": "Completion formula",
-       "excerpt": "That's everything",
-       "explanation": "'Everything' refers to the order as a whole; the formula's job is to end the building phase and move to payment."
+      "focus": "That's everything",
+      "analysis": {
+        "translation": "就这些，谢谢。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural, polite way to end an order; \"That's it, thanks\" and \"That'll be all\" are common alternatives.",
+          "evidence": [
+            "\"That's everything\" directly answers \"Anything else?\" by closing the order.",
+            "\"Thanks\" is the normal casual thank-you in this setting."
+          ]
+        },
+        "terms": [
+          {
+            "term": "That's everything",
+            "chinese": "就这些了",
+            "ipa": "/ðæts ˈɛvriθɪŋ/",
+            "originalMeaning": "A phrase saying nothing more is needed; here the customer finishes the order.",
+            "synonyms": [
+              "That's it",
+              "That's all",
+              "That'll be all"
+            ],
+            "antonyms": [
+              "One more thing"
+            ],
+            "examples": [
+              "\"Need a bag?\" \"No, that's everything, thanks.\"",
+              "I think that's everything we need for the camping trip."
+            ],
+            "historicalEvolution": "A regular combination of that + is + everything; the closing formula is ordinary conversational English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ðæts ˈɛvriθɪŋ, θæŋks/",
+          "fastIpa": "/ðæts ˈɛvriθɪŋ θæŋks/",
+          "carefulSpeakerGuide": "that's EV-ery-thing, / THANKS.",
+          "fastSpeechFeatures": [
+            "\"everything\": three syllables, [ˈɛvriθɪŋ], with no vowel between v and r.",
+            "\"thanks\": n before k is [ŋ], [θæŋks]."
+          ],
+          "intonationAndChunking": "That's EVerything ↘ / THANKS ↘ — two falling groups; \"thanks\" is lighter.",
+          "keyDifference": "Careful speech pauses before \"thanks\"; fluent speech runs it on quickly in a lower pitch."
+        },
+        "grammar": {
+          "structure": "Clause \"That's everything\" (subject + contracted is + pronoun complement) + interjection \"thanks\".",
+          "points": [
+            {
+              "label": "Contraction of is",
+              "excerpt": "That's everything",
+              "explanation": "\"That's\" (that is) refers to the whole order so far; \"everything\" as complement means the order is complete."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a customer at a sandwich shop counter taking a paper bag from the employee with a grateful smile and a small wave, card in the other hand; bright natural daylight from the front windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðæts ˈɛvriθɪŋ θæŋks/"
       }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo at a sandwich shop counter, a staff member building a long sub sandwich behind glass while a customer points at ingredients, bright fast-food lighting, medium shot, no text or logos."
-   }
-  }
- ]
+    }
+  ]
 }

@@ -13,7 +13,7 @@
       "id": "01",
       "text": "No refunds.",
       "speaker": "店员",
-      "ipa": "/noʊ ˈrifʌndz/",
+      "ipa": "/ˈnoʊ ˈrifʌnz/",
       "image": "rednote/betty-ep54/01.webp",
       "sourcePanels": [
         1
@@ -22,20 +22,22 @@
       "analysis": {
         "translation": "不退款。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — No refunds is the fixed, blunt policy formula American shops post and clerks quote; as an utterance it is a refusal dressed as a rule, which is exactly the move the customer spends the rest of the scene dismantling.",
+          "status": "shared",
+          "explanation": "Yes — a standard, curt store-policy formula in American English and everywhere else; spoken to a customer's face it sounds blunt and dismissive.",
           "evidence": [
-            "No + plural noun (No refunds, No checks, No exceptions) is the standard American policy-sign formula.",
-            "Quoted flatly by a clerk, it claims the authority of a written policy whether or not one exists."
+            "\"No refunds\" is the exact wording printed on American receipts and shop signs (\"All sales final. No refunds.\").",
+            "\"No\" + plural noun is the normal pattern for prohibitions and policies (\"No returns,\" \"No exchanges\").",
+            "A polite clerk would say \"I'm sorry, we don't do refunds\"; the bare formula signals a refusal to discuss it."
           ]
         },
         "terms": [
           {
             "term": "refund",
-            "chinese": "退款；退钱",
+            "chinese": "退款",
             "ipa": "/ˈrifʌnd/",
-            "originalMeaning": "As a noun (stress on the first syllable), money given back to a customer who returns goods or never received the service. The verb refund moves the stress to the second syllable.",
+            "originalMeaning": "Money paid back to a customer for something returned, canceled, or unsatisfactory; here, the money the customer wants back for the haircut. As a noun the stress is on the first syllable; the verb is usually stressed on the second (re-FUND).",
             "synonyms": [
+              "reimbursement",
               "money back",
               "repayment"
             ],
@@ -44,127 +46,154 @@
               "payment"
             ],
             "examples": [
-              "The store offers a full refund within thirty days.",
-              "No refund was given for the damaged item."
+              "I returned the shoes, but the refund won't show up on my card for five business days.",
+              "The concert got canceled, so everyone who bought tickets got a full refund."
             ],
-            "historicalEvolution": "From Latin refundere, 'to pour back' — the money literally flows back to its source; the noun's first-syllable stress follows the usual English noun pattern."
+            "historicalEvolution": "The verb refund comes through Old French from Latin refundere, \"to pour back\"; the noun meaning \"repayment of money\" developed from it by the mid-1800s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/noʊ ˈrifʌndz/",
-          "fastIpa": "/noʊ ˈrifʌndz/",
-          "carefulSpeakerGuide": "NO RE-funds",
+          "slowIpa": "/ˈnoʊ ˈrifʌndz/",
+          "fastIpa": "/ˈnoʊ ˈrifʌnz/",
+          "carefulSpeakerGuide": "NO / REE-funds",
           "fastSpeechFeatures": [
-            "No reduction at all: two heavy beats, delivered like a sign being read aloud."
+            "\"refunds\": the /d/ between /n/ and /z/ is often dropped in fluent speech, giving [ˈrifʌnz].",
+            "\"No refunds\": the vowel of \"No\" glides straight into the /r/ with no break, [ˈnoʊˈri-]."
           ],
-          "intonationAndChunking": "NO REfunds ↘ — a flat, final fall that pretends the matter is closed.",
-          "keyDifference": "Careful and fluent delivery coincide; the phrase is a label, and labels are pronounced as units."
+          "intonationAndChunking": "NO refunds. ↘ — one thought group with a firm fall; both words are stressed, and \"No\" carries the strongest beat because the refusal is the point.",
+          "keyDifference": "Careful speech pronounces the full cluster in \"refunds\" [-ndz]; a fast, curt delivery drops the /d/ and clips the phrase into one sharp unit."
         },
-        "naturalSpeechIpa": "/noʊ ˈrifʌndz/",
         "grammar": {
-          "structure": "A verbless negative policy statement: determiner No + plural noun refunds, standing for a full clause such as We give no refunds.",
+          "structure": "Verbless notice-style phrase: negative determiner \"No\" + plural noun \"refunds\"; it stands for a full clause like \"We don't give refunds.\"",
           "points": [
             {
-              "label": "Verbless policy formula",
+              "label": "\"No\" + noun as a prohibition",
               "excerpt": "No refunds",
-              "explanation": "The missing verb is the point: a policy formula presents the refusal as a timeless fact about the shop rather than a decision this clerk is making right now. That framing is what the customer's next lines attack."
+              "explanation": "The determiner \"no\" before a plural noun states a rule, the way signs do (\"No parking\"). It is shorter and more final than a full sentence like \"We don't give refunds,\" which is why it sounds like a policy rather than a personal choice."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a salon reception counter, a clerk tossing a crumpled paper receipt back across the counter toward a customer, nail-polish bottles and a register in the background, flat indoor light, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot inside a small modern hair salon: a stern young receptionist behind the front counter shakes her head and holds up one hand in refusal toward a frustrated woman with a fresh haircut who is holding out a small paper slip; mirrors and salon chairs softly blurred behind them, warm natural daylight from the shop window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈnoʊ ˈrifʌnz/"
       }
     },
     {
       "id": "02",
       "text": "Dream on.",
       "speaker": "店员",
-      "ipa": "/drim ɑn/",
+      "ipa": "/ˈdrimˈɑn/",
       "image": "rednote/betty-ep54/02.webp",
       "sourcePanels": [
         1
       ],
       "focus": "Dream on",
       "analysis": {
-        "translation": "做梦吧。",
+        "translation": "做梦吧你。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — Dream on. is the standard sarcastic American dismissal: it grants the other person permission to keep dreaming precisely because the thing will never happen. Paired with No refunds, it upgrades a refusal into mockery.",
+          "status": "shared",
+          "explanation": "Yes — a common, informal and rude brush-off in American and British English alike; it tells someone their hope will never happen.",
           "evidence": [
-            "Dream on is a fixed ironic imperative, in the same family as In your dreams and Keep dreaming.",
-            "Its contempt comes from false encouragement — the literal words wish the listener well."
+            "\"Dream on\" is a fixed sarcastic retort meaning \"that's not going to happen,\" equivalent to \"In your dreams.\"",
+            "It is casual and mocking; Americans use it between friends jokingly, but to a customer it is openly insulting.",
+            "Close American alternatives: \"In your dreams,\" \"Not happening,\" \"Keep dreaming.\""
           ]
         },
         "terms": [
           {
             "term": "dream on",
             "chinese": "做梦吧；想得美",
-            "ipa": "/drim ɑn/",
-            "originalMeaning": "An ironic imperative meaning 'keep hoping — it will never happen'. The particle on (continue) stretches the dreaming out indefinitely, which is the joke: the wait is forever.",
+            "ipa": "/ˌdrim ˈɑn/",
+            "originalMeaning": "An informal, sarcastic way to tell someone that what they want or expect will never happen; here, the clerk mocks the idea of getting a refund. Literally \"keep on dreaming.\"",
             "synonyms": [
               "in your dreams",
               "keep dreaming",
-              "yeah, right"
+              "not a chance"
             ],
-            "antonyms": [],
+            "antonyms": [
+              "you got it",
+              "sure thing"
+            ],
             "examples": [
-              "You want a raise after one week? Dream on.",
-              "He thinks she'll apologize — dream on."
+              "\"Maybe the landlord will lower our rent.\" \"Dream on.\"",
+              "You think he's going to pay you back by Friday? Dream on."
             ],
-            "historicalEvolution": "The literal phrase 'continue dreaming' turned ironic in 20th-century American speech; Aerosmith's 1973 hit 'Dream On' helped fix the wording in popular memory."
+            "historicalEvolution": "Built from dream + the continuative particle on (as in \"keep on\"); the sarcastic retort use is recorded from the mid-1900s and became widespread later in the century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/drim ɑn/",
-          "fastIpa": "/drim ɑn/",
-          "carefulSpeakerGuide": "DREAM ON",
+          "slowIpa": "/ˈdrim ˈɑn/",
+          "fastIpa": "/ˈdrimˈɑn/",
+          "carefulSpeakerGuide": "dream ON",
           "fastSpeechFeatures": [
-            "Two full beats with no reduction; the drawl is in the timing, not the vowels."
+            "\"Dream on\": the /m/ links directly into the vowel of \"on\", sounding like [ˈdri-ˈmɑn].",
+            "\"on\": General American unrounded [ɑ], not British [ɒ]."
           ],
-          "intonationAndChunking": "DREAM ON ↘ — a slow, smug fall.",
-          "keyDifference": "Careful and fluent delivery are identical; sarcasm here is carried entirely by intonation and context."
+          "intonationAndChunking": "Dream ON. ↘ — one thought group; the sarcastic stress lands on ON with a long, falling, slightly drawn-out pitch.",
+          "keyDifference": "Careful speech keeps a small break between \"dream\" and \"on\"; casual speech links them into one word, \"drea-mon,\" with a mocking drawl."
         },
-        "naturalSpeechIpa": "/drim ɑn/",
         "grammar": {
-          "structure": "A single ironic imperative: verb dream + particle on, subject you understood, functioning as a complete dismissive utterance.",
+          "structure": "Single imperative clause: verb \"Dream\" + adverbial particle \"on\"; the subject \"you\" is understood.",
           "points": [
             {
-              "label": "Ironic imperative with continuative particle",
+              "label": "Imperative with a continuative particle",
               "excerpt": "Dream on",
-              "explanation": "On after a verb means 'continue doing it' (read on, carry on). Ordering someone to continue dreaming is a dismissal because it concedes the fantasy while denying the reality — the grammar grants what the situation refuses."
+              "explanation": "\"On\" adds the sense of continuing (\"keep dreaming\"). As an imperative it is not a real instruction but a sarcastic retort; the meaning comes from the fixed expression, not from the separate words."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a salon clerk leaning on a reception counter with a smug, dismissive smirk, one hand waving a customer away, bright indoor light, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a hair salon front counter: a smug young receptionist leans back with crossed arms and a mocking half-smile while a woman with a new haircut stands across the counter looking shocked; salon chairs and mirrors softly blurred in the background, natural afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdrimˈɑn/"
       }
     },
     {
       "id": "03",
       "text": "Excuse me, did you just throw that at me?",
       "speaker": "顾客",
-      "ipa": "/ɪkˈskjuz mi dɪdʒə dʒʌst θroʊ ðæt ət mi/",
+      "ipa": "/ɪkˈskjuz mi | ˈdɪdʒə dʒʌs ˈθroʊ ˈðæɾ æt mi/",
       "image": "rednote/betty-ep54/03.webp",
       "sourcePanels": [
         4
       ],
       "focus": "throw that at me",
       "analysis": {
-        "translation": "嘿，你刚才是不是把那个朝我扔过来了？",
+        "translation": "不是吧，你刚才是把这个扔我身上了？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the English is natural American English, but the Excuse me here is not an apology and not the polite attention-getter of the fish-ball episode: it is the indignant opener Americans put before a challenge, roughly 'hold on — did that really just happen?'. The video's own Chinese subtitle renders it 对不起 ('sorry'), which reverses the tone — she is accusing the clerk, not apologizing to her.",
+          "status": "shared",
+          "explanation": "Yes — completely natural American English for indignant disbelief; the same wording works in any variety, though the past simple with \"just\" is especially typical of American usage.",
           "evidence": [
-            "Excuse me before a question can mark offended disbelief (Excuse me, did you just cut in line?).",
-            "Did you just...? is the standard frame for confronting someone about an act seconds old."
+            "\"Excuse me\" at the start is the standard indignant opener, meaning \"I can't believe what you just did,\" not an apology.",
+            "\"did you just\" + verb is the usual American way to ask about an action that happened a second ago; British speakers often prefer \"have you just.\"",
+            "\"throw that at me\" uses \"at\" because the object was aimed at the person, which makes it hostile."
           ]
         },
         "terms": [
           {
-            "term": "throw ... at",
-            "chinese": "朝……扔过去",
-            "ipa": "/θroʊ æt/",
-            "originalMeaning": "To hurl something toward a person or target, often carelessly or aggressively. English distinguishes throw at (aimed at a target, possibly hostile) from throw to (intended for someone to catch).",
+            "term": "excuse me",
+            "chinese": "喂；不是吧（表示不满）",
+            "ipa": "/ɪkˈskjuz mi/",
+            "originalMeaning": "A polite apology or request for attention, but said with a sharp rising tone it expresses indignation at someone's rude behavior; here it is an outraged challenge.",
+            "synonyms": [
+              "I beg your pardon",
+              "hold on",
+              "what the heck"
+            ],
+            "antonyms": [
+              "thank you"
+            ],
+            "examples": [
+              "Excuse me? You can't just cut in line like that.",
+              "\"You're too old for that jacket.\" \"Excuse me?\""
+            ],
+            "historicalEvolution": "Excuse comes through Old French from Latin excusare, \"to free from blame\"; the indignant, challenging use of \"Excuse me?\" developed in the 20th century alongside the polite one."
+          },
+          {
+            "term": "throw something at someone",
+            "chinese": "把某物朝某人扔过去",
+            "ipa": "/ˈθroʊ ˈsʌmθɪŋ æt ˈsʌmˌwʌn/",
+            "originalMeaning": "To throw an object toward a person as a target, usually aggressively; contrast \"throw it to me,\" which means passing it so I can catch it. Here, the clerk tossed the receipt back at the customer.",
             "synonyms": [
               "hurl at",
+              "chuck at",
               "fling at"
             ],
             "antonyms": [
@@ -172,63 +201,49 @@
               "pass to"
             ],
             "examples": [
-              "Someone threw a shoe at the stage.",
-              "Don't throw your keys at me — hand them over."
+              "Some kid threw a snowball at my car while I was driving.",
+              "Don't throw the keys at me — just hand them over."
             ],
-            "historicalEvolution": "Throw is Old English thrawan, originally 'to twist, turn'; the at/to distinction for targets versus receivers is a long-standing English preposition contrast."
-          },
-          {
-            "term": "just",
-            "chinese": "刚刚（就）",
-            "ipa": "/dʒʌst/",
-            "originalMeaning": "In did you just...?, just marks the act as seconds old and barely believable; it is the recency sense of just, sharpened by the question into an accusation.",
-            "synonyms": [
-              "a second ago",
-              "right this moment"
-            ],
-            "antonyms": [],
-            "examples": [
-              "Did you just hang up on me?",
-              "He just walked in like he owned the place."
-            ],
-            "historicalEvolution": "Just comes from Latin justus, 'lawful, exact'; the 'exactly now, only a moment ago' sense grew from that exactness in Middle English."
+            "historicalEvolution": "Throw comes from Old English thrawan, \"to twist or turn\"; the sense \"to propel through the air\" developed in Middle English, and \"at\" for a target has been used since then."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪkˈskjuz miː dɪd juː dʒʌst θroʊ ðæt æt miː/",
-          "fastIpa": "/ɪkˈskjuz mi dɪdʒə dʒʌst θroʊ ðæt ət mi/",
-          "carefulSpeakerGuide": "ex-CUSE me / did you JUST THROW that AT me",
+          "slowIpa": "/ɪkˈskjuz ˈmi | dɪd ju ˈdʒʌst ˈθroʊ ˈðæt æt ˈmi/",
+          "fastIpa": "/ɪkˈskjuz mi | ˈdɪdʒə dʒʌs ˈθroʊ ˈðæɾ æt mi/",
+          "carefulSpeakerGuide": "ex-CUSE me? / did you JUST THROW THAT at ME?",
           "fastSpeechFeatures": [
-            "Did you fuses with palatalization to /dɪdʒə/ in the fluent run — the classic fast-speech signature of this question frame.",
-            "At reduces to /ət/ before me; throw that keeps full weight because it names the offense."
+            "\"did you\": /d/ + /j/ merge into [dʒ], giving [ˈdɪdʒə].",
+            "\"just throw\": the /t/ of \"just\" drops before /θ/, [dʒʌs ˈθroʊ].",
+            "\"that at\": the /t/ between vowels becomes a flap, [ˈðæɾ æt].",
+            "\"me\" at the end: the vowel stretches upward with the indignant rise."
           ],
-          "intonationAndChunking": "exCUSE me ↗ / did you just THROW that at ME ↗ — the opener rises in disbelief and the question rises again, demanding an answer.",
-          "keyDifference": "Careful speech separates did you into two clean words; fluent speech welds them into /dɪdʒə/ and spends the clarity on throw that at me."
+          "intonationAndChunking": "Excuse ME? ↗ / did you just THROW THAT at me? ↗ — two thought groups, both rising in disbelief; the information focus is on THROW and THAT.",
+          "keyDifference": "Careful speech separates \"did you just\" into three words; fluent speech fuses it into \"didja jus\" and flaps \"that at\" to \"tha-dat.\""
         },
-        "naturalSpeechIpa": "/ɪkˈskjuz mi dɪdʒə dʒʌst θroʊ ðæt ət mi/",
         "grammar": {
-          "structure": "One yes/no interrogative in the simple past: opener Excuse me + auxiliary did + subject you + adverb just + verb throw + object that + directional phrase at me.",
+          "structure": "Interjection \"Excuse me,\" + yes/no question: auxiliary \"did\" + subject \"you\" + adverb \"just\" + verb \"throw\" + object \"that\" + prepositional phrase \"at me\".",
           "points": [
             {
-              "label": "Confrontational did you just...? frame",
+              "label": "Past simple with \"just\" (recent past)",
               "excerpt": "did you just throw",
-              "explanation": "Did + just asks about an act so recent the evidence is still in the air — here, a receipt still settling on the counter. Just is doing the accusing: without it the question would be neutral information-seeking."
+              "explanation": "\"Just\" places the action a moment ago. American English normally uses the past simple here; \"Have you just thrown that at me?\" is grammatical but sounds British or stiff."
             },
             {
-              "label": "Directional at-phrase after throw",
+              "label": "Preposition \"at\" for a target",
               "excerpt": "throw that at me",
-              "explanation": "Throw takes its object first and the target in an at-phrase. Choosing at rather than to frames the throw as aimed at her, not offered to her — the preposition alone carries the difference between an insult and a pass."
+              "explanation": "\"At\" marks the person as a target, which makes the act aggressive. \"Throw that to me\" would mean a friendly pass meant to be caught."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph from a customer's point of view at a salon counter, a crumpled receipt lying on the counter where it was just thrown, the customer's hands raised in disbelief, the clerk behind the counter, flat indoor light, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium close-up at a hair salon counter: a crumpled paper receipt has just bounced off the chest of a startled young woman, who looks up in angry disbelief at the receptionist on the other side of the counter; the receipt is mid-fall near her hands, soft natural window light, salon mirrors blurred behind. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪkˈskjuz mi | ˈdɪdʒə dʒʌs ˈθroʊ ˈðæɾ æt mi/"
       }
     },
     {
       "id": "04",
       "text": "There's no rule against refunds.",
       "speaker": "顾客",
-      "ipa": "/ðɛrz noʊ rul əˈɡɛnst ˈrifʌndz/",
+      "ipa": "/ðɚz ˈnoʊ ˈrul əɡɛns ˈrifʌnz/",
       "image": "rednote/betty-ep54/04.webp",
       "sourcePanels": [
         6
@@ -237,162 +252,174 @@
       "analysis": {
         "translation": "又没有哪条规定说不能退款。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — There's no rule against X is the standard American rebuttal to an invented policy: it answers a claimed prohibition by pointing out that no such prohibition exists. The burden flips — now the clerk has to produce the rule.",
+          "status": "shared",
+          "explanation": "Yes — natural in American English and elsewhere; \"There's no rule against X\" is the ordinary way to say something is not forbidden.",
           "evidence": [
-            "No rule against is the everyday legalistic frame laypeople use (There's no rule against bringing your own bags).",
-            "There's + no + noun is the existential way to assert an absence."
+            "\"There's no rule against\" + noun is a standard formula for \"nothing forbids this.\"",
+            "\"against\" is the natural preposition with \"rule\" and \"law\" when stating a prohibition (\"a rule against smoking\").",
+            "In a legal dispute an American might also say \"There's no law that says you can't refund me\"; both are idiomatic."
           ]
         },
         "terms": [
           {
-            "term": "no rule against",
-            "chinese": "没有规定禁止",
-            "ipa": "/noʊ rul əˈɡɛnst/",
-            "originalMeaning": "The absence of a prohibition, used as an argument for permission: if nothing forbids it, you cannot refuse me on rule grounds. The phrase challenges the other side to cite the rule they are hiding behind.",
+            "term": "there's no rule against",
+            "chinese": "没有规定不能……",
+            "ipa": "/ðɛrz ˈnoʊ ˈrul əˌɡɛnst/",
+            "originalMeaning": "A set phrase meaning that something is not forbidden by any rule, often used to justify doing it; here, the customer argues that nothing stops the salon from refunding her.",
             "synonyms": [
-              "nothing against it",
-              "not prohibited"
+              "nothing says you can't",
+              "it's not against the rules",
+              "it's allowed"
             ],
             "antonyms": [
-              "against the rules",
-              "prohibited"
+              "it's against the rules",
+              "it's prohibited"
             ],
             "examples": [
-              "There's no rule against sitting here.",
-              "Show me the policy — there's no rule against refunds in writing."
+              "There's no rule against bringing your own snacks into the movie theater, is there?",
+              "There's no rule against asking your boss for a raise twice in one year."
             ],
-            "historicalEvolution": "Rule comes from Latin regula, 'a straight stick, a standard'; the no-rule-against argument is the everyday form of the legal principle that what is not forbidden is permitted."
+            "historicalEvolution": "A transparent combination of \"there is no rule\" and the long-standing use of \"against\" for a prohibition (\"a law against theft\"), current since at least the 1800s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðɛrz noʊ rul əˈɡɛnst ˈrifʌndz/",
-          "fastIpa": "/ðɛrz noʊ rul əˈɡɛnst ˈrifʌndz/",
-          "carefulSpeakerGuide": "there's NO RULE a-GAINST RE-funds",
+          "slowIpa": "/ðɛrz ˈnoʊ ˈrul əˈɡɛnst ˈrifʌndz/",
+          "fastIpa": "/ðɚz ˈnoʊ ˈrul əɡɛns ˈrifʌnz/",
+          "carefulSpeakerGuide": "there's NO RULE a-GAINST / REE-funds",
           "fastSpeechFeatures": [
-            "There's is already contracted; the rest of the sentence is stressed content words with little left to reduce."
+            "\"There's\": reduced to [ðɚz] in unstressed position.",
+            "\"against refunds\": the /t/ of \"against\" drops before /r/, [əɡɛns ˈrifʌnz].",
+            "\"refunds\": the /d/ in /ndz/ is usually dropped, [ˈrifʌnz]."
           ],
-          "intonationAndChunking": "There's NO rule against REfunds ↘ — the fall lands on refunds, the thing the rule supposedly bans.",
-          "keyDifference": "Careful and fluent delivery nearly coincide; the sentence argues by its wording, not by speed."
+          "intonationAndChunking": "There's NO RULE against refunds. ↘ — one thought group with a firm fall; the focus is on NO, the speaker's main claim.",
+          "keyDifference": "Careful delivery pronounces \"there's,\" the /t/ of \"against\" and the full /ndz/; fluent speech shrinks \"there's\" to [ðɚz] and drops both /t/ and /d/."
         },
-        "naturalSpeechIpa": "/ðɛrz noʊ rul əˈɡɛnst ˈrifʌndz/",
         "grammar": {
-          "structure": "One independent clause: existential There's + negative determiner no + head noun rule + post-modifying prepositional phrase against refunds.",
+          "structure": "Existential clause: \"There's\" (there + is) + noun phrase \"no rule\" postmodified by the prepositional phrase \"against refunds\".",
           "points": [
             {
-              "label": "Existential there with negative determiner",
+              "label": "Existential \"there is\" with negative \"no\"",
               "excerpt": "There's no rule",
-              "explanation": "There's introduces the (non-)existence of the rule, and no does the negating — English prefers There's no rule over There isn't a rule in this argumentative use because no makes the absence absolute and unqualified."
+              "explanation": "\"There's no...\" denies that something exists at all; it is stronger than \"There isn't a rule,\" which sounds less emphatic."
             },
             {
-              "label": "Post-modifying prepositional phrase",
-              "excerpt": "against refunds",
-              "explanation": "The phrase against refunds attaches to rule and narrows it: not rules in general, but a rule prohibiting refunds. Post-modification after the noun is how English packs a whole relative idea (that forbids refunds) into two words."
+              "label": "Prepositional phrase as postmodifier",
+              "excerpt": "rule against refunds",
+              "explanation": "\"Against refunds\" specifies what the rule would forbid. With rule, law or policy, \"against\" + noun expresses a prohibition."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a customer standing her ground at a salon counter, one palm raised in a calm 'show me' gesture toward the clerk, a crumpled receipt on the counter between them, flat indoor light, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a hair salon reception desk: a determined young woman taps her finger firmly on the countertop as she argues with a dismissive receptionist, who glances away; salon chairs and mirrors blurred in the background, natural daylight through the front window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðɚz ˈnoʊ ˈrul əɡɛns ˈrifʌnz/"
       }
     },
     {
       "id": "05",
       "text": "You can't just rob me.",
       "speaker": "顾客",
-      "ipa": "/jə kænt dʒʌst rɑb mi/",
+      "ipa": "/jə ˈkæn dʒʌs ˈrɑb mi/",
       "image": "rednote/betty-ep54/05.webp",
       "sourcePanels": [
         8
       ],
       "focus": "rob me",
       "analysis": {
-        "translation": "你不能就这么明抢。",
+        "translation": "你不能就这么明抢吧。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — rob used hyperbolically for being cheated out of money in plain sight is everyday American English (the fixed cousin is highway robbery). Can't just means 'you have no right to simply' — the complaint is about the brazenness, not only the money.",
+          "status": "shared",
+          "explanation": "Yes — natural, heated American English; \"rob\" is used loosely for being cheated out of money, and \"can't just\" protests an unfair act. Not distinctively American.",
           "evidence": [
-            "Rob extends figuratively to any taking felt as theft; Americans say the airlines robbed us without meaning a crime report.",
-            "Can't just + verb protests an action done as if it needed no justification."
+            "\"rob me\" is a common figurative exaggeration for overcharging or keeping someone's money (compare \"This is highway robbery\").",
+            "\"can't just\" + verb means \"you have no right to simply do that,\" the standard protest pattern.",
+            "An equally natural alternative is \"You can't just keep my money.\""
           ]
         },
         "terms": [
           {
-            "term": "rob",
-            "chinese": "抢劫；明抢（夸张用法）",
-            "ipa": "/rɑb/",
-            "originalMeaning": "Literally, to take property from a person by force or threat; figuratively, to cheat someone out of money openly. Here keeping her money after a botched service is framed as robbery in broad daylight.",
-            "synonyms": [
-              "steal from",
-              "rip off"
-            ],
-            "antonyms": [
-              "reimburse",
-              "refund"
-            ],
-            "examples": [
-              "The towing company basically robbed us.",
-              "Daylight robbery — forty dollars for parking."
-            ],
-            "historicalEvolution": "From Old French rober, of Germanic origin, 'to plunder'; the figurative 'unfair charge' sense rides on the fixed phrase highway robbery, attested for extortionate prices since the 19th century."
-          },
-          {
             "term": "can't just",
             "chinese": "不能就这么……",
-            "ipa": "/kænt dʒʌst/",
-            "originalMeaning": "A protest frame: can't just + verb says the action may be physically possible but is not morally or socially available without consequences or justification.",
+            "ipa": "/ˈkænt dʒʌst/",
+            "originalMeaning": "Used to protest that someone has no right to do something so casually or without consequences; here, it objects to the salon simply keeping her money.",
             "synonyms": [
-              "have no right to simply",
+              "have no right to",
               "can't simply"
             ],
-            "antonyms": [],
-            "examples": [
-              "You can't just walk out of the store with that.",
-              "They can't just cancel the flight and keep the money."
+            "antonyms": [
+              "are free to",
+              "are entitled to"
             ],
-            "historicalEvolution": "Just in this frame is the minimizer 'merely, simply' — the speaker rejects the idea that the act is small enough to need no defense."
+            "examples": [
+              "You can't just show up at my apartment at midnight without texting.",
+              "They can't just fire you for asking about overtime pay."
+            ],
+            "historicalEvolution": "Combines can't with just in its sense \"simply, merely,\" which developed in the 1600s–1700s; the protest pattern is common in modern speech."
+          },
+          {
+            "term": "rob",
+            "chinese": "抢劫；坑钱",
+            "ipa": "/rɑb/",
+            "originalMeaning": "Literally, to take money or property from a person by force or threat; informally, to cheat someone out of money or charge them unfairly. Here, keeping her money without a refund is framed as robbery.",
+            "synonyms": [
+              "rip off",
+              "cheat",
+              "swindle"
+            ],
+            "antonyms": [
+              "pay back",
+              "reimburse"
+            ],
+            "examples": [
+              "Twelve dollars for a bottle of water? They're robbing people.",
+              "My mechanic totally robbed me on that brake job."
+            ],
+            "historicalEvolution": "From Old French rober, of Germanic origin, related to the root of reave and robe (originally \"booty, plundered clothing\"); in English since the 1200s, with the loose sense \"overcharge\" developing much later."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/juː kænt dʒʌst rɑb miː/",
-          "fastIpa": "/jə kænt dʒʌst rɑb mi/",
-          "carefulSpeakerGuide": "you CAN'T JUST ROB me",
+          "slowIpa": "/ju ˈkænt ˈdʒʌst ˈrɑb mi/",
+          "fastIpa": "/jə ˈkæn dʒʌs ˈrɑb mi/",
+          "carefulSpeakerGuide": "you CAN'T just / ROB me",
           "fastSpeechFeatures": [
-            "Unstressed you reduces to /jə/ in the fluent run; can't keeps its full form because the prohibition is the stress center."
+            "\"can't just\": the /t/ of \"can't\" becomes a glottal stop or disappears before /dʒ/, [ˈkæn(ʔ) dʒʌs], while the vowel stays full [æ], which keeps it distinct from \"can.\"",
+            "\"just rob\": the final /t/ drops before /r/, [dʒʌs ˈrɑb].",
+            "\"rob me\": the /b/ is unreleased before /m/."
           ],
-          "intonationAndChunking": "You CAN'T just ROB me ↘ — heavy beats on can't and rob: ability is not the issue, right is.",
-          "keyDifference": "Careful speech gives you its full vowel; fluent speech reduces it and lets the modal carry the sentence."
+          "intonationAndChunking": "You CAN'T just / ROB me. ↘ — the strongest stresses fall on CAN'T and ROB, with a falling end; the information focus is ROB.",
+          "keyDifference": "Careful speech releases every /t/; fluent speech glottalizes \"can't,\" drops the /t/ of \"just,\" and lets the stress on CAN'T carry the negation."
         },
-        "naturalSpeechIpa": "/jə kænt dʒʌst rɑb mi/",
         "grammar": {
-          "structure": "One independent clause: subject You + negative modal can't + minimizer just + bare verb rob + object me.",
+          "structure": "Single main clause: subject \"You\" + negative modal \"can't\" + adverb \"just\" + verb \"rob\" + object \"me\".",
           "points": [
             {
-              "label": "Negative modal with minimizer",
-              "excerpt": "can't just rob me",
-              "explanation": "Can't denies permission, not ability — the clerk obviously can keep the money; the sentence says she may not. Just shrinks the act to nothing ('just rob me'), and that shrinkage is the outrage: no process, no policy, no shame."
+              "label": "Modal \"can't\" for lack of permission",
+              "excerpt": "can't just rob",
+              "explanation": "\"Can't\" here means \"you are not allowed to,\" not \"you are unable to.\" \"Just\" adds the sense of doing it casually, without justification, which turns the line into a protest."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of an indignant customer leaning slightly over a salon counter toward the clerk, one hand pressed to her own chest in disbelief, flat indoor light, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a hair salon: an angry young woman with a fresh haircut leans over the reception counter, palm open as if demanding money back, while the receptionist behind it clutches the cash drawer and looks away; warm natural window light, mirrors and chairs blurred behind. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jə ˈkæn dʒʌs ˈrɑb mi/"
       }
     },
     {
       "id": "06",
       "text": "Look at the receipt.",
       "speaker": "顾客",
-      "ipa": "/lʊk ət ðə rɪˈsit/",
+      "ipa": "/ˈlʊkəɾ ðə rəˈsit/",
       "image": "rednote/betty-ep54/06.webp",
       "sourcePanels": [
         9
       ],
       "focus": "receipt",
       "analysis": {
-        "translation": "你看看这张小票。",
+        "translation": "你看看小票。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — Look at the receipt is the natural evidence-pointing imperative. Receipt is the standard American word for proof of a purchase; a bill is what a restaurant or a utility sends you, and confusing the two marks a learner instantly.",
+          "status": "shared",
+          "explanation": "Yes — ordinary, natural English everywhere; a direct, slightly impatient instruction.",
           "evidence": [
-            "Look at + the + evidence noun is the courtroom-style gesture of everyday disputes.",
-            "In the scene she holds up a phone showing the electronic receipt — receipt covers paper and digital proof alike."
+            "\"Look at\" + noun is the standard way to direct someone's attention to something.",
+            "\"receipt\" is the everyday word for a proof-of-purchase slip in both American and British English.",
+            "The definite article \"the\" points to the specific receipt both people know about."
           ]
         },
         "terms": [
@@ -400,71 +427,78 @@
             "term": "receipt",
             "chinese": "收据；小票",
             "ipa": "/rɪˈsit/",
-            "originalMeaning": "Written or electronic proof that a payment was made, and the amount; in a refund dispute it is the customer's central piece of evidence. Note the silent p in the spelling.",
+            "originalMeaning": "A printed or written slip showing that something has been paid for; here, the salon's receipt the customer wants the clerk to check. The p is silent.",
             "synonyms": [
               "proof of purchase",
-              "sales slip (dated)"
+              "sales slip"
             ],
-            "antonyms": [],
+            "antonyms": [
+              "invoice",
+              "bill"
+            ],
             "examples": [
-              "Keep the receipt in case you need to return it.",
-              "The receipt shows I paid thirty-three dollars."
+              "Keep the receipt in case the sweater doesn't fit.",
+              "Do you want your receipt emailed or printed?"
             ],
-            "historicalEvolution": "From Latin recepta, 'things received'; scholars reinserted the p into the spelling in the 15th century, but the pronunciation never took it back."
+            "historicalEvolution": "From Anglo-Norman receite, from Latin recepta, \"received\"; the silent p was added to the spelling in the 1500s–1600s to reflect the Latin, but it was never pronounced."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/lʊk æt ðə rɪˈsit/",
-          "fastIpa": "/lʊk ət ðə rɪˈsit/",
+          "slowIpa": "/ˈlʊk æt ðə rɪˈsit/",
+          "fastIpa": "/ˈlʊkəɾ ðə rəˈsit/",
           "carefulSpeakerGuide": "LOOK at the re-CEIPT",
           "fastSpeechFeatures": [
-            "At reduces to /ət/ in the fluent run; receipt keeps its second-syllable stress and silent p."
+            "\"Look at\": the /k/ links into the vowel, and \"at\" weakens to [əɾ] or [əʔ], giving [ˈlʊkəɾ].",
+            "\"the\": weak form [ðə] before a consonant.",
+            "\"receipt\": silent p; the final /t/ is often unreleased, [rəˈsit̚]."
           ],
-          "intonationAndChunking": "LOOK at the reCEIPT ↘ — a directing fall: eyes here, evidence here.",
-          "keyDifference": "Careful speech articulates at in full; fluent speech reduces it so the command lands entirely on receipt."
+          "intonationAndChunking": "LOOK at the reCEIPT. ↘ — one thought group, falling; the information focus is on reCEIPT.",
+          "keyDifference": "Careful speech gives \"at\" a full [æt] and releases the final /t/; fluent speech reduces it to \"lookuh\" and leaves the last /t/ unreleased."
         },
-        "naturalSpeechIpa": "/lʊk ət ðə rɪˈsit/",
         "grammar": {
-          "structure": "One imperative clause: verb Look + preposition at + definite noun phrase the receipt, subject you understood.",
+          "structure": "Single imperative clause: verb \"Look\" + prepositional phrase \"at the receipt\"; the subject \"you\" is understood.",
           "points": [
             {
-              "label": "Imperative with look at",
+              "label": "Imperative + prepositional verb",
               "excerpt": "Look at the receipt",
-              "explanation": "Look needs at before its target when the gaze is being directed at a specific object — Look the receipt would be ungrammatical. The definite the matters too: not any receipt, but the one from this transaction, which both parties can identify."
+              "explanation": "\"Look\" needs \"at\" before its object; without the preposition (\"Look the receipt\") it is ungrammatical. The bare imperative makes it a direct, impatient instruction."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a customer's hand holding up a smartphone showing a payment record across a salon counter toward the clerk, the crumpled paper receipt beside it, flat indoor light, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render."
+        "imagePrompt": "Photorealistic 16:9 close-up over a hair salon counter: a woman's hand holds a crumpled paper receipt out toward a receptionist and points at it with her other index finger, while the receptionist's face shows reluctant attention; shallow depth of field, soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlʊkəɾ ðə rəˈsit/"
       }
     },
     {
       "id": "07",
       "text": "Refund my money right now.",
       "speaker": "顾客",
-      "ipa": "/rɪˈfʌnd maɪ ˈmʌni raɪt naʊ/",
+      "ipa": "/rəˈfʌn mə ˈmʌni ˈraɪʔ ˈnaʊ/",
       "image": "rednote/betty-ep54/07.webp",
       "sourcePanels": [
         11
       ],
       "focus": "right now",
       "analysis": {
-        "translation": "立刻把我的钱退给我。",
+        "translation": "现在就把钱退给我。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — verb-first imperative plus right now is the standard ultimatum register in American English: no subject, no please, no hedging. One source note: the platform's auto-generated subtitle track mishears this line as 'Brief my money right now' [sic]; the burned-in subtitle reads refund, and the scene — a refund dispute — makes refund unambiguous.",
+          "status": "shared",
+          "explanation": "Yes — grammatical and understood everywhere, and \"right now\" is exactly how Americans demand immediacy; however, \"Refund my money\" is a little stiff, and Americans more often say \"Give me my money back right now\" or \"I want a refund right now.\"",
           "evidence": [
-            "Refund as a verb takes the money as its object (refund my money, refund the card).",
-            "Sentence-final right now converts a request into a deadline of this second."
+            "\"Refund\" normally takes the money or the payment as its object (\"refund the full amount\"), so \"refund my money\" is correct, but in speech \"refund me\" or \"give me my money back\" is more common.",
+            "\"right now\" is the everyday American intensifier for \"immediately.\"",
+            "As a bare imperative to a clerk, the line is deliberately confrontational, not polite."
           ]
         },
         "terms": [
           {
-            "term": "refund",
-            "chinese": "退还（钱）",
-            "ipa": "/rɪˈfʌnd/",
-            "originalMeaning": "As a verb (stress on the second syllable), to give money back to the person who paid it. The stress shift against the noun REfund is the classic English noun–verb pair.",
+            "term": "refund someone's money",
+            "chinese": "把钱退给某人",
+            "ipa": "/rɪˈfʌnd ˈsʌmˌwʌnz ˈmʌni/",
+            "originalMeaning": "To pay back money that a customer paid; note the verb is stressed on the second syllable, unlike the noun. Here, the customer demands her haircut payment back.",
             "synonyms": [
-              "give back",
+              "give someone their money back",
+              "reimburse",
               "pay back"
             ],
             "antonyms": [
@@ -472,186 +506,198 @@
               "keep"
             ],
             "examples": [
-              "They refunded the full amount to my card.",
-              "Please refund the deposit today."
+              "The airline finally refunded our money after the flight was canceled.",
+              "If the blender breaks within a year, they'll refund your money."
             ],
-            "historicalEvolution": "From Latin refundere, 'to pour back'; the verb has carried the money-back sense since the 15th century."
+            "historicalEvolution": "From Latin refundere, \"to pour back,\" through Old French; the sense \"repay money\" has been standard in English since the 1500s."
           },
           {
             "term": "right now",
             "chinese": "立刻；马上",
-            "ipa": "/raɪt naʊ/",
-            "originalMeaning": "Immediately, at this very second; at the end of a command it removes all scheduling freedom. Right intensifies now from 'soon' to 'before anything else happens'.",
+            "ipa": "/ˌraɪt ˈnaʊ/",
+            "originalMeaning": "Immediately, at this very moment, often used to make a demand urgent; here, the customer refuses to wait.",
             "synonyms": [
               "immediately",
-              "this second"
+              "this minute",
+              "at once"
             ],
             "antonyms": [
               "later",
-              "whenever"
+              "eventually"
             ],
             "examples": [
-              "I need the report right now.",
-              "Stop the car right now."
+              "I need you to call me back right now.",
+              "Turn that music down right now."
             ],
-            "historicalEvolution": "Right as an intensifier of time words (right now, right then) is Middle English; in commands it has been the urgency marker ever since."
+            "historicalEvolution": "Right as an intensifier meaning \"exactly\" goes back to Old English; \"right now\" has been common since the 1800s, especially in American speech."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/rɪˈfʌnd maɪ ˈmʌni raɪt naʊ/",
-          "fastIpa": "/rɪˈfʌnd maɪ ˈmʌni raɪt naʊ/",
-          "carefulSpeakerGuide": "re-FUND my MON-ey RIGHT NOW",
+          "slowIpa": "/rɪˈfʌnd maɪ ˈmʌni ˈraɪt ˈnaʊ/",
+          "fastIpa": "/rəˈfʌn mə ˈmʌni ˈraɪʔ ˈnaʊ/",
+          "carefulSpeakerGuide": "re-FUND my MON-ey / RIGHT NOW",
           "fastSpeechFeatures": [
-            "No weak forms survive the delivery — an ultimatum is spoken in all stressed syllables."
+            "\"Refund my\": the /d/ drops between /n/ and /m/, [rəˈfʌn mə].",
+            "\"my\": often weakened to [mə] or [mɪ] when unstressed.",
+            "\"right now\": the /t/ becomes a glottal stop before /n/, [ˈraɪʔ ˈnaʊ]."
           ],
-          "intonationAndChunking": "reFUND my MONey / RIGHT NOW ↘ — the last two words are the deadline, hammered flat.",
-          "keyDifference": "Careful and fluent delivery coincide; urgency here is expressed by refusing to reduce anything."
+          "intonationAndChunking": "Refund my MONey / RIGHT NOW. ↘ — two thought groups; the final group carries the strongest fall, with focus on NOW.",
+          "keyDifference": "Careful speech releases the /d/ and /t/; fluent speech drops the /d/, weakens \"my,\" and glottalizes \"right,\" putting all the force on \"NOW.\""
         },
-        "naturalSpeechIpa": "/rɪˈfʌnd maɪ ˈmʌni raɪt naʊ/",
         "grammar": {
-          "structure": "One imperative clause: verb Refund + object my money + sentence-final time intensifier right now, subject you understood and the beneficiary (me) folded into my.",
+          "structure": "Single imperative clause: verb \"Refund\" + object \"my money\" + time adverbial \"right now\"; the subject \"you\" is understood.",
           "points": [
             {
-              "label": "Bare imperative as ultimatum",
+              "label": "Imperative + direct object",
               "excerpt": "Refund my money",
-              "explanation": "The imperative drops the subject and every softener; what remains is the act and the property. My money (not the money) keeps the ownership in the sentence — the clerk is holding something that belongs to the speaker."
+              "explanation": "The bare imperative gives an order, not a request. \"Refund\" takes the money as its object; \"Refund me\" (the person) is also standard and more conversational."
             },
             {
-              "label": "Sentence-final intensifier",
+              "label": "Time adverbial with intensifier",
               "excerpt": "right now",
-              "explanation": "Placed after the object, right now gets the final stress and the last word — the standard slot for a punchline or a deadline. Moving it earlier (Right now refund my money) would sound like narration, not a command."
+              "explanation": "\"Right\" intensifies \"now,\" meaning \"this instant,\" which makes the demand urgent."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a customer at a salon counter pointing firmly at the clerk with one finger, jaw set, the clerk raising both hands in alarm, flat indoor light, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a hair salon reception desk: a firm young woman holds out her open palm across the counter while looking the receptionist straight in the eye, and the receptionist reluctantly reaches toward the cash register; natural afternoon window light, salon interior blurred behind. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rəˈfʌn mə ˈmʌni ˈraɪʔ ˈnaʊ/"
       }
     },
     {
       "id": "08",
       "text": "That's what I thought.",
       "speaker": "顾客",
-      "ipa": "/ðæts wəɾaɪ θɔt/",
+      "ipa": "/ðæts ˈwʌɾaɪ ˈθɑt/",
       "image": "rednote/betty-ep54/08.webp",
       "sourcePanels": [
         13
       ],
       "focus": "what I thought",
       "analysis": {
-        "translation": "我就知道。（谅你也不敢不退）",
+        "translation": "我就知道。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — That's what I thought is the standard satisfied closer in American English when the other side backs down: it announces that the outcome confirms what the speaker suspected all along. Said while walking away, it is a victory lap in five words.",
+          "status": "shared",
+          "explanation": "Yes — a very common retort in American English (and also used elsewhere) said when the other person backs down, meaning \"I was right about you.\"",
           "evidence": [
-            "The formula confirms a prior suspicion (That's what I thought — the flight was cancelled).",
-            "Its smugness is conventional, not accidental: nobody says it when the news surprises them."
+            "\"That's what I thought\" is a fixed comeback used after someone goes quiet or gives in, implying they had no real argument.",
+            "Its tone is smug or triumphant; in a neutral sense it can also mean simply \"I expected that.\"",
+            "Closely related: \"I knew it,\" \"Just as I thought.\""
           ]
         },
         "terms": [
           {
             "term": "that's what I thought",
-            "chinese": "我就知道；果然不出所料",
-            "ipa": "/ðæts wʌt aɪ θɔt/",
-            "originalMeaning": "A fixed closing formula meaning 'the outcome matches my earlier suspicion'. In a dispute it adds a sting: I knew you would fold.",
+            "chinese": "我就知道；果然如此",
+            "ipa": "/ðæts ˈwʌt aɪ ˈθɔt/",
+            "originalMeaning": "A retort meaning \"I expected that,\" often used triumphantly when someone backs down or confirms your suspicion; here, the customer gloats when the clerk stops arguing.",
             "synonyms": [
-              "just as I suspected",
-              "I knew it"
+              "I knew it",
+              "just as I thought",
+              "figures"
             ],
             "antonyms": [
-              "that surprises me"
+              "I stand corrected",
+              "I didn't see that coming"
             ],
             "examples": [
-              "The manager approved it — that's what I thought.",
-              "He paid up as soon as she mentioned a lawyer. That's what I thought."
+              "\"Do you actually have proof?\" He said nothing. \"Yeah, that's what I thought.\"",
+              "The store said the item was back-ordered — that's what I thought."
             ],
-            "historicalEvolution": "The formula rides on the fused relative what ('the thing that'); its use as a self-congratulatory closer is a 20th-century conversational fixture."
+            "historicalEvolution": "A transparent clause (that is what I thought) whose use as a set retort became common in 20th-century American speech."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðæts wʌt aɪ θɔt/",
-          "fastIpa": "/ðæts wəɾaɪ θɔt/",
+          "slowIpa": "/ˈðæts ˈwʌt aɪ ˈθɔt/",
+          "fastIpa": "/ðæts ˈwʌɾaɪ ˈθɑt/",
           "carefulSpeakerGuide": "THAT'S what I THOUGHT",
           "fastSpeechFeatures": [
-            "What I fuses in the fluent run: the /t/ of what flaps and links into I, giving /wəɾaɪ/."
+            "\"what I\": the /t/ between vowels becomes a flap, [ˈwʌɾaɪ].",
+            "\"thought\": many Americans merge the vowel to [ɑ], [θɑt]; others keep [ɔ].",
+            "\"thought\": the final /t/ is often unreleased."
           ],
-          "intonationAndChunking": "THAT'S what I THOUGHT ↘ — a satisfied fall over her shoulder as she turns to leave.",
-          "keyDifference": "Careful speech keeps what I in two clean words; fluent speech welds them, because the formula is one memorized chunk."
+          "intonationAndChunking": "THAT'S what I THOUGHT. ↘ — one thought group with a satisfied fall; stress on THAT'S and THOUGHT.",
+          "keyDifference": "Careful speech separates \"what\" and \"I\" with a clear /t/; fluent speech flaps it to \"wuh-dai\" and lets the final \"thought\" drop low and slow."
         },
-        "naturalSpeechIpa": "/ðæts wəɾaɪ θɔt/",
         "grammar": {
-          "structure": "One independent clause: demonstrative subject That + contracted copula 's + fused relative clause what I thought as the complement.",
+          "structure": "Main clause \"That's\" (that + is) + nominal relative clause \"what I thought\" as the complement.",
           "points": [
             {
-              "label": "Fused relative what-clause",
+              "label": "Nominal relative clause with \"what\"",
               "excerpt": "what I thought",
-              "explanation": "What here means 'the thing that' and heads a clause with its own subject and verb (I thought) while serving as the complement of is. The sentence's real content is the match: reality = what I thought."
+              "explanation": "\"What\" means \"the thing that\"; the whole clause acts as a noun after \"is.\" The past tense \"thought\" refers back to the speaker's earlier expectation, now confirmed."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a young woman turning away from a salon counter with a small triumphant smile, mid-stride toward the door, the clerk deflated behind the counter, flat indoor light, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a hair salon counter: a confident young woman with a new haircut tilts her head with a satisfied, knowing smile while the receptionist, silent and avoiding eye contact, slides some cash across the counter; natural daylight, salon mirrors blurred behind. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðæts ˈwʌɾaɪ ˈθɑt/"
       }
     },
     {
       "id": "09",
       "text": "You have 24 hours.",
       "speaker": "顾客",
-      "ipa": "/jə hæv ˈtwɛni fɔr ˈaʊərz/",
+      "ipa": "/jə hæv ˈtwɛni ˈfɔr ˈaʊɚz/",
       "image": "rednote/betty-ep54/09.webp",
       "sourcePanels": [
         14
       ],
       "focus": "24 hours",
       "analysis": {
-        "translation": "给你 24 小时。（限期把钱退回来）",
+        "translation": "给你二十四小时。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — You have + a time span is the standard American ultimatum formula, borrowed from hostage movies into real disputes: it grants a window and starts a clock. What the clerk must do inside the window — refund the money — is left unspoken because the scene has already established it.",
+          "status": "shared",
+          "explanation": "Yes — a natural, standard way to set a deadline or ultimatum in American English and every other variety.",
           "evidence": [
-            "You have 24 hours / You have until Friday is the set deadline frame in both fiction and real negotiation.",
-            "The numeral styling (24, not twenty-four) is the caption's; the spoken words are twenty-four hours."
+            "\"You have\" + time period is the usual ultimatum formula (\"You have until Friday,\" \"You have five minutes\").",
+            "The context implies the unstated rest: \"...to give me my money back, or else.\"",
+            "\"24 hours\" is the conventional deadline unit; Americans would also say \"You've got 24 hours\" in casual speech."
           ]
         },
         "terms": [
           {
-            "term": "you have 24 hours",
-            "chinese": "给你24小时（限期办妥）",
-            "ipa": "/jə hæv ˈtwɛnti fɔr ˈaʊərz/",
-            "originalMeaning": "An ultimatum formula granting a fixed window before consequences; the task itself is supplied by context. The phrasing's movie-thriller flavor is part of its force in an everyday argument.",
+            "term": "you have (a time period)",
+            "chinese": "给你……时间",
+            "ipa": "/ju ˈhæv/",
+            "originalMeaning": "A way of setting a deadline, often as a warning that something will happen if it is not met; here, the clerk must refund the money within a day.",
             "synonyms": [
-              "the clock is ticking",
-              "24 hours, starting now"
+              "you've got",
+              "you have until"
             ],
             "antonyms": [
-              "take your time"
+              "take your time",
+              "there's no rush"
             ],
             "examples": [
-              "You have 24 hours to return the deposit.",
-              "The landlord said we have 48 hours to decide."
+              "You have ten minutes to finish the quiz.",
+              "You've got until Monday to send me the report."
             ],
-            "historicalEvolution": "Deadline ultimatums with have + span are an old legal-commercial pattern ('you have thirty days to pay') that film dialogue compressed into the punchy 24-hour form."
+            "historicalEvolution": "An ordinary use of have meaning \"to have available\"; the clipped ultimatum form is common in modern spoken English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/juː hæv twɛnti fɔr ˈaʊərz/",
-          "fastIpa": "/jə hæv ˈtwɛni fɔr ˈaʊərz/",
-          "carefulSpeakerGuide": "you HAVE TWEN-ty-four HOURS",
+          "slowIpa": "/ju ˈhæv ˈtwɛnti ˈfɔr ˈaʊərz/",
+          "fastIpa": "/jə hæv ˈtwɛni ˈfɔr ˈaʊɚz/",
+          "carefulSpeakerGuide": "you HAVE / TWEN-ty-FOUR HOURS",
           "fastSpeechFeatures": [
-            "Twenty loses its /t/ in the fluent run (/ˈtwɛni/) — the most common number reduction in American speech — and you reduces to /jə/."
+            "\"twenty\": the /t/ after /n/ is commonly dropped in American speech, [ˈtwɛni].",
+            "\"You\": weakened to [jə] when unstressed.",
+            "\"hours\": the h is silent; often said as one syllable [ˈaʊɚz] or two [ˈaʊ.ɚz]."
           ],
-          "intonationAndChunking": "You have twenty-four HOURS ↘ — the fall lands on hours: the clock is the threat.",
-          "keyDifference": "Careful speech pronounces twenty with its /t/; fluent speech drops it, and the deadline sounds like a form being stamped."
+          "intonationAndChunking": "You have / twenty-four HOURS. ↘ — the falling pitch on HOURS signals finality; the focus is the deadline.",
+          "keyDifference": "Careful speech says \"twen-ty\" with a clear /t/ and two syllables in \"hours\"; fluent speech says \"twenny\" and compresses \"hours\" to almost one syllable."
         },
-        "naturalSpeechIpa": "/jə hæv ˈtwɛni fɔr ˈaʊərz/",
         "grammar": {
-          "structure": "One independent clause: subject You + verb have + duration noun phrase 24 hours, with the purpose (to refund my money) ellipted and recovered from the dispute.",
+          "structure": "Single main clause: subject \"You\" + verb \"have\" + object noun phrase \"24 hours\"; a purpose infinitive (\"to refund me\") is understood from context.",
           "points": [
             {
-              "label": "Have + duration as a deadline",
-              "excerpt": "have 24 hours",
-              "explanation": "Have with a time span measures the window available to the subject — not possession of hours as objects, but a budget of time. The unspoken infinitive (to refund me) is ellipsis under total contextual recoverability: nobody in the scene could misunderstand what the hours are for."
+              "label": "Ellipsis of the purpose clause",
+              "excerpt": "You have 24 hours",
+              "explanation": "The full idea is \"You have 24 hours to refund me.\" Leaving out the infinitive makes the line shorter and more threatening, since both people know what it refers to."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a young woman pausing at a salon doorway to deliver one last line over her shoulder, calm and final, the clerk frozen behind the counter, flat indoor light, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a confident young woman with a fresh haircut walking out of a hair salon door, glancing back over her shoulder with a stern look and holding up her phone, while the receptionist inside watches nervously from behind the counter; soft natural daylight from the street. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jə hæv ˈtwɛni ˈfɔr ˈaʊɚz/"
       }
     }
   ]

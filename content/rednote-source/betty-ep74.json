@@ -13,7 +13,7 @@
       "id": "01",
       "text": "Wait, what was that?",
       "speaker": "Betty",
-      "ipa": "/weɪt wʌt wʌz ðæt/",
+      "ipa": "/ˈweɪʔ ˈwʌʔ wəz ˈðæt/",
       "image": "rednote/betty-ep74/01.webp",
       "sourcePanels": [
         4,
@@ -24,62 +24,83 @@
       "analysis": {
         "translation": "等等，刚才那是什么？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the startled question in its natural spoken form: “Wait” as a brake, then “What was that?” for the unidentified jolt and flash. The caption drips the line out across three ultra-short states (the whole question lasts about half a second); consolidated here into the single utterance it is.",
+          "status": "shared",
+          "explanation": "Yes — natural, everyday reaction to a sudden noise or jolt in American English and everywhere else.",
           "evidence": [
-            "“What was that?” is the standard American question for an unidentified sudden event.",
-            "Sentence-initial “Wait” as a processing pause is everyday spoken American English."
+            "\"Wait\" as an opening discourse marker signals sudden attention; it is especially frequent in American conversation.",
+            "\"What was that?\" in the past tense refers to a sound or movement that has just happened."
           ]
         },
         "terms": [
           {
+            "term": "wait",
+            "chinese": "等等",
+            "ipa": "/weɪt/",
+            "originalMeaning": "Used at the start of an utterance to stop and draw attention to something you've just noticed or a sudden doubt; here, reacting to the first jolt.",
+            "synonyms": [
+              "hold on",
+              "hang on"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Wait, did you lock the front door?",
+              "Wait, I thought the meeting was tomorrow."
+            ],
+            "historicalEvolution": "The verb wait comes from Old North French waitier (to watch, lie in wait); its use as a one-word interjection to halt a conversation is long established in speech."
+          },
+          {
             "term": "what was that",
-            "chinese": "刚才那是什么？",
-            "ipa": "/wʌt wʌz ðæt/",
-            "originalMeaning": "A question about a just-past, unidentified event — a sound, a jolt, a flash. The past tense is the point: by the time she asks, the thing is already over, and only its meaning is missing.",
+            "chinese": "刚才那是什么",
+            "ipa": "/ˈwʌt wəz ˈðæt/",
+            "originalMeaning": "A reaction question about a sudden noise, movement, or event that just happened; here, the plane's unexpected bump.",
             "synonyms": [
               "what just happened",
-              "what was that noise"
+              "what's going on"
             ],
-            "antonyms": [
-              "what is that (for something still present)"
-            ],
+            "antonyms": [],
             "examples": [
-              "What was that? Did the plane just drop?",
-              "A bang from the kitchen — what was that?"
+              "What was that? It sounded like glass breaking downstairs.",
+              "The lights flickered, and everyone looked up and said, \"What was that?\""
             ],
-            "historicalEvolution": "The formula rides on the ordinary past-tense question; its startled use is a conversational universal in modern English."
+            "historicalEvolution": "A plain combination of what + was + that; the past tense is used because the event is already over when the speaker reacts."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/weɪt wʌt wʌz ðæt/",
-          "fastIpa": "/weɪt wʌt wʌz ðæt/",
-          "carefulSpeakerGuide": "WAIT / WHAT was THAT",
+          "slowIpa": "/ˈweɪt ˈwʌt wʌz ˈðæt/",
+          "fastIpa": "/ˈweɪʔ ˈwʌʔ wəz ˈðæt/",
+          "carefulSpeakerGuide": "WAIT, / what was THAT?",
           "fastSpeechFeatures": [
-            "Blurted in one breath as the cabin shakes — the three caption states are one continuous utterance."
+            "\"Wait\": the final /t/ is glottalized before the pause, [weɪʔ].",
+            "\"what was\": the /t/ is glottalized and \"was\" weakens to [wəz].",
+            "\"that\": the final /t/ is often unreleased."
           ],
-          "intonationAndChunking": "WAIT ↗ / WHAT was THAT ↗↘ — alarm first, then the question spikes on “that.”",
-          "keyDifference": "Careful and fluent delivery are close; startled questions are already compressed by the adrenaline."
+          "intonationAndChunking": "WAIT, ↗ / what was THAT? ↘ — a short rising call for attention, then a wh-question falling on THAT.",
+          "keyDifference": "Careful speech releases both /t/ sounds and gives \"was\" a full vowel; fluent speech glottalizes the /t/s and weakens \"was\" to [wəz]."
         },
-        "naturalSpeechIpa": "/weɪt wʌt wʌz ðæt/",
         "grammar": {
-          "structure": "A discourse marker (Wait) + a wh-question in the simple past: What + was + that (subject), asking the identity of a past event.",
+          "structure": "Discourse marker \"Wait\" + wh-question \"what was that?\" (wh-word as complement + past \"was\" + demonstrative subject \"that\").",
           "points": [
             {
-              "label": "Was for the just-past event",
+              "label": "Discourse marker",
+              "excerpt": "Wait",
+              "explanation": "Not a real request to wait; it interrupts the speaker's own flow to flag something surprising and is set off by a comma."
+            },
+            {
+              "label": "Simple past in a wh-question",
               "excerpt": "what was that",
-              "explanation": "The event is finished, so the question is past: “What was that?” A present-tense version (“What is that?”) would claim the thing is still there to be pointed at — in turbulence, the distinction is one jolt wide."
+              "explanation": "\"Was\" points to something that just happened and is over; \"What is that?\" would ask about something still present and visible."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, dark airplane cabin at night, rain on the window, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a passenger’s hand grips an armrest as lightning flashes outside the window beside her seat."
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a young Asian woman in a window seat on a dim night flight, suddenly sitting upright and gripping the armrest, eyes wide as the cabin jolts; soft overhead reading light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈweɪʔ ˈwʌʔ wəz ˈðæt/"
       }
     },
     {
       "id": "02",
       "text": "Why is the plane shaking?",
       "speaker": "Betty",
-      "ipa": "/waɪ ɪz ðə pleɪn ˈʃeɪkɪŋ/",
+      "ipa": "/ˈwaɪz ðə ˈpleɪn ˈʃeɪkɪn/",
       "image": "rednote/betty-ep74/02.webp",
       "sourcePanels": [
         7,
@@ -88,129 +109,133 @@
       ],
       "focus": "shaking",
       "analysis": {
-        "translation": "飞机为什么在晃？",
+        "translation": "飞机怎么在晃啊？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the fear question in the progressive: not why planes shake in general, but why this one is shaking now. The caption splits it across three states (“Why is” / “the plane” / “shaking”); consolidated here.",
+          "status": "shared",
+          "explanation": "Yes — natural and plain in American and other English; Americans might also say \"Why is the plane bouncing around?\" or \"Why is it so bumpy?\"",
           "evidence": [
-            "The present progressive targets the ongoing event — the correct aspect for a shaking cabin.",
-            "“Shake” is the everyday verb passengers use (the technical word, turbulence, arrives with the captain)."
+            "\"shaking\" is the natural plain verb for a jerky, vibrating movement.",
+            "The present progressive \"is ... shaking\" describes what is happening at this very moment."
           ]
         },
         "terms": [
           {
             "term": "shake",
-            "chinese": "摇晃；震动",
+            "chinese": "晃动；颠簸",
             "ipa": "/ʃeɪk/",
-            "originalMeaning": "To move back and forth or up and down with quick, irregular motions. Of a plane in turbulence it is the passenger’s word — bodily and frightened; the industry’s calm noun “turbulence” names the same motion from the outside.",
+            "originalMeaning": "To move back and forth or up and down with quick, jerky movements; here, the airplane jolting in rough air.",
             "synonyms": [
               "shudder",
-              "jolt",
-              "rattle"
+              "rattle",
+              "jolt"
             ],
             "antonyms": [
-              "glide smoothly",
-              "sit still"
+              "hold steady"
             ],
             "examples": [
-              "Why is the plane shaking so much?",
-              "The whole building shook in the quake."
+              "The whole house shook when the garbage truck drove by.",
+              "My hands were shaking before the interview."
             ],
-            "historicalEvolution": "Old English sceacan, “to move quickly back and forth” — one of the oldest motion words in the language, unchanged in its core."
+            "historicalEvolution": "From Old English sceacan (to move quickly, shake); the core physical sense has stayed stable for over a thousand years."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/waɪ ɪz ðə pleɪn ˈʃeɪkɪŋ/",
-          "fastIpa": "/waɪ ɪz ðə pleɪn ˈʃeɪkɪŋ/",
-          "carefulSpeakerGuide": "WHY is / the PLANE SHAK-ing",
+          "slowIpa": "/ˈwaɪ ɪz ðə ˈpleɪn ˈʃeɪkɪŋ/",
+          "fastIpa": "/ˈwaɪz ðə ˈpleɪn ˈʃeɪkɪn/",
+          "carefulSpeakerGuide": "WHY is the PLANE / SHAK-ing?",
           "fastSpeechFeatures": [
-            "Asked with a hand clamped on the armrest in close-up — the question and the grip are the same gesture."
+            "\"Why is\": contracted in speech to [waɪz].",
+            "\"the\": weak form [ðə] before a consonant.",
+            "\"shaking\": the -ing often becomes [ɪn] in fast casual speech."
           ],
-          "intonationAndChunking": "WHY is the PLANE SHAK-ing ↗↘ — a frightened rise-fall; the focus is “shaking,” the unexplained motion.",
-          "keyDifference": "Careful and fluent delivery are close; fear questions are delivered whole, with the stress on the alarming verb."
+          "intonationAndChunking": "Why is the plane SHAKing? ↘ — one thought group; a wh-question falling on SHAKing, the new information.",
+          "keyDifference": "Careful speech keeps \"Why is\" as two words and a full -ing; fluent speech says \"Why's\" and ends with [ɪn]."
         },
-        "naturalSpeechIpa": "/waɪ ɪz ðə pleɪn ˈʃeɪkɪŋ/",
         "grammar": {
-          "structure": "A wh-question in the present progressive: Why + is + the plane (subject) + shaking.",
+          "structure": "Wh-question: \"Why\" + auxiliary \"is\" + subject \"the plane\" + present participle \"shaking\".",
           "points": [
             {
-              "label": "Progressive for the ongoing event",
+              "label": "Present progressive in a wh-question",
               "excerpt": "is the plane shaking",
-              "explanation": "The progressive presents the shaking as in progress at the moment of the question. The simple present (“Why does the plane shake?”) would ask about a general habit of planes — a seminar question, not a panic question."
+              "explanation": "The auxiliary \"is\" moves before the subject to form the question, and the progressive shows the shaking is happening now and temporary; \"Why does the plane shake?\" would ask about a general habit."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, dark airplane cabin at night, no text, no captions, no logos, no watermarks, not an illustration or 3D render: an extreme close-up of a hand gripping an airplane armrest with white knuckles as the cabin shakes."
+        "imagePrompt": "Photorealistic 16:9 interior shot of an airplane cabin at night, a young Asian woman in a window seat clutching a plastic cup as her drink sloshes, looking around nervously while the cabin vibrates; dim cabin lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwaɪz ðə ˈpleɪn ˈʃeɪkɪn/"
       }
     },
     {
       "id": "03",
       "text": "Oh no!",
       "speaker": "Betty",
-      "ipa": "/oʊ noʊ/",
+      "ipa": "/oʊˈnoʊ/",
       "image": "rednote/betty-ep74/03.webp",
       "sourcePanels": [
         10
       ],
       "focus": "Oh no",
       "analysis": {
-        "translation": "哦不！",
+        "translation": "糟了！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the minimal disaster exclamation again (see EP.73), here with lightning still flickering on the window: the moment the shaking stops being a question and becomes a verdict.",
+          "status": "shared",
+          "explanation": "Yes — the universal exclamation of dismay; natural in American English and every other variety.",
           "evidence": [
-            "“Oh no” is the default American dismay exclamation at an unfolding mishap."
+            "\"Oh no\" is the default spoken reaction to a sudden bad turn.",
+            "Americans may also say \"Oh God\" or \"Uh-oh\" here; \"Oh no!\" is the neutral choice."
           ]
         },
         "terms": [
           {
             "term": "oh no",
-            "chinese": "哦不；糟了",
-            "ipa": "/oʊ noʊ/",
-            "originalMeaning": "An exclamation of dismay. In a sequence of reactions it marks the turn from inquiry to dread: she stops asking what is happening and starts fearing it.",
+            "chinese": "糟了；不好",
+            "ipa": "/oʊ ˈnoʊ/",
+            "originalMeaning": "An exclamation of dismay or fear when something starts going wrong; here, alarm as the turbulence gets worse.",
             "synonyms": [
-              "oh my God (the escalation)",
-              "uh oh"
+              "uh-oh",
+              "oh God",
+              "oh dear"
             ],
             "antonyms": [
-              "oh yes (the opposite discovery)"
+              "phew",
+              "thank goodness"
             ],
             "examples": [
-              "Oh no — the lights just flickered.",
-              "Oh no, my phone is at two percent."
+              "Oh no, the bus just left without us.",
+              "Oh no — I think I deleted the whole file."
             ],
-            "historicalEvolution": "“Oh” is an ancient interjection (Old English ea, o); the dismay pairing with “no” is a modern conversational fixture."
+            "historicalEvolution": "Built from the long-standing interjection oh plus no; as a set exclamation of dismay it is long established, though its first use is not documented."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊ noʊ/",
-          "fastIpa": "/oʊ noʊ/",
-          "carefulSpeakerGuide": "OH NO",
+          "slowIpa": "/oʊ ˈnoʊ/",
+          "fastIpa": "/oʊˈnoʊ/",
+          "carefulSpeakerGuide": "oh NO!",
           "fastSpeechFeatures": [
-            "A gasped unit against the window’s lightning afterglow."
+            "\"Oh no\": the two diphthongs glide together with no break, [oʊˈnoʊ], the second stretched and higher."
           ],
-          "intonationAndChunking": "OH NO ↗↘ — discovery and doom in two syllables.",
-          "keyDifference": "Careful and fluent delivery are identical; the exclamation cannot be reduced."
+          "intonationAndChunking": "Oh NO! ↘ — one group; a high pitch on NO falling sharply conveys fear.",
+          "keyDifference": "Careful delivery gives two even words; a frightened reaction fuses them and stretches the second vowel."
         },
-        "naturalSpeechIpa": "/oʊ noʊ/",
         "grammar": {
-          "structure": "A verbless exclamation functioning as a complete utterance.",
+          "structure": "Interjection phrase: interjection \"Oh\" + \"no\" used exclamatorily; no clause.",
           "points": [
             {
-              "label": "Exclamation as utterance",
+              "label": "Interjection",
               "excerpt": "Oh no",
-              "explanation": "The phrase registers a reaction rather than stating a claim — completeness by pragmatics, not grammar."
+              "explanation": "A fixed exclamation, not a negative answer; it is a complete utterance on its own and needs no subject or verb."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, dark airplane cabin at night, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a passenger’s hand pressed against an armrest with lightning glowing faintly on the window beside it."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young Asian woman in an airplane window seat at night, gasping with her mouth open and both hands braced on the seat in front as the cabin lurches; dim blue cabin light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊˈnoʊ/"
       }
     },
     {
       "id": "04",
       "text": "Okay, seat belts.",
       "speaker": "Betty",
-      "ipa": "/oʊˈkeɪ sit bɛlts/",
+      "ipa": "/ˌoʊˈkeɪ ˈsiʔbɛlts/",
       "image": "rednote/betty-ep74/04.webp",
       "sourcePanels": [
         12,
@@ -218,56 +243,77 @@
       ],
       "focus": "seat belts",
       "analysis": {
-        "translation": "好，安全带（系好安全带）。",
+        "translation": "好，系安全带。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "No — as it stands, this is a fragment, not a complete sentence: the burned-in caption gives “Okay” and “seat belts,” while the rest of her spoken line (“…on — it’s on,” fastening and confirming the belt) has no caption at all. The card keeps the captioned words exactly and marks the line incomplete — the missing part is supplied by her hands on the buckle, not by any text.",
+          "status": "shared",
+          "explanation": "Yes — natural clipped self-talk; \"Okay\" to steady yourself and a bare noun as a reminder are both ordinary in American speech, and the wording is understood everywhere.",
           "evidence": [
-            "Dense frame probing confirms the caption disappears right after “seat belts” — the spoken continuation was never captioned.",
-            "“Seat belt” is the standard term; the plural in the caption echoes the announcement register (“fasten your seat belts”)."
+            "\"Okay\" as a self-directing discourse marker is especially frequent in American speech.",
+            "\"seat belts\" alone is an elliptical reminder, like a parent's \"Seat belts, everyone!\"; the plural works as a general reminder even though she wears one belt."
           ]
         },
         "terms": [
           {
+            "term": "okay",
+            "chinese": "好；好了",
+            "ipa": "/ˌoʊˈkeɪ/",
+            "originalMeaning": "Used to mark a shift to action or to steady yourself before doing something; here, she gathers herself to buckle up.",
+            "synonyms": [
+              "all right",
+              "right"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Okay, let's go over the plan one more time.",
+              "Okay, deep breath — you can do this."
+            ],
+            "historicalEvolution": "OK originated in 1830s Boston as a jokey abbreviation of \"oll korrect\" and spread through the 1840 US presidential campaign; it is now used worldwide."
+          },
+          {
             "term": "seat belt",
             "chinese": "安全带",
-            "ipa": "/sit bɛlt/",
-            "originalMeaning": "The restraint strap across a vehicle seat — in a plane, a lap belt with a metal buckle. In announcements it is almost always plural (“Fasten your seat belts”) because the instruction addresses everyone at once; her caption borrows that plural even for her single belt.",
+            "ipa": "/ˈsit ˌbɛlt/",
+            "originalMeaning": "A strap attached to a seat in a car or aircraft that holds you in place in a sudden movement; here, she reaches to fasten hers.",
             "synonyms": [
-              "safety belt (formal)"
+              "safety belt",
+              "lap belt"
             ],
-            "antonyms": [
-              "harness (a multi-strap restraint)"
-            ],
+            "antonyms": [],
             "examples": [
-              "Okay — seat belts. Click it in.",
-              "The sign says to keep your seat belt fastened."
+              "Buckle your seat belt before I start the car.",
+              "The seat belt sign came on just as we started to descend."
             ],
-            "historicalEvolution": "A compound from the early automobile era; the aviation announcement formula made “seat belts” plural in the public ear."
+            "historicalEvolution": "A compound of seat + belt, used for aircraft in the early 20th century and later for cars; seat belts became standard in new American cars in the 1960s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊˈkeɪ sit bɛlts/",
-          "fastIpa": "/oʊˈkeɪ sit bɛlts/",
-          "carefulSpeakerGuide": "o-KAY / SEAT BELTS",
+          "slowIpa": "/ˌoʊˈkeɪ ˈsit ˌbɛlts/",
+          "fastIpa": "/ˌoʊˈkeɪ ˈsiʔbɛlts/",
+          "carefulSpeakerGuide": "o-KAY, / SEAT belts",
           "fastSpeechFeatures": [
-            "Said to herself while her hand works the buckle — the caption and the action run in parallel."
+            "\"seat belts\": the /t/ before /b/ is glottalized or unreleased, [ˈsiʔbɛlts].",
+            "\"belts\": the /lts/ cluster stays complete, though the /t/ is very short."
           ],
-          "intonationAndChunking": "o-KAY ↘ / SEAT BELTS ↘ — a self-command and its object, each falling.",
-          "keyDifference": "Careful and fluent delivery coincide; the interest of this card is what the caption leaves out."
+          "intonationAndChunking": "oKAY, ↘ / SEAT belts. ↘ — two short falling groups; compound stress on SEAT.",
+          "keyDifference": "Careful speech releases the /t/ of \"seat\"; fluent speech closes it with a glottal catch and runs straight into \"belts\"."
         },
-        "naturalSpeechIpa": "/oʊˈkeɪ sit bɛlts/",
         "grammar": {
-          "structure": "A fragment: acknowledgment (Okay) + noun phrase (seat belts). The governing clause (“[Fasten your] seat belts” / “Seat belts on”) is uncaptioned; only the spoken topic survives as text.",
+          "structure": "Discourse marker \"Okay\" + elliptical noun phrase \"seat belts\" standing for a whole instruction (put on my seat belt).",
           "points": [
             {
-              "label": "Fragment: uncaptioned continuation",
+              "label": "Ellipsis",
               "excerpt": "seat belts",
-              "explanation": "This episode’s captions are keyword-style: they sample the speech rather than transcribing it. The card preserves exactly what is captioned and flags the gap, instead of completing the sentence from the audio — the rule for this whole collection."
+              "explanation": "The noun alone stands for the full command \"put your seat belts on\"; in urgent self-talk the verb is dropped because the action is obvious."
+            },
+            {
+              "label": "Compound noun",
+              "excerpt": "seat belts",
+              "explanation": "Noun + noun compound: \"seat\" says what kind of belt. Stress goes on the first part (SEAT belts), and the plural -s attaches only to the second noun."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, dark airplane cabin at night, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a close-up of hands fastening a metal airplane seat-belt buckle in a dim cabin."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young Asian woman's hands snapping a metal airplane seat belt buckle shut across her lap, her tense face partly visible above, in a dim cabin at night; soft overhead light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌoʊˈkeɪ ˈsiʔbɛlts/"
       }
     },
     {
@@ -275,7 +321,7 @@
       "text": "Ladies and gentlemen, you're experiencing some turbulence.",
       "sourceText": "Ladies and gentlemen you're experiencing some place of turbulence",
       "speaker": "机长广播",
-      "ipa": "/ˈleɪdiz n ˈdʒɛntəlmən jər ɪkˈspɪriənsɪŋ sʌm ˈtɜrbjələns/",
+      "ipa": "/ˈleɪdizən ˈdʒɛnl̩mən jər ɪkˈspɪriənsɪŋ səm ˈtɝbjələns/",
       "image": "rednote/betty-ep74/05.webp",
       "sourcePanels": [
         15,
@@ -286,108 +332,96 @@
       ],
       "focus": "turbulence",
       "analysis": {
-        "translation": "女士们、先生们，你们正在经历一些气流颠簸。",
+        "translation": "女士们、先生们，各位正在经历一些气流颠簸。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the corrected sentence is the authentic voice of the cabin announcement: the formal address (“Ladies and gentlemen”), the calm progressive (“you’re experiencing”), and the technical noun (“turbulence”). The burned-in caption contains an error: it reads “some place of turbulence,” with a stray word “place” that makes the sentence nonsense. The text here removes it.",
+          "status": "not_american",
+          "explanation": "No — the vocabulary is right, but an American pilot or flight attendant would say \"we're experiencing some turbulence\"; \"you're\" sounds as if the crew were outside the situation describing the passengers. Natural wording: \"Ladies and gentlemen, we're experiencing some turbulence.\" or \"...we're going through a little turbulence.\"",
           "evidence": [
-            "Caption error: “some place of turbulence” — “place” has no role in the sentence; the announcement idiom is “some turbulence.”",
-            "“Ladies and gentlemen” remains the standard PA address in American aviation.",
-            "“Experiencing” is the airlines’ chosen verb — softer than “hitting” or “going through.”"
+            "\"Ladies and gentlemen\" is the standard opening of an airline announcement.",
+            "\"we're experiencing some turbulence\" is the fixed in-flight phrasing; crews speak for everyone on board with \"we\".",
+            "\"you're experiencing\" reads like a description of the passengers' feelings, which crew announcements don't do.",
+            "Real announcements usually continue with an instruction such as \"Please return to your seats and keep your seat belts fastened.\""
           ]
         },
         "terms": [
           {
-            "term": "turbulence",
-            "chinese": "（气流）颠簸；湍流",
-            "ipa": "/ˈtɜrbjələns/",
-            "originalMeaning": "Disturbed air that shakes an aircraft — the industry’s calm, technical noun for what passengers call “the plane shaking.” Announcing “turbulence” instead of describing motion is itself a calming device: a named phenomenon sounds managed.",
-            "synonyms": [
-              "bumpy air (the casual version)",
-              "rough air"
-            ],
-            "antonyms": [
-              "smooth air",
-              "calm conditions"
-            ],
-            "examples": [
-              "We hit some turbulence over the mountains.",
-              "The captain warned of turbulence ahead."
-            ],
-            "historicalEvolution": "From Latin turbulentus, “full of commotion” (turba, a crowd, a turmoil) — disorder is in the word’s root."
-          },
-          {
             "term": "ladies and gentlemen",
-            "chinese": "女士们、先生们（广播开场白）",
-            "ipa": "/ˈleɪdiz ənd ˈdʒɛntəlmən/",
-            "originalMeaning": "The formal collective address for a public announcement — on planes, trains, and at ceremonies. It frames everything after it as official: the voice of the institution, not of a person.",
+            "chinese": "女士们，先生们",
+            "ipa": "/ˈleɪdiz ən ˈdʒɛntəlmən/",
+            "originalMeaning": "A formal, polite way to address an audience or a group of passengers; here, opening the cockpit announcement.",
             "synonyms": [
-              "folks (the casual modern alternative)",
+              "folks",
               "everyone"
             ],
-            "antonyms": [
-              "(no address — a personal aside)"
-            ],
+            "antonyms": [],
             "examples": [
-              "Ladies and gentlemen, please remain seated.",
-              "Ladies and gentlemen, welcome aboard."
+              "Ladies and gentlemen, please welcome tonight's keynote speaker.",
+              "Ladies and gentlemen, the show will begin in five minutes."
             ],
-            "historicalEvolution": "A 19th-century platform formula that aviation inherited from the theater and the railway — ceremony in four words."
+            "historicalEvolution": "From lady and gentleman, both originally terms of social rank in medieval English; as a polite collective address to an audience it has been established for centuries."
           },
           {
-            "term": "experience",
-            "chinese": "经历；正在遭遇",
-            "ipa": "/ɪkˈspɪriəns/",
-            "originalMeaning": "To undergo something as it happens. The airlines’ word choice matters: passengers “experience” turbulence the way guests “experience” weather — a framing that makes the event sound like a feature of the journey rather than a failure of it.",
+            "term": "experience turbulence",
+            "chinese": "遇到气流颠簸",
+            "ipa": "/ɪkˈspɪriəns ˈtɝbjələns/",
+            "originalMeaning": "Standard airline wording for a plane being shaken by irregular air currents; here, the crew's calm explanation for the shaking.",
             "synonyms": [
-              "go through",
-              "encounter"
+              "hit turbulence",
+              "go through some turbulence",
+              "hit some bumpy air"
             ],
             "antonyms": [
-              "cause (the other side of the event)"
+              "have a smooth flight"
             ],
             "examples": [
-              "You may experience some delays tonight.",
-              "We’re experiencing technical difficulties."
+              "We experienced some turbulence over the Rockies, but it only lasted a few minutes.",
+              "The captain warned that we might experience turbulence during the descent."
             ],
-            "historicalEvolution": "From Latin experientia, “knowledge gained by trial” — the word began in learning by undergoing, which is what the passengers are doing."
+            "historicalEvolution": "Turbulence comes from Latin turbulentia (disturbance); its technical sense of irregular air or fluid flow dates from the early 20th century, and \"experiencing turbulence\" became routine announcement phrasing with commercial air travel."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈleɪdiz ənd ˈdʒɛntəlmən jʊr ɪkˈspɪriənsɪŋ sʌm ˈtɜrbjələns/",
-          "fastIpa": "/ˈleɪdiz n ˈdʒɛntəlmən jər ɪkˈspɪriənsɪŋ sʌm ˈtɜrbjələns/",
-          "carefulSpeakerGuide": "LA-dies and GEN-tle-men / you’re ex-PE-ri-enc-ing / some TUR-bu-lence",
+          "slowIpa": "/ˈleɪdiz ænd ˈdʒɛntəlmən jʊr ɪkˈspɪriənsɪŋ sʌm ˈtɝbjələns/",
+          "fastIpa": "/ˈleɪdizən ˈdʒɛnl̩mən jər ɪkˈspɪriənsɪŋ səm ˈtɝbjələns/",
+          "carefulSpeakerGuide": "LA-dies and GEN-tle-men, / you're ex-PE-ri-enc-ing some TUR-bu-lence",
           "fastSpeechFeatures": [
-            "PA delivery is deliberately unreduced: slow, even, and clear, because calm is the cargo.",
-            "In ordinary fluent speech “and” would shrink to /n/ and “you’re” to /jər/ — the announcement voice resists both."
+            "\"Ladies and\": \"and\" reduces to [ən] and links, [ˈleɪdizən].",
+            "\"gentlemen\": the /t/ after /n/ often drops in fluent speech, [ˈdʒɛnl̩mən].",
+            "\"you're\": weak form [jər].",
+            "\"some\": weak form [səm] before \"turbulence\"."
           ],
-          "intonationAndChunking": "LA-dies and GEN-tle-men ↗ / you’re ex-PE-ri-enc-ing some TUR-bu-lence ↘ — the institutional fall on “turbulence,” level and unhurried.",
-          "keyDifference": "Careful delivery is the announcement’s whole style; fluent conversational delivery would compress the address and the verb, and sound like a passenger instead of a captain."
+          "intonationAndChunking": "Ladies and GENtlemen, ↗ / you're exPERiencing some TURbulence. ↘ — an attention-getting rise, then a calm statement whose focus and fall land on TURbulence.",
+          "keyDifference": "Careful announcement delivery keeps \"and\" and the /t/ of \"gentlemen\"; fluent speech gives \"Ladies-n-gennlemen\" with weak \"you're\" and \"some\"."
         },
-        "naturalSpeechIpa": "/ˈleɪdiz n ˈdʒɛntəlmən jər ɪkˈspɪriənsɪŋ sʌm ˈtɜrbjələns/",
         "grammar": {
-          "structure": "A vocative address (Ladies and gentlemen) + a declarative clause in the present progressive: subject (you) + ’re + experiencing + object (some turbulence).",
+          "structure": "Vocative \"Ladies and gentlemen\" + main clause: subject \"you\" + contracted \"are\" + present participle \"experiencing\" + object \"some turbulence\".",
           "points": [
             {
-              "label": "Caption error: stray “place”",
-              "excerpt": "some turbulence",
-              "explanation": "The caption’s “some place of turbulence” inserts a word that cannot fit: “some” already quantifies “turbulence” (an uncountable noun). The corrected text deletes “place of,” restoring the announcement formula."
+              "label": "Vocative",
+              "excerpt": "Ladies and gentlemen",
+              "explanation": "A form of address set off by a comma; it names the listeners and gets their attention before the message, but is not part of the clause."
             },
             {
-              "label": "Some + uncountable noun",
+              "label": "Present progressive",
+              "excerpt": "you're experiencing",
+              "explanation": "Describes a temporary situation happening right now. In real announcements the subject is \"we\", because the crew shares the situation with the passengers."
+            },
+            {
+              "label": "Uncountable noun with some",
               "excerpt": "some turbulence",
-              "explanation": "“Some” before an uncountable noun means “an amount of” — some turbulence, some rain, some trouble. No article and no plural are possible, which is how we know “place” never belonged."
+              "explanation": "\"Turbulence\" is uncountable, so it takes \"some\", not \"a\"; \"some\" also downplays it, which suits a calming announcement."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, dark airplane cabin at night, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a dim cabin in turbulence with a cup of water tipping on a tray table as lightning flashes at the windows."
+        "imagePrompt": "Photorealistic 16:9 medium shot down the aisle of a dim airplane cabin at night, passengers gripping their armrests while a flight attendant steadies herself against a seatback mid-aisle; cool, low cabin lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈleɪdizən ˈdʒɛnl̩mən jər ɪkˈspɪriənsɪŋ səm ˈtɝbjələns/"
       }
     },
     {
       "id": "06",
       "text": "Stay calm.",
       "speaker": "机长广播",
-      "ipa": "/steɪ kɑm/",
+      "ipa": "/steɪ ˈkɑm/",
       "image": "rednote/betty-ep74/06.webp",
       "sourcePanels": [
         20
@@ -396,63 +430,65 @@
       "analysis": {
         "translation": "请保持冷静。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the standard instruction of every announcement script: “Stay calm” (remain calm), not “be calm” (become calm). “Stay” assumes the passengers are calm now and asks them to remain so — the optimistic grammar of crowd management.",
+          "status": "shared",
+          "explanation": "Yes — natural English, though on a real flight the crew would more likely say \"Please remain calm\" or \"Please remain seated\", since announcements prefer the more formal \"remain\" and add \"please\".",
           "evidence": [
-            "“Stay/remain calm” is the fixed phrasing of emergency and PA language.",
-            "“Stay + adjective” is the ordinary English pattern for maintaining a state."
+            "\"stay calm\" is the standard collocation for keeping your composure.",
+            "As a bare imperative it sounds a little blunt for an airline; \"Please remain calm\" is the usual formal announcement wording."
           ]
         },
         "terms": [
           {
             "term": "stay calm",
             "chinese": "保持冷静",
-            "ipa": "/steɪ kɑm/",
-            "originalMeaning": "To remain composed and not panic. The verb “stay” treats calm as a place to remain in rather than a state to achieve — which flatters the listener: you are already there; just don’t leave.",
+            "ipa": "/ˌsteɪ ˈkɑm/",
+            "originalMeaning": "To keep your composure and not panic in a stressful situation; here, the crew's instruction to passengers.",
             "synonyms": [
+              "keep calm",
               "remain calm",
-              "keep calm"
+              "keep your cool"
             ],
             "antonyms": [
               "panic",
               "freak out"
             ],
             "examples": [
-              "Stay calm and keep your seat belt on.",
-              "The nurse told him to stay calm."
+              "If the alarm goes off, stay calm and walk to the nearest exit.",
+              "She stayed calm even when the customer started yelling."
             ],
-            "historicalEvolution": "“Stay” from Latin stare, “to stand” — calm pictured as standing one’s ground; the phrase became a fixture of 20th-century public announcements."
+            "historicalEvolution": "Calm came into English via French from Italian calma, ultimately from Late Latin cauma (the heat of midday, when everything rests); the sense of a composed mind is established by the 1500s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/steɪ kɑm/",
-          "fastIpa": "/steɪ kɑm/",
-          "carefulSpeakerGuide": "STAY CALM",
+          "slowIpa": "/ˈsteɪ ˈkɑm/",
+          "fastIpa": "/steɪ ˈkɑm/",
+          "carefulSpeakerGuide": "stay CALM",
           "fastSpeechFeatures": [
-            "Two even beats, PA-paced — the calm is performed by the delivery itself."
+            "\"calm\": in General American the l is usually silent, [kɑm], though [kɑlm] is also heard.",
+            "\"Stay\": unstressed relative to CALM and run straight into it."
           ],
-          "intonationAndChunking": "STAY CALM ↘ — a level, settling fall: the voice demonstrates the instruction.",
-          "keyDifference": "Careful and fluent delivery coincide; the announcement register does not reduce its key instructions."
+          "intonationAndChunking": "Stay CALM. ↘ — one group; the fall on CALM.",
+          "keyDifference": "Careful speech gives both words similar weight; fluent speech hurries \"stay\" and puts all the stress on CALM."
         },
-        "naturalSpeechIpa": "/steɪ kɑm/",
         "grammar": {
-          "structure": "An imperative: verb (Stay) + adjective complement (calm), subject “you” (all passengers) understood.",
+          "structure": "Imperative clause: linking verb \"stay\" + adjective complement \"calm\"; no subject.",
           "points": [
             {
-              "label": "Stay + adjective",
+              "label": "Imperative with a linking verb",
               "excerpt": "Stay calm",
-              "explanation": "“Stay” before an adjective means “continue to be”: stay calm, stay seated, stay quiet. It differs from “be calm,” which can sound like an order to become calm from a state of panic."
+              "explanation": "\"Stay\" works like \"be\" or \"remain\", so it takes an adjective (\"calm\"), not an adverb (\"calmly\")."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, dark airplane cabin at night, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a passenger’s hand with water spilled on it resting on a tray table, the cabin settling as the announcement plays."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a composed flight attendant in uniform speaking into a cabin intercom handset at the front of a dim airplane cabin at night, tense passengers in the rows behind her; soft cabin lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/steɪ ˈkɑm/"
       }
     },
     {
       "id": "07",
       "text": "How am I supposed to stay calm?",
       "speaker": "Betty",
-      "ipa": "/haʊ əm aɪ ˈspoʊstə steɪ kɑm/",
+      "ipa": "/ˈhaʊ əmaɪ səˈpoʊstə steɪ ˈkɑm/",
       "image": "rednote/betty-ep74/07.webp",
       "sourcePanels": [
         21,
@@ -460,57 +496,61 @@
       ],
       "focus": "supposed to",
       "analysis": {
-        "translation": "我怎么可能保持冷静？",
+        "translation": "这让我怎么冷静得下来啊？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the passenger’s rebuttal, built on “supposed to”: the question does not ask for calming techniques; it protests that the instruction is unreasonable under the circumstances. “How am I supposed to…?” is the standard American form for that protest. (The caption’s lowercase “i” in “How am i” is the creator’s caption style.)",
+          "status": "shared",
+          "explanation": "Yes — a completely natural rhetorical complaint in American English and elsewhere; \"How am I supposed to...?\" is the standard pattern for protesting an unrealistic demand.",
           "evidence": [
-            "“How am I supposed to…?” is the fixed protest-question frame — it challenges feasibility, not method.",
-            "“Be supposed to” expresses expectation or requirement set by someone else — here, the captain’s script."
+            "\"How am I supposed to...?\" is a very common way to object that something is impossible or unfair.",
+            "It echoes the announcement's \"stay calm\", turning the instruction into an objection."
           ]
         },
         "terms": [
           {
             "term": "be supposed to",
-            "chinese": "被要求；应该；怎么能（在质问中）",
-            "ipa": "/səˈpoʊzd tu/",
-            "originalMeaning": "To be expected or required to do something by a rule, a plan, or another person. In questions like this one it turns incredulous: the requirement is acknowledged and its possibility denied in the same breath. Pronounced sə-POST-ə in fluent speech.",
+            "chinese": "应该；按说要",
+            "ipa": "/bi səˈpoʊst tu/",
+            "originalMeaning": "To be expected or required to do something by others or by the rules; in \"How am I supposed to...?\" it protests that the expectation is unreasonable; here, staying calm feels impossible.",
             "synonyms": [
               "be expected to",
               "be meant to"
             ],
-            "antonyms": [
-              "be free to (no requirement)"
-            ],
+            "antonyms": [],
             "examples": [
-              "How am I supposed to stay calm when the plane is shaking?",
-              "We were supposed to land at nine."
+              "How am I supposed to finish this report by noon?",
+              "You were supposed to call me when you landed."
             ],
-            "historicalEvolution": "From Latin supponere, “to put under, to assume” — what is “supposed” is placed underneath as an assumption or a standing order."
+            "historicalEvolution": "From suppose (via Old French from Latin supponere); the passive \"be supposed to\" for an expectation or obligation became common by the 19th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/haʊ æm aɪ səˈpoʊzd tu steɪ kɑm/",
-          "fastIpa": "/haʊ əm aɪ ˈspoʊstə steɪ kɑm/",
-          "carefulSpeakerGuide": "HOW am I / sup-POSED to / STAY CALM",
+          "slowIpa": "/ˈhaʊ æm aɪ səˈpoʊst tu ˈsteɪ ˈkɑm/",
+          "fastIpa": "/ˈhaʊ əmaɪ səˈpoʊstə steɪ ˈkɑm/",
+          "carefulSpeakerGuide": "HOW am I sup-POSED to / stay CALM?",
           "fastSpeechFeatures": [
-            "“Am I” compresses and “supposed to” reduces to /ˈspoʊstə/ in the fluent run — the protest comes out as one incredulous sweep."
+            "\"am I\": \"am\" weakens to [əm] and links to \"I\", [əmaɪ].",
+            "\"supposed to\": the -ed is pronounced [t] and merges with \"to\", [səˈpoʊstə]; very fast speech can drop the first vowel, [ˈspoʊstə]."
           ],
-          "intonationAndChunking": "HOW am I sup-POSED to STAY CALM ↗↘ — the rise-fall of a rhetorical question; the focus is “supposed to,” the unreasonable requirement.",
-          "keyDifference": "Careful delivery pronounces “supposed to” in full; fluent delivery crushes it to “sposta,” and the question’s energy moves to “how” and “calm.”"
+          "intonationAndChunking": "HOW am I supPOSED to stay CALM? ↘ — a rhetorical wh-question; strong stress on HOW and a final fall on CALM, voicing protest rather than asking for information.",
+          "keyDifference": "Careful speech separates \"supposed\" and \"to\" and gives \"am\" a full vowel; fluent speech fuses them into \"s'posta\" and weakens \"am\"."
         },
-        "naturalSpeechIpa": "/haʊ əm aɪ ˈspoʊstə steɪ kɑm/",
         "grammar": {
-          "structure": "A wh-question: How + am (auxiliary) + I (subject) + supposed to stay calm (the supposed-to construction + verb phrase).",
+          "structure": "Wh-question: \"How\" + inverted auxiliary \"am\" + subject \"I\" + \"supposed to\" + bare infinitive phrase \"stay calm\".",
           "points": [
             {
-              "label": "Supposed to in questions",
+              "label": "Be supposed to",
+              "excerpt": "am I supposed to",
+              "explanation": "Expresses what others expect of her; in a how-question it becomes a complaint that the expectation is unrealistic, stronger and more indignant than \"How can I stay calm?\"."
+            },
+            {
+              "label": "Rhetorical question",
               "excerpt": "How am I supposed to stay calm",
-              "explanation": "The question inverts the auxiliary of the “be supposed to” construction: “I am supposed to…” → “How am I supposed to…?” The wh-word then targets the manner — and finds none, which is the protest."
+              "explanation": "Formally a question, but it expects no answer; it means \"I can't possibly stay calm\" and is delivered with a falling tone."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, dark airplane cabin at night with lightning outside, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a passenger stares out at a lightning-lit wing in disbelief at being told to stay calm."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young Asian woman in an airplane window seat at night, gripping both armrests with white knuckles, jaw clenched and eyes wide, lightning flashing in the window beside her; dim cabin light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈhaʊ əmaɪ səˈpoʊstə steɪ ˈkɑm/"
       }
     },
     {
@@ -518,7 +558,7 @@
       "text": "The plane is shaking — there's lightning everywhere.",
       "sourceText": "The plane shaking there is lighting everywhere",
       "speaker": "Betty",
-      "ipa": "/ðə pleɪn ɪz ˈʃeɪkɪŋ ðɛrz ˈlaɪtnɪŋ ˈɛvriˌwɛr/",
+      "ipa": "/ðə ˈpleɪnz ˈʃeɪkɪn ðərz ˈlaɪʔnɪŋ ˈɛvriwɛr/",
       "image": "rednote/betty-ep74/08.webp",
       "sourcePanels": [
         23,
@@ -527,13 +567,14 @@
       ],
       "focus": "lightning",
       "analysis": {
-        "translation": "飞机在晃——外面到处都是闪电。",
+        "translation": "飞机在晃，外面到处都是闪电。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — her evidence, in two clauses: the shaking (present progressive) and the lightning (existential “there’s”). The burned-in caption is keyword-style and contains an error: it reads “there is lighting” — “lighting” means illumination equipment or its design; the weather phenomenon is “lightning,” the word corrected here (the same confusion appeared in EP.65’s subject matter, where the correct “lightning strike” was used). The caption also drops the auxiliary in “The plane shaking”; the consolidated text restores the full clauses.",
+          "status": "shared",
+          "explanation": "Yes — natural, panicked description in plain English, used the same way in American and other varieties.",
           "evidence": [
-            "Caption error: “lighting” (illumination) for “lightning” (the electrical discharge) — a classic learner confusion, worth flagging rather than copying.",
-            "The caption’s keyword style omits auxiliaries (“plane shaking”); natural English requires “is shaking.”"
+            "\"there's lightning everywhere\" is natural; \"lightning\" is uncountable here, so it takes \"there's\", not \"there are\".",
+            "Learners often confuse \"lightning\" (the flash) with \"lighting\" (illumination) or \"lightening\" (making lighter).",
+            "Two short clauses side by side mimic the breathless way people talk when frightened."
           ]
         },
         "terms": [
@@ -541,137 +582,122 @@
             "term": "lightning",
             "chinese": "闪电",
             "ipa": "/ˈlaɪtnɪŋ/",
-            "originalMeaning": "The electrical discharge in a storm — a sudden flash and its bolt. Not to be confused with “lighting” (/ˈlaɪtɪŋ/), the arrangement of lights in a room or on a stage. The words differ by one letter and one whole sky.",
+            "originalMeaning": "The bright flashes of electricity in the sky during a storm; here, flashes all around the plane.",
             "synonyms": [
-              "a lightning bolt",
-              "a flash of lightning"
+              "lightning bolts",
+              "flashes of lightning"
             ],
-            "antonyms": [
-              "lighting (room/stage illumination)"
-            ],
+            "antonyms": [],
             "examples": [
-              "There’s lightning everywhere — no wonder the plane is shaking.",
-              "The lighting in this restaurant is too dim."
+              "We counted the seconds between the lightning and the thunder.",
+              "Lightning knocked out power to half the neighborhood last night."
             ],
-            "historicalEvolution": "From the verb “lighten,” to flash bright — lightning is “a flashing” made a noun in Middle English."
-          },
-          {
-            "term": "there's",
-            "chinese": "有；存在（there is 的缩约）",
-            "ipa": "/ðɛrz/",
-            "originalMeaning": "The existential opener: “there’s lightning” asserts presence, not location. The “there” is a dummy subject — it points at nothing; the real subject, “lightning,” follows the verb.",
-            "synonyms": [
-              "there is (full form)"
-            ],
-            "antonyms": [
-              "it’s (a different dummy)"
-            ],
-            "examples": [
-              "There’s a storm outside the window.",
-              "There’s water on my tray."
-            ],
-            "historicalEvolution": "The existential “there” descends from the Old English þær used the same way — English has introduced facts with it for a thousand years."
+            "historicalEvolution": "From Middle English, the verbal noun of lighten (to flash, make bright); the spelling without e became standard, keeping it distinct from lightening."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðə pleɪn ɪz ˈʃeɪkɪŋ ðɛrz ˈlaɪtnɪŋ ˈɛvriˌwɛr/",
-          "fastIpa": "/ðə pleɪn ɪz ˈʃeɪkɪŋ ðɛrz ˈlaɪtnɪŋ ˈɛvriˌwɛr/",
-          "carefulSpeakerGuide": "the PLANE is SHAK-ing / there’s LIGHT-ning / EV-ery-where",
+          "slowIpa": "/ðə ˈpleɪn ɪz ˈʃeɪkɪŋ ðɛrz ˈlaɪtnɪŋ ˈɛvriˌwɛr/",
+          "fastIpa": "/ðə ˈpleɪnz ˈʃeɪkɪn ðərz ˈlaɪʔnɪŋ ˈɛvriwɛr/",
+          "carefulSpeakerGuide": "the PLANE is SHAK-ing / there's LIGHT-ning EV-ery-where",
           "fastSpeechFeatures": [
-            "The two clauses are thrown out as one evidence-burst, the dash a gulp of air between them."
+            "\"plane is\": contracted to [ˈpleɪnz].",
+            "\"there's\": weak form [ðərz].",
+            "\"lightning\": the /t/ before /n/ is glottalized, [ˈlaɪʔnɪŋ]."
           ],
-          "intonationAndChunking": "the PLANE is SHAK-ing ↗ / there’s LIGHT-ning EV-ery-where ↘ — the indictment rises through the shaking and lands on “everywhere,” the totality of the storm.",
-          "keyDifference": "Careful delivery separates the clauses politely; fluent delivery welds them into one protest, which is how the line answers “stay calm.”"
+          "intonationAndChunking": "The plane is SHAKing ↘ / there's LIGHTning EVerywhere. ↘ — two falling groups; focus on SHAKing, then on LIGHTning.",
+          "keyDifference": "Careful speech keeps \"plane is\" apart and releases the /t/ in \"lightning\"; fluent speech says \"plane's\" and glottalizes that /t/."
         },
-        "naturalSpeechIpa": "/ðə pleɪn ɪz ˈʃeɪkɪŋ ðɛrz ˈlaɪtnɪŋ ˈɛvriˌwɛr/",
         "grammar": {
-          "structure": "Two coordinated clauses: a progressive declarative (The plane is shaking) + an existential clause (there’s lightning everywhere), joined by a dash that functions as “and besides.”",
+          "structure": "Two main clauses joined by a dash without a conjunction: \"The plane is shaking\" (present progressive) and \"there's lightning everywhere\" (existential there + uncountable noun + place adverb).",
           "points": [
             {
-              "label": "Caption error: lighting for lightning",
-              "excerpt": "there's lightning",
-              "explanation": "“Lighting” names designed illumination (stage lighting, kitchen lighting); “lightning” is the storm’s discharge. The caption prints the wrong word — the Chinese gloss （到处都在闪电） has the right meaning, and the corrected text follows it."
+              "label": "Present progressive",
+              "excerpt": "is shaking",
+              "explanation": "Describes what is happening at this moment; the simple present \"shakes\" would describe a habit."
             },
             {
-              "label": "Keyword-caption ellipsis",
-              "excerpt": "The plane is shaking",
-              "explanation": "The caption’s “The plane shaking” drops the auxiliary “is.” Keyword captions do this throughout the episode; the consolidated text restores the auxiliaries that English grammar requires."
+              "label": "Existential there",
+              "excerpt": "there's lightning everywhere",
+              "explanation": "\"There is\" introduces the presence of something; singular \"is\" agrees with the uncountable noun \"lightning\", and \"everywhere\" adds the location."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, dark airplane cabin at night, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a hand gripping an armrest as lightning illuminates the whole window in a shaking cabin."
+        "imagePrompt": "Photorealistic 16:9 view from inside a dark airplane cabin toward an oval window, bright forks of lightning illuminating storm clouds outside and lighting up the frightened face of a young Asian woman beside it; dim cabin light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈpleɪnz ˈʃeɪkɪn ðərz ˈlaɪʔnɪŋ ˈɛvriwɛr/"
       }
     },
     {
       "id": "09",
       "text": "No signal.",
       "speaker": "Betty",
-      "ipa": "/noʊ ˈsɪɡnəl/",
+      "ipa": "/noʊ ˈsɪɡnl̩/",
       "image": "rednote/betty-ep74/09.webp",
       "sourcePanels": [
         27
       ],
       "focus": "No signal",
       "analysis": {
-        "translation": "没有信号。",
+        "translation": "没信号。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the modern traveler’s two-word status report: the phone shows no service. “No signal” is the fixed phrase (the phone’s own wording), and as a fragment it works like the other status labels in this episode (“seat belts”) — the screen in her hand is the rest of the sentence.",
+          "status": "shared",
+          "explanation": "Yes — natural and understood everywhere, though for a phone Americans more often say \"No service\" or \"I've got no bars\".",
           "evidence": [
-            "“No signal” is the standard phrase for absent mobile service — it is what phones themselves display."
+            "\"No signal\" is clear and is the wording many devices display.",
+            "In American conversation, \"no service\" and \"no bars\" are the most common ways to say a phone can't connect."
           ]
         },
         "terms": [
           {
-            "term": "signal",
-            "chinese": "（手机）信号",
-            "ipa": "/ˈsɪɡnəl/",
-            "originalMeaning": "The radio connection between a phone and the network, measured in bars. At altitude in a storm there is none — which cuts her off from the ground in every sense: no calls, no messages, no reassurance.",
+            "term": "no signal",
+            "chinese": "没信号",
+            "ipa": "/ˌnoʊ ˈsɪɡnəl/",
+            "originalMeaning": "A phone or other device can't connect to a network; here, her phone can't reach anyone from the plane.",
             "synonyms": [
-              "service",
-              "bars (the display measure)",
-              "reception"
+              "no service",
+              "no bars",
+              "no reception"
             ],
             "antonyms": [
               "full bars",
-              "a strong connection"
+              "good reception"
             ],
             "examples": [
-              "No signal — I can’t even text anyone.",
-              "The signal came back when we landed."
+              "I had no signal the whole time we were hiking in the canyon.",
+              "There's no signal in the basement, so step outside if you need to call."
             ],
-            "historicalEvolution": "From Latin signum, “a mark, a sign” — the signal is the mark made at a distance; the phone sense is its newest job."
+            "historicalEvolution": "Signal, from Latin signum (sign), has been used for transmitted radio waves since the early 20th century; \"no signal\" for a phone without a network connection spread with mobile phones."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/noʊ ˈsɪɡnəl/",
-          "fastIpa": "/noʊ ˈsɪɡnəl/",
-          "carefulSpeakerGuide": "NO SIG-nal",
+          "slowIpa": "/ˈnoʊ ˈsɪɡnəl/",
+          "fastIpa": "/noʊ ˈsɪɡnl̩/",
+          "carefulSpeakerGuide": "no SIG-nal",
           "fastSpeechFeatures": [
-            "A flat status read-out, delivered while the phone is held up against the window."
+            "\"signal\": the second syllable becomes a syllabic [l̩], [ˈsɪɡnl̩].",
+            "The final /l/ is dark, with the back of the tongue raised."
           ],
-          "intonationAndChunking": "NO SIG-nal ↘ — a dead fall for a dead connection.",
-          "keyDifference": "Careful and fluent delivery coincide; status fragments are read, not reduced."
+          "intonationAndChunking": "No SIGnal. ↘ — one falling group; focus on SIGnal.",
+          "keyDifference": "Careful speech gives \"signal\" two full syllables; fluent speech collapses the second into a syllabic [l̩]."
         },
-        "naturalSpeechIpa": "/noʊ ˈsɪɡnəl/",
         "grammar": {
-          "structure": "A verbless status fragment: negator (No) + noun (signal), standing for “There is no signal.”",
+          "structure": "Verbless noun phrase: determiner \"No\" + noun \"signal\", short for \"There's no signal\" or \"I have no signal\".",
           "points": [
             {
-              "label": "No + noun status fragment",
+              "label": "Ellipsis",
               "excerpt": "No signal",
-              "explanation": "The same formula as EP.70’s “No refunds” and EP.75’s “No power”: “No + noun” reports the absence of a thing as a complete status. Context supplies the existential clause."
+              "explanation": "The noun phrase stands for a full clause; \"no\" as a determiner negates the noun directly, so no verb or \"not\" is needed in clipped speech."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, dark airplane cabin at night, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a hand holds a phone up in a dark cabin, the screen showing a no-service icon, lightning beyond the window."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young Asian woman's hand holding a smartphone up toward the cabin ceiling on a dark night flight, her worried face softly blurred behind it, the screen's glow the only light and showing no readable content. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/noʊ ˈsɪɡnl̩/"
       }
     },
     {
       "id": "10",
       "text": "I'll close my eyes and pray.",
       "speaker": "Betty",
-      "ipa": "/aɪl kloʊz maɪ aɪz n preɪ/",
+      "ipa": "/aɪl ˈkloʊz maɪˈjaɪzən ˈpreɪ/",
       "image": "rednote/betty-ep74/10.webp",
       "sourcePanels": [
         29,
@@ -679,81 +705,72 @@
       ],
       "focus": "close my eyes",
       "analysis": {
-        "translation": "我要闭上眼睛祈祷了。",
+        "translation": "我还是闭上眼睛祈祷吧。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the coping plan in standard form: two coordinated actions under one “I’ll.” The caption splits it (“I’ll close my eyes” / “and pray”); consolidated here. With no signal and no control, the plan is the oldest one available.",
+          "status": "shared",
+          "explanation": "Yes — natural in American and other English; \"I'll\" fits a decision made on the spot. Casual American speech often adds \"just\": \"I'm just gonna close my eyes and pray.\"",
           "evidence": [
-            "“Close my eyes and pray” is a recognizable formula of helpless situations in American speech.",
-            "“I’ll” for an on-the-spot decision is the standard spoken future."
+            "\"will\", contracted to \"I'll\", is the normal form for a decision made at the moment of speaking.",
+            "\"close my eyes and pray\" is a common pairing for a moment of fear when you can't do anything else.",
+            "Americans often soften such a decision with \"just\" or \"I guess\"."
           ]
         },
         "terms": [
           {
-            "term": "pray",
-            "chinese": "祈祷",
-            "ipa": "/preɪ/",
-            "originalMeaning": "To address a god or a higher power — here, half-seriously and wholly sincerely at once, as the next line admits. In secular American speech “pray” also survives in “pray it doesn’t rain,” hope wearing religious clothes.",
+            "term": "close your eyes and pray",
+            "chinese": "闭上眼睛祈祷",
+            "ipa": "/ˈkloʊz jʊr ˈaɪz ən ˈpreɪ/",
+            "originalMeaning": "To shut your eyes and pray, or simply hope, that things turn out fine when you can't control the situation; here, all she can do in the storm.",
             "synonyms": [
-              "say a prayer"
+              "hope for the best",
+              "cross your fingers"
             ],
             "antonyms": [
-              "curse (the other address to the sky)"
+              "take matters into your own hands"
             ],
             "examples": [
-              "I’ll close my eyes and pray the shaking stops.",
-              "We prayed for a safe landing."
+              "When the roller coaster dropped, all I could do was close my eyes and pray.",
+              "I just closed my eyes and prayed the ladder would hold."
             ],
-            "historicalEvolution": "From Latin precari, “to beg, entreat” — prayer began as a plea to power, which is exactly its role at 30,000 feet."
-          },
-          {
-            "term": "close my eyes",
-            "chinese": "闭上眼睛",
-            "ipa": "/kloʊz maɪ aɪz/",
-            "originalMeaning": "To shut the eyes — as a coping act it pairs surrender of information (not watching the storm) with the posture of prayer. The two halves of the plan are one gesture: eyes closed is both hiding and praying.",
-            "synonyms": [
-              "shut my eyes"
-            ],
-            "antonyms": [
-              "open my eyes",
-              "watch"
-            ],
-            "examples": [
-              "She closed her eyes and held the armrest.",
-              "Close your eyes and make a wish."
-            ],
-            "historicalEvolution": "“Close” from Latin clausus, shut; the eyes-closed posture of prayer is as old as the religions the word serves."
+            "historicalEvolution": "A transparent combination of close one's eyes and pray (from Old French preier, from Latin precari, to ask earnestly); used both literally and loosely for hoping when helpless."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪl kloʊz maɪ aɪz ənd preɪ/",
-          "fastIpa": "/aɪl kloʊz maɪ aɪz n preɪ/",
-          "carefulSpeakerGuide": "I'LL CLOSE my EYES / and PRAY",
+          "slowIpa": "/aɪl ˈkloʊz maɪ ˈaɪz ænd ˈpreɪ/",
+          "fastIpa": "/aɪl ˈkloʊz maɪˈjaɪzən ˈpreɪ/",
+          "carefulSpeakerGuide": "i'll CLOSE my EYES / and PRAY",
           "fastSpeechFeatures": [
-            "“And” reduces to /n/ between the two actions — the plan is one breath, one gesture."
+            "\"my eyes\": a [j] glide links the two vowels, [maɪˈjaɪz].",
+            "\"eyes and\": \"and\" weakens to [ən] and links, [ˈaɪzən].",
+            "\"I'll\": one quick syllable, sometimes close to [al]."
           ],
-          "intonationAndChunking": "I'LL CLOSE my EYES and PRAY ↘ — the fall lands on “pray,” the plan’s destination.",
-          "keyDifference": "Careful delivery separates the two actions; fluent delivery chains them with a reduced “and,” because they are a single act of surrender."
+          "intonationAndChunking": "I'll close my EYES ↗ / and PRAY. ↘ — a slight rise keeps the first action open, then a final fall on PRAY.",
+          "keyDifference": "Careful speech separates \"my\" and \"eyes\" and says \"and\" fully; fluent speech glides \"my-yeyes\" together and reduces \"and\" to [ən]."
         },
-        "naturalSpeechIpa": "/aɪl kloʊz maɪ aɪz n preɪ/",
         "grammar": {
-          "structure": "A declarative clause: subject (I) + ’ll + two coordinated verb phrases (close my eyes / pray) sharing the modal.",
+          "structure": "Main clause: subject \"I\" + contracted \"will\" + two coordinated bare-infinitive phrases, \"close my eyes\" and \"pray\".",
           "points": [
             {
-              "label": "Shared modal across and",
-              "excerpt": "I'll close my eyes and pray",
-              "explanation": "The second verb phrase drops the repeated “I’ll”: one decision governs both actions. The caption split falls exactly at the coordination seam."
+              "label": "Will for a spontaneous decision",
+              "excerpt": "I'll",
+              "explanation": "\"Will\" announces a decision made right now; \"I'm going to\" would suggest a plan already formed before speaking."
+            },
+            {
+              "label": "Coordinated verb phrases",
+              "excerpt": "close my eyes and pray",
+              "explanation": "Both verbs share \"I'll\", so \"will\" isn't repeated; \"and\" links two actions done together."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, dark airplane cabin at night, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a passenger holding a phone in one hand prepares to close her eyes and pray as the storm flashes outside."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young Asian woman in an airplane seat at night, eyes squeezed shut and hands clasped under her chin, the dark cabin lit by a flash of lightning through the window; dim light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪl ˈkloʊz maɪˈjaɪzən ˈpreɪ/"
       }
     },
     {
       "id": "11",
       "text": "I'm not religious, but here I am…",
       "speaker": "Betty",
-      "ipa": "/aɪm nɑt rɪˈlɪdʒəs bət hir aɪ æm/",
+      "ipa": "/aɪm ˈnɑʔ rɪˈlɪdʒəs bət ˈhɪraɪ ˈæm/",
       "image": "rednote/betty-ep74/11.webp",
       "sourcePanels": [
         31,
@@ -763,75 +780,83 @@
       ],
       "focus": "religious",
       "analysis": {
-        "translation": "我不信教，但我现在（也开始祈祷了）……（视频在此中断）",
+        "translation": "我又不信教，可现在却……",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — as far as it goes: “I’m not religious, but here I am…” is the start of the classic confession — the non-believer caught praying — but the video ends at 15.2 seconds inside this very sentence (the final caption state is just “I am”), so the punchline never arrives on screen. The card keeps the fragment, marked unfinished, with the image from the final panel.",
+          "status": "shared",
+          "explanation": "Yes — natural, conversational English in America and elsewhere; \"..., but here I am\" is a common way to admit you're doing something that contradicts what you just said.",
           "evidence": [
-            "The caption drips the sentence out in four states (“I’m not” / “religious” / “but here” / “I am”) and the video cuts off — the truncation is in the source.",
-            "“I’m not religious, but…” is a recognizable American confession opener in moments of fear."
+            "\"here I am\" after a contrasting clause means \"yet this is the situation I'm in\", pointing at the irony.",
+            "\"religious\" is the usual word for someone who practices a faith; \"I'm not religious\" is a common, neutral self-description.",
+            "Trailing off leaves the obvious ending (praying anyway) unsaid."
           ]
         },
         "terms": [
           {
             "term": "religious",
-            "chinese": "信教的；有宗教信仰的",
+            "chinese": "信教的",
             "ipa": "/rɪˈlɪdʒəs/",
-            "originalMeaning": "Believing in and practicing a religion. In American self-description “I’m not religious” is a common identity statement — which is what makes the “but” funny: the turbulence is amending her identity in real time.",
+            "originalMeaning": "Believing in and practicing a religion; here, she admits she has no faith.",
             "synonyms": [
-              "devout (strongly religious)",
-              "a believer"
+              "devout",
+              "observant",
+              "churchgoing"
             ],
             "antonyms": [
-              "an atheist",
-              "not religious"
+              "nonreligious",
+              "secular"
             ],
             "examples": [
-              "I’m not religious, but I prayed the whole flight.",
-              "She’s religious — she goes to church every week."
+              "My grandparents are very religious and go to church every Sunday.",
+              "He's not religious, but he loves the music at Christmas services."
             ],
-            "historicalEvolution": "From Latin religiosus, bound by religious obligation (religio) — the word has carried the weight of binding commitment since Rome."
+            "historicalEvolution": "From Old French religieus, from Latin religiosus; it first referred to people bound by monastic vows, then broadened to mean devout or pious in general."
           },
           {
             "term": "here I am",
-            "chinese": "我现在（就这样）了；我在这儿（开始……）",
-            "ipa": "/hir aɪ æm/",
-            "originalMeaning": "A presentational phrase: behold me, in this state. After “but,” it introduces the contradictory evidence — here I am, praying — with the conclusion left for the listener. The video cuts before the participle (“praying”) that would complete it.",
+            "chinese": "可我现在却……",
+            "ipa": "/ˈhɪr aɪ ˈæm/",
+            "originalMeaning": "Used to point out the ironic situation you find yourself in, usually after saying you'd never do it; here, she is praying despite having no faith. Literally, an announcement of your presence.",
             "synonyms": [
-              "this is me (the modern casual twin)"
+              "and yet here I am",
+              "look at me now"
             ],
-            "antonyms": [
-              "there I was (the past-tense narrative version)"
-            ],
+            "antonyms": [],
             "examples": [
-              "I swore I’d never fly budget again, but here I am.",
-              "Here I am, apologizing again."
+              "I swore I'd never move back to my hometown, and here I am.",
+              "I said I'd only watch one episode, but here I am at two in the morning."
             ],
-            "historicalEvolution": "An old presentational formula (compare biblical “here am I”) worn into a modern confession frame: identity claimed, evidence displayed."
+            "historicalEvolution": "From the literal announcement \"Here I am!\"; the ironic use after a contrasting clause is a long-standing conversational pattern of uncertain first date."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm nɑt rɪˈlɪdʒəs bət hir aɪ æm/",
-          "fastIpa": "/aɪm nɑt rɪˈlɪdʒəs bət hir aɪ æm/",
-          "carefulSpeakerGuide": "I'M NOT re-LI-gious / but HERE I AM",
+          "slowIpa": "/aɪm ˈnɑt rɪˈlɪdʒəs bʌt ˈhɪr aɪ ˈæm/",
+          "fastIpa": "/aɪm ˈnɑʔ rɪˈlɪdʒəs bət ˈhɪraɪ ˈæm/",
+          "carefulSpeakerGuide": "i'm NOT re-LI-gious, / but HERE i am",
           "fastSpeechFeatures": [
-            "The sentence is cut off by the end of the video — the fluent form never completes."
+            "\"not religious\": the /t/ is glottalized before /r/, [ˈnɑʔ rɪˈlɪdʒəs].",
+            "\"but\": weak form [bət].",
+            "\"here I am\": linked, with the /r/ running into \"I\", [ˈhɪraɪ ˈæm]."
           ],
-          "intonationAndChunking": "I'M NOT re-LI-gious ↘ / but HERE I AM — the contrast is set up and the recording ends before the payoff.",
-          "keyDifference": "The careful form is all that survives; the truncation is a property of the source video, preserved rather than repaired."
+          "intonationAndChunking": "I'm NOT reLIgious, ↗ / but HERE I am… → — contrastive stress on NOT, then a level, trailing tone on the second group as she breaks off; the focus is the contrast itself.",
+          "keyDifference": "Careful speech releases the /t/ in \"not\" and says \"but\" fully; fluent speech glottalizes the /t/, weakens \"but\" to [bət], and links \"here I\"."
         },
-        "naturalSpeechIpa": "/aɪm nɑt rɪˈlɪdʒəs bət hir aɪ æm/",
         "grammar": {
-          "structure": "A truncated compound sentence: negative declarative (I’m not religious) + contrastive coordinator (but) + presentational fragment (here I am…), whose completing participle phrase was cut off by the end of the video.",
+          "structure": "Main clause \"I'm not religious\" + contrastive \"but\" + clause \"here I am\" with the locative adverb fronted; the sentence trails off.",
           "points": [
             {
-              "label": "Truncated contrast",
+              "label": "Contrastive coordination",
               "excerpt": "but here I am",
-              "explanation": "“But” promises the contradiction and “here I am” begins presenting it; the expected completion (“praying”) is lost to the cutoff. The card preserves the break with an ellipsis — the same honesty rule as EP.70’s “I am calling…”"
+              "explanation": "\"But\" sets up the contradiction between her lack of faith and what she's doing; the second clause implies the action instead of naming it."
+            },
+            {
+              "label": "Fronted adverb",
+              "excerpt": "here I am",
+              "explanation": "With a pronoun subject, fronted \"here\" keeps normal subject–verb order (\"here I am\"); with a noun subject the verb comes first (\"Here comes the bus\")."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, dark airplane cabin at night with lightning at the window, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a passenger in a shaking cabin begins to fold her hands, caught between her beliefs and the storm."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young Asian woman in an airplane window seat at night, eyes closed and palms pressed together in an awkward, self-conscious prayer, a faint wry grimace on her face, storm clouds outside the window; dim cabin light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪm ˈnɑʔ rɪˈlɪdʒəs bət ˈhɪraɪ ˈæm/"
       }
     }
   ]

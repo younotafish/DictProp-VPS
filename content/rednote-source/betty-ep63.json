@@ -13,254 +13,264 @@
       "id": "01",
       "text": "Oh, solid metal, right on the bridge.",
       "speaker": "Betty",
-      "ipa": "/oʊ ˈsɑlɪd ˈmɛɾəl raɪt ɑn ðə brɪdʒ/",
+      "ipa": "/oʊ ˈsɑlɪd ˈmɛɾl̩ ˈraɪɾ ɑn ðə ˈbrɪdʒ/",
       "image": "rednote/betty-ep63/01.webp",
       "sourcePanels": [
         3
       ],
       "focus": "bridge",
       "analysis": {
-        "translation": "哦，实心金属，正砸在鼻梁上。",
+        "translation": "哎哟，实心金属，正砸鼻梁上。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a pained inventory of the impact in natural American fragments: the material (solid metal), then the landing spot (right on the bridge — the bridge of the nose). “Right on” is the standard American precision marker for an exact landing point. She is not building sentences because she is busy holding her face.",
+          "status": "shared",
+          "explanation": "Yes — natural as pained, clipped speech right after an impact; out of the moment, Americans would usually say \"right on the bridge of my nose,\" since \"the bridge\" alone relies on her touching her nose.",
           "evidence": [
-            "“Right on + place” is the fixed American frame for an exact impact or location (“right on the nose,” “right on time”).",
-            "“Bridge” alone, said while holding a face, defaults to the bridge of the nose."
+            "Verbless fragments (\"solid metal,\" \"right on the bridge\") are normal in a sudden reaction.",
+            "\"right on\" means \"exactly on,\" the usual way to stress a direct hit.",
+            "\"the bridge\" for the bridge of the nose is clear only with the gesture; the full phrase is \"the bridge of my nose.\""
           ]
         },
         "terms": [
           {
-            "term": "bridge (of the nose)",
+            "term": "bridge of the nose",
             "chinese": "鼻梁",
-            "ipa": "/brɪdʒ/",
-            "originalMeaning": "The upper, bony ridge of the nose between the eyes — where glasses rest and where a dropped phone does maximum damage. The full form is “the bridge of the nose”; in context, “the bridge” is enough.",
+            "ipa": "/ˈbrɪdʒ əv ðə ˈnoʊz/",
+            "originalMeaning": "The hard upper part of the nose between the eyes; here, where the phone landed. In speech it can be shortened to \"the bridge\" when context makes it clear.",
             "synonyms": [
-              "nose bridge",
-              "nasal bridge (medical)"
+              "nose bridge"
             ],
-            "antonyms": [
-              "tip of the nose",
-              "nostril"
-            ],
+            "antonyms": [],
             "examples": [
-              "The punch landed right on the bridge of his nose.",
-              "Her glasses keep sliding down the bridge of her nose."
+              "My glasses leave red marks on the bridge of my nose.",
+              "He pinched the bridge of his nose and sighed."
             ],
-            "historicalEvolution": "Old English brycg, a structure spanning a gap — the nose sense is the same metaphor: the ridge that spans the face like a bridge over a river."
+            "historicalEvolution": "\"Bridge\" (Old English \"brycg\") was extended to the nose by the 15th–16th centuries because it spans between the eyes like a bridge."
           },
           {
             "term": "solid metal",
             "chinese": "实心金属",
-            "ipa": "/ˈsɑlɪd ˈmɛtəl/",
-            "originalMeaning": "Metal that is solid all the way through — heavy, unyielding. In her complaint it explains the pain: the phone is not light plastic but a dense slab. “Solid” here means “through and through,” as in “solid oak.”",
+            "ipa": "/ˈsɑlɪd ˈmɛtl̩/",
+            "originalMeaning": "Made entirely of metal, not hollow or plastic; here, why the phone hurt so much.",
             "synonyms": [
-              "solid",
-              "all-metal"
+              "all-metal",
+              "heavy metal"
             ],
             "antonyms": [
               "hollow",
               "plastic"
             ],
             "examples": [
-              "The old tools were solid metal, not coated plastic.",
-              "It’s a solid metal frame — no wonder it hurt."
+              "The handles are solid metal, so this pan will last forever.",
+              "That old phone case was solid metal and weighed a ton."
             ],
-            "historicalEvolution": "“Solid” from Latin solidus, “whole, firm”; the “all the way through” sense has been the everyday one for centuries."
+            "historicalEvolution": "\"Solid\" from Latin \"solidus\" (firm, whole) via French; the sense \"not hollow, the same material throughout\" is recorded from the 16th century."
+          },
+          {
+            "term": "right on",
+            "chinese": "正好在……上",
+            "ipa": "/ˈraɪt ɑn/",
+            "originalMeaning": "\"Right\" + a preposition means exactly at that spot; here it stresses the phone hit squarely on her nose. (Different from the slang \"Right on!\" meaning \"great.\")",
+            "synonyms": [
+              "squarely on",
+              "directly on",
+              "smack on"
+            ],
+            "antonyms": [
+              "just missed",
+              "off to the side"
+            ],
+            "examples": [
+              "The ball hit him right on the knee.",
+              "The restaurant is right on the corner."
+            ],
+            "historicalEvolution": "\"Right\" as an adverb meaning \"exactly, directly\" goes back to Old English; it combines freely with prepositions (right on, right in, right behind)."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊ ˈsɑlɪd ˈmɛtəl raɪt ɑn ðə brɪdʒ/",
-          "fastIpa": "/oʊ ˈsɑlɪd ˈmɛɾəl raɪt ɑn ðə brɪdʒ/",
+          "slowIpa": "/oʊ ˈsɑlɪd ˈmɛtl̩ ˈraɪt ɑn ðə ˈbrɪdʒ/",
+          "fastIpa": "/oʊ ˈsɑlɪd ˈmɛɾl̩ ˈraɪɾ ɑn ðə ˈbrɪdʒ/",
           "carefulSpeakerGuide": "OH / SOL-id MET-al / RIGHT on the BRIDGE",
           "fastSpeechFeatures": [
-            "“Metal” flaps in the fluent run: /ˈmɛɾəl/.",
-            "The phrase is delivered in two pained chunks with a wince between them."
+            "\"metal\": /t/ flaps before syllabic /l̩/, sounding like \"medal.\"",
+            "\"right on\": /t/ flaps between vowels, \"rye-don.\"",
+            "\"solid\": General American /ɑ/, \"SAH-lid.\""
           ],
-          "intonationAndChunking": "OH ↘ / SOL-id MET-al ↗ / RIGHT on the BRIDGE ↘ — the focus lands on “bridge,” the exact point of impact.",
-          "keyDifference": "Careful delivery keeps a crisp /t/ in “metal” and even spacing; fluent delivery flaps “metal” and rushes to the impact point."
+          "intonationAndChunking": "OH ↘ / SOLid METal ↘ / RIGHT on the BRIDGE ↘ — three short pained groups; the last focus is \"bridge.\"",
+          "keyDifference": "Carefully \"metal\" and \"right on\" have clear /t/s; fluent American speech flaps both, so \"metal\" sounds like \"medal\" and \"right on\" like \"rye-don.\""
         },
-        "naturalSpeechIpa": "/oʊ ˈsɑlɪd ˈmɛɾəl raɪt ɑn ðə brɪdʒ/",
         "grammar": {
-          "structure": "An exclamatory fragment chain: interjection (Oh) + noun phrase (solid metal) + prepositional phrase of exact location (right on the bridge). The verb (“hit me”) is omitted — the impact is understood.",
+          "structure": "Interjection (Oh) + verbless noun phrase (solid metal) + verbless prepositional phrase (right on the bridge).",
           "points": [
             {
-              "label": "Right on + location",
-              "excerpt": "right on the bridge",
-              "explanation": "“Right” before a preposition is a precision intensifier: not near the bridge, not on my face generally — exactly on the bridge. The same “right” appears in “right on time” and “right in the middle.”"
+              "label": "Verbless fragments",
+              "excerpt": "solid metal, right on the bridge",
+              "explanation": "In a sudden reaction speakers drop subject and verb (\"It's solid metal, and it hit me right on the bridge\"); the fragments carry only the key information."
+            },
+            {
+              "label": "Intensifying adverb before a preposition",
+              "excerpt": "right on",
+              "explanation": "\"Right\" sharpens the location to \"exactly on\"; without it, \"on the bridge\" would sound neutral."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, dim bedroom evening light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman lying in bed clutching her nose with both hands, a smartphone lying beside her pillow, mid-wince after it fell on her face."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a young woman lying on her back in bed, wincing and pressing a hand to the bridge of her nose, a heavy metal-framed smartphone resting on the pillow beside her face, soft warm bedside lamp light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊ ˈsɑlɪd ˈmɛɾl̩ ˈraɪɾ ɑn ðə ˈbrɪdʒ/"
       }
     },
     {
       "id": "02",
       "text": "I was just trying to relax.",
       "speaker": "Betty",
-      "ipa": "/aɪ wəz dʒəs ˈtraɪɪŋ tə rɪˈlæks/",
+      "ipa": "/aɪ wəz ˈdʒʌs ˈtraɪɪn tə rəˈlæks/",
       "image": "rednote/betty-ep63/02.webp",
       "sourcePanels": [
         5
       ],
       "focus": "trying to relax",
       "analysis": {
-        "translation": "我只是想放松一下而已。",
+        "translation": "我就是想放松一下而已。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the standard American plea of thwarted innocence: “I was just trying to…” frames the speaker as harmless and the outcome as unfair. The past progressive (“was trying”) is doing the work — it shows an innocent activity in progress when the accident interrupted it.",
+          "status": "shared",
+          "explanation": "Yes — natural in American and other English; \"I was just trying to...\" is the standard complaint that an innocent activity went wrong.",
           "evidence": [
-            "“I was just trying to + verb” is the fixed American excuse frame after a mishap.",
-            "“Relax” is the default verb for unwinding in bed with a phone — no more formal word fits the scene."
+            "\"was just trying to\" combines the past progressive (an activity in progress when something happened) with \"just\" (only).",
+            "The pattern defends oneself: \"I was only doing something harmless.\""
           ]
         },
         "terms": [
           {
-            "term": "relax",
-            "chinese": "放松；休息",
-            "ipa": "/rɪˈlæks/",
-            "originalMeaning": "To unwind — to let go of tension and effort. Here it is the activity the accident interrupted: lying in bed scrolling was her relaxation, which is what makes the face-smash funnier and sadder.",
+            "term": "I was just trying to...",
+            "chinese": "我只不过是想……",
+            "ipa": "/aɪ wəz ˈdʒʌst ˈtraɪɪŋ tu/",
+            "originalMeaning": "A complaint or defense meaning \"I was only doing something harmless when it went wrong\"; here she only wanted to relax with her phone.",
             "synonyms": [
-              "unwind",
-              "chill",
-              "take it easy"
+              "All I wanted was to...",
+              "I only wanted to..."
             ],
-            "antonyms": [
-              "stress",
-              "tense up",
-              "work"
-            ],
+            "antonyms": [],
             "examples": [
-              "I just want to relax this weekend.",
-              "Relax your shoulders — you’re holding all your tension there."
+              "I was just trying to help, and now everyone's mad at me.",
+              "I was just trying to park when someone honked at me."
             ],
-            "historicalEvolution": "From Latin relaxare, “to loosen again” (re- + laxus, loose) — relaxation is pictured as an un-tightening."
-          },
-          {
-            "term": "just trying to",
-            "chinese": "只是想……而已",
-            "ipa": "/dʒʌst ˈtraɪɪŋ tu/",
-            "originalMeaning": "A minimizing frame: “just” shrinks the ambition (“nothing grand”), and “trying to” marks an attempt, not an achievement. Together they plead: my goal was small and innocent, so the disaster is disproportionate.",
-            "synonyms": [
-              "only trying to",
-              "just wanted to"
-            ],
-            "antonyms": [
-              "determined to",
-              "set out to"
-            ],
-            "examples": [
-              "I was just trying to help, and the shelf collapsed.",
-              "He was just trying to relax when the neighbors started drilling."
-            ],
-            "historicalEvolution": "“Try” entered English from Old French trier, “to sift, to attempt”; the excuse frame pairing it with “just” is a modern conversational staple."
+            "historicalEvolution": "Built from ordinary words; \"just\" meaning \"only\" is recorded from the 17th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ wʌz dʒʌst ˈtraɪɪŋ tu rɪˈlæks/",
-          "fastIpa": "/aɪ wəz dʒəs ˈtraɪɪŋ tə rɪˈlæks/",
-          "carefulSpeakerGuide": "I was JUST / TRY-ing to re-LAX",
+          "slowIpa": "/aɪ wʌz ˈdʒʌst ˈtraɪɪŋ tu rɪˈlæks/",
+          "fastIpa": "/aɪ wəz ˈdʒʌs ˈtraɪɪn tə rəˈlæks/",
+          "carefulSpeakerGuide": "i was JUST TRY-ing to re-LAX",
           "fastSpeechFeatures": [
-            "“Was” and “just” both reduce in the fluent run: /wəz dʒəs/.",
-            "“To” before “relax” shrinks to /tə/, chaining “trying” straight into the verb."
+            "\"was\": weak form /wəz/.",
+            "\"just trying\": the /t/ of \"just\" drops before /tr/.",
+            "\"trying to\": -ing becomes [ɪn] and \"to\" weakens to /tə/; very casual speech gives \"tryna.\"",
+            "\"relax\": first syllable reduced to /rə/."
           ],
-          "intonationAndChunking": "I was JUST TRY-ing to re-LAX ↘ — a plaintive fall; the focus is “relax,” the innocent goal.",
-          "keyDifference": "Careful delivery gives “was just trying to” four full words; fluent delivery compresses them to a murmur and lets “relax” stand alone as the point."
+          "intonationAndChunking": "I was JUST trying to reLAX ↘ — one group; stress on \"just\" and a falling, self-pitying focus on \"relax.\"",
+          "keyDifference": "Careful speech gives \"was,\" \"to,\" and \"re-\" full vowels; fluently they all reduce, so the line becomes \"I wuz jus tryin' tuh ruh-LAX.\""
         },
-        "naturalSpeechIpa": "/aɪ wəz dʒəs ˈtraɪɪŋ tə rɪˈlæks/",
         "grammar": {
-          "structure": "A declarative clause in the past progressive: subject (I) + was + just (adverb) + trying + to-infinitive (to relax).",
+          "structure": "Main clause: subject (I) + past progressive (was ... trying) with adverb (just) + to-infinitive complement (to relax).",
           "points": [
             {
               "label": "Past progressive for an interrupted activity",
-              "excerpt": "was just trying to relax",
-              "explanation": "The past progressive paints the activity as in progress at the moment of the accident — the classic setup for “…when X happened.” The progressive, not the simple past, is what makes the interruption feel unfair."
+              "excerpt": "was just trying",
+              "explanation": "The past progressive describes what she was in the middle of when the phone fell; the simple past \"I just tried\" would make it a single completed attempt."
+            },
+            {
+              "label": "try + to-infinitive",
+              "excerpt": "trying to relax",
+              "explanation": "\"Try to\" + verb means attempting a goal; \"try relaxing\" would instead suggest testing a method."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, dim bedroom evening light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman lies in bed still holding her face with one hand, phone in the other, looking aggrieved at the camera as if explaining she only wanted to relax."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman sitting up in bed in pajamas, holding a smartphone in one hand and rubbing her sore nose with the other, cozy pillows and blanket around her, warm evening lamp light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ wəz ˈdʒʌs ˈtraɪɪn tə rəˈlæks/"
       }
     },
     {
       "id": "03",
       "text": "Why does the universe hate me?",
       "speaker": "Betty",
-      "ipa": "/waɪ dəz ðə ˈjunəˌvɜrs heɪt mi/",
+      "ipa": "/ˈwaɪ dəz ðə ˈjunəˌvɝs ˈheɪt̚ mi/",
       "image": "rednote/betty-ep63/03.webp",
       "sourcePanels": [
         6
       ],
       "focus": "the universe",
       "analysis": {
-        "translation": "宇宙为什么这么针对我？",
+        "translation": "老天为什么这么跟我过不去？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — “Why does the universe hate me?” is a stock American comic complaint: bad luck is personified as a cosmos with a personal grudge. It is hyperbole by design — nobody believes it literally — and the caption’s missing question mark and lowercase start are just the creator’s caption style.",
+          "status": "shared",
+          "explanation": "Yes — a common, humorous complaint in American and other English; \"the universe\" stands in for fate or bad luck.",
           "evidence": [
-            "“The universe hates me / is out to get me” is a fixed hyperbolic complaint in American speech.",
-            "Personifying “the universe” as an agent who can hate is the standard joke mechanism for a run of bad luck."
+            "\"Why does the universe hate me?\" is a popular jokey line for small misfortunes, often heard and posted in American speech.",
+            "\"the universe\" is used informally for fate, as in \"the universe is telling me something.\"",
+            "The exaggeration is intentional and self-mocking."
           ]
         },
         "terms": [
           {
             "term": "the universe",
-            "chinese": "宇宙；这里指「老天、命运」",
-            "ipa": "/ðə ˈjunəˌvɜrs/",
-            "originalMeaning": "Everything that exists — drafted here into the role of a personal enemy. In complaints, “the universe” is fate wearing a lab coat: impersonal forces experienced as deliberate targeting.",
+            "chinese": "老天；命运",
+            "ipa": "/ðə ˈjunəˌvɝs/",
+            "originalMeaning": "Informally, fate or the world in general, treated as if it had intentions; here it is blamed, jokingly, for her bad luck.",
             "synonyms": [
-              "the cosmos",
-              "fate (the older word for the role)"
+              "fate",
+              "the world",
+              "life"
             ],
-            "antonyms": [
-              "luck (neutral, no grudge implied)"
-            ],
+            "antonyms": [],
             "examples": [
-              "Why does the universe hate me today?",
-              "The universe has a sense of humor — the one day I wear white, it rains."
+              "I missed three buses in a row — the universe is clearly against me today.",
+              "Maybe the universe is telling you to take a break."
             ],
-            "historicalEvolution": "From Latin universum, “the whole (turned into one)”; the personified complaint use is modern, riding on the word’s scale for comic effect."
+            "historicalEvolution": "From Latin \"universum\" (the whole world); the casual personification \"the universe\" as fate became popular in late 20th-century American speech, partly through self-help language."
           },
           {
-            "term": "hate me",
-            "chinese": "恨我；针对我",
-            "ipa": "/heɪt mi/",
-            "originalMeaning": "In this hyperbole, “hate” is not real hatred — it is the feeling that events are personally aimed. American complaints routinely upgrade misfortune to malice: the traffic, the weather, and the printer all “hate” the speaker.",
+            "term": "hate (someone)",
+            "chinese": "跟……过不去；讨厌",
+            "ipa": "/ˈheɪt/",
+            "originalMeaning": "To feel strong dislike for someone; used hyperbolically for bad luck that seems aimed at you.",
             "synonyms": [
-              "have it in for me",
-              "be out to get me"
+              "have it in for",
+              "be against"
             ],
             "antonyms": [
-              "be on my side"
+              "love",
+              "favor",
+              "smile on"
             ],
             "examples": [
-              "My computer hates me — it crashed before I saved.",
-              "Every red light in this city hates me."
+              "My printer hates me — it jams every time I'm in a hurry.",
+              "The weather really hates us this weekend."
             ],
-            "historicalEvolution": "Old English hatian, “to hate, to treat as an enemy” — the complaint use keeps the enemy frame and drops the literal emotion."
+            "historicalEvolution": "Old English \"hatian\"; the playful use of \"X hates me\" for objects and luck is modern colloquial English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/waɪ dʒʌz ðə ˈjunəˌvɜrs heɪt mi/",
-          "fastIpa": "/waɪ dəz ðə ˈjunəˌvɜrs heɪt mi/",
-          "carefulSpeakerGuide": "WHY does / the U-ni-verse HATE me",
+          "slowIpa": "/ˈwaɪ dʌz ðə ˈjunəˌvɝs ˈheɪt mi/",
+          "fastIpa": "/ˈwaɪ dəz ðə ˈjunəˌvɝs ˈheɪt̚ mi/",
+          "carefulSpeakerGuide": "WHY does the U-ni-verse HATE me?",
           "fastSpeechFeatures": [
-            "“Does” reduces to /dəz/ in the fluent run — the question word and “universe” carry the stress."
+            "\"does\": weak form /dəz/.",
+            "\"hate me\": /t/ unreleased before /m/.",
+            "\"universe\": rhotic /ɝ/, \"YOO-nuh-vurse.\""
           ],
-          "intonationAndChunking": "WHY does the U-ni-verse HATE me ↗↘ — a wailing rise-fall; the focus is the cosmic scale of “universe.”",
-          "keyDifference": "Careful delivery pronounces “does” fully; fluent delivery shrinks it and stretches “universe,” because the exaggeration is the joke."
+          "intonationAndChunking": "WHY does the UNiverse HATE me? ↘ — one group; a wh-question falls at the end, with focus on \"hate\" and secondary stress on \"why\" and \"universe.\"",
+          "keyDifference": "Careful speech says \"does\" fully; fluently it shrinks to /dəz/, and the complaint is carried by a long, whiny \"HATE.\""
         },
-        "naturalSpeechIpa": "/waɪ dəz ðə ˈjunəˌvɜrs heɪt mi/",
         "grammar": {
-          "structure": "A wh-question: Why + does (auxiliary) + the universe (subject) + hate (base verb) + me (object). The auxiliary carries the tense, so the main verb stays in base form.",
+          "structure": "Main clause: wh-question with \"do\"-support: wh-word (Why) + auxiliary (does) + subject (the universe) + verb (hate) + object (me).",
           "points": [
             {
-              "label": "Do-support in questions",
-              "excerpt": "Why does the universe hate",
-              "explanation": "English questions with a lexical verb need do-support: “does” carries present tense and third-person -s, which is why “hate” appears without its -s (“he hates” → “does he hate”)."
+              "label": "Wh-question with do-support",
+              "excerpt": "Why does the universe hate me?",
+              "explanation": "A present-simple question needs \"does\" before the subject, and the main verb returns to its base form \"hate\"; \"Why the universe hates me?\" is wrong as a question."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, dim bedroom evening light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman in bed throws her head back and addresses the ceiling in comic despair, phone in hand, as if demanding an answer from the cosmos."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman lying in bed staring up at the ceiling with an exasperated expression, arms flung out, a smartphone lying face-down on her chest, dim warm bedroom lamp light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwaɪ dəz ðə ˈjunəˌvɝs ˈheɪt̚ mi/"
       }
     },
     {
@@ -268,97 +278,101 @@
       "text": "Of course it survived.",
       "sourceText": "of course it's survived",
       "speaker": "Betty",
-      "ipa": "/əv kɔrs ɪt sərˈvaɪvd/",
+      "ipa": "/əv ˈkɔrs ɪt̚ sɚˈvaɪvd/",
       "image": "rednote/betty-ep63/04.webp",
       "sourcePanels": [
         7
       ],
       "focus": "survived",
       "analysis": {
-        "translation": "它当然完好无损了。",
+        "translation": "它当然毫发无损。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the corrected sentence is the natural American irony: the indestructible phone survives while her face does not. The burned-in caption reads “of course it’s survived,” which is ungrammatical — “it’s” (it is) cannot combine with the past participle “survived” like that; the natural forms are “it survived” (simple past, used here) or “it has survived.” The text corrects it to “Of course it survived.”",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; sarcastic \"Of course\" means \"naturally, just my luck.\" (Analyzed as spoken; the caption's \"it's survived\" would be a British-style present perfect.)",
           "evidence": [
-            "Caption error: “it’s survived” mixes the be-contraction with a participle — not a possible English form.",
-            "“Of course + the predictable bad outcome” is the standard ironic frame: the survival of the phone is presented as guaranteed."
+            "\"Of course\" here is sarcastic resignation, not agreement.",
+            "\"survived\" is used humorously for an object coming through undamaged.",
+            "Simple past \"it survived\" is the usual American choice for a just-completed event."
           ]
         },
         "terms": [
           {
-            "term": "survive",
-            "chinese": "幸存；完好无损地挺过来",
-            "ipa": "/sərˈvaɪv/",
-            "originalMeaning": "To come through something dangerous or damaging and still be intact. Said of the phone, it is bitter praise: the device endured the fall that her nose could not. The expected victim and the actual victim have swapped places.",
-            "synonyms": [
-              "make it through",
-              "come out unscathed"
-            ],
-            "antonyms": [
-              "break",
-              "be destroyed",
-              "die (of a device, informal)"
-            ],
-            "examples": [
-              "The phone survived a drop down the stairs.",
-              "Only two of the plants survived the winter."
-            ],
-            "historicalEvolution": "From Latin supervivere, “to live beyond” (super- + vivere, to live) — originally about outliving a person, later extended to events and objects."
-          },
-          {
-            "term": "of course",
-            "chinese": "当然（带认命/讽刺味）",
-            "ipa": "/əv kɔrs/",
-            "originalMeaning": "Literally “as everyone would expect.” In complaint contexts it turns sarcastic: of course the worst-fitting outcome is the one that happened. The tone, not the words, decides whether it is polite agreement or bitter irony.",
+            "term": "of course (sarcastic)",
+            "chinese": "果然；当然了",
+            "ipa": "/əv ˈkɔrs/",
+            "originalMeaning": "\"Naturally, as expected\"; said with irony it means \"of course things went the annoying way\" — here the phone is fine while she is hurt.",
             "synonyms": [
               "naturally",
-              "needless to say"
+              "figures",
+              "just my luck"
             ],
             "antonyms": [
               "surprisingly",
-              "against all odds"
+              "unexpectedly"
             ],
             "examples": [
-              "Of course the phone survived — it’s my face that broke.",
-              "The one day I forget an umbrella, of course it pours."
+              "Of course it starts raining the moment I wash my car.",
+              "I forgot my umbrella, and of course it poured."
             ],
-            "historicalEvolution": "From “of” + “course” in its old sense “the ordinary path of events” — what follows the usual course is what “of course” expects."
+            "historicalEvolution": "From \"of course\" meaning \"in the ordinary course of things\" (16th century); its sarcastic use for unwelcome but predictable outcomes is common modern speech."
+          },
+          {
+            "term": "survive",
+            "chinese": "幸存；完好无损",
+            "ipa": "/sɚˈvaɪv/",
+            "originalMeaning": "To continue to live or exist after danger; used of objects, it means coming through undamaged, as her phone did.",
+            "synonyms": [
+              "make it through",
+              "come through unscathed",
+              "hold up"
+            ],
+            "antonyms": [
+              "break",
+              "be destroyed"
+            ],
+            "examples": [
+              "Amazingly, the vase survived the move.",
+              "My laptop survived a full cup of coffee."
+            ],
+            "historicalEvolution": "From Latin \"supervivere\" (to live beyond) via Anglo-French; recorded in English from the 15th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/əv kɔrs ɪt sərˈvaɪvd/",
-          "fastIpa": "/əv kɔrs ɪt sərˈvaɪvd/",
+          "slowIpa": "/əv ˈkɔrs ɪt sɚˈvaɪvd/",
+          "fastIpa": "/əv ˈkɔrs ɪt̚ sɚˈvaɪvd/",
           "carefulSpeakerGuide": "of COURSE / it sur-VIVED",
           "fastSpeechFeatures": [
-            "The irony is delivered dry: flat pitch, no reduction tricks — deadpan is the mechanism."
+            "\"Of\": weak form /əv/.",
+            "\"it survived\": the /t/ of \"it\" is unreleased before /s/.",
+            "\"survived\": first syllable rhotic /sɚ/; final /vd/ voiced."
           ],
-          "intonationAndChunking": "of COURSE it sur-VIVED ↘ — an eye-roll in sentence form; the focus is “survived,” the bitter punchline.",
-          "keyDifference": "Careful and fluent delivery are nearly identical — the sentence is short, and its effect comes from the flat, resigned tone."
+          "intonationAndChunking": "Of COURSE ↘ / it surVIVED ↘ — two groups; a flat, sarcastic fall on \"course,\" and the focus on \"survived.\"",
+          "keyDifference": "Careful speech releases the /t/ of \"it\"; fluent speech holds it, and the sarcasm comes from a low, drawn-out \"of COURSE.\""
         },
-        "naturalSpeechIpa": "/əv kɔrs ɪt sərˈvaɪvd/",
         "grammar": {
-          "structure": "A declarative clause: parenthetical opener (Of course) + subject (it) + simple past verb (survived, used intransitively).",
+          "structure": "Sentence adverbial (Of course) + main clause: subject (it) + simple-past verb (survived).",
           "points": [
             {
-              "label": "Caption error: it’s survived",
-              "excerpt": "it survived",
-              "explanation": "The caption’s “it’s survived” is impossible English: “it’s” = it is, and “is survived” is not a form (survive has no such passive here). The corrected text uses the simple past “it survived”; “it has survived” would also be grammatical."
+              "label": "Sentence adverbial (stance)",
+              "excerpt": "Of course",
+              "explanation": "\"Of course\" comments on the whole clause, expressing that the outcome was predictable; its ironic tone comes from intonation, not grammar."
             },
             {
-              "label": "Intransitive survive",
+              "label": "Intransitive simple past",
               "excerpt": "it survived",
-              "explanation": "“Survive” works without an object when the threat is understood from context — the fall. Adding the threat (“survived the fall”) is possible but unnecessary here."
+              "explanation": "\"Survive\" needs no object here; the simple past reports the completed event (the fall), the normal American choice over \"it's survived.\""
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, dim bedroom evening light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman sits up in bed holding a perfectly intact smartphone, inspecting it with bitter admiration while rubbing her sore nose."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a woman in bed holding up a perfectly intact metal smartphone and inspecting it with an unimpressed expression, a red mark on the bridge of her nose, warm bedside lamp light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əv ˈkɔrs ɪt̚ sɚˈvaɪvd/"
       }
     },
     {
       "id": "05",
       "text": "It's basically a brick.",
       "speaker": "Betty",
-      "ipa": "/ɪts ˈbeɪsɪkli ə brɪk/",
+      "ipa": "/ɪts ˈbeɪsɪkliə ˈbrɪk/",
       "image": "rednote/betty-ep63/05.webp",
       "sourcePanels": [
         8,
@@ -366,225 +380,239 @@
       ],
       "focus": "basically",
       "analysis": {
-        "translation": "它基本上就是块砖头。",
+        "translation": "这玩意儿简直就是块砖头。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — calling a heavy, thick phone “a brick” is established American slang, and “basically” is the hedge that makes the exaggeration official: not literally a brick, but in every way that matters (weight, thickness, durability) it is one. The caption state spans two shots — sitting up, then lying flat — and is carded once, with the first shot as the image.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; \"basically\" is a casual hedge-intensifier, and calling a heavy, sturdy phone \"a brick\" is an established comparison.",
           "evidence": [
-            "“Brick” for an oversized, heavy phone is long-running American slang (it was used of early mobile phones and stuck).",
-            "“Basically” is the standard spoken hedge before a deliberate overstatement."
+            "\"basically a brick\" exaggerates with a hedge: \"for all practical purposes, a brick.\"",
+            "\"a brick\" for a heavy phone is a long-standing joke (older phones were nicknamed bricks).",
+            "\"It's basically...\" is a very common casual pattern in American speech."
           ]
         },
         "terms": [
           {
-            "term": "brick",
-            "chinese": "砖头；（俚语）又厚又沉的手机",
-            "ipa": "/brɪk/",
-            "originalMeaning": "A baked clay building block — and, by shape and weight, slang for a chunky phone. The comparison works three ways at once: heavy in the hand, thick in the pocket, and hard enough to hurt a face.",
+            "term": "basically",
+            "chinese": "简直就是；基本上",
+            "ipa": "/ˈbeɪsɪkli/",
+            "originalMeaning": "In casual speech, \"in essence, more or less\"; it introduces a blunt or exaggerated summary, here comparing the phone to a brick.",
             "synonyms": [
-              "a slab (similar slang)",
-              "a tank (for durability)"
+              "pretty much",
+              "practically",
+              "essentially"
             ],
             "antonyms": [
-              "a featherweight"
+              "technically",
+              "strictly speaking"
             ],
             "examples": [
-              "My old phone was a brick — my wrist got tired holding it.",
-              "These new laptops are thin; the old ones were bricks."
+              "The test was basically impossible.",
+              "We basically live at this coffee shop."
             ],
-            "historicalEvolution": "From Middle Dutch bricke, a broken piece or tile; the phone slang dates to the 1980s–90s, when early mobiles genuinely approached brick size."
+            "historicalEvolution": "From \"basic\" (19th century, from \"base\"); \"basically\" became a hugely frequent casual filler in late 20th-century speech."
           },
           {
-            "term": "basically",
-            "chinese": "基本上；说白了",
-            "ipa": "/ˈbeɪsɪkli/",
-            "originalMeaning": "A down-to-earth hedge: strip away the details and this is the truth of it. Before an exaggeration it works as a license — “basically a brick” claims the comparison is fair in essence even if not in fact.",
+            "term": "a brick",
+            "chinese": "砖头（形容又重又结实）",
+            "ipa": "/ə ˈbrɪk/",
+            "originalMeaning": "Literally a block of baked clay; figuratively something heavy, solid, and hard to break, here the phone.",
             "synonyms": [
-              "essentially",
-              "pretty much",
-              "in effect"
+              "a rock",
+              "a tank"
             ],
             "antonyms": [
-              "literally",
-              "technically"
+              "flimsy",
+              "fragile"
             ],
             "examples": [
-              "The plan is basically finished.",
-              "He’s basically family at this point."
+              "My first cell phone was a brick that barely fit in my pocket.",
+              "This old laptop is a brick, but it still works."
             ],
-            "historicalEvolution": "From “basic” (of the base) + -ally; the conversational hedge sense — “when you get down to it” — spread in the 20th century."
+            "historicalEvolution": "\"Brick\" comes from Middle Dutch or Old French; calling heavy electronics \"a brick\" was common from the 1980s mobile phones. (Separate tech slang: \"to brick\" a device means to make it unusable.)"
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪts ˈbeɪsɪkli ə brɪk/",
-          "fastIpa": "/ɪts ˈbeɪsɪkli ə brɪk/",
-          "carefulSpeakerGuide": "IT'S BA-sic-al-ly / a BRICK",
+          "slowIpa": "/ɪts ˈbeɪsɪkli ə ˈbrɪk/",
+          "fastIpa": "/ɪts ˈbeɪsɪkliə ˈbrɪk/",
+          "carefulSpeakerGuide": "it's BA-sic-ly a BRICK",
           "fastSpeechFeatures": [
-            "“Basically” is often compressed toward two syllables in fast speech (/ˈbeɪskli/), but the caption delivery keeps it deliberate for the verdict."
+            "\"basically\": said in three syllables, /ˈbeɪsɪkli/, the \"-al\" not pronounced.",
+            "\"basically a\": the final /i/ glides into the schwa.",
+            "\"brick\": final /k/ released crisply at the end."
           ],
-          "intonationAndChunking": "IT'S BA-sic-al-ly a BRICK ↘ — the fall lands on “brick,” the verdict word.",
-          "keyDifference": "Careful delivery spells out all four syllables of “basically”; fluent delivery may squeeze it, but “brick” always stays heavy and final."
+          "intonationAndChunking": "It's BASically a BRICK ↘ — one group; secondary stress on \"basically,\" the fall on \"brick,\" the focus.",
+          "keyDifference": "Careful speech may separate \"basically\" and \"a\"; fluently they run together, and the stress falls hard on \"BRICK.\""
         },
-        "naturalSpeechIpa": "/ɪts ˈbeɪsɪkli ə brɪk/",
         "grammar": {
-          "structure": "A declarative clause: subject (It) + contracted copula (’s) + adverb (basically) + noun-phrase complement (a brick).",
+          "structure": "Main clause: subject + contracted copula (It's) + stance adverb (basically) + noun phrase complement (a brick).",
           "points": [
             {
-              "label": "Adverb before the complement",
-              "excerpt": "basically a brick",
-              "explanation": "“Basically” modifies the whole identification, not the noun alone: the claim is “the phone counts as a brick,” hedged. Moving it (“It’s a brick, basically”) keeps the meaning but sounds more offhand."
+              "label": "Metaphorical noun complement",
+              "excerpt": "a brick",
+              "explanation": "The phone is called \"a brick\" directly (a metaphor), not \"like a brick\" (a simile); \"basically\" signals the exaggeration."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, dim bedroom evening light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman weighs a thick, heavy smartphone in one hand like a brick, eyebrows raised at its heft, sitting up in bed."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a woman's hand weighing a thick, heavy metal smartphone next to a red clay brick on a bedside table, her skeptical face softly blurred in the background, warm lamp light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪts ˈbeɪsɪkliə ˈbrɪk/"
       }
     },
     {
       "id": "06",
       "text": "I'm going back to carrier pigeons.",
       "speaker": "Betty",
-      "ipa": "/aɪm ˈɡoʊɪŋ bæk tə ˈkæriər ˈpɪdʒənz/",
+      "ipa": "/aɪm ˈɡoʊɪn ˈbæk tə ˈkɛriɚ ˈpɪdʒɪnz/",
       "image": "rednote/betty-ep63/06.webp",
       "sourcePanels": [
         11
       ],
       "focus": "carrier pigeons",
       "analysis": {
-        "translation": "我要改回用信鸽了。",
+        "translation": "我要回去用信鸽了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a joke of technological surrender in standard form: “I’m going back to X” announces a return to an older, simpler way after the modern one fails. Carrier pigeons — birds trained to carry messages home — are the comic extreme of low-tech. The video’s Chinese gloss 我要回信鸽了 is a compressed version of the same joke.",
+          "status": "shared",
+          "explanation": "Yes — natural and humorous in any variety; \"go back to\" plus an old-fashioned method is a common joking way to reject modern technology.",
           "evidence": [
-            "“I’m going back to + old technology” is a set American surrender joke (back to a flip phone, back to paper maps).",
-            "“Carrier pigeon” is the fixed term for a message-carrying homing pigeon."
+            "\"I'm going back to ...\" uses the present progressive for a decided plan.",
+            "\"carrier pigeons\" is the standard term for messenger pigeons.",
+            "The line is hyperbole: \"I'm going back to pen and paper\" is the more everyday version."
           ]
         },
         "terms": [
           {
-            "term": "carrier pigeon",
-            "chinese": "信鸽",
-            "ipa": "/ˈkæriər ˈpɪdʒɪn/",
-            "originalMeaning": "A homing pigeon trained to carry small messages back to its home loft — the pre-electric messaging network. Invoking it in 2026 is pure hyperbole: the slowest possible “upgrade” from a smartphone.",
+            "term": "go back to",
+            "chinese": "重新用回；回到",
+            "ipa": "/ˈɡoʊ ˈbæk tu/",
+            "originalMeaning": "To return to an earlier method, habit, or place; here she jokingly returns to an ancient way of sending messages.",
             "synonyms": [
-              "homing pigeon"
+              "return to",
+              "revert to"
             ],
             "antonyms": [
-              "smartphone (the thing being abandoned)"
+              "move on from",
+              "upgrade to"
             ],
             "examples": [
-              "Before radio, armies sent orders by carrier pigeon.",
-              "My Wi-Fi is so slow a carrier pigeon would be faster."
+              "I'm going back to paper books — screens hurt my eyes.",
+              "After the trip, we had to go back to our normal routine."
             ],
-            "historicalEvolution": "The birds were used from ancient Egypt and Rome through World War I; “carrier” names their job — carrying — not a species."
+            "historicalEvolution": "Built from \"go\" + \"back\"; recorded with the sense \"return to a former state or practice\" since Middle English."
           },
           {
-            "term": "going back to",
-            "chinese": "改回；退回（旧方式）",
-            "ipa": "/ˈɡoʊɪŋ bæk tu/",
-            "originalMeaning": "Returning to an earlier method or habit after the replacement disappoints. The progressive “I’m going back” presents the decision as already in motion — she pulls the blanket over her head as she says it.",
+            "term": "carrier pigeon",
+            "chinese": "信鸽",
+            "ipa": "/ˈkæriɚ ˈpɪdʒən/",
+            "originalMeaning": "A pigeon trained to carry messages home; used here as the ultimate symbol of pre-phone communication.",
             "synonyms": [
-              "switching back to",
-              "returning to"
+              "homing pigeon",
+              "messenger pigeon"
             ],
-            "antonyms": [
-              "upgrading to",
-              "moving on to"
-            ],
+            "antonyms": [],
             "examples": [
-              "The app update is awful — I’m going back to the old version.",
-              "After the smartwatch died, he went back to a wind-up watch."
+              "The Wi-Fi is so slow I might as well use a carrier pigeon.",
+              "During the war, carrier pigeons delivered messages across enemy lines."
             ],
-            "historicalEvolution": "“Go back” is one of the oldest phrasal patterns in English (Old English gan + bæc); the “revert to an older method” sense is a natural extension."
+            "historicalEvolution": "Pigeons were used for messages in ancient times; the English term \"carrier pigeon\" is recorded from the 17th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm ˈɡoʊɪŋ bæk tu ˈkæriər ˈpɪdʒənz/",
-          "fastIpa": "/aɪm ˈɡoʊɪŋ bæk tə ˈkæriər ˈpɪdʒənz/",
-          "carefulSpeakerGuide": "I'M GO-ing BACK / to CAR-ri-er PI-geons",
+          "slowIpa": "/aɪm ˈɡoʊɪŋ ˈbæk tu ˈkæriɚ ˈpɪdʒənz/",
+          "fastIpa": "/aɪm ˈɡoʊɪn ˈbæk tə ˈkɛriɚ ˈpɪdʒɪnz/",
+          "carefulSpeakerGuide": "i'm GO-ing BACK to CAR-ri-er PIG-eons",
           "fastSpeechFeatures": [
-            "“To” reduces to /tə/ in the fluent run; the comic weight sits on “carrier pigeons,” delivered in full."
+            "\"going\": -ing reduced to [ɪn], \"goin'.\"",
+            "\"back to\": /k/ unreleased before /t/, and \"to\" weakens to /tə/.",
+            "\"carrier\": many Americans merge /æ/ and /ɛ/ before /r/, \"KEH-ree-er.\""
           ],
-          "intonationAndChunking": "I'M GO-ing BACK to CAR-ri-er PI-geons ↘ — the fall lands on the absurd destination, “carrier pigeons.”",
-          "keyDifference": "Careful delivery keeps “going back to” distinct; fluent delivery shrinks “to” and lets the sentence glide into the punchline phrase."
+          "intonationAndChunking": "I'm going BACK to CARrier PIGeons ↘ — one group; stress on \"back,\" main focus on \"carrier pigeons,\" falling.",
+          "keyDifference": "Careful speech keeps \"going\" and \"to\" full; fluently they become \"goin'\" and \"tuh,\" and the deadpan punch lands on \"CARrier PIGeons.\""
         },
-        "naturalSpeechIpa": "/aɪm ˈɡoʊɪŋ bæk tə ˈkæriər ˈpɪdʒənz/",
         "grammar": {
-          "structure": "A declarative clause in the present progressive of intention: I’m going back (movement verb phrase) + to carrier pigeons (goal phrase).",
+          "structure": "Main clause: subject + contracted auxiliary (I'm) + present participle (going) + adverb (back) + prepositional phrase (to carrier pigeons).",
           "points": [
             {
-              "label": "Going back to + noun",
-              "excerpt": "going back to carrier pigeons",
-              "explanation": "“Go back to” takes a noun or an -ing form for the thing resumed (“go back to sleep,” “go back to using pigeons” in fuller form). The bare noun works here because the pigeons stand for the whole old system."
+              "label": "Present progressive for a decided plan",
+              "excerpt": "I'm going back",
+              "explanation": "The present progressive expresses a decision already made; here it is not \"be going to\" + verb, because \"to\" is a preposition followed by a noun."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, dim bedroom evening light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman pulls a blanket over her head in bed in mock surrender, phone cast aside on the pillow, giving up on technology."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman in pajamas at an open bedroom window releasing a gray carrier pigeon with a tiny rolled note on its leg, her smartphone tossed onto the bed behind her, soft morning daylight; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪm ˈɡoʊɪn ˈbæk tə ˈkɛriɚ ˈpɪdʒɪnz/"
       }
     },
     {
       "id": "07",
       "text": "Technology has gone too far.",
       "speaker": "Betty",
-      "ipa": "/tɛkˈnɑlədʒi əz ɡɔn tu fɑr/",
+      "ipa": "/tɛkˈnɑlədʒi əz ˈɡɔn ˈtu ˈfɑr/",
       "image": "rednote/betty-ep63/07.webp",
       "sourcePanels": [
         12
       ],
       "focus": "gone too far",
       "analysis": {
-        "translation": "科技已经走得太远了。",
+        "translation": "科技真是发展过头了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — “has gone too far” is the standard American verdict when a development crosses an acceptable line, usually said about social trends. Applying it to a phone falling on her face is the closing joke: a grand cultural pronouncement deployed for a bruised nose.",
+          "status": "shared",
+          "explanation": "Yes — natural in any variety; \"has gone too far\" is a standard phrase for something exceeding reasonable limits, used here humorously.",
           "evidence": [
-            "“Go too far” is the fixed idiom for exceeding a limit of acceptability.",
-            "The present perfect (“has gone”) presents the crossing as completed with present consequences — her face."
+            "\"gone too far\" is a fixed expression for crossing a reasonable limit.",
+            "The present perfect \"has gone\" presents the situation as reaching a current state.",
+            "\"Technology has gone too far\" is a common mock-serious complaint."
           ]
         },
         "terms": [
           {
             "term": "go too far",
-            "chinese": "走得太远；过头了",
-            "ipa": "/ɡoʊ tu fɑr/",
-            "originalMeaning": "To pass the point of what is acceptable or sensible. The metaphor is travel: there was a line, and the thing kept going past it. Said of technology, it is the classic complaint headline; said of a phone to the face, it is a punchline.",
+            "chinese": "太过分；过头了",
+            "ipa": "/ˈɡoʊ ˈtu ˈfɑr/",
+            "originalMeaning": "To do or become more than is acceptable or reasonable; here, mock outrage that phones have become dangerously solid.",
             "synonyms": [
               "cross the line",
-              "overdo it",
-              "go overboard"
+              "overstep",
+              "get out of hand"
             ],
             "antonyms": [
-              "not go far enough",
-              "play it safe"
+              "stay within limits",
+              "hold back"
             ],
             "examples": [
-              "The prank went too far and someone got hurt.",
-              "AI in homework — has technology gone too far?"
+              "The prank went too far when someone got hurt.",
+              "I think the new rules go too far."
             ],
-            "historicalEvolution": "The spatial metaphor (too + far) is ancient; the moral “crossed the limit” use was fixed by the 17th–18th centuries and is now a headline formula."
+            "historicalEvolution": "Literal \"go too far\" (travel past a point) is old; the figurative sense of exceeding acceptable limits is recorded from at least the 17th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/tɛkˈnɑlədʒi hæz ɡɔn tu fɑr/",
-          "fastIpa": "/tɛkˈnɑlədʒi əz ɡɔn tu fɑr/",
-          "carefulSpeakerGuide": "tech-NOL-o-gy / has GONE TOO FAR",
+          "slowIpa": "/tɛkˈnɑlədʒi hæz ˈɡɔn ˈtu ˈfɑr/",
+          "fastIpa": "/tɛkˈnɑlədʒi əz ˈɡɔn ˈtu ˈfɑr/",
+          "carefulSpeakerGuide": "tech-NOL-o-gy has GONE TOO FAR",
           "fastSpeechFeatures": [
-            "“Has” reduces to /əz/ and clings to “technology” in the fluent run."
+            "\"has\": weak form /əz/ after a vowel, sometimes contracted to \"technology's.\"",
+            "\"Technology\": stress on the second syllable, /tɛkˈnɑlədʒi/.",
+            "\"far\": rhotic /ɑr/."
           ],
-          "intonationAndChunking": "tech-NOL-o-gy has GONE TOO FAR ↘ — a mock-editorial fall; the focus is “too far,” the verdict.",
-          "keyDifference": "Careful delivery gives “has gone” full weight like a news anchor; fluent delivery shrinks “has” and speeds into the idiom, which is how the line is actually joked."
+          "intonationAndChunking": "TechNOLogy has GONE TOO FAR ↘ — one group; strong beats on \"too\" and \"far,\" falling on \"far.\"",
+          "keyDifference": "Carefully \"has\" is /hæz/; fluently it drops the /h/ (/əz/), and the line ends with three evenly stressed, mock-solemn beats."
         },
-        "naturalSpeechIpa": "/tɛkˈnɑlədʒi əz ɡɔn tu fɑr/",
         "grammar": {
-          "structure": "A declarative clause in the present perfect: subject (Technology) + has + gone (past participle) + degree phrase (too far).",
+          "structure": "Main clause: subject (Technology) + present perfect (has gone) + adverbial (too far).",
           "points": [
             {
-              "label": "Present perfect for a completed crossing",
+              "label": "Present perfect for a present result",
               "excerpt": "has gone too far",
-              "explanation": "The present perfect ties a past crossing to a present result: technology went too far, and the evidence is on her face now. The simple past (“went too far”) would report history; the perfect delivers a verdict."
+              "explanation": "The present perfect presents a process reaching its current state; \"went too far\" would sound like a single past incident."
+            },
+            {
+              "label": "Uncountable abstract noun as subject",
+              "excerpt": "Technology",
+              "explanation": "\"Technology\" in the general sense takes no article; \"The technology\" would refer to a specific system."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, dim bedroom evening light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman under a blanket in bed glares at her smartphone held at a distance, delivering a mock-serious verdict on technology itself."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman sitting in bed holding an ice pack to her nose while frowning at a sleek heavy smartphone held at arm's length, warm bedroom lamp light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/tɛkˈnɑlədʒi əz ˈɡɔn ˈtu ˈfɑr/"
       }
     }
   ]

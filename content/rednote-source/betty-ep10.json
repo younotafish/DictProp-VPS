@@ -13,7 +13,7 @@
       "id": "01",
       "text": "It's three a.m.",
       "speaker": "Betty",
-      "ipa": "/ɪts θri eɪ ˈɛm/",
+      "ipa": "/ɪts ˈθriˌjeɪˈɛm/",
       "image": "rednote/betty-ep10/01.webp",
       "sourcePanels": [
         2
@@ -22,144 +22,134 @@
       "analysis": {
         "translation": "凌晨三点了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American English. Americans tell time with \"It's\" plus the hour, and three a.m. needs no added \"in the morning\" — a.m. already says it. The 12-hour clock with a.m./p.m. remains the American default in speech.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; Americans say \"It's three a.m.\" or, a bit more conversationally, \"It's three in the morning.\"",
           "evidence": [
-            "\"It's three a.m.\" is the standard American time announcement; adding \"o'clock\" is impossible with a.m., a detail learners often miss",
-            "The situation-referring \"it\" for time is the only option in English",
-            "Stating the bare time as an episode opener mirrors how Americans narrate sleepless nights"
+            "\"It's\" + a time is the standard way to state the time, with \"it\" as an empty subject.",
+            "\"a.m.\" is used freely in American speech, especially for odd hours like 3 a.m., to stress how late or early it is.",
+            "Saying \"three a.m.\" rather than just \"three\" removes any doubt that it is the middle of the night."
           ]
         },
         "terms": [
           {
             "term": "a.m.",
-            "chinese": "上午，凌晨（午夜至正午）",
-            "ipa": "/eɪ ˈɛm/",
-            "originalMeaning": "Abbreviation of Latin ante meridiem, \"before midday\": the twelve hours from midnight to noon. Three a.m. is deep night. Its partner p.m. (post meridiem) covers noon to midnight; neither is ever combined with o'clock.",
+            "chinese": "上午；凌晨（午夜到中午）",
+            "ipa": "/ˌeɪˈɛm/",
+            "originalMeaning": "Used after a clock time to mean between midnight and noon; here it marks that it is the middle of the night.",
             "synonyms": [
-              "in the morning",
-              "before noon"
+              "in the morning"
             ],
             "antonyms": [
-              "p.m.",
-              "in the afternoon"
+              "p.m."
             ],
             "examples": [
-              "The flight lands at six a.m., so we need a taxi at four.",
-              "He didn't get home until two a.m."
+              "My flight leaves at 6 a.m., so I'm setting three alarms.",
+              "The store is open from 9 a.m. to 9 p.m. every day."
             ],
-            "historicalEvolution": "The a.m./p.m. system descends from the Roman division of the day at the sun's meridian crossing. English borrowed the Latin abbreviations wholesale, and the 12-hour convention remains dominant in the United States despite the military and medical use of the 24-hour clock."
+            "historicalEvolution": "An abbreviation of Latin ante meridiem, \"before midday\"; it has been used in English since the 17th century, and in speech is said as the two letters."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪts θri eɪ ˈɛm/",
-          "fastIpa": "/ɪts θri eɪ ˈɛm/",
-          "carefulSpeakerGuide": "It's THREE A.M.",
+          "slowIpa": "/ɪts ˈθri ˌeɪˈɛm/",
+          "fastIpa": "/ɪts ˈθriˌjeɪˈɛm/",
+          "carefulSpeakerGuide": "it's THREE / a-EM",
           "fastSpeechFeatures": [
-            "The two letters of \"a.m.\" are spoken as separate letter names, each with its own beat: [eɪ ˈɛm].",
-            "\"Three\" keeps its initial /θr/ cluster crisp even at speed."
+            "\"three a.m.\": a light [j] glide links the vowel of \"three\" to \"a\", giving \"THREE-yay-EM\".",
+            "\"three\": voiceless th [θ] + tapped-free American r, [θri].",
+            "\"a.m.\": stress falls on the second letter, [ˌeɪˈɛm]."
           ],
-          "intonationAndChunking": "It's three a.m. ↘. One flat, exhausted thought group; the fall on A.M. carries the dismay.",
-          "keyDifference": "Careful and fluent delivery are essentially identical — the sentence is four beats long and fully stressed."
+          "intonationAndChunking": "It's THREE a.M. ↘ — focus on \"three\", said with a tired, falling tone; \"a.m.\" carries the final pitch accent.",
+          "keyDifference": "Carefully, \"three\" and \"a.m.\" are separated; fluently, a [j] glide joins them and \"It's\" is barely a syllable."
         },
-        "naturalSpeechIpa": "/ɪts θri eɪ ˈɛm/",
         "grammar": {
-          "structure": "Copular clause with ambient subject: It + contracted 's + time expression \"three a.m.\" as complement.",
+          "structure": "Single main clause: empty subject \"It\" + linking verb \"'s\" + time expression \"three a.m.\".",
           "points": [
             {
-              "label": "Ambient it for time",
+              "label": "Empty \"it\" for time",
               "excerpt": "It's",
-              "explanation": "The subject it refers to nothing concrete; it is the dummy subject English requires for time, weather, and distance statements. No other pronoun can replace it."
-            },
-            {
-              "label": "Time expression as complement",
-              "excerpt": "three a.m.",
-              "explanation": "The bare hour plus a.m. completes the sentence. Adding o'clock after a.m. (\"three a.m. o'clock\") is ungrammatical, because o'clock belongs only to the plain hour."
+              "explanation": "English needs a subject even when nothing specific is meant, so \"it\" fills the slot when stating the time, the date or the weather; Chinese simply says the time."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a phone on a nightstand glowing with a late-night time display in a dark bedroom, a sleepless young woman lying awake beside it, medium shot, dim blue night light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman lying wide awake in bed in a dark bedroom, staring at the ceiling, her face lit by the faint glow of a bedside digital clock and moonlight through the blinds. Overhead medium shot, cool blue night lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪts ˈθriˌjeɪˈɛm/"
       }
     },
     {
       "id": "02",
       "text": "I'm completely wide awake.",
       "speaker": "Betty",
-      "ipa": "/aɪm kəmˈplitli waɪd əˈweɪk/",
+      "ipa": "/aɪm kəmˈpliʔli ˈwaɪɾəˈweɪk/",
       "image": "rednote/betty-ep10/02.webp",
       "sourcePanels": [
         3
       ],
       "focus": "wide awake",
       "analysis": {
-        "translation": "我完全清醒，一点睡意都没有。",
+        "translation": "我现在完全清醒，一点困意都没有。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American English. \"Wide awake\" is the fixed American expression for being fully, hopelessly alert (its mirror image is \"fast asleep\"), and completely is the intensifier Americans stack on it when the wakefulness feels total.",
+          "status": "shared",
+          "explanation": "Yes — natural casual English; \"wide awake\" is the idiom, and adding \"completely\" is a common, slightly redundant intensifier (\"I'm wide awake\" alone would be just as natural).",
           "evidence": [
-            "\"Wide awake\" is the standard collocation; \"widely awake\" is not English",
-            "\"Completely\" + adjective of state is ordinary American emphasis",
-            "The sentence is the exact line Americans deliver while staring at a ceiling at 3 a.m."
+            "\"wide awake\" is the fixed phrase for being fully awake when you should be sleeping.",
+            "\"completely\" doubles the emphasis; it is redundant in strict terms but normal in emotional speech, like \"totally wide awake\".",
+            "The present simple \"I'm\" describes her current state, which is the natural choice."
           ]
         },
         "terms": [
           {
             "term": "wide awake",
-            "chinese": "完全清醒的，毫无睡意的",
-            "ipa": "/waɪd əˈweɪk/",
-            "originalMeaning": "Fully awake, with no trace of sleepiness. The wide does not describe eyes or space; it is an old intensifying use of wide meaning \"completely, to the full extent,\" the same wide found in wide open. Its natural opposite is fast asleep.",
+            "chinese": "完全清醒的；毫无睡意的",
+            "ipa": "/ˈwaɪd əˈweɪk/",
+            "originalMeaning": "Fully awake, often when you would expect or want to be asleep; figuratively, alert. Here, unable to fall asleep at 3 a.m.",
             "synonyms": [
               "fully awake",
-              "wide-awake and wired",
-              "not sleepy at all"
+              "alert",
+              "up"
             ],
             "antonyms": [
-              "fast asleep",
               "half asleep",
-              "out cold"
+              "drowsy",
+              "sound asleep"
             ],
             "examples": [
-              "The coffee at dinner kept me wide awake until dawn.",
-              "The toddler was wide awake at five in the morning."
+              "I drank coffee at dinner and now I'm wide awake.",
+              "The baby was wide awake at midnight, ready to play."
             ],
-            "historicalEvolution": "Awake comes from Old English āwacan. Wide as a pure intensifier (\"completely\") survives in a few fossils — wide open, wide awake, far and wide — after the freer adverbial use faded from the language."
+            "historicalEvolution": "\"Wide\" here keeps its older sense of \"fully\" or \"to the full extent\", as in \"wide open\"; \"wide awake\" has been in use since at least the 18th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm kəmˈplitli waɪd əˈweɪk/",
-          "fastIpa": "/aɪm kəmˈplitli waɪd əˈweɪk/",
-          "carefulSpeakerGuide": "I'm com-PLETE-ly WIDE a-WAKE",
+          "slowIpa": "/aɪm kəmˈplitli ˈwaɪd əˈweɪk/",
+          "fastIpa": "/aɪm kəmˈpliʔli ˈwaɪɾəˈweɪk/",
+          "carefulSpeakerGuide": "i'm com-PLETE-ly / WIDE a-WAKE",
           "fastSpeechFeatures": [
-            "The /t/ inside \"completely\" is often glottalized in American speech: [kəmˈpliʔli].",
-            "\"Wide awake\" links into one phrase with the stress peak on WAKE."
+            "\"completely\": the t before l becomes a glottal stop, [kəmˈpliʔli].",
+            "\"wide awake\": the d links to the next vowel and flaps, giving \"WHY-duh-WAKE\" [ˈwaɪɾəˈweɪk].",
+            "\"completely\": the first syllable reduces to [kəm]."
           ],
-          "intonationAndChunking": "I'm completely wide awake ↘. One thought group rising through \"completely\" and peaking on WAKE, the unwelcome fact.",
-          "keyDifference": "Careful delivery gives completely three full syllables and a released /t/; fluent delivery glottalizes the /t/ and lets the phrase ride to its peak on awake."
+          "intonationAndChunking": "I'm comPLETEly / WIDE aWAKE ↘ — focus on \"wide awake\", with the main fall on \"WAKE\"; \"completely\" gets an emphatic accent too.",
+          "keyDifference": "Carefully, the t in \"completely\" and the d in \"wide\" are full stops; fluently, the t becomes a glottal stop and \"wide awake\" flows as one word with a flap."
         },
-        "naturalSpeechIpa": "/aɪm kəmˈplitli waɪd əˈweɪk/",
         "grammar": {
-          "structure": "Copular clause: subject I + contracted 'm + adjective phrase \"completely wide awake\" as complement, with completely modifying the compound adjective wide awake.",
+          "structure": "Single main clause: subject \"I\" + linking verb \"'m\" + adverb \"completely\" + adjective phrase \"wide awake\".",
           "points": [
             {
-              "label": "Intensifier before a compound adjective",
+              "label": "Intensifying adverb + adjective phrase",
               "excerpt": "completely wide awake",
-              "explanation": "Completely scopes over the whole compound wide awake, not over wide alone. The order intensifier + wide awake is fixed; \"wide completely awake\" is impossible."
-            },
-            {
-              "label": "Adjective phrase as subject complement",
-              "excerpt": "wide awake",
-              "explanation": "After the linking verb 'm (am), the adjective phrase describes the subject's state. Awake is one of the a- adjectives (asleep, awake, alive) that appear after verbs rather than before nouns."
+              "explanation": "\"Completely\" modifies the whole idiom \"wide awake\", which already contains an intensifier (\"wide\"); stacking them adds emotional emphasis rather than new meaning."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a young woman lying in bed staring at the ceiling with eyes wide open in the dark, blanket pulled up, utterly alert, medium shot, dim moonlight. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman sitting upright in bed at night with eyes wide open and an exasperated expression, blanket pushed aside, dark bedroom lit only by a dim bedside lamp. Medium shot at eye level, cool night tones. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪm kəmˈpliʔli ˈwaɪɾəˈweɪk/"
       }
     },
     {
       "id": "03",
       "text": "I've been tossing and turning for hours.",
       "speaker": "Betty",
-      "ipa": "/aɪv bɪn ˈtɔsɪn ənd ˈtɝnɪn fər ˈaʊərz/",
+      "ipa": "/aɪv bɪn ˈtɔsɪŋ ən ˈtɝnɪŋ fɚ ˈaʊɚz/",
       "image": "rednote/betty-ep10/03.webp",
       "sourcePanels": [
         5,
@@ -169,156 +159,181 @@
       "analysis": {
         "translation": "我已经翻来覆去好几个小时了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American English, and the sentence is a small grammar showcase: the present perfect progressive with \"for hours\" is exactly how Americans report an ordeal that started earlier and is still going on, and toss and turn is the fixed verb pair for restless movement in bed.",
+          "status": "shared",
+          "explanation": "Yes — natural and idiomatic in American and other English; it is exactly what people say about a sleepless night.",
           "evidence": [
-            "\"Toss and turn\" is an inseparable fixed pair; reversing it sounds wrong to American ears",
-            "Present perfect progressive + for + duration is the standard American frame for an unfinished stretch of suffering",
-            "\"For hours\" as an exaggeration for a long stretch is idiomatic American hyperbole"
+            "\"tossing and turning\" is a fixed binomial for moving restlessly in bed, and the order cannot be reversed.",
+            "The present perfect progressive \"I've been ...ing\" with \"for hours\" is the standard way to describe an activity that started earlier and is still going on.",
+            "\"for hours\" is a usual, slightly exaggerated way to stress how long it has lasted."
           ]
         },
         "terms": [
           {
             "term": "toss and turn",
-            "chinese": "辗转反侧，翻来覆去",
-            "ipa": "/tɔs ənd tɝn/",
-            "originalMeaning": "To keep rolling and shifting in bed, unable to settle into sleep. Toss suggests the bigger flips; turn the smaller adjustments. Together they form one indivisible picture of restlessness, and the pair extends metaphorically to any anxious, unsettled night.",
+            "chinese": "翻来覆去（睡不着）",
+            "ipa": "/ˈtɔs ən ˈtɝn/",
+            "originalMeaning": "To keep moving and changing position in bed because you cannot sleep; here, her restless hours in bed.",
             "synonyms": [
-              "roll around restlessly",
-              "lie awake shifting"
+              "be restless",
+              "not sleep a wink"
             ],
             "antonyms": [
-              "sleep like a log",
-              "lie perfectly still"
+              "sleep soundly",
+              "sleep like a log"
             ],
             "examples": [
-              "He tossed and turned all night before the exam.",
-              "The hotel bed was so hard that I tossed and turned for hours."
+              "I tossed and turned all night worrying about the interview.",
+              "If you're tossing and turning, try getting up and reading for a bit."
             ],
-            "historicalEvolution": "Toss (probably Scandinavian in origin) and turn (Old English turnian, from Latin tornare) were paired by the early modern period as one of English's many binomial expressions — fixed word pairs like rest and relaxation — whose rhythm keeps them locked in order."
+            "historicalEvolution": "A transparent pairing of toss (throw oneself about) and turn; the set binomial for a sleepless night has been in common use since at least the 19th century."
           },
           {
             "term": "for hours",
-            "chinese": "好几个小时了（夸张说法）",
-            "ipa": "/fər ˈaʊərz/",
-            "originalMeaning": "A duration phrase: for plus a plural time unit measures how long something has lasted. With hours plural and no number, it is deliberately vague and usually exaggerated — long enough to be miserable is the real measurement.",
+            "chinese": "好几个小时",
+            "ipa": "/fɚ ˈaʊɚz/",
+            "originalMeaning": "For a long time, often an exaggeration rather than an exact count; here it stresses how long she has been unable to sleep.",
             "synonyms": [
               "for ages",
-              "for hours on end"
+              "forever"
             ],
             "antonyms": [
-              "for a second",
-              "for just a moment"
+              "for a minute",
+              "briefly"
             ],
             "examples": [
-              "We waited at the gate for hours before the flight was canceled.",
-              "She practiced the same passage for hours."
+              "We waited for hours at the DMV.",
+              "She can talk about baseball for hours."
             ],
-            "historicalEvolution": "For as a duration preposition is Old English (for + time expression). The vague plural pattern for hours/days/years as an intensifier is a natural development: dropping the number turns a measurement into a complaint."
+            "historicalEvolution": "A plain combination of for + the plural of hour (from Old French hore, Latin hora); the vague, emphatic use is long established in everyday speech."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪv bɪn ˈtɔsɪŋ ənd ˈtɝnɪŋ fɔr ˈaʊərz/",
-          "fastIpa": "/aɪv bɪn ˈtɔsɪn ənd ˈtɝnɪn fər ˈaʊərz/",
-          "carefulSpeakerGuide": "I've been TOSS-ing and TURN-ing for HOURS",
+          "slowIpa": "/aɪv bɪn ˈtɔsɪŋ ænd ˈtɝnɪŋ fɔr ˈaʊɚz/",
+          "fastIpa": "/aɪv bɪn ˈtɔsɪŋ ən ˈtɝnɪŋ fɚ ˈaʊɚz/",
+          "carefulSpeakerGuide": "i've been TOSS-ing and TURN-ing / for HOURS",
           "fastSpeechFeatures": [
-            "Both -ing endings front to [ɪn] in casual delivery: tossin', turnin'.",
-            "\"For\" reduces to [fər] before the stressed \"hours.\""
+            "\"been\": weak form [bɪn], not [bin].",
+            "\"and\": reduced to [ən] in the binomial \"tossing and turning\".",
+            "\"for\": weak form [fɚ] before \"hours\".",
+            "\"hours\": the h is silent, so it begins with the vowel [aʊ], and the r is pronounced: [ˈaʊɚz]."
           ],
-          "intonationAndChunking": "I've been tossing and turning / for hours ↘. Two thought groups: the restless activity, then the duration delivered with a long-suffering fall.",
-          "keyDifference": "Careful delivery keeps full -ing endings and a strong \"for\"; fluent delivery clips the endings to -in' and shrinks for, letting HOURS swell with exaggeration."
+          "intonationAndChunking": "I've been TOSSing and TURNing ↗ / for HOURS ↘ — the first group rises slightly; the focus lands on \"hours\" with a weary fall.",
+          "keyDifference": "Carefully, \"and\" and \"for\" are full [ænd] and [fɔr]; fluently, they shrink to [ən] and [fɚ], so the line sounds like \"TOSS-ing-un-TURN-ing fer HOURS\"."
         },
-        "naturalSpeechIpa": "/aɪv bɪn ˈtɔsɪn ənd ˈtɝnɪn fər ˈaʊərz/",
         "grammar": {
-          "structure": "Present-perfect-progressive clause: subject I + contracted 've + been + present participles \"tossing and turning\" (a coordinated verb pair) + duration phrase \"for hours.\"",
+          "structure": "Single main clause: subject \"I\" + present perfect progressive \"'ve been tossing and turning\" (two coordinated -ing forms) + duration phrase \"for hours\".",
           "points": [
             {
-              "label": "Present perfect progressive for an unfinished ordeal",
-              "excerpt": "I've been tossing and turning",
-              "explanation": "Have been + -ing spans from a past starting point up to the present moment, with the activity still in progress. The simple past (\"I tossed and turned\") would close the episode off; this form keeps her trapped inside it."
+              "label": "Present perfect progressive + for",
+              "excerpt": "I've been tossing and turning for hours",
+              "explanation": "This tense describes an activity that began in the past and is still continuing, with \"for\" giving the length; the simple past \"I tossed\" would suggest it is over."
             },
             {
-              "label": "for + duration answering \"how long\"",
-              "excerpt": "for hours",
-              "explanation": "For introduces a length of time, not a starting point (that would be since). The perfect progressive almost requires such a phrase: the sentence measures the suffering rather than dating it."
+              "label": "Fixed binomial",
+              "excerpt": "tossing and turning",
+              "explanation": "The two verbs share \"been\" and always appear in this order; \"turning and tossing\" sounds wrong to native ears."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a young woman tangled in twisted bedsheets, mid-roll onto her other side in a dark bedroom, pillows askew, medium shot, dim night light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: overhead view of a young woman twisted in tangled sheets on a messy bed at night, pillow half on the floor, face buried in frustration. High-angle wide shot, dim blue moonlight through the window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪv bɪn ˈtɔsɪŋ ən ˈtɝnɪŋ fɚ ˈaʊɚz/"
       }
     },
     {
       "id": "04",
       "text": "My insomnia is killing me.",
       "speaker": "Betty",
-      "ipa": "/maɪ ɪnˈsɑmniə ɪz ˈkɪlɪn mi/",
+      "ipa": "/maɪ ɪnˈsɑmniəjɪz ˈkɪlɪŋ mi/",
       "image": "rednote/betty-ep10/04.webp",
       "sourcePanels": [
         7
       ],
       "focus": "insomnia",
       "analysis": {
-        "translation": "失眠要把我折磨死了。",
+        "translation": "这失眠快把我折磨死了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American English. Insomnia is the standard term (clinical and everyday), and the \"is killing me\" hyperbole is the same American complaint engine as the stomach version in the previous episode — here aimed at the condition itself.",
+          "status": "shared",
+          "explanation": "Yes — natural informal English; \"my insomnia\" is how people loosely refer to their sleep problems, and \"is killing me\" is standard hyperbole.",
           "evidence": [
-            "\"Insomnia\" is the word American doctors, drugstores, and sufferers all use",
-            "The personifying pattern \"my X is killing me\" extends naturally from body parts to conditions",
-            "The present progressive keeps the torment in the current moment, the natural tense for a 3 a.m. complaint"
+            "\"my insomnia\" with a possessive is common in casual speech, treating it as a familiar personal problem.",
+            "\"is killing me\" is the usual informal way to say something is causing great suffering.",
+            "In casual American use \"insomnia\" stretches to a single bad night, though strictly it means an ongoing condition."
           ]
         },
         "terms": [
           {
             "term": "insomnia",
-            "chinese": "失眠（症）",
+            "chinese": "失眠",
             "ipa": "/ɪnˈsɑmniə/",
-            "originalMeaning": "The condition of being unable to fall asleep or stay asleep, especially as a recurring problem rather than one bad night. It is both the medical diagnosis and the everyday word; a person with it is an insomniac.",
+            "originalMeaning": "Habitual difficulty falling or staying asleep; in casual speech also a single sleepless night. Here, her inability to sleep.",
             "synonyms": [
               "sleeplessness",
-              "inability to sleep"
+              "trouble sleeping"
             ],
             "antonyms": [
-              "deep sleep",
               "sound sleep"
             ],
             "examples": [
-              "His insomnia got worse during the stressful project.",
-              "She treats her insomnia with a strict lights-out routine."
+              "Her insomnia got worse when she started working night shifts.",
+              "Too much screen time before bed can make insomnia worse."
             ],
-            "historicalEvolution": "Insomnia is Latin through and through: in- (not) + somnus (sleep) + the abstract suffix -ia. English adopted it as a medical term in the seventeenth century, and it has since become the ordinary word, displacing native circumlocutions like sleeplessness in most contexts."
+            "historicalEvolution": "From Latin insomnia, from insomnis (sleepless), from in- (not) + somnus (sleep); in English since the 17th century."
+          },
+          {
+            "term": "something is killing me",
+            "chinese": "……把我折磨死了",
+            "ipa": "/ˈsʌmθɪŋ ɪz ˈkɪlɪŋ mi/",
+            "originalMeaning": "Informal hyperbole for something causing great pain, discomfort or annoyance; literally, causing one's death. Here, the sleeplessness is exhausting her.",
+            "synonyms": [
+              "is wearing me out",
+              "is getting to me"
+            ],
+            "antonyms": [
+              "isn't bothering me"
+            ],
+            "examples": [
+              "This commute is killing me — two hours each way.",
+              "My back is killing me after moving all those boxes."
+            ],
+            "historicalEvolution": "Hyperbolic kill for pain or exhaustion has been colloquial since at least the 19th century; the progressive form is the usual conversational version."
           }
         ],
         "pronunciation": {
           "slowIpa": "/maɪ ɪnˈsɑmniə ɪz ˈkɪlɪŋ mi/",
-          "fastIpa": "/maɪ ɪnˈsɑmniə ɪz ˈkɪlɪn mi/",
-          "carefulSpeakerGuide": "My in-SOM-ni-a is KILL-ing me",
+          "fastIpa": "/maɪ ɪnˈsɑmniəjɪz ˈkɪlɪŋ mi/",
+          "carefulSpeakerGuide": "my in-SOM-nee-uh / is KILL-ing me",
           "fastSpeechFeatures": [
-            "\"Killing\" fronts its ending to [ˈkɪlɪn] in casual speech.",
-            "The three syllables of \"insomnia\" compress slightly, keeping the stress squarely on SOM."
+            "\"insomnia is\": the final schwa links to \"is\" with a light glide, [ɪnˈsɑmniəjɪz].",
+            "\"insomnia\": American [ɑ] in the stressed syllable, [ɪnˈsɑm-].",
+            "\"My\": unstressed and quick, [maɪ] or even [mə]."
           ],
-          "intonationAndChunking": "My insomnia is killing me ↘. One thought group; the medical noun gets a weighty peak, then the familiar complaint formula rolls downhill.",
-          "keyDifference": "Careful delivery pronounces killing with a full -ing and insomnia slowly; fluent delivery clips the ending and treats the whole sentence as one well-worn groan."
+          "intonationAndChunking": "My inSOMnia / is KILLing me ↘ — two groups; the focus is on \"killing\", with \"insomnia\" as the topic.",
+          "keyDifference": "Carefully, \"insomnia\" and \"is\" are separate; fluently they join with a glide, and \"is killing me\" is said as one quick phrase."
         },
-        "naturalSpeechIpa": "/maɪ ɪnˈsɑmniə ɪz ˈkɪlɪn mi/",
         "grammar": {
-          "structure": "Present-progressive clause: subject \"My insomnia\" + is killing + object me — the same body-complaint frame as \"My stomach is killing me,\" with an abstract condition in the agent slot.",
+          "structure": "Single main clause: subject \"My insomnia\" + present progressive \"is killing\" + object \"me\".",
           "points": [
             {
-              "label": "Abstract noun as the tormenting subject",
-              "excerpt": "My insomnia is killing me",
-              "explanation": "The possessive my attaches the condition to her, then the condition is personified as the attacker and she becomes the object. This role reversal is what makes the formula dramatic: the sufferer never gets to be the subject of her own sentence."
+              "label": "Present progressive for an ongoing state",
+              "excerpt": "is killing me",
+              "explanation": "The progressive presents the suffering as happening now; this idiom is not used in the simple present."
+            },
+            {
+              "label": "Possessive with a condition",
+              "excerpt": "My insomnia",
+              "explanation": "\"My\" treats the condition as a familiar, personal problem; without it (\"Insomnia is killing me\") the line sounds more general."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of an exhausted young woman sitting up in bed in the dark, rubbing her face with both hands, bedside clock and rumpled sheets around her, medium shot, dim blue night light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman lying in bed in the dark, pressing a pillow over her face in frustration, her phone glowing on the nightstand. Medium shot from the side, dim cool night light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/maɪ ɪnˈsɑmniəjɪz ˈkɪlɪŋ mi/"
       }
     },
     {
       "id": "05",
       "text": "I tried counting sheep, but now I'm just thinking about sheep.",
       "speaker": "Betty",
-      "ipa": "/aɪ traɪd ˈkaʊnɪŋ ʃip bʌt naʊ aɪm dʒʌst ˈθɪŋkɪŋ əˈbaʊt ʃip/",
+      "ipa": "/aɪ ˈtraɪd ˈkaʊnɪŋ ˈʃip bət ˈnaʊ aɪm dʒəs ˈθɪŋkɪŋ əˈbaʊʔ ˈʃip/",
       "image": "rednote/betty-ep10/05.webp",
       "sourcePanels": [
         8,
@@ -327,93 +342,92 @@
       ],
       "focus": "counting sheep",
       "analysis": {
-        "translation": "我试过数羊，但现在满脑子都是羊。",
+        "translation": "我试了数羊，结果现在满脑子都是羊。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American English built on a shared Anglophone folk remedy. \"Counting sheep\" is the universally recognized sleep trick in American culture, and the joke's machinery — the remedy mutating into the symptom — works through ordinary grammar: tried + gerund for an attempted method, and just to shrink the outcome to a pathetic remainder.",
+          "status": "shared",
+          "explanation": "Yes — natural, idiomatic English; \"counting sheep\" is the familiar sleep remedy, and the twist is phrased exactly as an American would say it.",
           "evidence": [
-            "\"Counting sheep\" is the canonical American image of trying to fall asleep, pictured as sheep jumping a fence",
-            "\"Tried\" + gerund reports an attempted method; \"tried to count\" would shift the meaning toward effort rather than experiment",
-            "\"Just\" in \"I'm just thinking\" carries the deflated sense of \"merely, only\" typical of American understatement"
+            "\"count sheep\" is the standard idiom for a trick to fall asleep, known across English varieties.",
+            "\"tried counting\" (try + -ing) correctly means she did it as an experiment, not that she attempted and failed to count.",
+            "\"just\" in \"now I'm just thinking\" means \"only\", a very common spoken use.",
+            "\"sheep\" stays the same in the plural, so \"thinking about sheep\" is correct."
           ]
         },
         "terms": [
           {
             "term": "count sheep",
-            "chinese": "数羊（助眠）",
-            "ipa": "/kaʊnt ʃip/",
-            "originalMeaning": "To picture sheep jumping over a fence one by one and count them, as a boring mental ritual meant to lull the mind to sleep. Note sheep is both singular and plural — one sheep, a hundred sheep — which the joke quietly exploits.",
+            "chinese": "数羊（帮助入睡）",
+            "ipa": "/ˈkaʊnt ˈʃip/",
+            "originalMeaning": "To imagine sheep jumping over a fence and count them, a traditional way to fall asleep; often used loosely for any attempt to get to sleep.",
             "synonyms": [
-              "count backward from a hundred (another sleep trick)",
-              "do a boring mental exercise"
+              "try to fall asleep"
             ],
-            "antonyms": [
-              "scroll your phone (the modern opposite)",
-              "stare at the ceiling"
-            ],
+            "antonyms": [],
             "examples": [
-              "Counting sheep never works for me; I end up naming them.",
-              "He tried counting sheep and gave up around two hundred."
+              "I've given up counting sheep and just listen to a podcast instead.",
+              "She was counting sheep when the fire alarm went off."
             ],
-            "historicalEvolution": "The remedy is old in British and American folklore, plausibly rooted in shepherds' tallying systems (the Yan Tan Tethera counting rhymes). By the early twentieth century, counting sheep was the stock cartoon image of insomnia in American newspapers and animation."
+            "historicalEvolution": "The idea is often linked to shepherds counting their flocks; the expression is widely recorded from the 19th century, though its exact origin is uncertain."
           },
           {
-            "term": "just",
-            "chinese": "只不过，净（缩小、泄气的语气）",
-            "ipa": "/dʒʌst/",
-            "originalMeaning": "Here not \"fair\" or \"a moment ago\" but the minimizing just: merely, only, nothing more than. It shrinks the grand sleep strategy to its disappointing residue — her mind is doing nothing but circling sheep.",
+            "term": "try doing something",
+            "chinese": "试着做某事（看看是否有效）",
+            "ipa": "/ˈtraɪ ˈduɪŋ/",
+            "originalMeaning": "To do something as an experiment to see whether it helps, as opposed to \"try to do\", which means make an effort; here, she actually counted sheep to see if it worked.",
             "synonyms": [
-              "merely",
-              "only",
-              "nothing but"
+              "experiment with",
+              "give something a shot"
             ],
-            "antonyms": [
-              "actually",
-              "really (as amplifiers)"
-            ],
+            "antonyms": [],
             "examples": [
-              "I opened the textbook, but now I'm just staring at the same page.",
-              "He's not resting; he's just lying there worrying."
+              "Try restarting your router — that usually fixes it.",
+              "I tried adding lemon, and the sauce tasted way better."
             ],
-            "historicalEvolution": "Just descends from Latin justus, \"righteous, exact.\" The exactness sense narrowed into precision (\"just right\"), then into restriction (\"just one\"), and finally into this conversational minimizer that downplays whatever follows."
+            "historicalEvolution": "Try comes from Old French trier (to sift, pick out); the distinction between try + -ing (experiment) and try + to (attempt) is a long-standing pattern of modern English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ traɪd ˈkaʊntɪŋ ʃip bʌt naʊ aɪm dʒʌst ˈθɪŋkɪŋ əˈbaʊt ʃip/",
-          "fastIpa": "/aɪ traɪd ˈkaʊnɪŋ ʃip bʌt naʊ aɪm dʒʌst ˈθɪŋkɪŋ əˈbaʊt ʃip/",
-          "carefulSpeakerGuide": "I TRIED COUNT-ing SHEEP / but now I'm JUST THINK-ing a-bout SHEEP",
+          "slowIpa": "/aɪ ˈtraɪd ˈkaʊntɪŋ ˈʃip bʌt ˈnaʊ aɪm dʒʌst ˈθɪŋkɪŋ əˈbaʊt ˈʃip/",
+          "fastIpa": "/aɪ ˈtraɪd ˈkaʊnɪŋ ˈʃip bət ˈnaʊ aɪm dʒəs ˈθɪŋkɪŋ əˈbaʊʔ ˈʃip/",
+          "carefulSpeakerGuide": "i TRIED COUNT-ing SHEEP / but NOW i'm just THINK-ing a-bout SHEEP",
           "fastSpeechFeatures": [
-            "The /t/ in \"counting\" commonly drops in casual American speech: [ˈkaʊnɪŋ].",
-            "\"But\" reduces toward [bət] mid-sentence, keeping the turn light.",
-            "The two occurrences of \"sheep\" get parallel stress — the repetition is the joke's rhythm."
+            "\"counting\": the t after n drops in casual American speech, giving \"COUN-ing\" [ˈkaʊnɪŋ].",
+            "\"just thinking\": the t of \"just\" is dropped before th, [dʒəs ˈθɪŋkɪŋ].",
+            "\"about sheep\": the t is a glottal stop before sh, [əˈbaʊʔ ˈʃip].",
+            "\"but\": weak form [bət]."
           ],
-          "intonationAndChunking": "I tried counting sheep / but now I'm just thinking about sheep ↘. Two balanced thought groups; the second mirrors the first and falls with comic resignation on the repeated SHEEP.",
-          "keyDifference": "Careful delivery keeps the /t/ in counting and every syllable distinct; fluent delivery drops that /t/ and lets the mirrored sheep... sheep symmetry carry the punchline."
+          "intonationAndChunking": "I tried COUNTing SHEEP ↗ / but NOW I'm just THINKing about SHEEP ↘ — the first group rises to set up the contrast; the focus is on the final \"sheep\", said with a deadened fall.",
+          "keyDifference": "Carefully, every t is pronounced; fluently, \"counting\" loses its t, \"just\" loses its t and \"about\" ends in a glottal stop, so the second half rushes toward the final \"sheep\"."
         },
-        "naturalSpeechIpa": "/aɪ traɪd ˈkaʊnɪŋ ʃip bʌt naʊ aɪm dʒʌst ˈθɪŋkɪŋ əˈbaʊt ʃip/",
         "grammar": {
-          "structure": "Two coordinated clauses joined by but: past-tense clause \"I tried counting sheep\" + present-progressive clause \"now I'm just thinking about sheep.\" The contrast between the clauses is the sentence's engine.",
+          "structure": "Two main clauses joined by \"but\": (1) \"I tried counting sheep\" (verb + gerund object); (2) \"now I'm just thinking about sheep\" (time adverb + present progressive + prepositional object).",
           "points": [
             {
-              "label": "try + gerund for an attempted method",
-              "excerpt": "I tried counting sheep",
-              "explanation": "Try followed by a gerund means \"experiment with a method to see if it works\" — exactly a sleep remedy. Try to count would mean attempting and struggling to perform the action itself, a different claim."
+              "label": "try + gerund",
+              "excerpt": "tried counting sheep",
+              "explanation": "\"Try + -ing\" means she actually did it to see if it would help; \"tried to count sheep\" would suggest she struggled to count at all."
             },
             {
-              "label": "Parallel gerunds across the contrast",
-              "excerpt": "thinking about sheep",
-              "explanation": "The second clause mirrors the first with its own -ing form (counting → thinking about), so the grammar itself performs the joke: the activity degraded from a technique into mere rumination. The preposition about is obligatory with think in this sense."
+              "label": "Contrast with but + now",
+              "excerpt": "but now I'm just thinking about sheep",
+              "explanation": "\"But\" introduces an unexpected result, and \"now\" with the present progressive contrasts the current state with the earlier attempt."
+            },
+            {
+              "label": "\"just\" meaning \"only\"",
+              "excerpt": "just thinking",
+              "explanation": "\"Just\" restricts the activity: all she does now is think about sheep, rather than fall asleep."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a young woman lying awake in a dark bedroom, eyes open, with a faint whimsical trail of imagined sheep drifting above the bed like a thought, medium shot, dim night light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman lying awake in bed at night, eyes open and staring upward with a frustrated, comically fixated expression, a small plush toy sheep on the pillow beside her. Medium overhead shot, soft dim moonlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈtraɪd ˈkaʊnɪŋ ˈʃip bət ˈnaʊ aɪm dʒəs ˈθɪŋkɪŋ əˈbaʊʔ ˈʃip/"
       }
     },
     {
       "id": "06",
       "text": "Forget it.",
       "speaker": "Betty",
-      "ipa": "/fɚˈɡɛɾ ɪt/",
+      "ipa": "/fɚˈɡɛɾɪʔ/",
       "image": "rednote/betty-ep10/06.webp",
       "sourcePanels": [
         13
@@ -422,72 +436,66 @@
       "analysis": {
         "translation": "算了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — \"Forget it\" is a stock American surrender formula. Depending on tone it can dismiss a topic, wave off thanks, or — as here — abandon a project entirely (sleep itself). Its imperative form is fixed; Americans do not say \"forget about it\" in this giving-up sense without changing the flavor.",
+          "status": "shared",
+          "explanation": "Yes — a natural, everyday formula in every variety of English for giving up on something.",
           "evidence": [
-            "\"Forget it\" is the standard American way to declare something abandoned or not worth pursuing",
-            "The two-word imperative is a set phrase, instantly recognized out of context",
-            "Said to oneself, it functions as a decision announcement, a common monologue move"
+            "\"Forget it\" is the standard short way to abandon an effort or drop a topic.",
+            "The imperative is addressed to herself, which is common in self-talk.",
+            "Tone decides the meaning: here it is resigned, not rude."
           ]
         },
         "terms": [
           {
             "term": "forget it",
-            "chinese": "算了；拉倒；别提了",
+            "chinese": "算了；不管了",
             "ipa": "/fɚˈɡɛt ɪt/",
-            "originalMeaning": "An imperative turned idiom: drop the matter. Its shades range from \"never mind\" (waving off a small favor) to \"that's hopeless\" (abandoning a plan). Here it is self-directed — she formally gives up on sleeping.",
+            "originalMeaning": "Used to say you are giving up on something or that something doesn't matter anymore; it can also refuse a request or brush off thanks. Here she gives up on trying to sleep.",
             "synonyms": [
               "never mind",
-              "skip it",
-              "that's it, I give up"
+              "screw it",
+              "whatever"
             ],
             "antonyms": [
-              "keep trying",
-              "one more attempt",
-              "stick with it"
+              "keep trying"
             ],
             "examples": [
-              "The line hasn't moved in twenty minutes — forget it, let's go home.",
-              "Forget it, I'll just fix the leak myself."
+              "Forget it, I'll just take an Uber.",
+              "\"Sorry, what were you saying?\" \"Forget it, it's not important.\""
             ],
-            "historicalEvolution": "Forget is Old English forgietan, \"to lose one's hold of.\" The dismissive imperative forget it crystallized in American speech in the twentieth century, helped along by its famous stylized pronunciation in New York-flavored film and television."
+            "historicalEvolution": "Forget comes from Old English forgietan; the dismissive formula \"forget it\" became common in 20th-century American and general colloquial English."
           }
         ],
         "pronunciation": {
           "slowIpa": "/fɚˈɡɛt ɪt/",
-          "fastIpa": "/fɚˈɡɛɾ ɪt/",
-          "carefulSpeakerGuide": "For-GET it",
+          "fastIpa": "/fɚˈɡɛɾɪʔ/",
+          "carefulSpeakerGuide": "for-GET it",
           "fastSpeechFeatures": [
-            "\"Forget it\" links and the /t/ flaps: [fɚˈɡɛɾ ɪt], often compressed toward \"fuhgeddit.\"",
-            "The first syllable is fully r-colored in General American: [fɚ]."
+            "\"get it\": the t of \"get\" flaps before the vowel of \"it\", giving \"for-GEH-dit\" [fɚˈɡɛɾɪʔ].",
+            "\"it\": the final t is a glottal stop or unreleased.",
+            "\"For-\": reduced to [fɚ] with no full vowel."
           ],
-          "intonationAndChunking": "Forget it ↘. A single clipped thought group with a decisive fall — the sound of a decision being slammed shut.",
-          "keyDifference": "Careful delivery separates the words with a released /t/; fluent delivery flaps and compresses them into one dismissive gesture."
+          "intonationAndChunking": "ForGET it ↘ — one thought group; the focus is on \"GET\", with a flat, falling tone of resignation.",
+          "keyDifference": "Carefully, \"get\" and \"it\" both end in released t sounds; fluently, the first t flaps and the second becomes a glottal stop, so it sounds like \"fer-GEH-di'\"."
         },
-        "naturalSpeechIpa": "/fɚˈɡɛɾ ɪt/",
         "grammar": {
-          "structure": "Bare imperative: verb forget + object pronoun it, with the understood subject you — here redirected at the speaker herself.",
+          "structure": "Imperative clause: verb \"Forget\" + object pronoun \"it\", with the understood subject \"you\" (here, herself).",
           "points": [
             {
-              "label": "Imperative with understood subject",
-              "excerpt": "Forget it",
-              "explanation": "The missing subject is supplied by the imperative construction itself. Because she is alone, the command lands on herself, turning grammar into self-talk: she orders her own brain to stand down."
-            },
-            {
-              "label": "Fixed pronoun object",
-              "excerpt": "it",
-              "explanation": "The it refers to the whole preceding endeavor (getting to sleep), not to any single noun. The phrase cannot swap in a full noun phrase — \"forget the sleep\" would be a different, literal instruction."
+              "label": "Imperative as a fixed expression",
+              "excerpt": "Forget it.",
+              "explanation": "The bare verb forms a command, but in this fixed expression it means \"I give up\" rather than a real instruction; \"it\" refers vaguely to the whole effort."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a young woman sitting up in bed throwing her hands up in surrender, pillow tossed aside, dark bedroom, medium shot, dim night light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman throwing off her blanket and swinging her legs out of bed in a dark bedroom, with an exasperated, decisive expression. Medium shot from the side, cool moonlight with a faint warm glow from a hallway. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/fɚˈɡɛɾɪʔ/"
       }
     },
     {
       "id": "07",
       "text": "Sleep is for the weak.",
       "speaker": "Betty",
-      "ipa": "/slip ɪz fər ðə wik/",
+      "ipa": "/ˈslipɪz fɚ ðə ˈwik/",
       "image": "rednote/betty-ep10/07.webp",
       "sourcePanels": [
         14
@@ -496,70 +504,85 @@
       "analysis": {
         "translation": "睡觉是弱者才干的事。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American English, and a recognizable internet-era American slogan: \"X is for the weak\" is a mock-macho formula used ironically by students, gamers, and night owls to glorify skipping rest. Nobody says it sincerely for long; it is bravado, and the audience is meant to hear it that way.",
+          "status": "shared",
+          "explanation": "Yes — \"Sleep is for the weak\" is a well-known tongue-in-cheek saying in American and wider English, popular in hustle and gym culture; here it is a joking excuse.",
           "evidence": [
-            "The frame \"X is for the weak\" is a fixed joking formula in American online and campus speech",
-            "\"The weak\" as a collective noun phrase (the + adjective for a class of people) is standard English grammar put to comic use",
-            "The deadpan present tense gives the line its fake-proverb ring"
+            "\"Sleep is for the weak\" is a set catchphrase, so native listeners recognize it immediately as ironic bravado.",
+            "\"the weak\" uses the + adjective to mean \"weak people\" as a group.",
+            "\"X is for the weak\" is a productive joking pattern (\"Naps are for the weak\")."
           ]
         },
         "terms": [
           {
-            "term": "for the weak",
-            "chinese": "是弱者才做的（事）",
-            "ipa": "/fər ðə wik/",
-            "originalMeaning": "Belonging to, or fit only for, weak people. In the slogan frame \"X is for the weak,\" the speaker mock-heroically renounces X — sleep, breaks, mercy — while usually being exhausted herself. The phrase is a quotation of gym-poster and gaming bravado.",
+            "term": "sleep is for the weak",
+            "chinese": "睡觉是弱者的事",
+            "ipa": "/ˈslip ɪz fɚ ðə ˈwik/",
+            "originalMeaning": "A half-joking boast that you don't need rest, said to justify staying up or working through the night; here, her excuse for giving up on sleep.",
             "synonyms": [
-              "for quitters",
-              "for the faint of heart"
+              "I'll sleep when I'm dead"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He pulled an all-nighter and kept saying sleep is for the weak.",
+              "My roommate's motto during finals week is \"sleep is for the weak.\""
+            ],
+            "historicalEvolution": "Of uncertain origin; it circulated as a slogan in late-20th-century popular culture and became a common ironic catchphrase online."
+          },
+          {
+            "term": "the weak",
+            "chinese": "弱者",
+            "ipa": "/ðə ˈwik/",
+            "originalMeaning": "Weak people as a group, formed with \"the\" + adjective like \"the rich\" or \"the young\"; here, people who supposedly can't handle staying awake.",
+            "synonyms": [
+              "weaklings",
+              "the faint of heart"
             ],
             "antonyms": [
-              "for everyone",
-              "essential for all"
+              "the strong"
             ],
             "examples": [
-              "\"Sleep is for the weak,\" he yawned, opening his laptop at midnight.",
-              "Umbrellas are for the weak, she said, already soaked."
+              "The workout was brutal — definitely not for the weak.",
+              "The law was meant to protect the weak from the powerful."
             ],
-            "historicalEvolution": "Weak descends from Old Norse veikr, \"pliant, yielding.\" The collective construction the weak (the + adjective naming a class) is centuries old in religious and political writing; the ironic slogan use is a twenty-first-century internet descendant."
+            "historicalEvolution": "Weak is from Old Norse veikr (pliant); the use of the + adjective for a class of people goes back to Old English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/slip ɪz fɔr ðə wik/",
-          "fastIpa": "/slip ɪz fər ðə wik/",
-          "carefulSpeakerGuide": "SLEEP is for the WEAK",
+          "slowIpa": "/ˈslip ɪz fɔr ðə ˈwik/",
+          "fastIpa": "/ˈslipɪz fɚ ðə ˈwik/",
+          "carefulSpeakerGuide": "SLEEP is / for the WEAK",
           "fastSpeechFeatures": [
-            "\"For\" reduces to [fər] in its unstressed slot.",
-            "The two long vowels, SLEEP and WEAK, form matching heavy beats at both ends."
+            "\"sleep is\": the p links into \"is\", giving \"SLEE-piz\" [ˈslipɪz].",
+            "\"for the\": both function words weaken, [fɚ ðə].",
+            "\"weak\": long [i] with a crisp final k for punch."
           ],
-          "intonationAndChunking": "Sleep is for the weak ↘. One proverb-shaped thought group with a slow, mock-solemn fall.",
-          "keyDifference": "Careful delivery gives \"for\" a full [fɔr]; fluent delivery shrinks it to [fər], sharpening the slogan's two-pole rhythm."
+          "intonationAndChunking": "SLEEP is ↗ / for the WEAK ↘ — a mock-heroic contour; the focus is on \"weak\".",
+          "keyDifference": "Carefully, \"for\" is a full [fɔr]; fluently, \"for the\" collapses to a quick [fɚ ðə] and the stress lands firmly on \"SLEEP\" and \"WEAK\"."
         },
-        "naturalSpeechIpa": "/slip ɪz fər ðə wik/",
         "grammar": {
-          "structure": "Copular clause: subject Sleep (an activity noun) + is + prepositional phrase \"for the weak\" as complement, assigning sleep to a class of people.",
+          "structure": "Single main clause: subject \"Sleep\" (uncountable, generic) + linking verb \"is\" + prepositional phrase \"for the weak\".",
           "points": [
             {
-              "label": "the + adjective as a class noun",
+              "label": "the + adjective as a plural noun",
               "excerpt": "the weak",
-              "explanation": "English turns adjectives into collective nouns with the: the weak, the rich, the unemployed. The phrase means weak people as a group and takes plural sense, though here it sits inside a prepositional phrase where agreement never surfaces."
+              "explanation": "\"The weak\" means weak people in general and takes a plural verb when used as a subject; it cannot take -s (\"the weaks\")."
             },
             {
-              "label": "Activity noun as subject",
-              "excerpt": "Sleep is",
-              "explanation": "Sleep functions as an uncountable activity noun, like work or rest. Using the bare noun (not \"sleeping\") gives the sentence its proverb-like generality — a law about sleep itself, not about tonight."
+              "label": "Generic uncountable noun",
+              "excerpt": "Sleep",
+              "explanation": "\"Sleep\" with no article refers to sleep in general, as a concept; \"The sleep\" would point to a specific sleep."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a young woman striking a mock-heroic pose in pajamas in a dark bedroom, chin raised defiantly, laptop glowing beside her, medium shot, dim night light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman in pajamas standing in a dark bedroom at night with arms crossed and a defiant, mock-confident face, messy hair and tired eyes, walking away from her unmade bed. Medium shot, cool moonlight and the glow from a desk lamp in the background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈslipɪz fɚ ðə ˈwik/"
       }
     },
     {
       "id": "08",
       "text": "I'm going to finish my essay now.",
       "speaker": "Betty",
-      "ipa": "/aɪm ˈɡʌnə ˈfɪnɪʃ maɪ ˈɛseɪ naʊ/",
+      "ipa": "/aɪm ɡənə ˈfɪnɪʃ maɪ ˈɛseɪ ˈnaʊ/",
       "image": "rednote/betty-ep10/08.webp",
       "sourcePanels": [
         15,
@@ -567,66 +590,59 @@
       ],
       "focus": "essay",
       "analysis": {
-        "translation": "我这就把论文写完。",
+        "translation": "我现在就去把论文写完。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American English, the sound of a student converting insomnia into productivity. \"Essay\" is the standard American word for a school or college paper, and be going to announces the freshly formed intention; the final panel of the video is a black caption card, but the line itself is ordinary spoken English.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; in American speech \"going to\" is usually pronounced \"gonna\", and \"essay\" is the normal word for a school writing assignment.",
           "evidence": [
-            "\"Essay\" in American schools means an assigned paper, not only the literary form",
-            "\"Going to\" for a decision formed on the spot is the natural American future here",
-            "Sentence-final \"now\" as a pivot marker (starting this instant) is idiomatic American usage"
+            "\"I'm going to\" + verb is the standard way to announce an intention, here decided on the spot after giving up on sleep.",
+            "\"finish my essay\" is a natural collocation for completing a written assignment.",
+            "\"now\" at the end marks the immediate switch of plans."
           ]
         },
         "terms": [
           {
             "term": "essay",
-            "chinese": "（课程）论文，作文",
+            "chinese": "论文；文章（课程作业）",
             "ipa": "/ˈɛseɪ/",
-            "originalMeaning": "In American school life, a written assignment of a few pages on a set topic — the five-paragraph essay is a rite of passage. In literary life it also names the short nonfiction form of Montaigne and Emerson; context (my essay, due tomorrow) selects the homework sense here.",
+            "originalMeaning": "A short piece of writing on one subject, especially a school or college assignment; here, the paper she has been putting off.",
             "synonyms": [
               "paper",
               "assignment",
               "composition"
             ],
-            "antonyms": [
-              "exam",
-              "problem set"
-            ],
+            "antonyms": [],
             "examples": [
-              "She finished her history essay at two in the morning.",
-              "The application essay took him five drafts."
+              "My college application essay is due next week.",
+              "Our history professor wants a five-page essay on the Civil War."
             ],
-            "historicalEvolution": "Essay comes from French essai, \"a trial, an attempt\" — Montaigne named his attempts at self-study Essais in 1580. English borrowed both the word and the modesty; American schooling then domesticated it into the name of the standard homework paper."
+            "historicalEvolution": "From French essai, \"an attempt\", via Montaigne's Essais (1580); it entered English in the late 16th century for a short prose composition, and later became the standard word for a student's written assignment."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm ˈɡoʊɪŋ tu ˈfɪnɪʃ maɪ ˈɛseɪ naʊ/",
-          "fastIpa": "/aɪm ˈɡʌnə ˈfɪnɪʃ maɪ ˈɛseɪ naʊ/",
-          "carefulSpeakerGuide": "I'm GO-ing to FIN-ish my ESS-ay NOW",
+          "slowIpa": "/aɪm ˈɡoʊɪŋ tu ˈfɪnɪʃ maɪ ˈɛseɪ ˈnaʊ/",
+          "fastIpa": "/aɪm ɡənə ˈfɪnɪʃ maɪ ˈɛseɪ ˈnaʊ/",
+          "carefulSpeakerGuide": "i'm GO-ing to / FIN-ish my ES-say / NOW",
           "fastSpeechFeatures": [
-            "\"Going to\" reduces to gonna [ˈɡʌnə], the natural form for an intention announced aloud.",
-            "\"My\" stays light and the sentence's weight shifts to ESS-ay NOW at the end."
+            "\"going to\": reduced to \"gonna\" [ɡənə], the normal informal American form before a verb.",
+            "\"my\": unstressed and short.",
+            "\"essay\": stress on the first syllable, [ˈɛseɪ]."
           ],
-          "intonationAndChunking": "I'm going to finish my essay now ↘. One purposeful thought group; the final NOW gets a decisive little peak, like a starting gun.",
-          "keyDifference": "Careful delivery spells out \"going to\" in full; fluent delivery collapses it to gonna, which is precisely what makes the resolve sound spontaneous."
+          "intonationAndChunking": "I'm gonna FINish my ESsay / NOW ↘ — focus on \"finish\" and the final \"now\", which carries the decisive fall.",
+          "keyDifference": "Carefully, \"going to\" has three syllables; fluently it becomes \"gonna\", so the whole line sounds like \"I'm gonna FIN-ish my ES-say NOW\"."
         },
-        "naturalSpeechIpa": "/aɪm ˈɡʌnə ˈfɪnɪʃ maɪ ˈɛseɪ naʊ/",
         "grammar": {
-          "structure": "Future-intention clause: subject I + 'm going to + verb finish + object \"my essay\" + time adverb now in final position.",
+          "structure": "Single main clause: subject \"I\" + \"'m going to\" + infinitive \"finish\" + object \"my essay\" + time adverb \"now\".",
           "points": [
             {
-              "label": "be going to for a formed intention",
+              "label": "be going to for an intention",
               "excerpt": "I'm going to finish",
-              "explanation": "Going to presents the essay-finishing as a decision already taken, the natural sequel to her surrender speech. Will would sound like a promise extracted from her; going to is her own plan."
-            },
-            {
-              "label": "Sentence-final now as a pivot",
-              "excerpt": "now",
-              "explanation": "Final now does not merely locate the action in time; it marks the turning point — from this moment, the night changes purpose. Moving it earlier (\"I'm now going to...\") would sound formal and written."
+              "explanation": "\"Be going to\" announces an intention she now has; \"I'll finish\" would also work as a spontaneous decision, but \"going to\" sounds more resolved."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a young woman in pajamas typing at a glowing laptop at a desk in a dark room, determined expression, a mug beside her, medium shot, screen light on her face. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman in pajamas sitting at a desk at night typing on a laptop, a mug of coffee beside her, the dark bedroom lit only by the screen and a small desk lamp, her expression wired and determined. Medium shot from behind and to the side, the screen turned away from the camera. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪm ɡənə ˈfɪnɪʃ maɪ ˈɛseɪ ˈnaʊ/"
       }
     }
   ]

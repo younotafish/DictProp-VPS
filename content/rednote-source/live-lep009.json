@@ -13,89 +13,96 @@
       "id": "01",
       "text": "So, did you ever text him back?",
       "speaker": "跑者之一",
-      "ipa": "/soʊ dɪdʒə ˈɛvɚ tɛkstɪm bæk/",
+      "ipa": "/soʊ dɪdʒə ˈɛvɚ ˈtɛks ɪm ˈbæk/",
       "image": "rednote/live-lep009/01.webp",
       "sourcePanels": [
         2
       ],
       "focus": "text him back",
       "analysis": {
-        "translation": "所以，你后来到底回他消息了没有？",
+        "translation": "所以，你后来到底回他消息了没？",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — 'text him back' is the everyday American way to ask whether someone replied to a text message, and 'did you ever...?' adds the pressing, gossipy tone of friends following up on a story.",
+          "explanation": "Yes — natural casual American speech; using the simple past with \"ever\" to ask whether something has happened yet is especially typical of American English.",
           "evidence": [
-            "'text back' is the standard phrasal verb for replying to a text message in American speech.",
-            "'ever' inside a yes/no question presses for a final answer: 'so, in the end, did you...?'"
+            "\"did you ever text him back\" uses the simple past where British speakers lean toward the present perfect: \"Have you texted him back yet?\"",
+            "\"ever\" here means \"at any point since we last talked\", a conversational American use that implies the listener had been putting it off.",
+            "\"text him back\" treats text as a verb with a return particle, the standard everyday way Americans talk about replying to a message.",
+            "Opening \"So,\" signals a return to a topic already in the air, typical of relaxed conversation between friends."
           ]
         },
         "terms": [
           {
-            "term": "text back",
-            "chinese": "回短信；回消息",
-            "ipa": "/tɛkst bæk/",
-            "originalMeaning": "To reply to someone's text message. Here the pronoun object 'him' sits between the verb and the particle: 'text him back'.",
+            "term": "text someone back",
+            "chinese": "回某人短信；回消息",
+            "ipa": "/ˈtɛkst ˌsʌmwʌn ˈbæk/",
+            "originalMeaning": "To reply to someone's text message; here the friend asks whether she ever answered the guy who messaged her.",
             "synonyms": [
-              "reply to his text",
-              "message him back",
-              "respond to his text"
+              "reply to",
+              "message someone back",
+              "get back to"
             ],
             "antonyms": [
-              "leave him on read",
-              "ignore his text"
+              "leave someone on read",
+              "ghost"
             ],
             "examples": [
-              "She finally texted me back after two days.",
-              "If he doesn't text back by tonight, I'll call him."
+              "Sorry I didn't text you back last night — my phone died.",
+              "If he doesn't text me back by Friday, I'm moving on."
             ],
-            "historicalEvolution": "Text became a verb only after SMS spread in the 1990s–2000s; 'text back' follows the older phrasal pattern of 'call back' and 'write back'."
+            "historicalEvolution": "Text as a verb meaning to send an SMS spread around 2000 with mobile phones; \"text back\" follows the older pattern of \"call back\" and \"write back\"."
           },
           {
-            "term": "ever",
-            "chinese": "（疑问句中）到底、究竟",
-            "ipa": "/ˈɛvɚ/",
-            "originalMeaning": "In questions, 'ever' presses for whether something happened at any point; it does not mean 'always' here. It turns a plain question into 'so, did you or didn't you?'",
+            "term": "did you ever",
+            "chinese": "你到底有没有……；后来……了吗",
+            "ipa": "/ˈdɪd ju ˈɛvɚ/",
+            "originalMeaning": "A question opener asking whether something happened at any point, often implying the listener was hesitating; here it asks whether she finally replied.",
             "synonyms": [
-              "at any point",
-              "in the end"
+              "have you ... yet",
+              "did you end up"
             ],
             "antonyms": [],
             "examples": [
-              "Did you ever find your keys?",
-              "Did she ever apologize for that?"
+              "Did you ever hear back from that job in Denver?",
+              "Did you ever get your deposit back from the landlord?"
             ],
-            "historicalEvolution": "Ever comes from Old English æfre, 'at any time'; its use as a question intensifier developed in informal speech."
+            "historicalEvolution": "Ever, from Old English æfre, has long meant \"at any time\"; using it with the simple past in yet-type questions is a well-established feature of American usage."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/soʊ dɪd jə ˈɛvɚ tɛkst hɪm bæk/",
-          "fastIpa": "/soʊ dɪdʒə ˈɛvɚ tɛkstɪm bæk/",
-          "carefulSpeakerGuide": "SO, did you EV-er TEXT him BACK?",
+          "slowIpa": "/ˈsoʊ | dɪd ju ˈɛvɚ ˈtɛkst hɪm ˈbæk/",
+          "fastIpa": "/soʊ dɪdʒə ˈɛvɚ ˈtɛks ɪm ˈbæk/",
+          "carefulSpeakerGuide": "SO / did you EV-er TEXT him BACK",
           "fastSpeechFeatures": [
-            "'did you' palatalizes to /dɪdʒə/ in fluent speech.",
-            "'him' loses its /h/ and reduces to /ɪm/ after 'text'.",
-            "'So' opens the turn as a topic-resuming marker with a slight rise."
+            "\"did you\": /d/ + /j/ coalesce into /dʒ/ and \"you\" weakens, giving [dɪdʒə].",
+            "\"text him\": the final /t/ of \"text\" is usually dropped between /s/ and the next word, [tɛks].",
+            "\"him\": the /h/ drops in an unstressed object pronoun and links to the preceding /s/, [tɛksɪm]."
           ],
-          "intonationAndChunking": "So, / did you ever TEXT him BACK? ↗ — the question rises at the end, with the focus on whether she replied at all.",
-          "keyDifference": "Careful delivery keeps 'did you' and 'text him' separate; fluent delivery fuses 'did you' into /dɪdʒə/ and drops the h of 'him'."
+          "intonationAndChunking": "So, ↘ / did you EVer text him BACK? ↗ — a short lead-in, then a yes/no question rising at the end; focus on BACK, the reply.",
+          "keyDifference": "Careful delivery keeps \"did you\" and \"text him\" as separate words; fluent speech runs them together as \"didja\" and \"teksim\"."
         },
-        "naturalSpeechIpa": "/soʊ dɪdʒə ˈɛvɚ tɛkstɪm bæk/",
         "grammar": {
-          "structure": "A yes/no question: discourse marker 'So' + inverted auxiliary 'did' + subject 'you' + intensifier 'ever' + verb phrase 'text him back'.",
+          "structure": "Discourse marker \"So\" + yes/no question with do-support: auxiliary \"did\" + subject \"you\" + adverb \"ever\" + phrasal verb \"text him back\".",
           "points": [
             {
-              "label": "Phrasal verb with split object",
-              "excerpt": "text him back",
-              "explanation": "The phrasal verb 'text back' (reply by text) takes a pronoun object between verb and particle: 'text him back', never 'text back him'."
+              "label": "Discourse marker",
+              "excerpt": "So,",
+              "explanation": "\"So\" here doesn't mean \"therefore\"; it reopens a topic the friends were already discussing and invites an update."
             },
             {
-              "label": "'ever' as question intensifier",
-              "excerpt": "did you ever",
-              "explanation": "In informal questions 'ever' asks whether something happened at any point up to now, adding a 'so, in the end' pressure that plain 'Did you text him back?' lacks."
+              "label": "Simple past with ever in a yes/no question",
+              "excerpt": "did you ever text him back",
+              "explanation": "American English often uses the simple past with \"ever\" for something that could have happened up to now; \"Have you texted him back yet?\" is the present-perfect alternative."
+            },
+            {
+              "label": "Phrasal verb with pronoun object",
+              "excerpt": "text him back",
+              "explanation": "A pronoun object must go between the verb and the particle: \"text him back\", never \"text back him\"."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo, four joggers running four abreast on a suburban sidewalk in morning light, one turning her head mid-conversation as if gossiping, eye-level medium shot, natural daylight, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of four young adult friends jogging side by side on a city sidewalk in morning light, one woman turning her head to ask the woman next to her a curious question while both smile mid-stride; tree-lined street, soft natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/soʊ dɪdʒə ˈɛvɚ ˈtɛks ɪm ˈbæk/"
       }
     },
     {
@@ -109,66 +116,64 @@
       ],
       "focus": "Excuse me",
       "analysis": {
-        "translation": "不好意思！（借过一下）",
+        "translation": "不好意思！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Excuse me!' is the universal American attention-getter for politely interrupting or asking people to move; with the exclamation it becomes a firm request for passage, not an apology.",
+          "status": "shared",
+          "explanation": "Yes — the standard polite way everywhere in English to get strangers' attention before asking them to move.",
           "evidence": [
-            "'Excuse me' is the default polite interruption formula in American English, used for attention, light apologies, and asking to pass.",
-            "Addressed to a group blocking a path, it functions as 'please let me through'."
+            "\"Excuse me!\" said loudly with a rise is how Americans call out to people blocking the way; it is a polite attention-getter rather than an apology.",
+            "Americans also use it to ask to pass someone in a crowd, which fits a woman approaching runners from behind."
           ]
         },
         "terms": [
           {
-            "term": "Excuse me",
-            "chinese": "不好意思；借过",
+            "term": "excuse me",
+            "chinese": "打扰一下；劳驾",
             "ipa": "/ɪkˈskjuz mi/",
-            "originalMeaning": "A fixed polite formula used to get attention, apologize lightly, or ask to pass. The woman uses it to stop the runners and ask for room.",
+            "originalMeaning": "A polite phrase used to get someone's attention, ask to pass, or apologize for a small social slip; here it calls out to runners blocking her path.",
             "synonyms": [
               "pardon me",
-              "sorry to interrupt"
+              "sorry",
+              "hey there"
             ],
-            "antonyms": [
-              "move!",
-              "out of the way!"
-            ],
+            "antonyms": [],
             "examples": [
               "Excuse me, is this seat taken?",
-              "Excuse me, could I get past you?"
+              "Excuse me — could I squeeze past you to get to the window?"
             ],
-            "historicalEvolution": "From the verb 'excuse' (Latin excusare, 'to free from blame'); the standalone formula became standard polite usage in the 19th century."
+            "historicalEvolution": "Excuse comes through Old French from Latin excusare, \"to free from blame\"; the request form \"excuse me\" was a fixed politeness formula by the early modern period."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪkˈskjuz mi/",
+          "slowIpa": "/ɪkˈskjuz ˈmi/",
           "fastIpa": "/skjuz mi/",
-          "carefulSpeakerGuide": "ex-CUSE me!",
+          "carefulSpeakerGuide": "ex-CUSE me",
           "fastSpeechFeatures": [
-            "In quick speech the first syllable reduces and 'Excuse me' can sound like /skjuz mi/.",
-            "Stress falls on '-cuse', giving the call its carrying power."
+            "\"Excuse\": the unstressed first syllable is often reduced almost to nothing, so it sounds like [skjuz].",
+            "\"me\" is unstressed and attached to the verb, [skjuzmi]."
           ],
-          "intonationAndChunking": "Ex-CUSE me! ↗ — a short rising call, pitched to reach the runners ahead of her.",
-          "keyDifference": "Careful delivery gives three full syllables; fluent delivery clips the first syllable and leans on the stressed '-cuse'."
+          "intonationAndChunking": "ex-CUSE me! ↗ — one thought group; called out to strangers it often rises or stays high to get attention.",
+          "keyDifference": "Careful speech says all three syllables, \"ik-SKYOOZ me\"; in a hurried call it can shrink to \"'scuse me\"."
         },
-        "naturalSpeechIpa": "/skjuz mi/",
         "grammar": {
-          "structure": "A fixed-formula utterance: the set phrase 'Excuse me' functioning as a complete speech act.",
+          "structure": "Fixed imperative formula: verb \"Excuse\" + object \"me\".",
           "points": [
             {
-              "label": "Formulaic utterance",
+              "label": "Fixed expression (imperative)",
               "excerpt": "Excuse me",
-              "explanation": "Historically an imperative ('excuse me' = forgive me), it now works as a standalone politeness formula; no subject or object needs to be added."
+              "explanation": "Grammatically an imperative, but it works as a set politeness formula; it isn't a real command to forgive the speaker."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a young mother with a baby stroller calling out to a group of joggers blocking the sidewalk ahead of her, suburban street, morning light, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young mother pushing a stroller on a city sidewalk, raising one hand and calling out politely toward four joggers running four abreast ahead of her and blocking the walkway; morning daylight, eye-level camera. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/skjuz mi/"
       }
     },
     {
       "id": "03",
       "text": "Could you run single file?",
       "speaker": "推车女",
-      "ipa": "/kədʒə rʌn ˈsɪŋɡəl faɪl/",
+      "ipa": "/kʊdʒə ˈrʌn ˌsɪŋɡl̩ ˈfaɪl/",
       "image": "rednote/live-lep009/03.webp",
       "sourcePanels": [
         6
@@ -177,70 +182,87 @@
       "analysis": {
         "translation": "你们能排成一列跑吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'single file' is the standard American term for moving in a single line, used by teachers, hikers, and tour guides alike, and the 'Could you...?' frame is the default polite request.",
+          "status": "shared",
+          "explanation": "Yes — natural, polite request wording in American and British English alike.",
           "evidence": [
-            "'single file' is the fixed American phrase for one-behind-the-other movement, the opposite of 'side by side'.",
-            "'Could you + verb' is softer and more polite than 'Can you' for a request to a stranger."
+            "\"single file\" used directly after the verb as an adverbial (\"run single file\") is ordinary everyday usage; \"in single file\" is also heard.",
+            "\"Could you ...?\" is the standard polite request form for asking strangers to change what they are doing."
           ]
         },
         "terms": [
           {
             "term": "single file",
-            "chinese": "排成一列；纵列",
-            "ipa": "/ˈsɪŋɡəl faɪl/",
-            "originalMeaning": "In a line of people one behind another. She asks the four runners to stop running abreast and form one line so she can pass.",
+            "chinese": "排成一列；一个接一个",
+            "ipa": "/ˌsɪŋɡəl ˈfaɪl/",
+            "originalMeaning": "In a line, one behind another; here she asks the runners to stop running abreast and line up so she can pass.",
             "synonyms": [
-              "in a single line",
-              "one behind the other"
+              "in a line",
+              "one behind the other",
+              "in a column"
             ],
             "antonyms": [
               "side by side",
-              "four abreast"
+              "abreast"
             ],
             "examples": [
-              "The teacher had the kids walk single file to the gym.",
-              "The trail is narrow, so hikers go single file."
+              "The trail gets steep here, so we'll have to hike single file.",
+              "The kids walked single file down the hallway to the cafeteria."
             ],
-            "historicalEvolution": "'File' for a line of people comes from military usage (French file, a row of soldiers); 'single file' has been the everyday term since the 19th century."
+            "historicalEvolution": "File in the sense of a line of soldiers one behind another dates from the 16th century, from French file \"row\"; \"single file\" is recorded from the late 1600s."
+          },
+          {
+            "term": "Could you ...?",
+            "chinese": "你能不能……？",
+            "ipa": "/ˈkʊd ju/",
+            "originalMeaning": "A polite way to ask someone to do something, softer than \"Can you\"; here it frames a request to strangers.",
+            "synonyms": [
+              "Would you mind ...?",
+              "Can you ...?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Could you turn the music down a little?",
+              "Could you send me the slides after the meeting?"
+            ],
+            "historicalEvolution": "Could, the past form of can, has long been used to make requests more tentative and therefore more polite."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/kʊd jə rʌn ˈsɪŋɡəl faɪl/",
-          "fastIpa": "/kədʒə rʌn ˈsɪŋɡəl faɪl/",
-          "carefulSpeakerGuide": "could you RUN SIN-gle FILE?",
+          "slowIpa": "/kʊd ju ˈrʌn ˌsɪŋɡəl ˈfaɪl/",
+          "fastIpa": "/kʊdʒə ˈrʌn ˌsɪŋɡl̩ ˈfaɪl/",
+          "carefulSpeakerGuide": "could you RUN / single FILE",
           "fastSpeechFeatures": [
-            "'could you' compresses to /kədʒə/ in fluent requests.",
-            "The /d/ of 'could' assimilates before 'you'.",
-            "The question rise lands on 'file'."
+            "\"Could you\": /d/ + /j/ merge into /dʒ/ and \"you\" weakens, [kʊdʒə].",
+            "\"single\": the second syllable becomes a syllabic /l/, [ˈsɪŋɡl̩].",
+            "\"file\" ends with a dark /l/, [faɪɫ]."
           ],
-          "intonationAndChunking": "Could you run / SINGLE FILE? ↗ — two thought groups, rising at the end as a genuine request.",
-          "keyDifference": "Careful speech separates 'could you'; fluent speech fuses it into /kədʒə/ and carries the question on the final rise."
+          "intonationAndChunking": "Could you RUN / single FILE? ↗ — a polite yes/no request rising at the end; focus on FILE, the arrangement she wants.",
+          "keyDifference": "Careful speech separates \"could\" and \"you\"; fluent speech says \"couldja\" and puts the main stress on \"file\"."
         },
-        "naturalSpeechIpa": "/kədʒə rʌn ˈsɪŋɡəl faɪl/",
         "grammar": {
-          "structure": "A polite request question: modal 'could' + subject 'you' + verb 'run' + manner complement 'single file'.",
+          "structure": "Yes/no question used as a request: modal \"Could\" + subject \"you\" + verb \"run\" + adverbial \"single file\".",
           "points": [
             {
-              "label": "Modal request",
-              "excerpt": "Could you run",
-              "explanation": "'Could you...?' asks about willingness politely; it is not asking about past ability here."
+              "label": "Modal question as a polite request",
+              "excerpt": "Could you",
+              "explanation": "The question form with \"could\" is an indirect request; it's softer than the imperative \"Run single file!\" and suits speaking to strangers."
             },
             {
-              "label": "Manner phrase as complement",
-              "excerpt": "run single file",
-              "explanation": "'Single file' works like an adverbial describing how to run; the verb 'run' needs no object."
+              "label": "Noun phrase as adverbial",
+              "excerpt": "single file",
+              "explanation": "\"Single file\" modifies \"run\" like an adverb, telling how they should run; no preposition is needed, though \"in single file\" is also correct."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a mother with a stroller asking four joggers to move into a single line on a narrow sidewalk, daytime, eye-level medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 eye-level shot of a woman with a stroller on a narrow city sidewalk politely gesturing with her hand in a line motion to four joggers running abreast toward her, the joggers slowing and looking over; overcast daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kʊdʒə ˈrʌn ˌsɪŋɡl̩ ˈfaɪl/"
       }
     },
     {
       "id": "04",
       "text": "I can't get through with the stroller.",
       "speaker": "推车女",
-      "ipa": "/aɪ kænt ɡɛt θru wɪððə ˈstroʊlɚ/",
+      "ipa": "/aɪ ˈkæn ɡɛt ˈθru wɪð ðə ˈstroʊlɚ/",
       "image": "rednote/live-lep009/04.webp",
       "sourcePanels": [
         7
@@ -250,175 +272,209 @@
         "translation": "我推着婴儿车过不去。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — 'get through' for passing a blocked space and 'stroller' for a baby's pushchair are both standard American; a Briton would more likely say 'buggy' or 'pushchair'.",
+          "explanation": "Yes — natural American wording; \"stroller\" is the American word, where British speakers say \"pushchair\" or \"buggy\".",
           "evidence": [
-            "'stroller' is the normal American word; British English prefers 'pushchair' or 'buggy'.",
-            "'get through' is the everyday phrasal verb for passing an obstruction."
+            "\"stroller\" is the standard American term for a baby's push chair.",
+            "\"get through\" is the everyday phrasal verb for passing through a narrow or blocked space.",
+            "\"with the stroller\" expresses what she has with her that makes passing impossible, a natural use of \"with\"."
           ]
         },
         "terms": [
           {
             "term": "get through",
-            "chinese": "通过；穿过（障碍）",
-            "ipa": "/ɡɛt θru/",
-            "originalMeaning": "To manage to pass a blocked or narrow space. With the stroller she physically cannot get past the wall of runners.",
+            "chinese": "通过；过去",
+            "ipa": "/ˌɡɛt ˈθru/",
+            "originalMeaning": "To pass through a narrow, crowded, or blocked space; here she can't pass the runners on the sidewalk. It also means to survive a hard period or to reach someone by phone.",
             "synonyms": [
               "get past",
-              "squeeze through",
-              "make it through"
+              "get by",
+              "squeeze through"
             ],
             "antonyms": [
               "get stuck",
               "be blocked"
             ],
             "examples": [
-              "The couch is too wide to get through the door.",
-              "Ambulances couldn't get through the traffic."
+              "Can you move your bag? I can't get through.",
+              "There was so much traffic we couldn't get through downtown before noon."
             ],
-            "historicalEvolution": "'Through' is Old English þurh; the phrasal verb 'get through' (pass, finish, reach) grew from the general verb 'get' plus a path preposition."
+            "historicalEvolution": "A combination of get with the adverb through, recorded in the physical sense since Middle English; the figurative senses developed later."
           },
           {
             "term": "stroller",
-            "chinese": "婴儿车",
+            "chinese": "婴儿车；手推童车",
             "ipa": "/ˈstroʊlɚ/",
-            "originalMeaning": "A light folding chair on wheels for pushing a baby or toddler; the American term for what British speakers call a pushchair or buggy.",
+            "originalMeaning": "A small folding push chair in which a baby or toddler sits; here it is the bulky thing that can't fit past the runners.",
             "synonyms": [
-              "pushchair (British)",
-              "buggy (British)"
+              "baby carriage",
+              "pushchair",
+              "buggy"
             ],
             "antonyms": [],
             "examples": [
-              "She folded the stroller and put it in the trunk.",
-              "He jogs with a running stroller every morning."
+              "We folded the stroller and put it in the trunk.",
+              "The museum has an elevator, so bringing a stroller is no problem."
             ],
-            "historicalEvolution": "From 'stroll' (to walk leisurely): a stroller was first a light carriage for strolling with a child, a term in use since the early 20th century."
+            "historicalEvolution": "From stroll, \"to walk leisurely\"; stroller originally meant a person taking a stroll and came to name the baby carriage in American English in the early 20th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ kænt ɡɛt θru wɪð ðə ˈstroʊlɚ/",
-          "fastIpa": "/aɪ kænt ɡɛt θru wɪððə ˈstroʊlɚ/",
-          "carefulSpeakerGuide": "I CAN'T get THROUGH with the STROLL-er",
+          "slowIpa": "/aɪ ˈkænt ˌɡɛt ˈθru wɪð ðə ˈstroʊlɚ/",
+          "fastIpa": "/aɪ ˈkæn ɡɛt ˈθru wɪð ðə ˈstroʊlɚ/",
+          "carefulSpeakerGuide": "i CAN'T get THROUGH / with the STROLL-er",
           "fastSpeechFeatures": [
-            "'can't' keeps a clear /t/ and full /æ/ — in American English it must stay distinct from 'can'.",
-            "'with the' links as /wɪððə/.",
-            "The /t/ in 'get' is held, not flapped, before the consonant /θ/."
+            "\"can't get\": the /t/ of \"can't\" is usually dropped or glottalized before /ɡ/, [kæn(ʔ) ɡɛt]; the full vowel /æ/ and stress keep it distinct from \"can\".",
+            "\"get through\": the /t/ of \"get\" is unreleased before /θ/, [ɡɛt̚ θru].",
+            "\"with the\": the /ð/ sounds merge into one, [wɪðə]."
           ],
-          "intonationAndChunking": "I can't get THROUGH / with the STROLLER ↘ — a falling statement of fact.",
-          "keyDifference": "Careful delivery separates 'with the'; fluent delivery links them, while 'can't' stays fully stressed so it cannot be misheard as 'can'."
+          "intonationAndChunking": "I CAN'T get THROUGH / with the STROLLer. ↘ — two thought groups, falling at the end; stress on CAN'T and STROLLER, the problem and its cause.",
+          "keyDifference": "Careful speech releases the /t/ in \"can't\" and \"get\"; fluent speech swallows both, so the stressed vowel of \"can't\" carries the negative."
         },
-        "naturalSpeechIpa": "/aɪ kænt ɡɛt θru wɪððə ˈstroʊlɚ/",
         "grammar": {
-          "structure": "One main clause: subject 'I' + negative modal 'can't' + phrasal verb 'get through' + prepositional phrase 'with the stroller'.",
+          "structure": "Main clause: subject \"I\" + negative modal \"can't\" + phrasal verb \"get through\" + prepositional phrase \"with the stroller\".",
           "points": [
             {
-              "label": "Negative modal of possibility",
+              "label": "Modal can for ability (negative)",
               "excerpt": "can't get through",
-              "explanation": "'Can't' denies possibility: the blocked sidewalk makes passing impossible, not merely difficult."
+              "explanation": "\"Can't\" states that passing is physically impossible right now, which implicitly asks them to move."
             },
             {
-              "label": "Accompaniment phrase",
+              "label": "Intransitive phrasal verb",
+              "excerpt": "get through",
+              "explanation": "No object is needed; the space being passed through (the sidewalk) is understood from the situation."
+            },
+            {
+              "label": "Prepositional phrase of accompaniment",
               "excerpt": "with the stroller",
-              "explanation": "'With + noun' names the accompanying object that causes the problem; without the stroller she could slip past."
+              "explanation": "\"With\" means \"while having this with me\" and explains why she can't pass; \"the\" points to the stroller everyone can see."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a mother unable to push her baby stroller past four joggers spread across a sidewalk, frustrated expression, suburban street in daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young mother stopped behind a stroller on a narrow city sidewalk, unable to pass four joggers running abreast who fill the whole width; parked cars and street traffic on one side, a building wall on the other; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈkæn ɡɛt ˈθru wɪð ðə ˈstroʊlɚ/"
       }
     },
     {
       "id": "05",
       "text": "Can't you just wait a second and let us pass?",
       "speaker": "绿衣男",
-      "ipa": "/kæntʃə dʒʌst weɪtə ˈsɛkənd ən lɛtəs pæs/",
+      "ipa": "/ˈkæntʃə dʒəs ˈweɪɾə ˈsɛkən ən ˈlɛɾəs ˈpæs/",
       "image": "rednote/live-lep009/05.webp",
       "sourcePanels": [
         9
       ],
       "focus": "wait a second",
       "analysis": {
-        "translation": "你就不能等一下、让我们先过去吗？",
+        "translation": "你就不能等一下，让我们先过去吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — but note the tone: a negative question like 'Can't you just...?' is natural American English yet sounds impatient and confrontational rather than polite; 'just' and 'a second' minimize the favor he is demanding.",
+          "status": "shared",
+          "explanation": "Yes — natural, slightly irritated everyday wording, common in American and British English.",
           "evidence": [
-            "Negative yes/no questions ('Can't you...?') in American speech usually signal annoyance rather than a neutral request.",
-            "'wait a second' is the standard informal American way to ask for a brief pause."
+            "\"Can't you just ...?\" is a negative question that expresses impatience; \"just\" makes the requested action sound small and obvious.",
+            "\"wait a second\" is the usual casual way to ask for a brief pause; \"second\" means a short time, not literally one second.",
+            "\"let us pass\" is natural, though slightly formal; in casual American speech \"let us by\" or \"let us go by\" is also common."
           ]
         },
         "terms": [
           {
             "term": "wait a second",
-            "chinese": "等一下；稍等",
-            "ipa": "/weɪt ə ˈsɛkənd/",
-            "originalMeaning": "Wait a very short time. He uses it to argue the woman should pause briefly instead of the runners moving.",
+            "chinese": "等一下",
+            "ipa": "/ˈweɪt ə ˈsɛkənd/",
+            "originalMeaning": "To pause briefly; here he wants the woman to stop and wait while the runners go by.",
             "synonyms": [
-              "hold on a second",
-              "wait a moment",
-              "give us a second"
+              "wait a minute",
+              "hang on",
+              "hold on"
+            ],
+            "antonyms": [
+              "go ahead",
+              "keep going"
+            ],
+            "examples": [
+              "Wait a second — I think I left my keys in the car.",
+              "Can you wait a second while I finish this email?"
+            ],
+            "historicalEvolution": "Second as a unit of time comes from medieval Latin secunda minuta, the \"second\" division of an hour; its use for \"a very short time\" is long established."
+          },
+          {
+            "term": "let someone pass",
+            "chinese": "让某人过去",
+            "ipa": "/ˈlɛt ˌsʌmwʌn ˈpæs/",
+            "originalMeaning": "To give way so someone can go past; here he expects her to yield to the runners.",
+            "synonyms": [
+              "let someone by",
+              "make way for",
+              "give way to"
+            ],
+            "antonyms": [
+              "block someone",
+              "stand in someone's way"
+            ],
+            "examples": [
+              "The crowd stepped aside to let the paramedics pass.",
+              "Please pull over and let the ambulance pass."
+            ],
+            "historicalEvolution": "Pass in the sense \"go by\" came into English from Old French passer in the 13th century; \"let pass\" has been used for yielding the way for centuries."
+          },
+          {
+            "term": "Can't you just ...?",
+            "chinese": "你就不能……吗？",
+            "ipa": "/ˈkænt ju ˈdʒʌst/",
+            "originalMeaning": "A negative question used to complain that someone isn't doing something simple and reasonable; here it shows the runner's impatience.",
+            "synonyms": [
+              "Why can't you just ...?",
+              "Couldn't you just ...?"
             ],
             "antonyms": [],
             "examples": [
-              "Wait a second, I need to grab my keys.",
-              "Can't you wait a second? I'm almost done."
+              "Can't you just text me when you're running late?",
+              "Can't you just leave it on the counter?"
             ],
-            "historicalEvolution": "'Second' as a unit of time comes from Latin secunda minuta, the second small division of an hour; 'wait a second' has meant 'a very brief moment' since the 19th century."
-          },
-          {
-            "term": "let us pass",
-            "chinese": "让我们过去",
-            "ipa": "/lɛt ʌs pæs/",
-            "originalMeaning": "Allow us to go by. 'Let + person + bare verb' is the permission pattern; here he demands the right of way.",
-            "synonyms": [
-              "let us through",
-              "let us by"
-            ],
-            "antonyms": [
-              "block our way",
-              "stand in our way"
-            ],
-            "examples": [
-              "Please let us pass, we're late for our gate.",
-              "The guard let us pass after checking our badges."
-            ],
-            "historicalEvolution": "'Let' (Old English lætan, 'to allow') has taken a bare infinitive for over a thousand years: 'let us pass' keeps that ancient pattern."
+            "historicalEvolution": "Negative yes/no questions expecting agreement are long established in English; \"just\" as a minimizer became common in this pattern in modern speech."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/kænt jə dʒʌst weɪt ə ˈsɛkənd ənd lɛt ʌs pæs/",
-          "fastIpa": "/kæntʃə dʒʌst weɪtə ˈsɛkənd ən lɛtəs pæs/",
-          "carefulSpeakerGuide": "CAN'T you just WAIT a SEC-ond and let us PASS?",
+          "slowIpa": "/ˈkænt ju dʒʌst ˈweɪt ə ˈsɛkənd | ænd ˈlɛt ʌs ˈpæs/",
+          "fastIpa": "/ˈkæntʃə dʒəs ˈweɪɾə ˈsɛkən ən ˈlɛɾəs ˈpæs/",
+          "carefulSpeakerGuide": "CAN'T you just WAIT a SEC-ond / and LET us PASS",
           "fastSpeechFeatures": [
-            "'can't you' fuses to /kæntʃə/ in fast speech.",
-            "'wait a' links as /weɪtə/.",
-            "'and' reduces to /ən/ between the two requests."
+            "\"Can't you\": /t/ + /j/ merge into /tʃ/, [ˈkæntʃə].",
+            "\"just wait\": the /t/ of \"just\" drops between /s/ and /w/, [dʒəs].",
+            "\"wait a\" and \"let us\": the /t/ flaps before a vowel, [weɪɾə], [lɛɾəs].",
+            "\"second and\": the /d/ of \"second\" is often lost and \"and\" weakens to [ən]."
           ],
-          "intonationAndChunking": "Can't you just WAIT a second / and let us PASS? ↗ — rises like a question but lands like a complaint.",
-          "keyDifference": "Careful delivery keeps 'can't you' apart; fluent delivery palatalizes it to /kæntʃə/ and reduces 'and' to a whisper."
+          "intonationAndChunking": "CAN'T you just WAIT a second / and let us PASS? ↗ — two thought groups with a rise at the end; the strong stress on CAN'T carries the irritation.",
+          "keyDifference": "Careful speech says each word; fluent, annoyed speech compresses it to \"canchə jəs waiDə sec'n ən leDəs PASS\" with heavy stress on \"can't\"."
         },
-        "naturalSpeechIpa": "/kæntʃə dʒʌst weɪtə ˈsɛkənd ən lɛtəs pæs/",
         "grammar": {
-          "structure": "A negative yes/no question with two coordinated verb phrases: 'wait a second' and 'let us pass', joined by 'and'.",
+          "structure": "Negative yes/no question: modal \"Can't\" + subject \"you\" + adverb \"just\" + two coordinated bare verb phrases, \"wait a second\" and \"let us pass\".",
           "points": [
             {
-              "label": "Negative question as complaint",
+              "label": "Negative question expressing impatience",
               "excerpt": "Can't you just",
-              "explanation": "Formally a question about ability, functionally a protest meaning 'why won't you...?' The added 'just' minimizes the imposition and sharpens the impatience."
+              "explanation": "A negative question suggests the speaker thinks the answer should obviously be yes; it sounds more irritated than \"Could you wait?\""
             },
             {
-              "label": "Causative 'let'",
+              "label": "Coordinated verb phrases",
+              "excerpt": "wait a second and let us pass",
+              "explanation": "Both bare verbs depend on \"can't you\"; the modal isn't repeated before \"let\"."
+            },
+            {
+              "label": "Causative let + object + bare infinitive",
               "excerpt": "let us pass",
-              "explanation": "'Let + object + bare infinitive' asks for permission or non-interference: allow us to pass."
+              "explanation": "\"Let\" takes an object and a bare verb with no \"to\": \"let us pass\", not \"let us to pass\"."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of an annoyed male jogger in a green shirt arguing with a mother and her stroller on a sidewalk, gesturing impatiently, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a male jogger in a green shirt slowing down with an annoyed shrug, facing a young mother with a stroller on a narrow city sidewalk while his three running companions hover behind him; natural morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkæntʃə dʒəs ˈweɪɾə ˈsɛkən ən ˈlɛɾəs ˈpæs/"
       }
     },
     {
       "id": "06",
       "text": "It's a public sidewalk.",
       "speaker": "推车女",
-      "ipa": "/ɪtsə ˈpʌblɪk ˈsaɪdˌwɔk/",
+      "ipa": "/ɪts ə ˈpʌblɪk ˈsaɪwɔk/",
       "image": "rednote/live-lep009/06.webp",
       "sourcePanels": [
         12
@@ -428,63 +484,70 @@
         "translation": "这是公共人行道。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — a short, pointed statement of a shared-space rule; 'sidewalk' is the American word (British: pavement), and stating the obvious like this is a common way to assert one's right of way.",
+          "explanation": "Yes — natural American wording; \"sidewalk\" is the American word, where British speakers say \"pavement\".",
           "evidence": [
-            "'sidewalk' is the American term for the pedestrian path beside a road.",
-            "'public' before a shared facility asserts that no single group owns it."
+            "\"sidewalk\" is distinctively American for the paved path beside a street.",
+            "\"public\" stresses that everyone has an equal right to use it, the point of her argument.",
+            "\"It's a public sidewalk\" is a common short rebuttal in American disputes over shared space."
           ]
         },
         "terms": [
           {
             "term": "public sidewalk",
             "chinese": "公共人行道",
-            "ipa": "/ˈpʌblɪk ˈsaɪdˌwɔk/",
-            "originalMeaning": "A walkway beside a street that belongs to everyone. She invokes it as a rule: the runners have no right to monopolize it.",
+            "ipa": "/ˌpʌblɪk ˈsaɪdwɔk/",
+            "originalMeaning": "A paved path beside a street that everyone may use; here she means the runners have no special claim to it.",
             "synonyms": [
-              "public walkway",
-              "public path"
+              "pavement",
+              "footpath",
+              "walkway"
             ],
             "antonyms": [
-              "private path",
-              "private driveway"
+              "private property",
+              "private path"
             ],
             "examples": [
-              "It's a public sidewalk, so anyone can walk their dog here.",
-              "Blocking a public sidewalk with parked scooters is illegal in many cities."
+              "The city requires homeowners to shovel the public sidewalk in front of their houses.",
+              "You can't park a car on a public sidewalk."
             ],
-            "historicalEvolution": "'Sidewalk' is an American coinage from the early 19th century for the walk at the side of the road; 'public' comes from Latin publicus, 'of the people'."
+            "historicalEvolution": "Sidewalk, \"a walk at the side of a street\", is recorded from the 17th century and became the standard American term, while British English settled on pavement."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪts ə ˈpʌblɪk ˈsaɪdˌwɔk/",
-          "fastIpa": "/ɪtsə ˈpʌblɪk ˈsaɪdˌwɔk/",
+          "slowIpa": "/ɪts ə ˈpʌblɪk ˈsaɪdwɔk/",
+          "fastIpa": "/ɪts ə ˈpʌblɪk ˈsaɪwɔk/",
           "carefulSpeakerGuide": "it's a PUB-lic SIDE-walk",
           "fastSpeechFeatures": [
-            "'It's a' links into /ɪtsə/.",
-            "Stress lands on 'public', the word carrying her argument."
+            "\"It's a\": the /s/ links straight into the weak article, [ɪtsə].",
+            "\"sidewalk\": the /d/ is often dropped before /w/, [ˈsaɪwɔk]; many Americans also merge /ɔ/ with /ɑ/, [ˈsaɪwɑk]."
           ],
-          "intonationAndChunking": "It's a PUBLIC sidewalk ↘ — a firm falling statement, focus on 'public'.",
-          "keyDifference": "Fluent delivery links 'It's a' and stresses 'public'; careful delivery separates the words but keeps the same emphasis."
+          "intonationAndChunking": "It's a PUBlic SIDEwalk. ↘ — one thought group with a firm fall; extra stress on PUBLIC carries her argument.",
+          "keyDifference": "Careful speech keeps the /d/ in \"sidewalk\"; fluent speech drops it and stresses \"public\" to make the point."
         },
-        "naturalSpeechIpa": "/ɪtsə ˈpʌblɪk ˈsaɪdˌwɔk/",
         "grammar": {
-          "structure": "One clause: contracted subject + copula 'It's' + noun-phrase complement 'a public sidewalk'.",
+          "structure": "Main clause: dummy subject \"It\" + contracted \"is\" + noun phrase complement \"a public sidewalk\".",
           "points": [
             {
-              "label": "Copula with classifying complement",
-              "excerpt": "It's a public sidewalk",
-              "explanation": "'Be + noun phrase' classifies the place; the classification itself is her argument — if it is public, no one may block it."
+              "label": "Contraction of it is",
+              "excerpt": "It's",
+              "explanation": "\"It\" refers to the path they are on; the contraction is normal in speech."
+            },
+            {
+              "label": "Indefinite article for classification",
+              "excerpt": "a public sidewalk",
+              "explanation": "\"A\" classifies the sidewalk as one of a type (public ones), which makes the general rule apply; \"the\" would just identify it."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a mother with a stroller standing her ground in front of joggers on a public sidewalk, pointing at the path, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young mother standing firm behind her stroller on a city sidewalk, gesturing at the paved walkway around her as she speaks calmly but firmly to a group of joggers; street and parked cars visible, daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪts ə ˈpʌblɪk ˈsaɪwɔk/"
       }
     },
     {
       "id": "07",
       "text": "I shouldn't have to step into traffic.",
       "speaker": "推车女",
-      "ipa": "/aɪ ˈʃʊdənt hæftə stɛp ˈɪntə ˈtræfɪk/",
+      "ipa": "/aɪ ˈʃʊdn̩ ˈhæftə ˈstɛp ɪntə ˈtræfɪk/",
       "image": "rednote/live-lep009/07.webp",
       "sourcePanels": [
         13,
@@ -492,91 +555,92 @@
       ],
       "focus": "step into traffic",
       "analysis": {
-        "translation": "我不应该被逼得走到车流里去。",
+        "translation": "我不该被逼得走到车道上去。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'shouldn't have to' is the classic American way to protest an unfair obligation, and 'step into traffic' is the natural phrasing for entering the roadway.",
+          "status": "shared",
+          "explanation": "Yes — natural, clear wording in American and British English alike.",
           "evidence": [
-            "'have to' expresses obligation; negated under 'should', it protests that the obligation itself is unjust.",
-            "'traffic' as an uncountable noun for moving vehicles is standard American usage."
+            "\"shouldn't have to\" is the standard way to say that being forced to do something is unfair.",
+            "\"step into traffic\" is the everyday collocation for stepping off the curb into the road where cars are moving.",
+            "\"traffic\" here means the moving cars, not congestion."
           ]
         },
         "terms": [
           {
             "term": "shouldn't have to",
-            "chinese": "本不该被迫；没道理非得",
-            "ipa": "/ˈʃʊdənt hæv tə/",
-            "originalMeaning": "It is unfair that I am obliged to. She protests that the runners' behavior forces her out into the street.",
+            "chinese": "不应该被迫……；本不该……",
+            "ipa": "/ˈʃʊdənt ˈhæf tu/",
+            "originalMeaning": "Used to say that a burden or obligation is unfair or unreasonable; here she objects to being made to leave the sidewalk.",
             "synonyms": [
-              "shouldn't be made to",
-              "shouldn't need to"
+              "shouldn't be forced to",
+              "shouldn't be made to"
             ],
             "antonyms": [
               "should have to",
-              "am supposed to"
+              "deserve to have to"
             ],
             "examples": [
-              "You shouldn't have to pay for their mistake.",
-              "I shouldn't have to remind you every time."
+              "You shouldn't have to pay extra just to choose your seat.",
+              "Nobody should have to work three jobs to pay rent."
             ],
-            "historicalEvolution": "'Have to' replaced older 'must' as the everyday obligation form in the 19th century; 'shouldn't have to' became the standard protest formula in the 20th."
+            "historicalEvolution": "Combines should, expressing what is right, with \"have to\", expressing obligation; \"have to\" in this sense became common in early modern English."
           },
           {
             "term": "step into traffic",
-            "chinese": "走进车流；走到车行道上",
-            "ipa": "/stɛp ˈɪntə ˈtræfɪk/",
-            "originalMeaning": "To walk out into the road where cars are moving. It names the dangerous alternative the runners are forcing on her.",
+            "chinese": "走到车流里；走上车道",
+            "ipa": "/ˈstɛp ˌɪntu ˈtræfɪk/",
+            "originalMeaning": "To move off the sidewalk into the street among moving cars, usually dangerous; here it's what she'd have to do to get around the runners.",
             "synonyms": [
               "walk into the street",
-              "step out into the road"
+              "step off the curb"
             ],
             "antonyms": [
               "stay on the sidewalk",
-              "keep to the curb"
+              "stay on the curb"
             ],
             "examples": [
-              "He stepped into traffic without looking.",
-              "Kids are taught never to step into traffic to chase a ball."
+              "Always look both ways before you step into traffic.",
+              "The crossing guard won't let kids step into traffic until the cars stop."
             ],
-            "historicalEvolution": "'Traffic' came from Italian traffico, 'trade, movement of goods', and by the 19th century meant the movement of vehicles itself."
+            "historicalEvolution": "Traffic, from Italian traffico \"trade\", first meant commerce; the sense \"vehicles moving on a road\" developed in the 19th and 20th centuries."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ ˈʃʊdənt hæv tə stɛp ˈɪntu ˈtræfɪk/",
-          "fastIpa": "/aɪ ˈʃʊdənt hæftə stɛp ˈɪntə ˈtræfɪk/",
-          "carefulSpeakerGuide": "I SHOULD-n't HAVE to step IN-to TRAF-fic",
+          "slowIpa": "/aɪ ˈʃʊdənt ˈhæv tu ˈstɛp ˌɪntu ˈtræfɪk/",
+          "fastIpa": "/aɪ ˈʃʊdn̩ ˈhæftə ˈstɛp ɪntə ˈtræfɪk/",
+          "carefulSpeakerGuide": "i SHOULD-n't HAVE to / STEP into TRAF-fic",
           "fastSpeechFeatures": [
-            "'have to' reduces to /hæftə/, with /v/ devoicing to /f/ before 'to'.",
-            "'into' weakens to /ɪntə/ in fluent speech.",
-            "Stress peaks on 'step' and 'traffic', the danger words."
+            "\"shouldn't\": the /d/ is followed by a syllabic /n/ and the final /t/ is usually dropped or glottalized, [ˈʃʊdn̩].",
+            "\"have to\": /v/ devoices to /f/ before /t/ and \"to\" weakens, [ˈhæftə].",
+            "\"into\": unstressed, the vowel of \"to\" reduces, [ɪntə]."
           ],
-          "intonationAndChunking": "I shouldn't HAVE to / step into TRAFFIC ↘ — protest in the first group, danger in the second.",
-          "keyDifference": "Careful delivery says 'have to' in full; fluent delivery compresses it to /hæftə/ while 'shouldn't' stays strong."
+          "intonationAndChunking": "I SHOULDn't HAVE to / step into TRAFfic. ↘ — two thought groups; focus on SHOULDN'T and TRAFFIC, the injustice and the danger.",
+          "keyDifference": "Careful speech says \"have to\" with /v/ and a full \"to\"; fluent speech says \"hafta\" and drops the /t/ of \"shouldn't\"."
         },
-        "naturalSpeechIpa": "/aɪ ˈʃʊdənt hæftə stɛp ˈɪntə ˈtræfɪk/",
         "grammar": {
-          "structure": "One clause: subject 'I' + modal phrase 'shouldn't have to' + verb phrase 'step into traffic'.",
+          "structure": "Main clause: subject \"I\" + negative modal \"shouldn't\" + semi-modal \"have to\" + verb \"step\" + prepositional phrase \"into traffic\".",
           "points": [
             {
-              "label": "Modal plus obligation",
-              "excerpt": "shouldn't have to step",
-              "explanation": "'Should' judges fairness while 'have to' supplies the obligation: the sentence says the obligation itself is wrong, not that she refuses to move."
+              "label": "Modal + semi-modal of obligation",
+              "excerpt": "shouldn't have to",
+              "explanation": "\"Should\" judges what is right, \"have to\" expresses an external obligation; together they say being forced is unfair. \"I shouldn't step into traffic\" would instead mean it's a bad idea."
             },
             {
-              "label": "Directional phrase",
-              "excerpt": "step into traffic",
-              "explanation": "'Step into + place' marks movement from a safe zone into a dangerous one; 'into', not 'in', carries the crossing."
+              "label": "Preposition of movement",
+              "excerpt": "into traffic",
+              "explanation": "\"Into\" marks movement from outside to inside; \"traffic\" is uncountable with no article, meaning moving vehicles in general."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a mother with a stroller forced toward the curb at the edge of a busy street, cars passing close by, worried expression, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 wide shot of a young mother at the edge of a city curb with her stroller, glancing nervously at passing cars in the street beside her while four joggers block the sidewalk ahead; daylight, eye-level camera. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈʃʊdn̩ ˈhæftə ˈstɛp ɪntə ˈtræfɪk/"
       }
     },
     {
       "id": "08",
       "text": "She's right.",
       "speaker": "酒红女",
-      "ipa": "/ʃiz raɪt/",
+      "ipa": "/ʃiz ˈraɪt̚/",
       "image": "rednote/live-lep009/08.webp",
       "sourcePanels": [
         16
@@ -586,63 +650,63 @@
         "translation": "她说得对。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'She's right' is plain, natural English everywhere; in an argument it is the standard short way to side with someone, and here a runner uses it against her own group.",
+          "explanation": "Yes — the plain, natural way everywhere to side with someone in an argument.",
           "evidence": [
-            "The pattern 'she's/he's right' is the default agreement formula in disputes.",
-            "Its brevity is the point: a mediator's quick concession."
+            "\"She's right\" is the standard short agreement; Americans might add \"You know, she's right\" or \"Honestly, she's right\" to soften turning on a friend.",
+            "\"right\" here means correct in her claim, not morally good."
           ]
         },
         "terms": [
           {
-            "term": "right",
-            "chinese": "对的；有道理的",
-            "ipa": "/raɪt/",
-            "originalMeaning": "Correct in judgment. The runner concedes that the mother's argument, not her own group's, is the fair one.",
+            "term": "be right",
+            "chinese": "说得对；有道理",
+            "ipa": "/bi ˈraɪt/",
+            "originalMeaning": "To be correct in what one says or thinks; here a runner agrees with the woman against her own group.",
             "synonyms": [
-              "correct",
-              "in the right"
+              "have a point",
+              "be correct",
+              "be onto something"
             ],
             "antonyms": [
-              "wrong",
-              "in the wrong"
+              "be wrong",
+              "be mistaken"
             ],
             "examples": [
-              "She's right, we should apologize.",
-              "He's right about the meeting time."
+              "You were right about the restaurant — it was way too loud.",
+              "I hate to admit it, but my mom was right."
             ],
-            "historicalEvolution": "Old English riht meant 'straight, just, correct'; the moral and factual senses have coexisted for over a thousand years."
+            "historicalEvolution": "Right comes from Old English riht, \"straight, just\"; the sense \"correct in judgment\" developed by Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ʃiz raɪt/",
-          "fastIpa": "/ʃiz raɪt/",
+          "slowIpa": "/ʃiz ˈraɪt/",
+          "fastIpa": "/ʃiz ˈraɪt̚/",
           "carefulSpeakerGuide": "she's RIGHT",
           "fastSpeechFeatures": [
-            "The contraction 'she's' /ʃiz/ is the natural spoken form; the full 'she is' would sound stiff.",
-            "The final /t/ of 'right' is unreleased in quick speech."
+            "\"right\": the final /t/ is usually unreleased or glottalized at the end of the phrase, [raɪt̚] or [raɪʔ]."
           ],
-          "intonationAndChunking": "She's RIGHT ↘ — a short falling concession.",
-          "keyDifference": "Almost no difference between careful and fluent delivery here; the contraction is standard in both."
+          "intonationAndChunking": "She's RIGHT. ↘ — one thought group with a fall on RIGHT, the point of agreement.",
+          "keyDifference": "Careful speech releases the final /t/; fluent speech stops it in the throat, so \"right\" ends abruptly."
         },
-        "naturalSpeechIpa": "/ʃiz raɪt/",
         "grammar": {
-          "structure": "One clause: subject 'She' + contracted copula ''s' + adjective complement 'right'.",
+          "structure": "Main clause: subject \"She\" + contracted \"is\" + adjective complement \"right\".",
           "points": [
             {
-              "label": "Contraction in speech",
+              "label": "Linking verb + adjective complement",
               "excerpt": "She's right",
-              "explanation": "Spoken American English contracts 'she is' to 'she's' by default; the uncontracted form would add a contrastive emphasis she does not intend."
+              "explanation": "\"Is\" links the subject to the adjective \"right\"; English needs the verb be here; it cannot be left out."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a woman jogger in a burgundy top raising a calming hand and siding with a mother at a sidewalk standoff, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a female jogger in a burgundy top turning to her running companions on a city sidewalk and nodding toward a young mother with a stroller, a fair-minded expression on her face; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʃiz ˈraɪt̚/"
       }
     },
     {
       "id": "09",
       "text": "That's not fair.",
       "speaker": "酒红女",
-      "ipa": "/ðæts nɑt fɛr/",
+      "ipa": "/ðæts ˈnɑʔ ˈfɛr/",
       "image": "rednote/live-lep009/09.webp",
       "sourcePanels": [
         17
@@ -652,137 +716,164 @@
         "translation": "这样不公平。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'That's not fair' is the universal English protest against unfair treatment, used by children and adults alike; here a runner applies it to her own group, which gives it weight.",
+          "explanation": "Yes — natural everywhere for saying a situation treats someone unjustly.",
           "evidence": [
-            "'fair' for equitable treatment is core shared English.",
-            "The demonstrative 'that' points at the situation just described, a standard argumentative move."
+            "\"That's not fair\" is the everyday phrase for judging that someone is being treated unequally; \"That's not fair to her\" would make the victim explicit.",
+            "\"That\" points back to the situation just described: the woman having to step into traffic."
           ]
         },
         "terms": [
           {
-            "term": "fair",
-            "chinese": "公平的；公正的",
-            "ipa": "/fɛr/",
-            "originalMeaning": "Treating everyone equally and reasonably. She judges her own group's blocking of the sidewalk as unfair to the mother.",
+            "term": "not fair",
+            "chinese": "不公平",
+            "ipa": "/ˌnɑt ˈfɛr/",
+            "originalMeaning": "Unjust or treating people unequally; here it judges that the mother is being forced off the sidewalk.",
             "synonyms": [
-              "just",
-              "reasonable",
-              "equitable"
+              "unfair",
+              "unjust",
+              "not right"
             ],
             "antonyms": [
-              "unfair",
-              "one-sided",
-              "unjust"
+              "fair",
+              "reasonable",
+              "just"
             ],
             "examples": [
-              "It's not fair that he gets two turns.",
-              "A fair rule applies to everyone the same way."
+              "It's not fair that she does all the cleaning.",
+              "Changing the rules halfway through the game isn't fair."
             ],
-            "historicalEvolution": "Old English fæger meant 'beautiful, pleasing'; the sense 'just, equitable' developed in Middle English, and the 'beautiful' sense survives only in old-fashioned phrases like 'fair maiden'."
+            "historicalEvolution": "Fair comes from Old English fæger, \"beautiful\"; the sense \"just, equitable\" developed in Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðæts nɑt fɛr/",
-          "fastIpa": "/ðæts nɑt fɛr/",
-          "carefulSpeakerGuide": "that's not FAIR",
+          "slowIpa": "/ðæts ˈnɑt ˈfɛr/",
+          "fastIpa": "/ðæts ˈnɑʔ ˈfɛr/",
+          "carefulSpeakerGuide": "that's NOT FAIR",
           "fastSpeechFeatures": [
-            "The /t/ in 'not' is held or glottalized before /f/ in quick speech.",
-            "Stress falls on 'fair', the judgment word."
+            "\"not fair\": the /t/ of \"not\" is glottalized or unreleased before /f/, [nɑʔ fɛr].",
+            "\"fair\" is fully rhotic in General American, [fɛr]."
           ],
-          "intonationAndChunking": "That's not FAIR ↘ — a falling verdict.",
-          "keyDifference": "Careful and fluent forms are nearly identical; only the /t/ of 'not' softens with speed."
+          "intonationAndChunking": "That's NOT FAIR. ↘ — one thought group; NOT and FAIR both carry stress, with the fall on FAIR.",
+          "keyDifference": "Careful speech releases the /t/ in \"not\"; fluent speech replaces it with a glottal stop."
         },
-        "naturalSpeechIpa": "/ðæts nɑt fɛr/",
         "grammar": {
-          "structure": "One clause: demonstrative subject 'That' + contracted copula + negated adjective complement 'not fair'.",
+          "structure": "Main clause: demonstrative subject \"That\" + contracted \"is\" + negator \"not\" + adjective complement \"fair\".",
           "points": [
             {
-              "label": "Demonstrative subject",
+              "label": "Demonstrative pronoun referring to a situation",
               "excerpt": "That's",
-              "explanation": "'That' refers back to the whole situation — the runners forcing the mother into traffic — not to a single object."
+              "explanation": "\"That\" refers back to the whole situation just mentioned, not to a single object."
+            },
+            {
+              "label": "Negation of be",
+              "excerpt": "not fair",
+              "explanation": "\"Not\" follows the verb be directly with no do-support; \"That's unfair\" means the same but sounds slightly more formal."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a woman jogger shaking her head at her own running group during a sidewalk disagreement, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 close-up of a female jogger in a burgundy top shaking her head with a sympathetic frown as she looks from her friends to a mother with a stroller squeezed at the curb of a city sidewalk; soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðæts ˈnɑʔ ˈfɛr/"
       }
     },
     {
       "id": "10",
       "text": "We're taking up the whole sidewalk.",
       "speaker": "酒红女",
-      "ipa": "/wɪr ˈteɪkɪŋʌpðə hoʊl ˈsaɪdˌwɔk/",
+      "ipa": "/wɚ ˈteɪkɪn ˈʌp ðə ˈhoʊl ˈsaɪwɔk/",
       "image": "rednote/live-lep009/10.webp",
       "sourcePanels": [
         18
       ],
       "focus": "taking up",
       "analysis": {
-        "translation": "是我们把整条人行道都占满了。",
+        "translation": "我们把整条人行道都占了。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — 'take up' for occupying space is everyday American English, and the present continuous makes it a live admission about what the group is doing right now.",
+          "explanation": "Yes — natural American wording; \"sidewalk\" is the American word, and \"taking up\" is the idiomatic verb for occupying space.",
           "evidence": [
-            "'take up space' is a fixed collocation in American speech.",
-            "The continuous 'we're taking up' describes an ongoing, observable situation."
+            "\"taking up\" is the standard phrasal verb for using or occupying space.",
+            "\"the whole sidewalk\" is idiomatic for the full width; \"sidewalk\" is distinctively American (British: \"pavement\").",
+            "The present progressive admits an ongoing behavior: they are doing it right now."
           ]
         },
         "terms": [
           {
             "term": "take up",
-            "chinese": "占据（空间）",
-            "ipa": "/teɪk ʌp/",
-            "originalMeaning": "To occupy an amount of space or time. Here the four runners occupy the entire width of the sidewalk.",
+            "chinese": "占据；占用",
+            "ipa": "/ˌteɪk ˈʌp/",
+            "originalMeaning": "To fill or occupy space or time; here the four runners fill the full width of the sidewalk.",
             "synonyms": [
               "occupy",
-              "fill up",
-              "use up (space)"
+              "fill",
+              "hog"
             ],
             "antonyms": [
               "free up",
-              "clear"
+              "clear",
+              "make room"
             ],
             "examples": [
-              "The couch takes up half the room.",
-              "These boxes are taking up the whole garage."
+              "This old couch takes up half the living room.",
+              "I don't want to take up too much of your time."
             ],
-            "historicalEvolution": "'Take up' has meant 'occupy (space or time)' since the 16th century, one of many phrasal senses of the versatile verb 'take'."
+            "historicalEvolution": "Take up has many senses going back to Middle English; the sense \"occupy space or time\" is recorded from the early modern period."
+          },
+          {
+            "term": "the whole sidewalk",
+            "chinese": "整条人行道",
+            "ipa": "/ðə ˈhoʊl ˈsaɪdwɔk/",
+            "originalMeaning": "The entire width of the walkway beside a street; here it says no space is left for anyone else.",
+            "synonyms": [
+              "the entire sidewalk",
+              "the full width of the sidewalk"
+            ],
+            "antonyms": [
+              "half the sidewalk",
+              "one side of the sidewalk"
+            ],
+            "examples": [
+              "Their moving boxes blocked the whole sidewalk.",
+              "Kids had covered the whole sidewalk with chalk drawings."
+            ],
+            "historicalEvolution": "Sidewalk is recorded from the 17th century and became the standard American word; whole comes from Old English hal, \"healthy, complete\"."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wɪr ˈteɪkɪŋ ʌp ðə hoʊl ˈsaɪdˌwɔk/",
-          "fastIpa": "/wɪr ˈteɪkɪŋʌpðə hoʊl ˈsaɪdˌwɔk/",
-          "carefulSpeakerGuide": "we're TA-king UP the WHOLE SIDE-walk",
+          "slowIpa": "/wɪr ˈteɪkɪŋ ˈʌp ðə ˈhoʊl ˈsaɪdwɔk/",
+          "fastIpa": "/wɚ ˈteɪkɪn ˈʌp ðə ˈhoʊl ˈsaɪwɔk/",
+          "carefulSpeakerGuide": "we're TAK-ing UP / the WHOLE SIDE-walk",
           "fastSpeechFeatures": [
-            "'taking up the' runs together as /teɪkɪŋʌpðə/.",
-            "'whole' carries heavy stress — it is the admission's key word."
+            "\"We're\": weakened to [wɚ] before the verb.",
+            "\"taking up\": the -ing often becomes [ɪn] and links to \"up\", [teɪkɪnʌp].",
+            "\"sidewalk\": the /d/ drops before /w/, [ˈsaɪwɔk]."
           ],
-          "intonationAndChunking": "We're taking up / the WHOLE sidewalk ↘ — the focus lands on 'whole'.",
-          "keyDifference": "Fluent delivery links the verb phrase into one stream; careful delivery separates each word but keeps the stress on 'whole'."
+          "intonationAndChunking": "We're TAKing UP / the WHOLE sidewalk. ↘ — two thought groups; focus on WHOLE, the extent of the problem.",
+          "keyDifference": "Careful speech says \"we're\" with a clear vowel and \"taking\" with /ŋ/; fluent speech gives \"wer takin' up\" with the weight on \"whole\"."
         },
-        "naturalSpeechIpa": "/wɪr ˈteɪkɪŋʌpðə hoʊl ˈsaɪdˌwɔk/",
         "grammar": {
-          "structure": "One clause in the present continuous: subject 'We' + ''re' + 'taking up' + object 'the whole sidewalk'.",
+          "structure": "Main clause: subject \"We\" + contracted \"are\" + present participle \"taking\" + particle \"up\" + object noun phrase \"the whole sidewalk\".",
           "points": [
             {
-              "label": "Phrasal verb with noun object",
-              "excerpt": "taking up the whole sidewalk",
-              "explanation": "'Take up' here means occupy; a full noun-phrase object follows the particle, unlike a pronoun, which would split the verb ('take it up')."
+              "label": "Present progressive",
+              "excerpt": "We're taking up",
+              "explanation": "The progressive describes what is happening right now; \"We take up\" would describe a habit."
             },
             {
-              "label": "Present continuous for a live situation",
-              "excerpt": "We're taking up",
-              "explanation": "The continuous aspect frames the blocking as happening now and still changeable — part of her concession."
+              "label": "Separable phrasal verb + noun object",
+              "excerpt": "taking up the whole sidewalk",
+              "explanation": "With a long noun object, the particle normally stays next to the verb; with a pronoun it would split: \"taking it up\"."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of four joggers spread across the entire width of a sidewalk seen from behind, leaving no room to pass, daylight, wide shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 overhead-angle shot of four joggers running abreast across the full width of a narrow city sidewalk, a mother with a stroller pressed against the curb in front of them; morning daylight, clear sense of a blocked walkway. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wɚ ˈteɪkɪn ˈʌp ðə ˈhoʊl ˈsaɪwɔk/"
       }
     },
     {
       "id": "11",
       "text": "Okay, but can we at least run side by side?",
       "speaker": "绿衣男",
-      "ipa": "/oʊˈkeɪ bət kən wi ət list rʌn saɪd baɪ saɪd/",
+      "ipa": "/ˌoʊˈkeɪ bət kən wi əˈlis ˈrʌn ˌsaɪbaɪ ˈsaɪd/",
       "image": "rednote/live-lep009/11.webp",
       "sourcePanels": [
         21,
@@ -790,413 +881,462 @@
       ],
       "focus": "side by side",
       "analysis": {
-        "translation": "好吧，但我们至少能两个人并排跑吧？",
+        "translation": "好吧，那我们至少能两人并排跑吧？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is a textbook American bargaining move: concede with 'Okay, but...' and ask for the minimum with 'at least'. 'Side by side' is the standard term for moving two abreast.",
+          "status": "shared",
+          "explanation": "Yes — natural wording everywhere, though in context \"two by two\" or \"in pairs\" would be clearer, since four runners abreast are already side by side.",
           "evidence": [
-            "'at least' softens a counter-offer by asking only for the minimum acceptable outcome.",
-            "'side by side' is the fixed opposite of 'single file' in American usage."
+            "\"Okay, but\" is the natural way to accept a point while bargaining for something.",
+            "\"at least\" marks a smaller, compromise request after the bigger one is refused.",
+            "\"side by side\" means next to each other; because the four were already side by side, an American would likely say \"run in pairs\" or \"two by two\" to mean the compromise he wants."
           ]
         },
         "terms": [
           {
             "term": "side by side",
             "chinese": "并排；肩并肩",
-            "ipa": "/saɪd baɪ saɪd/",
-            "originalMeaning": "Next to each other in a row. He asks whether the runners may at least go two abreast instead of one behind another.",
+            "ipa": "/ˌsaɪd baɪ ˈsaɪd/",
+            "originalMeaning": "Next to each other, facing the same way; here he wants to keep running next to someone rather than in a line.",
             "synonyms": [
-              "two abreast",
-              "next to each other"
+              "abreast",
+              "next to each other",
+              "shoulder to shoulder"
             ],
             "antonyms": [
               "single file",
               "one behind the other"
             ],
             "examples": [
-              "The kids walked side by side down the hall.",
-              "We sat side by side on the bench."
+              "We sat side by side on the bus without saying a word.",
+              "The two photos look almost identical when you put them side by side."
             ],
-            "historicalEvolution": "A straightforward spatial phrase common since Middle English; its pairing with 'single file' is the standard contrast in crowd and trail instructions."
+            "historicalEvolution": "A doubled-noun phrase like \"face to face\", recorded since Middle English."
           },
           {
             "term": "at least",
-            "chinese": "至少",
-            "ipa": "/ət list/",
-            "originalMeaning": "As the minimum acceptable amount. He retreats from four abreast to two, presenting it as a small concession.",
+            "chinese": "至少；起码",
+            "ipa": "/ət ˈlist/",
+            "originalMeaning": "Used to ask for or point to a minimum when more isn't possible; here it introduces his fallback request.",
             "synonyms": [
-              "at a minimum",
+              "at the very least",
               "if nothing else"
             ],
             "antonyms": [
-              "at most",
-              "no more than"
+              "at most"
             ],
             "examples": [
-              "Can we at least talk about it?",
-              "Take an umbrella, at least."
+              "If you can't come, at least call and let her know.",
+              "The food was cold, but at least the service was friendly."
             ],
-            "historicalEvolution": "From the superlative of 'little' (Old English læst); the bargaining use of 'at least' has been common since the 16th century."
+            "historicalEvolution": "From least, the superlative of little; \"at least\" has been a fixed phrase since Middle English."
+          },
+          {
+            "term": "Okay, but",
+            "chinese": "好吧，不过……",
+            "ipa": "/ˌoʊˈkeɪ bət/",
+            "originalMeaning": "A discourse marker that concedes a point and then pushes back or bargains; here he accepts her argument but asks for a compromise.",
+            "synonyms": [
+              "Fine, but",
+              "Sure, but",
+              "All right, but"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Okay, but who's going to pay for it?",
+              "Okay, but we have to leave by six."
+            ],
+            "historicalEvolution": "OK first appeared in Boston newspapers in 1839 as a joke abbreviation of \"oll korrect\"; its use as a conversational concession is modern."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊˈkeɪ bʌt kæn wi ət list rʌn saɪd baɪ saɪd/",
-          "fastIpa": "/oʊˈkeɪ bət kən wi ət list rʌn saɪd baɪ saɪd/",
-          "carefulSpeakerGuide": "o-KAY, but can we at LEAST run SIDE by SIDE?",
+          "slowIpa": "/ˌoʊˈkeɪ | bʌt kæn wi æt ˈlist ˈrʌn ˌsaɪd baɪ ˈsaɪd/",
+          "fastIpa": "/ˌoʊˈkeɪ bət kən wi əˈlis ˈrʌn ˌsaɪbaɪ ˈsaɪd/",
+          "carefulSpeakerGuide": "o-KAY / but can we at LEAST / RUN side by SIDE",
           "fastSpeechFeatures": [
-            "'can' weakens to /kən/ inside the question.",
-            "'but' reduces to /bət/ after 'Okay'.",
-            "The parallel rhythm of 'side by side' keeps both 'side's stressed."
+            "\"but can\": both weaken, [bət kən]; the /t/ of \"but\" is unreleased before /k/.",
+            "\"at least\": the /t/ of \"at\" merges into the following /l/ and \"at\" becomes [ə]; the final /t/ of \"least\" drops before /r/, [əˈlis].",
+            "\"side by\": the /d/ of the first \"side\" is unreleased or lost before /b/, [saɪ(d̚)baɪ]."
           ],
-          "intonationAndChunking": "Okay, / but can we at LEAST / run side by side? ↗ — concession first, then a hopeful rise.",
-          "keyDifference": "Fluent delivery shrinks 'can' and 'but' to weak forms; the bargaining weight sits on 'at least' and 'side by side'."
+          "intonationAndChunking": "oKAY, ↘ / but can we at LEAST / run side by SIDE? ↗ — three thought groups; stress on LEAST marks the compromise, and the question rises on SIDE.",
+          "keyDifference": "Careful speech gives full \"but\", \"can\" and \"at\"; fluent speech reduces them to \"bət kən wi əleas\" and saves the stress for \"least\" and \"side\"."
         },
-        "naturalSpeechIpa": "/oʊˈkeɪ bət kən wi ət list rʌn saɪd baɪ saɪd/",
         "grammar": {
-          "structure": "A question with a concessive opener: 'Okay, but' + modal question 'can we...?' + verb 'run' + manner phrase 'side by side'.",
+          "structure": "Discourse marker \"Okay\" + coordinator \"but\" + yes/no question: modal \"can\" + subject \"we\" + focus adverb \"at least\" + verb \"run\" + adverbial \"side by side\".",
           "points": [
             {
-              "label": "Concessive discourse marker",
+              "label": "Concession + contrast",
               "excerpt": "Okay, but",
-              "explanation": "'Okay' accepts the previous point; 'but' immediately limits the concession — the classic shape of a counter-offer."
+              "explanation": "\"Okay\" grants the other person's point; \"but\" signals that a counter-request follows."
             },
             {
-              "label": "Minimum-demand 'at least'",
-              "excerpt": "at least run side by side",
-              "explanation": "'At least' scopes over the whole proposal: two abreast is presented as the least he can accept."
+              "label": "Focus adverb in a question",
+              "excerpt": "at least",
+              "explanation": "Placed after the subject, \"at least\" limits the request to a minimum, making it sound reasonable."
+            },
+            {
+              "label": "Fixed adverbial phrase",
+              "excerpt": "side by side",
+              "explanation": "A noun–preposition–noun phrase that works as an adverb of manner after \"run\"; no article is used."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a male jogger negotiating with a raised hand, suggesting two runners abreast on a sidewalk, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a male jogger in a green shirt holding up two fingers and pairing himself with a friend, bargaining with a female companion on a narrow city sidewalk while a mother with a stroller waits nearby; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌoʊˈkeɪ bət kən wi əˈlis ˈrʌn ˌsaɪbaɪ ˈsaɪd/"
       }
     },
     {
       "id": "12",
       "text": "Not here.",
       "speaker": "酒红女",
-      "ipa": "/nɑt hɪr/",
+      "ipa": "/nɑʔ ˈhɪr/",
       "image": "rednote/live-lep009/12.webp",
       "sourcePanels": [
         24
       ],
       "focus": "Not here",
       "analysis": {
-        "translation": "这里不行。",
+        "translation": "这儿不行。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — a two-word elliptical refusal, completely natural in American conversation; the missing 'we can't run side by side' is supplied by the exchange itself.",
+          "explanation": "Yes — a natural, clipped reply everywhere in English.",
           "evidence": [
-            "Short elliptical answers are a normal feature of spoken American English.",
-            "The refusal is softened by the explanation that immediately follows it."
+            "\"Not here\" is a normal elliptical answer meaning \"We can't do that here\"; Americans might also say \"Not on this stretch.\""
           ]
         },
         "terms": [
           {
             "term": "not here",
-            "chinese": "在这里不行",
-            "ipa": "/nɑt hɪr/",
-            "originalMeaning": "An elliptical refusal: 'not in this place'. The full proposition — we can't run side by side here — is understood from the previous turn.",
+            "chinese": "这里不行；不在这儿",
+            "ipa": "/ˌnɑt ˈhɪr/",
+            "originalMeaning": "A short reply that refuses something for a particular place while allowing it elsewhere; here running side by side is ruled out on this narrow stretch.",
             "synonyms": [
+              "not on this stretch",
               "not in this spot",
-              "not on this stretch"
+              "maybe later"
             ],
             "antonyms": [
-              "here is fine",
-              "right here works"
+              "here's fine",
+              "sure, go ahead"
             ],
             "examples": [
-              "We can picnic, but not here near the path.",
-              "Park anywhere, just not here."
+              "\"Can we talk about it?\" \"Not here — let's go outside.\"",
+              "You can pass on the highway, just not here on this curve."
             ],
-            "historicalEvolution": "Ellipsis of a repeated verb phrase is ancient in English; the short refusal works because both speakers share the situation."
+            "historicalEvolution": "Combines not with here, from Old English her; elliptical refusals like this are ordinary in spoken English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/nɑt hɪr/",
-          "fastIpa": "/nɑt hɪr/",
+          "slowIpa": "/ˈnɑt ˈhɪr/",
+          "fastIpa": "/nɑʔ ˈhɪr/",
           "carefulSpeakerGuide": "not HERE",
           "fastSpeechFeatures": [
-            "Stress falls on 'here', the word carrying the restriction.",
-            "The /t/ of 'not' is unreleased before the next consonant."
+            "\"not here\": the /t/ is glottalized or unreleased before /h/, [nɑʔ hɪr]."
           ],
-          "intonationAndChunking": "Not HERE ↘ — a short, final falling refusal.",
-          "keyDifference": "Careful and fluent forms match; brevity itself is the message."
+          "intonationAndChunking": "Not HERE. ↘ — one thought group with a fall on HERE, contrasting this place with others.",
+          "keyDifference": "Careful speech releases the /t/; fluent speech stops it with a glottal stop and stresses \"here\"."
         },
-        "naturalSpeechIpa": "/nɑt hɪr/",
         "grammar": {
-          "structure": "An elliptical sentence: negation 'Not' + place adverb 'here', with the verb phrase ellipsed.",
+          "structure": "Elliptical reply: negator \"Not\" + place adverb \"here\"; the full clause \"We can't run side by side here\" is understood.",
           "points": [
             {
               "label": "Ellipsis",
               "excerpt": "Not here",
-              "explanation": "The full proposition 'we can't run side by side here' is recovered from the previous exchange; only the new, contrasted piece is spoken."
+              "explanation": "Everything already said in the question is left out; only the negation and the contrasting place remain, which makes the reply firm and quick."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a woman jogger shaking her head and pointing at a narrow stretch of sidewalk, refusing a suggestion, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a female jogger in a burgundy top shaking her head and pointing down at a very narrow stretch of city sidewalk while a male friend in green looks on; a parked car and a wall frame the tight walkway; daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/nɑʔ ˈhɪr/"
       }
     },
     {
       "id": "13",
       "text": "It's too narrow.",
       "speaker": "酒红女",
-      "ipa": "/ɪts tu ˈnæroʊ/",
+      "ipa": "/ɪts tə ˈnæroʊ/",
       "image": "rednote/live-lep009/13.webp",
       "sourcePanels": [
         25
       ],
       "focus": "narrow",
       "analysis": {
-        "translation": "太窄了。",
+        "translation": "这儿太窄了。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'too + adjective' for excess is universal English, and 'narrow' is the standard word for insufficient width; the sentence gives the reason for the refusal.",
+          "explanation": "Yes — natural everywhere for saying a path doesn't have enough width.",
           "evidence": [
-            "'too narrow' states that the width falls below the needed threshold.",
-            "'narrow' is the default adjective for paths, doors, and streets."
+            "\"too narrow\" is the standard collocation for a path or space lacking width; \"too\" means more than acceptable, so it implies they can't fit.",
+            "\"It\" refers to the sidewalk, understood from context."
           ]
         },
         "terms": [
           {
-            "term": "narrow",
-            "chinese": "狭窄的",
-            "ipa": "/ˈnæroʊ/",
-            "originalMeaning": "Too small in width. The sidewalk cannot fit two runners plus a stroller at the same time.",
+            "term": "too narrow",
+            "chinese": "太窄",
+            "ipa": "/ˌtu ˈnæroʊ/",
+            "originalMeaning": "Not wide enough for a purpose; here the sidewalk can't fit two runners plus a stroller. Narrow also describes a small margin or limited thinking.",
             "synonyms": [
-              "tight",
+              "too tight",
+              "not wide enough",
               "cramped"
             ],
             "antonyms": [
-              "wide",
-              "broad",
-              "roomy"
+              "wide enough",
+              "roomy",
+              "spacious"
             ],
             "examples": [
-              "The hallway is too narrow for a wheelchair.",
-              "We drove down a narrow mountain road."
+              "The hallway is too narrow for that couch.",
+              "The parking spot was too narrow, so I had to back out and try again."
             ],
-            "historicalEvolution": "From Old English nearu, 'narrow, confined'; the word has kept its width sense for over a thousand years."
+            "historicalEvolution": "Narrow comes from Old English nearu, \"constricted, close\"; its basic physical sense has stayed stable."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪts tu ˈnæroʊ/",
-          "fastIpa": "/ɪts tu ˈnæroʊ/",
-          "carefulSpeakerGuide": "it's too NAR-row",
+          "slowIpa": "/ɪts ˈtu ˈnæroʊ/",
+          "fastIpa": "/ɪts tə ˈnæroʊ/",
+          "carefulSpeakerGuide": "it's TOO NAR-row",
           "fastSpeechFeatures": [
-            "Stress peaks on the first syllable of 'narrow'.",
-            "'too' is slightly lengthened to carry its 'excessively' meaning."
+            "\"too\" may reduce slightly before the stressed adjective, but it usually keeps some stress because it carries the meaning, [tu] or [tə].",
+            "\"narrow\": Americans keep a clear /r/ between the vowels, [ˈnæroʊ]; many also say [ˈnɛroʊ]."
           ],
-          "intonationAndChunking": "It's too NARROW ↘ — a factual falling close.",
-          "keyDifference": "Little reduction occurs; the sentence is short and fully stressed in both deliveries."
+          "intonationAndChunking": "It's TOO NARrow. ↘ — one thought group; stress on TOO and NAR-, with the fall on NARROW.",
+          "keyDifference": "Careful speech gives \"too\" a full vowel; fluent speech can reduce it while keeping the main weight on \"narrow\"."
         },
-        "naturalSpeechIpa": "/ɪts tu ˈnæroʊ/",
         "grammar": {
-          "structure": "One clause: 'It's' + degree adverb 'too' + adjective 'narrow'.",
+          "structure": "Main clause: subject \"It\" + contracted \"is\" + adjective phrase \"too narrow\".",
           "points": [
             {
-              "label": "'too' of excess",
+              "label": "Too + adjective",
               "excerpt": "too narrow",
-              "explanation": "'Too' means 'beyond the acceptable limit', not merely 'very': the width is insufficient for the purpose, which is why the proposal fails."
+              "explanation": "\"Too\" means more than is acceptable and implies a negative result (\"so we can't run side by side\"); \"very narrow\" would just describe it."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a visibly narrow sidewalk section between a hedge and a fence, barely wide enough for one person, daylight, eye-level shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 wide shot of a very narrow city sidewalk squeezed between a brick wall and parked cars, two joggers barely fitting side by side while a mother with a stroller waits; natural daylight, eye-level camera emphasizing the tight width. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪts tə ˈnæroʊ/"
       }
     },
     {
       "id": "14",
       "text": "Let's go single file.",
       "speaker": "酒红女",
-      "ipa": "/lɛts ɡoʊ ˈsɪŋɡəl faɪl/",
+      "ipa": "/lɛs ɡoʊ ˌsɪŋɡl̩ ˈfaɪl/",
       "image": "rednote/live-lep009/14.webp",
       "sourcePanels": [
         26
       ],
       "focus": "single file",
       "analysis": {
-        "translation": "我们排成一列吧。",
+        "translation": "我们排成一列跑吧。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Let's go single file' is exactly how an American group leader would settle the matter; 'let's' proposes a joint decision rather than barking an order.",
+          "status": "shared",
+          "explanation": "Yes — natural casual wording in American and British English.",
           "evidence": [
-            "'Let's + verb' is the standard inclusive suggestion form.",
-            "Repeating 'single file' from the mother's own request turns her demand into the group's decision."
+            "\"go single file\" is the usual casual way to say \"get into a single line\"; \"go\" here means \"move in this formation\".",
+            "\"Let's\" makes it a friendly group suggestion that includes the speaker."
           ]
         },
         "terms": [
           {
-            "term": "let's",
-            "chinese": "我们……吧（提议）",
-            "ipa": "/lɛts/",
-            "originalMeaning": "Contraction of 'let us', used to propose a joint action. She includes herself in the fix instead of commanding the others.",
+            "term": "go single file",
+            "chinese": "排成一列走；一个接一个",
+            "ipa": "/ˈɡoʊ ˌsɪŋɡəl ˈfaɪl/",
+            "originalMeaning": "To move in a line, one behind another; here she tells her group to line up so the stroller can pass.",
             "synonyms": [
-              "how about we",
-              "we should"
+              "line up",
+              "fall in line",
+              "get in a line"
             ],
-            "antonyms": [],
+            "antonyms": [
+              "go side by side",
+              "spread out"
+            ],
             "examples": [
-              "Let's take a break.",
-              "Let's ask for directions."
+              "The bike lane is tight, so let's go single file.",
+              "When the path narrowed, the hikers went single file."
             ],
-            "historicalEvolution": "From 'let us'; the contracted suggestion use has been standard since the 19th century."
+            "historicalEvolution": "\"Single file\" comes from military use of file for a line of soldiers one behind another, recorded from the late 1600s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/lɛts ɡoʊ ˈsɪŋɡəl faɪl/",
-          "fastIpa": "/lɛts ɡoʊ ˈsɪŋɡəl faɪl/",
-          "carefulSpeakerGuide": "let's GO SIN-gle FILE",
+          "slowIpa": "/ˈlɛts ˈɡoʊ ˌsɪŋɡəl ˈfaɪl/",
+          "fastIpa": "/lɛs ɡoʊ ˌsɪŋɡl̩ ˈfaɪl/",
+          "carefulSpeakerGuide": "let's GO / single FILE",
           "fastSpeechFeatures": [
-            "'let's' is a single clipped syllable /lɛts/.",
-            "Both words of 'single file' keep stress, like a marching instruction."
+            "\"Let's\": the /t/ is often dropped, [lɛs].",
+            "\"single\": syllabic /l/ in the second syllable, [ˈsɪŋɡl̩].",
+            "\"file\" ends with a dark /l/, [faɪɫ]."
           ],
-          "intonationAndChunking": "Let's go / SINGLE FILE ↘ — the proposal falls decisively at the end.",
-          "keyDifference": "Careful and fluent delivery nearly coincide; the phrase is delivered like a cadence."
+          "intonationAndChunking": "Let's go single FILE. ↘ — one thought group with a fall on FILE.",
+          "keyDifference": "Careful speech keeps the /t/ in \"let's\"; fluent speech says \"less go single FILE\"."
         },
-        "naturalSpeechIpa": "/lɛts ɡoʊ ˈsɪŋɡəl faɪl/",
         "grammar": {
-          "structure": "A hortative imperative: 'Let's' + verb 'go' + manner phrase 'single file'.",
+          "structure": "First-person imperative: \"Let's\" + bare verb \"go\" + adverbial \"single file\".",
           "points": [
             {
-              "label": "'Let's' proposal",
+              "label": "Let's + bare infinitive",
               "excerpt": "Let's go",
-              "explanation": "'Let's + verb' includes the speaker in the action, softening a command into a group decision — tactful from the group's own mediator."
+              "explanation": "\"Let's\" (let us) makes a suggestion that includes the speaker; the following verb has no \"to\"."
+            },
+            {
+              "label": "Noun phrase as adverbial",
+              "excerpt": "single file",
+              "explanation": "\"Single file\" tells how they will go, working like an adverb without a preposition."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of four joggers rearranging themselves into a single line on a sidewalk, daylight, wide shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium-wide shot of four joggers on a narrow city sidewalk shifting into a single line behind a woman in burgundy who waves them in behind her, a mother with a stroller about to pass; morning daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/lɛs ɡoʊ ˌsɪŋɡl̩ ˈfaɪl/"
       }
     },
     {
       "id": "15",
       "text": "Sorry about that.",
       "speaker": "酒红女",
-      "ipa": "/ˈsɑri əˈbaʊt ðæt/",
+      "ipa": "/ˈsɑri əˈbaʊʔ ðæt/",
       "image": "rednote/live-lep009/15.webp",
       "sourcePanels": [
         29
       ],
       "focus": "Sorry about that",
       "analysis": {
-        "translation": "刚才的事，不好意思。",
+        "translation": "刚才不好意思啊。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Sorry about that' is the default light American apology for a minor, just-occurred inconvenience.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere, and especially common in casual American speech for a quick apology for a minor inconvenience.",
           "evidence": [
-            "'about that' points back to the incident without re-describing it.",
-            "It is lighter than 'I apologize' and warmer than a bare 'Sorry'."
+            "\"Sorry about that\" apologizes for something just done, here blocking the sidewalk; \"that\" points to the inconvenience already caused.",
+            "It is lighter than \"I'm so sorry\", the right weight for a small, quickly fixed problem."
           ]
         },
         "terms": [
           {
             "term": "sorry about that",
-            "chinese": "为刚才的事道歉",
-            "ipa": "/ˈsɑri əˈbaʊt ðæt/",
-            "originalMeaning": "A light apology for something that just happened. She apologizes for the group blocking the path.",
+            "chinese": "刚才不好意思；抱歉",
+            "ipa": "/ˈsɑri əˌbaʊt ˈðæt/",
+            "originalMeaning": "A casual apology for something minor that just happened; here she apologizes for the group blocking the mother's way.",
             "synonyms": [
-              "my apologies for that",
-              "sorry about the trouble"
+              "my bad",
+              "sorry for the trouble",
+              "apologies"
             ],
             "antonyms": [],
             "examples": [
-              "Sorry about that, I didn't see you there.",
-              "Sorry about the noise last night."
+              "Sorry about that — I didn't see you there.",
+              "The call dropped. Sorry about that, where were we?"
             ],
-            "historicalEvolution": "'Sorry' comes from Old English sarig, 'sore, grieved'; the formula 'sorry about + noun' became the standard light apology in the 20th century."
+            "historicalEvolution": "Sorry comes from Old English sarig, \"distressed\"; the clipped apology \"Sorry\" and phrases like \"sorry about that\" are modern conversational formulas."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈsɑri əˈbaʊt ðæt/",
-          "fastIpa": "/ˈsɑri əˈbaʊt ðæt/",
-          "carefulSpeakerGuide": "SOR-ry a-BOUT that",
+          "slowIpa": "/ˈsɑri əˌbaʊt ˈðæt/",
+          "fastIpa": "/ˈsɑri əˈbaʊʔ ðæt/",
+          "carefulSpeakerGuide": "SOR-ry a-bout THAT",
           "fastSpeechFeatures": [
-            "The two syllables of 'sorry' run quickly; secondary stress lands on 'bout'.",
-            "Final 'that' is short and unstressed, closing the apology."
+            "\"about that\": the /t/ of \"about\" becomes a glottal stop before /ð/, [əbaʊʔ ðæt].",
+            "\"Sorry\": General American often has /ɑ/, [ˈsɑri]; some speakers use /ɔ/."
           ],
-          "intonationAndChunking": "Sorry about THAT ↘ — falls gently, an apology that does not linger.",
-          "keyDifference": "Fluent delivery compresses 'sorry' and lets 'about that' trail off; careful delivery gives each word equal weight."
+          "intonationAndChunking": "SORry about THAT. ↘ — one thought group with a fall on THAT.",
+          "keyDifference": "Careful speech releases the /t/ of \"about\"; fluent speech uses a glottal stop and runs the phrase together."
         },
-        "naturalSpeechIpa": "/ˈsɑri əˈbaʊt ðæt/",
         "grammar": {
-          "structure": "An elliptical apology: '(I'm) sorry about that', with subject and copula omitted as usual in this formula.",
+          "structure": "Verbless apology: adjective \"Sorry\" + prepositional phrase \"about that\"; \"I'm\" is omitted.",
           "points": [
             {
-              "label": "Formula ellipsis",
+              "label": "Ellipsis of the subject and verb",
               "excerpt": "Sorry about that",
-              "explanation": "Spoken apologies routinely drop 'I am'; the preposition 'about' ties the apology to the specific incident just witnessed."
+              "explanation": "The full form is \"I'm sorry about that\"; dropping \"I'm\" is normal in casual apologies."
+            },
+            {
+              "label": "Sorry about vs sorry for",
+              "excerpt": "about that",
+              "explanation": "\"Sorry about\" names the situation; \"sorry for\" more often names one's own action (\"sorry for blocking you\") or expresses pity."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a woman jogger offering an apologetic smile to a mother with a stroller after moving aside, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a female jogger in a burgundy top giving an apologetic smile and a small wave to a young mother with a stroller as the joggers step aside on a city sidewalk; warm morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɑri əˈbaʊʔ ðæt/"
       }
     },
     {
       "id": "16",
       "text": "Is this enough room?",
       "speaker": "酒红女",
-      "ipa": "/ɪzðɪs ɪˈnʌf rum/",
+      "ipa": "/ɪz ðɪs ɪˈnʌf ˈrum/",
       "image": "rednote/live-lep009/16.webp",
       "sourcePanels": [
         30
       ],
       "focus": "enough room",
       "analysis": {
-        "translation": "现在这样空间够了吗？",
+        "translation": "这样够你过了吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — using 'room' for available space is standard American English; learners often mistranslate it as a bedroom-like 'room', but natives use it for any open space.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere for checking that someone has space; Americans also say \"Is that enough room?\" or \"Do you have enough room?\"",
           "evidence": [
-            "'enough room' is a fixed everyday collocation.",
-            "The yes/no question checks the other person's comfort — a polite follow-up after moving."
+            "\"enough room\" uses room as an uncountable noun meaning space, not a room in a building.",
+            "\"this\" refers to the space they have just opened up, close to the speaker."
           ]
         },
         "terms": [
           {
-            "term": "room",
-            "chinese": "空间；余地",
-            "ipa": "/rum/",
-            "originalMeaning": "Available space, not a room in a house. She asks whether the cleared width is sufficient for the stroller.",
+            "term": "enough room",
+            "chinese": "足够的空间",
+            "ipa": "/ɪˌnʌf ˈrum/",
+            "originalMeaning": "Sufficient space for a purpose; here she checks that the stroller can now pass.",
             "synonyms": [
-              "space",
+              "enough space",
+              "room to spare",
               "clearance"
             ],
-            "antonyms": [],
-            "examples": [
-              "Is there enough room for one more chair?",
-              "Make room on the bench for her."
+            "antonyms": [
+              "not enough room",
+              "too tight"
             ],
-            "historicalEvolution": "Old English rum meant 'space, extent' before it meant a chamber; the space sense survives in phrases like 'room to move'."
+            "examples": [
+              "Is there enough room in the trunk for my suitcase?",
+              "Leave enough room for dessert."
+            ],
+            "historicalEvolution": "Room comes from Old English rum, \"space\"; the sense \"an enclosed part of a building\" came later, while the uncountable \"space\" sense survives in phrases like this."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪz ðɪs ɪˈnʌf rum/",
-          "fastIpa": "/ɪzðɪs ɪˈnʌf rum/",
-          "carefulSpeakerGuide": "is this e-NOUGH ROOM?",
+          "slowIpa": "/ɪz ˈðɪs ɪˈnʌf ˈrum/",
+          "fastIpa": "/ɪz ðɪs ɪˈnʌf ˈrum/",
+          "carefulSpeakerGuide": "is THIS e-NOUGH ROOM",
           "fastSpeechFeatures": [
-            "'Is this' links into /ɪzðɪs/.",
-            "The question rises on 'room'."
+            "\"Is this\": the /z/ partly devoices before /ð/, close to [ɪs ðɪs].",
+            "\"this enough\": /s/ links straight into the vowel of \"enough\", [ðɪsɪˈnʌf].",
+            "\"room\": most Americans say [rum]; some say [rʊm]."
           ],
-          "intonationAndChunking": "Is this / enough ROOM? ↗ — a checking question with a polite rise.",
-          "keyDifference": "Fluent delivery links 'is this'; careful delivery separates them, but both rise at the end."
+          "intonationAndChunking": "Is this eNOUGH ROOM? ↗ — one thought group with a rising yes/no tune; focus on ENOUGH.",
+          "keyDifference": "Careful speech separates \"this\" and \"enough\"; fluent speech links them into \"thi-senough\"."
         },
-        "naturalSpeechIpa": "/ɪzðɪs ɪˈnʌf rum/",
         "grammar": {
-          "structure": "A yes/no question: copula 'Is' + subject 'this' + complement 'enough room' (a noun phrase with quantifier 'enough').",
+          "structure": "Yes/no question with be: verb \"Is\" + subject \"this\" + complement noun phrase \"enough room\".",
           "points": [
             {
-              "label": "'enough' before a noun",
+              "label": "Inversion with be",
+              "excerpt": "Is this",
+              "explanation": "With be, the question simply puts the verb before the subject; no do-support is needed."
+            },
+            {
+              "label": "Enough + uncountable noun",
               "excerpt": "enough room",
-              "explanation": "'Enough' precedes nouns ('enough room') but follows adjectives ('big enough') — a classic word-order trap for learners."
+              "explanation": "\"Enough\" goes before a noun (\"enough room\") but after an adjective (\"wide enough\"); \"room\" is uncountable here, so there is no article."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a jogger gesturing at the newly cleared half of a sidewalk while a mother checks the space for her stroller, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of four joggers lined up single file against the edge of a city sidewalk, the woman in burgundy at the front gesturing toward the open space and asking a mother with a stroller if she can pass; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪz ðɪs ɪˈnʌf ˈrum/"
       }
     },
     {
       "id": "17",
       "text": "Yes, thank you.",
       "speaker": "推车女",
-      "ipa": "/jɛs θæŋk jə/",
+      "ipa": "/jɛs ˈθæŋkjə/",
       "image": "rednote/live-lep009/17.webp",
       "sourcePanels": [
         32
@@ -1206,225 +1346,260 @@
         "translation": "够了，谢谢。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — the plain universal acceptance-plus-thanks; in American conversation it closes the exchange on good terms.",
+          "explanation": "Yes — a natural, polite reply everywhere.",
           "evidence": [
-            "'Yes' answers her check question directly.",
-            "Adding 'thank you' after a concession acknowledges the effort the other side made."
+            "\"Yes, thank you\" answers the question and thanks the runners in one breath; in casual American speech \"Yeah, thanks!\" is also common.",
+            "\"Yes\" stands for the full answer \"Yes, this is enough room\"."
           ]
         },
         "terms": [
           {
             "term": "thank you",
             "chinese": "谢谢",
-            "ipa": "/θæŋk ju/",
-            "originalMeaning": "The standard gratitude formula. She accepts the cleared path and closes the conflict politely.",
+            "ipa": "/ˈθæŋk ju/",
+            "originalMeaning": "A polite expression of gratitude; here she thanks the runners for making space.",
             "synonyms": [
               "thanks",
-              "thanks so much"
+              "much appreciated",
+              "thanks a lot"
             ],
             "antonyms": [],
             "examples": [
-              "Yes, thank you, that helps a lot.",
-              "Thank you for holding the door."
+              "Thank you for holding the door.",
+              "\"Here's your coffee.\" \"Thank you!\""
             ],
-            "historicalEvolution": "Short for 'I thank you'; 'thank' is Old English þanc, originally 'thought, gratitude'."
+            "historicalEvolution": "A shortening of \"I thank you\"; thank comes from Old English thancian."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/jɛs θæŋk ju/",
-          "fastIpa": "/jɛs θæŋk jə/",
-          "carefulSpeakerGuide": "YES, THANK you",
+          "slowIpa": "/ˈjɛs | ˈθæŋk ju/",
+          "fastIpa": "/jɛs ˈθæŋkjə/",
+          "carefulSpeakerGuide": "YES / THANK you",
           "fastSpeechFeatures": [
-            "'you' may weaken to /jə/ in quick thanks.",
-            "A warm fall on 'thank you' signals the conflict is over."
+            "\"thank you\": /k/ links into /j/ and \"you\" weakens, [ˈθæŋkjə].",
+            "\"thank\": the /æ/ before /ŋ/ is often raised toward [eɪ] in American speech, [θeɪŋk]."
           ],
-          "intonationAndChunking": "Yes, / thank you ↘ — acceptance first, then a warm falling thanks.",
-          "keyDifference": "Fluent speech softens 'you' to /jə/; careful speech keeps it full."
+          "intonationAndChunking": "YES, ↘ / THANK you. ↘ — two short thought groups, each falling; stress on YES and THANK.",
+          "keyDifference": "Careful speech gives \"you\" a full vowel; fluent speech reduces it to \"thank-yə\"."
         },
-        "naturalSpeechIpa": "/jɛs θæŋk jə/",
         "grammar": {
-          "structure": "A two-part response: affirmation 'Yes' + gratitude formula 'thank you' (elliptical for 'I thank you').",
+          "structure": "Response word \"Yes\" + fixed expression \"thank you\" (subject \"I\" omitted).",
           "points": [
             {
-              "label": "Answer plus formula pairing",
-              "excerpt": "Yes, thank you",
-              "explanation": "American exchanges often pair a direct answer with a politeness formula; answering only 'Yes' would sound curt after someone has moved for you."
+              "label": "Short answer",
+              "excerpt": "Yes",
+              "explanation": "\"Yes\" alone answers the yes/no question \"Is this enough room?\"; the rest is understood."
+            },
+            {
+              "label": "Fixed expression",
+              "excerpt": "thank you",
+              "explanation": "Originally \"I thank you\", now a fixed formula with no subject."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a relieved mother smiling and thanking joggers as she pushes her stroller through the cleared space, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a smiling young mother pushing her stroller past four joggers lined up single file on a city sidewalk, nodding thanks to them; warm morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jɛs ˈθæŋkjə/"
       }
     },
     {
       "id": "18",
       "text": "I didn't realize we were making people move.",
       "speaker": "绿衣男",
-      "ipa": "/aɪ ˈdɪdn ˈriəlaɪz wi wɚ ˈmeɪkɪŋ ˈpipəl muv/",
+      "ipa": "/aɪ ˈdɪdn̩ ˈriəlaɪz wi wɚ ˈmeɪkɪn ˈpipl̩ ˈmuv/",
       "image": "rednote/live-lep009/18.webp",
       "sourcePanels": [
         35
       ],
       "focus": "making people move",
       "analysis": {
-        "translation": "我都没意识到，我们一直在逼得别人给我们让路。",
+        "translation": "我都没意识到我们一直在逼别人让路。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'I didn't realize...' is the standard American admission of an unnoticed fact, and the causative 'make people move' is natural, unadorned speech.",
+          "status": "shared",
+          "explanation": "Yes — natural wording everywhere; in context \"move\" means \"get out of the way\", and Americans might also say \"making people move over\" or \"making people go around us\".",
           "evidence": [
-            "Past-tense 'didn't realize' frames the awareness as arriving only now.",
-            "The bare-infinitive causative 'make someone do something' is core American grammar."
+            "\"didn't realize\" is the standard way to admit unawareness of something one was doing.",
+            "\"were making people move\" uses causative \"make\" and the past progressive for an ongoing effect.",
+            "\"move\" alone is clear here from context; \"move over\" or \"get out of the way\" would be more specific."
           ]
         },
         "terms": [
           {
-            "term": "realize",
-            "chinese": "意识到；察觉",
-            "ipa": "/ˈriəˌlaɪz/",
-            "originalMeaning": "To become aware of a fact. He admits the group never noticed its effect on other pedestrians.",
+            "term": "didn't realize",
+            "chinese": "没意识到",
+            "ipa": "/ˈdɪdənt ˈriəlaɪz/",
+            "originalMeaning": "Wasn't aware of something; here he admits the group hadn't noticed the trouble they caused.",
             "synonyms": [
-              "notice",
-              "become aware",
-              "catch on"
+              "didn't notice",
+              "wasn't aware",
+              "had no idea"
             ],
             "antonyms": [
-              "overlook",
-              "miss",
-              "fail to notice"
+              "knew",
+              "was aware"
             ],
             "examples": [
-              "I didn't realize the store closed so early.",
-              "She realized she had left her phone at home."
+              "I didn't realize the store closed so early on Sundays.",
+              "Sorry, I didn't realize you were on the phone."
             ],
-            "historicalEvolution": "From French réaliser, built on 'real' + '-ize'; the 'become aware' sense grew in the 19th century."
+            "historicalEvolution": "Realize first meant \"make real\" in the 17th century; the sense \"become aware of\" developed by the late 18th century."
           },
           {
             "term": "make people move",
-            "chinese": "逼得别人让路",
-            "ipa": "/meɪk ˈpipəl muv/",
-            "originalMeaning": "To cause people to get out of the way. 'Make + person + bare verb' is the causative pattern; here it describes the runners' unintended effect on pedestrians.",
+            "chinese": "逼别人让开",
+            "ipa": "/ˈmeɪk ˈpipəl ˈmuv/",
+            "originalMeaning": "To force others to get out of the way; here it describes how the runners made pedestrians step aside.",
             "synonyms": [
               "force people aside",
-              "make people step aside"
+              "make people get out of the way",
+              "push people aside"
             ],
             "antonyms": [
-              "let people pass",
-              "make room for people"
+              "make way for people",
+              "give people room"
             ],
             "examples": [
-              "The parade made everyone move to the curb.",
-              "Don't make people move just so you can take a photo."
+              "The delivery truck parked in the bike lane and made people move into the street.",
+              "Don't spread your bags across the seats and make people move."
             ],
-            "historicalEvolution": "'Make' as a causative with a bare infinitive is an Old English pattern (macian); it remains the default causative for direct compulsion."
+            "historicalEvolution": "Causative make + object + bare verb is an old English pattern; move comes from Old French movoir, Latin movere."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ ˈdɪdənt ˈriəˌlaɪz wi wɚ ˈmeɪkɪŋ ˈpipəl muv/",
-          "fastIpa": "/aɪ ˈdɪdn ˈriəlaɪz wi wɚ ˈmeɪkɪŋ ˈpipəl muv/",
-          "carefulSpeakerGuide": "I DID-n't REA-lize we were MA-king PEO-ple MOVE",
+          "slowIpa": "/aɪ ˈdɪdənt ˈriəlaɪz wi wɚ ˈmeɪkɪŋ ˈpipəl ˈmuv/",
+          "fastIpa": "/aɪ ˈdɪdn̩ ˈriəlaɪz wi wɚ ˈmeɪkɪn ˈpipl̩ ˈmuv/",
+          "carefulSpeakerGuide": "i DID-n't RE-al-ize / we were MAK-ing PEO-ple MOVE",
           "fastSpeechFeatures": [
-            "'didn't' compresses toward /dɪdn/ with a syllabic n in fast speech.",
-            "'we were' reduces to /wi wɚ/.",
-            "The /ŋ/ ending of 'making' stays crisp before 'people'."
+            "\"didn't\": the second /d/ releases into a syllabic /n/ and the final /t/ drops before /r/, [ˈdɪdn̩].",
+            "\"were\": unstressed, it shrinks to [wɚ].",
+            "\"making\": -ing becomes [ɪn], [ˈmeɪkɪn].",
+            "\"people\": syllabic /l/ at the end, [ˈpipl̩]."
           ],
-          "intonationAndChunking": "I didn't REALIZE / we were making people MOVE ↘ — reflection first, admission second.",
-          "keyDifference": "Fluent delivery shrinks 'didn't' and 'we were'; careful delivery spells them out, but the reflective fall is the same."
+          "intonationAndChunking": "I DIDn't REalize / we were making PEOple MOVE. ↘ — two thought groups; focus on MOVE, the effect they hadn't noticed.",
+          "keyDifference": "Careful speech says \"didn't\" and \"making\" in full; fluent speech gives \"didn' realize we wer makin' people MOVE\"."
         },
-        "naturalSpeechIpa": "/aɪ ˈdɪdn ˈriəlaɪz wi wɚ ˈmeɪkɪŋ ˈpipəl muv/",
         "grammar": {
-          "structure": "A complex sentence: main clause 'I didn't realize' + content clause 'we were making people move' as its object.",
+          "structure": "Main clause \"I didn't realize\" + object content clause with \"that\" omitted: \"we were making people move\".",
           "points": [
             {
-              "label": "Negated awareness verb",
-              "excerpt": "didn't realize",
-              "explanation": "'Realize' takes a whole clause as its object; negating it says the fact never registered, which softens the confession."
+              "label": "Zero that-clause",
+              "excerpt": "didn't realize we were",
+              "explanation": "\"That\" is omitted before the object clause, as is normal after verbs like realize, think, and know in speech."
             },
             {
-              "label": "Causative 'make'",
+              "label": "Past progressive by backshift",
+              "excerpt": "we were making",
+              "explanation": "The progressive describes an ongoing action at the time; it's past to match \"didn't realize\"."
+            },
+            {
+              "label": "Causative make + object + bare infinitive",
               "excerpt": "making people move",
-              "explanation": "'Make + object + bare infinitive' inside the continuous 'were making' describes an ongoing, unintended effect on others."
+              "explanation": "\"Make\" means \"force\" and takes a bare verb: \"make people move\", not \"make people to move\"."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a thoughtful male jogger glancing back at pedestrians squeezing past his running group, a look of dawning awareness, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a male jogger in a green shirt with an embarrassed, apologetic expression, hand on the back of his neck, watching a mother push her stroller past the group on a narrow city sidewalk; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈdɪdn̩ ˈriəlaɪz wi wɚ ˈmeɪkɪn ˈpipl̩ ˈmuv/"
       }
     },
     {
       "id": "19",
       "text": "Let's stay single file until there's more room.",
       "speaker": "酒红女",
-      "ipa": "/lɛts steɪ ˈsɪŋɡəl faɪl əntɪl ðɛrz mɔr rum/",
+      "ipa": "/lɛs ˈsteɪ ˌsɪŋɡl̩ ˈfaɪl ənˈtɪl ðɚz ˈmɔr ˈrum/",
       "image": "rednote/live-lep009/19.webp",
       "sourcePanels": [
         37
       ],
       "focus": "there's more room",
       "analysis": {
-        "translation": "我们先保持一列，等地方宽一点再说。",
+        "translation": "我们先排成一列，等路宽了再说。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a practical group instruction in plain American English; 'until there's more room' uses 'room' for space exactly as natives do.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere for proposing to keep a formation until conditions change.",
           "evidence": [
-            "'Let's stay...' proposes a temporary group rule.",
-            "'until + clause' sets the condition for ending the arrangement."
+            "\"stay single file\" uses \"stay\" as a linking verb meaning \"remain in this formation\".",
+            "\"until there's more room\" uses the present tense for a future condition, as English requires after \"until\".",
+            "\"room\" is uncountable here, meaning space."
           ]
         },
         "terms": [
           {
-            "term": "stay",
-            "chinese": "保持（状态）",
-            "ipa": "/steɪ/",
-            "originalMeaning": "To remain in a state or formation. She proposes keeping the single-file formation until the path widens.",
+            "term": "stay single file",
+            "chinese": "保持一列",
+            "ipa": "/ˈsteɪ ˌsɪŋɡəl ˈfaɪl/",
+            "originalMeaning": "To keep moving in a line, one behind another; here she proposes keeping the line for now.",
             "synonyms": [
-              "remain",
-              "keep (in formation)"
+              "stay in line",
+              "keep in a line"
             ],
             "antonyms": [
-              "break formation",
-              "spread out"
+              "spread out",
+              "go side by side"
             ],
             "examples": [
-              "Stay in line until your name is called.",
-              "Let's stay together until the trail widens."
+              "Stay single file on the bridge — it's only wide enough for one.",
+              "The guide asked us to stay single file through the cave."
             ],
-            "historicalEvolution": "From Latin stare, 'to stand', via French; the 'remain in a state' sense is centuries old."
+            "historicalEvolution": "Stay comes through Old French ester from Latin stare, \"to stand\"; \"single file\" is a 17th-century military term."
+          },
+          {
+            "term": "until there's more room",
+            "chinese": "等到地方宽一点",
+            "ipa": "/ənˈtɪl ðɚz ˈmɔr ˈrum/",
+            "originalMeaning": "Up to the point when more space is available; here it sets when they can spread out again.",
+            "synonyms": [
+              "until it opens up",
+              "until it widens"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Keep your bags on your lap until there's more room.",
+              "We'll wait in the hallway until there's more room inside."
+            ],
+            "historicalEvolution": "Until comes from Middle English, combining Old Norse und \"up to\" with till; room is from Old English rum, \"space\"."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/lɛts steɪ ˈsɪŋɡəl faɪl ʌnˈtɪl ðɛrz mɔr rum/",
-          "fastIpa": "/lɛts steɪ ˈsɪŋɡəl faɪl əntɪl ðɛrz mɔr rum/",
-          "carefulSpeakerGuide": "let's STAY SIN-gle FILE un-TIL there's more ROOM",
+          "slowIpa": "/ˈlɛts ˈsteɪ ˌsɪŋɡəl ˈfaɪl | ənˈtɪl ðɛrz ˈmɔr ˈrum/",
+          "fastIpa": "/lɛs ˈsteɪ ˌsɪŋɡl̩ ˈfaɪl ənˈtɪl ðɚz ˈmɔr ˈrum/",
+          "carefulSpeakerGuide": "let's STAY single FILE / un-TIL there's MORE ROOM",
           "fastSpeechFeatures": [
-            "'until' weakens to /əntɪl/.",
-            "'there's' is a single syllable /ðɛrz/.",
-            "The sentence ends on stressed 'room', the condition that matters."
+            "\"Let's stay\": /ts/ + /st/ simplifies, the /t/ of \"let's\" dropping, [lɛs steɪ].",
+            "\"there's\": unstressed, it weakens to [ðɚz].",
+            "\"single\": syllabic /l/, [ˈsɪŋɡl̩]."
           ],
-          "intonationAndChunking": "Let's stay single file / until there's more ROOM ↘ — instruction plus its condition.",
-          "keyDifference": "Fluent delivery reduces 'until' and contracts 'there is'; careful delivery keeps both full."
+          "intonationAndChunking": "Let's stay single FILE / until there's MORE ROOM. ↘ — two thought groups, the first slightly rising or level, the second falling; focus on MORE ROOM.",
+          "keyDifference": "Careful speech keeps the /t/ in \"let's\" and a full \"there's\"; fluent speech says \"less stay\" and \"thərz\"."
         },
-        "naturalSpeechIpa": "/lɛts steɪ ˈsɪŋɡəl faɪl əntɪl ðɛrz mɔr rum/",
         "grammar": {
-          "structure": "A hortative sentence: 'Let's' + 'stay single file' + time clause 'until there's more room'.",
+          "structure": "First-person imperative \"Let's stay single file\" + adverbial clause of time \"until there's more room\" (existential there + be).",
           "points": [
             {
-              "label": "'until' clause",
-              "excerpt": "until there's more room",
-              "explanation": "'Until' marks the endpoint of the arrangement: single file lasts up to the moment more space exists."
+              "label": "Linking verb stay + complement",
+              "excerpt": "stay single file",
+              "explanation": "\"Stay\" means \"remain\" and takes the formation as its complement, like \"stay calm\"."
             },
             {
-              "label": "Existential 'there's'",
+              "label": "Present tense in a time clause with future meaning",
+              "excerpt": "until there's more room",
+              "explanation": "After \"until\", English uses the present for a future event; \"until there will be more room\" is wrong."
+            },
+            {
+              "label": "Existential there",
               "excerpt": "there's more room",
-              "explanation": "'There is' introduces the existence of space; it does not point at a place."
+              "explanation": "\"There is\" introduces the existence of something; \"room\" is uncountable, so the verb is singular."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of four joggers running in a single line along a narrow sidewalk with more open path visible ahead, daylight, wide shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 wide shot of four joggers running in a single line along a narrow city sidewalk, the woman in burgundy at the front pointing ahead to where the sidewalk widens; morning daylight, camera behind the group. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/lɛs ˈsteɪ ˌsɪŋɡl̩ ˈfaɪl ənˈtɪl ðɚz ˈmɔr ˈrum/"
       }
     },
     {
       "id": "20",
       "text": "Okay.",
       "speaker": "绿衣男",
-      "ipa": "/oʊˈkeɪ/",
+      "ipa": "/ˌoʊˈkeɪ/",
       "image": "rednote/live-lep009/20.webp",
       "sourcePanels": [
         39
@@ -1434,120 +1609,146 @@
         "translation": "好。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — 'Okay' is the quintessential American agreement word, now global; standing alone, it signals acceptance without enthusiasm or objection.",
+          "explanation": "Yes — natural; \"Okay\" originated in American English and is now used worldwide.",
           "evidence": [
-            "A standalone 'Okay' accepts the immediately preceding proposal.",
-            "Its flat tone matches his earlier resistance giving way."
+            "\"Okay\" as a one-word agreement is the most common way Americans accept a suggestion.",
+            "Said with a falling tone, it signals simple acceptance rather than reluctance."
           ]
         },
         "terms": [
           {
             "term": "okay",
-            "chinese": "好的；行",
-            "ipa": "/oʊˈkeɪ/",
-            "originalMeaning": "The all-purpose agreement token. He accepts the single-file plan and closes the discussion.",
+            "chinese": "好；行",
+            "ipa": "/ˌoʊˈkeɪ/",
+            "originalMeaning": "A word of agreement or acceptance; here he agrees to stay in single file.",
             "synonyms": [
-              "alright",
-              "sounds good",
+              "sure",
+              "all right",
               "fine"
             ],
             "antonyms": [
               "no way",
-              "not a chance"
+              "no"
             ],
             "examples": [
-              "Okay, let's do that.",
-              "Okay. I'll be there at six."
+              "\"Can you pick up milk on your way home?\" \"Okay.\"",
+              "Okay, let's get started."
             ],
-            "historicalEvolution": "First printed in 1839 in Boston as a joking abbreviation of 'oll korrect'; it became the world's most recognized agreement word."
+            "historicalEvolution": "First recorded in Boston in 1839 as OK, a jokey abbreviation of \"oll korrect\"; popularized by the 1840 presidential campaign and now used worldwide."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊˈkeɪ/",
-          "fastIpa": "/oʊˈkeɪ/",
+          "slowIpa": "/ˌoʊˈkeɪ/",
+          "fastIpa": "/ˌoʊˈkeɪ/",
           "carefulSpeakerGuide": "o-KAY",
           "fastSpeechFeatures": [
-            "Stress falls on the second syllable.",
-            "A level-to-falling pitch signals settled acceptance."
+            "\"Okay\": the first syllable may reduce to [ə] or [m̩] in quick speech, [əˈkeɪ]."
           ],
-          "intonationAndChunking": "O-KAY ↘ — one falling beat of agreement.",
-          "keyDifference": "Careful and fluent forms are identical; delivery, not shape, carries the meaning."
+          "intonationAndChunking": "oKAY. ↘ — one thought group with a fall, signaling agreement.",
+          "keyDifference": "Careful speech says both syllables fully; fluent speech can shorten the first to \"uh-KAY\"."
         },
-        "naturalSpeechIpa": "/oʊˈkeɪ/",
         "grammar": {
-          "structure": "A standalone discourse token functioning as a complete response.",
+          "structure": "Single-word response: interjection \"Okay\".",
           "points": [
             {
-              "label": "Response token",
+              "label": "Interjection as a complete reply",
               "excerpt": "Okay",
-              "explanation": "Single-word utterances like 'Okay' work as full turns in conversation; the accepted proposition is recovered from the previous turn."
+              "explanation": "\"Okay\" stands alone as a full answer accepting the suggestion; no clause is needed."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a male jogger nodding in agreement as his group settles into single file, daylight, medium close-up, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a male jogger in a green shirt nodding in agreement as he falls in line behind his friends on a narrow city sidewalk; natural morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌoʊˈkeɪ/"
       }
     },
     {
       "id": "21",
       "text": "We'll catch up after the run.",
       "speaker": "跑者之一",
-      "ipa": "/wil kætʃʌp ˈæftɚ ðə rʌn/",
+      "ipa": "/wɪl ˈkætʃ ˈʌp æftɚ ðə ˈrʌn/",
       "image": "rednote/live-lep009/21.webp",
       "sourcePanels": [
         40
       ],
       "focus": "catch up",
       "analysis": {
-        "translation": "跑完之后我们再接着聊（刚才那个话题）。",
+        "translation": "我们跑完再聊。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'catch up' for resuming a conversation and exchanging news is a signature American social phrasal verb, and 'after the run' grounds it in the group's routine.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; \"catch up\" here means talk and share news, picking up the conversation they had to drop.",
           "evidence": [
-            "The social sense of 'catch up' (talk to exchange news) is characteristically American in origin.",
-            "The contracted future 'we'll' makes it a light promise, not a formal plan."
+            "\"catch up\" in the sense of trading news is common in American and British English alike.",
+            "\"after the run\" uses \"run\" as a countable noun for the outing they are on.",
+            "\"We'll\" expresses a decision made on the spot."
           ]
         },
         "terms": [
           {
             "term": "catch up",
-            "chinese": "叙旧；补聊近况",
-            "ipa": "/kætʃ ʌp/",
-            "originalMeaning": "To talk with someone to exchange news, or to resume an interrupted conversation. She shelves the gossip about the unanswered text until after the run.",
+            "chinese": "聊聊近况；叙旧",
+            "ipa": "/ˌkætʃ ˈʌp/",
+            "originalMeaning": "To talk and exchange news with someone; here it means they'll finish their chat once the run is over. Literally, it means to reach someone who was ahead.",
             "synonyms": [
-              "fill each other in",
-              "get up to speed"
+              "talk",
+              "chat",
+              "fill each other in"
             ],
             "antonyms": [],
             "examples": [
-              "Let's catch up over coffee this weekend.",
-              "We caught up on all the office news."
+              "Let's grab coffee next week and catch up.",
+              "We spent the whole dinner catching up on each other's lives."
             ],
-            "historicalEvolution": "'Catch up' first meant physically reaching someone who was ahead; the 'exchange missed news' sense is a 20th-century social extension."
+            "historicalEvolution": "Catch up first meant to seize or overtake; the sense of exchanging news developed in the 20th century."
+          },
+          {
+            "term": "after the run",
+            "chinese": "跑完以后",
+            "ipa": "/ˈæftɚ ðə ˈrʌn/",
+            "originalMeaning": "When the run is over; \"run\" is a countable noun for one jogging session.",
+            "synonyms": [
+              "afterward",
+              "once we're done running"
+            ],
+            "antonyms": [
+              "before the run",
+              "during the run"
+            ],
+            "examples": [
+              "I always stretch after the run, not before.",
+              "We grabbed smoothies after the run."
+            ],
+            "historicalEvolution": "Run as a noun for a spell of running dates from Middle English; its use for a jogging outing became common with recreational running in the late 20th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wil kætʃ ʌp ˈæftɚ ðə rʌn/",
-          "fastIpa": "/wil kætʃʌp ˈæftɚ ðə rʌn/",
-          "carefulSpeakerGuide": "we'll CATCH UP AF-ter the RUN",
+          "slowIpa": "/wil ˈkætʃ ˈʌp ˈæftɚ ðə ˈrʌn/",
+          "fastIpa": "/wɪl ˈkætʃ ˈʌp æftɚ ðə ˈrʌn/",
+          "carefulSpeakerGuide": "we'll CATCH UP / AF-ter the RUN",
           "fastSpeechFeatures": [
-            "'catch up' links as /kætʃʌp/.",
-            "The /t/ in 'after' flaps in American speech, giving /ˈæftɚ/."
+            "\"We'll\": weakens to [wɪl] or [wəl].",
+            "\"catch up\": /tʃ/ links into the vowel of \"up\", [kætʃʌp].",
+            "\"up after\": the /p/ is lightly released into \"after\", [ʌpæftɚ]."
           ],
-          "intonationAndChunking": "We'll catch up / after the RUN ↘ — a casual closing promise.",
-          "keyDifference": "Fluent delivery flaps the t of 'after' and links 'catch up'; careful delivery keeps the boundaries crisp."
+          "intonationAndChunking": "We'll catch UP / after the RUN. ↘ — two thought groups; focus on RUN, when they'll talk.",
+          "keyDifference": "Careful speech separates the words; fluent speech links \"catch-up-after\" into one stretch."
         },
-        "naturalSpeechIpa": "/wil kætʃʌp ˈæftɚ ðə rʌn/",
         "grammar": {
-          "structure": "One clause: subject 'We' + future ''ll' + phrasal verb 'catch up' + time phrase 'after the run'.",
+          "structure": "Main clause: subject \"We\" + contracted \"will\" + phrasal verb \"catch up\" + prepositional phrase of time \"after the run\".",
           "points": [
             {
-              "label": "Future with ''ll'",
-              "excerpt": "We'll catch up",
-              "explanation": "''ll' here is a spontaneous arrangement made on the spot, the classic use of the contracted future in conversation."
+              "label": "Will for an on-the-spot decision",
+              "excerpt": "We'll",
+              "explanation": "\"Will\" expresses a decision made at the moment of speaking; \"We're going to catch up\" would sound pre-planned."
+            },
+            {
+              "label": "Intransitive phrasal verb",
+              "excerpt": "catch up",
+              "explanation": "No object is needed; \"catch up with someone\" or \"catch up on something\" would add a partner or topic."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of joggers chatting and laughing as they run in single file, one turning to promise more talk later, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 wide shot from behind of four joggers running single file down a tree-lined city sidewalk, one turning her head back with a smile to promise her friend they'll talk later; soft morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wɪl ˈkætʃ ˈʌp æftɚ ðə ˈrʌn/"
       }
     }
   ]

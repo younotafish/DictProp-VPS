@@ -1,1345 +1,1427 @@
 {
- "id": "live-lep034",
- "source": "live",
- "title": "讨论音乐会",
- "eyebrow": "Live English 身临其境学英语",
- "description": "两位朋友聊起 Adele 的现场演唱会：一个刚看完赞不绝口，另一个是狂热粉丝却没抢到票，最后相约下次一起去。学 jaw-dropping、blown away、sell out、on top of that、keep an eye out 等评价与抢票表达。",
- "level": "B1",
- "accent": "sky",
- "sourceUrl": "https://www.rednote.com/discovery/item/6a9a9326000000002a026110?type=video&xsec_token=ABk7Xv6-bkz8rdN9C7urPee23xP-GWsDQV6x6DOUgfZ4w=&xsec_source=pc_share",
- "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
- "sentences": [
-  {
-   "id": "01",
-   "text": "That concert was amazing!",
-   "speaker": "女",
-   "ipa": "/ðæt ˈkɑnsɚt wəz əˈmeɪzɪŋ/",
-   "image": "rednote/live-lep034/01.webp",
-   "sourcePanels": [
-    1
-   ],
-   "focus": "amazing",
-   "analysis": {
-    "translation": "那场音乐会太棒了！",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — \"amazing\" is the default American word of praise right after a show, and pointing back with \"that concert\" is how you refer to an event you both just experienced.",
-     "evidence": [
-      "Post-show small talk in the US runs on short, warm verdicts like this before any details.",
-      "British English says 'brilliant' in this slot more often; 'amazing' is the American default."
-     ]
-    },
-    "terms": [
-     {
-      "term": "amazing",
-      "chinese": "太棒了，令人惊叹",
-      "ipa": "/əˈmeɪzɪŋ/",
-      "originalMeaning": "Extremely good or impressive — the all-purpose praise word for performances, food, trips and news.",
-      "synonyms": [
-       "incredible",
-       "fantastic",
-       "awesome"
+  "id": "live-lep034",
+  "source": "live",
+  "title": "讨论音乐会",
+  "eyebrow": "Live English 身临其境学英语",
+  "description": "两位朋友聊起 Adele 的现场演唱会：一个刚看完赞不绝口，另一个是狂热粉丝却没抢到票，最后相约下次一起去。学 jaw-dropping、blown away、sell out、on top of that、keep an eye out 等评价与抢票表达。",
+  "level": "B1",
+  "accent": "sky",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6a9a9326000000002a026110?type=video&xsec_token=ABk7Xv6-bkz8rdN9C7urPee23xP-GWsDQV6x6DOUgfZ4w=&xsec_source=pc_share",
+  "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
+  "sentences": [
+    {
+      "id": "01",
+      "text": "That concert was amazing!",
+      "speaker": "女",
+      "ipa": "/ðæʔ ˈkɑnsɚt wəz əˈmeɪzɪn/",
+      "image": "rednote/live-lep034/01.webp",
+      "sourcePanels": [
+        1
       ],
-      "antonyms": [
-       "terrible",
-       "awful",
-       "disappointing"
-      ],
-      "examples": [
-       "The view from the top was amazing.",
-       "She gave an amazing speech at the wedding."
-      ],
-      "historicalEvolution": "From 'amaze', once 'to bewilder or stun'; the purely positive praise sense took over in 20th-century American speech."
-     },
-     {
-      "term": "concert",
-      "chinese": "音乐会",
-      "ipa": "/ˈkɑnsɚt/",
-      "originalMeaning": "A live music performance for an audience. Note the episode banner mistranslates the topic as a musical (音乐剧） — the whole conversation is about a concert, with a singer and songs.",
-      "synonyms": [
-       "show",
-       "gig (informal, small venue)",
-       "performance"
-      ],
-      "antonyms": [],
-      "examples": [
-       "We have tickets to a concert on Friday.",
-       "The concert ended with two encores."
-      ],
-      "historicalEvolution": "From Italian concerto; in English since the 17th century for a public musical performance."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ðæt ˈkɑnsɚt wʌz əˈmeɪzɪŋ/",
-     "fastIpa": "/ðæt ˈkɑnsɚt wəz əˈmeɪzɪŋ/",
-     "carefulSpeakerGuide": "That CON-cert was a-MAZ-ing!",
-     "fastSpeechFeatures": [
-      "'was' weakens to /wəz/.",
-      "'amazing' carries the emotional peak — give it length and height."
-     ],
-     "intonationAndChunking": "That concert was AMAZING! ↗↘ — a big enthusiastic arc.",
-     "keyDifference": "Fluent delivery shrinks \"was\" so the praise word gets all the energy."
-    },
-    "naturalSpeechIpa": "/ðæt ˈkɑnsɚt wəz əˈmeɪzɪŋ/",
-    "grammar": {
-     "structure": "An exclamatory statement: subject 'That concert' + past 'was' + adjective 'amazing', with the exclamation doing the emotional work.",
-     "points": [
-      {
-       "label": "That for shared experience",
-       "excerpt": "That concert",
-       "explanation": "'That' (not 'the' or 'this') points to the event both speakers just lived through and are now looking back on — the standard opener for post-event talk."
+      "focus": "amazing",
+      "analysis": {
+        "translation": "那场演唱会太棒了！",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — completely natural; \"amazing\" is the default rave word in American conversation, though it is used the same way in British and other English.",
+          "evidence": [
+            "\"amazing\" is the everyday high-praise adjective in casual speech, stronger than \"great\" and very frequent among Americans.",
+            "\"That concert\" points to the show both speakers just saw; \"This concert\" would mean one still going on.",
+            "Simple past \"was\" fits a show that has just ended."
+          ]
+        },
+        "terms": [
+          {
+            "term": "amazing",
+            "chinese": "太棒了；精彩极了",
+            "ipa": "/əˈmeɪzɪŋ/",
+            "originalMeaning": "Extremely good or impressive; in casual speech, a general word of strong praise. Here, her overall verdict on the show.",
+            "synonyms": [
+              "incredible",
+              "awesome",
+              "fantastic"
+            ],
+            "antonyms": [
+              "terrible",
+              "disappointing",
+              "underwhelming"
+            ],
+            "examples": [
+              "The tacos at that food truck are amazing.",
+              "You did an amazing job on the presentation."
+            ],
+            "historicalEvolution": "From amaze, which in Middle English meant to stun or bewilder; \"amazing\" meant astonishing, and its use as all-purpose praise grew strongly in the late twentieth century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈðæt ˈkɑnsɚt wʌz əˈmeɪzɪŋ/",
+          "fastIpa": "/ðæʔ ˈkɑnsɚt wəz əˈmeɪzɪn/",
+          "carefulSpeakerGuide": "THAT CON-cert / was a-MAZ-ing!",
+          "fastSpeechFeatures": [
+            "\"That concert\": the /t/ of \"that\" becomes a glottal stop before /k/, [ðæʔ].",
+            "\"concert\": stress on the first syllable and a reduced second syllable, [ˈkɑnsɚt].",
+            "\"was\": weak form [wəz]; \"amazing\" often ends in [ɪn] in casual speech."
+          ],
+          "intonationAndChunking": "That CONcert / was aMAZing! ↘ — a high, wide fall on MAZ shows excitement; focus on aMAZing.",
+          "keyDifference": "Careful speech releases the /t/ in \"that\" and says full \"was\"; fluent, excited speech glottalizes \"that,\" weakens \"was,\" and puts all the energy on \"MAZ.\""
+        },
+        "grammar": {
+          "structure": "Single main clause: subject \"That concert\" + linking verb \"was\" + predicate adjective \"amazing\"; exclamation.",
+          "points": [
+            {
+              "label": "Linking verb + predicate adjective",
+              "excerpt": "was amazing",
+              "explanation": "\"Was\" links the subject to an adjective that evaluates it; the past tense fits a show that is over."
+            },
+            {
+              "label": "Demonstrative that for a just-finished event",
+              "excerpt": "That concert",
+              "explanation": "\"That\" refers to something both speakers experienced and is now behind them, more vivid than \"the concert.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of two young Asian friends, a woman and a man, walking out of a large concert arena at night among a happy crowd, the woman turning to him with a wide excited smile and hands raised; warm streetlights and stadium glow. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðæʔ ˈkɑnsɚt wəz əˈmeɪzɪn/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of two friends walking out of a concert venue at night, still excited, talking about the show, city lights behind them, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "02",
-   "text": "What did you think?",
-   "speaker": "女",
-   "ipa": "/wʌt dɪd jə θɪŋk/",
-   "image": "rednote/live-lep034/02.webp",
-   "sourcePanels": [
-    2
-   ],
-   "focus": "did you think",
-   "analysis": {
-    "translation": "你觉得（这场演出）怎么样？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — \"What did you think?\" is the universal American invitation for an opinion after a shared experience; no object is needed because the event is obvious.",
-     "evidence": [
-      "The missing object ('of it') is supplied by context — spelling it out would sound formal.",
-      "Compare 'What do you think?' (present, asking a standing opinion) with this past form for a finished event."
-     ]
-    },
-    "terms": [
-     {
-      "term": "What did you think?",
-      "chinese": "你觉得怎么样？（征求观后感受的固定问法）",
-      "ipa": "/wʌt dɪd jə θɪŋk/",
-      "originalMeaning": "The standard way to ask someone's verdict on something you both just saw, ate, heard or read.",
-      "synonyms": [
-       "How did you like it?",
-       "What was your take?"
+    {
+      "id": "02",
+      "text": "What did you think?",
+      "speaker": "女",
+      "ipa": "/wʌɾɪdʒə ˈθɪŋk/",
+      "image": "rednote/live-lep034/02.webp",
+      "sourcePanels": [
+        2
       ],
-      "antonyms": [],
-      "examples": [
-       "What did you think of the ending?",
-       "You read the report — what did you think?"
-      ],
-      "historicalEvolution": "A shortened form of 'What did you think of it?'; the ellipsis of the object became standard in conversational English in the 20th century."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/wʌt dɪd ju θɪŋk/",
-     "fastIpa": "/wʌt dɪd jə θɪŋk/",
-     "carefulSpeakerGuide": "WHAT did you THINK?",
-     "fastSpeechFeatures": [
-      "'you' reduces to /jə/ after 'did'.",
-      "'did you' can blur toward /dɪdʒə/ in very fast speech; the careful /dɪd jə/ is the safe fluent target."
-     ],
-     "intonationAndChunking": "What did you think? ↗ — an open, friendly rise that invites a real answer.",
-     "keyDifference": "The fluent version lightens \"you\"; the information words \"what\" and \"think\" keep full weight."
-    },
-    "naturalSpeechIpa": "/wʌt dɪd jə θɪŋk/",
-    "grammar": {
-     "structure": "A wh-question in the past simple: 'What' (object) + 'did' + subject 'you' + base verb 'think', with the thing judged left unspoken.",
-     "points": [
-      {
-       "label": "Past-tense opinion question",
-       "excerpt": "did you think",
-       "explanation": "'Did' carries the past tense so 'think' stays in base form; using the present ('What do you think?') would ask about his general taste, not tonight's show."
+      "focus": "did you think",
+      "analysis": {
+        "translation": "你觉得怎么样？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — the standard way to ask a friend's opinion after a shared experience, in every variety of English.",
+          "evidence": [
+            "\"What did you think?\" is a fixed opinion question; the object (\"of it\") is understood and normally left out.",
+            "Past tense \"did\" refers to the concert just finished.",
+            "Chinese learners sometimes say \"How did you think?\" — the correct English uses \"What.\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "What did you think?",
+            "chinese": "你觉得怎么样？",
+            "ipa": "/ˈwʌt dɪd ju ˈθɪŋk/",
+            "originalMeaning": "A fixed question asking for someone's opinion of something just seen, read, or experienced; here, the concert.",
+            "synonyms": [
+              "How did you like it?",
+              "What'd you make of it?",
+              "Thoughts?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I just finished the book you lent me. — Oh, what did you think?",
+              "We saw the new Pixar movie last night. What did you think of the ending?"
+            ],
+            "historicalEvolution": "Formed from ordinary words; \"think\" with \"what\" as its object asks for an opinion, a pattern in use for centuries."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈwʌt dɪd ju ˈθɪŋk/",
+          "fastIpa": "/wʌɾɪdʒə ˈθɪŋk/",
+          "carefulSpeakerGuide": "what DID you THINK?",
+          "fastSpeechFeatures": [
+            "\"What did\": the /t/ flaps and the /d/ of \"did\" nearly disappears, [wʌɾɪd].",
+            "\"did you\": /d/ + /j/ merge into [dʒ], giving [dʒə].",
+            "The whole question can sound like \"Whaddya think?\" [wʌɾɪdʒə ˈθɪŋk]."
+          ],
+          "intonationAndChunking": "What did you THINK? ↘ — one thought group with a fall on THINK; in an eager tone, a slight rise is also natural.",
+          "keyDifference": "Careful speech says four distinct words; fluent speech blends \"what did you\" into one quick unit, [wʌɾɪdʒə], before a stressed \"think.\""
+        },
+        "grammar": {
+          "structure": "Wh-question: object \"What\" + auxiliary \"did\" + subject \"you\" + verb \"think\"; the topic (the concert) is understood.",
+          "points": [
+            {
+              "label": "Wh-question with do-support",
+              "excerpt": "What did you think?",
+              "explanation": "\"What\" is the object of \"think,\" and \"did\" carries past tense so \"think\" stays in base form. \"How\" would be wrong here, since \"think\" takes an object (\"I thought it was great\")."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a young Asian woman outside a concert venue at night turning toward her male friend with an eager, curious expression, waiting for his opinion; soft glow of venue lights behind them. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wʌɾɪdʒə ˈθɪŋk/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman turning to her friend outside a concert hall and asking what he thought of the show, evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "03",
-   "text": "I loved it.",
-   "speaker": "男",
-   "ipa": "/aɪ lʌv dɪt/",
-   "image": "rednote/live-lep034/03.webp",
-   "sourcePanels": [
-    3
-   ],
-   "focus": "loved it",
-   "analysis": {
-    "translation": "我超喜欢。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — \"I loved it\" is the natural American step up from \"I liked it\"; Americans reach for \"love\" freely for experiences, food and shows, with no romantic meaning.",
-     "evidence": [
-      "'Love' for things and events is routine in US speech — 'I love this song', 'I loved the trip'.",
-      "The short past form closes the review neatly before the reasons follow."
-     ]
-    },
-    "terms": [
-     {
-      "term": "loved it",
-      "chinese": "太喜欢了（对经历/事物的强烈好评）",
-      "ipa": "/lʌvd ɪt/",
-      "originalMeaning": "Enjoyed something very much. Stronger than \"liked it\", weaker than a detailed rave — the standard one-line verdict.",
-      "synonyms": [
-       "really enjoyed it",
-       "had a great time"
+    {
+      "id": "03",
+      "text": "I loved it.",
+      "speaker": "男",
+      "ipa": "/aɪ ˈlʌvdɪʔ/",
+      "image": "rednote/live-lep034/03.webp",
+      "sourcePanels": [
+        3
       ],
-      "antonyms": [
-       "hated it",
-       "didn't care for it"
-      ],
-      "examples": [
-       "We tried that restaurant last night and loved it.",
-       "She read the novel in two days — loved it."
-      ],
-      "historicalEvolution": "'Love' broadened from the romantic sense to strong liking in early modern English; American casual speech stretched it furthest, to almost any pleasure."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪ lʌvd ɪt/",
-     "fastIpa": "/aɪ lʌv dɪt/",
-     "carefulSpeakerGuide": "I LOVED it",
-     "fastSpeechFeatures": [
-      "'loved it' links as /lʌv dɪt/ — the /d/ belongs to both words at once.",
-      "The whole answer is one quick beat group."
-     ],
-     "intonationAndChunking": "I loved it ↘ — a warm, settled fall: verdict delivered.",
-     "keyDifference": "Careful delivery separates \"loved\" and \"it\"; fluent delivery fuses them into a single pulse."
-    },
-    "naturalSpeechIpa": "/aɪ lʌv dɪt/",
-    "grammar": {
-     "structure": "A minimal statement: subject 'I' + past verb 'loved' + object 'it' (the concert), complete because the event is shared knowledge.",
-     "points": [
-      {
-       "label": "It for the shared event",
-       "excerpt": "loved it",
-       "explanation": "The pronoun 'it' replaces 'the concert' — after a shared experience, English prefers the light pronoun to repeating the full noun."
+      "focus": "loved it",
+      "analysis": {
+        "translation": "我超喜欢。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — the most natural short answer; Americans use \"love\" for strong enjoyment of things, not only people.",
+          "evidence": [
+            "\"loved\" means enjoyed very much; it is stronger than \"liked\" and completely normal for shows, food, and movies.",
+            "\"it\" refers back to the concert.",
+            "Past tense matches the question \"What did you think?\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "love (something)",
+            "chinese": "非常喜欢",
+            "ipa": "/lʌv/",
+            "originalMeaning": "To enjoy something very much; in casual speech used freely for experiences, food, and things. Here, he enjoyed the concert a lot.",
+            "synonyms": [
+              "adore",
+              "really enjoy",
+              "be crazy about"
+            ],
+            "antonyms": [
+              "hate",
+              "can't stand"
+            ],
+            "examples": [
+              "I love this weather; it's finally not humid.",
+              "The kids loved the aquarium, especially the sharks."
+            ],
+            "historicalEvolution": "From Old English lufian; the weakened sense of liking very much has been used since Middle English and is especially frequent in modern casual speech."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪ ˈlʌvd ɪt/",
+          "fastIpa": "/aɪ ˈlʌvdɪʔ/",
+          "carefulSpeakerGuide": "I LOVED it.",
+          "fastSpeechFeatures": [
+            "\"loved it\": the /d/ links into \"it,\" [ˈlʌvdɪt].",
+            "\"it\": the final /t/ is a glottal stop at the end, [ɪʔ]."
+          ],
+          "intonationAndChunking": "I LOVED it. ↘ — one group, the fall on LOVED carries the enthusiasm.",
+          "keyDifference": "Careful speech releases the final /t/; fluent speech links \"loved-it\" and ends with a glottal stop."
+        },
+        "grammar": {
+          "structure": "Single main clause: subject \"I\" + past-tense verb \"loved\" + object pronoun \"it.\"",
+          "points": [
+            {
+              "label": "Simple past for a finished experience",
+              "excerpt": "I loved it",
+              "explanation": "The past tense matches the finished concert; \"I love it\" would describe a lasting feeling, used for a song or a thing you still enjoy."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young Asian man outside a concert arena at night, grinning and nodding with a hand on his chest as he answers his female friend; warm venue lights and a dispersing crowd behind them. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈlʌvdɪʔ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a man smiling and giving a thumbs-up outside a concert venue at night, clearly having enjoyed the show, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "04",
-   "text": "The singer's voice was strong and clear.",
-   "speaker": "男",
-   "ipa": "/ðə ˈsɪŋɚz vɔɪs wəz strɔŋ ən klɪr/",
-   "image": "rednote/live-lep034/04.webp",
-   "sourcePanels": [
-    4
-   ],
-   "focus": "strong and clear",
-   "analysis": {
-    "translation": "歌手的声音有力量，而且很清晰。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — describing a singing voice as \"strong and clear\" is a natural American pairing: power plus intelligibility, the two things live sound often fails to deliver.",
-     "evidence": [
-      "Americans praise voices with paired adjectives like 'strong and clear' or 'warm and rich'.",
-      "The possessive 'singer's voice' is the normal way to attach the voice to its owner."
-     ]
-    },
-    "terms": [
-     {
-      "term": "singer's voice",
-      "chinese": "歌手的嗓音",
-      "ipa": "/ˈsɪŋɚz vɔɪs/",
-      "originalMeaning": "The sound a singer produces — its power, tone and clarity. The possessive 's ties the voice to the performer.",
-      "synonyms": [
-       "vocals",
-       "singing voice"
+    {
+      "id": "04",
+      "text": "The singer's voice was strong and clear.",
+      "speaker": "男",
+      "ipa": "/ðə ˈsɪŋɚz ˈvɔɪs wəz ˈstrɔŋ ən ˈklɪr/",
+      "image": "rednote/live-lep034/04.webp",
+      "sourcePanels": [
+        4
       ],
-      "antonyms": [],
-      "examples": [
-       "The singer's voice carried across the whole hall.",
-       "Years of training show in her voice."
-      ],
-      "historicalEvolution": "'Singer' is sing + -er, Old English in origin; the possessive with a person ('the singer's voice') is the default English pattern."
-     },
-     {
-      "term": "strong and clear",
-      "chinese": "有力且清晰（形容嗓音）",
-      "ipa": "/strɔŋ ən klɪr/",
-      "originalMeaning": "A stock pairing for voices and signals: strong = plenty of power and projection; clear = every word easy to make out.",
-      "synonyms": [
-       "powerful and crisp",
-       "full and clean"
-      ],
-      "antonyms": [
-       "weak and muffled",
-       "thin and muddy"
-      ],
-      "examples": [
-       "Her voice was strong and clear even in the back row.",
-       "The recording came through strong and clear."
-      ],
-      "historicalEvolution": "Both words are Old English (strang, clǣne); their pairing as a set phrase for audio quality is a radio-age habit."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ðə ˈsɪŋɚz vɔɪs wʌz strɔŋ ænd klɪr/",
-     "fastIpa": "/ðə ˈsɪŋɚz vɔɪs wəz strɔŋ ən klɪr/",
-     "carefulSpeakerGuide": "The SING-er's VOICE / was STRONG and CLEAR",
-     "fastSpeechFeatures": [
-      "'was' reduces to /wəz/ and 'and' to /ən/.",
-      "The two praise adjectives get equal beats: STRONG and CLEAR."
-     ],
-     "intonationAndChunking": "The singer's voice was strong and clear ↘ — a satisfied, measured fall.",
-     "keyDifference": "Fluent delivery lightens the grammar words so the two adjectives carry the judgment."
-    },
-    "naturalSpeechIpa": "/ðə ˈsɪŋɚz vɔɪs wəz strɔŋ ən klɪr/",
-    "grammar": {
-     "structure": "A statement with a possessive subject: 'The singer's voice' + past 'was' + coordinated adjectives 'strong and clear'.",
-     "points": [
-      {
-       "label": "Possessive subject",
-       "excerpt": "The singer's voice",
-       "explanation": "The 's attaches to 'singer', making the whole phrase 'the singer's voice' the subject; the verb agrees with 'voice' (was), not with 'singer'."
-      },
-      {
-       "label": "Paired adjectives",
-       "excerpt": "strong and clear",
-       "explanation": "Two adjectives joined by 'and' give a rounded judgment — power and quality together; English favors such pairs in reviews ('warm and funny', 'dark and gripping')."
+      "focus": "strong and clear",
+      "analysis": {
+        "translation": "那位歌手的嗓音浑厚又清亮。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — correct and understandable, but a little textbook-plain for a fan raving after a show; Americans would more often say \"Her voice was so powerful\" or \"She sounded incredible live.\"",
+          "evidence": [
+            "\"strong and clear\" is a correct collocation for a voice but sounds like a neutral description rather than excitement.",
+            "\"The singer's\" is natural if the name isn't used; friends who know the artist would normally say \"Her voice\" or the singer's name.",
+            "\"powerful\" is the more typical praise word for a big singing voice like Adele's."
+          ]
+        },
+        "terms": [
+          {
+            "term": "strong and clear",
+            "chinese": "有力而清晰",
+            "ipa": "/ˈstrɔŋ ən ˈklɪr/",
+            "originalMeaning": "Of a voice or signal: loud, steady, and easy to hear distinctly; here, praise for how the singer sounded live.",
+            "synonyms": [
+              "powerful",
+              "crisp",
+              "rich and clear"
+            ],
+            "antonyms": [
+              "weak",
+              "shaky",
+              "muffled"
+            ],
+            "examples": [
+              "Even from the back row, the speaker's voice came through strong and clear.",
+              "Can you hear me? — Yep, strong and clear."
+            ],
+            "historicalEvolution": "A plain pairing of two common adjectives; \"loud and clear,\" its close cousin, comes from mid-twentieth-century radio talk."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ðə ˈsɪŋɚz ˈvɔɪs wʌz ˈstrɔŋ ænd ˈklɪr/",
+          "fastIpa": "/ðə ˈsɪŋɚz ˈvɔɪs wəz ˈstrɔŋ ən ˈklɪr/",
+          "carefulSpeakerGuide": "the SING-er's VOICE / was STRONG and CLEAR.",
+          "fastSpeechFeatures": [
+            "\"singer's\": no /ɡ/ after the /ŋ/, [ˈsɪŋɚz].",
+            "\"voice was\": the /s/ runs into /w/ with no pause, [ˈvɔɪs wəz].",
+            "\"and\": weak form [ən]."
+          ],
+          "intonationAndChunking": "The SINGer's voice / was STRONG ↗ and CLEAR. ↘ — paired adjectives: a slight rise on STRONG, a fall on CLEAR.",
+          "keyDifference": "Careful speech gives full \"was\" and \"and\"; fluent speech weakens both so the stresses on STRONG and CLEAR stand out."
+        },
+        "grammar": {
+          "structure": "Single main clause: subject \"The singer's voice\" (possessive + noun) + linking verb \"was\" + coordinated adjectives \"strong and clear.\"",
+          "points": [
+            {
+              "label": "Possessive 's",
+              "excerpt": "The singer's voice",
+              "explanation": "The possessive shows whose voice; \"the voice of the singer\" is grammatical but sounds formal in conversation."
+            },
+            {
+              "label": "Coordinated predicate adjectives",
+              "excerpt": "strong and clear",
+              "explanation": "Two adjectives joined by \"and\" both describe the subject after \"was.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 wide shot from the crowd at a large indoor concert: a female singer alone in a spotlight singing powerfully into a microphone, the audience in the foreground in silhouette with raised phones and hands; dramatic stage lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈsɪŋɚz ˈvɔɪs wəz ˈstrɔŋ ən ˈklɪr/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a singer performing on a small concert stage with a microphone, audience silhouettes in warm stage light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "05",
-   "text": "Which song did you like best?",
-   "speaker": "女",
-   "ipa": "/wɪtʃ sɔŋ dɪd jə laɪk bɛst/",
-   "image": "rednote/live-lep034/05.webp",
-   "sourcePanels": [
-    5
-   ],
-   "focus": "like best",
-   "analysis": {
-    "translation": "你最喜欢哪首歌？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — \"like best\" is the conversational American superlative for preferences; \"like the most\" is equally correct, but \"like best\" is the lighter, more common spoken form.",
-     "evidence": [
-      "'Which' (not 'what') fits a known set — the songs played tonight.",
-      "No article before \"best\" in this pattern: \"like best\", \"know best\", \"work best\"."
-     ]
-    },
-    "terms": [
-     {
-      "term": "like best",
-      "chinese": "最喜欢",
-      "ipa": "/laɪk bɛst/",
-      "originalMeaning": "To prefer above all others in a set. The superlative adverb \"best\" follows the verb directly, with no \"the\".",
-      "synonyms": [
-       "like the most",
-       "love most"
+    {
+      "id": "05",
+      "text": "Which song did you like best?",
+      "speaker": "女",
+      "ipa": "/wɪtʃ ˈsɔŋ dɪdʒə ˈlaɪk ˈbɛst/",
+      "image": "rednote/live-lep034/05.webp",
+      "sourcePanels": [
+        5
       ],
-      "antonyms": [
-       "like least",
-       "care for least"
-      ],
-      "examples": [
-       "Which dish did you like best?",
-       "I like the blue one best."
-      ],
-      "historicalEvolution": "'Best' is the old superlative of 'good/well'; 'like best' has been the spoken preference formula since the 19th century."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/wɪtʃ sɔŋ dɪd ju laɪk bɛst/",
-     "fastIpa": "/wɪtʃ sɔŋ dɪd jə laɪk bɛst/",
-     "carefulSpeakerGuide": "WHICH SONG did you like BEST?",
-     "fastSpeechFeatures": [
-      "'you' reduces to /jə/.",
-      "'which song' runs together — the /tʃ/ links straight into /s/."
-     ],
-     "intonationAndChunking": "Which song did you like best? ↗ — the rise invites him to pick one.",
-     "keyDifference": "The fluent version lightens \"you\" and lands all the weight on BEST."
-    },
-    "naturalSpeechIpa": "/wɪtʃ sɔŋ dɪd jə laɪk bɛst/",
-    "grammar": {
-     "structure": "A wh-question: 'Which song' (object) + 'did' + 'you' + 'like' + superlative adverb 'best'.",
-     "points": [
-      {
-       "label": "Which for a known set",
-       "excerpt": "Which song",
-       "explanation": "'Which' selects from a defined list — tonight's setlist. 'What song' would ask an open question with no set in mind."
-      },
-      {
-       "label": "Superlative without the",
-       "excerpt": "like best",
-       "explanation": "After verbs of liking and knowing, 'best' works as a bare adverb: 'the song I like best'. Adding 'the' ('like the best') is a common learner addition English does not need here."
+      "focus": "like best",
+      "analysis": {
+        "translation": "你最喜欢哪首歌？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; Americans equally often ask \"What was your favorite song?\"",
+          "evidence": [
+            "\"like best\" is the standard way to ask for a top preference; \"like the most\" is equally common in American speech.",
+            "\"Which\" fits choosing from a known set (the songs in the setlist).",
+            "Past \"did\" ties the question to tonight's show."
+          ]
+        },
+        "terms": [
+          {
+            "term": "like best",
+            "chinese": "最喜欢",
+            "ipa": "/ˈlaɪk ˈbɛst/",
+            "originalMeaning": "To prefer one thing over all others in a group; here, which song from the show she wants him to pick.",
+            "synonyms": [
+              "like the most",
+              "prefer",
+              "be your favorite"
+            ],
+            "antonyms": [
+              "like least"
+            ],
+            "examples": [
+              "Which flavor do you like best, mint or cookie dough?",
+              "Of all the cities we visited, I liked Lisbon best."
+            ],
+            "historicalEvolution": "\"Best\" as the superlative adverb of \"well\" with verbs of preference has been used since Old English times."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈwɪtʃ ˈsɔŋ dɪd ju ˈlaɪk ˈbɛst/",
+          "fastIpa": "/wɪtʃ ˈsɔŋ dɪdʒə ˈlaɪk ˈbɛst/",
+          "carefulSpeakerGuide": "WHICH SONG / did you LIKE BEST?",
+          "fastSpeechFeatures": [
+            "\"did you\": /d/ + /j/ merge into [dʒ], [dɪdʒə].",
+            "\"like best\": the /k/ is unreleased before /b/, [ˈlaɪk̚ ˈbɛst].",
+            "\"song\": General American [sɔŋ], often close to [sɑŋ]."
+          ],
+          "intonationAndChunking": "Which SONG / did you like BEST? ↘ — a falling wh-question; focus on SONG and BEST.",
+          "keyDifference": "Careful speech separates \"did\" and \"you\"; fluent speech merges them into [dɪdʒə] and holds the /k/ in \"like.\""
+        },
+        "grammar": {
+          "structure": "Wh-question: object \"Which song\" + auxiliary \"did\" + subject \"you\" + verb \"like\" + superlative adverb \"best.\"",
+          "points": [
+            {
+              "label": "Which + noun in a question",
+              "excerpt": "Which song",
+              "explanation": "\"Which\" asks for a choice from a limited, known group; \"What song\" is also fine but slightly more open."
+            },
+            {
+              "label": "Superlative adverb",
+              "excerpt": "like best",
+              "explanation": "\"Best\" is the superlative of \"well,\" modifying \"like\"; no \"the\" is needed, though \"like the best\" is heard in casual speech."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of two young Asian friends sitting at a late-night diner booth after a concert, the woman leaning forward with a curious smile asking a question, the man thinking; warm interior lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wɪtʃ ˈsɔŋ dɪdʒə ˈlaɪk ˈbɛst/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman asking her friend which song he liked best as they leave a concert, program in hand, evening street light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "06",
-   "text": "The last one.",
-   "speaker": "男",
-   "ipa": "/ðə læst wʌn/",
-   "image": "rednote/live-lep034/06.webp",
-   "sourcePanels": [
-    6
-   ],
-   "focus": "The last one",
-   "analysis": {
-    "translation": "最后一首。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — answering with just \"The last one\" is natural American ellipsis: the full sentence (\"The song I liked best was the last one\") is recoverable from her question, so only the new information is spoken.",
-     "evidence": [
-      "'One' stands in for 'song' — English avoids repeating the noun.",
-      "Short answers like this are the rhythm of real conversation, not laziness."
-     ]
-    },
-    "terms": [
-     {
-      "term": "the last one",
-      "chinese": "最后一个；最后一首",
-      "ipa": "/ðə læst wʌn/",
-      "originalMeaning": "\"One\" is a pronoun substitute for a countable noun just mentioned — here, \"song\". \"The last one\" picks the final item of the set.",
-      "synonyms": [
-       "the final one",
-       "the closing one"
+    {
+      "id": "06",
+      "text": "The last one.",
+      "speaker": "男",
+      "ipa": "/ðə ˈlæs ˈwʌn/",
+      "image": "rednote/live-lep034/06.webp",
+      "sourcePanels": [
+        6
       ],
-      "antonyms": [
-       "the first one",
-       "the opening one"
-      ],
-      "examples": [
-       "Of all the flavors, I like the last one we tried.",
-       "Save the last one for your sister."
-      ],
-      "historicalEvolution": "'One' as a noun substitute is Old English ān; using it to avoid repetition ('the red one', 'the last one') is a core English habit."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ðə læst wʌn/",
-     "fastIpa": "/ðə læst wʌn/",
-     "carefulSpeakerGuide": "The LAST ONE",
-     "fastSpeechFeatures": [
-      "Only three words — give \"last\" the main stress and keep the phrase brisk."
-     ],
-     "intonationAndChunking": "The last one ↘ — a quick, definite fall: answer complete.",
-     "keyDifference": "Careful and fluent versions nearly coincide; the fluent one is simply faster and lighter."
-    },
-    "naturalSpeechIpa": "/ðə læst wʌn/",
-    "grammar": {
-     "structure": "An elliptical noun phrase answer: article 'The' + adjective 'last' + substitute pronoun 'one', standing for a full clause.",
-     "points": [
-      {
-       "label": "One as noun substitute",
-       "excerpt": "The last one",
-       "explanation": "'One' replaces 'song' so the answer can stay at three words; English requires this 'one' where Chinese can simply repeat or drop the noun."
+      "focus": "The last one",
+      "analysis": {
+        "translation": "最后那首。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a perfectly natural short answer in any variety of English.",
+          "evidence": [
+            "\"one\" replaces the noun \"song\" to avoid repeating it.",
+            "\"The last\" means the final song of the show, not the most recent one he heard on the radio.",
+            "Fragment answers like this are normal in conversation."
+          ]
+        },
+        "terms": [
+          {
+            "term": "the last one",
+            "chinese": "最后那个；最后一首",
+            "ipa": "/ðə ˈlæst ˌwʌn/",
+            "originalMeaning": "The final item in a series, with \"one\" standing in for a noun already mentioned; here, the final song of the concert.",
+            "synonyms": [
+              "the final one",
+              "the closer",
+              "the encore"
+            ],
+            "antonyms": [
+              "the first one",
+              "the opener"
+            ],
+            "examples": [
+              "These cookies are great. Can I have the last one?",
+              "I liked all the episodes, but the last one was the best."
+            ],
+            "historicalEvolution": "\"Last\" comes from Old English latost, latest; using \"one\" as a substitute for a noun is long-standing English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ðə ˈlæst ˈwʌn/",
+          "fastIpa": "/ðə ˈlæs ˈwʌn/",
+          "carefulSpeakerGuide": "the LAST one.",
+          "fastSpeechFeatures": [
+            "\"last one\": the /t/ drops between /s/ and /w/, [ˈlæs ˈwʌn].",
+            "\"the\": weak form [ðə]."
+          ],
+          "intonationAndChunking": "The LAST one. ↘ — focus on LAST; \"one\" is lower and unstressed.",
+          "keyDifference": "Careful speech keeps the /t/ in \"last\"; fluent speech drops it, [ˈlæs wʌn]."
+        },
+        "grammar": {
+          "structure": "Noun-phrase fragment answering \"Which song did you like best?\": determiner \"The\" + adjective \"last\" + pronoun \"one.\"",
+          "points": [
+            {
+              "label": "Substitute one",
+              "excerpt": "The last one",
+              "explanation": "\"One\" replaces \"song\" to avoid repetition; English needs it after an adjective, so \"The last\" alone sounds incomplete in casual speech."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 wide shot of the finale of a big indoor concert: confetti falling over a cheering crowd while the singer stands center stage under bright lights, seen from the audience; vivid stage lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈlæs ˈwʌn/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a man answering a friend with a grin outside a concert venue, gesturing back toward the stage doors, evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "07",
-   "text": "The beat made me want to dance.",
-   "speaker": "男",
-   "ipa": "/ðə bit meɪd mi wɑnə dæns/",
-   "image": "rednote/live-lep034/07.webp",
-   "sourcePanels": [
-    7
-   ],
-   "focus": "made me want to",
-   "analysis": {
-    "translation": "那节奏让我忍不住想跳舞。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — \"made me want to\" is the everyday American causative for an urge something creates in you, and \"the beat\" is the normal word for a song's rhythmic pulse.",
-     "evidence": [
-      "'Make someone want to' reports an involuntary pull — stronger than 'I wanted to dance'.",
-      "Clubs and concerts in the US are judged by exactly this: whether the beat moves you."
-     ]
-    },
-    "terms": [
-     {
-      "term": "beat",
-      "chinese": "（音乐的）节奏，节拍",
-      "ipa": "/bit/",
-      "originalMeaning": "The steady rhythmic pulse of a song — the part your foot taps to. A \"good beat\" is praise for danceability.",
-      "synonyms": [
-       "rhythm",
-       "groove",
-       "pulse"
+    {
+      "id": "07",
+      "text": "The beat made me want to dance.",
+      "speaker": "男",
+      "ipa": "/ðə ˈbit̚ ˈmeɪd mi ˈwɑnə ˈdæns/",
+      "image": "rednote/live-lep034/07.webp",
+      "sourcePanels": [
+        7
       ],
-      "antonyms": [],
-      "examples": [
-       "This song has a great beat.",
-       "The beat dropped and the whole crowd jumped."
-      ],
-      "historicalEvolution": "From Old English bēatan, 'to strike'; the musical sense is the striking pulse you can count time with."
-     },
-     {
-      "term": "made me want to",
-      "chinese": "让我忍不住想……",
-      "ipa": "/meɪd mi wɑnt tə/",
-      "originalMeaning": "Created a desire in me. The cause (the beat) is the subject; the feeling arrives uninvited, which is why this pattern suits music, food smells and good weather.",
-      "synonyms": [
-       "got me wanting to",
-       "put me in the mood to"
-      ],
-      "antonyms": [
-       "made me dread",
-       "put me off"
-      ],
-      "examples": [
-       "The trailer made me want to see the movie.",
-       "That smell makes me want to bake something."
-      ],
-      "historicalEvolution": "'Make' as a causative is Old English; 'make someone want to' is its modern psychological extension — causing a wish, not an action."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ðə bit meɪd mi wɑnt tə dæns/",
-     "fastIpa": "/ðə bit meɪd mi wɑnə dæns/",
-     "carefulSpeakerGuide": "The BEAT / made me WANT to DANCE",
-     "fastSpeechFeatures": [
-      "'want to' compresses to 'wanna' /wɑnə/ in fluent casual speech.",
-      "'made me' runs as one unit: /meɪd mi/."
-     ],
-     "intonationAndChunking": "The beat made me want to dance ↗↘ — lifted by the memory of moving.",
-     "keyDifference": "The big fluent change is \"want to\" → \"wanna\"; careful speech keeps the two words separate."
-    },
-    "naturalSpeechIpa": "/ðə bit meɪd mi wɑnə dæns/",
-    "grammar": {
-     "structure": "A causative statement: subject 'The beat' + 'made' + object 'me' + infinitive phrase 'want to dance' (itself 'want' + 'to dance').",
-     "points": [
-      {
-       "label": "Make + person + verb chain",
-       "excerpt": "made me want to dance",
-       "explanation": "After causative 'make', the next verb is bare ('want', not 'to want'), and 'want' then takes its own 'to dance': make me want to dance. Two verb patterns nest without clashing."
+      "focus": "made me want to",
+      "analysis": {
+        "translation": "那节奏让我好想跳舞。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural and idiomatic in all varieties of English.",
+          "evidence": [
+            "\"the beat\" is the everyday word for a song's rhythm, especially a strong, danceable one.",
+            "\"made me want to dance\" uses causative \"make\" + object + bare infinitive, the standard way to say a song had this effect.",
+            "Americans might also say \"I couldn't stop dancing\" for a stronger version."
+          ]
+        },
+        "terms": [
+          {
+            "term": "beat",
+            "chinese": "节奏；节拍",
+            "ipa": "/bit/",
+            "originalMeaning": "The regular rhythm or pulse of a piece of music; here, the danceable rhythm of the last song.",
+            "synonyms": [
+              "rhythm",
+              "groove",
+              "tempo"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I can't sing, but I can definitely clap to the beat.",
+              "The producer made the beat on his laptop in one night."
+            ],
+            "historicalEvolution": "From Old English bēatan, to strike; the musical sense of a regular stroke or pulse dates from the nineteenth century."
+          },
+          {
+            "term": "make someone want to",
+            "chinese": "让某人想要……",
+            "ipa": "/ˈmeɪk ... ˈwɑnt tu/",
+            "originalMeaning": "To cause someone to feel a desire to do something; here, the beat gave him the urge to dance.",
+            "synonyms": [
+              "get someone in the mood to",
+              "make someone feel like"
+            ],
+            "antonyms": [
+              "put someone off"
+            ],
+            "examples": [
+              "The smell of the bakery made me want to skip my diet.",
+              "That trip made her want to move to Japan."
+            ],
+            "historicalEvolution": "Causative \"make\" + bare infinitive is an old English pattern, found since Middle English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ðə ˈbit ˈmeɪd mi ˈwɑnt tu ˈdæns/",
+          "fastIpa": "/ðə ˈbit̚ ˈmeɪd mi ˈwɑnə ˈdæns/",
+          "carefulSpeakerGuide": "the BEAT / made me WANT to DANCE.",
+          "fastSpeechFeatures": [
+            "\"want to\": becomes [ˈwɑnə], the common \"wanna\" reduction.",
+            "\"beat made\": the /t/ is unreleased before /m/, [ˈbit̚ ˈmeɪd].",
+            "\"made me\": the /d/ is held lightly before /m/."
+          ],
+          "intonationAndChunking": "The BEAT / made me want to DANCE. ↘ — focus on BEAT and DANCE.",
+          "keyDifference": "Careful speech says \"want to\" as two words; fluent speech says \"wanna\" and holds the final /t/ of \"beat.\""
+        },
+        "grammar": {
+          "structure": "Main clause: subject \"The beat\" + causative \"made\" + object \"me\" + bare infinitive \"want\" + to-infinitive \"to dance.\"",
+          "points": [
+            {
+              "label": "Causative make + object + bare infinitive",
+              "excerpt": "made me want",
+              "explanation": "After causative \"make,\" the next verb has no \"to\": \"made me want,\" not \"made me to want.\" A very common learner error."
+            },
+            {
+              "label": "Want + to-infinitive",
+              "excerpt": "want to dance",
+              "explanation": "\"Want\" itself takes a to-infinitive, so the line has one bare verb and one to-verb in a row."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot inside a packed concert arena: a young Asian man in the crowd dancing with his arms up and eyes closed, smiling, stage lights pulsing behind him; dynamic colored lighting, slight motion in his hands. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈbit̚ ˈmeɪd mi ˈwɑnə ˈdæns/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a man at an outdoor concert moving his shoulders to the music as he tells a friend the beat made him want to dance, evening crowd behind them, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "08",
-   "text": "Same! I sang along, but I forgot some words.",
-   "speaker": "女",
-   "ipa": "/seɪm aɪ sæŋ əˈlɔŋ bət aɪ fɚˈɡɑt səm wɚdz/",
-   "image": "rednote/live-lep034/08.webp",
-   "sourcePanels": [
-    8,
-    9
-   ],
-   "focus": "sang along",
-   "analysis": {
-    "translation": "我也是！我跟着一起唱了，不过有些歌词给忘了。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — \"sing along\" is the fixed American phrasal verb for joining in with a song, and admitting you \"forgot some words\" is the classic concert confession; \"Same!\" is a current casual way to say \"me too\".",
-     "evidence": [
-      "'Same!' as a one-word agreement is modern informal American usage, common with younger speakers.",
-      "'Some words' here means some of the lyrics — at a concert, 'words' defaults to the song's words."
-     ]
-    },
-    "terms": [
-     {
-      "term": "sing along",
-      "chinese": "跟着一起唱",
-      "ipa": "/sɪŋ əˈlɔŋ/",
-      "originalMeaning": "To sing together with a recording or performer. The \"along\" adds joining-in motion — you travel with the song rather than performing it alone.",
-      "synonyms": [
-       "join in singing",
-       "sing with the crowd"
+    {
+      "id": "08",
+      "text": "Same! I sang along, but I forgot some words.",
+      "speaker": "女",
+      "ipa": "/ˈseɪm aɪ ˈsæŋəˈlɔŋ bəɾaɪ fɚˈɡɑʔ səm ˈwɝdz/",
+      "image": "rednote/live-lep034/08.webp",
+      "sourcePanels": [
+        8,
+        9
       ],
-      "antonyms": [
-       "sing solo",
-       "perform alone"
-      ],
-      "examples": [
-       "The whole audience sang along to the chorus.",
-       "Play something everyone can sing along to."
-      ],
-      "historicalEvolution": "'Along' contributes its old sense of movement in company; 'sing-along' as a named event (a sing-along screening) is a 20th-century American coinage."
-     },
-     {
-      "term": "forgot some words",
-      "chinese": "忘了一些词（歌词）",
-      "ipa": "/fɚˈɡɑt səm wɚdz/",
-      "originalMeaning": "Could not remember part of the lyrics in the moment. \"Words\" for lyrics is standard when a song is the topic.",
-      "synonyms": [
-       "blanked on the lyrics",
-       "lost the words"
-      ],
-      "antonyms": [
-       "knew every word",
-       "had the lyrics down"
-      ],
-      "examples": [
-       "I sang the chorus fine but forgot some words in the second verse.",
-       "He forgot some words and just hummed until the chorus."
-      ],
-      "historicalEvolution": "'Forget' is Old English forgietan, 'to lose hold of'; the mental 'lose grip on a memory' sense is the direct descendant."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/seɪm aɪ sæŋ əˈlɔŋ bʌt aɪ fɚˈɡɑt səm wɚdz/",
-     "fastIpa": "/seɪm aɪ sæŋ əˈlɔŋ bət aɪ fɚˈɡɑt səm wɚdz/",
-     "carefulSpeakerGuide": "SAME! / I SANG a-LONG, / but I for-GOT some WORDS",
-     "fastSpeechFeatures": [
-      "'but' reduces to /bət/.",
-      "'forgot' stresses the second syllable: for-GOT."
-     ],
-     "intonationAndChunking": "Same! ↗ / I sang along, / but I forgot some words ↘ — agreement first, confession second.",
-     "keyDifference": "Fluent delivery shrinks \"but\" and lets the two beats — sang along, forgot — carry the story."
-    },
-    "naturalSpeechIpa": "/seɪm aɪ sæŋ əˈlɔŋ bət aɪ fɚˈɡɑt səm wɚdz/",
-    "grammar": {
-     "structure": "Two parts: the one-word agreement 'Same!' plus a compound sentence — 'I sang along' contrasted by 'but' with 'I forgot some words'.",
-     "points": [
-      {
-       "label": "But for a small confession",
-       "excerpt": "but I forgot some words",
-       "explanation": "'But' marks the gap between joining in proudly and not actually knowing the lyrics — the humor of the line lives in that contrast."
-      },
-      {
-       "label": "Past simple pair",
-       "excerpt": "sang along, but I forgot",
-       "explanation": "Both verbs are past simple ('sang', 'forgot') because both report finished moments of tonight's show; the irregular forms are the ones to memorize as chunks."
+      "focus": "sang along",
+      "analysis": {
+        "translation": "我也是！我跟着唱了，不过有些词忘了。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural casual speech, though \"I forgot some of the words\" is the more idiomatic way to talk about a song's lyrics.",
+          "evidence": [
+            "\"Same!\" as a one-word reply meaning \"me too\" is very common in casual, especially younger, American speech.",
+            "\"sang along\" is the standard phrasal verb for singing with a performer or recording.",
+            "\"forgot some words\" is understandable, but for the lyrics of a particular song, Americans usually say \"forgot some of the words\" or \"forgot half the words.\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "Same!",
+            "chinese": "我也是！；同感！",
+            "ipa": "/seɪm/",
+            "originalMeaning": "A casual one-word reply meaning \"me too\" or \"I feel the same way\"; here, she also wanted to dance.",
+            "synonyms": [
+              "Me too!",
+              "Same here!",
+              "Ditto."
+            ],
+            "antonyms": [
+              "Not me."
+            ],
+            "examples": [
+              "I'm so ready for the weekend. — Same!",
+              "I need coffee before I can talk to anyone. — Same."
+            ],
+            "historicalEvolution": "Short for \"same here\" or \"the same for me\"; the bare \"Same\" spread widely through texting and social media in the 2010s."
+          },
+          {
+            "term": "sing along",
+            "chinese": "跟着唱",
+            "ipa": "/ˌsɪŋ əˈlɔŋ/",
+            "originalMeaning": "To sing together with a performer, recording, or group; here, she sang with the singer during the show.",
+            "synonyms": [
+              "sing with",
+              "join in"
+            ],
+            "antonyms": [
+              "listen quietly"
+            ],
+            "examples": [
+              "The whole bar was singing along by the second chorus.",
+              "My daughter sings along to every song in the car."
+            ],
+            "historicalEvolution": "\"Along\" in the sense of together with is old; \"sing-along\" as a noun for group singing appears in mid-twentieth-century American English."
+          },
+          {
+            "term": "forget the words",
+            "chinese": "忘词",
+            "ipa": "/fɚˈɡɛt ðə ˈwɝdz/",
+            "originalMeaning": "To be unable to remember the lyrics of a song or the lines of a speech; here, she lost track of parts of the lyrics.",
+            "synonyms": [
+              "blank on the lyrics",
+              "lose the words"
+            ],
+            "antonyms": [
+              "know every word",
+              "know it by heart"
+            ],
+            "examples": [
+              "He forgot the words halfway through the national anthem.",
+              "I always forget the words to the second verse."
+            ],
+            "historicalEvolution": "\"Words\" in the sense of a song's lyrics has been used since at least the eighteenth century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈseɪm aɪ ˈsæŋ əˈlɔŋ bʌt aɪ fɚˈɡɑt ˈsʌm ˈwɝdz/",
+          "fastIpa": "/ˈseɪm aɪ ˈsæŋəˈlɔŋ bəɾaɪ fɚˈɡɑʔ səm ˈwɝdz/",
+          "carefulSpeakerGuide": "SAME! / I SANG a-LONG, / but I for-GOT some WORDS.",
+          "fastSpeechFeatures": [
+            "\"sang along\": the /ŋ/ links into the vowel, [ˈsæŋəˈlɔŋ].",
+            "\"but I\": the /t/ flaps between vowels, [bəɾaɪ].",
+            "\"forgot some\": the /t/ becomes a glottal stop before /s/ and \"some\" weakens to [səm]."
+          ],
+          "intonationAndChunking": "SAME! ↘ / I sang aLONG, ↗ / but I forGOT some WORDS. ↘ — a quick fall on SAME, a rise before the contrast, a fall at the end; focus on aLONG and forGOT.",
+          "keyDifference": "Careful speech separates \"sang\" and \"along\" and releases each /t/; fluent speech links \"sang-along,\" flaps \"but I,\" and glottalizes \"forgot.\""
+        },
+        "grammar": {
+          "structure": "Reply word \"Same!\" + two main clauses joined by \"but\": \"I sang along\" and \"I forgot some words.\"",
+          "points": [
+            {
+              "label": "Intransitive phrasal verb",
+              "excerpt": "sang along",
+              "explanation": "\"Sing along\" needs no object; to name the song, add \"to\" or \"with\": \"sang along to the last song.\""
+            },
+            {
+              "label": "Contrast with but",
+              "excerpt": "but I forgot some words",
+              "explanation": "\"But\" introduces a slightly embarrassing admission that undercuts the first clause; repeating the subject \"I\" is normal after \"but.\""
+            },
+            {
+              "label": "Elliptical reply",
+              "excerpt": "Same!",
+              "explanation": "A one-word response standing for \"I felt the same way\"; casual and friendly."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a concert crowd of a young Asian woman singing along with her eyes half closed and one hand raised, then laughing mid-line as if she lost the words, her friend beside her grinning; colorful stage lights. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈseɪm aɪ ˈsæŋəˈlɔŋ bəɾaɪ fɚˈɡɑʔ səm ˈwɝdz/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman laughing as she admits she sang along at a concert but forgot some lyrics, friend beside her outside the venue, evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "09",
-   "text": "I heard you made up your own words.",
-   "speaker": "男",
-   "ipa": "/aɪ hɚd jə meɪd ʌp jɚ oʊn wɚdz/",
-   "image": "rednote/live-lep034/09.webp",
-   "sourcePanels": [
-    10
-   ],
-   "focus": "made up",
-   "analysis": {
-    "translation": "我听见你自己现编了歌词。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — \"make up\" is the American phrasal verb for inventing on the spot (words, stories, excuses), and using it to tease a friend who faked the lyrics is exactly its playful social use.",
-     "evidence": [
-      "'I heard...' softens the tease — he reports evidence rather than accusing.",
-      "'Your own words' stresses she improvised hers instead of the real ones."
-     ]
-    },
-    "terms": [
-     {
-      "term": "make up",
-      "chinese": "现编，编造（歌词、故事、借口）",
-      "ipa": "/meɪk ʌp/",
-      "originalMeaning": "To invent something on the spot. Neutral for improvising lyrics; it can turn negative for lies (\"he made up the whole story\"), so tone decides.",
-      "synonyms": [
-       "improvise",
-       "invent",
-       "come up with on the spot"
+    {
+      "id": "09",
+      "text": "I heard you made up your own words.",
+      "speaker": "男",
+      "ipa": "/aɪ ˈhɝdʒu ˈmeɪɾʌp jɚ ˈoʊn ˈwɝdz/",
+      "image": "rednote/live-lep034/09.webp",
+      "sourcePanels": [
+        10
       ],
-      "antonyms": [
-       "memorize",
-       "repeat word for word"
-      ],
-      "examples": [
-       "She forgot the verse and made up her own words.",
-       "Kids love making up songs about the dog."
-      ],
-      "historicalEvolution": "One of the many senses of 'make up' (others: reconcile, constitute, apply cosmetics); the 'invent' sense is recorded from the 19th century."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪ hɚd ju meɪd ʌp jɔr oʊn wɚdz/",
-     "fastIpa": "/aɪ hɚd jə meɪd ʌp jɚ oʊn wɚdz/",
-     "carefulSpeakerGuide": "I HEARD / you MADE UP your OWN words",
-     "fastSpeechFeatures": [
-      "'you' reduces to /jə/ and 'your' to /jɚ/.",
-      "'made up' is one stress unit: MADE UP."
-     ],
-     "intonationAndChunking": "I heard you made up your own words ↗ — a teasing rise; he is enjoying this.",
-     "keyDifference": "Fluent delivery lightens \"you/your\" so \"made up\" and \"own\" get the teasing emphasis."
-    },
-    "naturalSpeechIpa": "/aɪ hɚd jə meɪd ʌp jɚ oʊn wɚdz/",
-    "grammar": {
-     "structure": "A statement with a reported clause: 'I heard' + (that) 'you made up your own words', the conjunction 'that' omitted as usual in speech.",
-     "points": [
-      {
-       "label": "Omitted that",
-       "excerpt": "I heard you made up",
-       "explanation": "After verbs like 'hear', 'think' and 'know', spoken English drops 'that' — 'I heard (that) you made up...' — without changing the meaning."
-      },
-      {
-       "label": "Your own for emphasis",
-       "excerpt": "your own words",
-       "explanation": "'Own' after a possessive sharpens the contrast: not the songwriter's words, but words belonging to her — the joke in one word."
+      "focus": "made up",
+      "analysis": {
+        "translation": "我听说你自己编了词啊。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, playful teasing in any variety of English.",
+          "evidence": [
+            "\"I heard you ...\" is a common teasing opener, even when the speaker actually heard it himself (\"I heard\" means \"I noticed\" or \"word is\").",
+            "\"made up your own words\" is the natural phrase for inventing lyrics.",
+            "Past \"made up\" follows past \"heard\" for a finished action at the concert."
+          ]
+        },
+        "terms": [
+          {
+            "term": "make up",
+            "chinese": "编造；瞎编",
+            "ipa": "/ˌmeɪk ˈʌp/",
+            "originalMeaning": "To invent something such as a story, excuse, or words, often on the spot; here, she invented lyrics when she forgot the real ones.",
+            "synonyms": [
+              "invent",
+              "improvise",
+              "come up with"
+            ],
+            "antonyms": [
+              "remember",
+              "stick to the script"
+            ],
+            "examples": [
+              "My dad used to make up bedtime stories every night.",
+              "Don't believe him; he's making that up."
+            ],
+            "historicalEvolution": "\"Make up\" has many senses; the meaning of inventing a story or excuse is recorded from the seventeenth century."
+          },
+          {
+            "term": "I heard (that)",
+            "chinese": "我听说……",
+            "ipa": "/aɪ ˈhɝd/",
+            "originalMeaning": "A way to introduce news or gossip you learned, sometimes used playfully to tease about something you witnessed; here, teasing her about her invented lyrics.",
+            "synonyms": [
+              "word is",
+              "rumor has it",
+              "so I hear"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I heard you got the job! Congrats!",
+              "I heard the new place on Main Street is closing."
+            ],
+            "historicalEvolution": "\"Hear\" from Old English hīeran; reporting secondhand information with \"I heard\" is long-established."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪ ˈhɝd ju ˈmeɪd ʌp jʊr ˈoʊn ˈwɝdz/",
+          "fastIpa": "/aɪ ˈhɝdʒu ˈmeɪɾʌp jɚ ˈoʊn ˈwɝdz/",
+          "carefulSpeakerGuide": "I HEARD you / MADE UP your OWN WORDS.",
+          "fastSpeechFeatures": [
+            "\"heard you\": /d/ + /j/ merge into [dʒ], [ˈhɝdʒu].",
+            "\"made up\": the /d/ between vowels becomes a flap, [ˈmeɪɾʌp].",
+            "\"your\": weak form [jɚ]."
+          ],
+          "intonationAndChunking": "I HEARD you / made up your OWN words. ↘ — a teasing tone with focus on OWN; HEARD carries a playful lift.",
+          "keyDifference": "Careful speech keeps \"heard you\" and \"made up\" as separate words; fluent speech merges them into [ˈhɝdʒu] and [ˈmeɪɾʌp]."
+        },
+        "grammar": {
+          "structure": "Main clause \"I heard\" + object clause with \"that\" omitted: \"you made up your own words.\"",
+          "points": [
+            {
+              "label": "Omitted that in a content clause",
+              "excerpt": "I heard you made up",
+              "explanation": "\"That\" is optional after reporting verbs like \"hear\" and \"think\"; leaving it out is normal in speech."
+            },
+            {
+              "label": "Separable phrasal verb with object after the particle",
+              "excerpt": "made up your own words",
+              "explanation": "With a longer noun object, it usually follows the particle; with a pronoun it goes between: \"made them up.\""
+            },
+            {
+              "label": "Own for emphasis",
+              "excerpt": "your own words",
+              "explanation": "\"Own\" after a possessive stresses that the words were hers, not the real lyrics; \"your words\" would lose that contrast."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of two young Asian friends walking out of a concert venue at night, the man smirking and nudging the woman with his elbow while she laughs and covers her face in embarrassment; warm street and venue lights. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈhɝdʒu ˈmeɪɾʌp jɚ ˈoʊn ˈwɝdz/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a man teasing his friend with a grin outside a concert venue, she reacts with mock outrage, evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "10",
-   "text": "Hey, the music was loud!",
-   "speaker": "女",
-   "ipa": "/heɪ ðə ˈmjuzɪk wəz laʊd/",
-   "image": "rednote/live-lep034/10.webp",
-   "sourcePanels": [
-    12
-   ],
-   "focus": "music was loud",
-   "analysis": {
-    "translation": "嘿，（当时）音乐声那么大嘛！",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — blaming the volume is the natural American defense for flubbing lyrics, and the past-tense \"was loud\" states it as a shared fact both of them experienced.",
-     "evidence": [
-      "The opening 'Hey' is a protest marker, not a greeting — it opens a playful defense.",
-      "No hedging ('kind of loud') — the exclamation makes it a joke, not an argument."
-     ]
-    },
-    "terms": [
-     {
-      "term": "loud",
-      "chinese": "（声音）大的，响亮的",
-      "ipa": "/laʊd/",
-      "originalMeaning": "High in volume. About music it is neutral description; as an excuse it means \"too loud to hear myself think or sing accurately\".",
-      "synonyms": [
-       "blasting",
-       "pumping",
-       "at full volume"
+    {
+      "id": "10",
+      "text": "Hey, the music was loud!",
+      "speaker": "女",
+      "ipa": "/ˈheɪ ðə ˈmjuzɪk wəz ˈlaʊd/",
+      "image": "rednote/live-lep034/10.webp",
+      "sourcePanels": [
+        12
       ],
-      "antonyms": [
-       "quiet",
-       "soft",
-       "low"
-      ],
-      "examples": [
-       "The music was so loud we had to shout.",
-       "Turn it down — that is way too loud."
-      ],
-      "historicalEvolution": "Old English hlūd, famous for being one of the few English words that kept its Germanic sense of \"heard/famous\" sliding into \"noisy\"."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/heɪ ðə ˈmjuzɪk wʌz laʊd/",
-     "fastIpa": "/heɪ ðə ˈmjuzɪk wəz laʊd/",
-     "carefulSpeakerGuide": "HEY, / the MU-sic was LOUD!",
-     "fastSpeechFeatures": [
-      "'was' reduces to /wəz/.",
-      "'Hey' gets a protest lift before the excuse lands."
-     ],
-     "intonationAndChunking": "Hey ↗, the music was LOUD! ↗↘ — mock-indignant energy.",
-     "keyDifference": "Fluent delivery shrinks \"was\"; the defense lives in the stress on LOUD."
-    },
-    "naturalSpeechIpa": "/heɪ ðə ˈmjuzɪk wəz laʊd/",
-    "grammar": {
-     "structure": "An exclamatory statement: interjection 'Hey' + subject 'the music' + past 'was' + adjective 'loud'.",
-     "points": [
-      {
-       "label": "Hey as protest",
-       "excerpt": "Hey, the music was loud",
-       "explanation": "Sentence-initial 'Hey' before a statement signals playful objection — she is answering his tease, not greeting him. Intonation, not the word itself, makes the difference."
+      "focus": "music was loud",
+      "analysis": {
+        "translation": "喂，音乐那么吵嘛！",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, playful self-defense; \"Hey\" as a protesting interjection is typical of casual American speech, and the line is natural elsewhere too.",
+          "evidence": [
+            "\"Hey,\" here is not a greeting but a mock protest, like \"Come on\" or \"In my defense.\"",
+            "\"the music was loud\" works as an implied excuse (so nobody could hear me / I couldn't hear the lyrics); the reason link is left unsaid.",
+            "Americans might also say \"In my defense, it was really loud!\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "Hey (protest)",
+            "chinese": "喂；哎",
+            "ipa": "/heɪ/",
+            "originalMeaning": "An interjection used to get attention, greet, or, as here, to protest or defend yourself playfully against a tease.",
+            "synonyms": [
+              "Come on",
+              "Whoa",
+              "In my defense"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Hey, I said I was sorry!",
+              "Hey, that's my seat."
+            ],
+            "historicalEvolution": "Recorded since Middle English as a call to attract attention; its use as a casual greeting and as a protest is modern and especially American."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈheɪ ðə ˈmjuzɪk wʌz ˈlaʊd/",
+          "fastIpa": "/ˈheɪ ðə ˈmjuzɪk wəz ˈlaʊd/",
+          "carefulSpeakerGuide": "HEY, / the MU-sic was LOUD!",
+          "fastSpeechFeatures": [
+            "\"was\": weak form [wəz].",
+            "\"music\": General American [ˈmjuzɪk] with a clear /j/ glide.",
+            "\"loud\": the final /d/ is often barely released at the end of the exclamation."
+          ],
+          "intonationAndChunking": "HEY, ↗ / the music was LOUD! ↘ — a rising, mock-indignant HEY, then a strong fall on LOUD, the focus.",
+          "keyDifference": "Careful speech says full \"was\"; fluent, defensive speech reduces it and stretches \"LOUD\" for emphasis."
+        },
+        "grammar": {
+          "structure": "Interjection \"Hey,\" + main clause \"the music was loud\" serving as an implied reason.",
+          "points": [
+            {
+              "label": "Interjection",
+              "excerpt": "Hey,",
+              "explanation": "Stands outside the clause and sets the tone of playful protest before the excuse."
+            },
+            {
+              "label": "Implied cause",
+              "excerpt": "the music was loud",
+              "explanation": "The clause works as an excuse without \"because\"; listeners infer the link from context, which keeps the reply light."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a young Asian woman outside a concert venue at night throwing her hands up in mock protest and laughing at her male friend, who is grinning; warm venue lights and a blurred crowd behind them. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈheɪ ðə ˈmjuzɪk wəz ˈlaʊd/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman playfully protesting to her friend outside a loud concert venue, hands raised in mock defense, evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "11",
-   "text": "What was your favorite moment?",
-   "speaker": "女",
-   "ipa": "/wʌt wəz jɚ ˈfeɪvɚət ˈmoʊmənt/",
-   "image": "rednote/live-lep034/11.webp",
-   "sourcePanels": [
-    13
-   ],
-   "focus": "favorite moment",
-   "analysis": {
-    "translation": "你最喜欢哪个瞬间？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — \"favorite moment\" is the standard American post-event question; \"moment\" picks out one peak scene rather than a whole song or segment.",
-     "evidence": [
-      "'Favorite' is the American spelling (British: favourite) and the default preference word.",
-      "Asking for a \"moment\" invites a story, which is why the conversation continues from here."
-     ]
-    },
-    "terms": [
-     {
-      "term": "favorite moment",
-      "chinese": "最喜欢的瞬间；最难忘的一刻",
-      "ipa": "/ˈfeɪvɚət ˈmoʊmənt/",
-      "originalMeaning": "The single point in an event you liked or remember most — the peak of the experience.",
-      "synonyms": [
-       "highlight",
-       "best part",
-       "standout moment"
+    {
+      "id": "11",
+      "text": "What was your favorite moment?",
+      "speaker": "女",
+      "ipa": "/wʌʔ wəz jɚ ˈfeɪvrɪt ˈmoʊmənt/",
+      "image": "rednote/live-lep034/11.webp",
+      "sourcePanels": [
+        13
       ],
-      "antonyms": [
-       "low point",
-       "worst moment"
-      ],
-      "examples": [
-       "What was your favorite moment of the trip?",
-       "My favorite moment was when the lights went down."
-      ],
-      "historicalEvolution": "'Favorite' comes from Italian favorito via French; the 'favorite + noun' pattern for personal peaks ('favorite moment', 'favorite scene') is everyday modern English."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/wʌt wʌz jɔr ˈfeɪvɚət ˈmoʊmənt/",
-     "fastIpa": "/wʌt wəz jɚ ˈfeɪvɚət ˈmoʊmənt/",
-     "carefulSpeakerGuide": "WHAT was your FA-vor-ite MO-ment?",
-     "fastSpeechFeatures": [
-      "'was' reduces to /wəz/ and 'your' to /jɚ/.",
-      "'favorite' compresses to two beats: FAV-rite."
-     ],
-     "intonationAndChunking": "What was your favorite moment? ↗ — an inviting rise that hands him the floor.",
-     "keyDifference": "Fluent delivery trims the grammar words; \"favorite moment\" stays fully clear because it is the question."
-    },
-    "naturalSpeechIpa": "/wʌt wəz jɚ ˈfeɪvɚət ˈmoʊmənt/",
-    "grammar": {
-     "structure": "A wh-question in the past: 'What' + 'was' + possessive subject 'your favorite moment'.",
-     "points": [
-      {
-       "label": "What was...? for highlights",
-       "excerpt": "What was your favorite moment",
-       "explanation": "The past 'was' frames the show as finished and reviewable; the same frame works for trips, games and movies: 'What was your favorite part?'"
+      "focus": "favorite moment",
+      "analysis": {
+        "translation": "你最喜欢哪个瞬间？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, common question after an event; nothing distinctively American in the wording.",
+          "evidence": [
+            "\"favorite moment\" is a standard collocation for the best part of a show, trip, or game.",
+            "\"What was\" uses past tense because the event is over.",
+            "Americans might also ask \"What was the best part?\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "favorite moment",
+            "chinese": "最喜欢的时刻；最难忘的片段",
+            "ipa": "/ˈfeɪvərɪt ˈmoʊmənt/",
+            "originalMeaning": "The part of an event or experience you enjoyed most; here, the best part of the concert for him.",
+            "synonyms": [
+              "best part",
+              "highlight"
+            ],
+            "antonyms": [
+              "worst part",
+              "low point"
+            ],
+            "examples": [
+              "My favorite moment of the trip was watching the sunrise from the summit.",
+              "What was your favorite moment of the wedding?"
+            ],
+            "historicalEvolution": "\"Favorite\" comes via French from Italian favorito; the American spelling drops the British u. \"Moment\" is from Latin momentum."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈwʌt wʌz jʊr ˈfeɪvərɪt ˈmoʊmənt/",
+          "fastIpa": "/wʌʔ wəz jɚ ˈfeɪvrɪt ˈmoʊmənt/",
+          "carefulSpeakerGuide": "what WAS your FA-vor-ite MO-ment?",
+          "fastSpeechFeatures": [
+            "\"What was\": the /t/ becomes a glottal stop before /w/, and \"was\" weakens to [wəz].",
+            "\"your\": weak form [jɚ].",
+            "\"favorite\": often two syllables, [ˈfeɪvrɪt]."
+          ],
+          "intonationAndChunking": "What was your FAVorite MOment? ↘ — a falling wh-question; focus on FAVorite.",
+          "keyDifference": "Careful speech gives \"favorite\" three syllables and full \"was\"; fluent speech says [ˈfeɪvrɪt], weakens \"was\" and \"your,\" and glottalizes \"what.\""
+        },
+        "grammar": {
+          "structure": "Wh-question with \"be\": subject complement \"What\" + verb \"was\" + subject \"your favorite moment.\"",
+          "points": [
+            {
+              "label": "Wh-question with be (no do-support)",
+              "excerpt": "What was your favorite moment",
+              "explanation": "With \"be\" as the main verb, no \"did\" is used; \"What did your favorite moment be\" is wrong."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of two young Asian friends on a subway train at night after a concert, the woman turning toward the man with a curious smile as she asks a question, him looking thoughtful; cool fluorescent interior light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wʌʔ wəz jɚ ˈfeɪvrɪt ˈmoʊmənt/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman asking her friend about his favorite moment of a concert as they walk away from the venue, evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "12",
-   "text": "The slow song.",
-   "speaker": "男",
-   "ipa": "/ðə sloʊ sɔŋ/",
-   "image": "rednote/live-lep034/12.webp",
-   "sourcePanels": [
-    14
-   ],
-   "focus": "slow song",
-   "analysis": {
-    "translation": "那首慢歌。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — \"the slow song\" needs no more words: at a concert with one ballad in the set, the definite article and the adjective identify it for both of them.",
-     "evidence": [
-      "Americans sort setlists into 'the fast ones' and 'the slow song' — tempo is the everyday category.",
-      "The fragment answer mirrors her fragment question rhythm from earlier in the conversation."
-     ]
-    },
-    "terms": [
-     {
-      "term": "slow song",
-      "chinese": "慢歌，抒情慢歌",
-      "ipa": "/sloʊ sɔŋ/",
-      "originalMeaning": "A ballad-tempo song in a set otherwise made of upbeat numbers; often the emotional peak of a show.",
-      "synonyms": [
-       "ballad",
-       "the quiet one"
+    {
+      "id": "12",
+      "text": "The slow song.",
+      "speaker": "男",
+      "ipa": "/ðə ˈsloʊ sɔŋ/",
+      "image": "rednote/live-lep034/12.webp",
+      "sourcePanels": [
+        14
       ],
-      "antonyms": [
-       "the fast one",
-       "the opener"
-      ],
-      "examples": [
-       "Everyone put their phones up during the slow song.",
-       "The slow song near the end made the crowd go quiet."
-      ],
-      "historicalEvolution": "'Slow' is Old English slāw (originally 'dull, sluggish' — its meaning softened over centuries); 'slow song' as a concert category is a modern setlist term."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ðə sloʊ sɔŋ/",
-     "fastIpa": "/ðə sloʊ sɔŋ/",
-     "carefulSpeakerGuide": "The SLOW SONG",
-     "fastSpeechFeatures": [
-      "Keep it soft and brief — the emotion is carried by what he says next."
-     ],
-     "intonationAndChunking": "The slow song ↘ — a quiet, almost tender fall.",
-     "keyDifference": "Careful and fluent versions coincide; delivery is hushed either way."
-    },
-    "naturalSpeechIpa": "/ðə sloʊ sɔŋ/",
-    "grammar": {
-     "structure": "An elliptical noun-phrase answer: 'The slow song' stands for 'My favorite moment was the slow song'.",
-     "points": [
-      {
-       "label": "Ellipsis after a favorite-question",
-       "excerpt": "The slow song",
-       "explanation": "Her question supplies the frame ('What was your favorite moment?'), so his answer keeps only the new piece — the same economy as 'The last one' earlier."
+      "focus": "slow song",
+      "analysis": {
+        "translation": "那首慢歌。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural fragment answer; \"slow song\" is the everyday term for a ballad.",
+          "evidence": [
+            "\"slow song\" is the common casual word; \"ballad\" is the more musical term.",
+            "\"The\" assumes both know which slow song, since they saw the same show.",
+            "Answering with just the noun phrase is normal in conversation."
+          ]
+        },
+        "terms": [
+          {
+            "term": "slow song",
+            "chinese": "慢歌；抒情歌",
+            "ipa": "/ˈsloʊ ˌsɔŋ/",
+            "originalMeaning": "A song with a slow tempo, usually emotional or romantic; here, the ballad in the concert.",
+            "synonyms": [
+              "ballad",
+              "slow jam"
+            ],
+            "antonyms": [
+              "upbeat song",
+              "dance track"
+            ],
+            "examples": [
+              "The DJ played a slow song, and everyone grabbed a partner.",
+              "Her slow songs always make me cry."
+            ],
+            "historicalEvolution": "A plain descriptive compound; \"slow dance\" and \"slow song\" became common terms in mid-twentieth-century American dance culture."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ðə ˈsloʊ ˈsɔŋ/",
+          "fastIpa": "/ðə ˈsloʊ sɔŋ/",
+          "carefulSpeakerGuide": "the SLOW song.",
+          "fastSpeechFeatures": [
+            "\"the\": weak form [ðə].",
+            "\"slow song\": as a compound, the main stress falls on SLOW, and \"song\" is lower."
+          ],
+          "intonationAndChunking": "The SLOW song. ↘ — focus on SLOW, which distinguishes it from the other songs.",
+          "keyDifference": "Careful speech stresses both words; fluent speech treats it as a compound with stress only on SLOW."
+        },
+        "grammar": {
+          "structure": "Noun-phrase fragment answering \"What was your favorite moment?\": determiner \"The\" + adjective \"slow\" + noun \"song.\"",
+          "points": [
+            {
+              "label": "Fragment answer",
+              "excerpt": "The slow song.",
+              "explanation": "Stands for \"My favorite moment was the slow song\"; only the new information is said."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 wide shot from the audience of a female singer on a dim stage singing a ballad beside a grand piano, bathed in a single soft blue spotlight, the crowd swaying gently with phone lights glowing like stars; moody concert lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈsloʊ sɔŋ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a man answering quietly with a soft smile outside a concert venue, thinking of the ballad, evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "13",
-   "text": "It made me miss my family.",
-   "speaker": "男",
-   "ipa": "/ɪt meɪd mi mɪs maɪ ˈfæməli/",
-   "image": "rednote/live-lep034/13.webp",
-   "sourcePanels": [
-    15
-   ],
-   "focus": "miss my family",
-   "analysis": {
-    "translation": "它让我想念我的家人。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — \"miss\" is the American verb for this ache (not \"think of\"), and \"made me miss\" names the song as the cause of a feeling he did not choose.",
-     "evidence": [
-      "'Miss my family' is how Americans phrase homesickness for people (the place version is 'miss home').",
-      "Repeating the \"made me\" frame from his dance line gives the two answers a parallel shape — fun cause, then tender cause."
-     ]
-    },
-    "terms": [
-     {
-      "term": "miss my family",
-      "chinese": "想念我的家人",
-      "ipa": "/mɪs maɪ ˈfæməli/",
-      "originalMeaning": "To feel the absence of family members with longing. In the US, with families spread across states, this is an everyday sentiment, not a dramatic one.",
-      "synonyms": [
-       "be homesick for my family",
-       "miss everyone back home"
+    {
+      "id": "13",
+      "text": "It made me miss my family.",
+      "speaker": "男",
+      "ipa": "/ɪʔ ˈmeɪd mi ˈmɪs mə ˈfæmli/",
+      "image": "rednote/live-lep034/13.webp",
+      "sourcePanels": [
+        15
       ],
-      "antonyms": [
-       "be glad to be away",
-       "feel independent"
-      ],
-      "examples": [
-       "Living abroad made me miss my family most on holidays.",
-       "He calls home every Sunday because he misses his family."
-      ],
-      "historicalEvolution": "'Miss' in the longing sense is Old English missan, 'to fail to hit' — the feeling is the missing of a target you reach for and do not find."
-     },
-     {
-      "term": "made me",
-      "chinese": "让我（产生某种感受）",
-      "ipa": "/meɪd mi/",
-      "originalMeaning": "The causative frame for involuntary feelings: songs, photos and smells \"make you\" miss, cry, laugh or remember.",
-      "synonyms": [
-       "got me",
-       "left me"
-      ],
-      "antonyms": [],
-      "examples": [
-       "That photo made me miss college.",
-       "The speech made me tear up."
-      ],
-      "historicalEvolution": "Same causative 'make' as in his 'made me want to dance' — one verb for both the body's urge and the heart's."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɪt meɪd mi mɪs maɪ ˈfæməli/",
-     "fastIpa": "/ɪt meɪd mi mɪs maɪ ˈfæməli/",
-     "carefulSpeakerGuide": "It MADE me MISS my FAM-i-ly",
-     "fastSpeechFeatures": [
-      "'family' compresses to two strong beats in fast speech: FAM-ly, though the careful FAM-i-ly is also natural.",
-      "Slow down on \"miss\" — it is the emotional center."
-     ],
-     "intonationAndChunking": "It made me miss my family ↘ — a gentle, sinking fall.",
-     "keyDifference": "The fluent version may drop the middle syllable of \"family\"; everything else stays deliberate and slow."
-    },
-    "naturalSpeechIpa": "/ɪt meɪd mi mɪs maɪ ˈfæməli/",
-    "grammar": {
-     "structure": "A causative statement: 'It' (the slow song) + 'made' + 'me' + bare infinitive 'miss my family'.",
-     "points": [
-      {
-       "label": "Make + bare infinitive of feeling",
-       "excerpt": "made me miss",
-       "explanation": "After 'make', the feeling verb is bare ('miss', not 'to miss'): songs make you miss, laugh, cry. The pattern reports a feeling as an effect, not a decision."
+      "focus": "miss my family",
+      "analysis": {
+        "translation": "那首歌让我好想家人。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural and simple; shared by all varieties of English.",
+          "evidence": [
+            "\"made me miss my family\" uses causative \"make\" + object + bare infinitive, the normal way to describe a song's emotional effect.",
+            "\"miss\" means feel sad because someone is absent, not \"fail to catch.\"",
+            "\"It\" refers back to the slow song."
+          ]
+        },
+        "terms": [
+          {
+            "term": "miss (someone)",
+            "chinese": "想念",
+            "ipa": "/mɪs/",
+            "originalMeaning": "To feel sad because someone or something is absent; here, the song stirred his longing for his family.",
+            "synonyms": [
+              "long for",
+              "pine for",
+              "be homesick for"
+            ],
+            "antonyms": [
+              "be glad to be rid of"
+            ],
+            "examples": [
+              "I miss my grandma's cooking so much.",
+              "We really missed you at the party."
+            ],
+            "historicalEvolution": "From Old English missan, to fail to hit; the sense of feeling the absence of someone developed by the fourteenth century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪt ˈmeɪd mi ˈmɪs maɪ ˈfæməli/",
+          "fastIpa": "/ɪʔ ˈmeɪd mi ˈmɪs mə ˈfæmli/",
+          "carefulSpeakerGuide": "it MADE me MISS my FAM-i-ly.",
+          "fastSpeechFeatures": [
+            "\"It\": final /t/ becomes a glottal stop before /m/, [ɪʔ].",
+            "\"my\": reduces toward [mə] when unstressed.",
+            "\"family\": often two syllables, [ˈfæmli]."
+          ],
+          "intonationAndChunking": "It made me MISS my FAMily. ↘ — a soft, falling tone; focus on MISS and FAMily.",
+          "keyDifference": "Careful speech says \"family\" with three syllables and full \"my\"; fluent speech reduces \"my,\" squeezes \"family\" to two syllables, and glottalizes \"it.\""
+        },
+        "grammar": {
+          "structure": "Main clause: subject \"It\" + causative \"made\" + object \"me\" + bare infinitive \"miss\" + object \"my family.\"",
+          "points": [
+            {
+              "label": "Causative make + object + bare infinitive",
+              "excerpt": "made me miss",
+              "explanation": "\"Make\" causes a feeling here; the following verb has no \"to\" (not \"made me to miss\")."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close medium shot of a young Asian man in a dim concert crowd, eyes glistening and a soft wistful smile, phone lights glowing around him during a slow song; warm low stage light on his face. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪʔ ˈmeɪd mi ˈmɪs mə ˈfæmli/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a man with closed eyes outside a concert venue, quietly moved by a slow song and thinking of his family, soft evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "14",
-   "text": "I understand.",
-   "speaker": "女",
-   "ipa": "/aɪ ˌʌndɚˈstænd/",
-   "image": "rednote/live-lep034/14.webp",
-   "sourcePanels": [
-    16
-   ],
-   "focus": "I understand",
-   "analysis": {
-    "translation": "我懂，我明白。（注：此格画面是男方特写，这句应为女方在画外回应——他刚说完想家，她先接一句\"我懂\"，再说自己和妹妹也喜欢这首歌。）",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — a bare \"I understand\" is the warm American acknowledgment for a feeling just shared; it validates without prying, and it is deliberately softer than asking follow-up questions.",
-     "evidence": [
-      "Two words do the whole job — anything longer ('I understand how you feel') can sound scripted.",
-      "Placed right after his homesick confession, it works as emotional first aid before she shares her own connection."
-     ]
-    },
-    "terms": [
-     {
-      "term": "I understand",
-      "chinese": "我懂；我能理解（对感受的回应）",
-      "ipa": "/aɪ ˌʌndɚˈstænd/",
-      "originalMeaning": "As a response to a confession, it means \"your feeling makes sense and I am with you\" — different from its classroom sense of comprehending information.",
-      "synonyms": [
-       "I get it",
-       "I know what you mean",
-       "That makes sense"
+    {
+      "id": "14",
+      "text": "I understand.",
+      "speaker": "女",
+      "ipa": "/aɪ ˌʌnɚˈstæn/",
+      "image": "rednote/live-lep034/14.webp",
+      "sourcePanels": [
+        16
       ],
-      "antonyms": [
-       "I don't follow",
-       "That makes no sense"
-      ],
-      "examples": [
-       "'This commute is killing me.' 'I understand — mine is an hour each way.'",
-       "You do not have to explain. I understand."
-      ],
-      "historicalEvolution": "'Understand' is Old English understandan, literally 'to stand among/under' — to be inside an idea; the empathy use grows naturally from that image."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪ ˌʌndɚˈstænd/",
-     "fastIpa": "/aɪ ˌʌndɚˈstænd/",
-     "carefulSpeakerGuide": "I un-der-STAND",
-     "fastSpeechFeatures": [
-      "Keep it low and unhurried — speed would cheapen the empathy."
-     ],
-     "intonationAndChunking": "I understand ↘ — a soft landing, lower than her usual pitch.",
-     "keyDifference": "Careful and fluent versions are the same; restraint is the point."
-    },
-    "naturalSpeechIpa": "/aɪ ˌʌndɚˈstænd/",
-    "grammar": {
-     "structure": "A minimal clause: subject 'I' + verb 'understand', with the understood object ('what you feel') omitted. In the video this line is the woman's off-camera reply over a close-up of the man (the beats sheet notes the speaker attribution follows the dialogue flow).",
-     "points": [
-      {
-       "label": "Bare acknowledgment",
-       "excerpt": "I understand",
-       "explanation": "The missing object is the point: she understands him, not just his sentence. English allows the object to vanish when the feeling itself is the topic."
+      "focus": "I understand",
+      "analysis": {
+        "translation": "我懂。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — correct and sympathetic, but slightly formal between friends; casual Americans more often say \"I get that,\" \"I know what you mean,\" or \"Aw, I totally get it.\"",
+          "evidence": [
+            "\"I understand\" is used for empathy, but it can sound a bit stiff or customer-service-like in casual talk.",
+            "\"I get it\" or \"I get that\" is the everyday casual equivalent.",
+            "\"I know what you mean\" signals she has felt the same, which fits the next line about her sister."
+          ]
+        },
+        "terms": [
+          {
+            "term": "I understand",
+            "chinese": "我理解；我懂",
+            "ipa": "/aɪ ˌʌndɚˈstænd/",
+            "originalMeaning": "Used to show sympathy with someone's feelings or situation, or to confirm you follow what was said; here, she sympathizes with his homesickness.",
+            "synonyms": [
+              "I get it",
+              "I know what you mean",
+              "I hear you"
+            ],
+            "antonyms": [
+              "I don't get it"
+            ],
+            "examples": [
+              "I understand if you need to cancel; just let me know.",
+              "I understand why you're upset; I'd feel the same."
+            ],
+            "historicalEvolution": "From Old English understandan, literally to stand among or under; the sense of grasping meaning is the oldest, and the sympathetic use is ordinary in modern speech."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪ ˌʌndɚˈstænd/",
+          "fastIpa": "/aɪ ˌʌnɚˈstæn/",
+          "carefulSpeakerGuide": "I un-der-STAND.",
+          "fastSpeechFeatures": [
+            "\"understand\": the first /d/ often drops, [ˌʌnɚˈstænd].",
+            "\"understand\": the final /d/ may be barely audible at the end, [ˈstæn]."
+          ],
+          "intonationAndChunking": "I underSTAND. ↘ — one soft, falling group; focus on STAND.",
+          "keyDifference": "Careful speech pronounces both /d/ sounds; fluent speech drops the middle one and softens the last."
+        },
+        "grammar": {
+          "structure": "Single main clause: subject \"I\" + verb \"understand\" with its object (his feeling) left implied.",
+          "points": [
+            {
+              "label": "Stative verb in the simple present",
+              "excerpt": "I understand",
+              "explanation": "\"Understand\" describes a mental state, so it uses the simple present, not \"I'm understanding.\" The object is omitted because it is clear from context."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young Asian woman gently placing a hand on her male friend's shoulder with a sympathetic look as they sit on a curb outside a concert venue at night; soft warm streetlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˌʌnɚˈstæn/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman nodding with a kind, understanding expression as a friend shares something emotional outside a concert venue, soft evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "15",
-   "text": "My sister and I love that song.",
-   "speaker": "女",
-   "ipa": "/maɪ ˈsɪstɚ ən aɪ lʌv ðæt sɔŋ/",
-   "image": "rednote/live-lep034/15.webp",
-   "sourcePanels": [
-    17
-   ],
-   "focus": "My sister and I",
-   "analysis": {
-    "translation": "我和我妹妹都很喜欢那首歌。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — \"My sister and I\" is the correct and natural subject form; the common error \"me and my sister\" is widespread in casual speech, but her version is the one educated American usage models.",
-     "evidence": [
-      "In subject position, 'X and I' is the standard; 'me and X' appears in very casual speech but is corrected in school.",
-      "'That song' points back to the slow song he just named — shared reference again."
-     ]
-    },
-    "terms": [
-     {
-      "term": "My sister and I",
-      "chinese": "我和我妹妹（作主语时的正确说法）",
-      "ipa": "/maɪ ˈsɪstɚ ən aɪ/",
-      "originalMeaning": "The polite, grammatically standard way to name yourself with another person as a subject: the other person first, then \"I\".",
-      "synonyms": [
-       "my sister and me (object position)",
-       "we both"
+    {
+      "id": "15",
+      "text": "My sister and I love that song.",
+      "speaker": "女",
+      "ipa": "/maɪ ˈsɪstɚrənˈaɪ ˈlʌv ðæʔ ˈsɔŋ/",
+      "image": "rednote/live-lep034/15.webp",
+      "sourcePanels": [
+        17
       ],
-      "antonyms": [],
-      "examples": [
-       "My sister and I call each other every Sunday.",
-       "My roommate and I split the rent."
-      ],
-      "historicalEvolution": "The 'and I' rule is a politeness convention layered over case grammar: courtesy puts the other person first, grammar puts 'I' in subject position."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/maɪ ˈsɪstɚ ænd aɪ lʌv ðæt sɔŋ/",
-     "fastIpa": "/maɪ ˈsɪstɚ ən aɪ lʌv ðæt sɔŋ/",
-     "carefulSpeakerGuide": "My SIS-ter and I / LOVE that SONG",
-     "fastSpeechFeatures": [
-      "'and' reduces to /ən/.",
-      "'sister' ends in the r-colored schwa /ɚ/ — keep it rhotic."
-     ],
-     "intonationAndChunking": "My sister and I love that song ↘ — warm agreement, matching his tenderness.",
-     "keyDifference": "Fluent delivery shrinks \"and\"; the bond words \"sister\" and \"love\" carry the weight."
-    },
-    "naturalSpeechIpa": "/maɪ ˈsɪstɚ ən aɪ lʌv ðæt sɔŋ/",
-    "grammar": {
-     "structure": "A statement with a compound subject: 'My sister and I' + verb 'love' + object 'that song'.",
-     "points": [
-      {
-       "label": "Compound subject with I",
-       "excerpt": "My sister and I love",
-       "explanation": "Test the case by removing the other person: 'I love that song' (not 'me love'), so the compound keeps 'I'. The plural sense of the pair takes 'love' with no -s."
+      "focus": "My sister and I",
+      "analysis": {
+        "translation": "我和我姐姐都很喜欢那首歌。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural and grammatically standard; in very casual speech many Americans say \"Me and my sister love that song,\" though \"My sister and I\" is the form taught as correct.",
+          "evidence": [
+            "\"My sister and I\" is the standard subject form, with \"I\" placed last for politeness.",
+            "\"love that song\" uses present tense because the liking continues beyond tonight.",
+            "\"that song\" points back to the slow song he just mentioned."
+          ]
+        },
+        "terms": [
+          {
+            "term": "my sister and I",
+            "chinese": "我和我姐姐",
+            "ipa": "/maɪ ˈsɪstɚ ən ˈaɪ/",
+            "originalMeaning": "A coordinated subject in which the speaker names the other person first and uses the subject pronoun \"I\"; here, she and her sister share the love of the song.",
+            "synonyms": [
+              "me and my sister"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My roommate and I split the rent fifty-fifty.",
+              "My dad and I went fishing last weekend."
+            ],
+            "historicalEvolution": "Putting \"I\" last in a coordinated subject is a long-standing politeness convention reinforced by school grammar; \"me and X\" as a subject is common in casual speech."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/maɪ ˈsɪstɚ ænd ˈaɪ ˈlʌv ðæt ˈsɔŋ/",
+          "fastIpa": "/maɪ ˈsɪstɚrənˈaɪ ˈlʌv ðæʔ ˈsɔŋ/",
+          "carefulSpeakerGuide": "my SIS-ter and I / LOVE that SONG.",
+          "fastSpeechFeatures": [
+            "\"sister and I\": the /r/ links into a weak \"and,\" which links into \"I,\" [ˈsɪstɚrənˈaɪ].",
+            "\"that song\": the /t/ becomes a glottal stop before /s/, [ðæʔ ˈsɔŋ]."
+          ],
+          "intonationAndChunking": "My SISter and I / LOVE that song. ↘ — focus on SISter and LOVE; \"that song\" is old information and lower.",
+          "keyDifference": "Careful speech separates \"sister,\" \"and,\" and \"I\"; fluent speech links them into one unit and glottalizes \"that.\""
+        },
+        "grammar": {
+          "structure": "Main clause: coordinated subject \"My sister and I\" + present-tense verb \"love\" + object \"that song.\"",
+          "points": [
+            {
+              "label": "Coordinated subject with subject pronoun",
+              "excerpt": "My sister and I",
+              "explanation": "As a subject, the pronoun is \"I,\" not \"me\"; test by removing \"my sister and\": \"I love that song.\" The plural subject takes \"love,\" not \"loves.\""
+            },
+            {
+              "label": "Simple present for a lasting preference",
+              "excerpt": "love that song",
+              "explanation": "The present tense shows an ongoing liking, unlike the past tense used for the concert itself."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young Asian woman outside a concert venue at night showing her male friend a photo on her phone of herself and her sister (screen angled away), smiling warmly as she talks; soft warm light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/maɪ ˈsɪstɚrənˈaɪ ˈlʌv ðæʔ ˈsɔŋ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman smiling as she tells a friend that she and her sister both love a song, outside a concert venue at night, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "16",
-   "text": "The live music made it feel more special.",
-   "speaker": "男",
-   "ipa": "/ðə laɪv ˈmjuzɪk meɪd ɪt fil mɔr ˈspɛʃəl/",
-   "image": "rednote/live-lep034/16.webp",
-   "sourcePanels": [
-    18
-   ],
-   "focus": "live music",
-   "analysis": {
-    "translation": "现场演奏让这首歌感觉更特别了。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — \"live music\" (pronounced /laɪv/) is the fixed American term for performed-in-person music, and \"made it feel more special\" is a natural way to credit the setting, not just the song.",
-     "evidence": [
-      "'Live' here rhymes with 'five', not 'give' — the adjective for real-time performance.",
-      "'Made it feel' locates the magic in the experience, a very American-concert way to praise a show."
-     ]
-    },
-    "terms": [
-     {
-      "term": "live music",
-      "chinese": "现场音乐，现场演奏",
-      "ipa": "/laɪv ˈmjuzɪk/",
-      "originalMeaning": "Music performed in front of you in real time, as opposed to recordings. Bars, weddings and festivals advertise exactly these two words.",
-      "synonyms": [
-       "live performance",
-       "a live band"
+    {
+      "id": "16",
+      "text": "The live music made it feel more special.",
+      "speaker": "男",
+      "ipa": "/ðə ˈlaɪv ˈmjuzɪk ˈmeɪdɪʔ ˈfil mɔr ˈspɛʃl̩/",
+      "image": "rednote/live-lep034/16.webp",
+      "sourcePanels": [
+        18
       ],
-      "antonyms": [
-       "recorded music",
-       "a playlist",
-       "canned music"
-      ],
-      "examples": [
-       "This café has live music on Fridays.",
-       "Nothing beats live music in a small room."
-      ],
-      "historicalEvolution": "'Live' in this sense is a shortening of 'alive' — the music is 'alive' because it happens in the room; the pronunciation /laɪv/ preserves that origin."
-     },
-     {
-      "term": "made it feel more special",
-      "chinese": "让它感觉更特别了",
-      "ipa": "/meɪd ɪt fil mɔr ˈspɛʃəl/",
-      "originalMeaning": "Caused the experience to seem more meaningful. The frame \"make it feel...\" credits atmosphere — crowd, room, moment — rather than the thing itself.",
-      "synonyms": [
-       "made it feel magical",
-       "gave it something extra"
-      ],
-      "antonyms": [
-       "made it feel ordinary",
-       "took the magic out"
-      ],
-      "examples": [
-       "The string lights made the backyard feel more special.",
-       "Hearing it live made the song feel more special."
-      ],
-      "historicalEvolution": "'Feel' for perceived atmosphere ('the room feels bigger') extends the touch sense to whole experiences — a metaphor English uses constantly."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ðə laɪv ˈmjuzɪk meɪd ɪt fil mɔr ˈspɛʃəl/",
-     "fastIpa": "/ðə laɪv ˈmjuzɪk meɪd ɪt fil mɔr ˈspɛʃəl/",
-     "carefulSpeakerGuide": "The LIVE MU-sic / made it FEEL more SPE-cial",
-     "fastSpeechFeatures": [
-      "'live' is /laɪv/ — check the diphthong; /lɪv/ would mean the verb 'live'.",
-      "'made it' links smoothly: /meɪd ɪt/."
-     ],
-     "intonationAndChunking": "The live music made it feel more special ↘ — a contented, summing-up fall.",
-     "keyDifference": "Fluent delivery keeps this deliberate; the sentence is a verdict, not small talk."
-    },
-    "naturalSpeechIpa": "/ðə laɪv ˈmjuzɪk meɪd ɪt fil mɔr ˈspɛʃəl/",
-    "grammar": {
-     "structure": "A causative statement: subject 'The live music' + 'made' + object 'it' (the song/moment) + bare infinitive phrase 'feel more special'.",
-     "points": [
-      {
-       "label": "Make it feel + adjective",
-       "excerpt": "made it feel more special",
-       "explanation": "'Feel' after 'make it' takes an adjective directly ('feel special'), not an adverb — the experience itself is described, not the manner of feeling."
+      "focus": "live music",
+      "analysis": {
+        "translation": "现场听让这首歌感觉更特别了。",
+        "americanEnglish": {
+          "status": "not_american",
+          "explanation": "No — understandable, but \"the live music\" is an odd subject at a concert, where all the music is live; Americans would say \"Hearing it live made it even more special\" or \"It was so much more special live.\"",
+          "evidence": [
+            "\"The live music\" names the whole concert's music rather than the contrast he means (this song live versus the recording).",
+            "\"Hearing it live\" puts the contrast in the subject, which is how Americans express it.",
+            "\"more special\" is fine, but \"even more special\" or \"extra special\" is the usual intensified form here."
+          ]
+        },
+        "terms": [
+          {
+            "term": "live",
+            "chinese": "现场的",
+            "ipa": "/laɪv/",
+            "originalMeaning": "Of music or broadcasts: performed or happening in real time in front of an audience, not recorded; here, the song heard in person at the concert.",
+            "synonyms": [
+              "in person",
+              "in concert",
+              "unplugged"
+            ],
+            "antonyms": [
+              "recorded",
+              "prerecorded"
+            ],
+            "examples": [
+              "The band sounds even better live than on the album.",
+              "Is this game live, or is it a replay?"
+            ],
+            "historicalEvolution": "The adjective live, meaning living, dates from the sixteenth century; the sense of performed in real time arose with radio broadcasting in the 1930s. Note the pronunciation /laɪv/, unlike the verb /lɪv/."
+          },
+          {
+            "term": "feel special",
+            "chinese": "感觉很特别",
+            "ipa": "/ˈfil ˈspɛʃəl/",
+            "originalMeaning": "To seem unusual, meaningful, or better than ordinary; here, the song felt more meaningful heard in person.",
+            "synonyms": [
+              "feel meaningful",
+              "feel magical",
+              "feel extraordinary"
+            ],
+            "antonyms": [
+              "feel ordinary",
+              "feel routine"
+            ],
+            "examples": [
+              "Candles on the table make any dinner feel special.",
+              "Getting a handwritten note really made me feel special."
+            ],
+            "historicalEvolution": "\"Special\" comes from Latin specialis, particular; \"feel special\" with a thing as subject is ordinary modern usage."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ðə ˈlaɪv ˈmjuzɪk ˈmeɪd ɪt ˈfil ˈmɔr ˈspɛʃəl/",
+          "fastIpa": "/ðə ˈlaɪv ˈmjuzɪk ˈmeɪdɪʔ ˈfil mɔr ˈspɛʃl̩/",
+          "carefulSpeakerGuide": "the LIVE MU-sic / made it FEEL MORE SPE-cial.",
+          "fastSpeechFeatures": [
+            "\"live\": pronounced [laɪv] (adjective), not [lɪv].",
+            "\"made it\": the /d/ links into \"it,\" and \"it\" ends in a glottal stop before /f/, [ˈmeɪdɪʔ].",
+            "\"special\": the ending becomes syllabic, [ˈspɛʃl̩]."
+          ],
+          "intonationAndChunking": "The LIVE music / made it feel more SPEcial. ↘ — contrastive stress on LIVE, focus on SPEcial.",
+          "keyDifference": "Careful speech separates \"made\" and \"it\" and gives \"special\" a full vowel; fluent speech links \"made-it,\" glottalizes its /t/, and reduces the ending of \"special.\""
+        },
+        "grammar": {
+          "structure": "Main clause: subject \"The live music\" + causative \"made\" + object \"it\" + bare infinitive \"feel\" + complement \"more special.\"",
+          "points": [
+            {
+              "label": "Causative make + object + bare infinitive",
+              "excerpt": "made it feel more special",
+              "explanation": "\"Make\" + object + bare verb shows the cause of a change in impression; no \"to\" before \"feel.\""
+            },
+            {
+              "label": "Linking verb feel + comparative adjective",
+              "excerpt": "feel more special",
+              "explanation": "\"Feel\" here is a linking verb followed by an adjective, not an adverb (\"feel specially\" is wrong). \"More special\" compares it with hearing the recording."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 wide shot from mid-crowd at an indoor concert: a singer and live band performing under warm golden stage lights while audience members in the foreground hold each other and sway, visibly moved; rich, natural concert lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈlaɪv ˈmjuzɪk ˈmeɪdɪʔ ˈfil mɔr ˈspɛʃl̩/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a man looking up at a stage with a satisfied expression as a live band plays, warm stage glow, audience around him, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "17",
-   "text": "I'd love to see them again.",
-   "speaker": "女",
-   "ipa": "/aɪd lʌv tə si ðəm əˈɡɛn/",
-   "image": "rednote/live-lep034/17.webp",
-   "sourcePanels": [
-    19
-   ],
-   "focus": "I'd love to",
-   "analysis": {
-    "translation": "我真想再看一次他们的演出。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — \"I'd love to\" is the warm American upgrade of \"I want to\" for wishes, and \"see them again\" treats the band as people you visit, the way fans talk about acts they follow.",
-     "evidence": [
-      "'Them' = the performers; fans 'see' a band the way you 'see' friends.",
-      "The sentence is the natural bridge to his \"Me too. Let's get tickets\" — wish first, plan second."
-     ]
-    },
-    "terms": [
-     {
-      "term": "I'd love to",
-      "chinese": "我真想……，我很愿意……",
-      "ipa": "/aɪd lʌv tə/",
-      "originalMeaning": "\"I would love to\" — the enthusiastic yes/wish formula. As an answer it accepts invitations warmly; as a statement it voices a strong wish.",
-      "synonyms": [
-       "I'd really like to",
-       "I'd be thrilled to"
+    {
+      "id": "17",
+      "text": "I'd love to see them again.",
+      "speaker": "女",
+      "ipa": "/aɪd ˈlʌv tə ˈsi ðəm əˈɡɛn/",
+      "image": "rednote/live-lep034/17.webp",
+      "sourcePanels": [
+        19
       ],
-      "antonyms": [
-       "I'd rather not",
-       "I wouldn't want to"
-      ],
-      "examples": [
-       "'Come with us next time.' 'I'd love to.'",
-       "I'd love to visit Japan in the spring."
-      ],
-      "historicalEvolution": "A contraction of 'I would love to'; 'would love' became the standard enthusiasm formula in 20th-century English, softer than 'will' and warmer than 'want'."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪd lʌv tə si ðəm əˈɡɛn/",
-     "fastIpa": "/aɪd lʌv tə si ðəm əˈɡɛn/",
-     "carefulSpeakerGuide": "I'd LOVE to SEE them a-GAIN",
-     "fastSpeechFeatures": [
-      "'them' reduces to /ðəm/.",
-      "The wish rises slightly on 'love' and settles on 'again'."
-     ],
-     "intonationAndChunking": "I'd love to see them again ↗↘ — a wish with a smile in it.",
-     "keyDifference": "Fluent delivery shrinks \"them\"; \"love\" and \"again\" carry the longing."
-    },
-    "naturalSpeechIpa": "/aɪd lʌv tə si ðəm əˈɡɛn/",
-    "grammar": {
-     "structure": "A wish statement: subject 'I' + 'would love' + infinitive phrase 'to see them again'.",
-     "points": [
-      {
-       "label": "Would love to + verb",
-       "excerpt": "I'd love to see",
-       "explanation": "'Would' makes the wish hypothetical and polite — she is not announcing a plan, just a desire; the plan form comes in his reply ('Let's get tickets')."
+      "focus": "I'd love to",
+      "analysis": {
+        "translation": "真想再去看他们一次。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural and common in all varieties of English.",
+          "evidence": [
+            "\"I'd love to\" expresses a strong, warm wish, more enthusiastic than \"I'd like to.\"",
+            "\"see them\" means see them perform, a normal use of \"see\" for concerts and bands.",
+            "\"them\" refers to the performer and band; for a solo artist, \"see her again\" is also common."
+          ]
+        },
+        "terms": [
+          {
+            "term": "I'd love to",
+            "chinese": "我很想……",
+            "ipa": "/aɪd ˈlʌv tu/",
+            "originalMeaning": "A warm, enthusiastic way to say you would very much like to do something; here, she wishes to attend another of their concerts.",
+            "synonyms": [
+              "I'd really like to",
+              "I'm dying to",
+              "I'd be thrilled to"
+            ],
+            "antonyms": [
+              "I'd hate to",
+              "I'd rather not"
+            ],
+            "examples": [
+              "I'd love to visit Japan in cherry blossom season.",
+              "Want to grab lunch Friday? — I'd love to!"
+            ],
+            "historicalEvolution": "\"Would love\" as a stronger form of \"would like\" became common in the twentieth century."
+          },
+          {
+            "term": "see (a performer)",
+            "chinese": "看（某人的）演出",
+            "ipa": "/si/",
+            "originalMeaning": "To attend a live performance by a band, singer, or show; here, go to their concert again.",
+            "synonyms": [
+              "catch",
+              "go see"
+            ],
+            "antonyms": [
+              "miss"
+            ],
+            "examples": [
+              "We saw Coldplay at the Rose Bowl last summer.",
+              "Have you ever seen a Broadway show?"
+            ],
+            "historicalEvolution": "\"See\" from Old English sēon; its use for attending a play or performance is long-standing."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪd ˈlʌv tu ˈsi ðɛm əˈɡɛn/",
+          "fastIpa": "/aɪd ˈlʌv tə ˈsi ðəm əˈɡɛn/",
+          "carefulSpeakerGuide": "I'd LOVE to SEE them a-GAIN.",
+          "fastSpeechFeatures": [
+            "\"to\": weak form [tə].",
+            "\"them\": weak form [ðəm], sometimes just [əm].",
+            "\"again\": General American [əˈɡɛn]."
+          ],
+          "intonationAndChunking": "I'd LOVE to see them aGAIN. ↘ — focus on LOVE and aGAIN; \"them\" is unstressed.",
+          "keyDifference": "Careful speech gives full \"to\" and \"them\"; fluent speech weakens both so only LOVE, SEE, and GAIN stand out."
+        },
+        "grammar": {
+          "structure": "Main clause: subject \"I\" + modal \"'d\" + verb \"love\" + to-infinitive \"to see them again.\"",
+          "points": [
+            {
+              "label": "Would love + to-infinitive",
+              "excerpt": "I'd love to see",
+              "explanation": "\"'d\" (would) makes it a wish for the future, not a statement of habit; \"I love to see them\" would mean I enjoy it every time."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young Asian woman leaving a concert venue at night with her friend, glancing back longingly at the glowing arena entrance with a dreamy smile; warm lights and a dispersing crowd. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪd ˈlʌv tə ˈsi ðəm əˈɡɛn/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman looking back at a concert venue with a hopeful smile, wishing she could see the band again, evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "18",
-   "text": "Me too. Let's get tickets next time.",
-   "speaker": "男",
-   "ipa": "/mi tu lɛts ɡɛt ˈtɪkəts nɛks taɪm/",
-   "image": "rednote/live-lep034/18.webp",
-   "sourcePanels": [
-    20
-   ],
-   "focus": "get tickets",
-   "analysis": {
-    "translation": "我也是。下次我们买票再来看吧。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — \"Let's get tickets\" is how Americans turn a wish into a plan, and \"next time\" keeps it comfortably unscheduled; \"Me too\" is the standard agreement opener.",
-     "evidence": [
-      "'Get tickets' uses the all-purpose 'get' for buying — 'buy tickets' is also fine but slightly more formal.",
-      "No date is set; American social plans often live happily at this level of vagueness."
-     ]
-    },
-    "terms": [
-     {
-      "term": "get tickets",
-      "chinese": "买票，搞票",
-      "ipa": "/ɡɛt ˈtɪkəts/",
-      "originalMeaning": "To buy or obtain tickets for a show, game or trip. \"Get\" covers the whole errand — finding, paying, receiving.",
-      "synonyms": [
-       "buy tickets",
-       "grab tickets",
-       "score tickets (informal)"
+    {
+      "id": "18",
+      "text": "Me too. Let's get tickets next time.",
+      "speaker": "男",
+      "ipa": "/ˈmi ˈtu lɛts ˈɡɛʔ ˈtɪkɪts ˈnɛks ˈtaɪm/",
+      "image": "rednote/live-lep034/18.webp",
+      "sourcePanels": [
+        20
       ],
-      "antonyms": [
-       "sell tickets",
-       "give up tickets"
-      ],
-      "examples": [
-       "Let's get tickets before they sell out.",
-       "I got tickets for Saturday night."
-      ],
-      "historicalEvolution": "'Get' is Old Norse geta, 'to obtain'; its ticket use is the everyday American default over the more transactional 'purchase'."
-     },
-     {
-      "term": "let's",
-      "chinese": "我们……吧（提议句式）",
-      "ipa": "/lɛts/",
-      "originalMeaning": "\"Let us\" contracted — the speaker includes himself in the proposal, which makes it warmer than a command or a question.",
-      "synonyms": [
-       "how about we",
-       "we should"
-      ],
-      "antonyms": [
-       "you should",
-       "go ahead without me"
-      ],
-      "examples": [
-       "Let's leave a little early.",
-       "Let's try the new place next week."
-      ],
-      "historicalEvolution": "The contraction 'let's' has been standard since the 19th century; grammar purists once objected, but it is now the only natural form."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/mi tu lɛts ɡɛt ˈtɪkəts nɛkst taɪm/",
-     "fastIpa": "/mi tu lɛts ɡɛt ˈtɪkəts nɛks taɪm/",
-     "carefulSpeakerGuide": "ME TOO. / Let's get TICK-ets NEXT TIME",
-     "fastSpeechFeatures": [
-      "'next time' links as /nɛks taɪm/ — the /t/ of 'next' is swallowed before /t/.",
-      "'Me too' is quick and light — agreement, not the main event."
-     ],
-     "intonationAndChunking": "Me too ↘. / Let's get tickets next time ↗ — the plan ends on an upbeat lift.",
-     "keyDifference": "The fluent version swallows the cluster in \"next time\"; careful speech can release both /t/ sounds."
-    },
-    "naturalSpeechIpa": "/mi tu lɛts ɡɛt ˈtɪkəts nɛks taɪm/",
-    "grammar": {
-     "structure": "Two utterances: the agreement fragment 'Me too.' plus a let's-proposal, 'Let's get tickets next time' (let's + base verb phrase + time phrase).",
-     "points": [
-      {
-       "label": "Let's proposals",
-       "excerpt": "Let's get tickets",
-       "explanation": "'Let's' + base verb proposes a joint action and quietly includes the speaker — softer than 'We should get tickets' and warmer than 'Do you want to get tickets?'."
+      "focus": "get tickets",
+      "analysis": {
+        "translation": "我也是。下次咱们一起买票吧。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, casual, and friendly; shared across varieties of English.",
+          "evidence": [
+            "\"Me too.\" is the standard casual agreement; \"So would I\" is grammatically matched but formal.",
+            "\"get tickets\" is the everyday way to say buy or obtain tickets; \"buy tickets\" sounds more transactional.",
+            "\"Let's\" makes a friendly suggestion that includes both speakers."
+          ]
+        },
+        "terms": [
+          {
+            "term": "Me too.",
+            "chinese": "我也是。",
+            "ipa": "/ˌmi ˈtu/",
+            "originalMeaning": "A casual reply meaning the same is true for you; here, he also wants to see them again.",
+            "synonyms": [
+              "Same here.",
+              "So would I.",
+              "Same."
+            ],
+            "antonyms": [
+              "Not me.",
+              "I wouldn't."
+            ],
+            "examples": [
+              "I'm starving. — Me too, let's eat.",
+              "I can't wait for summer. — Me too!"
+            ],
+            "historicalEvolution": "Informal object-pronoun reply common in speech for centuries; grammar books once preferred \"I too\" or \"So do I.\""
+          },
+          {
+            "term": "get tickets",
+            "chinese": "买票；弄到票",
+            "ipa": "/ˈɡɛt ˈtɪkɪts/",
+            "originalMeaning": "To buy or obtain tickets for an event; here, buy concert tickets together for the next show.",
+            "synonyms": [
+              "buy tickets",
+              "grab tickets",
+              "score tickets"
+            ],
+            "antonyms": [
+              "miss out on tickets"
+            ],
+            "examples": [
+              "We need to get tickets the minute they go on sale.",
+              "Did you manage to get tickets for the game?"
+            ],
+            "historicalEvolution": "\"Get\" from Old Norse geta; using \"get\" for buy or obtain is common in casual English, especially in America."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈmi ˈtu ˈlɛts ˈɡɛt ˈtɪkɪts ˈnɛkst ˈtaɪm/",
+          "fastIpa": "/ˈmi ˈtu lɛts ˈɡɛʔ ˈtɪkɪts ˈnɛks ˈtaɪm/",
+          "carefulSpeakerGuide": "ME TOO. / LET'S GET TICK-ets / NEXT TIME.",
+          "fastSpeechFeatures": [
+            "\"get tickets\": the /t/ of \"get\" becomes a glottal stop before /t/, [ˈɡɛʔ ˈtɪkɪts].",
+            "\"next time\": the /t/ of \"next\" drops before the /t/ of \"time,\" [ˈnɛks ˈtaɪm].",
+            "\"Let's\": unstressed in quick speech."
+          ],
+          "intonationAndChunking": "Me TOO. ↘ / Let's get TICKets / NEXT time. ↘ — focus on TICKets and NEXT.",
+          "keyDifference": "Careful speech releases every /t/; fluent speech glottalizes \"get\" and drops the /t/ in \"next\" before \"time.\""
+        },
+        "grammar": {
+          "structure": "Elliptical reply \"Me too.\" + suggestion clause: \"Let's\" + verb \"get\" + object \"tickets\" + time phrase \"next time.\"",
+          "points": [
+            {
+              "label": "Let's for a suggestion",
+              "excerpt": "Let's get tickets",
+              "explanation": "\"Let's\" (let us) + bare verb proposes an action for both speakers; \"We should get tickets\" is similar but less spontaneous."
+            },
+            {
+              "label": "Elliptical agreement",
+              "excerpt": "Me too.",
+              "explanation": "Short for \"I would love to see them again too\"; casual English uses the object pronoun \"me\" here."
+            },
+            {
+              "label": "Time phrase without a preposition",
+              "excerpt": "next time",
+              "explanation": "\"Next time\" works as an adverbial with no preposition; \"in next time\" is wrong."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of two young Asian friends walking away from a concert arena at night, the man holding up his phone (screen angled away) and the woman nodding excitedly as they agree to go together next time; warm city lights. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmi ˈtu lɛts ˈɡɛʔ ˈtɪkɪts ˈnɛks ˈtaɪm/"
       }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo of a man holding up his phone with a grin, suggesting they buy tickets for the next concert, friend beside him outside the venue at night, medium shot, no readable text or logos."
-   }
-  }
- ]
+    }
+  ]
 }

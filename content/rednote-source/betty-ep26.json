@@ -13,211 +13,232 @@
       "id": "01",
       "text": "You've got to be kidding me.",
       "speaker": "Betty",
-      "ipa": "/jəv ˈɡɑɾə bi ˈkɪɾɪŋ mi/",
+      "ipa": "/juv ˈɡɑɾə bi ˈkɪɾɪŋ mi/",
       "image": "rednote/betty-ep26/01.webp",
       "sourcePanels": [
         1
       ],
       "focus": "got to be kidding me",
       "analysis": {
-        "translation": "你一定是在跟我开玩笑吧。",
+        "translation": "你不是在逗我吧。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — this is the canonical American incredulity formula, said to a screen here: the boss's message cannot be serious. The contracted “you've got to” plus “be kidding me” is pure conversational American English.",
+          "explanation": "Yes — a characteristically American reaction of disbelief and annoyance; British speakers more often say \"You must be joking\" or \"You're having a laugh\".",
           "evidence": [
-            "“You've got to be kidding me” is a set phrase; no American would expand it to “you have got to be joking with me.”",
-            "“Kid” as a verb meaning joke or tease is everyday American usage."
+            "\"kidding\" for joking is especially frequent in American speech.",
+            "\"You've got to be kidding me\" is a set American expression of exasperation, not a literal question about joking.",
+            "\"have got to\" here expresses a near-certain conclusion, typical of informal American usage."
           ]
         },
         "terms": [
           {
             "term": "you've got to be kidding me",
-            "chinese": "你一定是在开玩笑吧（难以置信）",
-            "ipa": "/juv ɡɑt tə bi ˈkɪdɪŋ mi/",
-            "originalMeaning": "A protest of disbelief: what just happened or was just said cannot be real. Said here to a laptop screen at 5:55 p.m. on a Friday, it means “this cannot be happening.”",
+            "chinese": "你在开玩笑吧；不会吧",
+            "ipa": "/juv ˈɡɑt tə bi ˈkɪdɪŋ mi/",
+            "originalMeaning": "An exclamation of disbelief and annoyance at something bad or absurd; here she reacts to a meeting called right before the weekend. Literally, \"you must be joking with me\".",
             "synonyms": [
               "you can't be serious",
-              "no way",
-              "are you kidding me"
+              "are you kidding me",
+              "seriously?"
             ],
-            "antonyms": [
-              "that makes sense",
-              "fair enough"
-            ],
+            "antonyms": [],
             "examples": [
-              "A meeting at 4:59 on a Friday? You've got to be kidding me.",
-              "The flight got canceled twice in one day — you've got to be kidding me."
+              "A two-hour delay? You've got to be kidding me.",
+              "You've got to be kidding me, they raised the rent again?"
             ],
-            "historicalEvolution": "Kid meaning “tease, deceive playfully” is 19th-century slang, possibly from the word for a young goat used figuratively for a child; the full disbelief formula became a stock American line in the 20th century."
+            "historicalEvolution": "\"Kid\" meaning to tease is 19th-century slang, possibly from treating someone like a child (a kid); the full exclamation became a common American idiom in the 20th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/juv ˈɡɑt tə bi ˈkɪdɪŋ mi/",
-          "fastIpa": "/jəv ˈɡɑɾə bi ˈkɪɾɪŋ mi/",
-          "carefulSpeakerGuide": "You've GOT to be KIDding me",
+          "slowIpa": "/juv ˈɡɑt tu bi ˈkɪdɪŋ ˈmi/",
+          "fastIpa": "/juv ˈɡɑɾə bi ˈkɪɾɪŋ mi/",
+          "carefulSpeakerGuide": "you've GOT to be KID-ding me",
           "fastSpeechFeatures": [
-            "“got to” fuses into /ɡɑɾə/ — the famous gotta reduction.",
-            "“kidding” takes the medial flap: /ˈkɪɾɪŋ/.",
-            "“you've” weakens to /jəv/ at the front of the exclamation."
+            "\"got to\": collapses to \"gotta\" /ˈɡɑɾə/ with a flapped /t/.",
+            "\"kidding\": the /d/ between vowels is a flap [ɾ].",
+            "\"You've\": often so weak that it nearly disappears (\"you've gotta\" → \"y'gotta\")."
           ],
-          "intonationAndChunking": "You've GOT to be KIDding me ↗↘ — rises on GOT in protest, then falls on ME, the victim of the joke.",
-          "keyDifference": "Carefully, “you have got to be kidding me” is six separate beats; fluently it compresses into a single incredulous burst with gotta and kidding flapped."
+          "intonationAndChunking": "you've GOTta be KIDding me ↘ — one chunk with heavy stress on \"got\" and \"kid\", ending in an exasperated fall.",
+          "keyDifference": "Carefully, \"got to\" has two separate /t/ sounds; fluently, it becomes \"gotta\" and \"kidding\" is flapped, so the line sounds like \"y'GAH-da be KID-ing me\"."
         },
-        "naturalSpeechIpa": "/jəv ˈɡɑɾə bi ˈkɪɾɪŋ mi/",
         "grammar": {
-          "structure": "Exclamatory clause: subject you + have got to (semi-modal of necessity) + be kidding me (progressive of kid with object me). No question mark intonation is required — it is a statement of disbelief.",
+          "structure": "A single clause: subject \"You\" + modal \"'ve got to\" + \"be\" + progressive participle \"kidding\" + object \"me\".",
           "points": [
             {
-              "label": "Have got to as necessity",
+              "label": "Epistemic \"have got to\"",
               "excerpt": "You've got to be kidding",
-              "explanation": "“Have got to” equals “must” here, but the necessity is logical, not obligatory: the situation must be a joke. This inferential use is what makes the idiom work."
+              "explanation": "\"Have got to\" here means \"surely must\" (a conclusion), not obligation; it is the informal equivalent of \"You must be kidding\", with stronger emotion."
             },
             {
-              "label": "Progressive for a live offense",
+              "label": "Progressive infinitive",
               "excerpt": "be kidding me",
-              "explanation": "The progressive frames the joking as happening right now to her — she is the me being kidded, which is why the object pronoun is obligatory in the idiom."
+              "explanation": "\"Be + -ing\" after the modal refers to what the person is doing right now, so the doubt is about the current message."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a young woman on a video call on a laptop screen, eyes wide and mouth open in disbelief at a message she just received, office desk setting at the end of a workday, warm indoor light, medium close shot, no readable text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photo, a young office worker with her bag already on her shoulder, staring at her phone in disbelief beside her desk late on a Friday afternoon, coworkers' chairs empty behind her, warm low sun through office windows; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/juv ˈɡɑɾə bi ˈkɪɾɪŋ mi/"
       }
     },
     {
       "id": "02",
       "text": "Not the Friday sync.",
       "speaker": "Betty",
-      "ipa": "/nɑt ðə ˈfraɪdeɪ ˈsɪŋk/",
+      "ipa": "/ˈnɑʔ ðə ˈfraɪdeɪ ˈsɪŋk/",
       "image": "rednote/betty-ep26/02.webp",
       "sourcePanels": [
         2
       ],
       "focus": "Friday sync",
       "analysis": {
-        "translation": "千万别是周五例会。",
+        "translation": "千万别是周五那个碰头会。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — a natural elliptical groan. “Sync” as a noun for a recurring alignment meeting is standard American workplace slang, and the verbless “Not the…” fragment is how Americans voice dread of a specific recurring thing.",
+          "explanation": "Yes — natural in American office speech; \"sync\" as a noun for a short check-in meeting is American corporate and tech jargon, and \"Not the...\" is an idiomatic expression of dread.",
           "evidence": [
-            "In US tech offices a “sync” is a short recurring check-in meeting, short for sync-up.",
-            "“Not the X” fragments (Not the Friday sync, Not the dentist) voice horror at one dreaded instance."
+            "\"sync\" (from \"synchronize\") as a noun for a meeting is common in American workplaces, especially tech.",
+            "\"Not the Friday sync\" uses the elliptical \"Not + noun phrase\" pattern to say \"please don't let it be...\".",
+            "\"Friday\" as a noun modifier (\"the Friday sync\") is normal for a recurring meeting."
           ]
         },
         "terms": [
           {
             "term": "sync",
-            "chinese": "同步会；例行对齐会（职场黑话）",
-            "ipa": "/sɪŋk/",
-            "originalMeaning": "As a workplace noun, a short recurring meeting where a team aligns status — short for “sync-up.” A “Friday sync” is the standing Friday edition, dreaded here because it was called five minutes before the weekend.",
+            "chinese": "碰头会；同步会",
+            "ipa": "/ˈsɪŋk/",
+            "originalMeaning": "In office jargon, a short meeting to update one another and align on work; here, the meeting the boss calls at the end of Friday. Short for \"synchronize\".",
             "synonyms": [
-              "sync-up",
-              "check-in meeting",
+              "check-in",
+              "huddle",
               "stand-up"
             ],
-            "antonyms": [
-              "deep-work session",
-              "offsite"
-            ],
+            "antonyms": [],
             "examples": [
-              "Let's move the Friday sync to Monday so people can actually leave on time.",
-              "The quick sync turned into a two-hour planning session."
+              "Let's do a quick sync after lunch to go over the launch plan.",
+              "I have back-to-back syncs all morning."
             ],
-            "historicalEvolution": "Sync is a clipping of synchronization (Greek syn-, “together,” + chronos, “time”); the meeting sense spread from software teams in the 2000s, where keeping people “in sync” borrowed the language of synchronized data."
+            "historicalEvolution": "\"Sync\" is a 1920s clipping of \"synchronize\", first used of film sound; its use as a noun for a meeting is recent American workplace jargon."
+          },
+          {
+            "term": "Not the...",
+            "chinese": "千万别是……",
+            "ipa": "/ˈnɑt ðə/",
+            "originalMeaning": "An elliptical exclamation of dread meaning \"please don't let it be this\"; here it greets the dreaded Friday meeting.",
+            "synonyms": [
+              "Oh no, not...",
+              "Please, not..."
+            ],
+            "antonyms": [],
+            "examples": [
+              "Not the dentist again, I just went last month.",
+              "Oh no, not the group project."
+            ],
+            "historicalEvolution": "A natural spoken ellipsis of sentences like \"Don't let it be the...\"; no specific origin."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/nɑt ðə ˈfraɪdeɪ ˈsɪŋk/",
-          "fastIpa": "/nɑt ðə ˈfraɪdeɪ ˈsɪŋk/",
-          "carefulSpeakerGuide": "NOT the FRIday SYNC",
+          "slowIpa": "/ˈnɑt ðə ˈfraɪdeɪ ˈsɪŋk/",
+          "fastIpa": "/ˈnɑʔ ðə ˈfraɪdeɪ ˈsɪŋk/",
+          "carefulSpeakerGuide": "NOT the FRI-day SYNC",
           "fastSpeechFeatures": [
-            "The fragment is delivered as one tight burst; the /t/ of “not” links straight into the weak “the.”"
+            "\"Not the\": the /t/ before /ð/ becomes a glottal stop or unreleased.",
+            "\"sync\": pronounced exactly like \"sink\", /sɪŋk/.",
+            "\"Friday\": the second syllable may weaken toward /di/."
           ],
-          "intonationAndChunking": "NOT ↘ the FRIday SYNC ↘ — a flat falling groan; Friday and SYNC share the dread.",
-          "keyDifference": "There is almost nothing to reduce in three content words — the fluent and careful versions differ only in how heavily NOT is punched."
+          "intonationAndChunking": "NOT the friday SYNC ↘ — strong stress on \"not\" and \"sync\", with a drawn-out, despairing fall.",
+          "keyDifference": "Carefully, the /t/ in \"not\" is released; fluently it is cut off and the line is spoken in a groan, with \"not\" stretched."
         },
-        "naturalSpeechIpa": "/nɑt ðə ˈfraɪdeɪ ˈsɪŋk/",
         "grammar": {
-          "structure": "Verbless exclamatory fragment: negator Not + definite noun phrase (the Friday sync). The missing main clause (“don't let it be / don't tell me it's”) is supplied by context.",
+          "structure": "An elliptical negative exclamation: \"Not\" + noun phrase \"the Friday sync\", with the clause around it left out.",
           "points": [
             {
-              "label": "Elliptical negation fragment",
+              "label": "Elliptical negative exclamation",
               "excerpt": "Not the Friday sync",
-              "explanation": "English allows “Not + NP” as a complete utterance of dread or refusal; the hearer reconstructs the elided clause from the situation. The definite article matters: it is the known, recurring meeting, not just any sync."
+              "explanation": "The full idea is \"Please don't let it be the Friday sync\"; \"Not + noun phrase\" is the normal spoken shortcut for dread."
+            },
+            {
+              "label": "Noun as modifier",
+              "excerpt": "Friday sync",
+              "explanation": "\"Friday\" classifies the meeting by when it happens; the definite \"the\" marks it as a known, recurring event."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a young woman grimacing at a laptop screen in an office, teeth bared in comic despair at the end of a Friday, desk and monitor softly blurred around her, indoor light, medium close shot, no readable text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photo, a young office worker at her desk late on a Friday afternoon, slumping back in her chair with her head tilted up in despair, a meeting notification glowing on her laptop, golden late light through the window; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/ˈnɑʔ ðə ˈfraɪdeɪ ˈsɪŋk/"
       }
     },
     {
       "id": "03",
       "text": "Five minutes before the weekend.",
       "speaker": "Betty",
-      "ipa": "/faɪv ˈmɪnɪts bɪˈfɔr ðə ˈwikɛnd/",
+      "ipa": "/ˈfaɪv ˈmɪnɪts bɪˈfɔr ðə ˈwikɛn/",
       "image": "rednote/betty-ep26/03.webp",
       "sourcePanels": [
         3
       ],
       "focus": "before the weekend",
       "analysis": {
-        "translation": "离周末只剩五分钟了。",
+        "translation": "离周末就差五分钟啊。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a natural elliptical measurement of how close freedom was. Americans routinely measure grievance in distance-to-weekend, and the fragment works because the missing verb (“it was called…”) is obvious.",
+          "status": "shared",
+          "explanation": "Yes — a natural spoken fragment; a time phrase standing alone to complain is normal in all varieties of English.",
           "evidence": [
-            "“Before the weekend” frames Friday evening as the weekend's border — the last work minutes belong to the weekend's countdown.",
-            "Bare time-amount fragments (“Five minutes before the weekend”) are common spoken scene-setting."
+            "\"Five minutes before the weekend\" leaves out \"It's\" or \"He called it\", as speakers do when the situation is obvious.",
+            "\"the weekend\" here means the start of weekend free time, as in everyday usage."
           ]
         },
         "terms": [
           {
             "term": "before the weekend",
-            "chinese": "在周末之前（离下班/周末还差……）",
-            "ipa": "/bɪˈfɔr ðə ˈwikɛnd/",
-            "originalMeaning": "The stretch of time immediately ahead of the weekend; used with a small number (“five minutes before the weekend”) it measures how cruelly close the break was when the meeting was called.",
+            "chinese": "周末之前",
+            "ipa": "/bɪˈfɔr ðə ˈwiˌkɛnd/",
+            "originalMeaning": "In the time leading up to Saturday and Sunday, usually meaning before work ends on Friday; here, the last few minutes of the workweek.",
             "synonyms": [
-              "right before the weekend",
-              "at the edge of the weekend"
+              "at the end of the week",
+              "before Friday's quitting time"
             ],
             "antonyms": [
-              "mid-week",
-              "first thing Monday"
+              "after the weekend",
+              "on Monday"
             ],
             "examples": [
-              "The deploy broke five minutes before the weekend, of course.",
-              "Never schedule a review right before the weekend."
+              "Can you send me the report before the weekend?",
+              "Everybody's checked out the hour before the weekend."
             ],
-            "historicalEvolution": "Weekend as a word is a 19th-century British industrial coinage (the week's end as rest time) that became central to American work culture; “before the weekend” now functions as a deadline everyone feels."
+            "historicalEvolution": "\"Weekend\" appeared in northern English in the late 19th century; the modern sense of two days off spread in the 20th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/faɪv ˈmɪnɪts bɪˈfɔr ðə ˈwikɛnd/",
-          "fastIpa": "/faɪv ˈmɪnɪts bɪˈfɔr ðə ˈwikɛnd/",
-          "carefulSpeakerGuide": "FIVE MINutes beFORE the WEEKend",
+          "slowIpa": "/ˈfaɪv ˈmɪnɪts bɪˈfɔr ðə ˈwiˌkɛnd/",
+          "fastIpa": "/ˈfaɪv ˈmɪnɪts bɪˈfɔr ðə ˈwikɛn/",
+          "carefulSpeakerGuide": "FIVE MIN-utes / be-FORE the WEEK-end",
           "fastSpeechFeatures": [
-            "“minutes” keeps a crisp /ts/ cluster; nothing reduces because the number is the whole point."
+            "\"minutes\": the second syllable is reduced to /ɪts/, and the /t/ is often only a brief glottal catch before /s/.",
+            "\"weekend\": the final /d/ is often dropped after /n/ at the end of the phrase.",
+            "\"before\": the first syllable stays light, /bɪ/."
           ],
-          "intonationAndChunking": "FIVE MINutes ↘ beFORE the WEEKend ↘ — a measured, bitter countdown.",
-          "keyDifference": "Careful and fluent versions nearly coincide; the fluent one simply leans harder on FIVE, the size of the injustice."
+          "intonationAndChunking": "FIVE minutes / before the WEEKend ↘ — stress on \"five\" to stress how little time was left, then a fall on \"weekend\".",
+          "keyDifference": "Carefully, \"weekend\" ends in a clear /d/; fluently, the /d/ fades and the stress on \"five\" is stronger."
         },
-        "naturalSpeechIpa": "/faɪv ˈmɪnɪts bɪˈfɔr ðə ˈwikɛnd/",
         "grammar": {
-          "structure": "Verbless time fragment: quantity phrase (five minutes) + prepositional phrase (before the weekend). It functions as an adverbial scene-setter for the outrage in the surrounding lines.",
+          "structure": "A verbless fragment: measure phrase \"Five minutes\" modifying the prepositional phrase \"before the weekend\".",
           "points": [
             {
-              "label": "Time-amount fragment",
+              "label": "Measure phrase + preposition",
               "excerpt": "Five minutes before the weekend",
-              "explanation": "A duration plus a landmark (the weekend) locates the event without a verb; spoken English freely uses such fragments as complete utterances when the situation supplies the clause."
+              "explanation": "A noun phrase of time placed before \"before\" tells how far ahead; the same pattern appears in \"two days after the party\"."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a young office worker with a bag strap already in her fist, glaring at a screen as if betrayed, ready to leave for the weekend, office background, indoor light, medium shot, no readable text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of an office wall clock showing five minutes to six, with a blurred young woman in the foreground packing her bag and glancing at it anxiously, warm late-afternoon office light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/ˈfaɪv ˈmɪnɪts bɪˈfɔr ðə ˈwikɛn/"
       }
     },
     {
       "id": "04",
       "text": "This is a crime.",
       "speaker": "Betty",
-      "ipa": "/ðɪs ɪz ə ˈkraɪm/",
+      "ipa": "/ˈðɪsɪzə ˈkraɪm/",
       "image": "rednote/betty-ep26/04.webp",
       "sourcePanels": [
         4
@@ -226,281 +247,295 @@
       "analysis": {
         "translation": "这简直是犯罪。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — hyperbolic but completely idiomatic. Calling an outrageous inconvenience “a crime” is a standard American exaggeration, understood by everyone as figurative, never as a legal claim.",
+          "status": "shared",
+          "explanation": "Yes — natural casual English; calling something unfair \"a crime\" is a common hyperbole in all varieties.",
           "evidence": [
-            "Americans say “that's a crime” about prices, schedules, and wasted food — the hyperbole is conventional.",
-            "The flat declarative form, with no intensifier, is what makes it deadpan and funny."
+            "\"a crime\" here means something outrageous or shameful, not a legal offense.",
+            "\"This is a crime\" and \"It's a crime that...\" are both standard hyperbolic complaints."
           ]
         },
         "terms": [
           {
-            "term": "a crime (hyperbolic)",
-            "chinese": "简直是犯罪（夸张说法）",
-            "ipa": "/ə kraɪm/",
-            "originalMeaning": "Used figuratively for anything outrageously unfair or wasteful. A meeting called five minutes before the weekend is not illegal — the word “crime” is borrowed for moral outrage at comic scale.",
+            "term": "a crime",
+            "chinese": "罪过；太过分了",
+            "ipa": "/ə ˈkraɪm/",
+            "originalMeaning": "Used hyperbolically for something shameful, wasteful or unfair; here, a meeting at the end of Friday. Literally, an act punishable by law.",
             "synonyms": [
-              "a sin (figurative)",
-              "criminal (figurative adjective)",
-              "an outrage"
+              "outrageous",
+              "a disgrace",
+              "a travesty"
             ],
             "antonyms": [
-              "a treat",
-              "a blessing"
+              "fair",
+              "perfectly reasonable"
             ],
             "examples": [
-              "Charging $8 for that tiny coffee should be a crime.",
-              "Canceling the Friday offsite at the last minute? This is a crime."
+              "It's a crime to throw out food that's still good.",
+              "Charging twelve dollars for popcorn should be a crime."
             ],
-            "historicalEvolution": "Crime comes from Latin crimen, “a charge, judgment.” The figurative “it's a crime” for non-legal outrages is attested in English from the 19th century and is now a fixed hyperbolic frame."
+            "historicalEvolution": "\"Crime\" came from Old French in the 14th century; the loose sense of a shameful or senseless act has been used for centuries."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðɪs ɪz ə ˈkraɪm/",
-          "fastIpa": "/ðɪs ɪz ə ˈkraɪm/",
+          "slowIpa": "/ˈðɪs ɪz ə ˈkraɪm/",
+          "fastIpa": "/ˈðɪsɪzə ˈkraɪm/",
           "carefulSpeakerGuide": "THIS is a CRIME",
           "fastSpeechFeatures": [
-            "Delivered through clenched teeth, the four words stay separate and hard; the final /m/ is held a beat."
+            "\"This is a\": the three words link into one unit, \"thi-si-za\".",
+            "\"crime\": /k/ is aspirated and the /r/ is the American bunched or retroflex sound."
           ],
-          "intonationAndChunking": "THIS is a CRIME ↘ — one short falling verdict, no rise, no appeal.",
-          "keyDifference": "Nothing reduces — the sentence is a gavel strike in both versions; fluent delivery only hardens the consonants."
+          "intonationAndChunking": "this is a CRIME ↘ — one chunk with the focus and fall on \"crime\"; \"this\" can also take stress for emphasis.",
+          "keyDifference": "Carefully, each word is separate; fluently, \"This is a\" blends into one unstressed run leading to a heavily stressed \"crime\"."
         },
-        "naturalSpeechIpa": "/ðɪs ɪz ə ˈkraɪm/",
         "grammar": {
-          "structure": "Simple copular sentence: demonstrative subject This + is + predicate noun phrase (a crime). The demonstrative points at the whole situation, not a physical object.",
+          "structure": "A copular clause: subject \"This\" + \"is\" + noun phrase complement \"a crime\".",
           "points": [
             {
-              "label": "Demonstrative subject for a situation",
-              "excerpt": "This is",
-              "explanation": "“This” can stand for an entire unfolding situation — the summons, the timing, the meeting — which is why the sentence needs no other context to be understood."
+              "label": "Demonstrative referring to a situation",
+              "excerpt": "This",
+              "explanation": "\"This\" points to the whole situation, a meeting at 5:55 on Friday, rather than to a single object."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a young woman baring her teeth in comic outrage at her desk, bag half on her shoulder, office setting at dusk, indoor light, medium close shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photo, a young woman in office clothes at her desk throwing her hands up in mock outrage, coat already on, laptop showing a meeting invite, late-afternoon light through office blinds; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/ˈðɪsɪzə ˈkraɪm/"
       }
     },
     {
       "id": "05",
       "text": "It's 7:30 and the quick sync won't end.",
       "speaker": "Betty",
-      "ipa": "/ɪts ˈsɛvən ˈθɜrɾi ən ðə ˈkwɪk ˈsɪŋk ˈwoʊn ˈɛnd/",
+      "ipa": "/ɪts ˈsɛvən ˈθɝɾi ən ðə ˈkwɪk ˈsɪŋk ˈwoʊn ˈɛnd/",
       "image": "rednote/betty-ep26/05.webp",
       "sourcePanels": [
         6
       ],
       "focus": "quick sync",
       "analysis": {
-        "translation": "已经7:30了，这个「快速同步会」还没完没了。",
+        "translation": "都七点半了，这个“短会”还没完没了。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — natural workplace narration. The irony is carried by “quick”: American employees use “quick sync” for a supposedly fifteen-minute check-in, and “won't end” with a thing as subject expresses stubborn refusal, as if the meeting were willful.",
+          "explanation": "Yes — natural American office speech; \"quick sync\" is American workplace jargon, and \"won't end\" for something that keeps going is idiomatic.",
           "evidence": [
-            "“Quick sync” is standard US office slang for a brief alignment meeting.",
-            "“Won't” with an inanimate subject (the sync won't end) is the ordinary American way to complain that something refuses to finish."
+            "\"quick sync\" is a common American corporate phrase for a short meeting, used ironically here.",
+            "\"won't end\" uses \"will not\" to describe something that stubbornly keeps going.",
+            "\"It's 7:30\" is the standard way to state the time."
           ]
         },
         "terms": [
           {
             "term": "quick sync",
-            "chinese": "快速同步会（号称很短的例行会）",
-            "ipa": "/kwɪk sɪŋk/",
-            "originalMeaning": "A supposedly brief team alignment meeting. The comedy of the episode is the gap between the name and the reality: called at 5:55, still running at 7:30.",
+            "chinese": "简短碰头会",
+            "ipa": "/ˌkwɪk ˈsɪŋk/",
+            "originalMeaning": "A short meeting to align on work, in office jargon; here it is ironic, since the meeting runs far past quitting time.",
             "synonyms": [
               "quick check-in",
-              "brief sync-up",
-              "short huddle"
+              "brief huddle",
+              "short meeting"
             ],
             "antonyms": [
               "all-hands",
-              "workshop"
+              "marathon meeting"
             ],
             "examples": [
-              "It was supposed to be a quick sync, and somehow we rebuilt the roadmap.",
-              "Can we make this a quick sync? I have a hard stop at six."
+              "Can we do a quick sync before the client call?",
+              "The quick sync turned into an hour-long debate."
             ],
-            "historicalEvolution": "Sync-up meetings entered American office vocabulary with software culture in the 2000s; “quick” is the ritual promise attached to them, so often broken that the phrase now carries built-in irony."
+            "historicalEvolution": "\"Sync\" is a 1920s clipping of \"synchronize\"; \"quick sync\" for a short meeting is recent American office jargon."
           },
           {
             "term": "won't end",
-            "chinese": "没完没了；就是结束不了",
-            "ipa": "/woʊnt ɛnd/",
-            "originalMeaning": "Will-not applied to an event: the meeting stubbornly continues. English lends willfulness to things — “the car won't start,” “this meeting won't end.”",
+            "chinese": "就是不结束",
+            "ipa": "/ˌwoʊnt ˈɛnd/",
+            "originalMeaning": "\"Won't\" used for persistent refusal, describing something that keeps going or refuses to work; here the meeting drags on.",
             "synonyms": [
               "keeps going",
               "drags on",
-              "never ends"
+              "goes on and on"
             ],
             "antonyms": [
               "wraps up",
-              "ends on time"
+              "finishes"
             ],
             "examples": [
-              "The rain won't end, so the picnic moved indoors.",
-              "It's 7:30 and the quick sync won't end — send help."
+              "This rain just won't stop.",
+              "My laptop won't turn on."
             ],
-            "historicalEvolution": "Will originally meant “want, wish” (Old English willan); its future and refusal senses both grow from volition, which is why “won't” can make a meeting sound deliberately stubborn."
+            "historicalEvolution": "\"Will\" originally expressed wanting or willingness (Old English willan); \"won't\" for refusal, even by objects, keeps that old sense."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪts ˈsɛvən ˈθɜrti ænd ðə ˈkwɪk ˈsɪŋk ˈwoʊnt ˈɛnd/",
-          "fastIpa": "/ɪts ˈsɛvən ˈθɜrɾi ən ðə ˈkwɪk ˈsɪŋk ˈwoʊn ˈɛnd/",
-          "carefulSpeakerGuide": "It's SEVen THIRty / and the QUICK SYNC won't END",
+          "slowIpa": "/ɪts ˈsɛvən ˈθɝti ænd ðə ˈkwɪk ˈsɪŋk ˈwoʊnt ˈɛnd/",
+          "fastIpa": "/ɪts ˈsɛvən ˈθɝɾi ən ðə ˈkwɪk ˈsɪŋk ˈwoʊn ˈɛnd/",
+          "carefulSpeakerGuide": "it's SEV-en THIR-ty / and the QUICK SYNC / WON'T END",
           "fastSpeechFeatures": [
-            "“thirty” takes the American flap: /ˈθɜrɾi/.",
-            "“won't end” loses its t between the two words in fluent speech: /woʊn ˈɛnd/.",
-            "“and” reduces to /ən/, gluing the time stamp to the complaint."
+            "\"thirty\": the /t/ after /ɝ/ is flapped, \"thir-dy\".",
+            "\"and the\": \"and\" reduces to /ən/.",
+            "\"won't end\": the /t/ of \"won't\" is usually dropped or glottalized before the vowel of \"end\"."
           ],
-          "intonationAndChunking": "It's SEVen THIRty ↘ / and the QUICK SYNC won't END ↘ — the clock reading lands first; END gets the exhausted final fall.",
-          "keyDifference": "Careful delivery reads the clock formally; fluent delivery turns 7:30 into a weary timestamp and lets “won't end” slump out as one sigh."
+          "intonationAndChunking": "it's seven THIRty / and the QUICK sync / WON'T END ↘ — the irony is carried by stress on \"quick\", and the complaint by heavy stress on \"won't end\".",
+          "keyDifference": "Carefully, \"thirty\" has a /t/ and \"won't\" a released /t/; fluently, \"thirty\" is flapped, \"and\" becomes /ən/, and \"won't end\" sounds like \"wohn-END\"."
         },
-        "naturalSpeechIpa": "/ɪts ˈsɛvən ˈθɜrɾi ən ðə ˈkwɪk ˈsɪŋk ˈwoʊn ˈɛnd/",
         "grammar": {
-          "structure": "Compound sentence: time clause (It's 7:30) coordinated with a clause whose subject is the meeting (the quick sync won't end). Present tense throughout — she narrates the trap as it continues.",
+          "structure": "Two clauses joined by \"and\": \"It's 7:30\" (dummy subject for time) + \"the quick sync won't end\".",
           "points": [
             {
-              "label": "Willful won't",
-              "excerpt": "won't end",
-              "explanation": "Won't + verb with an inanimate subject personifies the meeting as refusing to end. The alternative “doesn't end” would state a fact; “won't end” files a complaint."
+              "label": "Dummy \"it\" for time",
+              "excerpt": "It's 7:30",
+              "explanation": "English uses empty \"it\" as the subject when stating the time; \"it\" refers to nothing specific."
             },
             {
-              "label": "Clock-time subject clause",
-              "excerpt": "It's 7:30",
-              "explanation": "Dummy “it” plus a clock time is the fixed American way to timestamp a scene; the number does the narrative work of showing the “quick” sync has eaten ninety minutes."
+              "label": "\"Won't\" for persistent refusal",
+              "excerpt": "won't end",
+              "explanation": "Here \"won't\" is not a future prediction; it means the meeting keeps refusing to finish, which \"isn't ending\" would not convey as strongly."
+            },
+            {
+              "label": "Contrastive \"and\"",
+              "excerpt": "and the quick sync",
+              "explanation": "\"And\" joins two facts whose combination is the complaint: a late hour and a supposedly quick meeting still running."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a drained young woman slumped at a conference table while a colleague presents at a whiteboard, a wall clock showing early evening, fluorescent office light, medium wide shot, no readable text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photo, a young woman sitting in a conference room at night, chin propped on her hand, exhausted, while a manager keeps talking at a whiteboard out of focus, dark windows and city lights behind them; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/ɪts ˈsɛvən ˈθɝɾi ən ðə ˈkwɪk ˈsɪŋk ˈwoʊn ˈɛnd/"
       }
     },
     {
       "id": "06",
       "text": "I'm clocking out.",
       "speaker": "Betty",
-      "ipa": "/aɪm ˈklɑkɪŋ ˈaʊt/",
+      "ipa": "/aɪm ˈklɑkɪŋ ˈaʊʔ/",
       "image": "rednote/betty-ep26/06.webp",
       "sourcePanels": [
         8
       ],
       "focus": "clocking out",
       "analysis": {
-        "translation": "我下班了，打卡走人。",
+        "translation": "我下班了。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — “clock out” is the everyday American phrasal verb for ending a shift, and announcing “I'm clocking out” to the room gives it a walk-out edge: she is not asking permission.",
+          "explanation": "Yes — natural American English; \"clock out\" is the usual American phrase, while British English also commonly uses \"clock off\".",
           "evidence": [
-            "Clock in / clock out are the standard pair for starting and ending work, from time-clock machines.",
-            "The present progressive makes it an action already underway — she is standing up as she says it."
+            "\"clocking out\" comes from punching a time clock and is the everyday American phrase for ending a shift.",
+            "The present progressive announces she is leaving right now.",
+            "Used by an office worker, it humorously frames her as done for the day regardless of the meeting."
           ]
         },
         "terms": [
           {
             "term": "clock out",
             "chinese": "打卡下班",
-            "ipa": "/klɑk aʊt/",
-            "originalMeaning": "To record the end of your shift and leave work. Announced mid-meeting, it doubles as a declaration of independence: whatever the sync does next, it does without her.",
+            "ipa": "/ˌklɑk ˈaʊt/",
+            "originalMeaning": "To record the time you finish work, or more loosely to stop working for the day; here she announces she is leaving.",
             "synonyms": [
               "punch out",
               "call it a day",
-              "log off"
+              "head out"
             ],
             "antonyms": [
               "clock in",
               "punch in"
             ],
             "examples": [
-              "It's past seven — I'm clocking out, notes are in the doc.",
-              "She forgot to clock out and payroll flagged her shift."
+              "Don't forget to clock out before you leave.",
+              "I clocked out early to make my daughter's game."
             ],
-            "historicalEvolution": "The phrase comes from the mechanical time clock, patented in the late 19th century, which stamped workers' cards; “punch the clock” and “clock in/out” survive in the badge-and-app era."
+            "historicalEvolution": "From the time clocks introduced in factories in the late 19th century; \"clock out\" and \"clock in\" are recorded from the early 20th century."
           }
         ],
         "pronunciation": {
           "slowIpa": "/aɪm ˈklɑkɪŋ ˈaʊt/",
-          "fastIpa": "/aɪm ˈklɑkɪŋ ˈaʊt/",
-          "carefulSpeakerGuide": "I'm CLOCKing OUT",
+          "fastIpa": "/aɪm ˈklɑkɪŋ ˈaʊʔ/",
+          "carefulSpeakerGuide": "i'm CLOCK-ing OUT",
           "fastSpeechFeatures": [
-            "The phrasal verb stays fully stressed on OUT — the exit word gets the punch."
+            "\"clocking out\": the /ŋ/ links onto \"out\", \"clockin-gout\".",
+            "\"out\": the final /t/ is a glottal stop or unreleased.",
+            "\"clock\": General American /ɑ/, not British /ɒ/."
           ],
-          "intonationAndChunking": "I'm CLOCKing OUT ↘ — a clean falling announcement, no hesitation.",
-          "keyDifference": "Barely any reduction is possible; fluent delivery just makes OUT longer and final."
+          "intonationAndChunking": "i'm clocking OUT ↘ — one chunk, with a firm fall on \"out\".",
+          "keyDifference": "Carefully, the final /t/ is released; fluently, \"clocking out\" links and \"out\" ends abruptly with a glottal stop."
         },
-        "naturalSpeechIpa": "/aɪm ˈklɑkɪŋ ˈaʊt/",
         "grammar": {
-          "structure": "Present progressive declaration: I'm + clocking out. The progressive presents the leaving as already in motion, which is what makes it a walk-out rather than a plan.",
+          "structure": "A simple clause: subject \"I\" + present progressive of the phrasal verb \"clock out\".",
           "points": [
             {
-              "label": "Progressive of immediate departure",
+              "label": "Present progressive for an action starting now",
               "excerpt": "I'm clocking out",
-              "explanation": "Like “I'm leaving,” the progressive announces an action beginning at the moment of speech; using the simple present (“I clock out”) would sound like a schedule, not an exit."
+              "explanation": "The progressive announces a decision already in motion; \"I clock out\" would describe a routine, not this moment."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a young woman standing up from a conference table with her bag in hand, announcing her departure while seated colleagues look up at her, office meeting room, evening light, medium shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photo, a young woman closing her laptop with a firm snap and standing up with her coat and bag in a conference room at night, a surprised manager blurred in the background, office lights on and dark windows; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/aɪm ˈklɑkɪŋ ˈaʊʔ/"
       }
     },
     {
       "id": "07",
       "text": "Enjoy your weekend without me.",
       "speaker": "Betty",
-      "ipa": "/ɪnˈdʒɔɪ jər ˈwikɛnd wɪˈðaʊt mi/",
+      "ipa": "/ɪnˈdʒɔɪ jɚ ˈwikɛn wɪˈðaʊʔ ˈmi/",
       "image": "rednote/betty-ep26/07.webp",
       "sourcePanels": [
         9
       ],
       "focus": "Enjoy your weekend",
       "analysis": {
-        "translation": "没有我，你们好好过周末吧。",
+        "translation": "你们自己好好过周末吧，我不奉陪了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a natural sarcastic farewell. The polite formula “Enjoy your weekend” is weaponized by “without me”: she grants them the weekend she was denied, and the blessing is really an indictment.",
+          "status": "shared",
+          "explanation": "Yes — natural casual English; \"Enjoy your weekend\" is a standard parting phrase, and adding \"without me\" turns it into a cheeky exit line.",
           "evidence": [
-            "“Enjoy your weekend” is the standard American Friday farewell between coworkers.",
-            "Adding “without me” flips the courtesy into a pointed joke — the room knows exactly why she is leaving."
+            "\"Enjoy your weekend\" is the usual Friday farewell in American offices.",
+            "\"without me\" reverses the polite formula to say she is leaving the meeting to them."
           ]
         },
         "terms": [
           {
-            "term": "without me",
-            "chinese": "没有我（在场）",
-            "ipa": "/wɪˈðaʊt mi/",
-            "originalMeaning": "The twist in this farewell: the weekend will proceed minus the speaker. Said with a smile, it shames the meeting for eating her Friday while pretending to be a kind wish.",
+            "term": "enjoy your weekend",
+            "chinese": "周末愉快",
+            "ipa": "/ɛnˈdʒɔɪ jɚ ˈwiˌkɛnd/",
+            "originalMeaning": "A standard friendly farewell before Saturday and Sunday; here it is sarcastic, since she leaves the others stuck in the meeting.",
             "synonyms": [
-              "without yours truly",
-              "minus me"
+              "have a good weekend",
+              "have a great weekend"
             ],
-            "antonyms": [
-              "with me",
-              "together"
-            ],
+            "antonyms": [],
             "examples": [
-              "Go ahead, enjoy your weekend without me — I'll be here with the deploy.",
-              "The team went to lunch without me, again."
+              "Thanks for your help today, enjoy your weekend!",
+              "Enjoy your weekend, see you Monday."
             ],
-            "historicalEvolution": "Without is Old English wiðutan, “on the outside of”; its social sense — being left outside a group's plan — is what gives this farewell its sting."
+            "historicalEvolution": "A modern office farewell that spread with the two-day weekend in the 20th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪnˈdʒɔɪ jʊr ˈwikɛnd wɪˈðaʊt mi/",
-          "fastIpa": "/ɪnˈdʒɔɪ jər ˈwikɛnd wɪˈðaʊt mi/",
-          "carefulSpeakerGuide": "enJOY your WEEKend withOUT me",
+          "slowIpa": "/ɛnˈdʒɔɪ jɔr ˈwiˌkɛnd wɪˈðaʊt ˈmi/",
+          "fastIpa": "/ɪnˈdʒɔɪ jɚ ˈwikɛn wɪˈðaʊʔ ˈmi/",
+          "carefulSpeakerGuide": "en-JOY your WEEK-end / with-OUT ME",
           "fastSpeechFeatures": [
-            "“your” weakens to /jər/; the farewell formula runs on rails so the twist at the end stands out."
+            "\"your\": weakens to /jɚ/.",
+            "\"weekend without\": the /d/ of \"weekend\" often drops before /w/.",
+            "\"without me\": the /t/ before /m/ becomes a glottal stop."
           ],
-          "intonationAndChunking": "enJOY your WEEKend ↗ / withOUT me ↘ — sweet on the formula, pointed on the tail.",
-          "keyDifference": "Careful delivery could sound sincere; fluent delivery front-loads the politeness so “without me” lands as the real message."
+          "intonationAndChunking": "enJOY your WEEKend / withOUT ME ↘ — a polite rise on the first chunk, then a pointed fall with contrastive stress on \"me\".",
+          "keyDifference": "Carefully, \"your\" is full and the /d/ and /t/ are clear; fluently, \"your\" is /jɚ/, \"weekend\" loses its /d/, and \"without\" ends in a glottal stop."
         },
-        "naturalSpeechIpa": "/ɪnˈdʒɔɪ jər ˈwikɛnd wɪˈðaʊt mi/",
         "grammar": {
-          "structure": "Imperative sentence: bare verb Enjoy + object noun phrase (your weekend) + prepositional adjunct (without me). The imperative of a well-wishing verb performs the farewell.",
+          "structure": "Imperative clause: verb \"Enjoy\" + object \"your weekend\" + prepositional phrase \"without me\".",
           "points": [
             {
-              "label": "Imperative well-wish",
+              "label": "Imperative as a wish",
               "excerpt": "Enjoy your weekend",
-              "explanation": "“Enjoy + NP” is a performative farewell formula — saying it does the wishing. Appending “without me” keeps the grammar but reverses the social meaning into sarcasm."
+              "explanation": "The imperative here is a polite wish, not an order, which is the normal function of this formula."
+            },
+            {
+              "label": "Prepositional phrase of exclusion",
+              "excerpt": "without me",
+              "explanation": "\"Without me\" says she will not be part of it; adding it to a polite formula makes the farewell pointed."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a young woman at a conference room door, bag on her shoulder, tossing a bright sarcastic farewell over her shoulder to seated colleagues, evening office light, medium shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photo, a young woman walking out of a glass-walled conference room at night with her bag over her shoulder, waving casually over her shoulder, colleagues still seated around the table behind her, cool office lighting; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/ɪnˈdʒɔɪ jɚ ˈwikɛn wɪˈðaʊʔ ˈmi/"
       }
     }
   ]

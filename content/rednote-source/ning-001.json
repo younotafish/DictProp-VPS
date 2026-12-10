@@ -13,7 +13,7 @@
       "id": "01",
       "text": "Good morning, everyone.",
       "speaker": "Sara",
-      "ipa": "/ɡʊd ˈmɔɹnɪŋ ˈɛvɹiwʌn/",
+      "ipa": "/ɡə ˈmɔrnɪŋ ˈɛvriwʌn/",
       "image": "rednote/ning-001/01.webp",
       "sourcePanels": [
         1
@@ -22,70 +22,65 @@
       "analysis": {
         "translation": "大家早上好。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is the standard way an American meeting host greets a whole group at the start of a workday call. 'Good morning' plus a group address ('everyone') is warm but professional; Americans would not say 'Good morning, everybody' in a business meeting, and 'Morning, everyone' is the slightly more casual variant.",
+          "status": "shared",
+          "explanation": "Yes — the standard way to open a morning meeting everywhere.",
           "evidence": [
-            "'Everyone' is the neutral group address in US business settings; 'everybody' reads a touch more casual.",
-            "'Good morning' (not 'Good morning to you all') is the fixed greeting formula before noon."
+            "\"everyone\" as a vocative addresses the whole group; \"everybody\" is an equally common, slightly warmer variant.",
+            "The comma before \"everyone\" marks direct address."
           ]
         },
         "terms": [
           {
-            "term": "everyone",
-            "chinese": "大家（在场的每一个人）",
-            "ipa": "/ˈɛvɹiˌwʌn/",
-            "originalMeaning": "Every person in the group being addressed, treated as one audience. As a vocative after a greeting it turns a general 'good morning' into a welcome aimed at the whole room or call.",
+            "term": "Good morning, everyone",
+            "chinese": "大家早上好",
+            "ipa": "/ɡʊd ˈmɔrnɪŋ ˈɛvriˌwʌn/",
+            "originalMeaning": "A greeting to a whole group in the morning, typically used to open a meeting, class, or announcement. Here the host opens the online meeting.",
             "synonyms": [
-              "everybody",
-              "all of you",
-              "folks (more casual)"
+              "Morning, all",
+              "Hi, everyone",
+              "Morning, everybody"
             ],
             "antonyms": [
-              "no one",
-              "nobody"
+              "Have a good one, everyone",
+              "Bye, everyone"
             ],
             "examples": [
-              "Good morning, everyone — thanks for joining on short notice.",
-              "Can everyone hear me okay?"
+              "Good morning, everyone, thanks for coming in early.",
+              "The pilot came on and said, \"Good morning, everyone, this is your captain.\""
             ],
-            "historicalEvolution": "A compound of 'every' + 'one', in use since Middle English; the greeting use 'Good morning, everyone' became the default meeting opener as group calls replaced walking into a room."
+            "historicalEvolution": "\"Good morning\" is a shortened blessing (\"God give you good morning\") recorded since late Middle English; adding a group vocative is ordinary usage."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɡʊd ˈmɔɹnɪŋ ˈɛvɹiˌwʌn/",
-          "fastIpa": "/ɡʊd ˈmɔɹnɪŋ ˈɛvɹiwʌn/",
-          "carefulSpeakerGuide": "Good MORN-ing, / EV-ery-one.",
+          "slowIpa": "/ɡʊd ˈmɔrnɪŋ ˈɛvriˌwʌn/",
+          "fastIpa": "/ɡə ˈmɔrnɪŋ ˈɛvriwʌn/",
+          "carefulSpeakerGuide": "good MOR-ning, / EV-ery-one",
           "fastSpeechFeatures": [
-            "'Everyone' compresses from three clear syllables to /ˈɛvɹiwʌn/, with the middle vowel reduced.",
-            "The /d/ of 'good' links into 'morning' without a pause."
+            "\"Good morning\": the /d/ of \"good\" drops before /m/ and the vowel weakens, [ɡə ˈmɔrnɪŋ].",
+            "\"morning\": rhotic [ˈmɔrnɪŋ], with a clear r."
           ],
-          "intonationAndChunking": "Good morning, / everyone. ↘ — a warm falling contour that also signals 'we are starting now.'",
-          "keyDifference": "Careful delivery gives 'everyone' three full syllables; natural delivery slims it to a quick /ˈɛvɹiwʌn/ and lets the greeting carry the warmth."
+          "intonationAndChunking": "Good MORning, ↘ / EVeryone ↘ — two falling groups; a bright pitch on \"morning\" sets a friendly tone.",
+          "keyDifference": "Careful speech says \"good\" fully; fluent speech reduces it to [ɡə] so the greeting sounds like \"g'MORning\"."
         },
         "grammar": {
-          "structure": "A verbless greeting formula: the fixed salutation 'Good morning' plus a vocative noun phrase 'everyone' set off by a comma. The verb and subject of the fuller wish ('I wish you a good morning') are conventionally omitted.",
+          "structure": "Greeting formula \"Good morning\" + vocative \"everyone\".",
           "points": [
             {
-              "label": "Vocative comma",
-              "excerpt": "morning, everyone",
-              "explanation": "The comma marks 'everyone' as direct address, not as the subject of a clause. In writing, American business English always sets a vocative off with a comma."
-            },
-            {
-              "label": "Elliptical greeting formula",
-              "excerpt": "Good morning",
-              "explanation": "'Good morning' is a complete speech act on its own; no subject or verb is needed because the formula itself performs the greeting."
+              "label": "Vocative",
+              "excerpt": ", everyone",
+              "explanation": "The comma marks \"everyone\" as the people being addressed, not part of the greeting phrase itself."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a professional woman in a blazer seated at a conference table with a laptop, smiling as she greets colleagues joining a video call at the start of a workday, bright modern office, medium shot, natural light, no text, no logos, no watermark.",
-        "naturalSpeechIpa": "/ɡʊd ˈmɔɹnɪŋ ˈɛvɹiwʌn/"
+        "imagePrompt": "Photorealistic 16:9 over-the-shoulder shot of a smiling businesswoman with a headset waving at a laptop screen showing a grid of video-call participants, bright home office with soft morning window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɡə ˈmɔrnɪŋ ˈɛvriwʌn/"
       }
     },
     {
       "id": "02",
       "text": "We'll wait a few more minutes for everyone to join.",
       "speaker": "Sara",
-      "ipa": "/wəl weɪt ə fju mɔɹ ˈmɪnəts fɚ ˈɛvɹiwʌn tə dʒɔɪn/",
+      "ipa": "/wəl ˈweɪɾə ˈfju mɔr ˈmɪnɪts fər ˈɛvriwʌn tə ˈdʒɔɪn/",
       "image": "rednote/ning-001/02.webp",
       "sourcePanels": [
         3
@@ -94,90 +89,92 @@
       "analysis": {
         "translation": "我们再等几分钟，等大家都进来。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is exactly what an American host says while stalling politely for latecomers on a call. 'A few more minutes' softens the delay, and 'join' is the standard verb for entering an online meeting (not 'enter the meeting' or 'come in' in this context).",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere for holding a meeting until attendees arrive.",
           "evidence": [
-            "'Join' is the platform verb in the US: you join a Zoom/Teams call, and hosts say 'waiting for everyone to join'.",
-            "'A few more minutes' is the conventional vague-but-bounded delay; 'a few minutes more' would sound off."
+            "\"wait (time) for someone to do something\" is the standard pattern for waiting on others.",
+            "\"join\" is the usual verb for entering a video call or online meeting.",
+            "\"a few more minutes\" sets a short, soft limit; Americans also say \"another minute or two\"."
           ]
         },
         "terms": [
           {
             "term": "a few more minutes",
             "chinese": "再多几分钟",
-            "ipa": "/ə fju mɔɹ ˈmɪnəts/",
-            "originalMeaning": "A small additional amount of time. 'More' after 'a few minutes' frames the wait as an extension of time already spent, which is why hosts use it to buy time without sounding impatient.",
+            "ipa": "/ə ˈfju ˈmɔr ˈmɪnɪts/",
+            "originalMeaning": "A small additional amount of time beyond what has passed. Here the host gives latecomers a short grace period.",
             "synonyms": [
               "a couple more minutes",
-              "a little longer",
-              "a bit more time"
+              "another minute or two",
+              "a little longer"
             ],
             "antonyms": [
               "right now",
-              "immediately"
+              "no longer"
             ],
             "examples": [
-              "Let's give it a few more minutes before we start.",
-              "Can you wait a few more minutes? I'm almost there."
+              "The pizza needs a few more minutes in the oven.",
+              "Can I sleep a few more minutes?"
             ],
-            "historicalEvolution": "'Few' descends from Old English 'feawe'; the pattern 'a few more + plural noun' has long been the ordinary English way to request a small extension."
+            "historicalEvolution": "A compositional phrase; \"a few\" (Old English fēawe \"few\") with an indefinite article meaning \"some, a small number\" is long established."
           },
           {
             "term": "join",
             "chinese": "加入（会议）",
-            "ipa": "/dʒɔɪn/",
-            "originalMeaning": "To connect to and become part of a group or session. In video-call English it specifically means entering the call, the same word the apps put on the button.",
+            "ipa": "/ˈdʒɔɪn/",
+            "originalMeaning": "To become part of a group or activity; in online meetings, to log into the call. Here it means entering the video meeting.",
             "synonyms": [
+              "log on",
               "hop on",
-              "get on",
-              "log in"
+              "dial in"
             ],
             "antonyms": [
               "leave",
               "drop off"
             ],
             "examples": [
-              "Tom hasn't joined yet.",
-              "She joined the call ten minutes late."
+              "I'll join the call from my phone.",
+              "She joined the team last spring."
             ],
-            "historicalEvolution": "From Old French 'joindre' (to unite, from Latin 'jungere'); its meeting sense expanded naturally when conferencing software adopted 'Join' as the entry button."
+            "historicalEvolution": "From Old French joindre, from Latin jungere \"to yoke, join\"; the sense of entering an online meeting is a natural 21st-century extension."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wil weɪt ə fju mɔɹ ˈmɪnəts fɔɹ ˈɛvɹiˌwʌn tə dʒɔɪn/",
-          "fastIpa": "/wəl weɪt ə fju mɔɹ ˈmɪnəts fɚ ˈɛvɹiwʌn tə dʒɔɪn/",
-          "carefulSpeakerGuide": "We'll WAIT / a few more MIN-utes / for EV-ery-one to JOIN.",
+          "slowIpa": "/wil ˈweɪt ə ˈfju ˈmɔr ˈmɪnɪts fɔr ˈɛvriˌwʌn tu ˈdʒɔɪn/",
+          "fastIpa": "/wəl ˈweɪɾə ˈfju mɔr ˈmɪnɪts fər ˈɛvriwʌn tə ˈdʒɔɪn/",
+          "carefulSpeakerGuide": "we'll WAIT a few more MIN-utes / for EV-ery-one to JOIN",
           "fastSpeechFeatures": [
-            "'We'll' shrinks to /wəl/; 'for' weakens to /fɚ/.",
-            "'Minutes' keeps a crisp /ts/ ending; 'to join' reduces 'to' to /tə/."
+            "\"wait a\": the /t/ flaps between vowels, [ˈweɪɾə].",
+            "\"We'll\": reduced to [wəl] or [wɪl].",
+            "\"for\" and \"to\": both weaken, [fər] and [tə]."
           ],
-          "intonationAndChunking": "We'll wait a few more minutes / for everyone to join. ↘ — level, patient tone; the fall at the end closes the announcement.",
-          "keyDifference": "Careful speech pronounces 'we will' and 'for' in full; fluent speech reduces both and keeps stress on WAIT, MINUTES, and JOIN."
+          "intonationAndChunking": "We'll WAIT a few more MINutes / for EVeryone to JOIN ↘ — two groups; the final fall on \"join\" closes the announcement.",
+          "keyDifference": "Careful speech releases the /t/ in \"wait\" and keeps full \"for\" and \"to\"; fluent speech flaps it into \"way-da\" and reduces the small words."
         },
         "grammar": {
-          "structure": "Main clause 'We'll wait a few more minutes' (subject + will-future + verb + duration phrase) followed by a purpose adjunct 'for everyone to join', a for-to infinitive clause naming whose arrival the wait is for.",
+          "structure": "Main clause: subject \"We\" + future \"'ll wait\" + duration \"a few more minutes\" + for-infinitive clause \"for everyone to join\".",
           "points": [
             {
-              "label": "Will-future of polite intent",
+              "label": "Will for an on-the-spot decision",
               "excerpt": "We'll wait",
-              "explanation": "'Will' here announces a decision made for the group's benefit, softer than 'We wait' or 'We are waiting'; it is the host's standard framing."
+              "explanation": "\"Will\" announces a decision made now; \"We're going to wait\" would suggest a prior plan."
             },
             {
-              "label": "For-to infinitive",
+              "label": "For + noun + to-infinitive",
               "excerpt": "for everyone to join",
-              "explanation": "The pattern 'for + person + to-infinitive' expresses purpose with its own subject: the waiting is for the purpose of everyone joining. Dropping 'for' would change the grammar entirely."
+              "explanation": "\"Wait for X to do Y\" gives the infinitive its own subject (\"everyone\"); without \"for\", \"wait everyone to join\" is ungrammatical."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a woman hosting a video call from a conference room, glancing at the clock on her laptop screen while a few participant tiles are still empty, patient expression, bright office, medium shot, natural light, no text, no logos, no watermark.",
-        "naturalSpeechIpa": "/wəl weɪt ə fju mɔɹ ˈmɪnəts fɚ ˈɛvɹiwʌn tə dʒɔɪn/"
+        "imagePrompt": "Photorealistic 16:9 medium shot of a businesswoman at a desk glancing at her watch while a laptop shows a video call with several participants and a few empty placeholder tiles, modern home office, soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wəl ˈweɪɾə ˈfju mɔr ˈmɪnɪts fər ˈɛvriwʌn tə ˈdʒɔɪn/"
       }
     },
     {
       "id": "03",
       "text": "Just hold on a second.",
       "speaker": "Sara",
-      "ipa": "/dʒəs hoʊld ɑn ə ˈsɛkənd/",
+      "ipa": "/dʒəs ˈhoʊl ˈdɑnə ˈsɛkənd/",
       "image": "rednote/ning-001/03.webp",
       "sourcePanels": [
         9
@@ -186,310 +183,318 @@
       "analysis": {
         "translation": "稍等一下。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Hold on a second' is the everyday American way to ask for a brief pause, on calls and in person. 'Just' softens it so it does not sound like an order. Note the idiom uses 'a second' even when the pause lasts longer; 'Hold on a moment' is the slightly more formal twin.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere for asking people to wait briefly.",
           "evidence": [
-            "'Hold on' is the default US phrasal verb for a short wait, from phone calls ('Hold on, let me check') to live meetings.",
-            "Americans say 'a second' or 'a sec' hyperbolically; nobody means exactly one second."
+            "\"hold on\" is the everyday phrasal verb for \"wait\"; \"Just\" softens the request.",
+            "\"a second\" is a casual, not literal, measure of time; Americans also say \"a sec\"."
           ]
         },
         "terms": [
           {
             "term": "hold on",
-            "chinese": "稍等；别挂断",
-            "ipa": "/hoʊld ɑn/",
-            "originalMeaning": "Originally to grip something tightly and not let go; on the telephone it came to mean 'stay on the line', and from there, 'wait a moment' in any setting.",
+            "chinese": "等一下；稍等",
+            "ipa": "/ˈhoʊld ˈɑn/",
+            "originalMeaning": "To wait briefly, especially while something is being done; literally to keep gripping something. Here the host asks attendees to wait.",
             "synonyms": [
               "hang on",
-              "wait a second",
-              "give me a second"
+              "wait",
+              "give me a sec"
             ],
             "antonyms": [
               "go ahead",
               "carry on"
             ],
             "examples": [
-              "Hold on — let me pull up that file.",
-              "Can you hold on while I check with my manager?"
+              "Hold on, I think I left my keys inside.",
+              "Can you hold on while I find the file?"
             ],
-            "historicalEvolution": "The physical 'grip firmly' sense is Old English in origin; the telephone era added 'don't hang up', which generalized into the all-purpose brief-wait formula."
+            "historicalEvolution": "Originally \"keep holding, persist\"; the sense \"wait\" became common with telephone use in the early 20th century."
           },
           {
-            "term": "just",
-            "chinese": "就；只是（缓和语气）",
-            "ipa": "/dʒʌst/",
-            "originalMeaning": "Here 'just' is a softener, not a time word: it shrinks the request ('only this small thing') so an imperative sounds considerate rather than bossy.",
+            "term": "a second",
+            "chinese": "一会儿；一下",
+            "ipa": "/ə ˈsɛkənd/",
+            "originalMeaning": "A very short, unspecified amount of time, not literally one second. Here it means the delay will be brief.",
             "synonyms": [
-              "only",
-              "simply"
+              "a sec",
+              "a moment",
+              "a minute"
             ],
             "antonyms": [
-              "absolutely (intensifier)"
+              "ages",
+              "forever"
             ],
             "examples": [
-              "Just give me a minute to finish this email.",
-              "Just hold the door for a second."
+              "Give me a second to find my glasses.",
+              "I'll be with you in a second."
             ],
-            "historicalEvolution": "From Latin 'justus' (right, fair) via French; the minimizing, politeness use ('just a moment') is a later pragmatic development of 'exactly/only'."
+            "historicalEvolution": "\"Second\" for the unit of time comes from Medieval Latin secunda minuta \"second (division of a) minute\"; the loose sense \"brief moment\" is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/dʒʌst hoʊld ɑn ə ˈsɛkənd/",
-          "fastIpa": "/dʒəs hoʊld ɑn ə ˈsɛkənd/",
-          "carefulSpeakerGuide": "Just HOLD ON / a SEC-ond.",
+          "slowIpa": "/ˈdʒʌst ˈhoʊld ˈɑn ə ˈsɛkənd/",
+          "fastIpa": "/dʒəs ˈhoʊl ˈdɑnə ˈsɛkənd/",
+          "carefulSpeakerGuide": "just HOLD ON / a SEC-ond",
           "fastSpeechFeatures": [
-            "'Just' loses its final /t/ before the consonant: /dʒəs/.",
-            "'Hold on' links the /d/ into 'on', sounding like 'hol-DON'."
+            "\"Just hold\": the /t/ of \"just\" drops before /h/, [dʒəs].",
+            "\"hold on a\": the /d/ links into \"on\" and \"on\" links into \"a\", [hoʊl ˈdɑnə].",
+            "\"second\": the final /d/ is often unreleased."
           ],
-          "intonationAndChunking": "Just hold on / a second. ↘ — quick, light fall; the tone says 'brief pause', not 'stop everything'.",
-          "keyDifference": "Careful speech keeps the /t/ in 'just'; natural speech drops it and leans on HOLD ON as one rhythm unit."
+          "intonationAndChunking": "Just hold ON a second ↘ — one group with stress on the particle \"on\"; a soft fall keeps it polite.",
+          "keyDifference": "Careful speech separates every word; fluent speech runs it together as \"jus' hol-DON-a sec\"."
         },
         "grammar": {
-          "structure": "An imperative with the subject 'you' omitted: the softener 'Just' + the phrasal verb 'hold on' + the duration phrase 'a second'.",
+          "structure": "Imperative clause: softener \"Just\" + phrasal verb \"hold on\" + duration phrase \"a second\".",
           "points": [
             {
-              "label": "Imperative with omitted subject",
+              "label": "Imperative softened by just",
               "excerpt": "Just hold on",
-              "explanation": "English imperatives drop 'you'; adding the softener 'just' keeps the bare command polite in a business setting."
+              "explanation": "\"Just\" makes a command sound minor and polite, as if it costs the listener little."
             },
             {
-              "label": "Idiomatic duration",
-              "excerpt": "a second",
-              "explanation": "'A second' is a fixed hyperbolic unit for a very short wait, parallel to 'a minute' and 'a moment'; it does not promise a literal second."
+              "label": "Intransitive phrasal verb",
+              "excerpt": "hold on",
+              "explanation": "\"Hold on\" takes no object in this sense; stress falls on the particle \"on\"."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a woman at a laptop raising one hand slightly in a 'one moment' gesture during a video call, apologetic smile, bright conference room, medium close-up, natural light, no text, no logos, no watermark.",
-        "naturalSpeechIpa": "/dʒəs hoʊld ɑn ə ˈsɛkənd/"
+        "imagePrompt": "Photorealistic 16:9 medium shot of a businesswoman at a laptop holding up one finger toward the camera with a polite smile while she checks something on a second monitor, modern office with soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dʒəs ˈhoʊl ˈdɑnə ˈsɛkənd/"
       }
     },
     {
       "id": "04",
       "text": "Morning, Sara.",
       "speaker": "同事",
-      "ipa": "/ˈmɔɹnɪŋ ˈsɛɹə/",
+      "ipa": "/ˈmɔrnɪn ˈsɛrə/",
       "image": "rednote/ning-001/04.webp",
       "sourcePanels": [
         13
       ],
       "focus": "Morning",
       "analysis": {
-        "translation": "早上好，萨拉。",
+        "translation": "早，Sara。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — dropping 'Good' and saying just 'Morning' is completely normal between American colleagues who know each other. It is the relaxed, peer-level greeting; the full 'Good morning' is the safer choice with senior people or first meetings.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere as a clipped, friendly greeting among colleagues.",
           "evidence": [
-            "US workplace greetings routinely shorten to 'Morning' between teammates, in hallways and on calls.",
-            "The name is added to aim the greeting at one person on a multi-person call."
+            "\"Morning\" drops \"Good\", a common casual reply to \"Good morning\".",
+            "Adding the person's name makes it warmer and confirms who is addressed."
           ]
         },
         "terms": [
           {
-            "term": "morning",
-            "chinese": "早上好（简略说法）",
-            "ipa": "/ˈmɔɹnɪŋ/",
-            "originalMeaning": "Short for 'Good morning'. The clipped form keeps the friendliness but drops the formality — a small register signal that the speakers are on familiar terms.",
+            "term": "Morning",
+            "chinese": "早",
+            "ipa": "/ˈmɔrnɪŋ/",
+            "originalMeaning": "A clipped form of \"Good morning\", used as a casual greeting. Here a colleague greets the host.",
             "synonyms": [
-              "good morning",
-              "hey (even more casual)"
+              "Good morning",
+              "Hey",
+              "Hi"
             ],
             "antonyms": [
-              "good night (leave-taking)"
+              "Night",
+              "Evening"
             ],
             "examples": [
-              "Morning, Mike — did you see the update?",
-              "Morning! Ready for the standup?"
+              "\"Morning!\" he called as he walked into the kitchen.",
+              "Morning, guys, coffee's ready."
             ],
-            "historicalEvolution": "'Morning' as a standalone greeting grew out of the older full salutation as workplace speech became less formal through the 20th century."
+            "historicalEvolution": "Clipped from \"good morning\"; the short greeting is recorded since at least the 19th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈmɔɹnɪŋ ˈsɛɹə/",
-          "fastIpa": "/ˈmɔɹnɪŋ ˈsɛɹə/",
-          "carefulSpeakerGuide": "MORN-ing, / SA-ra.",
+          "slowIpa": "/ˈmɔrnɪŋ ˈsɛrə/",
+          "fastIpa": "/ˈmɔrnɪn ˈsɛrə/",
+          "carefulSpeakerGuide": "MOR-ning, / SAR-a",
           "fastSpeechFeatures": [
-            "The greeting and the name run together with no pause beyond the comma beat.",
-            "Rhotic /ɹ/ is clear in both 'morning' and 'Sara' in General American."
+            "\"Morning\": in casual speech the ending can be [ɪn] instead of [ɪŋ].",
+            "\"Sara\": most Americans say [ˈsɛrə], rhyming with \"Clara\" in many accents."
           ],
-          "intonationAndChunking": "Morning, Sara. ↘ — a short friendly fall; adding the name makes it personal rather than broadcast.",
-          "keyDifference": "Little changes between careful and fluent delivery here; the friendliness is carried by tone, not reduction."
+          "intonationAndChunking": "MORning, / SAra ↘ — a friendly fall, often on a slightly sung pitch.",
+          "keyDifference": "Careful speech keeps [ɪŋ]; casual speech may shift to [ɪn] (\"mornin'\")."
         },
         "grammar": {
-          "structure": "An elliptical greeting: 'Morning' (short for the salutation 'Good morning') plus the vocative 'Sara'. No clause is present because the formula itself does the work.",
+          "structure": "Clipped greeting \"Morning\" + vocative \"Sara\".",
           "points": [
             {
-              "label": "Vocative name",
-              "excerpt": "Morning, Sara",
-              "explanation": "On a group call, attaching the name targets the greeting and doubles as a soft roll call: it tells Sara she has been noticed arriving."
+              "label": "Clipping",
+              "excerpt": "Morning",
+              "explanation": "\"Good\" is dropped from \"Good morning\", making the greeting quicker and more casual."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a professional woman appearing in a video-call window in front of a home bookshelf, greeting a colleague with a small wave and smile, warm indoor light, medium close-up, no text, no logos, no watermark.",
-        "naturalSpeechIpa": "/ˈmɔɹnɪŋ ˈsɛɹə/"
+        "imagePrompt": "Photorealistic 16:9 close-up of a smiling male colleague in a casual shirt waving at his webcam from a bright home office, coffee mug beside his laptop, soft morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmɔrnɪn ˈsɛrə/"
       }
     },
     {
       "id": "05",
       "text": "Tom's still not in yet?",
       "speaker": "同事",
-      "ipa": "/tɑmz stɪl nɑt ɪn jɛt/",
+      "ipa": "/ˈtɑmz ˈstɪl ˈnɑɾ ɪn ˈjɛt/",
       "image": "rednote/ning-001/05.webp",
       "sourcePanels": [
         15
       ],
       "focus": "not in yet",
       "analysis": {
-        "translation": "汤姆还没进来吗？",
+        "translation": "Tom还没进来吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is natural American call language. On video calls a participant who has joined is 'in' ('He's in the meeting'), so 'not in yet' is the idiomatic way to say someone has not joined. The statement word order with rising intonation turns it into a checking question, very common in speech.",
+          "status": "shared",
+          "explanation": "Yes — natural casual speech, though \"still\" and \"yet\" overlap; tighter versions are \"Tom's still not on?\" or \"Tom's not in yet?\"",
           "evidence": [
-            "'In' for joined/present is standard platform English: 'You're in', 'Tom's not in yet', 'Let him in' (from the waiting room).",
-            "'Still' plus 'yet' in a question conveys mild surprise that an expected arrival has not happened."
+            "A declarative question (statement word order with rising intonation) is very common in American conversation.",
+            "\"still not … yet\" is redundant but heard in relaxed native speech; an editor would keep one.",
+            "\"in\" means \"in the meeting\"; for a call Americans also say \"on\" (\"Is Tom on yet?\")."
           ]
         },
         "terms": [
           {
             "term": "not in yet",
-            "chinese": "还没进来；还没到",
-            "ipa": "/nɑt ɪn jɛt/",
-            "originalMeaning": "Not yet present inside the (virtual) room. 'In' treats the call as a place you enter; 'yet' looks forward to an arrival that is still expected.",
+            "chinese": "还没进来",
+            "ipa": "/ˈnɑt ˈɪn ˈjɛt/",
+            "originalMeaning": "Has not arrived or joined so far; \"in\" means inside the meeting, office, or call. Here it asks whether Tom has joined.",
             "synonyms": [
               "not here yet",
-              "hasn't joined yet",
-              "still missing"
+              "not on yet",
+              "hasn't joined"
             ],
             "antonyms": [
               "already in",
-              "here already"
+              "here"
             ],
             "examples": [
-              "The client is not in yet — let's wait.",
-              "Is legal in yet? We need them for this part."
+              "The boss isn't in yet, so you can leave it on her desk.",
+              "My paycheck's not in yet."
             ],
-            "historicalEvolution": "'Yet' (Old English 'giet') has long paired with negatives for expected events; the 'in' of meeting presence was cemented by conference-call and video-platform usage."
+            "historicalEvolution": "\"Yet\" from Old English gīet; \"be in\" meaning \"be present at work or home\" is long established in colloquial English."
           },
           {
             "term": "still",
             "chinese": "仍然；还",
-            "ipa": "/stɪl/",
-            "originalMeaning": "Continuing up to now. Before a negative it adds a note of expectation or impatience: the situation (Tom absent) has lasted longer than expected.",
+            "ipa": "/ˈstɪl/",
+            "originalMeaning": "Continuing up to now; with a negative, it signals mild surprise that something has not changed. Here it expresses that Tom is unexpectedly absent.",
             "synonyms": [
               "even now",
-              "as of now"
+              "so far"
             ],
             "antonyms": [
-              "already (in positive answers)"
+              "no longer",
+              "anymore"
             ],
             "examples": [
-              "The report still isn't ready.",
-              "Are you still on mute?"
+              "It's noon and he's still asleep.",
+              "I still haven't heard back from them."
             ],
-            "historicalEvolution": "From Old English 'stille' (motionless); the temporal 'up to now' sense developed from the idea of a state not moving or changing."
+            "historicalEvolution": "From Old English stille \"motionless\"; the adverb sense \"even now, continuing\" developed by the 16th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/tɑmz stɪl nɑt ɪn jɛt/",
-          "fastIpa": "/tɑmz stɪl nɑt ɪn jɛt/",
-          "carefulSpeakerGuide": "Tom's STILL / not IN yet?",
+          "slowIpa": "/ˈtɑmz ˈstɪl ˈnɑt ˈɪn ˈjɛt/",
+          "fastIpa": "/ˈtɑmz ˈstɪl ˈnɑɾ ɪn ˈjɛt/",
+          "carefulSpeakerGuide": "TOM'S still NOT in YET",
           "fastSpeechFeatures": [
-            "'Tom's' is the contracted 'is' /tɑmz/, not the possessive.",
-            "Stress falls on STILL and IN, the two words carrying the surprise."
+            "\"not in\": the /t/ flaps before the vowel, [ˈnɑɾɪn].",
+            "\"Tom's\": the contracted \"is\" is a simple [z].",
+            "\"yet\": the final /t/ is often unreleased."
           ],
-          "intonationAndChunking": "Tom's still not in yet? ↗ — rising end marks it as a genuine check, inviting confirmation.",
-          "keyDifference": "The careful and fast forms are nearly identical; what changes is the rise — a flat ending would sound like a complaint, the rise makes it a question."
+          "intonationAndChunking": "Tom's STILL not in YET? ↗ — statement order with a rise at the end marks it as a question; stress on \"still\" shows surprise.",
+          "keyDifference": "Careful speech releases the /t/ in \"not\"; fluent speech flaps it so \"not in\" sounds like \"nah-din\"."
         },
         "grammar": {
-          "structure": "A declarative clause ('Tom's still not in yet') used as a question purely through rising intonation; subject 'Tom', contracted copula ''s', adverb 'still', negated predicate 'not in', and the time adverb 'yet'.",
+          "structure": "Declarative question: subject \"Tom\" + contracted \"'s\" (is) + adverb \"still\" + negation \"not\" + complement \"in\" + adverb \"yet\".",
           "points": [
             {
               "label": "Declarative question",
               "excerpt": "Tom's still not in yet?",
-              "explanation": "Spoken American English often skips inversion ('Is Tom still not in yet?') and lets intonation ask the question; it sounds more conversational and less formal."
+              "explanation": "Statement word order with rising intonation asks for confirmation; \"Isn't Tom in yet?\" is the inverted equivalent."
             },
             {
-              "label": "Yet in questions",
-              "excerpt": "not in yet",
-              "explanation": "'Yet' belongs in negatives and questions about expected events ('Has he joined yet?'); '*already' would be wrong here."
+              "label": "Still before not",
+              "excerpt": "still not",
+              "explanation": "\"Still\" goes before \"not\" to show a continuing negative situation (\"still not here\"); \"not still\" would mean something different."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a laptop screen during a video call: one participant visible, the neighboring participant tile still an empty silhouette, the visible woman looking puzzled, office setting, natural light, no readable text, no logos, no watermark.",
-        "naturalSpeechIpa": "/tɑmz stɪl nɑt ɪn jɛt/"
+        "imagePrompt": "Photorealistic 16:9 close-up of a male colleague leaning toward his webcam with raised eyebrows, scanning a video-call grid that shows one empty dark tile, bright home office with daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtɑmz ˈstɪl ˈnɑɾ ɪn ˈjɛt/"
       }
     },
     {
       "id": "06",
       "text": "He's on his way.",
       "speaker": "Sara",
-      "ipa": "/hiz ɑn ɪz weɪ/",
+      "ipa": "/hiz ˈɑn ɪz ˈweɪ/",
       "image": "rednote/ning-001/06.webp",
       "sourcePanels": [
         19
       ],
       "focus": "on his way",
       "analysis": {
-        "translation": "他已经在路上了。",
+        "translation": "他在路上了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'He's on his way' is the standard American reassurance that someone is coming and will arrive shortly. For a video call it is used loosely: he is in the process of joining, even if no physical travel is involved.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere for saying someone is coming soon.",
           "evidence": [
-            "'On my/his/the way' is the fixed phrase for 'in transit, coming soon' in US English.",
-            "Hosts use it on calls to mean 'he's joining shortly' — nobody pictures Tom in a car."
+            "\"on his way\" is the standard idiom for \"coming, en route\".",
+            "Used figuratively for an online meeting, it simply means \"about to join\"."
           ]
         },
         "terms": [
           {
-            "term": "on his way",
-            "chinese": "在来的路上；马上就到",
-            "ipa": "/ɑn hɪz weɪ/",
-            "originalMeaning": "In the middle of the journey toward the destination. Metaphorically extended to anything in progress toward arrival — a person joining a call, a package, a reply.",
+            "term": "on one's way",
+            "chinese": "在路上；马上就到",
+            "ipa": "/ˈɑn wʌnz ˈweɪ/",
+            "originalMeaning": "Traveling toward a place, or about to arrive or join. Here Tom is about to enter the call.",
             "synonyms": [
               "coming",
-              "almost here",
-              "in transit"
+              "en route",
+              "almost here"
             ],
             "antonyms": [
               "not coming",
-              "still at home"
+              "running behind"
             ],
             "examples": [
-              "The engineer is on his way to fix it.",
-              "Your package is on its way."
+              "I'm on my way, I'll be there in ten.",
+              "The plumber said he's on his way."
             ],
-            "historicalEvolution": "'Way' is the old word for a road or journey (Old English 'weg'); 'on one's way' has meant 'mid-journey' for centuries and now covers virtual arrivals too."
+            "historicalEvolution": "From \"way\" in the sense \"road, journey\" (Old English weg); \"on one's way\" has been idiomatic since Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/hiz ɑn hɪz weɪ/",
-          "fastIpa": "/hiz ɑn ɪz weɪ/",
-          "carefulSpeakerGuide": "He's ON his WAY.",
+          "slowIpa": "/hiz ˈɑn hɪz ˈweɪ/",
+          "fastIpa": "/hiz ˈɑn ɪz ˈweɪ/",
+          "carefulSpeakerGuide": "he's ON his WAY",
           "fastSpeechFeatures": [
-            "The second 'his' reduces to /ɪz/ once the referent is clear.",
-            "Stress lands on WAY, the word that carries 'almost here'."
+            "\"his\": the /h/ drops in an unstressed pronoun, [ɪz].",
+            "\"on his\": links into [ˈɑnɪz]."
           ],
-          "intonationAndChunking": "He's on his way. ↘ — a calm, reassuring fall; it closes the topic of Tom's absence.",
-          "keyDifference": "Careful delivery keeps both 'his' forms full; fluent delivery lightens the second one and stresses WAY."
+          "intonationAndChunking": "He's on his WAY ↘ — a single reassuring fall on \"way\".",
+          "keyDifference": "Careful speech keeps the /h/ in \"his\"; fluent speech drops it so \"on his\" becomes [ɑnɪz]."
         },
         "grammar": {
-          "structure": "Subject 'He' + contracted 'is' + the prepositional predicate 'on his way', where the possessive 'his' matches the subject.",
+          "structure": "Main clause: subject \"He\" + contracted \"'s\" (is) + prepositional phrase \"on his way\".",
           "points": [
             {
-              "label": "Possessive agreement in the idiom",
+              "label": "Fixed expression with a possessive",
               "excerpt": "on his way",
-              "explanation": "The idiom takes the traveler's possessive: 'I'm on my way', 'she's on her way', 'they're on their way'. '*On the way' alone describes things, not this personal reassurance."
+              "explanation": "The possessive changes with the subject (\"I'm on my way\", \"They're on their way\"); \"on the way\" is also used but less personal."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a woman hosting a video call, speaking reassuringly toward her laptop while an empty participant tile waits on screen, bright conference room, over-the-shoulder shot, natural light, no text, no logos, no watermark.",
-        "naturalSpeechIpa": "/hiz ɑn ɪz weɪ/"
+        "imagePrompt": "Photorealistic 16:9 medium shot of a businesswoman at a desk glancing at a phone with a reassuring smile while her laptop shows a video meeting in progress, soft daylight in a modern office. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hiz ˈɑn ɪz ˈweɪ/"
       }
     },
     {
       "id": "07",
       "text": "Let me check the participant list.",
       "speaker": "Sara",
-      "ipa": "/lɛmi tʃɛk ðə pɑɹˈtɪsəpənt lɪst/",
+      "ipa": "/ˈlɛm mi ˈtʃɛk ðə pɑrˈtɪsəpən ˈlɪst/",
       "image": "rednote/ning-001/07.webp",
       "sourcePanels": [
         21
@@ -498,81 +503,84 @@
       "analysis": {
         "translation": "我看一下参会名单。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Let me check...' is the standard American way to narrate a quick action you are about to take so the call does not go silent, and 'participant list' is the actual name of the panel in Zoom/Teams-style interfaces.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere for a host checking who has joined a call.",
           "evidence": [
-            "'Let me + verb' announces an immediate action and keeps the floor politely ('Let me check', 'Let me share my screen').",
-            "'Participant list' is the platforms' own term; 'attendance list' would sound like a classroom."
+            "\"Let me\" announces an action the speaker is about to take.",
+            "\"participant list\" is the standard term in Zoom and Teams; casually a host might say \"Let me see who's on\"."
           ]
         },
         "terms": [
           {
             "term": "let me",
-            "chinese": "让我（来）……",
-            "ipa": "/lɛt mi/",
-            "originalMeaning": "Literally 'allow me', but functionally a polite self-announcement: the speaker tells the group what she is doing right now, filling the silence while she clicks.",
+            "chinese": "让我……；我来……",
+            "ipa": "/ˈlɛt mi/",
+            "originalMeaning": "Used to announce or offer to do something yourself right now. Here the host narrates her next step.",
             "synonyms": [
               "I'll just",
-              "give me a second to"
+              "I'm going to",
+              "allow me to"
             ],
-            "antonyms": [
-              "you check (assigning the task)"
-            ],
+            "antonyms": [],
             "examples": [
-              "Let me check my calendar.",
-              "Let me see if she's online."
+              "Let me check my calendar and get back to you.",
+              "Let me grab that for you."
             ],
-            "historicalEvolution": "'Let' (Old English 'laetan', to allow) grammaticalized into this discourse use; narrating your own clicks became a video-call etiquette staple."
+            "historicalEvolution": "\"Let\" comes from Old English lǣtan \"to allow\"; \"let me\" as a self-announcing formula is long established."
           },
           {
             "term": "participant list",
-            "chinese": "参会者名单",
-            "ipa": "/pɑɹˈtɪsəpənt lɪst/",
-            "originalMeaning": "The roster panel in a meeting app showing everyone currently in the call (and who is missing). Hosts check it to confirm attendance before starting.",
+            "chinese": "参会人员名单",
+            "ipa": "/pɑrˈtɪsəpənt ˌlɪst/",
+            "originalMeaning": "The list of people taking part in an event, especially the live list of attendees in a video call. Here the host checks who has joined.",
             "synonyms": [
               "attendee list",
-              "roster"
+              "roster",
+              "who's on"
             ],
-            "antonyms": [
-              "waiting room (those not yet admitted)"
-            ],
+            "antonyms": [],
             "examples": [
               "Check the participant list to see if the client joined.",
-              "Her name isn't on the participant list yet."
+              "The participant list only shows first names."
             ],
-            "historicalEvolution": "'Participant' (Latin 'participans', taking part) became the default UI noun for meeting members with the rise of conferencing software."
+            "historicalEvolution": "\"Participant\" from Latin participare \"to share in\"; the compound became an everyday term with video-conferencing software."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/lɛt mi tʃɛk ðə pɑɹˈtɪsəpənt lɪst/",
-          "fastIpa": "/lɛmi tʃɛk ðə pɑɹˈtɪsəpənt lɪst/",
-          "carefulSpeakerGuide": "LET me CHECK / the par-TI-ci-pant LIST.",
+          "slowIpa": "/ˈlɛt mi ˈtʃɛk ðə pɑrˈtɪsəpənt ˈlɪst/",
+          "fastIpa": "/ˈlɛm mi ˈtʃɛk ðə pɑrˈtɪsəpən ˈlɪst/",
+          "carefulSpeakerGuide": "let me CHECK / the par-TIC-i-pant LIST",
           "fastSpeechFeatures": [
-            "'Let me' fuses to /lɛmi/ ('lemme') in fluent speech.",
-            "The four-syllable 'participant' keeps stress on the second syllable: par-TI-cipant."
+            "\"Let me\": the /t/ assimilates to /m/ or becomes a glottal stop, [ˈlɛm mi] or [ˈlɛʔmi].",
+            "\"participant list\": the /t/ of \"participant\" drops before /l/, [pɑrˈtɪsəpən ˈlɪst]."
           ],
-          "intonationAndChunking": "Let me check / the participant list. ↘ — matter-of-fact fall; a working-aloud aside, not a question.",
-          "keyDifference": "Careful speech separates 'let me'; fluent speech compresses it to 'lemme' and moves on quickly to the action word CHECK."
+          "intonationAndChunking": "Let me CHECK / the parTICipant LIST ↘ — the main fall on \"list\" closes the statement.",
+          "keyDifference": "Careful speech says \"let me\" with a clear /t/; fluent speech makes it \"lemme\" and drops the /t/ in \"participant\"."
         },
         "grammar": {
-          "structure": "'Let' + object 'me' + bare infinitive 'check' + the object noun phrase 'the participant list' — the let-imperative construction used as a first-person announcement.",
+          "structure": "Imperative \"Let\" + object \"me\" + bare infinitive \"check\" + object \"the participant list\".",
           "points": [
             {
-              "label": "Let me + bare infinitive",
+              "label": "Let + object + bare infinitive",
               "excerpt": "Let me check",
-              "explanation": "After 'let me', the verb takes no 'to': 'Let me check', never '*Let me to check'. The construction signals an action beginning this second."
+              "explanation": "\"Let\" is followed by a pronoun and a base verb with no \"to\"; \"Let me to check\" is a common error."
+            },
+            {
+              "label": "Noun + noun compound",
+              "excerpt": "participant list",
+              "explanation": "The first noun works like an adjective (a list of participants); it stays singular, not \"participants list\"."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo over a woman's shoulder as she looks at a laptop video-call screen and moves her hand to open the attendee panel, conference table, natural light, medium shot, no readable text, no logos, no watermark.",
-        "naturalSpeechIpa": "/lɛmi tʃɛk ðə pɑɹˈtɪsəpənt lɪst/"
+        "imagePrompt": "Photorealistic 16:9 over-the-shoulder shot of a businesswoman scrolling with a mouse through a sidebar of names beside a video-call grid on her monitor, modern office, soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlɛm mi ˈtʃɛk ðə pɑrˈtɪsəpən ˈlɪst/"
       }
     },
     {
       "id": "08",
       "text": "All right, looks like everyone's here.",
       "speaker": "Sara",
-      "ipa": "/ɔl ˈɹaɪt lʊks laɪk ˈɛvɹiwʌnz hɪɹ/",
+      "ipa": "/ɔˈraɪʔ ˈlʊks laɪk ˈɛvriwʌnz ˈhɪr/",
       "image": "rednote/ning-001/08.webp",
       "sourcePanels": [
         33
@@ -581,88 +589,86 @@
       "analysis": {
         "translation": "好了，看来人都到齐了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'All right' to open, then 'looks like everyone's here' is precisely how an American host confirms a full house and pivots to starting. The original caption spelled 'alright'; in edited American business writing 'all right' is the standard two-word form, while 'alright' remains common in informal text.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; dropping \"It\" before \"looks like\" is typical of casual American speech.",
           "evidence": [
-            "'Looks like...' is the everyday US way to report what the evidence in front of you shows.",
-            "'Everyone's here' after checking the participant list is the conventional start signal on American calls."
+            "\"All right\" is a discourse marker that signals a transition to the next stage.",
+            "\"looks like\" with the subject \"it\" left out is everyday conversational ellipsis.",
+            "\"looks like + clause\" is informal; \"It looks as if\" would sound formal here."
           ]
         },
         "terms": [
           {
-            "term": "looks like",
-            "chinese": "看来；好像",
-            "ipa": "/lʊks laɪk/",
-            "originalMeaning": "It appears, judging by what I can see. The host is reading the participant list, so the phrase reports a visual check rather than a guess.",
-            "synonyms": [
-              "it seems",
-              "apparently",
-              "it appears"
-            ],
-            "antonyms": [
-              "it definitely isn't (certainty the other way)"
-            ],
-            "examples": [
-              "Looks like we're all set.",
-              "Looks like the file didn't upload."
-            ],
-            "historicalEvolution": "'Look' extended from physical sight to inference ('it looks like rain'); the 'looks like + clause' pattern is the modern conversational default."
-          },
-          {
             "term": "all right",
-            "chinese": "好（语气词，收束/开启话题）",
-            "ipa": "/ɔl ɹaɪt/",
-            "originalMeaning": "As a discourse marker it means 'okay, moving on' — the host closes the waiting phase and opens the meeting. It is not commenting on correctness.",
+            "chinese": "好了；那好",
+            "ipa": "/ɔl ˈraɪt/",
+            "originalMeaning": "As a discourse marker, it signals moving on to the next thing; as an adjective, it means \"acceptable\". Here it marks the shift from waiting to starting.",
             "synonyms": [
               "okay",
-              "great",
+              "alright",
               "so"
             ],
-            "antonyms": [
-              "hold on (continuing to wait)"
-            ],
+            "antonyms": [],
             "examples": [
-              "All right, let's begin.",
-              "All right, next item."
+              "All right, let's order.",
+              "All right, everybody, phones away."
             ],
-            "historicalEvolution": "From the literal 'everything is right/satisfactory'; the topic-shifting use grew as a conversational management tool, and the one-word spelling 'alright' is still resisted in formal US editing."
+            "historicalEvolution": "From Old English eall + riht; the transition-marker use is colloquial and common since the 19th century; \"alright\" is a common but less formal spelling."
+          },
+          {
+            "term": "looks like",
+            "chinese": "看起来；看样子",
+            "ipa": "/ˈlʊks ˌlaɪk/",
+            "originalMeaning": "An informal way to say something appears to be true, followed by a full clause. Here the host concludes that everyone has joined.",
+            "synonyms": [
+              "seems like",
+              "it appears",
+              "I guess"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Looks like it's going to rain.",
+              "Looks like we're the first ones here."
+            ],
+            "historicalEvolution": "\"Like\" as a conjunction after \"look\" and \"seem\" is attested from the 19th century and is especially common in American English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɔl ɹaɪt lʊks laɪk ˈɛvɹiˌwʌnz hɪɹ/",
-          "fastIpa": "/ɔl ˈɹaɪt lʊks laɪk ˈɛvɹiwʌnz hɪɹ/",
-          "carefulSpeakerGuide": "All RIGHT, / LOOKS like EV-ery-one's HERE.",
+          "slowIpa": "/ɔl ˈraɪt ˈlʊks laɪk ˈɛvriˌwʌnz ˈhɪr/",
+          "fastIpa": "/ɔˈraɪʔ ˈlʊks laɪk ˈɛvriwʌnz ˈhɪr/",
+          "carefulSpeakerGuide": "all RIGHT, / LOOKS like / EV-ery-one's HERE",
           "fastSpeechFeatures": [
-            "'Everyone's' contracts to /ˈɛvɹiwʌnz/ with the same compression as 'everyone'.",
-            "'All right' often surfaces as a quick /ɔˈɹaɪt/ when used as a discourse marker."
+            "\"All right\": often [ɔˈraɪʔ], with the /l/ weakened and a glottal stop at the end.",
+            "\"everyone's\": three syllables [ˈɛvriwʌnz], with \"is\" contracted to [z].",
+            "\"here\": rhotic [hɪr]."
           ],
-          "intonationAndChunking": "All right, / looks like everyone's here. ↘ — the fall on HERE confirms completion and readies the group to start.",
-          "keyDifference": "Careful delivery separates each word; fluent delivery compresses 'everyone's' and treats 'all right' as a single upbeat opener."
+          "intonationAndChunking": "All RIGHT, ↘ / looks like EVeryone's HERE ↘ — the first group closes the waiting phase; the second falls on \"here\".",
+          "keyDifference": "Careful speech separates \"all right\" and \"everyone is\"; fluent speech says \"aw-RIGH'\" and \"everyone's\"."
         },
         "grammar": {
-          "structure": "Discourse marker 'All right' + an impersonal observation clause: 'looks like' (third-person 'looks' with an understood dummy 'it') governing the clause 'everyone's here'.",
+          "structure": "Discourse marker \"All right,\" + clause with ellipted subject \"(It) looks like\" + content clause \"everyone's here\".",
           "points": [
             {
-              "label": "Looks like + clause",
-              "excerpt": "looks like everyone's here",
-              "explanation": "'Looks like' takes a full clause with no 'that' needed ('Looks like (that) everyone's here'). The missing subject 'it' is standard in this conversational frame."
+              "label": "Ellipsis of the subject",
+              "excerpt": "looks like",
+              "explanation": "The dummy subject \"It\" is dropped, which is normal in relaxed speech; in writing, \"It looks like\" is more complete."
             },
             {
-              "label": "Contracted copula",
-              "excerpt": "everyone's here",
-              "explanation": "'Everyone's' = 'everyone is'; indefinite pronouns take singular verbs in American English: 'everyone is', never '*everyone are'."
+              "label": "Like as a conjunction",
+              "excerpt": "looks like everyone's here",
+              "explanation": "\"Like\" introduces a full clause; this is standard in informal American English, where formal style uses \"as if\" or \"it appears that\"."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a laptop on a conference table showing a video call with all participant tiles filled and a shared slide open, the host's hands resting by the keyboard, bright office, natural light, no readable text, no logos, no watermark.",
-        "naturalSpeechIpa": "/ɔl ˈɹaɪt lʊks laɪk ˈɛvɹiwʌnz hɪɹ/"
+        "imagePrompt": "Photorealistic 16:9 medium shot of a businesswoman at her desk smiling and sitting up straighter as her laptop shows a complete grid of colleagues on a video call, soft daylight in a modern office. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɔˈraɪʔ ˈlʊks laɪk ˈɛvriwʌnz ˈhɪr/"
       }
     },
     {
       "id": "09",
       "text": "Let's get started.",
       "speaker": "Sara",
-      "ipa": "/lɛts ɡɛt ˈstɑɹɾəd/",
+      "ipa": "/lɛts ɡɛʔ ˈstɑrɾɪd/",
       "image": "rednote/ning-001/09.webp",
       "sourcePanels": [
         37
@@ -671,65 +677,70 @@
       "analysis": {
         "translation": "我们开始吧。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Let's get started' is the default American meeting opener once everyone is present. It is slightly warmer and more energizing than the plainer 'Let's start', which is why hosts prefer it.",
+          "status": "shared",
+          "explanation": "Yes — the standard phrase for opening a meeting everywhere.",
           "evidence": [
-            "US hosts routinely say 'Let's get started' / 'Let's get going' to open meetings and classes.",
-            "'Get started' implies beginning a process with momentum, not just a single first action."
+            "\"get started\" is more conversational than \"begin\" or \"start\", and is the usual choice in meetings.",
+            "\"Let's\" includes the speaker, making it an invitation rather than an order."
           ]
         },
         "terms": [
           {
             "term": "get started",
-            "chinese": "开始（着手进行）",
-            "ipa": "/ɡɛt ˈstɑɹtəd/",
-            "originalMeaning": "To begin working on something, with a sense of settling into the activity. 'Get' adds the inchoative push: moving from not-doing to doing.",
+            "chinese": "开始",
+            "ipa": "/ɡɛt ˈstɑrtɪd/",
+            "originalMeaning": "To begin an activity or task, often after some waiting or preparation. Here the host opens the meeting.",
             "synonyms": [
               "begin",
               "kick off",
-              "get going"
+              "dive in"
             ],
             "antonyms": [
               "wrap up",
               "finish"
             ],
             "examples": [
-              "Let's get started on the report.",
-              "We got started late because of the update."
+              "We should get started before it gets dark.",
+              "Once you get started, the work goes quickly."
             ],
-            "historicalEvolution": "'Start' once meant a sudden jump (Old English 'styrtan'); 'get started' became the ordinary way to launch an activity as 'get' developed its change-of-state uses."
+            "historicalEvolution": "\"Get\" + past participle forms a change-of-state construction; \"get started\" is common from the 19th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/lɛts ɡɛt ˈstɑɹtəd/",
-          "fastIpa": "/lɛts ɡɛt ˈstɑɹɾəd/",
-          "carefulSpeakerGuide": "Let's get START-ed.",
+          "slowIpa": "/ˈlɛts ɡɛt ˈstɑrtɪd/",
+          "fastIpa": "/lɛts ɡɛʔ ˈstɑrɾɪd/",
+          "carefulSpeakerGuide": "let's get STAR-ted",
           "fastSpeechFeatures": [
-            "The /t/ in 'started' flaps to /ɾ/ between vowels: /ˈstɑɹɾəd/.",
-            "'Let's' and 'get' run together without pauses."
+            "\"get started\": the /t/ of \"get\" becomes a glottal stop before /s/, [ɡɛʔ].",
+            "\"started\": the second /t/ is flapped after /r/, [ˈstɑrɾɪd]."
           ],
-          "intonationAndChunking": "Let's get started. ↘ — a brisk, upbeat fall that functions as the meeting's starting gun.",
-          "keyDifference": "Careful delivery gives 'started' a hard /t/; natural American delivery flaps it, and the whole phrase lands as one energetic unit."
+          "intonationAndChunking": "Let's get STARted ↘ — one falling group; a decisive fall signals the meeting has begun.",
+          "keyDifference": "Careful speech has two clear /t/ sounds; fluent American speech glottalizes the first and flaps the second."
         },
         "grammar": {
-          "structure": "'Let's' (let + us) + the bare infinitive phrase 'get started' — the inclusive imperative, where the speaker includes herself in the action.",
+          "structure": "First-person plural imperative \"Let's\" + \"get\" + past participle \"started\".",
           "points": [
             {
-              "label": "Let's = let us",
-              "excerpt": "Let's get started",
-              "explanation": "'Let's' proposes joint action; unlike 'Let me', the host starts together with the group, which is why it opens meetings. The verb after it takes no 'to'."
+              "label": "Let's for a suggestion including the speaker",
+              "excerpt": "Let's",
+              "explanation": "\"Let's\" (let us) invites the group to act together; it sounds collaborative rather than commanding."
+            },
+            {
+              "label": "Get + past participle",
+              "excerpt": "get started",
+              "explanation": "\"Get\" plus a participle describes moving into a new state; it is more conversational than \"start\" alone."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a woman at a conference table straightening up at her laptop with an energetic expression as she opens a meeting, colleagues visible in tiles on screen, bright office, natural light, no text, no logos, no watermark.",
-        "naturalSpeechIpa": "/lɛts ɡɛt ˈstɑɹɾəd/"
+        "imagePrompt": "Photorealistic 16:9 medium shot of a confident businesswoman clasping her hands on her desk and smiling at the webcam as a full video-call grid of colleagues looks attentive on her laptop, bright modern office. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/lɛts ɡɛʔ ˈstɑrɾɪd/"
       }
     },
     {
       "id": "10",
       "text": "Sorry for being late.",
       "speaker": "Tom",
-      "ipa": "/ˈsɑɹi fɚ ˈbiɪŋ leɪt/",
+      "ipa": "/ˈsɑri fər ˈbiɪŋ ˈleɪʔ/",
       "image": "rednote/ning-001/10.webp",
       "sourcePanels": [
         41
@@ -738,489 +749,510 @@
       "analysis": {
         "translation": "抱歉，我来晚了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Sorry for being late' is the standard brief apology for joining a US meeting late: short, takes responsibility, and does not over-explain. 'Sorry I'm late' is equally common; '*I am sorry for my late' is not English.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere, though the most common American version is \"Sorry I'm late.\"",
           "evidence": [
-            "'Sorry for + -ing' is the compact apology frame Americans use for minor faults at work.",
-            "Joining a call a few minutes late calls for exactly one short apology line, then the meeting moves on."
+            "\"Sorry for + -ing\" is a standard apology pattern.",
+            "\"Sorry I'm late\" is shorter and more frequent in speech; \"Sorry for being late\" sounds slightly more deliberate."
           ]
         },
         "terms": [
           {
             "term": "sorry for being late",
-            "chinese": "抱歉来晚了",
-            "ipa": "/ˈsɑɹi fɚ ˈbiɪŋ leɪt/",
-            "originalMeaning": "The frame 'sorry for + gerund' names the offense directly after the apology, keeping it specific and brief — the social formula for minor lateness.",
+            "chinese": "抱歉迟到了",
+            "ipa": "/ˈsɑri fɔr ˈbiɪŋ ˈleɪt/",
+            "originalMeaning": "An apology for arriving after the expected time. Here Tom apologizes as he joins the call.",
             "synonyms": [
               "sorry I'm late",
-              "apologies for the delay"
+              "apologies for the delay",
+              "sorry to keep you waiting"
             ],
             "antonyms": [
-              "right on time (no apology needed)"
+              "right on time"
             ],
             "examples": [
-              "Sorry for being late — the train was delayed.",
-              "Sorry for keeping you waiting."
+              "Sorry for being late, the train was delayed.",
+              "She texted, \"Sorry for being late, parking was a nightmare.\""
             ],
-            "historicalEvolution": "'Sorry' (Old English 'sarig', sore/afflicted) moved from describing pain to performing apologies; the 'sorry for -ing' pattern is the modern compact form."
+            "historicalEvolution": "\"Late\" is from Old English læt \"slow, tardy\"; \"sorry for + -ing\" is a common modern apology pattern."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈsɑɹi fɔɹ ˈbiɪŋ leɪt/",
-          "fastIpa": "/ˈsɑɹi fɚ ˈbiɪŋ leɪt/",
-          "carefulSpeakerGuide": "SOR-ry / for BE-ing LATE.",
+          "slowIpa": "/ˈsɑri fɔr ˈbiɪŋ ˈleɪt/",
+          "fastIpa": "/ˈsɑri fər ˈbiɪŋ ˈleɪʔ/",
+          "carefulSpeakerGuide": "SOR-ry for BE-ing LATE",
           "fastSpeechFeatures": [
-            "'For' reduces to /fɚ/ between the two stressed words.",
-            "'Being late' keeps a clear /ŋ/ and a final released /t/ for sincerity."
+            "\"for\": unstressed, reduced to [fər].",
+            "\"late\": the final /t/ is usually a glottal stop or unreleased, [leɪʔ]."
           ],
-          "intonationAndChunking": "Sorry for being late. ↘ — a subdued fall; too cheerful a tone would undercut the apology.",
-          "keyDifference": "Careful delivery full-forms 'for'; natural delivery reduces it, putting the weight on SORRY and LATE."
+          "intonationAndChunking": "SORry for being LATE ↘ — stress on \"sorry\" and \"late\", with a falling end.",
+          "keyDifference": "Careful speech has full \"for\" and a released /t/; fluent speech reduces \"for\" and swallows the final /t/."
         },
         "grammar": {
-          "structure": "An elliptical apology: '(I'm) sorry for being late' — subject and copula dropped, 'sorry' + preposition 'for' + the gerund clause 'being late'.",
+          "structure": "Ellipted main clause \"(I'm) Sorry\" + prepositional phrase \"for being late\" with a gerund.",
           "points": [
             {
-              "label": "Sorry for + gerund",
-              "excerpt": "Sorry for being late",
-              "explanation": "After 'sorry for', the action is a gerund ('being'), not an infinitive: '*Sorry for to be late' is wrong. The gerund keeps the fault in compact noun form."
+              "label": "Ellipsis of the subject and verb",
+              "excerpt": "Sorry",
+              "explanation": "\"I'm\" is dropped, as is normal in quick apologies."
             },
             {
-              "label": "Dropped subject in formulas",
-              "excerpt": "Sorry for",
-              "explanation": "Speech formulas like '(I'm) sorry...', '(I) thank you...' routinely drop the subject when the speaker is obvious."
+              "label": "Preposition + gerund",
+              "excerpt": "for being late",
+              "explanation": "After a preposition, a verb takes the -ing form; \"sorry for be late\" is wrong. \"Sorry (that) I'm late\" uses a clause instead."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a young man in a white shirt appearing in a video-call tile with an apologetic expression, slightly raised hand, plain bright background, medium close-up, natural light, no text, no logos, no watermark.",
-        "naturalSpeechIpa": "/ˈsɑɹi fɚ ˈbiɪŋ leɪt/"
+        "imagePrompt": "Photorealistic 16:9 close-up of a slightly flustered young man adjusting his headset in front of his webcam with an apologetic grin, a home desk with a router blinking nearby, soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɑri fər ˈbiɪŋ ˈleɪʔ/"
       }
     },
     {
       "id": "11",
       "text": "Connection was a bit slow.",
       "speaker": "Tom",
-      "ipa": "/kəˈnɛkʃən wəz ə bɪt sloʊ/",
+      "ipa": "/kəˈnɛkʃən wəzə ˈbɪʔ ˈsloʊ/",
       "image": "rednote/ning-001/11.webp",
       "sourcePanels": [
         42
       ],
       "focus": "a bit",
       "analysis": {
-        "translation": "（我的）网络有点慢。",
+        "translation": "网有点卡。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — blaming the connection is the classic, socially safe explanation for joining late, and 'a bit slow' understates it the way Americans prefer. The subject is just 'Connection' with the possessive dropped in quick speech; in careful writing one would say 'My connection was a bit slow.'",
+          "status": "shared",
+          "explanation": "Yes — natural as a clipped spoken excuse; a fuller American version is \"My connection was being slow\" or \"My internet was acting up.\"",
           "evidence": [
-            "'My connection is slow' / 'The connection was a bit slow' are everyday US tech-complaint sentences.",
-            "'A bit' is the standard American downtoner for small problems, parallel to 'a little'."
+            "Dropping \"My\" at the start is normal in quick casual speech, though it sounds clipped in writing.",
+            "\"a bit\" is common in American speech, though \"a little\" is slightly more typical there.",
+            "\"connection\" is the usual word for internet access quality on a call."
           ]
         },
         "terms": [
           {
             "term": "a bit",
-            "chinese": "有点；稍微",
-            "ipa": "/ə bɪt/",
-            "originalMeaning": "Originally a small piece (a 'bit' was a bite-sized amount); as a degree adverb it shrinks the size of a problem, which is why it is the polite way to complain.",
+            "chinese": "有点儿",
+            "ipa": "/ə ˈbɪt/",
+            "originalMeaning": "Slightly, to a small degree; often used to soften a complaint. Here it downplays the internet problem.",
             "synonyms": [
               "a little",
-              "somewhat",
-              "kind of"
+              "kind of",
+              "somewhat"
             ],
             "antonyms": [
-              "extremely",
-              "completely"
+              "very",
+              "extremely"
             ],
             "examples": [
-              "The audio is a bit choppy.",
-              "I'm a bit behind schedule."
+              "I'm a bit tired today.",
+              "The soup is a bit too salty."
             ],
-            "historicalEvolution": "From Old English 'bita' (a morsel); the softening adverbial use grew as understatement became a politeness strategy in English."
+            "historicalEvolution": "\"Bit\" originally meant \"a bite, a morsel\" (Old English bita); \"a bit\" as a degree adverb developed by the 19th century and is especially frequent in British English."
           },
           {
             "term": "connection",
             "chinese": "网络连接",
             "ipa": "/kəˈnɛkʃən/",
-            "originalMeaning": "The internet link carrying the call. In meeting speech it stands alone as the thing that can be 'slow', 'bad', or 'unstable' — and the acceptable scapegoat for lateness.",
+            "originalMeaning": "A link between things; in technology, the link to the internet or a network. Here it refers to Tom's internet speed.",
             "synonyms": [
               "internet",
-              "wifi",
-              "network"
+              "Wi-Fi",
+              "signal"
             ],
             "antonyms": [
-              "a strong signal (the healthy opposite state)"
+              "disconnection",
+              "outage"
             ],
             "examples": [
-              "You froze — your connection dropped.",
-              "The connection at this hotel is terrible."
+              "My connection keeps dropping during video calls.",
+              "The hotel had a terrible Wi-Fi connection."
             ],
-            "historicalEvolution": "From Latin 'connexio' (a joining); its tech sense narrowed to the network link as remote work made 'the connection' a daily topic."
+            "historicalEvolution": "From Latin connexio \"a binding together\"; extended to telecommunications in the 19th century and to internet access in the late 20th."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/kəˈnɛkʃən wʌz ə bɪt sloʊ/",
-          "fastIpa": "/kəˈnɛkʃən wəz ə bɪt sloʊ/",
-          "carefulSpeakerGuide": "Con-NEC-tion / was a BIT SLOW.",
+          "slowIpa": "/kəˈnɛkʃən wʌz ə ˈbɪt ˈsloʊ/",
+          "fastIpa": "/kəˈnɛkʃən wəzə ˈbɪʔ ˈsloʊ/",
+          "carefulSpeakerGuide": "con-NEC-tion was a BIT SLOW",
           "fastSpeechFeatures": [
-            "'Was' weakens to /wəz/.",
-            "The /t/ of 'bit' is held or lightly released before 'slow'."
+            "\"was a\": the weak form [wəz] links into the article, [wəzə].",
+            "\"bit slow\": the /t/ is a glottal stop before /s/, [bɪʔ sloʊ]."
           ],
-          "intonationAndChunking": "Connection was a bit slow. ↘ — a shrugging fall; the understatement does the apologizing.",
-          "keyDifference": "Careful delivery says 'was' in full; fluent delivery reduces it and stresses BIT SLOW, where the excuse lives."
+          "intonationAndChunking": "conNECtion was a bit SLOW ↘ — stress on \"connection\" and \"slow\", the problem and its nature.",
+          "keyDifference": "Careful speech says \"was a\" and \"bit\" fully; fluent speech blurs them into [wəzə bɪʔ]."
         },
         "grammar": {
-          "structure": "Subject 'Connection' + past-tense copula 'was' + the degree phrase 'a bit' + the adjective 'slow'. The possessive 'My' before 'Connection' is dropped in fast speech, as the burned-in caption shows.",
+          "structure": "Main clause with ellipted determiner: \"(My) connection\" + linking verb \"was\" + degree phrase \"a bit\" + adjective \"slow\".",
           "points": [
             {
-              "label": "Degree adverb before adjective",
+              "label": "Ellipsis of the determiner",
+              "excerpt": "Connection was",
+              "explanation": "\"My\" is dropped at the start, typical of quick spoken explanations; a singular count noun normally needs a determiner in full sentences."
+            },
+            {
+              "label": "Degree modifier + adjective",
               "excerpt": "a bit slow",
-              "explanation": "'A bit' modifies the adjective 'slow' to soften the complaint; the stronger '*a bit slowly' would be wrong here because 'slow' describes the connection, not an action."
+              "explanation": "\"A bit\" softens the adjective \"slow\", making the excuse sound minor."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a man in a video-call tile gesturing apologetically toward his router area while his video freezes slightly, home office background, natural light, medium close-up, no text, no logos, no watermark.",
-        "naturalSpeechIpa": "/kəˈnɛkʃən wəz ə bɪt sloʊ/"
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young man at a home desk gesturing apologetically toward a Wi-Fi router while facing his laptop camera on a video call, soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kəˈnɛkʃən wəzə ˈbɪʔ ˈsloʊ/"
       }
     },
     {
       "id": "12",
       "text": "No worries, Tom, you're just in time.",
       "speaker": "Sara",
-      "ipa": "/noʊ ˈwʌɹiz tɑm jɚ dʒʌst ɪn taɪm/",
+      "ipa": "/noʊ ˈwɝiz ˈtɑm jər ˈdʒʌs tɪn ˈtaɪm/",
       "image": "rednote/ning-001/12.webp",
       "sourcePanels": [
         47
       ],
       "focus": "just in time",
       "analysis": {
-        "translation": "没事，汤姆，你来得正好。",
+        "translation": "没关系，Tom，你来得正好。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is the gracious American host's two-part move: 'No worries' waves off the apology, and 'you're just in time' reframes the latecomer as not late at all. Both halves are fixed formulas of US workplace politeness.",
+          "status": "shared",
+          "explanation": "Yes — natural in current American speech; \"No worries\" began in Australian English but is now everyday in the US.",
           "evidence": [
-            "'No worries' is the standard casual American response to a minor apology or thanks.",
-            "'Just in time' means arriving at exactly the moment needed — the kindest possible description of a late arrival."
+            "\"No worries\" is a relaxed reply to an apology, now common among younger Americans and in workplaces.",
+            "\"just in time\" means arriving at the last possible moment, with no harm done.",
+            "Older or more traditional speakers might say \"No problem\" instead."
           ]
         },
         "terms": [
           {
-            "term": "no worries",
-            "chinese": "没事；别在意",
-            "ipa": "/noʊ ˈwʌɹiz/",
-            "originalMeaning": "Literally 'there are no concerns'; as a formula it cancels the other person's apology or thanks, signaling that no social debt exists.",
+            "term": "No worries",
+            "chinese": "没事；没关系",
+            "ipa": "/ˈnoʊ ˈwɝiz/",
+            "originalMeaning": "A casual reply meaning \"don't worry about it\", used to accept an apology or thanks. Here the host reassures Tom.",
             "synonyms": [
-              "no problem",
-              "don't worry about it",
-              "it's fine"
+              "No problem",
+              "Don't worry about it",
+              "All good"
             ],
             "antonyms": [
-              "this is a problem (the unsoftened opposite)"
+              "That's not okay",
+              "That's a problem"
             ],
             "examples": [
-              "— Sorry I'm late. — No worries, we just started.",
-              "Thanks for covering for me. — No worries."
+              "\"Sorry I forgot to text back.\" \"No worries.\"",
+              "\"Thanks for covering for me.\" \"No worries, anytime.\""
             ],
-            "historicalEvolution": "Popularized through Australian English in the late 20th century and fully naturalized in American speech; now the default casual dismissal of minor apologies in the US."
+            "historicalEvolution": "Originated in Australian English in the mid-20th century and spread to American English, especially from the 1990s–2000s."
           },
           {
             "term": "just in time",
-            "chinese": "来得正好；恰好赶上",
-            "ipa": "/dʒʌst ɪn taɪm/",
-            "originalMeaning": "Arriving at the last good moment, not a second too late. 'Just' here means 'exactly, precisely' — the arrival lands exactly on the boundary.",
+            "chinese": "正好赶上；来得正是时候",
+            "ipa": "/ˈdʒʌst ɪn ˈtaɪm/",
+            "originalMeaning": "At the last possible moment, but not too late. Here Tom joins right as the meeting is starting.",
             "synonyms": [
               "right on time",
-              "in the nick of time (more dramatic)"
+              "in the nick of time",
+              "just in the nick of time"
             ],
             "antonyms": [
               "too late",
-              "just missed it"
+              "late"
             ],
             "examples": [
-              "You made it — just in time for the demo.",
-              "The fix shipped just in time."
+              "We got to the gate just in time to board.",
+              "You're just in time for dessert."
             ],
-            "historicalEvolution": "The phrase also became a technical term ('just-in-time' manufacturing and computing), but the everyday sense of punctual rescue is older and still primary in speech."
+            "historicalEvolution": "A compositional phrase; \"in time\" (\"early enough\") is long established, and \"just\" emphasizes the narrow margin."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/noʊ ˈwʌɹiz tɑm jɔɹ dʒʌst ɪn taɪm/",
-          "fastIpa": "/noʊ ˈwʌɹiz tɑm jɚ dʒʌst ɪn taɪm/",
-          "carefulSpeakerGuide": "No WOR-ries, Tom, / you're JUST in TIME.",
+          "slowIpa": "/ˈnoʊ ˈwɝiz ˈtɑm jʊr ˈdʒʌst ɪn ˈtaɪm/",
+          "fastIpa": "/noʊ ˈwɝiz ˈtɑm jər ˈdʒʌs tɪn ˈtaɪm/",
+          "carefulSpeakerGuide": "no WOR-ries, / TOM, / you're JUST in TIME",
           "fastSpeechFeatures": [
-            "'You're' compresses to /jɚ/.",
-            "The name 'Tom' sits in a quick vocative dip between the two formulas."
+            "\"just in\": the /t/ of \"just\" links into \"in\", [ˈdʒʌs tɪn].",
+            "\"you're\": unstressed, reduced to [jər].",
+            "\"worries\": General American [ˈwɝiz], with an r-colored vowel."
           ],
-          "intonationAndChunking": "No worries, Tom, / you're just in time. ↘ — warm and brisk; the fall on TIME closes the lateness topic for good.",
-          "keyDifference": "Careful delivery full-forms 'you are'; fluent delivery shrinks it and lets NO WORRIES and JUST IN TIME carry the kindness."
+          "intonationAndChunking": "no WORries, ↘ / TOM, / you're JUST in TIME ↘ — three groups; stress on \"just\" and \"time\" highlights the narrow timing.",
+          "keyDifference": "Careful speech separates \"just\" and \"in\"; fluent speech re-syllabifies them as \"jus-tin\"."
         },
         "grammar": {
-          "structure": "Two coordinated speech acts: the formula 'No worries' (elliptical for 'There are no worries'), the vocative 'Tom', and the clause 'you're just in time' (subject + contracted copula + adverb 'just' + prepositional phrase 'in time').",
+          "structure": "Formula \"No worries,\" + vocative \"Tom,\" + main clause \"you're just in time\".",
           "points": [
             {
-              "label": "Vocative commas",
-              "excerpt": "No worries, Tom,",
-              "explanation": "The name is set off by commas because Tom is being addressed, not talked about; dropping them in writing merges him into the sentence wrongly."
+              "label": "Fixed expression",
+              "excerpt": "No worries",
+              "explanation": "A fixed reply with no verb; it works as a full response to an apology."
             },
             {
-              "label": "Just = exactly",
-              "excerpt": "just in time",
-              "explanation": "Here 'just' is the precision adverb ('exactly'), not the softener from 'Just hold on'; the same word does different jobs, and intonation tells them apart."
+              "label": "Be + prepositional phrase",
+              "excerpt": "you're just in time",
+              "explanation": "\"In time\" works like an adjective after \"be\"; \"just\" narrows it to the last moment. Compare \"on time\", meaning at the scheduled time."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a smiling woman host at a conference table waving off an apology with an open palm toward her laptop during a video call, warm expression, bright office, medium shot, natural light, no text, no logos, no watermark.",
-        "naturalSpeechIpa": "/noʊ ˈwʌɹiz tɑm jɚ dʒʌst ɪn taɪm/"
+        "imagePrompt": "Photorealistic 16:9 medium shot of a businesswoman at her desk smiling warmly and waving off an apology toward her laptop, where a young man appears on the video call, modern office in soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/noʊ ˈwɝiz ˈtɑm jər ˈdʒʌs tɪn ˈtaɪm/"
       }
     },
     {
       "id": "13",
       "text": "Let's jump right in.",
       "speaker": "Sara",
-      "ipa": "/lɛts dʒʌmp ˈɹaɪt ɪn/",
+      "ipa": "/lɛts ˈdʒʌmp raɪ ˈɾɪn/",
       "image": "rednote/ning-001/13.webp",
       "sourcePanels": [
         51
       ],
       "focus": "jump right in",
       "analysis": {
-        "translation": "我们直接切入正题吧。",
+        "translation": "我们直接进入正题吧。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — 'Let's jump right in' is a favorite American facilitator phrase for skipping preamble and starting the substance. 'Right' intensifies the immediacy; the water metaphor (jumping into a pool) makes it feel energetic rather than abrupt.",
+          "explanation": "Yes — characteristically American workplace phrasing for starting without delay.",
           "evidence": [
-            "US meeting leaders say 'Let's jump right in' / 'Let's dive in' to move from small talk to agenda.",
-            "'Right' before a phrasal verb ('right in', 'right away') is a common American immediacy marker."
+            "\"jump right in\" is a very common American meeting phrase for starting at once.",
+            "\"right\" intensifies \"in\", meaning \"immediately, with no preamble\".",
+            "\"dive right in\" is an equally common variant."
           ]
         },
         "terms": [
           {
             "term": "jump right in",
-            "chinese": "直接开始；切入正题",
-            "ipa": "/dʒʌmp ɹaɪt ɪn/",
-            "originalMeaning": "Literally to leap into water without testing it first; figuratively, to start the real work immediately without warming up or circling around it.",
+            "chinese": "直接开始；马上进入正题",
+            "ipa": "/ˈdʒʌmp ˈraɪt ˈɪn/",
+            "originalMeaning": "To start an activity immediately and enthusiastically, without hesitation; literally to leap straight into water. Here the host starts the meeting at once.",
             "synonyms": [
-              "dive in",
-              "get straight to it",
-              "kick things off"
+              "dive right in",
+              "get right to it",
+              "get down to business"
             ],
             "antonyms": [
               "ease into it",
-              "warm up first"
+              "hold off"
             ],
             "examples": [
-              "We only have thirty minutes, so let's jump right in.",
-              "He jumped right in with questions."
+              "We don't have much time, so let's jump right in.",
+              "She jumped right in and started helping in the kitchen."
             ],
-            "historicalEvolution": "The diving metaphor for starting tasks spread with American business idiom in the 20th century, alongside its close cousins 'dive in' and 'get the ball rolling'."
+            "historicalEvolution": "From the literal image of jumping into water; the figurative \"start eagerly\" is common in 20th-century American English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/lɛts dʒʌmp ɹaɪt ɪn/",
-          "fastIpa": "/lɛts dʒʌmp ˈɹaɪt ɪn/",
-          "carefulSpeakerGuide": "Let's JUMP / RIGHT IN.",
+          "slowIpa": "/ˈlɛts ˈdʒʌmp ˈraɪt ˈɪn/",
+          "fastIpa": "/lɛts ˈdʒʌmp raɪ ˈɾɪn/",
+          "carefulSpeakerGuide": "let's JUMP right IN",
           "fastSpeechFeatures": [
-            "The /p/ of 'jump' links into 'right' so the phrase runs as one unit.",
-            "Stress peaks on RIGHT IN, the immediacy signal."
+            "\"right in\": the /t/ flaps between vowels, [raɪˈɾɪn].",
+            "\"jump right\": the /p/ is unreleased before /r/."
           ],
-          "intonationAndChunking": "Let's jump right in. ↘ — decisive fall; the tone moves the room from chat to business.",
-          "keyDifference": "Little reduction occurs; the difference is energy — fluent delivery treats the whole phrase as one springboard."
+          "intonationAndChunking": "Let's JUMP right IN ↘ — stress on \"jump\" and \"in\", with an energetic fall.",
+          "keyDifference": "Careful speech releases the /t/ in \"right\"; fluent speech flaps it, so it sounds like \"rye-din\"."
         },
         "grammar": {
-          "structure": "'Let's' (inclusive imperative) + 'jump right in', a phrasal verb with the intensifying adverb 'right' inserted before the particle 'in'.",
+          "structure": "\"Let's\" + phrasal verb \"jump in\" with intensifier \"right\" between verb and particle.",
           "points": [
             {
-              "label": "Right as intensifier",
+              "label": "Intensifier right in a phrasal verb",
               "excerpt": "jump right in",
-              "explanation": "'Right' here means 'immediately and directly' (as in 'right away', 'right now'), not direction or correctness. It sits between the verb and its particle."
+              "explanation": "\"Right\" goes between the verb and particle to mean \"immediately, directly\" (\"come right back\", \"go right ahead\")."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a confident woman at a conference table leaning slightly forward at her laptop, signaling the start of real business on a video call, bright modern office, medium shot, natural light, no text, no logos, no watermark.",
-        "naturalSpeechIpa": "/lɛts dʒʌmp ˈɹaɪt ɪn/"
+        "imagePrompt": "Photorealistic 16:9 medium shot of an energetic businesswoman leaning toward her laptop on a video call and opening a notebook with a pen ready, colleagues attentive in the call grid, bright modern office. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/lɛts ˈdʒʌmp raɪ ˈɾɪn/"
       }
     },
     {
       "id": "14",
       "text": "We've got a lot to cover today.",
       "speaker": "Sara",
-      "ipa": "/wiv ɡɑt ə lɑt tə ˈkʌvɚ təˈdeɪ/",
+      "ipa": "/wiv ˈɡɑɾə ˈlɑ tə ˈkʌvər təˈdeɪ/",
       "image": "rednote/ning-001/14.webp",
       "sourcePanels": [
         53
       ],
       "focus": "a lot to cover",
       "analysis": {
-        "translation": "我们今天要过的内容挺多的。",
+        "translation": "我们今天要讲的内容很多。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'We've got a lot to cover' is the standard American way to flag a packed agenda and set a brisk pace. 'Cover' is the meeting verb for working through topics; '*We have many things to discuss today' is grammatical but not what a US host says.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere for signaling a full agenda; \"We've got\" is especially common in American speech.",
           "evidence": [
-            "'Cover' + topic is fixed meeting vocabulary: 'cover the agenda', 'a lot of ground to cover'.",
-            "'We've got' (have got) is the conversational American form of possession/obligation, preferred over 'We have' in speech."
+            "\"cover\" in a meeting means \"deal with, discuss\" a set of topics.",
+            "\"have got\" (contracted to \"We've got\") is the casual equivalent of \"have\".",
+            "\"a lot to cover\" is a set collocation in meetings and classes."
           ]
         },
         "terms": [
           {
-            "term": "cover",
-            "chinese": "过（议题）；涵盖",
-            "ipa": "/ˈkʌvɚ/",
-            "originalMeaning": "Literally to spread over a surface; for meetings, to go through material until it has all been dealt with, as if covering ground on a map.",
+            "term": "a lot to cover",
+            "chinese": "要讲的内容很多",
+            "ipa": "/ə ˈlɑt tə ˈkʌvər/",
+            "originalMeaning": "Many topics or much material to discuss or deal with in limited time. Here it justifies starting quickly.",
             "synonyms": [
-              "go over",
-              "get through",
-              "work through"
+              "a lot to get through",
+              "a packed agenda",
+              "a full plate"
             ],
             "antonyms": [
-              "skip",
-              "leave out"
+              "not much to cover",
+              "a light agenda"
             ],
             "examples": [
-              "We still need to cover the budget.",
-              "That covers everything on my list."
+              "There's a lot to cover in this chapter, so read ahead.",
+              "We only have an hour and a lot to cover."
             ],
-            "historicalEvolution": "From Latin 'cooperire' (to cover completely) via French; the 'deal with a topic' sense grew from the image of covering ground or a syllabus."
+            "historicalEvolution": "\"Cover\" from Old French covrir \"to conceal\"; the sense \"to deal with, include\" (\"cover a topic\") developed by the 19th century."
           },
           {
-            "term": "we've got",
-            "chinese": "我们有（口语）",
-            "ipa": "/wiv ɡɑt/",
-            "originalMeaning": "The spoken American equivalent of 'we have', used for possessions, obligations, and — here — workload waiting to be handled.",
+            "term": "have got",
+            "chinese": "有",
+            "ipa": "/hæv ˈɡɑt/",
+            "originalMeaning": "An informal equivalent of \"have\" for possession or obligation, usually contracted. Here \"We've got\" means \"we have\".",
             "synonyms": [
-              "we have",
-              "there's"
+              "have",
+              "there is"
             ],
             "antonyms": [
-              "we're out of (nothing left)"
+              "lack",
+              "don't have"
             ],
             "examples": [
-              "We've got ten minutes left.",
-              "We've got a problem with the server."
+              "I've got two tickets for tonight.",
+              "We've got a long drive ahead."
             ],
-            "historicalEvolution": "'Have got' developed in British and American speech centuries ago; in present-day US conversation it is the unmarked choice, with plain 'have' sounding slightly more formal."
+            "historicalEvolution": "\"Have got\" for possession is attested from the 16th century; it is common in both American and British speech, though Americans also use plain \"got\"."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wiv ɡɑt ə lɑt tə ˈkʌvɚ təˈdeɪ/",
-          "fastIpa": "/wiv ɡɑt ə lɑt tə ˈkʌvɚ təˈdeɪ/",
-          "carefulSpeakerGuide": "We've GOT / a LOT to COV-er / to-DAY.",
+          "slowIpa": "/wiv ˈɡɑt ə ˈlɑt tu ˈkʌvər təˈdeɪ/",
+          "fastIpa": "/wiv ˈɡɑɾə ˈlɑ tə ˈkʌvər təˈdeɪ/",
+          "carefulSpeakerGuide": "we've GOT / a LOT to COV-er to-DAY",
           "fastSpeechFeatures": [
-            "'To cover' reduces 'to' to /tə/.",
-            "'Cover' ends in the rhotic schwa /ɚ/, a General American signature."
+            "\"got a\": the /t/ flaps between vowels, [ˈɡɑɾə].",
+            "\"lot to\": the two /t/ sounds merge into one, [ˈlɑ tə].",
+            "\"to\": weakened to [tə]."
           ],
-          "intonationAndChunking": "We've got a lot to cover / today. ↘ — the fall on TODAY sets the deadline frame for the brisk pace.",
-          "keyDifference": "Careful and fluent forms are close; fluency mainly reduces 'to' and keeps the stress pattern GOT–LOT–COVER."
+          "intonationAndChunking": "We've got a LOT to COVer toDAY ↘ — stress on \"lot\" emphasizes the volume of work.",
+          "keyDifference": "Careful speech releases each /t/; fluent speech flaps \"got a\" and merges the /t/ of \"lot to\" into a single stop."
         },
         "grammar": {
-          "structure": "Subject 'We' + ''ve got' (present perfect form used as present possession) + the noun phrase 'a lot' + the infinitival modifier 'to cover today' stating what the lot consists of.",
+          "structure": "Main clause: subject \"We\" + \"'ve got\" + object \"a lot\" modified by the infinitive \"to cover\" + time adverb \"today\".",
           "points": [
             {
-              "label": "A lot + to-infinitive",
-              "excerpt": "a lot to cover",
-              "explanation": "'A lot' is completed by an infinitive with an understood object gap: 'a lot (of things) to cover (them)'. The pattern recurs: 'a lot to do', 'a lot to learn'."
+              "label": "Have got for possession",
+              "excerpt": "We've got",
+              "explanation": "\"Have got\" means \"have\" in casual speech; it is used in the present only, not as \"We had got\" for past possession."
             },
             {
-              "label": "Have got as present",
-              "excerpt": "We've got",
-              "explanation": "Despite the perfect form, 'we've got' means simple present 'we have'; no past event is implied."
+              "label": "Infinitive modifying a noun phrase",
+              "excerpt": "a lot to cover",
+              "explanation": "The infinitive \"to cover\" says what must be done with \"a lot\", like \"work to do\" or \"things to discuss\"."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a woman host glancing at a full agenda on her laptop screen during a video call, signaling a busy meeting ahead, bright conference room, medium shot, natural light, no readable text, no logos, no watermark.",
-        "naturalSpeechIpa": "/wiv ɡɑt ə lɑt tə ˈkʌvɚ təˈdeɪ/"
+        "imagePrompt": "Photorealistic 16:9 medium shot of a businesswoman at a desk tapping a printed agenda with a pen while speaking to colleagues on a video call on her laptop, modern office, soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wiv ˈɡɑɾə ˈlɑ tə ˈkʌvər təˈdeɪ/"
       }
     },
     {
       "id": "15",
       "text": "Sounds good.",
       "speaker": "Sara",
-      "ipa": "/saʊndz ɡʊd/",
+      "ipa": "/saʊnz ˈɡʊd/",
       "image": "rednote/ning-001/15.webp",
       "sourcePanels": [
         59
       ],
       "focus": "Sounds good",
       "analysis": {
-        "translation": "好，就这么办。",
+        "translation": "好的。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — 'Sounds good' is the all-purpose American agreement token: it accepts a plan, a proposal, or a next step in two words. It is warmer than a bare 'Okay' and less committal than 'I agree', which is why it oils so much US workplace conversation.",
+          "explanation": "Yes — a characteristically American way to accept a plan or suggestion.",
           "evidence": [
-            "Americans answer plans with 'Sounds good' dozens of times a week, in speech and email.",
-            "The linking verb 'sound' evaluates how a proposal strikes the ear, even when it was read, not heard."
+            "\"Sounds good\" drops \"That\" and is extremely common in American conversation, texts, and emails.",
+            "It accepts a plan without much enthusiasm or formality, like \"Okay, great\"."
           ]
         },
         "terms": [
           {
-            "term": "sounds good",
-            "chinese": "听起来不错；好，就这样",
-            "ipa": "/saʊndz ɡʊd/",
-            "originalMeaning": "A fixed acceptance formula built on the sensory verb 'sound': the plan 'sounds' pleasing, so the speaker agrees to it.",
+            "term": "Sounds good",
+            "chinese": "好的；听起来不错",
+            "ipa": "/ˈsaʊndz ˈɡʊd/",
+            "originalMeaning": "A short reply meaning \"I agree with that plan\". Here it acknowledges the plan to start right away.",
             "synonyms": [
-              "works for me",
-              "that works",
-              "perfect"
+              "Works for me",
+              "Sounds like a plan",
+              "Okay, great"
             ],
             "antonyms": [
-              "that won't work",
-              "not sure about that"
+              "I don't think so",
+              "Not sure about that"
             ],
             "examples": [
-              "— Let's meet at three. — Sounds good.",
-              "Sounds good, send me the draft."
+              "\"Let's meet at seven.\" \"Sounds good.\"",
+              "\"I'll send the draft by Friday.\" \"Sounds good, thanks.\""
             ],
-            "historicalEvolution": "'Sound' (Latin 'sonus') long meant auditory impression; the evaluative idiom 'sounds good/bad' for proposals is a modern conversational extension."
+            "historicalEvolution": "Clipped from \"That sounds good\"; the short reply became a staple of American speech in the late 20th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/saʊndz ɡʊd/",
-          "fastIpa": "/saʊndz ɡʊd/",
-          "carefulSpeakerGuide": "SOUNDS GOOD.",
+          "slowIpa": "/ˈsaʊndz ˈɡʊd/",
+          "fastIpa": "/saʊnz ˈɡʊd/",
+          "carefulSpeakerGuide": "SOUNDS GOOD",
           "fastSpeechFeatures": [
-            "The /dz/ cluster at the end of 'sounds' is kept crisp before 'good'.",
-            "Both words share one stress arc, peaking on GOOD."
+            "\"Sounds\": the /d/ in the cluster drops, [saʊnz].",
+            "\"good\": the final /d/ is often unreleased."
           ],
-          "intonationAndChunking": "Sounds good. ↘ — a confirming fall; a rising version would turn it into a hesitant question.",
-          "keyDifference": "Almost no reduction; the agreement is carried entirely by the falling intonation."
+          "intonationAndChunking": "sounds GOOD ↘ — a quick fall on \"good\".",
+          "keyDifference": "Careful speech says [saʊndz]; fluent speech simplifies the cluster to [saʊnz]."
         },
         "grammar": {
-          "structure": "Subject 'It' is omitted: '(It) sounds good' — the linking verb 'sounds' + the adjective 'good', with the evaluated plan understood from context.",
+          "structure": "Ellipted clause \"(That) sounds good\": linking verb \"sounds\" + adjective \"good\".",
           "points": [
             {
-              "label": "Linking verb sound",
+              "label": "Ellipsis of the subject",
               "excerpt": "Sounds good",
-              "explanation": "'Sound' works like 'seem': it takes an adjective, not an adverb — 'sounds good', never '*sounds well' in this meaning."
+              "explanation": "\"That\" is dropped; the -s on \"sounds\" shows a third-person singular subject is understood."
+            },
+            {
+              "label": "Linking verb + adjective",
+              "excerpt": "Sounds good",
+              "explanation": "\"Sound\" takes an adjective (\"good\"), not an adverb (\"well\")."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a woman nodding agreeably at her laptop during a video call, about to share her screen, bright conference room, medium shot, natural light, no text, no logos, no watermark.",
-        "naturalSpeechIpa": "/saʊndz ɡʊd/"
+        "imagePrompt": "Photorealistic 16:9 close-up of a businesswoman giving a quick nod and smile to her webcam while reaching for her mouse, a video-call grid on her laptop, bright modern office. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/saʊnz ˈɡʊd/"
       }
     },
     {
       "id": "16",
       "text": "Let me pull up the slide.",
       "speaker": "Sara",
-      "ipa": "/lɛmi pʊl ʌp ðə slaɪd/",
+      "ipa": "/ˈlɛmi pʊ ˈlʌp ðə ˈslaɪd/",
       "image": "rednote/ning-001/16.webp",
       "sourcePanels": [
         61
       ],
       "focus": "pull up",
       "analysis": {
-        "translation": "我打开一下幻灯片。",
+        "translation": "我把幻灯片调出来。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — 'pull up' is the verb Americans use for bringing a file, slide, or page onto the screen ('Let me pull up the deck'). The video says 'the slide' (singular); in real US meetings you will more often hear 'the slides' or 'the deck' for a whole presentation.",
+          "explanation": "Yes — characteristically American \"pull up\" for bringing a file onto the screen; \"the slides\" or \"my slides\" is more usual for a whole deck.",
           "evidence": [
-            "'Pull up' is standard for displaying digital content: 'Pull up the report', 'Can you pull that up?'",
-            "Hosts narrate with 'Let me pull up...' while the screen changes, exactly as here."
+            "\"pull up\" meaning \"open and display\" a file, page, or record is a hallmark of American office speech.",
+            "\"the slide\" (singular) fits one specific slide; for a presentation Americans normally say \"the slides\" or \"the deck\"."
           ]
         },
         "terms": [
           {
             "term": "pull up",
-            "chinese": "调出；打开（文件/页面）",
-            "ipa": "/pʊl ʌp/",
-            "originalMeaning": "Originally to draw something upward into view (a chair, a plant by its roots); for screens it means fetching content from storage and displaying it.",
+            "chinese": "调出（文件、页面）",
+            "ipa": "/ˈpʊl ˈʌp/",
+            "originalMeaning": "To open and display something on a screen, such as a file, website, or record. Here the host opens her presentation to share.",
             "synonyms": [
               "bring up",
               "open",
@@ -1231,42 +1263,65 @@
               "take down"
             ],
             "examples": [
-              "Let me pull up last quarter's numbers.",
-              "Can you pull up the contract on your screen?"
+              "Can you pull up the map on your phone?",
+              "Let me pull up your account."
             ],
-            "historicalEvolution": "The physical 'draw up' sense is old; the computing sense spread with graphical interfaces, where windows and documents are 'pulled up' from below the surface of the screen."
+            "historicalEvolution": "Extends \"pull up\" (\"raise, draw upward\") to bringing data onto a screen; common in American English since the computer era."
+          },
+          {
+            "term": "slide",
+            "chinese": "幻灯片",
+            "ipa": "/ˈslaɪd/",
+            "originalMeaning": "One page of a presentation shown on a screen. Here it is the presentation material for the meeting.",
+            "synonyms": [
+              "deck",
+              "presentation",
+              "page"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Go back to the previous slide.",
+              "She spent all night fixing her slides."
+            ],
+            "historicalEvolution": "Originally a photographic transparency slid into a projector (late 19th century); now used for digital presentation pages."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/lɛt mi pʊl ʌp ðə slaɪd/",
-          "fastIpa": "/lɛmi pʊl ʌp ðə slaɪd/",
-          "carefulSpeakerGuide": "LET me PULL UP / the SLIDE.",
+          "slowIpa": "/ˈlɛt mi ˈpʊl ˈʌp ðə ˈslaɪd/",
+          "fastIpa": "/ˈlɛmi pʊ ˈlʌp ðə ˈslaɪd/",
+          "carefulSpeakerGuide": "let me PULL UP / the SLIDE",
           "fastSpeechFeatures": [
-            "'Let me' fuses to /lɛmi/ as in sentence 07.",
-            "The two /l/ sounds of 'pull' stay dark and syllabic before 'up'."
+            "\"Let me\": becomes \"lemme\" [ˈlɛmi].",
+            "\"pull up\": the dark /l/ links into \"up\", [pʊˈlʌp].",
+            "\"up the\": the /p/ is unreleased before /ð/."
           ],
-          "intonationAndChunking": "Let me pull up / the slide. ↘ — working-aloud narration with a matter-of-fact fall.",
-          "keyDifference": "Fluent delivery compresses 'let me' and treats PULL UP as one action chunk; careful delivery separates each word."
+          "intonationAndChunking": "Let me pull UP the SLIDE ↘ — stress on the particle \"up\" and the object \"slide\".",
+          "keyDifference": "Careful speech says \"let me\" and separates \"pull up\"; fluent speech says \"lemme pul-LUP\"."
         },
         "grammar": {
-          "structure": "'Let me' + the phrasal verb 'pull up' + its object 'the slide' — the same let-me announcement frame as 'Let me check', now applied to screen sharing.",
+          "structure": "\"Let\" + \"me\" + bare infinitive phrasal verb \"pull up\" + object \"the slide\".",
           "points": [
             {
-              "label": "Separable phrasal verb",
+              "label": "Separable phrasal verb + noun object",
               "excerpt": "pull up the slide",
-              "explanation": "'Pull up' is separable: 'pull the slide up' is also possible, and with a pronoun only the split works ('pull it up', never '*pull up it')."
+              "explanation": "With a noun object, the particle can go before or after it (\"pull the slide up\"); with a pronoun it must split: \"pull it up\"."
+            },
+            {
+              "label": "Let + object + bare infinitive",
+              "excerpt": "Let me pull up",
+              "explanation": "The host narrates her own action; the verb after \"me\" has no \"to\"."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a woman clicking her trackpad to open a presentation on her laptop during a video call, slide window appearing on screen, bright office, over-the-shoulder shot, natural light, no readable text, no logos, no watermark.",
-        "naturalSpeechIpa": "/lɛmi pʊl ʌp ðə slaɪd/"
+        "imagePrompt": "Photorealistic 16:9 over-the-shoulder shot of a businesswoman clicking open a presentation on her laptop during a video call, the screen showing a chart-style slide without readable text, modern office with soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlɛmi pʊ ˈlʌp ðə ˈslaɪd/"
       }
     },
     {
       "id": "17",
       "text": "Can everyone see my screen okay?",
       "speaker": "Sara",
-      "ipa": "/kən ˈɛvɹiwʌn si maɪ skɹin oʊˈkeɪ/",
+      "ipa": "/kən ˈɛvriwʌn ˈsi mə ˈskrin oʊˈkeɪ/",
       "image": "rednote/ning-001/17.webp",
       "sourcePanels": [
         65
@@ -1276,85 +1331,86 @@
         "translation": "大家都能看清我的屏幕吗？",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — this is the ritual check every American screen-sharer performs right after sharing: 'Can everyone see my screen?' The trailing 'okay' softens it into a request for confirmation; the caption's capital 'Okay' is just subtitle styling.",
+          "explanation": "Yes — the standard American screen-share check; adverbial \"okay\" at the end is distinctly American.",
           "evidence": [
-            "'Can everyone see my screen?' is a fixed line of US remote-meeting culture, asked in unison-era Zoom and Teams calls daily.",
-            "Tagging 'okay?' at the end of a check is a typical American softener."
+            "\"see my screen\" is the fixed phrase for checking screen sharing.",
+            "\"okay\" used as an adverb (\"see it okay\", \"doing okay\") is characteristically American; British speakers might say \"all right\"."
           ]
         },
         "terms": [
           {
             "term": "see my screen",
-            "chinese": "看到我共享的屏幕",
-            "ipa": "/si maɪ skɹin/",
-            "originalMeaning": "In screen-sharing English, 'my screen' means the shared display, not the physical monitor; 'seeing' it means the share is coming through clearly on the other side.",
+            "chinese": "看到我的屏幕",
+            "ipa": "/ˈsi maɪ ˈskrin/",
+            "originalMeaning": "In video calls, being able to view what the presenter is sharing. Here the host checks her screen share is working.",
             "synonyms": [
-              "see my slides",
-              "see what I'm sharing"
+              "see what I'm sharing",
+              "see the screen share"
             ],
-            "antonyms": [
-              "it's frozen (the failed state)"
-            ],
+            "antonyms": [],
             "examples": [
-              "Can everyone see my screen? I'll start here.",
-              "I can't see your screen — it went black."
+              "Can you see my screen now, or is it still black?",
+              "I'll stop sharing so you can see your own screen."
             ],
-            "historicalEvolution": "'Screen' (from the room-divider word) became the display surface in computing; 'see my screen' is pure video-call era idiom."
+            "historicalEvolution": "A compositional phrase that became a fixed check with screen-sharing software in the 2000s and especially in remote work since 2020."
           },
           {
-            "term": "okay",
-            "chinese": "可以吗；行吗",
+            "term": "okay (adverb)",
+            "chinese": "清楚地；没问题地",
             "ipa": "/oʊˈkeɪ/",
-            "originalMeaning": "As a sentence-final tag it asks 'is that all right?' — checking that the shared screen is legible for everyone, not just visible.",
+            "originalMeaning": "Used as an adverb meaning \"adequately, without problems\". Here it asks whether everyone can see the screen properly.",
             "synonyms": [
-              "all right?",
-              "good?"
+              "all right",
+              "fine",
+              "clearly"
             ],
             "antonyms": [
-              "not okay (the answer it fears)"
+              "badly",
+              "poorly"
             ],
             "examples": [
-              "You can read the numbers okay?",
-              "Is this font big enough? — Yeah, okay here."
+              "Can you hear me okay?",
+              "The surgery went okay, but she needs rest."
             ],
-            "historicalEvolution": "'OK' began as a joking 1839 newspaper abbreviation of 'oll korrect' and became the most recognized word on earth; its tag-question use is a later conversational softener."
+            "historicalEvolution": "\"OK\" arose in 1830s Boston as a joke abbreviation of \"oll korrect\"; its adverbial use is a later American development."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/kæn ˈɛvɹiˌwʌn si maɪ skɹin oʊˈkeɪ/",
-          "fastIpa": "/kən ˈɛvɹiwʌn si maɪ skɹin oʊˈkeɪ/",
-          "carefulSpeakerGuide": "Can EV-ery-one SEE / my SCREEN / o-KAY?",
+          "slowIpa": "/kæn ˈɛvriˌwʌn ˈsi maɪ ˈskrin oʊˈkeɪ/",
+          "fastIpa": "/kən ˈɛvriwʌn ˈsi mə ˈskrin oʊˈkeɪ/",
+          "carefulSpeakerGuide": "can EV-ery-one SEE my SCREEN / o-KAY",
           "fastSpeechFeatures": [
-            "'Can' weakens to /kən/ in the question opener.",
-            "'Everyone' compresses to /ˈɛvɹiwʌn/ as before."
+            "\"Can\": unstressed at the start of a question, [kən].",
+            "\"my\": can weaken to [mə] in fast speech.",
+            "\"screen okay\": the /n/ links into the vowel of \"okay\"."
           ],
-          "intonationAndChunking": "Can everyone see my screen / okay? ↗ — the rise invites the group to answer; silence would prompt her to ask again.",
-          "keyDifference": "Careful delivery gives 'can' its full vowel; fluent delivery reduces it and saves the energy for SEE, SCREEN, and the rising OKAY."
+          "intonationAndChunking": "Can EVeryone see my SCREEN okAY? ↗ — a yes/no rise ending on \"okay\"; focus on \"screen\".",
+          "keyDifference": "Careful speech gives \"can\" and \"my\" full vowels; fluent speech reduces both so the line hangs on \"everyone\", \"screen\" and \"okay\"."
         },
         "grammar": {
-          "structure": "A yes/no question: modal 'Can' + subject 'everyone' + verb 'see' + object 'my screen' + the tag-like adverb 'okay'. 'Everyone' takes a singular verb form ('can'), as in sentence 08.",
+          "structure": "Yes/no question: modal \"Can\" + subject \"everyone\" + verb \"see\" + object \"my screen\" + adverb \"okay\".",
           "points": [
             {
-              "label": "Can for a capability check",
+              "label": "Yes/no question with a modal",
               "excerpt": "Can everyone see",
-              "explanation": "'Can' asks whether the situation permits the action (the share is visible), the standard modal for tech checks: 'Can you hear me?', 'Can you see the cursor?'"
+              "explanation": "The modal comes before the subject; \"everyone\" takes the base verb after a modal."
             },
             {
-              "label": "Sentence-final okay",
-              "excerpt": "my screen okay?",
-              "explanation": "The final 'okay' is an adverbial tag riding on the question; it broadens 'see' into 'see well enough', which is why the answer can be 'Yep, clear'."
+              "label": "Adverb okay in final position",
+              "excerpt": "okay",
+              "explanation": "\"Okay\" at the end modifies \"see\", meaning \"properly\"; it softens the question into a friendly check."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a laptop screen showing a freshly shared presentation with two participant tiles watching on the side, the host checking their reactions, bright office, natural light, no readable text, no logos, no watermark.",
-        "naturalSpeechIpa": "/kən ˈɛvɹiwʌn si maɪ skɹin oʊˈkeɪ/"
+        "imagePrompt": "Photorealistic 16:9 medium shot of a businesswoman leaning toward her laptop with a questioning look while sharing a presentation, colleague thumbnails visible at the edge of the screen, modern office with soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kən ˈɛvriwʌn ˈsi mə ˈskrin oʊˈkeɪ/"
       }
     },
     {
       "id": "18",
       "text": "Yep, clear on my end.",
       "speaker": "Tom",
-      "ipa": "/jɛp klɪɹ ɑn maɪ ɛnd/",
+      "ipa": "/ˈjɛp ˈklɪr ɑn maɪ ˈɛnd/",
       "image": "rednote/ning-001/18.webp",
       "sourcePanels": [
         69
@@ -1364,149 +1420,150 @@
         "translation": "嗯，我这边看得很清楚。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — 'Yep, clear on my end' is textbook American remote-work speech. 'On my end' (and its twin 'on your end') is how US speakers divide a call into two sides when confirming audio or video quality.",
+          "explanation": "Yes — characteristically American call-and-meeting speech; \"on my end\" is a staple of American remote-work talk.",
           "evidence": [
-            "'On my end' is the fixed phrase for 'from my side of the connection': 'It's clear on my end', 'There's an echo on your end'.",
-            "'Yep' is the casual affirmative, one notch more relaxed than 'yes', normal between colleagues."
+            "\"Yep\" is a casual American yes.",
+            "\"on my end\" means \"from my side of the connection\", used for audio, video, and technical checks.",
+            "The subject and verb (\"It's\") are dropped, typical of quick replies."
           ]
         },
         "terms": [
           {
             "term": "on my end",
-            "chinese": "在我这边（连接的这一端）",
-            "ipa": "/ɑn maɪ ɛnd/",
-            "originalMeaning": "At my side of the connection or arrangement. The metaphor treats the call as a line with two ends; each speaker can only vouch for their own end.",
+            "chinese": "我这边",
+            "ipa": "/ˈɑn maɪ ˈɛnd/",
+            "originalMeaning": "From my side or location, especially in a phone call, video call, or shared process. Here Tom confirms the screen looks clear to him.",
             "synonyms": [
               "on my side",
-              "for me",
-              "here"
+              "from where I am",
+              "for me"
             ],
             "antonyms": [
-              "on your end",
-              "on their end"
+              "on your end"
             ],
             "examples": [
-              "The audio is fine on my end.",
-              "Everything looks good on our end."
+              "Everything looks fine on my end, so it might be your Wi-Fi.",
+              "I'll handle the paperwork on my end."
             ],
-            "historicalEvolution": "'End' as one's side of a line or deal is older ('my end of the bargain'); telephony and then video calls made it the standard quality-report frame."
+            "historicalEvolution": "From \"end\" as one terminal of a telephone line (\"your end of the line\"); extended to any side of a shared task in modern American usage."
           },
           {
-            "term": "yep",
-            "chinese": "嗯；对（口语肯定）",
-            "ipa": "/jɛp/",
-            "originalMeaning": "An informal 'yes'. The final /p/ snaps the answer shut, giving it a brisk, confident feel that suits quick confirmations.",
+            "term": "Yep",
+            "chinese": "嗯；对",
+            "ipa": "/ˈjɛp/",
+            "originalMeaning": "An informal form of \"yes\", with a closed final /p/. Here it is Tom's quick confirmation.",
             "synonyms": [
-              "yeah",
-              "yes",
-              "uh-huh"
+              "Yeah",
+              "Yes",
+              "Uh-huh"
             ],
             "antonyms": [
-              "nope",
-              "nah"
+              "Nope",
+              "No"
             ],
             "examples": [
-              "— Can you see it? — Yep.",
-              "Yep, that was me."
+              "\"Did you lock the door?\" \"Yep.\"",
+              "Yep, that's the right address."
             ],
-            "historicalEvolution": "An American variant of 'yes' with an added lip-closing /p/, recorded from the late 19th century and now pan-American in casual speech."
+            "historicalEvolution": "An American colloquial variant of \"yes\", recorded from the late 19th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/jɛp klɪɹ ɑn maɪ ɛnd/",
-          "fastIpa": "/jɛp klɪɹ ɑn maɪ ɛnd/",
-          "carefulSpeakerGuide": "YEP, / CLEAR on my END.",
+          "slowIpa": "/ˈjɛp ˈklɪr ɑn ˈmaɪ ˈɛnd/",
+          "fastIpa": "/ˈjɛp ˈklɪr ɑn maɪ ˈɛnd/",
+          "carefulSpeakerGuide": "YEP, / CLEAR / on my END",
           "fastSpeechFeatures": [
-            "'Clear' carries a clean rhotic /ɹ/: /klɪɹ/.",
-            "The phrase is delivered in one quick breath group, typical of a confirmation."
+            "\"Yep\": the /p/ is unreleased, lips closing without a puff of air.",
+            "\"clear on\": the /r/ links into \"on\", [klɪr‿ɑn].",
+            "\"my end\": a light glide links the two, [maɪ‿ɛnd]."
           ],
-          "intonationAndChunking": "Yep, clear on my end. ↘ — short falling confirmation; nothing more is needed.",
-          "keyDifference": "Careful and fluent delivery nearly coincide; the speed and brevity themselves signal 'all good'."
+          "intonationAndChunking": "YEP, ↘ / CLEAR on my END ↘ — two quick falls; focus on \"clear\".",
+          "keyDifference": "Careful speech pauses between words; fluent speech links \"clear on my end\" into a single smooth unit."
         },
         "grammar": {
-          "structure": "The elliptical answer '(It is) clear on my end' with subject and copula dropped, prefaced by the affirmative particle 'Yep'.",
+          "structure": "Response word \"Yep,\" + verbless clause \"(It's) clear on my end\": adjective \"clear\" + prepositional phrase \"on my end\".",
           "points": [
             {
-              "label": "Ellipsis in quick answers",
+              "label": "Ellipsis of the subject and verb",
               "excerpt": "clear on my end",
-              "explanation": "Answers on calls drop the predictable frame ('It's...') and keep only the new information: clear, and where. The full form is 'It's clear on my end.'"
+              "explanation": "\"It's\" is dropped, leaving just the adjective and its location phrase, a common shortcut in quick replies."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a young man in a video-call tile giving a small nod of confirmation, relaxed expression, plain bright background, medium close-up, natural light, no text, no logos, no watermark.",
-        "naturalSpeechIpa": "/jɛp klɪɹ ɑn maɪ ɛnd/"
+        "imagePrompt": "Photorealistic 16:9 close-up of a young man on a video call giving a thumbs-up to his webcam with a relaxed smile, his monitor glowing with a shared presentation, home office in daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈjɛp ˈklɪr ɑn maɪ ˈɛnd/"
       }
     },
     {
       "id": "19",
       "text": "I can see it too.",
       "speaker": "同事",
-      "ipa": "/aɪ kən si ɪt tu/",
+      "ipa": "/aɪ kən ˈsi ɪt ˈtu/",
       "image": "rednote/ning-001/19.webp",
       "sourcePanels": [
         73
       ],
       "focus": "see it too",
       "analysis": {
-        "translation": "我也能看到了。",
+        "translation": "我也能看到。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the second participant chimes in with 'I can see it too', the natural way to add your confirmation after someone else's. The final 'too' is what makes it a me-also response rather than a fresh report.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere for adding a second confirmation.",
           "evidence": [
-            "Americans confirm in sequence with '...too': 'I can see it too', 'Works for me too'.",
-            "On calls, hosts often wait for exactly this second confirmation before proceeding."
+            "\"too\" at the end adds this speaker's confirmation to Tom's.",
+            "\"it\" refers to the shared screen."
           ]
         },
         "terms": [
           {
             "term": "too",
             "chinese": "也",
-            "ipa": "/tu/",
-            "originalMeaning": "In addition, also. Placed at the end of the clause, it aligns the speaker with the previous speaker — the whole social point of the line.",
+            "ipa": "/ˈtu/",
+            "originalMeaning": "Also, in addition, usually placed at the end of the clause. Here it adds this colleague's confirmation to Tom's.",
             "synonyms": [
-              "also",
-              "as well"
+              "as well",
+              "also"
             ],
             "antonyms": [
-              "either (in negative echoes: 'I can't see it either')"
+              "either (in negatives)"
             ],
             "examples": [
-              "I can hear you too.",
-              "That works for me too."
+              "I'd like a coffee too.",
+              "She's coming to the party too."
             ],
-            "historicalEvolution": "'Too' and 'to' were once the same word (Old English 'to'); the stressed form split off for the 'in addition' and 'excessively' senses."
+            "historicalEvolution": "A stressed form of \"to\" in Old English; the meaning \"also\" developed in Middle English and the spelling \"too\" settled by the 16th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ kæn si ɪt tu/",
-          "fastIpa": "/aɪ kən si ɪt tu/",
-          "carefulSpeakerGuide": "I can SEE it TOO.",
+          "slowIpa": "/aɪ kæn ˈsi ɪt ˈtu/",
+          "fastIpa": "/aɪ kən ˈsi ɪt ˈtu/",
+          "carefulSpeakerGuide": "I can SEE it TOO",
           "fastSpeechFeatures": [
-            "'Can' reduces to /kən/ because the stress belongs to SEE and TOO.",
-            "'See it' links smoothly: /si ɪt/."
+            "\"can\": unstressed, reduced to [kən].",
+            "\"it too\": the /t/ of \"it\" is unreleased before the /t/ of \"too\"."
           ],
-          "intonationAndChunking": "I can see it too. ↘ — a neat falling echo of Tom's confirmation, ending the check.",
-          "keyDifference": "Fluent delivery lightens 'can' and leans on TOO, the word that adds her voice to Tom's."
+          "intonationAndChunking": "I can see it TOO ↘ — the stress falls on \"too\", the new information.",
+          "keyDifference": "Careful speech gives \"can\" a full vowel and releases both /t/ sounds; fluent speech reduces \"can\" and holds the first /t/."
         },
         "grammar": {
-          "structure": "Subject 'I' + modal 'can' + verb 'see' + object 'it' + the additive adverb 'too' in final position.",
+          "structure": "Main clause: subject \"I\" + modal \"can\" + verb \"see\" + object \"it\" + additive adverb \"too\".",
           "points": [
             {
-              "label": "Final-position too",
+              "label": "Additive too in end position",
               "excerpt": "see it too",
-              "explanation": "'Too' goes at the end in conversation ('I can see it too'); 'also' would sit mid-clause ('I can also see it') and 'as well' is slightly more formal."
+              "explanation": "\"Too\" goes at the end in positive sentences; in negatives English uses \"either\" (\"I can't see it either\")."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a professional woman in a video-call tile in front of a bookshelf nodding that she can see the shared screen, pleasant expression, warm indoor light, medium close-up, no text, no logos, no watermark.",
-        "naturalSpeechIpa": "/aɪ kən si ɪt tu/"
+        "imagePrompt": "Photorealistic 16:9 close-up of a smiling female colleague nodding at her laptop camera during a video call, a shared presentation reflected softly in her glasses, home office with natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ kən ˈsi ɪt ˈtu/"
       }
     },
     {
       "id": "20",
       "text": "Great!",
       "speaker": "同事",
-      "ipa": "/ɡɹeɪt/",
+      "ipa": "/ˈɡreɪʔ/",
       "image": "rednote/ning-001/20.webp",
       "sourcePanels": [
         73
@@ -1515,64 +1572,64 @@
       "analysis": {
         "translation": "太好了！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a standalone 'Great!' is the standard American burst of approval once a check passes. It is positive without gushing, the exact register for a work call; the exclamation point in the caption matches the spoken lift.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere as an upbeat acknowledgment.",
           "evidence": [
-            "One-word evaluative responses ('Great!', 'Perfect!', 'Excellent!') are routine in US workplace talk.",
-            "After tech checks, 'Great!' is the host-and-group signal that the friction is over."
+            "\"Great!\" here closes the screen check and signals readiness to move on.",
+            "Americans use it constantly with \"Perfect!\" and \"Awesome!\" in meetings."
           ]
         },
         "terms": [
           {
-            "term": "great",
-            "chinese": "太好了；很好",
-            "ipa": "/ɡɹeɪt/",
-            "originalMeaning": "Originally 'large, coarse' in Old English; its evaluative sense 'excellent' now dominates speech, where as a one-word response it means 'that outcome pleases me'.",
+            "term": "Great!",
+            "chinese": "太好了",
+            "ipa": "/ˈɡreɪt/",
+            "originalMeaning": "An enthusiastic one-word reply of approval. Here it confirms the screen share works and the meeting can continue.",
             "synonyms": [
-              "perfect",
-              "excellent",
-              "awesome (more enthusiastic)"
+              "Perfect!",
+              "Awesome!",
+              "Excellent!"
             ],
             "antonyms": [
-              "terrible",
-              "awful"
+              "Uh-oh",
+              "Oh no"
             ],
             "examples": [
-              "— The client approved it. — Great!",
-              "Great, let's move on."
+              "\"We got the contract!\" \"Great!\"",
+              "\"Dinner's ready.\" \"Great, I'm starving.\""
             ],
-            "historicalEvolution": "From Old English 'great' (big, thick); the approval sense grew through 'great' as 'important, distinguished' into the modern all-purpose positive."
+            "historicalEvolution": "Old English grēat meant \"big\"; the colloquial \"excellent\" sense grew in the 19th century, and the interjection followed."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɡɹeɪt/",
-          "fastIpa": "/ɡɹeɪt/",
-          "carefulSpeakerGuide": "GREAT!",
+          "slowIpa": "/ˈɡreɪt/",
+          "fastIpa": "/ˈɡreɪʔ/",
+          "carefulSpeakerGuide": "GREAT",
           "fastSpeechFeatures": [
-            "The diphthong /eɪ/ is fully voiced and the final /t/ released — clipped delivery would sound sarcastic."
+            "\"Great\": the final /t/ is often a glottal stop or unreleased at the end of the utterance."
           ],
-          "intonationAndChunking": "Great! ↗↘ — a bright rise-fall; the energy, not the length, carries the approval.",
-          "keyDifference": "There is no reduced form; sincerity is performed by giving the single word full value."
+          "intonationAndChunking": "GREAT! ↘ — a high, bright start and a quick fall show enthusiasm.",
+          "keyDifference": "Careful speech releases the final /t/; casual speech cuts it off in the throat."
         },
         "grammar": {
-          "structure": "A one-word exclamatory response — an elliptical '(That's) great!' with the frame dropped, functioning as a complete speech act of approval.",
+          "structure": "A single adjective used as an exclamatory response.",
           "points": [
             {
-              "label": "Standalone adjective response",
+              "label": "Adjective as an exclamation",
               "excerpt": "Great!",
-              "explanation": "English allows evaluative adjectives to stand alone as responses; the missing 'That's' is supplied by the situation. Tone decides sincerity — flat delivery would flip it to sarcasm."
+              "explanation": "Short for \"That's great!\"; the exclamation point marks enthusiasm."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a woman in a video-call tile smiling with a small approving nod as a screen share comes through clearly, bookshelf behind her, warm light, medium close-up, no text, no logos, no watermark.",
-        "naturalSpeechIpa": "/ɡɹeɪt/"
+        "imagePrompt": "Photorealistic 16:9 close-up of a cheerful colleague on a video call smiling broadly and giving a small fist pump, a bright home office behind her, natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡreɪʔ/"
       }
     },
     {
       "id": "21",
       "text": "Let's quickly go over today's agenda.",
       "speaker": "Sara",
-      "ipa": "/lɛts ˈkwɪkli ɡoʊ ˈoʊvɚ təˈdeɪz əˈdʒɛndə/",
+      "ipa": "/lɛts ˈkwɪkli ɡoʊ ˈoʊvər təˈdeɪz əˈdʒɛndə/",
       "image": "rednote/ning-001/21.webp",
       "sourcePanels": [
         75
@@ -1581,89 +1638,89 @@
       "analysis": {
         "translation": "我们快速过一下今天的议程。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Let's go over the agenda' is what American hosts say before listing the topics. 'Go over' means review point by point (not 'discuss deeply'), and pairing it with 'quickly' promises the group this preamble will be brief.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere for previewing a meeting's plan.",
           "evidence": [
-            "'Go over' is the US phrasal verb for reviewing material: 'go over the agenda', 'go over the numbers'.",
-            "'Today's agenda' with the possessive is the natural collocation; '*the agenda of today' is not."
+            "\"go over\" means \"review, look through\" and is the usual verb for agendas and plans.",
+            "\"quickly\" before the verb is natural; \"Let's go over today's agenda real quick\" is a very casual American variant.",
+            "\"today's agenda\" uses the possessive of a time word, a standard pattern."
           ]
         },
         "terms": [
           {
             "term": "go over",
-            "chinese": "过一遍；梳理",
-            "ipa": "/ɡoʊ ˈoʊvɚ/",
-            "originalMeaning": "To pass across something step by step — eyes over a page, a team over a list. It promises coverage and order, not deep debate of each item.",
+            "chinese": "过一遍；仔细查看",
+            "ipa": "/ˈɡoʊ ˈoʊvər/",
+            "originalMeaning": "To review or examine something point by point; literally to move across. Here the host previews the meeting's topics.",
             "synonyms": [
-              "review",
               "run through",
+              "review",
               "walk through"
             ],
             "antonyms": [
-              "skip over",
-              "gloss over (cover superficially, often negatively)"
+              "skip",
+              "skim past"
             ],
             "examples": [
-              "Let's go over the plan once more.",
-              "Can we go over your comments?"
+              "Let's go over the plan one more time.",
+              "Can you go over my resume before I send it?"
             ],
-            "historicalEvolution": "The spatial 'travel across' sense of 'go over' extended to texts and lists; in meetings it became the standard verb for a structured review."
+            "historicalEvolution": "From the literal \"pass over\"; the sense \"examine, review\" is attested from the 17th–18th centuries."
           },
           {
             "term": "agenda",
             "chinese": "议程",
             "ipa": "/əˈdʒɛndə/",
-            "originalMeaning": "The list of items to be dealt with in a meeting. Latin for 'things to be done' — the word itself is a to-do list, which is why 'today's agenda' needs no extra 'list'.",
+            "originalMeaning": "A list of items to be discussed at a meeting. Here it is the meeting's plan.",
             "synonyms": [
               "schedule",
-              "lineup",
-              "docket (formal/legal)"
+              "rundown",
+              "plan"
             ],
-            "antonyms": [
-              "open floor (no set agenda)"
-            ],
+            "antonyms": [],
             "examples": [
-              "What's on the agenda?",
-              "Next on the agenda is hiring."
+              "The budget is first on the agenda.",
+              "Please send the agenda before the meeting."
             ],
-            "historicalEvolution": "Latin 'agenda' (things to be done, from 'agere', to do) entered English through church and committee usage and is now the universal meeting word."
+            "historicalEvolution": "Latin agenda \"things to be done\", plural of agendum; in English it became a singular noun meaning a meeting list in the 19th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/lɛts ˈkwɪkli ɡoʊ ˈoʊvɚ təˈdeɪz əˈdʒɛndə/",
-          "fastIpa": "/lɛts ˈkwɪkli ɡoʊ ˈoʊvɚ təˈdeɪz əˈdʒɛndə/",
-          "carefulSpeakerGuide": "Let's QUICK-ly / go O-ver / to-DAY's a-GEN-da.",
+          "slowIpa": "/ˈlɛts ˈkwɪkli ˈɡoʊ ˈoʊvər təˈdeɪz əˈdʒɛndə/",
+          "fastIpa": "/lɛts ˈkwɪkli ɡoʊ ˈoʊvər təˈdeɪz əˈdʒɛndə/",
+          "carefulSpeakerGuide": "let's QUICK-ly go O-ver / to-DAY'S a-GEN-da",
           "fastSpeechFeatures": [
-            "'Go over' links into /ɡoʊˈoʊvɚ/ with the rhotic ending.",
-            "'Agenda' stresses the middle syllable: a-GEN-da."
+            "\"go over\": a [w] glide links the two vowels, [ɡoʊ‿woʊvər].",
+            "\"over\": rhotic ending [ər].",
+            "\"today's agenda\": the /z/ links into the schwa of \"agenda\"."
           ],
-          "intonationAndChunking": "Let's quickly go over / today's agenda. ↘ — businesslike fall; 'quickly' is delivered fast, as if demonstrating.",
-          "keyDifference": "Fluent delivery compresses the frame and keeps GO OVER and AGENDA prominent; careful delivery spaces every word evenly."
+          "intonationAndChunking": "Let's QUICKly go OVer / toDAY'S aGENda ↘ — stress on \"quickly\" and \"agenda\".",
+          "keyDifference": "Careful speech separates \"go\" and \"over\"; fluent speech links them with a [w] glide."
         },
         "grammar": {
-          "structure": "'Let's' + the adverb 'quickly' + the phrasal verb 'go over' + the object 'today's agenda' (possessive determiner 'today's' + noun).",
+          "structure": "\"Let's\" + adverb \"quickly\" + phrasal verb \"go over\" + object \"today's agenda\".",
           "points": [
             {
-              "label": "Adverb placement",
+              "label": "Adverb before the verb after let's",
               "excerpt": "Let's quickly go over",
-              "explanation": "'Quickly' sits between 'let's' and the verb phrase, the neutral spot for manner adverbs in this construction; '*Let's go over quickly today's agenda' would split the phrasal verb from its object awkwardly."
+              "explanation": "The manner adverb sits right before the verb; \"Let's go over quickly today's agenda\" is unnatural because it splits verb and object."
             },
             {
-              "label": "Possessive time noun",
+              "label": "Possessive of a time noun",
               "excerpt": "today's agenda",
-              "explanation": "Time nouns take 's like owners: 'today's agenda', 'last week's progress', 'tomorrow's meeting' — a pattern this episode uses three times."
+              "explanation": "Time words take 's like people do (\"today's agenda\", \"last week's progress\"); \"the agenda of today\" sounds stiff."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a woman host at a conference table turning to the agenda portion of her presentation during a video call, composed and efficient, bright office, medium shot, natural light, no readable text, no logos, no watermark.",
-        "naturalSpeechIpa": "/lɛts ˈkwɪkli ɡoʊ ˈoʊvɚ təˈdeɪz əˈdʒɛndə/"
+        "imagePrompt": "Photorealistic 16:9 medium shot of a businesswoman pointing to a bulleted list on her shared screen during a video call, colleagues watching in thumbnails, the list shown as blurred shapes with no readable text, bright office. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/lɛts ˈkwɪkli ɡoʊ ˈoʊvər təˈdeɪz əˈdʒɛndə/"
       }
     },
     {
       "id": "22",
       "text": "First, we'll review last week's progress, then discuss the new product launch, and finally go over the timeline for the upcoming quarter.",
       "speaker": "Sara",
-      "ipa": "/fɚst wəl ɹiˈvju læst wiks ˈpɹɑɡɹɛs ðɛn dɪˈskʌs ðə nu ˈpɹɑdəkt lɔntʃ n̩ ˈfaɪnli ɡoʊ ˈoʊvɚ ðə ˈtaɪmlaɪn fɚ ði əpˈkʌmɪŋ ˈkwɔɹtɚ/",
+      "ipa": "/ˈfɝs wəl rɪˈvju ˈlæs ˈwiks ˈprɑɡrɛs ðɛn dɪˈskʌs ðə ˈnu ˈprɑdək ˈlɔntʃ ən ˈfaɪnəli ɡoʊ ˈoʊvər ðə ˈtaɪmlaɪn fər ði ˈʌpkʌmɪŋ ˈkwɔrɾər/",
       "image": "rednote/ning-001/22.webp",
       "sourcePanels": [
         83,
@@ -1673,134 +1730,126 @@
       ],
       "focus": "upcoming quarter",
       "analysis": {
-        "translation": "首先，我们回顾一下上周的进展，然后讨论新品发布，最后过一下下个季度的时间安排。",
+        "translation": "首先，我们回顾一下上周的进展，然后讨论新产品的发布，最后过一下下个季度的时间安排。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is the model American agenda rundown: the sequence markers 'First... then... and finally...' carry three parallel items under one 'we'll'. The video's captions delivered it in four pieces ('first we'll review...' / 'then discuss...' / 'and finally go over the' / 'timeline for the upcoming quarter'); spoken as one sentence, exactly as consolidated here, it is how a US host actually says it.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere for laying out a meeting's agenda in order.",
           "evidence": [
-            "'First / then / finally' is the taught-in-America enumeration frame for agendas, instructions, and status meetings.",
-            "'Product launch' and 'upcoming quarter' are standard US business collocations; 'timeline' is the default word for a schedule with milestones."
+            "\"First … then … and finally\" is the standard frame for a spoken sequence.",
+            "\"product launch\" and \"upcoming quarter\" are normal business collocations; in speech \"next quarter\" is slightly more common than \"upcoming quarter\".",
+            "Repeating \"go over\" from the previous line is natural in speech."
           ]
         },
         "terms": [
           {
-            "term": "go over",
-            "chinese": "过一遍；梳理",
-            "ipa": "/ɡoʊ ˈoʊvɚ/",
-            "originalMeaning": "To review step by step. Here it governs 'the timeline', promising an ordered pass through the quarter's dates rather than a deep negotiation of each one.",
-            "synonyms": [
-              "review",
-              "run through",
-              "walk through"
-            ],
-            "antonyms": [
-              "skip over",
-              "gloss over"
-            ],
-            "examples": [
-              "Let's go over the timeline before we commit.",
-              "She went over the results with the team."
-            ],
-            "historicalEvolution": "The spatial 'travel across' sense extended to documents and schedules, becoming the default meeting verb for structured review."
-          },
-          {
-            "term": "upcoming quarter",
-            "chinese": "下个季度；即将到来的季度",
-            "ipa": "/əpˈkʌmɪŋ ˈkwɔɹtɚ/",
-            "originalMeaning": "The next three-month business period, the unit US companies plan and report in (Q1–Q4). 'Upcoming' marks it as the one now approaching.",
-            "synonyms": [
-              "next quarter",
-              "the coming quarter"
-            ],
-            "antonyms": [
-              "last quarter",
-              "the previous quarter"
-            ],
-            "examples": [
-              "Hiring slows in the upcoming quarter.",
-              "What's the roadmap for the upcoming quarter?"
-            ],
-            "historicalEvolution": "'Quarter' for a fourth of the year became the backbone of corporate reporting in the 20th century; 'upcoming' (up + coming) is the plain American adjective for 'about to arrive'."
-          },
-          {
             "term": "product launch",
-            "chinese": "产品发布；新品上市",
-            "ipa": "/ˈpɹɑdəkt lɔntʃ/",
-            "originalMeaning": "The event and process of releasing a new product to the market. 'Launch' borrows the ship/rocket image of sending something out that cannot be called back.",
+            "chinese": "产品发布",
+            "ipa": "/ˈprɑdəkt ˌlɔntʃ/",
+            "originalMeaning": "The introduction of a new product to the market, with the events and planning around it. Here it is the second agenda item.",
             "synonyms": [
-              "release",
+              "product release",
               "rollout",
-              "debut"
+              "go-to-market"
             ],
             "antonyms": [
-              "sunset (retiring a product)",
+              "product recall",
               "discontinuation"
             ],
             "examples": [
-              "The product launch is set for March.",
-              "Launch day went smoothly."
+              "The product launch got pushed back to March.",
+              "Marketing is planning a big product launch event."
             ],
-            "historicalEvolution": "'Launch' (Old North French 'lancier', to hurl) moved from ships to rockets to products as marketing adopted the drama of liftoff."
+            "historicalEvolution": "\"Launch\" originally meant to hurl or to set a boat afloat; the figurative \"introduce to the public\" is common from the 20th century."
           },
           {
-            "term": "timeline",
-            "chinese": "时间安排；时间线",
-            "ipa": "/ˈtaɪmˌlaɪn/",
-            "originalMeaning": "A schedule laid out as a line of dated milestones. In planning meetings it is the shared picture of what happens when.",
+            "term": "upcoming quarter",
+            "chinese": "下个季度",
+            "ipa": "/ˈʌpˌkʌmɪŋ ˈkwɔrtər/",
+            "originalMeaning": "The next three-month period of the business year. Here it is the period the timeline covers.",
             "synonyms": [
-              "schedule",
-              "roadmap (for longer horizons)"
+              "next quarter",
+              "coming quarter",
+              "the quarter ahead"
             ],
             "antonyms": [
-              "ad hoc (no timeline)"
+              "last quarter",
+              "previous quarter"
             ],
             "examples": [
-              "The timeline slips by two weeks.",
-              "Can you share the launch timeline?"
+              "We're hiring two engineers in the upcoming quarter.",
+              "Sales targets for the upcoming quarter are higher."
             ],
-            "historicalEvolution": "Originally a drawn line representing time in chronology charts; project management turned it into the standard word for a dated plan."
+            "historicalEvolution": "\"Quarter\" (from Latin quartarius \"a fourth part\") has meant a three-month period since late Middle English; \"upcoming\" became common in American English in the 20th century."
+          },
+          {
+            "term": "review progress",
+            "chinese": "回顾进展",
+            "ipa": "/rɪˈvju ˈprɑɡrɛs/",
+            "originalMeaning": "To look back over what has been accomplished so far. Here it is the first agenda item, last week's work.",
+            "synonyms": [
+              "recap",
+              "check in on progress",
+              "look back at"
+            ],
+            "antonyms": [
+              "ignore",
+              "skip"
+            ],
+            "examples": [
+              "The coach reviews our progress every Friday.",
+              "Let's review progress on the website before we add new features."
+            ],
+            "historicalEvolution": "\"Review\" from French revue \"a seeing again\"; \"progress\" from Latin progressus \"a going forward\"; the collocation is standard in workplace English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/fɚst wil ɹiˈvju læst wiks ˈpɹɑˌɡɹɛs ðɛn dɪˈskʌs ðə nu ˈpɹɑdəkt lɔntʃ ənd ˈfaɪnəli ɡoʊ ˈoʊvɚ ðə ˈtaɪmˌlaɪn fɔɹ ði əpˈkʌmɪŋ ˈkwɔɹtɚ/",
-          "fastIpa": "/fɚst wəl ɹiˈvju læst wiks ˈpɹɑɡɹɛs ðɛn dɪˈskʌs ðə nu ˈpɹɑdəkt lɔntʃ n̩ ˈfaɪnli ɡoʊ ˈoʊvɚ ðə ˈtaɪmlaɪn fɚ ði əpˈkʌmɪŋ ˈkwɔɹtɚ/",
-          "carefulSpeakerGuide": "FIRST, / we'll re-VIEW last week's PROG-ress, / then dis-CUSS the new PROD-uct LAUNCH, / and FI-nal-ly go O-ver the TIME-line / for the up-COM-ing QUAR-ter.",
+          "slowIpa": "/ˈfɝst wil rɪˈvju ˈlæst ˈwiks ˈprɑɡrɛs ðɛn dɪˈskʌs ðə ˈnu ˈprɑdəkt ˈlɔntʃ ænd ˈfaɪnəli ˈɡoʊ ˈoʊvər ðə ˈtaɪmˌlaɪn fɔr ði ˈʌpˌkʌmɪŋ ˈkwɔrtər/",
+          "fastIpa": "/ˈfɝs wəl rɪˈvju ˈlæs ˈwiks ˈprɑɡrɛs ðɛn dɪˈskʌs ðə ˈnu ˈprɑdək ˈlɔntʃ ən ˈfaɪnəli ɡoʊ ˈoʊvər ðə ˈtaɪmlaɪn fər ði ˈʌpkʌmɪŋ ˈkwɔrɾər/",
+          "carefulSpeakerGuide": "FIRST, / we'll re-VIEW last WEEK'S PROG-ress, / then dis-CUSS the new PROD-uct LAUNCH, / and FI-nal-ly go O-ver the TIME-line / for the UP-com-ing QUAR-ter",
           "fastSpeechFeatures": [
-            "'We'll' reduces to /wəl/ and 'and' to a syllabic /n̩/ in the rapid rundown.",
-            "List intonation keeps a level or slight rise on the first two items and reserves the fall for the last."
+            "\"First, we'll\": the /t/ of \"first\" drops before /w/, [ˈfɝs wəl].",
+            "\"last week's\": the /t/ drops between /s/ and /w/, [ˈlæs ˈwiks].",
+            "\"product launch\": the /t/ drops before /l/, [ˈprɑdək ˈlɔntʃ].",
+            "\"quarter\": the /t/ is flapped after /r/, [ˈkwɔrɾər].",
+            "\"and finally\": \"and\" reduces to [ən]."
           ],
-          "intonationAndChunking": "First, we'll review last week's progress ↗ / then discuss the new product launch ↗ / and finally go over the timeline for the upcoming quarter ↘ — rises hold the list open; the final fall closes it.",
-          "keyDifference": "Careful delivery pronounces every marker and verb in full; fluent delivery compresses 'we'll' and 'and', letting FIRST–THEN–FINALLY and the three verbs carry the structure."
+          "intonationAndChunking": "FIRST, ↗ / we'll review last week's PROGress, ↗ / then discuss the new product LAUNCH, ↗ / and FInally go over the TIMEline for the upcoming QUARter ↘ — rising list intonation on each item, with a final fall marking the end of the list.",
+          "keyDifference": "Careful speech pronounces every /t/ in the consonant clusters; fluent speech drops them in \"first\", \"last\" and \"product\" and flaps \"quarter\", keeping the list moving."
         },
         "grammar": {
-          "structure": "One sentence with a single subject and modal ('we'll') governing three coordinated verb phrases — 'review last week's progress', '(then) discuss the new product launch', 'and finally go over the timeline for the upcoming quarter' — sequenced by the adverbs 'First', 'then', and 'finally'. The last two verb phrases share the subject and 'will' by ellipsis.",
+          "structure": "Sequencer \"First,\" + main clause \"we'll review last week's progress\" + coordinated verb phrases \"then discuss the new product launch\" and \"and finally go over the timeline for the upcoming quarter\", sharing the subject \"we\" and \"will\".",
           "points": [
             {
-              "label": "Shared subject across the list",
-              "excerpt": "we'll review last week's progress, then discuss",
-              "explanation": "'Then discuss' has no subject or modal of its own; it borrows 'we'll' from the first item. This ellipsis is why the video's separate captions are fragments of one sentence, not three sentences."
+              "label": "Sequence adverbs",
+              "excerpt": "First,",
+              "explanation": "\"First … then … finally\" orders the items; each marker starts a new step, which helps listeners follow a spoken list."
             },
             {
-              "label": "Sequence markers",
-              "excerpt": "and finally go over the timeline",
-              "explanation": "'And finally' closes an enumeration; pairing it with 'First' at the start brackets the whole list so listeners can count items as they arrive."
+              "label": "Coordinated verb phrases with shared subject and modal",
+              "excerpt": "then discuss the new product launch",
+              "explanation": "\"We'll\" is not repeated; \"discuss\" and \"go over\" share it, avoiding the heavy \"then we'll discuss … and finally we'll go over\"."
             },
             {
-              "label": "Possessive time phrases",
-              "excerpt": "last week's progress",
-              "explanation": "'Last week's' works like 'today's': a time noun with 's modifies the following noun, meaning 'the progress of last week'."
+              "label": "Will for planned agenda items",
+              "excerpt": "we'll review",
+              "explanation": "\"Will\" presents the agenda as what will happen in the meeting; \"We're going to review\" is equally natural."
+            },
+            {
+              "label": "Prepositional phrase modifying a noun",
+              "excerpt": "the timeline for the upcoming quarter",
+              "explanation": "\"For\" links the timeline to the period it covers; \"of\" would be less natural here."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a woman host speaking to a video call while a three-part agenda slide is shared on the laptop screen, two participants listening in side tiles, bright conference room, natural light, no readable text, no logos, no watermark.",
-        "naturalSpeechIpa": "/fɚst wəl ɹiˈvju læst wiks ˈpɹɑɡɹɛs ðɛn dɪˈskʌs ðə nu ˈpɹɑdəkt lɔntʃ n̩ ˈfaɪnli ɡoʊ ˈoʊvɚ ðə ˈtaɪmlaɪn fɚ ði əpˈkʌmɪŋ ˈkwɔɹtɚ/"
+        "imagePrompt": "Photorealistic 16:9 medium shot of a businesswoman counting off points on her fingers while presenting to colleagues on a video call, her shared screen showing three blurred sections, bright modern office in daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈfɝs wəl rɪˈvju ˈlæs ˈwiks ˈprɑɡrɛs ðɛn dɪˈskʌs ðə ˈnu ˈprɑdək ˈlɔntʃ ən ˈfaɪnəli ɡoʊ ˈoʊvər ðə ˈtaɪmlaɪn fər ði ˈʌpkʌmɪŋ ˈkwɔrɾər/"
       }
     },
     {
       "id": "23",
       "text": "Got it.",
       "speaker": "Tom",
-      "ipa": "/ˈɡɑɾɪt/",
+      "ipa": "/ˈɡɑɾɪʔ/",
       "image": "rednote/ning-001/23.webp",
       "sourcePanels": [
         103
@@ -1809,65 +1858,65 @@
       "analysis": {
         "translation": "明白了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Got it' is the standard American acknowledgment that information has been received and understood. It is the spoken twin of the thumbs-up reaction, used constantly in US meetings and chats.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere, and especially frequent in American speech, for confirming you understand.",
           "evidence": [
-            "'Got it' confirms comprehension, not physical receipt, in modern US usage.",
-            "It answers instructions and summaries: 'Got it, thanks' is a complete exchange."
+            "\"Got it\" is a clipped \"I've got it\", meaning \"I understand\".",
+            "It is short and informal, common in meetings, texts, and instructions."
           ]
         },
         "terms": [
           {
-            "term": "got it",
-            "chinese": "明白了；收到",
-            "ipa": "/ˈɡɑɾɪt/",
-            "originalMeaning": "Short for 'I have got it' — originally physically grasping something, now grasping it mentally: the message has landed and been understood.",
+            "term": "Got it",
+            "chinese": "明白了；知道了",
+            "ipa": "/ˈɡɑt ɪt/",
+            "originalMeaning": "An informal way to say \"I understand\" or \"noted\"; literally \"I have received it\". Here Tom acknowledges the agenda.",
             "synonyms": [
-              "understood",
-              "copy that (radio style)",
-              "makes sense"
+              "Understood",
+              "Makes sense",
+              "Noted"
             ],
             "antonyms": [
               "I'm lost",
-              "didn't follow that"
+              "I don't follow"
             ],
             "examples": [
-              "— Send it by Friday. — Got it.",
-              "Got it, I'll update the doc."
+              "\"Turn left at the light.\" \"Got it.\"",
+              "\"The report's due Thursday.\" \"Got it, thanks.\""
             ],
-            "historicalEvolution": "'Get' in its 'obtain/grasp' sense (Old Norse 'geta') extended to mental grasp; the clipped past form 'got it' became the default acknowledgment in the phone and chat eras."
+            "historicalEvolution": "From \"get\" in the sense \"grasp, understand\" (17th century onward); the clipped reply \"Got it\" is widespread in modern colloquial English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɡɑt ɪt/",
-          "fastIpa": "/ˈɡɑɾɪt/",
-          "carefulSpeakerGuide": "GOT it.",
+          "slowIpa": "/ˈɡɑt ɪt/",
+          "fastIpa": "/ˈɡɑɾɪʔ/",
+          "carefulSpeakerGuide": "GOT it",
           "fastSpeechFeatures": [
-            "The /t/ between vowels flaps, so 'got it' sounds like 'GOD-it' /ˈɡɑɾɪt/.",
-            "The two syllables compress into a single quick beat."
+            "\"Got it\": the /t/ of \"got\" flaps before the vowel, [ˈɡɑɾɪt].",
+            "\"it\": the final /t/ is often a glottal stop, [ɪʔ]."
           ],
-          "intonationAndChunking": "Got it. ↘ — a compact fall that closes the exchange; adding a rise would make it a question ('Got it?').",
-          "keyDifference": "Careful delivery separates 'got' and 'it' with a hard /t/; natural delivery flaps it into one word-like unit."
+          "intonationAndChunking": "GOT it ↘ — a quick fall on \"got\".",
+          "keyDifference": "Careful speech releases both /t/ sounds; fluent American speech says \"GAH-dih'\"."
         },
         "grammar": {
-          "structure": "An elliptical sentence: '(I) got it' — subject dropped, 'got' as the past form of 'get' doing present-perfect duty ('I have understood').",
+          "structure": "Ellipted clause \"(I've) got it\": verb \"got\" + object \"it\".",
           "points": [
             {
-              "label": "Got for understood",
+              "label": "Ellipsis of the subject and auxiliary",
               "excerpt": "Got it",
-              "explanation": "Here 'got' does not report a past purchase; the formula means 'I understand now'. Compare 'I get it' (general understanding) with 'Got it' (this specific message, received)."
+              "explanation": "\"I've\" is dropped, as in many short confirmations; the meaning is present (\"I understand\"), not past."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a young man in a video-call tile nodding once in acknowledgment, attentive expression, plain bright background, medium close-up, natural light, no text, no logos, no watermark.",
-        "naturalSpeechIpa": "/ˈɡɑɾɪt/"
+        "imagePrompt": "Photorealistic 16:9 close-up of a young man on a video call nodding and jotting a note on a pad beside his laptop, attentive expression, home office with soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡɑɾɪʔ/"
       }
     },
     {
       "id": "24",
       "text": "All right.",
       "speaker": "Tom",
-      "ipa": "/ɔl ˈɹaɪt/",
+      "ipa": "/ɔˈraɪʔ/",
       "image": "rednote/ning-001/24.webp",
       "sourcePanels": [
         103
@@ -1876,65 +1925,64 @@
       "analysis": {
         "translation": "好的。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — as a standalone reply, 'All right' accepts what was just laid out and signals readiness to proceed. Spelled as two words it is the standard form in American writing; the caption's lowercase styling does not change the phrase.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere as an acknowledgment or a signal of readiness.",
           "evidence": [
-            "US speakers answer plans with a standalone 'All right' meaning 'accepted, let's proceed'.",
-            "Paired after 'Got it', it adds a note of willingness, not just comprehension."
+            "\"All right\" here works like \"okay\", accepting the plan.",
+            "Spelled \"alright\" in casual writing, but \"all right\" is the standard form."
           ]
         },
         "terms": [
           {
-            "term": "all right",
+            "term": "All right",
             "chinese": "好的；行",
-            "ipa": "/ɔl ˈɹaɪt/",
-            "originalMeaning": "Literally 'everything is right'; as a response token it certifies the preceding plan as satisfactory and gives the floor back to the host.",
+            "ipa": "/ɔl ˈraɪt/",
+            "originalMeaning": "An expression of agreement or acknowledgment, similar to \"okay\". Here Tom signals he is ready to continue.",
             "synonyms": [
-              "okay",
-              "sounds good",
-              "perfect"
+              "Okay",
+              "Sure",
+              "Sounds good"
             ],
             "antonyms": [
-              "not okay",
-              "hold on (objecting)"
+              "No way",
+              "Hold on"
             ],
             "examples": [
-              "— We'll start with the update. — All right.",
-              "All right, I'm in."
+              "\"Meet me at the front at six.\" \"All right.\"",
+              "All right, I'll call you later."
             ],
-            "historicalEvolution": "From the literal phrase 'all (is) right'; like its cousin 'okay' it became a general-purpose acceptance signal in American conversation."
+            "historicalEvolution": "From Old English eall riht \"entirely correct\"; the response use meaning \"okay\" is colloquial since the 19th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɔl ɹaɪt/",
-          "fastIpa": "/ɔl ˈɹaɪt/",
-          "carefulSpeakerGuide": "All RIGHT.",
+          "slowIpa": "/ɔl ˈraɪt/",
+          "fastIpa": "/ɔˈraɪʔ/",
+          "carefulSpeakerGuide": "all RIGHT",
           "fastSpeechFeatures": [
-            "Stress sits firmly on RIGHT; 'all' is a quick lead-in.",
-            "The final /t/ is released to keep it from sounding grudging."
+            "\"All right\": the /l/ weakens before /r/ and the final /t/ is a glottal stop, [ɔˈraɪʔ]."
           ],
-          "intonationAndChunking": "All right. ↘ — settled falling tone; a flat or rising delivery could sound reluctant or questioning.",
-          "keyDifference": "Little reduces; the meaning is carried by the confident fall and the stress on RIGHT."
+          "intonationAndChunking": "all RIGHT ↘ — a short fall shows acceptance.",
+          "keyDifference": "Careful speech keeps the /l/ and releases the /t/; fluent speech blends it into \"aw-RIGH'\"."
         },
         "grammar": {
-          "structure": "A standalone response token — historically the predicate of '(That's) all right' with the frame dropped, functioning as acceptance rather than description.",
+          "structure": "Fixed response phrase: \"All\" (intensifier) + \"right\".",
           "points": [
             {
-              "label": "Response token vs. description",
+              "label": "Fixed expression",
               "excerpt": "All right",
-              "explanation": "The same words describe ('The answers are all right' = all correct) and respond ('All right.' = accepted). Position and intonation decide which job they do."
+              "explanation": "Used as a complete reply meaning \"okay\"; \"all\" intensifies \"right\" rather than meaning \"everything\"."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a young man in a video-call tile giving a settled nod of agreement, ready to begin, plain bright background, medium close-up, natural light, no text, no logos, no watermark.",
-        "naturalSpeechIpa": "/ɔl ˈɹaɪt/"
+        "imagePrompt": "Photorealistic 16:9 close-up of a young man on a video call giving a brief nod and settling back in his chair with his notes ready, home office with soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɔˈraɪʔ/"
       }
     },
     {
       "id": "25",
       "text": "Shall we begin with the progress update?",
       "speaker": "Sara",
-      "ipa": "/ʃəl wi bɪˈɡɪn wɪð ðə ˈpɹɑɡɹɛs ˈʌpdeɪt/",
+      "ipa": "/ʃəl wi bɪˈɡɪn wɪ ðə ˈprɑɡrɛs ˈʌpdeɪt/",
       "image": "rednote/ning-001/25.webp",
       "sourcePanels": [
         110,
@@ -1942,83 +1990,107 @@
       ],
       "focus": "Shall we",
       "analysis": {
-        "translation": "我们先从进展汇报开始吧？",
+        "translation": "我们先从进度汇报开始好吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — and this is the episode's teaching point. The video first shows 'Should we begin with the progress update?' and then corrects 'should' to 'shall' (the caption strikes 'should' through and writes 'shall' above it). In American business English, 'Shall we...?' is the standard formula for proposing a joint next step — it suggests, it does not ask about duty. 'Should we...?' is not wrong English, but it asks whether something is advisable or required, which subtly changes the meaning; for a host proposing 'let's start with X', 'Shall we' (or 'Let's...' / 'How about we...?') is the natural choice. Note that 'shall' survives in modern AmE mainly in this fixed 'Shall we/I...?' frame — it is not a general future marker in US speech.",
+          "status": "shared",
+          "explanation": "Yes — natural, though \"Shall we…?\" is a bit formal in American English; Americans equally say \"Should we start with the progress update?\" or \"Let's start with the progress update.\"",
           "evidence": [
-            "'Shall we begin?' / 'Shall we get started?' are set phrases in US meetings, weddings, and presentations — the suggestion frame, not British formality.",
-            "'Should we begin?' would be heard as 'Is it advisable/required for us to begin?', a genuinely different question.",
-            "Outside this frame, Americans almost never use 'shall' for the future; 'will' does that job."
+            "\"Shall we…?\" survives in American English mainly as a polite suggestion, and it sounds slightly formal or British-flavored.",
+            "\"Should we begin with…?\" is also fully natural in American speech as a suggestion, so the caption's wording was not wrong for American English.",
+            "\"begin with\" introduces the first item; \"start with\" is more common in casual speech.",
+            "\"progress update\" is a standard workplace term for a status report."
           ]
         },
         "terms": [
           {
-            "term": "shall we",
-            "chinese": "我们……吧？（提议句式）",
-            "ipa": "/ʃəl wi/",
-            "originalMeaning": "A fixed proposal formula: 'Shall we + verb?' invites the group to agree to a joint action. The modal 'shall' with 'we' asks for the group's will, which is why it functions as a suggestion rather than a question about rules.",
+            "term": "Shall we",
+            "chinese": "我们……好吗",
+            "ipa": "/ˈʃæl wi/",
+            "originalMeaning": "A polite way to suggest doing something together, inviting agreement. Here the host proposes moving to the first agenda item.",
             "synonyms": [
-              "let's",
-              "how about we",
-              "why don't we"
+              "Should we",
+              "Let's",
+              "How about we"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Shall we grab lunch after this?",
+              "It's getting late. Shall we head out?"
+            ],
+            "historicalEvolution": "\"Shall\" comes from Old English sceal \"must, owe\"; in American English its use has narrowed largely to suggestions like \"Shall we?\" and legal language."
+          },
+          {
+            "term": "begin with",
+            "chinese": "从……开始",
+            "ipa": "/bɪˈɡɪn wɪð/",
+            "originalMeaning": "To start a sequence with a particular item. Here it names the first agenda topic.",
+            "synonyms": [
+              "start with",
+              "kick off with",
+              "open with"
             ],
             "antonyms": [
-              "we must (an order, not a proposal)"
+              "end with",
+              "finish with"
             ],
             "examples": [
-              "Shall we begin?",
-              "Shall we move on to the next item?"
+              "Let's begin with a quick round of introductions.",
+              "The tour begins with the old library."
             ],
-            "historicalEvolution": "'Shall' (Old English 'sceal', to owe/must) once marked obligation and formal futures, especially in British usage; in American English it retreated to this suggestion formula and legal drafting, where the formula remains fully alive."
+            "historicalEvolution": "\"Begin\" from Old English beginnan; \"begin with\" for the first item in a series is standard from Middle English."
           },
           {
             "term": "progress update",
-            "chinese": "进展汇报；进度更新",
-            "ipa": "/ˈpɹɑɡɹɛs əpˈdeɪt/",
-            "originalMeaning": "A short report on how work has advanced since last time — the standing first item of status meetings. As a compound noun it names a genre of report, not just any news.",
+            "chinese": "进度汇报",
+            "ipa": "/ˈprɑɡrɛs ˌʌpdeɪt/",
+            "originalMeaning": "A short report on how much of a project has been done. Here it is the first meeting item.",
             "synonyms": [
               "status update",
-              "progress report"
+              "status report",
+              "check-in"
             ],
-            "antonyms": [
-              "deep dive (the detailed opposite)"
-            ],
+            "antonyms": [],
             "examples": [
-              "Let's start with the progress update from engineering.",
-              "Send a written progress update before Friday."
+              "Send me a progress update by end of day.",
+              "The client wants a weekly progress update."
             ],
-            "historicalEvolution": "'Progress' (Latin 'progressus', a going forward) plus the computing-era noun 'update' formed the standard status-meeting compound as recurring team syncs became routine."
+            "historicalEvolution": "\"Update\" as a noun meaning \"latest information\" became common in the mid-20th century; the compound is standard in modern workplace English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ʃæl wi bɪˈɡɪn wɪð ðə ˈpɹɑˌɡɹɛs əpˈdeɪt/",
-          "fastIpa": "/ʃəl wi bɪˈɡɪn wɪð ðə ˈpɹɑɡɹɛs ˈʌpdeɪt/",
-          "carefulSpeakerGuide": "SHALL we / be-GIN / with the PROG-ress up-DATE?",
+          "slowIpa": "/ˈʃæl wi bɪˈɡɪn wɪð ðə ˈprɑɡrɛs ˈʌpˌdeɪt/",
+          "fastIpa": "/ʃəl wi bɪˈɡɪn wɪ ðə ˈprɑɡrɛs ˈʌpdeɪt/",
+          "carefulSpeakerGuide": "SHALL we be-GIN / with the PROG-ress UP-date",
           "fastSpeechFeatures": [
-            "'Shall' weakens to /ʃəl/ in the formula; a heavy full /ʃæl/ would sound ceremonial.",
-            "'Progress update' stresses PROG-ress and DATE in careful speech, PROG-ress UP-date in flow."
+            "\"Shall\": unstressed at the start of a question, it can weaken to [ʃəl].",
+            "\"with the\": the two /ð/ sounds merge into one, [wɪðə].",
+            "\"update\": the final /t/ is often unreleased."
           ],
-          "intonationAndChunking": "Shall we begin / with the progress update? ↗ — the gentle rise invites agreement; it is a proposal wearing question form.",
-          "keyDifference": "Careful delivery can sound stiff with a full 'shall'; fluent American delivery lightens it to /ʃəl/ and lets the rise do the inviting."
+          "intonationAndChunking": "Shall we beGIN / with the PROGress update? ↗ — a polite yes/no rise; focus on \"progress\", the first item.",
+          "keyDifference": "Careful speech gives \"shall\" a full [æ] and separates \"with the\"; fluent speech weakens \"shall\" and merges the two /ð/ sounds."
         },
         "grammar": {
-          "structure": "A yes/no interrogative: modal 'Shall' + subject 'we' + bare infinitive 'begin' + the prepositional phrase 'with the progress update' naming the starting item.",
+          "structure": "Yes/no question used as a suggestion: modal \"Shall\" + subject \"we\" + verb \"begin\" + prepositional phrase \"with the progress update\".",
           "points": [
             {
-              "label": "Shall for proposals",
+              "label": "Shall we for a suggestion",
               "excerpt": "Shall we begin",
-              "explanation": "With first-person subjects, 'shall' proposes joint action ('Shall we begin?' = 'Let's begin — agreed?'). 'Should' would import obligation or advisability — the exact confusion the video corrects by striking 'should' through."
+              "explanation": "\"Shall we…?\" offers a group action and invites agreement; in American English \"Should we…?\" and \"Let's…\" do the same job, slightly more casually."
             },
             {
-              "label": "Begin with + item",
+              "label": "Begin with + noun phrase",
               "excerpt": "begin with the progress update",
-              "explanation": "'Begin with X' names the first item of a sequence; the alternatives are 'start with' (equally natural) and 'kick off with' (more energetic)."
+              "explanation": "\"With\" introduces the first item in a sequence; \"begin the progress update\" would mean starting that item itself, not choosing it as first."
+            },
+            {
+              "label": "Noun + noun compound",
+              "excerpt": "progress update",
+              "explanation": "\"Progress\" modifies \"update\" (an update about progress); the first noun stays uncountable and unmarked."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a woman host at a conference table looking up from her laptop to invite her video-call colleagues to begin the first agenda item, warm expectant expression, bright office, medium shot, natural light, no text, no logos, no watermark.",
-        "naturalSpeechIpa": "/ʃəl wi bɪˈɡɪn wɪð ðə ˈpɹɑɡɹɛs ˈʌpdeɪt/"
+        "imagePrompt": "Photorealistic 16:9 medium shot of a businesswoman smiling at her webcam with an inviting open-hand gesture as a video-call grid of colleagues nods on her laptop, a progress chart shown as blurred shapes on screen, bright modern office. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʃəl wi bɪˈɡɪn wɪ ðə ˈprɑɡrɛs ˈʌpdeɪt/"
       },
       "sourceText": "Should we begin with the progress update?"
     }

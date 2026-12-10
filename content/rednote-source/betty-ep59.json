@@ -13,91 +13,100 @@
       "id": "01",
       "text": "Oh no, it's clogged again.",
       "speaker": "Betty",
-      "ipa": "/oʊ noʊ ɪts klɑɡd əˈɡɛn/",
+      "ipa": "/oʊ ˈnoʊ ɪts ˈklɑɡdəˈɡɛn/",
       "image": "rednote/betty-ep59/01.webp",
       "sourcePanels": [
         2
       ],
       "focus": "clogged again",
       "analysis": {
-        "translation": "糟了，又堵了。",
+        "translation": "完了，又堵了。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — oh no plus a clogged drain or toilet is the standard American household-disaster opening, and again does the emotional work: this has happened before and she is already tired of it.",
+          "explanation": "Yes — natural American English, and \"clogged\" for a blocked toilet or drain is the characteristically American word (British English more often says \"blocked\").",
           "evidence": [
-            "Clogged is the everyday American word for a blocked toilet or drain (a clogged toilet, a clogged sink).",
-            "Again as the final word converts a report into a complaint — the history is the grievance."
+            "\"clogged\" is the standard American word for a toilet, sink, or drain that won't drain.",
+            "\"Oh no,\" is the natural reaction to a small domestic disaster.",
+            "\"again\" at the end signals a repeated problem and the frustration that goes with it."
           ]
         },
         "terms": [
           {
             "term": "clogged",
-            "chinese": "堵住了的",
+            "chinese": "堵住的；堵塞的",
             "ipa": "/klɑɡd/",
-            "originalMeaning": "Blocked so that water cannot pass; for toilets and drains it is the default word, and the state implies standing water and rising trouble.",
+            "originalMeaning": "Blocked so that liquid or material cannot pass through, used for pipes, drains, toilets, and arteries; here the toilet won't flush.",
             "synonyms": [
               "blocked",
+              "stopped up",
               "backed up"
             ],
             "antonyms": [
               "clear",
-              "flowing"
+              "unclogged"
             ],
             "examples": [
-              "The sink is clogged again.",
-              "A clogged drain flooded the bathroom."
+              "The kitchen sink is clogged again, so don't pour grease down it.",
+              "Traffic was clogged for miles after the accident."
             ],
-            "historicalEvolution": "Clog is from Middle English clogge, a block of wood — first a lump that impedes, then anything that blocks a passage."
+            "historicalEvolution": "Clog first meant a block of wood tied to an animal's leg to slow it (Middle English); the sense \"obstruct, block up\" developed by the 1600s."
           },
           {
             "term": "oh no",
-            "chinese": "糟了；哎呀不好",
-            "ipa": "/oʊ noʊ/",
-            "originalMeaning": "The universal alarm formula at the first sight of a small disaster; it announces dread before any facts are given.",
+            "chinese": "糟了；完了",
+            "ipa": "/oʊ ˈnoʊ/",
+            "originalMeaning": "An exclamation of dismay when something has gone wrong; here she sees the toilet blocked again.",
             "synonyms": [
-              "uh oh",
-              "oh dear"
+              "uh-oh",
+              "oh man",
+              "shoot"
             ],
             "antonyms": [
-              "oh good",
-              "phew"
+              "phew",
+              "yay"
             ],
             "examples": [
-              "Oh no, the cake is burning.",
-              "Oh no — I left my keys inside."
+              "Oh no, I left my wallet at the restaurant.",
+              "Oh no, it's starting to rain and I don't have an umbrella."
             ],
-            "historicalEvolution": "No as a cry of dismay is ancient; the paired oh no as a set alarm phrase is attested from the 19th century and is now pure reflex."
+            "historicalEvolution": "A simple combination of two very old words; its use as a set exclamation of dismay is long established in spoken English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊ noʊ ɪts klɑːɡd əˈɡɛn/",
-          "fastIpa": "/oʊ noʊ ɪts klɑɡd əˈɡɛn/",
-          "carefulSpeakerGuide": "OH NO / it's CLOGGED a-GAIN",
+          "slowIpa": "/oʊ ˈnoʊ | ɪts ˈklɑɡd əˈɡɛn/",
+          "fastIpa": "/oʊ ˈnoʊ ɪts ˈklɑɡdəˈɡɛn/",
+          "carefulSpeakerGuide": "oh NO, / it's CLOGGED a-GAIN.",
           "fastSpeechFeatures": [
-            "The two chunks split naturally: the alarm oh no, then the diagnosis with final stress on again."
+            "\"clogged again\": the /d/ links into the weak first vowel of \"again\", [ˈklɑɡdəˈɡɛn].",
+            "\"again\": Americans usually say [əˈɡɛn], not [əˈɡeɪn]."
           ],
-          "intonationAndChunking": "OH NO / it's clogged aGAIN ↘ — alarm, then a weary fall on again.",
-          "keyDifference": "Careful and fluent delivery are nearly identical; fluent speech just leans harder on again."
+          "intonationAndChunking": "Oh NO, ↘ / it's CLOGGED aGAIN. ↘ — a falling \"Oh no\", then focus on aGAIN, which carries the frustration.",
+          "keyDifference": "Careful speech separates \"clogged\" and \"again\"; fluent speech joins them as \"CLOG-duh-GEN\"."
         },
-        "naturalSpeechIpa": "/oʊ noʊ ɪts klɑɡd əˈɡɛn/",
         "grammar": {
-          "structure": "An interjection Oh no + one declarative clause: subject it + 's (is) + adjective clogged + adverb again.",
+          "structure": "Interjection \"Oh no,\" + main clause: subject \"it\" + \"'s\" + adjectival past participle \"clogged\" + adverb \"again\".",
           "points": [
             {
-              "label": "Copula + clogged + again",
-              "excerpt": "it's clogged again",
-              "explanation": "It's is the contraction of it is — the toilet's state, stated in the present because the evidence is in front of her. Again is a free adverb adding the history: not is clogged, but is clogged again, which is why the sentence is a complaint and not a report."
+              "label": "Be + participial adjective (resulting state)",
+              "excerpt": "it's clogged",
+              "explanation": "\"Clogged\" describes the toilet's current state, not an action. \"It clogged again\" would report the event instead."
+            },
+            {
+              "label": "Pronoun for a situationally obvious referent",
+              "excerpt": "it's",
+              "explanation": "\"It\" refers to the toilet, which both she and the viewer can see, so it need not be named."
             }
           ]
         },
-        "imagePrompt": "A young woman in a black t-shirt in a bathroom throwing both hands up in horror, a toilet with bubbling murky water in the foreground. Photorealistic 16:9 photograph, natural indoor light, no text, no captions, no logos, no watermarks, not an illustration, not animation, not a 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a small home bathroom: a young Asian woman stands over a toilet with water risen near the rim, hands on her head in dismay; soft natural light from a frosted window, clean white tiles. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊ ˈnoʊ ɪts ˈklɑɡdəˈɡɛn/"
       }
     },
     {
       "id": "02",
       "text": "Don't you dare overflow.",
       "speaker": "Betty",
-      "ipa": "/doʊntʃə dɛr ˈoʊvərˌfloʊ/",
+      "ipa": "/ˈdoʊntʃə ˈdɛr ˌoʊvərˈfloʊ/",
       "image": "rednote/betty-ep59/02.webp",
       "sourcePanels": [
         3,
@@ -105,250 +114,267 @@
       ],
       "focus": "Don't you dare",
       "analysis": {
-        "translation": "你敢溢出来试试。",
+        "translation": "你敢给我溢出来试试！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — Don't you dare + bare verb is the standard American warning formula, here aimed at the toilet water itself. The same subtitle spans two shots; it is one utterance and gets one card, pictured from the first shot.",
+          "status": "shared",
+          "explanation": "Yes — natural English; \"Don't you dare\" is a common warning, and addressing it to a toilet is ordinary playful speech.",
           "evidence": [
-            "Don't you dare is a fixed threat frame — it forbids the act and promises consequences in one breath.",
-            "Overflow is the regular verb for water rising over an edge (the sink overflowed, the river overflowed)."
+            "\"Don't you dare\" + base verb is a fixed, emphatic warning used in all varieties of English.",
+            "\"overflow\" used without an object is the standard verb for water spilling over the rim.",
+            "Talking to an object as if it could obey is a normal, humorous habit in English."
           ]
         },
         "terms": [
           {
-            "term": "Don't you dare",
-            "chinese": "你敢……（试试）",
-            "ipa": "/doʊnt ju dɛr/",
-            "originalMeaning": "A warning formula that forbids an action before it happens; dare challenges the other's nerve, so the phrase means 'you will regret it if you do'.",
+            "term": "don't you dare",
+            "chinese": "你敢……试试",
+            "ipa": "/ˈdoʊnt ʃə ˈdɛr/",
+            "originalMeaning": "A strong warning telling someone not to do something, often with a hint of threat; here she warns the toilet not to overflow.",
             "synonyms": [
               "don't even think about it",
-              "I warn you"
+              "you'd better not"
             ],
             "antonyms": [
-              "go ahead",
-              "be my guest"
+              "go ahead"
             ],
             "examples": [
-              "Don't you dare touch that dial.",
-              "Don't you dare laugh."
+              "Don't you dare tell Mom about this.",
+              "Don't you dare eat the last slice of cake."
             ],
-            "historicalEvolution": "Dare is Old English durran, 'to venture'; the don't you dare frame crystallized in 19th-century speech as the standard pre-emptive threat."
+            "historicalEvolution": "Dare comes from Old English durran \"to have courage\"; the warning \"don't you dare\" is recorded from the 1800s."
           },
           {
             "term": "overflow",
-            "chinese": "溢出；漫出",
-            "ipa": "/ˈoʊvərˌfloʊ/",
-            "originalMeaning": "To flow over the edge of a container when there is too much liquid; for a toilet it names the exact disaster being threatened against.",
+            "chinese": "溢出；漫出来",
+            "ipa": "/ˌoʊvərˈfloʊ/",
+            "originalMeaning": "To spill over the edge because there is too much liquid inside; here the water in the clogged toilet might spill onto the floor.",
             "synonyms": [
               "spill over",
-              "flood over"
+              "run over",
+              "flood"
             ],
             "antonyms": [
-              "drain away",
-              "stay down"
+              "drain"
             ],
             "examples": [
-              "The bath overflowed onto the floor.",
-              "Don't fill it so full it overflows."
+              "Turn off the faucet before the bathtub overflows.",
+              "The river overflowed after three days of rain."
             ],
-            "historicalEvolution": "Overflow is a transparent Old English compound, ofer + flowan; its plumbing sense is as old as containers."
+            "historicalEvolution": "From Old English oferflowan, formed from over + flow."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/doʊnt juː dɛr ˈoʊvərˌfloʊ/",
-          "fastIpa": "/doʊntʃə dɛr ˈoʊvərˌfloʊ/",
-          "carefulSpeakerGuide": "DON'T you DARE O-ver-FLOW",
+          "slowIpa": "/ˈdoʊnt ju ˈdɛr ˌoʊvərˈfloʊ/",
+          "fastIpa": "/ˈdoʊntʃə ˈdɛr ˌoʊvərˈfloʊ/",
+          "carefulSpeakerGuide": "DON'T you DARE / o-ver-FLOW.",
           "fastSpeechFeatures": [
-            "Don't you fuses to /doʊntʃə/ in the fluent run — the standard palatalization of the warning formula."
+            "\"Don't you\": /t/ + /j/ merge into [tʃ], giving [ˈdoʊntʃə].",
+            "\"dare overflow\": the /r/ links straight into the vowel of \"overflow\", [ˈdɛr‿oʊvər-]."
           ],
-          "intonationAndChunking": "DON'T you DARE overflow ↘ — a threat delivered to the water itself, falling hard at the end.",
-          "keyDifference": "Careful speech separates don't and you; fluent speech fuses them, and the menace survives entirely in dare."
+          "intonationAndChunking": "DON'T you DARE ↘ / overFLOW. ↘ — heavy stress on DON'T and DARE, a menacing fall, then focus on FLOW.",
+          "keyDifference": "Careful speech says \"Don't you\" as two words; fluent speech blends them into \"DOHN-cha\" and links \"dare-overflow\"."
         },
-        "naturalSpeechIpa": "/doʊntʃə dɛr ˈoʊvərˌfloʊ/",
         "grammar": {
-          "structure": "A single negative imperative: Don't + subject you + verb dare + bare infinitive overflow, addressed to the toilet water as if it could choose.",
+          "structure": "Negative imperative with an expressed subject: \"Don't\" + subject \"you\" + modal-like verb \"dare\" + bare infinitive \"overflow\".",
           "points": [
             {
+              "label": "Negative imperative with an expressed subject",
+              "excerpt": "Don't you dare",
+              "explanation": "Adding \"you\" after \"Don't\" makes the command more personal and threatening than plain \"Don't overflow\"."
+            },
+            {
               "label": "Dare + bare infinitive",
-              "excerpt": "Don't you dare overflow",
-              "explanation": "Dare behaves like a modal here: it takes the bare infinitive overflow with no to, and the subject you is kept inside the negative imperative — the one command form that names its addressee. Dropping you (Don't dare overflow) would weaken it into advice; the you makes it personal, even to a toilet."
+              "excerpt": "dare overflow",
+              "explanation": "In this set phrase \"dare\" takes a bare infinitive with no \"to\"; \"Don't you dare to overflow\" sounds wrong."
             }
           ]
         },
-        "imagePrompt": "A young woman in a bathroom pointing a warning finger at a toilet whose water is rising and bubbling toward the rim, leaning back in dread. Photorealistic 16:9 photograph, natural indoor light, no text, no captions, no logos, no watermarks, not an illustration, not animation, not a 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a young Asian woman crouched beside a toilet in a home bathroom, pointing a warning finger at the bowl as water bubbles close to the rim, her face stern; soft natural light from a frosted window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdoʊntʃə ˈdɛr ˌoʊvərˈfloʊ/"
       }
     },
     {
       "id": "03",
       "text": "Where is the frickin plunger?",
       "speaker": "Betty",
-      "ipa": "/wɛr ɪz ðə ˈfrɪkɪn ˈplʌndʒər/",
+      "ipa": "/ˈwɛrz ðə ˈfrɪkɪn ˈplʌndʒər/",
       "image": "rednote/betty-ep59/03.webp",
       "sourcePanels": [
         5
       ],
       "focus": "plunger",
       "analysis": {
-        "translation": "那个该死的皮搋子在哪儿？",
+        "translation": "那破马桶搋子到底在哪儿？",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — this is natural exasperated American speech, spelled as it appears on screen. Frickin (usually written frickin' with an apostrophe) is a softened respelling of freaking, itself a euphemism for a stronger f-word intensifier: it adds irritation without the full profanity. The plunger — a rubber cup on a handle — is the standard toilet-unclogging tool; the video's Chinese subtitle rendering it as a mechanical 'piston rod' is a mistranslation.",
+          "explanation": "Yes — natural, casual American English; \"frickin\" is a characteristically American mild substitute for a stronger swear word.",
           "evidence": [
-            "Frickin'/freaking before a noun is the standard mild intensifier slot (the frickin' keys, this freaking traffic).",
-            "Where is the X? with the definite article assumes one known household X — the plunger, the remote, the scissors."
+            "\"frickin\" (also spelled freakin' or frickin') is a minced oath common in American speech, used to show frustration without swearing.",
+            "\"plunger\" is the everyday word for the rubber-cup tool used to clear a toilet.",
+            "\"Where is the...?\" with heavy stress expresses an annoyed search; in casual speech it often contracts to \"Where's\"."
           ]
         },
         "terms": [
           {
+            "term": "frickin",
+            "chinese": "该死的；破（加强语气）",
+            "ipa": "/ˈfrɪkɪn/",
+            "originalMeaning": "A mild intensifier expressing annoyance, used in place of a stronger swear word; here it shows her frustration at not finding the plunger.",
+            "synonyms": [
+              "freaking",
+              "darn",
+              "stupid"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I can't find my frickin keys anywhere.",
+              "This printer is so frickin slow."
+            ],
+            "historicalEvolution": "A 20th-century American euphemistic alteration of a stronger obscenity; its exact first use is uncertain."
+          },
+          {
             "term": "plunger",
-            "chinese": "皮搋子；马桶疏通器",
+            "chinese": "马桶搋子；皮搋子",
             "ipa": "/ˈplʌndʒər/",
-            "originalMeaning": "The rubber suction cup on a stick used to unclog toilets and drains by pressure; in a bathroom emergency it is the one tool that matters.",
+            "originalMeaning": "A tool with a rubber suction cup on a handle, pushed and pulled to clear a blocked toilet or drain; here the tool she needs.",
             "synonyms": [
               "toilet plunger",
               "plumber's helper"
             ],
             "antonyms": [],
             "examples": [
-              "Grab the plunger, quick!",
-              "Keep a plunger next to the toilet."
+              "Every bathroom should have a plunger, just in case.",
+              "He used a plunger to clear the shower drain."
             ],
-            "historicalEvolution": "Plunger is the agent noun of plunge (Latin plumbicare, to dive, from plumbum, lead) — the tool that plunges into the drain."
-          },
-          {
-            "term": "frickin'",
-            "chinese": "该死的（弱化粗口）",
-            "ipa": "/ˈfrɪkɪn/",
-            "originalMeaning": "A softened spelling of freaking, used as an all-purpose intensifier of annoyance; it borrows the rhythm of a strong swear word while staying broadcast-safe.",
-            "synonyms": [
-              "freaking",
-              "darn",
-              "stupid (as intensifier)"
-            ],
-            "antonyms": [
-              "wonderful",
-              "lovely"
-            ],
-            "examples": [
-              "Where's the frickin' remote?",
-              "This frickin' printer again."
-            ],
-            "historicalEvolution": "Freaking emerged in the 1920s–60s as a minced oath standing in for a stronger word; frickin' is its later eye-dialect spelling, dropping the g as casual speech does."
+            "historicalEvolution": "From the verb plunge, from Old French plongier; plunger for this household tool is recorded from the early 20th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wɛr ɪz ðə ˈfrɪkɪŋ ˈplʌndʒər/",
-          "fastIpa": "/wɛr ɪz ðə ˈfrɪkɪn ˈplʌndʒər/",
-          "carefulSpeakerGuide": "WHERE is the FRICK-in PLUN-ger",
+          "slowIpa": "/ˈwɛr ɪz ðə ˈfrɪkɪn ˈplʌndʒər/",
+          "fastIpa": "/ˈwɛrz ðə ˈfrɪkɪn ˈplʌndʒər/",
+          "carefulSpeakerGuide": "WHERE is the FRICK-in PLUN-ger?",
           "fastSpeechFeatures": [
-            "Frickin ends in /ɪn/ rather than /ɪŋ/ — the g-dropping is written into the word itself."
+            "\"Where is\": in fast speech it often contracts to [wɛrz].",
+            "\"the\": weak form [ðə] before a consonant.",
+            "\"plunger\": rhotic ending [ər]."
           ],
-          "intonationAndChunking": "WHERE is the FRICkin PLUNger ↗ — a searching question shouted across the bathroom.",
-          "keyDifference": "Careful speech might restore freaking with its /ŋ/; the fluent, annoyed form is frickin, and the question rise stays on plunger."
+          "intonationAndChunking": "WHERE is the FRICKin PLUNger? ↘ — stress on WHERE and FRICKin; the question falls on PLUNger, the focus.",
+          "keyDifference": "Careful speech says \"Where is\" in full; fluent speech says \"WHERE'S the FRICK-in PLUN-jer\", with heavy angry stresses."
         },
-        "naturalSpeechIpa": "/wɛr ɪz ðə ˈfrɪkɪn ˈplʌndʒər/",
         "grammar": {
-          "structure": "One interrogative clause: question phrase Where + inverted is + subject the frickin plunger, with frickin as an attributive intensifier inside the noun phrase.",
+          "structure": "Wh-question: wh-word \"Where\" + verb \"is\" + subject noun phrase \"the frickin plunger\".",
           "points": [
             {
-              "label": "Intensifier inside the noun phrase",
+              "label": "Wh-question with subject-verb inversion",
+              "excerpt": "Where is the frickin plunger",
+              "explanation": "With be as the main verb, the verb comes before the subject; no \"does\" is needed."
+            },
+            {
+              "label": "Expletive intensifier inside a noun phrase",
               "excerpt": "the frickin plunger",
-              "explanation": "Frickin sits between the article and the noun, in the adjective slot — the same slot as the big plunger or the red plunger — but it contributes no description, only emotion. That is the grammar of swear intensifiers: position of an adjective, content of a shout."
+              "explanation": "\"Frickin\" sits where an adjective would go but adds emotion, not meaning. It shows frustration while keeping the language mild."
             }
           ]
         },
-        "imagePrompt": "A young woman in a bathroom frantically scanning shelves and corners, hands empty, searching for the one tool she needs while the toilet gurgles behind her. Photorealistic 16:9 photograph, natural indoor light, no text, no captions, no logos, no watermarks, not an illustration, not animation, not a 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young Asian woman frantically searching a cluttered cabinet under a bathroom sink, pushing aside bottles and towels, a toilet with high water visible behind her; soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwɛrz ðə ˈfrɪkɪn ˈplʌndʒər/"
       }
     },
     {
       "id": "04",
       "text": "Come on, just flush it down.",
       "speaker": "Betty",
-      "ipa": "/kəˈmɑn dʒəs flʌʃ ɪt daʊn/",
+      "ipa": "/kəˈmɑn dʒəs ˈflʌʃɪt ˈdaʊn/",
       "image": "rednote/betty-ep59/04.webp",
       "sourcePanels": [
         6
       ],
       "focus": "flush it down",
       "analysis": {
-        "translation": "拜托，快把它冲下去。",
+        "translation": "快点，给我冲下去啊。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — Come on as an urging cry and flush it down as the phrasal command are everyday American bathroom-crisis speech; she is coaching the toilet and the plunger at the same time.",
+          "status": "shared",
+          "explanation": "Yes — natural as frustrated self-talk while plunging; \"it\" is the clog. If she were urging the toilet itself, Americans would more likely say \"Come on, just go down!\"",
           "evidence": [
-            "Come on before an imperative urges effort or cooperation from people, pets, and appliances alike.",
-            "Flush down / flush it down is the standard particle pattern for sending something away with water."
+            "\"Come on,\" is the standard spoken marker of impatient encouragement.",
+            "\"flush it down\" (flush + object + down) means to send something down the toilet with water.",
+            "\"just\" softens and urges at the same time, like \"just do it already\"."
           ]
         },
         "terms": [
           {
-            "term": "flush it down",
-            "chinese": "把它冲下去",
-            "ipa": "/flʌʃ ɪt daʊn/",
-            "originalMeaning": "To make water carry something down the drain; down marks the direction of disposal — what goes down is gone.",
-            "synonyms": [
-              "wash it down",
-              "send it down"
-            ],
-            "antonyms": [
-              "fish it out",
-              "bring it back up"
-            ],
-            "examples": [
-              "Just flush it down and forget it.",
-              "Never flush wipes down."
-            ],
-            "historicalEvolution": "Flush is probably imitative of rushing water (16th century); the down of drains and disposal is the same down as in wash down and hose down."
-          },
-          {
             "term": "come on",
-            "chinese": "拜托；加油；快点",
-            "ipa": "/kʌm ɑn/",
-            "originalMeaning": "An urging formula addressed to anything that should move, work, or cooperate — here, a toilet. Its tone runs from encouragement to pleading to disbelief.",
+            "chinese": "快点；拜托",
+            "ipa": "/kʌm ˈɑn/",
+            "originalMeaning": "An interjection of impatient encouragement or frustration, used to urge someone or something to act; here she urges the clog to clear.",
             "synonyms": [
               "let's go",
-              "work with me"
+              "hurry up",
+              "please"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Come on, we're going to be late!",
+              "Come on, you can do it. One more rep."
+            ],
+            "historicalEvolution": "Originally a literal command to approach; its use as an exclamation of urging or exasperation is common from the 19th century."
+          },
+          {
+            "term": "flush something down",
+            "chinese": "把……冲下去",
+            "ipa": "/flʌʃ ˈdaʊn/",
+            "originalMeaning": "To get rid of something by sending it down a toilet with a rush of water; here she wants the blockage to be flushed away.",
+            "synonyms": [
+              "flush away",
+              "wash down"
             ],
             "antonyms": [
-              "give up",
-              "forget it"
+              "back up",
+              "come back up"
             ],
             "examples": [
-              "Come on, start, you stupid car.",
-              "Come on — one more page."
+              "Never flush wipes down the toilet; they clog the pipes.",
+              "He flushed the dead goldfish down the toilet."
             ],
-            "historicalEvolution": "Come on as an exhortation is recorded from the 19th century; it imagines the thing urged as a companion who should come along."
+            "historicalEvolution": "Flush meaning \"cleanse with a rush of water\" dates from the 1500s; its use for toilets became common with indoor plumbing in the 19th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/kʌm ɑːn dʒʌst flʌʃ ɪt daʊn/",
-          "fastIpa": "/kəˈmɑn dʒəs flʌʃ ɪt daʊn/",
-          "carefulSpeakerGuide": "COME ON / just FLUSH it DOWN",
+          "slowIpa": "/kʌm ˈɑn | dʒʌst ˈflʌʃ ɪt ˈdaʊn/",
+          "fastIpa": "/kəˈmɑn dʒəs ˈflʌʃɪt ˈdaʊn/",
+          "carefulSpeakerGuide": "come ON, / just FLUSH it DOWN.",
           "fastSpeechFeatures": [
-            "Just reduces to /dʒəs/; come on compresses into one urgent chunk."
+            "\"Come on\": the /m/ links into \"on\", [kəˈmɑn].",
+            "\"just flush\": the /t/ of \"just\" drops before /f/, [dʒəs ˈflʌʃ].",
+            "\"flush it\": links as [ˈflʌʃɪt], with an unreleased final /t/."
           ],
-          "intonationAndChunking": "COME ON / just FLUSH it DOWN ↘ — pleading first, then the command falls on down.",
-          "keyDifference": "Careful speech gives just its full form; fluent speech reduces it and throws the weight onto flush it down."
+          "intonationAndChunking": "Come ON, ↘ / just FLUSH it DOWN. ↘ — pleading stress on ON, then on FLUSH and DOWN.",
+          "keyDifference": "Careful speech says \"just\" with a t and separates \"flush it\"; fluent speech says \"c'MON, jus FLUSH-it DOWN\"."
         },
-        "naturalSpeechIpa": "/kəˈmɑn dʒəs flʌʃ ɪt daʊn/",
         "grammar": {
-          "structure": "An urging interjection Come on + one imperative clause: intensifier just + verb flush + object it + particle down.",
+          "structure": "Interjection \"Come on,\" + imperative clause: adverb \"just\" + phrasal verb \"flush ... down\" with object \"it\" between its parts.",
           "points": [
             {
-              "label": "Phrasal verb with pronoun split",
+              "label": "Separable phrasal verb with a pronoun object",
               "excerpt": "flush it down",
-              "explanation": "With a pronoun object, the particle must split: flush it down, never *flush down it. Just softens the command into a plea for the minimum — not a full repair, just this one flush."
+              "explanation": "With a pronoun object, the particle must come after it: \"flush it down\", never \"flush down it\"."
+            },
+            {
+              "label": "Imperative softened with just",
+              "excerpt": "just flush",
+              "explanation": "\"Just\" makes the command sound like \"this is all I'm asking\", conveying impatience and pleading."
             }
           ]
         },
-        "imagePrompt": "A young woman plunging a toilet with full force, sleeves pushed up, urging the water down like a coach in the last minute of a game. Photorealistic 16:9 photograph, natural indoor light, no text, no captions, no logos, no watermarks, not an illustration, not animation, not a 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young Asian woman pumping a rubber plunger in a toilet bowl with both hands, teeth gritted and sleeves pushed up, in a small home bathroom; soft natural light through a frosted window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kəˈmɑn dʒəs ˈflʌʃɪt ˈdaʊn/"
       }
     },
     {
       "id": "05",
       "text": "It's gross.",
       "speaker": "Betty",
-      "ipa": "/ɪts ɡroʊs/",
+      "ipa": "/ɪts ˈɡroʊs/",
       "image": "rednote/betty-ep59/05.webp",
       "sourcePanels": [
         6
@@ -358,354 +384,378 @@
         "translation": "太恶心了。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — It's gross is the default American verdict on anything disgusting, especially bodily or bathroom-related; gross here is the informal adjective of disgust, not the technical 'total' sense of gross income.",
+          "explanation": "Yes — natural, and \"gross\" meaning disgusting is especially characteristic of casual American speech. Americans would just as often say \"This is so gross\" or \"Ew, gross.\"",
           "evidence": [
-            "Gross as 'disgusting' is the dominant conversational sense for younger and middle American speakers (That's gross, Gross!).",
-            "The bare It's + adjective frame is the standard instant verdict — no explanation needed mid-crisis."
+            "\"gross\" in the sense \"disgusting\" began as American slang and remains far more common in American than British speech.",
+            "\"It's\" + adjective is the simplest way to react to something you are looking at.",
+            "In a moment of disgust, \"so\" is often added: \"It's so gross.\""
           ]
         },
         "terms": [
           {
             "term": "gross",
-            "chinese": "恶心的；令人作呕的",
+            "chinese": "恶心；令人作呕",
             "ipa": "/ɡroʊs/",
-            "originalMeaning": "Disgusting to see, smell, or think about; in the bathroom context it covers the sight and smell of the clogged toilet in one syllable.",
+            "originalMeaning": "Very unpleasant to see, smell, or touch; disgusting. In formal use it also means \"total\" (gross income) or \"flagrant\" (gross negligence). Here it describes the toilet water.",
             "synonyms": [
               "disgusting",
               "nasty",
               "revolting"
             ],
             "antonyms": [
-              "pleasant",
-              "spotless"
+              "clean",
+              "pleasant"
             ],
             "examples": [
-              "Don't touch that — it's gross.",
-              "The fridge smelled gross."
+              "There's mold in the fridge. That's so gross.",
+              "Ew, gross, someone left gum under the table."
             ],
-            "historicalEvolution": "Gross is from Latin grossus, 'thick, coarse'; the 'disgusting' sense is 20th-century American, popularized by teenagers in the 1960s and now universal."
+            "historicalEvolution": "From Old French gros \"big, thick\"; the slang sense \"disgusting\" appeared in American teen speech around the 1950s-60s and spread widely."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪts ɡroʊs/",
-          "fastIpa": "/ɪts ɡroʊs/",
-          "carefulSpeakerGuide": "It's GROSS",
+          "slowIpa": "/ɪts ˈɡroʊs/",
+          "fastIpa": "/ɪts ˈɡroʊs/",
+          "carefulSpeakerGuide": "it's GROSS.",
           "fastSpeechFeatures": [
-            "Two beats only; gross takes a long, disgusted diphthong."
+            "\"It's\": the vowel is very short, sometimes nearly [ts].",
+            "\"gross\": often stretched for disgust, [ˈɡroːʊs]."
           ],
-          "intonationAndChunking": "It's GROSS ↘ — a short, revolted fall.",
-          "keyDifference": "Careful and fluent delivery coincide; disgust is carried by tone, not reduction."
+          "intonationAndChunking": "It's GROSS. ↘ — all focus on GROSS, often with an elongated, falling vowel.",
+          "keyDifference": "Careful speech gives \"It's\" a clear vowel; fluent speech nearly swallows it (\"ts GROSS\") and stretches the adjective."
         },
-        "naturalSpeechIpa": "/ɪts ɡroʊs/",
         "grammar": {
-          "structure": "One declarative clause: subject It + 's (is) + adjective gross, commenting on the whole scene in the toilet bowl.",
+          "structure": "Single main clause: subject \"It\" + \"'s\" + predicate adjective \"gross\".",
           "points": [
             {
-              "label": "Dummy scene reference",
+              "label": "Linking verb + predicate adjective",
               "excerpt": "It's gross",
-              "explanation": "It here points at the whole situation — the water, the smell, the sight — not at one named object. That broad situational it (It's gross, It's hopeless, It's fine) is how English files an instant verdict on a scene."
+              "explanation": "\"It\" refers to the scene in the toilet; the contracted \"'s\" links it to the adjective. It is the shortest natural verdict on something you are looking at."
             }
           ]
         },
-        "imagePrompt": "A young woman recoiling from a clogged toilet with a wrinkled nose and a hand over her mouth, plunger held at arm's length. Photorealistic 16:9 photograph, natural indoor light, no text, no captions, no logos, no watermarks, not an illustration, not animation, not a 3D render."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young Asian woman in a home bathroom turning her face away from a toilet with a disgusted grimace, holding a plunger at arm's length, her free hand over her mouth; soft natural light from a frosted window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪts ˈɡroʊs/"
       }
     },
     {
       "id": "06",
       "text": "I think I need a plumber and a hazmat suit.",
       "speaker": "Betty",
-      "ipa": "/aɪ θɪŋk aɪ nid ə ˈplʌmər ən ə ˈhæzmæt sut/",
+      "ipa": "/aɪ ˈθɪŋk aɪ ˈnidə ˈplʌmərən ə ˈhæzmæʔ ˌsut/",
       "image": "rednote/betty-ep59/06.webp",
       "sourcePanels": [
         7
       ],
       "focus": "hazmat suit",
       "analysis": {
-        "translation": "我觉得我需要一个水管工，再加一套防护服。",
+        "translation": "我觉得我得叫个水管工，再来一套防化服。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — this is natural American comic escalation: I think softens the verdict, and pairing a plumber (the real solution) with a hazmat suit (the joke) prices the disgust. Hazmat — short for hazardous materials — is everyday American vocabulary from news and workplace safety.",
+          "explanation": "Yes — natural, humorous American English; \"hazmat suit\" uses the American abbreviation for hazardous materials, and the exaggeration is typical casual humor.",
           "evidence": [
-            "Hazmat suit is the standard compound; Americans meet hazmat in road signs, news, and safety training.",
-            "I think + clause (no that) is the normal spoken hedging frame for an opinion forming in real time."
+            "\"hazmat\" (hazardous materials) originated in American official usage and is the everyday American term for protective gear like this.",
+            "\"I think I need...\" softens a decision into a wry observation.",
+            "Pairing a realistic need (a plumber) with an absurd one (a hazmat suit) is a common joking pattern."
           ]
         },
         "terms": [
           {
             "term": "hazmat suit",
-            "chinese": "防护服（防危险物质）",
-            "ipa": "/ˈhæzmæt sut/",
-            "originalMeaning": "A sealed protective suit worn against hazardous materials; hazmat is the clipped compound of hazardous materials. Invoked here as a joke measure of how foul the toilet is.",
+            "chinese": "防化服；防护服",
+            "ipa": "/ˈhæzmæt ˌsut/",
+            "originalMeaning": "A full-body protective suit worn when handling dangerous chemicals or biological material; here used jokingly to say the toilet is too disgusting to touch.",
             "synonyms": [
               "protective suit",
               "hazard suit"
             ],
-            "antonyms": [
-              "regular clothes",
-              "an apron"
-            ],
+            "antonyms": [],
             "examples": [
-              "The cleanup crew wore hazmat suits.",
-              "You'd need a hazmat suit to clean that garage."
+              "The cleanup crew showed up in hazmat suits after the chemical spill.",
+              "Cleaning his dorm room felt like a job for someone in a hazmat suit."
             ],
-            "historicalEvolution": "Hazmat is a 1970s–80s American bureaucratic clipping (hazardous materials); suit makes it wearable — the compound is now standard in news and speech."
+            "historicalEvolution": "Hazmat is a blend of hazardous materials, used in U.S. government and emergency-services language from the late 1970s."
           },
           {
             "term": "plumber",
             "chinese": "水管工",
             "ipa": "/ˈplʌmər/",
-            "originalMeaning": "The tradesperson who installs and repairs water and drainage systems; for a clogged toilet beyond plunging, the plumber is the professional answer.",
+            "originalMeaning": "A tradesperson who installs and repairs water pipes, toilets, and drains; here the professional she needs to fix the clog.",
             "synonyms": [
-              "drain specialist",
-              "rooter technician"
+              "pipe fitter",
+              "repairman"
             ],
             "antonyms": [],
             "examples": [
-              "Call a plumber before it floods.",
-              "The plumber fixed the leak in an hour."
+              "We had to call a plumber when the water heater started leaking.",
+              "The plumber said the pipes were full of tree roots."
             ],
-            "historicalEvolution": "Plumber is from Latin plumbarius, a worker in lead (plumbum) — Roman water pipes were lead, and the silent b in plumber is the fossil of that lead."
+            "historicalEvolution": "From Latin plumbum \"lead\", because pipes were once made of lead; the b has been silent in English for centuries."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ θɪŋk aɪ niːd ə ˈplʌmər ænd ə ˈhæzmæt suːt/",
-          "fastIpa": "/aɪ θɪŋk aɪ nid ə ˈplʌmər ən ə ˈhæzmæt sut/",
-          "carefulSpeakerGuide": "I THINK I NEED / a PLUM-ber / and a HAZ-mat SUIT",
+          "slowIpa": "/aɪ ˈθɪŋk aɪ ˈnid ə ˈplʌmər ænd ə ˈhæzmæt ˌsut/",
+          "fastIpa": "/aɪ ˈθɪŋk aɪ ˈnidə ˈplʌmərən ə ˈhæzmæʔ ˌsut/",
+          "carefulSpeakerGuide": "i THINK / i NEED a PLUM-ber / and a HAZ-mat suit.",
           "fastSpeechFeatures": [
-            "And reduces to /ən/ between the two needed items; the list builds in three chunks."
+            "\"need a\": the /d/ links into the article, [ˈnidə].",
+            "\"plumber and\": the b is silent and \"and\" reduces to [ən], [ˈplʌmərən].",
+            "\"hazmat suit\": the /t/ is glottalized before /s/, [ˈhæzmæʔ ˌsut]."
           ],
-          "intonationAndChunking": "I think I NEED a PLUMber and a HAZmat SUIT ↘ — the fall lands on the absurd second item.",
-          "keyDifference": "Careful speech pronounces and in full; fluent speech reduces it and lets hazmat suit take the comic weight."
+          "intonationAndChunking": "I think I need a PLUMber ↗ / and a HAZmat suit. ↘ — a list rise on PLUMber, then the final fall lands on HAZmat.",
+          "keyDifference": "Careful speech says \"and\" fully and releases the t in \"hazmat\"; fluent speech gives \"PLUM-er-n-a HAZ-ma' suit\"."
         },
-        "naturalSpeechIpa": "/aɪ θɪŋk aɪ nid ə ˈplʌmər ən ə ˈhæzmæt sut/",
         "grammar": {
-          "structure": "A matrix clause I think + a content clause (that) I need a plumber and a hazmat suit, with two coordinated noun-phrase objects of need.",
+          "structure": "Main clause \"I think\" + object clause with zero \"that\": \"I need a plumber and a hazmat suit\" (two coordinated noun phrases as the object).",
           "points": [
             {
-              "label": "Coordinated objects of need",
+              "label": "Reporting verb + that-clause with that omitted",
+              "excerpt": "I think I need",
+              "explanation": "\"That\" is usually dropped after \"think\" in speech. \"I think\" here hedges the decision rather than reporting a belief."
+            },
+            {
+              "label": "Coordinated noun phrases",
               "excerpt": "a plumber and a hazmat suit",
-              "explanation": "One verb, need, governs both objects, and the pairing is the rhetoric: the first object is the real fix, the second is hyperbole. Repeating a before hazmat suit keeps the two items separate — a plumber in a hazmat suit would be a different (and funnier) picture."
+              "explanation": "Two objects joined by \"and\", each with its own article. Repeating \"a\" keeps them as two separate items, which makes the absurd second item stand out."
             }
           ]
         },
-        "imagePrompt": "A young woman in a bathroom eyeing a clogged toilet while imagining reinforcements: a professional plumber with a tool bag and a sealed protective suit hanging beside him. Photorealistic 16:9 photograph, natural indoor light, no text, no captions, no logos, no watermarks, not an illustration, not animation, not a 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young Asian woman standing in a bathroom doorway in yellow rubber gloves and a face mask, holding a plunger and grimacing at a toilet with water near the rim; soft natural light from a frosted window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈθɪŋk aɪ ˈnidə ˈplʌmərən ə ˈhæzmæʔ ˌsut/"
       }
     },
     {
       "id": "07",
       "text": "I'm out.",
       "speaker": "Betty",
-      "ipa": "/aɪm aʊt/",
+      "ipa": "/aɪˈmaʊʔ/",
       "image": "rednote/betty-ep59/07.webp",
       "sourcePanels": [
         7
       ],
       "focus": "I'm out",
       "analysis": {
-        "translation": "我不管了，我撤。",
+        "translation": "我不干了。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — I'm out is the standard American withdrawal idiom: 'I quit, I refuse to deal with this any longer'. Beware the video's Chinese subtitle, which renders it as 'I went out' — that is a mistranslation. She is not reporting that she left the room; she is resigning from the job, on the spot, before she walks away.",
+          "explanation": "Yes — natural casual American English; \"I'm out\" meaning \"I quit, count me out\" is a very common American expression.",
           "evidence": [
-            "I'm out is the fixed quitting formula in arguments, games, and bad tasks (You want me to clean that? I'm out).",
-            "The idiom announces a decision, not a movement — contrast I'm going out, which really is about leaving."
+            "\"I'm out\" means the speaker is withdrawing from a task or plan, a usage popularized in American speech and TV.",
+            "It is short and decisive, ending her attempt to fix the toilet herself.",
+            "Similar alternatives: \"I give up\" or \"I'm done.\""
           ]
         },
         "terms": [
           {
             "term": "I'm out",
-            "chinese": "我不管了；我退出",
-            "ipa": "/aɪm aʊt/",
-            "originalMeaning": "A declaration of withdrawal: the speaker refuses further involvement in the task or argument. Out is out of the effort, not out of the room.",
+            "chinese": "我不干了；我撤了",
+            "ipa": "/aɪm ˈaʊt/",
+            "originalMeaning": "A casual way to say you are quitting or withdrawing from something; it can also mean you are leaving. Here she gives up on fixing the toilet.",
             "synonyms": [
               "I quit",
-              "count me out",
-              "I'm done"
+              "I'm done",
+              "count me out"
             ],
             "antonyms": [
               "I'm in",
               "count me in"
             ],
             "examples": [
-              "Clean the septic tank yourself — I'm out.",
-              "Two hours of this meeting? I'm out."
+              "If we're hiking ten miles in this heat, I'm out.",
+              "That's too much money for a concert ticket. I'm out."
             ],
-            "historicalEvolution": "Out of participation is an old spatial metaphor (out of the game); the crisp I'm out as a complete resignation formula is modern American, spread by film, sports, and poker tables."
+            "historicalEvolution": "Out meaning \"no longer participating\" has long been used in games and sports; \"I'm out\" as a casual exit line became especially common in late 20th-century American speech, and reality TV helped popularize it."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm aʊt/",
-          "fastIpa": "/aɪm aʊt/",
-          "carefulSpeakerGuide": "I'm OUT",
+          "slowIpa": "/aɪm ˈaʊt/",
+          "fastIpa": "/aɪˈmaʊʔ/",
+          "carefulSpeakerGuide": "i'm OUT.",
           "fastSpeechFeatures": [
-            "Two beats; out takes the full falling weight."
+            "\"I'm out\": the /m/ links into \"out\", [aɪˈmaʊt].",
+            "\"out\": the final /t/ is often glottalized, [aʊʔ]."
           ],
-          "intonationAndChunking": "I'm OUT ↘ — flat, final, a resignation letter in two words.",
-          "keyDifference": "Careful and fluent delivery are identical; the idiom is already at minimum size."
+          "intonationAndChunking": "I'm OUT. ↘ — a short, decisive fall on OUT.",
+          "keyDifference": "Careful speech releases the final t; fluent speech links \"I'm-out\" and ends with a glottal stop: \"ai-MOWT\" to \"ai-MOW'\"."
         },
-        "naturalSpeechIpa": "/aɪm aʊt/",
         "grammar": {
-          "structure": "One declarative clause: subject I + 'm (am) + predicative out, announcing withdrawal from the task.",
+          "structure": "Single main clause: subject \"I\" + \"'m\" + adverb \"out\" as complement.",
           "points": [
             {
-              "label": "Idiomatic predicative out",
+              "label": "Be + adverbial particle as complement",
               "excerpt": "I'm out",
-              "explanation": "Out here is not a location — she is still standing in the bathroom as she says it. Predicative out means 'no longer participating', the opposite of I'm in. Reading it as physical exit, as the Chinese subtitle does, reverses the scene: the sentence causes the leaving, it does not report it."
+              "explanation": "\"Out\" works like an adjective here, meaning \"no longer participating\". The present tense announces the decision as taking effect now."
             }
           ]
         },
-        "imagePrompt": "A young woman in a bathroom setting a plunger down with finality and holding up both palms in surrender, done with the whole job. Photorealistic 16:9 photograph, natural indoor light, no text, no captions, no logos, no watermarks, not an illustration, not animation, not a 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young Asian woman tossing a plunger into a bathtub and raising both hands in surrender as she backs out of a small bathroom, a clogged toilet behind her; soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪˈmaʊʔ/"
       }
     },
     {
       "id": "08",
       "text": "I'm calling the plumber.",
       "speaker": "Betty",
-      "ipa": "/aɪm ˈkɔlɪŋ ðə ˈplʌmər/",
+      "ipa": "/aɪm ˈkɑlɪn ðə ˈplʌmər/",
       "image": "rednote/betty-ep59/08.webp",
       "sourcePanels": [
         8
       ],
       "focus": "calling the plumber",
       "analysis": {
-        "translation": "我这就打电话叫水管工。",
+        "translation": "我要叫水管工了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the present progressive I'm calling is the standard American way to announce an action being taken right now as the decision lands; it is the practical sequel to I'm out — she quits, and outsources.",
+          "status": "shared",
+          "explanation": "Yes — natural; \"the plumber\" implies a specific or usual plumber, while \"I'm calling a plumber\" would be the default when no particular one is meant.",
           "evidence": [
-            "Progressive for an immediate, decided action (I'm calling, I'm leaving, I'm ordering) is the everyday announcement form.",
-            "The plumber with the definite article assumes the household's regular or the obvious professional — the one you call."
+            "The present progressive \"I'm calling\" announces an action she is about to take right away.",
+            "\"call the plumber\" uses \"call\" in the sense \"phone and ask to come\"; Americans would say the same.",
+            "\"the\" versus \"a\": \"the plumber\" sounds like the family's regular plumber or a generic role, which is acceptable."
           ]
         },
         "terms": [
           {
             "term": "call the plumber",
-            "chinese": "打电话叫水管工",
-            "ipa": "/kɔl ðə ˈplʌmər/",
-            "originalMeaning": "To phone a plumber to come and fix a water or drain problem; call here means summon by phone, the standard way tradespeople enter a household emergency.",
+            "chinese": "叫（人）来；打电话请（人）",
+            "ipa": "/ˈkɔl ðə ˈplʌmər/",
+            "originalMeaning": "To phone a professional and ask them to come and fix something; here she will phone a plumber instead of fixing the toilet herself.",
             "synonyms": [
+              "call in a plumber",
               "get a plumber out",
-              "phone for help"
+              "send for a plumber"
             ],
             "antonyms": [
-              "fix it yourself",
-              "ignore the leak"
+              "do it yourself"
             ],
             "examples": [
-              "The basement's flooding — call the plumber.",
-              "She called the plumber first thing Monday."
+              "The heater's broken again, so I'm calling the repair guy.",
+              "If the leak gets worse, call the plumber."
             ],
-            "historicalEvolution": "Plumber keeps its silent b from Latin plumbum, lead; call the plumber as a fixed household formula dates from the era of indoor plumbing itself."
+            "historicalEvolution": "Call in the sense \"summon\" is old; \"call\" meaning \"telephone\" spread in the early 20th century, and both senses merge in this phrase."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm ˈkɔːlɪŋ ðə ˈplʌmər/",
-          "fastIpa": "/aɪm ˈkɔlɪŋ ðə ˈplʌmər/",
-          "carefulSpeakerGuide": "I'm CALL-ing the PLUM-ber",
+          "slowIpa": "/aɪm ˈkɔlɪŋ ðə ˈplʌmər/",
+          "fastIpa": "/aɪm ˈkɑlɪn ðə ˈplʌmər/",
+          "carefulSpeakerGuide": "i'm CALL-ing / the PLUM-ber.",
           "fastSpeechFeatures": [
-            "Calling the runs as one chunk; the final stress rests on plumber, the rescuer."
+            "\"calling\": -ing reduces to [ɪn], and many Americans use [ɑ], [ˈkɑlɪn].",
+            "\"the\": weak form [ðə].",
+            "\"plumber\": the b is silent, [ˈplʌmər]."
           ],
-          "intonationAndChunking": "I'm CALLing the PLUMber ↘ — a decision announced as it is executed.",
-          "keyDifference": "Careful and fluent delivery are close; fluent speech simply tightens calling the into one sweep."
+          "intonationAndChunking": "I'm CALLing / the PLUMber. ↘ — focus on PLUMber with a firm fall.",
+          "keyDifference": "Careful speech says \"calling\" with [ɪŋ]; fluent speech says \"CAH-lin the PLUM-er\"."
         },
-        "naturalSpeechIpa": "/aɪm ˈkɔlɪŋ ðə ˈplʌmər/",
         "grammar": {
-          "structure": "One progressive clause: subject I + 'm calling + object the plumber, announcing an action underway or immediately launched.",
+          "structure": "Single main clause: subject \"I\" + present progressive \"'m calling\" + object \"the plumber\".",
           "points": [
             {
-              "label": "Progressive of immediate decision",
-              "excerpt": "I'm calling the plumber",
-              "explanation": "The progressive does not mean she is mid-dial at this second; it presents the decision as already in motion — stronger than I'll call the plumber (a promise about later) and the natural follow-through after I'm out: resignation plus delegation in two beats."
+              "label": "Present progressive for an immediate decision",
+              "excerpt": "I'm calling",
+              "explanation": "The progressive announces an action already under way or about to start. \"I'll call\" would sound like a decision made on the spot, which also works but is less resolute."
+            },
+            {
+              "label": "Definite article for a known role",
+              "excerpt": "the plumber",
+              "explanation": "\"The\" treats the plumber as a familiar role (like \"call the doctor\"). \"A plumber\" would mean any plumber at all."
             }
           ]
         },
-        "imagePrompt": "A young woman in a bathroom doorway holding a phone to her ear with a look of relief, plunger abandoned beside the toilet behind her. Photorealistic 16:9 photograph, natural indoor light, no text, no captions, no logos, no watermarks, not an illustration, not animation, not a 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a young Asian woman in a hallway outside a bathroom, still wearing rubber gloves, holding a smartphone to her ear with a determined, weary expression; soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪm ˈkɑlɪn ðə ˈplʌmər/"
       }
     },
     {
       "id": "09",
       "text": "I am not dealing with this mess.",
       "speaker": "Betty",
-      "ipa": "/aɪm nɑt ˈdilɪŋ wɪð ðɪs mɛs/",
+      "ipa": "/aɪ əm ˈnɑʔ ˈdilɪn wɪ ðɪs ˈmɛs/",
       "image": "rednote/betty-ep59/09.webp",
       "sourcePanels": [
         9
       ],
       "focus": "dealing with this mess",
       "analysis": {
-        "translation": "这烂摊子我才不管。",
+        "translation": "这烂摊子我可不管了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — I am not dealing with this is the standard American refusal formula, and the uncontracted I am (where I'm would be normal) is deliberate emphasis: the full form slows the refusal down and makes it final. The video's Chinese subtitle renders it as a flat statement about the present ('I am not handling this mess'), which misses the refusal — she is declining the job, not narrating her activity.",
+          "status": "shared",
+          "explanation": "Yes — natural English; \"deal with this mess\" is the standard phrase for handling an unpleasant situation. The uncontracted \"I am not\" makes it emphatic.",
           "evidence": [
-            "Deal with = handle or take responsibility for; not dealing with it is the set refusal (I'm not dealing with this today).",
-            "Uncontracted I am in a negative is a recognized emphasis device — compare I am NOT going."
+            "\"deal with\" is the everyday phrasal verb for handling a problem.",
+            "\"this mess\" can mean a physical mess or a troublesome situation; here it is both.",
+            "\"I am not\" instead of \"I'm not\" puts stress on \"not\", showing a firm refusal."
           ]
         },
         "terms": [
           {
             "term": "deal with",
-            "chinese": "处理；应付；收拾",
-            "ipa": "/dil wɪð/",
-            "originalMeaning": "To take responsibility for a problem and handle it; the phrasal verb covers both fixing and enduring, which is why refusing it refuses the whole burden.",
+            "chinese": "处理；应付",
+            "ipa": "/ˈdil wɪð/",
+            "originalMeaning": "To handle, manage, or take action on a problem or person; here she refuses to handle the toilet herself.",
             "synonyms": [
               "handle",
               "take care of",
-              "tackle"
+              "cope with"
             ],
             "antonyms": [
-              "walk away from",
-              "leave for someone else"
+              "avoid",
+              "ignore"
             ],
             "examples": [
-              "You deal with the landlord; I'll move the boxes.",
-              "She deals with complaints all day."
+              "I'll deal with the emails after lunch.",
+              "She's dealing with a lot right now, so be patient."
             ],
-            "historicalEvolution": "Deal is Old English dælan, 'to divide and distribute'; deal with a matter — taking one's portion of it — grows from that sharing sense."
+            "historicalEvolution": "Deal comes from Old English dǣlan \"to divide, share out\"; deal with meaning \"handle, take action on\" developed by the 1500s."
           },
           {
             "term": "mess",
             "chinese": "烂摊子；一团糟",
             "ipa": "/mɛs/",
-            "originalMeaning": "A dirty, disordered, or troublesome state of things; it covers both the literal bathroom filth and the whole situation, which is the word's double usefulness here.",
+            "originalMeaning": "A dirty or untidy state, or a difficult, confused situation; here both the literal mess and the trouble of the clogged toilet.",
             "synonyms": [
               "disaster",
-              "wreck",
-              "state (British informal)"
+              "chaos",
+              "mayhem"
             ],
             "antonyms": [
-              "order",
-              "a clean job"
+              "order"
             ],
             "examples": [
-              "The kitchen is a mess.",
-              "His finances are a mess."
+              "Sorry about the mess; we just moved in.",
+              "The project turned into a mess after the client changed everything."
             ],
-            "historicalEvolution": "Mess is from Old French mes, a portion of food served — first a serving, then the mixture, then the disorder it leaves behind."
+            "historicalEvolution": "From Old French mes \"a portion of food\"; the sense \"untidy jumble\" developed in the 19th century, possibly from mixed food given to animals."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ æm nɑːt ˈdiːlɪŋ wɪð ðɪs mɛs/",
-          "fastIpa": "/aɪm nɑt ˈdilɪŋ wɪð ðɪs mɛs/",
-          "carefulSpeakerGuide": "I am NOT DEAL-ing with this MESS",
+          "slowIpa": "/aɪ ˈæm ˈnɑt ˈdilɪŋ wɪð ðɪs ˈmɛs/",
+          "fastIpa": "/aɪ əm ˈnɑʔ ˈdilɪn wɪ ðɪs ˈmɛs/",
+          "carefulSpeakerGuide": "i am NOT / DEAL-ing with this MESS.",
           "fastSpeechFeatures": [
-            "In the deliberate delivery I am stays uncontracted; the fast form given here contracts it to /aɪm/ while keeping not fully stressed — the refusal keeps its weight either way."
+            "\"not dealing\": the /t/ of \"not\" is glottalized before /d/, [nɑʔ ˈdilɪn].",
+            "\"with this\": the two /ð/ sounds merge into one, [wɪ ðɪs].",
+            "\"dealing\": -ing reduces to [ɪn]."
           ],
-          "intonationAndChunking": "I am NOT dealing with this MESS ↘ — slow, stressed on not and mess: the closing verdict.",
-          "keyDifference": "Careful speech uncontracts I am for emphasis; fluent speech contracts it but keeps not heavy — the difference between a stated policy and a snapped refusal."
+          "intonationAndChunking": "I am NOT ↘ / DEALing with this MESS. ↘ — heaviest stress on NOT, then a fall on MESS.",
+          "keyDifference": "Careful speech says \"with this\" with two th sounds; fluent speech merges them and glottalizes the t in \"not\": \"I-um NAH' DEE-lin wi-this MESS\"."
         },
-        "naturalSpeechIpa": "/aɪm nɑt ˈdilɪŋ wɪð ðɪs mɛs/",
         "grammar": {
-          "structure": "One negative progressive clause: subject I + am + not + dealing + preposition with + noun phrase this mess.",
+          "structure": "Single main clause: subject \"I\" + \"am not\" + present participle \"dealing\" + prepositional verb complement \"with this mess\".",
           "points": [
             {
-              "label": "Uncontracted negative refusal",
-              "excerpt": "I am not dealing",
-              "explanation": "English normally contracts I'm not or I amn't-style forms in speech; choosing the full I am not slows the sentence and stresses the refusal as a policy, not a mood. Deal with is inseparable here — its object this mess must follow with, and the progressive makes the refusal cover the whole ongoing situation, not a single act."
+              "label": "Present progressive for a refusal or decision",
+              "excerpt": "am not dealing with",
+              "explanation": "The negative progressive declares a firm decision about now and the near future. \"I won't deal with\" would also work but sounds less immediate."
+            },
+            {
+              "label": "Uncontracted negative for emphasis",
+              "excerpt": "I am not",
+              "explanation": "Keeping \"am not\" separate lets \"not\" carry heavy stress, showing a flat refusal."
             }
           ]
         },
-        "imagePrompt": "A young woman backing out of a bathroom doorway with palms raised, shaking her head at the clogged toilet behind her, leaving the mess exactly where it is. Photorealistic 16:9 photograph, natural indoor light, no text, no captions, no logos, no watermarks, not an illustration, not animation, not a 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young Asian woman pulling off rubber gloves and closing a bathroom door firmly behind her, face set and exasperated, a plunger leaning against the wall in the hallway; soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ əm ˈnɑʔ ˈdilɪn wɪ ðɪs ˈmɛs/"
       }
     }
   ]

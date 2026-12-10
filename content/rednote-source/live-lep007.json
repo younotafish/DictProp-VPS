@@ -13,505 +13,527 @@
       "id": "01",
       "text": "Guest Services, this is Amelia.",
       "speaker": "Amelia",
-      "ipa": "/ɡɛs ˈsɝvɪsɪz ðɪsɪz əˈmiljə/",
+      "ipa": "/ˈɡɛs ˈsɝvəsəz ðɪsɪz əˈmiljə/",
       "image": "rednote/live-lep007/01.webp",
       "sourcePanels": [
         3
       ],
       "focus": "Guest Services",
       "analysis": {
-        "translation": "这里是宾客服务中心，我是 Amelia。",
+        "translation": "宾客服务部，我是阿米莉亚。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — this is the standard, natural American formula for answering a service phone: name the department first, then identify yourself with 'this is' plus your name. It is exactly what a hotel guest-services agent in the US would say.",
+          "explanation": "Yes — this is the standard way an American hotel's front-line staff answer an internal phone call: department name first, then \"this is\" plus a first name.",
           "evidence": [
-            "'Guest Services' is the standard American hotel name for the desk that handles in-stay guest requests.",
-            "'this is' + name is the fixed American telephone self-introduction; 'I am Amelia' would sound stiff on the phone.",
-            "The comma-pause structure — department, then person — mirrors how American businesses answer internal and external calls."
+            "\"Guest Services\" is the usual name for the hotel department that handles room requests in U.S. hotels; British hotels more often say \"Reception\" for the same call.",
+            "\"this is Amelia\" is the fixed telephone self-introduction; \"I am Amelia\" or \"here is Amelia\" would sound non-native on the phone.",
+            "Dropping a greeting and leading with the department name is normal brisk American service phone style."
           ]
         },
         "terms": [
           {
             "term": "Guest Services",
-            "chinese": "宾客服务中心；酒店宾客服务部",
-            "ipa": "/ɡɛst ˈsɝvɪsɪz/",
-            "originalMeaning": "The hotel department that answers guests' in-stay requests — towels, repairs, wake-up calls. 'Guest' is the hospitality industry's word for a hotel customer, warmer and more formal than 'customer'.",
+            "chinese": "宾客服务部",
+            "ipa": "/ˈɡɛst ˈsɝvɪsɪz/",
+            "originalMeaning": "The department of a hotel, resort, cruise ship, or venue that handles guests' requests, questions, and complaints. Here it is the name Amelia gives when she picks up a call from a room.",
             "synonyms": [
-              "the front desk (closely related)",
               "guest relations",
-              "the service desk"
-            ],
-            "antonyms": [
-              "housekeeping (a different department)"
-            ],
-            "examples": [
-              "Call Guest Services if the air conditioning stops working.",
-              "Guest Services sent extra pillows up to our room within ten minutes."
-            ],
-            "historicalEvolution": "Guest comes from Old English giest, a visitor received into the home; the hospitality industry adopted 'guest' over 'customer' in the twentieth century to frame the stay as hospitality rather than a transaction."
-          },
-          {
-            "term": "this is",
-            "chinese": "（电话用语）我是……；这里是……",
-            "ipa": "/ðɪs ɪz/",
-            "originalMeaning": "The fixed telephone formula for identifying the speaker or the office answering. English uses the demonstrative 'this', not 'I am', because the voice, not a visible person, is what is being identified.",
-            "synonyms": [
-              "speaking",
-              "this is she (for a requested person)",
-              "you're talking to"
+              "front desk",
+              "concierge desk"
             ],
             "antonyms": [],
             "examples": [
-              "Hello, this is Daniel from the repair shop.",
-              "This is the clinic — how can I help you?"
+              "Call Guest Services if you need an extra blanket or a late checkout.",
+              "The theme park's Guest Services booth can print you a replacement ticket."
             ],
-            "historicalEvolution": "The telephone use of 'this is' spread with early twentieth-century phone etiquette; it parallels 'this is' for pointing at something near the speaker, the voice being the nearest thing on a call."
+            "historicalEvolution": "\"Guest\" for a paying hotel customer is long established in English; \"Guest Services\" as a department name spread through the U.S. hospitality industry in the later twentieth century."
+          },
+          {
+            "term": "this is (name)",
+            "chinese": "我是……（电话用语）",
+            "ipa": "/ðɪs ˈɪz/",
+            "originalMeaning": "The standard formula for identifying yourself on the phone, where \"I am\" is not used. Here Amelia names herself right after the department.",
+            "synonyms": [
+              "(name) speaking",
+              "you've reached (name)"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Hi, this is Dr. Patel's office returning your call.",
+              "This is Jordan from the bank — do you have a minute?"
+            ],
+            "historicalEvolution": "Telephone etiquette from the early twentieth century settled on \"this is\" for self-identification, mirroring how the speaker is presented as a voice rather than a visible person."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɡɛst ˈsɝvɪsɪz ðɪs ɪz əˈmiljə/",
-          "fastIpa": "/ɡɛs ˈsɝvɪsɪz ðɪsɪz əˈmiljə/",
-          "carefulSpeakerGuide": "GUEST SER-vi-ces, this is a-ME-li-a",
+          "slowIpa": "/ˈɡɛst ˈsɝvɪsɪz, ðɪs ˈɪz əˈmiliə/",
+          "fastIpa": "/ˈɡɛs ˈsɝvəsəz ðɪsɪz əˈmiljə/",
+          "carefulSpeakerGuide": "GUEST SER-vi-ses / this is a-MEE-lee-uh",
           "fastSpeechFeatures": [
-            "The final /t/ of 'Guest' is unreleased before the /s/ of 'Services', so 'Guest Services' runs as /ɡɛs ˈsɝvɪsɪz/.",
-            "'this is' links into one light run /ðɪsɪz/ before the stressed name.",
-            "The name 'Amelia' carries its stress on the second syllable, /əˈmiljə/, with a weak first syllable."
+            "\"Guest Services\": the /t/ between /s/ and /s/ is dropped, giving [ɡɛs ˈsɝvəsəz].",
+            "\"this is\": the two words link into one unit, [ðɪsɪz].",
+            "\"Amelia\": the final /iə/ glides to [jə], so it sounds like a-MEEL-yuh."
           ],
-          "intonationAndChunking": "Guest Services, / this is Amelia ↘ — two thought groups: the department, then the person; the focus is 'Amelia', the new information.",
-          "keyDifference": "Careful delivery separates 'Guest' and 'Services' with a released /t/; fluent delivery holds that /t/ back and links 'this is' into a single run, saving all the weight for the name."
+          "intonationAndChunking": "Guest SERvices ↘ / this is aMElia ↘ — two thought groups, each with a fall; the focus is on the name.",
+          "keyDifference": "Carefully, the /t/ of \"Guest\" is audible and \"this is\" has two beats; in a practiced greeting it runs together as \"Gues-Services-thisiz-a-MEEL-yuh\"."
         },
-        "naturalSpeechIpa": "/ɡɛs ˈsɝvɪsɪz ðɪsɪz əˈmiljə/",
         "grammar": {
-          "structure": "Two-part telephone greeting: noun phrase 'Guest Services' naming the department (subject and verb ellipsed) + declarative clause 'this is Amelia' identifying the speaker.",
+          "structure": "Vocative-like department label \"Guest Services\" + main clause \"this is Amelia\" (subject \"this\" + linking verb + complement).",
           "points": [
             {
-              "label": "Elliptical department name as a greeting",
+              "label": "Noun phrase used as a telephone greeting",
               "excerpt": "Guest Services",
-              "explanation": "'Guest Services' stands alone with no verb: the fuller form would be 'This is Guest Services'. Answering formulas drop the frame because the situation — picking up the service phone — supplies it."
+              "explanation": "A bare noun phrase stands alone as the opening, telling the caller which line they have reached. It replaces a full clause like \"You've reached Guest Services.\""
             },
             {
-              "label": "Telephone self-identification with 'this is'",
+              "label": "Demonstrative \"this\" for self-identification",
               "excerpt": "this is Amelia",
-              "explanation": "On the phone, English identifies the speaker with 'this is' + name, not 'I am': 'this' points to the voice the caller is hearing."
+              "explanation": "On the phone English uses \"this\" for the speaker's own voice, so \"this is Amelia\" rather than \"I am Amelia\"; the caller would ask \"Who is this?\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a smiling hotel guest-services agent wearing a name badge, answering a desk telephone at a bright hotel front desk, computer monitor and bell on the counter, warm lobby light, no readable text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a smiling young hotel employee in a neat uniform at a guest services counter in a bright hotel lobby, holding the receiver to her ear, soft daylight from tall windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡɛs ˈsɝvəsəz ðɪsɪz əˈmiljə/"
       }
     },
     {
       "id": "02",
       "text": "Hi, it's Taylor in five-oh-eight.",
       "speaker": "Taylor",
-      "ipa": "/haɪ ɪts ˈteɪlɚɪn faɪv oʊ eɪt/",
+      "ipa": "/haɪ ɪts ˈteɪlɚɹɪn ˈfaɪv oʊ ˈeɪt/",
       "image": "rednote/live-lep007/02.webp",
       "sourcePanels": [
         5
       ],
       "focus": "five-oh-eight",
       "analysis": {
-        "translation": "你好，我是 508 房的 Taylor。",
+        "translation": "你好，我是508房的泰勒。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — completely natural American hotel phone speech: a guest identifies herself by name plus room number, and 'five-oh-eight' is exactly how Americans read a three-digit room number aloud, digit by digit with 0 as 'oh'.",
+          "explanation": "Yes — natural American phone talk for a hotel guest identifying themselves by name and room number.",
           "evidence": [
-            "'it's' + name is the casual counterpart of 'this is' for identifying yourself on the phone.",
-            "Room numbers in American hotels are read digit by digit, and 0 is read 'oh', so 508 becomes 'five-oh-eight'.",
-            "'in' + room number is the standard way for a guest to locate herself: 'in five-oh-eight' means 'staying in room 508'."
+            "\"it's Taylor\" is the casual phone self-introduction; it is friendlier than \"this is Taylor\" and far more natural than \"I am Taylor.\"",
+            "\"in five-oh-eight\" uses \"in\" for the room someone is staying in, a compact hotel usage (\"the couple in 312\").",
+            "Reading a room number digit by digit with \"oh\" for zero is typical American usage; \"five hundred eight\" would sound odd for a room."
           ]
         },
         "terms": [
           {
             "term": "five-oh-eight",
-            "chinese": "五零八（房号 508 的口语读法）",
-            "ipa": "/faɪv oʊ eɪt/",
-            "originalMeaning": "The spoken reading of room 508: each digit is read separately — five, oh, eight — and the zero is pronounced 'oh', not 'zero'. The same pattern reads phone numbers and room numbers across American English.",
+            "chinese": "五零八（房间号）",
+            "ipa": "/ˈfaɪv ˈoʊ ˈeɪt/",
+            "originalMeaning": "The spoken form of the number 508 when it is a label (a room, flight, or area code), read digit by digit with \"oh\" for zero. Here it is the caller's hotel room.",
             "synonyms": [
-              "five zero eight (clearer, less idiomatic)"
+              "room 508",
+              "five-zero-eight"
             ],
             "antonyms": [],
             "examples": [
-              "We're in six-oh-two, right across from the elevator.",
-              "The package was delivered to room four-oh-nine by mistake."
+              "Our flight leaves from gate B-four-oh-two.",
+              "My old apartment was three-oh-six, right above the laundry room."
             ],
-            "historicalEvolution": "Reading 0 as 'oh' goes back to the letter-like shape of the digit and was entrenched by telephone culture, where digit-by-digit reading had to be short and unambiguous."
+            "historicalEvolution": "Saying \"oh\" for zero in digit strings is a long-standing English habit, reinforced by telephone numbers in the twentieth century."
+          },
+          {
+            "term": "it's (name)",
+            "chinese": "我是……（电话里报名字）",
+            "ipa": "/ɪts/",
+            "originalMeaning": "A casual way to identify yourself on the phone or at a door, using \"it\" for the unseen speaker. Here Taylor names herself to the hotel staff.",
+            "synonyms": [
+              "this is (name)",
+              "(name) here"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Hey Mom, it's me — can you pick me up at six?",
+              "It's Sam from next door; I think I have your package."
+            ],
+            "historicalEvolution": "\"It is I\" / \"it's me\" for announcing oneself is centuries old; the pattern carried over naturally to telephone use."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/haɪ ɪts ˈteɪlɚ ɪn faɪv oʊ eɪt/",
-          "fastIpa": "/haɪ ɪts ˈteɪlɚɪn faɪv oʊ eɪt/",
-          "carefulSpeakerGuide": "HI, it's TAY-lor in FIVE-oh-EIGHT",
+          "slowIpa": "/ˈhaɪ, ɪts ˈteɪlɚ ɪn ˈfaɪv ˈoʊ ˈeɪt/",
+          "fastIpa": "/haɪ ɪts ˈteɪlɚɹɪn ˈfaɪv oʊ ˈeɪt/",
+          "carefulSpeakerGuide": "HI / it's TAY-ler / in FIVE-oh-EIGHT",
           "fastSpeechFeatures": [
-            "'Taylor in' links in fluent speech, the final /ɚ/ running into the weak 'in': /ˈteɪlɚɪn/.",
-            "Each digit of 'five-oh-eight' keeps a clear beat; numbers are not reduced in fluent speech because every digit carries information.",
-            "'it's' is a single reduced syllable /ɪts/."
+            "\"Taylor in\": the final r-colored vowel runs straight into \"in\", [ˈteɪlɚɹɪn].",
+            "\"five-oh-eight\": the middle \"oh\" loses stress and shortens, while \"five\" and \"eight\" stay strong.",
+            "\"it's\": unstressed and quick, [ɪts], never a full \"it is\"."
           ],
-          "intonationAndChunking": "Hi, / it's Taylor / in five-oh-eight ↘ — the focus falls on the room number, the detail the agent needs to log the request.",
-          "keyDifference": "Careful delivery pauses between name and room number; fluent delivery links 'Taylor in' together but keeps the three digits crisp and separate."
+          "intonationAndChunking": "Hi ↗ / it's TAYlor ↘ / in five-oh-EIGHT ↘ — three groups; the room number at the end carries the key information.",
+          "keyDifference": "Careful speech separates \"Taylor\" and \"in\" and gives \"oh\" full weight; fluent speech links them and lets the number roll out as \"FIVE-oh-EIGHT\"."
         },
-        "naturalSpeechIpa": "/haɪ ɪts ˈteɪlɚɪn faɪv oʊ eɪt/",
         "grammar": {
-          "structure": "Declarative clause: greeting 'Hi' + contracted subject and verb 'it's' + name 'Taylor' + prepositional phrase 'in five-oh-eight' locating the speaker by room.",
+          "structure": "Greeting \"Hi\" + main clause \"it's Taylor\" + prepositional phrase \"in five-oh-eight\" modifying \"Taylor\".",
           "points": [
             {
-              "label": "Contracted identification formula",
+              "label": "Contraction with identifying \"it\"",
               "excerpt": "it's Taylor",
-              "explanation": "'It's' fuses 'it is'; for naming yourself on the phone this contraction is the default, and the full 'It is Taylor' would sound oddly formal."
+              "explanation": "\"It\" refers to the person on the line, not a thing; the contraction \"it's\" keeps the self-introduction light and conversational."
             },
             {
-              "label": "Prepositional phrase for room location",
+              "label": "Prepositional phrase as postmodifier",
               "excerpt": "in five-oh-eight",
-              "explanation": "'in' + a room number means 'staying in that room'; the phrase attaches to the identification, telling the agent both who is calling and from where."
+              "explanation": "The phrase after the name tells which room she is staying in, like \"the guest in 508\"; \"in\" is used because a room is an enclosed space you are inside."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a woman sitting on a hotel bed holding a bedside telephone handset to her ear, suitcase open beside her, soft evening light through the window, no readable text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman in casual summer clothes sitting on the edge of a hotel bed, holding the bedside room phone to her ear and talking, sunlight through sheer curtains. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/haɪ ɪts ˈteɪlɚɹɪn ˈfaɪv oʊ ˈeɪt/"
       }
     },
     {
       "id": "03",
       "text": "Could I get two fresh towels sent up?",
       "speaker": "Taylor",
-      "ipa": "/kʊɾaɪ ɡɛt tu frɛʃ ˈtaʊəlz sɛnʌp/",
+      "ipa": "/kʊɾaɪ ɡɛʔ ˈtu fɹɛʃ ˈtaʊlz sɛnˈʌp/",
       "image": "rednote/live-lep007/03.webp",
       "sourcePanels": [
         6
       ],
       "focus": "sent up",
       "analysis": {
-        "translation": "能给我送两条干净毛巾上来吗？",
+        "translation": "能麻烦送两条干净的毛巾上来吗？",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — 'Could I get...' is the standard polite American service request, and 'sent up' is the idiomatic hotel phrasal verb for having something delivered up to a guest room. A learner who said 'send to my room' would be understood, but this is the native pattern.",
+          "explanation": "Yes — a polished, very natural American way to make a room-service request.",
           "evidence": [
-            "'Could I get' + object is the default polite request frame in American service encounters.",
-            "'sent up' uses 'up' for delivery to a room on an upper floor — the same pattern as 'send up a bottle of wine'.",
-            "'fresh towels' is the natural collocation for clean replacement towels in a hotel."
+            "\"Could I get...?\" is the default American service-request opener; British speakers lean more toward \"Could I have...?\" or \"Could you send...?\"",
+            "\"get + object + past participle\" (\"get two towels sent up\") neatly asks for something to be done by someone else.",
+            "\"fresh towels\" is the usual hotel collocation for clean, unused towels; \"new towels\" would suggest brand-new ones.",
+            "\"sent up\" fits the hotel layout: staff send things up from below to a guest's floor."
           ]
         },
         "terms": [
           {
-            "term": "sent up",
-            "chinese": "送上来（送到楼上房间）",
-            "ipa": "/sɛnt ʌp/",
-            "originalMeaning": "Delivered upward to a guest room, from send up: the hotel sends the item from a service area up to the room. The past participle 'sent' appears here because the towels are the thing being moved by someone else.",
+            "term": "send (something) up",
+            "chinese": "送上来（到楼上房间）",
+            "ipa": "/ˈsɛnd ˈʌp/",
+            "originalMeaning": "To have something delivered to a person on a higher floor, especially in a hotel or office building. Here the guest wants towels brought to her room.",
             "synonyms": [
-              "brought up",
-              "delivered to the room",
-              "sent to the room"
+              "bring up",
+              "deliver to the room",
+              "have brought up"
+            ],
+            "antonyms": [
+              "send down",
+              "bring down"
+            ],
+            "examples": [
+              "We had breakfast sent up so we didn't have to get dressed.",
+              "The front desk said they'd send up a phone charger right away."
+            ],
+            "historicalEvolution": "A transparent combination of \"send\" and \"up\" that has long described delivery to upper floors; it is a standard hotel phrase."
+          },
+          {
+            "term": "Could I get...?",
+            "chinese": "能给我……吗？",
+            "ipa": "/kʊd aɪ ˈɡɛt/",
+            "originalMeaning": "A polite request formula used when ordering or asking for service. Here it opens Taylor's request to the hotel.",
+            "synonyms": [
+              "Could I have...?",
+              "Would it be possible to get...?",
+              "Can I get...?"
             ],
             "antonyms": [],
             "examples": [
-              "Could we get two more chairs sent up before the meeting?",
-              "She asked for a crib to be sent up to the suite."
+              "Could I get a large iced coffee with oat milk?",
+              "Could I get a copy of that receipt, please?"
             ],
-            "historicalEvolution": "Send comes from Old English sendan, 'to cause to go'; the directional particle 'up' for movement to a higher floor is a long-established part of English phrasal verbs."
+            "historicalEvolution": "\"Get\" meaning \"obtain\" is old; its heavy use in service requests (\"Can I get...\") became especially common in American English in the late twentieth century."
           },
           {
             "term": "fresh towels",
-            "chinese": "干净的新毛巾；刚换的毛巾",
-            "ipa": "/frɛʃ ˈtaʊəlz/",
-            "originalMeaning": "In a hotel, 'fresh' does not mean new from a shop; it means clean, dry, unused replacements. A 'fresh towel' contrasts with the used, wet one it replaces.",
+            "chinese": "干净的毛巾",
+            "ipa": "/ˈfɹɛʃ ˈtaʊəlz/",
+            "originalMeaning": "Clean, unused towels as opposed to ones already used; \"fresh\" here means newly laundered, not new. Here they replace the guest's wet towels.",
             "synonyms": [
               "clean towels",
-              "a fresh set of towels"
+              "dry towels"
             ],
             "antonyms": [
               "used towels",
               "dirty towels"
             ],
             "examples": [
-              "The spa hands every guest a fresh towel at the door.",
-              "He hung a fresh towel by the shower before his sister arrived."
+              "Housekeeping leaves fresh towels every morning.",
+              "Grab a fresh towel from the closet before you shower."
             ],
-            "historicalEvolution": "Fresh descends from Old English fersc, 'pure, unsalted, new'; its hotel sense of 'clean and unused' is a natural extension of 'new and unspoiled'."
-          },
-          {
-            "term": "Could I get",
-            "chinese": "（礼貌请求）能给我……吗",
-            "ipa": "/kʊd aɪ ɡɛt/",
-            "originalMeaning": "A polite request formula: literally 'would it be possible for me to receive', it asks the service provider to supply something. Softer than 'I want' and more conversational than 'May I have'.",
-            "synonyms": [
-              "Can I get",
-              "Could I have",
-              "I'd like"
-            ],
-            "antonyms": [],
-            "examples": [
-              "Could I get a late checkout tomorrow?",
-              "Could I get the bill when you have a moment?"
-            ],
-            "historicalEvolution": "Get in the sense of 'receive, obtain' developed in Middle English from Old Norse geta; 'Could I get...' became a fixed American service-request formula in the twentieth century."
+            "historicalEvolution": "\"Fresh\" has meant \"clean, not yet used\" (fresh sheets, fresh linen) since at least the early modern period."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/kʊd aɪ ɡɛt tu frɛʃ ˈtaʊəlz sɛnt ʌp/",
-          "fastIpa": "/kʊɾaɪ ɡɛt tu frɛʃ ˈtaʊəlz sɛnʌp/",
-          "carefulSpeakerGuide": "could I GET two FRESH TOW-els SENT UP",
+          "slowIpa": "/kʊd aɪ ˈɡɛt ˈtu ˈfɹɛʃ ˈtaʊəlz ˈsɛnt ˈʌp/",
+          "fastIpa": "/kʊɾaɪ ɡɛʔ ˈtu fɹɛʃ ˈtaʊlz sɛnˈʌp/",
+          "carefulSpeakerGuide": "could i GET / two FRESH TOW-els / sent UP",
           "fastSpeechFeatures": [
-            "'Could I' links with the /d/ flapped before the vowel of 'I': /kʊɾaɪ/.",
-            "The final /t/ of 'sent' is unreleased before 'up', so 'sent up' surfaces as /sɛnʌp/.",
-            "'two' keeps its full form /tu/ because the number is information-bearing."
+            "\"Could I\": the /d/ between vowels becomes a flap, [kʊɾaɪ].",
+            "\"get two\": the /t/ of \"get\" is unreleased or glottal before another /t/, [ɡɛʔ ˈtu].",
+            "\"towels\": two syllables shrink to one, [taʊlz].",
+            "\"sent up\": the /t/ after /n/ drops before the vowel, giving \"sen-UP\" [sɛnˈʌp]."
           ],
-          "intonationAndChunking": "Could I get / two fresh towels / sent up ↑ — the request rises at the end as a polite question; the focus is 'two fresh towels', the item requested.",
-          "keyDifference": "Careful delivery releases the /d/ of 'could' and the /t/ of 'sent'; fluent delivery flaps the first into 'I' and holds the second into 'up', keeping the rhythm on 'get', 'fresh', and 'towels'."
+          "intonationAndChunking": "Could I get two FRESH towels ↗ / sent UP ↗ — a polite yes/no request with a gentle final rise; focus on \"fresh\" and \"up\".",
+          "keyDifference": "Careful speech gives \"Could I\", \"get\", and \"sent\" clear stops; fluent speech flaps and drops them, so it sounds like \"Kuh-dye ge' two fresh towls sen-UP?\"."
         },
-        "naturalSpeechIpa": "/kʊɾaɪ ɡɛt tu frɛʃ ˈtaʊəlz sɛnʌp/",
         "grammar": {
-          "structure": "Interrogative request: modal 'Could' + subject 'I' + verb 'get' + object 'two fresh towels' + reduced passive infinitive 'sent up' (to be sent up) describing what is to happen to the object.",
+          "structure": "Yes/no question with modal \"Could\" + subject \"I\" + verb \"get\" + object \"two fresh towels\" + past participle complement \"sent up\".",
           "points": [
             {
-              "label": "Modal question as a polite request",
+              "label": "Modal \"could\" for a polite request",
               "excerpt": "Could I get",
-              "explanation": "'Could' in a question does not ask about ability; it softens a request, presenting it as a possibility the hearer can grant."
+              "explanation": "Past-form \"could\" softens the request; \"Can I get\" is more casual, and \"I want\" would sound demanding."
             },
             {
-              "label": "Reduced passive after 'get'",
-              "excerpt": "two fresh towels sent up",
-              "explanation": "The structure is 'get + object + past participle': 'sent up' is short for 'to be sent up', so the towels receive the action — Taylor is not asking to send anything herself."
+              "label": "Causative get + object + past participle",
+              "excerpt": "get two fresh towels sent up",
+              "explanation": "The pattern means \"have someone else send the towels up\"; the guest is not doing the sending, so the participle \"sent\" is passive in meaning."
+            },
+            {
+              "label": "Phrasal verb in participle form",
+              "excerpt": "sent up",
+              "explanation": "\"Send up\" keeps its particle after the participle; \"up\" adds the direction toward the guest's floor."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a woman on a hotel bedside phone gesturing toward a bathroom doorway, a neat stack of folded white towels on a housekeeping cart in the corridor beyond, warm indoor light, no readable text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman in a hotel room holding the room phone, glancing at two damp, crumpled towels draped over a chair, warm afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kʊɾaɪ ɡɛʔ ˈtu fɹɛʃ ˈtaʊlz sɛnˈʌp/"
       }
     },
     {
       "id": "04",
       "text": "Both towels are still wet from the beach.",
       "speaker": "Taylor",
-      "ipa": "/boʊθ ˈtaʊəlzɚ stɪl wɛt frəm ðə bitʃ/",
+      "ipa": "/ˈboʊθ ˈtaʊlzɚ ˈstɪl ˈwɛʔ fɹəm ðə ˈbitʃ/",
       "image": "rednote/live-lep007/04.webp",
       "sourcePanels": [
         7
       ],
       "focus": "still wet",
       "analysis": {
-        "translation": "两条毛巾从海滩回来都还湿着。",
+        "translation": "两条毛巾去完海边到现在都还是湿的。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American English giving the reason behind a request: 'still wet' is the everyday way to say something has not dried, and 'both' up front stresses that neither towel is usable.",
+          "status": "shared",
+          "explanation": "Yes — fully natural everyday English, not distinctively American.",
           "evidence": [
-            "'still' before an adjective is the standard way to say a state has not changed yet.",
-            "'both' as subject quantifier is natural and emphatic where 'the two towels' would be flatter.",
-            "'from the beach' as a cause phrase is ordinary spoken American shorthand for 'from being at the beach'."
+            "\"still wet\" is the ordinary collocation for something that has not dried yet.",
+            "\"wet from the beach\" uses \"from\" for the cause, a compact native pattern (\"sore from the gym\", \"tired from the drive\").",
+            "\"Both towels\" refers back to the two towels just mentioned; many speakers would also say \"Both of them.\""
           ]
         },
         "terms": [
           {
             "term": "still wet",
-            "chinese": "还湿着；还没干",
-            "ipa": "/stɪl wɛt/",
-            "originalMeaning": "'Still' marks the state as continuing past the point where it might have changed: the towels were wet earlier and remain wet now. It carries a mild note of 'and that is a problem'.",
+            "chinese": "还是湿的",
+            "ipa": "/ˈstɪl ˈwɛt/",
+            "originalMeaning": "Not yet dry, even though enough time has passed that it should be; \"still\" marks a state continuing longer than expected. Here it explains why the guest needs new towels.",
             "synonyms": [
-              "still damp",
               "not dry yet",
-              "soaked through (stronger)"
+              "still damp",
+              "soaking"
             ],
             "antonyms": [
               "dry",
-              "completely dry"
+              "dried out"
             ],
             "examples": [
-              "The paint is still wet, so don't touch the door.",
-              "His shoes were still wet from the rain the next morning."
+              "Don't touch the door — the paint's still wet.",
+              "My hair was still wet when I left for work."
             ],
-            "historicalEvolution": "Still descends from Old English stille, 'motionless'; the temporal sense 'up to now' grew from the idea of a state not moving or changing."
+            "historicalEvolution": "\"Still\" in the sense \"even now, as before\" dates to Middle English; \"wet\" is Old English."
           },
           {
-            "term": "both",
-            "chinese": "两个都；两者都",
-            "ipa": "/boʊθ/",
-            "originalMeaning": "A quantifier for exactly two things treated together. Placed before 'towels' it insists the problem covers the pair — one dry towel would have been enough, but there is none.",
+            "term": "(adjective) from (activity or place)",
+            "chinese": "因……而（湿、累、酸等）",
+            "ipa": "/fɹʌm/",
+            "originalMeaning": "A pattern where \"from\" names the cause of a physical state. Here the towels are wet because they were used at the beach.",
             "synonyms": [
-              "the two",
-              "each of the two",
-              "both of them"
+              "because of",
+              "after"
             ],
-            "antonyms": [
-              "neither",
-              "only one"
-            ],
+            "antonyms": [],
             "examples": [
-              "Both keys stopped working on the same day.",
-              "She read both emails before replying."
+              "My legs are sore from yesterday's hike.",
+              "The kids were exhausted from the long drive."
             ],
-            "historicalEvolution": "Both comes from Old Norse báðir, 'the two together'; it has quantified pairs in English since Middle English."
+            "historicalEvolution": "\"From\" marking a source or origin is Old English; the extension to causes of physical states is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/boʊθ ˈtaʊəlz ɑr stɪl wɛt frʌm ðə bitʃ/",
-          "fastIpa": "/boʊθ ˈtaʊəlzɚ stɪl wɛt frəm ðə bitʃ/",
-          "carefulSpeakerGuide": "BOTH TOW-els are STILL WET from the BEACH",
+          "slowIpa": "/ˈboʊθ ˈtaʊəlz ɑɹ ˈstɪl ˈwɛt fɹʌm ðə ˈbitʃ/",
+          "fastIpa": "/ˈboʊθ ˈtaʊlzɚ ˈstɪl ˈwɛʔ fɹəm ðə ˈbitʃ/",
+          "carefulSpeakerGuide": "BOTH TOW-els are STILL WET / from the BEACH",
           "fastSpeechFeatures": [
-            "'towels are' links in fluent speech, giving /ˈtaʊəlzɚ/.",
-            "'from' is reduced to its weak form /frəm/.",
-            "The article 'the' before 'beach' is reduced to /ðə/."
+            "\"towels are\": \"are\" reduces to [ɚ] and attaches to \"towels\", [ˈtaʊlzɚ].",
+            "\"wet from\": the /t/ is glottal or unreleased before /f/, [wɛʔ].",
+            "\"from the\": \"from\" weakens to [fɹəm]."
           ],
-          "intonationAndChunking": "Both towels / are still wet / from the beach ↘ — three thought groups moving from item to state to cause; the focus is 'still wet', the justification for the request.",
-          "keyDifference": "Careful delivery pronounces 'are' and 'from' in full; fluent delivery weakens both and links 'towels are', while 'still wet' keeps full stress as the point of the sentence."
+          "intonationAndChunking": "BOTH towels are still WET ↘ / from the BEACH ↘ — the main fall on \"wet\", a second on \"beach\" giving the reason.",
+          "keyDifference": "Carefully, \"are\" is a full [ɑɹ] and \"wet\" ends in a clear /t/; fluently, \"towels-er\" blends and \"wet\" is cut off with a glottal stop."
         },
-        "naturalSpeechIpa": "/boʊθ ˈtaʊəlzɚ stɪl wɛt frəm ðə bitʃ/",
         "grammar": {
-          "structure": "Declarative clause: subject 'Both towels' + verb 'are' + adjective phrase 'still wet' as complement + cause phrase 'from the beach'.",
+          "structure": "Main clause: subject \"Both towels\" + linking verb \"are\" + adverb \"still\" + adjective \"wet\" + prepositional phrase of cause \"from the beach\".",
           "points": [
             {
-              "label": "Continuative 'still' with a state adjective",
-              "excerpt": "still wet",
-              "explanation": "'Still' says the wet state began earlier and persists now; without it, 'are wet' would just report a fact, not explain why replacements are needed after time has passed."
+              "label": "Determiner \"both\"",
+              "excerpt": "Both towels",
+              "explanation": "\"Both\" stresses that each of the two towels is affected, not just one; \"The towels\" would be neutral."
             },
             {
-              "label": "Pair quantifier as subject head",
-              "excerpt": "Both towels",
-              "explanation": "'Both' scopes over the pair: the claim is about the two towels together, which is why the plural verb 'are' follows."
+              "label": "Adverb \"still\" before a predicate adjective",
+              "excerpt": "are still wet",
+              "explanation": "\"Still\" goes after the verb be and before the adjective, signaling the wet state has lasted longer than expected."
+            },
+            {
+              "label": "Prepositional phrase of cause",
+              "excerpt": "from the beach",
+              "explanation": "\"From\" gives the reason for the state; \"because we went to the beach\" says the same thing at greater length."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, close medium shot of two damp beach towels draped over a hotel bathroom rail, sand specks on the tile floor below, a woman on the phone visible in soft focus in the bedroom beyond, warm indoor light, no readable text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 close-up of two sandy, damp beach towels hanging over a hotel bathroom towel rack, a pair of flip-flops on the tiled floor, bright natural light from a small window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈboʊθ ˈtaʊlzɚ ˈstɪl ˈwɛʔ fɹəm ðə ˈbitʃ/"
       }
     },
     {
       "id": "05",
       "text": "Sure.",
       "speaker": "Amelia",
-      "ipa": "/ʃʊr/",
+      "ipa": "/ˈʃɝ/",
       "image": "rednote/live-lep007/05.webp",
       "sourcePanels": [
         8
       ],
       "focus": "Sure",
       "analysis": {
-        "translation": "当然。",
+        "translation": "好的。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — 'Sure.' is the default one-word American agreement to a service request: warm, immediate, and complete on its own. It promises the thing will be done without any hedging.",
+          "explanation": "Yes — \"Sure\" as a quick, friendly yes to a request is characteristic of American service talk.",
           "evidence": [
-            "A bare 'Sure.' is a complete, natural response token in American service speech.",
-            "It is warmer and more casual than 'Certainly' and more confident than 'Okay, I guess'."
+            "In American English \"Sure\" is the default casual acceptance of a request; British speakers more often say \"Of course\" or \"No problem.\"",
+            "Used alone, \"Sure\" sounds relaxed and willing, fitting a staff member who handles such requests all day."
           ]
         },
         "terms": [
           {
             "term": "Sure",
-            "chinese": "当然；没问题",
-            "ipa": "/ʃʊr/",
-            "originalMeaning": "As a response, 'Sure' means 'yes, willingly' — the request is granted on the spot. It is not the adjective of certainty here ('I'm sure') but a standalone agreement token.",
+            "chinese": "好的；没问题",
+            "ipa": "/ˈʃʊɹ/",
+            "originalMeaning": "An informal way to agree to a request or say yes; literally \"certain.\" Here Amelia accepts the towel request.",
             "synonyms": [
-              "of course",
-              "absolutely",
-              "no problem"
+              "Of course",
+              "No problem",
+              "Certainly"
             ],
             "antonyms": [
-              "no way",
-              "unfortunately not"
+              "No",
+              "Sorry, I can't"
             ],
             "examples": [
-              "Could you hold my bag? — Sure.",
-              "Sure, I'll email the report tonight."
+              "\"Can you hold the door?\" \"Sure.\"",
+              "\"Mind if I sit here?\" \"Sure, go ahead.\""
             ],
-            "historicalEvolution": "Sure descends from Latin securus, 'free from care'; the one-word agreeing use is a well-established American conversational staple."
+            "historicalEvolution": "From Old French \"sur\" (safe, certain); its use as a one-word \"yes\" developed in American English in the nineteenth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ʃʊr/",
-          "fastIpa": "/ʃʊr/",
+          "slowIpa": "/ˈʃʊɹ/",
+          "fastIpa": "/ˈʃɝ/",
           "carefulSpeakerGuide": "SURE",
           "fastSpeechFeatures": [
-            "The single syllable carries a falling, final contour; the rhotic /r/ is fully pronounced."
+            "\"Sure\": the vowel often merges with the /r/, giving [ʃɝ], like \"sher.\""
           ],
-          "intonationAndChunking": "Sure ↘ — one thought group with a warm fall; the focus is the agreement itself.",
-          "keyDifference": "There is almost no difference between careful and fluent delivery of this one-word answer; the fluent version simply sits lower and shorter, as a routine confirmation."
+          "intonationAndChunking": "SURE ↘ — one word with a friendly fall that closes the request.",
+          "keyDifference": "A careful \"Sure\" keeps a rounded [ʊ] before the /r/; quick American speech collapses it to \"sher\" [ʃɝ]."
         },
-        "naturalSpeechIpa": "/ʃʊr/",
         "grammar": {
-          "structure": "Minor sentence: a single response token functioning as a complete elliptical clause, equivalent to 'Yes, I will do that.'",
+          "structure": "One-word response: adverb \"Sure\" standing for a full reply such as \"Sure, I'll send them up.\"",
           "points": [
             {
-              "label": "Elliptical agreement token",
+              "label": "Ellipsis in a response",
               "excerpt": "Sure",
-              "explanation": "The whole clause — subject, verb, and the promised action — is recovered from the request just made, so the single word is a complete and unambiguous answer."
+              "explanation": "The single word replaces a whole clause of agreement; context makes the rest unnecessary."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, close medium shot of a hotel guest-services agent nodding with a friendly smile into a desk telephone, notepad in front of her, bright front-desk background softly blurred, warm light, no readable text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a friendly hotel staff member at a guest services desk nodding while speaking into a phone and jotting a note, soft lobby lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈʃɝ/"
       }
     },
     {
       "id": "06",
       "text": "Anything else?",
       "speaker": "Amelia",
-      "ipa": "/ˈɛniθɪŋ ɛls/",
+      "ipa": "/ˈɛniθɪŋˈɛls/",
       "image": "rednote/live-lep007/06.webp",
       "sourcePanels": [
         9
       ],
       "focus": "Anything else",
       "analysis": {
-        "translation": "还有其他需要吗？",
+        "translation": "还有别的需要吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Anything else?' is the fixed American service follow-up after granting a request: an elliptical question that checks whether the customer has more needs before the call moves on.",
+          "status": "shared",
+          "explanation": "Yes — the standard short service question everywhere English is spoken.",
           "evidence": [
-            "The fragment 'Anything else?' is the standard service formula; the full 'Is there anything else?' is equally correct but slightly more formal.",
-            "'else' after 'anything' is the required pattern — 'other anything' would be ungrammatical."
+            "\"Anything else?\" is the clipped form of \"Is there anything else I can help you with?\", used by staff after handling one request.",
+            "Rising intonation alone makes it a question; no auxiliary is needed."
           ]
         },
         "terms": [
           {
-            "term": "Anything else",
-            "chinese": "还有别的（东西/事情）吗",
-            "ipa": "/ˈɛniθɪŋ ɛls/",
-            "originalMeaning": "A fixed elliptical question meaning 'is there any other thing you need'. 'Else' adds 'in addition to what has been mentioned', so the question is specifically about further requests, not a first request.",
+            "term": "Anything else?",
+            "chinese": "还有别的吗？",
+            "ipa": "/ˈɛniˌθɪŋ ˈɛls/",
+            "originalMeaning": "A short question asking whether the person needs or wants something more. Here Amelia checks whether the guest has other requests.",
             "synonyms": [
-              "anything more",
-              "something else",
-              "any other requests"
+              "Is there anything else?",
+              "What else can I do for you?",
+              "Will that be all?"
             ],
-            "antonyms": [
-              "that's all",
-              "nothing else"
-            ],
+            "antonyms": [],
             "examples": [
-              "Your key is ready — anything else?",
-              "I brought the towels. Anything else before I go?"
+              "\"A medium latte, please.\" \"Anything else?\"",
+              "Before we hang up, anything else you need from me?"
             ],
-            "historicalEvolution": "Else descends from Old English elles, 'otherwise, besides'; its position after indefinite pronouns like anything and someone has been fixed since Middle English."
+            "historicalEvolution": "\"Anything\" and \"else\" are both Old English in origin; the elliptical question is a long-standing shop and service formula."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈɛniˌθɪŋ ɛls/",
-          "fastIpa": "/ˈɛniθɪŋ ɛls/",
+          "slowIpa": "/ˈɛniˌθɪŋ ˈɛls/",
+          "fastIpa": "/ˈɛniθɪŋˈɛls/",
           "carefulSpeakerGuide": "AN-y-thing ELSE",
           "fastSpeechFeatures": [
-            "The secondary stress on the first syllable of 'anything' lightens in fluent speech, leaving the main beat on 'else'.",
-            "The phrase is delivered as one rising question unit with no internal pause."
+            "\"anything else\": the final /ŋ/ links directly into \"else\", [ˈɛniθɪŋˈɛls].",
+            "\"else\": the /l/ is dark before /s/, [ɛɫs]."
           ],
-          "intonationAndChunking": "Anything else ↑ — a single rising thought group; the focus is 'else', the possibility of more requests.",
-          "keyDifference": "Careful delivery gives 'anything' a secondary stress on its first syllable; fluent delivery smooths it out and lets the rise onto 'else' carry the whole question."
+          "intonationAndChunking": "Anything ELSE? ↗ — one group, rising on \"else\" to invite a reply.",
+          "keyDifference": "Careful speech pauses slightly between the words; fluent speech glides \"anything-else\" together with one rise."
         },
-        "naturalSpeechIpa": "/ˈɛniθɪŋ ɛls/",
         "grammar": {
-          "structure": "Elliptical interrogative: 'Anything else' as the subject of a dropped verb phrase, short for 'Is there anything else (you need)?'",
+          "structure": "Elliptical question: indefinite pronoun \"Anything\" + postmodifier \"else\", standing for \"Is there anything else?\"",
           "points": [
             {
-              "label": "Ellipsis of the question frame",
+              "label": "Ellipsis of the subject and verb",
               "excerpt": "Anything else",
-              "explanation": "The verb frame 'Is there' is dropped because the service context supplies it; what remains — the indefinite pronoun plus 'else' — carries the whole question."
+              "explanation": "\"Is there\" and \"you need\" are left out; the rising tone does the work of a full question."
             },
             {
-              "label": "Postposed 'else'",
+              "label": "\"Else\" after an indefinite pronoun",
               "excerpt": "Anything else",
-              "explanation": "'Else' must follow the indefinite pronoun it modifies; this fixed order is what makes the fragment instantly recognizable as the service formula."
+              "explanation": "\"Else\" comes after words like anything, someone, nothing, meaning \"other\"; it cannot come before them."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a hotel guest-services agent with a telephone headset, pen poised over a notepad as she listens for a further request, bright front desk, warm light, no readable text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of an attentive hotel employee holding a phone receiver with a pen poised over a notepad, eyebrows raised expectantly, warm lobby light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɛniθɪŋˈɛls/"
       }
     },
     {
       "id": "07",
       "text": "Yeah, the AC's running, but it isn't cooling the room.",
       "speaker": "Taylor",
-      "ipa": "/jæ ði eɪˈsiz ˈrʌnɪŋ bəɾɪɾ ˈɪzənt ˈkulɪŋ ðə rum/",
+      "ipa": "/jɛə ðə ˌeɪˈsiz ˈɹʌnɪn bəɾɪɾˈɪzn̩ ˈkulɪn ðə ˈɹum/",
       "image": "rednote/live-lep007/07.webp",
       "sourcePanels": [
         10,
@@ -519,182 +541,209 @@
       ],
       "focus": "the AC",
       "analysis": {
-        "translation": "有，空调是在转，但房间就是凉不下来。",
+        "translation": "嗯，空调是开着的，可房间就是不凉快。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — completely natural spoken American English: 'the AC' is the universal American abbreviation for air conditioning, and the contrast 'running, but it isn't cooling' is exactly how a guest reports an AC that works mechanically but fails at its job.",
+          "explanation": "Yes — natural American complaint wording, and \"the AC\" is the characteristically American short name for air conditioning.",
           "evidence": [
-            "'AC' is the standard spoken American abbreviation; the full 'air conditioner' is also used, but 'the AC' dominates in speech.",
-            "'Yeah' as a casual affirmative opener is routine in American phone speech.",
-            "The present continuous pair — 'is running' versus 'isn't cooling' — is the natural way to report an ongoing malfunction."
+            "\"the AC\" (said \"A-C\") is everyday American usage; British speakers more often say \"the air con.\"",
+            "\"running\" is the normal verb for a machine that is switched on and operating.",
+            "\"isn't cooling the room\" uses \"cool\" as a transitive verb, exactly how Americans describe an AC that runs but doesn't work.",
+            "The contrast \"running, but it isn't cooling\" separates the machine being on from it doing its job."
           ]
         },
         "terms": [
           {
             "term": "the AC",
-            "chinese": "空调（air conditioning 的口语缩写）",
-            "ipa": "/ðə eɪ ˈsi/",
-            "originalMeaning": "The air-conditioning system. Americans almost always shorten 'air conditioning' to 'the AC' in speech, spelling out the two letters A-C. Here it names the room's cooling unit.",
+            "chinese": "空调",
+            "ipa": "/ðə ˌeɪˈsi/",
+            "originalMeaning": "Short for air conditioning or an air conditioner, read as two letters. Here it is the room's air conditioner.",
             "synonyms": [
               "the air conditioning",
-              "the air conditioner (the unit itself)"
+              "the air conditioner",
+              "the air"
             ],
             "antonyms": [
-              "the heating",
+              "the heat",
               "the heater"
             ],
             "examples": [
-              "The AC in our office has been broken since Monday.",
-              "Turn the AC down — it's freezing in here."
+              "Can you turn the AC down? I'm freezing.",
+              "Our car's AC died in the middle of July."
             ],
-            "historicalEvolution": "AC as an abbreviation of 'air conditioning' spread with the technology itself in mid-twentieth-century America, and the letter-by-letter spoken form quickly became the default."
+            "historicalEvolution": "\"A/C\" as an abbreviation for air conditioning appeared in American English in the mid-twentieth century, as home and car air conditioning spread."
           },
           {
-            "term": "cooling the room",
-            "chinese": "给房间降温；让房间凉下来",
-            "ipa": "/ˈkulɪŋ ðə rum/",
-            "originalMeaning": "Actually lowering the room's temperature — the AC's real job. The sentence separates running (the machine operates) from cooling (it achieves its purpose), and only the second is denied.",
+            "term": "be running",
+            "chinese": "（机器）在运转、开着",
+            "ipa": "/bi ˈɹʌnɪŋ/",
+            "originalMeaning": "Of a machine or engine: switched on and operating. Here it means the AC is on, but ineffective.",
             "synonyms": [
-              "chilling the air",
-              "bringing the temperature down"
+              "be on",
+              "be working",
+              "be operating"
             ],
             "antonyms": [
-              "heating the room",
-              "warming up"
+              "be off",
+              "be shut off"
             ],
             "examples": [
-              "The fan is just moving air around without cooling the room.",
-              "Open the windows at night; that cools the room faster than the unit."
+              "Don't leave the engine running while you're in the store.",
+              "The dishwasher's still running, so the plates aren't clean yet."
             ],
-            "historicalEvolution": "Cool descends from Old English cōl; the verb use for actively lowering a space's temperature is long established, and the running-versus-cooling contrast is a stock way to describe failing appliances."
+            "historicalEvolution": "\"Run\" for machines operating dates from the early industrial era, extended from moving parts that literally turned or ran."
+          },
+          {
+            "term": "cool (a room)",
+            "chinese": "让（房间）变凉",
+            "ipa": "/ˈkul/",
+            "originalMeaning": "As a transitive verb, to make something less warm. Here the AC is failing to lower the room's temperature.",
+            "synonyms": [
+              "chill",
+              "bring the temperature down"
+            ],
+            "antonyms": [
+              "heat",
+              "warm up"
+            ],
+            "examples": [
+              "A ceiling fan won't really cool the room, but it helps.",
+              "Let the pie cool before you slice it."
+            ],
+            "historicalEvolution": "\"Cool\" as both adjective and verb goes back to Old English \"col\" and \"colian.\""
           }
         ],
         "pronunciation": {
-          "slowIpa": "/jæ ðə eɪ ˈsiz ˈrʌnɪŋ bʌt ɪt ˈɪzənt ˈkulɪŋ ðə rum/",
-          "fastIpa": "/jæ ði eɪˈsiz ˈrʌnɪŋ bəɾɪɾ ˈɪzənt ˈkulɪŋ ðə rum/",
-          "carefulSpeakerGuide": "YEAH, the A-C's RUN-ning, but it IS-n't COOL-ing the ROOM",
+          "slowIpa": "/ˈjɛə, ðə ˌeɪˈsiz ˈɹʌnɪŋ, bʌt ɪt ˈɪzənt ˈkulɪŋ ðə ˈɹum/",
+          "fastIpa": "/jɛə ðə ˌeɪˈsiz ˈɹʌnɪn bəɾɪɾˈɪzn̩ ˈkulɪn ðə ˈɹum/",
+          "carefulSpeakerGuide": "YEAH / the A-CEE'S RUN-ning / but it IS-n't COOL-ing the ROOM",
           "fastSpeechFeatures": [
-            "'the' before the vowel of 'AC' surfaces as /ði/ in fluent speech.",
-            "'but it' links and both /t/ sounds flap lightly in fast delivery: /bəɾɪɾ/.",
-            "'AC's' is pronounced /eɪˈsiz/, the letters plus the contracted 'is'."
+            "\"the AC's\": the contraction of \"is\" attaches to \"AC\" as [z], [ˌeɪˈsiz].",
+            "\"but it isn't\": both /t/ sounds sit between vowels and flap, [bəɾɪɾˈɪzn̩].",
+            "\"isn't\": the second syllable becomes a syllabic /n/ and the final /t/ fades, [ˈɪzn̩].",
+            "\"running\" and \"cooling\": the -ing endings are relaxed to [ɪn]."
           ],
-          "intonationAndChunking": "Yeah, / the AC's running, / but it isn't cooling the room ↘ — the first group concedes the machine runs, the second delivers the complaint; the focus is 'isn't cooling'.",
-          "keyDifference": "Careful delivery pronounces 'but it' as two separated words with a full vowel in 'but'; fluent delivery weakens 'but' to /bət/, flaps into 'it', and throws the contrastive weight onto 'isn't cooling'."
+          "intonationAndChunking": "Yeah ↘ / the A-C's RUNning ↗ / but it ISn't COOLing the room ↘ — a rise on the first half sets up the contrast, and the fall lands on \"isn't cooling\".",
+          "keyDifference": "Careful speech keeps clear /t/ sounds in \"but it isn't\"; fluent speech flaps them into \"buh-di-DIZN\" and softens both -ing endings."
         },
-        "naturalSpeechIpa": "/jæ ði eɪˈsiz ˈrʌnɪŋ bəɾɪɾ ˈɪzənt ˈkulɪŋ ðə rum/",
         "grammar": {
-          "structure": "Compound sentence: casual marker 'Yeah' + two present-continuous clauses joined by 'but' — 'the AC's running' (positive) contrasted with 'it isn't cooling the room' (negative).",
+          "structure": "Discourse marker \"Yeah\" + main clause \"the AC's running\" + coordinating conjunction \"but\" + main clause \"it isn't cooling the room\".",
           "points": [
             {
-              "label": "Contracted 'is' in the first clause",
+              "label": "Present progressive for a current situation",
               "excerpt": "the AC's running",
-              "explanation": "'AC's' fuses 'AC is'; the present continuous 'is running' reports a process happening now, which is the concession half of the complaint."
+              "explanation": "The progressive describes what is happening right now; \"the AC runs\" would sound like a general fact."
             },
             {
-              "label": "Contrastive coordination with 'but'",
+              "label": "Coordination with \"but\" for contrast",
               "excerpt": "but it isn't cooling the room",
-              "explanation": "'But' sets the expectation created by 'running' — that the room should get cooler — against the reality; the negated continuous 'isn't cooling' names the failure precisely."
+              "explanation": "\"But\" sets the expected result against the actual one: the machine is on, yet it fails to do its job."
+            },
+            {
+              "label": "Discourse marker answering a question",
+              "excerpt": "Yeah",
+              "explanation": "\"Yeah\" answers \"Anything else?\" and signals there is more, before the speaker states the problem."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a woman in a hotel room holding a phone to her ear and fanning herself with a brochure, looking up at a wall air-conditioning vent with a frustrated expression, warm stuffy afternoon light, no readable text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman in a hotel room fanning herself with a room-service menu while holding the phone, looking up at a wall-mounted air conditioner, sunny afternoon light, a sheen of sweat on her forehead. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jɛə ðə ˌeɪˈsiz ˈɹʌnɪn bəɾɪɾˈɪzn̩ ˈkulɪn ðə ˈɹum/"
       }
     },
     {
       "id": "08",
       "text": "Have you tried adjusting the temperature?",
       "speaker": "Amelia",
-      "ipa": "/həvjə traɪd əˈdʒʌstɪŋ ðə ˈtɛmprətʃɚ/",
+      "ipa": "/həvjə ˈtʃɹaɪdəˈdʒʌstɪŋ ðə ˈtɛmpɹətʃɚ/",
       "image": "rednote/live-lep007/08.webp",
       "sourcePanels": [
         13
       ],
       "focus": "adjusting the temperature",
       "analysis": {
-        "translation": "你试过调一下温度吗？",
+        "translation": "您试过调一下温度吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Have you tried...' plus a gerund is the standard American troubleshooting question: it suggests the obvious first fix without accusing the guest of not having done it, which is why service staff phrase it this way.",
+          "status": "shared",
+          "explanation": "Yes — the standard troubleshooting question, natural in any variety of English.",
           "evidence": [
-            "'Have you tried' + -ing is the default polite diagnostic question in American service and tech support.",
-            "'adjust the temperature' is the natural collocation for changing a thermostat setting.",
-            "The present perfect keeps the question open — the guest may still try it now."
+            "\"Have you tried + -ing\" is the fixed form for suggesting a fix politely as a question.",
+            "\"adjusting the temperature\" is the usual collocation for changing a thermostat setting; \"changing the temperature\" is also common and slightly more casual.",
+            "Many Americans would say \"Have you tried turning the thermostat down?\", which is more specific, but the line is fully natural."
           ]
         },
         "terms": [
           {
-            "term": "adjusting the temperature",
-            "chinese": "调节温度；调温控器的设定",
-            "ipa": "/əˈdʒʌstɪŋ ðə ˈtɛmprətʃɚ/",
-            "originalMeaning": "Changing the thermostat's set point up or down. 'Adjust' implies a small, deliberate change to a control, not switching the system on or off.",
+            "term": "adjust the temperature",
+            "chinese": "调节温度",
+            "ipa": "/əˈdʒʌst ðə ˈtɛmpɚətʃɚ/",
+            "originalMeaning": "To change the setting of a heater, AC, or oven so it becomes warmer or cooler. Here it means changing the thermostat setting.",
             "synonyms": [
-              "changing the temperature setting",
-              "turning the thermostat down",
-              "setting the temperature"
-            ],
-            "antonyms": [
-              "leaving the temperature as is"
-            ],
-            "examples": [
-              "Try adjusting the temperature before you call the front desk.",
-              "He kept adjusting the temperature all night and still couldn't sleep."
-            ],
-            "historicalEvolution": "Adjust comes from Old French ajuster, 'to bring to, fit'; its use for fine changes to controls and settings has been standard since the early modern period."
-          },
-          {
-            "term": "Have you tried",
-            "chinese": "你试过……吗（建议式提问）",
-            "ipa": "/hæv jə traɪd/",
-            "originalMeaning": "A suggestion disguised as a question: 'Have you tried doing X?' proposes X as the remedy while politely asking whether it has been attempted. The verb after it must be in the -ing form.",
-            "synonyms": [
-              "did you try",
-              "have you attempted",
-              "what about trying"
+              "change the temperature",
+              "turn the thermostat down",
+              "set the thermostat"
             ],
             "antonyms": [],
             "examples": [
-              "Have you tried restarting the router?",
-              "The soup is bland — have you tried adding salt?"
+              "You can adjust the temperature from the app on your phone.",
+              "If the baby's room feels stuffy, adjust the temperature a couple of degrees."
             ],
-            "historicalEvolution": "Try descends from Old French trier, 'to sift, test'; the troubleshooting formula 'Have you tried...?' is a hallmark of modern American service English."
+            "historicalEvolution": "\"Adjust\" came into English from French in the seventeenth century, originally \"to arrange, fit\"; the sense \"to change a setting slightly\" followed with machines and instruments."
+          },
+          {
+            "term": "Have you tried (doing)...?",
+            "chinese": "你试过……吗？",
+            "ipa": "/hæv ju ˈtɹaɪd/",
+            "originalMeaning": "A polite formula for suggesting a solution by asking whether the person has already done it. Here Amelia suggests a first fix before sending help.",
+            "synonyms": [
+              "Did you try...?",
+              "Maybe try...",
+              "Why don't you try...?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Have you tried restarting your laptop?",
+              "Have you tried the new taco place on Main Street?"
+            ],
+            "historicalEvolution": "\"Try\" plus a gerund meaning \"do something as an experiment\" is well established in modern English; the question form is a common way to soften advice."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/hæv ju traɪd əˈdʒʌstɪŋ ðə ˈtɛmprətʃɚ/",
-          "fastIpa": "/həvjə traɪd əˈdʒʌstɪŋ ðə ˈtɛmprətʃɚ/",
-          "carefulSpeakerGuide": "have you TRIED ad-JUST-ing the TEM-per-a-ture",
+          "slowIpa": "/hæv ju ˈtɹaɪd əˈdʒʌstɪŋ ðə ˈtɛmpɚətʃɚ/",
+          "fastIpa": "/həvjə ˈtʃɹaɪdəˈdʒʌstɪŋ ðə ˈtɛmpɹətʃɚ/",
+          "carefulSpeakerGuide": "have you TRIED / a-JUST-ing the TEM-per-a-ture",
           "fastSpeechFeatures": [
-            "'Have you' reduces to /həvjə/ in fluent speech, the classic weak form of the perfect auxiliary plus pronoun.",
-            "'temperature' compresses to three syllables, /ˈtɛmprətʃɚ/, in natural American delivery.",
-            "The /t/ at the end of 'adjusting' region — the /stɪŋ/ cluster — stays crisp because it is inside the key verb phrase."
+            "\"Have you\": reduces to [həvjə], like \"havya.\"",
+            "\"tried\": /tr/ affricates to [tʃɹ], so it sounds close to \"chried.\"",
+            "\"tried adjusting\": the /d/ links into the schwa, [ˈtʃɹaɪdəˈdʒʌs].",
+            "\"temperature\": usually three syllables, [ˈtɛmpɹətʃɚ] or [ˈtɛmpɚtʃɚ]."
           ],
-          "intonationAndChunking": "Have you tried / adjusting the temperature ↑ — the first group poses the check, the second names the fix; the focus is 'adjusting the temperature'.",
-          "keyDifference": "Careful delivery gives 'Have you' in full, /hæv ju/; fluent delivery reduces it to /həvjə/ and compresses 'temperature', keeping the energy on 'tried' and 'adjusting'."
+          "intonationAndChunking": "Have you TRIED ↗ / adJUSTing the TEMperature ↗ — a yes/no question rising at the end; the focus is on \"adjusting\".",
+          "keyDifference": "Careful speech says \"have you\" as two words and \"temperature\" in four syllables; fluent speech says \"havya chried-adjusting the TEMpruh-cher.\""
         },
-        "naturalSpeechIpa": "/həvjə traɪd əˈdʒʌstɪŋ ðə ˈtɛmprətʃɚ/",
         "grammar": {
-          "structure": "Interrogative clause in the present perfect: auxiliary 'Have' + subject 'you' + past participle 'tried' + gerund phrase 'adjusting the temperature' as the object of 'tried'.",
+          "structure": "Yes/no question in the present perfect: auxiliary \"Have\" + subject \"you\" + past participle \"tried\" + gerund phrase object \"adjusting the temperature\".",
           "points": [
             {
-              "label": "Present perfect for an open possibility",
+              "label": "Present perfect question",
               "excerpt": "Have you tried",
-              "explanation": "The perfect asks about any attempt up to now while leaving the action available in the present — a plain past 'Did you try' would sound more closed and more like an interrogation."
+              "explanation": "The present perfect asks whether this has happened at any point up to now, which is exactly what matters for troubleshooting; \"Did you try\" is the casual American alternative."
             },
             {
-              "label": "Gerund after 'try'",
-              "excerpt": "adjusting the temperature",
-              "explanation": "After 'try' in the 'attempt' sense, English uses the -ing form: 'tried adjusting' means she may have experimented with the thermostat; 'tried to adjust' would instead suggest she attempted and struggled."
+              "label": "Try + gerund",
+              "excerpt": "tried adjusting the temperature",
+              "explanation": "\"Try + -ing\" means do something to see if it helps; \"try to adjust\" would mean attempt something difficult."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a hotel guest-services agent speaking into a desk telephone with a helpful expression, one hand raised in a suggesting gesture, bright front desk, warm light, no readable text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 close-up of a woman's hand pressing the down button on a hotel room wall thermostat, a phone held to her ear in soft focus, warm natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/həvjə ˈtʃɹaɪdəˈdʒʌstɪŋ ðə ˈtɛmpɹətʃɚ/"
       }
     },
     {
       "id": "09",
       "text": "Yeah, I set it to sixty-eight, and it's been running for a while.",
       "speaker": "Taylor",
-      "ipa": "/jæ aɪ sɛɾɪt tə ˈsɪksti eɪt ən ɪts bɪn ˈrʌnɪŋ fɚ ə waɪl/",
+      "ipa": "/jɛə aɪ ˈsɛɾɪtə ˈsɪksti ˈeɪt ən ɪts bɪn ˈɹʌnɪn fɚɹə ˈwaɪl/",
       "image": "rednote/live-lep007/09.webp",
       "sourcePanels": [
         15,
@@ -702,110 +751,98 @@
       ],
       "focus": "set it to",
       "analysis": {
-        "translation": "试过了，我把它设到 68 度，而且已经开了一阵子了。",
+        "translation": "试过了，我调到了华氏六十八度，也开了好一会儿了。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — natural American troubleshooting speech: 'set it to sixty-eight' is how an American reports a thermostat setting (68 degrees Fahrenheit, the standard American scale), and 'it's been running for a while' uses the present perfect continuous for a process that started earlier and is still going.",
+          "explanation": "Yes — natural American wording, and a bare \"sixty-eight\" for a thermostat only makes sense with Fahrenheit, which is distinctively American.",
           "evidence": [
-            "Thermostat settings in the US are stated in Fahrenheit; 'sixty-eight' without the word 'degrees' is normal when the context is a thermostat.",
-            "'set it to' + number is the fixed collocation for dialing a device to a value.",
-            "'for a while' is the everyday American vague duration phrase."
+            "\"set it to sixty-eight\" omits \"degrees\", as Americans normally do when talking about a thermostat; 68°F is about 20°C.",
+            "\"it's been running for a while\" is the everyday present perfect progressive for something going on up to now.",
+            "\"for a while\" is the natural vague duration; \"for a long time\" would overstate it."
           ]
         },
         "terms": [
           {
-            "term": "set it to",
-            "chinese": "把它设到（某个数值）",
-            "ipa": "/sɛt ɪt tə/",
-            "originalMeaning": "To adjust a device so its setting reads a particular value — here, the thermostat to 68. 'Set' is unchanged in the past tense (set–set–set), and 'to' introduces the target value.",
+            "term": "set (something) to",
+            "chinese": "把……调到/设为",
+            "ipa": "/ˈsɛt tu/",
+            "originalMeaning": "To adjust a device so it operates at a particular level or value. Here the guest has put the thermostat at 68 degrees.",
             "synonyms": [
+              "put it on",
               "turn it to",
-              "put it at",
-              "dial it to"
-            ],
-            "antonyms": [
-              "turn it off",
-              "leave it where it was"
-            ],
-            "examples": [
-              "Set the oven to three-fifty and preheat it.",
-              "I set the alarm to six thirty."
-            ],
-            "historicalEvolution": "Set descends from Old English settan, 'to cause to sit, place'; the device-setting sense grew with thermostats and dials in the twentieth century."
-          },
-          {
-            "term": "sixty-eight",
-            "chinese": "六十八（华氏度）",
-            "ipa": "/ˈsɪksti eɪt/",
-            "originalMeaning": "The number 68, here a thermostat setting in degrees Fahrenheit — about 20 degrees Celsius, a typical cool room temperature in the US. Numbers from twenty-one to ninety-nine are written and spoken as two words joined by a hyphen.",
-            "synonyms": [
-              "sixty eight degrees",
-              "68°F"
+              "adjust it to"
             ],
             "antonyms": [],
             "examples": [
-              "The thermostat read sixty-eight all afternoon.",
-              "She keeps her apartment at seventy-two in winter."
+              "I set my alarm to six-thirty, but I slept right through it.",
+              "Set the oven to 350 and let it preheat."
             ],
-            "historicalEvolution": "Sixty-eight is a compound numeral: sixty from Old English sixtig plus eight from Old English eahta; the hyphenated written form is the standard modern convention."
+            "historicalEvolution": "\"Set\" in the sense \"to put in a particular position or state\" is Old English; its use for dials and controls grew with instruments and appliances."
           },
           {
             "term": "for a while",
-            "chinese": "有一阵子了；一段时间",
-            "ipa": "/fɚ ə waɪl/",
-            "originalMeaning": "For an indefinite, fairly long stretch of time. With the present perfect continuous it says the running started some time ago and has continued long enough that the result — a cool room — should have appeared by now.",
+            "chinese": "有一阵子了；好一会儿",
+            "ipa": "/fɔɹ ə ˈwaɪl/",
+            "originalMeaning": "For a fairly long but unspecified period. Here it means the AC has had enough time to cool the room.",
             "synonyms": [
               "for some time",
               "for a bit",
-              "for ages (stronger)"
+              "for quite a while"
             ],
             "antonyms": [
-              "just now",
-              "for a second"
+              "for a second",
+              "briefly"
             ],
             "examples": [
-              "The car has been making that noise for a while.",
-              "Sit down — you've been standing for a while."
+              "We waited for a while, then gave up and ordered pizza.",
+              "I haven't seen her for a while — is she okay?"
             ],
-            "historicalEvolution": "While descends from Old English hwīl, 'a period of time'; 'for a while' has been the standard vague-duration phrase since Middle English."
+            "historicalEvolution": "\"While\" meaning \"a period of time\" is Old English (\"hwīl\"); \"for a while\" has been common since Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/jæ aɪ sɛt ɪt tu ˈsɪksti eɪt ænd ɪts bɪn ˈrʌnɪŋ fɔr ə waɪl/",
-          "fastIpa": "/jæ aɪ sɛɾɪt tə ˈsɪksti eɪt ən ɪts bɪn ˈrʌnɪŋ fɚ ə waɪl/",
-          "carefulSpeakerGuide": "YEAH, I SET it to SIX-ty-EIGHT, and it's been RUN-ning for a WHILE",
+          "slowIpa": "/ˈjɛə, aɪ ˈsɛt ɪt tu ˈsɪksti ˈeɪt, ænd ɪts bɪn ˈɹʌnɪŋ fɔɹ ə ˈwaɪl/",
+          "fastIpa": "/jɛə aɪ ˈsɛɾɪtə ˈsɪksti ˈeɪt ən ɪts bɪn ˈɹʌnɪn fɚɹə ˈwaɪl/",
+          "carefulSpeakerGuide": "YEAH / i SET it to SIX-ty-EIGHT / and it's been RUN-ning / for a WHILE",
           "fastSpeechFeatures": [
-            "'set it' links with the /t/ flapped: /sɛɾɪt/.",
-            "The preposition 'to' reduces to /tə/ before the number, and 'and' reduces to /ən/.",
-            "'for' weakens to /fɚ/ in the duration phrase 'for a while'."
+            "\"set it\": the /t/ of \"set\" flaps before the vowel, [sɛɾɪt].",
+            "\"it to\": the two /t/ sounds merge into one and \"to\" weakens to [tə].",
+            "\"and\": reduces to [ən].",
+            "\"for a\": becomes [fɚɹə], with \"for\" reduced to [fɚ].",
+            "\"been\": unstressed [bɪn]."
           ],
-          "intonationAndChunking": "Yeah, / I set it to sixty-eight, / and it's been running for a while ↘ — the second group adds the duration that makes the failure unreasonable; the focus is 'for a while'.",
-          "keyDifference": "Careful delivery pronounces 'set it to' word by word with a full /tu/; fluent delivery flaps 'set it' into one run, reduces 'to' and 'and', and lets the sentence land on 'for a while'."
+          "intonationAndChunking": "Yeah ↘ / I SET it to sixty-EIGHT ↗ / and it's been RUNning for a WHILE ↘ — the number gets a continuing rise, and the fall on \"while\" stresses the problem.",
+          "keyDifference": "Careful speech separates \"set it to\" into three words; fluent speech runs it together as \"SEH-di-tuh\" and blurs \"for a while\" into \"fer-uh-WHILE\"."
         },
-        "naturalSpeechIpa": "/jæ aɪ sɛɾɪt tə ˈsɪksti eɪt ən ɪts bɪn ˈrʌnɪŋ fɚ ə waɪl/",
         "grammar": {
-          "structure": "Compound sentence: past-tense clause 'I set it to sixty-eight' coordinated with a present perfect continuous clause 'it's been running for a while' by 'and'.",
+          "structure": "Discourse marker \"Yeah\" + main clause in the simple past \"I set it to sixty-eight\" + \"and\" + main clause in the present perfect progressive \"it's been running for a while\".",
           "points": [
             {
-              "label": "Past tense of 'set' with a target value",
-              "excerpt": "set it to sixty-eight",
-              "explanation": "'Set' has the same form in present and past; the past reading comes from the context — she is reporting what she already did. 'To' introduces the value the thermostat was set to reach."
+              "label": "Simple past for a completed action",
+              "excerpt": "I set it to sixty-eight",
+              "explanation": "\"Set\" is the same in present and past; here it is past, a single finished action that answers \"Have you tried...?\""
             },
             {
-              "label": "Present perfect continuous for an ongoing process",
-              "excerpt": "it's been running",
-              "explanation": "'Has been running' spans from a past starting point to now: the unit started earlier and has not stopped, which is exactly why the warm room is a problem worth reporting."
+              "label": "Present perfect progressive",
+              "excerpt": "it's been running for a while",
+              "explanation": "\"Has been running\" shows an activity that started earlier and continues now; with \"for a while\" it stresses that time has passed without results."
+            },
+            {
+              "label": "Ellipsis of \"degrees\"",
+              "excerpt": "sixty-eight",
+              "explanation": "The unit is understood from context, as is normal when talking about thermostat settings."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, close medium shot of a woman's hand pointing at a round wall thermostat in a hotel room, telephone handset tucked against her shoulder, warm light, shallow depth of field, no readable text or numbers, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a frustrated young woman sitting on a hotel bed in a tank top, phone to her ear, pointing at a wall thermostat, the curtains drawn against bright afternoon sun. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jɛə aɪ ˈsɛɾɪtə ˈsɪksti ˈeɪt ən ɪts bɪn ˈɹʌnɪn fɚɹə ˈwaɪl/"
       }
     },
     {
       "id": "10",
       "text": "It's still blowing warm air.",
       "speaker": "Taylor",
-      "ipa": "/ɪts stɪl ˈbloʊɪŋ wɔrm ɛr/",
+      "ipa": "/ɪts stɪl ˈbloʊɪn ˈwɔɹˈmɛɹ/",
       "image": "rednote/live-lep007/10.webp",
       "sourcePanels": [
         17
@@ -814,181 +851,153 @@
       "analysis": {
         "translation": "吹出来的还是热风。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is the natural American way to report the symptom: vents 'blow' air, and 'warm air' from an AC that should be cooling is the plain, diagnostic description a maintenance worker needs.",
+          "status": "shared",
+          "explanation": "Yes — natural, everyday wording for a malfunctioning air conditioner or vent.",
           "evidence": [
-            "'blow' is the standard verb for air coming out of a vent or fan.",
-            "'still' again marks the unchanged state — the problem persists despite the settings.",
-            "'warm air' is the simple factual collocation; no technical vocabulary is needed or expected from a guest."
+            "\"blowing warm air\" is the standard way to describe what a faulty AC or vent does.",
+            "\"warm\" rather than \"hot\" is accurate and typical: the air is not hot, just not cool.",
+            "\"still\" links back to the previous line, showing the adjustment didn't help."
           ]
         },
         "terms": [
           {
-            "term": "blowing warm air",
-            "chinese": "吹出热风；吹的是暖风",
-            "ipa": "/ˈbloʊɪŋ wɔrm ɛr/",
-            "originalMeaning": "Emitting heated or uncooled air from a vent. For an air conditioner this is the key symptom: the fan works, but the air it pushes out never got cold, pointing to a cooling failure rather than a fan failure.",
+            "term": "blow warm air",
+            "chinese": "吹热风",
+            "ipa": "/ˈbloʊ ˈwɔɹm ˈɛɹ/",
+            "originalMeaning": "Of a fan, vent, or air conditioner: to push out air that is warm. Here it describes the AC failing to cool.",
             "synonyms": [
-              "pushing out hot air",
-              "blowing hot air"
+              "put out warm air",
+              "blow hot air"
             ],
             "antonyms": [
-              "blowing cold air",
-              "cooling properly"
+              "blow cold air",
+              "blow cool air"
             ],
             "examples": [
-              "The vent is blowing warm air even on the coldest setting.",
-              "The hair dryer stopped blowing warm air halfway through."
+              "The car's vents were blowing warm air even with the AC on max.",
+              "Hold the hair dryer farther away — it's blowing really hot air."
             ],
-            "historicalEvolution": "Blow descends from Old English blāwan, 'to move air'; pairing it with the temperature of the air is the ordinary way English describes vents, fans, and dryers."
-          },
-          {
-            "term": "still",
-            "chinese": "还是；仍然",
-            "ipa": "/stɪl/",
-            "originalMeaning": "Here 'still' is the continuative adverb: the situation remains as it was, contrary to hope. It is not the adjective meaning 'motionless' — the air is moving; the problem is that its warmth has not changed.",
-            "synonyms": [
-              "even now",
-              "as before",
-              "yet again"
-            ],
-            "antonyms": [
-              "no longer",
-              "finally (for a welcome change)"
-            ],
-            "examples": [
-              "The printer is still jamming on every third page.",
-              "After two calls, the bill is still wrong."
-            ],
-            "historicalEvolution": "Still descends from Old English stille, 'motionless'; the 'up to now, unchanged' sense developed from the idea of a state that has not moved on."
+            "historicalEvolution": "\"Blow\" is Old English (\"blāwan\"); its use for machines that move air came with bellows, fans, and later HVAC systems. The figurative \"blow hot air\" (talk nonsense) is a separate idiom."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪts stɪl ˈbloʊɪŋ wɔrm ɛr/",
-          "fastIpa": "/ɪts stɪl ˈbloʊɪŋ wɔrm ɛr/",
+          "slowIpa": "/ɪts ˈstɪl ˈbloʊɪŋ ˈwɔɹm ˈɛɹ/",
+          "fastIpa": "/ɪts stɪl ˈbloʊɪn ˈwɔɹˈmɛɹ/",
           "carefulSpeakerGuide": "it's STILL BLOW-ing WARM AIR",
           "fastSpeechFeatures": [
-            "'It's' is a single reduced syllable /ɪts/; the content words each keep a clear beat.",
-            "The /ŋ/ of 'blowing' links smoothly into 'warm' with no pause."
+            "\"blowing\": the -ing relaxes to [ɪn].",
+            "\"warm air\": the /m/ links onto the next vowel, so it sounds like \"war-mair\" [ˈwɔɹˈmɛɹ]."
           ],
-          "intonationAndChunking": "It's still blowing warm air ↘ — one thought group with a falling tone of resigned report; the focus is 'warm air', the damning detail.",
-          "keyDifference": "Careful and fluent delivery are close here; fluent speech compresses 'It is' to 'It's' and keeps the stress pattern even, letting 'warm air' carry the complaint."
+          "intonationAndChunking": "It's STILL blowing WARM air ↘ — one group; stress on \"still\" and \"warm\", with the fall on \"warm air\".",
+          "keyDifference": "Careful speech separates \"warm\" and \"air\"; fluent speech links them into one stretch with the /m/ starting \"air\"."
         },
-        "naturalSpeechIpa": "/ɪts stɪl ˈbloʊɪŋ wɔrm ɛr/",
         "grammar": {
-          "structure": "Declarative clause in the present continuous: contracted subject and auxiliary 'It's' + adverb 'still' + present participle 'blowing' + object 'warm air'.",
+          "structure": "Main clause: subject \"It\" + present progressive \"'s still blowing\" + object \"warm air\".",
           "points": [
             {
-              "label": "Present continuous for a symptom in progress",
-              "excerpt": "It's still blowing warm air",
-              "explanation": "The continuous presents the blowing as happening at the moment of the call — she can feel the warm air as she speaks — and 'still' inside the verb phrase insists it has been doing this all along."
-            },
-            {
-              "label": "Adverb placement inside the verb phrase",
-              "excerpt": "still blowing",
-              "explanation": "'Still' sits between the auxiliary and the main verb, its default position in American English for this continuative sense."
+              "label": "Present progressive with \"still\"",
+              "excerpt": "It's still blowing",
+              "explanation": "The progressive shows the problem is happening now; \"still\" sits between the auxiliary and the -ing verb and means it hasn't changed despite the adjustment."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, close-up of a woman's hand held up in front of a hotel room air vent, testing the airflow with her palm, phone tucked against her shoulder, warm indoor light, no readable text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 close-up of a woman's hand held up to the vent of a wall air conditioner in a hotel room, a strip of tissue fluttering in the airflow, her face showing mild annoyance in soft focus, warm daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪts stɪl ˈbloʊɪn ˈwɔɹˈmɛɹ/"
       }
     },
     {
       "id": "11",
       "text": "I'll send someone from maintenance.",
       "speaker": "Amelia",
-      "ipa": "/aɪl sɛn ˈsʌmwʌn frəm ˈmeɪntənəns/",
+      "ipa": "/əl ˈsɛn ˈsʌmwən fɹəm ˈmeɪnʔn̩əns/",
       "image": "rednote/live-lep007/11.webp",
       "sourcePanels": [
         20
       ],
       "focus": "maintenance",
       "analysis": {
-        "translation": "我派一位维修人员过去。",
+        "translation": "我这就派维修部的人过去。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American service language: 'I'll send someone' is the standard commitment formula, and 'maintenance' is the everyday American name for the hotel department — and by extension the worker — that fixes things in rooms.",
+          "status": "shared",
+          "explanation": "Yes — natural hotel and office English everywhere.",
           "evidence": [
-            "'I'll' + verb is the default on-the-spot commitment in American service speech.",
-            "'someone from maintenance' treats 'maintenance' as a department you can send a person from, the normal American usage.",
-            "No article before 'maintenance' in this department sense is correct and idiomatic."
+            "\"maintenance\" is used as the name of the department, without \"the\", as in \"call maintenance.\"",
+            "\"I'll send someone\" uses will for an offer made on the spot, the standard service response.",
+            "\"someone from maintenance\" is the natural way to refer to an unnamed staff member of a department."
           ]
         },
         "terms": [
           {
             "term": "maintenance",
-            "chinese": "维修（部门/人员）",
+            "chinese": "维修部；维修人员",
             "ipa": "/ˈmeɪntənəns/",
-            "originalMeaning": "The department responsible for repairs and upkeep, and informally the person who comes to fix things. Here 'someone from maintenance' means a repair worker from that department.",
+            "originalMeaning": "The work of keeping buildings and equipment in good condition, and by extension the department or staff who do it. Here it names the hotel's repair department.",
             "synonyms": [
-              "the repair crew",
-              "engineering (formal hotel term)",
-              "the maintenance guy (informal)"
-            ],
-            "antonyms": [
-              "housekeeping",
-              "the front desk"
-            ],
-            "examples": [
-              "Maintenance fixed the leak within the hour.",
-              "Call maintenance — the elevator is stuck again."
-            ],
-            "historicalEvolution": "Maintenance comes from Old French maintenance, from maintenir, 'to hold in hand, keep up', from Latin manus, 'hand'; the repair-department sense is a modern institutional extension."
-          },
-          {
-            "term": "send someone",
-            "chinese": "派人；安排人过去",
-            "ipa": "/sɛnd ˈsʌmwʌn/",
-            "originalMeaning": "To dispatch a person to a place to deal with something. The vague 'someone' is deliberate: the agent commits the hotel without naming which worker will come.",
-            "synonyms": [
-              "dispatch someone",
-              "have someone come up",
-              "send a technician"
+              "engineering",
+              "facilities",
+              "the repair team"
             ],
             "antonyms": [],
             "examples": [
-              "The landlord sent someone to look at the furnace.",
-              "If the pain gets worse, we'll send someone to check on you."
+              "The elevator's broken again — I already called maintenance.",
+              "Regular maintenance keeps the car running smoothly."
             ],
-            "historicalEvolution": "Send descends from Old English sendan, 'to cause to go'; 'send someone' has been the ordinary dispatch formula throughout modern English."
+            "historicalEvolution": "From Old French \"maintenance\" (support, upkeep), in English since the fourteenth century; its use for a building's repair staff is twentieth-century."
+          },
+          {
+            "term": "send someone",
+            "chinese": "派人（过去）",
+            "ipa": "/ˈsɛnd ˈsʌmˌwʌn/",
+            "originalMeaning": "To have a person go somewhere to do a task. Here it means a repair worker will come to the room.",
+            "synonyms": [
+              "send someone over",
+              "send someone up",
+              "dispatch someone"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The landlord said he'd send someone to fix the leak tomorrow.",
+              "Can you send someone to help me carry these boxes?"
+            ],
+            "historicalEvolution": "\"Send\" is Old English (\"sendan\"); sending a person on an errand is among its oldest uses."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪl sɛnd ˈsʌmwʌn frʌm ˈmeɪntənəns/",
-          "fastIpa": "/aɪl sɛn ˈsʌmwʌn frəm ˈmeɪntənəns/",
-          "carefulSpeakerGuide": "I'll SEND SOME-one from MAIN-te-nance",
+          "slowIpa": "/aɪl ˈsɛnd ˈsʌmˌwʌn fɹʌm ˈmeɪntənəns/",
+          "fastIpa": "/əl ˈsɛn ˈsʌmwən fɹəm ˈmeɪnʔn̩əns/",
+          "carefulSpeakerGuide": "i'll SEND SOME-one / from MAIN-te-nance",
           "fastSpeechFeatures": [
-            "The final /d/ of 'send' is unreleased before the /s/ of 'someone', so 'send someone' surfaces as /sɛn ˈsʌmwʌn/.",
-            "'from' is reduced to its weak form /frəm/.",
-            "'I'll' is a single syllable /aɪl/ carrying the commitment lightly."
+            "\"I'll\": often reduces to [əl] or [aɫ] when unstressed.",
+            "\"send someone\": the /d/ is dropped between /n/ and /s/, [sɛn ˈsʌmwən].",
+            "\"maintenance\": the /t/ after /n/ becomes a glottal stop and the next syllable is a syllabic /n/, [ˈmeɪnʔn̩əns]."
           ],
-          "intonationAndChunking": "I'll send someone / from maintenance ↘ — the first group makes the promise, the second names the source; the focus is 'maintenance', who will solve the problem.",
-          "keyDifference": "Careful delivery releases the /d/ of 'send' and pronounces 'from' in full; fluent delivery holds the /d/ back, weakens 'from', and lets 'send someone' run as one gesture."
+          "intonationAndChunking": "I'll SEND someone / from MAINtenance ↘ — two short groups with a fall on \"maintenance\", the new information.",
+          "keyDifference": "Careful speech says \"main-te-nance\" with a clear /t/ and \"send\" with a /d/; fluent speech gives \"MAIN-'n-ence\" and \"sen' someone.\""
         },
-        "naturalSpeechIpa": "/aɪl sɛn ˈsʌmwʌn frəm ˈmeɪntənəns/",
         "grammar": {
-          "structure": "Declarative clause: contracted subject and future auxiliary 'I'll' + verb 'send' + object 'someone' + source phrase 'from maintenance'.",
+          "structure": "Main clause: subject \"I\" + modal \"'ll\" + verb \"send\" + object \"someone\" + prepositional phrase \"from maintenance\" modifying \"someone\".",
           "points": [
             {
-              "label": "'Will' contracted for an immediate commitment",
-              "excerpt": "I'll send",
-              "explanation": "'I'll' announces a decision made at the moment of speaking — the classic service promise; the uncontracted 'I will send' would sound like a formal vow."
+              "label": "\"Will\" for a spontaneous offer",
+              "excerpt": "I'll send someone",
+              "explanation": "\"Will\" expresses a decision made at the moment of speaking; \"I'm going to send\" would suggest it was already planned."
             },
             {
-              "label": "Department name as a bare source phrase",
+              "label": "Department name as a bare noun",
               "excerpt": "from maintenance",
-              "explanation": "'Maintenance' works as a department name with no article, like 'from housekeeping': the phrase tells where the dispatched person belongs."
+              "explanation": "Department names like maintenance, housekeeping, and security often take no article, as if they were proper nouns."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a hotel guest-services agent speaking into a desk telephone while typing on a keyboard, a maintenance request form on the desk beside her, bright front-desk background, warm light, no readable text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a hotel guest services employee on the phone while typing a work order on a computer, a maintenance worker in a polo shirt with a toolbag waiting nearby, bright lobby light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əl ˈsɛn ˈsʌmwən fɹəm ˈmeɪnʔn̩əns/"
       }
     },
     {
       "id": "12",
       "text": "Roughly how soon can they get here?",
       "speaker": "Taylor",
-      "ipa": "/ˈrʌfli haʊ sun kən ðeɪ ɡɛt hɪr/",
+      "ipa": "/ˈɹʌfli haʊ ˈsun kən ðeɪ ɡɛʔ ˈhɪɹ/",
       "image": "rednote/live-lep007/12.webp",
       "sourcePanels": [
         22
@@ -997,228 +1006,245 @@
       "analysis": {
         "translation": "他们大概多久能到？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Roughly how soon...?' is natural American English for asking an estimated arrival time without demanding precision: 'roughly' softens the question into a request for a ballpark answer.",
+          "status": "shared",
+          "explanation": "Yes — natural and polite; Americans would also commonly say \"About how long until they get here?\"",
           "evidence": [
-            "'How soon can they...' is the standard American frame for asking when something can happen.",
-            "'Roughly' before a question word is a normal hedge in American speech, like 'roughly how much' or 'roughly when'.",
-            "'get here' is the everyday verb phrase for arriving at the speaker's location."
+            "\"how soon\" asks how little time will pass before something happens, slightly more eager than \"how long\".",
+            "Fronting \"Roughly\" before the wh-word signals the speaker only wants an estimate.",
+            "\"get here\" is the everyday phrasal way to say \"arrive\" from the speaker's point of view; \"arrive\" would sound more formal."
           ]
         },
         "terms": [
           {
-            "term": "Roughly how soon",
-            "chinese": "大概多久；大约什么时候能",
-            "ipa": "/ˈrʌfli haʊ sun/",
-            "originalMeaning": "'Roughly' means approximately, and with 'how soon' it asks for an estimate of waiting time rather than an exact minute: the guest wants a ballpark — fifteen minutes? an hour? — to plan around.",
+            "term": "roughly",
+            "chinese": "大约；大概",
+            "ipa": "/ˈɹʌfli/",
+            "originalMeaning": "Approximately, not exactly; literally \"in a rough, unrefined way.\" Here it tells the staff a ballpark time is fine.",
             "synonyms": [
-              "about how long",
-              "approximately when",
-              "in roughly how long"
+              "approximately",
+              "about",
+              "around"
             ],
             "antonyms": [
-              "exactly when",
-              "at what precise time"
+              "exactly",
+              "precisely"
             ],
             "examples": [
-              "Roughly how soon can the plumber come?",
-              "Roughly how soon will the results be ready?"
+              "The drive takes roughly three hours without traffic.",
+              "Roughly half the class showed up for the review session."
             ],
-            "historicalEvolution": "Roughly is built on rough, from Old English rūh, 'coarse, uneven'; the 'approximately' sense comes from the idea of a coarse, unpolished measure."
+            "historicalEvolution": "From \"rough\" (Old English \"rūh\", coarse); the sense \"approximately\" developed by the nineteenth century from the idea of a rough, unpolished estimate."
+          },
+          {
+            "term": "how soon",
+            "chinese": "多快；多久",
+            "ipa": "/ˈhaʊ ˈsun/",
+            "originalMeaning": "Asks how quickly something will happen, measured from now. Here it asks when the repair worker will arrive.",
+            "synonyms": [
+              "how long until",
+              "when"
+            ],
+            "antonyms": [],
+            "examples": [
+              "How soon do you need the report?",
+              "How soon after the surgery can I go back to work?"
+            ],
+            "historicalEvolution": "\"Soon\" comes from Old English \"sōna\" (at once, immediately); its meaning weakened over centuries to \"in a short time.\""
           },
           {
             "term": "get here",
-            "chinese": "到这儿；赶到（说话人所在处）",
-            "ipa": "/ɡɛt hɪr/",
-            "originalMeaning": "To arrive at the speaker's location. 'Get' is the all-purpose American arrival verb, and 'here' anchors the destination to where the speaker is — the room.",
+            "chinese": "到这儿；赶到",
+            "ipa": "/ˈɡɛt ˈhɪɹ/",
+            "originalMeaning": "To arrive at the place where the speaker is. Here it means arrive at the guest's room.",
             "synonyms": [
               "arrive",
-              "make it here",
-              "show up"
+              "show up",
+              "make it here"
             ],
             "antonyms": [
               "leave",
-              "head back"
+              "head out"
             ],
             "examples": [
-              "What time did you get here?",
-              "The taxi got here faster than expected."
+              "Text me when you get here, and I'll come down.",
+              "It took us forever to get here because of the detour."
             ],
-            "historicalEvolution": "Get in the arrival sense comes from Old Norse geta, 'to obtain, reach'; 'get here/there/home' is one of its most common modern patterns."
+            "historicalEvolution": "\"Get\" meaning \"reach a place\" (get home, get there) has been common in English since the early modern period."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈrʌfli haʊ sun kæn ðeɪ ɡɛt hɪr/",
-          "fastIpa": "/ˈrʌfli haʊ sun kən ðeɪ ɡɛt hɪr/",
-          "carefulSpeakerGuide": "ROUGH-ly how SOON can they GET HERE",
+          "slowIpa": "/ˈɹʌfli ˈhaʊ ˈsun kæn ðeɪ ˈɡɛt ˈhɪɹ/",
+          "fastIpa": "/ˈɹʌfli haʊ ˈsun kən ðeɪ ɡɛʔ ˈhɪɹ/",
+          "carefulSpeakerGuide": "ROUGH-ly / how SOON / can they get HERE",
           "fastSpeechFeatures": [
-            "The auxiliary 'can' reduces to /kən/ in fluent speech, leaving the stress on 'how soon' and 'get here'.",
-            "Each content word keeps a clear beat because the question is information-dense."
+            "\"can\": unstressed and weakened to [kən].",
+            "\"get here\": the /t/ is glottal before /h/, [ɡɛʔ ˈhɪɹ].",
+            "\"how soon\": \"how\" loses stress so \"soon\" carries the beat."
           ],
-          "intonationAndChunking": "Roughly / how soon can they get here ↑ — a short hedge group, then the question rising at the end; the focus is 'how soon'.",
-          "keyDifference": "Careful delivery pronounces 'can' in full, /kæn/; fluent delivery weakens it to /kən/ and lets the rise onto 'get here' carry the question."
+          "intonationAndChunking": "ROUGHly / how SOON can they get here ↘ — a wh-question with a fall; focus on \"soon\".",
+          "keyDifference": "Careful speech gives \"can\" a full [æ] and releases the /t/ of \"get\"; fluent speech says \"kun they ge' HERE\"."
         },
-        "naturalSpeechIpa": "/ˈrʌfli haʊ sun kən ðeɪ ɡɛt hɪr/",
         "grammar": {
-          "structure": "Interrogative clause: hedge adverb 'Roughly' + question phrase 'how soon' + modal 'can' + subject 'they' + verb phrase 'get here', with subject–auxiliary inversion.",
+          "structure": "Wh-question: adverb \"Roughly\" modifying the wh-phrase \"how soon\" + modal \"can\" + subject \"they\" + verb phrase \"get here\".",
           "points": [
             {
-              "label": "Modal inversion in the question",
-              "excerpt": "can they get here",
-              "explanation": "The modal 'can' moves in front of the subject 'they' to form the question; 'they' refers back to the maintenance staff Amelia just promised to send."
+              "label": "Adverb modifying a wh-phrase",
+              "excerpt": "Roughly how soon",
+              "explanation": "\"Roughly\" attaches to \"how soon\" and asks for an approximate answer; it must come before the wh-word, not after the verb."
             },
             {
-              "label": "Degree hedge before the question word",
-              "excerpt": "Roughly how soon",
-              "explanation": "'Roughly' modifies the whole question, licensing an approximate answer; without it, 'How soon can they get here?' would press for a firmer commitment."
+              "label": "Wh-question with modal inversion",
+              "excerpt": "how soon can they get here",
+              "explanation": "The modal \"can\" moves before the subject \"they\"; \"can\" asks about what is possible, softer than \"will they\"."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a woman in a hotel room glancing at her wristwatch while holding a phone to her ear, suitcase and beach bag by the door, warm afternoon light, no readable text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young woman in a warm hotel room holding the phone and glancing at her wristwatch with a hopeful expression, afternoon sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɹʌfli haʊ ˈsun kən ðeɪ ɡɛʔ ˈhɪɹ/"
       }
     },
     {
       "id": "13",
       "text": "About fifteen minutes.",
       "speaker": "Amelia",
-      "ipa": "/əˈbaʊt fɪfˈtin ˈmɪnəts/",
+      "ipa": "/əˈbaʊʔ fɪfˈtin ˈmɪnəts/",
       "image": "rednote/live-lep007/13.webp",
       "sourcePanels": [
         24
       ],
       "focus": "About fifteen",
       "analysis": {
-        "translation": "大约十五分钟。",
+        "translation": "大概十五分钟。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a bare estimate fragment like 'About fifteen minutes.' is the completely natural American answer to 'roughly how soon': the hedge 'about' matches the roughness of the question, and the rest of the sentence is ellipsed.",
+          "status": "shared",
+          "explanation": "Yes — the normal clipped answer to a \"how soon\" question.",
           "evidence": [
-            "Estimate answers in American service speech routinely drop the verb: 'About fifteen minutes' stands for 'They'll be there in about fifteen minutes.'",
-            "'About' before a number is the standard spoken hedge for approximations."
+            "\"About\" before a number means approximately; it is the most common everyday choice, more casual than \"approximately.\"",
+            "Answering with just the time phrase (no \"They'll be there in...\") is standard conversational ellipsis."
           ]
         },
         "terms": [
           {
-            "term": "About fifteen",
-            "chinese": "大约十五（分钟）",
-            "ipa": "/əˈbaʊt fɪfˈtin/",
-            "originalMeaning": "'About' marks the number as an estimate, not a promise. Note the stress: fifteen is /fɪfˈtin/ with the stress on the second syllable, which keeps it distinct from fifty, /ˈfɪfti/ — a classic listening trap.",
+            "term": "about (+ number)",
+            "chinese": "大约；差不多",
+            "ipa": "/əˈbaʊt/",
+            "originalMeaning": "Approximately, used before a number or amount. Here it gives an estimated arrival time.",
             "synonyms": [
-              "around fifteen",
-              "roughly fifteen",
-              "fifteen or so"
+              "around",
+              "roughly",
+              "approximately"
             ],
             "antonyms": [
-              "exactly fifteen",
-              "fifteen on the dot"
+              "exactly",
+              "precisely"
             ],
             "examples": [
-              "The drive takes about fifteen minutes in traffic.",
-              "She arrived about fifteen minutes late."
+              "The tickets were about forty bucks each.",
+              "I'll be ready in about ten minutes."
             ],
-            "historicalEvolution": "About descends from Old English onbūtan, 'around the outside'; its approximating use before numbers has been standard for centuries."
+            "historicalEvolution": "From Old English \"onbūtan\" (on the outside of, around); the sense \"approximately\" developed from the spatial idea of \"around\" a point."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/əˈbaʊt fɪfˈtin ˈmɪnɪts/",
-          "fastIpa": "/əˈbaʊt fɪfˈtin ˈmɪnəts/",
+          "slowIpa": "/əˈbaʊt ˌfɪfˈtin ˈmɪnɪts/",
+          "fastIpa": "/əˈbaʊʔ fɪfˈtin ˈmɪnəts/",
           "carefulSpeakerGuide": "a-BOUT fif-TEEN MIN-utes",
           "fastSpeechFeatures": [
-            "The /t/ inside 'minutes' is flapped in fluent American speech: /ˈmɪnəts/.",
-            "'fifteen' keeps its stress on '-teen', the key contrast with 'fifty'."
+            "\"about fifteen\": the /t/ of \"about\" becomes a glottal stop before /f/, [əˈbaʊʔ].",
+            "\"minutes\": the second vowel reduces to schwa, [ˈmɪnəts]."
           ],
-          "intonationAndChunking": "About fifteen minutes ↘ — one thought group with a level, reassuring fall; the focus is 'fifteen', the estimate itself.",
-          "keyDifference": "Careful delivery articulates the /t/ of 'minutes' as a true /t/; fluent delivery flaps it, while 'fifteen' stays fully stressed so the number cannot be misheard."
+          "intonationAndChunking": "About fifTEEN minutes ↘ — one group; the fall on \"fifteen\" carries the answer.",
+          "keyDifference": "Careful speech releases the /t/ of \"about\"; fluent speech cuts it off with a glottal stop and says \"MIN-its\" quickly."
         },
-        "naturalSpeechIpa": "/əˈbaʊt fɪfˈtin ˈmɪnəts/",
         "grammar": {
-          "structure": "Elliptical answer fragment: hedge 'About' + quantity phrase 'fifteen minutes', with the clause 'They will get there in' understood from the question.",
+          "structure": "Elliptical answer: noun phrase \"About fifteen minutes\", standing for \"They'll be there in about fifteen minutes.\"",
           "points": [
             {
-              "label": "Ellipsis in a question–answer pair",
+              "label": "Ellipsis in an answer",
               "excerpt": "About fifteen minutes",
-              "explanation": "The fragment is complete in context because Taylor's question supplies the missing frame; repeating the whole clause would sound robotic in service speech."
+              "explanation": "Only the new information is given; the rest of the clause is understood from the question."
             },
             {
               "label": "Approximator before a numeral",
               "excerpt": "About fifteen",
-              "explanation": "'About' scopes over the number and explicitly marks it as an estimate, protecting the agent if the worker takes twelve or eighteen minutes."
+              "explanation": "\"About\" modifies the number, not the noun, so it comes before \"fifteen\"."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, close medium shot of a hotel guest-services agent holding up a hand in a reassuring gesture while speaking into a desk telephone, calm confident expression, bright front desk, warm light, no readable text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a hotel guest services employee speaking into a phone and holding up a reassuring hand, a wall clock blurred behind her, soft lobby light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈbaʊʔ fɪfˈtin ˈmɪnəts/"
       }
     },
     {
       "id": "14",
       "text": "Will you be in the room?",
       "speaker": "Amelia",
-      "ipa": "/wɪljə bi ɪn ðə rum/",
+      "ipa": "/wɪljə bijɪn ðə ˈɹum/",
       "image": "rednote/live-lep007/14.webp",
       "sourcePanels": [
         25
       ],
       "focus": "be in the room",
       "analysis": {
-        "translation": "你会待在房间里吗？",
+        "translation": "到时候您会在房间里吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American service English: before dispatching a worker, staff confirm the guest will be present to let them in, and 'Will you be in the room?' is the plain, standard way to ask it.",
+          "status": "shared",
+          "explanation": "Yes — natural and polite service English everywhere.",
           "evidence": [
-            "'Will you be' + a place phrase is the ordinary future-presence question in American English.",
-            "'in the room' is the natural phrase for being inside one's hotel room, with the definite article because the room is already established."
+            "\"Will you be in the room?\" uses future \"will be\" to ask about the guest's location when the worker arrives.",
+            "\"be in\" plus a place is the plain way to ask whether someone will be present; \"Will you be there?\" is an equally common variant."
           ]
         },
         "terms": [
           {
-            "term": "be in the room",
-            "chinese": "在房间里；待在房间内",
-            "ipa": "/bi ɪn ðə rum/",
-            "originalMeaning": "To be physically present inside the room at the relevant time — here, when maintenance arrives. The question is practical: an empty room cannot let the worker in.",
+            "term": "be in (a place)",
+            "chinese": "在（某处）",
+            "ipa": "/ˈbi ɪn/",
+            "originalMeaning": "To be present inside a place, especially your home, office, or room. Here it asks whether the guest will be there to open the door.",
             "synonyms": [
-              "stay in the room",
               "be there",
-              "be in"
+              "be around",
+              "be at"
             ],
             "antonyms": [
               "be out",
-              "have left the room"
+              "be away"
             ],
             "examples": [
-              "Will you be in the room when the crib arrives?",
-              "She was in the room all afternoon waiting for the call."
+              "Will you be in the office tomorrow, or are you working from home?",
+              "I'll be in my room all afternoon if you need me."
             ],
-            "historicalEvolution": "The pattern 'be in' plus a place has been the basic English location formula since Old English; the hotel use simply applies it to the established room."
+            "historicalEvolution": "A basic combination of \"be\" and \"in\"; the short form \"Is she in?\" (at home or at work) has been common since the early modern period."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wɪl ju bi ɪn ðə rum/",
-          "fastIpa": "/wɪljə bi ɪn ðə rum/",
-          "carefulSpeakerGuide": "will you BE in the ROOM",
+          "slowIpa": "/ˈwɪl ju ˈbi ɪn ðə ˈɹum/",
+          "fastIpa": "/wɪljə bijɪn ðə ˈɹum/",
+          "carefulSpeakerGuide": "will you BE / in the ROOM",
           "fastSpeechFeatures": [
-            "'Will you' links and reduces to /wɪljə/ in fluent speech.",
-            "The article 'the' is reduced to /ðə/ before 'room'."
+            "\"Will you\": reduces to [wɪljə], like \"wilya.\"",
+            "\"be in\": a [j] glide links the vowels, [bijɪn]."
           ],
-          "intonationAndChunking": "Will you be in the room ↑ — one rising thought group; the focus is 'in the room', the presence being confirmed.",
-          "keyDifference": "Careful delivery separates 'will' and 'you'; fluent delivery fuses them into /wɪljə/, keeping the rise and the stress on 'room' to carry the question."
+          "intonationAndChunking": "Will you be in the ROOM? ↗ — one rising yes/no question; focus on \"room\".",
+          "keyDifference": "Careful speech separates \"will you be in\" into four beats; fluent speech glides it into \"wilya-bee-yin the ROOM?\"."
         },
-        "naturalSpeechIpa": "/wɪljə bi ɪn ðə rum/",
         "grammar": {
-          "structure": "Interrogative clause with future 'will': auxiliary 'Will' + subject 'you' + verb 'be' + locative phrase 'in the room', formed by subject–auxiliary inversion.",
+          "structure": "Yes/no question: modal \"Will\" + subject \"you\" + verb \"be\" + prepositional phrase \"in the room\".",
           "points": [
             {
-              "label": "Future 'will' for presence at a known time",
+              "label": "Future with \"will\" in a question",
               "excerpt": "Will you be",
-              "explanation": "'Will' here asks about a state at a specific future moment — the worker's arrival in about fifteen minutes — not about willingness; 'be' is the main verb and 'will' simply places it in the future."
+              "explanation": "\"Will you be\" asks politely about a future situation; \"Are you going to be\" is more casual, and \"Are you\" would ask about right now."
             },
             {
-              "label": "Definite article for the established room",
+              "label": "Definite article for a known place",
               "excerpt": "in the room",
-              "explanation": "'The room' is Taylor's room, already identified by her room number at the start of the call, so the definite article is required."
+              "explanation": "\"The room\" means the guest's own room, known to both speakers, so \"your room\" is unnecessary."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a hotel guest-services agent speaking into a desk telephone with an inquiring expression, one eyebrow slightly raised, front desk softly blurred behind her, warm light, no readable text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a hotel staff member at a front desk speaking into a phone with a questioning look while checking a room chart on a screen, soft indoor light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wɪljə bijɪn ðə ˈɹum/"
       }
     },
     {
@@ -1232,66 +1258,65 @@
       ],
       "focus": "Yes",
       "analysis": {
-        "translation": "会的。",
+        "translation": "在的。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a bare 'Yes.' is the complete, natural American answer to a yes/no question like 'Will you be in the room?': it confirms presence without repeating the whole clause.",
+          "status": "shared",
+          "explanation": "Yes — a plain, complete answer to a yes/no question anywhere in English.",
           "evidence": [
-            "Single-word 'Yes.' answers are standard and polite in American service calls when the question is unambiguous.",
-            "The falling tone makes it a confirmation, not a hesitation."
+            "A bare \"Yes\" is natural but slightly firm; many Americans would soften it as \"Yeah, I'll be here\" or \"Yep.\""
           ]
         },
         "terms": [
           {
             "term": "Yes",
-            "chinese": "是的；会的（对未来在场提问的确认）",
-            "ipa": "/jɛs/",
-            "originalMeaning": "The affirmative answer particle. Answering 'Will you be in the room?', it stands for the whole clause 'Yes, I will be in the room' — the context makes the expansion certain.",
+            "chinese": "是的；在",
+            "ipa": "/ˈjɛs/",
+            "originalMeaning": "The basic affirmative answer to a yes/no question. Here it confirms she will be in the room.",
             "synonyms": [
-              "yes, I will",
-              "that's right",
-              "uh-huh (more casual)"
+              "Yeah",
+              "Yep",
+              "I will"
             ],
             "antonyms": [
-              "no",
-              "no, I'll be out"
+              "No",
+              "Nope"
             ],
             "examples": [
-              "Will the room be ready by three? — Yes.",
-              "Yes, I'll stay in until they arrive."
+              "\"Are you coming to the game?\" \"Yes, I'll meet you there.\"",
+              "\"Is this seat taken?\" \"Yes, sorry — my friend's in the restroom.\""
             ],
-            "historicalEvolution": "Yes descends from Old English gēse, itself a compound affirming 'so be it'; it has been English's standard affirmative particle for over a thousand years."
+            "historicalEvolution": "From Old English \"gēse\" or \"gīse\", probably \"so be it\"; it became the general affirmative over the early modern period, replacing \"yea\"."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/jɛs/",
+          "slowIpa": "/ˈjɛs/",
           "fastIpa": "/jɛs/",
           "carefulSpeakerGuide": "YES",
           "fastSpeechFeatures": [
-            "The single syllable is delivered with a short, firm fall; nothing is reduced."
+            "\"Yes\": the vowel stays short [ɛ] and the /s/ is crisp; nothing reduces in a one-word answer."
           ],
-          "intonationAndChunking": "Yes ↘ — one thought group, a clean fall of confirmation; the focus is the affirmation itself.",
-          "keyDifference": "Careful and fluent delivery coincide for this one-word answer; fluency shows only in its brevity and immediate timing after the question."
+          "intonationAndChunking": "YES ↘ — a single fall that signals a definite answer.",
+          "keyDifference": "Careful and fluent forms are nearly the same; only length differs, with a quick \"yes\" sounding brisk and a drawn-out one sounding warmer."
         },
-        "naturalSpeechIpa": "/jɛs/",
         "grammar": {
-          "structure": "Minor sentence: a single affirmative particle functioning as a complete elliptical answer, equivalent to 'Yes, I will be in the room.'",
+          "structure": "One-word answer: \"Yes\" standing for \"Yes, I will be in the room.\"",
           "points": [
             {
-              "label": "Elliptical affirmative answer",
+              "label": "Ellipsis in a short answer",
               "excerpt": "Yes",
-              "explanation": "The particle alone answers the yes/no question because the question supplies everything else; English prefers this economy over repeating the full clause."
+              "explanation": "The full answer \"Yes, I will\" is reduced to the single affirmative word, which is complete in context."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, close medium shot of a woman in a hotel room nodding while holding a phone to her ear, relaxed confirming expression, bed and window behind her, warm light, no readable text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young woman on a hotel bed nodding while speaking into the room phone, relaxed expression, soft natural light from a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jɛs/"
       }
     },
     {
       "id": "16",
       "text": "Also, I'm concerned about oversleeping.",
       "speaker": "Taylor",
-      "ipa": "/ˈɔlsoʊ aɪm kənˈsɝnd əˈbaʊɾ ˌoʊvɚˈslipɪŋ/",
+      "ipa": "/ˈɔlsoʊ əm kənˈsɝndəˈbaʊɾoʊvɚˈslipɪŋ/",
       "image": "rednote/live-lep007/16.webp",
       "sourcePanels": [
         27
@@ -1300,272 +1325,265 @@
       "analysis": {
         "translation": "另外，我有点担心会睡过头。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'I'm concerned about...' is a natural, slightly formal American way to raise a worry with service staff: it states the concern calmly and sets up the request that follows, the wake-up call.",
+          "status": "shared",
+          "explanation": "Yes — natural and correct, though \"concerned\" is slightly formal for a casual call; Americans would more often say \"I'm worried I'll oversleep.\"",
           "evidence": [
-            "'I'm concerned about' + a noun or gerund is a standard American formula for voicing a worry politely.",
-            "'Also' as a topic-adding opener is routine in American phone speech.",
-            "'Oversleeping' is the everyday word for sleeping past the intended time."
+            "\"concerned about\" is a correct, polite collocation, but it is a notch more formal than \"worried about\" in everyday speech.",
+            "\"oversleeping\" is the standard word for sleeping past the time you meant to wake up.",
+            "\"Also,\" at the start is the usual spoken way to add a new request."
           ]
         },
         "terms": [
           {
-            "term": "concerned about oversleeping",
-            "chinese": "担心睡过头",
-            "ipa": "/kənˈsɝnd əˈbaʊt ˌoʊvɚˈslipɪŋ/",
-            "originalMeaning": "'Concerned about' means worried about a possible bad outcome; with the gerund 'oversleeping' the worry is about her own possible action — sleeping past the time she must get up.",
+            "term": "be concerned about",
+            "chinese": "担心；顾虑",
+            "ipa": "/bi kənˈsɝnd əˈbaʊt/",
+            "originalMeaning": "To be worried about something, in a measured, slightly formal way. Here it introduces the guest's worry about missing her wake-up time.",
             "synonyms": [
-              "worried about sleeping in",
-              "afraid I'll oversleep"
+              "be worried about",
+              "be anxious about",
+              "be nervous about"
             ],
             "antonyms": [
-              "not worried at all",
-              "confident I'll wake up"
+              "be unconcerned about",
+              "not be worried about"
             ],
             "examples": [
-              "She was concerned about oversleeping before her exam.",
-              "He set two alarms because he was concerned about oversleeping."
+              "Some parents are concerned about how much time their kids spend online.",
+              "I'm a little concerned about the weather for Saturday's hike."
             ],
-            "historicalEvolution": "Concern comes from Latin concernere, 'to sift together, involve'; the 'worried' sense developed as the word came to mean 'to matter to, affect' someone."
+            "historicalEvolution": "\"Concern\" came from Latin \"concernere\" (to mix, relate to); the sense \"anxiety\" developed in the seventeenth century from \"be involved with\"."
           },
           {
-            "term": "oversleeping",
-            "chinese": "睡过头；睡过时间",
-            "ipa": "/ˌoʊvɚˈslipɪŋ/",
-            "originalMeaning": "Sleeping longer than intended, past an alarm or a deadline. The prefix 'over-' marks excess — too much sleep for the schedule — not deeper or better sleep.",
+            "term": "oversleep",
+            "chinese": "睡过头",
+            "ipa": "/ˌoʊvɚˈslip/",
+            "originalMeaning": "To sleep longer than you intended and wake up too late. Here it is the reason for the wake-up call.",
             "synonyms": [
-              "sleeping in (can be deliberate)",
-              "sleeping through the alarm"
+              "sleep in",
+              "sleep through the alarm",
+              "sleep late"
             ],
             "antonyms": [
-              "waking up on time",
-              "getting up early"
+              "wake up on time",
+              "get up early"
             ],
             "examples": [
-              "Oversleeping cost him his first flight of the day.",
-              "The baby finally slept, and nobody minded oversleeping on Sunday."
+              "I overslept and missed the first half of the meeting.",
+              "Set two alarms so you don't oversleep before your exam."
             ],
-            "historicalEvolution": "Oversleep is an old compound: Old English already combined ofer-, 'beyond, too much', with sleep; the gerund form here follows 'about' as its object."
+            "historicalEvolution": "Formed from \"over-\" (too much) and \"sleep\"; recorded in English since late Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈɔlsoʊ aɪm kənˈsɝnd əˈbaʊt ˌoʊvɚˈslipɪŋ/",
-          "fastIpa": "/ˈɔlsoʊ aɪm kənˈsɝnd əˈbaʊɾ ˌoʊvɚˈslipɪŋ/",
-          "carefulSpeakerGuide": "AL-so, I'm con-CERNED a-BOUT o-ver-SLEEP-ing",
+          "slowIpa": "/ˈɔlsoʊ, aɪm kənˈsɝnd əˈbaʊt ˌoʊvɚˈslipɪŋ/",
+          "fastIpa": "/ˈɔlsoʊ əm kənˈsɝndəˈbaʊɾoʊvɚˈslipɪŋ/",
+          "carefulSpeakerGuide": "AL-so / i'm con-CERNED a-BOUT o-ver-SLEEP-ing",
           "fastSpeechFeatures": [
-            "The final /t/ of 'about' flaps before the vowel of 'oversleeping': /əˈbaʊɾ ˌoʊvɚˈslipɪŋ/.",
-            "'I'm' is a single syllable /aɪm/, and 'concerned' keeps its stress on the second syllable."
+            "\"I'm\": unstressed and reduced to [əm].",
+            "\"concerned about\": the /d/ links straight into the schwa of \"about\", [kənˈsɝndəˈbaʊ].",
+            "\"about oversleeping\": the /t/ of \"about\" flaps before the vowel, [əˈbaʊɾoʊvɚ]."
           ],
-          "intonationAndChunking": "Also, / I'm concerned about oversleeping ↘ — the opener adds a new topic, then the worry is stated; the focus is 'oversleeping', the risk she wants help with.",
-          "keyDifference": "Careful delivery releases the /t/ of 'about'; fluent delivery flaps it into 'oversleeping' and lets the long gerund carry the end of the sentence."
+          "intonationAndChunking": "ALso ↗ / I'm conCERNED about overSLEEPing ↘ — a rising \"Also\" signals a new topic; the fall lands on \"oversleeping\".",
+          "keyDifference": "Careful speech separates \"concerned\" and \"about\" with a clear /t/; fluent speech flows \"con-CERN-da-bou-dover-SLEEP-ing\" as one stretch."
         },
-        "naturalSpeechIpa": "/ˈɔlsoʊ aɪm kənˈsɝnd əˈbaʊɾ ˌoʊvɚˈslipɪŋ/",
         "grammar": {
-          "structure": "Declarative clause: topic marker 'Also' + subject 'I' with contracted 'am' + adjective 'concerned' + prepositional phrase 'about oversleeping' naming the worry.",
+          "structure": "Linking adverb \"Also\" + main clause: subject \"I\" + \"'m\" + adjective \"concerned\" + prepositional phrase \"about oversleeping\" with a gerund object.",
           "points": [
             {
-              "label": "Gerund as object of a preposition",
-              "excerpt": "about oversleeping",
-              "explanation": "After the preposition 'about', the verb must take the -ing form: 'oversleeping' names the feared event as a thing she is concerned about."
+              "label": "Sentence adverb adding a point",
+              "excerpt": "Also,",
+              "explanation": "\"Also\" at the start, followed by a comma, introduces a separate new request; mid-sentence \"also\" would just add to the same point."
             },
             {
-              "label": "Topic-adding 'Also'",
-              "excerpt": "Also",
-              "explanation": "Sentence-initial 'Also' with a comma pause signals a new, additional item on the agenda — the call now moves from the AC problem to the flight problem."
+              "label": "Adjective + preposition + gerund",
+              "excerpt": "concerned about oversleeping",
+              "explanation": "After a preposition the verb takes the -ing form; \"concerned to oversleep\" is wrong, and \"concerned that I'll oversleep\" is the clause alternative."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a woman in a hotel room holding a phone to her ear with a mildly worried expression, glancing at an alarm clock on the nightstand, evening light, no readable text or numbers, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman in a hotel room holding the phone and glancing worriedly at a bedside alarm clock, a packed suitcase and passport on the dresser, evening lamplight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɔlsoʊ əm kənˈsɝndəˈbaʊɾoʊvɚˈslipɪŋ/"
       }
     },
     {
       "id": "17",
       "text": "I've got an early flight.",
       "speaker": "Taylor",
-      "ipa": "/aɪv ɡɑɾ ən ˈɝli flaɪt/",
+      "ipa": "/aɪv ˈɡɑɾən ˈɝli ˈflaɪt/",
       "image": "rednote/live-lep007/17.webp",
       "sourcePanels": [
         28
       ],
       "focus": "an early flight",
       "analysis": {
-        "translation": "我明天有个早班航班。",
+        "translation": "我明天一早要赶飞机。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'I've got' is the everyday American way to say 'I have' for schedules and possessions, and 'an early flight' is the plain collocation for a flight leaving early in the day — here, the reason oversleeping would be costly.",
+          "status": "shared",
+          "explanation": "Yes — natural in American and British English alike; Americans also often say \"I have an early flight.\"",
           "evidence": [
-            "'I've got' + noun is the default spoken American possessive for plans and obligations.",
-            "'early flight' is the natural phrase; Americans specify 'a 6 a.m. flight' when the exact time matters."
+            "\"I've got\" for possession or schedule is common in spoken American English, though slightly more frequent in British English.",
+            "\"an early flight\" is the standard collocation for a flight that leaves early in the morning.",
+            "The line works as an implied reason: it explains the worry about oversleeping without saying \"because.\""
           ]
         },
         "terms": [
           {
+            "term": "have got",
+            "chinese": "有（安排、东西）",
+            "ipa": "/hæv ˈɡɑt/",
+            "originalMeaning": "An informal equivalent of \"have\" for possession, relationships, or scheduled commitments, usually contracted. Here it means she has a flight booked.",
+            "synonyms": [
+              "have",
+              "be booked on",
+              "be scheduled for"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I've got a dentist appointment at three, so I'll leave early.",
+              "She's got two older brothers."
+            ],
+            "historicalEvolution": "\"Have got\" for possession arose in early modern English, originally the perfect of \"get\" (have obtained) before it came to mean simply \"have\"."
+          },
+          {
             "term": "an early flight",
-            "chinese": "一趟早班航班；清早的飞机",
-            "ipa": "/ən ˈɝli flaɪt/",
-            "originalMeaning": "A flight scheduled early in the morning. In context it is tomorrow's flight, which is why sleeping in would mean missing it; the phrase gives the reason behind the wake-up call request.",
+            "chinese": "一大早的航班",
+            "ipa": "/ən ˈɝli ˈflaɪt/",
+            "originalMeaning": "A flight scheduled to leave early in the morning. Here it is why the guest must wake up on time.",
             "synonyms": [
               "a morning flight",
-              "an early-morning flight",
-              "the first flight out"
+              "a dawn flight"
             ],
             "antonyms": [
               "a late flight",
-              "a red-eye (overnight)"
+              "an evening flight"
             ],
             "examples": [
-              "We have an early flight, so the taxi comes at four.",
-              "He booked an early flight to be in Chicago by noon."
+              "We've got an early flight, so let's go to bed by ten.",
+              "I always book the early flight to avoid delays."
             ],
-            "historicalEvolution": "Early descends from Old English ǣrlice, 'soon, before the time'; pairing it with a scheduled departure is a long-established pattern."
-          },
-          {
-            "term": "I've got",
-            "chinese": "我有；我（安排）有",
-            "ipa": "/aɪv ɡɑt/",
-            "originalMeaning": "The spoken American equivalent of 'I have' for possessions, schedules, and obligations. The 'have' is an auxiliary fused with 'got'; the sentence means her schedule includes an early flight.",
-            "synonyms": [
-              "I have",
-              "I have ... scheduled"
-            ],
-            "antonyms": [
-              "I don't have",
-              "I've got nothing"
-            ],
-            "examples": [
-              "I've got a meeting at nine, so let's eat early.",
-              "I've got two tickets if you want to come."
-            ],
-            "historicalEvolution": "The 'have got' construction grew out of the present perfect of 'get' ('I have obtained') and settled into a plain present-tense 'have' in British and American speech; in American English it is strongly associated with informal speech."
+            "historicalEvolution": "Straightforward combination; \"flight\" for a scheduled airline trip dates from the early twentieth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪv ɡɑt æn ˈɝli flaɪt/",
-          "fastIpa": "/aɪv ɡɑɾ ən ˈɝli flaɪt/",
-          "carefulSpeakerGuide": "I've GOT an EAR-ly FLIGHT",
+          "slowIpa": "/aɪv ˈɡɑt ən ˈɝli ˈflaɪt/",
+          "fastIpa": "/aɪv ˈɡɑɾən ˈɝli ˈflaɪt/",
+          "carefulSpeakerGuide": "i've GOT an EAR-ly FLIGHT",
           "fastSpeechFeatures": [
-            "The /t/ of 'got' flaps before the vowel of 'an': /ɡɑɾ ən/.",
-            "The article 'an' is reduced to /ən/ before the stressed adjective."
+            "\"got an\": the /t/ flaps before the vowel, [ˈɡɑɾən].",
+            "\"an\": reduced to [ən] and linked to \"got\".",
+            "\"flight\": the final /t/ is often unreleased at the end, [flaɪt̚]."
           ],
-          "intonationAndChunking": "I've got / an early flight ↘ — two thought groups, possession then the thing possessed; the focus is 'early flight', the reason for the previous worry.",
-          "keyDifference": "Careful delivery releases the /t/ of 'got' and gives 'an' a fuller shape; fluent delivery flaps the /t/ and reduces 'an', keeping the beats on 'got' and 'early flight'."
+          "intonationAndChunking": "I've got an EARly flight ↘ — one group; the focus is on \"early\", the reason for concern.",
+          "keyDifference": "Careful speech separates \"got\" and \"an\"; fluent speech flaps into \"GAH-dun EAR-ly flight\"."
         },
-        "naturalSpeechIpa": "/aɪv ɡɑɾ ən ˈɝli flaɪt/",
         "grammar": {
-          "structure": "Declarative clause: subject 'I' + 'have got' (contracted 'I've got') functioning as present-tense 'have' + object noun phrase 'an early flight'.",
+          "structure": "Main clause: subject \"I\" + \"'ve got\" + object noun phrase \"an early flight\".",
           "points": [
             {
-              "label": "'Have got' as present possession",
+              "label": "Have got for possession or a commitment",
               "excerpt": "I've got",
-              "explanation": "'I've got' looks like a present perfect but works as a simple present: it states a current fact about her schedule, not a completed action."
-            },
-            {
-              "label": "Indefinite article for one instance",
-              "excerpt": "an early flight",
-              "explanation": "'An' introduces one particular flight not previously mentioned; the form 'an' is required before the vowel sound of 'early'."
+              "explanation": "\"I've got\" means \"I have\" here, not a perfect tense of \"get\"; it is usually contracted in speech, and the uncontracted \"I have got\" sounds stiff."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a woman in a hotel room holding a phone to her ear and looking at an open suitcase being packed for an early departure, boarding-pass envelope on the bed, evening light, no readable text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman in a hotel room on the phone, gesturing toward a packed carry-on suitcase by the door with a boarding pass printout resting on top, warm evening lamplight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪv ˈɡɑɾən ˈɝli ˈflaɪt/"
       }
     },
     {
       "id": "18",
       "text": "Could I get a wake-up call for seven a.m.?",
       "speaker": "Taylor",
-      "ipa": "/kʊɾaɪ ɡɛɾ ə ˈweɪkʌp kɔl fɚ ˈsɛvən eɪ ɛm/",
+      "ipa": "/kʊɾaɪ ˈɡɛɾə ˈweɪkʌp kɔl fɚ ˈsɛvən eɪˈɛm/",
       "image": "rednote/live-lep007/18.webp",
       "sourcePanels": [
         30
       ],
       "focus": "wake-up call",
       "analysis": {
-        "translation": "可以给我安排一个早上七点的叫醒电话吗？",
+        "translation": "能帮我订一个早上七点的叫醒电话吗？",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — this is exactly how an American hotel guest books the service: 'a wake-up call' is the fixed name of the service, and the time is spelled out as 'seven a.m.' — read aloud as 'seven ay-em' — the standard spoken clock time with the morning marker.",
+          "explanation": "Yes — the standard way an American hotel guest asks for a wake-up call.",
           "evidence": [
-            "'Wake-up call' is the universal American hotel term; the front desk will even ask 'Would you like a wake-up call?' at check-in.",
-            "'Could I get' repeats the polite request frame from the towel request, the natural pattern for stacking requests in one call.",
-            "Times are given as the hour plus 'a.m.'; 'seven a.m.' is read /ˈsɛvən eɪ ɛm/, spelling out the letters A-M."
+            "\"Could I get...?\" is the typical American service-request opener, more common in the U.S. than \"Could I have...?\"",
+            "\"wake-up call\" is the usual hotel term; British speakers also say \"alarm call.\"",
+            "\"for seven a.m.\" uses \"for\" to give the time the call is scheduled for."
           ]
         },
         "terms": [
           {
             "term": "wake-up call",
             "chinese": "叫醒电话；叫醒服务",
-            "ipa": "/ˈweɪkʌp kɔl/",
-            "originalMeaning": "A hotel service in which the front desk phones the room at an agreed time to wake the guest. 'Wake-up' is a compound adjective built from the phrasal verb 'wake up', hyphenated before the noun 'call'.",
+            "ipa": "/ˈweɪkˌʌp ˌkɔl/",
+            "originalMeaning": "A phone call a hotel places to wake a guest at a requested time; figuratively, an event that makes someone realize a problem. Here it is the literal hotel service.",
             "synonyms": [
-              "a morning call (British-leaning)",
-              "an alarm call"
+              "alarm call",
+              "morning call"
             ],
-            "antonyms": [
-              "a reminder call (about anything)"
-            ],
+            "antonyms": [],
             "examples": [
-              "Please book a wake-up call for five thirty.",
-              "The wake-up call never came, and we nearly missed the shuttle."
+              "I asked the front desk for a five-thirty wake-up call.",
+              "Failing that midterm was a real wake-up call for me."
             ],
-            "historicalEvolution": "The compound comes from the phrasal verb wake up, from Old English wacan; hyphenated adjective forms like 'wake-up' before a noun are a standard modern English pattern."
+            "historicalEvolution": "The hotel service term dates from the mid-twentieth century; the figurative sense \"a warning that prompts action\" followed later in the century."
           },
           {
-            "term": "seven a.m.",
-            "chinese": "早上七点",
-            "ipa": "/ˈsɛvən eɪ ɛm/",
-            "originalMeaning": "Seven o'clock in the morning. The caption spells the time in words — 'seven a.m.' — and it is pronounced 'seven ay-em': the hour as a number word, then the letters A-M, from Latin ante meridiem, 'before noon'.",
+            "term": "a.m.",
+            "chinese": "上午",
+            "ipa": "/ˌeɪˈɛm/",
+            "originalMeaning": "Before noon, used after a clock time. Here it makes clear the call is at seven in the morning.",
             "synonyms": [
-              "seven in the morning",
-              "7:00 a.m.",
-              "seven o'clock in the morning"
+              "in the morning"
             ],
             "antonyms": [
-              "seven p.m.",
-              "seven in the evening"
+              "p.m."
             ],
             "examples": [
-              "Breakfast starts at seven a.m. on weekdays.",
-              "Set the alarm for seven a.m. and put the phone across the room."
+              "The store opens at nine a.m. on weekends.",
+              "My shift starts at six a.m., so I'm in bed by ten."
             ],
-            "historicalEvolution": "A.m. abbreviates the Latin ante meridiem; spelling clock times out in words, as the caption does, is common in teaching materials and dialogue."
+            "historicalEvolution": "Abbreviation of Latin \"ante meridiem\" (before midday), used in English since the seventeenth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/kʊd aɪ ɡɛt ə ˈweɪkʌp kɔl fɔr ˈsɛvən eɪ ɛm/",
-          "fastIpa": "/kʊɾaɪ ɡɛɾ ə ˈweɪkʌp kɔl fɚ ˈsɛvən eɪ ɛm/",
-          "carefulSpeakerGuide": "could I GET a WAKE-up CALL for SEV-en A-M",
+          "slowIpa": "/kʊd aɪ ˈɡɛt ə ˈweɪkˌʌp ˌkɔl fɔɹ ˈsɛvən ˌeɪˈɛm/",
+          "fastIpa": "/kʊɾaɪ ˈɡɛɾə ˈweɪkʌp kɔl fɚ ˈsɛvən eɪˈɛm/",
+          "carefulSpeakerGuide": "could i GET a WAKE-up call / for SEV-en a-M",
           "fastSpeechFeatures": [
-            "'Could I' links with the /d/ flapped: /kʊɾaɪ/, the same reduction as in the towel request.",
-            "'get a' links with the /t/ of 'get' flapped: /ɡɛɾ ə/.",
-            "'for' reduces to /fɚ/, and the letters of 'a.m.' are spoken separately, /eɪ ɛm/, with stress on the second letter."
+            "\"Could I\": the /d/ flaps between vowels, [kʊɾaɪ].",
+            "\"get a\": the /t/ flaps before the article, [ˈɡɛɾə].",
+            "\"wake-up\": the /k/ links into \"up\", [ˈweɪkʌp].",
+            "\"for\": reduced to [fɚ]."
           ],
-          "intonationAndChunking": "Could I get / a wake-up call / for seven a.m. ↑ — the request rises politely at the end; the focus is 'seven a.m.', the one detail that must be exact.",
-          "keyDifference": "Careful delivery releases both the /d/ of 'could' and the /t/ of 'get'; fluent delivery flaps both, weakens 'for', and keeps the time — 'seven a.m.' — fully crisp and unreduced."
+          "intonationAndChunking": "Could I get a WAKE-up call ↗ / for seven a-M ↗ — a polite request with a final rise; focus on \"wake-up call\" and \"seven\".",
+          "keyDifference": "Careful speech releases each /d/ and /t/; fluent speech says \"kuh-dye GEH-da WAKE-up call fer seven A-M?\"."
         },
-        "naturalSpeechIpa": "/kʊɾaɪ ɡɛɾ ə ˈweɪkʌp kɔl fɚ ˈsɛvən eɪ ɛm/",
         "grammar": {
-          "structure": "Interrogative request: modal 'Could' + subject 'I' + verb 'get' + object 'a wake-up call' + purpose/time phrase 'for seven a.m.' specifying when the service is wanted.",
+          "structure": "Yes/no question: modal \"Could\" + subject \"I\" + verb \"get\" + object \"a wake-up call\" + prepositional phrase \"for seven a.m.\".",
           "points": [
             {
-              "label": "Polite modal request frame",
-              "excerpt": "Could I get",
-              "explanation": "The same 'Could I get' frame as the towel request: stacking identical frames is natural in service calls because each new request restarts the politeness pattern."
+              "label": "Compound noun with a hyphenated modifier",
+              "excerpt": "a wake-up call",
+              "explanation": "The phrasal verb \"wake up\" becomes a hyphenated modifier of \"call\"; as a verb it would be written as two words, \"wake me up.\""
             },
             {
-              "label": "Time phrase with 'for'",
+              "label": "\"For\" + time of a scheduled event",
               "excerpt": "for seven a.m.",
-              "explanation": "'For' + a clock time schedules the service at that time; the time phrase attaches to 'wake-up call', not to 'get' — she is not asking to receive something at seven, the call itself is set for seven."
+              "explanation": "\"For\" names the time the call is booked for; \"at seven a.m.\" is also possible but describes when it happens rather than the booking."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a woman in a hotel room speaking on the bedside phone while setting an alarm clock on the nightstand, packed suitcase by the bed, evening light, no readable text or numbers, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman sitting on a hotel bed at night, phone to her ear, holding up her other hand to check the time on a bedside alarm clock, warm lamplight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kʊɾaɪ ˈɡɛɾə ˈweɪkʌp kɔl fɚ ˈsɛvən eɪˈɛm/"
       }
     },
     {
       "id": "19",
       "text": "Absolutely.",
       "speaker": "Amelia",
-      "ipa": "/ˌæbsəˈlutli/",
+      "ipa": "/ˌæbsəˈluʔli/",
       "image": "rednote/live-lep007/19.webp",
       "sourcePanels": [
         32
@@ -1575,64 +1593,64 @@
         "translation": "当然可以。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — 'Absolutely.' is the emphatic one-word American agreement, a notch warmer and more certain than 'Sure.': service staff use it to close a request with total confidence.",
+          "explanation": "Yes — \"Absolutely\" as an enthusiastic one-word yes is a hallmark of American customer-service talk.",
           "evidence": [
-            "A bare 'Absolutely.' is a complete, natural response in American service speech.",
-            "It upgrades the earlier 'Sure.' — the repetition of agreement with a stronger word keeps the service tone warm through the call."
+            "American service staff routinely answer requests with \"Absolutely\" to sound eager; it is used in Britain too, but less automatically.",
+            "As a reply it is warmer and stronger than \"Sure\" or \"Okay\"."
           ]
         },
         "terms": [
           {
             "term": "Absolutely",
-            "chinese": "当然；完全可以",
+            "chinese": "当然；没问题",
             "ipa": "/ˌæbsəˈlutli/",
-            "originalMeaning": "As a standalone answer, 'Absolutely' means an unqualified yes. The word's core sense is 'without limit or condition', which is why it works as the strongest short agreement short of a full sentence.",
+            "originalMeaning": "Completely, without limit; as a reply, an emphatic yes. Here Amelia agrees to the wake-up call request.",
             "synonyms": [
-              "definitely",
-              "of course",
-              "certainly"
+              "Of course",
+              "Certainly",
+              "Definitely"
             ],
             "antonyms": [
-              "absolutely not",
-              "no way"
+              "Absolutely not",
+              "No way"
             ],
             "examples": [
-              "Can you send it tonight? — Absolutely.",
-              "Absolutely, I'll put you down for two."
+              "\"Can I bring a friend?\" \"Absolutely, the more the merrier.\"",
+              "\"Would you recommend this place?\" \"Absolutely.\""
             ],
-            "historicalEvolution": "Absolutely comes from Latin absolutus, 'freed, complete', the past participle of absolvere; the standalone agreeing use is a modern conversational development."
+            "historicalEvolution": "From Latin \"absolutus\" (complete, unrestricted); its use as a standalone emphatic \"yes\" became common in twentieth-century American speech."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ˌæbsəˈlutli/",
-          "fastIpa": "/ˌæbsəˈlutli/",
+          "fastIpa": "/ˌæbsəˈluʔli/",
           "carefulSpeakerGuide": "ab-so-LUTE-ly",
           "fastSpeechFeatures": [
-            "The stress falls on '-lute-', /lut/, and the final syllable lightens to /li/.",
-            "Delivered with a warm falling contour, the word sounds like a small promise, not just an answer."
+            "\"Absolutely\": the /t/ before /l/ becomes a glottal stop, [ˌæbsəˈluʔli].",
+            "\"Absolutely\": the middle vowel is a schwa, [sə]."
           ],
-          "intonationAndChunking": "Absolutely ↘ — one thought group with an emphatic fall; the focus is the certainty of the agreement.",
-          "keyDifference": "Careful delivery gives all four syllables evenly; fluent delivery leans on the stressed '-lute-' and lets the surrounding syllables compress around it."
+          "intonationAndChunking": "abso-LUTEly ↘ — a single word with a strong fall on the stressed syllable to sound confident.",
+          "keyDifference": "Careful speech releases the /t/; fluent speech replaces it with a catch in the throat, \"ab-suh-LOO'-lee\"."
         },
-        "naturalSpeechIpa": "/ˌæbsəˈlutli/",
         "grammar": {
-          "structure": "Minor sentence: a single adverb functioning as a complete elliptical answer, equivalent to 'Yes, I absolutely will do that.'",
+          "structure": "One-word response: adverb \"Absolutely\" standing for \"Absolutely, I can do that.\"",
           "points": [
             {
-              "label": "Elliptical adverb as a full answer",
+              "label": "Adverb as a complete reply",
               "excerpt": "Absolutely",
-              "explanation": "An adverb alone answers the request because the request supplies the clause it modifies; the stronger the adverb, the warmer the service commitment sounds."
+              "explanation": "The intensifying adverb alone serves as an emphatic yes; the rest of the clause is understood."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, close medium shot of a hotel guest-services agent smiling warmly and giving a small nod into a desk telephone, notepad with a checklist in front of her, bright front desk, warm light, no readable text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a smiling hotel guest services employee nodding warmly while speaking into the phone and typing at a computer, soft lobby lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌæbsəˈluʔli/"
       }
     },
     {
       "id": "20",
       "text": "Two towels, maintenance in about fifteen minutes, and a seven a.m. wake-up call.",
       "speaker": "Amelia",
-      "ipa": "/tu ˈtaʊəlz ˈmeɪntənəns ɪn əˈbaʊt fɪfˈtin ˈmɪnəts ən ə ˈsɛvən eɪ ɛm ˈweɪkʌp kɔl/",
+      "ipa": "/ˈtu ˈtaʊlz ˈmeɪnʔn̩əns ɪn əˈbaʊʔ fɪfˈtin ˈmɪnəts ən ə ˈsɛvən eɪˈɛm ˈweɪkʌp kɔl/",
       "image": "rednote/live-lep007/20.webp",
       "sourcePanels": [
         34,
@@ -1641,161 +1659,149 @@
       ],
       "focus": "wake-up call",
       "analysis": {
-        "translation": "两条毛巾、维修人员大约十五分钟后到，还有一个早上七点的叫醒电话。",
+        "translation": "跟您确认一下：两条毛巾，维修人员大约十五分钟后到，还有早上七点的叫醒电话。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — this read-back list is exactly what a good American service agent does before ending a call: repeat the requests as a checklist of noun phrases so the guest can confirm everything was captured. The verbless list style is standard for summaries, not a grammar mistake.",
+          "explanation": "Yes — a typical American service recap: the requests listed back as bare noun phrases so the guest can confirm them.",
           "evidence": [
-            "American service protocol includes a read-back summary; guests expect to hear their requests repeated before the call ends.",
-            "Checklist items are stated as bare noun phrases — 'Two towels, maintenance..., and a wake-up call' — with the verbs understood.",
-            "The time 'seven a.m.' is repeated in full because exact details are what a confirmation list is for."
+            "Reading back requests as a verbless list is standard in U.S. hotel and restaurant service to confirm an order.",
+            "\"maintenance in about fifteen minutes\" uses \"in\" for time from now, the normal way to give an arrival estimate.",
+            "\"a seven a.m. wake-up call\" puts the time before the noun as a modifier, compact and natural."
           ]
         },
         "terms": [
           {
             "term": "wake-up call",
-            "chinese": "叫醒电话；叫醒服务",
-            "ipa": "/ˈweɪkʌp kɔl/",
-            "originalMeaning": "The hotel's scheduled waking phone call, here the third item on the confirmation list. Repeating the full term instead of a pronoun ('and that call') is deliberate: a checklist names each item completely so nothing can be confused.",
+            "chinese": "叫醒电话",
+            "ipa": "/ˈweɪkˌʌp ˌkɔl/",
+            "originalMeaning": "A call a hotel places to wake a guest at a set time. Here it is the last item in the staff member's recap.",
             "synonyms": [
-              "a morning call (British-leaning)",
-              "an alarm call"
+              "alarm call",
+              "morning call"
             ],
-            "antonyms": [
-              "a reminder call (about anything)"
-            ],
+            "antonyms": [],
             "examples": [
-              "The confirmation listed dinner at eight and a wake-up call at six.",
-              "She repeated the wake-up call time twice to be safe."
+              "Can you put in a wake-up call for six-fifteen?",
+              "We missed the wake-up call and almost missed the shuttle."
             ],
-            "historicalEvolution": "The compound comes from the phrasal verb wake up, from Old English wacan; hyphenated adjective forms like 'wake-up' before a noun are a standard modern English pattern."
+            "historicalEvolution": "The hotel service term dates from the mid-twentieth century; the figurative sense of a warning came later."
           },
           {
-            "term": "about fifteen minutes",
-            "chinese": "大约十五分钟（后）",
-            "ipa": "/əˈbaʊt fɪfˈtin ˈmɪnɪts/",
-            "originalMeaning": "An estimated delay of a quarter of an hour. Inside the list item 'maintenance in about fifteen minutes', the phrase works as a time expression: maintenance will arrive in roughly that long, with 'in' marking the wait from now.",
+            "term": "in (+ amount of time)",
+            "chinese": "（多久）之后",
+            "ipa": "/ɪn/",
+            "originalMeaning": "After a stated amount of time from now. Here it gives when maintenance will arrive.",
             "synonyms": [
-              "in around fifteen minutes",
-              "in roughly a quarter of an hour"
+              "within",
+              "after"
             ],
-            "antonyms": [
-              "in exactly fifteen minutes",
-              "right away"
-            ],
+            "antonyms": [],
             "examples": [
-              "The technician will arrive in about fifteen minutes.",
-              "Dinner will be ready in about fifteen minutes."
+              "The movie starts in ten minutes, so hurry up.",
+              "I'll call you back in an hour."
             ],
-            "historicalEvolution": "About descends from Old English onbūtan, 'around'; 'in about...' for estimated future arrival is a standard spoken American pattern."
+            "historicalEvolution": "\"In\" for a point in time after a stated interval is long established in English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/tu ˈtaʊəlz ˈmeɪntənəns ɪn əˈbaʊt fɪfˈtin ˈmɪnɪts ænd ə ˈsɛvən eɪ ɛm ˈweɪkʌp kɔl/",
-          "fastIpa": "/tu ˈtaʊəlz ˈmeɪntənəns ɪn əˈbaʊt fɪfˈtin ˈmɪnəts ən ə ˈsɛvən eɪ ɛm ˈweɪkʌp kɔl/",
-          "carefulSpeakerGuide": "TWO TOW-els, MAIN-te-nance in a-BOUT fif-TEEN MIN-utes, and a SEV-en A-M WAKE-up CALL",
+          "slowIpa": "/ˈtu ˈtaʊəlz, ˈmeɪntənəns ɪn əˈbaʊt ˌfɪfˈtin ˈmɪnɪts, ænd ə ˈsɛvən ˌeɪˈɛm ˈweɪkˌʌp ˌkɔl/",
+          "fastIpa": "/ˈtu ˈtaʊlz ˈmeɪnʔn̩əns ɪn əˈbaʊʔ fɪfˈtin ˈmɪnəts ən ə ˈsɛvən eɪˈɛm ˈweɪkʌp kɔl/",
+          "carefulSpeakerGuide": "TWO TOW-els / MAIN-te-nance in a-BOUT fif-TEEN MIN-utes / and a SEV-en a-M WAKE-up call",
           "fastSpeechFeatures": [
-            "Each list item gets its own small stress peak, separated by comma pauses — the rhythm of a checklist being read aloud.",
-            "'and' before the final item reduces to /ən/.",
-            "The /t/ inside 'minutes' flaps in fluent delivery: /ˈmɪnəts/, while 'fifteen' keeps its '-teen' stress."
+            "\"towels\": two syllables shrink to one, [taʊlz].",
+            "\"maintenance\": glottal /t/ and syllabic /n/, [ˈmeɪnʔn̩əns].",
+            "\"about fifteen\": the /t/ of \"about\" is glottal before /f/, [əˈbaʊʔ].",
+            "\"and a\": reduced to [ən ə]."
           ],
-          "intonationAndChunking": "Two towels, / maintenance in about fifteen minutes, / and a seven a.m. wake-up call ↘ — three thought groups, one per item, with level listing intonation on the first two and a closing fall on the last; the focus is the completeness of the list itself.",
-          "keyDifference": "Careful delivery separates every item with full pauses and full forms; fluent delivery keeps the checklist rhythm but reduces 'and', flaps 'minutes', and lets the final item land with the sentence's closing fall."
+          "intonationAndChunking": "Two TOWels ↗ / MAINtenance in about fifTEEN minutes ↗ / and a seven a-M WAKE-up call ↘ — list intonation: rises on the first two items, a fall on the last to close the list.",
+          "keyDifference": "Careful speech pauses after each item and pronounces \"maintenance\" and \"about\" fully; fluent speech runs the list on with glottal stops and the list rise-rise-fall."
         },
-        "naturalSpeechIpa": "/tu ˈtaʊəlz ˈmeɪntənəns ɪn əˈbaʊt fɪfˈtin ˈmɪnəts ən ə ˈsɛvən eɪ ɛm ˈweɪkʌp kɔl/",
         "grammar": {
-          "structure": "A verbless confirmation list: three coordinated noun phrases — 'Two towels', 'maintenance in about fifteen minutes', and 'a seven a.m. wake-up call' — with the governing clause ('I'll arrange...') ellipsed, summarizing the whole call.",
+          "structure": "Verbless list of three noun phrases: \"Two towels\", \"maintenance in about fifteen minutes\" (noun + time phrase), and \"a seven a.m. wake-up call\", joined by commas and \"and\".",
           "points": [
             {
-              "label": "Elliptical checklist coordination",
-              "excerpt": "Two towels",
-              "explanation": "The first item is a bare noun phrase: the verb that governs it ('I'll send up') was established earlier in the call, so the summary can drop it. Each item is understood as its own small clause from the conversation history."
+              "label": "Verbless confirmation list",
+              "excerpt": "Two towels, maintenance in about fifteen minutes, and a seven a.m. wake-up call",
+              "explanation": "No verb is needed: the speaker lists the agreed items so the guest can confirm them, like reading back an order."
             },
             {
-              "label": "Time phrase standing in for an arrival clause",
-              "excerpt": "maintenance in about fifteen minutes",
-              "explanation": "This item compresses the clause 'maintenance will get there in about fifteen minutes': the noun 'maintenance' plus the time phrase 'in about fifteen minutes' carries the whole promise, with 'in' measuring the wait from now."
+              "label": "Serial comma before \"and\"",
+              "excerpt": "minutes, and",
+              "explanation": "The comma before \"and\" in a list of three (the Oxford comma) is standard in American style guides."
             },
             {
-              "label": "Final item with coordinator 'and'",
-              "excerpt": "and a seven a.m. wake-up call",
-              "explanation": "The last item is introduced by 'and' and given in full — article, spelled-out time, and compound noun — because a confirmation list repeats details exactly rather than shortening them with pronouns."
+              "label": "Noun used as a premodifier",
+              "excerpt": "a seven a.m. wake-up call",
+              "explanation": "The time \"seven a.m.\" comes before the noun as a modifier; \"a wake-up call for seven a.m.\" says the same with a postmodifier."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a hotel guest-services agent reading aloud from a notepad checklist while speaking into a desk telephone, counting items on her fingers, bright front desk, warm light, no readable text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a hotel guest services employee reading from a handwritten checklist while speaking into the phone, a pen in her hand and a computer screen beside her, bright lobby light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtu ˈtaʊlz ˈmeɪnʔn̩əns ɪn əˈbaʊʔ fɪfˈtin ˈmɪnəts ən ə ˈsɛvən eɪˈɛm ˈweɪkʌp kɔl/"
       }
     },
     {
       "id": "21",
       "text": "Perfect, thanks.",
       "speaker": "Taylor",
-      "ipa": "/ˈpɝfɪk θæŋks/",
+      "ipa": "/ˈpɝfɪk ˈθæŋks/",
       "image": "rednote/live-lep007/21.webp",
       "sourcePanels": [
         38
       ],
       "focus": "Perfect",
       "analysis": {
-        "translation": "没错，谢谢。",
+        "translation": "太好了，谢谢。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — 'Perfect, thanks.' is the natural American closing to a confirmation list: 'Perfect' tells the agent the summary is exactly right, and 'thanks' closes the call politely in the same breath.",
+          "explanation": "Yes — \"Perfect\" as a one-word expression of satisfaction is very common in American casual and service talk.",
           "evidence": [
-            "'Perfect' as a one-word verdict on a summary or plan is standard modern American usage.",
-            "Pairing the verdict with 'thanks' is the routine warm close of a service call."
+            "Americans use \"Perfect\" to mean \"great, that works for me\", not literally flawless; this use is especially frequent in the U.S.",
+            "\"thanks\" rather than \"thank you\" keeps the closing light and friendly."
           ]
         },
         "terms": [
           {
             "term": "Perfect",
-            "chinese": "完美；正是这样（确认无误）",
+            "chinese": "太好了；完美",
             "ipa": "/ˈpɝfɪkt/",
-            "originalMeaning": "Here 'Perfect' is not praising quality in the abstract; it is the guest's verdict that the agent's summary matches her requests exactly — the checklist is confirmed as correct and complete.",
+            "originalMeaning": "Without fault; as a reply, a casual way of saying \"great, that works\". Here the guest approves the recap.",
             "synonyms": [
-              "that's exactly right",
-              "sounds great",
-              "perfect, that's everything"
+              "Great",
+              "Sounds good",
+              "That works"
             ],
-            "antonyms": [
-              "not quite",
-              "wait, one change"
-            ],
+            "antonyms": [],
             "examples": [
-              "The agent read the order back and she said, 'Perfect.'",
-              "Perfect, that's the room we wanted."
+              "\"I'll pick you up at seven.\" \"Perfect.\"",
+              "\"We moved the meeting to Thursday.\" \"Perfect, that's easier for me.\""
             ],
-            "historicalEvolution": "Perfect comes from Latin perfectus, 'completed, finished', from perficere, 'to finish'; the modern use as a verdict meaning 'exactly as it should be' is a natural extension."
+            "historicalEvolution": "From Latin \"perfectus\" (completed); its weakened use as a reply meaning \"good, that's fine\" is a modern conversational development."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈpɝfɪkt θæŋks/",
-          "fastIpa": "/ˈpɝfɪk θæŋks/",
-          "carefulSpeakerGuide": "PER-fect, THANKS",
+          "slowIpa": "/ˈpɝfɪkt, ˈθæŋks/",
+          "fastIpa": "/ˈpɝfɪk ˈθæŋks/",
+          "carefulSpeakerGuide": "PER-fect / THANKS",
           "fastSpeechFeatures": [
-            "The final /t/ of 'Perfect' is unreleased before the /θ/ of 'thanks', so 'Perfect, thanks' surfaces as /ˈpɝfɪk θæŋks/.",
-            "A short comma pause separates the verdict from the thanks."
+            "\"Perfect, thanks\": the final /t/ of \"perfect\" drops before the /θ/, [ˈpɝfɪk ˈθæŋks].",
+            "\"thanks\": the /n/ is pronounced [ŋ] before /k/."
           ],
-          "intonationAndChunking": "Perfect, / thanks ↘ — two short thought groups: the verdict, then the gratitude; the focus is 'Perfect', the confirmation itself.",
-          "keyDifference": "Careful delivery releases the /t/ of 'Perfect'; fluent delivery holds it back into 'thanks' and lets the two beats — verdict and thanks — close the call."
+          "intonationAndChunking": "PERfect ↘ / THANKS ↘ — two short falls that close the conversation.",
+          "keyDifference": "Careful speech keeps the /kt/ cluster in \"perfect\"; fluent speech drops the /t/ and says \"PER-fick thanks\"."
         },
-        "naturalSpeechIpa": "/ˈpɝfɪk θæŋks/",
         "grammar": {
-          "structure": "Two-part closing: evaluative adjective 'Perfect' as an elliptical verdict (short for 'That is perfect') + the gratitude formula 'thanks' as its own minor sentence.",
+          "structure": "Two verbless utterances: adjective \"Perfect\" (for \"That's perfect\") + interjection \"thanks\".",
           "points": [
             {
-              "label": "Elliptical evaluative verdict",
+              "label": "Ellipsis of the subject and verb",
               "excerpt": "Perfect",
-              "explanation": "The subject and verb ('That is') are dropped because the summary just read aloud is the obvious thing being judged; the lone adjective delivers the whole confirmation."
-            },
-            {
-              "label": "Standalone gratitude formula",
-              "excerpt": "thanks",
-              "explanation": "'Thanks' works as a complete minor sentence of gratitude — informal and warm where the fuller 'Thank you' would be slightly more formal."
+              "explanation": "\"That's\" is dropped; the adjective alone works as a reply showing approval."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a woman in a hotel room smiling with relief as she holds a phone to her ear, giving a small thumbs-up, packed suitcase and beach bag by the door, warm light, no readable text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a relieved young woman smiling as she hangs up the hotel room phone, sitting on the bed beside fresh folded towels, warm evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpɝfɪk ˈθæŋks/"
       }
     }
   ]

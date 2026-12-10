@@ -13,203 +13,205 @@
       "id": "01",
       "text": "Ow!",
       "speaker": "访客",
-      "ipa": "/aʊ/",
+      "ipa": "/ˈaʊ/",
       "image": "rednote/live-lep108/01.webp",
       "sourcePanels": [
         2
       ],
       "focus": "Ow",
       "analysis": {
-        "translation": "啊！（疼）",
+        "translation": "哎哟！",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'Ow!' is the universal English cry of sudden pain, the exact sound an American makes in the instant of being bitten. As a complete turn it reports the injury before any words about it exist.",
+          "explanation": "Yes — \"Ow!\" is the standard reflex cry of sudden pain in all varieties of English; Americans use it constantly, alongside \"Ouch!\"",
           "evidence": [
-            "It is a reaction, not a statement — the scene opens with the body speaking first.",
-            "The spelling 'Ow' (rather than 'Ouch') matches the short, sharp sound."
+            "\"Ow\" is the shortest, most instinctive pain cry; \"Ouch\" is equally common and slightly more deliberate.",
+            "As a one-word exclamation it needs no grammar around it and is natural in any register of speech."
           ]
         },
         "terms": [
           {
-            "term": "Ow",
-            "chinese": "哎呦（表示突然疼痛）",
+            "term": "ow",
+            "chinese": "哎哟（喊疼）",
             "ipa": "/aʊ/",
-            "originalMeaning": "The involuntary cry at a sudden pain — a bite, a stubbed toe, a burn. It buys the speaker a second and tells everyone present that something just hurt.",
+            "originalMeaning": "An exclamation of sudden physical pain; here it is the visitor's instant reaction to the cat's bite.",
             "synonyms": [
-              "Ouch",
-              "Ah"
+              "ouch"
             ],
-            "antonyms": [
-              "Ahh (pleasure)",
-              "Phew"
-            ],
+            "antonyms": [],
             "examples": [
-              "Ow! The cat bit me.",
-              "Ow — that's hot!"
+              "Ow! I just stubbed my toe on the coffee table.",
+              "Ow, that water is way hotter than I expected."
             ],
-            "historicalEvolution": "Pure interjection, documented in English since the early 19th century; most European languages have a cousin of it (German 'au', French 'aïe'), suggesting it grows straight out of the pain reflex itself."
+            "historicalEvolution": "An imitative (echoic) cry; written forms of this kind of exclamation are recorded in English for several centuries, and its exact origin is uncertain."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aʊ/",
-          "fastIpa": "/aʊ/",
+          "slowIpa": "/ˈaʊ/",
+          "fastIpa": "/ˈaʊ/",
           "carefulSpeakerGuide": "OW!",
           "fastSpeechFeatures": [
-            "One explosive syllable; nothing to reduce."
+            "\"Ow\": a single diphthong [aʊ], often lengthened and started on a high pitch when the pain is sudden."
           ],
-          "intonationAndChunking": "OW ↘! — a sharp spike and fall, like the pain itself.",
-          "keyDifference": "Careful and fluent forms are the same word; only volume changes."
+          "intonationAndChunking": "OW! ↘ — one sharp, high-to-low exclamation; the whole word is the focus.",
+          "keyDifference": "Careful and fluent delivery are the same word; in real pain it is shorter, louder and starts higher than when said calmly."
         },
-        "naturalSpeechIpa": "/aʊ/",
         "grammar": {
-          "structure": "A pure interjection standing as a complete turn.",
+          "structure": "A single interjection standing alone as a complete utterance.",
           "points": [
             {
-              "label": "Interjection as a turn",
-              "excerpt": "Ow",
-              "explanation": "Interjections can carry a full conversational turn: this one reports an injury, explains the next several sentences, and assigns the cat as its cause — all in one syllable."
+              "label": "Interjection",
+              "excerpt": "Ow!",
+              "explanation": "An interjection expresses feeling directly and stands outside sentence structure, so it needs no subject or verb; the exclamation mark shows the sudden, forceful delivery."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman in a light blue top jerking her hand back as a house cat nips it in a bright living room, startled expression, medium shot, natural indoor light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium close-up in a cozy living room: a young woman on a sofa jerks her hand back with a pained wince while a gray tabby cat beside her flattens its ears, the moment just after a bite; soft natural window light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈaʊ/"
       }
     },
     {
       "id": "02",
       "text": "She's bitten my hand.",
       "speaker": "访客",
-      "ipa": "/ʃiz ˈbɪtən maɪ hænd/",
+      "ipa": "/ʃiz ˈbɪʔn̩ maɪ ˈhænd/",
       "image": "rednote/live-lep108/02.webp",
       "sourcePanels": [
         3
       ],
       "focus": "bitten my hand",
       "analysis": {
-        "translation": "它咬了我的手。",
+        "translation": "它把我手咬了！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'She's bitten my hand' uses the present perfect exactly as an American would in the seconds after an injury: a just-completed act with a visible present result — the marks on her hand.",
+          "status": "not_american",
+          "explanation": "No — grammatical and fully understood, but using the present perfect for something that happened a second ago is a British habit; an American would say \"She bit my hand!\" or simply \"She bit me!\"",
           "evidence": [
-            "The perfect tense is chosen because the result (a wound needing care) is the point, not the moment of the bite.",
-            "'She' for the known female cat is automatic owner-and-guest usage."
+            "\"She's bitten\" is the present perfect for a just-completed event, typical of British English; American English normally uses the simple past \"bit\" here.",
+            "In the moment Americans usually drop the body part — \"She bit me!\" — since it is obvious.",
+            "\"She\" for a pet is natural in American English when the speaker knows the animal's sex."
           ]
         },
         "terms": [
           {
-            "term": "bitten",
-            "chinese": "咬了（bite 的过去分词）",
-            "ipa": "/ˈbɪtən/",
-            "originalMeaning": "The past participle of 'bite'. In the present perfect it reports a fresh injury whose evidence is still on display — the two puncture marks she is about to show.",
+            "term": "bite (bit, bitten)",
+            "chinese": "咬",
+            "ipa": "/baɪt/",
+            "originalMeaning": "To grip, cut or wound with the teeth; here the cat has bitten the visitor's hand hard enough to hurt. The forms are bite, bit, bitten.",
             "synonyms": [
-              "bit",
-              "nipped"
+              "nip",
+              "chomp"
             ],
-            "antonyms": [
-              "licked",
-              "scratched"
-            ],
+            "antonyms": [],
             "examples": [
-              "She's bitten my hand.",
-              "He was bitten by a dog last year."
+              "Our neighbor's dog bit the mail carrier last week.",
+              "Keep your fingers away from the hamster's cage — he bites."
             ],
-            "historicalEvolution": "'Bite' is Old English bītan; its participle traveled from 'biten' to modern 'bitten', while the simple past settled as 'bit' — the split learners must memorize as bit–bitten."
+            "historicalEvolution": "From Old English bītan; the irregular past bit and participle bitten continue the old strong-verb pattern."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ʃiz ˈbɪtən maɪ hænd/",
-          "fastIpa": "/ʃiz ˈbɪtən maɪ hænd/",
-          "carefulSpeakerGuide": "She's BITten my HAND.",
+          "slowIpa": "/ʃiz ˈbɪtən maɪ ˈhænd/",
+          "fastIpa": "/ʃiz ˈbɪʔn̩ maɪ ˈhænd/",
+          "carefulSpeakerGuide": "She's BIT-ten my HAND.",
           "fastSpeechFeatures": [
-            "The two content beats are 'bitten' and 'hand' — the act and the evidence."
+            "\"bitten\": the /t/ becomes a glottal stop and the ending is a syllabic n, [ˈbɪʔn̩].",
+            "\"She's\": the contracted has is just [z], linked straight onto \"bitten.\"",
+            "\"hand\": the final /d/ is often unreleased before the pause."
           ],
-          "intonationAndChunking": "She's BITten my HAND ↘ — injury reported, evidence presented.",
-          "keyDifference": "Careful and fluent delivery are close; alarm keeps the sentence crisp."
+          "intonationAndChunking": "She's BITten my HAND! ↘ — one thought group; the focus falls on \"hand,\" with strong stress on \"bitten\" too.",
+          "keyDifference": "Careful speech pronounces \"bitten\" as two clear syllables with a /t/; fluent American speech says [ˈbɪʔn̩] with a glottal stop."
         },
-        "naturalSpeechIpa": "/ʃiz ˈbɪtən maɪ hænd/",
         "grammar": {
-          "structure": "A present-perfect statement: 'She's bitten' + object 'my hand'.",
+          "structure": "Single clause: subject \"She\" + contracted present perfect \"'s bitten\" + object \"my hand.\"",
           "points": [
             {
-              "label": "Present perfect for a fresh injury",
-              "excerpt": "She's bitten my hand",
-              "explanation": "The perfect links the just-past bite to the present wound; a simple past ('She bit my hand') would merely narrate, while the perfect demands present attention — the right grammar for asking for help."
+              "label": "Present perfect (contracted has)",
+              "excerpt": "She's bitten",
+              "explanation": "Here 's = has, not is, because it is followed by the past participle \"bitten.\" The present perfect presents the bite as a just-finished event with a present result; American English would normally use the simple past \"She bit.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman holding up her hand showing two small puncture marks, a cat sitting nearby in a living room, medium shot, natural indoor light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 close-up in a friend's apartment: a woman holds out her hand, staring in shock at two small red tooth marks on the back of it, while a tabby cat sits a few feet away on the rug looking unbothered; natural afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʃiz ˈbɪʔn̩ maɪ ˈhænd/"
       }
     },
     {
       "id": "03",
       "text": "She's an indoor cat.",
       "speaker": "猫主人",
-      "ipa": "/ʃiz ən ˈɪndɔr kæt/",
+      "ipa": "/ʃizən ˈɪndɔr ˈkæt̚/",
       "image": "rednote/live-lep108/03.webp",
       "sourcePanels": [
         4
       ],
       "focus": "indoor cat",
       "analysis": {
-        "translation": "它是只室内猫。",
+        "translation": "它是室内猫啊。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'indoor cat' is the standard American category, opposed to 'outdoor cat' or 'indoor-outdoor cat'. The owner offers the classification as a complete defense: indoor cats are presumed clean and safe.",
+          "status": "shared",
+          "explanation": "Yes — \"indoor cat\" is the everyday term for a cat that never goes outside, very common in American speech, where keeping cats indoors is widespread.",
           "evidence": [
-            "American pet culture sorts cats exactly this way, and vets ask the question in these words.",
-            "The sentence argues by category — the whole dispute is whether the category settles the risk."
+            "\"indoor cat\" is the standard label, contrasting with \"outdoor cat\"; \"house cat\" is close but can also mean any domestic cat.",
+            "The line leaves its point unsaid — so she can't carry anything harmful — which is a natural way to brush off a worry in conversation.",
+            "\"She\" for the pet is normal when the owner is speaking."
           ]
         },
         "terms": [
           {
             "term": "indoor cat",
-            "chinese": "室内猫",
-            "ipa": "/ˈɪndɔr kæt/",
-            "originalMeaning": "A cat that lives entirely inside the home, never roaming outdoors. Owners cite the status as evidence of cleanliness and vaccination; medically it lowers some risks but, as the guest points out, does not sterilize the cat's mouth.",
+            "chinese": "室内猫；不出门的猫",
+            "ipa": "/ˈɪnˌdɔr ˈkæt/",
+            "originalMeaning": "A pet cat kept inside the home all the time; here the owner uses it to suggest the cat is clean and harmless.",
             "synonyms": [
-              "a house cat",
-              "an inside cat"
+              "house cat",
+              "indoor-only cat"
             ],
             "antonyms": [
-              "an outdoor cat",
-              "a stray",
-              "a feral cat"
+              "outdoor cat",
+              "barn cat"
             ],
             "examples": [
-              "She's an indoor cat.",
-              "Indoor cats usually live longer than outdoor cats."
+              "We keep him as an indoor cat because there are coyotes in our neighborhood.",
+              "Indoor cats tend to live longer than cats that roam outside."
             ],
-            "historicalEvolution": "'Indoor' is a 19th-century compound of 'in' and 'door' (within the door); the indoor/outdoor pet distinction became common as urban pet-keeping grew in the 20th century."
+            "historicalEvolution": "\"Indoor\" (in + door) is recorded from the early 1700s; \"indoor cat\" became a common set phrase in the 20th century as keeping cats inside spread."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ʃiz ən ˈɪndɔr kæt/",
-          "fastIpa": "/ʃiz ən ˈɪndɔr kæt/",
-          "carefulSpeakerGuide": "She's an INdoor CAT.",
+          "slowIpa": "/ʃiz ən ˈɪnˌdɔr ˈkæt/",
+          "fastIpa": "/ʃizən ˈɪndɔr ˈkæt̚/",
+          "carefulSpeakerGuide": "She's an IN-door CAT.",
           "fastSpeechFeatures": [
-            "The compound stress falls on 'in-'; the sentence is short and categorical."
+            "\"She's an\": linked into one unit, [ʃizən], with \"an\" reduced to [ən].",
+            "\"cat\": the final /t/ is unreleased, [kæt̚]."
           ],
-          "intonationAndChunking": "She's an INdoor cat ↘ — a settled classification, offered as a full stop.",
-          "keyDifference": "Little reduces; the defensive weight sits in the category word 'indoor'."
+          "intonationAndChunking": "She's an INdoor cat. ↘ — one thought group; the focus is on \"indoor,\" the word that carries the argument.",
+          "keyDifference": "Careful speech separates \"She's\" and \"an\"; fluent speech runs them together as [ʃizən] and leaves the /t/ of \"cat\" unreleased."
         },
-        "naturalSpeechIpa": "/ʃiz ən ˈɪndɔr kæt/",
         "grammar": {
-          "structure": "A statement with a noun-phrase complement: 'She's' + 'an indoor cat', where 'indoor' is an attributive adjective.",
+          "structure": "Single clause: subject \"She\" + contracted copula \"'s\" + noun-phrase complement \"an indoor cat.\"",
           "points": [
             {
-              "label": "Classification as argument",
+              "label": "Present simple of be for a permanent trait",
               "excerpt": "She's an indoor cat",
-              "explanation": "The copula sentence does no describing of the moment; it files the cat under a category and lets the category carry the conclusion 'therefore harmless' — the logic the guest then challenges."
+              "explanation": "Here 's = is. The present simple states a lasting fact about the cat, which the owner offers as a reason not to worry."
+            },
+            {
+              "label": "Attributive-only adjective",
+              "excerpt": "indoor cat",
+              "explanation": "\"Indoor\" is used only before a noun; after a verb English uses the adverb \"indoors\" (\"She stays indoors\"), never \"She is indoor.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a cat owner in a burgundy top gesturing reassuringly toward her well-kept house cat in a tidy living room, medium shot, natural indoor light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a tidy apartment: a relaxed woman gestures dismissively toward a fluffy cat lounging on a windowsill indoors, while her friend beside her holds her own hand with a worried look; soft daylight through the window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʃizən ˈɪndɔr ˈkæt̚/"
       }
     },
     {
       "id": "04",
       "text": "You'll be fine.",
       "speaker": "猫主人",
-      "ipa": "/jul bi faɪn/",
+      "ipa": "/jəl bi ˈfaɪn/",
       "image": "rednote/live-lep108/04.webp",
       "sourcePanels": [
         5
@@ -218,64 +220,63 @@
       "analysis": {
         "translation": "你不会有事的。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'You'll be fine' is America's default reassurance, deployed here to wave away a real risk. The scene's tension comes from the gap between the phrase's confidence and the medical facts.",
+          "status": "shared",
+          "explanation": "Yes — \"You'll be fine\" is the standard reassurance in American English for small injuries, nerves or worries.",
           "evidence": [
-            "The phrase is so automatic that it can sound dismissive when the worry is legitimate — exactly the friction in this scene.",
-            "'You'll' predicts the future state, not the present one: no harm will come of it."
+            "\"You'll be fine\" is the everyday formula for telling someone not to worry.",
+            "Said immediately after an injury, before checking it, it can sound dismissive, because it closes the topic rather than showing concern."
           ]
         },
         "terms": [
           {
-            "term": "You'll be fine",
-            "chinese": "你会没事的",
-            "ipa": "/jul bi faɪn/",
-            "originalMeaning": "The stock reassurance that no harm will result. Its force depends entirely on the speaker's credibility; from someone minimizing your injury, it can irritate rather than soothe.",
+            "term": "be fine",
+            "chinese": "没事；没问题",
+            "ipa": "/bi ˈfaɪn/",
+            "originalMeaning": "To be all right, unharmed or in no danger; here the owner predicts the bite won't cause any trouble.",
             "synonyms": [
-              "You'll be okay",
-              "It'll be fine",
-              "You're fine"
+              "be okay",
+              "be all right"
             ],
             "antonyms": [
-              "This is serious",
-              "You need a doctor"
+              "be in trouble",
+              "be hurt"
             ],
             "examples": [
-              "'The cat bit me.' 'You'll be fine.'",
-              "Take a deep breath — you'll be fine."
+              "Don't stress about the interview — you'll be fine.",
+              "The vet said the dog would be fine after a few days of rest."
             ],
-            "historicalEvolution": "'Fine' traveled from 'perfect, finished' (Latin finis) to 'satisfactory'; the predictive reassurance 'you'll be fine' is modern American speech's all-purpose sedative."
+            "historicalEvolution": "\"Fine\" comes via Old French fin, ultimately Latin finis 'end, limit'; the sense 'in good health, all right' is recorded from the 19th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/jul bi faɪn/",
-          "fastIpa": "/jul bi faɪn/",
+          "slowIpa": "/jul bi ˈfaɪn/",
+          "fastIpa": "/jəl bi ˈfaɪn/",
           "carefulSpeakerGuide": "You'll be FINE.",
           "fastSpeechFeatures": [
-            "A falling, dismissive rhythm: two light syllables, one heavy word."
+            "\"You'll\": reduced to [jəl], with a dark l."
           ],
-          "intonationAndChunking": "You'll be FINE ↘ — confidence delivered as a verdict.",
-          "keyDifference": "Careful and fluent forms match; the dismissal is in the breezy tempo."
+          "intonationAndChunking": "You'll be FINE. ↘ — one thought group with a reassuring fall on \"fine,\" the focus.",
+          "keyDifference": "Careful speech gives \"You'll\" a full vowel [jul]; fluent speech weakens it to [jəl] so all the weight lands on \"fine.\""
         },
-        "naturalSpeechIpa": "/jul bi faɪn/",
         "grammar": {
-          "structure": "A future statement: 'You'll' (you will) + 'be fine', an adjective complement predicting the outcome.",
+          "structure": "Single clause: subject \"You\" + contracted will \"'ll\" + \"be\" + adjective complement \"fine.\"",
           "points": [
             {
-              "label": "Predictive 'will' of reassurance",
+              "label": "Will-future for prediction",
               "excerpt": "You'll be fine",
-              "explanation": "'Will' here is not scheduling; it issues a confident forecast about the listener's body — a forecast the speaker has no authority to make, which the scene exposes."
+              "explanation": "\"Will\" predicts a future state with confidence, which makes it the natural form for reassurance; \"You're going to be fine\" is equally natural but slightly more emphatic."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a cat owner waving off a guest's concern with a breezy hand gesture in a living room, the guest clutching her bitten hand, medium shot, natural indoor light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a bright kitchen: a woman casually waves her hand and smiles at her friend, who is frowning down at a small bite on her own hand; a cat sits on a nearby chair; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jəl bi ˈfaɪn/"
       }
     },
     {
       "id": "05",
       "text": "It's broken the skin.",
       "speaker": "访客",
-      "ipa": "/ɪts ˈbroʊkən ðə skɪn/",
+      "ipa": "/ɪts ˈbroʊkn̩ ðə ˈskɪn/",
       "image": "rednote/live-lep108/05.webp",
       "sourcePanels": [
         7
@@ -284,259 +285,309 @@
       "analysis": {
         "translation": "都咬破皮了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'broken the skin' is the exact phrase American first-aid language uses: a wound that pierces the skin's surface is the threshold where bites become medically serious. She states the criterion, not just the pain.",
+          "status": "not_american",
+          "explanation": "No — grammatical, but the present perfect for something that just happened leans British; an American would say \"It broke the skin\" or \"She broke the skin.\"",
           "evidence": [
-            "First-aid guidance for animal bites turns on this very phrase — if the skin is broken, seek advice.",
-            "The present perfect again reports a result that is still visible on her hand."
+            "\"It's broken\" = it has broken; American English usually reports a just-finished event in the simple past, \"It broke the skin.\"",
+            "\"break the skin\" itself is the standard collocation in American English for a bite or cut that opens the skin.",
+            "\"It\" referring to the bite is natural; many Americans would name the cat instead: \"She broke the skin.\""
           ]
         },
         "terms": [
           {
             "term": "break the skin",
-            "chinese": "咬破皮、抓破皮肤",
-            "ipa": "/breɪk ðə skɪn/",
-            "originalMeaning": "To pierce or tear the skin's surface. It is the standard dividing line between a trivial nip and a wound that can carry bacteria into the body — the medical hinge of this whole scene.",
+            "chinese": "破皮；咬破皮肤",
+            "ipa": "/ˈbreɪk ðə ˈskɪn/",
+            "originalMeaning": "Of a bite, scratch or cut: to pierce the outer layer of skin so the wound is open; here it shows the bite is more serious than a scratch.",
             "synonyms": [
-              "pierced the skin",
-              "drew blood"
+              "puncture the skin",
+              "draw blood"
             ],
-            "antonyms": [
-              "left a mark",
-              "bruised it"
-            ],
+            "antonyms": [],
             "examples": [
-              "It's broken the skin.",
-              "If a bite breaks the skin, wash it and call a doctor."
+              "The dog grabbed my sleeve, but it didn't break the skin.",
+              "If a bite breaks the skin, wash it well and call your doctor."
             ],
-            "historicalEvolution": "The phrase treats skin as a barrier that can be 'broken' like a seal; the medical use is centuries old, since any break in the body's surface was understood as an entry for infection."
+            "historicalEvolution": "Both words go back to Old English; the collocation is long established in medical and everyday English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪts ˈbroʊkən ðə skɪn/",
-          "fastIpa": "/ɪts ˈbroʊkən ðə skɪn/",
-          "carefulSpeakerGuide": "It's BROken the SKIN.",
+          "slowIpa": "/ɪts ˈbroʊkən ðə ˈskɪn/",
+          "fastIpa": "/ɪts ˈbroʊkn̩ ðə ˈskɪn/",
+          "carefulSpeakerGuide": "It's BRO-ken the SKIN.",
           "fastSpeechFeatures": [
-            "Two strong beats — broken, skin — with the contraction light between them."
+            "\"broken\": the second syllable becomes a syllabic n, [ˈbroʊkn̩].",
+            "\"the\": weak form [ðə] before the consonant of \"skin.\""
           ],
-          "intonationAndChunking": "It's BROken the SKIN ↘ — the criterion stated, flat and factual.",
-          "keyDifference": "Careful and fluent forms are close; the sentence is delivered like evidence."
+          "intonationAndChunking": "It's BROken the SKIN. ↘ — one thought group; focus on \"skin,\" with strong stress on \"broken\" to stress how serious it is.",
+          "keyDifference": "Careful speech keeps a vowel in \"broken\" [ˈbroʊkən]; fluent speech reduces it to [ˈbroʊkn̩] and moves quickly to \"skin.\""
         },
-        "naturalSpeechIpa": "/ɪts ˈbroʊkən ðə skɪn/",
         "grammar": {
-          "structure": "A present-perfect statement: 'It's broken' (the bite has broken) + object 'the skin'.",
+          "structure": "Single clause: subject \"It\" (the bite) + contracted present perfect \"'s broken\" + object \"the skin.\"",
           "points": [
             {
-              "label": "Metonymic subject 'It'",
-              "excerpt": "It's broken the skin",
-              "explanation": "'It' stands for the bite itself — the event, not the cat ('she') — which focuses the sentence on the wound's severity rather than blame."
+              "label": "Present perfect (contracted has)",
+              "excerpt": "It's broken",
+              "explanation": "Here 's = has, since \"broken\" is a past participle with an object after it; it does not mean \"it is broken.\" The present perfect stresses the current result; American speech would normally say \"It broke.\""
+            },
+            {
+              "label": "Fixed expression with definite article",
+              "excerpt": "broken the skin",
+              "explanation": "The idiom always uses \"the skin\" (the body's surface in general), not \"my skin\" or \"skin.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a close view of the back of a woman's hand with two small bleeding puncture marks, held over a kitchen sink, medium shot, natural indoor light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 close-up: a woman's hand held under warm light shows two tiny puncture wounds with a bead of blood, her other hand pointing at them; a blurred cat in the background on a sofa; natural indoor daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪts ˈbroʊkn̩ ðə ˈskɪn/"
       }
     },
     {
       "id": "06",
       "text": "Where's your soap?",
       "speaker": "访客",
-      "ipa": "/wɛrz jɚ soʊp/",
+      "ipa": "/wɛrz jɚ ˈsoʊp/",
       "image": "rednote/live-lep108/06.webp",
       "sourcePanels": [
         8
       ],
       "focus": "your soap",
       "analysis": {
-        "translation": "你家的肥皂在哪儿？",
+        "translation": "你家香皂在哪儿？",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'Where's your soap?' is the natural household question: washing a bite with soap is the first-aid step, and a guest asks for the soap's location with the possessive 'your' because it is the host's house. The contracted 'Where's' is the only form anyone says.",
+          "explanation": "Yes — a natural, slightly urgent way to ask for something in someone else's home.",
           "evidence": [
-            "Washing with soap is the universally taught first response to an animal bite.",
-            "The question is purely practical — she has already moved past arguing to treating the wound."
+            "\"Where's your ...?\" is the normal quick question for locating an item at a friend's place.",
+            "\"soap\" alone covers bar or liquid hand soap in American usage; \"hand soap\" is used to be specific."
           ]
         },
         "terms": [
           {
             "term": "soap",
-            "chinese": "肥皂",
+            "chinese": "肥皂；洗手液",
             "ipa": "/soʊp/",
-            "originalMeaning": "The washing bar or liquid by the sink. In bite first aid, soap plus running water is the first treatment, which is why locating it is her first practical question.",
+            "originalMeaning": "A cleaning substance, as a bar or liquid, used with water for washing; here the visitor wants to wash the bite at once. It is uncountable: \"some soap,\" \"a bar of soap.\"",
             "synonyms": [
               "hand soap",
-              "the soap dish"
+              "cleanser"
             ],
-            "antonyms": [
-              "shampoo",
-              "lotion"
-            ],
+            "antonyms": [],
             "examples": [
-              "Where's your soap?",
-              "Wash the bite with soap and water right away."
+              "We're out of dish soap again.",
+              "Wash your hands with soap and warm water for twenty seconds."
             ],
-            "historicalEvolution": "From Old English sāpe, originally a hair preparation; the word has meant the washing substance for over a thousand years."
+            "historicalEvolution": "From Old English sāpe, a Germanic word; its ultimate origin is uncertain."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wɛrz jɔr soʊp/",
-          "fastIpa": "/wɛrz jɚ soʊp/",
+          "slowIpa": "/ˈwɛrz jʊr ˈsoʊp/",
+          "fastIpa": "/wɛrz jɚ ˈsoʊp/",
           "carefulSpeakerGuide": "WHERE'S your SOAP?",
           "fastSpeechFeatures": [
-            "'Your' weakens to /jɚ/, leaving 'where's' and 'soap' as the beats."
+            "\"your\": weak form [jɚ].",
+            "\"Where's\": one syllable, [wɛrz]."
           ],
-          "intonationAndChunking": "WHERE'S your SOAP ↗? — a practical rising question, no drama in it.",
-          "keyDifference": "Fluent delivery lightens 'your' so the search target — soap — stands out."
+          "intonationAndChunking": "Where's your SOAP? ↘ — a wh-question with a falling tone; focus on \"soap.\"",
+          "keyDifference": "Careful speech says \"your\" as [jʊr]; fluent speech reduces it to [jɚ], so the line sounds like \"where-zyer SOAP.\""
         },
-        "naturalSpeechIpa": "/wɛrz jɚ soʊp/",
         "grammar": {
-          "structure": "A where-question with the contracted verb: 'Where's' (where is) + subject complement 'your soap'.",
+          "structure": "Wh-question: \"Where\" + contracted \"is\" + subject \"your soap.\"",
           "points": [
             {
-              "label": "Contracted 'Where's'",
-              "excerpt": "Where's your soap",
-              "explanation": "'Where is' contracts to 'Where's' before a noun phrase in all natural speech; the uncontracted form would sound like a grammar exercise."
+              "label": "Wh-question with contracted be",
+              "excerpt": "Where's",
+              "explanation": "\"Where's\" = where is; the verb comes before the subject \"your soap,\" as in all wh-questions with be."
+            },
+            {
+              "label": "Uncountable noun without an article",
+              "excerpt": "your soap",
+              "explanation": "\"Soap\" as a substance is uncountable, so it takes no \"a\"; the possessive \"your\" marks it as the host's."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman at a kitchen sink with her bitten hand under the tap, looking around for soap, medium shot, natural indoor light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a small apartment bathroom doorway: a woman holding her injured hand looks around the sink urgently while her friend points toward a soap dispenser on the counter; warm overhead light mixed with daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wɛrz jɚ ˈsoʊp/"
       }
     },
     {
       "id": "07",
       "text": "They're only two tiny marks.",
       "speaker": "猫主人",
-      "ipa": "/ðɛr ˈoʊnli tu ˈtaɪni mɑrks/",
+      "ipa": "/ðɚ ˈoʊnli tu ˈtaɪni ˈmɑrks/",
       "image": "rednote/live-lep108/07.webp",
       "sourcePanels": [
         9
       ],
       "focus": "tiny marks",
       "analysis": {
-        "translation": "不就两个小牙印吗。",
+        "translation": "就两个小印子而已。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the minimizer's sentence: 'only' plus 'tiny' shrinks the wound to insignificance. Americans arguing down an injury reach for exactly these two words.",
+          "status": "shared",
+          "explanation": "Yes — natural, though casual American speech would more often say \"It's just two tiny marks,\" with \"just\" for minimizing.",
           "evidence": [
-            "'Only two' counts the damage down; 'tiny' sizes it down — a double minimization.",
-            "The sentence answers visible evidence with a smaller description of the same evidence."
+            "\"only\" minimizes the wound as \"just\" does; in casual American speech \"just\" is more frequent.",
+            "\"tiny marks\" is a deliberately vague, downplaying description of puncture wounds.",
+            "\"They're\" agrees with \"marks\"; \"It's just two little marks,\" treating the bite as one thing, is equally common."
           ]
         },
         "terms": [
           {
-            "term": "tiny marks",
-            "chinese": "小小的印子",
-            "ipa": "/ˈtaɪni mɑrks/",
-            "originalMeaning": "Very small visible traces — here, the two puncture points from the cat's teeth. Calling them 'marks' rather than 'wounds' or 'bites' is itself a rhetorical downgrade.",
+            "term": "tiny",
+            "chinese": "很小的；一丁点儿的",
+            "ipa": "/ˈtaɪni/",
+            "originalMeaning": "Very small; here it shrinks the wound to make it sound harmless.",
             "synonyms": [
-              "two little marks",
-              "just two dots"
+              "little",
+              "minuscule",
+              "teeny"
             ],
             "antonyms": [
-              "deep wounds",
-              "serious bites"
+              "huge",
+              "enormous"
             ],
             "examples": [
-              "They're only two tiny marks.",
-              "The scratch left tiny marks on the door."
+              "Our first apartment had a tiny kitchen with no dishwasher.",
+              "There's a tiny scratch on the screen, but you can barely see it."
             ],
-            "historicalEvolution": "'Tiny' is a 16th-century word of uncertain origin, possibly from 'tine', a small prong; 'mark' in the trace sense is Old English mearc, a sign or impression."
+            "historicalEvolution": "Built on earlier tine or tyne 'small', of uncertain origin; tiny appears in the late 1500s."
+          },
+          {
+            "term": "mark",
+            "chinese": "印子；痕迹",
+            "ipa": "/mɑrk/",
+            "originalMeaning": "A small visible spot, line or dent on a surface or on the skin; here the two puncture spots left by the cat's teeth.",
+            "synonyms": [
+              "spot",
+              "puncture"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The new shoes left red marks on my heels.",
+              "Use a coaster so the glass doesn't leave a mark on the table."
+            ],
+            "historicalEvolution": "From Old English mearc 'boundary, sign'; the sense 'visible trace on a surface' developed in Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðɛr ˈoʊnli tu ˈtaɪni mɑrks/",
-          "fastIpa": "/ðɛr ˈoʊnli tu ˈtaɪni mɑrks/",
-          "carefulSpeakerGuide": "They're ONly two TINy MARKS.",
+          "slowIpa": "/ðɛr ˈoʊnli ˈtu ˈtaɪni ˈmɑrks/",
+          "fastIpa": "/ðɚ ˈoʊnli tu ˈtaɪni ˈmɑrks/",
+          "carefulSpeakerGuide": "They're ON-ly TWO TI-ny MARKS.",
           "fastSpeechFeatures": [
-            "The rhythm counts down: only, two, tiny — each word smaller than the last."
+            "\"They're\": weak form [ðɚ].",
+            "\"two tiny\": \"two\" loses its stress and runs into \"tiny.\""
           ],
-          "intonationAndChunking": "They're only two TINy marks ↘ — the fall tries to close the subject.",
-          "keyDifference": "Little reduces; the minimization is lexical, carried by 'only' and 'tiny'."
+          "intonationAndChunking": "They're ONly two TIny MARKS. ↘ — one thought group; stress on \"only\" and \"tiny\" carries the minimizing, focus on \"marks.\"",
+          "keyDifference": "Careful speech stresses every content word; fluent speech reduces \"They're\" to [ðɚ] and lets \"only\" and \"tiny\" carry the downplaying tone."
         },
-        "naturalSpeechIpa": "/ðɛr ˈoʊnli tu ˈtaɪni mɑrks/",
         "grammar": {
-          "structure": "A statement: 'They're' + noun phrase 'only two tiny marks' as complement, 'they' referring to the punctures.",
+          "structure": "Single clause: subject \"They\" + contracted copula \"'re\" + noun-phrase complement \"only two tiny marks.\"",
           "points": [
             {
-              "label": "Minimizing 'only' before a quantity",
+              "label": "Focusing adverb",
               "excerpt": "only two tiny marks",
-              "explanation": "'Only' before the number frames the count as surprisingly small; without it, 'two tiny marks' is neutral description, with it, an argument."
+              "explanation": "\"Only\" before the number limits the quantity — no more than two small marks — and signals that the speaker thinks it is not serious."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a cat owner leaning in and squinting dismissively at two small puncture marks on her guest's hand, living room, close medium shot, natural indoor light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 close-up in a living room: one woman leans in and points at two faint red dots on her friend's hand with a shrug, while the friend looks unconvinced; soft natural light from a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðɚ ˈoʊnli tu ˈtaɪni ˈmɑrks/"
       }
     },
     {
       "id": "08",
       "text": "Are you sure you're not overreacting?",
       "speaker": "猫主人",
-      "ipa": "/ɑr jə ʃʊr jɚ nɑt ˌoʊvɚriˈæktɪŋ/",
+      "ipa": "/ɚjə ˈʃʊr jɚ nɑɾ ˌoʊvɚriˈæktɪn/",
       "image": "rednote/live-lep108/08.webp",
       "sourcePanels": [
         10
       ],
       "focus": "overreacting",
       "analysis": {
-        "translation": "你是不是有点小题大做了？",
+        "translation": "你确定你不是小题大做吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Are you sure you're not overreacting?' is the standard American challenge to someone's alarm, softened into a question. It asks the worried person to audit her own response — a move that often backfires, as it does here.",
+          "status": "shared",
+          "explanation": "Yes — natural everyday English; it is a common, politely phrased way of suggesting someone is making too much of something.",
           "evidence": [
-            "The double frame — 'are you sure' plus the negative 'not overreacting' — lets the speaker deny accusing directly.",
-            "'Overreacting' is the key judgment word in American arguments about proportion."
+            "\"overreacting\" is the everyday word for a response bigger than the situation deserves.",
+            "\"Are you sure you're not ...?\" softens an accusation into a question, a common hedge in American speech.",
+            "The progressive \"you're not overreacting\" targets what the person is doing right now."
           ]
         },
         "terms": [
           {
-            "term": "overreacting",
-            "chinese": "反应过度、小题大做",
-            "ipa": "/ˌoʊvɚriˈæktɪŋ/",
-            "originalMeaning": "Responding more strongly than the situation warrants. As an accusation it claims the problem is the person's response, not the event — which is why it so often escalates the very argument it tries to end.",
+            "term": "overreact",
+            "chinese": "反应过度；小题大做",
+            "ipa": "/ˌoʊvɚriˈækt/",
+            "originalMeaning": "To respond more strongly or emotionally than a situation calls for; here the owner suggests the visitor is making a fuss over a small bite.",
             "synonyms": [
-              "making too much of it",
-              "overdoing it",
-              "being dramatic"
+              "make a big deal out of it",
+              "blow it out of proportion"
             ],
             "antonyms": [
-              "taking it seriously",
-              "responding appropriately"
+              "underreact",
+              "shrug it off"
             ],
             "examples": [
-              "Are you sure you're not overreacting?",
-              "He accused me of overreacting about the bite."
+              "I might have overreacted when the waiter got my order wrong.",
+              "Don't overreact — it's just a small dent in the bumper."
             ],
-            "historicalEvolution": "A 20th-century compound: 'over-' (excessively) plus 'react', from Latin reagere; the psychological flavor — judging a response as excessive — is distinctly modern."
+            "historicalEvolution": "Formed from over- + react; it appears in the mid-20th century, along with the noun overreaction."
+          },
+          {
+            "term": "Are you sure ...?",
+            "chinese": "你确定……吗？",
+            "ipa": "/ɑr ju ˈʃʊr/",
+            "originalMeaning": "A question asking someone to double-check a belief or decision; often a polite way of challenging it, as here.",
+            "synonyms": [
+              "Are you certain ...?",
+              "Do you really think ...?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Are you sure you locked the front door?",
+              "Are you sure you want to drive in this snow?"
+            ],
+            "historicalEvolution": "\"Sure\" came into English from Old French sur, from Latin securus 'free from care'."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɑr ju ʃʊr jɔr nɑt ˌoʊvɚriˈæktɪŋ/",
-          "fastIpa": "/ɑr jə ʃʊr jɚ nɑt ˌoʊvɚriˈæktɪŋ/",
-          "carefulSpeakerGuide": "Are you SURE / you're not overREACTing?",
+          "slowIpa": "/ɑr ju ˈʃʊr jʊr ˈnɑt ˌoʊvɚriˈæktɪŋ/",
+          "fastIpa": "/ɚjə ˈʃʊr jɚ nɑɾ ˌoʊvɚriˈæktɪn/",
+          "carefulSpeakerGuide": "Are you SURE / you're NOT o-ver-re-ACT-ing?",
           "fastSpeechFeatures": [
-            "'You' and 'your' weaken in the run-up; 'sure' and 'overreacting' carry the challenge."
+            "\"Are you\": collapses to [ɚjə].",
+            "\"you're\": weak form [jɚ].",
+            "\"not overreacting\": the /t/ of \"not\" flaps before the vowel, [nɑɾ‿oʊvɚ].",
+            "\"overreacting\": casual -ing as [ɪn]."
           ],
-          "intonationAndChunking": "Are you SURE you're not overREACTing ↗? — the rise keeps it deniable as 'just a question'.",
-          "keyDifference": "Fluent delivery compresses the double 'you're' frame so the judgment word 'overreacting' lands last and hardest."
+          "intonationAndChunking": "Are you SURE ↗ / you're not overreACTing? ↗ — a yes/no question rising at the end; focus on \"overreacting.\"",
+          "keyDifference": "Careful speech says \"Are you\" and \"not\" in full; fluent speech compresses them to [ɚjə] and [nɑɾ], so the line becomes two quick beats leading to \"overreacting.\""
         },
-        "naturalSpeechIpa": "/ɑr jə ʃʊr jɚ nɑt ˌoʊvɚriˈæktɪŋ/",
         "grammar": {
-          "structure": "A yes/no question embedding a second clause: 'Are you sure' + content clause 'you're not overreacting'.",
+          "structure": "Yes/no question \"Are you sure\" + content clause with no \"that\": \"you're not overreacting.\"",
           "points": [
             {
-              "label": "Negative inside the embedded clause",
-              "excerpt": "sure you're not overreacting",
-              "explanation": "The negation sits inside the embedded clause, so the question literally asks her to confirm a negative — a construction that presupposes the overreaction and invites denial, the classic loaded-question shape."
+              "label": "Adjective + content clause (zero that)",
+              "excerpt": "Are you sure you're not overreacting?",
+              "explanation": "\"Sure\" takes a clause as its complement; \"that\" is normally dropped in speech, so \"you're not overreacting\" follows directly."
+            },
+            {
+              "label": "Present progressive",
+              "excerpt": "you're not overreacting",
+              "explanation": "The progressive describes the visitor's behavior happening right now; the simple present \"you don't overreact\" would describe a general habit instead."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a cat owner tilting her head with a skeptical 'are you serious' expression toward her worried guest in a living room, medium shot, natural indoor light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot in an apartment kitchen: a woman with crossed arms and raised eyebrows looks skeptically at her friend, who is holding her bitten hand under the faucet; a cat watches from the counter edge; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɚjə ˈʃʊr jɚ nɑɾ ˌoʊvɚriˈæktɪn/"
       }
     },
     {
       "id": "09",
       "text": "They look small, but cat bites can go deeper than they look.",
       "speaker": "访客",
-      "ipa": "/ðeɪ lʊk smɔl, bət kæt baɪts kən ɡoʊ ˈdipɚ ðən ðeɪ lʊk/",
+      "ipa": "/ðeɪ lʊk ˈsmɔl bət ˈkæʔ ˈbaɪts kən ɡoʊ ˈdipɚ ðən ðeɪ ˈlʊk/",
       "image": "rednote/live-lep108/09.webp",
       "sourcePanels": [
         11,
@@ -544,233 +595,270 @@
       ],
       "focus": "cat bites",
       "analysis": {
-        "translation": "看着是小伤口，但猫咬的伤可能比看起来深得多。",
+        "translation": "看着是小，但猫咬的伤口往往比看起来要深。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is the medically correct rebuttal, phrased in plain American terms. The parallel structure — 'look small' against 'go deeper than they look' — makes the point memorable: appearance is the wrong measure for cat bites.",
+          "status": "shared",
+          "explanation": "Yes — natural, clear spoken English; the repeated \"look\" makes the contrast between appearance and reality easy to follow.",
           "evidence": [
-            "Vets and urgent-care guidance warn in almost these words: cat teeth drive bacteria deep through small holes.",
-            "Conceding the first half ('They look small') before the 'but' makes the correction harder to dismiss."
+            "\"go deeper\" for the depth of a wound is natural and simpler than \"penetrate deeper.\"",
+            "Repeating \"look\" — \"They look small ... than they look\" — is normal in speech and sharpens the contrast.",
+            "\"can\" states a general possibility, the right modal for a medical fact."
           ]
         },
         "terms": [
           {
-            "term": "cat bites",
+            "term": "cat bite",
             "chinese": "猫咬伤",
-            "ipa": "/kæt baɪts/",
-            "originalMeaning": "Bites inflicted by a cat — narrow, deep punctures from needle-like teeth. As a category in medical advice, cat bites are treated more seriously than dog bites of similar size because of infection risk.",
+            "ipa": "/ˈkæt ˌbaɪt/",
+            "originalMeaning": "A wound made by a cat's teeth; cat bites are known for narrow, deep punctures that easily become infected, which is the speaker's point.",
             "synonyms": [
-              "cat-bite wounds",
-              "animal bites"
+              "cat-bite wound",
+              "puncture wound"
             ],
-            "antonyms": [
-              "cat scratches",
-              "play nips"
-            ],
+            "antonyms": [],
             "examples": [
-              "They look small, but cat bites can go deeper than they look.",
-              "Cat bites on the hand often need antibiotics."
+              "The urgent care doctor said cat bites on the hand often need antibiotics.",
+              "She ended up with a nasty infection from a cat bite."
             ],
-            "historicalEvolution": "'Bite' as a noun for the wound itself is as old as the verb (Old English bītan); the medical category 'cat bite' is modern clinical shorthand."
+            "historicalEvolution": "A simple compound of cat and bite, both from Old English."
           },
           {
-            "term": "go deeper than they look",
-            "chinese": "比看起来要深",
-            "ipa": "/ɡoʊ ˈdipɚ ðən ðeɪ lʊk/",
-            "originalMeaning": "To extend further down than the surface suggests. The comparison sets visible size against hidden depth — the sentence's whole argument in one phrase.",
+            "term": "go deep",
+            "chinese": "（伤口等）深入；伤得深",
+            "ipa": "/ɡoʊ ˈdip/",
+            "originalMeaning": "To extend far down or inward; with a wound, to reach far beneath the surface. Here it says cat teeth can puncture deeply. Figuratively, a problem can \"go deeper\" than it seems.",
             "synonyms": [
-              "run deeper than they appear",
-              "are worse than they look"
+              "run deep",
+              "penetrate deeply"
             ],
             "antonyms": [
-              "are only skin-deep",
-              "look worse than they are"
+              "stay on the surface"
             ],
             "examples": [
-              "The cracks go deeper than they look.",
-              "Cat bites can go deeper than they look — that's the danger."
+              "The roots of this oak go deep, so it survived the drought.",
+              "The splinter went deeper than I thought, so I had to see a nurse."
             ],
-            "historicalEvolution": "'Deep' is Old English dēop; the comparative frame 'deeper than they look' — measurement against appearance — is a standard English way to warn about hidden extent."
+            "historicalEvolution": "Both words are Old English; the figurative use for problems or feelings is long established."
+          },
+          {
+            "term": "... than it looks",
+            "chinese": "比看起来更……",
+            "ipa": "/ðən ɪt ˈlʊks/",
+            "originalMeaning": "A comparative frame contrasting reality with appearance: something is more X than it appears; here cat bites are deeper than they seem.",
+            "synonyms": [
+              "than it seems",
+              "than it appears"
+            ],
+            "antonyms": [],
+            "examples": [
+              "This hike is a lot harder than it looks.",
+              "The couch is heavier than it looks, so grab the other end."
+            ],
+            "historicalEvolution": "A standard English comparative construction; \"look\" as a linking verb meaning 'appear' dates from Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðeɪ lʊk smɔl, bət kæt baɪts kən ɡoʊ ˈdipɚ ðən ðeɪ lʊk/",
-          "fastIpa": "/ðeɪ lʊk smɔl, bət kæt baɪts kən ɡoʊ ˈdipɚ ðən ðeɪ lʊk/",
-          "carefulSpeakerGuide": "They LOOK SMALL, / but CAT BITES can go DEEPER than they LOOK.",
+          "slowIpa": "/ðeɪ ˈlʊk ˈsmɔl bʌt ˈkæt ˈbaɪts kæn ˈɡoʊ ˈdipɚ ðæn ðeɪ ˈlʊk/",
+          "fastIpa": "/ðeɪ lʊk ˈsmɔl bət ˈkæʔ ˈbaɪts kən ɡoʊ ˈdipɚ ðən ðeɪ ˈlʊk/",
+          "carefulSpeakerGuide": "They look SMALL, / but CAT BITES can go DEEP-er / than they LOOK.",
           "fastSpeechFeatures": [
-            "'But' is light; the contrast is carried by repeating 'look' in both halves."
+            "\"but\", \"can\", \"than\": weak forms [bət], [kən], [ðən].",
+            "\"cat bites\": the /t/ of \"cat\" becomes a glottal stop before /b/, [kæʔ ˈbaɪts].",
+            "\"deeper\": rhotic ending [ˈdipɚ]."
           ],
-          "intonationAndChunking": "They look SMALL ↗, / but cat bites can go DEEPER than they look ↘ — concession rises, correction falls.",
-          "keyDifference": "Careful and fluent forms are close; the rhetoric lives in the parallel wording."
+          "intonationAndChunking": "They look SMALL, ↗ / but CAT bites can go DEEPer ↘ / than they LOOK. ↘ — three thought groups; the main focus is \"deeper,\" set against \"small.\"",
+          "keyDifference": "Careful speech gives \"but,\" \"can\" and \"than\" full vowels; fluent speech weakens all three and glottalizes the /t/ in \"cat,\" so the stresses on \"small,\" \"deeper\" and \"look\" stand out."
         },
-        "naturalSpeechIpa": "/ðeɪ lʊk smɔl, bət kæt baɪts kən ɡoʊ ˈdipɚ ðən ðeɪ lʊk/",
         "grammar": {
-          "structure": "Two coordinated clauses in contrast: 'They look small' + 'but cat bites can go deeper than they look', the second containing a comparative clause 'than they look'.",
+          "structure": "Two clauses joined by \"but\": \"They look small\" + \"cat bites can go deeper,\" with the comparative clause \"than they look\" attached to \"deeper.\"",
           "points": [
+            {
+              "label": "Linking verb + adjective",
+              "excerpt": "They look small",
+              "explanation": "\"Look\" here means 'appear' and takes an adjective (\"small\"), not an adverb; \"They look smally\" is impossible."
+            },
+            {
+              "label": "Modal of possibility",
+              "excerpt": "can go deeper",
+              "explanation": "\"Can\" expresses what is generally possible for cat bites, not what definitely happened; \"may\" would sound more tentative, \"do\" too absolute."
+            },
             {
               "label": "Comparative clause with ellipsis",
               "excerpt": "deeper than they look",
-              "explanation": "The full form is 'deeper than they look (deep)'; English drops the repeated adjective, leaving the comparison to be measured against appearance — the ellipsis is what makes the sentence quotable."
-            },
-            {
-              "label": "Generic present in the second clause",
-              "excerpt": "cat bites can go deeper",
-              "explanation": "The simple present states a general truth about the category 'cat bites', shifting the argument from this wound to all such wounds — a stronger ground."
+              "explanation": "\"Than they look\" is short for \"than they look [deep]\"; English drops the repeated adjective after \"than.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman pointing at the two small puncture marks on her hand while explaining earnestly to her friend in a living room, instructive mood, medium shot, natural indoor light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium close-up in a home kitchen: a serious young woman explains something to her friend while holding up her hand with two small puncture marks, her friend listening with a doubtful expression; a cat rests in the blurred background; soft natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðeɪ lʊk ˈsmɔl bət ˈkæʔ ˈbaɪts kən ɡoʊ ˈdipɚ ðən ðeɪ ˈlʊk/"
       }
     },
     {
       "id": "10",
       "text": "But she never goes outside.",
       "speaker": "猫主人",
-      "ipa": "/bət ʃi ˈnɛvɚ ɡoʊz aʊtˈsaɪd/",
+      "ipa": "/bəʔ ʃi ˈnɛvɚ ɡoʊz aʊʔˈsaɪd/",
       "image": "rednote/live-lep108/10.webp",
       "sourcePanels": [
         14
       ],
       "focus": "never goes outside",
       "analysis": {
-        "translation": "可它从来不出门。",
+        "translation": "可它从来都不出门啊。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the owner's last factual shield: 'never goes outside' restates the indoor-cat defense as a lifetime claim. The absolute 'never' is doing all the work, and absolutes invite the rebuttal that follows.",
+          "status": "shared",
+          "explanation": "Yes — natural everyday English for pushing back on what someone just said.",
           "evidence": [
-            "'But' opening the turn signals a counter-argument is coming.",
-            "The claim is about exposure: no outside, therefore no germs — the logic the next lines dismantle."
+            "\"goes outside\" is the normal phrase for leaving the house, for pets and people.",
+            "Opening with \"But\" to object to the previous speaker is completely natural in conversation."
           ]
         },
         "terms": [
           {
-            "term": "never goes outside",
-            "chinese": "从来不出门",
-            "ipa": "/ˈnɛvɚ ɡoʊz aʊtˈsaɪd/",
-            "originalMeaning": "Has zero history of leaving the home. As a defense it treats the outdoors as the only source of contamination — the assumption the guest's bacteria point is about to correct.",
+            "term": "go outside",
+            "chinese": "出门；到外面去",
+            "ipa": "/ɡoʊ ˌaʊtˈsaɪd/",
+            "originalMeaning": "To leave a building and go outdoors; here it means the cat never leaves the apartment.",
             "synonyms": [
-              "stays inside all the time",
-              "never leaves the house"
+              "go out",
+              "go outdoors"
             ],
             "antonyms": [
-              "goes out every day",
-              "roams the neighborhood"
+              "stay inside",
+              "stay in"
             ],
             "examples": [
-              "But she never goes outside.",
-              "Indoor cats never go outside, yet they still need vaccines."
+              "The kids haven't gone outside all day because of the rain.",
+              "Let's go outside and get some fresh air."
             ],
-            "historicalEvolution": "'Outside' is Old English ūtside, the outer side; 'never' plus the simple present is English's standard way to state a lifelong habit of zero."
+            "historicalEvolution": "\"Outside\" is a compound of out + side; its adverb use ('out of doors') is recorded from the early modern period."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/bət ʃi ˈnɛvɚ ɡoʊz aʊtˈsaɪd/",
-          "fastIpa": "/bət ʃi ˈnɛvɚ ɡoʊz aʊtˈsaɪd/",
-          "carefulSpeakerGuide": "But she NEVer goes outSIDE.",
+          "slowIpa": "/bʌt ʃi ˈnɛvɚ ˈɡoʊz ˌaʊtˈsaɪd/",
+          "fastIpa": "/bəʔ ʃi ˈnɛvɚ ɡoʊz aʊʔˈsaɪd/",
+          "carefulSpeakerGuide": "But she NEV-er goes out-SIDE.",
           "fastSpeechFeatures": [
-            "The two beats — never, outside — are the claim's pillars."
+            "\"But she\": the /t/ becomes a glottal stop, [bəʔ ʃi].",
+            "\"outside\": the /t/ is usually a glottal stop before /s/, [aʊʔˈsaɪd]."
           ],
-          "intonationAndChunking": "But she NEVer goes outSIDE ↘ — an absolute stated absolutely.",
-          "keyDifference": "Little reduces; absolutes are delivered at full weight."
+          "intonationAndChunking": "But she NEVer goes outSIDE. ↘ — one thought group; the focus is \"never,\" the word that carries the objection.",
+          "keyDifference": "Careful speech releases the /t/ in \"But\" and \"outside\"; fluent speech replaces both with glottal stops and puts the strongest stress on \"never.\""
         },
-        "naturalSpeechIpa": "/bət ʃi ˈnɛvɚ ɡoʊz aʊtˈsaɪd/",
         "grammar": {
-          "structure": "A negative statement: subject 'She' + 'never' + verb phrase 'goes outside', with sentence-initial 'But' linking to the previous argument.",
+          "structure": "Single clause introduced by the conjunction \"But\": subject \"she\" + frequency adverb \"never\" + verb \"goes\" + adverb \"outside.\"",
           "points": [
             {
-              "label": "'Never' with the simple present",
-              "excerpt": "she never goes outside",
-              "explanation": "The simple present plus 'never' describes a permanent pattern, not a single occasion — the strongest form of the defense, and therefore the easiest to attack with a single counterexample."
+              "label": "Present simple with a frequency adverb",
+              "excerpt": "never goes outside",
+              "explanation": "The present simple with \"never\" states a permanent habit; the adverb sits before the main verb, and the verb keeps its third-person -s (\"goes\")."
+            },
+            {
+              "label": "Sentence-initial conjunction",
+              "excerpt": "But she",
+              "explanation": "Starting a turn with \"But\" marks an objection to what the other person just said; this is standard in speech."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a cat owner pointing at her cat lounging inside a bright apartment, insisting it never leaves home, medium shot, natural indoor light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a sunlit apartment: a cat sits behind a closed window looking out at the street, while its owner in the foreground gestures toward it as she talks to a friend holding a bandaged hand; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/bəʔ ʃi ˈnɛvɚ ɡoʊz aʊʔˈsaɪd/"
       }
     },
     {
       "id": "11",
       "text": "Where would she pick anything up?",
       "speaker": "猫主人",
-      "ipa": "/wɛr wʊd ʃi pɪk ˈɛniˌθɪŋ ʌp/",
+      "ipa": "/wɛr wəd ʃi ˈpɪk ɛniθɪŋ ˈʌp/",
       "image": "rednote/live-lep108/11.webp",
       "sourcePanels": [
         15
       ],
       "focus": "pick anything up",
       "analysis": {
-        "translation": "它能在哪儿感染上什么病菌啊？",
+        "translation": "它上哪儿能沾上什么东西啊？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'pick up' in its infection sense is standard American usage: you 'pick up' germs, a virus, an infection from somewhere. The rhetorical question demands a source and expects the answer 'nowhere'.",
+          "status": "shared",
+          "explanation": "Yes — natural everyday English; \"pick up\" for catching germs is standard, and \"would\" makes it a rhetorical question.",
           "evidence": [
-            "The question's confidence rests on the indoor premise the guest is about to break.",
-            "'Would' makes it hypothetical — name any possible place, if you can."
+            "\"pick (something) up\" for catching germs or an illness is everyday American usage.",
+            "\"would\" turns the question rhetorical, meaning 'there's nowhere she could have.'",
+            "\"anything\" instead of \"something\" fits a question that expects the answer 'nothing.'"
           ]
         },
         "terms": [
           {
             "term": "pick up",
-            "chinese": "（在此语境）感染上、沾染上",
-            "ipa": "/pɪk ʌp/",
-            "originalMeaning": "Among its many senses, 'pick up' means to catch or acquire something undesirable — germs, a virus, an infection — from the environment. Context decides: here the recap card glosses it exactly this way.",
+            "chinese": "染上；沾上",
+            "ipa": "/ˌpɪk ˈʌp/",
+            "originalMeaning": "To get or acquire something casually or without trying — a habit, an accent, or germs and illnesses; here it means catch germs from the outside world.",
             "synonyms": [
               "catch",
-              "contract",
-              "come into contact with"
+              "contract"
             ],
             "antonyms": [
-              "avoid",
-              "stay clear of"
+              "get rid of"
             ],
             "examples": [
-              "Where would she pick anything up?",
-              "Kids pick up every cold at school."
+              "I think I picked up a cold on the flight home.",
+              "She picked up some Spanish while living in Texas."
             ],
-            "historicalEvolution": "The phrasal verb 'pick up' (lift and take) radiated outward in the 19th–20th centuries: acquire a skill, catch a disease, collect a passenger — the infection sense treats germs as things gathered along the way."
+            "historicalEvolution": "Pick + up has developed many senses; the sense 'acquire casually' is long established in English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wɛr wʊd ʃi pɪk ˈɛniˌθɪŋ ʌp/",
-          "fastIpa": "/wɛr wʊd ʃi pɪk ˈɛniˌθɪŋ ʌp/",
-          "carefulSpeakerGuide": "WHERE would she pick ANYthing UP?",
+          "slowIpa": "/ˈwɛr wʊd ʃi ˈpɪk ˈɛniˌθɪŋ ˈʌp/",
+          "fastIpa": "/wɛr wəd ʃi ˈpɪk ɛniθɪŋ ˈʌp/",
+          "carefulSpeakerGuide": "WHERE would she PICK an-y-thing UP?",
           "fastSpeechFeatures": [
-            "'Anything' takes a beat because it is the challenged item: name one thing."
+            "\"would\": weak form [wəd].",
+            "\"anything up\": linked, [ɛniθɪŋ‿ʌp], with the /ŋ/ running into the vowel."
           ],
-          "intonationAndChunking": "WHERE would she pick ANYthing up ↗? — a rhetorical rise that expects silence.",
-          "keyDifference": "Careful and fluent delivery are alike; the rhetoric is in the structure, not the speed."
+          "intonationAndChunking": "WHERE would she pick anything UP? ↘ — a falling wh-question; strong stress on \"Where\" shows disbelief, and the phrasal verb ends on stressed \"up.\"",
+          "keyDifference": "Careful speech gives \"would\" a full vowel; fluent speech reduces it and links \"anything up\" so the stress falls clearly on \"Where\" and \"up.\""
         },
-        "naturalSpeechIpa": "/wɛr wʊd ʃi pɪk ˈɛniˌθɪŋ ʌp/",
         "grammar": {
-          "structure": "A rhetorical wh-question: 'Where would she pick anything up', with the indefinite 'anything' licensed by the question form.",
+          "structure": "Wh-question: \"Where\" + modal \"would\" + subject \"she\" + phrasal verb \"pick ... up\" split by its object \"anything.\"",
           "points": [
             {
-              "label": "'Anything' in questions",
+              "label": "Rhetorical question with would",
+              "excerpt": "Where would she",
+              "explanation": "\"Would\" asks about an imagined possibility, which makes the question rhetorical: the owner implies there is no such place."
+            },
+            {
+              "label": "Separable phrasal verb + object",
               "excerpt": "pick anything up",
-              "explanation": "Questions and negatives take 'anything' where statements take 'something': 'Where would she pick anything up?' challenges the listener to name even one item — the polarity is the rhetoric."
+              "explanation": "The object can go between \"pick\" and \"up\"; with a short pronoun-like object such as \"anything,\" this split order is the most natural."
+            },
+            {
+              "label": "Non-assertive any",
+              "excerpt": "anything",
+              "explanation": "\"Anything\" is used in questions that expect a negative answer; \"something\" would suggest the speaker thinks there was something to catch."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a cat owner spreading her hands in a rhetorical 'from where?' gesture in her living room, cat visible in the background, medium shot, natural indoor light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a cozy living room: a woman holds up her open palms in a skeptical shrug next to her sleek indoor cat lounging on a clean cushion, while her friend looks back unconvinced; soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wɛr wəd ʃi ˈpɪk ɛniθɪŋ ˈʌp/"
       }
     },
     {
       "id": "12",
       "text": "Indoor cats still have bacteria in their mouths.",
       "speaker": "访客",
-      "ipa": "/ˈɪndɔr kæts stɪl hæv bækˈtɪriə ɪn ðɛr maʊðz/",
+      "ipa": "/ˈɪndɔr ˈkæts stɪl hæv bækˈtɪriə ɪn ðɚ ˈmaʊðz/",
       "image": "rednote/live-lep108/12.webp",
       "sourcePanels": [
         16
       ],
       "focus": "bacteria",
       "analysis": {
-        "translation": "室内猫嘴里也有细菌啊。",
+        "translation": "室内猫嘴里照样有细菌。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the decisive fact, stated in flat textbook American: subject, 'still', and the bacteria. 'Still' concedes the indoor point and overrides it in one word — the same argumentative move as 'They look small, but...'.",
+          "status": "shared",
+          "explanation": "Yes — natural and precise everyday English.",
           "evidence": [
-            "The sentence is marked as a teaching line in the video (a 'Tips' moment), and it is medically accurate.",
-            "'In their mouths' locates the danger precisely where a bite delivers it."
+            "\"still\" here means 'even so, despite being indoors,' a natural concessive use.",
+            "\"bacteria\" is plural (singular \"bacterium\"), so \"have bacteria\" with no article is correct.",
+            "\"in their mouths\": English uses plural \"mouths\" with a plural subject."
           ]
         },
         "terms": [
@@ -778,121 +866,164 @@
             "term": "bacteria",
             "chinese": "细菌",
             "ipa": "/bækˈtɪriə/",
-            "originalMeaning": "Microscopic single-celled organisms; some in a cat's mouth (such as Pasteurella) commonly infect bite wounds. The word is grammatically plural — one is a 'bacterium' — though everyday speech often treats it loosely.",
+            "originalMeaning": "Microscopic single-celled organisms, some harmless and some that cause infection; here the germs in a cat's mouth that can infect a bite. It is plural; the singular is bacterium.",
             "synonyms": [
               "germs",
               "microbes"
             ],
-            "antonyms": [
-              "antibodies",
-              "saliva itself"
-            ],
+            "antonyms": [],
             "examples": [
-              "Indoor cats still have bacteria in their mouths.",
-              "Washing the wound washes away most bacteria."
+              "Washing the cutting board gets rid of bacteria from raw chicken.",
+              "Some bacteria in your gut actually help with digestion."
             ],
-            "historicalEvolution": "From Greek baktērion, 'little staff', named for the rod shape of the first ones seen under microscopes; the word entered scientific English in the 1880s and everyday English with germ theory."
+            "historicalEvolution": "Plural of New Latin bacterium, from Greek baktērion 'little staff', named for the rod shape of the first ones studied; in English from the mid-1800s."
+          },
+          {
+            "term": "still",
+            "chinese": "仍然；照样",
+            "ipa": "/stɪl/",
+            "originalMeaning": "Even so; in spite of what was just said; here it means indoor cats have bacteria despite never going out.",
+            "synonyms": [
+              "even so",
+              "nonetheless"
+            ],
+            "antonyms": [],
+            "examples": [
+              "It's an old car, but it still runs great.",
+              "I know it's late, but I still want to finish this episode."
+            ],
+            "historicalEvolution": "From Old English stille 'motionless, quiet'; the senses 'even now' and then 'even so' developed later, by early modern English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈɪndɔr kæts stɪl hæv bækˈtɪriə ɪn ðɛr maʊðz/",
-          "fastIpa": "/ˈɪndɔr kæts stɪl hæv bækˈtɪriə ɪn ðɛr maʊðz/",
-          "carefulSpeakerGuide": "INdoor cats STILL have bacTERia / in their MOUTHS.",
+          "slowIpa": "/ˈɪnˌdɔr ˈkæts ˈstɪl ˈhæv bækˈtɪriə ɪn ðɛr ˈmaʊðz/",
+          "fastIpa": "/ˈɪndɔr ˈkæts stɪl hæv bækˈtɪriə ɪn ðɚ ˈmaʊðz/",
+          "carefulSpeakerGuide": "IN-door CATS / STILL have bac-TE-ri-a / in their MOUTHS.",
           "fastSpeechFeatures": [
-            "'Still' and 'bacteria' are the beats; the sentence is paced like a fact being read out."
+            "\"their\": weak form [ðɚ].",
+            "\"mouths\": many Americans voice the th and s, [maʊðz]; [maʊθs] is also heard.",
+            "\"bacteria\": stress on the second syllable, [bækˈtɪriə]."
           ],
-          "intonationAndChunking": "Indoor cats STILL have bacteria in their MOUTHS ↘ — the override lands on 'still'.",
-          "keyDifference": "Little reduces; factual lines are delivered whole."
+          "intonationAndChunking": "INdoor cats ↗ / STILL have bacTERia in their mouths. ↘ — two thought groups; the focus is \"still,\" which answers the owner's objection, with secondary stress on \"bacteria.\"",
+          "keyDifference": "Careful speech gives \"still\" and \"have\" equal weight; fluent speech keeps the stress on \"still\" and \"bacteria\" and weakens \"have\" and \"their.\""
         },
-        "naturalSpeechIpa": "/ˈɪndɔr kæts stɪl hæv bækˈtɪriə ɪn ðɛr maʊðz/",
         "grammar": {
-          "structure": "A generic present-tense statement: plural subject 'Indoor cats' + adverb 'still' + verb 'have' + object 'bacteria' + locative phrase 'in their mouths'.",
+          "structure": "Single clause: subject \"Indoor cats\" + concessive adverb \"still\" + verb \"have\" + object \"bacteria\" + place phrase \"in their mouths.\"",
           "points": [
             {
-              "label": "Concessive 'still'",
+              "label": "Present simple for a general truth",
               "excerpt": "Indoor cats still have bacteria",
-              "explanation": "'Still' here means 'nevertheless, despite what was just said' — it accepts the indoor premise and asserts the fact anyway, the whole rebuttal in one adverb."
+              "explanation": "The bare plural subject \"Indoor cats\" refers to the whole category, and the present simple states a general fact about it."
             },
             {
-              "label": "Generic plural subject",
-              "excerpt": "Indoor cats",
-              "explanation": "The bare plural states a truth about the entire class, not just this cat — the same category logic the owner used, now turned against her."
+              "label": "Distributive plural",
+              "excerpt": "in their mouths",
+              "explanation": "With a plural subject, English normally makes the possessed noun plural too (\"their mouths\"), since each cat has its own mouth."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman calmly explaining a fact while gesturing toward a house cat's mouth, her friend listening in a living room, medium shot, natural indoor light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 close-up in a bright apartment: a calm cat yawns widely on a sofa, showing its sharp teeth, while in the soft-focus background a woman holds her hand and speaks earnestly to her friend; natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɪndɔr ˈkæts stɪl hæv bækˈtɪriə ɪn ðɚ ˈmaʊðz/"
       }
     },
     {
       "id": "13",
       "text": "I'm worried about the bite getting infected.",
       "speaker": "访客",
-      "ipa": "/aɪm ˈwɜrid əˈbaʊ ðə baɪt ˈɡɛɾɪŋ ɪnˈfɛktɪd/",
+      "ipa": "/aɪm ˈwɚid əˌbaʊʔ ðə ˈbaɪʔ ˈɡɛɾɪn ɪnˈfɛktɪd/",
       "image": "rednote/live-lep108/13.webp",
       "sourcePanels": [
         17
       ],
       "focus": "getting infected",
       "analysis": {
-        "translation": "我担心伤口会感染。",
+        "translation": "我怕这个伤口会感染。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'the bite getting infected' is the natural American way to voice the fear: the wound, the process, the risk. 'Getting infected' names a change of state that can still be prevented, which is why it motivates the phone call.",
+          "status": "shared",
+          "explanation": "Yes — natural everyday English; \"get infected\" is the standard phrase for a wound turning bad.",
           "evidence": [
-            "Infection, not the bite itself, is the stated worry — a medically literate framing.",
-            "'I'm worried about...' is the standard preface for a concern you intend to act on."
+            "\"worried about + noun + -ing\" is the normal spoken pattern; formal writing might use \"the bite's becoming infected.\"",
+            "\"get infected\" is the everyday phrase; \"become infected\" is more clinical."
           ]
         },
         "terms": [
           {
-            "term": "getting infected",
-            "chinese": "（伤口）感染起来",
-            "ipa": "/ˈɡɛtɪŋ ɪnˈfɛktɪd/",
-            "originalMeaning": "Becoming colonized by bacteria and inflamed. 'Get' marks the change of state: the wound is clean now and may become infected later — the window in which advice and antibiotics work.",
+            "term": "get infected",
+            "chinese": "感染；发炎",
+            "ipa": "/ɡɛt ɪnˈfɛktɪd/",
+            "originalMeaning": "Of a wound or part of the body: to be invaded by germs, causing redness, swelling, pain or pus; here the visitor fears the bite will turn bad.",
             "synonyms": [
-              "becoming infected",
-              "getting an infection"
+              "become infected",
+              "fester"
             ],
             "antonyms": [
-              "healing cleanly",
-              "closing up"
+              "heal cleanly"
             ],
             "examples": [
-              "I'm worried about the bite getting infected.",
-              "Keep the cut clean so it doesn't get infected."
+              "Keep the cut covered so it doesn't get infected.",
+              "My ear piercing got infected, so I had to take the earring out."
             ],
-            "historicalEvolution": "'Infect' is from Latin inficere, 'to dip in, taint'; the 'get + adjective/participle' change-of-state pattern is a Germanic workhorse of modern English."
+            "historicalEvolution": "\"Infect\" comes from Latin inficere 'to dip in, stain, taint' and appears in English in late Middle English; the get-passive \"get infected\" is the informal modern pattern."
+          },
+          {
+            "term": "be worried about",
+            "chinese": "担心",
+            "ipa": "/bi ˈwɚid əˈbaʊt/",
+            "originalMeaning": "To feel anxious about something that might happen; here the visitor is anxious about infection.",
+            "synonyms": [
+              "be concerned about",
+              "be anxious about"
+            ],
+            "antonyms": [
+              "be unconcerned about"
+            ],
+            "examples": [
+              "I'm a little worried about the weather for Saturday's game.",
+              "Her parents were worried about her driving home so late."
+            ],
+            "historicalEvolution": "\"Worry\" goes back to Old English wyrgan 'to strangle'; the sense 'feel anxious' developed in the 1800s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm ˈwɜrid əˈbaʊt ðə baɪt ˈɡɛtɪŋ ɪnˈfɛktɪd/",
-          "fastIpa": "/aɪm ˈwɜrid əˈbaʊ ðə baɪt ˈɡɛɾɪŋ ɪnˈfɛktɪd/",
-          "carefulSpeakerGuide": "I'm WORRied about the BITE / GETting inFECTed.",
+          "slowIpa": "/aɪm ˈwɚid əˈbaʊt ðə ˈbaɪt ˈɡɛtɪŋ ɪnˈfɛktɪd/",
+          "fastIpa": "/aɪm ˈwɚid əˌbaʊʔ ðə ˈbaɪʔ ˈɡɛɾɪn ɪnˈfɛktɪd/",
+          "carefulSpeakerGuide": "I'm WOR-ried a-BOUT the BITE / GET-ting in-FECT-ed.",
           "fastSpeechFeatures": [
-            "'Getting' flaps to /ˈɡɛɾɪŋ/, and 'about' reduces to /əˈbaʊ/."
+            "\"about the\" and \"bite getting\": the final /t/ becomes a glottal stop before a consonant, [əˌbaʊʔ ðə], [baɪʔ ˈɡɛɾɪn].",
+            "\"getting\": the /t/ flaps between vowels and -ing is [ɪn], [ˈɡɛɾɪn]."
           ],
-          "intonationAndChunking": "I'm worried about the BITE getting inFECTed ↘ — the fear named, the decision implied.",
-          "keyDifference": "Fluent delivery fuses 'worried about' so 'getting infected' — the feared process — carries the end of the sentence."
+          "intonationAndChunking": "I'm WORried about the BITE ↗ / getting inFECted. ↘ — two thought groups; the focus is \"infected.\"",
+          "keyDifference": "Careful speech releases every /t/; fluent speech glottalizes those before consonants and flaps the one in \"getting,\" making it sound like \"geddin.\""
         },
-        "naturalSpeechIpa": "/aɪm ˈwɜrid əˈbaʊ ðə baɪt ˈɡɛɾɪŋ ɪnˈfɛktɪd/",
         "grammar": {
-          "structure": "A statement of concern: 'I'm worried about' + noun phrase with gerund, 'the bite getting infected'.",
+          "structure": "Main clause \"I'm worried about\" + object of the preposition: a gerund clause with its own subject, \"the bite getting infected.\"",
           "points": [
             {
-              "label": "Gerund clause after 'about'",
+              "label": "Adjective + preposition",
+              "excerpt": "worried about",
+              "explanation": "\"Worried\" takes \"about\" before what causes the worry; \"worried for\" means anxious on someone's behalf."
+            },
+            {
+              "label": "Gerund clause with its own subject",
               "excerpt": "the bite getting infected",
-              "explanation": "After the preposition 'about', the feared event is a gerund clause with its own subject: 'the bite' + 'getting infected'. The pattern lets a whole possible event be the object of worry."
+              "explanation": "After the preposition, \"the bite\" is the subject of the -ing clause; the formal alternative is the possessive \"the bite's getting infected,\" which is rare in speech."
+            },
+            {
+              "label": "Get-passive",
+              "excerpt": "getting infected",
+              "explanation": "\"Get\" + past participle describes a change of state that happens to the subject; it is more informal and more dynamic than \"being infected.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman looking anxiously at the puncture marks on her hand while pressing a tissue to them in a living room, medium shot, natural indoor light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 close-up in a bathroom: a worried young woman examines a slightly red bite mark on her hand under the light above the sink, holding a paper towel; soft overhead and window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪm ˈwɚid əˌbaʊʔ ðə ˈbaɪʔ ˈɡɛɾɪn ɪnˈfɛktɪd/"
       }
     },
     {
       "id": "14",
       "text": "It's on my hand, so I'm calling a doctor for advice.",
       "speaker": "访客",
-      "ipa": "/ɪts ɑn maɪ hænd, soʊ aɪm ˈkɔlɪŋ ə ˈdɑktɚ fɚ ædˈvaɪs/",
+      "ipa": "/ɪts ɑn maɪ ˈhænd soʊ əm ˈkɔlɪn ə ˈdɑktɚ fɚ ədˈvaɪs/",
       "image": "rednote/live-lep108/14.webp",
       "sourcePanels": [
         19,
@@ -900,84 +1031,70 @@
       ],
       "focus": "calling a doctor for advice",
       "analysis": {
-        "translation": "伤在手上，我得打电话咨询一下医生。",
+        "translation": "伤在手上，所以我要打个电话问问医生。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — two facts chained by 'so' into a decision, in plain American. Hand bites are a recognized higher-risk category, and 'call a doctor for advice' is the measured, non-emergency response Americans are taught to make.",
+          "status": "shared",
+          "explanation": "Yes — natural everyday English; Americans would also say \"call my doctor\" or \"call the nurse line.\"",
           "evidence": [
-            "Naming the location ('on my hand') is the medical detail that justifies the call — hand wounds infect more readily.",
-            "The sentence announces the decision rather than asking permission, ending the debate."
+            "\"I'm calling\" uses the present progressive for something she is about to do right now, natural in American speech.",
+            "\"call a doctor for advice\" is clear and idiomatic; \"call my doctor\" is common when the person has a regular one.",
+            "\"It's on my hand\" gives the reason concisely; bites on the hand are treated as higher risk."
           ]
         },
         "terms": [
           {
-            "term": "calling a doctor for advice",
-            "chinese": "打电话咨询医生",
-            "ipa": "/ˈkɔlɪŋ ə ˈdɑktɚ fɔr ædˈvaɪs/",
-            "originalMeaning": "Phoning a medical professional to ask what to do, short of going in. The purpose phrase 'for advice' defines the call: guidance first, treatment if the doctor says so.",
+            "term": "call someone for advice",
+            "chinese": "打电话咨询某人",
+            "ipa": "/ˈkɔl ˈsʌmˌwʌn fɚ ədˈvaɪs/",
+            "originalMeaning": "To phone someone with expert knowledge to ask what you should do; here she will phone a doctor to ask how to treat the bite. \"Advice\" is uncountable: \"some advice,\" \"a piece of advice.\"",
             "synonyms": [
-              "calling for medical advice",
-              "asking a doctor what to do"
+              "call someone to ask",
+              "consult"
             ],
-            "antonyms": [
-              "ignoring it",
-              "going straight to the ER"
-            ],
+            "antonyms": [],
             "examples": [
-              "It's on my hand, so I'm calling a doctor for advice.",
-              "When in doubt, call a doctor for advice."
+              "I called my mechanic for advice before buying the used car.",
+              "When the baby's fever spiked, we called the pediatrician's office for advice."
             ],
-            "historicalEvolution": "'Advice' is from Old French avis, 'opinion'; the pattern 'call someone for advice' treats counsel as the thing being fetched by phone."
-          },
-          {
-            "term": "on my hand",
-            "chinese": "在手上",
-            "ipa": "/ɑn maɪ hænd/",
-            "originalMeaning": "The wound's location, stated as a fact with consequences: bites on the hand are riskier because of the tendons and joints close to the surface — the reason her 'so' follows.",
-            "synonyms": [
-              "on my hand",
-              "in my hand (wrong here)"
-            ],
-            "antonyms": [
-              "on my arm",
-              "on my leg"
-            ],
-            "examples": [
-              "It's on my hand, so I'm calling a doctor.",
-              "The rash is on my hand, not my arm."
-            ],
-            "historicalEvolution": "'On' for surface location is Old English on/an; for wounds and marks, English locates them 'on' the body part's surface, not 'in' it."
+            "historicalEvolution": "\"Advice\" comes via Old French avis 'opinion'; the -c- spelling later settled to distinguish the noun from the verb advise."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪts ɑn maɪ hænd, soʊ aɪm ˈkɔlɪŋ ə ˈdɑktɚ fɔr ædˈvaɪs/",
-          "fastIpa": "/ɪts ɑn maɪ hænd, soʊ aɪm ˈkɔlɪŋ ə ˈdɑktɚ fɚ ædˈvaɪs/",
-          "carefulSpeakerGuide": "It's on my HAND, / so I'm CALLing a DOCtor for adVICE.",
+          "slowIpa": "/ɪts ˈɑn maɪ ˈhænd soʊ aɪm ˈkɔlɪŋ ə ˈdɑktɚ fɔr ədˈvaɪs/",
+          "fastIpa": "/ɪts ɑn maɪ ˈhænd soʊ əm ˈkɔlɪn ə ˈdɑktɚ fɚ ədˈvaɪs/",
+          "carefulSpeakerGuide": "It's on my HAND, / so I'm CALL-ing a DOC-tor / for ad-VICE.",
           "fastSpeechFeatures": [
-            "'For' weakens to /fɚ/; the decision beats are 'hand', 'calling', 'advice'."
+            "\"I'm\": often reduced to [əm] after \"so.\"",
+            "\"for\": weak form [fɚ].",
+            "\"calling\": casual -ing as [ɪn]."
           ],
-          "intonationAndChunking": "It's on my HAND ↗, / so I'm calling a doctor for adVICE ↘ — fact, then decision.",
-          "keyDifference": "Fluent delivery runs the two clauses as one breath: location in, conclusion out."
+          "intonationAndChunking": "It's on my HAND, ↗ / so I'm CALLing a DOCtor ↘ / for adVICE. ↘ — three thought groups; the main focus is \"calling a doctor.\"",
+          "keyDifference": "Careful speech says \"I'm\" and \"for\" in full; fluent speech reduces them to [əm] and [fɚ] and groups the line into two quick beats: reason, then action."
         },
-        "naturalSpeechIpa": "/ɪts ɑn maɪ hænd, soʊ aɪm ˈkɔlɪŋ ə ˈdɑktɚ fɚ ædˈvaɪs/",
         "grammar": {
-          "structure": "Two clauses joined by 'so': a locative statement 'It's on my hand' and a present-progressive decision 'I'm calling a doctor for advice'.",
+          "structure": "Two clauses joined by \"so\": reason \"It's on my hand\" + result \"I'm calling a doctor for advice.\"",
           "points": [
             {
-              "label": "Result conjunction 'so' again",
-              "excerpt": "so I'm calling a doctor",
-              "explanation": "As in the dog-park scene, 'so' converts a fact into the action it justifies — the spoken signature of a decision being announced, not debated."
+              "label": "Coordinating conjunction of result",
+              "excerpt": "so I'm calling",
+              "explanation": "\"So\" introduces the consequence of the first clause; in speech it is the usual way to link reason and decision, lighter than \"therefore.\""
+            },
+            {
+              "label": "Present progressive for an immediate plan",
+              "excerpt": "I'm calling a doctor",
+              "explanation": "The progressive shows an action already decided and about to happen; \"I'll call\" would sound like a decision made at this moment."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman reaching for her phone on a coffee table beside an open first-aid kit, her bitten hand pressed with gauze, living room, medium shot, natural indoor light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a living room: a young woman holds a smartphone to her ear while cradling her injured hand, looking focused, as her friend stands nearby looking concerned; a cat sits on a rug in the background; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪts ɑn maɪ ˈhænd soʊ əm ˈkɔlɪn ə ˈdɑktɚ fɚ ədˈvaɪs/"
       }
     },
     {
       "id": "15",
       "text": "I'm sorry.",
       "speaker": "猫主人",
-      "ipa": "/aɪm ˈsɑri/",
+      "ipa": "/əm ˈsɑri/",
       "image": "rednote/live-lep108/15.webp",
       "sourcePanels": [
         22
@@ -987,198 +1104,216 @@
         "translation": "对不起。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'I'm sorry' as its own turn is the complete American apology formula. After the facts have won, the owner's two words concede everything the argument was about.",
+          "explanation": "Yes — the standard apology in all varieties of English.",
           "evidence": [
-            "It arrives without excuses or conditions — the form apologies take when they are sincere.",
-            "Its placement, right before she volunteers to make the call, marks the scene's turn."
+            "\"I'm sorry\" is a full, sincere apology; plain \"Sorry\" is lighter and more casual.",
+            "Here it apologizes for having brushed off the visitor's concern."
           ]
         },
         "terms": [
           {
             "term": "I'm sorry",
-            "chinese": "对不起",
+            "chinese": "对不起；抱歉",
             "ipa": "/aɪm ˈsɑri/",
-            "originalMeaning": "The standard apology. Standing alone it accepts fault for the whole preceding exchange — the dismissal, the 'overreacting' charge — without itemizing them.",
+            "originalMeaning": "The standard phrase for apologizing or expressing regret; here the owner admits she was wrong to dismiss the bite.",
             "synonyms": [
-              "Sorry",
-              "My apologies",
-              "I apologize"
+              "I apologize",
+              "my bad"
             ],
-            "antonyms": [
-              "Whatever",
-              "Not my fault"
-            ],
+            "antonyms": [],
             "examples": [
-              "'I'm sorry.' 'It's okay — let's just call.'",
-              "I'm sorry I doubted you."
+              "I'm sorry I missed your call — I was in a meeting.",
+              "I'm sorry for snapping at you earlier."
             ],
-            "historicalEvolution": "'Sorry' is Old English sārig, 'sore, pained' — the apologizer originally claimed to feel the pain of the offense; the modern formula keeps the posture, not the ache."
+            "historicalEvolution": "\"Sorry\" comes from Old English sārig 'distressed, grieved', related to sore, not to sorrow."
           }
         ],
         "pronunciation": {
           "slowIpa": "/aɪm ˈsɑri/",
-          "fastIpa": "/aɪm ˈsɑri/",
-          "carefulSpeakerGuide": "I'm SORry.",
+          "fastIpa": "/əm ˈsɑri/",
+          "carefulSpeakerGuide": "I'm SOR-ry.",
           "fastSpeechFeatures": [
-            "Two beats, low and slow: sincerity is in the tempo."
+            "\"I'm\": can reduce to [əm] in quick speech.",
+            "\"sorry\": General American [ˈsɑri], with an r-colored transition; some speakers say [ˈsɔri]."
           ],
-          "intonationAndChunking": "I'm SORry ↘ — a soft, complete fall.",
-          "keyDifference": "Careful and fluent forms match; nothing reduces in a sincere apology."
+          "intonationAndChunking": "I'm SORry. ↘ — one thought group with a falling tone on \"sorry,\" the focus.",
+          "keyDifference": "Careful speech keeps the full diphthong in \"I'm\"; fluent speech may reduce it, but a sincere apology usually keeps it clear and slow."
         },
-        "naturalSpeechIpa": "/aɪm ˈsɑri/",
         "grammar": {
-          "structure": "A formulaic statement: subject 'I' + 'am' + adjective 'sorry', with the offense understood from context.",
+          "structure": "Single clause: subject \"I\" + contracted copula \"'m\" + adjective \"sorry.\"",
           "points": [
             {
-              "label": "Ellipsed offense",
+              "label": "Fixed expression",
               "excerpt": "I'm sorry",
-              "explanation": "The apology names no offense — 'for doubting you' is left unsaid because both parties know it; adding it can sound like negotiating, omitting it sounds like surrender."
+              "explanation": "Be + adjective \"sorry\" is the set formula for apologizing; it can be extended with \"for\" + noun/-ing or a clause (\"I'm sorry I doubted you\")."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a cat owner with a genuinely apologetic expression, hands clasped, facing her guest in a living room, medium shot, natural indoor light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium close-up in an apartment kitchen: a remorseful woman touches her friend's arm gently while the friend holds her bandaged hand; warm natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əm ˈsɑri/"
       }
     },
     {
       "id": "16",
       "text": "I thought washing it would be enough.",
       "speaker": "猫主人",
-      "ipa": "/aɪ θɔt ˈwɑʃɪŋ ɪt wʊd bi ɪˈnʌf/",
+      "ipa": "/aɪ ˈθɔt̚ ˈwɑʃɪnɪɾ wəd bi ɪˈnʌf/",
       "image": "rednote/live-lep108/16.webp",
       "sourcePanels": [
         23
       ],
       "focus": "would be enough",
       "analysis": {
-        "translation": "我还以为洗干净就没事了。",
+        "translation": "我以为洗一洗就够了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'I thought washing it would be enough' is the natural American admission of a wrong assumption, in the same family as 'I thought he'd be fine'. The gerund 'washing it' names her whole treatment plan in two words.",
+          "status": "shared",
+          "explanation": "Yes — natural everyday English for admitting a mistaken belief.",
           "evidence": [
-            "'Would be enough' states the sufficiency she wrongly predicted — the exact claim the facts defeated.",
-            "Confessing the reasoning, not just the conclusion, is what makes the apology land."
+            "\"I thought ... would\" is the standard way to say you believed something that turned out wrong.",
+            "\"washing it\" as a gerund subject is natural; \"I thought just washing it would be enough\" would sound even more casual."
           ]
         },
         "terms": [
           {
-            "term": "would be enough",
-            "chinese": "就足够了、就没事了",
-            "ipa": "/wʊd bi ɪˈnʌf/",
-            "originalMeaning": "The predicted sufficiency of a measure: washing alone would suffice. In reported thought after 'I thought', 'would' is the backshifted 'will' of her original belief — 'washing it will be enough'.",
+            "term": "be enough",
+            "chinese": "足够；就够了",
+            "ipa": "/bi ɪˈnʌf/",
+            "originalMeaning": "To be as much as is needed; here the owner believed washing alone would take care of the bite.",
             "synonyms": [
-              "would do the trick",
-              "would take care of it"
+              "be sufficient",
+              "do the trick"
             ],
             "antonyms": [
-              "wouldn't be enough",
-              "would need more"
+              "fall short",
+              "not cut it"
             ],
             "examples": [
-              "I thought washing it would be enough.",
-              "He thought one coat of paint would be enough."
+              "Do you think one pizza will be enough for six people?",
+              "A quick apology won't be enough this time."
             ],
-            "historicalEvolution": "'Enough' is Old English genōg, 'sufficient'; the sufficiency formula 'be enough' has judged measures adequate or wanting for a millennium."
+            "historicalEvolution": "\"Enough\" comes from Old English genōg and has kept the same core meaning."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ θɔt ˈwɑʃɪŋ ɪt wʊd bi ɪˈnʌf/",
-          "fastIpa": "/aɪ θɔt ˈwɑʃɪŋ ɪt wʊd bi ɪˈnʌf/",
-          "carefulSpeakerGuide": "I THOUGHT / WASHing it would be eNOUGH.",
+          "slowIpa": "/aɪ ˈθɔt ˈwɑʃɪŋ ɪt wʊd bi ɪˈnʌf/",
+          "fastIpa": "/aɪ ˈθɔt̚ ˈwɑʃɪnɪɾ wəd bi ɪˈnʌf/",
+          "carefulSpeakerGuide": "I THOUGHT / WASH-ing it would be e-NOUGH.",
           "fastSpeechFeatures": [
-            "The confession's beats are 'thought' and 'enough' — the belief and its standard."
+            "\"thought\": the final /t/ is unreleased before \"washing.\"",
+            "\"washing it would\": linked, with the /t/ of \"it\" flapped, [ˈwɑʃɪnɪɾ wəd].",
+            "\"would\": weak form [wəd]."
           ],
-          "intonationAndChunking": "I thought washing it would be eNOUGH ↘ — rueful, unhurried.",
-          "keyDifference": "Little reduces; admissions are spoken at full clarity."
+          "intonationAndChunking": "I THOUGHT ↗ / WASHing it would be eNOUGH. ↘ — two thought groups; stress on \"thought\" signals the belief was wrong, focus on \"enough.\"",
+          "keyDifference": "Careful speech separates \"washing it would\"; fluent speech runs it together with a flap and a weak \"would.\""
         },
-        "naturalSpeechIpa": "/aɪ θɔt ˈwɑʃɪŋ ɪt wʊd bi ɪˈnʌf/",
         "grammar": {
-          "structure": "A past-tense statement 'I thought' with a content clause whose subject is a gerund phrase: '(that) washing it would be enough'.",
+          "structure": "Main clause \"I thought\" + reported clause with no \"that\": gerund-phrase subject \"washing it\" + \"would be enough.\"",
           "points": [
             {
-              "label": "Gerund phrase as clause subject",
-              "excerpt": "washing it would be enough",
-              "explanation": "Inside her reported thought, the activity 'washing it' is the subject being judged sufficient — the same gerund-subject pattern as 'Blaming each other isn't helping', here used for confession instead of diplomacy."
+              "label": "Future in the past",
+              "excerpt": "would be enough",
+              "explanation": "\"Would\" is the backshifted form of \"will\" after the past-tense \"thought\": her belief then was \"Washing it will be enough.\""
             },
             {
-              "label": "Backshifted 'would'",
-              "excerpt": "would be enough",
-              "explanation": "Her live belief was 'washing it will be enough'; after 'I thought', 'will' backshifts to 'would', marking the belief as past and mistaken."
+              "label": "Gerund phrase as subject",
+              "excerpt": "washing it",
+              "explanation": "The -ing form names the action and acts as the subject of the reported clause; \"to wash it would be enough\" is possible but stiffer."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a cat owner looking sheepish as she admits her mistake, gesturing toward the kitchen sink, her guest listening, living room, medium shot, natural indoor light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot beside a kitchen sink: an apologetic woman holds a towel and looks down sheepishly while her friend, hand freshly washed, holds a phone; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈθɔt̚ ˈwɑʃɪnɪɾ wəd bi ɪˈnʌf/"
       }
     },
     {
       "id": "17",
       "text": "Let me make the call.",
       "speaker": "猫主人",
-      "ipa": "/lɛm mi meɪk ðə kɔl/",
+      "ipa": "/ˈlɛmi meɪk ðə ˈkɔl/",
       "image": "rednote/live-lep108/17.webp",
       "sourcePanels": [
         24
       ],
       "focus": "make the call",
       "analysis": {
-        "translation": "我来帮你打吧。",
+        "translation": "我来打这个电话吧。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Let me make the call' volunteers for the task in the standard American way: 'Let me' offers, 'make the call' names the specific job. It converts her apology into action.",
+          "status": "shared",
+          "explanation": "Yes — natural everyday English for offering to take over a task; here \"make the call\" means place the phone call.",
           "evidence": [
-            "Taking over the call is the practical amends — the guest's hand is injured, after all.",
-            "The definite article 'the call' treats the call as the known, agreed next step."
+            "\"Let me\" is the standard way to offer to do something for someone.",
+            "\"make the call\" literally means place the phone call; in other contexts it often means 'make the decision,' so context decides.",
+            "\"the call\" refers back to the doctor call just mentioned."
           ]
         },
         "terms": [
           {
-            "term": "make the call",
-            "chinese": "打这通电话",
-            "ipa": "/meɪk ðə kɔl/",
-            "originalMeaning": "To place the phone call that the situation calls for. With 'Let me' in front, it becomes a volunteer's offer: I will do the phoning for you.",
+            "term": "make a call",
+            "chinese": "打电话",
+            "ipa": "/ˈmeɪk ə ˈkɔl/",
+            "originalMeaning": "To place a phone call; with \"the,\" a specific call already mentioned. It also has a common figurative sense, 'make the decision.' Here it is the literal phone call to the doctor.",
             "synonyms": [
-              "I'll make the call",
-              "I'll call them"
+              "place the call",
+              "give them a call"
             ],
-            "antonyms": [
-              "you call them",
-              "skip the call"
-            ],
+            "antonyms": [],
             "examples": [
-              "Let me make the call.",
-              "She made the call to the vet herself."
+              "I need to make a quick call before the meeting starts.",
+              "It was a tough decision, but the coach made the call to bench him."
             ],
-            "historicalEvolution": "The light-verb pattern 'make a call' dates to the telephone era; 'the call' with the definite article marks a specific, contextually known call — the one just decided on."
+            "historicalEvolution": "\"Call\" in the telephone sense dates from the late 1800s; the 'decision' sense is a later development, likely reinforced by sports officiating."
+          },
+          {
+            "term": "let me",
+            "chinese": "我来……；让我……",
+            "ipa": "/ˈlɛt mi/",
+            "originalMeaning": "A formula for offering to do something or announcing what you will do; here the owner offers to handle the call.",
+            "synonyms": [
+              "I'll",
+              "allow me to"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Let me grab that box for you.",
+              "Let me check my calendar and get back to you."
+            ],
+            "historicalEvolution": "\"Let\" comes from Old English lǣtan 'allow'; the offering use of \"let me\" is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/lɛt mi meɪk ðə kɔl/",
-          "fastIpa": "/lɛm mi meɪk ðə kɔl/",
-          "carefulSpeakerGuide": "LET me MAKE the CALL.",
+          "slowIpa": "/ˈlɛt mi ˈmeɪk ðə ˈkɔl/",
+          "fastIpa": "/ˈlɛmi meɪk ðə ˈkɔl/",
+          "carefulSpeakerGuide": "LET me make the CALL.",
           "fastSpeechFeatures": [
-            "'Let me' fuses to /lɛm mi/ in fluent speech."
+            "\"Let me\": the /t/ is dropped or held as a glottal closure before /m/, giving [ˈlɛmi]."
           ],
-          "intonationAndChunking": "LET me make the CALL ↘ — offer made, task claimed.",
-          "keyDifference": "Fluent delivery welds 'let me' so 'make the call' — the volunteered job — stands clear."
+          "intonationAndChunking": "Let me make the CALL. ↘ — one thought group; focus on \"call.\"",
+          "keyDifference": "Careful speech releases the /t/ in \"Let\"; fluent speech says \"lemme\" and moves straight to \"call.\""
         },
-        "naturalSpeechIpa": "/lɛm mi meɪk ðə kɔl/",
         "grammar": {
-          "structure": "An offer formula: 'Let me' + verb phrase 'make the call'.",
+          "structure": "Imperative \"Let\" + object \"me\" + bare infinitive \"make\" + object \"the call.\"",
           "points": [
             {
-              "label": "'Let me' as volunteering",
-              "excerpt": "Let me make the call",
-              "explanation": "As with 'Let me replace your coffee' in the cafe scene, the imperative form functions as an offer: the speaker assigns the task to herself, which is why it reads as kindness, not command."
+              "label": "Let + object + bare infinitive",
+              "excerpt": "Let me make",
+              "explanation": "\"Let\" takes an object and a verb without \"to\"; with \"me\" it works as an offer rather than a request for permission."
+            },
+            {
+              "label": "Definite article for something already mentioned",
+              "excerpt": "the call",
+              "explanation": "\"The\" points to the specific call to the doctor that was just discussed; \"a call\" would be any call."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a cat owner picking up a phone from the coffee table to make a call on her guest's behalf, living room, medium shot, natural indoor light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a living room: a woman picks up her phone from the coffee table and starts dialing with a determined, apologetic look, while her friend beside her holds a bandaged hand and nods gratefully; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlɛmi meɪk ðə ˈkɔl/"
       }
     },
     {
       "id": "18",
       "text": "Thanks.",
       "speaker": "访客",
-      "ipa": "/θæŋks/",
+      "ipa": "/ˈθæŋks/",
       "image": "rednote/live-lep108/18.webp",
       "sourcePanels": [
         25
@@ -1188,120 +1323,121 @@
         "translation": "谢谢。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — a bare 'Thanks' accepts the offer and the apology in one syllable. After a tense exchange, its lightness signals that the friendship is intact.",
+          "explanation": "Yes — the standard casual way to thank someone in all varieties of English.",
           "evidence": [
-            "It answers both the apology and the volunteered call at once.",
-            "No elaboration is needed; the scene is healed."
+            "\"Thanks\" is lighter and more casual than \"Thank you,\" right for a friend's offer."
           ]
         },
         "terms": [
           {
-            "term": "Thanks",
+            "term": "thanks",
             "chinese": "谢谢",
             "ipa": "/θæŋks/",
-            "originalMeaning": "The everyday short form of gratitude. Here it also functions as acceptance: yes, please make the call for me.",
+            "originalMeaning": "A casual expression of gratitude; here the visitor accepts her friend's offer to call the doctor.",
             "synonyms": [
-              "Thank you",
-              "Thanks so much",
-              "Appreciate it"
+              "thank you",
+              "appreciate it"
             ],
-            "antonyms": [
-              "No thanks"
-            ],
+            "antonyms": [],
             "examples": [
-              "'Let me make the call.' 'Thanks.'",
-              "Thanks — tell them it's a cat bite."
+              "Thanks for the ride home last night.",
+              "\"Want some coffee?\" \"Thanks, I'd love some.\""
             ],
-            "historicalEvolution": "From Old English þancas, plural of þanc, 'grateful thought' — the fixed short form of thanking in modern English."
+            "historicalEvolution": "From Old English þanc 'thought, gratitude'; the plural noun has long been used on its own as a short thanking formula."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/θæŋks/",
-          "fastIpa": "/θæŋks/",
+          "slowIpa": "/ˈθæŋks/",
+          "fastIpa": "/ˈθæŋks/",
           "carefulSpeakerGuide": "THANKS.",
           "fastSpeechFeatures": [
-            "One syllable; warmth is in the soft fall."
+            "\"Thanks\": the vowel before /ŋ/ is raised in many American accents, close to [θeɪŋks]."
           ],
-          "intonationAndChunking": "THANKS ↘ — brief and warm.",
-          "keyDifference": "Careful and fluent forms are identical."
+          "intonationAndChunking": "THANKS. ↘ — a single falling word; the whole word is the focus.",
+          "keyDifference": "Careful and fluent delivery are almost identical; fluent speech may soften the initial /θ/ and clip the word."
         },
-        "naturalSpeechIpa": "/θæŋks/",
         "grammar": {
-          "structure": "A formulaic noun standing as a complete turn of thanks and acceptance.",
+          "structure": "A single noun used as a complete thanking formula.",
           "points": [
             {
-              "label": "Formulaic standalone",
-              "excerpt": "Thanks",
-              "explanation": "The single word performs two moves at once — thanking and accepting — because the offer it answers supplies the content."
+              "label": "Fixed expression",
+              "excerpt": "Thanks.",
+              "explanation": "The plural noun \"thanks\" stands alone as a complete utterance; it can be extended with \"for\" + noun or -ing (\"Thanks for calling\")."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman giving a grateful nod to her friend who is dialing a phone for her, first-aid kit on the table between them, living room, medium shot, natural indoor light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium close-up in a living room: a young woman holding her bandaged hand gives a small grateful smile to her friend, who is holding a phone to her ear; warm natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈθæŋks/"
       }
     },
     {
       "id": "19",
       "text": "Tell them it's a cat bite on my hand.",
       "speaker": "访客",
-      "ipa": "/tɛl ðəm ɪts ə kæt baɪt ɑn maɪ hænd/",
+      "ipa": "/ˈtɛl ðəm ɪts ə ˈkæʔ baɪɾ ɑn maɪ ˈhænd/",
       "image": "rednote/live-lep108/19.webp",
       "sourcePanels": [
         26
       ],
       "focus": "cat bite",
       "analysis": {
-        "translation": "记得告诉他们，是猫咬伤了我的手。",
+        "translation": "跟他们说是猫咬的，伤在手上。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Tell them it's a cat bite on my hand' is the natural American briefing for someone phoning on your behalf: the two facts the doctor's office needs — what (a cat bite) and where (on my hand).",
+          "status": "shared",
+          "explanation": "Yes — natural everyday English for telling someone what to pass on in a phone call.",
           "evidence": [
-            "She compresses her whole case into the two medically decisive details.",
-            "'Tell them' is the standard instruction formula when delegating a message."
+            "\"them\" for an unspecified doctor's office or nurse line is the normal American usage.",
+            "\"Tell them it's ...\" with no \"that\" is the standard spoken form.",
+            "\"a cat bite on my hand\" gives the two key facts — cause and location — in one compact phrase."
           ]
         },
         "terms": [
           {
-            "term": "cat bite",
-            "chinese": "猫咬伤",
-            "ipa": "/kæt baɪt/",
-            "originalMeaning": "The injury category as a noun phrase: a bite inflicted by a cat. As the message's core fact, it tells the clinic which protocol applies before any details are asked.",
+            "term": "tell someone (that) ...",
+            "chinese": "告诉某人……",
+            "ipa": "/ˈtɛl ˈsʌmˌwʌn ðæt/",
+            "originalMeaning": "To give someone a piece of information; here the visitor tells her friend what to report to the doctor's office.",
             "synonyms": [
-              "a cat-bite wound",
-              "a bite from a cat"
+              "let someone know",
+              "inform someone"
             ],
-            "antonyms": [
-              "a cat scratch",
-              "a dog bite"
-            ],
+            "antonyms": [],
             "examples": [
-              "Tell them it's a cat bite on my hand.",
-              "The clinic treats a cat bite on the hand as urgent."
+              "Tell your mom I said hi.",
+              "Can you tell the landlord the heater's broken again?"
             ],
-            "historicalEvolution": "A noun-noun compound: English packs the agent into the modifier slot ('cat bite', 'dog bite', 'snake bite') — the standard naming pattern for animal injuries in medical and everyday speech."
+            "historicalEvolution": "From Old English tellan 'to count, relate'; the counting sense survives in \"bank teller.\""
           }
         ],
         "pronunciation": {
-          "slowIpa": "/tɛl ðəm ɪts ə kæt baɪt ɑn maɪ hænd/",
-          "fastIpa": "/tɛl ðəm ɪts ə kæt baɪt ɑn maɪ hænd/",
+          "slowIpa": "/ˈtɛl ðɛm ɪts ə ˈkæt ˈbaɪt ɑn maɪ ˈhænd/",
+          "fastIpa": "/ˈtɛl ðəm ɪts ə ˈkæʔ baɪɾ ɑn maɪ ˈhænd/",
           "carefulSpeakerGuide": "TELL them / it's a CAT BITE / on my HAND.",
           "fastSpeechFeatures": [
-            "The briefing falls into three information chunks, each with its own beat: tell them, cat bite, on my hand."
+            "\"them\": weak form [ðəm].",
+            "\"cat bite\": the /t/ of \"cat\" becomes a glottal stop before /b/, [kæʔ].",
+            "\"bite on\": the /t/ flaps before the vowel, [baɪɾ ɑn]."
           ],
-          "intonationAndChunking": "TELL them it's a CAT bite on my HAND ↘ — a checklist delivered in one breath.",
-          "keyDifference": "Little reduces; delegated messages are spoken for the record, at dictation clarity."
+          "intonationAndChunking": "TELL them ↗ / it's a CAT bite ↗ / on my HAND. ↘ — three thought groups; the focus is \"cat bite,\" with \"hand\" as the final detail.",
+          "keyDifference": "Careful speech releases the /t/ sounds in \"cat\" and \"bite\"; fluent speech glottalizes one and flaps the other, making \"bite on\" sound like \"by-don.\""
         },
-        "naturalSpeechIpa": "/tɛl ðəm ɪts ə kæt baɪt ɑn maɪ hænd/",
         "grammar": {
-          "structure": "An imperative 'Tell them' with a content clause 'it's a cat bite on my hand' as its object.",
+          "structure": "Imperative \"Tell\" + indirect object \"them\" + content clause with no \"that\": \"it's a cat bite on my hand.\"",
           "points": [
             {
-              "label": "Content clause as the message",
-              "excerpt": "Tell them it's a cat bite",
-              "explanation": "'Tell + person + clause' packages the exact words' content without quotation marks; the clause keeps statement order and the facts in priority sequence — diagnosis first, location second."
+              "label": "Imperative with indirect object",
+              "excerpt": "Tell them",
+              "explanation": "\"Tell\" needs the person told (\"them\") before the message; the imperative is a direct but normal request between friends."
+            },
+            {
+              "label": "Content clause (zero that)",
+              "excerpt": "it's a cat bite on my hand",
+              "explanation": "The clause is the message to pass on; \"that\" is normally dropped after \"tell someone\" in speech."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman instructing her friend, who holds a phone to her ear, on what to tell the doctor's office, living room, medium shot, natural indoor light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a living room: one woman speaks into a phone while her friend beside her points to the bite on her own hand, explaining what to say; a cat sits on the sofa in the background; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtɛl ðəm ɪts ə ˈkæʔ baɪɾ ɑn maɪ ˈhænd/"
       }
     }
   ]

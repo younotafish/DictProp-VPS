@@ -1,1260 +1,1229 @@
 {
- "id": "live-lep057",
- "source": "live",
- "title": "一分钟学会询问飞机服务",
- "eyebrow": "Live English 身临其境学英语",
- "description": "旅行英语第 3 集：机上服务篇。四组「错误示范 → 正确说法」：要喝的、要素食餐、要毯子、求帮拿行李、找 USB 接口——把生硬的命令式说法换成空乘听着舒服的礼貌问法。",
- "level": "B1–B2",
- "accent": "sky",
- "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
- "sentences": [
-  {
-   "id": "01",
-   "text": "Can I get you something to drink?",
-   "speaker": "女空乘",
-   "ipa": "/kən aɪ ˈɡɛtʃə ˈsʌmθɪŋ tə drɪŋk/",
-   "image": "rednote/live-lep057/01.webp",
-   "sourcePanels": [
-    2
-   ],
-   "focus": "something to drink",
-   "analysis": {
-    "translation": "我能给您拿点喝的吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — this is the classic American flight-attendant opener. 'Can I get you…?' is the standard service offer formula in the US (more common in service speech than the British-leaning 'Would you like…?' opener), and 'something to drink' is the natural indefinite way to offer drinks without listing them.",
-     "evidence": [
-      "'Can I get you…?' is the default American service offer, heard from flight attendants, servers and hosts alike.",
-      "'something to drink' uses the indefinite pronoun 'something' because the choice is still open; 'anything' would sound like an offer expecting a possible no."
-     ]
+  "id": "live-lep057",
+  "source": "live",
+  "title": "一分钟学会询问飞机服务",
+  "eyebrow": "Live English 身临其境学英语",
+  "description": "旅行英语第 3 集：机上服务篇。四组「错误示范 → 正确说法」：要喝的、要素食餐、要毯子、求帮拿行李、找 USB 接口——把生硬的命令式说法换成空乘听着舒服的礼貌问法。",
+  "level": "B1–B2",
+  "accent": "sky",
+  "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
+  "sentences": [
+    {
+      "id": "01",
+      "text": "Can I get you something to drink?",
+      "speaker": "女空乘",
+      "ipa": "/kən aɪ ˈɡɛtʃə ˈsʌmθɪŋ tə ˈdrɪŋk/",
+      "image": "rednote/live-lep057/01.webp",
+      "sourcePanels": [
+        2
+      ],
+      "focus": "something to drink",
+      "analysis": {
+        "translation": "您想喝点什么吗？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — this is the standard, polite way for a flight attendant, server, or host to offer a drink in American English, and it is equally normal in British English.",
+          "evidence": [
+            "“Can I get you…?” is the everyday service formula for offering to bring something; “May I offer you…” would sound stiff.",
+            "“Something” rather than “anything” signals a genuine offer that expects a yes.",
+            "“Something to drink” is the idiomatic noun phrase; “a drink” is also fine but can suggest alcohol in some contexts."
+          ]
+        },
+        "terms": [
+          {
+            "term": "Can I get you…?",
+            "chinese": "要我给您拿点……吗？",
+            "ipa": "/kæn aɪ ˈɡɛt ju/",
+            "originalMeaning": "A polite offer to bring or fetch something for someone, used by servers, hosts, and friends alike; here it opens the in-flight drink service.",
+            "synonyms": [
+              "Would you like…?",
+              "Can I bring you…?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can I get you anything while you wait for the doctor?",
+              "Come on in — can I get you a coffee or some water?"
+            ],
+            "historicalEvolution": "Built on “get” in its sense ‘fetch, bring’ (Middle English); the fixed offer formula became the default American service phrase in the twentieth century."
+          },
+          {
+            "term": "something to drink",
+            "chinese": "喝的东西；饮料",
+            "ipa": "/ˈsʌmθɪŋ tə ˈdrɪŋk/",
+            "originalMeaning": "Any beverage, left unspecified so the listener can choose; here it covers the whole drink menu without naming items yet.",
+            "synonyms": [
+              "a drink",
+              "a beverage"
+            ],
+            "antonyms": [
+              "something to eat"
+            ],
+            "examples": [
+              "I'm going to grab something to drink before the movie starts.",
+              "Make sure the kids have something to drink on the hike."
+            ],
+            "historicalEvolution": "A regular pattern of indefinite pronoun + infinitive (“something to read,” “nothing to do”) found since Middle English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/kæn aɪ ˈɡɛt ju ˈsʌmθɪŋ tə ˈdrɪŋk/",
+          "fastIpa": "/kən aɪ ˈɡɛtʃə ˈsʌmθɪŋ tə ˈdrɪŋk/",
+          "carefulSpeakerGuide": "can i GET you / SOME-thing to DRINK",
+          "fastSpeechFeatures": [
+            "“get you”: /t/ + /j/ fuse into /tʃ/ and “you” weakens, giving /ˈɡɛtʃə/.",
+            "“Can”: unstressed auxiliary reduces to /kən/.",
+            "“to”: weak form /tə/ between “something” and “drink.”"
+          ],
+          "intonationAndChunking": "Can I GET you / something to DRINK? ↗ — a friendly yes/no rise at the end; the focus is “drink.”",
+          "keyDifference": "Carefully, “get you” keeps a clear /t/ and full /ju/; in fluent service speech it becomes “getcha,” and the whole line runs as one quick, rising phrase."
+        },
+        "grammar": {
+          "structure": "Yes/no question: modal “Can” + subject “I” + verb “get” + indirect object “you” + direct object “something to drink” (pronoun + infinitive modifier).",
+          "points": [
+            {
+              "label": "Modal can for an offer",
+              "excerpt": "Can I get you",
+              "explanation": "“Can I…?” here offers a service rather than asking permission; “Shall I…?” is British-leaning and rarer in American speech."
+            },
+            {
+              "label": "Infinitive as noun modifier",
+              "excerpt": "something to drink",
+              "explanation": "The to-infinitive tells what kind of “something” is meant (something that one can drink); it is the normal way to specify an indefinite pronoun."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot down the aisle of a commercial airplane cabin: a smiling female flight attendant leans slightly toward a seated passenger beside a drink cart, one hand gesturing toward the cart, soft daylight through the oval windows; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kən aɪ ˈɡɛtʃə ˈsʌmθɪŋ tə ˈdrɪŋk/"
+      }
     },
-    "terms": [
-     {
-      "term": "get someone something",
-      "chinese": "给某人拿（拿来）某物",
-      "ipa": "/ɡɛt/",
-      "originalMeaning": "In service contexts 'get' means fetch and bring: 'Can I get you X?' = 'Shall I bring you X?'. It is not about obtaining permission or buying.",
-      "synonyms": [
-       "bring you",
-       "fetch you"
+    {
+      "id": "02",
+      "text": "What do you have for drinks?",
+      "speaker": "乘客",
+      "ipa": "/ˈwʌɾəjə ˈhæv fɚ ˈdrɪŋks/",
+      "image": "rednote/live-lep057/02.webp",
+      "sourcePanels": [
+        8,
+        9
       ],
-      "antonyms": [
-       "take away from you"
-      ],
-      "examples": [
-       "Can I get you a refill before we land?",
-       "Let me get you a menu."
-      ],
-      "historicalEvolution": "Get comes from Old Norse geta, 'to obtain, reach'; its 'fetch and bring' service sense grew out of the idea of going to obtain something for someone."
-     },
-     {
-      "term": "something to drink",
-      "chinese": "点喝的东西",
-      "ipa": "/ˈsʌmθɪŋ tə drɪŋk/",
-      "originalMeaning": "A fixed offering phrase: an indefinite pronoun plus an infinitive of purpose — something (for the purpose of) drinking. The same frame produces 'something to eat', 'something to read'.",
-      "synonyms": [
-       "a drink",
-       "some refreshment"
-      ],
-      "antonyms": [],
-      "examples": [
-       "Would you like something to drink while you wait?",
-       "He grabbed something to eat at the airport."
-      ],
-      "historicalEvolution": "Something is the Old English compound of some + thing; the infinitive-of-purpose pattern after it is centuries old and still the default in offers."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/kæn aɪ ɡɛt ju ˈsʌmθɪŋ tu drɪŋk/",
-     "fastIpa": "/kən aɪ ˈɡɛtʃə ˈsʌmθɪŋ tə drɪŋk/",
-     "carefulSpeakerGuide": "Can I GET you SOME-thing to DRINK?",
-     "fastSpeechFeatures": [
-      "'Can' weakens to /kən/ and 'to' reduces to /tə/ in fluent delivery.",
-      "'get you' palatalizes to /ˈɡɛtʃə/ — the /t/ of get merges with the /j/ of you."
-     ],
-     "intonationAndChunking": "Can I get you / something to drink? ↗ — a gentle rise, because it is an offer framed as a yes–no question.",
-     "keyDifference": "Careful delivery keeps 'can' and 'to' in full form; fluent delivery reduces both and blends 'get you' into one beat."
-    },
-    "grammar": {
-     "structure": "Yes–no question: modal 'Can' + subject 'I' + verb phrase 'get you something to drink' (double-object pattern with an infinitival modifier).",
-     "points": [
-      {
-       "label": "Double-object service formula",
-       "excerpt": "get you something to drink",
-       "explanation": "'get + person + thing' compresses 'fetch and bring' into three words; the alternative 'get something for you to drink' is longer and less idiomatic at a drinks cart."
+      "focus": "for drinks",
+      "analysis": {
+        "translation": "你们都有什么喝的？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural, slightly casual way to ask for the drink options in American English and elsewhere; “What drinks do you have?” or “What are my options?” are equally common.",
+          "evidence": [
+            "“What do you have for…?” is a common spoken pattern for asking what options exist in a category.",
+            "“For drinks” uses “for” to mean ‘in the category of,’ as in “What do you have for dessert?”",
+            "Answering an offer with a question about options is a normal, polite move."
+          ]
+        },
+        "terms": [
+          {
+            "term": "What do you have for…?",
+            "chinese": "……方面你们有什么？",
+            "ipa": "/ˈwʌt du ju ˈhæv fɔr/",
+            "originalMeaning": "A spoken way to ask what is available in a given category, used in restaurants, shops, and service settings; here it asks for the drink choices.",
+            "synonyms": [
+              "What are the options for…?",
+              "What kind of … do you have?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "What do you have for dessert tonight?",
+              "What do you have for kids who don't eat spicy food?"
+            ],
+            "historicalEvolution": "A combination of “have” (possess, have on offer) and “for” in its sense ‘as, in the category of,’ both long established in English; the pattern is ordinary modern usage."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈwʌt du ju ˈhæv fɔr ˈdrɪŋks/",
+          "fastIpa": "/ˈwʌɾəjə ˈhæv fɚ ˈdrɪŋks/",
+          "carefulSpeakerGuide": "WHAT do you HAVE / for DRINKS",
+          "fastSpeechFeatures": [
+            "“What do you”: /t/ flaps and “do you” weakens, giving /ˈwʌɾəjə/ (“whaddaya”).",
+            "“for”: weak form /fɚ/.",
+            "“drinks”: the /ŋks/ cluster is kept intact at the end."
+          ],
+          "intonationAndChunking": "What do you HAVE / for DRINKS? ↘ — a wh-question with a falling end; focus on “drinks.”",
+          "keyDifference": "Careful speech separates “what / do / you”; fluent speech blends them into one weak, flapped syllable string before stressed “have.”"
+        },
+        "grammar": {
+          "structure": "Wh-question: “What” (object) + auxiliary “do” + subject “you” + verb “have” + prepositional phrase “for drinks.”",
+          "points": [
+            {
+              "label": "Wh-question with do-support",
+              "excerpt": "What do you have",
+              "explanation": "“What” is the object of “have,” so the question needs auxiliary “do”; “What you have…?” is not a question in standard English."
+            },
+            {
+              "label": "Preposition for (category)",
+              "excerpt": "for drinks",
+              "explanation": "“For” here means ‘in the category of’; plural “drinks” refers to the range of beverages on offer."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, close medium shot of a passenger in an aisle seat looking up with a curious, friendly expression at a flight attendant standing beside a beverage cart, airplane cabin softly blurred behind, natural window light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwʌɾəjə ˈhæv fɚ ˈdrɪŋks/"
       },
-      {
-       "label": "Infinitive of purpose",
-       "excerpt": "something to drink",
-       "explanation": "The infinitive 'to drink' attaches to 'something' and states what the thing is for; the same frame gives 'nothing to wear', 'a place to sit'."
+      "sourceText": "I need water."
+    },
+    {
+      "id": "03",
+      "text": "We have juice, coffee, tea and water.",
+      "speaker": "女空乘",
+      "ipa": "/wi ˈhæv ˈdʒus ˈkɔfi ˈti ən ˈwɔɾɚ/",
+      "image": "rednote/live-lep057/03.webp",
+      "sourcePanels": [
+        10
+      ],
+      "focus": "juice, coffee, tea and water",
+      "analysis": {
+        "translation": "我们有果汁、咖啡、茶和水。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a plain, natural list of the drink options, normal in American and other varieties; American crews often add “soda” to this list.",
+          "evidence": [
+            "“We have…” is the ordinary way staff list what is available.",
+            "Mass nouns “juice,” “coffee,” “tea,” and “water” take no article when naming categories.",
+            "Listing items with “and” before the last one is the standard spoken pattern; the missing serial comma is only a writing matter."
+          ]
+        },
+        "terms": [
+          {
+            "term": "juice, coffee, tea, and water",
+            "chinese": "果汁、咖啡、茶和水",
+            "ipa": "/ˈdʒus ˈkɔfi ˈti ən ˈwɔɾɚ/",
+            "originalMeaning": "The standard set of non-alcoholic beverages offered on flights and at events; here it answers the passenger’s question about drink options.",
+            "synonyms": [
+              "soft drinks",
+              "non-alcoholic beverages"
+            ],
+            "antonyms": [
+              "alcoholic drinks"
+            ],
+            "examples": [
+              "The breakfast buffet includes juice, coffee, tea, and water at no extra charge.",
+              "We'll set out juice, coffee, tea, and water for the volunteers."
+            ],
+            "historicalEvolution": "Each word is old in English (juice and tea via French and Dutch; coffee via Turkish and Italian in the 1600s); the list as an airline beverage offer is twentieth-century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/wi ˈhæv ˈdʒus ˈkɔfi ˈti ænd ˈwɔtɚ/",
+          "fastIpa": "/wi ˈhæv ˈdʒus ˈkɔfi ˈti ən ˈwɔɾɚ/",
+          "carefulSpeakerGuide": "we HAVE / JUICE, / COF-fee, / TEA, / and WA-ter",
+          "fastSpeechFeatures": [
+            "“water”: /t/ flaps between vowels, giving /ˈwɔɾɚ/.",
+            "“and”: weak form /ən/ before the last item.",
+            "“coffee”: many Americans say /ˈkɔfi/, others /ˈkɑfi/ (cot–caught merger)."
+          ],
+          "intonationAndChunking": "We have JUICE ↗ / COFFEE ↗ / TEA ↗ / and WATER ↘ — list intonation: rises on each item, a fall on the last to show the list is complete.",
+          "keyDifference": "Carefully, each item is a separate group with a full “and”; fluently, the items run together with small rises and a quick /ən/ before the final, falling “water.”"
+        },
+        "grammar": {
+          "structure": "Simple clause: subject “We” + verb “have” + coordinated object list “juice, coffee, tea and water.”",
+          "points": [
+            {
+              "label": "Coordinated list of mass nouns",
+              "excerpt": "juice, coffee, tea and water",
+              "explanation": "Commas separate items and “and” joins the last; as uncountable category nouns, none needs “a” or “the.”"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium close-up of a flight attendant in an airplane aisle gesturing toward a beverage cart holding cartons of juice, a coffee pot, tea bags, and bottled water, a seated passenger listening, soft cabin lighting; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wi ˈhæv ˈdʒus ˈkɔfi ˈti ən ˈwɔɾɚ/"
       }
-     ]
     },
-    "naturalSpeechIpa": "/kən aɪ ˈɡɛtʃə ˈsʌmθɪŋ tə drɪŋk/",
-    "imagePrompt": "Photorealistic photo inside an airplane cabin, a flight attendant with a drinks cart in the aisle leaning slightly toward a seated passenger and offering a beverage, natural cabin light, medium shot, no text, no logos."
-   }
-  },
-  {
-   "id": "02",
-   "text": "What do you have for drinks?",
-   "speaker": "乘客",
-   "ipa": "/ˈwʌdəjə hæv fər drɪŋks/",
-   "image": "rednote/live-lep057/02.webp",
-   "sourcePanels": [
-    8,
-    9
-   ],
-   "focus": "for drinks",
-   "analysis": {
-    "translation": "你们有什么喝的呀？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — this is the polite, natural American way to ask what drinks are available, and it replaces the video's error demonstration 'I need water.' That blunt version is not ungrammatical, but to an American attendant it sounds like a demand: 'I need…' states a requirement instead of opening a choice. Asking 'What do you have…?' hands the choice back to the attendant and sounds friendly.",
-     "evidence": [
-      "'What do you have for…?' is the standard American way to ask a server or shop what the options are.",
-      "The error version 'I need water' uses 'need' with no softener; Americans reserve bare 'I need' for genuine urgency.",
-      "Ending on the open question invites the attendant to list options, which is how the scene continues."
-     ]
+    {
+      "id": "04",
+      "text": "Juice sounds good, thank you.",
+      "speaker": "乘客",
+      "ipa": "/ˈdʒus saʊnz ˈɡʊd ˈθæŋkju/",
+      "image": "rednote/live-lep057/04.webp",
+      "sourcePanels": [
+        12
+      ],
+      "focus": "sounds good",
+      "analysis": {
+        "translation": "果汁就行，谢谢。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — choosing an option with “X sounds good” is very natural in American English and common elsewhere; “I'll have juice, thanks” is an equally natural alternative.",
+          "evidence": [
+            "“Sounds good” is a relaxed way to accept an offered option, especially frequent in American conversation.",
+            "Naming the choice as the subject (“Juice sounds good”) is a common, friendly way to order.",
+            "Following with “thank you” is the normal polite close; the comma splice is ordinary in speech."
+          ]
+        },
+        "terms": [
+          {
+            "term": "sound good",
+            "chinese": "听起来不错；就这个吧",
+            "ipa": "/ˈsaʊnd ˈɡʊd/",
+            "originalMeaning": "To seem acceptable or appealing based on what one has heard; often used to accept a suggestion or choose an option, as here when the passenger picks juice.",
+            "synonyms": [
+              "sound fine",
+              "work for me"
+            ],
+            "antonyms": [
+              "not sound appealing"
+            ],
+            "examples": [
+              "Tacos for dinner? That sounds good to me.",
+              "Thursday at three sounds good — I'll put it on the calendar."
+            ],
+            "historicalEvolution": "“Sound” as a linking verb meaning ‘seem when heard’ dates from the 1600s; “sounds good” as an acceptance formula became very common in twentieth-century American speech."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈdʒus saʊndz ˈɡʊd ˈθæŋk ju/",
+          "fastIpa": "/ˈdʒus saʊnz ˈɡʊd ˈθæŋkju/",
+          "carefulSpeakerGuide": "JUICE sounds GOOD / THANK you",
+          "fastSpeechFeatures": [
+            "“sounds”: the /d/ between /n/ and /z/ usually drops, giving /saʊnz/.",
+            "“thank you”: runs together as one word, /ˈθæŋkju/."
+          ],
+          "intonationAndChunking": "JUICE sounds GOOD ↘ / THANK you ↘ — the choice “juice” carries the main focus; “thank you” is a light, falling tag.",
+          "keyDifference": "Careful speech keeps the /d/ in “sounds” and a pause before “thank you”; fluent speech drops the /d/ and links the thanks directly."
+        },
+        "grammar": {
+          "structure": "Independent clause “Juice sounds good” (subject + linking verb + adjective) followed by the formula “thank you.”",
+          "points": [
+            {
+              "label": "Linking verb + adjective",
+              "excerpt": "sounds good",
+              "explanation": "“Sound” works like “be” here, so it takes the adjective “good,” not the adverb “well”; “Juice sounds well” is wrong."
+            },
+            {
+              "label": "Fixed expression",
+              "excerpt": "thank you",
+              "explanation": "A set politeness formula with no stated subject; it simply closes the choice."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, close medium shot of a smiling passenger in a window seat accepting a plastic cup of orange juice from a flight attendant's hand, sunlit clouds visible through the window; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdʒus saʊnz ˈɡʊd ˈθæŋkju/"
+      }
     },
-    "terms": [
-     {
-      "term": "What do you have for…?",
-      "chinese": "你们有什么……？（询问可选范围）",
-      "ipa": "/wʌt də jə hæv fər/",
-      "originalMeaning": "The fixed frame for asking what options exist at a counter, cart or shop. 'For drinks' scopes the question to the drinks category.",
-      "synonyms": [
-       "What's available for…?",
-       "What are my options for…?"
+    {
+      "id": "05",
+      "text": "What would you like for your meal?",
+      "speaker": "女空乘",
+      "ipa": "/ˈwʌʔ wʊdʒə ˈlaɪk fɚ jɚ ˈmil/",
+      "image": "rednote/live-lep057/05.webp",
+      "sourcePanels": [
+        15
       ],
-      "antonyms": [],
-      "examples": [
-       "What do you have for dessert?",
-       "What do you have for kids' meals?"
-      ],
-      "historicalEvolution": "Have in this sense — 'to have available, to stock' — is an old extension of Old English habban, 'to hold, possess', from holding goods to offering them for sale."
-     },
-     {
-      "term": "need",
-      "chinese": "需要（语气强硬，需谨慎使用）",
-      "ipa": "/nid/",
-      "originalMeaning": "In the error version, 'I need water' presents the drink as a necessity. English speakers do say it in emergencies or medical situations, but for an ordinary order it reads as demanding, which is exactly the contrast the video teaches.",
-      "synonyms": [
-       "require",
-       "must have"
-      ],
-      "antonyms": [
-       "offer",
-       "suggest"
-      ],
-      "examples": [
-       "I need water — I feel dizzy.",
-       "We need two more chairs for the guests."
-      ],
-      "historicalEvolution": "Need descends from Old English nēod, 'necessity, compulsion'; that built-in force is why the bare form sounds so strong in service exchanges."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/wʌt du ju hæv fɔr drɪŋks/",
-     "fastIpa": "/ˈwʌdəjə hæv fər drɪŋks/",
-     "carefulSpeakerGuide": "WHAT do you HAVE for DRINKS?",
-     "fastSpeechFeatures": [
-      "'What do you' fuses toward /ˈwʌdəjə/ in fast speech.",
-      "'for' weakens to /fər/ and the plural 'drinks' keeps a crisp /ŋks/ ending."
-     ],
-     "intonationAndChunking": "What do you have / for drinks? ↗ — listing questions rise at the end.",
-     "keyDifference": "Careful delivery separates 'what / do / you'; fluent delivery compresses them into a single upbeat before 'have'."
+      "focus": "would you like",
+      "analysis": {
+        "translation": "您餐食想选哪种？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a standard, polite service question in American English and elsewhere; in a casual café, Americans might say “What can I get you?” instead.",
+          "evidence": [
+            "“What would you like…?” is the polite default for asking someone’s choice.",
+            "“For your meal” fits in-flight service, where “the meal” is a specific service with set options.",
+            "“Would” softens the question compared with “What do you want?”, which can sound blunt."
+          ]
+        },
+        "terms": [
+          {
+            "term": "would you like",
+            "chinese": "您想要",
+            "ipa": "/wʊd ju ˈlaɪk/",
+            "originalMeaning": "A polite way to ask what someone wants or to offer something; here it asks the passenger to choose a meal.",
+            "synonyms": [
+              "do you want",
+              "would you prefer"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Would you like to sit by the window or the aisle?",
+              "How would you like your eggs?"
+            ],
+            "historicalEvolution": "“Like” shifted from ‘please’ (“it likes me”) to ‘want, enjoy’ in Middle and Early Modern English; “would you like” as the polite offer is well established by the 1800s."
+          },
+          {
+            "term": "meal",
+            "chinese": "（一顿）饭；餐食",
+            "ipa": "/ˈmil/",
+            "originalMeaning": "The food eaten at one sitting, such as breakfast, lunch, or dinner; on a flight it means the meal service with its set choices.",
+            "synonyms": [
+              "food",
+              "dinner"
+            ],
+            "antonyms": [
+              "snack"
+            ],
+            "examples": [
+              "We had a big meal at my grandparents' place on Sunday.",
+              "The ticket includes one hot meal on the flight."
+            ],
+            "historicalEvolution": "From Old English mǣl ‘fixed time, occasion,’ which narrowed to ‘the food taken at a set time.’"
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈwʌt wʊd ju ˈlaɪk fɔr jʊr ˈmil/",
+          "fastIpa": "/ˈwʌʔ wʊdʒə ˈlaɪk fɚ jɚ ˈmil/",
+          "carefulSpeakerGuide": "WHAT would you LIKE / for your MEAL",
+          "fastSpeechFeatures": [
+            "“What would”: final /t/ becomes a glottal stop before /w/, giving /wʌʔ/.",
+            "“would you”: /d/ + /j/ fuse into /dʒ/, giving /wʊdʒə/.",
+            "“for your”: both weaken to /fɚ jɚ/."
+          ],
+          "intonationAndChunking": "What would you LIKE / for your MEAL? ↘ — wh-question fall at the end; focus on “meal.”",
+          "keyDifference": "Carefully, every word is clear; fluently, “would you” becomes “wouldja” and “for your” shrinks to “fer yer,” leaving “like” and “meal” as the only strong beats."
+        },
+        "grammar": {
+          "structure": "Wh-question: “What” (object) + modal “would” + subject “you” + verb “like” + prepositional phrase “for your meal.”",
+          "points": [
+            {
+              "label": "Modal would for politeness",
+              "excerpt": "What would you like",
+              "explanation": "“Would” makes the question hypothetical and therefore softer than “What do you want?”"
+            },
+            {
+              "label": "Preposition for (purpose)",
+              "excerpt": "for your meal",
+              "explanation": "“For” names the purpose of the choice — what to have as the meal."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a flight attendant beside a meal cart holding up two covered foil meal trays, looking at a seated passenger who considers the choice, airplane cabin interior with warm overhead lighting; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwʌʔ wʊdʒə ˈlaɪk fɚ jɚ ˈmil/"
+      }
     },
-    "grammar": {
-     "structure": "Wh-question: 'What' (object) + auxiliary 'do' + subject 'you' + main verb 'have' + prepositional phrase 'for drinks'.",
-     "points": [
-      {
-       "label": "Asking about a range, not an item",
-       "excerpt": "What do you have for drinks",
-       "explanation": "'Have for + category' asks for the whole menu in that category; contrast 'Do you have juice?', which asks about one item and invites a plain yes or no."
+    {
+      "id": "06",
+      "text": "Do you have anything vegetarian?",
+      "speaker": "乘客",
+      "ipa": "/dəjə ˈhæv ˈɛniθɪŋ ˌvɛdʒəˈtɛriən/",
+      "image": "rednote/live-lep057/06.webp",
+      "sourcePanels": [
+        21
+      ],
+      "focus": "anything vegetarian",
+      "analysis": {
+        "translation": "有素食吗？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — the natural way to ask for a meat-free option in American English and elsewhere.",
+          "evidence": [
+            "“Anything vegetarian” is the idiomatic pronoun + adjective order; “any vegetarian thing” would sound odd.",
+            "“Do you have…?” is the ordinary American question for availability; British speakers might also say “Have you got…?”",
+            "“Vegetarian” as an adjective for food is standard."
+          ]
+        },
+        "terms": [
+          {
+            "term": "anything vegetarian",
+            "chinese": "素食的东西",
+            "ipa": "/ˈɛniθɪŋ ˌvɛdʒəˈtɛriən/",
+            "originalMeaning": "Any meat-free option; the adjective follows the pronoun, as with “something new.” Here it asks whether a vegetarian meal exists.",
+            "synonyms": [
+              "a vegetarian option",
+              "anything meat-free"
+            ],
+            "antonyms": [
+              "anything with meat"
+            ],
+            "examples": [
+              "Does the food truck have anything vegetarian?",
+              "I'll order for the table — is there anything vegetarian my sister could eat?"
+            ],
+            "historicalEvolution": "“Vegetarian” was popularized in Britain in the 1840s with the founding of the Vegetarian Society; placing adjectives after “anything/something” is a long-standing English pattern."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/du ju ˈhæv ˈɛniθɪŋ ˌvɛdʒəˈtɛriən/",
+          "fastIpa": "/dəjə ˈhæv ˈɛniθɪŋ ˌvɛdʒəˈtɛriən/",
+          "carefulSpeakerGuide": "do you HAVE / AN-y-thing veg-e-TAR-i-an",
+          "fastSpeechFeatures": [
+            "“Do you”: both weaken, giving /dəjə/.",
+            "“vegetarian”: often compressed to four syllables, /ˌvɛdʒəˈtɛrjən/, in quick speech."
+          ],
+          "intonationAndChunking": "Do you HAVE / anything vegeTARian? ↗ — yes/no rise at the end; focus on “vegetarian.”",
+          "keyDifference": "Careful speech gives “do you” full vowels; fluent speech reduces it to “d’ya” and lets the main stress land on “-TAR-.”"
+        },
+        "grammar": {
+          "structure": "Yes/no question: auxiliary “Do” + subject “you” + verb “have” + object “anything vegetarian” (pronoun + postposed adjective).",
+          "points": [
+            {
+              "label": "Adjective after indefinite pronoun",
+              "excerpt": "anything vegetarian",
+              "explanation": "Adjectives follow “anything/something/nothing” rather than preceding them, so “vegetarian” comes second."
+            },
+            {
+              "label": "Anything in a question",
+              "excerpt": "Do you have anything",
+              "explanation": "“Anything” is the neutral choice in a genuine question where the answer may be no; “something” would sound like expecting a yes."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a passenger in an airplane seat asking a flight attendant a question with an inquiring gesture, a meal cart with covered trays beside them, soft cabin lighting; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dəjə ˈhæv ˈɛniθɪŋ ˌvɛdʒəˈtɛriən/"
       },
-      {
-       "label": "Error contrast: bare 'need'",
-       "excerpt": "for drinks",
-       "explanation": "The corrected sentence replaces the demand 'I need water' with a category question — the politeness comes from the sentence type, not from adding 'please'."
+      "sourceText": "No meat, please."
+    },
+    {
+      "id": "07",
+      "text": "Yes, we have a vegetarian pasta available.",
+      "speaker": "女空乘",
+      "ipa": "/ˈjɛs wi ˈhæv ə ˌvɛdʒəˈtɛrjən ˈpɑstə əˈveɪləbl̩/",
+      "image": "rednote/live-lep057/07.webp",
+      "sourcePanels": [
+        23
+      ],
+      "focus": "vegetarian pasta",
+      "analysis": {
+        "translation": "有的，我们有素食意面。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural service English in American and other varieties; “a vegetarian pasta” uses “pasta” as a countable dish, which is normal on menus and in service talk.",
+          "evidence": [
+            "“A vegetarian pasta” treats pasta as one dish on the menu, a common count use in restaurant language.",
+            "“Available” at the end is slightly redundant but typical of service register (“We have a table available”).",
+            "“Yes” before the answer directly confirms the question."
+          ]
+        },
+        "terms": [
+          {
+            "term": "vegetarian pasta",
+            "chinese": "素食意面",
+            "ipa": "/ˌvɛdʒəˈtɛriən ˈpɑstə/",
+            "originalMeaning": "A pasta dish made without meat; here it is the meat-free meal option on the flight.",
+            "synonyms": [
+              "meatless pasta",
+              "veggie pasta"
+            ],
+            "antonyms": [
+              "pasta with meat sauce"
+            ],
+            "examples": [
+              "The kids' menu has a vegetarian pasta with tomato sauce.",
+              "I usually make a vegetarian pasta on Mondays."
+            ],
+            "historicalEvolution": "“Pasta” entered English from Italian in the 1870s and became an everyday American word after the mid-twentieth century; “vegetarian” dates from the 1840s."
+          },
+          {
+            "term": "available",
+            "chinese": "可提供的；有的",
+            "ipa": "/əˈveɪləbəl/",
+            "originalMeaning": "Able to be obtained or used right now; here it confirms that the pasta can be served.",
+            "synonyms": [
+              "on offer",
+              "in stock"
+            ],
+            "antonyms": [
+              "unavailable",
+              "sold out"
+            ],
+            "examples": [
+              "Are there any seats available on the earlier train?",
+              "The new model will be available in stores next month."
+            ],
+            "historicalEvolution": "From “avail” (to be of use) + “-able”; the sense ‘obtainable, at hand’ became dominant in the 1800s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈjɛs wi ˈhæv ə ˌvɛdʒəˈtɛriən ˈpɑstə əˈveɪləbəl/",
+          "fastIpa": "/ˈjɛs wi ˈhæv ə ˌvɛdʒəˈtɛrjən ˈpɑstə əˈveɪləbl̩/",
+          "carefulSpeakerGuide": "YES, / we have a veg-e-TAR-i-an PAS-ta / a-VAIL-a-ble",
+          "fastSpeechFeatures": [
+            "“pasta”: American /ˈpɑstə/ with the open “ah” vowel, not British /ˈpæstə/.",
+            "“available”: the final syllable becomes a syllabic /l̩/.",
+            "“vegetarian”: often four syllables, /ˌvɛdʒəˈtɛrjən/."
+          ],
+          "intonationAndChunking": "YES ↘ / we have a vegetarian PASta available ↘ — a quick confirming “yes,” then one falling group with focus on “pasta.”",
+          "keyDifference": "Careful delivery pauses after “Yes” and spells out every syllable of “vegetarian” and “available”; fluent delivery trims both words and keeps a single beat on “PAS-ta.”"
+        },
+        "grammar": {
+          "structure": "Response word “Yes” + clause: subject “we” + verb “have” + object “a vegetarian pasta” + object complement “available.”",
+          "points": [
+            {
+              "label": "Countable use of a mass noun",
+              "excerpt": "a vegetarian pasta",
+              "explanation": "“Pasta” is normally uncountable, but “a pasta” means one pasta dish on the menu."
+            },
+            {
+              "label": "Object complement",
+              "excerpt": "have a vegetarian pasta available",
+              "explanation": "“Available” describes the state of the object after “have,” as in “have a room ready”; it stresses that the dish can be served now."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a flight attendant's hands placing a tray with a steaming dish of penne in tomato sauce and vegetables onto a passenger's fold-down tray table, soft cabin lighting from the window; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈjɛs wi ˈhæv ə ˌvɛdʒəˈtɛrjən ˈpɑstə əˈveɪləbl̩/"
       }
-     ]
     },
-    "naturalSpeechIpa": "/ˈwʌdəjə hæv fər drɪŋks/",
-    "imagePrompt": "Photorealistic photo of an airplane passenger smiling up at a flight attendant beside a drinks cart, asking about the drink options, bright cabin light, medium shot, no text, no logos."
-   },
-   "sourceText": "I need water."
-  },
-  {
-   "id": "03",
-   "text": "We have juice, coffee, tea and water.",
-   "speaker": "女空乘",
-   "ipa": "/wi hæv dʒus ˈkɔfi ti ən ˈwɔɾɚ/",
-   "image": "rednote/live-lep057/03.webp",
-   "sourcePanels": [
-    10
-   ],
-   "focus": "juice, coffee, tea and water",
-   "analysis": {
-    "translation": "我们有橙汁、咖啡、茶和水。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — this is the standard flight-attendant answer to 'What do you have for drinks?': 'We have…' plus a clean list. Spoken American lists run the items with commas and a final 'and', usually without an Oxford comma, exactly as here.",
-     "evidence": [
-      "'We have…' is the service-industry frame for stating what is available.",
-      "The order — juice, coffee, tea, water — runs from featured items to the basic one, a natural service order.",
-      "No article before the drink names: on a menu, drinks are treated as uncountable categories."
-     ]
+    {
+      "id": "08",
+      "text": "Oh, that sounds great!",
+      "speaker": "乘客",
+      "ipa": "/ˈoʊ ðæt saʊnz ˈɡreɪt̚/",
+      "image": "rednote/live-lep057/08.webp",
+      "sourcePanels": [
+        24
+      ],
+      "focus": "sounds great",
+      "analysis": {
+        "translation": "哦，那太好了！",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — an enthusiastic, natural acceptance in American English and elsewhere.",
+          "evidence": [
+            "“That sounds great” is the standard warm way to accept an offer or suggestion.",
+            "“Oh” marks pleased surprise at the news that a vegetarian option exists.",
+            "“That” refers back to the pasta just mentioned."
+          ]
+        },
+        "terms": [
+          {
+            "term": "sound great",
+            "chinese": "听起来很棒；太好了",
+            "ipa": "/ˈsaʊnd ˈɡreɪt/",
+            "originalMeaning": "To seem very appealing from what one has heard; used to accept enthusiastically, as the passenger does with the pasta.",
+            "synonyms": [
+              "sound perfect",
+              "sound wonderful"
+            ],
+            "antonyms": [
+              "sound awful"
+            ],
+            "examples": [
+              "A beach day this weekend? That sounds great.",
+              "Your plan for the kitchen sounds great — when can you start?"
+            ],
+            "historicalEvolution": "“Sound” as a linking verb (‘seem when heard’) dates from the 1600s; “great” as general praise is informal usage from the 1800s onward."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈoʊ ˈðæt saʊndz ˈɡreɪt/",
+          "fastIpa": "/ˈoʊ ðæt saʊnz ˈɡreɪt̚/",
+          "carefulSpeakerGuide": "OH, / that sounds GREAT",
+          "fastSpeechFeatures": [
+            "“sounds”: the /d/ drops between /n/ and /z/, giving /saʊnz/.",
+            "“great”: final /t/ is often unreleased, /ɡreɪt̚/."
+          ],
+          "intonationAndChunking": "OH ↗ / that sounds GREAT ↘ — a bright rise on “Oh,” then a fall with focus on “great.”",
+          "keyDifference": "Careful speech separates “Oh” and pronounces “sounds” fully; fluent speech links them and ends on a clipped, unreleased “great.”"
+        },
+        "grammar": {
+          "structure": "Interjection “Oh” + clause: subject “that” + linking verb “sounds” + adjective “great.”",
+          "points": [
+            {
+              "label": "Linking verb + adjective",
+              "excerpt": "that sounds great",
+              "explanation": "“Sound” links the subject to an adjective; the pronoun “that” points back to the pasta just offered."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium close-up of a passenger in an airplane seat smiling broadly and nodding at a flight attendant who is holding a meal tray, soft daylight through the window; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈoʊ ðæt saʊnz ˈɡreɪt̚/"
+      }
     },
-    "terms": [
-     {
-      "term": "have",
-      "chinese": "有；供应，备有",
-      "ipa": "/hæv/",
-      "originalMeaning": "Here 'have' means 'to offer, to stock': the attendant is not possessing the drinks personally but listing what the airline provides. The same service sense appears later in the episode in 'We have a vegetarian pasta available.'",
-      "synonyms": [
-       "offer",
-       "serve",
-       "stock"
+    {
+      "id": "09",
+      "text": "I will take that.",
+      "speaker": "乘客",
+      "ipa": "/aɪ wəl ˈteɪk ˈðæt̚/",
+      "image": "rednote/live-lep057/09.webp",
+      "sourcePanels": [
+        25
       ],
-      "antonyms": [
-       "be out of",
-       "run out of"
-      ],
-      "examples": [
-       "We have oat milk if you'd prefer that.",
-       "Sorry, we don't have decaf on this flight."
-      ],
-      "historicalEvolution": "From Old English habban, 'to hold, possess'; the commercial sense 'to have available for customers' grew out of holding goods in stock."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/wi hæv dʒus ˈkɔfi ti ənd ˈwɔtɚ/",
-     "fastIpa": "/wi hæv dʒus ˈkɔfi ti ən ˈwɔɾɚ/",
-     "carefulSpeakerGuide": "We HAVE JUICE, COF-fee, TEA and WA-ter.",
-     "fastSpeechFeatures": [
-      "Each list item gets a small rise, with the fall reserved for the last item, 'water'.",
-      "'And' weakens to /ən/ and the 't' in 'water' flaps to /ˈwɔɾɚ/."
-     ],
-     "intonationAndChunking": "We have juice ↗, coffee ↗, tea ↗ and water ↘ — the classic list contour.",
-     "keyDifference": "Careful delivery pauses between items; fluent delivery keeps them in one rising chain until the final fall."
+      "focus": "take that",
+      "analysis": {
+        "translation": "那我就要这个。",
+        "americanEnglish": {
+          "status": "not_american",
+          "explanation": "No — the meaning is right, but the uncontracted “I will” sounds stiff or oddly emphatic when ordering; Americans would say “I'll take that” or “I'll have that, please.”",
+          "evidence": [
+            "In speech, “I will” spelled out implies insistence or a promise; a casual order uses the contraction “I'll.”",
+            "“Take” for choosing an option is natural (“I'll take the pasta”), so only the full form is the issue.",
+            "“I'll have that” is the most common restaurant and in-flight ordering wording."
+          ]
+        },
+        "terms": [
+          {
+            "term": "I'll take (something)",
+            "chinese": "我要（这个）",
+            "ipa": "/aɪl ˈteɪk/",
+            "originalMeaning": "A standard way to choose or order something that is offered or for sale; here the passenger picks the vegetarian pasta.",
+            "synonyms": [
+              "I'll have",
+              "I'll go with"
+            ],
+            "antonyms": [
+              "I'll pass on"
+            ],
+            "examples": [
+              "I'll take the blue one in a medium, please.",
+              "If nobody else wants the last slice, I'll take it."
+            ],
+            "historicalEvolution": "“Take” in the sense ‘accept, choose’ is very old in English; “I'll take…” as a shopping and ordering formula is well established in modern usage."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪ ˈwɪl ˈteɪk ˈðæt/",
+          "fastIpa": "/aɪ wəl ˈteɪk ˈðæt̚/",
+          "carefulSpeakerGuide": "i WILL / TAKE THAT",
+          "fastSpeechFeatures": [
+            "“will”: when unstressed it weakens to /wəl/; stressed, it signals emphasis.",
+            "“that”: final /t/ is unreleased at the end of the phrase, /ðæt̚/."
+          ],
+          "intonationAndChunking": "I will TAKE that ↘ — one falling group; focus on “take” or “that” depending on contrast.",
+          "keyDifference": "Carefully, “will” is a full, stressed word, which sounds emphatic; in fluent speech it shrinks to /wəl/, and most speakers would go further and say “I'll.”"
+        },
+        "grammar": {
+          "structure": "Simple clause: subject “I” + modal “will” + verb “take” + object pronoun “that.”",
+          "points": [
+            {
+              "label": "Will for a decision made now",
+              "excerpt": "I will take",
+              "explanation": "“Will” expresses a decision made at the moment of speaking; “I'm going to take” would suggest an earlier plan. The uncontracted form adds emphasis."
+            },
+            {
+              "label": "Demonstrative pronoun",
+              "excerpt": "that",
+              "explanation": "“That” refers back to the vegetarian pasta just mentioned, avoiding repetition."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a passenger pointing decisively at one of two meal trays a flight attendant is holding out in an airplane aisle, warm cabin lighting; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ wəl ˈteɪk ˈðæt̚/"
+      }
     },
-    "naturalSpeechIpa": "/wi hæv dʒus ˈkɔfi ti ən ˈwɔɾɚ/",
-    "grammar": {
-     "structure": "Simple statement: subject 'We' + verb 'have' + a four-item coordinated object list 'juice, coffee, tea and water'.",
-     "points": [
-      {
-       "label": "Coordinated list",
-       "excerpt": "juice, coffee, tea and water",
-       "explanation": "Items are joined by commas with 'and' before the last one; spoken American English usually omits the Oxford comma before 'and', as here."
+    {
+      "id": "10",
+      "text": "Excuse me, any chance I could get a blanket?",
+      "speaker": "乘客",
+      "ipa": "/ɪkˈskjuz mi ˈɛni ˈtʃæns aɪ kəd ˈɡɛɾə ˈblæŋkɪt̚/",
+      "image": "rednote/live-lep057/10.webp",
+      "sourcePanels": [
+        32,
+        33
+      ],
+      "focus": "any chance I could get",
+      "analysis": {
+        "translation": "不好意思，能麻烦给我一条毯子吗？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural, casual-polite request in American English and elsewhere; “Any chance I could get…?” is a softer alternative to “Could I get…?”",
+          "evidence": [
+            "“Excuse me” is the standard way to get a flight attendant’s attention.",
+            "“Any chance I could…?” is a common informal softener that leaves room for no.",
+            "“Get a blanket” uses “get” for ‘be given,’ normal in American requests (“Can I get a refill?”)."
+          ]
+        },
+        "terms": [
+          {
+            "term": "any chance (that)…?",
+            "chinese": "有没有可能……？能不能……？",
+            "ipa": "/ˈɛni ˈtʃæns/",
+            "originalMeaning": "An informal, polite way to ask whether something is possible, short for “Is there any chance…?”; here it softens the request for a blanket.",
+            "synonyms": [
+              "is it possible…?",
+              "would it be possible…?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Any chance you could give me a ride to the airport tomorrow?",
+              "Any chance they'll extend the deadline?"
+            ],
+            "historicalEvolution": "A clipped form of “Is there any chance (that)…”; the shortened spoken question is modern informal usage."
+          },
+          {
+            "term": "excuse me",
+            "chinese": "打扰一下；不好意思",
+            "ipa": "/ɪkˈskjuz mi/",
+            "originalMeaning": "A polite phrase for getting someone’s attention, interrupting, or apologizing for a small disturbance; here it calls the flight attendant.",
+            "synonyms": [
+              "pardon me",
+              "sorry to bother you"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Excuse me, is this seat taken?",
+              "Excuse me — could you tell me where the restrooms are?"
+            ],
+            "historicalEvolution": "From “excuse” (Old French excuser, from Latin excusare ‘free from blame’); the attention-getting use is centuries old."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪkˈskjuz mi ˈɛni ˈtʃæns aɪ ˈkʊd ˈɡɛt ə ˈblæŋkɪt/",
+          "fastIpa": "/ɪkˈskjuz mi ˈɛni ˈtʃæns aɪ kəd ˈɡɛɾə ˈblæŋkɪt̚/",
+          "carefulSpeakerGuide": "ex-CUSE me, / AN-y CHANCE / i could GET a BLAN-ket",
+          "fastSpeechFeatures": [
+            "“get a”: /t/ flaps before the vowel, giving /ˈɡɛɾə/.",
+            "“could”: unstressed, weakens to /kəd/.",
+            "“blanket”: final /t/ unreleased at the end, /ˈblæŋkɪt̚/."
+          ],
+          "intonationAndChunking": "Excuse ME ↗ / any CHANCE / I could get a BLANket? ↗ — three groups with a polite rising end; focus on “blanket.”",
+          "keyDifference": "Careful speech separates “could get a” word by word; fluent speech reduces “could” and flaps “get a” into “geddu,” keeping stress on “chance” and “blanket.”"
+        },
+        "grammar": {
+          "structure": "Attention formula “Excuse me” + elliptical question “(Is there) any chance” + content clause “(that) I could get a blanket.”",
+          "points": [
+            {
+              "label": "Ellipsis",
+              "excerpt": "any chance I could get a blanket",
+              "explanation": "“Is there” and “that” are dropped; the noun phrase “any chance” plus a clause still works as a question through rising intonation."
+            },
+            {
+              "label": "Tentative could",
+              "excerpt": "I could get",
+              "explanation": "Past-form “could” makes the request more tentative and polite than “can.”"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a passenger in a dim airplane cabin at night, arms folded against the chill, raising a hand to catch the attention of a passing flight attendant, soft reading lights overhead; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪkˈskjuz mi ˈɛni ˈtʃæns aɪ kəd ˈɡɛɾə ˈblæŋkɪt̚/"
       },
-      {
-       "label": "Service sense of 'have'",
-       "excerpt": "We have",
-       "explanation": "'Have' here means 'have available to offer'. The attendant answers in the same frame the passenger used to ask: 'What do you have for drinks?'"
+      "sourceText": "Give me a blanket."
+    },
+    {
+      "id": "11",
+      "text": "Of course, let me get one for you.",
+      "speaker": "男空乘",
+      "ipa": "/əv ˈkɔrs ˈlɛmi ˈɡɛʔ wʌn fɚ ju/",
+      "image": "rednote/live-lep057/11.webp",
+      "sourcePanels": [
+        35
+      ],
+      "focus": "let me get one for you",
+      "analysis": {
+        "translation": "当然，我去给您拿一条。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural, courteous reply from service staff in American English and elsewhere; “Sure, I'll grab you one” is a more casual American version.",
+          "evidence": [
+            "“Of course” agrees warmly and signals the request is no trouble.",
+            "“Let me get one for you” is the standard service offer; “get” means ‘fetch.’",
+            "“One” replaces “a blanket” to avoid repetition."
+          ]
+        },
+        "terms": [
+          {
+            "term": "of course",
+            "chinese": "当然",
+            "ipa": "/əv ˈkɔrs/",
+            "originalMeaning": "Certainly; used to agree readily to a request; here it tells the passenger the blanket is no trouble.",
+            "synonyms": [
+              "certainly",
+              "sure"
+            ],
+            "antonyms": [
+              "no way"
+            ],
+            "examples": [
+              "“Can I borrow your charger?” “Of course — it's in my bag.”",
+              "Of course you can bring a friend to the party."
+            ],
+            "historicalEvolution": "Originally ‘in the ordinary course of things’ (1500s), then ‘naturally, as expected,’ and later the reply ‘certainly.’"
+          },
+          {
+            "term": "let me get (something) for you",
+            "chinese": "我去给您拿",
+            "ipa": "/lɛt mi ˈɡɛt ... fɔr ju/",
+            "originalMeaning": "An offer to fetch something for someone; here the attendant offers to bring a blanket.",
+            "synonyms": [
+              "I'll get you",
+              "I'll bring you"
+            ],
+            "antonyms": [],
+            "examples": [
+              "You look exhausted — let me get you a glass of water.",
+              "Let me get a menu for you while you decide."
+            ],
+            "historicalEvolution": "Combines “let me” (an offer, from “let” ‘allow’) with “get” ‘fetch’; both senses are long established in English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/əv ˈkɔrs ˈlɛt mi ˈɡɛt ˈwʌn fɔr ju/",
+          "fastIpa": "/əv ˈkɔrs ˈlɛmi ˈɡɛʔ wʌn fɚ ju/",
+          "carefulSpeakerGuide": "of COURSE, / LET me GET one / for YOU",
+          "fastSpeechFeatures": [
+            "“let me”: the /t/ drops before /m/, giving /ˈlɛmi/ (“lemme”).",
+            "“get one”: /t/ becomes a glottal stop before /w/, /ˈɡɛʔ wʌn/.",
+            "“of” and “for”: weak forms /əv/ and /fɚ/."
+          ],
+          "intonationAndChunking": "of COURSE ↘ / let me GET one for you ↘ — two falling groups; focus on “get.”",
+          "keyDifference": "Careful delivery pronounces “let me” and “get one” with clear /t/s; fluent delivery turns them into “lemme” and a glottal “ge’ one.”"
+        },
+        "grammar": {
+          "structure": "Response formula “Of course” + imperative-form offer: “let” + object “me” + bare infinitive “get” + object “one” + prepositional phrase “for you.”",
+          "points": [
+            {
+              "label": "Let me + bare infinitive",
+              "excerpt": "let me get one for you",
+              "explanation": "“Let me” followed by a verb without “to” makes an offer to act; it is friendlier than “I will get you one.”"
+            },
+            {
+              "label": "Substitute pronoun one",
+              "excerpt": "one",
+              "explanation": "“One” stands for “a blanket,” replacing a countable noun phrase already mentioned."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a smiling male flight attendant reaching into an open overhead bin for a folded blanket while a seated passenger looks up gratefully, dim evening cabin lighting; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əv ˈkɔrs ˈlɛmi ˈɡɛʔ wʌn fɚ ju/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a flight attendant beside a drinks cart in an airplane cabin listing the drink options to a passenger, bright cabin light, medium shot, no text, no logos."
-   }
-  },
-  {
-   "id": "04",
-   "text": "Juice sounds good, thank you.",
-   "speaker": "乘客",
-   "ipa": "/dʒus saʊndz ɡʊd ˈθæŋkjə/",
-   "image": "rednote/live-lep057/04.webp",
-   "sourcePanels": [
-    12
-   ],
-   "focus": "sounds good",
-   "analysis": {
-    "translation": "橙汁听起来不错，谢谢。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'sounds good' is the everyday American way to accept one option from a list you have just heard. Because the choice was spoken, not read, Americans say 'sounds good' rather than 'looks good'; the phrase signals cheerful acceptance, not a judgment about sound.",
-     "evidence": [
-      "'sounds good' is the set spoken-acceptance formula after hearing options, plans or suggestions.",
-      "The drink name stands alone as the subject ('Juice sounds good') — no article is needed for an uncountable drink offered from a list."
-     ]
-    },
-    "terms": [
-     {
-      "term": "sounds good",
-      "chinese": "听起来不错；就它了",
-      "ipa": "/saʊndz ɡʊd/",
-      "originalMeaning": "A response formula meaning 'that option appeals to me; I'll take it'. It answers heard information, so the verb is 'sound', not 'look' or 'seem'.",
-      "synonyms": [
-       "sounds great",
-       "that works for me"
+    {
+      "id": "12",
+      "text": "Could you help me with my luggage?",
+      "speaker": "乘客",
+      "ipa": "/kʊdʒə ˈhɛlp mi wɪð mə ˈlʌɡɪdʒ/",
+      "image": "rednote/live-lep057/12.webp",
+      "sourcePanels": [
+        41,
+        42
       ],
-      "antonyms": [
-       "sounds awful",
-       "that won't work"
-      ],
-      "examples": [
-       "A window seat just opened up. — Sounds good!",
-       "We can leave at six instead. — Sounds good to me."
-      ],
-      "historicalEvolution": "Sound as a verb of perception comes from Latin sonus via French; the evaluative idiom 'sounds good' is a modern conversational extension of judging by what one hears."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/dʒus saʊndz ɡʊd ˈθæŋk ju/",
-     "fastIpa": "/dʒus saʊndz ɡʊd ˈθæŋkjə/",
-     "carefulSpeakerGuide": "JUICE SOUNDS GOOD, THANK you",
-     "fastSpeechFeatures": [
-      "'thank you' compresses to /ˈθæŋkjə/ at conversational speed.",
-      "The /dz/ of 'sounds' links straight into 'good' without a pause."
-     ],
-     "intonationAndChunking": "Juice sounds good ↘, / thank you ↘ — two short falling groups: decision, then gratitude.",
-     "keyDifference": "Fluent delivery runs 'sounds good' as one unit; careful delivery adds a pause after 'good' that can sound oddly formal."
-    },
-    "grammar": {
-     "structure": "Declarative clause 'Juice sounds good' (subject + linking verb 'sounds' + adjective complement) followed by the elliptical courtesy formula 'thank you'.",
-     "points": [
-      {
-       "label": "Perception linking verb",
-       "excerpt": "sounds good",
-       "explanation": "'Sound + adjective' reports an impression from heard information; compare 'looks good' (seen) and 'smells good' (smelled) — the verb must match how you learned of the option."
+      "focus": "help me with my luggage",
+      "analysis": {
+        "translation": "能帮我弄一下行李吗？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural, polite request in American English and elsewhere.",
+          "evidence": [
+            "“Could you…?” is the standard polite form for asking a favor.",
+            "“Help me with my luggage” uses “help (someone) with (something),” the idiomatic way to ask for help with a task or object.",
+            "“Luggage” is uncountable; Americans also often say “my bag” for a single carry-on."
+          ]
+        },
+        "terms": [
+          {
+            "term": "help (someone) with (something)",
+            "chinese": "帮（某人）弄／搬（某物）",
+            "ipa": "/ˈhɛlp ... wɪð/",
+            "originalMeaning": "To assist someone with a task or an object that needs handling; here it means lifting or stowing the passenger’s luggage.",
+            "synonyms": [
+              "give someone a hand with",
+              "assist with"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can you help me with these groceries?",
+              "My brother helped me with my resume last week."
+            ],
+            "historicalEvolution": "“Help” is Old English helpan; “with” marking the task or object is a long-standing pattern."
+          },
+          {
+            "term": "luggage",
+            "chinese": "行李",
+            "ipa": "/ˈlʌɡɪdʒ/",
+            "originalMeaning": "The bags and suitcases a traveler carries; an uncountable noun, so “a piece of luggage,” never “a luggage.”",
+            "synonyms": [
+              "baggage",
+              "bags"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We had so much luggage that it barely fit in the trunk.",
+              "Don't leave your luggage unattended in the terminal."
+            ],
+            "historicalEvolution": "Formed in the late 1500s from “lug” (to drag) + “-age,” originally suggesting heavy things to be hauled."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈkʊd ju ˈhɛlp mi wɪð maɪ ˈlʌɡɪdʒ/",
+          "fastIpa": "/kʊdʒə ˈhɛlp mi wɪð mə ˈlʌɡɪdʒ/",
+          "carefulSpeakerGuide": "could you HELP me / with my LUG-gage",
+          "fastSpeechFeatures": [
+            "“Could you”: /d/ + /j/ fuse into /dʒ/, giving /kʊdʒə/.",
+            "“my”: often weakens to /mə/ before the stressed noun."
+          ],
+          "intonationAndChunking": "Could you HELP me / with my LUGgage? ↗ — a polite rise; focus on “help” and “luggage.”",
+          "keyDifference": "Careful speech says “could you” as two words; fluent speech says “couldja” and lightens “my,” keeping beats on “help” and “lug-.”"
+        },
+        "grammar": {
+          "structure": "Yes/no question: modal “Could” + subject “you” + verb “help” + object “me” + prepositional phrase “with my luggage.”",
+          "points": [
+            {
+              "label": "Could for a polite request",
+              "excerpt": "Could you help me",
+              "explanation": "Past-form “could” makes the request softer than “Can you…”; it is not about past time."
+            },
+            {
+              "label": "Uncountable noun",
+              "excerpt": "my luggage",
+              "explanation": "“Luggage” has no plural and takes no “a”; it covers one bag or several."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a passenger in an airplane aisle struggling to lift a carry-on suitcase toward an open overhead bin, glancing toward a nearby flight attendant, natural cabin lighting; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kʊdʒə ˈhɛlp mi wɪð mə ˈlʌɡɪdʒ/"
       },
-      {
-       "label": "Bare mass noun as subject",
-       "excerpt": "Juice sounds good",
-       "explanation": "Drink names used as mass nouns take no article when they mean the substance in general: 'Juice sounds good', 'Coffee keeps me awake'."
+      "sourceText": "Help me with my bag."
+    },
+    {
+      "id": "13",
+      "text": "Sure, let me help you.",
+      "speaker": "男空乘",
+      "ipa": "/ˈʃʊr ˈlɛmi ˈhɛlp ju/",
+      "image": "rednote/live-lep057/13.webp",
+      "sourcePanels": [
+        45
+      ],
+      "focus": "let me help you",
+      "analysis": {
+        "translation": "好的，我来帮您。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; “Sure” as a ready yes is especially frequent in American speech, and “Sure, here, let me get that” is a common variant.",
+          "evidence": [
+            "“Sure” is the casual, friendly way to agree to a request, very common in American English.",
+            "“Let me help you” is the standard offer to assist."
+          ]
+        },
+        "terms": [
+          {
+            "term": "sure",
+            "chinese": "好的；没问题",
+            "ipa": "/ʃʊr/",
+            "originalMeaning": "An informal ‘yes’ or ‘certainly’ in reply to a request; here it accepts the passenger’s request at once.",
+            "synonyms": [
+              "of course",
+              "no problem"
+            ],
+            "antonyms": [
+              "no",
+              "sorry, I can't"
+            ],
+            "examples": [
+              "“Can you save me a seat?” “Sure.”",
+              "Sure, I can pick up milk on the way home."
+            ],
+            "historicalEvolution": "From Old French seur ‘safe, certain’; the reply use ‘yes, certainly’ became common in American English in the 1800s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈʃʊr ˈlɛt mi ˈhɛlp ju/",
+          "fastIpa": "/ˈʃʊr ˈlɛmi ˈhɛlp ju/",
+          "carefulSpeakerGuide": "SURE, / let me HELP you",
+          "fastSpeechFeatures": [
+            "“let me”: /t/ drops before /m/, giving /ˈlɛmi/.",
+            "“Sure”: many Americans say /ʃʊr/, others /ʃɝ/."
+          ],
+          "intonationAndChunking": "SURE ↘ / let me HELP you ↘ — two short falling groups; focus on “help.”",
+          "keyDifference": "Careful speech keeps the /t/ in “let”; fluent speech says “lemme help you” as one quick phrase."
+        },
+        "grammar": {
+          "structure": "Response word “Sure” + offer: “let” + “me” + bare infinitive “help” + object “you.”",
+          "points": [
+            {
+              "label": "Let me + bare infinitive",
+              "excerpt": "let me help you",
+              "explanation": "“Let me” plus a bare verb offers to do something; “help” takes no “to” after “let.”"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a male flight attendant lifting a passenger's carry-on suitcase into an overhead bin while the passenger smiles in thanks, natural cabin lighting; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈʃʊr ˈlɛmi ˈhɛlp ju/"
       }
-     ]
     },
-    "naturalSpeechIpa": "/dʒus saʊndz ɡʊd ˈθæŋkjə/",
-    "imagePrompt": "Photorealistic photo of a smiling airplane passenger nodding as a flight attendant pours orange juice into a cup on a tray table, natural cabin light, close medium shot, no text, no logos."
-   }
-  },
-  {
-   "id": "05",
-   "text": "What would you like for your meal?",
-   "speaker": "女空乘",
-   "ipa": "/wʌt wʊdʒə laɪk fər jər mil/",
-   "image": "rednote/live-lep057/05.webp",
-   "sourcePanels": [
-    15
-   ],
-   "focus": "would you like",
-   "analysis": {
-    "translation": "您想吃点什么？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'What would you like…?' is the polite service question in American English. The modal 'would' softens the request compared with 'What do you want?', which can sound blunt or even annoyed outside intimate settings. Attendants, servers and hosts default to the 'would like' frame.",
-     "evidence": [
-      "'would like' is the polite counterpart of 'want' throughout American service speech.",
-      "'for your meal' scopes the choice to the meal service, the same 'for + category' frame as 'for drinks'."
-     ]
-    },
-    "terms": [
-     {
-      "term": "would like",
-      "chinese": "想要（礼貌说法）",
-      "ipa": "/wʊd laɪk/",
-      "originalMeaning": "The polite volition formula: 'What would you like?' asks about preference without pressure. In answers it contracts: 'I'd like the pasta.'",
-      "synonyms": [
-       "would care for",
-       "would prefer"
+    {
+      "id": "14",
+      "text": "Excuse me, where can I find the USB port?",
+      "speaker": "乘客",
+      "ipa": "/ɪkˈskjuz mi ˈwɛr kən aɪ ˈfaɪn ðə ˌjuɛsˈbi ˈpɔrt̚/",
+      "image": "rednote/live-lep057/14.webp",
+      "sourcePanels": [
+        52,
+        53
       ],
-      "antonyms": [
-       "demand",
-       "insist on"
-      ],
-      "examples": [
-       "What would you like to drink?",
-       "I'd like a window seat, please."
-      ],
-      "historicalEvolution": "Would is the past form of will (Old English willan, 'to wish, want'); using the past form for present politeness is the classic English 'distance makes it softer' pattern."
-     },
-     {
-      "term": "for your meal",
-      "chinese": "作为您的餐食",
-      "ipa": "/fər jər mil/",
-      "originalMeaning": "The preposition 'for' marks the category the choice belongs to — here the meal service, as opposed to drinks or snacks.",
-      "synonyms": [
-       "with your meal",
-       "as your meal"
-      ],
-      "antonyms": [],
-      "examples": [
-       "What would you like for dessert?",
-       "We have two options for your meal today."
-      ],
-      "historicalEvolution": "For has marked purpose and category since Old English; the service usage 'X for your meal' is a direct descendant."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/wʌt wʊd ju laɪk fɔr jɔr mil/",
-     "fastIpa": "/wʌt wʊdʒə laɪk fər jər mil/",
-     "carefulSpeakerGuide": "WHAT would you LIKE for your MEAL?",
-     "fastSpeechFeatures": [
-      "'would you' palatalizes toward /wʊdʒə/ in fluent speech.",
-      "'for your' reduces to /fər jər/; 'meal' carries the final fall."
-     ],
-     "intonationAndChunking": "What would you like / for your meal? ↗ — polite service questions rise gently.",
-     "keyDifference": "Careful delivery keeps 'would you' separate; fluent delivery merges them and weakens 'for your' to a quick /fər jər/."
-    },
-    "grammar": {
-     "structure": "Wh-question with modal: 'What' (object) + 'would' + subject 'you' + base verb 'like' + prepositional phrase 'for your meal'.",
-     "points": [
-      {
-       "label": "Polite modal question",
-       "excerpt": "What would you like",
-       "explanation": "'Would you like' asks about a preference the hearer is free to state; 'What do you want' asks about desire and can sound demanding — the modal is doing social work, not time work."
+      "focus": "where can I find",
+      "analysis": {
+        "translation": "不好意思，USB 接口在哪儿？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural, polite question in American English and elsewhere; “Where's the USB port?” is the more casual version.",
+          "evidence": [
+            "“Where can I find…?” is a standard polite way to ask where something is located.",
+            "“USB port” is the normal term for the charging socket on a seat or device.",
+            "“Excuse me” first is the usual courtesy when addressing staff."
+          ]
+        },
+        "terms": [
+          {
+            "term": "Where can I find…?",
+            "chinese": "……在哪里？",
+            "ipa": "/ˈwɛr kæn aɪ ˈfaɪnd/",
+            "originalMeaning": "A polite way to ask where something is located, common in stores, airports, and hotels; here it asks for the charging port.",
+            "synonyms": [
+              "Where is…?",
+              "Where would I find…?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Where can I find the gluten-free bread?",
+              "Excuse me, where can I find the elevators?"
+            ],
+            "historicalEvolution": "“Find” in the sense ‘locate’ is Old English; the polite question with “can” is ordinary modern usage."
+          },
+          {
+            "term": "USB port",
+            "chinese": "USB 接口",
+            "ipa": "/ˌjuɛsˈbi ˌpɔrt/",
+            "originalMeaning": "A socket for plugging in a USB cable to charge or connect a device; here the outlet on the airplane seat.",
+            "synonyms": [
+              "charging port",
+              "USB outlet"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The hotel lamp has a USB port built into the base.",
+              "My laptop only has one USB port, so I need an adapter."
+            ],
+            "historicalEvolution": "USB (Universal Serial Bus) was introduced in 1996; “port” for a connection point on a computer dates from the 1960s, from “port” ‘opening, gateway.’"
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪkˈskjuz mi ˈwɛr kæn aɪ ˈfaɪnd ðə ˌjuɛsˈbi ˈpɔrt/",
+          "fastIpa": "/ɪkˈskjuz mi ˈwɛr kən aɪ ˈfaɪn ðə ˌjuɛsˈbi ˈpɔrt̚/",
+          "carefulSpeakerGuide": "ex-CUSE me, / WHERE can i FIND / the u-s-B PORT",
+          "fastSpeechFeatures": [
+            "“can”: unstressed, weakens to /kən/.",
+            "“find the”: the /d/ before /ð/ is often dropped, giving /ˈfaɪn ðə/.",
+            "“USB”: stress falls on the last letter, /ˌjuɛsˈbi/."
+          ],
+          "intonationAndChunking": "Excuse ME / where can I FIND / the USB PORT? ↘ — a wh-question falling at the end; focus on “USB port.”",
+          "keyDifference": "Careful delivery separates every word and releases the /d/ in “find”; fluent delivery weakens “can,” drops that /d/, and ends on a clipped “port.”"
+        },
+        "grammar": {
+          "structure": "Attention formula “Excuse me” + wh-question: “where” + modal “can” + subject “I” + verb “find” + object “the USB port.”",
+          "points": [
+            {
+              "label": "Wh-question with modal can",
+              "excerpt": "where can I find",
+              "explanation": "The modal comes before the subject in the question; “can I find” frames the question around the speaker’s need, sounding softer than “Where is…?”"
+            },
+            {
+              "label": "Definite article",
+              "excerpt": "the USB port",
+              "explanation": "“The” assumes each seat has a specific port; “a USB port” would ask whether one exists at all."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, medium close-up of a passenger in an airplane seat holding a phone and a charging cable, looking around the seatback screen in front of them with a puzzled expression, a flight attendant approaching, soft cabin lighting; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪkˈskjuz mi ˈwɛr kən aɪ ˈfaɪn ðə ˌjuɛsˈbi ˈpɔrt̚/"
       },
-      {
-       "label": "Category preposition",
-       "excerpt": "for your meal",
-       "explanation": "'For + noun' names the slot the choice fills, letting one question cover the whole meal service."
+      "sourceText": "How do I charge my phone?"
+    },
+    {
+      "id": "15",
+      "text": "It should be right below the screen in front of you.",
+      "speaker": "男空乘",
+      "ipa": "/ɪʔ ʃəd bi ˈraɪʔ bəˈloʊ ðə ˈskrin ɪn ˈfrʌnəv jə/",
+      "image": "rednote/live-lep057/15.webp",
+      "sourcePanels": [
+        55
+      ],
+      "focus": "right below",
+      "analysis": {
+        "translation": "应该就在您前面屏幕的正下方。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, helpful directions in American English and elsewhere.",
+          "evidence": [
+            "“Should be” gives a confident but not absolute answer, the normal hedge when pointing out something one expects to be there.",
+            "“Right below” uses “right” to mean ‘directly,’ very common in spoken directions.",
+            "“The screen in front of you” is the idiomatic way to refer to the seatback screen."
+          ]
+        },
+        "terms": [
+          {
+            "term": "right below",
+            "chinese": "正下方",
+            "ipa": "/ˈraɪt bəˈloʊ/",
+            "originalMeaning": "Directly underneath; “right” intensifies a preposition of place (right here, right next to). Here it pinpoints the port under the screen.",
+            "synonyms": [
+              "directly below",
+              "just under"
+            ],
+            "antonyms": [
+              "right above"
+            ],
+            "examples": [
+              "The light switch is right below the thermostat.",
+              "Our apartment is right below theirs, so we hear everything."
+            ],
+            "historicalEvolution": "“Right” meaning ‘directly, exactly’ before adverbs and prepositions dates from Old and Middle English and remains especially common in American speech."
+          },
+          {
+            "term": "should (expectation)",
+            "chinese": "应该（会）",
+            "ipa": "/ʃʊd/",
+            "originalMeaning": "Used to say something is probably true or expected, without full certainty; here the attendant expects the port to be under the screen.",
+            "synonyms": [
+              "ought to",
+              "is probably"
+            ],
+            "antonyms": [
+              "shouldn't"
+            ],
+            "examples": [
+              "The package should arrive by Friday.",
+              "Try the second drawer — the scissors should be in there."
+            ],
+            "historicalEvolution": "“Should” was originally the past of “shall” (Old English sceolde); its uses for obligation and probability developed in Middle English."
+          },
+          {
+            "term": "in front of",
+            "chinese": "在……前面",
+            "ipa": "/ɪn ˈfrʌnt əv/",
+            "originalMeaning": "At or near the front side of someone or something; here it identifies the screen on the seatback facing the passenger.",
+            "synonyms": [
+              "ahead of",
+              "facing"
+            ],
+            "antonyms": [
+              "behind"
+            ],
+            "examples": [
+              "There's a coffee shop in front of the library.",
+              "Don't talk on the phone in front of the kids like that."
+            ],
+            "historicalEvolution": "From “front” (Latin frons ‘forehead’); the compound preposition “in front of” is established by the 1600s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪt ˈʃʊd bi ˈraɪt bəˈloʊ ðə ˈskrin ɪn ˈfrʌnt əv ju/",
+          "fastIpa": "/ɪʔ ʃəd bi ˈraɪʔ bəˈloʊ ðə ˈskrin ɪn ˈfrʌnəv jə/",
+          "carefulSpeakerGuide": "it should be RIGHT be-LOW the SCREEN / in FRONT of you",
+          "fastSpeechFeatures": [
+            "“It should” and “right below”: /t/ becomes a glottal stop before a consonant, /ɪʔ/ and /raɪʔ/.",
+            "“front of”: the /t/ after /n/ drops and links to the vowel, giving /ˈfrʌnəv/.",
+            "“should” and “you”: weak forms /ʃəd/ and /jə/."
+          ],
+          "intonationAndChunking": "It should be RIGHT below the SCREEN ↘ / in FRONT of you ↘ — two falling groups; focus on “right below” and “screen.”",
+          "keyDifference": "Careful speech keeps every /t/ and full vowels; fluent speech glottalizes “it” and “right,” says “fronnuv you,” and stresses only “right,” “screen,” and “front.”"
+        },
+        "grammar": {
+          "structure": "Main clause: subject “It” + modal “should” + “be” + place phrase “right below the screen,” with the noun “screen” modified by the prepositional phrase “in front of you.”",
+          "points": [
+            {
+              "label": "Epistemic should",
+              "excerpt": "It should be",
+              "explanation": "“Should” here expresses expectation, not obligation; it sounds less certain than “It's” and less doubtful than “It might be.”"
+            },
+            {
+              "label": "Intensifier right + preposition",
+              "excerpt": "right below",
+              "explanation": "“Right” sharpens the location to ‘directly’; without it the position is vaguer."
+            },
+            {
+              "label": "Prepositional phrase as noun modifier",
+              "excerpt": "the screen in front of you",
+              "explanation": "“In front of you” identifies which screen is meant, following the noun as English place modifiers do."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photo, close-up from a passenger's seat of a seatback entertainment screen with a small charging port beneath it, a flight attendant's hand pointing to the port, the passenger's hand holding a cable nearby, soft cabin lighting; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪʔ ʃəd bi ˈraɪʔ bəˈloʊ ðə ˈskrin ɪn ˈfrʌnəv jə/"
       }
-     ]
-    },
-    "naturalSpeechIpa": "/wʌt wʊdʒə laɪk fər jər mil/",
-    "imagePrompt": "Photorealistic photo of a flight attendant holding a meal tray and politely asking a seated passenger about her meal choice, airplane cabin, warm natural light, medium shot, no text, no logos."
-   }
-  },
-  {
-   "id": "06",
-   "text": "Do you have anything vegetarian?",
-   "speaker": "乘客",
-   "ipa": "/dəjə hæv ˈɛniθɪŋ ˌvɛdʒəˈtɛriən/",
-   "image": "rednote/live-lep057/06.webp",
-   "sourcePanels": [
-    21
-   ],
-   "focus": "anything vegetarian",
-   "analysis": {
-    "translation": "你们有素食的吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — this is exactly how an American passenger asks for a meatless option, and it replaces the error demonstration 'No meat, please.' The blunt version only states a refusal and leaves the attendant guessing; the corrected version asks positively for a category — 'anything vegetarian' — which the attendant can actually answer with a dish, as she does in the next line.",
-     "evidence": [
-      "'Do you have anything + adjective?' is the standard American frame for asking whether a category of item exists.",
-      "'vegetarian' works as a postposed adjective after 'anything' and as the name of the dish category.",
-      "The error version 'No meat, please' is a bare prohibition; Americans soften refusals by asking for the alternative instead."
-     ]
-    },
-    "terms": [
-     {
-      "term": "anything vegetarian",
-      "chinese": "任何素食的东西",
-      "ipa": "/ˈɛniˌθɪŋ ˌvɛdʒəˈtɛriən/",
-      "originalMeaning": "'Anything + adjective' is the pattern for an open-category request: anything vegetarian, anything cheaper, anything gluten-free. The adjective follows the indefinite pronoun, never precedes it.",
-      "synonyms": [
-       "any vegetarian options",
-       "a meatless option"
-      ],
-      "antonyms": [
-       "anything with meat"
-      ],
-      "examples": [
-       "Do you have anything vegetarian on the menu?",
-       "Is there anything cheaper in a smaller size?"
-      ],
-      "historicalEvolution": "The pronoun + postposed adjective order is a survival of older English word order, kept alive in everyday phrases like 'anything else', 'something new'."
-     },
-     {
-      "term": "vegetarian",
-      "chinese": "素食的；素食者",
-      "ipa": "/ˌvɛdʒəˈtɛriən/",
-      "originalMeaning": "As an adjective it labels dishes without meat; as a noun it names the person. On US menus it does not guarantee vegan — eggs and dairy may still be included.",
-      "synonyms": [
-       "meatless",
-       "plant-based (stronger)"
-      ],
-      "antonyms": [
-       "meat-based",
-       "carnivore (noun, joking)"
-      ],
-      "examples": [
-       "We have one vegetarian entrée tonight.",
-       "She's vegetarian, so hold the bacon bits."
-      ],
-      "historicalEvolution": "Vegetarian was popularized in the 1840s by the British Vegetarian Society, built on vegetable + -arian on the model of words like humanitarian."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/du ju hæv ˈɛniˌθɪŋ ˌvɛdʒəˈtɛriən/",
-     "fastIpa": "/dəjə hæv ˈɛniθɪŋ ˌvɛdʒəˈtɛriən/",
-     "carefulSpeakerGuide": "Do you HAVE ANY-thing vege-TAR-i-an?",
-     "fastSpeechFeatures": [
-      "'Do you' compresses to /dəjə/; 'have' keeps the main early stress.",
-      "'vegetarian' stresses the third syllable: ve-ge-TAR-i-an."
-     ],
-     "intonationAndChunking": "Do you have / anything vegetarian? ↗ — yes–no questions rise at the end.",
-     "keyDifference": "Fluent delivery lightens the opening 'do you have' and puts the weight on 'vegetarian', the word that carries the request."
-    },
-    "grammar": {
-     "structure": "Yes–no question: auxiliary 'Do' + subject 'you' + verb 'have' + object 'anything vegetarian' (indefinite pronoun + postposed adjective).",
-     "points": [
-      {
-       "label": "Postposed adjective after indefinite pronouns",
-       "excerpt": "anything vegetarian",
-       "explanation": "Adjectives follow indefinite pronouns in English: 'something hot', 'nothing new', 'anything vegetarian'. '*Vegetarian anything' is impossible — this is the point learners most often reverse."
-      },
-      {
-       "label": "Positive request replaces bare refusal",
-       "excerpt": "Do you have anything",
-       "explanation": "The corrected sentence asks for what exists instead of prohibiting what doesn't ('No meat'), giving the attendant an answerable question."
-      }
-     ]
-    },
-    "naturalSpeechIpa": "/dəjə hæv ˈɛniθɪŋ ˌvɛdʒəˈtɛriən/",
-    "imagePrompt": "Photorealistic photo of an airplane passenger politely asking a flight attendant whether a vegetarian meal is available, meal cart beside them, natural cabin light, medium shot, no text, no logos."
-   },
-   "sourceText": "No meat, please."
-  },
-  {
-   "id": "07",
-   "text": "Yes, we have a vegetarian pasta available.",
-   "speaker": "女空乘",
-   "ipa": "/jɛs wi hæv ə ˌvɛdʒəˈtɛriən ˈpɑstə əˈveɪləbəl/",
-   "image": "rednote/live-lep057/07.webp",
-   "sourcePanels": [
-    23
-   ],
-   "focus": "vegetarian pasta",
-   "analysis": {
-    "translation": "是的，我们有素食意面可以供应。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — a natural attendant's answer: a short 'Yes', then the specific dish, with 'available' closing the sentence to confirm it can actually be served now. American service speech often ends offers with 'available' to distinguish what exists on the menu from what is in stock on this flight.",
-     "evidence": [
-      "Final 'available' is a service-speech staple: 'We have two seats available', 'There's a vegetarian option available'.",
-      "The dish is named concretely ('a vegetarian pasta') rather than repeated as the abstract category."
-     ]
-    },
-    "terms": [
-     {
-      "term": "available",
-      "chinese": "可供应的；现有的",
-      "ipa": "/əˈveɪləbəl/",
-      "originalMeaning": "Postposed after the item, 'available' means 'in stock and offerable right now'. It is the word that turns a menu item into a real option.",
-      "synonyms": [
-       "in stock",
-       "on hand"
-      ],
-      "antonyms": [
-       "sold out",
-       "unavailable"
-      ],
-      "examples": [
-       "We have a vegetarian pasta available.",
-       "Sorry, the aisle seats are no longer available."
-      ],
-      "historicalEvolution": "Available comes from avail (Old French valoir, Latin valēre, 'to be strong, be worth') plus -able: originally 'of use', now simply 'ready to be had'."
-     },
-     {
-      "term": "pasta",
-      "chinese": "意面（统称）",
-      "ipa": "/ˈpɑstə/",
-      "originalMeaning": "The general American word for Italian noodle dishes. An attendant says 'a vegetarian pasta' the way she might say 'a chicken pasta' — the indefinite article treats the dish as one countable menu item.",
-      "synonyms": [
-       "noodle dish"
-      ],
-      "antonyms": [],
-      "examples": [
-       "The pasta comes with a small salad.",
-       "Would you like the pasta or the chicken?"
-      ],
-      "historicalEvolution": "Pasta is borrowed from Italian pasta, 'dough, paste', from Latin pasta and Greek pastē, 'barley porridge' — the dough word became the dish word."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/jɛs wi hæv ə ˌvɛdʒəˈtɛriən ˈpɑstə əˈveɪləbəl/",
-     "fastIpa": "/jɛs wi hæv ə ˌvɛdʒəˈtɛriən ˈpɑstə əˈveɪləbəl/",
-     "carefulSpeakerGuide": "YES, we HAVE a vege-TAR-i-an PAS-ta a-VAIL-a-ble",
-     "fastSpeechFeatures": [
-      "Unstressed 'a' reduces to /ə/ twice; the sentence rhythm lands on 'pasta' and 'available'.",
-      "The final '-able' weakens to /əbəl/ in fluent speech."
-     ],
-     "intonationAndChunking": "Yes ↘, / we have a vegetarian pasta / available ↘ — a confirming fall on 'available' closes the offer.",
-     "keyDifference": "Careful delivery spells out every syllable of 'available'; fluent delivery keeps its stress on 'vail' and lets the ending blur."
-    },
-    "grammar": {
-     "structure": "Declarative: 'Yes' (response particle) + subject 'we' + verb 'have' + object noun phrase 'a vegetarian pasta' + postposed adjective 'available'.",
-     "points": [
-      {
-       "label": "Postposed 'available'",
-       "excerpt": "a vegetarian pasta available",
-       "explanation": "Like the pronoun pattern in 'anything vegetarian', 'available' can follow the noun it describes; in service answers this order sounds crisper than 'an available vegetarian pasta'."
-      },
-      {
-       "label": "Concrete answer to a category question",
-       "excerpt": "a vegetarian pasta",
-       "explanation": "The passenger asked for a category ('anything vegetarian'); the attendant answers with one concrete member of it, which is what makes the exchange move forward."
-      }
-     ]
-    },
-    "naturalSpeechIpa": "/jɛs wi hæv ə ˌvɛdʒəˈtɛriən ˈpɑstə əˈveɪləbəl/",
-    "imagePrompt": "Photorealistic photo of a flight attendant presenting a tray with a pasta meal to a passenger in an airplane cabin, natural light, medium shot, no text, no logos."
-   }
-  },
-  {
-   "id": "08",
-   "text": "Oh, that sounds great!",
-   "speaker": "乘客",
-   "ipa": "/oʊ ðət saʊndz ɡreɪt/",
-   "image": "rednote/live-lep057/08.webp",
-   "sourcePanels": [
-    24
-   ],
-   "focus": "sounds great",
-   "analysis": {
-    "translation": "哦，那太好了！",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the natural American reaction to good news about an option. 'That sounds great' upgrades 'sounds good' one notch: 'great' shows real enthusiasm, and the discourse marker 'Oh' marks the news as just-received. It is the emotional beat before the passenger commits with 'I will take that.'",
-     "evidence": [
-      "'Oh' at the start signals a reaction to new information, a hallmark of natural spoken American English.",
-      "'sounds great' (not 'sounds well') — 'great' is the adjective this idiom takes."
-     ]
-    },
-    "terms": [
-     {
-      "term": "sounds great",
-      "chinese": "听起来太棒了",
-      "ipa": "/saʊndz ɡreɪt/",
-      "originalMeaning": "The enthusiastic form of the 'sound + adjective' reaction family (sounds good / great / perfect / awful). Choose the adjective to grade your enthusiasm.",
-      "synonyms": [
-       "sounds perfect",
-       "sounds wonderful"
-      ],
-      "antonyms": [
-       "sounds terrible",
-       "sounds like a hassle"
-      ],
-      "examples": [
-       "They have a vegetarian option. — That sounds great!",
-       "We could switch to the earlier flight. — Sounds great."
-      ],
-      "historicalEvolution": "Great descends from Old English grēat, 'large, coarse'; its general 'excellent' sense is a much later, chiefly colloquial development that now dominates spoken reactions."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/oʊ ðæt saʊndz ɡreɪt/",
-     "fastIpa": "/oʊ ðət saʊndz ɡreɪt/",
-     "carefulSpeakerGuide": "OH, that SOUNDS GREAT!",
-     "fastSpeechFeatures": [
-      "Unstressed 'that' reduces to /ðət/.",
-      "The exclamation lands hard on 'great' with a wide pitch drop."
-     ],
-     "intonationAndChunking": "Oh ↗ / that sounds great ↘! — surprise rises on 'Oh', then a warm fall.",
-     "keyDifference": "Fluent delivery makes it one quick burst; careful delivery with even syllables sounds flat and less pleased."
-    },
-    "grammar": {
-     "structure": "Exclamatory declarative: interjection 'Oh' + demonstrative subject 'that' + linking verb 'sounds' + adjective complement 'great'.",
-     "points": [
-      {
-       "label": "Demonstrative 'that' for just-heard information",
-       "excerpt": "that sounds great",
-       "explanation": "'That' points back to the attendant's immediately preceding words; '*it sounds great' would be possible but less warm — 'that' treats her sentence as the thing being praised."
-      }
-     ]
-    },
-    "naturalSpeechIpa": "/oʊ ðət saʊndz ɡreɪt/",
-    "imagePrompt": "Photorealistic photo of a delighted airplane passenger reacting with a bright smile as a flight attendant describes a meal option, cabin setting, natural light, close shot, no text, no logos."
-   }
-  },
-  {
-   "id": "09",
-   "text": "I will take that.",
-   "speaker": "乘客",
-   "ipa": "/aɪl teɪk ðæt/",
-   "image": "rednote/live-lep057/09.webp",
-   "sourcePanels": [
-    25
-   ],
-   "focus": "take that",
-   "analysis": {
-    "translation": "我要一份这个。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — natural and decisive, with one deliberate flavor: the video's caption writes 'I will' uncontracted. Americans usually contract to 'I'll take that', so the full form sounds a touch formal or emphatic — perfectly correct, and a useful reminder that the contracted version is the everyday default.",
-     "evidence": [
-      "'I'll take it/that' is the fixed American formula for choosing an item just offered, in shops and restaurants as well as on planes.",
-      "Uncontracted 'I will' adds emphasis or formality; it is never wrong, just marked."
-     ]
-    },
-    "terms": [
-     {
-      "term": "take that",
-      "chinese": "就选那个；我要那个",
-      "ipa": "/teɪk ðæt/",
-      "originalMeaning": "In choosing contexts, 'take' means 'select and accept': the customer 'takes' the offered item. 'That' points to the specific option just described, where 'it' would be vaguer.",
-      "synonyms": [
-       "I'll have that",
-       "I'll go with that"
-      ],
-      "antonyms": [
-       "I'll pass on that",
-       "I'll skip that"
-      ],
-      "examples": [
-       "I will take that — the vegetarian pasta, please.",
-       "She looked at both seats and said, 'I'll take that one.'"
-      ],
-      "historicalEvolution": "Take comes from Old Norse taka, 'to grasp, seize'; the commercial sense 'accept what is offered' is a gentler descendant of that grasping."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪ wɪl teɪk ðæt/",
-     "fastIpa": "/aɪl teɪk ðæt/",
-     "carefulSpeakerGuide": "I WILL TAKE THAT (careful) — everyday: I'll TAKE that",
-     "fastSpeechFeatures": [
-      "In the fluent default, 'I will' contracts to /aɪl/, a single syllable.",
-      "The burned-in caption keeps 'I will' separate, which slows the rhythm and adds emphasis."
-     ],
-     "intonationAndChunking": "I will take that ↘ — a firm falling tone marks the decision as final.",
-     "keyDifference": "The key difference is contraction: full 'I will' sounds deliberate; 'I'll' is the neutral spoken choice."
-    },
-    "grammar": {
-     "structure": "Declarative: subject 'I' + modal 'will' + base verb 'take' + demonstrative object 'that'.",
-     "points": [
-      {
-       "label": "Will for on-the-spot decisions",
-       "excerpt": "I will take that",
-       "explanation": "'Will' here is not future prediction; it announces a decision made at the moment of speaking — the same 'will' as in 'I'll have the chicken.'"
-      },
-      {
-       "label": "Uncontracted form as emphasis",
-       "excerpt": "I will",
-       "explanation": "Contraction is the default in speech, so spelling out 'I will' is a marked choice that adds weight — the caption's full form is a small style lesson in itself."
-      }
-     ]
-    },
-    "naturalSpeechIpa": "/aɪl teɪk ðæt/",
-    "imagePrompt": "Photorealistic photo of an airplane passenger confidently choosing a meal as the attendant holds the tray, decisive friendly expression, cabin light, medium shot, no text, no logos."
-   }
-  },
-  {
-   "id": "10",
-   "text": "Excuse me, any chance I could get a blanket?",
-   "speaker": "乘客",
-   "ipa": "/ɪkˈskjuz mi ˈɛni tʃæns aɪ kəd ɡɛdə ˈblæŋkət/",
-   "image": "rednote/live-lep057/10.webp",
-   "sourcePanels": [
-    32,
-    33
-   ],
-   "focus": "any chance I could get",
-   "analysis": {
-    "translation": "打扰一下，我能要一条毯子吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — this is the model polite request, built to replace the error demonstration 'Give me a blanket.' That bare imperative orders the attendant as if he were a servant; the corrected version stacks three softeners — 'Excuse me' to open, 'any chance' to frame the request as a possibility, and 'could' to keep it hypothetical. Note the video's recap card drops 'Excuse me' and writes 'blanket/pillow', but the dialogue version here is the fuller polite form.",
-     "evidence": [
-      "'Any chance I could…?' is a top-tier American softener for requests to strangers and staff.",
-      "'could get' keeps the request in the hypothetical, giving the hearer an easy way to decline.",
-      "The error version 'Give me a blanket' is a direct imperative — grammatical, but socially commanding."
-     ]
-    },
-    "terms": [
-     {
-      "term": "any chance I could…?",
-      "chinese": "我能不能……？（委婉请求）",
-      "ipa": "/ˈɛni tʃæns aɪ kʊd/",
-      "originalMeaning": "A request frame that literally asks whether a possibility exists, which lets the hearer grant the thing itself. It scales: 'Any chance I could get a blanket / switch seats / leave early?'",
-      "synonyms": [
-       "could I possibly…?",
-       "would it be possible to…?"
-      ],
-      "antonyms": [
-       "give me… (bare imperative)",
-       "I demand…"
-      ],
-      "examples": [
-       "Any chance I could get a pillow as well?",
-       "Any chance I could sit with my friend?"
-      ],
-      "historicalEvolution": "Chance comes from Old French cheance, from Latin cadere, 'to fall' — originally how the dice fall; the request frame turns that uncertainty into politeness."
-     },
-     {
-      "term": "get a blanket",
-      "chinese": "要一条毯子",
-      "ipa": "/ɡɛt ə ˈblæŋkət/",
-      "originalMeaning": "Here 'get' means 'receive/be given', the passenger-side mirror of the attendant's 'Can I get you…?'. Same verb, opposite direction — worth learning as a pair.",
-      "synonyms": [
-       "have a blanket",
-       "be given a blanket"
-      ],
-      "antonyms": [],
-      "examples": [
-       "Could I get a blanket when you have a moment?",
-       "He got an extra pillow from the attendant."
-      ],
-      "historicalEvolution": "Blanket itself comes from Old French blanchet, a white ('blanc') woolen cloth — the undyed white cloth gave the word."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɪkˈskjuz mi ˈɛni tʃæns aɪ kʊd ɡɛt ə ˈblæŋkət/",
-     "fastIpa": "/ɪkˈskjuz mi ˈɛni tʃæns aɪ kəd ɡɛdə ˈblæŋkət/",
-     "carefulSpeakerGuide": "Ex-CUSE me, ANY CHANCE I could GET a BLAN-ket?",
-     "fastSpeechFeatures": [
-      "'could' weakens to /kəd/ and 'get a' links toward /ɡɛdə/.",
-      "'Excuse me' keeps its stress on '-cuse' even at speed."
-     ],
-     "intonationAndChunking": "Excuse me ↘, / any chance I could get / a blanket? ↗ — the rise at the end keeps it a request, not a demand.",
-     "keyDifference": "Careful delivery pronounces 'could get a' word by word; fluent delivery reduces the modal and links 'get a' so the stress falls on 'chance' and 'blanket'."
-    },
-    "grammar": {
-     "structure": "Interrogative request: attention-getter 'Excuse me' + elliptical question 'any chance (that) I could get a blanket?' with modal 'could' and object 'a blanket'.",
-     "points": [
-      {
-       "label": "Elliptical possibility question",
-       "excerpt": "any chance I could get",
-       "explanation": "The full form would be 'Is there any chance (that) I could get…?'; everyday speech drops 'Is there', leaving a fragment that still works as a complete request."
-      },
-      {
-       "label": "Imperative vs. softened request",
-       "excerpt": "Excuse me, any chance I could get a blanket",
-       "explanation": "Against the error version 'Give me a blanket', every added element — opener, possibility frame, modal — lowers the social pressure; politeness here is structure, not vocabulary."
-      }
-     ]
-    },
-    "naturalSpeechIpa": "/ɪkˈskjuz mi ˈɛni tʃæns aɪ kəd ɡɛdə ˈblæŋkət/",
-    "imagePrompt": "Photorealistic photo of an airplane passenger politely flagging down a male flight attendant in the aisle to ask for a blanket, warm cabin light, medium shot, no text, no logos."
-   },
-   "sourceText": "Give me a blanket."
-  },
-  {
-   "id": "11",
-   "text": "Of course, let me get one for you.",
-   "speaker": "男空乘",
-   "ipa": "/əv kɔrs ˈlɛmi ɡɛt wʌn fər jə/",
-   "image": "rednote/live-lep057/11.webp",
-   "sourcePanels": [
-    35
-   ],
-   "focus": "let me get one for you",
-   "analysis": {
-    "translation": "当然，我给您拿一条。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the model attendant reply: 'Of course' grants instantly, and 'let me get one for you' names the action he is about to take. 'One' stands in for 'a blanket' so the noun is not repeated — a small, very American economy.",
-     "evidence": [
-      "'Of course' is the warm, immediate grant in American service speech; a bare 'Yes' would sound cooler.",
-      "Pronoun 'one' replaces 'a blanket' to avoid repeating the noun."
-     ]
-    },
-    "terms": [
-     {
-      "term": "let me get one for you",
-      "chinese": "我给您拿一条",
-      "ipa": "/lɛt mi ɡɛt wʌn fər ju/",
-      "originalMeaning": "'Let me + verb' is how Americans announce a helpful action they are starting now. 'One' is a noun-substitute for the blanket already mentioned.",
-      "synonyms": [
-       "I'll grab one for you",
-       "I'll bring you one"
-      ],
-      "antonyms": [
-       "get it yourself (rude)"
-      ],
-      "examples": [
-       "Of course, let me get one for you.",
-       "The store was out of bags, so he got one for me from the back."
-      ],
-      "historicalEvolution": "Let descends from Old English lǣtan, 'to allow, leave'; 'let me' began as a request for permission and softened into an announcement of intent."
-     },
-     {
-      "term": "of course",
-      "chinese": "当然（爽快答应）",
-      "ipa": "/əv kɔrs/",
-      "originalMeaning": "As a response it means 'certainly, gladly' — stronger and warmer than 'yes'. Overused as a filler it can sound glib, but as a grant to a request it is the American default.",
-      "synonyms": [
-       "certainly",
-       "absolutely"
-      ],
-      "antonyms": [
-       "not a chance",
-       "no way"
-      ],
-      "examples": [
-       "Can I get a blanket? — Of course.",
-       "Of course, I'll check right away."
-      ],
-      "historicalEvolution": "Course comes from Latin cursus, 'a running'; 'of course' originally meant 'in the ordinary course of things', hence 'naturally, certainly'."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/əv kɔrs lɛt mi ɡɛt wʌn fɔr ju/",
-     "fastIpa": "/əv kɔrs ˈlɛmi ɡɛt wʌn fər jə/",
-     "carefulSpeakerGuide": "Of COURSE, LET me GET ONE for you",
-     "fastSpeechFeatures": [
-      "'let me' fuses to /ˈlɛmi/ in fluent speech.",
-      "'for you' reduces to /fər jə/ at the end."
-     ],
-     "intonationAndChunking": "Of course ↘, / let me get one for you ↘ — two confident falls: agreement, then action.",
-     "keyDifference": "Fluent delivery compresses 'let me' and the final 'for you', keeping the promise brisk; careful delivery sounds more formal."
-    },
-    "grammar": {
-     "structure": "Two-part reply: response formula 'Of course' + declarative 'let me get one for you' (let + object 'me' + bare infinitive 'get' + pronoun object 'one' + benefactive 'for you').",
-     "points": [
-      {
-       "label": "'Let me' announcement",
-       "excerpt": "let me get one for you",
-       "explanation": "'Let me + verb' is not asking permission here; it announces what the speaker is about to do for the hearer — the standard American service move."
-      },
-      {
-       "label": "Pronoun 'one' as noun substitute",
-       "excerpt": "get one",
-       "explanation": "'One' replaces 'a blanket' because the referent is already known; '*get it' would suggest a specific blanket both can see."
-      }
-     ]
-    },
-    "naturalSpeechIpa": "/əv kɔrs ˈlɛmi ɡɛt wʌn fər jə/",
-    "imagePrompt": "Photorealistic photo of a male flight attendant smiling and turning to fetch a blanket for a passenger in an airplane aisle, natural cabin light, medium shot, no text, no logos."
-   }
-  },
-  {
-   "id": "12",
-   "text": "Could you help me with my luggage?",
-   "speaker": "乘客",
-   "ipa": "/kʊdʒə hɛlp mi wɪð maɪ ˈlʌɡɪdʒ/",
-   "image": "rednote/live-lep057/12.webp",
-   "sourcePanels": [
-    41,
-    42
-   ],
-   "focus": "help me with my luggage",
-   "analysis": {
-    "translation": "您能帮我拿一下行李吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the standard polite request for physical help, replacing the error demonstration 'Help me with my bag.' The fix is small but decisive: 'Could you…?' turns a command into a question the attendant can gracefully accept. The corrected version also upgrades 'bag' to 'luggage', the normal word for travel bags collectively.",
-     "evidence": [
-      "'Could you help me with…?' is the default American request for assistance with a task or object.",
-      "'luggage' is uncountable in American English — no plural 'luggages', and no 'a luggage'."
-     ]
-    },
-    "terms": [
-     {
-      "term": "help me with",
-      "chinese": "帮我处理（拿、搬）……",
-      "ipa": "/hɛlp mi wɪð/",
-      "originalMeaning": "'Help someone with something' is the frame for assistance with a concrete task. The 'with' phrase names the burden being shared.",
-      "synonyms": [
-       "give me a hand with",
-       "assist me with"
-      ],
-      "antonyms": [
-       "do it for me (different: replaces, not assists)"
-      ],
-      "examples": [
-       "Could you help me with this suitcase?",
-       "She helped me with the heavy boxes."
-      ],
-      "historicalEvolution": "Help is Old English helpan, one of the oldest verbs in the language; the 'help with' frame has been stable for centuries."
-     },
-     {
-      "term": "luggage",
-      "chinese": "行李（不可数）",
-      "ipa": "/ˈlʌɡɪdʒ/",
-      "originalMeaning": "The collective American word for the bags you travel with. Because it is uncountable, you count pieces: 'two pieces of luggage'. 'Baggage' is the airline-industry synonym (baggage claim).",
-      "synonyms": [
-       "baggage",
-       "bags (informal)"
-      ],
-      "antonyms": [],
-      "examples": [
-       "Could you help me with my luggage?",
-       "All my luggage fits in one suitcase."
-      ],
-      "historicalEvolution": "Luggage is built on the verb lug — 'to drag something heavy' — plus -age; the word still carries that dragging weight in it."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/kʊd ju hɛlp mi wɪð maɪ ˈlʌɡɪdʒ/",
-     "fastIpa": "/kʊdʒə hɛlp mi wɪð maɪ ˈlʌɡɪdʒ/",
-     "carefulSpeakerGuide": "Could you HELP me with my LUG-gage?",
-     "fastSpeechFeatures": [
-      "'Could you' palatalizes to /kʊdʒə/ in fluent speech.",
-      "'luggage' stresses the first syllable; the ending is /ɪdʒ/, not /eɪdʒ/."
-     ],
-     "intonationAndChunking": "Could you help me / with my luggage? ↗ — a request rise, softer than a command fall.",
-     "keyDifference": "Fluent delivery merges 'could you' and lightens 'with'; careful delivery separates each word and can sound stiff."
-    },
-    "grammar": {
-     "structure": "Interrogative request: modal 'Could' + subject 'you' + verb 'help' + object 'me' + prepositional phrase 'with my luggage'.",
-     "points": [
-      {
-       "label": "Could-question as request",
-       "excerpt": "Could you help me",
-       "explanation": "Grammatically a question about ability, socially a request: 'could' gives the hearer room to respond, unlike the imperative 'Help me' in the error version."
-      },
-      {
-       "label": "Uncountable 'luggage'",
-       "excerpt": "my luggage",
-       "explanation": "Possessive + uncountable noun with no article or plural — '*my luggages' and '*a luggage' are classic learner errors this sentence quietly avoids."
-      }
-     ]
-    },
-    "naturalSpeechIpa": "/kʊdʒə hɛlp mi wɪð maɪ ˈlʌɡɪdʒ/",
-    "imagePrompt": "Photorealistic photo of a passenger asking a flight attendant for help lifting a suitcase into an overhead bin, airplane cabin, natural light, medium shot, no text, no logos."
-   },
-   "sourceText": "Help me with my bag."
-  },
-  {
-   "id": "13",
-   "text": "Sure, let me help you.",
-   "speaker": "男空乘",
-   "ipa": "/ʃʊr ˈlɛmi hɛlp jə/",
-   "image": "rednote/live-lep057/13.webp",
-   "sourcePanels": [
-    45
-   ],
-   "focus": "let me help you",
-   "analysis": {
-    "translation": "当然，我来帮您。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the brief, warm American grant. 'Sure' is the casual American 'yes' in service exchanges (softer and friendlier than a bare 'Yes'), and 'let me help you' again announces the action. Together they are the two-beat rhythm of American service talk: grant, then act.",
-     "evidence": [
-      "'Sure' as a standalone answer is characteristically American in service settings.",
-      "The grant + 'let me' announcement pairing mirrors the attendant's earlier reply, a deliberate echo in the video."
-     ]
-    },
-    "terms": [
-     {
-      "term": "sure",
-      "chinese": "当然；没问题（口头答应）",
-      "ipa": "/ʃʊr/",
-      "originalMeaning": "As a one-word answer, 'Sure' means 'yes, gladly'. It sits between neutral 'Yes' and formal 'Certainly' — the everyday service register.",
-      "synonyms": [
-       "of course",
-       "certainly"
-      ],
-      "antonyms": [
-       "nope (refusal)",
-       "not really"
-      ],
-      "examples": [
-       "Could you help me? — Sure, let me help you.",
-       "Sure, I can check on that."
-      ],
-      "historicalEvolution": "Sure comes from Old French seür, from Latin securus, 'free from care' — the answer literally says 'consider it safe/done'."
-     },
-     {
-      "term": "let me help you",
-      "chinese": "我来帮您",
-      "ipa": "/lɛt mi hɛlp ju/",
-      "originalMeaning": "The announcement formula again: the attendant does not ask 'Shall I help?', he declares the help already in motion, which feels more competent and warm.",
-      "synonyms": [
-       "I'll help you",
-       "let me give you a hand"
-      ],
-      "antonyms": [],
-      "examples": [
-       "That looks heavy — let me help you.",
-       "Let me help you with the door."
-      ],
-      "historicalEvolution": "The 'let me' helper formula has been the polite self-assignment pattern in English since Middle English."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ʃʊr lɛt mi hɛlp ju/",
-     "fastIpa": "/ʃʊr ˈlɛmi hɛlp jə/",
-     "carefulSpeakerGuide": "SURE, LET me HELP you",
-     "fastSpeechFeatures": [
-      "'let me' reduces to /ˈlɛmi/ and final 'you' to /jə/.",
-      "Stress falls on 'sure' and 'help' — the two content beats."
-     ],
-     "intonationAndChunking": "Sure ↘, / let me help you ↘ — quick, confident, friendly.",
-     "keyDifference": "Fluent delivery is almost half the length of careful delivery; the warmth comes from speed plus the falling, certain tone."
-    },
-    "grammar": {
-     "structure": "Response particle 'Sure' + 'let me help you' (let + me + bare infinitive 'help' + object 'you').",
-     "points": [
-      {
-       "label": "Grant + announcement pattern",
-       "excerpt": "Sure, let me help you",
-       "explanation": "American service replies typically pair an acceptance word with an action announcement; answering with only 'Yes' can sound curt by comparison."
-      }
-     ]
-    },
-    "naturalSpeechIpa": "/ʃʊr ˈlɛmi hɛlp jə/",
-    "imagePrompt": "Photorealistic photo of a male flight attendant stepping in to help a passenger with her suitcase in an airplane cabin, natural light, medium shot, no text, no logos."
-   }
-  },
-  {
-   "id": "14",
-   "text": "Excuse me, where can I find the USB port?",
-   "speaker": "乘客",
-   "ipa": "/ɪkˈskjuz mi ˈwɛr kənaɪ faɪnd ðə ˌjuɛsˈbi pɔrt/",
-   "image": "rednote/live-lep057/14.webp",
-   "sourcePanels": [
-    52,
-    53
-   ],
-   "focus": "where can I find",
-   "analysis": {
-    "translation": "打扰一下，请问 USB 接口在哪儿？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the polite way to ask where something is, replacing the error demonstration 'How do I charge my phone?' The blunt version asks about the whole task and leaves the attendant to guess the real problem; the corrected version asks for the location of the specific thing she needs — the USB port — with 'where can I find…?', the standard American location question.",
-     "evidence": [
-      "'Where can I find…?' is the default American way to ask where something is located, politer than 'Where is…?' to a stranger.",
-      "Naming the exact object ('the USB port') makes the question answerable in one sentence, as the attendant's reply shows."
-     ]
-    },
-    "terms": [
-     {
-      "term": "where can I find…?",
-      "chinese": "……在哪儿？（礼貌问位置）",
-      "ipa": "/wɛr kən aɪ faɪnd/",
-      "originalMeaning": "The location-asking frame: 'find' implies the thing exists somewhere here and the speaker wants to be directed to it. It works for objects, places and people.",
-      "synonyms": [
-       "where is… located?",
-       "where would I find…?"
-      ],
-      "antonyms": [],
-      "examples": [
-       "Excuse me, where can I find the USB port?",
-       "Where can I find the nearest restroom?"
-      ],
-      "historicalEvolution": "Find is Old English findan, 'to come upon'; the question frame turns that discovery into a polite request for directions."
-     },
-     {
-      "term": "USB port",
-      "chinese": "USB 接口",
-      "ipa": "/ˌju ɛs ˈbi pɔrt/",
-      "originalMeaning": "The socket you plug a cable into. 'Port' is the general tech word for such sockets (HDMI port, charging port); on a plane it is usually under the screen or in the armrest.",
-      "synonyms": [
-       "charging port",
-       "outlet (for a plug)"
-      ],
-      "antonyms": [
-       "cable (the cord itself)"
-      ],
-      "examples": [
-       "The USB port is below the screen.",
-       "This seat has both a USB port and a power outlet."
-      ],
-      "historicalEvolution": "Port here comes from Latin porta, 'gate' — the socket as a little gate into the device; the computing sense spread in the 1970s."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɪkˈskjuz mi wɛr kən aɪ faɪnd ðə ˌju ɛs ˈbi pɔrt/",
-     "fastIpa": "/ɪkˈskjuz mi ˈwɛr kənaɪ faɪnd ðə ˌjuɛsˈbi pɔrt/",
-     "carefulSpeakerGuide": "Ex-CUSE me, WHERE can I FIND the U-S-B PORT?",
-     "fastSpeechFeatures": [
-      "'can I' links to /kənaɪ/; the letter names U-S-B keep even stress.",
-      "'the' before a consonant sound stays /ðə/."
-     ],
-     "intonationAndChunking": "Excuse me ↘, / where can I find / the USB port? ↗ — an information question that rises politely.",
-     "keyDifference": "Fluent delivery compresses 'where can I' into two beats; the letter-by-letter 'USB' stays crisp because it carries the information."
-    },
-    "grammar": {
-     "structure": "Wh-question: opener 'Excuse me' + 'where' + modal 'can' + subject 'I' + verb 'find' + object 'the USB port'.",
-     "points": [
-      {
-       "label": "Find-frame for locations",
-       "excerpt": "where can I find the USB port",
-       "explanation": "'Where can I find X?' asks for discoverable location and invites directions; the error version 'How do I charge my phone?' asks for a whole procedure, which is why the attendant in the scene answers 'What?'"
-      },
-      {
-       "label": "Definite article for a specific fixture",
-       "excerpt": "the USB port",
-       "explanation": "'The' is right because both speakers know which port is meant — the one at her seat; 'a USB port' would ask about any port anywhere."
-      }
-     ]
-    },
-    "naturalSpeechIpa": "/ɪkˈskjuz mi ˈwɛr kənaɪ faɪnd ðə ˌjuɛsˈbi pɔrt/",
-    "imagePrompt": "Photorealistic photo of an airplane passenger asking a flight attendant where the USB charging port is, seatback screen visible, natural cabin light, medium shot, no text, no logos."
-   },
-   "sourceText": "How do I charge my phone?"
-  },
-  {
-   "id": "15",
-   "text": "It should be right below the screen in front of you.",
-   "speaker": "男空乘",
-   "ipa": "/ɪt ʃəd bi raɪt bɪˈloʊ ðə skrin ɪn ˈfrʌnəv jə/",
-   "image": "rednote/live-lep057/15.webp",
-   "sourcePanels": [
-    55
-   ],
-   "focus": "right below",
-   "analysis": {
-    "translation": "应该就在您面前的屏幕正下方。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — a natural attendant's direction. 'It should be' makes a confident-but-hedged claim (he knows the layout but is not looking at her exact seat), and 'right below' uses 'right' as an intensifier meaning 'exactly, directly' — a very American spatial precision word.",
-     "evidence": [
-      "'right + preposition' (right below, right behind, right next to) is a characteristically American way to pinpoint location.",
-      "'should be' expresses confident expectation, not obligation, in location answers."
-     ]
-    },
-    "terms": [
-     {
-      "term": "right below",
-      "chinese": "就在正下方",
-      "ipa": "/raɪt bɪˈloʊ/",
-      "originalMeaning": "Here 'right' is not a direction; it intensifies the preposition: exactly/directly below. The family includes 'right here', 'right after', 'right away'.",
-      "synonyms": [
-       "directly below",
-       "just below"
-      ],
-      "antonyms": [
-       "somewhere below",
-       "way below"
-      ],
-      "examples": [
-       "It should be right below the screen.",
-       "The outlet is right behind your seat."
-      ],
-      "historicalEvolution": "Right descends from Old English riht, 'straight, direct'; the spatial intensifier keeps that sense of 'straight to the spot'."
-     },
-     {
-      "term": "should be",
-      "chinese": "应该在（推测语气）",
-      "ipa": "/ʃʊd bi/",
-      "originalMeaning": "In answers about location, 'should be' = 'I am fairly confident it is'. It hedges politely: if the port is not there, the speaker was only expecting, not promising.",
-      "synonyms": [
-       "is probably",
-       "ought to be"
-      ],
-      "antonyms": [
-       "must be (stronger, near-certain)"
-      ],
-      "examples": [
-       "It should be right below the screen.",
-       "Your gate should be at the end of this hall."
-      ],
-      "historicalEvolution": "Should is the past form of shall; its expectation sense grew from obligation — what 'ought to' be the case shading into what probably is."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɪt ʃʊd bi raɪt bɪˈloʊ ðə skrin ɪn frʌnt əv ju/",
-     "fastIpa": "/ɪt ʃəd bi raɪt bɪˈloʊ ðə skrin ɪn ˈfrʌnəv jə/",
-     "carefulSpeakerGuide": "It SHOULD be RIGHT be-LOW the SCREEN in FRONT of you",
-     "fastSpeechFeatures": [
-      "'should' weakens to /ʃəd/ and 'in front of you' compresses toward /ɪn ˈfrʌnəv jə/.",
-      "'right' keeps a hard /t/ release because it carries the precision."
-     ],
-     "intonationAndChunking": "It should be / right below the screen / in front of you ↘ — a calm, helpful fall.",
-     "keyDifference": "Fluent delivery blurs the function words but keeps 'right below' and 'screen' sharp — the words the passenger must act on stay clear."
-    },
-    "grammar": {
-     "structure": "Declarative: subject 'It' + modal phrase 'should be' + locative predicate 'right below the screen' + post-modifier 'in front of you'.",
-     "points": [
-      {
-       "label": "Modal 'should' of expectation",
-       "excerpt": "It should be right below",
-       "explanation": "This 'should' predicts, not obliges: the attendant states where the port is expected to be. Compare 'You should look below the screen', where 'should' advises."
-      },
-      {
-       "label": "Intensified preposition phrase",
-       "excerpt": "right below the screen in front of you",
-       "explanation": "Two stacked locators — 'right below the screen' plus 'in front of you' — anchor the object to the hearer's own viewpoint, the clearest way to direct someone in a seat."
-      }
-     ]
-    },
-    "naturalSpeechIpa": "/ɪt ʃəd bi raɪt bɪˈloʊ ðə skrin ɪn ˈfrʌnəv jə/",
-    "imagePrompt": "Photorealistic photo of a flight attendant pointing to a USB port just below a seatback screen in front of a passenger, airplane cabin, natural light, close medium shot, no text, no logos."
-   }
-  }
- ],
- "sourceUrl": "https://www.rednote.com/discovery/item/6a336de000000000080263a3?type=video&xsec_token=ABVr_R8dW6B_RzMCjAWg2FevFqtPNUqcnWZJdE-Da9mDk=&xsec_source=pc_share"
+    }
+  ],
+  "sourceUrl": "https://www.rednote.com/discovery/item/6a336de000000000080263a3?type=video&xsec_token=ABVr_R8dW6B_RzMCjAWg2FevFqtPNUqcnWZJdE-Da9mDk=&xsec_source=pc_share"
 }

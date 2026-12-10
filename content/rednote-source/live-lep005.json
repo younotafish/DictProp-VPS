@@ -14,7 +14,7 @@
       "text": "Sorry, I'm getting off here. Could I squeeze past?",
       "sourceText": "Sorry, I need to go!",
       "speaker": "灰猫",
-      "ipa": "/ˈsɑri aɪm ˈɡɛɾɪŋ ɔf hɪr kʊɾaɪ skwiz pæst/",
+      "ipa": "/ˈsɑri, əm ˈɡɛɾɪn ˈɔf hɪr. kʊɾaɪ ˈskwiz ˈpæst/",
       "image": "rednote/live-lep005/01.webp",
       "sourcePanels": [
         2,
@@ -23,155 +23,156 @@
       ],
       "focus": "squeeze past",
       "analysis": {
-        "translation": "不好意思，我这一站下。能让我挤过去吗？",
+        "translation": "不好意思，我这站下车。能让我挤过去一下吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this corrected version is completely natural, polite American English, and it fixes exactly what was wrong with the original caption line 'Sorry, I need to go!': that version only blurts out a vague need ('I need to go' can even sound like needing the bathroom) and gives the people blocking the aisle no clear, courteous request to act on. The correction works because it does two polite things in sequence: it announces the relevant fact ('I'm getting off here'), which explains why the speaker needs to move, and then it asks permission with 'Could I...?' instead of pushing through or issuing an order.",
+          "status": "shared",
+          "explanation": "Yes — this is exactly how a polite American gets past people on a crowded subway car, though the wording is natural everywhere rather than distinctively American.",
           "evidence": [
-            "The original 'I need to go!' is too vague to act on — it never says the speaker is leaving the train at this stop, and 'need to go' is a common euphemism for needing a restroom.",
-            "'I'm getting off here' names the concrete, relevant fact, so listeners instantly understand why room is needed.",
-            "'Could I squeeze past?' is a permission request, the standard polite frame for moving through a crowd, where an imperative like 'Move!' would be rude to strangers."
+            "\"Sorry\" as an opener is the normal way to get strangers' attention before asking them to move; \"Excuse me\" works equally well.",
+            "\"I'm getting off here\" uses the standard phrasal verb for leaving public transit, and gives the reason before the request.",
+            "\"Could I squeeze past?\" is a soft, idiomatic request; Americans also say \"Can I squeeze by?\" or \"Mind if I squeeze past?\""
           ]
         },
         "terms": [
           {
             "term": "get off",
-            "chinese": "下车；下（车、飞机等）",
-            "ipa": "/ɡɛt ɔf/",
-            "originalMeaning": "To leave a bus, train, plane, or other vehicle. Here the present continuous 'I'm getting off here' announces an exit that is about to happen at this stop, not a general habit.",
+            "chinese": "下车",
+            "ipa": "/ˈɡɛt ˈɔf/",
+            "originalMeaning": "To leave a bus, train, subway, plane, or other public vehicle; here, the speaker explains that this is their stop.",
             "synonyms": [
-              "get out (of a car)",
+              "get out",
               "exit",
-              "alight (formal)"
+              "step off"
             ],
             "antonyms": [
               "get on",
-              "board",
-              "stay on"
+              "board"
             ],
             "examples": [
-              "We get off at the next stop and walk from there.",
-              "She got off the bus carrying two grocery bags."
+              "We need to get off at the next stop and transfer to the green line.",
+              "She fell asleep on the bus and almost forgot to get off."
             ],
-            "historicalEvolution": "Get descends from Old Norse geta, 'to obtain, reach'; the phrasal verb get off developed the vehicle-leaving sense as public transport spread in the nineteenth century."
+            "historicalEvolution": "Get combined with off to mean dismount or leave a vehicle by the 1600s; the public-transit sense spread with trains and streetcars in the 1800s."
           },
           {
             "term": "squeeze past",
-            "chinese": "挤过去；侧身穿过",
-            "ipa": "/skwiz pæst/",
-            "originalMeaning": "To pass through a narrow gap between people or objects by making yourself small. In this scene it is the whole point of the request: the aisle is blocked, and the speaker asks to slip through the small space that opens up.",
+            "chinese": "挤过去",
+            "ipa": "/ˈskwiz ˈpæst/",
+            "originalMeaning": "To move through a narrow space beside people or things by making yourself small; here, a polite way to ask riders to let you through to the door. Literally, squeeze means to press something tightly.",
             "synonyms": [
+              "squeeze by",
               "slip past",
-              "edge past",
-              "work your way past"
+              "get by"
             ],
             "antonyms": [
-              "push through",
-              "barge past"
+              "stay put",
+              "wait behind"
             ],
             "examples": [
-              "Excuse me, can I squeeze past to the window seat?",
-              "He squeezed past the strollers in the narrow hallway."
+              "Sorry, can I just squeeze past you to grab a napkin?",
+              "The aisle was so narrow that we had to squeeze past the food cart."
             ],
-            "historicalEvolution": "Squeeze is imitative in origin, related to quease, 'to press'; combined with past it forms a transparent phrasal verb for pressing through a tight space, recorded in this spatial sense since the early modern period."
+            "historicalEvolution": "Squeeze dates from the 1500s, probably from an older verb meaning to press or crush; its use for forcing your way through a tight space is attested from the 1600s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈsɑri aɪm ˈɡɛtɪŋ ɔf hɪr kʊd aɪ skwiz pæst/",
-          "fastIpa": "/ˈsɑri aɪm ˈɡɛɾɪŋ ɔf hɪr kʊɾaɪ skwiz pæst/",
-          "carefulSpeakerGuide": "SOR-ry, I'm GET-ting OFF HERE / COULD I SQUEEZE PAST",
+          "slowIpa": "/ˈsɑri, aɪm ˈɡɛɾɪŋ ˈɔf ˈhɪr. kʊd aɪ ˈskwiz ˈpæst/",
+          "fastIpa": "/ˈsɑri, əm ˈɡɛɾɪn ˈɔf hɪr. kʊɾaɪ ˈskwiz ˈpæst/",
+          "carefulSpeakerGuide": "SOR-ry, / I'm GET-ting OFF here. / could I SQUEEZE PAST?",
           "fastSpeechFeatures": [
-            "The /t/ in 'getting' is flapped in fluent American speech: /ˈɡɛɾɪŋ/.",
-            "'Could I' links and the /d/ of 'could' flaps into the vowel of 'I', giving /kʊɾaɪ/.",
-            "'off here' runs together with no break, the /f/ releasing straight into the /h/."
+            "\"I'm\": reduced to a weak [əm] before the stressed verb.",
+            "\"getting off\": the /t/ flaps to [ɾ] and the words link, [ˈɡɛɾɪn‿ˈɔf], with -ing often realized as [ɪn].",
+            "\"Could I\": the /d/ flaps before the vowel, giving [kʊɾaɪ].",
+            "\"squeeze past\": /z/ runs straight into /p/ with no vowel between, [ˈskwiz ˈpæst]."
           ],
-          "intonationAndChunking": "Sorry, / I'm getting off here ↘ / Could I squeeze past ↑ — the announcement falls with finality, then the request rises politely; the focus is 'getting off here' and 'squeeze past'.",
-          "keyDifference": "Careful delivery separates 'Could I' into two crisp words; fluent delivery flaps both 'getting' and 'could I', so the sentence flows as linked runs around the stressed verbs."
+          "intonationAndChunking": "Sorry, ↘ / I'm getting OFF here. ↘ / Could I squeeze PAST? ↗ — the first focus is OFF (the reason); the request rises gently on PAST.",
+          "keyDifference": "Careful speech keeps \"I'm\" and \"Could I\" as full words; fluent speech shrinks them to [əm] and [kʊɾaɪ] so the stresses fall on OFF and SQUEEZE PAST."
         },
-        "naturalSpeechIpa": "/ˈsɑri aɪm ˈɡɛɾɪŋ ɔf hɪr kʊɾaɪ skwiz pæst/",
         "grammar": {
-          "structure": "Two independent sentences: a declarative with present continuous 'I'm getting off here', followed by a yes-no question 'Could I squeeze past?' forming a polite request.",
+          "structure": "Interjection \"Sorry\" + main clause \"I'm getting off here\" (present progressive) / a separate yes-no question \"Could I squeeze past?\" with modal \"could\" and an intransitive phrasal verb.",
           "points": [
             {
-              "label": "Present continuous for an imminent, decided action",
+              "label": "Present progressive for an imminent action",
               "excerpt": "I'm getting off here",
-              "explanation": "'I'm getting off' does not describe an action in progress — she is still standing in the aisle. The present continuous here announces a decision about the immediate future, which is why it sounds natural rather than 'I will get off'."
+              "explanation": "The progressive describes something already under way or about to happen right now; \"I get off here\" would sound like a general habit."
             },
             {
-              "label": "Permission request with 'Could I'",
-              "excerpt": "Could I squeeze past",
-              "explanation": "'Could I...?' asks for permission and is one step more tentative and courteous than 'Can I...?'; using it with strangers in a crowd is the politeness mechanism that the blunt original lacked."
+              "label": "Modal could in a polite request",
+              "excerpt": "Could I squeeze past?",
+              "explanation": "\"Could I...?\" asks permission more softly than \"Can I...?\"; the past form signals politeness, not past time."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph inside a crowded subway car, a young woman standing in the aisle holding a tote bag, gesturing politely toward the door as seated passengers begin to shift their knees aside to let her pass, bright fluorescent transit lighting, medium shot, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot inside a crowded New York subway car as the train slows at a station: a young woman with a tote bag turns sideways, one hand raised apologetically, easing between standing commuters toward the opening doors while a man steps aside for her; natural fluorescent and platform light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɑri, əm ˈɡɛɾɪn ˈɔf hɪr. kʊɾaɪ ˈskwiz ˈpæst/"
       }
     },
     {
       "id": "02",
       "text": "Coming through!",
       "speaker": "灰猫",
-      "ipa": "/ˈkʌmɪŋ θru/",
+      "ipa": "/ˈkʌmɪn ˈθru/",
       "image": "rednote/live-lep005/02.webp",
       "sourcePanels": [
         8
       ],
       "focus": "Coming through",
       "analysis": {
-        "translation": "借过一下！",
+        "translation": "借过借过！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Coming through!' is the fixed, universally understood American call for moving through a crowd or a busy workspace; it is brisk rather than rude because it functions as a warning signal, like a server carrying hot plates through a kitchen, and everyone recognizes it as 'make way, please' rather than an order aimed at anyone personally.",
+          "status": "shared",
+          "explanation": "Yes — \"Coming through!\" is the standard call for getting through a crowd in American English and elsewhere; it is brisk, so it sounds friendliest after an \"Excuse me\" or with a smile.",
           "evidence": [
-            "'Coming through!' is a set formula in American public spaces — subways, kitchens, hospitals, and stores all use it.",
-            "It announces the speaker's own movement instead of commanding others to move, which is what keeps it polite enough for strangers."
+            "\"Coming through\" is a fixed warning that you are about to pass, used in crowds, kitchens, and hallways.",
+            "It drops \"I'm\", which is normal for a short shouted warning.",
+            "Alone it can sound pushy; \"Excuse me, coming through\" is the softer American combination."
           ]
         },
         "terms": [
           {
             "term": "coming through",
-            "chinese": "借过；让一下，我要过去",
-            "ipa": "/ˈkʌmɪŋ θru/",
-            "originalMeaning": "A fixed announcement meaning 'I am passing through this space — please make room.' The speaker is already in motion; the phrase warns people ahead rather than asking their permission, which is why it suits a station platform or a busy kitchen.",
+            "chinese": "借过；让一让",
+            "ipa": "/ˈkʌmɪŋ ˈθru/",
+            "originalMeaning": "A call warning people that you need to pass through where they are standing; here, the speaker announces they are heading for the door.",
             "synonyms": [
-              "make way",
-              "excuse me, coming through",
-              "through, please"
+              "excuse me",
+              "pardon me",
+              "make way"
             ],
             "antonyms": [
-              "stopping here",
-              "standing aside"
+              "after you",
+              "go ahead"
             ],
             "examples": [
-              "The nurse called 'Coming through!' as she wheeled the cart down the hall.",
-              "Coming through with hot soup — watch your backs, please."
+              "\"Hot pan, coming through!\" the cook yelled as he crossed the kitchen.",
+              "He wheeled the cart down the hallway saying, \"Sorry, coming through.\""
             ],
-            "historicalEvolution": "Through descends from Old English thurh, 'through, across'; the elliptical call 'Coming through!' is a modern spoken formula built by dropping the subject and auxiliary from 'I am coming through.'"
+            "historicalEvolution": "A clipped form of \"I'm coming through\"; its use as a set warning phrase is well established in modern English, but its first use is not clearly dated."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈkʌmɪŋ θru/",
-          "fastIpa": "/ˈkʌmɪŋ θru/",
-          "carefulSpeakerGuide": "COM-ing THROUGH",
+          "slowIpa": "/ˈkʌmɪŋ ˈθru/",
+          "fastIpa": "/ˈkʌmɪn ˈθru/",
+          "carefulSpeakerGuide": "COM-ing THROUGH!",
           "fastSpeechFeatures": [
-            "The phrase is delivered as one tight run with the stress peak on 'through'.",
-            "The final /ŋ/ of 'coming' links directly into the /θ/ of 'through' with no pause."
+            "\"Coming\": the ending often becomes [ɪn] in quick speech, [ˈkʌmɪn].",
+            "\"through\": /θ/ is a voiceless tongue-between-teeth sound followed by a tapped or approximant /r/, [θru]."
           ],
-          "intonationAndChunking": "Coming through ↑↘ — one short thought group, starting high as a warning call and dropping at the end; the focus is the whole call itself.",
-          "keyDifference": "Careful and fluent delivery are nearly identical here because the formula is only two words; the fluent version simply compresses it into a single projected call."
+          "intonationAndChunking": "Coming THROUGH! ↘ — one loud thought group; the main stress and a firm fall land on THROUGH.",
+          "keyDifference": "Careful speech says the full -ing; fluent speech clips it to \"comin'\" and pushes the volume onto THROUGH."
         },
-        "naturalSpeechIpa": "/ˈkʌmɪŋ θru/",
         "grammar": {
-          "structure": "Elliptical exclamation: the full clause 'I am coming through' with subject and auxiliary dropped, leaving the present participle phrase as a standalone call.",
+          "structure": "A nonfinite present-participle phrase \"Coming through\" with the subject and auxiliary (\"I'm\") left out.",
           "points": [
             {
-              "label": "Ellipsis of subject and auxiliary",
+              "label": "Ellipsis of the subject and auxiliary",
               "excerpt": "Coming through",
-              "explanation": "Spoken English drops 'I am' in this fixed call because the situation makes the subject obvious; the -ing form alone carries the ongoing movement. Restoring 'I am coming through' is grammatical but loses the brisk, formulaic force."
+              "explanation": "Short warnings omit \"I'm\"; the participle alone tells listeners an action is happening right now, which is faster than a full sentence."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph on a busy subway platform, a woman with a shoulder bag walking briskly between commuters toward the exit stairs, people naturally shifting aside as she passes, bright underground station lighting, medium wide shot, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot on a packed subway car at a station stop: a man with a backpack moves briskly toward the open doors, one arm extended forward as passengers lean aside to let him through; natural fluorescent light mixed with platform light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkʌmɪn ˈθru/"
       }
     },
     {
@@ -179,7 +180,7 @@
       "text": "Can you take us to Times Square?",
       "sourceText": "Take us to Times Square.",
       "speaker": "灰猫",
-      "ipa": "/kən jə teɪkʌs tə taɪmz skwɛr/",
+      "ipa": "/kən jə ˈteɪk əs tə ˈtaɪm ˈskwɛr/",
       "image": "rednote/live-lep005/03.webp",
       "sourcePanels": [
         9,
@@ -187,233 +188,245 @@
       ],
       "focus": "take us to",
       "analysis": {
-        "translation": "你能带我们去时代广场吗？",
+        "translation": "能送我们去时代广场吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this question form is the natural, polite American way to give a taxi destination, and it corrects the original caption line 'Take us to Times Square.': that version is a bare imperative, the grammar of an order, and addressed to a stranger who is doing you a service it sounds commanding and rude. Turning it into 'Can you...?' reframes the order as a request the driver can agree to, which is the standard courtesy in American service encounters even though nobody doubts the driver is able to go there.",
+          "status": "shared",
+          "explanation": "Yes — this is the normal, polite way to give a taxi driver your destination in American English, and it works anywhere English is spoken.",
           "evidence": [
-            "The original imperative 'Take us to...' has an understood subject 'you' and no softening at all — the form used for commands, not requests to strangers.",
-            "'Can you...?' is the conventional request frame for taxis and rides; the question form, not literal doubt about ability, is what carries the politeness.",
-            "'take us to' plus a place name is the standard destination formula in American taxis."
+            "\"Can you take us to...?\" turns the destination into a request rather than a command like \"Take us to Times Square.\"",
+            "\"take (someone) to (a place)\" is the standard verb pattern for a driver bringing passengers somewhere.",
+            "A plain \"Times Square, please\" is also common and perfectly polite."
           ]
         },
         "terms": [
           {
-            "term": "take us to",
-            "chinese": "带我们去（某地）",
-            "ipa": "/teɪk ʌs tu/",
-            "originalMeaning": "To transport the speaker and companions to a named destination, the core request made to a taxi or rideshare driver. 'Take' here means convey by vehicle, not carry by hand.",
+            "term": "take someone to (a place)",
+            "chinese": "送某人去（某地）",
+            "ipa": "/ˈteɪk ˈsʌmˌwʌn tu/",
+            "originalMeaning": "To bring someone to a place, usually by driving or going with them; here, the passengers ask the driver to drive them to Times Square.",
             "synonyms": [
-              "drive us to",
-              "get us to",
-              "drop us at (the destination itself)"
+              "drive someone to",
+              "drop someone off at",
+              "give someone a ride to"
             ],
             "antonyms": [
-              "pick us up from",
-              "bring us back from"
+              "pick someone up from"
             ],
             "examples": [
-              "Can you take us to the airport, please?",
-              "The driver took us to the hotel the long way around."
+              "Could you take me to the airport tomorrow morning?",
+              "My dad took us to school every day in his old pickup."
             ],
-            "historicalEvolution": "Take descends from Old Norse taka, 'to grasp, seize'; its transport sense — taking a person somewhere — grew from the idea of taking charge of them for the journey."
+            "historicalEvolution": "Take has meant to convey or bring someone somewhere since Middle English; the pattern with to plus a destination is long standard."
+          },
+          {
+            "term": "Can you...?",
+            "chinese": "能……吗？（请求）",
+            "ipa": "/ˈkæn ju/",
+            "originalMeaning": "A question form used to make an everyday request rather than to ask about ability; here, it softens the destination into a polite ask.",
+            "synonyms": [
+              "Could you...?",
+              "Would you...?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can you pass me the salt?",
+              "Can you send me that file when you get a chance?"
+            ],
+            "historicalEvolution": "Can originally meant to know how; its use in questions as a request is old and became the most common informal request form in modern American speech."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/kæn ju teɪk ʌs tu taɪmz skwɛr/",
-          "fastIpa": "/kən jə teɪkʌs tə taɪmz skwɛr/",
-          "carefulSpeakerGuide": "CAN you TAKE us to TIMES SQUARE",
+          "slowIpa": "/kæn ju ˈteɪk ʌs tu ˈtaɪmz ˈskwɛr/",
+          "fastIpa": "/kən jə ˈteɪk əs tə ˈtaɪm ˈskwɛr/",
+          "carefulSpeakerGuide": "can you TAKE us to / TIMES SQUARE?",
           "fastSpeechFeatures": [
-            "'Can you' reduces to /kən jə/ in fluent speech, with both words unstressed.",
-            "'take us' links into one run, /teɪkʌs/, and 'to' reduces to /tə/ before the consonant of 'Times'.",
-            "The proper name 'Times Square' keeps full stress as the information focus."
+            "\"Can you\": both words weaken, [kən jə].",
+            "\"take us to\": \"us\" and \"to\" reduce to [əs] and [tə], linked to the verb, [ˈteɪk‿əs tə].",
+            "\"Times Square\": the final /z/ of Times merges into the /s/ of Square, so it sounds like [ˈtaɪm ˈskwɛr]."
           ],
-          "intonationAndChunking": "Can you take us / to Times Square ↑ — two thought groups with a polite rise at the end; the focus is 'Times Square', the destination.",
-          "keyDifference": "Careful delivery gives 'Can you' their full vowels; fluent delivery reduces them to /kən jə/ and links 'take us' together, saving all the clarity and stress for the destination name."
+          "intonationAndChunking": "Can you TAKE us / to Times SQUARE? ↗ — the information focus is the destination, with the rise on SQUARE.",
+          "keyDifference": "Careful speech gives \"can you\", \"us\" and \"to\" full vowels; fluent speech reduces them all so the destination stands out."
         },
-        "naturalSpeechIpa": "/kən jə teɪkʌs tə taɪmz skwɛr/",
         "grammar": {
-          "structure": "Yes-no interrogative: auxiliary 'Can' + subject 'you' + verb phrase 'take us to Times Square', where the place name is the object of the preposition 'to'.",
+          "structure": "Yes-no question: modal \"Can\" + subject \"you\" + verb \"take\" + object \"us\" + prepositional phrase \"to Times Square\" naming the destination.",
           "points": [
             {
-              "label": "Question form as a polite request",
-              "excerpt": "Can you take us to",
-              "explanation": "Inverting 'can' and the subject turns the statement into a question, and in service encounters that question form is a request, not a test of the driver's ability — the exact repair for the original imperative."
+              "label": "Can in a request",
+              "excerpt": "Can you",
+              "explanation": "\"Can you\" here asks for a service, not about ability; it is the everyday request form, a step less formal than \"Could you\"."
             },
             {
-              "label": "Verb + object + destination phrase",
+              "label": "Verb + object + prepositional phrase of destination",
               "excerpt": "take us to Times Square",
-              "explanation": "'take' takes the passengers as its object ('us') and the destination in a 'to' phrase; both parts are required — 'take us' alone leaves the journey unfinished."
+              "explanation": "Take needs both the people moved (\"us\") and the goal (\"to Times Square\"); proper place names like Times Square take no article."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph inside a yellow New York taxi, two passengers in the back seat leaning slightly forward to speak to the driver, city traffic and tall buildings visible through the windshield, daylight, medium shot from the rear seat, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 shot from the back seat of a yellow New York taxi: two young passengers lean slightly forward speaking to the driver, whose face shows in the rearview mirror as he nods, busy Manhattan street visible through the windshield; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kən jə ˈteɪk əs tə ˈtaɪm ˈskwɛr/"
       }
     },
     {
       "id": "04",
       "text": "Sure thing!",
       "speaker": "狗司机",
-      "ipa": "/ʃʊr θɪŋ/",
+      "ipa": "/ʃɚ ˈθɪŋ/",
       "image": "rednote/live-lep005/04.webp",
       "sourcePanels": [
         12
       ],
       "focus": "Sure thing",
       "analysis": {
-        "translation": "当然可以！没问题！",
+        "translation": "好嘞！",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — 'Sure thing!' is a warm, informal American agreement formula, the natural reply of a driver, server, or coworker who is happy to comply; it is friendlier and more enthusiastic than a flat 'Okay' and slightly more casual than 'Certainly', which would sound stiff from a taxi driver.",
+          "explanation": "Yes — \"Sure thing!\" is a characteristically American, friendly way to agree to a request; British speakers are more likely to say \"No problem\" or \"Right you are.\"",
           "evidence": [
-            "'Sure thing' is a fixed agreement formula in American English meaning 'of course, gladly'.",
-            "The exclamation and the missing verb give it its upbeat, spoken character; the full 'That is a sure thing' would mean something different and is never used as a reply."
+            "\"Sure thing\" is a set American reply meaning \"Of course, I'll do it.\"",
+            "It is warm and casual, which suits a driver answering a passenger.",
+            "It can also answer \"Thanks\" in American speech, meaning \"You're welcome.\""
           ]
         },
         "terms": [
           {
             "term": "sure thing",
-            "chinese": "当然；没问题（爽快答应）",
-            "ipa": "/ʃʊr θɪŋ/",
-            "originalMeaning": "A fixed reply meaning 'certainly, I will gladly do that.' Despite the literal words, it is not a comment about probability — it performs agreement and willingness the moment a request is made.",
+            "chinese": "没问题；好嘞",
+            "ipa": "/ˈʃʊr ˈθɪŋ/",
+            "originalMeaning": "A casual, cheerful yes to a request, or a reply to thanks; here, the driver agrees to go to Times Square. Literally, a thing that is certain.",
             "synonyms": [
-              "of course",
-              "absolutely",
+              "you got it",
               "no problem",
-              "you got it"
+              "of course"
             ],
             "antonyms": [
               "no way",
-              "not a chance",
-              "I can't"
+              "sorry, I can't"
             ],
             "examples": [
-              "\"Could you hold the door?\" \"Sure thing!\"",
-              "Sure thing — I'll send you the file tonight."
+              "\"Can you grab me a coffee on your way in?\" \"Sure thing.\"",
+              "\"Thanks for covering my shift.\" \"Sure thing, anytime.\""
             ],
-            "historicalEvolution": "Sure descends from Latin securus, 'free from care, safe', through French; the standalone agreement formula 'sure thing' is an Americanism recorded from the early twentieth century."
+            "historicalEvolution": "Recorded in American English from the late 1800s, first as a noun for a certainty and soon as an exclamation of agreement."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ʃʊr θɪŋ/",
-          "fastIpa": "/ʃʊr θɪŋ/",
-          "carefulSpeakerGuide": "SURE THING",
+          "slowIpa": "/ˈʃʊr ˈθɪŋ/",
+          "fastIpa": "/ʃɚ ˈθɪŋ/",
+          "carefulSpeakerGuide": "SURE THING!",
           "fastSpeechFeatures": [
-            "The rhotic /r/ ending 'sure' is fully pronounced, a hallmark of General American delivery.",
-            "Both words carry stress, with the peak on 'sure', giving the reply its cheerful bounce."
+            "\"Sure\": often reduced to an r-colored [ʃɚ] in quick American speech.",
+            "\"thing\": the voiceless /θ/ follows /r/ directly, and -ng is a single velar nasal [ŋ] with no hard g."
           ],
-          "intonationAndChunking": "Sure thing ↑↘ — one short thought group that lifts and lands with enthusiasm; the focus is the whole formula.",
-          "keyDifference": "Careful and fluent delivery barely differ in a two-word formula; the fluent version simply leans harder on 'sure' and keeps the tone bright."
+          "intonationAndChunking": "Sure THING! ↘ — one thought group; the bright fall on THING carries the agreement.",
+          "keyDifference": "Careful speech gives two even stresses with a full [ʃʊr]; fluent speech weakens sure to [ʃɚ] and lets THING carry the stress."
         },
-        "naturalSpeechIpa": "/ʃʊr θɪŋ/",
         "grammar": {
-          "structure": "Elliptical exclamation: a noun phrase 'Sure thing' standing alone as a complete reply, with the agreeing clause ('I will do that') supplied by the context.",
+          "structure": "A verbless fixed expression (adjective \"Sure\" + noun \"thing\") used as a complete reply.",
           "points": [
             {
-              "label": "Formulaic ellipsis in replies",
+              "label": "Fixed expression as a reply",
               "excerpt": "Sure thing",
-              "explanation": "The phrase works as a whole utterance because the conversation supplies the missing clause; it is a stored formula, not a fragment the speaker assembles word by word."
+              "explanation": "It works as a single unit meaning \"yes, gladly\"; it cannot be expanded (\"a sure thing\" means something certain to happen, a different sense)."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a friendly taxi driver in sunglasses turning slightly toward the back seat with an easy smile and a small nod, steering wheel in hand, bright city street visible through the windows, daylight, medium shot, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 close shot from the back seat of a New York taxi: the friendly middle-aged driver glances back over his shoulder with a smile and a quick thumbs-up while starting to pull into traffic; natural afternoon daylight through the windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʃɚ ˈθɪŋ/"
       }
     },
     {
       "id": "05",
       "text": "That was a little abrupt.",
       "speaker": "黑白猫",
-      "ipa": "/ðæt wəz ə ˈlɪɾəl əˈbrʌpt/",
+      "ipa": "/ðæʔ wəz ə ˈlɪɾl̩ əˈbrʌpt/",
       "image": "rednote/live-lep005/05.webp",
       "sourcePanels": [
         15
       ],
       "focus": "abrupt",
       "analysis": {
-        "translation": "刚才那样有点太唐突了。",
+        "translation": "刚才那样说有点太冲了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is natural, tactful American English for criticizing how something was done: 'abrupt' names exactly the fault — a stop demanded with no warning and no softening — and 'a little' deliberately understates the criticism so it lands as feedback, not an attack. One production note: the burned-in caption in the video shows this line with no final period; the sentence is complete and the period is restored here from the episode's summary card style.",
+          "status": "shared",
+          "explanation": "Yes — natural in American and other English for gently pointing out that something was said too bluntly; \"a little\" keeps the criticism mild.",
           "evidence": [
-            "'abrupt' is the standard American adjective for speech or action that is suddenly and rudely brief.",
-            "'a little' before a negative adjective is a classic American softener that makes criticism socially safe.",
-            "Commenting with 'That was...' on the just-finished event is the default frame for immediate feedback."
+            "\"abrupt\" is the precise word for speech that is too short and sudden to sound polite.",
+            "\"a little\" softens the judgment, a typical American hedge; \"kind of abrupt\" is a more casual alternative.",
+            "\"That was\" refers back to the previous remark as a whole."
           ]
         },
         "terms": [
           {
             "term": "abrupt",
-            "chinese": "唐突的；突然的；生硬的",
+            "chinese": "生硬的；唐突的",
             "ipa": "/əˈbrʌpt/",
-            "originalMeaning": "Sudden and unexpectedly brief in a way that feels rude. Here it judges the shouted 'Stop! Right now!' and the jolting stop it caused: no warning, no cushioning, no regard for the passengers.",
+            "originalMeaning": "Of speech or manner, so short and sudden that it seems rude or unfriendly; also, happening suddenly. Here, the earlier command to the driver sounded curt.",
             "synonyms": [
-              "brusque",
               "curt",
-              "sudden",
+              "brusque",
               "blunt"
             ],
             "antonyms": [
-              "gradual",
-              "gentle",
-              "well-signaled"
+              "polite",
+              "gracious",
+              "courteous"
             ],
             "examples": [
-              "His abrupt reply ended the conversation.",
-              "The tour came to an abrupt stop when the engine failed."
+              "His emails are so abrupt that new hires think he's mad at them.",
+              "The meeting came to an abrupt end when the fire alarm went off."
             ],
-            "historicalEvolution": "Abrupt comes from Latin abruptus, 'broken off, steep', from abrumpere, 'to break off' — the image of something snapped off short is still inside the modern word."
+            "historicalEvolution": "From Latin abruptus, broken off or steep, entering English in the late 1500s for sudden or steep things; the sense of curt manners followed in the 1600s."
           },
           {
-            "term": "a little",
-            "chinese": "有点；稍微（弱化语气）",
-            "ipa": "/ə ˈlɪtəl/",
-            "originalMeaning": "A small amount, used here as a deliberate understatement before a criticism. Saying the stop demand was 'a little abrupt' softens the judgment — the speaker means it was quite abrupt, but chooses the gentler scale to keep the peace.",
+            "term": "a little (+ adjective)",
+            "chinese": "有点儿",
+            "ipa": "/ə ˈlɪɾəl/",
+            "originalMeaning": "To a small degree; often used to soften a criticism so it sounds less harsh. Here, it makes the comment on rudeness gentler.",
             "synonyms": [
               "a bit",
-              "slightly",
-              "somewhat"
+              "kind of",
+              "slightly"
             ],
             "antonyms": [
-              "extremely",
-              "completely",
-              "very"
+              "very",
+              "extremely"
             ],
             "examples": [
-              "I'm a little worried about the noise downstairs.",
-              "The soup is a little salty for me."
+              "The soup is a little salty, but I'll still eat it.",
+              "Your tone was a little sharp in that meeting."
             ],
-            "historicalEvolution": "Little descends from Old English lȳtel, 'small'; the softening phrase 'a little' before adjectives has been a standard understatement device in English for centuries."
+            "historicalEvolution": "A little as an adverb of degree has been used since Old and Middle English; its hedging use to soften criticism is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðæt wʌz ə ˈlɪtəl əˈbrʌpt/",
-          "fastIpa": "/ðæt wəz ə ˈlɪɾəl əˈbrʌpt/",
-          "carefulSpeakerGuide": "THAT was a LIT-tle a-BRUPT",
+          "slowIpa": "/ðæt wʌz ə ˈlɪɾəl əˈbrʌpt/",
+          "fastIpa": "/ðæʔ wəz ə ˈlɪɾl̩ əˈbrʌpt/",
+          "carefulSpeakerGuide": "THAT was a LIT-tle / a-BRUPT.",
           "fastSpeechFeatures": [
-            "'was' reduces to /wəz/ because it is unstressed between two content words.",
-            "The /t/ in 'little' is flapped in fluent American speech: /ˈlɪɾəl/.",
-            "The final /t/ of 'abrupt' is crisp because it closes the sentence and carries the judgment."
+            "\"That was\": the /t/ becomes a glottal stop before /w/, [ðæʔ wəz], and \"was\" weakens to [wəz].",
+            "\"little\": the /t/ is flapped and the last syllable is a syllabic l, [ˈlɪɾl̩].",
+            "\"abrupt\": the /p/ is held without release before the final /t/."
           ],
-          "intonationAndChunking": "That was / a little abrupt ↘ — two thought groups, the second carrying the verdict; the focus is 'abrupt', softened by 'a little'.",
-          "keyDifference": "Careful delivery pronounces 'was' in full and articulates the /t/ in 'little'; fluent delivery reduces 'was' to /wəz/ and flaps 'little', while the criticism word 'abrupt' stays fully clear."
+          "intonationAndChunking": "That was a little a-BRUPT. ↘ — one thought group; the focus and fall are on the second syllable of a-BRUPT.",
+          "keyDifference": "Careful speech releases the /t/ in \"That\" and gives \"was\" a full vowel; fluent speech glottalizes the /t/ and reduces \"was\" so only LIT- and -BRUPT stand out."
         },
-        "naturalSpeechIpa": "/ðæt wəz ə ˈlɪɾəl əˈbrʌpt/",
         "grammar": {
-          "structure": "Declarative clause in the simple past: subject 'That' + linking verb 'was' + adjective phrase 'a little abrupt' as subject complement, evaluating the immediately preceding event.",
+          "structure": "Main clause: demonstrative subject \"That\" + past linking verb \"was\" + adjective phrase \"a little abrupt\".",
           "points": [
             {
-              "label": "Past-tense evaluation of a just-finished event",
+              "label": "Demonstrative pronoun referring back",
               "excerpt": "That was",
-              "explanation": "'was' places the shouted demand in the finished past even though it happened seconds ago; 'That is abrupt' would judge a present or general quality instead."
+              "explanation": "\"That\" points to the remark just made, and past \"was\" treats it as finished; \"This is\" would refer to something still going on."
             },
             {
-              "label": "Degree phrase softening the adjective",
+              "label": "Degree modifier + adjective",
               "excerpt": "a little abrupt",
-              "explanation": "'a little' sits before the adjective as a downtoner, scaling the criticism down on purpose — the social softener that makes the feedback acceptable."
+              "explanation": "\"A little\" before an adjective lowers its strength; without the article (\"little abrupt\") it would mean \"hardly abrupt\"."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph inside a taxi back seat just after a sudden stop, two passengers bracing themselves against the front seats with startled expressions, a shopping bag tipped over on the seat, city street visible through the windows, daylight, medium shot, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 shot in the back seat of a taxi: one young woman turns to her friend with raised eyebrows and a slightly embarrassed half-smile, quietly commenting, while the friend looks sheepish; the driver is visible from behind; natural city daylight through the windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðæʔ wəz ə ˈlɪɾl̩ əˈbrʌpt/"
       }
     },
     {
@@ -421,7 +434,7 @@
       "text": "You can pull over right up here, wherever it's safe.",
       "sourceText": "Stop! Right now!",
       "speaker": "黑白猫",
-      "ipa": "/jə kən pʊl ˈoʊvɚ raɪɾʌp hɪr wɛrˈɛvɚɪts seɪf/",
+      "ipa": "/jə kən ˈpʊl‿ˈoʊvər ˈraɪɾ‿ʌp ˈhɪr, wɛrˈɛvər ɪts ˈseɪf/",
       "image": "rednote/live-lep005/06.webp",
       "sourcePanels": [
         13,
@@ -431,157 +444,175 @@
       ],
       "focus": "pull over",
       "analysis": {
-        "translation": "你就在前面找个安全的地方靠边停就行。",
+        "translation": "您就在前面这儿靠边停吧，哪儿安全停哪儿就行。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — this is the model polite American way to ask a driver to stop, and it repairs the original shouted version 'Stop! Right now!' piece by piece: that version is two bare imperatives barked at a stranger, with 'Right now!' adding a peremptory deadline, and it literally jolts the car to a halt. The correction replaces command with permission ('You can...'), names the gentle maneuver ('pull over'), points to a nearby spot ('right up here'), and hands the safety judgment to the driver ('wherever it's safe') instead of demanding an instant stop.",
+          "explanation": "Yes — this is a very natural American way to tell a driver where to stop; \"right up here\" in particular is everyday American taxi and ride-share talk.",
           "evidence": [
-            "The original 'Stop! Right now!' stacks two imperatives with no softener; to a stranger providing a service, that register reads as an emergency order or an insult.",
-            "'You can pull over' reframes the stop as something the driver is invited to do, the normal courteous frame in American service speech.",
-            "'wherever it's safe' explicitly defers to the driver's judgment about place and timing, the opposite of 'right now'."
+            "\"You can pull over\" phrases an instruction as an option, softer than \"Pull over.\"",
+            "\"right up here\" points to a spot just ahead, a typically American combination of right (exactly) and up (ahead).",
+            "\"wherever it's safe\" gives the driver discretion, which sounds considerate."
           ]
         },
         "terms": [
           {
             "term": "pull over",
             "chinese": "靠边停车",
-            "ipa": "/pʊl ˈoʊvɚ/",
-            "originalMeaning": "To move a vehicle to the side of the road and stop. It is the standard instruction to a taxi driver and also the phrase police use to order a stop; context decides whether it is a request or a command.",
+            "ipa": "/ˈpʊl ˈoʊvər/",
+            "originalMeaning": "To move a vehicle to the side of the road and stop; here, the passenger asks the driver to stop at the curb. It originally described steering a horse or carriage to the side.",
             "synonyms": [
-              "pull in",
-              "stop at the curb",
-              "pull up (stop briefly)"
+              "pull up",
+              "stop",
+              "pull off"
             ],
             "antonyms": [
-              "drive on",
               "keep going",
-              "pull away"
+              "drive on"
             ],
             "examples": [
-              "Pull over at the next corner, please.",
-              "The officer signaled for the truck to pull over."
+              "A cop flashed his lights, so I pulled over.",
+              "Can you pull over at the next gas station? I need a restroom."
             ],
-            "historicalEvolution": "Pull descends from Old English pullian, 'to pluck, tug'; the vehicle sense of pull over grew with motor traffic in the early twentieth century, from pulling a horse-drawn vehicle toward the curb."
+            "historicalEvolution": "Pull over for steering a vehicle to the roadside is recorded from the early 1900s, extending older uses of pull for directing horses."
           },
           {
             "term": "right up here",
             "chinese": "就在前面这儿",
-            "ipa": "/raɪt ʌp hɪr/",
-            "originalMeaning": "At this exact nearby spot just ahead. 'Right' is an intensifier meaning precisely, and 'up here' points forward along the road — together they let the passenger indicate a place without pointing at a map or an address.",
+            "ipa": "/ˈraɪt ˈʌp ˈhɪr/",
+            "originalMeaning": "At a point just ahead of the speaker; right means exactly and up means a little way forward. Here, it marks the spot where the taxi should stop.",
             "synonyms": [
+              "just ahead",
               "right here",
-              "just up ahead",
-              "right there"
+              "up ahead"
             ],
             "antonyms": [
               "way back there",
-              "miles ahead"
+              "farther down"
             ],
             "examples": [
-              "You can drop me right up here by the light.",
-              "Park right up here, next to the blue car."
+              "The coffee shop is right up here on the left.",
+              "You can drop me off right up here by the mailbox."
             ],
-            "historicalEvolution": "Right in the intensifier sense 'exactly, precisely' descends from Old English riht, 'straight, correct'; the deictic phrase right up here is a long-standing spoken American pattern for nearby places ahead of the speaker."
+            "historicalEvolution": "Right as an intensifier for place (right here) and up for a short way ahead are both long established; the combination is common in modern American speech."
+          },
+          {
+            "term": "wherever it's safe",
+            "chinese": "哪里安全就在哪里",
+            "ipa": "/wɛrˈɛvər ɪts ˈseɪf/",
+            "originalMeaning": "At any place that is safe; a courteous way to let someone choose the exact spot. Here, the passenger leaves the stopping point to the driver.",
+            "synonyms": [
+              "wherever you can",
+              "whenever it's convenient"
+            ],
+            "antonyms": [
+              "right here, right now"
+            ],
+            "examples": [
+              "Just merge over wherever it's safe; there's no rush.",
+              "Park wherever it's safe and text me when you're here."
+            ],
+            "historicalEvolution": "Wherever has been used since Middle English to mean in any place where; this courteous phrase is a modern everyday combination."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ju kæn pʊl ˈoʊvɚ raɪt ʌp hɪr wɛrˈɛvɚ ɪts seɪf/",
-          "fastIpa": "/jə kən pʊl ˈoʊvɚ raɪɾʌp hɪr wɛrˈɛvɚɪts seɪf/",
-          "carefulSpeakerGuide": "you CAN PULL O-ver RIGHT UP HERE / wher-EV-er it's SAFE",
+          "slowIpa": "/ju kæn ˈpʊl ˈoʊvər ˈraɪt ʌp ˈhɪr, wɛrˈɛvər ɪts ˈseɪf/",
+          "fastIpa": "/jə kən ˈpʊl‿ˈoʊvər ˈraɪɾ‿ʌp ˈhɪr, wɛrˈɛvər ɪts ˈseɪf/",
+          "carefulSpeakerGuide": "you can PULL O-ver / RIGHT up HERE, / wher-EV-er it's SAFE.",
           "fastSpeechFeatures": [
-            "'You can' reduces to /jə kən/ in fluent speech, keeping the sentence light and non-commanding.",
-            "'right up' links with the /t/ of 'right' flapped into 'up': /raɪɾʌp/.",
-            "'wherever it's' runs together as /wɛrˈɛvɚɪts/, the contraction clinging to the clause opener."
+            "\"You can\": both words weaken to [jə kən].",
+            "\"pull over\": the dark /l/ links straight into the vowel of over, [ˈpʊl‿ˈoʊvər].",
+            "\"right up\": the /t/ flaps between vowels, so it sounds like \"rye-dup\" [ˈraɪɾ‿ʌp].",
+            "\"it's safe\": the /s/ of it's runs into the /s/ of safe as one long hiss."
           ],
-          "intonationAndChunking": "You can pull over right up here, / wherever it's safe ↘ — the first group gives the request, the second adds the safety condition; the focus is 'pull over' and 'safe'.",
-          "keyDifference": "Careful delivery pronounces 'You can' in full and separates 'right' and 'up'; fluent delivery reduces the opening to /jə kən/ and flaps 'right up' into one gesture, which also makes the request sound softer."
+          "intonationAndChunking": "You can pull OVER / right up HERE, ↘ / wherever it's SAFE. ↘ — focus on HERE (the spot), with SAFE as a softer final fall.",
+          "keyDifference": "Careful speech separates \"right\" and \"up\" with a clear /t/; fluent speech flaps it and reduces \"you can\", so the line flows in two quick chunks."
         },
-        "naturalSpeechIpa": "/jə kən pʊl ˈoʊvɚ raɪɾʌp hɪr wɛrˈɛvɚɪts seɪf/",
         "grammar": {
-          "structure": "Complex declarative: main clause 'You can pull over right up here' with modal 'can' and the phrasal verb 'pull over', plus a subordinate 'wherever' clause 'wherever it's safe' that leaves the exact stopping place open.",
+          "structure": "Main clause \"You can pull over right up here\" (modal + phrasal verb + place adverbial) + comma + adverbial clause \"wherever it's safe\".",
           "points": [
             {
-              "label": "Modal 'can' as a courteous instruction frame",
+              "label": "You can as a polite instruction",
               "excerpt": "You can pull over",
-              "explanation": "'can' here does not question the driver's ability; 'You can...' tells the driver what would suit the passenger while leaving the execution to the driver — the polite replacement for the imperative 'Stop!'."
+              "explanation": "\"You can\" + verb presents an instruction as permission, which is softer than the imperative \"Pull over\"; Americans use it often with service workers."
             },
             {
-              "label": "Free-choice subordinate clause with 'wherever'",
+              "label": "Adverbial clause with wherever",
               "excerpt": "wherever it's safe",
-              "explanation": "'wherever' means 'at whatever place', so the clause deliberately refuses to fix the spot: any place counts, provided it is safe. The contracted 'it's' keeps this trailing condition light and spoken."
+              "explanation": "\"Wherever\" introduces a clause meaning \"at any place where\"; it widens \"right up here\" so the driver may choose a nearby safe spot."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a taxi easing toward the curb on a quiet city street, a passenger in the back seat pointing gently forward through the windshield toward an open space by the curb, driver nodding, daylight, medium shot, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 shot from the back seat of a taxi on a busy city street: a passenger leans forward pointing through the windshield at an open stretch of curb just ahead while the driver signals and eases toward it; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jə kən ˈpʊl‿ˈoʊvər ˈraɪɾ‿ʌp ˈhɪr, wɛrˈɛvər ɪts ˈseɪf/"
       }
     },
     {
       "id": "07",
       "text": "You got it.",
       "speaker": "狗司机",
-      "ipa": "/jə ˈɡɑɾɪt/",
+      "ipa": "/jə ˈɡɑɾɪʔ/",
       "image": "rednote/live-lep005/07.webp",
       "sourcePanels": [
         20
       ],
       "focus": "You got it",
       "analysis": {
-        "translation": "没问题，照办。",
+        "translation": "好嘞，没问题。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — 'You got it.' is a standard informal American confirmation meaning 'consider it done'; drivers, servers, and coworkers use it to accept an instruction cheerfully. Learners should note it does not mean the other person physically received anything here — it promises compliance, the mirror image of the request it answers.",
+          "explanation": "Yes — \"You got it\" is a characteristically American, upbeat way to say you will do what was asked, common among drivers, servers, and coworkers.",
           "evidence": [
-            "'You got it' is a fixed American acceptance formula after an instruction or request.",
-            "Its past-tense form with present meaning ('you have got what you asked for: my agreement') is idiomatic and cannot be parsed word by word."
+            "\"You got it\" means \"I'll do that for you\", not \"you understand\".",
+            "\"got\" without \"have\" is standard in this American set phrase.",
+            "British speakers more often say \"No problem\" or \"Will do\"."
           ]
         },
         "terms": [
           {
             "term": "you got it",
-            "chinese": "没问题；照办；你说得对",
-            "ipa": "/ju ɡɑt ɪt/",
-            "originalMeaning": "An acceptance formula: 'what you asked for is as good as done.' In this scene the driver confirms he will stop where it is safe. The same words can also mean 'you understood correctly', and context tells them apart.",
+            "chinese": "好的，马上办",
+            "ipa": "/ju ˈɡɑt ɪt/",
+            "originalMeaning": "A friendly reply promising to do what someone asked; it can also mean \"that's correct\". Here, the driver agrees to pull over. Literally, \"you have received it\".",
             "synonyms": [
               "sure thing",
-              "consider it done",
               "will do",
-              "on it"
+              "no problem"
             ],
             "antonyms": [
               "no can do",
-              "not happening",
-              "forget it"
+              "sorry, I can't"
             ],
             "examples": [
-              "\"One more coffee, please.\" \"You got it.\"",
-              "You got it — I'll book the room today."
+              "\"Two coffees, one with oat milk.\" \"You got it.\"",
+              "\"Can you have the slides ready by Friday?\" \"You got it.\""
             ],
-            "historicalEvolution": "Got is the past of get, from Old Norse geta; the agreement formula 'you got it' is an Americanism that spread in the twentieth century as a brisk service-industry reply."
+            "historicalEvolution": "An American colloquial phrase from the mid-1900s, built on got meaning have or receive; the exact first use is uncertain."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ju ɡɑt ɪt/",
-          "fastIpa": "/jə ˈɡɑɾɪt/",
-          "carefulSpeakerGuide": "you GOT it",
+          "slowIpa": "/ju ˈɡɑt ɪt/",
+          "fastIpa": "/jə ˈɡɑɾɪʔ/",
+          "carefulSpeakerGuide": "you GOT it.",
           "fastSpeechFeatures": [
-            "'You' reduces to /jə/ because the stress belongs on 'got'.",
-            "The final /t/ of 'got' links into 'it' and is flapped in fluent speech: /ˈɡɑɾɪt/."
+            "\"You\": weakened to [jə].",
+            "\"got it\": the /t/ of got flaps before the vowel, [ˈɡɑɾɪt], so it sounds like \"gah-dit\".",
+            "final \"it\": the last /t/ is usually a glottal stop or unreleased, [ɪʔ]."
           ],
-          "intonationAndChunking": "You got it ↘ — one short thought group with a confident fall; the focus is 'got it', the promise itself.",
-          "keyDifference": "Careful delivery keeps a clear /t/ between 'got' and 'it'; fluent delivery flaps it so the reply comes out as one quick, assured run."
+          "intonationAndChunking": "You GOT it. ↘ — one thought group; the stress and fall on GOT signal ready agreement.",
+          "keyDifference": "Careful speech releases both /t/ sounds; fluent speech flaps the first and swallows the last, giving \"yuh-GAH-di'\"."
         },
-        "naturalSpeechIpa": "/jə ˈɡɑɾɪt/",
         "grammar": {
-          "structure": "Declarative clause in form — subject 'You' + past-tense verb 'got' + object 'it' — but functioning as a present-tense acceptance of the instruction just given.",
+          "structure": "Fixed clause: subject \"You\" + verb \"got\" + object pronoun \"it\", used as a set reply.",
           "points": [
             {
-              "label": "Idiomatic past form with present force",
+              "label": "Fixed expression",
               "excerpt": "You got it",
-              "explanation": "The past tense does not report a finished receiving event; the whole clause is a formula whose meaning is 'I will do it'. Substituting a literal present ('You get it') would break the idiom."
+              "explanation": "The form is frozen: \"got\" is not ordinary past time here, and \"You have got it\" would lose the set meaning of cheerful agreement."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a taxi driver giving a small thumbs-up in the rearview mirror as the car slows toward the curb, passengers relaxed in the back seat, daylight through the windshield, medium shot, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 shot from the passenger side of a taxi: the smiling driver nods and flicks on his turn signal as he steers toward an empty curb on a city street; natural daylight through the windshield. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jə ˈɡɑɾɪʔ/"
       }
     },
     {
@@ -595,153 +626,131 @@
       ],
       "focus": "Really",
       "analysis": {
-        "translation": "是吗？真的吗？",
+        "translation": "不会吧？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a one-word 'Really?' is completely natural American English for surprised pushback; here it is the seated passenger's startled reaction to being told the seat is someone else's, sitting between disbelief and a request for proof. Said flatly it can sound challenging, which is exactly the tension the correct, softer version in the next lines has to defuse.",
+          "status": "shared",
+          "explanation": "Yes — a one-word \"Really?\" is the natural reaction of surprise in American English and every other variety.",
           "evidence": [
-            "Single-word questions are a normal feature of American conversation, and 'Really?' is the standard surprise check.",
-            "Its force depends on intonation: a rise asks for confirmation, a flat fall can sound like a challenge."
+            "\"Really?\" questions whether what just happened or was said is true.",
+            "Its tone does the work: a rising pitch sounds surprised, a flat or falling one sounds annoyed or skeptical."
           ]
         },
         "terms": [
           {
-            "term": "really",
-            "chinese": "真的吗；确实（惊讶核实）",
-            "ipa": "/ˈrɪli/",
-            "originalMeaning": "As a standalone question, an adverb turned into a complete reaction: 'Is that actually true?' Here it voices the seated passenger's surprise and mild resistance on hearing that he may be in the wrong seat.",
+            "term": "Really?",
+            "chinese": "真的吗？不会吧？",
+            "ipa": "/ˈriəli/ or /ˈrɪli/",
+            "originalMeaning": "A reaction expressing surprise, doubt, or mild annoyance at what someone said or did; here, the passenger is surprised to be told the seat is taken.",
             "synonyms": [
-              "seriously",
-              "is that right",
-              "for real"
+              "Seriously?",
+              "Are you sure?",
+              "No way."
             ],
             "antonyms": [
-              "obviously",
-              "of course (as answers)"
+              "Of course.",
+              "Makes sense."
             ],
             "examples": [
-              "\"The flight is canceled.\" \"Really?\"",
-              "Really? I thought the store closed at nine."
+              "\"The store closes at six today.\" \"Really? I thought it was nine.\"",
+              "\"Really? You ate the last slice again?\""
             ],
-            "historicalEvolution": "Really is built from real, from Latin res, 'thing', through French; the standalone skeptical question use is a modern conversational development of the older adverb meaning 'in fact'."
+            "historicalEvolution": "Really, from real plus -ly, has meant in fact since the 1400s; its use alone as a question of surprise is recorded from the 1800s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈrɪli/",
+          "slowIpa": "/ˈriəli/",
           "fastIpa": "/ˈrɪli/",
-          "carefulSpeakerGuide": "REAL-ly",
+          "carefulSpeakerGuide": "REAL-ly?",
           "fastSpeechFeatures": [
-            "The word is delivered alone with a wide pitch movement, so no reduction applies.",
-            "Stress falls on the first syllable, and the final vowel is a relaxed /i/."
+            "\"Really\": the vowel and schwa merge, so three syllables [ˈriəli] become two, [ˈrɪli]."
           ],
-          "intonationAndChunking": "Really ↑ — one word, one thought group, rising to ask for confirmation; the focus is the whole word.",
-          "keyDifference": "There is no faster reduced form for this single-word reaction; fluent delivery differs only in intonation, which can turn the same word from surprise into a challenge."
+          "intonationAndChunking": "REALly? ↗ — a single word; a sharp rise shows surprise, while a fall would sound irritated.",
+          "keyDifference": "Careful speech keeps three syllables, \"REE-uh-lee\"; fluent speech compresses it to \"RIL-ee\" and relies on the rising pitch."
         },
-        "naturalSpeechIpa": "/ˈrɪli/",
         "grammar": {
-          "structure": "Elliptical interrogative: the single adverb 'Really' stands in for a full question such as 'Is that really true?', with everything else recovered from the preceding claim.",
+          "structure": "A one-word elliptical question: adverb \"Really\" standing for \"Is that really true?\"",
           "points": [
             {
-              "label": "One-word elliptical question",
-              "excerpt": "Really",
-              "explanation": "The missing clause is supplied entirely by context — the claim about the seat — which is why the word order and rising tone, not added words, do the questioning work."
+              "label": "Elliptical question",
+              "excerpt": "Really?",
+              "explanation": "A single adverb with question intonation replaces a full question; English often reacts this way instead of repeating the whole statement."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph inside an airplane cabin, a seated passenger looking up with raised eyebrows and a surprised expression at a standing passenger in the aisle holding a boarding pass, rows of seats around them, soft cabin lighting, medium shot, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot in an airplane cabin aisle: a man already seated by the window looks up with surprised, raised eyebrows at a woman standing in the aisle holding a boarding pass; soft natural light from the cabin windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈrɪli/"
       }
     },
     {
       "id": "09",
       "text": "I thought this was mine.",
       "speaker": "比格犬",
-      "ipa": "/aɪ θɔt ðɪs wəz maɪn/",
+      "ipa": "/aɪ ˈθɔʔ ðɪs wəz ˈmaɪn/",
       "image": "rednote/live-lep005/09.webp",
       "sourcePanels": [
         24
       ],
       "focus": "I thought",
       "analysis": {
-        "translation": "我以为这是我的（座位）。",
+        "translation": "我还以为这是我的座位呢。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is the natural American way to explain an honest mistake: 'I thought' in the past tense politely signals 'my belief turned out to be wrong' without arguing, and it softens the situation for both sides. It concedes the possibility of error before any proof is shown, which is why the exchange can stay friendly.",
+          "status": "shared",
+          "explanation": "Yes — natural, ordinary English everywhere for admitting a mistaken belief.",
           "evidence": [
-            "'I thought...' + a past-tense clause is the standard American frame for a mistaken belief now being corrected.",
-            "'mine' standing alone for 'my seat' is normal when the thing in question is physically present and obvious."
+            "\"I thought\" + past clause is the standard way to say a belief turned out to be wrong.",
+            "\"mine\" naturally stands for \"my seat\" since the seat is obvious from context."
           ]
         },
         "terms": [
           {
-            "term": "I thought",
-            "chinese": "我以为（结果发现想错了）",
-            "ipa": "/aɪ θɔt/",
-            "originalMeaning": "The opener of a mistaken-belief report: the speaker held this belief sincerely until a moment ago. The past tense itself does diplomatic work — it distances the speaker from the claim and prepares the listener for a correction.",
+            "term": "I thought...",
+            "chinese": "我还以为……",
+            "ipa": "/aɪ ˈθɔt/",
+            "originalMeaning": "Used to state a belief you held, usually implying that it was wrong or is now in doubt; here, the passenger had assumed the seat was theirs.",
             "synonyms": [
               "I assumed",
-              "I was under the impression",
-              "I figured (informal)"
+              "I was under the impression"
             ],
             "antonyms": [
               "I knew",
-              "I'm sure"
+              "I realized"
             ],
             "examples": [
-              "I thought the meeting was tomorrow, not today.",
-              "Sorry, I thought this umbrella was mine."
+              "I thought the meeting was at three, so I showed up late.",
+              "Oh, I thought you were vegetarian."
             ],
-            "historicalEvolution": "Thought is the past of think, from Old English þencan; the self-correcting formula 'I thought...' has been the ordinary English way to report a superseded belief since Middle English."
-          },
-          {
-            "term": "mine",
-            "chinese": "我的（东西）",
-            "ipa": "/maɪn/",
-            "originalMeaning": "A possessive pronoun that replaces 'my' plus the noun: here, 'my seat'. It must stand without a following noun — 'mine seat' is impossible — and it points to the specific seat both passengers can see.",
-            "synonyms": [
-              "my own",
-              "the one belonging to me"
-            ],
-            "antonyms": [
-              "yours",
-              "his",
-              "hers",
-              "theirs"
-            ],
-            "examples": [
-              "That coat is mine, not hers.",
-              "A friend of mine lives near the airport."
-            ],
-            "historicalEvolution": "Mine descends from Old English mīn, the possessive of the first-person pronoun; its standalone use without a noun is as old as the word itself."
+            "historicalEvolution": "Thought is the past of think, from Old English thencan; using \"I thought\" to flag a corrected belief is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ θɔt ðɪs wʌz maɪn/",
-          "fastIpa": "/aɪ θɔt ðɪs wəz maɪn/",
-          "carefulSpeakerGuide": "I THOUGHT this was MINE",
+          "slowIpa": "/aɪ ˈθɔt ðɪs wʌz ˈmaɪn/",
+          "fastIpa": "/aɪ ˈθɔʔ ðɪs wəz ˈmaɪn/",
+          "carefulSpeakerGuide": "i THOUGHT this was MINE.",
           "fastSpeechFeatures": [
-            "'was' reduces to /wəz/ in its unstressed position inside the reported belief.",
-            "The final /t/ of 'thought' is held unreleased before the consonant of 'this'."
+            "\"thought this\": the /t/ is not released before /ð/, often a glottal stop [θɔʔ ðɪs].",
+            "\"was\": weakened to [wəz].",
+            "\"thought\": General American [θɔt]; many Americans say [θɑt]."
           ],
-          "intonationAndChunking": "I thought / this was mine ↘ — the first group frames the belief, the second states it; the focus is 'mine', the claim now in doubt.",
-          "keyDifference": "Careful delivery pronounces 'was' in full; fluent delivery reduces it to /wəz/ and holds the /t/ of 'thought', keeping the rhythm on 'thought' and 'mine'."
+          "intonationAndChunking": "I THOUGHT this was MINE. ↘ — stress on THOUGHT signals the belief was wrong; the main fall lands on MINE.",
+          "keyDifference": "Careful speech releases the /t/ in \"thought\" and says \"was\" fully; fluent speech glottalizes the /t/ and reduces \"was\" to [wəz]."
         },
-        "naturalSpeechIpa": "/aɪ θɔt ðɪs wəz maɪn/",
         "grammar": {
-          "structure": "Complex sentence: main clause 'I thought' + a content clause 'this was mine' as its object, with the past tense in both clauses reflecting a belief held in the past.",
+          "structure": "Main clause \"I thought\" + object clause \"this was mine\" with \"that\" omitted.",
           "points": [
             {
-              "label": "Past tense marking a superseded belief",
-              "excerpt": "I thought",
-              "explanation": "Using the past of 'think' rather than the present quietly withdraws the claim: 'I think this is mine' would argue the point, while 'I thought this was mine' already half-concedes it."
+              "label": "Backshift in a reported belief",
+              "excerpt": "I thought this was mine",
+              "explanation": "After past \"thought\", the inner verb shifts to past \"was\" even though the seat is present; \"I thought this is mine\" sounds non-native."
             },
             {
-              "label": "Backshift inside the reported belief",
-              "excerpt": "this was mine",
-              "explanation": "The inner clause matches the past frame of 'thought' — 'was' instead of 'is' — presenting the seat's ownership as how things seemed then, not how they are asserted to be now."
+              "label": "Possessive pronoun",
+              "excerpt": "mine",
+              "explanation": "\"Mine\" replaces \"my seat\" to avoid repeating the noun; \"my\" could not stand alone here."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph inside an airplane cabin, a seated passenger half-rising with an embarrassed, puzzled expression, glancing between the seat he is sitting in and his own boarding pass in his hand, soft cabin lighting, medium shot, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot in an airplane cabin: a man in a window seat holds up his boarding pass and looks at it with mild confusion while another passenger stands in the aisle beside the row; soft natural light through the windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈθɔʔ ðɪs wəz ˈmaɪn/"
       }
     },
     {
@@ -749,7 +758,7 @@
       "text": "I think there may be a seat mix-up.",
       "sourceText": "Excuse me. That's my seat.",
       "speaker": "黑白猫",
-      "ipa": "/aɪ θɪŋk ðɛr meɪ biə sit ˈmɪksˌʌp/",
+      "ipa": "/aɪ ˈθɪŋk ðɛr meɪ bi ə ˈsiʔ ˈmɪksʌp/",
       "image": "rednote/live-lep005/10.webp",
       "sourcePanels": [
         21,
@@ -758,601 +767,650 @@
       ],
       "focus": "seat mix-up",
       "analysis": {
-        "translation": "我想，座位可能是弄混了。",
+        "translation": "我觉得座位可能弄混了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is the model polite American way to raise a seat dispute, and it is built as the deliberate opposite of the original version 'Excuse me. That's my seat.': that version, after a bare attention-getter, points at the seat and states ownership as fact, which in American ears sounds like an accusation — 'you are in my seat' — and invites a defensive reaction. The correction stacks three hedges instead: 'I think' marks it as the speaker's impression, 'may be' leaves the facts open, and 'mix-up' blames a confusion that nobody caused, so the seated passenger can move without losing face.",
+          "status": "shared",
+          "explanation": "Yes — a tactful, natural way in American English to raise a seat problem without accusing anyone; it is common in other varieties too.",
           "evidence": [
-            "The original 'That's my seat.' asserts ownership directly at a stranger; with a pointing gesture it reads as blame, not information.",
-            "'I think' and 'may be' are the two standard American hedges that convert a claim into a possibility the other person can accept or check.",
-            "'mix-up' assigns the problem to a confusion, not to a person — the face-saving heart of the correction."
+            "\"mix-up\" is the everyday word for a confusion or small mistake, and \"seat mix-up\" is a natural compound.",
+            "\"I think there may be\" stacks two hedges, which is typical of polite American complaints to strangers.",
+            "Many Americans would say \"might\" instead of \"may\" here; both sound fine."
           ]
         },
         "terms": [
           {
-            "term": "seat mix-up",
-            "chinese": "座位弄混了；座位搞错了",
-            "ipa": "/sit ˈmɪksˌʌp/",
-            "originalMeaning": "A confusion in which two people end up assigned to, or sitting in, each other's seats. The compound names the situation, not a culprit: a mix-up is something that happens to people, which is precisely why it defuses the dispute.",
+            "term": "mix-up",
+            "chinese": "弄混；搞错",
+            "ipa": "/ˈmɪks ˌʌp/",
+            "originalMeaning": "A mistake caused by confusing one thing with another, usually without blame; here, two passengers may have confused their seats.",
             "synonyms": [
-              "seat mixup",
-              "seating mix-up",
-              "seat confusion"
+              "confusion",
+              "mistake",
+              "misunderstanding"
             ],
             "antonyms": [
-              "seat assignment (correct)",
-              "confirmed seat"
+              "match",
+              "correct assignment"
             ],
             "examples": [
-              "There was a seat mix-up and two passengers had the same row.",
-              "Sorry about the mix-up — your table is by the window."
+              "There was a mix-up with our hotel reservation, so we got two rooms.",
+              "Sorry about the mix-up; I sent you the wrong file."
             ],
-            "historicalEvolution": "Mix-up is a noun built from the phrasal verb mix up, 'to confuse one thing with another', an American formation recorded from the late nineteenth century; seat mix-up is its transparent compound for seating errors."
+            "historicalEvolution": "The noun comes from the phrasal verb mix up and is recorded from the early 1800s."
+          },
+          {
+            "term": "I think there may be...",
+            "chinese": "我觉得可能有……",
+            "ipa": "/aɪ ˈθɪŋk ðɛr ˈmeɪ bi/",
+            "originalMeaning": "A softening frame for pointing out a problem politely, presenting it as a possibility rather than a fact; here, it avoids accusing the seated passenger.",
+            "synonyms": [
+              "It looks like there might be",
+              "I'm afraid there's"
+            ],
+            "antonyms": [
+              "There's definitely"
+            ],
+            "examples": [
+              "I think there may be a mistake on our bill.",
+              "I think there may be an issue with the login page."
+            ],
+            "historicalEvolution": "A modern combination of the hedge I think with existential there and the modal may; it reflects common English politeness strategies."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ θɪŋk ðɛr meɪ bi ə sit ˈmɪksˌʌp/",
-          "fastIpa": "/aɪ θɪŋk ðɛr meɪ biə sit ˈmɪksˌʌp/",
-          "carefulSpeakerGuide": "I THINK there MAY be a SEAT MIX-up",
+          "slowIpa": "/aɪ ˈθɪŋk ðɛr ˈmeɪ bi ə ˈsit ˈmɪks ʌp/",
+          "fastIpa": "/aɪ ˈθɪŋk ðɛr meɪ bi ə ˈsiʔ ˈmɪksʌp/",
+          "carefulSpeakerGuide": "i THINK there MAY be / a SEAT MIX-up.",
           "fastSpeechFeatures": [
-            "'there may be a' compresses in fluent speech, with 'be a' running together as /biə/.",
-            "The hedge words 'I think' are delivered lightly, without heavy stress, which matches their softening function.",
-            "Stress peaks on 'seat' and the first syllable of 'mix-up', the concrete problem."
+            "\"think there\": the /k/ is barely released before the soft /ð/.",
+            "\"seat mix-up\": the /t/ becomes a glottal stop before /m/, [ˈsiʔ ˈmɪks].",
+            "\"mix-up\": the /s/ links into the vowel, [ˈmɪksʌp]."
           ],
-          "intonationAndChunking": "I think / there may be a seat mix-up ↘ — a light hedge group, then the problem stated with a calm fall; the focus is 'seat mix-up'.",
-          "keyDifference": "Careful delivery separates 'may be a' into three words; fluent delivery links them into one light run and keeps the hedges unstressed, so the sentence sounds tentative rather than insistent."
+          "intonationAndChunking": "I think there may be / a SEAT mix-up. ↘ — the hedge stays light; the information focus is SEAT.",
+          "keyDifference": "Careful speech stresses THINK and MAY; fluent speech keeps the hedge quick and low and saves the stress for SEAT MIX-up."
         },
-        "naturalSpeechIpa": "/aɪ θɪŋk ðɛr meɪ biə sit ˈmɪksˌʌp/",
         "grammar": {
-          "structure": "Complex sentence: main clause 'I think' + an existential content clause 'there may be a seat mix-up', with the modal 'may' marking possibility inside the embedded clause.",
+          "structure": "Main clause \"I think\" + object clause \"there may be a seat mix-up\" (existential there + modal + noun phrase), with \"that\" omitted.",
           "points": [
             {
-              "label": "Stacked hedging: 'I think' plus 'may'",
+              "label": "Hedging with I think and may",
               "excerpt": "I think there may be",
-              "explanation": "Two hedges work together: 'I think' frames the whole statement as an impression, and 'may be' keeps the proposed explanation at the level of possibility. Dropping either one would make the correction sound noticeably more certain and more confrontational."
+              "explanation": "Both \"I think\" and \"may\" present the problem as possible, not certain, which is more tactful than \"There's a mix-up.\""
             },
             {
-              "label": "Existential 'there' introducing the problem",
+              "label": "Existential there",
               "excerpt": "there may be a seat mix-up",
-              "explanation": "'there' does not point at a place here; it introduces a situation into the conversation — 'a mix-up exists' — which presents the problem as a shared fact to solve rather than a charge against the listener."
+              "explanation": "\"There + be\" introduces a new problem without naming who caused it, avoiding \"You're in my seat.\""
+            },
+            {
+              "label": "Noun used as a modifier",
+              "excerpt": "seat mix-up",
+              "explanation": "\"Seat\" specifies what kind of mix-up; English stacks nouns like this instead of saying \"a mix-up of seats\"."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph inside an airplane cabin, a standing passenger speaking calmly with an open, friendly gesture toward a seated passenger, both looking at a boarding pass, no raised voices, soft cabin lighting, medium shot, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot in an airplane aisle: a woman holding her boarding pass leans politely toward a seated man, gesturing gently at the seat-row number above, her expression friendly and apologetic; soft natural cabin light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈθɪŋk ðɛr meɪ bi ə ˈsiʔ ˈmɪksʌp/"
       }
     },
     {
       "id": "11",
       "text": "My boarding pass says 18A.",
       "speaker": "黑白猫",
-      "ipa": "/maɪ ˈbɔrdɪŋ pæs sɛz eɪˈtin eɪ/",
+      "ipa": "/maɪ ˈbɔrdɪm pæˈsɛz ˌeɪˈtin ˈeɪ/",
       "image": "rednote/live-lep005/11.webp",
       "sourcePanels": [
         26
       ],
       "focus": "boarding pass",
       "analysis": {
-        "translation": "我的登机牌上写的是 18A。",
+        "translation": "我登机牌上写的是18A。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — completely natural American English, and tactically polite: instead of repeating a personal claim, the speaker lets a document make the argument. 'My boarding pass says...' is the standard formula for citing what a ticket, sign, or schedule states, and it keeps the dispute about paper, not about people.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; \"says\" is the normal verb for what a document shows.",
           "evidence": [
-            "'boarding pass' is the standard American term for the document or phone screen that assigns a seat.",
-            "Documents 'say' things in English: 'the sign says', 'my pass says' is the ordinary way to cite written information as evidence."
+            "\"boarding pass\" is the standard term for the document that lets you board a flight.",
+            "\"says 18A\" uses say for what a document shows, very common in speech.",
+            "Seat numbers are read as number then letter: \"eighteen A\"."
           ]
         },
         "terms": [
           {
             "term": "boarding pass",
-            "chinese": "登机牌；登机证",
-            "ipa": "/ˈbɔrdɪŋ pæs/",
-            "originalMeaning": "The document, printed or on a phone, that gives a passenger permission to board and states the assigned seat. Here its content — 18A — is the evidence offered to resolve the mix-up.",
+            "chinese": "登机牌",
+            "ipa": "/ˈbɔrdɪŋ ˌpæs/",
+            "originalMeaning": "The paper or digital document that lets a passenger board a plane or ship and shows the seat; here, it is proof of the assigned seat.",
             "synonyms": [
-              "boarding card",
-              "pass (in context)"
+              "boarding card"
             ],
-            "antonyms": [
-              "ticket (the purchase record)",
-              "luggage tag"
-            ],
+            "antonyms": [],
             "examples": [
-              "Keep your boarding pass handy until you are in your seat.",
-              "Her boarding pass was on her phone, not printed."
+              "Have your boarding pass and ID ready at the gate.",
+              "I saved my boarding pass to my phone's wallet."
             ],
-            "historicalEvolution": "Boarding comes from board, originally the side of a ship one climbs over, from Old English bord; the compound boarding pass is a twentieth-century aviation term."
+            "historicalEvolution": "A twentieth-century compound of boarding and pass; it became standard with commercial air travel."
           },
           {
-            "term": "says",
-            "chinese": "（文件、牌子上）写着；显示",
-            "ipa": "/sɛz/",
-            "originalMeaning": "With a document as subject, 'say' means 'states in writing'. The pass cannot speak, but English routinely treats written content as something a document says, which lets the speaker present proof without personal insistence.",
+            "term": "say (of a document or sign)",
+            "chinese": "上面写着",
+            "ipa": "/ˈseɪ/",
+            "originalMeaning": "Of a sign, document, or screen, to show certain information; here, the boarding pass shows seat 18A.",
             "synonyms": [
-              "reads",
-              "shows",
-              "states"
+              "show",
+              "read",
+              "state"
             ],
-            "antonyms": [
-              "hides",
-              "leaves blank"
-            ],
+            "antonyms": [],
             "examples": [
-              "The sign says the museum closes at six.",
-              "My calendar says the call is at noon."
+              "The sign says no parking after 6 p.m.",
+              "What does the recipe say about the oven temperature?"
             ],
-            "historicalEvolution": "Say descends from Old English secgan; the document-as-speaker use is a long-established extension, common since the age of printed notices and tickets."
+            "historicalEvolution": "Say has been used of written texts since Old English; its use for signs and documents is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/maɪ ˈbɔrdɪŋ pæs sɛz eɪˈtin eɪ/",
-          "fastIpa": "/maɪ ˈbɔrdɪŋ pæs sɛz eɪˈtin eɪ/",
-          "carefulSpeakerGuide": "my BOARD-ing PASS SAYS eigh-TEEN A",
+          "slowIpa": "/maɪ ˈbɔrdɪŋ ˌpæs ˈsɛz eɪˈtin ˈeɪ/",
+          "fastIpa": "/maɪ ˈbɔrdɪm pæˈsɛz ˌeɪˈtin ˈeɪ/",
+          "carefulSpeakerGuide": "my BOARD-ing pass SAYS / eigh-TEEN A.",
           "fastSpeechFeatures": [
-            "The seat code is read as two parts, 'eighteen' plus the letter name 'A': /eɪˈtin eɪ/.",
-            "'pass says' links smoothly, the /s/ of 'pass' running into the /s/ that opens 'says' as one long consonant gesture."
+            "\"boarding pass\": the -ing nasal assimilates to [m] before /p/, [ˈbɔrdɪm pæs].",
+            "\"pass says\": the two /s/ sounds merge into one, [pæˈsɛz].",
+            "\"eighteen\": the /t/ stays a clear [t] because the stress falls on -TEEN."
           ],
-          "intonationAndChunking": "My boarding pass / says 18A ↘ — the first group names the evidence, the second delivers it; the focus is '18A'.",
-          "keyDifference": "Careful and fluent delivery are close here; the fluent version simply links 'pass says' and lands the whole weight of the sentence on the seat code at the end."
+          "intonationAndChunking": "My boarding pass SAYS / eighteen A. ↘ — the information focus is the seat number, ending in a clear fall on A.",
+          "keyDifference": "Careful speech keeps the -ing and both /s/ sounds separate; fluent speech shifts the nasal to [m] and fuses \"pass says\"."
         },
-        "naturalSpeechIpa": "/maɪ ˈbɔrdɪŋ pæs sɛz eɪˈtin eɪ/",
         "grammar": {
-          "structure": "Declarative clause: subject noun phrase 'My boarding pass' + verb 'says' + object '18A', the seat code functioning as the content the document states.",
+          "structure": "Main clause: subject \"My boarding pass\" + verb \"says\" + object \"18A\".",
           "points": [
             {
-              "label": "Document as the subject of 'say'",
+              "label": "Inanimate subject with a verb of saying",
               "excerpt": "My boarding pass says",
-              "explanation": "English lets a written artifact be the subject of 'say', shifting the authority from the speaker to the evidence — the polite strategy of this whole correction."
-            },
-            {
-              "label": "Seat code as a spoken object",
-              "excerpt": "18A",
-              "explanation": "The code is read aloud as a number plus a letter name, 'eighteen A'; it functions as a noun phrase naming the assigned seat, not as arithmetic."
+              "explanation": "English lets documents \"say\" things; it is more natural in speech than \"On my boarding pass it writes\", a common calque from Chinese."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph close over a passenger's shoulder inside an airplane cabin, a hand holding out a paper boarding pass toward a seated passenger, seat numbers visible on the overhead bins out of focus, soft cabin lighting, medium close-up, no readable text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 close-up in an airplane aisle: a woman's hand holds out a printed boarding pass toward a seated passenger, her other hand pointing at the row marker above the seats, faces partly visible; soft natural cabin light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/maɪ ˈbɔrdɪm pæˈsɛz ˌeɪˈtin ˈeɪ/"
       }
     },
     {
       "id": "12",
       "text": "Would you mind checking yours?",
       "speaker": "黑白猫",
-      "ipa": "/wʊdʒə maɪnd ˈtʃɛkɪŋ jɚz/",
+      "ipa": "/wʊdʒə ˈmaɪn ˈtʃɛkɪn ˈjɔrz/",
       "image": "rednote/live-lep005/12.webp",
       "sourcePanels": [
         27
       ],
       "focus": "Would you mind checking",
       "analysis": {
-        "translation": "你介意看一下你的（登机牌）吗？",
+        "translation": "麻烦您看一下您的好吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Would you mind...?' is one of the most reliable polite-request formulas in American English, and it is doing precise work here: instead of ordering the seated passenger to produce proof, it formally asks whether he would object, giving him a graceful way to comply. The answer it expects is action, not a literal 'yes' or 'no' — a learner trap, since a literal 'yes' would mean 'yes, I mind', the opposite of agreement.",
+          "status": "shared",
+          "explanation": "Yes — a polite, natural request in American and other English; it asks the other passenger to check without implying they made the mistake.",
           "evidence": [
-            "'Would you mind' + a verb in -ing is a set American politeness formula for requests that impose on the listener.",
-            "The formula's negative logic is a known trap: agreement is expressed by complying, or by saying 'Not at all', never by a bare 'Yes'.",
-            "'yours' lets the request stay short and parallel to 'my boarding pass' in the previous line."
+            "\"Would you mind + -ing\" is the standard courteous request form.",
+            "\"checking yours\" leaves \"boarding pass\" understood, which is natural after the previous line.",
+            "Americans might also say \"Could you double-check yours?\""
           ]
         },
         "terms": [
           {
-            "term": "would you mind",
-            "chinese": "你介意……吗（礼貌请求句式）",
-            "ipa": "/wʊd ju maɪnd/",
-            "originalMeaning": "A fixed request formula meaning 'please do this, if it is not too much trouble'. It is followed by a verb in -ing, and its politeness comes from pretending to ask about the listener's feelings rather than issuing an instruction.",
+            "term": "would you mind (doing something)",
+            "chinese": "麻烦您……好吗",
+            "ipa": "/wʊd ju ˈmaɪnd/",
+            "originalMeaning": "A polite way to ask someone to do something; literally, it asks whether the action would bother them. Here, it gently asks the passenger to look at their boarding pass.",
             "synonyms": [
-              "could you please",
-              "would it be okay if you",
+              "could you",
+              "would you please",
               "do you mind"
             ],
-            "antonyms": [
-              "do it now",
-              "you have to"
-            ],
+            "antonyms": [],
             "examples": [
-              "Would you mind closing the window?",
-              "Would you mind sending me that link tonight?"
+              "Would you mind holding the door for a second?",
+              "Would you mind sending me the notes from today?"
             ],
-            "historicalEvolution": "Mind descends from Old English gemynd, 'memory, thought'; 'mind' in the sense 'object to, care about' developed in Middle English, and the courteous question formula built on it is standard by the modern period."
+            "historicalEvolution": "Mind in the sense of object to dates from the 1500s; the polite question \"Would you mind...?\" is well established by the 1700s."
           },
           {
-            "term": "yours",
-            "chinese": "你的（东西）",
-            "ipa": "/jʊrz/",
-            "originalMeaning": "A possessive pronoun standing in for 'your boarding pass', parallel to the 'mine' used earlier in the scene. It avoids repeating the noun because both speakers know exactly which document is meant.",
+            "term": "check",
+            "chinese": "核对；看一下",
+            "ipa": "/ˈtʃɛk/",
+            "originalMeaning": "To look at something to make sure it is correct; here, to look at a boarding pass to confirm the seat number.",
             "synonyms": [
-              "your one",
-              "your pass (with the noun)"
+              "look at",
+              "double-check",
+              "verify"
             ],
             "antonyms": [
-              "mine",
-              "his",
-              "hers",
-              "theirs"
+              "ignore",
+              "overlook"
             ],
             "examples": [
-              "My ticket is printed — is yours on your phone?",
-              "This seat is mine; yours is by the window."
+              "Can you check whether the oven is off?",
+              "I always check my receipt before leaving the store."
             ],
-            "historicalEvolution": "Yours descends from Old English ēower, the genitive of the second-person plural pronoun; the standalone possessive use without a noun is standard throughout modern English."
+            "historicalEvolution": "From Old French eschec, from Persian shah via chess; the sense of examining for accuracy developed in English by the 1700s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wʊd ju maɪnd ˈtʃɛkɪŋ jʊrz/",
-          "fastIpa": "/wʊdʒə maɪnd ˈtʃɛkɪŋ jɚz/",
-          "carefulSpeakerGuide": "WOULD you MIND CHECK-ing YOURS",
+          "slowIpa": "/wʊd ju ˈmaɪnd ˈtʃɛkɪŋ ˈjɔrz/",
+          "fastIpa": "/wʊdʒə ˈmaɪn ˈtʃɛkɪn ˈjɔrz/",
+          "carefulSpeakerGuide": "would you MIND / CHECK-ing YOURS?",
           "fastSpeechFeatures": [
-            "'Would you' palatalizes in fluent speech, the /d/ and /j/ merging into /dʒ/: /wʊdʒə/.",
-            "'yours' weakens to /jɚz/ at the end of the question, keeping the stress on 'mind' and 'checking'.",
-            "The /d/ ending 'mind' is held unreleased before the /tʃ/ of 'checking'."
+            "\"Would you\": /d/ + /j/ merge into [dʒ], giving [wʊdʒə].",
+            "\"mind checking\": the /d/ drops between /n/ and /tʃ/, [maɪn ˈtʃɛkɪn].",
+            "\"yours\": rhotic [jɔrz] with a voiced final /z/."
           ],
-          "intonationAndChunking": "Would you mind / checking yours ↑ — two thought groups with a courteous rise; the focus is 'checking yours', the requested action.",
-          "keyDifference": "Careful delivery separates 'Would you' into two full words; fluent delivery merges them into /wʊdʒə/, the single most recognizable connected-speech feature of this formula."
+          "intonationAndChunking": "Would you MIND / checking YOURS? ↗ — a gentle rise; the focus on YOURS contrasts it with \"my boarding pass\".",
+          "keyDifference": "Careful speech says \"would you\" and \"mind\" separately; fluent speech fuses them to \"wouldja\" and drops the /d/ in mind."
         },
-        "naturalSpeechIpa": "/wʊdʒə maɪnd ˈtʃɛkɪŋ jɚz/",
         "grammar": {
-          "structure": "Interrogative clause: modal 'Would' + subject 'you' + verb 'mind' + a gerund clause 'checking yours' as the object of 'mind'.",
+          "structure": "Yes-no question: modal \"Would\" + subject \"you\" + verb \"mind\" + gerund phrase \"checking yours\".",
           "points": [
             {
-              "label": "'Would you mind' requires the -ing form",
-              "excerpt": "Would you mind checking",
-              "explanation": "After 'mind' in this formula, the verb must be a gerund — 'checking', not the infinitive 'to check' or the base form. The whole pattern is stored as one politeness unit by native speakers."
+              "label": "Mind + gerund",
+              "excerpt": "mind checking",
+              "explanation": "Mind takes an -ing form, never a to-infinitive (\"mind to check\" is wrong); the question literally asks if the action would bother you."
             },
             {
-              "label": "Possessive pronoun as the object",
+              "label": "Possessive pronoun",
               "excerpt": "yours",
-              "explanation": "'yours' is the object of 'checking' and stands for the listener's boarding pass; using the pronoun keeps the request light and mirrors the earlier 'mine'."
+              "explanation": "\"Yours\" stands for \"your boarding pass\", avoiding repetition and keeping the contrast with \"My boarding pass\"."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph inside an airplane cabin, a standing passenger asking a question with an open palm gesture and a friendly expression, the seated passenger reaching toward his pocket for his own boarding pass, soft cabin lighting, medium shot, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot in an airplane cabin: a woman standing in the aisle smiles politely and gestures toward a seated man, who reaches into his jacket pocket for his own boarding pass; soft natural light through the windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wʊdʒə ˈmaɪn ˈtʃɛkɪn ˈjɔrz/"
       }
     },
     {
       "id": "13",
       "text": "Oh, you're right.",
       "speaker": "比格犬",
-      "ipa": "/oʊ jɚ raɪt/",
+      "ipa": "/oʊ, jər ˈraɪʔ/",
       "image": "rednote/live-lep005/13.webp",
       "sourcePanels": [
         28
       ],
       "focus": "you're right",
       "analysis": {
-        "translation": "哦，你是对的。",
+        "translation": "哦，你说得对。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Oh, you're right.' is the natural American concession formula: the 'Oh' marks the exact moment new information lands, and 'you're right' concedes the point completely and without conditions, which is what allows the seat dispute to end in two short lines.",
+          "status": "shared",
+          "explanation": "Yes — the natural way in all English to concede that someone is correct.",
           "evidence": [
-            "'Oh' at the start of a reply is the standard American marker of a just-changed mind.",
-            "'You're right' is the default, ungrudging way to concede a factual point in American conversation."
+            "\"you're right\" uses be right meaning correct; Chinese learners sometimes say \"you are correct\", which sounds formal, or \"you have right\", which is wrong.",
+            "\"Oh\" marks the moment of realization."
           ]
         },
         "terms": [
           {
             "term": "you're right",
-            "chinese": "你是对的（承认对方说得对）",
-            "ipa": "/jʊr raɪt/",
-            "originalMeaning": "A complete concession: the speaker accepts the other person's claim as correct. Here it is the seated passenger accepting the boarding-pass evidence and abandoning his own claim to the seat.",
+            "chinese": "你说得对",
+            "ipa": "/jʊr ˈraɪt/",
+            "originalMeaning": "Said to agree that someone is correct, often after realizing your own mistake; here, the man sees the boarding pass and concedes.",
             "synonyms": [
-              "that's right",
               "you're correct",
-              "fair point"
+              "fair point",
+              "my mistake"
             ],
             "antonyms": [
               "you're wrong",
-              "no way",
-              "that can't be"
+              "I don't think so"
             ],
             "examples": [
-              "You're right — the meeting is on Friday, not Thursday.",
-              "Oh, you're right, I did leave the stove on."
+              "You're right, I should have called first.",
+              "Oh, you're right, the store does open at ten."
             ],
-            "historicalEvolution": "Right descends from Old English riht, 'straight, correct, just'; the concession formula 'you're right' is a fixed conversational move in modern English."
+            "historicalEvolution": "Right meaning correct or true goes back to Old English riht; the phrase you're right is long standard."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊ jʊr raɪt/",
-          "fastIpa": "/oʊ jɚ raɪt/",
-          "carefulSpeakerGuide": "OH, you're RIGHT",
+          "slowIpa": "/oʊ, jʊr ˈraɪt/",
+          "fastIpa": "/oʊ, jər ˈraɪʔ/",
+          "carefulSpeakerGuide": "OH, / you're RIGHT.",
           "fastSpeechFeatures": [
-            "'you're' reduces to a single light syllable /jɚ/ in fluent speech.",
-            "The sentence's weight lands entirely on 'right', the conceded point."
+            "\"you're\": reduced to [jər], linking straight into the /r/ of right.",
+            "\"right\": the final /t/ is often a glottal stop, [raɪʔ]."
           ],
-          "intonationAndChunking": "Oh, / you're right ↘ — a tiny reaction group, then a falling concession; the focus is 'right'.",
-          "keyDifference": "Careful delivery gives 'you are' two syllables; fluent delivery contracts to /jɚ/ and lets 'Oh' plus the stress on 'right' carry the whole change of mind."
+          "intonationAndChunking": "OH, ↘ / you're RIGHT. ↘ — two short groups; the realization on OH, then a conceding fall on RIGHT.",
+          "keyDifference": "Careful speech says \"you're\" as [jʊr] and releases the final /t/; fluent speech reduces it to [jər] and ends with a glottal stop."
         },
-        "naturalSpeechIpa": "/oʊ jɚ raɪt/",
         "grammar": {
-          "structure": "Two-part spoken structure: interjection 'Oh' + declarative clause with contracted subject and verb 'you're' + adjective 'right' as subject complement.",
+          "structure": "Interjection \"Oh\" + main clause \"you're right\" (subject + be + adjective).",
           "points": [
             {
-              "label": "Contraction in the concession formula",
+              "label": "Be + adjective right",
               "excerpt": "you're right",
-              "explanation": "'you're' fuses 'you are'; in this fixed concession the contraction is effectively obligatory in speech, since the uncontracted 'You are right' sounds formal or emphatic by contrast."
+              "explanation": "English expresses correctness with be + right; \"you have right\" or \"you are the right one\" mean something else."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph inside an airplane cabin, a seated passenger looking at his own boarding pass with a sudden expression of realization, mouth slightly open, while the standing passenger waits patiently in the aisle, soft cabin lighting, medium shot, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot in an airplane cabin: a seated man looks down at his own boarding pass, then up with an embarrassed smile, starting to unbuckle his seatbelt, while a woman waits patiently in the aisle; soft natural cabin light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊ, jər ˈraɪʔ/"
       }
     },
     {
       "id": "14",
       "text": "I'm in 18B.",
       "speaker": "比格犬",
-      "ipa": "/aɪm ɪn eɪˈtin bi/",
+      "ipa": "/aɪm ɪn ˌeɪˈtim ˈbi/",
       "image": "rednote/live-lep005/14.webp",
       "sourcePanels": [
         29
       ],
       "focus": "18B",
       "analysis": {
-        "translation": "我的座位是 18B。",
+        "translation": "我是18B。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'I'm in 18B' is exactly how Americans state an assigned seat, on planes and in theaters alike: the passenger locates himself with 'in' plus the seat code, rather than saying 'my seat is', because the code names a place in a grid that he occupies. It is also the graceful exit line of the dispute — it supplies the correct fact and implies the move without further apology.",
+          "status": "shared",
+          "explanation": "Yes — \"I'm in 18B\" is the natural way in all English to name your seat.",
           "evidence": [
-            "'I'm in' + a seat or row code is the standard American formula for an assigned place.",
-            "Seat codes are spoken as number plus letter name, 'eighteen B', never as digits and a spelled word."
+            "\"be in + seat number\" is the standard way to say which seat is yours.",
+            "The seat is read \"eighteen B\", number before letter."
           ]
         },
         "terms": [
           {
-            "term": "18B",
-            "chinese": "18B（座位号：18 排 B 座）",
-            "ipa": "/eɪˈtin bi/",
-            "originalMeaning": "An assigned-seat code: row 18, seat B. In this scene it is the fact that resolves the dispute — the seated passenger's own pass places him one seat over from where he is sitting.",
+            "term": "be in (a seat or room)",
+            "chinese": "坐在……；住在……",
+            "ipa": "/ˈbi ɪn/",
+            "originalMeaning": "To be assigned to a numbered seat, row, or room; here, the man's ticket puts him in seat 18B.",
             "synonyms": [
-              "seat 18B",
-              "row 18, seat B"
+              "be sitting in",
+              "be assigned to",
+              "have"
             ],
-            "antonyms": [
-              "18A (the neighboring seat)"
-            ],
+            "antonyms": [],
             "examples": [
-              "I'm in 14C, right behind you.",
-              "They moved us from 22A to 18B."
+              "We're in row 12, near the exit.",
+              "Which room are you in? I'm in 304."
             ],
-            "historicalEvolution": "Lettered seat codes are a twentieth-century aviation convention, pairing a row number with a letter for the seat's position across the cabin; there is no older history to the format."
+            "historicalEvolution": "In with be for location is as old as English; its use with numbered seats and rooms is ordinary modern usage."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm ɪn eɪˈtin bi/",
-          "fastIpa": "/aɪm ɪn eɪˈtin bi/",
-          "carefulSpeakerGuide": "I'm in eigh-TEEN B",
+          "slowIpa": "/aɪm ɪn eɪˈtin ˈbi/",
+          "fastIpa": "/aɪm ɪn ˌeɪˈtim ˈbi/",
+          "carefulSpeakerGuide": "i'm IN / eigh-TEEN B.",
           "fastSpeechFeatures": [
-            "'I'm in' links into one quick run, /aɪmɪn/, before the stressed code.",
-            "The code is read 'eighteen B' with stress on '-teen' and a firm beat on the letter name /bi/."
+            "\"I'm in\": the /m/ links straight into in, [aɪm‿ɪn].",
+            "\"eighteen B\": the final /n/ assimilates to [m] before /b/, [ˌeɪˈtim ˈbi]."
           ],
-          "intonationAndChunking": "I'm in 18B ↘ — one thought group with a settled fall; the focus is '18B', the correcting fact.",
-          "keyDifference": "Careful delivery separates 'I am in'; fluent delivery contracts and links them so the whole sentence is a ramp into the seat code."
+          "intonationAndChunking": "I'm in eighteen B. ↘ — focus on B, the letter that contrasts with A.",
+          "keyDifference": "Careful speech keeps a clear /n/ in eighteen; fluent speech turns it into [m] before B."
         },
-        "naturalSpeechIpa": "/aɪm ɪn eɪˈtin bi/",
         "grammar": {
-          "structure": "Declarative clause: contracted subject and verb 'I'm' + prepositional phrase 'in 18B' as complement, locating the subject in the seating grid.",
+          "structure": "Main clause: subject \"I\" + \"'m\" + prepositional phrase \"in 18B\".",
           "points": [
             {
-              "label": "'in' + seat code for an assigned place",
-              "excerpt": "I'm in 18B",
-              "explanation": "The preposition 'in' treats the seat assignment as a position the passenger occupies in a numbered grid — the same pattern as 'I'm in row 5' or 'I'm in room 204' — rather than a possession, which is why 'in' beats 'at' or 'on' here."
+              "label": "Preposition in with a seat number",
+              "excerpt": "in 18B",
+              "explanation": "English uses \"in\" for an assigned seat or room, not \"at\" or \"on\"; it treats the seat as a space you occupy."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph inside an airplane cabin, a passenger standing up from a window seat holding his boarding pass, glancing at the seat letter markers above the row as he prepares to move one seat over, soft cabin lighting, medium shot, no readable text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot in an airplane cabin: a man stands up from the window seat and gestures sheepishly toward the middle seat beside it, while a woman with a boarding pass waits in the aisle; soft natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪm ɪn ˌeɪˈtim ˈbi/"
       }
     },
     {
       "id": "15",
       "text": "My bad.",
       "speaker": "比格犬",
-      "ipa": "/maɪ bæd/",
+      "ipa": "/maɪ ˈbæd/",
       "image": "rednote/live-lep005/15.webp",
       "sourcePanels": [
         30
       ],
       "focus": "My bad",
       "analysis": {
-        "translation": "是我的错，不好意思。",
+        "translation": "怪我怪我。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — 'My bad.' is a distinctly American informal apology, the standard quick way to own a small mistake among peers; it fits this scene perfectly because the fault is minor and the mood is friendly. It would be too casual for a serious error or a formal setting, where 'I'm sorry, that was my fault' is required — part of learning the phrase is learning its small scale.",
+          "explanation": "Yes — \"My bad\" is American slang for admitting a small mistake; it is casual and fits a minor seat error, but would be too flippant for anything serious.",
           "evidence": [
-            "'My bad' is an American colloquialism for a minor self-owned mistake, widespread since the late twentieth century.",
-            "Its grammar is deliberately nonstandard — an adjective where standard English expects a noun — and that informality is the point."
+            "\"My bad\" spread from American sports and youth slang and is now everyday casual American speech.",
+            "It treats \"bad\" as a noun meaning fault, which is informal.",
+            "For a more polite tone: \"Sorry, my mistake.\""
           ]
         },
         "terms": [
           {
             "term": "my bad",
-            "chinese": "我的错；不好意思（口语认错）",
-            "ipa": "/maɪ bæd/",
-            "originalMeaning": "A compact apology meaning 'that was my fault'. The speaker takes the blame for the seat error in two words, with no excuses attached, which is why it closes the incident so cleanly.",
+            "chinese": "我的错；怪我",
+            "ipa": "/maɪ ˈbæd/",
+            "originalMeaning": "A casual admission that you made a small mistake; here, the man owns up to sitting in the wrong seat.",
             "synonyms": [
-              "my fault",
               "my mistake",
-              "sorry, that's on me"
+              "sorry about that",
+              "my fault"
             ],
             "antonyms": [
-              "your fault",
-              "not my problem"
+              "not my fault",
+              "your bad"
             ],
             "examples": [
-              "My bad — I grabbed your coffee by mistake.",
-              "I sent the wrong file. My bad."
+              "Oops, I grabbed your coffee. My bad.",
+              "My bad, I forgot to add you to the group chat."
             ],
-            "historicalEvolution": "My bad is an Americanism that spread from basketball slang in the 1970s and 1980s, where players claimed a bad play as their own; it entered general informal speech in the following decades."
+            "historicalEvolution": "American slang, popularized in pickup basketball in the 1970s and 1980s and widely used from the 1990s; its exact origin is uncertain."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/maɪ bæd/",
-          "fastIpa": "/maɪ bæd/",
-          "carefulSpeakerGuide": "my BAD",
+          "slowIpa": "/maɪ ˈbæd/",
+          "fastIpa": "/maɪ ˈbæd/",
+          "carefulSpeakerGuide": "my BAD.",
           "fastSpeechFeatures": [
-            "Both words are short, with the stress and the fall landing on 'bad'.",
-            "The final /d/ is fully released because it closes the apology and the exchange."
+            "\"bad\": the American vowel is a long, open [æ], and the final /d/ is often unreleased."
           ],
-          "intonationAndChunking": "My bad ↘ — one brief thought group with a conclusive fall; the focus is 'bad', the owned fault.",
-          "keyDifference": "There is no reduced faster form for this two-word formula; fluent delivery simply keeps it brisk and light, matching the small size of the mistake."
+          "intonationAndChunking": "My BAD. ↘ — a quick fall on BAD; an apologetic smile carries the tone.",
+          "keyDifference": "Careful speech releases the final /d/; fluent speech clips it, so the stretched [æ] carries the word."
         },
-        "naturalSpeechIpa": "/maɪ bæd/",
         "grammar": {
-          "structure": "Elliptical exclamation: possessive 'My' + adjective 'bad' with the noun and verb ('mistake' and 'was') omitted, the whole formula functioning as an apology.",
+          "structure": "A verbless fixed expression: possessive determiner \"My\" + \"bad\" used as a noun.",
           "points": [
             {
-              "label": "Nonstandard possessive + adjective as a fixed formula",
+              "label": "Adjective used as a noun",
               "excerpt": "My bad",
-              "explanation": "Standard grammar would require 'My mistake' or 'My fault'; 'My bad' keeps the adjective in the noun's place. The deviation is frozen in the formula — learners should use it whole and not extend the pattern to phrases like 'my good'."
+              "explanation": "\"Bad\" acts like a noun meaning fault after \"My\"; this works only in this set slang phrase, not in standard grammar (\"my good\" is not used)."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph inside an airplane cabin, a passenger raising one hand in a small apologetic gesture with a sheepish smile as he steps into the aisle to change seats, the other passenger smiling back, soft cabin lighting, medium shot, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot in an airplane cabin: a man shuffles over into the next seat with an apologetic grin and a raised palm while a woman slides into the window seat; soft natural daylight through the windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/maɪ ˈbæd/"
       }
     },
     {
       "id": "16",
       "text": "Move was much faster.",
       "speaker": "黑白猫",
-      "ipa": "/muv wəz mʌtʃ ˈfæstɚ/",
+      "ipa": "/ˈmuv wəz ˈmʌtʃ ˈfæstər/",
       "image": "rednote/live-lep005/16.webp",
       "sourcePanels": [
         33
       ],
       "focus": "much faster",
       "analysis": {
-        "translation": "说一句“走开”可要快多了。",
+        "translation": "直接说一句“让开”可快多了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — as the setup of a joke, this is natural spoken American English: the speaker quotes the blunt one-word command 'Move!' as if it were a thing that can be measured, and judges it purely on speed. Note that the word 'Move!' never actually appears as a line anywhere earlier in the video — it is the teacher's shorthand, quoted at the end, for the whole family of rude one-word commands the episode has been correcting, and the next line springs the trap on exactly this speed-only logic.",
+          "status": "shared",
+          "explanation": "Yes — in speech it works when \"Move\" is heard as a quoted word (the earlier blunt command); in writing it needs quotation marks, and a casual American would more likely say \"Just saying 'Move' would've been way faster.\"",
           "evidence": [
-            "Quoting a word as a noun subject ('Move was...') is a normal spoken device in American English for talking about wording itself.",
-            "'much faster' is the standard way to strengthen a comparative when the gap is large.",
-            "Judging a phrase only by speed is the deliberately narrow logic the punchline is about to turn against the speaker."
+            "\"Move\" is mentioned as a word, not used as a verb, so it can act as the subject.",
+            "\"much faster\" is correct; \"way faster\" is the more casual American intensifier.",
+            "\"was\" refers to the earlier occasion when the blunt command was used."
           ]
         },
         "terms": [
           {
-            "term": "much faster",
-            "chinese": "快得多",
-            "ipa": "/mʌtʃ ˈfæstɚ/",
-            "originalMeaning": "A comparative strengthened by 'much': not slightly faster, but faster by a wide margin. Here it measures how much quicker a one-word bark is than the polite multi-word versions — the comparison the punchline will re-use.",
+            "term": "Move!",
+            "chinese": "让开！",
+            "ipa": "/ˈmuv/",
+            "originalMeaning": "A blunt command telling someone to get out of the way; here, it names the rude shortcut used in the first version of the scene.",
             "synonyms": [
-              "way faster",
-              "a lot faster",
-              "far quicker"
+              "Get out of the way!",
+              "Out of my way!"
             ],
             "antonyms": [
-              "slightly faster",
-              "barely faster",
-              "much slower"
+              "After you.",
+              "Go ahead."
             ],
             "examples": [
-              "The train is much faster than the bus on this route.",
-              "She finished the form much faster the second time."
+              "\"Move!\" the firefighter shouted as he ran down the hall.",
+              "Saying \"Move\" to a stranger on the train is going to get you dirty looks."
             ],
-            "historicalEvolution": "Much descends from Old English mycel, 'great, many'; its use as a comparative strengthener — much bigger, much faster — has been standard since Middle English."
+            "historicalEvolution": "Move comes from Latin movere via Old French; its use as a curt command to clear the way is long established."
+          },
+          {
+            "term": "much (+ comparative)",
+            "chinese": "……得多",
+            "ipa": "/ˈmʌtʃ/",
+            "originalMeaning": "Used before a comparative adjective to mean by a large amount; here, it says the blunt word was far quicker.",
+            "synonyms": [
+              "way",
+              "a lot",
+              "far"
+            ],
+            "antonyms": [
+              "slightly",
+              "a little"
+            ],
+            "examples": [
+              "The new phone is much lighter than my old one.",
+              "Taking the highway is much faster this time of day."
+            ],
+            "historicalEvolution": "Much has intensified comparatives since Old English; way in the same role is an American colloquialism from the 1900s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/muv wʌz mʌtʃ ˈfæstɚ/",
-          "fastIpa": "/muv wəz mʌtʃ ˈfæstɚ/",
-          "carefulSpeakerGuide": "MOVE was MUCH FAST-er",
+          "slowIpa": "/ˈmuv wʌz ˈmʌtʃ ˈfæstər/",
+          "fastIpa": "/ˈmuv wəz ˈmʌtʃ ˈfæstər/",
+          "carefulSpeakerGuide": "MOVE / was MUCH FAST-er.",
           "fastSpeechFeatures": [
-            "'was' reduces to /wəz/ in its unstressed middle position.",
-            "The rhotic ending of 'faster', /ɚ/, is fully pronounced in General American fashion."
+            "\"Move was\": the voiced /v/ glides into /w/, and \"was\" weakens to [wəz].",
+            "\"much faster\": /tʃ/ is followed directly by /f/ with no vowel between.",
+            "\"faster\": rhotic General American ending [ər], with a clear /st/."
           ],
-          "intonationAndChunking": "Move was much faster ↘ — one thought group delivered deadpan; the focus is 'much faster', the claim the punchline will echo.",
-          "keyDifference": "Careful delivery pronounces 'was' in full; fluent delivery reduces it and lets 'Move' and 'much faster' carry the beats, keeping the tone dry for the joke."
+          "intonationAndChunking": "MOVE ↘ / was much FASTer. ↘ — MOVE is set off like a quotation; the main fall lands on FASTer.",
+          "keyDifference": "Careful speech gives \"was\" a full vowel; fluent speech reduces it so MOVE and FAST- stand out as the two key beats."
         },
-        "naturalSpeechIpa": "/muv wəz mʌtʃ ˈfæstɚ/",
         "grammar": {
-          "structure": "Declarative clause in the simple past: subject is the quoted word 'Move' treated as a noun, + linking verb 'was' + comparative adjective phrase 'much faster' as complement.",
+          "structure": "Main clause: subject \"Move\" (a quoted word) + past linking verb \"was\" + adjective phrase \"much faster\".",
           "points": [
             {
-              "label": "A quoted word used as a subject",
+              "label": "Word quoted as the subject",
               "excerpt": "Move was",
-              "explanation": "The command 'Move!' is mentioned, not used: the sentence talks about the word itself as a method of getting past people, so it can take a verb and be compared like any other option. This mention-versus-use distinction is what the whole joke stands on."
+              "explanation": "The command \"Move\" is talked about as a word, so it works as a singular noun subject; in writing it would appear as \"Move!\" in quotation marks."
             },
             {
-              "label": "'much' strengthening a comparative",
+              "label": "Intensifier much + comparative",
               "excerpt": "much faster",
-              "explanation": "'much' before a comparative adjective marks a large gap; 'more faster' would be ungrammatical, and plain 'faster' would understate the gap the joke depends on."
+              "explanation": "\"Much\" (not \"very\") strengthens a comparative; \"very faster\" is ungrammatical."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph inside an airplane cabin aisle, a passenger who has just sat down turning to speak to her companion across the aisle with a dry, knowing expression, other passengers settling into their seats, soft cabin lighting, medium shot, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot in an airplane aisle: a young woman, now seated, smirks and shrugs to her friend beside her, half-joking about how long the polite exchange took, while other passengers stow bags overhead; soft natural cabin light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmuv wəz ˈmʌtʃ ˈfæstər/"
       }
     },
     {
       "id": "17",
       "text": "So is getting kicked off the plane.",
       "speaker": "灰猫",
-      "ipa": "/soʊɪz ˈɡɛɾɪŋ kɪkt ɔf ðə pleɪn/",
+      "ipa": "/soʊ‿ɪz ˈɡɛɾɪn ˈkɪk ˈtɔf ðə ˈpleɪn/",
       "image": "rednote/live-lep005/17.webp",
       "sourcePanels": [
         34
       ],
       "focus": "getting kicked off",
       "analysis": {
-        "translation": "被赶下飞机也一样（快）。",
+        "translation": "被赶下飞机也挺快的。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is natural, witty American English, and it completes the joke by turning the previous line's own logic back on itself: if the rude one-word command 'Move!' wins on speed, then so does its consequence. 'So is...' is the standard elliptical comeback pattern for 'the same is true of...', and 'getting kicked off the plane' names the price of treating fellow passengers rudely — the episode's whole lesson compressed into one dry punchline.",
+          "status": "shared",
+          "explanation": "Yes — a natural, dry comeback in American and other English: \"So is X\" agrees with the last point and twists it, and \"getting kicked off the plane\" is everyday informal wording.",
           "evidence": [
-            "'So is...' is a fixed American comeback construction that applies the previous claim to a new subject without repeating the predicate.",
-            "'get kicked off' is the everyday American phrasal verb for being ejected from a plane, a team, or an event.",
-            "The humor depends on shared context: the listener must supply 'much faster' from the previous line to complete the meaning."
+            "\"So is\" + subject means \"X is also (faster)\", picking up the adjective from the previous line.",
+            "\"get kicked off\" is the usual informal phrase for being removed from a flight, team, or platform.",
+            "The get-passive (\"getting kicked\") stresses something unpleasant happening to you."
           ]
         },
         "terms": [
           {
-            "term": "get kicked off",
-            "chinese": "被赶下（飞机等）；被开除出",
-            "ipa": "/ɡɛt kɪkt ɔf/",
-            "originalMeaning": "To be forcibly removed or expelled. 'Get' plus the past participle makes a passive-like construction: the passenger does not act, the crew acts on him. On a plane it means being removed before departure for disruptive behavior.",
+            "term": "So is...",
+            "chinese": "……也是",
+            "ipa": "/ˈsoʊ ɪz/",
+            "originalMeaning": "Used to say that the same thing is true of something else, repeating the previous statement's predicate; here, it sarcastically says being thrown off the plane is also fast.",
             "synonyms": [
-              "get thrown off",
-              "get removed",
-              "get booted off (informal)"
+              "... is too",
+              "same goes for"
             ],
             "antonyms": [
-              "get upgraded",
-              "get welcomed aboard"
+              "Neither is..."
             ],
             "examples": [
-              "A passenger got kicked off the flight for refusing to sit down.",
-              "He got kicked off the team for missing practice."
+              "\"The pizza place is closed.\" \"So is the taco truck.\"",
+              "My brother is a nurse, and so is my sister."
             ],
-            "historicalEvolution": "Kick descends from Middle English kiken, of uncertain origin; kick off in the expulsion sense extends the physical image of being kicked out, and the get-passive version is a modern American conversational pattern."
+            "historicalEvolution": "The pattern so + auxiliary + subject for addition has been standard English since at least the early modern period."
+          },
+          {
+            "term": "get kicked off (something)",
+            "chinese": "被赶下去；被踢出",
+            "ipa": "/ˈɡɛt ˈkɪkt ˈɔf/",
+            "originalMeaning": "To be forced to leave a vehicle, team, platform, or place, usually as a penalty; here, being removed from the flight for rude behavior. Literally, to be kicked away.",
+            "synonyms": [
+              "get thrown off",
+              "get removed from",
+              "get booted off"
+            ],
+            "antonyms": [
+              "get let on",
+              "be allowed to stay"
+            ],
+            "examples": [
+              "He got kicked off the team for skipping practice.",
+              "She got kicked off the app for posting spam."
+            ],
+            "historicalEvolution": "Kick out and kick off in the sense of expelling someone are informal uses that grew in the 1800s and 1900s; the get-passive form is common in modern American speech."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/soʊ ɪz ˈɡɛtɪŋ kɪkt ɔf ðə pleɪn/",
-          "fastIpa": "/soʊɪz ˈɡɛɾɪŋ kɪkt ɔf ðə pleɪn/",
-          "carefulSpeakerGuide": "SO is GET-ting KICKED OFF the PLANE",
+          "slowIpa": "/soʊ ɪz ˈɡɛɾɪŋ ˈkɪkt ˈɔf ðə ˈpleɪn/",
+          "fastIpa": "/soʊ‿ɪz ˈɡɛɾɪn ˈkɪk ˈtɔf ðə ˈpleɪn/",
+          "carefulSpeakerGuide": "SO is / GET-ting KICKED OFF the PLANE.",
           "fastSpeechFeatures": [
-            "'So is' links into one run, /soʊɪz/, at the head of the comeback.",
-            "The /t/ in 'getting' is flapped in fluent speech: /ˈɡɛɾɪŋ/.",
-            "'kicked off' keeps a crisp /t/ ending on 'kicked' before the vowel of 'off', marking the consequence clearly."
+            "\"So is\": the words link with a glide, [soʊ‿ɪz].",
+            "\"getting\": the /t/ flaps, [ˈɡɛɾɪn].",
+            "\"kicked off\": the past-tense /t/ moves to the start of off, so it sounds like \"kick toff\" [ˈkɪk ˈtɔf]."
           ],
-          "intonationAndChunking": "So is / getting kicked off the plane ↘ — the first group fires the comeback frame, the second names the consequence with a dry fall; the focus is 'kicked off the plane'.",
-          "keyDifference": "Careful delivery separates 'So' and 'is' and articulates the /t/ in 'getting'; fluent delivery links 'So is' and flaps 'getting', giving the punchline its quick, deadpan snap."
+          "intonationAndChunking": "SO is ↘ / getting kicked off the PLANE. ↘ — SO signals the parallel; the focus and fall land on PLANE.",
+          "keyDifference": "Careful speech keeps \"kicked\" and \"off\" apart; fluent speech carries the /t/ across into off and flaps the /t/ in getting."
         },
-        "naturalSpeechIpa": "/soʊɪz ˈɡɛɾɪŋ kɪkt ɔf ðə pleɪn/",
         "grammar": {
-          "structure": "Elliptical declarative with inversion: 'So is' + a gerund phrase 'getting kicked off the plane' as subject, where the predicate 'much faster' is omitted and must be recovered from the previous sentence.",
+          "structure": "Inverted clause: \"So\" + auxiliary \"is\" + gerund-phrase subject \"getting kicked off the plane\", with \"much faster\" understood from the previous line.",
           "points": [
             {
-              "label": "Elliptical 'So is...' comeback with ellipsis of the predicate",
+              "label": "So + auxiliary + subject inversion",
               "excerpt": "So is",
-              "explanation": "'So is X' means 'X is so too': the word 'so' stands in for the whole earlier predicate 'much faster', and the verb 'is' inverts ahead of the new subject. The line is unparseable without the previous sentence, which is exactly the joke's design."
+              "explanation": "\"So is X\" means \"X is also [much faster]\"; the verb comes before the subject, and the repeated adjective is left out."
             },
             {
-              "label": "Gerund phrase as subject with a get-passive",
+              "label": "Gerund phrase as subject",
               "excerpt": "getting kicked off the plane",
-              "explanation": "The -ing phrase 'getting kicked off the plane' acts as the subject — an event treated as a thing that can be fast. Inside it, 'getting kicked off' is a get-passive: the passenger undergoes the removal rather than performing it."
+              "explanation": "An -ing phrase works as a noun subject naming an action; \"to get kicked off\" would sound formal here."
+            },
+            {
+              "label": "Get-passive",
+              "excerpt": "getting kicked off",
+              "explanation": "\"Get\" + past participle forms an informal passive for something that happens to you, often unwelcome; \"being kicked off\" is more neutral."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph inside an airplane cabin, a passenger in his seat delivering a dry remark to his companion with a raised eyebrow and a slight smirk, seatbelt fastened, other passengers ignoring them, soft cabin lighting, medium shot, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot in an airplane cabin: a young man in an aisle seat leans toward his seated friends with a wry, raised-eyebrow look as a flight attendant passes in the background; soft natural daylight through the windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/soʊ‿ɪz ˈɡɛɾɪn ˈkɪk ˈtɔf ðə ˈpleɪn/"
       }
     }
   ]

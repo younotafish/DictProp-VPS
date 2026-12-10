@@ -13,7 +13,7 @@
       "id": "01",
       "text": "Excuse me. Could you turn it down?",
       "speaker": "Betty",
-      "ipa": "/ɪkˈskjuz mi kədʒə tɜrn ɪt daʊn/",
+      "ipa": "/skjuz mi | kʊdʒə ˈtɝnɪt ˈdaʊn/",
       "image": "rednote/betty-ep68/01.webp",
       "sourcePanels": [
         1,
@@ -21,88 +21,92 @@
       ],
       "focus": "turn it down",
       "analysis": {
-        "translation": "不好意思，你能把声音调小一点吗？",
+        "translation": "不好意思，能把声音调小一点吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the textbook polite American request: “Excuse me” to open, then “Could you…?” with the phrasal verb “turn down” for volume. The two halves appear as two caption states in the video and are consolidated into one request here; the episode’s own recap card writes them the same way (“Excuse me. Could you turn it down?”).",
+          "status": "shared",
+          "explanation": "Yes — the standard polite way to ask a stranger to lower the volume, natural in American and other English.",
           "evidence": [
-            "“Could you + verb?” is the standard polite request form in American English.",
-            "“Turn down” is the ordinary phrasal verb for lowering volume (also heat and light)."
+            "\"Excuse me\" is the usual opener for interrupting a stranger.",
+            "\"Could you ...?\" is a polite request form, softer than \"Can you ...?\"",
+            "\"turn it down\" is the everyday phrasal verb for lowering volume; \"it\" naturally refers to the playing video."
           ]
         },
         "terms": [
           {
             "term": "turn down",
-            "chinese": "把（声音、温度等）调小；拒绝",
-            "ipa": "/tɜrn daʊn/",
-            "originalMeaning": "To reduce the level of something adjustable — volume here. The same phrasal verb also means to refuse an offer (“turn down a job”), a completely different sense decided by the object: you turn down a volume knob or a proposal.",
+            "chinese": "把（音量等）调小",
+            "ipa": "/ˈtɝn ˈdaʊn/",
+            "originalMeaning": "To lower the volume, heat, or power of a device; also, separately, to refuse an offer. Here, she asks him to lower the video's volume.",
             "synonyms": [
               "lower",
-              "turn the volume down"
+              "quiet down",
+              "lower the volume"
             ],
             "antonyms": [
               "turn up",
               "crank up"
             ],
             "examples": [
-              "Could you turn down the TV? The baby is sleeping.",
-              "She turned down the offer and stayed at her old job."
+              "Can you turn down the TV? I'm on the phone.",
+              "Turn the heat down a little — it's boiling in here."
             ],
-            "historicalEvolution": "From the physical act of turning a knob or dial downward on early radios; the refusal sense grew from turning something away or aside."
+            "historicalEvolution": "\"turn\" + \"down\" originally referred to turning a knob or valve to reduce a flame or flow (19th century); later applied to radio and TV volume."
           },
           {
-            "term": "excuse me",
+            "term": "Excuse me",
             "chinese": "不好意思；打扰一下",
             "ipa": "/ɪkˈskjuz mi/",
-            "originalMeaning": "The all-purpose American opener for getting a stranger’s attention, apologizing for a minor intrusion, or (with a hard tone) challenging someone. Here it is the polite door-opener before a complaint — the softener that keeps the request civil.",
+            "originalMeaning": "A polite phrase to get a stranger's attention, interrupt, or apologize for a small offense; here, a courteous opener before a complaint.",
             "synonyms": [
-              "pardon me",
-              "sorry to bother you"
+              "Pardon me",
+              "Sorry"
             ],
             "antonyms": [
-              "hey (the abrupt alternative)"
+              "Hey, you"
             ],
             "examples": [
               "Excuse me, is this seat taken?",
-              "Excuse me, your bag is on my foot."
+              "Excuse me, I think you dropped your glove."
             ],
-            "historicalEvolution": "From Latin excusare, “to free from blame”; the attention-getting use is a shortened “excuse me for interrupting.”"
+            "historicalEvolution": "From \"excuse\" (Old French escuser, Latin excusare \"free from blame\"); the attention-getting formula is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪkˈskjuz mi kʊd ju tɜrn ɪt daʊn/",
-          "fastIpa": "/ɪkˈskjuz mi kədʒə tɜrn ɪt daʊn/",
-          "carefulSpeakerGuide": "ex-CUSE me / COULD you TURN it DOWN",
+          "slowIpa": "/ɪkˈskjuz mi | kʊd ju ˈtɝn ɪt ˈdaʊn/",
+          "fastIpa": "/skjuz mi | kʊdʒə ˈtɝnɪt ˈdaʊn/",
+          "carefulSpeakerGuide": "ex-CUSE me / could you TURN it DOWN",
           "fastSpeechFeatures": [
-            "“Could you” palatalizes in fluent speech to /kədʒə/ — the politeness formula is pronounced as one soft unit."
+            "\"Excuse me\": the first syllable often drops, \"'scuse me.\"",
+            "\"Could you\": /d/ + /j/ merge into /dʒ/, \"cou-ja.\"",
+            "\"turn it\": /n/ links into \"it,\" and the /t/ of \"it\" is unreleased before /d/."
           ],
-          "intonationAndChunking": "ex-CUSE me ↗ / COULD you TURN it DOWN ↗ — a polite rise on the request; nothing about the delivery yet predicts the argument.",
-          "keyDifference": "Careful delivery separates “could you turn it down” word by word; fluent delivery fuses “could you” and lets “turn it down” carry the request."
+          "intonationAndChunking": "exCUSE me ↗ / could you turn it DOWN ↗ — a polite rise on both; focus on \"down.\"",
+          "keyDifference": "Carefully, \"Could you\" is two clear words; fluently it's \"couja,\" and \"Excuse me\" shrinks to \"'scuse me.\""
         },
-        "naturalSpeechIpa": "/ɪkˈskjuz mi kədʒə tɜrn ɪt daʊn/",
         "grammar": {
-          "structure": "Two sentences forming one speech act: an attention formula (Excuse me) + an interrogative request (Could you turn it down?), where “it” is the video’s volume and “down” is the particle.",
+          "structure": "Formula (Excuse me) + yes-no question: modal (Could) + subject (you) + phrasal verb with pronoun object (turn it down).",
           "points": [
             {
-              "label": "Could you…? as a polite request",
-              "excerpt": "Could you turn it down",
-              "explanation": "Although shaped like a question about ability, “Could you…?” is a request for action. The modal “could” adds tentativeness that “can” lacks, which is why it is the default for strangers."
+              "label": "Modal for a polite request",
+              "excerpt": "Could you",
+              "explanation": "\"Could\" here is not past; it makes the request more tentative and polite than \"Can you\" or a bare imperative."
             },
             {
               "label": "Separable phrasal verb with pronoun",
               "excerpt": "turn it down",
-              "explanation": "The pronoun “it” must split the verb and particle: “turn it down,” never “turn down it.” With a full noun both orders work (“turn the volume down / turn down the volume”)."
+              "explanation": "With a pronoun object, it must go between verb and particle; \"turn down it\" is ungrammatical, though \"turn down the volume\" is fine."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, daytime subway interior light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: first-person view of a hand gripping a subway pole while another passenger holds up a phone playing a video out loud, the speaker leaning in to make a polite request."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot inside a subway car, a young woman leaning slightly toward a seated man holding a phone playing a video, her hand gesturing politely, other passengers glancing over, cool fluorescent train lighting; phone screen blurred; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/skjuz mi | kʊdʒə ˈtɝnɪt ˈdaʊn/"
       }
     },
     {
       "id": "02",
       "text": "It's a public space.",
       "speaker": "外放男",
-      "ipa": "/ɪts ə ˈpʌblɪk speɪs/",
+      "ipa": "/ɪtsə ˈpʌblɪk ˈspeɪs/",
       "image": "rednote/betty-ep68/02.webp",
       "sourcePanels": [
         3
@@ -111,128 +115,137 @@
       "analysis": {
         "translation": "这是公共场所。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the standard American counter-argument in shared-space disputes: “public space” names the legal-sounding category, and the implication does the rest — in public, my behavior is my business. The sentence is natural; the reasoning is the provocation.",
+          "status": "shared",
+          "explanation": "Yes — natural, common in American and other English; \"public space\" and \"public place\" are both used, \"public place\" slightly more often in arguments like this.",
           "evidence": [
-            "“Public space” is the fixed term for places open to everyone (parks, transit, sidewalks).",
-            "Invoking the category as a complete defense is a recognizable move in American public-etiquette arguments."
+            "\"It's a public space\" is a familiar retort claiming the right to behave as one likes in shared places.",
+            "\"public space\" means an area open to everyone, like a train, park, or square."
           ]
         },
         "terms": [
           {
             "term": "public space",
             "chinese": "公共场所；公共空间",
-            "ipa": "/ˈpʌblɪk speɪs/",
-            "originalMeaning": "A place open to and shared by everyone — a subway car, a park, a plaza. In disputes the phrase is used as a trump card: because the space is everyone’s, the speaker claims, no one may set rules for him.",
+            "ipa": "/ˈpʌblɪk ˈspeɪs/",
+            "originalMeaning": "An area open and accessible to everyone, such as a street, park, or train; here, he uses it to argue he can do as he pleases.",
             "synonyms": [
               "public place",
-              "shared space"
+              "common area"
             ],
             "antonyms": [
               "private property",
-              "my own home"
+              "private space"
             ],
             "examples": [
-              "Smoking is banned in this public space.",
-              "It’s a public space — he can film here, but so can I."
+              "Smoking is banned in most public spaces in the city.",
+              "The old parking lot was turned into a public space with benches and trees."
             ],
-            "historicalEvolution": "A planning and law term from the 20th century (Latin publicus, “of the people”); the argument use — the phrase as a shield — is everyday modern speech."
+            "historicalEvolution": "\"public\" (Latin publicus) + \"space\"; the compound became a standard term in 20th-century urban planning and everyday use."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪts ə ˈpʌblɪk speɪs/",
-          "fastIpa": "/ɪts ə ˈpʌblɪk speɪs/",
-          "carefulSpeakerGuide": "IT'S / a PUB-lic SPACE",
+          "slowIpa": "/ɪts ə ˈpʌblɪk ˈspeɪs/",
+          "fastIpa": "/ɪtsə ˈpʌblɪk ˈspeɪs/",
+          "carefulSpeakerGuide": "IT'S a PUB-lic SPACE",
           "fastSpeechFeatures": [
-            "Delivered with a shrug in the voice — flat and final, as if the category settles the question."
+            "\"It's a\": /ts/ links into weak /ə/, \"it-sa.\"",
+            "\"public space\": /k/ is unreleased before /s/."
           ],
-          "intonationAndChunking": "IT'S a PUB-lic SPACE ↘ — the fall lands on “space,” presented as the winning fact.",
-          "keyDifference": "Careful and fluent delivery coincide; the sentence is a label, and labels are pronounced whole."
+          "intonationAndChunking": "It's a PUBlic space ↘ — defensive stress on \"public,\" the contrastive point.",
+          "keyDifference": "Carefully, \"It's a\" is two beats; fluently it's \"itsa,\" and \"public\" carries a sharp, argumentative stress."
         },
-        "naturalSpeechIpa": "/ɪts ə ˈpʌblɪk speɪs/",
         "grammar": {
-          "structure": "A declarative clause: subject (It) + contracted copula (’s) + noun-phrase complement (a public space).",
+          "structure": "Main clause: subject (It) + contracted copula ('s) + noun phrase complement (a public space).",
           "points": [
             {
-              "label": "Category as argument",
+              "label": "Situational it",
               "excerpt": "It's a public space",
-              "explanation": "The sentence only names a category — the conclusion (“so I may do what I want”) is left for the listener to supply. Such enthymemes are common in arguments: state the classification, let it imply the rule."
+              "explanation": "\"It\" refers to the place they're in (the subway car) without naming it, normal when the situation is obvious; \"This is a public space\" would point more strongly."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, daytime subway interior light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a man on a subway bench holds his phone up playing a video aloud, chin raised defiantly, other passengers around him."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot in a subway car of a seated man with a phone in hand, shrugging defiantly and gesturing around the car, a young woman standing in front of him looking annoyed, cool fluorescent light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪtsə ˈpʌblɪk ˈspeɪs/"
       }
     },
     {
       "id": "03",
       "text": "I can do whatever I want.",
       "speaker": "外放男",
-      "ipa": "/aɪ kən du wəˈɾɛvər aɪ wɑnt/",
+      "ipa": "/aɪ kən ˈdu wəˈɾɛvɚ aɪ ˈwɑn/",
       "image": "rednote/betty-ep68/03.webp",
       "sourcePanels": [
         4
       ],
       "focus": "whatever I want",
       "analysis": {
-        "translation": "我想干什么就干什么。",
+        "translation": "我想干嘛就干嘛。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the declaration of total license: “whatever I want” with no limit named. It is grammatically ordinary and socially explosive — the sentence that turns a noise complaint into an argument, because it rejects the very idea of shared rules.",
+          "status": "shared",
+          "explanation": "Yes — a completely natural defiant line in American and all English.",
           "evidence": [
-            "“I can do whatever I want” is a stock line of defiance in American speech, from toddlers to talk shows.",
-            "“Whatever” as a free-choice pronoun (“anything at all”) is standard."
+            "\"I can do whatever I want\" is a stock assertion of personal freedom, often childish or rude in tone.",
+            "\"whatever I want\" is the normal free-relative form; \"what I want\" is possible but less emphatic."
           ]
         },
         "terms": [
           {
-            "term": "whatever I want",
-            "chinese": "我想（干）什么就（干）什么",
-            "ipa": "/wʌtˈɛvər aɪ wɑnt/",
-            "originalMeaning": "Anything at all that I choose — “whatever” opens the set of actions to everything, and “I want” makes desire the only criterion. In an argument it is a claim of unlimited permission.",
+            "term": "do whatever I want",
+            "chinese": "想做什么就做什么",
+            "ipa": "/ˈdu wʌtˈɛvɚ aɪ ˈwɑnt/",
+            "originalMeaning": "To act with no limits or regard for others' wishes; a common defiant claim, as here.",
             "synonyms": [
-              "anything I like",
-              "whatever I feel like"
+              "do as I please",
+              "do what I like",
+              "suit myself"
             ],
             "antonyms": [
-              "only what’s allowed",
-              "what I’m supposed to do"
+              "follow the rules",
+              "do as I'm told"
             ],
             "examples": [
-              "It’s my car — I can do whatever I want with it.",
-              "On vacation I do whatever I want, whenever I want."
+              "Now that I live alone, I can do whatever I want on weekends.",
+              "You can't just do whatever you want at work."
             ],
-            "historicalEvolution": "“Whatever” as a free-choice pronoun (“no matter what thing”) is attested from the 14th century; the defiant declaration built on it is a modern conversational staple."
+            "historicalEvolution": "\"whatever\" (Middle English what + ever) as a free-relative pronoun is long established; the phrase itself is an ordinary combination."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ kæn du wʌtˈɛvər aɪ wɑnt/",
-          "fastIpa": "/aɪ kən du wəˈɾɛvər aɪ wɑnt/",
-          "carefulSpeakerGuide": "I can DO / what-EV-er I WANT",
+          "slowIpa": "/aɪ kæn ˈdu wʌtˈɛvɚ aɪ ˈwɑnt/",
+          "fastIpa": "/aɪ kən ˈdu wəˈɾɛvɚ aɪ ˈwɑn/",
+          "carefulSpeakerGuide": "i can DO / what-EV-er i WANT",
           "fastSpeechFeatures": [
-            "“Can” weakens to /kən/ and “whatever” flaps in the fluent run: /wəˈɾɛvər/ — the defiance is in the stress on “want,” not in the small words."
+            "\"can\": weak /kən/ in a statement.",
+            "\"whatever\": the /t/ flaps, \"wuh-DEV-er\" /wəˈɾɛvɚ/.",
+            "\"want\": the final /t/ is often dropped after /n/."
           ],
-          "intonationAndChunking": "I can do what-EV-er I WANT ↘ — the final fall lands on “want,” the claimed source of his rights.",
-          "keyDifference": "Careful delivery gives “I can do” full value; fluent delivery shrinks them and lets “whatever I want” sprawl as the whole claim."
+          "intonationAndChunking": "I can do whatEVer I WANT ↘ — defiant; focus on \"whatever\" and a falling \"want.\"",
+          "keyDifference": "Carefully \"can\" is full /kæn/ and \"whatever\" has a crisp /t/; fluently \"can\" is /kən/, \"whatever\" flaps, and \"want\" loses its /t/."
         },
-        "naturalSpeechIpa": "/aɪ kən du wəˈɾɛvər aɪ wɑnt/",
         "grammar": {
-          "structure": "A declarative clause: subject (I) + modal (can) + verb (do) + fused relative object (whatever I want), where “whatever” heads a clause that is itself the object of “do.”",
+          "structure": "Main clause: subject (I) + modal (can) + verb (do) + free relative clause as object (whatever I want).",
           "points": [
             {
-              "label": "Whatever as a fused relative",
+              "label": "Free relative clause",
               "excerpt": "whatever I want",
-              "explanation": "“Whatever I want” = “anything that I want”: the pronoun absorbs both the noun and the relative word. The clause has a gap — “I want [it]” — filled by “whatever” itself."
+              "explanation": "\"whatever\" means \"anything that\" and heads a clause acting as the object of \"do\"; \"I want\" has an understood \"to do.\""
+            },
+            {
+              "label": "Modal of permission",
+              "excerpt": "I can do",
+              "explanation": "\"can\" here claims permission or right, not ability."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, daytime subway interior light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a man on a subway gestures expansively with his free hand, phone still playing aloud in the other, daring anyone to challenge him."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a man sitting on a subway seat leaning back with arms spread and a smug, defiant expression, phone in hand, passengers in soft focus, cool fluorescent light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ kən ˈdu wəˈɾɛvɚ aɪ ˈwɑn/"
       }
     },
     {
       "id": "04",
       "text": "Nobody wants to hear your video.",
       "speaker": "Betty",
-      "ipa": "/ˈnoʊˌbɑdi wɑnts tə hir jʊr ˈvɪdiˌoʊ/",
+      "ipa": "/ˈnoʊbədi ˈwɑnə ˈhɪr jɚ ˈvɪdioʊ/",
       "image": "rednote/betty-ep68/04.webp",
       "sourcePanels": [
         5,
@@ -242,63 +255,70 @@
       "analysis": {
         "translation": "没人想听你的视频。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — Betty’s counter-move: she answers his “I” with a “nobody,” claiming the whole car as her constituency. “Nobody wants to hear your video” is natural, pointed American English — the volume is reframed as content nobody consented to.",
+          "status": "shared",
+          "explanation": "Yes — natural in casual American speech; \"hear your video\" is a little loose (the sound, not the video, is heard), but it's how people really talk.",
           "evidence": [
-            "“Nobody wants to + verb” is the standard collective-rejection formula.",
-            "“Your video” names the sound source — the complaint is about the broadcast, not the man’s presence."
+            "\"Nobody wants to hear ...\" is a common blunt complaint about noise.",
+            "\"your video\" stands for the video's sound, a normal everyday shortcut.",
+            "A more pointed natural version is \"Nobody wants to listen to your videos.\""
           ]
         },
         "terms": [
           {
-            "term": "nobody",
-            "chinese": "没有人；谁也不",
-            "ipa": "/ˈnoʊˌbɑdi/",
-            "originalMeaning": "No person at all. As a sentence subject it takes a singular verb (“nobody wants”) while meaning a total group — here, every passenger in the car, conscripted into her side of the argument.",
+            "term": "nobody wants to",
+            "chinese": "没人想……",
+            "ipa": "/ˈnoʊbɑdi ˈwɑnts tu/",
+            "originalMeaning": "A blunt generalization that no one is interested in or welcomes something; here, she tells him his video bothers everyone.",
             "synonyms": [
-              "no one",
-              "not anybody"
+              "no one wants to",
+              "none of us want to"
             ],
             "antonyms": [
-              "everybody",
-              "somebody"
+              "everyone wants to"
             ],
             "examples": [
-              "Nobody wants to sit next to the loud phone.",
-              "Nobody asked for this meeting."
+              "Nobody wants to sit through a three-hour meeting.",
+              "Nobody wants to hear about your diet at dinner."
             ],
-            "historicalEvolution": "A compound of “no” + “body” (person) fixed in Middle English; the singular-verb agreement is a long-standing quirk of the negative pronouns."
+            "historicalEvolution": "\"nobody\" (no + body) is recorded from Middle English; the complaint pattern is an ordinary combination."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈnoʊˌbɑdi wɑnts tu hir jʊr ˈvɪdiˌoʊ/",
-          "fastIpa": "/ˈnoʊˌbɑdi wɑnts tə hir jʊr ˈvɪdiˌoʊ/",
-          "carefulSpeakerGuide": "NO-bod-y WANTS / to HEAR your VID-e-o",
+          "slowIpa": "/ˈnoʊbɑdi ˈwɑnts tə ˈhɪr jɚ ˈvɪdioʊ/",
+          "fastIpa": "/ˈnoʊbədi ˈwɑnə ˈhɪr jɚ ˈvɪdioʊ/",
+          "carefulSpeakerGuide": "NO-bod-y WANTS to HEAR / your VID-e-o",
           "fastSpeechFeatures": [
-            "“To” reduces to /tə/ before “hear” in the fluent run — the sentence’s weight sits on “nobody” and “hear.”"
+            "\"wants to\": in fast speech often \"wansta\" or even \"wanna\" /ˈwɑnə/.",
+            "\"nobody\": the second syllable reduces, /ˈnoʊbədi/.",
+            "\"your\": weak /jɚ/."
           ],
-          "intonationAndChunking": "NO-bod-y WANTS to HEAR your VID-e-o ↘ — she speaks for the car, and the fall on “video” names the offender.",
-          "keyDifference": "Careful delivery keeps “wants to hear” distinct; fluent delivery clips “to” and lets the collective “nobody” do the work."
+          "intonationAndChunking": "NObody wants to HEAR your video ↘ — strong stress on \"nobody\" and \"hear.\"",
+          "keyDifference": "Carefully, \"wants to\" keeps both /ts/ and /t/; fluently it compresses toward \"wanna\" and \"your\" becomes \"yer.\""
         },
-        "naturalSpeechIpa": "/ˈnoʊˌbɑdi wɑnts tə hir jʊr ˈvɪdiˌoʊ/",
         "grammar": {
-          "structure": "A declarative clause: subject (Nobody) + verb phrase (wants to hear) + object (your video), where “wants” is a catenative verb taking the to-infinitive “to hear.”",
+          "structure": "Main clause: negative indefinite subject (Nobody) + verb (wants) + infinitive complement (to hear your video).",
           "points": [
             {
-              "label": "Singular verb with nobody",
+              "label": "Negative pronoun subject with singular verb",
               "excerpt": "Nobody wants",
-              "explanation": "“Nobody” is grammatically singular (“nobody wants,” “nobody was”), even though it quantifies over everyone present. The same holds for everybody, somebody, and anybody."
+              "explanation": "\"Nobody\" takes a singular verb (\"wants\"); the sentence is already negative, so no \"don't\" is added."
+            },
+            {
+              "label": "Verb + to-infinitive",
+              "excerpt": "wants to hear",
+              "explanation": "\"want\" takes a to-infinitive complement; \"want hear\" without \"to\" is ungrammatical."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, daytime subway interior light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: first-person view of a hand gripping a subway pole tightly in frustration while a nearby passenger’s phone plays a video aloud."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot in a subway car, a young woman with a firm expression pointing at a man's phone, passengers around them visibly annoyed, one covering an ear, cool fluorescent lighting; phone screen blurred; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈnoʊbədi ˈwɑnə ˈhɪr jɚ ˈvɪdioʊ/"
       }
     },
     {
       "id": "05",
       "text": "Mind your own business.",
       "speaker": "外放男",
-      "ipa": "/maɪndʒʊr oʊn ˈbɪznəs/",
+      "ipa": "/ˈmaɪn(d)ʒɚ ˈoʊn ˈbɪznəs/",
       "image": "rednote/betty-ep68/05.webp",
       "sourcePanels": [
         7,
@@ -308,185 +328,222 @@
       "analysis": {
         "translation": "少管闲事。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the classic American dismissal, and a fighting line: “Mind your own business” tells the other person their concern is illegitimate. It is idiomatic and instantly understood, and it escalates any dispute it enters. The two caption halves (“mind” / “your own business”) are consolidated here into the full sentence.",
+          "status": "shared",
+          "explanation": "Yes — a fixed, rude rebuff used throughout English.",
           "evidence": [
-            "The phrase is a dictionary-listed idiom meaning “do not interfere in my affairs.”",
-            "As a bare imperative it is confrontational — there is no polite version of it."
+            "\"Mind your own business\" is the standard idiom for telling someone to stop interfering.",
+            "\"mind\" here means \"pay attention to, look after,\" an older sense kept in set phrases."
           ]
         },
         "terms": [
           {
             "term": "mind your own business",
-            "chinese": "少管闲事；管好你自己的事",
-            "ipa": "/maɪnd jʊr oʊn ˈbɪznəs/",
-            "originalMeaning": "Stop concerning yourself with my affairs. “Business” here is not commerce but personal matters; “mind” is the old verb meaning “attend to, take care of.” The phrase draws a property line around a life and orders the listener back across it.",
+            "chinese": "少管闲事；管好你自己",
+            "ipa": "/ˈmaɪnd jɚ ˈoʊn ˈbɪznəs/",
+            "originalMeaning": "A rude or firm way to tell someone to stop interfering in things that don't concern them; here, he rebuffs her complaint.",
             "synonyms": [
+              "butt out",
               "stay out of it",
-              "none of your business (the noun version)",
-              "butt out"
+              "none of your business"
             ],
             "antonyms": [
-              "thanks for your concern (the polite opposite)"
+              "get involved",
+              "speak up"
             ],
             "examples": [
-              "I told the neighbor to mind his own business.",
-              "Mind your own business — this doesn’t concern you."
+              "My neighbor keeps asking about my salary, and I want to tell her to mind her own business.",
+              "I was just minding my own business when a dog ran up to me."
             ],
-            "historicalEvolution": "“Mind” in the sense “pay attention to” is Old English gemyndian; the full phrase is recorded in the 19th century and has been the default American brush-off ever since."
+            "historicalEvolution": "\"mind\" in the sense \"attend to\" plus \"business\" in the sense \"one's own affairs\"; the expression is recorded by the 17th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/maɪnd jʊr oʊn ˈbɪznəs/",
-          "fastIpa": "/maɪndʒʊr oʊn ˈbɪznəs/",
-          "carefulSpeakerGuide": "MIND / your OWN BUS-iness",
+          "slowIpa": "/ˈmaɪnd jɚ ˈoʊn ˈbɪznəs/",
+          "fastIpa": "/ˈmaɪn(d)ʒɚ ˈoʊn ˈbɪznəs/",
+          "carefulSpeakerGuide": "MIND your OWN BUS-i-ness",
           "fastSpeechFeatures": [
-            "“Mind your” palatalizes in the fluent run to /maɪndʒʊr/ — the dismissal comes out as one shove."
+            "\"Mind your\": /d/ + /j/ merge toward /dʒ/, \"mine-jer.\"",
+            "\"business\": two syllables, /ˈbɪznəs/, never three.",
+            "\"your\": weak /jɚ/."
           ],
-          "intonationAndChunking": "MIND your OWN BUS-iness ↘ — stress on “own”: the contrast is your business versus mine.",
-          "keyDifference": "Careful delivery separates “mind your own business” into four words; fluent delivery fuses the first two and leans on “own,” the boundary word."
+          "intonationAndChunking": "MIND your OWN BUSiness ↘ — hostile, heavy stress on \"own,\" falling at the end.",
+          "keyDifference": "Carefully \"Mind your\" is two clear words; fluently they blend into \"mine-jer,\" and \"own\" is hit hard."
         },
-        "naturalSpeechIpa": "/maɪndʒʊr oʊn ˈbɪznəs/",
         "grammar": {
-          "structure": "An imperative: verb (Mind) + object noun phrase (your own business), with “own” as an intensifying possessive between the determiner and the noun.",
+          "structure": "Imperative: verb (Mind) + object noun phrase (your own business); subject \"you\" is understood.",
           "points": [
             {
-              "label": "Intensifying own",
-              "excerpt": "your own business",
-              "explanation": "“Own” after a possessive sharpens exclusivity: not just your business but your own business, as opposed to his. Removing it (“mind your business”) is possible but loses the pointed contrast."
+              "label": "Imperative",
+              "excerpt": "Mind your own business.",
+              "explanation": "No subject; the base verb gives a command. Here it is rude, not a polite suggestion."
+            },
+            {
+              "label": "Emphatic own",
+              "excerpt": "your own",
+              "explanation": "\"own\" after a possessive stresses that the business belongs to you, not to me; it cannot be used without the possessive (*\"own business\")."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, daytime subway interior light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a seated passenger with glasses looks away pointedly while the man with the loud phone gestures for the complainer to mind her own business."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a seated man in a subway car scowling and waving a dismissive hand at someone off-frame, phone in his other hand, harsh fluorescent light, blurred passengers behind; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmaɪn(d)ʒɚ ˈoʊn ˈbɪznəs/"
       }
     },
     {
       "id": "06",
       "text": "Nobody asked you.",
       "speaker": "外放男",
-      "ipa": "/ˈnoʊˌbɑdi æsktʃə/",
+      "ipa": "/ˈnoʊbədi ˈæs(k)tʃu/",
       "image": "rednote/betty-ep68/06.webp",
       "sourcePanels": [
         9
       ],
       "focus": "Nobody asked you",
       "analysis": {
-        "translation": "没人问你（的意见）。",
+        "translation": "谁问你了？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the companion dismissal to “mind your own business”: your opinion was not requested, so it has no standing. It is a stock American retort, rude by design, and it answers her claim to speak for the car by denying she was invited to speak at all.",
+          "status": "shared",
+          "explanation": "Yes — a natural, rude retort in American and all English; it means \"your opinion isn't wanted.\"",
           "evidence": [
-            "“Nobody asked you” is a fixed retort in American arguments.",
-            "The missing object (“asked you for your opinion”) is supplied by the idiom itself."
+            "\"Nobody asked you\" is a stock put-down for unwanted opinions.",
+            "Simple past \"asked\" refers to the moment before she spoke, natural for this retort."
           ]
         },
         "terms": [
           {
-            "term": "nobody asked you",
-            "chinese": "没人问你；没征求你的意见",
-            "ipa": "/ˈnoʊˌbɑdi æskt ju/",
-            "originalMeaning": "A retort that attacks the speaker’s right to speak rather than what she said: the opinion is ruled out of order because it was unsolicited. It concedes nothing about the noise — it changes the subject to her standing.",
+            "term": "Nobody asked you",
+            "chinese": "谁问你了；没人问你",
+            "ipa": "/ˈnoʊbɑdi ˈæskt ju/",
+            "originalMeaning": "A rude retort meaning \"your opinion or input is not wanted\"; here, he dismisses her complaint.",
             "synonyms": [
-              "no one asked for your opinion",
-              "who asked you?"
+              "Who asked you?",
+              "Butt out",
+              "Keep your opinions to yourself"
             ],
             "antonyms": [
-              "thanks for pointing that out (the gracious opposite)"
+              "Thanks for your input",
+              "What do you think?"
             ],
             "examples": [
-              "“Nobody asked you,” he said, turning the volume up.",
-              "I was just commenting and he snapped, “Nobody asked you.”"
+              "He started criticizing my outfit, and I said, \"Nobody asked you.\"",
+              "Nobody asked you to rearrange my desk."
             ],
-            "historicalEvolution": "A 20th-century conversational formula built on the old verb “ask” (Old English ascian); the retort’s force comes from the courtroom-like idea that uninvited speech is out of order."
+            "historicalEvolution": "An ordinary combination used as a fixed put-down; \"Who asked you?\" is a parallel 20th-century form. Exact origin uncertain."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈnoʊˌbɑdi æskt ju/",
-          "fastIpa": "/ˈnoʊˌbɑdi æsktʃə/",
+          "slowIpa": "/ˈnoʊbɑdi ˈæskt ju/",
+          "fastIpa": "/ˈnoʊbədi ˈæs(k)tʃu/",
           "carefulSpeakerGuide": "NO-bod-y ASKED you",
           "fastSpeechFeatures": [
-            "“Asked you” palatalizes in the fluent run to /æsktʃə/ — the retort is spat as one word-group."
+            "\"asked you\": the /k/ is often dropped from the cluster, and /t/ + /j/ merge into /tʃ/, \"ast-chu.\"",
+            "\"nobody\": middle vowel reduces to schwa."
           ],
-          "intonationAndChunking": "NO-bod-y ASKED YOU ↘ — the fall lands on “you,” the person being expelled from the conversation.",
-          "keyDifference": "Careful delivery keeps “asked you” separate; fluent delivery fuses them and throws the stress onto “you.”"
+          "intonationAndChunking": "NObody ASKED you ↘ — stress on \"nobody\" and \"asked,\" a sharp falling dismissal.",
+          "keyDifference": "Carefully \"asked\" has /skt/ and \"you\" is separate; fluently it's \"ast-chu\" in one beat."
         },
-        "naturalSpeechIpa": "/ˈnoʊˌbɑdi æsktʃə/",
         "grammar": {
-          "structure": "A declarative clause in the simple past: subject (Nobody) + verb (asked) + object (you), with the content of the asking (your opinion) ellipsed.",
+          "structure": "Main clause: negative subject (Nobody) + simple past verb (asked) + object (you).",
           "points": [
             {
-              "label": "Ellipsed content clause",
+              "label": "Simple past",
               "excerpt": "Nobody asked you",
-              "explanation": "The full form is “Nobody asked you (for your opinion / to speak).” English drops the content because the idiom fixes it — the sentence is complete as a social move even with the grammar unfinished."
+              "explanation": "The past tense refers to the moment before she spoke: no one requested her opinion. \"Nobody's asking you\" is a present-tense alternative."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, daytime subway interior light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: wide shot of a subway car where a man with a loud phone waves off a complaint while other passengers sit in uncomfortable silence."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot in a subway car, a seated man rolling his eyes and turning away from a standing young woman, his phone still playing a video, cool fluorescent light, other riders in soft focus; phone screen blurred; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈnoʊbədi ˈæs(k)tʃu/"
       }
     },
     {
       "id": "07",
       "text": "Everyone is listening.",
       "speaker": "Betty",
-      "ipa": "/ˈɛvriˌwʌn ɪz ˈlɪsənɪŋ/",
+      "ipa": "/ˈɛvriwʌnz ˈlɪsnɪn/",
       "image": "rednote/betty-ep68/07.webp",
       "sourcePanels": [
         10
       ],
       "focus": "Everyone is listening",
       "analysis": {
-        "translation": "所有人都在听（你的视频）。",
+        "translation": "大家都听得见。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — Betty’s evidence sentence: she answers “nobody asked you” with an observable fact — the whole car is, in fact, listening, because it has no choice. The present progressive (“is listening”) is the right aspect: the forced listening is happening now, continuously.",
+          "status": "not_american",
+          "explanation": "No — grammatical, but \"listening\" means paying deliberate attention, while her point is that everyone is forced to hear the noise; Americans would say \"Everyone can hear it.\"",
           "evidence": [
-            "“Everyone is listening” states the involuntary audience — the core of the etiquette complaint.",
-            "The progressive aspect marks the ongoing, unwanted exposure rather than a single event."
+            "\"listen\" is intentional, while \"hear\" is passive; the complaint is about unwanted hearing.",
+            "\"Everyone is listening\" suggests the passengers are eavesdropping or attentively following, the opposite of her point.",
+            "Natural American version: \"Everyone can hear it\" or \"The whole car can hear it.\""
           ]
         },
         "terms": [
           {
-            "term": "everyone",
-            "chinese": "所有人；每个人",
-            "ipa": "/ˈɛvriˌwʌn/",
-            "originalMeaning": "Every person in the relevant group — here, everyone in the car. Like “nobody,” it takes a singular verb (“everyone is”) while sweeping the whole group into one claim.",
+            "term": "can hear",
+            "chinese": "听得见",
+            "ipa": "/kən ˈhɪr/",
+            "originalMeaning": "Be able to perceive a sound, whether you want to or not; the natural wording for her point, which the line expresses less clearly with \"listening.\"",
             "synonyms": [
-              "everybody",
-              "all of us"
+              "are hearing",
+              "pick up"
             ],
             "antonyms": [
-              "no one",
-              "nobody"
+              "can't hear",
+              "tune out"
             ],
             "examples": [
-              "Everyone is listening, whether they want to or not.",
-              "Everyone on the train looked up at the noise."
+              "Keep it down — the neighbors can hear everything.",
+              "I can hear the train from my bedroom at night."
             ],
-            "historicalEvolution": "A compound of “every” + “one,” with the singular agreement inherited from “one” — a quirk shared by the whole -one/-body pronoun family."
+            "historicalEvolution": "\"hear\" is from Old English hieran; with perception verbs, English uses \"can\" for ongoing perception (\"I can hear it\") rather than the progressive."
+          },
+          {
+            "term": "listen",
+            "chinese": "（主动）听",
+            "ipa": "/ˈlɪsən/",
+            "originalMeaning": "To pay deliberate attention to a sound; unlike \"hear,\" it implies intention, which is why it doesn't fit a complaint about noise forced on others.",
+            "synonyms": [
+              "pay attention",
+              "tune in"
+            ],
+            "antonyms": [
+              "ignore",
+              "tune out"
+            ],
+            "examples": [
+              "I was listening to a podcast on the way to work.",
+              "She never listens when I tell her to slow down."
+            ],
+            "historicalEvolution": "From Old English hlysnan \"to listen, attend\"; the distinction between active \"listen\" and passive \"hear\" is long established."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ˈɛvriˌwʌn ɪz ˈlɪsənɪŋ/",
-          "fastIpa": "/ˈɛvriˌwʌn ɪz ˈlɪsənɪŋ/",
-          "carefulSpeakerGuide": "EV-ery-one / is LIS-ten-ing",
+          "fastIpa": "/ˈɛvriwʌnz ˈlɪsnɪn/",
+          "carefulSpeakerGuide": "EV-ery-one is LIS-ten-ing",
           "fastSpeechFeatures": [
-            "The sentence is stated as evidence — measured and clear, the opposite of the shouting around it."
+            "\"Everyone is\": \"is\" contracts to /z/, \"everyone's.\"",
+            "\"listening\": the t is silent, the middle vowel drops (/ˈlɪsnɪŋ/), and -ing becomes /ɪn/."
           ],
-          "intonationAndChunking": "EV-ery-one is LIS-ten-ing ↘ — a calm, factual fall; the focus is the totality, “everyone.”",
-          "keyDifference": "Careful and fluent delivery are close; the sentence works by being undeniable, not by reduction."
+          "intonationAndChunking": "EVeryone is LIStening ↘ — stress on \"everyone,\" falling end.",
+          "keyDifference": "Carefully \"is\" is a full word and \"listening\" has three syllables; fluently it's \"everyone's lis-nin.\""
         },
-        "naturalSpeechIpa": "/ˈɛvriˌwʌn ɪz ˈlɪsənɪŋ/",
         "grammar": {
-          "structure": "A declarative clause in the present progressive: subject (Everyone) + is + listening.",
+          "structure": "Main clause: indefinite pronoun subject (Everyone) + present progressive (is listening).",
           "points": [
             {
-              "label": "Progressive for an ongoing imposed state",
+              "label": "Indefinite pronoun with singular verb",
+              "excerpt": "Everyone is",
+              "explanation": "\"Everyone\" is grammatically singular, so it takes \"is,\" not \"are.\""
+            },
+            {
+              "label": "Present progressive vs. can + perception verb",
               "excerpt": "is listening",
-              "explanation": "The progressive presents the listening as in progress and temporary — a state the passengers are trapped in right now. The simple present (“everyone listens”) would sound like a habit or a preference, which is exactly wrong here."
+              "explanation": "The progressive describes an ongoing action; for involuntary perception, English prefers \"can hear\" (\"Everyone can hear it\"), which is what this line means."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, daytime subway interior light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: subway passengers sitting in a row, all visibly aware of a loud phone video, exchanging weary glances."
+        "imagePrompt": "Photorealistic 16:9 photo, wide shot inside a crowded subway car, several passengers wincing or glancing at a man playing loud video on his phone, a young woman standing near him gesturing at the others, cool fluorescent light; phone screen blurred; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɛvriwʌnz ˈlɪsnɪn/"
       }
     },
     {
@@ -494,64 +551,65 @@
       "text": "Nobody wants to hear it.",
       "sourceText": "nobody wants hear it",
       "speaker": "Betty",
-      "ipa": "/ˈnoʊˌbɑdi wɑnts tə hir ɪt/",
+      "ipa": "/ˈnoʊbədi ˈwɑnə ˈhɪrɪt/",
       "image": "rednote/betty-ep68/08.webp",
       "sourcePanels": [
         11
       ],
       "focus": "wants to hear it",
       "analysis": {
-        "translation": "没人想听这个。",
+        "translation": "没人想听。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the corrected sentence is natural American English. The burned-in caption reads “nobody wants hear it,” missing the infinitive marker “to”: after “want,” English requires “to hear,” never the bare verb. The text here restores it: “Nobody wants to hear it.”",
+          "status": "shared",
+          "explanation": "Yes — natural and common in American and all English.",
           "evidence": [
-            "Caption error: “wants hear” drops the obligatory “to” of the want + to-infinitive pattern.",
-            "The corrected line repeats her earlier “Nobody wants to hear your video” in shorter form — the argument’s refrain."
+            "\"Nobody wants to hear it\" is a stock line for unwanted noise or talk.",
+            "\"it\" refers back to the video's sound already mentioned, so the line is clean and idiomatic."
           ]
         },
         "terms": [
           {
-            "term": "want to",
-            "chinese": "想要（做某事）",
-            "ipa": "/wɑnt tu/",
-            "originalMeaning": "The desire frame: “want” must be followed by “to” before another verb in standard English. The caption’s missing “to” is the kind of error learners make — which makes this card a useful warning, because Betty’s own series teaches the pattern.",
+            "term": "nobody wants to hear it",
+            "chinese": "没人想听",
+            "ipa": "/ˈnoʊbɑdi ˈwɑnts tə ˈhɪr ɪt/",
+            "originalMeaning": "A blunt way of saying that a sound, complaint, or story is unwelcome to everyone; here, the sound of his video. It also works for unwanted excuses or opinions.",
             "synonyms": [
-              "would like to (politer)"
+              "no one wants to hear it",
+              "spare us"
             ],
             "antonyms": [
-              "refuse to",
-              "don’t want to"
+              "we're all ears"
             ],
             "examples": [
-              "Nobody wants to hear a speakerphone call on a train.",
-              "Do you want to sit here?"
+              "Save your excuses — nobody wants to hear it.",
+              "Turn that alarm off; nobody wants to hear it at six a.m."
             ],
-            "historicalEvolution": "“Want” comes from Old Norse vanta, “to be lacking” — desire began as a lack; the to-infinitive construction settled in Middle English."
+            "historicalEvolution": "An ordinary combination used as a fixed rebuke; \"I don't want to hear it\" is the parallel first-person form."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈnoʊˌbɑdi wɑnts tu hir ɪt/",
-          "fastIpa": "/ˈnoʊˌbɑdi wɑnts tə hir ɪt/",
-          "carefulSpeakerGuide": "NO-bod-y WANTS / to HEAR it",
+          "slowIpa": "/ˈnoʊbɑdi ˈwɑnts tə ˈhɪr ɪt/",
+          "fastIpa": "/ˈnoʊbədi ˈwɑnə ˈhɪrɪt/",
+          "carefulSpeakerGuide": "NO-bod-y WANTS to HEAR it",
           "fastSpeechFeatures": [
-            "“To” reduces to /tə/ in fluent speech — which is exactly how a caption-generator could “lose” it; in correct English it is reduced, never deleted."
+            "\"wants to\": compresses toward \"wanna\" /ˈwɑnə/.",
+            "\"hear it\": /r/ links into \"it,\" \"hee-rit.\""
           ],
-          "intonationAndChunking": "NO-bod-y WANTS to HEAR it ↘ — a repeat of the refrain, flatter and more final the second time.",
-          "keyDifference": "Careful delivery gives “to” its full /tu/; fluent delivery reduces it to /tə/ — present but light. The caption error deletes it entirely, which crosses from reduction into ungrammaticality."
+          "intonationAndChunking": "NObody wants to HEAR it ↘ — firm, stress on \"nobody\" and \"hear.\"",
+          "keyDifference": "Carefully \"wants to\" and \"hear it\" are separate words; fluently they become \"wanna\" and \"hee-rit.\""
         },
-        "naturalSpeechIpa": "/ˈnoʊˌbɑdi wɑnts tə hir ɪt/",
         "grammar": {
-          "structure": "A declarative clause: subject (Nobody) + catenative verb (wants) + to-infinitive (to hear) + object (it).",
+          "structure": "Main clause: negative subject (Nobody) + verb (wants) + infinitive (to hear) + pronoun object (it).",
           "points": [
             {
-              "label": "Caption error: missing infinitive to",
-              "excerpt": "wants to hear",
-              "explanation": "After “want,” the following verb must be a to-infinitive: “wants to hear.” The caption’s “wants hear” is not a possible English pattern (contrast verbs like “let” or “make,” which do take the bare infinitive: “let him hear”)."
+              "label": "Verb + to-infinitive",
+              "excerpt": "wants to hear it",
+              "explanation": "\"to\" is required after \"want\"; the caption's \"nobody wants hear it\" drops it, which is ungrammatical."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, daytime subway interior light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a close view of a hand tightening around a subway pole in frustration as the argument in the car continues."
+        "imagePrompt": "Photorealistic 16:9 photo, medium close-up of a young woman in a subway car with arms crossed and a firm, unimpressed look at a man off-frame, passengers behind her nodding in agreement, cool fluorescent light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈnoʊbədi ˈwɑnə ˈhɪrɪt/"
       }
     },
     {
@@ -559,7 +617,7 @@
       "text": "Then move. There are other cars.",
       "sourceText": "then move there are other carts",
       "speaker": "外放男",
-      "ipa": "/ðɛn muv ðɛr ər ˈʌðər kɑrz/",
+      "ipa": "/ðɛn ˈmuv | ðɛrɚ ˈʌðɚ ˈkɑrz/",
       "image": "rednote/betty-ep68/09.webp",
       "sourcePanels": [
         12,
@@ -568,87 +626,91 @@
       ],
       "focus": "Then move",
       "analysis": {
-        "translation": "那你就换个地方——还有别的车厢。",
+        "translation": "那你换地方啊。别的车厢多的是。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — the corrected sentences are natural American English, but the burned-in caption contains a vocabulary error: it reads “other carts.” A subway car is a “car”; a “cart” is a wheeled carrier like a shopping cart or a luggage cart. The text corrects “carts” to “cars.” His logic also flips the burden: the person bothered should move, not the person broadcasting.",
+          "explanation": "Yes — natural, rude American English; \"cars\" for subway carriages is the American term (British English says \"carriages\").",
           "evidence": [
-            "Caption error: “carts” for train cars — the video’s own Chinese gloss 推车 repeats the mistake.",
-            "“Then move” (so move, then) is the standard dismissive logic of the frame: if you don’t like it, relocate."
+            "\"cars\" for the separate units of a train is American usage; British English uses \"carriages\" or \"coaches.\"",
+            "\"Then move\" is a curt imperative, \"then\" meaning \"in that case.\"",
+            "\"There are other cars\" is idiomatic for \"go to another car.\""
           ]
         },
         "terms": [
           {
             "term": "car",
-            "chinese": "（地铁、火车的）车厢",
-            "ipa": "/kɑr/",
-            "originalMeaning": "A single unit of a train or subway — the word covers both the automobile and the rail vehicle, and context decides. In a subway, “other cars” means other sections of the train. Not to be confused with “cart,” a small wheeled carrier pushed by hand.",
+            "chinese": "（火车、地铁的）车厢",
+            "ipa": "/ˈkɑr/",
+            "originalMeaning": "In American English, one of the connected units of a train or subway; here, he tells her to move to a different one.",
             "synonyms": [
-              "carriage (British for a train car)",
-              "subway car"
+              "subway car",
+              "train car",
+              "carriage"
             ],
             "antonyms": [
-              "cart (a shopping or luggage carrier)"
+              "platform"
             ],
             "examples": [
-              "Let’s move to a quieter car.",
-              "The last car of the train was nearly empty."
+              "The front car is usually less crowded during rush hour.",
+              "We walked through three cars to find two seats together."
             ],
-            "historicalEvolution": "From Latin carrus, a wheeled vehicle, via French — the word served carts, then carriages, then rail cars, then automobiles, in that order."
+            "historicalEvolution": "From Old North French carre \"wheeled vehicle\"; Americans applied \"car\" to railroad carriages in the 19th century, before the automobile sense."
           },
           {
             "term": "then",
-            "chinese": "那（就）……；既然这样",
-            "ipa": "/ðɛn/",
-            "originalMeaning": "Sentence-initial “then” as a conclusion marker: given what you said, here is the consequence. It is the logic word of dismissals — “Don’t like it? Then leave.” — drawing an inference the speaker finds obvious.",
+            "chinese": "那就；既然这样",
+            "ipa": "/ˈðɛn/",
+            "originalMeaning": "A discourse marker meaning \"in that case, if that's so\"; here, it turns her complaint against her: if you don't like it, leave.",
             "synonyms": [
               "in that case",
-              "so"
+              "so",
+              "well then"
             ],
             "antonyms": [
-              "meanwhile (the time sense of then)"
+              "otherwise"
             ],
             "examples": [
-              "Then move — nobody is stopping you.",
-              "If the music bothers you, then wear headphones."
+              "You're cold? Then put on a sweater.",
+              "If you're not hungry, then don't eat."
             ],
-            "historicalEvolution": "Old English þanne, “at that time”; the inference sense (“in that case”) grew out of the time sense in Middle English."
+            "historicalEvolution": "From Old English thanne \"at that time\"; the inferential sense \"in that case\" developed early."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðɛn muv ðɛr ɑr ˈʌðər kɑrz/",
-          "fastIpa": "/ðɛn muv ðɛr ər ˈʌðər kɑrz/",
+          "slowIpa": "/ˈðɛn ˈmuv | ðɛr ɑr ˈʌðɚ ˈkɑrz/",
+          "fastIpa": "/ðɛn ˈmuv | ðɛrɚ ˈʌðɚ ˈkɑrz/",
           "carefulSpeakerGuide": "THEN MOVE / there are OTH-er CARS",
           "fastSpeechFeatures": [
-            "“Are” reduces to /ər/ in the fluent run; the imperative “then move” is barked before the justification trails after it."
+            "\"There are\": the two words merge into one weak syllable sequence, \"ther-er\" /ðɛrɚ/.",
+            "\"cars\": rhotic /ɑr/, plural /z/."
           ],
-          "intonationAndChunking": "THEN MOVE ↘ / there are OTH-er CARS ↘ — order first, reason second, both falling.",
-          "keyDifference": "Careful delivery separates the two sentences politely; fluent delivery makes the first a bark and the second a shrug — the burden-shift is in the rhythm."
+          "intonationAndChunking": "Then MOVE ↘ / there are OTHer CARS ↘ — two curt falling groups; focus on \"move\" and \"other.\"",
+          "keyDifference": "Carefully \"There are\" is two words with a full \"are\"; fluently it's \"there-er,\" and the line sounds clipped and dismissive."
         },
-        "naturalSpeechIpa": "/ðɛn muv ðɛr ər ˈʌðər kɑrz/",
         "grammar": {
-          "structure": "An imperative (Then move) followed by an existential declarative (There are other cars) that supplies the justification: movement is possible, so she should do it.",
+          "structure": "Discourse marker (Then) + imperative (move) + existential clause (There are + noun phrase other cars).",
           "points": [
             {
-              "label": "Caption error: carts for cars",
-              "excerpt": "other cars",
-              "explanation": "The caption’s “carts” is the wrong word: a cart is pushed by hand (shopping cart, food cart); a subway unit is a car. The corrected text uses “cars.” The Chinese gloss 推车 inherited the same error."
+              "label": "Imperative",
+              "excerpt": "Then move.",
+              "explanation": "Bare base verb with no subject gives a command; \"then\" makes it a conclusion from her complaint."
             },
             {
-              "label": "There are + plural",
+              "label": "Existential there",
               "excerpt": "There are other cars",
-              "explanation": "The existential “there are” introduces the existence of alternatives. “There” is a dummy subject — the real subject, “other cars,” follows the verb and controls its plural form."
+              "explanation": "\"There are\" introduces the existence of something; the verb agrees with the plural noun after it (\"cars\")."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, daytime subway interior light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a hand pulls a phone from a bag inside a subway car while the man with the loud video gestures toward the connecting door to another car."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot in a subway car, a seated man jerking his thumb toward the door to the next car while staring at a young woman standing in front of him, connecting door window in the background, cool fluorescent light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðɛn ˈmuv | ðɛrɚ ˈʌðɚ ˈkɑrz/"
       }
     },
     {
       "id": "10",
       "text": "Okay. I am recording this.",
       "speaker": "Betty",
-      "ipa": "/oʊˈkeɪ aɪm rɪˈkɔrdɪŋ ðɪs/",
+      "ipa": "/ˌoʊˈkeɪ | aɪ æm rɪˈkɔrɾɪn ðɪs/",
       "image": "rednote/betty-ep68/10.webp",
       "sourcePanels": [
         15,
@@ -656,65 +718,92 @@
       ],
       "focus": "recording this",
       "analysis": {
-        "translation": "好。我把这事录下来了。",
+        "translation": "行，那我录下来了啊。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — Betty’s counter-move, in the deliberate full form “I am recording this” (the caption writes “am” out, and the uncontracted form is the point: an announcement, not a chat). Declaring the recording out loud is both a warning and a legal-sounding ritual — it changes the other person’s behavior instantly, as the next beats show.",
+          "status": "shared",
+          "explanation": "Yes — natural as a firm warning; the full \"I am\" (instead of \"I'm\") sounds deliberate and emphatic, which suits an ultimatum, though everyday speech would usually say \"Okay, I'm recording this.\"",
           "evidence": [
-            "Announcing “I’m recording this” is a recognizable modern American move in public disputes.",
-            "The uncontracted “I am” gives the announcement formal, on-the-record weight."
+            "\"I'm recording this\" is a common warning when a confrontation escalates.",
+            "Uncontracted \"I am\" is natural only with stress on \"am\" or a deliberate, clipped delivery; otherwise it sounds stiff.",
+            "\"Okay\" as a turn-opener signals she's done arguing."
           ]
         },
         "terms": [
           {
             "term": "record",
-            "chinese": "录（像、音）；记录",
+            "chinese": "录像；录下来",
             "ipa": "/rɪˈkɔrd/",
-            "originalMeaning": "To capture sound or video for later use as evidence. The verb is stressed on the second syllable (re-CORD); the noun “record” (a document, a best performance) is stressed on the first — a classic English stress pair.",
+            "originalMeaning": "As a verb, to capture sound or video so it can be played back; here, she films the encounter on her phone as evidence. The noun is stressed differently: /ˈrɛkɚd/.",
             "synonyms": [
               "film",
-              "tape (older)"
+              "tape",
+              "video"
             ],
             "antonyms": [
               "delete",
               "erase"
             ],
             "examples": [
-              "I am recording this conversation for my own protection.",
-              "The camera records everything at the entrance."
+              "I recorded the whole concert on my phone.",
+              "This call may be recorded for quality purposes."
             ],
-            "historicalEvolution": "From Latin recordari, “to call back to mind” (re- + cor, heart — the heart as the seat of memory)."
+            "historicalEvolution": "From Old French recorder \"to repeat, remember,\" Latin recordari; the sense \"capture sound for playback\" dates from the late 19th century with the phonograph."
+          },
+          {
+            "term": "Okay",
+            "chinese": "行；好吧",
+            "ipa": "/ˌoʊˈkeɪ/",
+            "originalMeaning": "A discourse marker that closes one stage of talk and opens the next; here, it signals she is changing tactics.",
+            "synonyms": [
+              "All right",
+              "Fine"
+            ],
+            "antonyms": [
+              "No way"
+            ],
+            "examples": [
+              "Okay, let's get started.",
+              "Okay, I've heard enough."
+            ],
+            "historicalEvolution": "An Americanism from 1830s Boston slang, generally traced to a jokey abbreviation of \"oll korrect\"; it spread worldwide in the 20th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊˈkeɪ aɪ æm rɪˈkɔrdɪŋ ðɪs/",
-          "fastIpa": "/oʊˈkeɪ aɪm rɪˈkɔrdɪŋ ðɪs/",
-          "carefulSpeakerGuide": "o-KAY / I am re-CORD-ing THIS",
+          "slowIpa": "/ˌoʊˈkeɪ | aɪ ˈæm rɪˈkɔrdɪŋ ˈðɪs/",
+          "fastIpa": "/ˌoʊˈkeɪ | aɪ æm rɪˈkɔrɾɪn ðɪs/",
+          "carefulSpeakerGuide": "o-KAY / i AM re-CORD-ing THIS",
           "fastSpeechFeatures": [
-            "Even in fluent delivery, “I am” tends to stay expanded here — the announcement slows itself down on purpose."
+            "\"recording\": the /d/ after /r/ is often flapped, \"re-COR-ding\" /rɪˈkɔrɾɪn/.",
+            "\"-ing\": reduced to /ɪn/.",
+            "\"I am\": kept full here, which makes the line sound firm."
           ],
-          "intonationAndChunking": "o-KAY ↘ / I am re-CORD-ing THIS ↘ — two falling beats: acceptance, then the counter-move, with “this” as the evidence being created.",
-          "keyDifference": "Careful delivery is the performance: the full “I am” is kept even by fluent speakers when the sentence is meant as a formal announcement."
+          "intonationAndChunking": "oKAY ↘ / I AM reCORDing this ↘ — a decisive fall on \"okay,\" then stress on \"am\" or \"recording\" for a warning tone.",
+          "keyDifference": "Careful speech separates each word; fluent warning speech still keeps \"I am\" full for force but flaps \"recording.\""
         },
-        "naturalSpeechIpa": "/oʊˈkeɪ aɪm rɪˈkɔrdɪŋ ðɪs/",
         "grammar": {
-          "structure": "An acknowledgment (Okay) + a declarative clause in the present progressive: I am recording this — an action begun and continuing as she speaks.",
+          "structure": "Discourse marker (Okay) + main clause: subject (I) + present progressive (am recording) + demonstrative object (this).",
           "points": [
             {
-              "label": "Progressive for an action in progress",
-              "excerpt": "I am recording",
-              "explanation": "The present progressive announces an action already under way at the moment of speech — the phone is up and rolling. The simple present (“I record this”) would sound like a habit or a policy, not a live event."
+              "label": "Present progressive",
+              "excerpt": "I am recording this",
+              "explanation": "Describes an action starting right now; \"I'll record this\" would be a threat about the future, while the progressive says it's already happening."
+            },
+            {
+              "label": "Uncontracted form for emphasis",
+              "excerpt": "I am",
+              "explanation": "Spoken English normally contracts to \"I'm\"; keeping \"am\" full adds firmness."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, daytime subway interior light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: first-person view of a phone raised and filming another phone across a subway car, phone filming phone."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot in a subway car, a young woman holding up her phone horizontally to film a seated man, her face calm and determined, the man starting to look alarmed, cool fluorescent light; phone screen blurred; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌoʊˈkeɪ | aɪ æm rɪˈkɔrɾɪn ðɪs/"
       }
     },
     {
       "id": "11",
       "text": "Wait!",
       "speaker": "外放男",
-      "ipa": "/weɪt/",
+      "ipa": "/ˈweɪt/",
       "image": "rednote/betty-ep68/11.webp",
       "sourcePanels": [
         17
@@ -723,129 +812,129 @@
       "analysis": {
         "translation": "等等！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the one-word imperative that reverses the power in the scene: the man who would not stop his video now asks her to stop her recording. “Wait” as a standalone command means “hold on, don’t proceed” — and its panic is in the delivery, not the word.",
+          "status": "shared",
+          "explanation": "Yes — a universal one-word exclamation to stop someone.",
           "evidence": [
-            "Standalone “Wait!” is the universal English brake pedal in conversation.",
-            "The same speaker who dismissed every appeal now issues one — the irony is the scene’s hinge."
+            "\"Wait!\" alone is the normal urgent way to make someone stop what they're doing."
           ]
         },
         "terms": [
           {
             "term": "wait",
-            "chinese": "等等；等一下",
-            "ipa": "/weɪt/",
-            "originalMeaning": "As a one-word imperative: stop, hold on, don’t do that yet. It buys the speaker time to react — here, time to realize he is now the one being filmed.",
+            "chinese": "等等；慢着",
+            "ipa": "/ˈweɪt/",
+            "originalMeaning": "As an exclamation, a call to stop or hold off immediately; here, he panics at being filmed.",
             "synonyms": [
-              "hold on",
-              "hang on",
-              "just a second"
+              "Hold on",
+              "Hang on",
+              "Stop"
             ],
             "antonyms": [
-              "go ahead",
-              "carry on"
+              "Go ahead",
+              "Carry on"
             ],
             "examples": [
-              "Wait — you can’t post that.",
-              "Wait, let me think about this."
+              "Wait! You forgot your keys.",
+              "Wait, don't press send yet."
             ],
-            "historicalEvolution": "From Old Northern French waitier, “to watch, to lie in wait” — waiting began as watching, which is why the word still carries attention in it."
+            "historicalEvolution": "From Old North French waitier \"to watch, lie in wait\"; the imperative \"Wait!\" for \"stop\" is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/weɪt/",
-          "fastIpa": "/weɪt/",
+          "slowIpa": "/ˈweɪt/",
+          "fastIpa": "/ˈweɪt/",
           "carefulSpeakerGuide": "WAIT",
           "fastSpeechFeatures": [
-            "A single sharp syllable, pitched high — panic compresses rather than reduces."
+            "\"Wait\": the final /t/ is a sharp glottal-backed or unreleased stop, \"way(t)!\""
           ],
-          "intonationAndChunking": "WAIT ↗↘ — a startled spike: up in alarm, down in realization.",
-          "keyDifference": "Careful and fluent delivery are identical; one-word alarms have nothing to reduce."
+          "intonationAndChunking": "WAIT ↗ — high, urgent pitch, sometimes rising in alarm.",
+          "keyDifference": "Carefully the /t/ is released; in alarm it is cut off short with a glottal stop."
         },
-        "naturalSpeechIpa": "/weɪt/",
         "grammar": {
-          "structure": "A bare imperative consisting of the verb alone; subject and object are both supplied by the situation.",
+          "structure": "One-word imperative (Wait).",
           "points": [
             {
-              "label": "One-word imperative",
-              "excerpt": "Wait",
-              "explanation": "English allows a verb alone to function as a complete command when the situation fills in everything else. The economy is the urgency: there is no time for a sentence."
+              "label": "Imperative",
+              "excerpt": "Wait!",
+              "explanation": "The bare verb as a command; the exclamation mark shows urgency."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, daytime subway interior light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a man on a subway bench leans forward with one hand raised in alarm as he realizes he is being filmed."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a man on a subway seat raising his palm toward the camera in alarm, eyes wide, a woman's phone held up in the blurred foreground, cool fluorescent light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈweɪt/"
       }
     },
     {
       "id": "12",
       "text": "What are you doing?",
       "speaker": "外放男",
-      "ipa": "/wʌtʃə ˈduɪŋ/",
+      "ipa": "/ˈwʌɾɚjə ˈduɪn/",
       "image": "rednote/betty-ep68/12.webp",
       "sourcePanels": [
         18
       ],
       "focus": "What are you doing",
       "analysis": {
-        "translation": "你在干什么？",
+        "translation": "你干嘛呢？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the standard American challenge question. It does not request information (he can see exactly what she is doing); it protests the action — “stop that” in question form. The caption state lasts about half a second while his phone screen goes dark.",
+          "status": "shared",
+          "explanation": "Yes — a universal, natural question, here sounding alarmed rather than curious.",
           "evidence": [
-            "“What are you doing?” with falling, indignant intonation is a protest formula, not a query.",
-            "The present progressive targets the action in progress — the recording happening now."
+            "\"What are you doing?\" is the standard way to challenge someone's action as it happens.",
+            "The progressive focuses on the action in progress (her filming)."
           ]
         },
         "terms": [
           {
-            "term": "what are you doing",
-            "chinese": "你在干什么（质问语气）",
-            "ipa": "/wʌt ɑr ju ˈduɪŋ/",
-            "originalMeaning": "Literally a question about an activity; functionally, a demand to stop it. The same words can be a genuine question (neutral tone, a child with a toolbox) or a challenge (hard tone, an adult being filmed) — intonation carries the difference.",
+            "term": "What are you doing?",
+            "chinese": "你在干什么？",
+            "ipa": "/ˈwʌt ɑr ju ˈduɪŋ/",
+            "originalMeaning": "A question about someone's current action, often used as a protest or challenge when the action is unwelcome; here, he objects to being filmed.",
             "synonyms": [
-              "what do you think you’re doing (stronger)",
-              "stop that"
+              "What's going on?",
+              "What do you think you're doing?"
             ],
             "antonyms": [
-              "go ahead",
-              "carry on"
+              "Go ahead"
             ],
             "examples": [
-              "What are you doing with my phone?",
-              "He froze and asked, “What are you doing?”"
+              "What are you doing? That's my lunch!",
+              "What are you doing up so late?"
             ],
-            "historicalEvolution": "The protest use rides on the ordinary progressive question; the challenge reading is attested in everyday speech and drama for over a century."
+            "historicalEvolution": "An ordinary question; its use as an indignant challenge is common in modern speech."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wʌt ɑr ju ˈduɪŋ/",
-          "fastIpa": "/wʌtʃə ˈduɪŋ/",
+          "slowIpa": "/ˈwʌt ɑr ju ˈduɪŋ/",
+          "fastIpa": "/ˈwʌɾɚjə ˈduɪn/",
           "carefulSpeakerGuide": "WHAT are you DO-ing",
           "fastSpeechFeatures": [
-            "In fluent speech the whole question compresses toward “whatcha doing” — /wʌtʃə ˈduɪŋ/ — the classic American question reduction."
+            "\"What are\": the /t/ flaps and \"are\" reduces to /ɚ/, \"wuh-der.\"",
+            "\"you\": weak /jə/.",
+            "\"doing\": -ing reduces to /ɪn/."
           ],
-          "intonationAndChunking": "WHAT are you DO-ing ↘ — a hard falling challenge, not the rise of a real question.",
-          "keyDifference": "Careful delivery spells out “what are you doing”; fluent delivery fuses it to “whatcha doing,” and the fall makes it a protest rather than a question."
+          "intonationAndChunking": "What are you DOing ↘ — a wh-question with a falling end; here high and tense with alarm.",
+          "keyDifference": "Carefully each word is clear; fluently it's \"wuh-der-ya DOO-in,\" practically one word."
         },
-        "naturalSpeechIpa": "/wʌtʃə ˈduɪŋ/",
         "grammar": {
-          "structure": "A wh-question in the present progressive: What + are + you + doing, with “what” as the object of “doing” fronted to the head of the question.",
+          "structure": "Wh-question: wh-word (What) + auxiliary (are) + subject (you) + present participle (doing).",
           "points": [
             {
-              "label": "Question form, protest function",
-              "excerpt": "What are you doing",
-              "explanation": "The grammar asks about an action; the pragmatics condemn it. English frequently uses this mismatch — the listener is meant to answer by stopping, not by explaining."
+              "label": "Present progressive question",
+              "excerpt": "What are you doing?",
+              "explanation": "The auxiliary \"are\" moves before the subject in a question; the progressive asks about the action happening right now."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, daytime subway interior light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a man on a subway demands to know what the person filming him is doing, his own phone screen going dark in his hand."
+        "imagePrompt": "Photorealistic 16:9 photo, medium close-up of a man in a subway seat leaning back with a startled, defensive expression, staring at a phone being held up toward him by a young woman, cool fluorescent light; phone screen blurred; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwʌɾɚjə ˈduɪn/"
       }
     },
     {
       "id": "13",
       "text": "Fine.",
       "speaker": "外放男",
-      "ipa": "/faɪn/",
+      "ipa": "/ˈfaɪn/",
       "image": "rednote/betty-ep68/13.webp",
       "sourcePanels": [
         19
@@ -854,187 +943,239 @@
       "analysis": {
         "translation": "行吧。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the one-word surrender. “Fine” as a standalone utterance means reluctant acceptance: not agreement, not approval — capitulation. This caption flashes for only about a third of a second in the video (it took a dense frame probe to catch), and it is the moment the argument is lost.",
+          "status": "shared",
+          "explanation": "Yes — the standard grudging concession word in American and all English.",
           "evidence": [
-            "Standalone “Fine.” is the standard American token of grudging concession.",
-            "Its brevity is the meaning: a full sentence would leave room to negotiate."
+            "\"Fine.\" alone signals reluctant agreement, often with irritation."
           ]
         },
         "terms": [
           {
-            "term": "fine",
-            "chinese": "行吧（不情愿的接受）",
-            "ipa": "/faɪn/",
-            "originalMeaning": "As a complete utterance, “fine” concedes. The word’s other life — “good, excellent” (a fine day, fine work) — is what makes the concession sting: he borrows the positive word and delivers it as defeat. Tone decides everything: warm “fine!” agrees; flat “fine.” surrenders.",
+            "term": "Fine",
+            "chinese": "行吧；好吧（不情愿）",
+            "ipa": "/ˈfaɪn/",
+            "originalMeaning": "As a one-word reply, reluctant or annoyed agreement; here, he gives in.",
             "synonyms": [
-              "okay",
-              "all right",
-              "have it your way"
+              "All right",
+              "Whatever",
+              "Okay, okay"
             ],
             "antonyms": [
-              "no way",
-              "absolutely not"
+              "No way",
+              "Forget it"
             ],
             "examples": [
-              "Fine. I’ll turn it off.",
-              "Fine, take the window seat."
+              "\"Can we leave now?\" \"Fine, let's go.\"",
+              "Fine, you win — I'll do the dishes."
             ],
-            "historicalEvolution": "From Latin finis, “end” — fine things were finished, complete, perfected; the grudging-concession use is the word worn down by centuries of arguments."
+            "historicalEvolution": "From Old French fin \"perfected, excellent\"; the reply \"Fine\" as reluctant acceptance is modern colloquial usage."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/faɪn/",
-          "fastIpa": "/faɪn/",
+          "slowIpa": "/ˈfaɪn/",
+          "fastIpa": "/ˈfaɪn/",
           "carefulSpeakerGuide": "FINE",
           "fastSpeechFeatures": [
-            "One syllable, flat and clipped — the period is audible."
+            "\"Fine\": often drawn out with a flat or falling pitch to sound grudging."
           ],
-          "intonationAndChunking": "FINE ↘ — a short, hard fall: the white flag in one syllable.",
-          "keyDifference": "Careful and fluent delivery are identical; concessions this small cannot be reduced further."
+          "intonationAndChunking": "FINE ↘ — a low, flat fall signals reluctance.",
+          "keyDifference": "A bright rising \"Fine?\" checks agreement; the clipped low fall here sounds sulky."
         },
-        "naturalSpeechIpa": "/faɪn/",
         "grammar": {
-          "structure": "A verbless one-word utterance functioning as a complete speech act (acceptance). The clause it stands for — “Fine, I’ll turn it off” — arrives in the next beat.",
+          "structure": "One-word reply (Fine), standing for \"Fine, I'll do it.\"",
           "points": [
             {
-              "label": "One-word speech act",
-              "excerpt": "Fine",
-              "explanation": "Some utterances are complete without grammar because the situation supplies the proposition. “Fine” performs acceptance the way “Thanks” performs gratitude — the act, not a description of it."
+              "label": "Ellipsis",
+              "excerpt": "Fine.",
+              "explanation": "The adjective alone stands for a full concession (\"That's fine\" / \"Fine, I'll do it\")."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, daytime subway interior light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a man stares at his blackened phone screen showing a power icon, shoulders dropping in defeat on a subway bench."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a man on a subway seat sighing and slumping, looking down at his phone with a resentful expression, finger moving toward the screen, cool fluorescent light; phone screen blurred; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈfaɪn/"
       }
     },
     {
       "id": "14",
       "text": "I will turn it off.",
       "speaker": "外放男",
-      "ipa": "/aɪl tɜrn ɪɾ ɔf/",
+      "ipa": "/aɪ wɪl ˈtɝnɪɾ ˈɔf/",
       "image": "rednote/betty-ep68/14.webp",
       "sourcePanels": [
         20
       ],
       "focus": "turn it off",
       "analysis": {
-        "translation": "我把它关掉。",
+        "translation": "我关掉就是了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the capitulation in full form: “I will turn it off,” with “will” uncontracted in the caption — a promise made under pressure, where the full form sounds like a commitment extracted rather than a casual plan. “Turn off” is the correct phrasal verb for stopping a device or its sound.",
+          "status": "not_american",
+          "explanation": "No — grammatical, but the full \"I will\" sounds like a firm promise or determination, which clashes with grudgingly giving in; Americans would say \"Fine, I'll turn it off.\"",
           "evidence": [
-            "“Turn off” is the standard phrasal verb for switching a device off.",
-            "Uncontracted “I will” in concessions reads as a formal undertaking (“I will comply”)."
+            "\"I will\" uncontracted signals emphasis or resolve; a reluctant concession normally uses \"I'll.\"",
+            "\"turn it off\" is the right phrasal verb for stopping a device or its sound.",
+            "Natural American version: \"Okay, okay, I'll turn it off.\""
           ]
         },
         "terms": [
           {
             "term": "turn off",
-            "chinese": "关掉（设备、声音）",
-            "ipa": "/tɜrn ɔf/",
-            "originalMeaning": "To stop a device, a supply, or a sound. The counterpart of “turn down” from the first line: down reduces, off ends. The argument began with a request for “down” and ends with a surrender of “off.”",
+            "chinese": "关掉",
+            "ipa": "/ˈtɝn ˈɔf/",
+            "originalMeaning": "To stop a machine, light, or sound by using a switch or button; here, he shuts off the video completely.",
             "synonyms": [
+              "shut off",
               "switch off",
-              "shut off"
+              "kill"
             ],
             "antonyms": [
               "turn on",
-              "turn up"
+              "switch on"
             ],
             "examples": [
-              "Please turn off your phone during the movie.",
-              "He turned off the video and put the phone away."
+              "Don't forget to turn off the lights when you leave.",
+              "Please turn your phones off before the movie starts."
             ],
-            "historicalEvolution": "From the physical turning of taps and switches; the electrical sense fixed itself in the early 20th century."
+            "historicalEvolution": "\"turn\" + \"off\" first referred to turning a tap or valve to stop a flow (19th century), later applied to electrical devices."
+          },
+          {
+            "term": "I'll",
+            "chinese": "我会；我这就",
+            "ipa": "/aɪl/",
+            "originalMeaning": "The contraction of \"I will,\" the normal spoken form for a decision made on the spot; the natural choice for this concession.",
+            "synonyms": [
+              "I'm going to"
+            ],
+            "antonyms": [
+              "I won't"
+            ],
+            "examples": [
+              "I'll grab the check this time.",
+              "Hold on, I'll get the door."
+            ],
+            "historicalEvolution": "Contracted forms of \"will\" appear in written English from the late 16th century; in speech they are the default unless stressed."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ wɪl tɜrn ɪt ɔf/",
-          "fastIpa": "/aɪl tɜrn ɪɾ ɔf/",
-          "carefulSpeakerGuide": "I WILL / TURN it OFF",
+          "slowIpa": "/aɪ ˈwɪl ˈtɝn ɪt ˈɔf/",
+          "fastIpa": "/aɪ wɪl ˈtɝnɪɾ ˈɔf/",
+          "carefulSpeakerGuide": "i WILL TURN it OFF",
           "fastSpeechFeatures": [
-            "In fluent speech “it off” links with a flap: /ɪɾ ɔf/ — but a reluctant promise often keeps “I will” expanded, as the caption shows."
+            "\"it off\": the /t/ flaps between vowels, \"turn-i-doff\" /ˈtɝnɪɾ ˈɔf/.",
+            "\"turn it\": /n/ links into \"it.\"",
+            "\"I will\": kept full here, which is what makes it sound stiff; natural speech has /aɪl/."
           ],
-          "intonationAndChunking": "I will TURN it OFF ↘ — the fall lands on “off,” the total stop he resisted from the start.",
-          "keyDifference": "Careful delivery (and his) keeps “I will” full for the promise; casual fluent delivery would contract to “I’ll” — the difference between a plan and a pledge."
+          "intonationAndChunking": "I will turn it OFF ↘ — falling, focus on \"off\"; stressing \"will\" would sound like a vow.",
+          "keyDifference": "Carefully \"it off\" keeps a clear /t/; fluently it flaps, and a natural speaker would also contract \"I will\" to \"I'll.\""
         },
-        "naturalSpeechIpa": "/aɪl tɜrn ɪɾ ɔf/",
         "grammar": {
-          "structure": "A declarative clause: subject (I) + modal (will) + phrasal verb (turn … off) split by the pronoun object (it).",
+          "structure": "Main clause: subject (I) + modal (will) + separable phrasal verb with pronoun object (turn it off).",
           "points": [
             {
-              "label": "Turn off vs turn down",
+              "label": "Will for a spontaneous decision",
+              "excerpt": "I will turn it off",
+              "explanation": "\"will\" expresses a decision made at the moment of speaking; in speech it is contracted to \"I'll\" unless the speaker stresses it."
+            },
+            {
+              "label": "Separable phrasal verb with pronoun",
               "excerpt": "turn it off",
-              "explanation": "The episode’s two phrasal verbs form a scale: “turn down” lowers a level, “turn off” ends the thing entirely. Requests usually ask for “down”; surrenders deliver “off.”"
+              "explanation": "A pronoun object must go between verb and particle: \"turn it off,\" never \"turn off it.\""
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, daytime subway interior light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: two phones in a subway car with their screens gone dark, the man putting his phone away in defeat."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot in a subway car, a sulky man pressing his phone's button to stop the video while a young woman lowers the phone she was filming with, surrounding passengers relieved, cool fluorescent light; screens blurred; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ wɪl ˈtɝnɪɾ ˈɔf/"
       }
     },
     {
       "id": "15",
       "text": "That was not so hard.",
       "speaker": "Betty",
-      "ipa": "/ðæt wəz nɑt soʊ hɑrd/",
+      "ipa": "/ðæt wəz ˈnɑt soʊ ˈhɑrd/",
       "image": "rednote/betty-ep68/15.webp",
       "sourcePanels": [
         22
       ],
       "focus": "not so hard",
       "analysis": {
-        "translation": "看，也没那么难嘛。",
+        "translation": "你看，这不也没多难嘛。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the victor’s closing line, and a standard American one: “That wasn’t so hard” is said (often with a smile) after someone finally does the thing they resisted. The caption writes the full “was not” — and the uncontracted form gives the line its dry, savoring pace.",
+          "status": "not_american",
+          "explanation": "No — the stock phrase is contracted: Americans say \"See? That wasn't so hard.\" The full \"was not\" sounds stilted and textbook-like in this casual jab.",
           "evidence": [
-            "“That wasn’t so hard” is a stock closing line after reluctant compliance.",
-            "The past tense files the whole argument as finished business."
+            "\"That wasn't so hard\" is a fixed, slightly sarcastic remark after someone finally does something easy.",
+            "Uncontracted \"was not\" is for emphasis or formal writing; here it removes the casual sting.",
+            "\"so\" meaning \"very\" in negatives is natural; \"that hard\" is an equally common alternative (\"That wasn't that hard\")."
           ]
         },
         "terms": [
           {
-            "term": "not so hard",
-            "chinese": "没那么难",
-            "ipa": "/nɑt soʊ hɑrd/",
-            "originalMeaning": "Not as difficult as the resistance suggested. The understatement is the taunt: the task (pressing one button) was always trivial, so the fight was the only hard part.",
+            "term": "That wasn't so hard",
+            "chinese": "这不也没那么难嘛",
+            "ipa": "/ˈðæt ˈwʌzənt soʊ ˈhɑrd/",
+            "originalMeaning": "A set remark, often teasing or sarcastic, made after someone does something they resisted, implying they made a fuss over nothing; the natural form of this line.",
             "synonyms": [
-              "not that hard",
-              "easy enough"
+              "See, easy",
+              "That wasn't so bad",
+              "There you go"
             ],
             "antonyms": [
-              "impossible",
-              "too much to ask"
+              "That was tough"
             ],
             "examples": [
-              "See? That was not so hard.",
-              "Registering online was not so hard after all."
+              "You apologized to her — see, that wasn't so hard.",
+              "The shot's over already? That wasn't so hard."
             ],
-            "historicalEvolution": "“So” as a degree word (“to such an extent”) is Old English swa; the dry understatement pattern is a modern conversational staple."
+            "historicalEvolution": "An ordinary combination that became a fixed conversational formula; uncertain date of origin."
+          },
+          {
+            "term": "not so",
+            "chinese": "没那么",
+            "ipa": "/ˈnɑt soʊ/",
+            "originalMeaning": "Not very, not to the degree expected; with \"so\" as an intensifier in negative statements. Here, the task wasn't as hard as he acted.",
+            "synonyms": [
+              "not that",
+              "not very"
+            ],
+            "antonyms": [
+              "really",
+              "extremely"
+            ],
+            "examples": [
+              "The exam was not so bad after all.",
+              "It's not so cold today — you won't need a heavy coat."
+            ],
+            "historicalEvolution": "\"so\" (Old English swa) as a degree word in negative statements is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðæt wʌz nɑt soʊ hɑrd/",
-          "fastIpa": "/ðæt wəz nɑt soʊ hɑrd/",
-          "carefulSpeakerGuide": "THAT was / NOT so HARD",
+          "slowIpa": "/ˈðæt wʌz ˈnɑt soʊ ˈhɑrd/",
+          "fastIpa": "/ðæt wəz ˈnɑt soʊ ˈhɑrd/",
+          "carefulSpeakerGuide": "THAT was NOT so HARD",
           "fastSpeechFeatures": [
-            "Delivered slowly, with the hand back on the pole — the calm after the argument is the punctuation."
+            "\"That was\": the /t/ of \"that\" is unreleased before /w/, and \"was\" weakens to /wəz/.",
+            "\"not so\": the /t/ is unreleased before /s/.",
+            "\"hard\": rhotic /ɑr/, final /d/ lightly released."
           ],
-          "intonationAndChunking": "THAT was NOT so HARD ↘ — a satisfied, unhurried fall; the focus is the understatement “not so hard.”",
-          "keyDifference": "Careful delivery keeps “was not” expanded, matching the caption; fluent delivery would normally contract to “wasn’t” — the expansion is a deliberate savoring."
+          "intonationAndChunking": "That was NOT so HARD ↘ — focus on \"not\" and \"hard,\" a smug falling finish.",
+          "keyDifference": "Careful speech gives \"was\" and \"not\" full value, which is why the line sounds stilted; natural speech compresses to \"that WASN'T so HARD.\""
         },
-        "naturalSpeechIpa": "/ðæt wəz nɑt soʊ hɑrd/",
         "grammar": {
-          "structure": "A declarative clause in the simple past: subject (That) + was + not + degree phrase (so hard), evaluating the just-completed episode.",
+          "structure": "Main clause: demonstrative subject (That) + past copula (was) + negation (not) + degree adverb (so) + adjective (hard).",
           "points": [
             {
-              "label": "Not so + adjective",
+              "label": "Past tense referring to a just-finished action",
+              "excerpt": "That was not",
+              "explanation": "\"That\" points back to the action he just did (turning it off); simple past treats it as completed."
+            },
+            {
+              "label": "Degree adverb in a negative",
               "excerpt": "not so hard",
-              "explanation": "“Not so hard” denies the degree, not the difficulty itself: it grants the task took something, just far less than claimed. Compare the blunter “not hard at all,” which denies it completely."
+              "explanation": "\"so\" means \"very\" or \"that\" here; \"not so hard\" means \"easier than you made it seem.\""
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, daytime subway interior light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a hand rests calmly back on a subway pole in a now-quiet car, the argument over, peace restored."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot in a quiet subway car, a young woman lowering her phone with a satisfied half-smile, the man beside her sitting silently with his phone face-down, other passengers relaxed, cool fluorescent light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðæt wəz ˈnɑt soʊ ˈhɑrd/"
       }
     }
   ]

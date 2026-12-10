@@ -13,139 +13,163 @@
       "id": "01",
       "text": "Wait, what?",
       "speaker": "主角",
-      "ipa": "/ˈweɪt ˈwʌt/",
+      "ipa": "/weɪʔ ˈwʌt/",
       "image": "rednote/betty-ep35/01.webp",
       "sourcePanels": [
         2
       ],
       "focus": "Wait, what",
       "analysis": {
-        "translation": "等等，什么？",
+        "translation": "等等，啥？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the American double-take in two words. The water stops mid-rinse and the brain files its first report: a brake (“wait”) and a blank (“what?”) — the full processing of disbelief in under a second.",
+          "status": "shared",
+          "explanation": "Yes — \"Wait, what?\" is the standard casual reaction of surprised disbelief in American English, also common in other varieties.",
           "evidence": [
-            "“Wait, what?” is a fixed two-beat formula in American speech, distinct from a genuine information question.",
-            "It is said to the room, the faucet, and the universe simultaneously."
+            "\"Wait\" halts the moment; \"what?\" expresses that something makes no sense.",
+            "The combination is a set phrase in casual speech, very frequent among younger Americans."
           ]
         },
         "terms": [
           {
             "term": "wait, what?",
-            "chinese": "等等，什么？（当机两连）",
-            "ipa": "/weɪt wʌt/",
-            "originalMeaning": "The sound of a brain rebooting: stop everything, then a request for reality to repeat itself. Under the shower of stopped water, it is the only reasonable first sentence.",
+            "chinese": "等等，啥？",
+            "ipa": "/ˈweɪt ˈwʌt/",
+            "originalMeaning": "A casual exclamation of surprise or confusion when something unexpected happens or is said; here the water has suddenly stopped.",
             "synonyms": [
-              "hold on, what",
-              "wait, seriously"
+              "hold on, what?",
+              "huh?",
+              "excuse me?"
             ],
-            "antonyms": [
-              "of course",
-              "as expected"
-            ],
+            "antonyms": [],
             "examples": [
-              "The water cut out mid-rinse — “Wait, what?”",
-              "He read the notice twice: “Wait, what?”"
+              "Wait, what? The concert got canceled?",
+              "Wait, what? You've been here since Tuesday?"
             ],
-            "historicalEvolution": "The formula crystallized in American conversation in the late 20th century as reaction shots became a cultural grammar; “what” alone asks for information, but preceded by “wait” it asks for a refund on reality."
+            "historicalEvolution": "A combination of the attention marker \"wait\" and \"what?\"; it became a recognizable set phrase in casual and online English in the 2000s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈweɪt ˈwʌt/",
-          "fastIpa": "/ˈweɪt ˈwʌt/",
+          "slowIpa": "/ˈweɪt | ˈwʌt/",
+          "fastIpa": "/weɪʔ ˈwʌt/",
           "carefulSpeakerGuide": "WAIT / WHAT",
           "fastSpeechFeatures": [
-            "Two clipped beats with a micro-pause — the pause is the processing time."
+            "\"Wait\": the t becomes a glottal stop before \"what\", [weɪʔ].",
+            "\"what\": a rising pitch and a released or glottal t at the end."
           ],
-          "intonationAndChunking": "WAIT ↗ / WHAT ↗ — both rise; nothing in the situation has resolved enough to fall yet.",
-          "keyDifference": "Careful and fluent are identical except tempo — confusion at this speed has no weak forms."
+          "intonationAndChunking": "WAIT → / WHAT ↗ — two short groups; the focus is on \"what\", with a sharp rise of disbelief.",
+          "keyDifference": "Carefully, there is a pause and two clear t's; fluently, the words run together with a glottal catch after \"wait\" and a steep rise on \"what\"."
         },
-        "naturalSpeechIpa": "/ˈweɪt ˈwʌt/",
         "grammar": {
-          "structure": "Two-part utterance: imperative brake (Wait) + interrogative fragment (what). The question's full form — “what just happened?” — is elided because the stopped water is asking it with her.",
+          "structure": "Discourse marker \"Wait\" + one-word question \"what?\".",
           "points": [
             {
-              "label": "Double-take formula",
-              "excerpt": "Wait, what",
-              "explanation": "The pairing is a unit: “wait” halts the previous script (washing hair), “what” opens the new one (something is wrong). Either word alone would do half the job."
+              "label": "Elliptical question",
+              "excerpt": "what?",
+              "explanation": "\"What?\" stands for a whole question such as \"What just happened?\". The single word is enough because the situation supplies the rest."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph from a first-person view of foam-covered hair being rinsed in a sink, the water having just stopped, drips only, bathroom light, close shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman bent over a bathroom sink with shampoo lather in her hair, frozen and staring at the dry faucet in confusion, one hand still raised to her head; bright bathroom with white tiles, soft daylight from a frosted window, medium shot from the side. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/weɪʔ ˈwʌt/"
       }
     },
     {
       "id": "02",
       "text": "Oh no, no, you've got to be kidding me.",
       "speaker": "主角",
-      "ipa": "/oʊ ˈnoʊ ˈnoʊ jəv ˈɡɑɾə bi ˈkɪɾɪŋ mi/",
+      "ipa": "/oʊ ˈnoʊ ˈnoʊ | jəv ˈɡɑɾə bi ˈkɪɾɪŋ mi/",
       "image": "rednote/betty-ep35/02.webp",
       "sourcePanels": [
         3
       ],
       "focus": "got to be kidding me",
       "analysis": {
-        "translation": "哦不不不，你在跟我开玩笑吧。",
+        "translation": "哦不不不，你逗我呢吧。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the full incredulity stack: doubled “oh no” for the disaster, then the canonical “you've got to be kidding me” for the injustice. Addressed to a faucet, the formula keeps its full social force.",
+          "status": "shared",
+          "explanation": "Yes — \"You've got to be kidding me\" is a very natural exclamation of exasperated disbelief in American English, and it is also common in British English; Americans often say it as \"You gotta be kidding me.\"",
           "evidence": [
-            "“You've got to be kidding me” is the stock American disbelief line (see also the Friday-meeting episode — it is this creator's signature protest).",
-            "The doubled “no” before it is pure spoken escalation — grammar by volume."
+            "\"You've got to be kidding me\" uses \"have got to\" to express near-certain disbelief, not obligation.",
+            "\"Kidding\" (joking) is especially frequent in American speech, but the phrase is shared.",
+            "Repeated \"no, no\" before it is a natural way to resist bad news."
           ]
         },
         "terms": [
           {
             "term": "you've got to be kidding me",
-            "chinese": "你一定是在开玩笑吧",
-            "ipa": "/juv ɡɑt tə bi ˈkɪdɪŋ mi/",
-            "originalMeaning": "The complete disbelief formula: the situation must be a joke, because the alternative — a water shutoff mid-hair-wash, announced by nobody — is unacceptable. Foam on her head, she delivers it to the plumbing.",
+            "chinese": "你逗我呢吧；开什么玩笑",
+            "ipa": "/juv ˈɡɑt tə bi ˈkɪdɪŋ mi/",
+            "originalMeaning": "An exclamation of disbelief and annoyance at something bad or absurd; literally, \"you must be joking with me.\" Here she says it to the faucet that just stopped.",
             "synonyms": [
-              "you can't be serious",
-              "are you kidding me",
-              "no way"
+              "you're kidding",
+              "are you serious?",
+              "unbelievable"
             ],
             "antonyms": [
-              "that makes sense",
-              "fair enough"
+              "of course",
+              "makes sense"
             ],
             "examples": [
-              "Foam everywhere, no water: “Oh no, no, you've got to be kidding me.”",
-              "The email said the flight was moved to 5 a.m. — you've got to be kidding me."
+              "A two-hour delay? You've got to be kidding me.",
+              "You've got to be kidding me, they raised the rent again?"
             ],
-            "historicalEvolution": "Kid in the “tease” sense is 19th-century American slang; the full formula became a stock line of 20th-century American speech, the official protest of the inconvenienced."
+            "historicalEvolution": "\"Kid\" meaning to tease or fool someone appears in the nineteenth century; \"you've got to be kidding (me)\" became a common exclamation in twentieth-century American English."
+          },
+          {
+            "term": "oh no, no",
+            "chinese": "哦不，不",
+            "ipa": "/oʊ ˈnoʊ ˈnoʊ/",
+            "originalMeaning": "Repeated \"no\" as an interjection of refusal to accept what is happening; here she resists the fact that the water stopped.",
+            "synonyms": [
+              "no, no, no",
+              "please no"
+            ],
+            "antonyms": [
+              "yes!"
+            ],
+            "examples": [
+              "Oh no, no, don't close the door, I'm coming!",
+              "Oh no, no, the battery can't be dead already."
+            ],
+            "historicalEvolution": "Repetition of \"no\" for emphasis is a long-standing feature of spoken English; no specific origin is recorded."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊ ˈnoʊ ˈnoʊ juv ˈɡɑt tə bi ˈkɪdɪŋ mi/",
-          "fastIpa": "/oʊ ˈnoʊ ˈnoʊ jəv ˈɡɑɾə bi ˈkɪɾɪŋ mi/",
-          "carefulSpeakerGuide": "OH NO, NO / you've GOT to be KIDding me",
+          "slowIpa": "/ˈoʊ ˈnoʊ | ˈnoʊ | juv ˈɡɑt tu ˈbi ˈkɪdɪŋ mi/",
+          "fastIpa": "/oʊ ˈnoʊ ˈnoʊ | jəv ˈɡɑɾə bi ˈkɪɾɪŋ mi/",
+          "carefulSpeakerGuide": "oh NO / NO / you've GOT to be KID-ding me",
           "fastSpeechFeatures": [
-            "“got to” fuses into /ɡɑɾə/ — gotta — in the fluent protest.",
-            "“kidding” flaps: /ˈkɪɾɪŋ/; “you've” weakens to /jəv/."
+            "\"got to\": merges into \"gotta\" with a flapped t, [ˈɡɑɾə].",
+            "\"kidding\": the d between vowels flaps, [ˈkɪɾɪŋ].",
+            "\"you've\": weakens to [jəv]; the v is often nearly inaudible before \"got\"."
           ],
-          "intonationAndChunking": "OH NO NO ↗ / you've GOT to be KIDding me ↘ — the protest rises on the doubled no, then files its formal complaint on the fall.",
-          "keyDifference": "Careful delivery gives the formula its full six-word dignity; fluent delivery compresses it into the single burst Americans actually say, gotta and all."
+          "intonationAndChunking": "oh NO ↘ / NO ↘ / you've got to be KIDding me ↘ — three groups; the main focus is on \"kidding\".",
+          "keyDifference": "Carefully, \"got to\" has two t's and \"kidding\" a clear d; fluently, it is \"you gotta be kiddin' me\" with flaps throughout."
         },
-        "naturalSpeechIpa": "/oʊ ˈnoʊ ˈnoʊ jəv ˈɡɑɾə bi ˈkɪɾɪŋ mi/",
         "grammar": {
-          "structure": "Exclamatory complex: interjection sequence (Oh no, no) + clause with semi-modal have got to (you've got to) + progressive complement (be kidding me).",
+          "structure": "Interjections \"Oh no, no\" + main clause: subject \"you\" + modal \"'ve got to\" + progressive infinitive \"be kidding\" + object \"me\".",
           "points": [
             {
-              "label": "Have got to of logical necessity",
-              "excerpt": "you've got to be kidding",
-              "explanation": "The necessity is inferential: reality must be joking, because the evidence (a shutoff, mid-wash) cannot be serious. That logical “must” is what the formula borrows its certainty from."
+              "label": "\"Have got to\" for logical certainty",
+              "excerpt": "you've got to be kidding me",
+              "explanation": "\"Have got to\" here means \"must surely\", a deduction, not an obligation. With progressive \"be kidding\", it says \"you must be joking right now\", which expresses disbelief."
+            },
+            {
+              "label": "Repetition for emphasis",
+              "excerpt": "Oh no, no,",
+              "explanation": "Repeating \"no\" intensifies the refusal to accept what is happening; each repetition adds urgency."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph from a first-person view of a hand twisting a faucet handle back and forth in disbelief, foam-covered hair above the sink, bathroom light, close shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman with shampoo-covered hair leaning over a bathroom sink, twisting the faucet handle back and forth with an exasperated, disbelieving face as nothing comes out; white-tiled bathroom, soft daylight, medium close-up from slightly in front. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊ ˈnoʊ ˈnoʊ | jəv ˈɡɑɾə bi ˈkɪɾɪŋ mi/"
       }
     },
     {
       "id": "03",
       "text": "The water just cut out right in the middle of my hair wash.",
       "speaker": "主角",
-      "ipa": "/ðə ˈwɔɾər ˈdʒʌs ˈkʌt ˈaʊt ˈraɪt ɪn ðə ˈmɪdəl əv maɪ ˈhɛr ˈwɑʃ/",
+      "ipa": "/ðə ˈwɔɾɚ dʒəs kʌˈɾaʊʔ | raɪɾ ɪn ðə ˈmɪɾl̩ əv mə ˈhɛr wɑʃ/",
       "image": "rednote/betty-ep35/03.webp",
       "sourcePanels": [
         4,
@@ -154,91 +178,119 @@
       ],
       "focus": "cut out",
       "analysis": {
-        "translation": "水偏偏在我洗头洗到一半的时候停了。",
+        "translation": "洗头洗到一半，水突然停了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a natural disaster report. “Cut out” is the everyday American phrasal verb for a utility or signal stopping dead, and “right in the middle of…” is the standard frame for worst-moment timing. The video spreads the sentence across three caption states (the tail word “wash” lands in the next caption block); it is one sentence and is assembled whole here.",
+          "status": "not_american",
+          "explanation": "No — \"cut out\" is used for engines, sound, signals and power, and less naturally for running water, and \"my hair wash\" is not an everyday American noun phrase; an American would say \"The water just shut off right in the middle of washing my hair.\"",
           "evidence": [
-            "Engines, calls, Wi-Fi, and water all “cut out” in American English — the verb marks sudden, total stoppage.",
-            "“Right” before “in the middle of” sharpens the timing complaint: not near the middle — in it."
+            "For tap water stopping, Americans usually say \"shut off\", \"went off\" or \"stopped\"; \"cut out\" is typical for audio, phone calls and engines.",
+            "\"Hair wash\" as a count noun sounds like salon or product language; \"washing my hair\" is the natural phrasing.",
+            "\"Right in the middle of\" is natural and idiomatic.",
+            "Natural version: \"The water just shut off right in the middle of washing my hair.\""
           ]
         },
         "terms": [
           {
             "term": "cut out",
-            "chinese": "（水/电/信号）突然中断",
-            "ipa": "/kʌt aʊt/",
-            "originalMeaning": "To stop suddenly and completely, of engines, utilities, and connections. Water under pressure one second, silence the next — the phrase carries the abruptness in its short vowels.",
+            "chinese": "突然中断；突然停止",
+            "ipa": "/ˌkʌt ˈaʊt/",
+            "originalMeaning": "Of a machine, sound or signal, to stop working suddenly (\"the engine cut out\", \"you're cutting out\"); here it is applied to the water supply, where \"shut off\" is more usual.",
             "synonyms": [
+              "shut off",
+              "go out",
               "die",
-              "stop dead",
-              "go out (of power/water)"
+              "stop"
             ],
             "antonyms": [
-              "keep running",
-              "come back on"
+              "come back on",
+              "kick in"
             ],
             "examples": [
-              "The water just cut out right in the middle of my hair wash.",
-              "The call cut out right as she said the address."
+              "Sorry, you're cutting out, can you repeat that?",
+              "The engine cut out halfway up the hill."
             ],
-            "historicalEvolution": "Cut out grew from the literal sense of cutting something away; the mechanical sense (an engine cutting out) is attested from the early automobile era and now covers any service that stops without warning."
+            "historicalEvolution": "The intransitive sense \"stop operating\" developed in the early twentieth century with engines and electrical equipment."
           },
           {
             "term": "right in the middle of",
-            "chinese": "偏偏在……正中间",
-            "ipa": "/raɪt ɪn ðə ˈmɪdəl ʌv/",
-            "originalMeaning": "At the exact midpoint of an activity — the moment of maximum commitment and minimum escape. The “right” is an exactness intensifier: the timing is not approximately cruel, it is surgically cruel.",
+            "chinese": "正……到一半；正在……的时候",
+            "ipa": "/ˈraɪt ɪn ðə ˈmɪdəl əv/",
+            "originalMeaning": "Exactly during an activity, so it is interrupted halfway; \"right\" intensifies the timing. Here she was halfway through washing her hair.",
             "synonyms": [
-              "in the middle of",
-              "mid- (mid-wash, mid-sentence)"
+              "halfway through",
+              "smack in the middle of",
+              "midway through"
             ],
             "antonyms": [
-              "at the start",
-              "after I finished"
+              "at the very end of",
+              "before starting"
             ],
             "examples": [
-              "The power died right in the middle of the presentation.",
-              "He sneezed right in the middle of the vows."
+              "My phone rang right in the middle of the presentation.",
+              "The power went out right in the middle of the game."
             ],
-            "historicalEvolution": "Middle descends from Old English middel; the “right in the middle of” frame — with its built-in grievance about timing — is a staple of modern narrative English."
+            "historicalEvolution": "\"In the middle of\" has been used for time as well as place since Middle English; \"right\" as an intensifier meaning \"exactly\" is old and common in American speech."
+          },
+          {
+            "term": "hair wash",
+            "chinese": "洗头",
+            "ipa": "/ˈhɛr ˌwɑʃ/",
+            "originalMeaning": "A noun for the act of washing hair; it appears mostly in salon, product or care contexts, while everyday speech says \"washing my hair\". Here it names the activity she was in the middle of.",
+            "synonyms": [
+              "washing my hair",
+              "shampoo"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The salon includes a hair wash with every cut.",
+              "I was washing my hair when the doorbell rang."
+            ],
+            "historicalEvolution": "A compound of \"hair\" + the noun \"wash\"; it has long been used in care and product language but never became the usual everyday phrase."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðə ˈwɔtər ˈdʒʌst ˈkʌt ˈaʊt ˈraɪt ɪn ðə ˈmɪdəl ʌv maɪ ˈhɛr ˈwɑʃ/",
-          "fastIpa": "/ðə ˈwɔɾər ˈdʒʌs ˈkʌt ˈaʊt ˈraɪt ɪn ðə ˈmɪdəl əv maɪ ˈhɛr ˈwɑʃ/",
-          "carefulSpeakerGuide": "The WAter just CUT OUT / RIGHT in the MIDdle of my HAIR WASH",
+          "slowIpa": "/ðə ˈwɔtər ˈdʒʌst ˈkʌt ˈaʊt | ˈraɪt ɪn ðə ˈmɪdəl əv maɪ ˈhɛr ˌwɑʃ/",
+          "fastIpa": "/ðə ˈwɔɾɚ dʒəs kʌˈɾaʊʔ | raɪɾ ɪn ðə ˈmɪɾl̩ əv mə ˈhɛr wɑʃ/",
+          "carefulSpeakerGuide": "the WA-ter just CUT OUT / RIGHT in the MID-dle of my HAIR wash",
           "fastSpeechFeatures": [
-            "“water” flaps in the fluent run: /wɔɾər/; “just” clips to /dʒʌs/.",
-            "The phrase “hair wash” lands as the final stress group — the activity she is trapped inside."
+            "\"water\": the t between vowels flaps, [ˈwɔɾɚ].",
+            "\"cut out\": the t flaps across the word boundary, [kʌˈɾaʊt], and \"out\" ends in a glottal stop before \"right\".",
+            "\"right in\": the t flaps before the vowel, [raɪɾɪn].",
+            "\"middle of\": the d flaps and the l is syllabic, [ˈmɪɾl̩], while \"of\" weakens to [əv].",
+            "\"just\": the t drops before \"cut\", [dʒəs]."
           ],
-          "intonationAndChunking": "The WAter just CUT OUT ↘ / RIGHT in the MIDdle of my HAIR WASH ↘ — the event first, then the timing indictment.",
-          "keyDifference": "Careful delivery reports it like a utility complaint; fluent delivery rushes the setup so RIGHT IN THE MIDDLE does the prosecuting."
+          "intonationAndChunking": "the WAter just cut OUT ↘ / right in the MIDdle of my HAIR wash ↘ — two groups; focus on \"out\", then on \"hair\" (compound stress on the first element).",
+          "keyDifference": "Careful speech releases every t and d; fluent speech flaps four of them (\"wadder\", \"cuh-dout\", \"righ-din\", \"middle\") and reduces \"just\", \"of\" and \"my\"."
         },
-        "naturalSpeechIpa": "/ðə ˈwɔɾər ˈdʒʌs ˈkʌt ˈaʊt ˈraɪt ɪn ðə ˈmɪdəl əv maɪ ˈhɛr ˈwɑʃ/",
         "grammar": {
-          "structure": "Simple past clause: subject (the water) + minimizer (just) + phrasal verb (cut out) + timing phrase (right in the middle of my hair wash). The sentence is assembled from three caption states, the last contributing its first word (“wash”).",
+          "structure": "Main clause: subject \"The water\" + adverb \"just\" + intransitive phrasal verb \"cut out\" + time adverbial \"right in the middle of my hair wash\".",
           "points": [
             {
-              "label": "Cut out for utility failure",
+              "label": "Past simple with \"just\"",
               "excerpt": "just cut out",
-              "explanation": "“Just” here is recency — a moment ago — not minimization. The phrasal verb needs no object: utilities cut out on their own, which is the user's whole complaint."
+              "explanation": "\"Just\" with the past simple means \"a moment ago\" and also suggests suddenness. American English uses the past simple here where British English often prefers the present perfect (\"has just cut out\")."
             },
             {
-              "label": "Timing phrase as the grievance",
+              "label": "Intransitive phrasal verb",
+              "excerpt": "cut out",
+              "explanation": "\"Cut out\" here takes no object and means \"stop working\". Transitive \"cut out\" (\"cut out sugar\") means something different: remove or stop doing."
+            },
+            {
+              "label": "Prepositional phrase of time",
               "excerpt": "right in the middle of my hair wash",
-              "explanation": "The prepositional phrase does the emotional work: the same shutoff an hour earlier or later would be a non-event. English parks such timing phrases at the end, where complaints belong."
+              "explanation": "\"In the middle of\" + noun phrase marks an interrupted activity; it needs a noun, so the speaker uses \"my hair wash\" where natural speech prefers the gerund phrase \"washing my hair\"."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a shower area gone dry, a person with foam-covered hair looking up at a silent showerhead, bathroom light, medium shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman standing in a shower with her hair full of shampoo foam, looking up in dismay at a dry showerhead, suds sliding down her forehead; white-tiled bathroom, soft daylight through frosted glass, medium shot framed from the shoulders up for modesty. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈwɔɾɚ dʒəs kʌˈɾaʊʔ | raɪɾ ɪn ðə ˈmɪɾl̩ əv mə ˈhɛr wɑʃ/"
       }
     },
     {
       "id": "04",
       "text": "Hello? Oh, any water?",
       "speaker": "主角",
-      "ipa": "/həˈloʊ oʊ ˈɛni ˈwɔɾər/",
+      "ipa": "/həˈloʊ | oʊ ˈɛni ˈwɔɾɚ/",
       "image": "rednote/betty-ep35/04.webp",
       "sourcePanels": [
         6
@@ -247,258 +299,307 @@
       "analysis": {
         "translation": "喂？哦，有水吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural faucet-negotiation English. She calls “hello?” into the pipes like a phone line, then asks the only question that matters. The caption block merges this with the previous sentence's tail word (“wash”); the two utterances are separated here.",
+          "status": "shared",
+          "explanation": "Yes — calling \"Hello?\" to something that has stopped responding, then asking \"any water?\", is natural playful speech in American English and elsewhere.",
           "evidence": [
-            "“Hello?” with rising intonation is how Americans hail anything that might respond — rooms, phones, plumbing.",
-            "“Any water?” is the elliptical form of “is there any water?” — the existential frame is dropped under urgency."
+            "\"Hello?\" with rising pitch is commonly used to test whether anyone or anything is responding.",
+            "\"Any water?\" is a normal elliptical question for \"Is there any water?\""
           ]
         },
         "terms": [
           {
-            "term": "any water?",
-            "chinese": "有水吗？（省略式追问）",
-            "ipa": "/ˈɛni ˈwɔtər/",
-            "originalMeaning": "The whole water supply reduced to one question: is there any — a cup, a trickle, a drop. “Any” is the right quantifier for hoping against evidence: it accepts even the smallest amount.",
+            "term": "hello?",
+            "chinese": "喂？",
+            "ipa": "/həˈloʊ/",
+            "originalMeaning": "Said with rising pitch to check whether someone or something is there or responding; here she addresses the faucet as if it could answer.",
             "synonyms": [
-              "any at all",
-              "even a little water"
+              "anybody there?",
+              "hey?"
             ],
-            "antonyms": [
-              "plenty of water",
-              "full pressure"
-            ],
+            "antonyms": [],
             "examples": [
-              "She turned the handle both ways: “Hello? Oh, any water?”",
-              "The well coughed dust. Any water? None."
+              "Hello? Is this thing on?",
+              "Hello? Can anyone hear me in the back?"
             ],
-            "historicalEvolution": "Any descends from Old English ænig, “one-y”; its use in questions expecting little or nothing (“is there any…?”) is a cornerstone of English polarity grammar."
+            "historicalEvolution": "A variant of older \"hallo\" and \"hullo\", calls used to attract attention; \"hello\" became the standard greeting with the telephone in the late nineteenth century."
+          },
+          {
+            "term": "any water?",
+            "chinese": "有水吗？",
+            "ipa": "/ˈɛni ˈwɔtər/",
+            "originalMeaning": "A short question asking whether there is even a little of something, with \"any\" used in questions; here she checks if the tap will give any water at all.",
+            "synonyms": [
+              "is there any water?",
+              "anything?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Any coffee left in the pot?",
+              "Any luck finding a parking spot?"
+            ],
+            "historicalEvolution": "\"Any\" (Old English \"ǣnig\") has long been used in questions and negatives; dropping \"Is there\" is ordinary conversational ellipsis."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/həˈloʊ oʊ ˈɛni ˈwɔtər/",
-          "fastIpa": "/həˈloʊ oʊ ˈɛni ˈwɔɾər/",
-          "carefulSpeakerGuide": "helLO / OH / ANY WAter",
+          "slowIpa": "/həˈloʊ | ˈoʊ | ˈɛni ˈwɔtər/",
+          "fastIpa": "/həˈloʊ | oʊ ˈɛni ˈwɔɾɚ/",
+          "carefulSpeakerGuide": "hel-LO / OH / AN-y WA-ter",
           "fastSpeechFeatures": [
-            "“water” flaps in the fluent run: /wɔɾər/.",
-            "The hail “hello” keeps its rising question contour — she is genuinely calling into the system."
+            "\"Hello\": the first syllable reduces to [hə], and the pitch rises on [ˈloʊ].",
+            "\"water\": the t flaps and the ending is an r-colored vowel, [ˈwɔɾɚ]."
           ],
-          "intonationAndChunking": "helLO ↗ / OH ↘ / ANY WAter ↗ — hail, realization, plea: three contours in four words.",
-          "keyDifference": "Careful delivery would sound like a phone call to the water company; fluent delivery is faster and sadder — she knows the pipes are empty."
+          "intonationAndChunking": "helLO ↗ / OH → / any WAter ↗ — three groups, two of them rising questions; the focus is on \"water\".",
+          "keyDifference": "Carefully, \"water\" has a clear t; fluently it is \"wadder\", and \"oh\" is a quick, flat lead-in."
         },
-        "naturalSpeechIpa": "/həˈloʊ oʊ ˈɛni ˈwɔɾər/",
         "grammar": {
-          "structure": "Two fragments: hail (Hello?) + elliptical question (any water?), with the existential “is there” elided. The fragment's missing frame is the standard casualty of urgency.",
+          "structure": "Interjection \"Hello?\" + interjection \"Oh\" + elliptical question \"any water?\".",
           "points": [
             {
-              "label": "Elliptical any-question",
-              "excerpt": "any water",
-              "explanation": "Questions with “any” presuppose scarcity — “is there any water (left/at all)?” The bare fragment keeps the quantifier and the noun, the two words that carry the hope."
+              "label": "Ellipsis in a yes-no question",
+              "excerpt": "any water?",
+              "explanation": "\"Is there\" is left out, leaving just the determiner and noun. \"Any\" is used because this is a question about whether even a little exists; \"some water?\" would sound like an offer."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph from a first-person view of a person leaning toward a dry faucet, calling into it as if it were a telephone, foam still in her hair, bathroom light, close shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman with lathered hair and a towel around her shoulders leaning down to peer into a bathroom sink faucet, tapping it with one finger, quizzical expression; bright white bathroom, soft daylight, close-medium shot at sink level. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/həˈloʊ | oʊ ˈɛni ˈwɔɾɚ/"
       }
     },
     {
       "id": "05",
       "text": "Hmm, no, nothing. Cool, cool, cool, cool.",
       "speaker": "主角",
-      "ipa": "/hm ˈnoʊ ˈnʌθɪŋ ˈkul ˈkul ˈkul ˈkul/",
+      "ipa": "/hm̩ | noʊ ˈnʌθɪn | ˈkul kul kul kul/",
       "image": "rednote/betty-ep35/05.webp",
       "sourcePanels": [
         7
       ],
       "focus": "Cool, cool",
       "analysis": {
-        "translation": "嗯，没，没有，什么都没有。好，好，好，好。",
+        "translation": "嗯，没有，啥也没有。好，好，好得很。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — a muttered American meltdown in its natural form. The repeated “cool” is sarcastic self-soothing — the word people say precisely when nothing is cool — and the fourfold repetition is how the sarcasm is performed.",
+          "explanation": "Yes — sarcastic, rapid-fire \"Cool, cool, cool, cool\" to mean \"this is not fine\" is a characteristically American casual habit, popularized by TV comedy.",
           "evidence": [
-            "Repetition of “cool” (or “great,” “fine”) is a recognized American irony device: the count measures the distress.",
-            "“No, nothing” answers her own “any water?” — the negotiation with the faucet has concluded."
+            "\"Cool\" repeated quickly and flatly signals forced calm over frustration, the opposite of its literal meaning.",
+            "This repeated, ironic \"cool, cool, cool\" is especially associated with American sitcom speech.",
+            "\"No, nothing\" is a natural verbless answer to her own question."
           ]
         },
         "terms": [
           {
-            "term": "cool, cool, cool (ironic)",
-            "chinese": "好好好（反讽式自我安慰）",
-            "ipa": "/kul kul kul kul/",
-            "originalMeaning": "Cool repeated is not approval — it is a pressure valve. Said while turning a dead faucet, it means: I am absorbing this at exactly the speed of one “cool” per unit of outrage.",
+            "term": "cool, cool, cool",
+            "chinese": "好，好，好得很",
+            "ipa": "/ˈkul ˈkul ˈkul/",
+            "originalMeaning": "\"Cool\" normally means \"fine, good\"; repeated rapidly in a flat voice, it sarcastically signals that things are not fine at all. Here she reacts to having no water.",
             "synonyms": [
-              "great, great (same device)",
-              "fine, fine, fine"
+              "great, just great",
+              "perfect",
+              "fantastic"
             ],
             "antonyms": [
-              "cool (a single, sincere one)"
+              "seriously cool",
+              "awesome"
             ],
             "examples": [
-              "No water, foam in her eyes: “Cool, cool, cool, cool.”",
-              "The meeting moved to 7 a.m. “Cool cool cool,” he said, not meaning it."
+              "My flight's canceled and the hotel's full. Cool, cool, cool.",
+              "So the client wants it by tonight? Cool, cool, cool, no problem."
             ],
-            "historicalEvolution": "Cool as approval is 20th-century American slang (with roots in jazz culture); the ironic repetition loop is a social-media-era refinement, popularized by TV comedies of the 2010s."
+            "historicalEvolution": "\"Cool\" meaning \"good, fine\" spread from jazz slang in the 1930s–40s; the ironic rapid repetition became popular in the 2010s through American TV comedy."
+          },
+          {
+            "term": "nothing",
+            "chinese": "什么也没有",
+            "ipa": "/ˈnʌθɪŋ/",
+            "originalMeaning": "Not anything at all; used alone as a reply, it reports a complete absence. Here she confirms not a drop of water comes out.",
+            "synonyms": [
+              "zilch",
+              "not a drop",
+              "nada"
+            ],
+            "antonyms": [
+              "something",
+              "plenty"
+            ],
+            "examples": [
+              "I checked the mailbox twice, but nothing.",
+              "I've been calling all morning, and nothing."
+            ],
+            "historicalEvolution": "From Old English \"nān thing\" (no thing), written as one word since Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/hm ˈnoʊ ˈnʌθɪŋ ˈkul ˈkul ˈkul ˈkul/",
-          "fastIpa": "/hm ˈnoʊ ˈnʌθɪŋ ˈkul ˈkul ˈkul ˈkul/",
-          "carefulSpeakerGuide": "HMM / NO / NOTHing / COOL COOL COOL COOL",
+          "slowIpa": "/ˈhm̩ | ˈnoʊ | ˈnʌθɪŋ | ˈkul | ˈkul | ˈkul | ˈkul/",
+          "fastIpa": "/hm̩ | noʊ ˈnʌθɪn | ˈkul kul kul kul/",
+          "carefulSpeakerGuide": "HMM / NO / NOTH-ing / COOL / COOL / COOL / COOL",
           "fastSpeechFeatures": [
-            "The four cools are metronomic — equal stress, equal spacing; the sameness is the sound of coping.",
-            "“nothing” takes the sentence's only real fall before the loop begins."
+            "\"nothing\": the ending often shifts from [ɪŋ] to [ɪn] in casual speech.",
+            "\"cool\": each one ends in a dark l, [kuɫ], and only the first carries real stress; the rest are flatter and quicker.",
+            "\"Cool, cool, cool, cool\": said on one flat, low pitch, the repeats signal sarcasm."
           ],
-          "intonationAndChunking": "HMM ↘ / NO NOTHing ↘ / COOL ↘ COOL ↘ COOL ↘ COOL ↘ — each cool a small step down the same staircase.",
-          "keyDifference": "Careful and fluent are identical; the mutter is already at minimum viable speech."
+          "intonationAndChunking": "HMM → / NO ↘ / NOTHing ↘ // COOL / cool / cool / cool → — the first sentence falls, the second stays flat; the focus is on the first \"cool\".",
+          "keyDifference": "Carefully, each \"cool\" would be equally stressed and could sound sincere; fluently, they are fast and flat, which is what makes them sound sarcastic."
         },
-        "naturalSpeechIpa": "/hm ˈnoʊ ˈnʌθɪŋ ˈkul ˈkul ˈkul ˈkul/",
         "grammar": {
-          "structure": "Fragment sequence: hesitation (Hmm) + negative answers (no, nothing) + fourfold adjective repetition (cool ×4). No clause is completed; the sequence is a pressure log, not a proposition.",
+          "structure": "Two verbless sentences: interjection \"Hmm\" + \"no\" + pronoun \"nothing\"; then the adjective \"Cool\" repeated four times as an interjection.",
           "points": [
             {
-              "label": "Repetition as irony",
-              "excerpt": "Cool, cool, cool, cool",
-              "explanation": "One “cool” could be sincere; four cannot. Repetition converts the word into its opposite — a grammaticalized eye-roll that needs no comment to be understood."
+              "label": "Verbless answer",
+              "excerpt": "no, nothing",
+              "explanation": "She answers her own question without a verb: \"no\" denies, and \"nothing\" stands for \"there is nothing\". Such fragments are normal in speech."
+            },
+            {
+              "label": "Ironic repetition",
+              "excerpt": "Cool, cool, cool, cool.",
+              "explanation": "Repeating a positive word several times makes it sarcastic. Meaning is reversed by the repetition and the tone, not by any grammatical change."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a person with foam-covered hair repeatedly twisting a dead faucet handle, deadpan expression, bathroom light, medium close shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman with shampoo foam in her hair standing at a bathroom sink, nodding slowly with a tight, forced smile and wide eyes, hands raised slightly as if staying calm; bright white bathroom, soft daylight, medium close-up. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hm̩ | noʊ ˈnʌθɪn | ˈkul kul kul kul/"
       }
     },
     {
       "id": "06",
       "text": "Just what I needed.",
       "speaker": "主角",
-      "ipa": "/ˈdʒʌs ˈwʌt aɪ ˈniɾɪd/",
+      "ipa": "/dʒəs ˈwʌɾaɪ ˈnidɪd/",
       "image": "rednote/betty-ep35/06.webp",
       "sourcePanels": [
         8
       ],
       "focus": "what I needed",
       "analysis": {
-        "translation": "真是我需要的（才怪）。",
+        "translation": "这可真是我最需要的。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — pure American sarcasm in its most compact frame. “Just what I needed” says the opposite of its words: a shutoff mid-wash is the last thing anyone needs, and the frame is understood as irony by every native listener.",
+          "status": "shared",
+          "explanation": "Yes — \"Just what I needed\" said sarcastically about a misfortune is a very natural set phrase in American English and other varieties.",
           "evidence": [
-            "The frame is fixed: “just what I needed” after bad luck is never sincere in this tone.",
-            "It belongs to the same family as “great timing” two lines later — the episode's sarcasm suite."
+            "\"Just what I needed\" is commonly used ironically to mean \"exactly what I didn't need\".",
+            "The subject and verb (\"That's\") are dropped, as is normal for this phrase."
           ]
         },
         "terms": [
           {
-            "term": "just what I needed (ironic)",
-            "chinese": "真是我需要的（反话）",
-            "ipa": "/dʒʌst wʌt aɪ ˈnidɪd/",
-            "originalMeaning": "A sarcasm formula: the disaster is framed as a wish fulfilled. The “just” claims exactness — of all the things in the world, this precise misfortune is the one she “needed.”",
+            "term": "just what I needed",
+            "chinese": "正是我需要的；真是雪上加霜",
+            "ipa": "/ˈdʒʌst ˈwʌt aɪ ˈnidɪd/",
+            "originalMeaning": "Literally \"exactly what I needed\"; very often said sarcastically about an unwelcome extra problem. Here the water outage is the last thing she needed.",
             "synonyms": [
-              "just what the doctor ordered (the sincere original, now usually ironic too)",
-              "exactly what I was hoping for (ironic)"
+              "just great",
+              "that's all I need",
+              "perfect"
             ],
             "antonyms": [
-              "the last thing I needed (the honest version)"
+              "the last thing I needed"
             ],
             "examples": [
-              "A shutoff with a head full of foam — just what I needed.",
-              "The printer died during finals week. Just what I needed."
+              "A flat tire on the way to my interview. Just what I needed.",
+              "Thanks for the coffee, that's just what I needed this morning."
             ],
-            "historicalEvolution": "The phrase began sincerely (“just what the doctor ordered” is its cousin) and flipped ironic in the 20th century; context and tone now decide, and after a disaster the ironic reading is automatic."
+            "historicalEvolution": "An ordinary phrase with \"just\" meaning \"exactly\"; its sarcastic use for misfortunes is long standing in colloquial English."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ˈdʒʌst ˈwʌt aɪ ˈnidɪd/",
-          "fastIpa": "/ˈdʒʌs ˈwʌt aɪ ˈniɾɪd/",
-          "carefulSpeakerGuide": "JUST what I NEEDed",
+          "fastIpa": "/dʒəs ˈwʌɾaɪ ˈnidɪd/",
+          "carefulSpeakerGuide": "JUST what i NEED-ed",
           "fastSpeechFeatures": [
-            "“needed” flaps in the fluent run: /niɾɪd/; “just” clips to /dʒʌs/."
+            "\"just what\": the t of \"just\" drops before w, [dʒəs ˈwʌt].",
+            "\"what I\": the t flaps before the vowel, [ˈwʌɾaɪ].",
+            "\"needed\": the -ed ending is a full syllable [ɪd] after d."
           ],
-          "intonationAndChunking": "JUST what I NEEDed ↘ — a dry falling verdict; sarcasm prefers a flat line to a loud one.",
-          "keyDifference": "Careful delivery might almost sound grateful; fluent delivery's clipped rhythm gives the irony away — nobody thanks fate this fast."
+          "intonationAndChunking": "JUST what i NEEDed ↘ — one group; sarcastic emphasis on \"just\" and the main focus on \"needed\".",
+          "keyDifference": "Carefully, the t's are released; fluently, \"just what I\" becomes \"jus' whadai\", and an exaggerated fall on \"needed\" makes the sarcasm clear."
         },
-        "naturalSpeechIpa": "/ˈdʒʌs ˈwʌt aɪ ˈniɾɪd/",
         "grammar": {
-          "structure": "Verbless fragment: Just + fused relative clause (what I needed), with the matrix (“that's…”) elided. The fragment is the whole comment on the situation.",
+          "structure": "A verbless predicate: adverb \"Just\" + free relative clause \"what I needed\", with \"That's\" omitted.",
           "points": [
             {
-              "label": "Fused relative fragment",
+              "label": "Free relative clause",
               "excerpt": "what I needed",
-              "explanation": "“What I needed” = “the thing that I needed.” The irony lives in the equation the fragment asserts: this shutoff = the thing I needed. The missing “that's” is understood by every listener."
+              "explanation": "\"What\" means \"the thing that\", so \"what I needed\" acts as a noun phrase. It cannot be replaced by \"that I needed\" without adding a noun (\"the thing that I needed\")."
+            },
+            {
+              "label": "Ellipsis of subject and verb",
+              "excerpt": "Just what I needed.",
+              "explanation": "\"That's\" is left out; this fixed phrase is normally said without it."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a person with foam-covered hair picking up a phone in a bathroom, reading a notification with a flat sarcastic expression, bathroom light, medium shot, no readable text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman with lathered hair leaning on a bathroom counter with both hands, head dropped, eyes rolled upward in sarcastic exasperation; white-tiled bathroom, mirror behind her reflecting only the wall, soft daylight, medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dʒəs ˈwʌɾaɪ ˈnidɪd/"
       }
     },
     {
       "id": "07",
       "text": "Oh, look at that.",
       "speaker": "主角",
-      "ipa": "/oʊ ˈlʊk ət ˈðæt/",
+      "ipa": "/oʊ ˈlʊkəʔ ˈðæt/",
       "image": "rednote/betty-ep35/07.webp",
       "sourcePanels": [
         9
       ],
       "focus": "look at that",
       "analysis": {
-        "translation": "哦，你看看这个。",
+        "translation": "哟，你看。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the standard American evidence-pointer. Pointing at the phone's shutoff notice, “oh, look at that” invites the viewer to share the discovery; the mildness of the phrase against the foam on her head is the deadpan joke.",
+          "status": "shared",
+          "explanation": "Yes — \"Oh, look at that\" is the natural way to draw attention to something just noticed, often with mild irony, in American English and elsewhere.",
           "evidence": [
-            "“Look at that” is the default deictic comment for new evidence — notices, prices, weather.",
-            "The soft “oh” before it marks the discovery as fresh."
+            "\"Look at that\" introduces a discovery; with \"Oh\", it often carries a dry \"well, what do you know\" tone.",
+            "The wording is neutral and regionally unmarked."
           ]
         },
         "terms": [
           {
             "term": "look at that",
-            "chinese": "你看这个（指着证据说）",
-            "ipa": "/lʊk æt ðæt/",
-            "originalMeaning": "An imperative that presents a fact for joint inspection. The fact here — a maintenance notice — explains everything and helps not at all, which is why the pointing is so calm.",
+            "chinese": "你看；瞧瞧",
+            "ipa": "/ˈlʊk ət ˈðæt/",
+            "originalMeaning": "A phrase used to point out something surprising you have just noticed, sometimes ironically; here she spots the notification on her phone explaining the outage.",
             "synonyms": [
-              "check that out",
-              "would you look at that (the fuller, folksier form)"
+              "well, what do you know",
+              "would you look at that",
+              "check it out"
             ],
-            "antonyms": [
-              "ignore that",
-              "never mind that"
-            ],
+            "antonyms": [],
             "examples": [
-              "She turned the phone around: “Oh, look at that — water maintenance.”",
-              "Oh, look at that, the price dropped after I bought it."
+              "Oh, look at that, the bakery finally reopened.",
+              "Look at that, we finished an hour early."
             ],
-            "historicalEvolution": "The evidence-pointing imperative is old; its folksy expansion “would you look at that” became a mid-20th-century American catchphrase, and the short form remains the everyday default."
+            "historicalEvolution": "An ordinary imperative of \"look at\"; its use as a set exclamation of discovery is common in everyday speech."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊ ˈlʊk æt ˈðæt/",
-          "fastIpa": "/oʊ ˈlʊk ət ˈðæt/",
+          "slowIpa": "/ˈoʊ | ˈlʊk æt ˈðæt/",
+          "fastIpa": "/oʊ ˈlʊkəʔ ˈðæt/",
           "carefulSpeakerGuide": "OH / LOOK at THAT",
           "fastSpeechFeatures": [
-            "“at” weakens to /ət/ in the fluent run; THAT, the evidence, keeps its stress."
+            "\"look at\": the k links into the weak vowel of \"at\", [ˈlʊkət].",
+            "\"at that\": the t of \"at\" becomes a glottal stop before ð, [əʔ ˈðæt]."
           ],
-          "intonationAndChunking": "OH ↗ / LOOK at THAT ↘ — discovery rises, then the exhibit is presented on the fall.",
-          "keyDifference": "Careful delivery separates the pointing into words; fluent delivery glues “look at” so the evidence lands sooner."
+          "intonationAndChunking": "OH → / look at THAT ↘ — two groups; the focus is on \"that\".",
+          "keyDifference": "Carefully, \"at\" has a full [æ] and a released t; fluently, \"look at\" becomes \"lookuh\" with a glottal catch before \"that\"."
         },
-        "naturalSpeechIpa": "/oʊ ˈlʊk ət ˈðæt/",
         "grammar": {
-          "structure": "Imperative clause: discourse “Oh” + verb phrase (look at that), with the demonstrative pointing at the phone notice. Addressed to the viewer — the camera is the second person.",
+          "structure": "Interjection \"Oh\" + imperative clause: verb \"look\" + prepositional phrase \"at that\".",
           "points": [
             {
-              "label": "Demonstrative of evidence",
+              "label": "Prepositional verb in the imperative",
               "excerpt": "look at that",
-              "explanation": "“That” (not “this”) fits evidence at a small remove — on a screen, in a notice — being shown to someone else. The distal choice quietly casts the viewer as the audience of the proof."
+              "explanation": "\"Look\" needs \"at\" before its object (\"look at that\", not \"look that\"). The imperative is said to no one in particular; it simply marks a discovery."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a foam-haired person pointing at a phone screen showing a maintenance notice, bathroom light, medium close shot, no readable text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman with a towel around her shoulders and lathered hair holding her phone, eyebrows raised in dry recognition as she reads a notification; bathroom background softly out of focus, daylight from a window, close-up over her shoulder with the phone screen turned away from the camera. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊ ˈlʊkəʔ ˈðæt/"
       }
     },
     {
       "id": "08",
       "text": "All right, water maintenance.",
       "speaker": "主角",
-      "ipa": "/ˈɔl ˈraɪt ˈwɔɾər ˈmeɪntənəns/",
+      "ipa": "/ɔˈraɪʔ | ˈwɔɾɚ ˈmeɪnʔn̩əns/",
       "image": "rednote/betty-ep35/08.webp",
       "sourcePanels": [
         10
@@ -507,321 +608,371 @@
       "analysis": {
         "translation": "好吧，停水维修。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — she reads the notice's verdict aloud. “Water maintenance” is how American utilities phrase a planned shutoff for pipe work; the resigned “all right” accepts the explanation while the foam on her head files the dissent.",
+          "status": "shared",
+          "explanation": "Yes — reading out the gist of a notice as \"All right, water maintenance\" is natural self-talk; as a notice, Americans would more likely see \"scheduled water shutoff\" or \"water main maintenance\".",
           "evidence": [
-            "Utility notices in the US announce “water maintenance” or “scheduled maintenance” for planned shutoffs.",
-            "Reading a notice aloud in fragments is natural — she is processing it in real time."
+            "\"All right\" is a natural discourse marker for taking in information.",
+            "\"Water maintenance\" works as a quick summary, though American notices usually say \"water shutoff\" or \"water main work\".",
+            "\"All right\" (two words) is the standard spelling in edited American English."
           ]
         },
         "terms": [
           {
-            "term": "water maintenance",
-            "chinese": "停水维修；供水系统检修",
-            "ipa": "/ˈwɔtər ˈmeɪntənəns/",
-            "originalMeaning": "Planned work on the water system that requires shutting off supply. As an explanation it is complete and useless: the maintenance is scheduled; her hair wash, apparently, was not on the schedule.",
+            "term": "all right",
+            "chinese": "好吧",
+            "ipa": "/ˌɔl ˈraɪt/",
+            "originalMeaning": "A discourse marker that acknowledges new information and moves on, often with resignation; here she accepts the explanation.",
             "synonyms": [
-              "scheduled maintenance",
-              "planned shutoff",
-              "pipe work"
+              "okay",
+              "fine",
+              "right"
+            ],
+            "antonyms": [],
+            "examples": [
+              "All right, let's get started.",
+              "All right, I'll take the later train then."
+            ],
+            "historicalEvolution": "\"All right\" has meant \"satisfactory\" since Middle English; the discourse-marker use is a modern conversational development. \"Alright\" is a common informal spelling."
+          },
+          {
+            "term": "maintenance",
+            "chinese": "维修；维护",
+            "ipa": "/ˈmeɪntənəns/",
+            "originalMeaning": "The work of keeping equipment, buildings or systems in good condition, including scheduled repairs; here it explains why the water is off.",
+            "synonyms": [
+              "repairs",
+              "upkeep",
+              "servicing"
             ],
             "antonyms": [
-              "a burst pipe (the unplanned kind)",
-              "full service"
+              "neglect"
             ],
             "examples": [
-              "“All right — water maintenance.” The notice had been up since Tuesday.",
-              "The building does water maintenance twice a year, always on a Saturday."
+              "The elevator is out of service for maintenance until Friday.",
+              "The app will be down for maintenance tonight from midnight to two."
             ],
-            "historicalEvolution": "Maintenance descends from Latin manu tenere, “to hold in the hand” — upkeep; the utility compound “water maintenance” is 20th-century municipal vocabulary, now the standard euphemism for a dry tap."
+            "historicalEvolution": "Borrowed from Old French \"maintenance\" (support, upkeep), from \"maintenir\", to maintain; the sense of mechanical upkeep is modern."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈɔl ˈraɪt ˈwɔtər ˈmeɪntənəns/",
-          "fastIpa": "/ˈɔl ˈraɪt ˈwɔɾər ˈmeɪntənəns/",
-          "carefulSpeakerGuide": "ALL RIGHT / WAter MAINtenance",
+          "slowIpa": "/ˌɔl ˈraɪt | ˈwɔtər ˈmeɪntənəns/",
+          "fastIpa": "/ɔˈraɪʔ | ˈwɔɾɚ ˈmeɪnʔn̩əns/",
+          "carefulSpeakerGuide": "all RIGHT / WA-ter MAIN-te-nance",
           "fastSpeechFeatures": [
-            "“water” flaps in the fluent reading: /wɔɾər/.",
-            "The compound is read like a headline — two stress groups, official and flat."
+            "\"All right\": the l blends into r and nearly disappears, [ɔˈraɪt], and the final t becomes a glottal stop.",
+            "\"water\": the t flaps, [ˈwɔɾɚ].",
+            "\"maintenance\": the t after n is often a glottal stop with a syllabic n, [ˈmeɪnʔn̩əns]; some speakers say [ˈmeɪnənəns]."
           ],
-          "intonationAndChunking": "ALL RIGHT ↘ / WAter MAINtenance ↘ — acceptance first, then the bureaucracy's two-word excuse.",
-          "keyDifference": "Careful delivery reads the notice like a clerk; fluent delivery sighs through it — the difference is how much of the resignation you hear."
+          "intonationAndChunking": "all RIGHT ↘ / water MAINtenance ↘ — two groups; the focus is on \"maintenance\", the new information.",
+          "keyDifference": "Carefully, \"maintenance\" has three clear syllables with a t; fluently, the t becomes a glottal catch and \"all right\" shrinks to \"aw-right\"."
         },
-        "naturalSpeechIpa": "/ˈɔl ˈraɪt ˈwɔɾər ˈmeɪntənəns/",
         "grammar": {
-          "structure": "Fragment: acceptance marker (All right) + noun phrase (water maintenance) read from the notice. The elided clause — “it's (just)…” — is supplied by the phone in her hand.",
+          "structure": "Discourse marker \"All right\" + a verbless noun phrase \"water maintenance\" summarizing the notice.",
           "points": [
             {
-              "label": "Notice-reading fragment",
+              "label": "Noun + noun compound",
               "excerpt": "water maintenance",
-              "explanation": "Quoting a notice's key noun phrase is a complete speech act: it names the cause. English lets the quoted fragment stand for the whole bureaucratic sentence behind it."
+              "explanation": "The first noun (\"water\") tells what system the second (\"maintenance\") applies to. English packs this into a compound instead of \"maintenance of the water\"."
+            },
+            {
+              "label": "Verbless noun phrase",
+              "excerpt": "All right, water maintenance.",
+              "explanation": "She reads out the key words from the notice rather than a full sentence; the full version might be \"It's for water maintenance.\""
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of the back of a foam-covered head in a bathroom, the person reading a phone notice about water maintenance, bathroom light, medium shot, no readable text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman in a bathroom with lathered hair and a towel over her shoulders, reading her phone with a resigned, knowing nod; behind her a dry sink, soft daylight, medium close-up with the phone screen angled away from the camera. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɔˈraɪʔ | ˈwɔɾɚ ˈmeɪnʔn̩əns/"
       }
     },
     {
       "id": "09",
       "text": "Wow, great timing.",
       "speaker": "主角",
-      "ipa": "/ˈwaʊ ˈɡreɪt ˈtaɪmɪŋ/",
+      "ipa": "/waʊ | ɡreɪʔ ˈtaɪmɪn/",
       "image": "rednote/betty-ep35/09.webp",
       "sourcePanels": [
         11
       ],
       "focus": "great timing",
       "analysis": {
-        "translation": "哇，时机真「好」。",
+        "translation": "哇，可真会挑时候。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the sarcasm suite's second movement. “Great timing” after a disaster is never praise in American English; the flatter it is delivered, the deeper the irony cuts.",
+          "status": "shared",
+          "explanation": "Yes — \"Wow, great timing\" said sarcastically about bad timing is very natural in American English and other varieties.",
           "evidence": [
-            "Timing compliments invert reliably after bad events — “perfect timing,” “great timing,” “nice timing” are all stock sarcasm.",
-            "The opener “wow” performs amazement at fate's marksmanship."
+            "\"Great timing\" is a common ironic remark when something happens at the worst moment.",
+            "\"Wow\" sets up the sarcasm with mock admiration."
           ]
         },
         "terms": [
           {
-            "term": "great timing (ironic)",
-            "chinese": "时机真好（反讽）",
-            "ipa": "/ɡreɪt ˈtaɪmɪŋ/",
-            "originalMeaning": "Praise for scheduling, delivered when the schedule is an enemy action. The maintenance crew picked the one hour her hair was full of foam — the “great” grades the precision of the cruelty.",
+            "term": "great timing",
+            "chinese": "真会挑时候",
+            "ipa": "/ˌɡreɪt ˈtaɪmɪŋ/",
+            "originalMeaning": "Praise for something happening at the ideal moment; often said sarcastically when the timing is terrible. Here the water was cut off mid-shampoo.",
             "synonyms": [
-              "perfect timing (same irony)",
-              "impeccable timing"
+              "perfect timing",
+              "of all times",
+              "just my luck"
             ],
             "antonyms": [
-              "terrible timing (the honest phrase, less funny)"
+              "bad timing",
+              "terrible timing"
             ],
             "examples": [
-              "The water came back an hour after she rinsed with a kettle. Wow, great timing.",
-              "He called during the vows. Great timing, as always."
+              "You walked in just as dinner was ready. Great timing.",
+              "The Wi-Fi died five minutes before my deadline. Great timing."
             ],
-            "historicalEvolution": "Timing as a noun for schedule-quality is a 20th-century growth (from time + -ing); the sarcastic compliment built on it is now a reflex of American complaint."
+            "historicalEvolution": "\"Timing\" in the sense of choosing the right moment developed from the verb \"time\" in the nineteenth and twentieth centuries; the ironic \"great timing\" is a standard colloquial use."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈwaʊ ˈɡreɪt ˈtaɪmɪŋ/",
-          "fastIpa": "/ˈwaʊ ˈɡreɪt ˈtaɪmɪŋ/",
-          "carefulSpeakerGuide": "WOW / GREAT TIming",
+          "slowIpa": "/ˈwaʊ | ˈɡreɪt ˈtaɪmɪŋ/",
+          "fastIpa": "/waʊ | ɡreɪʔ ˈtaɪmɪn/",
+          "carefulSpeakerGuide": "WOW / great TIM-ing",
           "fastSpeechFeatures": [
-            "Two flat beats; sarcasm resists melody — the flatter, the funnier."
+            "\"great timing\": the t of \"great\" becomes a glottal stop before t, [ɡreɪʔ ˈtaɪmɪŋ].",
+            "\"timing\": the ending may shift to [ɪn] in casual speech."
           ],
-          "intonationAndChunking": "WOW ↘ / GREAT TIming ↘ — amazement and verdict in two dry falls.",
-          "keyDifference": "Careful delivery might accidentally sound sincere; fluent delivery's dryness is the tell — nobody praises timing at this speed."
+          "intonationAndChunking": "WOW ↘ / great TIMing ↘ — two groups; the focus is on \"timing\", said flatly to sound sarcastic.",
+          "keyDifference": "Carefully, \"great\" ends in a released t; fluently, it is a glottal catch, and a flat, dragging pitch signals sarcasm."
         },
-        "naturalSpeechIpa": "/ˈwaʊ ˈɡreɪt ˈtaɪmɪŋ/",
         "grammar": {
-          "structure": "Exclamatory fragment: interjection (Wow) + noun phrase (great timing), with the copula clause (“that's…”) elided. The evaluation is the whole utterance.",
+          "structure": "Interjection \"Wow\" + verbless noun phrase \"great timing\" (for \"That's great timing\").",
           "points": [
             {
-              "label": "Evaluative fragment",
+              "label": "Verbless exclamation",
               "excerpt": "great timing",
-              "explanation": "The fragment evaluates an event without narrating it — the event is on screen. Irony is supplied by the mismatch every viewer can compute: the timing was, in fact, the worst available."
+              "explanation": "An adjective + noun phrase used alone as a comment, with \"That's\" understood. Its sarcastic meaning comes from context and tone, not from the words."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a foam-haired person staring at a phone with a flat, sarcastic expression of admiration for the timing, bathroom light, medium close shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman with shampoo foam in her hair and a towel around her shoulders giving a slow, sarcastic thumbs-up toward a dry bathroom sink, her expression flat and unimpressed; white-tiled bathroom, soft daylight, medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/waʊ | ɡreɪʔ ˈtaɪmɪn/"
       }
     },
     {
       "id": "10",
       "text": "Just deal with that tomorrow.",
       "speaker": "主角",
-      "ipa": "/ˈdʒʌs ˈdil wɪð ðæt təˈmɑroʊ/",
+      "ipa": "/dʒəs ˈdiəl wɪ ðæʔ təˈmɑroʊ/",
       "image": "rednote/betty-ep35/10.webp",
       "sourcePanels": [
         12
       ],
       "focus": "deal with that tomorrow",
       "analysis": {
-        "translation": "明天再处理吧。",
+        "translation": "明天再说吧。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the procrastinator's peace treaty, in natural American form. The elliptical imperative (with “I'll” understood) shelves the problem overnight; “tomorrow” is where this creator's characters file everything unbearable — compare “future me” in the pinky-toe episode.",
+          "status": "shared",
+          "explanation": "Yes — \"Just deal with that tomorrow\" is natural self-talk; an American could equally say \"I'll just deal with that tomorrow.\"",
           "evidence": [
-            "“Deal with it tomorrow” is the standard deferral; the demonstrative “that” sweeps the whole foamy situation into one word.",
-            "Dropping the subject (“Just deal…” for “I'll just deal…”) is normal in diary-style narration and self-talk."
+            "\"Deal with\" is the everyday phrasal verb for handling a problem.",
+            "Using the imperative to talk to oneself, or dropping \"I'll\", is normal in casual speech.",
+            "\"Just\" signals she is choosing the easy option for now."
           ]
         },
         "terms": [
           {
             "term": "deal with",
-            "chinese": "处理；应对",
-            "ipa": "/dil wɪð/",
-            "originalMeaning": "To handle a problem — somehow, later, by someone. The verb's vagueness is its utility: no method is promised, only ownership, and even the ownership is deferred by a day.",
+            "chinese": "处理；应付",
+            "ipa": "/ˈdil wɪð/",
+            "originalMeaning": "To take action to handle a problem, task or person; here she decides to handle the half-washed hair and the outage later.",
             "synonyms": [
               "handle",
               "take care of",
               "sort out"
             ],
             "antonyms": [
-              "deal with it now",
-              "fix it on the spot"
+              "ignore",
+              "put off"
             ],
             "examples": [
-              "Foam, no water, a notice — just deal with that tomorrow.",
-              "The inbox can wait; deal with that tomorrow."
+              "I'll deal with the dishes after the movie.",
+              "She's great at dealing with angry customers."
             ],
-            "historicalEvolution": "Deal descends from Old English dælan, “to divide out”; “deal with” in the handling sense dates to the 17th century and is now English's all-purpose problem verb."
+            "historicalEvolution": "From Old English \"dǣlan\" (to divide, share); the sense \"to handle or cope with\" developed in early modern English."
+          },
+          {
+            "term": "just",
+            "chinese": "就；干脆",
+            "ipa": "/dʒʌst/",
+            "originalMeaning": "An adverb meaning \"simply\", used to present an action as the easy or obvious choice; here she simply gives up for the day.",
+            "synonyms": [
+              "simply",
+              "might as well"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Just leave it on the table, I'll get it later.",
+              "Let's just order takeout tonight."
+            ],
+            "historicalEvolution": "From Latin \"justus\" (exact) via Old French; the softening sense \"simply\" developed from \"exactly\"."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈdʒʌst ˈdil wɪð ðæt təˈmɑroʊ/",
-          "fastIpa": "/ˈdʒʌs ˈdil wɪð ðæt təˈmɑroʊ/",
-          "carefulSpeakerGuide": "Just DEAL with that toMORrow",
+          "slowIpa": "/ˈdʒʌst ˈdil wɪð ˈðæt təˈmɑroʊ/",
+          "fastIpa": "/dʒəs ˈdiəl wɪ ðæʔ təˈmɑroʊ/",
+          "carefulSpeakerGuide": "just DEAL with that to-MOR-row",
           "fastSpeechFeatures": [
-            "“just” clips to /dʒʌs/ in the fluent deferral.",
-            "TOMORROW takes the final stress — the destination of the problem is the point."
+            "\"just deal\": the t of \"just\" drops between s and d, [dʒəs ˈdiəl].",
+            "\"deal\": the long vowel before dark l develops a glide, [ˈdiəɫ].",
+            "\"with that\": the two ð sounds merge into one, [wɪðæt].",
+            "\"that tomorrow\": the t of \"that\" becomes a glottal stop before t, [ðæʔ təˈmɑroʊ]."
           ],
-          "intonationAndChunking": "Just DEAL with that toMORrow ↘ — the sentence walks the problem to tomorrow's door and leaves it there.",
-          "keyDifference": "Careful delivery restores an implicit “I'll”; fluent delivery drops it entirely — deferral is too tired for subjects."
+          "intonationAndChunking": "just DEAL with that toMORrow ↘ — one group; stress on \"deal\" and the main focus on \"tomorrow\".",
+          "keyDifference": "Careful speech separates \"with\" and \"that\" and releases each t; fluently, \"with that\" is \"wi-that\", and the line flows to a falling \"tomorrow\"."
         },
-        "naturalSpeechIpa": "/ˈdʒʌs ˈdil wɪð ðæt təˈmɑroʊ/",
         "grammar": {
-          "structure": "Elliptical imperative/declarative: minimizer Just + verb phrase (deal with that) + time adjunct (tomorrow), with the subject (“I” / “I'll”) elided in self-addressed narration.",
+          "structure": "Imperative clause (self-addressed): adverb \"Just\" + phrasal verb \"deal with\" + object \"that\" + time adverb \"tomorrow\".",
           "points": [
             {
-              "label": "Deferral adjunct",
-              "excerpt": "deal with that tomorrow",
-              "explanation": "The time adjunct does the shelving: the same sentence with “now” would be diligence. “That” as the object is equally efficient — one demonstrative swallows the foam, the notice, and the dry pipes."
+              "label": "Self-directed imperative",
+              "excerpt": "Just deal with that tomorrow.",
+              "explanation": "No subject is stated; it reads as an instruction to herself, or as \"I'll just deal with that tomorrow\" with \"I'll\" dropped. Both readings are common in self-talk."
+            },
+            {
+              "label": "Prepositional verb + object",
+              "excerpt": "deal with that",
+              "explanation": "\"Deal\" in this sense always takes \"with\" before its object; the object \"that\" refers to the whole situation, not a single thing."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a person wrapping a towel around foam-covered hair, giving up on the wash until tomorrow, bathroom light, medium shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman wrapping a towel turban around her shampoo-lathered hair in front of a bathroom mirror, shrugging with a resigned half-smile; evening light, warm bathroom lamp, medium shot from behind her shoulder with her face seen in profile rather than in the mirror. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dʒəs ˈdiəl wɪ ðæʔ təˈmɑroʊ/"
       }
     },
     {
       "id": "11",
       "text": "Seriously. Ah.",
       "speaker": "主角",
-      "ipa": "/ˈsɪriəsli ˈɑ/",
+      "ipa": "/ˈsɪrjəsli | ɑ/",
       "image": "rednote/betty-ep35/11.webp",
       "sourcePanels": [
         13
       ],
       "focus": "Seriously",
       "analysis": {
-        "translation": "说真的。唉。",
+        "translation": "真是的。唉。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — two sighs in sentence form. Standalone “Seriously.” is the American exasperation marker (a clipped “are you serious / I'm serious”), and the trailing “ah” is the breath that escapes when words run out.",
+          "status": "shared",
+          "explanation": "Yes — \"Seriously.\" said on its own as a sigh of exasperation is very natural in American English and common elsewhere.",
           "evidence": [
-            "Sentence-final standalone “seriously” grades the whole preceding episode as beyond belief.",
-            "The sigh is part of the text here — the caption includes it, and so does this card."
+            "\"Seriously\" as a standalone interjection expresses disbelief or annoyance, here a falling, fed-up \"seriously\".",
+            "\"Ah\" is a natural sigh sound closing the complaint."
           ]
         },
         "terms": [
           {
-            "term": "seriously (standalone)",
-            "chinese": "说真的；真是的",
+            "term": "seriously",
+            "chinese": "真是的；不是吧",
             "ipa": "/ˈsɪriəsli/",
-            "originalMeaning": "As a one-word sentence, “seriously” files the speaker's final assessment: this situation has exceeded the plausible. It can challenge (“seriously?”) or, as here with a period, simply testify.",
+            "originalMeaning": "Normally \"in a serious way\"; used alone as an interjection, it expresses exasperation or disbelief. Here she is fed up with the situation.",
             "synonyms": [
-              "for real",
-              "I mean it",
-              "honestly"
+              "come on",
+              "really",
+              "unbelievable"
             ],
-            "antonyms": [
-              "just kidding",
-              "no big deal"
-            ],
+            "antonyms": [],
             "examples": [
-              "She looked at the towel, the foam, the notice. “Seriously. Ah.”",
-              "Third outage this month. Seriously."
+              "Seriously? You ate the last slice?",
+              "The printer's jammed again. Seriously."
             ],
-            "historicalEvolution": "Seriously descends from Latin serius, “grave, weighty”; its career as a standalone discourse marker is a late-20th-century American development, now one of the language's most flexible sighs."
+            "historicalEvolution": "From \"serious\" (Latin \"serius\", grave) + \"-ly\"; the standalone interjection of exasperation spread in casual American speech in the late twentieth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈsɪriəsli ˈɑ/",
-          "fastIpa": "/ˈsɪriəsli ˈɑ/",
-          "carefulSpeakerGuide": "SEriously / AH",
+          "slowIpa": "/ˈsɪriəsli | ˈɑ/",
+          "fastIpa": "/ˈsɪrjəsli | ɑ/",
+          "carefulSpeakerGuide": "SE-ri-ous-ly / AH",
           "fastSpeechFeatures": [
-            "“seriously” runs its three syllables dryly; the “ah” is pure breath with pitch — a sigh wearing a vowel."
+            "\"seriously\": the middle [i] becomes a glide before the vowel, [ˈsɪrjəsli], so four syllables become three.",
+            "\"Ah\": an open breathy vowel, more sigh than word."
           ],
-          "intonationAndChunking": "SEriously ↘ / AH ↘ — verdict, then the air leaving the speaker; the episode deflates in two falls.",
-          "keyDifference": "Careful and fluent coincide — there is nothing left to reduce; the sigh is already the reduced form of a speech."
+          "intonationAndChunking": "SEriously ↘ / AH ↘ — two falling groups; the focus is on the first syllable of \"seriously\".",
+          "keyDifference": "Carefully, \"seriously\" has four syllables; fluently it has three, and \"ah\" becomes an exhaled sigh."
         },
-        "naturalSpeechIpa": "/ˈsɪriəsli ˈɑ/",
         "grammar": {
-          "structure": "Two fragments: adverb-as-sentence (Seriously) + interjection sigh (Ah). Together they close the commentary track before the final verdict.",
+          "structure": "Two interjections: the adverb \"Seriously\" used alone, then the sigh \"Ah\".",
           "points": [
             {
-              "label": "Adverb as a complete sentence",
-              "excerpt": "Seriously",
-              "explanation": "A manner adverb promoted to a full utterance comments on everything before it. The period (not a question mark) makes it testimony rather than challenge — she has stopped arguing with the day."
+              "label": "Adverb used as an interjection",
+              "excerpt": "Seriously.",
+              "explanation": "The adverb modifies nothing here; it stands alone as a comment on the situation. With a period and a fall it means \"I can't believe this\"; with a question mark and a rise it would ask \"Are you serious?\"."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a person with a towel wrapped around her head walking out of a bathroom with a deep sigh, indoor light, medium shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman with a towel wrapped around her hair sitting on the edge of a bathtub, shoulders slumped, letting out a long sigh with eyes closed; soft evening light in a tiled bathroom, medium shot at seated eye level. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɪrjəsli | ɑ/"
       }
     },
     {
       "id": "12",
       "text": "Absolutely unbelievable.",
       "speaker": "主角",
-      "ipa": "/ˌæbsəˈlutli ˌʌnbɪˈlivəbəl/",
+      "ipa": "/ˌæbsəˈluʔli ˌʌnbəˈlivəbl̩/",
       "image": "rednote/betty-ep35/12.webp",
       "sourcePanels": [
         14
       ],
       "focus": "Absolutely unbelievable",
       "analysis": {
-        "translation": "简直难以置信。",
+        "translation": "真是离谱。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the closing verdict in standard American form. “Absolutely unbelievable” is the superlative summary Americans give a story that needs no retelling — and it is the episode's last word as she walks out of the bathroom.",
+          "status": "shared",
+          "explanation": "Yes — \"Absolutely unbelievable\" is a natural verbless exclamation of exasperation in American English and other varieties.",
           "evidence": [
-            "“Absolutely” + extreme adjective is the standard total-verdict frame (absolutely ridiculous, absolutely incredible).",
-            "As a fragment, it evaluates the whole preceding fifteen seconds at once."
+            "\"Absolutely\" is the usual intensifier for strong, non-gradable adjectives like \"unbelievable\".",
+            "\"Unbelievable\" here means \"outrageous\", not literally impossible to believe."
           ]
         },
         "terms": [
           {
             "term": "absolutely unbelievable",
-            "chinese": "简直难以置信",
-            "ipa": "/ˌæbsəˈlutli ˌʌnbɪˈlivəbəl/",
-            "originalMeaning": "Beyond belief — the story-grade summary. Not “surprising” or “annoying”: unbelievable, the category for events you must narrate to be credited, which is precisely what the video is doing.",
+            "chinese": "简直离谱；太不可思议了",
+            "ipa": "/ˌæbsəˈlutli ˌʌnbəˈlivəbəl/",
+            "originalMeaning": "A strong exclamation that something is outrageous or ridiculous (or, positively, amazing); here it sums up her frustration at the water outage.",
             "synonyms": [
-              "totally unbelievable",
-              "absolutely incredible",
-              "unreal"
+              "ridiculous",
+              "unreal",
+              "outrageous"
             ],
             "antonyms": [
-              "perfectly normal",
-              "totally believable"
+              "typical",
+              "to be expected"
             ],
             "examples": [
-              "Foam, a shutoff, and a notice from Tuesday — absolutely unbelievable.",
-              "He parallel-parked in one try. Absolutely unbelievable, said nobody in the car."
+              "They charged me twice for the same ticket. Absolutely unbelievable.",
+              "Her performance last night was absolutely unbelievable."
             ],
-            "historicalEvolution": "Absolutely descends from Latin absolutus, “set free, complete”; unbelievable pairs the negative prefix with believe (Old English geleafa, faith) — the verdict: faith cannot process this."
+            "historicalEvolution": "\"Unbelievable\" is recorded from the sixteenth century; \"absolutely\" as an intensifier for extreme adjectives became common in the twentieth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˌæbsəˈlutli ˌʌnbɪˈlivəbəl/",
-          "fastIpa": "/ˌæbsəˈlutli ˌʌnbɪˈlivəbəl/",
-          "carefulSpeakerGuide": "ABsoLUTEly unBELIEvable",
+          "slowIpa": "/ˌæbsəˈlutli ˌʌnbəˈlivəbəl/",
+          "fastIpa": "/ˌæbsəˈluʔli ˌʌnbəˈlivəbl̩/",
+          "carefulSpeakerGuide": "AB-so-LUTE-ly / UN-be-LIEV-a-ble",
           "fastSpeechFeatures": [
-            "Two long adjectives in procession — the sentence is all predicate, a verdict with no subject left to blame."
+            "\"absolutely\": the t before l becomes a glottal stop, [ˌæbsəˈluʔli].",
+            "\"unbelievable\": the last syllable is a syllabic l, [-vəbl̩].",
+            "\"absolutely\": the b is devoiced next to s, so it sounds close to [p]."
           ],
-          "intonationAndChunking": "ABsoLUTEly unBELIEvable ↘ — one long falling curtain over the whole episode.",
-          "keyDifference": "Nothing reduces; closing verdicts enunciate. Fluent delivery only tightens the procession's step."
+          "intonationAndChunking": "absoLUTEly / unbeLIEVable ↘ — two stress peaks in one group; the main focus is on \"-liev-\".",
+          "keyDifference": "Carefully, \"absolutely\" has a clear t and \"unbelievable\" five full syllables; fluently, the t becomes a glottal catch and the last syllable is a syllabic l."
         },
-        "naturalSpeechIpa": "/ˌæbsəˈlutli ˌʌnbɪˈlivəbəl/",
         "grammar": {
-          "structure": "Evaluative fragment: degree adverb (Absolutely) + adjective (unbelievable), with the subject and copula (“it is / this is”) elided. It evaluates the entire episode as its final caption.",
+          "structure": "A verbless exclamation: intensifying adverb \"Absolutely\" + adjective \"unbelievable\" (for \"This is absolutely unbelievable\").",
           "points": [
             {
-              "label": "Total-degree fragment",
+              "label": "Intensifier with a non-gradable adjective",
               "excerpt": "Absolutely unbelievable",
-              "explanation": "“Absolutely” licenses the extreme adjective to stand alone as the episode's conclusion. The elided subject is everything the viewer just watched — the widest subject a fragment can have."
+              "explanation": "Extreme adjectives like \"unbelievable\" pair with \"absolutely\", not \"very\": \"very unbelievable\" sounds wrong to native ears."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a person in a towel turban walking out of a bathroom shaking her head at the whole morning, indoor light, medium shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman with a towel wrapped around her hair shaking her head in disbelief as she leaves a bathroom, one hand thrown up in exasperation, the empty sink behind her; soft evening light, medium shot from the hallway. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌæbsəˈluʔli ˌʌnbəˈlivəbl̩/"
       }
     }
   ]

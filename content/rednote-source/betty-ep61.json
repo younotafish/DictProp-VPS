@@ -13,7 +13,7 @@
       "id": "01",
       "text": "Are you blind?",
       "speaker": "Betty",
-      "ipa": "/ɑr jə blaɪnd/",
+      "ipa": "/ɚjə ˈblaɪnd/",
       "image": "rednote/betty-ep61/01.webp",
       "sourcePanels": [
         3
@@ -22,168 +22,179 @@
       "analysis": {
         "translation": "你瞎了吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — “Are you blind?” is the classic American scolding question when someone fails to see something right in front of them (a wet floor, a sign, an obstacle). It is rhetorical and confrontational — it does not ask about eyesight — so it is strong language to use with a stranger, and here it is aimed at the person who just tracked mud across her clean floor.",
+          "status": "shared",
+          "explanation": "Yes — a common, blunt rhetorical insult in American and other English, used when someone has missed something obvious; rude but everyday in an angry, informal moment.",
           "evidence": [
-            "The rhetorical “Are you + adjective?” frame (blind, deaf, crazy) is a fixed American rebuke pattern, not a real question.",
-            "“Blind” stands for “not seeing the obvious,” the same metaphor as “Did you not see the sign?”"
+            "\"Are you blind?\" is a rhetorical yes/no question; nobody expects an answer.",
+            "The register is rude and heated, natural between family or roommates in an argument, not with strangers or at work.",
+            "Americans also say \"Can't you see...?\" or \"Do you not see...?\" for a slightly softer version."
           ]
         },
         "terms": [
           {
-            "term": "blind",
-            "chinese": "瞎的；这里指「没长眼睛、看不见明显的事实」",
-            "ipa": "/blaɪnd/",
-            "originalMeaning": "Unable to see. In scolding questions like this one it is figurative: the person can see perfectly well but acted as if they could not — the insult is about carelessness, not eyesight.",
+            "term": "Are you blind?",
+            "chinese": "你瞎了吗？",
+            "ipa": "/ɑr ju ˈblaɪnd/",
+            "originalMeaning": "A rude rhetorical question accusing someone of failing to notice something obvious; here she is accusing the other person of not seeing the freshly mopped floor. Literally, it asks whether someone cannot see.",
             "synonyms": [
-              "sightless (literal)",
-              "oblivious (the figurative force here)"
+              "Can't you see?",
+              "Are you serious?",
+              "Do you not see this?"
             ],
-            "antonyms": [
-              "sighted",
-              "observant"
-            ],
+            "antonyms": [],
             "examples": [
-              "Are you blind? The sign is right there.",
-              "He walked straight into the glass door — I asked if he was blind."
+              "Are you blind? The sign literally says \"Do Not Enter.\"",
+              "You walked right past your keys — are you blind?"
             ],
-            "historicalEvolution": "Old English blind, originally “dim, dark, lacking light”; the figurative “failing to perceive” sense is as old as the literal one."
+            "historicalEvolution": "\"Blind\" is Old English; using \"Are you blind?\" as an exasperated taunt for not noticing something is long-standing in colloquial English, with no clear first date."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɑr ju blaɪnd/",
-          "fastIpa": "/ɑr jə blaɪnd/",
-          "carefulSpeakerGuide": "are YOU / BLIND",
+          "slowIpa": "/ɑr ju ˈblaɪnd/",
+          "fastIpa": "/ɚjə ˈblaɪnd/",
+          "carefulSpeakerGuide": "are-you BLIND?",
           "fastSpeechFeatures": [
-            "“You” weakens to /jə/ in the fluent run, throwing all the weight onto “blind.”"
+            "\"Are\": weakens to /ɚ/ before \"you.\"",
+            "\"you\": reduces to /jə/, so \"Are you\" sounds like \"er-ya.\"",
+            "\"blind\": final /d/ is lightly released or nearly unreleased at the end of the question."
           ],
-          "intonationAndChunking": "are you BLIND ↗↘ — a sharp rise into “blind” and a hard fall: an accusation, not an information question.",
-          "keyDifference": "Careful delivery pronounces “you” fully; fluent delivery shrinks it and lets the pitch spike on “blind,” which is where the anger lives."
+          "intonationAndChunking": "Are you BLIND? ↗↘ — one thought group; as an accusation it usually falls or rises-then-falls on \"blind,\" the information focus.",
+          "keyDifference": "Carefully, \"Are you\" keeps full vowels; in an angry fluent delivery it collapses to \"er-ya\" and all the force lands on \"BLIND.\""
         },
-        "naturalSpeechIpa": "/ɑr jə blaɪnd/",
         "grammar": {
-          "structure": "A subject–auxiliary inverted yes/no question: Are (auxiliary) + you (subject) + blind (adjective complement). No answer is expected — the interrogative form is used as a rebuke.",
+          "structure": "Main clause: inverted yes/no question with copula (Are) + subject (you) + predicative adjective (blind).",
           "points": [
             {
-              "label": "Rhetorical question",
-              "excerpt": "Are you blind",
-              "explanation": "The question form is used to assert the opposite: “you obviously can see, so you have no excuse.” Rhetorical questions of this type are confrontational in American English and are not softened by the question mark."
+              "label": "Rhetorical yes/no question",
+              "excerpt": "Are you blind?",
+              "explanation": "Subject–verb inversion forms a yes/no question, but the speaker uses it as an accusation, not a request for information; the form stays a question because the sarcasm depends on it."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright indoor daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman holding a mop stares in disbelief at a single muddy footprint on a gleaming just-mopped kitchen floor, a muddy sneaker visible at the edge of the frame."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot in a bright home kitchen with a gleaming wet tiled floor, an indignant woman holding a mop and pointing down at a muddy sneaker print while a young man in dirty sneakers stands mid-step looking sheepish, natural daylight from a window; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɚjə ˈblaɪnd/"
       }
     },
     {
       "id": "02",
       "text": "I just mopped this floor.",
       "speaker": "Betty",
-      "ipa": "/aɪ dʒəs mɑpt ðɪs flɔr/",
+      "ipa": "/aɪ ˈdʒʌs ˈmɑpt̚ ðɪs ˈflɔr/",
       "image": "rednote/betty-ep61/02.webp",
       "sourcePanels": [
         4
       ],
       "focus": "just mopped",
       "analysis": {
-        "translation": "我刚拖完这块地！",
+        "translation": "我刚拖完这块地。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — “I just mopped this floor” is the natural American way to say the work was finished moments ago and is now being ruined. Note the caption packs two speakers into one line: Betty’s half ends at “floor,” and the other person’s “chill out” begins there — the two halves are split into separate cards here, each with its own speaker.",
+          "explanation": "Yes — fully natural, and the simple past with \"just\" for a very recent action is characteristically American; British speakers more often say \"I've just mopped this floor.\"",
           "evidence": [
-            "“Just” + simple past is the standard American pattern for “a moment ago” (British English would prefer the present perfect: “I’ve just mopped…”).",
-            "“Mop the floor” is the ordinary collocation for wet-cleaning a hard floor."
+            "\"just mopped\" uses the simple past with \"just,\" the normal American choice where British English prefers the present perfect.",
+            "\"mop the floor\" is the standard collocation for cleaning a floor with a wet mop.",
+            "\"this floor\" points to the floor right under them, adding indignation."
           ]
         },
         "terms": [
           {
-            "term": "mop",
-            "chinese": "拖（地）；拖把",
-            "ipa": "/mɑp/",
-            "originalMeaning": "As a verb, to wash a floor with a wet mop; as a noun, the tool itself. Here the past tense “mopped” marks the job as just completed — the whole grievance is that the finished work is being undone.",
+            "term": "just + past tense",
+            "chinese": "刚刚（做了）",
+            "ipa": "/dʒʌst/",
+            "originalMeaning": "\"Just\" before a past verb means the action happened a moment ago; here it stresses that her work is brand-new and has already been ruined.",
             "synonyms": [
-              "swab (the floor)",
-              "wet-mop"
+              "only just",
+              "a minute ago",
+              "a moment ago"
             ],
             "antonyms": [
-              "dry (the floor)",
-              "leave dirty"
+              "ages ago",
+              "a long time ago"
             ],
             "examples": [
-              "I mopped the kitchen right before the guests arrived.",
-              "Mop up the spill before someone slips."
+              "I just sent you the file, so check your inbox.",
+              "She just left — you missed her by two minutes."
             ],
-            "historicalEvolution": "From Latin mappa “napkin, cloth” — the cloth on a stick became the tool, and the tool gave the verb in the 18th century."
+            "historicalEvolution": "\"Just\" came from Latin \"justus\" (\"right, exact\") via Old French; the temporal sense \"a moment ago\" developed from \"exactly\" by the 1600s."
           },
           {
-            "term": "just",
-            "chinese": "刚刚（强调时间之近）",
-            "ipa": "/dʒʌst/",
-            "originalMeaning": "Placed before a past-tense verb, “just” shrinks the gap between the action and now: not earlier today, but minutes or seconds ago. It is doing emotional work here — the shorter the gap, the worse the offense.",
+            "term": "mop the floor",
+            "chinese": "拖地",
+            "ipa": "/ˈmɑp ðə ˈflɔr/",
+            "originalMeaning": "To clean a floor with a mop and water; here it is the chore she has just finished.",
             "synonyms": [
-              "a moment ago",
-              "only just"
+              "wash the floor",
+              "clean the floor"
             ],
             "antonyms": [
-              "long ago",
-              "way back"
+              "track dirt in",
+              "dirty the floor"
             ],
             "examples": [
-              "I just washed the car and now it’s raining.",
-              "She just left — you missed her by a minute."
+              "Can you mop the floor after we finish cooking?",
+              "We mop the floors every Saturday morning."
             ],
-            "historicalEvolution": "From Latin justus “lawful, right”; the “very recently” sense grew out of “exactly, precisely (now)” in early modern English."
+            "historicalEvolution": "\"Mop\" is recorded from the 15th century as a noun, of uncertain origin; the verb \"to mop\" follows in the 1700s. The idiom \"mop the floor with someone\" (beat badly) is a later, separate figurative use."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ dʒʌst mɑpt ðɪs flɔr/",
-          "fastIpa": "/aɪ dʒəs mɑpt ðɪs flɔr/",
-          "carefulSpeakerGuide": "I JUST / MOPPED this FLOOR",
+          "slowIpa": "/aɪ ˈdʒʌst ˈmɑpt ðɪs ˈflɔr/",
+          "fastIpa": "/aɪ ˈdʒʌs ˈmɑpt̚ ðɪs ˈflɔr/",
+          "carefulSpeakerGuide": "i JUST MOPPED this FLOOR",
           "fastSpeechFeatures": [
-            "“Just” loses its final /t/ before the /m/ of “mopped” in fluent speech: /dʒəs mɑpt/."
+            "\"just mopped\": the /t/ of \"just\" drops between /s/ and /m/, giving \"jus mopped.\"",
+            "\"mopped this\": the past-tense /t/ is unreleased before /ð/.",
+            "\"floor\": rhotic /ɔr/, with a full r-colored ending."
           ],
-          "intonationAndChunking": "I JUST MOPPED this FLOOR ↘ — stress piles onto “just” and “mopped,” the two words that carry the complaint.",
-          "keyDifference": "Careful delivery keeps the /t/ of “just”; fluent delivery drops it into “mopped,” and the sentence comes out as one indignant burst."
+          "intonationAndChunking": "I just MOPPED / this FLOOR ↘ — can be one group; stress on \"mopped\" and a strong fall on \"floor,\" the information focus.",
+          "keyDifference": "Carefully, every consonant in \"just mopped\" is sounded; fluently the /t/ of \"just\" disappears and \"mopped\" ends in a held /t/, so the line moves quickly to the indignant \"FLOOR.\""
         },
-        "naturalSpeechIpa": "/aɪ dʒəs mɑpt ðɪs flɔr/",
         "grammar": {
-          "structure": "A simple declarative clause: subject (I) + adverb (just) + verb phrase (mopped) + object (this floor).",
+          "structure": "Main clause: subject (I) + adverb (just) + simple-past verb (mopped) + object noun phrase (this floor).",
           "points": [
             {
-              "label": "Just + simple past",
+              "label": "Simple past with \"just\"",
               "excerpt": "just mopped",
-              "explanation": "American English uses the simple past with “just” for very recent completion where British English typically requires the present perfect (“I’ve just mopped”). The adverb, not the tense, carries the “moments ago” meaning."
+              "explanation": "American English uses the simple past with \"just\" for an action completed moments ago; \"I've just mopped\" is also correct but sounds more British or more formal."
+            },
+            {
+              "label": "Demonstrative determiner",
+              "excerpt": "this floor",
+              "explanation": "\"This\" points to the floor they are standing on, making the complaint immediate and specific instead of a general \"the floor.\""
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright indoor daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman in an apron grips a mop and points at a muddy footprint on the spotless wet floor she has just finished mopping, indignant."
+        "imagePrompt": "Photorealistic 16:9 photo, wide shot of a shiny freshly mopped kitchen floor with a mop and bucket in the corner, a frustrated woman gesturing at a single fresh muddy footprint in the middle, natural afternoon window light reflecting off the wet floor; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈdʒʌs ˈmɑpt̚ ðɪs ˈflɔr/"
       }
     },
     {
       "id": "03",
       "text": "Chill out.",
       "speaker": "对方",
-      "ipa": "/tʃɪl aʊt/",
+      "ipa": "/ˈtʃɪˈlaʊt̚/",
       "image": "rednote/betty-ep61/03.webp",
       "sourcePanels": [
         4
       ],
       "focus": "Chill out",
       "analysis": {
-        "translation": "冷静点，别激动。",
+        "translation": "淡定点。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — “chill out” is everyday American slang for “calm down, stop overreacting.” In the video this half-line is not Betty’s: it is the muddy-shoe offender cutting in while she is still speaking, which is why the burned-in caption glues it to her sentence. Said to someone with a legitimate complaint, it is dismissive — it tells the angry person their anger is the problem.",
+          "explanation": "Yes — \"Chill out\" is a very common, distinctly American-origin slang imperative telling someone to calm down; casual, and it can sound dismissive when said to an angry person.",
           "evidence": [
-            "“Chill out” is a well-established American phrasal verb for relaxing or calming down, common since the 1980s.",
-            "As a bare imperative it functions as a brush-off, softer in wording than “shut up” but similar in effect."
+            "\"Chill out\" arose in American slang and is still most strongly associated with American speech.",
+            "Said to someone who is upset, it minimizes their anger, which is exactly the dismissive tone here.",
+            "A more neutral American alternative is \"Relax\" or \"Calm down.\""
           ]
         },
         "terms": [
           {
             "term": "chill out",
-            "chinese": "冷静点；放松点，别激动",
-            "ipa": "/tʃɪl aʊt/",
-            "originalMeaning": "To calm down and stop being upset or tense. Literally “cool down” — anger is pictured as heat, so chilling is the cure. As a command to an angry person it often backfires, because it dismisses the complaint instead of answering it.",
+            "chinese": "冷静点；别激动",
+            "ipa": "/ˈtʃɪl ˈaʊt/",
+            "originalMeaning": "Phrasal verb meaning to calm down or relax; as an imperative to an angry person it tells them they are overreacting, which is how it is used here.",
             "synonyms": [
               "calm down",
               "relax",
@@ -192,480 +203,527 @@
             "antonyms": [
               "freak out",
               "lose it",
-              "blow up"
+              "flip out"
             ],
             "examples": [
-              "Chill out — it’s just a scratch on the car.",
-              "We chilled out at the lake all weekend."
+              "Chill out — the movie doesn't start for another twenty minutes.",
+              "We just chilled out at home all weekend."
             ],
-            "historicalEvolution": "“Chill” (cool) plus the completive particle “out”; the slang sense spread through 1980s American youth speech from the older “cool down” metaphor for anger."
+            "historicalEvolution": "\"Chill\" (to become cold) is Old English; the slang \"chill out\" (to calm down, relax) is recorded in American English from about the late 1970s and spread widely through hip-hop and youth culture in the 1980s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/tʃɪl aʊt/",
-          "fastIpa": "/tʃɪl aʊt/",
+          "slowIpa": "/ˈtʃɪl ˈaʊt/",
+          "fastIpa": "/ˈtʃɪˈlaʊt̚/",
           "carefulSpeakerGuide": "CHILL OUT",
           "fastSpeechFeatures": [
-            "Delivered flat and quick — the dismissiveness is in the level tone, not in any reduction."
+            "\"Chill out\": the dark /l/ links into \"out,\" sounding like \"chi-lout.\"",
+            "\"out\": final /t/ is usually unreleased."
           ],
-          "intonationAndChunking": "CHILL OUT ↘ — a flat, level fall; the bored tone is the message.",
-          "keyDifference": "Careful and fluent delivery are the same two syllables; what changes is attitude, carried entirely by tone."
+          "intonationAndChunking": "Chill OUT ↘ — one thought group with a fall on \"out,\" the stressed particle.",
+          "keyDifference": "Carefully the two words are separate; fluently the /l/ carries straight into \"out\" and the final /t/ is held, not popped."
         },
-        "naturalSpeechIpa": "/tʃɪl aʊt/",
         "grammar": {
-          "structure": "A bare imperative: phrasal verb (chill out) with the subject “you” understood. Imperatives this short are either friendly advice or a brush-off — context and tone decide.",
+          "structure": "Imperative clause: phrasal verb (chill + particle out), subject \"you\" understood.",
           "points": [
             {
-              "label": "Phrasal-verb imperative",
-              "excerpt": "Chill out",
-              "explanation": "The particle “out” completes the verb: “chill” alone means to cool something, while “chill out” is the idiom for a person calming down. Dropping the subject is normal for imperatives."
+              "label": "Imperative of a phrasal verb",
+              "excerpt": "Chill out.",
+              "explanation": "The base form gives a direct instruction with \"you\" understood; the particle \"out\" turns \"chill\" (make cold) into \"calm down,\" and in phrasal verbs like this the particle takes the main stress."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright indoor daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a man standing in a doorway with muddy sneakers waves one hand dismissively at an angry woman holding a mop, telling her to calm down."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot in a home kitchen, a relaxed young man in dirty sneakers raising both palms in a calming gesture toward an angry woman holding a mop, a muddy footprint on the wet floor between them, soft natural daylight; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtʃɪˈlaʊt̚/"
       }
     },
     {
       "id": "04",
       "text": "It's just a little dirt.",
       "speaker": "对方",
-      "ipa": "/ɪts dʒəs ə ˈlɪɾəl dɜrt/",
+      "ipa": "/ɪts ˈdʒʌstə ˈlɪɾl̩ ˈdɝt̚/",
       "image": "rednote/betty-ep61/04.webp",
       "sourcePanels": [
         5
       ],
       "focus": "a little dirt",
       "analysis": {
-        "translation": "不就是有点脏嘛。",
+        "translation": "就一点土而已嘛。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — this is the standard American minimizing move: “it’s just a little X” shrinks the problem to excuse it. “Dirt” here means loose soil tracked in on a shoe, not filth in general. The sentence is natural; its function is the problem — it answers her complaint by denying there is anything to complain about.",
+          "explanation": "Yes — natural casual speech; \"dirt\" for loose soil or grime tracked inside is the usual American word, where British speakers would often say \"mud\" or \"a bit of dirt.\"",
           "evidence": [
-            "“Just” before a noun phrase is the classic downtoner: “just a scratch,” “just a little dirt.”",
-            "“A little + uncountable noun” (dirt, water, damage) is the ordinary quantity frame."
+            "\"dirt\" meaning soil or grime is especially American; British English uses \"dirt\" more for general filth and \"earth/soil\" for the ground.",
+            "\"just a little\" is the standard minimizing phrase, like \"It's just a scratch.\"",
+            "\"a little dirt\" treats \"dirt\" as uncountable, which is correct."
           ]
         },
         "terms": [
           {
-            "term": "dirt",
-            "chinese": "泥土；脏东西",
-            "ipa": "/dɜrt/",
-            "originalMeaning": "Loose earth or soil, and by extension any dirty substance tracked onto a clean surface. In American English “dirt” is the everyday word (a dirt road, dirt on your shoes); the more formal or British-leaning word would be “soil.”",
+            "term": "It's just a little...",
+            "chinese": "不就是一点……而已",
+            "ipa": "/ɪts ˈdʒʌst ə ˈlɪtl̩/",
+            "originalMeaning": "A minimizing formula that downplays a problem as small and not worth fussing over; here he dismisses the mess he made.",
             "synonyms": [
-              "soil",
-              "mud (when wet)",
-              "grime (for a dirty film)"
+              "it's only a bit of",
+              "it's no big deal"
             ],
             "antonyms": [
-              "cleanliness"
+              "it's a huge mess",
+              "it's a big deal"
             ],
             "examples": [
-              "Wipe the dirt off your shoes at the door.",
-              "There’s dirt all over the back seat."
+              "Don't cry, it's just a little scratch.",
+              "It's just a little rain — we can still walk to the store."
             ],
-            "historicalEvolution": "From Old Norse drit “excrement,” softened over centuries into the general word for earth and filth."
+            "historicalEvolution": "Built from ordinary words; \"just\" as a minimizer (\"merely, only\") is recorded from the 17th century."
           },
           {
-            "term": "just a little",
-            "chinese": "只是一点点（缩小问题的说法）",
-            "ipa": "/dʒʌst ə ˈlɪtəl/",
-            "originalMeaning": "A minimizing package: “just” says “nothing more than,” and “a little” says the amount is small. Together they are the go-to American formula for talking a problem down — which is why the listener hears it as an excuse.",
+            "term": "dirt",
+            "chinese": "泥土；脏东西",
+            "ipa": "/ˈdɝt/",
+            "originalMeaning": "Loose soil, mud, or grime, especially when it gets somewhere it shouldn't; here, the mud from his sneaker on the clean floor.",
             "synonyms": [
-              "only a bit of",
-              "nothing but a little"
+              "mud",
+              "grime",
+              "soil"
             ],
-            "antonyms": [
-              "a whole lot of",
-              "a serious amount of"
-            ],
+            "antonyms": [],
             "examples": [
-              "It’s just a little rain — we can still walk.",
-              "There’s just a little damage to the bumper."
+              "Kick the dirt off your boots before you come in.",
+              "The kids came home covered in dirt from the park."
             ],
-            "historicalEvolution": "“Just” in the sense “merely, only” developed from “exactly, no more than” — the precision word became the minimizing word."
+            "historicalEvolution": "From Middle English \"drit\" (excrement, filth), of Old Norse origin; the sense \"soil, earth\" became common in American English by the 18th–19th centuries."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪts dʒʌst ə ˈlɪtəl dɜrt/",
-          "fastIpa": "/ɪts dʒəs ə ˈlɪɾəl dɜrt/",
-          "carefulSpeakerGuide": "IT'S JUST / a LIT-tle DIRT",
+          "slowIpa": "/ɪts ˈdʒʌst ə ˈlɪtl̩ ˈdɝt/",
+          "fastIpa": "/ɪts ˈdʒʌstə ˈlɪɾl̩ ˈdɝt̚/",
+          "carefulSpeakerGuide": "it's JUST a LIT-tle DIRT",
           "fastSpeechFeatures": [
-            "The /t/ in “little” flaps in fluent American speech: /ˈlɪɾəl/.",
-            "“Just” reduces to /dʒəs/ before the following vowel."
+            "\"just a\": /t/ links into the schwa, \"jus-ta.\"",
+            "\"little\": the middle /t/ flaps to [ɾ] before syllabic /l̩/, \"lid-dle.\"",
+            "\"dirt\": rhotic /ɝ/ and an unreleased final /t/."
           ],
-          "intonationAndChunking": "IT'S JUST a LIT-tle DIRT ↘ — the stress pattern shrugs: light on “just,” dismissive fall on “dirt.”",
-          "keyDifference": "Careful delivery keeps a crisp /t/ in “little” and a full “just”; fluent delivery flaps “little” and clips “just,” making the whole excuse sound even more casual."
+          "intonationAndChunking": "It's JUST a little DIRT ↘ — one group; stress on \"just\" (minimizing) and the fall on \"dirt.\"",
+          "keyDifference": "Carefully \"little\" has a crisp /t/; in casual American speech it becomes a flap, and \"just a\" fuses, so the line sounds light and offhand."
         },
-        "naturalSpeechIpa": "/ɪts dʒəs ə ˈlɪɾəl dɜrt/",
         "grammar": {
-          "structure": "A declarative clause with dummy subject contraction: It’s (= it is) + just + noun phrase (a little dirt) as complement.",
+          "structure": "Main clause: subject + contracted copula (It's) + focusing adverb (just) + noun phrase complement (a little dirt).",
           "points": [
             {
-              "label": "Downtoning just",
-              "excerpt": "just a little dirt",
-              "explanation": "“Just” here is not the time adverb of the previous line (“I just mopped”) but the minimizer “merely.” Same word, two jobs — position decides: before a verb it is time, before a noun phrase it is scale."
+              "label": "Focusing adverb (minimizer)",
+              "excerpt": "just",
+              "explanation": "\"Just\" here means \"only, merely,\" shrinking the importance of what follows; it is not the time sense \"a moment ago.\""
+            },
+            {
+              "label": "Quantifier with uncountable noun",
+              "excerpt": "a little dirt",
+              "explanation": "\"A little\" goes with uncountable nouns (dirt, water) and means \"a small amount\"; with countable nouns you would need \"a few.\""
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright indoor daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a muddy footprint and scattered dirt on an otherwise gleaming kitchen floor, a man shrugging with open palms as if to say the mess is nothing."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a muddy sneaker print on a spotless wet kitchen floor, a man's dirty sneaker in frame and his hand casually waving it off, an annoyed woman's feet and mop visible at the edge, soft natural light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪts ˈdʒʌstə ˈlɪɾl̩ ˈdɝt̚/"
       }
     },
     {
       "id": "05",
       "text": "Chill out.",
       "speaker": "对方",
-      "ipa": "/tʃɪl aʊt/",
+      "ipa": "/ˈtʃɪˈlaʊt̚/",
       "image": "rednote/betty-ep61/05.webp",
       "sourcePanels": [
         5
       ],
       "focus": "Chill out",
       "analysis": {
-        "translation": "冷静点嘛。",
+        "translation": "别那么激动嘛。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — the same brush-off, repeated as the punchline of his full line: “It’s just a little dirt — chill out.” Repeating the command after the excuse is a common American pattern (minimize, then instruct), and it is exactly what makes Betty snap in the next beat. The caption shows the two parts run together; they are two utterances and are carded separately.",
+          "explanation": "Yes — repeated here, \"Chill out\" is common American slang for \"calm down,\" and repeating it to an angry person sounds deliberately dismissive.",
           "evidence": [
-            "Repeating an imperative after an explanation is a natural spoken pattern: excuse first, command second.",
-            "The flat repeat, unchanged in wording, signals he is not engaging with her point at all."
+            "\"Chill out\" originated in American slang and remains a standard casual American imperative.",
+            "Saying it twice is typical of someone brushing off a complaint instead of apologizing.",
+            "In a calmer exchange Americans might say \"Relax\" or \"It's fine.\""
           ]
         },
         "terms": [
           {
             "term": "chill out",
-            "chinese": "冷静点；放松点，别激动",
-            "ipa": "/tʃɪl aʊt/",
-            "originalMeaning": "To calm down and stop being upset. Repeated verbatim after “It’s just a little dirt,” it stops being advice and becomes a verdict: your reaction, not my mud, is the issue.",
+            "chinese": "冷静点；淡定",
+            "ipa": "/ˈtʃɪl ˈaʊt/",
+            "originalMeaning": "Phrasal verb meaning to calm down or relax; told to someone already angry, it implies they are overreacting, which is how he uses it here.",
             "synonyms": [
               "calm down",
               "relax",
-              "take it easy"
+              "settle down"
             ],
             "antonyms": [
               "freak out",
-              "lose it",
-              "blow up"
+              "blow up",
+              "lose your cool"
             ],
             "examples": [
-              "I told him to chill out and he just got angrier.",
-              "Chill out, the stain will wash off."
+              "Everybody chill out, we'll figure out the reservation.",
+              "After finals I just want to chill out for a week."
             ],
-            "historicalEvolution": "“Chill” (cool) plus the completive particle “out”; the slang sense spread through 1980s American youth speech from the older “cool down” metaphor for anger."
+            "historicalEvolution": "Slang \"chill out\" is recorded in American English from about the late 1970s, popularized in the 1980s; it extends \"chill\" (to cool) to cooling one's temper."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/tʃɪl aʊt/",
-          "fastIpa": "/tʃɪl aʊt/",
+          "slowIpa": "/ˈtʃɪl ˈaʊt/",
+          "fastIpa": "/ˈtʃɪˈlaʊt̚/",
           "carefulSpeakerGuide": "CHILL OUT",
           "fastSpeechFeatures": [
-            "Second delivery is flatter and slower than the first — repetition itself is the emphasis."
+            "\"Chill out\": /l/ links to the vowel of \"out\": \"chi-lout.\"",
+            "\"out\": unreleased final /t/."
           ],
-          "intonationAndChunking": "CHILL OUT ↘ — an even flatter fall than the first time; the repeat says “I’m not discussing this.”",
-          "keyDifference": "Nothing reduces in either delivery; the difference between the careful and fluent versions is pure attitude — slower and flatter the second time."
+          "intonationAndChunking": "Chill OUT ↘ — a single group with a low, flat fall when repeated, which sounds bored and dismissive.",
+          "keyDifference": "Careful speech separates the words; fluent speech runs them together, and a repeated \"chill out\" is often said lower and flatter."
         },
-        "naturalSpeechIpa": "/tʃɪl aʊt/",
         "grammar": {
-          "structure": "A bare imperative (phrasal verb, subject “you” understood), repeated as a complete turn after the excuse.",
+          "structure": "Imperative clause: phrasal verb (chill out) with understood subject \"you.\"",
           "points": [
             {
-              "label": "Repetition as emphasis",
-              "excerpt": "Chill out",
-              "explanation": "English often repeats an imperative word-for-word instead of intensifying it (“Sit. Sit.” / “Chill out. Chill out.”). The repeat closes the discussion rather than adding information."
+              "label": "Imperative of a phrasal verb",
+              "excerpt": "Chill out.",
+              "explanation": "The bare verb gives a command; the particle \"out\" changes the meaning to \"calm down\" and carries the stress, as in \"calm DOWN\" or \"back OFF.\""
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright indoor daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a man leans against a kitchen counter with a tissue in hand, repeating a dismissive calm-down gesture toward an exasperated woman with a mop."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young man in a kitchen shrugging with an unbothered smile while a woman glares at him, mop in hand, a muddy footprint visible on the shiny floor, warm natural window light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtʃɪˈlaʊt̚/"
       }
     },
     {
       "id": "06",
       "text": "Pick that up right now.",
       "speaker": "Betty",
-      "ipa": "/pɪk ðəɾ ʌp raɪt naʊ/",
+      "ipa": "/ˈpɪk ðæɾ ˈʌp ˈraɪt̚ ˈnaʊ/",
       "image": "rednote/betty-ep61/06.webp",
       "sourcePanels": [
         6
       ],
       "focus": "Pick that up",
       "analysis": {
-        "translation": "马上把那个捡起来！",
+        "translation": "马上给我捡起来。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a direct American command, sharpened twice: the separable phrasal verb “pick up” with the pronoun-like “that” in the middle, and “right now” as the urgency closer. This is the tone of a parent or an angry roommate, not a polite request — which is the point of the scene.",
+          "status": "shared",
+          "explanation": "Yes — a natural, firm command anywhere in English; \"right now\" adds urgency and is especially frequent in American speech, but the wording is not unique to it.",
           "evidence": [
-            "With a pronoun object, “pick it/that up” (object inside the phrasal verb) is the only natural order.",
-            "“Right now” at the end of an imperative is the standard urgency intensifier, stronger than “now” alone."
+            "\"Pick that up\" puts the pronoun object between verb and particle, as it must.",
+            "\"right now\" is the normal intensified \"now\" in commands, typical of parents and angry roommates.",
+            "Strictly, dirt is wiped or cleaned up rather than picked up; \"Clean that up right now\" fits dirt better, but \"pick that up\" works if she means the clumps or the tissues."
           ]
         },
         "terms": [
           {
             "term": "pick up",
-            "chinese": "捡起；拾起",
-            "ipa": "/pɪk ʌp/",
-            "originalMeaning": "To lift something off the ground or a surface. It is separable: with a pronoun the object must split the verb (“pick it up,” never “pick up it”). Here it is an order to undo a mess he made.",
+            "chinese": "捡起来",
+            "ipa": "/ˈpɪk ˈʌp/",
+            "originalMeaning": "Phrasal verb meaning to lift something from a surface, often to tidy it away; here she orders him to remove the mess he brought in.",
             "synonyms": [
-              "lift up",
-              "grab (off the floor)"
+              "clean up",
+              "gather up",
+              "lift"
             ],
             "antonyms": [
-              "put down",
-              "drop"
+              "drop",
+              "leave",
+              "put down"
             ],
             "examples": [
-              "Pick up your towels off the bathroom floor.",
-              "She picked up the receipt and read it."
+              "Please pick up your toys before dinner.",
+              "Can you pick that receipt up off the floor?"
             ],
-            "historicalEvolution": "“Pick” (from a Germanic word for pricking/pecking) plus “up”; the phrasal verb is recorded from the 14th century and later grew dozens of extra senses (learn, collect, improve)."
+            "historicalEvolution": "\"Pick\" (Middle English) plus \"up\"; \"pick up\" in the sense \"lift from the ground\" is recorded from the 14th–15th centuries, with many later senses (collect, learn, improve)."
           },
           {
             "term": "right now",
             "chinese": "马上；立刻",
-            "ipa": "/raɪt naʊ/",
-            "originalMeaning": "Immediately, this instant. “Right” is an intensifier on “now” — the same right as in “right here.” At the end of a command it removes all scheduling freedom.",
+            "ipa": "/ˈraɪt ˈnaʊ/",
+            "originalMeaning": "Immediately, at this very moment; in a command it signals that delay won't be tolerated.",
             "synonyms": [
               "immediately",
-              "this instant",
+              "this minute",
               "at once"
             ],
             "antonyms": [
               "later",
+              "eventually",
               "whenever"
             ],
             "examples": [
-              "Come here right now.",
-              "I need that report right now, not tomorrow."
+              "I need you to call me back right now.",
+              "Right now I'm too tired to cook."
             ],
-            "historicalEvolution": "“Right” as an intensifier (“exactly, completely”) is Old English rihte; “right now” as an urgency formula is firmly modern American in flavor."
+            "historicalEvolution": "\"Right\" as an intensifier meaning \"exactly\" is old; \"right now\" has been common in American speech since at least the 19th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/pɪk ðæt ʌp raɪt naʊ/",
-          "fastIpa": "/pɪk ðəɾ ʌp raɪt naʊ/",
+          "slowIpa": "/ˈpɪk ðæt ˈʌp ˈraɪt ˈnaʊ/",
+          "fastIpa": "/ˈpɪk ðæɾ ˈʌp ˈraɪt̚ ˈnaʊ/",
           "carefulSpeakerGuide": "PICK that UP / RIGHT NOW",
           "fastSpeechFeatures": [
-            "“That” weakens and its /t/ flaps against “up”: /ðəɾ ʌp/ — the object nearly disappears into the verb."
+            "\"that up\": the /t/ flaps before the vowel, \"tha-dup.\"",
+            "\"right now\": the /t/ is unreleased before /n/, \"righ' now.\"",
+            "\"Pick that\": /k/ links straight into /ð/ with little release."
           ],
-          "intonationAndChunking": "PICK that UP RIGHT NOW ↘ — two hammer blows: “up” and “now,” both falling hard.",
-          "keyDifference": "Careful delivery separates “pick / that / up”; fluent delivery glues “that up” into the verb with a flap, and “right now” carries the whole command’s force."
+          "intonationAndChunking": "Pick that UP / RIGHT NOW ↘ — two groups; heavy stress on \"up,\" then even, emphatic beats on \"right\" and \"now\" with a final fall.",
+          "keyDifference": "In careful speech each word is separate; fluently \"that up\" flaps into \"tha-dup\" and \"right\" loses its released /t/, so the command sounds clipped and fierce."
         },
-        "naturalSpeechIpa": "/pɪk ðəɾ ʌp raɪt naʊ/",
         "grammar": {
-          "structure": "An imperative with a separable phrasal verb: Pick + that (object) + up (particle), followed by the time adverbial “right now.” Subject “you” is understood.",
+          "structure": "Imperative clause: phrasal verb (Pick ... up) with pronoun object (that) between verb and particle + time adverbial (right now).",
           "points": [
             {
-              "label": "Object inside a separable phrasal verb",
+              "label": "Separable phrasal verb with pronoun object",
               "excerpt": "Pick that up",
-              "explanation": "“That” sits between the verb and its particle. With pronoun-type objects this split order is obligatory (“pick it up”), while a full noun can go either side (“pick up the tissue / pick the tissue up”)."
+              "explanation": "With a pronoun object, the pronoun must go between the verb and the particle; \"Pick up that\" is wrong, though \"Pick up that tissue\" is fine with a full noun."
             },
             {
-              "label": "Sentence-final right now",
+              "label": "Intensified time adverbial",
               "excerpt": "right now",
-              "explanation": "Placed after the verb phrase, “right now” sets the deadline at zero. Compare “Pick that up” (an instruction) with “Pick that up right now” (an ultimatum)."
+              "explanation": "\"Right\" intensifies \"now,\" turning a simple command into an urgent demand."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright indoor daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: an angry woman brandishes a mop and points at a crumpled tissue on a clean floor, ordering a man to pick it up immediately."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot in a kitchen, a stern woman with a mop pointing firmly at a clump of mud on the shiny wet floor while a young man reluctantly bends down, natural daylight from a window; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpɪk ðæɾ ˈʌp ˈraɪt̚ ˈnaʊ/"
       }
     },
     {
       "id": "07",
       "text": "I am not your maid.",
       "speaker": "Betty",
-      "ipa": "/aɪm nɑtʃʊr meɪd/",
+      "ipa": "/aɪ æm ˈnɑt̚ jɚ ˈmeɪd/",
       "image": "rednote/betty-ep61/07.webp",
       "sourcePanels": [
         8
       ],
       "focus": "your maid",
       "analysis": {
-        "translation": "我不是你的女佣！",
+        "translation": "我又不是你的保姆。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — “I’m not your maid” is a set American boundary-setting line, said when someone is expected to clean up after another adult. Betty uses the full, uncontracted “I am not” (written out in the caption) — the expanded form adds weight, like a verdict. The usual spoken form is “I’m not your maid,” with the same force.",
+          "status": "shared",
+          "explanation": "Yes — a very common complaint in American and other English; the full \"I am not\" instead of \"I'm not\" is deliberate emphasis, natural when angry.",
           "evidence": [
-            "The formula “I’m not your X” (maid, mother, secretary, servant) is the standard American way to refuse an assumed service role.",
-            "Full-form “I am not” instead of “I’m not” is a recognized emphasis device in arguments."
+            "\"I'm not your maid\" is a set complaint for refusing to clean up after someone; Americans also say \"I'm not your mom\" in the same situation.",
+            "Uncontracted \"am not\" puts strong stress on \"not\" or \"am,\" signaling anger.",
+            "\"maid\" is the everyday word for a paid house cleaner in this phrase."
           ]
         },
         "terms": [
           {
+            "term": "I'm not your maid",
+            "chinese": "我又不是你的保姆",
+            "ipa": "/aɪm ˈnɑt jɚ ˈmeɪd/",
+            "originalMeaning": "A set protest meaning \"cleaning up after you is not my job\"; here she refuses to clean the mess he made.",
+            "synonyms": [
+              "I'm not your mom",
+              "I'm not your servant",
+              "clean up after yourself"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Put your dishes in the sink — I'm not your maid.",
+              "I'm not your maid, so stop leaving socks all over the couch."
+            ],
+            "historicalEvolution": "\"Maid\" is a shortening of \"maiden\" (Old English \"mægden\"), meaning a young woman and later a female servant; the protest phrase is modern colloquial English."
+          },
+          {
             "term": "maid",
-            "chinese": "女佣；保姆（雇佣的家政女工）",
-            "ipa": "/meɪd/",
-            "originalMeaning": "A woman employed to clean and do housework. Claiming “I am not your maid” refuses the role itself: I may live with you, but cleaning up after you is not my job. The word is old-fashioned as a job title (house cleaner is commoner now) but fully alive in this idiom.",
+            "chinese": "女佣；保姆",
+            "ipa": "/ˈmeɪd/",
+            "originalMeaning": "A woman employed to clean and do housework; in this complaint it stands for someone whose job is cleaning up after others.",
             "synonyms": [
               "housekeeper",
-              "cleaning lady (informal)"
+              "cleaner",
+              "servant"
             ],
             "antonyms": [
-              "employer (the other side of the relation)"
+              "employer",
+              "boss"
             ],
             "examples": [
-              "Tell your brother I’m not his maid — he can wash his own dishes.",
-              "The hotel provides a daily maid service."
+              "The hotel maid left fresh towels on the bed.",
+              "They hired a maid to help after the baby was born."
             ],
-            "historicalEvolution": "Shortened from “maiden” (Old English mægden, a young woman); the servant sense narrowed in the 16th–17th centuries as young women were the typical domestic hires."
+            "historicalEvolution": "Shortened from \"maiden\" in Middle English; the sense \"female servant\" is recorded from the 14th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ æm nɑt jʊr meɪd/",
-          "fastIpa": "/aɪm nɑtʃʊr meɪd/",
-          "carefulSpeakerGuide": "I am NOT / your MAID",
+          "slowIpa": "/aɪ ˈæm ˈnɑt jʊr ˈmeɪd/",
+          "fastIpa": "/aɪ æm ˈnɑt̚ jɚ ˈmeɪd/",
+          "carefulSpeakerGuide": "i AM NOT your MAID",
           "fastSpeechFeatures": [
-            "In fluent speech “not your” palatalizes to /nɑtʃʊr/ — but here the uncontracted, deliberate delivery fights the reduction, which is the point."
+            "\"not your\": the /t/ is held (unreleased) before /j/; some speakers fuse it to \"notcher\" [nɑtʃɚ].",
+            "\"your\": weak form /jɚ/.",
+            "\"am\": kept full and uncontracted for emphasis instead of \"I'm.\""
           ],
-          "intonationAndChunking": "I am NOT your MAID ↘ — slow, even, final; each word lands separately like a gavel.",
-          "keyDifference": "Careful delivery is the performance here: full “I am,” separated words. The fluent reduced version (“I’m notcher maid”) would sound casual — she wants the opposite of casual."
+          "intonationAndChunking": "I am NOT / your MAID ↘ — strong stress on \"not\" and a decisive fall on \"maid,\" the focus.",
+          "keyDifference": "Neutral speech would contract to \"I'm not\"; here keeping \"am\" and hitting \"NOT\" hard is what makes the line sound angry, while \"your\" still reduces to /jɚ/."
         },
-        "naturalSpeechIpa": "/aɪm nɑtʃʊr meɪd/",
         "grammar": {
-          "structure": "A negative declarative clause: subject (I) + copula in full form (am) + negator (not) + noun-phrase complement (your maid).",
+          "structure": "Main clause: subject (I) + uncontracted copula (am) + negation (not) + noun phrase complement (your maid).",
           "points": [
             {
-              "label": "Uncontracted negation for emphasis",
+              "label": "Uncontracted negative for emphasis",
               "excerpt": "I am not",
-              "explanation": "English speakers expand contractions to add force: “I am not” and “I do not” sound deliberate and final where “I’m not” is neutral. The caption’s full form matches the finger-pointing delivery."
-            },
-            {
-              "label": "Possessive role refusal",
-              "excerpt": "your maid",
-              "explanation": "The possessive “your” assigns the role to the relationship — “the maid of yours.” The insult is the assumption that such a role exists between them."
+              "explanation": "Spoken English normally contracts to \"I'm not\"; using the full form puts heavy stress on the negation and signals firm, angry refusal."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright indoor daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a furious woman points a finger straight at a man in her kitchen, mop in her other hand, drawing a line with her whole posture."
+        "imagePrompt": "Photorealistic 16:9 photo, medium close-up of a woman in a kitchen holding a mop, arms crossed, glaring at a young man in muddy sneakers who looks guilty, shiny wet floor between them, natural window light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ æm ˈnɑt̚ jɚ ˈmeɪd/"
       }
     },
     {
       "id": "08",
       "text": "Get out of my kitchen.",
       "speaker": "Betty",
-      "ipa": "/ɡɛɾ ˈaʊɾə maɪ ˈkɪtʃən/",
+      "ipa": "/ˈɡɛɾ ˈaʊɾə maɪ ˈkɪtʃɪn/",
       "image": "rednote/betty-ep61/08.webp",
       "sourcePanels": [
         9
       ],
       "focus": "Get out",
       "analysis": {
-        "translation": "滚出我的厨房！",
+        "translation": "滚出我的厨房。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — “Get out of my kitchen” is a plain, forceful American expulsion order. “Get out” alone is already strong; adding “of my kitchen” claims the territory — the room is hers, and he is being removed from it. There is no softening (“please,” “could you”) because the relationship to the space, not politeness, is the message.",
+          "status": "shared",
+          "explanation": "Yes — a natural, blunt order in all varieties of English; \"Get out of my...\" is the standard angry way to kick someone out of a place.",
           "evidence": [
-            "“Get out of + place” is the standard expulsion formula (“get out of my room,” “get out of the car”).",
-            "The possessive “my” does the legal work: ownership of the space is the grounds for the order."
+            "\"Get out of my kitchen\" follows the set pattern \"Get out of my house/room/office.\"",
+            "\"my\" asserts ownership of the space, which adds to the anger.",
+            "In fast American speech \"out of\" is usually \"outta.\""
           ]
         },
         "terms": [
           {
-            "term": "get out",
-            "chinese": "出去；离开（命令语气）",
-            "ipa": "/ɡɛt aʊt/",
-            "originalMeaning": "To leave a place — as an imperative, an order to leave, ranging from playful (“get out of here!” between friends) to deadly serious. Tone and the possessive that follows decide which; here it is serious.",
+            "term": "get out of",
+            "chinese": "从……出去；滚出",
+            "ipa": "/ˈɡɛt ˈaʊt əv/",
+            "originalMeaning": "To leave a place, or, as a command, to order someone to leave immediately; here she throws him out of the kitchen.",
             "synonyms": [
               "leave",
-              "clear out",
-              "scram (slang, rude)"
+              "clear out of",
+              "get lost"
             ],
             "antonyms": [
-              "come in",
-              "stay"
+              "come into",
+              "stay in"
             ],
             "examples": [
-              "Get out of my office.",
-              "The lifeguard told everyone to get out of the water."
+              "Get out of the street — there's a car coming!",
+              "We need to get out of the city for a weekend."
             ],
-            "historicalEvolution": "“Get” in its old “move oneself” sense plus “out”; the expulsion imperative is centuries old and still the default."
+            "historicalEvolution": "\"Get\" is from Old Norse \"geta\"; \"get out\" meaning \"leave\" and the rude imperative \"Get out!\" are recorded from the 16th–17th centuries."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɡɛt aʊt əv maɪ ˈkɪtʃən/",
-          "fastIpa": "/ɡɛɾ ˈaʊɾə maɪ ˈkɪtʃən/",
-          "carefulSpeakerGuide": "GET OUT / of my KITCH-en",
+          "slowIpa": "/ˈɡɛt ˈaʊt əv maɪ ˈkɪtʃən/",
+          "fastIpa": "/ˈɡɛɾ ˈaʊɾə maɪ ˈkɪtʃɪn/",
+          "carefulSpeakerGuide": "GET OUT of my KITCH-en",
           "fastSpeechFeatures": [
-            "Both /t/s flap in the fluent run: “get out of” becomes /ɡɛɾ ˈaʊɾə/ — the command blurs into one gesture.",
-            "“Of” reduces to a bare schwa /ə/ after the flap."
+            "\"Get out\": the /t/ of \"get\" flaps before the vowel, \"ge-dout.\"",
+            "\"out of\": flapped /t/ and \"of\" reduced to /ə/, giving \"outta\" [ˈaʊɾə].",
+            "\"kitchen\": second syllable reduced to [ɪn] or [ən]."
           ],
-          "intonationAndChunking": "GET OUT of my KITCH-en ↘ — the first two words are the blow; the rest names the territory.",
-          "keyDifference": "Careful delivery gives “get out of” three crisp words; fluent delivery fuses them with flaps, and only “my kitchen” stays fully formed — the claim, not the command, gets the clarity."
+          "intonationAndChunking": "Get OUT of my KITCHen ↘ — one group; stress on \"out\" and the main fall on \"kitchen.\"",
+          "keyDifference": "Careful speech says \"get out of\" word by word; fluently it becomes \"ge-dout-ta,\" a fast, angry burst ending in a heavy \"KITCHen.\""
         },
-        "naturalSpeechIpa": "/ɡɛɾ ˈaʊɾə maɪ ˈkɪtʃən/",
         "grammar": {
-          "structure": "An imperative: verb phrase (get out) + prepositional phrase (of my kitchen) marking the space exited. Subject “you” understood.",
+          "structure": "Imperative clause: verb (Get) + particle (out) + prepositional phrase (of my kitchen).",
           "points": [
             {
-              "label": "Get out of + place",
-              "excerpt": "Get out of my kitchen",
-              "explanation": "“Out of” is the path preposition pair for leaving an enclosed space. The pattern extends: “get out of my way,” “get out of my sight” — the place can be physical or figurative."
+              "label": "Imperative",
+              "excerpt": "Get out of my kitchen.",
+              "explanation": "The bare verb gives a direct order with \"you\" understood; \"get out\" is preferred over \"leave\" because it is more forceful and colloquial."
+            },
+            {
+              "label": "Compound preposition",
+              "excerpt": "out of",
+              "explanation": "\"Out of\" expresses movement from inside a place; in American English \"of\" cannot be dropped here (\"get out my kitchen\" is nonstandard)."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright indoor daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman stands in her kitchen doorway pointing toward the exit, ordering a man out of the room, mop planted beside her like a staff."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot in a home kitchen, an angry woman pointing toward the doorway with one arm while holding a mop, a young man in dirty sneakers backing out of the room, gleaming wet floor, natural daylight; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡɛɾ ˈaʊɾə maɪ ˈkɪtʃɪn/"
       }
     },
     {
       "id": "09",
       "text": "And take this with you.",
       "speaker": "Betty",
-      "ipa": "/ən teɪk ðɪs wɪðʒə/",
+      "ipa": "/ən ˈteɪk ˈðɪs wɪð jə/",
       "image": "rednote/betty-ep61/09.webp",
       "sourcePanels": [
         11
       ],
       "focus": "take this with you",
       "analysis": {
-        "translation": "把这个也一起带走！",
+        "translation": "把这个也给我拿走。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the closing add-on order. Sentence-initial “And” is natural in spoken American English when stacking a final instruction onto a previous one (“Get out — and take this with you”). “This” is the crumpled tissue he threw at her; handing it back completes the expulsion: he leaves, and his trash leaves with him.",
+          "status": "shared",
+          "explanation": "Yes — natural everyday English; \"take this with you\" is the normal way to make someone carry something away as they leave, and the opening \"And\" adds a final angry jab.",
           "evidence": [
-            "Spoken English freely starts sentences with “And” to append one more item to a list of commands.",
-            "“Take X with you” is the fixed frame for removing something as you leave."
+            "\"take ... with you\" is the standard phrase for carrying something along when leaving.",
+            "Starting with \"And\" adds one more order to the previous \"Get out,\" a common spoken pattern.",
+            "\"this\" refers to an object she is holding or pointing at (the used tissue)."
           ]
         },
         "terms": [
           {
-            "term": "take this with you",
-            "chinese": "把这个（跟你）一起带走",
-            "ipa": "/teɪk ðɪs wɪð ju/",
-            "originalMeaning": "An instruction to remove an object as you go. The “with you” is not decoration: it ties the object’s departure to the person’s, which is why it works as a final insult — nothing of yours stays here.",
+            "term": "take something with you",
+            "chinese": "把……带走",
+            "ipa": "/ˈteɪk ... wɪð ju/",
+            "originalMeaning": "To carry something along when you leave a place; here she makes him take his dirty tissue as she throws him out.",
             "synonyms": [
-              "take it with you",
-              "take that along"
+              "bring along",
+              "carry off",
+              "take away"
             ],
             "antonyms": [
-              "leave it here"
+              "leave behind",
+              "leave here"
             ],
             "examples": [
-              "Here’s your jacket — take it with you, it’s cold out.",
-              "If you’re leaving, take this with you."
+              "Take an umbrella with you — it's supposed to rain.",
+              "Don't forget to take your charger with you."
             ],
-            "historicalEvolution": "“Take with” is an old Germanic pattern (compare German mitnehmen, one word); English keeps it as a verb-plus-preposition frame."
+            "historicalEvolution": "Built from ordinary words; \"take\" comes from Old Norse \"taka,\" and \"take ... with\" in the sense of carrying along is standard since Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ənd teɪk ðɪs wɪð ju/",
-          "fastIpa": "/ən teɪk ðɪs wɪðʒə/",
-          "carefulSpeakerGuide": "and TAKE this / WITH you",
+          "slowIpa": "/ænd ˈteɪk ˈðɪs wɪð ju/",
+          "fastIpa": "/ən ˈteɪk ˈðɪs wɪð jə/",
+          "carefulSpeakerGuide": "and TAKE THIS with you",
           "fastSpeechFeatures": [
-            "“With you” palatalizes in fluent speech to /wɪðʒə/.",
-            "Initial “and” reduces to /ən/ and glues onto “take.”"
+            "\"And\": weak form /ən/, the /d/ dropped before /t/.",
+            "\"with you\": often fused to [wɪðjə]; \"you\" reduces to /jə/.",
+            "\"this\": stressed and lengthened as she points at the object."
           ],
-          "intonationAndChunking": "and TAKE this WITH you ↘ — a final falling add-on; the sentence rides the momentum of the previous order.",
-          "keyDifference": "Careful delivery separates “with you” into two full words; fluent delivery fuses them to /wɪðʒə/ and reduces “and” to a whisper — the order sounds tossed after him as he goes."
+          "intonationAndChunking": "And TAKE THIS / with you ↘ — stress on \"take\" and especially \"this\" (the focus); \"with you\" trails off low.",
+          "keyDifference": "Careful speech gives \"And\" and \"you\" full vowels; fluently they shrink to /ən/ and /jə/ so the stress falls hard on \"THIS.\""
         },
-        "naturalSpeechIpa": "/ən teɪk ðɪs wɪðʒə/",
         "grammar": {
-          "structure": "An imperative coordinated with the previous command by sentence-initial “And”: take (verb) + this (object) + with you (accompaniment phrase). Subject “you” understood.",
+          "structure": "Coordinator (And) + imperative clause: verb (take) + object (this) + prepositional phrase (with you).",
           "points": [
             {
-              "label": "Sentence-initial And",
-              "excerpt": "And take this with you",
-              "explanation": "School grammar once banned starting a sentence with “and,” but spoken American English does it constantly to chain one more instruction or consequence onto what came before. The period before it is a pause, not a new topic."
+              "label": "Sentence-initial \"And\"",
+              "excerpt": "And",
+              "explanation": "Spoken English often starts a sentence with \"And\" to add one more point to what came before; here it tacks a final order onto \"Get out of my kitchen.\""
+            },
+            {
+              "label": "Imperative + accompaniment phrase",
+              "excerpt": "take this with you",
+              "explanation": "\"With you\" shows the object goes along with the person leaving; without it, \"take this\" would just mean \"accept this.\""
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright indoor daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman bends down, picks up a crumpled tissue from a clean floor, and holds it out toward a departing man, insisting he take it with him."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot at a kitchen doorway, a woman firmly thrusting a crumpled dirty tissue into the hand of a young man in muddy sneakers as he is leaving, shiny mopped floor behind them, natural daylight; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ən ˈteɪk ˈðɪs wɪð jə/"
       }
     }
   ]

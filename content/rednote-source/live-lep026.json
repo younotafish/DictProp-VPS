@@ -13,7 +13,7 @@
       "id": "01",
       "text": "Tell me exactly what happened and what you felt afterward.",
       "speaker": "医生",
-      "ipa": "/tɛl mi ɪɡˈzæktli wʌt ˈhæpənd ən wʌt ju fɛlt ˈæftɚwɚd/",
+      "ipa": "/ˈtɛl mi ɪɡˈzækli wʌt ˈhæpənd ən wʌtʃə ˈfɛlt ˈæftɚwɚd/",
       "image": "rednote/live-lep026/01.webp",
       "sourcePanels": [
         2,
@@ -21,91 +21,98 @@
       ],
       "focus": "exactly what happened",
       "analysis": {
-        "translation": "请把事情的经过，还有你当时的感受，原原本本地告诉我。",
+        "translation": "跟我具体说说当时发生了什么，之后有什么感觉。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — this is exactly how an American clinician opens an injury history. 'Tell me exactly…' asks for the mechanism of injury in the patient's own words, and pairing 'what happened' with 'what you felt' covers the two things an orthopedist needs first: the event and the symptoms.",
+          "explanation": "Yes — natural clinical speech; \"afterward\" without -s is the usual American spelling and pronunciation, where British English prefers \"afterwards\".",
           "evidence": [
-            "'Tell me exactly what happened' is a stock history-taking opener in American clinics.",
-            "Doctors routinely ask what the patient felt — a pop, a crack, numbness — because it changes the diagnosis."
+            "\"Afterward\" is the dominant American form; \"afterwards\" is more common in British English, though both are understood everywhere.",
+            "\"Tell me exactly what happened\" is a standard opener for a doctor or police officer taking a history.",
+            "The two embedded wh-clauses (\"what happened\", \"what you felt\") keep statement word order, as they should."
           ]
         },
         "terms": [
           {
             "term": "exactly what happened",
-            "chinese": "事情到底是怎么发生的（确切经过）",
-            "ipa": "/ɪɡˈzæktli wʌt ˈhæpənd/",
-            "originalMeaning": "A demand for the precise sequence of events, with no guessing or summarizing; 'exactly' rules out a vague version.",
+            "chinese": "具体发生了什么",
+            "ipa": "/ɪɡˈzæktli ˈwʌt ˈhæpənd/",
+            "originalMeaning": "The precise sequence of events, with no details left out; here the doctor wants a careful account of how the injury occurred.",
             "synonyms": [
-              "the full story",
-              "step by step what occurred"
+              "precisely what happened",
+              "the whole story"
             ],
             "antonyms": [
-              "roughly what happened",
-              "the gist"
+              "roughly what happened"
             ],
             "examples": [
-              "The officer asked him to write down exactly what happened.",
-              "Tell me exactly what happened after the car stopped."
+              "The insurance company wants to know exactly what happened before they pay the claim.",
+              "Nobody can agree on exactly what happened at the party."
             ],
-            "historicalEvolution": "'Exact' is from Latin exactus, 'precise, driven out to the measure'; the phrase became the standard prompt for a precise account."
+            "historicalEvolution": "\"Exactly\" (from Latin exactus \"precise\") has been used before wh-clauses for emphasis since the 1700s."
           },
           {
             "term": "afterward",
-            "chinese": "之后；事后",
+            "chinese": "之后；后来",
             "ipa": "/ˈæftɚwɚd/",
-            "originalMeaning": "After the event in question; here, in the minutes and hours following the injury.",
+            "originalMeaning": "At a later time, after the event just mentioned; here it means right after the injury.",
             "synonyms": [
               "afterwards",
-              "after that",
-              "later"
+              "later",
+              "after that"
             ],
             "antonyms": [
               "beforehand",
-              "at the time"
+              "earlier"
             ],
             "examples": [
-              "He felt dizzy right afterward.",
-              "The swelling appeared an hour afterward."
+              "We grabbed tacos afterward and talked about the movie.",
+              "She didn't feel nervous until afterward."
             ],
-            "historicalEvolution": "Old English æfterweard, 'toward the after part'; American English prefers the form without the final -s, British English often keeps 'afterwards'."
+            "historicalEvolution": "From Old English æfterweard; the -s form \"afterwards\" arose in Middle English. Today \"afterward\" is preferred in American English and \"afterwards\" in British English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/tɛl mi ɪɡˈzæktli wʌt ˈhæpənd ænd wʌt ju fɛlt ˈæftɚwɚd/",
-          "fastIpa": "/tɛl mi ɪɡˈzæktli wʌt ˈhæpənd ən wʌt ju fɛlt ˈæftɚwɚd/",
-          "carefulSpeakerGuide": "TELL me ex-ACT-ly / WHAT HAP-pened / and WHAT you FELT / AF-ter-ward",
+          "slowIpa": "/ˈtɛl mi ɪɡˈzæktli ˈwʌt ˈhæpənd | ænd ˈwʌt ju ˈfɛlt ˈæftɚwɚd/",
+          "fastIpa": "/ˈtɛl mi ɪɡˈzækli wʌt ˈhæpənd ən wʌtʃə ˈfɛlt ˈæftɚwɚd/",
+          "carefulSpeakerGuide": "tell me ex-ACT-ly what HAP-pened / and what you FELT AF-ter-ward.",
           "fastSpeechFeatures": [
-            "'And' reduces to /ən/ between the two parallel questions.",
-            "The two 'what' clauses keep parallel stress, like items on a checklist."
+            "\"exactly\": the /t/ between /k/ and /l/ is often dropped, [ɪɡˈzækli].",
+            "\"what you\": the /t/ and /j/ merge into /tʃ/, [wʌtʃə].",
+            "\"and\": weakens to [ən].",
+            "\"afterward\": both unstressed syllables have r-colored schwa, [ˈæftɚwɚd]."
           ],
-          "intonationAndChunking": "TELL me exactly WHAT happened / and WHAT you felt AF-terward ↘ — the focus moves from the event to the sensation.",
-          "keyDifference": "Careful delivery separates the two 'what' clauses; fluent delivery reduces 'and' and runs them as one intake question."
+          "intonationAndChunking": "Tell me exACTly what HAPpened ↘ / and what you FELT AFterward. ↘ — two thought groups; focus on exACTly, HAPpened and FELT.",
+          "keyDifference": "Careful speech separates \"what you\" and keeps every t; fluent clinical speech gives \"wha-chuh felt\" and \"ig-ZAK-lee\"."
         },
-        "naturalSpeechIpa": "/tɛl mi ɪɡˈzæktli wʌt ˈhæpənd ən wʌt ju fɛlt ˈæftɚwɚd/",
         "grammar": {
-          "structure": "Imperative 'Tell me' + two coordinated indirect questions: 'exactly what happened' and 'what you felt afterward'.",
+          "structure": "Imperative \"Tell\" + indirect object \"me\" + two coordinated wh-clauses as direct objects: \"exactly what happened\" and \"what you felt afterward\".",
           "points": [
             {
-              "label": "Indirect questions as objects",
-              "excerpt": "what happened and what you felt",
-              "explanation": "The doctor is not asking two direct questions; both are noun clauses serving as the object of 'tell me', so they keep statement word order ('what you felt', not 'what did you feel'). This embedding is what makes the request sound clinical rather than interrogating."
+              "label": "Embedded wh-clauses (indirect questions)",
+              "excerpt": "what you felt afterward",
+              "explanation": "Inside another sentence, a question keeps statement order: \"what you felt\", not \"what did you feel\". Learners often wrongly insert do-support here."
             },
             {
-              "label": "Precision adverb front-loaded",
-              "excerpt": "exactly what happened",
-              "explanation": "'Exactly' sits before the clause it sharpens, telling the patient in advance that approximations will not do — a mechanism-of-injury account needs the landing, the direction, and the sound, in order."
+              "label": "Coordination of object clauses",
+              "excerpt": "what happened and what you felt",
+              "explanation": "\"And\" joins two parallel wh-clauses, both objects of \"tell\". In the first, \"what\" is the subject, so no \"you\" is needed."
+            },
+            {
+              "label": "Imperative with indirect object",
+              "excerpt": "Tell me",
+              "explanation": "\"Tell\" takes the listener (\"me\") directly, without \"to\"; \"say\" could not be used this way (\"say me\" is wrong)."
             }
           ]
         },
-        "imagePrompt": "A doctor in a white coat sitting across from a young athlete in a clinic exam room, asking questions attentively, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a sports-medicine exam room: a calm doctor in a white coat sits on a stool, leaning forward attentively toward a young basketball player in a jersey sitting on the exam table with one sneaker off; soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtɛl mi ɪɡˈzækli wʌt ˈhæpənd ən wʌtʃə ˈfɛlt ˈæftɚwɚd/"
       }
     },
     {
       "id": "02",
       "text": "I landed awkwardly, rolled my right ankle, and heard a pop.",
       "speaker": "运动员",
-      "ipa": "/aɪ ˈlændɪd ˈɔkwɚdli roʊld maɪ raɪt ˈæŋkəl ən hɝd ə pɑp/",
+      "ipa": "/aɪ ˈlændɪd ˈɔkwɚdli ˈroʊl maɪ ˈraɪt ˈæŋkl̩ ən ˈhɝd ə ˈpɑp/",
       "image": "rednote/live-lep026/02.webp",
       "sourcePanels": [
         5,
@@ -113,41 +120,40 @@
       ],
       "focus": "rolled my right ankle",
       "analysis": {
-        "translation": "我落地时姿势不对，把右脚踝崴了，还听到了“啪”的一声。",
+        "translation": "我落地没站稳，右脚踝崴了，还听到“啪”的一声。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — a textbook American injury report, and the doctor reacts to exactly these details. 'Rolled my ankle' is the standard everyday term for an inversion sprain, and 'heard a pop' is the detail clinicians always ask about because it can signal a ligament tear or fracture.",
+          "explanation": "Yes — natural, vivid American sports-injury talk; \"rolled my ankle\" is the usual American phrase, where British speakers more often say \"went over on my ankle\" or \"turned my ankle\".",
           "evidence": [
-            "'Roll an ankle' is the universal American phrase for this injury, used by athletes and ER staff alike.",
-            "Reporting a 'pop' at the moment of injury is a recognized clinical detail, not casual color."
+            "\"Landed awkwardly\" is the standard description of a bad landing in sports reporting and conversation.",
+            "\"Roll your ankle\" is the everyday American expression for an inversion sprain.",
+            "\"Heard a pop\" is how Americans typically describe the sound at the moment of a ligament injury.",
+            "Three past-tense verbs in a series give a clear, fast sequence of events."
           ]
         },
         "terms": [
           {
-            "term": "roll one's ankle",
-            "chinese": "崴脚；脚踝扭伤",
-            "ipa": "/roʊl wʌnz ˈæŋkəl/",
-            "originalMeaning": "To twist the ankle inward or outward under body weight, spraining the ligaments; the standard lay term for an ankle sprain.",
+            "term": "roll your ankle",
+            "chinese": "崴脚；扭伤脚踝",
+            "ipa": "/ˈroʊl jɚ ˈæŋkəl/",
+            "originalMeaning": "To twist the ankle so the foot turns over, usually inward, often causing a sprain; here it is the injury from the bad landing.",
             "synonyms": [
-              "twist one's ankle",
-              "sprain one's ankle",
-              "turn one's ankle"
+              "twist your ankle",
+              "turn your ankle",
+              "sprain your ankle"
             ],
-            "antonyms": [
-              "break one's ankle",
-              "land cleanly"
-            ],
+            "antonyms": [],
             "examples": [
-              "She rolled her ankle on the uneven sidewalk.",
-              "He rolled his ankle in the first quarter and sat out the rest of the game."
+              "I rolled my ankle stepping off the curb and limped all the way home.",
+              "Tape your ankles if you've rolled them before."
             ],
-            "historicalEvolution": "'Roll' captures the foot turning over its edge like a wheel; the phrase became the ordinary sports-medicine shorthand for a lateral sprain."
+            "historicalEvolution": "\"Roll\" (from Old French roller) in the sense of turning over is old; \"roll an ankle\" as an injury term is a 20th-century, chiefly American usage."
           },
           {
             "term": "land awkwardly",
-            "chinese": "落地姿势别扭；落地没落稳",
-            "ipa": "/lænd ˈɔkwɚdli/",
-            "originalMeaning": "To come down from a jump in a bad position, so the body weight lands where the joint cannot handle it.",
+            "chinese": "落地姿势不对；没站稳",
+            "ipa": "/ˈlænd ˈɔkwɚdli/",
+            "originalMeaning": "To come down from a jump or fall in a clumsy, unbalanced position; here it explains how the ankle got hurt.",
             "synonyms": [
               "land badly",
               "come down wrong"
@@ -157,156 +163,167 @@
               "stick the landing"
             ],
             "examples": [
-              "He landed awkwardly after the rebound and grabbed his knee.",
-              "The gymnast landed awkwardly and stumbled forward."
+              "She landed awkwardly after the rebound and had to sit out the rest of the game.",
+              "The skier landed awkwardly and tore a ligament in his knee."
             ],
-            "historicalEvolution": "'Awkward' originally meant 'turned the wrong way' (Old Norse afugr); landing 'the wrong way' is its literal home territory."
+            "historicalEvolution": "\"Awkward\" comes from Middle English awk \"turned the wrong way\" plus -ward; the collocation with \"land\" is common in modern sports reporting."
           },
           {
-            "term": "a pop",
-            "chinese": "“啪”的一声（关节或韧带受伤时的声响）",
-            "ipa": "/ə pɑp/",
-            "originalMeaning": "A short, sharp sound from inside the joint at the moment of injury; patients report it and doctors record it.",
+            "term": "hear a pop",
+            "chinese": "听到“啪”的一声",
+            "ipa": "/ˈhɪr ə ˈpɑp/",
+            "originalMeaning": "To hear a short, sharp snapping sound, typically at the moment a ligament tears or a joint shifts; here it suggests a possibly serious injury.",
             "synonyms": [
-              "a snap",
-              "a crack"
+              "hear a snap",
+              "feel something give"
             ],
-            "antonyms": [
-              "silence",
-              "no sound"
-            ],
+            "antonyms": [],
             "examples": [
-              "I felt a pop in my shoulder when I threw the ball.",
-              "There was a pop, and then the knee swelled up."
+              "He felt his knee give out and heard a pop.",
+              "When I opened the jar, I heard a pop as the seal broke."
             ],
-            "historicalEvolution": "'Pop' is imitative — the word copies the sound; its use for joint noises follows naturally from that."
+            "historicalEvolution": "\"Pop\" is imitative of the sound, recorded since the 1400s; its use to describe injury sounds is common in modern sports medicine."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ ˈlændɪd ˈɔkwɚdli roʊld maɪ raɪt ˈæŋkəl ænd hɝd ə pɑp/",
-          "fastIpa": "/aɪ ˈlændɪd ˈɔkwɚdli roʊld maɪ raɪt ˈæŋkəl ən hɝd ə pɑp/",
-          "carefulSpeakerGuide": "I LAND-ed AWK-ward-ly, / ROLLED my RIGHT AN-kle, / and HEARD a POP",
+          "slowIpa": "/aɪ ˈlændɪd ˈɔkwɚdli | ˈroʊld maɪ ˈraɪt ˈæŋkəl | ænd ˈhɝd ə ˈpɑp/",
+          "fastIpa": "/aɪ ˈlændɪd ˈɔkwɚdli ˈroʊl maɪ ˈraɪt ˈæŋkl̩ ən ˈhɝd ə ˈpɑp/",
+          "carefulSpeakerGuide": "i LAND-ed AWK-ward-ly, / ROLLED my RIGHT AN-kle, / and HEARD a POP.",
           "fastSpeechFeatures": [
-            "The /t/ of 'landed' flaps to /d/ in General American.",
-            "The three verbs form a quick sequence; 'and' reduces to /ən/ before the last one."
+            "\"rolled my\": the /d/ is lost between /l/ and /m/, [ˈroʊl maɪ].",
+            "\"right ankle\": the /t/ is usually glottalized or flapped before the vowel, [ˈraɪʔ ˈæŋkl̩] or [ˈraɪɾ ˈæŋkl̩].",
+            "\"ankle\": the final syllable is a syllabic l, [ˈæŋkl̩].",
+            "\"heard a\": the /d/ links straight into the schwa, [ˈhɝdə]."
           ],
-          "intonationAndChunking": "I LAND-ed awkwardly, / ROLLED my right ankle, / and heard a POP ↘ — each step rises slightly, and the 'pop' takes the final focus as the most alarming detail.",
-          "keyDifference": "Careful delivery lists the three actions separately; fluent delivery links them into one rapid sequence, keeping 'pop' stressed at the end."
+          "intonationAndChunking": "I LANDed AWKwardly, ↗ / ROLLED my RIGHT ANkle, ↗ / and heard a POP. ↘ — a list of three; the first two rise to show more is coming, and the final group falls on POP.",
+          "keyDifference": "Careful speech keeps the -ed of \"rolled\" and a full t in \"right\"; fluent speech says \"role my rye-ANKle\", so the past tense is inferred from the other verbs."
         },
-        "naturalSpeechIpa": "/aɪ ˈlændɪd ˈɔkwɚdli roʊld maɪ raɪt ˈæŋkəl ən hɝd ə pɑp/",
         "grammar": {
-          "structure": "One clause with a three-part compound predicate: 'landed awkwardly', 'rolled my right ankle', 'heard a pop', sharing the subject 'I'.",
+          "structure": "Subject \"I\" + three coordinated past-tense verb phrases: \"landed awkwardly\", \"rolled my right ankle\", \"and heard a pop\".",
           "points": [
             {
-              "label": "Compound predicate as injury sequence",
+              "label": "Coordinated verb phrases with a shared subject",
               "excerpt": "landed awkwardly, rolled my right ankle, and heard a pop",
-              "explanation": "Three past-tense verbs under one subject replay the injury in chronological order — landing, twisting, sound. The order is the diagnosis: each step narrows what tissue may be damaged."
+              "explanation": "One subject governs three verbs in sequence, with \"and\" before the last and a serial (Oxford) comma, which is standard in American writing. This compact chain narrates the events in order."
+            },
+            {
+              "label": "Simple past for a sequence of events",
+              "excerpt": "landed",
+              "explanation": "The simple past presents completed actions one after another. The past progressive (\"was landing\") would background the action instead of narrating it."
             },
             {
               "label": "Possessive with body parts",
               "excerpt": "my right ankle",
-              "explanation": "English uses the possessive ('my ankle'), not the definite article, for the injured body part; 'right' then specifies which one, information a clinician always records."
+              "explanation": "English uses a possessive determiner with body parts (\"my ankle\"), not \"the ankle\" as Chinese might suggest."
             }
           ]
         },
-        "imagePrompt": "A young basketball player in a gray tank top sitting in a clinic exam room, explaining his injury to a doctor, his right ankle propped up, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 action shot on an indoor basketball court: a young player coming down from a jump lands with his right foot rolled sideways under him, face contorting in pain, as other players react; bright gym lighting, camera at mid-height. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈlændɪd ˈɔkwɚdli ˈroʊl maɪ ˈraɪt ˈæŋkl̩ ən ˈhɝd ə ˈpɑp/"
       }
     },
     {
       "id": "03",
       "text": "Could you keep playing or put weight on it?",
       "speaker": "医生",
-      "ipa": "/kʊd ju kip ˈpleɪɪŋ ɚ pʊt ˈweɪɾɑnɪt/",
+      "ipa": "/kʊdʒə ˈkip ˈpleɪɪn ɚ ˈpʊt ˈweɪɾ ɑn ɪt/",
       "image": "rednote/live-lep026/03.webp",
       "sourcePanels": [
         7
       ],
       "focus": "put weight on it",
       "analysis": {
-        "translation": "你还能继续打吗？脚能受力吗？",
+        "translation": "你当时还能接着打吗？或者能用这只脚撑住吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a natural clinical either/or question. 'Put weight on it' is the standard phrase for bearing weight on an injured leg, and being able to continue playing is a real triage marker: doctors use it to judge severity before any imaging.",
+          "status": "shared",
+          "explanation": "Yes — natural clinical wording; \"put weight on it\" is the standard phrase doctors use to ask whether an injured leg can bear load.",
           "evidence": [
-            "'Put weight on it' / 'bear weight' is the everyday and clinical phrase alike.",
-            "'Keep playing' asks about function right after the injury, a standard part of the history."
+            "\"Keep + -ing\" means continue doing something.",
+            "\"Put weight on\" a limb is the everyday medical phrase for bearing weight; the formal term is \"weight-bearing\".",
+            "\"Could you\" asks about past ability at the time of injury, not a request."
           ]
         },
         "terms": [
           {
-            "term": "put weight on it",
-            "chinese": "（让受伤的脚）受力；踩地承重",
-            "ipa": "/pʊt weɪt ɑn ɪt/",
-            "originalMeaning": "To stand or step on the injured leg so it bears body weight; a basic test of ankle and foot injuries.",
+            "term": "put weight on",
+            "chinese": "（让伤腿）承重；用力踩",
+            "ipa": "/ˈpʊt ˈweɪt ɑn/",
+            "originalMeaning": "To let a leg or foot carry some of your body weight; here the doctor asks whether the injured ankle could support him.",
             "synonyms": [
-              "bear weight on it",
-              "stand on it"
+              "bear weight on",
+              "stand on"
             ],
             "antonyms": [
-              "keep weight off it",
-              "stay off it"
+              "keep weight off",
+              "stay off"
             ],
             "examples": [
-              "The doctor told him not to put weight on it for two weeks.",
-              "Can you put weight on it, or does it buckle?"
+              "Try not to put weight on your knee for a few days.",
+              "She could put weight on her foot, so the trainer let her walk to the bench."
             ],
-            "historicalEvolution": "'Weight' is from Old English gewiht; the phrase turns body mass into a diagnostic load the joint either tolerates or refuses."
+            "historicalEvolution": "A compositional phrase; \"weight\" (Old English wiht) in the sense of bodily load is long standing, and the medical use is modern."
           },
           {
             "term": "keep playing",
-            "chinese": "继续打下去",
-            "ipa": "/kip ˈpleɪɪŋ/",
-            "originalMeaning": "To continue in the game after the injury instead of stopping; evidence the injury allowed some function.",
+            "chinese": "继续比赛；接着打",
+            "ipa": "/ˈkip ˈpleɪɪŋ/",
+            "originalMeaning": "To continue playing a game or sport without stopping; here it asks whether he stayed in the game after the injury.",
             "synonyms": [
-              "stay in the game",
-              "play through it"
+              "play on",
+              "stay in the game"
             ],
             "antonyms": [
-              "come out of the game",
+              "stop playing",
               "sit out"
             ],
             "examples": [
-              "He twisted his knee but kept playing until halftime.",
-              "If you can't keep playing, signal the coach."
+              "He twisted his wrist but kept playing until halftime.",
+              "The band kept playing even after the power flickered."
             ],
-            "historicalEvolution": "'Keep + -ing' for continuing an action is a core English pattern; in sports it marks playing on despite a problem."
+            "historicalEvolution": "\"Keep\" in the sense \"continue\" with an -ing form dates from the 1500s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/kʊd ju kip ˈpleɪɪŋ ɔr pʊt weɪt ɑn ɪt/",
-          "fastIpa": "/kʊd ju kip ˈpleɪɪŋ ɚ pʊt ˈweɪɾɑnɪt/",
-          "carefulSpeakerGuide": "COULD you KEEP PLAY-ing / or put WEIGHT on it?",
+          "slowIpa": "/kʊd ju ˈkip ˈpleɪɪŋ | ɔr ˈpʊt ˈweɪt ɑn ɪt/",
+          "fastIpa": "/kʊdʒə ˈkip ˈpleɪɪn ɚ ˈpʊt ˈweɪɾ ɑn ɪt/",
+          "carefulSpeakerGuide": "could you KEEP PLAY-ing / or PUT WEIGHT on it?",
           "fastSpeechFeatures": [
-            "'Put weight on it' links into /ˈweɪɾɑnɪt/ in fluent speech, with a flap.",
-            "'Or' reduces to /ɚ/ between the two options."
+            "\"Could you\": the /d/ and /j/ merge into /dʒ/, [kʊdʒə].",
+            "\"weight on it\": the /t/ flaps before the vowel and the words link, [ˈweɪɾɑnɪt].",
+            "\"or\": unstressed, it reduces to [ɚ]."
           ],
-          "intonationAndChunking": "Could you keep PLAY-ing / or put WEIGHT on it ↗ — the rise at the end holds the question open for either answer.",
-          "keyDifference": "Careful delivery separates 'weight on it'; fluent delivery flaps and links them while keeping the two alternatives distinct in stress."
+          "intonationAndChunking": "Could you keep PLAYing ↗ / or put WEIGHT on it? ↗ — two alternatives; with a rise on both, it means \"either one?\" rather than a choice between them.",
+          "keyDifference": "Careful speech separates \"could you\" and \"weight on it\"; fluent speech merges them into \"could-juh\" and \"way-don-it\"."
         },
-        "naturalSpeechIpa": "/kʊd ju kip ˈpleɪɪŋ ɚ pʊt ˈweɪɾɑnɪt/",
         "grammar": {
-          "structure": "Interrogative with modal 'could' + two alternative verb phrases joined by 'or': 'keep playing' / 'put weight on it'.",
+          "structure": "Yes/no question: modal \"Could\" + subject \"you\" + two coordinated verb phrases \"keep playing\" or \"put weight on it\".",
           "points": [
             {
-              "label": "'Could you' for a past ability check",
-              "excerpt": "Could you keep playing",
-              "explanation": "'Could' here is not politeness; it asks about past ability at the time of the injury. The modal compresses 'were you able to' into the form clinicians actually use."
+              "label": "Could for past ability",
+              "excerpt": "Could you",
+              "explanation": "\"Could\" here is the past of \"can\", asking about ability right after the injury. Without context it could be misread as a polite request."
             },
             {
-              "label": "Alternative question with 'or'",
+              "label": "Keep + -ing (continuation)",
+              "excerpt": "keep playing",
+              "explanation": "\"Keep\" takes an -ing form to mean continue; \"keep to play\" is wrong."
+            },
+            {
+              "label": "Coordination with or",
               "excerpt": "keep playing or put weight on it",
-              "explanation": "The two options are related but not identical — some athletes can stand yet cannot run — so the doctor asks both; 'or' offers them as separate checks under one question."
+              "explanation": "\"Or\" joins two verb phrases sharing \"Could you\"; either ability would be a useful sign. \"It\" refers back to the ankle."
             }
           ]
         },
-        "imagePrompt": "A doctor in a white coat asking a seated athlete a question in a clinic exam room, gesturing toward the athlete's ankle, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a clinic exam room: a doctor gestures toward the swollen right ankle of a young basketball player sitting on the exam table, asking a question, while the player looks down at his foot; soft natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kʊdʒə ˈkip ˈpleɪɪn ɚ ˈpʊt ˈweɪɾ ɑn ɪt/"
       }
     },
     {
       "id": "04",
       "text": "One step caused sharp pain, so my coach brought me here.",
       "speaker": "运动员",
-      "ipa": "/wʌn stɛp kɔzd ʃɑrp peɪn soʊ maɪ koʊtʃ brɔt mi hɪr/",
+      "ipa": "/ˈwʌn ˈstɛp ˈkɔz ˈʃɑrp ˈpeɪn soʊ maɪ ˈkoʊtʃ ˈbrɔt mi ˈhɪr/",
       "image": "rednote/live-lep026/04.webp",
       "sourcePanels": [
         8,
@@ -314,226 +331,220 @@
       ],
       "focus": "sharp pain",
       "analysis": {
-        "translation": "走了一步就钻心地疼，所以教练把我送来了。",
+        "translation": "我走了一步就一阵剧痛，所以教练把我送过来了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural patient language that gives the doctor two facts at once: weight-bearing failed immediately (one step was enough) and the pain quality was 'sharp', a descriptor clinicians distinguish from 'dull' or 'throbbing' when they judge what is injured.",
+          "status": "shared",
+          "explanation": "Yes — clear and natural, though slightly compact; in casual speech an American might say \"As soon as I took a step, I got this sharp pain, so my coach brought me in.\"",
           "evidence": [
-            "'Sharp pain' versus 'dull ache' is a standard distinction in American medical interviews.",
-            "'My coach brought me here' is the ordinary way athletes arrive at clinics."
+            "\"Sharp pain\" is the standard collocation for sudden, stabbing pain, as opposed to \"dull pain\".",
+            "Using \"One step\" as the subject of \"caused\" is concise and slightly written in tone; a person-subject (\"I took one step\") is more conversational.",
+            "\"Brought me here\" is natural; \"brought me in\" is a common alternative for a clinic."
           ]
         },
         "terms": [
           {
             "term": "sharp pain",
-            "chinese": "锐痛；刺痛；钻心的疼",
-            "ipa": "/ʃɑrp peɪn/",
-            "originalMeaning": "Sudden, intense, stabbing pain, as opposed to a dull, spreading ache; one of the basic pain-quality words doctors ask about.",
+            "chinese": "剧痛；刺痛",
+            "ipa": "/ˈʃɑrp ˈpeɪn/",
+            "originalMeaning": "Sudden, intense, stabbing pain, as opposed to a dull ache; here it is what he felt when he tried to walk.",
             "synonyms": [
               "stabbing pain",
               "shooting pain"
             ],
             "antonyms": [
               "dull ache",
-              "soreness",
-              "pressure"
+              "mild discomfort"
             ],
             "examples": [
-              "There's a sharp pain in my side when I breathe.",
-              "The sharp pain shot down his leg."
+              "I felt a sharp pain in my lower back when I lifted the box.",
+              "If the sharp pain comes back, call your doctor right away."
             ],
-            "historicalEvolution": "'Sharp' transfers the edge of a blade to a sensation; the metaphor for piercing pain is centuries old and remains the clinical lay term."
-          },
-          {
-            "term": "brought me here",
-            "chinese": "把我送到这儿来",
-            "ipa": "/brɔt mi hɪr/",
-            "originalMeaning": "To accompany or transport someone to the place of speaking; 'here' anchors the sentence in the clinic.",
-            "synonyms": [
-              "drove me here",
-              "took me in"
-            ],
-            "antonyms": [
-              "left me there",
-              "sent me home"
-            ],
-            "examples": [
-              "My sister brought me here after I fell.",
-              "The ambulance brought him here within the hour."
-            ],
-            "historicalEvolution": "'Bring' (Old English bringan) implies motion toward the speaker's location; 'here' makes the clinic the reference point."
+            "historicalEvolution": "\"Sharp\" applied to pain dates from Old English; the collocation is standard in medical description."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wʌn stɛp kɔzd ʃɑrp peɪn soʊ maɪ koʊtʃ brɔt mi hɪr/",
-          "fastIpa": "/wʌn stɛp kɔzd ʃɑrp peɪn soʊ maɪ koʊtʃ brɔt mi hɪr/",
-          "carefulSpeakerGuide": "ONE STEP / caused SHARP PAIN, / so my COACH / BROUGHT me HERE",
+          "slowIpa": "/ˈwʌn ˈstɛp ˈkɔzd ˈʃɑrp ˈpeɪn | soʊ maɪ ˈkoʊtʃ ˈbrɔt mi ˈhɪr/",
+          "fastIpa": "/ˈwʌn ˈstɛp ˈkɔz ˈʃɑrp ˈpeɪn soʊ maɪ ˈkoʊtʃ ˈbrɔt mi ˈhɪr/",
+          "carefulSpeakerGuide": "ONE STEP caused SHARP PAIN, / so my COACH brought me HERE.",
           "fastSpeechFeatures": [
-            "'Caused' ends in /zd/ and links into 'sharp'.",
-            "The result clause after 'so' flows faster than the fact clause."
+            "\"caused sharp\": the /d/ of \"caused\" drops before /ʃ/, and /z/ blends toward [ʒ], [ˈkɔʒ ˈʃɑrp].",
+            "\"brought me\": the /t/ is unreleased before /m/, [ˈbrɔt̚ mi].",
+            "\"one step\": the /n/ stays alveolar before /s/, and the two words carry nearly equal stress."
           ],
-          "intonationAndChunking": "ONE step caused SHARP PAIN ↘ / so my coach BROUGHT me here ↘ — cause stated, then consequence; focus on 'one step' and 'sharp'.",
-          "keyDifference": "Careful delivery pauses at 'so'; fluent delivery runs the consequence straight on, as one cause-and-effect breath."
+          "intonationAndChunking": "ONE STEP caused SHARP PAIN, ↗ / so my COACH brought me HERE. ↘ — two thought groups; focus on SHARP PAIN, then on HERE.",
+          "keyDifference": "Careful speech keeps the -ed of \"caused\"; fluent speech says \"cause-sharp pain\", so the past tense is signaled by context and \"brought\"."
         },
-        "naturalSpeechIpa": "/wʌn stɛp kɔzd ʃɑrp peɪn soʊ maɪ koʊtʃ brɔt mi hɪr/",
         "grammar": {
-          "structure": "Two clauses joined by result conjunction 'so': cause 'One step caused sharp pain' + result 'my coach brought me here'.",
+          "structure": "Main clause: subject \"One step\" + verb \"caused\" + object \"sharp pain\" + coordinator \"so\" + main clause \"my coach brought me here\".",
           "points": [
             {
-              "label": "Result connector 'so'",
-              "excerpt": "caused sharp pain, so",
-              "explanation": "'So' marks the second clause as the consequence of the first: the failed step is why he is in the clinic at all. The sentence is a miniature referral letter in spoken form."
+              "label": "Inanimate subject with cause",
+              "excerpt": "One step caused sharp pain",
+              "explanation": "The event (\"one step\") is the subject of \"caused\", which makes the sentence compact. Conversational English more often uses a person subject: \"I took one step and felt a sharp pain.\""
             },
             {
-              "label": "Quantified subject",
-              "excerpt": "One step",
-              "explanation": "The subject is not 'walking' but 'one step' — the smallest possible amount. The precision tells the doctor weight-bearing failed at the first attempt, a severity signal."
+              "label": "Coordinating conjunction so (result)",
+              "excerpt": "so my coach brought me here",
+              "explanation": "\"So\" introduces the result of the first clause. A comma before it is normal when it joins two independent clauses."
+            },
+            {
+              "label": "Uncountable noun without article",
+              "excerpt": "sharp pain",
+              "explanation": "\"Pain\" is uncountable here, so no article is needed; \"a sharp pain\" is also common when describing a single episode."
             }
           ]
         },
-        "imagePrompt": "A young athlete in a clinic exam room telling a doctor that a single step hurt too much, pointing at his ankle, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a basketball coach in a team polo supporting a limping young player by the arm as they walk into a clinic exam room, the player holding his right foot off the floor and wincing; soft indoor daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwʌn ˈstɛp ˈkɔz ˈʃɑrp ˈpeɪn soʊ maɪ ˈkoʊtʃ ˈbrɔt mi ˈhɪr/"
       }
     },
     {
       "id": "05",
       "text": "Where is it most tender?",
       "speaker": "医生",
-      "ipa": "/wɛr ɪz ɪt moʊst ˈtɛndɚ/",
+      "ipa": "/ˈwɛr ɪzɪt ˈmoʊs ˈtɛndɚ/",
       "image": "rednote/live-lep026/05.webp",
       "sourcePanels": [
         11
       ],
       "focus": "most tender",
       "analysis": {
-        "translation": "哪里压着最痛？",
+        "translation": "哪里按着最疼？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'tender' in the clinical sense is standard American medical English: a spot is 'tender' if it hurts when pressed. Patients sometimes know only the everyday meaning ('gentle'), but in an exam room 'Where is it most tender?' is the routine question that locates the injury.",
+          "status": "shared",
+          "explanation": "Yes — standard clinical English; doctors use \"tender\" for pain felt when an area is touched or pressed.",
           "evidence": [
-            "Clinical 'tenderness' is a named exam finding; doctors chart 'point tenderness' routinely.",
-            "The superlative 'most' asks for the single worst spot, which the next instruction ('point with one finger') then pins down."
+            "\"Tender\" in medicine means painful to the touch, which is narrower than \"painful\" or \"sore\".",
+            "\"Most\" before the adjective forms the superlative; with a predicate adjective after \"is\", no \"the\" is needed.",
+            "A layperson might ask \"Where does it hurt the most?\""
           ]
         },
         "terms": [
           {
             "term": "tender",
-            "chinese": "（医学）压痛的；一碰就疼的",
+            "chinese": "（按压时）疼痛的；有压痛的",
             "ipa": "/ˈtɛndɚ/",
-            "originalMeaning": "In medicine: sore when touched or pressed. Outside medicine the same word means gentle or soft — the exam-room sense is the one that matters here.",
+            "originalMeaning": "Sore or painful when touched or pressed; here it asks where pressing the ankle hurts most. Its general sense is gentle or soft.",
             "synonyms": [
-              "sore to the touch",
-              "painful when pressed"
+              "sore",
+              "painful to the touch"
             ],
             "antonyms": [
-              "numb",
-              "painless"
+              "pain-free",
+              "numb"
             ],
             "examples": [
-              "The area around the bone is still tender.",
-              "Is it tender when I press here?"
+              "My gums are still tender after the cleaning.",
+              "The bruise on her arm stayed tender for a week."
             ],
-            "historicalEvolution": "From Latin tener, 'soft, delicate'; something soft and delicate hurts easily, which is how 'tender' gained its clinical sense of sore-to-the-touch."
+            "historicalEvolution": "From Old French tendre, from Latin tener \"soft, delicate\"; the sense \"sensitive to pain\" dates from the 1300s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wɛr ɪz ɪt moʊst ˈtɛndɚ/",
-          "fastIpa": "/wɛr ɪz ɪt moʊst ˈtɛndɚ/",
-          "carefulSpeakerGuide": "WHERE / is it MOST TEN-der?",
+          "slowIpa": "/ˈwɛr ɪz ɪt ˈmoʊst ˈtɛndɚ/",
+          "fastIpa": "/ˈwɛr ɪzɪt ˈmoʊs ˈtɛndɚ/",
+          "carefulSpeakerGuide": "WHERE is it MOST TEN-der?",
           "fastSpeechFeatures": [
-            "'Is it' links smoothly; the stress falls on 'where' and 'most tender'."
+            "\"is it\": the /z/ links into the vowel of \"it\", [ɪzɪt].",
+            "\"most tender\": the /t/ of \"most\" merges with the /t/ of \"tender\", [ˈmoʊs ˈtɛndɚ].",
+            "\"tender\": General American ends with r-colored schwa, [ˈtɛndɚ]."
           ],
-          "intonationAndChunking": "WHERE is it most TEN-der ↗ — an open wh-question contour; focus on 'most', the ranking the doctor wants.",
-          "keyDifference": "Careful and fluent delivery are nearly identical in this short question; fluency mainly links 'is‿it'."
+          "intonationAndChunking": "WHERE is it most TENder? ↘ — a wh-question with a falling tone; focus on TENder, with secondary stress on MOST.",
+          "keyDifference": "Careful speech releases both t's in \"most tender\"; fluent speech joins them into one t, \"mose-TENder\"."
         },
-        "naturalSpeechIpa": "/wɛr ɪz ɪt moʊst ˈtɛndɚ/",
         "grammar": {
-          "structure": "Wh-question: 'where' + inverted 'is it' + superlative phrase 'most tender'.",
+          "structure": "Wh-question: \"Where\" + verb \"is\" + subject \"it\" + adverb \"most\" + adjective \"tender\".",
           "points": [
             {
-              "label": "Superlative of degree",
+              "label": "Superlative without the",
               "excerpt": "most tender",
-              "explanation": "'Most tender' asks him to rank the whole ankle and name the peak — the anatomical spot that hurts most localizes which ligament or bone is involved. A plain 'is it tender?' would only confirm soreness exists."
+              "explanation": "When comparing places on the same thing (the ankle), the superlative after \"is\" usually drops \"the\": \"Where is it most tender?\" \"Where is it the most tender?\" is also heard."
             },
             {
-              "label": "Clinical sense shift",
-              "excerpt": "tender",
-              "explanation": "The grammar is simple; the vocabulary is the lesson. 'Tender' in this question does not mean gentle or loving — the exam context switches the word to its medical meaning, sore when pressed."
+              "label": "Wh-question with be inversion",
+              "excerpt": "Where is it",
+              "explanation": "With \"be\", the verb comes before the subject \"it\"; no do-support is needed."
             }
           ]
         },
-        "imagePrompt": "A doctor in a white coat leaning toward an athlete's injured ankle in an exam room, asking where it hurts most, medium close shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 close-up of a doctor's hands gently pressing around a slightly swollen ankle of a young athlete on an exam table, the athlete's face partly visible and wincing; soft clinical daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwɛr ɪzɪt ˈmoʊs ˈtɛndɚ/"
       }
     },
     {
       "id": "06",
       "text": "Point with one finger.",
       "speaker": "医生",
-      "ipa": "/pɔɪnt wɪð wʌn ˈfɪŋɡɚ/",
+      "ipa": "/ˈpɔɪn wɪð ˈwʌn ˈfɪŋɡɚ/",
       "image": "rednote/live-lep026/06.webp",
       "sourcePanels": [
         12
       ],
       "focus": "with one finger",
       "analysis": {
-        "translation": "用一根手指指给我看。",
+        "translation": "用一根手指指一下。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a standard examination instruction. Asking for one finger is a real clinical technique: a single fingertip localizes pain to one spot, while a whole hand waves over a region and tells the doctor much less.",
+          "status": "shared",
+          "explanation": "Yes — natural and precise clinical instruction; doctors ask patients to point with one finger to locate pain exactly.",
           "evidence": [
-            "'Point with one finger' is a recognized instruction in musculoskeletal exams.",
-            "Bare imperatives are the normal register for exam instructions: 'Point…', 'Relax…', 'Bend…'"
+            "\"Point\" used intransitively with \"with\" names the tool used for pointing.",
+            "\"One finger\" stresses precision as opposed to waving a whole hand at the area.",
+            "A doctor might also say \"Can you point to where it hurts most?\""
           ]
         },
         "terms": [
           {
             "term": "point with one finger",
-            "chinese": "用一根手指指出（最痛的那一点）",
-            "ipa": "/pɔɪnt wɪð wʌn ˈfɪŋɡɚ/",
-            "originalMeaning": "To indicate the exact spot with a single fingertip, so the painful point can be located precisely.",
+            "chinese": "用一根手指指出来",
+            "ipa": "/ˈpɔɪnt wɪð ˈwʌn ˈfɪŋɡɚ/",
+            "originalMeaning": "To indicate an exact spot using a single finger; doctors ask this to pinpoint the source of pain.",
             "synonyms": [
-              "show me with one finger",
-              "put one finger on the spot"
+              "pinpoint",
+              "show me exactly where"
             ],
-            "antonyms": [
-              "wave at the whole area",
-              "use your whole hand"
-            ],
+            "antonyms": [],
             "examples": [
-              "Point with one finger to where it hurts most.",
-              "She pointed with one finger at the exact tender spot."
+              "Point with one finger to the spot where it hurts.",
+              "The kid pointed with one finger at the cookie he wanted."
             ],
-            "historicalEvolution": "'Point' is from Latin punctum, 'a prick, a small spot' — using one finger returns the gesture to that original pinpoint idea."
+            "historicalEvolution": "\"Point\" as a verb meaning \"indicate with a finger\" dates from the 1400s, from Old French pointer; the full phrase is compositional."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/pɔɪnt wɪð wʌn ˈfɪŋɡɚ/",
-          "fastIpa": "/pɔɪnt wɪð wʌn ˈfɪŋɡɚ/",
-          "carefulSpeakerGuide": "POINT / with ONE FIN-ger",
+          "slowIpa": "/ˈpɔɪnt wɪð ˈwʌn ˈfɪŋɡɚ/",
+          "fastIpa": "/ˈpɔɪn wɪð ˈwʌn ˈfɪŋɡɚ/",
+          "carefulSpeakerGuide": "POINT with ONE FIN-ger.",
           "fastSpeechFeatures": [
-            "The instruction is clipped and clear; 'one' keeps its full vowel because precision is the point."
+            "\"Point with\": the /t/ is dropped or glottalized between /n/ and /w/, [ˈpɔɪn(ʔ) wɪð].",
+            "\"finger\": the /ɡ/ is pronounced after /ŋ/, [ˈfɪŋɡɚ], unlike \"singer\"."
           ],
-          "intonationAndChunking": "POINT with one FIN-ger ↘ — a calm falling instruction; focus on 'one'.",
-          "keyDifference": "Careful and fluent delivery match; exam instructions are deliberately kept unreduced so patients cannot mishear them."
+          "intonationAndChunking": "POINT with ONE FINger. ↘ — one thought group; focus on ONE, the key instruction.",
+          "keyDifference": "Careful speech releases the t of \"point\"; fluent speech drops it, giving \"poin-with\"."
         },
-        "naturalSpeechIpa": "/pɔɪnt wɪð wʌn ˈfɪŋɡɚ/",
         "grammar": {
-          "structure": "Imperative clause with understood subject 'you': verb 'point' + instrumental phrase 'with one finger'.",
+          "structure": "Imperative: verb \"Point\" + prepositional phrase of instrument \"with one finger\".",
           "points": [
             {
-              "label": "Instrument phrase with 'with'",
+              "label": "Imperative",
+              "excerpt": "Point",
+              "explanation": "A bare verb gives a direct instruction; in a clinical context this is normal and not rude."
+            },
+            {
+              "label": "Preposition with for an instrument",
               "excerpt": "with one finger",
-              "explanation": "'With' names the tool of the action. The choice of tool is the medical content: one finger yields a point, a palm yields a region — the grammar of the instruction encodes the diagnostic method."
+              "explanation": "\"With\" introduces the tool used. \"By one finger\" would be wrong; English uses \"with\" for body parts and tools."
             }
           ]
         },
-        "imagePrompt": "A doctor in a white coat holding up one finger to show a seated athlete how to point at the painful spot on his ankle, medium close shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young basketball player on a clinic exam table pointing with one index finger at the outer side of his swollen right ankle while a doctor leans in to look; soft natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpɔɪn wɪð ˈwʌn ˈfɪŋɡɚ/"
       }
     },
     {
       "id": "07",
       "text": "Around the outside bone.",
       "speaker": "运动员",
-      "ipa": "/əˈraʊnd ði ˈaʊtˌsaɪd boʊn/",
+      "ipa": "/əˈraʊn ði ˈaʊʔsaɪd ˈboʊn/",
       "image": "rednote/live-lep026/07.webp",
       "sourcePanels": [
         13
@@ -542,68 +553,88 @@
       "analysis": {
         "translation": "在外侧那块骨头周围。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural patient language. Patients describe the lateral malleolus as 'the outside bone' because most people do not know its anatomical name; doctors accept the landmark description and translate it themselves. The fragment answer is complete in context because the question supplied the rest.",
+          "status": "not_american",
+          "explanation": "No — understandable, but \"the outside bone\" is not how Americans name this spot; they would say \"Around the bone on the outside of my ankle\" or \"Around my outer ankle bone.\"",
           "evidence": [
-            "Lay landmark descriptions ('the outside bone', 'the knob') are how patients normally answer.",
-            "Fragment answers to a 'where' question are standard in examination dialogue."
+            "\"Outside\" works as an adjective in some phrases (\"the outside lane\"), but \"the outside bone\" sounds like a translation; the natural phrasing is \"the bone on the outside\".",
+            "Laypeople call this bump the \"outer ankle bone\" or simply the \"ankle bone\"; doctors call it the lateral malleolus.",
+            "The fragment answer starting with \"Around\" is fine as a reply to \"Where?\""
           ]
         },
         "terms": [
           {
-            "term": "the outside bone",
-            "chinese": "外侧的骨头（指外踝）",
-            "ipa": "/ði ˈaʊtˌsaɪd boʊn/",
-            "originalMeaning": "The bony bump on the outer side of the ankle — anatomically the end of the fibula; patients name it by position instead of by its Latin name.",
+            "term": "outer ankle bone",
+            "chinese": "外踝骨",
+            "ipa": "/ˈaʊɾɚ ˈæŋkəl ˌboʊn/",
+            "originalMeaning": "The bony bump on the outside of the ankle (the end of the fibula); this is the natural way to say what \"the outside bone\" means here.",
             "synonyms": [
-              "the outer ankle bone",
-              "the ankle knob"
+              "the bone on the outside of the ankle",
+              "lateral malleolus"
             ],
             "antonyms": [
-              "the inside bone",
-              "the kneecap"
+              "inner ankle bone"
             ],
             "examples": [
-              "The pain is right around the outside bone.",
-              "He took a ball straight to the outside bone of the ankle."
+              "Her new hiking boots rubbed a blister right over her outer ankle bone.",
+              "The bruise spread from my outer ankle bone down to my heel."
             ],
-            "historicalEvolution": "'Outside' is Old English ūtside, 'the outer side'; describing bones by side is the natural lay system where anatomy uses Latin."
+            "historicalEvolution": "A descriptive compound of outer + ankle + bone; \"ankle\" comes from Old English ancleow, influenced by Old Norse."
+          },
+          {
+            "term": "around",
+            "chinese": "在……周围",
+            "ipa": "/əˈraʊnd/",
+            "originalMeaning": "In the area surrounding a point; here it gives an approximate location of the pain.",
+            "synonyms": [
+              "near",
+              "close to"
+            ],
+            "antonyms": [
+              "away from"
+            ],
+            "examples": [
+              "There's a lot of swelling around her knee.",
+              "I'm feeling some stiffness around my shoulder blade."
+            ],
+            "historicalEvolution": "Formed from a- (on) + round in the 1300s; the sense \"in the vicinity of\" developed later."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/əˈraʊnd ði ˈaʊtˌsaɪd boʊn/",
-          "fastIpa": "/əˈraʊnd ði ˈaʊtˌsaɪd boʊn/",
-          "carefulSpeakerGuide": "a-ROUND / the OUT-side BONE",
+          "slowIpa": "/əˈraʊnd ði ˈaʊtˌsaɪd ˈboʊn/",
+          "fastIpa": "/əˈraʊn ði ˈaʊʔsaɪd ˈboʊn/",
+          "carefulSpeakerGuide": "a-ROUND the OUT-side BONE.",
           "fastSpeechFeatures": [
-            "'Around' starts with a weak schwa syllable; stress lands on 'outside bone'."
+            "\"Around the\": the /d/ drops between /n/ and /ð/, [əˈraʊn ði].",
+            "\"outside\": the /t/ becomes a glottal stop before /s/, [ˈaʊʔsaɪd].",
+            "\"the outside\": \"the\" is [ði] before the vowel of \"outside\"."
           ],
-          "intonationAndChunking": "a-ROUND the OUT-side bone ↘ — a short locating fall; the whole phrase is the answer's focus.",
-          "keyDifference": "Careful delivery gives 'around' two clear syllables; fluent delivery weakens the first to schwa, which is the normal form."
+          "intonationAndChunking": "Around the OUTside BONE. ↘ — one thought group; focus on OUTside, the distinguishing detail.",
+          "keyDifference": "Careful speech keeps the d of \"around\" and the t of \"outside\"; fluent speech gives \"uh-ROUN-thee OW-side bone\"."
         },
-        "naturalSpeechIpa": "/əˈraʊnd ði ˈaʊtˌsaɪd boʊn/",
         "grammar": {
-          "structure": "A prepositional phrase standing alone as an elliptical answer: 'around the outside bone' completes the doctor's 'Where is it most tender?'.",
+          "structure": "Verbless reply: prepositional phrase \"Around\" + noun phrase \"the outside bone\" (\"It's most tender\" understood).",
           "points": [
             {
-              "label": "Elliptical answer",
-              "excerpt": "Around the outside bone.",
-              "explanation": "The full sentence would be 'It is most tender around the outside bone', but question-and-answer pairs in English share the frame, so only the new information is spoken. In an exam this brevity is cooperation, not incompleteness."
+              "label": "Ellipsis in a short answer",
+              "excerpt": "Around the outside bone",
+              "explanation": "Replying to \"Where?\", the speaker gives only the prepositional phrase; \"It's most tender around…\" is understood. This is normal in conversation."
             },
             {
-              "label": "'Around' for approximate location",
-              "excerpt": "Around the outside bone",
-              "explanation": "'Around' marks a zone, not a point on the bone itself — the pain surrounds the landmark. The doctor will now press in that zone to find the exact tender point."
+              "label": "Noun as modifier",
+              "excerpt": "outside bone",
+              "explanation": "\"Outside\" modifies \"bone\" as an adjective, but the combination is non-idiomatic; a postmodifying phrase (\"the bone on the outside\") is what English prefers here."
             }
           ]
         },
-        "imagePrompt": "A young athlete pointing with one finger at the outer side of his swollen right ankle while a doctor watches, close shot of the ankle. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 extreme close-up of a young man's swollen right ankle on an exam table, his index finger touching the bony bump on the outside of the ankle, a doctor's gloved hand nearby; soft clinical light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈraʊn ði ˈaʊʔsaɪd ˈboʊn/"
       }
     },
     {
       "id": "08",
       "text": "It's swollen, and the pain is seven out of ten.",
       "speaker": "运动员",
-      "ipa": "/ɪts ˈswoʊlən ən ðə peɪn ɪz ˈsɛvən aʊt əv tɛn/",
+      "ipa": "/ɪts ˈswoʊlən ən ðə ˈpeɪn z ˈsɛvn̩ ˈaʊɾə ˈtɛn/",
       "image": "rednote/live-lep026/08.webp",
       "sourcePanels": [
         14,
@@ -611,205 +642,203 @@
       ],
       "focus": "seven out of ten",
       "analysis": {
-        "translation": "肿了，疼痛大概是十分里的七分。",
+        "translation": "肿起来了，疼的话满分十分能有七分。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — both halves are standard. 'Swollen' is the everyday and clinical word for the swelling, and rating pain as a number 'out of ten' is the universal American pain scale used in every ER and clinic; patients answer in exactly this format.",
+          "status": "shared",
+          "explanation": "Yes — natural; rating pain \"out of ten\" is how American patients and clinicians routinely describe pain.",
           "evidence": [
-            "The 0–10 numeric pain rating is standard practice across American healthcare.",
-            "'It's swollen' is how patients and charts alike describe the finding."
+            "\"Swollen\" is the normal adjective for an injured, puffed-up joint.",
+            "\"Seven out of ten\" follows the standard 0–10 pain scale doctors ask about.",
+            "Two short coordinated clauses give the facts plainly, as a patient would."
           ]
         },
         "terms": [
           {
-            "term": "swollen",
-            "chinese": "肿胀的；肿起来的",
-            "ipa": "/ˈswoʊlən/",
-            "originalMeaning": "Enlarged by fluid after injury; the past participle of 'swell' used as an adjective for the injured part.",
-            "synonyms": [
-              "puffed up",
-              "inflamed",
-              "puffy"
-            ],
-            "antonyms": [
-              "normal-sized",
-              "flat",
-              "unswollen"
-            ],
-            "examples": [
-              "His ankle is swollen to twice its size.",
-              "Keep the swollen foot elevated."
-            ],
-            "historicalEvolution": "'Swell' is Old English swellan; 'swollen' preserves the old strong-verb participle ending -en, like 'broken' and 'frozen'."
-          },
-          {
             "term": "seven out of ten",
-            "chinese": "十分之七（疼痛评分 7/10）",
-            "ipa": "/ˈsɛvən aʊt əv tɛn/",
-            "originalMeaning": "A score on the standard 0-to-10 pain scale: moderately severe pain, well above a nuisance but below the worst imaginable.",
+            "chinese": "十分里的七分",
+            "ipa": "/ˈsɛvən ˈaʊt əv ˈtɛn/",
+            "originalMeaning": "A rating on a 0-to-10 scale; in medicine it rates pain intensity, with 7 meaning severe. Here it tells the doctor how bad the pain is.",
             "synonyms": [
               "a seven",
-              "7/10"
+              "a seven on the pain scale"
+            ],
+            "antonyms": [],
+            "examples": [
+              "On a scale of one to ten, my headache is about a seven out of ten.",
+              "I'd give the restaurant a seven out of ten — good, but overpriced."
+            ],
+            "historicalEvolution": "\"Out of\" for scores dates from the 1800s; the 0–10 numeric pain scale became standard in clinical practice in the late 20th century."
+          },
+          {
+            "term": "swollen",
+            "chinese": "肿的；肿胀的",
+            "ipa": "/ˈswoʊlən/",
+            "originalMeaning": "Larger than normal because of fluid or inflammation; here it describes the injured ankle.",
+            "synonyms": [
+              "puffy",
+              "inflamed"
             ],
             "antonyms": [
-              "zero out of ten",
-              "a one or two"
+              "normal size"
             ],
             "examples": [
-              "On a scale of one to ten, the pain is seven out of ten.",
-              "She rated her headache a four out of ten."
+              "My eyes were swollen from crying all night.",
+              "Keep ice on it — the knee looks swollen."
             ],
-            "historicalEvolution": "The 'out of' fraction formula comes from scoring and examinations; medicine borrowed it for the numeric rating scale popularized in the 1980s–90s."
+            "historicalEvolution": "The old strong past participle of \"swell\" (Old English swellan); \"swelled\" also exists, but \"swollen\" is the usual adjective."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪts ˈswoʊlən ænd ðə peɪn ɪz ˈsɛvən aʊt əv tɛn/",
-          "fastIpa": "/ɪts ˈswoʊlən ən ðə peɪn ɪz ˈsɛvən aʊt əv tɛn/",
-          "carefulSpeakerGuide": "it's SWOL-len, / and the PAIN / is SEV-en out of TEN",
+          "slowIpa": "/ɪts ˈswoʊlən | ænd ðə ˈpeɪn ɪz ˈsɛvən ˈaʊt əv ˈtɛn/",
+          "fastIpa": "/ɪts ˈswoʊlən ən ðə ˈpeɪn z ˈsɛvn̩ ˈaʊɾə ˈtɛn/",
+          "carefulSpeakerGuide": "it's SWOL-len, / and the PAIN is SEV-en OUT of TEN.",
           "fastSpeechFeatures": [
-            "'And' reduces to /ən/ in fluent speech.",
-            "'Out of' links as /ˈaʊtəv/ with the 'of' weakened to schwa."
+            "\"out of\": the /t/ flaps and \"of\" reduces to a schwa, [ˈaʊɾə].",
+            "\"pain is\": \"is\" contracts in speech to [z], [ˈpeɪnz].",
+            "\"seven\": the second vowel drops, leaving a syllabic n, [ˈsɛvn̩].",
+            "\"and\": weakens to [ən]."
           ],
-          "intonationAndChunking": "it's SWOL-len ↘ / and the pain is SEV-en out of TEN ↘ — two facts, two falls; the number carries the second focus.",
-          "keyDifference": "Careful delivery pronounces 'out of ten' separately; fluent delivery links 'out‿of' and reduces 'and', keeping the number itself crystal clear."
+          "intonationAndChunking": "It's SWOLlen, ↗ / and the pain is SEVen out of TEN. ↘ — two thought groups; the number SEVen is the focus.",
+          "keyDifference": "Careful speech says \"out of ten\" word by word; fluent speech says \"OW-duh TEN\", which learners often fail to recognize."
         },
-        "naturalSpeechIpa": "/ɪts ˈswoʊlən ən ðə peɪn ɪz ˈsɛvən aʊt əv tɛn/",
         "grammar": {
-          "structure": "Two coordinated clauses: 'It's swollen' (subject + contracted copula + adjective) and 'the pain is seven out of ten' (subject + copula + numeric complement).",
+          "structure": "Two coordinated main clauses: \"It's swollen\" + \"and\" + \"the pain is seven out of ten\".",
           "points": [
             {
-              "label": "Participle as adjective",
+              "label": "Past participle as adjective",
               "excerpt": "It's swollen",
-              "explanation": "'Swollen' describes the ankle's current state, not an action happening to it; the injury is over, its result remains. This result-state use is how patients report most visible findings."
+              "explanation": "\"Swollen\" describes a state after \"is\"; it is not a passive. \"It's swelled\" would be nonstandard as an adjective."
             },
             {
-              "label": "Numeric complement",
-              "excerpt": "seven out of ten",
-              "explanation": "The scale phrase works as the complement of 'is': the pain is equated with a point on a shared scale, which is why doctor and patient need no further words to understand the severity."
+              "label": "Coordination of independent clauses",
+              "excerpt": "and the pain is seven out of ten",
+              "explanation": "\"And\" adds a second, related fact; the comma before it separates two complete clauses."
             }
           ]
         },
-        "imagePrompt": "A close shot of a young athlete's swollen right ankle propped on an exam table, with the athlete gesturing a number to the doctor. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young basketball player on a clinic exam table grimacing and holding up seven fingers to a doctor taking notes, his visibly swollen right ankle resting on a pillow; soft natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪts ˈswoʊlən ən ðə ˈpeɪn z ˈsɛvn̩ ˈaʊɾə ˈtɛn/"
       }
     },
     {
       "id": "09",
       "text": "I'll check circulation and range of motion.",
       "speaker": "医生",
-      "ipa": "/aɪl tʃɛk ˌsɝkjəˈleɪʃən ən reɪndʒ əv ˈmoʊʃən/",
+      "ipa": "/ɑl ˈtʃɛk ˌsɝkjəˈleɪʃn̩ ən ˈreɪndʒə ˈmoʊʃn̩/",
       "image": "rednote/live-lep026/09.webp",
       "sourcePanels": [
         16
       ],
       "focus": "range of motion",
       "analysis": {
-        "translation": "我来检查一下血液循环和关节活动度。",
+        "translation": "我来检查一下血液循环和关节活动范围。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — standard examination language. 'Circulation' and 'range of motion' are the two checks an ankle exam requires after a sprain: blood flow to the foot, and how far the joint still moves. Announcing them before touching the patient is normal American bedside practice.",
+          "status": "shared",
+          "explanation": "Yes — natural clinical speech; doctors routinely announce what they are about to check.",
           "evidence": [
-            "'Range of motion' (often charted as ROM) is the standard clinical term.",
-            "Doctors narrate the exam plan aloud; 'I'll check…' is the usual announcement form."
+            "\"I'll + verb\" announces an action the speaker is about to take, which is how clinicians narrate an exam.",
+            "\"Range of motion\" is the standard medical term for how far a joint can move.",
+            "\"Check circulation\" without an article is normal for clinical shorthand; \"check your circulation\" would be more conversational."
           ]
         },
         "terms": [
           {
             "term": "range of motion",
-            "chinese": "关节活动度；活动范围",
-            "ipa": "/reɪndʒ əv ˈmoʊʃən/",
-            "originalMeaning": "How far a joint can move in each direction; reduced range after a sprain signals swelling, pain, or mechanical blockage.",
+            "chinese": "（关节）活动范围",
+            "ipa": "/ˈreɪndʒ əv ˈmoʊʃən/",
+            "originalMeaning": "How far a joint can move in each direction; here the doctor tests how far the ankle can bend and turn.",
             "synonyms": [
-              "joint mobility",
-              "ROM"
+              "mobility",
+              "flexibility"
             ],
             "antonyms": [
               "stiffness",
-              "locked joint"
+              "restricted movement"
             ],
             "examples": [
-              "The therapist measured his range of motion after surgery.",
-              "Full range of motion returned in six weeks."
+              "Physical therapy helped restore the range of motion in her shoulder.",
+              "After surgery, he lost some range of motion in his wrist."
             ],
-            "historicalEvolution": "'Range' in the sense of extent comes from the row/line meaning of Old French range; the clinical phrase measures the extent of a joint's travel."
+            "historicalEvolution": "A 20th-century medical and engineering term; often abbreviated ROM in clinical notes."
           },
           {
-            "term": "circulation",
-            "chinese": "血液循环",
-            "ipa": "/ˌsɝkjəˈleɪʃən/",
-            "originalMeaning": "The flow of blood through the limb; checked after injury to make sure swelling or damage is not cutting off the foot's supply.",
+            "term": "check circulation",
+            "chinese": "检查血液循环",
+            "ipa": "/ˈtʃɛk ˌsɝkjəˈleɪʃən/",
+            "originalMeaning": "To test whether blood is flowing properly to a body part, for example by feeling a pulse or pressing a nail; here it ensures the injury hasn't cut off blood flow to the foot.",
             "synonyms": [
-              "blood flow",
-              "perfusion"
+              "check blood flow",
+              "check the pulse"
             ],
-            "antonyms": [
-              "poor circulation",
-              "numbness"
-            ],
+            "antonyms": [],
             "examples": [
-              "The nurse checked the circulation in his toes.",
-              "Tight bandages can cut off circulation."
+              "The nurse checked the circulation in his toes after putting on the cast.",
+              "If your fingers go numb, have someone check your circulation."
             ],
-            "historicalEvolution": "From Latin circulatio, 'a going around'; Harvey's 1628 account of the blood's circuit fixed the modern medical sense."
+            "historicalEvolution": "\"Circulation\" of the blood was popularized after William Harvey's 1628 work; \"check circulation\" is modern clinical usage."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪl tʃɛk ˌsɝkjəˈleɪʃən ænd reɪndʒ əv ˈmoʊʃən/",
-          "fastIpa": "/aɪl tʃɛk ˌsɝkjəˈleɪʃən ən reɪndʒ əv ˈmoʊʃən/",
-          "carefulSpeakerGuide": "I'll CHECK / cir-cu-LA-tion / and RANGE of MO-tion",
+          "slowIpa": "/aɪl ˈtʃɛk ˌsɝkjəˈleɪʃən ænd ˈreɪndʒ əv ˈmoʊʃən/",
+          "fastIpa": "/ɑl ˈtʃɛk ˌsɝkjəˈleɪʃn̩ ən ˈreɪndʒə ˈmoʊʃn̩/",
+          "carefulSpeakerGuide": "i'll CHECK cir-cu-LA-tion / and RANGE of MO-tion.",
           "fastSpeechFeatures": [
-            "'I'll' is a single syllable; 'and' reduces to /ən/ in fluent speech.",
-            "Both technical nouns carry their own internal stress, giving the sentence a checklist rhythm."
+            "\"I'll\": often reduced to [ɑl] in quick speech.",
+            "\"range of\": \"of\" weakens to a schwa and links to \"range\", [ˈreɪndʒə].",
+            "\"-tion\": both \"circulation\" and \"motion\" end in syllabic n, [ʃn̩]."
           ],
-          "intonationAndChunking": "I'll check cir-cu-LA-tion / and RANGE of MO-tion ↘ — two exam items announced in one fall.",
-          "keyDifference": "Careful delivery separates the two items; fluent delivery reduces 'and' and links the list, as doctors do while already moving to examine."
+          "intonationAndChunking": "I'll check circuLAtion ↗ / and RANGE of MOtion. ↘ — a two-item list; rise on the first, fall on the second.",
+          "keyDifference": "Careful speech says \"range of motion\" as three words; fluent clinical speech runs it together as \"RAIN-juh-MO-shn\"."
         },
-        "naturalSpeechIpa": "/aɪl tʃɛk ˌsɝkjəˈleɪʃən ən reɪndʒ əv ˈmoʊʃən/",
         "grammar": {
-          "structure": "Declarative clause: subject 'I' + contracted 'will' + verb 'check' + two coordinated objects, 'circulation' and 'range of motion'.",
+          "structure": "Main clause: subject \"I\" + \"'ll\" + verb \"check\" + two coordinated objects \"circulation\" and \"range of motion\".",
           "points": [
             {
-              "label": "Coordinated technical objects",
-              "excerpt": "circulation and range of motion",
-              "explanation": "One verb governs two exam targets; the pairing is a fixed ankle-exam set — neurovascular status plus joint function. Listing them under one 'check' presents the exam as a single routine step."
+              "label": "Will for an immediate decision or announcement",
+              "excerpt": "I'll check",
+              "explanation": "Contracted \"will\" announces what the speaker is about to do right now. \"I'm going to check\" is equally natural and slightly more planned."
             },
             {
-              "label": "'I'll' as immediate intention",
-              "excerpt": "I'll check",
-              "explanation": "The contracted future here is not a distant plan; it announces what the doctor's hands are about to do, the standard narration that keeps the patient informed during an exam."
+              "label": "Zero article with uncountable nouns",
+              "excerpt": "check circulation and range of motion",
+              "explanation": "Both objects are treated as uncountable, general clinical concepts, so no article is used. Adding \"your\" would be the conversational alternative."
             }
           ]
         },
-        "imagePrompt": "A doctor in a white coat examining a young athlete's foot and ankle on an exam table, checking the toes and gently moving the joint, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a doctor holding a young athlete's injured foot, one hand on the top of the foot feeling for a pulse while gently flexing the ankle; the patient watches from the exam table; soft clinical daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɑl ˈtʃɛk ˌsɝkjəˈleɪʃn̩ ən ˈreɪndʒə ˈmoʊʃn̩/"
       }
     },
     {
       "id": "10",
       "text": "Tell me if this increases the pain.",
       "speaker": "医生",
-      "ipa": "/tɛl mi ɪf ðɪs ɪnˈkrisɪz ðə peɪn/",
+      "ipa": "/ˈtɛl mi ɪf ˈðɪs ɪnˈkrisɪz ðə ˈpeɪn/",
       "image": "rednote/live-lep026/10.webp",
       "sourcePanels": [
         17
       ],
       "focus": "increases the pain",
       "analysis": {
-        "translation": "如果这样做会让疼痛加重，就告诉我。",
+        "translation": "如果这样更疼了就告诉我。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the standard instruction during a hands-on exam. The doctor is about to move the ankle and needs live feedback; 'tell me if…' turns the patient into a reporter of each movement's effect, which is how range-of-motion testing works.",
+          "status": "shared",
+          "explanation": "Yes — natural clinical instruction, though slightly formal; in conversation a doctor more often says \"Tell me if this makes it worse\" or \"Let me know if this hurts more.\"",
           "evidence": [
-            "'Tell me if…' is the routine framing for patient feedback during exams and physical therapy.",
-            "'Increase the pain' is the plain clinical phrasing patients hear and repeat."
+            "\"Tell me if…\" is the standard way a doctor asks for feedback during an exam.",
+            "\"Increases the pain\" is correct but a little formal; \"hurts more\" or \"makes it worse\" is more conversational.",
+            "\"This\" refers to the movement the doctor is doing at that moment."
           ]
         },
         "terms": [
           {
             "term": "increase the pain",
-            "chinese": "加重疼痛；让疼痛加剧",
-            "ipa": "/ɪnˈkris ðə peɪn/",
-            "originalMeaning": "To make the pain stronger; during an exam, the movement being tested either increases the pain or it does not, and that answer guides the diagnosis.",
+            "chinese": "加重疼痛",
+            "ipa": "/ɪnˈkris ðə ˈpeɪn/",
+            "originalMeaning": "To make pain stronger; here the doctor wants to know if a specific movement makes the ankle hurt more.",
             "synonyms": [
-              "make the pain worse",
+              "make it hurt more",
+              "make it worse",
               "aggravate the pain"
             ],
             "antonyms": [
@@ -817,46 +846,69 @@
               "relieve the pain"
             ],
             "examples": [
-              "Tell me if this increases the pain.",
-              "Walking uphill increases the pain in his knee."
+              "Stop the exercise if it increases the pain.",
+              "Does bending your knee increase the pain?"
             ],
-            "historicalEvolution": "'Increase' is from Latin increscere, 'to grow upon'; the medical use simply tracks pain growing under a test movement."
+            "historicalEvolution": "\"Increase\" comes via Anglo-French from Latin increscere \"to grow\"; in English since the 1300s."
+          },
+          {
+            "term": "tell me if",
+            "chinese": "如果……就告诉我",
+            "ipa": "/ˈtɛl mi ɪf/",
+            "originalMeaning": "A request to report something if or when it happens; here it asks the patient to speak up during the exam.",
+            "synonyms": [
+              "let me know if",
+              "say something if"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Tell me if the music is too loud.",
+              "Tell me if you need a break."
+            ],
+            "historicalEvolution": "A compositional phrase of \"tell\" plus an if-clause; common in conversation for centuries."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/tɛl mi ɪf ðɪs ɪnˈkrisɪz ðə peɪn/",
-          "fastIpa": "/tɛl mi ɪf ðɪs ɪnˈkrisɪz ðə peɪn/",
-          "carefulSpeakerGuide": "TELL me / if THIS / in-CREAS-es the PAIN",
+          "slowIpa": "/ˈtɛl mi ɪf ˈðɪs ɪnˈkrisɪz ðə ˈpeɪn/",
+          "fastIpa": "/ˈtɛl mi ɪf ˈðɪs ɪnˈkrisɪz ðə ˈpeɪn/",
+          "carefulSpeakerGuide": "TELL me if THIS in-CREAS-es the PAIN.",
           "fastSpeechFeatures": [
-            "'Increases' carries stress on the second syllable; the -es ending is a full syllable /ɪz/."
+            "\"me if\": the two vowels link with a slight /j/ glide, [mijɪf].",
+            "\"increases the\": the /z/ blends into /ð/ with no break, [ɪnˈkrisɪzðə].",
+            "\"increases\": as a verb, stress falls on the second syllable, in-CREAS-es."
           ],
-          "intonationAndChunking": "TELL me if this in-CREAS-es the PAIN ↘ — focus on 'pain', the signal being monitored.",
-          "keyDifference": "Careful and fluent delivery are close; the instruction is kept clear because the patient must react in real time."
+          "intonationAndChunking": "TELL me / if THIS increases the PAIN. ↘ — focus on THIS (the movement being tested) and PAIN.",
+          "keyDifference": "Careful speech separates \"me\" and \"if\"; fluent speech links them as \"mee-yif\" and keeps the verb's stress on the second syllable."
         },
-        "naturalSpeechIpa": "/tɛl mi ɪf ðɪs ɪnˈkrisɪz ðə peɪn/",
         "grammar": {
-          "structure": "Imperative 'Tell me' + conditional clause 'if this increases the pain' stating the reportable event.",
+          "structure": "Imperative \"Tell me\" + conditional clause \"if this increases the pain\" (functioning as the object of tell).",
           "points": [
             {
-              "label": "'If' clause of condition, not question",
-              "excerpt": "if this increases the pain",
-              "explanation": "This 'if' does not ask a question; it names the condition under which he should speak. The structure lets the doctor give one instruction that covers every movement she is about to try."
+              "label": "Imperative + if-clause",
+              "excerpt": "Tell me if this increases the pain",
+              "explanation": "The if-clause gives the condition under which the patient should speak. The present tense \"increases\" is used for a future condition, not \"will increase\"."
             },
             {
-              "label": "Demonstrative 'this'",
-              "excerpt": "this increases",
-              "explanation": "'This' refers to whatever movement her hands are performing at that moment — the word's meaning changes with each test, which is exactly its usefulness during an exam."
+              "label": "Demonstrative pronoun for an action",
+              "excerpt": "this",
+              "explanation": "\"This\" refers to the movement the doctor is doing right now, a common way to point to an ongoing action without naming it."
+            },
+            {
+              "label": "Verb stress shift",
+              "excerpt": "increases",
+              "explanation": "As a verb, \"increase\" is stressed on the second syllable; as a noun (\"an increase\") it is stressed on the first."
             }
           ]
         },
-        "imagePrompt": "A doctor gently turning a young athlete's injured foot on an exam table while watching his face for a reaction, medium close shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 close-up of a doctor gently rotating a young athlete's swollen ankle while watching his face, the patient tensing and gripping the edge of the exam table; soft natural clinic light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtɛl mi ɪf ˈðɪs ɪnˈkrisɪz ðə ˈpeɪn/"
       }
     },
     {
       "id": "11",
       "text": "Turning inward hurts, but I can move my toes.",
       "speaker": "运动员",
-      "ipa": "/ˈtɝnɪŋ ˈɪnwɚd hɝts bət aɪ kən muv maɪ toʊz/",
+      "ipa": "/ˈtɝnɪn ˈɪnwɚd ˈhɝts bəɾ aɪ kən ˈmuv maɪ ˈtoʊz/",
       "image": "rednote/live-lep026/11.webp",
       "sourcePanels": [
         18,
@@ -864,82 +916,80 @@
       ],
       "focus": "move my toes",
       "analysis": {
-        "translation": "往里转会疼，不过脚趾还能动。",
+        "translation": "往里转的时候疼，不过脚趾能动。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a precise and natural exam answer. 'Turning inward' reports the painful direction (inversion — the same direction as the original roll), and 'I can move my toes' reports preserved motor function, which together with circulation tells the doctor the foot's nerves and blood supply are working.",
+          "status": "shared",
+          "explanation": "Yes — natural and clear; a patient would also say \"Turning it in hurts, but I can wiggle my toes.\"",
           "evidence": [
-            "Patients report painful directions in plain words: 'turning inward hurts'.",
-            "Wiggling or moving the toes is the standard bedside check patients are asked to report."
+            "A gerund subject (\"Turning inward\") is a normal, compact way to describe a movement that hurts.",
+            "\"Inward\" is the standard American form; \"inwards\" is more British.",
+            "\"Move my toes\" is natural; \"wiggle my toes\" is a common, more casual alternative."
           ]
         },
         "terms": [
           {
             "term": "turn inward",
-            "chinese": "向内转；内翻",
-            "ipa": "/tɝn ˈɪnwɚd/",
-            "originalMeaning": "To rotate toward the body's midline; for an ankle, the motion that stretches the outer ligaments — the same motion that caused the sprain.",
+            "chinese": "向内转",
+            "ipa": "/ˈtɝn ˈɪnwɚd/",
+            "originalMeaning": "To rotate toward the center of the body; here it is the movement of the foot that hurts, typical of an inversion sprain.",
             "synonyms": [
-              "roll inward",
-              "invert"
+              "turn in",
+              "roll in"
             ],
             "antonyms": [
-              "turn outward",
-              "evert"
+              "turn outward"
             ],
             "examples": [
-              "Turning the ankle inward hurts the most.",
-              "The wheel turns inward when you steer left."
+              "Her knees tend to turn inward when she squats.",
+              "The physical therapist had me turn my foot inward against a resistance band."
             ],
-            "historicalEvolution": "'Inward' is Old English inneweard, 'toward the inside'; the directional -ward family (toward, forward, inward) is native English."
+            "historicalEvolution": "\"Inward\" comes from Old English inweard; American English prefers \"inward\", British English often \"inwards\"."
           },
           {
-            "term": "move one's toes",
-            "chinese": "活动脚趾；脚趾能动",
-            "ipa": "/muv wʌnz toʊz/",
-            "originalMeaning": "To wiggle the toes voluntarily; proof that nerves and muscles to the foot still work after the injury.",
+            "term": "move my toes",
+            "chinese": "动脚趾",
+            "ipa": "/ˈmuv maɪ ˈtoʊz/",
+            "originalMeaning": "To make the toes bend or wiggle; here it is a reassuring sign that nerves and tendons still work.",
             "synonyms": [
-              "wiggle one's toes"
+              "wiggle my toes"
             ],
-            "antonyms": [
-              "toes won't move",
-              "no feeling in the toes"
-            ],
+            "antonyms": [],
             "examples": [
-              "Good — you can move your toes, so circulation is fine.",
-              "After the fall, he couldn't move his toes and they called an ambulance."
+              "After the cast came off, I could finally move my toes again.",
+              "Can you move your toes, or are they numb?"
             ],
-            "historicalEvolution": "'Toe' is Old English tā; the toe-wiggle test is the lay version of a motor-function check."
+            "historicalEvolution": "A compositional phrase; it has no special history as a set phrase."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈtɝnɪŋ ˈɪnwɚd hɝts bʌt aɪ kæn muv maɪ toʊz/",
-          "fastIpa": "/ˈtɝnɪŋ ˈɪnwɚd hɝts bət aɪ kən muv maɪ toʊz/",
-          "carefulSpeakerGuide": "TURN-ing IN-ward HURTS, / but I CAN / MOVE my TOES",
+          "slowIpa": "/ˈtɝnɪŋ ˈɪnwɚd ˈhɝts | bʌt aɪ kən ˈmuv maɪ ˈtoʊz/",
+          "fastIpa": "/ˈtɝnɪn ˈɪnwɚd ˈhɝts bəɾ aɪ kən ˈmuv maɪ ˈtoʊz/",
+          "carefulSpeakerGuide": "TURN-ing IN-ward HURTS, / but i can MOVE my TOES.",
           "fastSpeechFeatures": [
-            "'But' reduces to /bət/ and 'can' weakens to /kən/ in the fluent version, since the good news is routine.",
-            "'Hurts' ends with the /rts/ cluster, kept clear as the key finding."
+            "\"but I\": the /t/ flaps before the vowel, [bəɾaɪ].",
+            "\"can\": unstressed, it weakens to [kən], which distinguishes it from stressed \"can't\" [ˈkænt].",
+            "\"turning\": casual speech may end it with /n/, [ˈtɝnɪn]."
           ],
-          "intonationAndChunking": "TURN-ing inward HURTS ↘ / but I can move my TOES ↘ — bad news first, then the reassuring contrast; focus on 'hurts' and 'toes'.",
-          "keyDifference": "Careful delivery gives 'can' its full vowel; fluent delivery weakens it and lets the contrast ride on 'but' plus the stress shift to 'toes'."
+          "intonationAndChunking": "TURNing INward HURTS, ↗ / but I can MOVE my TOES. ↘ — a contrast: rise after HURTS, then a fall on TOES.",
+          "keyDifference": "Careful speech says a full \"can\"; fluent speech reduces it to \"kn\", so learners must rely on the weak vowel to know it is not \"can't\"."
         },
-        "naturalSpeechIpa": "/ˈtɝnɪŋ ˈɪnwɚd hɝts bət aɪ kən muv maɪ toʊz/",
         "grammar": {
-          "structure": "Two clauses joined by 'but': gerund-subject clause 'Turning inward hurts' + ability clause 'I can move my toes'.",
+          "structure": "Main clause with gerund subject \"Turning inward\" + verb \"hurts\" + \"but\" + main clause \"I can move my toes\".",
           "points": [
             {
-              "label": "Gerund as subject",
+              "label": "Gerund phrase as subject",
               "excerpt": "Turning inward hurts",
-              "explanation": "The action itself is the subject: not 'it hurts when you turn it' but the turning that hurts. This packaging matches how exam findings are reported — motion first, pain as its property."
+              "explanation": "The -ing phrase names an action and acts as a singular subject, so the verb is \"hurts\". \"To turn inward hurts\" would sound stiff."
             },
             {
-              "label": "Contrastive 'but' between findings",
-              "excerpt": "hurts, but I can move my toes",
-              "explanation": "The two clauses are the exam's balance sheet: one positive finding (pain on inversion) against one reassuring negative (motor function intact). 'But' weighs them against each other."
+              "label": "Contrast with but",
+              "excerpt": "but I can move my toes",
+              "explanation": "\"But\" sets the good news against the bad. \"Can\" expresses present ability."
             }
           ]
         },
-        "imagePrompt": "A young athlete on an exam table wiggling his toes while a doctor gently turns his injured ankle inward, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young athlete's swollen right foot on an exam table, toes visibly wiggling while a doctor's hands support the heel; the patient's face in soft focus showing mild relief; clean natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtɝnɪn ˈɪnwɚd ˈhɝts bəɾ aɪ kən ˈmuv maɪ ˈtoʊz/"
       }
     },
     {
@@ -947,7 +997,7 @@
       "text": "The swelling and bone tenderness warrant an X-ray to rule out a fracture.",
       "sourceText": "The swelling and bone tenderness warrant an X ray to rule out a fracture.",
       "speaker": "医生",
-      "ipa": "/ðə ˈswɛlɪŋ ən boʊn ˈtɛndɚnəs ˈwɔrənt ən ˈɛksˌreɪ tə rul aʊt ə ˈfræktʃɚ/",
+      "ipa": "/ðə ˈswɛlɪn ən ˈboʊm ˈtɛndɚnəs ˈwɔrənt ən ˈɛksreɪ tə ˈrul ˈaʊɾ ə ˈfræktʃɚ/",
       "image": "rednote/live-lep026/12.webp",
       "sourcePanels": [
         20,
@@ -955,130 +1005,113 @@
       ],
       "focus": "rule out a fracture",
       "analysis": {
-        "translation": "肿胀加上骨头压痛，需要拍个 X 光来排除骨折。",
+        "translation": "又肿又有骨压痛，得拍个 X 光排除骨折。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — formal but standard clinical American English, and the reasoning follows the real Ottawa ankle rules: swelling plus tenderness over the bone is precisely the combination that justifies imaging. Note the burned-in caption writes 'X ray' without a hyphen; the standard written form is 'X-ray', which is what this card uses — the spoken sentence is identical either way.",
+          "status": "shared",
+          "explanation": "Yes — correct, formal clinical English; \"warrant\" is typical of medical writing. Face to face, an American doctor would more likely say \"With this swelling and bone tenderness, I want to get an X-ray to rule out a fracture.\"",
           "evidence": [
-            "'Rule out' is the everyday clinical verb for excluding a diagnosis by testing.",
-            "'Warrant' in the sense 'justify' is standard in medical decision language ('symptoms warrant imaging').",
-            "Written standard: 'X-ray' with a hyphen; the caption's 'X ray' is a minor typographic slip, noted here rather than copied."
+            "\"Warrant\" meaning \"justify, call for\" is formal and common in clinical notes and guidelines.",
+            "\"Rule out\" is the everyday medical phrasal verb for excluding a possible diagnosis.",
+            "\"Bone tenderness\" is standard clinical terminology for pain when the bone itself is pressed."
           ]
         },
         "terms": [
           {
             "term": "rule out",
-            "chinese": "排除（某种诊断）",
-            "ipa": "/rul aʊt/",
-            "originalMeaning": "To eliminate a possible diagnosis through examination or testing; the X-ray's job is to remove fracture from the list.",
+            "chinese": "排除",
+            "ipa": "/ˈrul ˈaʊt/",
+            "originalMeaning": "To exclude a possibility after checking; in medicine, to confirm a patient does not have a condition. Here the X-ray will show whether there is a fracture.",
             "synonyms": [
               "exclude",
               "eliminate"
             ],
             "antonyms": [
-              "rule in",
-              "confirm"
+              "confirm",
+              "rule in"
             ],
             "examples": [
-              "The blood test ruled out infection.",
-              "We need a scan to rule out a fracture."
+              "The police haven't ruled out foul play.",
+              "We ran a few tests to rule out an infection."
             ],
-            "historicalEvolution": "From the image of drawing a line (rule) through an item to strike it off a list; the diagnostic sense is a 20th-century medical staple."
+            "historicalEvolution": "Originally a legal and documentary sense (literally to draw a line through something), recorded from the 1600s; the general sense \"exclude\" is common from the 20th century."
           },
           {
             "term": "warrant",
-            "chinese": "（情况）使……有必要；足以需要",
+            "chinese": "需要；有理由进行",
             "ipa": "/ˈwɔrənt/",
-            "originalMeaning": "To justify or call for something; here the findings are serious enough to justify the cost and radiation of an X-ray.",
+            "originalMeaning": "To justify or make necessary; here the symptoms justify ordering an X-ray.",
             "synonyms": [
               "justify",
               "call for",
               "merit"
             ],
             "antonyms": [
-              "not require",
-              "make unnecessary"
+              "rule out"
             ],
             "examples": [
-              "His chest pain warranted an ECG.",
-              "The damage doesn't warrant a full replacement."
+              "The mistake wasn't serious enough to warrant firing him.",
+              "Does a small chip in the windshield warrant replacing the whole thing?"
             ],
-            "historicalEvolution": "From Old French warant, 'protector, guarantee'; a warrant originally guaranteed an action was justified — the verb keeps that 'justified' core."
+            "historicalEvolution": "From Old North French warant \"protector, guarantee\"; the verb meaning \"justify\" developed by the 1500s."
           },
           {
-            "term": "tenderness",
-            "chinese": "压痛（一按就疼）",
-            "ipa": "/ˈtɛndɚnəs/",
-            "originalMeaning": "Pain felt when an area is pressed; 'bone tenderness' — pain over the bone itself — is a specific warning sign for fracture.",
+            "term": "bone tenderness",
+            "chinese": "骨压痛",
+            "ipa": "/ˈboʊn ˈtɛndɚnəs/",
+            "originalMeaning": "Pain when pressure is applied directly to a bone, a clinical sign that suggests a possible fracture.",
             "synonyms": [
-              "soreness to pressure",
-              "point tenderness"
+              "point tenderness over the bone"
             ],
-            "antonyms": [
-              "numbness",
-              "no pain on pressure"
-            ],
+            "antonyms": [],
             "examples": [
-              "There is tenderness over the outside bone.",
-              "The exam showed swelling without tenderness."
+              "The doctor checked for bone tenderness along her shin.",
+              "There was no bone tenderness, so the nurse didn't order an X-ray."
             ],
-            "historicalEvolution": "The noun of clinical 'tender' (Latin tener, 'soft'); the chart term for the sore-when-pressed finding."
-          },
-          {
-            "term": "fracture",
-            "chinese": "骨折",
-            "ipa": "/ˈfræktʃɚ/",
-            "originalMeaning": "A break in a bone, complete or partial; the formal medical word where everyday speech often says 'a break' or 'broken bone'.",
-            "synonyms": [
-              "break",
-              "crack (in a bone)"
-            ],
-            "antonyms": [
-              "sprain",
-              "bruise"
-            ],
-            "examples": [
-              "The X-ray showed a small fracture in the fibula.",
-              "A fracture needs a cast; a sprain usually doesn't."
-            ],
-            "historicalEvolution": "From Latin fractura, 'a breaking', from frangere, 'to break'; medicine keeps the Latin form where lay speech says 'break'."
+            "historicalEvolution": "A clinical compound of \"bone\" and \"tenderness\"; its role in deciding on ankle X-rays is associated with the Ottawa ankle rules of the 1990s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðə ˈswɛlɪŋ ænd boʊn ˈtɛndɚnəs ˈwɔrənt ən ˈɛksˌreɪ tu rul aʊt ə ˈfræktʃɚ/",
-          "fastIpa": "/ðə ˈswɛlɪŋ ən boʊn ˈtɛndɚnəs ˈwɔrənt ən ˈɛksˌreɪ tə rul aʊt ə ˈfræktʃɚ/",
-          "carefulSpeakerGuide": "the SWELL-ing / and BONE TEN-der-ness / WAR-rant an X-ray / to RULE OUT / a FRAC-ture",
+          "slowIpa": "/ðə ˈswɛlɪŋ ænd ˈboʊn ˈtɛndɚnəs ˈwɔrənt ən ˈɛksˌreɪ | tə ˈrul ˈaʊt ə ˈfræktʃɚ/",
+          "fastIpa": "/ðə ˈswɛlɪn ən ˈboʊm ˈtɛndɚnəs ˈwɔrənt ən ˈɛksreɪ tə ˈrul ˈaʊɾ ə ˈfræktʃɚ/",
+          "carefulSpeakerGuide": "the SWELL-ing and BONE TEN-der-ness / WAR-rant an X-ray / to RULE OUT a FRAC-ture.",
           "fastSpeechFeatures": [
-            "'And' reduces to /ən/; 'to' before 'rule out' weakens to /tə/.",
-            "The long subject delays the verb 'warrant', giving the sentence its formal, chart-like rhythm."
+            "\"out a\": the /t/ flaps before the vowel, [ˈaʊɾə].",
+            "\"and\": weakens to [ən].",
+            "\"warrant an\": the /t/ is unreleased or dropped and \"an\" links, [ˈwɔrənən].",
+            "\"X-ray\": stress falls on the first syllable, [ˈɛksreɪ]."
           ],
-          "intonationAndChunking": "the swelling and bone TEN-derness / WAR-rant an X-ray / to rule out a FRAC-ture ↘ — the findings build, then the decision lands; final focus on 'fracture', the thing to exclude.",
-          "keyDifference": "Careful delivery separates every clinical noun; fluent delivery reduces the small function words but keeps the four technical terms fully articulated — they are the content."
+          "intonationAndChunking": "The SWELLing and BONE TENderness ↗ / WARrant an X-ray / to rule out a FRACture. ↘ — three thought groups; focus on X-ray and FRACture.",
+          "keyDifference": "Careful speech articulates every syllable of the long subject; fluent speech blurs \"and\" to \"n\" and runs \"rule out a\" into \"rule-OW-duh\"."
         },
-        "naturalSpeechIpa": "/ðə ˈswɛlɪŋ ən boʊn ˈtɛndɚnəs ˈwɔrənt ən ˈɛksˌreɪ tə rul aʊt ə ˈfræktʃɚ/",
         "grammar": {
-          "structure": "Declarative clause with compound subject 'The swelling and bone tenderness' + verb 'warrant' + object 'an X-ray' + purpose infinitive 'to rule out a fracture'.",
+          "structure": "Compound subject \"The swelling and bone tenderness\" + verb \"warrant\" + object \"an X-ray\" + infinitive of purpose \"to rule out a fracture\".",
           "points": [
             {
-              "label": "Findings as subject",
+              "label": "Compound subject with plural verb",
               "excerpt": "The swelling and bone tenderness warrant",
-              "explanation": "The symptoms themselves occupy the subject position and 'act' by justifying the test. This is the grammar of clinical reasoning: evidence in front, decision as its verb."
+              "explanation": "Two nouns joined by \"and\" make a plural subject, so the verb is \"warrant\", not \"warrants\"."
             },
             {
-              "label": "Purpose infinitive",
+              "label": "Infinitive of purpose",
               "excerpt": "to rule out a fracture",
-              "explanation": "The infinitive states the X-ray's mission — not to find a fracture but to exclude one. 'Rule out' aims at a negative result, which is why most such X-rays come back normal and still count as necessary."
+              "explanation": "The to-infinitive explains why the X-ray is needed. \"In order to\" would be more explicit but heavier."
+            },
+            {
+              "label": "Phrasal verb + object",
+              "excerpt": "rule out a fracture",
+              "explanation": "\"Rule out\" is separable: \"rule a fracture out\" is also possible, but with a longer noun object the particle normally comes first."
             }
           ]
         },
-        "imagePrompt": "A doctor in a white coat explaining to a young athlete that his swollen ankle needs an X-ray, gesturing toward the ankle, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a doctor in a white coat explaining to a young basketball player on an exam table while pointing toward the radiology hallway, the player's swollen ankle elevated on a pillow; calm, soft clinic daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈswɛlɪn ən ˈboʊm ˈtɛndɚnəs ˈwɔrənt ən ˈɛksreɪ tə ˈrul ˈaʊɾ ə ˈfræktʃɚ/"
       }
     },
     {
       "id": "13",
       "text": "If it isn't broken, when can I return to basketball?",
       "speaker": "运动员",
-      "ipa": "/ɪf ɪt ˈɪzənt ˈbroʊkən wɛn kən aɪ rɪˈtɝn tə ˈbæskətˌbɔl/",
+      "ipa": "/ɪf ɪt ˈɪzn̩ ˈbroʊkn̩ ˈwɛn kən aɪ rɪˈtɝn tə ˈbæskɪbɔl/",
       "image": "rednote/live-lep026/13.webp",
       "sourcePanels": [
         22,
@@ -1086,283 +1119,283 @@
       ],
       "focus": "return to basketball",
       "analysis": {
-        "translation": "如果没骨折，我什么时候能重新打篮球？",
+        "translation": "要是没骨折，我什么时候能回去打球？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the question every injured athlete asks, in the natural form. 'Return to basketball' uses the sport as an activity rather than a place, and return-to-play timing is the standard closing topic of a sports-injury visit.",
+          "status": "shared",
+          "explanation": "Yes — natural; \"return to\" a sport is standard sports-medicine wording, though in casual speech an athlete might say \"When can I get back to playing?\" or \"When can I play again?\"",
           "evidence": [
-            "'Return to + sport' is the set phrase in sports medicine ('return to play').",
-            "'If it isn't broken' states the hoped-for condition in plain patient words."
+            "\"If it isn't broken\" is the everyday conditional for hoping there's no fracture; \"broken\" is the normal lay word for a fractured bone.",
+            "\"Return to + sport\" is common in medical and athletic contexts (\"return to play\").",
+            "\"Get back to basketball\" would be slightly more conversational."
           ]
         },
         "terms": [
           {
-            "term": "return to basketball",
-            "chinese": "重返篮球场；恢复打篮球",
-            "ipa": "/rɪˈtɝn tə ˈbæskətˌbɔl/",
-            "originalMeaning": "To resume playing basketball after an injury, at full or graded capacity; the athlete's real goal behind the whole visit.",
+            "term": "return to",
+            "chinese": "重返；恢复（做某事）",
+            "ipa": "/rɪˈtɝn tu/",
+            "originalMeaning": "To go back to an activity after a break; here it asks when he can play basketball again.",
             "synonyms": [
-              "get back to basketball",
-              "play again",
-              "return to play"
+              "get back to",
+              "go back to",
+              "resume"
             ],
             "antonyms": [
-              "sit out the season",
-              "give up basketball"
+              "give up",
+              "quit"
             ],
             "examples": [
-              "The trainer cleared him to return to basketball in March.",
-              "Returning to basketball too soon risks a second sprain."
+              "She returned to work two weeks after the surgery.",
+              "Most players return to the field within a month of a mild sprain."
             ],
-            "historicalEvolution": "'Return' is from Latin re- + tornare, 'to turn back'; sports medicine formalized 'return to play' as the name of the clearance decision."
+            "historicalEvolution": "From Old French retorner \"turn back\"; in English since the 1300s."
           },
           {
             "term": "broken",
-            "chinese": "骨折的；断了的（口语）",
+            "chinese": "（骨头）断了的；骨折的",
             "ipa": "/ˈbroʊkən/",
-            "originalMeaning": "In everyday speech, a 'broken' bone is a fractured one; patients say 'broken' where charts say 'fracture' — the doctor used the formal word, the patient answers with the plain one.",
+            "originalMeaning": "Of a bone, cracked or fractured; the everyday word for what doctors call a fracture.",
             "synonyms": [
               "fractured",
               "cracked"
             ],
             "antonyms": [
-              "sprained",
-              "fine",
               "intact"
             ],
             "examples": [
-              "Is it broken, or just sprained?",
-              "He wore a cast for his broken wrist."
+              "He broke his arm skateboarding, but it's not badly broken.",
+              "Is my toe broken or just bruised?"
             ],
-            "historicalEvolution": "The participle of Old English brecan; lay English has always preferred its own word over the Latin 'fracture'."
+            "historicalEvolution": "The past participle of \"break\" (Old English brecan), used as an adjective since Old English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪf ɪt ˈɪzənt ˈbroʊkən wɛn kæn aɪ rɪˈtɝn tu ˈbæskətˌbɔl/",
-          "fastIpa": "/ɪf ɪt ˈɪzənt ˈbroʊkən wɛn kən aɪ rɪˈtɝn tə ˈbæskətˌbɔl/",
-          "carefulSpeakerGuide": "if it IS-n't BRO-ken, / WHEN can I / re-TURN to BAS-ket-ball?",
+          "slowIpa": "/ɪf ɪt ˈɪzənt ˈbroʊkən | ˈwɛn kæn aɪ rɪˈtɝn tə ˈbæskɪtˌbɔl/",
+          "fastIpa": "/ɪf ɪt ˈɪzn̩ ˈbroʊkn̩ ˈwɛn kən aɪ rɪˈtɝn tə ˈbæskɪbɔl/",
+          "carefulSpeakerGuide": "if it IS-n't BRO-ken, / WHEN can i re-TURN to BAS-ket-ball?",
           "fastSpeechFeatures": [
-            "'Can' weakens to /kən/ in the fluent question; 'to' reduces to /tə/.",
-            "'Basketball' compresses to three syllables /ˈbæskətˌbɔl/."
+            "\"isn't broken\": the /t/ of \"isn't\" drops before /b/, [ˈɪzn̩ ˈbroʊkn̩].",
+            "\"basketball\": the /t/ is often dropped or glottalized, [ˈbæskɪ(ʔ)bɔl].",
+            "\"can I\": \"can\" weakens to [kən] and links to \"I\"."
           ],
-          "intonationAndChunking": "if it isn't BRO-ken ↗ / WHEN can I return to BAS-ketball ↗ — the condition lifts, then the real question rises with focus on 'when'.",
-          "keyDifference": "Careful delivery keeps 'can I' separate; fluent delivery weakens 'can' and links the question into one eager breath."
+          "intonationAndChunking": "If it ISn't BROken, ↗ / WHEN can I return to BASketball? ↘ — the condition rises; the wh-question falls, with focus on WHEN.",
+          "keyDifference": "Careful speech pronounces the t's in \"isn't\" and \"basketball\"; fluent speech drops both, giving \"IZ-n BRO-kn\" and \"BAS-ki-ball\"."
         },
-        "naturalSpeechIpa": "/ɪf ɪt ˈɪzənt ˈbroʊkən wɛn kən aɪ rɪˈtɝn tə ˈbæskətˌbɔl/",
         "grammar": {
-          "structure": "Conditional clause 'If it isn't broken' + main interrogative clause 'when can I return to basketball?' with subject-auxiliary inversion.",
+          "structure": "Conditional clause \"If it isn't broken\" + main wh-question \"when can I return to basketball?\".",
           "points": [
             {
-              "label": "Condition before question",
-              "excerpt": "If it isn't broken, when can I",
-              "explanation": "The if-clause sets the best-case world first; the question then operates inside it. Asking this way lets him hope out loud while still acknowledging the fracture possibility the X-ray will settle."
+              "label": "First conditional",
+              "excerpt": "If it isn't broken",
+              "explanation": "The present tense after \"if\" describes a real possibility in the future. \"If it won't be broken\" is wrong."
             },
             {
-              "label": "Sport as bare activity noun",
-              "excerpt": "return to basketball",
-              "explanation": "No article and no place: 'basketball' names the activity itself. Compare 'return to school' or 'back to work' — institutions and sports are treated as activities one rejoins, not locations one enters."
+              "label": "Wh-question with modal inversion",
+              "excerpt": "when can I return",
+              "explanation": "The modal \"can\" moves before the subject \"I\". \"Can\" asks about permission and ability at once."
             }
           ]
         },
-        "imagePrompt": "A young basketball player in a clinic exam room asking a doctor hopefully when he can play again, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young basketball player on an exam table holding his sneaker in his lap and looking up hopefully at a doctor who is reviewing a tablet; soft natural clinic light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪf ɪt ˈɪzn̩ ˈbroʊkn̩ ˈwɛn kən aɪ rɪˈtɝn tə ˈbæskɪbɔl/"
       }
     },
     {
       "id": "14",
       "text": "It depends on the exam and imaging.",
       "speaker": "医生",
-      "ipa": "/ɪt dɪˈpɛndz ɑn ði ɪɡˈzæm ən ˈɪmɪdʒɪŋ/",
+      "ipa": "/ɪ dɪˈpɛnz ɑn ði ɪɡˈzæm ən ˈɪmɪdʒɪŋ/",
       "image": "rednote/live-lep026/14.webp",
       "sourcePanels": [
         24
       ],
       "focus": "depends on",
       "analysis": {
-        "translation": "这要看检查和影像结果。",
+        "translation": "这得看检查和影像的结果。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the honest clinician's answer, in its standard form. 'It depends on…' is how American doctors decline to promise a date before the evidence is in; 'imaging' is the umbrella term for the X-ray and any scans that follow.",
+          "status": "shared",
+          "explanation": "Yes — natural; \"It depends on…\" is the standard noncommittal answer, and \"imaging\" is the normal American medical word for X-rays, MRIs and scans.",
           "evidence": [
-            "'It depends on…' is the default non-committal answer in medicine and everyday life alike.",
-            "'Imaging' as a noun for X-rays and scans is standard clinical vocabulary."
+            "\"It depends on + noun\" is the standard way to avoid a definite answer until more is known.",
+            "\"Exam\" is the usual American clipping of \"examination\".",
+            "\"Imaging\" is standard clinical vocabulary; a layperson might say \"the X-ray\"."
           ]
         },
         "terms": [
           {
             "term": "depend on",
-            "chinese": "取决于；要看",
+            "chinese": "取决于",
             "ipa": "/dɪˈpɛnd ɑn/",
-            "originalMeaning": "To be decided or affected by something; the return date hangs on findings that do not exist yet.",
+            "originalMeaning": "To be decided or determined by something; here the return date will be determined by the exam and imaging results.",
             "synonyms": [
               "hinge on",
               "be determined by",
-              "rest on"
+              "come down to"
             ],
-            "antonyms": [
-              "be independent of",
-              "be guaranteed"
-            ],
+            "antonyms": [],
             "examples": [
-              "Recovery time depends on the severity of the sprain.",
-              "Whether we operate depends on the imaging."
+              "Whether we go camping depends on the weather.",
+              "Your bonus depends on how the company does this year."
             ],
-            "historicalEvolution": "From Latin dependere, 'to hang from'; a dependent outcome still literally 'hangs' on its conditions in the metaphor."
+            "historicalEvolution": "From Latin dependere \"to hang down\"; the figurative sense \"be conditional on\" dates from the 1400s."
           },
           {
             "term": "imaging",
-            "chinese": "影像检查（X 光、扫描等的总称）",
+            "chinese": "影像检查",
             "ipa": "/ˈɪmɪdʒɪŋ/",
-            "originalMeaning": "The collective term for pictures of the body's inside — X-ray, MRI, CT, ultrasound; here it means the ankle X-ray just ordered.",
+            "originalMeaning": "Medical pictures of the inside of the body, such as X-rays, CT scans and MRIs; here it means the results of the X-ray.",
             "synonyms": [
               "scans",
-              "the X-ray results"
+              "X-rays"
             ],
-            "antonyms": [
-              "the physical exam (hands-on)"
-            ],
+            "antonyms": [],
             "examples": [
-              "Imaging showed no fracture.",
-              "We'll decide after the imaging comes back."
+              "The imaging showed a small tear in her rotator cuff.",
+              "Your insurance may need to approve the imaging first."
             ],
-            "historicalEvolution": "A 20th-century medical coinage from 'image': the technology made pictures, and the specialty named itself after producing them."
+            "historicalEvolution": "From the verb \"image\"; the medical sense became common in the later 20th century with CT and MRI."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ɪt dɪˈpɛndz ɑn ði ɪɡˈzæm ænd ˈɪmɪdʒɪŋ/",
-          "fastIpa": "/ɪt dɪˈpɛndz ɑn ði ɪɡˈzæm ən ˈɪmɪdʒɪŋ/",
-          "carefulSpeakerGuide": "it de-PENDS / on the ex-AM / and IM-ag-ing",
+          "fastIpa": "/ɪ dɪˈpɛnz ɑn ði ɪɡˈzæm ən ˈɪmɪdʒɪŋ/",
+          "carefulSpeakerGuide": "it de-PENDS on the ex-AM / and IM-a-ging.",
           "fastSpeechFeatures": [
-            "'And' reduces to /ən/ in fluent delivery.",
-            "'Exam' and 'imaging' pair as the two evidence sources, each stressed."
+            "\"It depends\": the /t/ of \"it\" is glottalized or dropped before /d/, [ɪʔ dɪˈpɛnz].",
+            "\"depends on\": the /d/ often drops in the cluster, and /z/ links into \"on\", [dɪˈpɛnzɑn].",
+            "\"the exam\": \"the\" is [ði] before the vowel."
           ],
-          "intonationAndChunking": "it de-PENDS on the exam and IM-aging ↘ — a level, final fall: the answer is genuinely not yet available.",
-          "keyDifference": "Careful delivery separates the two nouns; fluent delivery links them as one evidence package after a reduced 'and'."
+          "intonationAndChunking": "It dePENDS ↗ / on the exAM and IMaging. ↘ — stress on dePENDS signals the noncommittal answer; the list ends with a fall on IMaging.",
+          "keyDifference": "Careful speech says \"de-pendz\" with a clear d; fluent speech gives \"ih-di-PENZ-on\" in one breath."
         },
-        "naturalSpeechIpa": "/ɪt dɪˈpɛndz ɑn ði ɪɡˈzæm ən ˈɪmɪdʒɪŋ/",
         "grammar": {
-          "structure": "Declarative clause: dummy-ish subject 'it' + verb 'depends' + prepositional phrase 'on the exam and imaging' with two coordinated objects.",
+          "structure": "Main clause: dummy subject \"It\" + verb \"depends\" + prepositional phrase \"on the exam and imaging\".",
           "points": [
             {
-              "label": "'It depends on' frame",
-              "excerpt": "It depends on the exam and imaging",
-              "explanation": "The subject 'it' stands for the unspoken answer (his return date). Naming the two things it depends on converts a refusal to answer into a plan: first the evidence, then the date."
+              "label": "Verb + dependent preposition",
+              "excerpt": "depends on",
+              "explanation": "\"Depend\" requires \"on\" (or \"upon\", more formal). Chinese speakers sometimes omit it or use \"of\", which is wrong."
             },
             {
-              "label": "Coordinated evidence nouns",
-              "excerpt": "the exam and imaging",
-              "explanation": "Hands-on findings and pictures are the two pillars of the decision; joining them with 'and' under one 'the' presents them as a single body of evidence."
+              "label": "Situational it",
+              "excerpt": "It depends",
+              "explanation": "\"It\" refers vaguely to the whole question of when he can return; it does not need a specific noun."
             }
           ]
         },
-        "imagePrompt": "A doctor in a white coat calmly explaining to a young athlete that the timeline depends on results, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a doctor in a white coat with a thoughtful expression explaining to a young athlete on an exam table, holding a tablet that faces away from the camera; soft natural clinic light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪ dɪˈpɛnz ɑn ði ɪɡˈzæm ən ˈɪmɪdʒɪŋ/"
       }
     },
     {
       "id": "15",
       "text": "For now, use crutches and keep it elevated.",
       "speaker": "医生",
-      "ipa": "/fɚ naʊ juz ˈkrʌtʃɪz ən kip ɪt ˈɛləˌveɪtɪd/",
+      "ipa": "/fɚ ˈnaʊ ˈjuz ˈkrʌtʃɪz ən ˈkipɪɾ ˈɛləveɪɾɪd/",
       "image": "rednote/live-lep026/15.webp",
       "sourcePanels": [
         25
       ],
       "focus": "keep it elevated",
       "analysis": {
-        "translation": "目前先用拐杖，并把脚抬高。",
+        "translation": "眼下先拄拐，把脚垫高。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — standard discharge instructions for an ankle sprain: crutches to keep weight off, elevation to fight swelling (part of the classic RICE protocol). Two imperatives, no extra words — the register of instructions meant to be remembered and followed at home.",
+          "status": "shared",
+          "explanation": "Yes — natural, standard medical advice; \"keep it elevated\" is how American doctors tell patients to raise an injured limb.",
           "evidence": [
-            "'Keep it elevated' is the phrase printed on every ankle-sprain discharge sheet in the US.",
-            "'For now' brackets the advice as interim, pending the X-ray result."
+            "\"For now\" marks the advice as temporary, until test results are back.",
+            "\"Use crutches\" with no article is normal for this standard aid.",
+            "\"Keep it elevated\" is the usual clinical instruction; a parent might say \"keep it up\" or \"prop it up\"."
           ]
         },
         "terms": [
           {
             "term": "keep it elevated",
-            "chinese": "把（脚）一直抬高放着",
-            "ipa": "/kip ɪt ˈɛləˌveɪtɪd/",
-            "originalMeaning": "To hold the injured limb raised above heart level so fluid drains and swelling goes down; a continuing state, not a one-time lift.",
+            "chinese": "把（伤处）垫高",
+            "ipa": "/ˈkip ɪt ˈɛləˌveɪɾɪd/",
+            "originalMeaning": "To keep an injured body part raised, ideally above heart level, to reduce swelling; here it means rest the ankle up on pillows.",
             "synonyms": [
-              "prop it up",
-              "keep it raised"
+              "keep it up",
+              "prop it up"
             ],
             "antonyms": [
-              "dangle it",
-              "keep it down"
+              "let it hang down"
             ],
             "examples": [
-              "Keep it elevated on pillows while you ice it.",
-              "He kept the sprained ankle elevated all weekend."
+              "Ice your wrist and keep it elevated tonight.",
+              "The nurse told me to keep my leg elevated after surgery."
             ],
-            "historicalEvolution": "'Elevate' is from Latin elevare, 'to lift up'; the home-care phrase pairs it with 'keep' to stress maintaining the position."
-          },
-          {
-            "term": "crutches",
-            "chinese": "拐杖",
-            "ipa": "/ˈkrʌtʃɪz/",
-            "originalMeaning": "The underarm or forearm supports used to walk without bearing weight on an injured leg.",
-            "synonyms": [
-              "a pair of crutches"
-            ],
-            "antonyms": [
-              "a wheelchair",
-              "a cane (single support)"
-            ],
-            "examples": [
-              "She got around on crutches for three weeks.",
-              "The nurse adjusted his crutches to the right height."
-            ],
-            "historicalEvolution": "From Old English crycc, 'a staff with a curved top'; the plural is normal because they are used in pairs."
+            "historicalEvolution": "\"Elevate\" is from Latin elevare \"to lift up\"; its medical use for raising a limb dates from the 19th century."
           },
           {
             "term": "for now",
-            "chinese": "目前；眼下先",
-            "ipa": "/fɔr naʊ/",
-            "originalMeaning": "For the present period, until something changes; marks the advice as the interim plan.",
+            "chinese": "眼下；暂时",
+            "ipa": "/fɚ ˈnaʊ/",
+            "originalMeaning": "For the present time, until things change; here until the X-ray results come in.",
             "synonyms": [
               "for the time being",
               "in the meantime"
             ],
             "antonyms": [
-              "from now on (permanently)",
-              "forever"
+              "permanently",
+              "for good"
             ],
             "examples": [
-              "For now, just rest and ice it.",
-              "We'll keep the cast on for now."
+              "We're renting for now, but we hope to buy a house next year.",
+              "Leave the boxes in the hallway for now."
             ],
-            "historicalEvolution": "A plain temporal phrase; in instructions it signals 'this is stage one', preparing the patient for revised advice later."
+            "historicalEvolution": "A compositional phrase of \"for\" plus \"now\"; long established in speech."
+          },
+          {
+            "term": "crutches",
+            "chinese": "拐杖",
+            "ipa": "/ˈkrʌtʃɪz/",
+            "originalMeaning": "A pair of supports placed under the arms to help an injured person walk without putting weight on one leg.",
+            "synonyms": [
+              "walking aids"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He was on crutches for six weeks after tearing his ACL.",
+              "Climbing stairs on crutches takes practice."
+            ],
+            "historicalEvolution": "From Old English crycc \"staff\"; the figurative sense \"something relied on too much\" is a later extension."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/fɔr naʊ juz ˈkrʌtʃɪz ænd kip ɪt ˈɛləˌveɪtɪd/",
-          "fastIpa": "/fɚ naʊ juz ˈkrʌtʃɪz ən kip ɪt ˈɛləˌveɪtɪd/",
-          "carefulSpeakerGuide": "for NOW, / use CRUTCH-es / and KEEP it EL-e-vat-ed",
+          "slowIpa": "/fɔr ˈnaʊ | ˈjuz ˈkrʌtʃɪz ænd ˈkip ɪt ˈɛləˌveɪtɪd/",
+          "fastIpa": "/fɚ ˈnaʊ ˈjuz ˈkrʌtʃɪz ən ˈkipɪɾ ˈɛləveɪɾɪd/",
+          "carefulSpeakerGuide": "for NOW, / USE CRUTCH-es / and KEEP it EL-e-vat-ed.",
           "fastSpeechFeatures": [
-            "'For' weakens to /fɚ/ at the start of the fluent version; 'and' reduces to /ən/.",
-            "'Elevated' has four syllables with stress on the first."
+            "\"For\": unstressed, it reduces to [fɚ].",
+            "\"keep it elevated\": the /p/ links into \"it\", and the /t/ of \"it\" flaps before the vowel of \"elevated\", [ˈkipɪɾ ˈɛləveɪɾɪd].",
+            "\"elevated\": the /t/ before -ed is flapped, [ˈɛləveɪɾɪd]."
           ],
-          "intonationAndChunking": "for NOW ↘ / use CRUTCH-es / and keep it EL-evated ↘ — two instructions in one closing fall; focus on the two actions.",
-          "keyDifference": "Careful delivery separates the imperatives; fluent delivery reduces the connectors and delivers the pair as one remembered instruction set."
+          "intonationAndChunking": "For NOW, ↗ / use CRUTCHes ↗ / and keep it ELevated. ↘ — two instructions in a list; rise on CRUTCHes, final fall on ELevated.",
+          "keyDifference": "Careful speech says \"keep it el-e-vat-ed\" with crisp t's; fluent speech gives \"KEE-pid EL-uh-vay-did\" with two flaps."
         },
-        "naturalSpeechIpa": "/fɚ naʊ juz ˈkrʌtʃɪz ən kip ɪt ˈɛləˌveɪtɪd/",
         "grammar": {
-          "structure": "Two coordinated imperatives with understood subject 'you': 'use crutches' and 'keep it elevated', opened by the temporal adjunct 'For now'.",
+          "structure": "Adverbial \"For now\" + two coordinated imperatives: \"use crutches\" and \"keep it elevated\".",
           "points": [
             {
-              "label": "'Keep + object + participle'",
+              "label": "Keep + object + past participle",
               "excerpt": "keep it elevated",
-              "explanation": "'Keep' plus a state ('elevated') orders a maintained condition rather than a single act — he must not just raise the foot once but live with it raised. This keep-frame is the backbone of home-care instructions ('keep it clean', 'keep it dry')."
+              "explanation": "\"Keep\" with an object and a participle means maintain that state. \"Keep it elevating\" would wrongly suggest the ankle is doing the lifting."
             },
             {
-              "label": "Interim framing",
+              "label": "Coordinated imperatives",
+              "excerpt": "use crutches and keep it elevated",
+              "explanation": "Two instructions share the understood subject \"you\"; \"and\" joins them as a single care plan."
+            },
+            {
+              "label": "Fronted time adverbial",
               "excerpt": "For now",
-              "explanation": "The opening adjunct limits the orders' lifespan: they hold until imaging returns. Placing the limit first tells the patient not to treat crutches as the final treatment."
+              "explanation": "Placing \"For now\" first frames the advice as temporary before giving it."
             }
           ]
         },
-        "imagePrompt": "A doctor in a white coat handing crutches to a young athlete and gesturing at a pillow to prop up his injured ankle, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young basketball player sitting on a clinic couch with his swollen right ankle propped up on pillows and a pair of crutches leaning beside him, while a doctor adjusts the pillows; warm natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/fɚ ˈnaʊ ˈjuz ˈkrʌtʃɪz ən ˈkipɪɾ ˈɛləveɪɾɪd/"
       }
     }
   ]

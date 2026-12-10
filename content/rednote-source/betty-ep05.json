@@ -13,142 +13,146 @@
       "id": "01",
       "text": "Whoa.",
       "speaker": "Betty",
-      "ipa": "/woʊ/",
+      "ipa": "/ˈwoːʊ/",
       "image": "rednote/betty-ep05/01.webp",
       "sourcePanels": [
         2
       ],
       "focus": "Whoa",
       "analysis": {
-        "translation": "哇哦。",
+        "translation": "哇……",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Whoa.' is a completely natural, everyday American interjection for sudden surprise, alarm, or the need to slow down and steady oneself; here it is a startled reaction as dizziness hits the moment she stands up.",
+          "status": "shared",
+          "explanation": "Yes — a natural one-word reaction in everyday American speech; it is used across English varieties, though it is especially frequent in casual American talk.",
           "evidence": [
-            "The interjection 'whoa' is the standard American spelling and pronunciation for this reaction, distinct from the British-leaning 'woah' seen in informal writing.",
-            "Used alone as a complete utterance, 'whoa' conventionally signals 'stop, slow down, something unexpected is happening,' which fits a sudden dizzy spell exactly."
+            "\"Whoa\" works as a reflex reaction to a sudden physical sensation such as losing balance, not only to surprise.",
+            "As a standalone exclamation it needs no subject or verb, which is normal for interjections in speech.",
+            "Spelled \"whoa\" in standard writing; \"woah\" is a common informal misspelling."
           ]
         },
         "terms": [
           {
             "term": "whoa",
-            "chinese": "哇哦；慢着；稳住",
+            "chinese": "哇；哎哟（表示吃惊或站不稳）",
             "ipa": "/woʊ/",
-            "originalMeaning": "Originally a command to a horse to stop or slow down; as a general interjection it expresses surprise or alarm and asks for a pause.",
+            "originalMeaning": "An exclamation of surprise, alarm, or a sudden sense of losing control, also used to tell someone to slow down or stop; here it marks the jolt of lightheadedness as she stands. Literally, it is a command to make a horse stop.",
             "synonyms": [
               "wow",
-              "hold on",
-              "easy there"
+              "yikes",
+              "hold on"
             ],
             "antonyms": [],
             "examples": [
-              "Whoa, I did not expect the meeting to end that fast.",
-              "Whoa, slow down — you are talking way too fast for me."
+              "Whoa, that step is a lot higher than it looks.",
+              "Whoa, slow down — I can't keep up with you."
             ],
-            "historicalEvolution": "Whoa is attested in American English from the early nineteenth century as a variant of 'ho,' a call used to stop draft animals; it later broadened into a general interjection of surprise, a development documented in American dictionaries, though its exact prehistory is uncertain."
+            "historicalEvolution": "Originally a variant of \"ho,\" a call used to stop a horse; its broader use as a general exclamation of surprise became common in the twentieth century, especially in American speech."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/woʊ/",
-          "fastIpa": "/woʊ/",
-          "carefulSpeakerGuide": "WHOA",
+          "slowIpa": "/ˈwoʊ/",
+          "fastIpa": "/ˈwoːʊ/",
+          "carefulSpeakerGuide": "WHOA.",
           "fastSpeechFeatures": [
-            "The single syllable carries the whole utterance: the diphthong /oʊ/ in 'whoa' is lengthened for dramatic effect when the speaker is startled.",
-            "The initial /w/ is a smooth glide into the vowel, with no /h/ sound despite the spelling 'wh'."
+            "\"Whoa\": the diphthong /oʊ/ is often stretched to show unsteadiness, giving a lengthened [oː] before the glide.",
+            "\"Whoa\": most American speakers start with plain /w/, not a breathy /hw/."
           ],
-          "intonationAndChunking": "Whoa ↘ — one thought group with a sharp fall after a slight rise of surprise; the information focus is the speaker's alarm itself.",
-          "keyDifference": "Careful and fluent delivery are nearly identical for this one-word utterance; the only real difference is length and pitch movement, since there are no neighboring words to link or reduce."
+          "intonationAndChunking": "WHOA ↘ (or a slow rise-fall ↗↘ when dizzy) — the whole word is the focus.",
+          "keyDifference": "Carefully it is a short, clean /woʊ/; in the moment it is drawn out and falls, which signals sudden dizziness rather than delight."
         },
-        "naturalSpeechIpa": "/woʊ/",
         "grammar": {
-          "structure": "A single interjection functioning as a complete utterance, with no subject or verb.",
+          "structure": "A single interjection standing alone as a complete utterance.",
           "points": [
             {
-              "label": "Interjection as complete utterance",
+              "label": "Interjection",
               "excerpt": "Whoa",
-              "explanation": "Interjections like 'whoa' stand alone grammatically; the period marks it as a finished reaction rather than the start of a clause, which is the normal pattern for a sudden physical sensation."
+              "explanation": "An interjection expresses a reaction rather than a proposition, so it stands without a subject or verb. Here it reacts to a sudden physical sensation; a full sentence like \"I feel dizzy\" would come later, after the reflex."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a young woman at home who has just stood up from a couch, one hand raised and eyes wide with a startled expression as she steadies herself, bright living room with natural window light, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young East Asian woman in a bright modern café who has just risen from her chair, one hand gripping the table edge and the other at her temple, eyes half-closed and body slightly swaying; soft natural window light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwoːʊ/"
       }
     },
     {
       "id": "02",
       "text": "I'm seeing stars.",
       "speaker": "Betty",
-      "ipa": "/aɪm ˈsiɪŋ stɑrz/",
+      "ipa": "/ɑm ˈsiɪŋ ˈstɑrz/",
       "image": "rednote/betty-ep05/02.webp",
       "sourcePanels": [
         3
       ],
       "focus": "seeing stars",
       "analysis": {
-        "translation": "我眼冒金星。",
+        "translation": "我眼冒金星了。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'I'm seeing stars' is natural in present-day American English and across the English-speaking world as the standard idiom for the flashing spots of light you perceive when dizzy, faint, or hit on the head; the register is informal and conversational.",
+          "explanation": "Yes — \"I'm seeing stars\" is the normal idiomatic way to describe flashes of light from dizziness or a blow, in American and other varieties alike.",
           "evidence": [
-            "The idiom 'see stars' is the fixed American way to describe illusory flashes of light from dizziness or a blow, not actual stars in the sky.",
-            "The present progressive 'I'm seeing' presents the sensation as happening right now, which is the natural tense choice for a symptom in progress."
+            "\"seeing stars\" is a fixed idiom for spots of light in your vision after a head rush, a hit to the head, or near-fainting.",
+            "The progressive \"I'm seeing\" is natural because it reports a temporary sensation happening right now.",
+            "The phrase is neutral in register and fits casual or medical-history talk alike."
           ]
         },
         "terms": [
           {
             "term": "see stars",
             "chinese": "眼冒金星",
-            "ipa": "/si stɑrz/",
-            "originalMeaning": "Literally to look at stars in the sky; idiomatically, to perceive flashing spots of light because of dizziness, a blow to the head, or a sudden drop in blood pressure.",
+            "ipa": "/ˌsi ˈstɑrz/",
+            "originalMeaning": "To see flashes or spots of light because you are dizzy, faint, or have been hit on the head; here it describes the head rush after standing up too quickly.",
             "synonyms": [
               "see spots",
-              "feel lightheaded"
+              "feel lightheaded",
+              "feel woozy"
             ],
             "antonyms": [
               "see clearly",
-              "feel steady"
+              "have a clear head"
             ],
             "examples": [
-              "He stood up after the roller coaster and said he was seeing stars.",
-              "The boxer took a hard punch and was seeing stars for a few seconds."
+              "I hit my head on the cabinet door so hard I saw stars.",
+              "If you skip lunch and then go running, you might start seeing stars."
             ],
-            "historicalEvolution": "The idiom is attested in English from the nineteenth century, built on the much older observation that a blow or faintness produces illusory flashes of light; the star image for those flashes appears in earlier figurative uses of sparks and stars before the eyes."
+            "historicalEvolution": "The image of stars in the eyes after a blow has been used in English since at least the nineteenth century, and cartoons later made the circling stars a familiar visual shorthand."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm ˈsiːɪŋ ˈstɑrz/",
-          "fastIpa": "/aɪm ˈsiɪŋ stɑrz/",
-          "carefulSpeakerGuide": "I'm SEE-ing STARS",
+          "slowIpa": "/aɪm ˈsiɪŋ ˈstɑrz/",
+          "fastIpa": "/ɑm ˈsiɪŋ ˈstɑrz/",
+          "carefulSpeakerGuide": "I'm SEE-ing STARS.",
           "fastSpeechFeatures": [
-            "The contraction 'I'm' /aɪm/ is fully reduced to a single quick syllable before the stressed verb.",
-            "In 'seeing stars,' the final /ŋ/ of 'seeing' links smoothly into the /s/ of 'stars' with no pause between the words."
+            "\"I'm\": the diphthong often flattens to [ɑm] in quick speech.",
+            "\"seeing\": the two vowels /i/ and /ɪ/ stay as two syllables, with a slight [j]-like glide between them.",
+            "\"stars\": rhotic American /ɑr/ with a full /r/, ending in voiced [z]."
           ],
-          "intonationAndChunking": "I'm seeing STARS ↘ — one thought group; the information focus falls on 'stars,' the strange visual symptom itself.",
-          "keyDifference": "Careful delivery lengthens the vowel in 'seeing' and stresses both content words evenly; fluent delivery shortens 'seeing,' keeps 'I'm' minimal, and puts the main weight only on 'stars'."
+          "intonationAndChunking": "I'm seeing STARS ↘ — one thought group; the focus falls on \"stars.\"",
+          "keyDifference": "Slowly, \"I'm\" keeps its full /aɪ/; fluently it shrinks to [ɑm] and the stress pattern carries the line straight to \"STARS.\""
         },
-        "naturalSpeechIpa": "/aɪm ˈsiɪŋ stɑrz/",
         "grammar": {
-          "structure": "Main clause: subject 'I' + contracted auxiliary 'am' + present participle 'seeing' + object 'stars' — a present progressive clause.",
+          "structure": "Main clause: subject \"I\" + present progressive \"'m seeing\" + object \"stars.\"",
           "points": [
             {
-              "label": "Present progressive for a sensation in progress",
-              "excerpt": "I'm seeing stars",
-              "explanation": "'See' is normally a stative verb, but in this idiom the progressive is standard because the flashing lights are a temporary, ongoing experience rather than a permanent state."
+              "label": "Present progressive with a perception verb",
+              "excerpt": "I'm seeing",
+              "explanation": "\"See\" is usually stative (\"I see stars\" would sound like a neutral report). The progressive is used because this is a temporary, unusual sensation unfolding right now, and it is fixed in this idiom."
             },
             {
-              "label": "Idiomatic object",
+              "label": "Fixed expression",
               "excerpt": "seeing stars",
-              "explanation": "'Stars' is not a literal object in the sky; the whole verb phrase 'seeing stars' functions as one idiomatic unit meaning to perceive illusory flashes of light."
+              "explanation": "The noun stays plural and bare; you never say \"seeing a star\" or \"seeing the stars\" for dizziness, because \"the stars\" would mean the real night sky."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, close medium shot of a young woman sitting down at home with her eyes unfocused and one hand pressed to her forehead as if dizzy, soft daylight from a nearby window, shallow depth of field, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young woman standing beside a café table, eyes squeezed shut, fingertips pressed to her forehead, her face slightly pale, with soft out-of-focus sparkles of window light in the background suggesting dizziness; natural daylight, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɑm ˈsiɪŋ ˈstɑrz/"
       }
     },
     {
       "id": "03",
       "text": "The room is spinning.",
       "speaker": "Betty",
-      "ipa": "/ðə ˈrumɪz ˈspɪnɪŋ/",
+      "ipa": "/ðə ˈrumz ˈspɪnɪŋ/",
       "image": "rednote/betty-ep05/03.webp",
       "sourcePanels": [
         4,
@@ -156,65 +160,62 @@
       ],
       "focus": "spinning",
       "analysis": {
-        "translation": "整个房间都在转。",
+        "translation": "整个屋子都在转。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'The room is spinning' is the natural, standard way in American English and other varieties to report the subjective sensation of vertigo; the room is not literally moving, and every native listener understands it as a description of dizziness.",
+          "explanation": "Yes — \"The room is spinning\" is the standard everyday way to describe vertigo in American English and elsewhere.",
           "evidence": [
-            "Describing vertigo as 'the room is spinning' is the conventional subjective framing in American English, preferred over a literal translation about one's own head turning.",
-            "The present progressive 'is spinning' matches an ongoing sensation happening at the moment of speaking."
+            "\"spinning\" is the usual verb for the sensation that your surroundings are rotating when you're dizzy.",
+            "Making \"the room\" the subject describes the illusion as you experience it, which is how people naturally report vertigo.",
+            "In speech, \"is\" is usually contracted: \"The room's spinning.\""
           ]
         },
         "terms": [
           {
             "term": "spin",
-            "chinese": "旋转；天旋地转（主观感觉）",
+            "chinese": "旋转；（头晕时）天旋地转",
             "ipa": "/spɪn/",
-            "originalMeaning": "Literally to turn around rapidly on an axis; in symptom reports, 'the room is spinning' means the speaker feels the surroundings rotating, the classic description of vertigo.",
+            "originalMeaning": "To turn around quickly and repeatedly; here it describes the false sense that the room is rotating because she is dizzy.",
             "synonyms": [
               "whirl",
               "rotate",
               "go around"
             ],
             "antonyms": [
-              "stay still",
-              "hold steady"
+              "stand still",
+              "stay steady"
             ],
             "examples": [
-              "After two glasses of wine on an empty stomach, the whole kitchen started to spin.",
-              "She closed her eyes because the ceiling would not stop spinning."
+              "After three glasses of wine, the whole room started to spin.",
+              "My head is spinning from all the numbers in this report."
             ],
-            "historicalEvolution": "Spin descends from Old English spinnan, originally 'to draw out and twist fibers into thread'; the sense of rapid rotation generalized from the spinning wheel, and the vertigo use is a straightforward metaphorical extension of visible rotation to a felt sensation."
+            "historicalEvolution": "From Old English \"spinnan,\" originally to draw out and twist fibers into thread; the sense of turning rapidly developed later from the motion of the spindle."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðə rum ɪz ˈspɪnɪŋ/",
-          "fastIpa": "/ðə ˈrumɪz ˈspɪnɪŋ/",
-          "carefulSpeakerGuide": "the ROOM is SPIN-ning",
+          "slowIpa": "/ðə ˈrum ɪz ˈspɪnɪŋ/",
+          "fastIpa": "/ðə ˈrumz ˈspɪnɪŋ/",
+          "carefulSpeakerGuide": "the ROOM is SPIN-ning.",
           "fastSpeechFeatures": [
-            "In 'room is,' the final /m/ of 'room' links directly into the reduced vowel of 'is,' producing /ˈrumɪz/ with no break.",
-            "The article 'the' is reduced to /ðə/ before the consonant-initial 'room,' as expected in fluent speech."
+            "\"room is\": \"is\" contracts onto \"room,\" giving [rumz].",
+            "\"the\": unstressed weak form [ðə].",
+            "\"spinning\": the /p/ after /s/ is unaspirated, so it sounds close to [sb]."
           ],
-          "intonationAndChunking": "The room is SPINNING ↘ — one thought group; the information focus is 'spinning,' the abnormal motion the speaker feels.",
-          "keyDifference": "Careful delivery keeps 'is' as a separate full syllable /ɪz/; fluent delivery glues 'room is' together and reduces 'the,' so the sentence flows as three beats instead of five separate words."
+          "intonationAndChunking": "The ROOM is SPINning ↘ — one thought group; the focus is on \"spinning.\"",
+          "keyDifference": "Carefully, \"is\" is a separate syllable; fluently it fuses with \"room\" into [rumz], so the line has only four syllables."
         },
-        "naturalSpeechIpa": "/ðə ˈrumɪz ˈspɪnɪŋ/",
         "grammar": {
-          "structure": "Main clause: subject noun phrase 'The room' + present progressive verb phrase 'is spinning.'",
+          "structure": "Main clause: subject \"The room\" + present progressive \"is spinning.\"",
           "points": [
             {
-              "label": "Present progressive for an ongoing sensation",
+              "label": "Present progressive",
               "excerpt": "is spinning",
-              "explanation": "The progressive presents the rotation as in progress right now; the simple present 'spins' would sound like a habitual fact about the room, which is not the meaning."
-            },
-            {
-              "label": "Subjective-experience subject",
-              "excerpt": "The room is spinning",
-              "explanation": "The grammatical subject is 'the room,' but the experience belongs to the speaker; English conventionally assigns the motion to the surroundings when reporting vertigo."
+              "explanation": "The progressive describes a sensation in progress at the moment of speaking. The simple present \"The room spins\" would sound like a general fact or a description of a rotating restaurant."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a young woman gripping the back of a chair in a bright living room, looking around with a disoriented expression as if the room were moving, furniture and a sofa visible around her, natural window light, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 wide shot of a young woman sitting on the edge of a sofa in a sunlit living room, leaning forward with both palms flat on the cushion to steady herself, eyes unfocused, the background slightly motion-blurred to convey vertigo; soft afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈrumz ˈspɪnɪŋ/"
       }
     },
     {
@@ -229,91 +230,93 @@
       ],
       "focus": "way too fast",
       "analysis": {
-        "translation": "我起身起得太猛了。",
+        "translation": "我站起来太猛了。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — 'I stood up way too fast' is quintessentially natural spoken American English; the intensifier 'way too' is a hallmark of informal American speech, and the whole sentence is the standard self-diagnosis for dizziness caused by standing up suddenly.",
+          "explanation": "Yes — natural casual American English; \"way too\" is a characteristically American informal intensifier, and \"stood up too fast\" is the everyday way to explain a head rush.",
           "evidence": [
-            "The intensifier 'way' in 'way too fast' is a distinctly American colloquial booster, far more common in US speech than in British English.",
-            "The phrasal verb 'stood up' is the ordinary American choice for rising from sitting or lying, where a more formal alternative like 'rose' would sound stiff in conversation."
+            "\"way too fast\": \"way\" as an intensifier before \"too\" is informal and especially typical of American speech.",
+            "\"stood up too fast\" is the standard explanation for dizziness on rising; Chinese speakers sometimes say \"too strongly,\" which English does not use here.",
+            "Simple past \"stood\" reports the single action that caused the current dizziness."
           ]
         },
         "terms": [
           {
             "term": "way too",
-            "chinese": "实在太……；……得过头了",
-            "ipa": "/weɪ tu/",
-            "originalMeaning": "Literally 'too' already means excessively; adding 'way' intensifies it to mean far beyond the acceptable degree, with a tone of complaint or rueful admission.",
+            "chinese": "太……了；过于",
+            "ipa": "/ˈweɪ ˌtu/",
+            "originalMeaning": "Informal: far too, much more than is good or acceptable, placed before an adjective or adverb; here it stresses how much too quickly she stood.",
             "synonyms": [
               "far too",
               "much too",
-              "way more than enough"
+              "way more than"
             ],
             "antonyms": [
-              "just barely",
-              "not nearly"
+              "not nearly",
+              "nowhere near"
             ],
             "examples": [
-              "That soup is way too salty for me to finish.",
-              "We left way too late and missed the first half of the movie."
+              "This coffee is way too sweet for me.",
+              "We got there way too early and had to wait in the car."
             ],
-            "historicalEvolution": "The adverb 'way' meaning 'to a great degree' developed in American English from the noun 'way' in phrases like 'a long way'; its use as an intensifier before adjectives and 'too' is attested from the nineteenth century and spread widely in twentieth-century American speech."
+            "historicalEvolution": "\"Way\" as an intensifier is a shortening of \"away,\" as in \"away behind\"; the informal \"way too\" pattern spread in twentieth-century American English."
           },
           {
             "term": "stand up",
-            "chinese": "站起来；起身",
-            "ipa": "/stænd ʌp/",
-            "originalMeaning": "To rise from a sitting, lying, or kneeling position to one's feet; the particle 'up' marks the completed upward change of posture.",
+            "chinese": "站起来",
+            "ipa": "/ˌstænd ˈʌp/",
+            "originalMeaning": "To rise to your feet from sitting or lying; here it names the movement that triggered her dizziness. Do not confuse it with \"stand someone up\" (fail to show up for a date).",
             "synonyms": [
               "get up",
-              "rise to one's feet"
+              "rise"
             ],
             "antonyms": [
               "sit down",
               "lie down"
             ],
             "examples": [
-              "Please stand up when the judge enters the room.",
-              "He stood up from the desk and stretched his back."
+              "Please stand up when the judge walks in.",
+              "My knees crack every time I stand up."
             ],
-            "historicalEvolution": "Stand descends from Old English standan; the phrasal combination 'stand up' is attested from Middle English onward, part of the Germanic pattern of verb plus directional particle that English expanded into its phrasal-verb system."
+            "historicalEvolution": "\"Stand\" goes back to Old English \"standan\"; the phrasal verb with \"up\" has been used for rising to one's feet since Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ stʊd ʌp weɪ tu fæst/",
+          "slowIpa": "/aɪ ˈstʊd ˈʌp ˈweɪ ˈtu ˈfæst/",
           "fastIpa": "/aɪ ˈstʊɾʌp ˈweɪ tu ˈfæst/",
-          "carefulSpeakerGuide": "I STOOD UP / WAY too FAST",
+          "carefulSpeakerGuide": "i STOOD UP / WAY too FAST.",
           "fastSpeechFeatures": [
-            "In 'stood up,' the final /d/ of 'stood' links into the vowel of 'up' and is flapped in fluent American speech: /ˈstʊɾʌp/.",
-            "The word 'too' keeps its full vowel /u/ because it carries emphasis inside 'way too fast,' while the surrounding function material stays light."
+            "\"stood up\": the /d/ between vowels becomes a flap, so it sounds like [stʊɾʌp].",
+            "\"too\": unlike \"to,\" this degree word keeps its full /u/ and does not weaken to [tə].",
+            "\"fast\": final /t/ is often unreleased or barely audible at the end of the sentence."
           ],
-          "intonationAndChunking": "I stood up / WAY too FAST ↘ — two thought groups; the information focus is 'way too fast,' the cause of the dizziness.",
-          "keyDifference": "Careful delivery separates 'stood' and 'up' with a released /d/; fluent delivery flaps that /d/ and runs the phrasal verb together as one rhythmic unit, 'STOOD-up.'"
+          "intonationAndChunking": "I stood UP / WAY too FAST ↘ — two thought groups; the main focus is on \"WAY\" and \"FAST.\"",
+          "keyDifference": "Slowly, \"stood\" and \"up\" are separate words; fluently the flapped /d/ links them into one unit, [ˈstʊɾʌp], and \"way\" gets the strongest emphasis."
         },
-        "naturalSpeechIpa": "/aɪ ˈstʊɾʌp ˈweɪ tu ˈfæst/",
         "grammar": {
-          "structure": "Main clause: subject 'I' + past-tense phrasal verb 'stood up' + degree adverb phrase 'way too fast' modifying the verb.",
+          "structure": "Main clause: subject \"I\" + simple past phrasal verb \"stood up\" + degree adverbial \"way too fast.\"",
           "points": [
             {
-              "label": "Past tense of a phrasal verb",
+              "label": "Simple past",
               "excerpt": "stood up",
-              "explanation": "'Stand up' is irregular: the past tense is 'stood up,' with the tense carried by the verb and the particle 'up' unchanged; 'standed up' is a common learner error."
+              "explanation": "The simple past names the completed action that explains her current state. The present perfect (\"I've stood up\") would not be used because she is explaining a specific cause, not reporting news."
             },
             {
-              "label": "Stacked degree modification",
+              "label": "Intensifier + too + adverb",
               "excerpt": "way too fast",
-              "explanation": "Three layers stack up: 'fast' is the manner adverb, 'too' marks it as excessive, and 'way' intensifies 'too' — the order is fixed, so 'too way fast' is impossible."
+              "explanation": "\"Too\" means excessive (beyond what's safe), and \"way\" intensifies that excess. \"Very fast\" would only mean quick; \"too fast\" says the speed caused the problem."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium wide shot of a young woman who has just risen abruptly from a sofa at home, caught mid-motion with a surprised unsteady look, coffee table and cushions beside her, bright natural daylight, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman springing up from a low café chair, her body tilting and one hand reaching for the back of the chair to catch herself, startled expression; bright natural light from large windows, slight motion blur on her movement. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈstʊɾʌp ˈweɪ tu ˈfæst/"
       }
     },
     {
       "id": "05",
       "text": "I'm incredibly dizzy and slightly nauseous.",
       "speaker": "Betty",
-      "ipa": "/aɪm ɪnˈkrɛɾəbli ˈdɪzi ən ˈslaɪtli ˈnɔʃəs/",
+      "ipa": "/ɑm ɪŋˈkrɛdəbli ˈdɪzi ən ˈslaɪʔli ˈnɔʃəs/",
       "image": "rednote/betty-ep05/05.webp",
       "sourcePanels": [
         8,
@@ -321,42 +324,22 @@
       ],
       "focus": "dizzy",
       "analysis": {
-        "translation": "我晕得特别厉害，还有点想吐。",
+        "translation": "我头晕得要命，还有点想吐。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — this is natural contemporary American English, including 'nauseous' for the feeling of being sick to one's stomach. Traditional usage guides once insisted 'nauseous' should mean 'causing nausea' and that the feeling should be 'nauseated,' but in present-day American speech 'I feel nauseous' is the dominant, fully accepted form, and major US dictionaries now record both senses.",
+          "explanation": "Yes — natural American English; \"nauseous\" for \"feeling sick to your stomach\" is the everyday American usage, while British speakers more often say \"I feel sick.\"",
           "evidence": [
-            "The pairing of a strong booster 'incredibly' with a softener 'slightly' in one sentence is idiomatic American symptom-reporting, calibrating two symptoms at different strengths.",
-            "Using 'nauseous' to mean feeling sick is the majority usage in contemporary American English, whatever older prescriptive rules claimed about 'nauseated.'"
+            "\"nauseous\" meaning \"feeling nausea\" is standard in American speech; older usage guides preferred \"nauseated,\" but that view is now outdated in everyday use.",
+            "\"incredibly dizzy\" and \"slightly nauseous\" contrast a strong and a mild degree, which is how people naturally describe mixed symptoms.",
+            "\"incredibly\" as a plain intensifier is casual but fully standard."
           ]
         },
         "terms": [
           {
-            "term": "incredibly",
-            "chinese": "极其；非常",
-            "ipa": "/ɪnˈkrɛdəbli/",
-            "originalMeaning": "Literally 'in a way that cannot be believed'; as an intensifier it simply means extremely, with no real claim about believability.",
-            "synonyms": [
-              "extremely",
-              "unbelievably",
-              "really"
-            ],
-            "antonyms": [
-              "slightly",
-              "somewhat",
-              "mildly"
-            ],
-            "examples": [
-              "The hike was incredibly steep near the top.",
-              "She was incredibly kind to everyone on her first day."
-            ],
-            "historicalEvolution": "Incredible comes from Latin incredibilis, 'not to be believed' (in- 'not' + credere 'to believe'); the weakened purely intensifying use of 'incredibly' developed in modern English as the literal sense faded in everyday collocations."
-          },
-          {
             "term": "dizzy",
-            "chinese": "头晕的；眩晕的",
+            "chinese": "头晕的",
             "ipa": "/ˈdɪzi/",
-            "originalMeaning": "Feeling unsteady, lightheaded, or as if one's surroundings are whirling; the older literal sense also included foolishness or giddiness.",
+            "originalMeaning": "Feeling as if things are spinning and you might lose your balance; here it is her main symptom after standing up.",
             "synonyms": [
               "lightheaded",
               "woozy",
@@ -364,93 +347,86 @@
             ],
             "antonyms": [
               "steady",
-              "clearheaded",
-              "balanced"
+              "clearheaded"
             ],
             "examples": [
-              "The heat in the crowded subway car made him dizzy.",
-              "Looking down from the glass bridge made her dizzy."
+              "The kids spun in circles until they were too dizzy to walk straight.",
+              "Tell the nurse if you feel dizzy after the shot."
             ],
-            "historicalEvolution": "Dizzy descends from Old English dysig, 'foolish, stupid'; the physical sense of whirling unsteadiness developed in Middle English, and the older 'foolish' sense survives only in dated or playful uses like 'a dizzy blonde.'"
-          },
-          {
-            "term": "slightly",
-            "chinese": "稍微；有点儿",
-            "ipa": "/ˈslaɪtli/",
-            "originalMeaning": "To a small degree; literally connected with something slight, meaning small in amount, size, or importance.",
-            "synonyms": [
-              "a little",
-              "somewhat",
-              "mildly"
-            ],
-            "antonyms": [
-              "extremely",
-              "severely",
-              "incredibly"
-            ],
-            "examples": [
-              "The recipe tastes slightly better with fresh herbs.",
-              "He was slightly nervous before the interview started."
-            ],
-            "historicalEvolution": "Slight comes from Old Norse slettr, 'smooth, level, plain,' entering Middle English with senses of smallness and insignificance; the degree adverb 'slightly' is a later, straightforward formation with -ly."
+            "historicalEvolution": "From Old English \"dysig,\" meaning foolish; the sense of physical giddiness developed in Middle English."
           },
           {
             "term": "nauseous",
-            "chinese": "恶心的；想吐的",
-            "ipa": "/ˈnɔʃəs/",
-            "originalMeaning": "In current American usage, feeling sick to one's stomach, as if about to vomit; the older prescribed sense was 'causing nausea,' a distinction most Americans no longer observe in speech.",
+            "chinese": "恶心想吐的",
+            "ipa": "/ˈnɔʃəs/ or /ˈnɑʃəs/",
+            "originalMeaning": "Feeling as if you might vomit; here it is her milder second symptom. Older usage reserved it for things that cause nausea.",
             "synonyms": [
-              "sick to one's stomach",
               "queasy",
+              "sick to my stomach",
               "nauseated"
             ],
             "antonyms": [
-              "settled",
-              "comfortable",
-              "fine"
+              "settled"
             ],
             "examples": [
-              "The smell of paint in the closed room made her nauseous.",
-              "He felt nauseous on the winding mountain road."
+              "Reading in the car always makes me nauseous.",
+              "She felt nauseous for the first few months of her pregnancy."
             ],
-            "historicalEvolution": "Nauseous derives from Latin nausea, 'seasickness,' from Greek nausia; the word entered English in the seventeenth century mainly meaning 'causing disgust or sickness,' and the 'feeling sick' sense, long criticized by usage writers, became the dominant American sense during the twentieth century."
+            "historicalEvolution": "From Latin \"nauseosus,\" ultimately from Greek for seasickness; in English it first meant \"causing nausea,\" and the sense \"feeling nausea\" became dominant in twentieth-century American usage."
+          },
+          {
+            "term": "incredibly",
+            "chinese": "非常；极其",
+            "ipa": "/ɪnˈkrɛdəbli/",
+            "originalMeaning": "Extremely, to a surprising degree; here it intensifies \"dizzy.\" Its literal sense is \"in a way that is hard to believe.\"",
+            "synonyms": [
+              "extremely",
+              "really",
+              "super"
+            ],
+            "antonyms": [
+              "slightly",
+              "barely"
+            ],
+            "examples": [
+              "The hike was incredibly steep near the top.",
+              "He's incredibly patient with his students."
+            ],
+            "historicalEvolution": "From \"incredible,\" from Latin \"incredibilis\" (not to be believed); the weakened sense \"extremely\" became common in the twentieth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm ɪnˈkrɛdəbli ˈdɪzi ənd ˈslaɪtli ˈnɔʃəs/",
-          "fastIpa": "/aɪm ɪnˈkrɛɾəbli ˈdɪzi ən ˈslaɪtli ˈnɔʃəs/",
-          "carefulSpeakerGuide": "I'm in-CRED-i-bly DIZ-zy / and SLIGHT-ly NAU-seous",
+          "slowIpa": "/aɪm ɪnˈkrɛdəbli ˈdɪzi ænd ˈslaɪtli ˈnɔʃəs/",
+          "fastIpa": "/ɑm ɪŋˈkrɛdəbli ˈdɪzi ən ˈslaɪʔli ˈnɔʃəs/",
+          "carefulSpeakerGuide": "I'm in-CRED-ib-ly DIZ-zy / and SLIGHT-ly NAU-seous.",
           "fastSpeechFeatures": [
-            "The medial /d/ in 'incredibly' is flapped in fluent American speech, giving /ɪnˈkrɛɾəbli/.",
-            "The conjunction 'and' reduces to /ən/ between the two adjectives, losing its final /d/ before the consonant of 'slightly.'"
+            "\"incredibly\": /n/ assimilates to [ŋ] before /k/, giving [ɪŋˈkrɛdəbli].",
+            "\"and\": weakens to [ən] with no final /d/.",
+            "\"slightly\": the /t/ before /l/ becomes a glottal stop, [ˈslaɪʔli].",
+            "\"nauseous\": two syllables, [ˈnɔʃəs], not three."
           ],
-          "intonationAndChunking": "I'm incredibly DIZZY / and slightly NAUSEOUS ↘ — two coordinated thought groups; the information focus contrasts the strong dizziness with the milder nausea.",
-          "keyDifference": "Careful delivery pronounces 'incredibly' with a clear /d/ and gives 'and' its full form /ənd/; fluent delivery flaps the /d/ and shrinks 'and' to a light /ən/ link."
+          "intonationAndChunking": "I'm incredibly DIZzy ↗ / and slightly NAUseous ↘ — two thought groups; focus on \"dizzy\" and \"nauseous.\"",
+          "keyDifference": "Slowly, \"and\" and the /t/ in \"slightly\" are fully pronounced; fluently \"and\" shrinks to [ən] and \"slightly\" gets a glottal stop."
         },
-        "naturalSpeechIpa": "/aɪm ɪnˈkrɛɾəbli ˈdɪzi ən ˈslaɪtli ˈnɔʃəs/",
         "grammar": {
-          "structure": "Main clause: subject 'I' + contracted 'am' + two coordinated predicative adjective phrases, 'incredibly dizzy' and 'slightly nauseous,' joined by 'and.'",
+          "structure": "Main clause: subject \"I\" + linking verb \"'m\" + two coordinated adjective phrases, \"incredibly dizzy\" and \"slightly nauseous.\"",
           "points": [
             {
-              "label": "Coordinated predicative adjectives",
+              "label": "Linking verb + coordinated adjective phrases",
               "excerpt": "incredibly dizzy and slightly nauseous",
-              "explanation": "Two adjective phrases share the single verb 'am'; each carries its own degree adverb, so the speaker can grade the two symptoms independently without repeating the verb."
-            },
-            {
-              "label": "Contrasting degree adverbs",
-              "excerpt": "slightly nauseous",
-              "explanation": "'Slightly' deliberately downtones the second symptom against 'incredibly' in the first; swapping the two adverbs would reverse the medical picture entirely."
+              "explanation": "One \"am\" serves both adjective phrases, so the second needs no repeated \"I'm.\" Each adjective has its own degree adverb, which lets her contrast a strong symptom with a mild one."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium close shot of a young woman sitting on the edge of a sofa at home, pale and queasy with one hand on her stomach and the other on her forehead, a glass of water on the side table, soft natural light, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young woman seated at a café table, one hand on her forehead and the other resting on her stomach, eyes half-closed, face slightly pale; soft diffused daylight, warm muted tones, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɑm ɪŋˈkrɛdəbli ˈdɪzi ən ˈslaɪʔli ˈnɔʃəs/"
       }
     },
     {
       "id": "06",
       "text": "Wait, my ears are ringing.",
       "speaker": "Betty",
-      "ipa": "/weɪt maɪ ˈɪrzɚ ˈrɪŋɪŋ/",
+      "ipa": "/ˈweɪʔ | maɪ ˈɪrz ər ˈrɪŋɪŋ/",
       "image": "rednote/betty-ep05/06.webp",
       "sourcePanels": [
         10,
@@ -461,88 +437,85 @@
         "translation": "等等，我耳朵在嗡嗡响。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'Wait, my ears are ringing' is natural conversational English in the US and elsewhere; 'my ears are ringing' is the fixed everyday way to report tinnitus-like buzzing, and the opening 'Wait' is the standard discourse marker for noticing something mid-thought.",
+          "explanation": "Yes — natural everyday English; \"my ears are ringing\" is the standard phrase for hearing a high buzzing or ringing sound, used in all major varieties.",
           "evidence": [
-            "The idiom 'ears are ringing' is the conventional American description of a buzzing or humming sensation in the ears, used for both brief episodes and medical tinnitus.",
-            "Sentence-initial 'Wait,' followed by a pause, is a natural spoken marker that the speaker has just noticed something new."
+            "\"my ears are ringing\" is the idiomatic description of tinnitus-like sound; English uses \"ringing,\" not \"buzzing\" or \"humming,\" as the default.",
+            "\"Wait,\" at the start is a natural discourse marker for noticing something new mid-thought.",
+            "The present progressive reports a sensation happening right now."
           ]
         },
         "terms": [
           {
-            "term": "ears are ringing",
-            "chinese": "耳朵嗡嗡响；耳鸣",
-            "ipa": "/ɪrz ɑr ˈrɪŋɪŋ/",
-            "originalMeaning": "Literally, bells produce a ringing sound; applied to the ears, it means hearing a persistent buzzing, humming, or high-pitched tone that has no external source.",
+            "term": "one's ears are ringing",
+            "chinese": "耳鸣；耳朵嗡嗡响",
+            "ipa": "/wʌnz ˈɪrz ɑr ˈrɪŋɪŋ/",
+            "originalMeaning": "You hear a ringing or buzzing sound that isn't really there, often after loud noise, dizziness, or a blow; here it is another warning sign that she may faint.",
             "synonyms": [
-              "ears are buzzing",
-              "have ringing in one's ears"
+              "have ringing in my ears",
+              "my ears are buzzing"
             ],
-            "antonyms": [
-              "ears are clear",
-              "hearing is normal"
-            ],
+            "antonyms": [],
             "examples": [
-              "After the concert, my ears were ringing for hours.",
-              "His ears started ringing every time he stood up too quickly."
+              "My ears were still ringing the morning after the concert.",
+              "If your ears keep ringing for days, see a doctor."
             ],
-            "historicalEvolution": "Ring descends from Old English hringan, 'to resound,' imitative in origin; the medical use for sounds perceived in the ears is a natural extension of the bell sense, and the phrase 'ringing in the ears' is attested in English medical writing for centuries."
+            "historicalEvolution": "Describing a phantom sound as \"ringing in the ears\" is long established in English; the medical term \"tinnitus\" comes from Latin \"tinnire,\" to ring."
           },
           {
-            "term": "ring",
-            "chinese": "（铃、耳）鸣响；嗡嗡作响",
-            "ipa": "/rɪŋ/",
-            "originalMeaning": "To produce a clear resonant sound like a bell; of the ears, to be filled with a buzzing or ringing sensation, which is the sense used in this sentence.",
+            "term": "wait",
+            "chinese": "等等",
+            "ipa": "/weɪt/",
+            "originalMeaning": "As a discourse marker, used to pause the conversation because you've just noticed or realized something; here it introduces a new, more worrying symptom.",
             "synonyms": [
-              "buzz",
-              "hum",
-              "resound"
+              "hold on",
+              "hang on"
             ],
             "antonyms": [
-              "fall silent",
-              "go quiet"
+              "go on"
             ],
             "examples": [
-              "The phone rang twice before she picked it up.",
-              "Alarms were ringing all over the building."
+              "Wait, did I leave the stove on?",
+              "Wait, isn't the meeting tomorrow?"
             ],
-            "historicalEvolution": "Ring comes from Old English hringan, an imitative verb for resonant sound; it is unrelated to the noun 'ring' meaning a circle, which has a separate Old English origin in hring, 'circle, band.'"
+            "historicalEvolution": "From Old North French \"waitier,\" to watch; its use as a one-word interjection meaning \"pause\" is a modern conversational development."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/weɪt maɪ ɪrz ɑr ˈrɪŋɪŋ/",
-          "fastIpa": "/weɪt maɪ ˈɪrzɚ ˈrɪŋɪŋ/",
-          "carefulSpeakerGuide": "WAIT, / my EARS are RING-ing",
+          "slowIpa": "/ˈweɪt | maɪ ˈɪrz ɑr ˈrɪŋɪŋ/",
+          "fastIpa": "/ˈweɪʔ | maɪ ˈɪrz ər ˈrɪŋɪŋ/",
+          "carefulSpeakerGuide": "WAIT, / my EARS are RING-ing.",
           "fastSpeechFeatures": [
-            "In 'ears are,' the weak form of 'are' shrinks to a rhotic schwa /ɚ/ attached to 'ears,' giving /ˈɪrzɚ/.",
-            "The possessive 'my' stays light and unstressed, letting the stress land on 'ears' and 'ringing.'"
+            "\"Wait\": the final /t/ before the pause becomes a glottal stop, [weɪʔ].",
+            "\"ears\": rhotic American [ɪrz], one syllable.",
+            "\"are\": weakens to [ər] between \"ears\" and \"ringing.\""
           ],
-          "intonationAndChunking": "WAIT ↗ / my ears are RINGING ↘ — the short rise on 'Wait' marks a new realization, then the main group falls; the information focus is 'ringing,' the new symptom.",
-          "keyDifference": "Careful delivery gives 'are' a full vowel /ɑr/ as a separate word; fluent delivery reduces it to /ɚ/ and merges 'ears are' into a single rhythmic unit."
+          "intonationAndChunking": "WAIT ↗ / my EARS are RINGing ↘ — two thought groups; the focus is on \"ears\" and \"ringing.\"",
+          "keyDifference": "Slowly, \"Wait\" ends with a clear /t/ and \"are\" is full [ɑr]; fluently the /t/ is a glottal stop and \"are\" reduces to [ər]."
         },
-        "naturalSpeechIpa": "/weɪt maɪ ˈɪrzɚ ˈrɪŋɪŋ/",
         "grammar": {
-          "structure": "Discourse marker 'Wait' + main clause: subject 'my ears' + present progressive 'are ringing.'",
+          "structure": "Discourse marker \"Wait,\" + main clause: subject \"my ears\" + present progressive \"are ringing.\"",
           "points": [
             {
-              "label": "Discourse marker 'Wait'",
-              "excerpt": "Wait",
-              "explanation": "'Wait' here is not a command to anyone; it is a spoken marker that interrupts the speaker's own train of thought to flag a newly noticed symptom, set off by a comma and a pause."
+              "label": "Discourse marker",
+              "excerpt": "Wait,",
+              "explanation": "\"Wait\" here is not a command to someone else; it signals that the speaker has just noticed something, so it is set off by a comma."
             },
             {
-              "label": "Plural subject with progressive verb",
-              "excerpt": "my ears are ringing",
-              "explanation": "The plural subject 'ears' takes 'are,' and the progressive presents the ringing as an ongoing temporary condition rather than a permanent trait of the ears."
+              "label": "Present progressive",
+              "excerpt": "are ringing",
+              "explanation": "The progressive describes a sensation going on right now. \"My ears ring\" would describe a habit, such as after every concert."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium close shot of a young woman sitting still at home with a puzzled expression, one hand cupped near her ear as if listening to a buzzing sound inside it, quiet living room in soft natural light, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young woman at a café table pressing her fingertips against one ear, eyebrows drawn together and eyes unfocused as if hearing a high-pitched tone; soft natural window light, quiet blurred background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈweɪʔ | maɪ ˈɪrz ər ˈrɪŋɪŋ/"
       }
     },
     {
       "id": "07",
       "text": "I'm going to pass out.",
       "speaker": "Betty",
-      "ipa": "/aɪm ˈɡʌnə ˈpæs ˈaʊt/",
+      "ipa": "/əm ˈgʌnə pæˈsaʊt/",
       "image": "rednote/betty-ep05/07.webp",
       "sourcePanels": [
         13
@@ -551,163 +524,164 @@
       "analysis": {
         "translation": "我要晕过去了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'I'm going to pass out' is the most natural everyday American way to warn that you are about to faint; 'pass out' is the informal spoken standard, while 'faint' is slightly more formal and 'lose consciousness' belongs to medical or news registers.",
+          "status": "shared",
+          "explanation": "Yes — completely natural; \"pass out\" is the everyday word for fainting in American English, and \"I'm going to pass out\" is the standard way to warn people.",
           "evidence": [
-            "The phrasal verb 'pass out' is the default colloquial American term for fainting in conversation, preferred over the more formal single verb 'faint.'",
-            "The 'be going to' future presents the faint as an imminent prediction based on present symptoms, exactly how Americans announce an oncoming collapse."
+            "\"pass out\" is the usual informal verb for fainting; \"faint\" sounds slightly more formal or old-fashioned in casual speech.",
+            "\"I'm going to\" predicts something from present signs, which fits a warning based on how she feels.",
+            "In fluent speech this is almost always said \"I'm gonna pass out.\""
           ]
         },
         "terms": [
           {
             "term": "pass out",
-            "chinese": "晕过去；昏厥",
-            "ipa": "/pæs aʊt/",
-            "originalMeaning": "Literally to pass out of consciousness; as a phrasal verb it means to faint briefly, and in a separate slang sense it can mean to fall into deep sleep, especially after drinking.",
+            "chinese": "晕倒；昏过去",
+            "ipa": "/ˌpæs ˈaʊt/",
+            "originalMeaning": "To lose consciousness, faint; here she feels close to fainting. It can also mean \"to hand out\" when it takes an object (pass out flyers).",
             "synonyms": [
               "faint",
               "black out",
-              "lose consciousness"
+              "keel over"
             ],
             "antonyms": [
               "come to",
-              "stay conscious",
-              "remain alert"
+              "come around",
+              "wake up"
             ],
             "examples": [
-              "He locked his knees during the long ceremony and nearly passed out.",
-              "The sight of blood made the new nurse pass out on her first day."
+              "He passed out from the heat while waiting in line.",
+              "I was so tired I passed out on the couch at eight."
             ],
-            "historicalEvolution": "The fainting sense of 'pass out' is attested in American English from the late nineteenth century, built on 'pass' in the sense of moving out of a state; the 'distribute' sense ('pass out flyers') is a separate, unrelated development of the same phrasal pattern."
+            "historicalEvolution": "The sense \"lose consciousness\" for \"pass out\" is recorded from the early twentieth century; the much older \"pass out\" meant simply to go out or to die."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm ˈɡoʊɪŋ tu pæs aʊt/",
-          "fastIpa": "/aɪm ˈɡʌnə ˈpæs ˈaʊt/",
-          "carefulSpeakerGuide": "I'm GO-ing to PASS OUT",
+          "slowIpa": "/aɪm ˈgoʊɪŋ tu ˌpæs ˈaʊt/",
+          "fastIpa": "/əm ˈgʌnə pæˈsaʊt/",
+          "carefulSpeakerGuide": "I'm GO-ing to pass OUT.",
           "fastSpeechFeatures": [
-            "The sequence 'going to' reduces to 'gonna' /ˈɡʌnə/ in fluent speech, the most recognizable reduction in this sentence.",
-            "The final /s/ of 'pass' links directly into the diphthong of 'out,' so 'pass out' flows as one unit /ˈpæs ˈaʊt/ with no gap."
+            "\"going to\": reduces to \"gonna\" [ˈgʌnə], normal for future \"going to\" before a verb.",
+            "\"I'm\": weakens to [əm] before \"gonna.\"",
+            "\"pass out\": the /s/ links into the vowel of \"out,\" sounding like [pæˈsaʊt]."
           ],
-          "intonationAndChunking": "I'm going to PASS OUT ↘ — one thought group with urgency; the information focus is 'pass out,' the alarming event about to happen.",
-          "keyDifference": "Careful delivery pronounces 'going to' in full with a clear /tu/; fluent delivery compresses it to 'gonna' /ˈɡʌnə/, which is how the sentence is almost always heard in real American speech."
+          "intonationAndChunking": "I'm gonna pass OUT ↘ — one thought group; the focus falls on the particle \"out.\"",
+          "keyDifference": "Carefully you hear all of \"I'm going to\"; fluently it collapses to [əm ˈgʌnə], and the main stress lands on \"OUT,\" as in most phrasal verbs."
         },
-        "naturalSpeechIpa": "/aɪm ˈɡʌnə ˈpæs ˈaʊt/",
         "grammar": {
-          "structure": "Main clause: subject 'I' + 'be going to' future construction + phrasal verb 'pass out' as the main verb phrase.",
+          "structure": "Main clause: subject \"I\" + future \"'m going to\" + intransitive phrasal verb \"pass out.\"",
           "points": [
             {
-              "label": "'Be going to' for imminent prediction",
-              "excerpt": "going to pass out",
-              "explanation": "'Be going to' plus the base verb predicts an event that present evidence makes imminent — here, her current symptoms; 'will pass out' would sound like a detached forecast rather than a warning."
+              "label": "Be going to for prediction",
+              "excerpt": "I'm going to",
+              "explanation": "\"Be going to\" predicts something based on present evidence (her dizziness). \"I will pass out\" would sound like a less natural, more detached forecast."
             },
             {
               "label": "Intransitive phrasal verb",
               "excerpt": "pass out",
-              "explanation": "'Pass out' takes no object in the fainting sense; the particle 'out' completes the meaning of leaving consciousness, and adding an object would switch it to the unrelated 'distribute' sense."
+              "explanation": "With no object, \"pass out\" means faint; the stress goes on the particle \"out.\" With an object it means distribute."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a young woman at home swaying unsteadily with her eyes half closed, reaching for the arm of a sofa to keep from falling, concerned expression, bright living room with natural window light, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman in a café sinking into a chair, eyes closing, one hand clutching the table edge while a concerned barista leans in from behind the counter; soft natural daylight, gentle depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əm ˈgʌnə pæˈsaʊt/"
       }
     },
     {
       "id": "08",
       "text": "Gravity is way too strong.",
       "speaker": "Betty",
-      "ipa": "/ˈɡrævəɾi ɪz ˈweɪ tu ˈstrɔŋ/",
+      "ipa": "/ˈgrævəɾiz ˈweɪ tu ˈstrɔŋ/",
       "image": "rednote/betty-ep05/08.webp",
       "sourcePanels": [
         15
       ],
       "focus": "Gravity",
       "analysis": {
-        "translation": "地心引力也太强了。",
+        "translation": "地心引力也太强了吧。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — 'Gravity is way too strong' is natural informal American English used as a humorous exaggeration: blaming physics itself for feeling pulled down and unable to stay upright, with 'way too' supplying the characteristically American colloquial boost.",
+          "explanation": "Yes — natural casual American English used as a joke; blaming gravity is playful hyperbole, and \"way too\" is a typically American informal intensifier.",
           "evidence": [
-            "Treating 'gravity' as an opponent with adjustable strength is a recognized joking frame in American conversation for feeling heavy, exhausted, or about to fall.",
-            "The intensifier 'way too' again marks relaxed American speech, the same booster used earlier in the episode about standing up."
+            "\"way too strong\": \"way\" before \"too\" is informal and especially common in American speech.",
+            "\"Gravity\" with no article is correct because it is an uncountable natural force.",
+            "Blaming gravity for feeling heavy or wobbly is a recognizable humorous exaggeration in casual talk."
           ]
         },
         "terms": [
           {
             "term": "gravity",
             "chinese": "重力；地心引力",
-            "ipa": "/ˈɡrævəti/",
-            "originalMeaning": "The physical force that attracts objects toward one another and pulls things down toward Earth; the word's older sense is seriousness or weightiness of manner, which survives in phrases like 'the gravity of the situation.'",
+            "ipa": "/ˈgrævəti/",
+            "originalMeaning": "The force that pulls objects toward the earth; here she jokingly blames it for making her feel heavy and unsteady. It also means seriousness (the gravity of the situation).",
             "synonyms": [
-              "gravitation",
-              "downward pull",
-              "weight"
+              "gravitational pull",
+              "the pull of the earth"
             ],
             "antonyms": [
               "weightlessness",
-              "buoyancy"
+              "zero gravity"
             ],
             "examples": [
-              "On the Moon, gravity is weak enough that astronauts can bounce as they walk.",
-              "The roller coaster drops so fast that gravity seems to leave your stomach behind."
+              "Astronauts have to rebuild their muscles after months without gravity.",
+              "Gravity always wins when you drop your phone face down."
             ],
-            "historicalEvolution": "Gravity comes from Latin gravitas, 'weight, heaviness, seriousness,' from gravis, 'heavy'; English first used it for seriousness of character, and the physical sense became dominant after Newton's work on universal gravitation in the late seventeenth century."
+            "historicalEvolution": "From Latin \"gravitas,\" heaviness or seriousness; in English it first meant seriousness, and the physics sense became standard after Newton in the late seventeenth century."
           },
           {
             "term": "way too",
-            "chinese": "实在太……；……得过头了",
-            "ipa": "/weɪ tu/",
-            "originalMeaning": "An intensified form of 'too': 'too' marks an excess beyond what is acceptable, and 'way' pushes the excess further, here for comic effect against an unchangeable force of nature.",
+            "chinese": "太……了",
+            "ipa": "/ˈweɪ ˌtu/",
+            "originalMeaning": "Informal: far too, much more than is acceptable; here it exaggerates how strong gravity feels.",
             "synonyms": [
               "far too",
-              "much too",
-              "ridiculously"
+              "much too"
             ],
             "antonyms": [
-              "barely",
               "not nearly"
             ],
             "examples": [
-              "This backpack is way too heavy for a day hike.",
-              "The coffee shop was way too crowded to find a seat."
+              "This apartment is way too small for two people and a dog.",
+              "You're way too nice to people who don't deserve it."
             ],
-            "historicalEvolution": "The intensifier 'way' grew out of American English uses of the noun 'way' for distance, as in 'a long way off'; as a booster before adjectives and 'too' it is attested from the nineteenth century and is now a signature of informal American speech."
+            "historicalEvolution": "\"Way\" as an intensifier comes from a shortening of \"away\"; \"way too\" became common in informal twentieth-century American English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈɡrævəti ɪz weɪ tu strɔŋ/",
-          "fastIpa": "/ˈɡrævəɾi ɪz ˈweɪ tu ˈstrɔŋ/",
-          "carefulSpeakerGuide": "GRAV-i-ty is / WAY too STRONG",
+          "slowIpa": "/ˈgrævəti ɪz ˈweɪ tu ˈstrɔŋ/",
+          "fastIpa": "/ˈgrævəɾiz ˈweɪ tu ˈstrɔŋ/",
+          "carefulSpeakerGuide": "GRAV-i-ty is / WAY too STRONG.",
           "fastSpeechFeatures": [
-            "The medial /t/ in 'gravity' is flapped in fluent American speech, giving /ˈɡrævəɾi/ with a softened middle syllable.",
-            "The copula 'is' stays light and unstressed between the two stressed content phrases, linking 'gravity' forward without a pause."
+            "\"Gravity\": the /t/ between vowels is flapped, [ˈgrævəɾi].",
+            "\"Gravity is\": \"is\" contracts onto the noun, giving [ˈgrævəɾiz].",
+            "\"strong\": the /tr/ cluster is often affricated, sounding close to [ʃtʃr]."
           ],
-          "intonationAndChunking": "GRAVITY is / WAY too STRONG ↘ — two thought groups with a deadpan fall; the information focus is 'way too strong,' the comic complaint.",
-          "keyDifference": "Careful delivery gives 'gravity' three fully separated syllables with a crisp /t/; fluent delivery flaps that /t/ and weakens the middle vowel, so the word sounds like 'GRAV-uh-dee.'"
+          "intonationAndChunking": "GRAVity is / WAY too STRONG ↘ — two thought groups; the focus is on \"WAY\" and \"STRONG.\"",
+          "keyDifference": "Carefully, \"Gravity\" has a clear /t/ and \"is\" is a full word; fluently the /t/ becomes a flap and \"is\" shrinks to [z]."
         },
-        "naturalSpeechIpa": "/ˈɡrævəɾi ɪz ˈweɪ tu ˈstrɔŋ/",
         "grammar": {
-          "structure": "Main clause: subject 'Gravity' + copula 'is' + predicative adjective phrase 'way too strong.'",
+          "structure": "Main clause: subject \"Gravity\" + linking verb \"is\" + adjective phrase \"way too strong.\"",
           "points": [
             {
-              "label": "Copular clause with adjective complement",
-              "excerpt": "Gravity is way too strong",
-              "explanation": "The verb 'is' links the subject to the adjective phrase that describes it; the humor works grammatically because the sentence has the plain shape of a factual complaint about an ordinary object."
+              "label": "Uncountable noun with zero article",
+              "excerpt": "Gravity",
+              "explanation": "Natural forces like gravity are uncountable and take no article in general statements; \"The gravity\" would sound like a specific, previously mentioned gravity."
             },
             {
-              "label": "Degree phrase as comic exaggeration",
+              "label": "Intensifier + too + adjective",
               "excerpt": "way too strong",
-              "explanation": "'Way too' normally complains about something changeable, like salt or noise; applying it to gravity, a constant of nature, creates the joke while keeping the grammar completely standard."
+              "explanation": "\"Too\" says the degree is excessive, and \"way\" intensifies it. Saying \"very strong\" would lose the sense of a problem."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, wide medium shot of a young woman slumped down low on a sofa at home as if pressed down by an invisible weight, arms limp and head tilted back with an exaggerated defeated expression, bright living room in natural daylight, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman slumped deep in a café armchair, arms hanging heavily over the sides and head tilted back with a wry, exhausted expression; warm natural light, cozy café background softly blurred. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈgrævəɾiz ˈweɪ tu ˈstrɔŋ/"
       }
     },
     {
       "id": "09",
       "text": "I'm just gonna sit here and order a smoothie.",
       "speaker": "Betty",
-      "ipa": "/aɪm dʒəs ɡəˈnə ˈsɪɾ hɪr ən ˈɔrdɚ ə ˈsmuði/",
+      "ipa": "/əm dʒəs ˈgʌnə ˈsɪʔ ˈhɪr ən ˈɔrɾər ə ˈsmuði/",
       "image": "rednote/betty-ep05/09.webp",
       "sourcePanels": [
         17,
@@ -715,81 +689,100 @@
       ],
       "focus": "gonna",
       "analysis": {
-        "translation": "我干脆就坐这儿，点一杯奶昔。",
+        "translation": "我就坐这儿点杯奶昔得了。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — this is natural relaxed American speech, and 'gonna' is its most informal feature: 'gonna' is the standard written representation of how 'going to' sounds in casual American conversation, fully acceptable in speech and informal writing such as subtitles, chats, and dialogue, but it should be written out as 'going to' in formal or academic writing.",
+          "explanation": "Yes — very natural casual American speech; \"I'm just gonna\" is the typical relaxed way Americans announce a low-key decision.",
           "evidence": [
-            "The reduced form 'gonna' reflects the universal fluent pronunciation of 'going to' before a verb in American speech; the subtitle spelling records real pronunciation rather than a grammar error.",
-            "The downtoner 'just' plus the plan 'sit here and order a smoothie' gives the sentence the classic American shape of giving up on activity and settling in, a natural closing move for the scene."
+            "\"I'm just gonna\": \"just\" downplays the plan as simple and modest, and \"gonna\" is the normal spoken form of \"going to.\"",
+            "\"gonna\" is used in many varieties, but this exact rhythm is strongly associated with American casual speech.",
+            "\"sit here and order\" joins two verbs as one plan; the second action is the goal of the first.",
+            "\"smoothie\" is the everyday word for a blended fruit drink."
           ]
         },
         "terms": [
           {
             "term": "gonna",
-            "chinese": "（going to 的口语缩略）将要；打算",
-            "ipa": "/ˈɡʌnə/",
-            "originalMeaning": "The spoken reduction of 'going to' used before a verb to express intention or imminent future; it exists only in speech and informal writing, never in formal prose, and only where 'going to' is a future auxiliary, not a verb of motion.",
+            "chinese": "要；打算（going to 的口语形式）",
+            "ipa": "/ˈgʌnə/",
+            "originalMeaning": "The spoken form of \"going to\" before a verb, used for plans and predictions; here it announces her decision. It is written only in informal texts or to show speech.",
             "synonyms": [
               "going to",
-              "about to",
               "planning to"
             ],
             "antonyms": [
-              "not going to",
-              "no longer planning to"
+              "not gonna"
             ],
             "examples": [
-              "We are gonna need a bigger car for this trip.",
-              "She said she was gonna call you after lunch."
+              "I'm gonna grab a coffee before the meeting.",
+              "It's gonna rain later, so bring a jacket."
             ],
-            "historicalEvolution": "Gonna is an eye-dialect spelling of the natural reduction of 'going to,' documented in American writing from the early twentieth century as literacy and dialect writing began recording the pronunciation that fluent speakers had long used."
+            "historicalEvolution": "A phonetic reduction of \"going to\" recorded in writing from the early twentieth century, though the pronunciation is likely older."
           },
           {
-            "term": "smoothie",
-            "chinese": "奶昔；果昔；冰沙（ blended 水果饮品）",
-            "ipa": "/ˈsmuði/",
-            "originalMeaning": "A thick drink made by blending fruit, juice, yogurt, or milk into a smooth mixture; the name comes directly from the smooth texture of the blended result.",
+            "term": "just",
+            "chinese": "就（表示只是简单地）",
+            "ipa": "/dʒʌst/",
+            "originalMeaning": "A softener meaning \"simply, only,\" used to make a plan or request sound small and easy; here it frames giving up and sitting down as a modest choice.",
             "synonyms": [
-              "blended fruit drink",
-              "shake"
+              "simply",
+              "only"
             ],
             "antonyms": [],
             "examples": [
-              "She makes a banana and spinach smoothie for breakfast every morning.",
-              "The cafe sells mango smoothies with fresh fruit and yogurt."
+              "I'm just gonna stay home tonight and watch a movie.",
+              "Can I just ask you one quick question?"
             ],
-            "historicalEvolution": "Smoothie is a twentieth-century American coinage from 'smooth' plus the noun-forming suffix -ie; it was applied to blended health drinks as home blenders spread in the United States in the mid-twentieth century, though the word had earlier slang uses for a smooth-talking person."
+            "historicalEvolution": "From Latin \"iustus,\" right or exact; the adverb meaning \"exactly\" developed in English, and the softening \"simply\" sense became common later."
+          },
+          {
+            "term": "smoothie",
+            "chinese": "奶昔；果昔",
+            "ipa": "/ˈsmuði/",
+            "originalMeaning": "A thick blended drink made from fruit, often with yogurt, milk, or ice; here it is what she decides to order while recovering.",
+            "synonyms": [
+              "shake",
+              "blended drink"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I make a banana and spinach smoothie most mornings.",
+              "The gym has a smoothie bar near the front desk."
+            ],
+            "historicalEvolution": "Built from \"smooth\" plus \"-ie\"; earlier it meant a smooth-talking person, and the drink sense became common in the United States in the late twentieth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm dʒʌst ˈɡʌnə sɪt hɪr ənd ˈɔrdɚ ə ˈsmuði/",
-          "fastIpa": "/aɪm dʒəs ɡəˈnə ˈsɪɾ hɪr ən ˈɔrdɚ ə ˈsmuði/",
-          "carefulSpeakerGuide": "I'm JUST gon-na SIT here / and OR-der a SMOOTH-ie",
+          "slowIpa": "/aɪm ˈdʒʌst ˈgʌnə ˈsɪt ˈhɪr ænd ˈɔrdər ə ˈsmuði/",
+          "fastIpa": "/əm dʒəs ˈgʌnə ˈsɪʔ ˈhɪr ən ˈɔrɾər ə ˈsmuði/",
+          "carefulSpeakerGuide": "I'm just GON-na / SIT HERE / and OR-der a SMOOTH-ie.",
           "fastSpeechFeatures": [
-            "The word 'just' loses its final /t/ before the consonant of 'gonna,' reducing to /dʒəs/.",
-            "In 'sit here,' the final /t/ of 'sit' is flapped before the following vowel-initial flow of connected speech in relaxed delivery, and 'and' reduces to /ən/ before 'order.'"
+            "\"just gonna\": the /t/ of \"just\" drops before /g/, giving [dʒəs ˈgʌnə].",
+            "\"sit here\": the /t/ becomes a glottal stop before /h/, [sɪʔ hɪr].",
+            "\"order\": the /d/ after /r/ and before a vowel is flapped, [ˈɔrɾər].",
+            "\"and\": weakens to [ən].",
+            "\"smoothie\": the middle consonant is voiced /ð/, as in \"smooth.\""
           ],
-          "intonationAndChunking": "I'm just gonna SIT HERE / and order a SMOOTHIE ↘ — two coordinated thought groups with a resigned, settling fall; the information focus is the modest plan itself, 'sit here' and 'smoothie.'",
-          "keyDifference": "Even careful delivery keeps 'gonna' as /ˈɡʌnə/ because the subtitle word is already the reduced form; fluent delivery goes further, trimming 'just' to /dʒəs/ and shrinking 'and' to /ən/ so the whole plan runs in one easy stream."
+          "intonationAndChunking": "I'm just gonna SIT here ↗ / and order a SMOOTHie ↘ — two thought groups; the final focus is on \"smoothie.\"",
+          "keyDifference": "Slowly, \"just\" keeps its /t/ and \"order\" has a clear /d/; fluently \"just\" becomes [dʒəs] and \"order\" sounds like [ˈɔrɾər], giving a relaxed, resigned tone."
         },
-        "naturalSpeechIpa": "/aɪm dʒəs ɡəˈnə ˈsɪɾ hɪr ən ˈɔrdɚ ə ˈsmuði/",
         "grammar": {
-          "structure": "Main clause: subject 'I' + 'am' + 'gonna' (reduced 'going to') + two coordinated bare verb phrases, 'sit here' and 'order a smoothie,' joined by 'and,' with 'just' as a downtoning adverb.",
+          "structure": "Main clause: subject \"I\" + \"'m just gonna\" + two coordinated bare verb phrases, \"sit here\" and \"order a smoothie.\"",
           "points": [
             {
-              "label": "'Gonna' as future auxiliary",
-              "excerpt": "just gonna sit here",
-              "explanation": "'Gonna' does the grammatical work of 'going to' plus a base verb: it marks intention, and the adverb 'just' sits between the auxiliary and the verb to downtone the plan into 'this, and nothing more ambitious.'"
+              "label": "Be going to for intention",
+              "excerpt": "I'm just gonna",
+              "explanation": "\"Be going to\" (spoken \"gonna\") announces a decision she has just made. \"Just\" sits between the auxiliary and \"gonna\" to downplay the plan."
             },
             {
-              "label": "Coordinated verb phrases sharing one auxiliary",
-              "excerpt": "order a smoothie",
-              "explanation": "The second verb phrase 'order a smoothie' shares the 'gonna' of the first; repeating it ('gonna order') is possible but unnecessary, and the shared form is the natural rhythm of a two-part plan."
+              "label": "Coordinated verb phrases",
+              "excerpt": "sit here and order a smoothie",
+              "explanation": "One \"gonna\" governs both verbs, so \"order\" needs no repeated \"I'm gonna.\" The order shows the sequence: she settles in, then orders."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a young woman settled comfortably into a sofa at home, phone in hand as if placing a drink order, a relaxed relieved expression after feeling faint, cozy living room with warm natural window light, no text, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman sitting comfortably in a bright café booth, relaxed and smiling faintly as a server sets a tall pink fruit smoothie in front of her; soft natural window light, warm tones, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əm dʒəs ˈgʌnə ˈsɪʔ ˈhɪr ən ˈɔrɾər ə ˈsmuði/"
       }
     }
   ]

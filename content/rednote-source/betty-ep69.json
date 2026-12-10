@@ -13,7 +13,7 @@
       "id": "01",
       "text": "Excuse me. This is wrong.",
       "speaker": "Betty",
-      "ipa": "/ɪkˈskjuz mi ðɪs ɪz rɔŋ/",
+      "ipa": "/skjuz mi | ˈðɪsɪz ˈrɔŋ/",
       "image": "rednote/betty-ep69/01.webp",
       "sourcePanels": [
         2,
@@ -21,66 +21,87 @@
       ],
       "focus": "This is wrong",
       "analysis": {
-        "translation": "不好意思，这个不对。",
+        "translation": "不好意思，这个价格不对。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the standard American way to open a correction: “Excuse me” for attention, then the flat verdict “This is wrong.” No hedging (“I think maybe…”) — at a checkout, the direct classification is normal and expected. The two caption states are consolidated into one opening move, the same way the episode’s recap card writes them.",
+          "status": "shared",
+          "explanation": "Yes — grammatical and natural, if blunt; Americans would often soften it to \"I think this is wrong\" or \"I think there's a mistake on my receipt.\"",
           "evidence": [
-            "“This is wrong” is the plain, neutral verdict for an incorrect charge — not rude at a register.",
-            "“Excuse me” before a complaint is the standard American softener."
+            "\"Excuse me\" is the usual polite opener to get a cashier's attention.",
+            "\"This is wrong\" while pointing at the receipt is clear; \"I think there's a mistake\" is the more customary customer-service phrasing.",
+            "The two short sentences signal directness, which fits a customer who is sure of the error."
           ]
         },
         "terms": [
           {
-            "term": "wrong",
-            "chinese": "不对的；错了的",
-            "ipa": "/rɔŋ/",
-            "originalMeaning": "Incorrect — not as intended or as it should be. Said of a price or a receipt, it claims a factual error, not a disagreement about policy. That distinction drives the whole scene: she says the facts are wrong; the clerk answers with rules.",
+            "term": "there's a mistake",
+            "chinese": "有个错误；弄错了",
+            "ipa": "/ðɛrz ə mɪˈsteɪk/",
+            "originalMeaning": "A standard polite way to point out an error in a bill, order, or document; the softer alternative to \"This is wrong.\"",
             "synonyms": [
-              "incorrect",
-              "off",
-              "not right"
+              "this isn't right",
+              "there's an error",
+              "something's off"
             ],
             "antonyms": [
-              "right",
-              "correct"
+              "this is correct",
+              "it checks out"
             ],
             "examples": [
-              "This total is wrong — the milk was on sale.",
-              "The address on the label is wrong."
+              "Sorry, I think there's a mistake on our bill — we only had two drinks.",
+              "There's a mistake in the address on this form."
             ],
-            "historicalEvolution": "From Old Norse rangr, “crooked, unjust” — wrongness began as crookedness, a line bent out of true."
+            "historicalEvolution": "\"mistake\" is from Old Norse mistaka \"take in error\"; the noun sense \"an error\" dates from the 17th century."
+          },
+          {
+            "term": "Excuse me",
+            "chinese": "不好意思；打扰一下",
+            "ipa": "/ɪkˈskjuz mi/",
+            "originalMeaning": "A polite phrase to get someone's attention or interrupt; here, she addresses the cashier before raising a problem.",
+            "synonyms": [
+              "Pardon me",
+              "Sorry"
+            ],
+            "antonyms": [
+              "Hey"
+            ],
+            "examples": [
+              "Excuse me, do you work here?",
+              "Excuse me, could I get the check?"
+            ],
+            "historicalEvolution": "From \"excuse\" (Old French escuser, Latin excusare \"free from blame\"); the attention-getting formula is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪkˈskjuz mi ðɪs ɪz rɔŋ/",
-          "fastIpa": "/ɪkˈskjuz mi ðɪs ɪz rɔŋ/",
+          "slowIpa": "/ɪkˈskjuz mi | ˈðɪs ɪz ˈrɔŋ/",
+          "fastIpa": "/skjuz mi | ˈðɪsɪz ˈrɔŋ/",
           "carefulSpeakerGuide": "ex-CUSE me / THIS is WRONG",
           "fastSpeechFeatures": [
-            "The verdict is delivered evenly — a register complaint opens with facts, not volume."
+            "\"Excuse me\": the first syllable often drops, \"'scuse me.\"",
+            "\"This is\": /s/ links into \"is,\" \"thi-siz.\"",
+            "\"wrong\": the w is silent; American /rɔŋ/ or /rɑŋ/."
           ],
-          "intonationAndChunking": "ex-CUSE me ↗ / THIS is WRONG ↘ — polite rise, then the flat verdict fall on “wrong.”",
-          "keyDifference": "Careful and fluent delivery are close; the contrast between the soft opener and the hard verdict is the design."
+          "intonationAndChunking": "exCUSE me ↗ / THIS is WRONG ↘ — polite rise, then a firm fall; focus on \"wrong.\"",
+          "keyDifference": "Carefully \"This is\" is two words; fluently \"thisiz\" links, and \"Excuse me\" shortens to \"'scuse me.\""
         },
-        "naturalSpeechIpa": "/ɪkˈskjuz mi ðɪs ɪz rɔŋ/",
         "grammar": {
-          "structure": "An attention formula (Excuse me) + a declarative clause: subject (This) + copula (is) + adjective complement (wrong).",
+          "structure": "Formula (Excuse me) + main clause: demonstrative subject (This) + copula (is) + adjective (wrong).",
           "points": [
             {
-              "label": "This is wrong as a verdict",
+              "label": "Demonstrative pronoun",
               "excerpt": "This is wrong",
-              "explanation": "The demonstrative “this” points at the receipt in her hand; the adjective “wrong” classifies it. The sentence claims an error of fact — the strongest opening available, because errors must be fixed while opinions can be debated."
+              "explanation": "\"This\" refers to something she is pointing at (the receipt or the price), so it needs no noun; the gesture supplies the meaning."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright supermarket checkout light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: first-person view of a hand placing a paper receipt on a checkout conveyor belt, a finger pointing at a line on it."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot at a supermarket checkout, a young woman pointing at a paper receipt and showing it to a cashier behind the register, groceries on the conveyor belt, bright overhead store lighting; receipt print blurred; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/skjuz mi | ˈðɪsɪz ˈrɔŋ/"
       }
     },
     {
       "id": "02",
       "text": "The shelf price and receipt don't match.",
       "speaker": "Betty",
-      "ipa": "/ðə ʃɛlf praɪs n rɪˈsit doʊnt mætʃ/",
+      "ipa": "/ðə ˈʃɛlf ˌpraɪs ən rɪˈsit ˈdoʊn ˈmætʃ/",
       "image": "rednote/betty-ep69/02.webp",
       "sourcePanels": [
         4,
@@ -90,100 +111,111 @@
       "analysis": {
         "translation": "货架上的价格和小票上的对不上。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the evidence sentence in standard form. The caption shows it in two halves (“shelf price and receipt” / “don’t match”), a fragment-style first half spanning three quick shots; consolidated here into the full sentence. “Don’t match” is the ordinary American way to say two figures disagree.",
+          "status": "not_american",
+          "explanation": "No — the meaning is clear, but it compares a price with a receipt and drops \"the\" before \"receipt\"; Americans would say \"The price on the receipt doesn't match the shelf price.\"",
           "evidence": [
-            "“Shelf price” is the fixed term for the price displayed where the product sits.",
-            "“Don’t match” is the default verb for two numbers or records that disagree."
+            "\"The shelf price and receipt\" compares unlike things (a price and a piece of paper); the natural comparison is price to price.",
+            "Coordinated nouns usually each take \"the\" in speech: \"the shelf price and the receipt.\"",
+            "\"don't match\" is the right verb for two figures that should be the same.",
+            "Natural American version: \"The receipt doesn't match the shelf price\" or \"It rang up higher than the shelf price.\""
           ]
         },
         "terms": [
           {
             "term": "shelf price",
-            "chinese": "货架价格",
-            "ipa": "/ʃɛlf praɪs/",
-            "originalMeaning": "The price shown on the shelf tag where the item sits — the price the customer saw and relied on. In price disputes it is the customer’s Exhibit A, set against the receipt and the system.",
+            "chinese": "货架标价",
+            "ipa": "/ˈʃɛlf ˌpraɪs/",
+            "originalMeaning": "The price shown on the shelf tag or label in a store; here, the lower price she expects to pay.",
             "synonyms": [
-              "the tag price",
-              "the listed price"
+              "sticker price",
+              "posted price",
+              "price on the tag"
             ],
             "antonyms": [
-              "the register price (what the system charges)"
+              "register price",
+              "price at checkout"
             ],
             "examples": [
-              "The shelf price said 9.9, but it rang up at 19.9.",
-              "Always check the shelf price before you get to the register."
+              "The shelf price said $3.99, but it rang up as $4.49.",
+              "Some stores give you the item free if it scans above the shelf price."
             ],
-            "historicalEvolution": "A retail compound that became everyday vocabulary in the supermarket era — the shelf edge is where the price legally meets the eye."
+            "historicalEvolution": "A transparent compound of \"shelf\" + \"price,\" common in retail usage from the 20th century."
           },
           {
-            "term": "receipt",
-            "chinese": "收据；小票",
-            "ipa": "/rɪˈsit/",
-            "originalMeaning": "The printed or digital record of what was charged — pronounced re-SEET, with a silent p inherited from Latin spelling. At a checkout dispute, the receipt is the other side’s document: it records what the system did.",
+            "term": "match",
+            "chinese": "一致；对得上",
+            "ipa": "/ˈmætʃ/",
+            "originalMeaning": "To be the same as, or correspond to, something else; here, the two prices should be identical but aren't.",
             "synonyms": [
-              "the check (at a restaurant)",
-              "proof of purchase"
-            ],
-            "antonyms": [
-              "the shelf tag (the competing document)"
-            ],
-            "examples": [
-              "Keep the receipt in case you need a refund.",
-              "The receipt shows a different price."
-            ],
-            "historicalEvolution": "From Latin recepta, “things received,” through medieval bookkeeping; the p was reinserted by scholars and never made it into the pronunciation."
-          },
-          {
-            "term": "don't match",
-            "chinese": "对不上；不一致",
-            "ipa": "/doʊnt mætʃ/",
-            "originalMeaning": "Two things that should agree do not. “Match” is the verb of correspondence — numbers, records, socks. The negative with plural subjects takes “don’t”: the price and receipt don’t match.",
-            "synonyms": [
-              "don’t line up",
-              "don’t agree"
-            ],
-            "antonyms": [
-              "match",
               "line up",
-              "agree"
+              "agree",
+              "add up"
+            ],
+            "antonyms": [
+              "differ",
+              "conflict"
             ],
             "examples": [
-              "The totals on the two reports don’t match.",
-              "His story doesn’t match the camera footage."
+              "The signature on the check doesn't match the one on file.",
+              "Make sure your socks match before you leave."
             ],
-            "historicalEvolution": "“Match” in the sense “be equal to” comes from the Old English gemæcca, a mate or equal — things that match are a pair."
+            "historicalEvolution": "From Old English gemæcca \"mate, companion\"; the verb sense \"correspond, be equal\" dates from the 16th century."
+          },
+          {
+            "term": "ring up",
+            "chinese": "（收银台）扫出价格",
+            "ipa": "/ˈrɪŋ ˈʌp/",
+            "originalMeaning": "To record a sale on a cash register, or (of an item) to be charged at a given price; the everyday American way to describe this problem: \"It rang up higher.\"",
+            "synonyms": [
+              "scan",
+              "charge"
+            ],
+            "antonyms": [
+              "void"
+            ],
+            "examples": [
+              "The cashier rang up my groceries in under a minute.",
+              "These shoes were marked down, but they rang up at full price."
+            ],
+            "historicalEvolution": "From the bell that rang on mechanical cash registers when a sale was entered (late 19th century); still used for electronic registers."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðə ʃɛlf praɪs ənd rɪˈsit doʊnt mætʃ/",
-          "fastIpa": "/ðə ʃɛlf praɪs n rɪˈsit doʊnt mætʃ/",
-          "carefulSpeakerGuide": "the SHELF PRICE / and re-CEIPT / DON’T MATCH",
+          "slowIpa": "/ðə ˈʃɛlf ˌpraɪs ənd rɪˈsit ˈdoʊnt ˈmætʃ/",
+          "fastIpa": "/ðə ˈʃɛlf ˌpraɪs ən rɪˈsit ˈdoʊn ˈmætʃ/",
+          "carefulSpeakerGuide": "the SHELF price / and re-CEIPT / DON'T MATCH",
           "fastSpeechFeatures": [
-            "“And” reduces to /n/ in the fluent run, chaining the two exhibits into one phrase: shelf-price-n-receipt."
+            "\"and\": weak /ən/, the /d/ dropped before /r/.",
+            "\"receipt\": the p is silent, /rɪˈsit/.",
+            "\"don't match\": the /t/ of \"don't\" is dropped or held before /m/, \"doan match.\""
           ],
-          "intonationAndChunking": "the SHELF price and re-CEIPT DON’T MATCH ↘ — the two documents are presented, then the verdict falls on “don’t match.”",
-          "keyDifference": "Careful delivery separates the two noun phrases; fluent delivery compresses “and” and lets the negative verdict carry the sentence."
+          "intonationAndChunking": "The SHELF price ↗ / and reCEIPT ↗ / don't MATCH ↘ — two rising items, then a fall on \"match.\"",
+          "keyDifference": "Carefully \"and\" and \"don't\" are full; fluently they become /ən/ and /doʊn/, and \"receipt\" keeps its silent p."
         },
-        "naturalSpeechIpa": "/ðə ʃɛlf praɪs n rɪˈsit doʊnt mætʃ/",
         "grammar": {
-          "structure": "A declarative clause with a compound subject (The shelf price and receipt) + negative verb phrase (don’t match). The plural compound subject takes the plural auxiliary form “don’t.”",
+          "structure": "Main clause: coordinated subject (The shelf price and receipt) + negative present verb (don't match).",
           "points": [
             {
-              "label": "Compound subject agreement",
-              "excerpt": "don't match",
-              "explanation": "Two singular nouns joined by “and” form a plural subject, so the auxiliary is “don’t,” not “doesn’t.” Compare: “The shelf price doesn’t match” (one subject) versus this sentence’s pair."
+              "label": "Coordinated subject with plural verb",
+              "excerpt": "The shelf price and receipt don't match",
+              "explanation": "Two subjects joined by \"and\" take a plural verb (\"don't,\" not \"doesn't\"); \"the\" is shared here, which is grammatical but less natural than repeating it."
+            },
+            {
+              "label": "Noun used as modifier",
+              "excerpt": "shelf price",
+              "explanation": "\"shelf\" modifies \"price\" like an adjective (the price on the shelf); English compounds nouns instead of saying \"price of the shelf.\""
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright supermarket checkout light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a receipt held up in close-up at a supermarket checkout while a cashier rolls her eyes in the background."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up at a grocery store checkout, a woman holding a paper receipt next to a shelf price tag she has brought over, her finger pointing between the two, cashier's hands blurred in background, bright store lighting; all printing blurred and illegible; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈʃɛlf ˌpraɪs ən rɪˈsit ˈdoʊn ˈmætʃ/"
       }
     },
     {
       "id": "03",
       "text": "The system says a higher price.",
       "speaker": "收银员",
-      "ipa": "/ðə ˈsɪstəm sɛz ə ˈhaɪər praɪs/",
+      "ipa": "/ðə ˈsɪstəm ˈsɛzə ˈhaɪɚ ˈpraɪs/",
       "image": "rednote/betty-ep69/03.webp",
       "sourcePanels": [
         6,
@@ -191,82 +223,92 @@
       ],
       "focus": "The system says",
       "analysis": {
-        "translation": "系统显示的是更高的价格。",
+        "translation": "系统里显示的价格更高。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the clerk’s shield in standard form: “The system says…” hands the decision to an unaccountable third party. The caption halves (“system says” / “higher price”) imply the article; the consolidated sentence supplies it (“a higher price”), the way the line is naturally spoken.",
+          "status": "not_american",
+          "explanation": "No — \"says\" works with an exact figure (\"The system says $19.90\"), but not with \"a higher price\"; a cashier would say \"The system shows a higher price\" or \"It's coming up higher in the system.\"",
           "evidence": [
-            "“The system says X” is a recognizable bureaucratic formula in American service encounters.",
-            "Attributing the price to “the system” removes the clerk as a decision-maker — the point of the sentence."
+            "\"say\" with a non-human subject reports content (\"The sign says closed\"), so it pairs naturally with the actual amount, not a description of it.",
+            "\"shows\" or \"has it at\" is the usual verb for what a register displays.",
+            "\"It's ringing up at $19.90\" is a typical American cashier phrasing."
           ]
         },
         "terms": [
           {
-            "term": "the system",
-            "chinese": "系统（指电脑系统、公司系统）",
-            "ipa": "/ðə ˈsɪstəm/",
-            "originalMeaning": "In service speech, the computer and the rules behind it, treated as one impersonal authority. “The system says” ends arguments by design: you cannot negotiate with a system, and the clerk claims she cannot either.",
+            "term": "come up",
+            "chinese": "（在系统里）显示出来",
+            "ipa": "/ˈkʌm ˈʌp/",
+            "originalMeaning": "To appear on a screen, list, or in results; the natural verb for a price appearing in a register (\"It's coming up as $19.90\").",
             "synonyms": [
-              "the computer",
-              "the register system"
+              "show up",
+              "appear",
+              "pop up"
             ],
             "antonyms": [
-              "the manager (a person who can decide)"
+              "disappear"
             ],
             "examples": [
-              "The system says your coupon expired yesterday.",
-              "I can’t change it — the system won’t let me."
+              "Your name isn't coming up in our system.",
+              "When I search the address, nothing comes up."
             ],
-            "historicalEvolution": "From Greek systema, “an organized whole”; the faceless-authority sense grew with computerized retail in the late 20th century."
+            "historicalEvolution": "\"come up\" for appearing or arising is long established; its use for screens and search results is modern."
           },
           {
-            "term": "higher price",
-            "chinese": "更高的价格",
-            "ipa": "/ˈhaɪər praɪs/",
-            "originalMeaning": "The comparative of price: more than the shelf showed. The whole dispute lives in this gap between two prices for one item — the higher one the system wants, the lower one the shelf promised.",
+            "term": "the system",
+            "chinese": "系统",
+            "ipa": "/ðə ˈsɪstəm/",
+            "originalMeaning": "In everyday workplace talk, the company's computer database or software; here, the store's pricing database, which the cashier treats as the authority.",
             "synonyms": [
-              "a steeper price (informal)"
+              "the computer",
+              "the database",
+              "the register"
             ],
             "antonyms": [
-              "a lower price",
-              "the shelf price"
+              "the shelf tag"
             ],
             "examples": [
-              "The system charged a higher price than the tag.",
-              "Online it’s a higher price than in the store."
+              "Let me check the system to see if your order went through.",
+              "The system's down, so we can only take cash right now."
             ],
-            "historicalEvolution": "“High” for prices is a spatial metaphor (prices rise and fall) that English has used since the medieval markets."
+            "historicalEvolution": "From Greek systema \"organized whole\"; the sense \"computer system\" spread in the second half of the 20th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðə ˈsɪstəm sɛz ə ˈhaɪər praɪs/",
-          "fastIpa": "/ðə ˈsɪstəm sɛz ə ˈhaɪər praɪs/",
+          "slowIpa": "/ðə ˈsɪstəm ˈsɛz ə ˈhaɪɚ ˈpraɪs/",
+          "fastIpa": "/ðə ˈsɪstəm ˈsɛzə ˈhaɪɚ ˈpraɪs/",
           "carefulSpeakerGuide": "the SYS-tem SAYS / a HIGH-er PRICE",
           "fastSpeechFeatures": [
-            "The clerk’s delivery is flat and recited — a line said many times a day, with no reduction needed to make it sound routine."
+            "\"says\": pronounced /sɛz/, not /seɪz/.",
+            "\"says a\": /z/ links into weak /ə/, \"seh-za.\"",
+            "\"higher\": two syllables in careful speech, often one smooth /ˈhaɪɚ/ in fast speech."
           ],
-          "intonationAndChunking": "the SYS-tem SAYS a HIGH-er PRICE ↘ — an official fall; the focus is “higher,” the unwelcome fact.",
-          "keyDifference": "Careful and fluent delivery are close; the sentence is a formula, and formulas are pronounced whole."
+          "intonationAndChunking": "The SYStem says ↗ / a HIGHer price ↘ — topic \"the system,\" focus on \"higher.\"",
+          "keyDifference": "Carefully \"says\" and \"a\" are separate; fluently they link to \"seza,\" and \"higher\" nearly becomes one syllable."
         },
-        "naturalSpeechIpa": "/ðə ˈsɪstəm sɛz ə ˈhaɪər praɪs/",
         "grammar": {
-          "structure": "A declarative clause: subject (The system) + verb (says) + object noun phrase (a higher price), where “says” reports the content of a display as if it were speech.",
+          "structure": "Main clause: subject (The system) + verb (says) + noun phrase object (a higher price).",
           "points": [
             {
-              "label": "Says for non-speakers",
+              "label": "Reporting verb with an inanimate subject",
               "excerpt": "The system says",
-              "explanation": "English lets anything that displays information “say” it: the sign says, the receipt says, the system says. The verb turns data into testimony — which is why it is so useful as a shield."
+              "explanation": "\"say\" can take a non-human subject to report content (\"The sign says...\"); it normally introduces the actual words or figure, which is why \"says a higher price\" sounds off."
+            },
+            {
+              "label": "Comparative adjective",
+              "excerpt": "a higher price",
+              "explanation": "\"higher\" compares with the shelf price, which is understood from context rather than stated with \"than.\""
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright supermarket checkout light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a cashier behind a supermarket register gestures at her screen with open indifference while a customer clenches a fist over a receipt."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot at a supermarket checkout, a cashier turning the register screen slightly toward a skeptical female customer and gesturing at it, conveyor belt with groceries between them, bright store lighting; screen content blurred; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈsɪstəm ˈsɛzə ˈhaɪɚ ˈpraɪs/"
       }
     },
     {
       "id": "04",
       "text": "I want the shelf price.",
       "speaker": "Betty",
-      "ipa": "/aɪ wɑnt ðə ʃɛlf praɪs/",
+      "ipa": "/aɪ ˈwɑn ðə ˈʃɛlf ˌpraɪs/",
       "image": "rednote/betty-ep69/04.webp",
       "sourcePanels": [
         8,
@@ -274,64 +316,84 @@
       ],
       "focus": "the shelf price",
       "analysis": {
-        "translation": "我要按货架价格算。",
+        "translation": "我要按货架上的价格付。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the demand in its shortest defensible form. Not “I want a discount” but “I want the shelf price”: the price she was promised. In American consumer disputes this is the standard claim — many stores honor the displayed price as a matter of policy.",
+          "status": "shared",
+          "explanation": "Yes — natural, if blunt; American customers say exactly this, though \"I'd like the shelf price\" or \"I should get the shelf price\" is softer.",
           "evidence": [
-            "“I want + the specific thing” is the plain demand form in service disputes.",
-            "Naming “the shelf price” (with “the”) points at the one specific price on the tag, not a price in general."
+            "\"I want the shelf price\" is a clear, direct demand typical of a price dispute.",
+            "\"want\" + noun (a price) is a natural short way to say \"I want to pay the shelf price.\""
           ]
         },
         "terms": [
           {
-            "term": "I want",
-            "chinese": "我要（直接提出要求）",
-            "ipa": "/aɪ wɑnt/",
-            "originalMeaning": "The direct demand opener. In a dispute it is appropriate and clear; in a polite request it would be softened (“I’d like…”). Context licenses it: she is not ordering coffee, she is claiming what she is owed.",
+            "term": "shelf price",
+            "chinese": "货架标价",
+            "ipa": "/ˈʃɛlf ˌpraɪs/",
+            "originalMeaning": "The price displayed on the shelf label; here, the price she insists on paying.",
             "synonyms": [
-              "I’d like (politer)",
-              "I insist on (stronger)"
+              "posted price",
+              "sticker price",
+              "advertised price"
             ],
             "antonyms": [
-              "whatever you decide (the surrender)"
+              "checkout price"
             ],
             "examples": [
-              "I want the shelf price, not the system price.",
-              "I want a refund, please."
+              "If it scans wrong, ask them to honor the shelf price.",
+              "I always compare the shelf price with the receipt."
             ],
-            "historicalEvolution": "“Want” from Old Norse vanta, “to lack” — the demand states a lack the store must fill."
+            "historicalEvolution": "A transparent retail compound of \"shelf\" + \"price,\" common from the 20th century."
+          },
+          {
+            "term": "honor the price",
+            "chinese": "按标价执行",
+            "ipa": "/ˈɑnɚ ðə ˈpraɪs/",
+            "originalMeaning": "For a store, to agree to charge the price it advertised or posted; the usual retail phrase for what she is demanding.",
+            "synonyms": [
+              "give the advertised price",
+              "match the price"
+            ],
+            "antonyms": [
+              "overcharge"
+            ],
+            "examples": [
+              "The store honored the sale price even though the sale ended yesterday.",
+              "Will you honor the online price in the store?"
+            ],
+            "historicalEvolution": "\"honor\" in the sense \"fulfill an obligation or agreement\" (as in \"honor a check\") dates from the 18th century; its use with prices is modern retail English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ wɑnt ðə ʃɛlf praɪs/",
-          "fastIpa": "/aɪ wɑnt ðə ʃɛlf praɪs/",
-          "carefulSpeakerGuide": "I WANT / the SHELF PRICE",
+          "slowIpa": "/aɪ ˈwɑnt ðə ˈʃɛlf ˌpraɪs/",
+          "fastIpa": "/aɪ ˈwɑn ðə ˈʃɛlf ˌpraɪs/",
+          "carefulSpeakerGuide": "i WANT the SHELF price",
           "fastSpeechFeatures": [
-            "Two beats: the wanting, then the thing wanted — pointed at the shelf tag in the second shot."
+            "\"want the\": the /t/ drops between /n/ and /ð/, \"wan the.\"",
+            "\"shelf price\": /f/ goes straight into /p/ without a vowel."
           ],
-          "intonationAndChunking": "I WANT the SHELF PRICE ↘ — the fall lands on the demand’s object, “the shelf price.”",
-          "keyDifference": "Careful and fluent delivery coincide; demands this short are pronounced, not reduced."
+          "intonationAndChunking": "I want the SHELF price ↘ — contrastive stress on \"shelf\" (not the system price).",
+          "keyDifference": "Carefully \"want\" ends with /t/; fluently it disappears, and all emphasis goes on \"shelf.\""
         },
-        "naturalSpeechIpa": "/aɪ wɑnt ðə ʃɛlf praɪs/",
         "grammar": {
-          "structure": "A declarative clause: subject (I) + verb (want) + object noun phrase (the shelf price).",
+          "structure": "Main clause: subject (I) + verb (want) + noun phrase object (the shelf price).",
           "points": [
             {
-              "label": "Definite article for the known price",
-              "excerpt": "the shelf price",
-              "explanation": "“The” marks this as the one specific price both sides can see on the tag. “A shelf price” would sound like any price at all — the dispute is about this one."
+              "label": "Want + noun object",
+              "excerpt": "I want the shelf price",
+              "explanation": "\"want\" takes a noun directly, standing for \"I want to be charged the shelf price\"; \"I'd like\" would be the polite version."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright supermarket checkout light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a customer’s hand holding a receipt points firmly toward a shelf price tag in a supermarket aisle."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot at a supermarket register, a young woman standing firm with one hand flat on the counter and the other holding a receipt, looking directly at the cashier, bright overhead store lighting; printing blurred; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈwɑn ðə ˈʃɛlf ˌpraɪs/"
       }
     },
     {
       "id": "05",
       "text": "We follow the system.",
       "speaker": "收银员",
-      "ipa": "/wi ˈfɑloʊ ðə ˈsɪstəm/",
+      "ipa": "/wi ˈfɑləðə ˈsɪstəm/",
       "image": "rednote/betty-ep69/05.webp",
       "sourcePanels": [
         11,
@@ -341,65 +403,86 @@
       "analysis": {
         "translation": "我们按系统来。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the clerk’s second shield, upgraded from fact to policy: not just what the system says, but what “we” do. “We follow the system” is natural American bureaucratic English — the corporate “we” that makes a personal refusal sound like company law. (The episode’s recap card paraphrases it as “We go by the system,” also idiomatic; the burned-in line is “follow.”)",
+          "status": "not_american",
+          "explanation": "No — \"follow the system\" sounds like a word-for-word translation of the Chinese \"we go according to the system\"; an American cashier would say \"We have to go by the system\" or \"We go by what the system says.\"",
           "evidence": [
-            "“We follow + rules/system/policy” is the standard employee formula for declining discretion.",
-            "The corporate “we” (the store, not the person) is a recognizable American service register."
+            "\"go by\" is the idiomatic phrasal verb for \"use as the rule or authority.\"",
+            "\"follow the system\" suggests obeying a process or method, not reading a price from a computer.",
+            "\"have to\" is usually added to make clear it's policy, not the cashier's choice."
           ]
         },
         "terms": [
           {
-            "term": "follow",
-            "chinese": "遵循；按……办",
-            "ipa": "/ˈfɑloʊ/",
-            "originalMeaning": "To act according to a rule, a procedure, or an authority. Here it means the clerk’s hands are tied by procedure — whether or not they really are. The verb covers both walking behind someone and obeying a system, and the second sense is doing the work.",
+            "term": "go by",
+            "chinese": "按照；以……为准",
+            "ipa": "/ˈɡoʊ ˈbaɪ/",
+            "originalMeaning": "To use something as the basis for a decision or judgment; the natural verb for what the cashier means.",
             "synonyms": [
-              "go by",
-              "stick to",
-              "abide by"
+              "follow",
+              "rely on",
+              "base it on"
             ],
             "antonyms": [
-              "override",
               "ignore",
-              "make an exception to"
+              "override"
             ],
             "examples": [
-              "We follow the system — I can’t override it.",
-              "The store follows the same policy everywhere."
+              "Don't go by the photos — the hotel looks much older in person.",
+              "We go by the date on the receipt for returns."
             ],
-            "historicalEvolution": "Old English folgian, “to go after, accompany” — obedience pictured as walking behind the rule."
+            "historicalEvolution": "\"go by\" meaning \"be guided by\" is recorded from the 17th century."
+          },
+          {
+            "term": "follow",
+            "chinese": "遵循；照……办",
+            "ipa": "/ˈfɑloʊ/",
+            "originalMeaning": "To act according to rules, instructions, or a procedure; here, used for the store's pricing data, where \"go by\" would be more idiomatic.",
+            "synonyms": [
+              "obey",
+              "comply with",
+              "stick to"
+            ],
+            "antonyms": [
+              "break",
+              "disregard"
+            ],
+            "examples": [
+              "Please follow the instructions on the box.",
+              "All employees must follow the safety rules."
+            ],
+            "historicalEvolution": "From Old English folgian \"go after\"; the sense \"act in accordance with\" is long established."
           }
         ],
         "pronunciation": {
           "slowIpa": "/wi ˈfɑloʊ ðə ˈsɪstəm/",
-          "fastIpa": "/wi ˈfɑloʊ ðə ˈsɪstəm/",
-          "carefulSpeakerGuide": "WE FOL-low / the SYS-tem",
+          "fastIpa": "/wi ˈfɑləðə ˈsɪstəm/",
+          "carefulSpeakerGuide": "we FOL-low the SYS-tem",
           "fastSpeechFeatures": [
-            "Recited flatly — a policy line, delivered with the shrug that preceded it."
+            "\"follow the\": the final vowel of \"follow\" weakens and glides into \"the,\" \"FAH-luh-thuh.\"",
+            "\"system\": second syllable reduced, /ˈsɪstəm/."
           ],
-          "intonationAndChunking": "WE FOL-low the SYS-tem ↘ — the fall on “system” closes the appeal before it is made.",
-          "keyDifference": "Careful and fluent delivery are close; the formula is the message."
+          "intonationAndChunking": "We FOLlow the SYStem ↘ — flat, rule-quoting delivery; focus on \"system.\"",
+          "keyDifference": "Carefully \"follow\" ends in a full /oʊ/; fluently it reduces and runs into \"the.\""
         },
-        "naturalSpeechIpa": "/wi ˈfɑloʊ ðə ˈsɪstəm/",
         "grammar": {
-          "structure": "A declarative clause in the simple present: subject (We) + verb (follow) + object (the system) — the habitual present that states a standing policy.",
+          "structure": "Main clause: subject (We) + simple present verb (follow) + object (the system).",
           "points": [
             {
               "label": "Simple present for policy",
               "excerpt": "We follow",
-              "explanation": "The simple present states what is generally and always done — a rule, not a one-time act. Compare the progressive (“we are following”) which would sound like this occasion only."
+              "explanation": "Simple present states a general rule or routine; \"We're following\" would describe just this moment."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright supermarket checkout light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a cashier shrugs with both hands spread at a supermarket register, palms up, while a customer holds onto a receipt."
+        "imagePrompt": "Photorealistic 16:9 photo, medium close-up of a supermarket cashier in a uniform shrugging and pointing at the register screen, an annoyed female customer in soft focus across the counter, bright store lighting; screen blurred; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wi ˈfɑləðə ˈsɪstəm/"
       }
     },
     {
       "id": "06",
       "text": "That's not my problem.",
       "speaker": "Betty",
-      "ipa": "/ðæts nɑt maɪ ˈprɑbləm/",
+      "ipa": "/ðæts ˈnɑ(t) mə ˈprɑbləm/",
       "image": "rednote/betty-ep69/06.webp",
       "sourcePanels": [
         13,
@@ -409,63 +492,66 @@
       "analysis": {
         "translation": "那不是我的问题。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — Betty throws the clerk’s own genre back at her: “That’s not my problem” is the standard American refusal to own an issue. Note the first caption half (“that’s not”) flashes for only about a third of a second in the video — it took a dense frame probe to catch — before “my problem” completes the line.",
+          "status": "shared",
+          "explanation": "Yes — a natural, blunt retort in American and all English.",
           "evidence": [
-            "“That’s not my problem” is a fixed American boundary phrase, blunt in service contexts.",
-            "The possessive “my” is the contested ground: both sides are assigning the problem to the other."
+            "\"That's not my problem\" is the standard way to refuse responsibility for someone else's difficulty.",
+            "Contracted \"That's\" keeps it conversational."
           ]
         },
         "terms": [
           {
-            "term": "that's not my problem",
-            "chinese": "那不是我的问题；那不关我的事",
-            "ipa": "/ðæts nɑt maɪ ˈprɑbləm/",
-            "originalMeaning": "A refusal to accept responsibility for an issue. In a dispute it is a counter-assignment: you say the system binds you; I say the system’s failures are yours, not mine. Said flatly, it is one of the most final sentences in American argument.",
+            "term": "not my problem",
+            "chinese": "不关我的事；那不是我的问题",
+            "ipa": "/ˈnɑt maɪ ˈprɑbləm/",
+            "originalMeaning": "A blunt way to say you are not responsible for dealing with a difficulty; here, the store's system error is theirs to fix.",
             "synonyms": [
-              "not my responsibility",
-              "that’s on you"
+              "not my fault",
+              "not my concern",
+              "not on me"
             ],
             "antonyms": [
-              "my problem (the acceptance)",
-              "let me fix that"
+              "my responsibility",
+              "my fault"
             ],
             "examples": [
-              "The register being wrong is not my problem — I paid the shelf price.",
-              "His car broke down on the way here. “That’s not my problem,” said the manager."
+              "If you missed the bus, that's not my problem.",
+              "The landlord said the broken heater was not his problem."
             ],
-            "historicalEvolution": "The phrase rides on the bureaucratic sense of “problem” as a case to be owned — 20th-century workplace English turned problems into property that can be assigned and refused."
+            "historicalEvolution": "An ordinary combination that has become a set retort; uncertain date of origin."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðæts nɑt maɪ ˈprɑbləm/",
-          "fastIpa": "/ðæts nɑt maɪ ˈprɑbləm/",
-          "carefulSpeakerGuide": "THAT'S NOT / MY PROB-lem",
+          "slowIpa": "/ˈðæts ˈnɑt maɪ ˈprɑbləm/",
+          "fastIpa": "/ðæts ˈnɑ(t) mə ˈprɑbləm/",
+          "carefulSpeakerGuide": "THAT'S NOT my PROB-lem",
           "fastSpeechFeatures": [
-            "The negative and the possessive take the stress: NOT, MY — the assignment is the argument."
+            "\"not my\": the /t/ is unreleased or glottal before /m/.",
+            "\"my\": can weaken to /mə/ in quick speech.",
+            "\"problem\": second syllable reduced, /ˈprɑbləm/."
           ],
-          "intonationAndChunking": "THAT'S NOT MY PROB-lem ↘ — a door closing; the fall on “problem” ends the appeal.",
-          "keyDifference": "Careful and fluent delivery coincide; the phrase is a formula and is delivered whole."
+          "intonationAndChunking": "That's NOT my PROBlem ↘ — firm stress on \"not,\" falling end.",
+          "keyDifference": "Carefully \"not\" has a released /t/; fluently it's a glottal \"nah'\" and \"my\" may weaken."
         },
-        "naturalSpeechIpa": "/ðæts nɑt maɪ ˈprɑbləm/",
         "grammar": {
-          "structure": "A negative declarative clause: subject (That) + contracted copula (’s) + negator (not) + noun-phrase complement (my problem).",
+          "structure": "Main clause: demonstrative subject (That) + contracted copula ('s) + negation (not) + noun phrase (my problem).",
           "points": [
             {
-              "label": "Possessive assignment",
-              "excerpt": "my problem",
-              "explanation": "The sentence fights over the possessive: whose problem is it? English treats problems as ownable objects in disputes — “your problem,” “their problem,” “not my problem” — and the pronoun is where the battle is fought."
+              "label": "Negation after a contracted copula",
+              "excerpt": "That's not",
+              "explanation": "With \"be,\" the negative is \"That's not\" or \"That isn't\"; \"That's not\" puts more weight on \"not.\""
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright supermarket checkout light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a customer holds a receipt up steadily at a checkout, refusing to back down, jaw set."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot at a checkout counter, a young woman with folded arms and a firm expression facing a cashier, receipt on the counter between them, bright supermarket lighting; printing blurred; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðæts ˈnɑ(t) mə ˈprɑbləm/"
       }
     },
     {
       "id": "07",
       "text": "You misread it.",
       "speaker": "收银员",
-      "ipa": "/ju mɪsˈrɛd ɪt/",
+      "ipa": "/jə ˌmɪsˈrɛɾɪt/",
       "image": "rednote/betty-ep69/07.webp",
       "sourcePanels": [
         15
@@ -474,63 +560,83 @@
       "analysis": {
         "translation": "是你看错了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the clerk’s counter-accusation: the error is relocated from the system to the customer’s eyes. “Misread” is the precise verb — to read something wrongly — and the short past-tense sentence is a verdict, not a discussion.",
+          "status": "shared",
+          "explanation": "Yes — natural, though curt; a cashier would more often say \"You must have misread it\" to sound less accusatory.",
           "evidence": [
-            "“Misread” is the standard verb for reading a figure, sign, or label incorrectly.",
-            "The blame-shifting short declarative is a classic service-desk move."
+            "\"misread\" is the exact verb for reading something incorrectly.",
+            "Bare \"You misread it\" is a flat accusation; \"must have\" softens it to an assumption."
           ]
         },
         "terms": [
           {
             "term": "misread",
-            "chinese": "看错；读错",
-            "ipa": "/mɪsˈrɛd/",
-            "originalMeaning": "To read or interpret something incorrectly — here, the shelf tag. The prefix mis- marks the action as done badly or wrongly (misread, mishear, misunderstand). The past tense is spelled the same as the present (misread) but pronounced mis-RED.",
+            "chinese": "看错；误读",
+            "ipa": "/ˌmɪsˈrid/",
+            "originalMeaning": "To read or interpret something incorrectly; the past tense is spelled the same but pronounced /ˌmɪsˈrɛd/. Here, she claims the customer read the tag wrong, so the line is /ˌmɪsˈrɛd/.",
             "synonyms": [
-              "read it wrong",
-              "mistake (the figure)"
+              "misinterpret",
+              "read wrong",
+              "mistake"
             ],
             "antonyms": [
-              "read correctly",
-              "see clearly"
+              "read correctly"
             ],
             "examples": [
-              "You misread the tag — that price is for the small size.",
-              "I misread the departure time and missed the train."
+              "I misread the schedule and showed up an hour early.",
+              "He misread her silence as agreement."
             ],
-            "historicalEvolution": "Old English mis- (“badly, wrongly,” from a Germanic root meaning “missed, gone astray”) + read; the word pair has been productive in English for a thousand years."
+            "historicalEvolution": "\"mis-\" (Old English, \"wrongly\") + \"read\"; recorded since Old English times as misrædan, in modern use from the 17th century."
+          },
+          {
+            "term": "must have misread",
+            "chinese": "肯定是看错了",
+            "ipa": "/ˈmʌst əv ˌmɪsˈrɛd/",
+            "originalMeaning": "\"must have + past participle\" expresses a confident guess about the past; the politer way a cashier would make this claim.",
+            "synonyms": [
+              "probably misread",
+              "likely read it wrong"
+            ],
+            "antonyms": [
+              "read it right"
+            ],
+            "examples": [
+              "I must have misread the email — I thought the meeting was Tuesday.",
+              "You must have misread the label; it's not gluten-free."
+            ],
+            "historicalEvolution": "The \"must have + participle\" pattern for past deduction is established in Early Modern English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ju mɪsˈrɛd ɪt/",
-          "fastIpa": "/ju mɪsˈrɛd ɪt/",
+          "slowIpa": "/ju ˌmɪsˈrɛd ɪt/",
+          "fastIpa": "/jə ˌmɪsˈrɛɾɪt/",
           "carefulSpeakerGuide": "you mis-READ it",
           "fastSpeechFeatures": [
-            "A short, dismissive delivery while bagging groceries — the accusation is tossed off, not argued."
+            "\"misread\": past tense, /ˌmɪsˈrɛd/ (rhymes with \"bed\").",
+            "\"misread it\": the /d/ flaps before the vowel, \"mis-RED-dit\" /ˌmɪsˈrɛɾɪt/.",
+            "\"You\": weak /jə/."
           ],
-          "intonationAndChunking": "you mis-READ it ↘ — the fall lands on the verb: the error, she claims, is in the reading.",
-          "keyDifference": "Careful and fluent delivery coincide; the sentence is four syllables of verdict."
+          "intonationAndChunking": "You misREAD it ↘ — focus on \"read,\" an accusatory fall.",
+          "keyDifference": "Carefully \"misread it\" has a clear /d/; fluently it flaps, and \"you\" shrinks to \"ya.\""
         },
-        "naturalSpeechIpa": "/ju mɪsˈrɛd ɪt/",
         "grammar": {
-          "structure": "A declarative clause in the simple past: subject (You) + verb (misread) + object (it).",
+          "structure": "Main clause: subject (You) + simple past verb (misread) + pronoun object (it).",
           "points": [
             {
-              "label": "Mis- prefix",
-              "excerpt": "misread",
-              "explanation": "The prefix mis- converts a neutral verb into its botched version: read → misread, hear → mishear, judge → misjudge. It is one of the most productive error-markers in English."
+              "label": "Irregular simple past",
+              "excerpt": "You misread it",
+              "explanation": "\"misread\" follows \"read\": same spelling in present and past, but the past is pronounced /rɛd/; context shows it's past here."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright supermarket checkout light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a cashier bags groceries without looking up, dismissing the customer’s claim with a wave of certainty."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot at a supermarket checkout, a cashier shaking her head and pointing toward the distant shelves while a female customer holds up her receipt in disbelief, bright store lighting; printing blurred; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jə ˌmɪsˈrɛɾɪt/"
       }
     },
     {
       "id": "08",
       "text": "I know what I saw.",
       "speaker": "Betty",
-      "ipa": "/aɪ noʊ wəɾ aɪ sɔ/",
+      "ipa": "/aɪ ˈnoʊ wəɾaɪ ˈsɔ/",
       "image": "rednote/betty-ep69/08.webp",
       "sourcePanels": [
         16,
@@ -538,151 +644,163 @@
       ],
       "focus": "what I saw",
       "analysis": {
-        "translation": "我清楚我看到了什么（价格）。",
+        "translation": "我看得清清楚楚。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the classic American eyewitness stand: “I know what I saw” refuses the suggestion that perception failed. It is a stock line in disputes and courtroom dramas alike, and its grammar is the point — a claim of knowledge wrapped around a claim of sight.",
+          "status": "shared",
+          "explanation": "Yes — a natural, firm reply in American and all English.",
           "evidence": [
-            "“I know what I saw” is a fixed formula of eyewitness certainty in American English.",
-            "The sentence answers “you misread it” on its exact terms: reading versus seeing."
+            "\"I know what I saw\" is a stock line for insisting on your own observation.",
+            "The embedded \"what I saw\" uses statement word order, as it should."
           ]
         },
         "terms": [
           {
             "term": "I know what I saw",
-            "chinese": "我清楚我亲眼看到了什么",
-            "ipa": "/aɪ noʊ wʌt aɪ sɔ/",
-            "originalMeaning": "An insistence on first-hand perception against an official denial. The doubled claim — knowing about seeing — makes the speaker’s own eyes the highest court of appeal in the argument.",
+            "chinese": "我知道我看到的是什么；我看得很清楚",
+            "ipa": "/aɪ ˈnoʊ wʌt aɪ ˈsɔ/",
+            "originalMeaning": "A firm insistence that your own observation is correct despite someone doubting it; here, she rejects the claim that she misread the price.",
             "synonyms": [
               "I saw it with my own eyes",
-              "I’m sure of what I saw"
+              "I'm sure of it"
             ],
             "antonyms": [
-              "maybe I misread it (the concession refused)"
+              "I might be wrong",
+              "maybe I misread it"
             ],
             "examples": [
-              "The tag said 9.9 — I know what I saw.",
-              "You can show me the log, but I know what I saw."
+              "They can say the light was green, but I know what I saw.",
+              "I know what I saw — the dog came out of that yard."
             ],
-            "historicalEvolution": "A courtroom-flavored formula from the age of eyewitness testimony; television legal dramas made it a household line."
+            "historicalEvolution": "An ordinary combination used as a set insistence; uncertain date of origin."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ noʊ wʌt aɪ sɔ/",
-          "fastIpa": "/aɪ noʊ wəɾ aɪ sɔ/",
-          "carefulSpeakerGuide": "I KNOW / what I SAW",
+          "slowIpa": "/aɪ ˈnoʊ wʌt aɪ ˈsɔ/",
+          "fastIpa": "/aɪ ˈnoʊ wəɾaɪ ˈsɔ/",
+          "carefulSpeakerGuide": "i KNOW / what i SAW",
           "fastSpeechFeatures": [
-            "“What” flaps lightly in the fluent run: /wəɾ aɪ/ — the certainty words “know” and “saw” stay heavy."
+            "\"what I\": the /t/ flaps before the vowel, \"wuh-dai\" /wəɾaɪ/.",
+            "\"saw\": General American /sɔ/ or /sɑ/, no r added at the end."
           ],
-          "intonationAndChunking": "I KNOW what I SAW ↘ — the fall lands on “saw,” the evidence she is standing on.",
-          "keyDifference": "Careful delivery separates the embedded clause; fluent delivery runs “what I” together and leans on the two pillars, “know” and “saw.”"
+          "intonationAndChunking": "I KNOW what I SAW ↘ — stress on \"know\" and \"saw,\" a firm fall.",
+          "keyDifference": "Carefully \"what I\" has a crisp /t/; fluently it's \"wuh-dai,\" and \"know\" and \"saw\" carry the weight."
         },
-        "naturalSpeechIpa": "/aɪ noʊ wəɾ aɪ sɔ/",
         "grammar": {
-          "structure": "A declarative clause with an embedded interrogative clause as object: I know + [what I saw], where “what” introduces the embedded clause and the word order stays declarative (subject before verb).",
+          "structure": "Main clause: subject (I) + verb (know) + embedded wh-clause as object (what I saw).",
           "points": [
             {
-              "label": "Embedded question word order",
+              "label": "Embedded wh-clause",
               "excerpt": "what I saw",
-              "explanation": "Inside “I know…,” the embedded clause keeps statement order — “what I saw,” not the question order “what did I see.” This is the most common word-order error for learners, and the sentence models the correct form."
+              "explanation": "Inside another clause, the wh-clause uses statement order (\"what I saw\"), not question order (*\"what did I see\")."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright supermarket checkout light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a customer points two fingers at her own eyes, then at the shelf tag, standing her ground at the checkout."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a young woman at a supermarket checkout looking straight at the cashier with a steady, confident expression, receipt held in her hand, bright overhead store lighting; printing blurred; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈnoʊ wəɾaɪ ˈsɔ/"
       }
     },
     {
       "id": "09",
       "text": "I'll call the manager.",
       "speaker": "收银员",
-      "ipa": "/aɪl kɔl ðə ˈmænɪdʒər/",
+      "ipa": "/al ˈkɔl ðə ˈmænədʒɚ/",
       "image": "rednote/betty-ep69/09.webp",
       "sourcePanels": [
         19
       ],
       "focus": "call the manager",
       "analysis": {
-        "translation": "我去叫经理来。",
+        "translation": "我去叫经理。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the escalation formula that ends checkout standoffs. “Call the manager” means summon the person with authority to override the system — the clerk’s first admission that the system is not, after all, the final word.",
+          "status": "shared",
+          "explanation": "Yes — natural in American and all English; American cashiers also often say \"Let me get my manager.\"",
           "evidence": [
-            "“Call the manager” is the standard escalation phrase in American retail disputes.",
-            "The contracted “I’ll” makes it an immediate commitment, not a threat."
+            "\"I'll\" marks a decision made on the spot, the normal form here.",
+            "\"call the manager\" means summon them, by phone or by calling out; \"get the manager\" is an equally common American variant."
           ]
         },
         "terms": [
           {
             "term": "call the manager",
-            "chinese": "叫经理来；请主管出面",
-            "ipa": "/kɔl ðə ˈmænɪdʒər/",
-            "originalMeaning": "To summon the person in charge. In retail arguments this phrase is the white flag and the threat at once: the clerk gives up her position, and both sides know the manager can do what the system supposedly could not.",
+            "chinese": "叫经理来",
+            "ipa": "/ˈkɔl ðə ˈmænədʒɚ/",
+            "originalMeaning": "To summon a supervisor to deal with a problem; here, the cashier escalates the price dispute.",
             "synonyms": [
               "get the manager",
-              "bring in a supervisor"
+              "get a supervisor",
+              "escalate it"
             ],
             "antonyms": [
               "handle it myself"
             ],
             "examples": [
-              "Fine — I’ll call the manager.",
-              "When the register froze, the clerk called the manager over."
+              "The customer kept yelling, so the waiter called the manager.",
+              "If they won't refund it, ask them to call the manager."
             ],
-            "historicalEvolution": "“Manager” (from Latin manus, hand — the one who handles things) became the retail authority word in the 20th century; the phrase is its dispute ritual."
+            "historicalEvolution": "\"manager\" (from \"manage,\" Italian maneggiare \"to handle\") has meant a person in charge of a business since the 18th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪl kɔl ðə ˈmænɪdʒər/",
-          "fastIpa": "/aɪl kɔl ðə ˈmænɪdʒər/",
-          "carefulSpeakerGuide": "I'LL CALL / the MAN-a-ger",
+          "slowIpa": "/aɪl ˈkɔl ðə ˈmænədʒɚ/",
+          "fastIpa": "/al ˈkɔl ðə ˈmænədʒɚ/",
+          "carefulSpeakerGuide": "i'll CALL the MAN-a-ger",
           "fastSpeechFeatures": [
-            "Delivered while turning away to the phone — the sentence is already an action in progress."
+            "\"I'll\": often shortened to /al/ or /ɑl/ in quick speech.",
+            "\"manager\": final -er is r-colored /ɚ/; the middle vowel is schwa."
           ],
-          "intonationAndChunking": "I'LL CALL the MAN-a-ger ↘ — a resigned fall; the focus is “manager,” the higher authority.",
-          "keyDifference": "Careful and fluent delivery coincide; the formula is short and institutional."
+          "intonationAndChunking": "I'll call the MANager ↘ — one falling group; focus on \"manager.\"",
+          "keyDifference": "Carefully \"I'll\" is /aɪl/; fluently it often becomes \"ahl,\" and the line runs as one unit."
         },
-        "naturalSpeechIpa": "/aɪl kɔl ðə ˈmænɪdʒər/",
         "grammar": {
-          "structure": "A declarative clause: subject (I) + contracted modal (’ll = will) + verb phrase (call the manager), expressing an immediate decision.",
+          "structure": "Main clause: subject + contracted modal (I'll) + verb (call) + object (the manager).",
           "points": [
             {
-              "label": "Will for an on-the-spot decision",
+              "label": "Will for a spontaneous decision",
               "excerpt": "I'll call",
-              "explanation": "“Will” here is not a prediction about the future but a decision made at the moment of speaking — the classic use of ’ll in conversation (“I’ll get it,” “I’ll handle it”)."
+              "explanation": "\"I'll\" announces a decision made at the moment of speaking; \"I'm going to call\" would sound pre-planned."
+            },
+            {
+              "label": "Definite article for a unique role",
+              "excerpt": "the manager",
+              "explanation": "\"the\" is used because the store has one known manager on duty; \"a manager\" would mean any one of several."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright supermarket checkout light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a cashier picks up a phone at the register and turns away to call the manager while the customer waits."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot at a supermarket checkout, a cashier picking up the register phone while glancing at a waiting female customer, bright store lighting, other lanes in soft focus; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/al ˈkɔl ðə ˈmænədʒɚ/"
       }
     },
     {
       "id": "10",
       "text": "All wait here.",
       "speaker": "Betty",
-      "ipa": "/ɔl weɪt hir/",
+      "ipa": "/ˈɔl ˈweɪ(t) ˈhɪr/",
       "image": "rednote/betty-ep69/10.webp",
       "sourcePanels": [
         20
       ],
       "focus": "wait here",
       "analysis": {
-        "translation": "（我们）都在这儿等着。",
+        "translation": "我在这儿等着。",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "No — as it stands, this is a fragment, not a complete natural sentence: the burned-in caption shows only “all wait here,” the tail of a longer utterance whose beginning never appears on screen (the natural full form would be “We’ll all wait here”). It is kept here as shown, marked as a fragment — do not learn it as a complete sentence pattern.",
+          "status": "not_american",
+          "explanation": "No — as written, \"All wait here\" is not a natural English sentence (it reads like a garbled command to a group); the line is almost certainly \"I'll wait here,\" which is what an American would say.",
           "evidence": [
-            "The caption state contains only these three words; no earlier caption supplies the subject or auxiliary.",
-            "Natural American English would require “We’ll all wait here” or “I’ll wait here” — a subject is obligatory."
+            "\"All\" cannot serve as the subject of a command this way; a group command would be \"Everyone, wait here\" or \"Y'all wait here.\"",
+            "In context Betty is replying to \"I'll call the manager,\" so she means she will wait.",
+            "\"All\" and \"I'll\" sound alike in fast speech (/ɔl/ vs. /al/), which explains the transcription.",
+            "Natural American version: \"I'll wait here.\""
           ]
         },
         "terms": [
           {
             "term": "wait here",
-            "chinese": "在这儿等",
-            "ipa": "/weɪt hir/",
-            "originalMeaning": "To stay in this place until something happens — the customer’s position while the manager is fetched. As an imperative (“Wait here”) it is complete; as the tail of a statement, it needs its missing front half.",
+            "chinese": "在这里等",
+            "ipa": "/ˈweɪt ˈhɪr/",
+            "originalMeaning": "To stay in this spot until someone returns or something happens; here, she will stay at the register until the manager comes.",
             "synonyms": [
-              "stay here",
+              "stay put",
+              "hang on here",
               "hold on here"
             ],
             "antonyms": [
@@ -690,41 +808,64 @@
               "walk away"
             ],
             "examples": [
-              "Wait here — I’ll be right back.",
-              "We waited here for the manager to arrive."
+              "I'll wait here while you grab the car.",
+              "Wait here — I'll be right back."
             ],
-            "historicalEvolution": "“Wait” from Old Northern French waitier, “to watch” — waiting began as watching for something, which is exactly the checkout situation."
+            "historicalEvolution": "\"wait\" from Old North French waitier \"to watch\"; the combination is ordinary."
+          },
+          {
+            "term": "I'll",
+            "chinese": "我会；我就",
+            "ipa": "/aɪl/",
+            "originalMeaning": "The contraction of \"I will,\" used for a decision made on the spot; the intended word behind \"All\" in this line.",
+            "synonyms": [
+              "I'm going to"
+            ],
+            "antonyms": [
+              "I won't"
+            ],
+            "examples": [
+              "I'll have the soup, please.",
+              "I'll text you when I get home."
+            ],
+            "historicalEvolution": "Contracted \"will\" appears in written English from the late 16th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɔl weɪt hir/",
-          "fastIpa": "/ɔl weɪt hir/",
+          "slowIpa": "/ˈɔl ˈweɪt ˈhɪr/",
+          "fastIpa": "/ˈɔl ˈweɪ(t) ˈhɪr/",
           "carefulSpeakerGuide": "ALL WAIT HERE",
           "fastSpeechFeatures": [
-            "The fragment is delivered as a settling-in statement — the audible part of a longer line."
+            "\"wait here\": the /t/ is unreleased before /h/.",
+            "\"All\": /ɔl/, which in quick speech is close to the reduced \"I'll\" /al/, the likely intended word."
           ],
-          "intonationAndChunking": "ALL WAIT HERE ↘ — a flat, dug-in fall: she is not moving.",
-          "keyDifference": "Careful and fluent delivery coincide; the interest of this card is grammatical, not phonetic — the missing subject is the lesson."
+          "intonationAndChunking": "All wait HERE ↘ — one falling group, focus on \"here.\"",
+          "keyDifference": "Carefully each word has a full vowel; fluently \"wait\" loses its released /t/ and the first word is short and unstressed, which is why \"I'll\" and \"All\" blur."
         },
-        "naturalSpeechIpa": "/ɔl weɪt hir/",
         "grammar": {
-          "structure": "A fragment: quantifier (all) + verb phrase (wait here), missing the subject and auxiliary of the full clause (“We’ll all wait here”). English statements require a subject, so the caption preserves only part of the utterance.",
+          "structure": "As written: quantifier (All) + bare verb (wait) + adverb of place (here), a fragment with no clear subject; the intended form is subject + modal (I'll) + verb (wait) + adverb (here).",
           "points": [
             {
-              "label": "Fragment: missing subject",
-              "excerpt": "All wait here",
-              "explanation": "English is not a subject-dropping language in statements: a complete sentence needs “we/I’ll” before “all wait here.” The video’s caption begins mid-utterance, and the card keeps the fragment honestly rather than inventing the missing words."
+              "label": "Ungrammatical subject",
+              "excerpt": "All wait",
+              "explanation": "\"All\" alone cannot be a subject or vocative here; English needs \"We all wait,\" \"Everyone wait,\" or, as intended, \"I'll wait.\""
+            },
+            {
+              "label": "Adverb of place",
+              "excerpt": "wait here",
+              "explanation": "\"here\" follows the verb directly with no preposition; \"wait at here\" is a common learner error."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright supermarket checkout light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a customer plants herself at the checkout counter with a receipt in hand, settling in to wait while the cashier is on the phone."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot at a supermarket checkout, a young woman resting her hands on her shopping cart and settling in to wait, calm but determined, while the cashier walks off toward the back, bright store lighting; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɔl ˈweɪ(t) ˈhɪr/"
       }
     },
     {
       "id": "11",
       "text": "Good.",
       "speaker": "Betty",
-      "ipa": "/ɡʊd/",
+      "ipa": "/ˈɡʊd/",
       "image": "rednote/betty-ep69/11.webp",
       "sourcePanels": [
         21
@@ -733,56 +874,55 @@
       "analysis": {
         "translation": "好。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the one-word acceptance that closes the dispute: the manager is coming, which is what she wanted. Standalone “Good.” in American speech marks satisfied acknowledgment — the counterpart to the clerk’s grudging “Fine” in EP.68, with the opposite emotional sign.",
+          "status": "shared",
+          "explanation": "Yes — a universal one-word acknowledgment of approval.",
           "evidence": [
-            "One-word “Good.” as acknowledgment of a satisfactory development is standard spoken American English.",
-            "Its flat brevity mirrors the win: nothing more needs to be said."
+            "\"Good.\" alone signals satisfaction with what was just said or done."
           ]
         },
         "terms": [
           {
-            "term": "good",
-            "chinese": "好；行（表示满意的确认）",
-            "ipa": "/ɡʊd/",
-            "originalMeaning": "As a complete utterance, an evaluation: the situation has turned acceptable. It is the ancestor-form of “Good.” as a reply — the adjective standing alone for the whole judgment “That is good.”",
+            "term": "Good",
+            "chinese": "好；那就好",
+            "ipa": "/ˈɡʊd/",
+            "originalMeaning": "As a one-word reply, approval or satisfaction with an outcome; here, she welcomes the manager being called.",
             "synonyms": [
-              "great",
-              "fine (neutral-to-grudging by contrast)"
+              "Great",
+              "Fine",
+              "All right"
             ],
             "antonyms": [
-              "bad",
-              "not good enough"
+              "Too bad"
             ],
             "examples": [
-              "“The manager is coming.” “Good.”",
-              "The price is fixed? Good. That’s all I wanted."
+              "\"The package arrived.\" \"Good.\"",
+              "\"I finished the report.\" \"Good, send it over.\""
             ],
-            "historicalEvolution": "Old English god, “good, excellent” — one of the oldest words in the language, doing solo duty as a verdict since conversation began."
+            "historicalEvolution": "From Old English god; the elliptical reply \"Good.\" for approval is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɡʊd/",
-          "fastIpa": "/ɡʊd/",
+          "slowIpa": "/ˈɡʊd/",
+          "fastIpa": "/ˈɡʊd/",
           "carefulSpeakerGuide": "GOOD",
           "fastSpeechFeatures": [
-            "One syllable, level and satisfied — the argument exhales."
+            "\"Good\": short /ʊ/, final /d/ lightly released or unreleased."
           ],
-          "intonationAndChunking": "GOOD ↘ — a single calm fall: case closed, for now.",
-          "keyDifference": "Careful and fluent delivery are identical; the word has nothing to reduce."
+          "intonationAndChunking": "GOOD ↘ — short, satisfied fall.",
+          "keyDifference": "A drawn-out \"Goood\" sounds pleased; the short fall here sounds firm and businesslike."
         },
-        "naturalSpeechIpa": "/ɡʊd/",
         "grammar": {
-          "structure": "A verbless one-word utterance functioning as an evaluative speech act; the understood clause is “That is good.”",
+          "structure": "One-word reply (Good), standing for \"That's good.\"",
           "points": [
             {
-              "label": "Adjective as a complete utterance",
-              "excerpt": "Good",
-              "explanation": "An adjective alone can carry a full judgment when the thing judged is present in the situation. English conversation is full of these one-word verdicts: “Good.” “Fine.” “Perfect.” — each a sentence in effect."
+              "label": "Ellipsis",
+              "excerpt": "Good.",
+              "explanation": "The adjective alone replaces \"That's good,\" a normal elliptical response."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright supermarket checkout light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a customer gives a single satisfied nod at a supermarket checkout as the cashier hangs up the phone."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a young woman at a supermarket checkout giving a small satisfied nod, arms crossed, receipt in hand, cashier's lane in soft focus, bright store lighting; printing blurred; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡʊd/"
       }
     }
   ]

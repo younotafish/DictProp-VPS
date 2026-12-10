@@ -13,372 +13,397 @@
       "id": "01",
       "text": "I bought so much junk just to get a discount.",
       "speaker": "Betty",
-      "ipa": "/aɪ ˈbɔt soʊ ˈmʌtʃ ˈdʒʌŋk ˈdʒʌs tə ˈɡɛɾ ə ˈdɪskaʊnt/",
+      "ipa": "/aɪ ˈbɑʔ soʊ ˈmʌtʃ ˈdʒʌŋk ˈdʒʌs tə ˈɡɛɾə ˈdɪskaʊnt/",
       "image": "rednote/betty-ep25/01.webp",
       "sourcePanels": [
         1
       ],
       "focus": "junk",
       "analysis": {
-        "translation": "我买了这么多破烂，就为了凑个折扣。",
+        "translation": "我为了凑个折扣，买了一大堆破烂。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — completely natural everyday American English. “Junk” for worthless purchases and the purpose infinitive “just to get a discount” are exactly how an American would confess a sale-shopping mistake.",
+          "status": "shared",
+          "explanation": "Yes — natural casual English; \"junk\" is the everyday American word for cheap, useless stuff, and \"just to get a discount\" is idiomatic.",
           "evidence": [
-            "“junk” is the standard dismissive noun for low-value clutter you regret buying.",
-            "“just to get a discount” uses the purpose infinitive with minimizing “just” — the whole point was only the discount."
+            "\"so much junk\" is the normal casual way to call purchases worthless; British speakers might also say \"rubbish\" or \"tat\".",
+            "\"just to\" stresses that the purpose was trivial compared with the cost.",
+            "\"get a discount\" is the standard collocation, more natural than \"obtain\" or \"earn\" a discount."
           ]
         },
         "terms": [
           {
             "term": "junk",
-            "chinese": "破烂；没用的废品",
-            "ipa": "/dʒʌŋk/",
-            "originalMeaning": "Worthless or low-quality things, clutter you regret owning; here, the useless filler items she bought only to reach a discount threshold. The word dismisses the purchases as trash rather than goods.",
+            "chinese": "破烂；没用的东西",
+            "ipa": "/ˈdʒʌŋk/",
+            "originalMeaning": "Cheap, useless or low-quality things that are not worth keeping; here, the items she bought only to qualify for the deal.",
             "synonyms": [
-              "trash",
-              "useless stuff",
-              "clutter"
+              "stuff",
+              "clutter",
+              "garbage"
             ],
             "antonyms": [
               "treasures",
-              "quality goods"
+              "essentials",
+              "quality stuff"
             ],
             "examples": [
-              "Half the boxes from the sale were pure junk, so I donated them unopened.",
-              "He keeps buying junk from late-night ads and never uses any of it."
+              "Our garage is so full of junk we can't park the car in it.",
+              "Stop buying junk from those late-night ads."
             ],
-            "historicalEvolution": "Junk was borrowed in the 19th century from the name of a Chinese sailing ship (from Portuguese junco, ultimately from a Malay/Chinese word), then shifted in American use from “old rope and scrap” to any worthless material, and by extension worthless purchases."
+            "historicalEvolution": "Originally a sailors' word for old rope (Middle English, of uncertain origin); by the 19th century it meant discarded material, then any worthless stuff."
+          },
+          {
+            "term": "just to",
+            "chinese": "只是为了",
+            "ipa": "/ˈdʒʌst tə/",
+            "originalMeaning": "Only for the purpose of; used to stress that the reason was small or not worth it, as with a discount here.",
+            "synonyms": [
+              "only to",
+              "simply to",
+              "merely to"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He drove two hours just to see her for dinner.",
+              "I signed up for the store card just to get free shipping."
+            ],
+            "historicalEvolution": "\"Just\" in the sense of \"only, merely\" developed in the 17th–18th century; pairing it with an infinitive of purpose is standard modern usage."
           },
           {
             "term": "get a discount",
             "chinese": "拿到折扣；享受优惠",
-            "ipa": "/ɡɛt ə ˈdɪskaʊnt/",
-            "originalMeaning": "To receive a price reduction. In this episode the discount is the platform's spend-and-save threshold deal, so “get” means qualifying for it by spending enough.",
+            "ipa": "/ˌɡɛt ə ˈdɪskaʊnt/",
+            "originalMeaning": "To pay less than the usual price because of a deal, coupon or condition; here the reward for spending over a threshold.",
             "synonyms": [
-              "get money off",
-              "score a deal",
-              "save on the price"
+              "save money",
+              "get a deal",
+              "get money off"
             ],
             "antonyms": [
               "pay full price"
             ],
             "examples": [
-              "If you spend over $100 tonight, you get a discount at checkout.",
-              "Members get a discount on every grocery run."
+              "Students get a discount if they show their ID.",
+              "We got a discount because the box was damaged."
             ],
-            "historicalEvolution": "Discount comes from Latin dis- plus computare, “to count off”; it entered English through French and Italian commerce in the 17th century as a deduction from an amount due."
+            "historicalEvolution": "\"Discount\" came into English in the 17th century from French and Italian, meaning a deduction from a price; \"get a discount\" is the ordinary modern collocation."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ ˈbɔt soʊ ˈmʌtʃ ˈdʒʌŋk ˈdʒʌst tə ˈɡɛt ə ˈdɪskaʊnt/",
-          "fastIpa": "/aɪ ˈbɔt soʊ ˈmʌtʃ ˈdʒʌŋk ˈdʒʌs tə ˈɡɛɾ ə ˈdɪskaʊnt/",
-          "carefulSpeakerGuide": "I BOUGHT so much JUNK / JUST to GET a disCOUNT",
+          "slowIpa": "/aɪ ˈbɔt ˈsoʊ ˈmʌtʃ ˈdʒʌŋk | ˈdʒʌst tu ˈɡɛt ə ˈdɪskaʊnt/",
+          "fastIpa": "/aɪ ˈbɑʔ soʊ ˈmʌtʃ ˈdʒʌŋk ˈdʒʌs tə ˈɡɛɾə ˈdɪskaʊnt/",
+          "carefulSpeakerGuide": "i BOUGHT so MUCH JUNK / just to GET a DIS-count",
           "fastSpeechFeatures": [
-            "“just to” compresses to /dʒʌs tə/ — the t of just drops before the weak to.",
-            "“get a” links with a flap: /ɡɛɾ ə/, the classic American t-flap between vowels."
+            "\"bought so\": the /t/ before /s/ is a glottal stop or unreleased; many Americans say the vowel as /ɑ/.",
+            "\"just to\": the /t/ of \"just\" merges with the /t/ of \"to\", and \"to\" weakens to /tə/.",
+            "\"get a\": the /t/ flaps before the vowel, giving \"geh-da\"."
           ],
-          "intonationAndChunking": "I BOUGHT so much JUNK ↘ / JUST to GET a disCOUNT ↘ — the confession lands on JUNK and disCOUNT.",
-          "keyDifference": "Careful delivery separates every word of “just to get a”; fluent delivery shrinks that whole purpose phrase into a quick /dʒʌs tə ɡɛɾ ə/ run-up to the stressed discount."
+          "intonationAndChunking": "i bought so MUCH JUNK ↘ / just to get a DIScount ↘ — two chunks; strong stress on \"much junk\", then a second fall on \"discount\".",
+          "keyDifference": "Carefully, the two /t/ sounds in \"just to\" and the /t/ in \"get a\" are clear; fluently, \"just to\" becomes \"jus-tuh\" and \"get a\" becomes \"geh-da\"."
         },
-        "naturalSpeechIpa": "/aɪ ˈbɔt soʊ ˈmʌtʃ ˈdʒʌŋk ˈdʒʌs tə ˈɡɛɾ ə ˈdɪskaʊnt/",
         "grammar": {
-          "structure": "Simple past statement: subject I + past verb bought + object noun phrase (so much junk) + purpose infinitive phrase (just to get a discount).",
+          "structure": "Main clause \"I bought so much junk\" + infinitive of purpose \"just to get a discount\".",
           "points": [
             {
-              "label": "Purpose infinitive",
-              "excerpt": "just to get a discount",
-              "explanation": "The to-infinitive gives the purpose of the buying, and “just” minimizes it — the discount was the only reason. English prefers this compact infinitive over a full “in order that I could get” clause in speech."
+              "label": "So much + uncountable noun",
+              "excerpt": "so much junk",
+              "explanation": "\"Junk\" is uncountable, so it takes \"much\", not \"many\"; \"so\" intensifies the amount with regret."
             },
             {
-              "label": "Quantity with a mass noun",
-              "excerpt": "so much junk",
-              "explanation": "“Junk” is uncountable here, so it takes “much,” not “many”; “so” upgrades the amount into an exasperated excess."
+              "label": "Infinitive of purpose",
+              "excerpt": "just to get a discount",
+              "explanation": "The to-infinitive gives the reason for buying; \"just\" signals that the reason was trivial. \"In order to\" would be too formal for this complaint."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a young woman kneeling in a living room surrounded by opened shipping boxes, holding up a cheap transparent plastic hanger with a disbelieving expression, parcels and packing material scattered around her, soft indoor daylight, medium shot, natural colors, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photo, a young woman sitting on the floor of a small apartment surrounded by a pile of opened delivery boxes and cheap plastic gadgets, holding one up with a regretful expression, soft afternoon window light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈbɑʔ soʊ ˈmʌtʃ ˈdʒʌŋk ˈdʒʌs tə ˈɡɛɾə ˈdɪskaʊnt/"
       }
     },
     {
       "id": "02",
       "text": "Why did I fall for their stupid marketing trap?",
       "speaker": "Betty",
-      "ipa": "/waɪ dɪɾ aɪ ˈfɔl fər ðɛr ˈstupɪd ˈmɑrkəɾɪŋ ˈtræp/",
+      "ipa": "/ˈwaɪ dɪ ˈdaɪ ˈfɔl fɚ ðɚ ˈstupɪd ˈmɑrkəɾɪŋ ˈtræp/",
       "image": "rednote/betty-ep25/02.webp",
       "sourcePanels": [
         2
       ],
       "focus": "fall for",
       "analysis": {
-        "translation": "我怎么就上了他们那个愚蠢营销陷阱的当呢？",
+        "translation": "我怎么就上了他们那破营销套路的当？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a natural rhetorical self-reproach. “Fall for” is the everyday American phrasal verb for being fooled into buying or believing, and the wh-question is addressed to herself, not really asking anyone.",
+          "status": "shared",
+          "explanation": "Yes — natural casual English; \"fall for\" is the idiomatic verb, though \"marketing ploy\" or \"marketing gimmick\" is the more established phrase than \"marketing trap\".",
           "evidence": [
-            "“fall for a trap” is a fixed collocation for being lured in.",
-            "“stupid” before a noun is the standard mild self-directed intensifier in casual American speech."
+            "\"fall for\" is the standard phrasal verb for being fooled by a trick.",
+            "\"marketing trap\" is understandable but less set than \"marketing ploy\" or \"marketing gimmick\", which an American would more likely say.",
+            "\"Why did I...?\" as a self-directed rhetorical question is a natural way to express regret."
           ]
         },
         "terms": [
           {
             "term": "fall for",
-            "chinese": "上……的当；被……骗到",
-            "ipa": "/fɔl fɔr/",
-            "originalMeaning": "To be fooled by a trick, claim, or sales tactic and act on it. The literal image is falling into something set for you; here she “fell for” the spend-more-to-save-more promotion.",
+            "chinese": "上当；中了……的圈套",
+            "ipa": "/ˈfɔl fɔr/",
+            "originalMeaning": "To be tricked into believing or accepting something; it also means to fall in love with someone. Here, she was fooled by the sale's pricing tricks.",
             "synonyms": [
-              "get taken in by",
-              "buy into (figurative)",
-              "be duped by"
+              "be taken in by",
+              "buy into",
+              "get suckered by"
             ],
             "antonyms": [
               "see through",
-              "resist"
+              "see right through"
             ],
             "examples": [
-              "I fell for the “buy two, get one free” deal and came home with six jars of pickles.",
-              "Don't fall for the countdown timer — the sale runs all week."
+              "I can't believe I fell for that fake email from the bank.",
+              "Don't fall for the free trial, they'll charge you after a week."
             ],
-            "historicalEvolution": "Fall for in the “be deceived” sense is American slang from the early 1900s, extending the physical fall into a trap; the romantic sense (fall for a person) developed alongside it."
+            "historicalEvolution": "\"Fall for\" in the sense of being deceived is American slang recorded from the early 20th century; the \"fall in love with\" sense appeared around the same time."
           },
           {
             "term": "marketing trap",
-            "chinese": "营销陷阱；促销套路",
-            "ipa": "/ˈmɑrkətɪŋ træp/",
-            "originalMeaning": "A promotion engineered to make shoppers spend more than they save — here, a threshold discount that required padding the cart with junk.",
+            "chinese": "营销陷阱；营销套路",
+            "ipa": "/ˈmɑrkəɾɪŋ ˌtræp/",
+            "originalMeaning": "A sales tactic designed to make shoppers spend more than they meant to; here, the spend-more-to-save deal. \"Marketing ploy\" and \"marketing gimmick\" are the more common set phrases.",
             "synonyms": [
-              "sales gimmick",
-              "promotional trap",
-              "bait"
+              "marketing ploy",
+              "marketing gimmick",
+              "sales tactic"
             ],
             "antonyms": [
-              "genuine bargain"
+              "genuine deal",
+              "honest offer"
             ],
             "examples": [
-              "The free-shipping threshold is a classic marketing trap.",
-              "She called the points program a marketing trap and deleted the app."
+              "Those buy-two-get-one-free offers are often just a marketing ploy.",
+              "The countdown timer on the website is a classic marketing gimmick."
             ],
-            "historicalEvolution": "Marketing as a business discipline word spread in the 20th century; pairing it with “trap” (an Old English hunting word) frames promotion as a snare set for the customer."
+            "historicalEvolution": "\"Marketing\" in its business sense dates from the late 19th century, and \"trap\" in the figurative sense of a trick is centuries old; the combination is a modern descriptive phrase."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/waɪ dɪd aɪ ˈfɔl fɔr ðɛr ˈstupɪd ˈmɑrkətɪŋ ˈtræp/",
-          "fastIpa": "/waɪ dɪɾ aɪ ˈfɔl fər ðɛr ˈstupɪd ˈmɑrkəɾɪŋ ˈtræp/",
-          "carefulSpeakerGuide": "WHY did I FALL for their STUpid MARketing TRAP",
+          "slowIpa": "/ˈwaɪ dɪd ˈaɪ ˈfɔl fɔr ðɛr ˈstupɪd ˈmɑrkətɪŋ ˈtræp/",
+          "fastIpa": "/ˈwaɪ dɪ ˈdaɪ ˈfɔl fɚ ðɚ ˈstupɪd ˈmɑrkəɾɪŋ ˈtræp/",
+          "carefulSpeakerGuide": "WHY did I FALL for their STU-pid / MAR-ket-ing TRAP?",
           "fastSpeechFeatures": [
-            "“did I” links as /dɪɾ aɪ/ with the American flap on did before the vowel.",
-            "“for their” weakens to /fər ðɛr/ in the fluent run.",
-            "“marketing” gets the medial flap: /ˈmɑrkəɾɪŋ/."
+            "\"did I\": the /d/ links onto \"I\", sounding like \"di-dye\".",
+            "\"for their\": both weaken, to /fɚ ðɚ/.",
+            "\"marketing\": the /t/ between vowels is a flap [ɾ], sounding like \"mar-ke-ding\".",
+            "\"stupid\": General American uses /u/ with no /j/, \"stoo-pid\"."
           ],
-          "intonationAndChunking": "WHY did I FALL for their STUpid MARketing TRAP ↗↘ — the question rises in disbelief, then drops on TRAP, the thing she blames.",
-          "keyDifference": "The careful version keeps “did I fall for their” fully articulated; the fluent version turns the middle of the sentence into a reduced stream so the blame words — stupid, trap — carry all the weight."
+          "intonationAndChunking": "WHY did i FALL for their STUpid / marketing TRAP ↘ — a wh-question with a falling end; stress on \"why\", \"fall\" and \"stupid\", with the final focus on \"trap\".",
+          "keyDifference": "Carefully, \"for their\" and \"did I\" are full words; fluently, they shrink to \"fer ther\" and \"di-dye\", and \"marketing\" is flapped."
         },
-        "naturalSpeechIpa": "/waɪ dɪɾ aɪ ˈfɔl fər ðɛr ˈstupɪd ˈmɑrkəɾɪŋ ˈtræp/",
         "grammar": {
-          "structure": "Rhetorical wh-question in the simple past: Why + did + subject I + base verb fall + prepositional complement (for their stupid marketing trap).",
+          "structure": "A rhetorical wh-question: \"Why\" + auxiliary \"did\" + subject \"I\" + phrasal verb \"fall for\" + noun phrase object \"their stupid marketing trap\".",
           "points": [
             {
-              "label": "Rhetorical question form",
+              "label": "Past simple question with do-support",
               "excerpt": "Why did I fall for",
-              "explanation": "Past-tense question inversion with did; the question is self-directed blame, expecting no answer. “Why did I…” is the standard American frame for regretting your own decision."
+              "explanation": "The past is carried by \"did\", so the main verb stays bare (\"fall\", not \"fell\"); asked of herself, it expresses regret rather than seeking an answer."
             },
             {
-              "label": "Phrasal verb with preposition",
+              "label": "Prepositional verb + object",
               "excerpt": "fall for their stupid marketing trap",
-              "explanation": "“Fall for” is inseparable: the object of the deception follows the particle for. You fall for a person, a story, or a deal — never “fall a trap for.”"
+              "explanation": "\"Fall for\" cannot be split: the object always follows \"for\". The object is a noun phrase with a possessive, an adjective and a noun + noun compound."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a frustrated young woman sitting on the floor in front of a pile of delivery boxes, one hand pressed to her forehead in regret, shopping parcels around her, warm indoor light, medium shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photo, a young woman sitting on her living room floor among stacks of delivery boxes, palm pressed to her forehead in regret, looking at a long receipt in her other hand, natural daylight from a side window; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/ˈwaɪ dɪ ˈdaɪ ˈfɔl fɚ ðɚ ˈstupɪd ˈmɑrkəɾɪŋ ˈtræp/"
       }
     },
     {
       "id": "03",
       "text": "Wait, I spent 500 to save 50.",
       "speaker": "Betty",
-      "ipa": "/weɪt aɪ ˈspɛn ˈfaɪv ˈhʌndrət tə ˈseɪv ˈfɪfti/",
+      "ipa": "/ˈweɪʔ aɪ ˈspɛnt ˈfaɪv ˈhʌndrəd tə ˈseɪv ˈfɪfti/",
       "image": "rednote/betty-ep25/03.webp",
       "sourcePanels": [
         3
       ],
       "focus": "spent 500 to save 50",
       "analysis": {
-        "translation": "等等，我花了500才省下50。",
+        "translation": "等等，我花了五百就为了省五十。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the math lands as a deadpan punchline in American English. Note the spoken amounts carry no currency word; the video's Chinese subtitle wrongly prints pounds （英镑）, while the phone screens on camera show dollar signs — in an American context these bare numbers would be heard as dollars.",
+          "status": "shared",
+          "explanation": "Yes — natural spoken English; \"Wait\" as a realization marker and \"spend X to save Y\" are both idiomatic.",
           "evidence": [
-            "Bare numbers after spend/save are normal in speech; the currency is supplied by context.",
-            "“spend X to save Y” is the standard ironic frame Americans use to mock threshold promotions."
+            "\"Wait\" at the start signals sudden realization, a very common spoken habit.",
+            "\"spent 500 to save 50\" uses the standard pattern for a bad trade-off.",
+            "Leaving out the currency is normal when it is obvious from context."
           ]
         },
         "terms": [
           {
-            "term": "spend … to save …",
-            "chinese": "花 X 只为省 Y（反讽句式）",
-            "ipa": "/spɛnd … tə seɪv …/",
-            "originalMeaning": "A contrast frame that exposes false economy: the amount spent dwarfs the amount saved. Here, 500 spent to save 50 — the “deal” cost ten times what it returned.",
+            "term": "wait",
+            "chinese": "等等",
+            "ipa": "/ˈweɪt/",
+            "originalMeaning": "A discourse marker used when you suddenly notice or realize something; here it introduces her unpleasant calculation. Literally, to stay until something happens.",
             "synonyms": [
-              "spend a fortune to save a few bucks",
-              "pay more to save less"
+              "hold on",
+              "hang on",
+              "wait a minute"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Wait, isn't today your birthday?",
+              "Wait, did I leave the stove on?"
+            ],
+            "historicalEvolution": "\"Wait\" comes from Old North French waitier (to watch); the interjection \"Wait!\" to mark a realization is a modern conversational use."
+          },
+          {
+            "term": "spend X to save Y",
+            "chinese": "花X省Y",
+            "ipa": "/ˈspɛnd tə ˈseɪv/",
+            "originalMeaning": "A pattern describing paying a large amount in order to save a smaller one, used to point out a bad deal; here she spent 500 to save 50.",
+            "synonyms": [
+              "penny wise and pound foolish",
+              "a false economy"
             ],
             "antonyms": [
-              "save by not buying"
+              "a real bargain",
+              "a good deal"
             ],
             "examples": [
-              "He drove across town and spent $20 on gas to save $3 on milk.",
-              "I spent 500 to save 50 — never doing that sale again."
+              "He spent forty bucks on gas to save ten on groceries.",
+              "Don't spend a whole afternoon to save two dollars."
             ],
-            "historicalEvolution": "Spend descends from Latin expendere, “to weigh out (money)”; save in the money sense grew from “keep safe” into “economize” in the 19th century, enabling this spend/save contrast."
+            "historicalEvolution": "An ordinary combination of \"spend\" and an infinitive of purpose; no specific origin."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/weɪt aɪ ˈspɛnt ˈfaɪv ˈhʌndrəd tə ˈseɪv ˈfɪfti/",
-          "fastIpa": "/weɪt aɪ ˈspɛn ˈfaɪv ˈhʌndrət tə ˈseɪv ˈfɪfti/",
-          "carefulSpeakerGuide": "WAIT / I SPENT FIVE HUNdred / to SAVE FIFty",
+          "slowIpa": "/ˈweɪt | aɪ ˈspɛnt ˈfaɪv ˈhʌndrəd tu ˈseɪv ˈfɪfti/",
+          "fastIpa": "/ˈweɪʔ aɪ ˈspɛnt ˈfaɪv ˈhʌndrəd tə ˈseɪv ˈfɪfti/",
+          "carefulSpeakerGuide": "WAIT / i SPENT FIVE HUN-dred / to SAVE FIF-ty",
           "fastSpeechFeatures": [
-            "“spent” before a consonant often loses its final t in fluent speech: /spɛn ˈfaɪv/.",
-            "The second t in “hundred” can weaken to /ˈhʌndrət/ in the fast run."
+            "\"Wait\": the final /t/ is a glottal stop before the pause.",
+            "\"to save\": \"to\" weakens to /tə/.",
+            "\"hundred\": usually /ˈhʌndrəd/, sometimes /ˈhʌnərd/ in very fast speech."
           ],
-          "intonationAndChunking": "WAIT ↗ / I SPENT 500 ↘ / to SAVE 50 ↘ — WAIT interrupts her own train of thought; the two numbers get equal, damning stress.",
-          "keyDifference": "Carefully, every digit word is fully formed; fluently, the function words vanish and the sentence becomes two numbers colliding — 500 against 50."
+          "intonationAndChunking": "WAIT ↗ / i spent FIVE hundred / to save FIFty ↘ — the contrast between \"five hundred\" and \"fifty\" carries the focus.",
+          "keyDifference": "Carefully, \"to\" is full and \"Wait\" ends in a released /t/; fluently, \"to\" is /tə/ and the contrasting numbers get the strongest stress."
         },
-        "naturalSpeechIpa": "/weɪt aɪ ˈspɛn ˈfaɪv ˈhʌndrət tə ˈseɪv ˈfɪfti/",
         "grammar": {
-          "structure": "Discourse marker (Wait) + simple past clause: subject I + spent + amount object (500) + purpose infinitive (to save 50).",
+          "structure": "Discourse marker \"Wait\" + main clause \"I spent 500\" + infinitive of purpose \"to save 50\".",
           "points": [
             {
-              "label": "Purpose infinitive of false economy",
-              "excerpt": "to save 50",
-              "explanation": "The infinitive states the intended purpose of the spending; the joke is the disproportion between the two bare amounts, so no currency word is needed."
+              "label": "Discourse marker",
+              "excerpt": "Wait",
+              "explanation": "Not a command here; it flags a sudden realization, like \"hold on\"."
             },
             {
-              "label": "Self-interruption marker",
-              "excerpt": "Wait",
-              "explanation": "Sentence-initial “Wait” halts the previous line of thought and announces a realization — a very American spoken pivot, short for “wait a minute.”"
+              "label": "Infinitive of purpose",
+              "excerpt": "to save 50",
+              "explanation": "The to-infinitive gives the goal of spending; placing the two amounts side by side highlights the absurd trade-off."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a young woman staring wide-eyed at a smartphone calculator in her hand, delivery boxes around her on the floor, an expression of dawning horror at her own arithmetic, indoor light, close medium shot, no readable text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photo, a young woman at a kitchen table with a pile of receipts and a phone calculator, stopping mid-calculation with a stunned look, delivery boxes stacked behind her, warm evening light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/ˈweɪʔ aɪ ˈspɛnt ˈfaɪv ˈhʌndrəd tə ˈseɪv ˈfɪfti/"
       }
     },
     {
       "id": "04",
       "text": "And the return shipping is 15.",
       "speaker": "Betty",
-      "ipa": "/ən ðə rɪˈtɜrn ˈʃɪpɪŋ ɪz ˈfɪfˈtin/",
+      "ipa": "/ən ðə rɪˈtɝn ˈʃɪpɪŋ ɪz ˌfɪfˈtin/",
       "image": "rednote/betty-ep25/04.webp",
       "sourcePanels": [
         4
       ],
       "focus": "return shipping",
       "analysis": {
-        "translation": "而且退货运费还要15。",
+        "translation": "而且退货运费还要十五。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — natural and clipped. “Return shipping” is the standard American retail term for the cost of sending an item back, and the sentence-initial “And” continues her list of grievances.",
+          "explanation": "Yes — natural American English; \"return shipping\" is the standard American retail term, where British English would more often say \"return postage\" or \"return delivery\".",
           "evidence": [
-            "American retailers say “return shipping” or “return shipping fee”; British usage leans to “postage.”",
-            "Starting a spoken sentence with “And” to stack another complaint is ordinary American conversational style."
+            "\"shipping\" for the cost of sending goods by mail is characteristically American.",
+            "\"return shipping\" is the exact term American online stores use.",
+            "Starting with \"And\" naturally adds one more complaint to a list."
           ]
         },
         "terms": [
           {
             "term": "return shipping",
             "chinese": "退货运费",
-            "ipa": "/rɪˈtɜrn ˈʃɪpɪŋ/",
-            "originalMeaning": "The fee charged to send a purchased item back to the seller. It stings here because the junk she regrets buying will cost another 15 just to send back.",
+            "ipa": "/rɪˈtɝn ˌʃɪpɪŋ/",
+            "originalMeaning": "The cost or process of sending a purchased item back to the seller; here, the fee that makes returning the items not worth it.",
             "synonyms": [
-              "return shipping fee",
               "return postage",
-              "cost to send it back"
+              "return shipping fee"
             ],
             "antonyms": [
               "free returns"
             ],
             "examples": [
-              "The shoes were cheap, but the return shipping cost more than the discount.",
-              "Check the return shipping before you order — some stores deduct it from your refund."
+              "The shoes were cheap, but return shipping costs twelve dollars.",
+              "They offer free return shipping on all orders."
             ],
-            "historicalEvolution": "Shipping in the “transport of goods” sense is American commercial usage from the 19th century, extended from ships to all freight; “return shipping” became everyday vocabulary with mail-order and then e-commerce returns."
+            "historicalEvolution": "\"Shipping\" for sending goods by any carrier, not only by ship, is an American extension from the 19th century; \"return shipping\" spread with mail-order and online shopping."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ænd ðə rɪˈtɜrn ˈʃɪpɪŋ ɪz ˈfɪfˈtin/",
-          "fastIpa": "/ən ðə rɪˈtɜrn ˈʃɪpɪŋ ɪz ˈfɪfˈtin/",
-          "carefulSpeakerGuide": "And the reTURN SHIPping is FIFteen",
+          "slowIpa": "/ˈænd ðə rɪˈtɝn ˈʃɪpɪŋ ɪz ˌfɪfˈtin/",
+          "fastIpa": "/ən ðə rɪˈtɝn ˈʃɪpɪŋ ɪz ˌfɪfˈtin/",
+          "carefulSpeakerGuide": "and the re-TURN SHIP-ping / is fif-TEEN",
           "fastSpeechFeatures": [
-            "Sentence-initial “And” reduces to a bare /ən/ in fluent speech.",
-            "The number keeps final stress FIF-teen so it cannot be confused with fifty."
+            "\"And the\": \"and\" reduces to /ən/, losing its /d/ before \"the\".",
+            "\"shipping is\": the /ŋ/ links into \"is\", and \"is\" is weak /ɪz/.",
+            "\"fifteen\": stress on the second syllable at the end of the sentence, \"fif-TEEN\"."
           ],
-          "intonationAndChunking": "And the reTURN SHIPping ↘ / is FIFTEEN ↘ — the fee itself is the final blow, so 15 takes the fall.",
-          "keyDifference": "Careful delivery gives “and the” full forms; fluent delivery reduces them to /ən ðə/ and lets the fee number carry the sentence."
+          "intonationAndChunking": "and the reTURN SHIPping / is fifTEEN ↘ — the new information is the price, so the fall lands on \"fifteen\".",
+          "keyDifference": "Carefully, \"and\" is full /ænd/; fluently, it becomes /ən/ and runs into \"the\", and only \"return\", \"shipping\" and \"fifteen\" keep strong stress."
         },
-        "naturalSpeechIpa": "/ən ðə rɪˈtɜrn ˈʃɪpɪŋ ɪz ˈfɪfˈtin/",
         "grammar": {
-          "structure": "Continuation fragment built as a full clause: And + subject (the return shipping) + copula is + amount complement (15).",
+          "structure": "Sentence-initial coordinator \"And\" + copular clause: subject \"the return shipping\" + \"is\" + complement \"15\".",
           "points": [
             {
-              "label": "Sentence-initial And",
+              "label": "Sentence-initial \"And\"",
               "excerpt": "And the return shipping",
-              "explanation": "In speech, initial “And” is a listing device — it adds the next item to her running complaint rather than joining two written clauses."
+              "explanation": "Starting with \"And\" links this complaint to the previous one, adding a further problem; this is normal in speech."
             },
             {
-              "label": "Bare amount complement",
-              "excerpt": "is 15",
-              "explanation": "The price predicate omits the currency and the word “dollars”; amounts after “is” in a shopping context are understood as money."
+              "label": "Noun + noun compound",
+              "excerpt": "return shipping",
+              "explanation": "\"Return\" classifies the kind of shipping; English uses the compound instead of \"the shipping for returns\"."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a young woman glaring at her phone in disbelief while reading a returns page, a sealed parcel beside her on the floor, indoor evening light, medium close shot, no readable text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photo, a young woman kneeling beside an open cardboard box, frowning at the return policy on her phone while holding a cheap gadget in her other hand, living room floor covered in packaging, daylight; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/ən ðə rɪˈtɝn ˈʃɪpɪŋ ɪz ˌfɪfˈtin/"
       }
     },
     {
       "id": "05",
       "text": "Forget it, I'm throwing them all away.",
       "speaker": "Betty",
-      "ipa": "/fərˈɡɛɾ ɪt aɪm ˈθroʊɪŋ əm ˈɔl əˈweɪ/",
+      "ipa": "/fɚˈɡɛɾɪʔ aɪm ˈθroʊɪn əm ˈɔl əˈweɪ/",
       "image": "rednote/betty-ep25/05.webp",
       "sourcePanels": [
         6
       ],
       "focus": "throwing them all away",
       "analysis": {
-        "translation": "算了，我把它们全都扔掉。",
+        "translation": "算了，我全扔了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — “Forget it” is the standard American verbal shrug that cancels the whole deliberation, and “throw them all away” is the plain way to say you are discarding everything.",
+          "status": "shared",
+          "explanation": "Yes — natural casual English; \"Forget it\" plus a present-progressive decision is exactly how a native speaker would announce this.",
           "evidence": [
-            "“Forget it” as a standalone opener means “drop the subject / I've decided,” not a memory instruction.",
-            "The pronoun “them” sits between the verb and the particle in “throw them all away” — the required order for phrasal verbs with pronoun objects."
+            "\"Forget it\" signals giving up on returning the items.",
+            "\"I'm throwing them all away\" uses the progressive for a decision being carried out now.",
+            "\"them all away\" puts the pronoun inside the phrasal verb, as English requires."
           ]
         },
         "terms": [
           {
-            "term": "forget it",
-            "chinese": "算了；拉倒",
-            "ipa": "/fərˈɡɛt ɪt/",
-            "originalMeaning": "A dismissal formula: stop deliberating, abandon the plan or the worry. Here it cancels any thought of returning or reselling the junk — straight to the trash.",
-            "synonyms": [
-              "never mind",
-              "drop it",
-              "forget about it"
-            ],
-            "antonyms": [
-              "keep at it",
-              "stick with it"
-            ],
-            "examples": [
-              "Forget it — the sale ends in an hour and the site keeps crashing anyway.",
-              "He tried to explain the coupon rules, then just said, “Forget it.”"
-            ],
-            "historicalEvolution": "Forget descends from Old English forgietan, “to lose hold of in the mind”; the dismissive imperative “forget it” crystallized in American speech in the early 20th century."
-          },
-          {
             "term": "throw away",
-            "chinese": "扔掉；丢弃",
-            "ipa": "/θroʊ əˈweɪ/",
-            "originalMeaning": "To discard something as useless. With “all,” it becomes total: every filler item she bought goes in the trash.",
+            "chinese": "扔掉",
+            "ipa": "/ˌθroʊ əˈweɪ/",
+            "originalMeaning": "To get rid of something by putting it in the trash; here she decides to discard everything rather than pay for returns.",
             "synonyms": [
               "throw out",
               "toss",
@@ -386,109 +411,129 @@
             ],
             "antonyms": [
               "keep",
-              "hold on to"
+              "hang on to",
+              "save"
             ],
             "examples": [
-              "The receipt faded, so she threw away the box and the packaging too.",
-              "I'm throwing them all away — none of it was worth keeping."
+              "Don't throw away the box until we know the TV works.",
+              "I threw out all the old takeout menus."
             ],
-            "historicalEvolution": "Throw is Old English þrawan, originally “to twist,” later “to hurl”; the phrasal verb with “away” for discarding household things is attested from the 19th century."
+            "historicalEvolution": "\"Throw away\" (discard) is recorded from the 16th century, combining \"throw\" with \"away\" meaning \"off, out of one's possession\"."
+          },
+          {
+            "term": "forget it",
+            "chinese": "算了",
+            "ipa": "/fɚˈɡɛt ɪt/",
+            "originalMeaning": "Used to drop a matter or give up on an idea; here she gives up on returning the items.",
+            "synonyms": [
+              "never mind",
+              "screw it",
+              "whatever"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Forget it, I'll take the bus instead.",
+              "You want to split the bill? Forget it, this one's on me."
+            ],
+            "historicalEvolution": "The dismissive \"forget it\" became common in 20th-century colloquial English; \"forget\" is from Old English forgietan."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/fərˈɡɛt ɪt aɪm ˈθroʊɪŋ ðɛm ˈɔl əˈweɪ/",
-          "fastIpa": "/fərˈɡɛɾ ɪt aɪm ˈθroʊɪŋ əm ˈɔl əˈweɪ/",
-          "carefulSpeakerGuide": "forGET it / I'm THROWing them ALL aWAY",
+          "slowIpa": "/fɚˈɡɛt ɪt | aɪm ˈθroʊɪŋ ðɛm ˈɔl əˈweɪ/",
+          "fastIpa": "/fɚˈɡɛɾɪʔ aɪm ˈθroʊɪn əm ˈɔl əˈweɪ/",
+          "carefulSpeakerGuide": "for-GET it / i'm THROW-ing them ALL a-WAY",
           "fastSpeechFeatures": [
-            "“forget it” links with a flap: /fərˈɡɛɾ ɪt/.",
-            "“them” reduces to /əm/ in the fluent run — the pronoun is given information."
+            "\"Forget it\": the /t/ flaps before \"it\", \"for-geh-dit\".",
+            "\"them\": weakens to /əm/, so \"throwing them\" sounds like \"throwin' 'em\".",
+            "\"all away\": the /l/ links onto \"away\", \"aw-la-way\"."
           ],
-          "intonationAndChunking": "forGET it ↘ / I'm THROWing them ALL aWAY ↘ — two falling contours: decision, then action.",
-          "keyDifference": "Careful delivery pronounces “them” in full; fluent delivery shrinks it to /əm/ so the throw-away action and ALL carry the resolve."
+          "intonationAndChunking": "forGET it ↘ / i'm throwing them ALL aWAY ↘ — two chunks; the decision's focus is on \"all\".",
+          "keyDifference": "Carefully, \"them\" is full /ðɛm/; fluently it becomes /əm/, the /t/ in \"forget it\" flaps, and \"all away\" links."
         },
-        "naturalSpeechIpa": "/fərˈɡɛɾ ɪt aɪm ˈθroʊɪŋ əm ˈɔl əˈweɪ/",
         "grammar": {
-          "structure": "Two coordinated moves: imperative dismissal (Forget it) + present progressive declaration (I'm throwing them all away) announcing an action already decided and starting now.",
+          "structure": "Formula \"Forget it\" + a second clause joined by a comma: \"I'm throwing them all away\".",
           "points": [
             {
-              "label": "Present progressive for a decided action",
+              "label": "Present progressive for a decision",
               "excerpt": "I'm throwing them all away",
-              "explanation": "The progressive here is not describing something visibly in progress; it announces a decision being enacted — a common American use (“I'm leaving,” “I'm throwing them out”)."
+              "explanation": "The progressive presents the decision as already under way and firm; \"I'll throw\" would sound like a decision made this second, and less settled."
             },
             {
-              "label": "Particle placement",
+              "label": "Pronoun object inside a phrasal verb",
               "excerpt": "throwing them all away",
-              "explanation": "With a pronoun object, the particle must follow: “throw them away,” never “throw away them.” “All” floats between pronoun and particle to totalize the set."
+              "explanation": "With a pronoun object, the pronoun must go between the verb and particle (\"throw them away\", never \"throw away them\"); \"all\" floats after \"them\"."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a young woman standing amid a sea of opened delivery boxes in a living room, sweeping an arm over them in a gesture of total surrender, about to throw the contents away, indoor daylight, wide medium shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photo, a determined young woman sweeping an armful of cheap gadgets and packaging into a big black trash bag in her living room, empty boxes around her feet, natural daylight; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/fɚˈɡɛɾɪʔ aɪm ˈθroʊɪn əm ˈɔl əˈweɪ/"
       }
     },
     {
       "id": "06",
       "text": "I'm done with shopping.",
       "speaker": "Betty",
-      "ipa": "/aɪm ˈdʌn wɪð ˈʃɑpɪŋ/",
+      "ipa": "/aɪm ˈdʌn wɪθ ˈʃɑpɪn/",
       "image": "rednote/betty-ep25/06.webp",
       "sourcePanels": [
         7
       ],
       "focus": "done with shopping",
       "analysis": {
-        "translation": "我再也不购物了，受够了。",
+        "translation": "我再也不购物了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — “I'm done with X” is the standard American declaration that you have quit something for good, stronger and more final than “I'll stop.” Delivered to the camera, it is a vow the audience knows she will break.",
+          "status": "shared",
+          "explanation": "Yes — natural casual English; \"I'm done with X\" is a very common American way to say you are quitting something for good.",
           "evidence": [
-            "“Be done with” marks a permanent, fed-up ending, not a pause.",
-            "The bare gerund “shopping” names the whole activity — no article, no object needed."
+            "\"done with\" here means \"finished with for good\", not \"finished for today\".",
+            "\"done with shopping\" differs from \"done shopping\", which would mean the current trip is over."
           ]
         },
         "terms": [
           {
             "term": "be done with",
-            "chinese": "受够了；与……一刀两断",
-            "ipa": "/bi dʌn wɪð/",
-            "originalMeaning": "To have finished with something permanently, out of frustration. Stronger than “stop”: it carries the emotion of someone burned once too often — here, by her own sale shopping.",
+            "chinese": "受够了；不再……",
+            "ipa": "/bi ˈdʌn wɪð/",
+            "originalMeaning": "To have finished with something, or to refuse to deal with it any longer; here she declares she is quitting shopping.",
             "synonyms": [
               "be through with",
-              "be finished with",
-              "have had it with"
+              "be over",
+              "give up"
             ],
             "antonyms": [
-              "keep at",
-              "stick with"
+              "be into",
+              "keep at"
             ],
             "examples": [
-              "After the third delayed flight, he said he was done with that airline.",
-              "I'm done with shopping — at least until the next big sale."
+              "I'm done with dating apps, they're exhausting.",
+              "Are you done with the scissors? I need them."
             ],
-            "historicalEvolution": "Done is the old past participle of do (Old English gedon); the construction “be done with” meaning “have finished and washed one's hands of” is attested in English from the 18th century and is now a staple of American exasperation."
+            "historicalEvolution": "\"Done with\" meaning \"finished with\" has been used since the 18th century; the emphatic \"I'm done with...\" for quitting is especially common in modern American speech."
           }
         ],
         "pronunciation": {
           "slowIpa": "/aɪm ˈdʌn wɪð ˈʃɑpɪŋ/",
-          "fastIpa": "/aɪm ˈdʌn wɪð ˈʃɑpɪŋ/",
-          "carefulSpeakerGuide": "I'm DONE with SHOPping",
+          "fastIpa": "/aɪm ˈdʌn wɪθ ˈʃɑpɪn/",
+          "carefulSpeakerGuide": "i'm DONE with SHOP-ping",
           "fastSpeechFeatures": [
-            "The contraction I'm stays tight; “with” keeps its voiced fricative /ð/ before the stressed shopping."
+            "\"with shopping\": the /ð/ often devoices to /θ/ before /ʃ/.",
+            "\"shopping\": the stressed vowel is /ɑ/ in General American, and the ending may relax to /ɪn/."
           ],
-          "intonationAndChunking": "I'm DONE ↘ with SHOPping ↘ — the vow falls twice: DONE states the verdict, SHOPping names the enemy.",
-          "keyDifference": "This sentence barely reduces even at full speed — short declarations of resolve keep their words intact; only the rhythm tightens."
+          "intonationAndChunking": "i'm DONE with SHOPping ↘ — stress on \"done\" and \"shopping\", with a firm final fall.",
+          "keyDifference": "Carefully, \"with\" keeps a voiced /ð/; fluently, it blends into \"shopping\" and the ending softens to \"shoppin'\"."
         },
-        "naturalSpeechIpa": "/aɪm ˈdʌn wɪð ˈʃɑpɪŋ/",
         "grammar": {
-          "structure": "Copular declaration: subject + contracted be (I'm) + adjective-like participle done + with-phrase (with shopping) marking what is being renounced.",
+          "structure": "A copular clause: subject \"I\" + \"'m\" + adjective \"done\" + prepositional phrase \"with shopping\".",
           "points": [
             {
-              "label": "Done with + gerund",
-              "excerpt": "done with shopping",
-              "explanation": "“With” introduces the renounced activity as a gerund. The pattern generalizes: done with dating, done with this job — always with the fed-up, final tone heard here."
+              "label": "Gerund as object of a preposition",
+              "excerpt": "with shopping",
+              "explanation": "After a preposition, a verb takes the -ing form; \"done with shopping\" means quitting the activity, while \"done shopping\" would mean the current trip has ended."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a young woman looking straight at the camera with a flat, exhausted expression of resolve, delivery boxes piled behind her in a living room, indoor light, medium close shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photo, a young woman standing in a tidy living room with arms crossed and a firm expression, a full trash bag by the door and her phone placed face down on the table, soft daylight; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/aɪm ˈdʌn wɪθ ˈʃɑpɪn/"
       }
     }
   ]

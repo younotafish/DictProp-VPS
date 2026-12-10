@@ -1,1194 +1,1238 @@
 {
- "id": "live-lep064",
- "source": "live",
- "title": "咖啡店点单三级进阶",
- "eyebrow": "Live English 身临其境学英语",
- "description": "同一杯热拿铁点三遍：Beginner 的单词碎片、Intermediate 的完整句加定制、Advanced 的一口气高定版。注意 140 degrees 是华氏度（≈60°C）——在美国点单千万别把 60 报出去。",
- "level": "B1–B2",
- "accent": "sky",
- "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
- "sentences": [
-  {
-   "id": "01",
-   "text": "Hi, what can I get for you?",
-   "speaker": "店员",
-   "ipa": "/haɪ wʌt kənaɪ ɡɛt fər jə/",
-   "image": "rednote/live-lep064/01.webp",
-   "sourcePanels": [
-    2
-   ],
-   "focus": "what can I get for you",
-   "analysis": {
-    "translation": "你好，你要点什么？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the barista's opener, and a useful contrast with the flight episode's 'Can I get you something to drink?': at a counter, the staff version is 'What can I get for you?' — the customer is expected to name the item. Same verb 'get', question flipped to the customer's choice.",
-     "evidence": [
-      "Counter staff ask 'What can I get for you?'; table/flight service offers 'Can I get you…?' — the setting picks the form.",
-      "The Intermediate section will upgrade this line to 'What can I get started for you?' — the episode is built on such paired variants."
-     ]
-    },
-    "terms": [
-     {
-      "term": "what can I get for you?",
-      "chinese": "您要点什么？",
-      "ipa": "/wʌt kən aɪ ɡɛt fər ju/",
-      "originalMeaning": "The counter opener across American cafés, delis and food trucks. 'Get' = fetch and prepare; the customer answers with the order itself.",
-      "synonyms": [
-       "what can I get started for you? (this episode's upgrade)",
-       "what would you like? (table service)"
+  "id": "live-lep064",
+  "source": "live",
+  "title": "咖啡店点单三级进阶",
+  "eyebrow": "Live English 身临其境学英语",
+  "description": "同一杯热拿铁点三遍：Beginner 的单词碎片、Intermediate 的完整句加定制、Advanced 的一口气高定版。注意 140 degrees 是华氏度（≈60°C）——在美国点单千万别把 60 报出去。",
+  "level": "B1–B2",
+  "accent": "sky",
+  "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
+  "sentences": [
+    {
+      "id": "01",
+      "text": "Hi, what can I get for you?",
+      "speaker": "店员",
+      "ipa": "/haɪ ˈwʌʔ kənaɪ ˈɡɛʔ fər jə/",
+      "image": "rednote/live-lep064/01.webp",
+      "sourcePanels": [
+        2
       ],
-      "antonyms": [],
-      "examples": [
-       "Hi, what can I get for you?",
-       "What can I get for you today?"
-      ],
-      "historicalEvolution": "Get from Old Norse geta, 'obtain' — the service sense 'fetch for a customer' is the counter's daily bread."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/haɪ wʌt kæn aɪ ɡɛt fɔr ju/",
-     "fastIpa": "/haɪ wʌt kənaɪ ɡɛt fər jə/",
-     "carefulSpeakerGuide": "HI, WHAT can I GET for you?",
-     "fastSpeechFeatures": [
-      "'can I' links to /kənaɪ/ and 'for you' reduces to /fər jə/.",
-      "A brisk, routine rise — the hundredth time he has said it today."
-     ],
-     "intonationAndChunking": "Hi ↗, / what can I get for you? ↗ — greeting and question in one routine sweep.",
-     "keyDifference": "Fluent delivery compresses the whole frame; only 'get' keeps weight — the verb of the transaction."
-    },
-    "grammar": {
-     "structure": "Wh-question: 'What' (object) + modal 'can' + subject 'I' + verb 'get' + benefactive phrase 'for you'.",
-     "points": [
-      {
-       "label": "Counter vs. table frames",
-       "excerpt": "what can I get for you",
-       "explanation": "The wh-form presumes the customer knows what they want and asks for the content; the yes–no form ('Can I get you…?') offers service where the customer is seated and being attended to."
+      "focus": "what can I get for you",
+      "analysis": {
+        "translation": "你好，要点什么？",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — the standard American counter greeting; British staff are more likely to say \"What can I get you?\" or \"What would you like?\"",
+          "evidence": [
+            "\"What can I get for you?\" is a stock American café and bar opener.",
+            "\"get\" here means fetch or prepare, the usual American service verb.",
+            "\"Hi\" is the casual default greeting at an American counter."
+          ]
+        },
+        "terms": [
+          {
+            "term": "what can I get for you?",
+            "chinese": "您要点什么？",
+            "ipa": "/ˈwʌt kən aɪ ˈɡɛt fər ju/",
+            "originalMeaning": "A server's standard question inviting a customer to order; here it opens the coffee order.",
+            "synonyms": [
+              "what can I get you?",
+              "what would you like?",
+              "what'll it be?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Welcome in! What can I get for you today?",
+              "The bartender leaned over and asked, \"What can I get for you?\""
+            ],
+            "historicalEvolution": "Built on \"get\" meaning \"fetch, provide\"; the server's formula is a modern American usage."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈhaɪ | ˈwʌt kæn aɪ ˈɡɛt fɔr ju/",
+          "fastIpa": "/haɪ ˈwʌʔ kənaɪ ˈɡɛʔ fər jə/",
+          "carefulSpeakerGuide": "HI, / what can I GET for you?",
+          "fastSpeechFeatures": [
+            "\"what can\": /t/ glottalized before /k/, [wʌʔ kən].",
+            "\"can I\": weak [kən] linked to \"I,\" [kənaɪ].",
+            "\"get for\": /t/ unreleased before /f/.",
+            "\"for you\": [fər jə]."
+          ],
+          "intonationAndChunking": "↗HI, / what can I ↘GET for you? Wh-question fall; focus on \"get.\"",
+          "keyDifference": "Careful speech releases each /t/; fluent speech glottalizes them and blurs \"can I\" into \"kenai.\""
+        },
+        "grammar": {
+          "structure": "Greeting \"Hi,\" + wh-question: object \"what\" + modal \"can\" + subject \"I\" + verb \"get\" + beneficiary phrase \"for you.\"",
+          "points": [
+            {
+              "label": "Modal can for an offer",
+              "excerpt": "what can I get for you",
+              "explanation": "\"Can I\" offers service; the question asks what the customer wants, not what the server is able to do."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot over a café counter: a friendly young barista in an apron smiles at an approaching customer, espresso machine and pastry case behind her; bright morning daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/haɪ ˈwʌʔ kənaɪ ˈɡɛʔ fər jə/"
       }
-     ]
     },
-    "naturalSpeechIpa": "/haɪ wʌt kənaɪ ɡɛt fər jə/",
-    "imagePrompt": "Photorealistic photo of a barista behind a seaside café counter greeting a customer and asking what he can get for her, bright natural light, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "02",
-   "text": "This one... hot latte... medium...",
-   "speaker": "顾客",
-   "ipa": "/ðɪs wʌn hɑt ˈlɑteɪ ˈmidiəm/",
-   "image": "rednote/live-lep064/02.webp",
-   "sourcePanels": [
-    4
-   ],
-   "focus": "hot latte",
-   "analysis": {
-    "translation": "这个……热拿铁……中杯……",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — as a demonstration of the Beginner level, deliberately fragmentary. She points and names three fragments (item, temperature, size) with pauses, and the barista successfully assembles the order — proof that fragments communicate. The episode's point is comparative: the Intermediate and Advanced versions of this same order show what fluency adds (grammar, customization, speed), not that the Beginner version fails.",
-     "evidence": [
-      "Fragment ordering works in American cafés — pointing plus keywords is understood everywhere.",
-      "The episode labels this style 'Beginner' as a stage, not an error: no [sic], no correction follows, the barista simply confirms."
-     ]
-    },
-    "terms": [
-     {
-      "term": "hot latte",
-      "chinese": "热拿铁",
-      "ipa": "/hɑt ˈlɑteɪ/",
-      "originalMeaning": "The drink name in its café form: temperature adjective + 'latte'. In the US a latte is espresso with steamed milk; ordering adjectives stack before it (hot/iced, medium/large).",
-      "synonyms": [
-       "iced latte (cold version)",
-       "café latte (full name, rare in speech)"
+    {
+      "id": "02",
+      "text": "This one... hot latte... medium...",
+      "speaker": "顾客",
+      "ipa": "/ˈðɪs wʌn | ˈhɑʔ ˈlɑɾeɪ | ˈmidiəm/",
+      "image": "rednote/live-lep064/02.webp",
+      "sourcePanels": [
+        4
       ],
-      "antonyms": [],
-      "examples": [
-       "This one... hot latte... medium...",
-       "One hot latte, please."
-      ],
-      "historicalEvolution": "Latte is Italian for 'milk' (Latin lac) — the American drink name is shorthand for caffè latte, 'coffee with milk'."
-     },
-     {
-      "term": "medium",
-      "chinese": "中杯",
-      "ipa": "/ˈmidiəm/",
-      "originalMeaning": "The size word. American chains often rename sizes (tall/grande/venti at Starbucks), but independent cafés — like this one — use small/medium/large, and 'medium' is understood everywhere.",
-      "synonyms": [
-       "large",
-       "small"
-      ],
-      "antonyms": [],
-      "examples": [
-       "A medium hot latte.",
-       "Medium is fine."
-      ],
-      "historicalEvolution": "Medium is Latin medius, 'middle' — the middle size keeps its literal meaning on the menu."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ðɪs wʌn hɑt ˈlɑteɪ ˈmidiəm/",
-     "fastIpa": "/ðɪs wʌn hɑt ˈlɑteɪ ˈmidiəm/",
-     "carefulSpeakerGuide": "This one... HOT LAT-te... ME-di-um...",
-     "fastSpeechFeatures": [
-      "Each fragment gets its own small fall and a pause — the sound of searching for words.",
-      "No linking between fragments; the gaps are the level marker."
-     ],
-     "intonationAndChunking": "This one ↘... / hot latte ↘... / medium ↘... — three separate landings, one order.",
-     "keyDifference": "Careful delivery is the only delivery here; the Advanced version's single flowing sentence is the contrast the episode teaches."
-    },
-    "grammar": {
-     "structure": "Elliptical noun phrases: demonstrative 'This one' + adjective-noun 'hot latte' + size adjective 'medium' — an order with all verbs and articles omitted.",
-     "points": [
-      {
-       "label": "Fragment assembly by the listener",
-       "excerpt": "hot latte... medium",
-       "explanation": "The barista's next line ('Medium hot latte.') shows the listener rebuilding a full noun phrase from fragments — everyday communication tolerates, and repairs, this level automatically."
+      "focus": "hot latte",
+      "analysis": {
+        "translation": "这个……热拿铁……中杯……",
+        "americanEnglish": {
+          "status": "not_american",
+          "explanation": "No — these are a beginner's word fragments; they get the order across, but a fluent customer would say \"Can I get a medium hot latte?\" or \"A medium hot latte, please.\"",
+          "evidence": [
+            "\"This one\" with pointing replaces a real request.",
+            "The fragments have no article or verb: fluent speech says \"a medium hot latte.\"",
+            "Size usually comes first in American orders: \"medium hot latte,\" not \"hot latte, medium.\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "hot latte",
+            "chinese": "热拿铁",
+            "ipa": "/ˈhɑt ˈlɑteɪ/",
+            "originalMeaning": "Espresso with steamed milk, served hot rather than iced; here the beginner names the drink.",
+            "synonyms": [
+              "caffè latte",
+              "latte"
+            ],
+            "antonyms": [
+              "iced latte"
+            ],
+            "examples": [
+              "It's freezing out — I'm getting a hot latte.",
+              "She switched from a hot latte to an iced one once summer hit."
+            ],
+            "historicalEvolution": "From Italian caffè latte, \"milk coffee\"; \"latte\" became common in American English in the 1980s–90s with the espresso-bar boom."
+          },
+          {
+            "term": "medium (cup size)",
+            "chinese": "中杯",
+            "ipa": "/ˈmidiəm/",
+            "originalMeaning": "The middle of three drink sizes; here the beginner gives the size.",
+            "synonyms": [
+              "regular",
+              "grande (at Starbucks)"
+            ],
+            "antonyms": [
+              "small",
+              "large"
+            ],
+            "examples": [
+              "I'll take a medium iced tea, no sugar.",
+              "Is a medium enough, or should I get a large?"
+            ],
+            "historicalEvolution": "From Latin medium, \"middle\"; the drink-size sense is a modern fast-food and café usage."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈðɪs ˈwʌn | ˈhɑt ˈlɑteɪ | ˈmidiəm/",
+          "fastIpa": "/ˈðɪs wʌn | ˈhɑʔ ˈlɑɾeɪ | ˈmidiəm/",
+          "carefulSpeakerGuide": "THIS one... / HOT LAT-te... / ME-di-um...",
+          "fastSpeechFeatures": [
+            "\"latte\": the /t/ is flapped in American speech, [ˈlɑɾeɪ].",
+            "\"hot latte\": /t/ of \"hot\" glottalized before /l/, [hɑʔ].",
+            "\"medium\": three syllables, [ˈmidiəm]."
+          ],
+          "intonationAndChunking": "↗THIS one... / hot ↗LATte... / ↗MEdium... Each fragment rises and trails off, signaling hesitation.",
+          "keyDifference": "Careful speech gives \"latte\" a hard /t/; American fluent speech flaps it, while the pauses stay because the speaker is searching for words."
+        },
+        "grammar": {
+          "structure": "Three verbless fragments: demonstrative phrase \"This one,\" noun phrase \"hot latte,\" adjective \"medium.\"",
+          "points": [
+            {
+              "label": "Sentence fragments",
+              "excerpt": "This one... hot latte... medium",
+              "explanation": "No verb or article; a full order would be \"Can I get a medium hot latte?\" with size before temperature."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot at a café counter: a nervous young customer points hesitantly at a menu area while a patient barista waits, coffee cups stacked nearby; warm natural daylight, menu board out of focus and unreadable. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈðɪs wʌn | ˈhɑʔ ˈlɑɾeɪ | ˈmidiəm/"
       }
-     ]
     },
-    "naturalSpeechIpa": "/ðɪs wʌn hɑt ˈlɑteɪ ˈmidiəm/",
-    "imagePrompt": "Photorealistic photo of a hesitant customer at a café counter pointing at the menu and ordering with single words — a hot latte, medium — bright seaside café light, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "03",
-   "text": "Anything else?",
-   "speaker": "店员",
-   "ipa": "/ˈɛniθɪŋ ɛls/",
-   "image": "rednote/live-lep064/03.webp",
-   "sourcePanels": [
-    7
-   ],
-   "focus": "Anything else",
-   "analysis": {
-    "translation": "还需要别的吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the universal counter follow-up, in its shortest living form. The full frame is 'Would you like anything else?' or 'Can I get you anything else?', but at real counters the fragment 'Anything else?' does the whole job. It appears twice in this episode (Beginner and Advanced sections) because it never changes: some formulas are level-proof.",
-     "evidence": [
-      "Fragment questions with 'anything else' are complete speech acts at counters — no verb needed.",
-      "The expected answers are equally short: 'No, thank you' (next line) or a new item."
-     ]
-    },
-    "terms": [
-     {
-      "term": "anything else",
-      "chinese": "其他东西；别的",
-      "ipa": "/ˈɛniˌθɪŋ ɛls/",
-      "originalMeaning": "The add-on checker: 'else' means 'in addition, other'. The family runs through service English: anything else, anyone else, anywhere else.",
-      "synonyms": [
-       "something else (in offers/statements)",
-       "that's all (the closing answer)"
+    {
+      "id": "03",
+      "text": "Anything else?",
+      "speaker": "店员",
+      "ipa": "/ˈɛniθɪŋˈɛls/",
+      "image": "rednote/live-lep064/03.webp",
+      "sourcePanels": [
+        7
       ],
-      "antonyms": [],
-      "examples": [
-       "Anything else?",
-       "No — is there anything else I need? (different speaker, different job)"
-      ],
-      "historicalEvolution": "Else descends from Old English elles, 'otherwise' — 'anything else' is 'anything other than this'."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈɛniˌθɪŋ ɛls/",
-     "fastIpa": "/ˈɛniθɪŋ ɛls/",
-     "carefulSpeakerGuide": "ANY-thing ELSE?",
-     "fastSpeechFeatures": [
-      "One rising sweep over two words.",
-      "Delivered at counter speed — a beat, not a sentence."
-     ],
-     "intonationAndChunking": "Anything else? ↗ — the perpetual counter rise.",
-     "keyDifference": "Already minimal; careful delivery would only slow the line behind her."
-    },
-    "grammar": {
-     "structure": "Elliptical question: 'Anything else?' for '(Would you like / Can I get you) anything else?'.",
-     "points": [
-      {
-       "label": "Institutional ellipsis",
-       "excerpt": "Anything else",
-       "explanation": "The frame is so predictable at counters that the whole verb phrase deletes; the fragment's meaning is supplied by the setting, not the grammar."
+      "focus": "Anything else",
+      "analysis": {
+        "translation": "还要别的吗？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — the standard short question at any counter in any English-speaking country.",
+          "evidence": [
+            "\"Anything else?\" is elliptical for \"Would you like anything else?\"",
+            "\"anything\" is the normal form in questions."
+          ]
+        },
+        "terms": [
+          {
+            "term": "anything else?",
+            "chinese": "还要别的吗？",
+            "ipa": "/ˈɛniˌθɪŋ ˈɛls/",
+            "originalMeaning": "A short question asking whether someone wants or needs more; here the barista checks whether the order is complete.",
+            "synonyms": [
+              "will that be all?",
+              "anything more?"
+            ],
+            "antonyms": [
+              "that's it"
+            ],
+            "examples": [
+              "Anything else for you today, or just the coffee?",
+              "I've packed the snacks — anything else we need?"
+            ],
+            "historicalEvolution": "\"Else\" from Old English elles, \"otherwise\"; the clipped service question is modern."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɛniˌθɪŋ ˈɛls/",
+          "fastIpa": "/ˈɛniθɪŋˈɛls/",
+          "carefulSpeakerGuide": "AN-y-thing ELSE?",
+          "fastSpeechFeatures": [
+            "\"anything else\": [ŋ] links directly into the vowel of \"else.\"",
+            "\"anything\": [θ] in the middle, not [s] or [t]."
+          ],
+          "intonationAndChunking": "Anything ↗ELSE? Yes/no rise; focus on \"else.\"",
+          "keyDifference": "Careful speech separates the words; fluent speech runs them into one smooth phrase."
+        },
+        "grammar": {
+          "structure": "Elliptical question: pronoun phrase \"Anything else\" standing for \"Would you like anything else?\"",
+          "points": [
+            {
+              "label": "Ellipsis",
+              "excerpt": "Anything else?",
+              "explanation": "The subject and verb are understood from the ordering context; rising pitch makes it a question."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a barista behind a café register, fingers paused over the touchscreen, eyebrows raised expectantly at a customer; bright morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɛniθɪŋˈɛls/"
       }
-     ]
     },
-    "naturalSpeechIpa": "/ˈɛniθɪŋ ɛls/",
-    "imagePrompt": "Photorealistic photo of a barista at a café counter asking a customer if she wants anything else, register between them, bright natural light, close medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "04",
-   "text": "OK, coming right up.",
-   "speaker": "店员",
-   "ipa": "/oʊˈkeɪ ˈkʌmɪŋ raɪt ʌp/",
-   "image": "rednote/live-lep064/04.webp",
-   "sourcePanels": [
-    10
-   ],
-   "focus": "coming right up",
-   "analysis": {
-    "translation": "好的，马上就来。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the order-acceptance formula of American counters. 'Coming right up' promises the item is on its way immediately; 'right' intensifies the speed (compare 'right below', 'right back'). It closes the Beginner transaction with the same warmth the fuller versions will keep.",
-     "evidence": [
-      "'Coming right up' is the fixed café/diner promise — used for drinks and food alike.",
-      "The formula's subject ('Your latte is…') is dropped; the item is understood."
-     ]
-    },
-    "terms": [
-     {
-      "term": "coming right up",
-      "chinese": "马上就来",
-      "ipa": "/ˈkʌmɪŋ raɪt ʌp/",
-      "originalMeaning": "The imminence formula: the order will arrive in moments. 'Right' = immediately, exactly — the same intensifier as 'right back' and 'right away', its closest synonym.",
-      "synonyms": [
-       "right away",
-       "coming right out (kitchen variant)"
+    {
+      "id": "04",
+      "text": "OK, coming right up.",
+      "speaker": "店员",
+      "ipa": "/oʊˈkeɪ ˈkʌmɪn raɪˈɾʌp/",
+      "image": "rednote/live-lep064/04.webp",
+      "sourcePanels": [
+        10
       ],
-      "antonyms": [
-       "it'll be a while (the honest delay)"
-      ],
-      "examples": [
-       "OK, coming right up.",
-       "One medium latte — coming right up."
-      ],
-      "historicalEvolution": "Up in this phrase is the old completive particle — the order 'comes up' to the counter from the kitchen, a diner-age image fossilized in the formula."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/oʊˈkeɪ ˈkʌmɪŋ raɪt ʌp/",
-     "fastIpa": "/oʊˈkeɪ ˈkʌmɪŋ raɪt ʌp/",
-     "carefulSpeakerGuide": "O-KAY, COM-ing RIGHT UP",
-     "fastSpeechFeatures": [
-      "A cheerful fall on 'up' — the promise lands.",
-      "No reduction; counter formulas are enunciated for the room."
-     ],
-     "intonationAndChunking": "OK ↘, / coming right up ↘ — acceptance and promise in two beats.",
-     "keyDifference": "Careful and fluent forms coincide; the formula's brightness is its function."
-    },
-    "grammar": {
-     "structure": "Elliptical declarative: '(It's) coming right up' — present continuous of imminence with adverb 'right' + particle 'up'.",
-     "points": [
-      {
-       "label": "Continuous for imminent arrival",
-       "excerpt": "coming right up",
-       "explanation": "The present continuous presents the drink as already in motion toward her — the same arranged-future use as 'they're starting' at the airport."
+      "focus": "coming right up",
+      "analysis": {
+        "translation": "好的，马上就来。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural, upbeat server phrase used in American and British English alike.",
+          "evidence": [
+            "\"coming right up\" is a fixed promise that the order will be ready soon.",
+            "\"OK\" is a normal casual acknowledgment."
+          ]
+        },
+        "terms": [
+          {
+            "term": "coming right up",
+            "chinese": "马上就好",
+            "ipa": "/ˈkʌmɪŋ ˈraɪt ˈʌp/",
+            "originalMeaning": "\"It will be ready or arrive very soon\"; used by servers after an order; here it confirms the latte is on its way.",
+            "synonyms": [
+              "be right out",
+              "on its way",
+              "won't be a minute"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Two cheeseburgers and a shake, coming right up.",
+              "\"Can I get some water?\" \"Coming right up!\""
+            ],
+            "historicalEvolution": "Of uncertain origin; it may come from orders being sent up from a kitchen; recorded in twentieth-century American diner talk."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˌoʊˈkeɪ | ˈkʌmɪŋ ˈraɪt ˈʌp/",
+          "fastIpa": "/oʊˈkeɪ ˈkʌmɪn raɪˈɾʌp/",
+          "carefulSpeakerGuide": "o-KAY, / COM-ing RIGHT UP.",
+          "fastSpeechFeatures": [
+            "\"right up\": /t/ flaps between vowels, [raɪˈɾʌp].",
+            "\"coming\": [ˈkʌmɪn] in casual service talk."
+          ],
+          "intonationAndChunking": "o↗KAY, / coming right ↘UP. Cheerful fall on \"up.\"",
+          "keyDifference": "Careful speech says \"right up\" with a clear /t/; fluent speech flaps it into \"rai-dup.\""
+        },
+        "grammar": {
+          "structure": "Acknowledgment \"OK,\" + elliptical progressive clause \"coming right up\" (\"It's coming right up\").",
+          "points": [
+            {
+              "label": "Present progressive for the near future",
+              "excerpt": "coming right up",
+              "explanation": "The progressive presents something about to happen; the subject \"It's\" is dropped in this fixed phrase."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a smiling barista turning toward a gleaming espresso machine with a cup in hand, customer waiting at the counter in soft focus; warm café morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊˈkeɪ ˈkʌmɪn raɪˈɾʌp/"
       }
-     ]
     },
-    "naturalSpeechIpa": "/oʊˈkeɪ ˈkʌmɪŋ raɪt ʌp/",
-    "imagePrompt": "Photorealistic photo of a barista smiling as he confirms an order and promises it will be coming right up, café counter, bright natural light, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "05",
-   "text": "Hey, what can I get started for you?",
-   "speaker": "店员",
-   "ipa": "/heɪ wʌt kənaɪ ɡɛt ˈstɑrdəd fər jə/",
-   "image": "rednote/live-lep064/05.webp",
-   "sourcePanels": [
-    12
-   ],
-   "focus": "get started for you",
-   "analysis": {
-    "translation": "嘿，你想先点点什么？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the Intermediate upgrade of the opener, and a genuinely American barista formula: 'What can I get started for you?' The added 'started' signals the drink will be made to order and take a moment, and it opens the door to multi-item orders ('get started' on the first while you think). Casual 'Hey' replaces 'Hi' at the same register drop.",
-     "evidence": [
-      "'get started for you' is characteristic US coffee-shop speech — learners rarely produce it, natives say it daily.",
-      "The formula implies a queue-aware service: your drink enters production now."
-     ]
-    },
-    "terms": [
-     {
-      "term": "get started for you",
-      "chinese": "先给您做上（开始制作）",
-      "ipa": "/ɡɛt ˈstɑrtəd fər ju/",
-      "originalMeaning": "'Get + object + started': the barista starts the drink's production. The customer's order is the object: 'What can I get started for you?' = 'Which drink shall I begin making?'.",
-      "synonyms": [
-       "start for you",
-       "get going for you (rarer)"
+    {
+      "id": "05",
+      "text": "Hey, what can I get started for you?",
+      "speaker": "店员",
+      "ipa": "/heɪ ˈwʌʔ kənaɪ ɡɛt ˈstɑrɾɪd fər jə/",
+      "image": "rednote/live-lep064/05.webp",
+      "sourcePanels": [
+        12
       ],
-      "antonyms": [],
-      "examples": [
-       "Hey, what can I get started for you?",
-       "Can I get a latte started for you?"
-      ],
-      "historicalEvolution": "Start descends from Old English styrtan, 'to leap up' — beginning as a leap into motion; the café formula keeps the production sense."
-     },
-     {
-      "term": "hey",
-      "chinese": "嘿（随意问候）",
-      "ipa": "/heɪ/",
-      "originalMeaning": "The casual American greeter between staff and customers of similar age/vibe. Register is set by the shop: seaside café 'Hey', steakhouse 'Good evening'.",
-      "synonyms": [
-       "hi (neutral)",
-       "hello (formal-neutral)"
-      ],
-      "antonyms": [],
-      "examples": [
-       "Hey, what can I get started for you?",
-       "Hey there — for here or to go?"
-      ],
-      "historicalEvolution": "Hey is a medieval exclamation of attention (Old French hay) that softened into a greeting in American use."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/heɪ wʌt kæn aɪ ɡɛt ˈstɑrtɪd fɔr ju/",
-     "fastIpa": "/heɪ wʌt kənaɪ ɡɛt ˈstɑrdəd fər jə/",
-     "carefulSpeakerGuide": "HEY, WHAT can I get START-ed for you?",
-     "fastSpeechFeatures": [
-      "'started' flaps its /t/ to /d/: /ˈstɑrdəd/ — a signature American sound.",
-      "'for you' reduces to /fər jə/ at the tail."
-     ],
-     "intonationAndChunking": "Hey ↗, / what can I get started for you? ↗ — friendly, unhurried.",
-     "keyDifference": "Fluent delivery flaps 'started' and compresses the frame; the production verb is the line's new content versus the Beginner opener."
-    },
-    "grammar": {
-     "structure": "Wh-question: 'What' + modal 'can' + subject 'I' + verb phrase 'get started' (causative get + past-participle complement, object understood) + 'for you'.",
-     "points": [
-      {
-       "label": "Causative 'get + participle'",
-       "excerpt": "get started for you",
-       "explanation": "'Get something started' sets a process in motion: the missing object is her drink, supplied by her answer. The pattern recurs: 'get it started', 'get the car started'."
+      "focus": "get started for you",
+      "analysis": {
+        "translation": "嘿，给您做点什么？",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — a characteristically American coffee-chain greeting; \"get started for you\" means the barista is ready to start making the drink.",
+          "evidence": [
+            "\"What can I get started for you?\" is common at American coffee chains.",
+            "\"get + object + started\" frames the order as something to begin preparing.",
+            "\"Hey\" as a greeting to a customer is typical of casual American service."
+          ]
+        },
+        "terms": [
+          {
+            "term": "get (something) started for someone",
+            "chinese": "开始给某人做……",
+            "ipa": "/ˈɡɛt … ˈstɑrtɪd fər/",
+            "originalMeaning": "To begin preparing something for someone; in café talk, to start making a drink order; here it invites the customer to order.",
+            "synonyms": [
+              "make",
+              "start on",
+              "put in"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can I get you started with some drinks while you look at the menu?",
+              "Let me get that started for you — it'll be about five minutes."
+            ],
+            "historicalEvolution": "From causative \"get\" + past participle; the service phrasing became widespread at American restaurants and coffee chains in recent decades."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈheɪ | ˈwʌt kæn aɪ ˈɡɛt ˈstɑrtɪd fɔr ju/",
+          "fastIpa": "/heɪ ˈwʌʔ kənaɪ ɡɛt ˈstɑrɾɪd fər jə/",
+          "carefulSpeakerGuide": "HEY, / what can I get STAR-ted for you?",
+          "fastSpeechFeatures": [
+            "\"started\": /t/ after /r/ flaps, [ˈstɑrɾɪd].",
+            "\"what can\": /t/ glottalized, [wʌʔ kən].",
+            "\"get started\": /t/ of \"get\" unreleased before /s/."
+          ],
+          "intonationAndChunking": "↗HEY, / what can I get ↘STARTed for you? Focus on \"started.\"",
+          "keyDifference": "Careful speech releases every /t/; fluent speech flaps \"started\" and glottalizes \"what\" and \"get.\""
+        },
+        "grammar": {
+          "structure": "Greeting \"Hey,\" + wh-question: object \"what\" + modal \"can\" + subject \"I\" + causative \"get\" + participle \"started\" + \"for you.\"",
+          "points": [
+            {
+              "label": "Causative get + past participle",
+              "excerpt": "get started",
+              "explanation": "\"Get something started\" means cause it to begin; \"what\" is the object being started."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a cheerful barista with an empty cup and marker in hand, leaning slightly toward a customer at a busy American coffee shop counter; bright natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/heɪ ˈwʌʔ kənaɪ ɡɛt ˈstɑrɾɪd fər jə/"
       }
-     ]
     },
-    "naturalSpeechIpa": "/heɪ wʌt kənaɪ ɡɛt ˈstɑrdəd fər jə/",
-    "imagePrompt": "Photorealistic photo of a barista greeting a returning customer with a casual 'hey' and asking what he can get started for her, bright café light, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "06",
-   "text": "Can I get a medium hot latte, skim milk, no foam, please.",
-   "speaker": "顾客",
-   "ipa": "/kənaɪ ɡɛdə ˈmidiəm hɑt ˈlɑteɪ skɪm mɪlk noʊ foʊm pliz/",
-   "image": "rednote/live-lep064/06.webp",
-   "sourcePanels": [
-    13,
-    14
-   ],
-   "focus": "skim milk, no foam",
-   "analysis": {
-    "translation": "请给我一杯中杯热拿铁，脱脂牛奶，不要奶泡。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the Intermediate order: one grammatical sentence carrying three customizations. 'Can I get…' frames it, and the specs follow as a comma list — size/temperature/drink, then milk, then the negative spec 'no foam'. This list-after-the-noun technique is how all café customization works in English; the Advanced version will compress the same job into a different syntax.",
-     "evidence": [
-      "Customizations list after the drink name with commas; the barista confirms by reading the list back.",
-      "'no foam' is a standard negative spec — cafés hear no foam / no whip / no room daily."
-     ]
+    {
+      "id": "06",
+      "text": "Can I get a medium hot latte, skim milk, no foam, please.",
+      "speaker": "顾客",
+      "ipa": "/kənaɪ ˈɡɛɾə ˈmidiəm ˈhɑʔ ˈlɑɾeɪ ˈskɪm ˈmɪlk ˈnoʊ ˈfoʊm ˈpliz/",
+      "image": "rednote/live-lep064/06.webp",
+      "sourcePanels": [
+        13,
+        14
+      ],
+      "focus": "skim milk, no foam",
+      "analysis": {
+        "translation": "我要一杯中杯热拿铁，脱脂奶，不要奶泡，谢谢。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — a fluent American coffee order: \"Can I get\" is the standard American ordering frame, and \"skim milk\" is the American term (British English says \"skimmed milk\").",
+          "evidence": [
+            "\"Can I get a…\" is how Americans typically order; British speakers favor \"Could I have.\"",
+            "\"skim milk\" is American; \"skimmed\" is British.",
+            "Customizations follow as short tags: \"skim milk, no foam.\"",
+            "Size precedes temperature and drink: \"medium hot latte.\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "can I get…?",
+            "chinese": "我要……（点单）",
+            "ipa": "/kən aɪ ˈɡɛt/",
+            "originalMeaning": "The everyday American way to order food or drink; here it introduces the latte order.",
+            "synonyms": [
+              "could I have",
+              "I'll have",
+              "I'd like"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can I get a turkey sandwich on wheat?",
+              "Can I get the check when you have a second?"
+            ],
+            "historicalEvolution": "\"Get\" meaning \"obtain\" is from Old Norse geta; its use for ordering spread in American English in the late twentieth century."
+          },
+          {
+            "term": "skim milk",
+            "chinese": "脱脂牛奶",
+            "ipa": "/ˈskɪm ˈmɪlk/",
+            "originalMeaning": "Milk with the cream removed, nearly fat-free; here a drink customization.",
+            "synonyms": [
+              "nonfat milk",
+              "fat-free milk"
+            ],
+            "antonyms": [
+              "whole milk"
+            ],
+            "examples": [
+              "I switched to skim milk in my cereal.",
+              "Do you have skim, or just whole and oat?"
+            ],
+            "historicalEvolution": "From \"skim,\" to remove the cream from the top of milk; \"skim milk\" is American, \"skimmed milk\" British."
+          },
+          {
+            "term": "no foam",
+            "chinese": "不要奶泡",
+            "ipa": "/ˈnoʊ ˈfoʊm/",
+            "originalMeaning": "A request to leave off the layer of frothed milk on top of a drink; here a latte customization.",
+            "synonyms": [
+              "no froth",
+              "hold the foam"
+            ],
+            "antonyms": [
+              "extra foam"
+            ],
+            "examples": [
+              "A small cappuccino, but light on the foam, please.",
+              "She always orders her latte with no foam."
+            ],
+            "historicalEvolution": "\"Foam\" is Old English fām; \"no + noun\" customizations are standard café shorthand."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/kæn aɪ ˈɡɛt ə ˈmidiəm ˈhɑt ˈlɑteɪ | ˈskɪm ˈmɪlk | ˈnoʊ ˈfoʊm | ˈpliz/",
+          "fastIpa": "/kənaɪ ˈɡɛɾə ˈmidiəm ˈhɑʔ ˈlɑɾeɪ ˈskɪm ˈmɪlk ˈnoʊ ˈfoʊm ˈpliz/",
+          "carefulSpeakerGuide": "can I GET a ME-di-um HOT LAT-te, / SKIM MILK, / NO FOAM, / PLEASE.",
+          "fastSpeechFeatures": [
+            "\"get a\": /t/ flaps before the vowel, [ˈɡɛɾə].",
+            "\"latte\": flapped /t/, [ˈlɑɾeɪ].",
+            "\"hot latte\": /t/ of \"hot\" glottalized, [hɑʔ].",
+            "\"can I\": [kənaɪ]."
+          ],
+          "intonationAndChunking": "Can I get a medium hot ↗LATte, / skim ↗MILK, / no ↗FOAM, / ↘PLEASE. List rises on each item, final fall on \"please\"; focus on the drink and each customization.",
+          "keyDifference": "Careful speech pauses between items and pronounces \"get a\" with a clear /t/; fluent speech flaps it and rattles off the customizations as one rhythmic list."
+        },
+        "grammar": {
+          "structure": "Request question \"Can I get a medium hot latte\" + two verbless modifier tags \"skim milk,\" \"no foam\" + \"please.\"",
+          "points": [
+            {
+              "label": "Modal request",
+              "excerpt": "Can I get",
+              "explanation": "An inverted \"can\" question works as a polite order; ending with a period shows it is a request, not a real question."
+            },
+            {
+              "label": "Order of noun modifiers",
+              "excerpt": "a medium hot latte",
+              "explanation": "Size comes before temperature, then the drink, matching how cafés build orders."
+            },
+            {
+              "label": "Verbless tags",
+              "excerpt": "skim milk, no foam",
+              "explanation": "Short phrases add customizations without repeating \"with\" or \"I want.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a confident young customer ordering at a café counter, counting off customizations on her fingers while a barista nods and taps the register; bright morning daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kənaɪ ˈɡɛɾə ˈmidiəm ˈhɑʔ ˈlɑɾeɪ ˈskɪm ˈmɪlk ˈnoʊ ˈfoʊm ˈpliz/"
+      }
     },
-    "terms": [
-     {
-      "term": "skim milk",
-      "chinese": "脱脂牛奶",
-      "ipa": "/skɪm mɪlk/",
-      "originalMeaning": "Milk with the fat skimmed off — the low-fat default in US cafés. The milk ladder: skim < 2% < whole; alternatives: oat, almond, soy.",
-      "synonyms": [
-       "nonfat milk (same thing, menu wording)",
-       "oat milk (plant alternative)"
+    {
+      "id": "07",
+      "text": "Got it. Want it extra hot?",
+      "speaker": "店员",
+      "ipa": "/ˈɡɑɾɪt ˈwɑnɪɾ ˈɛkstrə ˈhɑt/",
+      "image": "rednote/live-lep064/07.webp",
+      "sourcePanels": [
+        16
       ],
-      "antonyms": [
-       "whole milk",
-       "half-and-half (richer)"
-      ],
-      "examples": [
-       "Can I get a medium hot latte, skim milk, no foam?",
-       "Skim milk, please — I'm watching calories."
-      ],
-      "historicalEvolution": "Skim comes from Old French escumer, 'to remove foam/scum' — skimming the cream off the top, the same foam word as the next term by coincidence of kitchens."
-     },
-     {
-      "term": "no foam",
-      "chinese": "不要奶泡",
-      "ipa": "/noʊ foʊm/",
-      "originalMeaning": "The spec for a latte without the frothed-milk cap — a 'no-foam latte' is mostly steamed milk. Negative specs are stated bare: no foam, no whip, no sugar.",
-      "synonyms": [
-       "extra foam (opposite spec)",
-       "light foam"
-      ],
-      "antonyms": [],
-      "examples": [
-       "No foam, please.",
-       "A latte with no foam is basically a misto."
-      ],
-      "historicalEvolution": "Foam descends from Old English fām, 'froth' — one of the oldest kitchen words in the language."
-     },
-     {
-      "term": "can I get a…?",
-      "chinese": "我要一杯……（点单句式）",
-      "ipa": "/kən aɪ ɡɛt ə/",
-      "originalMeaning": "The customer-side order frame — the mirror of the staff's 'Can I get you…?'. It has become the default American way to order anything at a counter.",
-      "synonyms": [
-       "I'll have a…",
-       "let me do a… (this episode's Advanced frame)"
-      ],
-      "antonyms": [],
-      "examples": [
-       "Can I get a medium hot latte?",
-       "Can I get that to go?"
-      ],
-      "historicalEvolution": "Get (Old Norse geta) in its obtaining sense — the customer 'gets' the drink by asking; politeness rides on the question form."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/kæn aɪ ɡɛt ə ˈmidiəm hɑt ˈlɑteɪ skɪm mɪlk noʊ foʊm pliz/",
-     "fastIpa": "/kənaɪ ɡɛdə ˈmidiəm hɑt ˈlɑteɪ skɪm mɪlk noʊ foʊm pliz/",
-     "carefulSpeakerGuide": "Can I GET a ME-di-um HOT LAT-te, SKIM MILK, NO FOAM, please",
-     "fastSpeechFeatures": [
-      "'Can I get a' fuses toward /kənaɪ ɡɛdə/; each spec then gets its own clear beat.",
-      "List intonation: small rises on 'latte' and 'milk', fall on 'please'."
-     ],
-     "intonationAndChunking": "Can I get a medium hot latte ↗, / skim milk ↗, / no foam ↘, / please ↘ — the order read as a checklist.",
-     "keyDifference": "Fluent delivery compresses the frame but articulates every spec — a misheard spec is a wrong drink."
+      "focus": "extra hot",
+      "analysis": {
+        "translation": "好的。要做得特别烫一点吗？",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural casual American barista talk; \"extra hot\" is standard US café jargon for a drink steamed hotter than usual.",
+          "evidence": [
+            "\"Got it\" is a quick American acknowledgment.",
+            "\"Want it…?\" drops \"Do you,\" typical of casual American questions.",
+            "\"extra hot\" is a standard customization at American coffee shops."
+          ]
+        },
+        "terms": [
+          {
+            "term": "got it",
+            "chinese": "明白了；好的",
+            "ipa": "/ˈɡɑt ɪt/",
+            "originalMeaning": "\"I understand\" or \"noted\"; here the barista confirms the order.",
+            "synonyms": [
+              "okay",
+              "understood",
+              "sure thing"
+            ],
+            "antonyms": [
+              "sorry, what was that?"
+            ],
+            "examples": [
+              "\"Meet at the north entrance.\" \"Got it.\"",
+              "Got it — I'll send the file by five."
+            ],
+            "historicalEvolution": "From \"I've got it\" in the sense \"I understand\"; the clipped form is common in twentieth-century American speech."
+          },
+          {
+            "term": "extra hot",
+            "chinese": "加热烫一点",
+            "ipa": "/ˈɛkstrə ˈhɑt/",
+            "originalMeaning": "Café term for a drink with milk steamed hotter than standard; here the barista offers that option.",
+            "synonyms": [
+              "steamed hotter",
+              "very hot"
+            ],
+            "antonyms": [
+              "kid's temp",
+              "warm"
+            ],
+            "examples": [
+              "I drink slowly, so I always order my latte extra hot.",
+              "Make it extra hot — I have a long walk to the office."
+            ],
+            "historicalEvolution": "\"Extra\" is a shortening of \"extraordinary\"; its use as an intensifier in orders is twentieth-century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɡɑt ɪt | ˈwɑnt ɪt ˈɛkstrə ˈhɑt/",
+          "fastIpa": "/ˈɡɑɾɪt ˈwɑnɪɾ ˈɛkstrə ˈhɑt/",
+          "carefulSpeakerGuide": "GOT it. / WANT it EX-tra HOT?",
+          "fastSpeechFeatures": [
+            "\"Got it\": flapped /t/, [ˈɡɑɾɪt].",
+            "\"Want it\": /t/ after /n/ drops, [ˈwɑnɪt].",
+            "\"it extra\": the /t/ of \"it\" flaps into \"extra,\" [ɪɾ ˈɛkstrə]."
+          ],
+          "intonationAndChunking": "↘GOT it. / Want it extra ↗HOT? Fall then yes/no rise; focus on \"hot.\"",
+          "keyDifference": "Careful speech releases each /t/; fluent speech flaps \"got it\" and reduces \"want it\" to \"wannit.\""
+        },
+        "grammar": {
+          "structure": "Clipped acknowledgment \"Got it.\" + yes/no question with omitted auxiliary and subject: \"(Do you) want it extra hot?\"",
+          "points": [
+            {
+              "label": "Ellipsis of the subject",
+              "excerpt": "Got it",
+              "explanation": "\"I've\" is dropped, leaving the fixed acknowledgment."
+            },
+            {
+              "label": "Object + adjective complement",
+              "excerpt": "Want it extra hot",
+              "explanation": "\"It\" is the drink and \"extra hot\" describes the state wanted; \"Do you\" is dropped in casual speech."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a barista steaming milk in a stainless pitcher, glancing up at the customer with a questioning look, steam rising; warm café lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡɑɾɪt ˈwɑnɪɾ ˈɛkstrə ˈhɑt/"
+      }
     },
-    "grammar": {
-     "structure": "Interrogative order: modal question 'Can I get' + object noun phrase 'a medium hot latte' + appositive spec list 'skim milk, no foam' + courtesy 'please'.",
-     "points": [
-      {
-       "label": "Spec-list apposition",
-       "excerpt": "a medium hot latte, skim milk, no foam",
-       "explanation": "The commas do the work of whole clauses ('made with skim milk, with no foam'); café English deletes the repeated grammar and lists the variables."
+    {
+      "id": "08",
+      "text": "Around 140 degrees, if that works.",
+      "speaker": "顾客",
+      "ipa": "/əˈraʊnd ə ˈhʌndrədn̩ ˈfɔrɾi dəˈɡriz ɪf ðæʔ ˈwɜrks/",
+      "image": "rednote/live-lep064/08.webp",
+      "sourcePanels": [
+        17
+      ],
+      "focus": "Around 140 degrees",
+      "analysis": {
+        "translation": "大概140华氏度吧，方便的话。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural and distinctly American: the temperature is in Fahrenheit (about 60°C), and \"if that works\" is a common American softener.",
+          "evidence": [
+            "\"140 degrees\" assumes Fahrenheit, the American default.",
+            "\"if that works\" politely makes the request conditional.",
+            "\"Around\" before a number means \"approximately.\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "if that works",
+            "chinese": "如果可以的话",
+            "ipa": "/ɪf ˈðæt ˈwɜrks/",
+            "originalMeaning": "A polite tag meaning \"if that's possible or convenient for you\"; here it softens a specific request.",
+            "synonyms": [
+              "if that's okay",
+              "if possible",
+              "if you can"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Let's meet at ten, if that works for you.",
+              "I'll drop it off tomorrow, if that works."
+            ],
+            "historicalEvolution": "\"Work\" in the sense \"be suitable\" is twentieth-century; the softener is common in current American English."
+          },
+          {
+            "term": "around (a number)",
+            "chinese": "大约",
+            "ipa": "/əˈraʊnd/",
+            "originalMeaning": "Approximately; here it gives the rough temperature wanted.",
+            "synonyms": [
+              "about",
+              "roughly",
+              "approximately"
+            ],
+            "antonyms": [
+              "exactly",
+              "precisely"
+            ],
+            "examples": [
+              "The drive takes around three hours.",
+              "I'll be there around six."
+            ],
+            "historicalEvolution": "\"Around\" meaning \"approximately\" is chiefly American, recorded from the nineteenth century; British English prefers \"about.\""
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/əˈraʊnd ə ˈhʌndrəd ənd ˈfɔrti dɪˈɡriz | ɪf ˈðæt ˈwɜrks/",
+          "fastIpa": "/əˈraʊnd ə ˈhʌndrədn̩ ˈfɔrɾi dəˈɡriz ɪf ðæʔ ˈwɜrks/",
+          "carefulSpeakerGuide": "a-ROUND a HUN-dred and FOR-ty de-GREES, / if THAT WORKS.",
+          "fastSpeechFeatures": [
+            "\"140\": said \"a hundred (and) forty\" or \"one forty\"; \"and\" shrinks to a syllabic [n̩].",
+            "\"forty\": /t/ after /r/ flaps, [ˈfɔrɾi].",
+            "\"that works\": /t/ glottalized before /w/, [ðæʔ].",
+            "\"works\": rhotic GA [wɜrks]."
+          ],
+          "intonationAndChunking": "Around a hundred and forty de↘GREES, / if that ↗WORKS. Fall on the number, light rise on the softener; focus on the temperature.",
+          "keyDifference": "Careful speech says \"and\" fully and releases the /t/s; fluent speech flaps \"forty\" and reduces \"and\" to [n̩]."
+        },
+        "grammar": {
+          "structure": "Elliptical answer: noun phrase \"Around 140 degrees\" (for \"I'd like it around 140 degrees\") + conditional clause \"if that works.\"",
+          "points": [
+            {
+              "label": "Ellipsis",
+              "excerpt": "Around 140 degrees",
+              "explanation": "Only the new information is given in answer to \"Want it extra hot?\""
+            },
+            {
+              "label": "Conditional softener",
+              "excerpt": "if that works",
+              "explanation": "The if-clause leaves the main clause unsaid; it makes the request depend on the barista's convenience."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a barista checking a milk thermometer clipped to a steaming pitcher while a customer watches politely across the counter; warm café light, thermometer dial unreadable. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈraʊnd ə ˈhʌndrədn̩ ˈfɔrɾi dəˈɡriz ɪf ðæʔ ˈwɜrks/"
+      }
+    },
+    {
+      "id": "09",
+      "text": "For here or to go?",
+      "speaker": "店员",
+      "ipa": "/fər ˈhɪr ər tə ˈɡoʊ/",
+      "image": "rednote/live-lep064/09.webp",
+      "sourcePanels": [
+        19
+      ],
+      "focus": "For here or to go",
+      "analysis": {
+        "translation": "在这儿喝还是带走？",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — the standard American counter question; British English says \"Eat in or take away?\"",
+          "evidence": [
+            "\"to go\" is the American term for takeout; British English uses \"take away.\"",
+            "\"For here\" means to consume on the premises."
+          ]
+        },
+        "terms": [
+          {
+            "term": "for here or to go",
+            "chinese": "堂食还是外带",
+            "ipa": "/fər ˈhɪr ɔr tə ˈɡoʊ/",
+            "originalMeaning": "A counter question asking whether the customer will eat or drink in the shop or take it away; here it sets the cup type.",
+            "synonyms": [
+              "dine in or takeout?",
+              "staying or going?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "\"For here or to go?\" \"To go, please — I'm late.\"",
+              "They always ask for here or to go, even when it's packed."
+            ],
+            "historicalEvolution": "\"To go\" for takeout food is American, recorded from the mid-twentieth century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/fɔr ˈhɪr ɔr tu ˈɡoʊ/",
+          "fastIpa": "/fər ˈhɪr ər tə ˈɡoʊ/",
+          "carefulSpeakerGuide": "for HERE / or to GO?",
+          "fastSpeechFeatures": [
+            "\"for\", \"or\", \"to\": all weak, [fər], [ər], [tə].",
+            "\"here or\": linked through the /r/, [ˈhɪrər]."
+          ],
+          "intonationAndChunking": "For ↗HERE / or to ↘GO? Alternative question: rise on the first choice, fall on the second.",
+          "keyDifference": "Careful speech gives \"for,\" \"or,\" and \"to\" full vowels; fluent speech reduces them all so only \"here\" and \"go\" stand out."
+        },
+        "grammar": {
+          "structure": "Elliptical alternative question: \"For here\" or \"to go,\" with \"Is that\" understood.",
+          "points": [
+            {
+              "label": "Alternative question",
+              "excerpt": "For here or to go?",
+              "explanation": "\"Or\" offers two choices; rising then falling pitch shows the answer must be one of them, not yes or no."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a barista holding a ceramic mug in one hand and a paper to-go cup in the other, offering the choice to a customer across the counter; bright café daylight, cups plain without logos. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/fər ˈhɪr ər tə ˈɡoʊ/"
+      }
+    },
+    {
+      "id": "10",
+      "text": "For here, thanks.",
+      "speaker": "顾客",
+      "ipa": "/fər ˈhɪr ˈθæŋks/",
+      "image": "rednote/live-lep064/10.webp",
+      "sourcePanels": [
+        20
+      ],
+      "focus": "For here",
+      "analysis": {
+        "translation": "在这儿喝，谢谢。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — the natural American answer to \"For here or to go?\"",
+          "evidence": [
+            "\"For here\" is the American phrasing; British customers say \"Eating in\" or \"To have here.\"",
+            "\"thanks\" is the casual courtesy tag."
+          ]
+        },
+        "terms": [
+          {
+            "term": "for here",
+            "chinese": "堂食；在店里用",
+            "ipa": "/fər ˈhɪr/",
+            "originalMeaning": "To be consumed in the shop rather than taken away; here the customer will drink in the café.",
+            "synonyms": [
+              "dine in",
+              "eat in"
+            ],
+            "antonyms": [
+              "to go",
+              "takeout"
+            ],
+            "examples": [
+              "For here — I've got time to sit for once.",
+              "If it's for here, they'll give you a real mug."
+            ],
+            "historicalEvolution": "Paired with American \"to go\" from the mid-twentieth century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/fɔr ˈhɪr | ˈθæŋks/",
+          "fastIpa": "/fər ˈhɪr ˈθæŋks/",
+          "carefulSpeakerGuide": "for HERE, / THANKS.",
+          "fastSpeechFeatures": [
+            "\"for\": weak form [fər].",
+            "\"here\": rhotic GA [hɪr], ending in a clear /r/."
+          ],
+          "intonationAndChunking": "For ↘HERE, / ↘THANKS. Two short falls; focus on \"here.\"",
+          "keyDifference": "Careful speech gives \"for\" a full vowel; fluent speech reduces it and runs straight into \"thanks.\""
+        },
+        "grammar": {
+          "structure": "Elliptical answer \"For here,\" + courtesy word \"thanks.\"",
+          "points": [
+            {
+              "label": "Ellipsis",
+              "excerpt": "For here",
+              "explanation": "Picks one option from the question, leaving \"It's\" understood."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a customer at a café counter smiling and gesturing toward an empty table by the window as the barista reaches for a ceramic mug; soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/fər ˈhɪr ˈθæŋks/"
+      }
+    },
+    {
+      "id": "11",
+      "text": "Let me do a medium hot latte, but oat milk, add an extra shot, and just one pump of vanilla.",
+      "speaker": "顾客",
+      "ipa": "/ˈlɛmmi ˈdu ə ˈmidiəm ˈhɑʔ ˈlɑɾeɪ bət ˈoʊʔ ˈmɪlk ˈædən ˈɛkstrə ˈʃɑt ən dʒəs ˈwʌn ˈpʌmpə vəˈnɪlə/",
+      "image": "rednote/live-lep064/11.webp",
+      "sourcePanels": [
+        23,
+        24,
+        25,
+        26
+      ],
+      "focus": "Let me do",
+      "analysis": {
+        "translation": "给我来杯中杯热拿铁，换燕麦奶，加一份浓缩，香草糖浆只要一泵。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — a fluent, very American custom order; \"Let me do\" and \"one pump of vanilla\" are typical US café talk, and \"but oat milk\" (for \"but with oat milk instead\") is casual but natural.",
+          "evidence": [
+            "\"Let me do a…\" / \"Let me get a…\" is a casual American ordering frame.",
+            "\"add an extra shot\" is standard espresso-bar wording.",
+            "\"one pump of vanilla\" refers to syrup pumps, American coffee-chain jargon.",
+            "\"but oat milk\" marks a change from the default milk without spelling out \"with … instead.\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "let me do (a drink)",
+            "chinese": "给我来一个……",
+            "ipa": "/ˈlɛt mi ˈdu/",
+            "originalMeaning": "Casual American ordering phrase meaning \"I'll have\"; \"do\" stands in for \"order\"; here it opens a detailed order.",
+            "synonyms": [
+              "let me get",
+              "I'll have",
+              "I'll do"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Let me do the chicken bowl, extra rice.",
+              "Let me do a large cold brew with a splash of cream."
+            ],
+            "historicalEvolution": "\"Do\" as a general substitute verb is old; its use for ordering is recent, informal American usage."
+          },
+          {
+            "term": "an extra shot",
+            "chinese": "多加一份浓缩",
+            "ipa": "/ən ˈɛkstrə ˈʃɑt/",
+            "originalMeaning": "An additional serving of espresso in a coffee drink; here it makes the latte stronger.",
+            "synonyms": [
+              "double shot",
+              "another shot of espresso"
+            ],
+            "antonyms": [
+              "decaf",
+              "single shot"
+            ],
+            "examples": [
+              "Rough night — I need an extra shot in my coffee.",
+              "Add an extra shot to that iced americano, please."
+            ],
+            "historicalEvolution": "\"Shot\" for a small measure of liquor dates from the late nineteenth century; extended to espresso in the late twentieth."
+          },
+          {
+            "term": "one pump of (syrup)",
+            "chinese": "一泵（糖浆）",
+            "ipa": "/ˈwʌn ˈpʌmp əv/",
+            "originalMeaning": "One press of a syrup dispenser, the unit cafés use for flavoring; here it limits the sweetness.",
+            "synonyms": [
+              "a splash of",
+              "a little"
+            ],
+            "antonyms": [
+              "extra syrup"
+            ],
+            "examples": [
+              "Can you do just two pumps of caramel instead of four?",
+              "One pump of mocha is plenty for me."
+            ],
+            "historicalEvolution": "From the pump bottles of syrup in American coffee shops, late twentieth century."
+          },
+          {
+            "term": "oat milk",
+            "chinese": "燕麦奶",
+            "ipa": "/ˈoʊt ˌmɪlk/",
+            "originalMeaning": "A plant-based milk made from oats; here it replaces regular milk.",
+            "synonyms": [
+              "oat",
+              "plant-based milk"
+            ],
+            "antonyms": [
+              "dairy milk",
+              "whole milk"
+            ],
+            "examples": [
+              "They charge seventy-five cents extra for oat milk.",
+              "Oat milk foams better than almond milk."
+            ],
+            "historicalEvolution": "Commercial oat milk dates from the 1990s and became mainstream in American cafés in the late 2010s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈlɛt mi ˈdu ə ˈmidiəm ˈhɑt ˈlɑteɪ | bʌt ˈoʊt ˈmɪlk | ˈæd ən ˈɛkstrə ˈʃɑt | ænd ˈdʒʌst ˈwʌn ˈpʌmp əv vəˈnɪlə/",
+          "fastIpa": "/ˈlɛmmi ˈdu ə ˈmidiəm ˈhɑʔ ˈlɑɾeɪ bət ˈoʊʔ ˈmɪlk ˈædən ˈɛkstrə ˈʃɑt ən dʒəs ˈwʌn ˈpʌmpə vəˈnɪlə/",
+          "carefulSpeakerGuide": "let me DO a ME-di-um HOT LAT-te, / but OAT MILK, / add an EX-tra SHOT, / and just ONE PUMP of va-NIL-la.",
+          "fastSpeechFeatures": [
+            "\"Let me\": /t/ assimilates to /m/, giving \"lemme\" [ˈlɛmmi].",
+            "\"add an\": linked as [ˈædən].",
+            "\"pump of\": \"of\" reduces to [ə], [ˈpʌmpə].",
+            "\"just one\": /t/ drops before /w/, [dʒəs ˈwʌn].",
+            "\"oat milk\": /t/ glottalized before /m/, [oʊʔ]."
+          ],
+          "intonationAndChunking": "Let me do a medium hot ↗LATte, / but OAT ↗milk, / add an extra ↗SHOT, / and just ONE pump of va↘NILla. List rises then a final fall; contrastive stress on \"oat\" and \"one.\"",
+          "keyDifference": "Careful speech pauses at every customization; fluent speech says \"lemme,\" drops weak words to [ə], and stresses only the changes."
+        },
+        "grammar": {
+          "structure": "Imperative ordering clause \"Let me do a medium hot latte,\" + contrastive tag \"but oat milk,\" + imperative \"add an extra shot,\" + coordinated tag \"and just one pump of vanilla.\"",
+          "points": [
+            {
+              "label": "Let + object + bare infinitive",
+              "excerpt": "Let me do",
+              "explanation": "\"Let me\" + bare verb frames the order as the speaker's own choice; casual alternative to \"I'd like.\""
+            },
+            {
+              "label": "Contrastive but with ellipsis",
+              "excerpt": "but oat milk",
+              "explanation": "\"But\" marks a change from the default; \"with … instead\" is understood."
+            },
+            {
+              "label": "Imperative",
+              "excerpt": "add an extra shot",
+              "explanation": "A bare verb gives the instruction directly, normal and polite enough in a list of customizations."
+            },
+            {
+              "label": "Restrictive just",
+              "excerpt": "just one pump of vanilla",
+              "explanation": "\"Just\" means \"only,\" limiting the amount of syrup."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a stylish customer at a modern café counter confidently listing her custom order while a barista marks a paper cup, oat milk carton and vanilla syrup pump bottle visible on the back bar; bright natural light, labels turned away. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlɛmmi ˈdu ə ˈmidiəm ˈhɑʔ ˈlɑɾeɪ bət ˈoʊʔ ˈmɪlk ˈædən ˈɛkstrə ˈʃɑt ən dʒəs ˈwʌn ˈpʌmpə vəˈnɪlə/"
+      }
+    },
+    {
+      "id": "12",
+      "text": "Got it. Whip?",
+      "speaker": "店员",
+      "ipa": "/ˈɡɑɾɪt ˈwɪp/",
+      "image": "rednote/live-lep064/12.webp",
+      "sourcePanels": [
+        28
+      ],
+      "focus": "Whip",
+      "analysis": {
+        "translation": "好的。要奶油吗？",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural American barista shorthand; \"whip\" for whipped cream is café jargon in the US.",
+          "evidence": [
+            "\"Whip?\" is a one-word question for \"Do you want whipped cream?\"",
+            "\"Got it\" is a quick American acknowledgment."
+          ]
+        },
+        "terms": [
+          {
+            "term": "whip (whipped cream)",
+            "chinese": "奶油顶",
+            "ipa": "/wɪp/",
+            "originalMeaning": "Café shorthand for whipped cream on a drink; here the barista asks if the customer wants it.",
+            "synonyms": [
+              "whipped cream"
+            ],
+            "antonyms": [
+              "no whip"
+            ],
+            "examples": [
+              "I'll get the hot chocolate with extra whip.",
+              "Do you want whip on your mocha?"
+            ],
+            "historicalEvolution": "A clipping of \"whipped cream\" popularized by American coffee chains from the 1990s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɡɑt ɪt | ˈwɪp/",
+          "fastIpa": "/ˈɡɑɾɪt ˈwɪp/",
+          "carefulSpeakerGuide": "GOT it. / WHIP?",
+          "fastSpeechFeatures": [
+            "\"Got it\": flapped /t/, [ˈɡɑɾɪt].",
+            "\"Whip\": begins with plain [w] in most American speech, final /p/ often unreleased."
+          ],
+          "intonationAndChunking": "↘GOT it. / ↗WHIP? Fall, then a sharp yes/no rise.",
+          "keyDifference": "Careful speech releases the /t/ of \"got\"; fluent speech flaps it and asks \"Whip?\" with a quick rise."
+        },
+        "grammar": {
+          "structure": "Acknowledgment \"Got it.\" + one-word question \"Whip?\" standing for \"Do you want whip?\"",
+          "points": [
+            {
+              "label": "One-word question (ellipsis)",
+              "excerpt": "Whip?",
+              "explanation": "Everything except the key noun is dropped; rising pitch makes it a yes/no question."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a barista holding a whipped-cream canister over a latte cup, pausing and looking up at the customer for an answer; warm café light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡɑɾɪt ˈwɪp/"
+      }
+    },
+    {
+      "id": "13",
+      "text": "Nah, no whip.",
+      "speaker": "顾客",
+      "ipa": "/nɑ noʊ ˈwɪp/",
+      "image": "rednote/live-lep064/13.webp",
+      "sourcePanels": [
+        30
+      ],
+      "focus": "no whip",
+      "analysis": {
+        "translation": "不用，不要奶油。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — casual and natural American café talk; \"Nah\" is informal \"no\" and \"no whip\" is standard order shorthand.",
+          "evidence": [
+            "\"Nah\" is a relaxed informal \"no.\"",
+            "\"no whip\" uses the American café clipping of \"whipped cream.\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "nah",
+            "chinese": "不用了（随意的“不”）",
+            "ipa": "/nɑ/",
+            "originalMeaning": "An informal, relaxed \"no\"; here it declines whipped cream casually.",
+            "synonyms": [
+              "no",
+              "nope",
+              "no thanks"
+            ],
+            "antonyms": [
+              "yeah",
+              "sure"
+            ],
+            "examples": [
+              "\"Want some fries?\" \"Nah, I'm good.\"",
+              "Nah, I don't think he's coming tonight."
+            ],
+            "historicalEvolution": "A colloquial variant of \"no,\" recorded from the late nineteenth and early twentieth centuries."
+          },
+          {
+            "term": "no whip",
+            "chinese": "不加奶油",
+            "ipa": "/ˈnoʊ ˈwɪp/",
+            "originalMeaning": "Café shorthand for \"without whipped cream\"; here it confirms the refusal.",
+            "synonyms": [
+              "hold the whip",
+              "no whipped cream"
+            ],
+            "antonyms": [
+              "extra whip"
+            ],
+            "examples": [
+              "A grande mocha, no whip, please.",
+              "I'm cutting back on sugar, so no whip for me."
+            ],
+            "historicalEvolution": "Coffee-chain shorthand from the 1990s, clipping \"whipped cream.\""
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈnɑ | ˈnoʊ ˈwɪp/",
+          "fastIpa": "/nɑ noʊ ˈwɪp/",
+          "carefulSpeakerGuide": "NAH, / NO WHIP.",
+          "fastSpeechFeatures": [
+            "\"Nah\": an open [ɑ] (some speakers [æ]), no final consonant.",
+            "\"whip\": final /p/ unreleased."
+          ],
+          "intonationAndChunking": "↘NAH, / no ↘WHIP. Two relaxed falls; focus on \"no.\"",
+          "keyDifference": "Careful speech pauses after \"Nah\"; fluent speech runs it straight into \"no whip.\""
+        },
+        "grammar": {
+          "structure": "Informal negative answer \"Nah,\" + verbless noun phrase \"no whip.\"",
+          "points": [
+            {
+              "label": "No + noun",
+              "excerpt": "no whip",
+              "explanation": "Determiner \"no\" + noun is a compact way to exclude an item from an order, replacing \"I don't want any whip.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a relaxed customer at a café counter smiling and giving a small wave-off gesture with one hand as the barista lowers a whipped-cream canister; soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/nɑ noʊ ˈwɪp/"
       },
-      {
-       "label": "Question form, order function",
-       "excerpt": "Can I get a",
-       "explanation": "Like 'Could you help me', the question is the request — no one answers 'yes, you can' and stops."
+      "sourceText": "Nayh, no whip."
+    },
+    {
+      "id": "14",
+      "text": "And can I also grab an almond croissant?",
+      "speaker": "顾客",
+      "ipa": "/ən kənaɪ ˈɔlsoʊ ˈɡræbən ˈɑmən krəˈsɑnt/",
+      "image": "rednote/live-lep064/14.webp",
+      "sourcePanels": [
+        31
+      ],
+      "focus": "grab an almond croissant",
+      "analysis": {
+        "translation": "再顺便来个杏仁可颂吧？",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural, casual American ordering; \"grab\" in the sense \"quickly get\" is a typical American ordering verb.",
+          "evidence": [
+            "\"Can I also grab…\" adds an item casually.",
+            "\"grab\" for buying or ordering something quickly is very common in American speech.",
+            "\"And\" at the start links this to the previous order."
+          ]
+        },
+        "terms": [
+          {
+            "term": "grab (something)",
+            "chinese": "顺便买；拿一个",
+            "ipa": "/ɡræb/",
+            "originalMeaning": "Informally, to get or buy something quickly; literally to seize with the hand; here it orders a pastry.",
+            "synonyms": [
+              "get",
+              "pick up",
+              "have"
+            ],
+            "antonyms": [
+              "skip",
+              "pass on"
+            ],
+            "examples": [
+              "Let's grab lunch before the meeting.",
+              "Can you grab me a water while you're up?"
+            ],
+            "historicalEvolution": "From Middle Dutch or Low German grabben, \"seize\"; the casual sense \"get quickly\" is twentieth-century and especially American."
+          },
+          {
+            "term": "almond croissant",
+            "chinese": "杏仁可颂",
+            "ipa": "/ˈɑmənd krəˈsɑnt/",
+            "originalMeaning": "A croissant filled with almond cream and topped with sliced almonds; here the extra item ordered.",
+            "synonyms": [
+              "pastry"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The almond croissants here sell out by nine.",
+              "I split an almond croissant with my sister."
+            ],
+            "historicalEvolution": "\"Croissant\" is French for \"crescent\"; borrowed into English in the late nineteenth century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ænd kæn aɪ ˈɔlsoʊ ˈɡræb ən ˈɑmənd krəˈsɑnt/",
+          "fastIpa": "/ən kənaɪ ˈɔlsoʊ ˈɡræbən ˈɑmən krəˈsɑnt/",
+          "carefulSpeakerGuide": "and can I AL-so GRAB / an AL-mond crois-SANT?",
+          "fastSpeechFeatures": [
+            "\"And\": reduced to [ən].",
+            "\"grab an\": linked as [ˈɡræbən].",
+            "\"almond\": usually [ˈɑmənd] or [ˈæmənd] with silent /l/; the final /d/ drops before /k/.",
+            "\"croissant\": anglicized [krəˈsɑnt], stress on the second syllable."
+          ],
+          "intonationAndChunking": "And can I also ↗GRAB / an almond crois↗SANT? Yes/no rise; focus on \"almond croissant.\"",
+          "keyDifference": "Careful speech says \"and\" and \"can\" fully; fluent speech reduces both and links \"grab an.\""
+        },
+        "grammar": {
+          "structure": "Coordinator \"And\" + yes/no request: modal \"can\" + subject \"I\" + adverb \"also\" + verb \"grab\" + object \"an almond croissant.\"",
+          "points": [
+            {
+              "label": "Modal request",
+              "excerpt": "can I also grab",
+              "explanation": "\"Can I\" makes a polite request; \"also\" sits between the subject and main verb to add an item."
+            },
+            {
+              "label": "Sentence-initial and",
+              "excerpt": "And",
+              "explanation": "Starting with \"And\" continues the same order, normal in speech."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a customer pointing at a golden almond croissant in a glass pastry case while the barista reaches for tongs; warm bakery-café lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ən kənaɪ ˈɔlsoʊ ˈɡræbən ˈɑmən krəˈsɑnt/"
       }
-     ]
     },
-    "naturalSpeechIpa": "/kənaɪ ɡɛdə ˈmidiəm hɑt ˈlɑteɪ skɪm mɪlk noʊ foʊm pliz/",
-    "imagePrompt": "Photorealistic photo of a customer at a café counter ordering a medium hot latte with skim milk and no foam, barista nodding as he notes the specs, bright light, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "07",
-   "text": "Got it. Want it extra hot?",
-   "speaker": "店员",
-   "ipa": "/ˈɡɑdɪt ˈwɑnɪt ˈɛkstrə hɑt/",
-   "image": "rednote/live-lep064/07.webp",
-   "sourcePanels": [
-    16
-   ],
-   "focus": "extra hot",
-   "analysis": {
-    "translation": "好的。要烫一点吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — counter shorthand at full speed: acknowledgment 'Got it', then an elliptical offer 'Want it extra hot?' with subject and auxiliary dropped ('Do you want it…?'). 'Extra hot' is a real café spec — steamed hotter than standard — and the barista's question anticipates the preference her detailed order suggests.",
-     "evidence": [
-      "Elliptical 'Want…?' questions are standard between staff and regulars; the missing 'Do you' is understood.",
-      "'extra hot' pairs with the temperature answer in the next line ('Around 140 degrees')."
-     ]
-    },
-    "terms": [
-     {
-      "term": "extra hot",
-      "chinese": "额外烫；加热一点",
-      "ipa": "/ˈɛkstrə hɑt/",
-      "originalMeaning": "The temperature upgrade spec: milk steamed to a higher temperature than standard. The word 'extra' fronts many café specs: extra shot, extra hot, extra foam.",
-      "synonyms": [
-       "piping hot (served very hot, descriptive)"
+    {
+      "id": "15",
+      "text": "That's it, thanks.",
+      "speaker": "顾客",
+      "ipa": "/ðætˈsɪʔ ˈθæŋks/",
+      "image": "rednote/live-lep064/15.webp",
+      "sourcePanels": [
+        34
       ],
-      "antonyms": [
-       "lukewarm (failure state)",
-       "iced (opposite direction)"
-      ],
-      "examples": [
-       "Want it extra hot?",
-       "Extra hot, please — it cools fast on my walk."
-      ],
-      "historicalEvolution": "Extra is Latin 'outside, beyond' — beyond the standard, which is exactly the spec's meaning."
-     },
-     {
-      "term": "got it",
-      "chinese": "收到；好的",
-      "ipa": "/ɡɑt ɪt/",
-      "originalMeaning": "The acknowledgment of an order or instruction — the same 'Got it' as after directions at the airport, here confirming the specs were captured.",
-      "synonyms": [
-       "you got it (granting variant)",
-       "copy that (radio-flavored)"
-      ],
-      "antonyms": [
-       "come again? (not captured)"
-      ],
-      "examples": [
-       "Got it. Want it extra hot?",
-       "A latte, skim, no foam. — Got it."
-      ],
-      "historicalEvolution": "Got, past of get (Old Norse geta): the order 'received' as an object — the metaphor that runs the phrase."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɡɑt ɪt wɑnt ɪt ˈɛkstrə hɑt/",
-     "fastIpa": "/ˈɡɑdɪt ˈwɑnɪt ˈɛkstrə hɑt/",
-     "carefulSpeakerGuide": "GOT it. WANT it EX-tra HOT?",
-     "fastSpeechFeatures": [
-      "'got it' and 'want it' both flap and link: /ˈɡɑdɪt/, /ˈwɑnɪt/.",
-      "The offer's stress lands on 'extra hot' — the decision being requested."
-     ],
-     "intonationAndChunking": "Got it ↘. / Want it extra hot? ↗ — capture, then a quick check.",
-     "keyDifference": "Fluent delivery is nearly twice as fast as the careful form; the dropped 'Do you' is the headline feature."
-    },
-    "grammar": {
-     "structure": "Acknowledgment '(I) got it' + elliptical question 'Want it extra hot?' for '(Do you) want it extra hot?' (verb + object + adjective complement).",
-     "points": [
-      {
-       "label": "Auxiliary drop in service questions",
-       "excerpt": "Want it extra hot",
-       "explanation": "Counter speech deletes 'Do you' in routine checks ('Want a receipt?', 'Need a bag?'); the question survives on intonation and context."
+      "focus": "That's it",
+      "analysis": {
+        "translation": "就这些，谢谢。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — the standard way to end an order in any variety of English.",
+          "evidence": [
+            "\"That's it\" means \"that's everything.\"",
+            "\"thanks\" closes the order politely."
+          ]
+        },
+        "terms": [
+          {
+            "term": "that's it",
+            "chinese": "就这些",
+            "ipa": "/ˈðæts ˈɪt/",
+            "originalMeaning": "\"That's everything; there's nothing more\"; here it ends the order.",
+            "synonyms": [
+              "that's all",
+              "that'll do it",
+              "I'm good"
+            ],
+            "antonyms": [
+              "one more thing"
+            ],
+            "examples": [
+              "Just the gas and a coffee — that's it.",
+              "Is that it, or do we need more chairs?"
+            ],
+            "historicalEvolution": "A transparent use of \"that is it\" meaning \"that is the whole of it\"; long established in speech."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈðæts ˈɪt | ˈθæŋks/",
+          "fastIpa": "/ðætˈsɪʔ ˈθæŋks/",
+          "carefulSpeakerGuide": "THAT'S IT, / THANKS.",
+          "fastSpeechFeatures": [
+            "\"That's it\": the /s/ links into \"it,\" [ðætˈsɪt].",
+            "\"it\": final /t/ glottalized before \"thanks,\" [ɪʔ]."
+          ],
+          "intonationAndChunking": "That's ↘IT, / ↘THANKS. Falling, final tone; focus on \"it.\"",
+          "keyDifference": "Careful speech separates \"that's\" and \"it\"; fluent speech links them and swallows the final /t/."
+        },
+        "grammar": {
+          "structure": "Short clause \"That's it\" + courtesy word \"thanks.\"",
+          "points": [
+            {
+              "label": "Fixed expression",
+              "excerpt": "That's it",
+              "explanation": "\"It\" stands for the complete order, so the phrase means \"that's everything.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a customer at a café counter tapping a card on the payment reader with a satisfied smile while the barista bags an almond croissant; bright daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðætˈsɪʔ ˈθæŋks/"
       }
-     ]
-    },
-    "naturalSpeechIpa": "/ˈɡɑdɪt ˈwɑnɪt ˈɛkstrə hɑt/",
-    "imagePrompt": "Photorealistic photo of a barista confirming a latte order and asking whether she wants it extra hot, café counter, bright light, close medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "08",
-   "text": "Around 140 degrees, if that works.",
-   "speaker": "顾客",
-   "ipa": "/əˈraʊnd wʌn ˈfɔrdi dɪˈɡriz ɪf ðət wɜrks/",
-   "image": "rednote/live-lep064/08.webp",
-   "sourcePanels": [
-    17
-   ],
-   "focus": "Around 140 degrees",
-   "analysis": {
-    "translation": "大概 140 度（华氏）就行，如果可以的话。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — with the units warning this episode exists to teach: in the US, coffee temperatures are Fahrenheit. 'Around 140 degrees' means 140°F — about 60°C, which is why the burned-in Chinese caption converts it to 大概60°C. Say '140' in an American café and you will be understood; say '60 degrees' and the barista will blink. The trailing 'if that works' softens the precision into a request rather than a demand.",
-     "evidence": [
-      "US café temperatures are Fahrenheit: standard lattes steam to ~150–160°F; 140°F is the 'warm, drinkable now' spec.",
-      "'if that works' is the softener for unusual specs — it hands the barista an easy refusal."
-     ]
-    },
-    "terms": [
-     {
-      "term": "around 140 degrees",
-      "chinese": "大约 140 度（华氏）",
-      "ipa": "/əˈraʊnd wʌn ˈfɔrti dɪˈɡriz/",
-      "originalMeaning": "The temperature spec with approximator 'around'. In American food contexts bare 'degrees' defaults to Fahrenheit — the unit is carried by the country, not the sentence.",
-      "synonyms": [
-       "about 140",
-       "140 degrees Fahrenheit (explicit form)"
-      ],
-      "antonyms": [
-       "140 Celsius (a different, impossible coffee)"
-      ],
-      "examples": [
-       "Around 140 degrees, if that works.",
-       "Bake it at around 350 degrees."
-      ],
-      "historicalEvolution": "Degree descends from Latin gradus, 'a step' — temperature as steps on a scale; the Fahrenheit scale itself is named for its 1714 inventor."
-     },
-     {
-      "term": "if that works",
-      "chinese": "如果可以的话",
-      "ipa": "/ɪf ðæt wɜrks/",
-      "originalMeaning": "The flexibility tag for requests and plans: 'Tuesday, if that works', 'Around 140, if that works'. It signals the spec is negotiable — the opposite of a demand.",
-      "synonyms": [
-       "if that works for you",
-       "if possible"
-      ],
-      "antonyms": [
-       "no matter what (inflexible)"
-      ],
-      "examples": [
-       "Around 140 degrees, if that works.",
-       "We can meet at six, if that works."
-      ],
-      "historicalEvolution": "Work here is 'function, be acceptable' — the plan 'works' like a machine that runs; the sense is a 20th-century colloquial extension."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/əˈraʊnd wʌn ˈfɔrti dɪˈɡriz ɪf ðæt wɜrks/",
-     "fastIpa": "/əˈraʊnd wʌn ˈfɔrdi dɪˈɡriz ɪf ðət wɜrks/",
-     "carefulSpeakerGuide": "a-ROUND ONE FOR-ty de-GREES, if that WORKS",
-     "fastSpeechFeatures": [
-      "'forty' flaps toward /ˈfɔrdi/ in fluent American speech.",
-      "'if that' lightens; the number stays fully clear — it is the spec."
-     ],
-     "intonationAndChunking": "Around 140 degrees ↗, / if that works ↘ — spec offered, then softened.",
-     "keyDifference": "Fluent delivery compresses the softener, never the number: temperatures, like prices, are always articulated."
-    },
-    "grammar": {
-     "structure": "Elliptical answer: degree phrase 'Around 140 degrees' (preposition + number + unit noun) + conditional softener 'if that works' (if + subject + verb), standing for '(I'd like it) around 140 degrees'.",
-     "points": [
-      {
-       "label": "Unit defaulting",
-       "excerpt": "140 degrees",
-       "explanation": "The missing unit is supplied by locale: Fahrenheit in the US. The caption's conversion to 60°C is correct arithmetic but the wrong thing to say at an American counter — order in the local unit."
-      },
-      {
-       "label": "Softener placement",
-       "excerpt": "if that works",
-       "explanation": "The conditional trails the spec as a separate intonation unit — a politeness afterthought that can attach to almost any request."
-      }
-     ]
-    },
-    "naturalSpeechIpa": "/əˈraʊnd wʌn ˈfɔrdi dɪˈɡriz ɪf ðət wɜrks/",
-    "imagePrompt": "Photorealistic photo of a customer at a café counter specifying her latte temperature as around 140 degrees with a polite smile, barista listening, bright light, close medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "09",
-   "text": "For here or to go?",
-   "speaker": "店员",
-   "ipa": "/fər hɪr ɔr tə ɡoʊ/",
-   "image": "rednote/live-lep064/09.webp",
-   "sourcePanels": [
-    19
-   ],
-   "focus": "For here or to go",
-   "analysis": {
-    "translation": "在这里喝还是带走？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the binary question every American café asks, in its shortest form. 'For here' means served in a real cup to drink on site; 'to go' means in a paper cup to leave. The pair is so fixed that the barista needs nothing else — no verb, no subject.",
-     "evidence": [
-      "The 'for here or to go' pair is unique to US café culture; Britain asks 'in or out / take away'.",
-      "Your answer decides the cup — ceramic or paper — which is why the question comes before the drink is made."
-     ]
-    },
-    "terms": [
-     {
-      "term": "for here or to go",
-      "chinese": "堂食还是外带",
-      "ipa": "/fər hɪr ɔr tə ɡoʊ/",
-      "originalMeaning": "The fixed either/or of American counters. Learn it as one chunk: the question, and its two one-word-family answers ('For here, thanks' — next line; 'To go, please').",
-      "synonyms": [
-       "in or takeaway (British)",
-       "dine-in or takeout (written/menu version)"
-      ],
-      "antonyms": [],
-      "examples": [
-       "For here or to go?",
-       "To go, please."
-      ],
-      "historicalEvolution": "To go as a food term is an Americanism of the early 1900s — the food 'goes' with you; 'for here' crystallized later as its necessary opposite."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/fɔr hɪr ɔr tu ɡoʊ/",
-     "fastIpa": "/fər hɪr ɔr tə ɡoʊ/",
-     "carefulSpeakerGuide": "For HERE or to GO?",
-     "fastSpeechFeatures": [
-      "'for' and 'to' reduce to /fər/ and /tə/; the contrast words 'here' and 'go' carry the stress.",
-      "A two-peak contour: HERE ↗ / GO ↗ — either/or questions lift both options."
-     ],
-     "intonationAndChunking": "For here ↗ / or to go? ↗ — both doors held open.",
-     "keyDifference": "Fluent delivery clips the function words to near-nothing; the binary choice stays crystal clear."
-    },
-    "grammar": {
-     "structure": "Elliptical alternative question: prepositional phrases 'For here' / 'to go' standing for '(Is it) for here or to go?'.",
-     "points": [
-      {
-       "label": "Alternative-question structure",
-       "excerpt": "For here or to go",
-       "explanation": "'Or' joins two complete options; the answer must pick one — unlike a yes–no question, 'yes' is not a possible reply."
-      }
-     ]
-    },
-    "naturalSpeechIpa": "/fər hɪr ɔr tə ɡoʊ/",
-    "imagePrompt": "Photorealistic photo of a barista asking a customer whether her coffee is for here or to go, ceramic cup and paper cup on the counter, bright café light, close medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "10",
-   "text": "For here, thanks.",
-   "speaker": "顾客",
-   "ipa": "/fər hɪr θæŋks/",
-   "image": "rednote/live-lep064/10.webp",
-   "sourcePanels": [
-    20
-   ],
-   "focus": "For here",
-   "analysis": {
-    "translation": "在这里喝，谢谢。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the minimal complete answer: echo the chosen option, add thanks. Answering alternative questions by repeating the option ('For here') is the rule — 'yes' would answer nothing. The answer also triggers the scene change: a 'for here' drink arrives in a real cup.",
-     "evidence": [
-      "Alternative questions are answered with the option, not with yes/no.",
-      "'thanks' after the option is the standard softener, matching 'To go, please' as the twin answer."
-     ]
-    },
-    "terms": [
-     {
-      "term": "for here",
-      "chinese": "在这里喝（堂食）",
-      "ipa": "/fər hɪr/",
-      "originalMeaning": "The dine-in answer: the drink is made in ceramic or glass and consumed on site. Its selection can carry reasons — laptop work, meeting a friend — but the formula needs none.",
-      "synonyms": [
-       "dine-in (written)",
-       "in (British short answer)"
-      ],
-      "antonyms": [
-       "to go",
-       "takeout"
-      ],
-      "examples": [
-       "For here, thanks.",
-       "For here — we're staying a while."
-      ],
-      "historicalEvolution": "See 'for here or to go': 'here' is the café itself, the deictic center of the exchange."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/fɔr hɪr θæŋks/",
-     "fastIpa": "/fər hɪr θæŋks/",
-     "carefulSpeakerGuide": "For HERE, THANKS",
-     "fastSpeechFeatures": [
-      "Two quick beats; the choice stressed, the thanks light.",
-      "A closing fall — the order is complete."
-     ],
-     "intonationAndChunking": "For here ↘, / thanks ↘ — decision delivered, transaction closed.",
-     "keyDifference": "Careful and fluent forms are nearly identical; brevity is correct here."
-    },
-    "grammar": {
-     "structure": "Elliptical answer: prepositional phrase 'For here' + gratitude formula 'thanks', standing for '(I'll have it) for here, thanks'.",
-     "points": [
-      {
-       "label": "Echo answer rule",
-       "excerpt": "For here",
-       "explanation": "English answers alternative questions by selecting and repeating an option — a rule learners break when they answer 'yes' to 'For here or to go?'."
-      }
-     ]
-    },
-    "naturalSpeechIpa": "/fər hɪr θæŋks/",
-    "imagePrompt": "Photorealistic photo of a customer telling the barista her drink is for here, settling in at a café table by the window, bright natural light, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "11",
-   "text": "Let me do a medium hot latte, but oat milk, add an extra shot, and just one pump of vanilla.",
-   "speaker": "顾客",
-   "ipa": "/ˈlɛmi du ə ˈmidiəm hɑt ˈlɑteɪ bəd oʊt mɪlk æd ən ˈɛkstrə ʃɑt ən dʒəs wʌn pʌmp əv vəˈnɪlə/",
-   "image": "rednote/live-lep064/11.webp",
-   "sourcePanels": [
-    23,
-    24,
-    25,
-    26
-   ],
-   "focus": "Let me do",
-   "analysis": {
-    "translation": "我来一杯中杯热拿铁，换燕麦奶，加一份浓缩，再加一泵香草糖浆。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the Advanced order, and the episode's graduation piece: the same drink as the Intermediate order, now delivered in one flowing breath with the insider's frame 'Let me do…'. The caption feeds it in four fragments ('Let me do a medium hot latte.' / 'But oat milk,' / 'add an extra shot,' / 'and just one pump of vanilla.') — joined, they form one coordinated order sentence. 'Let me do' is how regulars order: decisive, menu-fluent, no question form at all.",
-     "evidence": [
-      "'Let me do a…' is the confident regular's order frame — declarative, not a question.",
-      "Substitutions ride on 'but': 'but oat milk' replaces the default milk in one word."
-     ]
-    },
-    "terms": [
-     {
-      "term": "let me do",
-      "chinese": "我就来个……",
-      "ipa": "/lɛt mi du/",
-      "originalMeaning": "The order frame of fluency: 'Let me do a medium hot latte' = 'my choice is…'. It presumes the menu and the system; beginners ask ('Can I get…?'), regulars declare ('Let me do…').",
-      "synonyms": [
-       "I'll do a…",
-       "I'll have a…"
-      ],
-      "antonyms": [
-       "can I get a…? (the asking frame)"
-      ],
-      "examples": [
-       "Let me do a medium hot latte.",
-       "Let me do the soup and a salad."
-      ],
-      "historicalEvolution": "Do here is the old all-purpose verb (Old English dōn) in its 'take/choose' café sense — an American colloquial specialization."
-     },
-     {
-      "term": "oat milk",
-      "chinese": "燕麦奶",
-      "ipa": "/oʊt mɪlk/",
-      "originalMeaning": "The dominant US plant milk of the 2020s café. Substituted with 'but oat milk' or stated in the spec list ('oat milk, no foam').",
-      "synonyms": [
-       "almond milk",
-       "soy milk"
-      ],
-      "antonyms": [
-       "whole milk (dairy default)"
-      ],
-      "examples": [
-       "But oat milk, please.",
-       "Oat milk steams almost like dairy."
-      ],
-      "historicalEvolution": "Milk for plant liquids is a marketing-era extension — 'milk' by function (white, pourable, for coffee) rather than by source."
-     },
-     {
-      "term": "an extra shot",
-      "chinese": "多加一份浓缩",
-      "ipa": "/ən ˈɛkstrə ʃɑt/",
-      "originalMeaning": "One more shot of espresso in the drink. 'Shot' is the unit of espresso — a single measured extraction. The spec family: extra shot, half-caf, decaf.",
-      "synonyms": [
-       "a double shot (two total)",
-       "an added shot"
-      ],
-      "antonyms": [
-       "one less shot (rare phrasing)"
-      ],
-      "examples": [
-       "Add an extra shot.",
-       "An extra shot makes it a three-shot latte."
-      ],
-      "historicalEvolution": "Shot for a measured serving came from the liquor sense (a 'shot' of whiskey) — one quick measure, transferred to espresso in the café era."
-     },
-     {
-      "term": "one pump of vanilla",
-      "chinese": "一泵香草糖浆",
-      "ipa": "/wʌn pʌmp əv vəˈnɪlə/",
-      "originalMeaning": "Syrup is dosed in 'pumps' — one press of the syrup pump. 'Just one pump' asks for less than the standard recipe (a medium usually gets four) — 'just' minimizes the sweetness, the same softener family as 'just be careful'.",
-      "synonyms": [
-       "one pump of caramel",
-       "half-sweet (the recipe-level version)"
-      ],
-      "antonyms": [
-       "four pumps (standard for medium)"
-      ],
-      "examples": [
-       "And just one pump of vanilla.",
-       "Two pumps of vanilla, please."
-      ],
-      "historicalEvolution": "Vanilla descends from Spanish vainilla, 'little pod' (Latin vagina, 'sheath') — the pod's shape named the flavor."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/lɛt mi du ə ˈmidiəm hɑt ˈlɑteɪ bət oʊt mɪlk æd ən ˈɛkstrə ʃɑt ən dʒʌst wʌn pʌmp əv vəˈnɪlə/",
-     "fastIpa": "/ˈlɛmi du ə ˈmidiəm hɑt ˈlɑteɪ bəd oʊt mɪlk æd ən ˈɛkstrə ʃɑt ən dʒəs wʌn pʌmp əv vəˈnɪlə/",
-     "carefulSpeakerGuide": "LET me DO a ME-di-um HOT LAT-te, but OAT MILK, ADD an EX-tra SHOT, and just ONE PUMP of va-NIL-la",
-     "fastSpeechFeatures": [
-      "'let me' fuses to /ˈlɛmi/; 'but' and 'just' reduce to /bəd/ and /dʒəs/.",
-      "The specs stream without pauses — fluency is the absence of the Beginner version's gaps."
-     ],
-     "intonationAndChunking": "Let me do a medium hot latte ↗, / but oat milk ↗, / add an extra shot ↗, / and just one pump of vanilla ↘ — one breath, one order.",
-     "keyDifference": "Fluent delivery is the whole point: where the Beginner paused three times, the Advanced sentence flows — same drink, different music."
-    },
-    "grammar": {
-     "structure": "Single declarative order: 'Let me do a medium hot latte' + contrastive substitution 'but oat milk' + coordinated imperatives 'add an extra shot' and '(add) just one pump of vanilla'.",
-     "points": [
-      {
-       "label": "Order as declaration",
-       "excerpt": "Let me do a medium hot latte",
-       "explanation": "'Let me do' performs the choice rather than requesting permission — the grammatical signature of the Advanced level in this episode's ladder."
-      },
-      {
-       "label": "Substitution with 'but'",
-       "excerpt": "but oat milk",
-       "explanation": "In spec streams, 'but + ingredient' means 'with X instead of the default' — a café-specific use of the contrast conjunction."
-      },
-      {
-       "label": "Coordinated imperatives inside an order",
-       "excerpt": "add an extra shot",
-       "explanation": "After the declarative opening, bare imperatives append specs — addressed to the barista but heard as list items, not commands, because the order frame governs them."
-      }
-     ]
-    },
-    "naturalSpeechIpa": "/ˈlɛmi du ə ˈmidiəm hɑt ˈlɑteɪ bəd oʊt mɪlk æd ən ˈɛkstrə ʃɑt ən dʒəs wʌn pʌmp əv vəˈnɪlə/",
-    "imagePrompt": "Photorealistic photo of a confident customer at a café counter ordering a customized latte in one breath — oat milk, extra shot, one pump of vanilla — barista keeping up, bright light, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "12",
-   "text": "Got it. Whip?",
-   "speaker": "店员",
-   "ipa": "/ˈɡɑdɪt wɪp/",
-   "image": "rednote/live-lep064/12.webp",
-   "sourcePanels": [
-    28
-   ],
-   "focus": "Whip",
-   "analysis": {
-    "translation": "好的。要加打发奶油吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the extreme end of counter ellipsis: a one-word question. 'Whip?' offers whipped cream, the optional topping; the whole frame ('Do you want whipped cream on it?') is deleted because the situation supplies it. One-word offers like this ('Whip?', 'Room?', 'Receipt?') are the sound of a busy American café.",
-     "evidence": [
-      "Single-word offer questions are routine at counters: Whip? / Room? (space for milk) / Bag?",
-      "The answer format matches: 'Nah, no whip' (next line) — equally compressed."
-     ]
-    },
-    "terms": [
-     {
-      "term": "whip",
-      "chinese": "打发奶油（的）",
-      "ipa": "/wɪp/",
-      "originalMeaning": "Short for whipped cream as a topping option. As a spec it appears in 'no whip', 'extra whip', 'light whip'. The noun is the past participle 'whipped' worn down to 'whip' in café speech.",
-      "synonyms": [
-       "whipped cream (full form)",
-       "whip topping"
-      ],
-      "antonyms": [],
-      "examples": [
-       "Got it. Whip?",
-       "No whip on mine, please."
-      ],
-      "historicalEvolution": "Whip descends from Middle Dutch wippen, 'to move quickly back and forth' — the whisking motion named the cream it produces."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɡɑt ɪt wɪp/",
-     "fastIpa": "/ˈɡɑdɪt wɪp/",
-     "carefulSpeakerGuide": "GOT it. WHIP?",
-     "fastSpeechFeatures": [
-      "'Got it' flaps to /ˈɡɑdɪt/; 'Whip?' is a single rising syllable.",
-      "The whole exchange beat lasts a second."
-     ],
-     "intonationAndChunking": "Got it ↘. / Whip? ↗ — capture, then the one-word offer.",
-     "keyDifference": "Fluent delivery is the only delivery — the careful expansion ('Do you want whipped cream?') belongs to a different, slower world."
-    },
-    "grammar": {
-     "structure": "Acknowledgment '(I) got it' + one-word elliptical question 'Whip?' for '(Do you want) whip(ped cream)?'.",
-     "points": [
-      {
-       "label": "Situation-supplied ellipsis",
-       "excerpt": "Whip",
-       "explanation": "The deleted grammar is recoverable only from the setting — drink just ordered, topping station at hand. Ellipsis this deep is a privilege of routine contexts."
-      }
-     ]
-    },
-    "naturalSpeechIpa": "/ˈɡɑdɪt wɪp/",
-    "imagePrompt": "Photorealistic photo of a barista asking a customer the one-word question 'Whip?' while holding her latte, canister of whipped cream nearby, café counter, bright light, close medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "13",
-   "text": "Nah, no whip.",
-   "speaker": "顾客",
-   "ipa": "/næ noʊ wɪp/",
-   "image": "rednote/live-lep064/13.webp",
-   "sourcePanels": [
-    30
-   ],
-   "focus": "no whip",
-   "analysis": {
-    "translation": "不用啦，不要奶油。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — with the caption's spelling noted: the burned-in caption writes 'Nayh', a stylized variant spelling of 'Nah' — the casual spoken 'no'. The card teaches the standard spelling 'Nah'. The answer mirrors the question's compression: refusal word plus the bare spec negated ('no whip'), no sentence required.",
-     "evidence": [
-      "'Nah' is the casual American 'no' — friendly, never rude between peers and staff.",
-      "The caption's 'Nayh' is an eye-dialect flourish [sic], not a word to learn; write 'Nah'."
-     ]
-    },
-    "terms": [
-     {
-      "term": "nah",
-      "chinese": "不用啦；不了",
-      "ipa": "/næ/",
-      "originalMeaning": "The relaxed refusal: nah, nope, I'm good. In service exchanges it declines offers without ceremony. It pairs with a small headshake and often a softener ('Nah, I'm good').",
-      "synonyms": [
-       "nope",
-       "I'm good (declining formula)"
-      ],
-      "antonyms": [
-       "yeah (acceptance)",
-       "sure (acceptance)"
-      ],
-      "examples": [
-       "Nah, no whip.",
-       "Want a bag? — Nah, I'm good."
-      ],
-      "historicalEvolution": "Nah is a 20th-century American spelling of a drawn-out 'no' — the vowel opened and the word relaxed along with the refusal."
-     },
-     {
-      "term": "no whip",
-      "chinese": "不要打发奶油",
-      "ipa": "/noʊ wɪp/",
-      "originalMeaning": "The negative spec in its bare form, twin of the Intermediate 'no foam'. Negative specs at cafés are stated as 'no + item', full stop.",
-      "synonyms": [
-       "no foam",
-       "no room (no space for milk)"
-      ],
-      "antonyms": [
-       "extra whip",
-       "whip (acceptance: 'Whip, please')"
-      ],
-      "examples": [
-       "Nah, no whip.",
-       "No whip, no foam — just the latte."
-      ],
-      "historicalEvolution": "See 'Whip' in the previous card: the topping named by the whisking motion (Middle Dutch wippen)."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/næ noʊ wɪp/",
-     "fastIpa": "/næ noʊ wɪp/",
-     "carefulSpeakerGuide": "NAH, no WHIP",
-     "fastSpeechFeatures": [
-      "Two falling beats; the refusal is warm, not curt, at this speed and pitch.",
-      "Nothing reduces — the answer is already three syllables."
-     ],
-     "intonationAndChunking": "Nah ↘, / no whip ↘ — offer declined, order unchanged.",
-     "keyDifference": "Careful and fluent forms coincide; the casualness lives in the word choice, not the phonetics."
-    },
-    "grammar": {
-     "structure": "Elliptical answer: refusal particle 'Nah' + negative spec phrase 'no whip' (determiner 'no' + noun).",
-     "points": [
-      {
-       "label": "Mirrored compression",
-       "excerpt": "no whip",
-       "explanation": "Question and answer share one grammar: 'Whip?' / 'No whip.' The spec system lets both sides speak in fragments because the drink under construction supplies the rest."
-      }
-     ]
-    },
-    "naturalSpeechIpa": "/næ noʊ wɪp/",
-    "imagePrompt": "Photorealistic photo of a customer waving off whipped cream with a casual 'nah' at a café counter, smiling, bright light, close medium shot, no readable text, no logos."
-   },
-   "sourceText": "Nayh, no whip."
-  },
-  {
-   "id": "14",
-   "text": "And can I also grab an almond croissant?",
-   "speaker": "顾客",
-   "ipa": "/ən kənaɪ ˈɔlsoʊ ɡræb ən ˈɑmənd krwɑˈsɑnt/",
-   "image": "rednote/live-lep064/14.webp",
-   "sourcePanels": [
-    31
-   ],
-   "focus": "grab an almond croissant",
-   "analysis": {
-    "translation": "另外，能再给我来一个杏仁可颂吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the add-on order. 'Grab' is the casual American verb for picking up a ready item — food from a case, a coffee on the way out — and 'And can I also…' chains the addition to the completed drink order. The croissant is the episode's final vocabulary gift: 'almond croissant' with its French-borrowed pronunciation.",
-     "evidence": [
-      "'grab' for ready-made items contrasts with ordering made-to-order drinks: you grab a croissant, a bottle, a napkin.",
-      "'And can I also…' is the standard add-on opener after a main order."
-     ]
-    },
-    "terms": [
-     {
-      "term": "grab",
-      "chinese": "顺手拿；来一个",
-      "ipa": "/ɡræb/",
-      "originalMeaning": "To take quickly and casually. In food contexts: grab a coffee, grab lunch, grab a croissant. It implies the item is ready and the action is light — the opposite of a production order.",
-      "synonyms": [
-       "pick up",
-       "get (neutral)"
-      ],
-      "antonyms": [
-       "order (for made items)",
-       "make (production)"
-      ],
-      "examples": [
-       "And can I also grab an almond croissant?",
-       "Let me grab a water while we wait."
-      ],
-      "historicalEvolution": "Grab is probably from Middle Dutch grabben, 'to snatch' — the quick hand motion is still in the word."
-     },
-     {
-      "term": "almond croissant",
-      "chinese": "杏仁可颂",
-      "ipa": "/ˈɑmənd krwɑˈsɑnt/",
-      "originalMeaning": "The café pastry: a croissant with almond filling and sliced almonds. Pronunciation traps: 'almond' often drops its l (/ˈɑmənd/) and 'croissant' keeps a French-style /krwɑˈsɑnt/ in American cafés.",
-      "synonyms": [
-       "butter croissant (plain)",
-       "pain au chocolat (the other case classic)"
-      ],
-      "antonyms": [],
-      "examples": [
-       "Can I also grab an almond croissant?",
-       "The almond croissant is warmed up."
-      ],
-      "historicalEvolution": "Croissant is French for 'crescent' — the moon-shape named the pastry; almond descends from Latin amygdala via French amande."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ən kæn aɪ ˈɔlsoʊ ɡræb ən ˈɑmənd krwɑˈsɑnt/",
-     "fastIpa": "/ən kənaɪ ˈɔlsoʊ ɡræb ən ˈɑmənd krwɑˈsɑnt/",
-     "carefulSpeakerGuide": "And can I AL-so GRAB an AL-mond crois-SANT?",
-     "fastSpeechFeatures": [
-      "'And can I' links toward /ən kənaɪ/; 'croissant' takes the final stress in American pronunciation.",
-      "The add-on rises like a question even though it is a request for action."
-     ],
-     "intonationAndChunking": "And can I also grab / an almond croissant? ↗ — the afterthought that isn't one.",
-     "keyDifference": "Fluent delivery compresses the frame and savors the pastry name — the new item gets full articulation."
-    },
-    "grammar": {
-     "structure": "Interrogative add-on: conjunction 'And' + modal question 'can I also grab' + object 'an almond croissant' (adjective + noun).",
-     "points": [
-      {
-       "label": "Add-on chaining",
-       "excerpt": "And can I also grab",
-       "explanation": "'And' plus 'also' double-mark the addition — redundant on paper, natural in speech, where the order's phases need audible joints."
-      }
-     ]
-    },
-    "naturalSpeechIpa": "/ən kənaɪ ˈɔlsoʊ ɡræb ən ˈɑmənd krwɑˈsɑnt/",
-    "imagePrompt": "Photorealistic photo of a customer at a café counter asking to also grab an almond croissant from the pastry case while her latte is made, bright light, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "15",
-   "text": "That's it, thanks.",
-   "speaker": "顾客",
-   "ipa": "/ðæts ɪt θæŋks/",
-   "image": "rednote/live-lep064/15.webp",
-   "sourcePanels": [
-    34
-   ],
-   "focus": "That's it",
-   "analysis": {
-    "translation": "就这些了，谢谢。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the order-closing formula, answering the barista's final 'Anything else?'. 'That's it' declares the list complete; it is the customer's half of the closing pair (question: 'Anything else?' — answer: 'That's it, thanks'). Learn the pair as one unit and every American counter transaction ends smoothly.",
-     "evidence": [
-      "'That's it' closes orders, instructions and lists — its tone decides whether it means 'complete' or 'enough!'.",
-      "Here it is warm: followed by 'thanks', at a counter, after a successful order."
-     ]
-    },
-    "terms": [
-     {
-      "term": "that's it",
-      "chinese": "就这些；就是这样",
-      "ipa": "/ðæts ɪt/",
-      "originalMeaning": "The completion formula. At counters it ends the order; with directions it confirms understanding ('That's it — you found it'); shouted, it can mean 'enough'. Context and tone carry the difference.",
-      "synonyms": [
-       "that's all",
-       "that'll do"
-      ],
-      "antonyms": [
-       "one more thing (the opener it cancels)"
-      ],
-      "examples": [
-       "That's it, thanks.",
-       "Anything else? — No, that's it."
-      ],
-      "historicalEvolution": "It descends from Old English hit/þæt formulas of pointing — 'that (is) it' presents the thing as complete and identified."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ðæts ɪt θæŋks/",
-     "fastIpa": "/ðæts ɪt θæŋks/",
-     "carefulSpeakerGuide": "That's IT, THANKS",
-     "fastSpeechFeatures": [
-      "Two short falls; the transaction closes in under a second.",
-      "'thanks' is light — the gratitude is routine, not deep."
-     ],
-     "intonationAndChunking": "That's it ↘, / thanks ↘ — list closed, courtesy paid.",
-     "keyDifference": "Careful and fluent forms coincide; the formula's ease is its correctness."
-    },
-    "grammar": {
-     "structure": "Elliptical closing: 'That's it' (demonstrative + copula + pronoun) + gratitude formula 'thanks'.",
-     "points": [
-      {
-       "label": "Closing pair",
-       "excerpt": "That's it, thanks",
-       "explanation": "Paired with 'Anything else?', this is the full closing ritual of the counter — the same episode opened with the pair's first half in the Beginner section."
-      }
-     ]
-    },
-    "naturalSpeechIpa": "/ðæts ɪt θæŋks/",
-    "imagePrompt": "Photorealistic photo of a customer at a café counter signaling that her order is complete with a smile, latte and croissant before her, bright light, close medium shot, no readable text, no logos."
-   }
-  }
- ],
- "sourceUrl": "https://www.rednote.com/discovery/item/6a2df6fa000000002202a025?type=video&xsec_token=ABjdhrUjirICEm4ujHzoGX1tFgMf5_MMdoVJqva097Pb8=&xsec_source=pc_share"
+    }
+  ],
+  "sourceUrl": "https://www.rednote.com/discovery/item/6a2df6fa000000002202a025?type=video&xsec_token=ABjdhrUjirICEm4ujHzoGX1tFgMf5_MMdoVJqva097Pb8=&xsec_source=pc_share"
 }

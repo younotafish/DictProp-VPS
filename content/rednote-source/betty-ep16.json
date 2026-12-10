@@ -13,7 +13,7 @@
       "id": "01",
       "text": "Watch this.",
       "speaker": "Betty",
-      "ipa": "/wɑtʃ ðɪs/",
+      "ipa": "/ˈwɑtʃ ðɪs/",
       "image": "rednote/betty-ep16/01.webp",
       "sourcePanels": [
         1
@@ -22,62 +22,61 @@
       "analysis": {
         "translation": "看好了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Watch this' is the standard American teaser before showing or doing something: a magician's line, a sports dare, and a video hook all in one. Here it previews the goggles look that the ending pays off.",
+          "status": "shared",
+          "explanation": "Yes — a natural, universal two-word hook for drawing attention to what is about to happen.",
           "evidence": [
-            "'Watch this' is the fixed American pre-performance formula, from playgrounds to presentations.",
-            "As a two-word imperative it works as a video hook exactly the way American creators open clips.",
-            "The confident tone (not a request) is what distinguishes it from 'look at this'."
+            "\"Watch this\" is the standard way to announce a demonstration or a stunt.",
+            "The stress normally falls on \"this\" when promising something impressive, or on \"watch\" when urging attention."
           ]
         },
         "terms": [
           {
-            "term": "watch this",
-            "chinese": "看好了、瞧这个",
-            "ipa": "/wɑtʃ ðɪs/",
-            "originalMeaning": "An imperative used to direct attention to something the speaker is about to do or reveal. It promises a payoff — a trick, a stunt, or, here, an absurd costume reveal.",
+            "term": "Watch this",
+            "chinese": "看好了；瞧我的",
+            "ipa": "/ˈwɑtʃ ˈðɪs/",
+            "originalMeaning": "A set phrase telling someone to pay attention to something you are about to show or do; here it teases the result shown at the end of the video.",
             "synonyms": [
               "check this out",
-              "get a load of this"
+              "get a load of this",
+              "look at this"
             ],
             "antonyms": [],
             "examples": [
-              "Watch this — I can flip the bottle onto the table.",
-              "Watch this: the whole shelf folds into a desk."
+              "Watch this — I can flip the pancake without a spatula.",
+              "Hey, watch this, the dog can open the door by himself."
             ],
-            "historicalEvolution": "'Watch' comes from Old English 'wæccan' (to be awake, keep guard); the showman's 'watch this' formula spread with 19th-century stage magic and vaudeville."
+            "historicalEvolution": "A simple imperative of \"watch\" (Old English \"wæccan\", to stay awake, keep guard); its use as a stand-alone attention-grabber is ordinary modern speech."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wɑtʃ ðɪs/",
-          "fastIpa": "/wɑtʃ ðɪs/",
-          "carefulSpeakerGuide": "WATCH this",
+          "slowIpa": "/ˈwɑtʃ ˈðɪs/",
+          "fastIpa": "/ˈwɑtʃ ðɪs/",
+          "carefulSpeakerGuide": "WATCH THIS",
           "fastSpeechFeatures": [
-            "The affricate [tʃ] of 'watch' is released straight into 'this' with no gap.",
-            "Stress sits on 'watch'; 'this' is short and deictic, pointing at the screen."
+            "\"watch this\": /tʃ/ runs directly into /ð/ with no gap, and \"this\" is slightly lighter."
           ],
-          "intonationAndChunking": "Watch this ↗. A rising, inviting contour — a hook, not a statement.",
-          "keyDifference": "Nothing reduces in two words; fluent delivery is marked by the brisk, confident rise."
+          "intonationAndChunking": "WATCH this ↘ — one short group; focus on \"watch\", inviting the viewer to look.",
+          "keyDifference": "Carefully, both words carry equal stress; fluently \"watch\" dominates and \"this\" attaches to it."
         },
         "grammar": {
-          "structure": "A bare imperative: verb 'Watch' plus demonstrative object 'this', with the subject 'you' understood.",
+          "structure": "Imperative clause: verb \"Watch\" + object pronoun \"this\".",
           "points": [
             {
-              "label": "Imperative with demonstrative object",
-              "excerpt": "Watch this",
-              "explanation": "'This' points at what is on screen or about to happen. The omitted subject is the viewer, which is why the line works as a direct address to the audience."
+              "label": "Imperative",
+              "excerpt": "Watch this.",
+              "explanation": "The base verb with no subject gives a direct instruction; \"this\" points forward to what is coming, so the line works as a teaser."
             }
           ]
         },
-        "naturalSpeechIpa": "/wɑtʃ ðɪs/",
-        "imagePrompt": "Photorealistic 16:9 photograph, a woman in a kitchen wearing swimming goggles and holding a knife over an onion, grinning at the camera like she is about to perform a trick, natural light, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman in a kitchen grinning and pointing toward the camera with one hand while holding a pair of swimming goggles behind her back with the other, an onion and knife on the cutting board in front of her, bright daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwɑtʃ ðɪs/"
       }
     },
     {
       "id": "02",
       "text": "Ah, my eyes — it stings so bad.",
       "speaker": "Betty",
-      "ipa": "/ɑ, maɪ aɪz — ɪt stɪŋz soʊ bæd/",
+      "ipa": "/ɑ maɪ ˈaɪz ɪʔ ˈstɪŋz soʊ ˈbæd/",
       "image": "rednote/betty-ep16/02.webp",
       "sourcePanels": [
         2,
@@ -85,164 +84,189 @@
       ],
       "focus": "sting",
       "analysis": {
-        "translation": "啊，我的眼睛——刺痛得要命。",
+        "translation": "啊，我的眼睛——辣死了。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — 'sting' is the exact American verb for the sharp pain of onion fumes, a bee sting, or antiseptic on a cut. 'So bad' as an intensifier is colloquial spoken American; careful grammar would use 'so badly', but 'it hurts so bad' is what Americans actually say.",
+          "explanation": "Yes — natural casual American speech; \"so bad\" as an intensifying adverb is characteristic of informal American English.",
           "evidence": [
-            "'Sting' covers sharp, smarting pain from insects, chemicals, and onion vapor in American usage.",
-            "'So bad' as an adverbial intensifier is widespread in informal American speech despite prescriptive preference for 'badly'.",
-            "The fragment 'my eyes' as a pain cry (with 'ah') mirrors natural exclamations."
+            "\"stings\" is the exact verb for the sharp, burning pain onion fumes cause in the eyes.",
+            "\"so bad\" (rather than \"so badly\" or \"so much\") is informal and especially common in American speech.",
+            "\"it stings\" uses \"it\" for the sensation itself, which is idiomatic even after the plural \"my eyes\"; \"they sting so bad\" is equally natural."
           ]
         },
         "terms": [
           {
             "term": "sting",
-            "chinese": "刺痛、蜇痛",
+            "chinese": "刺痛；辣（眼睛）",
             "ipa": "/stɪŋ/",
-            "originalMeaning": "To cause a sharp, smarting pain, or to feel such pain. Bees sting, antiseptic stings a cut, onion fumes sting the eyes, and a harsh remark can sting. It is the umbrella verb for short, sharp pain — unlike the dull ache of 'ache'.",
+            "originalMeaning": "To cause or feel a sharp, burning, smarting pain, as from an insect, smoke or chemicals; here onion fumes make the eyes burn.",
             "synonyms": [
-              "smart",
-              "burn"
+              "burn",
+              "smart"
             ],
             "antonyms": [
-              "soothe",
-              "comfort"
+              "soothe"
             ],
             "examples": [
-              "The shampoo got in my eyes and it stings.",
-              "His comment stung more than he realized."
+              "The shampoo got in my eyes and it stung like crazy.",
+              "Hand sanitizer really stings if you have a paper cut."
             ],
-            "historicalEvolution": "'Sting' comes from Old English 'stingan' (to pierce with a sharp point); the noun for an insect's weapon and the verb for the pain it causes have been paired since the earliest English."
+            "historicalEvolution": "From Old English \"stingan\", to pierce; first used of insects and plants, later of any sharp burning pain and, figuratively, of hurtful words."
+          },
+          {
+            "term": "so bad",
+            "chinese": "厉害得要命；特别（难受）",
+            "ipa": "/soʊ ˈbæd/",
+            "originalMeaning": "Informal intensifier meaning \"very much\" or \"extremely\"; here it says how intense the stinging is.",
+            "synonyms": [
+              "really badly",
+              "like crazy",
+              "so much"
+            ],
+            "antonyms": [
+              "a little",
+              "barely"
+            ],
+            "examples": [
+              "My back hurts so bad after that flight.",
+              "I want those concert tickets so bad."
+            ],
+            "historicalEvolution": "\"Bad\" as an adverb in place of \"badly\" has been recorded since the 17th century and is now especially common in informal American English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɑ, maɪ aɪz, ɪt stɪŋz soʊ bæd/",
-          "fastIpa": "/ɑ, maɪ aɪz — ɪt stɪŋz soʊ bæd/",
+          "slowIpa": "/ɑ | maɪ ˈaɪz | ɪt ˈstɪŋz soʊ ˈbæd/",
+          "fastIpa": "/ɑ maɪ ˈaɪz ɪʔ ˈstɪŋz soʊ ˈbæd/",
           "carefulSpeakerGuide": "AH / my EYES / it STINGS so BAD",
           "fastSpeechFeatures": [
-            "The diphthongs in 'my eyes' glide together: [maɪ aɪz] with no break.",
-            "'It stings' links the [t] into the [st] cluster tightly.",
-            "'So bad' is stretched for complaint effect, the vowel of 'bad' lengthened."
+            "\"it stings\": the /t/ of \"it\" is a glottal stop before /s/.",
+            "\"stings\": the /ŋ/ is followed directly by voiced /z/.",
+            "\"bad\": the vowel /æ/ is long and drawn out for emphasis."
           ],
-          "intonationAndChunking": "Ah / my eyes / it stings so bad ↘. Focus lands on 'stings so bad', the complaint itself.",
-          "keyDifference": "Careful speech separates each fragment; fluent speech glides 'my eyes' into one sweep and lengthens 'bad' for drama."
+          "intonationAndChunking": "AH ↘ / my EYES ↘ / it STINGS so BAD ↘ — three groups; focus on \"bad\", stretched out in pain.",
+          "keyDifference": "Carefully, there are clear pauses between the three groups and \"it\" has a full /t/; fluently the groups run together and \"it\" becomes /ɪʔ/."
         },
         "grammar": {
-          "structure": "An interjection ('Ah') and a fragment ('my eyes') followed by a full clause: subject 'it', verb 'stings', and the intensifier phrase 'so bad'.",
+          "structure": "Interjection \"Ah\" + noun-phrase fragment \"my eyes\" + dash + main clause \"it stings so bad\".",
           "points": [
             {
-              "label": "Dummy subject for a sensation",
-              "excerpt": "it stings",
-              "explanation": "'It' does not refer to a named object; it stands for the whole situation (the onion vapor on her eyes). English uses this light 'it' for pains and conditions ('It hurts', 'It itches')."
+              "label": "Noun phrase fragment",
+              "excerpt": "my eyes",
+              "explanation": "A noun phrase standing alone names the source of pain before the full clause explains it, mimicking a spontaneous reaction."
             },
             {
-              "label": "Colloquial 'so bad' as intensifier",
-              "excerpt": "stings so bad",
-              "explanation": "Standard written English prefers 'so badly', but spoken American widely uses 'bad' as a flat adverb after verbs of feeling (hurt so bad, want it so bad). It is informal, not wrong, in conversation."
+              "label": "Ambient it",
+              "excerpt": "it stings",
+              "explanation": "\"It\" refers to the sensation or situation rather than to \"eyes\", which is why it is singular; \"they sting\" would make the eyes the subject."
+            },
+            {
+              "label": "Flat adverb (informal)",
+              "excerpt": "so bad",
+              "explanation": "\"Bad\" modifies the verb as an adverb; formal writing would use \"so badly\" or \"so much\", but \"so bad\" is the natural casual choice."
             }
           ]
         },
-        "naturalSpeechIpa": "/ɑ, maɪ aɪz — ɪt stɪŋz soʊ bæd/",
-        "imagePrompt": "Photorealistic 16:9 photograph, a woman squeezing her eyes shut and fanning them with her hands over a cutting board with a halved onion, tears forming, kitchen background, natural light, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young woman at a kitchen counter squeezing her watering eyes shut and turning her face away from a half-chopped onion on a cutting board, knife still in hand, bright window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɑ maɪ ˈaɪz ɪʔ ˈstɪŋz soʊ ˈbæd/"
       }
     },
     {
       "id": "03",
       "text": "I'm literally crying over an onion.",
       "speaker": "Betty",
-      "ipa": "/aɪm ˈlɪtərəli ˈkraɪɪŋ ˈoʊvɚ ən ˈʌnjən/",
+      "ipa": "/aɪm ˈlɪɾɚəli ˈkraɪɪŋ oʊvɚ ə ˈnʌnjən/",
       "image": "rednote/betty-ep16/03.webp",
       "sourcePanels": [
         4
       ],
       "focus": "crying over",
       "analysis": {
-        "translation": "我真的在为一颗洋葱流泪。",
+        "translation": "我真的被一颗洋葱弄哭了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — and the joke depends on 'literally' being accurate for once: she really is crying, and the cause really is an onion. 'Cry over' is the standard American preposition pattern (as in the proverb 'cry over spilled milk').",
+          "status": "shared",
+          "explanation": "Yes — natural, with a playful echo of \"crying over spilled milk\"; \"literally\" is used correctly here because she really is crying.",
           "evidence": [
-            "'Cry over something' is the fixed pattern for shedding tears because of something.",
-            "American 'literally' is famously used as an intensifier, but here it is used in its strict sense, which is the humor.",
-            "The progressive 'I'm crying' reports the tears as visibly in progress."
+            "\"crying over\" normally means crying about something upsetting, so applying it to an onion is wry self-mockery.",
+            "\"literally\" here is literal (real tears), though it also does the casual intensifying job common in American speech.",
+            "\"an onion\" uses the indefinite article to stress how trivial the cause is."
           ]
         },
         "terms": [
           {
-            "term": "cry over",
-            "chinese": "为……哭泣、因……落泪",
-            "ipa": "/kraɪ ˈoʊvər/",
-            "originalMeaning": "To shed tears because of something. The proverb 'don't cry over spilled milk' uses it for pointless regret; here the tears are physical (onion fumes) rather than emotional, which is the joke.",
+            "term": "cry over (something)",
+            "chinese": "为……哭",
+            "ipa": "/ˈkraɪ ˈoʊvɚ/",
+            "originalMeaning": "To cry because of or about something, often implying it is not worth tears; here she jokes that an onion has reduced her to tears.",
             "synonyms": [
-              "weep over",
-              "shed tears over"
+              "cry about",
+              "get upset about"
             ],
             "antonyms": [
-              "laugh off"
+              "laugh off",
+              "shrug off"
             ],
             "examples": [
-              "There's no use crying over a broken phone.",
-              "She cried over the letter for an hour."
+              "Don't cry over him — he wasn't worth it.",
+              "I cried over the ending of that movie for an hour."
             ],
-            "historicalEvolution": "'Cry' comes from Old French 'crier' (to shout) from Latin 'quiritare'; its sense narrowed from shouting to weeping in Middle English, and 'cry over' for grieving about something is attested for centuries, proverb included."
+            "historicalEvolution": "\"Over\" in the sense \"about, concerning\" with verbs of emotion is long-standing; the proverb \"no use crying over spilt milk\" is recorded from the 17th century."
           },
           {
             "term": "literally",
-            "chinese": "真的、确确实实（字面意义上）",
-            "ipa": "/ˈlɪtərəli/",
-            "originalMeaning": "In the strict, actual sense of the words — not figuratively. Modern American speech also uses it as a loose intensifier ('I literally died laughing'), but in this sentence it is precise: the crying is real.",
+            "chinese": "真的；简直",
+            "ipa": "/ˈlɪtɚəli/",
+            "originalMeaning": "In the exact, non-figurative sense; also widely used informally as an intensifier. Here both readings fit, since her tears are real.",
             "synonyms": [
               "actually",
-              "truly"
+              "really"
             ],
             "antonyms": [
               "figuratively",
               "metaphorically"
             ],
             "examples": [
-              "The box was literally too heavy to lift.",
-              "He literally ran out of the room."
+              "The concert was literally next door, so we walked.",
+              "I literally just got home when you called."
             ],
-            "historicalEvolution": "'Literally' comes from Latin 'littera' (a letter) — 'to the letter'. Its intensifier use is centuries old despite modern complaints, but careful speakers still reserve it for cases, like this one, where the literal reading is true."
+            "historicalEvolution": "From Latin \"littera\", letter; the intensifying, non-literal use has been recorded since the 18th century and became very common in 20th-century casual speech."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm ˈlɪtərəli ˈkraɪɪŋ ˈoʊvər ən ˈʌnjən/",
-          "fastIpa": "/aɪm ˈlɪtərəli ˈkraɪɪŋ ˈoʊvɚ ən ˈʌnjən/",
-          "carefulSpeakerGuide": "I'm LIT-er-al-ly CRY-ing O-ver an ON-ion",
+          "slowIpa": "/aɪm ˈlɪtɚəli ˈkraɪɪŋ ˈoʊvɚ ən ˈʌnjən/",
+          "fastIpa": "/aɪm ˈlɪɾɚəli ˈkraɪɪŋ oʊvɚ ə ˈnʌnjən/",
+          "carefulSpeakerGuide": "i'm LIT-er-al-ly CRY-ing O-ver an ON-ion",
           "fastSpeechFeatures": [
-            "'Literally' compresses toward three syllables in fluent speech, [ˈlɪtərəli] → near 'LIT-ruh-lee'.",
-            "'Over an' links into [ˈoʊvɚən], the r bridging the words.",
-            "'An' before 'onion' reduces to [ən]."
+            "\"literally\": the /t/ flaps, /ˈlɪɾɚəli/, and many speakers shorten it to /ˈlɪɾɚli/.",
+            "\"an onion\": the /n/ of \"an\" moves onto \"onion\", /ə ˈnʌnjən/.",
+            "\"over\": unstressed and lighter in fluent speech."
           ],
-          "intonationAndChunking": "I'm literally crying / over an onion ↘. Focus falls on 'an onion', the absurdly small cause of the tears.",
-          "keyDifference": "Careful speech gives 'literally' four full syllables and 'over' a full vowel; fluent speech compresses 'literally' and links 'over an' with the r."
+          "intonationAndChunking": "I'm LITerally CRYing over an ONion ↘ — one group; focus on \"onion\", the absurd cause, with emphatic stress on \"literally\".",
+          "keyDifference": "Carefully, \"literally\" has a clear /t/ and \"an onion\" is two separate words; fluently the /t/ flaps and \"an onion\" sounds like \"a nonion\"."
         },
         "grammar": {
-          "structure": "A present-progressive clause: subject 'I', contracted 'am', adverb 'literally', participle phrase 'crying over an onion' with the prepositional object.",
+          "structure": "Main clause: subject \"I\" + present progressive \"'m ... crying\" + adverb \"literally\" + prepositional phrase \"over an onion\".",
           "points": [
             {
-              "label": "Progressive for a visible ongoing state",
+              "label": "Present progressive",
               "excerpt": "I'm literally crying",
-              "explanation": "The progressive presents the crying as happening right now in front of the viewer. The adverb 'literally' sits between the auxiliary and the participle, its standard position."
+              "explanation": "The progressive describes what is happening right now; \"literally\" sits between the auxiliary and the participle, the normal position for a focusing adverb."
             },
             {
-              "label": "'Over' marking the cause of emotion",
-              "excerpt": "crying over an onion",
-              "explanation": "Emotion verbs take 'over' for their cause or object (cry over, laugh over, argue over). Dropping 'over' would change the meaning entirely ('crying an onion' is impossible)."
+              "label": "Preposition of cause",
+              "excerpt": "over an onion",
+              "explanation": "\"Over\" after verbs of emotion means \"about\" or \"because of\" (\"fight over\", \"worry over\"); \"because of an onion\" would be plainer and less idiomatic."
             }
           ]
         },
-        "naturalSpeechIpa": "/aɪm ˈlɪtərəli ˈkraɪɪŋ ˈoʊvɚ ən ˈʌnjən/",
-        "imagePrompt": "Photorealistic 16:9 photograph, a woman with tears streaming down her cheeks standing over a single chopped onion on a cutting board, half laughing at herself, kitchen background, natural light, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young woman laughing through real tears at a kitchen counter, wiping her cheek with her wrist while holding a knife over a halved onion, warm daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪm ˈlɪɾɚəli ˈkraɪɪŋ oʊvɚ ə ˈnʌnjən/"
       }
     },
     {
       "id": "04",
       "text": "OK, enough.",
       "speaker": "Betty",
-      "ipa": "/oʊˈkeɪ, ɪˈnʌf/",
+      "ipa": "/oʊˈkeɪ əˈnʌf/",
       "image": "rednote/betty-ep16/04.webp",
       "sourcePanels": [
         5,
@@ -250,129 +274,145 @@
       ],
       "focus": "enough",
       "analysis": {
-        "translation": "好，够了。",
+        "translation": "行了，够了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'OK, enough' (or 'Enough!') is the natural American way to call a halt to something, said to others or, as here, to oneself. The same caption card stays on screen across two actions in the video; it is one sentence, not two.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; a short way of saying \"That's enough\" when deciding to stop putting up with something.",
           "evidence": [
-            "'Enough' as a standalone command is standard American spoken usage.",
-            "The softening 'OK' before it is a typical discourse marker when someone changes course.",
-            "'Enough is enough' is the stronger doubled variant of the same formula."
+            "\"enough\" alone as an exclamation is a standard clipped form of \"That's enough\".",
+            "\"OK\" here marks a decision point rather than agreement."
           ]
         },
         "terms": [
           {
             "term": "enough",
-            "chinese": "够了、到此为止",
+            "chinese": "够了",
             "ipa": "/ɪˈnʌf/",
-            "originalMeaning": "As a standalone exclamation, 'enough' means the limit has been reached and the activity must stop. Said to oneself it marks a turning point: stop suffering, start fixing.",
+            "originalMeaning": "Used alone as an exclamation, it means \"stop; I won't take any more\"; here Betty decides she has suffered enough from the onion.",
             "synonyms": [
+              "that's enough",
               "that's it",
-              "cut it out"
+              "I'm done"
             ],
             "antonyms": [
-              "keep going",
-              "more"
+              "keep going"
             ],
             "examples": [
-              "OK, enough — let's take a break.",
-              "Enough. We're leaving now."
+              "Enough! You two can finish this argument outside.",
+              "OK, enough scrolling — I'm going to bed."
             ],
-            "historicalEvolution": "'Enough' comes from Old English 'genog' (sufficient); its use as a one-word command to stop is a natural shortening of 'That is enough', common in English for centuries."
+            "historicalEvolution": "From Old English \"genog\", sufficient; its use as a stand-alone command to stop goes back centuries."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊˈkeɪ, ɪˈnʌf/",
-          "fastIpa": "/oʊˈkeɪ, ɪˈnʌf/",
+          "slowIpa": "/oʊˈkeɪ | ɪˈnʌf/",
+          "fastIpa": "/oʊˈkeɪ əˈnʌf/",
           "carefulSpeakerGuide": "o-KAY / e-NOUGH",
           "fastSpeechFeatures": [
-            "A short pause after 'OK' performs the decision; 'enough' falls decisively.",
-            "The final [f] of 'enough' is released cleanly to close the beat."
+            "\"enough\": the first vowel reduces to schwa, /əˈnʌf/.",
+            "\"OK\": stress falls on the second syllable, /oʊˈkeɪ/."
           ],
-          "intonationAndChunking": "OK / enough ↘. Two beats: the decision marker, then the halt.",
-          "keyDifference": "There is little reduction; the fluent trait is timing — the pause that turns a word into a turning point."
+          "intonationAndChunking": "oKAY ↘ / eNOUGH ↘ — two short groups, both falling firmly; focus on \"enough\".",
+          "keyDifference": "Carefully, \"enough\" begins with /ɪ/ and there is a clear pause; fluently it begins with a schwa and follows \"OK\" almost at once."
         },
         "grammar": {
-          "structure": "A fragment: discourse marker 'OK' plus the quantifier 'enough' standing alone as an exclamation, with the full clause ('That is enough') understood.",
+          "structure": "Discourse marker \"OK\" + elliptical exclamation \"enough\".",
           "points": [
             {
-              "label": "Quantifier as a complete utterance",
+              "label": "Ellipsis",
               "excerpt": "enough",
-              "explanation": "'Enough' normally modifies nouns or follows adjectives (enough time, big enough), but as a standalone utterance it elliptically asserts that the amount of suffering is sufficient — no more is needed or wanted."
+              "explanation": "Short for \"That's enough\"; the pronoun and verb are dropped because the meaning is clear from the situation."
             }
           ]
         },
-        "naturalSpeechIpa": "/oʊˈkeɪ, ɪˈnʌf/",
-        "imagePrompt": "Photorealistic 16:9 photograph, a woman pressing her palms over her stinging eyes at a kitchen counter, then turning decisively toward a drawer, natural light, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman putting down a knife beside a half-chopped onion and raising one palm in a decisive stop gesture, eyes red and teary, bright kitchen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊˈkeɪ əˈnʌf/"
       }
     },
     {
       "id": "05",
       "text": "This is how you cook an onion.",
       "speaker": "Betty",
-      "ipa": "/ðɪs ɪz haʊ jə kʊk ən ˈʌnjən/",
+      "ipa": "/ˈðɪsɪz ˈhaʊ jə ˈkʊkə ˈnʌnjən/",
       "image": "rednote/betty-ep16/05.webp",
       "sourcePanels": [
         8
       ],
       "focus": "This is how you",
       "analysis": {
-        "translation": "切洋葱就得这样。",
+        "translation": "洋葱就得这么处理。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'This is how you...' is the standard American tutorial frame for demonstrating the right way to do something, from cooking shows to DIY videos. 'Cook an onion' loosely covers preparing it; context (knife, goggles) makes the chopping sense clear.",
+          "status": "shared",
+          "explanation": "Yes — natural wording; \"This is how you...\" is the standard demonstration formula. Because the goggles solve the cutting problem, \"This is how you cut an onion\" or \"chop an onion\" would be the more precise verb.",
           "evidence": [
-            "'This is how you + verb' is the default American demonstration formula.",
-            "The generic 'you' (anyone, one) rather than 'I' marks it as instruction, not narration.",
-            "Demonstrative 'this' points at the method being shown on screen."
+            "\"This is how you\" + verb is the everyday way to present a method or trick.",
+            "\"you\" is generic (anyone), not Betty's audience specifically.",
+            "\"cook\" is a loose fit for the cutting step; \"cut\" or \"chop\" names what the goggles actually help with."
           ]
         },
         "terms": [
           {
-            "term": "this is how you",
-            "chinese": "……就得这么干（教学句式）",
-            "ipa": "/ðɪs ɪz haʊ ju/",
-            "originalMeaning": "A fixed demonstration frame: 'this' presents the visible method, 'how' introduces the manner, and generic 'you' addresses anyone who would do the task. It claims authority — this is the correct way.",
+            "term": "This is how you (do something)",
+            "chinese": "……就该这么做",
+            "ipa": "/ˈðɪs ɪz ˈhaʊ ju/",
+            "originalMeaning": "A formula for showing or announcing the right method, often with a touch of pride; here Betty presents her swim-goggle trick.",
             "synonyms": [
               "here's how you",
               "the trick is to"
             ],
             "antonyms": [],
             "examples": [
-              "This is how you fold a fitted sheet.",
-              "This is how you poach an egg without breaking it."
+              "This is how you fold a fitted sheet, finally.",
+              "Watch closely — this is how you parallel park."
             ],
-            "historicalEvolution": "The frame builds on the old demonstrative use of 'this' for something present to the senses; its career as a tutorial formula exploded with instructional television and later online video."
+            "historicalEvolution": "A plain combination of demonstrative \"this\", \"how\" and generic \"you\"; generic \"you\" has largely replaced formal \"one\" in modern speech."
+          },
+          {
+            "term": "cook",
+            "chinese": "做（菜）；料理",
+            "ipa": "/kʊk/",
+            "originalMeaning": "To prepare food by heating, or loosely to prepare a dish; here used loosely for handling the onion.",
+            "synonyms": [
+              "prepare",
+              "make"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'm going to cook pasta tonight.",
+              "He doesn't cook much, but he makes great eggs."
+            ],
+            "historicalEvolution": "The verb comes from the noun \"cook\" (Old English \"coc\", from Latin \"coquus\"); used as a verb since late Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðɪs ɪz haʊ ju kʊk ən ˈʌnjən/",
-          "fastIpa": "/ðɪs ɪz haʊ jə kʊk ən ˈʌnjən/",
+          "slowIpa": "/ˈðɪs ɪz ˈhaʊ ju ˈkʊk ən ˈʌnjən/",
+          "fastIpa": "/ˈðɪsɪz ˈhaʊ jə ˈkʊkə ˈnʌnjən/",
           "carefulSpeakerGuide": "THIS is HOW you COOK an ON-ion",
           "fastSpeechFeatures": [
-            "Generic 'you' reduces to [jə] in fluent delivery.",
-            "'Cook an' links the [k] straight into the article [ən]."
+            "\"This is\": linked into one unit, /ˈðɪsɪz/.",
+            "\"you\": weakened to /jə/.",
+            "\"cook an onion\": /k/ links into \"an\", and the /n/ of \"an\" moves onto \"onion\", /ˈkʊkə ˈnʌnjən/."
           ],
-          "intonationAndChunking": "This is how you cook an onion ↘. Focus falls on 'this' at the start (the method) and 'onion' at the end.",
-          "keyDifference": "Careful speech gives 'you' its full vowel; fluent speech reduces it to a schwa and links 'cook an onion' into one run."
+          "intonationAndChunking": "THIS is how you COOK an ONion ↘ — one group; focus on \"this\" (the method she is showing), ending in a confident fall.",
+          "keyDifference": "Carefully, \"you\" and \"an\" are full; fluently \"you\" becomes /jə/ and \"cook an onion\" runs together as \"cook-a-nonion\"."
         },
         "grammar": {
-          "structure": "A declarative clause: subject 'This', copula 'is', and a manner clause 'how you cook an onion' as the complement.",
+          "structure": "Main clause: subject \"This\" + linking verb \"is\" + wh-clause complement \"how you cook an onion\" (subject \"you\" + verb \"cook\" + object \"an onion\").",
           "points": [
             {
-              "label": "Generic 'you' in instructions",
+              "label": "Wh-clause as complement",
               "excerpt": "how you cook an onion",
-              "explanation": "This 'you' does not mean the specific viewer; it means anyone performing the task, like 'one' in formal English. American instruction overwhelmingly prefers this generic 'you'."
+              "explanation": "The \"how\" clause keeps statement word order (\"you cook\", not \"do you cook\") because it is embedded, not a question."
             },
             {
-              "label": "'How' clause as complement",
-              "excerpt": "This is how",
-              "explanation": "The 'how' clause functions like a noun phrase after 'is', naming the method. The demonstrative subject 'This' points forward to the demonstration itself."
+              "label": "Generic you",
+              "excerpt": "you",
+              "explanation": "\"You\" means people in general, the natural spoken alternative to formal \"one\"."
             }
           ]
         },
-        "naturalSpeechIpa": "/ðɪs ɪz haʊ jə kʊk ən ˈʌnjən/",
-        "imagePrompt": "Photorealistic 16:9 photograph, a woman wearing swimming goggles confidently chopping an onion on a cutting board, demonstrating the technique to the camera, kitchen background, natural light, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman wearing blue swimming goggles at a kitchen counter, confidently slicing an onion with a big proud smile, bright daylight from a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈðɪsɪz ˈhaʊ jə ˈkʊkə ˈnʌnjən/"
       }
     },
     {
@@ -380,69 +420,88 @@
       "text": "Problem solved. Let's cook.",
       "sourceText": "problem solved let's cook",
       "speaker": "Betty",
-      "ipa": "/ˈprɑbləm sɑlvd. lɛts kʊk/",
+      "ipa": "/ˈprɑbləm ˈsɑlvd lɛs ˈkʊk/",
       "image": "rednote/betty-ep16/06.webp",
       "sourcePanels": [
         9
       ],
       "focus": "Let's cook",
       "analysis": {
-        "translation": "问题解决了。做饭吧。",
+        "translation": "搞定，开做吧。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — after punctuation is restored. The original caption runs the two sentences together in lowercase with no break; spoken, 'Problem solved.' closes the fix and 'Let's cook.' opens the next activity. Both are natural American formulas.",
+          "status": "shared",
+          "explanation": "Yes — natural, upbeat casual English in any variety.",
           "evidence": [
-            "'Let's + verb' is the standard American proposal form, and 'let's cook' is a natural rallying cry.",
-            "The caption's missing punctuation and capitalization are typing shortcuts, not spoken grammar.",
-            "'Problem solved' repeats her signature closure, now followed by a genuine next step."
+            "\"Problem solved\" is the standard verbless closer announcing a fix.",
+            "\"Let's cook\" uses \"let's\" for a self-encouraging start; it also echoes the slang \"let's cook\" (let's get going)."
           ]
         },
         "terms": [
           {
-            "term": "let's",
-            "chinese": "我们……吧（提议）",
-            "ipa": "/lɛts/",
-            "originalMeaning": "The contraction of 'let us', used to propose a joint action. It includes the speaker in the plan and carries a nudge of enthusiasm: 'let's cook' means 'come on, we'll cook now'.",
+            "term": "Problem solved",
+            "chinese": "搞定",
+            "ipa": "/ˈprɑbləm ˈsɑlvd/",
+            "originalMeaning": "A short exclamation that a difficulty has been dealt with; here the goggles have fixed the onion problem.",
             "synonyms": [
-              "let us",
-              "come on, let's"
+              "sorted",
+              "fixed",
+              "there we go"
             ],
             "antonyms": [],
             "examples": [
-              "Let's start the soup while the oven heats.",
-              "Let's call it a day and cook tomorrow."
+              "The Wi-Fi's back after a restart. Problem solved.",
+              "Can't reach the shelf? Grab the step stool — problem solved."
             ],
-            "historicalEvolution": "'Let's' is the contracted form of 'let us', grammaticalized as a first-person plural imperative marker in English over the 19th century; it no longer feels like a command to a third party."
+            "historicalEvolution": "A reduced form of \"the problem is solved\"; this headline-like verbless pattern is common in modern conversation."
+          },
+          {
+            "term": "Let's cook",
+            "chinese": "开始做饭吧；开干",
+            "ipa": "/ˈlɛts ˈkʊk/",
+            "originalMeaning": "Literally, a suggestion to start cooking; in slang, \"let's get going and do this well\". Here it is literal, with a hint of the slang energy.",
+            "synonyms": [
+              "let's get cooking",
+              "let's do this",
+              "let's get started"
+            ],
+            "antonyms": [
+              "let's call it a day"
+            ],
+            "examples": [
+              "Everything's chopped and the pan's hot — let's cook.",
+              "Okay team, laptops open. Let's cook."
+            ],
+            "historicalEvolution": "\"Let's\" (from \"let us\") plus a verb is an old pattern; the slang sense of \"cook\" as performing well has been used in American music and sports talk since the 20th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈprɑbləm sɑlvd. lɛts kʊk/",
-          "fastIpa": "/ˈprɑbləm sɑlvd. lɛts kʊk/",
-          "carefulSpeakerGuide": "PROB-lem SOLVED / let's COOK",
+          "slowIpa": "/ˈprɑbləm ˈsɑlvd | ˈlɛts ˈkʊk/",
+          "fastIpa": "/ˈprɑbləm ˈsɑlvd lɛs ˈkʊk/",
+          "carefulSpeakerGuide": "PROB-lem SOLVED / LET'S COOK",
           "fastSpeechFeatures": [
-            "A full pause separates the sentences — the boundary the caption omitted.",
-            "'Let's cook' is quick and bright, the [ts] of 'let's' snapping into 'cook'."
+            "\"Let's\": the /t/ often drops, giving /lɛs/.",
+            "\"solved\": the final /d/ is lightly released before the pause."
           ],
-          "intonationAndChunking": "Problem solved ↘ / Let's cook ↗. The fall closes the problem; the lighter rise on 'let's cook' opens the next scene with energy.",
-          "keyDifference": "Careful delivery stresses each word; fluent delivery keeps the pause but lightens 'let's' into a single quick beat."
+          "intonationAndChunking": "Problem SOLVED ↘ / let's COOK ↘ — two brisk groups, each falling; focus on \"solved\" and \"cook\".",
+          "keyDifference": "Carefully, \"Let's\" keeps its /t/; fluently it becomes \"less\", and the two fragments come quickly one after the other."
         },
         "grammar": {
-          "structure": "Two short utterances: the elliptical formula 'Problem solved', then the imperative-like proposal 'Let's cook' with an understood joint subject.",
+          "structure": "Verbless clause \"Problem solved\" + first-person-plural imperative \"Let's cook\".",
           "points": [
             {
-              "label": "'Let's' as a first-person imperative",
-              "excerpt": "Let's cook",
-              "explanation": "'Let's' includes speaker and audience in the action. It is not the ordinary imperative ('Cook!') and cannot take 'you'; its negative is 'Let's not cook'."
+              "label": "Ellipsis (verbless clause)",
+              "excerpt": "Problem solved.",
+              "explanation": "Short for \"The problem is solved\"; dropping the article and verb gives a quick, satisfied announcement."
             },
             {
-              "label": "Sentence boundary restored",
-              "excerpt": "Problem solved. Let's cook.",
-              "explanation": "The caption's run-on lowercase string hides two independent utterances. Standard writing separates them with a period and capitalizes the new sentence — the spoken delivery already had the boundary."
+              "label": "Let's + base verb",
+              "excerpt": "Let's cook.",
+              "explanation": "\"Let's\" makes a suggestion that includes the speaker; spoken to herself and the viewers, it signals she's ready to start."
             }
           ]
         },
-        "naturalSpeechIpa": "/ˈprɑbləm sɑlvd. lɛts kʊk/",
-        "imagePrompt": "Photorealistic 16:9 photograph, a woman in swimming goggles standing ready at a stove with a pan in hand, triumphant and ready to cook, kitchen background, natural light, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman wearing swimming goggles tossing chopped onion from a cutting board into a sizzling pan, smiling triumphantly, bright kitchen with daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈprɑbləm ˈsɑlvd lɛs ˈkʊk/"
       }
     }
   ]

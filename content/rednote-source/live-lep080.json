@@ -7,60 +7,89 @@
   "sentences": [
     {
       "analysis": {
+        "translation": "您好！今天想吃点什么？",
         "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — a textbook American server opener. \"What can I get for you?\" plus the filler \"today\" is characteristic of American restaurant and counter service.",
           "evidence": [
-            "Hosts and servers across the US open with this exact line.",
-            "The friendlier variant adds a name: 'Hi there, I'm Alex — what can I get for you?'"
-          ],
-          "explanation": "Yes — 'What can I get for you?' is the standard American server greeting; 'get' here means fetch and serve, and 'Hi there!' warms the formula up.",
-          "status": "american"
-        },
-        "grammar": {
-          "points": [
-            {
-              "excerpt": "What can I get for you",
-              "explanation": "get 在这里是「去拿来给你」：点单的 get（I'll get the steak）、拿东西的 get（Can I get you anything?）都是这个义项，美式口语里无处不在。",
-              "label": "服务场景的 get"
-            }
-          ],
-          "structure": "Hi there! + What can I get for you today? — modal question with 'get' in its serve/fetch sense."
-        },
-        "imagePrompt": "Photorealistic scene: a friendly waiter greeting a seated guest and asking what she would like to order today, no text.",
-        "naturalSpeechIpa": "/haɪ ðɛr wʌt kən aɪ ɡɛt fər jə təˈdeɪ/",
-        "pronunciation": {
-          "carefulSpeakerGuide": "HI there / WHAT can I GET for you to-DAY",
-          "fastIpa": "/haɪ ðɛr wʌt kən aɪ ɡɛt fər jə təˈdeɪ/",
-          "fastSpeechFeatures": [
-            "'can' and 'for you' compress to /kən/ and /fər jə/; the greeting formula runs at conversational speed."
-          ],
-          "intonationAndChunking": "Hi there! ↗ / What can I get for you today? ↗ — warm opener, open question.",
-          "keyDifference": "Fluent service speech shrinks the small words; careful speech gives every word its full value.",
-          "slowIpa": "/haɪ ðɛr wʌt kæn aɪ ɡɛt fɔr ju təˈdeɪ/"
+            "\"Hi there!\" is a friendly, very American greeting to a stranger.",
+            "\"What can I get for you?\" is the standard American way to take an order; British servers more often say \"What can I get you?\" or \"Are you ready to order?\"",
+            "\"today\" is added out of habit even when the time is obvious, a hallmark of American service talk."
+          ]
         },
         "terms": [
           {
-            "antonyms": [],
-            "chinese": "我能为您点些什么；您想吃点什么",
-            "examples": [
-              "What can I get for you today?",
-              "What can I get started for you?"
-            ],
-            "historicalEvolution": "'Get' (Old Norse geta, 'obtain') in the fetch-and-serve sense is long-established; the greeting formula is modern American service English.",
-            "ipa": "/ɡɛt fər jə/",
-            "originalMeaning": "'Get for you' = fetch and bring for you. The server offers to act, not just to listen — which is why the question feels proactive and warm.",
+            "term": "What can I get (for) you?",
+            "chinese": "您想要点什么？",
+            "ipa": "/ˈwʌt kən aɪ ˈɡɛt fɚ ju/",
+            "originalMeaning": "The standard server or bartender question for taking an order; here it opens the ordering exchange.",
             "synonyms": [
               "What would you like?",
-              "What can I start you with?"
+              "Are you ready to order?",
+              "What'll it be?"
             ],
-            "term": "get for you"
+            "antonyms": [],
+            "examples": [
+              "\"What can I get you?\" \"Just a coffee, please.\"",
+              "The bartender leaned over and asked what he could get for us."
+            ],
+            "historicalEvolution": "Get in the sense 'fetch, bring' is long established; this ordering formula became the standard American service phrase in the 20th century."
+          },
+          {
+            "term": "Hi there!",
+            "chinese": "你好呀！",
+            "ipa": "/ˈhaɪ ˌðɛr/",
+            "originalMeaning": "A warm, casual greeting, often to someone whose name you don't know; here the server greets a new customer.",
+            "synonyms": [
+              "Hey there!",
+              "Hello!",
+              "Hi!"
+            ],
+            "antonyms": [
+              "Bye!"
+            ],
+            "examples": [
+              "Hi there! Welcome in—how many in your party?",
+              "\"Hi there,\" she said, waving from across the street."
+            ],
+            "historicalEvolution": "Hi is an American greeting attested from the 19th century; hi there, with there as a friendly attention-getter, followed in the 20th century."
           }
         ],
-        "translation": "您好！今天想吃点什么？"
+        "pronunciation": {
+          "slowIpa": "/haɪ ˈðɛr | ˈwʌt kæn aɪ ˈɡɛt fɔr ju təˈdeɪ/",
+          "fastIpa": "/ˈhaɪ ðɛr ˈwʌt kənaɪ ˈɡɛt fɚ jə təˈdeɪ/",
+          "carefulSpeakerGuide": "HI there! / WHAT can I GET for you to-DAY?",
+          "fastSpeechFeatures": [
+            "\"What can\": the /t/ is unreleased or glottalized before /k/, [ˈwʌʔ kən].",
+            "\"can I\": weak [kən] linked into \"I,\" [kənaɪ].",
+            "\"for you\": both weaken, [fɚ jə].",
+            "\"get for\": the /t/ is unreleased before /f/, [ˈɡɛt̚ fɚ]."
+          ],
+          "intonationAndChunking": "HI there! ↘ / what can I GET for you today? ↘ — a wh-question with a friendly fall; focus on \"get.\"",
+          "keyDifference": "Careful speech gives \"can,\" \"for,\" and \"you\" full vowels; fluent speech reduces them all so the line flows as \"whatcan-I GET-fer-ya today.\""
+        },
+        "grammar": {
+          "structure": "Greeting \"Hi there!\" + wh-question: object \"What\" + modal \"can\" + subject \"I\" + verb \"get\" + benefactive phrase \"for you\" + time adverb \"today.\"",
+          "points": [
+            {
+              "label": "Wh-question with fronted object",
+              "excerpt": "What can I get for you",
+              "explanation": "\"What\" is the object of \"get\" and moves to the front, with the modal \"can\" before the subject; the offer is framed as what the server can do for the customer."
+            },
+            {
+              "label": "Benefactive \"for\"",
+              "excerpt": "get for you",
+              "explanation": "\"For you\" marks the person who benefits; \"What can I get you?\" with an indirect object means the same and is equally common."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a classic American steakhouse: a friendly server with a notepad smiles and greets a young female customer seated at a wooden booth with a menu; warm evening light from pendant lamps and the window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈhaɪ ðɛr ˈwʌt kənaɪ ˈɡɛt fɚ jə təˈdeɪ/"
       },
       "focus": "get for you",
       "id": "01",
       "image": "rednote/live-lep080/01.webp",
-      "ipa": "/haɪ ðɛr wʌt kən aɪ ɡɛt fər jə təˈdeɪ/",
+      "ipa": "/ˈhaɪ ðɛr ˈwʌt kənaɪ ˈɡɛt fɚ jə təˈdeɪ/",
       "sourcePanels": [
         2
       ],
@@ -69,61 +98,68 @@
     },
     {
       "analysis": {
+        "translation": "嗯……我要牛排，谢谢。",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — the standard ordering formula, natural everywhere. \"The steak\" refers to the steak on this menu.",
           "evidence": [
-            "'I'll have…' is heard at virtually every American table.",
-            "'Um...' before it marks the order as decided on the spot."
-          ],
-          "explanation": "Yes — the same ordering formula as LEP.78's Caesar salad: 'I'll have the steak, please.' Decisive, polite, complete.",
-          "status": "american"
-        },
-        "grammar": {
-          "points": [
-            {
-              "excerpt": "I'll have the steak",
-              "explanation": "点单句式 I'll have + 菜名（LEP.78 凯撒沙拉同款）。用定冠词 the steak 是因为菜单上那道牛排双方都看得见——点单时菜名一般加 the。",
-              "label": "I'll have + 菜名"
-            }
-          ],
-          "structure": "Hesitation (Um...) + I'll have + the steak + please — the standard order sentence."
-        },
-        "imagePrompt": "Photorealistic scene: a customer deciding and ordering the steak from a menu at a restaurant table, no text.",
-        "naturalSpeechIpa": "/əm aɪl hæv ðə steɪk pliz/",
-        "pronunciation": {
-          "carefulSpeakerGuide": "UM / I'll HAVE the STEAK please",
-          "fastIpa": "/əm aɪl hæv ðə steɪk pliz/",
-          "fastSpeechFeatures": [
-            "'I will' contracts to 'I'll'; the order lands crisply after the thinking sound."
-          ],
-          "intonationAndChunking": "Um... / I'll have the steak, please. ↘ — decision made, order placed.",
-          "keyDifference": "Contraction of 'I will' is the only difference between reading and speaking this order.",
-          "slowIpa": "/ʌm aɪl hæv ðə steɪk pliz/"
+            "\"I'll have ...\" is the normal way to order in a restaurant.",
+            "\"the steak\" uses the definite article for the specific menu item.",
+            "\"Um...\" is a natural hesitation before deciding."
+          ]
         },
         "terms": [
           {
-            "antonyms": [],
-            "chinese": "我要……（点单句式）",
-            "examples": [
-              "I'll have the steak, please.",
-              "I'll have the same."
-            ],
-            "historicalEvolution": "'Have' for consuming food is medieval; the contracted ordering formula standardized with modern restaurant culture.",
-            "ipa": "/aɪl hæv/",
-            "originalMeaning": "The table's decision formula: 'have' = be served and eat. Softer than 'I want', firmer than a question.",
+            "term": "I'll have the ...",
+            "chinese": "我要……（点餐）",
+            "ipa": "/aɪl ˈhæv ðə/",
+            "originalMeaning": "The standard formula for ordering a dish; here the customer orders steak. \"The\" points to the item on this menu.",
             "synonyms": [
-              "I'd like…",
-              "I'll take…",
-              "I'll go with…"
+              "I'll get the ...",
+              "I'd like the ...",
+              "Can I get the ...?"
             ],
-            "term": "I'll have"
+            "antonyms": [],
+            "examples": [
+              "I'll have the fish tacos and an iced tea.",
+              "I'll have the same thing he's having."
+            ],
+            "historicalEvolution": "Have meaning 'eat or drink' is attested from the 1500s; the contracted ordering formula is modern conversational usage."
           }
         ],
-        "translation": "嗯……我要牛排，谢谢。"
+        "pronunciation": {
+          "slowIpa": "/əm | aɪl ˈhæv ðə ˈsteɪk | pliz/",
+          "fastIpa": "/əm aɪl hæv ðə ˈsteɪk pliz/",
+          "carefulSpeakerGuide": "UM... / I'll HAVE the STEAK, / PLEASE.",
+          "fastSpeechFeatures": [
+            "\"I'll have the\": runs together with light stress, [aɪl hæv ðə].",
+            "\"steak\": the /k/ is unreleased before the pause, [steɪk̚]."
+          ],
+          "intonationAndChunking": "UM... / I'll have the STEAK, ↘ / please. ↘ — hesitation, then a fall; focus on \"steak.\"",
+          "keyDifference": "Careful speech stresses \"have\"; fluent speech de-stresses it so only \"steak\" stands out."
+        },
+        "grammar": {
+          "structure": "Filler \"Um...\" + clause with will: subject + contracted \"I'll\" + verb \"have\" + object \"the steak\" + \"please.\"",
+          "points": [
+            {
+              "label": "Will for a decision made while speaking",
+              "excerpt": "I'll have the steak",
+              "explanation": "Will marks a choice made at the moment, which is why it is used for ordering; \"I'm going to have\" sounds like a plan announced in advance."
+            },
+            {
+              "label": "Definite article for a menu item",
+              "excerpt": "the steak",
+              "explanation": "\"The\" refers to the specific steak dish on this menu; \"a steak\" would sound like any steak at all."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a steakhouse booth: a young woman hesitates over an open menu and then points at an item, as a server writes on a notepad; warm evening restaurant lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əm aɪl hæv ðə ˈsteɪk pliz/"
       },
       "focus": "I'll have the steak",
       "id": "02",
       "image": "rednote/live-lep080/02.webp",
-      "ipa": "/əm aɪl hæv ðə steɪk pliz/",
+      "ipa": "/əm aɪl hæv ðə ˈsteɪk pliz/",
       "sourcePanels": [
         4
       ],
@@ -132,60 +168,63 @@
     },
     {
       "analysis": {
+        "translation": "好的！牛排要几分熟？",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — exactly what servers ask after a steak order, natural everywhere. \"How would you like it cooked?\" is an equally common variant.",
           "evidence": [
-            "The question follows every steak order in the US, automatically.",
-            "Short forms dominate in practice: 'How would you like that cooked?'"
-          ],
-          "explanation": "Yes — for steak, 'How would you like your steak?' is THE obligatory follow-up: it asks about doneness, the one choice a steak order always requires.",
-          "status": "american"
-        },
-        "grammar": {
-          "points": [
-            {
-              "excerpt": "like your steak",
-              "explanation": "like 在这里不是「喜欢」，是「想要（被做成）」：How would you like your steak? = 你想让牛排做成什么样（几分熟）。这是 would like 的方式义，别答 I like it very much。",
-              "label": "like 的「想要」义"
-            }
-          ],
-          "structure": "Great! + How would you like + your steak — 'like' in its 'want (prepared)' sense, setting up the doneness scale."
-        },
-        "imagePrompt": "Photorealistic scene: a waiter cheerfully asking a guest how she would like her steak cooked, notepad ready, no text.",
-        "naturalSpeechIpa": "/ɡreɪt haʊ wʊd jə laɪk jər steɪk/",
-        "pronunciation": {
-          "carefulSpeakerGuide": "GREAT / HOW would you LIKE your STEAK",
-          "fastIpa": "/ɡreɪt haʊ wʊd jə laɪk jər steɪk/",
-          "fastSpeechFeatures": [
-            "'would you' compresses to /wʊd jə/; 'your' weakens to /jər/ — the content words carry the question."
-          ],
-          "intonationAndChunking": "Great! ↗ / How would you like your steak? ↗ — approval, then the essential question.",
-          "keyDifference": "Fluent delivery shrinks 'would you' and 'your'; careful delivery restores both.",
-          "slowIpa": "/ɡreɪt haʊ wʊd ju laɪk jʊr steɪk/"
+            "\"How would you like your steak?\" asks about doneness, not taste, when said by a server.",
+            "\"Great!\" is the cheerful American server acknowledgment.",
+            "\"How would you like it done?\" and \"How would you like that cooked?\" are common variants."
+          ]
         },
         "terms": [
           {
-            "antonyms": [],
-            "chinese": "你想要……做成什么样（几分熟）",
-            "examples": [
-              "How would you like your steak?",
-              "How would you like your eggs?"
-            ],
-            "historicalEvolution": "'Like' in the volitional sense (Old English lician originally 'please') survives in service formulas; the steak use is a 20th-century restaurant fixture.",
-            "ipa": "/haʊ wʊd jə laɪk/",
-            "originalMeaning": "Not 'do you enjoy' but 'how do you want it (done)'. The formula asks for preparation preference — doneness for steak, style for eggs.",
+            "term": "How would you like your ...?",
+            "chinese": "您的……要怎么做？",
+            "ipa": "/ˈhaʊ wʊd ju ˈlaɪk jɚ/",
+            "originalMeaning": "A polite question about how someone wants something prepared; with steak it asks about doneness (rare, medium, well-done). Here the server asks how the steak should be cooked.",
             "synonyms": [
-              "How would you like that cooked?",
-              "What temperature? (kitchen shorthand)"
+              "How do you want your ...?",
+              "How would you like it cooked?"
             ],
-            "term": "How would you like…?"
+            "antonyms": [],
+            "examples": [
+              "How would you like your eggs—scrambled or over easy?",
+              "How would you like your coffee? Cream and sugar?"
+            ],
+            "historicalEvolution": "Would like as a polite form of want dates from the 17th century; this service question is standard modern usage."
           }
         ],
-        "translation": "好的！您的牛排想做几分熟？"
+        "pronunciation": {
+          "slowIpa": "/ˈɡreɪt | ˈhaʊ wʊd ju ˈlaɪk jʊr ˈsteɪk/",
+          "fastIpa": "/ˈɡreɪt̚ ˈhaʊ wʊdʒə ˈlaɪk jɚ ˈsteɪk/",
+          "carefulSpeakerGuide": "GREAT! / HOW would you LIKE your STEAK?",
+          "fastSpeechFeatures": [
+            "\"would you\": /d/ + /j/ merge into [dʒ], [wʊdʒə].",
+            "\"your\": weakens to [jɚ].",
+            "\"Great\": the final /t/ is unreleased before the pause, [ɡreɪt̚]."
+          ],
+          "intonationAndChunking": "GREAT! ↘ / HOW would you like your STEAK? ↘ — a wh-question fall; focus on \"how\" and \"steak.\"",
+          "keyDifference": "Careful speech separates \"would\" and \"you\"; fluent speech merges them into [wʊdʒə] and weakens \"your.\""
+        },
+        "grammar": {
+          "structure": "Exclamation \"Great!\" + wh-question: \"How\" + modal \"would\" + subject \"you\" + verb \"like\" + object \"your steak.\"",
+          "points": [
+            {
+              "label": "Would like in a polite question",
+              "excerpt": "How would you like your steak?",
+              "explanation": "Would softens the question; \"How do you want your steak?\" is acceptable but blunter. Here \"how\" asks about the manner of cooking, so \"like\" means 'want it prepared,' not 'enjoy.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a steakhouse: a smiling server holding a notepad leans slightly toward a young woman in a booth, waiting for her answer; warm evening lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡreɪt̚ ˈhaʊ wʊdʒə ˈlaɪk jɚ ˈsteɪk/"
       },
       "focus": "like your steak",
       "id": "03",
       "image": "rednote/live-lep080/03.webp",
-      "ipa": "/ɡreɪt haʊ wʊd jə laɪk jər steɪk/",
+      "ipa": "/ˈɡreɪt̚ ˈhaʊ wʊdʒə ˈlaɪk jɚ ˈsteɪk/",
       "sourcePanels": [
         6
       ],
@@ -194,60 +233,61 @@
     },
     {
       "analysis": {
+        "translation": "呃……我想要怎么做？",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural echo question that repeats the server's words to buy time or show confusion. A real diner might also say \"Sorry, what do you mean?\"",
           "evidence": [
-            "Echo-questions with rising intonation are universal repair devices in conversation.",
-            "The burned-in ellipsis (…) marks the thinking pause faithfully."
-          ],
-          "explanation": "Yes — repeating the question back with rising intonation ('How would I like it?') is the universal 'give me a second / what are my options?' move; it stalls politely while she thinks.",
-          "status": "shared"
-        },
-        "grammar": {
-          "points": [
-            {
-              "excerpt": "How would I like it",
-              "explanation": "把对方的问题换个人称复述一遍（you→I）是标准的拖延兼澄清手段：既争取思考时间，也暗示「我需要选项」。语调要上扬，读成陈述句就成了自言自语。",
-              "label": "复述式反问拖延"
-            }
-          ],
-          "structure": "Echo question: the server's question repeated with pronoun flipped (you → I) and rising intonation."
-        },
-        "imagePrompt": "Photorealistic scene: a customer caught off guard by a question, repeating it back while she thinks, no text.",
-        "naturalSpeechIpa": "/ʌ haʊ wʊd aɪ laɪk ɪt/",
-        "pronunciation": {
-          "carefulSpeakerGuide": "UH / HOW would I LIKE it",
-          "fastIpa": "/ʌ haʊ wʊd aɪ laɪk ɪt/",
-          "fastSpeechFeatures": [
-            "The echo keeps the question's shape but rises at the end — intonation does all the work."
-          ],
-          "intonationAndChunking": "Uh… / How would I like it? ↗↗ — puzzled rise, buying time.",
-          "keyDifference": "Echo questions are intonation, not wording — careful reading flattens them into statements.",
-          "slowIpa": "/ʌ haʊ wʊd aɪ laɪk ɪt/"
+            "Repeating a question with pronouns switched (you → I) is a normal way to show you didn't quite understand it.",
+            "\"Uh…\" signals hesitation before the echo."
+          ]
         },
         "terms": [
           {
-            "antonyms": [],
-            "chinese": "我想要（做成）什么样的？",
-            "examples": [
-              "Uh… How would I like it?",
-              "What do I want? Let me think."
-            ],
-            "historicalEvolution": "Echo questions are as old as conversation; the pronoun-flip echo is a documented repair strategy in modern dialogue research.",
-            "ipa": "/haʊ wʊd aɪ laɪk ɪt/",
-            "originalMeaning": "An echo question: the hearer repeats the question to herself, flipped to first person, while she works out the answer.",
+            "term": "echo question",
+            "chinese": "回声问句（复述对方的问题）",
+            "ipa": "/ˈɛkoʊ ˌkwɛstʃən/",
+            "originalMeaning": "A question that repeats what someone just said, often to show surprise or confusion or to buy time; here the customer doesn't understand what \"how\" refers to.",
             "synonyms": [
-              "How do I want it?",
-              "Hmm, let me think"
+              "repeat question",
+              "clarification question"
             ],
-            "term": "How would I like it?"
+            "antonyms": [],
+            "examples": [
+              "\"I'm moving to Alaska.\" \"You're moving where?\"",
+              "\"Did you bring the permit?\" \"Did I bring the what?\""
+            ],
+            "historicalEvolution": "Echo question is a term from 20th-century grammar; the speech habit itself is as old as conversation."
           }
         ],
-        "translation": "呃……我想做成什么样的？"
+        "pronunciation": {
+          "slowIpa": "/ʌ | ˈhaʊ wʊd ˈaɪ ˈlaɪk ɪt/",
+          "fastIpa": "/ʌ ˈhaʊ wʊd ˈaɪ ˈlaɪk ɪt/",
+          "carefulSpeakerGuide": "UH... / HOW would I LIKE it?",
+          "fastSpeechFeatures": [
+            "\"would I\": the /d/ links into \"I,\" [wʊˈdaɪ].",
+            "\"like it\": the /k/ links into \"it,\" [ˈlaɪkɪt], with an unreleased final /t/."
+          ],
+          "intonationAndChunking": "UH... / HOW would I LIKE it? ↗ — an echo question rises at the end to signal puzzlement; stress on \"how\" and \"I.\"",
+          "keyDifference": "Careful speech separates the words; fluent speech links \"would I\" and \"like it,\" while \"I\" keeps contrastive stress because it replaces the server's \"you.\""
+        },
+        "grammar": {
+          "structure": "Filler \"Uh…\" + echo wh-question: \"How\" + modal \"would\" + subject \"I\" + verb \"like\" + object \"it\" (referring back to the steak).",
+          "points": [
+            {
+              "label": "Echo question with pronoun shift",
+              "excerpt": "How would I like it?",
+              "explanation": "The customer repeats the server's question, changing \"you\" to \"I\" and \"your steak\" to \"it\"; a rising tone marks it as a request for clarification rather than a real question to herself."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium close-up in a steakhouse booth: a young woman tilts her head with a puzzled expression, menu in hand, looking up at a server; warm evening restaurant lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʌ ˈhaʊ wʊd ˈaɪ ˈlaɪk ɪt/"
       },
       "focus": "How would I like it",
       "id": "04",
       "image": "rednote/live-lep080/04.webp",
-      "ipa": "/ʌ haʊ wʊd aɪ laɪk ɪt/",
+      "ipa": "/ʌ ˈhaʊ wʊd ˈaɪ ˈlaɪk ɪt/",
       "sourcePanels": [
         8
       ],
@@ -256,60 +296,67 @@
     },
     {
       "analysis": {
+        "translation": "您可以选择牛排的熟度：",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural and clear, introducing a list of options. A server might also just list them: \"Rare, medium rare, medium, or well-done?\"",
           "evidence": [
-            "Servers coach undecided guests with exactly this option-giving move.",
-            "The colon in the caption marks the list that follows in the video (rare, medium, well done)."
-          ],
-          "explanation": "Yes — 'You can choose how it's cooked:' is the server stepping in as guide: he names the dimension (doneness) and is about to list the options.",
-          "status": "shared"
-        },
-        "grammar": {
-          "points": [
-            {
-              "excerpt": "how it's cooked",
-              "explanation": "how + 主语 + 被动式：how it's cooked = 「它被做成什么样」。点牛排的熟度、鸡蛋的做法，英语都落在 cooked 这个词上——问法和答法都用它。",
-              "label": "how + 被动式问做法"
-            }
-          ],
-          "structure": "You can choose + how-clause (how it's cooked) + colon — an offer of choice, with the option list following."
-        },
-        "imagePrompt": "Photorealistic scene: a waiter helpfully explaining that the guest can choose how her steak is cooked, no text.",
-        "naturalSpeechIpa": "/jə kən tʃuz haʊ ɪts kʊkt/",
-        "pronunciation": {
-          "carefulSpeakerGuide": "You can CHOOSE how it's COOKED",
-          "fastIpa": "/jə kən tʃuz haʊ ɪts kʊkt/",
-          "fastSpeechFeatures": [
-            "'You can' compresses to /jə kən/; 'it's' links straight into 'cooked'."
-          ],
-          "intonationAndChunking": "You can choose / how it's cooked: ↗ — the colon is audible as an expectant pause.",
-          "keyDifference": "Fluent guidance shrinks the frame 'you can'; the choice words stay clear.",
-          "slowIpa": "/ju kæn tʃuz haʊ ɪts kʊkt/"
+            "\"You can choose\" is a standard way to present options.",
+            "\"how it's cooked\" is a natural embedded question referring to doneness.",
+            "The colon signals that a list of choices follows."
+          ]
         },
         "terms": [
           {
-            "antonyms": [],
-            "chinese": "它被烹饪的方式；熟度",
-            "examples": [
-              "You can choose how it's cooked.",
-              "How is it cooked — grilled or fried?"
-            ],
-            "historicalEvolution": "'Cook' (Latin coquus) plus the passive; the doneness sense crystallized with steakhouse culture.",
-            "ipa": "/haʊ ɪts kʊkt/",
-            "originalMeaning": "The manner of cooking — for steak, its doneness. The passive keeps the focus on the food, not the cook.",
+            "term": "how it's cooked",
+            "chinese": "怎么烹饪（熟度）",
+            "ipa": "/ˈhaʊ ɪts ˈkʊkt/",
+            "originalMeaning": "The way food is prepared; for steak it means its doneness. Here it explains what \"How would you like your steak?\" meant.",
             "synonyms": [
               "how it's done",
-              "what temperature"
+              "the doneness"
             ],
-            "term": "how it's cooked"
+            "antonyms": [],
+            "examples": [
+              "The price depends on how it's cooked and what sides you pick.",
+              "I like salmon no matter how it's cooked."
+            ],
+            "historicalEvolution": "Cook comes from Latin coquus via Old English cōc; using done or cooked for degrees of doneness is long-standing culinary English."
           }
         ],
-        "translation": "您可以选择牛排的熟度："
+        "pronunciation": {
+          "slowIpa": "/ju kæn ˈtʃuz ˈhaʊ ɪts ˈkʊkt/",
+          "fastIpa": "/jə kən ˈtʃuz ˈhaʊ ɪts ˈkʊkt/",
+          "carefulSpeakerGuide": "You can CHOOSE / HOW it's COOKED:",
+          "fastSpeechFeatures": [
+            "\"You can\": both weaken, [jə kən].",
+            "\"cooked\": the -ed is pronounced [t] after /k/, [kʊkt]."
+          ],
+          "intonationAndChunking": "You can CHOOSE / how it's COOKED: → — level or slightly rising at the end, since a list is coming; focus on \"cooked.\"",
+          "keyDifference": "Careful speech gives \"you\" and \"can\" full vowels; fluent speech reduces both, leaving stress on \"choose\" and \"cooked.\""
+        },
+        "grammar": {
+          "structure": "Main clause \"You can choose\" + embedded wh-clause object \"how it's cooked\" (passive), followed by a colon introducing options.",
+          "points": [
+            {
+              "label": "Embedded question word order",
+              "excerpt": "how it's cooked",
+              "explanation": "Inside a larger sentence the question keeps statement order (subject before verb): \"how it's cooked,\" not \"how is it cooked.\""
+            },
+            {
+              "label": "Present passive",
+              "excerpt": "it's cooked",
+              "explanation": "The passive (\"is cooked\") focuses on the steak, not on the cook; who cooks it doesn't matter here."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a steakhouse: a server gestures toward the menu, explaining the options to a young woman who listens attentively in her booth; warm evening lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jə kən ˈtʃuz ˈhaʊ ɪts ˈkʊkt/"
       },
       "focus": "how it's cooked",
       "id": "05",
       "image": "rednote/live-lep080/05.webp",
-      "ipa": "/jə kən tʃuz haʊ ɪts kʊkt/",
+      "ipa": "/jə kən ˈtʃuz ˈhaʊ ɪts ˈkʊkt/",
       "sourcePanels": [
         9
       ],
@@ -318,62 +365,83 @@
     },
     {
       "analysis": {
+        "translation": "嗯……我要五分熟吧。",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural and common. \"I think\" softens the choice; a more confident diner would say \"Medium rare, please.\"",
           "evidence": [
-            "The full scale: rare, medium rare, medium, medium well, well done — 'medium rare' is the connoisseur's default.",
-            "Chefs and servers treat 'medium rare' as the correct answer for a good cut."
-          ],
-          "explanation": "Yes — 'medium rare' is the most-ordered doneness in American steakhouses: warm red center, seared outside. The hesitation ('Hmm… I think…') makes it a considered choice.",
-          "status": "american"
-        },
-        "grammar": {
-          "points": [
-            {
-              "excerpt": "I think medium rare",
-              "explanation": "点单决定常用 I think + 选项，think 在这里不是「思考」而是「就……吧」的拍板语气：I think I'll have the soup / I think medium rare。",
-              "label": "I think 的拍板用法"
-            }
-          ],
-          "structure": "Hmm… + I think + doneness term (medium rare) — a hedged decision statement, verb phrase ellipted."
-        },
-        "imagePrompt": "Photorealistic scene: a customer thoughtfully choosing medium rare for her steak, no text.",
-        "naturalSpeechIpa": "/hm aɪ θɪŋk ˈmidiəm rɛr/",
-        "pronunciation": {
-          "carefulSpeakerGuide": "HMM / I THINK ME-di-um RARE",
-          "fastIpa": "/hm aɪ θɪŋk ˈmidiəm rɛr/",
-          "fastSpeechFeatures": [
-            "The thinking hum and 'I think' soften the choice; the doneness term itself is pronounced with full care."
-          ],
-          "intonationAndChunking": "Hmm… / I think medium rare. ↘ — deliberation, then the decision lands.",
-          "keyDifference": "None beyond the natural hedge; doneness terms are always crisp.",
-          "slowIpa": "/hm aɪ θɪŋk ˈmidiəm rɛr/"
+            "\"medium rare\" is the standard doneness term; it is also written \"medium-rare.\"",
+            "\"I think\" + a bare noun phrase is a normal hedged answer in speech."
+          ]
         },
         "terms": [
           {
-            "antonyms": [
-              "well done",
-              "rare (one step less)"
-            ],
-            "chinese": "三分熟（外熟内红、温热）",
-            "examples": [
-              "I think medium rare.",
-              "Medium rare, please — warm red center."
-            ],
-            "historicalEvolution": "The doneness scale (French-influenced saignant/bleu adapted in America) standardized in 20th-century steakhouses; 'medium rare' is the balanced middle-low rung.",
-            "ipa": "/ˈmidiəm rɛr/",
-            "originalMeaning": "Cooked to a warm red center (about 130–135°F): seared outside, red and warm inside. One step above rare, below medium.",
+            "term": "medium rare",
+            "chinese": "三到五分熟",
+            "ipa": "/ˌmidiəm ˈrɛr/",
+            "originalMeaning": "A steak doneness with a warm red-to-pink center, between rare and medium; here it is the customer's choice. It roughly corresponds to what Chinese menus call five-ish doneness.",
             "synonyms": [
-              "medium-rare (hyphenated adjective form)"
+              "medium-rare"
             ],
-            "term": "medium rare"
+            "antonyms": [
+              "well-done"
+            ],
+            "examples": [
+              "I'll take my burger medium rare.",
+              "Most chefs recommend this cut medium rare."
+            ],
+            "historicalEvolution": "Rare for lightly cooked meat comes from Old English hrēr 'lightly boiled' (unrelated to rare 'uncommon'); the graded scale rare, medium rare, medium, well-done became standard in 20th-century restaurants."
+          },
+          {
+            "term": "I think (hedge)",
+            "chinese": "我想……吧",
+            "ipa": "/aɪ ˈθɪŋk/",
+            "originalMeaning": "Used before a choice or opinion to make it sound less definite; here the customer is slightly unsure.",
+            "synonyms": [
+              "maybe",
+              "I guess",
+              "probably"
+            ],
+            "antonyms": [
+              "definitely",
+              "for sure"
+            ],
+            "examples": [
+              "I think I'll stay home tonight.",
+              "\"Where are you parked?\" \"Level two, I think.\""
+            ],
+            "historicalEvolution": "From Old English þencan; its weakening into a softening phrase is a long-standing feature of spoken English."
           }
         ],
-        "translation": "嗯……我想来三分熟吧。"
+        "pronunciation": {
+          "slowIpa": "/hm̩ | aɪ ˈθɪŋk ˈmidiəm ˈrɛr/",
+          "fastIpa": "/hm̩ aɪ θɪŋk ˌmidiəm ˈrɛr/",
+          "carefulSpeakerGuide": "HMM... / I THINK / ME-di-um RARE.",
+          "fastSpeechFeatures": [
+            "\"I think\": de-stressed, [aɪ θɪŋk].",
+            "\"medium\": often two syllables in fast speech, [ˈmidjəm].",
+            "\"rare\": rhotic, [rɛr]."
+          ],
+          "intonationAndChunking": "HMM... / I think MEdium RARE. ↘ — a thoughtful pause, then a fall; focus on \"rare.\"",
+          "keyDifference": "Careful speech stresses \"think\" and gives \"medium\" three syllables; fluent speech de-stresses \"I think\" and compresses \"medium.\""
+        },
+        "grammar": {
+          "structure": "Filler \"Hmm…\" + hedge \"I think\" + elliptical complement \"medium rare\" (for \"I'd like it medium rare\").",
+          "points": [
+            {
+              "label": "Ellipsis after a hedge",
+              "excerpt": "I think medium rare.",
+              "explanation": "\"I think\" is followed by just the answer, with \"I'd like it\" omitted; this is normal in conversation but would need a full clause in writing."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-medium shot in a steakhouse: a young woman with a thoughtful expression taps her chin while a server waits with a notepad; on a nearby table a sliced steak shows a pink center; warm evening lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hm̩ aɪ θɪŋk ˌmidiəm ˈrɛr/"
       },
       "focus": "medium rare",
       "id": "06",
       "image": "rednote/live-lep080/06.webp",
-      "ipa": "/hm aɪ θɪŋk ˈmidiəm rɛr/",
+      "ipa": "/hm̩ aɪ θɪŋk ˌmidiəm ˈrɛr/",
       "sourcePanels": [
         11
       ],
@@ -382,63 +450,62 @@
     },
     {
       "analysis": {
+        "translation": "很棒的选择！",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — correct and understandable, but slightly formal; American servers more often say \"Great choice!\" or \"Good choice!\"",
           "evidence": [
-            "Servers affirm choices reflexively: 'Great choice', 'Excellent choice', 'Very good choice'.",
-            "The affirmation is part praise, part salesmanship — it makes the guest feel smart."
-          ],
-          "explanation": "Yes — 'Very good choice!' is the server's reflexive compliment for an order; Americans hear it whether they order the special or the house salad.",
-          "status": "american"
-        },
-        "grammar": {
-          "points": [
-            {
-              "excerpt": "Very good choice",
-              "explanation": "名词短语独立成句的赞叹句式：Very good choice! / Great idea! / Nice call! 省略主语的夸奖在口语里比完整句更自然。",
-              "label": "短语式赞叹"
-            }
-          ],
-          "structure": "Elliptical exclamation: (That's a) very good choice — noun phrase standing alone as praise."
-        },
-        "imagePrompt": "Photorealistic scene: a waiter warmly praising a guest's steak choice with an approving nod, no text.",
-        "naturalSpeechIpa": "/ˈvɛri ɡʊd tʃɔɪs/",
-        "pronunciation": {
-          "carefulSpeakerGuide": "VE-ry good CHOICE",
-          "fastIpa": "/ˈvɛri ɡʊd tʃɔɪs/",
-          "fastSpeechFeatures": [
-            "Said as one bright unit; the compliment's warmth is in the lift on 'choice'."
-          ],
-          "intonationAndChunking": "Very good choice! ↗ — instant, approving.",
-          "keyDifference": "None; praise formulas are pronounced whole.",
-          "slowIpa": "/ˈvɛri ɡʊd tʃɔɪs/"
+            "\"Very good choice\" is grammatical but less idiomatic than \"Great choice!\"",
+            "Complimenting the order is typical American server talk."
+          ]
         },
         "terms": [
           {
-            "antonyms": [
-              "bad call"
-            ],
-            "chinese": "选得好；非常好的选择",
-            "examples": [
-              "Very good choice!",
-              "Medium rare? Very good choice."
-            ],
-            "historicalEvolution": "'Choice' as 'act of choosing' is medieval; the service compliment formula is modern.",
-            "ipa": "/ˈvɛri ɡʊd tʃɔɪs/",
-            "originalMeaning": "Praise for the decision itself — the server compliments the guest's judgment, not just the dish.",
+            "term": "Great choice!",
+            "chinese": "选得好！",
+            "ipa": "/ˈɡreɪt ˈtʃɔɪs/",
+            "originalMeaning": "A friendly compliment on someone's selection, common from servers and salespeople; the more idiomatic version of \"Very good choice!\"",
             "synonyms": [
-              "great choice",
-              "excellent choice",
-              "nice pick"
+              "Good choice!",
+              "Excellent choice!",
+              "Nice pick!"
             ],
-            "term": "very good choice"
+            "antonyms": [],
+            "examples": [
+              "\"I'll have the tiramisu.\" \"Great choice—it's homemade.\"",
+              "Great choice on the hotel; the view is amazing."
+            ],
+            "historicalEvolution": "Choice comes from Old French chois; the complimentary formula is modern service language."
           }
         ],
-        "translation": "非常好的选择！"
+        "pronunciation": {
+          "slowIpa": "/ˈvɛri ˈɡʊd ˈtʃɔɪs/",
+          "fastIpa": "/ˈvɛri ɡʊd ˈtʃɔɪs/",
+          "carefulSpeakerGuide": "VER-y GOOD CHOICE!",
+          "fastSpeechFeatures": [
+            "\"good choice\": the /d/ is unreleased before /tʃ/, [ɡʊd̚ ˈtʃɔɪs].",
+            "\"very\": American [ˈvɛri] with a clear /r/."
+          ],
+          "intonationAndChunking": "VERy good CHOICE! ↘ — enthusiastic fall; focus on \"choice.\"",
+          "keyDifference": "Careful speech gives \"good\" full stress and a released /d/; fluent speech de-stresses it and holds the /d/ before \"choice.\""
+        },
+        "grammar": {
+          "structure": "Verbless exclamation: intensifier \"Very\" + adjective \"good\" + noun \"choice\" (for \"That's a very good choice\").",
+          "points": [
+            {
+              "label": "Verbless exclamation",
+              "excerpt": "Very good choice!",
+              "explanation": "\"That's a\" is omitted, leaving the noun phrase as a complete reply; the article drops along with the subject and verb."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a steakhouse: a beaming server gives an approving nod while writing on a notepad, and a young woman in the booth smiles back, pleased; warm evening lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈvɛri ɡʊd ˈtʃɔɪs/"
       },
       "focus": "Very good choice",
       "id": "07",
       "image": "rednote/live-lep080/07.webp",
-      "ipa": "/ˈvɛri ɡʊd tʃɔɪs/",
+      "ipa": "/ˈvɛri ɡʊd ˈtʃɔɪs/",
       "sourcePanels": [
         13
       ],
@@ -447,82 +514,88 @@
     },
     {
       "analysis": {
+        "translation": "如果你喜欢多汁鲜嫩的口感，五分熟就再合适不过了。",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural and idiomatic; \"juicy and tender\" is the standard pairing for describing well-cooked steak.",
           "evidence": [
-            "Servers describe medium rare exactly this way: 'juicy and tender' is menu language.",
-            "The conditional 'if you like it…' personalizes the pitch."
-          ],
-          "explanation": "Yes — he sells the choice back to her: 'juicy and tender' is the canonical American description of a properly cooked medium-rare steak.",
-          "status": "american"
-        },
-        "grammar": {
-          "points": [
-            {
-              "excerpt": "if you like it juicy and tender",
-              "explanation": "like it + 形容词 = 「喜欢它处于……状态」：like it juicy（喜欢多汁的）、like my coffee black（喜欢不加奶的）。这个 like it + 形容词 结构是点单偏好的核心句式。",
-              "label": "like it + 形容词"
-            }
-          ],
-          "structure": "Medium rare is perfect + if-clause (if you like it juicy and tender) — recommendation justified by the guest's taste."
-        },
-        "imagePrompt": "Photorealistic scene: a waiter describing how juicy and tender a medium-rare steak will be, slicing the air with his hand, no text.",
-        "naturalSpeechIpa": "/ˈmidiəm rɛr ɪz ˈpɜrfɪkt ɪf jə laɪk ɪt ˈdʒusi ən ˈtɛndər/",
-        "pronunciation": {
-          "carefulSpeakerGuide": "ME-di-um RARE is PER-fect if you LIKE it JUI-cy and TEN-der",
-          "fastIpa": "/ˈmidiəm rɛr ɪz ˈpɜrfɪkt ɪf jə laɪk ɪt ˈdʒusi ən ˈtɛndər/",
-          "fastSpeechFeatures": [
-            "'you' shrinks to /jə/ and 'and' to /ən/; the two selling adjectives stay rich and full."
-          ],
-          "intonationAndChunking": "Medium rare is perfect / if you like it juicy and tender. ↘ — claim, then the delicious reason.",
-          "keyDifference": "Fluent sales talk shrinks the connective tissue; the adjectives carry the flavor and the stress.",
-          "slowIpa": "/ˈmidiəm rɛr ɪz ˈpɜrfɪkt ɪf ju laɪk ɪt ˈdʒusi ænd ˈtɛndər/"
+            "\"juicy and tender\" is a common fixed pairing in food descriptions.",
+            "\"is perfect if you like it ...\" is a natural way to recommend something.",
+            "\"it\" refers to steak in general, which is normal in conversation."
+          ]
         },
         "terms": [
           {
-            "antonyms": [
-              "dry",
-              "tough"
-            ],
-            "chinese": "多汁的",
-            "examples": [
-              "Medium rare is perfect if you like it juicy.",
-              "A ripe peach is juicy."
-            ],
-            "historicalEvolution": "'Juice' (Latin jus, 'broth') plus -y; the steakhouse sense is the word's most famous modern home.",
-            "ipa": "/ˈdʒusi/",
-            "originalMeaning": "Full of juice — for steak, the sign it wasn't overcooked. The word doubles as slang for 'exciting' (juicy gossip), from the same richness.",
+            "term": "juicy and tender",
+            "chinese": "多汁鲜嫩",
+            "ipa": "/ˈdʒusi ənd ˈtɛndɚ/",
+            "originalMeaning": "Full of juice and easy to cut and chew; the standard compliment for well-cooked meat. Here it describes what medium rare gives you.",
             "synonyms": [
-              "moist",
+              "moist and soft",
               "succulent"
             ],
-            "term": "juicy"
-          },
-          {
             "antonyms": [
-              "tough",
+              "dry and tough",
               "chewy"
             ],
-            "chinese": "嫩的；易嚼的",
             "examples": [
-              "…and tender.",
-              "A tender steak cuts like butter."
+              "The pork chops came out juicy and tender.",
+              "Brining keeps the turkey juicy and tender."
             ],
-            "historicalEvolution": "Latin tener ('soft, delicate'); the meat sense has always meant yielding pleasantly to the bite.",
-            "ipa": "/ˈtɛndər/",
-            "originalMeaning": "Soft and easy to cut or chew — the texture prize of good meat, the opposite of tough.",
+            "historicalEvolution": "Juicy (from juice, Old French jus) dates from the 1400s and tender (Old French tendre, Latin tener 'soft') from the 1200s; their pairing in describing meat is long-standing."
+          },
+          {
+            "term": "be perfect if you like ...",
+            "chinese": "如果你喜欢……那就再好不过了",
+            "ipa": "/bi ˈpɝfɪkt ɪf ju ˈlaɪk/",
+            "originalMeaning": "A recommendation formula: something is ideal for people with a certain preference; here it recommends medium rare.",
             "synonyms": [
-              "soft",
-              "fork-tender (very soft)"
+              "be ideal if you like",
+              "be great if you're into"
             ],
-            "term": "tender"
+            "antonyms": [],
+            "examples": [
+              "This trail is perfect if you like quiet hikes.",
+              "The café is perfect if you like strong coffee."
+            ],
+            "historicalEvolution": "Perfect comes from Latin perfectus 'completed'; its everyday sense 'ideal for a purpose' is modern informal usage."
           }
         ],
-        "translation": "三分熟最合适了，如果你喜欢多汁又嫩的口感。"
+        "pronunciation": {
+          "slowIpa": "/ˈmidiəm ˈrɛr ɪz ˈpɝfɪkt ɪf ju ˈlaɪk ɪt ˈdʒusi ənd ˈtɛndɚ/",
+          "fastIpa": "/ˈmidjəm ˈrɛrɪz ˈpɝfɪkt ɪf jə ˈlaɪkɪt ˈdʒusi ən ˈtɛndɚ/",
+          "carefulSpeakerGuide": "ME-di-um RARE is PER-fect / if you LIKE it JUI-cy and TEN-der.",
+          "fastSpeechFeatures": [
+            "\"rare is\": the /r/ links into \"is,\" [ˈrɛrɪz].",
+            "\"perfect if\": the /t/ is released into the vowel of \"if\" or flapped, [ˈpɝfɪkɾɪf].",
+            "\"like it\": the /k/ links into \"it,\" [ˈlaɪkɪt].",
+            "\"and\": reduced to [ən]."
+          ],
+          "intonationAndChunking": "MEdium rare is PERfect ↗ / if you like it JUIcy and TENder. ↘ — rise at the end of the main clause, fall at the end of the condition; focus on \"perfect\" and \"juicy and tender.\"",
+          "keyDifference": "Careful speech separates every word and says \"and\" fully; fluent speech links \"rare is\" and \"like it\" and reduces \"and\" to [ən]."
+        },
+        "grammar": {
+          "structure": "Main clause: subject \"Medium rare\" + verb \"is\" + complement \"perfect\" + conditional clause \"if you like it juicy and tender,\" where \"juicy and tender\" is an object complement describing \"it.\"",
+          "points": [
+            {
+              "label": "First-type conditional (general truth)",
+              "excerpt": "is perfect if you like",
+              "explanation": "Present tense in both clauses states something generally true for anyone with that preference."
+            },
+            {
+              "label": "Object complement",
+              "excerpt": "like it juicy and tender",
+              "explanation": "The adjectives describe the state you want \"it\" (steak) to be in; compare \"I like my coffee black.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up in a steakhouse: a medium-rare steak sliced on a wooden board, its warm pink center glistening with juice, a server's hand gesturing toward it as a customer watches; warm evening lighting, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmidjəm ˈrɛrɪz ˈpɝfɪkt ɪf jə ˈlaɪkɪt ˈdʒusi ən ˈtɛndɚ/"
       },
       "focus": "juicy and tender",
       "id": "08",
       "image": "rednote/live-lep080/08.webp",
-      "ipa": "/ˈmidiəm rɛr ɪz ˈpɜrfɪkt ɪf jə laɪk ɪt ˈdʒusi ən ˈtɛndər/",
+      "ipa": "/ˈmidjəm ˈrɛrɪz ˈpɝfɪkt ɪf jə ˈlaɪkɪt ˈdʒusi ən ˈtɛndɚ/",
       "sourcePanels": [
         15
       ],
@@ -531,63 +604,67 @@
     },
     {
       "analysis": {
+        "translation": "那配菜想要什么？",
         "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural and characteristically American; \"sides\" as a short noun for side dishes is everyday American restaurant talk.",
           "evidence": [
-            "Steak orders in the US routinely include two side choices.",
-            "The question comes right after doneness — the order's rhythm is fixed."
-          ],
-          "explanation": "Yes — 'What sides would you like?' is the natural next question; 'sides' is the universal American shorthand for side dishes.",
-          "status": "american"
-        },
-        "grammar": {
-          "points": [
-            {
-              "excerpt": "what sides",
-              "explanation": "side 单独作名词就是「配菜」的行话：two sides / a side of fries（一份薯条作配菜）。菜单上写 Sides 的一栏就是这个词。",
-              "label": "side 的配菜义"
-            }
-          ],
-          "structure": "And + what sides would you like — elliptical for 'what side dishes would you like'."
-        },
-        "imagePrompt": "Photorealistic scene: a waiter asking a guest which side dishes she would like with her steak, no text.",
-        "naturalSpeechIpa": "/ən wʌt saɪdz wʊd jə laɪk/",
-        "pronunciation": {
-          "carefulSpeakerGuide": "And WHAT SIDES would you LIKE",
-          "fastIpa": "/ən wʌt saɪdz wʊd jə laɪk/",
-          "fastSpeechFeatures": [
-            "'And' reduces to /ən/ and 'would you' to /wʊd jə/; the question word and 'sides' carry the meaning."
-          ],
-          "intonationAndChunking": "And what sides would you like? ↗ — the order flows to its next station.",
-          "keyDifference": "Fluent order-taking shrinks 'and' and 'would you'; the choice word stays full.",
-          "slowIpa": "/ænd wʌt saɪdz wʊd ju laɪk/"
+            "\"sides\" (side dishes) is the standard American restaurant word; British speakers also say \"side orders.\"",
+            "\"And\" at the start links the question to the ongoing order.",
+            "\"what sides would you like\" uses \"what\" as a determiner before the noun."
+          ]
         },
         "terms": [
           {
+            "term": "side (dish)",
+            "chinese": "配菜",
+            "ipa": "/ˈsaɪd/",
+            "originalMeaning": "A smaller dish served alongside the main course, such as fries, salad, or vegetables; here the server asks which the customer wants.",
+            "synonyms": [
+              "side dish",
+              "accompaniment",
+              "side order"
+            ],
             "antonyms": [
-              "main (course)",
+              "main course",
               "entrée"
             ],
-            "chinese": "配菜（side dishes 的简称）",
             "examples": [
-              "And what sides would you like?",
-              "The steak comes with two sides."
+              "The burger comes with your choice of two sides.",
+              "Can I get a side of fries?"
             ],
-            "historicalEvolution": "Short for 'side dish' — dishes served 'on the side' of the main plate; the clipping is 20th-century American menu language.",
-            "ipa": "/saɪdz/",
-            "originalMeaning": "Side dishes — the vegetables, potatoes and salads that accompany a main course. In American restaurants 'sides' is the standard menu heading.",
-            "synonyms": [
-              "side dishes",
-              "accompaniments (formal)"
-            ],
-            "term": "sides"
+            "historicalEvolution": "Side dish is attested from the 19th century; the clipped noun side is a 20th-century American restaurant usage."
           }
         ],
-        "translation": "您想要什么配菜呢？"
+        "pronunciation": {
+          "slowIpa": "/ænd ˈwʌt ˈsaɪdz wʊd ju ˈlaɪk/",
+          "fastIpa": "/ən ˈwʌt̚ ˈsaɪdz wʊdʒə ˈlaɪk/",
+          "carefulSpeakerGuide": "And WHAT SIDES / would you LIKE?",
+          "fastSpeechFeatures": [
+            "\"And\": reduced to [ən].",
+            "\"what sides\": the /t/ is unreleased before /s/, [ˈwʌt̚ ˈsaɪdz].",
+            "\"would you\": merges into [wʊdʒə]."
+          ],
+          "intonationAndChunking": "And what SIDES would you like? ↘ — wh-question fall; focus on \"sides.\"",
+          "keyDifference": "Careful speech says \"and\" and \"would you\" in full; fluent speech reduces \"and\" to [ən] and merges \"would you\" into [wʊdʒə]."
+        },
+        "grammar": {
+          "structure": "Conjunction \"And\" + wh-question: determiner phrase \"what sides\" (object, fronted) + modal \"would\" + subject \"you\" + verb \"like.\"",
+          "points": [
+            {
+              "label": "\"What\" as a determiner",
+              "excerpt": "what sides",
+              "explanation": "\"What\" modifies the noun and the whole phrase is fronted as the object; \"which sides\" would suggest choosing from a known, limited set."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a steakhouse: a server with a notepad asks a young woman in a booth a question, small bowls of mashed potatoes and Caesar salad visible on a neighboring table; warm evening lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ən ˈwʌt̚ ˈsaɪdz wʊdʒə ˈlaɪk/"
       },
       "focus": "what sides",
       "id": "09",
       "image": "rednote/live-lep080/09.webp",
-      "ipa": "/ən wʌt saɪdz wʊd jə laɪk/",
+      "ipa": "/ən ˈwʌt̚ ˈsaɪdz wʊdʒə ˈlaɪk/",
       "sourcePanels": [
         17
       ],
@@ -596,60 +673,84 @@
     },
     {
       "analysis": {
+        "translation": "我们有土豆泥和凯撒沙拉。",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — clear, but \"We offer\" is a bit formal for a server, and \"and\" should be \"or\" when presenting a choice. Natural: \"It comes with your choice of mashed potatoes or a Caesar salad.\"",
           "evidence": [
-            "'We offer…' is how menus and servers present options without pressure.",
-            "'Caesar salad' is capitalized in standard menu English — the name is a proper adjective."
-          ],
-          "explanation": "Yes — with one typographical slip in the original caption: it writes 'caesar salad' with a lowercase c [sic]. As a name (after Caesar Cardini), 'Caesar' is capitalized in careful English: 'Caesar salad'. The sentence itself, 'We offer mashed potatoes and Caesar salad,' is standard server presentation language.",
-          "status": "american"
-        },
-        "grammar": {
-          "points": [
-            {
-              "excerpt": "We offer mashed potatoes and Caesar salad",
-              "explanation": "offer 在这里是「（本店）供应、提供选择」：We offer… 比 We have… 更正式一档，菜单和介绍场合常用。两个配菜并列时第二个前的冠词常省略。",
-              "label": "offer 的供应义"
-            }
-          ],
-          "structure": "We offer + two coordinated dishes — present simple stating the house's options."
-        },
-        "imagePrompt": "Photorealistic scene: a waiter presenting the side dish options, counting mashed potatoes and salad off on his fingers, no text.",
-        "naturalSpeechIpa": "/wi ˈɔfər mæʃt pəˈteɪtoʊz ən ˈsizər ˈsæləd/",
-        "pronunciation": {
-          "carefulSpeakerGuide": "We OF-fer MASHED po-TA-toes and CAE-sar SAL-ad",
-          "fastIpa": "/wi ˈɔfər mæʃt pəˈteɪtoʊz ən ˈsizər ˈsæləd/",
-          "fastSpeechFeatures": [
-            "'and' reduces to /ən/ between the two dishes; 'Caesar' keeps its SEE-zer pronunciation."
-          ],
-          "intonationAndChunking": "We offer mashed potatoes / and Caesar salad. ↘ — options presented evenly.",
-          "keyDifference": "Only 'and' shrinks in the fluent list.",
-          "slowIpa": "/wi ˈɔfər mæʃt pəˈteɪtoʊz ænd ˈsizər ˈsæləd/"
+            "\"We offer\" sounds like a brochure; servers say \"We have\" or \"You can get.\"",
+            "\"your choice of X or Y\" is the standard American menu and server phrasing for options.",
+            "\"mashed potatoes\" is the normal plural form for the dish in American English."
+          ]
         },
         "terms": [
           {
-            "antonyms": [],
+            "term": "mashed potatoes",
             "chinese": "土豆泥",
-            "examples": [
-              "We offer mashed potatoes and Caesar salad.",
-              "Mashed potatoes with gravy."
-            ],
-            "historicalEvolution": "'Mash' (Old English masc, a soft mixture) for crushed potatoes is 18th century; the dish became a steakhouse staple in America.",
-            "ipa": "/mæʃt pəˈteɪtoʊz/",
-            "originalMeaning": "Potatoes boiled and crushed with butter and milk into a soft mound — the classic American steak side.",
+            "ipa": "/ˌmæʃt pəˈteɪtoʊz/",
+            "originalMeaning": "Potatoes boiled and mashed with butter and milk until smooth; a classic American side dish, here one of the two options.",
             "synonyms": [
-              "mash (short)",
-              "whipped potatoes"
+              "mashed spuds",
+              "potato puree"
             ],
-            "term": "mashed potatoes"
+            "antonyms": [],
+            "examples": [
+              "Thanksgiving isn't complete without mashed potatoes and gravy.",
+              "I'll have the meatloaf with mashed potatoes."
+            ],
+            "historicalEvolution": "Mash for crushing food into a pulp dates from the Middle Ages; mashed potatoes appears in English recipes from the 18th century. British English also says mash."
+          },
+          {
+            "term": "your choice of",
+            "chinese": "可任选……",
+            "ipa": "/jɚ ˈtʃɔɪs əv/",
+            "originalMeaning": "Used on menus and by servers to present options the customer can pick from; a more natural way to say \"We offer X and Y.\"",
+            "synonyms": [
+              "you can pick",
+              "choose between"
+            ],
+            "antonyms": [],
+            "examples": [
+              "All entrées come with your choice of soup or salad.",
+              "The package includes your choice of two activities."
+            ],
+            "historicalEvolution": "A transparent phrase; common in American menu language since the 20th century."
           }
         ],
-        "translation": "我们有土豆泥和凯撒沙拉。"
+        "pronunciation": {
+          "slowIpa": "/wi əˈfɔr ˈmæʃt pəˈteɪtoʊz ənd ˈsizɚ ˈsæləd/",
+          "fastIpa": "/wi əˈfɔr ˈmæʃ pəˈteɪɾoʊz ən ˈsizɚ ˈsæləd/",
+          "carefulSpeakerGuide": "We of-FER / MASHED po-TA-toes / and CAE-sar SAL-ad.",
+          "fastSpeechFeatures": [
+            "\"mashed potatoes\": the -ed /t/ drops before /p/, [ˈmæʃ pəˈteɪɾoʊz].",
+            "\"potatoes\": the second /t/ is flapped, [pəˈteɪɾoʊz].",
+            "\"and\": reduced to [ən]."
+          ],
+          "intonationAndChunking": "We OFfer / MASHED poTAtoes ↗ / and CAEsar SALad. ↘ — a list: rise on the first item, fall on the last; focus on the two dishes.",
+          "keyDifference": "Careful speech keeps the /t/ of \"mashed\" and a clear /t/ in \"potatoes\"; fluent speech drops the first and flaps the second."
+        },
+        "grammar": {
+          "structure": "Simple present clause: subject \"We\" + verb \"offer\" + coordinated object \"mashed potatoes and Caesar salad.\"",
+          "points": [
+            {
+              "label": "Past participle as adjective",
+              "excerpt": "mashed potatoes",
+              "explanation": "\"Mashed\" is a past participle describing the state of the potatoes; this is a fixed dish name."
+            },
+            {
+              "label": "Coordination with \"and\" vs. \"or\"",
+              "excerpt": "mashed potatoes and Caesar salad",
+              "explanation": "\"And\" lists what is available; when the customer must pick one, \"or\" (\"mashed potatoes or Caesar salad\") states the choice more clearly."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a steakhouse: a server gestures to two small side dishes on a tray—a bowl of creamy mashed potatoes and a Caesar salad—presenting them to a young woman in a booth; warm evening lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wi əˈfɔr ˈmæʃ pəˈteɪɾoʊz ən ˈsizɚ ˈsæləd/"
       },
       "focus": "mashed potatoes",
       "id": "10",
       "image": "rednote/live-lep080/10.webp",
-      "ipa": "/wi ˈɔfər mæʃt pəˈteɪtoʊz ən ˈsizər ˈsæləd/",
+      "ipa": "/wi əˈfɔr ˈmæʃ pəˈteɪɾoʊz ən ˈsizɚ ˈsæləd/",
       "sourcePanels": [
         18
       ],
@@ -659,59 +760,61 @@
     },
     {
       "analysis": {
+        "translation": "土豆泥，谢谢。",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural short answer naming the choice, used everywhere.",
           "evidence": [
-            "Choosing one side by name + please is the complete order move.",
-            "Matching the server's exact dish name avoids all ambiguity."
-          ],
-          "explanation": "Yes — the mirror-image answer to his offer: pick one side, add 'please', done.",
-          "status": "shared"
-        },
-        "grammar": {
-          "points": [
-            {
-              "excerpt": "Mashed potatoes, please",
-              "explanation": "答选项时直接用对方给的原词 + please，不用组完整句。这是全系列反复出现的「选项式回答」：Dine-in, please / Tap water, please / Mashed potatoes, please。",
-              "label": "选项式回答（回声答法）"
-            }
-          ],
-          "structure": "Dish name + please — the elliptical option answer, echoing the offered wording."
-        },
-        "imagePrompt": "Photorealistic scene: a customer choosing mashed potatoes as her side dish with a decisive nod, no text.",
-        "naturalSpeechIpa": "/mæʃt pəˈteɪtoʊz pliz/",
-        "pronunciation": {
-          "carefulSpeakerGuide": "MASHED po-TA-toes / PLEASE",
-          "fastIpa": "/mæʃt pəˈteɪtoʊz pliz/",
-          "fastSpeechFeatures": [
-            "The dish name is pronounced exactly as the server said it — echo answers borrow pronunciation too."
-          ],
-          "intonationAndChunking": "Mashed potatoes, please. ↘ — short, clear, complete.",
-          "keyDifference": "None; the echo is the point.",
-          "slowIpa": "/mæʃt pəˈteɪtoʊz pliz/"
+            "Answering with just the item + \"please\" is normal when choosing from options.",
+            "\"Mashed potatoes\" is the standard name of the dish."
+          ]
         },
         "terms": [
           {
-            "antonyms": [],
+            "term": "mashed potatoes",
             "chinese": "土豆泥",
-            "examples": [
-              "Mashed potatoes, please.",
-              "I'll go with the mashed potatoes."
-            ],
-            "historicalEvolution": "The dish name as an order unit — menu language reused verbatim at the table.",
-            "ipa": "/mæʃt pəˈteɪtoʊz/",
-            "originalMeaning": "As an answer, the name alone does the ordering: 'the mashed potatoes (for me), please'.",
+            "ipa": "/ˌmæʃt pəˈteɪtoʊz/",
+            "originalMeaning": "Boiled potatoes mashed with butter and milk; here the customer chooses them as her side.",
             "synonyms": [
-              "the mashed potatoes (fuller echo)"
+              "mashed spuds",
+              "potato puree"
             ],
-            "term": "mashed potatoes"
+            "antonyms": [],
+            "examples": [
+              "Do you want gravy on your mashed potatoes?",
+              "My grandma makes the best garlic mashed potatoes."
+            ],
+            "historicalEvolution": "Mashed potatoes appears in English cookery from the 18th century; British English also uses the short form mash."
           }
         ],
-        "translation": "土豆泥，谢谢。"
+        "pronunciation": {
+          "slowIpa": "/ˈmæʃt pəˈteɪtoʊz | pliz/",
+          "fastIpa": "/ˈmæʃ pəˈteɪɾoʊz pliz/",
+          "carefulSpeakerGuide": "MASHED po-TA-toes, / PLEASE.",
+          "fastSpeechFeatures": [
+            "\"mashed potatoes\": the /t/ of -ed drops before /p/, [ˈmæʃ pə-].",
+            "\"potatoes\": the second /t/ flaps, [pəˈteɪɾoʊz]."
+          ],
+          "intonationAndChunking": "MASHED poTAtoes, ↘ / please. ↘ — focus on \"mashed potatoes.\"",
+          "keyDifference": "Careful speech keeps the /t/ in \"mashed\"; fluent speech drops it and flaps the /t/ in \"potatoes.\""
+        },
+        "grammar": {
+          "structure": "Elliptical answer: noun phrase \"Mashed potatoes\" (for \"I'd like mashed potatoes\") + \"please.\"",
+          "points": [
+            {
+              "label": "Elliptical answer",
+              "excerpt": "Mashed potatoes, please.",
+              "explanation": "Only the chosen option is said; the subject and verb are understood from the server's question."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a steakhouse booth: a young woman smiles and points to a bowl of creamy mashed potatoes on the server's tray; warm evening lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmæʃ pəˈteɪɾoʊz pliz/"
       },
       "focus": "Mashed potatoes",
       "id": "11",
       "image": "rednote/live-lep080/11.webp",
-      "ipa": "/mæʃt pəˈteɪtoʊz pliz/",
+      "ipa": "/ˈmæʃ pəˈteɪɾoʊz pliz/",
       "sourcePanels": [
         19
       ],
@@ -720,75 +823,85 @@
     },
     {
       "analysis": {
+        "translation": "另外，要不要酱汁？黑胡椒的还是蘑菇的？",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural server talk, used everywhere; following a yes/no question with the options as a fragment is normal.",
           "evidence": [
-            "Steak sauces in the US are a short canonical list: peppercorn, mushroom, béarnaise, A.1. on the table.",
-            "'Also' at the front marks the order's final upsell station."
-          ],
-          "explanation": "Yes — after sides comes the sauce question, with the two house options named. 'Would you like a sauce?' is the steakhouse's standard last check.",
-          "status": "american"
-        },
-        "grammar": {
-          "points": [
-            {
-              "excerpt": "Peppercorn or mushroom",
-              "explanation": "选项以「口味词 + 省略 sauce」的形式出现：Peppercorn or mushroom (sauce)? 听清单时要把被省略的中心词补回来，两个选项都是 sauce 的口味。",
-              "label": "选项清单的共享中心词"
-            }
-          ],
-          "structure": "Also + would you like a sauce? + two elliptical options (Peppercorn or mushroom [sauce]) — the option list split across two caption frames, merged here."
-        },
-        "imagePrompt": "Photorealistic scene: a waiter offering a choice of steak sauces, naming peppercorn and mushroom, no text.",
-        "naturalSpeechIpa": "/ˈɔlsoʊ wʊd jə laɪk ə sɔs ˈpɛpərkɔrn ɔr ˈmʌʃrum/",
-        "pronunciation": {
-          "carefulSpeakerGuide": "AL-so / would you LIKE a SAUCE / PEP-per-corn or MUSH-room",
-          "fastIpa": "/ˈɔlsoʊ wʊd jə laɪk ə sɔs ˈpɛpərkɔrn ɔr ˈmʌʃrum/",
-          "fastSpeechFeatures": [
-            "'would you' compresses to /wʊd jə/; the two sauce names get separate, careful beats."
-          ],
-          "intonationAndChunking": "Also, would you like a sauce? ↗ / Peppercorn ↗ or mushroom? ↗ — question, then the two doors.",
-          "keyDifference": "Only 'would you' shrinks; option names are always delivered in full.",
-          "slowIpa": "/ˈɔlsoʊ wʊd ju laɪk ə sɔs ˈpɛpərkɔrn ɔr ˈmʌʃrum/"
+            "\"would you like a sauce?\" is a standard polite offer.",
+            "\"Peppercorn or mushroom?\" lists the options as a clipped alternative question.",
+            "\"Also\" adds the next item in the ordering sequence."
+          ]
         },
         "terms": [
           {
-            "antonyms": [],
-            "chinese": "黑胡椒（粒）酱",
-            "examples": [
-              "Would you like a sauce? Peppercorn or mushroom?",
-              "The peppercorn sauce is spicy."
-            ],
-            "historicalEvolution": "'Peppercorn' is the whole dried berry of the pepper plant (Old English pipor + corn 'grain'); the cream sauce is a French steakhouse classic (steak au poivre).",
-            "ipa": "/ˈpɛpərkɔrn/",
-            "originalMeaning": "The sauce made with cracked black peppercorns, usually in a cream or brandy base — the classic steak partner.",
+            "term": "peppercorn sauce",
+            "chinese": "黑胡椒酱",
+            "ipa": "/ˈpɛpɚkɔrn ˌsɔs/",
+            "originalMeaning": "A creamy sauce flavored with crushed peppercorns, classically served with steak; here one of the two sauce options.",
             "synonyms": [
-              "peppercorn sauce",
-              "au poivre (French menu term)"
+              "pepper sauce",
+              "au poivre sauce"
             ],
-            "term": "peppercorn"
+            "antonyms": [],
+            "examples": [
+              "The filet comes with a green peppercorn sauce.",
+              "I'd skip the peppercorn sauce if you don't like spice."
+            ],
+            "historicalEvolution": "Peppercorn dates from Old English piporcorn; peppercorn sauce derives from the French steak au poivre tradition, popular in English-speaking restaurants from the 20th century."
           },
           {
-            "antonyms": [],
-            "chinese": "蘑菇酱",
-            "examples": [
-              "Peppercorn or mushroom?",
-              "Mushroom sauce goes well with steak."
-            ],
-            "historicalEvolution": "'Mushroom' (Old French mousseron) — the sauce sense rides on the ingredient name alone in menu shorthand.",
-            "ipa": "/ˈmʌʃrum/",
-            "originalMeaning": "The sauce option built on mushrooms — earthy and mild, the gentle alternative to peppercorn's heat.",
+            "term": "Would you like ...?",
+            "chinese": "您要……吗？",
+            "ipa": "/wʊd ju ˈlaɪk/",
+            "originalMeaning": "The polite formula for offering something; here the server offers a sauce.",
             "synonyms": [
-              "mushroom sauce"
+              "Do you want ...?",
+              "Can I get you ...?"
             ],
-            "term": "mushroom"
+            "antonyms": [],
+            "examples": [
+              "Would you like some more coffee?",
+              "Would you like a bag for that?"
+            ],
+            "historicalEvolution": "Would like as a polite form of want has been used since the 17th century."
           }
         ],
-        "translation": "另外，您想要酱汁吗？黑胡椒酱还是蘑菇酱？"
+        "pronunciation": {
+          "slowIpa": "/ˈɔlsoʊ | wʊd ju ˈlaɪk ə ˈsɔs | ˈpɛpɚkɔrn ɔr ˈmʌʃrum/",
+          "fastIpa": "/ˈɑlsoʊ wʊdʒə ˈlaɪkə ˈsɔs ˈpɛpɚkɔrn ɚ ˈmʌʃrum/",
+          "carefulSpeakerGuide": "AL-so, / would you LIKE a SAUCE? / PEP-per-corn / or MUSH-room?",
+          "fastSpeechFeatures": [
+            "\"would you\": merges into [wʊdʒə].",
+            "\"like a\": the /k/ links into the article, [ˈlaɪkə].",
+            "\"or\": weak syllabic [ɚ] between the options.",
+            "\"Also\": often [ˈɑlsoʊ] with the cot-caught merger."
+          ],
+          "intonationAndChunking": "ALso, / would you like a SAUCE? ↗ / PEPpercorn ↗ / or MUSHroom? ↘ — a yes/no rise, then a choice question rising on the first option and falling on the last; focus on the two sauces.",
+          "keyDifference": "Careful speech separates \"would you\" and says \"or\" in full; fluent speech merges them into [wʊdʒə] and reduces \"or\" to [ɚ]."
+        },
+        "grammar": {
+          "structure": "Adverb \"Also,\" + yes/no offer \"would you like a sauce?\" + elliptical alternative question \"Peppercorn or mushroom?\" (for \"Would you like peppercorn or mushroom sauce?\").",
+          "points": [
+            {
+              "label": "Would like for polite offers",
+              "excerpt": "would you like a sauce?",
+              "explanation": "Would like is the courteous offer form; \"a sauce\" treats sauce as one serving of a kind, which is why the article is used."
+            },
+            {
+              "label": "Elliptical alternative question",
+              "excerpt": "Peppercorn or mushroom?",
+              "explanation": "The noun \"sauce\" and the question frame are dropped, leaving only the modifiers as options; the full question would be repetitive."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a steakhouse: a server holds two small gravy boats, one with dark peppercorn sauce and one with creamy mushroom sauce, offering them to a young woman in a booth; warm evening lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɑlsoʊ wʊdʒə ˈlaɪkə ˈsɔs ˈpɛpɚkɔrn ɚ ˈmʌʃrum/"
       },
       "focus": "Peppercorn or mushroom",
       "id": "12",
       "image": "rednote/live-lep080/12.webp",
-      "ipa": "/ˈɔlsoʊ wʊd jə laɪk ə sɔs ˈpɛpərkɔrn ɔr ˈmʌʃrum/",
+      "ipa": "/ˈɑlsoʊ wʊdʒə ˈlaɪkə ˈsɔs ˈpɛpɚkɔrn ɚ ˈmʌʃrum/",
       "sourcePanels": [
         20,
         21
@@ -798,63 +911,70 @@
     },
     {
       "analysis": {
+        "translation": "黑胡椒酱，单独放。",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — understandable and acceptable as a quick answer, though \"The\" at the start sounds slightly clipped. More natural: \"Peppercorn, on the side, please\" or \"I'll take the peppercorn sauce on the side.\"",
           "evidence": [
-            "Specifying 'on the side' for steak sauce is a connoisseur's move — dip, don't drown.",
-            "The order needs no verb: the choice plus the placement says everything."
-          ],
-          "explanation": "Yes — she reuses the 'on the side' phrase from LEP.78, now for steak sauce: sauce served separately so she controls how much touches the meat.",
-          "status": "american"
-        },
-        "grammar": {
-          "points": [
-            {
-              "excerpt": "on the side",
-              "explanation": "同一个 on the side 从沙拉酱迁移到牛排酱：任何酱汁、配菜都能 on the side。学会一个短语、多个场景复用，正是这一批集子在示范的学法。",
-              "label": "on the side 的迁移复用"
-            }
-          ],
-          "structure": "The + sauce name + on the side — elliptical order: (I'll have) the peppercorn sauce on the side."
-        },
-        "imagePrompt": "Photorealistic scene: a customer ordering the peppercorn sauce served in a small dish on the side of her steak, no text.",
-        "naturalSpeechIpa": "/ðə ˈpɛpərkɔrn sɔs ɑn ðə saɪd/",
-        "pronunciation": {
-          "carefulSpeakerGuide": "The PEP-per-corn SAUCE on the SIDE",
-          "fastIpa": "/ðə ˈpɛpərkɔrn sɔs ɑn ðə saɪd/",
-          "fastSpeechFeatures": [
-            "The order phrase runs as one unit — sauce name plus placement, no verb needed."
-          ],
-          "intonationAndChunking": "The peppercorn sauce / on the side. ↘ — item, then placement.",
-          "keyDifference": "None; elliptical orders are already minimal.",
-          "slowIpa": "/ðə ˈpɛpərkɔrn sɔs ɑn ðə saɪd/"
+            "\"on the side\" is the standard phrase for serving a sauce separately.",
+            "A bare fragment starting with \"The\" sounds incomplete without a verb; dropping the article or adding \"I'll take\" smooths it.",
+            "Adding \"please\" would make it more polite."
+          ]
         },
         "terms": [
           {
+            "term": "on the side",
+            "chinese": "单独放一边",
+            "ipa": "/ɑn ðə ˈsaɪd/",
+            "originalMeaning": "Served separately rather than poured over the food; here the customer wants the sauce in its own dish.",
+            "synonyms": [
+              "separately",
+              "in a separate dish"
+            ],
             "antonyms": [
               "on top",
-              "mixed in"
+              "poured over"
             ],
-            "chinese": "分开放；另碟装",
             "examples": [
-              "The peppercorn sauce on the side.",
-              "Dressing on the side, please."
+              "Can I get the salsa on the side?",
+              "I'd like the syrup on the side, please."
             ],
-            "historicalEvolution": "American diner shorthand that became universal service English in the 20th century.",
-            "ipa": "/ɑn ðə saɪd/",
-            "originalMeaning": "Served in a separate small dish beside the main plate — the diner controls the amount. Works for sauces, dressings and extras.",
-            "synonyms": [
-              "on the side (as ordered)",
-              "separately (understood, less idiomatic)"
-            ],
-            "term": "on the side"
+            "historicalEvolution": "On the side for food served separately became a common American ordering phrase in the 20th century; the unrelated sense 'as an extra job' is also current."
           }
         ],
-        "translation": "黑胡椒酱，分开放。"
+        "pronunciation": {
+          "slowIpa": "/ðə ˈpɛpɚkɔrn ˈsɔs ɑn ðə ˈsaɪd/",
+          "fastIpa": "/ðə ˈpɛpɚkɔrn ˈsɔsɑn ðə ˈsaɪd/",
+          "carefulSpeakerGuide": "The PEP-per-corn SAUCE / on the SIDE.",
+          "fastSpeechFeatures": [
+            "\"sauce on\": the /s/ links into \"on,\" [ˈsɔsɑn].",
+            "\"peppercorn\": rhotic in both syllables, [ˈpɛpɚkɔrn]."
+          ],
+          "intonationAndChunking": "The PEPpercorn sauce / on the SIDE. ↘ — two groups; focus on \"peppercorn\" (the choice) and \"side\" (the request).",
+          "keyDifference": "Careful speech pauses after \"sauce\"; fluent speech links \"sauce on\" into one unit."
+        },
+        "grammar": {
+          "structure": "Verbless answer: noun phrase \"The peppercorn sauce\" + prepositional phrase \"on the side\" (for \"I'd like the peppercorn sauce on the side\").",
+          "points": [
+            {
+              "label": "Noun modifier",
+              "excerpt": "peppercorn sauce",
+              "explanation": "The noun \"peppercorn\" modifies \"sauce\" to name its flavor, like \"mushroom sauce\"; English uses the noun, not an adjective, here."
+            },
+            {
+              "label": "Verbless fragment",
+              "excerpt": "The peppercorn sauce on the side.",
+              "explanation": "The subject and verb are omitted as in an elliptical answer; dropping \"The\" (\"Peppercorn, on the side\") or adding \"I'll take\" makes it sound more natural."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-medium shot in a steakhouse: a young woman points to a small gravy boat of peppercorn sauce and gestures to set it beside her plate rather than on the steak, as a server nods; warm evening lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈpɛpɚkɔrn ˈsɔsɑn ðə ˈsaɪd/"
       },
       "focus": "on the side",
       "id": "13",
       "image": "rednote/live-lep080/13.webp",
-      "ipa": "/ðə ˈpɛpərkɔrn sɔs ɑn ðə saɪd/",
+      "ipa": "/ðə ˈpɛpɚkɔrn ˈsɔsɑn ðə ˈsaɪd/",
       "sourcePanels": [
         22
       ],
@@ -863,62 +983,69 @@
     },
     {
       "analysis": {
+        "translation": "好的——黑胡椒酱单独放。",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — the standard way a server reads back an order: \"Got it\" plus the key detail.",
           "evidence": [
-            "Read-back confirmation is the professional close of every order section.",
-            "The em dash in the caption mirrors the spoken beat: 'Got it—…'"
-          ],
-          "explanation": "Yes — 'Got it—' plus the verbatim order: the server locks the detail in by repeating it, exactly as with LEP.78's 'dressing on the side'.",
-          "status": "american"
-        },
-        "grammar": {
-          "points": [
-            {
-              "excerpt": "peppercorn sauce on the side",
-              "explanation": "复述订单时一字不改地用顾客的原话（包括 on the side 的位置短语），这是确认无误的标准做法。学习者要听复述——它就是标准答案的回放。",
-              "label": "原样复述确认"
-            }
-          ],
-          "structure": "Got it + em dash + echoed order (peppercorn sauce on the side) — confirmation by exact repetition."
-        },
-        "imagePrompt": "Photorealistic scene: a waiter nodding and writing down the sauce order, repeating it back to confirm, no text.",
-        "naturalSpeechIpa": "/ɡɑt ɪt ˈpɛpərkɔrn sɔs ɑn ðə saɪd/",
-        "pronunciation": {
-          "carefulSpeakerGuide": "GOT it / PEP-per-corn SAUCE on the SIDE",
-          "fastIpa": "/ɡɑt ɪt ˈpɛpərkɔrn sɔs ɑn ðə saɪd/",
-          "fastSpeechFeatures": [
-            "The dash is a half-beat pause before the read-back; the order itself is pronounced with order-pad clarity."
-          ],
-          "intonationAndChunking": "Got it— / peppercorn sauce on the side. ↘ — receipt, then the echo.",
-          "keyDifference": "None — read-backs are careful speech by design.",
-          "slowIpa": "/ɡɑt ɪt ˈpɛpərkɔrn sɔs ɑn ðə saɪd/"
+            "\"Got it\" acknowledges the request casually.",
+            "Repeating \"peppercorn sauce on the side\" confirms the special request, which is normal restaurant practice."
+          ]
         },
         "terms": [
           {
-            "antonyms": [
-              "come again?"
-            ],
-            "chinese": "记下了；明白了",
-            "examples": [
-              "Got it—peppercorn sauce on the side.",
-              "Got it, anything else?"
-            ],
-            "historicalEvolution": "'Get' as mental grasp (19th century) in its past-tense receipt form: received and recorded.",
-            "ipa": "/ɡɑt ɪt/",
-            "originalMeaning": "In order-taking: received, understood, written down. The server's receipt before repeating the order back.",
+            "term": "got it",
+            "chinese": "好的；明白了",
+            "ipa": "/ˈɡɑt ɪt/",
+            "originalMeaning": "A casual acknowledgment that you've understood a request; here the server confirms the order.",
             "synonyms": [
-              "noted",
-              "you got it (granting form)"
+              "understood",
+              "sure thing",
+              "you got it"
             ],
-            "term": "got it"
+            "antonyms": [
+              "sorry, what?"
+            ],
+            "examples": [
+              "\"Two coffees, one with oat milk.\" \"Got it.\"",
+              "Got it—I'll text you when I'm outside."
+            ],
+            "historicalEvolution": "Clipped from I've got it, with get meaning 'understand'; common as a spoken acknowledgment since the 20th century."
           }
         ],
-        "translation": "好的——黑胡椒酱分开放。"
+        "pronunciation": {
+          "slowIpa": "/ˈɡɑt ɪt | ˈpɛpɚkɔrn ˈsɔs ɑn ðə ˈsaɪd/",
+          "fastIpa": "/ˈɡɑɾɪt ˈpɛpɚkɔrn ˈsɔsɑn ðə ˈsaɪd/",
+          "carefulSpeakerGuide": "GOT it— / PEP-per-corn SAUCE on the SIDE.",
+          "fastSpeechFeatures": [
+            "\"Got it\": the /t/ of got flaps before the vowel, [ˈɡɑɾɪt].",
+            "\"sauce on\": the /s/ links into \"on,\" [ˈsɔsɑn]."
+          ],
+          "intonationAndChunking": "GOT it— ↘ / PEPpercorn sauce on the SIDE. ↘ — two confirming falls; focus on \"side.\"",
+          "keyDifference": "Careful speech keeps the /t/ in \"got\"; fluent speech flaps it and links \"sauce on.\""
+        },
+        "grammar": {
+          "structure": "Ellipted acknowledgment \"Got it\" + dash + read-back noun phrase \"peppercorn sauce on the side.\"",
+          "points": [
+            {
+              "label": "Ellipsis of the subject",
+              "excerpt": "Got it",
+              "explanation": "\"I've\" is omitted, which is standard in quick replies."
+            },
+            {
+              "label": "Dash introducing a restatement",
+              "excerpt": "Got it—peppercorn sauce",
+              "explanation": "The dash links the acknowledgment to the repeated order; a comma would also work, but the dash marks a quick pause before the read-back."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a steakhouse: a server writes on a notepad and nods confidently at a young woman seated in a booth; warm evening lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡɑɾɪt ˈpɛpɚkɔrn ˈsɔsɑn ðə ˈsaɪd/"
       },
       "focus": "peppercorn sauce on the side",
       "id": "14",
       "image": "rednote/live-lep080/14.webp",
-      "ipa": "/ɡɑt ɪt ˈpɛpərkɔrn sɔs ɑn ðə saɪd/",
+      "ipa": "/ˈɡɑɾɪt ˈpɛpɚkɔrn ˈsɔsɑn ðə ˈsaɪd/",
       "sourcePanels": [
         23
       ],
@@ -927,60 +1054,62 @@
     },
     {
       "analysis": {
+        "translation": "太感谢了！",
         "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural and warm; \"Thank you so much\" is extremely common in American speech, though used everywhere.",
           "evidence": [
-            "Guests close successful orders with thanks; servers answer 'You're welcome' or 'Of course'.",
-            "The intensifier 'so much' marks gratitude beyond the routine 'thanks'."
-          ],
-          "explanation": "Yes — 'Thank you so much!' is the warm full-strength closing thanks; after a patient, guiding order-taking it thanks the guidance as much as the service.",
-          "status": "shared"
-        },
-        "grammar": {
-          "points": [
-            {
-              "excerpt": "so much",
-              "explanation": "so much 加强 thank you 的程度：Thanks < Thank you < Thank you so much < Thank you so much for…（接具体事由）。强度分级要心里有数，别对每件小事都用最高级。",
-              "label": "so much 的加强作用"
-            }
-          ],
-          "structure": "Thank you + so much — the intensified gratitude formula closing the completed order."
-        },
-        "imagePrompt": "Photorealistic scene: a grateful customer warmly thanking her waiter after completing her steak order, no text.",
-        "naturalSpeechIpa": "/θæŋk ju soʊ mʌtʃ/",
-        "pronunciation": {
-          "carefulSpeakerGuide": "THANK you SO MUCH",
-          "fastIpa": "/θæŋk ju soʊ mʌtʃ/",
-          "fastSpeechFeatures": [
-            "Said with a smile in the voice; 'so much' stretches slightly for sincerity."
-          ],
-          "intonationAndChunking": "Thank you so much! ↘ — warm and final.",
-          "keyDifference": "None; full-strength thanks is pronounced in full.",
-          "slowIpa": "/θæŋk ju soʊ mʌtʃ/"
+            "\"so much\" intensifies the thanks; Americans use it freely even for small favors.",
+            "In British English \"Thanks very much\" is a common equivalent."
+          ]
         },
         "terms": [
           {
-            "antonyms": [],
-            "chinese": "太感谢了",
-            "examples": [
-              "Thank you so much!",
-              "Thank you so much for your help."
-            ],
-            "historicalEvolution": "'So' as an intensifier is Old English (swa); the stacked gratitude formula is a modern politeness pattern.",
-            "ipa": "/θæŋk ju soʊ mʌtʃ/",
-            "originalMeaning": "The strengthened thanks — used when the help went beyond the routine. Can be extended with 'for…': thank you so much for explaining.",
+            "term": "thank you so much",
+            "chinese": "太感谢了；非常感谢",
+            "ipa": "/ˈθæŋk ju ˈsoʊ ˈmʌtʃ/",
+            "originalMeaning": "An enthusiastic way of saying thank you; here the customer thanks the server at the end of ordering.",
             "synonyms": [
               "thanks a lot",
-              "thank you very much"
+              "thank you very much",
+              "I really appreciate it"
             ],
-            "term": "thank you so much"
+            "antonyms": [],
+            "examples": [
+              "Thank you so much for driving me to the airport.",
+              "\"Here's your coffee.\" \"Oh, thank you so much!\""
+            ],
+            "historicalEvolution": "Thank you is a shortening of I thank you; so much as an intensifier of thanks is common in 20th-century speech and especially frequent in American English."
           }
         ],
-        "translation": "太感谢您了！"
+        "pronunciation": {
+          "slowIpa": "/ˈθæŋk ju ˈsoʊ ˈmʌtʃ/",
+          "fastIpa": "/ˈθæŋkjə soʊ ˈmʌtʃ/",
+          "carefulSpeakerGuide": "THANK you SO MUCH!",
+          "fastSpeechFeatures": [
+            "\"Thank you\": the /k/ links into /j/ and \"you\" weakens, [ˈθæŋkjə].",
+            "\"so much\": the stress falls on \"much,\" with \"so\" lengthened for warmth."
+          ],
+          "intonationAndChunking": "THANK you so MUCH! ↘ — a warm fall; focus on \"much.\"",
+          "keyDifference": "Careful speech gives \"you\" a full vowel; fluent speech weakens it to [jə] and runs the phrase together."
+        },
+        "grammar": {
+          "structure": "Fixed expression \"Thank you\" (subject \"I\" understood) + degree adverb phrase \"so much.\"",
+          "points": [
+            {
+              "label": "Degree adverb intensifying thanks",
+              "excerpt": "so much",
+              "explanation": "\"So much\" increases the strength of the thanks; it sounds warmer and more casual than \"very much.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a steakhouse booth: a young woman smiles warmly and hands her menu back to a server who takes it with a nod; warm evening lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈθæŋkjə soʊ ˈmʌtʃ/"
       },
       "focus": "Thank you so much",
       "id": "15",
       "image": "rednote/live-lep080/15.webp",
-      "ipa": "/θæŋk ju soʊ mʌtʃ/",
+      "ipa": "/ˈθæŋkjə soʊ ˈmʌtʃ/",
       "sourcePanels": [
         25
       ],

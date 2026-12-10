@@ -13,235 +13,272 @@
       "id": "01",
       "text": "I bought this suitcase last week.",
       "speaker": "顾客",
-      "ipa": "/aɪ bɔt ðɪs ˈsutˌkeɪs læs wik/",
+      "ipa": "/aɪ ˈbɔʔ ðɪs ˈsutkeɪs ˈlæs ˈwik/",
       "image": "rednote/live-lep110/01.webp",
       "sourcePanels": [
         2
       ],
       "focus": "suitcase",
       "analysis": {
-        "translation": "我上周买的这个行李箱。",
+        "translation": "这个行李箱是我上周买的。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — a plain, factual opening: item, place implied, time stated. Returns conversations in the US begin with exactly this anchoring fact — what was bought and when.",
+          "explanation": "Yes — a plain, natural opener at a returns counter anywhere English is spoken; nothing about it is distinctively American.",
           "evidence": [
-            "'Last week' establishes recency, which matters for any return.",
-            "The demonstrative 'this suitcase' points at the physical item on the counter."
+            "\"suitcase\" is the everyday word on both sides of the Atlantic; \"luggage\" would refer to bags collectively.",
+            "Simple past \"bought\" with \"last week\" is the only correct tense for a finished time.",
+            "\"this suitcase\" signals the customer is holding or pointing to it, which is how returns usually start."
           ]
         },
         "terms": [
           {
             "term": "suitcase",
-            "chinese": "行李箱",
+            "chinese": "行李箱；手提箱",
             "ipa": "/ˈsutˌkeɪs/",
-            "originalMeaning": "A rigid or semi-rigid case for carrying clothes when traveling. The item at the center of the dispute — bought on sale, used once, already broken.",
+            "originalMeaning": "A rectangular travel case, today usually with a handle and wheels, for carrying clothes; here it is the item being returned.",
             "synonyms": [
               "luggage",
-              "a case",
-              "a roller bag"
+              "rolling bag",
+              "travel case"
             ],
-            "antonyms": [
-              "a backpack",
-              "a duffel bag"
-            ],
+            "antonyms": [],
             "examples": [
-              "I bought this suitcase last week.",
-              "The suitcase has four wheels — well, three now."
+              "My suitcase was so full I had to sit on it to zip it shut.",
+              "She grabbed her suitcase off the carousel and headed for the taxi line."
             ],
-            "historicalEvolution": "A transparent compound: a case for suits (clothes), from the era when travelers packed folded suits; the word dates to the late 19th century."
+            "historicalEvolution": "Recorded from the late 1800s, originally a case for carrying a suit of clothes; wheeled suitcases became common in the 1970s–80s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ bɔt ðɪs ˈsutˌkeɪs læst wik/",
-          "fastIpa": "/aɪ bɔt ðɪs ˈsutˌkeɪs læs wik/",
-          "carefulSpeakerGuide": "I BOUGHT this SUITcase LAST WEEK.",
+          "slowIpa": "/aɪ ˈbɔt ðɪs ˈsutˌkeɪs ˈlæst ˈwik/",
+          "fastIpa": "/aɪ ˈbɔʔ ðɪs ˈsutkeɪs ˈlæs ˈwik/",
+          "carefulSpeakerGuide": "I BOUGHT this SUIT-case / last WEEK.",
           "fastSpeechFeatures": [
-            "'Last week' can clip its /t/ to /læs wik/ in fluent speech."
+            "\"bought this\": the final /t/ is glottalized before /ð/, [ˈbɔʔ ðɪs].",
+            "\"last week\": the /t/ drops between /s/ and /w/, [ˈlæs ˈwik].",
+            "\"suitcase\": stress stays on SUIT, with the second syllable lighter, [ˈsutkeɪs]."
           ],
-          "intonationAndChunking": "I BOUGHT this suitcase last WEEK ↘ — the timeline planted first.",
-          "keyDifference": "Fluent delivery trims 'last' so the two facts — suitcase, week — carry the opening."
+          "intonationAndChunking": "I bought this SUITcase ↗ / last WEEK. ↘ — the focus is on \"last week,\" which sets up the complaint.",
+          "keyDifference": "Careful speech releases the /t/ in \"bought\" and \"last\"; fluent speech glottalizes the first and drops the second."
         },
-        "naturalSpeechIpa": "/aɪ bɔt ðɪs ˈsutˌkeɪs læs wik/",
         "grammar": {
-          "structure": "A simple past-tense statement: 'I bought this suitcase' + time adverbial 'last week'.",
+          "structure": "Single clause: subject \"I\" + simple past \"bought\" + object \"this suitcase\" + time adverbial \"last week.\"",
           "points": [
             {
-              "label": "Time adverbial placement",
-              "excerpt": "last week",
-              "explanation": "Placing 'last week' at the end keeps the item first and the time as a frame — the natural order for opening a complaint, where recency is supporting evidence, not the headline."
+              "label": "Simple past with a finished-time adverbial",
+              "excerpt": "bought this suitcase last week",
+              "explanation": "\"Last week\" names a finished time, so English requires the simple past; \"I have bought it last week\" is a common learner error."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a man in a black coat standing at a mall returns counter with a suitcase missing a wheel, the detached wheel on the floor beside it, medium shot, bright retail lighting, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a department store returns counter: a woman in her thirties stands at the counter with a hard-shell rolling suitcase beside her, one hand resting on its handle as she speaks to a store clerk; bright even store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈbɔʔ ðɪs ˈsutkeɪs ˈlæs ˈwik/"
       }
     },
     {
       "id": "02",
       "text": "A wheel fell off the first time I used it.",
       "speaker": "顾客",
-      "ipa": "/ə wil fɛl ɔf ðə fɜrst taɪm aɪ juzd ɪt/",
+      "ipa": "/ə ˈwil fɛˈlɔf ðə ˈfɚs ˈtaɪm aɪ ˈjuzdɪt/",
       "image": "rednote/live-lep110/02.webp",
       "sourcePanels": [
         3
       ],
       "focus": "fell off",
       "analysis": {
-        "translation": "第一次用轮子就掉了。",
+        "translation": "我第一次用，轮子就掉了一个。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'fell off' is the everyday phrasal verb for something detaching, and 'the first time I used it' is the damning detail: the product failed on its debut. The sentence is built like evidence, which is how American consumers argue.",
+          "status": "shared",
+          "explanation": "Yes — idiomatic and natural in any variety of English; \"fell off\" is exactly what a native speaker would say about a wheel.",
           "evidence": [
-            "Failure on first use is the strongest possible defect claim — no wear and tear to blame.",
-            "'Fell off' assigns no blame to the user; the wheel detached itself."
+            "\"fell off\" is the normal phrasal verb for a part detaching from something.",
+            "\"the first time I used it\" works as a time clause without \"when,\" which is how people actually talk.",
+            "\"A wheel\" (not \"the wheel\") fits a suitcase that has several wheels."
           ]
         },
         "terms": [
           {
-            "term": "fell off",
-            "chinese": "掉下来、脱落",
-            "ipa": "/fɛl ɔf/",
-            "originalMeaning": "Detached and dropped from where it belonged. For a suitcase wheel, it means the part separated during normal use — the definition of a defective product in this dispute.",
+            "term": "fall off",
+            "chinese": "掉下来；脱落",
+            "ipa": "/ˈfɔl ˈɔf/",
+            "originalMeaning": "To come loose and drop from the thing it was attached to; figuratively, to decline. Here a wheel detached from the suitcase.",
             "synonyms": [
-              "came off",
-              "broke off"
+              "come off",
+              "come loose",
+              "drop off"
             ],
             "antonyms": [
-              "stayed on",
-              "held firm"
+              "stay on",
+              "hold"
             ],
             "examples": [
-              "A wheel fell off the first time I used it.",
-              "The handle fell off in my hand."
+              "A button fell off my coat on the way to work.",
+              "Sales really fell off after the holidays."
             ],
-            "historicalEvolution": "'Fall' is Old English feallan; the phrasal 'fall off' — detach by dropping away — has described failing parts since the age of carts and carriages."
+            "historicalEvolution": "The literal sense goes back to Middle English; the figurative \"decline\" sense is recorded from the 1600s."
           },
           {
-            "term": "the first time",
-            "chinese": "第一次（使用时）",
-            "ipa": "/ðə fɜrst taɪm/",
-            "originalMeaning": "On the very first occasion of use. As a time clause opener it front-loads the product's failure record: zero successful uses before the breakdown.",
+            "term": "the first time (that)",
+            "chinese": "第一次……的时候",
+            "ipa": "/ðə ˈfɚst ˈtaɪm/",
+            "originalMeaning": "A noun phrase that works like a conjunction to introduce a clause, meaning \"on the first occasion when\"; here it marks when the wheel broke.",
             "synonyms": [
               "the very first time",
-              "on its first use"
+              "when I first"
             ],
             "antonyms": [
-              "after years of use",
-              "eventually"
+              "the last time"
             ],
             "examples": [
-              "The zipper broke the first time I used it.",
-              "It leaked the first time we took it out."
+              "The first time I drove on the freeway, my hands were shaking.",
+              "I loved that song the first time I heard it."
             ],
-            "historicalEvolution": "The 'the first time (that)...' clause pattern compresses a whole before-and-after story into a phrase — a staple of product complaints and reviews."
+            "historicalEvolution": "Noun phrases like \"the first time,\" \"every time\" and \"the moment\" have long been used this way in English to introduce time clauses."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ə wil fɛl ɔf ðə fɜrst taɪm aɪ juzd ɪt/",
-          "fastIpa": "/ə wil fɛl ɔf ðə fɜrst taɪm aɪ juzd ɪt/",
+          "slowIpa": "/ə ˈwil ˈfɛl ˈɔf ðə ˈfɚst ˈtaɪm aɪ ˈjuzd ɪt/",
+          "fastIpa": "/ə ˈwil fɛˈlɔf ðə ˈfɚs ˈtaɪm aɪ ˈjuzdɪt/",
           "carefulSpeakerGuide": "A WHEEL fell OFF / the FIRST time I USED it.",
           "fastSpeechFeatures": [
-            "The beats accuse in order: wheel, off, first time — defect, detachment, debut."
+            "\"fell off\": the /l/ links into the vowel, [fɛˈlɔf].",
+            "\"first time\": the /t/ of \"first\" merges with the /t/ of \"time,\" [ˈfɚs ˈtaɪm].",
+            "\"used it\": the /d/ links into \"it,\" [ˈjuzdɪt]."
           ],
-          "intonationAndChunking": "A wheel fell OFF ↗ / the first time I USED it ↘ — the failure, then the damning timing.",
-          "keyDifference": "Little reduces; complaint sentences are delivered for the record."
+          "intonationAndChunking": "A WHEEL fell OFF ↗ / the FIRST time I used it. ↘ — the focus is \"first time,\" stressing how quickly it broke.",
+          "keyDifference": "Careful speech keeps \"fell\" and \"off\" separate; fluent speech links them and merges the two /t/ sounds in \"first time.\""
         },
-        "naturalSpeechIpa": "/ə wil fɛl ɔf ðə fɜrst taɪm aɪ juzd ɪt/",
         "grammar": {
-          "structure": "A past-tense statement 'A wheel fell off' plus a time clause 'the first time I used it'.",
+          "structure": "Main clause \"A wheel fell off\" + time adverbial \"the first time I used it,\" which contains a reduced relative clause \"I used it.\"",
           "points": [
             {
-              "label": "'The first time' as a conjunction",
+              "label": "Intransitive phrasal verb",
+              "excerpt": "fell off",
+              "explanation": "\"Off\" is a particle with no object here; the thing it fell off (the suitcase) is understood from context."
+            },
+            {
+              "label": "Noun phrase as time conjunction",
               "excerpt": "the first time I used it",
-              "explanation": "The phrase 'the first time' works like 'when' to introduce the time clause, with 'that' optionally present; here it also carries the evaluative punch — debut failure."
+              "explanation": "\"The first time\" introduces a clause the way \"when\" would, with the relative \"that\" omitted; it is more vivid than \"when I first used it.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a man bending to pick up a detached suitcase wheel from a mall floor while his three-wheeled suitcase leans beside him, medium shot, bright retail lighting, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 close-up in a busy airport terminal: a tilted rolling suitcase with one wheel lying detached on the polished floor beside it, a traveler's hand gripping the handle in frustration; bright natural daylight from tall windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ə ˈwil fɛˈlɔf ðə ˈfɚs ˈtaɪm aɪ ˈjuzdɪt/"
       }
     },
     {
       "id": "03",
       "text": "I'm sorry, but it was a sale item.",
       "speaker": "店员",
-      "ipa": "/aɪm ˈsɑri, bət ɪt wəz ə seɪl ˈaɪɾəm/",
+      "ipa": "/aɪm ˈsɑri bəɾɪt wəz ə ˈseɪl ˌaɪɾəm/",
       "image": "rednote/live-lep110/03.webp",
       "sourcePanels": [
         4
       ],
       "focus": "sale item",
       "analysis": {
-        "translation": "不好意思，但这是特价商品。",
+        "translation": "不好意思，那是特价商品。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the clerk's refusal opens with the standard American service apology that is not really an apology: 'I'm sorry, but...' introduces the policy that will disappoint you. 'Sale item' is the retail category the whole refusal rests on.",
+          "status": "shared",
+          "explanation": "Yes — natural retail English in the U.S. and elsewhere; \"sale item\" is the standard term, and \"I'm sorry, but\" is the usual polite lead-in to a refusal.",
           "evidence": [
-            "Every American shopper knows 'I'm sorry, but' as the sound of a rule about to be quoted.",
-            "The past tense 'was' treats the purchase category as settled history."
+            "\"sale item\" is the normal store term for discounted merchandise.",
+            "\"I'm sorry, but\" softens a no without actually apologizing for the policy.",
+            "Past \"was\" refers to its status at the time of purchase."
           ]
         },
         "terms": [
           {
             "term": "sale item",
-            "chinese": "特价商品",
-            "ipa": "/seɪl aɪtəm/",
-            "originalMeaning": "A product sold at a reduced price. In store policy, the label often carries special conditions — final sale, no returns — which is the clerk's whole argument in two words.",
+            "chinese": "特价商品；打折商品",
+            "ipa": "/ˈseɪl ˌaɪtəm/",
+            "originalMeaning": "A product sold at a reduced price during a sale; here the clerk uses the label as a reason the return may be refused.",
             "synonyms": [
-              "a clearance item",
-              "a discounted item"
+              "discounted item",
+              "clearance item",
+              "marked-down item"
             ],
             "antonyms": [
-              "a full-price item",
-              "a regular item"
+              "full-price item",
+              "regular-price item"
             ],
             "examples": [
-              "I'm sorry, but it was a sale item.",
-              "Sale items are on the back wall."
+              "Sale items are on the rack by the fitting rooms.",
+              "I only buy sale items at that store; everything else is way overpriced."
             ],
-            "historicalEvolution": "'Sale' in the discount sense comes from Old English sala, 'the act of selling'; the modern bargain event — 'a sale' with reduced prices — is a 19th-century retail invention."
+            "historicalEvolution": "\"Sale\" in the sense of goods offered at reduced prices dates from the late 1800s; \"sale item\" is a modern retail compound."
+          },
+          {
+            "term": "I'm sorry, but",
+            "chinese": "不好意思，但是……",
+            "ipa": "/aɪm ˈsɑri bʌt/",
+            "originalMeaning": "A polite formula that introduces refusal, disagreement or bad news; here it cushions the clerk's pushback.",
+            "synonyms": [
+              "I'm afraid",
+              "Unfortunately",
+              "Sorry, but"
+            ],
+            "antonyms": [
+              "Sure, no problem"
+            ],
+            "examples": [
+              "I'm sorry, but we're fully booked tonight.",
+              "I'm sorry, but I don't think that's fair."
+            ],
+            "historicalEvolution": "\"Sorry\" weakened from \"grieved\" to a routine politeness word over centuries; this refusal formula is standard modern usage."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm ˈsɑri, bət ɪt wəz ə seɪl ˈaɪtəm/",
-          "fastIpa": "/aɪm ˈsɑri, bət ɪt wəz ə seɪl ˈaɪɾəm/",
-          "carefulSpeakerGuide": "I'm SORry, / but it was a SALE Item.",
+          "slowIpa": "/aɪm ˈsɑri bʌt ɪt wʌz ə ˈseɪl ˌaɪtəm/",
+          "fastIpa": "/aɪm ˈsɑri bəɾɪt wəz ə ˈseɪl ˌaɪɾəm/",
+          "carefulSpeakerGuide": "I'm SOR-ry, / but it was a SALE i-tem.",
           "fastSpeechFeatures": [
-            "'Item' flaps to /ˈaɪɾəm/ in fluent American speech."
+            "\"but it\": the /t/ of \"but\" flaps before the vowel, [bəɾɪt].",
+            "\"was a\": \"was\" weakens to [wəz].",
+            "\"item\": the /t/ flaps, [ˈaɪɾəm]."
           ],
-          "intonationAndChunking": "I'm SORry ↗, / but it was a SALE item ↘ — softener first, policy second.",
-          "keyDifference": "Fluent delivery hurries the apology so the category — sale item — gets the sentence's weight."
+          "intonationAndChunking": "I'm SORry, ↘ / but it was a SALE item. ↘ — the focus is \"sale,\" the clerk's justification.",
+          "keyDifference": "Careful speech says a full \"but it\" and \"item\" with true /t/ sounds; fluent speech flaps both and weakens \"was.\""
         },
-        "naturalSpeechIpa": "/aɪm ˈsɑri, bət ɪt wəz ə seɪl ˈaɪɾəm/",
         "grammar": {
-          "structure": "A two-part turn: apology formula 'I'm sorry' plus a past-tense statement 'it was a sale item' introduced by contrastive 'but'.",
+          "structure": "Formula \"I'm sorry\" + contrastive coordinator \"but\" + clause \"it was a sale item.\"",
           "points": [
             {
-              "label": "'I'm sorry, but' as a refusal preface",
-              "excerpt": "I'm sorry, but it was a sale item",
-              "explanation": "The apology does not concede anything; paired with 'but', it is a politeness wrapper for a refusal. Whatever follows 'but' is the real message — a pattern worth recognizing in every service encounter."
+              "label": "Contrastive coordination",
+              "excerpt": "I'm sorry, but",
+              "explanation": "\"But\" introduces the real message; the apology is a softener, not the point, so the stress falls on what follows."
+            },
+            {
+              "label": "Noun used as modifier",
+              "excerpt": "a sale item",
+              "explanation": "\"Sale\" acts as a modifier of \"item\" (an item from a sale), the usual English compound pattern instead of \"an item on sale.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a returns clerk in a dark green uniform giving an apologetic shrug behind a mall counter, a suitcase in front of her, medium shot, bright retail lighting, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot over a returns counter: a polite store clerk in a uniform shirt gives an apologetic half-smile and a small shrug to a customer whose rolling suitcase stands beside the counter; soft overhead store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪm ˈsɑri bəɾɪt wəz ə ˈseɪl ˌaɪɾəm/"
       }
     },
     {
       "id": "04",
       "text": "Sale items are non-refundable.",
       "speaker": "店员",
-      "ipa": "/seɪl ˈaɪɾəmz ɑr ˌnɑnrɪˈfʌndəbəl/",
+      "ipa": "/ˈseɪl ˈaɪɾəmz ɚ ˌnɑnrɪˈfʌndəbl̩/",
       "image": "rednote/live-lep110/04.webp",
       "sourcePanels": [
         6
       ],
       "focus": "non-refundable",
       "analysis": {
-        "translation": "特价商品是不退款的。",
+        "translation": "特价商品不能退款。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'non-refundable' is the standard American retail term, and the sentence states the policy in the generic present, as rules are stated: no 'you', no 'this time', just the category law.",
+          "status": "shared",
+          "explanation": "Yes — standard store-policy wording in American and other English; a U.S. sign would often say \"All sales final\" for the same idea.",
           "evidence": [
-            "Policy sentences in the US are delivered in this flat, impersonal form to signal 'not my decision'.",
-            "The generic plural 'Sale items' widens one suitcase into a rule for all."
+            "\"non-refundable\" is the normal term on tickets, deposits and store policies.",
+            "Generic plural \"Sale items are\" states a general rule.",
+            "The line sounds like it is read from a policy, which suits a clerk invoking the rules."
           ]
         },
         "terms": [
@@ -249,119 +286,152 @@
             "term": "non-refundable",
             "chinese": "不可退款的",
             "ipa": "/ˌnɑnrɪˈfʌndəbəl/",
-            "originalMeaning": "Not eligible to have its price returned. The negative prefix does the refusing: the word itself is the policy, printed on signs and receipts across American retail.",
+            "originalMeaning": "Not eligible to have the money paid back; here the clerk claims sale items cannot be returned for money.",
             "synonyms": [
               "final sale",
               "no refunds",
-              "not returnable"
+              "non-returnable"
             ],
             "antonyms": [
               "refundable",
-              "returnable",
-              "exchangeable"
+              "returnable"
             ],
             "examples": [
-              "Sale items are non-refundable.",
-              "The deposit is non-refundable."
+              "The deposit is non-refundable, so make sure you really want the apartment.",
+              "I booked the cheaper non-refundable fare and then my plans changed."
             ],
-            "historicalEvolution": "Built from 'refund' (Latin refundere, 'to pour back') plus '-able' and the negative 'non-'; the adjective became standard commercial English in the 20th century."
+            "historicalEvolution": "\"Refund\" in the money sense is from the 1400s; \"refundable\" and \"non-refundable\" became common in 20th-century commerce and travel."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/seɪl ˈaɪtəmz ɑr ˌnɑnrɪˈfʌndəbəl/",
-          "fastIpa": "/seɪl ˈaɪɾəmz ɑr ˌnɑnrɪˈfʌndəbəl/",
-          "carefulSpeakerGuide": "SALE items are non-reFUNDable.",
+          "slowIpa": "/ˈseɪl ˈaɪtəmz ɑr ˌnɑnrɪˈfʌndəbəl/",
+          "fastIpa": "/ˈseɪl ˈaɪɾəmz ɚ ˌnɑnrɪˈfʌndəbl̩/",
+          "carefulSpeakerGuide": "SALE i-tems / are non-re-FUND-a-ble.",
           "fastSpeechFeatures": [
-            "'Items' flaps to /ˈaɪɾəmz/; the long policy word 'non-refundable' is spoken in full, like print read aloud."
+            "\"items\": the /t/ flaps, [ˈaɪɾəmz].",
+            "\"are\": reduces to a bare [ɚ].",
+            "\"-able\": the final syllable becomes a syllabic /l/, [dəbl̩]."
           ],
-          "intonationAndChunking": "SALE items are non-reFUNDable ↘ — the rule read out, period.",
-          "keyDifference": "Fluent delivery does not soften policy words; their full, printed form is the point."
+          "intonationAndChunking": "SALE items ↗ / are non-reFUNDable. ↘ — the focus is \"non-refundable,\" the rule itself.",
+          "keyDifference": "Careful speech gives \"are\" a full vowel and pronounces \"-able\" as two clear syllables; fluent speech shrinks \"are\" to [ɚ] and ends with a syllabic /l/."
         },
-        "naturalSpeechIpa": "/seɪl ˈaɪɾəmz ɑr ˌnɑnrɪˈfʌndəbəl/",
         "grammar": {
-          "structure": "A generic present-tense statement: plural subject 'Sale items' + 'are' + adjective complement 'non-refundable'.",
+          "structure": "Single clause: generic subject \"Sale items\" + linking verb \"are\" + predicate adjective \"non-refundable.\"",
           "points": [
             {
-              "label": "Generic present for policy",
-              "excerpt": "Sale items are non-refundable",
-              "explanation": "The simple present with a bare plural subject states a standing rule, not an event — the grammar of signs, contracts, and clerks who quote them."
+              "label": "Generic plural in the simple present",
+              "excerpt": "Sale items are",
+              "explanation": "A bare plural with the simple present states a general rule about every sale item, which is how policies are worded."
+            },
+            {
+              "label": "Prefix + -able adjective",
+              "excerpt": "non-refundable",
+              "explanation": "\"Refund\" + \"-able\" (can be refunded) + \"non-\" (not); \"non-\" is preferred over \"un-\" in this business term."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a returns clerk pointing at a counter sign while stating store policy to a customer with a broken suitcase, medium shot, bright retail lighting, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a store returns desk: a clerk calmly gestures toward a policy sign on the wall behind her, the sign blurred and turned at an angle so nothing on it is readable, while a customer listens with crossed arms; even fluorescent store light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈseɪl ˈaɪɾəmz ɚ ˌnɑnrɪˈfʌndəbl̩/"
       }
     },
     {
       "id": "05",
       "text": "Even when the item is faulty?",
       "speaker": "顾客",
-      "ipa": "/ˈivən wɛn ðə ˈaɪɾəm ɪz ˈfɔlti/",
+      "ipa": "/ˈivən wɛn ði ˈaɪɾəmz ˈfɔlti/",
       "image": "rednote/live-lep110/05.webp",
       "sourcePanels": [
         7
       ],
       "focus": "faulty",
       "analysis": {
-        "translation": "就算商品有质量问题也不能退吗？",
+        "translation": "东西有质量问题也不行吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Even when the item is faulty?' is the customer's wedge question: it takes the policy to its hardest case. 'Faulty' is the standard consumer-rights word for a product with a defect, more precise than 'broken' because it assigns the flaw to the product, not the user.",
+          "status": "not_american",
+          "explanation": "No — understandable, but \"faulty\" for a store product leans British; an American customer would say \"Even if it's defective?\"",
           "evidence": [
-            "The question is a fragment — the main clause ('are they non-refundable') is carried over from her sentence, a normal conversational economy.",
-            "'Even' marks the faulty case as the extreme the policy must survive."
+            "\"faulty\" is the usual British retail word (as in UK consumer law); for merchandise Americans say \"defective,\" keeping \"faulty\" mostly for wiring or reasoning.",
+            "\"Even if\" is the natural choice for a hypothetical challenge to a rule; \"Even when\" sounds like a recurring situation.",
+            "\"the item\" is stiff when the suitcase is right there; \"it\" is what people say."
           ]
         },
         "terms": [
           {
             "term": "faulty",
-            "chinese": "有质量问题的、有缺陷的",
+            "chinese": "有缺陷的；有毛病的",
             "ipa": "/ˈfɔlti/",
-            "originalMeaning": "Having a fault or defect; not working as it should. In consumer language it is the key classification: a faulty item triggers rights that a merely unwanted item does not.",
+            "originalMeaning": "Not working properly because of a flaw; in American English used mainly for wiring, equipment parts or reasoning, while store goods are \"defective.\" Here it describes the broken suitcase.",
             "synonyms": [
               "defective",
-              "flawed",
-              "broken (result, less precise)"
+              "broken",
+              "malfunctioning"
             ],
             "antonyms": [
-              "in perfect condition",
-              "fault-free"
+              "working",
+              "in good condition",
+              "sound"
             ],
             "examples": [
-              "Even when the item is faulty?",
-              "You can return a faulty product within 30 days."
+              "The fire was caused by faulty wiring in the garage.",
+              "His argument rests on a faulty assumption."
             ],
-            "historicalEvolution": "From 'fault' (Old French faute, 'a failure, lack') plus '-y'; the product sense — merchandise with a defect — is the backbone of modern consumer-protection vocabulary."
+            "historicalEvolution": "From \"fault\" (Old French faute, \"lack, failing\"); \"faulty\" in the sense of defective is recorded from the 1400s."
+          },
+          {
+            "term": "even if",
+            "chinese": "即使；就算",
+            "ipa": "/ˈivən ˈɪf/",
+            "originalMeaning": "Introduces a condition that does not change the outcome; here it is the natural American way to challenge the rule (\"Even if it's defective?\").",
+            "synonyms": [
+              "even though",
+              "regardless of whether"
+            ],
+            "antonyms": [
+              "only if"
+            ],
+            "examples": [
+              "I'm going to the game even if it rains.",
+              "Even if you don't agree, please hear me out."
+            ],
+            "historicalEvolution": "\"Even\" as an intensifier before conditional clauses is established in English from at least the 1500s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈivən wɛn ðə ˈaɪtəm ɪz ˈfɔlti/",
-          "fastIpa": "/ˈivən wɛn ðə ˈaɪɾəm ɪz ˈfɔlti/",
-          "carefulSpeakerGuide": "EVen when the Item is FAULTy?",
+          "slowIpa": "/ˈivən ˈwɛn ði ˈaɪtəm ɪz ˈfɔlti/",
+          "fastIpa": "/ˈivən wɛn ði ˈaɪɾəmz ˈfɔlti/",
+          "carefulSpeakerGuide": "E-ven WHEN / the I-tem is FAUL-ty?",
           "fastSpeechFeatures": [
-            "'Item' flaps to /ˈaɪɾəm/; the question pivots on 'faulty'."
+            "\"item is\": \"is\" shrinks to [z] and attaches to \"item,\" [ˈaɪɾəmz].",
+            "\"item\": the /t/ flaps, [ˈaɪɾəm].",
+            "\"faulty\": the /t/ after /l/ stays a light [t], not a flap."
           ],
-          "intonationAndChunking": "Even when the item is FAULTy ↗? — the rise challenges the policy at its weakest point.",
-          "keyDifference": "Fluent delivery keeps 'even' and 'faulty' — the wedge and the legal keyword — at full strength."
+          "intonationAndChunking": "Even WHEN ↗ / the item is FAULty? ↗ — a challenging rise; focus on \"faulty.\"",
+          "keyDifference": "Careful speech keeps \"item\" and \"is\" as separate words; fluent speech fuses them into [ˈaɪɾəmz] and puts the weight on \"faulty.\""
         },
-        "naturalSpeechIpa": "/ˈivən wɛn ðə ˈaɪɾəm ɪz ˈfɔlti/",
         "grammar": {
-          "structure": "An elliptical question: the subordinate clause 'Even when the item is faulty' standing alone, with the main clause supplied from the clerk's preceding statement.",
+          "structure": "Elliptical question: only the adverbial clause \"Even when the item is faulty\" is spoken; the main clause (\"Are they non-refundable\") is understood from the previous line.",
           "points": [
             {
-              "label": "Elliptical challenge question",
+              "label": "Ellipsis of the main clause",
               "excerpt": "Even when the item is faulty?",
-              "explanation": "Conversation allows a lone subordinate clause as a question when the main clause is obvious from context: '(Are sale items non-refundable) even when the item is faulty?' The fragment form is sharper than the full sentence — it isolates the hard case."
+              "explanation": "The speaker leaves out \"Are sale items non-refundable\" and voices only the condition, with rising intonation making it a question."
+            },
+            {
+              "label": "Concessive \"even\"",
+              "excerpt": "Even when",
+              "explanation": "\"Even\" marks a case the listener might not expect the rule to cover; \"even if\" would fit better for a hypothetical challenge."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a customer leaning on a returns counter asking a pointed question, eyebrows raised, broken suitcase beside him, medium shot, bright retail lighting, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a returns counter: a customer holds up a detached suitcase wheel between two fingers toward a clerk, eyebrows raised in disbelief; neutral store lighting with a shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈivən wɛn ði ˈaɪɾəmz ˈfɔlti/"
       }
     },
     {
       "id": "06",
       "text": "The sign says, \"Sale items are final.\"",
       "speaker": "店员",
-      "ipa": "/ðə saɪn sɛz, seɪl ˈaɪɾəmz ɑr ˈfaɪnəl/",
+      "ipa": "/ðə ˈsaɪn sɛz ˈseɪl ˈaɪɾəmz ɚ ˈfaɪnl̩/",
       "image": "rednote/live-lep110/06.webp",
       "sourcePanels": [
         8,
@@ -369,143 +439,177 @@
       ],
       "focus": "Sale items are final",
       "analysis": {
-        "translation": "牌子上写着：「特价商品售出不退」。",
+        "translation": "牌子上写着“特价商品概不退换”。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'The sign says...' is how Americans cite posted policy as authority, and 'Sale items are final' is the sign's own compressed legalese: 'final' means the sale cannot be undone. Quoting the sign moves the argument from the clerk to the store itself.",
+          "status": "shared",
+          "explanation": "Yes — natural as spoken English, but the quoted sign is not standard U.S. wording; American stores post \"All sales final\" or \"Sale items are final sale.\"",
           "evidence": [
-            "Retail signs across the US use exactly this wording — 'final sale' is the fixed term.",
-            "Quoting verbatim is a power move: the text, not the clerk, becomes the opponent."
+            "\"The sign says\" is the normal way to report written notices; English uses \"say\" for signs and documents.",
+            "\"final\" in the retail sense (cannot be returned) is understood, but the set phrase is \"final sale\" or \"All sales final.\"",
+            "Present \"says\" is used because the sign is still there."
           ]
         },
         "terms": [
           {
-            "term": "final",
-            "chinese": "（交易）最终的、售出不退的",
-            "ipa": "/ˈfaɪnəl/",
-            "originalMeaning": "In retail, 'final' describes a sale that cannot be reversed — no returns, no exchanges. On a sign, 'Sale items are final' compresses a whole policy into four words.",
+            "term": "final sale",
+            "chinese": "售出不退；最终销售",
+            "ipa": "/ˈfaɪnəl ˈseɪl/",
+            "originalMeaning": "A purchase that cannot be returned or exchanged; \"Sale items are final\" is a shortened form of this policy.",
             "synonyms": [
-              "final sale",
-              "no returns",
-              "as-is"
+              "all sales final",
+              "non-returnable",
+              "no returns"
             ],
             "antonyms": [
               "returnable",
-              "exchangeable"
+              "eligible for return"
             ],
             "examples": [
-              "The sign says, \"Sale items are final.\"",
-              "All clearance purchases are final."
+              "That dress was final sale, so I'm stuck with it.",
+              "Clearance items are final sale, so check the size before you buy."
             ],
-            "historicalEvolution": "From Latin finālis, 'of the end'; the commercial sense — a transaction at its end, beyond appeal — is a 20th-century retail specialization."
+            "historicalEvolution": "\"All sales final\" has appeared on American store signs and receipts since at least the mid-1900s."
+          },
+          {
+            "term": "the sign says",
+            "chinese": "牌子上写着",
+            "ipa": "/ðə ˈsaɪn ˈsɛz/",
+            "originalMeaning": "The usual way to report the words on a sign, label or document, using \"say\" rather than \"write\"; here the clerk cites the posted policy.",
+            "synonyms": [
+              "the notice reads",
+              "it says on the sign"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The sign says no parking after 6 p.m.",
+              "The label says to wash it in cold water."
+            ],
+            "historicalEvolution": "\"Say\" has been used of texts and writings (\"the Bible says\") since Old English times."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðə saɪn sɛz, seɪl ˈaɪtəmz ɑr ˈfaɪnəl/",
-          "fastIpa": "/ðə saɪn sɛz, seɪl ˈaɪɾəmz ɑr ˈfaɪnəl/",
-          "carefulSpeakerGuide": "The SIGN says, / \"SALE items are FINal.\"",
+          "slowIpa": "/ðə ˈsaɪn ˈsɛz ˈseɪl ˈaɪtəmz ɑr ˈfaɪnəl/",
+          "fastIpa": "/ðə ˈsaɪn sɛz ˈseɪl ˈaɪɾəmz ɚ ˈfaɪnl̩/",
+          "carefulSpeakerGuide": "The SIGN says, / \"SALE i-tems are FI-nal.\"",
           "fastSpeechFeatures": [
-            "The quoted policy is read in a flatter, citation voice — speakers audibly put quotation marks around it."
+            "\"says\": pronounced [sɛz], not [seɪz].",
+            "\"items\": the /t/ flaps, [ˈaɪɾəmz].",
+            "\"are final\": \"are\" reduces to [ɚ] and \"final\" ends in a syllabic /l/, [ˈfaɪnl̩]."
           ],
-          "intonationAndChunking": "The sign SAYS ↗, / \"Sale items are FINal ↘.\" — introduction, then the cited text.",
-          "keyDifference": "Fluent delivery keeps the quote crisp; authority lives in exact wording."
+          "intonationAndChunking": "The SIGN says, ↗ / \"Sale items are FInal.\" ↘ — a short pause before the quote; focus on \"final.\"",
+          "keyDifference": "Careful speech reads the quote word by word; fluent speech flaps \"items,\" reduces \"are\" and lands firmly on \"final.\""
         },
-        "naturalSpeechIpa": "/ðə saɪn sɛz, seɪl ˈaɪɾəmz ɑr ˈfaɪnəl/",
         "grammar": {
-          "structure": "A reporting statement: 'The sign says' + a direct quotation as its object, the quotation itself a generic present-tense policy statement.",
+          "structure": "Reporting clause \"The sign says\" + direct quotation \"Sale items are final\" in quotation marks.",
           "points": [
             {
-              "label": "Direct quotation as evidence",
-              "excerpt": "The sign says, \"Sale items are final.\"",
-              "explanation": "Quoting the sign verbatim borrows the store's authority; the reporting verb 'says' is present tense because the sign still 'speaks' — a standard English treatment of written texts."
+              "label": "Direct speech with a reporting verb",
+              "excerpt": "The sign says,",
+              "explanation": "A comma follows the reporting verb before the quotation; the present tense \"says\" is used for written text that still exists."
+            },
+            {
+              "label": "Predicate adjective",
+              "excerpt": "Sale items are final",
+              "explanation": "\"Final\" here means not open to return or change, a retail sense; American signs usually put it as \"final sale.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a returns clerk pointing at a small countertop sign while a customer with a broken suitcase listens, medium shot, bright retail lighting, no readable text on the sign, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a store returns counter: a clerk turns and points over her shoulder at a small framed policy notice on the wall, shown out of focus and unreadable, while a frustrated customer with a rolling suitcase looks on; soft store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈsaɪn sɛz ˈseɪl ˈaɪɾəmz ɚ ˈfaɪnl̩/"
       }
     },
     {
       "id": "07",
       "text": "That may apply if I simply change my mind.",
       "speaker": "顾客",
-      "ipa": "/ðæt meɪ əˈplaɪ ɪf aɪ ˈsɪmpli tʃeɪndʒ maɪ maɪnd/",
+      "ipa": "/ðæʔ meɪ əˈplaɪ jɪf aɪ ˈsɪmpli ˈtʃeɪndʒ mə ˈmaɪnd/",
       "image": "rednote/live-lep110/07.webp",
       "sourcePanels": [
         11
       ],
       "focus": "change my mind",
       "analysis": {
-        "translation": "如果我只是改变主意不想要了，那还说得过去。",
+        "translation": "我要是单纯改主意了，那条规定也许适用。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is the customer's legal distinction, drawn in plain American: the no-return rule may apply to a change of mind, implying it does not apply to a defect. 'Change my mind' is the fixed phrase for reversing a decision or desire.",
+          "status": "shared",
+          "explanation": "Yes — natural, slightly formal and precise, the way a calm, educated customer argues a point in any English-speaking country.",
           "evidence": [
-            "Conceding the rule's legitimate case first is a strong argumentative move — it makes the exception look like the rule's own logic.",
-            "'May apply' borrows the policy's own legal register, politely."
+            "\"change my mind\" is the standard idiom for deciding differently.",
+            "\"That may apply\" concedes the rule's scope politely before narrowing it.",
+            "\"simply\" means \"just\" here and signals that changing your mind is the only reason."
           ]
         },
         "terms": [
           {
-            "term": "change my mind",
+            "term": "change your mind",
             "chinese": "改变主意",
-            "ipa": "/tʃeɪndʒ maɪ maɪnd/",
-            "originalMeaning": "To reverse a decision or preference — here, returning something simply because you no longer want it. Retail policy treats this as the weakest ground for a return, which is why he concedes it.",
+            "ipa": "/ˈtʃeɪndʒ jʊr ˈmaɪnd/",
+            "originalMeaning": "To make a different decision or form a different opinion than before; here it describes a return with nothing wrong with the product.",
             "synonyms": [
-              "decide I don't want it",
-              "have second thoughts"
+              "reconsider",
+              "have second thoughts",
+              "think better of it"
             ],
             "antonyms": [
-              "have a defect claim",
-              "insist on my rights"
+              "stick with it",
+              "make up your mind"
             ],
             "examples": [
-              "That may apply if I simply change my mind.",
-              "She changed her mind about the color."
+              "I was going to order the steak, but I changed my mind.",
+              "If you change your mind about the job, just call me."
             ],
-            "historicalEvolution": "'Mind' in the sense 'intention' is Old English gemynd, 'memory, thought'; 'change one's mind' — replacing one intention with another — is attested from the 16th century."
+            "historicalEvolution": "\"Change one's mind\" in this sense is recorded from the 1500s."
           },
           {
             "term": "apply",
-            "chinese": "（规则）适用",
+            "chinese": "适用",
             "ipa": "/əˈplaɪ/",
-            "originalMeaning": "To be relevant or valid in a case. Arguing about whether a rule 'applies' is arguing about its scope — the move that wins this scene.",
+            "originalMeaning": "Of a rule or statement: to be relevant to or cover a situation; here the customer limits the sign's rule to change-of-mind returns.",
             "synonyms": [
-              "cover",
-              "hold for"
+              "be relevant",
+              "hold",
+              "pertain"
             ],
             "antonyms": [
               "not apply",
-              "make an exception"
+              "be irrelevant"
             ],
             "examples": [
-              "That may apply if I simply change my mind.",
-              "The warranty applies to parts, not labor."
+              "The discount doesn't apply to items already on clearance.",
+              "Those rules only apply to new employees."
             ],
-            "historicalEvolution": "From Latin applicāre, 'to join to, attach'; the legal sense — a rule attaching to a case — is the word's courtroom home."
+            "historicalEvolution": "From Old French aplier, Latin applicare \"attach to\"; the sense \"be relevant to\" is recorded from the 1600s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðæt meɪ əˈplaɪ ɪf aɪ ˈsɪmpli tʃeɪndʒ maɪ maɪnd/",
-          "fastIpa": "/ðæt meɪ əˈplaɪ ɪf aɪ ˈsɪmpli tʃeɪndʒ maɪ maɪnd/",
-          "carefulSpeakerGuide": "That MAY apPLY / if I SIMply CHANGE my MIND.",
+          "slowIpa": "/ðæt ˈmeɪ əˈplaɪ ɪf aɪ ˈsɪmpli ˈtʃeɪndʒ maɪ ˈmaɪnd/",
+          "fastIpa": "/ðæʔ meɪ əˈplaɪ jɪf aɪ ˈsɪmpli ˈtʃeɪndʒ mə ˈmaɪnd/",
+          "carefulSpeakerGuide": "THAT may ap-PLY / if I SIM-ply change my MIND.",
           "fastSpeechFeatures": [
-            "The concession is paced evenly; 'change my mind' — the conceded case — gets the emphasis."
+            "\"That may\": the /t/ is glottalized before /m/, [ðæʔ meɪ].",
+            "\"apply if\": a light [j] glide links the two words, [əˈplaɪ jɪf].",
+            "\"my mind\": \"my\" weakens to [mə] in fast speech."
           ],
-          "intonationAndChunking": "That may apPLY ↗ / if I simply change my MIND ↘ — ground given, line being drawn.",
-          "keyDifference": "Little reduces; legal distinctions are argued at full clarity."
+          "intonationAndChunking": "THAT may apPLY ↗ / if I SIMply change my MIND. ↘ — contrastive stress on \"simply\" sets up the next line.",
+          "keyDifference": "Careful speech gives \"my\" its full diphthong; fluent speech glottalizes \"that,\" glides into \"if\" and weakens \"my.\""
         },
-        "naturalSpeechIpa": "/ðæt meɪ əˈplaɪ ɪf aɪ ˈsɪmpli tʃeɪndʒ maɪ maɪnd/",
         "grammar": {
-          "structure": "A statement with a conditional clause: 'That may apply' + 'if I simply change my mind', where 'that' refers to the store's no-return rule.",
+          "structure": "Main clause \"That may apply\" + conditional clause \"if I simply change my mind.\"",
           "points": [
             {
-              "label": "Conditional scoping of a rule",
+              "label": "Modal of possibility",
+              "excerpt": "That may apply",
+              "explanation": "\"May\" concedes the point without fully accepting it, which is more diplomatic than \"That applies only if...\""
+            },
+            {
+              "label": "First conditional (present in the if-clause)",
               "excerpt": "if I simply change my mind",
-              "explanation": "The if-clause does not hedge the whole sentence; it fences the rule into one case. The unspoken counterpart — 'but not if the item is faulty' — is the argument's real payload, delivered in the next breath."
+              "explanation": "The simple present after \"if\" describes a general or possible case; \"will\" is not used in the if-clause."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a customer at a returns counter making a measured legal distinction with one finger raised, clerk listening, medium shot, bright retail lighting, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a returns counter: a composed customer raises an open palm in a reasonable, explaining gesture toward a store clerk, a rolling suitcase standing between them; soft natural store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðæʔ meɪ əˈplaɪ jɪf aɪ ˈsɪmpli ˈtʃeɪndʒ mə ˈmaɪnd/"
       }
     },
     {
@@ -513,137 +617,172 @@
       "text": "I'm returning it because it's faulty.",
       "sourceText": "I'm returning it because it's faulty。",
       "speaker": "顾客",
-      "ipa": "/aɪm rɪˈtɜrnɪŋ ɪt bɪˈkɔz ɪts ˈfɔlti/",
+      "ipa": "/aɪm rɪˈtɚnɪŋ ɪt bɪˈkəz ɪts ˈfɔlti/",
       "image": "rednote/live-lep110/08.webp",
       "sourcePanels": [
         12
       ],
       "focus": "returning it",
       "analysis": {
-        "translation": "但我退货是因为它有质量问题。",
+        "translation": "我退它是因为它有质量问题。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the corrected sentence is plain, decisive American: the present progressive 'I'm returning it' states the act in progress, and the because-clause plants it in the defect category he just carved out. Note the original burned-in caption ended the sentence with a Chinese full stop '。' instead of a period — a typesetting slip in the video, corrected here.",
+          "status": "not_american",
+          "explanation": "No — clear, but \"faulty\" for merchandise sounds British to American ears; an American would say \"I'm returning it because it's defective\" or simply \"because it's broken.\"",
           "evidence": [
-            "The sentence is the application of his own distinction: not change of mind — defect.",
-            "The caption's original full-width period '。' is a production typo, preserved in the source text record; the English itself is flawless."
+            "\"faulty\" is the UK retail and consumer-law word; American stores and customers say \"defective.\"",
+            "\"I'm returning it\" is natural everywhere and is exactly how customers state their purpose.",
+            "The present progressive \"I'm returning\" frames the return as happening right now."
           ]
         },
         "terms": [
           {
-            "term": "returning",
+            "term": "return something",
             "chinese": "退（货）",
-            "ipa": "/rɪˈtɜrnɪŋ/",
-            "originalMeaning": "Bringing a purchase back to the store for a refund or exchange. As a progressive, it describes the transaction he is in the middle of, standing at the counter.",
+            "ipa": "/rɪˈtɚn ˈsʌmθɪŋ/",
+            "originalMeaning": "To take a purchase back to the store for a refund or exchange; here it states the customer's purpose.",
             "synonyms": [
-              "taking it back",
-              "bringing it back"
+              "take back",
+              "bring back",
+              "send back"
             ],
             "antonyms": [
-              "keeping it",
-              "exchanging it (different outcome)"
+              "keep",
+              "buy"
             ],
             "examples": [
-              "I'm returning it because it's faulty.",
-              "She's returning the shoes — they're too small."
+              "I need to return these shoes; they're half a size too small.",
+              "You can return it within thirty days with the receipt."
             ],
-            "historicalEvolution": "From Old French retourner, 'to turn back'; the retail sense — turning goods back to the seller — grew with department stores in the 19th century."
+            "historicalEvolution": "From Old French retorner \"turn back\"; the retail sense of taking goods back for a refund became common in the 1900s."
+          },
+          {
+            "term": "defective",
+            "chinese": "有缺陷的；次品的",
+            "ipa": "/dɪˈfɛktɪv/",
+            "originalMeaning": "Having a flaw that keeps it from working properly; the standard American word for broken merchandise, and the natural replacement for \"faulty\" here.",
+            "synonyms": [
+              "faulty",
+              "broken",
+              "flawed"
+            ],
+            "antonyms": [
+              "working",
+              "in perfect condition"
+            ],
+            "examples": [
+              "The phone was defective, so they sent me a new one.",
+              "Defective products can be returned at any time."
+            ],
+            "historicalEvolution": "From Latin defectivus, from deficere \"to fail\"; in English since the 1400s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm rɪˈtɜrnɪŋ ɪt bɪˈkɔz ɪts ˈfɔlti/",
-          "fastIpa": "/aɪm rɪˈtɜrnɪŋ ɪt bɪˈkɔz ɪts ˈfɔlti/",
-          "carefulSpeakerGuide": "I'm reTURNing it / beCAUSE it's FAULTy.",
+          "slowIpa": "/aɪm rɪˈtɚnɪŋ ɪt bɪˈkʌz ɪts ˈfɔlti/",
+          "fastIpa": "/aɪm rɪˈtɚnɪŋ ɪt bɪˈkəz ɪts ˈfɔlti/",
+          "carefulSpeakerGuide": "I'm re-TURN-ing it / be-CAUSE it's FAUL-ty.",
           "fastSpeechFeatures": [
-            "The reason clause carries the stress; 'because' introduces the legal ground."
+            "\"returning it\": linked into one phrase, [rɪˈtɚnɪŋ ɪt].",
+            "\"because\": the vowel reduces, [bɪˈkəz].",
+            "\"because it's\": /z/ links into the vowel of \"it's,\" [bɪˈkəz ɪts]."
           ],
-          "intonationAndChunking": "I'm reTURNing it because it's FAULTy ↘ — claim and ground in one fall.",
-          "keyDifference": "Fluent delivery links 'returning it because' into one stream ending on 'faulty', the keyword of the whole dispute."
+          "intonationAndChunking": "I'm reTURNing it ↗ / because it's FAULty. ↘ — focus on \"faulty,\" the reason that changes the rules.",
+          "keyDifference": "Careful speech gives \"because\" a full vowel and pauses before it; fluent speech reduces it and runs straight into \"faulty.\""
         },
-        "naturalSpeechIpa": "/aɪm rɪˈtɜrnɪŋ ɪt bɪˈkɔz ɪts ˈfɔlti/",
         "grammar": {
-          "structure": "A present-progressive statement 'I'm returning it' plus a reason clause 'because it's faulty'.",
+          "structure": "Main clause \"I'm returning it\" + reason clause \"because it's faulty.\"",
           "points": [
             {
-              "label": "Reason clause with 'because'",
+              "label": "Present progressive for a current action",
+              "excerpt": "I'm returning it",
+              "explanation": "The progressive describes what the customer is doing right now at the counter; \"I return it\" would sound like a habit."
+            },
+            {
+              "label": "Adverbial clause of reason",
               "excerpt": "because it's faulty",
-              "explanation": "The because-clause supplies the legally decisive fact; placing it after the main clause lets the act ('I'm returning it') stand as settled while the reason does the persuading."
+              "explanation": "\"Because\" gives the direct cause, contrasting with the change-of-mind case in the previous line."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a customer stating his case firmly at a returns counter, the broken suitcase upright between him and the clerk, medium shot, bright retail lighting, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a store returns counter: a customer lifts a rolling suitcase onto the counter and points at the empty spot where a wheel should be, the clerk leaning in to look; bright even store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪm rɪˈtɚnɪŋ ɪt bɪˈkəz ɪts ˈfɔlti/"
       }
     },
     {
       "id": "09",
       "text": "Do you have proof of purchase?",
       "speaker": "店员",
-      "ipa": "/du jə hæv pruf ʌv ˈpɜrtʃəs/",
+      "ipa": "/də jə ˈhæv ˈpruf ə ˈpɚtʃəs/",
       "image": "rednote/live-lep110/09.webp",
       "sourcePanels": [
         14
       ],
       "focus": "proof of purchase",
       "analysis": {
-        "translation": "你有购买凭证吗？",
+        "translation": "您有购物凭证吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'proof of purchase' is the fixed retail term for a receipt or other evidence of buying. The clerk's question shifts the encounter from argument to procedure — a sign the case is being processed, not dismissed.",
+          "status": "shared",
+          "explanation": "Yes — the standard question at any American returns desk, and equally normal elsewhere; \"proof of purchase\" is the fixed retail term.",
           "evidence": [
-            "The phrase appears on return policies and receipts verbatim across the US.",
-            "Asking for evidence is neutral procedure, not accusation — the tone of the scene changes here."
+            "\"proof of purchase\" is the set phrase for a receipt, order confirmation or card statement.",
+            "\"Do you have\" is the ordinary American form; \"Have you got\" would lean British.",
+            "The question is neutral, not accusatory, which suits a clerk following procedure."
           ]
         },
         "terms": [
           {
             "term": "proof of purchase",
-            "chinese": "购买凭证",
-            "ipa": "/pruf ʌv ˈpɜrtʃəs/",
-            "originalMeaning": "Any document showing an item was bought — typically the receipt. It is the standard gatekeeping requirement for returns and warranty claims.",
+            "chinese": "购物凭证",
+            "ipa": "/ˈpruf əv ˈpɚtʃəs/",
+            "originalMeaning": "A document, usually a receipt, showing that you bought an item, when and where; here the clerk asks for it before processing the return.",
             "synonyms": [
-              "a receipt",
-              "the sales record"
+              "receipt",
+              "sales slip",
+              "order confirmation"
             ],
-            "antonyms": [
-              "your word for it",
-              "a photo of the item"
-            ],
+            "antonyms": [],
             "examples": [
-              "Do you have proof of purchase?",
-              "Keep your proof of purchase for the warranty."
+              "You'll need proof of purchase to make a warranty claim.",
+              "Keep your proof of purchase in case the blender breaks."
             ],
-            "historicalEvolution": "A legal-commercial compound: 'proof' (Latin proba, a test) of 'purchase' (Old French porchacier, to pursue and obtain); the phrase is the paperwork backbone of consumer rights."
+            "historicalEvolution": "A 20th-century commercial phrase, common on rebate forms and warranties from the mid-1900s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/du ju hæv pruf ʌv ˈpɜrtʃəs/",
-          "fastIpa": "/du jə hæv pruf ʌv ˈpɜrtʃəs/",
-          "carefulSpeakerGuide": "Do you have PROOF of PURchase?",
+          "slowIpa": "/du ju ˈhæv ˈpruf əv ˈpɚtʃəs/",
+          "fastIpa": "/də jə ˈhæv ˈpruf ə ˈpɚtʃəs/",
+          "carefulSpeakerGuide": "Do you HAVE / PROOF of PUR-chase?",
           "fastSpeechFeatures": [
-            "'You' weakens to /jə/; the bureaucratic phrase is spoken in full."
+            "\"Do you\": both words reduce, [də jə].",
+            "\"proof of\": \"of\" shrinks to [ə] before a consonant, [ˈpruf ə].",
+            "\"purchase\": the second syllable is a weak [əs], not \"chase.\""
           ],
-          "intonationAndChunking": "Do you have PROOF of purchase ↗? — a procedural rise: the checklist has begun.",
-          "keyDifference": "Fluent delivery keeps 'proof of purchase' as one official chunk, like a form being read."
+          "intonationAndChunking": "Do you have PROOF of PURchase? ↗ — a yes/no rise; focus on \"proof.\"",
+          "keyDifference": "Careful speech says \"do you\" and \"of\" in full; fluent speech blurs them to [də jə] and [ə]."
         },
-        "naturalSpeechIpa": "/du jə hæv pruf ʌv ˈpɜrtʃəs/",
         "grammar": {
-          "structure": "A yes/no question with do-support: 'Do you have' + object 'proof of purchase'.",
+          "structure": "Yes/no question: auxiliary \"Do\" + subject \"you\" + verb \"have\" + object \"proof of purchase.\"",
           "points": [
             {
-              "label": "Fixed institutional phrase as object",
+              "label": "Do-support in a yes/no question",
+              "excerpt": "Do you have",
+              "explanation": "\"Have\" as a main verb takes \"do\" in American questions; \"Have you proof...\" is archaic and \"Have you got\" is British-leaning."
+            },
+            {
+              "label": "Fixed expression",
               "excerpt": "proof of purchase",
-              "explanation": "The whole phrase functions as one noun — the name of a document class. Learners should store it whole; assembling it word by word ('prove of buying') produces errors no American would make."
+              "explanation": "An uncountable noun phrase with no article; \"a proof of purchase\" is not used."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a returns clerk asking a customer for his receipt with a professional, procedural manner, counter between them, medium shot, bright retail lighting, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot behind a store returns counter: a friendly clerk extends an open hand toward a customer in a request gesture, a register and a broken rolling suitcase between them; soft overhead lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/də jə ˈhæv ˈpruf ə ˈpɚtʃəs/"
       }
     },
     {
       "id": "10",
       "text": "Yes.",
       "speaker": "顾客",
-      "ipa": "/jɛs/",
+      "ipa": "/ˈjɛs/",
       "image": "rednote/live-lep110/10.webp",
       "sourcePanels": [
         15
@@ -653,62 +792,62 @@
         "translation": "有。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — a bare 'Yes' answers the clerk's checklist question with the receipt already in hand. In procedural exchanges, the short answer keeps the process moving.",
+          "explanation": "Yes — a one-word answer, universal in English.",
           "evidence": [
-            "No elaboration is offered because the proof itself is about to be shown.",
-            "The single word marks the argument's end and the paperwork's beginning."
+            "\"Yes\" answers the yes/no question directly; in casual American speech \"Yep\" or \"Yeah\" is also common.",
+            "English answers a do-question with \"Yes\" (or \"Yes, I do\"), never by echoing the verb as \"I have.\""
           ]
         },
         "terms": [
           {
-            "term": "Yes",
-            "chinese": "有、是的",
+            "term": "yes",
+            "chinese": "是的；有",
             "ipa": "/jɛs/",
-            "originalMeaning": "The affirmative answer particle. Here it confirms possession of the proof of purchase — a factual yes that unlocks the next step of the return.",
+            "originalMeaning": "A word used to give an affirmative answer; here it confirms the customer has proof of purchase.",
             "synonyms": [
-              "Yes, I do",
-              "Right here"
+              "yeah",
+              "yep",
+              "sure"
             ],
             "antonyms": [
-              "No",
-              "I lost it"
+              "no"
             ],
             "examples": [
-              "'Do you have proof of purchase?' 'Yes.'",
-              "Yes — it's on my phone."
+              "\"Is this seat taken?\" \"Yes, sorry, my friend's coming back.\"",
+              "Yes, I'd love to come to the party."
             ],
-            "historicalEvolution": "From Old English gēse, 'so be it' — English's standard affirmative for over a millennium."
+            "historicalEvolution": "From Old English gēse, probably from gēa \"so\" + sī \"may it be.\""
           }
         ],
         "pronunciation": {
-          "slowIpa": "/jɛs/",
-          "fastIpa": "/jɛs/",
+          "slowIpa": "/ˈjɛs/",
+          "fastIpa": "/ˈjɛs/",
           "carefulSpeakerGuide": "YES.",
           "fastSpeechFeatures": [
-            "A single syllable, delivered flatly — procedure, not drama."
+            "\"Yes\": a single stressed syllable with a short [ɛ]; it does not reduce."
           ],
-          "intonationAndChunking": "YES ↘ — short and final.",
-          "keyDifference": "Careful and fluent forms are identical."
+          "intonationAndChunking": "YES. ↘ — a falling tone sounds confident and ready.",
+          "keyDifference": "There is little difference; fluent speech may shorten it, and casual speakers often say \"Yep\" instead."
         },
-        "naturalSpeechIpa": "/jɛs/",
         "grammar": {
-          "structure": "A one-word affirmative turn answering a yes/no question.",
+          "structure": "Single-word affirmative answer standing for \"Yes, I do (have proof of purchase).\"",
           "points": [
             {
-              "label": "Short answer convention",
-              "excerpt": "Yes",
-              "explanation": "To a 'Do you have...?' question, the full echo would be 'Yes, I do'; the bare 'Yes' is the conversational default when the evidence is about to speak for itself."
+              "label": "Ellipsis in a short answer",
+              "excerpt": "Yes.",
+              "explanation": "The rest of the answer (\"I do\") is left out because the question supplies it; this is normal in replies."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a customer nodding once as he reaches into his coat for his phone at a returns counter, medium shot, bright retail lighting, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 close-up at a store counter: a customer nods while reaching into a handbag, about to pull out a folded paper receipt, the clerk waiting in soft focus behind the counter; warm natural store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈjɛs/"
       }
     },
     {
       "id": "11",
       "text": "Here's the receipt, and these photos show when the wheel broke.",
       "speaker": "顾客",
-      "ipa": "/hɪrz ðə rɪˈsit, ən ðiz ˈfoʊtoʊz ʃoʊ wɛn ðə wil broʊk/",
+      "ipa": "/ˈhɪrz ðə rɪˈsit n̩ ˈðiz ˈfoʊɾoʊz ˈʃoʊ wɛn ðə ˈwil ˈbroʊk/",
       "image": "rednote/live-lep110/11.webp",
       "sourcePanels": [
         17,
@@ -716,155 +855,178 @@
       ],
       "focus": "receipt",
       "analysis": {
-        "translation": "这是购物小票，这些照片能证明轮子是怎么坏的。",
+        "translation": "这是小票，这些照片能看出轮子是什么时候坏的。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the evidence presentation, in natural American: 'Here's the receipt' hands over document one, and the photos — timestamped proof of the failure — are document two. Consumers increasingly argue with phone photos exactly this way.",
+          "status": "shared",
+          "explanation": "Yes — natural and well organized; this is how any English speaker hands over documents at a counter.",
           "evidence": [
-            "'Here's...' is the standard handing-over formula for documents and objects.",
-            "The photos 'show when' — he claims they prove timing, not just damage."
+            "\"Here's the receipt\" is the normal formula when handing something over.",
+            "\"these photos show\" uses \"show\" for evidence in pictures, which is idiomatic.",
+            "\"the wheel broke\" is natural; \"broke\" in the sense of stopped working or snapped is everyday usage."
           ]
         },
         "terms": [
           {
             "term": "receipt",
-            "chinese": "购物小票、收据",
+            "chinese": "收据；小票",
             "ipa": "/rɪˈsit/",
-            "originalMeaning": "The printed or digital record of a purchase — the commonest proof of purchase. Note the silent 'p': the word is pronounced 're-SEET', a classic English spelling trap.",
+            "originalMeaning": "A slip of paper or email showing what was bought, for how much and when; here it is the customer's proof of purchase.",
             "synonyms": [
-              "the sales slip",
-              "the proof of purchase"
+              "sales slip",
+              "proof of purchase"
             ],
-            "antonyms": [
-              "an invoice (for businesses)",
-              "a ticket"
-            ],
+            "antonyms": [],
             "examples": [
-              "Here's the receipt, and these photos show when the wheel broke.",
-              "I keep every receipt for big purchases."
+              "Do you want your receipt in the bag or emailed to you?",
+              "I always keep receipts for anything that has a warranty."
             ],
-            "historicalEvolution": "From Latin recepta, 'things received', through Old French receite; the 'p' was reinserted by scholars to honor the Latin, but the pronunciation never took it back."
+            "historicalEvolution": "From Old French receite, Latin recepta \"received\"; the silent p was added in spelling in the 1500s to echo the Latin."
           },
           {
-            "term": "broke",
-            "chinese": "坏了、断了",
-            "ipa": "/broʊk/",
-            "originalMeaning": "Stopped working or came apart — the simple past of 'break'. For the wheel, it means the failure event itself, whose timing the photos establish.",
+            "term": "Here's",
+            "chinese": "这是……；给你……",
+            "ipa": "/hɪrz/",
+            "originalMeaning": "A formula used when handing something to someone or presenting it; here it accompanies giving the receipt.",
             "synonyms": [
-              "snapped",
-              "came off",
-              "failed"
+              "Here you go",
+              "This is"
             ],
-            "antonyms": [
-              "worked",
-              "held"
-            ],
+            "antonyms": [],
             "examples": [
-              "These photos show when the wheel broke.",
-              "The strap broke at the airport."
+              "Here's your coffee; careful, it's hot.",
+              "Here's the link to the document I mentioned."
             ],
-            "historicalEvolution": "Old English brecan; the past 'broke' and participle 'broken' split in Middle English and remain the pair to memorize: break–broke–broken."
+            "historicalEvolution": "A contraction of \"here is,\" common in speech since at least the 1700s; in casual speech it is also used with plural nouns."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/hɪrz ðə rɪˈsit, ənd ðiz ˈfoʊtoʊz ʃoʊ wɛn ðə wil broʊk/",
-          "fastIpa": "/hɪrz ðə rɪˈsit, ən ðiz ˈfoʊtoʊz ʃoʊ wɛn ðə wil broʊk/",
-          "carefulSpeakerGuide": "HERE'S the reCEIPT, / and these PHOtos show when the wheel BROKE.",
+          "slowIpa": "/ˈhɪrz ðə rɪˈsit ænd ˈðiz ˈfoʊtoʊz ˈʃoʊ ˈwɛn ðə ˈwil ˈbroʊk/",
+          "fastIpa": "/ˈhɪrz ðə rɪˈsit n̩ ˈðiz ˈfoʊɾoʊz ˈʃoʊ wɛn ðə ˈwil ˈbroʊk/",
+          "carefulSpeakerGuide": "HERE'S the re-CEIPT, / and THESE PHO-tos show / when the WHEEL BROKE.",
           "fastSpeechFeatures": [
-            "'And' reduces to /ən/; the evidence nouns — receipt, photos, broke — take the beats."
+            "\"and\": reduces to a syllabic [n̩].",
+            "\"photos\": the /t/ flaps, [ˈfoʊɾoʊz].",
+            "\"receipt\": the p is silent, [rɪˈsit]."
           ],
-          "intonationAndChunking": "HERE'S the receipt ↗, / and these photos show when the wheel BROKE ↘ — exhibit A, then exhibit B.",
-          "keyDifference": "Fluent delivery presents the two exhibits in one breath, the rhythm of a case being laid out."
+          "intonationAndChunking": "Here's the reCEIPT, ↗ / and THESE photos show ↗ / when the wheel BROKE. ↘ — two pieces of evidence, the second in focus.",
+          "keyDifference": "Careful speech pauses between the two clauses and says a full \"and\"; fluent speech reduces \"and\" to [n̩] and flaps the /t/ in \"photos.\""
         },
-        "naturalSpeechIpa": "/hɪrz ðə rɪˈsit, ən ðiz ˈfoʊtoʊz ʃoʊ wɛn ðə wil broʊk/",
         "grammar": {
-          "structure": "Two coordinated clauses: presentational 'Here's the receipt' and 'these photos show when the wheel broke', the second containing an embedded interrogative clause 'when the wheel broke'.",
+          "structure": "Clause 1 \"Here's the receipt\" + coordinator \"and\" + clause 2 \"these photos show\" with an embedded wh-clause \"when the wheel broke\" as object.",
           "points": [
             {
-              "label": "Embedded 'when' clause as object",
-              "excerpt": "show when the wheel broke",
-              "explanation": "The clause 'when the wheel broke' is the object of 'show' — the photos display a time. Embedded clauses keep statement word order ('the wheel broke', not 'did the wheel break')."
+              "label": "Presentational \"here's\"",
+              "excerpt": "Here's the receipt",
+              "explanation": "Inverted \"here + be + subject\" presents something being handed over; \"The receipt is here\" would only state its location."
             },
             {
-              "label": "Presentational 'Here's'",
-              "excerpt": "Here's the receipt",
-              "explanation": "'Here's' (here is) introduces an item being physically presented; the contraction is obligatory in speech."
+              "label": "Wh-clause as object",
+              "excerpt": "show when the wheel broke",
+              "explanation": "\"When the wheel broke\" is a noun clause, the object of \"show,\" with normal statement word order (not \"when did the wheel break\")."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a customer holding out his phone showing photos of a broken suitcase wheel while offering a paper receipt across a returns counter, medium shot, bright retail lighting, no readable text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 close-up over a store counter: a customer slides a blank folded receipt across the counter with one hand while holding up a smartphone showing a photo of a broken suitcase wheel with the other, the clerk leaning in; bright store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈhɪrz ðə rɪˈsit n̩ ˈðiz ˈfoʊɾoʊz ˈʃoʊ wɛn ðə ˈwil ˈbroʊk/"
       }
     },
     {
       "id": "12",
       "text": "Did you damage it or try to repair it?",
       "speaker": "店员",
-      "ipa": "/dɪdʒə ˈdæmɪdʒ ɪt ɔr traɪ tə rɪˈpɛr ɪt/",
+      "ipa": "/dɪdʒə ˈdæmɪdʒɪɾ ɚ ˈtraɪ tə rɪˈpɛrɪt/",
       "image": "rednote/live-lep110/12.webp",
       "sourcePanels": [
         20
       ],
       "focus": "try to repair it",
       "analysis": {
-        "translation": "是你自己弄坏的，或者尝试过修理吗？",
+        "translation": "您有没有把它弄坏，或者自己修过？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the clerk's screening question is standard returns procedure: damage or attempted repair by the customer can void a claim. The either/or form packs both disqualifiers into one question.",
+          "status": "shared",
+          "explanation": "Yes — natural procedural wording a clerk would use anywhere; it covers the two usual reasons a store refuses a defect return.",
           "evidence": [
-            "Attempted repairs genuinely do void many warranties, which is why the question is on the checklist.",
-            "The question is procedural, not personal — asked of everyone at this step."
+            "\"damage it\" is the normal verb for causing harm through misuse.",
+            "\"try to repair it\" is natural; casual American speech would also say \"try to fix it.\"",
+            "One auxiliary \"Did\" governs both verbs, which keeps the question compact."
           ]
         },
         "terms": [
           {
-            "term": "repair",
-            "chinese": "修理",
-            "ipa": "/rɪˈpɛr/",
-            "originalMeaning": "To fix something broken. In warranty language, an unauthorized repair attempt can cancel the store's responsibility — the reason the clerk must ask.",
+            "term": "try to repair",
+            "chinese": "尝试修理",
+            "ipa": "/ˈtraɪ tə rɪˈpɛr/",
+            "originalMeaning": "To attempt to fix something; repair is more formal than \"fix\" and common in warranty language. Here the clerk asks whether the customer tampered with it.",
             "synonyms": [
-              "fix",
-              "mend"
+              "try to fix",
+              "attempt to repair"
             ],
             "antonyms": [
-              "damage",
-              "break further"
+              "leave as is"
             ],
             "examples": [
-              "Did you damage it or try to repair it?",
-              "He tried to repair the wheel himself."
+              "Don't try to repair the outlet yourself; call an electrician.",
+              "He tried to repair the zipper with pliers and made it worse."
             ],
-            "historicalEvolution": "From Latin reparāre, 'to prepare again'; the word's warranty sense — restoring function — is its oldest core."
+            "historicalEvolution": "\"Repair\" comes from Old French reparer, Latin reparare \"restore\"; in English since the 1300s."
+          },
+          {
+            "term": "damage",
+            "chinese": "损坏；弄坏",
+            "ipa": "/ˈdæmɪdʒ/",
+            "originalMeaning": "To cause physical harm that makes something less useful or valuable; here it asks whether the customer caused the breakage.",
+            "synonyms": [
+              "break",
+              "harm",
+              "wreck"
+            ],
+            "antonyms": [
+              "repair",
+              "fix"
+            ],
+            "examples": [
+              "The storm damaged the roof of our garage.",
+              "Hot water can damage the finish on wooden tables."
+            ],
+            "historicalEvolution": "From Old French damage \"loss, harm,\" Latin damnum; the verb is recorded from the 1300s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/dɪd ju ˈdæmɪdʒ ɪt ɔr traɪ tu rɪˈpɛr ɪt/",
-          "fastIpa": "/dɪdʒə ˈdæmɪdʒ ɪt ɔr traɪ tə rɪˈpɛr ɪt/",
-          "carefulSpeakerGuide": "Did you DAMage it / or TRY to rePAIR it?",
+          "slowIpa": "/dɪd ju ˈdæmɪdʒ ɪt ɔr ˈtraɪ tu rɪˈpɛr ɪt/",
+          "fastIpa": "/dɪdʒə ˈdæmɪdʒɪɾ ɚ ˈtraɪ tə rɪˈpɛrɪt/",
+          "carefulSpeakerGuide": "Did you DAM-age it / or TRY to re-PAIR it?",
           "fastSpeechFeatures": [
-            "'Did you' palatalizes to /dɪdʒə/ in fluent speech, and 'to' weakens to /tə/."
+            "\"Did you\": /d/ + /j/ merge into [dʒ], [dɪdʒə].",
+            "\"damage it or\": the /t/ of \"it\" flaps before \"or,\" which reduces to [ɚ].",
+            "\"to repair it\": \"to\" weakens to [tə] and the /r/ links into \"it.\""
           ],
-          "intonationAndChunking": "Did you DAMage it ↗ / or try to rePAIR it ↗? — two alternatives, two rises.",
-          "keyDifference": "Fluent delivery fuses 'did you' so the two disqualifying acts stand out cleanly."
+          "intonationAndChunking": "Did you DAMage it ↗ / or try to rePAIR it? ↘ — an alternative question; focus on \"damage\" and \"repair.\"",
+          "keyDifference": "Careful speech separates \"did you\" and \"it or\"; fluent speech fuses them into [dɪdʒə] and [ɪɾ ɚ]."
         },
-        "naturalSpeechIpa": "/dɪdʒə ˈdæmɪdʒ ɪt ɔr traɪ tə rɪˈpɛr ɪt/",
         "grammar": {
-          "structure": "A yes/no question coordinating two verb phrases under one auxiliary: 'Did you damage it or try to repair it'.",
+          "structure": "Yes/no question with one auxiliary \"Did\" + subject \"you\" + coordinated verb phrases \"damage it\" or \"try to repair it.\"",
           "points": [
             {
-              "label": "Shared auxiliary across alternatives",
+              "label": "Coordinated verb phrases under one auxiliary",
               "excerpt": "damage it or try to repair it",
-              "explanation": "One 'Did you' governs both verbs; the 'or' offers the two ways a claim can fail. Repeating the auxiliary ('or did you try...') would sound like cross-examination rather than procedure."
+              "explanation": "Both verbs depend on \"Did,\" so they stay in the base form; repeating \"did you\" is unnecessary."
+            },
+            {
+              "label": "Verb + to-infinitive",
+              "excerpt": "try to repair it",
+              "explanation": "\"Try to\" means attempt; \"try repairing\" would mean experiment with repairing as a solution."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a returns clerk examining a phone's photos while asking a procedural question across the counter, medium shot, bright retail lighting, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a returns counter: a clerk inspects the bottom of a rolling suitcase where a wheel is missing, turning it in her hands with a skeptical look while the customer watches; neutral store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dɪdʒə ˈdæmɪdʒɪɾ ɚ ˈtraɪ tə rɪˈpɛrɪt/"
       }
     },
     {
       "id": "13",
       "text": "No.",
       "speaker": "顾客",
-      "ipa": "/noʊ/",
+      "ipa": "/ˈnoʊ/",
       "image": "rednote/live-lep110/13.webp",
       "sourcePanels": [
         21
@@ -874,62 +1036,61 @@
         "translation": "没有。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — the bare 'No' clears both halves of the clerk's question at once: no damage, no repair attempt. In a checklist exchange, the single word is the complete and expected answer.",
+          "explanation": "Yes — a one-word answer, universal in English.",
           "evidence": [
-            "Its flatness is procedural honesty — nothing to hide, nothing to add.",
-            "The answer keeps his claim clean: the product failed on its own."
+            "\"No\" answers both parts of the alternative question at once, meaning neither happened.",
+            "English answers with \"No\" (or \"No, I didn't\") rather than echoing the verb."
           ]
         },
         "terms": [
           {
-            "term": "No",
-            "chinese": "没有、不",
+            "term": "no",
+            "chinese": "没有；不",
             "ipa": "/noʊ/",
-            "originalMeaning": "The negative answer particle. Answering an either/or damage question, it denies both alternatives simultaneously.",
+            "originalMeaning": "A word used to give a negative answer; here it denies both damaging and repairing the suitcase.",
             "synonyms": [
-              "No, I didn't",
-              "Not at all"
+              "nope",
+              "not at all"
             ],
             "antonyms": [
-              "Yes",
-              "Well, I tried to fix it"
+              "yes"
             ],
             "examples": [
-              "'Did you damage it or try to repair it?' 'No.'",
-              "No — it just came off."
+              "\"Did you see my keys?\" \"No, sorry.\"",
+              "No, I haven't finished the report yet."
             ],
-            "historicalEvolution": "From Old English nā, 'not ever, never' — 'ne' plus 'ā' (ever); the word has been English's standard negative answer for a thousand years."
+            "historicalEvolution": "From Old English nā \"never, not at all,\" from ne \"not\" + ā \"ever.\""
           }
         ],
         "pronunciation": {
-          "slowIpa": "/noʊ/",
-          "fastIpa": "/noʊ/",
+          "slowIpa": "/ˈnoʊ/",
+          "fastIpa": "/ˈnoʊ/",
           "carefulSpeakerGuide": "NO.",
           "fastSpeechFeatures": [
-            "A single syllable with a level, unhesitating fall."
+            "\"No\": the American diphthong [oʊ] glides fully, not a flat [o]."
           ],
-          "intonationAndChunking": "NO ↘ — flat and final.",
-          "keyDifference": "Careful and fluent forms are identical; certainty is in the steadiness."
+          "intonationAndChunking": "NO. ↘ — a firm fall signals a definite denial.",
+          "keyDifference": "There is little difference; a firm fall in either style sounds certain, while a rise would sound unsure."
         },
-        "naturalSpeechIpa": "/noʊ/",
         "grammar": {
-          "structure": "A one-word negative turn answering a compound yes/no question.",
+          "structure": "Single-word negative answer standing for \"No, I didn't (damage it or try to repair it).\"",
           "points": [
             {
-              "label": "One answer for a compound question",
-              "excerpt": "No",
-              "explanation": "When a question joins alternatives with 'or' under one auxiliary, a single 'No' negates the whole package — grammar lets one particle do the work of two denials."
+              "label": "Ellipsis in a short answer",
+              "excerpt": "No.",
+              "explanation": "The rest of the answer is understood from the question, so \"No\" alone is complete."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a customer shaking his head once with a calm 'no' at a returns counter, hands open, medium shot, bright retail lighting, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium close-up at a store counter: a customer shakes her head firmly with a calm, honest expression while a clerk holds a broken rolling suitcase; soft store lighting with a blurred background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈnoʊ/"
       }
     },
     {
       "id": "14",
       "text": "The wheel came off while I was walking through the airport.",
       "speaker": "顾客",
-      "ipa": "/ðə wil keɪm ɔf waɪl aɪ wəz ˈwɔkɪŋ θru ðə ˈɛrˌpɔrt/",
+      "ipa": "/ðə ˈwil keɪˈmɔf waɪl aɪ wəz ˈwɔkɪn θru ði ˈɛrpɔrt/",
       "image": "rednote/live-lep110/14.webp",
       "sourcePanels": [
         22,
@@ -937,65 +1098,90 @@
       ],
       "focus": "came off",
       "analysis": {
-        "translation": "我当时正走在机场里，轮子突然就掉了。",
+        "translation": "我在机场走着走着，轮子就掉了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'came off' is the natural phrasal verb for a part detaching, and the while-clause sets the scene: mid-journey, in normal use. The sentence is his sworn account of the failure — circumstances, not opinions.",
+          "status": "shared",
+          "explanation": "Yes — idiomatic in any variety of English; \"came off\" is a natural phrasal verb for a part detaching.",
           "evidence": [
-            "'Walking through the airport' is the most ordinary use a suitcase can be put to — the opposite of misuse.",
-            "Narrating the moment is how consumers make a defect claim credible."
+            "\"came off\" is the usual way to say a part detached; it means the same as \"fell off\" in the earlier line.",
+            "\"while I was walking\" sets the ongoing background for the sudden event.",
+            "\"through the airport\" is the natural preposition for moving across a large building."
           ]
         },
         "terms": [
           {
-            "term": "came off",
-            "chinese": "脱落了",
-            "ipa": "/keɪm ɔf/",
-            "originalMeaning": "Detached and fell away from its mounting. 'Come off' reports the separation as something that happened to the part — no human agent involved — which is the whole legal point.",
+            "term": "come off",
+            "chinese": "脱落；掉下来",
+            "ipa": "/ˈkʌm ˈɔf/",
+            "originalMeaning": "To become detached from something; also, informally, to come across (\"come off as rude\") or to succeed. Here the wheel detached.",
             "synonyms": [
-              "fell off",
-              "came loose and dropped"
+              "fall off",
+              "come loose",
+              "detach"
             ],
             "antonyms": [
-              "stayed on",
-              "held fast"
+              "stay on",
+              "stay attached"
             ],
             "examples": [
-              "The wheel came off while I was walking through the airport.",
-              "The button came off in the wash."
+              "The handle came off the mug when I picked it up.",
+              "I didn't mean to come off as rude in that email."
             ],
-            "historicalEvolution": "'Come' plus 'off' — the part arrives at separation; the construction has described detaching parts since the mechanical age began."
+            "historicalEvolution": "The literal sense dates from Middle English; \"come off as\" (seem) is a later, chiefly American extension."
+          },
+          {
+            "term": "walk through",
+            "chinese": "穿过；走过",
+            "ipa": "/ˈwɔk ˈθru/",
+            "originalMeaning": "To walk across the inside of a place from one part to another; as a phrasal verb with an object, it can also mean explain step by step. Here it is the literal movement through the terminal.",
+            "synonyms": [
+              "walk across",
+              "make your way through"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We walked through the park on the way home.",
+              "Can you walk me through how to set this up?"
+            ],
+            "historicalEvolution": "A combination of Old English verbs and prepositions; \"walk someone through\" (explain step by step) is a 20th-century American usage."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðə wil keɪm ɔf waɪl aɪ wəz ˈwɔkɪŋ θru ðə ˈɛrˌpɔrt/",
-          "fastIpa": "/ðə wil keɪm ɔf waɪl aɪ wəz ˈwɔkɪŋ θru ðə ˈɛrˌpɔrt/",
-          "carefulSpeakerGuide": "The WHEEL came OFF / while I was WALKing through the AIRport.",
+          "slowIpa": "/ðə ˈwil ˈkeɪm ˈɔf waɪl aɪ wʌz ˈwɔkɪŋ θru ði ˈɛrˌpɔrt/",
+          "fastIpa": "/ðə ˈwil keɪˈmɔf waɪl aɪ wəz ˈwɔkɪn θru ði ˈɛrpɔrt/",
+          "carefulSpeakerGuide": "The WHEEL came OFF / while I was WALK-ing / through the AIR-port.",
           "fastSpeechFeatures": [
-            "The main clause lands fast — wheel, off — then the scene-setting clause stretches out."
+            "\"came off\": the /m/ links into the vowel, [keɪˈmɔf].",
+            "\"was\": weakens to [wəz].",
+            "\"walking\": casual -ing as [ɪn], [ˈwɔkɪn]."
           ],
-          "intonationAndChunking": "The wheel came OFF ↗ / while I was walking through the AIRport ↘ — event first, circumstances after.",
-          "keyDifference": "Little reduces; testimony is delivered evenly."
+          "intonationAndChunking": "The wheel came OFF ↗ / while I was walking through the AIRport. ↘ — the focus is \"airport,\" where it happened.",
+          "keyDifference": "Careful speech says \"came\" and \"off\" separately with full \"was\"; fluent speech links \"came off,\" weakens \"was\" and softens \"-ing.\""
         },
-        "naturalSpeechIpa": "/ðə wil keɪm ɔf waɪl aɪ wəz ˈwɔkɪŋ θru ðə ˈɛrˌpɔrt/",
         "grammar": {
-          "structure": "A past-tense main clause 'The wheel came off' plus a durative background clause 'while I was walking through the airport' in the past progressive.",
+          "structure": "Main clause \"The wheel came off\" + time clause \"while I was walking through the airport.\"",
           "points": [
             {
-              "label": "Progressive background with 'while'",
-              "excerpt": "while I was walking through the airport",
-              "explanation": "The past progressive paints the ongoing background (walking) against which the punctual event (came off) interrupts — the classic narrative pairing for incident reports."
+              "label": "Past progressive with \"while\"",
+              "excerpt": "while I was walking",
+              "explanation": "The progressive gives the ongoing background action; the simple past \"came off\" is the sudden event that interrupted it."
+            },
+            {
+              "label": "Intransitive phrasal verb",
+              "excerpt": "came off",
+              "explanation": "\"Off\" is a particle meaning separated; no object is needed because the suitcase is understood."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a traveler pulling a suitcase through an airport terminal as one wheel drops off behind him, medium shot, bright terminal lighting, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 wide shot in a bright airport concourse: a traveler stops mid-stride and looks down in dismay as a wheel rolls away from her tilted suitcase across the shiny floor, other passengers passing by; natural daylight through large windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈwil keɪˈmɔf waɪl aɪ wəz ˈwɔkɪn θru ði ˈɛrpɔrt/"
       }
     },
     {
       "id": "15",
       "text": "Sale items have the same refund rights when they are faulty.",
       "speaker": "顾客",
-      "ipa": "/seɪl ˈaɪɾəmz hæv ðə seɪm ˈrifʌnd raɪts wɛn ðeɪ ɑr ˈfɔlti/",
+      "ipa": "/ˈseɪl ˈaɪɾəmz hæv ðə ˈseɪm ˈrifʌn ˈraɪts wɛn ðɛr ˈfɔlti/",
       "image": "rednote/live-lep110/15.webp",
       "sourcePanels": [
         25,
@@ -1003,130 +1189,155 @@
       ],
       "focus": "refund rights",
       "analysis": {
-        "translation": "特价商品如果有质量问题，消费者同样享有退款权利。",
+        "translation": "特价商品有质量问题的话，一样享有退款的权利。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the customer's thesis, stated as a general principle: discount status does not cancel defect rights. The sentence borrows the generic-present policy grammar the clerk used, and turns it against the store.",
+          "status": "not_american",
+          "explanation": "No — \"refund rights\" and \"faulty\" frame this like UK consumer law; an American would say \"Sale items can still be returned if they're defective\" or \"Defective items are returnable even on sale.\"",
           "evidence": [
-            "'The same... rights' is the equality claim at the heart of consumer law.",
-            "He argues in the store's own register — rules, categories, rights — which is why it works."
+            "\"refund rights\" echoes British and Australian statutory consumer rights; in the U.S. returns are mostly store policy or warranty, so Americans rarely speak of \"refund rights.\"",
+            "\"faulty\" for goods leans British; Americans say \"defective.\"",
+            "\"have the same ... rights\" with \"items\" as subject personifies the goods; \"you have the same rights\" is more natural."
           ]
         },
         "terms": [
           {
             "term": "refund rights",
             "chinese": "退款权利",
-            "ipa": "/ˈrifʌnd raɪts/",
-            "originalMeaning": "The legal entitlement to get your money back, especially when goods are faulty. Invoking 'rights' moves the conversation from store policy to law — policy cannot remove what law grants, as the clerk is about to concede.",
+            "ipa": "/ˈrifʌnd ˌraɪts/",
+            "originalMeaning": "The entitlement to get your money back under law or policy; here the customer argues the discount doesn't cancel that entitlement. It is mainly a UK or Australian consumer-law phrase.",
             "synonyms": [
-              "consumer rights",
-              "your right to a refund"
+              "the right to a refund",
+              "consumer rights"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Under UK law, you have refund rights for up to thirty days on faulty goods.",
+              "The website explains your refund rights if a flight is canceled."
+            ],
+            "historicalEvolution": "A modern compound associated with consumer-protection laws such as the UK's Consumer Rights Act 2015."
+          },
+          {
+            "term": "the same ... as",
+            "chinese": "同样的；一样的",
+            "ipa": "/ðə ˈseɪm/",
+            "originalMeaning": "Identical to something else; \"as\" introduces the comparison, which is left out here (\"the same rights as full-price items\").",
+            "synonyms": [
+              "identical",
+              "equal"
             ],
             "antonyms": [
-              "store policy",
-              "the store's discretion"
+              "different"
             ],
             "examples": [
-              "Sale items have the same refund rights when they are faulty.",
-              "Know your refund rights before you shop the sales."
+              "Part-time workers get the same holidays as everyone else.",
+              "We ordered the same thing, so just split the check."
             ],
-            "historicalEvolution": "'Refund' is from Latin refundere, 'to pour back' — money poured back to the buyer; 'rights' in the consumer sense is a 20th-century legal development layered onto the old word."
+            "historicalEvolution": "\"Same\" comes from Old Norse samr; it has been used with \"the\" and \"as\" since Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/seɪl ˈaɪtəmz hæv ðə seɪm ˈrifʌnd raɪts wɛn ðeɪ ɑr ˈfɔlti/",
-          "fastIpa": "/seɪl ˈaɪɾəmz hæv ðə seɪm ˈrifʌnd raɪts wɛn ðeɪ ɑr ˈfɔlti/",
-          "carefulSpeakerGuide": "SALE items have the SAME reFUND RIGHTS / when they are FAULTy.",
+          "slowIpa": "/ˈseɪl ˈaɪtəmz hæv ðə ˈseɪm ˈrifʌnd ˈraɪts wɛn ðeɪ ɑr ˈfɔlti/",
+          "fastIpa": "/ˈseɪl ˈaɪɾəmz hæv ðə ˈseɪm ˈrifʌn ˈraɪts wɛn ðɛr ˈfɔlti/",
+          "carefulSpeakerGuide": "SALE i-tems have the SAME RE-fund rights / when they are FAUL-ty.",
           "fastSpeechFeatures": [
-            "'Items' flaps to /ˈaɪɾəmz/; the principle's keywords — same, refund rights, faulty — are unreduced."
+            "\"items\": the /t/ flaps, [ˈaɪɾəmz].",
+            "\"refund rights\": the /d/ drops between /n/ and /r/, [ˈrifʌn ˈraɪts].",
+            "\"they are\": contracts toward [ðɛr]."
           ],
-          "intonationAndChunking": "Sale items have the same REFUND rights ↗ / when they are FAULTy ↘ — principle, then its condition.",
-          "keyDifference": "Fluent delivery keeps the legal vocabulary at citation weight; this is a statute being quoted back."
+          "intonationAndChunking": "Sale items have the SAME refund rights ↗ / when they're FAULty. ↘ — the focus is \"same,\" rejecting the clerk's distinction.",
+          "keyDifference": "Careful speech says \"they are\" in full and releases the /d/ in \"refund\"; fluent speech contracts to \"they're\" and drops the /d/."
         },
-        "naturalSpeechIpa": "/seɪl ˈaɪɾəmz hæv ðə seɪm ˈrifʌnd raɪts wɛn ðeɪ ɑr ˈfɔlti/",
         "grammar": {
-          "structure": "A generic present-tense statement 'Sale items have the same refund rights' plus a conditional-temporal clause 'when they are faulty'.",
+          "structure": "Main clause \"Sale items have the same refund rights\" + conditional time clause \"when they are faulty.\"",
           "points": [
             {
-              "label": "'When' as a condition on a class",
+              "label": "Comparison with an omitted standard",
+              "excerpt": "the same refund rights",
+              "explanation": "\"The same\" implies \"as full-price items\"; the comparison is left out because it's obvious from the argument."
+            },
+            {
+              "label": "Generic \"when\" clause",
               "excerpt": "when they are faulty",
-              "explanation": "Here 'when' means 'in cases where' — it limits the rights claim to faulty items, mirroring the concession he made about change-of-mind returns. The symmetry is the argument's architecture."
+              "explanation": "\"When\" here means \"whenever\" or \"in cases where,\" stating a general rule; \"if\" would also work."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a customer making his central point with a raised finger at a returns counter, clerk pausing to reconsider, medium shot, bright retail lighting, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a store returns counter: a confident customer speaks firmly and taps the counter with one finger next to a broken rolling suitcase while the clerk listens, beginning to reconsider; soft even store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈseɪl ˈaɪɾəmz hæv ðə ˈseɪm ˈrifʌn ˈraɪts wɛn ðɛr ˈfɔlti/"
       }
     },
     {
       "id": "16",
       "text": "You're right.",
       "speaker": "店员",
-      "ipa": "/jər raɪt/",
+      "ipa": "/jɚ ˈraɪʔ/",
       "image": "rednote/live-lep110/16.webp",
       "sourcePanels": [
         28
       ],
       "focus": "You're right",
       "analysis": {
-        "translation": "你说得对。",
+        "translation": "您说得对。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — the clerk's 'You're right' concedes the legal point completely. In a service encounter this sentence is the hinge: policy defense ends, resolution begins.",
+          "explanation": "Yes — the standard way to concede a point in any variety of English.",
           "evidence": [
-            "It concedes law, not just the argument — she grants his principle.",
-            "Coming from the clerk, it also signals she has authority to act on the concession."
+            "\"You're right\" concedes directly without hedging.",
+            "English uses \"be right\" with a person as subject; \"You said right\" is a common learner calque."
           ]
         },
         "terms": [
           {
             "term": "You're right",
             "chinese": "你说得对",
-            "ipa": "/jɔr raɪt/",
-            "originalMeaning": "The standard concession formula. From a clerk mid-dispute, it does double duty: agreeing with the customer's claim and announcing that the store will now follow it.",
+            "ipa": "/jʊr ˈraɪt/",
+            "originalMeaning": "A set phrase agreeing that someone has said something correct, often conceding a point; here the clerk concedes the customer's argument.",
             "synonyms": [
-              "That's right",
-              "Fair point"
+              "Fair point",
+              "Good point",
+              "You've got a point"
             ],
             "antonyms": [
               "You're wrong",
-              "Policy is policy"
+              "I disagree"
             ],
             "examples": [
-              "'Sale items have the same refund rights.' 'You're right.'",
-              "You're right — let me fix that for you."
+              "You're right, I should have called first.",
+              "You're right about the traffic; we should leave early."
             ],
-            "historicalEvolution": "'Right' as 'correct' descends from Old English riht, 'straight, just'; the formula has settled arguments for centuries."
+            "historicalEvolution": "\"Right\" meaning correct or true has been used of people (\"you are right\") since Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/jɔr raɪt/",
-          "fastIpa": "/jər raɪt/",
+          "slowIpa": "/jʊr ˈraɪt/",
+          "fastIpa": "/jɚ ˈraɪʔ/",
           "carefulSpeakerGuide": "You're RIGHT.",
           "fastSpeechFeatures": [
-            "'You're' compresses to /jər/; the concession sits in 'right'."
+            "\"You're\": reduces to [jɚ].",
+            "\"right\": the final /t/ is often glottalized, [ˈraɪʔ]."
           ],
-          "intonationAndChunking": "You're RIGHT ↘ — the dispute ends on this fall.",
-          "keyDifference": "Careful and fluent forms differ only in the pronoun's weight."
+          "intonationAndChunking": "You're RIGHT. ↘ — a fall signals sincere agreement; focus on \"right.\"",
+          "keyDifference": "Careful speech says \"you're\" with a clear vowel and a released /t/; fluent speech shrinks it to [jɚ] and glottalizes the /t/."
         },
-        "naturalSpeechIpa": "/jər raɪt/",
         "grammar": {
-          "structure": "A minimal statement: 'You're' + adjective complement 'right', the conceded proposition being his refund-rights claim.",
+          "structure": "Single clause: subject \"You\" + contracted linking verb \"'re\" + adjective \"right.\"",
           "points": [
             {
-              "label": "Adjective 'right' as complement",
+              "label": "Linking verb + predicate adjective",
               "excerpt": "You're right",
-              "explanation": "The pattern judges a person's claim as correct; in service settings it conventionally triggers the next procedural step — here, checking the computer and offering the refund."
+              "explanation": "\"Be right\" describes the person as correct; English doesn't say \"You said right\" for this meaning."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a returns clerk nodding in concession to a customer, expression shifting from defensive to helpful, medium shot, bright retail lighting, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium close-up at a store returns counter: a clerk nods with a small conceding smile and open hands toward a customer, a broken rolling suitcase on the counter between them; warm store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jɚ ˈraɪʔ/"
       }
     },
     {
       "id": "17",
       "text": "The rule doesn't remove your rights for a faulty item.",
       "speaker": "店员",
-      "ipa": "/ðə rul ˈdʌzənt rɪˈmuv jɚ raɪts fɚ ə ˈfɔlti ˈaɪɾəm/",
+      "ipa": "/ðə ˈrul ˈdʌzn̩ rɪˈmuv jɚ ˈraɪts fɚ ə ˈfɔlti ˈaɪɾəm/",
       "image": "rednote/live-lep110/17.webp",
       "sourcePanels": [
         30,
@@ -1134,262 +1345,314 @@
       ],
       "focus": "remove your rights",
       "analysis": {
-        "translation": "店里的规定不能剥夺你对质量问题享有的法定权利。",
+        "translation": "这条规定并不会取消您对有质量问题商品的权利。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the clerk now states the legal principle herself: a store rule cannot remove statutory rights. The sentence mirrors the customer's thesis in official language, which is the strongest form of concession.",
+          "status": "not_american",
+          "explanation": "No — grammatical but stiff; \"remove your rights\" sounds translated, and an American clerk would say \"That policy doesn't apply to defective items\" or \"Defective items are an exception.\"",
           "evidence": [
-            "'The rule' is demoted to a mere house rule, ranked below 'your rights'.",
-            "This is the line consumer advocates quote: policy yields to law."
+            "Rules don't \"remove\" rights in natural English; they \"take away,\" \"override\" or \"don't apply.\"",
+            "\"your rights for a faulty item\" is an odd preposition; \"your rights when an item is defective\" would be the natural form.",
+            "A clerk would usually talk about \"policy,\" not \"the rule\" and \"rights.\""
           ]
         },
         "terms": [
           {
-            "term": "remove your rights",
-            "chinese": "剥夺你的权利",
-            "ipa": "/rɪˈmuv jɔr raɪts/",
-            "originalMeaning": "To take away legal entitlements. The verb 'remove' is chosen carefully: the rights exist independently of the store, and the rule lacks the power to subtract them.",
+            "term": "take away someone's rights",
+            "chinese": "剥夺某人的权利",
+            "ipa": "/ˈteɪk əˈweɪ ˈsʌmwʌnz ˈraɪts/",
+            "originalMeaning": "To deprive someone of something they are entitled to; the idiomatic version of \"remove your rights\" in this line.",
             "synonyms": [
-              "take away your rights",
-              "override your rights"
+              "override",
+              "strip someone of",
+              "revoke"
             ],
             "antonyms": [
-              "protect your rights",
-              "honor your rights"
+              "protect",
+              "guarantee",
+              "grant"
             ],
             "examples": [
-              "The rule doesn't remove your rights for a faulty item.",
-              "A sign in the store can't remove your rights under the law."
+              "Signing that form doesn't take away your right to sue.",
+              "No store policy can take away your rights under a warranty."
             ],
-            "historicalEvolution": "'Remove' is from Latin removēre, 'to move back, take away'; its legal use — annulling an entitlement — is the sense that gives this sentence its weight."
+            "historicalEvolution": "\"Take away\" (deprive) dates from Middle English; \"rights\" in the legal-entitlement sense from the 1500s."
+          },
+          {
+            "term": "doesn't apply to",
+            "chinese": "不适用于",
+            "ipa": "/ˈdʌzənt əˈplaɪ tu/",
+            "originalMeaning": "Is not relevant to or does not cover a case; it is the most natural way to express the clerk's point.",
+            "synonyms": [
+              "doesn't cover",
+              "excludes"
+            ],
+            "antonyms": [
+              "applies to",
+              "covers"
+            ],
+            "examples": [
+              "The coupon doesn't apply to gift cards.",
+              "That rule doesn't apply to employees with kids."
+            ],
+            "historicalEvolution": "\"Apply\" in the sense \"be relevant\" is recorded from the 1600s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðə rul ˈdʌzənt rɪˈmuv jɔr raɪts fɔr ə ˈfɔlti ˈaɪtəm/",
-          "fastIpa": "/ðə rul ˈdʌzənt rɪˈmuv jɚ raɪts fɚ ə ˈfɔlti ˈaɪɾəm/",
-          "carefulSpeakerGuide": "The RULE doesn't reMOVE your RIGHTS / for a FAULTy Item.",
+          "slowIpa": "/ðə ˈrul ˈdʌzənt rɪˈmuv jʊr ˈraɪts fɔr ə ˈfɔlti ˈaɪtəm/",
+          "fastIpa": "/ðə ˈrul ˈdʌzn̩ rɪˈmuv jɚ ˈraɪts fɚ ə ˈfɔlti ˈaɪɾəm/",
+          "carefulSpeakerGuide": "The RULE DOES-n't re-MOVE your RIGHTS / for a FAUL-ty I-tem.",
           "fastSpeechFeatures": [
-            "'Your' and 'for' weaken; 'remove your rights' — the principle — is spoken in full."
+            "\"doesn't\": the /t/ drops before /r/, leaving a syllabic /n/, [ˈdʌzn̩].",
+            "\"your\" and \"for\": weaken to [jɚ] and [fɚ].",
+            "\"item\": the /t/ flaps, [ˈaɪɾəm]."
           ],
-          "intonationAndChunking": "The rule doesn't remove your RIGHTS ↘ / for a faulty item — the law stated, the case closed.",
-          "keyDifference": "Fluent delivery keeps the legal nouns at full weight; only the small words lighten."
+          "intonationAndChunking": "The rule DOESn't remove your RIGHTS ↗ / for a FAULty item. ↘ — focus on \"doesn't\" and \"faulty.\"",
+          "keyDifference": "Careful speech says a full \"doesn't\" and \"your\"; fluent speech drops the /t/ and weakens the function words."
         },
-        "naturalSpeechIpa": "/ðə rul ˈdʌzənt rɪˈmuv jɚ raɪts fɚ ə ˈfɔlti ˈaɪɾəm/",
         "grammar": {
-          "structure": "A negative generic statement: 'The rule doesn't remove your rights' + purpose-category phrase 'for a faulty item'.",
+          "structure": "Single negative clause: subject \"The rule\" + negated verb \"doesn't remove\" + object \"your rights\" + prepositional phrase \"for a faulty item.\"",
           "points": [
             {
-              "label": "Generic negation of power",
+              "label": "Negative with do-support",
               "excerpt": "doesn't remove",
-              "explanation": "The simple present negation denies a standing capability — the rule never has this power, in any case — which is stronger than a one-time 'didn't remove' would be."
+              "explanation": "Third-person singular \"does\" carries tense and negation, so \"remove\" stays in the base form."
+            },
+            {
+              "label": "Prepositional modifier",
+              "excerpt": "for a faulty item",
+              "explanation": "\"For\" links the rights to the case; \"when an item is defective\" would be more natural."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a returns clerk explaining a legal principle openly to a customer, palms up in a gesture of fairness, medium shot, bright retail lighting, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a store counter: a clerk speaks reassuringly to a customer while typing on the register keyboard, the broken rolling suitcase beside them and the customer's posture relaxing; soft natural store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈrul ˈdʌzn̩ rɪˈmuv jɚ ˈraɪts fɚ ə ˈfɔlti ˈaɪɾəm/"
       }
     },
     {
       "id": "18",
       "text": "We can give you a full refund.",
       "speaker": "店员",
-      "ipa": "/wi kən ɡɪv jə ə fʊl ˈrifʌnd/",
+      "ipa": "/wi kən ˈɡɪv jə ə ˈfʊl ˈrifʌnd/",
       "image": "rednote/live-lep110/18.webp",
       "sourcePanels": [
         32
       ],
       "focus": "a full refund",
       "analysis": {
-        "translation": "我们可以为你办理全额退款。",
+        "translation": "我们可以给您全额退款。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'a full refund' is the complete remedy and the standard American phrase for it: every cent back, no restocking fee, no store credit. The clerk's 'We can give you' speaks for the store in its official voice.",
+          "status": "shared",
+          "explanation": "Yes — standard customer-service English everywhere; \"a full refund\" is the fixed collocation.",
           "evidence": [
-            "'Full' forecloses the partial outcomes — exchange only, store credit — that the customer feared.",
-            "The institutional 'we' replaces the personal clerk of the argument phase."
+            "\"give you a full refund\" is the normal collocation; \"issue a full refund\" is the more formal version.",
+            "\"We can\" presents it as an offer the store is able to make."
           ]
         },
         "terms": [
           {
-            "term": "a full refund",
+            "term": "full refund",
             "chinese": "全额退款",
-            "ipa": "/ə fʊl ˈrifʌnd/",
-            "originalMeaning": "Return of the entire purchase price. The adjective 'full' is the customer's victory in one word: the whole amount, back to the original payment method, as the next lines arrange.",
+            "ipa": "/ˈfʊl ˈrifʌnd/",
+            "originalMeaning": "Repayment of the entire amount paid; here it is the clerk's resolution.",
             "synonyms": [
-              "all your money back",
-              "a complete refund"
+              "complete refund",
+              "money back"
             ],
             "antonyms": [
-              "a partial refund",
-              "store credit",
-              "an exchange"
+              "partial refund",
+              "store credit"
             ],
             "examples": [
-              "We can give you a full refund.",
-              "The airline offered a full refund after the cancellation."
+              "The concert was canceled, so everyone got a full refund.",
+              "If you're not satisfied, we'll give you a full refund."
             ],
-            "historicalEvolution": "'Refund' from Latin refundere, 'pour back'; 'full' has marked completeness since Old English — together, the phrase is consumer English's happiest sentence."
+            "historicalEvolution": "\"Refund\" (noun) dates from the 1800s; \"full refund\" is a standard modern commercial collocation."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wi kən ɡɪv ju ə fʊl ˈrifʌnd/",
-          "fastIpa": "/wi kən ɡɪv jə ə fʊl ˈrifʌnd/",
-          "carefulSpeakerGuide": "We can give you a FULL reFUND.",
+          "slowIpa": "/wi ˈkæn ˈɡɪv ju ə ˈfʊl ˈrifʌnd/",
+          "fastIpa": "/wi kən ˈɡɪv jə ə ˈfʊl ˈrifʌnd/",
+          "carefulSpeakerGuide": "We can GIVE you / a FULL RE-fund.",
           "fastSpeechFeatures": [
-            "'Can' and 'you' weaken; 'full refund' arrives as one solid phrase."
+            "\"can\": weakens to [kən] because it's affirmative and unstressed.",
+            "\"you a\": \"you\" weakens to [jə] and runs into \"a.\"",
+            "\"refund\": the noun is stressed on the first syllable, [ˈrifʌnd]."
           ],
-          "intonationAndChunking": "We can give you a FULL refund ↘ — the remedy, complete.",
-          "keyDifference": "Fluent delivery lightens the frame so the remedy itself — full refund — is the whole message."
+          "intonationAndChunking": "We can GIVE you ↗ / a FULL REfund. ↘ — focus on \"full.\"",
+          "keyDifference": "Careful speech gives \"can\" a full [æ]; fluent speech reduces it to [kən], and the stress moves to \"full refund.\""
         },
-        "naturalSpeechIpa": "/wi kən ɡɪv jə ə fʊl ˈrifʌnd/",
         "grammar": {
-          "structure": "A statement with a modal: 'We can give you a full refund', double-object pattern with 'give'.",
+          "structure": "Single clause: subject \"We\" + modal \"can\" + verb \"give\" + indirect object \"you\" + direct object \"a full refund.\"",
           "points": [
             {
-              "label": "'Can' of institutional ability",
-              "excerpt": "We can give you",
-              "explanation": "The modal 'can' here voices the store's authority and willingness combined — the clerk is no longer quoting rules at him but exercising discretion for him."
+              "label": "Ditransitive verb",
+              "excerpt": "give you a full refund",
+              "explanation": "\"Give\" takes the person first, then the thing; \"give a full refund to you\" would sound unnatural here."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a returns clerk smiling as she offers a full refund, turning her monitor slightly toward the relieved customer, medium shot, bright retail lighting, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a store returns counter: a smiling clerk gestures toward the card reader while the relieved customer reaches for her wallet, the broken suitcase set aside behind the counter; bright friendly store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wi kən ˈɡɪv jə ə ˈfʊl ˈrifʌnd/"
       }
     },
     {
       "id": "19",
       "text": "I'd like a refund, please.",
       "speaker": "顾客",
-      "ipa": "/aɪd laɪk ə ˈrifʌnd, pliz/",
+      "ipa": "/aɪd ˈlaɪk ə ˈrifʌn ˈpliz/",
       "image": "rednote/live-lep110/19.webp",
       "sourcePanels": [
         33
       ],
       "focus": "a refund",
       "analysis": {
-        "translation": "那麻烦帮我退款吧。",
+        "translation": "那麻烦给我退款吧。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'I'd like a refund, please' is the polite, formal acceptance of the offer: 'I'd like' states the choice without grasping, and the sentence formally selects the remedy the clerk proposed.",
+          "status": "shared",
+          "explanation": "Yes — the standard polite request in any variety of English; \"I'd like\" is the normal way to ask for something at a counter.",
           "evidence": [
-            "After winning on principle, he confirms the practical outcome in the politest available form.",
-            "The sentence is the standard script line at every American returns counter."
+            "\"I'd like\" is the polite request form, softer than \"I want.\"",
+            "\"please\" at the end is natural and courteous.",
+            "After \"We can give you a full refund,\" this picks the refund over an exchange or store credit."
           ]
         },
         "terms": [
           {
+            "term": "I'd like",
+            "chinese": "我想要",
+            "ipa": "/aɪd ˈlaɪk/",
+            "originalMeaning": "A polite formula for asking for something, short for \"I would like\"; here the customer chooses the refund.",
+            "synonyms": [
+              "I'd prefer",
+              "Could I get"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'd like a table for two, please.",
+              "I'd like to change my seat if that's possible."
+            ],
+            "historicalEvolution": "\"Would like\" as a polite request became standard in the 1800s; the contraction \"I'd\" is the spoken norm."
+          },
+          {
             "term": "refund",
             "chinese": "退款",
             "ipa": "/ˈrifʌnd/",
-            "originalMeaning": "Money returned to a buyer. As a countable noun after 'a', it names the transaction he is requesting — one refund, processed now.",
+            "originalMeaning": "Money paid back to a customer, usually for a returned or unsatisfactory purchase; here the customer chooses it over an exchange.",
             "synonyms": [
-              "my money back",
-              "a full refund (complete form)"
+              "reimbursement",
+              "money back"
             ],
             "antonyms": [
-              "an exchange",
+              "charge",
               "store credit"
             ],
             "examples": [
-              "I'd like a refund, please.",
-              "Refunds go back to the original card."
+              "I'm still waiting for my refund from the airline.",
+              "They offered store credit instead of a refund."
             ],
-            "historicalEvolution": "From Latin refundere, 'to pour back'; the noun for the returned sum is a modern commercial formation on the older verb."
+            "historicalEvolution": "The verb comes from Latin refundere \"pour back\"; the noun is recorded from the 1800s. The noun stresses the first syllable, the verb the second."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪd laɪk ə ˈrifʌnd, pliz/",
-          "fastIpa": "/aɪd laɪk ə ˈrifʌnd, pliz/",
-          "carefulSpeakerGuide": "I'd LIKE a REFUND, please.",
+          "slowIpa": "/aɪd ˈlaɪk ə ˈrifʌnd ˈpliz/",
+          "fastIpa": "/aɪd ˈlaɪk ə ˈrifʌn ˈpliz/",
+          "carefulSpeakerGuide": "I'd LIKE a RE-fund, / PLEASE.",
           "fastSpeechFeatures": [
-            "'I'd' is one syllable; the request's politeness lives in 'I'd like' plus 'please'."
+            "\"like a\": the /k/ links into \"a,\" [ˈlaɪkə].",
+            "\"refund, please\": the /d/ may be barely released before the pause, [ˈrifʌn].",
+            "\"I'd\": the /d/ is short and unreleased before /l/."
           ],
-          "intonationAndChunking": "I'd like a REFUND, please ↘ — choice stated, courtesy attached.",
-          "keyDifference": "Careful and fluent forms are nearly identical; this is a formula, delivered as one."
+          "intonationAndChunking": "I'd like a REfund, ↘ / PLEASE. ↘ — focus on \"refund.\"",
+          "keyDifference": "Careful speech releases the /d/ in \"refund\"; fluent speech links \"like a\" and softens the final /d/."
         },
-        "naturalSpeechIpa": "/aɪd laɪk ə ˈrifʌnd, pliz/",
         "grammar": {
-          "structure": "A polite-request statement: 'I'd like' (I would like) + noun phrase 'a refund' + politeness marker 'please'.",
+          "structure": "Single clause: subject \"I\" + contracted modal \"'d\" + verb \"like\" + object \"a refund\" + politeness marker \"please.\"",
           "points": [
             {
-              "label": "'I'd like' as the service-encounter formula",
+              "label": "Polite \"would like\"",
               "excerpt": "I'd like a refund",
-              "explanation": "'Would like' is the conventional polite desiderative — stronger than 'I want' in courtesy, equal in clarity. At service counters it is the default frame for stating what you have chosen."
+              "explanation": "\"Would\" makes the request tentative and polite; \"I want a refund\" sounds blunt."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a customer calmly confirming his choice at a returns counter, the clerk nodding and reaching for the paperwork, medium shot, bright retail lighting, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a store returns counter: a customer smiles politely and hands her bank card to a clerk, the broken rolling suitcase in the foreground; warm even store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪd ˈlaɪk ə ˈrifʌn ˈpliz/"
       }
     },
     {
       "id": "20",
       "text": "I need a suitcase I can trust.",
       "speaker": "顾客",
-      "ipa": "/aɪ nid ə ˈsutˌkeɪs aɪ kən trʌst/",
+      "ipa": "/aɪ ˈnidə ˈsutkeɪs aɪ kən ˈtrʌst/",
       "image": "rednote/live-lep110/20.webp",
       "sourcePanels": [
         35
       ],
       "focus": "I can trust",
       "analysis": {
-        "translation": "我需要一个质量可靠的行李箱。",
+        "translation": "我需要一个靠得住的行李箱。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'a suitcase I can trust' states his forward-looking requirement in personal terms: not a refund technicality but a reliable product. The contact relative clause ('I can trust', with 'that' dropped) is the everyday spoken form.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; \"a suitcase I can trust\" uses \"trust\" for reliability of an object, which is idiomatic.",
           "evidence": [
-            "The sentence explains why a refund beats an identical replacement — trust is gone.",
-            "It closes his case on values, not rules."
+            "\"I can trust\" applied to an object means \"I can rely on,\" which is common for cars, equipment and luggage.",
+            "The relative clause has no \"that,\" which is the normal spoken form.",
+            "It explains why she wants money back rather than a replacement of the same model."
           ]
         },
         "terms": [
           {
-            "term": "trust",
-            "chinese": "信赖、靠得住",
-            "ipa": "/trʌst/",
-            "originalMeaning": "To rely on something to perform as expected. Applied to a product, it means confidence built on dependability — the quality the broken wheel destroyed and a refund alone cannot restore.",
+            "term": "something you can trust",
+            "chinese": "靠得住的东西",
+            "ipa": "/ˈsʌmθɪŋ ju kən ˈtrʌst/",
+            "originalMeaning": "Something reliable that will not let you down; \"trust\" in this sense is extended from people to objects. Here she wants dependable luggage.",
             "synonyms": [
-              "rely on",
-              "count on",
-              "have confidence in"
+              "reliable",
+              "dependable",
+              "something you can count on"
             ],
             "antonyms": [
-              "doubt",
-              "not dare to use"
+              "unreliable",
+              "flimsy"
             ],
             "examples": [
-              "I need a suitcase I can trust.",
-              "Buy boots you can trust on the trail."
+              "After two breakdowns, I need a car I can trust.",
+              "Find a mechanic you can trust and stick with them."
             ],
-            "historicalEvolution": "From Old Norse traust, 'confidence, help'; the product sense — gear that will not fail you — is the word's outdoor and travel home."
+            "historicalEvolution": "\"Trust\" comes from Old Norse traust \"confidence\"; using it for dependable things is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ nid ə ˈsutˌkeɪs aɪ kən trʌst/",
-          "fastIpa": "/aɪ nid ə ˈsutˌkeɪs aɪ kən trʌst/",
-          "carefulSpeakerGuide": "I NEED a SUITcase / I can TRUST.",
+          "slowIpa": "/aɪ ˈnid ə ˈsutˌkeɪs aɪ kæn ˈtrʌst/",
+          "fastIpa": "/aɪ ˈnidə ˈsutkeɪs aɪ kən ˈtrʌst/",
+          "carefulSpeakerGuide": "I NEED a SUIT-case / I can TRUST.",
           "fastSpeechFeatures": [
-            "The relative clause runs light until 'trust', which carries the requirement."
+            "\"need a\": the /d/ links into \"a,\" [ˈnidə].",
+            "\"can\": weakens to [kən] before the verb.",
+            "\"trust\": the final /st/ is fully pronounced at the end of the phrase."
           ],
-          "intonationAndChunking": "I need a SUITcase I can TRUST ↘ — the standard set, the purchase ended.",
-          "keyDifference": "Little reduces; the sentence is a parting statement of principle."
+          "intonationAndChunking": "I need a SUITcase ↗ / I can TRUST. ↘ — focus on \"trust.\"",
+          "keyDifference": "Careful speech separates \"need\" and \"a\" and stresses \"can\"; fluent speech links them and reduces \"can\" to [kən]."
         },
-        "naturalSpeechIpa": "/aɪ nid ə ˈsutˌkeɪs aɪ kən trʌst/",
         "grammar": {
-          "structure": "A statement with a noun phrase containing a contact relative clause: 'a suitcase (that) I can trust'.",
+          "structure": "Main clause \"I need a suitcase\" + reduced relative clause \"I can trust\" modifying \"suitcase.\"",
           "points": [
             {
-              "label": "Contact relative clause",
+              "label": "Relative clause with omitted pronoun",
               "excerpt": "a suitcase I can trust",
-              "explanation": "The relative pronoun 'that' is omitted because it would be the object of 'trust' — standard in speech. The clause defines which suitcase counts: not any suitcase, a trustworthy one."
+              "explanation": "\"That\" or \"which\" is left out because it is the object of \"trust\"; this is the usual spoken form."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a customer looking at rows of new suitcases in a mall store, one hand testing a wheel, thoughtful mood, medium shot, bright retail lighting, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a luggage store aisle: a woman tests a sturdy hard-shell suitcase by rolling it back and forth and pressing on the handle, looking satisfied; bright natural store lighting with shelves of luggage blurred in the background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈnidə ˈsutkeɪs aɪ kən ˈtrʌst/"
       }
     },
     {
       "id": "21",
       "text": "Of course.",
       "speaker": "店员",
-      "ipa": "/əv kɔrs/",
+      "ipa": "/ə ˈkɔrs/",
       "image": "rednote/live-lep110/21.webp",
       "sourcePanels": [
         37
@@ -1399,62 +1662,63 @@
         "translation": "当然可以。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'Of course' from the clerk grants the request as obviously reasonable. The same phrase that earlier scenes used between strangers here seals the service recovery: the refund is not a favor but a matter of course.",
+          "explanation": "Yes — a standard friendly reply to a request everywhere.",
           "evidence": [
-            "It retroactively frames his whole claim as legitimate.",
-            "Its warmth is the store's apology without the words 'I'm sorry' returning."
+            "\"Of course\" agrees readily to a request; it's the expected answer from a clerk.",
+            "In reply to a request it sounds warm; in reply to a question of fact it can sound like \"obviously,\" which is not the case here."
           ]
         },
         "terms": [
           {
-            "term": "Of course",
-            "chinese": "当然、没问题",
-            "ipa": "/ʌv kɔrs/",
-            "originalMeaning": "A ready affirmative treating the request as plainly reasonable. From a clerk, it converts a hard-won concession into smooth service — the customer leaves feeling the outcome was natural all along.",
+            "term": "of course",
+            "chinese": "当然",
+            "ipa": "/əv ˈkɔrs/",
+            "originalMeaning": "Used to agree willingly or to say something is obvious; here it grants the customer's request.",
             "synonyms": [
-              "Certainly",
-              "Absolutely"
+              "certainly",
+              "sure",
+              "absolutely"
             ],
             "antonyms": [
-              "I'm afraid not",
-              "That's not possible"
+              "no way",
+              "not at all"
             ],
             "examples": [
-              "'I'd like a refund, please.' 'Of course.'",
-              "Of course — I'll process it now."
+              "\"Can I borrow a pen?\" \"Of course.\"",
+              "Of course you can bring a friend to the party."
             ],
-            "historicalEvolution": "Originally 'as a matter of course' — following the natural course (Latin cursus) of things; the grant sense treats the yes as the natural path."
+            "historicalEvolution": "Originally \"of the ordinary course\" (as a matter of normal procedure), used as a fixed phrase meaning \"naturally\" from the 1500s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ʌv kɔrs/",
-          "fastIpa": "/əv kɔrs/",
-          "carefulSpeakerGuide": "Of COURSE.",
+          "slowIpa": "/əv ˈkɔrs/",
+          "fastIpa": "/ə ˈkɔrs/",
+          "carefulSpeakerGuide": "of COURSE.",
           "fastSpeechFeatures": [
-            "'Of' weakens to /əv/; 'course' carries the grant."
+            "\"of\": the /v/ often drops before /k/, [ə ˈkɔrs]."
           ],
-          "intonationAndChunking": "Of COURSE ↘ — granted without a blink.",
-          "keyDifference": "Careful and fluent forms differ only in the first vowel; readiness is the tempo."
+          "intonationAndChunking": "Of COURSE. ↘ — a warm fall; focus on \"course.\"",
+          "keyDifference": "Careful speech keeps the /v/ in \"of\"; fluent speech drops it."
         },
-        "naturalSpeechIpa": "/əv kɔrs/",
         "grammar": {
-          "structure": "A prepositional phrase standing as a complete affirmative turn.",
+          "structure": "Fixed adverbial phrase used alone as a reply.",
           "points": [
             {
-              "label": "Standalone response phrase",
-              "excerpt": "Of course",
-              "explanation": "The phrase answers the entire request by convention; no verb is needed because the service script supplies it."
+              "label": "Fixed expression",
+              "excerpt": "Of course.",
+              "explanation": "The whole phrase works as a single word of agreement and stands alone as a full reply."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a returns clerk smiling 'of course' as she begins processing a refund at her register, medium shot, bright retail lighting, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium close-up at a store counter: a cheerful clerk nods warmly and reaches for the customer's card and receipt; soft natural store lighting with a shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ə ˈkɔrs/"
       }
     },
     {
       "id": "22",
       "text": "I'll refund the money to your original payment method.",
       "speaker": "店员",
-      "ipa": "/aɪl rɪˈfʌnd ðə ˈmʌni tu jɚ əˈrɪdʒənəl ˈpeɪmənt ˈmɛθəd/",
+      "ipa": "/al rɪˈfʌn ðə ˈmʌni tə jɚ əˈrɪdʒənl̩ ˈpeɪmən ˈmɛθəd/",
       "image": "rednote/live-lep110/22.webp",
       "sourcePanels": [
         38,
@@ -1462,77 +1726,87 @@
       ],
       "focus": "original payment method",
       "analysis": {
-        "translation": "我会把钱按原支付方式退给你。",
+        "translation": "我会把钱退回到您原来的付款方式。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'your original payment method' is the exact phrase American stores use: refunds go back to the card or account that paid. The sentence closes the transaction with the logistical detail customers most want to hear.",
+          "status": "shared",
+          "explanation": "Yes — standard U.S. and international retail phrasing; casual American clerks also say \"I'll put it back on your card.\"",
           "evidence": [
-            "It answers the unasked question — where will the money appear — before he can ask it.",
-            "The phrase is printed on return policies verbatim; hearing it signals a properly processed refund."
+            "\"original payment method\" (or \"original form of payment\") is the usual American retail wording.",
+            "\"refund the money to\" names where the money goes; \"refund it to your card\" is also common.",
+            "\"I'll\" signals an action the clerk is about to do."
           ]
         },
         "terms": [
           {
             "term": "original payment method",
             "chinese": "原支付方式",
-            "ipa": "/əˈrɪdʒənəl ˈpeɪmənt ˈmɛθəd/",
-            "originalMeaning": "The very card, account, or cash channel used to pay. Refund-to-source is standard anti-fraud practice: the money retraces its path rather than going to cash or a different card.",
+            "ipa": "/əˈrɪdʒənəl ˈpeɪmənt ˌmɛθəd/",
+            "originalMeaning": "The card, account or cash used for the purchase; refunds usually go back the same way to prevent fraud.",
             "synonyms": [
-              "the card you paid with",
-              "back to your account"
+              "original form of payment",
+              "the card you paid with"
             ],
             "antonyms": [
-              "cash back (different thing)",
-              "store credit"
+              "store credit",
+              "gift card"
             ],
             "examples": [
-              "I'll refund the money to your original payment method.",
-              "Refunds are issued to the original payment method within 5–10 days."
+              "Refunds will be credited to your original payment method within five business days.",
+              "If you paid cash, the refund will be in cash."
             ],
-            "historicalEvolution": "A bureaucratic compound of Latin and Greek parts ('original', 'payment' from Latin pācāre through French, 'method' from Greek methodos) — the paperwork dialect of modern retail."
+            "historicalEvolution": "A modern retail phrase that spread with card payments in the late 1900s."
           },
           {
-            "term": "refund",
-            "chinese": "把（钱）退回",
-            "ipa": "/rɪˈfʌnd/",
-            "originalMeaning": "As a verb here: to return money to the payer. Note the stress shift — the verb is reFUND, the noun is a REfund — a distinction the two forms in this scene display side by side.",
+            "term": "refund something to",
+            "chinese": "把……退到",
+            "ipa": "/rɪˈfʌnd ˈsʌmθɪŋ tu/",
+            "originalMeaning": "To pay money back into a specific card or account; here it states where the money will go.",
             "synonyms": [
-              "return the money",
-              "pay back"
+              "credit back to",
+              "put back on",
+              "reimburse"
             ],
             "antonyms": [
               "charge",
-              "keep the money"
+              "bill"
             ],
             "examples": [
-              "I'll refund the money to your original payment method.",
-              "They refunded me in full."
+              "They refunded the fee to my credit card.",
+              "Can you refund it to my PayPal account instead?"
             ],
-            "historicalEvolution": "From Latin refundere, 'to pour back'; the verb has meant repaying money since the 14th century, long before the noun 'a refund' became common."
+            "historicalEvolution": "The verb \"refund\" (pay back) is from the 1400s; the verb stresses the second syllable."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪl rɪˈfʌnd ðə ˈmʌni tu jɔr əˈrɪdʒənəl ˈpeɪmənt ˈmɛθəd/",
-          "fastIpa": "/aɪl rɪˈfʌnd ðə ˈmʌni tu jɚ əˈrɪdʒənəl ˈpeɪmənt ˈmɛθəd/",
-          "carefulSpeakerGuide": "I'll reFUND the MONey / to your oRIGinal PAYment METHod.",
+          "slowIpa": "/aɪl rɪˈfʌnd ðə ˈmʌni tu jʊr əˈrɪdʒənəl ˈpeɪmənt ˈmɛθəd/",
+          "fastIpa": "/al rɪˈfʌn ðə ˈmʌni tə jɚ əˈrɪdʒənl̩ ˈpeɪmən ˈmɛθəd/",
+          "carefulSpeakerGuide": "I'll re-FUND the MON-ey / to your o-RIG-i-nal PAY-ment METH-od.",
           "fastSpeechFeatures": [
-            "'Your' weakens to /jɚ/; the institutional phrase is delivered at form-reading clarity."
+            "\"I'll\": often reduced to [al].",
+            "\"refund the\": the /d/ drops before /ð/, [rɪˈfʌn ðə].",
+            "\"payment method\": the /t/ drops between /n/ and /m/, [ˈpeɪmən ˈmɛθəd].",
+            "\"to your\": weakens to [tə jɚ]."
           ],
-          "intonationAndChunking": "I'll refund the money / to your original payment method ↘ — the transaction closed in the store's own words.",
-          "keyDifference": "Fluent delivery lightens only the small words; policy phrases are quoted whole, as in the earlier 'non-refundable'."
+          "intonationAndChunking": "I'll reFUND the MONey ↗ / to your oRIGinal PAYment method. ↘ — focus on \"original.\"",
+          "keyDifference": "Careful speech releases the /d/ and /t/ and says \"to your\" in full; fluent speech drops them and reduces the function words."
         },
-        "naturalSpeechIpa": "/aɪl rɪˈfʌnd ðə ˈmʌni tu jɚ əˈrɪdʒənəl ˈpeɪmənt ˈmɛθəd/",
         "grammar": {
-          "structure": "A future statement: 'I'll refund' + object 'the money' + destination phrase 'to your original payment method'.",
+          "structure": "Single clause: subject \"I\" + \"'ll\" + verb \"refund\" + object \"the money\" + destination \"to your original payment method.\"",
           "points": [
             {
-              "label": "Verb-noun stress contrast",
-              "excerpt": "refund the money",
-              "explanation": "The verb 'refund' stresses its second syllable (reFUND) while the noun 'a refund' stresses the first (REfund) — the classic English noun-verb stress pair, both heard in this scene."
+              "label": "\"Will\" for an immediate decision or offer",
+              "excerpt": "I'll refund",
+              "explanation": "\"Will\" signals an action decided on the spot; \"I'm going to refund\" would sound more planned."
+            },
+            {
+              "label": "Stacked noun modifiers",
+              "excerpt": "your original payment method",
+              "explanation": "\"Payment\" modifies \"method\" and \"original\" modifies the whole compound; the order adjective + noun modifier + head is fixed."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a returns clerk typing at her register to process a refund while the customer waits with his card ready, medium shot, bright retail lighting, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 close-up at a store checkout counter: a clerk's hand inserts the customer's bank card into a card reader while the customer watches with a relieved smile; soft natural store lighting, screen of the reader turned away. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/al rɪˈfʌn ðə ˈmʌni tə jɚ əˈrɪdʒənl̩ ˈpeɪmən ˈmɛθəd/"
       }
     }
   ]

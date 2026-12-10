@@ -159,6 +159,11 @@ export interface SentenceData {
    */
   catalogDeleted?: boolean;
   /**
+   * The catalog analysis version this sentence's `analysis` copy was taken from (RedNoteSentence.analysisRev), on a
+   * RedNote progress record or favorite; when the catalog's analysis changes, the copy is replaced.
+   */
+  catalogAnalysisRev?: string;
+  /**
    * The RedNote Scenes line this sentence was favorited from ('<collection id>:<line number>'), when a RedNote
    * favorite saved it (services/rednoteFavorites.ts). A favorite is the learner's own sentence, not a catalog
    * progress record: it carries none of the catalog fields above, so the Sentences tab and Today's loop take

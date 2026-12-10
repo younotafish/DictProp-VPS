@@ -13,237 +13,264 @@
       "id": "01",
       "text": "My launch reel's getting views but barely any comments.",
       "speaker": "品牌主",
-      "ipa": "/maɪ lɔntʃ rilz ˈɡɛtɪŋ vjuz bət ˈbɛrli ˈɛni ˈkɑmɛnts/",
+      "ipa": "/maɪ ˈlɔntʃ rilz ˈɡɛɾɪŋ ˈvjuz bəʔ ˈbɛrli ˌɛni ˈkɑmənts/",
       "image": "rednote/live-lep031/01.webp",
       "sourcePanels": [
         2
       ],
       "focus": "barely any comments",
       "analysis": {
-        "translation": "我的新品发布短视频有播放量，可是几乎没什么评论。",
+        "translation": "我新品发布的短视频有播放量，但几乎没什么评论。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural creator-economy speech. 'Getting views but barely any comments' compresses the standard engagement diagnosis: reach without interaction. 'Barely any' is the everyday minimizer for a disappointing near-zero.",
+          "status": "shared",
+          "explanation": "Yes — natural, current social-media talk anywhere English is spoken; nothing in it is distinctively American.",
           "evidence": [
-            "'Getting views' is the standard phrase for accumulating plays on a short video.",
-            "'Barely any + noun' is the everyday way to report a frustratingly small amount."
+            "\"launch reel\" is a normal compound for a short promo video posted for a product launch; \"reel\" is Instagram's own name for the format.",
+            "\"getting views\" is the standard collocation for an online video's audience, more natural than \"has views\" for an ongoing count.",
+            "\"barely any comments\" is the idiomatic way to say \"almost no comments\"; \"hardly any\" is an equally natural variant."
           ]
         },
         "terms": [
           {
             "term": "barely any",
-            "chinese": "几乎没有；寥寥无几",
+            "chinese": "几乎没有",
             "ipa": "/ˈbɛrli ˈɛni/",
-            "originalMeaning": "Almost none; just enough to prove the count is not zero, which makes it feel worse. Used with plural and uncountable nouns alike.",
+            "originalMeaning": "Almost none; so few or so little that it hardly counts. Here it says the video's comment count is close to zero.",
             "synonyms": [
               "hardly any",
-              "next to no",
-              "almost no"
+              "almost no",
+              "next to no"
             ],
             "antonyms": [
               "plenty of",
               "tons of",
-              "loads of"
+              "lots of"
             ],
             "examples": [
-              "The reel's getting views but barely any comments.",
-              "There were barely any tickets left."
+              "There was barely any traffic on the way to the airport this morning.",
+              "I got barely any sleep before the exam."
             ],
-            "historicalEvolution": "'Barely' is 'bare' + '-ly' — the amount is laid bare, with nothing to spare; the minimizer has carried this near-zero sense for centuries."
+            "historicalEvolution": "\"Barely\" comes from Old English bærlice, \"openly, plainly\"; its modern sense \"only just, scarcely\" developed in Middle and Early Modern English, and \"barely any\" is a regular combination of that sense with \"any.\""
+          },
+          {
+            "term": "get views",
+            "chinese": "有播放量；被观看",
+            "ipa": "/ɡɛt ˈvjuz/",
+            "originalMeaning": "Of a video or post, to be watched or seen by people online, counted as views. Here the reel is being watched but not engaged with.",
+            "synonyms": [
+              "rack up views",
+              "get plays",
+              "get watched"
+            ],
+            "antonyms": [
+              "get no views",
+              "flop"
+            ],
+            "examples": [
+              "Her cooking videos started getting views after one went viral.",
+              "The trailer got two million views in its first day."
+            ],
+            "historicalEvolution": "\"View\" as a countable measure of how often online content is watched spread with video-sharing platforms in the mid-2000s; \"get views\" follows the older pattern of \"get hits\" for web pages."
           },
           {
             "term": "launch reel",
             "chinese": "新品发布短视频",
-            "ipa": "/lɔntʃ ril/",
-            "originalMeaning": "A short vertical video published to launch a product; 'reel' is the format name on Instagram and Facebook for short clips.",
+            "ipa": "/ˈlɔntʃ ˌril/",
+            "originalMeaning": "A short vertical video (an Instagram Reel or similar) made to announce or promote a product launch. Here it is the brand owner's promo video for her new necklace.",
             "synonyms": [
               "launch video",
-              "drop video",
-              "promo reel"
+              "promo reel",
+              "teaser video"
             ],
             "antonyms": [
-              "a still photo post",
-              "a livestream"
+              "organic post"
             ],
             "examples": [
-              "My launch reel's getting views but barely any comments.",
-              "She cut a fifteen-second launch reel for the necklace."
+              "We filmed the launch reel in one afternoon at the studio.",
+              "Post the launch reel at noon, when your followers are most active."
             ],
-            "historicalEvolution": "'Reel' borrows the film-spool word for digital clips; product 'launch' borrows the ship/rocket word for a release — two metaphors stacked in one creator term."
+            "historicalEvolution": "\"Reel\" once meant a spool of film; Instagram named its short-video format Reels in 2020, and compounds like \"launch reel\" followed in marketing talk."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/maɪ lɔntʃ rilz ˈɡɛtɪŋ vjuz bʌt ˈbɛrli ˈɛni ˈkɑmɛnts/",
-          "fastIpa": "/maɪ lɔntʃ rilz ˈɡɛtɪŋ vjuz bət ˈbɛrli ˈɛni ˈkɑmɛnts/",
-          "carefulSpeakerGuide": "my LAUNCH reel's / GET-ting VIEWS / but BARE-ly AN-y COM-ments",
+          "slowIpa": "/maɪ ˈlɔntʃ rilz ˈɡɛtɪŋ ˈvjuz | bət ˈbɛrli ˈɛni ˈkɑmənts/",
+          "fastIpa": "/maɪ ˈlɔntʃ rilz ˈɡɛɾɪŋ ˈvjuz bəʔ ˈbɛrli ˌɛni ˈkɑmənts/",
+          "carefulSpeakerGuide": "my LAUNCH reels GET-ting VIEWS / but BARE-ly an-y COM-ments.",
           "fastSpeechFeatures": [
-            "'Reel's' contracts 'is' onto the noun; 'but' reduces to /bət/ in fluent speech.",
-            "The contrast stress falls on 'views' versus 'comments'."
+            "\"reel's\" contracts \"reel is\" to a single [z] attached to the noun: [rilz].",
+            "\"getting\" has a flapped t: [ˈɡɛɾɪŋ].",
+            "\"but\" weakens to [bət], and its t is glottalized before \"barely\": [bəʔ ˈbɛrli].",
+            "\"comments\" keeps a reduced middle vowel: [ˈkɑmənts]."
           ],
-          "intonationAndChunking": "my launch reel's getting VIEWS / but barely any COM-ments ↘ — good news dips, bad news lands; focus on the empty comment count.",
-          "keyDifference": "Careful delivery articulates 'reel is getting'; fluent delivery uses the contracted form and reduces 'but', as creators do mid-diagnosis."
+          "intonationAndChunking": "My launch reel's getting VIEWS ↗ / but BARELY any COMMENTS ↘ — the focus is the contrast, landing on \"barely\" and \"comments.\"",
+          "keyDifference": "Carefully, \"reel is\" may surface as two words and \"but\" keeps a full t; fluently, \"reel's\" is one syllable, \"getting\" is flapped, and \"but\" shrinks to [bəʔ] so the stress falls hard on \"BARE-ly.\""
         },
-        "naturalSpeechIpa": "/maɪ lɔntʃ rilz ˈɡɛtɪŋ vjuz bət ˈbɛrli ˈɛni ˈkɑmɛnts/",
         "grammar": {
-          "structure": "Declarative clause with elided second subject: 'My launch reel's getting views' + contrastive '(it's getting) barely any comments' under 'but'.",
+          "structure": "Main clause (\"My launch reel's getting views\") + coordinator \"but\" + reduced second clause (\"barely any comments\") with the subject and verb left out.",
           "points": [
             {
-              "label": "Shared-subject contrast",
-              "excerpt": "getting views but barely any comments",
-              "explanation": "One subject serves two verb phrases joined by 'but'; the ellipsis of the second 'it's getting' tightens the contrast into a single metric-versus-metric comparison — the grammar of an analytics dashboard spoken aloud."
+              "label": "Present progressive",
+              "excerpt": "reel's getting views",
+              "explanation": "\"is getting\" (contracted to 's after the noun) describes an ongoing, still-changing situation; the simple \"gets views\" would sound like a general habit rather than what is happening with this post right now."
             },
             {
-              "label": "Minimizer scope",
-              "excerpt": "barely any comments",
-              "explanation": "'Barely' scopes over 'any comments', shrinking the quantity to near zero. Note the polarity: 'barely any' patterns like a negative (compare 'hardly any'), which is why it pairs naturally with the disappointment in 'but'."
+              "label": "Ellipsis after \"but\"",
+              "excerpt": "but barely any comments",
+              "explanation": "The repeated \"it's getting\" is dropped, leaving only the contrasting object; this keeps the complaint quick and puts the weight on \"barely any.\""
             }
           ]
         },
-        "imagePrompt": "A young woman entrepreneur at a boutique counter looking at her phone with a worried expression, checking a product video's stats, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 close-up over the shoulder of a young jewelry-brand owner sitting on a sofa at night, frowning slightly at her phone, which shows a short vertical video with a high view counter but an almost empty comment area; a small box of necklaces beside her, warm lamp light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/maɪ ˈlɔntʃ rilz ˈɡɛɾɪŋ ˈvjuz bəʔ ˈbɛrli ˌɛni ˈkɑmənts/"
       }
     },
     {
       "id": "02",
       "text": "Can you show it some love?",
       "speaker": "品牌主",
-      "ipa": "/kən ju ʃoʊ ɪt sʌm lʌv/",
+      "ipa": "/kən jə ˈʃoʊ ɪt səm ˈlʌv/",
       "image": "rednote/live-lep031/02.webp",
       "sourcePanels": [
         3
       ],
       "focus": "show it some love",
       "analysis": {
-        "translation": "你能去给它捧捧场、互动一下吗？",
+        "translation": "你能帮我捧捧场吗？",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — 'show some love' is the established social-media idiom for giving a post engagement: likes, comments, shares. The request is deliberately vague and warm, letting the friend choose the form of support — which the next lines then negotiate.",
+          "explanation": "Yes — natural casual American English; \"show it some love\" is American slang that has spread worldwide through social media.",
           "evidence": [
-            "'Show some love' is the stock phrase for supporting a post, artist, or business online.",
-            "Framing engagement as 'love' is standard creator-community language."
+            "\"show (someone/something) some love\" means give support, likes or attention, and comes from American hip-hop and street usage.",
+            "Using \"it\" for the post rather than a person is the normal social-media extension (\"show this post some love\").",
+            "\"Can you…?\" is the everyday request form between friends; \"Could you…?\" would be a touch more polite."
           ]
         },
         "terms": [
           {
-            "term": "show some love",
-            "chinese": "捧场支持一下；给点互动（点赞评论转发）",
-            "ipa": "/ʃoʊ ɪt sʌm lʌv/",
-            "originalMeaning": "To give a post or creator visible support — liking, commenting, sharing; the affection metaphor turns metrics into warmth.",
+            "term": "show (someone/something) some love",
+            "chinese": "捧个场；支持一下",
+            "ipa": "/ʃoʊ ˈsʌm ˈlʌv/",
+            "originalMeaning": "To give someone or something support, praise or attention; online, to like, comment on and share it. Here she asks her friend to engage with her video.",
             "synonyms": [
-              "give it some love",
-              "support it",
-              "boost it"
+              "support",
+              "give a shout-out",
+              "hype up"
             ],
             "antonyms": [
-              "ignore it",
-              "scroll past it"
+              "ignore",
+              "snub",
+              "scroll past"
             ],
             "examples": [
-              "Can you show it some love? The launch reel needs comments.",
-              "Fans showed the small brand some love on opening day."
+              "Our local bakery just opened, so go show them some love this weekend.",
+              "The opening act was great, so let's show them some love."
             ],
-            "historicalEvolution": "The phrase rides the old sense of 'love' as goodwill made visible; social media industrialized it into a countable resource in the 2010s."
+            "historicalEvolution": "Recorded in American hip-hop and street slang from the 1990s as a way to ask for respect or support; social media made it a general request for likes and comments."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/kæn ju ʃoʊ ɪt sʌm lʌv/",
-          "fastIpa": "/kən ju ʃoʊ ɪt sʌm lʌv/",
-          "carefulSpeakerGuide": "can you SHOW it / some LOVE?",
+          "slowIpa": "/kæn ju ˈʃoʊ ɪt səm ˈlʌv/",
+          "fastIpa": "/kən jə ˈʃoʊ ɪt səm ˈlʌv/",
+          "carefulSpeakerGuide": "can you SHOW it some LOVE?",
           "fastSpeechFeatures": [
-            "'Can' weakens to /kən/ in the fluent request; 'show it' links as /ʃoʊɪt/."
+            "\"Can you\" weakens to [kən jə].",
+            "\"show it\" links with a glide: [ʃoʊ‿wɪt].",
+            "\"some\" is unstressed [səm] here, not the stressed [sʌm] of \"some people.\""
           ],
-          "intonationAndChunking": "can you SHOW it some LOVE ↗ — a light rising request; focus on 'love', the currency being asked for.",
-          "keyDifference": "Careful delivery keeps 'can you' full; fluent delivery weakens 'can' and lets the idiom carry the ask."
+          "intonationAndChunking": "Can you SHOW it some LOVE? ↗ — one thought group with a yes-no rise; the focus is \"love.\"",
+          "keyDifference": "Carefully, \"can you\" and \"some\" keep full vowels; fluently they shrink to [kən jə] and [səm], so only \"SHOW\" and \"LOVE\" stand out."
         },
-        "naturalSpeechIpa": "/kən ju ʃoʊ ɪt sʌm lʌv/",
         "grammar": {
-          "structure": "Interrogative clause: modal 'can' + subject 'you' + verb phrase 'show it some love', a request in question form.",
+          "structure": "Yes-no question with modal \"can\" as a request; verb \"show\" + indirect object \"it\" + direct object \"some love.\"",
           "points": [
             {
-              "label": "Indirect request form",
-              "excerpt": "Can you show it some love?",
-              "explanation": "Formally a question about ability, functionally a request — the standard English politeness conversion. The idiom's vagueness is strategic: any engagement counts, so the friend cannot fail the request."
+              "label": "Modal \"can\" for a request",
+              "excerpt": "Can you",
+              "explanation": "Literally asks about ability, but functions as a casual request between friends; \"Would you mind…\" would sound overly formal here."
             },
             {
-              "label": "Ditransitive idiom",
+              "label": "Double-object verb",
               "excerpt": "show it some love",
-              "explanation": "The construction mirrors 'show me the money': recipient 'it' (the reel) plus the substance 'some love'. 'Some' keeps the amount open — a like would technically satisfy it, though a comment is what's wanted."
+              "explanation": "\"show\" takes two objects: the receiver (\"it,\" the reel) before the thing given (\"some love\"); \"show some love to it\" is possible but clumsy."
             }
           ]
         },
-        "imagePrompt": "A young woman entrepreneur holding her phone toward her friend with a hopeful, asking smile in a boutique, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of two young women on a couch in a cozy apartment; one holds out her phone with a pleading smile, the other leans in to look, warm evening lamp light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kən jə ˈʃoʊ ɪt səm ˈlʌv/"
       }
     },
     {
       "id": "03",
       "text": "Of course.",
       "speaker": "朋友",
-      "ipa": "/əv kɔrs/",
+      "ipa": "/əv ˈkɔrs/",
       "image": "rednote/live-lep031/03.webp",
       "sourcePanels": [
         4
       ],
       "focus": "Of course",
       "analysis": {
-        "translation": "当然可以。",
+        "translation": "当然啦。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the warm default acceptance. 'Of course' does more than agree: it says the favor was never in doubt, which is the most generous form a 'yes' can take between friends.",
+          "status": "shared",
+          "explanation": "Yes — the standard warm agreement to a friend's request, natural in every variety of English.",
           "evidence": [
-            "Standalone 'Of course' is the standard unhesitating acceptance.",
-            "It conventionally implies the request was small and the friendship large."
+            "\"Of course\" answers a request with a willing yes and implies the request was no trouble.",
+            "In reply to a request it is friendly; in reply to a question of fact (\"Is it heavy?\" \"Of course.\") it can sound condescending, which is not the case here."
           ]
         },
         "terms": [
           {
             "term": "of course",
-            "chinese": "当然（乐意之至）",
-            "ipa": "/əv kɔrs/",
-            "originalMeaning": "Certainly, naturally; as an acceptance it removes any sense that the favor is a burden.",
+            "chinese": "当然",
+            "ipa": "/əv ˈkɔrs/",
+            "originalMeaning": "Certainly; used to agree readily to a request or to say something is obvious. Here it is a glad yes to helping.",
             "synonyms": [
-              "certainly",
+              "sure",
               "absolutely",
-              "for sure"
+              "definitely"
             ],
             "antonyms": [
               "no way",
-              "I'd rather not"
+              "not a chance"
             ],
             "examples": [
-              "Can you comment on my reel? — Of course.",
-              "Of course I'll share it."
+              "\"Can I borrow your charger?\" \"Of course, it's in my bag.\"",
+              "Of course you can bring your dog to the barbecue."
             ],
-            "historicalEvolution": "From the idea of a thing following its natural 'course' — what happens of course happens as a matter of path, not effort."
+            "historicalEvolution": "From the phrase \"of course,\" \"in the ordinary course of things,\" used since the sixteenth century; the sense \"naturally, certainly\" became common in the eighteenth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/əv kɔrs/",
-          "fastIpa": "/əv kɔrs/",
-          "carefulSpeakerGuide": "of COURSE",
+          "slowIpa": "/ʌv ˈkɔrs/",
+          "fastIpa": "/əv ˈkɔrs/",
+          "carefulSpeakerGuide": "of COURSE.",
           "fastSpeechFeatures": [
-            "Two beats with the stress on 'course'; 'of' is a weak schwa syllable."
+            "\"of\" reduces to [əv], sometimes just [ə] before the [k]: [ə ˈkɔrs].",
+            "\"course\" keeps its full r-colored vowel [ɔr]."
           ],
-          "intonationAndChunking": "of COURSE ↘ — a warm, settled fall; willingness presented as obvious.",
-          "keyDifference": "Careful and fluent delivery are identical; the phrase is a fixed unit."
+          "intonationAndChunking": "of COURSE. ↘ — a single falling group; the focus is \"course.\"",
+          "keyDifference": "Carefully, \"of\" is a clear [ʌv]; in quick speech it is a short [ə] or [əv], so the phrase sounds like \"uh-COURSE.\""
         },
-        "naturalSpeechIpa": "/əv kɔrs/",
         "grammar": {
-          "structure": "A prepositional phrase functioning as a complete affirmative utterance; the accepted proposition is recovered from the request.",
+          "structure": "Fixed adverbial phrase used alone as a complete reply.",
           "points": [
             {
-              "label": "Acceptance by obviousness",
-              "excerpt": "Of course.",
-              "explanation": "The phrase does not merely say yes — it classifies the yes as the natural course of things, erasing the favor's cost. Between friends, that erasure is itself the gift: no debt is created."
+              "label": "Fixed expression as a reply",
+              "excerpt": "Of course",
+              "explanation": "Stands in for \"Of course I will\"; the rest is understood from the request, so repeating it would sound stiff."
             }
           ]
         },
-        "imagePrompt": "A young woman friend smiling readily and nodding at a boutique counter, happy to help, medium close shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 close medium shot of a young woman on a couch smiling and nodding at her friend, who holds a phone toward her; warm indoor evening light, relaxed body language. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əv ˈkɔrs/"
       }
     },
     {
       "id": "04",
       "text": "What would help most, a comment or a story share?",
       "speaker": "朋友",
-      "ipa": "/wʌt wʊd hɛlp moʊst ə ˈkɑmɛnt ɔr ə ˈstɔri ʃɛr/",
+      "ipa": "/ˈwʌʔ wəd ˈhɛlp ˈmoʊs | ə ˈkɑmɛnt ɚ ə ˈstɔri ˌʃɛr/",
       "image": "rednote/live-lep031/04.webp",
       "sourcePanels": [
         5,
@@ -251,400 +278,405 @@
       ],
       "focus": "a story share",
       "analysis": {
-        "translation": "什么帮助最大，是评论还是转发到快拍？",
+        "translation": "哪个帮助最大，留评论还是转到快拍？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a natural, well-organized offer of help: she asks the brand owner to rank the two engagement types instead of guessing. 'Story share' is the standard term for reposting content to one's ephemeral story.",
+          "status": "shared",
+          "explanation": "Yes — natural, current social-media talk; \"story share\" is creator jargon used wherever Instagram is.",
           "evidence": [
-            "Alternative questions listing the options are the standard way to clarify a favor.",
-            "'Story' for the 24-hour ephemeral format is universal platform vocabulary."
+            "\"What would help most\" is the normal way to ask which option is most useful; \"would\" keeps it hypothetical and helpful.",
+            "\"a story share\" is a natural noun compound for sharing a post to one's Instagram Story.",
+            "Tacking the options on after a comma (\"…, a comment or a story share?\") is ordinary spoken style."
           ]
         },
         "terms": [
           {
             "term": "story share",
-            "chinese": "转发到快拍（限时动态分享）",
-            "ipa": "/ˈstɔri ʃɛr/",
-            "originalMeaning": "Reposting someone's content to your own story, where followers see it for 24 hours; a share that lends the post your audience.",
+            "chinese": "转发到快拍",
+            "ipa": "/ˈstɔri ˌʃɛr/",
+            "originalMeaning": "The act of posting someone's post or reel to your own Story, the 24-hour feature on Instagram and similar apps. Here it is one of two ways the friend could help.",
             "synonyms": [
-              "sharing it to one's story",
-              "a repost to stories"
+              "story repost",
+              "share to stories"
             ],
             "antonyms": [
-              "a feed post",
-              "a screenshot (uncredited)"
+              "feed post"
             ],
             "examples": [
-              "What would help most, a comment or a story share?",
-              "A story share from a big account can double a reel's reach."
+              "A story share from a big account can double your followers overnight.",
+              "Thanks for the story share; I got a bunch of new messages."
             ],
-            "historicalEvolution": "'Story' for the ephemeral format was popularized by Snapchat (2013) and copied everywhere; 'share' keeps its old sense of dividing a good among others."
+            "historicalEvolution": "Snapchat introduced Stories in 2013 and Instagram copied the feature in 2016; \"story share\" grew out of creators' everyday shorthand for resharing a post there."
           },
           {
             "term": "help most",
-            "chinese": "帮助最大；最管用",
-            "ipa": "/hɛlp moʊst/",
-            "originalMeaning": "To be the most useful option; 'most' ranks the forms of help by effect, asking the owner to spend her friend's effort where it counts.",
+            "chinese": "最有帮助",
+            "ipa": "/ˈhɛlp ˈmoʊst/",
+            "originalMeaning": "To be the most useful of several options. Here the friend asks which action would do the most good for the video.",
             "synonyms": [
-              "do the most good",
-              "matter most"
+              "be most useful",
+              "make the biggest difference",
+              "do the most good"
             ],
             "antonyms": [
               "help least",
               "make no difference"
             ],
             "examples": [
-              "Tell me what would help most and I'll do that.",
-              "A comment helps most when the algorithm is watching engagement."
+              "What would help most right now, food or a ride home?",
+              "Sleep helps most when you're fighting a cold."
             ],
-            "historicalEvolution": "The superlative of utility: help treated as a measurable output, ranked like any other metric in the creator economy."
+            "historicalEvolution": "A regular combination of the verb \"help\" (Old English helpan) with the superlative adverb \"most\"; no special history."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wʌt wʊd hɛlp moʊst ə ˈkɑmɛnt ɔr ə ˈstɔri ʃɛr/",
-          "fastIpa": "/wʌt wʊd hɛlp moʊst ə ˈkɑmɛnt ɔr ə ˈstɔri ʃɛr/",
-          "carefulSpeakerGuide": "WHAT would HELP MOST, / a COM-ment / or a STO-ry SHARE?",
+          "slowIpa": "/ˈwʌt wʊd ˈhɛlp ˈmoʊst | ə ˈkɑmɛnt ɔr ə ˈstɔri ˌʃɛr/",
+          "fastIpa": "/ˈwʌʔ wəd ˈhɛlp ˈmoʊs | ə ˈkɑmɛnt ɚ ə ˈstɔri ˌʃɛr/",
+          "carefulSpeakerGuide": "what would HELP MOST / a COM-ment / or a STOR-y share?",
           "fastSpeechFeatures": [
-            "The two options take parallel stress, like items read off a menu.",
-            "'Or' stays full enough to separate the choices."
+            "\"What\" ends in a glottal stop before \"would\": [wʌʔ wəd].",
+            "\"would\" weakens to [wəd].",
+            "\"most\" drops its final t before the pause and the following vowel: [moʊs].",
+            "\"or\" reduces to [ɚ]."
           ],
-          "intonationAndChunking": "WHAT would help MOST ↗ / a comment or a story SHARE ↗ — the rise holds both options open; focus on 'most', the ranking requested.",
-          "keyDifference": "Careful delivery separates the options with clear pauses; fluent delivery lists them at natural speed, the parallelism keeping them distinct."
+          "intonationAndChunking": "What would help MOST ↘ / a COMMENT ↗ / or a STORY share? ↘ — an alternative question: rise on the first option, fall on the last; the focus is the choice between \"comment\" and \"story.\"",
+          "keyDifference": "Carefully, each word is separate and \"or\" is [ɔr]; fluently, \"what would\" runs together as [wʌʔ wəd] and \"or a\" becomes [ɚ ə], with the list's rise-then-fall carrying the choice."
         },
-        "naturalSpeechIpa": "/wʌt wʊd hɛlp moʊst ə ˈkɑmɛnt ɔr ə ˈstɔri ʃɛr/",
         "grammar": {
-          "structure": "Interrogative clause: 'what' as subject + 'would help most' + two apposed alternative noun phrases 'a comment' / 'a story share'.",
+          "structure": "Wh-question (\"What would help most\") + comma + the two options added as an appositive list (\"a comment or a story share\").",
           "points": [
             {
-              "label": "Apposed alternatives",
-              "excerpt": "a comment or a story share",
-              "explanation": "The options are not objects of a verb but appositions to 'what' — the question word is cashed out into its two candidate values. This menu grammar lets the owner answer with a single word, which she does."
+              "label": "Modal \"would\" (hypothetical)",
+              "excerpt": "What would help most",
+              "explanation": "\"would\" frames the options as possibilities not yet chosen; \"What helps most\" would sound like a general rule rather than an offer for this case."
             },
             {
-              "label": "Tentative 'would' of utility",
-              "excerpt": "would help most",
-              "explanation": "'Would' keeps the ranking hypothetical and consequence-free: which, if done, would help most. The softener suits asking a favor's owner to direct the favor."
+              "label": "Alternative question tacked on",
+              "excerpt": "a comment or a story share",
+              "explanation": "The options follow the main question as a loose list, a normal spoken pattern; the formal version is \"Which would help more, a comment or a story share?\""
             }
           ]
         },
-        "imagePrompt": "A young woman friend at a boutique counter asking which kind of help is wanted, counting options on her fingers, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a young woman on a couch holding her own phone, thumb hovering over the screen, looking up at her friend with a questioning expression; the friend sits beside her in soft focus; warm evening lamp light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwʌʔ wəd ˈhɛlp ˈmoʊs | ə ˈkɑmɛnt ɚ ə ˈstɔri ˌʃɛr/"
       }
     },
     {
       "id": "05",
       "text": "A comment first.",
       "speaker": "品牌主",
-      "ipa": "/ə ˈkɑmɛnt fɝst/",
+      "ipa": "/ə ˈkɑmən ˈfɝst/",
       "image": "rednote/live-lep031/05.webp",
       "sourcePanels": [
         7
       ],
       "focus": "A comment first",
       "analysis": {
-        "translation": "先来一条评论。",
+        "translation": "先留个评论吧。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the natural menu answer: she picks the first option and sequences it with 'first', implying the share can follow. Fragment answers to alternative questions are standard spoken form.",
+          "status": "shared",
+          "explanation": "Yes — a natural clipped answer that picks one option and orders it; normal everywhere.",
           "evidence": [
-            "Picking an option by naming it alone is the default answer to an alternative question.",
-            "'First' converts a choice into a sequence — the rest may come later."
+            "A bare noun phrase plus \"first\" is the usual way to answer a choice question and set the order (\"Coffee first, then we'll talk\").",
+            "The full form, \"Leave a comment first,\" would be correct but less conversational."
           ]
         },
         "terms": [
           {
-            "term": "comment",
-            "chinese": "评论；留言",
-            "ipa": "/ˈkɑmɛnt/",
-            "originalMeaning": "A written response under a post; for the algorithm and for social proof, the most valuable everyday engagement a friend can give.",
+            "term": "(something) first",
+            "chinese": "先……",
+            "ipa": "/fɝst/",
+            "originalMeaning": "Before anything else; used after a noun to say which thing should happen or come before the rest. Here it picks the comment and implies the story share can come later.",
             "synonyms": [
-              "a reply (under the post)"
+              "to start with",
+              "before anything else",
+              "first off"
             ],
             "antonyms": [
-              "a like (lighter)",
-              "a view (passive)"
+              "last",
+              "later",
+              "afterward"
             ],
             "examples": [
-              "A comment first — something honest about the necklace.",
-              "Her comment was the first one under the reel."
+              "Safety first: put your helmet on before you get on the bike.",
+              "Homework first, then you can play video games."
             ],
-            "historicalEvolution": "From Latin commentum, 'an invention, a note'; the word traveled from marginal notes on manuscripts to the notes under posts."
+            "historicalEvolution": "\"First\" comes from Old English fyrst, the superlative of a root meaning \"forward\"; its adverb use, \"before anything else,\" is old, and the clipped \"X first\" pattern is a long-standing spoken formula."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ə ˈkɑmɛnt fɝst/",
-          "fastIpa": "/ə ˈkɑmɛnt fɝst/",
-          "carefulSpeakerGuide": "a COM-ment FIRST",
+          "slowIpa": "/ə ˈkɑmɛnt ˈfɝst/",
+          "fastIpa": "/ə ˈkɑmən ˈfɝst/",
+          "carefulSpeakerGuide": "a COM-ment FIRST.",
           "fastSpeechFeatures": [
-            "Three beats; 'first' lands with final stress as the sequencing decision."
+            "The t of \"comment\" is usually dropped or glottalized before \"first\": [ˈkɑmən ˈfɝst].",
+            "\"first\" keeps its r-colored vowel [ɝ]."
           ],
-          "intonationAndChunking": "a comment FIRST ↘ — focus on 'first': chosen, and chosen as step one.",
-          "keyDifference": "Careful and fluent delivery match; the fragment is already minimal."
+          "intonationAndChunking": "a COMMENT first. ↘ — one falling group; the focus is \"comment,\" the option chosen.",
+          "keyDifference": "Carefully, \"comment\" ends in a clear [t]; fluently that t disappears into \"first,\" giving \"a COM-men FIRST.\""
         },
-        "naturalSpeechIpa": "/ə ˈkɑmɛnt fɝst/",
         "grammar": {
-          "structure": "Elliptical answer: noun phrase 'A comment' + sequencing adverb 'first', the clause ('do a comment first') understood.",
+          "structure": "Verbless fragment: noun phrase \"A comment\" + adverb \"first,\" standing for \"Leave a comment first.\"",
           "points": [
             {
-              "label": "Sequence marker in an answer",
-              "excerpt": "A comment first.",
-              "explanation": "'First' does double duty: it picks the comment and postpones the share without rejecting it. One adverb turns a menu choice into a plan — the economy of spoken coordination between people who share the context."
+              "label": "Ellipsis (fragment answer)",
+              "excerpt": "A comment first",
+              "explanation": "The verb and subject are recoverable from the friend's question, so only the choice and its order are said; this is the natural spoken reply."
             }
           ]
         },
-        "imagePrompt": "A young woman entrepreneur at a boutique counter answering promptly, holding up one finger for 'first', medium close shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young brand owner on a couch raising one finger as she answers her friend, who is holding a phone ready to type; warm evening indoor light, a small jewelry box on the coffee table. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ə ˈkɑmən ˈfɝst/"
       }
     },
     {
       "id": "06",
       "text": "Something honest about the necklace would be perfect.",
       "speaker": "品牌主",
-      "ipa": "/ˈsʌmθɪŋ ˈɑnɪst əˈbaʊt ðə ˈnɛkləs wʊd bi ˈpɝfɪkt/",
+      "ipa": "/ˈsʌmθɪŋ ˈɑnəs‿təˌbaʊʔ ðə ˈnɛkləs wəd bi ˈpɝfɪkt/",
       "image": "rednote/live-lep031/06.webp",
       "sourcePanels": [
         8
       ],
       "focus": "Something honest about the necklace",
       "analysis": {
-        "translation": "写一句关于这条项链的真心话就再好不过了。",
+        "translation": "写点关于这条项链的真实感受就太好了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural direction-giving for the favor: she specifies the comment's content (honest, about the necklace) and grades it with 'would be perfect' — the tentative 'would' softens the instruction into a wish, keeping the favor's tone friendly.",
+          "status": "shared",
+          "explanation": "Yes — natural, polite phrasing for a request; the construction is common to all varieties.",
           "evidence": [
-            "'Something + adjective' is the standard way to specify a desired item vaguely ('something honest', 'something short').",
-            "'Would be perfect' is the everyday formula for an ideal outcome."
+            "\"Something honest\" is the normal pattern of indefinite pronoun plus adjective (\"something nice,\" \"something simple\").",
+            "\"would be perfect\" softens the request into a suggestion; \"is perfect\" would sound like it was already done."
           ]
         },
         "terms": [
           {
             "term": "something honest",
-            "chinese": "一句真心话；真实的评价",
-            "ipa": "/ˈsʌmθɪŋ ˈɑnɪst/",
-            "originalMeaning": "A comment that sounds like a genuine opinion rather than an advertisement; authenticity is the requested quality.",
+            "chinese": "真实的话；真心话",
+            "ipa": "/ˈsʌmθɪŋ ˈɑnəst/",
+            "originalMeaning": "A sincere, genuine remark rather than a forced or exaggerated one. Here she wants a real reaction to the necklace, not hype.",
             "synonyms": [
+              "something genuine",
               "something real",
-              "a genuine take"
+              "something sincere"
             ],
             "antonyms": [
-              "something salesy",
-              "an obvious ad"
+              "something fake",
+              "something scripted"
             ],
             "examples": [
-              "Something honest about the necklace would be perfect.",
-              "Just write something honest — what you actually thought."
+              "Just write something honest; people can tell when a review is fake.",
+              "Tell me something honest: did you actually like the movie?"
             ],
-            "historicalEvolution": "'Honest' is from Latin honestus, 'honorable'; in marketing's borrowed vocabulary it means unscripted, the quality money cannot visibly buy."
+            "historicalEvolution": "\"Honest\" came from Old French honeste, from Latin honestus, \"honorable\"; the sense \"truthful, sincere\" was established by the fourteenth century."
           },
           {
             "term": "would be perfect",
-            "chinese": "就再好不过了；那就完美了",
+            "chinese": "那就太好了",
             "ipa": "/wʊd bi ˈpɝfɪkt/",
-            "originalMeaning": "The ideal outcome, stated tentatively; 'would' keeps the perfection in the realm of the wish, not the demand.",
+            "originalMeaning": "Would suit the need exactly; a polite way to say what you would like. Here it frames her wish as a gentle suggestion.",
             "synonyms": [
+              "would be great",
               "would be ideal",
-              "would be great"
+              "would be just right"
             ],
             "antonyms": [
-              "would be a problem",
-              "won't do"
+              "wouldn't work"
             ],
             "examples": [
-              "Something honest about the necklace would be perfect.",
-              "A photo in daylight would be perfect for the listing."
+              "A table by the window would be perfect, thanks.",
+              "If you could send it by Friday, that would be perfect."
             ],
-            "historicalEvolution": "'Perfect' is Latin perfectus, 'completed, made thorough'; the phrase grades a proposed thing as completing the need exactly."
+            "historicalEvolution": "\"Perfect\" came through Old French from Latin perfectus, \"completed\"; the softening use of \"would be\" for requests is a long-standing English politeness pattern."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈsʌmθɪŋ ˈɑnɪst əˈbaʊt ðə ˈnɛkləs wʊd bi ˈpɝfɪkt/",
-          "fastIpa": "/ˈsʌmθɪŋ ˈɑnɪst əˈbaʊt ðə ˈnɛkləs wʊd bi ˈpɝfɪkt/",
-          "carefulSpeakerGuide": "SOME-thing HON-est / a-bout the NECK-lace / would be PER-fect",
+          "slowIpa": "/ˈsʌmθɪŋ ˈɑnəst əˈbaʊt ðə ˈnɛkləs | wʊd bi ˈpɝfɪkt/",
+          "fastIpa": "/ˈsʌmθɪŋ ˈɑnəs‿təˌbaʊʔ ðə ˈnɛkləs wəd bi ˈpɝfɪkt/",
+          "carefulSpeakerGuide": "SOME-thing HON-est a-bout the NECK-lace / would be PER-fect.",
           "fastSpeechFeatures": [
-            "'About' starts with a weak schwa; 'necklace' is two syllables with first-syllable stress.",
-            "The wish lands softly on 'perfect'."
+            "\"honest about\" links the final t to the next vowel: [ˈɑnəs‿təˈbaʊt].",
+            "\"about the\" glottalizes the t before [ð]: [əˈbaʊʔ ðə].",
+            "\"would\" weakens to [wəd]."
           ],
-          "intonationAndChunking": "SOME-thing honest about the NECK-lace / would be PER-fect ↘ — focus on 'honest' and 'perfect', the quality and the grade.",
-          "keyDifference": "Careful delivery separates 'something / honest'; fluent delivery links the specification into one flowing wish."
+          "intonationAndChunking": "Something HONEST about the NECKLACE ↗ / would be PERFECT. ↘ — two groups; the long subject rises, then the verdict falls on \"perfect.\"",
+          "keyDifference": "Carefully, \"honest about\" has a pause between words; fluently the t slides into \"about\" and \"would\" shrinks to [wəd], so the subject flows as one unit before \"PER-fect.\""
         },
-        "naturalSpeechIpa": "/ˈsʌmθɪŋ ˈɑnɪst əˈbaʊt ðə ˈnɛkləs wʊd bi ˈpɝfɪkt/",
         "grammar": {
-          "structure": "Declarative clause: subject 'Something honest about the necklace' + tentative 'would be' + adjective complement 'perfect'.",
+          "structure": "Subject (\"Something honest about the necklace\") + modal verb phrase \"would be\" + adjective complement \"perfect.\"",
           "points": [
             {
-              "label": "Postmodified 'something'",
-              "excerpt": "Something honest about the necklace",
-              "explanation": "Indefinite pronouns take their adjectives after them ('something honest', never 'honest something'), and the prepositional phrase then narrows the topic. The structure lets her specify quality and subject while leaving the exact words to the friend — direction without scripting."
+              "label": "Indefinite pronoun + postpositive adjective",
+              "excerpt": "Something honest",
+              "explanation": "With \"something,\" \"anything\" and similar pronouns the adjective comes after; \"honest something\" is impossible."
             },
             {
-              "label": "Tentative grading",
+              "label": "Modal \"would\" for a polite wish",
               "excerpt": "would be perfect",
-              "explanation": "Grading a not-yet-written comment in the conditional keeps the request a favor: she describes the ideal rather than issuing copy instructions. The 'would' is the social softener that separates coaching from commanding."
+              "explanation": "\"would\" makes the request hypothetical and therefore softer; \"will be perfect\" would sound presumptuous."
             }
           ]
         },
-        "imagePrompt": "A young woman entrepreneur describing the necklace on display while her friend listens, in a boutique, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 close-up of a delicate gold pendant necklace on a young woman's collarbone as her friend beside her looks at it while typing on a phone; warm evening lamp light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsʌmθɪŋ ˈɑnəs‿təˌbaʊʔ ðə ˈnɛkləs wəd bi ˈpɝfɪkt/"
       }
     },
     {
       "id": "07",
       "text": "I can do that.",
       "speaker": "朋友",
-      "ipa": "/aɪ kæn du ðæt/",
+      "ipa": "/aɪ kən ˈdu ðæt/",
       "image": "rednote/live-lep031/07.webp",
       "sourcePanels": [
         9
       ],
       "focus": "can do that",
       "analysis": {
-        "translation": "这个我能做到。",
+        "translation": "没问题，这个我能行。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the standard acceptance of a specified task. 'I can do that' confirms both ability and willingness in four words; it is the natural reply once the favor has been given its exact shape.",
+          "status": "shared",
+          "explanation": "Yes — the everyday way to agree to a task; natural everywhere.",
           "evidence": [
-            "'I can do that' is the default task-acceptance formula in American speech.",
-            "The demonstrative 'that' gathers the whole specification into the accepted task."
+            "\"I can do that\" accepts a specific request with easy confidence.",
+            "Stressing \"do\" or \"that\" adds reassurance; the plain version is already friendly."
           ]
         },
         "terms": [
           {
-            "term": "can do that",
-            "chinese": "能做到；没问题（接受任务）",
-            "ipa": "/kæn du ðæt/",
-            "originalMeaning": "To be able and willing to perform the thing just described; acceptance phrased as capability.",
+            "term": "I can do that",
+            "chinese": "这个我可以；没问题",
+            "ipa": "/aɪ kən ˈdu ˌðæt/",
+            "originalMeaning": "A set reply accepting a request or task and implying it is easy to manage. Here the friend agrees to write an honest comment.",
             "synonyms": [
-              "can manage that",
-              "can handle that"
+              "no problem",
+              "sure thing",
+              "consider it done"
             ],
             "antonyms": [
-              "can't do that",
-              "that's too much"
+              "I can't do that",
+              "no can do"
             ],
             "examples": [
-              "Something honest about the necklace? I can do that.",
-              "You need it by Friday? I can do that."
+              "\"Could you pick up the kids at three?\" \"Yeah, I can do that.\"",
+              "\"Can you keep it under five minutes?\" \"I can do that.\""
             ],
-            "historicalEvolution": "The formula rides the old equation of ability and willingness in 'can': in offers of help, the two are rarely separated."
+            "historicalEvolution": "A regular sentence of modal \"can\" + \"do\" + \"that\" that has become a stock conversational reply; no special history."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ kæn du ðæt/",
-          "fastIpa": "/aɪ kæn du ðæt/",
-          "carefulSpeakerGuide": "I CAN do THAT",
+          "slowIpa": "/aɪ ˈkæn ˈdu ˈðæt/",
+          "fastIpa": "/aɪ kən ˈdu ðæt/",
+          "carefulSpeakerGuide": "i can DO that.",
           "fastSpeechFeatures": [
-            "'Can' keeps its full vowel because the acceptance is the stress; 'that' lands final."
+            "\"can\" is unstressed [kən], never the full [kæn] here.",
+            "\"that\" ends in an unreleased or glottalized t: [ðæʔ]."
           ],
-          "intonationAndChunking": "I can do THAT ↘ — a confident fall; focus on 'that', the task now hers.",
-          "keyDifference": "Careful and fluent delivery are the same; weakening 'can' here would weaken the promise."
+          "intonationAndChunking": "I can DO that. ↘ — one falling group; the focus is \"do.\"",
+          "keyDifference": "Carefully, \"can\" may sound like [kæn], which listeners hear as emphasis; fluently it is [kən], so the stress sits on \"DO.\""
         },
-        "naturalSpeechIpa": "/aɪ kæn du ðæt/",
         "grammar": {
-          "structure": "Complete declarative clause: subject 'I' + modal 'can' + verb phrase 'do that'.",
+          "structure": "Simple clause: subject \"I\" + modal \"can\" + verb \"do\" + object \"that.\"",
           "points": [
             {
-              "label": "Demonstrative task object",
-              "excerpt": "do that",
-              "explanation": "'That' refers to the entire preceding specification — write something honest about the necklace. The pronoun-sized object is why the acceptance can be instant: no part of the task needs restating to be owned."
+              "label": "Modal \"can\" for willingness",
+              "excerpt": "can do",
+              "explanation": "Here \"can\" signals both ability and willingness; \"I will do that\" sounds more like a firm promise, while \"can\" sounds easygoing."
+            },
+            {
+              "label": "Demonstrative \"that\" referring back",
+              "excerpt": "that",
+              "explanation": "\"that\" points to the request just made (an honest comment), the normal choice for something the other person said."
             }
           ]
         },
-        "imagePrompt": "A young woman friend nodding confidently at a boutique counter, phone in hand, ready to write the comment, medium close shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman on a couch giving a confident nod and small thumbs-up while opening an app on her phone; her friend smiles in soft focus beside her; warm evening indoor light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ kən ˈdu ðæt/"
       }
     },
     {
       "id": "08",
       "text": "Should I mention I wore it tonight?",
       "speaker": "朋友",
-      "ipa": "/ʃʊd aɪ ˈmɛnʃən aɪ wɔr ɪt təˈnaɪt/",
+      "ipa": "/ʃəd aɪ ˈmɛnʃn̩ aɪ ˈwɔr ɪʔ təˈnaɪt/",
       "image": "rednote/live-lep031/08.webp",
       "sourcePanels": [
         10
       ],
       "focus": "I wore it tonight",
       "analysis": {
-        "translation": "我要不要提一句我今晚戴了它？",
+        "translation": "要不要我提一下我今晚就戴着它？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a natural content check. 'Should I mention…' asks for editorial guidance, and the proposed detail — that she wore the necklace tonight — is exactly the kind of first-hand fact that makes a comment sound real rather than promotional.",
+          "status": "shared",
+          "explanation": "Yes — natural, idiomatic wording for asking advice; nothing regional.",
           "evidence": [
-            "'Should I mention…?' is the standard way to clear a detail before publishing.",
-            "First-person experience ('I wore it') is recognized social proof in reviews and comments."
+            "\"Should I…?\" is the standard way to ask what someone thinks you ought to do.",
+            "\"mention I wore it\" drops the optional \"that,\" which is normal in speech.",
+            "Past tense \"wore\" with \"tonight\" is correct for earlier this evening; \"I'm wearing it tonight\" would mean it is still on or planned."
           ]
         },
         "terms": [
           {
-            "term": "mention",
-            "chinese": "提一句；提及",
+            "term": "mention (that)",
+            "chinese": "提到；顺便说",
             "ipa": "/ˈmɛnʃən/",
-            "originalMeaning": "To refer to something briefly in speech or writing; a mention is lighter than a discussion — one line inside the comment.",
+            "originalMeaning": "To say something briefly or in passing rather than discussing it at length. Here the friend asks whether to include a personal detail in her comment.",
             "synonyms": [
-              "note",
               "bring up",
-              "say"
+              "note",
+              "point out"
             ],
             "antonyms": [
-              "go on about",
-              "hide",
-              "leave out"
+              "leave out",
+              "omit",
+              "skip"
             ],
             "examples": [
-              "Should I mention I wore it tonight?",
-              "She mentioned the necklace in her review."
+              "Did she mention that the meeting moved to Thursday?",
+              "Don't mention the party to Josh; it's a surprise."
             ],
-            "historicalEvolution": "From Latin mentio, 'a calling to mind'; to mention is to bring a thing briefly into the reader's mind."
-          },
-          {
-            "term": "wear it",
-            "chinese": "戴着它；穿戴它",
-            "ipa": "/wɛr ɪt/",
-            "originalMeaning": "For jewelry, to have it on one's body; her wearing the necklace tonight is the first-hand experience she can honestly report.",
-            "synonyms": [
-              "have it on",
-              "sport it"
-            ],
-            "antonyms": [
-              "leave it in the box",
-              "only see it online"
-            ],
-            "examples": [
-              "I wore it tonight and got two compliments.",
-              "She wore the necklace with a black dress."
-            ],
-            "historicalEvolution": "'Wear' is Old English werian; jewelry, clothes, and even expressions ('wear a smile') all fall under it."
+            "historicalEvolution": "From Latin mentio, \"a calling to mind,\" via Old French; the verb \"mention\" is recorded in English from the sixteenth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ʃʊd aɪ ˈmɛnʃən aɪ wɔr ɪt təˈnaɪt/",
-          "fastIpa": "/ʃʊd aɪ ˈmɛnʃən aɪ wɔr ɪt təˈnaɪt/",
-          "carefulSpeakerGuide": "should I MEN-tion / I WORE it / to-NIGHT?",
+          "slowIpa": "/ʃʊd aɪ ˈmɛnʃən aɪ ˈwɔr ɪt təˈnaɪt/",
+          "fastIpa": "/ʃəd aɪ ˈmɛnʃn̩ aɪ ˈwɔr ɪʔ təˈnaɪt/",
+          "carefulSpeakerGuide": "should i MEN-tion i WORE it to-NIGHT?",
           "fastSpeechFeatures": [
-            "'Wore it' links as /wɔrɪt/; 'tonight' is /təˈnaɪt/ with a weak first syllable."
+            "\"Should I\" weakens to [ʃəd aɪ], often [ʃəˈdaɪ].",
+            "\"mention\" ends in a syllabic n: [ˈmɛnʃn̩].",
+            "\"wore it\" links through the r: [ˈwɔr‿ɪt], and \"it\" ends in a glottal stop before \"tonight.\""
           ],
-          "intonationAndChunking": "should I MEN-tion / I wore it to-NIGHT ↗ — a checking rise; focus on 'wore it tonight', the fact being cleared.",
-          "keyDifference": "Careful delivery separates 'mention / I wore'; fluent delivery links the reported clause into the question, as natural drafting-aloud does."
+          "intonationAndChunking": "Should I MENTION ↗ / I WORE it toNIGHT? ↗ — a yes-no question rising at the end; the focus is \"wore it tonight.\"",
+          "keyDifference": "Carefully, \"should\" and \"it\" are full; fluently \"should I\" blurs to [ʃəˈdaɪ] and \"wore it\" links as [wɔrɪʔ], so the question rides on \"MEN-\" and \"-NIGHT.\""
         },
-        "naturalSpeechIpa": "/ʃʊd aɪ ˈmɛnʃən aɪ wɔr ɪt təˈnaɪt/",
         "grammar": {
-          "structure": "Interrogative clause: modal 'should' + subject 'I' + verb 'mention' + complement clause 'I wore it tonight' with 'that' omitted.",
+          "structure": "Yes-no question with \"should\" + verb \"mention\" + object clause \"I wore it tonight\" with \"that\" omitted.",
           "points": [
             {
-              "label": "'Should' of editorial advice",
+              "label": "\"Should I\" for asking advice",
               "excerpt": "Should I mention",
-              "explanation": "The modal asks not about duty but about judgment — would including this help or hurt? In content questions, 'should' is the standard request for a second opinion before publishing."
+              "explanation": "\"Should I\" asks the listener's opinion on the best action; \"Do I mention\" would sound like checking a rule."
             },
             {
-              "label": "Experience clause as content",
+              "label": "That-clause with \"that\" omitted",
               "excerpt": "I wore it tonight",
-              "explanation": "The embedded clause is the proposed copy itself, quoted in draft. Its past tense and time word make it a verifiable personal fact — the precise ingredient the owner ordered with 'something honest'."
+              "explanation": "After common reporting verbs like \"mention,\" \"say\" and \"think,\" spoken English usually drops \"that.\""
+            },
+            {
+              "label": "Past simple with \"tonight\"",
+              "excerpt": "wore it tonight",
+              "explanation": "\"tonight\" can cover earlier this evening, so the past tense marks a finished event; the present perfect \"I've worn it tonight\" is possible but less natural here."
             }
           ]
         },
-        "imagePrompt": "A young woman friend at a boutique in evening light, touching the necklace she is wearing while asking a question, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a young woman on a couch touching a gold necklace at her neck while glancing at her friend with a questioning look, her phone in the other hand; warm evening lamp light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʃəd aɪ ˈmɛnʃn̩ aɪ ˈwɔr ɪʔ təˈnaɪt/"
       }
     },
     {
       "id": "09",
       "text": "Yes, please.",
       "speaker": "品牌主",
-      "ipa": "/jɛs pliz/",
+      "ipa": "/ˈjɛs ˈpliz/",
       "image": "rednote/live-lep031/09.webp",
       "sourcePanels": [
         11
@@ -653,325 +685,339 @@
       "analysis": {
         "translation": "好啊，麻烦你了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the same two-word formula as the dinner episode's cake acceptance, here approving a proposed detail. Its reuse across contexts is the lesson: 'Yes, please' is the all-purpose polite green light.",
+          "status": "shared",
+          "explanation": "Yes — the standard polite, enthusiastic acceptance of an offer; natural everywhere.",
           "evidence": [
-            "'Yes, please' approves offers and proposals alike.",
-            "The formula's brevity keeps a working conversation moving."
+            "\"Yes, please\" accepts an offer or suggestion with warmth; \"please\" here signals eagerness, not begging.",
+            "It answers \"Should I…?\" naturally because that question works as an offer."
           ]
         },
         "terms": [
           {
             "term": "yes, please",
-            "chinese": "好啊；那就麻烦你（表示赞同与感谢）",
-            "ipa": "/jɛs pliz/",
-            "originalMeaning": "Approval plus courtesy; in workflow talk it functions as a green light for the proposed step.",
+            "chinese": "好啊，麻烦了",
+            "ipa": "/ˈjɛs ˈpliz/",
+            "originalMeaning": "A polite, glad acceptance of an offer or suggestion. Here the brand owner eagerly approves the idea.",
             "synonyms": [
               "please do",
-              "go ahead",
-              "that would be great"
+              "that would be great",
+              "definitely"
             ],
             "antonyms": [
-              "no, skip that",
+              "no, thanks",
               "better not"
             ],
             "examples": [
-              "Should I mention I wore it? — Yes, please.",
-              "Yes, please, add the photo too."
+              "\"Want some more pasta?\" \"Yes, please.\"",
+              "\"Should I save you a seat?\" \"Yes, please, I'm running late.\""
             ],
-            "historicalEvolution": "'Please' from 'if it please you' — in approvals it has become pure lubricant, gratitude folded into consent."
+            "historicalEvolution": "\"Please\" is shortened from \"if it please you\"; the pairing \"yes, please\" for accepting offers is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/jɛs pliz/",
-          "fastIpa": "/jɛs pliz/",
-          "carefulSpeakerGuide": "YES, PLEASE",
+          "slowIpa": "/ˈjɛs | ˈpliz/",
+          "fastIpa": "/ˈjɛs ˈpliz/",
+          "carefulSpeakerGuide": "YES, / PLEASE.",
           "fastSpeechFeatures": [
-            "Two light beats, identical to the dinner-table use."
+            "The [s] of \"yes\" runs straight into the [p] of \"please\" with no vowel between.",
+            "\"please\" ends in a voiced [z], not [s]."
           ],
-          "intonationAndChunking": "YES, please ↗ — a bright brief rise of approval.",
-          "keyDifference": "Careful and fluent delivery are identical; the formula is fixed."
+          "intonationAndChunking": "YES, ↗ / PLEASE. ↘ — a small rise on \"yes,\" then a warm fall on \"please\"; the focus is the eager agreement.",
+          "keyDifference": "Carefully, there is a short pause after \"yes\"; fluently the two words run together with a bright, rising-falling tune."
         },
-        "naturalSpeechIpa": "/jɛs pliz/",
         "grammar": {
-          "structure": "A complete responsive utterance: affirmation 'yes' + courtesy marker 'please', the approved action understood.",
+          "structure": "Interjection \"Yes\" + politeness marker \"please\"; a complete reply with no verb.",
           "points": [
             {
-              "label": "Formula across domains",
-              "excerpt": "Yes, please.",
-              "explanation": "The same words accept cake in one episode and copy edits in another; fixed politeness formulas are domain-free tools. Learners should note what does not change — the two words — and what does: the action they approve is always supplied by the previous line."
+              "label": "Fixed expression",
+              "excerpt": "Yes, please",
+              "explanation": "Works as a full answer to an offer; \"Yes, you should\" is possible but sounds more like instruction than gratitude."
             }
           ]
         },
-        "imagePrompt": "A young woman entrepreneur nodding approval at her friend in a boutique, medium close shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman on a couch smiling broadly and nodding with her hands pressed together in thanks toward her friend, who holds a phone; warm evening lamp light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈjɛs ˈpliz/"
       }
     },
     {
       "id": "10",
       "text": "That makes it feel real, not promotional.",
       "speaker": "品牌主",
-      "ipa": "/ðæt meɪks ɪt fil ril nɑt prəˈmoʊʃənəl/",
+      "ipa": "/ðæʔ ˈmeɪks ɪʔ fil ˈril nɑʔ prəˈmoʊʃnəl/",
       "image": "rednote/live-lep031/10.webp",
       "sourcePanels": [
         12
       ],
       "focus": "feel real, not promotional",
       "analysis": {
-        "translation": "那样就显得真实，不像广告。",
+        "translation": "那样会显得很真实，不像在打广告。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural marketing judgment. 'Makes it feel real' uses the causative 'make' with a perception verb: the detail changes how the comment reads. 'Not promotional' names the failure mode of brand comments — sounding like an ad — in the industry's own adjective.",
+          "status": "shared",
+          "explanation": "Yes — natural, current marketing-aware talk; common to all varieties.",
           "evidence": [
-            "'Feel real' is the standard authenticity judgment for content.",
-            "'Promotional' is the everyday word for content that reads as advertising."
+            "\"makes it feel real\" is the normal causative pattern for describing an effect on perception.",
+            "\"real\" means authentic, the usual sense in talk about content and reviews.",
+            "\"promotional\" is the standard word for content that reads like an ad; \"not salesy\" would be a more casual American alternative."
           ]
         },
         "terms": [
           {
+            "term": "make (something) feel real",
+            "chinese": "让……显得真实",
+            "ipa": "/meɪk ɪt fil ˈril/",
+            "originalMeaning": "To cause something to come across as genuine and believable. Here a personal detail makes the comment seem authentic.",
+            "synonyms": [
+              "make it feel authentic",
+              "make it ring true",
+              "make it believable"
+            ],
+            "antonyms": [
+              "make it feel fake",
+              "make it feel staged"
+            ],
+            "examples": [
+              "The handheld camera makes the whole movie feel real.",
+              "Using customers' own words makes the ad feel real."
+            ],
+            "historicalEvolution": "\"Real\" comes from Late Latin realis, \"actual\"; its use for \"authentic, not fake\" about people and content is long-standing and especially frequent in social-media talk."
+          },
+          {
             "term": "promotional",
-            "chinese": "带推销味的；像广告的",
+            "chinese": "推销性质的；广告式的",
             "ipa": "/prəˈmoʊʃənəl/",
-            "originalMeaning": "Sounding like marketing copy rather than a person's opinion; the quality honest comments must avoid.",
+            "originalMeaning": "Made to advertise or sell something. Here it describes a comment that would read like an ad.",
             "synonyms": [
               "salesy",
-              "ad-like",
-              "sponsored-sounding"
+              "advertorial",
+              "commercial"
             ],
             "antonyms": [
               "genuine",
               "organic",
-              "real"
+              "authentic"
             ],
             "examples": [
-              "That makes it feel real, not promotional.",
-              "The review was so promotional that nobody trusted it."
+              "The influencer's post felt way too promotional.",
+              "They handed out promotional T-shirts at the game."
             ],
-            "historicalEvolution": "From 'promotion' (Latin promotio, 'a moving forward'); the adjective turned critical in the social era, when audiences learned to smell an ad."
-          },
-          {
-            "term": "feel real",
-            "chinese": "感觉真实；读起来像真话",
-            "ipa": "/fil ril/",
-            "originalMeaning": "To give the impression of authenticity to a reader; 'feel' judges the text's effect, not its factual content.",
-            "synonyms": [
-              "come across as genuine",
-              "sound real"
-            ],
-            "antonyms": [
-              "feel fake",
-              "sound scripted"
-            ],
-            "examples": [
-              "First-hand details make a comment feel real.",
-              "The photo felt real because it wasn't perfect."
-            ],
-            "historicalEvolution": "'Real' is from Latin res, 'thing'; a comment that 'feels real' feels like a thing, not a performance."
+            "historicalEvolution": "From \"promotion\" (Latin promovere, \"move forward\"); the marketing sense of \"promotion\" developed in the early twentieth century, and \"promotional\" followed."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðæt meɪks ɪt fil ril nɑt prəˈmoʊʃənəl/",
-          "fastIpa": "/ðæt meɪks ɪt fil ril nɑt prəˈmoʊʃənəl/",
-          "carefulSpeakerGuide": "that MAKES it / feel REAL, / not pro-MO-tion-al",
+          "slowIpa": "/ˈðæt meɪks ɪt fil ˈril | nɑt prəˈmoʊʃənəl/",
+          "fastIpa": "/ðæʔ ˈmeɪks ɪʔ fil ˈril nɑʔ prəˈmoʊʃnəl/",
+          "carefulSpeakerGuide": "that MAKES it feel REAL, / NOT pro-MO-tion-al.",
           "fastSpeechFeatures": [
-            "'Makes it feel' links into a smooth chain; the contrast lands on 'real' versus 'promotional'."
+            "\"That\" and \"it\" end in glottal stops before consonants: [ðæʔ], [ɪʔ].",
+            "\"makes it\" links: [meɪk‿sɪʔ].",
+            "\"promotional\" loses a syllable: [prəˈmoʊʃnəl].",
+            "\"not\" is glottalized before [p]: [nɑʔ]."
           ],
-          "intonationAndChunking": "that makes it feel REAL / not pro-MO-tional ↘ — focus on the contrast pair: the quality gained, the quality avoided.",
-          "keyDifference": "Careful delivery separates the two adjectives with a pause; fluent delivery links them as an either/or scale."
+          "intonationAndChunking": "That makes it feel REAL, ↘ / NOT proMOtional. ↘ — two groups; contrastive stress on \"real\" and \"not.\"",
+          "keyDifference": "Carefully, \"promotional\" has five clear syllables and each t is released; fluently it is four syllables and the t's become glottal stops, sharpening the real/not contrast."
         },
-        "naturalSpeechIpa": "/ðæt meɪks ɪt fil ril nɑt prəˈmoʊʃənəl/",
         "grammar": {
-          "structure": "Declarative clause: subject 'that' + causative 'makes' + object 'it' + bare infinitive 'feel' + complements 'real, not promotional'.",
+          "structure": "Main clause \"That makes it feel real\" + contrastive appended phrase \"not promotional.\"",
           "points": [
             {
-              "label": "Causative 'make' with perception verb",
+              "label": "Causative make + bare infinitive",
               "excerpt": "makes it feel real",
-              "explanation": "'Make' takes the bare infinitive 'feel': the detail causes the comment to produce a feeling in readers. Stacking causation on perception lets her talk about audience psychology in five words."
+              "explanation": "\"make\" takes an object and a verb with no \"to\": \"makes it feel,\" not \"makes it to feel.\""
             },
             {
-              "label": "Negative correction pair",
+              "label": "Contrastive \"not\" phrase",
               "excerpt": "real, not promotional",
-              "explanation": "The 'X, not Y' pattern defines by exclusion: the second term names the neighboring failure, sharpening the first. Marketing talk loves this pattern because categories (real vs. promotional) are its working tools."
+              "explanation": "\"X, not Y\" corrects or rules out an alternative in a compact way, shorter than \"real rather than promotional.\""
             }
           ]
         },
-        "imagePrompt": "A young woman entrepreneur explaining with approval why a personal detail works, in a boutique, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young woman's hand holding a phone while she wears a gold necklace, her friend leaning in approvingly; candid, unposed feel; warm evening lamp light in a lived-in apartment. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðæʔ ˈmeɪks ɪʔ fil ˈril nɑʔ prəˈmoʊʃnəl/"
       }
     },
     {
       "id": "11",
       "text": "Want me to share it to my story too?",
       "speaker": "朋友",
-      "ipa": "/wɑnt mi tə ʃɛr ɪt tə maɪ ˈstɔri tu/",
+      "ipa": "/ˈwɑn mi ɾə ˈʃɛr ɪʔ tə mə ˈstɔri ˈtu/",
       "image": "rednote/live-lep031/11.webp",
       "sourcePanels": [
         13
       ],
       "focus": "share it to my story",
       "analysis": {
-        "translation": "要我也把它转发到我的快拍吗？",
+        "translation": "要不要我也转到我的快拍上？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural spoken ellipsis: the auxiliary 'Do you' is dropped, leaving 'Want me to…?', one of the commonest offer shapes in casual American speech. 'Share it to my story' uses the platform's own verb pattern.",
+          "status": "shared",
+          "explanation": "Yes — natural casual speech; dropping \"Do you\" is normal in relaxed American and British conversation alike.",
           "evidence": [
-            "'Want me to…?' without 'Do you' is standard informal offer syntax.",
-            "'Too' at the end adds this favor to the comment already promised."
+            "\"Want me to…?\" is the standard casual offer, short for \"Do you want me to…?\"",
+            "\"share it to my story\" follows Instagram's own wording; \"put it on my story\" is an equally common variant.",
+            "\"too\" at the end adds this as a second form of help."
           ]
         },
         "terms": [
           {
-            "term": "share it to my story",
-            "chinese": "把它转发到我的快拍（限时动态）",
-            "ipa": "/ʃɛr ɪt tə maɪ ˈstɔri/",
-            "originalMeaning": "To repost the reel into one's own story feed, lending it to one's followers for 24 hours.",
+            "term": "want me to",
+            "chinese": "要不要我……",
+            "ipa": "/ˈwɑnt mi tə/",
+            "originalMeaning": "A casual offer to do something for someone, short for \"Do you want me to.\" Here the friend offers a second favor.",
             "synonyms": [
-              "post it to my story",
-              "repost it on my story"
+              "should I",
+              "shall I",
+              "do you want me to"
             ],
             "antonyms": [
-              "keep it to myself",
-              "only like it"
+              "want to do it yourself"
             ],
             "examples": [
-              "Want me to share it to my story too?",
-              "She shared the launch reel to her story that evening."
+              "Want me to grab you a coffee on my way back?",
+              "Want me to drive, or are you good?"
             ],
-            "historicalEvolution": "Platform interfaces fixed the pattern 'share to (a place)'; the preposition 'to' treats the story as a destination the content travels to."
+            "historicalEvolution": "The full \"Do you want me to\" is long established; dropping the auxiliary and subject is a regular feature of casual spoken English."
           },
           {
-            "term": "want me to",
-            "chinese": "要我（去做）……吗？",
-            "ipa": "/wɑnt mi tə/",
-            "originalMeaning": "An offer frame: 'Do you want me to…?' with the head dropped; it volunteers the speaker's action for approval.",
+            "term": "share (something) to your story",
+            "chinese": "转发到快拍",
+            "ipa": "/ʃɛr ɪt tə jɚ ˈstɔri/",
+            "originalMeaning": "To repost a post or reel in your own Story so your followers see it for 24 hours. Here the friend offers to spread the launch reel.",
             "synonyms": [
-              "shall I",
-              "should I (also)"
+              "repost to your story",
+              "put on your story",
+              "story it"
             ],
             "antonyms": [
-              "(a command) do it"
+              "keep private"
             ],
             "examples": [
-              "Want me to share it to my story too?",
-              "Want me to grab you a coffee?"
+              "I shared your fundraiser to my story, so hopefully a few people donate.",
+              "Can you share the event flyer to your story tonight?"
             ],
-            "historicalEvolution": "The ellipsis of 'do you' in offers is a hallmark of relaxed American speech — the willingness is so plain the question frame can shed its front half."
+            "historicalEvolution": "Instagram Stories launched in 2016; \"share to your story\" spread from the app's own button labels into everyday speech."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wɑnt mi tu ʃɛr ɪt tu maɪ ˈstɔri tu/",
-          "fastIpa": "/wɑnt mi tə ʃɛr ɪt tə maɪ ˈstɔri tu/",
-          "carefulSpeakerGuide": "WANT me to / SHARE it / to my STO-ry TOO?",
+          "slowIpa": "/ˈwɑnt mi tə ˈʃɛr ɪt tə maɪ ˈstɔri ˈtu/",
+          "fastIpa": "/ˈwɑn mi ɾə ˈʃɛr ɪʔ tə mə ˈstɔri ˈtu/",
+          "carefulSpeakerGuide": "WANT me to SHARE it to my STOR-y TOO?",
           "fastSpeechFeatures": [
-            "Both 'to's weaken to /tə/ in fluent speech; the final 'too' keeps its full form as the addition marker."
+            "\"Want me\" drops the t: [wɑn mi].",
+            "\"to\" after \"me\" is flapped and reduced: [ɾə].",
+            "\"share it\" links through the r: [ʃɛr‿ɪʔ].",
+            "\"my\" can weaken to [mə] in fast speech."
           ],
-          "intonationAndChunking": "want me to SHARE it to my story TOO ↗ — an offering rise; focus on 'share' and 'too', the new favor.",
-          "keyDifference": "Careful delivery restores 'do you want'; fluent delivery uses the shed form, which is what friends actually say."
+          "intonationAndChunking": "Want me to SHARE it to my STORY TOO? ↗ — one rising group; the focus is \"story too,\" the extra offer.",
+          "keyDifference": "Carefully, it starts \"WANT me TO\"; fluently it becomes \"WAN-mee-duh,\" with \"to\" and \"my\" shrunk so \"SHARE\" and \"STOR-y\" stand out."
         },
-        "naturalSpeechIpa": "/wɑnt mi tə ʃɛr ɪt tə maɪ ˈstɔri tu/",
         "grammar": {
-          "structure": "Elliptical interrogative: '(Do you) want me to share it to my story too?', with subject-auxiliary ellipsis at the head.",
+          "structure": "Yes-no question with auxiliary and subject omitted (\"[Do you] want me to share it…\"), verb \"want\" + object \"me\" + to-infinitive.",
           "points": [
             {
-              "label": "Head ellipsis in offers",
-              "excerpt": "Want me to share it",
-              "explanation": "Dropping 'Do you' leaves the verb 'want' exposed at the front; the construction survives because offers are so frequent that the frame is recognized from its tail. It is informal but fully standard in speech."
+              "label": "Ellipsis of the auxiliary and subject",
+              "excerpt": "Want me to",
+              "explanation": "Casual questions often drop \"Do you\"; the rising tone alone marks it as a question."
             },
             {
-              "label": "Additive final 'too'",
-              "excerpt": "my story too",
-              "explanation": "The closing 'too' files the share as an extra, beyond the comment — the same additive device as 'check with the others, too' in the queue episode. Position at the end keeps the addition light."
+              "label": "want + object + to-infinitive",
+              "excerpt": "Want me to share",
+              "explanation": "\"want\" takes the person who will act (\"me\") before the infinitive; \"want that I share\" is not English."
             }
           ]
         },
-        "imagePrompt": "A young woman friend holding up her phone, offering to share the reel to her story, in a boutique, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman on a couch holding her phone up toward her friend as if offering, eyebrows raised in a helpful question; the friend smiles hopefully; warm evening lamp light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwɑn mi ɾə ˈʃɛr ɪʔ tə mə ˈstɔri ˈtu/"
       }
     },
     {
       "id": "12",
       "text": "Only if it fits your vibe.",
       "speaker": "品牌主",
-      "ipa": "/ˈoʊnli ɪf ɪt fɪts jɚ vaɪb/",
+      "ipa": "/ˈoʊnli ɪf ɪʔ ˈfɪts jɚ ˈvaɪb/",
       "image": "rednote/live-lep031/12.webp",
       "sourcePanels": [
         14
       ],
       "focus": "fits your vibe",
       "analysis": {
-        "translation": "只有跟你的风格搭才发。",
+        "translation": "前提是跟你的风格搭啊。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a natural, considerate condition. 'Only if…' makes the permission conditional, and 'fits your vibe' respects the friend's own feed aesthetic — the owner refuses to let her launch colonize her friend's personal brand. The sentence is a fragment: the main clause ('share it') is understood.",
+          "status": "shared",
+          "explanation": "Yes — natural, current casual English; \"vibe\" in this sense is youthful slang used across varieties.",
           "evidence": [
-            "'Only if…' conditions are the standard way to grant pressure-free permission.",
-            "'Vibe' for a feed's aesthetic and mood is current everyday vocabulary."
+            "\"Only if…\" as a stand-alone reply sets a condition and politely leaves the choice to the friend.",
+            "\"fits your vibe\" means matches the style or mood of your account; \"fits your aesthetic\" is a close variant."
           ]
         },
         "terms": [
           {
-            "term": "fit one's vibe",
-            "chinese": "符合（某人的）风格气质；跟（某人的）调性搭",
-            "ipa": "/fɪt wʌnz vaɪb/",
-            "originalMeaning": "To match the mood and aesthetic a person maintains, especially on their social feeds; content that fits can be posted without feeling off-brand.",
+            "term": "fit (someone's) vibe",
+            "chinese": "符合某人的风格",
+            "ipa": "/ˈfɪt jɚ ˈvaɪb/",
+            "originalMeaning": "To match someone's personal style, mood or overall image. Here it means suit the look of the friend's social-media feed.",
             "synonyms": [
-              "match one's aesthetic",
-              "be on-brand for someone"
+              "match your style",
+              "fit your aesthetic",
+              "be your thing"
             ],
             "antonyms": [
-              "clash with one's feed",
-              "feel off"
+              "clash with your style",
+              "be off-brand"
             ],
             "examples": [
-              "Only if it fits your vibe.",
-              "The photo fits her vibe — soft light, no logos."
+              "That coffee shop totally fits your vibe; it's all plants and vinyl.",
+              "Wear whatever fits your vibe; it's a casual party."
             ],
-            "historicalEvolution": "'Vibe' is the 1960s shortening of 'vibration' (from music and counterculture) that became the 2010s' all-purpose word for felt atmosphere."
+            "historicalEvolution": "\"Vibe\" is a clipping of \"vibration,\" used for a person's or place's emotional atmosphere from the 1960s American counterculture; \"fit your vibe\" is recent social-media usage."
           },
           {
             "term": "only if",
-            "chinese": "只有……才……；除非……否则不要",
+            "chinese": "只有在……的情况下",
             "ipa": "/ˈoʊnli ɪf/",
-            "originalMeaning": "A strict condition: the permission exists inside the condition and nowhere else; stronger and more protective than a plain 'if'.",
+            "originalMeaning": "On the condition that and not otherwise. Here it makes the story share optional.",
             "synonyms": [
-              "if and only if",
-              "just make sure it…"
+              "as long as",
+              "provided that",
+              "just if"
             ],
             "antonyms": [
-              "whenever",
+              "regardless",
               "no matter what"
             ],
             "examples": [
-              "Share it only if it fits your vibe.",
-              "Come only if you really want to."
+              "Come along only if you're feeling up to it.",
+              "I'll take the job only if I can work from home."
             ],
-            "historicalEvolution": "'Only' focuses the condition as the single gate; in permissions it functions as a shield for the person being asked."
+            "historicalEvolution": "A regular combination of \"only\" and \"if,\" used in English for centuries to state a single necessary condition."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈoʊnli ɪf ɪt fɪts jɔr vaɪb/",
-          "fastIpa": "/ˈoʊnli ɪf ɪt fɪts jɚ vaɪb/",
-          "carefulSpeakerGuide": "ON-ly if / it FITS your VIBE",
+          "slowIpa": "/ˈoʊnli ɪf ɪt ˈfɪts jɔr ˈvaɪb/",
+          "fastIpa": "/ˈoʊnli ɪf ɪʔ ˈfɪts jɚ ˈvaɪb/",
+          "carefulSpeakerGuide": "ON-ly if it FITS your VIBE.",
           "fastSpeechFeatures": [
-            "'Your' weakens to /jɚ/ in fluent speech; 'fits your' links as /fɪtsjɚ/."
+            "\"if it\" links: [ɪf‿ɪʔ], with a glottal stop before \"fits.\"",
+            "\"your\" weakens to [jɚ]."
           ],
-          "intonationAndChunking": "ON-ly if it fits your VIBE ↘ — a gentle falling condition; focus on 'only' and 'vibe', the gate and its key.",
-          "keyDifference": "Careful delivery articulates 'fits your vibe' fully; fluent delivery links it, keeping the condition's kindness in the unhurried tone."
+          "intonationAndChunking": "ONLY if it fits your VIBE. ↘ — one group, stress on \"only\" and a fall on \"vibe\"; the focus is the condition.",
+          "keyDifference": "Carefully, \"your\" is [jɔr] and \"it\" has a released t; fluently \"if it\" runs together and \"your\" becomes [jɚ], so the line sounds light and easygoing."
         },
-        "naturalSpeechIpa": "/ˈoʊnli ɪf ɪt fɪts jɚ vaɪb/",
         "grammar": {
-          "structure": "Elliptical conditional: 'Only if it fits your vibe' standing alone, the main clause ('share it') recovered from the offer it answers.",
+          "structure": "Conditional clause used alone as a reply: \"Only if\" + subject \"it\" + verb \"fits\" + object \"your vibe\"; the main clause (\"Share it\") is understood.",
           "points": [
             {
-              "label": "Fragment condition as permission",
-              "excerpt": "Only if it fits your vibe.",
-              "explanation": "A subordinate clause alone performs the whole reply because the main clause is on the table. The fragment's incompleteness is its tact: she does not even repeat the request she is conditioning, so no pressure is re-applied."
+              "label": "Stand-alone conditional clause",
+              "excerpt": "Only if it fits your vibe",
+              "explanation": "The main clause is recoverable from the friend's offer, so only the condition is said; \"only\" makes it the sole condition."
             },
             {
-              "label": "Third-person 'it' for the post",
-              "excerpt": "if it fits",
-              "explanation": "'It' is the reel; the condition tests the fit between the reel and the friend's feed — two objects, neither of them the friendship, which is thereby kept out of the transaction."
+              "label": "Present simple in a condition",
+              "excerpt": "fits",
+              "explanation": "Conditions about the present or future use the present simple, not \"will fit.\""
             }
           ]
         },
-        "imagePrompt": "A young woman entrepreneur waving a hand gently to signal 'no pressure' to her friend in a boutique, medium close shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 close-up of a smartphone screen tilted away from the camera, showing a softly blurred grid of pastel lifestyle photos, while a young woman beside it shrugs with an easygoing smile at her friend; warm evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈoʊnli ɪf ɪʔ ˈfɪts jɚ ˈvaɪb/"
       }
     },
     {
@@ -985,383 +1031,389 @@
       ],
       "focus": "No pressure",
       "analysis": {
-        "translation": "没压力的（不用勉强）。",
+        "translation": "别有压力啊。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the standard pressure-release formula. Said right after a conditional permission, 'No pressure' explicitly cancels any obligation the favor might have created; it is the social safety valve of requests between friends.",
+          "status": "shared",
+          "explanation": "Yes — the standard short way to tell someone they are free to say no; natural everywhere.",
           "evidence": [
-            "Standalone 'No pressure' is the set phrase for withdrawing obligation.",
-            "It is often paired with conditional permissions exactly as here."
+            "\"No pressure\" reassures the listener that the request is optional.",
+            "It can be used sarcastically after a big demand, but here it is sincere, following \"Only if it fits your vibe.\""
           ]
         },
         "terms": [
           {
             "term": "no pressure",
-            "chinese": "没压力；别有负担（不想做也没关系）",
-            "ipa": "/noʊ ˈprɛʃɚ/",
-            "originalMeaning": "A declaration that the other person is free to decline without cost; the speaker takes back any weight the request may have carried.",
+            "chinese": "别有压力；随你",
+            "ipa": "/ˈnoʊ ˈprɛʃɚ/",
+            "originalMeaning": "Used to say there is no obligation and the other person may decline freely. Here it softens the request to share.",
             "synonyms": [
-              "no stress",
-              "only if you want",
-              "no worries either way"
+              "no worries if not",
+              "totally up to you",
+              "no obligation"
             ],
             "antonyms": [
-              "you must",
-              "I insist",
-              "don't let me down"
+              "you have to",
+              "it's a must"
             ],
             "examples": [
-              "Only if it fits your vibe. No pressure.",
-              "No pressure, but the draft is due Friday. (joking use)"
+              "Come to the game if you want, but no pressure.",
+              "Let me know what you think of the draft, no pressure."
             ],
-            "historicalEvolution": "The phrase turns the physics word 'pressure' into social weight; releasing it is figured as opening a valve."
+            "historicalEvolution": "\"Pressure\" in the sense of social or mental stress dates from the nineteenth century; the reassuring reply \"no pressure\" became common in late-twentieth-century casual speech."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/noʊ ˈprɛʃɚ/",
+          "slowIpa": "/ˈnoʊ ˈprɛʃɚ/",
           "fastIpa": "/noʊ ˈprɛʃɚ/",
-          "carefulSpeakerGuide": "no PRES-sure",
+          "carefulSpeakerGuide": "NO PRES-sure.",
           "fastSpeechFeatures": [
-            "Two words, three syllables; delivered lightly, with a smile in the voice."
+            "\"pressure\" ends in the r-colored schwa [ɚ], not [ə].",
+            "\"no\" is often lighter than \"pressure\" in a reassuring tone."
           ],
-          "intonationAndChunking": "no PRES-sure ↘ — a soft falling release; the sentence exhales.",
-          "keyDifference": "Careful and fluent delivery are identical; the formula's lightness is its function."
+          "intonationAndChunking": "no PRESSure. ↘ — one gentle falling group; the focus is \"pressure.\"",
+          "keyDifference": "Carefully, both words get stress; fluently \"no\" is lighter and the fall on \"PRES-sure\" sounds relaxed rather than emphatic."
         },
-        "naturalSpeechIpa": "/noʊ ˈprɛʃɚ/",
         "grammar": {
-          "structure": "Elliptical declarative: noun phrase 'No pressure' with the existential frame ('there is') omitted.",
+          "structure": "Verbless noun phrase used as a complete remark: determiner \"No\" + noun \"pressure.\"",
           "points": [
             {
-              "label": "Existential ellipsis of reassurance",
-              "excerpt": "No pressure.",
-              "explanation": "Like 'No compromise needed' at the dinner table, the fragment borrows the notice-format 'No X' to declare an absence. Declaring the absence of pressure is itself the act that removes it — a small performative."
+              "label": "Fixed expression",
+              "excerpt": "No pressure",
+              "explanation": "Short for \"There's no pressure\"; the clipped form is the idiomatic one."
             }
           ]
         },
-        "imagePrompt": "A young woman entrepreneur smiling with open palms in a 'no pressure' gesture toward her friend in a boutique, medium close shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman on a couch raising both palms in a relaxed, easygoing gesture toward her friend, both smiling; warm evening lamp light, cozy apartment background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/noʊ ˈprɛʃɚ/"
       }
     },
     {
       "id": "14",
       "text": "It does.",
       "speaker": "朋友",
-      "ipa": "/ɪt dʌz/",
+      "ipa": "/ɪʔ ˈdʌz/",
       "image": "rednote/live-lep031/14.webp",
       "sourcePanels": [
         15
       ],
       "focus": "It does",
       "analysis": {
-        "translation": "很搭（我的风格）。",
+        "translation": "搭的。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the echo answer: 'does' survives from the condition ('if it fits') recast through do-support, and confirms the fit. Two words close the negotiation: the share is on.",
+          "status": "shared",
+          "explanation": "Yes — a natural short reply that confirms by echoing the verb with \"does\"; normal everywhere.",
           "evidence": [
-            "Echo answers with do-support ('It does', 'I do') are standard confirmations.",
-            "The reply also quietly compliments the product: the necklace suits her style."
+            "\"It does\" answers \"Only if it fits your vibe\" by confirming that it fits, with the verb phrase left out.",
+            "Stress on \"does\" makes the confirmation warm and firm."
           ]
         },
         "terms": [
           {
             "term": "it does",
-            "chinese": "（确实）很搭；是的，符合",
-            "ipa": "/ɪt dʌz/",
-            "originalMeaning": "Confirmation that the condition is met: the reel does fit her vibe; the auxiliary carries the whole verdict.",
+            "chinese": "是的，确实如此",
+            "ipa": "/ɪt ˈdʌz/",
+            "originalMeaning": "A short confirming reply that echoes the previous verb with the auxiliary \"do.\" Here it means \"It does fit my vibe.\"",
             "synonyms": [
-              "it fits",
-              "it works",
-              "it matches"
+              "it totally does",
+              "it definitely does",
+              "for sure"
             ],
             "antonyms": [
-              "it doesn't",
-              "not really"
+              "it doesn't"
             ],
             "examples": [
-              "Only if it fits your vibe. — It does.",
-              "Does this top suit me? It does."
+              "\"I hope the dress fits.\" \"It does, perfectly.\"",
+              "\"Does the app still work offline?\" \"It does.\""
             ],
-            "historicalEvolution": "The do-support echo is English's standard short-answer machinery, in service since the 1600s; here it ratifies a style judgment."
+            "historicalEvolution": "Short answers with the auxiliary \"do\" became the regular English pattern as do-support developed in Early Modern English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪt dʌz/",
-          "fastIpa": "/ɪt dʌz/",
-          "carefulSpeakerGuide": "it DOES",
+          "slowIpa": "/ɪt ˈdʌz/",
+          "fastIpa": "/ɪʔ ˈdʌz/",
+          "carefulSpeakerGuide": "it DOES.",
           "fastSpeechFeatures": [
-            "'Does' carries the full stress — as a focused auxiliary it never reduces."
+            "\"It\" ends in a glottal stop before [d]: [ɪʔ ˈdʌz].",
+            "\"does\" is stressed and full, [dʌz], not the weak [dəz]."
           ],
-          "intonationAndChunking": "it DOES ↘ — a two-beat confirmation; the condition is met.",
-          "keyDifference": "Careful and fluent delivery are identical; the focused auxiliary is already maximally clear."
+          "intonationAndChunking": "it DOES. ↘ — one falling group; the focus is \"does.\"",
+          "keyDifference": "Carefully, the t of \"it\" may be released; fluently it becomes a glottal stop and all the weight lands on \"DOES.\""
         },
-        "naturalSpeechIpa": "/ɪt dʌz/",
         "grammar": {
-          "structure": "Elliptical declarative: subject 'it' + auxiliary 'does', the main verb ('fit your vibe') recovered from the condition.",
+          "structure": "Subject \"It\" + auxiliary \"does\" standing for the omitted verb phrase \"fit my vibe.\"",
           "points": [
             {
-              "label": "Auxiliary echo as verdict",
-              "excerpt": "It does.",
-              "explanation": "The friend does not repeat 'fits my vibe' — the auxiliary alone delivers the judgment, and its stressed form ('does', not 'does it ever') adds quiet enthusiasm. The exchange shows short answers carrying full decisions, as throughout this batch."
+              "label": "Short answer with do-support (VP ellipsis)",
+              "excerpt": "It does",
+              "explanation": "English confirms a present-simple statement by repeating the subject with \"do/does\" and dropping the rest; a bare \"Yes\" is possible but less emphatic."
             }
           ]
         },
-        "imagePrompt": "A young woman friend smiling and nodding, confirming the necklace suits her style, in a boutique, medium close shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a young woman on a couch smiling and nodding firmly at her friend, phone in hand; the friend looks relieved; warm evening lamp light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪʔ ˈdʌz/"
       }
     },
     {
       "id": "15",
       "text": "Tag me, and I'll repost it before I leave.",
       "speaker": "朋友",
-      "ipa": "/tæɡ mi ən aɪl riˈpoʊst ɪt bɪˈfɔr aɪ liv/",
+      "ipa": "/ˈtæɡ mi ən aɫ riˈpoʊs‿tɪʔ bəˈfɔr aɪ ˈliv/",
       "image": "rednote/live-lep031/15.webp",
       "sourcePanels": [
         15
       ],
       "focus": "repost it",
       "analysis": {
-        "translation": "你标记我，我离开之前就转发。",
+        "translation": "你标记我一下，我走之前就转发。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a natural two-step arrangement: the imperative 'Tag me' sets the owner's small task, and 'I'll repost it before I leave' promises the share with a deadline. Tagging is what makes a repost credit the original account — the mechanics of the favor in one sentence.",
+          "status": "shared",
+          "explanation": "Yes — natural social-media talk; the imperative-plus-promise pattern is ordinary everywhere.",
           "evidence": [
-            "'Tag me' is the standard request to be identified in a post.",
-            "'Before I leave' deadlines are the natural way to promise same-visit actions."
+            "\"Tag me\" is the standard verb for linking someone's account in a post.",
+            "\"repost it\" is the normal verb for sharing someone else's post on your own account or story.",
+            "\"Tag me, and I'll…\" is the common conditional-imperative pattern, meaning \"If you tag me, I'll…\"."
           ]
         },
         "terms": [
           {
-            "term": "tag someone",
-            "chinese": "（在帖子中）标记某人；@某人",
-            "ipa": "/tæɡ ˈsʌmˌwʌn/",
-            "originalMeaning": "To link a person's account to a post or photo so they are notified and credited; the trigger that makes the friend's repost possible and proper.",
+            "term": "tag (someone)",
+            "chinese": "标记某人；@某人",
+            "ipa": "/tæɡ/",
+            "originalMeaning": "On social media, to link a person's account in a post or photo so they are notified. Here the friend asks to be tagged so she can repost easily.",
             "synonyms": [
-              "mention (@)",
-              "credit"
+              "mention",
+              "@ someone"
             ],
             "antonyms": [
-              "post it untagged",
-              "crop someone out"
+              "untag"
             ],
             "examples": [
-              "Tag me, and I'll repost it before I leave.",
-              "She tagged the brand in every photo."
+              "Tag me in those beach photos when you post them.",
+              "She tagged the restaurant in her review."
             ],
-            "historicalEvolution": "From the physical tag — a label attached to an object; platforms borrowed it for the label attached to a person in a post."
+            "historicalEvolution": "\"Tag\" originally meant a small hanging piece or label; Facebook's 2005 photo-tagging feature gave it the sense of linking a person in a post."
           },
           {
             "term": "repost",
-            "chinese": "转发；转帖",
+            "chinese": "转发",
             "ipa": "/riˈpoʊst/",
-            "originalMeaning": "To share someone else's post again on one's own feed or story, with credit carried by the tag.",
+            "originalMeaning": "To post again content that someone else has shared, usually crediting them. Here the friend will share the launch reel to her own followers.",
             "synonyms": [
               "reshare",
-              "share it on"
+              "share",
+              "retweet"
             ],
             "antonyms": [
-              "screenshot it (without credit)",
-              "save it privately"
+              "delete",
+              "take down"
             ],
             "examples": [
-              "I'll repost it before I leave.",
-              "The brand reposted the customer's photo."
+              "A huge account reposted my drawing, and my phone wouldn't stop buzzing.",
+              "Please don't repost my photos without asking."
             ],
-            "historicalEvolution": "The productive prefix 're-' again: to post again. Platform vocabulary renews the ancient prefix for each new medium."
+            "historicalEvolution": "Formed from \"re-\" + \"post\" in early internet forum use in the 1990s; it became everyday social-media vocabulary in the 2010s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/tæɡ mi ænd aɪl riˈpoʊst ɪt bɪˈfɔr aɪ liv/",
-          "fastIpa": "/tæɡ mi ən aɪl riˈpoʊst ɪt bɪˈfɔr aɪ liv/",
-          "carefulSpeakerGuide": "TAG me, / and I'll re-POST it / be-FORE I LEAVE",
+          "slowIpa": "/ˈtæɡ mi | ənd aɪl riˈpoʊst ɪt bɪˈfɔr aɪ ˈliv/",
+          "fastIpa": "/ˈtæɡ mi ən aɫ riˈpoʊs‿tɪʔ bəˈfɔr aɪ ˈliv/",
+          "carefulSpeakerGuide": "TAG me, / and i'll re-POST it be-FORE i LEAVE.",
           "fastSpeechFeatures": [
-            "'And' reduces to /ən/; 'I'll' is one syllable.",
-            "The deadline phrase takes the final stress."
+            "\"and\" reduces to [ən].",
+            "\"I'll\" shortens to [aɫ] or [ɑɫ].",
+            "\"repost it\" links the t into \"it\": [riˈpoʊs‿tɪʔ].",
+            "\"before\" weakens its first vowel: [bəˈfɔr]."
           ],
-          "intonationAndChunking": "TAG me / and I'll re-POST it before I LEAVE ↘ — a condition, a promise, a deadline; focus on 'repost' and 'leave'.",
-          "keyDifference": "Careful delivery separates the two clauses; fluent delivery links them into one smooth arrangement, as plans between friends are made."
+          "intonationAndChunking": "TAG me, ↗ / and I'll rePOST it before I LEAVE. ↘ — the condition rises, the promise falls; the focus is \"repost\" and \"leave.\"",
+          "keyDifference": "Carefully, \"and I will\" can be heard in full; fluently it shrinks to [ən aɫ], and \"repost it\" runs together as \"re-POS-tit.\""
         },
-        "naturalSpeechIpa": "/tæɡ mi ən aɪl riˈpoʊst ɪt bɪˈfɔr aɪ liv/",
         "grammar": {
-          "structure": "Coordinated structure: imperative 'Tag me' + declarative 'I'll repost it before I leave' with temporal clause 'before I leave'.",
+          "structure": "Imperative \"Tag me\" + \"and\" + main clause \"I'll repost it\" + time clause \"before I leave.\"",
           "points": [
             {
-              "label": "Imperative + 'and' + future as arrangement",
+              "label": "Imperative + and + will (conditional meaning)",
               "excerpt": "Tag me, and I'll repost it",
-              "explanation": "The pattern 'Do X, and I'll do Y' builds a two-person plan in one sentence: the imperative assigns the owner's part, the future clause promises hers. It is the grammar of a handshake deal — the same deal family as 'Tag me' is the trigger and the repost the response."
+              "explanation": "An imperative followed by \"and\" plus a future clause means \"If you tag me, I will repost it\"; it sounds more direct and friendly than the if-clause."
             },
             {
-              "label": "Deadline by event",
+              "label": "Present simple in a future time clause",
               "excerpt": "before I leave",
-              "explanation": "The time limit is an event, not a clock time — appropriate between friends in a shop, where departures, not hours, structure the evening."
+              "explanation": "After \"before,\" \"when,\" \"after\" and similar words, English uses the present for future time; \"before I will leave\" is wrong."
             }
           ]
         },
-        "imagePrompt": "A young woman friend giving instructions with a smile, phone ready, while the boutique owner prepares to tag her, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of two young women on a couch, one tapping her phone screen while the other points to her own phone with a promising smile; evening light, a coat and handbag on the armrest suggesting one is about to leave. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtæɡ mi ən aɫ riˈpoʊs‿tɪʔ bəˈfɔr aɪ ˈliv/"
       }
     },
     {
       "id": "16",
       "text": "You're saving my launch.",
       "speaker": "品牌主",
-      "ipa": "/jɚ ˈseɪvɪŋ maɪ lɔntʃ/",
+      "ipa": "/jɚ ˈseɪvɪŋ mə ˈlɔntʃ/",
       "image": "rednote/live-lep031/16.webp",
       "sourcePanels": [
         16
       ],
       "focus": "saving my launch",
       "analysis": {
-        "translation": "你这是在救我的新品发布啊。",
+        "translation": "你真是救了我的新品发布啊。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — warm hyperbole in the standard form: 'You're saving my…' thanks someone by casting them as a rescuer. The present continuous makes the rescue ongoing — the friend's promised engagement is already, in effect, saving the launch.",
+          "status": "shared",
+          "explanation": "Yes — natural, playful gratitude modeled on \"You're saving my life\"; common to all varieties.",
           "evidence": [
-            "'You're saving my X' is a stock gratitude formula ('You're saving my life', '…my day').",
-            "The exaggeration is conventional and understood as thanks, not a literal claim."
+            "\"save (something)\" in the sense of rescuing a project from failure is idiomatic (\"save the day,\" \"save the deal\").",
+            "The present progressive \"You're saving\" thanks someone while the help is still happening.",
+            "\"my launch\" uses \"launch\" as a noun for the product release event."
           ]
         },
         "terms": [
           {
-            "term": "save my launch",
-            "chinese": "救了我的新品发布；帮我把发布撑起来",
-            "ipa": "/seɪv maɪ lɔntʃ/",
-            "originalMeaning": "To rescue the product launch from failing quietly; the friend's engagement is framed as the difference between a flop and a success.",
+            "term": "save (something)",
+            "chinese": "挽救；救场",
+            "ipa": "/seɪv/",
+            "originalMeaning": "To rescue something from failure or ruin. Here, slightly exaggerated, it thanks the friend for rescuing the product launch.",
             "synonyms": [
-              "rescue my launch",
-              "carry my launch"
+              "rescue",
+              "salvage",
+              "bail out"
             ],
             "antonyms": [
-              "sink my launch",
-              "let it flop"
+              "ruin",
+              "sink",
+              "wreck"
             ],
             "examples": [
-              "You're saving my launch.",
-              "Her share really saved the launch."
+              "Her last-minute goal saved the game for us.",
+              "You brought extra chairs? You just saved the party."
             ],
-            "historicalEvolution": "'Launch' for a product release borrows the ship-launch image — a vessel that either takes to the water or sticks on the ramp; friends with comments are the tide."
+            "historicalEvolution": "From Old French sauver, from Late Latin salvare, \"make safe\"; the extended sense of rescuing a situation or project is long-standing."
+          },
+          {
+            "term": "launch",
+            "chinese": "新品发布",
+            "ipa": "/lɔntʃ/",
+            "originalMeaning": "The release or introduction of a new product, service or business. Here it is the necklace collection's release.",
+            "synonyms": [
+              "release",
+              "debut",
+              "rollout"
+            ],
+            "antonyms": [
+              "discontinuation",
+              "shutdown"
+            ],
+            "examples": [
+              "The app's launch is set for early March.",
+              "We sold out on launch day."
+            ],
+            "historicalEvolution": "\"Launch\" first meant to hurl or to set a boat afloat; the business sense of introducing a product dates from the twentieth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/jɔr ˈseɪvɪŋ maɪ lɔntʃ/",
-          "fastIpa": "/jɚ ˈseɪvɪŋ maɪ lɔntʃ/",
-          "carefulSpeakerGuide": "you're SAV-ing / my LAUNCH",
+          "slowIpa": "/jʊr ˈseɪvɪŋ maɪ ˈlɔntʃ/",
+          "fastIpa": "/jɚ ˈseɪvɪŋ mə ˈlɔntʃ/",
+          "carefulSpeakerGuide": "you're SAV-ing my LAUNCH.",
           "fastSpeechFeatures": [
-            "'You're' weakens to /jɚ/ in fluent speech; 'saving' carries the warmth."
+            "\"You're\" weakens to [jɚ].",
+            "\"my\" may reduce to [mə] between stressed words.",
+            "\"launch\" ends in [ntʃ]; some speakers say [lɑntʃ]."
           ],
-          "intonationAndChunking": "you're SAV-ing my LAUNCH ↘ — focus on 'saving', the rescue in progress.",
-          "keyDifference": "Careful delivery articulates 'you are saving'; fluent delivery contracts it, as gratitude usually arrives mid-breath."
+          "intonationAndChunking": "You're SAVING my LAUNCH. ↘ — one falling group; the focus is \"saving.\"",
+          "keyDifference": "Carefully, \"you're\" may sound like \"you are\"; fluently it is a quick [jɚ], letting \"SAV-ing\" carry the gratitude."
         },
-        "naturalSpeechIpa": "/jɚ ˈseɪvɪŋ maɪ lɔntʃ/",
         "grammar": {
-          "structure": "Declarative clause in the present continuous: subject 'you' + 'are saving' + object 'my launch'.",
+          "structure": "Subject \"You\" + present progressive \"'re saving\" + object \"my launch.\"",
           "points": [
             {
-              "label": "Continuous of ongoing rescue",
-              "excerpt": "You're saving my launch",
-              "explanation": "The continuous treats the rescue as already underway — the promise alone has changed the launch's prospects. Gratitude in the continuous thanks the person for the trajectory, not just the finished act."
-            },
-            {
-              "label": "Hyperbolic gratitude frame",
-              "excerpt": "You're saving my launch",
-              "explanation": "The frame scales thanks by inflating the stakes: not 'you're helping' but 'you're saving'. Both women know the launch is not literally drowning; the shared exaggeration is the affection."
+              "label": "Present progressive for an ongoing action",
+              "excerpt": "You're saving",
+              "explanation": "The help is in progress and the effect unfolding, so the progressive fits; \"You saved my launch\" would sound like the result is already secured."
             }
           ]
         },
-        "imagePrompt": "A young woman entrepreneur looking at her friend with heartfelt gratitude in a boutique, hands clasped, medium close shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young brand owner on a couch hugging her friend from the side in relief and gratitude, a phone in her hand, both laughing; warm evening lamp light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jɚ ˈseɪvɪŋ mə ˈlɔntʃ/"
       }
     },
     {
       "id": "17",
       "text": "Coffee is on me tomorrow.",
       "speaker": "品牌主",
-      "ipa": "/ˈkɔfi ɪz ɑn mi təˈmɑroʊ/",
+      "ipa": "/ˈkɑfiz ɑn ˈmi təˈmɑroʊ/",
       "image": "rednote/live-lep031/17.webp",
       "sourcePanels": [
         17
       ],
       "focus": "on me",
       "analysis": {
-        "translation": "明天我请你喝咖啡。",
+        "translation": "明天咖啡我请。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'on me' is the classic American treat formula: the cost lands on the speaker. Scheduling it for 'tomorrow' turns gratitude into a concrete plan rather than a vague 'I owe you'.",
+          "status": "shared",
+          "explanation": "Yes — the natural way to offer to pay; \"(be) on me\" is used in American and British English alike.",
           "evidence": [
-            "'It's on me' is the standard way to claim a bill.",
-            "Naming the day makes the repayment a plan, not a sentiment."
+            "\"X is on me\" means I will pay for X; \"Coffee's on me\" is the more common contracted form in speech.",
+            "Bare \"Coffee\" (no article) refers to the coffee they will have together, a normal casual use."
           ]
         },
         "terms": [
           {
-            "term": "on me",
-            "chinese": "我请客；算我的（账记在我身上）",
-            "ipa": "/ɑn mi/",
-            "originalMeaning": "The cost is placed on the speaker; the generous twin of 'that's on me' (blame) — the same 'on' of charges, pointed the pleasant way.",
+            "term": "(be) on me",
+            "chinese": "我请客",
+            "ipa": "/ɑn ˈmi/",
+            "originalMeaning": "I will pay for it; used to treat someone. Here she offers to buy her friend coffee as thanks.",
             "synonyms": [
               "my treat",
-              "I've got this",
-              "my shout (Australian)"
+              "I've got it",
+              "I'm buying"
             ],
             "antonyms": [
               "on you",
-              "we'll split it",
-              "Dutch treat"
+              "split the bill",
+              "go Dutch"
             ],
             "examples": [
-              "Coffee is on me tomorrow.",
-              "Dinner's on me — you saved my launch."
+              "Order whatever you want; dinner's on me tonight.",
+              "The first round is on me."
             ],
-            "historicalEvolution": "From the image of a charge written on one's account or tab; the phrase became the default American treat formula in the 20th century."
-          },
-          {
-            "term": "tomorrow",
-            "chinese": "明天",
-            "ipa": "/təˈmɑroʊ/",
-            "originalMeaning": "The next day; here, the scheduled date of the thank-you coffee — near enough to be real, far enough to be a plan.",
-            "synonyms": [
-              "the next day"
-            ],
-            "antonyms": [
-              "someday (vague)",
-              "right now"
-            ],
-            "examples": [
-              "Coffee is on me tomorrow.",
-              "I'll bring the samples tomorrow."
-            ],
-            "historicalEvolution": "Old English tō morgenne, 'in the morning' — tomorrow began as the coming morning and widened to the whole next day."
+            "historicalEvolution": "From the older use of \"on\" for charging something to someone's account (\"put it on my tab\"), recorded in the late nineteenth and early twentieth centuries."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈkɔfi ɪz ɑn mi təˈmɑroʊ/",
-          "fastIpa": "/ˈkɔfi ɪz ɑn mi təˈmɑroʊ/",
-          "carefulSpeakerGuide": "COF-fee / is on ME / to-MOR-row",
+          "slowIpa": "/ˈkɔfi ɪz ɑn ˈmi təˈmɑroʊ/",
+          "fastIpa": "/ˈkɑfiz ɑn ˈmi təˈmɑroʊ/",
+          "carefulSpeakerGuide": "COF-fee is on ME / to-MOR-row.",
           "fastSpeechFeatures": [
-            "Stress falls on 'me' — the payer — and the sentence closes on the scheduled day."
+            "\"Coffee is\" contracts to [ˈkɔfiz] or [ˈkɑfiz]; many Americans merge the vowel to [ɑ].",
+            "\"tomorrow\" weakens its first syllable: [təˈmɑroʊ]."
           ],
-          "intonationAndChunking": "COFF-ee is on ME to-MOR-row ↘ — focus on 'me' and 'tomorrow': who pays, and when.",
-          "keyDifference": "Careful and fluent delivery match; the treat formula is delivered whole and warm."
+          "intonationAndChunking": "COFFee is on ME ↘ / toMORrow. ↘ — main fall on \"me,\" a smaller fall on \"tomorrow\"; the focus is \"me.\"",
+          "keyDifference": "Carefully, \"is\" is a separate word; fluently it becomes \"COF-feez on ME,\" with stress on \"me\" signaling the treat."
         },
-        "naturalSpeechIpa": "/ˈkɔfi ɪz ɑn mi təˈmɑroʊ/",
         "grammar": {
-          "structure": "Declarative clause: subject 'Coffee' + copula 'is' + phrase 'on me' + time adjunct 'tomorrow'.",
+          "structure": "Subject \"Coffee\" + verb \"is\" + prepositional phrase \"on me\" + time adverb \"tomorrow.\"",
           "points": [
             {
-              "label": "Charge-location 'on'",
-              "excerpt": "on me",
-              "explanation": "The same preposition that assigns blame in 'that's on me' assigns the bill here — English files both debts and treats on a person's account. The episode's pair of 'on me' sentences (blame in LEP.28, treat here) shows the one metaphor serving both ledgers."
+              "label": "Fixed expression \"be on someone\"",
+              "excerpt": "is on me",
+              "explanation": "\"on\" here means charged to a person; the present tense is used for a future arrangement, as in \"Dinner is on me Friday.\""
             },
             {
-              "label": "Concrete gratitude",
-              "excerpt": "Coffee is on me tomorrow",
-              "explanation": "The repayment is small, named, and dated — the three properties of a credible thank-you between friends. Vague largesse ('I'll treat you sometime') would not close the exchange; this sentence books the coffee."
+              "label": "Present simple for a future arrangement",
+              "excerpt": "is on me tomorrow",
+              "explanation": "With a future time word, the present simple states a settled plan; \"will be on me\" is possible but sounds less like a confident offer."
             }
           ]
         },
-        "imagePrompt": "A young woman entrepreneur smiling and pointing at herself, promising her friend a coffee tomorrow, in a boutique, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman pointing at herself with a grateful grin while talking to her friend on a couch, a coffee mug on the table between them; warm evening lamp light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkɑfiz ɑn ˈmi təˈmɑroʊ/"
       }
     },
     {
       "id": "18",
       "text": "Make it an iced latte, and we've got a deal.",
       "speaker": "朋友",
-      "ipa": "/meɪk ɪt ən aɪst ˈlɑteɪ ən wiv ɡɑt ə dil/",
+      "ipa": "/ˈmeɪ‿kɪɾ ən ˈaɪs ˈlɑteɪ ən wiv ˈɡɑɾ ə ˈdil/",
       "image": "rednote/live-lep031/18.webp",
       "sourcePanels": [
         18,
@@ -1369,84 +1421,104 @@
       ],
       "focus": "we've got a deal",
       "analysis": {
-        "translation": "那我要一杯冰拿铁，就这么成交。",
+        "translation": "换成冰拿铁，就这么说定了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the playful counter-signature: she upgrades the promised coffee to a specific drink and seals the arrangement with 'we've got a deal'. Naming her exact order is the joke's mechanism — acceptance with a flourish, between friends who both know the stakes are tiny.",
+          "status": "shared",
+          "explanation": "Yes — natural playful bargaining; both \"make it…\" and \"we've got a deal\" are everyday phrases on both sides of the Atlantic.",
           "evidence": [
-            "'Make it a…' is the standard ordering upgrade ('Make it a large').",
-            "'We've got a deal' is the full-form closing of 'Deal.'"
+            "\"Make it an iced latte\" uses \"make it\" in the sense of changing or specifying an order (\"Make it a large\").",
+            "\"we've got a deal\" seals an agreement; \"you've got a deal\" and \"it's a deal\" are common variants.",
+            "\"iced latte\" is the standard café name for the drink."
           ]
         },
         "terms": [
           {
-            "term": "make it an iced latte",
-            "chinese": "（把咖啡）换成一杯冰拿铁；我要一杯冰拿铁",
-            "ipa": "/meɪk ɪt ən aɪst ˈlɑteɪ/",
-            "originalMeaning": "In ordering, 'make it X' converts a general offer into a specific item; the iced latte is her chosen specification of 'coffee'.",
+            "term": "make it (a/an X)",
+            "chinese": "换成……；改成……",
+            "ipa": "/ˈmeɪk ɪt/",
+            "originalMeaning": "Used to change or specify what is offered or ordered. Here the friend upgrades \"coffee\" to an iced latte.",
             "synonyms": [
-              "I'll have an iced latte",
-              "an iced latte, then"
+              "change it to",
+              "make that",
+              "upgrade it to"
             ],
             "antonyms": [
-              "any coffee",
-              "whatever you're having"
+              "leave it as is"
             ],
             "examples": [
-              "Make it an iced latte, and we've got a deal.",
-              "Make it a double — it's been a long day. (espresso joke)"
+              "\"A medium fries?\" \"Actually, make it a large.\"",
+              "Let's meet at seven; no, make it seven-thirty."
             ],
-            "historicalEvolution": "'Latte' is Italian for 'milk' (caffè latte); the iced version is the default warm-weather order in American cafés, which is the joke's small luxury."
+            "historicalEvolution": "An extension of \"make\" meaning \"cause to be\"; the ordering use (\"make it two\") is long established in casual speech."
           },
           {
-            "term": "we've got a deal",
-            "chinese": "成交；我们说定了",
-            "ipa": "/wiv ɡɑt ə dil/",
-            "originalMeaning": "The arrangement is accepted and closed; 'we've got' presents the deal as something the pair now jointly possesses.",
+            "term": "(we've) got a deal",
+            "chinese": "成交；说定了",
+            "ipa": "/ɡɑt ə ˈdil/",
+            "originalMeaning": "Used to accept terms and confirm an agreement. Here it playfully seals the coffee-for-favor trade.",
             "synonyms": [
               "it's a deal",
               "deal",
-              "done and done"
+              "you're on"
             ],
             "antonyms": [
               "no deal",
-              "deal's off"
+              "forget it"
             ],
             "examples": [
-              "Make it an iced latte, and we've got a deal.",
-              "Help me move Saturday and we've got a deal."
+              "You do the dishes, I'll cook. Got a deal?",
+              "\"Fifty bucks and it's yours.\" \"You've got a deal.\""
             ],
-            "historicalEvolution": "'Deal' from Old English dǣl, 'a share'; to 'have a deal' is to hold shares in an agreement — the contract as common property."
+            "historicalEvolution": "\"Deal\" in the sense of a business agreement dates from the nineteenth century; \"it's a deal\" and \"you've got a deal\" are twentieth-century conversational formulas."
+          },
+          {
+            "term": "iced latte",
+            "chinese": "冰拿铁",
+            "ipa": "/ˈaɪst ˈlɑteɪ/",
+            "originalMeaning": "Espresso and milk served cold over ice. Here it is the friend's chosen reward.",
+            "synonyms": [
+              "iced coffee"
+            ],
+            "antonyms": [
+              "hot latte"
+            ],
+            "examples": [
+              "I'll grab an iced latte with oat milk, please.",
+              "Even in winter she orders an iced latte."
+            ],
+            "historicalEvolution": "\"Latte\" is short for Italian caffè latte, \"milk coffee,\" popularized in the U.S. by coffee chains from the 1980s; \"iced\" versions followed."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/meɪk ɪt ən aɪst ˈlɑteɪ ænd wiv ɡɑt ə dil/",
-          "fastIpa": "/meɪk ɪt ən aɪst ˈlɑteɪ ən wiv ɡɑt ə dil/",
-          "carefulSpeakerGuide": "MAKE it / an ICED LAT-te, / and we've GOT a DEAL",
+          "slowIpa": "/ˈmeɪk ɪt ən ˈaɪst ˈlɑteɪ | ənd wiv ˈɡɑt ə ˈdil/",
+          "fastIpa": "/ˈmeɪ‿kɪɾ ən ˈaɪs ˈlɑteɪ ən wiv ˈɡɑɾ ə ˈdil/",
+          "carefulSpeakerGuide": "MAKE it an ICED LAT-te, / and we've GOT a DEAL.",
           "fastSpeechFeatures": [
-            "'Iced latte' links as /aɪstˈlɑteɪ/; 'and' reduces to /ən/ in fluent speech.",
-            "The drink takes the comic stress; 'deal' lands the close."
+            "\"Make it an\" links with a flapped t: [meɪkɪɾ ən].",
+            "\"iced latte\" drops the t of \"iced\" before [l]: [aɪs ˈlɑteɪ].",
+            "\"and\" reduces to [ən].",
+            "\"got a\" has a flap: [ˈɡɑɾə]."
           ],
-          "intonationAndChunking": "MAKE it an iced LAT-te / and we've got a DEAL ↘ — specification first, signature second; focus on the upgrade and the closing word.",
-          "keyDifference": "Careful delivery separates 'make it an iced latte'; fluent delivery runs the order as one café phrase, as any regular would."
+          "intonationAndChunking": "Make it an ICED LATTE, ↗ / and we've GOT a DEAL. ↘ — the condition rises, the agreement falls; the focus is \"iced latte\" and \"deal.\"",
+          "keyDifference": "Carefully, \"iced\" ends in [st] and \"got a\" has a hard t; fluently \"iced latte\" sounds like \"ice latte\" and \"got a\" like \"GOD-uh.\""
         },
-        "naturalSpeechIpa": "/meɪk ɪt ən aɪst ˈlɑteɪ ən wiv ɡɑt ə dil/",
         "grammar": {
-          "structure": "Coordinated structure: imperative 'Make it an iced latte' + declarative 'we've got a deal', an acceptance with a specified consideration.",
+          "structure": "Imperative \"Make it an iced latte\" + \"and\" + main clause \"we've got a deal.\"",
           "points": [
             {
-              "label": "Order-specifying imperative",
-              "excerpt": "Make it an iced latte",
-              "explanation": "'Make it' in service encounters converts a standing offer into an exact item — the same frame as 'Make it a large'. Here it playfully treats the promised thank-you coffee as a café order she gets to call."
+              "label": "Imperative + and (conditional meaning)",
+              "excerpt": "Make it an iced latte, and we've got a deal",
+              "explanation": "The imperative states the condition and \"and\" introduces the result, meaning \"If you make it an iced latte, we have a deal.\""
             },
             {
-              "label": "Deal as joint possession",
+              "label": "\"have got\" meaning \"have\"",
               "excerpt": "we've got a deal",
-              "explanation": "The present perfect 'we've got' frames the deal as already in hand — not being negotiated but held. Paired with the earlier one-word 'Deal.' in the laundry episode, the batch shows the formula at both lengths: the stamp and the signature."
+              "explanation": "\"have got\" is the informal spoken equivalent of possessive \"have\"; despite its form it is not a present perfect of \"get.\""
             }
           ]
         },
-        "imagePrompt": "A young woman friend grinning and naming her drink order, sealing the playful bargain in a boutique, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of two young women on a couch shaking hands with playful grins, one holding a phone, an empty coffee cup on the table; warm evening lamp light in a cozy apartment. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmeɪ‿kɪɾ ən ˈaɪs ˈlɑteɪ ən wiv ˈɡɑɾ ə ˈdil/"
       }
     }
   ]

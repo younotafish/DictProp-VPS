@@ -20,74 +20,74 @@
       ],
       "focus": "bloated",
       "analysis": {
-        "translation": "我胀气胀得厉害。",
+        "translation": "我肚子胀死了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American English, and unusually for this series the whole sentence arrives in a single caption. Bloated is the everyday American word for the swollen, gassy stomach feeling after overeating, and the uncontracted \"I am\" gives the announcement a touch of formal misery that suits the comedy.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere English is spoken; the uncontracted \"I am\" simply puts weight on the complaint, where an everyday version would be \"I'm so bloated.\"",
           "evidence": [
-            "\"Bloated\" is the standard American term for post-meal abdominal swelling, used in medicine and everyday talk alike",
-            "The uncontracted \"I am\" (rather than \"I'm\") sounds deliberate and dramatic, a common comic-announcement choice",
-            "\"So\" as intensifier matches American spoken emphasis, as in \"I'm so full\""
+            "\"bloated\" is the standard everyday word for a swollen, gassy stomach after eating, used by Americans and Britons alike.",
+            "\"so\" + adjective is the ordinary conversational intensifier for a personal feeling.",
+            "Uncontracted \"I am\" is grammatical but marked; in relaxed American speech it signals emphasis, with stress on \"am\" or \"so.\""
           ]
         },
         "terms": [
           {
             "term": "bloated",
-            "chinese": "胀气的；鼓胀的",
+            "chinese": "胀气的；肚子胀的",
             "ipa": "/ˈbloʊtɪd/",
-            "originalMeaning": "Swollen with gas or fluid. Of a stomach: uncomfortably full and distended after eating or drinking. The word extends metaphorically to anything swollen beyond its proper size — a bloated budget, a bloated bureaucracy.",
+            "originalMeaning": "Feeling uncomfortably swollen and full in the stomach, usually from gas or overeating; figuratively, too large or excessive (a bloated budget). Here it is the physical complaint after too much pizza.",
             "synonyms": [
-              "distended",
+              "gassy",
               "swollen",
-              "gassy"
+              "stuffed"
             ],
             "antonyms": [
               "flat",
-              "empty",
-              "deflated"
+              "comfortable"
             ],
             "examples": [
-              "I feel bloated every time I eat too much bread.",
-              "The app is bloated with features nobody uses."
+              "I always feel bloated after a big bowl of ramen.",
+              "Carbonated drinks make me bloated, so I stick to water on flights."
             ],
-            "historicalEvolution": "Bloat comes from a Scandinavian root (Old Norse blautr, \"soft, soaked\") that also underlies blister's cousins; the past-participle adjective bloated settled into English for anything puffed up, and the digestive sense became its most common everyday use."
+            "historicalEvolution": "From the verb bloat, which goes back to an older adjective bloat meaning soft or swollen, probably of Scandinavian origin; the sense of a gassy, distended stomach is long established, and figurative uses (a bloated bureaucracy) followed."
           }
         ],
         "pronunciation": {
           "slowIpa": "/aɪ æm soʊ ˈbloʊtɪd/",
           "fastIpa": "/aɪ əm soʊ ˈbloʊɾɪd/",
-          "carefulSpeakerGuide": "I AM so BLOAT-ed",
+          "carefulSpeakerGuide": "i AM so / BLOAT-id",
           "fastSpeechFeatures": [
-            "\"Am\" reduces to [əm] in fluent delivery, clinging to \"I.\"",
-            "The /t/ in \"bloated\" flaps between vowels: [ˈbloʊɾɪd]."
+            "\"bloated\": the t between a stressed vowel and an unstressed vowel becomes a flap, so it sounds like \"BLOH-did\" [ˈbloʊɾɪd].",
+            "\"am\": unless stressed for emphasis, it weakens to [əm].",
+            "\"so\" keeps its full diphthong [oʊ] because it carries the emotional emphasis."
           ],
-          "intonationAndChunking": "I am so bloated ↘. One heavy thought group; the fall lands on BLOAT-ed like a verdict on the pizza.",
-          "keyDifference": "Careful delivery keeps \"am\" full and the /t/ crisp; fluent delivery shrinks am to a schwa and flaps the /t/, so bloated carries the whole complaint."
+          "intonationAndChunking": "I am so ↗ / BLOATED ↘ — the focus is on \"bloated\", with a strong fall; \"so\" often gets an extra stretch for drama.",
+          "keyDifference": "Carefully, \"am\" is full [æm] and \"bloated\" has a true t; fluently, \"am\" reduces to [əm] (or the speaker just says \"I'm\") and the t in \"bloated\" flaps to [ɾ]."
         },
-        "naturalSpeechIpa": "/aɪ əm soʊ ˈbloʊɾɪd/",
         "grammar": {
-          "structure": "Copular clause: subject I + present-tense am + adjective phrase \"so bloated\" as subject complement, describing a current bodily state.",
+          "structure": "Single main clause: subject \"I\" + linking verb \"am\" + intensifier \"so\" + predicate adjective \"bloated\".",
           "points": [
             {
-              "label": "Uncontracted am for deliberate emphasis",
-              "excerpt": "I am",
-              "explanation": "Conversation usually contracts this to I'm. Keeping I am in full slows the sentence down and makes it an announcement — the grammar itself performs her dismay."
+              "label": "Linking verb + predicate adjective",
+              "excerpt": "am so bloated",
+              "explanation": "\"Be\" links the subject to a state described by the participial adjective \"bloated\"; it reports how she feels right now, not an action done to her, so it is not a passive."
             },
             {
-              "label": "Past-participle adjective for a bodily state",
-              "excerpt": "bloated",
-              "explanation": "Bloated is the participle of the verb bloat used as an adjective: her stomach has been swollen by the meal and remains in that state. English uses this pattern for many body states: tired, stuffed, dehydrated."
+              "label": "Intensifier \"so\"",
+              "excerpt": "so bloated",
+              "explanation": "\"So\" without a following that-clause is an emotional intensifier typical of speech; \"very bloated\" would sound flatter and more clinical."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a young woman slumped on a couch clutching her visibly full stomach, an empty pizza box on the coffee table in front of her, miserable expression, medium shot, natural indoor light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman in her twenties slumped on a couch in a cozy apartment, one hand pressed to her visibly full stomach, face scrunched in discomfort, an empty pizza box and crusts on the coffee table in front of her. Medium shot at eye level, warm evening lamp light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ əm soʊ ˈbloʊɾɪd/"
       }
     },
     {
       "id": "02",
       "text": "My stomach is killing me.",
       "speaker": "Betty",
-      "ipa": "/maɪ ˈstʌmək ɪz ˈkɪlɪŋ mi/",
+      "ipa": "/maɪ ˈstʌməkɪz ˈkɪlɪŋ mi/",
       "image": "rednote/betty-ep09/02.webp",
       "sourcePanels": [
         2,
@@ -95,73 +95,84 @@
       ],
       "focus": "is killing me",
       "analysis": {
-        "translation": "我的肚子疼死我了。",
+        "translation": "我胃疼死了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is a signature American complaint formula. \"Is killing me\" is hyperbolic present progressive that Americans attach to any aching body part or tormenting situation; nobody hears it as literal, and it is far more common in speech than a clinical \"my stomach hurts badly.\"",
+          "status": "shared",
+          "explanation": "Yes — a completely natural, informal complaint in American and other varieties of English.",
           "evidence": [
-            "\"My back is killing me\" / \"These shoes are killing me\" is a fixed American pattern for pain complaints",
-            "The progressive aspect makes the pain an ongoing live event rather than a static fact",
-            "\"Stomach\" used loosely for the whole belly is normal American usage, not a medical error"
+            "\"X is killing me\" is the standard informal hyperbole for something causing a lot of pain or annoyance.",
+            "\"My stomach\" is how Americans refer to pain anywhere in the belly, not just the organ itself.",
+            "The progressive \"is killing\" presents the pain as ongoing right now, which is the idiomatic form; \"My stomach kills me\" would be wrong."
           ]
         },
         "terms": [
           {
-            "term": "is killing me",
-            "chinese": "疼（折磨）死我了",
-            "ipa": "/ɪz ˈkɪlɪŋ mi/",
-            "originalMeaning": "A hyperbolic formula: a body part or situation is personified as actively murdering the speaker. It converts a pain report into a small drama and invites sympathy; the subject can be almost anything — a back, a headache, suspense, curiosity.",
+            "term": "something is killing me",
+            "chinese": "……让我难受死了；……要了我的命",
+            "ipa": "/ˈsʌmθɪŋ ɪz ˈkɪlɪŋ mi/",
+            "originalMeaning": "An informal hyperbole meaning something hurts a lot or is very annoying or tiring; literally, something is causing one's death. Here it says her stomach pain is intense.",
             "synonyms": [
-              "is murder",
-              "is killing my back (etc.)",
-              "hurts like crazy"
+              "is really hurting me",
+              "is driving me crazy"
             ],
             "antonyms": [
-              "feels fine",
-              "doesn't bother me at all"
+              "feels fine"
             ],
             "examples": [
-              "These new boots are killing me.",
-              "The suspense is killing me — just tell me who won."
+              "These new shoes are killing me — I can't wait to take them off.",
+              "The suspense is killing me, just tell me what happened."
             ],
-            "historicalEvolution": "Kill is Old English cwellan, originally \"to strike or torment\" before it narrowed to causing death. The hyperbolic present-progressive complaint is a modern conversational formula, part of English's long tradition of comic exaggeration about the body."
+            "historicalEvolution": "Hyperbolic uses of kill for pain, exhaustion or overwhelming amusement have been common in colloquial English since at least the 19th century; the progressive \"is killing me\" became the standard conversational form."
+          },
+          {
+            "term": "stomach",
+            "chinese": "肚子；胃",
+            "ipa": "/ˈstʌmək/",
+            "originalMeaning": "The organ where food is digested, and in everyday speech the whole belly area; here it refers to general abdominal pain.",
+            "synonyms": [
+              "belly",
+              "tummy",
+              "gut"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My stomach has been growling since ten, so let's get lunch.",
+              "She gets a nervous stomach before every presentation."
+            ],
+            "historicalEvolution": "From Old French estomac, from Latin stomachus and Greek stomachos (gullet, originally from stoma, mouth); in English since the 14th century, with the broad belly sense developing in everyday use."
           }
         ],
         "pronunciation": {
           "slowIpa": "/maɪ ˈstʌmək ɪz ˈkɪlɪŋ mi/",
-          "fastIpa": "/maɪ ˈstʌmək ɪz ˈkɪlɪŋ mi/",
-          "carefulSpeakerGuide": "My STOM-ach is KILL-ing me",
+          "fastIpa": "/maɪ ˈstʌməkɪz ˈkɪlɪŋ mi/",
+          "carefulSpeakerGuide": "my STUM-uck / is KILL-ing me",
           "fastSpeechFeatures": [
-            "The final -ing of \"killing\" is often fronted to [ɪn] in casual American speech: [ˈkɪlɪn].",
-            "\"Is\" links stomach and killing into one flowing group with no pauses."
+            "\"stomach is\": the final k links straight into the vowel of \"is\", giving \"STUM-uh-kiz\" [ˈstʌməkɪz].",
+            "\"stomach\": the ch is pronounced [k] and the second syllable reduces to schwa [ək].",
+            "\"me\": unstressed and short at the end, [mi], with the pitch already falling."
           ],
-          "intonationAndChunking": "My stomach is killing me ↘. One groaning thought group; pitch peaks on KILL-ing and slides down on \"me,\" the victim.",
-          "keyDifference": "Careful and fluent versions stay close; the fluent one may soften -ing to -in' and leans harder on the dramatic fall."
+          "intonationAndChunking": "My STOMach / is KILLing me ↘ — the main focus falls on \"killing\", the new information; \"stomach\" carries a secondary accent.",
+          "keyDifference": "Carefully, \"stomach\" and \"is\" are separate words; fluently, they merge into one chunk [ˈstʌməkɪz] and \"me\" is tucked onto the end of \"killing\"."
         },
-        "naturalSpeechIpa": "/maɪ ˈstʌmək ɪz ˈkɪlɪŋ mi/",
         "grammar": {
-          "structure": "Present-progressive clause: subject \"My stomach\" + is killing + object me. The body part is grammatically the agent; the speaker is the affected object.",
+          "structure": "Single main clause: subject \"My stomach\" + present progressive verb phrase \"is killing\" + object \"me\".",
           "points": [
             {
-              "label": "Body part as subject, self as object",
-              "excerpt": "My stomach is killing me",
-              "explanation": "English pain talk often promotes the body part to subject and demotes the sufferer to object (My head is pounding, My feet are killing me). The alternative \"I have a stomachache\" is flatter and more clinical; this arrangement dramatizes the pain as an attack."
-            },
-            {
-              "label": "Progressive for a pain in progress",
-              "excerpt": "is killing",
-              "explanation": "The progressive marks the torment as unfolding now. A simple present (\"kills\") would sound like a habitual or general truth; is killing keeps the camera on the current wave of pain."
+              "label": "Present progressive for an ongoing state",
+              "excerpt": "is killing me",
+              "explanation": "The progressive frames the pain as happening at this moment and temporary; the simple present \"kills me\" would sound like a general habit and is not used in this idiom."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a young woman doubled over on a couch, both hands pressed to her stomach, face scrunched in exaggerated pain, medium shot, natural indoor light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman doubled over on the edge of her bed, both hands clutching her stomach, wincing in pain, a half-eaten slice of pizza on a plate beside her. Medium close-up from a slightly low angle, soft natural window light in a bedroom. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/maɪ ˈstʌməkɪz ˈkɪlɪŋ mi/"
       }
     },
     {
       "id": "03",
       "text": "I think I'm lactose intolerant.",
       "speaker": "Betty",
-      "ipa": "/aɪ θɪŋk aɪm ˈlæktoʊs ɪnˈtɑlərənʔ/",
+      "ipa": "/aɪ ˈθɪŋkaɪm ˈlæktoʊsɪnˈtɑlərənʔ/",
       "image": "rednote/betty-ep09/03.webp",
       "sourcePanels": [
         5,
@@ -171,12 +182,12 @@
       "analysis": {
         "translation": "我觉得我乳糖不耐受。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American English, and practically a survival sentence: \"I'm lactose intolerant\" is what Americans say to servers, hosts, and baristas. Prefacing it with \"I think\" turns the diagnosis into a hedge — she is self-diagnosing from symptoms, and the grammar honestly marks that uncertainty.",
+          "status": "shared",
+          "explanation": "Yes — natural, standard wording in American English and elsewhere; it is how people casually self-diagnose a dairy problem.",
           "evidence": [
-            "\"Lactose intolerant\" is the standard American adjective phrase; the noun form is \"lactose intolerance\"",
-            "\"I think\" as a softener before a self-diagnosis is typical American hedging, not literal thinking",
-            "The sentence is the exact script Americans use at coffee shops when ordering oat milk"
+            "\"lactose intolerant\" is the everyday term Americans use, not just a medical one; people say it about themselves all the time.",
+            "\"I think\" + clause without \"that\" is the normal spoken way to hedge a guess.",
+            "The predicate adjective form \"I'm lactose intolerant\" is far more common in speech than the noun \"I have lactose intolerance.\""
           ]
         },
         "terms": [
@@ -184,151 +195,130 @@
             "term": "lactose intolerant",
             "chinese": "乳糖不耐受的",
             "ipa": "/ˈlæktoʊs ɪnˈtɑlərənt/",
-            "originalMeaning": "Unable to digest lactose, the sugar in milk, because the body produces too little of the enzyme lactase; the result is bloating, cramps, and gas after dairy. Intolerant here is the medical sense of \"cannot tolerate,\" not the social sense of bigotry.",
+            "originalMeaning": "Unable to digest lactose, the sugar in milk, so that dairy causes bloating, cramps or diarrhea. Here she guesses it explains her stomach trouble.",
             "synonyms": [
-              "lactose sensitive",
-              "unable to digest dairy"
+              "unable to digest dairy",
+              "sensitive to dairy"
             ],
             "antonyms": [
-              "lactose tolerant",
-              "fine with dairy"
+              "lactose tolerant"
             ],
             "examples": [
-              "I'm lactose intolerant, so I'll have the oat-milk latte.",
-              "Many adults become lactose intolerant without realizing it."
+              "My dad is lactose intolerant, so he takes a pill before he eats ice cream.",
+              "Are you lactose intolerant, or do you just not like milk?"
             ],
-            "historicalEvolution": "Lactose is built from Latin lac, \"milk,\" plus the sugar suffix -ose. The condition's name was coined as nutritional science identified the enzyme deficiency in the twentieth century, and the adjective phrase has since become everyday vocabulary."
-          },
-          {
-            "term": "I think",
-            "chinese": "我觉得（八成是；软化语气的推测）",
-            "ipa": "/aɪ θɪŋk/",
-            "originalMeaning": "Before a statement about oneself, I think usually signals an inference or suspicion rather than a considered opinion: \"I think I'm getting sick,\" \"I think I left the stove on.\" It lowers the claim's certainty on purpose.",
-            "synonyms": [
-              "I suspect",
-              "I'm pretty sure",
-              "I have a feeling"
-            ],
-            "antonyms": [
-              "I know for a fact",
-              "I've been diagnosed"
-            ],
-            "examples": [
-              "I think I'm coming down with a cold.",
-              "I think I ordered the wrong size."
-            ],
-            "historicalEvolution": "Think descends from Old English þencan. The parenthetical softening use of I think is centuries old: an originally full clause (\"I think that...\") eroded into a movable hedge that now mostly calibrates confidence."
+            "historicalEvolution": "\"Lactose\" (from Latin lac, lactis, milk) dates from the 19th century; \"lactose intolerance\" as a medical term spread in the mid-20th century, and the adjective phrase became everyday vocabulary as dairy-free products grew popular."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ θɪŋk aɪm ˈlæktoʊs ɪnˈtɑlərənt/",
-          "fastIpa": "/aɪ θɪŋk aɪm ˈlæktoʊs ɪnˈtɑlərənʔ/",
-          "carefulSpeakerGuide": "I THINK I'm LAC-tose in-TOL-er-ant",
+          "slowIpa": "/aɪ ˈθɪŋk aɪm ˈlæktoʊs ɪnˈtɑlərənt/",
+          "fastIpa": "/aɪ ˈθɪŋkaɪm ˈlæktoʊsɪnˈtɑlərənʔ/",
+          "carefulSpeakerGuide": "i THINK i'm / LAC-tose in-TOL-er-ant",
           "fastSpeechFeatures": [
-            "The final /t/ of \"intolerant\" is glottalized at the pause: [ɪnˈtɑlərənʔ].",
-            "\"I think I'm\" compresses into a quick run-up before the heavy medical term."
+            "\"think I'm\": the k links into the vowel of \"I'm\", giving \"THING-kime\" [ˈθɪŋkaɪm].",
+            "\"lactose intolerant\": the s links directly into the next vowel, [ˈlæktoʊsɪn].",
+            "\"intolerant\": the final t is usually a glottal stop or unreleased, [ɪnˈtɑlərənʔ].",
+            "\"intolerant\": American English uses [ɑ] in the stressed syllable \"TOL\", not British [ɒ]."
           ],
-          "intonationAndChunking": "I think / I'm lactose intolerant ↘. The hedge is a light lead-in; the diagnostic weight falls on LAC-tose in-TOL-erant.",
-          "keyDifference": "Careful delivery pronounces intolerant in full with a released final /t/; fluent delivery glottalizes that /t/ and rushes the hedge so the diagnosis lands as one block."
+          "intonationAndChunking": "I think I'm ↗ / LACtose inTOLerant ↘ — \"I think I'm\" is a quick, low lead-in; the focus is on \"lactose intolerant\", with the main fall on \"TOL\".",
+          "keyDifference": "Carefully, each word is separate and the final t is released; fluently, \"I think I'm\" runs together as one unstressed chunk and \"intolerant\" ends with a glottal stop."
         },
-        "naturalSpeechIpa": "/aɪ θɪŋk aɪm ˈlæktoʊs ɪnˈtɑlərənʔ/",
         "grammar": {
-          "structure": "Main clause \"I think\" + an embedded declarative clause \"I'm lactose intolerant\" (that omitted) as its object; the embedded clause is a copular sentence with the adjective phrase lactose intolerant as complement.",
+          "structure": "Main clause \"I think\" + object clause with zero \"that\": \"I'm lactose intolerant\" (subject + linking verb + compound adjective phrase).",
           "points": [
             {
-              "label": "Hedging main clause over an embedded claim",
-              "excerpt": "I think I'm lactose intolerant",
-              "explanation": "The grammar stacks two clauses so the medical claim sits one level down, under I think. That subordination is exactly how the uncertainty is encoded: the sentence asserts her suspicion, not the condition itself."
+              "label": "Zero \"that\" after a verb of thinking",
+              "excerpt": "I think I'm",
+              "explanation": "The complement clause follows \"think\" with no \"that\", the normal spoken pattern; \"I think\" works as a hedge that marks this as a guess rather than a diagnosis."
             },
             {
-              "label": "Noun used as pre-adjective modifier",
+              "label": "Noun + adjective compound as predicate",
               "excerpt": "lactose intolerant",
-              "explanation": "Lactose, a noun, modifies the adjective intolerant to say what cannot be tolerated. The full identity statement would be \"I am lactose intolerant\"; dropping be here is impossible, which is why the contraction I'm carries it."
+              "explanation": "\"Lactose\" names what she cannot tolerate and modifies the adjective \"intolerant\", much like \"gluten-free\" or \"sugar-free\"; it replaces the longer \"intolerant of lactose.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a young woman thoughtfully rubbing her stomach while eyeing a glass of milk with suspicion, as if reaching a self-diagnosis, medium shot, natural kitchen light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman sitting at a kitchen table holding her stomach with one hand and frowning at a greasy, cheese-covered pizza slice she holds in the other, a glass of milk nearby, her expression thoughtful and suspicious. Medium shot, soft afternoon daylight from a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈθɪŋkaɪm ˈlæktoʊsɪnˈtɑlərənʔ/"
       }
     },
     {
       "id": "04",
       "text": "Too much cheese.",
       "speaker": "Betty",
-      "ipa": "/tu mʌtʃ tʃiz/",
+      "ipa": "/tu ˈmʌtʃ ˈtʃiz/",
       "image": "rednote/betty-ep09/04.webp",
       "sourcePanels": [
         7
       ],
       "focus": "Too much",
       "analysis": {
-        "translation": "芝士吃太多了。",
+        "translation": "奶酪吃太多了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American English as a fragment: a verbless verdict delivered while surveying the evidence. Americans constantly speak in such elliptical fragments (\"Too much cheese,\" \"Worth it,\" \"Never again\") when the full sentence is obvious from the scene.",
+          "status": "shared",
+          "explanation": "Yes — a natural spoken fragment in any variety of English; in context it clearly means \"I ate too much cheese.\"",
           "evidence": [
-            "\"Too much\" + uncountable noun is the correct American quantity frame; cheese is treated as a mass noun here",
-            "Fragment verdicts after a mishap are a staple of American conversational style",
-            "The missing verb (\"I ate\") is recoverable from context, which is exactly when American English allows the ellipsis"
+            "Verbless fragments like \"Too much cheese.\" are normal in speech when the situation supplies the missing subject and verb.",
+            "\"Too much\" + uncountable noun correctly marks an excess that caused a problem.",
+            "\"cheese\" is uncountable here, so \"much\" (not \"many\") is required."
           ]
         },
         "terms": [
           {
             "term": "too much",
-            "chinese": "太多了（接不可数名词）",
-            "ipa": "/tu mʌtʃ/",
-            "originalMeaning": "An excessive quantity of something uncountable — cheese, sugar, noise, work. Its countable partner is too many (too many slices). The judgment built into too is that the amount crossed a line from plenty into problem.",
+            "chinese": "太多",
+            "ipa": "/ˈtu ˈmʌtʃ/",
+            "originalMeaning": "More of something than is good or acceptable, used with uncountable nouns (too much sugar) or alone (that's too much); here it names the cause of her pain: an excess of cheese.",
             "synonyms": [
-              "an excessive amount of",
-              "way too much",
-              "more than enough"
+              "an excess of",
+              "way too much"
             ],
             "antonyms": [
               "too little",
-              "not enough",
-              "just the right amount"
+              "not enough"
             ],
             "examples": [
-              "There's too much salt in this soup.",
-              "He put too much cheese on the nachos — if that's even possible."
+              "I put too much salt in the soup, so I added more water.",
+              "There's too much traffic to make it there by six."
             ],
-            "historicalEvolution": "Much comes from Old English mycel, \"great in amount.\" The too much / too many split mirrors the mass–count distinction that hardened in English over the medieval period; too itself (originally the stressed form of to) added the sense of excess."
+            "historicalEvolution": "Too developed from the stressed form of the preposition to in Old English, gaining the sense of excess in Middle English; \"too much\" has been a fixed pairing since then."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/tu mʌtʃ tʃiz/",
-          "fastIpa": "/tu mʌtʃ tʃiz/",
-          "carefulSpeakerGuide": "TOO MUCH CHEESE",
+          "slowIpa": "/ˈtu ˈmʌtʃ ˈtʃiz/",
+          "fastIpa": "/tu ˈmʌtʃ ˈtʃiz/",
+          "carefulSpeakerGuide": "TOO MUCH / CHEESE",
           "fastSpeechFeatures": [
-            "\"Much cheese\" runs its two affricates together: [mʌtʃ tʃiz], often heard as one continuous hiss.",
-            "All three words carry weight; nothing reduces in this verdict-length fragment."
+            "\"much cheese\": the two ch sounds meet; the first is often held without a full release, so it sounds like one long [tʃ] before \"cheese\".",
+            "\"cheese\": the final s is voiced [z], not [s]."
           ],
-          "intonationAndChunking": "Too much cheese ↘. A single falling verdict; the pitch drops like a gavel on CHEESE.",
-          "keyDifference": "Careful and fluent delivery are nearly identical — the fragment is already compressed to its three essential beats."
+          "intonationAndChunking": "Too MUCH CHEESE ↘ — the focus is on \"cheese\" as the culprit; \"much\" also carries stress, giving a regretful, falling contour.",
+          "keyDifference": "Carefully, all three words get full stress; fluently, \"too\" is lighter and the [tʃ] of \"much\" blends into the [tʃ] of \"cheese\"."
         },
-        "naturalSpeechIpa": "/tu mʌtʃ tʃiz/",
         "grammar": {
-          "structure": "A verbless fragment: quantifier phrase \"too much\" + mass noun cheese. The full clause (\"I ate too much cheese\" or \"That was too much cheese\") is ellipted.",
+          "structure": "Verbless noun phrase: degree modifier \"Too\" + quantifier \"much\" + uncountable noun \"cheese\"; the subject and verb are understood from context.",
           "points": [
-            {
-              "label": "too much with a mass noun",
-              "excerpt": "Too much cheese",
-              "explanation": "Cheese here is uncountable (a substance, not slices), so much is required; \"too many cheese\" would be a classic learner error. Too many would need a countable plural: too many slices of cheese."
-            },
             {
               "label": "Ellipsis of subject and verb",
               "excerpt": "Too much cheese.",
-              "explanation": "The fragment works because the scene supplies the missing clause. English permits this reduction in conversation when recovery is effortless — the grammar of the fragment is a deliberate, economical choice, not a mistake."
+              "explanation": "The full thought is \"I ate too much cheese\" or \"That was too much cheese\"; dropping the clause is normal when the speaker is diagnosing a cause aloud."
+            },
+            {
+              "label": "\"much\" with an uncountable noun",
+              "excerpt": "much cheese",
+              "explanation": "\"Cheese\" is uncountable here, so it takes \"much\"; with a countable noun she would say \"too many slices.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a young woman staring down at a pizza buried under an excessive blanket of melted cheese, one eyebrow raised in rueful judgment, medium close-up, natural indoor light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: close shot of a pizza being lifted from a box, long strings of melted cheese stretching between slices, a young woman's regretful face in soft focus behind it as she holds her stomach. Shallow depth of field, warm indoor lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/tu ˈmʌtʃ ˈtʃiz/"
       }
     },
     {
       "id": "05",
       "text": "I really need to cut back on dairy.",
       "speaker": "Betty",
-      "ipa": "/aɪ ˈrɪli nid tə kʌt bæk ɑn ˈdɛri/",
+      "ipa": "/aɪ ˈrɪli ˈnitə ˈkʌʔ ˈbækɑn ˈdɛri/",
       "image": "rednote/betty-ep09/05.webp",
       "sourcePanels": [
         9,
@@ -336,93 +326,91 @@
       ],
       "focus": "cut back on",
       "analysis": {
-        "translation": "我真的得少吃点奶制品了。",
+        "translation": "我真得少吃点奶制品了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American English, the classic resolution sentence. \"Cut back on\" is the everyday American phrasal verb for reducing a habit (spending, sugar, screen time), and dairy is the standard American collective noun for milk products, familiar from every grocery store's dairy aisle.",
+          "status": "shared",
+          "explanation": "Yes — natural, everyday wording in American English and other varieties, the standard way to talk about reducing something in your diet.",
           "evidence": [
-            "\"Cut back on\" is the default American verb for scaling down consumption without quitting entirely",
-            "\"Dairy\" as a mass noun for milk, cheese, butter, and yogurt is standard American usage",
-            "\"Really need to\" stacks intensifier on obligation, the natural grammar of a freshly made resolution"
+            "\"cut back on\" is the usual phrasal verb for reducing (not eliminating) something you consume.",
+            "\"dairy\" used alone as a noun for milk products is very common in American health and diet talk.",
+            "\"really need to\" is the normal conversational way to express a strong personal resolution."
           ]
         },
         "terms": [
           {
             "term": "cut back on",
-            "chinese": "减少，削减（摄入/开支）",
-            "ipa": "/kʌt bæk ɑn/",
-            "originalMeaning": "To reduce the amount of something you consume, spend, or do — without stopping completely. It implies a habit being trimmed, like pruning a plant (its original image). The stronger cut out means eliminating something entirely.",
+            "chinese": "减少；少吃/少用",
+            "ipa": "/ˈkʌt ˈbæk ɑn/",
+            "originalMeaning": "To reduce the amount of something you use, eat, spend or do, without stopping completely; here, to eat less dairy.",
             "synonyms": [
-              "scale back",
+              "cut down on",
               "reduce",
-              "ease up on"
+              "scale back"
             ],
             "antonyms": [
-              "cut out (stronger: eliminate)",
-              "stock up on",
-              "indulge in"
+              "increase",
+              "load up on"
             ],
             "examples": [
-              "We're cutting back on takeout to save for the trip.",
-              "The doctor told him to cut back on caffeine."
+              "I'm trying to cut back on coffee, so I'm down to one cup a day.",
+              "The company had to cut back on travel this year."
             ],
-            "historicalEvolution": "Cut back began in gardening: pruning a plant's growth back. The figurative extension to budgets and habits is a twentieth-century development, and the three-word phrasal verb cut back on is now the fixed form for consumption."
+            "historicalEvolution": "Cut back first meant to prune plants by cutting shoots back; the general sense of reducing spending or consumption developed in the 20th century, with \"on\" introducing what is reduced."
           },
           {
             "term": "dairy",
-            "chinese": "奶制品",
+            "chinese": "奶制品；乳制品",
             "ipa": "/ˈdɛri/",
-            "originalMeaning": "Milk and everything made from it — cheese, butter, yogurt, cream — treated as one category. As a mass noun it takes no plural and no article in general statements; in a supermarket it also names the department where these live.",
+            "originalMeaning": "Milk and foods made from milk, such as cheese, butter and yogurt; also a farm or business producing them. Here it means dairy foods as a category.",
             "synonyms": [
               "dairy products",
               "milk products"
             ],
-            "antonyms": [
-              "dairy-free alternatives",
-              "plant-based substitutes"
-            ],
+            "antonyms": [],
             "examples": [
-              "Since cutting out dairy, her skin has cleared up.",
-              "The dairy aisle is at the back of the store."
+              "She's been off dairy for a month and says her skin is clearer.",
+              "Does this sauce have any dairy in it?"
             ],
-            "historicalEvolution": "Dairy comes from Middle English deierie, the room where milk was processed, built on deie, a dairymaid (from Old English dǣge, a kneader of dough). The place name became the product category as food retail organized itself."
+            "historicalEvolution": "From Middle English deierie, from deie (a female servant, especially one who made butter and cheese) + -ery; the word first meant the room or farm where milk was processed, and the food-category sense is a later extension."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ ˈrɪli nid tu kʌt bæk ɑn ˈdɛri/",
-          "fastIpa": "/aɪ ˈrɪli nid tə kʌt bæk ɑn ˈdɛri/",
-          "carefulSpeakerGuide": "I REAL-ly NEED to CUT BACK on DAIR-y",
+          "slowIpa": "/aɪ ˈrɪli ˈnid tu ˈkʌt ˈbæk ɑn ˈdɛri/",
+          "fastIpa": "/aɪ ˈrɪli ˈnitə ˈkʌʔ ˈbækɑn ˈdɛri/",
+          "carefulSpeakerGuide": "i REAL-ly NEED to / cut BACK on / DAIR-y",
           "fastSpeechFeatures": [
-            "\"Need to\" reduces its to to [tə]: [nid tə].",
-            "\"Cut back\" links as one verb unit with the /t/ of cut glottalized or held before /b/: [kʌt̚ bæk]."
+            "\"need to\": the d merges with the t of the weak \"to\", giving \"NEE-tuh\" [ˈnitə].",
+            "\"cut back\": the t is a glottal stop before the b, [kʌʔ bæk].",
+            "\"back on\": the k links into the vowel, \"BACK-on\" [ˈbækɑn].",
+            "\"dairy\": American [ˈdɛri], with the r fully pronounced."
           ],
-          "intonationAndChunking": "I really need to / cut back on dairy ↘. Two thought groups: resolve first, then the target habit with a firm fall.",
-          "keyDifference": "Careful delivery gives \"to\" a full [tu] and separates cut and back; fluent delivery shrinks to and fuses the phrasal verb, so the vow lands as one rhythmic push."
+          "intonationAndChunking": "I REALly NEED to / cut BACK on DAIRy ↘ — two thought groups; the focus is on \"dairy\", with a secondary accent on \"need\".",
+          "keyDifference": "Carefully, \"need to\" has two separate consonants and \"cut\" ends in a released t; fluently, \"need to\" becomes [ˈnitə] and \"cut back on\" runs together with a glottal stop."
         },
-        "naturalSpeechIpa": "/aɪ ˈrɪli nid tə kʌt bæk ɑn ˈdɛri/",
         "grammar": {
-          "structure": "Declarative clause: subject I + intensifier really + semi-modal need to + phrasal verb cut back on + object dairy.",
+          "structure": "Single main clause: subject \"I\" + adverb \"really\" + semi-modal \"need to\" + phrasal-prepositional verb \"cut back on\" + object \"dairy\".",
           "points": [
             {
-              "label": "need to as a semi-modal of obligation",
-              "excerpt": "I really need to",
-              "explanation": "Need to works like must or have to but conjugates like an ordinary verb and takes the intensifier really naturally. The obligation here is self-imposed — a health resolution — which need to expresses better than the external-command flavor of must."
+              "label": "need to + infinitive",
+              "excerpt": "really need to",
+              "explanation": "\"Need to\" expresses an internal necessity; \"really\" strengthens it into a resolution. \"Must\" would sound formal or stiff here, and \"should\" would sound weaker."
             },
             {
-              "label": "Three-part phrasal verb with its object",
+              "label": "Phrasal-prepositional verb + object",
               "excerpt": "cut back on dairy",
-              "explanation": "Cut back on is inseparable in this sense: the object follows the whole unit, and neither cut on dairy nor cut dairy back is possible. The particle on is what turns pruning into reducing a consumption habit."
+              "explanation": "\"Cut back\" means reduce, and \"on\" introduces what is reduced; the object must follow \"on\" (\"cut back on dairy\", not \"cut dairy back\")."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a young woman pushing a plate of cheese away across a table with a determined, resolved expression, chin lifted, medium shot, natural kitchen light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman standing at an open refrigerator, holding a block of cheese in one hand and a carton of milk in the other, looking at them with reluctant determination as if deciding to give them up. Medium shot, cool light from the fridge mixed with warm kitchen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈrɪli ˈnitə ˈkʌʔ ˈbækɑn ˈdɛri/"
       }
     },
     {
       "id": "06",
       "text": "It's a total nightmare.",
       "speaker": "Betty",
-      "ipa": "/ɪts ə ˈtoʊɾəl ˈnaɪtmer/",
+      "ipa": "/ɪtsə ˈtoʊɾəl ˈnaɪʔˌmɛr/",
       "image": "rednote/betty-ep09/06.webp",
       "sourcePanels": [
         11,
@@ -430,74 +418,94 @@
       ],
       "focus": "nightmare",
       "analysis": {
-        "translation": "这简直就是一场噩梦。",
+        "translation": "这简直是噩梦。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American English. Calling a miserable situation \"a total nightmare\" is a stock American verdict, used for traffic, travel days, software updates, and digestive disasters alike; the metaphor is so standard that no one pictures an actual bad dream.",
+          "status": "shared",
+          "explanation": "Yes — natural informal English; \"a total nightmare\" is a very common hyperbole in American speech and elsewhere.",
           "evidence": [
-            "\"A total nightmare\" is a fixed American complaint formula with intensifier total",
-            "Nightmare for any awful experience (not just dreams) is fully conventional in American speech",
-            "The present-tense copula frames the ongoing situation, not a past event"
+            "\"nightmare\" is routinely used for any very unpleasant or difficult situation, not just bad dreams.",
+            "\"total\" as an intensifier before a noun (\"a total nightmare\", \"a total mess\") is typical of casual speech.",
+            "\"It's\" refers back to the situation just described (giving up dairy), which is the normal way to evaluate a prospect."
           ]
         },
         "terms": [
           {
             "term": "nightmare",
-            "chinese": "噩梦；糟透了的经历",
-            "ipa": "/ˈnaɪtmer/",
-            "originalMeaning": "Originally a terrifying dream. By extension, any experience that feels like one: chaotic, distressing, and hard to escape. It is the go-to noun for a situation that keeps getting worse while you are stuck inside it.",
+            "chinese": "噩梦；极其糟糕的事",
+            "ipa": "/ˈnaɪtˌmɛr/",
+            "originalMeaning": "A frightening dream, and by extension any extremely unpleasant, difficult or stressful situation; here, the prospect of giving up dairy.",
             "synonyms": [
-              "ordeal",
               "disaster",
-              "hellish experience"
+              "ordeal",
+              "hell"
             ],
             "antonyms": [
-              "dream come true",
-              "breeze",
-              "piece of cake"
+              "dream",
+              "breeze"
             ],
             "examples": [
-              "The flight home was a total nightmare — two delays and a lost bag.",
-              "Moving day turned into a nightmare when the elevator broke."
+              "Getting a parking spot downtown on Saturday is a nightmare.",
+              "The move was a nightmare, but we finally unpacked."
             ],
-            "historicalEvolution": "The mare in nightmare is not a horse: it is the Old English mare, a demon believed to sit on sleepers' chests and suffocate them. The dream sense came first; the waking-experience metaphor grew from it in the nineteenth century and is now the dominant everyday use."
+            "historicalEvolution": "From night + mare, an Old English word for an evil spirit believed to sit on sleepers and cause suffocating dreams; it came to mean a bad dream by the 16th century and a horrible experience later."
+          },
+          {
+            "term": "total",
+            "chinese": "彻头彻尾的；完全的",
+            "ipa": "/ˈtoʊtəl/",
+            "originalMeaning": "Complete or absolute, used informally before a noun to intensify it (a total waste, a total stranger); here it makes \"nightmare\" stronger.",
+            "synonyms": [
+              "complete",
+              "absolute",
+              "utter"
+            ],
+            "antonyms": [
+              "partial",
+              "minor"
+            ],
+            "examples": [
+              "That meeting was a total waste of time.",
+              "I felt like a total idiot when I called him the wrong name."
+            ],
+            "historicalEvolution": "From Old French total, from Medieval Latin totalis, from Latin totus (whole); the emphatic use before evaluative nouns is a long-standing colloquial extension."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪts ə ˈtoʊtəl ˈnaɪtmɛr/",
-          "fastIpa": "/ɪts ə ˈtoʊɾəl ˈnaɪtmer/",
-          "carefulSpeakerGuide": "It's a TO-tal NIGHT-mare",
+          "slowIpa": "/ɪts ə ˈtoʊtəl ˈnaɪtˌmɛr/",
+          "fastIpa": "/ɪtsə ˈtoʊɾəl ˈnaɪʔˌmɛr/",
+          "carefulSpeakerGuide": "it's a TO-tal / NIGHT-mare",
           "fastSpeechFeatures": [
-            "The /t/ in \"total\" flaps: [ˈtoʊɾəl].",
-            "\"It's a\" compresses into a two-beat run-up [ɪts ə] before the content words."
+            "\"total\": the middle t flaps, so it sounds like \"TOE-dul\" [ˈtoʊɾəl].",
+            "\"nightmare\": the t before m is a glottal stop, [ˈnaɪʔmɛr].",
+            "\"It's a\": runs together as one weak chunk, [ɪtsə]."
           ],
-          "intonationAndChunking": "It's a total nightmare ↘. One verdict-shaped thought group; peaks on TO-tal and NIGHT-mare with a weary fall.",
-          "keyDifference": "Careful delivery releases the /t/ in total and the final /r/ crisply; fluent delivery flaps the /t/ and lets nightmare carry the sentence."
+          "intonationAndChunking": "It's a TOtal / NIGHTmare ↘ — focus on \"nightmare\", with emphatic stress on \"total\" as well.",
+          "keyDifference": "Carefully, \"total\" has a clear t and \"nightmare\" a released t; fluently, \"total\" is flapped and \"nightmare\" has a glottal stop."
         },
-        "naturalSpeechIpa": "/ɪts ə ˈtoʊɾəl ˈnaɪtmer/",
         "grammar": {
-          "structure": "Copular clause: subject It + contracted 's + noun-phrase complement \"a total nightmare,\" classifying the whole situation.",
+          "structure": "Single main clause: subject \"It\" (referring to the situation) + linking verb \"'s\" + noun phrase \"a total nightmare\".",
           "points": [
             {
-              "label": "Situation-referring it",
+              "label": "Pronoun referring to a situation",
               "excerpt": "It's",
-              "explanation": "It refers not to a single object but to the entire state of affairs — the bloating, the pain, the diagnosis. English uses this ambient it for situations, weather, and time alike."
+              "explanation": "\"It\" points back to the whole idea of cutting back on dairy, not to a specific object; \"That's a total nightmare\" would be an equally natural alternative."
             },
             {
-              "label": "Intensifier before a metaphorical noun",
+              "label": "Intensifying adjective in a noun phrase",
               "excerpt": "a total nightmare",
-              "explanation": "The article a makes the situation one instance of the class \"nightmares,\" and total certifies it as complete, no redeeming part. The pattern a total + disaster-noun is a reusable American verdict frame."
+              "explanation": "\"Total\" does not describe size but degree; it works like \"complete\" or \"absolute\" and is common in exaggerated complaints."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a young woman slumped in a chair looking utterly defeated, empty pizza box and a glass of milk on the table before her, dramatic weariness, medium shot, natural indoor light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman sitting on her kitchen floor with her back against the fridge, head tipped back in despair, holding a wedge of cheese to her chest as if mourning it. Medium shot, warm evening kitchen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪtsə ˈtoʊɾəl ˈnaɪʔˌmɛr/"
       }
     },
     {
       "id": "07",
       "text": "But life without cheese is not a life worth living.",
       "speaker": "Betty",
-      "ipa": "/bʌt laɪf wɪˈðaʊt tʃiz ɪz nɑɾ ə laɪf wɝθ ˈlɪvɪŋ/",
+      "ipa": "/bət ˈlaɪf wɪˈθaʊʔ ˈtʃiz ɪz ˈnɑɾə ˈlaɪf ˈwɝθ ˈlɪvɪŋ/",
       "image": "rednote/betty-ep09/07.webp",
       "sourcePanels": [
         14,
@@ -506,93 +514,96 @@
       ],
       "focus": "worth living",
       "analysis": {
-        "translation": "但是，没有芝士的人生，不值得活。",
+        "translation": "可是没有奶酪的人生，根本不值得过啊。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American English, playing on the earnest American motivational formula \"a life worth living.\" The sentence-initial But (talking herself out of her own resolution) and the worth + gerund construction are both idiomatic; the comedy is in applying a life-philosophy frame to cheese.",
+          "status": "shared",
+          "explanation": "Yes — natural, playful hyperbole built on the familiar phrase \"a life worth living\"; Americans would also say \"isn't a life worth living\" or \"Life without cheese isn't worth living.\"",
           "evidence": [
-            "\"A life worth living\" is a set American phrase from motivational and philosophical writing",
-            "\"Worth\" + gerund (worth living, worth trying) is the required pattern; \"worth to live\" would be a learner error",
-            "Sentence-initial \"But\" for self-contradiction is standard in American spoken monologue"
+            "\"a life worth living\" is an established phrase, so the line sounds idiomatic rather than invented.",
+            "\"worth\" + -ing (\"worth living\") is the correct pattern; \"worth to live\" would be a common learner error.",
+            "Uncontracted \"is not\" adds mock-solemn emphasis; casual speech would often use \"isn't\"."
           ]
         },
         "terms": [
           {
-            "term": "worth living",
-            "chinese": "值得活的（人生）",
-            "ipa": "/wɝθ ˈlɪvɪŋ/",
-            "originalMeaning": "Part of the pattern be worth + gerund: having enough value to justify the activity named. A life worth living is a life valuable enough to be lived; negated, as here, it declares that removing cheese drains life of its point — deliberate, melodramatic hyperbole.",
+            "term": "a life worth living",
+            "chinese": "值得过的人生",
+            "ipa": "/ə ˈlaɪf ˈwɝθ ˈlɪvɪŋ/",
+            "originalMeaning": "A life that is meaningful or enjoyable enough to be worthwhile; often used jokingly about small pleasures. Here she claims cheese is essential to a good life.",
             "synonyms": [
-              "worthwhile",
-              "meaningful",
-              "worth it"
+              "a life worth having",
+              "a meaningful life"
             ],
             "antonyms": [
-              "not worth it",
-              "pointless",
-              "empty"
+              "a miserable existence"
             ],
             "examples": [
-              "Travel is expensive, but the memories are worth making.",
-              "A job you hate isn't a life worth living, she decided."
+              "For him, a life worth living includes good coffee and long walks.",
+              "Without music, it just wouldn't be a life worth living."
             ],
-            "historicalEvolution": "Worth comes from Old English weorþ, \"value, price.\" The worth + gerund pattern developed because worth behaves like an adjective of value that takes the activity as its complement; the philosophical phrase a life worth living became a cliché of earnest English and is now ripe for parody."
+            "historicalEvolution": "The pattern echoes the long-quoted idea that \"the unexamined life is not worth living,\" attributed to Socrates via Plato; \"worth living\" became a set phrase in English and is now widely used both seriously and humorously."
           },
           {
-            "term": "life without",
-            "chinese": "没有……的人生",
-            "ipa": "/laɪf wɪˈðaʊt/",
-            "originalMeaning": "A compact rhetorical frame: life without X, where X is presented as essential to a good life. It appears in love songs, eulogies, and ads — and, as here, in jokes that borrow that grandeur for something trivial.",
+            "term": "life without X",
+            "chinese": "没有……的生活",
+            "ipa": "/ˈlaɪf wɪˈθaʊt/",
+            "originalMeaning": "A frame for imagining existence missing something important, usually to show how much it matters; here, life with no cheese.",
             "synonyms": [
-              "a world without",
-              "existence minus"
+              "a world without X",
+              "living without X"
             ],
             "antonyms": [
-              "life with",
-              "a life full of"
+              "life with X"
             ],
             "examples": [
-              "Life without music would be unbearable for her.",
-              "He couldn't imagine life without his morning run."
+              "Life without air conditioning in Phoenix would be brutal.",
+              "I can't imagine life without my dog."
             ],
-            "historicalEvolution": "Without is Old English wiþūtan, \"outside of\" — originally spatial, then privative. The sentimental life without X frame is a modern rhetorical formula built on that privative sense."
+            "historicalEvolution": "A transparent combination of life + without; its use as a rhetorical frame for exaggerating a thing's importance is common in everyday and advertising language."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/bʌt laɪf wɪˈðaʊt tʃiz ɪz nɑt ə laɪf wɝθ ˈlɪvɪŋ/",
-          "fastIpa": "/bʌt laɪf wɪˈðaʊt tʃiz ɪz nɑɾ ə laɪf wɝθ ˈlɪvɪŋ/",
-          "carefulSpeakerGuide": "But LIFE with-out CHEESE / is not a LIFE worth LIV-ing",
+          "slowIpa": "/bʌt ˈlaɪf wɪˈθaʊt ˈtʃiz ɪz ˈnɑt ə ˈlaɪf ˈwɝθ ˈlɪvɪŋ/",
+          "fastIpa": "/bət ˈlaɪf wɪˈθaʊʔ ˈtʃiz ɪz ˈnɑɾə ˈlaɪf ˈwɝθ ˈlɪvɪŋ/",
+          "carefulSpeakerGuide": "but LIFE with-OUT CHEESE / is NOT a LIFE / WORTH LIV-ing",
           "fastSpeechFeatures": [
-            "\"Not a\" links with a flap: [nɑɾ ə].",
-            "\"Worth living\" runs together so the /θ/ hands directly into the /l/: [wɝθ ˈlɪvɪŋ]."
+            "\"But\": weak form [bət] at the start of the line.",
+            "\"without cheese\": the t is a glottal stop before ch, [wɪˈθaʊʔ ˈtʃiz].",
+            "\"not a\": the t flaps between vowels, giving \"NAH-duh\" [ˈnɑɾə].",
+            "\"worth\": American r-colored vowel [ɝ], followed by voiceless th [θ]."
           ],
-          "intonationAndChunking": "But life without cheese / is not a life worth living ↘. Two thought groups in parallel rhythm — cheese in the first, living in the second — delivered like a solemn toast.",
-          "keyDifference": "Careful delivery separates every word and gives \"not\" a full vowel; fluent delivery flaps not‿a and compresses the unstressed syllables, letting the parallel nouns LIFE / CHEESE / LIVING carry the mock-grandeur."
+          "intonationAndChunking": "But LIFE without CHEESE ↗ / is NOT a LIFE ↘ / WORTH LIVing ↘ — the first group rises to set up the topic; the focus is on \"not\" and \"worth living\".",
+          "keyDifference": "Carefully, \"not a\" and \"without\" have clear t sounds; fluently, \"not a\" flaps to [nɑɾə] and \"without\" ends in a glottal stop, while the stresses on \"NOT\" and \"WORTH\" stay strong."
         },
-        "naturalSpeechIpa": "/bʌt laɪf wɪˈðaʊt tʃiz ɪz nɑɾ ə laɪf wɝθ ˈlɪvɪŋ/",
         "grammar": {
-          "structure": "Copular clause with negation: subject \"life without cheese\" + is not + complement \"a life worth living,\" where the postpositive phrase worth living modifies the second life.",
+          "structure": "Coordinator \"But\" + main clause: subject \"life without cheese\" (noun + prepositional modifier) + linking verb \"is not\" + noun phrase \"a life worth living\" (noun + postmodifying adjective phrase).",
           "points": [
             {
-              "label": "worth + gerund after the noun it modifies",
-              "excerpt": "a life worth living",
-              "explanation": "Worth living follows the noun life as a reduced modifier (a life [that is] worth living). Worth demands a gerund — worth living, never \"worth to live\" — because the -ing form names the activity being valued."
+              "label": "Generic noun vs. indefinite article",
+              "excerpt": "life without cheese is not a life",
+              "explanation": "The first \"life\" has no article because it means life in general; the second takes \"a\" because it classifies that existence as one kind of life. Using \"the life\" in either place would change the meaning."
             },
             {
-              "label": "Prepositional phrase inside the subject",
-              "excerpt": "life without cheese",
-              "explanation": "Without cheese modifies the subject life before the verb arrives, so the sentence's topic is already the cheese-less existence she is rejecting. The negation then falls on the whole proposition: such a life fails the worth test."
+              "label": "worth + gerund",
+              "excerpt": "worth living",
+              "explanation": "\"Worth\" is followed by an -ing form, and the gerund's object is understood to be the noun it modifies (a life that is worth living). \"Worth to live\" is ungrammatical."
+            },
+            {
+              "label": "Sentence-initial \"But\"",
+              "excerpt": "But",
+              "explanation": "\"But\" opens the sentence to contrast with her previous resolution to cut back on dairy; starting with a conjunction is normal in speech."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a young woman gazing at a slice of pizza with theatrical, lovestruck devotion, hands clasped, as if delivering a solemn vow, medium shot, warm natural indoor light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman in her kitchen gazing longingly at a cheesy pizza on the counter, hand on her heart in mock anguish, her stomach-ache forgotten. Medium shot, warm golden lamp light, shallow depth of field on her face and the pizza. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/bət ˈlaɪf wɪˈθaʊʔ ˈtʃiz ɪz ˈnɑɾə ˈlaɪf ˈwɝθ ˈlɪvɪŋ/"
       }
     },
     {
       "id": "08",
       "text": "I'll take the risk.",
       "speaker": "Betty",
-      "ipa": "/aɪl teɪk ðə rɪsk/",
+      "ipa": "/al ˈteɪk ðə ˈrɪsk/",
       "image": "rednote/betty-ep09/08.webp",
       "sourcePanels": [
         17,
@@ -600,67 +611,67 @@
       ],
       "focus": "take the risk",
       "analysis": {
-        "translation": "我愿意冒这个险。",
+        "translation": "我豁出去了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American English, a compact declaration of willing self-endangerment. \"Take the risk\" (also \"take a risk\") is the standard American collocation, and the contracted future I'll makes it a decision announced in the moment — immediately before she bites the pizza.",
+          "status": "shared",
+          "explanation": "Yes — natural and idiomatic everywhere; it is the standard way to announce you'll accept a known downside.",
           "evidence": [
-            "\"Take the risk\" is the fixed American phrasing; \"do a risk\" or \"make the risk\" are not English",
-            "The definite article \"the\" points to the specific, already-discussed risk — her stomach — which is idiomatically precise",
-            "I'll as an instant decision (not a premeditated plan) is classic American spoken usage"
+            "\"take the risk\" is a fixed collocation; \"take\" is the verb English uses with \"risk\" (not \"do\" or \"make\").",
+            "\"the\" points to a specific, known risk (the stomach ache), whereas \"take a risk\" would mean a risk in general.",
+            "\"I'll\" signals a decision made on the spot, which matches her sudden change of heart."
           ]
         },
         "terms": [
           {
             "term": "take the risk",
-            "chinese": "冒险；承担风险",
-            "ipa": "/teɪk ðə rɪsk/",
-            "originalMeaning": "To accept the possibility of a bad outcome in exchange for something wanted. Take here means willingly take on, as in take responsibility or take a chance; the definite article names the specific known risk rather than risk in general.",
+            "chinese": "冒这个险；豁出去",
+            "ipa": "/ˈteɪk ðə ˈrɪsk/",
+            "originalMeaning": "To decide to do something even though you know it could have a bad result; with \"the\", the specific danger is already known. Here, eating pizza despite the likely stomach pain.",
             "synonyms": [
-              "take a chance",
+              "chance it",
               "risk it",
-              "go for it anyway"
+              "take my chances"
             ],
             "antonyms": [
               "play it safe",
-              "not risk it",
-              "back out"
+              "pass"
             ],
             "examples": [
-              "The shortcut might be flooded, but I'll take the risk.",
-              "She took the risk and applied for the job she thought was out of reach."
+              "The road might be icy, but we decided to take the risk and drive.",
+              "If you don't take the risk, you'll never know if the business could work."
             ],
-            "historicalEvolution": "Risk entered English from Italian risco / French risque in the seventeenth century, tied to maritime insurance. Take the risk pairs it with the old Germanic take (Old Norse taka, \"grasp\") — the speaker grasps the danger voluntarily, which is the whole flavor of the phrase."
+            "historicalEvolution": "Risk entered English in the 17th century from French risque, from Italian; the collocation \"take a risk\" followed and is now the standard verb pairing."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪl teɪk ðə rɪsk/",
-          "fastIpa": "/aɪl teɪk ðə rɪsk/",
-          "carefulSpeakerGuide": "I'll TAKE the RISK",
+          "slowIpa": "/aɪl ˈteɪk ðə ˈrɪsk/",
+          "fastIpa": "/al ˈteɪk ðə ˈrɪsk/",
+          "carefulSpeakerGuide": "i'll TAKE the / RISK",
           "fastSpeechFeatures": [
-            "\"I'll\" compresses to a single syllabic [aɪl] fused with the following verb.",
-            "\"The\" reduces to [ðə] and attaches to \"risk,\" leaving two strong beats: TAKE, RISK."
+            "\"I'll\": often reduced to [al] or [əl] in fluent speech.",
+            "\"take the\": the k is unreleased before \"the\", and \"the\" weakens to [ðə].",
+            "\"risk\": the final [sk] cluster is kept, ending crisply."
           ],
-          "intonationAndChunking": "I'll take the risk ↘. One short, decisive thought group with a heroic fall — a vow in four words.",
-          "keyDifference": "Careful and fluent delivery nearly coincide; fluency mainly shrinks the and I'll, throwing all emphasis onto take the risk."
+          "intonationAndChunking": "I'll TAKE the RISK ↘ — focus on \"risk\", with a decisive fall; \"take\" gets secondary stress.",
+          "keyDifference": "Carefully, \"I'll\" has a full diphthong and \"take\" ends with a released k; fluently, \"I'll\" shrinks to [al] and \"take the\" runs together."
         },
-        "naturalSpeechIpa": "/aɪl teɪk ðə rɪsk/",
         "grammar": {
-          "structure": "Simple future clause: subject I + contracted modal 'll (will) + verb take + definite noun-phrase object \"the risk.\"",
+          "structure": "Single main clause: subject \"I\" + modal \"'ll\" + verb \"take\" + object noun phrase \"the risk\".",
           "points": [
             {
-              "label": "will for an on-the-spot decision",
+              "label": "\"will\" for a spontaneous decision",
               "excerpt": "I'll take",
-              "explanation": "Will here does not predict a distant future; it marks a decision made at the moment of speaking. Be going to would suggest a prior plan — the opposite of this impulsive surrender."
+              "explanation": "\"Will\" (contracted) announces a decision made at the moment of speaking; \"I'm going to take\" would suggest a plan made earlier."
             },
             {
-              "label": "Definite article for the known risk",
+              "label": "Definite article for a known risk",
               "excerpt": "the risk",
-              "explanation": "The risk is identifiable from the preceding sentences: another round of bloating. A risk would introduce some unspecified gamble; the anchors this one to her stomach."
+              "explanation": "\"The\" refers to the specific consequence already discussed (bloating), so \"the risk\" is more precise than the general \"a risk\"."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a young woman taking a defiant bite of pizza, eyes closed in blissful surrender, one hand raised in a so-be-it gesture, medium shot, warm natural indoor light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman in a kitchen taking a big, determined bite of a cheesy pizza slice, eyes closed in bliss, one hand still resting on her stomach. Close-up to medium shot, warm cozy evening lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/al ˈteɪk ðə ˈrɪsk/"
       }
     }
   ]

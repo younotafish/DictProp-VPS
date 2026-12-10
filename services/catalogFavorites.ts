@@ -45,6 +45,8 @@ export interface CatalogFavoriteDraft {
   imageUrl?: string;
   /** The line's original recording, when it has one (RedNote lines only), as the record's audioUrl. */
   audioUrl?: string;
+  /** The catalog analysis version of `analysis` (RedNote lines only), stamped on the favorite. */
+  analysisRev?: string;
 }
 
 /** A favorite's key in the favorites index: its catalog and line together, so no two catalogs ever share one. */
@@ -74,6 +76,7 @@ export function createCatalogFavoriteItem(
       analysis: draft.analysis as RedNoteFavoriteDraft['analysis'],
       imageUrl: draft.imageUrl as string,
       ...(draft.audioUrl ? { audioUrl: draft.audioUrl } : {}),
+      ...(draft.analysisRev ? { analysisRev: draft.analysisRev } : {}),
     }, savedAt);
   }
   const id = catalogFavoriteItemId(draft.kind, draft.catalogSentenceId);

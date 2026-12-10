@@ -13,7 +13,7 @@
       "id": "01",
       "text": "This sweater is so itchy.",
       "speaker": "Betty",
-      "ipa": "/ðɪs ˈswɛɾɚ ɪz soʊ ˈɪtʃi/",
+      "ipa": "/ðɪˈswɛɾərɪz ˈsoʊ ˈɪtʃi/",
       "image": "rednote/betty-ep08/01.webp",
       "sourcePanels": [
         2,
@@ -21,75 +21,85 @@
       ],
       "focus": "itchy",
       "analysis": {
-        "translation": "这件毛衣太扎人了。",
+        "translation": "这件毛衣也太扎人了。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — completely natural American English. \"Sweater\" is the American word (British English often says jumper), \"so\" as an intensifier is everyday American speech, and itchy is exactly the word Americans reach for when a fabric makes skin crawl.",
+          "explanation": "Yes — natural everyday American English; \"sweater\" is the American word (British English usually says \"jumper\"), and \"itchy\" is the normal way to describe scratchy fabric.",
           "evidence": [
-            "\"Sweater\" is the default American term for a knitted pullover; \"jumper\" in American English means a sleeveless dress",
-            "Intensifier \"so\" before an adjective (\"so itchy,\" \"so tired\") is characteristic informal American emphasis",
-            "\"Itchy\" covers both the fabric's prickliness and the skin's reaction, the way Americans actually complain about wool"
+            "\"sweater\" is the standard American term for a knitted top; \"jumper\" would mark British usage.",
+            "\"itchy\" here describes the fabric as causing an itch, a common American usage alongside \"scratchy.\"",
+            "\"so itchy\" uses \"so\" as an emotional intensifier typical of casual complaints."
           ]
         },
         "terms": [
           {
             "term": "itchy",
-            "chinese": "痒的；扎人的（让人想挠）",
+            "chinese": "扎人的；让人发痒的",
             "ipa": "/ˈɪtʃi/",
-            "originalMeaning": "Causing or feeling an itch — the crawling skin sensation that makes you scratch. It describes the cause (an itchy sweater), the body part (an itchy neck), and by extension a restless urge, as in itchy feet, the desire to travel.",
+            "originalMeaning": "Causing an itch or feeling one; with clothes it means rough fabric that irritates the skin. Here it describes the wool sweater.",
             "synonyms": [
+              "scratchy",
               "prickly",
-              "irritating",
-              "scratchy"
+              "rough"
             ],
             "antonyms": [
-              "soothing",
               "soft",
-              "comfortable"
+              "smooth"
             ],
             "examples": [
-              "This wool scarf is so itchy I can't wear it.",
-              "Mosquito bites get itchy right when you're trying to sleep."
+              "I can't wear wool socks; they're too itchy.",
+              "The tag on this shirt is so itchy I cut it off."
             ],
-            "historicalEvolution": "Itch descends from Old English giccan, \"to itch\"; the adjective itchy adds the suffix -y (\"full of, characterized by\"). The figurative uses — itchy feet for wanderlust, an itchy trigger finger — are later extensions of the same restless sensation."
+            "historicalEvolution": "From \"itch,\" Old English \"giccan\"; the sense \"causing an itch\" for fabrics developed alongside the older \"feeling an itch.\""
+          },
+          {
+            "term": "sweater",
+            "chinese": "毛衣",
+            "ipa": "/ˈswɛtər/",
+            "originalMeaning": "A knitted top with long sleeves, usually wool or a similar material, worn for warmth; here it is the garment irritating her skin.",
+            "synonyms": [
+              "pullover",
+              "jumper"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Grab a sweater — it gets cold here at night.",
+              "My grandma knits everyone a sweater for the holidays."
+            ],
+            "historicalEvolution": "Originally a garment worn to make an athlete sweat and lose weight in the nineteenth century; it later came to mean any knitted top."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðɪs ˈswɛtɚ ɪz soʊ ˈɪtʃi/",
-          "fastIpa": "/ðɪs ˈswɛɾɚ ɪz soʊ ˈɪtʃi/",
-          "carefulSpeakerGuide": "This SWEAT-er is so ITCH-y",
+          "slowIpa": "/ðɪs ˈswɛtər ɪz ˈsoʊ ˈɪtʃi/",
+          "fastIpa": "/ðɪˈswɛɾərɪz ˈsoʊ ˈɪtʃi/",
+          "carefulSpeakerGuide": "this SWEAT-er is / SO ITCH-y.",
           "fastSpeechFeatures": [
-            "The /t/ in \"sweater\" flaps in fluent American speech: [ˈswɛɾɚ].",
-            "\"Is\" stays short and unstressed, linking sweater to the intensifier \"so.\"",
-            "The final -y of \"itchy\" is a bright, tense [i], kept clear at the phrase end."
+            "\"this sweater\": the two /s/ sounds merge into one longer [s], [ðɪˈswɛɾər].",
+            "\"sweater\": the /t/ is flapped, [ˈswɛɾər].",
+            "\"sweater is\": the final /r/ links into \"is,\" [ˈswɛɾərɪz]."
           ],
-          "intonationAndChunking": "This sweater is so itchy ↘. One complaint-shaped thought group; pitch peaks on ITCHY and falls with exasperation.",
-          "keyDifference": "Careful delivery keeps a crisp [t] in sweater; fluent delivery flaps it, and the whole sentence rides on two peaks, SWEAT-er and ITCH-y."
+          "intonationAndChunking": "This SWEATer is ↗ / SO ITCHy ↘ — two thought groups; the focus is on \"so itchy.\"",
+          "keyDifference": "Carefully, \"this\" and \"sweater\" are separate with a clear /t/; fluently the /s/ sounds merge, the /t/ flaps, and the line runs into \"SO ITCHy.\""
         },
-        "naturalSpeechIpa": "/ðɪs ˈswɛɾɚ ɪz soʊ ˈɪtʃi/",
         "grammar": {
-          "structure": "Simple copular clause: subject \"This sweater\" + present-tense linking verb is + adjective phrase \"so itchy\" as subject complement.",
+          "structure": "Main clause: subject \"This sweater\" + linking verb \"is\" + adjective phrase \"so itchy.\"",
           "points": [
             {
-              "label": "so as a degree adverb",
+              "label": "Intensifier so + adjective",
               "excerpt": "so itchy",
-              "explanation": "So intensifies the adjective without a following that-clause; the implied result (I can't stand it) is left unsaid. Very would be neutral; so carries the complaining, conversational tone."
-            },
-            {
-              "label": "Demonstrative this for the garment being worn",
-              "excerpt": "This sweater",
-              "explanation": "This points to the sweater on her body, the one physically present and causing the problem. That sweater would push it away in space or into the past; this makes the culprit immediate."
+              "explanation": "\"So\" intensifies the adjective with an emotional, complaining tone. \"Very itchy\" is more neutral; \"so itchy\" sounds like a real-time reaction."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a young woman tugging uncomfortably at the collar of a knitted sweater, neck reddened from scratching, wincing expression, medium shot, natural indoor light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman in a chunky knit sweater scratching her neck with a pained grimace, the skin above the collar slightly red; standing in a cozy bedroom with soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðɪˈswɛɾərɪz ˈsoʊ ˈɪtʃi/"
       }
     },
     {
       "id": "02",
       "text": "My skin is on fire.",
       "speaker": "Betty",
-      "ipa": "/maɪ skɪn ɪz ɑn ˈfaɪɚ/",
+      "ipa": "/maɪ ˈskɪnz ɑn ˈfaɪər/",
       "image": "rednote/betty-ep08/02.webp",
       "sourcePanels": [
         4,
@@ -97,67 +107,62 @@
       ],
       "focus": "on fire",
       "analysis": {
-        "translation": "我的皮肤像火烧一样（火辣辣的）。",
+        "translation": "我皮肤火辣辣的。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American English using a shared English idiom. \"On fire\" for a burning skin sensation is everyday American hyperbole; the same phrase can praise someone performing brilliantly (\"she's on fire tonight\"), and context alone decides which meaning is live.",
+          "status": "shared",
+          "explanation": "Yes — natural hyperbole in American and other varieties; \"my skin is on fire\" is a common way to describe a burning sensation.",
           "evidence": [
-            "Americans routinely describe sunburn, rashes, and spicy food with \"my skin/mouth is on fire\"",
-            "The copular frame \"is on fire\" with a body-part subject is the standard way to deliver this metaphor",
-            "The exaggeration level matches American complaint style: literal accuracy traded for vividness"
+            "\"on fire\" is used figuratively for intense burning or stinging sensations, as in \"my legs are on fire\" after exercise.",
+            "The simple present \"is\" describes how her skin feels right now.",
+            "Context makes clear this is exaggeration, not literal burning."
           ]
         },
         "terms": [
           {
             "term": "on fire",
-            "chinese": "火辣辣地烧（灼痛）；（引申）状态火热",
-            "ipa": "/ɑn ˈfaɪɚ/",
-            "originalMeaning": "Literally burning. Figuratively it splits two ways: of skin or a mouth, it means a fierce burning sensation; of a person performing, it means an unstoppable hot streak. Here it is the pain sense — her skin feels scorched by the fabric.",
+            "chinese": "像着火一样；火辣辣的",
+            "ipa": "/ɑn ˈfaɪər/",
+            "originalMeaning": "Literally burning; figuratively, feeling a strong burning or stinging sensation, or (in slang) performing extremely well. Here it describes her irritated, hot skin.",
             "synonyms": [
               "burning",
               "stinging",
-              "ablaze (literal)"
+              "raw"
             ],
             "antonyms": [
               "cool",
-              "soothed",
-              "numb"
+              "soothed"
             ],
             "examples": [
-              "After a day without sunscreen, his shoulders were on fire.",
-              "The point guard scored thirty points — she was on fire."
+              "After that hot sauce, my mouth was on fire.",
+              "My thighs were on fire by the end of the spin class."
             ],
-            "historicalEvolution": "Fire is one of the oldest English words (Old English fȳr). The set phrase on fire for literal burning is medieval; the figurative extensions — burning pain, burning passion, and a performer's hot streak — accumulated over centuries of metaphorical use."
+            "historicalEvolution": "The literal \"on fire\" dates from Middle English; figurative uses for strong sensations and for excellent performance developed later."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/maɪ skɪn ɪz ɑn ˈfaɪɚ/",
-          "fastIpa": "/maɪ skɪn ɪz ɑn ˈfaɪɚ/",
-          "carefulSpeakerGuide": "My SKIN is on FI-re",
+          "slowIpa": "/maɪ ˈskɪn ɪz ɑn ˈfaɪər/",
+          "fastIpa": "/maɪ ˈskɪnz ɑn ˈfaɪər/",
+          "carefulSpeakerGuide": "my SKIN is / on FI-re.",
           "fastSpeechFeatures": [
-            "\"Fire\" is r-colored at the end in General American: [ˈfaɪɚ], never the clipped British form.",
-            "\"Is on\" links into a smooth [ɪz ɑn] with no break before the stressed noun."
+            "\"skin is\": \"is\" contracts onto \"skin,\" giving [skɪnz].",
+            "\"is on\": the [z] links straight into \"on,\" [ˈskɪnz ɑn].",
+            "\"fire\": rhotic American [ˈfaɪər], often close to one syllable."
           ],
-          "intonationAndChunking": "My skin is on fire ↘. One short thought group with a dramatic peak on FIRE and a falling finish, like a diagnosis.",
-          "keyDifference": "Careful and fluent delivery differ little here; the metaphor depends on stress and the full rhotic fire, both of which survive at any speed."
+          "intonationAndChunking": "My SKIN is on FIRE ↘ — one thought group; the focus is on \"fire.\"",
+          "keyDifference": "Carefully, \"is\" stands alone; fluently it fuses with \"skin\" and links into \"on,\" making the line flow as [maɪ ˈskɪnz ɑn ˈfaɪər]."
         },
-        "naturalSpeechIpa": "/maɪ skɪn ɪz ɑn ˈfaɪɚ/",
         "grammar": {
-          "structure": "Copular clause: subject \"My skin\" + linking verb is + prepositional phrase \"on fire\" as complement, used metaphorically.",
+          "structure": "Main clause: subject \"My skin\" + linking verb \"is\" + prepositional phrase \"on fire\" as complement.",
           "points": [
             {
-              "label": "Prepositional phrase as subject complement",
+              "label": "Prepositional phrase as complement",
               "excerpt": "is on fire",
-              "explanation": "After the linking verb is, the phrase on fire describes the subject's state, doing the job an adjective would do (compare \"is burning\"). English freely uses on + noun phrases this way: on sale, on duty, on fire."
-            },
-            {
-              "label": "skin as an uncountable mass noun",
-              "excerpt": "My skin",
-              "explanation": "Skin takes no article and no plural here because it names the body surface as a whole. \"My skins\" would mean hides or peels — a different word entirely in effect."
+              "explanation": "The prepositional phrase \"on fire\" works like an adjective after \"is,\" describing a state. Using an adjective, \"burning,\" would be possible but less vivid."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a young woman pulling open a sweater collar to reveal a red, irritated chest and neck, fanning herself with one hand, distressed expression, medium close-up, natural indoor light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young woman pulling the collar of a knit sweater away from her flushed, reddened neck with a wince, fanning herself with her other hand; warm indoor light in a bedroom. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/maɪ ˈskɪnz ɑn ˈfaɪər/"
       }
     },
     {
@@ -165,7 +170,7 @@
       "text": "It's made of cheap synthetic material.",
       "sourceText": "It s made of cheap synthetic material",
       "speaker": "Betty",
-      "ipa": "/ɪts meɪd əv tʃip sɪnˈθɛɾɪk məˈtɪriəl/",
+      "ipa": "/ɪts ˈmeɪɾəv ˈtʃip sɪnˈθɛɾɪk məˈtɪriəl/",
       "image": "rednote/betty-ep08/03.webp",
       "sourcePanels": [
         7,
@@ -173,109 +178,103 @@
       ],
       "focus": "synthetic",
       "analysis": {
-        "translation": "它是用廉价的合成材料做的。",
+        "translation": "这是用便宜的合成材料做的。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the corrected sentence is natural American English, the standard way to blame a garment's fabric. The burned-in caption drops the apostrophe, printing \"It s made of\"; the contraction It's (it is) requires the apostrophe in standard writing, and the analysis uses the corrected form. Spoken, the two are indistinguishable.",
+          "status": "shared",
+          "explanation": "Yes — natural everyday English; \"made of cheap synthetic material\" is how people commonly describe low-quality clothing.",
           "evidence": [
-            "\"Be made of\" + material is the default American frame for stating what a product consists of",
-            "\"Synthetic material\" is the wording on American clothing labels and product pages, where \"synthetic\" signals man-made fiber",
-            "\"Cheap\" here means shoddy, not merely inexpensive — a characteristically American double sense"
+            "\"made of\" is the standard preposition for the material something consists of.",
+            "\"cheap\" here means poor quality as well as low price, a common negative sense.",
+            "\"synthetic material\" is the everyday term for fabrics like polyester or acrylic."
           ]
         },
         "terms": [
           {
-            "term": "synthetic",
-            "chinese": "合成的，人造的（化纤的）",
-            "ipa": "/sɪnˈθɛtɪk/",
-            "originalMeaning": "Made by chemical synthesis rather than found in nature: polyester, nylon, and acrylic are synthetic fibers. On clothing labels it is neutral, but in complaints like this one it carries a sneer — plastic-like, sweaty, and cheap-feeling against skin.",
+            "term": "be made of",
+            "chinese": "由……制成",
+            "ipa": "/bi ˈmeɪd əv/",
+            "originalMeaning": "To consist of a particular material; here it explains why the sweater irritates her.",
             "synonyms": [
-              "man-made",
+              "be made from",
+              "consist of"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The table is made of solid oak.",
+              "These bags are made of recycled plastic."
+            ],
+            "historicalEvolution": "A long-established English pattern combining \"make\" and \"of\" for material; \"made from\" is often preferred when the material is transformed."
+          },
+          {
+            "term": "synthetic",
+            "chinese": "合成的；人造的",
+            "ipa": "/sɪnˈθɛtɪk/",
+            "originalMeaning": "Made by chemical processes rather than from natural sources; with fabrics, refers to materials like polyester, nylon, or acrylic. Here it explains why the sweater feels unpleasant.",
+            "synonyms": [
               "artificial",
-              "faux (for imitation materials)"
+              "man-made"
             ],
             "antonyms": [
               "natural",
-              "organic",
-              "genuine"
+              "organic"
             ],
             "examples": [
-              "Synthetic fabrics dry fast but can feel clammy in summer.",
-              "She only buys natural fibers because synthetic ones irritate her skin."
+              "Synthetic fabrics dry faster than cotton.",
+              "The rug is synthetic, so it's easy to clean."
             ],
-            "historicalEvolution": "Synthetic comes from Greek synthesis, \"a putting together.\" It entered English through science in the nineteenth century and spread widely in the twentieth, when nylon and polyester made synthetic a household word on clothing labels."
-          },
-          {
-            "term": "be made of",
-            "chinese": "由……制成（原材料仍可辨认）",
-            "ipa": "/bi meɪd əv/",
-            "originalMeaning": "States the material something consists of when the raw material is still recognizable in the finished product: a sweater made of wool, a table made of oak. Its partner be made from is used when the material has been transformed beyond recognition, as paper is made from wood.",
-            "synonyms": [
-              "be made from",
-              "consist of",
-              "be composed of"
-            ],
-            "antonyms": [
-              "be free of",
-              "contain no"
-            ],
-            "examples": [
-              "The bridge is made of steel and concrete.",
-              "This jam is made from strawberries grown in our garden."
-            ],
-            "historicalEvolution": "Make is Old English macian, \"to construct.\" The passive made of / made from distinction is a later refinement of usage: of kept the visible-material sense while from took the source-and-transformation sense."
+            "historicalEvolution": "From Greek \"synthetikos,\" putting together; the sense \"artificially made\" developed in the nineteenth century with industrial chemistry."
           },
           {
             "term": "cheap",
-            "chinese": "廉价低质的（不只是便宜）",
+            "chinese": "廉价的；劣质的",
             "ipa": "/tʃip/",
-            "originalMeaning": "In its neutral sense, low in price. In its judgmental sense — the one used here — poor in quality, flimsy, and not worth much. Tone and context decide which meaning is heard; before a material noun in a complaint, it is always the insulting one.",
+            "originalMeaning": "Low in price, and often by implication low in quality; here it means poorly made.",
             "synonyms": [
-              "shoddy",
               "low-quality",
-              "flimsy"
+              "flimsy",
+              "shoddy"
             ],
             "antonyms": [
               "high-quality",
-              "premium",
               "well-made"
             ],
             "examples": [
-              "The cheap plastic chair cracked the first time he sat on it.",
-              "Good boots aren't cheap, but they last for years."
+              "The cheap umbrella broke the first time it rained.",
+              "That jacket looks cheap up close."
             ],
-            "historicalEvolution": "Cheap comes from Old English cēap, \"trade, a bargain\" — it originally named the transaction, not the price. Phrases like good cheap (a good bargain) gradually slid until cheap described the goods themselves, then their low price, and finally their low quality."
+            "historicalEvolution": "From Old English \"cēap,\" trade or bargain; the adjective meaning low in price, and then poor in quality, developed later."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪts meɪd əv tʃip sɪnˈθɛtɪk məˈtɪriəl/",
-          "fastIpa": "/ɪts meɪd əv tʃip sɪnˈθɛɾɪk məˈtɪriəl/",
-          "carefulSpeakerGuide": "It's MADE of CHEAP syn-THET-ic ma-TE-ri-al",
+          "slowIpa": "/ɪts ˈmeɪd əv ˈtʃip sɪnˈθɛtɪk məˈtɪriəl/",
+          "fastIpa": "/ɪts ˈmeɪɾəv ˈtʃip sɪnˈθɛɾɪk məˈtɪriəl/",
+          "carefulSpeakerGuide": "it's MADE of / CHEAP syn-THET-ic ma-TE-ri-al.",
           "fastSpeechFeatures": [
-            "\"Made of\" reduces to [meɪd əv], the of shrinking to a schwa.",
-            "The second /t/ in \"synthetic\" flaps after the stressed vowel in fluent delivery: [sɪnˈθɛɾɪk].",
-            "Stress peaks on CHEAP and -THET-, the two words carrying the accusation."
+            "\"made of\": the /d/ flaps before the vowel, [ˈmeɪɾəv].",
+            "\"of\": weak form [əv].",
+            "\"synthetic\": the /t/ is flapped, [sɪnˈθɛɾɪk].",
+            "\"cheap synthetic\": the /p/ is unreleased before /s/."
           ],
-          "intonationAndChunking": "It's made of / cheap synthetic material ↘. Two thought groups: the frame, then the offending material with a prosecutorial fall.",
-          "keyDifference": "Careful delivery gives \"of\" a full vowel and synthetic a crisp /t/; fluent delivery reduces of to schwa and flaps the /t/, tightening the blame onto cheap synthetic."
+          "intonationAndChunking": "It's MADE of ↗ / CHEAP synTHETic maTErial ↘ — two thought groups; the focus is on \"cheap synthetic.\"",
+          "keyDifference": "Carefully, \"made\" ends with a clear /d/ and \"synthetic\" has a crisp /t/; fluently both become flaps, so \"made of\" sounds like one word."
         },
-        "naturalSpeechIpa": "/ɪts meɪd əv tʃip sɪnˈθɛɾɪk məˈtɪriəl/",
         "grammar": {
-          "structure": "Passive-style copular clause: subject It + contracted 's (is) + past participle made + preposition of + noun-phrase object \"cheap synthetic material.\"",
+          "structure": "Main clause: subject \"It\" + passive \"'s made\" + prepositional phrase \"of cheap synthetic material.\"",
           "points": [
             {
-              "label": "be made of + material",
-              "excerpt": "made of cheap synthetic material",
-              "explanation": "The made of frame names the constituent material. Made from would imply the material was transformed (grapes into wine); a knitted synthetic fabric is still visibly synthetic, so of is correct."
+              "label": "Passive with made of",
+              "excerpt": "It's made of",
+              "explanation": "The passive focuses on the sweater's material, not who made it. \"Of\" is used when the material is still recognizable in the finished product."
             },
             {
-              "label": "Stacked pre-nominal modifiers",
+              "label": "Adjective order",
               "excerpt": "cheap synthetic material",
-              "explanation": "Two adjectives stack before the noun in the order evaluation (cheap) before type (synthetic) before the head noun (material). Reversing them (\"synthetic cheap material\") breaks the natural English adjective order."
+              "explanation": "An opinion or quality adjective (\"cheap\") comes before a type or material adjective (\"synthetic\"). \"Synthetic cheap material\" would sound wrong."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a young woman pinching and stretching the fabric of a sweater between her fingers with a disgusted look, examining a clothing label, medium close-up, natural indoor light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young woman holding the inside label of a knit sweater up to the light and frowning at it, the fabric looking shiny and slightly pilled; soft natural daylight by a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪts ˈmeɪɾəv ˈtʃip sɪnˈθɛɾɪk məˈtɪriəl/"
       }
     },
     {
@@ -283,7 +282,7 @@
       "text": "It's not breathable at all.",
       "sourceText": "It s not breathable at all",
       "speaker": "Betty",
-      "ipa": "/ɪts nɑt ˈbriðəbəl əɾ ɔl/",
+      "ipa": "/ɪts ˈnɑʔ ˈbriðəbl̩ əˈɾɔl/",
       "image": "rednote/betty-ep08/04.webp",
       "sourcePanels": [
         9,
@@ -291,14 +290,14 @@
       ],
       "focus": "breathable",
       "analysis": {
-        "translation": "它一点都不透气。",
+        "translation": "一点都不透气。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American English; breathable is the standard term in American athletic and outdoor clothing marketing, and not ... at all is the everyday emphatic negative. As in the previous sentence, the burned-in caption drops the apostrophe (\"It s not\"); the corrected form restores It's.",
+          "status": "shared",
+          "explanation": "Yes — natural everyday English; \"breathable\" is the standard word for fabric that lets air through, and \"not ... at all\" is the normal emphatic negative.",
           "evidence": [
-            "\"Breathable\" is the keyword of American sportswear and bedding product descriptions",
-            "\"Not ... at all\" is the default American way to make a negative absolute",
-            "The contraction \"It's\" in a complaint monologue is the normal spoken register"
+            "\"breathable\" is the usual term in clothing descriptions and everyday complaints.",
+            "\"not ... at all\" strengthens the negative, meaning \"not even a little.\"",
+            "\"It's\" refers back to the sweater or its material."
           ]
         },
         "terms": [
@@ -306,81 +305,78 @@
             "term": "breathable",
             "chinese": "透气的",
             "ipa": "/ˈbriðəbəl/",
-            "originalMeaning": "Allowing air (and moisture vapor) to pass through. Of fabric, it promises the wearer will not stew in their own heat; the word sells everything from running shirts to mattress protectors. Its absence, as here, means the garment traps heat and sweat.",
+            "originalMeaning": "Of fabric, allowing air and moisture to pass through so you stay cool and dry; here it explains why the sweater feels hot and irritating.",
             "synonyms": [
               "airy",
               "ventilated",
-              "moisture-wicking (related)"
+              "light"
             ],
             "antonyms": [
               "stuffy",
-              "airtight",
-              "non-breathable"
+              "airtight"
             ],
             "examples": [
-              "Look for breathable shoes if you're walking all day.",
-              "The tent's breathable panels kept condensation down."
+              "Linen is great in summer because it's so breathable.",
+              "Look for breathable running shoes if your feet get sweaty."
             ],
-            "historicalEvolution": "Breathable is breathe + the suffix -able. Breathe descends from Old English brēoþan, tied to brǣþ, \"odor, vapor\" — the word has always been about air moving in and out, which the fabric industry borrowed wholesale in the twentieth century."
+            "historicalEvolution": "Formed from \"breathe\" plus \"-able\"; it first meant \"fit to be breathed\" (of air), and the fabric sense became common in the late twentieth century."
           },
           {
             "term": "not ... at all",
-            "chinese": "一点也不……（彻底否定）",
-            "ipa": "/nɑt ət ɔl/",
-            "originalMeaning": "A negative sentence reinforced by at all at the end: the denial is total, with zero exceptions. It only appears in negatives and questions, never in plain affirmatives.",
+            "chinese": "一点也不",
+            "ipa": "/ˌnɑt ət ˈɔl/",
+            "originalMeaning": "Used to make a negative statement stronger, meaning \"not in the slightest\"; here it stresses that the fabric doesn't breathe even a little.",
             "synonyms": [
               "not in the least",
-              "not one bit",
-              "absolutely not"
+              "not even a little"
             ],
             "antonyms": [
-              "completely",
-              "totally",
-              "in every way"
+              "very",
+              "completely"
             ],
             "examples": [
-              "The instructions were not helpful at all.",
-              "I'm not tired at all — let's keep hiking."
+              "I'm not hungry at all.",
+              "The movie wasn't scary at all."
             ],
-            "historicalEvolution": "At all began as a phrase meaning \"in any way, in any degree\" (all from Old English eall, \"wholly\"). Because it measures degree, it settled into negative and interrogative sentences, where degree is exactly what is being denied or asked about."
+            "historicalEvolution": "\"At all\" has strengthened negatives and questions in English since Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪts nɑt ˈbriðəbəl ət ɔl/",
-          "fastIpa": "/ɪts nɑt ˈbriðəbəl əɾ ɔl/",
-          "carefulSpeakerGuide": "It's NOT BREATH-a-ble at ALL",
+          "slowIpa": "/ɪts ˈnɑt ˈbriðəbəl ət ˈɔl/",
+          "fastIpa": "/ɪts ˈnɑʔ ˈbriðəbl̩ əˈɾɔl/",
+          "carefulSpeakerGuide": "it's NOT BREATH-a-ble / at ALL.",
           "fastSpeechFeatures": [
-            "\"At all\" links and its /t/ flaps: [əɾ ɔl].",
-            "The middle syllable of \"breathable\" is a quick schwa, giving the word a BREATH-b'l rhythm.",
-            "\"Not\" keeps full stress — it is the hinge of the complaint."
+            "\"at all\": the /t/ flaps between vowels, so it sounds like [əˈɾɔl], almost \"a-dall.\"",
+            "\"not breathable\": the /t/ becomes a glottal stop before /b/, [nɑʔ].",
+            "\"breathable\": voiced /ð/ as in \"breathe,\" not /θ/ as in \"breath\"; the last syllable is a syllabic [l̩]."
           ],
-          "intonationAndChunking": "It's not breathable at all ↘. One thought group, with twin peaks on NOT and ALL framing the denial.",
-          "keyDifference": "Careful delivery pronounces at with a full [æ] and a released /t/; fluent delivery flaps the /t/ and reduces at to schwa, so the sentence lands harder on its two negative poles."
+          "intonationAndChunking": "It's NOT BREATHable ↗ / at ALL ↘ — two thought groups; the focus is on \"at all.\"",
+          "keyDifference": "Carefully, \"at all\" has a clear /t/; fluently it flaps to [əˈɾɔl], and \"not\" ends in a glottal stop."
         },
-        "naturalSpeechIpa": "/ɪts nɑt ˈbriðəbəl əɾ ɔl/",
         "grammar": {
-          "structure": "Negative copular clause: subject It + contracted 's + negator not + adjective breathable + intensifier phrase at all in final position.",
+          "structure": "Main clause: subject \"It\" + linking verb \"'s\" + negative \"not\" + adjective \"breathable\" + emphatic \"at all.\"",
           "points": [
             {
-              "label": "Sentence-final at all under negation",
+              "label": "Emphatic negative with at all",
               "excerpt": "not breathable at all",
-              "explanation": "At all must sit at the end and requires a negative (or question) to license it: \"It's breathable at all\" is ungrammatical as a plain statement. The not earlier in the clause is what makes the final at all possible."
+              "explanation": "\"At all\" comes after the adjective and intensifies the negative. Without it, the sentence states a fact; with it, the complaint sounds absolute."
             },
             {
-              "label": "Adjective formed with -able",
+              "label": "Adjective with -able",
               "excerpt": "breathable",
-              "explanation": "The suffix -able turns the verb breathe into an adjective meaning \"able to be breathed through.\" Note the spelling keeps the final e of breathe (breathable, not breathble) so the long vowel and voiced /ð/ survive."
+              "explanation": "The suffix \"-able\" turns the verb \"breathe\" into an adjective meaning \"able to breathe\" (letting air through)."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a young woman fanning her overheated face with one hand while tugging a stifling sweater away from her body with the other, flushed and uncomfortable, medium shot, natural indoor light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a flushed young woman tugging the neckline of a thick sweater away from her body to let air in, a light sheen of sweat on her forehead; indoor room with warm afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪts ˈnɑʔ ˈbriðəbl̩ əˈɾɔl/"
       }
     },
     {
       "id": "05",
       "text": "Wait, the static is irritating my skin even more.",
       "speaker": "Betty",
-      "ipa": "/weɪt ðə ˈstæɾɪk ɪz ˈɪrəˌteɪɾɪŋ maɪ skɪn ˈivən mɔr/",
+      "ipa": "/ˈweɪʔ | ðə ˈstæɾɪkɪz ˈɪrəˌteɪɾɪŋ maɪ ˈskɪn ˈivən ˈmɔr/",
       "image": "rednote/betty-ep08/05.webp",
       "sourcePanels": [
         12,
@@ -390,14 +386,14 @@
       ],
       "focus": "static",
       "analysis": {
-        "translation": "等等，静电让我的皮肤更难受了。",
+        "translation": "等等，静电让我皮肤更难受了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American English. \"Static\" on its own is the everyday American shorthand for static electricity and the shocks and clinging it causes, and irritate is the precise verb American dermatology and everyday speech both use for skin being aggravated.",
+          "status": "shared",
+          "explanation": "Yes — natural everyday English; \"the static\" is the usual short form of \"static electricity,\" and \"irritating my skin\" is the standard collocation.",
           "evidence": [
-            "Americans say \"the static\" for static electricity in laundry and winter contexts without needing the full term",
-            "\"Irritating my skin\" is the exact phrasing on American skincare labels and in doctors' offices",
-            "\"Even more\" appended to a progressive verb phrase is the standard way to report an escalating annoyance"
+            "\"the static\" is the common short form; in American speech \"static cling\" is also used for fabric sticking from static.",
+            "\"irritating my skin\" uses \"irritate\" in its physical sense: making skin red, sore, or itchy.",
+            "\"even more\" at the end stresses that things are getting worse."
           ]
         },
         "terms": [
@@ -405,151 +401,162 @@
             "term": "static",
             "chinese": "静电",
             "ipa": "/ˈstætɪk/",
-            "originalMeaning": "Short for static electricity: the charge that builds up on synthetic fabric and dry skin, causing tiny shocks, crackling, and clothes that cling. The same word also names radio interference and, as an adjective, anything unmoving — context decides.",
+            "originalMeaning": "Short for static electricity, the charge that builds up from friction and makes clothes cling or gives small shocks; here it adds to her discomfort.",
             "synonyms": [
               "static electricity",
-              "static cling (for the clinging effect)"
+              "static cling"
             ],
-            "antonyms": [
-              "discharge",
-              "grounding"
-            ],
+            "antonyms": [],
             "examples": [
-              "The static in this dry winter air shocks me every time I touch a doorknob.",
-              "Dryer sheets keep static from making your clothes cling."
+              "My hair stands up from static every winter.",
+              "Dryer sheets help cut down on static."
             ],
-            "historicalEvolution": "Static comes from Greek statikos, \"causing to stand,\" via the physics term for forces in equilibrium. When the study of stationary electric charge was named statics and then static electricity, the short form static passed into household English with the spread of synthetic fabrics."
+            "historicalEvolution": "From Greek \"statikos,\" causing to stand; \"static electricity\" was named in the nineteenth century, and the short form \"static\" followed."
           },
           {
             "term": "irritate",
-            "chinese": "刺激（皮肤）；惹恼",
+            "chinese": "刺激（皮肤）；使发炎",
             "ipa": "/ˈɪrəˌteɪt/",
-            "originalMeaning": "Physically, to inflame or aggravate tissue — skin, eyes, a throat. Emotionally, to annoy. Both senses are active here in spirit: the static is aggravating her skin, and the whole situation is aggravating her.",
+            "originalMeaning": "To make part of the body red, sore, or itchy; also to annoy someone. Here it is the physical sense.",
             "synonyms": [
               "aggravate",
               "inflame",
-              "annoy"
+              "chafe"
             ],
             "antonyms": [
               "soothe",
-              "calm",
-              "comfort"
+              "calm"
             ],
             "examples": [
-              "This detergent irritates my hands, so I wear gloves.",
-              "His humming during the exam irritated everyone in the room."
+              "Some sunscreens irritate my eyes.",
+              "Shaving too often can irritate your skin."
             ],
-            "historicalEvolution": "Irritate comes from Latin irritare, \"to provoke, excite.\" English used it first for provoking people, then medicine adopted it for inflamed tissue; the two senses have coexisted ever since, which is why the word fits a skin complaint with an annoyed tone."
+            "historicalEvolution": "From Latin \"irritare,\" to provoke or excite; the physical sense of inflaming tissue developed in English alongside the emotional one."
+          },
+          {
+            "term": "even more",
+            "chinese": "更加",
+            "ipa": "/ˈivən ˈmɔr/",
+            "originalMeaning": "To a greater degree than before, emphasizing an increase; here it shows her skin is getting worse.",
+            "synonyms": [
+              "still more",
+              "further"
+            ],
+            "antonyms": [
+              "less"
+            ],
+            "examples": [
+              "The traffic was even worse on the way home.",
+              "I love this song even more live."
+            ],
+            "historicalEvolution": "\"Even\" as an intensifier comes from Old English \"efen,\" level or equal; its use to strengthen comparatives is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/weɪt ðə ˈstætɪk ɪz ˈɪrəˌteɪtɪŋ maɪ skɪn ˈivən mɔr/",
-          "fastIpa": "/weɪt ðə ˈstæɾɪk ɪz ˈɪrəˌteɪɾɪŋ maɪ skɪn ˈivən mɔr/",
-          "carefulSpeakerGuide": "WAIT / the STAT-ic is IR-ri-tat-ing my SKIN EV-en MORE",
+          "slowIpa": "/ˈweɪt | ðə ˈstætɪk ɪz ˈɪrəˌteɪtɪŋ maɪ ˈskɪn ˈivən ˈmɔr/",
+          "fastIpa": "/ˈweɪʔ | ðə ˈstæɾɪkɪz ˈɪrəˌteɪɾɪŋ maɪ ˈskɪn ˈivən ˈmɔr/",
+          "carefulSpeakerGuide": "WAIT, / the STAT-ic is / IR-ri-tat-ing my SKIN / E-ven MORE.",
           "fastSpeechFeatures": [
-            "Both /t/ sounds inside \"static\" and \"irritating\" flap in fluent speech: [ˈstæɾɪk], [ˈɪrəˌteɪɾɪŋ].",
-            "\"The\" reduces to [ðə] and attaches to \"static.\"",
-            "\"Even more\" links into one rising tail: [ˈivən mɔr]."
+            "\"static\": the /t/ is flapped, [ˈstæɾɪk].",
+            "\"static is\": the /k/ links into \"is,\" [ˈstæɾɪkɪz].",
+            "\"irritating\": the second /t/ flaps, [ˈɪrəˌteɪɾɪŋ].",
+            "\"Wait\": glottal stop before the pause."
           ],
-          "intonationAndChunking": "Wait / the static is irritating my skin even more ↗. \"Wait\" halts the flow; the main clause then climbs steadily, with even more carrying an exasperated rise rather than a fall.",
-          "keyDifference": "Careful delivery releases the /t/ in static and irritating; fluent delivery flaps both, and the sentence's energy shifts to the escalating tail, even more."
+          "intonationAndChunking": "WAIT ↗ / the STATic is IRritating my SKIN ↗ / EVen MORE ↘ — three thought groups; the focus is on \"even more.\"",
+          "keyDifference": "Carefully, \"static\" and \"irritating\" have clear /t/ sounds; fluently they flap, and \"static is\" runs together."
         },
-        "naturalSpeechIpa": "/weɪt ðə ˈstæɾɪk ɪz ˈɪrəˌteɪɾɪŋ maɪ skɪn ˈivən mɔr/",
         "grammar": {
-          "structure": "Discourse marker Wait + present-progressive clause: subject \"the static\" + is irritating + object \"my skin\" + degree phrase \"even more\" in final position.",
+          "structure": "Discourse marker \"Wait,\" + main clause: subject \"the static\" + present progressive \"is irritating\" + object \"my skin\" + adverbial \"even more.\"",
           "points": [
             {
-              "label": "Present progressive for an ongoing aggravation",
+              "label": "Present progressive",
               "excerpt": "is irritating my skin",
-              "explanation": "The progressive presents the irritation as in progress right now, crackling as she speaks. The simple present (\"irritates\") would sound like a general truth about static; the progressive makes it a live event."
+              "explanation": "The progressive describes an effect happening right now and getting worse. \"Irritates\" would describe a general fact about static."
             },
             {
-              "label": "even more with an implied comparison",
+              "label": "Intensified comparative",
               "excerpt": "even more",
-              "explanation": "Even more intensifies a comparison whose standard is understood from context: more than the itching already did. English lets the comparative stand without an adjective here because the verb phrase itself carries the scale of suffering."
+              "explanation": "\"Even\" stresses that the degree is beyond what was already bad. It comes at the end, after the object."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of tiny static sparks crackling as a young woman pulls a synthetic sweater away from her body, hair lifting with static, wincing expression, medium shot, dim cozy indoor light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young woman pulling a knit sweater sleeve off her arm, a few strands of her hair lifting from static, her forearm visibly pink and irritated; soft natural daylight in a bedroom. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈweɪʔ | ðə ˈstæɾɪkɪz ˈɪrəˌteɪɾɪŋ maɪ ˈskɪn ˈivən ˈmɔr/"
       }
     },
     {
       "id": "06",
       "text": "You wear it.",
       "speaker": "Betty",
-      "ipa": "/jə wɛr ɪt/",
+      "ipa": "/ˈju ˈwɛrɪʔ/",
       "image": "rednote/betty-ep08/06.webp",
       "sourcePanels": [
         18
       ],
       "focus": "wear",
       "analysis": {
-        "translation": "（对毛绒狗说）你穿吧。",
+        "translation": "给你穿吧。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American English, an imperative addressed to her stuffed dog after she has put the sweater on it. Stating the subject \"you\" in an imperative adds insistence and comic finality, and wear (the state of having clothing on) rather than put on (the act of dressing) is the right verb for the sentence she wants.",
+          "status": "shared",
+          "explanation": "Yes — natural casual English; \"You wear it\" with stress on \"You\" is a common way to hand something off to someone else.",
           "evidence": [
-            "Subject-ful imperatives (\"You try it,\" \"You wear it\") are a standard American way to hand off an unwelcome task",
-            "The wear / put on distinction is observed strictly in American usage: wear for the state, put on for the action",
-            "The deadpan delivery to a stuffed animal follows a familiar American comedy pattern of addressing pets and objects"
+            "The overt subject \"You\" in an imperative marks a contrast: \"not me — you.\"",
+            "\"wear\" is the correct verb for having clothes on; \"put on\" would describe the act of dressing.",
+            "It works as a playful line even when addressed to a pet or toy."
           ]
         },
         "terms": [
           {
             "term": "wear",
-            "chinese": "穿着，戴着（状态）",
+            "chinese": "穿；戴",
             "ipa": "/wɛr/",
-            "originalMeaning": "To have clothing or an accessory on your body — a state, not an action. Its partner put on names the action of getting dressed. She has already performed the action (on the dog); wear assigns the ongoing state, and the suffering, to the dog.",
+            "originalMeaning": "To have clothing, shoes, jewelry, or accessories on your body; here she gives the sweater to someone else to have on.",
             "synonyms": [
               "have on",
-              "be dressed in"
+              "put on",
+              "sport"
             ],
             "antonyms": [
-              "take off",
-              "remove"
+              "take off"
             ],
             "examples": [
-              "You can't wear white shoes after Labor Day, according to the old rule.",
-              "He wears the same jacket every single day."
+              "Wear something warm; it's freezing out.",
+              "She always wears her grandmother's ring."
             ],
-            "historicalEvolution": "Wear comes from Old English werian, \"to clothe, put on.\" The state-versus-action contrast with put on sharpened over time, and modern American English polices it firmly: you put on a coat in the morning and wear it all day."
+            "historicalEvolution": "From Old English \"werian,\" to clothe or wear; the meaning has stayed close to the original."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ju wɛr ɪt/",
-          "fastIpa": "/jə wɛr ɪt/",
-          "carefulSpeakerGuide": "YOU WEAR it",
+          "slowIpa": "/ˈju ˈwɛr ɪt/",
+          "fastIpa": "/ˈju ˈwɛrɪʔ/",
+          "carefulSpeakerGuide": "YOU WEAR it.",
           "fastSpeechFeatures": [
-            "\"You\" can reduce to [jə] at speed, though here the command usually keeps it fuller for emphasis.",
-            "\"Wear it\" links into a single smooth unit ending in an unreleased [t̚]."
+            "\"wear it\": the /r/ links into \"it,\" [ˈwɛrɪt].",
+            "\"it\": the final /t/ is usually a glottal stop or unreleased, [ɪʔ].",
+            "\"You\": takes the strongest stress for contrast."
           ],
-          "intonationAndChunking": "You wear it ↘. One tiny thought group with a heavy fall — a verdict, not a suggestion.",
-          "keyDifference": "Careful and fluent forms nearly coincide; the command's force comes from stress on YOU and the falling pitch, not from reduction."
+          "intonationAndChunking": "YOU wear it ↘ — one thought group; contrastive focus on \"you.\"",
+          "keyDifference": "Carefully, \"wear\" and \"it\" are separate with a clear /t/; fluently they link into [ˈwɛrɪʔ], and the weight falls on \"YOU.\""
         },
-        "naturalSpeechIpa": "/jə wɛr ɪt/",
         "grammar": {
-          "structure": "Imperative clause with an expressed subject: You + base verb wear + object it. The pronoun is optional in imperatives; including it assigns the job to a specific (unwilling) party.",
+          "structure": "Imperative clause with overt subject \"You\" + verb \"wear\" + object \"it.\"",
           "points": [
             {
-              "label": "Imperative with explicit subject",
+              "label": "Imperative with an overt subject",
               "excerpt": "You wear it",
-              "explanation": "Ordinary imperatives drop the subject (\"Wear it\"), but stating You singles out the addressee and adds a handing-over force: not me anymore — you. It also disambiguates the joke's target, the stuffed dog now wearing the sweater."
-            },
-            {
-              "label": "Stative wear versus action put on",
-              "excerpt": "wear",
-              "explanation": "Wear describes the resulting state of having the garment on. Put on would order the dog to perform the dressing action; wear orders it to endure the condition — the funnier and more correct choice."
+              "explanation": "Imperatives usually drop \"you,\" but including it adds contrast or emphasis: someone else, not the speaker. \"Wear it\" alone would sound like a plain instruction."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a plush stuffed dog wearing an oversized knitted sweater, a young woman pointing at it with a satisfied, vindicated expression, cozy living room, medium shot, natural indoor light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman in a T-shirt sitting on her bed, playfully pulling a knit sweater over a large plush toy dog with a relieved grin; soft natural daylight in a cozy bedroom. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈju ˈwɛrɪʔ/"
       }
     },
     {
       "id": "07",
       "text": "My skin deserves better.",
       "speaker": "Betty",
-      "ipa": "/maɪ skɪn dɪˈzɝvz ˈbɛɾɚ/",
+      "ipa": "/maɪ ˈskɪn dəˈzɜrvz ˈbɛɾər/",
       "image": "rednote/betty-ep08/07.webp",
       "sourcePanels": [
         19,
@@ -559,63 +566,58 @@
       "analysis": {
         "translation": "我的皮肤值得更好的。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American English, and a recognizable American closing line: \"deserves better\" is the standard phrase for saying someone (or here, comically, one's skin) has been treated worse than they merit. Personifying her skin as a wronged party is the episode's punchline.",
+          "status": "shared",
+          "explanation": "Yes — natural everyday English; \"deserve better\" is a very common phrase in American and other varieties, here used humorously about her skin.",
           "evidence": [
-            "\"Deserve better\" is a fixed American formula of sympathetic protest, used for people, pets, and jokingly for body parts",
-            "The comparative \"better\" standing alone as a noun-like object is idiomatic American ellipsis",
-            "The simple present gives the line the ring of a general truth, which suits a closing declaration"
+            "\"deserves better\" uses \"better\" as an object meaning \"something better,\" a fixed pattern.",
+            "Applying it to a body part, as if the skin had rights, is a common playful usage.",
+            "The simple present states a general judgment."
           ]
         },
         "terms": [
           {
             "term": "deserve better",
-            "chinese": "值得更好的（待遇）",
-            "ipa": "/dɪˈzɝv ˈbɛɾɚ/",
-            "originalMeaning": "To merit a better deal than the one received — better treatment, better quality, better care. Deserve is about earned worth, not luck; the phrase protests a mismatch between worth and treatment, whether the speaker is comforting a friend or, as here, spoiling herself.",
+            "chinese": "值得更好的；配得上更好的",
+            "ipa": "/dɪˈzɜrv ˈbɛtər/",
+            "originalMeaning": "To merit better treatment or something of higher quality than you are getting; here she means her skin should get softer, better clothes.",
             "synonyms": [
-              "merit better",
-              "be worth more than this"
+              "be worth more",
+              "merit better"
             ],
             "antonyms": [
-              "deserve what you get",
-              "have it coming"
+              "deserve what you get"
             ],
             "examples": [
-              "After ten years at that company, she deserved better than a form-letter layoff.",
-              "Your feet deserve better than those worn-out shoes."
+              "You deserve better than a boss who yells at you.",
+              "This neighborhood deserves better than one bus a day."
             ],
-            "historicalEvolution": "Deserve comes from Latin deservire, \"to serve devotedly\" — you deserve what your service has earned. The comforting formula deserve better became a staple of American advice and encouragement speech in the twentieth century."
+            "historicalEvolution": "\"Deserve\" comes from Latin \"deservire,\" to serve well, via Old French; \"deserve better\" is a natural combination with a long history in English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/maɪ skɪn dɪˈzɝvz ˈbɛtɚ/",
-          "fastIpa": "/maɪ skɪn dɪˈzɝvz ˈbɛɾɚ/",
-          "carefulSpeakerGuide": "My SKIN de-SERVES BET-ter",
+          "slowIpa": "/maɪ ˈskɪn dɪˈzɜrvz ˈbɛtər/",
+          "fastIpa": "/maɪ ˈskɪn dəˈzɜrvz ˈbɛɾər/",
+          "carefulSpeakerGuide": "my SKIN / de-SERVES BET-ter.",
           "fastSpeechFeatures": [
-            "The /t/ in \"better\" flaps: [ˈbɛɾɚ].",
-            "\"Deserves\" ends in a voiced [vz] cluster that links into \"better\" without a pause."
+            "\"better\": the /t/ is flapped, [ˈbɛɾər].",
+            "\"deserves\": the first vowel reduces to [ə], and the /s/ is voiced [z] in both places.",
+            "\"deserves better\": the final [z] runs straight into the /b/."
           ],
-          "intonationAndChunking": "My skin deserves better ↘. One declarative thought group with a dignified fall; BET-ter carries the closing emphasis.",
-          "keyDifference": "Careful delivery gives better a crisp /t/ and full final syllable; fluent delivery flaps the /t/ and lets the r-colored ending ring as the last word."
+          "intonationAndChunking": "My SKIN ↗ / deSERVES BETter ↘ — two thought groups; the focus is on \"better.\"",
+          "keyDifference": "Carefully, \"better\" has a crisp /t/; fluently it flaps to [ˈbɛɾər], and \"de-\" reduces to [də]."
         },
-        "naturalSpeechIpa": "/maɪ skɪn dɪˈzɝvz ˈbɛɾɚ/",
         "grammar": {
-          "structure": "Simple present clause: subject \"My skin\" + verb deserves + object better, where the comparative adjective stands alone as a nominal object.",
+          "structure": "Main clause: subject \"My skin\" + simple present verb \"deserves\" + object \"better.\"",
           "points": [
             {
-              "label": "Comparative adjective as object",
+              "label": "Comparative used as a noun object",
               "excerpt": "deserves better",
-              "explanation": "Better functions here as a noun-like object meaning \"better treatment/things\"; the fuller form \"better than this\" is understood. English comparatives can stand alone this way after deserve, want, and expect."
-            },
-            {
-              "label": "Third-person -s agreement",
-              "excerpt": "deserves",
-              "explanation": "The subject skin is third-person singular, so the present-tense verb takes -s: deserves. The agreement is a small detail the sentence gets right and learners often drop."
+              "explanation": "\"Better\" functions as the object, standing for \"something better\" or \"better treatment.\" This is a fixed pattern; \"deserves a better\" would be wrong without a noun."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a young woman in a soft white t-shirt gently applying lotion to her neck with a relieved, pampered expression, the rejected sweater draped over a stuffed dog behind her, medium shot, natural indoor light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman in a soft cotton T-shirt smoothing lotion onto her forearm with a contented smile, a discarded knit sweater draped on a plush dog beside her; soft natural daylight in a bright bedroom. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/maɪ ˈskɪn dəˈzɜrvz ˈbɛɾər/"
       }
     }
   ]

@@ -13,7 +13,7 @@
       "id": "01",
       "text": "Oh my god, she just passed out out of nowhere.",
       "speaker": "施救者",
-      "ipa": "/oʊ maɪ ˈɡɑd ʃi ˈdʒʌs ˈpæst ˈaʊt ˈaʊt əv ˈnoʊwɛr/",
+      "ipa": "/oʊ maɪ ˈɡɑd ʃi dʒəs ˈpæsˈtaʊɾ ˈaʊɾəv ˈnoʊwɛr/",
       "image": "rednote/betty-ep36/01.webp",
       "sourcePanels": [
         2,
@@ -23,92 +23,122 @@
       ],
       "focus": "passed out",
       "analysis": {
-        "translation": "天哪，她毫无征兆地突然晕倒了。",
+        "translation": "天哪，她刚才毫无征兆地就晕过去了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural emergency narration. “Pass out” is the everyday American verb for fainting, and “out of nowhere” is the standard frame for an event with no warning. The doubled “out” (passed out + out of nowhere) is genuine English, not a typo — the two phrases collide by accident and the language allows it.",
+          "status": "shared",
+          "explanation": "Yes — natural, everyday wording for a sudden collapse, used the same way across English; nothing here is distinctively American.",
           "evidence": [
-            "“Pass out” is the default spoken verb for losing consciousness briefly; “faint” is a notch more formal.",
-            "“Out of nowhere” marks zero warning — the woman was standing, then she wasn't."
+            "'passed out' is the standard informal phrasal verb for fainting; 'fainted' is the more neutral alternative.",
+            "'out of nowhere' is the usual idiom for something sudden with no warning sign.",
+            "The doubled 'out out' is normal: the particle of 'pass out' simply runs into the 'out' of 'out of nowhere'.",
+            "'just' with the simple past ('just passed out') is the ordinary American way to report something that happened seconds ago."
           ]
         },
         "terms": [
           {
             "term": "pass out",
-            "chinese": "晕倒；失去意识",
-            "ipa": "/pæs aʊt/",
-            "originalMeaning": "To faint — to lose consciousness suddenly and briefly. On a rush-hour train, it converts a stranger's morning into everyone's emergency in one second.",
+            "chinese": "晕倒；昏过去",
+            "ipa": "/ˌpæs ˈaʊt/",
+            "originalMeaning": "To lose consciousness briefly, from shock, heat, low blood sugar, pain, or heavy drinking; here it reports the woman suddenly fainting. The older literal sense is simply to go out of a place.",
             "synonyms": [
               "faint",
               "black out",
-              "keel over (more dramatic)"
+              "lose consciousness",
+              "keel over"
             ],
             "antonyms": [
-              "come around (the recovery)",
+              "come to",
+              "come around",
               "wake up"
             ],
             "examples": [
-              "She just passed out out of nowhere, right against the pole.",
-              "He passed out during the ceremony and woke up on the floor."
+              "I stood up too fast after giving blood and almost passed out.",
+              "He was so exhausted that he passed out on the couch with his shoes still on."
             ],
-            "historicalEvolution": "Pass out in the fainting sense is attested from the early 20th century, probably from the image of consciousness “passing out” of the body; it displaced “swoon” in everyday American speech."
+            "historicalEvolution": "'Pass out' meaning to leave or go out is old; the sense 'lose consciousness' is recorded from the early twentieth century and is now the dominant everyday meaning."
           },
           {
             "term": "out of nowhere",
-            "chinese": "毫无征兆地；凭空",
-            "ipa": "/aʊt ʌv ˈnoʊwɛr/",
-            "originalMeaning": "With no warning, from no visible source. The phrase measures the event's surprise: no sway, no complaint, no hand raised — standing, then falling.",
+            "chinese": "突然；毫无征兆地",
+            "ipa": "/ˌaʊt əv ˈnoʊˌwɛr/",
+            "originalMeaning": "Suddenly and without any warning or visible cause; here it stresses that nothing signaled the collapse beforehand. Literally, arriving from no place at all.",
             "synonyms": [
+              "out of the blue",
               "all of a sudden",
               "without warning",
-              "just like that"
+              "suddenly"
             ],
             "antonyms": [
+              "predictably",
               "gradually",
-              "after clear warning signs"
+              "as expected"
             ],
             "examples": [
-              "The dizziness hit out of nowhere.",
-              "Out of nowhere, the lights died and the train stopped."
+              "A deer ran out of nowhere, and I had to slam on the brakes.",
+              "Out of nowhere, my manager asked if I wanted to lead the project."
             ],
-            "historicalEvolution": "Nowhere descends from Old English nahwær, “in no place”; the idiom “out of nowhere” — emerging from no place at all — became the standard English frame for unheralded events in the 20th century."
+            "historicalEvolution": "A transparent combination of 'out of' and 'nowhere' used as a noun; 'from nowhere' and 'out of nowhere' have long described sudden appearances."
+          },
+          {
+            "term": "Oh my god",
+            "chinese": "天哪；我的天",
+            "ipa": "/ˌoʊ maɪ ˈɡɑd/",
+            "originalMeaning": "An exclamation of shock, alarm, or surprise; here it voices the speaker's alarm as the woman goes down. Speakers who avoid saying 'God' use 'Oh my gosh' instead.",
+            "synonyms": [
+              "Oh my gosh",
+              "Oh no",
+              "Jeez"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Oh my god, I think I left the stove on.",
+              "Oh my god, is that really you? It's been years!"
+            ],
+            "historicalEvolution": "An invocation of God used as an exclamation for centuries; the texting abbreviation OMG made it even more common from the 2000s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊ maɪ ˈɡɑd ʃi ˈdʒʌst ˈpæst ˈaʊt ˈaʊt ʌv ˈnoʊwɛr/",
-          "fastIpa": "/oʊ maɪ ˈɡɑd ʃi ˈdʒʌs ˈpæst ˈaʊt ˈaʊt əv ˈnoʊwɛr/",
-          "carefulSpeakerGuide": "OH my GOD / she just PASSED OUT / OUT of NOwhere",
+          "slowIpa": "/ˈoʊ maɪ ˈɡɑd | ʃi ˈdʒʌst ˈpæst ˈaʊt | ˈaʊt əv ˈnoʊˌwɛr/",
+          "fastIpa": "/oʊ maɪ ˈɡɑd ʃi dʒəs ˈpæsˈtaʊɾ ˈaʊɾəv ˈnoʊwɛr/",
+          "carefulSpeakerGuide": "oh my GOD, / she just PASSED OUT / out of NO-where.",
           "fastSpeechFeatures": [
-            "“just” clips to /dʒʌs/ in the fluent report.",
-            "The twin “out”s are both kept and both stressed — the collision is audible and correct."
+            "'passed out': the past-tense ending is a /t/ that links onto 'out', giving 'pass-TOUT'.",
+            "'out out of': both final /t/ sounds fall between vowels and become flaps, giving 'ow-dow-dəv'.",
+            "'just' loses its final /t/ before 'passed', giving 'jus'.",
+            "'of' weakens to /əv/ and attaches to the flapped 'out'."
           ],
-          "intonationAndChunking": "OH my GOD ↗ / she just PASSED OUT ↘ / OUT of NOwhere ↘ — alarm, event, and its warning-lessness in three beats.",
-          "keyDifference": "Careful delivery separates the two “out” phrases for clarity; fluent delivery lets them collide naturally — real emergency speech does not stop to edit."
+          "intonationAndChunking": "Oh my GOD ↘ / she just passed OUT ↘ / out of NOwhere ↘ — the focus falls on 'GOD' (alarm) and 'NOwhere' (the suddenness).",
+          "keyDifference": "Carefully, 'passed out out of' is four separate words with clear /t/ sounds; fluently it becomes one stream, 'pass-tout-out-of', with the /t/s linked or flapped."
         },
-        "naturalSpeechIpa": "/oʊ maɪ ˈɡɑd ʃi ˈdʒʌs ˈpæst ˈaʊt ˈaʊt əv ˈnoʊwɛr/",
         "grammar": {
-          "structure": "Complex sentence: exclamation (Oh my god) + past clause with subject (she), recency marker (just), phrasal verb (passed out), and source phrase (out of nowhere). Assembled from four caption fragments.",
+          "structure": "Interjection 'Oh my god' + main clause: subject 'she' + adverb 'just' + intransitive phrasal verb in the simple past 'passed out' + adverbial prepositional phrase 'out of nowhere'.",
           "points": [
             {
-              "label": "Just of immediate recency",
-              "excerpt": "she just passed out",
-              "explanation": "“Just” dates the event to seconds ago — the emergency is still unfolding. Without it, the sentence could report yesterday's faint; with it, hands are already reaching."
+              "label": "Simple past with just",
+              "excerpt": "just passed out",
+              "explanation": "American English normally pairs 'just' with the simple past for an event moments ago; British speakers often use the present perfect ('has just passed out')."
             },
             {
-              "label": "The double out",
-              "excerpt": "passed out out of nowhere",
-              "explanation": "Two different “out” constructions share a border: the particle of “pass out” and the preposition of “out of nowhere.” English tolerates the echo; careful writers may rephrase, speakers do not."
+              "label": "Intransitive phrasal verb",
+              "excerpt": "passed out",
+              "explanation": "'Pass out' takes no object, and the particle carries the meaning; without it, 'she passed' would be heard as a euphemism for dying."
+            },
+            {
+              "label": "Prepositional phrase as adverbial",
+              "excerpt": "out of nowhere",
+              "explanation": "The phrase modifies the whole event, telling how it happened (suddenly), and sits at the end of the clause where manner adverbials normally go."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph inside a crowded rush-hour subway car, a young woman slumping against a pole as she faints, a fellow passenger's hand reaching out to catch her, morning light through the windows, medium shot, no readable text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph inside a crowded subway car at morning rush hour: a young woman has just collapsed near the doors, and another woman kneels beside her, holding her shoulders and looking up in alarm at the surrounding commuters. Medium shot at eye level, cool fluorescent train lighting, slight motion blur in the windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊ maɪ ˈɡɑd ʃi dʒəs ˈpæsˈtaʊɾ ˈaʊɾəv ˈnoʊwɛr/"
       }
     },
     {
       "id": "02",
       "text": "Are you okay?",
       "speaker": "施救者",
-      "ipa": "/ˈɑr jə oʊˈkeɪ/",
+      "ipa": "/ərjə oʊˈkeɪ/",
       "image": "rednote/betty-ep36/02.webp",
       "sourcePanels": [
         6,
@@ -118,62 +148,62 @@
       "analysis": {
         "translation": "你还好吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the first question of American first aid. “Are you okay?” is the universal check — to the fallen, the crying, the silent — and its answer (or its absence) decides everything that follows.",
+          "status": "shared",
+          "explanation": "Yes — the standard question to someone who has collapsed or been hurt, natural everywhere English is spoken.",
           "evidence": [
-            "The question is ritual: it is asked before it can be answered, as much to announce help as to gather data.",
-            "“Okay” is the all-purpose American state word — conscious, unhurt, functional."
+            "'Are you okay?' is the default first check on a person in distress; 'Are you all right?' is the equal alternative.",
+            "'okay' began as American slang but is now universal, so the line is shared rather than distinctively American."
           ]
         },
         "terms": [
           {
-            "term": "are you okay?",
-            "chinese": "你还好吗？（急救第一问）",
-            "ipa": "/ɑr ju oʊˈkeɪ/",
-            "originalMeaning": "The standard welfare check after any accident. Asked of someone on the floor of a train, it really asks three questions: conscious? breathing? injured? — compressed into the two words everyone knows.",
+            "term": "Are you okay?",
+            "chinese": "你没事吧？你还好吗？",
+            "ipa": "/ɑr ju ˌoʊˈkeɪ/",
+            "originalMeaning": "A question asking whether someone is unhurt or not in distress; here the first check on the woman who just fainted. In calmer settings it can also mean 'Are you upset?'",
             "synonyms": [
-              "are you all right",
-              "can you hear me (the escalation)"
+              "Are you all right?",
+              "Are you hurt?",
+              "You good?"
             ],
-            "antonyms": [
-              "you're fine (a statement, not a check)"
-            ],
+            "antonyms": [],
             "examples": [
-              "She knelt beside her: “Are you okay? Hey — are you okay?”",
-              "The cyclist sat up slowly. “Are you okay?” someone asked."
+              "You took a hard fall on the ice — are you okay?",
+              "You've been quiet all evening. Are you okay?"
             ],
-            "historicalEvolution": "Okay — the great American export, probably from 1830s Boston “oll korrect” — became the default state-word of the language; the welfare question built on it is now global first-aid vocabulary."
+            "historicalEvolution": "'OK' is first recorded in Boston newspapers in 1839 as a jokey abbreviation of 'oll korrect'; it spread worldwide, and 'Are you okay?' became a standard check-in phrase in the twentieth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈɑr ju oʊˈkeɪ/",
-          "fastIpa": "/ˈɑr jə oʊˈkeɪ/",
-          "carefulSpeakerGuide": "Are you oKAY",
+          "slowIpa": "/ˈɑr ju ˌoʊˈkeɪ/",
+          "fastIpa": "/ərjə oʊˈkeɪ/",
+          "carefulSpeakerGuide": "are you o-KAY?",
           "fastSpeechFeatures": [
-            "“you” weakens to /jə/ in the fluent check; OKAY carries the rise."
+            "'Are' weakens to /ər/ and runs into 'you'.",
+            "'you' reduces to /jə/ before the stressed word."
           ],
-          "intonationAndChunking": "Are you oKAY ↗ — the question rises and stays up, waiting for an answer that doesn't come.",
-          "keyDifference": "Careful delivery asks it slowly, face close; fluent delivery repeats it faster — the unanswered first asking is why there is a second."
+          "intonationAndChunking": "Are you oKAY? ↗ — one thought group with a rising yes-no question tune; the focus is on 'KAY'.",
+          "keyDifference": "Carefully, 'are' and 'you' get full vowels; under urgency they shrink to 'er-yə' and all the weight lands on 'KAY'."
         },
-        "naturalSpeechIpa": "/ˈɑr jə oʊˈkeɪ/",
         "grammar": {
-          "structure": "Yes/no interrogative: Are + subject (you) + predicate (okay). Assembled from the caption fragments “Are you” + “okay.” The question opens the rescuer's whole sequence.",
+          "structure": "Yes-no question: inverted verb 'Are' + subject 'you' + predicate adjective 'okay'.",
           "points": [
             {
-              "label": "Okay as a state predicate",
-              "excerpt": "Are you okay",
-              "explanation": "“Okay” functions as a one-word health certificate. The question's simplicity is its design: a conscious stranger can answer it with a nod, a word, or a groan."
+              "label": "Subject-verb inversion in a yes-no question",
+              "excerpt": "Are you",
+              "explanation": "The verb 'be' moves in front of the subject to form the question; no 'do' is needed because 'be' inverts on its own."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph inside a subway car, a rescuer kneeling beside a fainted young woman and leaning in to ask if she is okay, concerned passengers nearby, morning light, medium shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph in a subway car: a concerned woman crouches beside a pale young woman slumped against a pole, gently touching her arm and leaning in to look at her face. Close medium shot at eye level, cool fluorescent lighting, blurred commuters in the background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ərjə oʊˈkeɪ/"
       }
     },
     {
       "id": "03",
       "text": "Can anybody help?",
       "speaker": "施救者",
-      "ipa": "/kən ˈɛniˌbɑdi ˈhɛlp/",
+      "ipa": "/kən ˈɛniˌbɑɾi ˈhɛlp/",
       "image": "rednote/betty-ep36/03.webp",
       "sourcePanels": [
         8,
@@ -183,63 +213,69 @@
       "analysis": {
         "translation": "有人能帮帮忙吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the crowd-summons in its standard form. “Anybody” is the right indefinite for a public appeal: the rescuer is not choosing a helper, she is broadcasting for one.",
+          "status": "shared",
+          "explanation": "Yes — natural as a public call for help; in a real emergency Americans just as often shout 'Can somebody help?' or 'Somebody help!'",
           "evidence": [
-            "Public appeals use “anybody/somebody” — “can anyone help” is the equally natural variant.",
-            "The question is a command in interrogative clothing: it assigns the whole car as the rescue team."
+            "'Can anybody help?' is idiomatic, with 'anybody' fitting a question addressed to a whole crowd.",
+            "'help' needs no object here; the situation supplies who needs it.",
+            "Nothing in the wording is regional, so the line is shared."
           ]
         },
         "terms": [
           {
-            "term": "anybody (in appeals)",
-            "chinese": "任何人；有人（求助呼喊中）",
-            "ipa": "/ˈɛniˌbɑdi/",
-            "originalMeaning": "In questions and appeals, “anybody” opens the call to the entire crowd without singling anyone out — the grammar of bystander recruitment. One volunteer is all the word asks for.",
+            "term": "Can anybody help?",
+            "chinese": "有没有人能帮忙？",
+            "ipa": "/kæn ˈɛniˌbɑdi ˈhɛlp/",
+            "originalMeaning": "A general appeal asking whether any person present can assist; here a call to the whole subway car. 'Anybody' is open-ended, so it invites whoever is able.",
             "synonyms": [
-              "anyone",
-              "somebody (the close variant)"
+              "Can somebody help?",
+              "Somebody help!",
+              "I need some help here!"
             ],
-            "antonyms": [
-              "nobody (the feared answer)",
-              "you, specifically"
-            ],
+            "antonyms": [],
             "examples": [
-              "She looked up at the car: “Can anybody help?”",
-              "Can anybody here change a tire?"
+              "My car won't start — can anybody help me give it a jump?",
+              "Can anybody help? This man just fell off his bike."
             ],
-            "historicalEvolution": "Anybody is a compound of any + body, where “body” has meant “person” since Middle English; the appeal use rides on the question-polarity preference for any-forms."
+            "historicalEvolution": "Built from ordinary words; 'anybody' is a compound of 'any' and 'body' in the old sense 'person', used since Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/kæn ˈɛniˌbɑdi ˈhɛlp/",
-          "fastIpa": "/kən ˈɛniˌbɑdi ˈhɛlp/",
-          "carefulSpeakerGuide": "Can ANYbody HELP",
+          "slowIpa": "/ˈkæn ˈɛniˌbɑdi ˈhɛlp/",
+          "fastIpa": "/kən ˈɛniˌbɑɾi ˈhɛlp/",
+          "carefulSpeakerGuide": "can ANY-body HELP?",
           "fastSpeechFeatures": [
-            "“can” weakens to /kən/ in the fluent shout — the crowd and the verb carry the volume."
+            "'Can' weakens to /kən/ in a question opener.",
+            "'anybody': the /d/ between vowels is tapped, close to 'any-bah-dee' with a quick flap.",
+            "'help' keeps its full /lp/ cluster since it carries the focus."
           ],
-          "intonationAndChunking": "Can ANYbody HELP ↗ — the appeal rises across the car, an open call with no address. ",
-          "keyDifference": "Careful delivery projects it like an announcement; fluent delivery is the announcement — pitched to the far end of the car."
+          "intonationAndChunking": "Can ANYbody HELP? ↗ — usually said loud with a rise; focus on 'HELP', with secondary stress on 'ANY'.",
+          "keyDifference": "Careful speech gives 'can' a full /æ/; in an urgent shout it reduces to 'kən' and the energy goes to 'ANYbody' and 'HELP'."
         },
-        "naturalSpeechIpa": "/kən ˈɛniˌbɑdi ˈhɛlp/",
         "grammar": {
-          "structure": "Modal interrogative: Can + anybody + help, with the object (her / us) elided. Assembled from the caption fragments “can anybody” + “help.” The missing object is the woman on the floor.",
+          "structure": "Yes-no question: modal 'Can' + indefinite pronoun subject 'anybody' + bare verb 'help', used as a request.",
           "points": [
             {
-              "label": "Anybody in a yes/no appeal",
+              "label": "Modal can in a request",
               "excerpt": "Can anybody help",
-              "explanation": "Questions take “anybody” where statements take “somebody” — the polarity rule of English indefinites. The appeal exploits it: anybody at all qualifies, which is the most a stranger can ask of a crowd."
+              "explanation": "'Can' formally asks about ability but functions as a request; it is more direct and urgent than 'Could anybody help?'"
+            },
+            {
+              "label": "Indefinite pronoun anybody",
+              "excerpt": "anybody",
+              "explanation": "In questions 'anybody' is open to anyone at all; 'somebody' would sound slightly more like the speaker expects someone to step up."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph inside a subway car, a rescuer looking up and calling out to the passengers for help while supporting a fainted woman, morning light, medium wide shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph in a packed subway car: a woman kneeling beside a collapsed passenger turns and calls out to the other riders with one arm raised, while a few commuters look over and start to move toward her. Medium-wide shot from the aisle, cool fluorescent lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kən ˈɛniˌbɑɾi ˈhɛlp/"
       }
     },
     {
       "id": "04",
       "text": "We need a doctor.",
       "speaker": "施救者",
-      "ipa": "/wi ˈniɾ ə ˈdɑktər/",
+      "ipa": "/wi ˈnidə ˈdɑktɚ/",
       "image": "rednote/betty-ep36/04.webp",
       "sourcePanels": [
         10,
@@ -249,63 +285,66 @@
       "analysis": {
         "translation": "我们需要医生。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the escalation in its plainest form. “We need a doctor” speaks for the whole car (we), states the requirement (need), and names the professional (a doctor) — the bystander-era successor to “is there a doctor in the house?”",
+          "status": "shared",
+          "explanation": "Yes — natural and clear; the conventional public appeal in a crowd is also 'Is there a doctor here?'",
           "evidence": [
-            "The collective “we” recruits the crowd into the emergency — it is everyone's problem now.",
-            "Indefinite “a doctor”: any doctor; the situation does not get to be picky."
+            "'We need a doctor' is a standard emergency line, with 'we' speaking for the group around the patient.",
+            "The indefinite 'a doctor' means any doctor, not a particular one.",
+            "Nothing distinctively American; the wording is the same in all varieties."
           ]
         },
         "terms": [
           {
-            "term": "we need a doctor",
-            "chinese": "我们需要医生（集体求援）",
-            "ipa": "/wi nid ə ˈdɑktər/",
-            "originalMeaning": "A requirement stated on behalf of the group. The grammar distributes responsibility: no single passenger must be a doctor, but the car collectively must produce one — or the next best thing, a call.",
+            "term": "need a doctor",
+            "chinese": "需要医生",
+            "ipa": "/ˈnid ə ˈdɑktər/",
+            "originalMeaning": "To require medical attention from any qualified doctor; here an urgent call for someone with medical training in the car.",
             "synonyms": [
-              "we need help",
-              "someone get a doctor",
-              "is there a doctor here"
+              "need medical help",
+              "need a medic",
+              "need an ambulance"
             ],
             "antonyms": [
-              "she'll be fine (the premature verdict)"
+              "be fine",
+              "be all right"
             ],
             "examples": [
-              "“We need a doctor — and someone call 911, please.”",
-              "The conductor's voice came over the speaker: we need a doctor in car three."
+              "If the fever is still this high tomorrow, you need a doctor.",
+              "He cut his hand pretty badly — I think he needs a doctor."
             ],
-            "historicalEvolution": "Need descends from Old English neod, “necessity”; the collective emergency formula “we need a…” scales from households to cockpits — the same grammar at every altitude of crisis."
+            "historicalEvolution": "'Doctor' comes from Latin 'doctor', teacher; the sense 'medical practitioner' became the everyday meaning in English from around the fourteenth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wi ˈnid ə ˈdɑktər/",
-          "fastIpa": "/wi ˈniɾ ə ˈdɑktər/",
-          "carefulSpeakerGuide": "We NEED a DOCtor",
+          "slowIpa": "/ˈwi ˈnid ə ˈdɑktər/",
+          "fastIpa": "/wi ˈnidə ˈdɑktɚ/",
+          "carefulSpeakerGuide": "we NEED a DOC-tor.",
           "fastSpeechFeatures": [
-            "“need” flaps into the article in the fluent call: /niɾ ə/."
+            "'need a': the /d/ links straight into the weak 'a', giving 'nee-də'.",
+            "'doctor': the /k/ before /t/ is held without a release, and the ending is a single r-colored vowel /ɚ/."
           ],
-          "intonationAndChunking": "We NEED a DOCtor ↘ — a requirement, not a request; the fall assigns the car its task.",
-          "keyDifference": "Careful delivery separates the words like a public announcement; fluent delivery glues need-a and leans on DOCTOR, the missing person."
+          "intonationAndChunking": "We need a DOCtor ↘ — one thought group, falling; focus on 'DOCtor'.",
+          "keyDifference": "Carefully, 'need' and 'a' are distinct; fluently they fuse into 'needa', and 'doctor' keeps its stress while the second syllable shrinks to /tɚ/."
         },
-        "naturalSpeechIpa": "/wi ˈniɾ ə ˈdɑktər/",
         "grammar": {
-          "structure": "Declarative clause: subject We + need + object (a doctor). Assembled from the caption fragments “We need” + “a doctor” (the second fragment was a brief flash recovered by dense frame probing).",
+          "structure": "Simple declarative clause: subject 'We' + verb 'need' + object noun phrase 'a doctor'.",
           "points": [
             {
-              "label": "Collective subject we",
-              "excerpt": "We need",
-              "explanation": "“We” is doing organizational work: it converts a crowd of strangers into a unit with a shared requirement. Compare “I need a doctor,” which would make it her problem alone."
+              "label": "Indefinite article for any member of a class",
+              "excerpt": "a doctor",
+              "explanation": "'A' signals any doctor will do; 'the doctor' would point to one specific doctor already known to the listeners."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph inside a subway car where a passenger hands a bottle of water forward through the crowd toward a rescuer kneeling by a fainted woman, morning light, medium shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph in a subway car: a woman supporting a semi-conscious young woman on the floor looks up urgently at the standing passengers, while one man pulls out his phone and another leans in to help. Medium shot at kneeling height, cool fluorescent lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wi ˈnidə ˈdɑktɚ/"
       }
     },
     {
       "id": "05",
       "text": "Can someone call for help?",
       "speaker": "施救者",
-      "ipa": "/kən ˈsʌmwʌn ˈkɔl fər ˈhɛlp/",
+      "ipa": "/kən ˈsʌmwən ˈkɔl fər ˈhɛlp/",
       "image": "rednote/betty-ep36/05.webp",
       "sourcePanels": [
         12,
@@ -313,66 +352,67 @@
       ],
       "focus": "call for help",
       "analysis": {
-        "translation": "有人能打电话求助吗？",
+        "translation": "有人能帮忙叫救援吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the delegation question. Where “can anybody help” asked for hands, “can someone call for help” assigns the phone task to a specific-but-unnamed volunteer — the two appeals divide the labor of rescue.",
+          "status": "shared",
+          "explanation": "Yes — natural, though in a real American emergency the specific line is 'Can someone call 911?'",
           "evidence": [
-            "“Call for help” is the standard phrase — by phone today, by shout in older stories.",
-            "“Someone” in a request question is the polite indefinite: it imagines a specific willing person."
+            "'call for help' is idiomatic and means summon help by phone or by shouting.",
+            "Americans in a medical emergency usually name the number: 'Can someone call 911?'",
+            "'someone' and 'somebody' are interchangeable here; neither is regional."
           ]
         },
         "terms": [
           {
             "term": "call for help",
-            "chinese": "打电话求助；呼救",
-            "ipa": "/kɔl fɔr hɛlp/",
-            "originalMeaning": "To summon assistance — now almost always by phone: 911, the conductor, the emergency intercom. Assigning the call frees the rescuer's hands to stay on the patient.",
+            "chinese": "求救；叫人帮忙",
+            "ipa": "/ˈkɔl fər ˈhɛlp/",
+            "originalMeaning": "To summon assistance, by phoning emergency services or by shouting for people nearby; here asking a bystander to phone for medical help.",
             "synonyms": [
               "call 911",
               "get help",
-              "raise the alarm"
+              "summon help",
+              "call an ambulance"
             ],
-            "antonyms": [
-              "handle it alone",
-              "wait quietly"
-            ],
+            "antonyms": [],
             "examples": [
-              "“Can someone call for help? My hands are full here.”",
-              "The app lets you call for help without unlocking the phone."
+              "When the hiker broke her ankle, we had no signal to call for help.",
+              "Stay with him while I run and call for help."
             ],
-            "historicalEvolution": "Call descends from Old Norse kalla, “to shout” — the phrase preserves the shouting era inside the phone era: to call for help was once literally to yell for it."
+            "historicalEvolution": "'Call for' meaning to ask loudly for or summon has been in English since Middle English; with the telephone it extended naturally to phoning for help."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/kæn ˈsʌmwʌn ˈkɔl fɔr ˈhɛlp/",
-          "fastIpa": "/kən ˈsʌmwʌn ˈkɔl fər ˈhɛlp/",
-          "carefulSpeakerGuide": "Can SOMEone CALL for HELP",
+          "slowIpa": "/ˈkæn ˈsʌmˌwʌn ˈkɔl fɔr ˈhɛlp/",
+          "fastIpa": "/kən ˈsʌmwən ˈkɔl fər ˈhɛlp/",
+          "carefulSpeakerGuide": "can SOME-one CALL for HELP?",
           "fastSpeechFeatures": [
-            "“can” and “for” weaken (/kən/, /fər/) in the fluent request; SOMEONE, CALL, and HELP take the stress."
+            "'Can' weakens to /kən/.",
+            "'someone': the second syllable often reduces to /wən/.",
+            "'for' weakens to /fər/ between the stressed words 'call' and 'help'."
           ],
-          "intonationAndChunking": "Can SOMEone CALL for HELP ↗ — a task offered to the car at large, rising like a hand going up.",
-          "keyDifference": "Careful delivery sounds like a formal request; fluent delivery is a working shout — the task matters more than the polish."
+          "intonationAndChunking": "Can SOMEone call for HELP? ↗ — one thought group with a rise; focus on 'HELP', secondary stress on 'SOME'.",
+          "keyDifference": "Careful speech gives 'for' a full /ɔr/; fluent speech reduces it to /fər/, so 'call for help' sounds like 'call-fer-HELP'."
         },
-        "naturalSpeechIpa": "/kən ˈsʌmwʌn ˈkɔl fər ˈhɛlp/",
         "grammar": {
-          "structure": "Modal interrogative: Can + someone + call for help. Assembled from the caption fragments “Can someone call” + “for help.” The for-phrase names what the call must fetch.",
+          "structure": "Yes-no question used as a request: modal 'Can' + subject 'someone' + verb phrase 'call for help'.",
           "points": [
             {
-              "label": "Someone in a request",
-              "excerpt": "Can someone call",
-              "explanation": "Requests prefer “someone” over “anyone” when the speaker envisions a real volunteer stepping forward — the same politeness that offers “would you like some…?” The two appeals in this episode split the difference: anybody for hands, someone for the phone."
+              "label": "Verb + prepositional complement",
+              "excerpt": "call for help",
+              "explanation": "'Call for' means summon or request; 'help' is the thing summoned. Without 'for', 'call help' is not idiomatic."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph inside a subway car, a passenger raising a phone to call for help while a rescuer tends to a fainted woman, morning light, medium shot, no readable text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph in a subway car: a woman holding a fainted passenger's head points at a nearby commuter, who is already raising a phone to his ear. Medium shot, eye level, cool fluorescent lighting, other passengers watching. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kən ˈsʌmwən ˈkɔl fər ˈhɛlp/"
       }
     },
     {
       "id": "06",
       "text": "Drink some water.",
       "speaker": "施救者",
-      "ipa": "/ˈdrɪŋk sʌm ˈwɔɾər/",
+      "ipa": "/ˈdrɪŋk səm ˈwɔɾɚ/",
       "image": "rednote/betty-ep36/06.webp",
       "sourcePanels": [
         14,
@@ -382,63 +422,69 @@
       "analysis": {
         "translation": "喝点水。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the first treatment in its gentlest imperative form. “Some water” (not “any”) is the offer-quantity: a real, sufficient amount, pressed on someone who needs it.",
+          "status": "shared",
+          "explanation": "Yes — natural; Americans often soften it with 'Here,' or say 'Have some water' or 'Try to drink some water.'",
           "evidence": [
-            "Offers and imperatives of giving take “some”: drink some water, have some soup.",
-            "The imperative is softened by the situation into care, not command."
+            "'some water' is the normal unstressed quantity for an offered drink.",
+            "A bare imperative is fine in an emergency; in calmer care, 'Here, have some water' sounds gentler.",
+            "The wording is not regionally marked."
           ]
         },
         "terms": [
           {
-            "term": "some water (offer)",
-            "chinese": "（喝）点水",
-            "ipa": "/sʌm ˈwɔtər/",
-            "originalMeaning": "An unspecified but real quantity, offered. “Some” is the grammar of generosity: not a sip rationed, not the whole bottle demanded — some, as much as helps.",
+            "term": "drink some water",
+            "chinese": "喝点水",
+            "ipa": "/ˈdrɪŋk səm ˈwɔtər/",
+            "originalMeaning": "To have a little water, an unspecified amount; here offered to the woman to help her recover after fainting.",
             "synonyms": [
-              "a little water",
-              "some of this water"
+              "have some water",
+              "take a sip of water",
+              "hydrate"
             ],
-            "antonyms": [
-              "any water (the scarcity question of the shower episode)"
-            ],
+            "antonyms": [],
             "examples": [
-              "“Here — drink some water, slowly.”",
-              "She drank some water and the color started coming back."
+              "You look pale — sit down and drink some water.",
+              "Drink some water before your run, not just after."
             ],
-            "historicalEvolution": "Some descends from Old English sum, “a certain amount”; its offer-sense — a genuine quantity, politely unspecified — is one of the oldest courtesies in the language."
+            "historicalEvolution": "All three words are native English from Old English; 'some' before a mass noun to mean an unspecified amount is a long-standing pattern."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈdrɪŋk sʌm ˈwɔtər/",
-          "fastIpa": "/ˈdrɪŋk sʌm ˈwɔɾər/",
-          "carefulSpeakerGuide": "DRINK some WAter",
+          "slowIpa": "/ˈdrɪŋk ˈsʌm ˈwɔtər/",
+          "fastIpa": "/ˈdrɪŋk səm ˈwɔɾɚ/",
+          "carefulSpeakerGuide": "DRINK some WA-ter.",
           "fastSpeechFeatures": [
-            "“water” flaps in the fluent urging: /wɔɾər/.",
-            "The bottle is at her lips; the imperative is quiet, close, and unhurried."
+            "'some' weakens to /səm/.",
+            "'water': the /t/ between vowels becomes a flap, giving 'WAH-der'.",
+            "'drink': the /k/ is often unreleased before 'some'."
           ],
-          "intonationAndChunking": "DRINK some WAter ↘ — a gentle falling instruction, medicine administered by tone.",
-          "keyDifference": "Careful delivery might over-formalize it; fluent delivery softens everything but the offer itself."
+          "intonationAndChunking": "Drink some WAter ↘ — one thought group, falling; focus on 'WAter'.",
+          "keyDifference": "Careful speech has a clear /t/ in 'water' and a full 'some'; fluent American speech flaps it to 'wader' and reduces 'some' to 'səm'."
         },
-        "naturalSpeechIpa": "/ˈdrɪŋk sʌm ˈwɔɾər/",
         "grammar": {
-          "structure": "Imperative: verb Drink + object phrase (some water), the bottle physically supplied by a bystander. Assembled from the caption fragments “Drink” + “some water.”",
+          "structure": "Imperative: bare verb 'Drink' + object noun phrase 'some water'; the subject 'you' is understood.",
           "points": [
             {
-              "label": "Some in an offer-imperative",
+              "label": "Imperative",
               "excerpt": "Drink some water",
-              "explanation": "Imperatives of giving pattern with statements, not questions, for indefinites: “some” promises substance. “Drink any water” would sound like a dare about water quality — the opposite of care."
+              "explanation": "The base verb with no subject gives a direct instruction; in an emergency it is natural, not rude."
+            },
+            {
+              "label": "Some with a mass noun",
+              "excerpt": "some water",
+              "explanation": "'Water' is uncountable, so 'some' marks an unspecified amount; 'a water' would mean one bottle or glass."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a rescuer holding a water bottle gently to the lips of a fainted young woman inside a subway car, supportive hand behind her head, morning light, close medium shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph in a subway car: a woman holds an open water bottle to the lips of a pale young woman who sits on the floor leaning against a seat, steadying her with the other hand. Close medium shot, cool fluorescent lighting, soft background blur. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdrɪŋk səm ˈwɔɾɚ/"
       }
     },
     {
       "id": "07",
       "text": "Take it easy.",
       "speaker": "施救者",
-      "ipa": "/ˈteɪk ɪt ˈizi/",
+      "ipa": "/ˈteɪkɪɾ ˈizi/",
       "image": "rednote/betty-ep36/07.webp",
       "sourcePanels": [
         16,
@@ -446,66 +492,70 @@
       ],
       "focus": "Take it easy",
       "analysis": {
-        "translation": "放松点，别紧张。",
+        "translation": "慢慢来，别急。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the all-purpose American calming formula. “Take it easy” tells the recovering woman to relax and not rush; it is as much pacing advice as comfort — sit, breathe, nothing is required of you yet.",
+          "status": "shared",
+          "explanation": "Yes — idiomatic and natural, used across English for telling someone not to rush or strain; here it means 'go slowly, don't get up too fast.'",
           "evidence": [
-            "The phrase serves both as farewell (“take it easy!”) and, as here, as bedside manner.",
-            "Its vagueness is the comfort: no specific instruction to fail at."
+            "'Take it easy' is the standard fixed expression for 'relax, don't exert yourself'.",
+            "'it' is a dummy object with no specific reference.",
+            "Americans also use the phrase as a casual goodbye, but that sense does not apply here."
           ]
         },
         "terms": [
           {
             "term": "take it easy",
-            "chinese": "放轻松；慢慢来",
-            "ipa": "/teɪk ɪt izi/",
-            "originalMeaning": "Relax; do not strain; let recovery set its own pace. Said to someone just back from unconsciousness, it is a prescription disguised as a pleasantry.",
+            "chinese": "别急；慢慢来；放轻松",
+            "ipa": "/ˈteɪk ɪt ˈizi/",
+            "originalMeaning": "To relax and avoid strain, hurry, or strong emotion; here urging the woman not to move or get up too quickly. In casual American speech it is also a goodbye.",
             "synonyms": [
-              "easy does it",
-              "just relax",
-              "no rush"
+              "go easy",
+              "slow down",
+              "take your time",
+              "relax"
             ],
             "antonyms": [
-              "get up quickly",
-              "push through it"
+              "push yourself",
+              "rush",
+              "overdo it"
             ],
             "examples": [
-              "“Take it easy — just breathe, we've got you.”",
-              "The nurse smiled: “Take it easy today, no stairs.”"
+              "The doctor told me to take it easy for a few days after the surgery.",
+              "Take it easy on the stairs — they're still wet."
             ],
-            "historicalEvolution": "Take it easy is an Americanism attested from the late 19th century; the fixed “it” (the situation, life, the moment) makes the advice apply to everything at once."
+            "historicalEvolution": "'Easy' meaning comfortable or unhurried is old; 'take it easy' is recorded from the nineteenth century and became a common American colloquial expression, including the twentieth-century farewell use."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈteɪk ɪt ˈizi/",
-          "fastIpa": "/ˈteɪk ɪt ˈizi/",
-          "carefulSpeakerGuide": "TAKE it EAsy",
+          "slowIpa": "/ˈteɪk ˈɪt ˈizi/",
+          "fastIpa": "/ˈteɪkɪɾ ˈizi/",
+          "carefulSpeakerGuide": "TAKE it EA-sy.",
           "fastSpeechFeatures": [
-            "Delivered at half speed by design — the sentence performs the slowness it prescribes."
+            "'take it': the /k/ links into 'it', giving 'tay-kit'.",
+            "'it easy': the /t/ falls between vowels and flaps, giving 'kih-DEE-zee'."
           ],
-          "intonationAndChunking": "TAKE it EAsy ↘ — a long, low fall; a verbal hand on the shoulder.",
-          "keyDifference": "Careful and fluent coincide: you cannot rush “take it easy” without contradicting it."
+          "intonationAndChunking": "Take it EAsy ↘ — one soft thought group, falling gently; focus on 'EAsy'.",
+          "keyDifference": "Carefully, 'it' ends in a clear /t/; fluently the whole phrase runs together as 'tay-ki-DEE-zee'."
         },
-        "naturalSpeechIpa": "/ˈteɪk ɪt ˈizi/",
         "grammar": {
-          "structure": "Imperative: verb phrase Take it easy, with dummy-ish “it” (the situation) and adjective easy as complement. Assembled from the caption fragments “Take it” + “easy” (the Chinese gloss was likewise split across the two frames).",
+          "structure": "Imperative fixed expression: verb 'Take' + dummy object 'it' + adjective complement 'easy'.",
           "points": [
             {
-              "label": "Fixed it in the idiom",
+              "label": "Fixed expression with dummy it",
               "excerpt": "Take it easy",
-              "explanation": "The “it” has no specific referent — it is the whole moment. Replacing it (“take things easy”) is possible but marked; the idiom's canonical form keeps the empty it, which is why the advice fits every situation."
+              "explanation": "'It' refers to nothing specific; the pattern 'take it + adjective' (also 'take it slow') describes how to handle things in general."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph inside a subway car, a rescuer speaking calmly to a woman who is coming around, palms open in a soothing gesture, morning light, medium close shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph in a subway car: a woman gently holds back the shoulder of a dazed young woman who is trying to get up too quickly from the floor, speaking calmly to her. Close medium shot at kneeling height, soft fluorescent lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈteɪkɪɾ ˈizi/"
       }
     },
     {
       "id": "08",
       "text": "Just breathe.",
       "speaker": "施救者",
-      "ipa": "/ˈdʒʌs ˈbrið/",
+      "ipa": "/dʒəs ˈbrið/",
       "image": "rednote/betty-ep36/08.webp",
       "sourcePanels": [
         18,
@@ -513,65 +563,67 @@
       ],
       "focus": "breathe",
       "analysis": {
-        "translation": "呼吸，慢慢呼吸。",
+        "translation": "深呼吸就好。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the second half of the calming pair. “Just breathe” is the standard American instruction for panic, pain, and recovery alike; the minimizer “just” removes every other obligation.",
+          "status": "shared",
+          "explanation": "Yes — the standard short reassurance to someone panicking or recovering, natural in all varieties.",
           "evidence": [
-            "The verb is “breathe” (/brið/) — the action; learners must not confuse it with the noun “breath” (/brɛθ/).",
-            "Paired with “take it easy,” it forms the complete lay first-aid liturgy."
+            "'Just breathe' is a set calming phrase; 'just' narrows the instruction to this one simple thing.",
+            "'breathe' is the verb; learners sometimes confuse it with the noun 'breath'."
           ]
         },
         "terms": [
           {
-            "term": "breathe",
-            "chinese": "呼吸（动词）",
-            "ipa": "/brið/",
-            "originalMeaning": "To draw air in and out — here, slowly and deliberately. As an instruction it gives the recovering woman one job her body already knows, which is why it calms: the task cannot be failed.",
+            "term": "just breathe",
+            "chinese": "呼吸就好；慢慢呼吸",
+            "ipa": "/ˈdʒʌst ˈbrið/",
+            "originalMeaning": "A calming instruction to focus only on breathing slowly and steadily; here helping the woman settle after fainting.",
             "synonyms": [
-              "breathe in, breathe out",
-              "take a breath (the noun phrase)"
+              "breathe slowly",
+              "take deep breaths",
+              "breathe in and out"
             ],
             "antonyms": [
               "hold your breath",
-              "gasp"
+              "hyperventilate"
             ],
             "examples": [
-              "“Just breathe — in through your nose, out slow.”",
-              "The coach knelt down: “Just breathe, we're not in a hurry.”"
+              "Before you walk on stage, close your eyes and just breathe.",
+              "It's only a panic attack — just breathe with me."
             ],
-            "historicalEvolution": "Breathe is the verb formed from the noun breath (Old English bræþ, “odor, vapor, exhalation”); the spelling split — breath (noun, /ɛ/) vs. breathe (verb, /iː/ + voiced th) — is one of English's classic learner traps, and this episode drills the verb."
+            "historicalEvolution": "The verb 'breathe' developed in Middle English from the noun 'breath'; 'just breathe' as a stock calming phrase became common in modern therapy and everyday talk."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ˈdʒʌst ˈbrið/",
-          "fastIpa": "/ˈdʒʌs ˈbrið/",
-          "carefulSpeakerGuide": "Just BREATHE",
+          "fastIpa": "/dʒəs ˈbrið/",
+          "carefulSpeakerGuide": "just BREATHE.",
           "fastSpeechFeatures": [
-            "“just” clips to /dʒʌs/; BREATHE is lengthened — the word itself takes a slow breath."
+            "'just' loses its /t/ before the consonant /b/, giving 'jus'.",
+            "'breathe' ends in voiced /ð/, with a lengthened vowel; ending in /θ/ would turn it into the noun 'breath'."
           ],
-          "intonationAndChunking": "Just BREATHE ↘ — the fall is paced like an exhale; instruction and demonstration in one.",
-          "keyDifference": "Careful delivery might over-articulate; fluent delivery lets the voiced /ð/ hum — the sound is half the therapy."
+          "intonationAndChunking": "Just BREATHE ↘ — one slow, soft group; focus on 'BREATHE'.",
+          "keyDifference": "Careful speech keeps the /t/ of 'just'; relaxed speech drops it, and the long vowel and voiced /ð/ of 'breathe' carry the calm."
         },
-        "naturalSpeechIpa": "/ˈdʒʌs ˈbrið/",
         "grammar": {
-          "structure": "Imperative: minimizer Just + verb breathe (intransitive). Assembled from the caption fragments “Just” + “breathe.” The simplest complete instruction in the episode.",
+          "structure": "Imperative: focusing adverb 'Just' + bare verb 'breathe'.",
           "points": [
             {
-              "label": "Just + the one essential verb",
+              "label": "Focusing adverb just with an imperative",
               "excerpt": "Just breathe",
-              "explanation": "The minimizer strips the recovery plan to a single physiological task. The pattern generalizes across American calming speech: just breathe, just relax, just listen — one verb, no syllabus."
+              "explanation": "'Just' means 'only this, nothing more', which softens the command and makes it sound reassuring rather than bossy."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph inside a subway car, a woman with her eyes just opening taking a slow breath while a rescuer coaches her, morning light, medium close shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph in a subway car: a young woman sits on the floor with her eyes half closed and a hand on her chest, while a kind woman beside her models slow breathing, one hand resting on her back. Close shot, soft fluorescent lighting, blurred background riders. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dʒəs ˈbrið/"
       }
     },
     {
       "id": "09",
       "text": "Keep calm.",
       "speaker": "施救者",
-      "ipa": "/ˈkip ˈkɑm/",
+      "ipa": "/kip ˈkɑm/",
       "image": "rednote/betty-ep36/09.webp",
       "sourcePanels": [
         20
@@ -580,56 +632,61 @@
       "analysis": {
         "translation": "保持冷静。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the shortest form of the famous formula. “Keep calm” (of “keep calm and carry on” fame) is standard American reassurance, here aimed as much at the gathering crowd as at the patient.",
+          "status": "not_american",
+          "explanation": "No — understandable and grammatical, but when Americans calm a person face to face they say 'Stay calm' or 'Try to stay calm'; 'Keep calm' leans British and evokes the 'Keep Calm and Carry On' slogan.",
           "evidence": [
-            "“Keep calm” instructs the maintenance of a state, not the start of an action.",
-            "Its brevity suits a noisy car: two syllables of order."
+            "'Keep calm' is far more common in British English; American speakers default to 'Stay calm'.",
+            "Said directly to a frightened person, 'Keep calm' sounds like a public notice rather than comfort.",
+            "Natural American alternatives here: 'Stay calm,' 'Try to stay calm,' or 'It's okay, you're okay.'"
           ]
         },
         "terms": [
           {
             "term": "keep calm",
             "chinese": "保持冷静",
-            "ipa": "/kip kɑm/",
-            "originalMeaning": "Remain composed; do not let the emergency set the emotional weather. Directed at a waking patient and a murmuring crowd at once, it is crowd control and comfort in the same breath.",
+            "ipa": "/ˈkip ˈkɑm/",
+            "originalMeaning": "To stay composed and not panic; here meant to reassure the woman. American English usually says 'stay calm' in face-to-face use.",
             "synonyms": [
               "stay calm",
-              "keep it together"
+              "keep your cool",
+              "stay composed",
+              "don't panic"
             ],
             "antonyms": [
               "panic",
-              "freak out"
+              "freak out",
+              "lose it"
             ],
             "examples": [
-              "“Keep calm — she's breathing, she's coming around.”",
-              "The pilot's voice stayed level: keep calm, folks, just some turbulence."
+              "The flight attendant told everyone to stay calm and keep their seatbelts on.",
+              "She managed to keep calm even when the presentation crashed."
             ],
-            "historicalEvolution": "Keep descends from Old English cepan, “to hold, observe”; the phrase was immortalized by the British 1939 poster “Keep Calm and Carry On,” whose 2000s revival made the two-word core a global motto — Americans use the short form straight-faced in real emergencies."
+            "historicalEvolution": "'Keep' with an adjective of state is long established; the phrase was popularized by the British 1939 poster 'Keep Calm and Carry On', rediscovered and widely parodied from the 2000s."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ˈkip ˈkɑm/",
-          "fastIpa": "/ˈkip ˈkɑm/",
-          "carefulSpeakerGuide": "KEEP CALM",
+          "fastIpa": "/kip ˈkɑm/",
+          "carefulSpeakerGuide": "keep CALM.",
           "fastSpeechFeatures": [
-            "Two level beats, deliberately unhurried — the delivery is the instruction's proof."
+            "'keep': the /p/ is unreleased before the /k/ of 'calm'.",
+            "'calm' is /kɑm/ for most Americans, with the 'l' silent; some speakers pronounce a light /l/."
           ],
-          "intonationAndChunking": "KEEP CALM ↘ — a level fall; calm is pronounced calmly or not at all.",
-          "keyDifference": "No reduction is possible or desirable; fluent delivery simply lowers the volume the words prescribe."
+          "intonationAndChunking": "Keep CALM ↘ — one short, steady group; focus on 'CALM'.",
+          "keyDifference": "Careful speech releases the /p/ of 'keep'; fluent speech holds it closed and moves straight to 'calm'."
         },
-        "naturalSpeechIpa": "/ˈkip ˈkɑm/",
         "grammar": {
-          "structure": "Imperative: verb Keep + adjective calm as complement. Keep here is a linking verb of continuation — remain in the state — not “hold onto.”",
+          "structure": "Imperative: linking verb 'Keep' + adjective complement 'calm'.",
           "points": [
             {
-              "label": "Keep + adjective of state",
+              "label": "Linking verb + adjective",
               "excerpt": "Keep calm",
-              "explanation": "“Keep + adjective” maintains a condition over time (keep quiet, keep warm, keep calm). The alternative “be calm” asks for a state to start; “keep calm” asks for one not to break — the right ask mid-emergency."
+              "explanation": "'Keep' works like 'stay' or 'remain', linking the understood subject 'you' to a state; an adjective, not an adverb, follows ('calm', not 'calmly')."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph inside a subway car, the patient opening her eyes while the rescuer keeps a calm, steady presence, passengers settling, morning light, medium shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph in a subway car: a woman kneels face to face with a frightened young woman sitting on the floor, holding both her hands and speaking to her steadily. Close medium shot at eye level, soft fluorescent lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kip ˈkɑm/"
       }
     },
     {
@@ -643,66 +700,65 @@
       ],
       "focus": "You're okay",
       "analysis": {
-        "translation": "你没事的。",
+        "translation": "你没事了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the declarative mirror of the opening question. “Are you okay?” got no answer; “You're okay” now supplies it as reassurance — the rescuer tells the waking woman the verdict she most needs to hear.",
+          "status": "shared",
+          "explanation": "Yes — a very common reassurance formula, especially in American speech, often doubled: 'You're okay, you're okay.'",
           "evidence": [
-            "Statement-form “you're okay” is the standard comfort assertion in American first aid and parenting alike.",
-            "The contraction returns — the narration relaxes as the patient does."
+            "'You're okay' is a soothing statement, not a question, telling the person they are safe.",
+            "The contraction 'You're' is what makes it sound warm; it is the normal spoken form."
           ]
         },
         "terms": [
           {
-            "term": "you're okay (reassurance)",
-            "chinese": "你没事的（安慰断言）",
-            "ipa": "/jʊr oʊˈkeɪ/",
-            "originalMeaning": "Not a diagnosis but a gift: the words hand the patient a conclusion her own body hasn't reached yet. Half information, half suggestion — hearing it helps make it true.",
+            "term": "You're okay",
+            "chinese": "你没事；没事了",
+            "ipa": "/jʊr ˌoʊˈkeɪ/",
+            "originalMeaning": "A reassuring statement that the person is safe and not seriously hurt; here soothing the woman as she recovers.",
             "synonyms": [
-              "you're all right",
-              "you're fine",
-              "you're safe now"
+              "You're all right",
+              "You're fine",
+              "You're safe",
+              "It's okay"
             ],
-            "antonyms": [
-              "you're hurt",
-              "something's wrong"
-            ],
+            "antonyms": [],
             "examples": [
-              "Her eyes fluttered open. “You're okay. You fainted, that's all.”",
-              "He kept repeating it to the kid: “You're okay, you're okay.”"
+              "The toddler fell and started crying, and his dad scooped him up: 'You're okay, buddy.'",
+              "Hey, you're okay — it was just a bad dream."
             ],
-            "historicalEvolution": "The reassurance declarative is the question's other half — the pair (Are you okay? / You're okay.) forms a complete ritual that English speakers learn in childhood, on playgrounds, from the adults who once said it to them."
+            "historicalEvolution": "'OK' is first recorded in 1839 in American newspapers; its use as a reassuring 'you're okay' to someone frightened or hurt is twentieth-century colloquial English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/jʊr oʊˈkeɪ/",
+          "slowIpa": "/ˈjʊr ˌoʊˈkeɪ/",
           "fastIpa": "/jər oʊˈkeɪ/",
-          "carefulSpeakerGuide": "You're oKAY",
+          "carefulSpeakerGuide": "you're o-KAY.",
           "fastSpeechFeatures": [
-            "“you're” weakens to /jər/ in the fluent murmur; OKAY receives her like a landing."
+            "'You're' reduces to /jər/ and links into 'okay'.",
+            "The linking /r/ joins 'you're' to the vowel of 'okay', giving 'yer-oh-KAY'."
           ],
-          "intonationAndChunking": "You're oKAY ↘ — the fall is a hand being held: down, steady, done.",
-          "keyDifference": "Careful delivery might sound like a report; fluent delivery is the thing itself — soft, contracted, certain."
+          "intonationAndChunking": "You're oKAY ↘ — soft fall; focus on 'KAY'. A rise would turn it into a question.",
+          "keyDifference": "Carefully 'you're' has a fuller vowel; fluently it is a quick 'yer', and the falling tune is what marks reassurance."
         },
-        "naturalSpeechIpa": "/jər oʊˈkeɪ/",
         "grammar": {
-          "structure": "Declarative clause: subject You + contracted are + predicate okay. It answers the episode's first question on the patient's behalf, eleven seconds later.",
+          "structure": "Declarative clause: contracted subject + verb 'You're' + predicate adjective 'okay'.",
           "points": [
             {
-              "label": "Declarative as comfort",
-              "excerpt": "You're okay",
-              "explanation": "Grammar offers the same words as question or statement; the rescuer chooses the statement because the patient needs a fact, not a task. The arc from “Are you okay?” to “You're okay” is the episode in miniature."
+              "label": "Contraction of you are",
+              "excerpt": "You're",
+              "explanation": "The contracted form is normal in speech and sounds warm; the full 'You are okay' would sound like insisting against doubt."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph inside a subway car, a young woman awake now and looking up at the rescuer, color returning to her face, morning light, medium close shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph in a subway car: a woman hugs a shaken young woman sitting on the floor against her shoulder and rubs her back, the young woman starting to look relieved. Close shot, soft fluorescent lighting, blurred commuters behind. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jər oʊˈkeɪ/"
       }
     },
     {
       "id": "11",
       "text": "You are awake.",
       "speaker": "施救者",
-      "ipa": "/jər əˈweɪk/",
+      "ipa": "/ju ər əˈweɪk/",
       "image": "rednote/betty-ep36/11.webp",
       "sourcePanels": [
         22
@@ -711,63 +767,72 @@
       "analysis": {
         "translation": "你醒了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a gentle status announcement. “Awake” is the predicative adjective for the state after unconsciousness, and the uncontracted “you are” gives the moment a small ceremonial clarity.",
+          "status": "not_american",
+          "explanation": "No — grammatical, but the uncontracted 'You are awake' sounds stiff or like a contradiction ('you ARE awake'); an American greeting someone who has just come to says 'Oh, you're awake!' or 'Hey, you're back.'",
           "evidence": [
-            "“Awake” is used after the verb (you are awake); before a noun it would need to be the rare “an awake patient.”",
-            "Announcing the state back to the patient orients her: this is where you are now."
+            "In speech, 'you are' contracts to 'you're' unless the speaker is stressing the verb to contradict someone.",
+            "With full 'are', the line sounds like a correction ('No, you are awake'), not relief.",
+            "Natural American versions: 'Oh good, you're awake!' / 'Hey, you're awake.' / 'There you are.'"
           ]
         },
         "terms": [
           {
             "term": "awake",
-            "chinese": "醒着的；醒来了",
+            "chinese": "醒着的；醒了",
             "ipa": "/əˈweɪk/",
-            "originalMeaning": "In the state of consciousness after sleep or fainting. It is the milestone word of the episode — the whole rescue has been aimed at making this sentence true.",
+            "originalMeaning": "Not asleep or unconscious; conscious and alert. Here it notes that the woman has regained consciousness. It is used after a verb ('be awake'), not before a noun.",
             "synonyms": [
               "conscious",
-              "awake and oriented"
+              "up",
+              "alert"
             ],
             "antonyms": [
-              "out cold",
-              "unconscious"
+              "asleep",
+              "unconscious",
+              "out cold"
             ],
             "examples": [
-              "“You are awake. Good. Can you tell me your name?”",
-              "By the time the train stopped, she was awake and embarrassed."
+              "I was still awake at two in the morning, staring at the ceiling.",
+              "Is the baby awake yet, or should we keep our voices down?"
             ],
-            "historicalEvolution": "Awake descends from Old English awacan, “to rouse from sleep”; English keeps the adjective mostly in predicate position (asleep/awake), a fossil of an old a- prefix meaning “in a state of.”"
+            "historicalEvolution": "From Old English verbs 'awacan' and 'awacian', to wake up; the adjective developed from the past participle 'awaken'."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ju ˈɑr əˈweɪk/",
-          "fastIpa": "/jər əˈweɪk/",
-          "carefulSpeakerGuide": "You are aWAKE",
+          "slowIpa": "/ˈju ˈɑr əˈweɪk/",
+          "fastIpa": "/ju ər əˈweɪk/",
+          "carefulSpeakerGuide": "you ARE a-WAKE.",
           "fastSpeechFeatures": [
-            "“you are” can compress to /jər/ in fluent speech, though this narration often keeps its full forms in the ceremonial beats."
+            "'are' weakens to /ər/ and links into 'awake' through its /r/, giving 'you-er-uh-WAKE'.",
+            "'awake' keeps a clear /k/ at the end, often unreleased."
           ],
-          "intonationAndChunking": "You are aWAKE ↘ — the milestone is announced with a soft, certain fall.",
-          "keyDifference": "Careful delivery reads it like a chart note; fluent delivery warms it — the same words, now with a smile inside them."
+          "intonationAndChunking": "You are aWAKE ↘ — one group, falling; neutral focus is on 'WAKE'. Stressing 'ARE' would signal contradiction.",
+          "keyDifference": "Careful reading gives 'are' a full /ɑr/, which sounds emphatic; fluent speech weakens it or, far more naturally, contracts to 'you're awake'."
         },
-        "naturalSpeechIpa": "/jər əˈweɪk/",
         "grammar": {
-          "structure": "Declarative clause: subject You + are + predicative adjective awake. It marks the state transition the rescue has been working toward.",
+          "structure": "Declarative clause: subject 'You' + linking verb 'are' + predicate adjective 'awake'.",
           "points": [
             {
+              "label": "Uncontracted be",
+              "excerpt": "You are",
+              "explanation": "Keeping 'are' uncontracted in speech adds emphasis to the verb; for simple relief, 'you're' is the expected form."
+            },
+            {
               "label": "Predicative-only adjective",
-              "excerpt": "are awake",
-              "explanation": "Awake belongs to the a- adjective family (asleep, awake, alive) that live after the verb. English says “she is awake” and “the awake patient” only rarely — position is part of the word's grammar."
+              "excerpt": "awake",
+              "explanation": "Like 'asleep' and 'alive', 'awake' normally follows a linking verb; before a noun English uses another word ('a wide-awake child', not 'an awake child')."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph inside a subway car, a young woman fully awake now and looking around, the rescuer smiling with relief, morning light, medium shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph in a subway car: a young woman lying across a woman's lap slowly opens her eyes, and the woman leaning over her breaks into a relieved smile. Close shot from slightly above, soft fluorescent lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ju ər əˈweɪk/"
       }
     },
     {
       "id": "12",
       "text": "Thank god, you came around.",
       "speaker": "施救者",
-      "ipa": "/ˈθæŋk ˈɡɑd jə ˈkeɪm əˈraʊnd/",
+      "ipa": "/θæŋk ˈɡɑd jə ˈkeɪm əˈraʊn/",
       "image": "rednote/betty-ep36/12.webp",
       "sourcePanels": [
         23,
@@ -777,83 +842,92 @@
       "analysis": {
         "translation": "谢天谢地，你醒过来了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the relief formula in full. “Thank god” is the standard American exclamation of gratitude for a good outcome (used by the religious and the secular alike), and “come around” is the precise phrasal verb for regaining consciousness.",
+          "status": "shared",
+          "explanation": "Yes — natural; 'come around' for regaining consciousness is used in American English (British prefers 'come round'), though 'come to' is the more common American choice: 'Thank God, you came to.'",
           "evidence": [
-            "“Come around” (also “come round” in British English) is the medical-lay verb for waking after fainting.",
-            "The caption splits the line as “thank god” + “you came around” — assembled here as one sentence of relief."
+            "'came around' in the sense 'regained consciousness' is standard American; 'came round' is the British form.",
+            "Many Americans would say 'you came to' or 'you're coming to' for this moment.",
+            "'Thank god' is the ordinary relief exclamation; it is usually written 'Thank God' and often has no comma before the clause."
           ]
         },
         "terms": [
           {
-            "term": "thank god",
-            "chinese": "谢天谢地",
-            "ipa": "/θæŋk ɡɑd/",
-            "originalMeaning": "An exclamation of relief and gratitude when a feared outcome fails to arrive. In American speech it is fully conventional — a formula of relief first and a theological statement second, if at all.",
-            "synonyms": [
-              "thank goodness (the softened variant)",
-              "thank heavens"
-            ],
-            "antonyms": [
-              "oh no",
-              "too late"
-            ],
-            "examples": [
-              "“Thank god, you came around — you scared the whole car.”",
-              "The brakes held on the ice. Thank god."
-            ],
-            "historicalEvolution": "The formula descends from genuine prayer (“I thank God”) compressed by centuries of use into an interjection; “thank goodness” arose as its polite understudy in the 19th century."
-          },
-          {
             "term": "come around",
-            "chinese": "苏醒过来；恢复意识",
-            "ipa": "/kʌm əˈraʊnd/",
-            "originalMeaning": "To regain consciousness after fainting or anesthesia — consciousness figured as a traveler that left and has now come back around. It is the exact counterpart of “pass out” from the episode's first line.",
+            "chinese": "苏醒过来；恢复知觉",
+            "ipa": "/ˌkʌm əˈraʊnd/",
+            "originalMeaning": "To regain consciousness after fainting or anesthesia; here the woman waking up. The same phrasal verb also means to change one's mind and finally agree.",
             "synonyms": [
               "come to",
+              "regain consciousness",
               "wake up",
-              "regain consciousness (formal)"
+              "revive"
             ],
             "antonyms": [
               "pass out",
-              "go under"
+              "black out",
+              "faint"
             ],
             "examples": [
-              "She came around with the whole car watching.",
-              "It took a minute, but he came around and asked for water."
+              "The nurse said he would come around about an hour after the anesthesia wore off.",
+              "She fainted in the heat but came around once we got her into the shade."
             ],
-            "historicalEvolution": "Come around in the consciousness sense is attested from the 19th century; the spatial metaphor — the mind returning by a roundabout path — pairs with “come to,” its shorter twin."
+            "historicalEvolution": "'Come round' meaning to recover consciousness is recorded from the nineteenth century; 'come around' is the usual American spelling of the same idiom, and the 'change one's mind' sense developed alongside it."
+          },
+          {
+            "term": "thank God",
+            "chinese": "谢天谢地",
+            "ipa": "/ˈθæŋk ˈɡɑd/",
+            "originalMeaning": "An exclamation of strong relief that something bad did not happen or has ended; here relief that the woman has woken up. It is used by religious and non-religious speakers alike.",
+            "synonyms": [
+              "thank goodness",
+              "thank heavens",
+              "what a relief"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Thank God you called — I was about to file a missing person report.",
+              "The flight was delayed but not canceled, thank God."
+            ],
+            "historicalEvolution": "Originally a literal expression of gratitude to God; it has been used as a general exclamation of relief for centuries, with 'thank goodness' as a milder substitute."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈθæŋk ˈɡɑd ju ˈkeɪm əˈraʊnd/",
-          "fastIpa": "/ˈθæŋk ˈɡɑd jə ˈkeɪm əˈraʊnd/",
-          "carefulSpeakerGuide": "THANK GOD / you CAME aROUND",
+          "slowIpa": "/ˈθæŋk ˈɡɑd | ˈju ˈkeɪm əˈraʊnd/",
+          "fastIpa": "/θæŋk ˈɡɑd jə ˈkeɪm əˈraʊn/",
+          "carefulSpeakerGuide": "thank GOD, / you came a-ROUND.",
           "fastSpeechFeatures": [
-            "“you” weakens to /jə/ in the fluent relief; CAME AROUND takes the melodic peak."
+            "'thank': the /k/ is unreleased before the /ɡ/ of 'God'.",
+            "'you' reduces to /jə/ after the pause.",
+            "'came around': the /m/ links into the weak first syllable of 'around', giving 'kay-muh-ROUND'.",
+            "'around' often loses its final /d/ at the end of the phrase."
           ],
-          "intonationAndChunking": "THANK GOD ↗ / you CAME aROUND ↘ — gratitude rises, then the good news lands.",
-          "keyDifference": "Careful delivery separates the exclamation from the report; fluent delivery runs them together — relief does not pause for punctuation."
+          "intonationAndChunking": "Thank GOD ↘ / you came aROUND ↘ — two falling groups; focus on 'GOD' (relief) and 'ROUND' (the news).",
+          "keyDifference": "Careful speech pauses after 'God' and pronounces every consonant; fluent speech glides on with 'yə kay-muh-ROUN'."
         },
-        "naturalSpeechIpa": "/ˈθæŋk ˈɡɑd jə ˈkeɪm əˈraʊnd/",
         "grammar": {
-          "structure": "Complex sentence: exclamatory formula (Thank god) + past clause (you came around). Assembled from the caption fragments “thank god” + “you came around.”",
+          "structure": "Exclamation 'Thank god' + clause: subject 'you' + intransitive phrasal verb in the simple past 'came around'.",
           "points": [
             {
-              "label": "Come around as the paired recovery verb",
-              "excerpt": "you came around",
-              "explanation": "The episode's verb arc is pass out → come around: out and around, the two directions of consciousness in English idiom. The past tense certifies the recovery as accomplished fact."
+              "label": "Exclamation with an implied object clause",
+              "excerpt": "Thank god, you came around",
+              "explanation": "The clause states what the speaker is thankful for; it works like 'Thank God (that) you came around', and many writers drop the comma."
+            },
+            {
+              "label": "Intransitive phrasal verb in the simple past",
+              "excerpt": "came around",
+              "explanation": "The simple past reports the moment of waking; 'you've come around' would be equally natural and focus on the present result."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph inside a subway car, passengers smiling with relief as the young woman sits up after fainting, the rescuer exhaling, morning light, medium shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph in a subway car: a groggy young woman sitting on the floor blinks and looks around, while a woman beside her exhales and presses a hand to her own chest in relief. Close medium shot, soft fluorescent lighting, onlookers in soft focus. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/θæŋk ˈɡɑd jə ˈkeɪm əˈraʊn/"
       }
     },
     {
       "id": "13",
       "text": "Can you sit up?",
       "speaker": "施救者",
-      "ipa": "/kən jə ˈsɪt ˈʌp/",
+      "ipa": "/kən jə ˈsɪɾ ˈʌp/",
       "image": "rednote/betty-ep36/13.webp",
       "sourcePanels": [
         25
@@ -862,63 +936,70 @@
       "analysis": {
         "translation": "你能坐起来吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the standard post-faint check. “Can you sit up?” tests strength and circulation at once; it is the question every American first-aider, nurse, and parent asks before letting the patient stand.",
+          "status": "shared",
+          "explanation": "Yes — the natural, standard question to someone lying down after a fall or faint, used across English.",
           "evidence": [
-            "“Sit up” is the phrasal verb for rising from lying to sitting — distinct from “stand up,” the next and riskier step.",
-            "The modal “can” asks about ability, not permission — the polite form of a medical test."
+            "'sit up' is the precise phrasal verb for moving from lying to sitting.",
+            "'Can you' asks about ability, which is exactly the concern after fainting."
           ]
         },
         "terms": [
           {
             "term": "sit up",
             "chinese": "坐起来",
-            "ipa": "/sɪt ʌp/",
-            "originalMeaning": "To move from lying down to a sitting position. After a faint, it is the graded first test: sitting before standing, because standing too fast is how people faint twice.",
+            "ipa": "/ˌsɪt ˈʌp/",
+            "originalMeaning": "To move from lying down to a sitting position, or to sit with a straight back; here asking whether the woman can raise herself from the floor.",
             "synonyms": [
-              "sit up slowly",
-              "prop yourself up"
+              "get up",
+              "raise yourself",
+              "sit upright"
             ],
             "antonyms": [
-              "lie back down",
-              "stand up (too soon)"
+              "lie down",
+              "lie back"
             ],
             "examples": [
-              "“Can you sit up? Slowly — hold my arm.”",
-              "She sat up, waited out the dizziness, and nodded."
+              "He was too weak to sit up in bed for the first day after surgery.",
+              "Sit up straight — you'll hurt your back slouching like that."
             ],
-            "historicalEvolution": "Sit up pairs the posture verb with the directional particle of rising; the combination has marked the lying-to-sitting transition in English for centuries."
+            "historicalEvolution": "A native English phrasal verb combining 'sit' and the directional particle 'up'; it has been in use since Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/kæn ju ˈsɪt ˈʌp/",
-          "fastIpa": "/kən jə ˈsɪt ˈʌp/",
-          "carefulSpeakerGuide": "Can you SIT UP",
+          "slowIpa": "/ˈkæn ˈju ˈsɪt ˈʌp/",
+          "fastIpa": "/kən jə ˈsɪɾ ˈʌp/",
+          "carefulSpeakerGuide": "can you SIT UP?",
           "fastSpeechFeatures": [
-            "“can you” compresses to /kən jə/ in the fluent check; SIT UP keeps its two beats."
+            "'Can you' reduces to /kən jə/.",
+            "'sit up': the /t/ falls between vowels across the word boundary and flaps, giving 'si-DUP'."
           ],
-          "intonationAndChunking": "Can you SIT UP ↗ — the question rises like the patient is invited to.",
-          "keyDifference": "Careful delivery asks it like a form; fluent delivery asks it like a person — the compression is kindness at working speed."
+          "intonationAndChunking": "Can you sit UP? ↗ — one group with a rise; focus on 'UP', the particle that carries the meaning.",
+          "keyDifference": "Careful speech keeps a clear /t/ in 'sit'; fluent American speech flaps it, so 'sit up' sounds like 'si-dup'."
         },
-        "naturalSpeechIpa": "/kən jə ˈsɪt ˈʌp/",
         "grammar": {
-          "structure": "Modal interrogative: Can + you + sit up. The caption shows this as a single white-text frame amid the fragment-style captions — the episode's questions grow whole as the patient recovers.",
+          "structure": "Yes-no question: modal 'Can' + subject 'you' + intransitive phrasal verb 'sit up'.",
           "points": [
             {
-              "label": "Can of tested ability",
+              "label": "Modal can for ability",
               "excerpt": "Can you sit up",
-              "explanation": "This “can” requests a demonstration, not an opinion. The patient's body answers the question — grammar as a medical instrument."
+              "explanation": "'Can' here genuinely asks about physical ability, not permission or a favor."
+            },
+            {
+              "label": "Phrasal verb with a stressed particle",
+              "excerpt": "sit up",
+              "explanation": "The particle 'up' adds the direction of movement and takes the main stress; 'Can you sit?' would only ask about sitting, not getting up from lying."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph inside a subway car, a young woman beginning to sit up with the rescuer's support after fainting, morning light, medium shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph in a subway car: a woman slides an arm behind the back of a young woman lying on the floor, helping her slowly lift her upper body. Medium shot at floor level, soft fluorescent lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kən jə ˈsɪɾ ˈʌp/"
       }
     },
     {
       "id": "14",
       "text": "Do you need a doctor?",
       "speaker": "施救者",
-      "ipa": "/də jə ˈniɾ ə ˈdɑktər/",
+      "ipa": "/dʒə ˈnidə ˈdɑktɚ/",
       "image": "rednote/betty-ep36/14.webp",
       "sourcePanels": [
         26
@@ -927,55 +1008,56 @@
       "analysis": {
         "translation": "你需要看医生吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the follow-up question that hands the decision to the patient. Now that she can answer, the rescuer asks rather than declares: the same “doctor” the car was summoned for becomes her choice.",
+          "status": "shared",
+          "explanation": "Yes — natural and common; in an American emergency the follow-up is often 'Do you want me to call an ambulance?'",
           "evidence": [
-            "“Do you need…?” is the standard American offer-question — it asks and offers in one move.",
-            "The progression from “we need a doctor” to “do you need a doctor” tracks her recovery in grammar."
+            "'Do you need a doctor?' is the standard way to ask whether someone requires medical attention.",
+            "The do-support question is the neutral form; 'You need a doctor?' is the casual spoken variant."
           ]
         },
         "terms": [
           {
-            "term": "do you need …?",
-            "chinese": "你需要……吗？（询问兼提供）",
-            "ipa": "/du ju nid/",
-            "originalMeaning": "The offer-question frame: it checks a requirement while standing ready to fill it. Asked of a recovering patient, it returns authority to the person it belongs to.",
+            "term": "Do you need a doctor?",
+            "chinese": "你需要看医生吗？",
+            "ipa": "/du ju ˈnid ə ˈdɑktər/",
+            "originalMeaning": "A question asking whether someone requires medical attention; here checking whether the recovered woman still needs professional help.",
             "synonyms": [
-              "do you want me to call a doctor",
-              "should we get a doctor"
+              "Should I call an ambulance?",
+              "Do you need medical help?",
+              "Should we get you checked out?"
             ],
-            "antonyms": [
-              "you need a doctor (the verdict form)"
-            ],
+            "antonyms": [],
             "examples": [
-              "“Do you need a doctor, or just some air?”",
-              "He waved it off: no, he did not need a doctor, just a seat."
+              "That cut looks deep. Do you need a doctor?",
+              "You've had that cough for weeks — do you need a doctor, or is it getting better?"
             ],
-            "historicalEvolution": "The do-support question is a 16th–17th century English development; the need-frame inside it has become the default shape of American offers, from doctors to refills."
+            "historicalEvolution": "Ordinary English words; 'doctor' comes from Latin for teacher and has meant a medical practitioner in English since about the fourteenth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/du ju ˈnid ə ˈdɑktər/",
-          "fastIpa": "/də jə ˈniɾ ə ˈdɑktər/",
-          "carefulSpeakerGuide": "Do you NEED a DOCtor",
+          "slowIpa": "/ˈdu ˈju ˈnid ə ˈdɑktər/",
+          "fastIpa": "/dʒə ˈnidə ˈdɑktɚ/",
+          "carefulSpeakerGuide": "do you NEED a DOC-tor?",
           "fastSpeechFeatures": [
-            "“do you” compresses to /də jə/ and “need” flaps into the article in the fluent question: /niɾ ə/."
+            "'Do you' collapses to /dʒə/ ('juh') in fast speech.",
+            "'need a' links into 'nee-də'.",
+            "'doctor': the /k/ is unreleased before /t/, ending in /tɚ/."
           ],
-          "intonationAndChunking": "Do you NEED a DOCtor ↗ — the offer rises, leaving the decision visibly with her.",
-          "keyDifference": "Careful delivery asks it like intake paperwork; fluent delivery asks it like a neighbor — the compressions are the bedside manner."
+          "intonationAndChunking": "Do you need a DOCtor? ↗ — one group, rising; focus on 'DOCtor'.",
+          "keyDifference": "Careful speech says 'do you' as two words; fluent American speech compresses them to 'juh', so the line sounds like 'juh-NEED-uh-DOC-ter?'"
         },
-        "naturalSpeechIpa": "/də jə ˈniɾ ə ˈdɑktər/",
         "grammar": {
-          "structure": "Yes/no interrogative with do-support: Do + you + need + a doctor. It converts the episode's earlier declaration (“We need a doctor”) into the patient's own decision.",
+          "structure": "Yes-no question: auxiliary 'Do' + subject 'you' + verb 'need' + object 'a doctor'.",
           "points": [
             {
-              "label": "From declaration to question",
-              "excerpt": "Do you need a doctor",
-              "explanation": "Same words, new grammar: the statement conscripted the car; the question consults the patient. The shift from “we need” to “do you need” is the rescue's transfer of authority, done in pronouns."
+              "label": "Do-support in a yes-no question",
+              "excerpt": "Do you need",
+              "explanation": "'Need' is a lexical verb here, so the question uses 'do'; 'Need you a doctor?' is impossible in modern English."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph inside a subway car, the rescuer asking the recovered young woman a question and listening for her answer, morning light, medium close shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph in a subway car: a young woman now seated on a bench, still pale, listens as a woman crouched in front of her asks with concern, phone in hand ready to call. Medium shot at eye level, soft fluorescent lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dʒə ˈnidə ˈdɑktɚ/"
       }
     },
     {
@@ -989,66 +1071,65 @@
       ],
       "focus": "Okay",
       "analysis": {
-        "translation": "好的。",
+        "translation": "好。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the patient's first word back. This “okay” is not the rescuer's checkpoint but the recovering woman's nod made audible: she has heard the doctor question and answers it — okay, I'm all right, no doctor needed.",
+          "status": "shared",
+          "explanation": "Yes — a natural one-word acknowledgement used everywhere; here a weak, compliant reply from the woman who fainted.",
           "evidence": [
-            "As an answer, bare “okay” accepts the situation and declines escalation in one syllable-pair.",
-            "The platform transcript pairs this beat with “okay good” — her okay, his good — the two-word treaty that ends the emergency."
+            "'Okay' as a reply means 'yes, all right' or 'I understand'.",
+            "The word is American in origin but now universal, so the line is shared."
           ]
         },
         "terms": [
           {
-            "term": "okay (assent)",
-            "chinese": "好的（虚弱的应答）",
-            "ipa": "/oʊˈkeɪ/",
-            "originalMeaning": "The smallest complete answer a recovering person can give: I hear you, I agree, I am here. Its weakness is its meaning — the word is quiet because she is.",
+            "term": "okay",
+            "chinese": "好；行",
+            "ipa": "/ˌoʊˈkeɪ/",
+            "originalMeaning": "An all-purpose word of agreement or acknowledgement; here the woman's quiet yes to the helper's suggestion.",
             "synonyms": [
-              "okay",
-              "mm-hm (the even smaller version)",
-              "I'm okay (the full form she is not yet up to)"
+              "all right",
+              "sure",
+              "fine"
             ],
             "antonyms": [
-              "no (a refusal)",
-              "silence (the worrying answer)"
+              "no"
             ],
             "examples": [
-              "“Do you need a doctor?” A small nod: “Okay.”",
-              "She managed an “okay” and reached for the water."
+              "'Can you pick me up at six?' 'Okay, see you then.'",
+              "Okay, let's start the meeting."
             ],
-            "historicalEvolution": "Okay — the Boston-born “oll korrect” of 1839 — completes its journey here: from newspaper joke to the word a stranger on a train uses to rejoin the world."
+            "historicalEvolution": "First recorded in 1839 in Boston newspapers as 'O.K.', an abbreviation of the jokey misspelling 'oll korrect'; it was boosted by the 1840 'Old Kinderhook' campaign and spread worldwide."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊˈkeɪ/",
+          "slowIpa": "/ˌoʊˈkeɪ/",
           "fastIpa": "/oʊˈkeɪ/",
-          "carefulSpeakerGuide": "oKAY",
+          "carefulSpeakerGuide": "o-KAY.",
           "fastSpeechFeatures": [
-            "Soft and small — the volume is the vital sign."
+            "Said weakly, the first syllable can shrink to a short /o/ or a schwa, giving 'uh-KAY'."
           ],
-          "intonationAndChunking": "oKAY ↘ — a tiny falling nod in word form.",
-          "keyDifference": "Careful and fluent are the same whisper; recovery speaks at one speed."
+          "intonationAndChunking": "oKAY ↘ — one group, low and falling; focus on 'KAY'. A low, quiet fall signals tired agreement.",
+          "keyDifference": "Carefully both syllables are full; spoken weakly the first syllable almost disappears and only 'KAY' is clear."
         },
-        "naturalSpeechIpa": "/oʊˈkeɪ/",
         "grammar": {
-          "structure": "One-word utterance: the discourse marker okay functioning as a complete answer. It is the episode's only line from the patient, closing the question sequence opened by “Are you okay?”",
+          "structure": "One-word response: interjection 'Okay' standing for a full answer such as 'Okay, I will.'",
           "points": [
             {
-              "label": "Okay as a complete answer",
+              "label": "One-word response",
               "excerpt": "Okay",
-              "explanation": "The word answers the yes/no question, declines the doctor, and certifies consciousness simultaneously — three speech acts in two syllables, which is why it is the right first word back."
+              "explanation": "A response word replaces a whole clause of agreement, which is normal in spoken English."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph inside a subway car, a young woman nodding weakly in answer, the rescuer listening closely, morning light, medium close shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph in a subway car: a pale young woman sitting on the floor gives a small, tired nod to the woman kneeling beside her, who holds her hand. Close shot, soft fluorescent lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊˈkeɪ/"
       }
     },
     {
       "id": "16",
       "text": "Let us get you a seat.",
       "speaker": "施救者",
-      "ipa": "/ˈlɛɾ əs ˈɡɛt jə ə ˈsit/",
+      "ipa": "/lɛɾ əs ˈɡɛtʃə ə ˈsit/",
       "image": "rednote/betty-ep36/16.webp",
       "sourcePanels": [
         28
@@ -1057,64 +1138,87 @@
       "analysis": {
         "translation": "我们扶你找个座位坐下。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the natural American arrangement offer, in the narration's full form (“let us,” where conversation would usually say “let's”). “Get you a seat” means find and secure one for her — the rescuer organizing the car's kindness.",
+          "status": "not_american",
+          "explanation": "No — the intended meaning is a friendly suggestion, which in American speech is 'Let's get you a seat'; uncontracted 'Let us' sounds formal or reads as 'allow us to'.",
           "evidence": [
-            "“Get someone something” is the standard American service frame: get you a seat, get you some water.",
-            "The uncontracted “let us” lends the offer a gentle formality, like the rest of this narrator's diction."
+            "'Let's' (not 'Let us') is the normal spoken form for a suggestion.",
+            "'Let us get you a seat' can be heard as asking permission ('Allow us to get you a seat'), which is stiff here.",
+            "'Let's get you + noun or place' ('Let's get you home', 'Let's get you some water') is a common, caring American pattern.",
+            "Natural American version: 'Let's get you a seat' or 'Let's get you sitting down.'"
           ]
         },
         "terms": [
           {
-            "term": "get you a seat",
-            "chinese": "给你找个座位",
-            "ipa": "/ɡɛt ju ə sit/",
-            "originalMeaning": "To obtain a seat for someone — by finding, asking, or clearing space. On a rush-hour train, a seat is a resource that must be negotiated out of the crowd, and the rescuer volunteers as negotiator.",
+            "term": "let's get you a seat",
+            "chinese": "我们给你找个座位",
+            "ipa": "/ˈlɛts ˈɡɛt ju ə ˈsit/",
+            "originalMeaning": "A caring suggestion to help someone into a seat; here the helper proposing to find the woman somewhere to sit. 'Let's get you ...' is a gentle pattern for taking care of someone.",
             "synonyms": [
-              "find you a seat",
-              "get you seated"
+              "let's find you a seat",
+              "let's sit you down",
+              "let's get you sitting down"
             ],
-            "antonyms": [
-              "leave you standing",
-              "let you fend for yourself"
-            ],
+            "antonyms": [],
             "examples": [
-              "“Let us get you a seat — you shouldn't stand yet.”",
-              "The usher smiled: “Let's get you a seat near the front.”"
+              "You're soaked — let's get you some dry clothes.",
+              "It's late. Let's get you home."
             ],
-            "historicalEvolution": "Get in the “obtain for” sense is a Norse loan (Old Norse geta) that became English's hardest-working verb of procurement; the double-object frame “get you a seat” is its classic American deployment."
+            "historicalEvolution": "'Let us' as a first-person plural suggestion is old; its contraction 'let's' is attested from the sixteenth century and is now the standard spoken form."
+          },
+          {
+            "term": "get someone something",
+            "chinese": "给某人弄来某物",
+            "ipa": "/ˈɡɛt ˈsʌmˌwʌn ˈsʌmθɪŋ/",
+            "originalMeaning": "To obtain or fetch something for a person; here finding a seat for the woman. The person comes first, then the thing.",
+            "synonyms": [
+              "find someone something",
+              "fetch someone something",
+              "bring someone something"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can I get you anything to drink?",
+              "I'll get you a copy of the report after lunch."
+            ],
+            "historicalEvolution": "'Get' with two objects, meaning obtain for someone, is a long-standing English pattern, from Old Norse 'geta' via Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈlɛt ʌs ˈɡɛt ju ə ˈsit/",
-          "fastIpa": "/ˈlɛɾ əs ˈɡɛt jə ə ˈsit/",
-          "carefulSpeakerGuide": "LET us GET you a SEAT",
+          "slowIpa": "/ˈlɛt ˈʌs ˈɡɛt ju ə ˈsit/",
+          "fastIpa": "/lɛɾ əs ˈɡɛtʃə ə ˈsit/",
+          "carefulSpeakerGuide": "let US get you a SEAT.",
           "fastSpeechFeatures": [
-            "“let us” flaps and reduces in the fluent offer: /lɛɾ əs/; “you” weakens to /jə/.",
-            "SEAT takes the final stress — the destination of the whole rescue's logistics."
+            "'Let us': the /t/ falls before a vowel and flaps, and 'us' weakens to /əs/, giving 'leh-dus'.",
+            "'get you': /t/ + /j/ merge into /tʃ/, giving 'getcha'.",
+            "'seat' ends in a held, unreleased /t/."
           ],
-          "intonationAndChunking": "LET us GET you a SEAT ↘ — the plan is announced and executed in one falling line.",
-          "keyDifference": "Careful delivery gives “let us” its full ceremonial form; fluent delivery compresses the helpers so the seat arrives sooner."
+          "intonationAndChunking": "Let us get you a SEAT ↘ — one falling group; focus on 'SEAT'.",
+          "keyDifference": "Careful speech separates 'let' and 'us'; fluent speech flaps them into 'leddus' and turns 'get you' into 'getcha' — and a natural speaker would simply say 'let's'."
         },
-        "naturalSpeechIpa": "/ˈlɛɾ əs ˈɡɛt jə ə ˈsit/",
         "grammar": {
-          "structure": "Hortative clause: Let + us + get + indirect object (you) + direct object (a seat). The rescuer includes himself in the agent — the “us” is the team the emergency has formed.",
+          "structure": "First-person plural imperative 'Let us' + bare infinitive 'get' + indirect object 'you' + direct object 'a seat'.",
           "points": [
             {
-              "label": "Double-object get",
+              "label": "Let us vs. let's",
+              "excerpt": "Let us",
+              "explanation": "For a suggestion including the listener, speech uses 'let's'; full 'let us' is formal or means 'allow us', which shifts the meaning toward asking permission."
+            },
+            {
+              "label": "Double-object construction",
               "excerpt": "get you a seat",
-              "explanation": "“Get + person + thing” assigns a beneficiary and a prize in four words. The alternative “get a seat for you” is grammatical but slower — the double-object form is the voice of someone already moving."
+              "explanation": "'Get' takes the person ('you') and then the thing ('a seat'); the alternative 'get a seat for you' is possible but heavier."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph inside a subway car, a rescuer guiding a recovering young woman toward an offered seat as a passenger stands to give it up, morning light, medium shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph in a subway car: a woman supports a shaky young woman by the elbow as a seated commuter stands up and offers his seat. Medium shot from the aisle, soft fluorescent lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/lɛɾ əs ˈɡɛtʃə ə ˈsit/"
       }
     },
     {
       "id": "17",
       "text": "Give me your hand.",
       "speaker": "施救者",
-      "ipa": "/ˈɡɪv mi jər ˈhænd/",
+      "ipa": "/ˈɡɪmi jər ˈhænd/",
       "image": "rednote/betty-ep36/17.webp",
       "sourcePanels": [
         29,
@@ -1124,63 +1228,65 @@
       "analysis": {
         "translation": "把手给我。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the standard physical-assistance formula. “Give me your hand” is what Americans say when helping someone up, across, or steady — it asks for the hand as a handle, with total matter-of-factness.",
+          "status": "shared",
+          "explanation": "Yes — natural when offering to help someone up, often softened with 'Here,': 'Here, give me your hand.'",
           "evidence": [
-            "The imperative is direct but never rude in context — hands are how help is physically delivered.",
-            "It pairs with “let us get you a seat”: the hand is the tool, the seat is the goal."
+            "'Give me your hand' is the standard offer of a hand to pull or steady someone.",
+            "'Give me' is often pronounced 'gimme' in casual American speech."
           ]
         },
         "terms": [
           {
             "term": "give me your hand",
-            "chinese": "把手给我（搀扶用语）",
-            "ipa": "/ɡɪv mi jʊr hænd/",
-            "originalMeaning": "A request for physical support contact: your hand, in mine, becomes the railing. Said while helping a fainting-recovered woman move to a seat, it is the episode's most tactile sentence.",
+            "chinese": "把手给我",
+            "ipa": "/ˈɡɪv mi jʊr ˈhænd/",
+            "originalMeaning": "An offer to take someone's hand to help them up or steady them; here helping the woman stand and move to a seat.",
             "synonyms": [
-              "take my hand (the inverse offer)",
-              "hold my hand"
+              "take my hand",
+              "grab my hand",
+              "here, let me help you up"
             ],
             "antonyms": [
-              "let go",
-              "hands off"
+              "let go"
             ],
             "examples": [
-              "“Give me your hand — steady, I've got you.”",
-              "The conductor reached down: “Give me your hand, ma'am.”"
+              "The rocks are slippery here — give me your hand.",
+              "Give me your hand and I'll pull you up onto the dock."
             ],
-            "historicalEvolution": "Give descends from Old English giefan; the assistance formula is ancient — the same words serve children at curbs, dancers, climbers, and strangers on trains, unchanged for centuries."
+            "historicalEvolution": "A transparent native phrase; the related idiom 'give someone a hand' (help them) grew out of the same literal gesture."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈɡɪv mi jʊr ˈhænd/",
-          "fastIpa": "/ˈɡɪv mi jər ˈhænd/",
-          "carefulSpeakerGuide": "GIVE me your HAND",
+          "slowIpa": "/ˈɡɪv ˈmi ˈjʊr ˈhænd/",
+          "fastIpa": "/ˈɡɪmi jər ˈhænd/",
+          "carefulSpeakerGuide": "GIVE me your HAND.",
           "fastSpeechFeatures": [
-            "“your” weakens to /jər/ in the fluent request; HAND, the point of contact, takes the stress."
+            "'give me' becomes 'gimme': the /v/ drops before /m/.",
+            "'your' weakens to /jər/.",
+            "'hand' may lose part of its final /d/ before a pause."
           ],
-          "intonationAndChunking": "GIVE me your HAND ↘ — a calm, firm instruction; the fall says the grip is ready.",
-          "keyDifference": "Careful delivery might sound like a command to a child; fluent delivery softens the pronouns and lets the hand do the talking."
+          "intonationAndChunking": "Give me your HAND ↘ — one falling group; focus on 'HAND'.",
+          "keyDifference": "Careful speech says 'give me' with a /v/; fluent speech says 'gimme yer HAND'."
         },
-        "naturalSpeechIpa": "/ˈɡɪv mi jər ˈhænd/",
         "grammar": {
-          "structure": "Imperative: verb Give + indirect object (me) + direct object (your hand). Assembled from the caption fragments “Give me” + “your hand.” The double-object frame makes the exchange a transfer of support.",
+          "structure": "Imperative: verb 'Give' + indirect object 'me' + direct object 'your hand'.",
           "points": [
             {
-              "label": "Double-object imperative",
+              "label": "Imperative with double object",
               "excerpt": "Give me your hand",
-              "explanation": "“Give me X” is the canonical request frame; here X is part of the addressee's own body, lent as equipment. The possessive “your” keeps the hand hers even as it is borrowed — the grammar of respectful help."
+              "explanation": "'Give' takes the recipient ('me') before the thing ('your hand'); in an offer of help the imperative is friendly, not bossy."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph inside a subway car, a rescuer's open hand extended toward a recovering young woman who reaches back, about to be helped to a seat, morning light, close shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph in a subway car: a woman standing in the aisle reaches her open hand down to a young woman sitting on the floor, who reaches up to take it. Medium shot, slightly low angle, soft fluorescent lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡɪmi jər ˈhænd/"
       }
     },
     {
       "id": "18",
       "text": "Are you feeling better now?",
       "speaker": "施救者",
-      "ipa": "/ɑr jə ˈfilɪŋ ˈbɛɾər ˈnaʊ/",
+      "ipa": "/ər jə ˈfilɪn ˈbɛɾɚ naʊ/",
       "image": "rednote/betty-ep36/18.webp",
       "sourcePanels": [
         31,
@@ -1188,60 +1294,66 @@
       ],
       "focus": "feeling better now",
       "analysis": {
-        "translation": "你现在感觉好些了吗？",
+        "translation": "你现在感觉好点了吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the closing check-in in standard American form. “Are you feeling better now?” is the question that certifies a recovery — asked when the color is back, the seat is secured, and the emergency is becoming a story.",
+          "status": "shared",
+          "explanation": "Yes — the natural follow-up question after someone recovers, used across English; casually shortened to 'Feeling better?'",
           "evidence": [
-            "“Feeling better” is the everyday American recovery metric — not “cured,” just better, honestly graded.",
-            "The “now” anchors the comparison: better than the floor, better than five minutes ago."
+            "'feeling better' in the progressive asks about a temporary, changing physical state.",
+            "'now' contrasts the present with the moment she fainted."
           ]
         },
         "terms": [
           {
-            "term": "feeling better",
-            "chinese": "感觉好些了",
-            "ipa": "/ˈfilɪŋ ˈbɛtər/",
-            "originalMeaning": "Recovering by degrees. The comparative “better” asks for a trend, not a verdict — the right question for someone whose recovery is a slope, and the gentlest possible demand: just compare, don't certify.",
+            "term": "feel better",
+            "chinese": "感觉好些；好点了",
+            "ipa": "/ˈfil ˈbɛtər/",
+            "originalMeaning": "To be in better physical or emotional condition than before; here asking whether the woman has recovered from fainting.",
             "synonyms": [
-              "feeling better now",
-              "doing better",
-              "coming around (the process)"
+              "be doing better",
+              "recover",
+              "perk up"
             ],
             "antonyms": [
-              "feeling worse",
-              "still dizzy"
+              "feel worse",
+              "get worse"
             ],
             "examples": [
-              "She sipped the water and nodded: yes, she was feeling better now.",
-              "“Are you feeling better now?” — the question every sickroom runs on."
+              "I took a nap and feel a lot better now.",
+              "Feel better soon — let me know if you need anything."
             ],
-            "historicalEvolution": "Better is the ancient comparative of good (Old English betera); “feeling better” as the standard recovery report pairs it with the body-as-instrument verb feel, from Old English felan."
+            "historicalEvolution": "'Feel' plus a comparative adjective describing one's condition is a long-established English pattern; 'better' is the irregular comparative of 'good' and 'well'."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɑr ju ˈfilɪŋ ˈbɛtər ˈnaʊ/",
-          "fastIpa": "/ɑr jə ˈfilɪŋ ˈbɛɾər ˈnaʊ/",
-          "carefulSpeakerGuide": "Are you FEELing BETter NOW",
+          "slowIpa": "/ˈɑr ˈju ˈfilɪŋ ˈbɛtər ˈnaʊ/",
+          "fastIpa": "/ər jə ˈfilɪn ˈbɛɾɚ naʊ/",
+          "carefulSpeakerGuide": "are you FEEL-ing BET-ter NOW?",
           "fastSpeechFeatures": [
-            "“better” flaps in the fluent check-in: /bɛɾər/; “you” weakens to /jə/.",
-            "NOW takes the final rise — the comparison point is the present moment."
+            "'Are you' weakens to /ər jə/.",
+            "'feeling' often ends in /ɪn/ in casual speech.",
+            "'better': the /t/ flaps, giving 'BED-der'."
           ],
-          "intonationAndChunking": "Are you FEELing BETter NOW ↗ — the episode's last question rises gently, an exit interview for the emergency.",
-          "keyDifference": "Careful delivery asks it like a clinician; fluent delivery asks it like the neighbor she has become in fifteen seconds of train car."
+          "intonationAndChunking": "Are you feeling BETter now? ↗ — one group, rising; focus on 'BETter'.",
+          "keyDifference": "Careful speech keeps 'are you' full and the /t/ of 'better' crisp; fluent speech gives 'er-yə FEEL-in BED-der now?'"
         },
-        "naturalSpeechIpa": "/ɑr jə ˈfilɪŋ ˈbɛɾər ˈnaʊ/",
         "grammar": {
-          "structure": "Interrogative: Are + you + feeling better + now — present progressive of feel with the comparative better. Assembled from the caption fragments “Are you feeling” + “better now,” and the video ends on it.",
+          "structure": "Yes-no question in the present progressive: auxiliary 'Are' + subject 'you' + participle 'feeling' + adjective complement 'better' + time adverb 'now'.",
           "points": [
             {
-              "label": "Progressive of current state",
-              "excerpt": "Are you feeling better",
-              "explanation": "The progressive asks about the state in progress at this moment — feelings are weather, and the question takes a live reading. The simple “do you feel better” would ask for a general judgment; the progressive asks for the current one."
+              "label": "Present progressive for a temporary state",
+              "excerpt": "Are you feeling",
+              "explanation": "'Feel' can take the progressive for physical condition; it sounds more caring and focused on right now than 'Do you feel better?'"
+            },
+            {
+              "label": "Comparative adjective as complement",
+              "excerpt": "feeling better",
+              "explanation": "After the linking verb 'feel', English uses an adjective; 'better' compares her current state with how she was."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph inside a subway car, a young woman seated now with a water bottle in hand, looking up at the rescuer with a weak grateful smile, morning light, medium shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph in a subway car: a young woman sits on a bench holding a water bottle, with color returning to her face, while a woman standing beside her leans down with a hand on her shoulder. Medium shot at eye level, soft fluorescent lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ər jə ˈfilɪn ˈbɛɾɚ naʊ/"
       }
     }
   ]

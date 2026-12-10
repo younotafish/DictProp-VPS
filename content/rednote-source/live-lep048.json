@@ -1,2051 +1,2376 @@
 {
- "id": "live-lep048",
- "source": "live",
- "title": "点牛排，英语别只会说几分熟",
- "eyebrow": "Live English 身临其境学英语",
- "description": "在牛排馆点餐：她在肋眼和菲力之间纠结，服务员讲清 leaner、marbling 的区别，推荐双人份 porterhouse；再点配菜、问红酒、按杯点黑皮诺，最后服务员完整复述订单。一集学会 torn between、porterhouse for two、medium rare、come with sides、by the glass、walk someone through 等牛排馆核心表达。",
- "level": "B1–B2",
- "accent": "sky",
- "sourceUrl": "https://www.rednote.com/discovery/item/6af3dc84000000002b000225?type=video&xsec_token=ABreviZr3Ul4v7fWre8RjrNvUC4wM8WUQggEYdHemSrS8=&xsec_source=pc_share",
- "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
- "sentences": [
-  {
-   "id": "01",
-   "text": "Hey, I'm torn between the ribeye and the filet.",
-   "speaker": "女顾客",
-   "ipa": "/heɪ aɪm tɔrn bɪˈtwin ðə ˈrɪbˌaɪ ən ðə fɪˈleɪ/",
-   "image": "rednote/live-lep048/01.webp",
-   "sourcePanels": [
-    2,
-    3
-   ],
-   "focus": "torn between",
-   "analysis": {
-    "translation": "嘿，我在肋眼和菲力之间拿不定主意。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'I'm torn between X and Y' is the standard American way to confess indecision between two good options. The burned-in Chinese caption misspells 肋眼 for 肉眼 (ribeye); the English is unaffected.",
-     "evidence": [
-      "'Torn' pictures the chooser pulled in two directions at once.",
-      "Naming both candidates invites the server to compare them — which he does."
-     ]
-    },
-    "terms": [
-     {
-      "term": "torn between",
-      "chinese": "在……之间纠结、拿不定主意",
-      "ipa": "/tɔrn bɪˈtwin/",
-      "originalMeaning": "Unable to choose between two attractive options; literally pulled apart by them.",
-      "synonyms": [
-       "split between",
-       "can't decide between"
+  "id": "live-lep048",
+  "source": "live",
+  "title": "点牛排，英语别只会说几分熟",
+  "eyebrow": "Live English 身临其境学英语",
+  "description": "在牛排馆点餐：她在肋眼和菲力之间纠结，服务员讲清 leaner、marbling 的区别，推荐双人份 porterhouse；再点配菜、问红酒、按杯点黑皮诺，最后服务员完整复述订单。一集学会 torn between、porterhouse for two、medium rare、come with sides、by the glass、walk someone through 等牛排馆核心表达。",
+  "level": "B1–B2",
+  "accent": "sky",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6af3dc84000000002b000225?type=video&xsec_token=ABreviZr3Ul4v7fWre8RjrNvUC4wM8WUQggEYdHemSrS8=&xsec_source=pc_share",
+  "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
+  "sentences": [
+    {
+      "id": "01",
+      "text": "Hey, I'm torn between the ribeye and the filet.",
+      "speaker": "女顾客",
+      "ipa": "/heɪ aɪm ˈtɔrn bəˈtwin ðə ˈrɪbaɪ ən ðə fəˈleɪ/",
+      "image": "rednote/live-lep048/01.webp",
+      "sourcePanels": [
+        2,
+        3
       ],
-      "antonyms": [
-       "set on",
-       "sure about"
-      ],
-      "examples": [
-       "I'm torn between the ribeye and the filet.",
-       "She's torn between two job offers."
-      ],
-      "historicalEvolution": "'Torn' is the participle of 'tear' (Old English 'teran') — indecision has been pictured as ripping since Middle English."
-     },
-     {
-      "term": "ribeye",
-      "chinese": "肉眼牛排",
-      "ipa": "/ˈrɪbˌaɪ/",
-      "originalMeaning": "A richly marbled steak cut from the rib section, named for the eye of fat at its center.",
-      "synonyms": [
-       "rib steak"
-      ],
-      "antonyms": [
-       "filet",
-       "sirloin"
-      ],
-      "examples": [
-       "The ribeye has more marbling.",
-       "He always orders the ribeye."
-      ],
-      "historicalEvolution": "An American butcher's compound: 'rib' for the section, 'eye' for the round central muscle."
-     },
-     {
-      "term": "filet",
-      "chinese": "菲力牛排",
-      "ipa": "/fɪˈleɪ/",
-      "originalMeaning": "The tenderloin cut — the leanest, most tender steak, usually the most expensive per ounce.",
-      "synonyms": [
-       "filet mignon",
-       "tenderloin steak"
-      ],
-      "antonyms": [
-       "ribeye"
-      ],
-      "examples": [
-       "The filet's leaner and really tender.",
-       "She ordered the filet, medium rare."
-      ],
-      "historicalEvolution": "From French 'filet' (a thread or net) — the cut was named for its shape; American pronunciation keeps the French silent t."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/heɪ aɪm tɔrn bɪˈtwin ðə ˈrɪbˌaɪ ənd ðə fɪˈleɪ/",
-     "fastIpa": "/heɪ aɪm tɔrn bɪˈtwin ðə ˈrɪbˌaɪ ən ðə fɪˈleɪ/",
-     "carefulSpeakerGuide": "HEY, / I'm TORN be-TWEEN / the RIB-eye / and the fi-LET",
-     "fastSpeechFeatures": [
-      "'and' reduces to /ən/ between the two candidates."
-     ],
-     "intonationAndChunking": "I'm torn between the ribeye and the fiLET ↘ — indecision, inviting advice.",
-     "keyDifference": "Only 'and' shrinks."
-    },
-    "naturalSpeechIpa": "/heɪ aɪm tɔrn bɪˈtwin ðə ˈrɪbˌaɪ ən ðə fɪˈleɪ/",
-    "grammar": {
-     "structure": "Subject plus the adjectival participle 'torn' and the prepositional frame 'between the ribeye and the filet'.",
-     "points": [
-      {
-       "label": "'Between' for two options",
-       "excerpt": "between the ribeye and the filet",
-       "explanation": "With exactly two candidates, 'between' is the correct preposition — 'among' belongs to larger groups."
+      "focus": "torn between",
+      "analysis": {
+        "translation": "你好，我在肋眼和菲力之间纠结，不知道选哪个。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural, friendly American restaurant talk; \"filet\" (said fih-LAY) for the tenderloin steak is characteristically American.",
+          "evidence": [
+            "\"torn between A and B\" is the standard idiom for being unable to choose between two attractive options, used across all varieties.",
+            "\"filet\" with the French spelling and silent t is the American menu word for filet mignon; British menus usually say \"fillet steak\" with a pronounced t.",
+            "\"Hey\" as a casual opener to a server is ordinary in American restaurants; a more neutral opener would be \"Hi\" or \"Excuse me\"."
+          ]
+        },
+        "terms": [
+          {
+            "term": "be torn between",
+            "chinese": "在……之间犹豫不决",
+            "ipa": "/bi ˈtɔrn bɪˈtwin/",
+            "originalMeaning": "To be unable to decide between two (or more) options because each is appealing; here, she can't choose which steak to order. Literally, being pulled apart in two directions.",
+            "synonyms": [
+              "can't decide between",
+              "be on the fence about",
+              "go back and forth between"
+            ],
+            "antonyms": [
+              "have made up your mind",
+              "be set on"
+            ],
+            "examples": [
+              "I'm torn between the blue couch and the gray one, so I'm bringing swatches home.",
+              "She was torn between taking the job in Denver and staying near her family."
+            ],
+            "historicalEvolution": "Built on the figurative sense of \"tear\" (to pull apart by opposing forces), used of divided loyalties and emotions since at least the 1600s; \"torn between\" for everyday choices is a modern extension."
+          },
+          {
+            "term": "ribeye",
+            "chinese": "肋眼牛排",
+            "ipa": "/ˈrɪbˌaɪ/",
+            "originalMeaning": "A boneless steak cut from the rib section, well marbled and full of flavor; here, one of the two steaks she is considering.",
+            "synonyms": [
+              "rib-eye steak",
+              "Delmonico steak"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He grilled two ribeyes for the Fourth of July cookout.",
+              "The ribeye at that place is huge, so I usually take half home."
+            ],
+            "historicalEvolution": "A compound of \"rib\" + \"eye\" (the central round muscle of the rib section); in American butchery use from the 20th century."
+          },
+          {
+            "term": "filet",
+            "chinese": "菲力牛排",
+            "ipa": "/fɪˈleɪ/",
+            "originalMeaning": "Short for filet mignon, a small, very tender steak cut from the tenderloin; here, the other steak she is considering.",
+            "synonyms": [
+              "filet mignon",
+              "tenderloin steak",
+              "fillet steak"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'll have the filet, medium, with a side of creamed spinach.",
+              "The filet is the priciest steak on the menu, but it's tiny."
+            ],
+            "historicalEvolution": "From French filet (a strip, a fillet), from fil, thread; \"filet mignon\" (dainty fillet) entered American English in the late 1800s and \"filet\" alone became the usual steakhouse shorthand."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/heɪ | aɪm ˈtɔrn bɪˈtwin ðə ˈrɪbˌaɪ ænd ðə fɪˈleɪ/",
+          "fastIpa": "/heɪ aɪm ˈtɔrn bəˈtwin ðə ˈrɪbaɪ ən ðə fəˈleɪ/",
+          "carefulSpeakerGuide": "HEY, / I'm TORN be-TWEEN / the RIB-eye / and the fi-LAY.",
+          "fastSpeechFeatures": [
+            "\"and\": weak form [ən], with the /d/ dropped before \"the\".",
+            "\"between\": the first vowel reduces to schwa, [bəˈtwin].",
+            "\"filet\": the unstressed first syllable reduces, [fəˈleɪ], with all the stress on the second syllable.",
+            "\"I'm torn\": the contraction runs straight into the stressed verb, [aɪmˈtɔrn]."
+          ],
+          "intonationAndChunking": "HEY ↘ / I'm TORN between the RIBeye ↗ / and the fiLET ↘ — a list-style rise on \"ribeye\" and a final fall on \"filet\"; the focus is on the two options.",
+          "keyDifference": "Careful speech gives \"between\" and \"filet\" full first vowels and a clear \"and\"; fluent speech reduces them to [bə-], [fə-] and [ən], so only TORN, RIB and LAY stand out."
+        },
+        "grammar": {
+          "structure": "Interjection \"Hey\" + main clause: subject \"I\" + linking verb \"'m\" + participial adjective \"torn\" + prepositional phrase \"between the ribeye and the filet\" with two coordinated noun phrases.",
+          "points": [
+            {
+              "label": "Past participle as adjective",
+              "excerpt": "I'm torn",
+              "explanation": "\"Torn\" describes her present state of indecision, not an action someone did to her. Using be + participle (\"I'm torn\") is the fixed way to say this; \"I'm tearing\" would be wrong."
+            },
+            {
+              "label": "between + A and B",
+              "excerpt": "between the ribeye and the filet",
+              "explanation": "\"Between\" takes two items joined by \"and\", never \"or\". The definite article \"the\" points to the specific steaks on this menu."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a warmly lit American steakhouse: a woman in her thirties at a dark wood table holds an open menu, finger hovering between two items, looking up uncertainly at a smiling server in a black apron standing beside the table; soft amber pendant lighting, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/heɪ aɪm ˈtɔrn bəˈtwin ðə ˈrɪbaɪ ən ðə fəˈleɪ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman at a steakhouse table studying a menu, caught between two steak choices, warm restaurant light, medium shot, no readable text or logos."
-   }
-  },
-  {
-   "id": "02",
-   "text": "What's the difference?",
-   "speaker": "女顾客",
-   "ipa": "/wʌts ðə ˈdɪfɚəns/",
-   "image": "rednote/live-lep048/02.webp",
-   "sourcePanels": [
-    4
-   ],
-   "focus": "the difference",
-   "analysis": {
-    "translation": "它们有什么区别？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'What's the difference?' is the universal American request for a comparison, and servers answer it with exactly the contrasts he gives.",
-     "evidence": [
-      "The fragment assumes the two items from the previous line — no repetition needed.",
-      "Asking the difference is the smart move before paying steakhouse prices."
-     ]
-    },
-    "terms": [
-     {
-      "term": "the difference",
-      "chinese": "区别、不同之处",
-      "ipa": "/ðə ˈdɪfɚəns/",
-      "originalMeaning": "How two things are not alike; asking for it requests a comparison.",
-      "synonyms": [
-       "the distinction",
-       "how they differ"
+    {
+      "id": "02",
+      "text": "What's the difference?",
+      "speaker": "女顾客",
+      "ipa": "/wʌts ðə ˈdɪfrəns/",
+      "image": "rednote/live-lep048/02.webp",
+      "sourcePanels": [
+        4
       ],
-      "antonyms": [
-       "the similarity"
-      ],
-      "examples": [
-       "What's the difference?",
-       "The difference is the marbling."
-      ],
-      "historicalEvolution": "From Latin 'differentia' — a carrying apart: differences are where things are carried away from each other."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/wʌts ðə ˈdɪfɚəns/",
-     "fastIpa": "/wʌts ðə ˈdɪfɚəns/",
-     "carefulSpeakerGuide": "WHAT'S the DIFF-er-ence?",
-     "fastSpeechFeatures": [
-      "A clean rise at the end — a genuine information request."
-     ],
-     "intonationAndChunking": "What's the DIFFerence? ↗ — compare them for me.",
-     "keyDifference": "No reduction; the question is already compact."
-    },
-    "naturalSpeechIpa": "/wʌts ðə ˈdɪfɚəns/",
-    "grammar": {
-     "structure": "A wh-question with contracted 'is': 'What is the difference (between them)?' with the comparison's terms understood.",
-     "points": [
-      {
-       "label": "Understood comparison terms",
-       "excerpt": "What's the difference",
-       "explanation": "The two steaks are so present in the talk that the question needs no 'between' phrase at all."
+      "focus": "the difference",
+      "analysis": {
+        "translation": "这俩有什么区别？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — the standard, natural question in every variety of English; nothing distinctively American.",
+          "evidence": [
+            "\"What's the difference?\" is the usual short form when the two items were just named; \"between them\" is understood.",
+            "The contraction \"What's\" is normal in speech."
+          ]
+        },
+        "terms": [
+          {
+            "term": "What's the difference?",
+            "chinese": "有什么区别？",
+            "ipa": "/ˌwʌts ðə ˈdɪfrəns/",
+            "originalMeaning": "A standard question asking how two things just mentioned differ; here, she asks the server to compare the two steaks. It can also be said dismissively (\"What's the difference?\" = it doesn't matter).",
+            "synonyms": [
+              "How are they different?",
+              "How do they compare?"
+            ],
+            "antonyms": [
+              "What do they have in common?"
+            ],
+            "examples": [
+              "These two laptops cost the same, so what's the difference?",
+              "Regular or premium gas, what's the difference for an older car?"
+            ],
+            "historicalEvolution": "\"Difference\" comes from Latin differentia via Old French and has been used in English since the 1300s; the question form is ordinary modern usage."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/wʌts ðə ˈdɪfərəns/",
+          "fastIpa": "/wʌts ðə ˈdɪfrəns/",
+          "carefulSpeakerGuide": "what's the DIF-fer-ence?",
+          "fastSpeechFeatures": [
+            "\"difference\": the middle vowel drops, giving two syllables, [ˈdɪfrəns].",
+            "\"the\": weak form [ðə] before a consonant.",
+            "\"What's the\": the /s/ runs straight into /ð/, [wʌtsðə]."
+          ],
+          "intonationAndChunking": "What's the DIFference? ↘ — one thought group with a falling wh-question tone; the focus is on \"difference\".",
+          "keyDifference": "Careful speech may give \"difference\" three syllables; fluent speech says \"DIF-rence\" and glides through \"what's the\"."
+        },
+        "grammar": {
+          "structure": "Wh-question: wh-word \"What\" as subject complement + contracted \"is\" + subject \"the difference\"; the comparison \"between them\" is left out.",
+          "points": [
+            {
+              "label": "Wh-question with contracted be",
+              "excerpt": "What's the difference",
+              "explanation": "\"What's\" = \"What is\". The wh-word comes first and asks for the content of \"the difference\"; the contraction is the normal spoken form."
+            },
+            {
+              "label": "Ellipsis",
+              "excerpt": "the difference",
+              "explanation": "\"Between them\" is omitted because the two steaks were just named; repeating it would sound stiff."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up at a steakhouse table: a woman tilts her open menu toward a server and points at it with a questioning expression, the server leaning in to look; warm low restaurant lighting, candles and wine glasses softly blurred in the background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wʌts ðə ˈdɪfrəns/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman at a steakhouse asking the waiter to explain how two cuts of steak differ, warm light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "03",
-   "text": "The filet's leaner and really tender.",
-   "speaker": "服务员",
-   "ipa": "/ðə fɪˈleɪz ˈlinɚ ən ˈrɪli ˈtɛndɚ/",
-   "image": "rednote/live-lep048/03.webp",
-   "sourcePanels": [
-    5
-   ],
-   "focus": "leaner",
-   "analysis": {
-    "translation": "菲力脂肪更少，肉质很嫩。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'lean' and 'tender' are the two master adjectives of American steak talk, and the comparative 'leaner' sets up the contrast with the ribeye.",
-     "evidence": [
-      "For meat, 'lean' means low in fat — a virtue or a lack, depending on taste.",
-      "'Really' intensifies 'tender' in the server's sales register."
-     ]
-    },
-    "terms": [
-     {
-      "term": "leaner",
-      "chinese": "脂肪更少的、更瘦的",
-      "ipa": "/ˈlinɚ/",
-      "originalMeaning": "Having less fat than the alternative; the comparative of 'lean' applied to meat.",
-      "synonyms": [
-       "less fatty",
-       "lower in fat"
+    {
+      "id": "03",
+      "text": "The filet's leaner and really tender.",
+      "speaker": "服务员",
+      "ipa": "/ðə fəˈleɪz ˈlinər ən ˈrili ˈtɛndɚ/",
+      "image": "rednote/live-lep048/03.webp",
+      "sourcePanels": [
+        5
       ],
-      "antonyms": [
-       "fattier",
-       "richer"
-      ],
-      "examples": [
-       "The filet's leaner and really tender.",
-       "Choose the leaner cut if you prefer."
-      ],
-      "historicalEvolution": "'Lean' is Old English 'hlæne' (thin); butchers made it the standard fat-scale word."
-     },
-     {
-      "term": "tender",
-      "chinese": "（肉质）嫩的",
-      "ipa": "/ˈtɛndɚ/",
-      "originalMeaning": "Soft and easy to chew — the quality filet is famous for.",
-      "synonyms": [
-       "soft",
-       "buttery"
-      ],
-      "antonyms": [
-       "tough",
-       "chewy"
-      ],
-      "examples": [
-       "The filet's really tender.",
-       "Cook it gently to keep it tender."
-      ],
-      "historicalEvolution": "From Latin 'tener' (soft, delicate) via French — the same root as 'tenderness' between people."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ðə fɪˈleɪz ˈlinɚ ənd ˈrɪli ˈtɛndɚ/",
-     "fastIpa": "/ðə fɪˈleɪz ˈlinɚ ən ˈrɪli ˈtɛndɚ/",
-     "carefulSpeakerGuide": "The fi-LET's LEAN-er / and REAL-ly TEN-der",
-     "fastSpeechFeatures": [
-      "'and' reduces to /ən/ between the two virtues."
-     ],
-     "intonationAndChunking": "The filet's leaner and really TENder ↘ — the first half of the comparison.",
-     "keyDifference": "Only 'and' shrinks."
-    },
-    "naturalSpeechIpa": "/ðə fɪˈleɪz ˈlinɚ ən ˈrɪli ˈtɛndɚ/",
-    "grammar": {
-     "structure": "Subject 'The filet' with contracted 'is', followed by two coordinated adjectives: comparative 'leaner' and intensified 'tender'.",
-     "points": [
-      {
-       "label": "Coordinated adjectives, mixed forms",
-       "excerpt": "leaner and really tender",
-       "explanation": "A comparative and a positive adjective can share one 'is' — the contrast needs the comparative only where the rival differs."
+      "focus": "leaner",
+      "analysis": {
+        "translation": "菲力更瘦一些，肉质特别嫩。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — exactly how an American server describes the cut; \"filet\" as the name of the steak is the American usage.",
+          "evidence": [
+            "\"The filet's\" contracts \"is\" onto a noun subject, which is normal in relaxed American speech.",
+            "\"lean\" and \"tender\" are the standard descriptive words for steak; \"really\" as an intensifier is casual and very American.",
+            "Equivalent British phrasing would usually be \"The fillet is leaner and very tender.\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "lean",
+            "chinese": "（肉）瘦的，脂肪少的",
+            "ipa": "/lin/",
+            "originalMeaning": "Of meat, containing little fat; here, \"leaner\" says the filet has less fat than the ribeye. Of people, it means thin and fit.",
+            "synonyms": [
+              "low-fat",
+              "fat-free"
+            ],
+            "antonyms": [
+              "fatty",
+              "marbled"
+            ],
+            "examples": [
+              "I buy lean ground turkey for tacos during the week.",
+              "Pork tenderloin is one of the leanest cuts you can get."
+            ],
+            "historicalEvolution": "From Old English hlæne (thin, emaciated); applied to meat with little fat from late Middle English."
+          },
+          {
+            "term": "tender",
+            "chinese": "（肉）嫩的",
+            "ipa": "/ˈtɛndər/",
+            "originalMeaning": "Of food, soft and easy to cut or chew; here, the filet is very soft. It also means gentle and affectionate, or sore to the touch.",
+            "synonyms": [
+              "soft",
+              "melt-in-your-mouth"
+            ],
+            "antonyms": [
+              "tough",
+              "chewy"
+            ],
+            "examples": [
+              "Braise the short ribs for three hours until they're fork-tender.",
+              "The chicken came out dry and not very tender."
+            ],
+            "historicalEvolution": "From Old French tendre, from Latin tener (soft, delicate); in English since the 1200s, used of food from early on."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ðə fɪˈleɪz ˈlinər ænd ˈrili ˈtɛndər/",
+          "fastIpa": "/ðə fəˈleɪz ˈlinər ən ˈrili ˈtɛndɚ/",
+          "carefulSpeakerGuide": "the fi-LAY'S / LEAN-er / and REAL-ly TEN-der.",
+          "fastSpeechFeatures": [
+            "\"filet's\": the contracted \"is\" becomes a voiced [z] after the vowel, [fəˈleɪz].",
+            "\"and\": weak form [ən] before \"really\".",
+            "\"leaner and\": the r links into the weak \"and\", [ˈlinərən].",
+            "\"tender\": the final syllable is an r-colored schwa, [ˈtɛndɚ]."
+          ],
+          "intonationAndChunking": "The fiLET'S LEANer ↗ / and REALly TENder ↘ — two descriptive chunks; the focus is on LEAN and TEN.",
+          "keyDifference": "Careful speech separates \"filet is\" and gives \"and\" a full vowel; fluent speech fuses \"filet's\" and links \"leaner-n-really\" into one flow."
+        },
+        "grammar": {
+          "structure": "Single clause: subject \"The filet\" + contracted linking verb \"'s\" + two coordinated predicate adjectives, comparative \"leaner\" and intensified \"really tender\".",
+          "points": [
+            {
+              "label": "Comparative adjective with implied comparison",
+              "excerpt": "leaner",
+              "explanation": "\"Leaner\" compares the filet with the ribeye already mentioned; \"than the ribeye\" is omitted because the contrast is obvious from the question."
+            },
+            {
+              "label": "Contraction of is after a noun",
+              "excerpt": "The filet's",
+              "explanation": "In speech \"is\" contracts onto a noun subject (\"The filet's\"), not just onto pronouns; in writing it would usually appear as \"The filet is\"."
+            },
+            {
+              "label": "Coordinated predicate adjectives",
+              "excerpt": "leaner and really tender",
+              "explanation": "One linking verb carries two adjectives joined by \"and\"; only the first is comparative, and \"really\" intensifies just \"tender\"."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up in an American steakhouse: a server in a white shirt and black apron gestures with an open hand toward a small, thick filet mignon on a wooden board beside a larger ribeye, explaining to a seated woman who listens attentively; warm tungsten lighting, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə fəˈleɪz ˈlinər ən ˈrili ˈtɛndɚ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a waiter describing the lean, tender filet to a customer at a steakhouse table, warm light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "04",
-   "text": "The ribeye has more marbling, so it's richer.",
-   "speaker": "服务员",
-   "ipa": "/ðə ˈrɪbˌaɪ hæz mɔr ˈmɑrbəlɪŋ soʊ ɪts ˈrɪtʃɚ/",
-   "image": "rednote/live-lep048/04.webp",
-   "sourcePanels": [
-    6,
-    7
-   ],
-   "focus": "marbling",
-   "analysis": {
-    "translation": "肋眼的油花更多，所以口感更浓郁。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'marbling' is the technical-but-everyday American term for fat flecked through beef, and 'richer' is its taste consequence. The burned-in caption splits the sentence across two panels, the second starting lowercase [sic]; its Chinese again writes 肋眼 for 肉眼.",
-     "evidence": [
-      "More marbling means more intramuscular fat — flavor and juiciness, at the price of leanness.",
-      "The 'so' makes the logic explicit: marbling, therefore richness."
-     ]
-    },
-    "terms": [
-     {
-      "term": "marbling",
-      "chinese": "油花、大理石纹脂肪",
-      "ipa": "/ˈmɑrbəlɪŋ/",
-      "originalMeaning": "The white flecks and streaks of fat running through red meat, named for their resemblance to marble stone.",
-      "synonyms": [
-       "fat flecks",
-       "intramuscular fat"
+    {
+      "id": "04",
+      "text": "The ribeye has more marbling, so it's richer.",
+      "speaker": "服务员",
+      "ipa": "/ðə ˈrɪbaɪ həz ˈmɔr ˈmɑrblɪŋ soʊ ɪts ˈrɪtʃɚ/",
+      "image": "rednote/live-lep048/04.webp",
+      "sourcePanels": [
+        6,
+        7
       ],
-      "antonyms": [],
-      "examples": [
-       "The ribeye has more marbling.",
-       "Heavy marbling means a richer steak."
-      ],
-      "historicalEvolution": "Butchers borrowed the stone's name in the 19th century — the fat pattern genuinely looks like veined marble."
-     },
-     {
-      "term": "richer",
-      "chinese": "（风味）更浓郁的",
-      "ipa": "/ˈrɪtʃɚ/",
-      "originalMeaning": "Fuller and more intense in flavor, usually from fat; the comparative of 'rich'.",
-      "synonyms": [
-       "more flavorful",
-       "more intense"
-      ],
-      "antonyms": [
-       "leaner",
-       "lighter"
-      ],
-      "examples": [
-       "So it's richer.",
-       "A richer sauce needs a lighter wine."
-      ],
-      "historicalEvolution": "'Rich' is Old English 'rice' (powerful, wealthy); the flavor sense — powerful on the palate — is a natural extension."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ðə ˈrɪbˌaɪ hæz mɔr ˈmɑrbəlɪŋ soʊ ɪts ˈrɪtʃɚ/",
-     "fastIpa": "/ðə ˈrɪbˌaɪ hæz mɔr ˈmɑrbəlɪŋ soʊ ɪts ˈrɪtʃɚ/",
-     "carefulSpeakerGuide": "The RIB-eye / has more MAR-bling, / so it's RICH-er",
-     "fastSpeechFeatures": [
-      "The cause-and-effect rhythm: fact, pause, consequence."
-     ],
-     "intonationAndChunking": "The ribeye has more MARbling, / so it's RICHer ↘ — the second half of the comparison.",
-     "keyDifference": "No notable reduction."
-    },
-    "naturalSpeechIpa": "/ðə ˈrɪbˌaɪ hæz mɔr ˈmɑrbəlɪŋ soʊ ɪts ˈrɪtʃɚ/",
-    "grammar": {
-     "structure": "A cause clause 'The ribeye has more marbling' plus the result clause 'so it's richer' with contracted 'is'.",
-     "points": [
-      {
-       "label": "Result connector 'so'",
-       "excerpt": "more marbling, so it's richer",
-       "explanation": "Sentence-internal 'so' draws the conclusion from the fact — the server's whole pitch in one connector."
+      "focus": "marbling",
+      "analysis": {
+        "translation": "肋眼的油花更多，所以味道更浓郁。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, accurate steak vocabulary used by servers and food writers everywhere; not distinctively American.",
+          "evidence": [
+            "\"marbling\" is the standard term for the streaks of fat inside the muscle, in every variety of English.",
+            "\"rich\" is the usual word for food with a full, fatty flavor.",
+            "\"has more marbling, so it's richer\" gives cause and result in plain, conversational order."
+          ]
+        },
+        "terms": [
+          {
+            "term": "marbling",
+            "chinese": "（牛肉的）大理石花纹，油花",
+            "ipa": "/ˈmɑrblɪŋ/",
+            "originalMeaning": "Thin streaks of fat running through the lean part of meat, which add flavor and juiciness; here, the ribeye has more of it than the filet. Literally, a pattern of veins like marble stone.",
+            "synonyms": [
+              "intramuscular fat",
+              "fat streaks"
+            ],
+            "antonyms": [
+              "leanness"
+            ],
+            "examples": [
+              "Look for good marbling when you pick out steaks at the butcher.",
+              "Wagyu beef is famous for its heavy marbling."
+            ],
+            "historicalEvolution": "From \"marble\" (the stone) via the verb \"to marble\" (to color with veins like marble), 1500s; applied to fat in meat from the 19th century."
+          },
+          {
+            "term": "rich",
+            "chinese": "（食物）浓郁的，油润的",
+            "ipa": "/rɪtʃ/",
+            "originalMeaning": "Of food, full-flavored and heavy, usually because of fat, butter, or cream; here, the ribeye tastes fuller than the filet.",
+            "synonyms": [
+              "full-flavored",
+              "decadent",
+              "heavy"
+            ],
+            "antonyms": [
+              "light",
+              "mild"
+            ],
+            "examples": [
+              "This cheesecake is so rich I can only eat a few bites.",
+              "The sauce was too rich for me, so I asked for it on the side."
+            ],
+            "historicalEvolution": "From Old English rice (powerful, wealthy); the sense of food being heavy and abundant developed in late Middle English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ðə ˈrɪbˌaɪ hæz ˈmɔr ˈmɑrblɪŋ | soʊ ɪts ˈrɪtʃər/",
+          "fastIpa": "/ðə ˈrɪbaɪ həz ˈmɔr ˈmɑrblɪŋ soʊ ɪts ˈrɪtʃɚ/",
+          "carefulSpeakerGuide": "the RIB-eye / has MORE MAR-bling, / so it's RICH-er.",
+          "fastSpeechFeatures": [
+            "\"has\": weak form [həz] in the middle of the clause.",
+            "\"richer\": the ending is an r-colored schwa, [ˈrɪtʃɚ].",
+            "\"so it's\": glides together as [soʊɪts] with no break."
+          ],
+          "intonationAndChunking": "The RIBeye has MORE MARbling ↗ / so it's RICHer ↘ — a rise at the cause, a fall at the result; focus on MORE and RICH.",
+          "keyDifference": "Careful speech pauses before \"so\" and gives \"has\" a full [æ]; fluent speech reduces \"has\" to [həz] and runs the whole sentence as one line."
+        },
+        "grammar": {
+          "structure": "Main clause \"The ribeye has more marbling\" + coordinating conjunction \"so\" introducing a result clause \"it's richer\".",
+          "points": [
+            {
+              "label": "so + result clause",
+              "excerpt": "so it's richer",
+              "explanation": "\"So\" introduces the consequence of the first clause. It is more conversational than \"therefore\" and puts the cause first, unlike \"because\"."
+            },
+            {
+              "label": "more + uncountable noun",
+              "excerpt": "more marbling",
+              "explanation": "\"Marbling\" is uncountable, so it takes \"more\" (not \"more marblings\"); the comparison with the filet is implied."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a raw ribeye steak with visible white streaks of fat, held on a wooden board by a server in a steakhouse, a seated diner leaning in to look; warm side lighting highlights the marbling against a softly blurred dining room. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈrɪbaɪ həz ˈmɔr ˈmɑrblɪŋ soʊ ɪts ˈrɪtʃɚ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a waiter explaining the rich marbling of a ribeye steak to a customer at a steakhouse, warm light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "05",
-   "text": "We're sharing. Is one steak enough for two?",
-   "speaker": "女顾客",
-   "ipa": "/wɪr ˈʃɛrɪŋ ɪz wʌn steɪk ɪˈnʌf fɚ tu/",
-   "image": "rednote/live-lep048/05.webp",
-   "sourcePanels": [
-    8,
-    9
-   ],
-   "focus": "enough for two",
-   "analysis": {
-    "translation": "我们想分着吃。一份牛排够两个人吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — announcing 'We're sharing' before asking about sufficiency is standard American steakhouse practice, where portions are famously large.",
-     "evidence": [
-      "'Enough for two' is the exact sufficiency frame for shared dishes.",
-      "The two short sentences work as a unit: fact, then the question it motivates."
-     ]
-    },
-    "terms": [
-     {
-      "term": "enough for two",
-      "chinese": "够两个人（吃）",
-      "ipa": "/ɪˈnʌf fɔr tu/",
-      "originalMeaning": "Sufficient in quantity for two people; the standard question about shareable portions.",
-      "synonyms": [
-       "big enough for two",
-       "plenty for two"
+    {
+      "id": "05",
+      "text": "We're sharing. Is one steak enough for two?",
+      "speaker": "女顾客",
+      "ipa": "/wɪr ˈʃɛrɪŋ ɪz ˈwʌn ˈsteɪk əˈnʌf fər ˈtu/",
+      "image": "rednote/live-lep048/05.webp",
+      "sourcePanels": [
+        8,
+        9
       ],
-      "antonyms": [
-       "not enough for two"
-      ],
-      "examples": [
-       "Is one steak enough for two?",
-       "The appetizer is enough for two."
-      ],
-      "historicalEvolution": "'Enough' is Old English 'genog' — one of the language's oldest sufficiency words."
-     },
-     {
-      "term": "sharing",
-      "chinese": "分着吃、一起分享",
-      "ipa": "/ˈʃɛrɪŋ/",
-      "originalMeaning": "Eating dishes jointly rather than each person having their own; the present continuous announces the plan.",
-      "synonyms": [
-       "splitting",
-       "having it together"
-      ],
-      "antonyms": [
-       "ordering separately"
-      ],
-      "examples": [
-       "We're sharing.",
-       "We're sharing the porterhouse."
-      ],
-      "historicalEvolution": "'Share' is Old English 'scearu' (a division, a part) — sharing began as dividing into parts."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/wɪr ˈʃɛrɪŋ ɪz wʌn steɪk ɪˈnʌf fɔr tu/",
-     "fastIpa": "/wɪr ˈʃɛrɪŋ ɪz wʌn steɪk ɪˈnʌf fɚ tu/",
-     "carefulSpeakerGuide": "We're SHAR-ing. / Is ONE STEAK / e-NOUGH for TWO?",
-     "fastSpeechFeatures": [
-      "'for' weakens to /fɚ/ in fluent speech."
-     ],
-     "intonationAndChunking": "We're sharing. Is one steak enough for TWO? ↗ — plan stated, sufficiency checked.",
-     "keyDifference": "Only 'for' reduces."
-    },
-    "naturalSpeechIpa": "/wɪr ˈʃɛrɪŋ ɪz wʌn steɪk ɪˈnʌf fɚ tu/",
-    "grammar": {
-     "structure": "A statement of plan in the present continuous plus a yes/no question with 'is' inverted and the phrase 'enough for two'.",
-     "points": [
-      {
-       "label": "'Enough' after its noun phrase",
-       "excerpt": "one steak enough for two",
-       "explanation": "In the question, 'enough' follows the thing measured — 'Is one steak enough...?' — the standard position."
+      "focus": "enough for two",
+      "analysis": {
+        "translation": "我们俩分着吃。一块牛排够两个人吃吗？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, everyday restaurant English in all varieties.",
+          "evidence": [
+            "\"We're sharing\" uses the present progressive for a plan at the table, the normal way to tell a server you'll split a dish.",
+            "\"enough for two\" is the standard way to ask about portion size; \"two\" alone means two people."
+          ]
+        },
+        "terms": [
+          {
+            "term": "share",
+            "chinese": "分着吃，一起吃",
+            "ipa": "/ʃɛr/",
+            "originalMeaning": "To divide something between people or use it together; here, the two diners will split one order.",
+            "synonyms": [
+              "split",
+              "divide"
+            ],
+            "antonyms": [
+              "have your own",
+              "keep to yourself"
+            ],
+            "examples": [
+              "Want to share a pizza, or are you starving?",
+              "We usually share an appetizer and then each get an entrée."
+            ],
+            "historicalEvolution": "From Old English scearu (a cutting, division), related to \"shear\"; the verb sense of dividing among people dates from the 1500s."
+          },
+          {
+            "term": "enough for two",
+            "chinese": "够两个人",
+            "ipa": "/ɪˈnʌf fər ˈtu/",
+            "originalMeaning": "A big enough quantity to serve two people; here, she asks whether one steak will feed both of them.",
+            "synonyms": [
+              "big enough for two",
+              "serves two"
+            ],
+            "antonyms": [
+              "only enough for one",
+              "a single portion"
+            ],
+            "examples": [
+              "Is this lasagna enough for two, or should I make a salad too?",
+              "The large fries are definitely enough for two."
+            ],
+            "historicalEvolution": "\"Enough\" comes from Old English genōg (sufficient); \"enough for\" + a number of people is ordinary modern usage."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/wɪr ˈʃɛrɪŋ | ɪz ˈwʌn ˈsteɪk ɪˈnʌf fɔr ˈtu/",
+          "fastIpa": "/wɪr ˈʃɛrɪŋ ɪz ˈwʌn ˈsteɪk əˈnʌf fər ˈtu/",
+          "carefulSpeakerGuide": "we're SHAR-ing. / is ONE STEAK / e-NOUGH for TWO?",
+          "fastSpeechFeatures": [
+            "\"We're\": a single syllable, [wɪr].",
+            "\"for\": weak form [fər] before \"two\".",
+            "\"enough\": the first vowel reduces to schwa, [əˈnʌf].",
+            "\"steak enough\": the /k/ releases straight into the next vowel, [ˈsteɪkəˈnʌf]."
+          ],
+          "intonationAndChunking": "We're SHARing ↘ / is ONE steak eNOUGH for TWO? ↗ — a statement fall, then a yes/no rise on \"two\"; the focus is ONE versus TWO.",
+          "keyDifference": "Careful speech pauses between the two sentences and gives \"for\" a full vowel; fluent speech links \"steak-enough\" and reduces \"for\" to [fər]."
+        },
+        "grammar": {
+          "structure": "Two sentences: (1) statement \"We're sharing\" in the present progressive; (2) yes/no question with \"is\" before the subject \"one steak\" + adjective phrase \"enough for two\".",
+          "points": [
+            {
+              "label": "Present progressive for an arrangement",
+              "excerpt": "We're sharing",
+              "explanation": "The progressive describes what they plan to do at this meal, not a habit; \"We share\" would sound like a general rule."
+            },
+            {
+              "label": "Yes/no question with be",
+              "excerpt": "Is one steak enough for two",
+              "explanation": "\"Is\" moves in front of the subject to form the question; \"enough\" follows \"for\" + the people it must serve."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young couple at a steakhouse table, the woman gesturing between herself and her partner while asking a server holding a notepad; warm evening lighting, white tablecloth, soft-focus diners behind. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wɪr ˈʃɛrɪŋ ɪz ˈwʌn ˈsteɪk əˈnʌf fər ˈtu/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of two women at a steakhouse table telling the waiter they plan to share one steak, warm light, wide shot, no text or logos."
-   }
-  },
-  {
-   "id": "06",
-   "text": "I'd suggest the porterhouse for two.",
-   "speaker": "服务员",
-   "ipa": "/aɪd səɡˈdʒɛst ðə ˈpɔrtɚˌhaʊs fɚ tu/",
-   "image": "rednote/live-lep048/06.webp",
-   "sourcePanels": [
-    11
-   ],
-   "focus": "porterhouse for two",
-   "analysis": {
-    "translation": "我推荐这份双人份红屋牛排。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'I'd suggest...' is the polished American server recommendation, and 'porterhouse for two' is a real steakhouse format: one oversized steak carved for a pair.",
-     "evidence": [
-      "A porterhouse contains both filet and strip sections — the answer to her dilemma in a single cut.",
-      "'For two' sizes the steak to the sharing plan she announced."
-     ]
-    },
-    "terms": [
-     {
-      "term": "porterhouse for two",
-      "chinese": "双人份红屋牛排",
-      "ipa": "/ˈpɔrtɚˌhaʊs fɔr tu/",
-      "originalMeaning": "A very large porterhouse steak — a T-bone cut with filet on one side and New York strip on the other — portioned for two people.",
-      "synonyms": [
-       "a porterhouse to share",
-       "the two-person porterhouse"
+    {
+      "id": "06",
+      "text": "I'd suggest the porterhouse for two.",
+      "speaker": "服务员",
+      "ipa": "/aɪd səˈdʒɛs ðə ˈpɔrɾɚˌhaʊs fər ˈtu/",
+      "image": "rednote/live-lep048/06.webp",
+      "sourcePanels": [
+        11
       ],
-      "antonyms": [
-       "a single filet"
-      ],
-      "examples": [
-       "I'd suggest the porterhouse for two.",
-       "They ordered the porterhouse for two."
-      ],
-      "historicalEvolution": "Porterhouses were named for the porter houses (inns serving porter beer) of 19th-century New York, where the big T-bones became famous."
-     },
-     {
-      "term": "suggest",
-      "chinese": "推荐、建议",
-      "ipa": "/səɡˈdʒɛst/",
-      "originalMeaning": "To propose an option for consideration; softer than 'recommend' in service speech.",
-      "synonyms": [
-       "recommend",
-       "propose"
-      ],
-      "antonyms": [
-       "warn against"
-      ],
-      "examples": [
-       "I'd suggest the porterhouse.",
-       "What would you suggest?"
-      ],
-      "historicalEvolution": "From Latin 'suggerere' — 'sub' (from below) plus 'gerere' (to bring): to bring an idea up quietly."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪd səɡˈdʒɛst ðə ˈpɔrtɚˌhaʊs fɔr tu/",
-     "fastIpa": "/aɪd səɡˈdʒɛst ðə ˈpɔrtɚˌhaʊs fɚ tu/",
-     "carefulSpeakerGuide": "I'd sug-GEST / the PORT-er-house / for TWO",
-     "fastSpeechFeatures": [
-      "'for' weakens to /fɚ/ in fluent speech."
-     ],
-     "intonationAndChunking": "I'd suggest the porterhouse for TWO ↘ — dilemma solved in one cut.",
-     "keyDifference": "Only 'for' shrinks."
-    },
-    "naturalSpeechIpa": "/aɪd səɡˈdʒɛst ðə ˈpɔrtɚˌhaʊs fɚ tu/",
-    "grammar": {
-     "structure": "A hedged recommendation: contracted 'would' plus 'suggest' and the object phrase 'the porterhouse for two'.",
-     "points": [
-      {
-       "label": "Advisory 'I'd suggest'",
-       "excerpt": "I'd suggest the porterhouse",
-       "explanation": "The hypothetical 'would' keeps the recommendation an offer, not an instruction — the server's professional softener."
+      "focus": "porterhouse for two",
+      "analysis": {
+        "translation": "我建议你们点双人份的红屋牛排。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural server language; the \"porterhouse for two\" is a classic American steakhouse menu item.",
+          "evidence": [
+            "\"I'd suggest\" is a polite, softened recommendation, common for servers.",
+            "\"porterhouse\" is the standard American name for this cut; in Britain the same cut is often sold as a T-bone or by other names.",
+            "\"for two\" after a dish name is menu shorthand for a portion meant to be shared by two people."
+          ]
+        },
+        "terms": [
+          {
+            "term": "I'd suggest",
+            "chinese": "我建议",
+            "ipa": "/aɪd səˈdʒɛst/",
+            "originalMeaning": "A polite way to give advice or a recommendation, softer than \"You should\"; here, the server recommends a dish.",
+            "synonyms": [
+              "I'd recommend",
+              "I'd go with"
+            ],
+            "antonyms": [
+              "I wouldn't recommend",
+              "I'd avoid"
+            ],
+            "examples": [
+              "If you're flying out Friday, I'd suggest getting to the airport early.",
+              "I'd suggest calling them first instead of just showing up."
+            ],
+            "historicalEvolution": "\"Suggest\" comes from Latin suggerere (to bring up, supply), in English from the 1500s; the softening \"would\" is ordinary modern politeness."
+          },
+          {
+            "term": "porterhouse",
+            "chinese": "红屋牛排（大T骨牛排）",
+            "ipa": "/ˈpɔrtərˌhaʊs/",
+            "originalMeaning": "A large steak cut across the short loin, with a T-shaped bone separating a strip steak on one side from a big piece of tenderloin on the other; here, the server's recommendation.",
+            "synonyms": [
+              "T-bone"
+            ],
+            "antonyms": [],
+            "examples": [
+              "That steakhouse is famous for its dry-aged porterhouse.",
+              "A porterhouse is basically a T-bone with a bigger piece of tenderloin."
+            ],
+            "historicalEvolution": "From \"porterhouse\", a 19th-century American tavern serving porter (a dark beer) and steaks; the exact tavern that named the cut is disputed."
+          },
+          {
+            "term": "for two",
+            "chinese": "双人份",
+            "ipa": "/fər ˈtu/",
+            "originalMeaning": "Of a dish or table, sized for two people; here, a porterhouse meant to be shared.",
+            "synonyms": [
+              "for two people",
+              "to share"
+            ],
+            "antonyms": [
+              "for one",
+              "individual"
+            ],
+            "examples": [
+              "Can we get a table for two by the window?",
+              "The paella for two easily fed three of us."
+            ],
+            "historicalEvolution": "Ordinary use of \"for\" + a number of people, long established in English for tables, rooms and portions."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪd səˈdʒɛst ðə ˈpɔrtərˌhaʊs fɔr ˈtu/",
+          "fastIpa": "/aɪd səˈdʒɛs ðə ˈpɔrɾɚˌhaʊs fər ˈtu/",
+          "carefulSpeakerGuide": "I'd sug-GEST / the POR-ter-house for TWO.",
+          "fastSpeechFeatures": [
+            "\"porterhouse\": the /t/ after /r/ flaps, [ˈpɔrɾɚˌhaʊs].",
+            "\"suggest the\": the final /t/ is usually dropped before /ð/, [səˈdʒɛs ðə].",
+            "\"for\": weak form [fər].",
+            "\"I'd\": the /d/ links straight into \"suggest\", [aɪdsəˈdʒɛst]."
+          ],
+          "intonationAndChunking": "I'd sugGEST ↗ / the PORterhouse for TWO ↘ — the main focus falls on PORTERHOUSE, with a final fall on TWO.",
+          "keyDifference": "Careful speech releases the t in \"suggest\" and \"porter-\"; fluent speech drops the first and flaps the second, [səˈdʒɛs ðə ˈpɔrɾɚ-]."
+        },
+        "grammar": {
+          "structure": "Main clause: subject \"I\" + modal \"'d\" (would) + verb \"suggest\" + object noun phrase \"the porterhouse for two\", where \"for two\" modifies \"porterhouse\".",
+          "points": [
+            {
+              "label": "Would for polite suggestions",
+              "excerpt": "I'd suggest",
+              "explanation": "\"'d\" is \"would\". It turns a direct recommendation into a softer, hypothetical one, which sounds more courteous than \"I suggest\"."
+            },
+            {
+              "label": "Prepositional phrase as postmodifier",
+              "excerpt": "the porterhouse for two",
+              "explanation": "\"For two\" follows the noun and names the size of the dish; together they work like a single menu item."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a friendly server in a black apron leaning toward a couple at a steakhouse table and pointing to an item on their menu, the couple looking interested; warm dim lighting, dark wood interior, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪd səˈdʒɛs ðə ˈpɔrɾɚˌhaʊs fər ˈtu/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a waiter recommending a large porterhouse steak for two to two women at a steakhouse table, warm light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "07",
-   "text": "You get both filet and New York strip in one generous portion.",
-   "speaker": "服务员",
-   "ipa": "/jə ɡɛt boʊθ fɪˈleɪ ən nu jɔrk strɪp ɪn wʌn ˈdʒɛnɚəs ˈpɔrʃən/",
-   "image": "rednote/live-lep048/07.webp",
-   "sourcePanels": [
-    12,
-    13,
-    14
-   ],
-   "focus": "generous portion",
-   "analysis": {
-    "translation": "里面既有菲力，也有纽约客，分量很足。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'You get both...' is the standard American way to present a two-in-one value, and 'generous portion' is menu language for a serving sized to satisfy. The burned-in caption splits the sentence across three panels.",
-     "evidence": [
-      "The porterhouse literally contains both cuts she was torn between — filet and strip on one bone.",
-      "'Generous' reassures the sharing plan: size is the selling point."
-     ]
-    },
-    "terms": [
-     {
-      "term": "generous portion",
-      "chinese": "分量十足的一份",
-      "ipa": "/ˈdʒɛnɚəs ˈpɔrʃən/",
-      "originalMeaning": "A serving notably larger than the minimum; 'generous' praises the size.",
-      "synonyms": [
-       "a big portion",
-       "a hefty serving"
+    {
+      "id": "07",
+      "text": "You get both filet and New York strip in one generous portion.",
+      "speaker": "服务员",
+      "ipa": "/jə ˈɡɛt ˈboʊθ fəˈleɪ ən nu ˈjɔrk ˈstrɪp ɪn ˈwʌn ˈdʒɛnrəs ˈpɔrʃən/",
+      "image": "rednote/live-lep048/07.webp",
+      "sourcePanels": [
+        12,
+        13,
+        14
       ],
-      "antonyms": [
-       "a small portion",
-       "a stingy serving"
-      ],
-      "examples": [
-       "You get both cuts in one generous portion.",
-       "The diner serves generous portions."
-      ],
-      "historicalEvolution": "'Generous' is from Latin 'generosus' (of noble birth) — largeness of spirit became largeness of serving."
-     },
-     {
-      "term": "New York strip",
-      "chinese": "纽约客牛排",
-      "ipa": "/nu jɔrk strɪp/",
-      "originalMeaning": "A boneless steak cut from the short loin, known for a strong beefy flavor and firmer chew than filet.",
-      "synonyms": [
-       "strip steak",
-       "NY strip"
-      ],
-      "antonyms": [
-       "filet",
-       "ribeye"
-      ],
-      "examples": [
-       "You get both filet and New York strip.",
-       "He ordered the New York strip."
-      ],
-      "historicalEvolution": "The cut took New York's name from the city's Delmonico's restaurant era in the 19th century, when it defined American steakhouse fare."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ju ɡɛt boʊθ fɪˈleɪ ənd nu jɔrk strɪp ɪn wʌn ˈdʒɛnɚəs ˈpɔrʃən/",
-     "fastIpa": "/jə ɡɛt boʊθ fɪˈleɪ ən nu jɔrk strɪp ɪn wʌn ˈdʒɛnɚəs ˈpɔrʃən/",
-     "carefulSpeakerGuide": "You get BOTH / fi-LET and New York STRIP / in ONE GEN-er-ous POR-tion",
-     "fastSpeechFeatures": [
-      "'you' and 'and' lighten in fluent speech."
-     ],
-     "intonationAndChunking": "You get both filet and New York strip / in one generous PORtion ↘ — the two-in-one pitch.",
-     "keyDifference": "Fluent delivery shrinks the frame words; both cut names stay full."
-    },
-    "naturalSpeechIpa": "/jə ɡɛt boʊθ fɪˈleɪ ən nu jɔrk strɪp ɪn wʌn ˈdʒɛnɚəs ˈpɔrʃən/",
-    "grammar": {
-     "structure": "Subject 'You' plus 'get' and the coordinated object 'both filet and New York strip', closed by the container phrase 'in one generous portion'.",
-     "points": [
-      {
-       "label": "'Both... and' pairing",
-       "excerpt": "both filet and New York strip",
-       "explanation": "'Both' before the first item and 'and' before the second welds the pair into a single selling point."
+      "focus": "generous portion",
+      "analysis": {
+        "translation": "一份就能同时吃到菲力和纽约客，分量很足。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural American server talk; \"New York strip\" and \"filet\" are American cut names.",
+          "evidence": [
+            "\"You get\" is the casual way to describe what an order includes.",
+            "\"New York strip\" is the American name for the strip loin steak; British menus would call it sirloin.",
+            "\"generous portion\" is a standard menu collocation for a large serving.",
+            "Leaving out articles in \"both filet and New York strip\" treats the cuts as kinds of meat, which is idiomatic here; \"both the filet and the New York strip\" is also fine."
+          ]
+        },
+        "terms": [
+          {
+            "term": "New York strip",
+            "chinese": "纽约客牛排（西冷）",
+            "ipa": "/nu ˈjɔrk ˈstrɪp/",
+            "originalMeaning": "A boneless steak cut from the short loin, firm and beefy; here, the strip side of the porterhouse.",
+            "synonyms": [
+              "strip steak",
+              "strip loin",
+              "Kansas City strip"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'll take the New York strip, medium, with a baked potato.",
+              "A New York strip has more chew than a filet but more flavor."
+            ],
+            "historicalEvolution": "American; usually linked to New York steakhouses such as Delmonico's in the 19th century, but the exact origin of the name is uncertain."
+          },
+          {
+            "term": "generous portion",
+            "chinese": "分量很足",
+            "ipa": "/ˈdʒɛnərəs ˈpɔrʃən/",
+            "originalMeaning": "A serving that is larger than usual; here, the porterhouse is big enough for two. \"Generous\" in its general sense means freely giving.",
+            "synonyms": [
+              "large serving",
+              "hearty portion",
+              "big helping"
+            ],
+            "antonyms": [
+              "small portion",
+              "skimpy serving"
+            ],
+            "examples": [
+              "The diner down the street serves generous portions for the price.",
+              "She gave me a generous portion of pie and sent the rest home with me."
+            ],
+            "historicalEvolution": "\"Generous\" comes from Latin generosus (of noble birth); the sense \"plentiful\" developed in the 1600s and the food collocation is modern."
+          },
+          {
+            "term": "both ... and",
+            "chinese": "既有A也有B",
+            "ipa": "/ˈboʊθ ən/",
+            "originalMeaning": "A paired conjunction stressing that two things are included, not just one; here, the porterhouse gives you two cuts at once.",
+            "synonyms": [
+              "A as well as B",
+              "not only A but also B"
+            ],
+            "antonyms": [
+              "neither A nor B",
+              "either A or B"
+            ],
+            "examples": [
+              "The apartment is close to both the subway and the park.",
+              "She speaks both Spanish and Portuguese at work."
+            ],
+            "historicalEvolution": "\"Both\" comes from Old Norse báðir; the correlative \"both ... and\" has been standard English since Middle English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ju ˈɡɛt ˈboʊθ fɪˈleɪ ænd ˈnu ˈjɔrk ˈstrɪp ɪn ˈwʌn ˈdʒɛnərəs ˈpɔrʃən/",
+          "fastIpa": "/jə ˈɡɛt ˈboʊθ fəˈleɪ ən nu ˈjɔrk ˈstrɪp ɪn ˈwʌn ˈdʒɛnrəs ˈpɔrʃən/",
+          "carefulSpeakerGuide": "you GET / BOTH fi-LAY / and new YORK STRIP / in ONE GEN-er-ous POR-tion.",
+          "fastSpeechFeatures": [
+            "\"You\": weak form [jə] before the stressed verb.",
+            "\"and New\": the weak [ən] merges with the /n/ of \"New\", [ən nu].",
+            "\"generous\": the middle vowel drops, [ˈdʒɛnrəs].",
+            "\"get both\": the /t/ is unreleased before /b/, [ˈɡɛt̚ ˈboʊθ].",
+            "\"New\": General American [nu], without a /j/ glide."
+          ],
+          "intonationAndChunking": "You get BOTH fiLET ↗ / and New York STRIP ↗ / in ONE GENerous PORtion ↘ — a two-item list, then the main fall; focus on BOTH and ONE.",
+          "keyDifference": "Careful speech lays out each cut separately; fluent speech reduces \"you\", \"and\" and \"generous\" and moves fast to the stressed ONE and PORTION."
+        },
+        "grammar": {
+          "structure": "Main clause: subject \"You\" (generic) + verb \"get\" + object \"both filet and New York strip\" (correlative coordination) + prepositional phrase \"in one generous portion\".",
+          "points": [
+            {
+              "label": "Generic you",
+              "excerpt": "You get",
+              "explanation": "\"You\" here means anyone who orders it, not only this customer; \"get\" means receive. It is the conversational way to describe what an item includes."
+            },
+            {
+              "label": "Correlative conjunction both ... and",
+              "excerpt": "both filet and New York strip",
+              "explanation": "\"Both\" signals that two items follow and stresses that you get the pair together; the nouns are used without articles as kinds of meat."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 overhead close-up of a large sliced porterhouse steak on a cast-iron platter, the T-bone dividing the tender filet from the strip, set between two plates at a steakhouse table while a server's hand gestures toward each side; warm, moody lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jə ˈɡɛt ˈboʊθ fəˈleɪ ən nu ˈjɔrk ˈstrɪp ɪn ˈwʌn ˈdʒɛnrəs ˈpɔrʃən/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a waiter describing a large porterhouse steak containing two different cuts to two women at a steakhouse, warm light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "08",
-   "text": "Let's do that.",
-   "speaker": "女顾客",
-   "ipa": "/lɛts du ðæt/",
-   "image": "rednote/live-lep048/08.webp",
-   "sourcePanels": [
-    15
-   ],
-   "focus": "do that",
-   "analysis": {
-    "translation": "那就点这个。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Let's do that' is the standard American acceptance of a suggested plan, brisk and final.",
-     "evidence": [
-      "'Let's' includes her companion in the decision — one word of consultation.",
-      "The phrase accepts the whole porterhouse proposal without repeating it."
-     ]
-    },
-    "terms": [
-     {
-      "term": "do that",
-      "chinese": "就这么办、就点那个",
-      "ipa": "/du ðæt/",
-      "originalMeaning": "To carry out the proposed plan; in 'Let's do that', to accept a suggestion wholesale.",
-      "synonyms": [
-       "go with that",
-       "do it"
+    {
+      "id": "08",
+      "text": "Let's do that.",
+      "speaker": "女顾客",
+      "ipa": "/lɛts ˈdu ˈðæt̚/",
+      "image": "rednote/live-lep048/08.webp",
+      "sourcePanels": [
+        15
       ],
-      "antonyms": [
-       "skip that"
-      ],
-      "examples": [
-       "Let's do that.",
-       "A porterhouse for two? Let's do that."
-      ],
-      "historicalEvolution": "'That' pointing at an entire proposal is conversation's standard compression — the plan becomes one word."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/lɛts du ðæt/",
-     "fastIpa": "/lɛts du ðæt/",
-     "carefulSpeakerGuide": "Let's DO that",
-     "fastSpeechFeatures": [
-      "A quick, bright rhythm — decision energy."
-     ],
-     "intonationAndChunking": "Let's do THAT ↘ — proposal accepted.",
-     "keyDifference": "Nothing to reduce."
-    },
-    "naturalSpeechIpa": "/lɛts du ðæt/",
-    "grammar": {
-     "structure": "The hortative 'Let's' (let us) plus the base verb 'do' and the anaphoric object 'that'.",
-     "points": [
-      {
-       "label": "'Let's' for joint decisions",
-       "excerpt": "Let's do that",
-       "explanation": "'Let's' proposes an action for the speaker's group — the companion is included without being asked twice."
+      "focus": "do that",
+      "analysis": {
+        "translation": "那就点这个吧。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural and common everywhere for accepting a suggestion; especially frequent in American ordering talk but not unique to it.",
+          "evidence": [
+            "\"Let's do that\" is the standard casual way to agree to a proposal.",
+            "\"do\" here stands for \"order\", a common American use of \"do\" for choosing food or plans."
+          ]
+        },
+        "terms": [
+          {
+            "term": "Let's do that.",
+            "chinese": "就这么办吧",
+            "ipa": "/ˈlɛts ˈdu ˈðæt/",
+            "originalMeaning": "A casual way to accept a suggestion or plan; here, she agrees to order the porterhouse.",
+            "synonyms": [
+              "Sounds good.",
+              "Let's go with that.",
+              "We'll take it."
+            ],
+            "antonyms": [
+              "Let's not.",
+              "Maybe something else."
+            ],
+            "examples": [
+              "Tacos tonight? Yeah, let's do that.",
+              "If Saturday works for everyone, let's do that."
+            ],
+            "historicalEvolution": "\"Let's\" is a contraction of \"let us\", in use since the 1500s; \"do\" standing for a chosen activity or dish is modern colloquial usage."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/lɛts ˈdu ˈðæt/",
+          "fastIpa": "/lɛts ˈdu ˈðæt̚/",
+          "carefulSpeakerGuide": "let's DO THAT.",
+          "fastSpeechFeatures": [
+            "\"that\": the final /t/ is unreleased or glottalized at the end, [ðæt̚].",
+            "\"Let's\": one tight syllable, with the /ts/ cluster running into \"do\"."
+          ],
+          "intonationAndChunking": "Let's do THAT ↘ — one chunk with a fall; focus on THAT (the suggested option).",
+          "keyDifference": "Careful speech releases the final t of \"that\"; fluent speech stops it silently and puts the stress squarely on THAT."
+        },
+        "grammar": {
+          "structure": "First-person plural imperative: \"Let's\" + base verb \"do\" + object pronoun \"that\".",
+          "points": [
+            {
+              "label": "Let's + base verb (suggestion)",
+              "excerpt": "Let's do that",
+              "explanation": "\"Let's\" makes a suggestion that includes the speaker. \"That\" refers back to the server's recommendation, and \"do\" means choose or order it."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a smiling woman at a steakhouse table closing her menu and handing it to a server, her companion nodding beside her; warm amber lighting, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/lɛts ˈdu ˈðæt̚/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of two women at a steakhouse nodding together to accept the waiter's suggestion, warm light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "09",
-   "text": "How would you like it cooked?",
-   "speaker": "服务员",
-   "ipa": "/haʊ wʊdʒə laɪk ɪt kʊkt/",
-   "image": "rednote/live-lep048/09.webp",
-   "sourcePanels": [
-    17
-   ],
-   "focus": "like it cooked",
-   "analysis": {
-    "translation": "您想要几分熟？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — this is the exact set question of every American steakhouse, asked the moment a steak is ordered.",
-     "evidence": [
-      "'It' is the steak; 'cooked' covers the doneness scale from rare to well done.",
-      "The polite 'would you like' frame dresses a technical question in service courtesy."
-     ]
-    },
-    "terms": [
-     {
-      "term": "like it cooked",
-      "chinese": "想要（牛排）做成几分熟",
-      "ipa": "/laɪk ɪt kʊkt/",
-      "originalMeaning": "To want a steak prepared to a stated degree of doneness; 'have/get it cooked' patterns describe preparation.",
-      "synonyms": [
-       "want it done",
-       "like it prepared"
+    {
+      "id": "09",
+      "text": "How would you like it cooked?",
+      "speaker": "服务员",
+      "ipa": "/haʊ wʊdʒə ˈlaɪkɪt ˈkʊkt/",
+      "image": "rednote/live-lep048/09.webp",
+      "sourcePanels": [
+        17
       ],
-      "antonyms": [],
-      "examples": [
-       "How would you like it cooked?",
-       "I like it cooked medium rare."
-      ],
-      "historicalEvolution": "The pattern 'want/like something done' — adjective-like participle after the object — is an old English causative frame."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/haʊ wʊd ju laɪk ɪt kʊkt/",
-     "fastIpa": "/haʊ wʊdʒə laɪk ɪt kʊkt/",
-     "carefulSpeakerGuide": "HOW would you LIKE it COOKED?",
-     "fastSpeechFeatures": [
-      "'would you' fuses toward /wʊdʒə/ in fluent speech."
-     ],
-     "intonationAndChunking": "How would you like it COOKED? ↗ — the ritual question.",
-     "keyDifference": "Fluent delivery fuses the frame; the key word 'cooked' stays full."
-    },
-    "naturalSpeechIpa": "/haʊ wʊdʒə laɪk ɪt kʊkt/",
-    "grammar": {
-     "structure": "A wh-question: 'How' plus 'would you like' plus object 'it' and the participle 'cooked' as its complement.",
-     "points": [
-      {
-       "label": "Object plus participle",
-       "excerpt": "like it cooked",
-       "explanation": "'Like it cooked' packs 'like it to be cooked' into three words — the standard service compression."
+      "focus": "like it cooked",
+      "analysis": {
+        "translation": "您想要几分熟的？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — the standard server question about doneness in every English-speaking country.",
+          "evidence": [
+            "\"How would you like it cooked?\" is the usual fixed question; servers also shorten it to \"How would you like that?\"",
+            "\"would like\" is the polite form expected from staff."
+          ]
+        },
+        "terms": [
+          {
+            "term": "How would you like it cooked?",
+            "chinese": "您想要几分熟？",
+            "ipa": "/ˈhaʊ wʊd ju ˈlaɪk ɪt ˈkʊkt/",
+            "originalMeaning": "The standard question asking how well done a customer wants meat or eggs; here, the server asks about the steak's doneness.",
+            "synonyms": [
+              "How would you like that?",
+              "What temperature would you like?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "How would you like your eggs cooked, scrambled or over easy?",
+              "The waiter asked how I'd like my burger cooked, and I said medium."
+            ],
+            "historicalEvolution": "Built from ordinary \"would like\" (polite want) and the pattern like + object + past participle; standard restaurant phrasing in modern English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/haʊ wʊd ju ˈlaɪk ɪt ˈkʊkt/",
+          "fastIpa": "/haʊ wʊdʒə ˈlaɪkɪt ˈkʊkt/",
+          "carefulSpeakerGuide": "how would you LIKE it COOKED?",
+          "fastSpeechFeatures": [
+            "\"would you\": /d/ + /j/ coalesce into [dʒ], [wʊdʒə].",
+            "\"like it\": the /k/ links into \"it\", [ˈlaɪkɪt].",
+            "\"it cooked\": the /t/ of \"it\" is unreleased before /k/."
+          ],
+          "intonationAndChunking": "How would you LIKE it COOKED? ↘ — a single wh-question with a fall; focus on COOKED.",
+          "keyDifference": "Careful speech separates \"would you\"; fluent speech says \"wouldja\" and links \"like-it\", leaving only LIKE and COOKED strong."
+        },
+        "grammar": {
+          "structure": "Wh-question: \"How\" + modal \"would\" + subject \"you\" + verb \"like\" + object \"it\" + past participle \"cooked\" as object complement.",
+          "points": [
+            {
+              "label": "like + object + past participle",
+              "excerpt": "like it cooked",
+              "explanation": "The participle \"cooked\" describes the result wanted for \"it\" (the steak): the customer doesn't cook it, the kitchen does. \"How\" asks about the manner of that result."
+            },
+            {
+              "label": "Would like for polite requests",
+              "excerpt": "would you like",
+              "explanation": "\"Would like\" is the polite form of \"want\"; \"How do you want it cooked?\" is also heard but sounds more casual."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a server with a small notepad and pen, standing at a steakhouse table and looking attentively at a seated couple awaiting their answer; warm low lighting, dark wood booths in the background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/haʊ wʊdʒə ˈlaɪkɪt ˈkʊkt/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a waiter with a notepad asking two women how they would like their steak cooked, warm steakhouse light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "10",
-   "text": "Medium rare.",
-   "speaker": "女顾客",
-   "ipa": "/ˈmidiəm rɛr/",
-   "image": "rednote/live-lep048/10.webp",
-   "sourcePanels": [
-    18
-   ],
-   "focus": "Medium rare",
-   "analysis": {
-    "translation": "三分熟。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'medium rare' is the center of the American doneness scale: a warm red center, the connoisseur's default.",
-     "evidence": [
-      "The scale runs rare, medium rare, medium, medium well, well done — two-word answers are the ritual.",
-      "Her instant answer shows she knows her steak vocabulary even while torn on cuts."
-     ]
-    },
-    "terms": [
-     {
-      "term": "Medium rare",
-      "chinese": "三分熟",
-      "ipa": "/ˈmidiəm rɛr/",
-      "originalMeaning": "Cooked so the center is warm and red, the outside seared — the most recommended doneness for quality steaks.",
-      "synonyms": [
-       "rare-plus",
-       "a warm red center"
+    {
+      "id": "10",
+      "text": "Medium rare.",
+      "speaker": "女顾客",
+      "ipa": "/ˈmidjəm ˈrɛr/",
+      "image": "rednote/live-lep048/10.webp",
+      "sourcePanels": [
+        18
       ],
-      "antonyms": [
-       "well done",
-       "medium well"
-      ],
-      "examples": [
-       "Medium rare.",
-       "Order the porterhouse medium rare."
-      ],
-      "historicalEvolution": "The doneness scale was standardized in French-influenced kitchens; American steakhouses made 'medium rare' the connoisseur's badge."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈmidiəm rɛr/",
-     "fastIpa": "/ˈmidiəm rɛr/",
-     "carefulSpeakerGuide": "ME-di-um RARE",
-     "fastSpeechFeatures": [
-      "Two calm beats — a connoisseur's answer, no hesitation."
-     ],
-     "intonationAndChunking": "Medium RARE ↘ — the expected answer, delivered flatly.",
-     "keyDifference": "No reduction; the term is the answer."
-    },
-    "naturalSpeechIpa": "/ˈmidiəm rɛr/",
-    "grammar": {
-     "structure": "A two-word adjective phrase functioning as a complete answer.",
-     "points": [
-      {
-       "label": "Term as answer",
-       "excerpt": "Medium rare.",
-       "explanation": "The missing frame — 'I'd like it...' — is the server's own question, quoted back by the answer."
+      "focus": "Medium rare",
+      "analysis": {
+        "translation": "三分熟。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — the standard one-phrase answer to the doneness question everywhere.",
+          "evidence": [
+            "\"Medium rare\" alone answers \"How would you like it cooked?\" without repeating the verb; it is often written \"medium-rare\"."
+          ]
+        },
+        "terms": [
+          {
+            "term": "medium rare",
+            "chinese": "三分熟",
+            "ipa": "/ˈmidiəm ˈrɛr/",
+            "originalMeaning": "Steak cooked so the outside is browned and the center is warm and red; here, her doneness choice. It sits between rare and medium.",
+            "synonyms": [
+              "medium-rare"
+            ],
+            "antonyms": [
+              "well done",
+              "medium well"
+            ],
+            "examples": [
+              "I always order my burger medium rare, if they'll do it.",
+              "Pull the steak off the grill at 130 degrees for medium rare."
+            ],
+            "historicalEvolution": "\"Rare\" in this sense comes from Middle English rere (lightly cooked, of eggs), unrelated to \"rare\" meaning uncommon; the graded scale with \"medium rare\" became standard in the 20th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈmidiəm ˈrɛr/",
+          "fastIpa": "/ˈmidjəm ˈrɛr/",
+          "carefulSpeakerGuide": "ME-di-um RARE.",
+          "fastSpeechFeatures": [
+            "\"medium\": often compressed to two syllables, [ˈmidjəm].",
+            "\"rare\": fully rhotic, [rɛr], with the final /r/ clearly pronounced."
+          ],
+          "intonationAndChunking": "MEdium RARE ↘ — one chunk, falling on RARE, which carries the focus.",
+          "keyDifference": "Careful speech gives \"medium\" three syllables; quick speech can squeeze it toward \"MEED-yum\" while RARE stays strong."
+        },
+        "grammar": {
+          "structure": "Elliptical answer: adjective phrase \"Medium rare\" standing for \"I'd like it cooked medium rare\".",
+          "points": [
+            {
+              "label": "Ellipsis in a short answer",
+              "excerpt": "Medium rare",
+              "explanation": "Only the new information is given; the rest of the sentence is recovered from the server's question. \"Medium\" modifies \"rare\", naming a point between two levels."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a woman at a steakhouse table answering a server with a confident smile, the server writing on a notepad; on a nearby table a sliced steak shows a warm pink-red center; warm natural restaurant lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmidjəm ˈrɛr/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman at a steakhouse answering the doneness question without hesitation, warm light, close-up, no text or logos."
-   }
-  },
-  {
-   "id": "11",
-   "text": "That's a warm red center, right?",
-   "speaker": "女顾客",
-   "ipa": "/ðæts ə wɔrm rɛd ˈsɛntɚ raɪt/",
-   "image": "rednote/live-lep048/11.webp",
-   "sourcePanels": [
-    19
-   ],
-   "focus": "warm red center",
-   "analysis": {
-    "translation": "就是里面温热、中心还是红色，对吧？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — reciting the textbook description back as a check is a natural learner's move, and 'warm red center' is the official American definition of medium rare.",
-     "evidence": [
-      "Steak doneness in the US is taught by center color and temperature — her phrase is the manual's own.",
-      "The tag 'right?' invites confirmation without exposing uncertainty."
-     ]
-    },
-    "terms": [
-     {
-      "term": "warm red center",
-      "chinese": "温热的红色中心",
-      "ipa": "/wɔrm rɛd ˈsɛntɚ/",
-      "originalMeaning": "The interior of a medium-rare steak: red in color but warmed through, the standard doneness description.",
-      "synonyms": [
-       "a warm red middle",
-       "red and warm inside"
+    {
+      "id": "11",
+      "text": "That's a warm red center, right?",
+      "speaker": "女顾客",
+      "ipa": "/ðætsə ˈwɔrm ˈrɛd ˈsɛnɚ ˈraɪt/",
+      "image": "rednote/live-lep048/11.webp",
+      "sourcePanels": [
+        19
       ],
-      "antonyms": [
-       "a cool blue center",
-       "no pink left"
-      ],
-      "examples": [
-       "That's a warm red center, right?",
-       "Medium rare means a warm red center."
-      ],
-      "historicalEvolution": "American steak guides standardized center descriptions in the 20th century so diners could order without numbers."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ðæts ə wɔrm rɛd ˈsɛntɚ raɪt/",
-     "fastIpa": "/ðæts ə wɔrm rɛd ˈsɛntɚ raɪt/",
-     "carefulSpeakerGuide": "That's a WARM RED CEN-ter, / RIGHT?",
-     "fastSpeechFeatures": [
-      "The tag 'right?' rises — a confirmation request, not new information."
-     ],
-     "intonationAndChunking": "That's a warm red CENter, right? ↗ — knowledge checked against the expert.",
-     "keyDifference": "No notable reduction."
-    },
-    "naturalSpeechIpa": "/ðæts ə wɔrm rɛd ˈsɛntɚ raɪt/",
-    "grammar": {
-     "structure": "A statement clause 'That's a warm red center' plus the tag question 'right?'.",
-     "points": [
-      {
-       "label": "Tag 'right?'",
-       "excerpt": "center, right?",
-       "explanation": "The informal tag asks the listener to ratify the statement — lighter than a full 'is that right?' question."
+      "focus": "warm red center",
+      "analysis": {
+        "translation": "就是中间是温热的红色，对吧？",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural; \"warm red center\" is the phrase American steakhouses and doneness charts use for medium rare, and \"center\" is the American spelling.",
+          "evidence": [
+            "\"warm red center\" matches the standard American doneness description (rare = cool red center, medium rare = warm red center, medium = warm pink center).",
+            "The tag \"right?\" is the common casual way to check a fact.",
+            "\"That's\" refers back to \"medium rare\" as a term being defined."
+          ]
+        },
+        "terms": [
+          {
+            "term": "warm red center",
+            "chinese": "中心温热、呈红色",
+            "ipa": "/ˈwɔrm ˈrɛd ˈsɛntər/",
+            "originalMeaning": "The standard description of medium-rare steak: the inside is red and warm, not cold; here, she checks that this is what medium rare means.",
+            "synonyms": [
+              "pink-red middle"
+            ],
+            "antonyms": [
+              "no pink",
+              "cooked through"
+            ],
+            "examples": [
+              "Our menu describes medium rare as a warm red center.",
+              "If you want a warm red center, take it off the grill a little early."
+            ],
+            "historicalEvolution": "A descriptive phrase from 20th-century American restaurant and meat-industry doneness charts."
+          },
+          {
+            "term": "right? (tag)",
+            "chinese": "……对吧？",
+            "ipa": "/raɪt/",
+            "originalMeaning": "A tag added to a statement to ask for confirmation; here, she checks her understanding of medium rare.",
+            "synonyms": [
+              "isn't it?",
+              "correct?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The meeting's at three, right?",
+              "You've been here before, right?"
+            ],
+            "historicalEvolution": "From \"right\" meaning correct; its use as an all-purpose confirmation tag is common in modern colloquial English, especially American."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ðæts ə ˈwɔrm ˈrɛd ˈsɛntər | ˈraɪt/",
+          "fastIpa": "/ðætsə ˈwɔrm ˈrɛd ˈsɛnɚ ˈraɪt/",
+          "carefulSpeakerGuide": "that's a WARM RED CEN-ter, / RIGHT?",
+          "fastSpeechFeatures": [
+            "\"center\": the /t/ after /n/ often drops, [ˈsɛnɚ].",
+            "\"That's a\": links into [ðætsə].",
+            "\"red center\": the /d/ is unreleased before /s/."
+          ],
+          "intonationAndChunking": "That's a WARM RED CENter ↘ / RIGHT? ↗ — a statement fall, then a confirming rise on the tag; focus on WARM RED.",
+          "keyDifference": "Careful speech pronounces the t in \"center\"; fluent American speech often says \"cenner\" [ˈsɛnɚ] and links \"that's-a\"."
+        },
+        "grammar": {
+          "structure": "Main clause: subject \"That\" + contracted \"'s\" + complement \"a warm red center\" + confirmation tag \"right?\".",
+          "points": [
+            {
+              "label": "Confirmation tag",
+              "excerpt": "right?",
+              "explanation": "\"Right?\" turns the statement into a request for confirmation, simpler than the formal tag \"isn't it?\" and more common in casual talk."
+            },
+            {
+              "label": "Stacked adjectives",
+              "excerpt": "a warm red center",
+              "explanation": "Two adjectives modify \"center\": temperature before color, the usual English order."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a sliced medium-rare steak on a white plate showing a browned crust and a warm red center, a woman's hand gesturing toward it in a softly blurred steakhouse; warm overhead lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðætsə ˈwɔrm ˈrɛd ˈsɛnɚ ˈraɪt/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman at a steakhouse checking her understanding of medium rare with the waiter, warm light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "12",
-   "text": "Does that work for both of you?",
-   "speaker": "服务员",
-   "ipa": "/dʌz ðæt wɚk fɚ boʊθ əv jə/",
-   "image": "rednote/live-lep048/12.webp",
-   "sourcePanels": [
-    20
-   ],
-   "focus": "work for",
-   "analysis": {
-    "translation": "你们两位都可以接受这个熟度吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Does that work for you?' is the standard American acceptability check, used for times, prices, and steak doneness alike.",
-     "evidence": [
-      "A shared steak means one doneness for two palates — the check is necessary, not decorative.",
-      "'Work for' asks about suitability, not employment — the phrase's everyday double life."
-     ]
-    },
-    "terms": [
-     {
-      "term": "work for",
-      "chinese": "对……可行、……能接受",
-      "ipa": "/wɚk fɔr/",
-      "originalMeaning": "To be acceptable or suitable for someone; 'Does that work for you?' checks agreement.",
-      "synonyms": [
-       "suit",
-       "be okay with"
+    {
+      "id": "12",
+      "text": "Does that work for both of you?",
+      "speaker": "服务员",
+      "ipa": "/dəz ðæt ˈwɝk fər ˈboʊθ əv jə/",
+      "image": "rednote/live-lep048/12.webp",
+      "sourcePanels": [
+        20
       ],
-      "antonyms": [
-       "not work for"
-      ],
-      "examples": [
-       "Does that work for both of you?",
-       "Thursday works for me."
-      ],
-      "historicalEvolution": "'Work' in the 'function acceptably' sense grew with machines and schedules in the industrial age."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/dʌz ðæt wɚk fɔr boʊθ əv ju/",
-     "fastIpa": "/dʌz ðæt wɚk fɚ boʊθ əv jə/",
-     "carefulSpeakerGuide": "Does that WORK / for BOTH of you?",
-     "fastSpeechFeatures": [
-      "'for' and 'you' lighten in fluent speech."
-     ],
-     "intonationAndChunking": "Does that work for BOTH of you? ↗ — a shared steak needs two yeses.",
-     "keyDifference": "Fluent delivery shrinks the small words; 'both' stays stressed."
-    },
-    "naturalSpeechIpa": "/dʌz ðæt wɚk fɚ boʊθ əv jə/",
-    "grammar": {
-     "structure": "A yes/no question with 'does' inverted, subject 'that' (the doneness), verb 'work', and the beneficiary phrase 'for both of you'.",
-     "points": [
-      {
-       "label": "Group beneficiary 'both of you'",
-       "excerpt": "for both of you",
-       "explanation": "'Both of you' makes the check collective — one answer must cover two diners."
+      "focus": "work for",
+      "analysis": {
+        "translation": "两位都可以吗？",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural; \"work for\" in the sense of \"suit\" or \"be acceptable to\" is a characteristically American usage, now spreading elsewhere.",
+          "evidence": [
+            "\"Does that work for you?\" is the everyday American way to ask whether something suits someone.",
+            "\"both of you\" makes sure each diner agrees, appropriate since they are sharing.",
+            "A British server might say \"Is that all right for both of you?\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "work for (someone)",
+            "chinese": "对（某人）合适，行得通",
+            "ipa": "/ˈwɝk fɔr/",
+            "originalMeaning": "To be acceptable or convenient for someone; here, the server checks that medium rare suits both diners.",
+            "synonyms": [
+              "suit",
+              "be OK with",
+              "be good for"
+            ],
+            "antonyms": [
+              "not work for",
+              "be a problem for"
+            ],
+            "examples": [
+              "Does Tuesday at ten work for you?",
+              "That plan doesn't really work for me, but let's keep talking."
+            ],
+            "historicalEvolution": "An extension of \"work\" meaning to function successfully; \"work for someone\" in the sense of suit became common in American English in the late 20th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/dʌz ˈðæt ˈwɝk fɔr ˈboʊθ əv ju/",
+          "fastIpa": "/dəz ðæt ˈwɝk fər ˈboʊθ əv jə/",
+          "carefulSpeakerGuide": "does THAT WORK for / BOTH of you?",
+          "fastSpeechFeatures": [
+            "\"Does\": weak form [dəz] at the start of the question.",
+            "\"for\": weak form [fər].",
+            "\"both of\": [θ] links into the weak [əv].",
+            "\"that work\": the /t/ is unreleased before /w/."
+          ],
+          "intonationAndChunking": "Does that WORK for / BOTH of you? ↗ — a yes/no rise, with focus on BOTH.",
+          "keyDifference": "Careful speech gives \"does\", \"for\" and \"you\" full vowels; fluent speech reduces all three and leans on WORK and BOTH."
+        },
+        "grammar": {
+          "structure": "Yes/no question: auxiliary \"Does\" + subject \"that\" + verb \"work\" + prepositional phrase \"for both of you\".",
+          "points": [
+            {
+              "label": "Yes/no question with do-support",
+              "excerpt": "Does that work",
+              "explanation": "\"Work\" is a lexical verb, so the question needs \"does\" before the subject; \"that\" refers to the medium-rare choice."
+            },
+            {
+              "label": "both of + object pronoun",
+              "excerpt": "both of you",
+              "explanation": "Before a pronoun, \"both\" needs \"of\" (\"both of you\", not \"both you\"); it addresses each of the two diners."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a server at a steakhouse table looking from one diner to the other with a questioning smile, both diners nodding; warm evening lighting, wine glasses on the table. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dəz ðæt ˈwɝk fər ˈboʊθ əv jə/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a waiter checking with both women at a steakhouse table that one doneness suits them both, warm light, wide shot, no text or logos."
-   }
-  },
-  {
-   "id": "13",
-   "text": "Absolutely.",
-   "speaker": "女顾客",
-   "ipa": "/ˌæbsəˈlutli/",
-   "image": "rednote/live-lep048/13.webp",
-   "sourcePanels": [
-    21
-   ],
-   "focus": "Absolutely",
-   "analysis": {
-    "translation": "当然可以。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Absolutely' is the emphatic American yes, stronger than 'yes' and warmer than 'of course' in service exchanges.",
-     "evidence": [
-      "It answers for both of them with total confidence.",
-      "The word returns later from the server — a shared enthusiasm marker in this scene."
-     ]
-    },
-    "terms": [
-     {
-      "term": "Absolutely",
-      "chinese": "当然、完全可以",
-      "ipa": "/ˌæbsəˈlutli/",
-      "originalMeaning": "An emphatic, unqualified yes.",
-      "synonyms": [
-       "definitely",
-       "of course"
+    {
+      "id": "13",
+      "text": "Absolutely.",
+      "speaker": "女顾客",
+      "ipa": "/ˌæbsəˈluʔli/",
+      "image": "rednote/live-lep048/13.webp",
+      "sourcePanels": [
+        21
       ],
-      "antonyms": [
-       "absolutely not",
-       "not at all"
-      ],
-      "examples": [
-       "Does that work for both of you? — Absolutely.",
-       "Absolutely, we'd love that."
-      ],
-      "historicalEvolution": "From Latin 'absolutus' (freed, complete) — an absolute yes is one with nothing held back."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˌæbsəˈlutli/",
-     "fastIpa": "/ˌæbsəˈlutli/",
-     "carefulSpeakerGuide": "Ab-so-LUTE-ly",
-     "fastSpeechFeatures": [
-      "A bright, full fall — enthusiasm in four syllables."
-     ],
-     "intonationAndChunking": "AbsoLUTely ↘ — both palates agree.",
-     "keyDifference": "No reduction; emphasis needs the full word."
-    },
-    "naturalSpeechIpa": "/ˌæbsəˈlutli/",
-    "grammar": {
-     "structure": "A single adverb functioning as a complete affirmative answer.",
-     "points": [
-      {
-       "label": "Adverb as emphatic answer",
-       "excerpt": "Absolutely.",
-       "explanation": "The missing clause — 'that works for us' — is entirely given by his question."
+      "focus": "Absolutely",
+      "analysis": {
+        "translation": "当然可以。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural, enthusiastic yes in all varieties; very frequent in American speech.",
+          "evidence": [
+            "\"Absolutely\" alone is a strong, friendly way to say yes, warmer than a plain \"yes\"."
+          ]
+        },
+        "terms": [
+          {
+            "term": "absolutely",
+            "chinese": "当然，完全没问题",
+            "ipa": "/ˌæbsəˈlutli/",
+            "originalMeaning": "Used alone, an emphatic \"yes\" or \"I completely agree\"; here, she confirms medium rare works for both of them. As an adverb it means completely.",
+            "synonyms": [
+              "definitely",
+              "for sure",
+              "of course"
+            ],
+            "antonyms": [
+              "absolutely not",
+              "no way"
+            ],
+            "examples": [
+              "Can you help me move on Saturday? Absolutely.",
+              "Should we leave early to beat traffic? Absolutely."
+            ],
+            "historicalEvolution": "From \"absolute\" (Latin absolutus, unrestricted); the adverb dates from the 1400s, and its use as a one-word emphatic yes became common in the 20th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˌæbsəˈlutli/",
+          "fastIpa": "/ˌæbsəˈluʔli/",
+          "carefulSpeakerGuide": "ab-so-LUTE-ly.",
+          "fastSpeechFeatures": [
+            "\"absolutely\": the /t/ before /l/ is often glottalized, [ˌæbsəˈluʔli].",
+            "\"-so-\": the second syllable reduces to schwa, [sə]."
+          ],
+          "intonationAndChunking": "abso LUTEly ↘ — one word with a high fall on LUTE; the whole word is the focus.",
+          "keyDifference": "Careful speech releases the t; fluent speech often replaces it with a glottal stop, \"abso-LU'-ly\"."
+        },
+        "grammar": {
+          "structure": "Single-word reply: the adverb \"Absolutely\" standing for \"Yes, that absolutely works.\"",
+          "points": [
+            {
+              "label": "Adverb as a one-word answer",
+              "excerpt": "Absolutely",
+              "explanation": "A degree adverb used alone works as an emphatic yes; the rest of the answer is understood from the question."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a woman at a steakhouse table giving an enthusiastic nod and a smile to an off-camera server, her partner smiling beside her; warm low lighting, soft bokeh of candles behind. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌæbsəˈluʔli/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman at a steakhouse answering with an enthusiastic nod for herself and her companion, warm light, close-up, no text or logos."
-   }
-  },
-  {
-   "id": "14",
-   "text": "Does it come with sides?",
-   "speaker": "女顾客",
-   "ipa": "/dʌz ɪt kʌm wɪð saɪdz/",
-   "image": "rednote/live-lep048/14.webp",
-   "sourcePanels": [
-    22
-   ],
-   "focus": "come with sides",
-   "analysis": {
-    "translation": "这份牛排包含配菜吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Does it come with...?' is the standard American question about what a menu price includes.",
-     "evidence": [
-      "'Sides' is the universal short form of 'side dishes' in American restaurants.",
-      "At steakhouses, sides are famously à la carte — her question is financially wise."
-     ]
-    },
-    "terms": [
-     {
-      "term": "come with sides",
-      "chinese": "包含配菜",
-      "ipa": "/kʌm wɪð saɪdz/",
-      "originalMeaning": "To include side dishes in the price; 'sides' is short for side dishes.",
-      "synonyms": [
-       "include sides",
-       "be served with sides"
+    {
+      "id": "14",
+      "text": "Does it come with sides?",
+      "speaker": "女顾客",
+      "ipa": "/dəzɪt ˈkʌm wɪð ˈsaɪdz/",
+      "image": "rednote/live-lep048/14.webp",
+      "sourcePanels": [
+        22
       ],
-      "antonyms": [
-       "sides are extra"
-      ],
-      "examples": [
-       "Does it come with sides?",
-       "The steak doesn't come with sides here."
-      ],
-      "historicalEvolution": "'Side' dishes were named for their place beside the main plate; the clipped 'sides' is modern restaurant shorthand."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/dʌz ɪt kʌm wɪð saɪdz/",
-     "fastIpa": "/dʌz ɪt kʌm wɪð saɪdz/",
-     "carefulSpeakerGuide": "Does it COME with SIDES?",
-     "fastSpeechFeatures": [
-      "A practical rise — money rides on the answer."
-     ],
-     "intonationAndChunking": "Does it come with SIDES? ↗ — the inclusion question.",
-     "keyDifference": "No reduction; the question is compact already."
-    },
-    "naturalSpeechIpa": "/dʌz ɪt kʌm wɪð saɪdz/",
-    "grammar": {
-     "structure": "A yes/no question with 'does' plus the phrasal pattern 'come with' and its object 'sides'.",
-     "points": [
-      {
-       "label": "'Come with' in questions",
-       "excerpt": "Does it come with sides",
-       "explanation": "The inclusion verb inverts like any other: 'does it come with' — never 'does it comes with'."
+      "focus": "come with sides",
+      "analysis": {
+        "translation": "这个配不配配菜？",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural; \"sides\" for side dishes and \"come with\" for what's included are standard American restaurant English.",
+          "evidence": [
+            "\"come with\" is the usual phrasal verb for what is included in an order.",
+            "\"sides\" (short for side dishes) is very American; British speakers more often say \"side dishes\" or \"Does it come with anything?\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "come with",
+            "chinese": "附带，配有",
+            "ipa": "/ˈkʌm wɪð/",
+            "originalMeaning": "To be included with something, at no extra charge; here, she asks whether the steak includes side dishes.",
+            "synonyms": [
+              "include",
+              "be served with"
+            ],
+            "antonyms": [
+              "be sold separately",
+              "cost extra"
+            ],
+            "examples": [
+              "Does the phone come with a charger?",
+              "The burger comes with fries or a salad."
+            ],
+            "historicalEvolution": "A natural combination of \"come\" and \"with\" in the sense of accompanying; its commercial use for what a product includes is modern."
+          },
+          {
+            "term": "side",
+            "chinese": "配菜",
+            "ipa": "/saɪd/",
+            "originalMeaning": "Short for side dish, a smaller dish served alongside a main course; here, the extras she might get with the steak.",
+            "synonyms": [
+              "side dish",
+              "accompaniment"
+            ],
+            "antonyms": [
+              "main course",
+              "entrée"
+            ],
+            "examples": [
+              "I'll have the salmon with a side of rice.",
+              "We ordered three sides and shared them."
+            ],
+            "historicalEvolution": "\"Side dish\" dates from the 1700s; the clipped noun \"side\" became common in American restaurant language in the 20th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/dʌz ɪt ˈkʌm wɪð ˈsaɪdz/",
+          "fastIpa": "/dəzɪt ˈkʌm wɪð ˈsaɪdz/",
+          "carefulSpeakerGuide": "does it COME with SIDES?",
+          "fastSpeechFeatures": [
+            "\"Does it\": weak \"does\" links to \"it\", [dəzɪt].",
+            "\"it come\": the /t/ is unreleased before /k/.",
+            "\"sides\": the plural ending is voiced, [saɪdz]."
+          ],
+          "intonationAndChunking": "Does it COME with SIDES? ↗ — one chunk, rising on SIDES, which carries the focus.",
+          "keyDifference": "Careful speech separates \"does\" and \"it\"; fluent speech fuses them into [dəzɪt] and stresses only COME and SIDES."
+        },
+        "grammar": {
+          "structure": "Yes/no question: auxiliary \"Does\" + subject \"it\" + phrasal verb \"come with\" + object \"sides\".",
+          "points": [
+            {
+              "label": "Phrasal verb + object",
+              "excerpt": "come with sides",
+              "explanation": "\"Come with\" works as a unit meaning \"include\"; the bare plural \"sides\" asks about side dishes in general, not specific ones."
+            },
+            {
+              "label": "Yes/no question with do-support",
+              "excerpt": "Does it",
+              "explanation": "\"Does\" carries the present tense and makes the question; \"it\" is the porterhouse."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a woman at a steakhouse table pointing at her menu while asking a server, who leans in to answer; small bowls of side dishes visible on a neighboring table; warm restaurant lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dəzɪt ˈkʌm wɪð ˈsaɪdz/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman at a steakhouse asking whether the steak includes side dishes, warm light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "15",
-   "text": "They're extra, but they're big enough to share.",
-   "speaker": "服务员",
-   "ipa": "/ðɛr ˈɛkstrə bət ðɛr bɪɡ ɪˈnʌf tə ʃɛr/",
-   "image": "rednote/live-lep048/15.webp",
-   "sourcePanels": [
-    23,
-    24
-   ],
-   "focus": "big enough to share",
-   "analysis": {
-    "translation": "配菜另收费，不过分量够一起分享。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'extra' as a predicate meaning 'at extra cost' is standard American menu talk, and the 'but' immediately softens the bad news with size. The burned-in caption splits the sentence across two panels, the second starting lowercase [sic].",
-     "evidence": [
-      "Steakhouse sides are famously family-size — the shareability is the consolation and the custom.",
-      "Repeating 'they're' keeps the two facts parallel and clear."
-     ]
-    },
-    "terms": [
-     {
-      "term": "big enough to share",
-      "chinese": "大到够两个人分",
-      "ipa": "/bɪɡ ɪˈnʌf tə ʃɛr/",
-      "originalMeaning": "Sized sufficiently for sharing between people; 'enough to' states the sufficiency.",
-      "synonyms": [
-       "plenty big to share",
-       "shareable"
+    {
+      "id": "15",
+      "text": "They're extra, but they're big enough to share.",
+      "speaker": "服务员",
+      "ipa": "/ðɚ ˈɛkstrə bət ðɚ ˈbɪɡ əˈnʌf tə ˈʃɛr/",
+      "image": "rednote/live-lep048/15.webp",
+      "sourcePanels": [
+        23,
+        24
       ],
-      "antonyms": [
-       "too small to share"
-      ],
-      "examples": [
-       "They're big enough to share.",
-       "The appetizer is big enough to share."
-      ],
-      "historicalEvolution": "The 'adjective + enough + to' frame is Old English in its bones — sufficiency measured against an act."
-     },
-     {
-      "term": "extra",
-      "chinese": "另收费的、额外的",
-      "ipa": "/ˈɛkstrə/",
-      "originalMeaning": "Charged in addition; in menu talk, 'they're extra' means sides cost more money.",
-      "synonyms": [
-       "an additional charge",
-       "not included"
-      ],
-      "antonyms": [
-       "included",
-       "on the house"
-      ],
-      "examples": [
-       "They're extra.",
-       "The sides are extra at this steakhouse."
-      ],
-      "historicalEvolution": "From Latin 'extra' (outside, beyond) — what is extra lies outside the price already named."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ðɛr ˈɛkstrə bʌt ðɛr bɪɡ ɪˈnʌf tə ʃɛr/",
-     "fastIpa": "/ðɛr ˈɛkstrə bət ðɛr bɪɡ ɪˈnʌf tə ʃɛr/",
-     "carefulSpeakerGuide": "They're EX-tra, / but they're BIG e-NOUGH / to SHARE",
-     "fastSpeechFeatures": [
-      "'but' lightens to /bət/; the consolation half gets the warmth."
-     ],
-     "intonationAndChunking": "They're EXtra, / but they're big enough to SHARE ↘ — price first, consolation second.",
-     "keyDifference": "Only 'but' reduces."
-    },
-    "naturalSpeechIpa": "/ðɛr ˈɛkstrə bət ðɛr bɪɡ ɪˈnʌf tə ʃɛr/",
-    "grammar": {
-     "structure": "Two coordinated clauses about 'they' (the sides): 'are extra' and 'are big enough to share', joined by the contrastive 'but'.",
-     "points": [
-      {
-       "label": "'Enough' plus infinitive",
-       "excerpt": "big enough to share",
-       "explanation": "The sufficiency frame measures the adjective against an action — big, measured by shareability."
+      "focus": "big enough to share",
+      "analysis": {
+        "translation": "配菜要另外点，不过分量很大，够分着吃。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, clear server English in every variety.",
+          "evidence": [
+            "\"extra\" alone as a predicate adjective means \"cost more\", standard in restaurant talk.",
+            "\"big enough to share\" is the usual way to say a portion can serve more than one person.",
+            "Repeating \"they're\" in both clauses keeps the spoken rhythm clear."
+          ]
+        },
+        "terms": [
+          {
+            "term": "extra",
+            "chinese": "另收费的",
+            "ipa": "/ˈɛkstrə/",
+            "originalMeaning": "Costing an additional amount beyond the base price; here, sides are not included with the steak.",
+            "synonyms": [
+              "additional",
+              "sold separately",
+              "à la carte"
+            ],
+            "antonyms": [
+              "included",
+              "free"
+            ],
+            "examples": [
+              "Guacamole is extra, just so you know.",
+              "Checked bags are extra on this airline."
+            ],
+            "historicalEvolution": "Probably a shortening of \"extraordinary\", in use from the 1600s; the sense \"charged in addition\" is from the 18th century onward."
+          },
+          {
+            "term": "big enough to share",
+            "chinese": "分量大，够分着吃",
+            "ipa": "/ˈbɪɡ ɪˈnʌf tə ˈʃɛr/",
+            "originalMeaning": "Large enough for two or more people to eat from; here, one order of each side will serve both diners.",
+            "synonyms": [
+              "shareable",
+              "family-style",
+              "enough for two"
+            ],
+            "antonyms": [
+              "single-serving",
+              "individual-sized"
+            ],
+            "examples": [
+              "The nachos are big enough to share, so let's just get one.",
+              "Their desserts are big enough to share between three people."
+            ],
+            "historicalEvolution": "Ordinary combination of \"enough\" + to-infinitive; \"shareable\" portions became a common restaurant selling point in recent decades."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ðɛr ˈɛkstrə | bət ðɛr ˈbɪɡ ɪˈnʌf tu ˈʃɛr/",
+          "fastIpa": "/ðɚ ˈɛkstrə bət ðɚ ˈbɪɡ əˈnʌf tə ˈʃɛr/",
+          "carefulSpeakerGuide": "they're EX-tra, / but they're BIG e-NOUGH to SHARE.",
+          "fastSpeechFeatures": [
+            "\"They're\": weak form [ðɚ] in both clauses.",
+            "\"to\": weak form [tə] before \"share\".",
+            "\"big enough\": the /ɡ/ links into the vowel, [ˈbɪɡəˈnʌf].",
+            "\"but\": weak [bət], with the /t/ often flapped or unreleased before \"they're\"."
+          ],
+          "intonationAndChunking": "They're EXtra ↗ / but they're BIG enough to SHARE ↘ — a rise on the concession, a fall on the reassurance; focus on EXTRA and SHARE.",
+          "keyDifference": "Careful speech pauses before \"but\" and gives \"they're\" full vowels; fluent speech reduces both \"they're\"s to [ðɚ] and links \"big-enough\"."
+        },
+        "grammar": {
+          "structure": "Two coordinated main clauses joined by \"but\": \"They're extra\" + \"they're big enough to share\", where \"enough\" takes a to-infinitive.",
+          "points": [
+            {
+              "label": "Adjective + enough + to-infinitive",
+              "excerpt": "big enough to share",
+              "explanation": "\"Enough\" follows the adjective (not \"enough big\") and the infinitive names what the size makes possible."
+            },
+            {
+              "label": "Contrast with but",
+              "excerpt": "but they're big enough to share",
+              "explanation": "\"But\" offsets the bad news (extra cost) with a benefit, a common way to soften a no."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a server at a steakhouse table using both hands to show a generous size while talking to a couple, the woman smiling in understanding; large shared side dishes visible on the next table; warm amber lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðɚ ˈɛkstrə bət ðɚ ˈbɪɡ əˈnʌf tə ˈʃɛr/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a waiter explaining that the side dishes cost extra but are large enough for two to share, warm steakhouse light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "16",
-   "text": "Got it.",
-   "speaker": "女顾客",
-   "ipa": "/ɡɑt ɪt/",
-   "image": "rednote/live-lep048/16.webp",
-   "sourcePanels": [
-    25
-   ],
-   "focus": "Got it",
-   "analysis": {
-    "translation": "明白了。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Got it' is the standard American receipt signal: information received and understood.",
-     "evidence": [
-      "It is cooler and briefer than 'Gotcha' — a diner's nod, not a decoder's triumph.",
-      "The acknowledgment clears the way for the sides order."
-     ]
-    },
-    "terms": [
-     {
-      "term": "Got it",
-      "chinese": "明白了、知道了",
-      "ipa": "/ɡɑt ɪt/",
-      "originalMeaning": "Understood; received and registered, said of information or instructions.",
-      "synonyms": [
-       "understood",
-       "I see"
+    {
+      "id": "16",
+      "text": "Got it.",
+      "speaker": "女顾客",
+      "ipa": "/ˈɡɑɾɪt̚/",
+      "image": "rednote/live-lep048/16.webp",
+      "sourcePanels": [
+        25
       ],
-      "antonyms": [
-       "not following",
-       "come again?"
-      ],
-      "examples": [
-       "Got it.",
-       "Extra but shareable — got it."
-      ],
-      "historicalEvolution": "From 'I've got it' — the grasping metaphor for understanding, worn down to two words in modern service speech."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɡɑt ɪt/",
-     "fastIpa": "/ɡɑt ɪt/",
-     "carefulSpeakerGuide": "GOT it",
-     "fastSpeechFeatures": [
-      "A short confirming fall."
-     ],
-     "intonationAndChunking": "GOT it ↘ — noted, moving on.",
-     "keyDifference": "Nothing further reduces."
-    },
-    "naturalSpeechIpa": "/ɡɑt ɪt/",
-    "grammar": {
-     "structure": "An elliptical clause: '(I) got it', subject dropped.",
-     "points": [
-      {
-       "label": "Subject drop in acknowledgments",
-       "excerpt": "Got it",
-       "explanation": "Quick acknowledgments drop the 'I' when the speaker is obvious — the rhythm of efficient conversation."
+      "focus": "Got it",
+      "analysis": {
+        "translation": "明白了。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural everywhere and very common in American speech; a quick, casual acknowledgment.",
+          "evidence": [
+            "\"Got it\" is the everyday short form of \"I've got it\" (I understand); more formal would be \"I see\" or \"Understood\"."
+          ]
+        },
+        "terms": [
+          {
+            "term": "Got it.",
+            "chinese": "明白了",
+            "ipa": "/ˈɡɑt ɪt/",
+            "originalMeaning": "A casual way to say you understand or have taken note of something; here, she acknowledges the information about the sides.",
+            "synonyms": [
+              "I see.",
+              "Understood.",
+              "Okay."
+            ],
+            "antonyms": [
+              "I don't follow.",
+              "Sorry, what?"
+            ],
+            "examples": [
+              "Turn left at the gas station? Got it.",
+              "Got it, I'll send the file by noon."
+            ],
+            "historicalEvolution": "From \"I've got it\", using \"get\" in the sense of grasp or understand; the clipped form became common in 20th-century speech."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɡɑt ɪt/",
+          "fastIpa": "/ˈɡɑɾɪt̚/",
+          "carefulSpeakerGuide": "GOT it.",
+          "fastSpeechFeatures": [
+            "\"Got it\": the /t/ between vowels flaps, [ˈɡɑɾɪt].",
+            "\"it\": the final /t/ is unreleased, [ɪt̚]."
+          ],
+          "intonationAndChunking": "GOT it ↘ — one chunk with a fall; focus on GOT.",
+          "keyDifference": "Careful speech says two separate t's; fluent American speech flaps the first and swallows the second, \"GAH-dit\"."
+        },
+        "grammar": {
+          "structure": "Elliptical clause: past tense \"Got\" + object \"it\", with the subject and auxiliary (\"I've\") left out.",
+          "points": [
+            {
+              "label": "Ellipsis of the subject",
+              "excerpt": "Got it",
+              "explanation": "\"I've\" is dropped, as is common in quick replies; \"it\" refers to what the server just explained."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a woman at a steakhouse table nodding with a small smile and raised hand in acknowledgment toward a server, menu still open in front of her; warm natural restaurant lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡɑɾɪt̚/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman at a steakhouse nodding that she understands the sides policy, warm light, close-up, no text or logos."
-   }
-  },
-  {
-   "id": "17",
-   "text": "We'll do mashed potatoes and grilled asparagus.",
-   "speaker": "女顾客",
-   "ipa": "/wil du mæʃt pəˈteɪtoʊz ən ɡrɪld əˈspærəɡəs/",
-   "image": "rednote/live-lep048/17.webp",
-   "sourcePanels": [
-    26
-   ],
-   "focus": "mashed potatoes",
-   "analysis": {
-    "translation": "那我们要土豆泥和烤芦笋。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'We'll do...' is the standard American group-ordering formula, deciding for the table in one line.",
-     "evidence": [
-      "'Do' in ordering means 'have, take' — 'We'll do the special' is pure restaurant idiom.",
-      "Two classic steakhouse sides are named in one breath — the sharing plan made concrete."
-     ]
-    },
-    "terms": [
-     {
-      "term": "mashed potatoes",
-      "chinese": "土豆泥",
-      "ipa": "/mæʃt pəˈteɪtoʊz/",
-      "originalMeaning": "Boiled potatoes crushed with butter and milk — the default steakhouse side.",
-      "synonyms": [
-       "mashed potato",
-       "whipped potatoes"
+    {
+      "id": "17",
+      "text": "We'll do mashed potatoes and grilled asparagus.",
+      "speaker": "女顾客",
+      "ipa": "/wəl ˈdu ˈmæʃ pəˈteɪɾoʊz ən ˈɡrɪld əˈspɛrəɡəs/",
+      "image": "rednote/live-lep048/17.webp",
+      "sourcePanels": [
+        26
       ],
-      "antonyms": [
-       "fries",
-       "a baked potato"
-      ],
-      "examples": [
-       "We'll do mashed potatoes and grilled asparagus.",
-       "The mashed potatoes are big enough to share."
-      ],
-      "historicalEvolution": "'Mash' is Old English 'masc' (a soft mixture); the dish's name describes its making."
-     },
-     {
-      "term": "grilled asparagus",
-      "chinese": "烤芦笋",
-      "ipa": "/ɡrɪld əˈspærəɡəs/",
-      "originalMeaning": "Asparagus spears cooked on a grill — the green counterpart to mashed potatoes at steakhouses.",
-      "synonyms": [
-       "roasted asparagus",
-       "steamed asparagus"
-      ],
-      "antonyms": [],
-      "examples": [
-       "We'll do grilled asparagus too.",
-       "Grilled asparagus goes with any steak."
-      ],
-      "historicalEvolution": "'Asparagus' is Greek via Latin ('asparagos', a sprout) — one of the few vegetables whose name survived nearly unchanged."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/wil du mæʃt pəˈteɪtoʊz ənd ɡrɪld əˈspærəɡəs/",
-     "fastIpa": "/wil du mæʃt pəˈteɪtoʊz ən ɡrɪld əˈspærəɡəs/",
-     "carefulSpeakerGuide": "We'll DO / MASHED po-TA-toes / and GRILLED a-SPAR-a-gus",
-     "fastSpeechFeatures": [
-      "'and' reduces to /ən/ between the two sides."
-     ],
-     "intonationAndChunking": "We'll do mashed potatoes and grilled aSPAragus ↘ — the sides, ordered together.",
-     "keyDifference": "Only 'and' shrinks."
-    },
-    "naturalSpeechIpa": "/wil du mæʃt pəˈteɪtoʊz ən ɡrɪld əˈspærəɡəs/",
-    "grammar": {
-     "structure": "Volitional 'will' contracted plus 'do' with the coordinated object 'mashed potatoes and grilled asparagus'.",
-     "points": [
-      {
-       "label": "Ordering 'do'",
-       "excerpt": "We'll do mashed potatoes",
-       "explanation": "In restaurant English 'do' means 'have as our order' — 'We'll do the salmon' never means cooking it oneself."
+      "focus": "mashed potatoes",
+      "analysis": {
+        "translation": "那我们要土豆泥和烤芦笋。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural; \"We'll do X\" for placing an order is characteristically American casual restaurant talk.",
+          "evidence": [
+            "\"We'll do\" + dish means \"we'll order\"; it is relaxed and very common in American restaurants, while British speakers usually say \"We'll have\".",
+            "\"mashed potatoes\" (British: \"mash\") and \"grilled asparagus\" are standard American menu names."
+          ]
+        },
+        "terms": [
+          {
+            "term": "We'll do ...",
+            "chinese": "我们要……（点餐）",
+            "ipa": "/wil ˈdu/",
+            "originalMeaning": "A casual way to order or choose something; here, it means \"we'll order\" these two sides.",
+            "synonyms": [
+              "We'll have",
+              "We'll get",
+              "We'll go with"
+            ],
+            "antonyms": [
+              "We'll pass on",
+              "We'll skip"
+            ],
+            "examples": [
+              "We'll do two coffees and a blueberry muffin.",
+              "For dessert, I think we'll do the chocolate cake."
+            ],
+            "historicalEvolution": "An extension of \"do\" as a general-purpose verb for choosing or having; this ordering use is recent and especially American."
+          },
+          {
+            "term": "mashed potatoes",
+            "chinese": "土豆泥",
+            "ipa": "/ˈmæʃt pəˈteɪtoʊz/",
+            "originalMeaning": "Potatoes boiled and crushed until smooth, usually with butter and milk; here, one of the two sides they order.",
+            "synonyms": [
+              "mash",
+              "whipped potatoes"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My grandma's mashed potatoes have way too much butter, and I love it.",
+              "We're having turkey, gravy, and mashed potatoes for Thanksgiving."
+            ],
+            "historicalEvolution": "\"Mash\" comes from Old English māsc- (soft mixture); mashed potatoes have been a standard dish in English cookery since the 1700s."
+          },
+          {
+            "term": "grilled asparagus",
+            "chinese": "烤芦笋",
+            "ipa": "/ˈɡrɪld əˈspɛrəɡəs/",
+            "originalMeaning": "Asparagus spears cooked over a grill or grill pan until lightly charred; here, the second side.",
+            "synonyms": [
+              "charred asparagus",
+              "roasted asparagus"
+            ],
+            "antonyms": [
+              "steamed asparagus",
+              "raw asparagus"
+            ],
+            "examples": [
+              "Grilled asparagus with lemon is my go-to summer side.",
+              "The salmon comes with rice and grilled asparagus."
+            ],
+            "historicalEvolution": "\"Asparagus\" comes from Latin, from Greek asparagos; the popular English form \"sparrow-grass\" faded in the 1800s and the Latin spelling returned."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/wil ˈdu ˈmæʃt pəˈteɪtoʊz ænd ˈɡrɪld əˈspɛrəɡəs/",
+          "fastIpa": "/wəl ˈdu ˈmæʃ pəˈteɪɾoʊz ən ˈɡrɪld əˈspɛrəɡəs/",
+          "carefulSpeakerGuide": "we'll DO / MASHED po-TA-toes / and GRILLED as-PAR-a-gus.",
+          "fastSpeechFeatures": [
+            "\"mashed potatoes\": the /t/ of \"-ed\" is dropped between consonants, [ˈmæʃ pəˈteɪɾoʊz].",
+            "\"potatoes\": the second /t/ flaps, [pəˈteɪɾoʊz].",
+            "\"and\": weak form [ən].",
+            "\"We'll\": reduces to [wəl] before the stressed verb."
+          ],
+          "intonationAndChunking": "We'll DO ↗ / MASHED poTAtoes ↗ / and GRILLED asPARagus ↘ — a two-item list, rising on the first item and falling on the last.",
+          "keyDifference": "Careful speech says \"mashed\" with a t and \"potatoes\" with two clear t's; fluent speech says \"mash pa-TAY-doze\" and reduces \"and\" to [ən]."
+        },
+        "grammar": {
+          "structure": "Main clause: subject \"We\" + modal \"'ll\" + verb \"do\" + compound object \"mashed potatoes and grilled asparagus\".",
+          "points": [
+            {
+              "label": "Will for a decision made now",
+              "excerpt": "We'll do",
+              "explanation": "\"'ll\" (will) marks a decision made at the moment of speaking, the normal form for placing an order; \"We're going to do\" would sound pre-planned."
+            },
+            {
+              "label": "Participial adjectives",
+              "excerpt": "mashed potatoes and grilled asparagus",
+              "explanation": "The past participles \"mashed\" and \"grilled\" describe how each food has been prepared."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up at a steakhouse table of a bowl of creamy mashed potatoes and a plate of grill-marked asparagus being set down by a server's hands, a woman smiling in the background; warm, inviting lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wəl ˈdu ˈmæʃ pəˈteɪɾoʊz ən ˈɡrɪld əˈspɛrəɡəs/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of two women at a steakhouse ordering shared sides of mashed potatoes and grilled asparagus, warm light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "18",
-   "text": "Any recommendations for a red wine? Something dry, not too heavy.",
-   "speaker": "女顾客",
-   "ipa": "/ˈɛni ˌrɛkəmɛnˈdeɪʃənz fɚ ə rɛd waɪn ˈsʌmθɪŋ draɪ nɑt tu ˈhɛvi/",
-   "image": "rednote/live-lep048/18.webp",
-   "sourcePanels": [
-    28,
-    29
-   ],
-   "focus": "recommendations",
-   "analysis": {
-    "translation": "红酒有什么推荐吗？想要不甜、口感别太厚重的。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — asking for a recommendation plus a taste profile ('dry, not too heavy') is exactly how Americans order wine without pretending expertise.",
-     "evidence": [
-      "For wine, 'dry' means not sweet — the opposite learners most often reverse.",
-      "The fragment 'Something dry, not too heavy' clips the request to its criteria, standard order-spec style."
-     ]
-    },
-    "terms": [
-     {
-      "term": "recommendations",
-      "chinese": "推荐（的酒）",
-      "ipa": "/ˌrɛkəmɛnˈdeɪʃənz/",
-      "originalMeaning": "Suggestions offered by someone knowledgeable; 'any recommendations' is the open request form.",
-      "synonyms": [
-       "suggestions",
-       "picks"
+    {
+      "id": "18",
+      "text": "Any recommendations for a red wine? Something dry, not too heavy.",
+      "speaker": "女顾客",
+      "ipa": "/ˈɛni ˌrɛkəmənˈdeɪʃənz fərə ˈrɛd ˈwaɪn ˈsʌmθɪŋ ˈdraɪ ˈnɑt tu ˈhɛvi/",
+      "image": "rednote/live-lep048/18.webp",
+      "sourcePanels": [
+        28,
+        29
       ],
-      "antonyms": [],
-      "examples": [
-       "Any recommendations for a red wine?",
-       "His recommendation was perfect."
-      ],
-      "historicalEvolution": "From Latin 're' plus 'commendare' (to entrust) — a recommendation entrusts a choice to another's judgment."
-     },
-     {
-      "term": "dry",
-      "chinese": "（酒）不甜的、干型的",
-      "ipa": "/draɪ/",
-      "originalMeaning": "Of wine: not sweet, with the sugars fermented away; the opposite of 'sweet' on a wine list.",
-      "synonyms": [
-       "not sweet",
-       "crisp"
-      ],
-      "antonyms": [
-       "sweet",
-       "fruity-sweet"
-      ],
-      "examples": [
-       "Something dry, not too heavy.",
-       "She prefers a dry white."
-      ],
-      "historicalEvolution": "The wine sense of 'dry' is a 18th-century metaphor — a wine that leaves the mouth feeling dry."
-     },
-     {
-      "term": "not too heavy",
-      "chinese": "别太厚重",
-      "ipa": "/nɑt tu ˈhɛvi/",
-      "originalMeaning": "Not overly full-bodied or alcoholic in feel; a lightness preference for wine.",
-      "synonyms": [
-       "lighter",
-       "easy-drinking"
-      ],
-      "antonyms": [
-       "full-bodied",
-       "heavy"
-      ],
-      "examples": [
-       "Something dry, not too heavy.",
-       "A pinot is not too heavy for salmon."
-      ],
-      "historicalEvolution": "'Heavy' for wine body is a weight metaphor shared across European wine languages."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈɛni ˌrɛkəmɛnˈdeɪʃənz fɔr ə rɛd waɪn ˈsʌmθɪŋ draɪ nɑt tu ˈhɛvi/",
-     "fastIpa": "/ˈɛni ˌrɛkəmɛnˈdeɪʃənz fɚ ə rɛd waɪn ˈsʌmθɪŋ draɪ nɑt tu ˈhɛvi/",
-     "carefulSpeakerGuide": "ANY rec-om-men-DA-tions / for a RED WINE? / SOME-thing DRY, / not too HEAV-y",
-     "fastSpeechFeatures": [
-      "'for' weakens to /fɚ/; the criteria land in two short groups."
-     ],
-     "intonationAndChunking": "Any recommendations for a red WINE? / Something DRY, not too HEAVy ↘ — request plus profile.",
-     "keyDifference": "Fluent delivery lightens 'for' only."
-    },
-    "naturalSpeechIpa": "/ˈɛni ˌrɛkəmɛnˈdeɪʃənz fɚ ə rɛd waɪn ˈsʌmθɪŋ draɪ nɑt tu ˈhɛvi/",
-    "grammar": {
-     "structure": "An elliptical request '(Do you have) any recommendations for a red wine?' plus the fragment 'Something dry, not too heavy' specifying the wanted profile.",
-     "points": [
-      {
-       "label": "Elliptical specification",
-       "excerpt": "Something dry, not too heavy",
-       "explanation": "The fragment hangs on 'recommendations' — she is describing the something she wants recommended."
+      "focus": "recommendations",
+      "analysis": {
+        "translation": "红酒有什么推荐吗？要干一点的，别太厚重。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, casual ordering English in every variety, with ordinary wine vocabulary.",
+          "evidence": [
+            "\"Any recommendations for ...?\" is a common short form of \"Do you have any recommendations ...?\"",
+            "\"dry\" (not sweet) and \"heavy\" (full-bodied) are the standard everyday wine terms.",
+            "\"Something dry, not too heavy\" is a verbless follow-up that narrows the request, normal in speech."
+          ]
+        },
+        "terms": [
+          {
+            "term": "Any recommendations?",
+            "chinese": "有什么推荐吗？",
+            "ipa": "/ˈɛni ˌrɛkəmɛnˈdeɪʃənz/",
+            "originalMeaning": "A short, casual way to ask someone to suggest something; here, she asks the server to suggest a red wine.",
+            "synonyms": [
+              "What would you recommend?",
+              "Any suggestions?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We're in town for the weekend. Any recommendations for brunch?",
+              "I need a new show to watch. Any recommendations?"
+            ],
+            "historicalEvolution": "\"Recommend\" comes from Medieval Latin recommendare (to commit to someone's care); the clipped question without \"Do you have\" is modern colloquial usage."
+          },
+          {
+            "term": "dry",
+            "chinese": "（葡萄酒）干型的，不甜的",
+            "ipa": "/draɪ/",
+            "originalMeaning": "Of wine, not sweet, with little residual sugar; here, she wants a red that isn't sweet.",
+            "synonyms": [
+              "not sweet",
+              "brut"
+            ],
+            "antonyms": [
+              "sweet",
+              "off-dry"
+            ],
+            "examples": [
+              "I prefer a dry white, like a Sauvignon Blanc.",
+              "This rosé is dry and crisp, perfect for summer."
+            ],
+            "historicalEvolution": "From Old English dryge; used of wine meaning not sweet since at least the 1600s."
+          },
+          {
+            "term": "heavy",
+            "chinese": "（酒）厚重的，浓烈的",
+            "ipa": "/ˈhɛvi/",
+            "originalMeaning": "Of wine, full-bodied and strong in texture and flavor; here, she wants something lighter. Of food, filling and rich.",
+            "synonyms": [
+              "full-bodied",
+              "big",
+              "robust"
+            ],
+            "antonyms": [
+              "light",
+              "light-bodied"
+            ],
+            "examples": [
+              "I can't do heavy reds in the summer.",
+              "That pasta was delicious but way too heavy for lunch."
+            ],
+            "historicalEvolution": "From Old English hefig (of great weight); figurative uses for rich food and strong drink developed in later centuries."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɛni ˌrɛkəmɛnˈdeɪʃənz fɔr ə ˈrɛd ˈwaɪn | ˈsʌmθɪŋ ˈdraɪ | ˈnɑt ˈtu ˈhɛvi/",
+          "fastIpa": "/ˈɛni ˌrɛkəmənˈdeɪʃənz fərə ˈrɛd ˈwaɪn ˈsʌmθɪŋ ˈdraɪ ˈnɑt tu ˈhɛvi/",
+          "carefulSpeakerGuide": "ANY rec-om-men-DA-tions / for a RED WINE? / SOME-thing DRY, / not too HEA-vy.",
+          "fastSpeechFeatures": [
+            "\"for a\": weak forms link into [fərə].",
+            "\"recommendations\": the third syllable reduces, [ˌrɛkəmənˈdeɪʃənz].",
+            "\"not too\": the two t's merge into one held /t/, [ˈnɑt tu]."
+          ],
+          "intonationAndChunking": "Any recommenDAtions / for a RED wine? ↗ / SOMEthing DRY ↘ / not too HEAvy ↘ — a question rise, then two short falling specifications; focus on RED, DRY and HEAVY.",
+          "keyDifference": "Careful speech separates every phrase; fluent speech runs \"for-a-red-wine\" together and merges \"not too\" into a single t."
+        },
+        "grammar": {
+          "structure": "Two verbless fragments: (1) noun-phrase question \"Any recommendations for a red wine?\" (= Do you have any ...); (2) appositive noun phrase \"Something dry, not too heavy\" with post-modifying adjectives.",
+          "points": [
+            {
+              "label": "Elliptical question",
+              "excerpt": "Any recommendations for a red wine",
+              "explanation": "\"Do you have\" is dropped, leaving only the key noun phrase; this is normal in casual requests and still polite in tone."
+            },
+            {
+              "label": "something + postposed adjective",
+              "excerpt": "Something dry, not too heavy",
+              "explanation": "Adjectives come after indefinite pronouns like \"something\" (\"something dry\", not \"dry something\"); \"not too heavy\" adds a second limit."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a woman at a steakhouse table holding a wine list and looking up at a server who is about to point to a selection, her partner glancing at the list too; warm candlelit ambience, wine glasses on the table. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɛni ˌrɛkəmənˈdeɪʃənz fərə ˈrɛd ˈwaɪn ˈsʌmθɪŋ ˈdraɪ ˈnɑt tu ˈhɛvi/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman at a steakhouse holding a wine list and describing the kind of red wine she wants, warm light, medium shot, no readable text or logos."
-   }
-  },
-  {
-   "id": "19",
-   "text": "I'd go with this Pinot Noir.",
-   "speaker": "服务员",
-   "ipa": "/aɪd ɡoʊ wɪð ðɪs ˈpinoʊ ˈnwɑr/",
-   "image": "rednote/live-lep048/19.webp",
-   "sourcePanels": [
-    30
-   ],
-   "focus": "Pinot Noir",
-   "analysis": {
-    "translation": "我会选这款黑皮诺。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'I'd go with...' returns as the recommendation formula, and Pinot Noir is the classic light-bodied red he needs.",
-     "evidence": [
-      "'This' points at the list or the bottle — a specific bottle, not the grape in general.",
-      "The choice directly answers her profile: dry and not heavy."
-     ]
-    },
-    "terms": [
-     {
-      "term": "Pinot Noir",
-      "chinese": "黑皮诺（葡萄品种/红酒）",
-      "ipa": "/ˈpinoʊ ˈnwɑr/",
-      "originalMeaning": "A light-bodied red wine grape and the wine made from it, famous for being lighter than Cabernet.",
-      "synonyms": [
-       "Pinot",
-       "a light red"
+    {
+      "id": "19",
+      "text": "I'd go with this Pinot Noir.",
+      "speaker": "服务员",
+      "ipa": "/aɪd ˈɡoʊ wɪ ðɪs ˌpinoʊ ˈnwɑr/",
+      "image": "rednote/live-lep048/19.webp",
+      "sourcePanels": [
+        30
       ],
-      "antonyms": [
-       "Cabernet",
-       "a heavy red"
-      ],
-      "examples": [
-       "I'd go with this Pinot Noir.",
-       "Pinot Noir pairs well with salmon."
-      ],
-      "historicalEvolution": "French for 'black pine cone' — the grape clusters resemble pine cones; American menus keep the French name and an Americanized pronunciation."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪd ɡoʊ wɪð ðɪs ˈpinoʊ ˈnwɑr/",
-     "fastIpa": "/aɪd ɡoʊ wɪð ðɪs ˈpinoʊ ˈnwɑr/",
-     "carefulSpeakerGuide": "I'd GO with / this Pi-not NOIR",
-     "fastSpeechFeatures": [
-      "The wine name gets a small flourish — expertise on display."
-     ],
-     "intonationAndChunking": "I'd go with this Pinot NOIR ↘ — profile matched.",
-     "keyDifference": "No reduction; the recommendation is precise."
-    },
-    "naturalSpeechIpa": "/aɪd ɡoʊ wɪð ðɪs ˈpinoʊ ˈnwɑr/",
-    "grammar": {
-     "structure": "Advisory 'I'd' plus 'go with' and the demonstrative object 'this Pinot Noir'.",
-     "points": [
-      {
-       "label": "Demonstrative specificity",
-       "excerpt": "this Pinot Noir",
-       "explanation": "'This' selects one bottle from the list — recommendations point, they do not generalize."
+      "focus": "Pinot Noir",
+      "analysis": {
+        "translation": "我推荐这款黑皮诺。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, friendly server recommendation in every variety.",
+          "evidence": [
+            "\"I'd go with\" is a common informal way to recommend a choice by saying what you would pick yourself.",
+            "\"this\" signals the server is pointing to a specific wine on the list."
+          ]
+        },
+        "terms": [
+          {
+            "term": "go with",
+            "chinese": "选择，选定",
+            "ipa": "/ˈɡoʊ wɪð/",
+            "originalMeaning": "To choose or decide on something; here, \"I'd go with\" recommends a wine by saying what the server would choose.",
+            "synonyms": [
+              "choose",
+              "pick",
+              "opt for"
+            ],
+            "antonyms": [
+              "pass on",
+              "rule out"
+            ],
+            "examples": [
+              "If I were you, I'd go with the cheaper one.",
+              "We went with a small wedding in the backyard."
+            ],
+            "historicalEvolution": "From \"go\" + \"with\" in the sense of siding with or accompanying; the sense \"choose\" became common in 20th-century American English."
+          },
+          {
+            "term": "Pinot Noir",
+            "chinese": "黑皮诺（红葡萄酒）",
+            "ipa": "/ˌpinoʊ ˈnwɑr/",
+            "originalMeaning": "A red wine grape, and the wine made from it, known for a light body and soft tannins; here, the server's pick for a dry, not-too-heavy red.",
+            "synonyms": [
+              "Pinot"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Oregon makes some of the best Pinot Noir in the country.",
+              "Pinot Noir goes really well with salmon."
+            ],
+            "historicalEvolution": "French: pinot (from pin, pine, after the pinecone shape of the grape cluster) + noir (black); the grape is associated with Burgundy since the Middle Ages."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪd ˈɡoʊ wɪð ðɪs ˌpinoʊ ˈnwɑr/",
+          "fastIpa": "/aɪd ˈɡoʊ wɪ ðɪs ˌpinoʊ ˈnwɑr/",
+          "carefulSpeakerGuide": "I'd GO with this / pi-no NWAR.",
+          "fastSpeechFeatures": [
+            "\"with this\": the two /ð/ sounds merge into one, [wɪðɪs].",
+            "\"Pinot Noir\": the final t of \"Pinot\" is silent and \"Noir\" is [nwɑr], with an American r.",
+            "\"I'd go\": the /d/ is unreleased before /ɡ/."
+          ],
+          "intonationAndChunking": "I'd GO with this ↗ / pinot NOIR ↘ — focus on the wine's name, with the main fall on NOIR.",
+          "keyDifference": "Careful speech separates \"with\" and \"this\"; fluent speech merges the two th-sounds and gives Pinot Noir an American r at the end."
+        },
+        "grammar": {
+          "structure": "Main clause: subject \"I\" + conditional \"'d\" (would) + phrasal verb \"go with\" + object noun phrase \"this Pinot Noir\".",
+          "points": [
+            {
+              "label": "Would for hypothetical recommendation",
+              "excerpt": "I'd go with",
+              "explanation": "\"Would\" implies \"if I were choosing\", so the server recommends without telling the customer what to do; it is softer than \"Get this Pinot Noir\"."
+            },
+            {
+              "label": "Demonstrative determiner",
+              "excerpt": "this Pinot Noir",
+              "explanation": "\"This\" points to a specific bottle on the list, likely while gesturing; \"a Pinot Noir\" would recommend the type in general."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a server's hand pointing to a line on a leather-bound wine list held open toward a seated woman at a steakhouse, a bottle of red wine on a side stand behind; warm, dim lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪd ˈɡoʊ wɪ ðɪs ˌpinoʊ ˈnwɑr/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a waiter pointing to a Pinot Noir on the wine list at a steakhouse table, warm light, close-up, no readable text or logos."
-   }
-  },
-  {
-   "id": "20",
-   "text": "It's lighter than our Cabernet.",
-   "speaker": "服务员",
-   "ipa": "/ɪts ˈlaɪtɚ ðən ɑr ˌkæbɚˈneɪ/",
-   "image": "rednote/live-lep048/20.webp",
-   "sourcePanels": [
-    31
-   ],
-   "focus": "Cabernet",
-   "analysis": {
-    "translation": "它比我们这款赤霞珠更轻盈。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — comparing the two reds by body ('lighter than') is standard American wine talk, and 'Cabernet' alone normally means Cabernet Sauvignon.",
-     "evidence": [
-      "The comparison answers her 'not too heavy' criterion directly.",
-      "'Our Cabernet' claims the house's own pour — restaurant possessiveness."
-     ]
-    },
-    "terms": [
-     {
-      "term": "Cabernet",
-      "chinese": "赤霞珠（葡萄品种/红酒）",
-      "ipa": "/ˌkæbɚˈneɪ/",
-      "originalMeaning": "Short for Cabernet Sauvignon: the world's most planted red wine grape, typically full-bodied and tannic.",
-      "synonyms": [
-       "Cabernet Sauvignon",
-       "Cab Sav"
+    {
+      "id": "20",
+      "text": "It's lighter than our Cabernet.",
+      "speaker": "服务员",
+      "ipa": "/ɪts ˈlaɪɾɚ ðən ɑr ˌkæbɚˈneɪ/",
+      "image": "rednote/live-lep048/20.webp",
+      "sourcePanels": [
+        31
       ],
-      "antonyms": [
-       "Pinot Noir"
-      ],
-      "examples": [
-       "It's lighter than our Cabernet.",
-       "He ordered a glass of Cabernet."
-      ],
-      "historicalEvolution": "The grape's name is French, of uncertain deeper origin; American wine lists clipped it to 'Cabernet' in everyday speech."
-     },
-     {
-      "term": "lighter",
-      "chinese": "更轻盈的、酒体更轻的",
-      "ipa": "/ˈlaɪtɚ/",
-      "originalMeaning": "Less full-bodied and heavy in feel; the comparative of 'light' applied to wine.",
-      "synonyms": [
-       "less heavy",
-       "more delicate"
-      ],
-      "antonyms": [
-       "heavier",
-       "fuller-bodied"
-      ],
-      "examples": [
-       "It's lighter than our Cabernet.",
-       "A lighter red suits the fish."
-      ],
-      "historicalEvolution": "'Light' is Old English 'leoht'; wine borrowed the weight scale from ordinary objects centuries ago."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɪts ˈlaɪtɚ ðən aʊɚ ˌkæbɚˈneɪ/",
-     "fastIpa": "/ɪts ˈlaɪtɚ ðən ɑr ˌkæbɚˈneɪ/",
-     "carefulSpeakerGuide": "It's LIGHT-er / than our Cab-er-NET",
-     "fastSpeechFeatures": [
-      "'than' weakens to /ðən/ and 'our' to /ɑr/ in fluent speech."
-     ],
-     "intonationAndChunking": "It's lighter than our CaberNET ↘ — the deciding comparison.",
-     "keyDifference": "Fluent delivery shrinks the comparison frame."
-    },
-    "naturalSpeechIpa": "/ɪts ˈlaɪtɚ ðən ɑr ˌkæbɚˈneɪ/",
-    "grammar": {
-     "structure": "Subject 'It' with contracted 'is', the comparative 'lighter', and the 'than' phrase 'than our Cabernet'.",
-     "points": [
-      {
-       "label": "Comparative with 'than'",
-       "excerpt": "lighter than our Cabernet",
-       "explanation": "Comparisons of body are the currency of wine talk — the 'than' clause names the benchmark."
+      "focus": "Cabernet",
+      "analysis": {
+        "translation": "它比我们的赤霞珠要轻盈一些。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, standard wine talk in all varieties.",
+          "evidence": [
+            "\"lighter\" is the everyday word for a wine with less body, answering her \"not too heavy\".",
+            "\"our Cabernet\" uses \"our\" for the restaurant's own list, normal for staff; American servers also say \"our Cab\"."
+          ]
+        },
+        "terms": [
+          {
+            "term": "light",
+            "chinese": "（酒）口感轻盈的",
+            "ipa": "/laɪt/",
+            "originalMeaning": "Of wine, light-bodied: less heavy on the palate, with softer tannins; here, the Pinot Noir is less full than the Cabernet.",
+            "synonyms": [
+              "light-bodied",
+              "delicate"
+            ],
+            "antonyms": [
+              "heavy",
+              "full-bodied",
+              "bold"
+            ],
+            "examples": [
+              "I want something light with the fish, maybe a Pinot Grigio.",
+              "This beer is pretty light, so it's easy to drink."
+            ],
+            "historicalEvolution": "From Old English lēoht (not heavy); its use for food and drink that are not rich or strong is long established."
+          },
+          {
+            "term": "Cabernet",
+            "chinese": "赤霞珠（红葡萄酒）",
+            "ipa": "/ˌkæbərˈneɪ/",
+            "originalMeaning": "Short for Cabernet Sauvignon, a red wine grape and wine known for a full body and firm tannins; here, the heavier red on the list.",
+            "synonyms": [
+              "Cabernet Sauvignon",
+              "Cab"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Napa Valley is famous for its Cabernet.",
+              "A big Cabernet stands up well to a fatty steak."
+            ],
+            "historicalEvolution": "From French; the origin of \"Cabernet\" is uncertain. DNA studies show Cabernet Sauvignon arose from a cross of Cabernet Franc and Sauvignon Blanc."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪts ˈlaɪtər ðæn ˈaʊər ˌkæbərˈneɪ/",
+          "fastIpa": "/ɪts ˈlaɪɾɚ ðən ɑr ˌkæbɚˈneɪ/",
+          "carefulSpeakerGuide": "it's LIGHT-er / than our cab-er-NAY.",
+          "fastSpeechFeatures": [
+            "\"lighter\": the /t/ flaps between vowels, [ˈlaɪɾɚ].",
+            "\"than\": weak form [ðən].",
+            "\"our\": reduces to one syllable, [ɑr] or [aʊr].",
+            "\"Cabernet\": the final t is silent, [ˌkæbɚˈneɪ]."
+          ],
+          "intonationAndChunking": "It's LIGHTer ↗ / than our CaberNET ↘ — focus on LIGHTER, with the fall on the comparison point.",
+          "keyDifference": "Careful speech says \"light-er\" and two-syllable \"our\"; fluent speech flaps it to \"LIE-der\" and shrinks \"than our\" to [ðən ɑr]."
+        },
+        "grammar": {
+          "structure": "Main clause: subject \"It\" (the Pinot Noir) + contracted \"'s\" + comparative adjective \"lighter\" + comparison phrase \"than our Cabernet\".",
+          "points": [
+            {
+              "label": "Comparative + than",
+              "excerpt": "lighter than our Cabernet",
+              "explanation": "The -er comparative of a one-syllable adjective plus \"than\" names the point of comparison, answering her request for something \"not too heavy\"."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a server holding two wine bottles side by side at a steakhouse table, gesturing toward the lighter one while a seated woman listens; two glasses with red wine of different depths of color on the table; warm low lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪts ˈlaɪɾɚ ðən ɑr ˌkæbɚˈneɪ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a waiter comparing two red wines by body for a customer at a steakhouse, warm light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "21",
-   "text": "Can we get that by the glass?",
-   "speaker": "女顾客",
-   "ipa": "/kən wi ɡɛt ðæt baɪ ðə ɡlæs/",
-   "image": "rednote/live-lep048/21.webp",
-   "sourcePanels": [
-    32
-   ],
-   "focus": "by the glass",
-   "analysis": {
-    "translation": "这款可以按杯点吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'by the glass' is the essential American wine question: whether a wine is poured individually or sold only by the bottle.",
-     "evidence": [
-      "Not every list wine is available by the glass; asking is routine and expected.",
-      "'Get' again does service duty — 'can we get' means 'can we order'."
-     ]
-    },
-    "terms": [
-     {
-      "term": "by the glass",
-      "chinese": "按杯（点酒）",
-      "ipa": "/baɪ ðə ɡlæs/",
-      "originalMeaning": "Sold and served as individual glasses rather than only by the bottle.",
-      "synonyms": [
-       "by the pour",
-       "in glasses"
+    {
+      "id": "21",
+      "text": "Can we get that by the glass?",
+      "speaker": "女顾客",
+      "ipa": "/kən wi ˈɡɛt̚ ðæt̚ baɪ ðə ˈɡlæs/",
+      "image": "rednote/live-lep048/21.webp",
+      "sourcePanels": [
+        32
       ],
-      "antonyms": [
-       "by the bottle only"
-      ],
-      "examples": [
-       "Can we get that by the glass?",
-       "Only three reds are by the glass."
-      ],
-      "historicalEvolution": "The phrase rides on 'by' as a unit marker — by the glass, by the pound, by the hour."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/kən wi ɡɛt ðæt baɪ ðə ɡlæs/",
-     "fastIpa": "/kən wi ɡɛt ðæt baɪ ðə ɡlæs/",
-     "carefulSpeakerGuide": "Can we GET that / by the GLASS?",
-     "fastSpeechFeatures": [
-      "'can' weakens to /kən/; the unit phrase takes the stress."
-     ],
-     "intonationAndChunking": "Can we get that by the GLASS? ↗ — the format question.",
-     "keyDifference": "Only 'can' reduces."
-    },
-    "naturalSpeechIpa": "/kən wi ɡɛt ðæt baɪ ðə ɡlæs/",
-    "grammar": {
-     "structure": "A modal request question 'Can we get that' plus the unit phrase 'by the glass'.",
-     "points": [
-      {
-       "label": "Unit phrase with 'by'",
-       "excerpt": "by the glass",
-       "explanation": "'By the X' names the unit of sale — the same frame as 'by the slice' and 'by the dozen'."
+      "focus": "by the glass",
+      "analysis": {
+        "translation": "这个能按杯点吗？",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural; \"Can we get ...?\" is the characteristically American way to order, and \"by the glass\" is standard everywhere.",
+          "evidence": [
+            "\"Can we get\" is very common in American restaurants; British speakers more often say \"Could we have\" and some consider \"get\" abrupt.",
+            "\"by the glass\" is the standard term for wine sold in single glasses rather than bottles."
+          ]
+        },
+        "terms": [
+          {
+            "term": "by the glass",
+            "chinese": "按杯（点/卖）",
+            "ipa": "/baɪ ðə ˈɡlæs/",
+            "originalMeaning": "Sold or served one glass at a time rather than by the bottle; here, she asks whether the Pinot Noir is available in single glasses.",
+            "synonyms": [
+              "per glass"
+            ],
+            "antonyms": [
+              "by the bottle"
+            ],
+            "examples": [
+              "They have about ten wines by the glass.",
+              "Is the champagne available by the glass, or only by the bottle?"
+            ],
+            "historicalEvolution": "Part of the pattern \"by the + unit\" (by the hour, by the pound) for how things are sold or measured, long established in English."
+          },
+          {
+            "term": "Can we get ...?",
+            "chinese": "我们可以要……吗？",
+            "ipa": "/kən wi ˈɡɛt/",
+            "originalMeaning": "A casual, polite way to order or request something; here, she asks to order the wine in glasses.",
+            "synonyms": [
+              "Could we have ...?",
+              "Can we have ...?",
+              "We'd like ..."
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can we get the check, please?",
+              "Can we get some more napkins when you have a second?"
+            ],
+            "historicalEvolution": "\"Get\" meaning obtain is from Old Norse geta; \"Can I/we get\" as an ordering formula spread in American English in the late 20th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/kæn wi ˈɡɛt ˈðæt baɪ ðə ˈɡlæs/",
+          "fastIpa": "/kən wi ˈɡɛt̚ ðæt̚ baɪ ðə ˈɡlæs/",
+          "carefulSpeakerGuide": "can we GET that / by the GLASS?",
+          "fastSpeechFeatures": [
+            "\"Can\": weak form [kən] at the start of the question.",
+            "\"get that\": the /t/ is unreleased before /ð/.",
+            "\"that by\": the /t/ is unreleased before /b/."
+          ],
+          "intonationAndChunking": "Can we GET that / by the GLASS? ↗ — a yes/no rise on GLASS, which carries the focus.",
+          "keyDifference": "Careful speech gives \"can\" a full [æ] and releases the t's; fluent speech says [kən] and holds the t's silently."
+        },
+        "grammar": {
+          "structure": "Yes/no question: modal \"Can\" + subject \"we\" + verb \"get\" + object \"that\" + adverbial prepositional phrase \"by the glass\".",
+          "points": [
+            {
+              "label": "Can for polite requests",
+              "excerpt": "Can we get that",
+              "explanation": "\"Can\" asks about possibility and doubles as a request; \"that\" refers to the Pinot Noir just recommended."
+            },
+            {
+              "label": "by the + unit of sale",
+              "excerpt": "by the glass",
+              "explanation": "\"By the\" + a singular unit names how something is sold or measured; the article \"the\" is required here (not \"by glass\")."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a server pouring red wine into a single stemmed glass at a steakhouse table, a second empty glass waiting beside it and a woman watching; warm candlelight, softly blurred dining room. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kən wi ˈɡɛt̚ ðæt̚ baɪ ðə ˈɡlæs/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman at a steakhouse asking whether a wine is available by the glass, warm light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "22",
-   "text": "Absolutely.",
-   "speaker": "服务员",
-   "ipa": "/ˌæbsəˈlutli/",
-   "image": "rednote/live-lep048/22.webp",
-   "sourcePanels": [
-    33
-   ],
-   "focus": "Absolutely",
-   "analysis": {
-    "translation": "当然（可以）。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the server's 'Absolutely' mirrors her own earlier one: the scene's enthusiasm is mutual.",
-     "evidence": [
-      "In service register it promises without hedging.",
-      "The quick yes keeps the order moving toward the recap."
-     ]
-    },
-    "terms": [
-     {
-      "term": "Absolutely",
-      "chinese": "当然、完全可以",
-      "ipa": "/ˌæbsəˈlutli/",
-      "originalMeaning": "An emphatic, unqualified yes; in service speech, a promise of easy compliance.",
-      "synonyms": [
-       "certainly",
-       "of course"
+    {
+      "id": "22",
+      "text": "Absolutely.",
+      "speaker": "服务员",
+      "ipa": "/ˌæbsəˈluʔli/",
+      "image": "rednote/live-lep048/22.webp",
+      "sourcePanels": [
+        33
       ],
-      "antonyms": [
-       "absolutely not"
-      ],
-      "examples": [
-       "Can we get that by the glass? — Absolutely.",
-       "Absolutely, two glasses coming up."
-      ],
-      "historicalEvolution": "From Latin 'absolutus' (complete, freed) — the yes with nothing reserved."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˌæbsəˈlutli/",
-     "fastIpa": "/ˌæbsəˈlutli/",
-     "carefulSpeakerGuide": "Ab-so-LUTE-ly",
-     "fastSpeechFeatures": [
-      "A bright, full fall — the server's matching enthusiasm."
-     ],
-     "intonationAndChunking": "AbsoLUTely ↘ — granted at once.",
-     "keyDifference": "No reduction; the full word is the warmth."
-    },
-    "naturalSpeechIpa": "/ˌæbsəˈlutli/",
-    "grammar": {
-     "structure": "A single adverb as a complete affirmative answer.",
-     "points": [
-      {
-       "label": "Mirrored answer",
-       "excerpt": "Absolutely.",
-       "explanation": "Repeating the customer's own emphatic word builds rapport — a classic service echo."
+      "focus": "Absolutely",
+      "analysis": {
+        "translation": "当然可以。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural for a server agreeing to a request; used everywhere and especially frequent in American customer service.",
+          "evidence": [
+            "\"Absolutely\" alone is a warm, emphatic yes, typical of friendly American service language.",
+            "It sounds more enthusiastic than \"Yes, we can\" or \"Sure\"."
+          ]
+        },
+        "terms": [
+          {
+            "term": "absolutely",
+            "chinese": "当然可以",
+            "ipa": "/ˌæbsəˈlutli/",
+            "originalMeaning": "Used alone, an emphatic yes; here, the server confirms the wine is available by the glass. As an adverb it means completely.",
+            "synonyms": [
+              "certainly",
+              "of course",
+              "sure thing"
+            ],
+            "antonyms": [
+              "I'm afraid not",
+              "unfortunately not"
+            ],
+            "examples": [
+              "Could I swap the fries for a salad? Absolutely.",
+              "Can I bring my dog inside? Absolutely, he's welcome."
+            ],
+            "historicalEvolution": "From \"absolute\" (Latin absolutus, unrestricted); as a one-word emphatic yes it became common in the 20th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˌæbsəˈlutli/",
+          "fastIpa": "/ˌæbsəˈluʔli/",
+          "carefulSpeakerGuide": "ab-so-LUTE-ly.",
+          "fastSpeechFeatures": [
+            "\"absolutely\": the /t/ before /l/ becomes a glottal stop, [ˌæbsəˈluʔli].",
+            "\"-so-\": reduces to schwa, [sə]."
+          ],
+          "intonationAndChunking": "abso LUTEly ↘ — one word with a bright high fall on LUTE.",
+          "keyDifference": "Careful speech releases the t before -ly; fluent service speech uses a glottal stop and a warm, rising-falling pitch."
+        },
+        "grammar": {
+          "structure": "Single-word reply: adverb \"Absolutely\" standing for \"Yes, you absolutely can.\"",
+          "points": [
+            {
+              "label": "Adverb as a one-word answer",
+              "excerpt": "Absolutely",
+              "explanation": "The degree adverb stands in for a full yes; the rest is understood from the customer's question."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a smiling server in a black apron giving a quick nod to a seated couple at a steakhouse table, wine list tucked under one arm; warm amber lighting, dark wood interior. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌæbsəˈluʔli/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a waiter answering with an enthusiastic nod at a steakhouse table, warm light, close-up, no text or logos."
-   }
-  },
-  {
-   "id": "23",
-   "text": "Two glasses instead of a bottle?",
-   "speaker": "服务员",
-   "ipa": "/tu ˈɡlæsɪz ɪnˈstɛd əv ə ˈbɑtəl/",
-   "image": "rednote/live-lep048/23.webp",
-   "sourcePanels": [
-    34
-   ],
-   "focus": "instead of",
-   "analysis": {
-    "translation": "要两杯，不要整瓶，对吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the server confirms the format by restating it as an either/or summary, the professional double-check.",
-     "evidence": [
-      "'Instead of' makes the substitution explicit: glasses replace the bottle.",
-      "The rising tune asks for a yes before he pours."
-     ]
-    },
-    "terms": [
-     {
-      "term": "instead of",
-      "chinese": "而不是、代替",
-      "ipa": "/ɪnˈstɛd əv/",
-      "originalMeaning": "In place of; the phrase that names a substitution.",
-      "synonyms": [
-       "rather than",
-       "in place of"
+    {
+      "id": "23",
+      "text": "Two glasses instead of a bottle?",
+      "speaker": "服务员",
+      "ipa": "/ˈtu ˈɡlæsəz ɪnˈstɛɾəvə ˈbɑɾl̩/",
+      "image": "rednote/live-lep048/23.webp",
+      "sourcePanels": [
+        34
       ],
-      "antonyms": [
-       "as well as"
-      ],
-      "examples": [
-       "Two glasses instead of a bottle?",
-       "Tea instead of coffee, please."
-      ],
-      "historicalEvolution": "'Stead' is Old English 'stede' (a place) — 'instead' is literally 'in the place of'."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/tu ˈɡlæsɪz ɪnˈstɛd əv ə ˈbɑtəl/",
-     "fastIpa": "/tu ˈɡlæsɪz ɪnˈstɛd əv ə ˈbɑtəl/",
-     "carefulSpeakerGuide": "TWO GLASS-es / in-STEAD of a BOT-tle?",
-     "fastSpeechFeatures": [
-      "The two options get balanced stress — the confirmation is a scale."
-     ],
-     "intonationAndChunking": "Two glasses instead of a BOTtle? ↗ — the order, played back for a yes.",
-     "keyDifference": "No notable reduction."
-    },
-    "naturalSpeechIpa": "/tu ˈɡlæsɪz ɪnˈstɛd əv ə ˈbɑtəl/",
-    "grammar": {
-     "structure": "An elliptical confirmation question: the noun phrase 'Two glasses' plus the substitution phrase 'instead of a bottle', with the verb understood.",
-     "points": [
-      {
-       "label": "Elliptical playback",
-       "excerpt": "Two glasses instead of a bottle?",
-       "explanation": "Servers replay orders as fragments — the missing verb ('you want') is the whole exchange's frame."
+      "focus": "instead of",
+      "analysis": {
+        "translation": "两杯，不要整瓶，对吗？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural clipped confirmation question used by servers everywhere.",
+          "evidence": [
+            "The verbless question (\"Two glasses instead of a bottle?\") is a normal way to confirm an order, carried by rising intonation.",
+            "\"instead of\" is the standard way to name the rejected alternative."
+          ]
+        },
+        "terms": [
+          {
+            "term": "instead of",
+            "chinese": "而不是，代替",
+            "ipa": "/ɪnˈstɛd əv/",
+            "originalMeaning": "In place of; used to name the option not chosen; here, glasses are ordered rather than a whole bottle.",
+            "synonyms": [
+              "rather than",
+              "in place of"
+            ],
+            "antonyms": [
+              "as well as",
+              "in addition to"
+            ],
+            "examples": [
+              "Let's take the train instead of driving.",
+              "I had soup instead of a sandwich for lunch."
+            ],
+            "historicalEvolution": "From \"in stead of\", using Old English stede (place); written as one word from the 1600s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈtu ˈɡlæsɪz ɪnˈstɛd əv ə ˈbɑtəl/",
+          "fastIpa": "/ˈtu ˈɡlæsəz ɪnˈstɛɾəvə ˈbɑɾl̩/",
+          "carefulSpeakerGuide": "TWO GLASS-es / in-STEAD of a BOT-tle?",
+          "fastSpeechFeatures": [
+            "\"instead of a\": the /d/ flaps before the vowel and the weak forms link, [ɪnˈstɛɾəvə].",
+            "\"bottle\": the /t/ flaps and the ending is a syllabic l, [ˈbɑɾl̩].",
+            "\"glasses\": the plural ending reduces, [ˈɡlæsəz]."
+          ],
+          "intonationAndChunking": "TWO GLASSes ↗ / instead of a BOTtle? ↗ — a checking question with a final rise; contrastive focus on GLASSES versus BOTTLE.",
+          "keyDifference": "Careful speech separates \"instead of a\" and says \"bot-tle\" with a t; fluent American speech says \"in-STED-uv-uh BAH-dl\"."
+        },
+        "grammar": {
+          "structure": "Verbless question: noun phrase \"Two glasses\" + prepositional phrase \"instead of a bottle\"; the frame \"So you'd like ...\" is understood.",
+          "points": [
+            {
+              "label": "Elliptical confirmation question",
+              "excerpt": "Two glasses instead of a bottle",
+              "explanation": "Only the key information is spoken; rising intonation alone makes it a question. Servers use this to double-check an order quickly."
+            },
+            {
+              "label": "Compound preposition",
+              "excerpt": "instead of a bottle",
+              "explanation": "\"Instead of\" works as a single preposition and takes a noun phrase; it names the alternative that is not chosen."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a server at a steakhouse table holding up two fingers with a questioning look, a bottle of Pinot Noir in the other hand, while a couple listens; warm low lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtu ˈɡlæsəz ɪnˈstɛɾəvə ˈbɑɾl̩/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a waiter holding up two fingers to confirm two glasses of wine rather than a bottle, warm steakhouse light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "24",
-   "text": "Yep, just a glass each.",
-   "speaker": "女顾客",
-   "ipa": "/jɛp dʒəs ə ɡlæs itʃ/",
-   "image": "rednote/live-lep048/24.webp",
-   "sourcePanels": [
-    35
-   ],
-   "focus": "a glass each",
-   "analysis": {
-    "translation": "对，一人一杯就好。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'a glass each' is the standard American distributive: one per person, no more.",
-     "evidence": [
-      "'Each' distributes the glasses across the two diners in one word.",
-      "'Just' caps the amount — moderation as a complete order."
-     ]
-    },
-    "terms": [
-     {
-      "term": "a glass each",
-      "chinese": "一人一杯",
-      "ipa": "/ə ɡlæs itʃ/",
-      "originalMeaning": "One glass per person; 'each' after the noun distributes the items across people.",
-      "synonyms": [
-       "one each",
-       "a glass apiece"
+    {
+      "id": "24",
+      "text": "Yep, just a glass each.",
+      "speaker": "女顾客",
+      "ipa": "/jɛp̚ dʒəstə ˈɡlæs ˈitʃ/",
+      "image": "rednote/live-lep048/24.webp",
+      "sourcePanels": [
+        35
       ],
-      "antonyms": [
-       "a bottle to share"
-      ],
-      "examples": [
-       "Yep, just a glass each.",
-       "Desserts? Just a coffee each."
-      ],
-      "historicalEvolution": "'Each' is Old English 'ælc' — 'a' plus 'lic' (ever-alike): every one alike, one apiece."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/jɛp dʒʌst ə ɡlæs itʃ/",
-     "fastIpa": "/jɛp dʒəs ə ɡlæs itʃ/",
-     "carefulSpeakerGuide": "YEP, / just a GLASS EACH",
-     "fastSpeechFeatures": [
-      "'just' trims to /dʒəs/ in fluent speech."
-     ],
-     "intonationAndChunking": "Yep, just a glass EACH ↘ — the format, confirmed.",
-     "keyDifference": "Only 'just' shrinks."
-    },
-    "naturalSpeechIpa": "/jɛp dʒəs ə ɡlæs itʃ/",
-    "grammar": {
-     "structure": "A yes-word plus an elliptical noun phrase 'just a glass each', the verb and subject understood.",
-     "points": [
-      {
-       "label": "Distributive 'each'",
-       "excerpt": "a glass each",
-       "explanation": "Postposed 'each' divides the total by persons — 'two dollars each', 'a glass each'."
+      "focus": "a glass each",
+      "analysis": {
+        "translation": "对，一人一杯就行。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, casual reply in every variety; \"Yep\" is informal but entirely ordinary in American speech.",
+          "evidence": [
+            "\"Yep\" is the casual form of \"yes\".",
+            "\"just a glass each\" uses distributive \"each\" after the noun phrase, the normal way to say one per person.",
+            "\"just\" signals that one glass is all they want."
+          ]
+        },
+        "terms": [
+          {
+            "term": "a glass each",
+            "chinese": "每人一杯",
+            "ipa": "/ə ˈɡlæs ˈitʃ/",
+            "originalMeaning": "One glass for every person; \"each\" after a quantity means \"per person\"; here, she confirms one glass for herself and one for her partner.",
+            "synonyms": [
+              "one glass apiece",
+              "one per person"
+            ],
+            "antonyms": [
+              "a glass to share",
+              "one between us"
+            ],
+            "examples": [
+              "We'll take a coffee each, thanks.",
+              "The kids got five dollars each for helping."
+            ],
+            "historicalEvolution": "\"Each\" comes from Old English ǣlc; its use after a quantity to mean \"per person\" is long established."
+          },
+          {
+            "term": "yep",
+            "chinese": "嗯，对",
+            "ipa": "/jɛp/",
+            "originalMeaning": "An informal yes; here, she confirms the server's question.",
+            "synonyms": [
+              "yeah",
+              "yup",
+              "uh-huh"
+            ],
+            "antonyms": [
+              "nope",
+              "nah"
+            ],
+            "examples": [
+              "Ready to go? Yep, just grabbing my keys.",
+              "Yep, that's the one I meant."
+            ],
+            "historicalEvolution": "An American colloquial variant of \"yes\", recorded from the late 1800s; the final p reflects closing the lips at the end."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/jɛp | ˈdʒʌst ə ˈɡlæs ˈitʃ/",
+          "fastIpa": "/jɛp̚ dʒəstə ˈɡlæs ˈitʃ/",
+          "carefulSpeakerGuide": "YEP, / just a GLASS EACH.",
+          "fastSpeechFeatures": [
+            "\"Yep\": the final /p/ is unreleased, [jɛp̚].",
+            "\"just a\": the /t/ links into the weak article, [dʒəstə].",
+            "\"glass each\": the /s/ links straight into the vowel, [ˈɡlæsˈitʃ]."
+          ],
+          "intonationAndChunking": "YEP ↘ / just a GLASS EACH ↘ — two falling chunks; focus on EACH.",
+          "keyDifference": "Careful speech separates \"just\" and \"a\" and pauses after \"Yep\"; fluent speech says \"jus-tuh GLASS-each\" in one breath."
+        },
+        "grammar": {
+          "structure": "Interjection \"Yep\" + elliptical noun phrase \"just a glass each\" (= we'd just like a glass each).",
+          "points": [
+            {
+              "label": "Distributive each after a noun phrase",
+              "excerpt": "a glass each",
+              "explanation": "\"Each\" placed after the noun phrase means \"for every person\"; \"each a glass\" would be wrong."
+            },
+            {
+              "label": "Ellipsis",
+              "excerpt": "just a glass each",
+              "explanation": "The subject and verb (\"we'd like\") are dropped because the server's question supplies them."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a woman at a steakhouse table nodding and gesturing between herself and her partner, two empty wine glasses in front of them, a server writing the order; warm candlelight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jɛp̚ dʒəstə ˈɡlæs ˈitʃ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman at a steakhouse confirming one glass of wine per person with a nod, warm light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "25",
-   "text": "Thanks for walking me through everything.",
-   "speaker": "女顾客",
-   "ipa": "/θæŋks fɚ ˈwɔkɪŋ mi θru ˈɛvriˌθɪŋ/",
-   "image": "rednote/live-lep048/25.webp",
-   "sourcePanels": [
-    36
-   ],
-   "focus": "walking me through",
-   "analysis": {
-    "translation": "谢谢你帮我把这些都讲清楚。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'walk someone through' is the standard American phrase for patiently explaining options step by step, which is exactly what he did.",
-     "evidence": [
-      "The metaphor is physical: he accompanied her through the menu as through a building.",
-      "Thanking for guidance — not just for service — elevates the compliment."
-     ]
-    },
-    "terms": [
-     {
-      "term": "walking me through",
-      "chinese": "带着我一步步讲清楚",
-      "ipa": "/ˈwɔkɪŋ mi θru/",
-      "originalMeaning": "Guiding someone through a process or set of options step by step, patiently.",
-      "synonyms": [
-       "taking me through",
-       "explaining step by step"
+    {
+      "id": "25",
+      "text": "Thanks for walking me through everything.",
+      "speaker": "女顾客",
+      "ipa": "/ˈθæŋks fər ˈwɔkɪn mi θru ˈɛvriθɪŋ/",
+      "image": "rednote/live-lep048/25.webp",
+      "sourcePanels": [
+        36
       ],
-      "antonyms": [
-       "leaving me to figure it out"
-      ],
-      "examples": [
-       "Thanks for walking me through everything.",
-       "Can you walk me through the form?"
-      ],
-      "historicalEvolution": "The guiding sense of 'walk through' grew from literal accompanied walks and theatre rehearsals ('walk-throughs') in the 20th century."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/θæŋks fɔr ˈwɔkɪŋ mi θru ˈɛvriˌθɪŋ/",
-     "fastIpa": "/θæŋks fɚ ˈwɔkɪŋ mi θru ˈɛvriˌθɪŋ/",
-     "carefulSpeakerGuide": "THANKS / for WALK-ing me THROUGH / EV-ery-thing",
-     "fastSpeechFeatures": [
-      "'for' weakens to /fɚ/ in fluent speech."
-     ],
-     "intonationAndChunking": "Thanks for walking me through EVerything ↘ — gratitude for the guidance, not just the food.",
-     "keyDifference": "Only 'for' reduces."
-    },
-    "naturalSpeechIpa": "/θæŋks fɚ ˈwɔkɪŋ mi θru ˈɛvriˌθɪŋ/",
-    "grammar": {
-     "structure": "'Thanks for' plus the gerund phrase 'walking me through everything', with the phrasal verb's object split around 'through'.",
-     "points": [
-      {
-       "label": "Phrasal verb with split object",
-       "excerpt": "walking me through",
-       "explanation": "Pronouns go inside 'walk through' — 'walking me through', never 'walking through me' in this sense."
+      "focus": "walking me through",
+      "analysis": {
+        "translation": "谢谢你给我们讲得这么详细。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural and warm; \"walk someone through\" is common in American English and widely used elsewhere.",
+          "evidence": [
+            "\"walk someone through something\" means explain it step by step, a very common phrase in American service and workplace talk.",
+            "\"Thanks for + -ing\" is the standard pattern for thanking someone for an action."
+          ]
+        },
+        "terms": [
+          {
+            "term": "walk (someone) through (something)",
+            "chinese": "一步步地给（某人）讲解",
+            "ipa": "/ˈwɔk ˈsʌmˌwʌn ˈθru/",
+            "originalMeaning": "To explain something to someone carefully, step by step; here, the server guided her through the steaks, sides and wine. Literally, to lead someone on foot through a place.",
+            "synonyms": [
+              "talk someone through",
+              "explain step by step",
+              "guide someone through"
+            ],
+            "antonyms": [
+              "leave someone to figure it out"
+            ],
+            "examples": [
+              "Can you walk me through how to set up the printer?",
+              "Our accountant walked us through the tax forms line by line."
+            ],
+            "historicalEvolution": "From the literal sense of guiding someone on foot; in theater \"walk through\" meant a basic rehearsal, and the figurative sense of explaining step by step became common in the 20th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈθæŋks fɔr ˈwɔkɪŋ mi θru ˈɛvriˌθɪŋ/",
+          "fastIpa": "/ˈθæŋks fər ˈwɔkɪn mi θru ˈɛvriθɪŋ/",
+          "carefulSpeakerGuide": "THANKS for WALK-ing me through / EV-ery-thing.",
+          "fastSpeechFeatures": [
+            "\"for\": weak form [fər].",
+            "\"walking\": the -ing is often [ɪn] in relaxed speech, [ˈwɔkɪn].",
+            "\"everything\": three syllables, [ˈɛvriθɪŋ]."
+          ],
+          "intonationAndChunking": "THANKS for WALKing me through ↗ / EVerything ↘ — focus on THANKS and EVERYTHING, falling at the end.",
+          "keyDifference": "Careful speech gives \"for\" a full vowel and a clear -ing; fluent speech says \"fer WALK-in me through\" and runs to EVERYTHING."
+        },
+        "grammar": {
+          "structure": "Elliptical clause: \"Thanks\" (= Thank you) + preposition \"for\" + gerund phrase \"walking me through everything\" (phrasal verb split by its object).",
+          "points": [
+            {
+              "label": "Thanks for + gerund",
+              "excerpt": "Thanks for walking",
+              "explanation": "After the preposition \"for\" the verb takes -ing form; the gerund names what she's grateful for."
+            },
+            {
+              "label": "Separable phrasal verb",
+              "excerpt": "walking me through everything",
+              "explanation": "The person goes between \"walk\" and \"through\", and the thing explained follows; a pronoun object must take this position (\"walk me through\", not \"walk through me\")."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a woman at a steakhouse table smiling warmly up at a server as he finishes taking the order, her partner raising a hand in thanks; warm amber lighting, candles and wine glasses on the table. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈθæŋks fər ˈwɔkɪn mi θru ˈɛvriθɪŋ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman at a steakhouse thanking the waiter warmly for patiently explaining the whole menu, warm light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "26",
-   "text": "Of course.",
-   "speaker": "服务员",
-   "ipa": "/əv kɔrs/",
-   "image": "rednote/live-lep048/26.webp",
-   "sourcePanels": [
-    37
-   ],
-   "focus": "Of course",
-   "analysis": {
-    "translation": "不客气。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — servers answer thanks with 'Of course' as readily as 'You're welcome'; it treats the help as part of the job's pleasure.",
-     "evidence": [
-      "The phrase closes the service loop: guidance given, gratitude received.",
-      "Its lightness matches the scene's easy professionalism."
-     ]
-    },
-    "terms": [
-     {
-      "term": "of course",
-      "chinese": "不客气、当然",
-      "ipa": "/əv kɔrs/",
-      "originalMeaning": "As a reply to thanks: the help was natural and gladly given.",
-      "synonyms": [
-       "you're welcome",
-       "my pleasure"
+    {
+      "id": "26",
+      "text": "Of course.",
+      "speaker": "服务员",
+      "ipa": "/əˈkɔrs/",
+      "image": "rednote/live-lep048/26.webp",
+      "sourcePanels": [
+        37
       ],
-      "antonyms": [],
-      "examples": [
-       "Thanks for everything. — Of course.",
-       "Of course, anytime."
-      ],
-      "historicalEvolution": "The thanks-reply use rides on the older 'naturally, as a matter of course' sense — help given as a matter of course."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/əv kɔrs/",
-     "fastIpa": "/əv kɔrs/",
-     "carefulSpeakerGuide": "Of COURSE",
-     "fastSpeechFeatures": [
-      "A warm, dismissive-of-thanks fall."
-     ],
-     "intonationAndChunking": "Of COURSE ↘ — the pleasure was his.",
-     "keyDifference": "No reduction; the formula is complete."
-    },
-    "naturalSpeechIpa": "/əv kɔrs/",
-    "grammar": {
-     "structure": "A prepositional phrase functioning as a complete reply to thanks.",
-     "points": [
-      {
-       "label": "Reply formula",
-       "excerpt": "Of course.",
-       "explanation": "The missing frame — 'of course I was happy to' — is the hospitality the phrase performs."
+      "focus": "Of course",
+      "analysis": {
+        "translation": "应该的。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural in American English as a reply to thanks; also common elsewhere.",
+          "evidence": [
+            "\"Of course\" as a reply to \"Thanks\" means \"it was no trouble\"; American servers also say \"My pleasure\", \"You got it\" or \"No problem\"."
+          ]
+        },
+        "terms": [
+          {
+            "term": "of course",
+            "chinese": "不客气，应该的",
+            "ipa": "/əv ˈkɔrs/",
+            "originalMeaning": "Usually means \"certainly\" or \"naturally\"; in reply to thanks it means \"you're welcome, no trouble at all\", as the server uses it here.",
+            "synonyms": [
+              "my pleasure",
+              "you're welcome",
+              "no problem"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Thanks for watching the kids last night. Of course, anytime.",
+              "Thank you for the ride. Oh, of course!"
+            ],
+            "historicalEvolution": "From \"of course\" meaning in the natural order of things (course = path), 1500s; its use as a reply to thanks has become common in recent decades."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/əv ˈkɔrs/",
+          "fastIpa": "/əˈkɔrs/",
+          "carefulSpeakerGuide": "of COURSE.",
+          "fastSpeechFeatures": [
+            "\"of\": reduces to [ə] before the /k/ in quick speech, [əˈkɔrs].",
+            "\"course\": fully rhotic, [kɔrs]."
+          ],
+          "intonationAndChunking": "of COURSE ↘ — a warm fall on COURSE.",
+          "keyDifference": "Careful speech keeps the v of \"of\"; fluent speech often drops it, \"uh-COURSE\"."
+        },
+        "grammar": {
+          "structure": "Fixed expression used as a complete reply.",
+          "points": [
+            {
+              "label": "Fixed expression",
+              "excerpt": "Of course",
+              "explanation": "Works as a single unit, not as \"of\" + \"course\" separately; as a reply to thanks it plays down the favor."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a friendly server with a notepad giving a warm smile and slight nod to a thankful couple at a steakhouse table; warm evening lighting, softly blurred dining room. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈkɔrs/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a waiter smiling modestly as a customer thanks him at a steakhouse table, warm light, close-up, no text or logos."
-   }
-  },
-  {
-   "id": "27",
-   "text": "One porterhouse, medium rare, those two sides, and two Pinots.",
-   "speaker": "服务员",
-   "ipa": "/wʌn ˈpɔrtɚˌhaʊs ˈmidiəm rɛr ðoʊz tu saɪdz ən tu ˈpinoʊz/",
-   "image": "rednote/live-lep048/27.webp",
-   "sourcePanels": [
-    38,
-    39
-   ],
-   "focus": "two Pinots",
-   "analysis": {
-    "translation": "一份红屋牛排，三分熟，刚才那两份配菜，再加两杯黑皮诺。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the order read-back is a professional ritual in American restaurants, and its list grammar (items separated by commas, 'and' before the last) is exactly standard. The burned-in caption splits the list across two panels, the second starting lowercase [sic]; 'Pinots' counts glasses of Pinot Noir, not bottles.",
-     "evidence": [
-      "Reading back catches errors before the kitchen does — the recap is a system, not a courtesy.",
-      "Each item compresses a whole earlier exchange into a noun phrase."
-     ]
-    },
-    "terms": [
-     {
-      "term": "two Pinots",
-      "chinese": "两杯黑皮诺",
-      "ipa": "/tu ˈpinoʊz/",
-      "originalMeaning": "Two glasses of Pinot Noir; wine names pluralize to count servings.",
-      "synonyms": [
-       "two glasses of Pinot",
-       "two Pinot Noirs"
+    {
+      "id": "27",
+      "text": "One porterhouse, medium rare, those two sides, and two Pinots.",
+      "speaker": "服务员",
+      "ipa": "/ˈwʌn ˈpɔrɾɚhaʊs ˈmidiəm ˈrɛr ðoʊz ˈtu ˈsaɪdz ən ˈtu ˈpinoʊz/",
+      "image": "rednote/live-lep048/27.webp",
+      "sourcePanels": [
+        38,
+        39
       ],
-      "antonyms": [
-       "a bottle of Pinot"
-      ],
-      "examples": [
-       "And two Pinots.",
-       "They ordered two Pinots and a Cabernet."
-      ],
-      "historicalEvolution": "Counting wines by the grape name ('two Pinots') is standard bar shorthand — the glass is understood."
-     },
-     {
-      "term": "those two sides",
-      "chinese": "刚才那两份配菜",
-      "ipa": "/ðoʊz tu saɪdz/",
-      "originalMeaning": "The specific side dishes already chosen, pointed back at by 'those'.",
-      "synonyms": [
-       "the two sides we picked",
-       "both sides"
-      ],
-      "antonyms": [],
-      "examples": [
-       "Those two sides, and two Pinots.",
-       "Add those two sides to the order."
-      ],
-      "historicalEvolution": "'Those' for items established in talk is the conversational twin of 'that' for objects in sight."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/wʌn ˈpɔrtɚˌhaʊs ˈmidiəm rɛr ðoʊz tu saɪdz ənd tu ˈpinoʊz/",
-     "fastIpa": "/wʌn ˈpɔrtɚˌhaʊs ˈmidiəm rɛr ðoʊz tu saɪdz ən tu ˈpinoʊz/",
-     "carefulSpeakerGuide": "ONE PORT-er-house, / ME-di-um RARE, / those TWO SIDES, / and TWO Pi-NOTS",
-     "fastSpeechFeatures": [
-      "A list rhythm: each item its own small fall, the final 'and' reduced to /ən/."
-     ],
-     "intonationAndChunking": "One porterhouse, medium rare, those two sides, and two PiNOTS ↘ — the order, read back complete.",
-     "keyDifference": "Fluent delivery shrinks only the list's 'and'."
-    },
-    "naturalSpeechIpa": "/wʌn ˈpɔrtɚˌhaʊs ˈmidiəm rɛr ðoʊz tu saɪdz ən tu ˈpinoʊz/",
-    "grammar": {
-     "structure": "A verbless list sentence: four noun phrases coordinated by commas and a final 'and', standing for 'So that's...'.",
-     "points": [
-      {
-       "label": "List as a sentence",
-       "excerpt": "One porterhouse, medium rare, those two sides, and two Pinots",
-       "explanation": "Order recaps drop the verb entirely; the list itself performs the confirmation, item by item."
+      "focus": "two Pinots",
+      "analysis": {
+        "translation": "一份红屋牛排，三分熟，那两样配菜，再加两杯黑皮诺。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — exactly how servers read back an order; natural in all varieties, with American menu names.",
+          "evidence": [
+            "A verbless list of noun phrases is the standard format for repeating an order back.",
+            "\"two Pinots\" uses the wine name as a countable noun for two glasses of it, normal restaurant shorthand.",
+            "\"those two sides\" refers back to the sides already named instead of repeating them."
+          ]
+        },
+        "terms": [
+          {
+            "term": "two Pinots",
+            "chinese": "两杯黑皮诺",
+            "ipa": "/ˈtu ˈpinoʊz/",
+            "originalMeaning": "A wine or drink name used as a countable noun for servings of it; here, two glasses of Pinot Noir.",
+            "synonyms": [
+              "two glasses of Pinot",
+              "two Pinot Noirs"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can we get two lattes and a Pinot for the table?",
+              "She ordered three Coronas and a lemonade."
+            ],
+            "historicalEvolution": "Using a drink name as a count noun for a serving (\"two coffees\", \"a beer\") is long established; \"Pinot\" as a short form of Pinot Noir is modern."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈwʌn ˈpɔrtərˌhaʊs | ˈmidiəm ˈrɛr | ðoʊz ˈtu ˈsaɪdz | ænd ˈtu ˈpinoʊz/",
+          "fastIpa": "/ˈwʌn ˈpɔrɾɚhaʊs ˈmidiəm ˈrɛr ðoʊz ˈtu ˈsaɪdz ən ˈtu ˈpinoʊz/",
+          "carefulSpeakerGuide": "ONE POR-ter-house, / ME-di-um RARE, / those TWO SIDES, / and TWO pi-NOS.",
+          "fastSpeechFeatures": [
+            "\"porterhouse\": the /t/ after /r/ flaps, [ˈpɔrɾɚhaʊs].",
+            "\"and\": weak form [ən].",
+            "\"Pinots\": the silent French t stays silent and the plural is [z], [ˈpinoʊz]."
+          ],
+          "intonationAndChunking": "ONE PORterhouse ↗ / MEdium RARE ↗ / those TWO SIDES ↗ / and TWO PiNOTS ↘ — a list read-back with rises on each item and a final fall; each item is new focus.",
+          "keyDifference": "Careful speech pauses clearly between items; fluent speech keeps the list rhythm but flaps \"porterhouse\" and reduces \"and\"."
+        },
+        "grammar": {
+          "structure": "Verbless list of four coordinated noun phrases: \"One porterhouse\", appositive \"medium rare\", \"those two sides\", \"and two Pinots\"; the frame \"So that's ...\" is understood.",
+          "points": [
+            {
+              "label": "Postpositive adjective",
+              "excerpt": "One porterhouse, medium rare",
+              "explanation": "\"Medium rare\" follows the noun, set off by a comma, as a detail of how it is cooked; this order is standard in order read-backs."
+            },
+            {
+              "label": "Demonstrative for prior reference",
+              "excerpt": "those two sides",
+              "explanation": "\"Those\" points back to the sides already ordered, saving the server from repeating the dishes."
+            },
+            {
+              "label": "Proper noun used as count noun",
+              "excerpt": "two Pinots",
+              "explanation": "The wine's name takes a plural -s to mean two servings of it."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a server standing at a steakhouse table reading from his notepad, counting items on his fingers, while a seated couple listens and nods; warm amber lighting, wine glasses and bread on the table. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwʌn ˈpɔrɾɚhaʊs ˈmidiəm ˈrɛr ðoʊz ˈtu ˈsaɪdz ən ˈtu ˈpinoʊz/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a waiter reading back a complete order from his notepad to two women at a steakhouse table, warm light, medium shot, no readable text or logos."
-   }
-  },
-  {
-   "id": "28",
-   "text": "Sounds perfect.",
-   "speaker": "女顾客",
-   "ipa": "/saʊndz ˈpɚfɪkt/",
-   "image": "rednote/live-lep048/28.webp",
-   "sourcePanels": [
-    40
-   ],
-   "focus": "Sounds perfect",
-   "analysis": {
-    "translation": "没错，就这些（听起来完美）。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Sounds perfect' is the standard American sign-off on a read-back: the order, exactly as wanted.",
-     "evidence": [
-      "'Sounds' judges the spoken list — the recap was heard, not read, so the ear's verb is the right one.",
-      "The scene ends where good service ends: with the customer's confirmation."
-     ]
-    },
-    "terms": [
-     {
-      "term": "Sounds perfect",
-      "chinese": "听起来完美、没错就这样",
-      "ipa": "/saʊndz ˈpɚfɪkt/",
-      "originalMeaning": "A confirmation that a plan or recap is exactly right.",
-      "synonyms": [
-       "sounds great",
-       "that's exactly it"
+    {
+      "id": "28",
+      "text": "Sounds perfect.",
+      "speaker": "女顾客",
+      "ipa": "/ˈsaʊnz ˈpɝfɪk/",
+      "image": "rednote/live-lep048/28.webp",
+      "sourcePanels": [
+        40
       ],
-      "antonyms": [
-       "not quite"
-      ],
-      "examples": [
-       "Sounds perfect.",
-       "One porterhouse, medium rare. — Sounds perfect."
-      ],
-      "historicalEvolution": "'Sound' as a linking verb for impressions came from the noun (Old French 'son', Latin 'sonus') — judging by what reaches the ear."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/saʊndz ˈpɚfɪkt/",
-     "fastIpa": "/saʊndz ˈpɚfɪkt/",
-     "carefulSpeakerGuide": "SOUNDS PER-fect",
-     "fastSpeechFeatures": [
-      "A satisfied fall — the transaction's final note."
-     ],
-     "intonationAndChunking": "Sounds PERfect ↘ — order confirmed, scene closed.",
-     "keyDifference": "No reduction; satisfaction is delivered whole."
-    },
-    "naturalSpeechIpa": "/saʊndz ˈpɚfɪkt/",
-    "grammar": {
-     "structure": "Linking verb 'sounds' plus the adjective 'perfect', subject (the recap) understood from context.",
-     "points": [
-      {
-       "label": "Elliptical confirmation",
-       "excerpt": "Sounds perfect",
-       "explanation": "The subject is the whole read-back list — one event judged in two words."
+      "focus": "Sounds perfect",
+      "analysis": {
+        "translation": "听着很棒。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural casual approval in every variety; very common in American speech.",
+          "evidence": [
+            "\"Sounds perfect\" drops the subject \"That\", the usual informal pattern (\"Sounds good\", \"Sounds great\").",
+            "\"perfect\" is a common, slightly enthusiastic confirmation in service exchanges."
+          ]
+        },
+        "terms": [
+          {
+            "term": "Sounds perfect.",
+            "chinese": "听起来很好，就这样",
+            "ipa": "/ˈsaʊndz ˈpɝfɪkt/",
+            "originalMeaning": "A casual way to approve a plan or confirm something is exactly right; here, she confirms the server's read-back.",
+            "synonyms": [
+              "Sounds great.",
+              "Perfect.",
+              "That's perfect."
+            ],
+            "antonyms": [
+              "Not quite.",
+              "Actually, one change."
+            ],
+            "examples": [
+              "Pick you up at seven? Sounds perfect.",
+              "A quiet night in with takeout sounds perfect right now."
+            ],
+            "historicalEvolution": "\"Sound\" + adjective (to seem from what is heard or said) is long established; the subjectless \"Sounds good/perfect\" is 20th-century colloquial usage."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈsaʊndz ˈpɝfɪkt/",
+          "fastIpa": "/ˈsaʊnz ˈpɝfɪk/",
+          "carefulSpeakerGuide": "SOUNDS PER-fect.",
+          "fastSpeechFeatures": [
+            "\"Sounds\": the /d/ drops between /n/ and /z/, [saʊnz].",
+            "\"perfect\": the final /t/ is often dropped or unreleased, [ˈpɝfɪk]."
+          ],
+          "intonationAndChunking": "Sounds PERfect ↘ — one chunk with a fall on PER.",
+          "keyDifference": "Careful speech says every consonant in \"sounds\" and \"perfect\"; fluent speech says \"sounz PER-fec\"."
+        },
+        "grammar": {
+          "structure": "Elliptical clause: linking verb \"Sounds\" + adjective complement \"perfect\", subject \"That\" omitted.",
+          "points": [
+            {
+              "label": "Linking verb + adjective",
+              "excerpt": "Sounds perfect",
+              "explanation": "\"Sound\" works like \"be\" and takes an adjective (\"perfect\"), not an adverb; it means \"seems, from what I've heard\"."
+            },
+            {
+              "label": "Ellipsis of the subject",
+              "excerpt": "Sounds",
+              "explanation": "\"That\" is dropped, as is normal in this informal formula; the -s still shows the understood third-person subject."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a smiling couple at a steakhouse table, the woman giving a thumbs-up to a server who tucks his notepad away; warm candlelit ambience, glasses of red wine about to be poured. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsaʊnz ˈpɝfɪk/"
       }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo of a woman at a steakhouse handing the menu back to the waiter with a satisfied smile, warm light, medium shot, no text or logos."
-   }
-  }
- ]
+    }
+  ]
 }

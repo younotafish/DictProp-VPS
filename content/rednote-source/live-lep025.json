@@ -13,296 +13,316 @@
       "id": "01",
       "text": "Move, move!",
       "speaker": "绿衣女",
-      "ipa": "/muv muv/",
+      "ipa": "/ˈmuv ˈmuv/",
       "image": "rednote/live-lep025/01.webp",
       "sourcePanels": [
         1
       ],
       "focus": "Move",
       "analysis": {
-        "translation": "让一让，让一让！",
+        "translation": "让开，让开！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — as a panicked shout it is natural spoken American English, though deliberately blunt: repeating the bare imperative 'Move!' is what someone in a genuine hurry shouts while pushing through a crowd. It is not a polite request form; the scene itself contrasts it with the polite 'Excuse me' and 'Would it be okay if…' that follow.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere as a blunt, urgent command to get people out of your way, though it sounds rude to strangers.",
           "evidence": [
-            "The bare imperative with the subject 'you' dropped is the normal command form in English.",
-            "Doubling the imperative ('Move, move!') is a common spoken way to add urgency.",
-            "Native speakers would soften this to 'Excuse me' or 'Coming through!' in any non-emergency context."
+            "Bare \"Move\" as an imperative is curt; repeating it adds urgency and impatience.",
+            "A more polite American alternative while pushing through a crowd is \"Excuse me, coming through!\" or \"Sorry, can I get by?\"",
+            "\"Out of the way!\" is an equally common, equally rude option."
           ]
         },
         "terms": [
           {
             "term": "move",
-            "chinese": "让开；动起来",
+            "chinese": "让开；挪开",
             "ipa": "/muv/",
-            "originalMeaning": "As a shouted command, 'move' orders someone to get out of the way; its core meaning is to change position.",
+            "originalMeaning": "As an intransitive command, \"move\" means get out of someone's way or change position; here she is shoving her way toward the front of the line.",
             "synonyms": [
               "get out of the way",
-              "step aside",
-              "coming through"
+              "make way",
+              "step aside"
             ],
             "antonyms": [
               "stay put",
-              "stay where you are"
+              "stand still"
             ],
             "examples": [
-              "Move, please — the paramedics need to get through.",
-              "The usher waved at the aisle and said, 'Move down, folks.'"
+              "Can you move? I can't see the screen.",
+              "The paramedics yelled at the crowd to move so they could get the stretcher through."
             ],
-            "historicalEvolution": "From Old French movoir and Latin movēre, 'to set in motion'; the bare imperative has been used as a crowd command for centuries."
+            "historicalEvolution": "From Old French movoir, from Latin movere \"to move\"; in English since the 1200s, with the curt imperative use long established in speech."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/muv muv/",
-          "fastIpa": "/muv muv/",
-          "carefulSpeakerGuide": "MOVE, MOVE!",
+          "slowIpa": "/ˈmuv | ˈmuv/",
+          "fastIpa": "/ˈmuv ˈmuv/",
+          "carefulSpeakerGuide": "MOVE, / MOVE!",
           "fastSpeechFeatures": [
-            "Both repetitions carry full stress and a clipped, falling pitch; there is no reduction because each word is shouted."
+            "\"move, move\": the final /v/ of the first \"move\" links straight into the /m/ of the second with no pause, and both words keep full stress."
           ],
-          "intonationAndChunking": "MOVE ↘ / MOVE ↘ — two identical falling shouts; the urgency is the information focus.",
-          "keyDifference": "Careful and fluent delivery barely differ here: the words are monosyllabic shouts, and only the speed and volume change."
+          "intonationAndChunking": "MOVE, ↘ / MOVE! ↘ — two short falling commands; both words are focus, the second often louder.",
+          "keyDifference": "Carefully, there is a small break between the two commands; in a real rush they run together as one forceful burst, \"move-move!\""
         },
-        "naturalSpeechIpa": "/muv muv/",
         "grammar": {
-          "structure": "Two repeated bare imperatives with the subject 'you' understood.",
+          "structure": "Two repeated imperative clauses, each a single verb with the understood subject \"you\".",
           "points": [
             {
-              "label": "Bare imperative, repeated",
+              "label": "Imperative",
+              "excerpt": "Move",
+              "explanation": "The base form of the verb with no subject gives a direct order to the people in front. Without \"please\" or \"excuse me\" it sounds commanding and rude."
+            },
+            {
+              "label": "Repetition for emphasis",
               "excerpt": "Move, move!",
-              "explanation": "The verb stands alone with its subject 'you' understood, the standard English command form. Repeating it does not add a second action; it adds urgency, which is exactly the speaker's problem in this scene — she sounds rude because the form is pure command with no softener."
+              "explanation": "Saying the command twice signals urgency rather than adding meaning; English speakers often double short imperatives (\"Go, go!\", \"Hurry, hurry!\") under pressure."
             }
           ]
         },
-        "imagePrompt": "A young woman in a green tank top urgently pushing through a long line of people waiting at portable toilets at an outdoor music festival, shot from the side at medium distance. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot at an outdoor music festival: a young woman in a green top pushes past a long line of people waiting at a row of portable toilets, arm out, face tense with urgency, while the people in line turn in annoyance; bright afternoon daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmuv ˈmuv/"
       }
     },
     {
       "id": "02",
       "text": "Emergency!",
       "speaker": "绿衣女",
-      "ipa": "/ɪˈmɝdʒənsi/",
+      "ipa": "/ɪˈmɝdʒn̩si/",
       "image": "rednote/live-lep025/02.webp",
       "sourcePanels": [
         2
       ],
       "focus": "Emergency",
       "analysis": {
-        "translation": "紧急情况！",
+        "translation": "急事！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a single shouted noun is a natural American way to announce urgency and claim an exception to normal rules. 'Emergency!' works like a warning label spoken aloud; it tells the line why she is not simply being rude, though it still does not by itself earn her the front spot.",
+          "status": "shared",
+          "explanation": "Yes — a one-word exclamation like this is natural everywhere when someone is rushing and has no time for a full sentence.",
           "evidence": [
-            "Standalone nouns are used as alerts in English: 'Fire!', 'Emergency!', 'Medic!'.",
-            "'Emergency' is the standard everyday word, stronger than 'urgent' and used by venues and hotlines alike."
+            "A bare noun used as an exclamation (\"Emergency!\") is normal in panicked speech; the full form would be \"It's an emergency!\"",
+            "For a bathroom emergency specifically, Americans also say \"Bathroom emergency!\" or \"I really have to go!\""
           ]
         },
         "terms": [
           {
             "term": "emergency",
-            "chinese": "紧急情况；突发事件",
+            "chinese": "紧急情况；急事",
             "ipa": "/ɪˈmɝdʒənsi/",
-            "originalMeaning": "A sudden, serious situation that needs immediate action; here it is used as a one-word plea for priority.",
+            "originalMeaning": "A serious, sudden situation that needs immediate action; here it is a half-joking, half-desperate claim that she urgently needs a toilet.",
             "synonyms": [
-              "crisis",
               "urgent situation",
-              "911 situation"
+              "crisis"
             ],
             "antonyms": [
-              "routine matter",
-              "non-issue"
+              "non-urgent matter"
             ],
             "examples": [
-              "This is an emergency — call an ambulance now.",
-              "The school practiced what to do in an emergency."
+              "Only call this number in an emergency.",
+              "Sorry I left early — my sister had a family emergency."
             ],
-            "historicalEvolution": "From Latin emergere, 'to arise, come forth'; the noun developed the 'sudden pressing need' sense in the 1600s."
+            "historicalEvolution": "From Medieval Latin emergentia, from Latin emergere \"to rise out, come forth\"; in English since the 1600s, first meaning an unexpected occurrence and later a situation demanding urgent action."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪˈmɝdʒənsi/",
-          "fastIpa": "/ɪˈmɝdʒənsi/",
-          "carefulSpeakerGuide": "e-MER-gen-cy!",
+          "slowIpa": "/ɪˈmɝ.dʒən.si/",
+          "fastIpa": "/ɪˈmɝdʒn̩si/",
+          "carefulSpeakerGuide": "ee-MER-jen-see!",
           "fastSpeechFeatures": [
-            "The stress falls on the second syllable /ˈmɝ/, with the r-colored vowel typical of General American."
+            "\"-gen-\": the unstressed vowel weakens to schwa or disappears, leaving a syllabic n, [ˈmɝdʒn̩si].",
+            "\"mer\": the stressed syllable is the r-colored vowel /ɝ/, not \"mur\" with a separate vowel and r."
           ],
-          "intonationAndChunking": "e-MER-gen-cy ↘ — one falling shout; the whole word is the focus.",
-          "keyDifference": "Careful and fluent delivery are nearly the same; fluent shouting may shorten the final /i/ but keeps all four syllables."
+          "intonationAndChunking": "eMERgency! ↘ — one thought group with a sharp high fall on MER.",
+          "keyDifference": "Careful speech gives four clear syllables; urgent speech squeezes the middle into \"e-MERJ-n-see\" with all the force on the second syllable."
         },
-        "naturalSpeechIpa": "/ɪˈmɝdʒənsi/",
         "grammar": {
-          "structure": "A single noun phrase used as a complete exclamation, with the clause ('This is an…') ellipted.",
+          "structure": "A verbless exclamation: a single noun standing in for the clause \"It's an emergency.\"",
           "points": [
             {
-              "label": "Elliptical exclamation",
+              "label": "Ellipsis (verbless exclamation)",
               "excerpt": "Emergency!",
-              "explanation": "The full clause 'This is an emergency!' is reduced to the one informative word. English allows this in alerts because the situation supplies the rest; the missing grammar is also why the word lands like a siren rather than a sentence."
+              "explanation": "Subject, verb and article are dropped, leaving only the key noun. Under time pressure this is clearer and faster than \"This is an emergency\"; note the article \"an\" disappears too."
             }
           ]
         },
-        "imagePrompt": "A young woman in a green tank top squeezing past a queue of festival-goers near portable toilets, gesturing urgently, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young woman in a green top at a crowded outdoor festival, clutching her stomach with a pained, urgent expression as she hurries toward a row of portable toilets with a long line; natural afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪˈmɝdʒn̩si/"
       }
     },
     {
       "id": "03",
       "text": "Excuse me, I really need to go.",
       "speaker": "绿衣女",
-      "ipa": "/ɪkˈskjuz mi aɪ ˈrɪli nid tə ɡoʊ/",
+      "ipa": "/skjuz mi aɪ ˈrɪli ˈnitə ˈɡoʊ/",
       "image": "rednote/live-lep025/03.webp",
       "sourcePanels": [
         3
       ],
       "focus": "need to go",
       "analysis": {
-        "translation": "不好意思，我真的得去上厕所了。",
+        "translation": "不好意思，我真的很急，得去上厕所。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — completely natural, and it repairs the rudeness of her first two shouts. 'Excuse me' is the standard attention-getting politeness formula, and 'I need to go' is the everyday American euphemism for needing the toilet; everyone in a restroom line understands it instantly without any explicit word.",
+          "status": "shared",
+          "explanation": "Yes — natural, everyday wording; \"need to go\" is the standard polite euphemism for needing a toilet.",
           "evidence": [
-            "'Need to go' with no destination stated is a well-established bathroom euphemism in American English.",
-            "'Really' before the verb is the ordinary spoken intensifier for genuine urgency.",
-            "'Excuse me' opens requests and interruptions in all registers of American English."
+            "\"Excuse me\" is the normal opener for getting strangers' attention or asking them to let you by.",
+            "\"I need to go\" in this context means \"I need to use the bathroom\" without saying so; Americans equally say \"I really have to go.\"",
+            "\"Really\" before the verb intensifies the urgency and is typical of speech."
           ]
         },
         "terms": [
           {
             "term": "need to go",
-            "chinese": "得去上厕所了（委婉说法）",
-            "ipa": "/nid tə ɡoʊ/",
-            "originalMeaning": "A euphemism: 'go' stands in for using the toilet, so the destination is left unstated on purpose.",
+            "chinese": "要上厕所；内急",
+            "ipa": "/ˈnid tə ˈɡoʊ/",
+            "originalMeaning": "In context, a polite euphemism meaning you urgently need to use the toilet; literally it just means you must leave.",
             "synonyms": [
-              "need the bathroom",
-              "have to pee",
-              "need a restroom"
+              "have to go",
+              "need to use the bathroom",
+              "need to pee"
             ],
-            "antonyms": [
-              "can hold it",
-              "can wait"
-            ],
+            "antonyms": [],
             "examples": [
-              "Pull over at the next rest stop — I really need to go.",
-              "The little boy tugged her sleeve: 'Mom, I need to go.'"
+              "Pull over at the next gas station — the kids need to go.",
+              "I should have gone before the movie started; now I really need to go."
             ],
-            "historicalEvolution": "'Go' has served as a toilet euphemism since the 19th century, when direct words were considered indelicate; the shortened form survives in everyday speech."
+            "historicalEvolution": "\"Go\" as a euphemism for urinating or defecating is recorded from at least the early 1900s and is especially common in speech to and about children."
           },
           {
             "term": "excuse me",
             "chinese": "不好意思；劳驾",
             "ipa": "/ɪkˈskjuz mi/",
-            "originalMeaning": "A fixed politeness formula used to get attention, apologize lightly, or pass through a crowd.",
+            "originalMeaning": "A polite formula used to get attention, apologize for a small intrusion, or ask people to let you pass; here she uses it to justify pushing ahead.",
             "synonyms": [
               "pardon me",
               "sorry"
             ],
-            "antonyms": [
-              "(no polite equivalent; a bare command)"
-            ],
+            "antonyms": [],
             "examples": [
-              "Excuse me, is this seat taken?",
-              "Excuse me, could you tell me where Gate 12 is?"
+              "Excuse me, is anyone sitting here?",
+              "Excuse me — I think you dropped your wallet."
             ],
-            "historicalEvolution": "From Latin excusare, 'to free from blame'; the phrase became a standard courtesy formula in English by the 1800s."
+            "historicalEvolution": "From the verb excuse (via Old French from Latin excusare \"to free from blame\"); the fixed politeness formula has been common since at least the 1600s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪkˈskjuz mi aɪ ˈrɪli nid tu ɡoʊ/",
-          "fastIpa": "/ɪkˈskjuz mi aɪ ˈrɪli nid tə ɡoʊ/",
-          "carefulSpeakerGuide": "ex-CUSE me, / I REAL-ly NEED to GO",
+          "slowIpa": "/ɪkˈskjuz mi | aɪ ˈrili ˈnid tə ˈɡoʊ/",
+          "fastIpa": "/skjuz mi aɪ ˈrɪli ˈnitə ˈɡoʊ/",
+          "carefulSpeakerGuide": "ex-CUSE me, / i REAL-ly NEED to GO.",
           "fastSpeechFeatures": [
-            "'To' reduces to /tə/ before 'go' in fluent speech.",
-            "'Need to' often compresses toward /ˈnitə/ in fast casual speech, though the speaker here keeps it fairly clear."
+            "\"Excuse\": the weak first syllable is often dropped in quick speech, giving \"'scuse me\".",
+            "\"need to\": the /d/ and /t/ merge into a single stop, and \"to\" weakens to /tə/, giving \"nee-tuh\".",
+            "\"really\": in fast speech the vowel often shortens toward [ɪ], [ˈrɪli]."
           ],
-          "intonationAndChunking": "ex-CUSE me ↗ / I really NEED to GO ↘ — the request rises politely, then the reason falls with stress on 'need' and 'go'.",
-          "keyDifference": "Careful delivery pronounces 'to' as /tu/; fluent delivery weakens it to /tə/ and links 'need‿to' into one beat."
+          "intonationAndChunking": "Excuse me, ↗ / I REALly need to GO. ↘ — two thought groups; information focus on REALly and GO.",
+          "keyDifference": "Careful delivery keeps \"ex-cuse\" whole and separates \"need\" and \"to\"; urgent speech says \"'scuse me, I really nee-tuh go.\""
         },
-        "naturalSpeechIpa": "/ɪkˈskjuz mi aɪ ˈrɪli nid tə ɡoʊ/",
         "grammar": {
-          "structure": "Politeness formula + declarative clause: subject 'I' + 'really' + 'need to go' with the infinitival complement understood as the toilet visit.",
+          "structure": "Formula \"Excuse me\" + main clause: subject \"I\" + adverb \"really\" + semi-modal \"need to\" + bare infinitive \"go\".",
           "points": [
             {
-              "label": "Euphemistic infinitive",
+              "label": "Semi-modal need to + base verb",
               "excerpt": "need to go",
-              "explanation": "'Go' here is not literal travel: the infinitive 'to go' carries the whole toilet meaning by convention. Using a bare 'go' avoids naming the act, which is why the sentence is socially safe in a public line."
+              "explanation": "\"Need to\" expresses necessity coming from the speaker's own situation. It is softer and more personal than \"must\", which sounds formal in speech."
             },
             {
-              "label": "Intensifier placement",
+              "label": "Intensifying adverb",
               "excerpt": "really need",
-              "explanation": "'Really' sits between subject and main verb, its default mid-position, and strengthens 'need' rather than 'go' — she is stressing the urgency, not the destination."
+              "explanation": "\"Really\" placed before the verb strengthens the necessity; stressing it is how speakers signal urgency."
             }
           ]
         },
-        "imagePrompt": "A young woman in a green tank top pleading with the woman at the front of a portable-toilet line at an outdoor festival, hands pressed together, medium close shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman in a green top at a music festival, hand raised apologetically and legs crossed, asking people in a long portable-toilet line to let her through, her face strained; bright daylight with festival tents in the background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/skjuz mi aɪ ˈrɪli ˈnitə ˈɡoʊ/"
       }
     },
     {
       "id": "04",
       "text": "Hey, we're all waiting.",
       "speaker": "白T女",
-      "ipa": "/heɪ wɪr ɔl ˈweɪtɪŋ/",
+      "ipa": "/ˈheɪ wɝ ˈɔl ˈweɪɾɪn/",
       "image": "rednote/live-lep025/04.webp",
       "sourcePanels": [
         4
       ],
       "focus": "we're all waiting",
       "analysis": {
-        "translation": "嘿，我们大家都在排队等着呢。",
+        "translation": "喂，我们都在排队呢。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a natural, mild rebuke. 'Hey' gets attention, and the present continuous 'we're all waiting' states the shared fact that makes cutting unfair: the whole line is doing the waiting she wants to skip. The tone is corrective without being aggressive.",
+          "status": "shared",
+          "explanation": "Yes — natural, firm but not hostile; it reminds a line-cutter that everyone else is waiting too.",
           "evidence": [
-            "The present continuous describes an action in progress shared by the whole group.",
-            "'All' before the verb stresses that nobody is exempt, the key point of the rebuke."
+            "\"Hey\" as an attention-getter here signals mild objection rather than greeting.",
+            "\"We're all waiting\" uses the progressive to point at the ongoing situation; Americans also say \"There's a line\" or \"We're all in line here.\"",
+            "\"All\" after \"we're\" stresses that nobody is exempt."
           ]
         },
         "terms": [
           {
             "term": "we're all waiting",
-            "chinese": "我们都在等着（言下之意：凭什么你例外）",
-            "ipa": "/wɪr ɔl ˈweɪtɪŋ/",
-            "originalMeaning": "A statement of the group's shared situation, used to remind someone that the queue applies to them too.",
+            "chinese": "我们都在等",
+            "ipa": "/wɪr ˈɔl ˈweɪtɪŋ/",
+            "originalMeaning": "A reminder that a whole group is in the same position, often used to object to someone trying to get special treatment; here it tells the woman she can't skip the line.",
             "synonyms": [
-              "everyone's in line",
-              "we're all in the same boat"
+              "there's a line",
+              "we're all in line"
             ],
-            "antonyms": [
-              "you can go first",
-              "no one's waiting"
-            ],
+            "antonyms": [],
             "examples": [
-              "Please take a number — we're all waiting to be served.",
-              "We're all waiting for the doors to open."
+              "Hurry up in there — we're all waiting for the shower.",
+              "We're all waiting to hear what the doctor says."
             ],
-            "historicalEvolution": "'Wait' comes from Old French waitier, 'to watch, be on guard'; the queuing sense developed as watching for one's turn."
+            "historicalEvolution": "An ordinary combination of we, all and the progressive of wait; it has no special history as a set phrase."
+          },
+          {
+            "term": "hey",
+            "chinese": "喂；嘿",
+            "ipa": "/heɪ/",
+            "originalMeaning": "An interjection used to get attention, greet, or object; here it is a quick protest to make the woman stop.",
+            "synonyms": [
+              "excuse me",
+              "whoa"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Hey, that's my seat!",
+              "Hey, you left your lights on."
+            ],
+            "historicalEvolution": "Recorded since the 1200s as a call to attract attention; its use as a casual greeting became widespread in American English in the 20th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/heɪ wɪr ɔl ˈweɪtɪŋ/",
-          "fastIpa": "/heɪ wɪr ɔl ˈweɪtɪŋ/",
-          "carefulSpeakerGuide": "HEY, / we're ALL WAIT-ing",
+          "slowIpa": "/ˈheɪ | wɪr ˈɔl ˈweɪtɪŋ/",
+          "fastIpa": "/ˈheɪ wɝ ˈɔl ˈweɪɾɪn/",
+          "carefulSpeakerGuide": "HEY, / we're ALL WAIT-ing.",
           "fastSpeechFeatures": [
-            "'We're' is one syllable /wɪr/; the sentence keeps a steady beat on 'all' and 'wait-'."
+            "\"waiting\": the /t/ between vowels becomes a flap, [ˈweɪɾɪŋ], and casual speech may end it with /n/ instead of /ŋ/.",
+            "\"we're\": unstressed, it reduces to [wɝ] or [wɚ]."
           ],
-          "intonationAndChunking": "HEY ↗ / we're all WAIT-ing ↘ — the focus is 'all': nobody gets an exception.",
-          "keyDifference": "There is little reduction in this short sentence; fluent speech mainly tightens 'we're' and links 'all‿waiting'."
+          "intonationAndChunking": "HEY, ↗ / we're ALL waiting. ↘ — the main stress falls on ALL to stress that everyone is in the same position.",
+          "keyDifference": "Careful speech says \"we are\" or a full \"we're\" and a crisp t in \"waiting\"; natural speech flaps it to \"way-ding\" and leans on \"all\"."
         },
-        "naturalSpeechIpa": "/heɪ wɪr ɔl ˈweɪtɪŋ/",
         "grammar": {
-          "structure": "Declarative clause: subject 'we' contracted with 'are' + quantifier 'all' + present participle 'waiting'.",
+          "structure": "Interjection \"Hey\" + main clause: subject \"we\" + contracted \"are\" + floating quantifier \"all\" + present participle \"waiting\".",
           "points": [
             {
-              "label": "Present continuous for a shared ongoing situation",
+              "label": "Present progressive",
               "excerpt": "we're all waiting",
-              "explanation": "The continuous form presents waiting as happening right now and still unfinished — the exact fact that makes walking to the front unfair. A simple present ('we all wait') would sound like a general habit instead of this line, this moment."
+              "explanation": "The progressive describes what is happening right now and has been for a while. \"We all wait\" would sound like a general habit, not this moment."
+            },
+            {
+              "label": "Floating quantifier",
+              "excerpt": "we're all",
+              "explanation": "\"All\" comes after the auxiliary \"are\", not before the subject. \"All of us are waiting\" is also correct but less conversational."
             }
           ]
         },
-        "imagePrompt": "A young woman in a white T-shirt with a ponytail at the front of a festival restroom line turning to address someone behind her, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman in a white T-shirt in a long line at festival portable toilets, putting out a hand to stop a woman in a green top who is trying to walk past, her expression firm but calm; other people in line look on; bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈheɪ wɝ ˈɔl ˈweɪɾɪn/"
       }
     },
     {
       "id": "05",
       "text": "You can't just walk to the front.",
       "speaker": "白T女",
-      "ipa": "/ju kænt dʒʌst wɔk tə ðə frʌnt/",
+      "ipa": "/jə ˈkæn dʒəs ˈwɔk tə ðə ˈfrʌnt/",
       "image": "rednote/live-lep025/05.webp",
       "sourcePanels": [
         5
@@ -311,90 +331,89 @@
       "analysis": {
         "translation": "你不能就这么直接走到最前面去。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural and idiomatic. 'Can't just' is the key spoken pattern: it does not deny the physical ability to walk forward, it denies the social right to do it without the steps everyone else took. 'The front' needs no further specification in a line.",
+          "status": "shared",
+          "explanation": "Yes — natural everyday wording for objecting to someone skipping a line; Americans would also say \"You can't just cut the line.\"",
           "evidence": [
-            "'Can't just + verb' is a set spoken pattern meaning 'it isn't acceptable to simply…'.",
-            "'The front' with the definite article refers to the head of the line everyone can see."
+            "\"Can't just\" is the standard way to object that someone is doing something without permission or regard for others.",
+            "\"Walk to the front\" describes the action plainly; the idiomatic American label for it is \"cut (in) line\", where British English says \"queue-jump\" or \"push in\"."
           ]
         },
         "terms": [
           {
-            "term": "walk to the front",
-            "chinese": "径直走到最前面（插队）",
-            "ipa": "/wɔk tə ðə frʌnt/",
-            "originalMeaning": "To bypass the line and take the head position; in this scene it names the exact act of cutting in line.",
+            "term": "can't just",
+            "chinese": "不能就这么……",
+            "ipa": "/ˈkænt dʒəst/",
+            "originalMeaning": "Used to object that an action is too casual or presumptuous, as if no rules or consequences applied; here it protests her skipping the line.",
             "synonyms": [
-              "cut to the front",
+              "you're not allowed to simply",
+              "you can't go around"
+            ],
+            "antonyms": [
+              "feel free to"
+            ],
+            "examples": [
+              "You can't just show up at someone's house at midnight.",
+              "We can't just ignore the email and hope it goes away."
+            ],
+            "historicalEvolution": "\"Just\" in the sense \"simply, merely\" dates from the 1600s; its use after \"can't\" to signal disapproval is a long-standing feature of conversational English."
+          },
+          {
+            "term": "walk to the front",
+            "chinese": "走到队伍最前面",
+            "ipa": "/ˈwɔk tə ðə ˈfrʌnt/",
+            "originalMeaning": "To go to the head of a line without waiting your turn; here it describes what the woman is trying to do. \"Cut the line\" is the more idiomatic American phrase.",
+            "synonyms": [
+              "cut the line",
               "skip the line",
-              "jump the queue"
+              "cut in line"
             ],
             "antonyms": [
               "wait your turn",
-              "get in line",
-              "stand at the back"
+              "go to the back of the line"
             ],
             "examples": [
-              "You can't just walk to the front — the line starts back there.",
-              "He walked to the front and pretended not to see the queue."
+              "People with priority passes can walk to the front at security.",
+              "He tried to cut the line at the coffee shop, and the barista sent him to the back."
             ],
-            "historicalEvolution": "'Front' is from Latin frons, 'forehead, face'; the sense of the foremost part of a line or army followed naturally."
-          },
-          {
-            "term": "can't just",
-            "chinese": "不能就这么……（没有正当理由地）",
-            "ipa": "/kænt dʒʌst/",
-            "originalMeaning": "A modal pattern that challenges the legitimacy of an action rather than its possibility.",
-            "synonyms": [
-              "have no right to",
-              "can't simply"
-            ],
-            "antonyms": [
-              "are welcome to",
-              "go right ahead and"
-            ],
-            "examples": [
-              "You can't just park here — it's a fire lane.",
-              "She can't just quit without giving notice."
-            ],
-            "historicalEvolution": "'Just' in this limiting sense ('merely, only') has been common since Middle English; paired with 'can't' it became a stock rebuke formula."
+            "historicalEvolution": "A literal phrase; \"front\" for the head of a line or queue is attested from the 1800s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ju kænt dʒʌst wɔk tu ðə frʌnt/",
-          "fastIpa": "/ju kænt dʒʌst wɔk tə ðə frʌnt/",
-          "carefulSpeakerGuide": "you CAN'T JUST WALK / to the FRONT",
+          "slowIpa": "/ju ˈkænt dʒʌst ˈwɔk tə ðə ˈfrʌnt/",
+          "fastIpa": "/jə ˈkæn dʒəs ˈwɔk tə ðə ˈfrʌnt/",
+          "carefulSpeakerGuide": "you CAN'T just WALK to the FRONT.",
           "fastSpeechFeatures": [
-            "'Can't' keeps its full vowel /æ/ because it carries the denial; 'just' may compress to /dʒʌst/ or lighter /dʒəst/.",
-            "'To' weakens to /tə/ before 'the front'."
+            "\"can't just\": the /t/ of \"can't\" is cut off before /dʒ/ and survives as a glottal catch or not at all, [ˈkæn(ʔ) dʒəs].",
+            "\"just walk\": the /t/ of \"just\" drops between /s/ and /w/, giving [dʒəs ˈwɔk].",
+            "\"You\": unstressed, it weakens to [jə]."
           ],
-          "intonationAndChunking": "you CAN'T just WALK / to the FRONT ↘ — the fall lands on 'front', the place she may not take.",
-          "keyDifference": "Careful delivery separates 'can't just walk to' word by word; fluent delivery links them and reduces 'to' while keeping 'can't' strong."
+          "intonationAndChunking": "You CAN'T just WALK to the FRONT. ↘ — one thought group; the negative CAN'T carries the strongest stress, with a final fall on FRONT.",
+          "keyDifference": "Careful speech pronounces both t's in \"can't just\"; fluent speech drops them, so learners must hear the negative from the full vowel /æ/ and heavy stress on \"can't\"."
         },
-        "naturalSpeechIpa": "/ju kænt dʒʌst wɔk tə ðə frʌnt/",
         "grammar": {
-          "structure": "Negative modal clause: subject 'you' + 'can't' + adverb 'just' + verb phrase 'walk to the front'.",
+          "structure": "Main clause: subject \"You\" + negative modal \"can't\" + adverb \"just\" + bare infinitive \"walk\" + prepositional phrase \"to the front\".",
           "points": [
             {
-              "label": "Modal + just",
-              "excerpt": "can't just walk",
-              "explanation": "'Can't' plus 'just' reframes the act: physically she can walk forward, but 'just' marks the missing justification — no asking, no emergency proof, no turn. Without 'just', the sentence would only state a rule; with it, it accuses."
+              "label": "Modal can't (prohibition)",
+              "excerpt": "can't",
+              "explanation": "\"Can't\" here expresses social prohibition (\"you're not allowed\"), not inability. It is the normal spoken choice; \"mustn't\" sounds British or stiff to Americans."
             },
             {
-              "label": "Directional phrase",
-              "excerpt": "to the front",
-              "explanation": "'To the front' is a complete directional phrase with the line itself understood; English routinely drops 'of the line' when the queue is visible to everyone."
+              "label": "Adverb just (minimizing)",
+              "excerpt": "can't just walk",
+              "explanation": "\"Just\" means \"simply, without asking\". It turns a neutral rule into a complaint about the person's casual attitude."
             }
           ]
         },
-        "imagePrompt": "A young woman in a white T-shirt at the head of a festival restroom queue holding up a hand to stop another woman, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a festival portable-toilet line: a woman in a white T-shirt points back toward the end of a long line while speaking to a woman in a green top who has stepped toward the front; people in line watch; bright natural afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jə ˈkæn dʒəs ˈwɔk tə ðə ˈfrʌnt/"
       }
     },
     {
       "id": "06",
       "text": "I know, but I can't wait much longer.",
       "speaker": "绿衣女",
-      "ipa": "/aɪ noʊ bət aɪ kænt weɪt mʌtʃ ˈlɔŋɡɚ/",
+      "ipa": "/aɪ ˈnoʊ bəɾ aɪ ˈkæn ˈweɪt mʌtʃ ˈlɔŋɡɚ/",
       "image": "rednote/live-lep025/06.webp",
       "sourcePanels": [
         6,
@@ -402,83 +421,82 @@
       ],
       "focus": "can't wait much longer",
       "analysis": {
-        "translation": "我知道，可是我真的等不了多久了。",
+        "translation": "我知道，可我真的快憋不住了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a natural concession-plus-plea. 'I know' concedes the rule before she argues her exception, and 'I can't wait much longer' is the standard spoken way to say her physical limit is near. The two-part shape (agree, then plead) is exactly how Americans soften a request that breaks a rule.",
+          "status": "shared",
+          "explanation": "Yes — natural, everyday wording; conceding the point and then giving the reason is exactly how Americans push back politely.",
           "evidence": [
-            "'I know, but…' is a fixed concessive opener in spoken American English.",
-            "'Not much longer' is the idiomatic measure for a short remaining time someone can endure."
+            "\"I know, but…\" is the standard conversational way to acknowledge an objection before giving your side.",
+            "\"Can't wait much longer\" is idiomatic; in this context it implies she can't hold it, without saying so.",
+            "\"Much longer\" in a negative sentence is natural; \"a lot longer\" would sound slightly odd here."
           ]
         },
         "terms": [
           {
             "term": "can't wait much longer",
-            "chinese": "等不了多久了；快憋不住了",
-            "ipa": "/kænt weɪt mʌtʃ ˈlɔŋɡɚ/",
-            "originalMeaning": "To be near the limit of how long one can keep waiting; with a bathroom context it means she is about to lose control.",
+            "chinese": "等不了多久了；快撑不住了",
+            "ipa": "/ˈkænt ˈweɪt mʌtʃ ˈlɔŋɡɚ/",
+            "originalMeaning": "Unable to keep waiting or holding out for much more time; here a polite way of saying she is about to lose control of her bladder.",
             "synonyms": [
               "can't hold it much longer",
-              "can't last much longer"
+              "can't hold out much longer"
             ],
             "antonyms": [
-              "can wait all day",
-              "is in no hurry"
+              "can wait",
+              "have plenty of time"
             ],
             "examples": [
-              "Hurry — the baby can't wait much longer for her bottle.",
-              "I can't wait much longer in this heat without water."
+              "Please hurry with the food — the kids can't wait much longer.",
+              "My phone battery can't last much longer, so I'll text you the address now."
             ],
-            "historicalEvolution": "'Long' has measured time since Old English; 'much longer' as an endurance limit is the natural comparative extension."
+            "historicalEvolution": "\"Much longer\" in negative and question contexts has been standard since Middle English; the full phrase is a compositional combination, not a fixed idiom."
           },
           {
-            "term": "I know",
-            "chinese": "我知道（承认对方说得对）",
-            "ipa": "/aɪ noʊ/",
-            "originalMeaning": "A concessive discourse marker: the speaker accepts the other person's point before presenting her own.",
+            "term": "I know, but",
+            "chinese": "我知道，可是",
+            "ipa": "/aɪ ˈnoʊ bət/",
+            "originalMeaning": "A discourse pattern that concedes the other person's point before presenting a counterargument; here she accepts the line rule but pleads urgency.",
             "synonyms": [
-              "fair enough",
-              "you're right"
+              "I get that, but",
+              "you're right, but"
             ],
-            "antonyms": [
-              "no idea",
-              "news to me"
-            ],
+            "antonyms": [],
             "examples": [
-              "I know, but the tickets were already bought.",
-              "I know — I should have called first."
+              "I know, but it's the only flight that gets us there by Friday.",
+              "I know, but I already promised I'd help him move."
             ],
-            "historicalEvolution": "From Old English cnāwan, 'to recognize, be aware of'; the standalone concessive use is a modern conversational development."
+            "historicalEvolution": "An ordinary combination of \"I know\" and the conjunction \"but\"; common in conversation for centuries."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ noʊ bʌt aɪ kænt weɪt mʌtʃ ˈlɔŋɡɚ/",
-          "fastIpa": "/aɪ noʊ bət aɪ kænt weɪt mʌtʃ ˈlɔŋɡɚ/",
-          "carefulSpeakerGuide": "I KNOW, / but I CAN'T WAIT / much LON-ger",
+          "slowIpa": "/aɪ ˈnoʊ | bʌt aɪ ˈkænt ˈweɪt mʌtʃ ˈlɔŋɡɚ/",
+          "fastIpa": "/aɪ ˈnoʊ bəɾ aɪ ˈkæn ˈweɪt mʌtʃ ˈlɔŋɡɚ/",
+          "carefulSpeakerGuide": "i KNOW, / but i CAN'T WAIT much LON-ger.",
           "fastSpeechFeatures": [
-            "'But' reduces to /bət/ in fluent speech.",
-            "'Can't' keeps the full /æ/ and the final /t/ may be glottalized before 'wait'."
+            "\"but I\": the /t/ of \"but\" is flapped before the vowel of \"I\", [bəɾaɪ].",
+            "\"can't wait\": the /t/ of \"can't\" is unreleased or glottalized before /w/, [ˈkænʔ ˈweɪt].",
+            "\"longer\": General American keeps the /ɡ/ and ends with r-colored schwa, [ˈlɔŋɡɚ]."
           ],
-          "intonationAndChunking": "I KNOW ↘ / but I can't WAIT much LON-ger ↘ — the concession dips, then the plea falls with focus on 'longer', her limit.",
-          "keyDifference": "Careful delivery gives 'but' a full vowel; fluent delivery weakens it and runs the two clauses together with one breath."
+          "intonationAndChunking": "I KNOW, ↗ / but I CAN'T wait much LONGer. ↘ — the first group stays level or slightly rising to show more is coming; focus falls on CAN'T and LONGer.",
+          "keyDifference": "Careful speech separates \"but\" and \"I\" and releases the t in \"can't\"; fluent speech links them into \"buh-DIE\" and clips \"can't\" to \"can'\" with a full /æ/."
         },
-        "naturalSpeechIpa": "/aɪ noʊ bət aɪ kænt weɪt mʌtʃ ˈlɔŋɡɚ/",
         "grammar": {
-          "structure": "Two coordinated clauses: concessive 'I know' + contrastive 'but' + negative modal clause 'I can't wait much longer'.",
+          "structure": "Clause \"I know\" + coordinating conjunction \"but\" + clause: subject \"I\" + negative modal \"can't\" + verb \"wait\" + adverbial \"much longer\".",
           "points": [
             {
-              "label": "Concession before contrast",
+              "label": "Concessive coordination with but",
               "excerpt": "I know, but",
-              "explanation": "The first clause gives the other speaker her point for free, which lowers resistance; 'but' then pivots to the exception. This agree-then-plead order is a politeness strategy, not extra information."
+              "explanation": "\"I know\" grants the other person's point; \"but\" introduces the more important counterpoint. This ordering sounds less defensive than leading with the excuse."
             },
             {
-              "label": "Comparative of duration",
+              "label": "Comparative adverbial much longer",
               "excerpt": "much longer",
-              "explanation": "'Longer' compares her remaining endurance with the wait still required, and 'much' intensifies the gap. The phrase measures tolerance, not clock time, which is why no number of minutes is needed."
+              "explanation": "\"Much\" intensifies the comparative \"longer\" and is typical in negatives and questions; in a positive sentence speakers would say \"a lot longer\"."
             }
           ]
         },
-        "imagePrompt": "A young woman in a green tank top looking distressed and apologetic in front of a festival restroom line, knees pressed together, medium close shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a young woman in a green top in a festival portable-toilet line, pressing her knees together and gesturing pleadingly to the woman in a white T-shirt beside her, who listens skeptically; warm natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈnoʊ bəɾ aɪ ˈkæn ˈweɪt mʌtʃ ˈlɔŋɡɚ/"
       }
     },
     {
@@ -492,66 +510,65 @@
       ],
       "focus": "I get it",
       "analysis": {
-        "translation": "我理解。",
+        "translation": "我懂。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'I get it' is the everyday American way to say 'I understand', warmer and more conversational than 'I understand'. Here it signals empathy: the woman at the front accepts the urgency as real before she raises the fairness problem in her next sentence.",
+          "status": "shared",
+          "explanation": "Yes — natural and very common, especially in American speech, for showing you understand someone's situation before adding a \"but\".",
           "evidence": [
-            "'Get it' meaning 'understand' is core informal American English.",
-            "The short standalone form is a standard acknowledgment token in conversation."
+            "\"Get\" meaning \"understand\" is informal and extremely frequent; \"I understand\" would sound more formal.",
+            "As a standalone reply it signals sympathy, and often sets up a qualification in the next sentence."
           ]
         },
         "terms": [
           {
-            "term": "get it",
-            "chinese": "懂了；理解了",
-            "ipa": "/ɡɛt ɪt/",
-            "originalMeaning": "'Get' in its mental sense: to grasp or comprehend something; as a standalone reply it confirms understanding and empathy.",
+            "term": "I get it",
+            "chinese": "我理解；我懂",
+            "ipa": "/aɪ ˈɡɛt ɪt/",
+            "originalMeaning": "An informal way of saying you understand someone's point, feelings, or situation; here it acknowledges her urgency before objecting.",
             "synonyms": [
-              "understand",
-              "see what you mean",
-              "follow"
+              "I understand",
+              "I hear you",
+              "fair enough"
             ],
             "antonyms": [
-              "miss the point",
-              "don't follow"
+              "I don't get it"
             ],
             "examples": [
-              "You want the quiet car because you need to sleep — I get it.",
-              "He explained the rule twice before I finally got it."
+              "I get it — you're tired, but we still have to finish the report tonight.",
+              "Okay, I get it, you don't like pineapple on pizza."
             ],
-            "historicalEvolution": "'Get' is from Old Norse geta, 'to obtain'; the mental 'obtain an idea' sense extended into 'understand' in modern English."
+            "historicalEvolution": "\"Get\" in the sense \"understand, grasp\" is recorded from the late 1800s, chiefly in American slang, and later became general informal English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ ɡɛt ɪt/",
+          "slowIpa": "/aɪ ˈɡɛt ɪt/",
           "fastIpa": "/aɪ ˈɡɛɾɪt/",
-          "carefulSpeakerGuide": "I GET it",
+          "carefulSpeakerGuide": "i GET it.",
           "fastSpeechFeatures": [
-            "In fluent speech the /t/ of 'get' flaps and links into 'it': /ˈɡɛɾɪt/."
+            "\"get it\": the /t/ of \"get\" flaps before the vowel of \"it\", [ˈɡɛɾɪt]; the final /t/ is usually unreleased."
           ],
-          "intonationAndChunking": "I GET it ↘ — a short falling acknowledgment; the focus is the understanding itself.",
-          "keyDifference": "Careful delivery keeps a clear /t/ on 'get'; fluent delivery flaps it into the next word, making the phrase one smooth unit."
+          "intonationAndChunking": "I GET it. ↘ — one thought group with a falling tone; focus on GET.",
+          "keyDifference": "Careful speech gives \"get\" and \"it\" separately; fluent speech links them into one word, \"GED-it\"."
         },
-        "naturalSpeechIpa": "/aɪ ˈɡɛɾɪt/",
         "grammar": {
-          "structure": "Complete declarative clause: subject 'I' + verb 'get' + object 'it', with 'it' referring to the situation just explained.",
+          "structure": "Single main clause: subject \"I\" + verb \"get\" + object pronoun \"it\".",
           "points": [
             {
-              "label": "Anaphoric 'it'",
-              "excerpt": "get it",
-              "explanation": "The pronoun 'it' points back to everything the other woman has said — her urgency and her apology. The sentence works because the referent is the whole situation, not any single noun in the previous lines."
+              "label": "Simple present for a current state",
+              "excerpt": "I get it",
+              "explanation": "With a mental-state verb like \"get\" (understand), the simple present describes understanding right now. \"I'm getting it\" would mean gradually starting to understand."
             }
           ]
         },
-        "imagePrompt": "A young woman in a white T-shirt nodding with a sympathetic expression at the front of an outdoor festival queue, medium close shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young woman in a white T-shirt at an outdoor festival, nodding with a sympathetic but firm expression as she listens to a flustered woman in a green top; soft afternoon light, portable toilets blurred behind them. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈɡɛɾɪt/"
       }
     },
     {
       "id": "08",
       "text": "But it's not fair to go past everyone without asking.",
       "speaker": "白T女",
-      "ipa": "/bət ɪts nɑt fɛr tə ɡoʊ pæst ˈɛvriˌwʌn wɪˈðaʊt ˈæskɪŋ/",
+      "ipa": "/bəɾ ɪts ˈnɑʔ ˈfɛr tə ɡoʊ ˈpæs ˈɛvriwʌn wɪˈðaʊɾ ˈæskɪn/",
       "image": "rednote/live-lep025/08.webp",
       "sourcePanels": [
         9,
@@ -559,286 +576,292 @@
       ],
       "focus": "go past everyone",
       "analysis": {
-        "translation": "但不问一声就越过大家走到前面，这不公平。",
+        "translation": "但不问一声就越过所有人插到前面，这不公平。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural and well-formed. 'It's not fair to…' is the standard frame for naming a fairness violation, and 'without asking' pinpoints the real offense: not going first, but skipping the asking. The sentence separates the act she could allow from the way it was done.",
+          "status": "not_american",
+          "explanation": "No — clear and grammatical, but \"go past everyone\" is a vague way to describe line-cutting; an American would say \"But it's not fair to cut in front of everyone without asking.\"",
           "evidence": [
-            "'It's not fair to + verb' is a stock fairness formula in everyday American English.",
-            "'Without + -ing' is the normal way to name a skipped step: 'without asking', 'without knocking'."
+            "\"Go past\" suggests walking by, not taking someone's place in line; the idiomatic American verbs are \"cut in front of\", \"cut the line\" or \"skip ahead of\".",
+            "The frame \"it's not fair to + verb\" is completely natural.",
+            "\"Without asking\" is idiomatic and pinpoints the real complaint: doing it without permission."
           ]
         },
         "terms": [
           {
-            "term": "go past everyone",
-            "chinese": "越过所有人（插到前面去）",
-            "ipa": "/ɡoʊ pæst ˈɛvriˌwʌn/",
-            "originalMeaning": "To move ahead of the whole line of waiting people, physically bypassing each of them.",
+            "term": "it's not fair to",
+            "chinese": "……是不公平的",
+            "ipa": "/ɪts ˈnɑt ˈfɛr tu/",
+            "originalMeaning": "A frame for saying an action treats others unjustly; here it judges skipping the line.",
             "synonyms": [
-              "pass everyone in line",
-              "skip ahead of everyone"
+              "it's unfair to",
+              "it isn't right to"
             ],
             "antonyms": [
-              "wait behind everyone",
-              "stay in line"
+              "it's only fair to"
             ],
             "examples": [
-              "He went past everyone and straight to the counter.",
-              "Don't go past everyone — they were here first."
+              "It's not fair to blame the new guy for a mistake he didn't make.",
+              "It's not fair to make your sister do all the dishes."
             ],
-            "historicalEvolution": "'Past' developed from the participle of 'pass'; the spatial sense of moving beyond a person or point is medieval."
+            "historicalEvolution": "\"Fair\" in the sense \"just, equitable\" dates from the 1300s; the anticipatory-it frame is long standard."
+          },
+          {
+            "term": "cut in front of",
+            "chinese": "插队到……前面",
+            "ipa": "/ˈkʌt ɪn ˈfrʌnt əv/",
+            "originalMeaning": "To push into a line ahead of people who were already waiting; this is the natural American phrase for what \"go past everyone\" describes.",
+            "synonyms": [
+              "cut the line",
+              "skip ahead of",
+              "jump the line"
+            ],
+            "antonyms": [
+              "wait your turn",
+              "let someone go ahead"
+            ],
+            "examples": [
+              "Some guy cut in front of me at the airport security line.",
+              "Don't cut in front of your brother — he was here first."
+            ],
+            "historicalEvolution": "\"Cut\" meaning to move abruptly into a space, as in \"cut in\", dates from the 1800s; \"cut in line\" is chiefly American."
           },
           {
             "term": "without asking",
-            "chinese": "不问一声；没征求同意",
+            "chinese": "不打招呼；不先问一声",
             "ipa": "/wɪˈðaʊt ˈæskɪŋ/",
-            "originalMeaning": "Doing something without first requesting permission; here it names the missing courtesy that makes the act unfair.",
+            "originalMeaning": "Doing something without first getting permission; here it identifies the real offense.",
             "synonyms": [
               "without permission",
-              "without checking first"
+              "uninvited"
             ],
             "antonyms": [
-              "after asking",
-              "with everyone's OK"
+              "with permission",
+              "after asking"
             ],
             "examples": [
-              "She borrowed my car without asking.",
-              "You can't just take the day off without asking."
+              "My roommate keeps borrowing my charger without asking.",
+              "You shouldn't post photos of other people's kids without asking."
             ],
-            "historicalEvolution": "'Without' is Old English wiþūtan, 'outside of'; the 'without + gerund' pattern for an omitted accompanying action is long established."
-          },
-          {
-            "term": "not fair",
-            "chinese": "不公平",
-            "ipa": "/nɑt fɛr/",
-            "originalMeaning": "A judgment that something violates equal treatment; 'fair' here is about turns and rules, not appearance.",
-            "synonyms": [
-              "unfair",
-              "not right",
-              "out of line"
-            ],
-            "antonyms": [
-              "fair",
-              "only fair",
-              "perfectly reasonable"
-            ],
-            "examples": [
-              "It's not fair that he got two turns.",
-              "That's not fair — I was here first."
-            ],
-            "historicalEvolution": "'Fair' in the justice sense grows from Old English fæger, 'pleasing, equitable'; the playground protest 'not fair!' is its most famous modern use."
+            "historicalEvolution": "A compositional phrase of without plus a gerund; \"without\" has taken gerund complements since Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/bʌt ɪts nɑt fɛr tu ɡoʊ pæst ˈɛvriˌwʌn wɪˈðaʊt ˈæskɪŋ/",
-          "fastIpa": "/bət ɪts nɑt fɛr tə ɡoʊ pæst ˈɛvriˌwʌn wɪˈðaʊt ˈæskɪŋ/",
-          "carefulSpeakerGuide": "but it's NOT FAIR / to go PAST EV-ery-one / with-out ASK-ing",
+          "slowIpa": "/bʌt ɪts ˈnɑt ˈfɛr tu ˈɡoʊ ˈpæst ˈɛvriˌwʌn wɪˈðaʊt ˈæskɪŋ/",
+          "fastIpa": "/bəɾ ɪts ˈnɑʔ ˈfɛr tə ɡoʊ ˈpæs ˈɛvriwʌn wɪˈðaʊɾ ˈæskɪn/",
+          "carefulSpeakerGuide": "but it's NOT FAIR / to go PAST EV-ery-one / with-OUT ASK-ing.",
           "fastSpeechFeatures": [
-            "'To' in 'fair to go' reduces to /tə/ in fluent speech.",
-            "'Everyone' compresses to three syllables /ˈɛvriˌwʌn/; the middle vowel drops."
+            "\"but it's\": the /t/ of \"but\" flaps before the vowel, [bəɾɪts].",
+            "\"not fair\": the /t/ of \"not\" becomes a glottal stop before /f/, [ˈnɑʔ ˈfɛr].",
+            "\"past everyone\": the /t/ of \"past\" usually drops between /s/ and a vowel, [ˈpæs ˈɛvriwʌn].",
+            "\"without asking\": the /t/ flaps across the word boundary, [wɪˈðaʊɾ ˈæskɪŋ]."
           ],
-          "intonationAndChunking": "but it's not FAIR / to go past EV-eryone / without ASK-ing ↘ — focus falls on 'fair' first, then on 'asking', the skipped step.",
-          "keyDifference": "Careful delivery pronounces 'to' fully and separates 'every-one'; fluent delivery reduces 'to' and compresses 'everyone' while stressing 'fair' and 'asking'."
+          "intonationAndChunking": "But it's NOT FAIR ↘ / to go past EVeryone / without ASKing. ↘ — three thought groups; the main focus is NOT FAIR, with a final fall on ASKing.",
+          "keyDifference": "Careful speech keeps every /t/; fluent speech glottalizes \"not\", drops the t in \"past\" and flaps \"without asking\" into \"with-ow-DASK-in\"."
         },
-        "naturalSpeechIpa": "/bət ɪts nɑt fɛr tə ɡoʊ pæst ˈɛvriˌwʌn wɪˈðaʊt ˈæskɪŋ/",
         "grammar": {
-          "structure": "Evaluative clause: 'it' (dummy subject) + 'is not fair' + infinitive clause 'to go past everyone' + adjunct 'without asking'.",
+          "structure": "Conjunction \"But\" + main clause with anticipatory \"it\": \"it's not fair\" + extraposed infinitive subject \"to go past everyone\" + adverbial prepositional phrase \"without asking\".",
           "points": [
             {
-              "label": "Dummy-it evaluation frame",
+              "label": "Anticipatory it + extraposed infinitive",
               "excerpt": "it's not fair to go past everyone",
-              "explanation": "The real subject of the judgment is the infinitive action, but English puts a dummy 'it' first and states the verdict 'not fair' before the act. This front-loads the moral judgment, which is the speaker's point."
+              "explanation": "The real subject is the infinitive \"to go past everyone\"; \"it\" fills the subject slot so the long phrase can come at the end. \"To go past everyone isn't fair\" is grammatical but heavy and unnatural in speech."
             },
             {
-              "label": "'Without' + gerund adjunct",
+              "label": "Preposition + gerund",
               "excerpt": "without asking",
-              "explanation": "The gerund phrase names the accompanying step that did not happen. It is the precise legal charge in this small dispute: going first could be allowed, going without asking cannot."
+              "explanation": "After a preposition, English uses the -ing form, not the infinitive (\"without to ask\" is wrong). The object of \"asking\" (the others) is understood."
             }
           ]
         },
-        "imagePrompt": "A young woman in a white T-shirt explaining something firmly but calmly to another woman in a festival restroom queue, gesturing toward the line behind her, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a long line of festival-goers at portable toilets; a woman in a white T-shirt gestures along the line of waiting people while talking seriously to a woman in a green top who has stepped out ahead of them; clear afternoon daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/bəɾ ɪts ˈnɑʔ ˈfɛr tə ɡoʊ ˈpæs ˈɛvriwʌn wɪˈðaʊɾ ˈæskɪn/"
       }
     },
     {
       "id": "09",
       "text": "I wasn't trying to be rude.",
       "speaker": "绿衣女",
-      "ipa": "/aɪ ˈwʌzənt ˈtraɪɪŋ tə bi rud/",
+      "ipa": "/aɪ ˈwʌzn̩ ˈtraɪɪn tə bi ˈrud/",
       "image": "rednote/live-lep025/09.webp",
       "sourcePanels": [
         11
       ],
       "focus": "trying to be rude",
       "analysis": {
-        "translation": "我不是故意要没礼貌的。",
+        "translation": "我不是故意没礼貌的。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the standard American disclaimer for unintended offense. 'I wasn't trying to…' denies the intention, not the effect, which lets her apologize for how she looked without admitting she meant harm. It is the natural first half of this kind of apology.",
+          "status": "shared",
+          "explanation": "Yes — completely natural; it is the standard way to deny bad intent and soften an apology.",
           "evidence": [
-            "'Wasn't trying to' is the stock intent-denial in American apologies.",
-            "'Rude' is the everyday word for a social offense of this size; stronger words would overshoot."
+            "\"I wasn't trying to + verb\" is the usual formula for saying an effect was not your intention.",
+            "\"Rude\" is the everyday word for impolite behavior; \"impolite\" is more formal.",
+            "Americans might also say \"I didn't mean to be rude.\""
           ]
         },
         "terms": [
           {
-            "term": "be rude",
-            "chinese": "没礼貌；粗鲁",
-            "ipa": "/bi rud/",
-            "originalMeaning": "To behave in a way that ignores other people's feelings or social rules; here, cutting a line without asking.",
+            "term": "I wasn't trying to",
+            "chinese": "我不是有意要……",
+            "ipa": "/aɪ ˈwʌzənt ˈtraɪɪŋ tu/",
+            "originalMeaning": "A formula for denying that you intended a negative effect; here she insists her pushing wasn't meant to offend.",
             "synonyms": [
-              "be impolite",
-              "be inconsiderate",
-              "have no manners"
+              "I didn't mean to",
+              "it wasn't my intention to"
             ],
             "antonyms": [
-              "be polite",
-              "be considerate"
+              "I meant to",
+              "I did it on purpose"
             ],
             "examples": [
-              "It's rude to talk with your mouth full.",
-              "He didn't mean to be rude — he just didn't see the line."
+              "I wasn't trying to start an argument — I just asked a question.",
+              "Sorry, I wasn't trying to read your messages; your screen was right there."
             ],
-            "historicalEvolution": "'Rude' comes from Latin rudis, 'rough, untaught'; the social sense of unmannered behavior developed from 'unpolished'."
+            "historicalEvolution": "\"Try\" in the sense \"attempt\" dates from the 1300s; the past-progressive denial is a natural conversational pattern rather than a fixed idiom."
           },
           {
-            "term": "wasn't trying to",
-            "chinese": "并不是想……；不是故意要……",
-            "ipa": "/ˈwʌzənt ˈtraɪɪŋ tə/",
-            "originalMeaning": "A past-continuous denial of intention: the speaker says the bad impression was not her goal.",
+            "term": "rude",
+            "chinese": "没礼貌的；粗鲁的",
+            "ipa": "/rud/",
+            "originalMeaning": "Offensively impolite or disrespectful; here it names how her pushing came across.",
             "synonyms": [
-              "didn't mean to",
-              "had no intention of"
+              "impolite",
+              "disrespectful",
+              "pushy"
             ],
             "antonyms": [
-              "meant to",
-              "did it on purpose"
+              "polite",
+              "considerate",
+              "courteous"
             ],
             "examples": [
-              "I wasn't trying to ignore you — my phone died.",
-              "She wasn't trying to show off; she was just excited."
+              "It's rude to check your phone during a job interview.",
+              "The waiter was a little rude, but the food was great."
             ],
-            "historicalEvolution": "'Try' here means 'attempt with intent'; the continuous form stretches the intention over the whole episode, which suits a defense of one's conduct."
+            "historicalEvolution": "From Latin rudis \"rough, unskilled\"; in English from the 1300s meaning \"uncultured, rough\", with the sense \"impolite\" becoming dominant later."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ ˈwʌzənt ˈtraɪɪŋ tu bi rud/",
-          "fastIpa": "/aɪ ˈwʌzənt ˈtraɪɪŋ tə bi rud/",
-          "carefulSpeakerGuide": "I WAS-n't TRY-ing / to be RUDE",
+          "slowIpa": "/aɪ ˈwʌzənt ˈtraɪɪŋ tə bi ˈrud/",
+          "fastIpa": "/aɪ ˈwʌzn̩ ˈtraɪɪn tə bi ˈrud/",
+          "carefulSpeakerGuide": "i WAS-n't TRY-ing to be RUDE.",
           "fastSpeechFeatures": [
-            "'Wasn't' contracts to /ˈwʌzənt/; 'trying to' may compress toward /ˈtraɪnə/ in very fast speech.",
-            "The stress contrast falls on 'wasn't' and 'rude': the denial and the offense."
+            "\"wasn't\": the vowel of the second syllable disappears and the /t/ is usually dropped before /t/, [ˈwʌzn̩ ˈtraɪɪn].",
+            "\"to be\": \"to\" weakens to [tə].",
+            "\"trying\": casual speech may end it with /n/, [ˈtraɪɪn]."
           ],
-          "intonationAndChunking": "I WAS-n't trying / to be RUDE ↘ — focus on 'rude', the charge she is answering.",
-          "keyDifference": "Careful delivery articulates 'trying to' fully; fluent delivery weakens 'to' to /tə/ and keeps the stress pattern on 'wasn't' and 'rude'."
+          "intonationAndChunking": "I WASn't trying to be RUDE. ↘ — one thought group; stress on WASn't (the denial) and RUDE (the key word), with a fall at the end.",
+          "keyDifference": "Careful speech says \"was-ent\" with a released t; fluent speech gives a quick \"WUZ-n\" with no t before \"trying\", so the negative is heard mainly from stress."
         },
-        "naturalSpeechIpa": "/aɪ ˈwʌzənt ˈtraɪɪŋ tə bi rud/",
         "grammar": {
-          "structure": "Negative past-continuous clause: subject 'I' + 'wasn't' + 'trying' + infinitive 'to be rude'.",
+          "structure": "Main clause: subject \"I\" + past progressive negative \"wasn't trying\" + infinitive complement \"to be rude\".",
           "points": [
             {
-              "label": "Past continuous of intention",
-              "excerpt": "wasn't trying to be",
-              "explanation": "The continuous form covers her whole approach to the line, not a single moment: she is saying that at no point was rudeness her aim. A simple past ('I didn't try to be rude') would suggest one attempt; the continuous defends her conduct throughout."
+              "label": "Past progressive (negative)",
+              "excerpt": "wasn't trying",
+              "explanation": "The progressive frames her intention during the moment she was pushing. \"I didn't try to be rude\" sounds odd, because it implies a single attempt that failed."
             },
             {
-              "label": "Infinitive of identity",
-              "excerpt": "to be rude",
-              "explanation": "The disputed act is framed as a way of being, not a single deed — she is defending her character ('I am not a rude person') as much as the one action."
+              "label": "Verb + to-infinitive",
+              "excerpt": "trying to be rude",
+              "explanation": "\"Try to + verb\" means attempt; \"try + -ing\" (\"try being polite\") would mean experiment with something, a different meaning."
             }
           ]
         },
-        "imagePrompt": "A young woman in a green tank top holding her hands up apologetically in front of a festival restroom line, medium close shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young woman in a green top at a festival, hand on her chest and eyebrows raised apologetically as she explains herself to another woman in a white T-shirt; portable toilets and a line blurred behind; soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈwʌzn̩ ˈtraɪɪn tə bi ˈrud/"
       }
     },
     {
       "id": "10",
       "text": "I'm just scared I won't make it.",
       "speaker": "绿衣女",
-      "ipa": "/aɪm dʒʌst skɛrd aɪ woʊnt ˈmeɪkɪt/",
+      "ipa": "/aɪm dʒəs ˈskɛrd aɪ ˈwoʊn ˈmeɪkɪt/",
       "image": "rednote/live-lep025/10.webp",
       "sourcePanels": [
         12
       ],
       "focus": "won't make it",
       "analysis": {
-        "translation": "我只是怕我来不及（憋不住）。",
+        "translation": "我就是怕自己憋不到那时候。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural and delicately phrased. 'Make it' is the idiom that lets her say she may not hold out until her turn without naming the accident she fears. 'Just' minimizes: fear, not rudeness, is her whole explanation.",
+          "status": "shared",
+          "explanation": "Yes — natural; \"make it\" is the usual euphemism for reaching the bathroom in time, and \"scared\" is the everyday American choice over \"afraid\" in speech.",
           "evidence": [
-            "'Make it' meaning 'succeed in reaching or surviving' is core American idiom.",
-            "'Scared (that) I…' with the conjunction dropped is normal spoken syntax."
+            "\"Won't make it\" means she fears not reaching the toilet in time, without saying so outright.",
+            "\"I'm just scared\" softens the statement; \"just\" here means \"simply, that's all\".",
+            "\"Scared\" is more conversational than \"afraid\" and very common in American speech."
           ]
         },
         "terms": [
           {
             "term": "make it",
-            "chinese": "来得及；撑得到；成功做到",
-            "ipa": "/meɪk ɪt/",
-            "originalMeaning": "To succeed in reaching a goal or enduring until a point; here, to last until she can use the toilet.",
+            "chinese": "及时赶到；撑得住",
+            "ipa": "/ˈmeɪk ɪt/",
+            "originalMeaning": "To arrive somewhere in time or survive a difficult situation; here it means reach the toilet before having an accident.",
             "synonyms": [
-              "hold on",
-              "last",
-              "get there in time"
+              "get there in time",
+              "hold out"
             ],
             "antonyms": [
               "not make it",
-              "have an accident"
+              "miss it"
             ],
             "examples": [
-              "Run — we can still make it to the gate.",
-              "The patient was so weak the doctors feared he wouldn't make it."
+              "If we leave now, we can still make it to the airport.",
+              "The surgery was risky, but the doctors say he's going to make it."
             ],
-            "historicalEvolution": "'Make' in the sense 'achieve, arrive' is old; the phrasal 'make it' for succeeding or surviving is a 20th-century American colloquialism."
+            "historicalEvolution": "\"Make it\" meaning \"succeed in reaching a place\" is recorded from the late 1800s, chiefly American at first, later extended to \"succeed\" and \"survive\"."
           },
           {
-            "term": "just scared",
-            "chinese": "只是害怕……而已",
-            "ipa": "/dʒʌst skɛrd/",
-            "originalMeaning": "'Just' narrows the explanation to a single emotion, asking the listener to judge her by that alone.",
+            "term": "scared",
+            "chinese": "害怕的；担心的",
+            "ipa": "/skɛrd/",
+            "originalMeaning": "Afraid or worried that something bad will happen; here it means anxious about not reaching the toilet.",
             "synonyms": [
-              "only afraid",
-              "simply worried"
+              "afraid",
+              "worried",
+              "nervous"
             ],
             "antonyms": [
-              "actually planning",
-              "deliberately"
+              "confident",
+              "unafraid"
             ],
             "examples": [
-              "I'm just scared I'll say the wrong thing.",
-              "He's just scared of flying, that's all."
+              "I'm scared I'll forget my lines on stage.",
+              "She was scared the bridge wouldn't hold the truck."
             ],
-            "historicalEvolution": "'Just' as a minimizer ('merely') comes from its sense of exactness — nothing more than this."
+            "historicalEvolution": "From the verb scare, from Old Norse skirra \"to frighten\"; the adjective \"scared\" became common in the 1700s and is now the usual conversational word."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm dʒʌst skɛrd aɪ woʊnt meɪk ɪt/",
-          "fastIpa": "/aɪm dʒʌst skɛrd aɪ woʊnt ˈmeɪkɪt/",
-          "carefulSpeakerGuide": "I'm JUST SCARED / I won't MAKE it",
+          "slowIpa": "/aɪm ˈdʒʌst ˈskɛrd aɪ ˈwoʊnt ˈmeɪk ɪt/",
+          "fastIpa": "/aɪm dʒəs ˈskɛrd aɪ ˈwoʊn ˈmeɪkɪt/",
+          "carefulSpeakerGuide": "i'm JUST SCARED / i WON'T MAKE it.",
           "fastSpeechFeatures": [
-            "'Won't make it' links into /ˈmeɪkɪt/ in fluent speech.",
-            "'I'm' is a single syllable; 'scared' takes the first stress peak."
+            "\"just scared\": the /t/ of \"just\" drops between /s/ and /s/, [dʒəs ˈskɛrd].",
+            "\"won't make\": the /t/ of \"won't\" is unreleased or dropped before /m/, [ˈwoʊn(ʔ) ˈmeɪk].",
+            "\"make it\": the /k/ links straight into \"it\", [ˈmeɪkɪt], with an unreleased final /t/."
           ],
-          "intonationAndChunking": "I'm just SCARED / I won't MAKE it ↘ — focus on 'make it', the outcome she fears missing.",
-          "keyDifference": "Careful delivery separates 'make' and 'it'; fluent delivery links them and may drop the /t/ release, keeping the fear words prominent."
+          "intonationAndChunking": "I'm just SCARED / I WON'T make it. ↘ — two thought groups; the focus falls on WON'T, the fear itself.",
+          "keyDifference": "Careful speech keeps the t in \"just\" and \"won't\"; fluent speech drops both, so \"won't\" must be told apart from \"want\" by its /oʊ/ vowel."
         },
-        "naturalSpeechIpa": "/aɪm dʒʌst skɛrd aɪ woʊnt ˈmeɪkɪt/",
         "grammar": {
-          "structure": "Main clause 'I'm just scared' + complement clause 'I won't make it' with 'that' omitted.",
+          "structure": "Main clause: subject \"I\" + \"am\" + adverb \"just\" + adjective \"scared\" + content clause (that omitted) \"I won't make it\".",
           "points": [
             {
-              "label": "Omitted 'that'",
+              "label": "Adjective + that-clause (that omitted)",
               "excerpt": "scared I won't make it",
-              "explanation": "Spoken English routinely drops the complementizer 'that' after adjectives of emotion like 'scared', 'glad', 'sure'. The two clauses run together exactly as they would in thought."
+              "explanation": "\"Scared\" takes a clause stating the feared outcome; \"that\" is normally dropped in speech. \"Scared of not making it\" is an alternative with a gerund."
             },
             {
-              "label": "Future 'won't' of prediction",
+              "label": "Future with won't",
               "excerpt": "won't make it",
-              "explanation": "'Won't' here predicts a feared outcome rather than refusing anything; combined with 'make it', it quietly implies the accident without ever naming it — the euphemism is doing social work."
+              "explanation": "\"Won't\" (will not) predicts the outcome she fears. \"I'm not going to make it\" is equally natural and slightly more emphatic."
             }
           ]
         },
-        "imagePrompt": "A young woman in a green tank top looking genuinely worried and embarrassed in a festival restroom queue, arms crossed tightly, medium close shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young woman in a green top at an outdoor festival, biting her lip and glancing anxiously at the long line ahead of portable toilets while a woman in a white T-shirt listens; natural afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪm dʒəs ˈskɛrd aɪ ˈwoʊn ˈmeɪkɪt/"
       }
     },
     {
@@ -854,336 +877,335 @@
       "analysis": {
         "translation": "好吧。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — as a standalone reply, 'Okay.' is the everyday American concession token: it grants the request before the conditions are spelled out in the next lines. The falling tone matters; said flatly and finally, it means the decision is made.",
+          "status": "shared",
+          "explanation": "Yes — \"Okay\" is natural everywhere; though American in origin, it is now universal English.",
           "evidence": [
-            "Standalone 'okay' is the default acceptance marker in American conversation.",
-            "Its meaning is carried almost entirely by intonation: falling = settled concession."
+            "As a standalone turn, \"Okay\" with a falling tone signals acceptance and a shift in attitude.",
+            "\"Okay\" and \"OK\" are both standard spellings."
           ]
         },
         "terms": [
           {
             "term": "okay",
-            "chinese": "好吧；行（表示同意、让步）",
+            "chinese": "好吧；行",
             "ipa": "/oʊˈkeɪ/",
-            "originalMeaning": "The all-purpose agreement word; alone as a reply, it accepts what was just proposed, sometimes with visible reluctance.",
+            "originalMeaning": "An interjection expressing agreement, acceptance, or a change of topic; here it marks that she has been persuaded and is relenting.",
             "synonyms": [
               "all right",
               "fine",
-              "deal"
+              "fair enough"
             ],
             "antonyms": [
-              "no way",
-              "absolutely not"
+              "no way"
             ],
             "examples": [
-              "Okay. You can go first, but ask the others too.",
-              "Okay, I'll cover your shift on Friday."
+              "Okay, let's take a ten-minute break.",
+              "\"Can you pick me up at six?\" \"Okay, see you then.\""
             ],
-            "historicalEvolution": "'OK' is first recorded in 1839 Boston as a joking abbreviation of 'oll korrect'; it spread worldwide as the universal agreement token."
+            "historicalEvolution": "First recorded in Boston newspapers in 1839 as \"O.K.\", a jokey abbreviation of \"oll korrect\"; popularized in American politics in 1840 and now used worldwide."
           }
         ],
         "pronunciation": {
           "slowIpa": "/oʊˈkeɪ/",
           "fastIpa": "/oʊˈkeɪ/",
-          "carefulSpeakerGuide": "o-KAY",
+          "carefulSpeakerGuide": "o-KAY.",
           "fastSpeechFeatures": [
-            "Two syllables with stress on the second; in a concession it is spoken on one falling breath."
+            "\"Okay\": the first syllable is often shortened toward [ə] or [o] in quick speech, [əˈkeɪ], with stress staying on KAY."
           ],
-          "intonationAndChunking": "o-KAY ↘ — a single falling contour that closes the negotiation on her side.",
-          "keyDifference": "Careful and fluent forms are identical; only tone separates a warm 'okay' from a reluctant one."
+          "intonationAndChunking": "oKAY. ↘ — a single falling tone signals she is giving in; a rise would sound doubtful.",
+          "keyDifference": "Careful speech gives a full \"oh-KAY\"; relaxed speech can reduce it to \"uh-KAY\", and the falling pitch carries the meaning of acceptance."
         },
-        "naturalSpeechIpa": "/oʊˈkeɪ/",
         "grammar": {
-          "structure": "A complete utterance consisting of a single discourse marker; the granted proposition is recovered from the preceding exchange.",
+          "structure": "A single interjection forming a complete conversational turn.",
           "points": [
             {
-              "label": "Standalone discourse marker",
-              "excerpt": "Okay.",
-              "explanation": "No clause is needed because 'okay' operates on the conversation itself, not on the facts: it performs the act of agreeing. English treats such markers as full turns when the proposal they answer is already on the table."
+              "label": "Interjection as response",
+              "excerpt": "Okay",
+              "explanation": "It stands alone as a full reply, signaling that the speaker accepts what she has heard and is about to change position."
             }
           ]
         },
-        "imagePrompt": "A young woman in a white T-shirt softening her expression and giving a small nod at the front of a festival restroom line, medium close shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young woman in a white T-shirt at a festival portable-toilet line, softening her expression and nodding with a small sigh as she relents to the anxious woman in green beside her; warm natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊˈkeɪ/"
       }
     },
     {
       "id": "12",
       "text": "You don't need to explain the details.",
       "speaker": "白T女",
-      "ipa": "/ju doʊnt nid tə ɪkˈspleɪn ðə dɪˈteɪlz/",
+      "ipa": "/jə ˈdoʊn ˈnitə ɪkˈspleɪn ðə ˈditeɪlz/",
       "image": "rednote/live-lep025/12.webp",
       "sourcePanels": [
         14
       ],
       "focus": "explain the details",
       "analysis": {
-        "translation": "你不用把具体情况说出来。",
+        "translation": "细节就不用说了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural and kind. 'You don't need to…' grants relief from an obligation, and 'the details' delicately names the embarrassing specifics of her bathroom emergency without stating them. The sentence protects her dignity while accepting her story.",
+          "status": "shared",
+          "explanation": "Yes — natural and tactful; it politely spares someone an embarrassing explanation. Americans also say \"You don't have to explain\" or, jokingly, \"Too much information.\"",
           "evidence": [
-            "'Don't need to' is the standard way to release someone from a requirement.",
-            "'The details' is the polite cover term for specifics too awkward to name."
+            "\"You don't need to + verb\" is a kind way of releasing someone from an obligation.",
+            "\"The details\" refers to the private specifics she might be about to share.",
+            "\"Spare me the details\" carries a similar meaning but sounds more dismissive."
           ]
         },
         "terms": [
           {
-            "term": "explain the details",
-            "chinese": "把具体细节说清楚",
-            "ipa": "/ɪkˈspleɪn ðə dɪˈteɪlz/",
-            "originalMeaning": "To spell out the exact circumstances; in context, the embarrassing physical specifics of her emergency.",
+            "term": "you don't need to",
+            "chinese": "你不必……",
+            "ipa": "/ju ˈdoʊnt ˈnid tu/",
+            "originalMeaning": "A polite way of saying something is not necessary or required; here it kindly lets her skip an awkward explanation.",
             "synonyms": [
-              "go into detail",
-              "spell it all out"
+              "you don't have to",
+              "there's no need to"
             ],
             "antonyms": [
-              "keep it vague",
-              "spare the details"
+              "you have to",
+              "you need to"
             ],
             "examples": [
-              "You don't need to explain the details — I believe you.",
-              "He explained the details of the accident to the officer."
+              "You don't need to bring anything — we've got plenty of food.",
+              "You don't need to apologize; it happens to everyone."
             ],
-            "historicalEvolution": "'Detail' comes from French détailler, 'to cut into pieces'; explaining details is still mentally cutting a story into its small parts."
+            "historicalEvolution": "\"Need\" as an ordinary verb with do-support (\"don't need to\") became the dominant American pattern in the 20th century, replacing the modal form \"needn't\"."
           },
           {
-            "term": "don't need to",
-            "chinese": "不需要；不用（做某事）",
-            "ipa": "/doʊnt nid tə/",
-            "originalMeaning": "States the absence of an obligation; gentler than 'must not', which would forbid the action.",
+            "term": "the details",
+            "chinese": "细节；具体情况",
+            "ipa": "/ðə ˈditeɪlz/",
+            "originalMeaning": "The specific, often private particulars of a situation; here it refers to the embarrassing specifics of her bathroom emergency.",
             "synonyms": [
-              "don't have to",
-              "no need to"
+              "the specifics",
+              "the particulars"
             ],
             "antonyms": [
-              "must",
-              "have to"
+              "the big picture",
+              "the gist"
             ],
             "examples": [
-              "You don't need to knock — just come in.",
-              "You don't need to pay me back today."
+              "I'll send you the details about the party later.",
+              "He told me they broke up but didn't go into the details."
             ],
-            "historicalEvolution": "'Need' as a modal-like verb of necessity is Old English in origin; the relaxed-obligation use of 'don't need to' is its natural negative counterpart."
+            "historicalEvolution": "From French détail, from détailler \"to cut in pieces\"; in English since the 1600s. Americans commonly stress either syllable (DEE-tail or de-TAIL)."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ju doʊnt nid tu ɪkˈspleɪn ðə dɪˈteɪlz/",
-          "fastIpa": "/ju doʊnt nid tə ɪkˈspleɪn ðə dɪˈteɪlz/",
-          "carefulSpeakerGuide": "you DON'T NEED / to ex-PLAIN the DE-tails",
+          "slowIpa": "/ju ˈdoʊnt ˈnid tu ɪkˈspleɪn ðə ˈditeɪlz/",
+          "fastIpa": "/jə ˈdoʊn ˈnitə ɪkˈspleɪn ðə ˈditeɪlz/",
+          "carefulSpeakerGuide": "you DON'T NEED to ex-PLAIN / the DE-tails.",
           "fastSpeechFeatures": [
-            "'Need to' may compress toward /ˈnitə/ in fast speech; here it stays clear for reassurance.",
-            "'To' before 'explain' weakens to /tə/ in fluent delivery."
+            "\"don't need\": the /t/ of \"don't\" drops before /n/, [ˈdoʊn ˈnid].",
+            "\"need to\": the /d/ merges into the /t/ and \"to\" weakens, [ˈnitə].",
+            "\"explain the\": the /n/ of \"explain\" adapts to the dental /ð/, linking smoothly into \"the\"."
           ],
-          "intonationAndChunking": "you don't NEED / to explain the DE-tails ↘ — focus on 'details', the thing she is being spared from sharing.",
-          "keyDifference": "Careful delivery keeps 'to' full; fluent delivery reduces it and links 'need‿to', softening the whole permission."
+          "intonationAndChunking": "You DON'T need to exPLAIN / the DEtails. ↘ — focus on DON'T, with a gentle fall on DEtails to sound reassuring.",
+          "keyDifference": "Careful speech keeps \"don't\" and \"need to\" distinct; fluent speech gives \"yuh DOAN nee-duh explain\", which can make the negative hard to catch without the stress."
         },
-        "naturalSpeechIpa": "/ju doʊnt nid tə ɪkˈspleɪn ðə dɪˈteɪlz/",
         "grammar": {
-          "structure": "Negative declarative clause: subject 'you' + 'don't need' + infinitive phrase 'to explain the details'.",
+          "structure": "Main clause: subject \"You\" + negative \"don't need\" + to-infinitive \"to explain\" + object \"the details\".",
           "points": [
             {
-              "label": "'Don't need to' vs 'mustn't'",
+              "label": "Absence of necessity (don't need to)",
               "excerpt": "don't need to explain",
-              "explanation": "The negative of necessity removes a duty; it does not ban the act. Choosing 'don't need to' instead of 'don't explain' is what makes the sentence comforting rather than silencing — she may explain if she wants, she just doesn't have to."
+              "explanation": "\"Don't need to\" means it isn't necessary; it does not forbid explaining. \"Needn't explain\" is the older, now British-leaning or formal equivalent."
             },
             {
-              "label": "Definite 'the details'",
+              "label": "Definite article for shared reference",
               "excerpt": "the details",
-              "explanation": "The article 'the' treats the details as already known to both women — the shared understanding is exactly why they need not be spoken."
+              "explanation": "\"The\" points to specific details both speakers know exist (the reason she needs the toilet), which is what makes the remark tactful."
             }
           ]
         },
-        "imagePrompt": "A young woman in a white T-shirt reassuring another woman with a gentle hand gesture in a festival restroom queue, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a woman in a white T-shirt at a festival portable-toilet line raising a palm with a kind, slightly amused smile to stop a flustered woman in green from explaining further; soft natural afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jə ˈdoʊn ˈnitə ɪkˈspleɪn ðə ˈditeɪlz/"
       }
     },
     {
       "id": "13",
       "text": "I'm okay with you going first.",
       "speaker": "白T女",
-      "ipa": "/aɪm oʊˈkeɪ wɪð ju ˈɡoʊɪŋ fɝst/",
+      "ipa": "/aɪm oʊˈkeɪ wɪð jə ˈɡoʊɪn ˈfɝst/",
       "image": "rednote/live-lep025/13.webp",
       "sourcePanels": [
         15
       ],
       "focus": "going first",
       "analysis": {
-        "translation": "我可以让你先去。",
+        "translation": "你先上吧，我没意见。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'I'm okay with…' is the standard American formula for granting personal permission, and 'you going first' is the natural spoken shape of the permitted act. The sentence grants her own spot; the next line adds the condition that the rest of the line must agree too.",
+          "status": "shared",
+          "explanation": "Yes — natural, everyday wording for giving consent; \"I'm okay with…\" is very common in American conversation.",
           "evidence": [
-            "'Be okay with + -ing' is the everyday consent formula in American English.",
-            "The object-plus-gerund pattern 'you going first' is the normal spoken alternative to the formal 'your going first'."
+            "\"Be okay with + noun/gerund\" means to accept or not mind something.",
+            "\"You going first\" uses an object pronoun before the gerund, which is the normal spoken form; \"your going first\" is formal.",
+            "\"Go first\" is the standard way to say take your turn before others."
           ]
         },
         "terms": [
           {
-            "term": "go first",
-            "chinese": "先去；先上（第一个使用）",
-            "ipa": "/ɡoʊ fɝst/",
-            "originalMeaning": "To take the first turn, here the first turn at the portable toilet.",
+            "term": "be okay with",
+            "chinese": "可以接受；不介意",
+            "ipa": "/bi oʊˈkeɪ wɪð/",
+            "originalMeaning": "To accept something or not mind it; here she gives her personal permission for the woman to skip ahead of her.",
             "synonyms": [
-              "go ahead of everyone",
-              "take the first turn"
+              "be fine with",
+              "not mind",
+              "be cool with"
+            ],
+            "antonyms": [
+              "object to",
+              "mind"
+            ],
+            "examples": [
+              "Are you okay with Thai food tonight?",
+              "My boss is okay with me working from home on Fridays."
+            ],
+            "historicalEvolution": "An extension of \"okay\" (first recorded 1839) to mean \"acceptable\"; \"okay with\" in the sense of consent became common in the later 20th century."
+          },
+          {
+            "term": "go first",
+            "chinese": "先来；先上",
+            "ipa": "/ˈɡoʊ ˈfɝst/",
+            "originalMeaning": "To take your turn before others; here it means use the toilet ahead of her.",
+            "synonyms": [
+              "go ahead of",
+              "take your turn first"
             ],
             "antonyms": [
               "go last",
-              "wait until the end"
+              "wait your turn"
             ],
             "examples": [
-              "You go first — I'll hold the door.",
-              "The kids argued over who gets to go first."
+              "You can go first — I'm still deciding what to order.",
+              "Who wants to go first with their presentation?"
             ],
-            "historicalEvolution": "'First' is the Old English superlative fyrst, 'foremost'; 'go first' has long been the plain way to assign the opening turn."
-          },
-          {
-            "term": "okay with",
-            "chinese": "对……没意见；同意……",
-            "ipa": "/oʊˈkeɪ wɪð/",
-            "originalMeaning": "To be personally comfortable with or accepting of a person or action.",
-            "synonyms": [
-              "fine with",
-              "all right with",
-              "cool with"
-            ],
-            "antonyms": [
-              "not okay with",
-              "against"
-            ],
-            "examples": [
-              "I'm okay with working late tonight.",
-              "Are you okay with spicy food?"
-            ],
-            "historicalEvolution": "'Okay' (1839) plus the preposition 'with' built the modern consent formula; 'with' marks the thing being accepted."
+            "historicalEvolution": "A compositional phrase with \"go\" in the sense of taking a turn, as in games, attested since the 1800s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm oʊˈkeɪ wɪð ju ˈɡoʊɪŋ fɝst/",
-          "fastIpa": "/aɪm oʊˈkeɪ wɪð ju ˈɡoʊɪŋ fɝst/",
-          "carefulSpeakerGuide": "I'm o-KAY / with you GO-ing FIRST",
+          "slowIpa": "/aɪm oʊˈkeɪ wɪð ju ˈɡoʊɪŋ ˈfɝst/",
+          "fastIpa": "/aɪm oʊˈkeɪ wɪð jə ˈɡoʊɪn ˈfɝst/",
+          "carefulSpeakerGuide": "i'm o-KAY with YOU go-ing FIRST.",
           "fastSpeechFeatures": [
-            "'With you' may link as /wɪðju/ in fluent speech.",
-            "'Going' keeps its /ŋ/ ending; casual speech never drops it to /n/ in this careful register."
+            "\"with you\": the /ð/ links into /j/, and \"you\" may weaken to [jə].",
+            "\"going\": casual speech often ends it with /n/, [ˈɡoʊɪn].",
+            "\"first\": the r-colored vowel /ɝ/ is held, and the final /t/ is often unreleased."
           ],
-          "intonationAndChunking": "I'm o-KAY with you / GO-ing FIRST ↘ — focus on 'first', the privilege being granted.",
-          "keyDifference": "Careful delivery separates 'with you going'; fluent delivery links 'with‿you' and runs the gerund phrase as one unit."
+          "intonationAndChunking": "I'm oKAY with you going FIRST. ↘ — one thought group; focus on FIRST, with secondary stress on oKAY.",
+          "keyDifference": "Careful speech separates every word; fluent speech runs \"okay-with-yuh-going\" together and puts the weight on FIRST."
         },
-        "naturalSpeechIpa": "/aɪm oʊˈkeɪ wɪð ju ˈɡoʊɪŋ fɝst/",
         "grammar": {
-          "structure": "Declarative clause: subject 'I' + 'am okay' + prepositional phrase 'with you going first', where 'you going first' is a gerund clause.",
+          "structure": "Main clause: subject \"I\" + \"am\" + adjective \"okay\" + prepositional phrase \"with\" + gerund clause \"you going first\".",
           "points": [
             {
-              "label": "Object + gerund after 'with'",
-              "excerpt": "with you going first",
-              "explanation": "The permitted event is packaged as 'you going first': a person plus an -ing clause. The formal possessive version ('your going first') exists but sounds stiff in speech; the object form is what Americans actually say."
+              "label": "Gerund clause with its own subject",
+              "excerpt": "you going first",
+              "explanation": "The gerund \"going\" has its own subject, \"you\". In speech the object pronoun is normal; the possessive \"your going first\" is formal and rare in conversation."
             },
             {
-              "label": "Permission limited to the speaker",
-              "excerpt": "I'm okay with",
-              "explanation": "The formula grants only the speaker's own consent — grammatically 'I' is the subject of the being-okay, which is why the next sentence must send her to ask 'the others' as well."
+              "label": "Adjective + preposition",
+              "excerpt": "okay with",
+              "explanation": "\"Okay\" takes \"with\" to name what is accepted, like \"fine with\" and \"happy with\". \"Okay for you to go first\" is another pattern with a different focus."
             }
           ]
         },
-        "imagePrompt": "A young woman in a white T-shirt stepping slightly aside at the front of a festival restroom line to offer her spot, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a festival portable-toilet line: a woman in a white T-shirt steps aside and gestures for a relieved woman in a green top to go ahead of her; bright natural daylight, other people in line in soft focus. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪm oʊˈkeɪ wɪð jə ˈɡoʊɪn ˈfɝst/"
       }
     },
     {
       "id": "14",
       "text": "Just check with the others, too.",
       "speaker": "白T女",
-      "ipa": "/dʒʌst tʃɛk wɪð ði ˈʌðɚz tu/",
+      "ipa": "/dʒəs ˈtʃɛk wɪð ði ˈʌðɚz ˈtu/",
       "image": "rednote/live-lep025/14.webp",
       "sourcePanels": [
         16
       ],
       "focus": "check with the others",
       "analysis": {
-        "translation": "不过也问问其他人吧。",
+        "translation": "不过你也跟其他人打声招呼吧。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a natural soft imperative. 'Check with' is the everyday phrasal verb for clearing something with the people affected, and the final 'too' adds her request to the permission already given, keeping the tone helpful rather than commanding.",
+          "status": "shared",
+          "explanation": "Yes — natural, friendly advice; \"check with\" is the everyday phrase for getting someone's approval before acting.",
           "evidence": [
-            "'Check with someone' is the standard American way to say 'get their agreement first'.",
-            "Sentence-final 'too' in a request broadens it politely to one more party."
+            "\"Check with + person\" means ask someone for permission or confirmation.",
+            "\"Just\" softens the imperative into a suggestion.",
+            "\"Too\" at the end means \"as well\", adding this request to her own consent."
           ]
         },
         "terms": [
           {
             "term": "check with",
-            "chinese": "先问问（某人）；向（某人）确认",
-            "ipa": "/tʃɛk wɪð/",
-            "originalMeaning": "To consult someone whose agreement or information is needed before acting.",
+            "chinese": "问一下；征得……同意",
+            "ipa": "/ˈtʃɛk wɪð/",
+            "originalMeaning": "To ask someone for permission, approval, or information before doing something; here it means ask the rest of the line whether they mind.",
             "synonyms": [
-              "run it by",
+              "ask",
               "clear it with",
-              "ask"
+              "run it by"
             ],
-            "antonyms": [
-              "decide alone",
-              "go ahead without asking"
-            ],
+            "antonyms": [],
             "examples": [
-              "Check with your manager before you book the flight.",
-              "Let me check with my wife and call you back."
+              "Let me check with my wife before I say yes to dinner.",
+              "You should check with your doctor before starting a new supplement."
             ],
-            "historicalEvolution": "'Check' comes from the chess term (Old French eschec); the 'verify with a person' sense grew from stopping to verify, as in a game."
+            "historicalEvolution": "\"Check\" in the sense \"verify\" dates from the 1700s; \"check with\" someone, meaning consult them, is recorded in American English from the early 20th century."
           },
           {
             "term": "the others",
-            "chinese": "其他人（排队的人）",
+            "chinese": "其他人",
             "ipa": "/ði ˈʌðɚz/",
-            "originalMeaning": "The remaining people in the line, treated as a group whose consent is also required.",
+            "originalMeaning": "The remaining people in a group already known from context; here the other people waiting in line.",
             "synonyms": [
               "everyone else",
-              "the rest of the line"
+              "the rest"
             ],
-            "antonyms": [
-              "just me",
-              "the first person only"
-            ],
+            "antonyms": [],
             "examples": [
-              "I'm fine with it, but ask the others.",
-              "The others agreed to switch shifts."
+              "You go ahead; I'll wait for the others.",
+              "Two of the kids went home early, but the others stayed for pizza."
             ],
-            "historicalEvolution": "'Other' is Old English ōþer, 'second, another'; the plural 'the others' for a known remainder group is standard."
+            "historicalEvolution": "\"Other\" goes back to Old English ōþer; the plural pronoun use \"the others\" for the rest of a group is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/dʒʌst tʃɛk wɪð ði ˈʌðɚz tu/",
-          "fastIpa": "/dʒʌst tʃɛk wɪð ði ˈʌðɚz tu/",
-          "carefulSpeakerGuide": "just CHECK / with the OTH-ers, TOO",
+          "slowIpa": "/ˈdʒʌst ˈtʃɛk wɪð ði ˈʌðɚz | ˈtu/",
+          "fastIpa": "/dʒəs ˈtʃɛk wɪð ði ˈʌðɚz ˈtu/",
+          "carefulSpeakerGuide": "just CHECK with the OTH-ers, / TOO.",
           "fastSpeechFeatures": [
-            "'Just' at the front may reduce to /dʒəst/ in fluent speech.",
-            "The final 'too' keeps a full /tu/ because it carries the addition."
+            "\"Just check\": the /t/ of \"just\" drops before /tʃ/, [dʒəs ˈtʃɛk].",
+            "\"with the\": the two dental fricatives run together into one smooth /ð/.",
+            "\"the others\": \"the\" is pronounced [ði] before the vowel of \"others\"."
           ],
-          "intonationAndChunking": "just CHECK with the OTH-ers, TOO ↘ — focus on 'others' and 'too': one more consent is needed.",
-          "keyDifference": "Careful delivery articulates each word; fluent delivery softens 'just' and links 'check‿with' into a single gesture of advice."
+          "intonationAndChunking": "Just CHECK with the OTHers, / TOO. ↘ — focus on OTHers; \"too\" is a short tag with its own light stress and a fall.",
+          "keyDifference": "Careful speech keeps the t in \"just\" and separates \"with\" and \"the\"; fluent speech says \"jus-CHECK with-the OTHers\" as one flow."
         },
-        "naturalSpeechIpa": "/dʒʌst tʃɛk wɪð ði ˈʌðɚz tu/",
         "grammar": {
-          "structure": "Imperative clause with understood subject 'you': 'just' + verb 'check' + 'with the others' + additive 'too'.",
+          "structure": "Imperative clause: adverb \"Just\" + verb \"check\" + prepositional phrase \"with the others\" + additive adverb \"too\".",
           "points": [
             {
               "label": "Softened imperative",
-              "excerpt": "Just check with",
-              "explanation": "A bare imperative can sound like an order; 'just' shrinks the task to one small step, and the context (advice from someone helping her) keeps it friendly. The same 'just' that accused in 'can't just walk' here minimizes — position and verb decide its force."
+              "excerpt": "Just check",
+              "explanation": "\"Just\" before an imperative makes it sound like a small, reasonable request rather than an order. Without it, \"Check with the others\" sounds more commanding."
             },
             {
-              "label": "Additive 'too'",
-              "excerpt": "the others, too",
-              "explanation": "Final 'too' adds the others to the list of people whose agreement counts, quietly restating the fairness principle of the whole scene."
+              "label": "Additive adverb too",
+              "excerpt": "too",
+              "explanation": "\"Too\" at the end of the clause means \"in addition\": asking the others as well as getting her permission. \"Also\" would normally come before the verb."
             }
           ]
         },
-        "imagePrompt": "A young woman in a white T-shirt gesturing down the line of waiting people at an outdoor festival, with a small tips sticker visible on a sign nearby, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a woman in a white T-shirt at a festival portable-toilet line nodding toward the other people waiting behind them while speaking to a woman in a green top; natural afternoon daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dʒəs ˈtʃɛk wɪð ði ˈʌðɚz ˈtu/"
       }
     },
     {
       "id": "15",
       "text": "Sorry, everyone.",
       "speaker": "绿衣女",
-      "ipa": "/ˈsɑri ˈɛvriˌwʌn/",
+      "ipa": "/ˈsɑri ˈɛvriwʌn/",
       "image": "rednote/live-lep025/15.webp",
       "sourcePanels": [
         17
@@ -1192,153 +1214,156 @@
       "analysis": {
         "translation": "不好意思，各位。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the natural way to address an apology to a whole group. 'Everyone' works as a vocative here, gathering the entire line into the apology at once before she asks her question.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere as a polite way to address a group before asking a favor or apologizing for an interruption.",
           "evidence": [
-            "'Everyone' as a form of address to a group is standard spoken American English.",
-            "A bare 'Sorry' plus addressee is a complete apology turn in conversation."
+            "\"Sorry\" here works like \"excuse me\", apologizing for the interruption rather than for a wrong.",
+            "\"Everyone\" as a term of address is neutral; \"Sorry, guys\" or \"Sorry, y'all\" are more casual regional options."
           ]
         },
         "terms": [
           {
-            "term": "everyone",
-            "chinese": "各位；大家（称呼语）",
-            "ipa": "/ˈɛvriˌwʌn/",
-            "originalMeaning": "Used as a vocative, it addresses the whole group at once rather than naming individuals.",
+            "term": "Sorry, everyone",
+            "chinese": "不好意思，各位",
+            "ipa": "/ˈsɑri ˈɛvriˌwʌn/",
+            "originalMeaning": "A polite opener for addressing a group, apologizing for interrupting or imposing; here it prepares her request to go next.",
             "synonyms": [
-              "everybody",
-              "all of you",
-              "folks"
+              "excuse me, everyone",
+              "sorry, folks",
+              "sorry, guys"
             ],
-            "antonyms": [
-              "(addressing one person by name)"
-            ],
+            "antonyms": [],
             "examples": [
-              "Sorry, everyone — the meeting is moved to three.",
-              "Listen up, everyone, the bus is here."
+              "Sorry, everyone, the meeting's going to start ten minutes late.",
+              "Sorry, everyone — can I squeeze past to my seat?"
             ],
-            "historicalEvolution": "A compound of 'every' + 'one', written solid since the 1800s; the group-address use follows from its totalizing meaning."
+            "historicalEvolution": "\"Sorry\" as a short apology formula (from \"I am sorry\") dates from the 1800s; combining it with a group vocative is ordinary usage."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈsɑri ˈɛvriˌwʌn/",
-          "fastIpa": "/ˈsɑri ˈɛvriˌwʌn/",
-          "carefulSpeakerGuide": "SOR-ry, / EV-ery-one",
+          "slowIpa": "/ˈsɑri | ˈɛvriˌwʌn/",
+          "fastIpa": "/ˈsɑri ˈɛvriwʌn/",
+          "carefulSpeakerGuide": "SOR-ry, / EV-ery-one.",
           "fastSpeechFeatures": [
-            "'Everyone' compresses to three syllables; the middle schwa drops in natural speech."
+            "\"Sorry\": General American uses /ɑ/, [ˈsɑri], not British [ˈsɒri].",
+            "\"everyone\": three syllables, the middle vowel of \"every\" dropping, [ˈɛvriwʌn]."
           ],
-          "intonationAndChunking": "SOR-ry, EV-ery-one ↘ — the fall covers the whole line she is addressing.",
-          "keyDifference": "Careful delivery may give 'everyone' four careful syllables; fluent delivery uses the normal three-syllable compression."
+          "intonationAndChunking": "SORry, ↗ / EVeryone. ↘ — a slight rise on SORry to get attention, then a fall on EVeryone.",
+          "keyDifference": "Careful speech pauses after \"sorry\"; fluent speech runs them together, but the rise on \"sorry\" still marks it as an attention-getter."
         },
-        "naturalSpeechIpa": "/ˈsɑri ˈɛvriˌwʌn/",
         "grammar": {
-          "structure": "An apology formula plus vocative: 'Sorry' with the addressee group 'everyone' appended.",
+          "structure": "Verbless apology formula \"Sorry\" + vocative \"everyone\".",
           "points": [
             {
-              "label": "Vocative after the formula",
-              "excerpt": "Sorry, everyone",
-              "explanation": "The comma marks 'everyone' as address, not subject: nobody is claiming everyone is sorry. Placing the vocative after the apology lets the apology land first and the audience gather second — the reverse order ('Everyone, sorry') would sound like a public announcement."
+              "label": "Vocative",
+              "excerpt": "everyone",
+              "explanation": "\"Everyone\" directly addresses the whole line, set off by a comma. It is singular in form but refers to the whole group."
+            },
+            {
+              "label": "Ellipsis (I'm sorry → Sorry)",
+              "excerpt": "Sorry",
+              "explanation": "\"I'm\" is dropped, as is usual when \"sorry\" is a quick social formula rather than a full apology."
             }
           ]
         },
-        "imagePrompt": "A young woman in a green tank top turning to face a whole line of waiting festival-goers with an apologetic expression, medium wide shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman in a green top turning to face a long line of people at festival portable toilets, one hand raised politely as she addresses them; people in line look up toward her; clear natural afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɑri ˈɛvriwʌn/"
       }
     },
     {
       "id": "16",
       "text": "Would it be okay if I went next?",
       "speaker": "绿衣女",
-      "ipa": "/wʊd ɪt bi oʊˈkeɪ ɪf aɪ wɛnt nɛkst/",
+      "ipa": "/wʊɾɪt bi oʊˈkeɪ ɪf aɪ ˈwɛn ˈnɛks/",
       "image": "rednote/live-lep025/16.webp",
       "sourcePanels": [
         18
       ],
       "focus": "Would it be okay if",
       "analysis": {
-        "translation": "我下一个进去可以吗？",
+        "translation": "我下一个上可以吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is the model polite-request formula the whole episode teaches. 'Would it be okay if…' asks for group permission, and the past-form 'went' is not about past time: it is the distancing form English uses to make a request tentative and easy to refuse.",
+          "status": "shared",
+          "explanation": "Yes — natural and polite; \"Would it be okay if I + past tense\" is the standard way to ask permission tactfully.",
           "evidence": [
-            "'Would it be okay if…' is a stock polite-permission formula in American English.",
-            "The past form after 'if' in present requests ('if I went', 'if I sat here') is standard tentativeness, not error."
+            "\"Would it be okay if…\" is a common, gentle permission frame, less formal than \"Would you mind if…\".",
+            "The past tense \"went\" after \"if\" makes the request more tentative and polite; \"if I go next\" is also heard but sounds more direct.",
+            "\"Go next\" is the idiomatic way to ask for the next turn."
           ]
         },
         "terms": [
           {
-            "term": "Would it be okay if...?",
-            "chinese": "……可以吗？（礼貌征询句型）",
+            "term": "Would it be okay if",
+            "chinese": "……可以吗？",
             "ipa": "/wʊd ɪt bi oʊˈkeɪ ɪf/",
-            "originalMeaning": "A complete request frame: it asks whether the other party would accept a proposed action, leaving them full room to say no.",
+            "originalMeaning": "A polite frame for asking permission, followed by a clause in the past tense; here she politely asks the line to let her take the next turn.",
             "synonyms": [
-              "Would you mind if...?",
-              "Is it all right if...?",
-              "Can I...?"
+              "Would you mind if",
+              "Is it all right if",
+              "Could I"
             ],
-            "antonyms": [
-              "I'm going to... (announcement, not a request)"
-            ],
+            "antonyms": [],
             "examples": [
-              "Would it be okay if I left a little early today?",
-              "Would it be okay if we moved your appointment to Friday?"
+              "Would it be okay if I left work an hour early tomorrow?",
+              "Would it be okay if my friend joined us for dinner?"
             ],
-            "historicalEvolution": "The frame combines 'would' (from Old English wolde, the past of 'will') with 'okay' (1839); the past form of 'would' is precisely what supplies the polite distance."
+            "historicalEvolution": "Built from the modal \"would\" and \"okay\" (first recorded 1839); the hypothetical past after \"if\" follows the long-standing English pattern for tentative requests."
           },
           {
             "term": "go next",
-            "chinese": "下一个去；排下一个",
-            "ipa": "/ɡoʊ nɛkst/",
-            "originalMeaning": "To take the next turn in a queue; 'next' fixes her claim to exactly one spot, not the whole line's.",
+            "chinese": "下一个来；排下一个",
+            "ipa": "/ˈɡoʊ ˈnɛkst/",
+            "originalMeaning": "To take the next turn in a line or sequence; here it means use the next free toilet.",
             "synonyms": [
               "be next",
               "take the next turn"
             ],
             "antonyms": [
-              "go last",
-              "cut to the very front"
+              "go last"
             ],
             "examples": [
-              "You were here before me — you go next.",
-              "She let the elderly man go next."
+              "Whose turn is it to go next?",
+              "You can go next — I'm waiting for my friend anyway."
             ],
-            "historicalEvolution": "'Next' is the Old English superlative nīehst, 'nearest'; in a queue the nearest turn in time is the one that comes first."
+            "historicalEvolution": "A compositional phrase with \"go\" meaning take a turn, used in games and lines since at least the 1800s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wʊd ɪt bi oʊˈkeɪ ɪf aɪ wɛnt nɛkst/",
-          "fastIpa": "/wʊd ɪt bi oʊˈkeɪ ɪf aɪ wɛnt nɛkst/",
-          "carefulSpeakerGuide": "WOULD it be o-KAY / if I went NEXT?",
+          "slowIpa": "/wʊd ɪt bi oʊˈkeɪ ɪf aɪ ˈwɛnt ˈnɛkst/",
+          "fastIpa": "/wʊɾɪt bi oʊˈkeɪ ɪf aɪ ˈwɛn ˈnɛks/",
+          "carefulSpeakerGuide": "would it be o-KAY / if i WENT NEXT?",
           "fastSpeechFeatures": [
-            "'Would it' may link as /ˈwʊdɪt/ in fluent speech.",
-            "The question rises gently at the end, keeping the request open."
+            "\"Would it\": the /d/ flaps before the vowel of \"it\", [wʊɾɪt].",
+            "\"went next\": the /t/ of \"went\" drops before /n/, [ˈwɛn ˈnɛkst].",
+            "\"next\": the final /t/ is often dropped or unreleased, [ˈnɛks]."
           ],
-          "intonationAndChunking": "WOULD it be o-KAY / if I went NEXT ↗ — a polite rising close; focus on 'next', the modest claim she is making.",
-          "keyDifference": "Careful delivery separates 'would it be okay'; fluent delivery links them into one smooth formula, with the past form 'went' kept clear because it carries the politeness."
+          "intonationAndChunking": "Would it be oKAY ↗ / if I went NEXT? ↗ — a yes/no question with a rise on NEXT; the polite request is carried by the gentle upward tune.",
+          "keyDifference": "Careful speech keeps \"would\" and \"it\" separate and pronounces \"went\" fully; fluent speech says \"wood-it be okay if I wen-next?\" with a flapped d."
         },
-        "naturalSpeechIpa": "/wʊd ɪt bi oʊˈkeɪ ɪf aɪ wɛnt nɛkst/",
         "grammar": {
-          "structure": "Interrogative clause: 'would' + dummy 'it' + 'be okay' + if-clause 'if I went next' proposing the action.",
+          "structure": "Yes/no question: modal \"Would\" + anticipatory \"it\" + \"be okay\" + conditional clause \"if I went next\".",
           "points": [
             {
-              "label": "Past form for politeness",
+              "label": "Past tense for politeness (hypothetical past)",
               "excerpt": "if I went next",
-              "explanation": "'Went' is not past time — nothing has happened yet. English borrows the past form to put distance between the speaker and the request, the same device as 'I wanted to ask…' This is the single most useful politeness mechanism in the episode."
+              "explanation": "\"Went\" does not refer to the past; after \"would\" the past tense marks the request as hypothetical, which sounds more tentative and polite than \"if I go next\"."
             },
             {
-              "label": "Dummy-it question frame",
-              "excerpt": "Would it be okay if",
-              "explanation": "As in the earlier 'it's not fair to…', the dummy 'it' lets the verdict word 'okay' come before the proposed act, so listeners hear the permission question before the possibly unwelcome request itself."
+              "label": "Modal would in requests",
+              "excerpt": "Would it be okay",
+              "explanation": "\"Would\" softens the question compared with \"Is it okay\", leaving room for the listeners to say no."
             }
           ]
         },
-        "imagePrompt": "A young woman in a green tank top asking a line of festival-goers a question with raised eyebrows and open palms, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman in a green top standing beside a long line at festival portable toilets, hands pressed together in a polite asking gesture as she looks along the line at the waiting people; warm natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wʊɾɪt bi oʊˈkeɪ ɪf aɪ ˈwɛn ˈnɛks/"
       }
     },
     {
       "id": "17",
       "text": "Go ahead.",
       "speaker": "排队者",
-      "ipa": "/ɡoʊ əˈhɛd/",
+      "ipa": "/ɡoʊəˈhɛd/",
       "image": "rednote/live-lep025/17.webp",
       "sourcePanels": [
         19
@@ -1347,214 +1372,216 @@
       "analysis": {
         "translation": "你先去吧。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Go ahead' is the standard American grant of permission, warmer than a bare 'yes' because it actively waves the person forward. From the line itself, it completes the consent the previous sentence asked for.",
+          "status": "shared",
+          "explanation": "Yes — the standard, friendly way to give permission or let someone take a turn ahead of you.",
           "evidence": [
-            "'Go ahead' is the default spoken permission formula in American English.",
-            "It works for turns, speaking, eating, and starting — any awaited action."
+            "\"Go ahead\" as a reply to a permission request means \"yes, you may\".",
+            "It also literally fits here: she lets the woman move ahead in the line."
           ]
         },
         "terms": [
           {
             "term": "go ahead",
-            "chinese": "请吧；你先来（表示许可）",
-            "ipa": "/ɡoʊ əˈhɛd/",
-            "originalMeaning": "As a standalone reply, it grants permission to do the thing just asked about; its literal sense is to proceed forward.",
+            "chinese": "去吧；请便",
+            "ipa": "/ˌɡoʊ əˈhɛd/",
+            "originalMeaning": "A phrase granting permission or encouraging someone to proceed; literally, move forward in front of others. Here it lets the woman go first.",
             "synonyms": [
               "be my guest",
-              "after you",
-              "be my guest"
+              "sure, go for it",
+              "after you"
             ],
             "antonyms": [
-              "wait",
               "hold on",
-              "not yet"
+              "wait your turn"
             ],
             "examples": [
-              "Can I use your charger? — Go ahead.",
-              "Go ahead, ask your question."
+              "\"Mind if I sit here?\" \"Go ahead.\"",
+              "Go ahead and start eating — don't wait for me."
             ],
-            "historicalEvolution": "'Ahead' is 'on' + 'head' (the front); 'go ahead' moved from literal 'proceed in front' to the general permission formula in the 1800s."
+            "historicalEvolution": "\"Ahead\" originally a nautical term (\"in front of a ship\"); \"go ahead\" meaning proceed is recorded from the 1800s, notably in American usage."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɡoʊ əˈhɛd/",
-          "fastIpa": "/ɡoʊ əˈhɛd/",
-          "carefulSpeakerGuide": "go a-HEAD",
+          "slowIpa": "/ˈɡoʊ əˈhɛd/",
+          "fastIpa": "/ɡoʊəˈhɛd/",
+          "carefulSpeakerGuide": "go a-HEAD.",
           "fastSpeechFeatures": [
-            "The two words link smoothly; stress falls on 'head'."
+            "\"Go ahead\": the /oʊ/ glides into the schwa of \"ahead\" with a slight /w/-like link, [ɡoʊ(w)əˈhɛd]; the final /d/ is often unreleased."
           ],
-          "intonationAndChunking": "go a-HEAD ↘ — a short, warm falling grant.",
-          "keyDifference": "Careful and fluent delivery are the same; friendliness is carried by tone, not by any reduction."
+          "intonationAndChunking": "Go aHEAD. ↘ — one thought group with a friendly fall on HEAD.",
+          "keyDifference": "Careful speech separates \"go\" and \"ahead\"; fluent speech links them into one word, \"go-wuh-HED\"."
         },
-        "naturalSpeechIpa": "/ɡoʊ əˈhɛd/",
         "grammar": {
-          "structure": "A complete utterance built from the phrasal verb 'go ahead' in its imperative/permission use, with the permitted action understood from context.",
+          "structure": "Imperative clause: verb \"Go\" + adverb \"ahead\".",
           "points": [
             {
-              "label": "Permission by ellipsis",
-              "excerpt": "Go ahead.",
-              "explanation": "The full form would be 'Go ahead and use it first'; the scene has already supplied the action, so the formula alone performs the granting. Its brevity is the warmth — no conditions are attached."
+              "label": "Imperative as permission",
+              "excerpt": "Go ahead",
+              "explanation": "Though imperative in form, it is not an order; it grants the permission just requested. Context and a warm tone make it friendly."
             }
           ]
         },
-        "imagePrompt": "A person in a festival restroom line smiling and gesturing a young woman forward toward the front, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a friendly man and woman in a festival portable-toilet line smiling and waving a woman in a green top forward toward the front; relaxed body language, bright afternoon daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɡoʊəˈhɛd/"
       }
     },
     {
       "id": "18",
       "text": "I hope you feel better.",
       "speaker": "排队者",
-      "ipa": "/aɪ hoʊp ju fil ˈbɛtɚ/",
+      "ipa": "/aɪ ˈhoʊp jə ˈfil ˈbɛɾɚ/",
       "image": "rednote/live-lep025/18.webp",
       "sourcePanels": [
         20
       ],
       "focus": "feel better",
       "analysis": {
-        "translation": "希望你能好受一点。",
+        "translation": "希望你能好受点。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the conventional American well-wish to anyone who is unwell or in distress. 'Feel better' is what Americans say to the sick, the upset, and — as here — someone in physical discomfort; it needs no medical claim, just sympathy.",
+          "status": "shared",
+          "explanation": "Yes — a natural, kind wish used everywhere for someone who is unwell or uncomfortable; in casual speech Americans often drop the subject: \"Hope you feel better.\"",
           "evidence": [
-            "'I hope you feel better' is a stock sympathy formula.",
-            "'Feel better' is the standard recovery wish, also used alone as a farewell to the unwell."
+            "\"I hope + present tense\" is the normal pattern for a wish about the near future.",
+            "\"Feel better\" applies to any discomfort, not only illness, so it fits her urgent situation."
           ]
         },
         "terms": [
           {
             "term": "feel better",
-            "chinese": "感觉好一点；舒服一些",
-            "ipa": "/fil ˈbɛtɚ/",
-            "originalMeaning": "To improve in body or mood from a bad state; the wish formula for anyone suffering.",
+            "chinese": "好受些；好点了",
+            "ipa": "/ˈfil ˈbɛɾɚ/",
+            "originalMeaning": "To be less ill, uncomfortable, or upset than before; here it is a sympathetic wish for her relief.",
             "synonyms": [
-              "get better",
-              "feel well again"
+              "get well",
+              "feel more comfortable"
             ],
             "antonyms": [
-              "feel worse",
-              "feel terrible"
+              "feel worse"
             ],
             "examples": [
-              "Take the soup and rest — I hope you feel better.",
-              "She texted her coworker: 'Hope you feel better soon!'"
+              "Take a nap — you'll feel better when you wake up.",
+              "Sorry you've got the flu. Feel better soon!"
             ],
-            "historicalEvolution": "'Better' is the Old English comparative betera; the recovery sense of 'feel better' is the natural extension of comparing one's present state with a worse one."
+            "historicalEvolution": "A compositional phrase; \"better\" in the sense \"recovered from illness\" dates from the 1500s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ hoʊp ju fil ˈbɛtɚ/",
-          "fastIpa": "/aɪ hoʊp ju fil ˈbɛtɚ/",
-          "carefulSpeakerGuide": "I HOPE / you feel BET-ter",
+          "slowIpa": "/aɪ ˈhoʊp ju ˈfil ˈbɛtɚ/",
+          "fastIpa": "/aɪ ˈhoʊp jə ˈfil ˈbɛɾɚ/",
+          "carefulSpeakerGuide": "i HOPE you FEEL BET-ter.",
           "fastSpeechFeatures": [
-            "'You' stays unreduced /ju/ in this warm, clear wish.",
-            "The r-colored ending of 'better' /ɚ/ is the General American signature."
+            "\"better\": the /t/ between vowels becomes a flap, [ˈbɛɾɚ].",
+            "\"hope you\": the /p/ is unreleased and \"you\" weakens to [jə].",
+            "\"feel\": the final /l/ is a dark l, [ˈfiɫ]."
           ],
-          "intonationAndChunking": "I HOPE you feel BET-ter ↘ — a gentle fall; the focus is the wished-for improvement.",
-          "keyDifference": "Careful delivery separates 'hope‿you'; fluent delivery links them lightly while keeping the wish's warmth in the stress on 'better'."
+          "intonationAndChunking": "I hope you feel BETter. ↘ — one thought group with a warm fall on BETter.",
+          "keyDifference": "Careful speech says \"bet-ter\" with a t; American fluent speech flaps it, so \"better\" sounds like \"bedder\"."
         },
-        "naturalSpeechIpa": "/aɪ hoʊp ju fil ˈbɛtɚ/",
         "grammar": {
-          "structure": "Declarative clause: subject 'I' + verb 'hope' + complement clause 'you feel better' with 'that' omitted.",
+          "structure": "Main clause \"I hope\" + content clause (that omitted) \"you feel better\".",
           "points": [
             {
-              "label": "'Hope' + clause",
+              "label": "Hope + present tense for the future",
               "excerpt": "I hope you feel better",
-              "explanation": "'Hope' takes a full clause as its content, again with 'that' dropped. The wish is about her future state, and the present form 'feel' inside the clause is normal after 'hope' — English does not need 'will' here because the hoping already points forward."
+              "explanation": "After \"hope\", the present tense \"feel\" refers to the future; \"I hope you will feel better\" is also correct but less natural. \"That\" is omitted, as is usual in speech."
+            },
+            {
+              "label": "Linking verb + comparative adjective",
+              "excerpt": "feel better",
+              "explanation": "\"Feel\" links the subject to an adjective (not an adverb), so it is \"feel better\", never \"feel more well\"."
             }
           ]
         },
-        "imagePrompt": "A blonde woman in a white tank top in a festival queue smiling kindly at another woman, medium close shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a woman in a festival portable-toilet line giving a kind, sympathetic smile and a small wave to a grateful young woman in a green top hurrying past toward an open toilet door; warm natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈhoʊp jə ˈfil ˈbɛɾɚ/"
       }
     },
     {
       "id": "19",
       "text": "And I'm sorry I didn't ask first.",
       "speaker": "绿衣女",
-      "ipa": "/ən aɪm ˈsɑri aɪ ˈdɪdənt æsk fɝst/",
+      "ipa": "/ən aɪm ˈsɑri aɪ ˈdɪdn̩ ˈæsk ˈfɝst/",
       "image": "rednote/live-lep025/19.webp",
       "sourcePanels": [
         21
       ],
       "focus": "didn't ask first",
       "analysis": {
-        "translation": "还有，刚才没先问你们就往前走，真的很抱歉。",
+        "translation": "还有，对不起，我刚才没先问一声。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a natural closing apology. 'And' adds it as the final item of her thanks, and 'didn't ask first' names the exact fault the woman at the front identified — the apology answers the charge precisely rather than offering a vague 'sorry'.",
+          "status": "shared",
+          "explanation": "Yes — natural and sincere; \"I'm sorry I didn't…\" is the normal way to apologize for an omission.",
           "evidence": [
-            "Naming the specific fault ('didn't ask first') is the mark of a complete American apology.",
-            "'First' after the verb means 'before acting', a standard adverbial use."
+            "\"I'm sorry + clause\" names exactly what the speaker regrets.",
+            "\"Ask first\" is idiomatic for asking permission before acting.",
+            "Starting with \"And\" adds the apology as an afterthought, which is common in speech."
           ]
         },
         "terms": [
           {
             "term": "ask first",
-            "chinese": "先问一声；事先征求同意",
-            "ipa": "/æsk fɝst/",
-            "originalMeaning": "To request permission before doing something that affects others; the missing step in this whole scene.",
+            "chinese": "先问一声；先征得同意",
+            "ipa": "/ˈæsk ˈfɝst/",
+            "originalMeaning": "To ask permission before doing something rather than afterward; here she admits she should have asked the line before pushing ahead.",
             "synonyms": [
-              "check first",
-              "ask before doing something"
+              "ask permission",
+              "check first"
             ],
             "antonyms": [
-              "just do it",
-              "act without asking"
+              "ask forgiveness later"
             ],
             "examples": [
-              "Next time, ask first before you borrow the car.",
-              "He took the last slice without asking first."
+              "You can borrow my car, but ask first next time.",
+              "Always ask first before you pet someone's dog."
             ],
-            "historicalEvolution": "'First' (Old English fyrst, 'foremost') extends from order in space to order in procedure: permission first, action second."
+            "historicalEvolution": "A compositional phrase of \"ask\" plus the adverb \"first\"; it has no special history as a set phrase."
           },
           {
-            "term": "I'm sorry I...",
-            "chinese": "我很抱歉我……（为具体行为道歉）",
+            "term": "I'm sorry I",
+            "chinese": "对不起，我……",
             "ipa": "/aɪm ˈsɑri aɪ/",
-            "originalMeaning": "An apology frame that attaches the specific act being apologized for, stronger than a bare 'sorry'.",
+            "originalMeaning": "A frame for apologizing for a specific action or failure, followed by a clause; here it apologizes for not asking.",
             "synonyms": [
-              "I apologize for...",
-              "sorry about..."
+              "I apologize for",
+              "my apologies for"
             ],
-            "antonyms": [
-              "no apology",
-              "whatever"
-            ],
+            "antonyms": [],
             "examples": [
-              "I'm sorry I raised my voice.",
-              "I'm sorry I didn't call you back."
+              "I'm sorry I missed your call — I was in the shower.",
+              "I'm sorry I snapped at you earlier."
             ],
-            "historicalEvolution": "'Sorry' is from Old English sārig, 'sore, pained'; the frame 'I'm sorry + clause' lets the pain attach to a named deed."
+            "historicalEvolution": "\"Sorry\" comes from Old English sārig \"distressed, grieved\", related to \"sore\", not to \"sorrow\"; the apology frame is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ænd aɪm ˈsɑri aɪ ˈdɪdənt æsk fɝst/",
-          "fastIpa": "/ən aɪm ˈsɑri aɪ ˈdɪdənt æsk fɝst/",
-          "carefulSpeakerGuide": "and I'm SOR-ry / I DID-n't ask FIRST",
+          "slowIpa": "/ænd aɪm ˈsɑri aɪ ˈdɪdənt ˈæsk ˈfɝst/",
+          "fastIpa": "/ən aɪm ˈsɑri aɪ ˈdɪdn̩ ˈæsk ˈfɝst/",
+          "carefulSpeakerGuide": "and i'm SOR-ry / i DID-n't ASK FIRST.",
           "fastSpeechFeatures": [
-            "Initial 'and' reduces to /ən/ in fluent speech.",
-            "'Didn't' is /ˈdɪdənt/ with a syllabic nasal feel; the /t/ is not released separately."
+            "\"And\": weakens to [ən] at the start of the sentence.",
+            "\"didn't ask\": the /t/ of \"didn't\" is dropped or glottalized before the vowel, [ˈdɪdn̩ ˈæsk].",
+            "\"ask first\": the /k/ is unreleased before /f/."
           ],
-          "intonationAndChunking": "and I'm SOR-ry / I didn't ask FIRST ↘ — focus on 'first', the step she skipped.",
-          "keyDifference": "Careful delivery pronounces 'and' fully; fluent delivery reduces it to a link, and the apology runs as one breath group."
+          "intonationAndChunking": "And I'm SORry / I didn't ask FIRST. ↘ — two thought groups; focus on SORry and FIRST.",
+          "keyDifference": "Careful speech keeps a full \"and\" and \"did-ent\"; fluent speech reduces them to \"n\" and \"DID-n\", leaving the stress on SORry and FIRST."
         },
-        "naturalSpeechIpa": "/ən aɪm ˈsɑri aɪ ˈdɪdənt æsk fɝst/",
         "grammar": {
-          "structure": "Coordinated declarative clause: 'and' + subject 'I' + 'am sorry' + complement clause 'I didn't ask first' with 'that' omitted.",
+          "structure": "Conjunction \"And\" + main clause \"I'm sorry\" + content clause (that omitted) \"I didn't ask first\".",
           "points": [
             {
-              "label": "Apology with a named fault",
+              "label": "Adjective + that-clause (that omitted)",
               "excerpt": "sorry I didn't ask first",
-              "explanation": "The complement clause states the offense in the negative past: the asking that should have happened did not. Apologies that name the fault ('didn't ask first') close a dispute; vague ones ('sorry about that') often do not."
+              "explanation": "\"Sorry\" takes a clause stating what is regretted; \"that\" is dropped in speech. \"Sorry for not asking first\" is an equivalent gerund version."
             },
             {
-              "label": "Sentence-initial 'And'",
-              "excerpt": "And I'm sorry",
-              "explanation": "Spoken English freely starts a sentence with 'And' to add one more item to what came before — here, one more thing she owes the line after their kindness. In conversation this is standard, not a school-grammar error."
+              "label": "Simple past (negative)",
+              "excerpt": "didn't ask",
+              "explanation": "The simple past points to the specific moment she pushed ahead. The present perfect (\"haven't asked\") would wrongly suggest she still hasn't asked."
             }
           ]
         },
-        "imagePrompt": "A young woman in a green tank top thanking a line of festival-goers with a relieved, grateful expression, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman in a green top pausing at the open door of a festival portable toilet to look back apologetically at the waiting line, hand raised in thanks; the people in line smile back; bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ən aɪm ˈsɑri aɪ ˈdɪdn̩ ˈæsk ˈfɝst/"
       }
     }
   ]

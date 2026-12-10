@@ -17,6 +17,7 @@
 // fails, and so does a line or a manifest entry either side doesn't know. Any mismatch stops the merge.
 //
 // Usage: node scripts/build-rednote-catalog.mjs
+import { createHash } from 'node:crypto';
 import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -163,8 +164,13 @@ for (const file of files) {
 
   collections.push({
     ...collection,
-    sentences: collection.sentences.map(sentence =>
-      audioBySentence.has(sentence.id) ? { ...sentence, audio: audioBySentence.get(sentence.id) } : sentence),
+    // analysisRev: a short hash of the line's analysis, which the app stamps on the copies the learner's progress
+    // records and favorites carry, so a changed analysis replaces those copies (views/RedNoteView refreshes them).
+    sentences: collection.sentences.map(sentence => ({
+      ...sentence,
+      ...(audioBySentence.has(sentence.id) ? { audio: audioBySentence.get(sentence.id) } : {}),
+      analysisRev: createHash('sha256').update(JSON.stringify(sentence.analysis)).digest('hex').slice(0, 12),
+    })),
   });
 }
 

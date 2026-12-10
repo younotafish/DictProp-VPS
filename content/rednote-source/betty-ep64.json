@@ -13,72 +13,73 @@
       "id": "01",
       "text": "For crying out loud!",
       "speaker": "Betty",
-      "ipa": "/fər ˈkraɪɪŋ aʊt laʊd/",
+      "ipa": "/fɚ ˈkraɪɪn aʊt ˈlaʊd/",
       "image": "rednote/betty-ep64/01.webp",
       "sourcePanels": [
         4
       ],
       "focus": "For crying out loud",
       "analysis": {
-        "translation": "真是的，老天爷啊！",
+        "translation": "我的老天爷啊！",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — “For crying out loud!” is a classic American exclamation of annoyance and disbelief, a softened oath (a minced substitute for a stronger religious exclamation). The video’s Chinese gloss 大声哭泣 is a mistranslation: the phrase has nothing to do with crying loudly — nobody is crying; it means “for heaven’s sake!”",
+          "explanation": "Yes — a natural exclamation of exasperation, of American origin and still very much in American use; it is a mild, family-friendly substitute for stronger swearing.",
           "evidence": [
-            "The phrase is a fixed exclamation in American English, listed in dictionaries as an expression of exasperation.",
-            "The burned-in Chinese gloss translates the words literally and gets the meaning wrong — the English itself is correct and idiomatic."
+            "\"For crying out loud\" is a minced oath first recorded in American English in the early 20th century.",
+            "It expresses frustration, not sadness: nobody is crying.",
+            "It sounds slightly old-fashioned or parental to some Americans, which suits a self-scolding moment."
           ]
         },
         "terms": [
           {
             "term": "for crying out loud",
-            "chinese": "真是的；老天爷啊（懊恼的感叹）",
-            "ipa": "/fər ˈkraɪɪŋ aʊt laʊd/",
-            "originalMeaning": "An exclamation of frustration, impatience, or disbelief — roughly “for heaven’s sake!” Despite its parts, it does not describe crying: it is a minced oath, a socially safer stand-in for a religious exclamation, and it is said, not cried.",
+            "chinese": "我的天哪；真是够了",
+            "ipa": "/fɚ ˈkraɪɪŋ aʊt ˈlaʊd/",
+            "originalMeaning": "An exclamation of exasperation or annoyance; here she reacts to the chip bag exploding. Literally \"for (the sake of) shouting loudly,\" it replaces the stronger \"for Christ's sake.\"",
             "synonyms": [
-              "for heaven’s sake",
-              "for Pete’s sake",
-              "give me a break"
+              "for Pete's sake",
+              "for heaven's sake",
+              "oh, come on"
             ],
-            "antonyms": [
-              "thank goodness (the relieved opposite)"
-            ],
+            "antonyms": [],
             "examples": [
-              "For crying out loud, the bag exploded everywhere.",
-              "For crying out loud, just use the scissors next time."
+              "For crying out loud, can you turn the music down?",
+              "It's just a parking ticket, for crying out loud."
             ],
-            "historicalEvolution": "An Americanism from the early 20th century: “crying out loud” replaced the profane part of “for Christ’s sake,” keeping the rhythm and dropping the blasphemy."
+            "historicalEvolution": "A euphemism for \"for Christ's sake,\" first recorded in American English around the 1920s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/fər ˈkraɪɪŋ aʊt laʊd/",
-          "fastIpa": "/fər ˈkraɪɪŋ aʊt laʊd/",
-          "carefulSpeakerGuide": "for CRY-ing OUT LOUD",
+          "slowIpa": "/fɔr ˈkraɪɪŋ ˈaʊt ˈlaʊd/",
+          "fastIpa": "/fɚ ˈkraɪɪn aʊt ˈlaʊd/",
+          "carefulSpeakerGuide": "for CRY-ing out LOUD!",
           "fastSpeechFeatures": [
-            "Delivered as one explosive burst; the exclamation resists reduction — every syllable is vented."
+            "\"For\": weak form /fɚ/.",
+            "\"crying out\": -ing reduces to [ɪn] and links to \"out,\" \"cryin-nout.\"",
+            "\"out loud\": the /t/ of \"out\" is unreleased before /l/."
           ],
-          "intonationAndChunking": "for CRY-ing OUT LOUD ↗↘ — a sharp rise into the phrase and a hard fall: pure exasperation.",
-          "keyDifference": "Careful and fluent delivery coincide; exclamations are performed, not reduced."
+          "intonationAndChunking": "For CRYing out LOUD! ↘ — one group; stress on \"crying\" and a strong exasperated fall on \"loud.\"",
+          "keyDifference": "Careful speech gives \"for\" and \"crying\" full forms; fluent speech says \"fer cryin' ou' LOUD,\" a quick run-up to the stressed last word."
         },
-        "naturalSpeechIpa": "/fər ˈkraɪɪŋ aʊt laʊd/",
         "grammar": {
-          "structure": "A verbless exclamation built on the “For + noun phrase” oath frame (compare “For heaven’s sake!”), with the gerund phrase “crying out loud” as its core.",
+          "structure": "Fixed exclamatory prepositional phrase: preposition (For) + gerund phrase (crying out loud).",
           "points": [
             {
-              "label": "Minced oath frame",
-              "excerpt": "For crying out loud",
-              "explanation": "The frame “For X’s sake / For X” carries exclamations in English. “Crying out loud” fills the slot with a harmless phrase that sounds close enough to the stronger original to vent the same feeling."
+              "label": "Fixed expression (minced oath)",
+              "excerpt": "For crying out loud!",
+              "explanation": "The phrase works as a whole like an interjection; it is not parsed literally and cannot be changed (\"for shouting out loud\" doesn't work)."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright indoor daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman freezes with potato chips stuck to both cheeks, an exploded chip bag in her hands, exasperated at the ceiling."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman on a living room couch, a torn-open potato chip bag in her hands and chips exploding into the air and onto her lap and the floor, her face caught mid-exclamation, natural afternoon window light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/fɚ ˈkraɪɪn aʊt ˈlaʊd/"
       }
     },
     {
       "id": "02",
       "text": "That was a rookie mistake.",
       "speaker": "Betty",
-      "ipa": "/ðæt wəz ə ˈrʊki mɪˈsteɪk/",
+      "ipa": "/ˈðæt̚ wəzə ˈrʊki məˈsteɪk/",
       "image": "rednote/betty-ep64/02.webp",
       "sourcePanels": [
         5,
@@ -86,132 +87,136 @@
       ],
       "focus": "rookie mistake",
       "analysis": {
-        "translation": "那是新手才会犯的错。",
+        "translation": "这是新手才会犯的错。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — “rookie mistake” is a well-established American expression for a blunder only a beginner would make (here: opening a chip bag with her teeth instead of the scissors beside her). Commenters once questioned whether the phrase is real; it is — sports and workplace American English use it constantly. The caption state spans a cut from close-up to wide shot and is carded once.",
+          "explanation": "Yes — natural, and \"rookie\" comes from American usage, especially sports; \"rookie mistake\" is a very common self-critical phrase in American speech.",
           "evidence": [
-            "“Rookie mistake” is the standard collocation — dictionaries and sports media use it for a beginner’s error.",
-            "The self-directed past tense (“That was…”) is the classic post-mortem framing."
+            "\"rookie\" for a first-year player or beginner is strongly associated with American sports and police slang.",
+            "\"a rookie mistake\" is a fixed collocation for an error only a beginner should make.",
+            "The past tense \"That was\" comments on what just happened."
           ]
         },
         "terms": [
           {
             "term": "rookie mistake",
-            "chinese": "新手才会犯的低级错误",
+            "chinese": "新手才会犯的错",
             "ipa": "/ˈrʊki mɪˈsteɪk/",
-            "originalMeaning": "An error that reveals inexperience — the kind of thing anyone who had done the task twice would never do. Calling your own blunder a rookie mistake is self-deprecating; calling someone else’s is a taunt. “Rookie” comes from sports: a first-year player.",
+            "originalMeaning": "A basic error typical of a beginner, usually said of someone who should know better; here she scolds herself for tearing the bag with her teeth.",
             "synonyms": [
-              "beginner’s error",
-              "amateur mistake",
-              "newbie move"
+              "beginner's mistake",
+              "amateur move",
+              "newbie mistake"
             ],
             "antonyms": [
-              "veteran move",
-              "pro move"
+              "pro move",
+              "smart move"
             ],
             "examples": [
-              "Opening the bag with your teeth? Rookie mistake.",
-              "Forgetting to save the file was a rookie mistake."
+              "Not checking the weather before a hike is a rookie mistake.",
+              "I forgot to save my file — total rookie mistake."
             ],
-            "historicalEvolution": "“Rookie” is 19th-century American, probably from “recruit” reshaped in army and baseball slang; “rookie mistake” fixed itself as the standard phrase in 20th-century sports talk."
+            "historicalEvolution": "\"Rookie\" (late 19th century) is probably an alteration of \"recruit\"; it became standard in American baseball for a first-year player, then spread to any beginner."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðæt wʌz ə ˈrʊki mɪˈsteɪk/",
-          "fastIpa": "/ðæt wəz ə ˈrʊki mɪˈsteɪk/",
-          "carefulSpeakerGuide": "THAT was / a ROOK-ie mis-TAKE",
+          "slowIpa": "/ˈðæt wʌz ə ˈrʊki mɪˈsteɪk/",
+          "fastIpa": "/ˈðæt̚ wəzə ˈrʊki məˈsteɪk/",
+          "carefulSpeakerGuide": "THAT was a ROOK-ie mis-TAKE",
           "fastSpeechFeatures": [
-            "“Was” reduces to /wəz/; the verdict words “rookie mistake” stay fully stressed."
+            "\"That was\": /t/ unreleased before /w/.",
+            "\"was a\": weak \"was\" links into the article, \"wuz-uh.\"",
+            "\"mistake\": first syllable reduced to /mə/.",
+            "\"rookie\": /ʊ/ as in \"book,\" not /u/."
           ],
-          "intonationAndChunking": "THAT was a ROOK-ie mis-TAKE ↘ — a dry post-mortem fall; the focus is the label “rookie mistake.”",
-          "keyDifference": "Careful delivery enunciates “that was a” evenly; fluent delivery shrinks them and lets the label carry the sentence."
+          "intonationAndChunking": "That was a ROOKie misTAKE ↘ — one group; focus on \"rookie,\" falling through \"mistake.\"",
+          "keyDifference": "Careful speech says \"was a\" separately; fluently it links into \"wuzuh,\" and the self-scolding stress lands on \"ROOKie.\""
         },
-        "naturalSpeechIpa": "/ðæt wəz ə ˈrʊki mɪˈsteɪk/",
         "grammar": {
-          "structure": "A declarative clause in the simple past: subject (That) + was + noun-phrase complement (a rookie mistake) — an equating structure that classifies the event.",
+          "structure": "Main clause: demonstrative subject (That) + simple-past copula (was) + noun phrase complement (a rookie mistake).",
           "points": [
             {
-              "label": "That was + classification",
-              "excerpt": "That was a rookie mistake",
-              "explanation": "The pattern “That was a(n) X” files a just-finished event under a category. The past tense closes the case: the mistake is over, only the label remains."
+              "label": "Noun used as modifier",
+              "excerpt": "rookie mistake",
+              "explanation": "The noun \"rookie\" modifies \"mistake\" like an adjective (noun + noun compound): a mistake typical of a rookie."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright indoor daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman with chips on her cheeks shakes her head at herself in a home office, an exploded chip bag in her lap."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a young woman holding a ripped chip bag up to her face with an embarrassed grimace, a few chips stuck in her hair and on her shirt, scissors visible on a coffee table behind her, soft natural daylight; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈðæt̚ wəzə ˈrʊki məˈsteɪk/"
       }
     },
     {
       "id": "03",
       "text": "Are you kidding me?",
       "speaker": "Betty",
-      "ipa": "/ɑr jə ˈkɪdɪŋ mi/",
+      "ipa": "/ɚjə ˈkɪɾɪn mi/",
       "image": "rednote/betty-ep64/03.webp",
       "sourcePanels": [
         8
       ],
       "focus": "Are you kidding me",
       "analysis": {
-        "translation": "你在跟我开玩笑吗？",
+        "translation": "你在逗我吧？",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — one of the most common American incredulity questions. It almost never asks whether a joke is being told: it means “this can’t be real” — said here to the universe, on her knees, facing a floor full of chips. The caption’s lowercase start is the creator’s style.",
+          "explanation": "Yes — a very common American exclamation of disbelief or annoyance; \"kidding\" for joking is especially frequent in American speech.",
           "evidence": [
-            "“Are you kidding me?” is the default American disbelief question, alongside “You’ve got to be kidding me.”",
-            "“Kid” as a verb (to joke, to tease) is informal American English."
+            "\"Are you kidding me?\" is a set expression of frustrated disbelief, not a real question.",
+            "It is often said to no one in particular, as here, reacting to bad luck.",
+            "British speakers are more likely to say \"You're joking!\" in the same moment."
           ]
         },
         "terms": [
           {
-            "term": "kid",
-            "chinese": "开玩笑；耍弄（动词）",
-            "ipa": "/kɪd/",
-            "originalMeaning": "As a verb, to joke or tease — not the noun meaning a child or a young goat. “You’re kidding me” claims the other side cannot be serious; as a question it demands they admit it.",
+            "term": "Are you kidding me?",
+            "chinese": "你在逗我吧？开什么玩笑？",
+            "ipa": "/ɑr ju ˈkɪdɪŋ mi/",
+            "originalMeaning": "An exclamation of disbelief or annoyance at something unwelcome; here she reacts to chips scattered everywhere. Literally it asks if someone is joking.",
             "synonyms": [
-              "joke",
-              "tease",
-              "pull my leg"
+              "You've got to be kidding",
+              "Seriously?",
+              "No way"
             ],
-            "antonyms": [
-              "mean it",
-              "be serious"
-            ],
+            "antonyms": [],
             "examples": [
-              "You won the raffle? Are you kidding me?",
-              "Relax, I’m just kidding."
+              "Are you kidding me? The store closed five minutes ago?",
+              "My flight's delayed again — are you kidding me?"
             ],
-            "historicalEvolution": "The verb “kid” (to deceive playfully) is 19th-century American slang, possibly from the noun’s sense of a young goat — “goating” someone around — though the exact path is uncertain."
+            "historicalEvolution": "\"Kid\" meaning \"to tease, fool\" is recorded from the early 19th century, possibly from treating someone like a child; \"Are you kidding (me)?\" became a common American exclamation in the 20th century."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ɑr ju ˈkɪdɪŋ mi/",
-          "fastIpa": "/ɑr jə ˈkɪdɪŋ mi/",
-          "carefulSpeakerGuide": "are you KID-ding me",
+          "fastIpa": "/ɚjə ˈkɪɾɪn mi/",
+          "carefulSpeakerGuide": "are you KID-ding me?",
           "fastSpeechFeatures": [
-            "“You” reduces to /jə/; the stress and pitch pile onto “kidding.”"
+            "\"Are you\": reduces to \"er-ya\" /ɚjə/.",
+            "\"kidding\": the /d/ flaps between vowels [ɾ], and -ing becomes [ɪn].",
+            "\"me\": unstressed and low."
           ],
-          "intonationAndChunking": "are you KID-ding ME ↗ — a rising incredulity contour; despite the question form, it is an exclamation.",
-          "keyDifference": "Careful delivery keeps “are you” full; fluent delivery clips them and rides the rise into “kidding me.”"
+          "intonationAndChunking": "Are you KIDding me? ↘ — one group; heavy stress and a high-to-low fall on \"kidding.\"",
+          "keyDifference": "Carefully each word is clear; fluently it compresses to \"er-ya KIDDin' me,\" with nearly all the energy on \"KID.\""
         },
-        "naturalSpeechIpa": "/ɑr jə ˈkɪdɪŋ mi/",
         "grammar": {
-          "structure": "A yes/no question in the present progressive: Are + you + kidding + me (object). The progressive presents the “joking” as an act in progress.",
+          "structure": "Main clause: present-progressive yes/no question: auxiliary (Are) + subject (you) + present participle (kidding) + object (me).",
           "points": [
             {
-              "label": "Progressive in the question",
-              "excerpt": "Are you kidding",
-              "explanation": "English asks about an ongoing act with be + -ing: “Are you kidding me?” treats the supposed joke as happening now. The simple form (“Do you kid me?”) is not idiomatic."
+              "label": "Rhetorical question",
+              "excerpt": "Are you kidding me?",
+              "explanation": "The form is a yes/no question, but it expresses disbelief and expects no answer; the progressive frames the \"joke\" as happening right now."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright indoor daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman kneels on an office floor covered in spilled potato chips, looking up in disbelief with both hands raised."
+        "imagePrompt": "Photorealistic 16:9 photo, wide shot of a living room floor covered in scattered potato chips, a young woman standing over them with arms thrown up in disbelief, an empty torn bag in one hand, natural window light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɚjə ˈkɪɾɪn mi/"
       }
     },
     {
       "id": "04",
       "text": "It's scattered everywhere.",
       "speaker": "Betty",
-      "ipa": "/ɪts ˈskæɾərd ˈɛvriˌwɛr/",
+      "ipa": "/ɪts ˈskæɾɚd ˈɛvriˌwɛr/",
       "image": "rednote/betty-ep64/04.webp",
       "sourcePanels": [
         9
@@ -220,82 +225,85 @@
       "analysis": {
         "translation": "撒得到处都是。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — “scattered everywhere” is the natural American description of a spill that spread in all directions. “Scattered” is the right verb for dry, light pieces (chips, papers, toys) distributed by a fall or a burst — not “spilled,” which belongs to liquids and pourable things.",
+          "status": "shared",
+          "explanation": "Yes, mostly — understandable and acceptable, but \"scattered\" is a bit bookish for an outburst and \"it\" for many chips is loose; an American would more likely say \"They're everywhere\" or \"It's all over the floor.\"",
           "evidence": [
-            "“Scatter” is the standard verb for solid pieces spread across a surface.",
-            "“Everywhere” as the hyperbolic extent word is ordinary spoken American English."
+            "\"scattered everywhere\" is correct but more descriptive than conversational; casual speech prefers \"everywhere\" or \"all over the place.\"",
+            "\"It's\" works only if it means the bag's contents; with chips in mind, \"They're\" is more natural.",
+            "Natural American alternatives: \"Chips everywhere!\" / \"They went all over the place.\""
           ]
         },
         "terms": [
           {
-            "term": "scattered",
-            "chinese": "散落的；撒得到处都是的",
-            "ipa": "/ˈskætərd/",
-            "originalMeaning": "Spread out in many directions over an area, with no pattern. It is the past participle of “scatter” used as an adjective: the chips did not land in a pile; they distributed themselves across the whole floor.",
-            "synonyms": [
-              "spread out",
-              "strewn everywhere"
-            ],
-            "antonyms": [
-              "in one pile",
-              "neatly gathered"
-            ],
-            "examples": [
-              "Her papers were scattered everywhere after the fan blew them off the desk.",
-              "Toys scattered everywhere are a tripping hazard."
-            ],
-            "historicalEvolution": "From Old English scaterian, “to squander, disperse” — the word has always been about things flying apart from a center."
-          },
-          {
-            "term": "everywhere",
-            "chinese": "到处； everywhere",
-            "ipa": "/ˈɛvriˌwɛr/",
-            "originalMeaning": "In every place — here a deliberate exaggeration: the chips are on the floor, in the desk’s cable slot, on her clothes. Hyperbolic “everywhere” is the normal spoken way to report a mess that feels total.",
+            "term": "scattered everywhere",
+            "chinese": "撒得到处都是",
+            "ipa": "/ˈskæɾɚd ˈɛvriˌwɛr/",
+            "originalMeaning": "Spread out in many places in an untidy way; here, chips all over the floor.",
             "synonyms": [
               "all over the place",
-              "in every corner"
+              "strewn everywhere",
+              "everywhere"
             ],
             "antonyms": [
-              "in one spot",
-              "nowhere"
+              "in a neat pile",
+              "gathered together"
             ],
             "examples": [
-              "After the party there were cups everywhere.",
-              "I looked everywhere for the receipt."
+              "The kids left their toys scattered everywhere.",
+              "After the wind, leaves were scattered everywhere on the porch."
             ],
-            "historicalEvolution": "A compound of “every” + “where,” fixed in Middle English; the hyperbolic mess-reporting use is a spoken staple."
+            "historicalEvolution": "\"Scatter\" is Middle English, probably a variant of \"shatter\"; it has meant \"throw in various directions\" since the 12th–13th centuries."
+          },
+          {
+            "term": "all over the place",
+            "chinese": "到处都是",
+            "ipa": "/ˈɔl ˈoʊvɚ ðə ˈpleɪs/",
+            "originalMeaning": "Everywhere, in a messy way; the more conversational alternative to \"scattered everywhere\" for this scene.",
+            "synonyms": [
+              "everywhere",
+              "all over"
+            ],
+            "antonyms": [
+              "in one spot"
+            ],
+            "examples": [
+              "There was glitter all over the place after the party.",
+              "My notes are all over the place — I can't find anything."
+            ],
+            "historicalEvolution": "An ordinary phrase recorded since at least the 19th century; it also has a figurative sense \"disorganized.\""
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪts ˈskætərd ˈɛvriˌwɛr/",
-          "fastIpa": "/ɪts ˈskæɾərd ˈɛvriˌwɛr/",
-          "carefulSpeakerGuide": "IT'S SCAT-tered / EV-ery-where",
+          "slowIpa": "/ɪts ˈskætɚd ˈɛvriˌwɛr/",
+          "fastIpa": "/ɪts ˈskæɾɚd ˈɛvriˌwɛr/",
+          "carefulSpeakerGuide": "it's SCAT-tered EV-ry-where",
           "fastSpeechFeatures": [
-            "“Scattered” flaps its middle /t/ in fluent American speech: /ˈskæɾərd/."
+            "\"scattered\": /t/ flaps between vowels, \"SCADDered.\"",
+            "\"everywhere\": three syllables, /ˈɛvriˌwɛr/, the middle \"e\" not pronounced.",
+            "\"scattered everywhere\": the /d/ links into the vowel of \"everywhere.\""
           ],
-          "intonationAndChunking": "IT'S SCAT-tered EV-ery-where ↘ — the fall sweeps outward with “everywhere,” matching the spread it describes.",
-          "keyDifference": "Careful delivery keeps a crisp /t/ in “scattered”; fluent delivery flaps it, and the sentence comes out as one sweeping gesture."
+          "intonationAndChunking": "It's SCATtered EVerywhere ↘ — one group; focus on \"everywhere,\" falling.",
+          "keyDifference": "Carefully \"scattered\" has a clear /t/; American fluent speech flaps it and links \"-ed\" into \"everywhere.\""
         },
-        "naturalSpeechIpa": "/ɪts ˈskæɾərd ˈɛvriˌwɛr/",
         "grammar": {
-          "structure": "A declarative clause: subject (It) + contracted copula (’s) + participial adjective complement (scattered) + place adverb (everywhere).",
+          "structure": "Main clause: subject + contracted copula (It's) + participial adjective (scattered) + adverb (everywhere).",
           "points": [
             {
-              "label": "Participle as adjective",
+              "label": "Stative passive / participial adjective",
               "excerpt": "It's scattered",
-              "explanation": "“Scattered” describes the resulting state, not an action happening now: the chips lie scattered. Compare the event form “The bag scattered chips everywhere,” where the verb is active."
+              "explanation": "\"Be + past participle\" here describes a resulting state, not an action; \"it\" refers loosely to the contents of the bag."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright indoor daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: potato chips strewn across an entire home-office floor around a desk, a woman kneeling in the middle of the mess."
+        "imagePrompt": "Photorealistic 16:9 photo, high-angle wide shot of potato chips scattered across a wooden living room floor, under the couch and across a rug, a woman kneeling at the edge of the frame looking overwhelmed, natural daylight; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪts ˈskæɾɚd ˈɛvriˌwɛr/"
       }
     },
     {
       "id": "05",
       "text": "Good luck picking this up.",
       "speaker": "Betty",
-      "ipa": "/ɡʊd lʌk ˈpɪkɪŋ ðɪs ʌp/",
+      "ipa": "/ɡʊd ˈlʌk ˈpɪkɪn ðɪˈsʌp/",
       "image": "rednote/betty-ep64/05.webp",
       "sourcePanels": [
         10,
@@ -303,145 +311,154 @@
       ],
       "focus": "picking this up",
       "analysis": {
-        "translation": "祝你好运，把这一地捡起来吧。",
+        "translation": "这下有得捡了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — “Good luck + -ing” is the standard American sarcastic send-off when a task is miserable: the speaker wishes herself luck on a cleanup nobody would volunteer for. Said to oneself, it is pure self-mockery. The caption state spans two shots (kneeling reach, then a chip wedged in the desk’s cable slot) and is carded once.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; sarcastic \"Good luck ...ing\" means the task will be hard or impossible, and here she says it to herself.",
           "evidence": [
-            "“Good luck with that / Good luck doing that” is a fixed sarcastic pattern in American English.",
-            "The gerund after “good luck” names the dreaded task directly."
+            "\"Good luck + -ing\" is a common sarcastic pattern meaning \"that will be hard.\"",
+            "\"picking this up\" uses the separable phrasal verb with the pronoun between verb and particle.",
+            "Talking to oneself in the second-person style of \"Good luck\" is normal ironic self-talk."
           ]
         },
         "terms": [
           {
-            "term": "good luck",
-            "chinese": "祝你好运（此处是自嘲）",
-            "ipa": "/ɡʊd lʌk/",
-            "originalMeaning": "A well-wish that turns ironic when the outcome is obviously grim. The phrase keeps its friendly shape, which is what makes the irony land: she is both the wisher and the victim.",
+            "term": "Good luck + -ing (sarcastic)",
+            "chinese": "这下有得……了；祝你好运（反讽）",
+            "ipa": "/ɡʊd ˈlʌk/",
+            "originalMeaning": "An ironic way of saying a task will be very difficult; here she predicts that cleaning up the chips will be a pain.",
             "synonyms": [
-              "best of luck",
-              "rather you than me (the honest version)"
+              "have fun with that",
+              "that's going to be fun"
             ],
-            "antonyms": [
-              "no luck needed"
-            ],
+            "antonyms": [],
             "examples": [
-              "Good luck cleaning glitter out of a carpet.",
-              "He has to present without slides — good luck to him."
+              "Good luck finding parking downtown on a Saturday.",
+              "You want a table at eight? Good luck getting one."
             ],
-            "historicalEvolution": "“Luck” is a late-medieval borrowing (Middle Dutch luc, a shortening of geluc, fortune); the ironic well-wish is a 20th-century conversational development."
+            "historicalEvolution": "\"Good luck\" as a sincere wish is old; the sarcastic \"Good luck with that / Good luck ...ing\" became especially common in late 20th-century speech."
           },
           {
             "term": "pick up",
-            "chinese": "捡起；拾起",
-            "ipa": "/pɪk ʌp/",
-            "originalMeaning": "To lift things off a surface one by one — the only way a chip spill gets cleaned. As a separable phrasal verb it splits around its object: “picking this up.”",
+            "chinese": "捡起来",
+            "ipa": "/ˈpɪk ˈʌp/",
+            "originalMeaning": "To lift things from a surface, often to tidy them away; here, gathering scattered chips from the floor.",
             "synonyms": [
-              "gather up",
-              "scoop up (for handfuls)"
+              "clean up",
+              "gather up"
             ],
             "antonyms": [
-              "leave lying",
-              "sweep aside"
+              "drop",
+              "scatter"
             ],
             "examples": [
-              "She spent ten minutes picking up the spilled rice.",
-              "Pick up the pieces and start over."
+              "Can you pick up the cushions off the floor?",
+              "He picked up all the trash after the picnic."
             ],
-            "historicalEvolution": "“Pick” (a Germanic pricking/pecking word) plus “up”; the lifting sense of the phrasal verb is recorded from the 14th century."
+            "historicalEvolution": "\"Pick\" + \"up\"; the sense \"lift from the ground\" is recorded since late Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɡʊd lʌk ˈpɪkɪŋ ðɪs ʌp/",
-          "fastIpa": "/ɡʊd lʌk ˈpɪkɪŋ ðɪs ʌp/",
-          "carefulSpeakerGuide": "GOOD LUCK / PICK-ing this UP",
+          "slowIpa": "/ɡʊd ˈlʌk ˈpɪkɪŋ ðɪs ˈʌp/",
+          "fastIpa": "/ɡʊd ˈlʌk ˈpɪkɪn ðɪˈsʌp/",
+          "carefulSpeakerGuide": "good LUCK / PICK-ing this UP",
           "fastSpeechFeatures": [
-            "The line is delivered with a sigh built in — a falling, resigned contour rather than any reduction."
+            "\"Good luck\": /d/ unreleased before /l/.",
+            "\"picking\": -ing reduced to [ɪn].",
+            "\"this up\": /s/ links into \"up,\" \"thi-sup.\""
           ],
-          "intonationAndChunking": "GOOD LUCK PICK-ing this UP ↘ — dry and flat; the wish is sarcastic, so the tone refuses to rise.",
-          "keyDifference": "Careful and fluent delivery are close; the sarcasm is carried by flatness in both, and “up” gets the final resigned stress."
+          "intonationAndChunking": "Good LUCK / picking this UP ↘ — two groups; a sarcastic stretched \"luck,\" then a fall on \"up.\"",
+          "keyDifference": "Carefully \"this up\" is separate; fluently it fuses to \"thisup,\" and the sarcasm comes from a long, flat \"Good LUUCK.\""
         },
-        "naturalSpeechIpa": "/ɡʊd lʌk ˈpɪkɪŋ ðɪs ʌp/",
         "grammar": {
-          "structure": "An elliptical exclamation: (I wish myself) good luck + gerund phrase (picking this up) naming the task. The full form would be “Good luck with picking this up.”",
+          "structure": "Verbless formula (Good luck) + gerund phrase (picking this up) with a separable phrasal verb.",
           "points": [
             {
-              "label": "Good luck + gerund",
-              "excerpt": "Good luck picking this up",
-              "explanation": "After “good luck,” English uses the -ing form for the task faced (“Good luck getting that stain out”). The preposition “with” is optional and usually dropped in speech."
+              "label": "Formula + gerund",
+              "excerpt": "Good luck picking",
+              "explanation": "\"Good luck\" is followed directly by an -ing form naming the task (also \"good luck with picking...\"); \"good luck to pick\" is wrong."
             },
             {
-              "label": "Split phrasal verb in the gerund",
+              "label": "Separable phrasal verb with pronoun",
               "excerpt": "picking this up",
-              "explanation": "Even inside a gerund, the separable verb keeps its object inside: “picking this up,” not “picking up this” when the object is a light demonstrative like “this.”"
+              "explanation": "With a pronoun object, it must sit between the verb and the particle; \"picking up this\" sounds wrong."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright indoor daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: close-up of fingers trying to pry a single potato chip out of the narrow cable slot on the edge of a desk, more chips scattered on the floor below."
+        "imagePrompt": "Photorealistic 16:9 photo, low-angle shot of a woman on her hands and knees reaching under a couch for scattered potato chips, more chips spread across the rug in the foreground, natural afternoon light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɡʊd ˈlʌk ˈpɪkɪn ðɪˈsʌp/"
       }
     },
     {
       "id": "06",
       "text": "Why do I do this to myself?",
       "speaker": "Betty",
-      "ipa": "/waɪ də aɪ du ðɪs tə maɪˈsɛlf/",
+      "ipa": "/ˈwaɪ dəˈwaɪ ˈdu ðɪs tə məˈsɛlf/",
       "image": "rednote/betty-ep64/06.webp",
       "sourcePanels": [
         12
       ],
       "focus": "do this to myself",
       "analysis": {
-        "translation": "我为什么要这么对自己？",
+        "translation": "我干嘛要这么折腾自己？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — “Why do I do this to myself?” is the standard American self-reproach question after a self-inflicted disaster. It is rhetorical: the answer (impatience, habit) is known, and the question is the punishment. The caption’s lowercase start is the creator’s style.",
+          "status": "shared",
+          "explanation": "Yes — a natural, common self-critical question in American and other English, said after you cause your own trouble.",
           "evidence": [
-            "“Do this to myself” is the fixed frame for self-inflicted trouble — the reflexive makes the speaker both agent and victim.",
-            "The rhetorical wh-question after a blunder is a spoken staple (“Why do I always do this?”)."
+            "\"Why do I do this to myself?\" is a set lament for self-inflicted problems.",
+            "\"do this to myself\" uses the reflexive because the doer and the victim are the same person.",
+            "The simple present \"do\" suggests a habit: she always does this."
           ]
         },
         "terms": [
           {
-            "term": "do this to myself",
-            "chinese": "这样对自己；自找麻烦",
-            "ipa": "/du ðɪs tu maɪˈsɛlf/",
-            "originalMeaning": "To inflict a bad outcome on yourself through your own choices. The construction needs the reflexive: the doer and the sufferer are the same person, which is the whole complaint.",
+            "term": "do this to yourself",
+            "chinese": "这样折腾自己",
+            "ipa": "/ˈdu ðɪs tə jɚˈsɛlf/",
+            "originalMeaning": "To keep causing your own problems; in \"Why do I do this to myself?\" it laments a self-inflicted mess, here tearing the bag with her teeth again.",
             "synonyms": [
-              "bring this on myself",
-              "shoot myself in the foot"
+              "bring it on yourself",
+              "shoot yourself in the foot"
             ],
             "antonyms": [
-              "have it done to me"
+              "go easy on yourself"
             ],
             "examples": [
               "I stayed up till 3 a.m. again — why do I do this to myself?",
-              "He does this to himself every tax season."
+              "Stop doing this to yourself and just ask for help."
             ],
-            "historicalEvolution": "The reflexive self-blame pattern is old, but the exact rhetorical question became a modern catchphrase through sitcoms and stand-up."
+            "historicalEvolution": "Built from ordinary words; the lament \"Why do I do this to myself?\" is a modern colloquial formula with no specific origin."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/waɪ du aɪ du ðɪs tu maɪˈsɛlf/",
-          "fastIpa": "/waɪ də aɪ du ðɪs tə maɪˈsɛlf/",
-          "carefulSpeakerGuide": "WHY do I / DO this to my-SELF",
+          "slowIpa": "/ˈwaɪ du aɪ ˈdu ðɪs tu maɪˈsɛlf/",
+          "fastIpa": "/ˈwaɪ dəˈwaɪ ˈdu ðɪs tə məˈsɛlf/",
+          "carefulSpeakerGuide": "WHY do i DO THIS to my-SELF?",
           "fastSpeechFeatures": [
-            "“Do I” compresses to /də aɪ/ and the second “to” to /tə/ in the fluent run — only the two “do” verbs and “myself” keep full weight."
+            "\"do I\": the first \"do\" weakens and glides into \"I,\" \"duh-wai.\"",
+            "\"to myself\": \"to\" becomes /tə/ and \"my\" often /mə/.",
+            "\"this to\": /s/ runs into /t/ without a pause."
           ],
-          "intonationAndChunking": "WHY do I DO this to my-SELF ↗↘ — the rise-fall of a question asked in self-disgust; the focus is “myself.”",
-          "keyDifference": "Careful delivery separates the two “do”s; fluent delivery shrinks the auxiliary and lets the main “do this to myself” land as one accusation."
+          "intonationAndChunking": "WHY do I DO this to mySELF? ↘ — one group; stress on \"why\" and \"do,\" ending with a weary fall on \"-self.\"",
+          "keyDifference": "Careful speech keeps both \"do\"s full; fluently the auxiliary \"do\" reduces to \"duh\" while the main verb \"DO\" stays strong, which is how listeners tell them apart."
         },
-        "naturalSpeechIpa": "/waɪ də aɪ du ðɪs tə maɪˈsɛlf/",
         "grammar": {
-          "structure": "A wh-question with do-support: Why + do (auxiliary) + I (subject) + do (main verb) + this (object) + to myself (reflexive phrase). Two different “do”s do two different jobs.",
+          "structure": "Main clause: wh-question with do-support: Why + auxiliary (do) + subject (I) + main verb (do) + object (this) + prepositional phrase (to myself).",
           "points": [
             {
-              "label": "Auxiliary do vs main-verb do",
-              "excerpt": "Why do I do this",
-              "explanation": "The first “do” is the question auxiliary carrying tense; the second is the real verb meaning “inflict.” English allows the collision, and speakers glide over it without noticing."
+              "label": "Auxiliary do + main verb do",
+              "excerpt": "do I do",
+              "explanation": "The first \"do\" is the question auxiliary, the second is the main verb meaning \"cause, inflict\"; both are needed in a present-simple question."
+            },
+            {
+              "label": "Reflexive pronoun",
+              "excerpt": "to myself",
+              "explanation": "The reflexive is required because the person doing it and the person affected are the same; \"to me\" would be ungrammatical here."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright indoor daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman sits back on her heels amid spilled chips, holding one dusty chip in her palm, asking herself why she does this."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman sitting on the floor amid scattered potato chips, her face buried in one hand in self-exasperation, a torn chip bag in the other, natural window light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwaɪ dəˈwaɪ ˈdu ðɪs tə məˈsɛlf/"
       }
     },
     {
@@ -449,268 +466,303 @@
       "text": "I had a perfectly good pair of scissors right there.",
       "sourceText": "I had a perfectly good pair of Scissors right there",
       "speaker": "Betty",
-      "ipa": "/aɪ hæd ə ˈpɜrfɪktli ɡʊd pɛr əv ˈsɪzərz raɪt ðɛr/",
+      "ipa": "/aɪ ˈhædə ˈpɝfɪkli ˈɡʊd ˈpɛrə ˈsɪzɚz ˈraɪt̚ ˈðɛr/",
       "image": "rednote/betty-ep64/07.webp",
       "sourcePanels": [
         13
       ],
       "focus": "a perfectly good pair of scissors",
       "analysis": {
-        "translation": "我明明就有一把好好的剪刀在那儿。",
+        "translation": "明明有把好好的剪刀就在那儿。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the regret construction in full: “a perfectly good X” insists the tool was completely serviceable, and “right there” adds that it was within reach the whole time. The caption capitalizes “Scissors” mid-sentence (it was the highlighted word on screen); standard capitalization is lower-case “scissors,” as in the text here.",
+          "status": "shared",
+          "explanation": "Yes — natural, idiomatic English; \"a perfectly good ...\" is the standard way to point out that a usable thing was ignored or wasted.",
           "evidence": [
-            "“Perfectly good” is the fixed American intensifier for “completely fine, no excuse not to use it.”",
-            "“A pair of scissors” is the obligatory counting phrase — scissors is a plural-only noun in English.",
-            "The caption’s capital S in “Scissors” is a highlight artifact, not standard capitalization."
+            "\"perfectly good\" is a fixed collocation meaning \"fully usable,\" often implying waste or regret.",
+            "\"a pair of scissors\" is the standard counting phrase for scissors.",
+            "\"right there\" stresses how close and easy the solution was."
           ]
         },
         "terms": [
           {
             "term": "perfectly good",
-            "chinese": "完好无损的；完全好用的",
-            "ipa": "/ˈpɜrfɪktli ɡʊd/",
-            "originalMeaning": "Completely serviceable — with an edge of reproach: the thing was fine and available, so the failure to use it is indefensible. “Perfectly” here means “entirely,” not “flawlessly beautiful.”",
+            "chinese": "好好的；完全能用的",
+            "ipa": "/ˈpɝfɪktli ˈɡʊd/",
+            "originalMeaning": "Completely fine and usable, typically said of something wasted or ignored; here the scissors she didn't use.",
             "synonyms": [
-              "perfectly fine",
-              "perfectly usable"
+              "completely fine",
+              "usable",
+              "working"
             ],
             "antonyms": [
               "broken",
               "useless"
             ],
             "examples": [
-              "You threw out a perfectly good umbrella.",
-              "There was a perfectly good parking spot behind you."
+              "Don't throw away that perfectly good bread.",
+              "He bought a new phone even though his old one was perfectly good."
             ],
-            "historicalEvolution": "“Perfectly” as a pure intensifier (“completely”) is attested from the 15th century; pairing it with “good” for reproachful regret is the modern conversational use."
+            "historicalEvolution": "\"Perfectly\" as an intensifier (\"completely\") dates from the 17th century; \"perfectly good\" with this regretful sense is common in modern English."
           },
           {
             "term": "a pair of scissors",
             "chinese": "一把剪刀",
-            "ipa": "/ə pɛr əv ˈsɪzərz/",
-            "originalMeaning": "Scissors has no singular form in English — one cutting tool is “a pair of scissors,” because the tool is two blades joined. The same pattern covers “a pair of pants,” “a pair of glasses,” and “a pair of pliers.”",
+            "ipa": "/ə ˈpɛr əv ˈsɪzɚz/",
+            "originalMeaning": "One pair of scissors; English counts two-part tools (scissors, pants, glasses) with \"a pair of.\"",
             "synonyms": [
-              "scissors (the tool, plural in form)"
+              "scissors",
+              "shears"
             ],
-            "antonyms": [
-              "a blade (just one half, not the tool)"
-            ],
+            "antonyms": [],
             "examples": [
-              "Hand me a pair of scissors, please.",
-              "This pair of scissors is too dull to cut fabric."
+              "Can I borrow a pair of scissors to open this box?",
+              "We need two pairs of scissors for the craft table."
             ],
-            "historicalEvolution": "“Scissors” comes from Old French cisoires, ultimately Latin cisorium, a cutting instrument; English kept the plural form for the two-bladed tool."
+            "historicalEvolution": "\"Scissors\" comes from Old French \"cisoires\" (shears), later re-spelled after Latin \"scissor\" (cutter); the plural-only form reflects the two blades."
           },
           {
             "term": "right there",
-            "chinese": "就在那儿（近在咫尺）",
-            "ipa": "/raɪt ðɛr/",
-            "originalMeaning": "At that exact spot — with the implication “within reach, the whole time.” The “right” is a precision intensifier, and in regret sentences it is the word that stings.",
+            "chinese": "就在那儿",
+            "ipa": "/ˈraɪt ˈðɛr/",
+            "originalMeaning": "Exactly in that nearby place; here it stresses how close and available the scissors were.",
             "synonyms": [
-              "right here (if near the speaker)",
+              "right in front of me",
               "within reach"
             ],
             "antonyms": [
-              "nowhere to be found"
+              "far away",
+              "out of reach"
             ],
             "examples": [
-              "The keys were right there on the counter.",
-              "You walked past it — it was right there."
+              "Your keys are right there on the counter.",
+              "The answer was right there in the first paragraph."
             ],
-            "historicalEvolution": "“Right” as an intensifier of place (“exactly”) is Old English rihte; “right there” as the regret formula is everyday modern speech."
+            "historicalEvolution": "\"Right\" meaning \"exactly\" before place words goes back to Old English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ hæd ə ˈpɜrfɪktli ɡʊd pɛr əv ˈsɪzərz raɪt ðɛr/",
-          "fastIpa": "/aɪ hæd ə ˈpɜrfɪktli ɡʊd pɛr əv ˈsɪzərz raɪt ðɛr/",
-          "carefulSpeakerGuide": "I HAD / a PER-fect-ly GOOD PAIR of SCIS-sors / RIGHT THERE",
+          "slowIpa": "/aɪ ˈhæd ə ˈpɝfɪktli ˈɡʊd ˈpɛr əv ˈsɪzɚz ˈraɪt ˈðɛr/",
+          "fastIpa": "/aɪ ˈhædə ˈpɝfɪkli ˈɡʊd ˈpɛrə ˈsɪzɚz ˈraɪt̚ ˈðɛr/",
+          "carefulSpeakerGuide": "i HAD a PER-fect-ly GOOD PAIR of SCIS-sors / RIGHT THERE",
           "fastSpeechFeatures": [
-            "The sentence is delivered as an indictment, evenly and slowly — the fluent version keeps “right there” fully stressed as the final blow."
+            "\"had a\": /d/ links into the article, \"ha-da.\"",
+            "\"perfectly\": the /t/ drops between consonants, \"PER-fec-ly.\"",
+            "\"pair of\": \"of\" reduces to /ə/, \"pair-uh.\"",
+            "\"right there\": /t/ unreleased before /ð/."
           ],
-          "intonationAndChunking": "I HAD a PER-fect-ly GOOD pair of SCIS-sors RIGHT THERE ↘ — the focus builds to “right there,” the unforgivable detail.",
-          "keyDifference": "Careful and fluent delivery barely differ: regret sentences are pronounced clearly, because every fact in them is an accusation."
+          "intonationAndChunking": "I had a PERfectly GOOD pair of SCISsors / RIGHT THERE ↘ — two groups; focus on \"perfectly good\" and a pointing fall on \"right there.\"",
+          "keyDifference": "Carefully \"perfectly\" and \"pair of\" are fully pronounced; fluently they become \"PERfec'ly\" and \"pair-uh,\" and the regretful emphasis falls on \"GOOD\" and \"THERE.\""
         },
-        "naturalSpeechIpa": "/aɪ hæd ə ˈpɜrfɪktli ɡʊd pɛr əv ˈsɪzərz raɪt ðɛr/",
         "grammar": {
-          "structure": "A declarative clause in the simple past: subject (I) + had + object noun phrase (a perfectly good pair of scissors) + locative phrase (right there).",
+          "structure": "Main clause: subject (I) + simple-past verb (had) + object noun phrase (a perfectly good pair of scissors) + place adverbial (right there).",
           "points": [
             {
-              "label": "Plural-only noun with pair",
+              "label": "Partitive \"a pair of\"",
               "excerpt": "a perfectly good pair of scissors",
-              "explanation": "“Scissors” is plural in form even for one tool, so counting runs through “pair”: “a pair of scissors was on the desk.” The caption’s capital “Scissors” is just the on-screen highlight; the word is an ordinary common noun."
+              "explanation": "\"Scissors\" is plural-only, so one item is counted as \"a pair of scissors\"; \"a scissor\" is nonstandard."
+            },
+            {
+              "label": "Adverb intensifying an adjective",
+              "excerpt": "perfectly good",
+              "explanation": "\"Perfectly\" intensifies \"good\" and adds a tone of regret or waste; \"very good\" would just praise quality."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright indoor daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a pair of scissors lying untouched on a desk beside an exploded chip bag, a woman staring at the scissors in regret."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a coffee table with a pair of scissors lying in plain view next to a torn chip bag, a woman in the background on the floor among scattered chips staring at the scissors in disbelief, natural afternoon light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈhædə ˈpɝfɪkli ˈɡʊd ˈpɛrə ˈsɪzɚz ˈraɪt̚ ˈðɛr/"
       }
     },
     {
       "id": "08",
       "text": "Whatever, I'm eating it anyway.",
       "speaker": "Betty",
-      "ipa": "/wəˈɾɛvər aɪm ˈiɾɪŋ ɪɾ ˈɛniˌweɪ/",
+      "ipa": "/wəˈɾɛvɚ aɪm ˈiɾɪn ɪɾ ˈɛniˌweɪ/",
       "image": "rednote/betty-ep64/08.webp",
       "sourcePanels": [
         16
       ],
       "focus": "anyway",
       "analysis": {
-        "translation": "不管了，反正我照样吃。",
+        "translation": "管他呢，反正我照吃不误。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the surrender formula: “Whatever” dismisses the whole problem (dust, the five-second rule, dignity), and “anyway” confirms the action proceeds despite all of it. The video’s Chinese gloss 「反正我正在吃它」 misreads the structure — “anyway” is not progressive aspect; the meaning is “I’m eating it regardless.”",
+          "status": "shared",
+          "explanation": "Yes — natural casual English; \"Whatever\" as a dismissive opener and \"anyway\" for \"regardless\" are both everyday, especially common in American speech.",
           "evidence": [
-            "Sentence-initial “Whatever,” with a shrug intonation, is the standard American dismissal.",
-            "Clause-final “anyway” means “in spite of everything,” the ordinary spoken use."
+            "\"Whatever\" at the start dismisses the previous concern, very common in casual American speech.",
+            "\"anyway\" means \"regardless, despite that\"; the American form is \"anyway,\" not \"anyways\" in careful speech.",
+            "\"I'm eating it\" uses the progressive for an immediate decision; \"it\" refers to the snack as a mass."
           ]
         },
         "terms": [
           {
             "term": "whatever",
-            "chinese": "随便吧；不管了（句首语气词）",
-            "ipa": "/wʌtˈɛvər/",
-            "originalMeaning": "As a standalone opener, a verbal shrug: the objections are noted and overruled. It closes deliberation rather than opening it — after “whatever,” the speaker does what she was going to do.",
+            "chinese": "管他呢；无所谓",
+            "ipa": "/wʌˈtɛvɚ/",
+            "originalMeaning": "As an interjection, a dismissive \"it doesn't matter\"; here she shrugs off the hygiene concern.",
             "synonyms": [
-              "forget it",
-              "who cares"
+              "who cares",
+              "never mind",
+              "oh well"
             ],
-            "antonyms": [
-              "on second thought (the opposite move)"
-            ],
+            "antonyms": [],
             "examples": [
-              "Whatever, the floor was clean this morning.",
-              "Whatever — I’m ordering the pizza anyway."
+              "Whatever, we'll just order pizza.",
+              "Whatever — I didn't want to go to that party anyway."
             ],
-            "historicalEvolution": "From “what” + “ever”; the dismissive interjection sense exploded in 1990s American teen speech (and the film Clueless) and never left."
+            "historicalEvolution": "Old as a pronoun (Middle English); the dismissive stand-alone \"Whatever\" became a hallmark of American youth speech in the 1980s–90s."
           },
           {
             "term": "anyway",
-            "chinese": "反正；无论如何",
+            "chinese": "反正；不管怎样",
             "ipa": "/ˈɛniˌweɪ/",
-            "originalMeaning": "In spite of everything just said — the dust, the mess, the shame. Final-position “anyway” waves away all counterarguments in one word: the eating happens regardless.",
+            "originalMeaning": "Regardless of what was just said; here it means she'll eat the chips even though they hit the floor.",
             "synonyms": [
               "regardless",
-              "in any case",
-              "still"
+              "all the same",
+              "nonetheless"
             ],
-            "antonyms": [
-              "because of that (the opposite logic)"
-            ],
+            "antonyms": [],
             "examples": [
-              "The soup’s cold, but I’m eating it anyway.",
-              "It might rain; we’re going anyway."
+              "It was raining, but we went for a walk anyway.",
+              "I know it's expensive — I'm buying it anyway."
             ],
-            "historicalEvolution": "From “any” + “way” (path, manner): originally “in any manner,” worn down into the concessive “regardless” sense by the 19th century."
+            "historicalEvolution": "From \"any\" + \"way\"; recorded as one word with the sense \"in any case\" from the 18th–19th centuries."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wʌtˈɛvər aɪm ˈitɪŋ ɪt ˈɛniˌweɪ/",
-          "fastIpa": "/wəˈɾɛvər aɪm ˈiɾɪŋ ɪɾ ˈɛniˌweɪ/",
-          "carefulSpeakerGuide": "WHAT-ev-er / I'M EAT-ing it AN-y-way",
+          "slowIpa": "/wʌˈtɛvɚ aɪm ˈitɪŋ ɪt ˈɛniˌweɪ/",
+          "fastIpa": "/wəˈɾɛvɚ aɪm ˈiɾɪn ɪɾ ˈɛniˌweɪ/",
+          "carefulSpeakerGuide": "what-EV-er / i'm EAT-ing it AN-y-way",
           "fastSpeechFeatures": [
-            "Fluent American speech flaps both “whatever” (/wəˈɾɛvər/) and “eating it” (/ˈiɾɪŋ ɪɾ/) — the whole surrender comes out in one mumble."
+            "\"Whatever\": /t/ flaps, \"wuh-DEV-er.\"",
+            "\"eating it\": /t/ flaps between vowels, and -ing becomes [ɪn], \"ee-din-it.\"",
+            "\"it anyway\": the final /t/ of \"it\" flaps into \"anyway,\" \"i-danyway.\""
           ],
-          "intonationAndChunking": "WHAT-ev-er ↘ / I'M EAT-ing it AN-y-way ↘ — a shrug, then the decision; the focus is “anyway.”",
-          "keyDifference": "Careful delivery gives “whatever” its full dismissive shape; fluent delivery flaps it into the background so “anyway” carries the whole meaning: regardless."
+          "intonationAndChunking": "whatEVer ↘ / I'm EATing it ANyway ↘ — two groups; a shrugging fall on \"whatever,\" then focus on \"anyway.\"",
+          "keyDifference": "Careful speech has three clear /t/s; fluent American speech flaps all of them, giving \"wuh-DEV-er, I'm EE-din-i-DANyway.\""
         },
-        "naturalSpeechIpa": "/wəˈɾɛvər aɪm ˈiɾɪŋ ɪɾ ˈɛniˌweɪ/",
         "grammar": {
-          "structure": "A discourse marker (Whatever) + declarative clause in the present progressive: I’m eating it + sentence-final adverb (anyway).",
+          "structure": "Interjection (Whatever) + main clause: subject + contracted auxiliary (I'm) + present participle (eating) + object (it) + adverb (anyway).",
           "points": [
             {
-              "label": "Final anyway as concession",
-              "excerpt": "I'm eating it anyway",
-              "explanation": "“Anyway” at the end of a clause concedes all the objections raised before it and proceeds anyway. It differs from “by the way” (a topic change) — position and context keep them apart."
+              "label": "Present progressive for an immediate decision",
+              "excerpt": "I'm eating it",
+              "explanation": "The progressive announces what she has just decided to do; \"I'll eat it\" would also work but sounds less defiant."
+            },
+            {
+              "label": "Concessive adverb",
+              "excerpt": "anyway",
+              "explanation": "\"Anyway\" at the end means \"in spite of that\"; at the start of a sentence it would instead change the topic."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright indoor daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman blows dust off a single potato chip and eats it with defiant resignation, chips scattered around her on the floor."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a young woman sitting on the floor blowing dust off a potato chip held between her fingers, about to eat it, other chips scattered around her, natural window light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wəˈɾɛvɚ aɪm ˈiɾɪn ɪɾ ˈɛniˌweɪ/"
       }
     },
     {
       "id": "09",
       "text": "I have zero shame left.",
       "speaker": "Betty",
-      "ipa": "/aɪ hæv ˈzɪroʊ ʃeɪm lɛft/",
+      "ipa": "/aɪ hæv ˈzɪroʊ ˈʃeɪm ˈlɛft/",
       "image": "rednote/betty-ep64/09.webp",
       "sourcePanels": [
         17
       ],
       "focus": "zero shame",
       "analysis": {
-        "translation": "我一点羞耻心都不剩了。",
+        "translation": "我已经毫无羞耻心了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the closing confession in standard form: “zero” as a totalizing quantifier (more absolute than “no”) plus “left” to mark the supply as exhausted. She began the video with standards; eating floor chips spent the last of them.",
+          "status": "shared",
+          "explanation": "Yes — natural casual English; \"zero\" used as a determiner for \"no ... at all\" is very common in informal American speech, though not unique to it.",
           "evidence": [
-            "“Zero + noun” is the emphatic American way to say “none at all” (zero patience, zero shame).",
-            "“Have … left” is the standard frame for a depleted remainder."
+            "\"zero shame\" uses \"zero\" as an emphatic \"no,\" a casual pattern like \"zero interest\" or \"zero chance.\"",
+            "\"left\" after the noun means \"remaining\": none is left after this.",
+            "A common American variant is \"I have no shame\" or \"I've lost all shame.\""
           ]
         },
         "terms": [
           {
-            "term": "zero shame",
-            "chinese": "一点羞耻心都没有",
-            "ipa": "/ˈzɪroʊ ʃeɪm/",
-            "originalMeaning": "Complete shamelessness, declared as a punchline. “Zero” replaces “no” to make the emptiness measurable — shame treated as a fuel gauge now reading empty.",
+            "term": "zero + noun",
+            "chinese": "毫无……；一点……都没有",
+            "ipa": "/ˈzɪroʊ/",
+            "originalMeaning": "Casual emphatic \"no ... at all\"; here, no shame whatsoever.",
             "synonyms": [
-              "no shame at all",
-              "not an ounce of shame"
+              "no ... at all",
+              "not a shred of"
             ],
             "antonyms": [
-              "a sense of shame",
-              "dignity"
+              "plenty of",
+              "a lot of"
             ],
             "examples": [
-              "He ate the last slice in front of everyone — zero shame.",
-              "After three kids, I have zero shame left about singing in public."
+              "I have zero interest in watching that show.",
+              "There's zero chance we finish this by Friday."
             ],
-            "historicalEvolution": "“Zero” entered English from Italian/Spanish, ultimately Arabic ṣifr, “empty” — the word has carried the sense of absolute nothing since it arrived."
+            "historicalEvolution": "\"Zero\" comes from Arabic via Italian (17th century in English); its use as an informal determiner meaning \"none\" spread in late 20th-century speech."
           },
           {
-            "term": "left",
-            "chinese": "剩下的（用完了的余量）",
-            "ipa": "/lɛft/",
-            "originalMeaning": "Remaining after use or loss — the past participle of “leave” in its “remain” role. “Have X left” measures what a process has not yet consumed; here the process is the afternoon itself.",
+            "term": "have no shame",
+            "chinese": "不知羞耻；脸都不要了",
+            "ipa": "/hæv ˈnoʊ ˈʃeɪm/",
+            "originalMeaning": "To not feel embarrassed by doing something others might find embarrassing; often said proudly or jokingly about oneself, as here about eating floor chips.",
             "synonyms": [
-              "remaining",
-              "still in reserve"
+              "be shameless",
+              "not care what people think"
             ],
             "antonyms": [
-              "gone",
-              "used up (the state after left runs out)"
+              "be embarrassed",
+              "be self-conscious"
             ],
             "examples": [
-              "I have two days of vacation left.",
-              "There’s no patience left in this house."
+              "I sang karaoke in front of my boss — I have no shame.",
+              "He has no shame when it comes to asking for free samples."
             ],
-            "historicalEvolution": "From Old English læfan, “to leave behind”; the “remaining quantity” use in “have … left” is a straightforward extension."
+            "historicalEvolution": "\"Shame\" is Old English \"scamu\"; \"to have no shame\" has meant being shameless since Middle English, and today often has a playful self-deprecating tone."
+          },
+          {
+            "term": "left (= remaining)",
+            "chinese": "剩下的",
+            "ipa": "/ˈlɛft/",
+            "originalMeaning": "Placed after a noun, it means still remaining; here, no shame remains after this episode.",
+            "synonyms": [
+              "remaining"
+            ],
+            "antonyms": [
+              "used up",
+              "gone"
+            ],
+            "examples": [
+              "Is there any coffee left?",
+              "We only have ten minutes left."
+            ],
+            "historicalEvolution": "Past participle of \"leave\" (Old English \"lǣfan\"); its post-noun use meaning \"remaining\" is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ hæv ˈzɪroʊ ʃeɪm lɛft/",
-          "fastIpa": "/aɪ hæv ˈzɪroʊ ʃeɪm lɛft/",
-          "carefulSpeakerGuide": "I have / ZE-ro SHAME LEFT",
+          "slowIpa": "/aɪ ˈhæv ˈzɪroʊ ˈʃeɪm ˈlɛft/",
+          "fastIpa": "/aɪ hæv ˈzɪroʊ ˈʃeɪm ˈlɛft/",
+          "carefulSpeakerGuide": "i have ZE-ro SHAME LEFT",
           "fastSpeechFeatures": [
-            "A flat, confessional delivery — no reductions, because the line is a closing statement."
+            "\"have zero\": /v/ assimilates toward the following /z/ and runs straight into it.",
+            "\"zero\": /ˈzɪroʊ/ in General American.",
+            "\"left\": final /t/ lightly released or dropped at the end."
           ],
-          "intonationAndChunking": "I have ZE-ro SHAME LEFT ↘ — the fall starts at “zero” and never recovers; total depletion in the pitch.",
-          "keyDifference": "Careful and fluent delivery match: the sentence is short and verdict-like, and its flatness is the joke."
+          "intonationAndChunking": "I have ZEro SHAME LEFT ↘ — one group; heavy stress on \"zero\" (the focus), then a falling \"shame left.\"",
+          "keyDifference": "Carefully \"have\" is fully stressed; fluently it weakens, and the punch rests on a lengthened \"ZEro.\""
         },
-        "naturalSpeechIpa": "/aɪ hæv ˈzɪroʊ ʃeɪm lɛft/",
         "grammar": {
-          "structure": "A declarative clause: subject (I) + have + object (zero shame) + postposed participle (left) marking the remainder.",
+          "structure": "Main clause: subject (I) + verb (have) + object noun phrase (zero shame) with postmodifier (left).",
           "points": [
             {
-              "label": "Have + object + left",
-              "excerpt": "I have zero shame left",
-              "explanation": "“Left” follows the noun it measures: “I have no money left,” “we have two days left.” Putting it before the noun (“left shame”) is impossible — the remainder marker always trails what remains."
+              "label": "Postmodifying participle",
+              "excerpt": "zero shame left",
+              "explanation": "\"Left\" follows the noun and means \"remaining\"; \"zero left shame\" is wrong because this participle can't come before the noun."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright indoor daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman sits on the floor among spilled chips calmly eating one, utterly unbothered, staring into the camera with deadpan shamelessness."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman sitting cross-legged on the living room floor happily munching potato chips straight from the floor, a carefree grin, scattered chips and a torn bag around her, natural afternoon light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ hæv ˈzɪroʊ ˈʃeɪm ˈlɛft/"
       }
     }
   ]

@@ -1,1610 +1,1706 @@
 {
- "id": "live-lep063",
- "source": "live",
- "title": "电话预订餐厅",
- "eyebrow": "Live English 身临其境学英语",
- "description": "打电话订位全流程：订位不能说 order a table、安静的 quiet 别拼成 queit、迟到了要 give us a ring（不是送戒指）。还有正式服务语域的 Would you care for…? 和订位确认复述，一集学完。",
- "level": "B1–B2",
- "accent": "sky",
- "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
- "sentences": [
-  {
-   "id": "01",
-   "text": "Hello, my name is Lee.",
-   "speaker": "Li",
-   "ipa": "/həˈloʊ maɪ neɪm ɪz li/",
-   "image": "rednote/live-lep063/01.webp",
-   "sourcePanels": [
-    2
-   ],
-   "focus": "my name is Lee",
-   "analysis": {
-    "translation": "您好，我是李小姐。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the standard phone self-introduction. On the phone, Americans give a name immediately because the reservation will be filed under it; the operator later confirms 'under the name Lee'. The episode romanizes her surname as 'Lee' in the subtitles (her given label in the prep notes is Li) — on the phone, the spelling the restaurant writes down is the one that matters.",
-     "evidence": [
-      "Phone bookings open with name first — the name is the reservation's filing key.",
-      "'Hello, my name is…' is neutral and safe; 'This is Lee' is the even more common phone variant."
-     ]
-    },
-    "terms": [
-     {
-      "term": "my name is",
-      "chinese": "我叫……",
-      "ipa": "/maɪ neɪm ɪz/",
-      "originalMeaning": "The self-introduction formula. On the phone it does double duty: greeting plus the exact name for the booking. Spelling it out ('Lee, L-E-E') is the natural next step when names are tricky.",
-      "synonyms": [
-       "this is Lee (phone style)",
-       "I'm Lee"
+  "id": "live-lep063",
+  "source": "live",
+  "title": "电话预订餐厅",
+  "eyebrow": "Live English 身临其境学英语",
+  "description": "打电话订位全流程：订位不能说 order a table、安静的 quiet 别拼成 queit、迟到了要 give us a ring（不是送戒指）。还有正式服务语域的 Would you care for…? 和订位确认复述，一集学完。",
+  "level": "B1–B2",
+  "accent": "sky",
+  "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
+  "sentences": [
+    {
+      "id": "01",
+      "text": "Hello, my name is Lee.",
+      "speaker": "Li",
+      "ipa": "/həˈloʊ maɪ ˈneɪmɪz ˈli/",
+      "image": "rednote/live-lep063/01.webp",
+      "sourcePanels": [
+        2
       ],
-      "antonyms": [],
-      "examples": [
-       "Hello, my name is Lee.",
-       "My name is Lee — I have a question about a table tonight."
-      ],
-      "historicalEvolution": "Name descends from Old English nama; the formula 'my name is' is the direct descendant of the oldest introduction pattern in the language."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/həˈloʊ maɪ neɪm ɪz li/",
-     "fastIpa": "/həˈloʊ maɪ neɪm ɪz li/",
-     "carefulSpeakerGuide": "Hel-LO, my NAME is LEE",
-     "fastSpeechFeatures": [
-      "Clear, unhurried delivery — phone names must survive bad connections.",
-      "Stress on 'name' and 'Lee'."
-     ],
-     "intonationAndChunking": "Hello ↗, / my name is Lee ↘ — greeting up, identity down.",
-     "keyDifference": "Careful and fluent forms coincide; on the phone, clarity is the politeness."
-    },
-    "grammar": {
-     "structure": "Greeting 'Hello' + declarative 'my name is Lee' (possessive subject + copula + proper-name complement).",
-     "points": [
-      {
-       "label": "Name as booking key",
-       "excerpt": "my name is Lee",
-       "explanation": "Unlike face-to-face small talk, the phone name is functional data — the operator will repeat it back at confirmation ('under the name Lee'), bookending the call."
+      "focus": "my name is Lee",
+      "analysis": {
+        "translation": "你好，我叫李。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — grammatical and natural everywhere, but on a phone call Americans usually identify themselves with \"Hi, this is Lee\"; \"my name is\" sounds more like a first face-to-face introduction or a formal message.",
+          "evidence": [
+            "\"my name is Lee\" is the standard self-introduction formula in all varieties.",
+            "On the phone, \"this is + name\" is the usual American way to say who is calling.",
+            "\"Hello\" is fine; \"Hi\" is the more casual American default for a call like this."
+          ]
+        },
+        "terms": [
+          {
+            "term": "this is (name) / my name is (name)",
+            "chinese": "我是……／我叫……",
+            "ipa": "/ˈðɪs ɪz/; /maɪ ˈneɪm ɪz/",
+            "originalMeaning": "Formulas for identifying yourself: \"my name is\" introduces you, while \"this is\" is the usual way to say who is speaking on the phone; here the caller opens with \"my name is.\"",
+            "synonyms": [
+              "I'm",
+              "this is",
+              "it's (name) calling"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Hi, this is Dana from the dentist's office, returning your call.",
+              "Hi everyone, my name is Marco, and I'll be your instructor this semester."
+            ],
+            "historicalEvolution": "\"My name is\" goes back to Old English naming formulas; telephone \"this is\" became standard in the early twentieth century as phone etiquette developed."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/həˈloʊ | maɪ ˈneɪm ɪz ˈli/",
+          "fastIpa": "/həˈloʊ maɪ ˈneɪmɪz ˈli/",
+          "carefulSpeakerGuide": "hel-LO / my NAME is LEE.",
+          "fastSpeechFeatures": [
+            "\"name is\": the /m/ links straight into the vowel, [ˈneɪmɪz].",
+            "\"is\": unstressed with a voiced /z/, never [ɪs].",
+            "\"Hello\": stress on the second syllable, first vowel reduced to [hə]."
+          ],
+          "intonationAndChunking": "Hel↗LO / my name is ↘LEE. Focus falls on the name \"Lee.\"",
+          "keyDifference": "Careful speech separates \"name\" and \"is\"; fluent speech runs them together and puts all the weight on \"Lee.\""
+        },
+        "grammar": {
+          "structure": "Greeting \"Hello,\" + independent clause: subject \"my name\" + linking verb \"is\" + complement \"Lee.\"",
+          "points": [
+            {
+              "label": "Linking verb + subject complement",
+              "excerpt": "my name is Lee",
+              "explanation": "\"Is\" links the subject \"my name\" to the name itself; \"I'm Lee\" says the same thing more casually."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young Asian man in a bright apartment holding a smartphone to his ear, smiling politely as he introduces himself on a call; soft natural window light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/həˈloʊ maɪ ˈneɪmɪz ˈli/"
       }
-     ]
     },
-    "naturalSpeechIpa": "/həˈloʊ maɪ neɪm ɪz li/",
-    "imagePrompt": "Photorealistic photo of a woman at a desk picking up the phone and introducing herself to book a restaurant table, warm indoor light, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "02",
-   "text": "Thanks for calling the Ryan Steakhouse.",
-   "speaker": "接线员",
-   "ipa": "/θæŋks fər ˈkɔlɪŋ ðə ˈraɪən ˈsteɪkˌhaʊs/",
-   "image": "rednote/live-lep063/02.webp",
-   "sourcePanels": [
-    5
-   ],
-   "focus": "Thanks for calling",
-   "analysis": {
-    "translation": "感谢致电 Ryan 牛排馆。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Thanks for calling + business name' is the standard American phone greeting at restaurants and shops: the employee names the business so the caller knows the number was right. Here the caller has actually spoken first, and the operator still gives the house greeting before moving on to his correction.",
-     "evidence": [
-      "American businesses answer with the formula 'Thanks for calling X, how can I help you?'.",
-      "Naming the business confirms the number for the caller — a practical function, not just politeness.",
-      "Only after the greeting does he correct her: 'You mean, you'd like to make a reservation?'."
-     ]
-    },
-    "terms": [
-     {
-      "term": "Thanks for calling",
-      "chinese": "感谢来电（电话开场白）",
-      "ipa": "/θæŋks fər ˈkɔlɪŋ/",
-      "originalMeaning": "The fixed opening line of American business phone calls: thanks + the action being thanked. It replaces a plain 'hello' when a business answers.",
-      "synonyms": [
-       "Thank you for calling",
-       "Welcome to (business name)"
+    {
+      "id": "02",
+      "text": "Thanks for calling the Ryan Steakhouse.",
+      "speaker": "接线员",
+      "ipa": "/ˈθæŋks fər ˈkɔlɪn ðə ˈraɪən ˈsteɪkˌhaʊs/",
+      "image": "rednote/live-lep063/02.webp",
+      "sourcePanels": [
+        5
       ],
-      "antonyms": [],
-      "examples": [
-       "Thanks for calling City Dental, how may I help you?",
-       "Thanks for calling — this is Mia speaking."
-      ],
-      "historicalEvolution": "Call in the telephone sense dates from the early telephone era; 'thanks for calling' crystallized as the standard service greeting in the 20th century."
-     },
-     {
-      "term": "steakhouse",
-      "chinese": "牛排馆",
-      "ipa": "/ˈsteɪkˌhaʊs/",
-      "originalMeaning": "A restaurant specializing in steaks. The compound 'steak + house' follows the American naming pattern for such restaurants.",
-      "synonyms": [
-       "steak restaurant",
-       "chophouse"
-      ],
-      "antonyms": [],
-      "examples": [
-       "We booked a table at a steakhouse downtown.",
-       "The steakhouse only takes reservations by phone."
-      ],
-      "historicalEvolution": "Steak is from Old Norse steik, 'roast meat'; 'steakhouse' as a restaurant name spread across America in the late 19th century."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/θæŋks fɔr ˈkɔlɪŋ ðə ˈraɪən ˈsteɪkˌhaʊs/",
-     "fastIpa": "/θæŋks fər ˈkɔlɪŋ ðə ˈraɪən ˈsteɪkˌhaʊs/",
-     "carefulSpeakerGuide": "THANKS for CALL-ing the RY-an STEAK-house.",
-     "fastSpeechFeatures": [
-      "'For' weakens to /fər/ inside the greeting formula.",
-      "The business name gets the main stress, since identifying the shop is the point."
-     ],
-     "intonationAndChunking": "Thanks for calling / the Ryan Steakhouse ↗ — bright, welcoming rise.",
-     "keyDifference": "Careful delivery separates 'thanks / for / calling'; fluent delivery runs the formula as one smooth greeting chunk."
-    },
-    "naturalSpeechIpa": "/θæŋks fər ˈkɔlɪŋ ðə ˈraɪən ˈsteɪkˌhaʊs/",
-    "grammar": {
-     "structure": "Formulaic greeting: 'Thanks for calling' (thanks + for + gerund) + the business name as the object of 'calling'.",
-     "points": [
-      {
-       "label": "'Thanks for + -ing'",
-       "excerpt": "Thanks for calling",
-       "explanation": "'For' after 'thanks' introduces the reason, and the gerund 'calling' names the action being thanked. The same frame gives 'Thanks for coming' and 'Thanks for waiting'."
+      "focus": "Thanks for calling",
+      "analysis": {
+        "translation": "感谢致电瑞恩牛排馆。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — \"Thanks for calling ___\" is the standard American business phone greeting; with a named restaurant Americans would more often drop \"the\" (\"Thanks for calling Ryan's Steakhouse\"), but \"the\" is possible when the name works like a description.",
+          "evidence": [
+            "\"Thanks for calling\" + business name is the stock opening for American restaurants and shops.",
+            "\"Steakhouse\" is a distinctively American restaurant category.",
+            "Proper restaurant names usually take no article: \"calling Ryan's\" rather than \"calling the Ryan.\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "thanks for calling",
+            "chinese": "感谢来电",
+            "ipa": "/ˈθæŋks fər ˈkɔlɪŋ/",
+            "originalMeaning": "The set phrase a business uses to answer the phone or thank a caller; here it opens the restaurant's side of the call.",
+            "synonyms": [
+              "thank you for calling",
+              "thanks for your call"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Thanks for calling Bright Smile Dental, this is Kim. How can I help you?",
+              "Thanks for calling back so quickly — I know you're busy."
+            ],
+            "historicalEvolution": "A twentieth-century telephone courtesy formula built on the older \"thanks for + -ing\" pattern."
+          },
+          {
+            "term": "steakhouse",
+            "chinese": "牛排馆",
+            "ipa": "/ˈsteɪkˌhaʊs/",
+            "originalMeaning": "A restaurant that specializes in steaks; here it names the place being called.",
+            "synonyms": [
+              "steak restaurant",
+              "chophouse"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We took my dad to a steakhouse downtown for his sixtieth birthday.",
+              "That steakhouse is great, but bring your credit card."
+            ],
+            "historicalEvolution": "A compound of \"steak\" and \"house\" recorded from the nineteenth century, strongly associated with American dining."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈθæŋks fɔr ˈkɔlɪŋ ðə ˈraɪən ˈsteɪkˌhaʊs/",
+          "fastIpa": "/ˈθæŋks fər ˈkɔlɪn ðə ˈraɪən ˈsteɪkˌhaʊs/",
+          "carefulSpeakerGuide": "THANKS for CALL-ing / the RY-an STEAK-house.",
+          "fastSpeechFeatures": [
+            "\"for\": weak form [fər].",
+            "\"calling\": the ending often becomes [ɪn] in a quick, friendly greeting.",
+            "\"Steakhouse\": compound stress on the first part, STEAK-house."
+          ],
+          "intonationAndChunking": "Thanks for ↗CALLing / the Ryan ↘STEAKhouse. Focus on the business name.",
+          "keyDifference": "Careful speech gives \"for\" a full vowel; fluent speech rattles off \"thanks for calling\" as one rehearsed unit and stresses the name."
+        },
+        "grammar": {
+          "structure": "Elliptical formula: \"Thanks\" + prepositional phrase \"for calling\" + gerund object \"the Ryan Steakhouse.\"",
+          "points": [
+            {
+              "label": "Preposition + gerund",
+              "excerpt": "for calling",
+              "explanation": "\"Thanks for\" takes an -ing form to name the action being thanked; \"thanks to call\" is ungrammatical."
+            },
+            {
+              "label": "Article with a proper name",
+              "excerpt": "the Ryan Steakhouse",
+              "explanation": "\"The\" treats \"Ryan Steakhouse\" like a description, as in \"the Plaza Hotel\"; many restaurant names drop it (\"calling Ryan's\")."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a smiling host at the front podium of a warm, wood-paneled American steakhouse, answering a desk phone while holding a reservation book; evening interior light from pendant lamps. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈθæŋks fər ˈkɔlɪn ðə ˈraɪən ˈsteɪkˌhaʊs/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a restaurant host wearing a headset answering the phone at a steakhouse reception desk, warm evening light, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "03",
-   "text": "You mean, you'd like to make a reservation?",
-   "speaker": "接线员",
-   "ipa": "/jə min jud laɪk tə meɪk ə ˌrɛzərˈveɪʃən/",
-   "image": "rednote/live-lep063/03.webp",
-   "sourcePanels": [
-    7
-   ],
-   "focus": "make a reservation",
-   "analysis": {
-    "translation": "您是想预订餐位，是吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the operator's corrective echo, replacing the customer's error demonstration 'I want to order a table for two tonight.' You cannot 'order' a table in English — ordering is for food and goods; a table is booked with 'make a reservation'. The operator's 'You mean…' frame corrects without scolding, by offering the right sentence as a question. The customer's intended details (for two, tonight) are picked up in his later confirmation.",
-     "evidence": [
-      "'make a reservation' is the fixed booking collocation for restaurants, hotels and tours.",
-      "'You mean…?' is the polite professional's correction frame — it presumes the customer meant the right thing with the wrong words."
-     ]
-    },
-    "terms": [
-     {
-      "term": "make a reservation",
-      "chinese": "预订（订位）",
-      "ipa": "/meɪk ə ˌrɛzərˈveɪʃən/",
-      "originalMeaning": "The booking verb-noun pair across American life: make a reservation at a restaurant, for a flight tour, under a name. The verb is always 'make' (or 'book'), never 'order' or 'decide'.",
-      "synonyms": [
-       "book a table",
-       "reserve a table"
+    {
+      "id": "03",
+      "text": "You mean, you'd like to make a reservation?",
+      "speaker": "接线员",
+      "ipa": "/jə ˈmin jəd ˈlaɪktə ˈmeɪkə ˌrɛzərˈveɪʃn̩/",
+      "image": "rednote/live-lep063/03.webp",
+      "sourcePanels": [
+        7
       ],
-      "antonyms": [
-       "order a table (the error)",
-       "cancel a reservation"
-      ],
-      "examples": [
-       "You mean, you'd like to make a reservation?",
-       "I'd like to make a reservation for two."
-      ],
-      "historicalEvolution": "Reservation comes from Latin reservare, 'to keep back' — the restaurant keeps a table back for you; the word still contains the promise."
-     },
-     {
-      "term": "you mean",
-      "chinese": "您的意思是……",
-      "ipa": "/ju min/",
-      "originalMeaning": "The clarification opener: it hands the speaker a corrected version of their own sentence to confirm. In service settings it corrects errors while saving the customer's face.",
-      "synonyms": [
-       "you'd like to…? (the offered correction)",
-       "in other words"
-      ],
-      "antonyms": [],
-      "examples": [
-       "You mean, you'd like to make a reservation?",
-       "You mean the corner booth?"
-      ],
-      "historicalEvolution": "Mean in the 'intend/signify' sense descends from Old English mǣnan — the frame asks about intended meaning, not words."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ju min jud laɪk tu meɪk ə ˌrɛzərˈveɪʃən/",
-     "fastIpa": "/jə min jud laɪk tə meɪk ə ˌrɛzərˈveɪʃən/",
-     "carefulSpeakerGuide": "You MEAN, you'd LIKE to MAKE a res-er-VA-tion?",
-     "fastSpeechFeatures": [
-      "'You' lightens to /jə/; 'reservation' carries the long stress tail: res-er-VA-tion.",
-      "The rising end invites the customer's confirmation."
-     ],
-     "intonationAndChunking": "You mean ↘, / you'd like to make a reservation? ↗ — correction offered, confirmation requested.",
-     "keyDifference": "Fluent delivery compresses 'you'd like to' and lands on 'reservation' — the corrected term is the payload."
-    },
-    "grammar": {
-     "structure": "Clarifying question: discourse frame 'You mean' + embedded clause 'you'd like to make a reservation' (contracted modal + infinitive phrase), with question intonation.",
-     "points": [
-      {
-       "label": "Booking collocation",
-       "excerpt": "make a reservation",
-       "explanation": "The error 'order a table' transfers a restaurant's food verb to its furniture. English sorts the verbs by object: order food, book/reserve tables, buy tickets."
+      "focus": "make a reservation",
+      "analysis": {
+        "translation": "您是说，您想订个位？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural, polite way to check what a caller means and supply the right expression; it gently corrects \"order a table,\" which Americans don't say, to \"make a reservation.\"",
+          "evidence": [
+            "\"You mean\" + declarative question is a common clarification move.",
+            "\"you'd like to\" is the polite service register for wants.",
+            "\"make a reservation\" is the standard collocation; tables are reserved or booked, not ordered."
+          ]
+        },
+        "terms": [
+          {
+            "term": "make a reservation",
+            "chinese": "预订；订位",
+            "ipa": "/ˈmeɪk ə ˌrɛzərˈveɪʃən/",
+            "originalMeaning": "To arrange in advance for a table, room, or seat to be kept for you; here it replaces the caller's mistaken \"order a table.\"",
+            "synonyms": [
+              "book a table",
+              "reserve a table"
+            ],
+            "antonyms": [
+              "cancel a reservation",
+              "walk in"
+            ],
+            "examples": [
+              "Friday nights get busy, so I'd make a reservation.",
+              "I made a reservation for six under my name."
+            ],
+            "historicalEvolution": "\"Reservation\" comes from Latin reservare, \"keep back\"; the sense of a seat or room kept for someone dates from the early twentieth century in American usage."
+          },
+          {
+            "term": "you mean",
+            "chinese": "你是说",
+            "ipa": "/ju ˈmin/",
+            "originalMeaning": "A discourse marker that checks or restates what someone intended; here it offers the correct phrase to the caller.",
+            "synonyms": [
+              "so you're saying",
+              "do you mean"
+            ],
+            "antonyms": [],
+            "examples": [
+              "You mean the meeting got moved to Thursday?",
+              "Wait, you mean you've never seen Star Wars?"
+            ],
+            "historicalEvolution": "From \"mean\" in the sense \"intend,\" Old English mænan; its use as a clarifying marker is long established in speech."
+          },
+          {
+            "term": "would like to",
+            "chinese": "想要（礼貌说法）",
+            "ipa": "/wʊd ˈlaɪk tu/",
+            "originalMeaning": "A polite way to say \"want to\"; here the host phrases the caller's wish courteously.",
+            "synonyms": [
+              "want to",
+              "wish to"
+            ],
+            "antonyms": [
+              "would rather not"
+            ],
+            "examples": [
+              "I'd like to return these shoes, please.",
+              "Would you like to join us for lunch?"
+            ],
+            "historicalEvolution": "Conditional \"would\" softens \"like\"; this polite request use is standard from the eighteenth century on."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ju ˈmin | jud ˈlaɪk tu ˈmeɪk ə ˌrɛzərˈveɪʃən/",
+          "fastIpa": "/jə ˈmin jəd ˈlaɪktə ˈmeɪkə ˌrɛzərˈveɪʃn̩/",
+          "carefulSpeakerGuide": "you MEAN / you'd LIKE to make a re-zer-VA-tion?",
+          "fastSpeechFeatures": [
+            "\"you'd\": reduced to [jəd] with the /d/ barely released before \"like.\"",
+            "\"like to\": weak \"to\" [tə] fused with the /k/, [ˈlaɪktə].",
+            "\"make a\": linked as [ˈmeɪkə].",
+            "\"reservation\": final syllable often syllabic, [ʃn̩]."
+          ],
+          "intonationAndChunking": "You MEAN, / you'd like to make a reser↗VAtion? Rising check question; focus on \"reservation.\"",
+          "keyDifference": "Careful speech pauses after \"You mean\" and pronounces \"you'd\" and \"to\" fully; fluent speech reduces them and rises only on the new term."
+        },
+        "grammar": {
+          "structure": "Discourse marker \"You mean,\" + declarative clause used as a question: \"you'd like to make a reservation?\"",
+          "points": [
+            {
+              "label": "Declarative question",
+              "excerpt": "you'd like to make a reservation?",
+              "explanation": "Statement word order with rising intonation asks for confirmation of something already assumed; \"Would you like…?\" would be a fresh question."
+            },
+            {
+              "label": "Contraction of would",
+              "excerpt": "you'd",
+              "explanation": "\"You'd\" here is \"you would\"; the conditional softens \"like\" into a polite want."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a friendly restaurant host on the phone behind a podium, pen poised over an open reservation book, eyebrows raised in a helpful clarifying look; warm evening interior light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jə ˈmin jəd ˈlaɪktə ˈmeɪkə ˌrɛzərˈveɪʃn̩/"
       },
-      {
-       "label": "Face-saving correction",
-       "excerpt": "You mean, you'd like to",
-       "explanation": "The operator embeds the fix inside a question about intent, so the customer can simply say yes — the same 'You mean' move the taxi driver used in the previous episode."
+      "sourceText": "I want to order a table for two tonight."
+    },
+    {
+      "id": "04",
+      "text": "Oh, make a reservation.",
+      "speaker": "Li",
+      "ipa": "/oʊ ˈmeɪkə ˌrɛzərˈveɪʃn̩/",
+      "image": "rednote/live-lep063/04.webp",
+      "sourcePanels": [
+        8
+      ],
+      "focus": "make a reservation",
+      "analysis": {
+        "translation": "哦，是订位。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural echo of a new phrase as the speaker catches on; a native caller would more likely just confirm (\"Oh, yes, a reservation\" or \"Yes, please\").",
+          "evidence": [
+            "\"Oh\" signals sudden understanding.",
+            "Repeating the corrected phrase is a normal way to register it.",
+            "The bare verb phrase \"make a reservation\" stands alone as an echo, not a command."
+          ]
+        },
+        "terms": [
+          {
+            "term": "make a reservation",
+            "chinese": "预订；订位",
+            "ipa": "/ˈmeɪk ə ˌrɛzərˈveɪʃən/",
+            "originalMeaning": "To arrange ahead for a table, room, or seat to be held for you; here the caller repeats it as the phrase he was missing.",
+            "synonyms": [
+              "book a table",
+              "reserve"
+            ],
+            "antonyms": [
+              "cancel a reservation"
+            ],
+            "examples": [
+              "Do we need to make a reservation, or can we just show up?",
+              "She made a reservation at the hotel near the airport."
+            ],
+            "historicalEvolution": "From Latin reservare, \"keep back\"; the booking sense is twentieth-century."
+          },
+          {
+            "term": "oh (realization)",
+            "chinese": "哦（恍然大悟）",
+            "ipa": "/oʊ/",
+            "originalMeaning": "An interjection marking that something has just been understood or noticed; here the caller grasps the right expression.",
+            "synonyms": [
+              "ah",
+              "I see"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Oh, that's why the store was closed — it's a holiday.",
+              "Oh, you meant next Friday, not this one."
+            ],
+            "historicalEvolution": "An interjection found in English since Middle English, of imitative origin."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈoʊ | ˈmeɪk ə ˌrɛzərˈveɪʃən/",
+          "fastIpa": "/oʊ ˈmeɪkə ˌrɛzərˈveɪʃn̩/",
+          "carefulSpeakerGuide": "OH, / MAKE a re-zer-VA-tion.",
+          "fastSpeechFeatures": [
+            "\"make a\": the /k/ links into the weak article, [ˈmeɪkə].",
+            "\"reservation\": syllabic final [ʃn̩]."
+          ],
+          "intonationAndChunking": "↗OH, / make a reser↘VAtion. A rise-fall on \"Oh\" shows realization; focus on \"reservation.\"",
+          "keyDifference": "Careful speech pauses after \"Oh\"; fluent speech glides on with a falling tone of recognition."
+        },
+        "grammar": {
+          "structure": "Interjection \"Oh,\" + bare verb phrase \"make a reservation\" echoing the previous line.",
+          "points": [
+            {
+              "label": "Echo fragment",
+              "excerpt": "make a reservation",
+              "explanation": "The verb phrase is repeated without a subject to acknowledge the new wording; it is not an imperative."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a young Asian man on a smartphone call in his living room, eyebrows lifting and a small smile of understanding as he repeats a phrase; soft afternoon window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊ ˈmeɪkə ˌrɛzərˈveɪʃn̩/"
       }
-     ]
     },
-    "naturalSpeechIpa": "/jə min jud laɪk tə meɪk ə ˌrɛzərˈveɪʃən/",
-    "imagePrompt": "Photorealistic photo of a restaurant host wearing a headset at a steakhouse answering a booking call and gently offering the correct phrase, warm restaurant light, medium shot, no readable text, no logos."
-   },
-   "sourceText": "I want to order a table for two tonight."
-  },
-  {
-   "id": "04",
-   "text": "Oh, make a reservation.",
-   "speaker": "Li",
-   "ipa": "/oʊ ˈmeɪkə ˌrɛzərˈveɪʃən/",
-   "image": "rednote/live-lep063/04.webp",
-   "sourcePanels": [
-    8
-   ],
-   "focus": "make a reservation",
-   "analysis": {
-    "translation": "哦，是 make a reservation（预订）。",
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "Yes — Li repeats the operator's correction back to lock it in: 'Oh, make a reservation.' Repeating a corrected phrase with a small 'Oh' of realization is a natural conversational move everywhere in English; it signals 'got it — that is the phrase I wanted'.",
-     "evidence": [
-      "'Oh' at the start marks new understanding — the classic change-of-state token in English conversation.",
-      "Repeating a corrected phrase verbatim is how speakers store it; the operator treats the echo as confirmation and moves on.",
-      "The phrase itself, 'make a reservation', is the standard collocation — you make, not order, a reservation."
-     ]
-    },
-    "terms": [
-     {
-      "term": "make a reservation",
-      "chinese": "预订（订位、订房、订票）",
-      "ipa": "/meɪk ə ˌrɛzərˈveɪʃən/",
-      "originalMeaning": "To book in advance. The verb is 'make' (or 'book'); Chinese speakers often transfer 订 as 'order', producing this scene's error, 'order a table'. One makes a reservation for a table, a room or a flight.",
-      "synonyms": [
-       "book a table",
-       "reserve a table"
+    {
+      "id": "05",
+      "text": "Yes, at 7 o'clock.",
+      "speaker": "Li",
+      "ipa": "/ˈjɛs ət ˈsɛvn̩ əˈklɑk/",
+      "image": "rednote/live-lep063/05.webp",
+      "sourcePanels": [
+        10
       ],
-      "antonyms": [
-       "cancel a reservation",
-       "walk in (without booking)"
-      ],
-      "examples": [
-       "I'd like to make a reservation for Friday night.",
-       "We made a reservation under the name Lee."
-      ],
-      "historicalEvolution": "Reservation comes from Latin reservare, 'to keep back' — a table kept back for you; the restaurant sense is 19th-century American."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/oʊ meɪk ə ˌrɛzərˈveɪʃən/",
-     "fastIpa": "/oʊ ˈmeɪkə ˌrɛzərˈveɪʃən/",
-     "carefulSpeakerGuide": "OH, MAKE a res-er-VA-tion.",
-     "fastSpeechFeatures": [
-      "'Make a' links into /ˈmeɪkə/ in fluent speech.",
-      "Stress peaks on the '-va-' of 'reservation'."
-     ],
-     "intonationAndChunking": "Oh ↗, make a reservation ↘ — the rise of realization, then the phrase repeated flatly to memorize it.",
-     "keyDifference": "Careful delivery sounds out each syllable of 'reservation'; fluent delivery keeps the rhythm and reduces 'a' to schwa."
-    },
-    "naturalSpeechIpa": "/oʊ ˈmeɪkə ˌrɛzərˈveɪʃən/",
-    "grammar": {
-     "structure": "Echo utterance: interjection 'Oh' + the corrected verb phrase 'make a reservation' repeated as a fragment — the surrounding frame ('I'd like to…') is understood from the operator's question.",
-     "points": [
-      {
-       "label": "Repetition as confirmation",
-       "excerpt": "make a reservation",
-       "explanation": "The fragment works because the operator's frame ('You'd like to…') is still active from the previous turn; repeating the key phrase both confirms understanding and memorizes the collocation."
+      "focus": "at 7 o'clock",
+      "analysis": {
+        "translation": "对，七点。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural short confirmation with a time; Americans would also say just \"Yes, for seven\" or \"at seven.\"",
+          "evidence": [
+            "\"at\" is the correct preposition for a clock time.",
+            "\"o'clock\" is used only with whole hours.",
+            "\"for seven\" is a common restaurant alternative (\"a table for seven o'clock\")."
+          ]
+        },
+        "terms": [
+          {
+            "term": "at (time) o'clock",
+            "chinese": "在……点整",
+            "ipa": "/æt … əˈklɑk/",
+            "originalMeaning": "Names an exact whole hour; \"at\" marks a point in time, and \"o'clock\" is used only for full hours.",
+            "synonyms": [
+              "at seven",
+              "at 7 p.m."
+            ],
+            "antonyms": [],
+            "examples": [
+              "The movie starts at nine o'clock, so let's eat first.",
+              "I have a call at three o'clock with the client."
+            ],
+            "historicalEvolution": "\"O'clock\" is a shortening of \"of the clock,\" recorded from the eighteenth century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈjɛs | æt ˈsɛvən əˈklɑk/",
+          "fastIpa": "/ˈjɛs ət ˈsɛvn̩ əˈklɑk/",
+          "carefulSpeakerGuide": "YES, / at SEV-en o'CLOCK.",
+          "fastSpeechFeatures": [
+            "\"at\": weak form [ət].",
+            "\"seven\": syllabic final /n/, [ˈsɛvn̩], linking into \"o'clock.\"",
+            "\"o'clock\": first syllable is just [ə]."
+          ],
+          "intonationAndChunking": "↘YES, / at SEVen o'↘CLOCK. Focus on \"seven.\"",
+          "keyDifference": "Careful speech gives \"at\" a full [æ]; fluent speech reduces it and links \"seven o'clock.\""
+        },
+        "grammar": {
+          "structure": "Answer word \"Yes,\" + prepositional phrase of time \"at 7 o'clock,\" with the rest of the clause understood.",
+          "points": [
+            {
+              "label": "Ellipsis",
+              "excerpt": "at 7 o'clock",
+              "explanation": "Only the new information is given; \"I'd like to make a reservation\" is understood from the previous lines."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young man on a phone call glancing at a wall clock showing nearly seven as he confirms a time, in a cozy apartment kitchen; warm late-afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈjɛs ət ˈsɛvn̩ əˈklɑk/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman on the phone at home repeating a phrase to herself with a small look of realization, desk and phone in frame, soft indoor light, medium shot, no text, no logos."
-   }
-  },
-  {
-   "id": "05",
-   "text": "Yes, at 7 o'clock.",
-   "speaker": "Li",
-   "ipa": "/jɛs ət ˈsɛvən əˈklɑk/",
-   "image": "rednote/live-lep063/05.webp",
-   "sourcePanels": [
-    10
-   ],
-   "focus": "at 7 o'clock",
-   "analysis": {
-    "translation": "对，今晚七点。",
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "Yes — answering 'Yes, at 7 o'clock' is complete and natural: the time phrase does all the work, and the rest of the sentence ('the reservation is for tonight') is understood from the call. Americans state clock times with 'at', and add 'tonight' only when the day part is not already clear.",
-     "evidence": [
-      "Clock times take 'at': at 7, at 7:30, at noon.",
-      "'O'clock' is used only for exact hours, never with minutes.",
-      "Short answers built from a prepositional phrase are normal in service calls."
-     ]
-    },
-    "terms": [
-     {
-      "term": "o'clock",
-      "chinese": "……点钟（整点）",
-      "ipa": "/əˈklɑk/",
-      "originalMeaning": "Used only with whole hours: '7 o'clock' = 7:00. It is the worn-down form of the old phrase 'of the clock'. With minutes, English drops it: 'at 7:30', never 'at 7:30 o'clock'.",
-      "synonyms": [
-       "seven sharp (exactly at seven)",
-       "seven on the dot"
+    {
+      "id": "06",
+      "text": "Also, can we have a quiet place?",
+      "speaker": "Li",
+      "ipa": "/ˈɔlsoʊ kən wi ˈhævə ˈkwaɪəʔ ˈpleɪs/",
+      "image": "rednote/live-lep063/06.webp",
+      "sourcePanels": [
+        11
       ],
-      "antonyms": [],
-      "examples": [
-       "Dinner is at eight o'clock.",
-       "The store closes at nine o'clock."
-      ],
-      "historicalEvolution": "Short for 'of the clock', from the era when the town clock was the authority for the hour; the phrase has been in use since the 16th century."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/jɛs æt ˈsɛvən əˈklɑk/",
-     "fastIpa": "/jɛs ət ˈsɛvən əˈklɑk/",
-     "carefulSpeakerGuide": "YES, at SEV-en o-CLOCK.",
-     "fastSpeechFeatures": [
-      "'At' weakens to /ət/ before the stressed 'seven'.",
-      "'Seven o'clock' runs together with the stress on 'clock'."
-     ],
-     "intonationAndChunking": "Yes ↘, at 7 o'clock ↘ — short, settled confirmation.",
-     "keyDifference": "Careful delivery gives 'at' a full vowel; fluent delivery reduces it to /ət/."
-    },
-    "naturalSpeechIpa": "/jɛs ət ˈsɛvən əˈklɑk/",
-    "grammar": {
-     "structure": "Elliptical answer: 'Yes' + time phrase 'at 7 o'clock' standing in for the full clause 'the reservation is at 7 o'clock tonight'.",
-     "points": [
-      {
-       "label": "'At' with clock times",
-       "excerpt": "at 7 o'clock",
-       "explanation": "'At' is the preposition for points on the clock. The day ('tonight') is omitted because the whole call has already established it."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo of a woman on the phone confirming a seven o'clock dinner reservation while glancing at a wall clock, cozy home interior, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "06",
-   "text": "Also, can we have a quiet place?",
-   "speaker": "Li",
-   "ipa": "/ˈɔlsoʊ kən wi hæv ə ˈkwaɪət pleɪs/",
-   "image": "rednote/live-lep063/06.webp",
-   "sourcePanels": [
-    11
-   ],
-   "focus": "a quiet place",
-   "analysis": {
-    "translation": "另外，能给我们安排一个安静点的位置吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — in this corrected spelling. The burned-in caption (and its yellow vocabulary strip) misspells the key word as 'queit' [sic]; the episode's own recap card spells 'quiet' correctly. The sentence itself is a natural special request: 'Also' adds it to the booking, and 'can we have…' is the standard frame for seating preferences. Learn 'quiet', not the caption's 'queit'.",
-     "evidence": [
-      "The caption's 'queit' is a simple letter transposition [sic] — quiet is q-u-i-e-t; the recap card proves the creator knew the right spelling.",
-      "'Can we have…?' requests a feature of the table (quiet place, window seat), the restaurant twin of the flight's 'Can I get…?'."
-     ]
-    },
-    "terms": [
-     {
-      "term": "quiet",
-      "chinese": "安静的",
-      "ipa": "/ˈkwaɪət/",
-      "originalMeaning": "Spelled q-u-i-e-t and pronounced KWY-ət — two syllables. Its spelling twin 'quite' (kwite, 'very') is the classic confusion pair; the caption's 'queit' is neither. In restaurant requests, 'a quiet place/corner/table' is the fixed way to ask away from noise.",
-      "synonyms": [
-       "calm",
-       "peaceful"
-      ],
-      "antonyms": [
-       "noisy",
-       "loud"
-      ],
-      "examples": [
-       "Also, can we have a quiet place?",
-       "We asked for a quiet table in the back."
-      ],
-      "historicalEvolution": "Quiet comes from Latin quietus, 'at rest' — the same root as 'quit' and 'quite' by different paths, which is why the spellings tangle."
-     },
-     {
-      "term": "also",
-      "chinese": "另外（追加请求）",
-      "ipa": "/ˈɔlsoʊ/",
-      "originalMeaning": "The turn-opener for adding a request to one already made: 'Also, can we have…?', 'Also, it's my wife's birthday.' It signals 'same transaction, one more item'.",
-      "synonyms": [
-       "and also",
-       "one more thing… (spoken variant)"
-      ],
-      "antonyms": [],
-      "examples": [
-       "Also, can we have a quiet place?",
-       "Also, can we sit by the window?"
-      ],
-      "historicalEvolution": "Also descends from Old English eallswā, 'wholly so' — completely in addition; the booking sense keeps the addition."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈɔlsoʊ kæn wi hæv ə ˈkwaɪət pleɪs/",
-     "fastIpa": "/ˈɔlsoʊ kən wi hæv ə ˈkwaɪət pleɪs/",
-     "carefulSpeakerGuide": "AL-so, can we HAVE a QUI-et PLACE?",
-     "fastSpeechFeatures": [
-      "'quiet' is two syllables with stress on the first: KWY-ət — never three.",
-      "'can we' lightens to /kən wi/ in fluent speech."
-     ],
-     "intonationAndChunking": "Also ↘, / can we have / a quiet place? ↗ — addition, then request rise.",
-     "keyDifference": "Fluent delivery clips the frame; 'quiet place' stays fully clear because it is the request's content."
-    },
-    "grammar": {
-     "structure": "Additive opener 'Also' + interrogative request 'can we have a quiet place?' (modal + subject 'we' + verb 'have' + noun phrase).",
-     "points": [
-      {
-       "label": "Spelling correction: quiet, not 'queit'",
-       "excerpt": "a quiet place",
-       "explanation": "The caption's transposed letters are a typo, contradicted by the episode's own recap card; the card here teaches the correct spelling and flags the caption's."
+      "focus": "a quiet place",
+      "analysis": {
+        "translation": "另外，能给我们安排个安静点的位置吗？",
+        "americanEnglish": {
+          "status": "not_american",
+          "explanation": "No — understandable, but \"a quiet place\" sounds like a whole venue; when booking, Americans ask for a seat: \"Also, could we get a quiet table?\" or \"Could we sit somewhere quiet?\"",
+          "evidence": [
+            "\"place\" usually means a restaurant or location, not a table within it.",
+            "\"a quiet table\" or \"somewhere quiet\" is the usual request for seating.",
+            "\"can we have\" is acceptable, but \"could we get\" is the more typical American request."
+          ]
+        },
+        "terms": [
+          {
+            "term": "somewhere quiet",
+            "chinese": "安静点的地方",
+            "ipa": "/ˈsʌmˌwɛr ˈkwaɪət/",
+            "originalMeaning": "A quiet spot or seat away from noise; here it is what the caller is trying to request with \"a quiet place.\"",
+            "synonyms": [
+              "a quiet table",
+              "a quiet spot",
+              "a quiet corner"
+            ],
+            "antonyms": [
+              "somewhere lively",
+              "right by the bar"
+            ],
+            "examples": [
+              "Can we sit somewhere quiet? I need to hear her.",
+              "Let's find somewhere quiet to talk after the meeting."
+            ],
+            "historicalEvolution": "\"Quiet\" comes via Old French from Latin quietus, \"at rest\"; \"somewhere\" + adjective is a long-standing English pattern."
+          },
+          {
+            "term": "can we have / could we get",
+            "chinese": "能给我们……吗",
+            "ipa": "/kən wi ˈhæv/; /kʊd wi ˈɡɛt/",
+            "originalMeaning": "A polite request frame for asking for something to be provided; here it asks for a seating preference.",
+            "synonyms": [
+              "could we get",
+              "would it be possible to have"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Could we get the check when you have a minute?",
+              "Can we have two more chairs over here?"
+            ],
+            "historicalEvolution": "Modal requests with \"can\" and \"could\" are long established; \"get\" for being served is a mainly American extension."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɔlsoʊ | kæn wi ˈhæv ə ˈkwaɪət ˈpleɪs/",
+          "fastIpa": "/ˈɔlsoʊ kən wi ˈhævə ˈkwaɪəʔ ˈpleɪs/",
+          "carefulSpeakerGuide": "AL-so, / can we HAVE a QUI-et PLACE?",
+          "fastSpeechFeatures": [
+            "\"can\": weak form [kən].",
+            "\"have a\": linked as [ˈhævə].",
+            "\"quiet place\": the /t/ before /p/ is glottalized or unreleased, [ˈkwaɪəʔ ˈpleɪs].",
+            "\"quiet\": two syllables, [ˈkwaɪ.ət], not one."
+          ],
+          "intonationAndChunking": "↗ALso, / can we have a ↗QUIet place? Yes/no rise; focus on \"quiet.\"",
+          "keyDifference": "Careful speech releases the /t/ of \"quiet\"; fluent speech stops it in the throat and links \"have a.\""
+        },
+        "grammar": {
+          "structure": "Linking adverb \"Also,\" + yes/no question with modal \"can\": \"can we have a quiet place?\"",
+          "points": [
+            {
+              "label": "Modal request",
+              "excerpt": "can we have",
+              "explanation": "\"Can\" + subject inverted forms a request, not a question about ability; \"could\" would sound a little more polite."
+            },
+            {
+              "label": "Sentence adverb",
+              "excerpt": "Also,",
+              "explanation": "Adds a second request to the booking; at the start of a spoken turn it works like \"one more thing.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young man on a phone call gesturing as if lowering the volume, while through a window behind him a quiet candlelit restaurant corner is visible; soft evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɔlsoʊ kən wi ˈhævə ˈkwaɪəʔ ˈpleɪs/"
       },
-      {
-       "label": "Plural subject for a party",
-       "excerpt": "can we have",
-       "explanation": "She books for two, so the requester is 'we' — the party, not the caller alone. Compare the flight episode's solo 'Can I get…?'."
+      "sourceText": "Also, can we have a queit place?"
+    },
+    {
+      "id": "07",
+      "text": "Would you care for a corner booth by the window?",
+      "speaker": "接线员",
+      "ipa": "/ˈwʊdʒə ˈkɛr fərə ˈkɔrnər ˈbuθ baɪ ðə ˈwɪndoʊ/",
+      "image": "rednote/live-lep063/07.webp",
+      "sourcePanels": [
+        12
+      ],
+      "focus": "Would you care for",
+      "analysis": {
+        "translation": "给您安排窗边的角落卡座，可以吗？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, polished service English; \"Would you care for\" is formal and a bit old-fashioned, typical of nicer restaurants, while a casual place would say \"How about a corner booth by the window?\"",
+          "evidence": [
+            "\"Would you care for\" is a polite offer formula used by servers and hosts.",
+            "\"booth\" is the usual American word for a bench-seated table section.",
+            "\"by the window\" is the standard phrase for window seating."
+          ]
+        },
+        "terms": [
+          {
+            "term": "would you care for",
+            "chinese": "您要不要……（礼貌提议）",
+            "ipa": "/wʊd ju ˈkɛr fɔr/",
+            "originalMeaning": "A formal, polite way to offer something, meaning \"would you like\"; here the host offers a seating option.",
+            "synonyms": [
+              "would you like",
+              "how about"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Would you care for some dessert, or just the check?",
+              "Would you care for a glass of wine while you wait?"
+            ],
+            "historicalEvolution": "\"Care for\" in the sense \"like, want\" developed in the nineteenth century; the offer formula is now associated with formal service."
+          },
+          {
+            "term": "corner booth",
+            "chinese": "角落卡座",
+            "ipa": "/ˈkɔrnər ˈbuθ/",
+            "originalMeaning": "A booth (a table with fixed bench seats, often high-backed) set in a corner, valued for privacy; here it answers the request for quiet.",
+            "synonyms": [
+              "corner table",
+              "private booth"
+            ],
+            "antonyms": [
+              "center table",
+              "bar seat"
+            ],
+            "examples": [
+              "We always grab the corner booth at that diner.",
+              "Ask if they have a corner booth — it's quieter."
+            ],
+            "historicalEvolution": "\"Booth\" originally meant a temporary shelter or market stall; the restaurant-seating sense is nineteenth- to twentieth-century American."
+          },
+          {
+            "term": "by the window",
+            "chinese": "靠窗",
+            "ipa": "/baɪ ðə ˈwɪndoʊ/",
+            "originalMeaning": "Next to a window; here it describes the booth's location.",
+            "synonyms": [
+              "next to the window",
+              "window seat"
+            ],
+            "antonyms": [
+              "in the back"
+            ],
+            "examples": [
+              "I like to work at the desk by the window.",
+              "Could we get a table by the window?"
+            ],
+            "historicalEvolution": "\"By\" meaning \"beside\" is Old English; the phrase is a transparent combination."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/wʊd ju ˈkɛr fɔr ə ˈkɔrnər ˈbuθ baɪ ðə ˈwɪndoʊ/",
+          "fastIpa": "/ˈwʊdʒə ˈkɛr fərə ˈkɔrnər ˈbuθ baɪ ðə ˈwɪndoʊ/",
+          "carefulSpeakerGuide": "would you CARE for / a COR-ner BOOTH / by the WIN-dow?",
+          "fastSpeechFeatures": [
+            "\"would you\": /d/ + /j/ merge into [dʒ], [ˈwʊdʒə].",
+            "\"for a\": weak [fər] linked to the article, [fərə].",
+            "\"booth\": ends in voiceless [θ], not [s] or [f]."
+          ],
+          "intonationAndChunking": "Would you care for / a corner ↗BOOTH / by the ↗WINdow? Polite rising offer; focus on \"corner booth\" and \"window.\"",
+          "keyDifference": "Careful speech keeps \"would you\" as two words; fluent speech merges them into \"wudja\" and moves quickly to the offer."
+        },
+        "grammar": {
+          "structure": "Yes/no question: modal \"Would\" + subject \"you\" + verb \"care for\" + object noun phrase \"a corner booth\" + location phrase \"by the window.\"",
+          "points": [
+            {
+              "label": "Polite offer with would",
+              "excerpt": "Would you care for",
+              "explanation": "Conditional \"would\" makes the offer tentative and courteous; \"Do you want\" would sound blunt from staff."
+            },
+            {
+              "label": "Noun modifier",
+              "excerpt": "a corner booth",
+              "explanation": "The noun \"corner\" modifies \"booth\" to say where it is, as in \"corner office.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 wide shot of an empty high-backed corner booth beside a large window in an upscale steakhouse, a host gesturing toward it, city lights outside at dusk; warm ambient light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwʊdʒə ˈkɛr fərə ˈkɔrnər ˈbuθ baɪ ðə ˈwɪndoʊ/"
       }
-     ]
     },
-    "naturalSpeechIpa": "/ˈɔlsoʊ kən wi hæv ə ˈkwaɪət pleɪs/",
-    "imagePrompt": "Photorealistic photo of a woman on the phone asking a restaurant for a quiet table, notebook in front of her, warm indoor light, medium shot, no readable text, no logos."
-   },
-   "sourceText": "Also, can we have a queit place?"
-  },
-  {
-   "id": "07",
-   "text": "Would you care for a corner booth by the window?",
-   "speaker": "接线员",
-   "ipa": "/wʊdʒə kɛr fər ə ˈkɔrnər buð baɪ ðə ˈwɪndoʊ/",
-   "image": "rednote/live-lep063/07.webp",
-   "sourcePanels": [
-    12
-   ],
-   "focus": "Would you care for",
-   "analysis": {
-    "translation": "您想要一个靠窗的角落卡座吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — and a register lesson: 'Would you care for…?' is the formal-polite offer frame of upscale service, a notch above 'Would you like…?'. The operator of a steakhouse uses it to propose the premium seat: 'a corner booth by the window' — corner for quiet, window for view, answering her 'quiet place' request with the best specific seat.",
-     "evidence": [
-      "'Would you care for…?' belongs to formal service (steakhouses, fine hotels); everyday cafés say 'Would you like…?'.",
-      "'booth' is the high-backed bench seat of American restaurants; a 'corner booth' is the prized quiet one."
-     ]
-    },
-    "terms": [
-     {
-      "term": "would you care for…?",
-      "chinese": "您想来……吗？（正式礼貌）",
-      "ipa": "/wʊd ju kɛr fər/",
-      "originalMeaning": "The elevated offer frame. Originally 'care for' = 'have a liking for'; as an offer it proposes food, drink or seating with ceremony. Use it to recognize formal service; produce 'Would you like' in daily life.",
-      "synonyms": [
-       "would you like…?",
-       "may I offer you…?"
+    {
+      "id": "08",
+      "text": "It's away from the bar.",
+      "speaker": "接线员",
+      "ipa": "/ɪts əˈweɪ frəm ðə ˈbɑr/",
+      "image": "rednote/live-lep063/08.webp",
+      "sourcePanels": [
+        13
       ],
-      "antonyms": [
-       "you want…? (blunt, opposite register)"
-      ],
-      "examples": [
-       "Would you care for a corner booth by the window?",
-       "Would you care for dessert?"
-      ],
-      "historicalEvolution": "Care descends from Old English caru, 'sorrow, concern' — caring for something became liking it, and the offer frame keeps the courtesy of concern."
-     },
-     {
-      "term": "corner booth by the window",
-      "chinese": "靠窗的角落卡座",
-      "ipa": "/ˈkɔrnər buð baɪ ðə ˈwɪndoʊ/",
-      "originalMeaning": "The premium restaurant seat: a booth (fixed bench seating with a table) in the corner by the window. Note the caption's vocabulary strip misspells 'corner' as 'conrner' [sic] in the next frame — the spoken phrase and the recap card have it right.",
-      "synonyms": [
-       "a window table",
-       "a booth in the back"
-      ],
-      "antonyms": [
-       "a table by the bar (noisy — the opposite)"
-      ],
-      "examples": [
-       "Would you care for a corner booth by the window?",
-       "We got a corner booth by the window."
-      ],
-      "historicalEvolution": "Booth comes from Old Norse būð, 'a temporary dwelling, stall' — the market stall became the restaurant's semi-private seat."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/wʊd ju kɛr fɔr ə ˈkɔrnər buð baɪ ðə ˈwɪndoʊ/",
-     "fastIpa": "/wʊdʒə kɛr fər ə ˈkɔrnər buð baɪ ðə ˈwɪndoʊ/",
-     "carefulSpeakerGuide": "Would you CARE for a COR-ner BOOTH by the WIN-dow?",
-     "fastSpeechFeatures": [
-      "'Would you' can palatalize to /wʊdʒə/, but formal service delivery often keeps it separate — register shows in the phonetics too.",
-      "Stress tours the seat's features: corner, booth, window."
-     ],
-     "intonationAndChunking": "Would you care for / a corner booth / by the window? ↗ — a gracious, unhurried rise.",
-     "keyDifference": "Fluent-but-formal delivery reduces little; the ceremony is the point, unlike the brisk counter formulas of the airport episodes."
-    },
-    "grammar": {
-     "structure": "Interrogative offer: modal 'Would' + subject 'you' + verb phrase 'care for' + object 'a corner booth' + locative modifier 'by the window'.",
-     "points": [
-      {
-       "label": "Register contrast",
-       "excerpt": "Would you care for",
-       "explanation": "Same function as 'What would you like' (flight episode) at a higher formality — the episode deliberately samples the steakhouse register."
-      },
-      {
-       "label": "Answering a request with a specific",
-       "excerpt": "a corner booth by the window",
-       "explanation": "She asked for a category ('a quiet place'); he answers with the best concrete member, then justifies it next line ('It's away from the bar')."
+      "focus": "away from the bar",
+      "analysis": {
+        "translation": "那个位置离吧台比较远。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural and clear everywhere; it gives the reason the booth will be quiet.",
+          "evidence": [
+            "\"away from\" naturally expresses distance from a source of noise.",
+            "\"the bar\" refers to the restaurant's drinks counter, a known noisy area."
+          ]
+        },
+        "terms": [
+          {
+            "term": "away from",
+            "chinese": "远离",
+            "ipa": "/əˈweɪ frʌm/",
+            "originalMeaning": "At a distance from something, often to avoid it; here it means the booth isn't near the noisy bar.",
+            "synonyms": [
+              "far from",
+              "removed from",
+              "not near"
+            ],
+            "antonyms": [
+              "next to",
+              "close to"
+            ],
+            "examples": [
+              "We rented a cabin away from the crowds.",
+              "Keep the medicine away from the kids."
+            ],
+            "historicalEvolution": "\"Away\" comes from Old English on weg, \"on the way\"; \"away from\" is long established."
+          },
+          {
+            "term": "the bar",
+            "chinese": "吧台",
+            "ipa": "/ðə ˈbɑr/",
+            "originalMeaning": "The counter where drinks are served in a restaurant or pub; here it is the noisy area to avoid.",
+            "synonyms": [
+              "bar area",
+              "counter"
+            ],
+            "antonyms": [
+              "dining room"
+            ],
+            "examples": [
+              "We had a drink at the bar while we waited for our table.",
+              "The bar gets loud during football games."
+            ],
+            "historicalEvolution": "From the barrier or counter separating staff from customers; the drinks sense dates from the sixteenth century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪts əˈweɪ frʌm ðə ˈbɑr/",
+          "fastIpa": "/ɪts əˈweɪ frəm ðə ˈbɑr/",
+          "carefulSpeakerGuide": "it's a-WAY / from the BAR.",
+          "fastSpeechFeatures": [
+            "\"from\": weak form [frəm].",
+            "\"It's away\": [ɪtsəˈweɪ], the /s/ linking into the next vowel.",
+            "\"bar\": rhotic GA [bɑr], with the /r/ fully pronounced."
+          ],
+          "intonationAndChunking": "It's a↗WAY / from the ↘BAR. Focus on \"away\" (the reassurance).",
+          "keyDifference": "Careful speech gives \"from\" a full vowel; fluent speech reduces it and links \"It's away.\""
+        },
+        "grammar": {
+          "structure": "Independent clause: subject \"It\" (the booth) + \"'s\" + adverbial complement \"away from the bar.\"",
+          "points": [
+            {
+              "label": "Be + adverbial of place",
+              "excerpt": "It's away from the bar",
+              "explanation": "\"It\" points back to the corner booth; the phrase after \"is\" says where it is located."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 wide shot inside a steakhouse showing a busy, lively bar in the far background and a calm, empty window booth in the foreground; warm evening lighting, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪts əˈweɪ frəm ðə ˈbɑr/"
       }
-     ]
     },
-    "naturalSpeechIpa": "/wʊdʒə kɛr fər ə ˈkɔrnər buð baɪ ðə ˈwɪndoʊ/",
-    "imagePrompt": "Photorealistic photo of a restaurant host on a headset call offering a caller the corner booth by the window, elegant steakhouse interior behind him, warm light, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "08",
-   "text": "It's away from the bar.",
-   "speaker": "接线员",
-   "ipa": "/ɪts əˈweɪ frəm ðə bɑr/",
-   "image": "rednote/live-lep063/08.webp",
-   "sourcePanels": [
-    13
-   ],
-   "focus": "away from the bar",
-   "analysis": {
-    "translation": "那个位置远离吧台。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the justification clause for the booth: it is quiet because it is away from the bar, the restaurant's noise source. 'Away from + place' is the distance phrase; the sentence shows how service staff sell a seat by naming what it is away from, not just what it is near.",
-     "evidence": [
-      "'away from' states separation — the selling point for quiet.",
-      "The referent 'It' is the booth from the previous line; the two lines form one offer unit."
-     ]
-    },
-    "terms": [
-     {
-      "term": "away from",
-      "chinese": "远离",
-      "ipa": "/əˈweɪ frəm/",
-      "originalMeaning": "The separation phrase: away from the bar / the kitchen / the door. In seating talk, value is often negative space — what the table is away from.",
-      "synonyms": [
-       "far from",
-       "nowhere near"
+    {
+      "id": "09",
+      "text": "That sounds great!",
+      "speaker": "Li",
+      "ipa": "/ðæʔ ˈsaʊnz ˈɡreɪt/",
+      "image": "rednote/live-lep063/09.webp",
+      "sourcePanels": [
+        15
       ],
-      "antonyms": [
-       "right next to",
-       "by (adjacent)"
-      ],
-      "examples": [
-       "It's away from the bar.",
-       "We sat away from the speakers."
-      ],
-      "historicalEvolution": "Away descends from Old English onweg, 'on (one's) way' — distance as departure; the phrase keeps that sense of removedness."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɪts əˈweɪ frəm ðə bɑr/",
-     "fastIpa": "/ɪts əˈweɪ frəm ðə bɑr/",
-     "carefulSpeakerGuide": "It's a-WAY from the BAR",
-     "fastSpeechFeatures": [
-      "Stress on 'away' and 'bar' — distance and the noise source.",
-      "A short, conclusive fall."
-     ],
-     "intonationAndChunking": "It's away from the bar ↘ — the reason delivered as a verdict.",
-     "keyDifference": "Careful and fluent forms match; the sentence is a compact justification."
-    },
-    "grammar": {
-     "structure": "Declarative: subject 'It' + copula + prepositional phrase 'away from the bar' as predicate.",
-     "points": [
-      {
-       "label": "Predicate preposition phrase",
-       "excerpt": "away from the bar",
-       "explanation": "Like 'on time' and 'on schedule' in the flight episodes, the predicate is a preposition phrase, not an adjective — English locates states with prepositions."
+      "focus": "sounds great",
+      "analysis": {
+        "translation": "听起来很棒！",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a very common, natural way to accept an offer; Americans use it constantly, often as \"Sounds great!\" with the subject dropped.",
+          "evidence": [
+            "\"That sounds great\" accepts a proposal enthusiastically.",
+            "\"sounds\" + adjective judges something you've heard about, not heard literally."
+          ]
+        },
+        "terms": [
+          {
+            "term": "sounds great",
+            "chinese": "听起来不错",
+            "ipa": "/ˈsaʊndz ˈɡreɪt/",
+            "originalMeaning": "A reply accepting or approving a plan or offer someone has described; here it accepts the corner booth.",
+            "synonyms": [
+              "sounds good",
+              "perfect",
+              "that works"
+            ],
+            "antonyms": [
+              "that doesn't work for me"
+            ],
+            "examples": [
+              "Dinner at eight? Sounds great.",
+              "A long weekend at the lake sounds great right now."
+            ],
+            "historicalEvolution": "\"Sound\" + adjective, meaning \"seem from what one hears,\" is recorded from the seventeenth century; the casual acceptance formula is modern."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈðæt ˈsaʊndz ˈɡreɪt/",
+          "fastIpa": "/ðæʔ ˈsaʊnz ˈɡreɪt/",
+          "carefulSpeakerGuide": "THAT sounds GREAT!",
+          "fastSpeechFeatures": [
+            "\"That\": the /t/ is glottalized before /s/, [ðæʔ].",
+            "\"sounds\": the /d/ drops between /n/ and /z/, [saʊnz].",
+            "\"great\": final /t/ unreleased."
+          ],
+          "intonationAndChunking": "That sounds ↘GREAT! One chunk with a high fall on \"great.\"",
+          "keyDifference": "Careful speech pronounces every consonant in \"sounds\"; fluent speech simplifies it to \"sounz.\""
+        },
+        "grammar": {
+          "structure": "Independent clause: subject \"That\" + linking verb \"sounds\" + adjective complement \"great.\"",
+          "points": [
+            {
+              "label": "Linking verb + adjective",
+              "excerpt": "sounds great",
+              "explanation": "\"Sound\" works like \"seem\" and takes an adjective, not an adverb: \"sounds great,\" not \"sounds greatly.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a young Asian man on a phone call breaking into a pleased smile and giving a small thumbs-up, at home in the evening; warm lamplight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðæʔ ˈsaʊnz ˈɡreɪt/"
       }
-     ]
     },
-    "naturalSpeechIpa": "/ɪts əˈweɪ frəm ðə bɑr/",
-    "imagePrompt": "Photorealistic photo of a quiet corner booth by a window in a steakhouse, far from the bar area visible in the distance, warm evening light, wide shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "09",
-   "text": "That sounds great!",
-   "speaker": "Li",
-   "ipa": "/ðət saʊndz ɡreɪt/",
-   "image": "rednote/live-lep063/09.webp",
-   "sourcePanels": [
-    15
-   ],
-   "focus": "sounds great",
-   "analysis": {
-    "translation": "那听起来太好了！",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the acceptance reaction, in the same 'sounds + adjective' family as the flight and zongzi episodes. On the phone it does extra work: with no face visible, the verbal reaction alone tells the operator his suggestion landed. Phone English leans harder on such audible responses.",
-     "evidence": [
-      "On the phone, reaction formulas replace nods — 'That sounds great' is an audible nod.",
-      "The demonstrative 'that' points at the just-described booth, heard but not seen — 'sounds', not 'looks', again matches the channel."
-     ]
-    },
-    "terms": [
-     {
-      "term": "sounds great",
-      "chinese": "听起来太棒了",
-      "ipa": "/saʊndz ɡreɪt/",
-      "originalMeaning": "The enthusiastic acceptance in the perception-verb family (sounds good < sounds great < sounds perfect). On the phone it is also a backchannel — proof of listening.",
-      "synonyms": [
-       "sounds perfect",
-       "sounds lovely"
+    {
+      "id": "10",
+      "text": "Is there anything else I need to know?",
+      "speaker": "Li",
+      "ipa": "/ɪz ðər ˈɛniθɪŋ ˈɛlsaɪ ˈnitə ˈnoʊ/",
+      "image": "rednote/live-lep063/10.webp",
+      "sourcePanels": [
+        16
       ],
-      "antonyms": [
-       "sounds noisy (for this seat, the deal-breaker)"
-      ],
-      "examples": [
-       "That sounds great!",
-       "A corner booth? That sounds great."
-      ],
-      "historicalEvolution": "Great descends from Old English grēat, 'large'; the approving sense 'excellent' is the modern colloquial layer the reaction uses."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ðæt saʊndz ɡreɪt/",
-     "fastIpa": "/ðət saʊndz ɡreɪt/",
-     "carefulSpeakerGuide": "That SOUNDS GREAT!",
-     "fastSpeechFeatures": [
-      "'That' lightens to /ðət/; the burst lands on 'great'.",
-      "Exclamatory fall, quick and bright — phone warmth."
-     ],
-     "intonationAndChunking": "That sounds great ↘! — delight in three beats.",
-     "keyDifference": "Fluent delivery is a single burst; careful delivery sounds like reading, which on the phone reads as doubt."
-    },
-    "grammar": {
-     "structure": "Exclamatory declarative: demonstrative subject 'That' + linking verb 'sounds' + adjective 'great'.",
-     "points": [
-      {
-       "label": "Channel-matched perception verb",
-       "excerpt": "sounds great",
-       "explanation": "The booth was described in words over the phone, so the praise verb is 'sounds' — the perception verb tracks how the information arrived, as with 'Juice sounds good' on the plane."
+      "focus": "anything else I need to know",
+      "analysis": {
+        "translation": "还有什么我需要知道的吗？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural and polite everywhere; a standard way to ask about rules or conditions before ending a call.",
+          "evidence": [
+            "\"anything else\" is the normal form in questions.",
+            "The relative clause \"I need to know\" attaches without \"that,\" as is usual in speech."
+          ]
+        },
+        "terms": [
+          {
+            "term": "anything else",
+            "chinese": "别的什么；还有什么",
+            "ipa": "/ˈɛniˌθɪŋ ˈɛls/",
+            "originalMeaning": "Any additional thing; used in questions and negatives; here it asks for further information.",
+            "synonyms": [
+              "anything more",
+              "any other thing"
+            ],
+            "antonyms": [
+              "nothing else"
+            ],
+            "examples": [
+              "Is there anything else you need from me before Friday?",
+              "I didn't buy anything else, just the milk."
+            ],
+            "historicalEvolution": "\"Else\" is Old English elles, \"otherwise\"; its use after \"anything\" is long established."
+          },
+          {
+            "term": "need to know",
+            "chinese": "需要知道",
+            "ipa": "/ˈnid tu ˈnoʊ/",
+            "originalMeaning": "To require information in order to act properly; here the caller asks about any conditions on the booking.",
+            "synonyms": [
+              "should know",
+              "ought to be aware of"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Here's what you need to know before your first day.",
+              "Is there anything I need to know about parking?"
+            ],
+            "historicalEvolution": "\"Need\" + to-infinitive is standard from Early Modern English; \"need-to-know\" as an adjective is a twentieth-century military term."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪz ðɛr ˈɛniˌθɪŋ ˈɛls aɪ ˈnid tu ˈnoʊ/",
+          "fastIpa": "/ɪz ðər ˈɛniθɪŋ ˈɛlsaɪ ˈnitə ˈnoʊ/",
+          "carefulSpeakerGuide": "is there AN-y-thing ELSE / I NEED to KNOW?",
+          "fastSpeechFeatures": [
+            "\"there\": weak form [ðər].",
+            "\"else I\": linked as [ˈɛlsaɪ].",
+            "\"need to\": /d/ + /t/ merge into one stop, [ˈnitə]."
+          ],
+          "intonationAndChunking": "Is there anything ↗ELSE / I need to ↗KNOW? Yes/no rise; focus on \"else.\"",
+          "keyDifference": "Careful speech separates \"need\" and \"to\"; fluent speech fuses them and links \"else I.\""
+        },
+        "grammar": {
+          "structure": "Existential yes/no question \"Is there anything else\" + reduced relative clause \"I need to know\" modifying \"anything else.\"",
+          "points": [
+            {
+              "label": "Existential there question",
+              "excerpt": "Is there anything else",
+              "explanation": "Inverted \"there is\" asks whether something exists; \"anything\" is used because it is a question."
+            },
+            {
+              "label": "Relative clause with omitted that",
+              "excerpt": "I need to know",
+              "explanation": "Modifies \"anything else\"; \"that\" is left out because \"anything\" is the object of \"know.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young man at a kitchen table on a phone call, pen hovering over a notepad as he asks a final question; warm evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪz ðər ˈɛniθɪŋ ˈɛlsaɪ ˈnitə ˈnoʊ/"
       }
-     ]
     },
-    "naturalSpeechIpa": "/ðət saʊndz ɡreɪt/",
-    "imagePrompt": "Photorealistic photo of a woman on the phone smiling as the restaurant offers her a great table, warm indoor light, close medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "10",
-   "text": "Is there anything else I need to know?",
-   "speaker": "Li",
-   "ipa": "/ɪz ðɛr ˈɛniθɪŋ ɛls aɪ nid tə noʊ/",
-   "image": "rednote/live-lep063/10.webp",
-   "sourcePanels": [
-    16
-   ],
-   "focus": "anything else I need to know",
-   "analysis": {
-    "translation": "还有什么其他我需要知道的吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the completeness check that experienced bookers ask before hanging up. 'Anything else I need to know?' invites the professional to volunteer the conditions the customer cannot guess — and it works: the operator immediately answers with the 15-minute hold policy, information she would never have known to ask about directly.",
-     "evidence": [
-      "The frame 'anything else I need to know?' is used with restaurants, hotels, clinics and landlords — anywhere a professional holds unwritten rules.",
-      "It appears verbatim on the episode's recap card — a certified takeaway phrase."
-     ]
-    },
-    "terms": [
-     {
-      "term": "anything else I need to know",
-      "chinese": "还有什么我需要知道的",
-      "ipa": "/ˈɛniˌθɪŋ ɛls aɪ nid tə noʊ/",
-      "originalMeaning": "A complete question formula: indefinite pronoun + 'else' + reduced relative clause 'I need to know'. It asks for unknown-unknowns — the policy details only the insider can list.",
-      "synonyms": [
-       "anything else I should know",
-       "what else should I know?"
+    {
+      "id": "11",
+      "text": "Wonderful. We'll hold your table for 15 minutes.",
+      "speaker": "接线员",
+      "ipa": "/ˈwʌndərfəl wəl ˈhoʊldʒər ˈteɪbəl fər ˈfɪftin ˈmɪnɪts/",
+      "image": "rednote/live-lep063/11.webp",
+      "sourcePanels": [
+        18
       ],
-      "antonyms": [],
-      "examples": [
-       "Is there anything else I need to know?",
-       "Before we sign — anything else I need to know?"
-      ],
-      "historicalEvolution": "Else descends from Old English elles, 'otherwise' — 'anything else' is literally 'anything otherwise'; the formula's relative clause drops 'that' as modern English allows."
-     },
-     {
-      "term": "need to know",
-      "chinese": "需要知道（的事项）",
-      "ipa": "/nid tə noʊ/",
-      "originalMeaning": "The necessity frame applied to information. Its noun twin is the bureaucratic 'need-to-know basis' — here it is simply the customer's checklist question.",
-      "synonyms": [
-       "should know",
-       "ought to know"
-      ],
-      "antonyms": [],
-      "examples": [
-       "Anything else I need to know?",
-       "You need to know they'll only hold it for 15 minutes."
-      ],
-      "historicalEvolution": "Need from Old English nēod, 'necessity' — the question asks what necessity requires her to know."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɪz ðɛr ˈɛniˌθɪŋ ɛls aɪ nid tu noʊ/",
-     "fastIpa": "/ɪz ðɛr ˈɛniθɪŋ ɛls aɪ nid tə noʊ/",
-     "carefulSpeakerGuide": "Is there ANY-thing ELSE I NEED to KNOW?",
-     "fastSpeechFeatures": [
-      "'need to' lightens to /nid tə/; the question's weight sits on 'else' and 'know'.",
-      "Existential 'there' is unstressed /ðɛr/."
-     ],
-     "intonationAndChunking": "Is there anything else / I need to know? ↗ — an open, inviting rise.",
-     "keyDifference": "Fluent delivery compresses the frame and slows on 'need to know' — the ask is about the unknown, so it is given room."
-    },
-    "grammar": {
-     "structure": "Existential yes–no question: 'Is there' + subject 'anything else' + reduced relative clause '(that) I need to know' modifying 'anything'.",
-     "points": [
-      {
-       "label": "Existential 'there' question",
-       "excerpt": "Is there anything else",
-       "explanation": "'Is there…?' asks whether something exists in the situation — here, further facts. It is the right frame when you cannot name the thing you are asking about."
-      },
-      {
-       "label": "Zero relative pronoun",
-       "excerpt": "anything else I need to know",
-       "explanation": "The object relative 'that' deletes after indefinite pronouns: 'anything (that) I need to know' — standard in speech and writing alike."
+      "focus": "hold your table",
+      "analysis": {
+        "translation": "好的。我们会为您保留座位十五分钟。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural restaurant-staff English; \"hold your table\" is exactly how American hosts describe their grace period.",
+          "evidence": [
+            "\"Wonderful\" is a common upbeat service acknowledgment.",
+            "\"hold your table\" is the standard phrase for keeping a reservation open.",
+            "\"for 15 minutes\" states the length of time with \"for.\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "hold a table",
+            "chinese": "保留座位",
+            "ipa": "/ˈhoʊld ə ˈteɪbəl/",
+            "originalMeaning": "To keep a reserved table available and not give it to someone else; here it states how long the restaurant will wait.",
+            "synonyms": [
+              "save a table",
+              "keep a table"
+            ],
+            "antonyms": [
+              "give away the table",
+              "release the reservation"
+            ],
+            "examples": [
+              "They'll only hold the table for ten minutes on weekends.",
+              "Can you hold a table for us? We're running late."
+            ],
+            "historicalEvolution": "\"Hold\" in the sense \"keep in reserve\" is old; its use with reservations is twentieth-century."
+          },
+          {
+            "term": "wonderful (as acknowledgment)",
+            "chinese": "好的；太好了",
+            "ipa": "/ˈwʌndərfəl/",
+            "originalMeaning": "Literally \"excellent,\" but in service talk often a warm \"OK, got it\"; here the host acknowledges the question before answering.",
+            "synonyms": [
+              "great",
+              "perfect",
+              "excellent"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Wonderful, I'll send the confirmation email now.",
+              "\"I'll take the blue one.\" \"Wonderful choice.\""
+            ],
+            "historicalEvolution": "Old English wundorfull, \"full of wonder\"; the weakened sense \"very good\" is long established."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈwʌndərfəl | wil ˈhoʊld jʊr ˈteɪbəl fɔr ˌfɪfˈtin ˈmɪnɪts/",
+          "fastIpa": "/ˈwʌndərfəl wəl ˈhoʊldʒər ˈteɪbəl fər ˈfɪftin ˈmɪnɪts/",
+          "carefulSpeakerGuide": "WON-der-ful. / we'll HOLD your TA-ble / for fif-TEEN MIN-utes.",
+          "fastSpeechFeatures": [
+            "\"hold your\": /d/ + /j/ become [dʒ], [ˈhoʊldʒər].",
+            "\"fifteen minutes\": stress shifts to the first syllable before a stressed noun, FIF-teen MIN-utes.",
+            "\"We'll\": reduced to [wəl].",
+            "\"for\": weak form [fər]."
+          ],
+          "intonationAndChunking": "↘WONderful. / We'll hold your ↗TAble / for FIFteen ↘MINutes. Focus on \"fifteen minutes.\"",
+          "keyDifference": "Careful speech keeps \"hold your\" apart and stresses \"fifTEEN\"; fluent speech merges \"holdjer\" and shifts to \"FIFteen MINutes.\""
+        },
+        "grammar": {
+          "structure": "One-word acknowledgment \"Wonderful.\" + independent clause: subject \"We\" + \"'ll hold\" + object \"your table\" + duration phrase \"for 15 minutes.\"",
+          "points": [
+            {
+              "label": "Will for a promise",
+              "excerpt": "We'll hold your table",
+              "explanation": "\"Will\" states the restaurant's commitment; present simple \"We hold tables\" would describe general policy instead."
+            },
+            {
+              "label": "For + duration",
+              "excerpt": "for 15 minutes",
+              "explanation": "\"For\" gives the length of time; \"in 15 minutes\" would mean starting after 15 minutes."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a restaurant host on the phone placing a small reserved card on a window booth table while glancing at her wristwatch; warm evening ambient light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwʌndərfəl wəl ˈhoʊldʒər ˈteɪbəl fər ˈfɪftin ˈmɪnɪts/"
       }
-     ]
     },
-    "naturalSpeechIpa": "/ɪz ðɛr ˈɛniθɪŋ ɛls aɪ nid tə noʊ/",
-    "imagePrompt": "Photorealistic photo of a woman on the phone asking a restaurant host if there is anything else she needs to know before confirming her booking, warm indoor light, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "11",
-   "text": "Wonderful. We'll hold your table for 15 minutes.",
-   "speaker": "接线员",
-   "ipa": "/ˈwʌndərfəl wil hoʊld jər ˈteɪbəl fər ˈfɪfˈtin ˈmɪnəts/",
-   "image": "rednote/live-lep063/11.webp",
-   "sourcePanels": [
-    18
-   ],
-   "focus": "hold your table",
-   "analysis": {
-    "translation": "好的。我们会为您留位 15 分钟。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the policy answer her question was fishing for. 'We'll hold your table for 15 minutes' states the grace period restaurants give late parties. 'Hold' here is the reservation sense: keep the table unassigned, waiting. The warm opener 'Wonderful' is upscale-service varnish on a rule announcement.",
-     "evidence": [
-      "'hold a table' is the restaurant collocation — the table is kept, not physically held.",
-      "A stated grace period ('for 15 minutes') is standard US restaurant practice; after it, the table may be released."
-     ]
-    },
-    "terms": [
-     {
-      "term": "hold your table",
-      "chinese": "为您保留座位",
-      "ipa": "/hoʊld jər ˈteɪbəl/",
-      "originalMeaning": "'Hold + thing + for + person/time': hold your table for 15 minutes, hold the room for a day. The same verb holds places in lines (previous episode) and tables here — keeping something reserved against other claimants.",
-      "synonyms": [
-       "keep your table",
-       "save your table"
+    {
+      "id": "12",
+      "text": "If you're running behind, just give us a ring.",
+      "speaker": "接线员",
+      "ipa": "/ɪf jər ˈrʌnɪn bəˈhaɪnd dʒəs ˈɡɪvəsə ˈrɪŋ/",
+      "image": "rednote/live-lep063/12.webp",
+      "sourcePanels": [
+        20,
+        21
       ],
-      "antonyms": [
-       "release your table",
-       "give away your table"
-      ],
-      "examples": [
-       "We'll hold your table for 15 minutes.",
-       "They held our table even though we were late."
-      ],
-      "historicalEvolution": "Hold descends from Old English healdan, 'to guard, keep' — the reservation sense is the guarding sense in modern dress."
-     },
-     {
-      "term": "wonderful",
-      "chinese": "太好了（服务用语的热情开场）",
-      "ipa": "/ˈwʌndərfəl/",
-      "originalMeaning": "As a response word in formal service, 'Wonderful' upgrades 'Great' — the steakhouse register again. It acknowledges the customer's question before the policy is stated.",
-      "synonyms": [
-       "great",
-       "perfect (counter register)"
-      ],
-      "antonyms": [],
-      "examples": [
-       "Wonderful. We'll hold your table for 15 minutes.",
-       "Wonderful — see you at seven."
-      ],
-      "historicalEvolution": "Wonderful is wonder + -ful, 'full of wonder' (Old English wundor, a marvel) — enthusiasm fossilized into a service formula."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈwʌndərfəl wil hoʊld jɔr ˈteɪbəl fɔr ˈfɪfˈtin ˈmɪnəts/",
-     "fastIpa": "/ˈwʌndərfəl wil hoʊld jər ˈteɪbəl fər ˈfɪfˈtin ˈmɪnəts/",
-     "carefulSpeakerGuide": "WON-der-ful. We'll HOLD your TA-ble for FIF-teen MIN-utes.",
-     "fastSpeechFeatures": [
-      "'fifteen' stresses its second syllable here — 'fifTEEN' — distinguishing it from 'fifty' /ˈfɪfti/, a classic phone-booking trap.",
-      "'for' reduces to /fər/; the time span stays crisp."
-     ],
-     "intonationAndChunking": "Wonderful ↘. / We'll hold your table / for 15 minutes ↘ — warmth, then the rule with its number clear.",
-     "keyDifference": "Fluent delivery lightens the frame but never the number: on the phone, 'fifteen' vs 'fifty' is money-and-table information."
-    },
-    "grammar": {
-     "structure": "Response word 'Wonderful' + declarative 'We'll hold your table for 15 minutes' (contracted future + verb 'hold' + object + duration phrase).",
-     "points": [
-      {
-       "label": "Duration 'for'",
-       "excerpt": "for 15 minutes",
-       "explanation": "The hold's length is a 'for' phrase — duration, not deadline. Contrast 'until 7:15' (a point) — restaurants state grace as duration."
-      },
-      {
-       "label": "Future 'we'll' as institutional promise",
-       "excerpt": "We'll hold your table",
-       "explanation": "The operator's 'we' is the restaurant, not himself — the institutional voice that makes the promise binding."
+      "focus": "running behind",
+      "analysis": {
+        "translation": "如果您要晚到，给我们打个电话就行。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural and friendly; \"running behind\" is very common in American speech, while \"give us a ring\" is understood and used but sounds slightly British or folksy — \"just give us a call\" is the American default.",
+          "evidence": [
+            "\"running behind\" is the usual informal American phrase for being late.",
+            "\"give us a ring\" is more frequent in British English; Americans more often say \"give us a call.\"",
+            "\"just\" softens the instruction into a friendly invitation."
+          ]
+        },
+        "terms": [
+          {
+            "term": "run behind",
+            "chinese": "晚了；落后于计划",
+            "ipa": "/ˈrʌn bɪˈhaɪnd/",
+            "originalMeaning": "To be late or behind schedule; here it means arriving after the reservation time.",
+            "synonyms": [
+              "run late",
+              "be behind schedule"
+            ],
+            "antonyms": [
+              "be on time",
+              "run ahead of schedule"
+            ],
+            "examples": [
+              "Sorry, I'm running about ten minutes behind.",
+              "The doctor's running behind, so expect a wait."
+            ],
+            "historicalEvolution": "Built on \"run\" in the sense \"proceed\" and \"behind\" as \"later than planned\"; the progressive \"running behind\" is a modern everyday idiom."
+          },
+          {
+            "term": "give someone a ring",
+            "chinese": "给某人打个电话",
+            "ipa": "/ˈɡɪv ˌsʌmwʌn ə ˈrɪŋ/",
+            "originalMeaning": "To phone someone; literally \"ring\" is the sound of a telephone bell, not jewelry; here the host invites a call if the caller is late.",
+            "synonyms": [
+              "give someone a call",
+              "call",
+              "phone"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Give me a ring when you land.",
+              "I'll give the landlord a ring about the leak."
+            ],
+            "historicalEvolution": "From the ringing bell of early telephones, recorded from the early twentieth century; more common in British English today."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪf jʊr ˈrʌnɪŋ bɪˈhaɪnd | ˈdʒʌst ˈɡɪv ʌs ə ˈrɪŋ/",
+          "fastIpa": "/ɪf jər ˈrʌnɪn bəˈhaɪnd dʒəs ˈɡɪvəsə ˈrɪŋ/",
+          "carefulSpeakerGuide": "if you're RUN-ning be-HIND, / just GIVE us a RING.",
+          "fastSpeechFeatures": [
+            "\"you're\": weak form [jər].",
+            "\"just give\": /t/ drops between /s/ and /ɡ/, [dʒəs ˈɡɪv].",
+            "\"give us a\": linked as [ˈɡɪvəsə].",
+            "\"running\": [ˈrʌnɪn] in casual speech."
+          ],
+          "intonationAndChunking": "If you're running be↗HIND, / just give us a ↘RING. Rise on the condition, fall on the instruction; focus on \"ring.\"",
+          "keyDifference": "Careful speech releases the /t/ in \"just\" and separates \"give us a\"; fluent speech drops the /t/ and blends \"givusa.\""
+        },
+        "grammar": {
+          "structure": "Conditional clause \"If you're running behind,\" + main imperative clause \"just give us a ring.\"",
+          "points": [
+            {
+              "label": "Present progressive in an if-clause",
+              "excerpt": "If you're running behind",
+              "explanation": "The progressive describes a situation in progress at that future moment; present tense is used after \"if\" for future conditions."
+            },
+            {
+              "label": "Imperative with softener",
+              "excerpt": "just give us a ring",
+              "explanation": "The bare imperative gives an instruction; \"just\" makes it sound easy and friendly rather than a command."
+            },
+            {
+              "label": "Double object",
+              "excerpt": "give us a ring",
+              "explanation": "Indirect object \"us\" comes before direct object \"a ring\"; \"give a ring to us\" is possible but stiff."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a man in a car stuck in evening traffic, holding his phone to his ear with an apologetic expression, taillights glowing ahead; natural dusk light through the windshield. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪf jər ˈrʌnɪn bəˈhaɪnd dʒəs ˈɡɪvəsə ˈrɪŋ/"
       }
-     ]
     },
-    "naturalSpeechIpa": "/ˈwʌndərfəl wil hoʊld jər ˈteɪbəl fər ˈfɪfˈtin ˈmɪnəts/",
-    "imagePrompt": "Photorealistic photo of a restaurant host on a headset call assuring a caller they will hold her table for fifteen minutes, reservation book on the stand, warm light, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "12",
-   "text": "If you're running behind, just give us a ring.",
-   "speaker": "接线员",
-   "ipa": "/ɪf jər ˈrʌnɪŋ bɪˈhaɪnd dʒəs ɡɪv ʌs ə rɪŋ/",
-   "image": "rednote/live-lep063/12.webp",
-   "sourcePanels": [
-    20,
-    21
-   ],
-   "focus": "running behind",
-   "analysis": {
-    "translation": "如果您要迟到了，就给我们打个电话。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the condition attached to the hold policy, and the episode's idiom lesson. 'Running behind' means being late relative to schedule, and 'give us a ring' means phone us — the idiom the customer famously mishears as jewelry in the next lines. The caption splits the sentence at the comma ('If you're running behind,' / 'just give us a ring.'); joined, it is one conditional.",
-     "evidence": [
-      "'running behind' is the schedule-lateness phrase for people, flights and projects alike.",
-      "'give someone a ring' = call them — British in origin, fully understood and used in the US, as this American scene shows."
-     ]
-    },
-    "terms": [
-     {
-      "term": "running behind",
-      "chinese": "迟到了；落后于进度",
-      "ipa": "/ˈrʌnɪŋ bɪˈhaɪnd/",
-      "originalMeaning": "Behind schedule: the person or project trails its timetable. Family: 'running late' (more common for people), 'falling behind' (progressively worse).",
-      "synonyms": [
-       "running late",
-       "behind schedule"
+    {
+      "id": "13",
+      "text": "Give a ring?",
+      "speaker": "Li",
+      "ipa": "/ˈɡɪvə ˈrɪŋ/",
+      "image": "rednote/live-lep063/13.webp",
+      "sourcePanels": [
+        22
       ],
-      "antonyms": [
-       "running ahead (of schedule)",
-       "right on time"
-      ],
-      "examples": [
-       "If you're running behind, just give us a ring.",
-       "The meeting is running behind by twenty minutes."
-      ],
-      "historicalEvolution": "Behind is the old compound be-hindan, 'at the back' — the schedule imagined as a moving line you trail."
-     },
-     {
-      "term": "give us a ring",
-      "chinese": "给我们打个电话",
-      "ipa": "/ɡɪv ʌs ə rɪŋ/",
-      "originalMeaning": "The telephone idiom: a 'ring' is one call, named for the bell of old telephones. 'Give me a ring', 'give us a ring' — the restaurant's invitation to call ahead.",
-      "synonyms": [
-       "give us a call",
-       "call us"
-      ],
-      "antonyms": [],
-      "examples": [
-       "Just give us a ring.",
-       "Give me a ring when you land."
-      ],
-      "historicalEvolution": "Ring for a phone call comes from the literal bell rung by early telephones; the idiom survived the bell by a century."
-     },
-     {
-      "term": "just",
-      "chinese": "就……就行（弱化祈使）",
-      "ipa": "/dʒʌst/",
-      "originalMeaning": "The minimizing adverb again (as in 'just be careful'): it shrinks the requested action to something trivial — one quick call saves the table.",
-      "synonyms": [
-       "simply",
-       "only (in similar frames)"
-      ],
-      "antonyms": [],
-      "examples": [
-       "Just give us a ring.",
-       "Just text me if you're late."
-      ],
-      "historicalEvolution": "Just the minimizer descends from Latin iustus via French juste, 'exactly, only' — precision worn into softness."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɪf jɔr ˈrʌnɪŋ bɪˈhaɪnd dʒʌst ɡɪv ʌs ə rɪŋ/",
-     "fastIpa": "/ɪf jər ˈrʌnɪŋ bɪˈhaɪnd dʒəs ɡɪv ʌs ə rɪŋ/",
-     "carefulSpeakerGuide": "If you're RUN-ning be-HIND, just GIVE us a RING",
-     "fastSpeechFeatures": [
-      "'just' reduces to /dʒəs/; 'you're' to /jər/.",
-      "Two stress peaks: 'running behind' (the condition) and 'ring' (the remedy)."
-     ],
-     "intonationAndChunking": "If you're running behind ↗, / just give us a ring ↘ — condition rises, instruction falls.",
-     "keyDifference": "Fluent delivery clips the softeners and keeps the idiom 'give us a ring' whole — it is the sentence's teaching payload."
-    },
-    "grammar": {
-     "structure": "Conditional sentence: if-clause 'If you're running behind' (present continuous) + imperative main clause 'just give us a ring' (minimizer + verb + indirect object 'us' + object 'a ring').",
-     "points": [
-      {
-       "label": "Present continuous in the if-clause",
-       "excerpt": "If you're running behind",
-       "explanation": "The continuous presents lateness as a developing situation on the night itself — not a general truth ('If you run behind' would sound habitual)."
-      },
-      {
-       "label": "Double-object idiom",
-       "excerpt": "give us a ring",
-       "explanation": "'Give + person + a ring' — the call as a gift-object handed over; the idiom's grammar is the ordinary double-object pattern in costume."
+      "focus": "Give a ring",
+      "analysis": {
+        "translation": "打个……戒指？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural confused echo question, the way any speaker repeats an unfamiliar phrase; a native would usually keep the pronoun (\"Give you a ring?\").",
+          "evidence": [
+            "Echo questions repeat the puzzling words with a rising tone.",
+            "Dropping \"you\" shows the speaker is quoting the bare phrase, not using it."
+          ]
+        },
+        "terms": [
+          {
+            "term": "give someone a ring",
+            "chinese": "给某人打电话",
+            "ipa": "/ˈɡɪv ˌsʌmwʌn ə ˈrɪŋ/",
+            "originalMeaning": "To phone someone; the caller is puzzled because \"ring\" also means a piece of jewelry.",
+            "synonyms": [
+              "give someone a call",
+              "phone someone"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Give your mom a ring — she's been worried.",
+              "I'll give you a ring after lunch."
+            ],
+            "historicalEvolution": "From the ringing of telephone bells, early twentieth century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɡɪv ə ˈrɪŋ/",
+          "fastIpa": "/ˈɡɪvə ˈrɪŋ/",
+          "carefulSpeakerGuide": "GIVE a RING?",
+          "fastSpeechFeatures": [
+            "\"give a\": linked as [ˈɡɪvə].",
+            "\"ring\": ends in [ŋ] with no [ɡ] release."
+          ],
+          "intonationAndChunking": "Give a ↗RING? Sharp rise on \"ring\" signals puzzlement.",
+          "keyDifference": "Careful speech separates \"give\" and \"a\"; fluent speech links them and puts a high rise on \"ring.\""
+        },
+        "grammar": {
+          "structure": "Echo question repeating a verb phrase, \"Give a ring?\", with the indirect object omitted.",
+          "points": [
+            {
+              "label": "Echo question",
+              "excerpt": "Give a ring?",
+              "explanation": "Repeats the other speaker's words with rising pitch to show surprise or ask for clarification."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a young Asian man on a phone call, brow furrowed and head tilted in confusion, glancing at a ring on his own finger; soft indoor evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡɪvə ˈrɪŋ/"
       }
-     ]
     },
-    "naturalSpeechIpa": "/ɪf jər ˈrʌnɪŋ bɪˈhaɪnd dʒəs ɡɪv ʌs ə rɪŋ/",
-    "imagePrompt": "Photorealistic photo of a restaurant host on a headset call telling a customer to give them a ring if she is running behind, warm restaurant light, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "13",
-   "text": "Give a ring?",
-   "speaker": "Li",
-   "ipa": "/ɡɪv ə rɪŋ/",
-   "image": "rednote/live-lep063/13.webp",
-   "sourcePanels": [
-    22
-   ],
-   "focus": "Give a ring",
-   "analysis": {
-    "translation": "给个戒指？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — as a misunderstanding echo, and deliberately wrong: Li hears the idiom literally and pictures jewelry. The episode's joke is a teaching device — her red-captioned echo ('Give a ring?' with the Chinese caption 给个戒指？) isolates the idiom so the operator can define it next line. The card preserves the echo because recognizing this failure mode is how learners stop fearing idioms.",
-     "evidence": [
-      "Echoing an idiom with rising intonation is the honest way to flag non-understanding.",
-      "The literal reading (ring = jewelry) is the trap: idioms must be checked as wholes, not word by word."
-     ]
-    },
-    "terms": [
-     {
-      "term": "ring",
-      "chinese": "戒指；一通电话（习语中）",
-      "ipa": "/rɪŋ/",
-      "originalMeaning": "The noun's two lives: a circular band for a finger, and (in 'give a ring') a phone call. Context decides — after 'give us', in a lateness discussion, only the call reading survives.",
-      "synonyms": [
-       "band (jewelry, formal)",
-       "call (the idiom's meaning)"
+    {
+      "id": "14",
+      "text": "What does that mean?",
+      "speaker": "Li",
+      "ipa": "/ˈwʌɾəz ˈðæt ˈmin/",
+      "image": "rednote/live-lep063/14.webp",
+      "sourcePanels": [
+        24
       ],
-      "antonyms": [],
-      "examples": [
-       "Give a ring?",
-       "She wears a ring on her left hand."
-      ],
-      "historicalEvolution": "The jewelry word is Old English hring, 'circle'; the call sense is a 20th-century metonym from the telephone bell — same sound-shape, unrelated histories that collided."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɡɪv ə rɪŋ/",
-     "fastIpa": "/ɡɪv ə rɪŋ/",
-     "carefulSpeakerGuide": "Give a RING?",
-     "fastSpeechFeatures": [
-      "A steep, puzzled rise — the intonation of a double-take.",
-      "The fragment is delivered slowly, word by word, because she is parsing it literally."
-     ],
-     "intonationAndChunking": "Give a ring? ↗↗ — disbelief rising.",
-     "keyDifference": "No reduction: confusion articulates. Compare the operator's smooth 'give us a ring' in the previous line."
-    },
-    "grammar": {
-     "structure": "Elliptical echo question: verb phrase fragment 'Give a ring?' repeated (minus its object 'us') from the operator's sentence, with question intonation.",
-     "points": [
-      {
-       "label": "Echo for repair",
-       "excerpt": "Give a ring",
-       "explanation": "Like the taxi driver's 'Let you down?', the echo isolates the failing chunk. The pattern to copy: repeat the idiom, rise, wait for the definition."
+      "focus": "What does that mean",
+      "analysis": {
+        "translation": "那是什么意思？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — the standard, natural way to ask for the meaning of something just said.",
+          "evidence": [
+            "\"What does that mean?\" uses do-support for the question correctly.",
+            "\"that\" points back to the phrase just heard."
+          ]
+        },
+        "terms": [
+          {
+            "term": "What does that mean?",
+            "chinese": "那是什么意思？",
+            "ipa": "/ˈwʌt dəz ˈðæt ˈmin/",
+            "originalMeaning": "A question asking for the meaning of a word, phrase, or remark; with stress on \"that\" it can also challenge a remark; here it is a sincere request.",
+            "synonyms": [
+              "What do you mean?",
+              "What's that mean?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The sign says \"no loitering\" — what does that mean?",
+              "\"We'll see.\" What does that mean?"
+            ],
+            "historicalEvolution": "Built on \"mean\" from Old English mænan, \"intend, signify\"; do-support in questions became standard in Early Modern English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈwʌt dʌz ˈðæt ˈmin/",
+          "fastIpa": "/ˈwʌɾəz ˈðæt ˈmin/",
+          "carefulSpeakerGuide": "WHAT does THAT MEAN?",
+          "fastSpeechFeatures": [
+            "\"What does\": the /t/ flaps and \"does\" reduces, [ˈwʌɾəz].",
+            "\"that mean\": the /t/ is unreleased before /m/."
+          ],
+          "intonationAndChunking": "What does that ↘MEAN? Wh-question fall; focus on \"mean.\"",
+          "keyDifference": "Careful speech pronounces \"does\" fully; fluent speech collapses \"what does\" to \"whuddz.\""
+        },
+        "grammar": {
+          "structure": "Wh-question: \"What\" (object) + auxiliary \"does\" + subject \"that\" + main verb \"mean.\"",
+          "points": [
+            {
+              "label": "Do-support in a wh-question",
+              "excerpt": "What does that mean",
+              "explanation": "\"Does\" carries tense and agreement, so \"mean\" stays bare; \"What that means?\" is not a question form."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a young man on a phone call, palm up in a questioning gesture, looking puzzled in a softly lit apartment. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwʌɾəz ˈðæt ˈmin/"
       }
-     ]
     },
-    "naturalSpeechIpa": "/ɡɪv ə rɪŋ/",
-    "imagePrompt": "Photorealistic photo of a puzzled woman on the phone repeating an idiom she misunderstood, imagining a jewelry ring, warm indoor light, close medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "14",
-   "text": "What does that mean?",
-   "speaker": "Li",
-   "ipa": "/ˈwʌdəz ðæt min/",
-   "image": "rednote/live-lep063/14.webp",
-   "sourcePanels": [
-    24
-   ],
-   "focus": "What does that mean",
-   "analysis": {
-    "translation": "那是什么意思？",
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "Yes — 'What does that mean?' is the standard, polite way to ask about an unfamiliar expression in any English-speaking setting. Li uses it the moment 'give us a ring' confuses her, and it is the safest clarification question a learner can carry.",
-     "evidence": [
-      "'That' points back at the phrase just heard — here, 'give us a ring'.",
-      "The question asks about meaning, not repetition; for repetition Americans say 'Could you say that again?'.",
-      "It works for single words, idioms and whole statements alike."
-     ]
-    },
-    "terms": [
-     {
-      "term": "What does that mean?",
-      "chinese": "那是什么意思？（请人解释说法）",
-      "ipa": "/wʌt dəz ðæt min/",
-      "originalMeaning": "The all-purpose request for an explanation of a word or phrase just used. 'That' refers to whatever was said; the answer usually gives a plain-English equivalent, as the operator does next.",
-      "synonyms": [
-       "What do you mean by that?",
-       "How do you mean that?"
+    {
+      "id": "15",
+      "text": "Give someone a ring just means give them a call.",
+      "speaker": "接线员",
+      "ipa": "/ˈɡɪv ˈsʌmwənə ˈrɪŋ dʒəs ˈminz ˈɡɪvəmə ˈkɔl/",
+      "image": "rednote/live-lep063/15.webp",
+      "sourcePanels": [
+        25
       ],
-      "antonyms": [],
-      "examples": [
-       "'Give me a ring' — what does that mean?",
-       "What does 'running behind' mean?"
-      ],
-      "historicalEvolution": "Mean in the sense 'signify' comes from Old English mǣnan; this question formula has been the language learner's standard tool since the early modern period."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/wʌt dʌz ðæt min/",
-     "fastIpa": "/ˈwʌdəz ðæt min/",
-     "carefulSpeakerGuide": "WHAT does THAT MEAN?",
-     "fastSpeechFeatures": [
-      "'What does' compresses to /ˈwʌdəz/ in fluent speech.",
-      "Stress lands on 'mean', the word carrying the request."
-     ],
-     "intonationAndChunking": "What does that mean? ↗ — a genuine information question, rising.",
-     "keyDifference": "Careful delivery separates 'what / does'; fluent delivery fuses them into /ˈwʌdəz/."
-    },
-    "naturalSpeechIpa": "/ˈwʌdəz ðæt min/",
-    "grammar": {
-     "structure": "Wh-question: 'What' (object of 'mean') + auxiliary 'does' + subject 'that' + base verb 'mean'.",
-     "points": [
-      {
-       "label": "Do-support in questions",
-       "excerpt": "What does that mean",
-       "explanation": "The auxiliary 'does' carries the tense so 'mean' stays in its base form; 'that' is the subject and refers to the idiom in the previous turn."
+      "focus": "give them a call",
+      "analysis": {
+        "translation": "“给某人一个 ring”就是给他打个电话的意思。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural spoken explanation; in writing the quoted phrase would be set off (\"'Give someone a ring' just means 'give them a call'\").",
+          "evidence": [
+            "A quoted phrase can serve as the subject of \"means.\"",
+            "\"just\" here means \"simply,\" reassuring the listener.",
+            "\"give them a call\" uses singular \"them\" for \"someone,\" standard in modern American English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "give someone a call",
+            "chinese": "给某人打电话",
+            "ipa": "/ˈɡɪv ˌsʌmwʌn ə ˈkɔl/",
+            "originalMeaning": "To phone someone; the everyday American way to say it, used here to explain \"give someone a ring.\"",
+            "synonyms": [
+              "call someone",
+              "give someone a ring",
+              "reach out to someone"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Give me a call if the package doesn't show up.",
+              "I'll give the plumber a call tomorrow morning."
+            ],
+            "historicalEvolution": "\"Call\" for a telephone conversation dates from the late nineteenth century, soon after the phone's invention."
+          },
+          {
+            "term": "just means",
+            "chinese": "就是……的意思",
+            "ipa": "/ˈdʒʌst ˈminz/",
+            "originalMeaning": "\"Simply means\"; used to make an explanation sound easy; here it introduces the plain meaning of the idiom.",
+            "synonyms": [
+              "simply means",
+              "basically means"
+            ],
+            "antonyms": [],
+            "examples": [
+              "\"TBD\" just means it hasn't been decided yet.",
+              "A yellow light just means slow down and get ready to stop."
+            ],
+            "historicalEvolution": "\"Just\" in the sense \"simply, merely\" developed in Early Modern English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɡɪv ˈsʌmˌwʌn ə ˈrɪŋ | ˈdʒʌst ˈminz | ˈɡɪv ðɛm ə ˈkɔl/",
+          "fastIpa": "/ˈɡɪv ˈsʌmwənə ˈrɪŋ dʒəs ˈminz ˈɡɪvəmə ˈkɔl/",
+          "carefulSpeakerGuide": "GIVE someone a RING / just MEANS / GIVE them a CALL.",
+          "fastSpeechFeatures": [
+            "\"someone a\": linked and reduced, [ˈsʌmwənə].",
+            "\"just means\": the /t/ drops before /m/, [dʒəs ˈminz].",
+            "\"give them a\": \"them\" reduces to [əm], [ˈɡɪvəmə]."
+          ],
+          "intonationAndChunking": "Give someone a ↗RING / just means / give them a ↘CALL. Contrast stress on \"ring\" and \"call.\"",
+          "keyDifference": "Careful speech says \"them\" with [ð]; fluent speech reduces it to \"em\" and contrasts \"ring\" with \"call.\""
+        },
+        "grammar": {
+          "structure": "Subject: quoted phrase \"Give someone a ring\" + adverb \"just\" + verb \"means\" + quoted complement \"give them a call.\"",
+          "points": [
+            {
+              "label": "Phrase used as subject (mention)",
+              "excerpt": "Give someone a ring just means",
+              "explanation": "The phrase is talked about rather than used, so it acts as a singular noun subject and takes \"means.\""
+            },
+            {
+              "label": "Singular they",
+              "excerpt": "give them a call",
+              "explanation": "\"Them\" refers back to \"someone\" without specifying gender, the normal modern choice."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a friendly restaurant host on the phone, smiling and miming a phone with thumb and pinky beside her ear as she explains; warm evening interior light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡɪv ˈsʌmwənə ˈrɪŋ dʒəs ˈminz ˈɡɪvəmə ˈkɔl/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman on the phone with a puzzled expression asking what an expression means, notebook open in front of her, soft indoor light, medium shot, no text, no logos."
-   }
-  },
-  {
-   "id": "15",
-   "text": "Give someone a ring just means give them a call.",
-   "speaker": "接线员",
-   "ipa": "/ɡɪv ˈsʌmwʌn ə rɪŋ dʒəs minz ɡɪv ðəm ə kɔl/",
-   "image": "rednote/live-lep063/15.webp",
-   "sourcePanels": [
-    25
-   ],
-   "focus": "give them a call",
-   "analysis": {
-    "translation": "“Give someone a ring”就是给某人打电话的意思。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the operator's dictionary-style definition, and a template worth stealing: 'X just means Y'. He even generalizes the idiom with the placeholder 'someone' ('Give someone a ring') — the form in which idioms are listed in dictionaries and on the episode's recap card — then defines it with the plain synonym 'give them a call'.",
-     "evidence": [
-      "'X just means Y' is the plainest definition frame in spoken English.",
-      "Idioms are cited with 'someone/something' placeholders: give someone a ring, hold someone's place."
-     ]
-    },
-    "terms": [
-     {
-      "term": "give someone a call",
-      "chinese": "给某人打个电话",
-      "ipa": "/ɡɪv ˈsʌmwʌn ə kɔl/",
-      "originalMeaning": "The plain-English equivalent of the idiom — the definition itself. 'Call' as a noun ('a call') is the neutral word the idiom decorates.",
-      "synonyms": [
-       "call someone",
-       "phone someone (less common in the US)"
+    {
+      "id": "16",
+      "text": "Ah, I see!",
+      "speaker": "Li",
+      "ipa": "/ˈɑ aɪ ˈsi/",
+      "image": "rednote/live-lep063/16.webp",
+      "sourcePanels": [
+        27
       ],
-      "antonyms": [],
-      "examples": [
-       "Give someone a ring just means give them a call.",
-       "Give me a call when you're free."
-      ],
-      "historicalEvolution": "Call descends from Old Norse kalla, 'to shout, summon' — the telephone call kept the summoning sense."
-     },
-     {
-      "term": "just means",
-      "chinese": "就是……的意思",
-      "ipa": "/dʒʌst minz/",
-      "originalMeaning": "The definition frame with minimizer 'just': it tells the listener the meaning is simple, nothing more is hidden. Its question twin is 'What does that mean?' — which Li asks in the line just before this one.",
-      "synonyms": [
-       "means simply",
-       "is just another way to say"
-      ],
-      "antonyms": [],
-      "examples": [
-       "\"Give a ring\" just means give them a call.",
-       "\"Running behind\" just means being late."
-      ],
-      "historicalEvolution": "Mean (signify) from Old English mǣnan; the 'just means' frame is its conversational dictionary voice."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɡɪv ˈsʌmwʌn ə rɪŋ dʒʌst minz ɡɪv ðɛm ə kɔl/",
-     "fastIpa": "/ɡɪv ˈsʌmwʌn ə rɪŋ dʒəs minz ɡɪv ðəm ə kɔl/",
-     "carefulSpeakerGuide": "GIVE SOME-one a RING just MEANS GIVE them a CALL",
-     "fastSpeechFeatures": [
-      "Parallel stress on 'ring' and 'call' — idiom and definition weighed equally.",
-      "'them' lightens to /ðəm/; 'just' to /dʒəs/."
-     ],
-     "intonationAndChunking": "Give someone a ring ↗ / just means / give them a call ↘ — term presented, meaning delivered.",
-     "keyDifference": "Fluent delivery keeps the teacher's rhythm: term clear, bridge quick, definition clear."
-    },
-    "grammar": {
-     "structure": "Declarative definition: subject noun phrase 'Give someone a ring' (idiom as a quoted unit) + verb phrase 'just means' + object clause-substitute 'give them a call' (imperative-shaped paraphrase).",
-     "points": [
-      {
-       "label": "Idiom as subject",
-       "excerpt": "Give someone a ring just means",
-       "explanation": "A whole phrase can be the subject when it is being mentioned, not used — the use/mention distinction that powers all vocabulary talk."
-      },
-      {
-       "label": "Placeholder 'someone'",
-       "excerpt": "Give someone a ring",
-       "explanation": "Citation form replaces the real object ('us') with 'someone', marking the phrase as a general pattern the learner can re-fill: give me a ring, give her a ring."
+      "focus": "I see",
+      "analysis": {
+        "translation": "啊，明白了！",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural in all varieties for showing that an explanation has landed.",
+          "evidence": [
+            "\"I see\" means \"I understand,\" not literal sight.",
+            "\"Ah\" marks realization."
+          ]
+        },
+        "terms": [
+          {
+            "term": "I see",
+            "chinese": "我明白了",
+            "ipa": "/aɪ ˈsi/",
+            "originalMeaning": "\"I understand\"; \"see\" used for mental grasp rather than vision; here it acknowledges the explanation.",
+            "synonyms": [
+              "got it",
+              "I get it",
+              "makes sense"
+            ],
+            "antonyms": [
+              "I don't get it"
+            ],
+            "examples": [
+              "Oh, I see — the meeting's online, not in person.",
+              "I see what you mean now."
+            ],
+            "historicalEvolution": "\"See\" meaning \"understand\" is recorded from Old English onward."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɑ | aɪ ˈsi/",
+          "fastIpa": "/ˈɑ aɪ ˈsi/",
+          "carefulSpeakerGuide": "AH, / i SEE!",
+          "fastSpeechFeatures": [
+            "\"Ah, I\": the two vowels run together with no glottal break in quick speech.",
+            "\"see\": long, high, stressed [i]."
+          ],
+          "intonationAndChunking": "↗AH, / I ↘SEE! Rise-fall of recognition; focus on \"see.\"",
+          "keyDifference": "Careful speech pauses after \"Ah\"; fluent speech glides straight into \"I see\" with one falling tone."
+        },
+        "grammar": {
+          "structure": "Interjection \"Ah,\" + short independent clause \"I see.\"",
+          "points": [
+            {
+              "label": "Simple present for a mental state",
+              "excerpt": "I see",
+              "explanation": "Stative \"see\" (understand) uses the simple present; \"I'm seeing\" would not have this meaning."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a young Asian man on a phone call, face lighting up with understanding and a nod, in a warmly lit living room. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɑ aɪ ˈsi/"
       }
-     ]
     },
-    "naturalSpeechIpa": "/ɡɪv ˈsʌmwʌn ə rɪŋ dʒəs minz ɡɪv ðəm ə kɔl/",
-    "imagePrompt": "Photorealistic photo of a patient restaurant host on a headset explaining that 'give a ring' simply means to make a phone call, warm restaurant light, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "16",
-   "text": "Ah, I see!",
-   "speaker": "Li",
-   "ipa": "/ɑ aɪ si/",
-   "image": "rednote/live-lep063/16.webp",
-   "sourcePanels": [
-    27
-   ],
-   "focus": "I see",
-   "analysis": {
-    "translation": "啊，我明白了！",
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "Yes — 'I see' is the classic English signal that an explanation has landed: it means 'now I understand', not anything about eyesight. Li's 'Ah, I see!' right after the operator explains 'give a ring' is textbook usage.",
-     "evidence": [
-      "'I see' = 'I understand' is universal in spoken English, formal and casual alike.",
-      "Paired with 'Ah', it marks the exact moment of comprehension.",
-      "It needs no object; 'I see it' would mean literal seeing."
-     ]
-    },
-    "terms": [
-     {
-      "term": "I see",
-      "chinese": "我明白了；原来如此",
-      "ipa": "/aɪ si/",
-      "originalMeaning": "A fixed response meaning 'now I understand'. English uses seeing as its master metaphor for understanding, so 'I see' closes an explanation the way 'got it' does, in a slightly calmer tone.",
-      "synonyms": [
-       "got it",
-       "I get it",
-       "that makes sense"
+    {
+      "id": "17",
+      "text": "You're all set.",
+      "speaker": "接线员",
+      "ipa": "/jərɔl ˈsɛt/",
+      "image": "rednote/live-lep063/17.webp",
+      "sourcePanels": [
+        29
       ],
-      "antonyms": [
-       "I'm lost",
-       "I don't follow"
-      ],
-      "examples": [
-       "Ah, I see — so 'ring' means 'call'.",
-       "I see. Thanks for explaining."
-      ],
-      "historicalEvolution": "The understanding sense of 'see' is Old English (sēon); 'I see' as a comprehension marker is recorded from the medieval period onward."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɑ aɪ si/",
-     "fastIpa": "/ɑ aɪ si/",
-     "carefulSpeakerGuide": "AH, I SEE!",
-     "fastSpeechFeatures": [
-      "'Ah' is a short open /ɑ/ — the sound of realization.",
-      "'See' carries the stress and a small pitch drop of satisfaction."
-     ],
-     "intonationAndChunking": "Ah ↗, I see ↘! — rise of surprise, fall of understanding.",
-     "keyDifference": "There is almost nothing to reduce: the line is two beats, and fluent delivery differs only in smoothness."
-    },
-    "naturalSpeechIpa": "/ɑ aɪ si/",
-    "grammar": {
-     "structure": "Fixed response formula: interjection 'Ah' + the idiom 'I see' (subject + verb used as a complete utterance).",
-     "points": [
-      {
-       "label": "Idiomatic 'see'",
-       "excerpt": "I see",
-       "explanation": "Here 'see' means 'understand', not visual perception. The two-word formula stands alone as a complete conversational turn."
+      "focus": "You're all set",
+      "analysis": {
+        "translation": "都给您安排好了。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — a characteristically American service phrase meaning everything is arranged and nothing more is needed.",
+          "evidence": [
+            "\"all set\" is heard constantly from American staff at check-in, checkout, and reservations.",
+            "British service English more often uses \"That's all done\" or \"You're sorted.\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "you're all set",
+            "chinese": "都办好了；没问题了",
+            "ipa": "/jʊr ˈɔl ˈsɛt/",
+            "originalMeaning": "\"Everything is arranged and you're ready\"; here it confirms the reservation is complete.",
+            "synonyms": [
+              "you're good to go",
+              "that's all taken care of",
+              "you're all done"
+            ],
+            "antonyms": [
+              "we still need a few details"
+            ],
+            "examples": [
+              "Here's your receipt — you're all set.",
+              "Your appointment is confirmed for Tuesday, so you're all set."
+            ],
+            "historicalEvolution": "From \"set\" meaning \"ready, prepared\"; \"all set\" is recorded in American English from the late nineteenth century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/jʊr ˈɔl ˈsɛt/",
+          "fastIpa": "/jərɔl ˈsɛt/",
+          "carefulSpeakerGuide": "you're ALL SET.",
+          "fastSpeechFeatures": [
+            "\"you're all\": weak [jər] links through /r/ into \"all,\" [jərɔl].",
+            "\"set\": final /t/ unreleased or glottalized."
+          ],
+          "intonationAndChunking": "You're all ↘SET. One chunk with a friendly fall on \"set.\"",
+          "keyDifference": "Careful speech gives \"you're\" a full vowel; fluent speech reduces it and links into \"all.\""
+        },
+        "grammar": {
+          "structure": "Independent clause: subject \"You\" + \"'re\" + intensifier \"all\" + predicate adjective \"set.\"",
+          "points": [
+            {
+              "label": "Fixed expression",
+              "excerpt": "You're all set",
+              "explanation": "\"Set\" is an adjective meaning \"ready\" and \"all\" intensifies it; the expression is used as a whole."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a smiling restaurant host hanging up a desk phone and making a final checkmark in a reservation book at the host stand; warm evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jərɔl ˈsɛt/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman on the phone brightening with an 'aha' expression as she finally understands something, pen in hand over a notebook, soft indoor light, medium shot, no text, no logos."
-   }
-  },
-  {
-   "id": "17",
-   "text": "You're all set.",
-   "speaker": "接线员",
-   "ipa": "/jər ɔl sɛt/",
-   "image": "rednote/live-lep063/17.webp",
-   "sourcePanels": [
-    29
-   ],
-   "focus": "You're all set",
-   "analysis": {
-    "translation": "都为您安排好了。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the completion formula again, here closing a phone booking exactly as it closed the airport check-in. Its appearance in both episodes is the curriculum's point: 'You're all set' is the universal American signal that a multi-step service is complete and nothing remains for the customer to do.",
-     "evidence": [
-      "After 'You're all set', only courtesies remain (confirmation recap, goodbyes) — no new business.",
-      "The operator follows it with the recap ('Table for two, at 7 PM…'), the standard proof-of-booking move."
-     ]
-    },
-    "terms": [
-     {
-      "term": "you're all set",
-      "chinese": "都安排好了",
-      "ipa": "/jər ɔl sɛt/",
-      "originalMeaning": "The completion formula across American services: booking made, check-in done, payment processed. Recognizing it tells you the transaction is over; the correct response is thanks, not more questions.",
-      "synonyms": [
-       "you're good to go",
-       "that's all taken care of"
+    {
+      "id": "18",
+      "text": "Table for two, at 7 PM, corner quiet booth, under the name Lee.",
+      "speaker": "接线员",
+      "ipa": "/ˈteɪbəl fər ˈtu ət ˈsɛvn̩ ˌpiˈɛm ˈkɔrnər ˈkwaɪəʔ ˈbuθ ˈʌndər ðə ˈneɪm ˈli/",
+      "image": "rednote/live-lep063/18.webp",
+      "sourcePanels": [
+        30,
+        31
       ],
-      "antonyms": [
-       "you still need to…",
-       "not quite done"
-      ],
-      "examples": [
-       "You're all set.",
-       "You're all set — see you tonight."
-      ],
-      "historicalEvolution": "Set is the old participle 'placed, fixed' — everything placed in order; the formula is a 20th-century American service coinage."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/jɔr ɔl sɛt/",
-     "fastIpa": "/jər ɔl sɛt/",
-     "carefulSpeakerGuide": "You're ALL SET",
-     "fastSpeechFeatures": [
-      "'You're' reduces to /jər/; the formula lands on 'set'.",
-      "A conclusive fall — business closed."
-     ],
-     "intonationAndChunking": "You're all set ↘ — completion announced.",
-     "keyDifference": "Fluent delivery clips it to two beats; the clip itself signals routine completion."
-    },
-    "grammar": {
-     "structure": "Declarative: subject 'You' + copula + adjective phrase 'all set' (intensifier 'all' + participle adjective).",
-     "points": [
-      {
-       "label": "Formula as episode bookend",
-       "excerpt": "You're all set",
-       "explanation": "The same words closed the check-in scene (with the seat tag 'seat 18A'); here they close a booking. One formula, every counter — that portability is why it is taught twice."
+      "focus": "under the name Lee",
+      "analysis": {
+        "translation": "两位，晚上七点，安静的角落卡座，预订人李先生。",
+        "americanEnglish": {
+          "status": "not_american",
+          "explanation": "No — the confirmation format is natural, but \"corner quiet booth\" has the adjectives in the wrong order; Americans say \"a quiet corner booth.\"",
+          "evidence": [
+            "Descriptive adjectives like \"quiet\" come before a noun modifier like \"corner\": \"quiet corner booth.\"",
+            "\"Table for two\" is the standard restaurant shorthand.",
+            "\"under the name Lee\" is the usual way to state whose name a booking is in."
+          ]
+        },
+        "terms": [
+          {
+            "term": "table for two",
+            "chinese": "两人桌",
+            "ipa": "/ˈteɪbəl fər ˈtu/",
+            "originalMeaning": "Restaurant shorthand for a table seating a given number of people; here it states the party size.",
+            "synonyms": [
+              "party of two",
+              "two people"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Hi, do you have a table for four?",
+              "We booked a table for two at that new Thai place."
+            ],
+            "historicalEvolution": "A transparent restaurant phrase in common use since the early twentieth century."
+          },
+          {
+            "term": "under the name",
+            "chinese": "以……的名字（预订）",
+            "ipa": "/ˈʌndər ðə ˈneɪm/",
+            "originalMeaning": "Recorded with a particular name, especially for bookings and orders; here it gives the name the table is reserved under.",
+            "synonyms": [
+              "in the name of",
+              "for"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The pickup order is under the name Garcia.",
+              "I have a reservation under the name Patel."
+            ],
+            "historicalEvolution": "\"Under\" in the sense \"by, with the designation of\" is old; the booking use is modern."
+          },
+          {
+            "term": "quiet corner booth",
+            "chinese": "安静的角落卡座",
+            "ipa": "/ˈkwaɪət ˈkɔrnər ˈbuθ/",
+            "originalMeaning": "A secluded bench-seated table in a corner; here it restates the agreed seating, though the line says \"corner quiet booth.\"",
+            "synonyms": [
+              "secluded booth",
+              "private corner table"
+            ],
+            "antonyms": [
+              "table by the bar"
+            ],
+            "examples": [
+              "We found a quiet corner booth and talked for hours.",
+              "If you want to propose, ask for a quiet corner booth."
+            ],
+            "historicalEvolution": "A transparent modern combination; \"booth\" in the seating sense is American from the nineteenth to twentieth century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈteɪbəl fɔr ˈtu | æt ˈsɛvən ˌpiˈɛm | ˈkɔrnər ˈkwaɪət ˈbuθ | ˈʌndər ðə ˈneɪm ˈli/",
+          "fastIpa": "/ˈteɪbəl fər ˈtu ət ˈsɛvn̩ ˌpiˈɛm ˈkɔrnər ˈkwaɪəʔ ˈbuθ ˈʌndər ðə ˈneɪm ˈli/",
+          "carefulSpeakerGuide": "TA-ble for TWO, / at SEV-en P-M, / COR-ner QUI-et BOOTH, / UN-der the name LEE.",
+          "fastSpeechFeatures": [
+            "\"for\": weak form [fər].",
+            "\"at\": weak form [ət].",
+            "\"quiet booth\": /t/ glottalized before /b/, [ˈkwaɪəʔ ˈbuθ].",
+            "\"PM\": said as letters, stress on M, [ˌpiˈɛm]."
+          ],
+          "intonationAndChunking": "Table for ↗TWO, / at seven ↗P-M, / corner quiet ↗BOOTH, / under the name ↘LEE. List intonation: rises on each item, final fall on \"Lee.\"",
+          "keyDifference": "Careful speech separates each item with a pause; fluent speech keeps the list rhythm but reduces \"for\" and \"at\" and glottalizes \"quiet.\""
+        },
+        "grammar": {
+          "structure": "Verbless list of four noun or prepositional phrases summarizing the booking: \"Table for two,\" \"at 7 PM,\" \"corner quiet booth,\" \"under the name Lee.\"",
+          "points": [
+            {
+              "label": "Verbless list (ellipsis)",
+              "excerpt": "Table for two, at 7 PM",
+              "explanation": "Confirmation talk drops subjects, verbs, and articles to read back the key details quickly."
+            },
+            {
+              "label": "Adjective order",
+              "excerpt": "corner quiet booth",
+              "explanation": "A noun modifier (\"corner\") must sit right before the head noun, so the normal order is \"quiet corner booth.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up over the shoulder of a restaurant host on the phone, running a pen along a handwritten entry in an open reservation book at the host stand; warm evening lighting, entry handwriting blurred and unreadable. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈteɪbəl fər ˈtu ət ˈsɛvn̩ ˌpiˈɛm ˈkɔrnər ˈkwaɪəʔ ˈbuθ ˈʌndər ðə ˈneɪm ˈli/"
       }
-     ]
     },
-    "naturalSpeechIpa": "/jər ɔl sɛt/",
-    "imagePrompt": "Photorealistic photo of a restaurant host smiling into his headset as he tells a caller she is all set with her reservation, warm restaurant light, close medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "18",
-   "text": "Table for two, at 7 PM, corner quiet booth, under the name Lee.",
-   "speaker": "接线员",
-   "ipa": "/ˈteɪbəl fər tu æt ˈsɛvən pi ˈɛm ˈkɔrnər ˈkwaɪət buð ˈʌndər ðə neɪm li/",
-   "image": "rednote/live-lep063/18.webp",
-   "sourcePanels": [
-    30,
-    31
-   ],
-   "focus": "under the name Lee",
-   "analysis": {
-    "translation": "两人位，晚上七点，角落靠窗的安静卡座，登记在 Lee 名下。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the confirmation recap, delivered as a verbless checklist, exactly how American service staff read bookings back: party size, time, seat, name. Two caption details: the second half begins lowercase in the burned-in caption ('corner quiet booth…'), a split-caption artifact; and the phrase 'corner quiet booth' compresses his earlier offer ('corner booth by the window') plus her requirement ('quiet') into one recap item. Read-back recaps exist so errors can be caught before the night itself.",
-     "evidence": [
-      "Confirmation recaps are verbless lists — items, not sentences — in American service speech.",
-      "'under the name…' is the fixed filing phrase for reservations."
-     ]
-    },
-    "terms": [
-     {
-      "term": "under the name",
-      "chinese": "以……的名义（登记）",
-      "ipa": "/ˈʌndər ðə neɪm/",
-      "originalMeaning": "The reservation-filing formula: 'under the name Lee', 'under my name', 'under Song'. If the name is wrong here, the table cannot be found at the door — which is why operators recap it.",
-      "synonyms": [
-       "in the name of (formal/legal)",
-       "booked under…"
+    {
+      "id": "19",
+      "text": "See you tonight!",
+      "speaker": "接线员",
+      "ipa": "/ˈsi jə təˈnaɪt/",
+      "image": "rednote/live-lep063/19.webp",
+      "sourcePanels": [
+        32
       ],
-      "antonyms": [],
-      "examples": [
-       "Table for two, under the name Lee.",
-       "The room is under the name Song."
-      ],
-      "historicalEvolution": "Under descends from Old English under; the filing sense — the name the entry sits 'under' in the book — comes from ledger-keeping, lists organized under headings."
-     },
-     {
-      "term": "table for two",
-      "chinese": "两人桌",
-      "ipa": "/ˈteɪbəl fər tu/",
-      "originalMeaning": "The party-size formula: 'a table for two/four/six'. It was the countable core of her original error sentence — the details were right; only 'order' was wrong.",
-      "synonyms": [
-       "a table for four",
-       "a party of two (host's phrasing)"
-      ],
-      "antonyms": [],
-      "examples": [
-       "Table for two, at 7 PM.",
-       "We need a table for six."
-      ],
-      "historicalEvolution": "Table from Latin tabula, 'a board' — the flat board became the furniture, then the party seated at it."
-     },
-     {
-      "term": "corner quiet booth",
-      "chinese": "角落的安静卡座",
-      "ipa": "/ˈkɔrnər ˈkwaɪət buð/",
-      "originalMeaning": "The recap's compressed seat description: corner (position) + quiet (her requirement) + booth (seat type). In a full sentence the operator's earlier wording returns: 'a corner booth by the window'.",
-      "synonyms": [
-       "a corner booth by the window (full form)"
-      ],
-      "antonyms": [],
-      "examples": [
-       "Corner quiet booth, under the name Lee.",
-       "Ask for a corner quiet booth if you want to talk."
-      ],
-      "historicalEvolution": "Booth from Old Norse būð, 'stall, dwelling' — the recap compresses three facts into the compound as list items do."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈteɪbəl fɔr tu æt ˈsɛvən pi ˈɛm ˈkɔrnər ˈkwaɪət buð ˈʌndər ðə neɪm li/",
-     "fastIpa": "/ˈteɪbəl fər tu æt ˈsɛvən pi ˈɛm ˈkɔrnər ˈkwaɪət buð ˈʌndər ðə neɪm li/",
-     "carefulSpeakerGuide": "TA-ble for TWO, at SEV-en P-M, COR-ner QUI-et BOOTH, un-der the NAME LEE",
-     "fastSpeechFeatures": [
-      "List intonation: each item gets a small rise, the name gets the final fall — the checklist contour.",
-      "'7 PM' is read as digits-plus-letters, each part clear for the phone."
-     ],
-     "intonationAndChunking": "Table for two ↗, / at 7 PM ↗, / corner quiet booth ↗, / under the name Lee ↘ — items rise, the last one lands.",
-     "keyDifference": "Fluent delivery keeps the list rhythm even; on the phone, recaps are spoken like forms being ticked, because that is what they are."
-    },
-    "grammar": {
-     "structure": "Verbless confirmation list: noun phrase 'Table for two' + time phrase 'at 7 PM' + noun phrase 'corner quiet booth' + filing phrase 'under the name Lee' — an elliptical recap of the full booking.",
-     "points": [
-      {
-       "label": "Verbless recap style",
-       "excerpt": "Table for two, at 7 PM",
-       "explanation": "The missing verb ('You have…') is understood; list style is faster and clearer for checking facts, which is the recap's whole job."
-      },
-      {
-       "label": "Compression in recaps",
-       "excerpt": "corner quiet booth",
-       "explanation": "Recaps compress earlier full phrases — the listener who followed the call can expand them; a learner should note the full form from the offer line, not the recap."
+      "focus": "See you tonight",
+      "analysis": {
+        "translation": "今晚见！",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural, friendly sign-off from staff to a guest who is coming later.",
+          "evidence": [
+            "\"See you\" + time is the standard parting formula.",
+            "The subject \"I'll\" is dropped, as is normal in this phrase."
+          ]
+        },
+        "terms": [
+          {
+            "term": "see you (tonight)",
+            "chinese": "（今晚）见",
+            "ipa": "/ˈsi ju təˈnaɪt/",
+            "originalMeaning": "A casual goodbye that names when you'll next meet; here it closes the booking call.",
+            "synonyms": [
+              "see you then",
+              "see you later"
+            ],
+            "antonyms": [],
+            "examples": [
+              "See you Monday — have a good weekend!",
+              "Great, see you at the gym tonight."
+            ],
+            "historicalEvolution": "Shortened from \"I'll see you\"; the clipped farewell is common from the twentieth century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈsi ju təˈnaɪt/",
+          "fastIpa": "/ˈsi jə təˈnaɪt/",
+          "carefulSpeakerGuide": "SEE you to-NIGHT!",
+          "fastSpeechFeatures": [
+            "\"you\": weak [jə].",
+            "\"tonight\": first syllable reduced to [tə], final /t/ unreleased."
+          ],
+          "intonationAndChunking": "See you to↘NIGHT! Bright fall on \"tonight.\"",
+          "keyDifference": "Careful speech says \"you\" with a full [u]; fluent speech reduces it to \"ya.\""
+        },
+        "grammar": {
+          "structure": "Clause with understood subject and auxiliary (\"I'll\"): verb \"See\" + object \"you\" + time adverb \"tonight.\"",
+          "points": [
+            {
+              "label": "Ellipsis of the subject",
+              "excerpt": "See you tonight",
+              "explanation": "\"I'll\" is omitted in this fixed farewell; it is not an imperative."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a cheerful restaurant host smiling into a desk phone as she ends a call, with the softly lit dining room behind her at dusk. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsi jə təˈnaɪt/"
       }
-     ]
     },
-    "naturalSpeechIpa": "/ˈteɪbəl fər tu æt ˈsɛvən pi ˈɛm ˈkɔrnər ˈkwaɪət buð ˈʌndər ðə neɪm li/",
-    "imagePrompt": "Photorealistic photo of a restaurant host reading back a reservation confirmation over his headset — table for two at seven, corner booth, under the caller's name — warm restaurant light, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "19",
-   "text": "See you tonight!",
-   "speaker": "接线员",
-   "ipa": "/si jə təˈnaɪt/",
-   "image": "rednote/live-lep063/19.webp",
-   "sourcePanels": [
-    32
-   ],
-   "focus": "See you tonight",
-   "analysis": {
-    "translation": "今晚见！",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'See you tonight!' is the warm standard farewell when both sides know they will meet later the same day. The operator says it off-screen over the shot of Li; restaurants use it to close a reservation call on a friendly note.",
-     "evidence": [
-      "'See you + time' is the fixed farewell pattern: see you tonight, see you at seven, see you Friday.",
-      "It presupposes a real plan — exactly what a confirmed reservation creates.",
-      "No subject is needed; the formula drops 'I will' entirely."
-     ]
-    },
-    "terms": [
-     {
-      "term": "See you tonight",
-      "chinese": "今晚见",
-      "ipa": "/si jə təˈnaɪt/",
-      "originalMeaning": "A farewell used when a meeting later today is already arranged. The pattern 'See you + time/place' also gives 'See you at seven', 'See you tomorrow' and 'See you there'.",
-      "synonyms": [
-       "See you later today",
-       "Until tonight"
+    {
+      "id": "20",
+      "text": "Thank you. Bye.",
+      "speaker": "Li",
+      "ipa": "/ˈθæŋkjə ˈbaɪ/",
+      "image": "rednote/live-lep063/20.webp",
+      "sourcePanels": [
+        33
       ],
-      "antonyms": [],
-      "examples": [
-       "Table's booked — see you tonight!",
-       "See you at the airport tomorrow."
-      ],
-      "historicalEvolution": "'See you' as a farewell is a 19th-century shortening of 'I will see you (again)'; the time slot is then added freely."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/si ju təˈnaɪt/",
-     "fastIpa": "/si jə təˈnaɪt/",
-     "carefulSpeakerGuide": "SEE you to-NIGHT!",
-     "fastSpeechFeatures": [
-      "'You' reduces to /jə/ inside the farewell formula.",
-      "The final 'tonight' carries the stress and a friendly fall."
-     ],
-     "intonationAndChunking": "See you tonight! ↘ — warm, closing fall.",
-     "keyDifference": "Careful delivery pronounces 'you' fully; fluent delivery tucks it into /jə/."
-    },
-    "naturalSpeechIpa": "/si jə təˈnaɪt/",
-    "grammar": {
-     "structure": "Elliptical farewell: '(I'll) see you tonight' with subject and auxiliary dropped — a fixed formula, not a full clause.",
-     "points": [
-      {
-       "label": "Dropped subject in formulas",
-       "excerpt": "See you tonight",
-       "explanation": "Fixed goodbyes can drop 'I'll' because the formula is recognized as a whole; the time adverb 'tonight' anchors it to the reservation just made."
+      "focus": "Thank you",
+      "analysis": {
+        "translation": "谢谢，拜拜。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural way to close a phone call in any variety of English.",
+          "evidence": [
+            "\"Thank you\" closes the transaction politely.",
+            "\"Bye\" is the normal casual phone farewell."
+          ]
+        },
+        "terms": [
+          {
+            "term": "thank you, bye",
+            "chinese": "谢谢，再见",
+            "ipa": "/ˈθæŋk ju ˈbaɪ/",
+            "originalMeaning": "A stock pairing for ending a service call: thanks, then farewell; here it closes the booking.",
+            "synonyms": [
+              "thanks, bye",
+              "thanks so much, bye-bye"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Okay, that's everything. Thank you, bye!",
+              "Thanks again for your help — bye now."
+            ],
+            "historicalEvolution": "\"Bye\" is short for \"goodbye,\" itself a contraction of \"God be with ye\" from the sixteenth century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈθæŋk ju | ˈbaɪ/",
+          "fastIpa": "/ˈθæŋkjə ˈbaɪ/",
+          "carefulSpeakerGuide": "THANK you. / BYE.",
+          "fastSpeechFeatures": [
+            "\"Thank you\": weak \"you\" fused to the /k/, [ˈθæŋkjə].",
+            "\"Thank\": starts with voiceless [θ], not [s] or [t]."
+          ],
+          "intonationAndChunking": "↘THANK you. / ↗BYE. A fall on thanks, and \"Bye\" often rises or rise-falls in a friendly phone farewell.",
+          "keyDifference": "Careful speech keeps a full pause between the two; fluent speech runs \"thankya-bye\" together."
+        },
+        "grammar": {
+          "structure": "Two fixed formulas: \"Thank you.\" (clause with understood subject \"I\") + interjection \"Bye.\"",
+          "points": [
+            {
+              "label": "Fixed expression",
+              "excerpt": "Thank you",
+              "explanation": "The subject \"I\" is permanently dropped in this formula; \"I thank you\" sounds formal or old-fashioned."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a young Asian man smiling as he lowers a smartphone from his ear to end a call, in a cozy apartment at dusk; warm lamplight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈθæŋkjə ˈbaɪ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a smiling restaurant host waving goodbye into a headset at the end of a reservation call, warm steakhouse interior, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "20",
-   "text": "Thank you. Bye.",
-   "speaker": "Li",
-   "ipa": "/θæŋk jə baɪ/",
-   "image": "rednote/live-lep063/20.webp",
-   "sourcePanels": [
-    33
-   ],
-   "focus": "Thank you",
-   "analysis": {
-    "translation": "谢谢。再见。",
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "Yes — 'Thank you. Bye.' is the caller's half of the closing ritual: thanks first, then the goodbye word. The line is heard over a shot of the operator smiling; by the logic of the exchange it is Li, the caller, who thanks and hangs up — the episode's own notes flag this attribution as inferred, and the words themselves are unambiguous.",
-     "evidence": [
-      "Phone closings in English run thanks → farewell; reversing the order sounds abrupt.",
-      "'Bye' alone is the neutral short farewell, fine for a service call.",
-      "The operator answers with the warmer 'Bye now, take care!' — the two closings mirror each other."
-     ]
-    },
-    "terms": [
-     {
-      "term": "Thank you. Bye.",
-      "chinese": "谢谢，再见（电话收尾套语）",
-      "ipa": "/θæŋk ju baɪ/",
-      "originalMeaning": "The standard two-beat close of a polite phone call: a thanks for the service, then the farewell. Splitting them into two short sentences gives each its own beat instead of one rushed blur.",
-      "synonyms": [
-       "Thanks so much. Goodbye.",
-       "Thank you, bye now."
+    {
+      "id": "21",
+      "text": "Bye now, take care!",
+      "speaker": "接线员",
+      "ipa": "/ˌbaɪ ˈnaʊ teɪˈkɛr/",
+      "image": "rednote/live-lep063/21.webp",
+      "sourcePanels": [
+        34
       ],
-      "antonyms": [],
-      "examples": [
-       "Thank you. Bye. (ending a booking call)",
-       "That's all I needed — thank you. Bye."
-      ],
-      "historicalEvolution": "'Bye' is a 1700s clipping of 'goodbye', itself a worn-down form of 'God be with ye'; the thanks-then-bye sequence is the modern service-call ritual."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/θæŋk ju baɪ/",
-     "fastIpa": "/θæŋk jə baɪ/",
-     "carefulSpeakerGuide": "THANK you. BYE.",
-     "fastSpeechFeatures": [
-      "'You' weakens to /jə/ inside 'thank you' in fluent speech.",
-      "A real pause separates the thanks from the farewell — that pause is the politeness."
-     ],
-     "intonationAndChunking": "Thank you ↘. Bye ↘. — two gentle falls, call complete.",
-     "keyDifference": "Careful delivery stresses 'thank'; fluent delivery keeps the two-beat rhythm and reduces 'you'."
-    },
-    "naturalSpeechIpa": "/θæŋk jə baɪ/",
-    "grammar": {
-     "structure": "Two elliptical utterances: 'Thank you' (fixed thanks formula) + 'Bye' (farewell interjection).",
-     "points": [
-      {
-       "label": "Closing sequence",
-       "excerpt": "Thank you. Bye",
-       "explanation": "Each fragment is complete as a conversational move: the first closes the service exchange, the second closes the call. Together they form the caller's standard sign-off."
+      "focus": "take care",
+      "analysis": {
+        "translation": "拜拜，保重哦！",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural and warm; \"Bye now\" is a characteristically American (especially Midwestern and Southern) friendly farewell, and \"take care\" is used everywhere.",
+          "evidence": [
+            "\"Bye now\" is a folksy, friendly American sign-off often heard from service staff.",
+            "\"take care\" is a common warm closing in all varieties."
+          ]
+        },
+        "terms": [
+          {
+            "term": "bye now",
+            "chinese": "拜拜啦",
+            "ipa": "/ˌbaɪ ˈnaʊ/",
+            "originalMeaning": "A friendly, slightly folksy goodbye; \"now\" adds warmth rather than meaning \"at this moment\"; here it ends the call.",
+            "synonyms": [
+              "bye-bye",
+              "so long"
+            ],
+            "antonyms": [
+              "hello"
+            ],
+            "examples": [
+              "Thanks for stopping by — bye now!",
+              "Okay, talk to you soon. Bye now."
+            ],
+            "historicalEvolution": "Of uncertain origin as a fixed phrase; recorded in American speech from the twentieth century."
+          },
+          {
+            "term": "take care",
+            "chinese": "保重",
+            "ipa": "/ˈteɪk ˈkɛr/",
+            "originalMeaning": "A warm farewell wishing someone well; literally \"be careful\"; here a friendly closing.",
+            "synonyms": [
+              "have a good one",
+              "be well"
+            ],
+            "antonyms": [],
+            "examples": [
+              "It was great catching up — take care!",
+              "Take care, and let me know how the surgery goes."
+            ],
+            "historicalEvolution": "From \"take care\" meaning \"be careful,\" Middle English; the farewell use is twentieth-century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈbaɪ ˈnaʊ | ˈteɪk ˈkɛr/",
+          "fastIpa": "/ˌbaɪ ˈnaʊ teɪˈkɛr/",
+          "carefulSpeakerGuide": "BYE NOW, / take CARE!",
+          "fastSpeechFeatures": [
+            "\"take care\": the two /k/ sounds merge into one held stop, [teɪˈkɛr].",
+            "\"care\": rhotic GA [kɛr]."
+          ],
+          "intonationAndChunking": "Bye ↗NOW, / take ↘CARE! Sing-song rise then fall; focus on \"care.\"",
+          "keyDifference": "Careful speech releases both /k/ sounds; fluent speech joins them into one."
+        },
+        "grammar": {
+          "structure": "Farewell formula \"Bye now,\" + imperative \"take care.\"",
+          "points": [
+            {
+              "label": "Imperative as a wish",
+              "excerpt": "take care",
+              "explanation": "The imperative form expresses a good wish, not an order."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a warm, smiling restaurant host waving slightly as she hangs up the phone at the host stand, dining room glowing behind her; evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌbaɪ ˈnaʊ teɪˈkɛr/"
       }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo of a woman smiling as she says thank you and goodbye at the end of a phone call, phone still at her ear, cozy desk setting, medium shot, no text, no logos."
-   }
-  },
-  {
-   "id": "21",
-   "text": "Bye now, take care!",
-   "speaker": "接线员",
-   "ipa": "/baɪ naʊ teɪk kɛr/",
-   "image": "rednote/live-lep063/21.webp",
-   "sourcePanels": [
-    34
-   ],
-   "focus": "take care",
-   "analysis": {
-    "translation": "再见，保重！",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Bye now, take care!' is a warm American sign-off: 'bye now' softens the goodbye and 'take care' adds a small wish of well-being. Service staff use it to end calls kindly; it implies no actual danger or illness.",
-     "evidence": [
-      "'Take care' is a routine farewell in American English, as common as 'bye' itself.",
-      "'Bye now' is a gentle softener heard nationwide in service settings.",
-      "The warmth is formulaic — the operator says it to every caller."
-     ]
-    },
-    "terms": [
-     {
-      "term": "take care",
-      "chinese": "保重；慢走（告别语）",
-      "ipa": "/teɪk kɛr/",
-      "originalMeaning": "A farewell formula wishing someone well — literally 'take care (of yourself)', with the object dropped. It ranges from casual to warm and needs no reply beyond 'you too'.",
-      "synonyms": [
-       "take care of yourself",
-       "be well"
-      ],
-      "antonyms": [],
-      "examples": [
-       "Bye now, take care!",
-       "Thanks for coming — take care."
-      ],
-      "historicalEvolution": "Shortened from 'take care of yourself'; it became a general American farewell in the 20th century."
-     },
-     {
-      "term": "bye now",
-      "chinese": "再见啦（柔和的告别）",
-      "ipa": "/baɪ naʊ/",
-      "originalMeaning": "A softened goodbye: the added 'now' makes the farewell feel gradual and friendly rather than abrupt.",
-      "synonyms": [
-       "bye-bye",
-       "see you"
-      ],
-      "antonyms": [],
-      "examples": [
-       "Bye now, thanks for calling.",
-       "Okay, bye now!"
-      ],
-      "historicalEvolution": "'Bye' is clipped from 'goodbye' (from 'God be with ye'); 'bye now' is a later American softening of the bare word."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/baɪ naʊ teɪk kɛr/",
-     "fastIpa": "/baɪ naʊ teɪk kɛr/",
-     "carefulSpeakerGuide": "BYE NOW, take CARE!",
-     "fastSpeechFeatures": [
-      "The two halves mirror each other rhythmically: BYE NOW / take CARE.",
-      "'Care' is rhotic /kɛr/ in General American."
-     ],
-     "intonationAndChunking": "Bye now ↘, take care ↘! — two warm falling beats.",
-     "keyDifference": "Little reduces here; fluent delivery mainly smooths the join between the two formulas."
-    },
-    "naturalSpeechIpa": "/baɪ naʊ teɪk kɛr/",
-    "grammar": {
-     "structure": "Two farewell formulas in sequence: interjection 'Bye now' + imperative formula 'take care' (verb + noun, with 'of yourself' understood).",
-     "points": [
-      {
-       "label": "Formulaic imperative",
-       "excerpt": "take care",
-       "explanation": "'Take care' looks like a command but functions as a wish; the reflexive object is always omitted in the farewell use."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo of a restaurant host smiling warmly as he says goodbye at the end of a phone call, headset on, warm steakhouse light, medium shot, no readable text, no logos."
-   }
-  }
- ],
- "sourceUrl": "https://www.rednote.com/discovery/item/6a2fc055000000002101a893?type=video&xsec_token=ABZmCOZDgciIdbmpuSnwDKg7XYLtM0m0p0BTEPWvnzQaA=&xsec_source=pc_share"
+    }
+  ],
+  "sourceUrl": "https://www.rednote.com/discovery/item/6a2fc055000000002101a893?type=video&xsec_token=ABZmCOZDgciIdbmpuSnwDKg7XYLtM0m0p0BTEPWvnzQaA=&xsec_source=pc_share"
 }

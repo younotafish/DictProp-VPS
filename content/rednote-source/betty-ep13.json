@@ -13,7 +13,7 @@
       "id": "01",
       "text": "Oh my god, my wool sweater — it's toddler size!",
       "speaker": "Betty",
-      "ipa": "/oʊ maɪ ˈɡɑd, maɪ wʊl ˈswɛɾɚ — ɪts ˈtɑdlɚ saɪz/",
+      "ipa": "/oʊ maɪ ˈɡɑd maɪ ˈwʊl ˈswɛɾɚ ɪts ˈtɑdlɚ ˌsaɪz/",
       "image": "rednote/betty-ep13/01.webp",
       "sourcePanels": [
         2,
@@ -22,73 +22,92 @@
       ],
       "focus": "toddler size",
       "analysis": {
-        "translation": "天啊，我的羊毛毛衣——都缩成幼儿尺寸了！",
+        "translation": "天哪，我的羊毛衫——缩成小娃娃穿的尺码了！",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — this is natural, everyday American English. The shock exclamation, the fragment naming the victim garment, and the punchline built on retail sizing language are exactly how an American would narrate a laundry disaster to a friend.",
+          "explanation": "Yes — natural American speech; \"sweater\" is the default American word (British speakers more often say \"jumper\"), and \"it's toddler size\" is a vivid, natural exaggeration (\"toddler-sized\" is an equally common variant).",
           "evidence": [
-            "'Oh my god' is the default American exclamation of shock or disbelief in informal speech.",
-            "'toddler size' borrows clothing-label sizing language for comic effect; Americans routinely describe shrunken clothes this way.",
-            "'wool sweater' is the ordinary American collocation; British speakers would more likely say 'woollen jumper'."
+            "\"sweater\" is the everyday American term for a knitted top; in Britain \"jumper\" is more usual.",
+            "\"toddler size\" borrows the US clothing-size category for children aged about one to four, so it instantly conveys how tiny it is.",
+            "\"my wool sweater — it's ...\" names the topic first and then comments on it with \"it\", a normal pattern in emotional speech.",
+            "\"Oh my god\" is a very common American exclamation of dismay."
           ]
         },
         "terms": [
           {
             "term": "toddler size",
-            "chinese": "幼儿尺寸（小到只有幼儿能穿）",
-            "ipa": "/ˈtɑdlər saɪz/",
-            "originalMeaning": "A toddler is a child roughly one to three years old who is just learning to walk; 'toddler size' is the clothing size made for such a child. Said of an adult's sweater, it is a deliberate comic exaggeration meaning the garment has shrunk absurdly small.",
+            "chinese": "幼儿尺码",
+            "ipa": "/ˈtɑdlɚ ˌsaɪz/",
+            "originalMeaning": "The clothing size range for small children, roughly ages one to four; used to describe something as comically small. Here, how much the sweater has shrunk.",
             "synonyms": [
-              "child size",
-              "kids' size"
+              "toddler-sized",
+              "kid-sized",
+              "tiny"
             ],
             "antonyms": [
               "adult size",
-              "grown-up size"
+              "oversized"
             ],
             "examples": [
-              "I washed my favorite hoodie in hot water and now it's basically toddler size.",
-              "The airline seat felt like toddler size next to the wide business-class chairs."
+              "The hotel bathrobe was basically toddler size on him.",
+              "She bought a toddler-size version of the same jacket for her daughter."
             ],
-            "historicalEvolution": "'Toddler' comes from 'toddle' (to walk unsteadily, attested in the 16th century) plus the agent suffix -er; the clothing industry adopted 'toddler sizes' (2T, 3T, 4T) in the 20th century, and the phrase then escaped into everyday speech as a joking measure of smallness."
+            "historicalEvolution": "Toddler (from toddle, to walk unsteadily, 16th century) has been used for a young child since the 18th century; \"toddler sizes\" became a standard US retail category in the 20th century."
+          },
+          {
+            "term": "sweater",
+            "chinese": "毛衣",
+            "ipa": "/ˈswɛtɚ/",
+            "originalMeaning": "A knitted top with long sleeves, worn for warmth; in American English the general word for what British speakers often call a jumper. Here, her wool one.",
+            "synonyms": [
+              "pullover",
+              "jumper"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Bring a sweater — the restaurant is always freezing.",
+              "My grandma knits everyone a sweater for Christmas."
+            ],
+            "historicalEvolution": "From sweat + -er; it first meant a garment worn to make an athlete sweat and lose weight (late 19th century), then came to mean any knitted pullover."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊ maɪ ɡɑd, maɪ wʊl ˈswɛtər, ɪts ˈtɑdlər saɪz/",
-          "fastIpa": "/oʊ maɪ ˈɡɑd, maɪ wʊl ˈswɛɾɚ — ɪts ˈtɑdlɚ saɪz/",
-          "carefulSpeakerGuide": "oh my GOD / my WOOL SWE-ter / it's TOD-dler SIZE",
+          "slowIpa": "/oʊ maɪ ˈɡɑd | maɪ ˈwʊl ˈswɛtɚ | ɪts ˈtɑdlɚ ˌsaɪz/",
+          "fastIpa": "/oʊ maɪ ˈɡɑd maɪ ˈwʊl ˈswɛɾɚ ɪts ˈtɑdlɚ ˌsaɪz/",
+          "carefulSpeakerGuide": "oh my GOD, / my WOOL SWEAT-er / — it's TOD-dler size!",
           "fastSpeechFeatures": [
-            "The /l/ at the end of 'wool' links straight into 'sweater' with no pause: wool-sweater runs as one rhythmic unit.",
-            "The double d in 'toddler' surfaces as a quick flap [ɾ] in fluent American speech.",
-            "'it's' stays a tight [ɪts] with no vowel lengthening, keeping the punchline snappy."
+            "\"sweater\": the t flaps, so it sounds like \"SWED-er\" [ˈswɛɾɚ].",
+            "\"wool\": a dark l at the end, [wʊɫ], with the short vowel of \"good\".",
+            "\"toddler\": American [ˈtɑdlɚ] with an open [ɑ]; the d is released into the l.",
+            "\"god\": [ɡɑd], not British [ɡɒd]."
           ],
-          "intonationAndChunking": "Oh my god ↘ / my wool sweater ↗ / it's toddler size ↘. The information focus lands on 'toddler size', the comic verdict at the end.",
-          "keyDifference": "Careful delivery separates every word and gives 'sweater' a full [t]; fluent delivery flaps the t of 'sweater' and the dd of 'toddler' and links 'wool' into the next word."
+          "intonationAndChunking": "Oh my GOD ↘ / my WOOL SWEATer ↗ / it's TODdler size ↘ — three groups; the middle one rises as the topic, and the focus is on \"toddler\".",
+          "keyDifference": "Carefully, \"sweater\" has a clear t and there are pauses at the comma and dash; fluently, \"sweater\" is flapped and the pauses shrink, giving one breathless outburst."
         },
         "grammar": {
-          "structure": "An exclamation (Oh my god) is followed by a noun-phrase fragment (my wool sweater) naming the thing being reacted to, and then a complete copular clause (it's toddler size) that delivers the verdict.",
+          "structure": "Interjection \"Oh my god\" + left-dislocated noun phrase \"my wool sweater\" + dash + main clause \"it's toddler size\" (subject \"it\" referring back to the sweater + linking verb + noun-phrase complement).",
           "points": [
             {
-              "label": "Fragment before the clause",
-              "excerpt": "my wool sweater",
-              "explanation": "This is not a full clause; it is a noun phrase presented on its own, the way speakers blurt out the object of their shock before forming a sentence. The following clause then comments on it with the pronoun 'it'."
+              "label": "Left dislocation with a resumptive pronoun",
+              "excerpt": "my wool sweater — it's",
+              "explanation": "The topic is named first, then picked up again by \"it\" in the clause; this is typical of excited speech, whereas writing would say \"My wool sweater is toddler size.\""
             },
             {
-              "label": "Copula with a size predicate",
-              "excerpt": "it's toddler size",
-              "explanation": "'It's' contracts 'it is', and 'toddler size' works as a predicate describing the sweater's resulting state. English uses this 'be + size' pattern for measurements (It's a size small) rather than a verb of becoming."
+              "label": "Noun used as a modifier",
+              "excerpt": "toddler size",
+              "explanation": "\"Toddler\" describes the kind of size, like \"king size\" or \"travel size\"; the phrase works as a complement meaning \"the size for toddlers\"."
             }
           ]
         },
-        "naturalSpeechIpa": "/oʊ maɪ ˈɡɑd, maɪ wʊl ˈswɛɾɚ — ɪts ˈtɑdlɚ saɪz/",
-        "imagePrompt": "Photorealistic 16:9 photograph, a young woman in a home laundry room holding up a comically tiny white wool sweater at arm's length, mouth open in disbelief, a washing machine behind her, soft natural window light, medium shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman in a laundry room holding up a tiny, shrunken cream-colored wool sweater against her chest, where it reaches only her ribs, her mouth open in horror. Medium shot, soft daylight from a window over the washer. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊ maɪ ˈɡɑd maɪ ˈwʊl ˈswɛɾɚ ɪts ˈtɑdlɚ ˌsaɪz/"
       }
     },
     {
       "id": "02",
       "text": "I spent a fortune on this.",
       "speaker": "Betty",
-      "ipa": "/aɪ spɛnt ə ˈfɔrtʃən ɑn ðɪs/",
+      "ipa": "/aɪ ˈspɛnə ˈfɔrtʃənɑn ðɪs/",
       "image": "rednote/betty-ep13/02.webp",
       "sourcePanels": [
         5,
@@ -96,73 +115,69 @@
       ],
       "focus": "spent a fortune",
       "analysis": {
-        "translation": "我买这个可是花了一大笔钱。",
+        "translation": "这件我可花了一大笔钱。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'spend a fortune on something' is a standard, fully natural American hyperbole for paying a lot of money, used constantly in casual conversation about clothes, cars, and repairs.",
+          "status": "shared",
+          "explanation": "Yes — natural and idiomatic; \"spend a fortune on\" is the standard exaggeration for paying a lot for something.",
           "evidence": [
-            "'A fortune' as an exaggeration for a large sum is entrenched American informal usage.",
-            "The preposition pattern 'spend money on something' (not 'for' or 'to buy') is the required American collocation.",
-            "The short demonstrative 'this' with an implied gesture is typical of spoken narration while holding the object."
+            "\"spent a fortune on\" is a fixed, slightly exaggerated collocation for paying a lot of money.",
+            "\"spend\" + amount + \"on\" + thing is the correct pattern; \"spent a fortune for this\" would sound off.",
+            "\"this\" refers to the sweater she is holding, so no noun is needed."
           ]
         },
         "terms": [
           {
-            "term": "spend a fortune",
-            "chinese": "花一大笔钱",
-            "ipa": "/spɛnd ə ˈfɔrtʃən/",
-            "originalMeaning": "A 'fortune' is literally a vast amount of wealth; 'spend a fortune' exaggerates a purchase price by comparing it to that wealth. The phrase complains about cost while admitting the speaker chose to pay it.",
+            "term": "spend a fortune on",
+            "chinese": "在……上花了一大笔钱",
+            "ipa": "/ˈspɛnd ə ˈfɔrtʃən ɑn/",
+            "originalMeaning": "To pay a very large amount of money for something, often an exaggeration; here, she paid a lot for the sweater.",
             "synonyms": [
-              "spend a ton of money",
-              "pay through the nose"
+              "pay a lot for",
+              "spend a small fortune on",
+              "drop a lot of money on"
             ],
             "antonyms": [
-              "get it for next to nothing",
-              "pick it up cheap"
+              "get something for a steal",
+              "pay next to nothing for"
             ],
             "examples": [
-              "We spent a fortune on the wedding, but the photos were worth it.",
-              "He spent a fortune on car repairs last year alone."
+              "We spent a fortune on the wedding flowers.",
+              "Don't spend a fortune on a stroller — the basic ones are fine."
             ],
-            "historicalEvolution": "'Fortune' entered English from Latin 'fortuna' (luck, chance) via Old French; by the 17th century it also meant great wealth, since wealth was seen as luck's gift. The hyperbolic 'spend/make a fortune' pattern grew common in the 19th century."
+            "historicalEvolution": "Fortune comes from Latin fortuna (chance, luck); the sense \"wealth\" developed in English by the 16th century, and \"a fortune\" for a large sum of money followed."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ spɛnt ə ˈfɔrtʃən ɔn ðɪs/",
-          "fastIpa": "/aɪ spɛnt ə ˈfɔrtʃən ɑn ðɪs/",
-          "carefulSpeakerGuide": "I SPENT a FOR-tune on THIS",
+          "slowIpa": "/aɪ ˈspɛnt ə ˈfɔrtʃən ɑn ðɪs/",
+          "fastIpa": "/aɪ ˈspɛnə ˈfɔrtʃənɑn ðɪs/",
+          "carefulSpeakerGuide": "i SPENT a FOR-tune / on THIS",
           "fastSpeechFeatures": [
-            "The /t/ ending 'spent' is held against the following vowel of 'a' with no release pause, so 'spent a' sounds almost like one word.",
-            "The article 'a' reduces to a quick schwa [ə].",
-            "'on' weakens to [ɑn] and links into 'this'."
+            "\"spent a\": the t after n drops before the vowel, giving \"SPEN-uh\" [ˈspɛnə].",
+            "\"fortune on\": linked, [ˈfɔrtʃənɑn].",
+            "\"fortune\": American [ˈfɔrtʃən], with the r pronounced and ch rather than [tj]."
           ],
-          "intonationAndChunking": "I spent a fortune / on this ↘. Focus falls on 'fortune', the exaggerated amount, with a secondary stress on 'this', the garment being held up.",
-          "keyDifference": "Careful speech pronounces 'on' with a full vowel; fluent speech reduces 'a' and 'on' and glides from 'spent' through the whole phrase in one breath group."
+          "intonationAndChunking": "I SPENT a FORtune / on THIS ↘ — focus on \"fortune\", with \"this\" also stressed as she gestures at the sweater.",
+          "keyDifference": "Carefully, \"spent\" ends with a released t; fluently, the t vanishes and \"spent a fortune on\" runs together."
         },
         "grammar": {
-          "structure": "A single independent clause: subject 'I', past-tense verb phrase 'spent a fortune', and the prepositional phrase 'on this' naming what the money went to.",
+          "structure": "Single main clause: subject \"I\" + simple past \"spent\" + object \"a fortune\" + prepositional phrase \"on this\".",
           "points": [
             {
-              "label": "Irregular past tense 'spent'",
-              "excerpt": "I spent",
-              "explanation": "'Spend' is irregular: spend–spent–spent. The past tense anchors the complaint in a completed purchase, which is why the loss feels irreversible now."
-            },
-            {
-              "label": "The 'spend money on' pattern",
+              "label": "spend + amount + on",
               "excerpt": "spent a fortune on this",
-              "explanation": "Spend takes its target with 'on': spend money/time on something. Dropping 'on' or swapping in 'for' is a classic learner error; the fortune phrase keeps the same frame as ordinary amounts (spent fifty dollars on it)."
+              "explanation": "\"Spend\" takes the money (or time) as its object and \"on\" introduces what it was used for; \"for\" is not used with \"spend\" in this way."
             }
           ]
         },
-        "naturalSpeechIpa": "/aɪ spɛnt ə ˈfɔrtʃən ɑn ðɪs/",
-        "imagePrompt": "Photorealistic 16:9 photograph, close view of a woman's hands holding a tiny shrunken sweater next to a shopping receipt, laundry room softly blurred in the background, natural light, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman sitting on a bed holding a tiny shrunken wool sweater in both hands, staring at it with a pained, heartbroken expression, a shopping bag from an upscale boutique on the floor beside her with no visible branding. Medium shot, soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈspɛnə ˈfɔrtʃənɑn ðɪs/"
       }
     },
     {
       "id": "03",
       "text": "I completely forgot it was 100% wool.",
       "speaker": "Betty",
-      "ipa": "/aɪ kəmˈplitli fɚˈɡɑt ɪt wəz wʌn ˈhʌndrəd pɚˈsɛnt wʊl/",
+      "ipa": "/aɪ kəmˈpliʔli fɚˈɡɑɾɪʔ wəz wʌn ˈhʌndrəd pɚˈsɛnʔ ˈwʊl/",
       "image": "rednote/betty-ep13/03.webp",
       "sourcePanels": [
         8,
@@ -170,71 +185,87 @@
       ],
       "focus": "completely forgot",
       "analysis": {
-        "translation": "我完全忘了它是 100% 羊毛的。",
+        "translation": "我完全忘了它是纯羊毛的。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is the natural American way to confess a careless mistake. 'I completely forgot' is the standard self-blame opener, and reading a fabric content as '100% wool' matches how Americans read care labels aloud.",
+          "status": "shared",
+          "explanation": "Yes — natural everyday English; \"completely forgot\" is the usual emphatic way to admit you forgot something important.",
           "evidence": [
-            "'Completely forgot' is a fixed intensified pattern; Americans rarely say just 'I forgot' when dramatizing a blunder.",
-            "Percentages of fiber content are read as 'one hundred percent wool' in ordinary American speech.",
-            "The omitted 'that' before 'it was' is normal in spoken American English."
+            "\"completely forgot\" is a very common collocation; \"totally forgot\" is a more casual American alternative.",
+            "\"100% wool\" (said \"a hundred percent wool\" or \"one hundred percent wool\") is how labels and people describe pure wool.",
+            "The past \"was\" follows the past \"forgot\" (backshift), even though the sweater is still wool."
           ]
         },
         "terms": [
           {
-            "term": "completely forgot",
-            "chinese": "完全忘了、忘得一干二净",
-            "ipa": "/kəmˈplitli fərˈɡɑt/",
-            "originalMeaning": "'Completely' means totally, with nothing left over; paired with 'forgot' it insists the fact was not merely overlooked for a moment but entirely absent from the speaker's mind. It is the standard intensifier for confessing a blunder.",
+            "term": "completely forget",
+            "chinese": "完全忘记",
+            "ipa": "/kəmˈplitli fɚˈɡɛt/",
+            "originalMeaning": "To fail entirely to remember something, often something you should have known; here, she didn't think about the sweater's material before washing.",
             "synonyms": [
-              "totally forgot",
-              "it completely slipped my mind"
+              "totally forget",
+              "clean forget",
+              "slip one's mind"
             ],
             "antonyms": [
-              "remembered perfectly",
-              "kept it in mind"
+              "remember",
+              "keep in mind"
             ],
             "examples": [
-              "I completely forgot we had a meeting this morning.",
-              "She completely forgot to lock the front door."
+              "I completely forgot about our dentist appointment.",
+              "He completely forgot it was his mom's birthday."
             ],
-            "historicalEvolution": "'Complete' comes from Latin 'completus', past participle of 'complere' (to fill up); 'completely' has served as a general intensifier in English since the 16th century, and its pairing with verbs of forgetting is a long-standing colloquial pattern."
+            "historicalEvolution": "Forget is from Old English forgietan; \"completely\" (from Latin completus, filled up) became a common intensifier with forget in modern English."
+          },
+          {
+            "term": "100% wool",
+            "chinese": "纯羊毛；百分之百羊毛",
+            "ipa": "/wʌn ˈhʌndrəd pɚˈsɛnt ˈwʊl/",
+            "originalMeaning": "Made entirely of wool with no synthetic fibers; such fabric shrinks and felts in hot water. Here, the reason the sweater shrank.",
+            "synonyms": [
+              "pure wool",
+              "all wool"
+            ],
+            "antonyms": [
+              "wool blend",
+              "synthetic"
+            ],
+            "examples": [
+              "These socks are 100% wool, so they keep your feet warm even when wet.",
+              "Check if the coat is 100% wool or a blend."
+            ],
+            "historicalEvolution": "Wool is from Old English wull; the labeling style \"100% wool\" became standard with 20th-century textile labeling rules."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ kəmˈplitli fərˈɡɑt ɪt wʌz wʌn ˈhʌndrəd pərˈsɛnt wʊl/",
-          "fastIpa": "/aɪ kəmˈplitli fɚˈɡɑt ɪt wəz wʌn ˈhʌndrəd pɚˈsɛnt wʊl/",
-          "carefulSpeakerGuide": "I com-PLETE-ly for-GOT / it was one HUN-dred per-CENT WOOL",
+          "slowIpa": "/aɪ kəmˈplitli fɚˈɡɑt ɪt wʌz wʌn ˈhʌndrəd pɚˈsɛnt ˈwʊl/",
+          "fastIpa": "/aɪ kəmˈpliʔli fɚˈɡɑɾɪʔ wəz wʌn ˈhʌndrəd pɚˈsɛnʔ ˈwʊl/",
+          "carefulSpeakerGuide": "i com-PLETE-ly for-GOT / it was one HUN-dred per-CENT WOOL",
           "fastSpeechFeatures": [
-            "The t in 'forgot it' flaps and links, so the two words sound like 'for-GOT-it' in one run.",
-            "'was' reduces to [wəz] and 'percent' keeps only a light [pɚˈsɛnt].",
-            "The r-colored vowels in 'forgot' and 'percent' stay fully rhotic, as in General American."
+            "\"completely\": glottal stop for the t before l, [kəmˈpliʔli].",
+            "\"forgot it\": the t of \"forgot\" flaps before \"it\", giving \"fer-GAH-dit\".",
+            "\"it was\": the t of \"it\" becomes a glottal stop and \"was\" weakens to [wəz].",
+            "\"percent wool\": the t is a glottal stop before w, [pɚˈsɛnʔ ˈwʊl]."
           ],
-          "intonationAndChunking": "I completely forgot ↘ / it was 100% wool ↘. The focus falls on '100% wool', the fact that explains the whole disaster.",
-          "keyDifference": "Careful delivery gives 'was' and 'percent' their full vowels; fluent delivery reduces both function words and flaps the t between 'forgot' and 'it'."
+          "intonationAndChunking": "I comPLETEly forGOT ↗ / it was one HUNdred perCENT WOOL ↘ — focus on \"wool\", the key fact; \"completely\" carries emphatic stress.",
+          "keyDifference": "Carefully, every t is released; fluently, \"completely\", \"it\" and \"percent\" all end in glottal stops and \"forgot it\" is flapped."
         },
         "grammar": {
-          "structure": "A main clause (I completely forgot) embedding a content clause (it was 100% wool) with the complementizer 'that' omitted, as is normal in speech.",
+          "structure": "Main clause \"I completely forgot\" + object clause with zero \"that\": \"it was 100% wool\".",
           "points": [
             {
-              "label": "Omitted 'that' in the content clause",
-              "excerpt": "forgot it was 100% wool",
-              "explanation": "The full form is 'forgot that it was 100% wool'. Spoken English freely drops 'that' after verbs like forget, think, and know when the clause boundary is clear."
+              "label": "Zero \"that\" object clause",
+              "excerpt": "forgot it was",
+              "explanation": "The clause follows \"forgot\" directly, without \"that\"; this is normal in speech after verbs like forget, know and think."
             },
             {
-              "label": "Backshifted past tense in the embedded clause",
+              "label": "Backshift after a past reporting verb",
               "excerpt": "it was 100% wool",
-              "explanation": "The sweater is still wool now, but the embedded clause uses past 'was' to align with the past-tense main verb 'forgot' and with the moment of washing being described."
-            },
-            {
-              "label": "Adverb placement",
-              "excerpt": "completely forgot",
-              "explanation": "'Completely' sits directly before the verb it intensifies. Placing it after the verb ('forgot completely') is possible but sounds more formal and less like a blurted confession."
+              "explanation": "Because \"forgot\" is past, the clause uses \"was\" even though the sweater is still wool; \"it is\" would also be acceptable but sounds less natural here."
             }
           ]
         },
-        "naturalSpeechIpa": "/aɪ kəmˈplitli fɚˈɡɑt ɪt wəz wʌn ˈhʌndrəd pɚˈsɛnt wʊl/",
-        "imagePrompt": "Photorealistic 16:9 photograph, a woman in a laundry room holding a tiny shrunken sweater in one hand and pinching its small fabric care label with the other, facepalming with regret, natural light, no readable text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman standing by a washing machine, holding a shrunken wool sweater in one hand and smacking her forehead with the other in self-blame, the washer door open beside her. Medium shot, soft daylight in a home laundry room. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ kəmˈpliʔli fɚˈɡɑɾɪʔ wəz wʌn ˈhʌndrəd pɚˈsɛnʔ ˈwʊl/"
       }
     },
     {
@@ -242,7 +273,7 @@
       "text": "The care label says dry clean only.",
       "sourceText": "The care logo says dry clean only",
       "speaker": "Betty",
-      "ipa": "/ðə kɛr ˈleɪbəl sɛz draɪ klin ˈoʊnli/",
+      "ipa": "/ðə ˈkɛr ˌleɪbl̩ ˈsɛz ˈdraɪ ˈklinˈoʊnli/",
       "image": "rednote/betty-ep13/04.webp",
       "sourcePanels": [
         10,
@@ -250,87 +281,90 @@
       ],
       "focus": "care label",
       "analysis": {
-        "translation": "护理标签上写着：只能干洗。",
+        "translation": "洗涤标签上写着只能干洗。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — with one correction. The burned-in caption says 'The care logo says', but the small fabric tag sewn into a garment is a 'care label', not a 'logo' (a logo is a brand symbol). The corrected sentence, with 'care label' and the label wording 'dry clean only', is exactly what an American would say; 'the label says...' is the standard way to quote instructions.",
+          "status": "shared",
+          "explanation": "Yes — natural, standard wording; \"care label\" is the normal term for the tag with washing instructions, and \"says\" is how Americans report what written text states.",
           "evidence": [
-            "Garment instruction tags are called 'care labels' in US retail and laundry usage; 'care logo' is not an English term.",
-            "'The label says...' is the conventional frame for quoting printed instructions.",
-            "'Dry clean only' is the verbatim wording printed on American care labels, quoted here without articles."
+            "\"care label\" is the standard term for a garment's washing-instruction tag; many Americans also just say \"the tag\".",
+            "\"dry clean only\" is quoted directly from the label's wording, without quotation marks in speech.",
+            "\"says\" is the everyday verb for what a sign, label or text states."
           ]
         },
         "terms": [
           {
             "term": "care label",
-            "chinese": "护理标签、水洗标",
-            "ipa": "/kɛr ˈleɪbəl/",
-            "originalMeaning": "The small fabric tag sewn into a garment that lists its fiber content and washing instructions. It must not be confused with a 'logo', which is a brand's graphic symbol; the original caption's 'care logo' is a word-choice error.",
+            "chinese": "洗涤标签；护理标签",
+            "ipa": "/ˈkɛr ˌleɪbəl/",
+            "originalMeaning": "A small tag sewn into clothing that gives washing, drying and ironing instructions; here, the label she ignored.",
             "synonyms": [
+              "tag",
               "care tag",
               "washing label"
             ],
             "antonyms": [],
             "examples": [
-              "Always check the care label before you throw a sweater in the wash.",
-              "The care label on this coat says hand wash cold."
+              "Always check the care label before you put silk in the washer.",
+              "I cut the care label off because it was itchy."
             ],
-            "historicalEvolution": "'Label' comes from Old French 'label', a ribbon or strip of cloth attached to a document; standardized garment care labeling became mandatory in the US under the Care Labeling Rule of 1971, which fixed 'care label' as the everyday term."
+            "historicalEvolution": "A compound of care + label; permanent care labels became required on clothing sold in the US in the 1970s, and the term spread with them."
           },
           {
             "term": "dry clean only",
             "chinese": "只能干洗",
-            "ipa": "/draɪ klin ˈoʊnli/",
-            "originalMeaning": "A care-label instruction meaning the garment must be cleaned with solvents rather than water and must not be machine- or hand-washed. 'Only' closes off every alternative method.",
+            "ipa": "/ˈdraɪ ˌklin ˈoʊnli/",
+            "originalMeaning": "A label instruction meaning the item must be professionally dry-cleaned with solvents, not washed in water; here, the warning she missed.",
             "synonyms": [
-              "professional dry clean only"
+              "professional cleaning only"
             ],
             "antonyms": [
               "machine washable",
-              "hand wash only"
+              "hand wash"
             ],
             "examples": [
-              "The dress is dry clean only, so I save it for special occasions.",
-              "If the tag says dry clean only, hot water will ruin the fabric."
+              "This blazer is dry clean only, so don't throw it in with the towels.",
+              "I avoid buying anything that says dry clean only."
             ],
-            "historicalEvolution": "'Dry cleaning' is a 19th-century coinage for cleaning with solvents instead of water ('dry' because no water is used); 'dry clean only' became fixed label phrasing once standardized care symbols and wording spread in the mid-20th century."
+            "historicalEvolution": "Dry cleaning, using chemical solvents instead of water, developed in 19th-century France; \"dry clean only\" became a standard label phrase in the 20th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðə kɛr ˈleɪbəl sɛz draɪ klin ˈoʊnli/",
-          "fastIpa": "/ðə kɛr ˈleɪbəl sɛz draɪ klin ˈoʊnli/",
-          "carefulSpeakerGuide": "the CARE LA-bel SAYS / DRY CLEAN ON-ly",
+          "slowIpa": "/ðə ˈkɛr ˌleɪbəl ˈsɛz ˈdraɪ ˈklin ˈoʊnli/",
+          "fastIpa": "/ðə ˈkɛr ˌleɪbl̩ ˈsɛz ˈdraɪ ˈklinˈoʊnli/",
+          "carefulSpeakerGuide": "the CARE la-bel SAYS / DRY CLEAN ON-ly",
           "fastSpeechFeatures": [
-            "This short sentence barely reduces in fluent speech; 'the' before a consonant stays [ðə].",
-            "The stress contrast between 'dry clean' and the final 'only' carries the warning, with 'only' given extra length."
+            "\"label\": the second syllable is a syllabic l, [ˈleɪbl̩].",
+            "\"says\": pronounced [sɛz], not [seɪz].",
+            "\"clean only\": the n links into \"only\", [ˈklinˈoʊnli].",
+            "\"care\": American [kɛr] with a full r."
           ],
-          "intonationAndChunking": "The care label says / dry clean only ↘. The second chunk is quoted label language and gets a flatter, reading-aloud tone, with focus on 'only'.",
-          "keyDifference": "Careful and fluent versions are close here; the main fluent trait is the quoted, list-like delivery of 'dry clean only' rather than any reduction."
+          "intonationAndChunking": "The CARE label SAYS ↗ / DRY CLEAN ONly ↘ — the focus is on \"dry clean only\", said with heavy, regretful stress on each word.",
+          "keyDifference": "Carefully, \"label\" has a full second vowel and \"clean only\" is two words; fluently, \"label\" ends in a syllabic l and \"clean only\" links."
         },
         "grammar": {
-          "structure": "A simple clause (The care label says) followed by the quoted label instruction (dry clean only) as its complement, with no quotation marks in speech.",
+          "structure": "Single main clause: subject \"The care label\" (compound noun) + verb \"says\" + quoted content \"dry clean only\" as its object.",
           "points": [
             {
-              "label": "'Says' introducing quoted instructions",
-              "excerpt": "The care label says",
-              "explanation": "English uses 'say' (not 'write' or 'tell') for the content of signs, labels, and instructions: 'The sign says no parking.' The label is treated as speaking."
+              "label": "Reporting verb with quoted wording",
+              "excerpt": "says dry clean only",
+              "explanation": "\"Says\" introduces the exact words on the label; the quoted phrase works as the object, so no \"that\" or quotation marks are needed in speech."
             },
             {
-              "label": "Article-free label language",
-              "excerpt": "dry clean only",
-              "explanation": "The quoted phrase drops articles and auxiliaries because it copies the telegraphic style printed on labels. Inside a full sentence a speaker might expand it to 'it has to be dry-cleaned', but quoting the label verbatim is more vivid."
+              "label": "Compound noun",
+              "excerpt": "care label",
+              "explanation": "\"Care\" tells what kind of label it is; the main stress falls on the first word (CARE label), as in most noun compounds."
             }
           ]
         },
-        "naturalSpeechIpa": "/ðə kɛr ˈleɪbəl sɛz draɪ klin ˈoʊnli/",
-        "imagePrompt": "Photorealistic 16:9 photograph, extreme close-up of fingers pinching the small white fabric care label inside a sweater collar, washing machine drum softly blurred behind, natural light, no readable text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: extreme close-up of a young woman's fingers pulling out a small fabric care tag inside the neckline of a shrunken wool sweater, the tag's symbols blurred and unreadable, her worried face softly out of focus behind it. Shallow depth of field, soft window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈkɛr ˌleɪbl̩ ˈsɛz ˈdraɪ ˈklinˈoʊnli/"
       }
     },
     {
       "id": "05",
       "text": "And I ruined it.",
       "speaker": "Betty",
-      "ipa": "/ənd aɪ ˈruɪnd ɪt/",
+      "ipa": "/ən aɪ ˈruɪndɪʔ/",
       "image": "rednote/betty-ep13/05.webp",
       "sourcePanels": [
         12,
@@ -338,141 +372,135 @@
       ],
       "focus": "ruined",
       "analysis": {
-        "translation": "而我把它毁了。",
+        "translation": "结果我把它毁了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — starting a spoken sentence with 'And' and using 'ruin' for a garment destroyed by washing are both completely natural in American conversation. 'Ruin' is the go-to verb for clothes, plans, and surprises that have been spoiled beyond repair.",
+          "status": "shared",
+          "explanation": "Yes — natural, standard wording for admitting you damaged something beyond repair.",
           "evidence": [
-            "Sentence-initial 'And' is standard in spoken American narration, whatever school grammar says.",
-            "'Ruin' is the everyday American verb for irreversible damage to clothing ('You ruined my shirt').",
-            "The flat pronoun 'it' as the object keeps the focus on the speaker's blame, a typical confession pattern."
+            "\"ruined\" is the everyday verb for damaging something so badly it can't be used.",
+            "Starting with \"And\" links this regretful conclusion to the label she just read, a normal spoken pattern.",
+            "The simple past reports a completed, irreversible result."
           ]
         },
         "terms": [
           {
             "term": "ruin",
-            "chinese": "毁掉、糟蹋",
+            "chinese": "毁掉；弄坏",
             "ipa": "/ˈruɪn/",
-            "originalMeaning": "To damage something so badly that it loses its value or use. Originally it meant the collapse of a building; the modern everyday sense covers anything spoiled beyond fixing — clothes, plans, appetites, surprises.",
+            "originalMeaning": "To damage something so badly that it loses its value or can't be used, or to spoil an experience (ruin dinner, ruin the surprise); here, she destroyed the sweater by washing it.",
             "synonyms": [
-              "destroy",
               "wreck",
-              "mess up"
+              "destroy",
+              "trash"
             ],
             "antonyms": [
               "save",
-              "fix",
-              "restore"
+              "preserve",
+              "fix"
             ],
             "examples": [
-              "I left the cake in the oven too long and ruined it.",
-              "Don't tell her about the party — you'll ruin the surprise."
+              "The rain totally ruined our picnic.",
+              "Don't tell me the ending — you'll ruin it."
             ],
-            "historicalEvolution": "'Ruin' comes from Latin 'ruina' (a collapse, from 'ruere', to fall) through Old French 'ruine'; it first described fallen buildings, then extended metaphorically to fortunes, reputations, and eventually any spoiled thing."
+            "historicalEvolution": "From Old French ruine, from Latin ruina (a collapse, from ruere, to fall); the noun came first in English, and the verb followed in the 16th century."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ænd aɪ ˈruɪnd ɪt/",
-          "fastIpa": "/ənd aɪ ˈruɪnd ɪt/",
-          "carefulSpeakerGuide": "and I RU-ined IT",
+          "fastIpa": "/ən aɪ ˈruɪndɪʔ/",
+          "carefulSpeakerGuide": "and i RU-ined it",
           "fastSpeechFeatures": [
-            "'And' reduces to [ənd] or even [ən] at the start of the breath group.",
-            "The final /d/ of 'ruined' links into 'it', sounding like 'ruined-it' as one unit."
+            "\"And\": weak form [ən].",
+            "\"ruined it\": the d links into \"it\", and the final t is a glottal stop, [ˈruɪndɪʔ].",
+            "\"ruined\": two syllables, [ˈruɪnd], not one."
           ],
-          "intonationAndChunking": "And I ruined it ↘. One short falling chunk; the focus is 'ruined', and the fall signals resigned finality.",
-          "keyDifference": "Careful speech gives 'and' its full vowel and pauses before 'it'; fluent speech reduces 'and' and glues 'ruined it' together."
+          "intonationAndChunking": "And I RUined it ↘ — one group; the focus is on \"ruined\", with a low, defeated fall.",
+          "keyDifference": "Carefully, \"and\" is full and \"it\" ends in a released t; fluently, \"and\" shrinks to [ən] and \"ruined it\" becomes one word ending in a glottal stop."
         },
         "grammar": {
-          "structure": "A short independent clause coordinated with the previous sentence by initial 'And': subject 'I', past-tense verb 'ruined', object pronoun 'it'.",
+          "structure": "Coordinator \"And\" + main clause: subject \"I\" + simple past \"ruined\" + object \"it\".",
           "points": [
             {
-              "label": "Sentence-initial coordinator",
+              "label": "Sentence-initial \"And\"",
               "excerpt": "And I ruined it",
-              "explanation": "In speech, 'And' at the start of a sentence chains the consequence onto the previous statement (the label warned her, and she ruined it anyway). It marks narrative sequence, not a grammar mistake."
-            },
-            {
-              "label": "Transitive verb with pronoun object",
-              "excerpt": "ruined it",
-              "explanation": "'Ruin' is transitive and needs an object; the pronoun 'it' refers back to the sweater. English places the pronoun after the verb here, unlike phrasal verbs where pronouns split the pair."
+              "explanation": "\"And\" connects this clause to the previous sentence, adding the painful consequence; starting with \"and\" is common in speech for a dramatic conclusion."
             }
           ]
         },
-        "naturalSpeechIpa": "/ənd aɪ ˈruɪnd ɪt/",
-        "imagePrompt": "Photorealistic 16:9 photograph, a woman staring down at a tiny ruined sweater draped over her hands, shoulders slumped in a laundry room, washing machine door open beside her, natural light, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman sitting on the laundry room floor with her back against the washing machine, holding a tiny shrunken wool sweater limply in her lap, head down in defeat. Medium shot, soft gray natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ən aɪ ˈruɪndɪʔ/"
       }
     },
     {
       "id": "06",
       "text": "Problem solved.",
       "speaker": "Betty",
-      "ipa": "/ˈprɑbləm sɑlvd/",
+      "ipa": "/ˈprɑbləm ˈsɑɫvd/",
       "image": "rednote/betty-ep13/06.webp",
       "sourcePanels": [
         15
       ],
       "focus": "Problem solved",
       "analysis": {
-        "translation": "问题解决了。",
+        "translation": "问题解决。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Problem solved' is a fixed American conversational formula, usually delivered with comic confidence after a workaround. Here it is ironic: the 'solution' is wearing the ruined sweater as a hat.",
+          "status": "shared",
+          "explanation": "Yes — a natural, common formula in American and other English for announcing that a fix has been found, often said with satisfaction or humor.",
           "evidence": [
-            "The verbless formula 'Problem solved' is entrenched in American speech and workplace talk.",
-            "Its brisk, declarative delivery signals (often tongue-in-cheek) closure of an issue.",
-            "Americans use it precisely for makeshift fixes, not only real solutions."
+            "\"Problem solved.\" is a fixed short expression, not a full sentence, used to declare an issue handled.",
+            "It is often said ironically about a makeshift fix, which fits her turning the sweater into a hat.",
+            "Americans also say \"Done.\" or \"Fixed it.\" in similar moments."
           ]
         },
         "terms": [
           {
-            "term": "Problem solved",
-            "chinese": "问题解决了（搞定）",
-            "ipa": "/ˈprɑbləm sɑlvd/",
-            "originalMeaning": "A fixed formula announcing that a difficulty has been dealt with. Literally 'the problem has been solved' with the grammar stripped away; in everyday use it often carries a wink, claiming victory over a problem that was really just worked around.",
+            "term": "problem solved",
+            "chinese": "问题解决；搞定",
+            "ipa": "/ˈprɑbləm ˈsɑlvd/",
+            "originalMeaning": "A short exclamation meaning a difficulty has been dealt with, often a quick or clever fix; here, her improvised use for the shrunken sweater.",
             "synonyms": [
-              "all set",
-              "done and done"
+              "sorted",
+              "done",
+              "fixed it"
             ],
-            "antonyms": [
-              "still stuck",
-              "back to square one"
-            ],
+            "antonyms": [],
             "examples": [
-              "The Wi-Fi died, so I plugged in a cable. Problem solved.",
-              "No corkscrew? Problem solved — she pushed the cork in with a spoon."
+              "Just put a rug over the stain — problem solved.",
+              "We'll carpool, problem solved."
             ],
-            "historicalEvolution": "'Solve' comes from Latin 'solvere' (to loosen, untie); the clipped formula 'Problem solved' spread with 20th-century workplace and military brevity and is now a stock punchline for improvised fixes."
+            "historicalEvolution": "A reduced form of \"the problem is solved\"; its use as a standalone catchphrase is a feature of modern conversational English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈprɑbləm sɑlvd/",
-          "fastIpa": "/ˈprɑbləm sɑlvd/",
-          "carefulSpeakerGuide": "PROB-lem SOLVED",
+          "slowIpa": "/ˈprɑbləm ˈsɑlvd/",
+          "fastIpa": "/ˈprɑbləm ˈsɑɫvd/",
+          "carefulSpeakerGuide": "PROB-lem / SOLVED",
           "fastSpeechFeatures": [
-            "The two-word formula is delivered as a single rhythmic chunk with stress on 'solved'.",
-            "The final /vd/ cluster of 'solved' is released crisply to give the line its punch."
+            "\"problem\": American [ˈprɑbləm] with an open [ɑ] and reduced second syllable.",
+            "\"solved\": the l is dark before v, and the final [vd] is voiced, [ˈsɑɫvd]."
           ],
-          "intonationAndChunking": "Problem solved ↘. One falling chunk; the fall is the full stop that sells the joke.",
-          "keyDifference": "There is almost no reduction in this formula at any speed; the fluent trait is its single-chunk, deadpan delivery."
+          "intonationAndChunking": "PROBlem ↗ / SOLVED ↘ — a small rise on \"problem\", then a confident fall on \"solved\", the focus.",
+          "keyDifference": "Carefully, there is a slight pause between the words; fluently, they run together, but the final [vd] cluster is kept so it doesn't sound like \"solve\"."
         },
         "grammar": {
-          "structure": "A verbless exclamatory fragment: a noun ('Problem') plus a past participle ('solved'), standing in for the full clause 'The problem has been solved'.",
+          "structure": "Verbless clause: noun \"Problem\" + past participle \"solved\", reduced from \"The problem is solved.\"",
           "points": [
             {
-              "label": "Elliptical passive",
-              "excerpt": "Problem solved",
-              "explanation": "The auxiliary and article are deleted, leaving noun + participle. English headlines and spoken formulas use this compression ('Mission accomplished', 'Case closed'); the missing 'has been' is understood."
+              "label": "Reduced passive clause",
+              "excerpt": "Problem solved.",
+              "explanation": "The article and \"is\" are dropped, leaving noun + past participle, a compact passive used in headlines and quick announcements; the full sentence would sound slower and less playful."
             }
           ]
         },
-        "naturalSpeechIpa": "/ˈprɑbləm sɑlvd/",
-        "imagePrompt": "Photorealistic 16:9 photograph, a woman grinning proudly while wearing a tiny shrunken white sweater on her head like a hat, laundry room background, playful expression, natural light, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman in front of a bedroom mirror pulling a small shrunken wool sweater onto her head like a hat, with a triumphant, self-satisfied grin. Medium shot, warm natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈprɑbləm ˈsɑɫvd/"
       }
     },
     {
       "id": "07",
       "text": "It's a vintage winter hat now.",
       "speaker": "Betty",
-      "ipa": "/ɪts ə ˈvɪntɪdʒ ˈwɪntɚ hæt naʊ/",
+      "ipa": "/ɪtsə ˈvɪntɪdʒ ˈwɪnɚ ˈhæʔ ˈnaʊ/",
       "image": "rednote/betty-ep13/07.webp",
       "sourcePanels": [
         16,
@@ -480,133 +508,137 @@
       ],
       "focus": "vintage",
       "analysis": {
-        "translation": "它现在是一顶复古冬帽了。",
+        "translation": "现在它是一顶复古冬帽了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — rebranding a ruined item as 'vintage' is a very American joke, because 'vintage' is the flattering retail word for old things. The deadpan copular sentence with final 'now' announces the item's new identity exactly as a native speaker would.",
+          "status": "shared",
+          "explanation": "Yes — natural English; \"vintage\" is the usual fashion word for old-style clothing, used here jokingly to rebrand a ruined sweater.",
           "evidence": [
-            "'Vintage' is the standard American euphemism for second-hand or old-fashioned goods, especially clothing.",
-            "'Now' placed at the end marks a change of state or identity in spoken American English.",
-            "The simple 'It's a...' frame is the default way to present a (re)classification."
+            "\"vintage\" in fashion means from an earlier era or in that style, and is widely used in American retail talk.",
+            "Stacking modifiers as \"vintage winter hat\" follows normal English order (quality before purpose).",
+            "\"now\" at the end marks the change of identity: it was a sweater, now it's a hat."
           ]
         },
         "terms": [
           {
             "term": "vintage",
-            "chinese": "复古的、有年头的",
+            "chinese": "复古的；古着的",
             "ipa": "/ˈvɪntɪdʒ/",
-            "originalMeaning": "Originally the word for the yield of a grape harvest and then for wine from a good year; applied to objects it means old in a valuable, characterful way — the polite opposite of merely 'old' or 'used'. Calling the shrunken sweater 'vintage' is face-saving spin.",
+            "originalMeaning": "Of clothes, furniture or cars: from an earlier era and valued for its style or quality, or made to look that way; originally, the year or harvest of a wine. Here, a joking label for her accidental hat.",
             "synonyms": [
               "retro",
+              "old-school",
               "classic"
             ],
             "antonyms": [
-              "brand-new",
-              "modern"
+              "modern",
+              "brand-new"
             ],
             "examples": [
-              "She found a vintage leather jacket at the flea market.",
-              "This camera is vintage — it still uses film."
+              "She found a vintage leather jacket at a thrift store for twenty bucks.",
+              "He restores vintage cars in his garage."
             ],
-            "historicalEvolution": "'Vintage' comes from Latin 'vindemia' (grape-gathering: vinum + demere) via Old French 'vendange'; English borrowed it for wine harvests in the 15th century, and the flattering sense 'old but prized' for objects developed in the 20th century."
+            "historicalEvolution": "From Anglo-French vendage, Old French vendange, from Latin vindemia (grape harvest); it meant a wine's harvest year, then \"of high quality from a past period\", and the fashion sense became common in the 20th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪts ə ˈvɪntɪdʒ ˈwɪntər hæt naʊ/",
-          "fastIpa": "/ɪts ə ˈvɪntɪdʒ ˈwɪntɚ hæt naʊ/",
-          "carefulSpeakerGuide": "it's a VIN-tage WIN-ter HAT NOW",
+          "slowIpa": "/ɪts ə ˈvɪntɪdʒ ˈwɪntɚ ˈhæt ˈnaʊ/",
+          "fastIpa": "/ɪtsə ˈvɪntɪdʒ ˈwɪnɚ ˈhæʔ ˈnaʊ/",
+          "carefulSpeakerGuide": "it's a VIN-tage WIN-ter HAT / NOW",
           "fastSpeechFeatures": [
-            "The t in 'winter' flaps in fluent American speech: [ˈwɪntɚ] often sounds close to 'winner'.",
-            "The article 'a' reduces to [ə] and 'it's' stays tight [ɪts].",
-            "Final 'now' gets a long, falling diphthong for comic emphasis."
+            "\"winter\": the t after n drops, so it sounds like \"WIN-er\" [ˈwɪnɚ], a common American reduction.",
+            "\"hat now\": the t is a glottal stop before n, [ˈhæʔ ˈnaʊ].",
+            "\"It's a\": runs together as [ɪtsə].",
+            "\"vintage\": the ending is [ɪdʒ], not \"-age\" as in \"age\"."
           ],
-          "intonationAndChunking": "It's a vintage winter hat / now ↘. Focus builds through 'vintage winter hat' and lands on 'now', the word that announces the transformation.",
-          "keyDifference": "Careful delivery keeps the [t] in 'winter'; fluent delivery flaps it and stretches 'now' for the punchline."
+          "intonationAndChunking": "It's a VINtage WINter HAT ↘ / NOW ↘ — focus on \"vintage\", with \"now\" stressed at the end to mark the transformation.",
+          "keyDifference": "Carefully, \"winter\" and \"hat\" keep their t sounds; fluently, \"winter\" becomes \"winner\" and \"hat\" ends in a glottal stop."
         },
         "grammar": {
-          "structure": "A copular clause: subject 'It', contracted copula ''s', and a noun-phrase predicate (a vintage winter hat) followed by the time adverb 'now'.",
+          "structure": "Single main clause: subject \"It\" (the sweater) + linking verb \"'s\" + noun phrase \"a vintage winter hat\" (two modifiers + head noun) + time adverb \"now\".",
           "points": [
             {
-              "label": "Stacked modifiers in the noun phrase",
+              "label": "Order of noun modifiers",
               "excerpt": "a vintage winter hat",
-              "explanation": "English stacks adjectives before the noun in a fixed order: 'vintage' (age/style) before 'winter' (purpose/season) before the head noun 'hat'. Reordering them ('a winter vintage hat') sounds wrong to native ears."
+              "explanation": "The opinion/style word \"vintage\" comes before the purpose noun \"winter\", which sits right next to the head noun; \"a winter vintage hat\" sounds wrong."
             },
             {
-              "label": "Sentence-final 'now' of change",
-              "excerpt": "winter hat now",
-              "explanation": "Final 'now' does not just locate time; it contrasts the present identity with the previous one (it was a sweater, it's a hat now)."
+              "label": "\"now\" marking a change of state",
+              "excerpt": "now",
+              "explanation": "End-position \"now\" contrasts the new identity with the old one, implying \"it used to be a sweater\"."
             }
           ]
         },
-        "naturalSpeechIpa": "/ɪts ə ˈvɪntɪdʒ ˈwɪntɚ hæt naʊ/",
-        "imagePrompt": "Photorealistic 16:9 photograph, a smiling woman wearing a small white knitted sweater on her head as if it were a winter hat, posing proudly in a laundry room, natural light, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman outdoors on a snowy city sidewalk wearing a small knitted wool sweater stretched over her head as a slouchy hat, sleeves dangling like ear flaps, smiling confidently at the camera. Medium shot, soft overcast winter daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪtsə ˈvɪntɪdʒ ˈwɪnɚ ˈhæʔ ˈnaʊ/"
       }
     },
     {
       "id": "08",
       "text": "Very chic.",
       "speaker": "Betty",
-      "ipa": "/ˈvɛri ʃik/",
+      "ipa": "/ˈvɛri ˈʃik/",
       "image": "rednote/betty-ep13/08.webp",
       "sourcePanels": [
         18
       ],
       "focus": "chic",
       "analysis": {
-        "translation": "非常时髦。",
+        "translation": "超有范儿。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'chic' is a French loanword fully at home in American fashion talk, pronounced 'sheek'. As a fragment it works as a smug final verdict on an outfit; the usage is shared with British English, though the fashion-register flavor is identical in the US.",
+          "explanation": "Yes — natural English; \"Very chic.\" is a common, slightly playful compliment about style, used in American speech and elsewhere.",
           "evidence": [
-            "'Chic' is the standard American fashion-magazine adjective for stylish elegance.",
-            "The verbless evaluative fragment ('Very chic.') mirrors spoken American reactions to outfits.",
-            "Its pronunciation /ʃik/ (not 'chick') is fixed in American usage."
+            "\"chic\" is a French loanword for stylish, well established in English fashion talk.",
+            "The verbless fragment \"Very chic.\" is a normal spoken comment, often said with mock sophistication.",
+            "Here it is self-ironic: she is praising her improvised hat."
           ]
         },
         "terms": [
           {
             "term": "chic",
-            "chinese": "时髦别致的",
-            "ipa": "/ʃik/",
-            "originalMeaning": "Stylish and elegant in a smart, understated way. It praises taste rather than trendiness: a chic outfit looks effortlessly well put together. Here it is used ironically about a sweater worn as a hat.",
+            "chinese": "时髦的；有范儿的",
+            "ipa": "/ˈʃik/",
+            "originalMeaning": "Stylish and fashionable in an elegant way; here, she jokingly praises her shrunken-sweater hat.",
             "synonyms": [
               "stylish",
-              "elegant"
+              "fashionable",
+              "classy"
             ],
             "antonyms": [
               "frumpy",
-              "tacky"
+              "dowdy",
+              "unfashionable"
             ],
             "examples": [
-              "She wore a chic black dress with simple gold earrings.",
-              "The café has a chic, minimalist interior."
+              "Her apartment is small but really chic.",
+              "A white shirt and black pants always look chic."
             ],
-            "historicalEvolution": "'Chic' was borrowed from French in the mid-19th century; the French word itself may come from German 'Schick' (skill, aptness). English kept the French pronunciation /ʃik/ while naturalizing the spelling."
+            "historicalEvolution": "Borrowed from French chic (stylishness), of uncertain origin; it entered English in the 19th century, first as a noun and soon as an adjective, keeping the French pronunciation with [ʃ]."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈvɛri ʃik/",
-          "fastIpa": "/ˈvɛri ʃik/",
-          "carefulSpeakerGuide": "VER-y CHIC (sheek)",
+          "slowIpa": "/ˈvɛri ˈʃik/",
+          "fastIpa": "/ˈvɛri ˈʃik/",
+          "carefulSpeakerGuide": "VER-y / CHIC",
           "fastSpeechFeatures": [
-            "The whole fragment is two beats; the ironic delivery stretches 'chic' slightly.",
-            "The /ʃ/ onset and long /i/ of 'chic' must stay French-style; [tʃɪk] would be a different word ('chick')."
+            "\"chic\": pronounced like \"sheek\" [ʃik], never like \"chick\" [tʃɪk].",
+            "\"very\": American [ˈvɛri], with a clear r and no tap; start with [v], not [w]."
           ],
-          "intonationAndChunking": "Very chic ↘. A single short falling chunk, delivered deadpan as the final verdict.",
-          "keyDifference": "Careful and fluent forms barely differ; the fluent trait is timing — a slight pause before 'chic' for comic effect."
+          "intonationAndChunking": "VERy CHIC ↘ — focus on \"chic\", often stretched with a mock-posh fall.",
+          "keyDifference": "There is little reduction here; the key is the stretched, self-satisfied delivery of \"chic\" with [ʃ], which carries the irony in both careful and fluent speech."
         },
         "grammar": {
-          "structure": "An elliptical evaluative fragment: the intensifier 'Very' plus the adjective 'chic', with the subject and copula ('It is') omitted because the referent is on screen.",
+          "structure": "Verbless adjective phrase: adverb \"Very\" + adjective \"chic\"; the subject and verb (\"It's\") are understood.",
           "points": [
             {
-              "label": "Copula ellipsis in reactions",
-              "excerpt": "Very chic",
-              "explanation": "Spoken reactions routinely drop 'It is' when the thing being judged is visible or just mentioned: 'Very nice', 'So cute', 'Very chic'. The full clause is recoverable from context."
+              "label": "Ellipsis of subject and verb",
+              "excerpt": "Very chic.",
+              "explanation": "The full sentence is \"It's very chic\"; dropping \"It's\" turns it into a quick evaluative comment, common for compliments and reactions."
             }
           ]
         },
-        "naturalSpeechIpa": "/ˈvɛri ʃik/",
-        "imagePrompt": "Photorealistic 16:9 photograph, a woman posing smugly like a fashion model while wearing a tiny knitted sweater as a hat, chin raised, laundry room behind her, natural light, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman posing in front of a full-length mirror with one hand on her hip and chin raised, wearing a small knitted wool sweater as a slouchy winter hat, giving a mock-glamorous smirk. Medium shot, soft warm natural light in a bedroom. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈvɛri ˈʃik/"
       }
     }
   ]

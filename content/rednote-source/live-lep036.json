@@ -1,1295 +1,1489 @@
 {
- "id": "live-lep036",
- "source": "live",
- "title": "约对方看电影",
- "eyebrow": "Live English 身临其境学英语",
- "description": "同一场约人看电影的对话，用四种语域各说一遍：生硬版（命令式、像下命令）、Casual 版、Natural 版和 Formal 版，最后还一起敲定 7 点的场次并去吃点东西。学 wanna、pick you up、work for you、grab a bite 等约人表达的语域差别。",
- "level": "B1–B2",
- "accent": "sky",
- "sourceUrl": "https://www.rednote.com/discovery/item/6a97fdb80000000025034c98?type=video&xsec_token=ABvvqx0m1D8Bk0DRNTPdUs7xKMyusVVYwakbZkYaoHqbY=&xsec_source=pc_share",
- "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
- "sentences": [
-  {
-   "id": "01",
-   "text": "You want me to?",
-   "speaker": "男",
-   "ipa": "/jə wɑnt mi tə/",
-   "image": "rednote/live-lep036/01.webp",
-   "sourcePanels": [
-    2
-   ],
-   "focus": "You want me to",
-   "analysis": {
-    "translation": "你是要我（去）吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — this baffled echo is natural American speech: he repeats the shape of her command as a question because an invitation has never sounded like an order before.",
-     "evidence": [
-      "The rising fragment checks whether he heard an order or an invitation.",
-      "'You want me to?' can also be a genuine clarifier ('You want me to (do what?)') — here the comedy is that her line gave him nothing else to repeat."
-     ]
-    },
-    "terms": [
-     {
-      "term": "You want me to?",
-      "chinese": "你是要我去/做吗？（困惑地反问）",
-      "ipa": "/ju wɑnt mi tə/",
-      "originalMeaning": "An echo question expressing disbelief at an apparent instruction: \"Are you actually telling me to do this?\" The missing main verb is the joke — her command had no invitation in it.",
-      "synonyms": [
-       "You talking to me?",
-       "I should?"
+  "id": "live-lep036",
+  "source": "live",
+  "title": "约对方看电影",
+  "eyebrow": "Live English 身临其境学英语",
+  "description": "同一场约人看电影的对话，用四种语域各说一遍：生硬版（命令式、像下命令）、Casual 版、Natural 版和 Formal 版，最后还一起敲定 7 点的场次并去吃点东西。学 wanna、pick you up、work for you、grab a bite 等约人表达的语域差别。",
+  "level": "B1–B2",
+  "accent": "sky",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6a97fdb80000000025034c98?type=video&xsec_token=ABvvqx0m1D8Bk0DRNTPdUs7xKMyusVVYwakbZkYaoHqbY=&xsec_source=pc_share",
+  "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
+  "sentences": [
+    {
+      "id": "01",
+      "text": "You want me to?",
+      "speaker": "男",
+      "ipa": "/jə ˈwɑn mi tu/",
+      "image": "rednote/live-lep036/01.webp",
+      "sourcePanels": [
+        2
       ],
-      "antonyms": [],
-      "examples": [
-       "'Clean the garage.' 'You want me to?'",
-       "He pointed at the ladder. \"You want me to climb that?\""
-      ],
-      "historicalEvolution": "Elliptical echo questions are an old conversational device; this one's modern flavor comes from deadpan delivery in sitcoms."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ju wɑnt mi tə/",
-     "fastIpa": "/jə wɑnt mi tə/",
-     "carefulSpeakerGuide": "You WANT me to?",
-     "fastSpeechFeatures": [
-      "Sentence-initial 'you' can lighten to /jə/.",
-      "The rise starts on \"want\" and peaks at the end — pure bafflement."
-     ],
-     "intonationAndChunking": "You want me to? ↗↗ — a double-take in intonation form.",
-     "keyDifference": "Fluent delivery is quicker and higher; careful delivery spells out his confusion more slowly."
-    },
-    "naturalSpeechIpa": "/jə wɑnt mi tə/",
-    "grammar": {
-     "structure": "An elliptical echo question: subject \"You\" + \"want\" + \"me to\", with the main verb (watch a movie) omitted because her line just supplied it.",
-     "points": [
-      {
-       "label": "Echo with omitted verb",
-       "excerpt": "You want me to?",
-       "explanation": "The infinitive after 'to' is missing ('to watch it with you?') — echo questions routinely drop everything except the surprising part, which here is being ordered at all."
+      "focus": "You want me to",
+      "analysis": {
+        "translation": "你要我去？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural informal English; a statement said with rising intonation, ending on a stranded \"to\".",
+          "evidence": [
+            "\"You want me to?\" is a declarative question: statement word order turned into a question by rising pitch, typical of surprised or skeptical replies.",
+            "The sentence ends with \"to\" because the verb phrase (\"watch a movie with you\") is understood from context.",
+            "The more neutral question would be \"Do you want me to?\"; dropping \"Do\" makes it sound more reactive."
+          ]
+        },
+        "terms": [
+          {
+            "term": "You want me to?",
+            "chinese": "你要我（去做）？",
+            "ipa": "/ju ˈwɑnt mi ˌtu/",
+            "originalMeaning": "A clipped question checking whether the other person wants you to do the thing just mentioned; here the man reacts with mild surprise to a blunt demand to watch a movie.",
+            "synonyms": [
+              "Do you want me to?",
+              "You're asking me to?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "\"Can you call the landlord?\" \"You want me to? Fine.\"",
+              "\"Someone should tell him.\" \"You want me to?\""
+            ],
+            "historicalEvolution": "Ending a clause on infinitival \"to\" with the verb phrase left out is a long-standing feature of English, especially in speech."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ju ˈwɑnt mi tu/",
+          "fastIpa": "/jə ˈwɑn mi tu/",
+          "carefulSpeakerGuide": "you WANT me to?",
+          "fastSpeechFeatures": [
+            "\"want me\": the /t/ drops between /n/ and /m/, [ˈwɑn mi].",
+            "\"to\": at the end of the sentence it keeps its full vowel [tu], because it is stranded.",
+            "\"You\": weakens to [jə]."
+          ],
+          "intonationAndChunking": "You WANT me to? ↗ — one thought group with a rising tune that turns the statement into a question; focus on \"want\".",
+          "keyDifference": "Careful speech releases the /t/ of \"want\"; fluent speech drops it and weakens \"you\", but final \"to\" stays full in both."
+        },
+        "grammar": {
+          "structure": "Declarative question: subject \"You\" + verb \"want\" + object \"me\" + infinitive marker \"to\" with its verb phrase ellipted.",
+          "points": [
+            {
+              "label": "Declarative question",
+              "excerpt": "You want me to?",
+              "explanation": "Statement word order with rising intonation asks for confirmation and often signals surprise; \"Do you want me to?\" is the neutral form."
+            },
+            {
+              "label": "Verb phrase ellipsis after to",
+              "excerpt": "me to",
+              "explanation": "The infinitive's verb phrase is left out because it is clear from context; English keeps \"to\" rather than dropping the whole infinitive."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young man in a café pointing at himself with raised eyebrows and a puzzled half-smile as a young woman across the table looks at him expectantly; soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jə ˈwɑn mi tu/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a man pointing at himself with a baffled expression, unsure whether he has just been invited or assigned homework, outside a cinema, evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "02",
-   "text": "Is this an assignment?",
-   "speaker": "男",
-   "ipa": "/ɪz ðɪs ən əˈsaɪnmənt/",
-   "image": "rednote/live-lep036/02.webp",
-   "sourcePanels": [
-    3
-   ],
-   "focus": "assignment",
-   "analysis": {
-    "translation": "这是（老师布置的）作业吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the joke lands because \"assignment\" is the everyday American school and work word for a task you are ordered to complete; his deadpan question names exactly how her imperative felt.",
-     "evidence": [
-      "In US schools, homework tasks are 'assignments'; at work, a boss hands out assignments.",
-      "The humor needs no setup — every American student has felt an order become an assignment."
-     ]
-    },
-    "terms": [
-     {
-      "term": "assignment",
-      "chinese": "（学校/工作的）任务，作业",
-      "ipa": "/əˈsaɪnmənt/",
-      "originalMeaning": "A piece of work given to you by a teacher or boss, with a deadline implied. His question reframes her \"invitation\" as schoolwork — the punchline of the awkward version.",
-      "synonyms": [
-       "homework",
-       "task",
-       "chore (household)"
+    {
+      "id": "02",
+      "text": "Is this an assignment?",
+      "speaker": "男",
+      "ipa": "/ɪz ðɪs ən əˈsaɪnmənt/",
+      "image": "rednote/live-lep036/02.webp",
+      "sourcePanels": [
+        3
       ],
-      "antonyms": [
-       "invitation",
-       "date",
-       "favor"
-      ],
-      "examples": [
-       "The assignment is due on Monday.",
-       "Her first assignment at the firm was a research memo."
-      ],
-      "historicalEvolution": "From Latin assignare, 'to mark out' — work marked out for you by someone else; the school sense is 19th-century American."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɪz ðɪs ən əˈsaɪnmənt/",
-     "fastIpa": "/ɪz ðɪs ən əˈsaɪnmənt/",
-     "carefulSpeakerGuide": "Is this an as-SIGN-ment?",
-     "fastSpeechFeatures": [
-      "Keep the question deadpan — the comedy dies if he sounds actually angry."
-     ],
-     "intonationAndChunking": "Is this an assignment? ↗ — dry, pointed, funny.",
-     "keyDifference": "Careful and fluent versions match; delivery is flat either way — that flatness is the joke."
-    },
-    "naturalSpeechIpa": "/ɪz ðɪs ən əˈsaɪnmənt/",
-    "grammar": {
-     "structure": "A yes-no question: 'Is' + subject 'this' + noun phrase 'an assignment', reclassifying her invitation as schoolwork.",
-     "points": [
-      {
-       "label": "Is this...? reclassification",
-       "excerpt": "Is this an assignment",
-       "explanation": "The frame 'Is this an X?' does not ask for information — it protests a category: 'surely this cannot be a date if it sounds like homework'."
+      "focus": "assignment",
+      "analysis": {
+        "translation": "这是在给我布置任务吗？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural, dry reply teasing that the invitation sounded like an order.",
+          "evidence": [
+            "\"assignment\" evokes school or work tasks, so asking \"Is this an assignment?\" pokes fun at the commanding tone.",
+            "Similar American quips: \"Is that an order?\" or \"Do I have a choice?\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "assignment",
+            "chinese": "任务；作业",
+            "ipa": "/əˈsaɪnmənt/",
+            "originalMeaning": "A task given to someone as part of their studies or job; here he jokingly treats her blunt invitation as homework he must complete.",
+            "synonyms": [
+              "task",
+              "order",
+              "homework"
+            ],
+            "antonyms": [
+              "invitation",
+              "option"
+            ],
+            "examples": [
+              "The history assignment is due Monday.",
+              "Her first assignment as a reporter was covering a city council meeting."
+            ],
+            "historicalEvolution": "From Old French assignement, from Latin assignare, \"to mark out, allot\"; the sense of a task given to a student is common in American English from the late 1800s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɪz ðɪs ən əˈsaɪnmənt/",
+          "fastIpa": "/ɪz ðɪs ən əˈsaɪnmənt/",
+          "carefulSpeakerGuide": "IS this an as-SIGN-ment?",
+          "fastSpeechFeatures": [
+            "\"this an\": the words link, [ðɪsən].",
+            "\"assignment\": the /ɡ/ is silent and the final /t/ is usually unreleased, [əˈsaɪnmən(t)]."
+          ],
+          "intonationAndChunking": "Is this an asSIGNment? ↗ — one rising yes/no question; focus on \"assignment\".",
+          "keyDifference": "Careful speech separates the words and releases the final /t/; fluent speech links \"this an\" and leaves the /t/ of \"assignment\" unreleased."
+        },
+        "grammar": {
+          "structure": "Yes/no question: verb \"Is\" + subject \"this\" + complement noun phrase \"an assignment\".",
+          "points": [
+            {
+              "label": "Yes/no question with be",
+              "excerpt": "Is this an assignment",
+              "explanation": "With \"be\" as the main verb, the verb moves before the subject; no \"do\" is needed."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young man in a café holding a coffee cup and giving a wry, skeptical look across the table at a young woman who stands with arms crossed; soft daylight from a large window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪz ðɪs ən əˈsaɪnmənt/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a man deadpanning a joke question to a woman outside a cinema, holding an imaginary notebook, evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "03",
-   "text": "No, I'm inviting you.",
-   "speaker": "女",
-   "ipa": "/noʊ aɪm ɪnˈvaɪtɪŋ jə/",
-   "image": "rednote/live-lep036/03.webp",
-   "sourcePanels": [
-    4
-   ],
-   "focus": "I'm inviting you",
-   "analysis": {
-    "translation": "不是，我是在邀请你。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — \"I'm inviting you\" with stress on \"inviting\" is the natural American correction move: she names the speech act she intended, contrasting it with the order he heard.",
-     "evidence": [
-      "The present progressive ('I'm inviting') describes the act happening in this very conversation.",
-      "The humor is that she has to announce the invitation — natural invitations never need the announcement."
-     ]
-    },
-    "terms": [
-     {
-      "term": "invite",
-      "chinese": "邀请",
-      "ipa": "/ɪnˈvaɪt/",
-      "originalMeaning": "To ask someone to come somewhere or do something with you. The noun is \"invitation\"; the verb stressed on the second syllable is what she reaches for here.",
-      "synonyms": [
-       "ask out (romantic)",
-       "ask along",
-       "have over"
+    {
+      "id": "03",
+      "text": "No, I'm inviting you.",
+      "speaker": "女",
+      "ipa": "/ˈnoʊ | əm ɪnˈvaɪɾɪŋ jə/",
+      "image": "rednote/live-lep036/03.webp",
+      "sourcePanels": [
+        4
       ],
-      "antonyms": [
-       "order",
-       "assign",
-       "command"
-      ],
-      "examples": [
-       "I'm inviting you to my birthday dinner.",
-       "She invited him to the wedding."
-      ],
-      "historicalEvolution": "From Latin invitare, 'to summon, entertain'; the romantic 'ask out' split off as its own phrasal verb in 20th-century American English."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/noʊ aɪm ɪnˈvaɪtɪŋ ju/",
-     "fastIpa": "/noʊ aɪm ɪnˈvaɪtɪŋ jə/",
-     "carefulSpeakerGuide": "No, I'm in-VI-ting you",
-     "fastSpeechFeatures": [
-      "'you' can lighten to /jə/ at the end.",
-      "The stress on \"inviting\" does the arguing."
-     ],
-     "intonationAndChunking": "No ↘, I'm INVITING you ↗ — half protest, half clarification.",
-     "keyDifference": "Fluent delivery shrinks \"you\"; the word \"inviting\" must stay huge — it is her whole defense."
-    },
-    "naturalSpeechIpa": "/noʊ aɪm ɪnˈvaɪtɪŋ jə/",
-    "grammar": {
-     "structure": "A denial plus a present-progressive statement: 'No' + 'I'm inviting you', where the progressive presents the invitation as an act in progress.",
-     "points": [
-      {
-       "label": "Progressive for a speech act",
-       "excerpt": "I'm inviting you",
-       "explanation": "Saying 'I'm inviting you' performs and labels the act at once — English uses the progressive for such in-progress acts ('I'm apologizing', 'I'm asking you out')."
+      "focus": "I'm inviting you",
+      "analysis": {
+        "translation": "不是，我是在邀请你。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural everywhere as a correction of a misunderstanding.",
+          "evidence": [
+            "\"I'm inviting you\" uses the present progressive for the act happening right now, the normal way to clarify what you are doing.",
+            "\"No,\" directly answers the previous yes/no question."
+          ]
+        },
+        "terms": [
+          {
+            "term": "invite someone",
+            "chinese": "邀请某人",
+            "ipa": "/ɪnˈvaɪt ˌsʌmwʌn/",
+            "originalMeaning": "To ask someone politely to come somewhere or do something with you; here she insists her blunt line was an invitation, not an order.",
+            "synonyms": [
+              "ask",
+              "ask out",
+              "extend an invitation"
+            ],
+            "antonyms": [
+              "order",
+              "demand",
+              "uninvite"
+            ],
+            "examples": [
+              "We're inviting a few neighbors over for dinner.",
+              "Thanks for inviting me; I had a great time."
+            ],
+            "historicalEvolution": "From French inviter, from Latin invitare, \"to invite, entertain\"; in English since the 1500s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈnoʊ | aɪm ɪnˈvaɪtɪŋ ju/",
+          "fastIpa": "/ˈnoʊ | əm ɪnˈvaɪɾɪŋ jə/",
+          "carefulSpeakerGuide": "NO, / i'm in-VIT-ing you.",
+          "fastSpeechFeatures": [
+            "\"inviting\": the /t/ between vowels flaps, [ɪnˈvaɪɾɪŋ].",
+            "\"I'm\": can reduce to [əm] in quick speech.",
+            "\"you\": weakens to [jə]."
+          ],
+          "intonationAndChunking": "NO, ↘ / I'm inVITing you. ↘ — two falling groups; focus on \"inviting\".",
+          "keyDifference": "Careful speech gives \"inviting\" a clear /t/; fluent speech flaps it and reduces \"I'm\" and \"you\"."
+        },
+        "grammar": {
+          "structure": "Response word \"No,\" + main clause \"I'm inviting you\" (subject + present progressive + object).",
+          "points": [
+            {
+              "label": "Present progressive for the current act",
+              "excerpt": "I'm inviting you",
+              "explanation": "The progressive describes what she is doing at this moment; \"I invite you\" would sound formal or ceremonial."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman in a café smiling earnestly with one hand open toward a young man who looks surprised; warm natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈnoʊ | əm ɪnˈvaɪɾɪŋ jə/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman explaining with an exasperated smile that she is inviting the man, not assigning him anything, outside a cinema, evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "04",
-   "text": "Would you like to accompany me to the movies this Friday evening?",
-   "speaker": "女",
-   "ipa": "/wʊd jə laɪk tə əˈkʌmpəni mi tə ðə ˈmuviz ðɪs ˈfraɪdeɪ ˈivnɪŋ/",
-   "image": "rednote/live-lep036/04.webp",
-   "sourcePanels": [
-    1,
-    5,
-    6
-   ],
-   "focus": "accompany me",
-   "analysis": {
-    "translation": "你愿意这周五晚上陪我去看电影吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — every word is correct, but the register is the lesson: \"accompany me to the movies\" is how a formal letter or a period drama invites, not how Americans ask someone out. The episode labels this version \"Formal\" — grammatical, polite, and stiff enough to be its own kind of awkward. The pairing matters: the first version in the video, kept as the source caption, is the blunt imperative 'Watch a movie with me, Friday.' — a command, not an invitation. This formal version fixes the grammar and the manners but overshoots into stiffness; the episode's third, natural version is the one to imitate.",
-     "evidence": [
-      "'Accompany' belongs to formal and written English; speech uses 'go with' or 'come with'.",
-      "'To the movies' (plural, with 'the') is the set phrase for a cinema trip — that part is perfectly natural.",
-      "'Watch a movie with me, Friday.' (source caption) is a bare imperative with a time tag — it sounds like an assignment, which is why the man asks 'Is this an assignment?'."
-     ]
-    },
-    "terms": [
-     {
-      "term": "accompany",
-      "chinese": "陪同，陪伴（正式用词）",
-      "ipa": "/əˈkʌmpəni/",
-      "originalMeaning": "To go somewhere with someone, in formal register. In daily speech Americans say \"come with me\" or \"go with her\"; \"accompany\" appears in invitations, programs and official writing.",
-      "synonyms": [
-       "go with",
-       "come along with",
-       "join"
+    {
+      "id": "04",
+      "text": "Would you like to accompany me to the movies this Friday evening?",
+      "speaker": "女",
+      "ipa": "/wʊdʒə ˈlaɪk tə əˈkʌmpəni mi tə ðə ˈmuviz | ðɪs ˈfraɪdeɪ ˈivnɪŋ/",
+      "image": "rednote/live-lep036/04.webp",
+      "sourcePanels": [
+        1,
+        5,
+        6
       ],
-      "antonyms": [
-       "send alone",
-       "leave behind"
-      ],
-      "examples": [
-       "A nurse will accompany the patient to the airport (formal notice).",
-       "Come with me to the store — that is how a friend actually says it."
-      ],
-      "historicalEvolution": "From Old French acompaignier, 'to keep company with' — literally, to share bread (pain) with someone."
-     },
-     {
-      "term": "the movies",
-      "chinese": "电影院；看电影（这件事）",
-      "ipa": "/ðə ˈmuviz/",
-      "originalMeaning": "The set phrase for cinema-going as an activity: \"go to the movies\", \"at the movies\". The plural is fixed even for one film.",
-      "synonyms": [
-       "the cinema (British)",
-       "a movie theater"
-      ],
-      "antonyms": [],
-      "examples": [
-       "Let's go to the movies this weekend.",
-       "We met at the movies."
-      ],
-      "historicalEvolution": "Dates from the 1910s–20s, when 'the movies' named the new picture palaces; the phrase outlived the palaces."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/wʊd ju laɪk tə əˈkʌmpəni mi tə ðə ˈmuviz ðɪs ˈfraɪdeɪ ˈivnɪŋ/",
-     "fastIpa": "/wʊd jə laɪk tə əˈkʌmpəni mi tə ðə ˈmuviz ðɪs ˈfraɪdeɪ ˈivnɪŋ/",
-     "carefulSpeakerGuide": "Would you LIKE to ac-COM-pa-ny me / to the MO-vies / this FRI-day EVE-ning?",
-     "fastSpeechFeatures": [
-      "Even stiff lines get fluent reductions: 'would you' → /wʊd jə/.",
-      "The formality is in the vocabulary, not the sounds."
-     ],
-     "intonationAndChunking": "Would you like to accompany me to the movies / this Friday evening? ↗ — courteous, measured, faintly Victorian.",
-     "keyDifference": "Fluent delivery lightens \"would you\" but keeps \"accompany\" fully dressed — that contrast is the comedy."
-    },
-    "naturalSpeechIpa": "/wʊd jə laɪk tə əˈkʌmpəni mi tə ðə ˈmuviz ðɪs ˈfraɪdeɪ ˈivnɪŋ/",
-    "grammar": {
-     "structure": "A formal invitation question: 'Would you like' + infinitive 'to accompany me' + destination 'to the movies' + time 'this Friday evening'.",
-     "points": [
-      {
-       "label": "Register in word choice",
-       "excerpt": "accompany me to the movies",
-       "explanation": "The grammar is identical to the natural version's; only 'accompany' (formal) versus 'go with' or 'up for' (casual) changes the social temperature — a reminder that register lives in vocabulary."
+      "focus": "accompany me",
+      "analysis": {
+        "translation": "这周五晚上，您愿意陪我去看电影吗？",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — correct, polite American English in a formal register; between friends it sounds stiff, and casually Americans would say \"Wanna see a movie with me Friday night?\"",
+          "evidence": [
+            "\"Would you like to\" is the standard polite way to make an invitation.",
+            "\"accompany me\" is formal; everyday speech would use \"come with me\" or \"go with me\".",
+            "\"go to the movies\" is the American expression; British English would say \"go to the cinema\".",
+            "\"this Friday evening\" is precise and formal; \"Friday night\" is more casual."
+          ]
+        },
+        "terms": [
+          {
+            "term": "accompany someone",
+            "chinese": "陪同某人",
+            "ipa": "/əˈkʌmpəni ˌsʌmwʌn/",
+            "originalMeaning": "To go somewhere with someone, especially as a companion; formal in tone; here it makes her invitation sound very polite.",
+            "synonyms": [
+              "come with",
+              "go with",
+              "join"
+            ],
+            "antonyms": [
+              "go alone",
+              "leave behind"
+            ],
+            "examples": [
+              "Children under twelve must be accompanied by an adult.",
+              "Would you mind accompanying me to the reception?"
+            ],
+            "historicalEvolution": "From Old French acompaignier, \"to take as a companion\", based on compaing, \"companion\"; in English since the 1400s."
+          },
+          {
+            "term": "go to the movies",
+            "chinese": "去看电影",
+            "ipa": "/ˈɡoʊ tə ðə ˈmuviz/",
+            "originalMeaning": "To go to a movie theater to see a film; the American phrase, where British English says \"go to the cinema\".",
+            "synonyms": [
+              "see a movie",
+              "catch a movie",
+              "go to the theater"
+            ],
+            "antonyms": [
+              "stay in",
+              "watch at home"
+            ],
+            "examples": [
+              "We used to go to the movies every Saturday.",
+              "Let's go to the movies after dinner."
+            ],
+            "historicalEvolution": "\"Movie\" is a clipping of \"moving picture\" from the early 1900s; \"the movies\" for cinema in general became standard American usage."
+          },
+          {
+            "term": "Would you like to ...?",
+            "chinese": "你愿意……吗？",
+            "ipa": "/wʊd ju ˈlaɪk tu/",
+            "originalMeaning": "A polite formula for inviting someone or offering something; here it frames a formal invitation.",
+            "synonyms": [
+              "Do you want to...?",
+              "How about...?",
+              "Would you care to...?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Would you like to join us for lunch?",
+              "Would you like to leave a message?"
+            ],
+            "historicalEvolution": "\"Would\" as a softened form of \"will\" for polite requests and offers dates back centuries; the formula is standard in modern English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/wʊd ju ˈlaɪk tu əˈkʌmpəni mi tu ðə ˈmuviz | ðɪs ˈfraɪdeɪ ˈivnɪŋ/",
+          "fastIpa": "/wʊdʒə ˈlaɪk tə əˈkʌmpəni mi tə ðə ˈmuviz | ðɪs ˈfraɪdeɪ ˈivnɪŋ/",
+          "carefulSpeakerGuide": "would you LIKE to ac-COM-pa-ny me to the MOV-ies / this FRI-day EVE-ning?",
+          "fastSpeechFeatures": [
+            "\"Would you\": /d/ + /j/ merge into [dʒ], [wʊdʒə].",
+            "\"to\": both instances weaken to [tə].",
+            "\"evening\": two syllables, [ˈivnɪŋ]."
+          ],
+          "intonationAndChunking": "Would you like to acCOMpany me to the MOVies / this FRIday EVEning? ↗ — a polite rising yes/no question; focus on \"accompany\" and \"Friday evening\".",
+          "keyDifference": "Careful formal delivery keeps \"would you\" as separate words; fluent speech fuses them into [wʊdʒə] and weakens both \"to\"s, though the formal wording itself stays stiff."
+        },
+        "grammar": {
+          "structure": "Yes/no question: modal \"Would\" + subject \"you\" + verb \"like\" + infinitive complement \"to accompany me to the movies\" + time adverbial \"this Friday evening\".",
+          "points": [
+            {
+              "label": "Would like + to-infinitive",
+              "excerpt": "Would you like to accompany me",
+              "explanation": "\"Would like\" is the polite form of \"want\" and takes a to-infinitive; it softens the invitation compared with \"Do you want to\"."
+            },
+            {
+              "label": "Time adverbial without a preposition",
+              "excerpt": "this Friday evening",
+              "explanation": "With \"this\", \"next\" or \"last\", English uses no preposition: \"this Friday evening\", not \"on this Friday evening\"."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman standing very upright in a café, hands clasped, asking a seated young man a question with an exaggeratedly polite, formal smile; soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wʊdʒə ˈlaɪk tə əˈkʌmpəni mi tə ðə ˈmuviz | ðɪs ˈfraɪdeɪ ˈivnɪŋ/"
       },
-      {
-       "label": "This + day + evening",
-       "excerpt": "this Friday evening",
-       "explanation": "'This Friday evening' pins the invitation to the coming Friday night; 'this' works for the nearest future instance, where 'next Friday' can be ambiguous in American usage."
+      "sourceText": "Watch a movie with me, Friday."
+    },
+    {
+      "id": "05",
+      "text": "That sounds nice.",
+      "speaker": "男",
+      "ipa": "/ðæʔ ˈsaʊnz ˈnaɪs/",
+      "image": "rednote/live-lep036/05.webp",
+      "sourcePanels": [
+        7
+      ],
+      "focus": "sounds nice",
+      "analysis": {
+        "translation": "听起来不错。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a standard, polite way to accept a suggestion everywhere English is spoken.",
+          "evidence": [
+            "\"That sounds nice\" uses linking \"sound\" + adjective to react to a proposal.",
+            "\"nice\" is mild and polite; casually, Americans might say \"Sounds good\" or \"Sounds great\"."
+          ]
+        },
+        "terms": [
+          {
+            "term": "That sounds nice.",
+            "chinese": "听起来不错。",
+            "ipa": "/ˈðæt ˈsaʊndz ˈnaɪs/",
+            "originalMeaning": "A polite response showing you like an idea or plan you have just heard; here he accepts the formal invitation in an equally polite tone.",
+            "synonyms": [
+              "Sounds good.",
+              "That sounds lovely.",
+              "I'd like that."
+            ],
+            "antonyms": [
+              "I'll pass.",
+              "That doesn't sound great."
+            ],
+            "examples": [
+              "\"Want to take a walk after dinner?\" \"That sounds nice.\"",
+              "A quiet weekend at the lake sounds nice right now."
+            ],
+            "historicalEvolution": "\"Sound\" used as a linking verb meaning \"seem when heard about\" dates from the 1500s; \"nice\" shifted from \"foolish\" in Middle English to \"pleasant\" by the 1700s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈðæt ˈsaʊndz ˈnaɪs/",
+          "fastIpa": "/ðæʔ ˈsaʊnz ˈnaɪs/",
+          "carefulSpeakerGuide": "THAT SOUNDS NICE.",
+          "fastSpeechFeatures": [
+            "\"That\": the final /t/ becomes a glottal stop before /s/, [ðæʔ].",
+            "\"sounds\": the /d/ often drops in /ndz/, [saʊnz]."
+          ],
+          "intonationAndChunking": "That sounds NICE. ↘ — one falling group; focus on \"nice\".",
+          "keyDifference": "Careful speech releases the /t/ and /d/; fluent speech glottalizes \"that\" and simplifies \"sounds\" to [saʊnz]."
+        },
+        "grammar": {
+          "structure": "Main clause: subject \"That\" + linking verb \"sounds\" + adjective complement \"nice\".",
+          "points": [
+            {
+              "label": "Linking verb + adjective",
+              "excerpt": "sounds nice",
+              "explanation": "\"Sound\" works like \"be\" here, so it takes the adjective \"nice\", not the adverb \"nicely\"."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young man seated at a café table nodding with a warm, pleased smile as he accepts an invitation from a young woman standing beside him; soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðæʔ ˈsaʊnz ˈnaɪs/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman making a very formal, almost ceremonial invitation outside a cinema, the man smiling at the stiffness of it, evening light, medium shot, no readable text or logos."
-   },
-   "sourceText": "Watch a movie with me, Friday."
-  },
-  {
-   "id": "05",
-   "text": "That sounds nice.",
-   "speaker": "男",
-   "ipa": "/ðæt saʊndz naɪs/",
-   "image": "rednote/live-lep036/05.webp",
-   "sourcePanels": [
-    7
-   ],
-   "focus": "sounds nice",
-   "analysis": {
-    "translation": "听起来不错。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — \"That sounds nice\" is the standard American warm-but-noncommittal acceptance; \"sounds\" judges the proposal as heard, leaving room for the details he asks about next.",
-     "evidence": [
-      "'Sounds' (not 'is') keeps the judgment about the idea, not the event — the event has not happened yet.",
-      "It pairs naturally with a follow-up question, exactly as he does here."
-     ]
-    },
-    "terms": [
-     {
-      "term": "sounds nice",
-      "chinese": "听起来不错",
-      "ipa": "/saʊndz naɪs/",
-      "originalMeaning": "Seems pleasant from the description. The default first response to plans, menus and offers before committing.",
-      "synonyms": [
-       "sounds good",
-       "sounds lovely",
-       "sounds fun"
+    {
+      "id": "06",
+      "text": "Which showing would you prefer?",
+      "speaker": "男",
+      "ipa": "/wɪtʃ ˈʃoʊɪŋ wʊdʒə prəˈfɝ/",
+      "image": "rednote/live-lep036/06.webp",
+      "sourcePanels": [
+        8
       ],
-      "antonyms": [
-       "sounds awful",
-       "sounds boring"
-      ],
-      "examples": [
-       "'Dinner at seven?' 'That sounds nice.'",
-       "The plan sounds nice, but check the price first."
-      ],
-      "historicalEvolution": "'Sound' as a linking verb ('seem, from hearing') grew in the 18th century; 'sounds good/nice' is now the fixed acceptance formula."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ðæt saʊndz naɪs/",
-     "fastIpa": "/ðæt saʊndz naɪs/",
-     "carefulSpeakerGuide": "That SOUNDS NICE",
-     "fastSpeechFeatures": [
-      "Brief and warm — do not stretch it; it is a stepping-stone line."
-     ],
-     "intonationAndChunking": "That sounds nice ↘ — pleased and relaxed.",
-     "keyDifference": "Careful and fluent versions coincide."
-    },
-    "naturalSpeechIpa": "/ðæt saʊndz naɪs/",
-    "grammar": {
-     "structure": "A statement with a linking verb: subject 'That' (her proposal) + 'sounds' + adjective 'nice'.",
-     "points": [
-      {
-       "label": "Sound as a linking verb",
-       "excerpt": "That sounds nice",
-       "explanation": "'Sound' works like 'seem': it evaluates something from how it is presented. 'That is nice' would judge the event itself; 'sounds' politely judges the proposal."
+      "focus": "showing",
+      "analysis": {
+        "translation": "您想看哪一场？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — correct and polite, a bit formal for friends; casually Americans would say \"What time works for you?\" or \"Which showtime?\"",
+          "evidence": [
+            "\"showing\" means one scheduled screening of a film; Americans also say \"showtime\" or simply \"show\".",
+            "\"would you prefer\" is a polite, slightly formal way to ask for a choice."
+          ]
+        },
+        "terms": [
+          {
+            "term": "showing",
+            "chinese": "（电影的）场次",
+            "ipa": "/ˈʃoʊɪŋ/",
+            "originalMeaning": "A single scheduled presentation of a film or exhibition; here he asks which screening time she wants.",
+            "synonyms": [
+              "screening",
+              "showtime",
+              "show"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The late showing was almost empty.",
+              "We got tickets for the 9:30 showing."
+            ],
+            "historicalEvolution": "Verbal noun from \"show\" (Old English sceawian, \"to look at\"); the sense \"a public presentation of a film\" is twentieth-century."
+          },
+          {
+            "term": "Which ... would you prefer?",
+            "chinese": "你更喜欢哪个……？",
+            "ipa": "/ˈwɪtʃ ... wʊd ju prɪˈfɝ/",
+            "originalMeaning": "A polite way to ask someone to choose between options; here it keeps the formal register of the role-play.",
+            "synonyms": [
+              "Which would you like?",
+              "Which works better for you?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Which seat would you prefer, window or aisle?",
+              "Which day would you prefer for the meeting?"
+            ],
+            "historicalEvolution": "\"Prefer\" comes via French from Latin praeferre, \"to carry before\"; the polite question with \"would\" is standard modern usage."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈwɪtʃ ˈʃoʊɪŋ wʊd ju prɪˈfɝ/",
+          "fastIpa": "/wɪtʃ ˈʃoʊɪŋ wʊdʒə prəˈfɝ/",
+          "carefulSpeakerGuide": "WHICH SHOW-ing would you pre-FER?",
+          "fastSpeechFeatures": [
+            "\"Which showing\": /tʃ/ runs straight into /ʃ/ with no gap.",
+            "\"would you\": fuses to [wʊdʒə].",
+            "\"prefer\": the first vowel reduces, [prəˈfɝ]."
+          ],
+          "intonationAndChunking": "WHICH showing would you preFER? ↘ — a wh-question with a fall; focus on \"which\" and \"prefer\".",
+          "keyDifference": "Careful speech separates \"would you\"; fluent speech merges it into [wʊdʒə] and reduces the first vowel of \"prefer\"."
+        },
+        "grammar": {
+          "structure": "Wh-question: wh-phrase \"Which showing\" (object) + modal \"would\" + subject \"you\" + verb \"prefer\".",
+          "points": [
+            {
+              "label": "Wh-question with fronted object",
+              "excerpt": "Which showing would you prefer",
+              "explanation": "The object \"which showing\" moves to the front, and the modal \"would\" inverts with the subject \"you\"."
+            },
+            {
+              "label": "Would for politeness",
+              "excerpt": "would you prefer",
+              "explanation": "\"Would\" softens the question; \"Which showing do you prefer?\" is equally correct but slightly more direct."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 over-the-shoulder shot of a young man and woman at a café table looking together at movie showtimes on his phone, the man glancing up politely to ask her choice; soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wɪtʃ ˈʃoʊɪŋ wʊdʒə prəˈfɝ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a man smiling warmly as he accepts a movie invitation outside a cinema, evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "06",
-   "text": "Which showing would you prefer?",
-   "speaker": "男",
-   "ipa": "/wɪtʃ ˈʃoʊɪŋ wʊd jə prɪˈfɚ/",
-   "image": "rednote/live-lep036/06.webp",
-   "sourcePanels": [
-    8
-   ],
-   "focus": "showing",
-   "analysis": {
-    "translation": "你更想看哪一场？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — \"showing\" is a standard American word for a scheduled screening (also \"showtime\"), and \"would you prefer\" is the polite preference question used in service and date talk alike.",
-     "evidence": [
-      "Cinemas list 'showings' or 'showtimes'; 'screening' (her word in the next line) is the slightly more industry term.",
-      "'Prefer' keeps the choice light — taste, not obligation."
-     ]
-    },
-    "terms": [
-     {
-      "term": "showing",
-      "chinese": "（电影的）场次，放映",
-      "ipa": "/ˈʃoʊɪŋ/",
-      "originalMeaning": "One scheduled presentation of a film. A cinema day is divided into showings: the 4 p.m. showing, the late showing.",
-      "synonyms": [
-       "showtime",
-       "screening",
-       "session (British/Australian)"
+    {
+      "id": "07",
+      "text": "The 7 p.m. screening, if that is convenient for you.",
+      "speaker": "女",
+      "ipa": "/ðə ˈsɛvn̩ ˌpi ˈɛm ˈskrinɪŋ | ɪf ˈðæɾ ɪz kənˈvinjənt fɚ ju/",
+      "image": "rednote/live-lep036/07.webp",
+      "sourcePanels": [
+        9,
+        10
       ],
-      "antonyms": [],
-      "examples": [
-       "The evening showing is almost sold out.",
-       "Which showing works better for you?"
-      ],
-      "historicalEvolution": "From 'show' in its exhibition sense; the cinema use dates from the 1910s–20s alongside 'picture show'."
-     },
-     {
-      "term": "prefer",
-      "chinese": "更想选，更倾向于",
-      "ipa": "/prɪˈfɚ/",
-      "originalMeaning": "To like one option more than another. In questions it politely hands the choice to the other person.",
-      "synonyms": [
-       "would rather",
-       "lean toward"
-      ],
-      "antonyms": [
-       "dislike",
-       "avoid"
-      ],
-      "examples": [
-       "Which seat would you prefer?",
-       "I prefer tea in the morning."
-      ],
-      "historicalEvolution": "From Latin praeferre, 'to carry before' — to put one thing in front of another, which is exactly what choosing does."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/wɪtʃ ˈʃoʊɪŋ wʊd ju prɪˈfɚ/",
-     "fastIpa": "/wɪtʃ ˈʃoʊɪŋ wʊd jə prɪˈfɚ/",
-     "carefulSpeakerGuide": "WHICH SHOW-ing would you pre-FER?",
-     "fastSpeechFeatures": [
-      "'would you' reduces to /wʊd jə/.",
-      "'prefer' stresses the second syllable and ends rhotic: /prɪˈfɚ/."
-     ],
-     "intonationAndChunking": "Which showing would you prefer? ↗ — handing her the choice.",
-     "keyDifference": "Fluent delivery shrinks \"would you\"; \"showing\" and \"prefer\" carry the question."
-    },
-    "naturalSpeechIpa": "/wɪtʃ ˈʃoʊɪŋ wʊd jə prɪˈfɚ/",
-    "grammar": {
-     "structure": "A wh-question: 'Which showing' (object) + 'would' + 'you' + 'prefer', the conditional 'would' softening the preference question.",
-     "points": [
-      {
-       "label": "Would you prefer",
-       "excerpt": "would you prefer",
-       "explanation": "'Would' makes the preference hypothetical and courteous — compare the blunter 'Which showing do you want?', which is fine between close friends but pushier here."
+      "focus": "convenient for you",
+      "analysis": {
+        "translation": "晚上七点那场吧，如果您方便的话。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — correct and courteous, deliberately formal; casually it would be \"The seven o'clock, if that works for you.\"",
+          "evidence": [
+            "\"screening\" is a slightly formal word for a showing of a film.",
+            "\"if that is convenient for you\" is a polite, formal condition; the uncontracted \"that is\" adds to the formality.",
+            "\"7 p.m.\" is natural, though in speech Americans often just say \"the seven o'clock\" or \"the seven\"."
+          ]
+        },
+        "terms": [
+          {
+            "term": "if that's convenient for you",
+            "chinese": "如果你方便的话",
+            "ipa": "/ɪf ˈðæts kənˈvinjənt fɚ ju/",
+            "originalMeaning": "A polite condition meaning \"if it suits your schedule\"; used to avoid sounding demanding; here it softens her choice of time.",
+            "synonyms": [
+              "if that works for you",
+              "if that suits you",
+              "if that's okay with you"
+            ],
+            "antonyms": [
+              "whether you like it or not"
+            ],
+            "examples": [
+              "Let's meet Thursday at ten, if that's convenient for you.",
+              "I can drop it off tonight, if that's convenient."
+            ],
+            "historicalEvolution": "\"Convenient\" comes from Latin conveniens, \"suitable, agreeing\"; the sense \"fitting one's schedule or needs\" developed by the 1600s."
+          },
+          {
+            "term": "screening",
+            "chinese": "放映；场次",
+            "ipa": "/ˈskrinɪŋ/",
+            "originalMeaning": "A showing of a film, especially at a theater or special event; here the 7 p.m. showing.",
+            "synonyms": [
+              "showing",
+              "show",
+              "showtime"
+            ],
+            "antonyms": [],
+            "examples": [
+              "There's a free screening of the documentary at the library.",
+              "The director answered questions after the screening."
+            ],
+            "historicalEvolution": "From \"screen\" in the sense of the surface films are projected on (early 1900s); \"screening\" for a film showing followed."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ðə ˈsɛvən ˌpi ˈɛm ˈskrinɪŋ | ɪf ˈðæt ɪz kənˈvinjənt fɔr ju/",
+          "fastIpa": "/ðə ˈsɛvn̩ ˌpi ˈɛm ˈskrinɪŋ | ɪf ˈðæɾ ɪz kənˈvinjənt fɚ ju/",
+          "carefulSpeakerGuide": "the SEV-en P-M SCREEN-ing, / if that IS con-VEN-ient for you.",
+          "fastSpeechFeatures": [
+            "\"seven\": the second syllable becomes syllabic /n/, [ˈsɛvn̩].",
+            "\"that is\": the /t/ flaps before the vowel, [ˈðæɾɪz].",
+            "\"for\": weakens to [fɚ].",
+            "\"convenient\": three syllables, [kənˈvinjənt]."
+          ],
+          "intonationAndChunking": "The SEVen p.m. SCREENing, ↗ / if that is conVENient for you. ↘ — the answer rises slightly, the polite condition falls; focus on \"seven\".",
+          "keyDifference": "Careful speech separates \"that is\"; fluent speech flaps it into [ðæɾɪz], but keeping it uncontracted is part of the formal tone."
+        },
+        "grammar": {
+          "structure": "Verbless noun phrase answer \"The 7 p.m. screening\" + conditional clause \"if that is convenient for you\".",
+          "points": [
+            {
+              "label": "Fragment answer",
+              "excerpt": "The 7 p.m. screening",
+              "explanation": "The noun phrase answers \"Which showing?\" directly; \"I'd prefer\" is understood."
+            },
+            {
+              "label": "Polite conditional",
+              "excerpt": "if that is convenient for you",
+              "explanation": "The if-clause makes the choice conditional on the listener, softening it; the uncontracted \"that is\" marks formality."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman at a café table pointing politely to a time on a phone screen held by a young man, her expression courteous and formal; soft afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈsɛvn̩ ˌpi ˈɛm ˈskrinɪŋ | ɪf ˈðæɾ ɪz kənˈvinjənt fɚ ju/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a man asking a woman which movie showing she prefers outside a cinema, both looking at showtimes on a phone, evening light, medium shot, no readable text or logos."
-   }
-  },
-  {
-   "id": "07",
-   "text": "The 7 p.m. screening, if that is convenient for you.",
-   "speaker": "女",
-   "ipa": "/ðə ˈsɛvən pi ɛm ˈskrinɪŋ ɪf ðæt ɪz kənˈvinjənt fɚ jə/",
-   "image": "rednote/live-lep036/07.webp",
-   "sourcePanels": [
-    9,
-    10
-   ],
-   "focus": "convenient for you",
-   "analysis": {
-    "translation": "我想看晚上七点那场，如果你方便的话。（注：原视频这两格的中文字幕互相滞后一格——\"七点场\"配了\"如果你方便的话\"、下一格反之——英文无误，中文对应关系以本卡为准。）",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the English is correct and courteous, though still in the episode's formal register: everyday speech would shrink it to \"The 7 show, if that works for you.\" Note the video's Chinese subtitles on these two panels are swapped by one panel (each Chinese line belongs to the other half); the English pairing here follows the English captions.",
-     "evidence": [
-      "'Convenient for you' is the careful, formal way to check someone's schedule; 'works for you' is the casual twin.",
-      "'Screening' and 'showing' are interchangeable for a scheduled presentation."
-     ]
-    },
-    "terms": [
-     {
-      "term": "screening",
-      "chinese": "（电影）场次，放映场",
-      "ipa": "/ˈskrinɪŋ/",
-      "originalMeaning": "A scheduled showing of a film. Slightly more formal or industry-flavored than \"showing\"; cinemas and festivals use both.",
-      "synonyms": [
-       "showing",
-       "showtime"
+    {
+      "id": "08",
+      "text": "Yes, that works for me.",
+      "speaker": "男",
+      "ipa": "/ˈjɛs | ðæʔ ˈwɝks fɚ ˈmi/",
+      "image": "rednote/live-lep036/08.webp",
+      "sourcePanels": [
+        11
       ],
-      "antonyms": [],
-      "examples": [
-       "The 7 p.m. screening is in theater 4.",
-       "There is a midnight screening on Friday."
-      ],
-      "historicalEvolution": "From 'screen' — the surface films are projected on; the event noun 'a screening' is a 20th-century film-industry word."
-     },
-     {
-      "term": "convenient for you",
-      "chinese": "对你来说方便（的时间）",
-      "ipa": "/kənˈvinjənt fɚ ju/",
-      "originalMeaning": "Fitting your schedule without trouble. Asking \"if that is convenient for you\" is the formal politeness move; friends shorten it to \"if that works for you\".",
-      "synonyms": [
-       "good for you",
-       "works for you"
-      ],
-      "antonyms": [
-       "inconvenient",
-       "bad for you"
-      ],
-      "examples": [
-       "We can meet at noon, if that is convenient for you.",
-       "Pick any day that is convenient for you."
-      ],
-      "historicalEvolution": "From Latin convenire, 'to come together' — a convenient time is when schedules come together."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ðə ˈsɛvən pi ɛm ˈskrinɪŋ ɪf ðæt ɪz kənˈvinjənt fɔr ju/",
-     "fastIpa": "/ðə ˈsɛvən pi ɛm ˈskrinɪŋ ɪf ðæt ɪz kənˈvinjənt fɚ jə/",
-     "carefulSpeakerGuide": "The SEV-en P.M. SCREEN-ing, / if that is con-VEN-ient for you",
-     "fastSpeechFeatures": [
-      "'for you' reduces to /fɚ jə/.",
-      "The trailing condition trails off softly — it is a courtesy tail, not the main point."
-     ],
-     "intonationAndChunking": "The 7 p.m. screening ↘, / if that is convenient for you ↗ — the answer first, the courtesy after.",
-     "keyDifference": "Fluent delivery shrinks the tail; careful delivery gives \"convenient\" full ceremonial weight."
-    },
-    "naturalSpeechIpa": "/ðə ˈsɛvən pi ɛm ˈskrinɪŋ ɪf ðæt ɪz kənˈvinjənt fɚ jə/",
-    "grammar": {
-     "structure": "An elliptical answer plus condition: 'The 7 p.m. screening' (for 'I would prefer the 7 p.m. screening') + conditional clause 'if that is convenient for you'.",
-     "points": [
-      {
-       "label": "Answer fragment + if-tail",
-       "excerpt": "The 7 p.m. screening, if that is convenient for you",
-       "explanation": "She answers with the chosen item alone, then appends the condition as a politeness tail. The fragment works because his question ('Which showing...?') supplies the missing verb."
+      "focus": "works for me",
+      "analysis": {
+        "translation": "好的，那个时间我可以。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural and very common in American speech for accepting a time or plan.",
+          "evidence": [
+            "\"that works for me\" uses \"work\" to mean \"suit\", the everyday American way to agree to a time.",
+            "\"Yes,\" is slightly formal; casually it would be \"Yeah\" or \"Sure\"."
+          ]
+        },
+        "terms": [
+          {
+            "term": "work for someone",
+            "chinese": "对某人合适；某人可以",
+            "ipa": "/ˈwɝk fɚ ˌsʌmwʌn/",
+            "originalMeaning": "To be suitable or convenient for someone, especially a time or arrangement; here he agrees to the 7 p.m. showing.",
+            "synonyms": [
+              "suit someone",
+              "be fine with someone",
+              "be good for someone"
+            ],
+            "antonyms": [
+              "not work for someone",
+              "be bad for someone"
+            ],
+            "examples": [
+              "Does Tuesday at three work for you?",
+              "That plan works for me."
+            ],
+            "historicalEvolution": "\"Work\" in the sense \"function, be effective\" is old; \"work for someone\" meaning \"suit someone\" became very common in late-twentieth-century American speech."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈjɛs | ˈðæt ˈwɝks fɔr ˈmi/",
+          "fastIpa": "/ˈjɛs | ðæʔ ˈwɝks fɚ ˈmi/",
+          "carefulSpeakerGuide": "YES, / that WORKS for ME.",
+          "fastSpeechFeatures": [
+            "\"that works\": the /t/ becomes a glottal stop before /w/, [ðæʔ ˈwɝks].",
+            "\"for\": weakens to [fɚ]."
+          ],
+          "intonationAndChunking": "YES, ↘ / that WORKS for me. ↘ — two short falling groups; focus on \"works\".",
+          "keyDifference": "Careful speech releases the /t/ in \"that\" and keeps full \"for\"; fluent speech glottalizes the /t/ and reduces \"for\" to [fɚ]."
+        },
+        "grammar": {
+          "structure": "Response word \"Yes,\" + main clause: subject \"that\" + intransitive verb \"works\" + prepositional phrase \"for me\".",
+          "points": [
+            {
+              "label": "Intransitive work meaning \"be suitable\"",
+              "excerpt": "that works for me",
+              "explanation": "\"Works\" takes no object; \"for me\" names the person it suits. The present simple states that the time is acceptable."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young man in a café giving a polite nod and small thumbs-up to a young woman across the table, both smiling; soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈjɛs | ðæʔ ˈwɝks fɚ ˈmi/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman naming the seven o'clock screening while checking that the time suits the man, outside a cinema in the evening, medium shot, no readable text or logos."
-   }
-  },
-  {
-   "id": "08",
-   "text": "Yes, that works for me.",
-   "speaker": "男",
-   "ipa": "/jɛs ðæt wɚks fɚ mi/",
-   "image": "rednote/live-lep036/08.webp",
-   "sourcePanels": [
-    11
-   ],
-   "focus": "works for me",
-   "analysis": {
-    "translation": "可以，那个时间我没问题。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — \"that works for me\" is the universal American scheduling acceptance, used for times, places and plans of every kind; it closes the formal segment on its most natural line.",
-     "evidence": [
-      "'Works' means 'is acceptable/feasible' — the plan 'works' like a machine that runs.",
-      "The phrase scales from dates to business meetings without change."
-     ]
-    },
-    "terms": [
-     {
-      "term": "works for me",
-      "chinese": "我这边没问题；对我合适",
-      "ipa": "/wɚks fɚ mi/",
-      "originalMeaning": "The standard acceptance of a proposed time or plan. It confirms feasibility, not enthusiasm — pair it with a smile for warmth.",
-      "synonyms": [
-       "good for me",
-       "fine with me",
-       "suits me"
+    {
+      "id": "09",
+      "text": "Hey, I've been wanting to see that mystery movie.",
+      "speaker": "女",
+      "ipa": "/ˈheɪ | aɪv bɪn ˈwɑnɪŋ tə ˈsi ðæʔ ˈmɪstri ˌmuvi/",
+      "image": "rednote/live-lep036/09.webp",
+      "sourcePanels": [
+        13
       ],
-      "antonyms": [
-       "doesn't work for me",
-       "bad for me"
-      ],
-      "examples": [
-       "'Thursday at six?' 'Yes, that works for me.'",
-       "Any seat works for me."
-      ],
-      "historicalEvolution": "From the machine sense of 'work' (function properly), extended to schedules in 20th-century American office speech."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/jɛs ðæt wɚks fɔr mi/",
-     "fastIpa": "/jɛs ðæt wɚks fɚ mi/",
-     "carefulSpeakerGuide": "YES, / that WORKS for ME",
-     "fastSpeechFeatures": [
-      "'for' reduces to /fɚ/.",
-      "Quick and settled — a scheduling nod."
-     ],
-     "intonationAndChunking": "Yes, that works for me ↘ — agreement sealed.",
-     "keyDifference": "Fluent delivery shrinks \"for\"; the acceptance stays crisp."
-    },
-    "naturalSpeechIpa": "/jɛs ðæt wɚks fɚ mi/",
-    "grammar": {
-     "structure": "An acceptance statement: 'Yes' + subject 'that' (the proposed time) + verb 'works' + phrase 'for me'.",
-     "points": [
-      {
-       "label": "Work = be feasible",
-       "excerpt": "that works for me",
-       "explanation": "'Work' here is not employment — it means the arrangement functions for the speaker. The negative twin 'That doesn't work for me' is the standard polite refusal of a time."
+      "focus": "I've been wanting to see",
+      "analysis": {
+        "translation": "嘿，我一直想看那部悬疑片。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, casual everyday English and a smooth way to lead into an invitation.",
+          "evidence": [
+            "\"I've been wanting to see\" uses the present perfect progressive to show a desire that has lasted for a while and still exists.",
+            "\"that mystery movie\" uses \"that\" for a film both speakers already know about.",
+            "\"Hey,\" opens casually and gets attention; \"movie\" is the American word (British: \"film\")."
+          ]
+        },
+        "terms": [
+          {
+            "term": "I've been wanting to",
+            "chinese": "我一直想……",
+            "ipa": "/aɪv ˈbɪn ˈwɑntɪŋ tu/",
+            "originalMeaning": "Expresses a wish you have had for some time and still have; softer than \"I want to\"; here it sets up the invitation.",
+            "synonyms": [
+              "I've wanted to",
+              "I've been meaning to",
+              "I've been dying to"
+            ],
+            "antonyms": [
+              "I've had no interest in"
+            ],
+            "examples": [
+              "I've been wanting to try that new ramen place.",
+              "I've been wanting to call you all week."
+            ],
+            "historicalEvolution": "The progressive with \"want\", once considered unusual for a stative verb, has become common in modern spoken English, especially in the present perfect."
+          },
+          {
+            "term": "mystery movie",
+            "chinese": "悬疑片",
+            "ipa": "/ˈmɪstəri ˌmuvi/",
+            "originalMeaning": "A film built around solving a puzzle or crime; here the specific film she wants to see.",
+            "synonyms": [
+              "whodunit",
+              "thriller",
+              "detective movie"
+            ],
+            "antonyms": [
+              "comedy",
+              "rom-com"
+            ],
+            "examples": [
+              "We stayed up late watching an old mystery movie.",
+              "I guessed the killer halfway through that mystery movie."
+            ],
+            "historicalEvolution": "\"Mystery\" for a story about solving a crime dates from the early 1900s; \"movie\" is a clipping of \"moving picture\"."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈheɪ | aɪv ˈbɪn ˈwɑntɪŋ tu ˈsi ˈðæt ˈmɪstəri ˌmuvi/",
+          "fastIpa": "/ˈheɪ | aɪv bɪn ˈwɑnɪŋ tə ˈsi ðæʔ ˈmɪstri ˌmuvi/",
+          "carefulSpeakerGuide": "HEY, / i've been WANT-ing to SEE that MYS-ter-y mov-ie.",
+          "fastSpeechFeatures": [
+            "\"wanting\": the /t/ after /n/ disappears, [ˈwɑnɪŋ].",
+            "\"been\": unstressed, often [bɪn].",
+            "\"that mystery\": glottal stop before /m/, [ðæʔ ˈmɪstri].",
+            "\"mystery\": often two syllables, [ˈmɪstri]."
+          ],
+          "intonationAndChunking": "HEY, ↗ / I've been WANTing to see that MYStery movie. ↘ — a bright opener then a falling statement; focus on \"mystery\".",
+          "keyDifference": "Careful speech says \"want-ing\" with a /t/; fluent American speech drops it to \"wanning\" [ˈwɑnɪŋ] and squeezes \"mystery\" to two syllables."
+        },
+        "grammar": {
+          "structure": "Interjection \"Hey,\" + main clause: subject \"I\" + present perfect progressive \"'ve been wanting\" + infinitive complement \"to see that mystery movie\".",
+          "points": [
+            {
+              "label": "Present perfect progressive",
+              "excerpt": "I've been wanting to see",
+              "explanation": "It shows a desire that began earlier and continues now; it sounds softer and more conversational than \"I want to see\"."
+            },
+            {
+              "label": "Demonstrative for shared knowledge",
+              "excerpt": "that mystery movie",
+              "explanation": "\"That\" points to a film both speakers know about, without naming it."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman leaning toward a young man on a sofa, showing him a movie trailer on her phone with an eager, casual smile; warm natural afternoon light in a living room. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈheɪ | aɪv bɪn ˈwɑnɪŋ tə ˈsi ðæʔ ˈmɪstri ˌmuvi/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a man nodding agreement to a seven o'clock movie plan outside a cinema, evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "09",
-   "text": "Hey, I've been wanting to see that mystery movie.",
-   "speaker": "女",
-   "ipa": "/heɪ aɪv bɪn ˈwɑnɪŋ tə si ðæt ˈmɪstəri ˈmuvi/",
-   "image": "rednote/live-lep036/09.webp",
-   "sourcePanels": [
-    13
-   ],
-   "focus": "I've been wanting to see",
-   "analysis": {
-    "translation": "嘿，我一直想看那部悬疑片。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — this is the episode's natural-version opener, and it shows the real American strategy: instead of commanding or over-formalizing, she shares her own wish first and lets the invitation grow out of it.",
-     "evidence": [
-      "'I've been wanting to' signals a wish that predates this conversation — the invitation feels discovered, not manufactured.",
-      "'That mystery movie' assumes shared knowledge of the film being advertised everywhere."
-     ]
-    },
-    "terms": [
-     {
-      "term": "I've been wanting to see",
-      "chinese": "我一直想看……",
-      "ipa": "/aɪv bɪn ˈwɑntɪŋ tə si/",
-      "originalMeaning": "The present-perfect-continuous of a desire: the wanting started earlier and is still alive. As an opener it invites the other person to join an existing wish.",
-      "synonyms": [
-       "I've been meaning to see",
-       "I've been dying to see (stronger)"
+    {
+      "id": "10",
+      "text": "Are you up for it Friday night?",
+      "speaker": "女",
+      "ipa": "/ɚ jə ˈʌp fɚ ɪt ˈfraɪdeɪ ˈnaɪt/",
+      "image": "rednote/live-lep036/10.webp",
+      "sourcePanels": [
+        14
       ],
-      "antonyms": [
-       "I've been avoiding",
-       "I have no interest in seeing"
-      ],
-      "examples": [
-       "I've been wanting to see that exhibit all month.",
-       "I've been wanting to try that bakery."
-      ],
-      "historicalEvolution": "The pattern 'have been wanting to' became the standard soft opener for suggestions in late 20th-century American speech."
-     },
-     {
-      "term": "mystery movie",
-      "chinese": "悬疑片",
-      "ipa": "/ˈmɪstəri ˈmuvi/",
-      "originalMeaning": "A film built around a puzzle or crime to be solved. American genre labels: mystery, thriller, horror, comedy — \"mystery\" is the whodunit shelf.",
-      "synonyms": [
-       "thriller",
-       "whodunit"
-      ],
-      "antonyms": [
-       "rom-com",
-       "documentary"
-      ],
-      "examples": [
-       "A good mystery movie keeps you guessing.",
-       "The mystery movie everyone is talking about opens Friday."
-      ],
-      "historicalEvolution": "'Mystery' is from Greek mysterion, 'a secret rite' — the genre promises secrets revealed only at the end."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/heɪ aɪv bɪn ˈwɑntɪŋ tə si ðæt ˈmɪstəri ˈmuvi/",
-     "fastIpa": "/heɪ aɪv bɪn ˈwɑnɪŋ tə si ðæt ˈmɪstəri ˈmuvi/",
-     "carefulSpeakerGuide": "Hey, / I've been WANT-ing to SEE / that MYS-ter-y MO-vie",
-     "fastSpeechFeatures": [
-      "'wanting to' compresses toward /ˈwɑnɪŋ tə/.",
-      "The casual 'Hey' opens the natural version — a world away from the formal segment."
-     ],
-     "intonationAndChunking": "Hey, I've been wanting to see that mystery movie ↗ — offered lightly, like a thought that just occurred to her.",
-     "keyDifference": "Fluent delivery swallows the middle of \"wanting to\" and keeps \"mystery movie\" bright and clear."
-    },
-    "naturalSpeechIpa": "/heɪ aɪv bɪn ˈwɑnɪŋ tə si ðæt ˈmɪstəri ˈmuvi/",
-    "grammar": {
-     "structure": "A statement in the present perfect continuous: subject 'I' + 'have been wanting' + infinitive phrase 'to see that mystery movie'.",
-     "points": [
-      {
-       "label": "Have been wanting",
-       "excerpt": "I've been wanting to see",
-       "explanation": "The perfect continuous presents the desire as ongoing background — she did not invent the wish to trap him; it was already there, which is what makes the invitation feel natural."
+      "focus": "up for it",
+      "analysis": {
+        "translation": "周五晚上你有兴趣去吗？",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural casual American English; \"up for it\" is the everyday way to ask if someone wants to do something.",
+          "evidence": [
+            "\"Are you up for it\" uses \"be up for\" meaning willing or in the mood to do something.",
+            "\"Friday night\" without \"on\" is typical American usage; British speakers more often say \"on Friday night\".",
+            "In writing, a comma before \"Friday night\" is optional; in speech it flows as one unit."
+          ]
+        },
+        "terms": [
+          {
+            "term": "be up for (something)",
+            "chinese": "有兴趣做；愿意做",
+            "ipa": "/bi ˈʌp fɔr/",
+            "originalMeaning": "To be willing or in the mood to take part in something; here she asks if he'd like to see the movie.",
+            "synonyms": [
+              "be in the mood for",
+              "be down for",
+              "be game for"
+            ],
+            "antonyms": [
+              "not feel like",
+              "pass on"
+            ],
+            "examples": [
+              "Are you up for a hike this weekend?",
+              "I'm not really up for a party tonight."
+            ],
+            "historicalEvolution": "Of uncertain origin; the sense of being ready or eager for something is recorded from the 1900s and became common in casual speech."
+          },
+          {
+            "term": "Friday night (without on)",
+            "chinese": "周五晚上",
+            "ipa": "/ˈfraɪdeɪ ˈnaɪt/",
+            "originalMeaning": "In American speech a day-and-time phrase can act as an adverb with no preposition; here it sets when they'll go.",
+            "synonyms": [
+              "on Friday night",
+              "Friday evening"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'm working Friday night, but Saturday's open.",
+              "Want to grab dinner Thursday night?"
+            ],
+            "historicalEvolution": "Dropping \"on\" before days of the week is long attested in American English and is much less common in British English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɑr ju ˈʌp fɔr ɪt ˈfraɪdeɪ ˈnaɪt/",
+          "fastIpa": "/ɚ jə ˈʌp fɚ ɪt ˈfraɪdeɪ ˈnaɪt/",
+          "carefulSpeakerGuide": "are you UP for it FRI-day NIGHT?",
+          "fastSpeechFeatures": [
+            "\"Are you\": reduces to [ɚ jə].",
+            "\"for it\": the r links into the vowel, [fɚɹɪt].",
+            "\"it Friday\": the /t/ of \"it\" is unreleased or glottal before /f/."
+          ],
+          "intonationAndChunking": "Are you UP for it FRIday night? ↗ — one rising yes/no question; focus on \"up\" and \"Friday\".",
+          "keyDifference": "Careful speech says \"are you\" and \"for\" in full; fluent speech reduces them to [ɚ jə] and [fɚ] and links \"for it\"."
+        },
+        "grammar": {
+          "structure": "Yes/no question: verb \"Are\" + subject \"you\" + predicate \"up for it\" + bare time adverbial \"Friday night\".",
+          "points": [
+            {
+              "label": "Pronoun reference",
+              "excerpt": "up for it",
+              "explanation": "\"It\" refers back to seeing the mystery movie, so the idea needn't be repeated."
+            },
+            {
+              "label": "Bare noun phrase as time adverbial",
+              "excerpt": "Friday night",
+              "explanation": "American English often omits \"on\" before days; adding \"on\" is also correct and slightly more formal."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman on a sofa raising her eyebrows hopefully at a young man beside her, phone with a movie poster in her hand; warm natural living-room light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɚ jə ˈʌp fɚ ɪt ˈfraɪdeɪ ˈnaɪt/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman casually mentioning a mystery movie she has been wanting to see, glancing at a cinema poster case, evening light, medium shot, no readable text or logos."
-   }
-  },
-  {
-   "id": "10",
-   "text": "Are you up for it Friday night?",
-   "speaker": "女",
-   "ipa": "/ɑr jə ʌp fɚ ɪt ˈfraɪdeɪ naɪt/",
-   "image": "rednote/live-lep036/10.webp",
-   "sourcePanels": [
-    14
-   ],
-   "focus": "up for it",
-   "analysis": {
-    "translation": "周五晚上你想一起去吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — \"Are you up for it?\" is the natural American invitation the whole episode builds toward: it asks about willingness and energy in four words, with zero stiffness.",
-     "evidence": [
-      "'Up for' can ask about anything from a hike to a second dessert — willingness, not ability.",
-      "Placing \"Friday night\" at the end keeps the question light; the detail rides along after the ask."
-     ]
-    },
-    "terms": [
-     {
-      "term": "up for it",
-      "chinese": "有意愿/有精力去做（某事）",
-      "ipa": "/ʌp fɚ ɪt/",
-      "originalMeaning": "Willing and in the mood for an activity. The opposite, \"not up for it\", is the soft American decline.",
-      "synonyms": [
-       "down for it",
-       "game for it",
-       "in for it"
+    {
+      "id": "11",
+      "text": "Yeah, I'm down.",
+      "speaker": "男",
+      "ipa": "/ˈjæ | əm ˈdaʊn/",
+      "image": "rednote/live-lep036/11.webp",
+      "sourcePanels": [
+        16
       ],
-      "antonyms": [
-       "not up for it",
-       "not feeling it"
-      ],
-      "examples": [
-       "Are you up for a run tomorrow?",
-       "I'm not up for a big night out."
-      ],
-      "historicalEvolution": "'Up' for readiness comes from being up and about; 'up for' challenges and outings is recorded from the early 20th century."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɑr ju ʌp fɔr ɪt ˈfraɪdeɪ naɪt/",
-     "fastIpa": "/ɑr jə ʌp fɚ ɪt ˈfraɪdeɪ naɪt/",
-     "carefulSpeakerGuide": "Are you UP for it / FRI-day NIGHT?",
-     "fastSpeechFeatures": [
-      "'you' reduces to /jə/ and 'for' to /fɚ/.",
-      "The question bounces — light stress on UP and NIGHT."
-     ],
-     "intonationAndChunking": "Are you up for it Friday night? ↗ — a grin in question form.",
-     "keyDifference": "Fluent delivery shrinks the grammar words so \"up for it\" pops as one chunk."
-    },
-    "naturalSpeechIpa": "/ɑr jə ʌp fɚ ɪt ˈfraɪdeɪ naɪt/",
-    "grammar": {
-     "structure": "A yes-no question: 'Are' + subject 'you' + adjective phrase 'up for it' + time phrase 'Friday night'.",
-     "points": [
-      {
-       "label": "Up for + activity",
-       "excerpt": "Are you up for it",
-       "explanation": "'It' stands for the activity just mentioned (seeing the movie). The pattern extends freely: 'Are you up for tacos?', 'up for a drive?' — the noun can replace 'it'."
+      "focus": "I'm down",
+      "analysis": {
+        "translation": "好啊，我去。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — casual American slang; \"I'm down\" means \"I'm in\", common among younger speakers.",
+          "evidence": [
+            "\"I'm down\" uses \"down\" to mean willing or on board; it originated in American slang and is widely used by younger Americans.",
+            "\"Yeah,\" is the casual \"yes\" that matches the informal register.",
+            "In more neutral speech: \"Sure, I'm in\" or \"Sounds good\"."
+          ]
+        },
+        "terms": [
+          {
+            "term": "be down (for something)",
+            "chinese": "愿意；乐意参加",
+            "ipa": "/bi ˈdaʊn/",
+            "originalMeaning": "Slang for being willing or happy to take part in something; here he agrees to see the movie.",
+            "synonyms": [
+              "be in",
+              "be game",
+              "be up for it"
+            ],
+            "antonyms": [
+              "pass",
+              "be out"
+            ],
+            "examples": [
+              "Tacos after work? I'm down.",
+              "If anyone's down for a road trip, let me know."
+            ],
+            "historicalEvolution": "From African American Vernacular English, where \"down\" meaning loyal or supportive dates from at least the mid-twentieth century; the sense \"willing\" spread into general American slang by the 1990s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈjæ | aɪm ˈdaʊn/",
+          "fastIpa": "/ˈjæ | əm ˈdaʊn/",
+          "carefulSpeakerGuide": "YEAH, / i'm DOWN.",
+          "fastSpeechFeatures": [
+            "\"Yeah\": usually [jæ] or [jɛə] in American speech.",
+            "\"I'm\": can reduce to [əm] before the stressed \"down\"."
+          ],
+          "intonationAndChunking": "YEAH, ↘ / I'm DOWN. ↘ — two relaxed falls; focus on \"down\".",
+          "keyDifference": "Careful speech gives \"I'm\" a full diphthong; fluent speech shortens it to [əm], making the line sound offhand and easy."
+        },
+        "grammar": {
+          "structure": "Response word \"Yeah,\" + main clause: subject \"I\" + contracted \"'m\" + predicative adjective \"down\".",
+          "points": [
+            {
+              "label": "Predicative slang adjective",
+              "excerpt": "I'm down",
+              "explanation": "\"Down\" works as an adjective after \"be\", meaning \"willing\"; \"for it\" is understood."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a relaxed young man on a sofa giving an easy grin and a casual nod to a young woman beside him; warm natural afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈjæ | əm ˈdaʊn/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman asking a man with a smile if he is up for a Friday-night movie, outside a cinema, warm evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "11",
-   "text": "Yeah, I'm down.",
-   "speaker": "男",
-   "ipa": "/jæ aɪm daʊn/",
-   "image": "rednote/live-lep036/11.webp",
-   "sourcePanels": [
-    16
-   ],
-   "focus": "I'm down",
-   "analysis": {
-    "translation": "好啊，我算一个。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — \"I'm down\" is the casual American yes to an invitation, originally from African American English and hip-hop slang, now universal among younger speakers; it is the natural segment's perfect answer to \"Are you up for it?\".",
-     "evidence": [
-      "'Up for it' / 'down for it' are a matched pair — the question and answer share the slang register.",
-      "Register warning: perfect with friends and dates, too casual for a boss."
-     ]
-    },
-    "terms": [
-     {
-      "term": "I'm down",
-      "chinese": "我参加，我算一个（随口答应）",
-      "ipa": "/aɪm daʊn/",
-      "originalMeaning": "I am willing; count me in. The standard casual acceptance of plans among friends.",
-      "synonyms": [
-       "I'm in",
-       "Count me in",
-       "I'm game"
+    {
+      "id": "12",
+      "text": "Were you thinking the 7 p.m. show?",
+      "speaker": "男",
+      "ipa": "/wɚ jə ˈθɪŋkɪn ðə ˈsɛvn̩ ˌpi ˈɛm ˈʃoʊ/",
+      "image": "rednote/live-lep036/12.webp",
+      "sourcePanels": [
+        17
       ],
-      "antonyms": [
-       "I'm out",
-       "Count me out",
-       "Hard pass"
-      ],
-      "examples": [
-       "'Beach on Saturday?' 'Yeah, I'm down.'",
-       "I'm down for whatever you plan."
-      ],
-      "historicalEvolution": "From 1980s–90s American slang (hip-hop usage), possibly from 'down with it' — being in agreement, on the same side; mainstream by the 2000s."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/jæ aɪm daʊn/",
-     "fastIpa": "/jæ aɪm daʊn/",
-     "carefulSpeakerGuide": "Yeah, I'm DOWN",
-     "fastSpeechFeatures": [
-      "Two beats, total relaxation — any tension would betray the slang."
-     ],
-     "intonationAndChunking": "Yeah, I'm down ↘ — cool, instant agreement.",
-     "keyDifference": "Careful and fluent versions coincide; ease is the entire message."
-    },
-    "naturalSpeechIpa": "/jæ aɪm daʊn/",
-    "grammar": {
-     "structure": "A minimal acceptance: 'Yeah' + subject 'I' + contracted 'am' + adjective 'down' (in the slang sense 'willing').",
-     "points": [
-      {
-       "label": "Down = willing",
-       "excerpt": "I'm down",
-       "explanation": "The spatial word 'down' here has no direction meaning; it is a stance — aligned with the plan. The pattern extends: 'down for pizza', 'down to drive'."
+      "focus": "Were you thinking",
+      "analysis": {
+        "translation": "你想的是晚上七点那场吗？",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural casual American speech; \"thinking\" followed directly by an option, without \"of\", is common informal usage.",
+          "evidence": [
+            "\"Were you thinking the 7 p.m. show?\" omits \"of\" after \"thinking\", typical of casual American speech when proposing options.",
+            "The past progressive \"Were you thinking\" makes the question tentative and polite rather than pushy.",
+            "\"show\" is the everyday word for a showing of a movie."
+          ]
+        },
+        "terms": [
+          {
+            "term": "Were you thinking ...?",
+            "chinese": "你是想……吗？",
+            "ipa": "/ˈwɝ ju ˈθɪŋkɪŋ/",
+            "originalMeaning": "A soft way to ask what someone has in mind, often followed directly by a suggestion; here he proposes the 7 p.m. show.",
+            "synonyms": [
+              "Did you have in mind...?",
+              "Were you thinking of...?",
+              "How about...?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Were you thinking Italian or Thai for dinner?",
+              "For the party, were you thinking Saturday?"
+            ],
+            "historicalEvolution": "The past progressive for tentative, polite questions is an established English pattern; dropping \"of\" after \"thinking\" before an option is a modern casual usage."
+          },
+          {
+            "term": "show",
+            "chinese": "（电影）场次",
+            "ipa": "/ʃoʊ/",
+            "originalMeaning": "A single scheduled showing of a movie or performance; here the 7 p.m. screening.",
+            "synonyms": [
+              "showing",
+              "screening",
+              "showtime"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Let's catch the late show.",
+              "The early show was sold out."
+            ],
+            "historicalEvolution": "From Old English sceawian, \"to look at\"; the noun sense of a public performance dates from the 1500s and was extended to film showings in the twentieth century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/wɝ ju ˈθɪŋkɪŋ ðə ˈsɛvən ˌpi ˈɛm ˈʃoʊ/",
+          "fastIpa": "/wɚ jə ˈθɪŋkɪn ðə ˈsɛvn̩ ˌpi ˈɛm ˈʃoʊ/",
+          "carefulSpeakerGuide": "were you THINK-ing the SEV-en P-M SHOW?",
+          "fastSpeechFeatures": [
+            "\"Were you\": weakens to [wɚ jə].",
+            "\"thinking\": final -ing often becomes [ɪn] in casual speech.",
+            "\"seven\": syllabic /n/, [ˈsɛvn̩]."
+          ],
+          "intonationAndChunking": "Were you THINKing the SEVen p.m. show? ↗ — one rising yes/no question; focus on \"seven\".",
+          "keyDifference": "Careful speech says \"were you\" and \"thinking\" in full; fluent speech reduces them to [wɚ jə ˈθɪŋkɪn]."
+        },
+        "grammar": {
+          "structure": "Yes/no question: auxiliary \"Were\" + subject \"you\" + progressive \"thinking\" + noun phrase \"the 7 p.m. show\".",
+          "points": [
+            {
+              "label": "Past progressive for tentativeness",
+              "excerpt": "Were you thinking",
+              "explanation": "The past progressive refers to her current plan but sounds softer than \"Are you thinking\" or \"Do you want\"."
+            },
+            {
+              "label": "Omitted preposition after thinking",
+              "excerpt": "thinking the 7 p.m. show",
+              "explanation": "Casual speech often drops \"of\" before an option; \"Were you thinking of the 7 p.m. show?\" is the fuller standard form."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young man on a sofa scrolling movie showtimes on his phone and glancing at a young woman with a questioning smile; warm natural living-room light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wɚ jə ˈθɪŋkɪn ðə ˈsɛvn̩ ˌpi ˈɛm ˈʃoʊ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a man grinning with pleasant surprise and agreeing to a movie plan outside a cinema, evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "12",
-   "text": "Were you thinking the 7 p.m. show?",
-   "speaker": "男",
-   "ipa": "/wɚ jə ˈθɪŋkɪŋ ðə ˈsɛvən pi ɛm ʃoʊ/",
-   "image": "rednote/live-lep036/12.webp",
-   "sourcePanels": [
-    17
-   ],
-   "focus": "Were you thinking",
-   "analysis": {
-    "translation": "你想看的是七点那场吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — \"Were you thinking...?\" is the soft American way to check someone's plan: the past continuous makes the question tentative, as if reading a thought she may already have had.",
-     "evidence": [
-      "Compare her formal version ('Which showing would you prefer?') — the natural version guesses instead of interrogating.",
-      "'Show' here is the single screening; 'showtime' would name its start time."
-     ]
-    },
-    "terms": [
-     {
-      "term": "Were you thinking",
-      "chinese": "你想的是……吗（试探对方打算）",
-      "ipa": "/wɚ jə ˈθɪŋkɪŋ/",
-      "originalMeaning": "A tentative probe of the other person's intention. It proposes a guess and lets them correct it — the low-pressure way to coordinate plans.",
-      "synonyms": [
-       "Were you leaning toward",
-       "Did you have in mind"
+    {
+      "id": "13",
+      "text": "7 works.",
+      "speaker": "女",
+      "ipa": "/ˈsɛvn̩ ˈwɝks/",
+      "image": "rednote/live-lep036/13.webp",
+      "sourcePanels": [
+        18
       ],
-      "antonyms": [],
-      "examples": [
-       "Were you thinking the early show or the late one?",
-       "Were you thinking of driving?"
-      ],
-      "historicalEvolution": "The past-continuous-for-politeness trick ('I was wondering...', 'Were you thinking...') softens by placing the thought in an ongoing past — standard modern English politeness."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/wɚ ju ˈθɪŋkɪŋ ðə ˈsɛvən pi ɛm ʃoʊ/",
-     "fastIpa": "/wɚ jə ˈθɪŋkɪŋ ðə ˈsɛvən pi ɛm ʃoʊ/",
-     "carefulSpeakerGuide": "Were you THINK-ing / the SEV-en P.M. SHOW?",
-     "fastSpeechFeatures": [
-      "'you' reduces to /jə/.",
-      "The guess rises at the end, ready to be corrected."
-     ],
-     "intonationAndChunking": "Were you thinking the 7 p.m. show? ↗ — a guess offered, not a demand.",
-     "keyDifference": "Fluent delivery shrinks \"you\"; \"thinking\" and \"show\" carry the coordination work."
-    },
-    "naturalSpeechIpa": "/wɚ jə ˈθɪŋkɪŋ ðə ˈsɛvən pi ɛm ʃoʊ/",
-    "grammar": {
-     "structure": "A yes-no question in the past continuous: 'Were' + subject 'you' + 'thinking' + object 'the 7 p.m. show' (with 'of seeing' understood).",
-     "points": [
-      {
-       "label": "Thinking + noun phrase",
-       "excerpt": "Were you thinking the 7 p.m. show",
-       "explanation": "'Think' here means 'have in mind as a plan', and the object is the plan itself; a fuller form 'Were you thinking of the 7 p.m. show?' is equally natural."
+      "focus": "7 works",
+      "analysis": {
+        "translation": "七点可以。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural and very common in casual American speech for accepting a time.",
+          "evidence": [
+            "\"7 works\" uses the bare number for the time and \"work\" meaning \"suit\".",
+            "Very short replies like this are normal once the context is clear."
+          ]
+        },
+        "terms": [
+          {
+            "term": "X works",
+            "chinese": "X可以；X合适",
+            "ipa": "/ˈwɝks/",
+            "originalMeaning": "A short way to say that a proposed time, place or plan is acceptable; here she agrees to 7 p.m.",
+            "synonyms": [
+              "X is fine",
+              "X is good",
+              "X sounds good"
+            ],
+            "antonyms": [
+              "X doesn't work",
+              "X is no good"
+            ],
+            "examples": [
+              "\"Noon or one?\" \"Noon works.\"",
+              "Either day works for me."
+            ],
+            "historicalEvolution": "An extension of \"work\" meaning \"function successfully\"; the short \"X works\" for agreeing to a plan is common in modern American speech."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈsɛvən ˈwɝks/",
+          "fastIpa": "/ˈsɛvn̩ ˈwɝks/",
+          "carefulSpeakerGuide": "SEV-en WORKS.",
+          "fastSpeechFeatures": [
+            "\"seven\": the second syllable becomes syllabic /n/, [ˈsɛvn̩].",
+            "\"works\": the r-colored vowel [ɝ] is held clearly before /ks/."
+          ],
+          "intonationAndChunking": "SEVen WORKS. ↘ — one falling group; focus on \"seven\".",
+          "keyDifference": "Careful speech gives \"seven\" two full syllables; fluent speech uses a syllabic /n/ and runs straight into \"works\"."
+        },
+        "grammar": {
+          "structure": "Main clause: subject \"7\" (a time) + intransitive verb \"works\".",
+          "points": [
+            {
+              "label": "Number as noun subject",
+              "excerpt": "7 works",
+              "explanation": "\"7\" stands for \"7 o'clock\" and takes a singular verb, so \"works\" has the -s."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman on a sofa giving a quick, decisive nod and smile while a young man beside her holds up his phone showing times; warm natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɛvn̩ ˈwɝks/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a man scratching his head lightly as he checks whether she meant the seven o'clock show, outside a cinema, evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "13",
-   "text": "7 works.",
-   "speaker": "女",
-   "ipa": "/ˈsɛvən wɚks/",
-   "image": "rednote/live-lep036/13.webp",
-   "sourcePanels": [
-    18
-   ],
-   "focus": "7 works",
-   "analysis": {
-    "translation": "七点行。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the two-word confirmation \"7 works\" is peak natural-register scheduling: the hour as subject, \"works\" as the whole verdict. It answers his tentative question with total ease.",
-     "evidence": [
-      "Dropping 'p.m.' and 'o'clock' is normal when the context (evening movie) fixes the meaning.",
-      "Compare the formal segment's full sentence (\"Yes, that works for me\") — same content, half the words."
-     ]
-    },
-    "terms": [
-     {
-      "term": "works",
-      "chinese": "行，可以，没问题（指时间/方案可行）",
-      "ipa": "/wɚks/",
-      "originalMeaning": "Is acceptable or feasible. With a time as subject (\"7 works\", \"Tuesday works\"), it is the fastest scheduling confirmation in American English.",
-      "synonyms": [
-       "is good",
-       "is fine",
-       "suits"
+    {
+      "id": "14",
+      "text": "Wanna grab a bite before?",
+      "speaker": "女",
+      "ipa": "/ˈwɑnə ˈɡræbə ˈbaɪʔ bəˈfɔr/",
+      "image": "rednote/live-lep036/14.webp",
+      "sourcePanels": [
+        18
       ],
-      "antonyms": [
-       "doesn't work",
-       "is bad"
-      ],
-      "examples": [
-       "'Six or seven?' 'Seven works.'",
-       "Any time after lunch works."
-      ],
-      "historicalEvolution": "The feasibility sense of 'work' again — the hour 'functions' inside her schedule."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈsɛvən wɚks/",
-     "fastIpa": "/ˈsɛvən wɚks/",
-     "carefulSpeakerGuide": "SEV-en WORKS",
-     "fastSpeechFeatures": [
-      "Two words, two beats — brisk and final."
-     ],
-     "intonationAndChunking": "7 works ↘ — done; next topic.",
-     "keyDifference": "Careful and fluent versions coincide."
-    },
-    "naturalSpeechIpa": "/ˈsɛvən wɚks/",
-    "grammar": {
-     "structure": "An elliptical statement: subject \"7\" (the 7 p.m. show) + verb \"works\", with \"p.m. show for me\" understood from the exchange.",
-     "points": [
-      {
-       "label": "Bare hour as subject",
-       "excerpt": "7 works",
-       "explanation": "English lets the hour stand for the whole event ('7 works', '9 is better for me') — the number carries the plan because both speakers share the context."
+      "focus": "grab a bite",
+      "analysis": {
+        "translation": "要不要先去吃点东西？",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural casual American speech; \"wanna\" and \"grab a bite\" are everyday informal choices.",
+          "evidence": [
+            "\"Wanna\" represents \"want to\" and the dropped \"Do you\", standard in casual speech (written mainly in texts or dialogue).",
+            "\"grab a bite\" is a very common American idiom for getting a quick, casual meal.",
+            "\"before\" is used as an adverb meaning \"before the movie\", with the object left out."
+          ]
+        },
+        "terms": [
+          {
+            "term": "grab a bite",
+            "chinese": "随便吃点东西",
+            "ipa": "/ˈɡræb ə ˈbaɪt/",
+            "originalMeaning": "To get something quick and casual to eat; here she suggests eating before the movie. Literally, to take a single mouthful.",
+            "synonyms": [
+              "get something to eat",
+              "grab some food",
+              "get a quick bite"
+            ],
+            "antonyms": [
+              "skip a meal",
+              "have a sit-down dinner"
+            ],
+            "examples": [
+              "Let's grab a bite after the meeting.",
+              "I'll grab a bite on the way home."
+            ],
+            "historicalEvolution": "\"Bite\" meaning a small meal dates from the 1600s; \"grab\" for getting something quickly became a casual American usage in the twentieth century."
+          },
+          {
+            "term": "wanna",
+            "chinese": "想要（want to的口语形式）",
+            "ipa": "/ˈwɑnə/",
+            "originalMeaning": "A spoken contraction of \"want to\"; at the start of a question it also replaces \"Do you\"; here it makes the suggestion casual.",
+            "synonyms": [
+              "want to",
+              "do you want to"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Wanna come over tonight?",
+              "I don't wanna go to work tomorrow."
+            ],
+            "historicalEvolution": "A spelling of the reduced pronunciation of \"want to\", recorded since the late 1800s; common in written dialogue and texts."
+          },
+          {
+            "term": "before (adverb)",
+            "chinese": "之前；事先",
+            "ipa": "/bɪˈfɔr/",
+            "originalMeaning": "Used without an object to mean \"before the event just mentioned\"; here, before the movie.",
+            "synonyms": [
+              "beforehand",
+              "first",
+              "ahead of time"
+            ],
+            "antonyms": [
+              "after",
+              "afterward"
+            ],
+            "examples": [
+              "Text me before so I know you're coming.",
+              "We should eat before; the concert runs late."
+            ],
+            "historicalEvolution": "Old English beforan; its use as an adverb is as old as its use as a preposition."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈwɑnə ˈɡræb ə ˈbaɪt bɪˈfɔr/",
+          "fastIpa": "/ˈwɑnə ˈɡræbə ˈbaɪʔ bəˈfɔr/",
+          "carefulSpeakerGuide": "WAN-na GRAB a BITE be-FORE?",
+          "fastSpeechFeatures": [
+            "\"grab a\": the /b/ links into the article, [ˈɡræbə].",
+            "\"bite before\": the /t/ is glottalized before /b/, [baɪʔ bəˈfɔr].",
+            "\"before\": the first vowel reduces, [bəˈfɔr]."
+          ],
+          "intonationAndChunking": "WANna grab a BITE beFORE? ↗ — one rising yes/no question; focus on \"bite\".",
+          "keyDifference": "Careful speech separates \"grab a bite\" and releases the /t/; fluent speech links \"grab-a\" and glottalizes the /t/ before \"before\"."
+        },
+        "grammar": {
+          "structure": "Elliptical yes/no question: (Do you) + \"Wanna\" (want to) + verb phrase \"grab a bite\" + adverb \"before\".",
+          "points": [
+            {
+              "label": "Ellipsis of auxiliary and subject",
+              "excerpt": "Wanna grab a bite",
+              "explanation": "\"Do you\" is dropped and \"want to\" contracts to \"wanna\"; it is fine in casual speech, but the full form \"Do you want to\" belongs in writing."
+            },
+            {
+              "label": "Before as an adverb",
+              "excerpt": "before",
+              "explanation": "\"Before\" stands alone with its object (\"the movie\") understood from context; \"beforehand\" is the more formal alternative."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman on a sofa playfully miming eating with one hand while smiling at a young man beside her, his phone showing movie times; warm natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwɑnə ˈɡræbə ˈbaɪʔ bəˈfɔr/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman giving a quick nod that seven o'clock works, glancing at her phone outside a cinema, evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "14",
-   "text": "Wanna grab a bite before?",
-   "speaker": "女",
-   "ipa": "/ˈwɑnə ɡræb ə baɪt bɪˈfɔr/",
-   "image": "rednote/live-lep036/14.webp",
-   "sourcePanels": [
-    18
-   ],
-   "focus": "grab a bite",
-   "analysis": {
-    "translation": "要不要先去吃点东西？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — \"grab a bite\" is the standard American casual phrase for a quick, informal meal, and \"wanna\" is its natural spoken contraction; together they are the exact opposite register of the formal segment.",
-     "evidence": [
-      "'A bite' means a small meal or snack, not one bite — 'grab a bite' never means a full dinner reservation.",
-      "'Before' alone (before the movie) is understood from the plan."
-     ]
-    },
-    "terms": [
-     {
-      "term": "grab a bite",
-      "chinese": "随便吃点东西，垫垫肚子",
-      "ipa": "/ɡræb ə baɪt/",
-      "originalMeaning": "To get a quick informal meal. \"Grab\" marks speed and low ceremony — the food equivalent of the natural invitation style.",
-      "synonyms": [
-       "get something to eat",
-       "grab lunch",
-       "pick up food"
+    {
+      "id": "15",
+      "text": "Definitely, so... is this a date?",
+      "speaker": "男",
+      "ipa": "/ˈdɛfənəʔli | ˈsoʊ | ɪz ðɪsə ˈdeɪt/",
+      "image": "rednote/live-lep036/15.webp",
+      "sourcePanels": [
+        19
       ],
-      "antonyms": [
-       "sit down to a full dinner",
-       "book a tasting menu"
-      ],
-      "examples": [
-       "Let's grab a bite before the show.",
-       "We grabbed a bite at the taco truck."
-      ],
-      "historicalEvolution": "'Bite' for a light meal is 19th-century American; 'grab' added the hurry in the 20th — fast food culture in two words."
-     },
-     {
-      "term": "wanna",
-      "chinese": "想要，要不要（want to 的口语缩读）",
-      "ipa": "/ˈwɑnə/",
-      "originalMeaning": "The spoken contraction of \"want to\". In a question (\"Wanna...?\") the subject \"you\" is dropped too, making it the lightest possible invitation.",
-      "synonyms": [
-       "want to",
-       "would you like to (formal)"
-      ],
-      "antonyms": [],
-      "examples": [
-       "Wanna get coffee?",
-       "I wanna leave early tonight."
-      ],
-      "historicalEvolution": "Eye-dialect spelling of the natural reduction of 'want to'; universal in American speech, avoided in formal writing."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈwɑnt tə ɡræb ə baɪt bɪˈfɔr/",
-     "fastIpa": "/ˈwɑnə ɡræb ə baɪt bɪˈfɔr/",
-     "carefulSpeakerGuide": "WAN-na GRAB a BITE be-FORE?",
-     "fastSpeechFeatures": [
-      "'want to' fuses to 'wanna' /ˈwɑnə/ — the textbook fluent reduction.",
-      "The question rises on \"before\" — an add-on treat, lightly offered."
-     ],
-     "intonationAndChunking": "Wanna grab a bite before? ↗ — casual as a shrug.",
-     "keyDifference": "The whole difference between the careful and fluent versions lives in \"wanna\": two syllables doing the work of \"Do you want to\"."
-    },
-    "naturalSpeechIpa": "/ˈwɑnə ɡræb ə baɪt bɪˈfɔr/",
-    "grammar": {
-     "structure": "An elliptical question: \"(Do you) wanna grab a bite before (the movie)?\" — subject and auxiliary dropped, \"wanna\" carrying the question with rising intonation.",
-     "points": [
-      {
-       "label": "Dropped subject in casual questions",
-       "excerpt": "Wanna grab a bite before?",
-       "explanation": "Casual American questions routinely drop 'Do you' ('Wanna go?', 'Need a hand?'); intonation alone marks the question. It is a spoken-register feature, not carelessness."
+      "focus": "is this a date",
+      "analysis": {
+        "translation": "当然好。所以……这是约会吗？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural casual speech; \"so...\" is a common pause before raising an awkward question.",
+          "evidence": [
+            "\"Definitely\" works as an enthusiastic yes.",
+            "\"so...\" as a discourse marker signals a shift to a delicate topic, with a hesitant pause.",
+            "\"is this a date?\" is the standard way to ask whether an outing is romantic."
+          ]
+        },
+        "terms": [
+          {
+            "term": "Is this a date?",
+            "chinese": "这算约会吗？",
+            "ipa": "/ˈɪz ðɪs ə ˈdeɪt/",
+            "originalMeaning": "A question asking whether a planned outing is romantic rather than just friendly; here he checks what the invitation means.",
+            "synonyms": [
+              "Are we going out?",
+              "Is this a romantic thing?"
+            ],
+            "antonyms": [
+              "Is this just as friends?"
+            ],
+            "examples": [
+              "He kept wondering all through dinner: is this a date?",
+              "\"Wait, is this a date?\" \"Do you want it to be?\""
+            ],
+            "historicalEvolution": "\"Date\" in the sense of a romantic appointment is American slang from the late 1800s, from \"date\" meaning an appointed time."
+          },
+          {
+            "term": "definitely",
+            "chinese": "当然；肯定",
+            "ipa": "/ˈdɛfənətli/",
+            "originalMeaning": "Without doubt; used alone as a strong, enthusiastic yes; here he eagerly agrees to eating first.",
+            "synonyms": [
+              "absolutely",
+              "for sure",
+              "of course"
+            ],
+            "antonyms": [
+              "no way",
+              "maybe not"
+            ],
+            "examples": [
+              "\"Are you coming tonight?\" \"Definitely.\"",
+              "We should definitely do this again."
+            ],
+            "historicalEvolution": "From \"definite\", from Latin definitus, \"bounded, precise\"; its use as a stand-alone yes is modern conversational usage."
+          },
+          {
+            "term": "so (discourse marker)",
+            "chinese": "所以；那个……",
+            "ipa": "/soʊ/",
+            "originalMeaning": "Used at the start of a turn to introduce a new or delicate topic, often with a pause; here it leads into the awkward question.",
+            "synonyms": [
+              "anyway",
+              "well",
+              "um"
+            ],
+            "antonyms": [],
+            "examples": [
+              "So... about that money I owe you.",
+              "So, how was the interview?"
+            ],
+            "historicalEvolution": "Old English swa; its use as a turn-opening discourse marker has become especially frequent in recent decades."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈdɛfənətli | ˈsoʊ | ˈɪz ðɪs ə ˈdeɪt/",
+          "fastIpa": "/ˈdɛfənəʔli | ˈsoʊ | ɪz ðɪsə ˈdeɪt/",
+          "carefulSpeakerGuide": "DEF-i-nite-ly, / SO... / is THIS a DATE?",
+          "fastSpeechFeatures": [
+            "\"definitely\": the /t/ before /l/ becomes a glottal stop, [ˈdɛfənəʔli].",
+            "\"this a\": the words link, [ðɪsə].",
+            "\"so\": stretched and level, marking hesitation."
+          ],
+          "intonationAndChunking": "DEFinitely, ↘ / SO... → / is this a DATE? ↗ — a confident fall, a level hesitant \"so\", then a rising question; focus on \"date\".",
+          "keyDifference": "Careful speech releases the /t/ in \"definitely\"; fluent speech glottalizes it and stretches \"so\" to create the nervous pause."
+        },
+        "grammar": {
+          "structure": "Response adverb \"Definitely,\" + discourse marker \"so\" + yes/no question \"is this a date?\".",
+          "points": [
+            {
+              "label": "Adverb as a complete answer",
+              "excerpt": "Definitely",
+              "explanation": "A sentence adverb alone can answer a yes/no question, meaning \"I definitely want to\"."
+            },
+            {
+              "label": "Discourse marker so",
+              "excerpt": "so",
+              "explanation": "\"So\" here does not mean \"therefore\"; it signals a turn to a new, slightly awkward topic."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young man on a sofa rubbing the back of his neck with a shy, hopeful smile as he looks at a young woman beside him; warm natural afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdɛfənəʔli | ˈsoʊ | ɪz ðɪsə ˈdeɪt/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman casually suggesting a quick bite before a movie, gesturing toward a food stand near the cinema, evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "15",
-   "text": "Definitely, so... is this a date?",
-   "speaker": "男",
-   "ipa": "/ˈdɛfənətli soʊ ɪz ðɪs ə deɪt/",
-   "image": "rednote/live-lep036/15.webp",
-   "sourcePanels": [
-    19
-   ],
-   "focus": "is this a date",
-   "analysis": {
-    "translation": "当然。那个……所以，这算是一次约会吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — \"Is this a date?\" is the famous direct American question for clarifying romantic intent; the hesitation dots are the sound of someone deciding to be brave, and the whole exchange is a rom-com staple.",
-     "evidence": [
-      "Asking outright is a recognized American move — clearer than hinting, and played here for comedy and sweetness.",
-      "'Definitely' answers the food question first; the 'so...' pivot turns to the real question."
-     ]
-    },
-    "terms": [
-     {
-      "term": "date",
-      "chinese": "约会（浪漫性质的见面）",
-      "ipa": "/deɪt/",
-      "originalMeaning": "A planned meeting with romantic potential — and, by extension, the person you go with. The word's ambiguity (a calendar square vs a romantic event) powers a century of jokes.",
-      "synonyms": [
-       "a romantic outing",
-       "a meetup (deliberately neutral)"
+    {
+      "id": "16",
+      "text": "If you'd like it to be...",
+      "speaker": "女",
+      "ipa": "/ɪf jəd ˈlaɪk ɪʔ tə ˈbi/",
+      "image": "rednote/live-lep036/16.webp",
+      "sourcePanels": [
+        20
       ],
-      "antonyms": [
-       "a hangout",
-       "a meeting"
-      ],
-      "examples": [
-       "Is this a date or just coffee?",
-       "They went on a date to the pier."
-      ],
-      "historicalEvolution": "The romantic sense is American, from the 1890s: an appointment 'dated' in your calendar became a 'date' with a person."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈdɛfənətli soʊ ɪz ðɪs ə deɪt/",
-     "fastIpa": "/ˈdɛfənətli soʊ ɪz ðɪs ə deɪt/",
-     "carefulSpeakerGuide": "DEF-i-nite-ly, / so... / is this a DATE?",
-     "fastSpeechFeatures": [
-      "The pause after \"so\" is real — hold it for a beat before the question.",
-      "'definitely' compresses to three beats: DEF-nit-ly in fast speech."
-     ],
-     "intonationAndChunking": "Definitely ↘, / so... ↗ / is this a date? ↗ — courage gathered mid-sentence.",
-     "keyDifference": "Fluent delivery keeps the hesitation; removing it would remove the meaning."
-    },
-    "naturalSpeechIpa": "/ˈdɛfənətli soʊ ɪz ðɪs ə deɪt/",
-    "grammar": {
-     "structure": "Two parts: the answer 'Definitely' (to the food suggestion) + a pivot 'so...' + yes-no question 'is this a date?', with 'this' pointing at the whole evening being planned.",
-     "points": [
-      {
-       "label": "So as a pivot",
-       "excerpt": "so... is this a date",
-       "explanation": "Sentence-initial 'so' after a pause signals 'now the real point': it draws a conclusion from everything arranged so far (movie, food, Friday night) and asks what it all means."
+      "focus": "you'd like it to be",
+      "analysis": {
+        "translation": "如果你希望它是的话……",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, flirty and coy; trailing off after \"to be\" leaves the answer for him to take.",
+          "evidence": [
+            "\"If you'd like it to be\" ends on \"to be\" with \"a date\" understood, a normal verb phrase ellipsis.",
+            "\"you'd like\" (= you would like) is softer than \"you want\", fitting the shy tone.",
+            "The unfinished conditional with no main clause invites him to complete the thought."
+          ]
+        },
+        "terms": [
+          {
+            "term": "if you'd like it to be",
+            "chinese": "如果你希望是的话",
+            "ipa": "/ɪf jud ˈlaɪk ɪt tə ˌbi/",
+            "originalMeaning": "A coy, noncommittal yes that puts the decision on the other person; here she implies the outing can be a date if he wants.",
+            "synonyms": [
+              "if you want it to be",
+              "only if you want",
+              "could be"
+            ],
+            "antonyms": [
+              "definitely not",
+              "no, just as friends"
+            ],
+            "examples": [
+              "\"Is this a party?\" \"If you'd like it to be.\"",
+              "\"Am I invited?\" \"If you'd like to be.\""
+            ],
+            "historicalEvolution": "A free combination of \"would like\" + object + infinitive with the complement left out; no specific history."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪf jud ˈlaɪk ɪt tu ˈbi/",
+          "fastIpa": "/ɪf jəd ˈlaɪk ɪʔ tə ˈbi/",
+          "carefulSpeakerGuide": "if you'd LIKE it to BE...",
+          "fastSpeechFeatures": [
+            "\"like it\": the /k/ links into the vowel, [ˈlaɪkɪt].",
+            "\"it to\": the /t/ of \"it\" is glottalized before \"to\", [ɪʔ tə].",
+            "\"you'd\": weakens to [jəd]."
+          ],
+          "intonationAndChunking": "If you'd LIKE it to be... → — one group with a level or slightly rising, unfinished tune; focus on \"like\".",
+          "keyDifference": "Careful speech says \"you'd\" and \"to\" in full; fluent speech weakens them and lets the voice hang on \"be\" to sound teasing."
+        },
+        "grammar": {
+          "structure": "Conditional clause only: \"If\" + subject \"you\" + modal \"'d\" + verb \"like\" + object \"it\" + infinitive \"to be\" with its complement (\"a date\") ellipted; no main clause.",
+          "points": [
+            {
+              "label": "Verb phrase ellipsis after to be",
+              "excerpt": "it to be",
+              "explanation": "\"A date\" is left out because it was just said; English keeps \"to be\" rather than repeating the noun."
+            },
+            {
+              "label": "Would like + object + infinitive",
+              "excerpt": "you'd like it to be",
+              "explanation": "\"Would like\" takes an object and a to-infinitive to express a wish about something; it is softer than \"want\"."
+            },
+            {
+              "label": "Unfinished conditional",
+              "excerpt": "If you'd like",
+              "explanation": "The main clause (\"then it is\") is left unsaid, which makes the answer coy and lets him finish it."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a young woman on a sofa giving a small, shy, teasing smile and a sidelong glance at the young man beside her; soft warm afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪf jəd ˈlaɪk ɪʔ tə ˈbi/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a man gathering his courage to ask whether this is a date, hopeful and nervous outside a cinema, evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "16",
-   "text": "If you'd like it to be...",
-   "speaker": "女",
-   "ipa": "/ɪf jəd laɪk ɪt tə bi/",
-   "image": "rednote/live-lep036/16.webp",
-   "sourcePanels": [
-    20
-   ],
-   "focus": "you'd like it to be",
-   "analysis": {
-    "translation": "如果你希望是的话……",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — trailing off with \"If you'd like it to be...\" is the classic American soft answer: she hands the decision to him while making her own openness obvious. The unfinished conditional is the answer.",
-     "evidence": [
-      "The dots are grammatical — the main clause ('then it is') is left for him to complete, which he instantly does.",
-      "'You'd' = 'you would'; the conditional keeps everything deniable and gentle."
-     ]
-    },
-    "terms": [
-     {
-      "term": "if you'd like it to be",
-      "chinese": "如果你希望它是的话……",
-      "ipa": "/ɪf jəd laɪk ɪt tə bi/",
-      "originalMeaning": "A deliberately unfinished condition that returns the choice to the asker with a smile. The implied ending (\"then it is one\") is supplied by the listener.",
-      "synonyms": [
-       "if you want it to be",
-       "only if you do"
+    {
+      "id": "17",
+      "text": "Then it's a date!",
+      "speaker": "男",
+      "ipa": "/ˈðɛn ɪtsə ˈdeɪt/",
+      "image": "rednote/live-lep036/17.webp",
+      "sourcePanels": [
+        21
       ],
-      "antonyms": [
-       "whether you like it or not"
-      ],
-      "examples": [
-       "'Is this serious?' 'If you'd like it to be...'",
-       "The spare room is yours if you'd like it to be."
-      ],
-      "historicalEvolution": "Trailing conditional answers are a long-standing conversational device; in romance scenes they became a genre signature."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɪf jud laɪk ɪt tə bi/",
-     "fastIpa": "/ɪf jəd laɪk ɪt tə bi/",
-     "carefulSpeakerGuide": "If you'd LIKE it to BE...",
-     "fastSpeechFeatures": [
-      "'you'd' shrinks to /jəd/ in fluent speech.",
-      "Let the voice fade on \"be\" — the sentence is designed to dissolve."
-     ],
-     "intonationAndChunking": "If you'd like it to be... ↗ (fading) — an answer that is really an invitation.",
-     "keyDifference": "Fluent delivery lightens \"you'd\" and trails off; careful delivery would finish too neatly and spoil the effect."
-    },
-    "naturalSpeechIpa": "/ɪf jəd laɪk ɪt tə bi/",
-    "grammar": {
-     "structure": "An unfinished conditional clause: \"If you'd like it to be (a date)\", with the pronoun \"it\" standing for the evening/plan and the main clause deliberately omitted.",
-     "points": [
-      {
-       "label": "Trailing conditional",
-       "excerpt": "If you'd like it to be...",
-       "explanation": "English allows an if-clause to stand alone when the result is obvious and socially delicate; the omission is not laziness but tact — she makes him say the conclusion."
+      "focus": "it's a date",
+      "analysis": {
+        "translation": "那就说定了，是约会！",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural fixed expression; \"It's a date!\" confirms a plan, here with its romantic sense too.",
+          "evidence": [
+            "\"It's a date\" is a set phrase for confirming a plan, used both literally (romantic date) and loosely (any meetup).",
+            "\"Then\" links it to her answer: since she'd like it to be, it is."
+          ]
+        },
+        "terms": [
+          {
+            "term": "It's a date.",
+            "chinese": "就这么说定了；那就是约会了。",
+            "ipa": "/ɪts ə ˈdeɪt/",
+            "originalMeaning": "A fixed phrase confirming that a plan to meet is settled; here it also confirms the outing is romantic.",
+            "synonyms": [
+              "It's settled.",
+              "Deal.",
+              "See you then."
+            ],
+            "antonyms": [
+              "Let's not.",
+              "Maybe some other time."
+            ],
+            "examples": [
+              "\"Coffee Saturday at ten?\" \"It's a date.\"",
+              "Dinner at my place Friday? It's a date."
+            ],
+            "historicalEvolution": "From \"date\" meaning an appointment, later a romantic outing in American slang of the late 1800s; \"It's a date\" as a confirmation became common in the twentieth century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈðɛn ɪts ə ˈdeɪt/",
+          "fastIpa": "/ˈðɛn ɪtsə ˈdeɪt/",
+          "carefulSpeakerGuide": "THEN it's a DATE!",
+          "fastSpeechFeatures": [
+            "\"it's a\": links into one unit, [ɪtsə].",
+            "\"date\": the final /t/ may be unreleased or glottalized at the end."
+          ],
+          "intonationAndChunking": "THEN it's a DATE! ↘ — one bright falling exclamation; focus on \"date\".",
+          "keyDifference": "Careful speech separates \"it's a\"; fluent speech links it to [ɪtsə] and lands hard on \"DATE\"."
+        },
+        "grammar": {
+          "structure": "Adverb \"Then\" + main clause: dummy subject \"it\" + \"'s\" + noun phrase \"a date\".",
+          "points": [
+            {
+              "label": "Fixed expression",
+              "excerpt": "it's a date",
+              "explanation": "The words work as a unit; \"it\" refers vaguely to the plan, and the phrase is not normally varied."
+            },
+            {
+              "label": "Then as a consequence marker",
+              "excerpt": "Then",
+              "explanation": "\"Then\" means \"in that case\", answering her unfinished \"If...\" clause."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young man on a sofa breaking into a delighted grin and pumping a fist slightly while a young woman beside him laughs; warm natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈðɛn ɪtsə ˈdeɪt/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman giving a shy, smiling non-answer outside a cinema, letting the man decide what the evening means, warm evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "17",
-   "text": "Then it's a date!",
-   "speaker": "男",
-   "ipa": "/ðɛn ɪts ə deɪt/",
-   "image": "rednote/live-lep036/17.webp",
-   "sourcePanels": [
-    21
-   ],
-   "focus": "it's a date",
-   "analysis": {
-    "translation": "那这就是约会啦！",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — \"It's a date!\" is the fixed American confirmation, used both romantically (here) and as a cheerful agreement to any plan (\"Friday at six? — It's a date!\").",
-     "evidence": [
-      "'Then' collects her conditional and converts it into a fact — the two lines form one grammatical handshake.",
-      "The phrase also works for purely friendly plans, which is part of its charm."
-     ]
-    },
-    "terms": [
-     {
-      "term": "it's a date",
-      "chinese": "那就这么定了；这就是约会",
-      "ipa": "/ɪts ə deɪt/",
-      "originalMeaning": "The cheerful formula that seals a plan — and, in context, upgrades it to a romantic date. Both senses ride on the same words.",
-      "synonyms": [
-       "it's settled",
-       "it's official",
-       "deal"
+    {
+      "id": "18",
+      "text": "I'll get the tickets!",
+      "speaker": "男",
+      "ipa": "/al ˈɡɛʔ ðə ˈtɪkɪts/",
+      "image": "rednote/live-lep036/18.webp",
+      "sourcePanels": [
+        22
       ],
-      "antonyms": [
-       "rain check",
-       "maybe some other time"
-      ],
-      "examples": [
-       "'Lunch on Friday?' 'It's a date!'",
-       "He smiled: \"Then it's a date.\""
-      ],
-      "historicalEvolution": "The agreement sense ('it's a date' = the appointment is fixed) is early 20th-century American; the romantic double meaning grew with dating culture itself."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ðɛn ɪts ə deɪt/",
-     "fastIpa": "/ðɛn ɪts ə deɪt/",
-     "carefulSpeakerGuide": "Then it's a DATE!",
-     "fastSpeechFeatures": [
-      "Four quick words, all delight — land hard on \"date\"."
-     ],
-     "intonationAndChunking": "Then it's a date! ↗↘ — the conclusion announced like good news.",
-     "keyDifference": "Careful and fluent versions coincide; joy is the only feature."
-    },
-    "naturalSpeechIpa": "/ðɛn ɪts ə deɪt/",
-    "grammar": {
-     "structure": "A conclusion statement: \"Then\" (drawing the inference from her condition) + \"it's\" + noun phrase \"a date\".",
-     "points": [
-      {
-       "label": "Then for conclusions",
-       "excerpt": "Then it's a date",
-       "explanation": "Sentence-initial 'then' means 'in that case' — it accepts her if-clause and states the result she left unspoken."
+      "focus": "get the tickets",
+      "analysis": {
+        "translation": "我来买票！",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; \"get\" for buying or taking care of tickets is everyday usage.",
+          "evidence": [
+            "\"I'll\" uses \"will\" for a spontaneous offer made at the moment of speaking.",
+            "\"get the tickets\" means buy them, often implying paying for them; \"the\" refers to tickets for this movie."
+          ]
+        },
+        "terms": [
+          {
+            "term": "get the tickets",
+            "chinese": "买票；负责票",
+            "ipa": "/ˈɡɛt ðə ˈtɪkɪts/",
+            "originalMeaning": "To buy or arrange the tickets, often implying you'll pay; here he offers to take care of the movie tickets.",
+            "synonyms": [
+              "buy the tickets",
+              "pick up the tickets",
+              "take care of the tickets"
+            ],
+            "antonyms": [
+              "split the tickets"
+            ],
+            "examples": [
+              "I'll get the tickets if you get the popcorn.",
+              "Did you get the tickets for the game yet?"
+            ],
+            "historicalEvolution": "\"Get\" meaning \"obtain\" comes from Old Norse geta; its use for buying or paying for something is ordinary modern English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪl ˈɡɛt ðə ˈtɪkɪts/",
+          "fastIpa": "/al ˈɡɛʔ ðə ˈtɪkɪts/",
+          "carefulSpeakerGuide": "i'll GET the TICK-ets!",
+          "fastSpeechFeatures": [
+            "\"I'll\": often reduced to [al] or [aəl].",
+            "\"get the\": the /t/ becomes a glottal stop before /ð/, [ɡɛʔ ðə]."
+          ],
+          "intonationAndChunking": "I'll get the TICKets! ↘ — one falling, eager exclamation; focus on \"tickets\" or contrastively on \"I'll\".",
+          "keyDifference": "Careful speech releases the /t/ of \"get\"; fluent speech glottalizes it and shortens \"I'll\"."
+        },
+        "grammar": {
+          "structure": "Main clause: subject \"I\" + modal \"'ll\" + verb \"get\" + object \"the tickets\".",
+          "points": [
+            {
+              "label": "Will for a spontaneous offer",
+              "excerpt": "I'll get",
+              "explanation": "\"Will\" expresses a decision made on the spot; \"I'm going to get\" would suggest an earlier plan."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of an excited young man on a sofa tapping his phone to buy movie tickets while a young woman beside him smiles warmly; warm natural afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/al ˈɡɛʔ ðə ˈtɪkɪts/"
       }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo of a man beaming as he declares the evening a date outside a cinema, the woman smiling beside him, warm evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "18",
-   "text": "I'll get the tickets!",
-   "speaker": "男",
-   "ipa": "/aɪl ɡɛt ðə ˈtɪkəts/",
-   "image": "rednote/live-lep036/18.webp",
-   "sourcePanels": [
-    22
-   ],
-   "focus": "get the tickets",
-   "analysis": {
-    "translation": "票我来买！",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — \"I'll get the tickets\" is the natural American offer to buy, with \"get\" doing the everyday work of \"buy/obtain\" and \"I'll\" marking a decision made on the spot.",
-     "evidence": [
-      "Offering to 'get' the tickets is the classic date gesture — and the episode ends on it, mid-celebration.",
-      "'Get' beats 'buy' here because it covers the whole errand warmly, not just the payment."
-     ]
-    },
-    "terms": [
-     {
-      "term": "get the tickets",
-      "chinese": "（由我来）买票",
-      "ipa": "/ɡɛt ðə ˈtɪkəts/",
-      "originalMeaning": "To buy or secure the tickets. As an offer (\"I'll get the tickets\") it is also a small act of generosity — the speaker takes the cost and the errand.",
-      "synonyms": [
-       "buy the tickets",
-       "pick up the tickets"
-      ],
-      "antonyms": [
-       "sell the tickets",
-       "return the tickets"
-      ],
-      "examples": [
-       "I'll get the tickets, you get the popcorn.",
-       "She got the tickets online in two minutes."
-      ],
-      "historicalEvolution": "'Get' (Old Norse geta, obtain) is the default American verb for acquiring anything from coffee to concert tickets."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪl ɡɛt ðə ˈtɪkəts/",
-     "fastIpa": "/aɪl ɡɛt ðə ˈtɪkəts/",
-     "carefulSpeakerGuide": "I'll GET the TICK-ets!",
-     "fastSpeechFeatures": [
-      "Fast and bright — the offer should sound effortless."
-     ],
-     "intonationAndChunking": "I'll get the tickets! ↗↘ — a happy full stop to the episode.",
-     "keyDifference": "Careful and fluent versions coincide; enthusiasm is the feature."
-    },
-    "naturalSpeechIpa": "/aɪl ɡɛt ðə ˈtɪkəts/",
-    "grammar": {
-     "structure": "An offer statement: subject \"I\" + \"'ll\" (will, marking an instant decision) + verb phrase \"get the tickets\".",
-     "points": [
-      {
-       "label": "'ll for instant decisions",
-       "excerpt": "I'll get the tickets",
-       "explanation": "'Will' contracted marks a decision made at the moment of speaking — offers, promises and acceptances ('I'll pay', 'I'll drive') all use this snap-decision form."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo of a man happily pulling out his phone to buy movie tickets, grinning at the woman beside him outside a cinema, evening light, medium shot, no readable text or logos."
-   }
-  }
- ]
+    }
+  ]
 }

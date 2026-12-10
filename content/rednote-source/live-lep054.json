@@ -1,1515 +1,1595 @@
 {
- "id": "live-lep054",
- "source": "live",
- "title": "英文面试这三个问题，90%的人都答错了😬",
- "eyebrow": "Live English 身临其境学英语",
- "description": "面试三问各演两遍：没经验时别说「我不知道」而要搭桥到相邻经验；没听懂时别只求重复而要给出自己的理解请对方确认；反问环节别说「没了」而要问挑战与成功标准。",
- "level": "B1–B2",
- "accent": "sky",
- "sourceUrl": "https://www.rednote.com/discovery/item/6a3c8f0f000000001101abc2?type=video&xsec_token=ABUe3PqFra3IKmCNw3o0ZPkvLSub89JiqXufopTQYbZGI=&xsec_source=pc_share",
- "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
- "sentences": [
-  {
-   "id": "01",
-   "text": "Have you ever worked with SQL database analysis before?",
-   "speaker": "面试官",
-   "ipa": "/həv jə ˈɛvər wərkt wɪð ˈsikwəl ˈdeɪtəˌbeɪs əˈnæləsəs bɪˈfɔr/",
-   "image": "rednote/live-lep054/01.webp",
-   "sourcePanels": [
-    2
-   ],
-   "focus": "worked with",
-   "analysis": {
-    "translation": "你以前做过 SQL 数据库分析吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Have you ever worked with... before?' is the standard American interview opener for experience questions: present perfect for life experience, 'ever' for the open time window, 'before' for good measure.",
-     "evidence": [
-      "Interviewers ask about experience, not knowledge: 'worked with' demands hands-on history.",
-      "SQL is pronounced 'sequel' by many American tech workers and spelled out 'S-Q-L' by others — both are accepted; this card uses 'sequel'."
-     ]
-    },
-    "terms": [
-     {
-      "term": "work with",
-      "chinese": "使用、从事（工具/系统）",
-      "ipa": "/wərk wɪð/",
-      "originalMeaning": "To use a tool, system or group as part of your work. With software it claims practical familiarity, stronger than 'know about'.",
-      "synonyms": [
-       "use",
-       "have experience with",
-       "deal with"
+  "id": "live-lep054",
+  "source": "live",
+  "title": "英文面试这三个问题，90%的人都答错了😬",
+  "eyebrow": "Live English 身临其境学英语",
+  "description": "面试三问各演两遍：没经验时别说「我不知道」而要搭桥到相邻经验；没听懂时别只求重复而要给出自己的理解请对方确认；反问环节别说「没了」而要问挑战与成功标准。",
+  "level": "B1–B2",
+  "accent": "sky",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6a3c8f0f000000001101abc2?type=video&xsec_token=ABUe3PqFra3IKmCNw3o0ZPkvLSub89JiqXufopTQYbZGI=&xsec_source=pc_share",
+  "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
+  "sentences": [
+    {
+      "id": "01",
+      "text": "Have you ever worked with SQL database analysis before?",
+      "speaker": "面试官",
+      "ipa": "/həv jə ˈɛvɚ ˈwɝk wɪð ˌɛskjuˈɛl ˈdeɪɾəbeɪs əˈnæləsəs bəˈfɔr/",
+      "image": "rednote/live-lep054/01.webp",
+      "sourcePanels": [
+        2
       ],
-      "antonyms": [
-       "have only read about"
-      ],
-      "examples": [
-       "Have you ever worked with SQL before?",
-       "She works with three design tools daily."
-      ],
-      "historicalEvolution": "'Work with' extends the social sense (work alongside people) to tools — a natural modern broadening as jobs became tool-centered."
-     },
-     {
-      "term": "have you ever ... before",
-      "chinese": "你以前曾经…过吗",
-      "ipa": "/həv jə ˈɛvər bɪˈfɔr/",
-      "originalMeaning": "The experience-question frame: present perfect plus 'ever' (at any time in your life) plus 'before' (prior to now). All three parts point the same way — an open past window.",
-      "synonyms": [
-       "have you ... before",
-       "do you have experience with (the noun version)"
-      ],
-      "antonyms": [],
-      "examples": [
-       "Have you ever worked with a remote team before?",
-       "Have you ever presented to clients before?"
-      ],
-      "historicalEvolution": "The present perfect for indefinite past experience is a Germanic inheritance; 'ever' as its question partner is attested since Middle English."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/hæv ju ˈɛvər wərkt wɪð ˈsikwəl ˈdeɪtəˌbeɪs əˈnæləsəs bɪˈfɔr/",
-     "fastIpa": "/həv jə ˈɛvər wərkt wɪð ˈsikwəl ˈdeɪtəˌbeɪs əˈnæləsəs bɪˈfɔr/",
-     "carefulSpeakerGuide": "Have you EVer WORKED with / S-Q-L DATAbase aNALysis beFORE?",
-     "fastSpeechFeatures": [
-      "'Have you' compresses to /həv jə/.",
-      "Stress falls on 'worked', the tool name, and 'before' — experience, domain, timeframe."
-     ],
-     "intonationAndChunking": "Have you ever worked with SQL database analysis beFORE ↗?",
-     "keyDifference": "Fluent delivery hurries the grammatical frame and itemizes the job's keywords — the interviewer is scanning for a yes with evidence behind it."
-    },
-    "naturalSpeechIpa": "/həv jə ˈɛvər wərkt wɪð ˈsikwəl ˈdeɪtəˌbeɪs əˈnæləsəs bɪˈfɔr/",
-    "grammar": {
-     "structure": "A present-perfect yes/no question: auxiliary 'Have' + subject 'you' + 'ever' + past participle 'worked' + the 'with' phrase and closing 'before'.",
-     "points": [
-      {
-       "label": "Experience perfect",
-       "excerpt": "Have you ever worked with",
-       "explanation": "The present perfect with 'ever' asks about the whole of the subject's past as a résumé — no finished time is named, which is exactly what an interviewer wants to scan."
-      },
-      {
-       "label": "Redundant time markers",
-       "excerpt": "ever worked with SQL database analysis before",
-       "explanation": "Both adverbs mark the open past window; the doubling is idiomatic emphasis, not an error."
+      "focus": "worked with",
+      "analysis": {
+        "translation": "你以前做过SQL数据库分析吗？",
+        "americanEnglish": {
+          "status": "not_american",
+          "explanation": "No — clear enough, but \"SQL database analysis\" is an awkward noun stack that American interviewers wouldn't use. They would ask \"Have you worked with SQL before?\" or \"Do you have experience using SQL for data analysis?\"",
+          "evidence": [
+            "\"SQL database analysis\" piles up three nouns; SQL is a query language, so people say \"worked with SQL\" or \"used SQL to analyze data.\"",
+            "\"Have you ever ... before?\" is mildly redundant but common in speech; \"Have you worked with ... before?\" is tighter.",
+            "\"worked with\" + a tool or technology is the standard interview phrasing.",
+            "Natural version: \"Have you worked with SQL before?\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "work with (a tool or technology)",
+            "chinese": "用过；接触过（某工具、技术）",
+            "ipa": "/ˈwɝk wɪð/",
+            "originalMeaning": "To use a tool, technology, or material as part of one's job; here it asks about the candidate's experience with SQL.",
+            "synonyms": [
+              "use",
+              "have experience with",
+              "be familiar with"
+            ],
+            "antonyms": [
+              "be new to",
+              "have no experience with"
+            ],
+            "examples": [
+              "I've worked with Salesforce at my last two jobs.",
+              "Have you ever worked with kids before?"
+            ],
+            "historicalEvolution": "Work with in the sense 'use as material or a tool' extends the older 'labor alongside' sense; its use for software and technologies is modern workplace English."
+          },
+          {
+            "term": "SQL",
+            "chinese": "SQL（结构化查询语言）",
+            "ipa": "/ˌɛsˌkjuˈɛl/",
+            "originalMeaning": "Structured Query Language, the standard language for querying and managing relational databases; here it is the skill the interviewer asks about. Also pronounced like \"sequel.\"",
+            "synonyms": [
+              "Structured Query Language",
+              "database querying"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The job posting says basic SQL is required.",
+              "She wrote a quick SQL query to pull last month's sales."
+            ],
+            "historicalEvolution": "Developed at IBM in the 1970s as SEQUEL, later shortened to SQL for trademark reasons; both \"S-Q-L\" and \"sequel\" pronunciations remain common."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/hæv ju ˈɛvɚ ˈwɝkt wɪð ˌɛsˌkjuˈɛl ˈdeɪtəˌbeɪs əˈnæləsəs bɪˈfɔr/",
+          "fastIpa": "/həv jə ˈɛvɚ ˈwɝk wɪð ˌɛskjuˈɛl ˈdeɪɾəbeɪs əˈnæləsəs bəˈfɔr/",
+          "carefulSpeakerGuide": "Have you EV-er WORKED with / S-Q-L DA-ta-base a-NAL-y-sis / be-FORE?",
+          "fastSpeechFeatures": [
+            "\"Have you\": both weaken, [həv jə].",
+            "\"worked with\": the /t/ of the past tense is lost before /w/, [wɝk wɪð].",
+            "\"database\": flapped /t/, [ˈdeɪɾəbeɪs].",
+            "\"before\": rhotic ending and weak first syllable, [bəˈfɔr]."
+          ],
+          "intonationAndChunking": "Have you EVer WORKED with / S-Q-L DAtabase aNALysis / beFORE? ↗ — a yes/no rise at the end; focus on \"SQL.\"",
+          "keyDifference": "Careful speech says the past-tense /t/ in \"worked\"; fluent speech drops it before \"with\" and weakens \"have you.\""
+        },
+        "grammar": {
+          "structure": "Yes/no question in the present perfect: auxiliary \"Have\" + subject \"you\" + adverb \"ever\" + participle \"worked\" + prepositional phrase \"with SQL database analysis\" + adverb \"before.\"",
+          "points": [
+            {
+              "label": "Present perfect for life experience",
+              "excerpt": "Have you ever worked with",
+              "explanation": "The present perfect with ever asks about experience at any time up to now; the simple past (\"Did you work with\") would need a specific time frame."
+            },
+            {
+              "label": "Noun modifier stack",
+              "excerpt": "SQL database analysis",
+              "explanation": "Nouns modify the final noun \"analysis\" from right to left (analysis of databases, using SQL); stacking three nouns is compressed and sounds stiff, which is why a verb phrase like \"used SQL to analyze data\" is preferred."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a bright modern office meeting room: a professional interviewer with a résumé on the table leans forward and asks a question of a young candidate in a blazer seated across from her; natural window light, laptop closed on the table. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/həv jə ˈɛvɚ ˈwɝk wɪð ˌɛskjuˈɛl ˈdeɪɾəbeɪs əˈnæləsəs bəˈfɔr/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of a job interview in a bright office, an interviewer in a navy suit looking up from a résumé to ask a question, a candidate in a light gray shirt listening, medium shot, papers kept illegible, no readable text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "02",
-   "text": "Sorry, I don't know.",
-   "speaker": "求职者",
-   "ipa": "/ˈsɑri, aɪ doʊnt noʊ/",
-   "image": "rednote/live-lep054/02.webp",
-   "sourcePanels": [
-    3
-   ],
-   "focus": "I don't know",
-   "analysis": {
-    "translation": "抱歉，我不知道。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "No — this is the episode's red 'No!' version of answering an experience question, and the failure is strategic, not grammatical: 'I don't know' treats an experience question as a knowledge quiz and surrenders in four words. The corrected version buys time ('Let me take a moment to collect my thoughts') and then bridges from adjacent experience. Learn this line as the anti-pattern.",
-     "evidence": [
-      "Experience questions are never answered well by 'I don't know' — the interviewer asked about history, which the candidate certainly has.",
-      "The bare apology with no bridge signals the end of the answer; interviewers score it as a zero."
-     ]
-    },
-    "terms": [
-     {
-      "term": "I don't know",
-      "chinese": "我不知道",
-      "ipa": "/aɪ doʊnt noʊ/",
-      "originalMeaning": "A plain statement of ignorance. Appropriate for facts you cannot be expected to have; fatal as the whole answer to a question about your own experience.",
-      "synonyms": [
-       "I'm not sure",
-       "I don't have that experience (honest but still a dead end)"
+    {
+      "id": "02",
+      "text": "Sorry, I don't know.",
+      "speaker": "求职者",
+      "ipa": "/ˈsɑri aɪ doʊ ˈnoʊ/",
+      "image": "rednote/live-lep054/02.webp",
+      "sourcePanels": [
+        3
       ],
-      "antonyms": [
-       "Let me think about that (the bridge)"
-      ],
-      "examples": [
-       "'What's the capital of Norway?' 'Sorry, I don't know.' (fine)",
-       "As an interview answer, 'I don't know' ends the conversation."
-      ],
-      "historicalEvolution": "One of English's oldest plain statements; its interview failure is pragmatic, a matter of genre rather than grammar."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈsɑri, aɪ doʊnt noʊ/",
-     "fastIpa": "/ˈsɑri, aɪ doʊnt noʊ/",
-     "carefulSpeakerGuide": "SORry, / I DON'T KNOW.",
-     "fastSpeechFeatures": [
-      "Flat, quick delivery — the sound of giving up.",
-      "Stress on 'don't' seals the negation."
-     ],
-     "intonationAndChunking": "Sorry ↘, I don't KNOW ↘ (flat, terminal fall)",
-     "keyDifference": "Fluent delivery here is fatally brisk: two falling fragments and silence, exactly what the interviewer did not want to hear."
-    },
-    "naturalSpeechIpa": "/ˈsɑri, aɪ doʊnt noʊ/",
-    "grammar": {
-     "structure": "Two fragments: the apology 'Sorry' and the negative clause 'I don't know', forming a complete — and completely closed — answer.",
-     "points": [
-      {
-       "label": "Closed answer structure",
-       "excerpt": "I don't know",
-       "explanation": "The clause offers no time-buying, no adjacent experience, no plan — grammatically complete, conversationally a dead end. The corrected version's extra sentences are all bridge, which is the lesson."
+      "focus": "I don't know",
+      "analysis": {
+        "translation": "抱歉，我不知道。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — the wording is natural everywhere, but as an answer to \"Have you ever worked with SQL?\" it doesn't fit: the candidate surely knows whether they have. An American would say \"No, I haven't, but ...\" and bridge to related experience.",
+          "evidence": [
+            "\"Sorry, I don't know\" is a normal response to a question you can't answer.",
+            "A yes/no experience question calls for \"No, I haven't,\" not \"I don't know.\"",
+            "Opening with \"Sorry\" in an interview sounds apologetic and undercuts confidence."
+          ]
+        },
+        "terms": [
+          {
+            "term": "I don't know",
+            "chinese": "我不知道",
+            "ipa": "/aɪ ˈdoʊnt ˈnoʊ/",
+            "originalMeaning": "A statement that one lacks the information to answer; here it is used, unhelpfully, in reply to a question about experience.",
+            "synonyms": [
+              "I'm not sure",
+              "I have no idea",
+              "I couldn't tell you"
+            ],
+            "antonyms": [
+              "I know",
+              "I'm sure"
+            ],
+            "examples": [
+              "I don't know where I left my sunglasses.",
+              "\"What time does it start?\" \"I don't know, let me check.\""
+            ],
+            "historicalEvolution": "Know comes from Old English cnawan; do-support in negatives like I don't know became standard in the 1600s–1700s, replacing I know not."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈsɑri | aɪ ˈdoʊnt ˈnoʊ/",
+          "fastIpa": "/ˈsɑri aɪ doʊ ˈnoʊ/",
+          "carefulSpeakerGuide": "SOR-ry, / I DON'T KNOW.",
+          "fastSpeechFeatures": [
+            "\"don't know\": the /t/ drops between /n/ and /n/, [doʊ ˈnoʊ] ~ [doʊnnoʊ].",
+            "\"Sorry\": General American [ˈsɑri], unrounded vowel.",
+            "In very casual speech \"I don't know\" can shrink further toward [aɪ ɾə ˈnoʊ], though not in a careful interview answer."
+          ],
+          "intonationAndChunking": "SORry, ↘ / I don't KNOW. ↘ — two falling groups; focus on \"know.\"",
+          "keyDifference": "Careful speech keeps the /t/ of \"don't\"; fluent speech drops it and merges the /n/s."
+        },
+        "grammar": {
+          "structure": "Apology word \"Sorry,\" + negative clause \"I don't know.\"",
+          "points": [
+            {
+              "label": "Do-support in a negative",
+              "excerpt": "I don't know",
+              "explanation": "Lexical verbs need do + not to form the present simple negative; \"I know not\" is archaic."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a modern office interview room: a nervous young candidate shrugs slightly and looks down at the table with an awkward smile while an interviewer watches with a neutral expression; soft daylight from a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɑri aɪ doʊ ˈnoʊ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of a job candidate in an interview freezing with a blank, apologetic expression, the interviewer waiting across the desk, office daylight, medium shot, no visible text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "03",
-   "text": "I haven't used it.",
-   "speaker": "求职者",
-   "ipa": "/aɪ ˈhævən̩ juzd ɪt/",
-   "image": "rednote/live-lep054/03.webp",
-   "sourcePanels": [
-    4
-   ],
-   "focus": "haven't used it",
-   "analysis": {
-    "translation": "我还没用过（SQL）。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "No — the second half of the 'No!' answer, shown with the red 'No!' sign in the video. 'I haven't used it' is honest, grammatical, and still a failure: it confirms zero experience and stops. The model answer that follows never lies either — it reframes adjacent experience (Excel, self-study) instead of surrendering.",
-     "evidence": [
-      "Honesty is not the problem; stopping is. Interview English rewards the bridge, not the confession alone.",
-      "The present perfect 'haven't used' matches the question's perfect frame — the grammar was fine all along."
-     ]
-    },
-    "terms": [
-     {
-      "term": "haven't used it",
-      "chinese": "还没用过它",
-      "ipa": "/ˈhævən̩ juzd ɪt/",
-      "originalMeaning": "A present-perfect negative reporting zero experience up to now. As a complete answer it is a closed door; as an opening clause ('I haven't used it, but...') it can be the start of a bridge.",
-      "synonyms": [
-       "I haven't had the chance to use it (softer)",
-       "I haven't worked with it yet"
+    {
+      "id": "03",
+      "text": "I haven't used it.",
+      "speaker": "求职者",
+      "ipa": "/aɪ ˈhævn̩ ˈjuzdɪt/",
+      "image": "rednote/live-lep054/03.webp",
+      "sourcePanels": [
+        4
       ],
-      "antonyms": [
-       "I've used it a lot"
-      ],
-      "examples": [
-       "I haven't used it, but I've built the same reports in Excel.",
-       "I haven't used it yet."
-      ],
-      "historicalEvolution": "The present perfect negative for zero-experience is the mirror of the 'have you ever' question — interview grammar in its purest form."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪ ˈhævənt juzd ɪt/",
-     "fastIpa": "/aɪ ˈhævən̩ juzd ɪt/",
-     "carefulSpeakerGuide": "I HAVEn't USED it.",
-     "fastSpeechFeatures": [
-      "'Haven't' compresses to /ˈhævən̩/.",
-      "Flat stress — the sentence gives up evenly."
-     ],
-     "intonationAndChunking": "I haven't USED it ↘ (terminal fall)",
-     "keyDifference": "Fluent delivery is short and flat; the interviewer's disappointed reaction shot that follows in the video is the sound's consequence."
-    },
-    "naturalSpeechIpa": "/aɪ ˈhævən̩ juzd ɪt/",
-    "grammar": {
-     "structure": "A present-perfect negative clause: subject 'I' + contracted 'haven't' + past participle 'used' + object 'it'.",
-     "points": [
-      {
-       "label": "Perfect answering perfect",
-       "excerpt": "haven't used",
-       "explanation": "The answer mirrors the question's tense exactly ('Have you worked...' → 'I haven't used') — proof the failure is content strategy, not grammar."
+      "focus": "haven't used it",
+      "analysis": {
+        "translation": "我没用过。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — correct and natural in all English, and it answers the question honestly, but on its own it ends the topic flatly; in an interview Americans would add a bridge: \"I haven't used it yet, but ...\"",
+          "evidence": [
+            "\"haven't used\" is the present perfect, matching the interviewer's \"Have you ever worked with.\"",
+            "\"it\" refers back to SQL.",
+            "Stopping there gives the interviewer nothing positive to work with."
+          ]
+        },
+        "terms": [
+          {
+            "term": "haven't used (it)",
+            "chinese": "没用过",
+            "ipa": "/ˈhævənt ˈjuzd/",
+            "originalMeaning": "Have not employed a tool or method at any time up to now; here it admits no experience with SQL.",
+            "synonyms": [
+              "have never used",
+              "haven't worked with",
+              "have no experience with"
+            ],
+            "antonyms": [
+              "have used",
+              "am familiar with"
+            ],
+            "examples": [
+              "I haven't used the new version of the app yet.",
+              "We haven't used that vendor since the delivery mix-up."
+            ],
+            "historicalEvolution": "Use comes via Old French user from Latin uti; the contracted negative haven't is recorded from the 1700s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪ ˈhævənt ˈjuzd ɪt/",
+          "fastIpa": "/aɪ ˈhævn̩ ˈjuzdɪt/",
+          "carefulSpeakerGuide": "I HAV-en't USED it.",
+          "fastSpeechFeatures": [
+            "\"haven't\": syllabic /n/ and dropped or glottalized /t/, [ˈhævn̩] ~ [ˈhævn̩ʔ].",
+            "\"used it\": the /d/ links into \"it,\" [ˈjuzdɪt].",
+            "\"used\": past participle ends in [zd], unlike \"used to\" with [st]."
+          ],
+          "intonationAndChunking": "I HAVen't USED it. ↘ — falling, final-sounding; focus on \"haven't.\"",
+          "keyDifference": "Careful speech releases the /t/ of \"haven't\"; fluent speech drops it and links \"used it.\""
+        },
+        "grammar": {
+          "structure": "Negative clause in the present perfect: subject \"I\" + \"haven't\" + participle \"used\" + object \"it.\"",
+          "points": [
+            {
+              "label": "Present perfect negative",
+              "excerpt": "I haven't used it",
+              "explanation": "Covers the whole period up to now, matching the question; \"I didn't use it\" would point to a specific past occasion."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium close-up in a modern office: a young job candidate gives a short, flat answer with a tight-lipped expression, while the interviewer pauses with her pen above a notepad; even natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈhævn̩ ˈjuzdɪt/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of an interviewer in an office frowning with disappointment at a candidate's answer, résumé on the desk between them, daylight, medium shot, papers illegible, no readable text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "04",
-   "text": "That's a complex question.",
-   "speaker": "求职者",
-   "ipa": "/ðæts ə kəmˈplɛks ˈkwɛstʃən/",
-   "image": "rednote/live-lep054/04.webp",
-   "sourcePanels": [
-    6
-   ],
-   "focus": "complex question",
-   "analysis": {
-    "translation": "这是个挺复杂的问题。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the corrected version opens by respectfully rating the question ('That's a complex question'), which compliments the interviewer and buys the candidate a breath before the real opener. One warning from the video itself: its Chinese subtitle mistranslates this line as 'this is a good question' — 'complex' means complicated, not good; the actual 'Great question' line comes later from the interviewer.",
-     "evidence": [
-      "Rating the question is a legitimate stall that sounds thoughtful rather than empty.",
-      "'Complex' is the precise word — the question has layers (experience, tools, transfer), and naming that justifies a pause."
-     ]
-    },
-    "terms": [
-     {
-      "term": "complex",
-      "chinese": "复杂的、多层次的",
-      "ipa": "/kəmˈplɛks/",
-      "originalMeaning": "Having many interconnected parts; not simple. For a question, it means the answer needs assembling, not that the question is bad — or good.",
-      "synonyms": [
-       "complicated",
-       "layered",
-       "involved"
+    {
+      "id": "04",
+      "text": "That's a complex question.",
+      "speaker": "求职者",
+      "ipa": "/ðætsə ˈkɑmplɛks ˈkwɛʃtʃən/",
+      "image": "rednote/live-lep054/04.webp",
+      "sourcePanels": [
+        6
       ],
-      "antonyms": [
-       "simple",
-       "straightforward",
-       "easy"
-      ],
-      "examples": [
-       "That's a complex question — let me think.",
-       "It's a complex system with many moving parts."
-      ],
-      "historicalEvolution": "From Latin 'complexus' (woven together) — a complex thing is woven of many strands, the image the word still carries."
-     },
-     {
-      "term": "that's a ... question",
-      "chinese": "这是个…的问题（评价问题开场）",
-      "ipa": "/ðæts ə ˈkwɛstʃən/",
-      "originalMeaning": "A formula for opening an answer by characterizing the question — complex, good, interesting, tough. It converts thinking time into a compliment.",
-      "synonyms": [
-       "good question",
-       "great question",
-       "that's a tough one"
-      ],
-      "antonyms": [],
-      "examples": [
-       "That's a complex question.",
-       "That's an interesting question — here's my take."
-      ],
-      "historicalEvolution": "The evaluative opener is a modern interview-and-panel convention, a ritualized way to begin answering under pressure."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ðæts ə kəmˈplɛks ˈkwɛstʃən/",
-     "fastIpa": "/ðæts ə kəmˈplɛks ˈkwɛstʃən/",
-     "carefulSpeakerGuide": "That's a comPLEX QUEStion.",
-     "fastSpeechFeatures": [
-      "Stress on 'complex' and 'question' — the rating and its object.",
-      "'That's' is one syllable."
-     ],
-     "intonationAndChunking": "That's a complex QUEStion ↘ (thoughtful, unhurried fall)",
-     "keyDifference": "Fluent delivery is deliberately measured — the sentence is a held breath, and it sounds like one."
-    },
-    "naturalSpeechIpa": "/ðæts ə kəmˈplɛks ˈkwɛstʃən/",
-    "grammar": {
-     "structure": "A simple evaluative clause: subject 'That' + contracted ''s' + the noun phrase 'a complex question', where 'that' points at the question just asked.",
-     "points": [
-      {
-       "label": "Demonstrative evaluation",
-       "excerpt": "That's a complex question",
-       "explanation": "'That' packages the interviewer's whole question as one object to be rated — the grammatical move that makes the stall possible."
+      "focus": "complex question",
+      "analysis": {
+        "translation": "这个问题挺复杂的。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural wording in American and other English, used to buy a moment before answering; a simple experience question isn't really complex, though, so \"That's a great question\" or \"Let me think about that\" would fit better here.",
+          "evidence": [
+            "\"That's a complex question\" is a common stalling phrase in interviews and meetings.",
+            "\"complex\" is slightly more formal than \"complicated\" or \"tricky,\" suiting an interview.",
+            "Applied to a yes/no experience question, the label can sound evasive."
+          ]
+        },
+        "terms": [
+          {
+            "term": "complex question",
+            "chinese": "复杂的问题",
+            "ipa": "/ˈkɑmplɛks ˈkwɛstʃən/",
+            "originalMeaning": "A question with many parts or no simple answer; here it is used to gain thinking time.",
+            "synonyms": [
+              "tricky question",
+              "complicated question",
+              "tough question"
+            ],
+            "antonyms": [
+              "simple question",
+              "easy question"
+            ],
+            "examples": [
+              "Whether we should expand overseas is a complex question.",
+              "That's a complex question, and I don't think there's one right answer."
+            ],
+            "historicalEvolution": "Complex comes from Latin complexus, 'embraced, encompassing'; as an adjective meaning 'made of many connected parts' it dates from the 1600s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ðæts ə ˈkɑmplɛks ˈkwɛstʃən/",
+          "fastIpa": "/ðætsə ˈkɑmplɛks ˈkwɛʃtʃən/",
+          "carefulSpeakerGuide": "That's a COM-plex QUES-tion.",
+          "fastSpeechFeatures": [
+            "\"That's a\": linked, [ðætsə].",
+            "\"complex\": stress on the first syllable for the adjective, [ˈkɑmplɛks].",
+            "\"question\": [stʃ] often assimilates to [ʃtʃ], [ˈkwɛʃtʃən]."
+          ],
+          "intonationAndChunking": "That's a COMplex QUEStion. ↘ — slow and even; focus on \"complex.\"",
+          "keyDifference": "Careful speech separates \"That's\" and \"a\"; fluent speech links them and blurs the [stʃ] in \"question.\""
+        },
+        "grammar": {
+          "structure": "Single clause: subject \"That\" + \"'s\" (is) + complement \"a complex question.\"",
+          "points": [
+            {
+              "label": "Demonstrative that referring back",
+              "excerpt": "That's a complex question",
+              "explanation": "\"That\" points to the question just asked; \"this\" would be less natural for something another speaker has said."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a modern glass-walled meeting room: a young candidate leans back slightly with a thoughtful, stalling expression, hand raised to chin, while the interviewer waits patiently; cool natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðætsə ˈkɑmplɛks ˈkwɛʃtʃən/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of a job candidate pausing thoughtfully before answering a hard interview question, eyes slightly raised as he considers, office daylight, medium close shot, no visible text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "05",
-   "text": "Let me take a moment to collect my thoughts.",
-   "speaker": "求职者",
-   "ipa": "/ˈlɛmi teɪk ə ˈmoʊmənt tə kəˈlɛkt maɪ θɔts/",
-   "image": "rednote/live-lep054/05.webp",
-   "sourcePanels": [
-    7
-   ],
-   "focus": "collect my thoughts",
-   "analysis": {
-    "translation": "请给我一点时间整理一下思路。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Let me take a moment to collect my thoughts' is the model American stall: it asks for the pause instead of filling it with panic, and the recap card lists it as the episode's first target phrase. Interviewers respect it because it promises a structured answer.",
-     "evidence": [
-      "'Collect my thoughts' pictures scattered ideas being gathered — the metaphor explains the pause's purpose.",
-      "Asking with 'let me' is polite self-direction, not a demand on the interviewer."
-     ]
-    },
-    "terms": [
-     {
-      "term": "collect one's thoughts",
-      "chinese": "整理思路、理清头绪",
-      "ipa": "/kəˈlɛkt maɪ θɔts/",
-      "originalMeaning": "To pause and organize what you are about to say. The image is of gathering scattered items into one pile — thoughts treated as objects that can be collected.",
-      "synonyms": [
-       "gather my thoughts",
-       "organize my thoughts",
-       "think for a second"
+    {
+      "id": "05",
+      "text": "Let me take a moment to collect my thoughts.",
+      "speaker": "求职者",
+      "ipa": "/lɛm mi ˈteɪkə ˈmoʊmən tə kəˈlɛk mə ˈθɔts/",
+      "image": "rednote/live-lep054/05.webp",
+      "sourcePanels": [
+        7
       ],
-      "antonyms": [
-       "blurt out",
-       "wing it"
-      ],
-      "examples": [
-       "Let me take a moment to collect my thoughts.",
-       "She paused to collect her thoughts before answering."
-      ],
-      "historicalEvolution": "The gathering metaphor for thinking is old ('recollect' is its Latin cousin — to collect again); the interview formula is its modern professional use."
-     },
-     {
-      "term": "take a moment",
-      "chinese": "花一小会儿（时间）",
-      "ipa": "/teɪk ə ˈmoʊmənt/",
-      "originalMeaning": "To use a short amount of time deliberately. Naming the pause's size ('a moment') reassures the listener it will be brief.",
-      "synonyms": [
-       "take a second",
-       "give me a moment",
-       "pause for a moment"
-      ],
-      "antonyms": [],
-      "examples": [
-       "Let me take a moment to check the numbers.",
-       "Take a moment to read the question fully."
-      ],
-      "historicalEvolution": "'Moment' (Latin 'momentum', a moving instant) has meant a brief span since Middle English; 'take a moment' is its polite request form."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/lɛt mi teɪk ə ˈmoʊmənt tə kəˈlɛkt maɪ θɔts/",
-     "fastIpa": "/ˈlɛmi teɪk ə ˈmoʊmənt tə kəˈlɛkt maɪ θɔts/",
-     "carefulSpeakerGuide": "Let me TAKE a MOment / to colLECT my THOUGHTS.",
-     "fastSpeechFeatures": [
-      "'Let me' compresses to /ˈlɛmi/.",
-      "'To' reduces to /tə/ before 'collect'."
-     ],
-     "intonationAndChunking": "Let me take a moment to collect my THOUGHTS ↘ (calm, deliberate fall)",
-     "keyDifference": "Fluent delivery is slow on purpose — the sentence performs the pause it requests, and the stress lands on 'thoughts', the thing being gathered."
-    },
-    "naturalSpeechIpa": "/ˈlɛmi teɪk ə ˈmoʊmənt tə kəˈlɛkt maɪ θɔts/",
-    "grammar": {
-     "structure": "A self-directed imperative: 'Let me' + the verb phrase 'take a moment' + the purpose infinitive 'to collect my thoughts'.",
-     "points": [
-      {
-       "label": "Purpose infinitive",
-       "excerpt": "to collect my thoughts",
-       "explanation": "The to-infinitive states what the moment is for — the pause is justified by its purpose, which is what makes asking for it professional."
-      },
-      {
-       "label": "'Let me' self-permission",
-       "excerpt": "Let me take",
-       "explanation": "The speaker directs the request at himself in form, but the interviewer is the real audience: the formula asks the room for time without addressing anyone."
+      "focus": "collect my thoughts",
+      "analysis": {
+        "translation": "让我花一点时间理一下思路。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural and professional in American and other English; \"collect my thoughts\" is the standard idiom for pausing to organize what you want to say.",
+          "evidence": [
+            "\"Let me take a moment\" politely asks for a short pause.",
+            "\"collect my thoughts\" is a fixed idiom, also \"gather my thoughts.\"",
+            "The line sounds composed rather than flustered, which suits an interview."
+          ]
+        },
+        "terms": [
+          {
+            "term": "collect one's thoughts",
+            "chinese": "理一理思路",
+            "ipa": "/kəˈlɛkt wʌnz ˈθɔts/",
+            "originalMeaning": "To pause and organize one's ideas before speaking or acting; literally, to gather scattered thoughts together. Here it asks for time to plan an answer.",
+            "synonyms": [
+              "gather one's thoughts",
+              "get one's thoughts together",
+              "think it through"
+            ],
+            "antonyms": [
+              "blurt out",
+              "ramble"
+            ],
+            "examples": [
+              "She stepped outside for a minute to collect her thoughts before the speech.",
+              "Give me a second to collect my thoughts."
+            ],
+            "historicalEvolution": "Collect, from Latin colligere, 'gather together'; collect one's thoughts (and the related collected, 'calm') is recorded from the 1600s."
+          },
+          {
+            "term": "take a moment",
+            "chinese": "花一点时间",
+            "ipa": "/ˈteɪk ə ˈmoʊmənt/",
+            "originalMeaning": "To pause briefly in order to do something; here it requests a brief pause before answering.",
+            "synonyms": [
+              "take a second",
+              "take a minute",
+              "pause"
+            ],
+            "antonyms": [
+              "rush",
+              "jump right in"
+            ],
+            "examples": [
+              "Let's take a moment to thank everyone who helped.",
+              "Take a moment to read over the contract before you sign."
+            ],
+            "historicalEvolution": "Moment comes from Latin momentum, 'movement, instant'; take a moment is a modern polite formula."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/lɛt mi ˈteɪk ə ˈmoʊmənt tu kəˈlɛkt maɪ ˈθɔts/",
+          "fastIpa": "/lɛm mi ˈteɪkə ˈmoʊmən tə kəˈlɛk mə ˈθɔts/",
+          "carefulSpeakerGuide": "Let me TAKE a MO-ment / to col-LECT my THOUGHTS.",
+          "fastSpeechFeatures": [
+            "\"Let me\": the /t/ assimilates to /m/, [lɛm mi] (\"lemme\").",
+            "\"take a\": linked, [ˈteɪkə].",
+            "\"moment to\": the /t/s merge into one, [ˈmoʊmən tə].",
+            "\"collect my\": the /t/ drops between /k/ and /m/, [kəˈlɛk mə]."
+          ],
+          "intonationAndChunking": "Let me TAKE a MOment / to colLECT my THOUGHTS. ↘ — calm, even pace; focus on \"thoughts.\"",
+          "keyDifference": "Careful speech releases each /t/; fluent speech says \"lemme,\" merges \"moment to,\" and drops the /t/ in \"collect.\""
+        },
+        "grammar": {
+          "structure": "Imperative \"Let me take a moment\" + infinitive of purpose \"to collect my thoughts.\"",
+          "points": [
+            {
+              "label": "Let me + bare infinitive",
+              "excerpt": "Let me take a moment",
+              "explanation": "Let + object + bare infinitive asks permission or announces what the speaker will do; it sounds polite but confident."
+            },
+            {
+              "label": "Infinitive of purpose",
+              "excerpt": "to collect my thoughts",
+              "explanation": "The to-infinitive gives the reason for the pause, equivalent to \"in order to collect my thoughts.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a bright interview room: a composed young candidate pauses with eyes briefly lowered and hands folded calmly on the table, gathering her thoughts, while the interviewer waits with an encouraging look; soft window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/lɛm mi ˈteɪkə ˈmoʊmən tə kəˈlɛk mə ˈθɔts/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of a candidate in an interview taking a composed breath, eyes down briefly as he organizes his answer, the interviewer waiting patiently, office daylight, medium shot, no visible text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "06",
-   "text": "While I haven't had direct hands-on experience with SQL, I've built a solid foundation in data analysis through Excel, and I've been picking it up on my own.",
-   "speaker": "求职者",
-   "ipa": "/waɪl aɪ ˈhævən̩ hæd dəˈrɛkt ˈhændzˌɔn ɪkˈspɪriəns wɪð ˈsikwəl, aɪv bɪlt ə ˈsɑləd faʊnˈdeɪʃən ɪn ˈdeɪtə əˈnæləsəs θru ɪkˈsɛl, ən aɪv bɪn ˈpɪkɪŋ ɪt ʌp ɑn maɪ oʊn/",
-   "image": "rednote/live-lep054/06.webp",
-   "sourcePanels": [
-    8,
-    9,
-    10,
-    11,
-    12
-   ],
-   "focus": "hands-on experience",
-   "analysis": {
-    "translation": "虽然我还没有直接上手 SQL 的实操经验，但我已经通过 Excel 打下了扎实的数据分析基础，而且一直在自学 SQL。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — this is the episode's model bridge answer, and every part of it is natural professional American English: concede precisely ('direct hands-on experience'), pivot to proven adjacent strength ('a solid foundation in data analysis through Excel'), then show momentum ('picking it up on my own'). Two production notes: the on-screen sticker in the video misspells the key phrase as 'hand-on experience' — the subtitle and recap card both have the correct 'hands-on' — and the Chinese captions under the two halves of this sentence are swapped, while the English is in the right order.",
-     "evidence": [
-      "The concession names exactly what is missing ('direct', 'hands-on') — precision makes the honesty credible.",
-      "'Through Excel' converts a weaker tool into evidence: the skill transfers, only the syntax is new."
-     ]
-    },
-    "terms": [
-     {
-      "term": "hands-on experience",
-      "chinese": "实操经验、上手经验",
-      "ipa": "/ˈhændzˌɔn ɪkˈspɪriəns/",
-      "originalMeaning": "Experience gained by doing the thing yourself, not by watching or reading. Employers prize it because it proves the skill survives contact with reality. Spelled with an s: hands-on.",
-      "synonyms": [
-       "practical experience",
-       "real-world experience",
-       "firsthand experience"
+    {
+      "id": "06",
+      "text": "While I haven't had direct hands-on experience with SQL, I've built a solid foundation in data analysis through Excel, and I've been picking it up on my own.",
+      "speaker": "求职者",
+      "ipa": "/waɪl aɪ ˈhævn̩ hæd dəˈrɛk ˈhænz ɑn ɪkˈspɪriəns wɪð ˌɛskjuˈɛl aɪv ˈbɪlt ə ˈsɑlɪd faʊnˈdeɪʃən ɪn ˈdeɪɾə əˈnæləsəs θru ˈɛksəl ən aɪv bɪn ˈpɪkɪn ɪˈɾʌp ɑn mə ˈoʊn/",
+      "image": "rednote/live-lep054/06.webp",
+      "sourcePanels": [
+        8,
+        9,
+        10,
+        11,
+        12
       ],
-      "antonyms": [
-       "theoretical knowledge",
-       "book learning"
-      ],
-      "examples": [
-       "She has hands-on experience with the new system.",
-       "The internship gave him hands-on experience in a lab."
-      ],
-      "historicalEvolution": "From the literal image of hands on the work; as a fixed adjective it spread through late-20th-century job ads and training language."
-     },
-     {
-      "term": "build a solid foundation",
-      "chinese": "打下坚实的基础",
-      "ipa": "/bɪld ə ˈsɑləd faʊnˈdeɪʃən/",
-      "originalMeaning": "To establish strong basic skills on which more can be built. The construction metaphor is exact: a foundation is hidden, load-bearing, and built first.",
-      "synonyms": [
-       "lay a solid foundation",
-       "build a strong base",
-       "get the fundamentals down"
-      ],
-      "antonyms": [
-       "wing it",
-       "skip the basics"
-      ],
-      "examples": [
-       "I've built a solid foundation in statistics.",
-       "The course builds a solid foundation for beginners."
-      ],
-      "historicalEvolution": "'Foundation' (Latin 'fundare', to lay a base) has carried the skills metaphor for centuries; 'solid' is its standard reinforcing partner."
-     },
-     {
-      "term": "pick something up",
-      "chinese": "（自学）学会、逐渐掌握",
-      "ipa": "/pɪk ˈsʌmθɪŋ ʌp/",
-      "originalMeaning": "To learn a skill informally, by exposure and practice rather than formal study. 'Picking it up on my own' = teaching myself, gradually, and it is working.",
-      "synonyms": [
-       "learn on my own",
-       "teach myself",
-       "get the hang of"
-      ],
-      "antonyms": [
-       "take a formal course in"
-      ],
-      "examples": [
-       "I picked up Spanish living in Madrid.",
-       "She's been picking up Python on her own."
-      ],
-      "historicalEvolution": "The learning sense extends the physical 'pick up' (lift and acquire) — skills are things you acquire by contact; attested in this sense from the 19th century."
-     },
-     {
-      "term": "on my own",
-      "chinese": "靠自己、独立地",
-      "ipa": "/ɑn maɪ oʊn/",
-      "originalMeaning": "Alone, without a teacher or team. In interview answers it signals initiative — the learning happened without anyone assigning it.",
-      "synonyms": [
-       "by myself",
-       "independently",
-       "self-taught (as the identity)"
-      ],
-      "antonyms": [
-       "with a tutor",
-       "in a class"
-      ],
-      "examples": [
-       "I've been learning it on my own.",
-       "He built the prototype on his own."
-      ],
-      "historicalEvolution": "'On one's own' (responsibility resting on oneself) is attested from the 17th century; the initiative-signaling interview use is modern."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/waɪl aɪ ˈhævənt hæd dəˈrɛkt ˈhændzˌɔn ɪkˈspɪriəns wɪð ˈsikwəl, aɪv bɪlt ə ˈsɑləd faʊnˈdeɪʃən ɪn ˈdeɪtə əˈnæləsəs θru ɪkˈsɛl, ənd aɪv bɪn ˈpɪkɪŋ ɪt ʌp ɑn maɪ oʊn/",
-     "fastIpa": "/waɪl aɪ ˈhævən̩ hæd dəˈrɛkt ˈhændzˌɔn ɪkˈspɪriəns wɪð ˈsikwəl, aɪv bɪlt ə ˈsɑləd faʊnˈdeɪʃən ɪn ˈdeɪtə əˈnæləsəs θru ɪkˈsɛl, ən aɪv bɪn ˈpɪkɪŋ ɪt ʌp ɑn maɪ oʊn/",
-     "carefulSpeakerGuide": "While I HAVEn't had / diRECT HANDS-on exPERience with S-Q-L, / I've BUILT a SOLid founDAtion / in DAta aNALysis through ExCEL, / and I've been PICKing it UP / on my OWN.",
-     "fastSpeechFeatures": [
-      "'Haven't' compresses to /ˈhævən̩/ and 'and' to /ən/.",
-      "Each clause gets its own stress peak: the gap, the foundation, the self-study — a three-beat argument."
-     ],
-     "intonationAndChunking": "While I haven't had direct hands-on experience with SQL ↘, / I've built a solid foundation in data analysis through Excel ↗, / and I've been picking it up on my OWN ↘.",
-     "keyDifference": "Fluent delivery keeps the concession quick and low (do not dwell on the gap), then gives the two strength clauses full, confident weight — the prosody performs the strategy."
-    },
-    "naturalSpeechIpa": "/waɪl aɪ ˈhævən̩ hæd dəˈrɛkt ˈhændzˌɔn ɪkˈspɪriəns wɪð ˈsikwəl, aɪv bɪlt ə ˈsɑləd faʊnˈdeɪʃən ɪn ˈdeɪtə əˈnæləsəs θru ɪkˈsɛl, ən aɪv bɪn ˈpɪkɪŋ ɪt ʌp ɑn maɪ oʊn/",
-    "grammar": {
-     "structure": "A three-part complex sentence: a concessive 'While...' clause conceding the gap, then two coordinated main clauses — a present-perfect achievement ('I've built...') and a present-perfect-progressive process ('I've been picking it up...').",
-     "points": [
-      {
-       "label": "Concessive 'while'",
-       "excerpt": "While I haven't had direct hands-on experience with SQL",
-       "explanation": "'While' here means 'although': the gap is admitted inside a subordinate clause, so the sentence's main weight falls on the strengths that follow — concession architecture."
-      },
-      {
-       "label": "Perfect for achievement",
-       "excerpt": "I've built a solid foundation",
-       "explanation": "The present perfect presents the foundation as a completed asset the candidate now owns — résumé grammar."
-      },
-      {
-       "label": "Perfect progressive for momentum",
-       "excerpt": "I've been picking it up",
-       "explanation": "The progressive version of the perfect shows learning still in motion — the answer ends facing forward, not backward."
+      "focus": "hands-on experience",
+      "analysis": {
+        "translation": "虽然我还没有直接上手用过SQL，但我通过Excel打下了扎实的数据分析基础，而且我一直在自学SQL。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — polished, natural interview English in the US and elsewhere; \"direct hands-on\" is slightly redundant, and \"hands-on experience with SQL\" alone would be tighter, but the structure is exactly what American career coaches recommend.",
+          "evidence": [
+            "\"While I haven't had ...\" concedes the gap before turning to strengths.",
+            "\"hands-on experience\" and \"a solid foundation in\" are standard résumé and interview collocations.",
+            "\"picking it up on my own\" is natural informal phrasing for self-teaching.",
+            "\"direct\" and \"hands-on\" overlap in meaning; one of them is enough."
+          ]
+        },
+        "terms": [
+          {
+            "term": "hands-on experience",
+            "chinese": "实际操作经验",
+            "ipa": "/ˈhændz ˌɑn ɪkˈspɪriəns/",
+            "originalMeaning": "Practical experience gained by actually doing something rather than studying it; here the candidate admits lacking it with SQL.",
+            "synonyms": [
+              "practical experience",
+              "real-world experience",
+              "firsthand experience"
+            ],
+            "antonyms": [
+              "theoretical knowledge",
+              "book learning"
+            ],
+            "examples": [
+              "The internship gave me hands-on experience with client accounts.",
+              "We're looking for someone with hands-on experience in event planning."
+            ],
+            "historicalEvolution": "Hands-on, 'involving direct practical involvement,' arose in American English around the mid-twentieth century, first for computers and machines operated by hand."
+          },
+          {
+            "term": "a solid foundation in",
+            "chinese": "扎实的基础",
+            "ipa": "/ə ˈsɑlɪd faʊnˈdeɪʃən ɪn/",
+            "originalMeaning": "Strong basic knowledge or skills in a field on which more can be built; figuratively from the base of a building. Here it describes the candidate's data-analysis grounding.",
+            "synonyms": [
+              "a strong grounding in",
+              "a strong background in",
+              "a firm base in"
+            ],
+            "antonyms": [
+              "a shaky grasp of",
+              "gaps in"
+            ],
+            "examples": [
+              "The program gives students a solid foundation in accounting.",
+              "She has a solid foundation in Spanish from living in Madrid."
+            ],
+            "historicalEvolution": "Foundation, from Latin fundatio, 'a founding,' meant the base of a building in Middle English; its figurative sense of basic knowledge followed."
+          },
+          {
+            "term": "pick up (a skill)",
+            "chinese": "学会；（自然地）学到",
+            "ipa": "/ˈpɪk ˈʌp/",
+            "originalMeaning": "To learn a skill or language gradually and informally, often through practice; here it means learning SQL by oneself.",
+            "synonyms": [
+              "learn",
+              "teach oneself",
+              "get the hang of"
+            ],
+            "antonyms": [
+              "forget",
+              "lose"
+            ],
+            "examples": [
+              "He picked up a little Italian while working in Rome.",
+              "Guitar is easy to pick up but hard to master."
+            ],
+            "historicalEvolution": "Pick up, 'lift,' dates from Middle English; the sense 'acquire knowledge or a habit casually' is recorded from the 1600s."
+          },
+          {
+            "term": "on my own",
+            "chinese": "靠自己；独立地",
+            "ipa": "/ɑn maɪ ˈoʊn/",
+            "originalMeaning": "By oneself, without help or formal instruction; here it means self-taught.",
+            "synonyms": [
+              "by myself",
+              "independently",
+              "self-taught"
+            ],
+            "antonyms": [
+              "with help",
+              "in a class"
+            ],
+            "examples": [
+              "I learned to code on my own using free online courses.",
+              "Can you handle the presentation on your own?"
+            ],
+            "historicalEvolution": "On one's own, 'independently,' developed from the possessive sense of own in the 1800s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/waɪl aɪ ˈhævənt hæd dəˈrɛkt ˈhændz ˌɑn ɪkˈspɪriəns wɪð ˌɛsˌkjuˈɛl | aɪv ˈbɪlt ə ˈsɑlɪd faʊnˈdeɪʃən ɪn ˈdeɪtə əˈnæləsəs θru ˈɛksəl | ænd aɪv bɪn ˈpɪkɪŋ ɪt ˈʌp ɑn maɪ ˈoʊn/",
+          "fastIpa": "/waɪl aɪ ˈhævn̩ hæd dəˈrɛk ˈhænz ɑn ɪkˈspɪriəns wɪð ˌɛskjuˈɛl aɪv ˈbɪlt ə ˈsɑlɪd faʊnˈdeɪʃən ɪn ˈdeɪɾə əˈnæləsəs θru ˈɛksəl ən aɪv bɪn ˈpɪkɪn ɪˈɾʌp ɑn mə ˈoʊn/",
+          "carefulSpeakerGuide": "While I HAV-en't had di-RECT HANDS-on ex-PER-i-ence with S-Q-L, / I've BUILT a SOL-id foun-DA-tion in DA-ta a-NAL-y-sis / through EX-cel, / and I've been PICK-ing it UP / on my OWN.",
+          "fastSpeechFeatures": [
+            "\"direct hands-on\": the /t/ of \"direct\" drops before /h/, and /d/ drops in \"hands,\" [dəˈrɛk ˈhænz ɑn].",
+            "\"data analysis\": flapped /t/, [ˈdeɪɾə].",
+            "\"picking it up\": -ing as [ɪn], and the /t/ of \"it\" flaps before \"up,\" [ˈpɪkɪn ɪˈɾʌp].",
+            "\"and\": weak [ən]; \"my\" weak [mə]."
+          ],
+          "intonationAndChunking": "While I HAVen't had direct HANDS-on experience with S-Q-L, ↗ / I've built a SOLid foundation in DATA analysis through EXcel, ↗ / and I've been PICKing it up on my OWN. ↘ — the concession rises, the strengths carry the main stress; focus on \"solid foundation\" and \"on my own.\"",
+          "keyDifference": "Careful speech separates the three clauses with clear pauses; fluent speech runs them together, dropping /t/ and /d/ in consonant clusters and flapping \"data\" and \"it up.\""
+        },
+        "grammar": {
+          "structure": "Concessive clause \"While I haven't had direct hands-on experience with SQL,\" + main clause \"I've built a solid foundation in data analysis through Excel,\" + coordinated clause \"and I've been picking it up on my own.\"",
+          "points": [
+            {
+              "label": "Concessive while",
+              "excerpt": "While I haven't had direct hands-on experience with SQL",
+              "explanation": "While here means 'although'; it admits a weakness first so the main clause can turn to strengths."
+            },
+            {
+              "label": "Present perfect for a result",
+              "excerpt": "I've built a solid foundation",
+              "explanation": "The present perfect stresses the current result of past effort: the foundation exists now."
+            },
+            {
+              "label": "Present perfect continuous for an ongoing activity",
+              "excerpt": "I've been picking it up on my own",
+              "explanation": "Shows the self-study began in the past and is still continuing; \"it\" refers to SQL."
+            },
+            {
+              "label": "Phrasal verb with pronoun object",
+              "excerpt": "picking it up",
+              "explanation": "With a pronoun object, the pronoun must go between verb and particle: \"picking it up,\" never \"picking up it.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a modern office interview: a confident young candidate gestures openly while speaking, a laptop beside her showing out-of-focus colorful spreadsheet charts, the interviewer nodding with interest; bright natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/waɪl aɪ ˈhævn̩ hæd dəˈrɛk ˈhænz ɑn ɪkˈspɪriəns wɪð ˌɛskjuˈɛl aɪv ˈbɪlt ə ˈsɑlɪd faʊnˈdeɪʃən ɪn ˈdeɪɾə əˈnæləsəs θru ˈɛksəl ən aɪv bɪn ˈpɪkɪn ɪˈɾʌp ɑn mə ˈoʊn/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of a candidate in an interview answering confidently, gesturing as he connects his Excel experience to the new tool, the interviewer listening with interest, office daylight, medium shot, no visible text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "07",
-   "text": "I'm a fast learner.",
-   "speaker": "求职者",
-   "ipa": "/aɪm ə fæst ˈlərnər/",
-   "image": "rednote/live-lep054/07.webp",
-   "sourcePanels": [
-    13
-   ],
-   "focus": "fast learner",
-   "analysis": {
-    "translation": "我学东西很快。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'I'm a fast learner' is the standard American interview self-description, short enough to land as a headline after the evidence. It works here because the previous sentence already supplied the proof (self-study in progress).",
-     "evidence": [
-      "As a bare claim it is a cliché; as a summary after evidence, it is a conclusion.",
-      "The recap-worthy pattern is the identity frame 'I'm a + noun' — the same shape as 'I'm a lager guy' in the bar episode."
-     ]
-    },
-    "terms": [
-     {
-      "term": "fast learner",
-      "chinese": "学东西快的人",
-      "ipa": "/fæst ˈlərnər/",
-      "originalMeaning": "Someone who acquires new skills quickly. A fixed résumé phrase; interviewers hear it constantly, so it must ride on evidence to mean anything.",
-      "synonyms": [
-       "quick learner",
-       "fast study",
-       "picks things up quickly"
+    {
+      "id": "07",
+      "text": "I'm a fast learner.",
+      "speaker": "求职者",
+      "ipa": "/aɪmə ˈfæs ˈlɝnɚ/",
+      "image": "rednote/live-lep054/07.webp",
+      "sourcePanels": [
+        13
       ],
-      "antonyms": [
-       "slow learner"
-      ],
-      "examples": [
-       "I'm a fast learner — I taught myself the basics last month.",
-       "The job needs a fast learner."
-      ],
-      "historicalEvolution": "'Learner' with speed adjectives is a modern HR-era collocation; 'fast learner' became a stock self-description with late-20th-century interview culture."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪm ə fæst ˈlərnər/",
-     "fastIpa": "/aɪm ə fæst ˈlərnər/",
-     "carefulSpeakerGuide": "I'm a FAST LEARNer.",
-     "fastSpeechFeatures": [
-      "Stress crowns 'fast' and 'learner' — trait and category.",
-      "'I'm' is one syllable."
-     ],
-     "intonationAndChunking": "I'm a fast LEARNer ↘ (confident, brief fall)",
-     "keyDifference": "Fluent delivery is short and level — a headline, not an argument; the brevity itself signals confidence."
-    },
-    "naturalSpeechIpa": "/aɪm ə fæst ˈlərnər/",
-    "grammar": {
-     "structure": "A simple identity clause: subject 'I' + contracted ''m' + the noun phrase 'a fast learner'.",
-     "points": [
-      {
-       "label": "Identity frame",
-       "excerpt": "I'm a fast learner",
-       "explanation": "The 'be + a + noun' frame claims a durable trait rather than a single act — the strongest form of self-description, which is why it needs evidence nearby."
+      "focus": "fast learner",
+      "analysis": {
+        "translation": "我学东西很快。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a standard interview self-description in American and other English; \"quick learner\" is equally common.",
+          "evidence": [
+            "\"fast learner\" is a fixed collocation used in interviews and résumés.",
+            "The claim is stronger when backed by an example, as the previous line does."
+          ]
+        },
+        "terms": [
+          {
+            "term": "fast learner",
+            "chinese": "学得快的人",
+            "ipa": "/ˈfæst ˈlɝnɚ/",
+            "originalMeaning": "Someone who learns new skills or information quickly; here the candidate presents it as a strength to offset the SQL gap.",
+            "synonyms": [
+              "quick learner",
+              "quick study",
+              "quick on the uptake"
+            ],
+            "antonyms": [
+              "slow learner"
+            ],
+            "examples": [
+              "She's a fast learner, so she'll be up to speed in no time.",
+              "I wasn't a fast learner in math, but I got there with practice."
+            ],
+            "historicalEvolution": "Learner, from Old English leornian, 'to learn'; fast learner and quick learner are modern workplace collocations."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪm ə ˈfæst ˈlɝnɚ/",
+          "fastIpa": "/aɪmə ˈfæs ˈlɝnɚ/",
+          "carefulSpeakerGuide": "I'm a FAST LEARN-er.",
+          "fastSpeechFeatures": [
+            "\"I'm a\": linked, [aɪmə].",
+            "\"fast learner\": the /t/ drops between /s/ and /l/, [fæs ˈlɝnɚ].",
+            "\"learner\": two rhotic vowels, [ˈlɝnɚ]."
+          ],
+          "intonationAndChunking": "I'm a FAST LEARNer. ↘ — confident fall; focus on \"fast.\"",
+          "keyDifference": "Careful speech keeps the /t/ of \"fast\"; fluent speech drops it before /l/."
+        },
+        "grammar": {
+          "structure": "Single clause: subject \"I\" + \"'m\" (am) + complement \"a fast learner.\"",
+          "points": [
+            {
+              "label": "Adjective + agent noun",
+              "excerpt": "a fast learner",
+              "explanation": "Describing a person with adjective + -er noun (\"a fast learner\") is more idiomatic than an adverb phrase like \"I learn fast\" in self-presentation."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium close-up in a modern office interview room: a young candidate smiles with confident eye contact, leaning slightly forward, while the interviewer listens; soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪmə ˈfæs ˈlɝnɚ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of a candidate in an interview stating a strength with quiet confidence, sitting upright, office daylight, medium close shot, no visible text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "08",
-   "text": "I'm confident I can hit the ground running.",
-   "speaker": "求职者",
-   "ipa": "/aɪm ˈkɑnfədən̩ aɪ kən hɪt ðə ɡraʊnd ˈrʌnɪŋ/",
-   "image": "rednote/live-lep054/08.webp",
-   "sourcePanels": [
-    14
-   ],
-   "focus": "hit the ground running",
-   "analysis": {
-    "translation": "我有信心能一上手就进入状态、高效产出。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'hit the ground running' is the quintessential American interview idiom for starting a job already productive, and the recap card closes the answer's phrase list with it. 'I'm confident I can...' is its standard launch frame.",
-     "evidence": [
-      "The idiom promises zero ramp-up cost to the employer — the exact fear behind the original question.",
-      "It must follow evidence (as it does here); alone it is bluster."
-     ]
-    },
-    "terms": [
-     {
-      "term": "hit the ground running",
-      "chinese": "一入职就立刻进入状态、高效工作",
-      "ipa": "/hɪt ðə ɡraʊnd ˈrʌnɪŋ/",
-      "originalMeaning": "To begin a job or project working effectively from the first day, without a slow warm-up. The image is of a runner — or a paratrooper — whose feet are already moving when they land.",
-      "synonyms": [
-       "start strong",
-       "be productive from day one",
-       "hit the ground sprinting (jocular upgrade)"
+    {
+      "id": "08",
+      "text": "I'm confident I can hit the ground running.",
+      "speaker": "求职者",
+      "ipa": "/aɪm ˈkɑnfədən aɪ kən ˈhɪʔ ðə ˈɡraʊn ˈrʌnɪŋ/",
+      "image": "rednote/live-lep054/08.webp",
+      "sourcePanels": [
+        14
       ],
-      "antonyms": [
-       "need months to ramp up",
-       "start from zero"
-      ],
-      "examples": [
-       "We need someone who can hit the ground running.",
-       "She hit the ground running in her first week."
-      ],
-      "historicalEvolution": "An American idiom popularized in the late 20th century, often traced to military imagery of troops landing ready to move; it became the default interview promise of the 1990s."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪm ˈkɑnfədənt aɪ kən hɪt ðə ɡraʊnd ˈrʌnɪŋ/",
-     "fastIpa": "/aɪm ˈkɑnfədən̩ aɪ kən hɪt ðə ɡraʊnd ˈrʌnɪŋ/",
-     "carefulSpeakerGuide": "I'm CONfident / I can HIT the GROUND RUNning.",
-     "fastSpeechFeatures": [
-      "'Confident' compresses its last syllable: /ˈkɑnfədən̩/.",
-      "'Can' reduces to /kən/ — the confidence is in the frame, the speed in the idiom."
-     ],
-     "intonationAndChunking": "I'm confident I can hit the ground RUNning ↘.",
-     "keyDifference": "Fluent delivery accelerates into the idiom — the rhythm itself demonstrates the promised quick start."
-    },
-    "naturalSpeechIpa": "/aɪm ˈkɑnfədən̩ aɪ kən hɪt ðə ɡraʊnd ˈrʌnɪŋ/",
-    "grammar": {
-     "structure": "A main clause 'I'm confident' embedding the ability clause 'I can hit the ground running', with 'that' dropped.",
-     "points": [
-      {
-       "label": "Confidence frame + embedded clause",
-       "excerpt": "I'm confident I can",
-       "explanation": "'Confident' takes a clause directly ('I'm confident (that) I can...') — the adjective does the framing work a verb like 'believe' would do."
-      },
-      {
-       "label": "Idiom as verb phrase",
-       "excerpt": "hit the ground running",
-       "explanation": "The whole idiom functions as one verb phrase after 'can' — it cannot be translated word by word; the ground, notably, is hit by feet that never stop."
+      "focus": "hit the ground running",
+      "analysis": {
+        "translation": "我有信心一上岗就能马上进入状态。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — idiomatic professional American English; \"hit the ground running\" is a classic American business idiom, and \"I'm confident I can\" is the standard confident-but-polite frame.",
+          "evidence": [
+            "\"hit the ground running\" (start a new job productively right away) originated and is most common in American English.",
+            "\"I'm confident (that) I can ...\" sounds assured without boasting.",
+            "The idiom is very frequent in interviews and cover letters."
+          ]
+        },
+        "terms": [
+          {
+            "term": "hit the ground running",
+            "chinese": "一上手就进入状态；迅速开展工作",
+            "ipa": "/ˈhɪt ðə ˈɡraʊnd ˈrʌnɪŋ/",
+            "originalMeaning": "To start a new job or project quickly and effectively, with no slow warm-up period; literally, to land already running. Here the candidate promises to be productive from day one.",
+            "synonyms": [
+              "get off to a fast start",
+              "jump right in",
+              "be productive from day one"
+            ],
+            "antonyms": [
+              "get off to a slow start",
+              "need time to ramp up"
+            ],
+            "examples": [
+              "We need a manager who can hit the ground running in January.",
+              "Thanks to the training, the new hires hit the ground running."
+            ],
+            "historicalEvolution": "An American expression recorded from the late 1800s, possibly from troops or riders landing and moving immediately; its business use spread widely from the 1980s."
+          },
+          {
+            "term": "I'm confident (that) ...",
+            "chinese": "我有信心……",
+            "ipa": "/aɪm ˈkɑnfədənt/",
+            "originalMeaning": "A way to state firm belief in a positive outcome; here it frames the candidate's promise.",
+            "synonyms": [
+              "I'm sure",
+              "I'm certain",
+              "I have no doubt"
+            ],
+            "antonyms": [
+              "I doubt",
+              "I'm worried"
+            ],
+            "examples": [
+              "I'm confident we'll finish the project on time.",
+              "She's confident the new policy will help."
+            ],
+            "historicalEvolution": "Confident comes from Latin confidere, 'to trust fully'; the sense 'sure of an outcome' is recorded from the 1500s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪm ˈkɑnfədənt aɪ kæn ˈhɪt ðə ˈɡraʊnd ˈrʌnɪŋ/",
+          "fastIpa": "/aɪm ˈkɑnfədən aɪ kən ˈhɪʔ ðə ˈɡraʊn ˈrʌnɪŋ/",
+          "carefulSpeakerGuide": "I'm CON-fi-dent / I can HIT the GROUND RUN-ning.",
+          "fastSpeechFeatures": [
+            "\"confident I\": the /t/ is dropped or glottalized before the vowel, [ˈkɑnfədən aɪ].",
+            "\"can\": weak [kən].",
+            "\"hit the\": glottalized /t/ before /ð/, [hɪʔ ðə].",
+            "\"ground running\": the /d/ drops before /r/, [ɡraʊn ˈrʌnɪŋ]."
+          ],
+          "intonationAndChunking": "I'm CONfident / I can HIT the ground RUNning. ↘ — steady confident fall; focus on \"hit the ground running.\"",
+          "keyDifference": "Careful speech releases each /t/ and /d/; fluent speech weakens \"can,\" glottalizes \"hit,\" and drops the /d/ in \"ground.\""
+        },
+        "grammar": {
+          "structure": "Main clause \"I'm confident\" + content clause \"(that) I can hit the ground running\" with \"that\" omitted.",
+          "points": [
+            {
+              "label": "Adjective + that-clause (that omitted)",
+              "excerpt": "I'm confident I can",
+              "explanation": "Confident takes a that-clause stating what the speaker is sure of; \"that\" is normally dropped in speech."
+            },
+            {
+              "label": "Idiom with present participle",
+              "excerpt": "hit the ground running",
+              "explanation": "The participle \"running\" describes the subject's state on landing; the whole phrase is fixed and works as a single verb meaning 'start fast.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a modern office: a self-assured young candidate speaks with an energetic gesture and a bright smile, the interviewer across the table looking impressed; crisp natural light from tall windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪm ˈkɑnfədən aɪ kən ˈhɪʔ ðə ˈɡraʊn ˈrʌnɪŋ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of a candidate finishing an interview answer with confident energy, the interviewer nodding, office daylight, medium shot, no visible text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "09",
-   "text": "Have you ever had to manage competing priorities from different departments?",
-   "speaker": "面试官",
-   "ipa": "/həv jə ˈɛvər hæd tə ˈmænɪdʒ kəmˈpitɪŋ praɪˈɔrətiz frəm ˈdɪfrənt dɪˈpɑrtmənts/",
-   "image": "rednote/live-lep054/09.webp",
-   "sourcePanels": [
-    15,
-    16
-   ],
-   "focus": "competing priorities",
-   "analysis": {
-    "translation": "你以前有没有处理过来自不同部门的互相冲突的优先级？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — question two is a standard American behavioral interview question, and 'competing priorities' is the exact corporate phrase for it. The caption splits it across two frames; the card merges it into the single question asked.",
-     "evidence": [
-      "Behavioral questions ('Have you ever had to...') ask for a story, not a yes — the candidate's confusion in the episode comes from missing that genre.",
-      "'From different departments' names the usual source of the conflict: everyone thinks their work comes first."
-     ]
-    },
-    "terms": [
-     {
-      "term": "competing priorities",
-      "chinese": "互相冲突的优先事项",
-      "ipa": "/kəmˈpitɪŋ praɪˈɔrətiz/",
-      "originalMeaning": "Two or more important demands that fight for the same time and resources. 'Competing' borrows the sports image: the priorities are rivals in one contest.",
-      "synonyms": [
-       "conflicting priorities",
-       "clashing demands",
-       "too many number-one priorities (the joke version)"
+    {
+      "id": "09",
+      "text": "Have you ever had to manage competing priorities from different departments?",
+      "speaker": "面试官",
+      "ipa": "/həv jə ˈɛvɚ ˈhæt tə ˈmænɪdʒ kəmˈpiɾɪŋ praɪˈɔrəɾiz frəm ˈdɪfrənt dəˈpɑrtmənts/",
+      "image": "rednote/live-lep054/09.webp",
+      "sourcePanels": [
+        15,
+        16
       ],
-      "antonyms": [
-       "a single clear priority"
-      ],
-      "examples": [
-       "How do you handle competing priorities?",
-       "Competing priorities from sales and engineering slowed the launch."
-      ],
-      "historicalEvolution": "'Priority' (Latin 'prior', former/first) was long a singular concept — the first thing; the plural 'priorities' and their competition are a creation of modern management English."
-     },
-     {
-      "term": "manage",
-      "chinese": "处理、应对（难题/局面）",
-      "ipa": "/ˈmænɪdʒ/",
-      "originalMeaning": "Here 'manage' means cope with and organize something difficult — not supervising people. Managing priorities is juggling, not bossing.",
-      "synonyms": [
-       "handle",
-       "juggle",
-       "deal with"
-      ],
-      "antonyms": [
-       "ignore",
-       "drop"
-      ],
-      "examples": [
-       "She manages competing priorities calmly.",
-       "Can you manage a tight deadline?"
-      ],
-      "historicalEvolution": "From Italian 'maneggiare' (to handle, train horses) via French — handling skillfully is still the core; the people-supervision sense came later."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/hæv ju ˈɛvər hæd tə ˈmænɪdʒ kəmˈpitɪŋ praɪˈɔrətiz frəm ˈdɪfrənt dɪˈpɑrtmənts/",
-     "fastIpa": "/həv jə ˈɛvər hæd tə ˈmænɪdʒ kəmˈpitɪŋ praɪˈɔrətiz frəm ˈdɪfrənt dɪˈpɑrtmənts/",
-     "carefulSpeakerGuide": "Have you EVer HAD to MANage / comPEting priORities / from DIFferent dePARTments?",
-     "fastSpeechFeatures": [
-      "'Have you' compresses to /həv jə/ and 'had to' to /hæd tə/.",
-      "The question unrolls in three content chunks: obligation, conflict, source."
-     ],
-     "intonationAndChunking": "Have you ever had to manage competing priORities from different departments ↗?",
-     "keyDifference": "Fluent delivery hurries the frame and itemizes the problem's parts — the interviewer is defining a scenario, and the chunks map it."
-    },
-    "naturalSpeechIpa": "/həv jə ˈɛvər hæd tə ˈmænɪdʒ kəmˈpitɪŋ praɪˈɔrətiz frəm ˈdɪfrənt dɪˈpɑrtmənts/",
-    "grammar": {
-     "structure": "A present-perfect question: 'Have you ever had to manage...' where 'had to' embeds the obligation inside the experience frame.",
-     "points": [
-      {
-       "label": "Obligation inside experience",
-       "excerpt": "ever had to manage",
-       "explanation": "The question stacks two layers: the perfect 'have you ever had' asks about history, and 'had to' specifies that the history must include being forced to cope — a subtle filter for real stories."
-      },
-      {
-       "label": "Gerund-participle modifier",
-       "excerpt": "competing priorities",
-       "explanation": "'Competing' is a present participle acting as an adjective: the priorities are personified as active rivals."
+      "focus": "competing priorities",
+      "analysis": {
+        "translation": "你有没有遇到过需要同时处理不同部门的优先事项、而它们彼此冲突的情况？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — standard American corporate interview wording, used in other English-speaking workplaces too; \"competing priorities\" is a fixed business collocation.",
+          "evidence": [
+            "\"competing priorities\" is the common business term for demands that conflict for limited time or resources.",
+            "\"Have you ever had to\" asks about past necessity, typical of behavioral interview questions.",
+            "\"manage\" + priorities is the standard collocation."
+          ]
+        },
+        "terms": [
+          {
+            "term": "competing priorities",
+            "chinese": "相互冲突的优先事项",
+            "ipa": "/kəmˈpitɪŋ praɪˈɔrətiz/",
+            "originalMeaning": "Several important tasks or goals that all demand attention at the same time, so not all can come first; here the demands come from different departments.",
+            "synonyms": [
+              "conflicting priorities",
+              "conflicting demands",
+              "competing deadlines"
+            ],
+            "antonyms": [
+              "a single clear priority",
+              "aligned priorities"
+            ],
+            "examples": [
+              "Balancing competing priorities is the hardest part of being a team lead.",
+              "With two launches in one week, we had a lot of competing priorities."
+            ],
+            "historicalEvolution": "Priority, from Latin prior, 'earlier, first,' originally meant precedence in time; the plural priorities for things to do first is common from the twentieth century."
+          },
+          {
+            "term": "have had to",
+            "chinese": "曾经不得不",
+            "ipa": "/hæv ˈhæd tu/",
+            "originalMeaning": "The present perfect of have to, describing a past obligation as part of one's experience; here it asks whether the candidate has faced this situation.",
+            "synonyms": [
+              "have been required to",
+              "have needed to"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Have you ever had to fire someone?",
+              "I've had to work weekends a few times this month."
+            ],
+            "historicalEvolution": "Have to expressing obligation developed in Middle English from possessive have + infinitive."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/hæv ju ˈɛvɚ ˈhæd tu ˈmænɪdʒ kəmˈpitɪŋ praɪˈɔrətiz frʌm ˈdɪfərənt dɪˈpɑrtmənts/",
+          "fastIpa": "/həv jə ˈɛvɚ ˈhæt tə ˈmænɪdʒ kəmˈpiɾɪŋ praɪˈɔrəɾiz frəm ˈdɪfrənt dəˈpɑrtmənts/",
+          "carefulSpeakerGuide": "Have you EV-er HAD to MAN-age / com-PET-ing pri-OR-i-ties / from DIF-fer-ent de-PART-ments?",
+          "fastSpeechFeatures": [
+            "\"had to\": the /d/ devoices before /t/, [hæt tə].",
+            "\"competing\" and \"priorities\": flapped /t/, [kəmˈpiɾɪŋ], [praɪˈɔrəɾiz].",
+            "\"different\": two syllables, [ˈdɪfrənt].",
+            "\"from\": weak [frəm]."
+          ],
+          "intonationAndChunking": "Have you EVer HAD to MANage / comPETing priORities / from DIFferent dePARTments? ↗ — yes/no rise at the end; focus on \"competing priorities.\"",
+          "keyDifference": "Careful speech keeps \"had to\" and \"different\" full; fluent speech says \"hat-tə,\" \"difrent,\" and flaps the /t/s."
+        },
+        "grammar": {
+          "structure": "Yes/no question: \"Have you ever had to\" + infinitive \"manage\" + object \"competing priorities\" + source phrase \"from different departments.\"",
+          "points": [
+            {
+              "label": "Present perfect of have to",
+              "excerpt": "Have you ever had to manage",
+              "explanation": "Combines life-experience present perfect with obligation: 'at any point, were you required to ...?'"
+            },
+            {
+              "label": "Participial adjective",
+              "excerpt": "competing priorities",
+              "explanation": "The -ing form describes priorities that are actively competing with each other; \"competitive priorities\" would mean something different."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a modern office interview room: an experienced interviewer leans forward asking a probing question, a printed org chart on the table between her and a young candidate who listens carefully; soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/həv jə ˈɛvɚ ˈhæt tə ˈmænɪdʒ kəmˈpiɾɪŋ praɪˈɔrəɾiz frəm ˈdɪfrənt dəˈpɑrtmənts/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of an interviewer asking a behavioral question, leaning forward slightly with an expectant expression, candidate listening across the desk, office daylight, medium shot, no visible text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "10",
-   "text": "Walk me through that.",
-   "speaker": "面试官",
-   "ipa": "/wɔk mi θru ðæt/",
-   "image": "rednote/live-lep054/10.webp",
-   "sourcePanels": [
-    17
-   ],
-   "focus": "Walk me through",
-   "analysis": {
-    "translation": "详细跟我说说那件事。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Walk me through that' is the American interviewer's standard follow-up, demanding the story step by step. The recap card lists 'Walk through' as a target phrase. Note the same phrasal verb as the bar episode's 'Can you walk me through these?' — there a customer requested it, here an interviewer requires it.",
-     "evidence": [
-      "As an imperative from an interviewer it is an instruction, not a request — the power relation flips the same words.",
-      "'That' points at the experience just claimed; the walk-through is the proof."
-     ]
-    },
-    "terms": [
-     {
-      "term": "walk me through that",
-      "chinese": "带我详细过一遍那件事",
-      "ipa": "/wɔk mi θru ðæt/",
-      "originalMeaning": "Explain it step by step, in order, as if guiding me along the path you took. Interviewers use it to convert a claim into a narrated example.",
-      "synonyms": [
-       "take me through it",
-       "go through it step by step",
-       "break it down for me"
+    {
+      "id": "10",
+      "text": "Walk me through that.",
+      "speaker": "面试官",
+      "ipa": "/ˈwɔk mi θru ˈðæt/",
+      "image": "rednote/live-lep054/10.webp",
+      "sourcePanels": [
+        17
       ],
-      "antonyms": [
-       "just give me the headline"
-      ],
-      "examples": [
-       "You mentioned a launch delay — walk me through that.",
-       "Walk me through your resume."
-      ],
-      "historicalEvolution": "The guided-tour metaphor of 'walk through' (see the bar episode) applied to a story: the teller leads, the listener follows the same path."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/wɔk mi θru ðæt/",
-     "fastIpa": "/wɔk mi θru ðæt/",
-     "carefulSpeakerGuide": "WALK me THROUGH that.",
-     "fastSpeechFeatures": [
-      "Four beats, stress on 'walk', 'through' and 'that'."
-     ],
-     "intonationAndChunking": "WALK me through that ↘ (expectant, businesslike fall)",
-     "keyDifference": "Fluent delivery is brisk and expectant — the interviewer is opening a door the candidate is now obliged to walk through."
-    },
-    "naturalSpeechIpa": "/wɔk mi θru ðæt/",
-    "grammar": {
-     "structure": "An imperative clause: verb 'Walk' + object 'me' + particle 'through' + object 'that'.",
-     "points": [
-      {
-       "label": "Separable phrasal verb with pronoun",
-       "excerpt": "Walk me through",
-       "explanation": "The pronoun 'me' must sit between verb and particle ('Walk me through', never 'walk through me') — the same rule as 'pick it up' in the previous answer."
+      "focus": "Walk me through",
+      "analysis": {
+        "translation": "具体给我讲讲。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — a very typical American interviewer's prompt; \"walk me through\" for 'explain step by step' is characteristic of American business speech.",
+          "evidence": [
+            "\"Walk me through\" asks for a step-by-step account and is a staple of American interviews.",
+            "The imperative is friendly, not rude, in this professional context.",
+            "\"that\" refers to the experience just asked about."
+          ]
+        },
+        "terms": [
+          {
+            "term": "walk someone through",
+            "chinese": "一步步给某人讲解",
+            "ipa": "/ˈwɔk ˈsʌmˌwʌn θru/",
+            "originalMeaning": "To explain something to someone step by step, as if guiding them along a path; here it asks the candidate to describe the experience in detail.",
+            "synonyms": [
+              "talk someone through",
+              "take someone through",
+              "explain step by step"
+            ],
+            "antonyms": [
+              "sum up",
+              "skim over"
+            ],
+            "examples": [
+              "Can you walk me through how you set up the budget?",
+              "The tech support guy walked me through resetting my router."
+            ],
+            "historicalEvolution": "Walk through for a rehearsal or step-by-step run-through comes from American theater in the 1900s; the figurative sense 'explain step by step' spread in business speech in the late twentieth century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈwɔk mi ˈθru ˈðæt/",
+          "fastIpa": "/ˈwɔk mi θru ˈðæt/",
+          "carefulSpeakerGuide": "WALK me through THAT.",
+          "fastSpeechFeatures": [
+            "\"Walk\": the l is silent, [wɔk].",
+            "\"through that\": two dental fricatives in a row, [θru ðæt].",
+            "\"that\": final /t/ unreleased, [ðæt̚]."
+          ],
+          "intonationAndChunking": "WALK me through THAT. ↘ — a firm, friendly fall; focus on \"walk\" and \"that.\"",
+          "keyDifference": "Careful speech gives \"through\" its own stress; fluent speech makes it a light link between \"walk me\" and \"that.\""
+        },
+        "grammar": {
+          "structure": "Imperative: verb \"Walk\" + object \"me\" + particle/preposition \"through\" + object \"that.\"",
+          "points": [
+            {
+              "label": "Imperative as a polite request",
+              "excerpt": "Walk me through that.",
+              "explanation": "In professional contexts an imperative like this is a normal invitation to explain, not an order; the phrasal pattern is walk + person + through + thing."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a bright interview room: an interviewer gestures openly with one hand, inviting the candidate to explain, while the candidate sits up attentively; natural window light, notebook and coffee cup on the table. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwɔk mi θru ˈðæt/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of an interviewer gesturing invitingly for a candidate to explain in detail, pen ready over a notepad, office daylight, medium shot, notes kept illegible, no readable text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "11",
-   "text": "Pardon? Can you say it again?",
-   "speaker": "求职者",
-   "ipa": "/ˈpɑrdən? kən jə seɪ ɪt əˈɡɛn/",
-   "image": "rednote/live-lep054/11.webp",
-   "sourcePanels": [
-    19
-   ],
-   "focus": "Pardon",
-   "analysis": {
-    "translation": "不好意思？你能再说一遍吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "No — this is question two's red 'No!' answer: the words are polite and grammatical, but as the whole response it fails, because it asks for a repetition without showing any partial understanding. The corrected version confirms first ('Just to make sure I'm on the right track') and then checks a specific interpretation — the interviewer happily clarifies. The lesson: clarify content, don't just rewind the tape.",
-     "evidence": [
-      "'Pardon?' alone is fine for a missed word on the street; in an interview it advertises that nothing landed.",
-      "Interviewers will repeat once — and quietly score the moment against the candidate."
-     ]
-    },
-    "terms": [
-     {
-      "term": "pardon",
-      "chinese": "请再说一遍；抱歉（礼貌用语）",
-      "ipa": "/ˈpɑrdən/",
-      "originalMeaning": "As a one-word question, a request to repeat what was said. It is polite but content-free: it reports a hearing failure, not a thinking process.",
-      "synonyms": [
-       "sorry?",
-       "come again? (casual American)",
-       "could you repeat that?"
+    {
+      "id": "11",
+      "text": "Pardon? Can you say it again?",
+      "speaker": "求职者",
+      "ipa": "/ˈpɑrdn̩ kən jə ˈseɪjɪɾəˈɡɛn/",
+      "image": "rednote/live-lep054/11.webp",
+      "sourcePanels": [
+        19
       ],
-      "antonyms": [],
-      "examples": [
-       "Pardon? I didn't catch that.",
-       "'The meeting moved.' 'Pardon?'"
-      ],
-      "historicalEvolution": "From Latin 'perdonare' (to forgive) via French — originally a plea for forgiveness for the interruption, which survives in 'I beg your pardon'."
-     },
-     {
-      "term": "say it again",
-      "chinese": "再说一遍",
-      "ipa": "/seɪ ɪt əˈɡɛn/",
-      "originalMeaning": "To repeat the same words. As an interview strategy it buys nothing: the same sentence returns, just as hard to parse the second time.",
-      "synonyms": [
-       "repeat that",
-       "say that again",
-       "run that by me again (casual)"
-      ],
-      "antonyms": [],
-      "examples": [
-       "Can you say it again more slowly?",
-       "Sorry, say it again — the connection cut out."
-      ],
-      "historicalEvolution": "'Again' (Old English 'ongean', back toward) has marked repetition since the language's earliest records."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈpɑrdən? kæn ju seɪ ɪt əˈɡɛn/",
-     "fastIpa": "/ˈpɑrdən? kən jə seɪ ɪt əˈɡɛn/",
-     "carefulSpeakerGuide": "PARdon? / Can you SAY it aGAIN?",
-     "fastSpeechFeatures": [
-      "'Can you' compresses to /kən jə/.",
-      "Both halves rise — two questions, no foothold."
-     ],
-     "intonationAndChunking": "Pardon ↗? Can you say it aGAIN ↗?",
-     "keyDifference": "Fluent delivery is quick and rising throughout — the sound of a candidate treading water."
-    },
-    "naturalSpeechIpa": "/ˈpɑrdən? kən jə seɪ ɪt əˈɡɛn/",
-    "grammar": {
-     "structure": "Two short units: the one-word repeat request 'Pardon?' and the full question 'Can you say it again?', forming the complete — and insufficient — response.",
-     "points": [
-      {
-       "label": "Repeat request structure",
-       "excerpt": "Can you say it again",
-       "explanation": "The question targets the interviewer's speech, not the problem's content: nothing in it shows what the candidate did or did not understand, which is precisely the corrected version's fix."
+      "focus": "Pardon",
+      "analysis": {
+        "translation": "什么？您能再说一遍吗？",
+        "americanEnglish": {
+          "status": "not_american",
+          "explanation": "No — \"Pardon?\" on its own sounds British or old-fashioned to most Americans, and \"say it again\" is a little blunt; Americans say \"Sorry, could you repeat that?\" or \"I'm sorry, could you say that again?\"",
+          "evidence": [
+            "Bare \"Pardon?\" is far more common in British English; Americans usually say \"Sorry?\" or \"Excuse me?\" (or \"Pardon me?\" in polite speech).",
+            "\"say it again\" is understandable, but \"say that again\" or \"repeat that\" is the usual wording.",
+            "In an interview, \"Could you\" is more polite than \"Can you.\"",
+            "Natural version: \"Sorry, could you repeat the question?\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "pardon?",
+            "chinese": "什么？请再说一遍",
+            "ipa": "/ˈpɑrdən/",
+            "originalMeaning": "A polite request for someone to repeat what they said; here the candidate didn't catch the question. Short for \"I beg your pardon?\"",
+            "synonyms": [
+              "sorry?",
+              "excuse me?",
+              "pardon me?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "\"Pardon me? I didn't catch your name.\"",
+              "\"Pardon? Sorry, it's really loud in here.\""
+            ],
+            "historicalEvolution": "From Old French pardon, 'forgiveness'; I beg your pardon as a request for repetition dates from the 1600s, and the short Pardon? is especially British today."
+          },
+          {
+            "term": "say that again",
+            "chinese": "再说一遍",
+            "ipa": "/ˈseɪ ˈðæt əˈɡɛn/",
+            "originalMeaning": "To repeat what was just said; here it asks the interviewer to repeat the question.",
+            "synonyms": [
+              "repeat that",
+              "come again",
+              "run that by me again"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Sorry, could you say that again? The connection cut out.",
+              "Can you say that again a little slower?"
+            ],
+            "historicalEvolution": "Say from Old English secgan and again from Old English ongean; the combination is long established."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈpɑrdən | kæn ju ˈseɪ ɪt əˈɡɛn/",
+          "fastIpa": "/ˈpɑrdn̩ kən jə ˈseɪjɪɾəˈɡɛn/",
+          "carefulSpeakerGuide": "PAR-don? / Can you SAY it a-GAIN?",
+          "fastSpeechFeatures": [
+            "\"Pardon\": rhotic [ɑr] and syllabic /n/, [ˈpɑrdn̩].",
+            "\"Can you\": [kən jə].",
+            "\"say it again\": a glide links \"say\" and \"it\" and the /t/ flaps, [ˈseɪjɪɾəˈɡɛn].",
+            "\"again\": General American [əˈɡɛn]."
+          ],
+          "intonationAndChunking": "PARdon? ↗ / Can you SAY it aGAIN? ↗ — two rises; focus on \"again.\"",
+          "keyDifference": "Careful speech separates \"say it again\"; fluent speech runs it into one unit with a flapped /t/."
+        },
+        "grammar": {
+          "structure": "One-word question \"Pardon?\" + yes/no question \"Can you say it again?\"",
+          "points": [
+            {
+              "label": "Ellipsis",
+              "excerpt": "Pardon?",
+              "explanation": "A reduced form of \"I beg your pardon?\"; rising intonation turns it into a request to repeat."
+            },
+            {
+              "label": "Pronoun it vs. that",
+              "excerpt": "say it again",
+              "explanation": "\"It\" works, but \"that\" more naturally points back to what the other person just said."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium close-up in an office interview room: a young candidate leans forward slightly with a puzzled frown, one hand near her ear, asking the interviewer to repeat the question; the interviewer pauses mid-sentence; soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpɑrdn̩ kən jə ˈseɪjɪɾəˈɡɛn/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of a candidate in an interview looking blank and slightly panicked, leaning in because he did not understand the question, office daylight, medium close shot, no visible text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "12",
-   "text": "Just to make sure I'm on the right track, are you referring to working with people across different departments?",
-   "speaker": "求职者",
-   "ipa": "/dʒəs tə meɪk ʃʊr aɪm ɑn ðə raɪt træk, ɑr jə rɪˈfərɪŋ tə ˈwərkɪŋ wɪð ˈpipəl əˈkrɔs ˈdɪfrənt dɪˈpɑrtmənts/",
-   "image": "rednote/live-lep054/12.webp",
-   "sourcePanels": [
-    20,
-    21,
-    22,
-    23
-   ],
-   "focus": "on the right track",
-   "analysis": {
-    "translation": "我想确认一下我的理解对不对：你指的是和不同部门的人协作这件事吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — this is the model clarification, assembled from four caption fragments into the single question actually spoken. Instead of 'say it again', the candidate offers his interpretation and asks the interviewer to confirm it — and gets a warm 'Great question' plus a fuller explanation. This is the episode's central technique.",
-     "evidence": [
-      "'Just to make sure...' frames the check as diligence, not confusion.",
-      "Offering an interpretation gives the interviewer something to correct — a smaller, easier task than repeating the whole question."
-     ]
-    },
-    "terms": [
-     {
-      "term": "just to make sure",
-      "chinese": "只是想确认一下",
-      "ipa": "/dʒəs tə meɪk ʃʊr/",
-      "originalMeaning": "A prefacing formula for verification questions: I am checking, not doubting. 'Just' shrinks the interruption; 'make sure' states its purpose — certainty.",
-      "synonyms": [
-       "just to confirm",
-       "just to check",
-       "to be sure"
+    {
+      "id": "12",
+      "text": "Just to make sure I'm on the right track, are you referring to working with people across different departments?",
+      "speaker": "求职者",
+      "ipa": "/ˈdʒʌs tə ˈmeɪk ˈʃʊr əm ɑn ðə ˈraɪt ˈtræk ɚ jə rɪˈfɝrɪŋ tə ˈwɝkɪŋ wɪθ ˈpipl̩ əˈkrɔs ˈdɪfrənt dəˈpɑrtmənts/",
+      "image": "rednote/live-lep054/12.webp",
+      "sourcePanels": [
+        20,
+        21,
+        22,
+        23
       ],
-      "antonyms": [],
-      "examples": [
-       "Just to make sure, the meeting is at three?",
-       "Just to make sure I'm on the right track..."
-      ],
-      "historicalEvolution": "'Make sure' (make certain) is attested from the 16th century; the prefacing 'just to make sure' is its modern conversational softener."
-     },
-     {
-      "term": "on the right track",
-      "chinese": "理解对路、方向正确",
-      "ipa": "/ɑn ðə raɪt træk/",
-      "originalMeaning": "Proceeding in the correct direction of thought or action. The railway metaphor: a train on the right track will arrive; on the wrong one, never.",
-      "synonyms": [
-       "on the right lines",
-       "following correctly",
-       "getting it"
-      ],
-      "antonyms": [
-       "on the wrong track",
-       "off track",
-       "misunderstanding"
-      ],
-      "examples": [
-       "Am I on the right track with this design?",
-       "You're on the right track — keep going."
-      ],
-      "historicalEvolution": "From 19th-century railways, where track choice was destiny; the thinking sense followed as rail travel became universal experience."
-     },
-     {
-      "term": "refer to",
-      "chinese": "指的是、所指的是",
-      "ipa": "/rɪˈfər tə/",
-      "originalMeaning": "To mean or denote something. 'Are you referring to X?' asks whether X is the thing the speaker's words point at — the precise verb for interpretation checks.",
-      "synonyms": [
-       "mean",
-       "be talking about",
-       "allude to (indirect)"
-      ],
-      "antonyms": [],
-      "examples": [
-       "Are you referring to the budget or the timeline?",
-       "The report refers to last quarter."
-      ],
-      "historicalEvolution": "From Latin 'referre' (to carry back) — referring carries the listener back to the thing meant."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/dʒəst tə meɪk ʃʊr aɪm ɑn ðə raɪt træk, ɑr ju rɪˈfərɪŋ tə ˈwərkɪŋ wɪð ˈpipəl əˈkrɔs ˈdɪfrənt dɪˈpɑrtmənts/",
-     "fastIpa": "/dʒəs tə meɪk ʃʊr aɪm ɑn ðə raɪt træk, ɑr jə rɪˈfərɪŋ tə ˈwərkɪŋ wɪð ˈpipəl əˈkrɔs ˈdɪfrənt dɪˈpɑrtmənts/",
-     "carefulSpeakerGuide": "Just to make SURE / I'm on the RIGHT TRACK, / are you reFERring to / WORKing with PEOple / aCROSS DIFferent dePARTments?",
-     "fastSpeechFeatures": [
-      "'Just to' compresses to /dʒəs tə/ and 'you' to /jə/.",
-      "The question parcels its interpretation into clear chunks, each easy to confirm or correct."
-     ],
-     "intonationAndChunking": "Just to make sure I'm on the right track ↗, / are you referring to working with people across different dePARTments ↗?",
-     "keyDifference": "Fluent delivery keeps the preface light and quick, then slows slightly over the proposed interpretation — the part the interviewer is being asked to judge."
-    },
-    "naturalSpeechIpa": "/dʒəs tə meɪk ʃʊr aɪm ɑn ðə raɪt træk, ɑr jə rɪˈfərɪŋ tə ˈwərkɪŋ wɪð ˈpipəl əˈkrɔs ˈdɪfrənt dɪˈpɑrtmənts/",
-    "grammar": {
-     "structure": "A complex question in two movements: a purpose preface 'Just to make sure I'm on the right track' (with its own embedded clause) and the main question 'are you referring to working with people across different departments?'.",
-     "points": [
-      {
-       "label": "Purpose preface",
-       "excerpt": "Just to make sure I'm on the right track",
-       "explanation": "The preface is an infinitive phrase with an embedded statement ('I'm on the right track') — it announces the checking intent before the check itself, so the question cannot be misread as a challenge."
-      },
-      {
-       "label": "Interpretation-offering question",
-       "excerpt": "are you referring to working with people",
-       "explanation": "The main question proposes a specific reading ('working with people across different departments') for confirmation — the candidate does half the clarification work himself."
+      "focus": "on the right track",
+      "analysis": {
+        "translation": "我想确认一下我理解得对不对——您是指跟不同部门的人合作吗？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — polished, natural professional English in the US and elsewhere; checking your understanding this way is exactly how a confident American candidate handles an unclear question.",
+          "evidence": [
+            "\"Just to make sure ...\" is a standard polite lead-in to a clarifying question.",
+            "\"on the right track\" (thinking along the correct lines) is a common idiom.",
+            "\"are you referring to\" is a professional way to ask what someone means.",
+            "\"across different departments\" is standard workplace phrasing."
+          ]
+        },
+        "terms": [
+          {
+            "term": "on the right track",
+            "chinese": "思路对；方向正确",
+            "ipa": "/ɑn ðə ˈraɪt ˈtræk/",
+            "originalMeaning": "Thinking or acting in a way likely to lead to the correct result; literally, on the correct rail line or path. Here it means understanding the question correctly.",
+            "synonyms": [
+              "on the same page",
+              "heading in the right direction",
+              "understanding correctly"
+            ],
+            "antonyms": [
+              "on the wrong track",
+              "off base"
+            ],
+            "examples": [
+              "Your essay is on the right track, but it needs more examples.",
+              "Am I on the right track with this budget?"
+            ],
+            "historicalEvolution": "From the railway sense of track in the 1800s (earlier 'path, trail'); the figurative on the right track was established by the late 1800s."
+          },
+          {
+            "term": "just to make sure",
+            "chinese": "只是想确认一下",
+            "ipa": "/ˈdʒʌst tə ˈmeɪk ˈʃʊr/",
+            "originalMeaning": "A polite phrase introducing a check or confirmation; here it softens the clarifying question.",
+            "synonyms": [
+              "just to clarify",
+              "just to confirm",
+              "to be sure"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Just to make sure, the meeting is at 3, not 2?",
+              "I called the airline just to make sure our flight wasn't canceled."
+            ],
+            "historicalEvolution": "Make sure, 'confirm, ensure,' is recorded from the 1500s; just as a softener became common in modern spoken English."
+          },
+          {
+            "term": "refer to",
+            "chinese": "指；说的是",
+            "ipa": "/rɪˈfɝ tu/",
+            "originalMeaning": "To mean or mention something when speaking; here it asks what the interviewer meant.",
+            "synonyms": [
+              "mean",
+              "talk about",
+              "have in mind"
+            ],
+            "antonyms": [],
+            "examples": [
+              "When you say \"the client,\" are you referring to the Boston office?",
+              "She never referred to the incident again."
+            ],
+            "historicalEvolution": "From Latin referre, 'carry back'; the sense 'mention, allude to' is recorded from the 1500s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈdʒʌst tu ˈmeɪk ˈʃʊr aɪm ɑn ðə ˈraɪt ˈtræk | ɑr ju rɪˈfɝrɪŋ tu ˈwɝkɪŋ wɪð ˈpipəl əˈkrɔs ˈdɪfərənt dɪˈpɑrtmənts/",
+          "fastIpa": "/ˈdʒʌs tə ˈmeɪk ˈʃʊr əm ɑn ðə ˈraɪt ˈtræk ɚ jə rɪˈfɝrɪŋ tə ˈwɝkɪŋ wɪθ ˈpipl̩ əˈkrɔs ˈdɪfrənt dəˈpɑrtmənts/",
+          "carefulSpeakerGuide": "JUST to make SURE I'm on the RIGHT TRACK, / are you re-FER-ring to WORK-ing with PEO-ple / a-CROSS DIF-fer-ent de-PART-ments?",
+          "fastSpeechFeatures": [
+            "\"Just to\": the /t/s merge, [ˈdʒʌs tə].",
+            "\"right track\": the first /t/ is unreleased before /t/, [raɪt̚ træk].",
+            "\"are you\": weak [ɚ jə].",
+            "\"people\": syllabic /l/, [ˈpipl̩]; \"different\": [ˈdɪfrənt]."
+          ],
+          "intonationAndChunking": "Just to make SURE I'm on the RIGHT TRACK, ↗ / are you reFERring to working with people across DIFFerent dePARTments? ↗ — the lead-in rises, the question ends in a rise; focus on \"different departments.\"",
+          "keyDifference": "Careful speech pauses after \"track\"; fluent speech weakens \"are you\" and \"to,\" and merges the /t/s."
+        },
+        "grammar": {
+          "structure": "Infinitive of purpose \"Just to make sure (that) I'm on the right track,\" + yes/no question \"are you referring to working with people across different departments?\"",
+          "points": [
+            {
+              "label": "Infinitive of purpose as an opener",
+              "excerpt": "Just to make sure I'm on the right track",
+              "explanation": "A fronted to-infinitive states why the speaker is asking; \"that\" is omitted before \"I'm.\""
+            },
+            {
+              "label": "Present progressive for current meaning",
+              "excerpt": "are you referring to",
+              "explanation": "The progressive softens the question and focuses on what the speaker means right now; \"do you refer to\" would sound stiff."
+            },
+            {
+              "label": "Preposition + gerund",
+              "excerpt": "referring to working",
+              "explanation": "\"To\" here is a preposition, so it takes a gerund (\"working\"), not a bare infinitive (\"refer to work\")."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a modern meeting room: a poised young candidate with an engaged, thoughtful expression asks a clarifying question, hand open in a checking gesture, while the interviewer nods approvingly; soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdʒʌs tə ˈmeɪk ˈʃʊr əm ɑn ðə ˈraɪt ˈtræk ɚ jə rɪˈfɝrɪŋ tə ˈwɝkɪŋ wɪθ ˈpipl̩ əˈkrɔs ˈdɪfrənt dəˈpɑrtmənts/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of a candidate in an interview leaning in thoughtfully to check his understanding of a question, hand raised slightly, the interviewer listening approvingly, office daylight, medium shot, no visible text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "13",
-   "text": "Great question.",
-   "speaker": "面试官",
-   "ipa": "/ɡreɪt ˈkwɛstʃən/",
-   "image": "rednote/live-lep054/13.webp",
-   "sourcePanels": [
-    24
-   ],
-   "focus": "Great question",
-   "analysis": {
-    "translation": "好问题。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Great question' from the interviewer is the reward signal: the candidate's clarification impressed him. Note the video's own irony — its Chinese subtitle had earlier mistranslated the candidate's 'That's a complex question' with this same phrase; here, in English, is the real one.",
-     "evidence": [
-      "Interviewers say it when a question shows the candidate was thinking, not just hearing.",
-      "It also buys the interviewer a beat before his fuller explanation — the formula works both ways."
-     ]
-    },
-    "terms": [
-     {
-      "term": "great question",
-      "chinese": "好问题（面试官的肯定）",
-      "ipa": "/ɡreɪt ˈkwɛstʃən/",
-      "originalMeaning": "A praise formula for a question that is smart, relevant or clarifying. In interviews it marks the asker as engaged and sharp.",
-      "synonyms": [
-       "good question",
-       "excellent question",
-       "that's a great question"
+    {
+      "id": "13",
+      "text": "Great question.",
+      "speaker": "面试官",
+      "ipa": "/ˈɡreɪʔ ˈkwɛʃtʃən/",
+      "image": "rednote/live-lep054/13.webp",
+      "sourcePanels": [
+        24
       ],
-      "antonyms": [
-       "bad question (rarely said aloud)"
-      ],
-      "examples": [
-       "'Are you referring to cross-team work?' 'Great question.'",
-       "Great question — let me explain."
-      ],
-      "historicalEvolution": "The praise-the-question ritual is a modern panel-and-interview convention; 'great' does the grading that 'good' did for an earlier generation."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɡreɪt ˈkwɛstʃən/",
-     "fastIpa": "/ɡreɪt ˈkwɛstʃən/",
-     "carefulSpeakerGuide": "GREAT QUEStion.",
-     "fastSpeechFeatures": [
-      "Stress on both words, with the peak on 'great'."
-     ],
-     "intonationAndChunking": "GREAT question ↘ (warm, approving fall)",
-     "keyDifference": "Nothing reduces; the approving fall plus a smile performs the reward."
-    },
-    "naturalSpeechIpa": "/ɡreɪt ˈkwɛstʃən/",
-    "grammar": {
-     "structure": "A verbless evaluative fragment: adjective 'Great' + noun 'question', with 'That is a' ellipsed.",
-     "points": [
-      {
-       "label": "Elliptical praise",
-       "excerpt": "Great question",
-       "explanation": "'(That's a) great question' — the frame drops because the evaluated object (the question just asked) is unmistakable."
+      "focus": "Great question",
+      "analysis": {
+        "translation": "问得好。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — a very typical American workplace response; \"Great question\" is so common in American meetings and interviews that it works as an automatic acknowledgment.",
+          "evidence": [
+            "\"Great question\" is a reflexive American acknowledgment, often used before answering.",
+            "The subject and verb (\"That's a\") are dropped, which is normal in this formula."
+          ]
+        },
+        "terms": [
+          {
+            "term": "great question",
+            "chinese": "问得好",
+            "ipa": "/ˈɡreɪt ˈkwɛstʃən/",
+            "originalMeaning": "A polite, encouraging acknowledgment of a question before answering it; here it praises the candidate's clarifying question.",
+            "synonyms": [
+              "good question",
+              "that's a fair question",
+              "I'm glad you asked"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Great question — let me pull up the numbers.",
+              "\"How long will it take?\" \"Great question. Probably two weeks.\""
+            ],
+            "historicalEvolution": "Great as a general term of approval is from the 1800s; \"Great question\" as a stock acknowledgment became widespread in American business and teaching speech in recent decades."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɡreɪt ˈkwɛstʃən/",
+          "fastIpa": "/ˈɡreɪʔ ˈkwɛʃtʃən/",
+          "carefulSpeakerGuide": "GREAT QUES-tion.",
+          "fastSpeechFeatures": [
+            "\"Great\": /t/ glottalized before /k/, [ɡreɪʔ].",
+            "\"question\": [stʃ] often becomes [ʃtʃ], [ˈkwɛʃtʃən]."
+          ],
+          "intonationAndChunking": "GREAT QUEStion. ↘ — warm and falling; focus on \"great.\"",
+          "keyDifference": "Careful speech releases the /t/ of \"great\"; fluent speech replaces it with a glottal stop."
+        },
+        "grammar": {
+          "structure": "Verbless noun phrase: adjective \"Great\" + noun \"question\" (short for \"That's a great question\").",
+          "points": [
+            {
+              "label": "Ellipsis of subject and verb",
+              "excerpt": "Great question.",
+              "explanation": "\"That's a\" is dropped; the bare noun phrase works as a full reply, common in speech."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a bright interview room: an interviewer smiles appreciatively and points her pen toward the candidate as if acknowledging a good question, while the candidate looks pleased; soft window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡreɪʔ ˈkwɛʃtʃən/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of an interviewer smiling with approval at a candidate's smart clarifying question, nodding, office daylight, medium close shot, no visible text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "14",
-   "text": "I mean working across internal teams, like between marketing, product and engineering.",
-   "speaker": "面试官",
-   "ipa": "/aɪ min ˈwərkɪŋ əˈkrɔs ɪnˈtərnəl timz, laɪk bɪˈtwin ˈmɑrkətɪŋ, ˈprɑdʌkt ən ˌɛndʒəˈnɪrɪŋ/",
-   "image": "rednote/live-lep054/14.webp",
-   "sourcePanels": [
-    25,
-    26,
-    27
-   ],
-   "focus": "working across",
-   "analysis": {
-    "translation": "我的意思是跨内部团队协作，比如在市场、产品和工程团队之间。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the interviewer's clarification is model corporate American: 'I mean...' rephrases, 'working across internal teams' gives the concept, and 'like between marketing, product and engineering' grounds it in the company's actual departments. This is what a good clarification sounds like — the reward for asking the right way.",
-     "evidence": [
-      "'I mean' is the standard self-repair opener: my previous words, restated better.",
-      "The example list after 'like' converts an abstraction into the org chart."
-     ]
-    },
-    "terms": [
-     {
-      "term": "I mean",
-      "chinese": "我的意思是（重述澄清）",
-      "ipa": "/aɪ min/",
-      "originalMeaning": "A rephrasing marker: the speaker restates their own point more precisely. It signals 'let me say that better', not contradiction.",
-      "synonyms": [
-       "in other words",
-       "what I mean is",
-       "that is to say"
+    {
+      "id": "14",
+      "text": "I mean working across internal teams, like between marketing, product and engineering.",
+      "speaker": "面试官",
+      "ipa": "/aɪ ˈmin ˈwɝkɪn əˈkrɔs ɪnˈtɝnl̩ ˈtimz laɪk bəˈtwin ˈmɑrkəɾɪŋ ˈprɑdək ən ˌɛndʒəˈnɪrɪŋ/",
+      "image": "rednote/live-lep054/14.webp",
+      "sourcePanels": [
+        25,
+        26,
+        27
       ],
-      "antonyms": [],
-      "examples": [
-       "I mean working across internal teams.",
-       "It was fast — I mean, faster than expected."
-      ],
-      "historicalEvolution": "From the verb 'mean' (intend to convey); the discourse-marker use is a modern conversational development."
-     },
-     {
-      "term": "work across",
-      "chinese": "跨（团队/部门）协作",
-      "ipa": "/wərk əˈkrɔs/",
-      "originalMeaning": "To collaborate spanning organizational boundaries. 'Across' draws the picture: the work stretches over the gaps between teams.",
-      "synonyms": [
-       "work cross-functionally",
-       "collaborate across",
-       "partner with other teams"
-      ],
-      "antonyms": [
-       "work in a silo (the failure mode)"
-      ],
-      "examples": [
-       "This role works across three time zones.",
-       "We work across internal teams daily."
-      ],
-      "historicalEvolution": "'Across' as the boundary-crossing preposition is Old English ('on crux' origins aside, the spatial sense is ancient); the org-chart use is modern corporate."
-     },
-     {
-      "term": "internal teams",
-      "chinese": "内部团队",
-      "ipa": "/ɪnˈtərnəl timz/",
-      "originalMeaning": "Teams inside the same company, as opposed to clients, vendors or partners. Specifying 'internal' tells the candidate the collaboration is in-house.",
-      "synonyms": [
-       "in-house teams",
-       "internal partners",
-       "other departments"
-      ],
-      "antonyms": [
-       "external partners",
-       "clients",
-       "vendors"
-      ],
-      "examples": [
-       "You'll work across internal teams, not clients.",
-       "Internal teams share one roadmap."
-      ],
-      "historicalEvolution": "'Internal' (Latin 'internus', inward) in its organizational sense is standard modern business English."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪ min ˈwərkɪŋ əˈkrɔs ɪnˈtərnəl timz, laɪk bɪˈtwin ˈmɑrkətɪŋ, ˈprɑdʌkt ənd ˌɛndʒəˈnɪrɪŋ/",
-     "fastIpa": "/aɪ min ˈwərkɪŋ əˈkrɔs ɪnˈtərnəl timz, laɪk bɪˈtwin ˈmɑrkətɪŋ, ˈprɑdʌkt ən ˌɛndʒəˈnɪrɪŋ/",
-     "carefulSpeakerGuide": "I MEAN / WORKing aCROSS inTERnal TEAMS, / like beTWEEN MARketing, / PROduct and engiNEERing.",
-     "fastSpeechFeatures": [
-      "'And' reduces to /ən/ in the list.",
-      "Each department gets its own beat, the last falling furthest."
-     ],
-     "intonationAndChunking": "I mean working across internal teams ↘, / like between marketing, product and engineering ↘.",
-     "keyDifference": "Fluent delivery gives the concept first at full weight, then ticks the examples off in a list rhythm — abstraction, then proof."
-    },
-    "naturalSpeechIpa": "/aɪ min ˈwərkɪŋ əˈkrɔs ɪnˈtərnəl timz, laɪk bɪˈtwin ˈmɑrkətɪŋ, ˈprɑdʌkt ən ˌɛndʒəˈnɪrɪŋ/",
-    "grammar": {
-     "structure": "A clarification clause: the repair marker 'I mean' + the gerund phrase 'working across internal teams' + an exemplifying 'like' phrase listing the departments.",
-     "points": [
-      {
-       "label": "Gerund phrase as the rephrased content",
-       "excerpt": "working across internal teams",
-       "explanation": "The clarification is delivered as a verb-ing phrase, not a full clause — it slots into the original question's frame ('had to manage [working across...]') as its replacement part."
-      },
-      {
-       "label": "Exemplification with 'like'",
-       "excerpt": "like between marketing, product and engineering",
-       "explanation": "Spoken 'like' introduces examples ('such as'); the list makes the abstract phrase concrete and checkable."
+      "focus": "working across",
+      "analysis": {
+        "translation": "我说的是跨内部团队合作，比如市场部、产品部和工程部之间。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural American workplace speech, especially in tech; \"working across teams\" and \"product\" used alone as the name of a department are typical American tech-industry usage.",
+          "evidence": [
+            "\"working across internal teams\" means collaborating between groups, standard American corporate phrasing.",
+            "\"like\" introduces examples in a casual spoken way.",
+            "\"product\" alone for the product-management team is characteristic of American tech companies.",
+            "\"I mean\" signals a clarification of what was asked."
+          ]
+        },
+        "terms": [
+          {
+            "term": "work across (teams)",
+            "chinese": "跨（团队）合作",
+            "ipa": "/ˈwɝk əˈkrɔs/",
+            "originalMeaning": "To collaborate between separate groups or departments in an organization; here it explains the kind of experience the interviewer means.",
+            "synonyms": [
+              "collaborate across",
+              "work cross-functionally",
+              "partner with"
+            ],
+            "antonyms": [
+              "work in silos",
+              "work in isolation"
+            ],
+            "examples": [
+              "In this role, you'll work across sales and finance to set targets.",
+              "She's great at working across teams to get things done."
+            ],
+            "historicalEvolution": "Across from Middle English a + cross; its use for collaboration between organizational units (\"across teams\") is modern corporate English."
+          },
+          {
+            "term": "I mean",
+            "chinese": "我是说",
+            "ipa": "/aɪ ˈmin/",
+            "originalMeaning": "A discourse marker used to clarify or rephrase what was just said; here it introduces the interviewer's clarification.",
+            "synonyms": [
+              "that is",
+              "what I mean is",
+              "in other words"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I mean the other restaurant, the one on Fifth.",
+              "It's not bad — I mean, it could be better."
+            ],
+            "historicalEvolution": "Mean, from Old English mænan, 'intend, signify'; I mean as a clarifying discourse marker has been common in spoken English since at least the 1800s."
+          },
+          {
+            "term": "product (team)",
+            "chinese": "产品部门",
+            "ipa": "/ˈprɑdəkt/",
+            "originalMeaning": "In tech companies, the department of product managers who decide what is built; here it is one of the teams listed.",
+            "synonyms": [
+              "product management",
+              "the product team"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Engineering is waiting for product to finalize the specs.",
+              "She moved from design into product last year."
+            ],
+            "historicalEvolution": "Product, from Latin productum, 'something produced'; using product alone as the name of a department arose in American tech companies in recent decades."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪ ˈmin ˈwɝkɪŋ əˈkrɔs ɪnˈtɝnəl ˈtimz | laɪk bɪˈtwin ˈmɑrkətɪŋ | ˈprɑdəkt | ænd ˌɛndʒəˈnɪrɪŋ/",
+          "fastIpa": "/aɪ ˈmin ˈwɝkɪn əˈkrɔs ɪnˈtɝnl̩ ˈtimz laɪk bəˈtwin ˈmɑrkəɾɪŋ ˈprɑdək ən ˌɛndʒəˈnɪrɪŋ/",
+          "carefulSpeakerGuide": "I MEAN WORK-ing a-CROSS in-TER-nal TEAMS, / like be-TWEEN MAR-ket-ing, / PROD-uct / and en-gi-NEER-ing.",
+          "fastSpeechFeatures": [
+            "\"working across\": -ing as [ɪn] linked to the vowel, [ˈwɝkɪnəˈkrɔs].",
+            "\"internal\": syllabic /l/, [ɪnˈtɝnl̩].",
+            "\"marketing\": flapped /t/, [ˈmɑrkəɾɪŋ].",
+            "\"product and\": the final /t/ drops and \"and\" weakens, [ˈprɑdək ən]."
+          ],
+          "intonationAndChunking": "I mean WORKing across inTERnal TEAMS, ↘ / like between MARketing, ↗ / PRODuct ↗ / and engiNEERing. ↘ — list intonation: rises on each item, fall on the last; focus on \"internal teams.\"",
+          "keyDifference": "Careful speech pauses between list items; fluent speech runs them together, flaps \"marketing,\" and drops the /t/ of \"product.\""
+        },
+        "grammar": {
+          "structure": "Discourse marker \"I mean\" + gerund phrase \"working across internal teams\" (elliptical answer) + example phrase \"like between marketing, product and engineering.\"",
+          "points": [
+            {
+              "label": "Gerund phrase as an elliptical answer",
+              "excerpt": "working across internal teams",
+              "explanation": "Answers \"are you referring to working with people ...\" by repeating the same gerund structure; \"I mean (I'm referring to)\" is understood."
+            },
+            {
+              "label": "Coordinated list without serial comma",
+              "excerpt": "marketing, product and engineering",
+              "explanation": "Three nouns joined with commas and \"and\"; in speech the list is marked by rising intonation on each item."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a modern tech office meeting room: an interviewer explains with her hands sketching connections in the air, while behind the glass wall small groups of colleagues work at separate desks; candidate listening attentively; bright natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈmin ˈwɝkɪn əˈkrɔs ɪnˈtɝnl̩ ˈtimz laɪk bəˈtwin ˈmɑrkəɾɪŋ ˈprɑdək ən ˌɛndʒəˈnɪrɪŋ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of an interviewer explaining a point with an open hand gesture, listing departments on his fingers, the candidate nodding in understanding, office daylight, medium shot, no visible text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "15",
-   "text": "Do you have any questions for me?",
-   "speaker": "面试官",
-   "ipa": "/də jə hæv ˈɛni ˈkwɛstʃənz fər mi/",
-   "image": "rednote/live-lep054/15.webp",
-   "sourcePanels": [
-    28
-   ],
-   "focus": "questions for me",
-   "analysis": {
-    "translation": "你有什么问题想问我吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Do you have any questions for me?' is the ritual closing question of every American interview, and the recap card lists it verbatim. It is never a formality: the answer is scored, which is why the episode builds its third act on it.",
-     "evidence": [
-      "The phrase 'for me' aims the questions at the interviewer personally — company, team, role.",
-      "Candidates who hear it as a dismissal ('no, that's all') fail the final test, as the next 'No!' version shows."
-     ]
-    },
-    "terms": [
-     {
-      "term": "do you have any questions for me",
-      "chinese": "你有什么问题要问我吗",
-      "ipa": "/də jə hæv ˈɛni ˈkwɛstʃənz fər mi/",
-      "originalMeaning": "The fixed interview-closing formula. It invites the candidate to interview the company back — about the role, the team, the challenges, success measures.",
-      "synonyms": [
-       "what questions do you have for me",
-       "anything you'd like to ask me"
+    {
+      "id": "15",
+      "text": "Do you have any questions for me?",
+      "speaker": "面试官",
+      "ipa": "/də jə hæv ˈɛni ˈkwɛʃtʃənz fɚ ˈmi/",
+      "image": "rednote/live-lep054/15.webp",
+      "sourcePanels": [
+        28
       ],
-      "antonyms": [],
-      "examples": [
-       "Do you have any questions for me before we wrap up?",
-       "Always prepare two questions for 'Do you have any questions for me?'"
-      ],
-      "historicalEvolution": "A ritual formula of the modern structured interview; its fixed wording is recognized by every American job-seeker."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/du ju hæv ˈɛni ˈkwɛstʃənz fər mi/",
-     "fastIpa": "/də jə hæv ˈɛni ˈkwɛstʃənz fər mi/",
-     "carefulSpeakerGuide": "Do you HAVE / ANy QUEStions for ME?",
-     "fastSpeechFeatures": [
-      "'Do you' compresses to /də jə/.",
-      "'For' reduces to /fər/; stress lands on 'questions' and 'me'."
-     ],
-     "intonationAndChunking": "Do you have any questions for ME ↗?",
-     "keyDifference": "Fluent delivery runs the formula smoothly and lifts 'me' — the door is open, and the rise invites the candidate through it."
-    },
-    "naturalSpeechIpa": "/də jə hæv ˈɛni ˈkwɛstʃənz fər mi/",
-    "grammar": {
-     "structure": "A yes/no question: auxiliary 'Do' + subject 'you' + verb 'have' + the object phrase 'any questions for me'.",
-     "points": [
-      {
-       "label": "'Any' in questions",
-       "excerpt": "any questions",
-       "explanation": "Questions take 'any' where statements would take 'some' — the standard polarity pattern, here inviting an unknown number of questions."
-      },
-      {
-       "label": "Benefactive 'for me'",
-       "excerpt": "questions for me",
-       "explanation": "The 'for' phrase addresses the questions to the interviewer as their intended recipient — the direction of the Q&A formally reverses."
+      "focus": "questions for me",
+      "analysis": {
+        "translation": "你有什么问题想问我吗？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — the standard closing question of a job interview in American and other English.",
+          "evidence": [
+            "\"Do you have any questions for me?\" is the fixed wording interviewers use to end an interview.",
+            "\"for me\" means 'to ask me,' not 'on my behalf.'"
+          ]
+        },
+        "terms": [
+          {
+            "term": "questions for (someone)",
+            "chinese": "想问（某人）的问题",
+            "ipa": "/ˈkwɛstʃənz fɔr/",
+            "originalMeaning": "Questions you want to ask a particular person; here the interviewer invites the candidate's questions.",
+            "synonyms": [
+              "questions to ask",
+              "anything to ask"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I have a few questions for the landlord before we sign.",
+              "Does anyone have questions for our speaker?"
+            ],
+            "historicalEvolution": "Question comes via Old French from Latin quaestio, 'a seeking'; questions for + person is ordinary modern usage."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/du ju hæv ˈɛni ˈkwɛstʃənz fɔr ˈmi/",
+          "fastIpa": "/də jə hæv ˈɛni ˈkwɛʃtʃənz fɚ ˈmi/",
+          "carefulSpeakerGuide": "Do you have ANY QUES-tions / for ME?",
+          "fastSpeechFeatures": [
+            "\"Do you\": weakened to [də jə] (often heard as \"d'you\").",
+            "\"questions\": [ˈkwɛʃtʃənz].",
+            "\"for\": weak [fɚ]."
+          ],
+          "intonationAndChunking": "Do you have ANY QUEStions for me? ↗ — friendly rise; focus on \"questions.\"",
+          "keyDifference": "Careful speech says \"Do you\" fully; fluent speech compresses it to \"d'ya.\""
+        },
+        "grammar": {
+          "structure": "Yes/no question with do-support: \"Do\" + subject \"you\" + verb \"have\" + object \"any questions\" + prepositional phrase \"for me.\"",
+          "points": [
+            {
+              "label": "Any in a question",
+              "excerpt": "any questions",
+              "explanation": "Any is the normal determiner in an open yes/no question; \"some questions\" would suggest the speaker expects there are some."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a bright modern office: an interviewer closes her notebook and smiles invitingly at a young candidate across the table, signaling the end of the interview; warm late-afternoon window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/də jə hæv ˈɛni ˈkwɛʃtʃənz fɚ ˈmi/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of an interviewer at the end of an interview leaning back slightly and inviting questions, open expression, the candidate preparing to speak, office daylight, medium shot, no visible text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "16",
-   "text": "No, I think that's all. Thank you.",
-   "speaker": "求职者",
-   "ipa": "/noʊ, aɪ θɪŋk ðæts ɔl. ˈθæŋk jə/",
-   "image": "rednote/live-lep054/16.webp",
-   "sourcePanels": [
-    30
-   ],
-   "focus": "that's all",
-   "analysis": {
-    "translation": "没有了，我想就这些了。谢谢。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "No — question three's red 'No!' answer: declining the invitation to ask questions signals low interest, whatever the candidate's manners. 'No, I think that's all' is what you say when leaving a shop, not when a company is deciding whether you want to join it. The corrected version asks about challenges and success measures — the two highest-value questions a candidate can ask.",
-     "evidence": [
-      "The words are polite; the strategy is surrender — the same pattern as questions one and two, which is the episode's thesis.",
-      "'That's all' closes topics; interviews reward opening one last good topic instead."
-     ]
-    },
-    "terms": [
-     {
-      "term": "that's all",
-      "chinese": "就这些了、没有了",
-      "ipa": "/ðæts ɔl/",
-      "originalMeaning": "A closing formula meaning nothing remains to add. Fine for transactions; in an interview it announces the candidate has no curiosity left.",
-      "synonyms": [
-       "that's everything",
-       "that covers it",
-       "nothing else"
+    {
+      "id": "16",
+      "text": "No, I think that's all. Thank you.",
+      "speaker": "求职者",
+      "ipa": "/ˈnoʊ aɪ ˈθɪŋk ðæts ˈɔl ˈθæŋkjə/",
+      "image": "rednote/live-lep054/16.webp",
+      "sourcePanels": [
+        30
       ],
-      "antonyms": [
-       "actually, one more thing (the saving move)"
-      ],
-      "examples": [
-       "'Any questions?' 'No, I think that's all.' (the anti-pattern)",
-       "Two coffees, that's all. (its proper home)"
-      ],
-      "historicalEvolution": "'All' as the totality word is Old English ('eall'); the topic-closing formula 'that's all' is modern conversational routine."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/noʊ, aɪ θɪŋk ðæts ɔl. θæŋk ju/",
-     "fastIpa": "/noʊ, aɪ θɪŋk ðæts ɔl. ˈθæŋk jə/",
-     "carefulSpeakerGuide": "NO, / I THINK that's ALL. / THANK you.",
-     "fastSpeechFeatures": [
-      "Each fragment falls separately — three small doors closing.",
-      "'Thank you' compresses to /ˈθæŋk jə/."
-     ],
-     "intonationAndChunking": "No ↘, I think that's all ↘. Thank you ↘.",
-     "keyDifference": "Fluent delivery is tidy and final — which is exactly the problem the video is teaching: the interview ends with a whimper of good manners."
-    },
-    "naturalSpeechIpa": "/noʊ, aɪ θɪŋk ðæts ɔl. ˈθæŋk jə/",
-    "grammar": {
-     "structure": "A refusal in two fragments: the answer 'No' + the hedge clause 'I think that's all', followed by the bare courtesy 'Thank you'.",
-     "points": [
-      {
-       "label": "Hedged closure",
-       "excerpt": "I think that's all",
-       "explanation": "'I think' softens the refusal into uncertainty, but the content still closes the interview's last opportunity — politeness of form, failure of substance."
+      "focus": "that's all",
+      "analysis": {
+        "translation": "没有了，我觉得就这些吧。谢谢。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — the wording is natural everywhere, but in an American interview declining to ask any questions sounds uninterested; candidates are expected to ask at least one.",
+          "evidence": [
+            "\"I think that's all\" is a natural way to say you have nothing more.",
+            "\"No\" plus \"Thank you\" is polite but closes the conversation.",
+            "Saying you have no questions can signal low interest in the role."
+          ]
+        },
+        "terms": [
+          {
+            "term": "that's all",
+            "chinese": "就这些",
+            "ipa": "/ðæts ˈɔl/",
+            "originalMeaning": "A phrase meaning there is nothing more to add or ask; here the candidate says she has no questions.",
+            "synonyms": [
+              "that's it",
+              "nothing else",
+              "I'm good"
+            ],
+            "antonyms": [
+              "one more thing",
+              "actually, I do have a question"
+            ],
+            "examples": [
+              "I just need milk and eggs — that's all.",
+              "That's all for today, see you next week."
+            ],
+            "historicalEvolution": "All as a pronoun meaning 'everything' is from Old English eall; that's all as a closing formula is long established."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈnoʊ | aɪ ˈθɪŋk ðæts ˈɔl | ˈθæŋk ju/",
+          "fastIpa": "/ˈnoʊ aɪ ˈθɪŋk ðæts ˈɔl ˈθæŋkjə/",
+          "carefulSpeakerGuide": "NO, / I think that's ALL. / THANK you.",
+          "fastSpeechFeatures": [
+            "\"that's all\": the /s/ links to the vowel, [ðætsˈɔl].",
+            "\"all\": dark /l/, [ɔɫ].",
+            "\"Thank you\": [ˈθæŋkjə]."
+          ],
+          "intonationAndChunking": "NO, ↘ / I think that's ALL. ↘ / THANK you. ↘ — three falling groups that sound final; focus on \"all.\"",
+          "keyDifference": "Careful speech pauses between the three parts; fluent speech links \"that's all\" and reduces \"you.\""
+        },
+        "grammar": {
+          "structure": "Response \"No,\" + main clause \"I think\" + object clause \"(that) that's all\" + separate formula \"Thank you.\"",
+          "points": [
+            {
+              "label": "Zero that-clause",
+              "excerpt": "I think that's all",
+              "explanation": "The conjunction \"that\" is omitted after think; the remaining \"that\" is a demonstrative meaning 'what has been covered.'"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a modern office interview room: a young candidate gives a polite but flat smile and shakes her head slightly, hands resting on the table, while the interviewer looks mildly disappointed; soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈnoʊ aɪ ˈθɪŋk ðæts ˈɔl ˈθæŋkjə/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of a candidate politely declining to ask questions at the end of an interview, hands folded, the interviewer pausing with a subtly disappointed expression, office daylight, medium shot, no visible text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "17",
-   "text": "Yes, thank you for asking.",
-   "speaker": "求职者",
-   "ipa": "/jɛs, ˈθæŋk jə fər ˈæskɪŋ/",
-   "image": "rednote/live-lep054/17.webp",
-   "sourcePanels": [
-    31
-   ],
-   "focus": "thank you for asking",
-   "analysis": {
-    "translation": "有的，谢谢你给我这个机会提问。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the corrected version opens by thanking the interviewer for the invitation itself ('thank you for asking') before asking anything. It signals the candidate was waiting for this moment with questions ready — the opposite of 'that's all'.",
-     "evidence": [
-      "Gratitude for the question treats the closing ritual as the opportunity it is.",
-      "It also buys two seconds to choose the best prepared question."
-     ]
-    },
-    "terms": [
-     {
-      "term": "thank you for asking",
-      "chinese": "谢谢你问我/给我提问的机会",
-      "ipa": "/ˈθæŋk jə fər ˈæskɪŋ/",
-      "originalMeaning": "A gratitude formula for being given the floor or for a kind inquiry. Here it thanks the interviewer for opening the Q&A — and compliments the ritual itself.",
-      "synonyms": [
-       "thanks for asking",
-       "I appreciate you asking"
+    {
+      "id": "17",
+      "text": "Yes, thank you for asking.",
+      "speaker": "求职者",
+      "ipa": "/ˈjɛs ˈθæŋkjə fɚ ˈæskɪŋ/",
+      "image": "rednote/live-lep054/17.webp",
+      "sourcePanels": [
+        31
       ],
-      "antonyms": [],
-      "examples": [
-       "Yes, thank you for asking — I'd love to know...",
-       "Thank you for asking about my family."
-      ],
-      "historicalEvolution": "The 'thank you for + -ing' pattern is the standard specification frame for gratitude; applying it to the interviewer's invitation is its polished interview use."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/jɛs, θæŋk ju fər ˈæskɪŋ/",
-     "fastIpa": "/jɛs, ˈθæŋk jə fər ˈæskɪŋ/",
-     "carefulSpeakerGuide": "YES, / THANK you for ASKING.",
-     "fastSpeechFeatures": [
-      "'Thank you for' runs together: /ˈθæŋk jə fər/.",
-      "Stress lands on 'asking' — the thing being thanked."
-     ],
-     "intonationAndChunking": "Yes ↘, thank you for ASKING ↘.",
-     "keyDifference": "Fluent delivery is warm and unhurried — gratitude first, then the question, in the order that makes both land."
-    },
-    "naturalSpeechIpa": "/jɛs, ˈθæŋk jə fər ˈæskɪŋ/",
-    "grammar": {
-     "structure": "An acceptance fragment: 'Yes' + the gratitude formula 'thank you for asking' with its gerund object.",
-     "points": [
-      {
-       "label": "Gerund after 'for'",
-       "excerpt": "for asking",
-       "explanation": "The preposition 'for' takes the -ing form to name the thanked action — the asking itself, not the questions to come."
+      "focus": "thank you for asking",
+      "analysis": {
+        "translation": "有的，谢谢您问我。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — polite and natural in American and other English; thanking the interviewer for the invitation before asking is a gracious opener.",
+          "evidence": [
+            "\"Yes\" answers \"Do you have any questions for me?\" directly.",
+            "\"thank you for asking\" acknowledges the invitation politely.",
+            "It sets up the questions that follow."
+          ]
+        },
+        "terms": [
+          {
+            "term": "thank you for asking",
+            "chinese": "谢谢您问我",
+            "ipa": "/ˈθæŋk ju fɔr ˈæskɪŋ/",
+            "originalMeaning": "A polite phrase thanking someone for an inquiry or invitation; here it accepts the invitation to ask questions.",
+            "synonyms": [
+              "thanks for asking",
+              "I appreciate you asking",
+              "glad you asked"
+            ],
+            "antonyms": [],
+            "examples": [
+              "\"How's your mom doing?\" \"Much better, thank you for asking.\"",
+              "Thank you for asking — I'd love to come."
+            ],
+            "historicalEvolution": "Thank you for + gerund follows the general pattern thank someone for doing something, recorded from Middle English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈjɛs | ˈθæŋk ju fɔr ˈæskɪŋ/",
+          "fastIpa": "/ˈjɛs ˈθæŋkjə fɚ ˈæskɪŋ/",
+          "carefulSpeakerGuide": "YES, / THANK you for ASK-ing.",
+          "fastSpeechFeatures": [
+            "\"Thank you\": [ˈθæŋkjə].",
+            "\"for asking\": weak [fɚ] linked to the vowel, [fɚˈæskɪŋ].",
+            "\"asking\": General American [æ], not British [ɑː]."
+          ],
+          "intonationAndChunking": "YES, ↘ / THANK you for ASKing. ↘ — bright, positive; focus on \"yes\" and \"asking.\"",
+          "keyDifference": "Careful speech keeps \"you for\" full; fluent speech reduces both and links \"for asking.\""
+        },
+        "grammar": {
+          "structure": "Response \"Yes,\" + formula \"thank you\" + prepositional phrase \"for asking.\"",
+          "points": [
+            {
+              "label": "Preposition + gerund",
+              "excerpt": "thank you for asking",
+              "explanation": "After the preposition for, English uses the -ing form; \"thank you to ask\" is wrong."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a bright office interview room: a young candidate sits up with an eager, appreciative smile, opening a notebook with prepared questions, while the interviewer looks pleased; natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈjɛs ˈθæŋkjə fɚ ˈæskɪŋ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of a candidate smiling with appreciation as the interviewer invites his questions, leaning in ready to ask, office daylight, medium shot, no visible text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "18",
-   "text": "I'd love to know what the biggest challenges are for someone in this role in the first six months, and how success is measured here.",
-   "speaker": "求职者",
-   "ipa": "/aɪd lʌv tə noʊ wʌt ðə ˈbɪɡəst ˈtʃæləndʒəz ɑr fər ˈsʌmwʌn ɪn ðɪs roʊl ɪn ðə fərst sɪks mʌnθs, ən haʊ səkˈsɛs ɪz ˈmɛʒərd hɪr/",
-   "image": "rednote/live-lep054/18.webp",
-   "sourcePanels": [
-    32,
-    33,
-    34
-   ],
-   "focus": "how success is measured",
-   "analysis": {
-    "translation": "我很想了解一下，这个岗位在头六个月里最大的挑战是什么，以及这里是如何衡量（工作）成功的。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — this is the model closing question, and career coaches teach almost this exact wording: ask about the role's biggest early challenges and how success is measured. It proves ambition, realism and coachability in one breath. The caption unrolls it across three frames (with the Chinese running half a sentence early); the card gives the single question spoken.",
-     "evidence": [
-      "'I'd love to know...' is the enthusiastic-polite frame for candidate questions — stronger than 'I want to ask'.",
-      "The six-month horizon is the professional choice: not day one, not five years — the probationary reality."
-     ]
-    },
-    "terms": [
-     {
-      "term": "I'd love to know",
-      "chinese": "我很想了解一下",
-      "ipa": "/aɪd lʌv tə noʊ/",
-      "originalMeaning": "An enthusiastic request frame: stronger and warmer than 'I want to know', softer than a demand. In interviews it signals genuine curiosity about the role.",
-      "synonyms": [
-       "I'd like to know",
-       "I'm curious about",
-       "could you tell me"
+    {
+      "id": "18",
+      "text": "I'd love to know what the biggest challenges are for someone in this role in the first six months, and how success is measured here.",
+      "speaker": "求职者",
+      "ipa": "/aɪd ˈlʌv tə ˈnoʊ wʌʔ ðə ˈbɪɡəs ˈtʃæləndʒəz ɚ fɚ ˈsʌmwʌn ɪn ðɪs ˈroʊl ɪn ðə ˈfɝs ˈsɪks ˈmʌns ən ˈhaʊ səkˈsɛs ɪz ˈmɛʒɚd ˈhɪr/",
+      "image": "rednote/live-lep054/18.webp",
+      "sourcePanels": [
+        32,
+        33,
+        34
       ],
-      "antonyms": [],
-      "examples": [
-       "I'd love to know what the team is working on.",
-       "I'd love to know how the role has evolved."
-      ],
-      "historicalEvolution": "'Love' as a strong 'like' in polite formulas ('I'd love to...') is a modern courtesy use — desire expressed as affection for the thing offered."
-     },
-     {
-      "term": "the biggest challenges",
-      "chinese": "最大的挑战",
-      "ipa": "/ðə ˈbɪɡəst ˈtʃæləndʒəz/",
-      "originalMeaning": "The hardest problems attached to a role. Asking about them signals a candidate who wants the real job, not the brochure version.",
-      "synonyms": [
-       "the main difficulties",
-       "the hardest parts",
-       "the key obstacles"
-      ],
-      "antonyms": [
-       "the perks (the opposite question)"
-      ],
-      "examples": [
-       "What are the biggest challenges in the first six months?",
-       "The biggest challenge is the legacy codebase."
-      ],
-      "historicalEvolution": "'Challenge' (Old French 'chalenge', an accusation or contest) softened over centuries into the standard word for a demanding but worthy difficulty."
-     },
-     {
-      "term": "how success is measured",
-      "chinese": "如何衡量成功",
-      "ipa": "/haʊ səkˈsɛs ɪz ˈmɛʒərd/",
-      "originalMeaning": "The criteria and metrics by which good performance is judged. Asking it marks a candidate who intends to be evaluated — and to win.",
-      "synonyms": [
-       "how performance is evaluated",
-       "what success looks like",
-       "the metrics for the role"
-      ],
-      "antonyms": [],
-      "examples": [
-       "And how success is measured here?",
-       "Success is measured by retention and revenue."
-      ],
-      "historicalEvolution": "'Measure' (Latin 'mensura') in its management sense — quantified evaluation — is a product of 20th-century performance culture."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪd lʌv tə noʊ wʌt ðə ˈbɪɡəst ˈtʃæləndʒəz ɑr fər ˈsʌmwʌn ɪn ðɪs roʊl ɪn ðə fərst sɪks mʌnθs, ənd haʊ səkˈsɛs ɪz ˈmɛʒərd hɪr/",
-     "fastIpa": "/aɪd lʌv tə noʊ wʌt ðə ˈbɪɡəst ˈtʃæləndʒəz ɑr fər ˈsʌmwʌn ɪn ðɪs roʊl ɪn ðə fərst sɪks mʌnθs, ən haʊ səkˈsɛs ɪz ˈmɛʒərd hɪr/",
-     "carefulSpeakerGuide": "I'd LOVE to KNOW / what the BIGgest CHALlenges are / for SOMEone in this ROLE / in the FIRST SIX MONTHS, / and HOW sucCESS is MEAsured HERE.",
-     "fastSpeechFeatures": [
-      "'And' reduces to /ən/ before 'how'.",
-      "The long sentence is chunked into five thought groups, each with its own small peak — the delivery map of a prepared question."
-     ],
-     "intonationAndChunking": "I'd love to know what the biggest challenges are for someone in this role in the first six months ↗, / and how success is measured HERE ↘?",
-     "keyDifference": "Fluent delivery keeps the frame light, then gives each content chunk its weight, landing finally on 'here' — this company, this role, is what the question is really about."
-    },
-    "naturalSpeechIpa": "/aɪd lʌv tə noʊ wʌt ðə ˈbɪɡəst ˈtʃæləndʒəz ɑr fər ˈsʌmwʌn ɪn ðɪs roʊl ɪn ðə fərst sɪks mʌnθs, ən haʊ səkˈsɛs ɪz ˈmɛʒərd hɪr/",
-    "grammar": {
-     "structure": "A complex question in statement clothing: the frame 'I'd love to know' embeds two coordinated content clauses — 'what the biggest challenges are...' and 'how success is measured here' — both keeping statement word order.",
-     "points": [
-      {
-       "label": "Embedded statement order",
-       "excerpt": "what the biggest challenges are",
-       "explanation": "Inside 'I'd love to know', the question words keep statement order ('challenges are', not 'are the challenges') — the same rule as the toilet question in the park episode."
-      },
-      {
-       "label": "Passive in the second clause",
-       "excerpt": "how success is measured",
-       "explanation": "The passive deletes the measurer (the company) and focuses on the criteria — the candidate asks about the yardstick, not the judge."
-      },
-      {
-       "label": "Coordinated content clauses",
-       "excerpt": "and how success is measured here",
-       "explanation": "Two embedded questions share one frame; the 'and' joins them as a single two-part inquiry, which is why the sentence can be long yet stay graceful."
+      "focus": "how success is measured",
+      "analysis": {
+        "translation": "我很想了解一下，这个岗位的人在头六个月里面临的最大挑战是什么，以及你们这里是怎么衡量成功的。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — polished, natural interview English in the US and elsewhere; \"I'd love to know\" is warm and enthusiastic, and asking about challenges and how success is measured is classic American career advice.",
+          "evidence": [
+            "\"I'd love to know\" softens the request and signals genuine interest.",
+            "\"someone in this role\" is the standard way to refer to the position.",
+            "\"how success is measured\" uses a passive to focus on the criteria, not who measures.",
+            "\"in the first six months\" sets a concrete time frame."
+          ]
+        },
+        "terms": [
+          {
+            "term": "I'd love to know",
+            "chinese": "我很想知道",
+            "ipa": "/aɪd ˈlʌv tə ˈnoʊ/",
+            "originalMeaning": "An enthusiastic, polite way to ask for information; here it introduces the candidate's questions.",
+            "synonyms": [
+              "I'd like to know",
+              "I'm curious",
+              "I'd be interested to hear"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'd love to know how you two met.",
+              "I'd love to know what you thought of the book."
+            ],
+            "historicalEvolution": "Would love to, expressing a strong wish, is recorded from the 1700s; I'd love to know is a common modern conversational softener."
+          },
+          {
+            "term": "in this role",
+            "chinese": "在这个岗位上",
+            "ipa": "/ɪn ðɪs ˈroʊl/",
+            "originalMeaning": "In this position or job; here it refers to the job being interviewed for.",
+            "synonyms": [
+              "in this position",
+              "in this job"
+            ],
+            "antonyms": [],
+            "examples": [
+              "In this role, you'll report directly to the CFO.",
+              "What does a typical day look like in this role?"
+            ],
+            "historicalEvolution": "Role, from French rôle, 'the roll of paper with an actor's part,' moved from theater to social and job positions in the twentieth century."
+          },
+          {
+            "term": "how success is measured",
+            "chinese": "如何衡量成功",
+            "ipa": "/ˈhaʊ səkˈsɛs ɪz ˈmɛʒɚd/",
+            "originalMeaning": "The criteria used to judge whether someone is doing well; here it asks how the company will evaluate the new hire.",
+            "synonyms": [
+              "what success looks like",
+              "how performance is evaluated",
+              "what the success metrics are"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Before you start, ask your manager how success is measured.",
+              "In sales, success is measured mostly by revenue."
+            ],
+            "historicalEvolution": "Measure, from Latin mensura; speaking of measuring success by metrics became common in American business language in the late twentieth century."
+          },
+          {
+            "term": "biggest challenges",
+            "chinese": "最大的挑战",
+            "ipa": "/ˈbɪɡəst ˈtʃæləndʒəz/",
+            "originalMeaning": "The most difficult problems or demands one will face; here, those of the new role.",
+            "synonyms": [
+              "main difficulties",
+              "toughest parts",
+              "major hurdles"
+            ],
+            "antonyms": [
+              "easy wins",
+              "perks"
+            ],
+            "examples": [
+              "Finding reliable childcare was our biggest challenge after the move.",
+              "What are the biggest challenges facing small businesses right now?"
+            ],
+            "historicalEvolution": "Challenge, via Old French from Latin calumnia, first meant 'accusation'; the sense 'demanding task' developed in the twentieth century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪd ˈlʌv tu ˈnoʊ wʌt ðə ˈbɪɡəst ˈtʃæləndʒəz ɑr fɔr ˈsʌmˌwʌn ɪn ðɪs ˈroʊl ɪn ðə ˈfɝst ˈsɪks ˈmʌnθs | ænd ˈhaʊ səkˈsɛs ɪz ˈmɛʒɚd ˈhɪr/",
+          "fastIpa": "/aɪd ˈlʌv tə ˈnoʊ wʌʔ ðə ˈbɪɡəs ˈtʃæləndʒəz ɚ fɚ ˈsʌmwʌn ɪn ðɪs ˈroʊl ɪn ðə ˈfɝs ˈsɪks ˈmʌns ən ˈhaʊ səkˈsɛs ɪz ˈmɛʒɚd ˈhɪr/",
+          "carefulSpeakerGuide": "I'd LOVE to KNOW / what the BIG-gest CHAL-len-ges are / for SOME-one in THIS ROLE / in the FIRST SIX MONTHS, / and HOW suc-CESS is MEAS-ured HERE.",
+          "fastSpeechFeatures": [
+            "\"what the\": /t/ glottalized before /ð/, [wʌʔ ðə].",
+            "\"biggest challenges\": the /t/ drops between /s/ and /tʃ/, [ˈbɪɡəs ˈtʃæləndʒəz].",
+            "\"are for\": both weak, [ɚ fɚ].",
+            "\"first six months\": /t/ drops in \"first,\" and \"months\" simplifies to [mʌns]."
+          ],
+          "intonationAndChunking": "I'd LOVE to know / what the BIGgest CHALlenges are / for someone in this ROLE / in the first six MONTHS, ↗ / and how SUCcess is MEASured here. ↘ — the first question rises to signal more, the second falls; focus on \"biggest challenges\" and \"success.\"",
+          "keyDifference": "Careful speech separates every thought group; fluent speech compresses the cluster-heavy middle (\"biggest challenges,\" \"first six months\") and weakens \"are for.\""
+        },
+        "grammar": {
+          "structure": "Main clause \"I'd love to know\" + two coordinated indirect questions as objects: \"what the biggest challenges are for someone in this role in the first six months\" and \"how success is measured here.\"",
+          "points": [
+            {
+              "label": "Embedded question word order",
+              "excerpt": "what the biggest challenges are",
+              "explanation": "In an indirect question the verb follows the subject (\"the challenges are\"), not \"what are the biggest challenges.\""
+            },
+            {
+              "label": "Present passive",
+              "excerpt": "how success is measured",
+              "explanation": "The passive focuses on the criteria rather than the person measuring; \"how you measure success\" is also fine but more personal."
+            },
+            {
+              "label": "Would + love for a polite wish",
+              "excerpt": "I'd love to know",
+              "explanation": "Would softens the statement into a polite request; \"I want to know\" would sound demanding."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a bright modern office interview: a confident young candidate leans in with genuine curiosity, asking a thoughtful question, a notebook with handwritten notes in front of her, while the interviewer smiles and nods, clearly impressed; warm natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪd ˈlʌv tə ˈnoʊ wʌʔ ðə ˈbɪɡəs ˈtʃæləndʒəz ɚ fɚ ˈsʌmwʌn ɪn ðɪs ˈroʊl ɪn ðə ˈfɝs ˈsɪks ˈmʌns ən ˈhaʊ səkˈsɛs ɪz ˈmɛʒɚd ˈhɪr/"
       }
-     ]
-    },
-    "imagePrompt": "Photorealistic 16:9 photograph of a candidate asking a thoughtful closing question at the end of an interview, interviewer listening with visible interest and respect, office daylight, medium shot, no visible text, no logos, no watermark."
-   }
-  }
- ]
+    }
+  ]
 }

@@ -13,63 +13,64 @@
       "id": "01",
       "text": "Hi, Bloom Nails.",
       "speaker": "Amelia",
-      "ipa": "/haɪ blum neɪlz/",
+      "ipa": "/haɪ ˈblum ˈneɪlz/",
       "image": "rednote/live-lep010/01.webp",
       "sourcePanels": [
         3
       ],
       "focus": "Bloom Nails",
       "analysis": {
-        "translation": "你好，这里是 Bloom Nails 美甲店。",
+        "translation": "您好，Bloom 美甲。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — American businesses answer the phone by giving the business name first; 'Hi, Bloom Nails' is the standard salon greeting, warm and instant.",
+          "status": "shared",
+          "explanation": "Yes — answering a business line with a greeting plus the shop’s name is standard in American English and elsewhere; a slightly fuller American version is “Hi, thanks for calling Bloom Nails.”",
           "evidence": [
-            "Answering with the business name alone is the default US service pattern.",
-            "The bright, welcoming tone is part of the formula."
+            "“Hi” + business name is the normal, friendly way small American shops answer the phone; “Hello” or “Good afternoon” would sound more formal.",
+            "“Nails” in a shop name is the common American naming pattern for a nail salon (“Lucky Nails,” “Polished Nails”).",
+            "The caller is not named or greeted further; the receptionist identifies herself in the next line, which is the usual order."
           ]
         },
         "terms": [
           {
-            "term": "nails",
-            "chinese": "美甲（店）；指甲",
-            "ipa": "/neɪlz/",
-            "originalMeaning": "Plural of 'nail' (the hard cover on fingers). In shop names like 'Bloom Nails' it signals a nail salon and its manicure services.",
+            "term": "Bloom Nails",
+            "chinese": "Bloom 美甲店",
+            "ipa": "/ˈblum ˈneɪlz/",
+            "originalMeaning": "The name of a nail salon; in American shop names, “Nails” on its own signals a nail salon, the way “Cuts” signals a hair salon. Here the receptionist says it to confirm the caller has reached the right business.",
             "synonyms": [
-              "manicure services",
-              "nail care"
+              "nail salon",
+              "nail bar"
             ],
             "antonyms": [],
             "examples": [
-              "She got her nails done yesterday.",
-              "That shop only does nails, no hair."
+              "There’s a little place called Golden Nails next to the dry cleaner’s that takes walk-ins.",
+              "She booked a pedicure at Luxe Nails before the wedding."
             ],
-            "historicalEvolution": "Old English nægel meant both the body part and a metal spike; the beauty-service sense in shop names is a 20th-century salon usage."
+            "historicalEvolution": "Naming salons “[word] Nails” spread in the U.S. from the 1980s as stand-alone nail salons became common; “bloom” (to flower) is a popular brand word suggesting freshness."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/haɪ blum neɪlz/",
-          "fastIpa": "/haɪ blum neɪlz/",
-          "carefulSpeakerGuide": "HI, BLOOM NAILS",
+          "slowIpa": "/haɪ ˈblum ˈneɪlz/",
+          "fastIpa": "/haɪ ˈblum ˈneɪlz/",
+          "carefulSpeakerGuide": "HI / BLOOM NAILS",
           "fastSpeechFeatures": [
-            "A rising-then-falling service-greeting pitch makes the shop sound welcoming.",
-            "Both words of the shop name keep their stress."
+            "“Bloom Nails”: the /m/ runs straight into /n/ with no gap, so the two words form one chunk.",
+            "“Nails”: dark /l/ before the final /z/, which is voiced, giving /neɪlz/."
           ],
-          "intonationAndChunking": "Hi, / Bloom Nails ↗↘ — a welcoming business greeting.",
-          "keyDifference": "Little reduction occurs; service greetings are delivered clearly and brightly."
+          "intonationAndChunking": "Hi ↗ / Bloom NAILS ↘ — a bright rising greeting, then the business name with a falling, confident finish; the focus is the shop name.",
+          "keyDifference": "Carefully, there is a clear pause after “Hi”; fluently, receptionists run it all together as one cheerful phrase, with the pitch lifted on “Hi.”"
         },
-        "naturalSpeechIpa": "/haɪ blum neɪlz/",
         "grammar": {
-          "structure": "An elliptical greeting: salutation 'Hi' + business name as the complete answer formula.",
+          "structure": "Interjection (Hi) + vocative-like noun phrase naming the business (Bloom Nails); no verb.",
           "points": [
             {
-              "label": "Business phone formula",
-              "excerpt": "Bloom Nails",
-              "explanation": "American businesses answer with the business name alone; a fuller 'This is...' self-introduction follows in her next breath."
+              "label": "Verbless phone greeting",
+              "excerpt": "Hi, Bloom Nails.",
+              "explanation": "The full idea is “Hi, you’ve reached Bloom Nails”; on the phone the business name alone does the job, which is quicker and standard."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a smiling receptionist picking up the phone at the front desk of a bright nail salon, shelves of polish behind her, soft daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a smiling young receptionist at the front desk of a bright, airy nail salon, holding a cordless phone to her ear, shelves of colorful polish bottles and manicure stations softly blurred behind her, natural daylight from a front window; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/haɪ ˈblum ˈneɪlz/"
       }
     },
     {
@@ -85,54 +86,55 @@
       "analysis": {
         "translation": "我是 Amelia。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'This is + name' is the American phone convention for identifying yourself; a literal 'I am Amelia' on the phone sounds translated.",
+          "status": "shared",
+          "explanation": "Yes — “This is [name]” is the standard way to identify yourself on the phone in English; “I am Amelia” would sound wrong on a call.",
           "evidence": [
-            "English uses 'this' for the unseen speaker at this end of the line.",
-            "The pattern is used by receptionists and callers alike."
+            "On the phone, speakers say “This is Amelia,” not “I am Amelia” or “Here is Amelia.”",
+            "A receptionist adding her first name after the business name is routine American service practice.",
+            "The same formula is used in British English, so it is not distinctively American."
           ]
         },
         "terms": [
           {
-            "term": "This is",
-            "chinese": "（电话中）我是……",
+            "term": "This is ... (on the phone)",
+            "chinese": "（电话用语）我是……",
             "ipa": "/ðɪs ɪz/",
-            "originalMeaning": "The phone self-identification formula: 'This is + name'. The speaker points to her own voice with 'this' because the caller cannot see her.",
+            "originalMeaning": "The standard telephone formula for saying who you are; here the receptionist gives her name so the caller knows who is helping her. Literally it points to “this voice” rather than “I.”",
             "synonyms": [
-              "Speaking",
-              "It's me (only to people who know your voice)"
+              "speaking",
+              "you’ve got"
             ],
             "antonyms": [],
             "examples": [
-              "Hello, this is Dr. Lee's office.",
-              "Hi, this is Sarah from accounting."
+              "Hi, this is Dr. Patel’s office returning your call.",
+              "Hey, it’s Mike — this is my new number, by the way."
             ],
-            "historicalEvolution": "'This' as a deictic for the present speaker is ancient; the phone formula standardized in the early telephone era."
+            "historicalEvolution": "The pattern followed the spread of the telephone in the late 19th and early 20th centuries, when “I am” felt odd for an unseen voice; its exact first use is uncertain."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðɪs ɪz əˈmiljə/",
+          "slowIpa": "/ðɪs ɪz əˈmiliə/",
           "fastIpa": "/ðɪsɪz əˈmiljə/",
-          "carefulSpeakerGuide": "this is a-ME-li-a",
+          "carefulSpeakerGuide": "this is a-MEE-lee-a",
           "fastSpeechFeatures": [
-            "'This is' links into /ðɪsɪz/.",
-            "The name's stress falls on the second syllable."
+            "“This is”: the /s/ links onto the vowel of “is,” giving “thi-siz.”",
+            "“Amelia”: the unstressed /i/ before the final vowel glides to /j/, so it sounds like “a-MEEL-ya.”"
           ],
-          "intonationAndChunking": "This is Amelia ↘ — a calm falling self-introduction.",
-          "keyDifference": "Fluent delivery links 'this is' into one beat; the name itself stays fully clear."
+          "intonationAndChunking": "This is a-MEL-ia ↘ — one chunk with a fall on the name; the focus is “Amelia.”",
+          "keyDifference": "Carefully, “Amelia” has four clear syllables; fluently, “this is” is unstressed and the name compresses toward three syllables."
         },
-        "naturalSpeechIpa": "/ðɪsɪz əˈmiljə/",
         "grammar": {
-          "structure": "One clause: deictic subject 'This' + copula 'is' + name complement 'Amelia'.",
+          "structure": "Single clause: demonstrative subject (This) + linking verb (is) + proper-noun complement (Amelia).",
           "points": [
             {
-              "label": "Deictic self-reference",
+              "label": "Demonstrative subject for self-identification",
               "excerpt": "This is Amelia",
-              "explanation": "On the phone the speaker is not visible, so English uses 'this' for the voice at this end; 'I am' would be a word-for-word translation pattern."
+              "explanation": "On the phone, English uses “this” for the speaker and “that” or “who” for the other end (“Who’s this?”); “I am Amelia” is reserved for face-to-face introductions."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a receptionist at a nail salon desk introducing herself on the phone, computer screen beside her, soft daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a friendly nail salon receptionist speaking into a phone headset while glancing at an appointment book on the counter, warm natural light, polish racks blurred in the background; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðɪsɪz əˈmiljə/"
       }
     },
     {
@@ -146,318 +148,337 @@
       ],
       "focus": "Hi",
       "analysis": {
-        "translation": "你好！",
+        "translation": "嗨！",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'Hi!' is the universal casual greeting in American English, warmer and lighter than 'Hello' in everyday calls.",
+          "explanation": "Yes — a cheerful “Hi!” returning the receptionist’s greeting is natural everywhere English is spoken.",
           "evidence": [
-            "'Hi' is the default greeting between strangers in friendly service calls.",
-            "The exclamation keeps the call upbeat from the first second."
+            "“Hi” is the default informal greeting for an American caller to a shop; “Hello” would sound a bit stiffer.",
+            "Returning the greeting before stating the request is normal phone politeness."
           ]
         },
         "terms": [
           {
-            "term": "hi",
+            "term": "Hi",
             "chinese": "嗨；你好",
             "ipa": "/haɪ/",
-            "originalMeaning": "The default informal American greeting, used with strangers and friends alike in friendly contexts.",
+            "originalMeaning": "An informal greeting used with strangers and friends alike; here the caller answers the receptionist’s greeting before making her request.",
             "synonyms": [
-              "hey",
-              "hello"
+              "hello",
+              "hey"
             ],
             "antonyms": [
               "bye",
               "goodbye"
             ],
             "examples": [
-              "Hi! Come on in.",
-              "Hi, long time no see."
+              "Hi, I’m calling about the apartment you listed.",
+              "She waved and said hi to the barista."
             ],
-            "historicalEvolution": "From a Middle English attention cry 'hy'; it became the standard casual greeting in 20th-century America."
+            "historicalEvolution": "Recorded as a call for attention since Middle English; its use as an ordinary greeting became common in American English in the late 19th and early 20th centuries."
           }
         ],
         "pronunciation": {
           "slowIpa": "/haɪ/",
           "fastIpa": "/haɪ/",
-          "carefulSpeakerGuide": "HI!",
+          "carefulSpeakerGuide": "HI",
           "fastSpeechFeatures": [
-            "A single bright syllable with a rising-falling pitch.",
-            "Said with a smile, which is audible in the vowel."
+            "“Hi”: a full diphthong /aɪ/, often lengthened and pitched high to sound friendly."
           ],
-          "intonationAndChunking": "HI! ↗↘ — one warm beat of greeting.",
-          "keyDifference": "Careful and fluent forms are identical; tone does all the work."
+          "intonationAndChunking": "HI ↗↘ — a rise-fall on one syllable that sounds warm and upbeat; the whole word is the focus.",
+          "keyDifference": "There is little reduction; the difference is pitch, a flat “hi” sounds bored, while a higher, slightly drawn-out “hi!” sounds friendly."
         },
-        "naturalSpeechIpa": "/haɪ/",
         "grammar": {
-          "structure": "A standalone greeting token functioning as a complete turn.",
+          "structure": "Single interjection used as a complete turn.",
           "points": [
             {
-              "label": "Greeting token",
-              "excerpt": "Hi",
-              "explanation": "Single-word greetings open the call and set a friendly register before any business is done."
+              "label": "Interjection",
+              "excerpt": "Hi!",
+              "explanation": "A greeting word stands alone as a full utterance; no subject or verb is needed."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a young woman at home smiling into her phone with a cat sitting beside her, cozy living room, soft daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman sitting on her living-room couch, smiling as she holds a smartphone to her ear, soft afternoon window light, cozy home setting; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/haɪ/"
       }
     },
     {
       "id": "04",
       "text": "Can I book a gel manicure for Saturday?",
       "speaker": "Taylor",
-      "ipa": "/kənaɪ bʊkə dʒɛl ˈmænɪkjɚ fɔr ˈsætɚdeɪ/",
+      "ipa": "/kənaɪ ˈbʊkə ˈdʒɛl ˈmænɪˌkjʊr fɚ ˈsæɾɚˌdeɪ/",
       "image": "rednote/live-lep010/04.webp",
       "sourcePanels": [
         6
       ],
       "focus": "gel manicure",
       "analysis": {
-        "translation": "我可以预约周六做一次甲油胶美甲吗？",
+        "translation": "我想约周六做个甲油胶美甲，可以吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'book' for making an appointment and 'gel manicure' for the service are both standard American salon vocabulary.",
+          "status": "shared",
+          "explanation": "Yes — this is exactly how an American caller would ask for an appointment; “book” + service + “for” + day is natural and neutral.",
           "evidence": [
-            "'book + service + for + day' is the default appointment-request frame.",
-            "'Can I...?' asks permission politely rather than demanding a slot."
+            "“Can I book a ... for Saturday?” is the everyday way to request an appointment; “Could I” is only slightly more polite.",
+            "“book” takes the service itself as its object (book a manicure, book a haircut), with no need for “an appointment for.”",
+            "“gel manicure” is the standard American salon term; British salons often say “gel nails” or “Shellac.”",
+            "“for Saturday” (not “on Saturday”) marks the day the booking is for."
           ]
         },
         "terms": [
           {
-            "term": "book",
-            "chinese": "预约",
+            "term": "book (an appointment or service)",
+            "chinese": "预约；预订",
             "ipa": "/bʊk/",
-            "originalMeaning": "To reserve a service or appointment in advance. Here she books a manicure, not a hotel or flight, showing how general the verb is.",
+            "originalMeaning": "To arrange in advance to have a service, seat, or room at a set time; here the caller asks to reserve a manicure slot.",
             "synonyms": [
-              "reserve",
               "schedule",
+              "reserve",
               "make an appointment for"
             ],
             "antonyms": [
               "cancel",
-              "walk in (without booking)"
+              "walk in"
             ],
             "examples": [
-              "I booked a haircut for Friday.",
-              "You should book a table for Saturday night."
+              "I booked a table for six at that new taco place.",
+              "You should book your flights early if you’re traveling over Thanksgiving."
             ],
-            "historicalEvolution": "From the noun 'book': reservations were literally written into a ledger book, and the verb followed in the 19th century."
+            "historicalEvolution": "From the noun “book”: “to book” meant to enter in a book or register, and by the 19th century it meant to reserve a seat or ticket by having it written down."
           },
           {
             "term": "gel manicure",
-            "chinese": "甲油胶美甲",
-            "ipa": "/dʒɛl ˈmænɪˌkjʊr/",
-            "originalMeaning": "A manicure using gel polish cured under a UV or LED lamp, lasting two to three weeks. The salon's core service in this call.",
+            "chinese": "甲油胶美甲；光疗美甲",
+            "ipa": "/ˈdʒɛl ˈmænɪˌkjʊr/",
+            "originalMeaning": "A manicure using gel polish that is hardened under a UV or LED lamp, so it stays glossy and chip-free for two to three weeks; it is the service the caller wants.",
             "synonyms": [
               "gel nails",
-              "a gel set"
+              "shellac manicure"
             ],
             "antonyms": [
-              "regular polish manicure",
-              "acrylics"
+              "regular manicure",
+              "polish manicure"
             ],
             "examples": [
-              "She gets a gel manicure every three weeks.",
-              "A gel manicure costs more but lasts longer."
+              "A gel manicure lasts way longer than regular polish, but removal takes a while.",
+              "I got a gel manicure before vacation so I wouldn’t chip my nails at the beach."
             ],
-            "historicalEvolution": "'Manicure' comes from Latin manus (hand) + cura (care); gel polish itself is a 21st-century salon technology."
+            "historicalEvolution": "“Manicure” comes from French, from Latin “manus” (hand) + “cura” (care); gel manicures became mainstream in American salons in the 2010s."
+          },
+          {
+            "term": "for + day (a booking’s date)",
+            "chinese": "约在（某天）",
+            "ipa": "/fɚ/",
+            "originalMeaning": "“For” before a time names the date or time an arrangement is set for; here “for Saturday” is when the appointment would take place, not when the call happens.",
+            "synonyms": [
+              "on",
+              "scheduled for"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can we move the meeting to tomorrow? I’ve got it down for 10.",
+              "I made a dentist appointment for next Friday."
+            ],
+            "historicalEvolution": "This use of “for” to mark an intended time has been standard English for centuries."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/kæn aɪ bʊk ə dʒɛl ˈmænɪˌkjʊr fɔr ˈsætɚˌdeɪ/",
-          "fastIpa": "/kənaɪ bʊkə dʒɛl ˈmænɪkjɚ fɔr ˈsætɚdeɪ/",
-          "carefulSpeakerGuide": "can I BOOK a gel MAN-i-cure for SAT-ur-day?",
+          "slowIpa": "/kæn aɪ ˈbʊk ə ˈdʒɛl ˈmænɪˌkjʊr fɔr ˈsætɚˌdeɪ/",
+          "fastIpa": "/kənaɪ ˈbʊkə ˈdʒɛl ˈmænɪˌkjʊr fɚ ˈsæɾɚˌdeɪ/",
+          "carefulSpeakerGuide": "can i BOOK a GEL MAN-i-cure / for SAT-ur-day",
           "fastSpeechFeatures": [
-            "'Can I' compresses to /kənaɪ/.",
-            "The /t/ of 'Saturday' flaps: /ˈsætɚdeɪ/.",
-            "The question rises gently at the end."
+            "“Can I”: “can” weakens to /kən/ and links into “I,” giving “kuh-nai.”",
+            "“book a”: the /k/ links onto the weak article, “boo-kuh.”",
+            "“for”: weakens to /fɚ/.",
+            "“Saturday”: the /t/ is flapped, giving “SA-der-day.”"
           ],
-          "intonationAndChunking": "Can I book / a gel manicure / for Saturday? ↗ — request, service, then day.",
-          "keyDifference": "Fluent delivery shrinks 'can I' and flaps 'Saturday'; careful delivery separates every word."
+          "intonationAndChunking": "Can I book a GEL manicure / for SATurday? ↗ — a yes/no question rising at the end; the focus is the service “gel manicure” and the day “Saturday.”",
+          "keyDifference": "Carefully, “can” and “for” keep full vowels and “Saturday” has a clear /t/; fluently, they reduce to /kən/ and /fɚ/ and the /t/ becomes a flap."
         },
-        "naturalSpeechIpa": "/kənaɪ bʊkə dʒɛl ˈmænɪkjɚ fɔr ˈsætɚdeɪ/",
         "grammar": {
-          "structure": "A permission question: modal 'Can' + subject 'I' + verb 'book' + object 'a gel manicure' + time phrase 'for Saturday'.",
+          "structure": "Yes/no question: modal (Can) + subject (I) + verb (book) + object noun phrase (a gel manicure) + time prepositional phrase (for Saturday).",
           "points": [
             {
-              "label": "Appointment frame",
-              "excerpt": "book a gel manicure for Saturday",
-              "explanation": "'Book + service + for + day' packs the whole request into one phrase; 'for' introduces the target day."
+              "label": "Modal “can” for a request",
+              "excerpt": "Can I book",
+              "explanation": "“Can I” asks permission or availability; it is the everyday choice, while “Could I” is a touch more polite and “May I” sounds formal on a casual salon call."
             },
             {
-              "label": "Polite 'Can I'",
-              "excerpt": "Can I book",
-              "explanation": "'Can I' asks whether the booking is possible and acceptable, softer than a bare imperative."
+              "label": "Prepositional phrase of intended time",
+              "excerpt": "for Saturday",
+              "explanation": "“For” names the date of the planned appointment; “on Saturday” is also possible but “for” makes it clear the booking is for that day."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a woman at home on the phone booking a nail appointment, looking at her own fingernails, cozy room, soft daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman at a kitchen table holding her phone to her ear and looking at her bare fingernails, a wall calendar softly blurred behind her, bright natural morning light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kənaɪ ˈbʊkə ˈdʒɛl ˈmænɪˌkjʊr fɚ ˈsæɾɚˌdeɪ/"
       }
     },
     {
       "id": "05",
       "text": "I'm pretty flexible on time.",
       "speaker": "Taylor",
-      "ipa": "/aɪm ˈprɪɾi ˈflɛksəbəl ɑn taɪm/",
+      "ipa": "/aɪm ˈprɪɾi ˈflɛksəbl̩ ɑn ˈtaɪm/",
       "image": "rednote/live-lep010/05.webp",
       "sourcePanels": [
         7
       ],
       "focus": "flexible on time",
       "analysis": {
-        "translation": "我时间上比较灵活，什么时候都行。",
+        "translation": "我时间上挺灵活的。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'pretty flexible' is a very American combination: 'pretty' softens the claim and 'flexible on time' tells the salon any slot will do.",
+          "status": "shared",
+          "explanation": "Yes — natural, friendly wording for telling a business any time slot is fine; “I’m pretty flexible on timing” and “I’m flexible with time” are equally common.",
           "evidence": [
-            "'pretty' as a degree adverb meaning 'fairly' is characteristic of American speech.",
-            "'flexible on + topic' is the standard way to say you are easygoing about something."
+            "“flexible on time” is a common collocation in scheduling; “on” marks the area in which you are flexible (flexible on price, flexible on dates).",
+            "“pretty” as a softening intensifier (“fairly, quite”) is very frequent in casual American speech.",
+            "Volunteering flexibility right after the request is a polite way to make booking easier."
           ]
         },
         "terms": [
           {
-            "term": "flexible",
-            "chinese": "灵活的；好商量的",
-            "ipa": "/ˈflɛksəbəl/",
-            "originalMeaning": "Able to change or adapt easily. About time, it means she can accept whatever appointment slot is offered.",
+            "term": "flexible on time",
+            "chinese": "时间上可以灵活安排",
+            "ipa": "/ˈflɛksəbəl ɑn ˈtaɪm/",
+            "originalMeaning": "Able to accept a range of times rather than needing a specific one; here the caller tells the salon any slot on Saturday will work. “Flexible on” + noun can name any negotiable area.",
             "synonyms": [
-              "easygoing (about time)",
-              "adaptable",
-              "open"
+              "open on timing",
+              "easygoing about the time",
+              "free all day"
             ],
             "antonyms": [
-              "rigid",
-              "set in stone",
-              "inflexible"
+              "tied to a specific time",
+              "on a tight schedule"
             ],
             "examples": [
-              "My schedule is pretty flexible this week.",
-              "They're flexible on the price."
+              "We’re flexible on dates, so just send me whatever weekend works for you.",
+              "The seller says she’s flexible on price if we can close quickly."
             ],
-            "historicalEvolution": "From Latin flexibilis, 'able to be bent'; the figurative 'adaptable' sense grew in the 19th century."
+            "historicalEvolution": "“Flexible” (from Latin “flectere,” to bend) first meant physically bendable; the figurative sense “adaptable” dates from the 17th century."
           },
           {
-            "term": "pretty",
-            "chinese": "相当；挺（程度副词）",
+            "term": "pretty (adverb)",
+            "chinese": "相当；挺",
             "ipa": "/ˈprɪti/",
-            "originalMeaning": "As an adverb, 'pretty' means 'fairly, quite'. It softens 'flexible' from an absolute claim to a friendly approximation.",
+            "originalMeaning": "An informal adverb meaning “fairly” or “quite,” softening or mildly strengthening an adjective; here it makes “flexible” sound relaxed and modest.",
             "synonyms": [
               "fairly",
               "quite",
               "rather"
             ],
             "antonyms": [
-              "extremely",
-              "completely"
+              "not very",
+              "barely"
             ],
             "examples": [
-              "The soup is pretty good.",
-              "I'm pretty sure I locked the door."
+              "The movie was pretty good, but the ending dragged.",
+              "Traffic is pretty light this early in the morning."
             ],
-            "historicalEvolution": "Old English prættig meant 'crafty'; the adjective became 'attractive', and the softening adverb use is a later conversational development."
+            "historicalEvolution": "The adverb use of “pretty” (“moderately”) dates from the 16th century and has long been common in informal speech."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm ˈprɪti ˈflɛksəbəl ɑn taɪm/",
-          "fastIpa": "/aɪm ˈprɪɾi ˈflɛksəbəl ɑn taɪm/",
-          "carefulSpeakerGuide": "I'm PRET-ty FLEX-i-ble on TIME",
+          "slowIpa": "/aɪm ˈprɪti ˈflɛksəbəl ɑn ˈtaɪm/",
+          "fastIpa": "/aɪm ˈprɪɾi ˈflɛksəbl̩ ɑn ˈtaɪm/",
+          "carefulSpeakerGuide": "i’m PRET-ty FLEX-i-ble / on TIME",
           "fastSpeechFeatures": [
-            "The /t/ of 'pretty' flaps to /ɾ/ in American speech.",
-            "'on' is a weak /ɑn/ before the stressed 'time'."
+            "“pretty”: the /t/ is flapped, “PRID-dee.”",
+            "“flexible”: the last syllable becomes a syllabic /l̩/, “FLEX-ih-bl.”",
+            "“flexible on”: the /l/ links straight into “on.”"
           ],
-          "intonationAndChunking": "I'm pretty flexible / on TIME ↘ — the offer of openness lands on 'time'.",
-          "keyDifference": "Fluent delivery flaps 'pretty' and lightens 'on'; careful delivery keeps both crisp."
+          "intonationAndChunking": "I’m pretty FLEXible on time ↘ — one chunk with the main stress on “flexible” and a gentle fall; the focus is the speaker’s flexibility.",
+          "keyDifference": "Carefully, “pretty” has a clear /t/ and “flexible” three full syllables; fluently, the /t/ flaps and “-ible” shrinks to a syllabic /l/."
         },
-        "naturalSpeechIpa": "/aɪm ˈprɪɾi ˈflɛksəbəl ɑn taɪm/",
         "grammar": {
-          "structure": "One clause: subject 'I' + contracted copula + adjective phrase 'pretty flexible' + topic phrase 'on time'.",
+          "structure": "Single clause: subject (I) + linking verb (’m) + adjective phrase (pretty flexible) + prepositional phrase limiting the adjective (on time).",
           "points": [
             {
-              "label": "Degree adverb 'pretty'",
-              "excerpt": "pretty flexible",
-              "explanation": "'Pretty' modifies the adjective as a downtoner: flexible enough to be helpful, without promising anything at all."
+              "label": "Adjective + prepositional complement",
+              "excerpt": "flexible on time",
+              "explanation": "“On” introduces the area in which the speaker is flexible; “flexible about time” or “with time” also work, but “on” is the usual choice in scheduling and negotiating."
             },
             {
-              "label": "Topic preposition 'on'",
-              "excerpt": "flexible on time",
-              "explanation": "'On' marks the subject matter of the flexibility — the same 'on' as in 'flexible on price' or 'strict on rules'."
+              "label": "Degree adverb",
+              "excerpt": "pretty flexible",
+              "explanation": "“Pretty” softens the claim (“fairly flexible”), which sounds more relaxed and natural than an absolute “I’m flexible.”"
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a relaxed woman on the phone at home waving a hand to show she is easy about scheduling, cat nearby, soft daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a relaxed young woman on a sofa talking on her phone with an open, nearly empty weekend planner on her lap, a casual shrug and easy smile, soft afternoon light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪm ˈprɪɾi ˈflɛksəbl̩ ɑn ˈtaɪm/"
       }
     },
     {
       "id": "06",
       "text": "Sure!",
       "speaker": "Amelia",
-      "ipa": "/ʃʊr/",
+      "ipa": "/ʃɚ/",
       "image": "rednote/live-lep010/06.webp",
       "sourcePanels": [
         10
       ],
       "focus": "Sure",
       "analysis": {
-        "translation": "当然可以！",
+        "translation": "好的！",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — 'Sure!' is the warm, instant American service-industry yes, more enthusiastic than a flat 'yes'.",
+          "explanation": "Yes — a bright “Sure!” as a yes to a request is characteristically American; British service staff more often say “Of course” or “Yes, no problem.”",
           "evidence": [
-            "Salon and shop staff answer requests with 'Sure!' by default.",
-            "The exclamation promises willingness, not just permission."
+            "“Sure” as a one-word agreement is extremely common in American service talk.",
+            "The exclamation reflects the upbeat, friendly tone American receptionists use.",
+            "It signals willingness and moves the call forward to the receptionist’s questions."
           ]
         },
         "terms": [
           {
-            "term": "sure",
-            "chinese": "当然；没问题",
+            "term": "Sure",
+            "chinese": "好的；没问题",
             "ipa": "/ʃʊr/",
-            "originalMeaning": "As a response, 'Sure!' means 'of course, gladly'. It accepts the request before the details are worked out.",
+            "originalMeaning": "An informal yes meaning “certainly, happy to”; here the receptionist agrees to set up the booking.",
             "synonyms": [
               "of course",
               "absolutely",
-              "certainly"
+              "no problem"
             ],
             "antonyms": [
-              "no way",
-              "unfortunately not"
+              "no",
+              "sorry, we can’t"
             ],
             "examples": [
-              "Sure, I can do that.",
-              "Can you hold this for me? — Sure!"
+              "“Can you send me that file?” “Sure, give me a sec.”",
+              "Sure, I can pick up the kids today."
             ],
-            "historicalEvolution": "From Latin securus, 'free from care'; the hearty agreement sense is a modern conversational development."
+            "historicalEvolution": "“Sure” as an adverb meaning “certainly” is old in English, but its use as a standalone reply of agreement is especially associated with American English from the 19th century."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ʃʊr/",
-          "fastIpa": "/ʃʊr/",
-          "carefulSpeakerGuide": "SURE!",
+          "fastIpa": "/ʃɚ/",
+          "carefulSpeakerGuide": "SURE",
           "fastSpeechFeatures": [
-            "A single warm syllable with a rising-falling pitch.",
-            "The rhotic /r/ is fully pronounced, as in General American."
+            "“Sure”: in quick American speech the vowel often merges with the /r/, giving /ʃɚ/, “shur.”"
           ],
-          "intonationAndChunking": "SURE! ↗↘ — one beat of willing agreement.",
-          "keyDifference": "Careful and fluent forms are the same; enthusiasm is carried by pitch."
+          "intonationAndChunking": "SURE ↘ — a single high, falling word that sounds cheerful; the whole word is the focus.",
+          "keyDifference": "Carefully, /ʃʊr/ keeps a rounded vowel before the /r/; fluently it collapses to an r-colored /ʃɚ/."
         },
-        "naturalSpeechIpa": "/ʃʊr/",
         "grammar": {
-          "structure": "A standalone response token functioning as a complete turn.",
+          "structure": "Single adverb used as a complete reply.",
           "points": [
             {
-              "label": "Agreement token",
-              "excerpt": "Sure",
-              "explanation": "Single-word agreements like 'Sure' accept the proposal and keep the service exchange moving."
+              "label": "Response word",
+              "excerpt": "Sure!",
+              "explanation": "A one-word reply stands for “Sure, I can book that”; the rest is understood from the caller’s request."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a salon receptionist smiling and nodding at her booking screen while answering a customer, bright salon interior, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a cheerful nail salon receptionist nodding with the phone to her ear while opening a booking screen on a tablet at the front desk, bright natural light, polish displays blurred behind her; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʃɚ/"
       }
     },
     {
       "id": "07",
       "text": "Do you have any gel on right now that needs to come off?",
       "speaker": "Amelia",
-      "ipa": "/dəjə hæv ˈɛni dʒɛl ɑn raɪt naʊ ðət nidz tə kʌm ɔf/",
+      "ipa": "/dəjə hæv ˈɛni ˈdʒɛl ɑn raɪʔ ˈnaʊ ðət ˈnidz tə kʌˈmɔf/",
       "image": "rednote/live-lep010/07.webp",
       "sourcePanels": [
         11,
@@ -465,91 +486,120 @@
       ],
       "focus": "come off",
       "analysis": {
-        "translation": "你现在指甲上有需要卸掉的甲油胶吗？",
+        "translation": "你现在指甲上有甲油胶需要卸掉吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is the standard question a US nail salon asks before booking, because existing gel must be removed first; 'come off' is the natural verb for removal.",
+          "status": "shared",
+          "explanation": "Yes — this is natural salon English; “have ... on” for something worn and “come off” for removal are everyday phrasing.",
           "evidence": [
-            "'have gel on' uses 'on' for something worn on the nails.",
-            "Salons ask this to plan time for removal, a routine part of US bookings."
+            "“have any gel on” uses “have ... on” for something worn on the body (have makeup on, have a hat on).",
+            "“needs to come off” uses the intransitive phrasal verb, the normal way to talk about removing polish, a cast, or bandages.",
+            "The relative clause “that needs to come off” is placed after “right now,” away from “gel,” which is normal in speech to keep the question flowing.",
+            "“right now” is the usual conversational way to say “currently.”"
           ]
         },
         "terms": [
           {
             "term": "come off",
             "chinese": "卸掉；脱落",
-            "ipa": "/kʌm ɔf/",
-            "originalMeaning": "To be removed or detach from a surface. Here the old gel polish must come off before a new set is applied.",
+            "ipa": "/ˌkʌm ˈɔf/",
+            "originalMeaning": "To be removed or become detached from a surface; here it asks whether old gel polish must be taken off before the new manicure.",
             "synonyms": [
               "be removed",
-              "come away",
-              "be taken off"
+              "be taken off",
+              "peel off"
             ],
             "antonyms": [
               "go on",
-              "be applied"
+              "stay on"
             ],
             "examples": [
-              "This sticker won't come off.",
-              "The old paint came off in strips."
+              "This sticker won’t come off no matter how hard I scrub.",
+              "The cast comes off next week, and then I start physical therapy."
             ],
-            "historicalEvolution": "A path phrasal verb from 'come' + 'off' (away from a surface), in use for centuries; the salon-removal sense is its everyday modern application."
+            "historicalEvolution": "“Come off” in the sense “become detached” has been in use since Middle English; it is a transparent combination of “come” and “off.”"
           },
           {
-            "term": "gel",
-            "chinese": "（美甲）甲油胶",
-            "ipa": "/dʒɛl/",
-            "originalMeaning": "Short for gel polish: a thick polish cured hard under a lamp. 'Do you have any gel on' asks whether her nails currently carry it.",
+            "term": "have something on",
+            "chinese": "身上戴着／涂着（某物）",
+            "ipa": "/ˈhæv ... ˈɑn/",
+            "originalMeaning": "To be wearing something, such as clothing, makeup, or nail polish; here it asks whether the caller is currently wearing gel polish.",
             "synonyms": [
-              "gel polish",
-              "shellac (a brand-derived term)"
+              "be wearing",
+              "have on"
             ],
             "antonyms": [
-              "regular polish"
+              "have nothing on",
+              "be bare"
             ],
             "examples": [
-              "Do you want gel or regular polish?",
-              "Gel lasts about three weeks on her nails."
+              "I didn’t recognize her — she had sunglasses and a hat on.",
+              "Do you have sunscreen on? It’s brutal out there."
             ],
-            "historicalEvolution": "Shortened from 'gelatin' (Latin gelare, 'to freeze'); the nail product borrowed the name for its jelly-like uncured texture."
+            "historicalEvolution": "Using “on” for what is worn on the body goes back to Old English; “have ... on” is a long-standing idiomatic combination."
+          },
+          {
+            "term": "right now",
+            "chinese": "现在；目前",
+            "ipa": "/ˌraɪt ˈnaʊ/",
+            "originalMeaning": "At this moment or currently; here it means “on your nails at the moment.”",
+            "synonyms": [
+              "currently",
+              "at the moment"
+            ],
+            "antonyms": [
+              "later",
+              "before"
+            ],
+            "examples": [
+              "I can’t talk right now — I’m driving.",
+              "Gas is really expensive right now."
+            ],
+            "historicalEvolution": "“Right” as an intensifier meaning “exactly” is old; “right now” has been common in American speech since the 19th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/də jə hæv ˈɛni dʒɛl ɑn raɪt naʊ ðət nidz tə kʌm ɔf/",
-          "fastIpa": "/dəjə hæv ˈɛni dʒɛl ɑn raɪt naʊ ðət nidz tə kʌm ɔf/",
-          "carefulSpeakerGuide": "do you HAVE an-y GEL on right NOW that needs to come OFF?",
+          "slowIpa": "/du ju hæv ˈɛni ˈdʒɛl ɑn raɪt ˈnaʊ ðæt ˈnidz tə kʌm ˈɔf/",
+          "fastIpa": "/dəjə hæv ˈɛni ˈdʒɛl ɑn raɪʔ ˈnaʊ ðət ˈnidz tə kʌˈmɔf/",
+          "carefulSpeakerGuide": "do you have AN-y GEL on / right NOW / that NEEDS to come OFF",
           "fastSpeechFeatures": [
-            "'Do you' reduces to /dəjə/.",
-            "'that' in the relative clause weakens to /ðət/.",
-            "The question rises slightly on 'off'."
+            "“Do you”: reduces to “duh-yuh,” /dəjə/.",
+            "“right now”: the /t/ is a glottal stop before /n/, “rai’ now.”",
+            "“that”: weak form /ðət/.",
+            "“to”: weak /tə/.",
+            "“come off”: the /m/ links into “off,” “kuh-MOFF.”"
           ],
-          "intonationAndChunking": "Do you have any gel on right now / that needs to come OFF? ↗ — the check, then the removal condition.",
-          "keyDifference": "Fluent delivery shrinks 'do you' and the relative 'that'; careful delivery gives them full forms."
+          "intonationAndChunking": "Do you have any GEL on right now ↗ / that needs to come OFF? ↗ — a yes/no question that rises at the end; the focus is “gel” and “off.”",
+          "keyDifference": "Carefully, “do you,” “that,” and “to” keep full vowels and the words are separated; fluently they shrink to weak forms, the /t/ in “right” becomes a glottal stop, and “come off” links into one unit."
         },
-        "naturalSpeechIpa": "/dəjə hæv ˈɛni dʒɛl ɑn raɪt naʊ ðət nidz tə kʌm ɔf/",
         "grammar": {
-          "structure": "A yes/no question with a relative clause: 'Do you have any gel on right now' + 'that needs to come off' modifying 'gel'.",
+          "structure": "Yes/no question: auxiliary (Do) + subject (you) + verb (have) + object (any gel) + particle (on) + time adverbial (right now) + relative clause modifying “gel” (that needs to come off).",
           "points": [
             {
-              "label": "Relative clause",
-              "excerpt": "that needs to come off",
-              "explanation": "The clause 'that needs to come off' restricts which gel she means — only gel currently on the nails and due for removal."
+              "label": "Phrasal verb with separated particle",
+              "excerpt": "have any gel on",
+              "explanation": "“Have ... on” splits around its object; “any” is used because this is a question about whether there is some gel at all."
             },
             {
-              "label": "'have on' for wearing",
-              "excerpt": "have any gel on",
-              "explanation": "'Have + substance + on' describes something currently worn or applied to the body."
+              "label": "Relative clause separated from its head",
+              "excerpt": "that needs to come off",
+              "explanation": "The clause modifies “gel” but comes after “on right now”; speakers move a long modifier to the end so the main question is complete first. “Needs” is singular to agree with uncountable “gel.”"
+            },
+            {
+              "label": "Intransitive phrasal verb",
+              "excerpt": "come off",
+              "explanation": "“Come off” has no object: the gel is what comes off, which avoids saying who removes it (compare “that we need to take off”)."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a salon receptionist on the phone glancing at a client's nail photos on her screen, bright salon, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a woman’s hand with chipped, grown-out pink gel polish resting on a salon table beside a small bowl of cotton pads and acetone, a nail technician’s hands about to start removal, soft natural light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dəjə hæv ˈɛni ˈdʒɛl ɑn raɪʔ ˈnaʊ ðət ˈnidz tə kʌˈmɔf/"
       }
     },
     {
       "id": "08",
       "text": "Yeah, just gel polish on my natural nails.",
       "speaker": "Taylor",
-      "ipa": "/jæ dʒʌst dʒɛl ˈpɑlɪʃ ɑn maɪ ˈnætʃrəl neɪlz/",
+      "ipa": "/jæ dʒʌs ˈdʒɛl ˈpɑlɪʃ ɑn mə ˈnætʃrəl ˈneɪlz/",
       "image": "rednote/live-lep010/08.webp",
       "sourcePanels": [
         14,
@@ -557,156 +607,182 @@
       ],
       "focus": "natural nails",
       "analysis": {
-        "translation": "嗯，就是我自己的本甲上涂的甲油胶。",
+        "translation": "有，就是自己指甲上涂了甲油胶。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'natural nails' is the standard salon term for one's own nails without tips or acrylics, and the fragment answer is normal dialogue ellipsis.",
+          "status": "shared",
+          "explanation": "Yes — natural, clipped answer; “gel polish” and “natural nails” are the standard American salon terms.",
           "evidence": [
-            "'Yeah' is the casual American yes, matching the friendly tone of the call.",
-            "'just' limits the answer: nothing but gel polish."
+            "“Yeah” is the normal casual yes in American conversation.",
+            "“just” means “only,” signaling there is nothing more complicated on the nails.",
+            "“natural nails” is the salon term for one’s own nails, as opposed to extensions or acrylics.",
+            "The fragment drops “I have,” which is normal in a quick answer."
           ]
         },
         "terms": [
           {
             "term": "natural nails",
             "chinese": "本甲；真甲",
-            "ipa": "/ˈnætʃərəl neɪlz/",
-            "originalMeaning": "One's own real nails, with no extensions, tips, or acrylic overlay. She clarifies the gel sits directly on her real nails.",
+            "ipa": "/ˈnætʃərəl ˈneɪlz/",
+            "originalMeaning": "Your own nails, with no artificial tips, acrylics, or extensions; here the caller tells the salon the gel is on her real nails.",
             "synonyms": [
-              "my own nails",
-              "real nails"
+              "real nails",
+              "own nails"
             ],
             "antonyms": [
-              "extensions",
+              "fake nails",
               "acrylics",
-              "tips"
+              "extensions"
             ],
             "examples": [
-              "I prefer polish on my natural nails.",
-              "Her natural nails are strong enough for gel."
+              "She grew out her natural nails after years of wearing acrylics.",
+              "Builder gel can help protect weak natural nails."
             ],
-            "historicalEvolution": "'Natural' from Latin naturalis; the salon contrast between natural nails and artificial enhancements is a modern industry distinction."
+            "historicalEvolution": "The salon phrase became common as artificial nails spread in the late 20th century and a term was needed for the real thing."
           },
           {
             "term": "gel polish",
             "chinese": "甲油胶",
-            "ipa": "/dʒɛl ˈpɑlɪʃ/",
-            "originalMeaning": "The gel product itself, as opposed to regular air-dry polish. She names exactly what is on her nails.",
+            "ipa": "/ˈdʒɛl ˈpɑlɪʃ/",
+            "originalMeaning": "Nail polish made of a gel that hardens under a UV or LED lamp and must be soaked off; here it is what the caller has on now.",
             "synonyms": [
               "gel",
-              "shellac (brand-derived)"
+              "shellac"
             ],
             "antonyms": [
               "regular polish",
-              "lacquer"
+              "nail lacquer"
             ],
             "examples": [
-              "Gel polish needs a lamp to cure.",
-              "She chose a pale pink gel polish."
+              "Gel polish doesn’t chip, but you shouldn’t peel it off yourself.",
+              "I switched to gel polish because regular polish never lasts more than three days on me."
             ],
-            "historicalEvolution": "'Polish' comes from Latin polire, 'to make smooth or shiny'; the gel variety is a 21st-century product."
+            "historicalEvolution": "“Polish” for nail varnish dates from the early 20th century; gel polish became widespread in the 2010s."
+          },
+          {
+            "term": "just (only)",
+            "chinese": "只是；仅仅",
+            "ipa": "/dʒʌst/",
+            "originalMeaning": "Only or simply, limiting something to what is named; here it reassures the receptionist that there is nothing beyond plain gel polish.",
+            "synonyms": [
+              "only",
+              "simply",
+              "merely"
+            ],
+            "antonyms": [
+              "also",
+              "plus"
+            ],
+            "examples": [
+              "I’ll just have a coffee, thanks.",
+              "It’s just a scratch — I’m fine."
+            ],
+            "historicalEvolution": "From Latin “justus” (right, exact); the sense “only, merely” developed in English by the 17th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/jæ dʒʌst dʒɛl ˈpɑlɪʃ ɑn maɪ ˈnætʃərəl neɪlz/",
-          "fastIpa": "/jæ dʒʌst dʒɛl ˈpɑlɪʃ ɑn maɪ ˈnætʃrəl neɪlz/",
-          "carefulSpeakerGuide": "YEAH, just gel POL-ish on my NAT-ur-al NAILS",
+          "slowIpa": "/jæ dʒʌst ˈdʒɛl ˈpɑlɪʃ ɑn maɪ ˈnætʃərəl ˈneɪlz/",
+          "fastIpa": "/jæ dʒʌs ˈdʒɛl ˈpɑlɪʃ ɑn mə ˈnætʃrəl ˈneɪlz/",
+          "carefulSpeakerGuide": "YEAH / just GEL POL-ish / on my NAT-ur-al NAILS",
           "fastSpeechFeatures": [
-            "'natural' compresses to /ˈnætʃrəl/ in fluent speech.",
-            "'Yeah' is a relaxed falling opener."
+            "“just gel”: the /t/ drops between /s/ and /dʒ/, “jus gel.”",
+            "“my”: can weaken to /mə/ when unstressed.",
+            "“natural”: often two syllables, /ˈnætʃrəl/, “NATCH-rul.”",
+            "“polish on”: /ʃ/ links into “on.”"
           ],
-          "intonationAndChunking": "Yeah, / just gel polish / on my natural NAILS ↘ — a precise, falling answer.",
-          "keyDifference": "Fluent delivery trims 'natural' to two syllables; careful delivery gives it three."
+          "intonationAndChunking": "YEAH ↘ / just GEL polish / on my NATural nails ↘ — three chunks; the focus is “gel” and “natural.”",
+          "keyDifference": "Carefully, “just” keeps its /t/ and “natural” has three syllables; fluently, the /t/ drops, “my” weakens, and “natural” compresses to two syllables."
         },
-        "naturalSpeechIpa": "/jæ dʒʌst dʒɛl ˈpɑlɪʃ ɑn maɪ ˈnætʃrəl neɪlz/",
         "grammar": {
-          "structure": "An elliptical answer: '(I have) just gel polish on my natural nails', with the verb phrase supplied by the question.",
+          "structure": "Response word (Yeah) + verbless noun phrase (just gel polish) + prepositional phrase of location (on my natural nails).",
           "points": [
             {
-              "label": "Limiting 'just'",
-              "excerpt": "just gel polish",
-              "explanation": "'Just' means 'only, nothing more than' — it rules out extensions before she says so explicitly."
+              "label": "Ellipsis in an answer",
+              "excerpt": "just gel polish on my natural nails",
+              "explanation": "The subject and verb (“I have”) are dropped because the question supplies them; spoken answers often keep only the new information."
             },
             {
-              "label": "Answer ellipsis",
-              "excerpt": "gel polish on my natural nails",
-              "explanation": "Dialogue answers drop the repeated verb; the receptionist's question supplies 'have ... on'."
+              "label": "Focusing adverb",
+              "excerpt": "just gel polish",
+              "explanation": "“Just” limits the answer to gel polish alone, implying no extensions or extra work."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a woman holding her manicured hand up while talking on the phone at home, soft daylight, medium close-up, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a young woman’s hand holding a smartphone to her ear, her short natural nails painted in glossy nude gel polish, cozy apartment softly blurred behind, warm window light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jæ dʒʌs ˈdʒɛl ˈpɑlɪʃ ɑn mə ˈnætʃrəl ˈneɪlz/"
       }
     },
     {
       "id": "09",
       "text": "No extensions.",
       "speaker": "Taylor",
-      "ipa": "/noʊ ɪkˈstɛnʃənz/",
+      "ipa": "/noʊ ɪkˈstɛnʃn̩z/",
       "image": "rednote/live-lep010/09.webp",
       "sourcePanels": [
         16
       ],
       "focus": "extensions",
       "analysis": {
-        "translation": "没有做延长甲。",
+        "translation": "没做延长。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — in US salons 'extensions' unambiguously means added artificial nail length; the two-word answer is normal service-call shorthand.",
+          "status": "shared",
+          "explanation": "Yes — a natural clipped follow-up; “extensions” is the standard salon word for artificial length added to nails.",
           "evidence": [
-            "The salon context makes the bare noun phrase complete.",
-            "'No + noun' is the standard clipped negative answer."
+            "“No” + plural noun is the usual compact way to rule something out in speech.",
+            "“extensions” in salon talk means added artificial length (nail or hair extensions), not a deadline extension.",
+            "It completes the previous line, so no verb is needed."
           ]
         },
         "terms": [
           {
-            "term": "extensions",
-            "chinese": "延长甲；接的甲片",
+            "term": "extensions (nail extensions)",
+            "chinese": "延长甲",
             "ipa": "/ɪkˈstɛnʃənz/",
-            "originalMeaning": "Artificial length added to natural nails, by tips or sculpted gel/acrylic. She confirms she has none, so removal will be quick.",
+            "originalMeaning": "Artificial pieces or material added to make something longer, especially nails or hair; here the caller says she has no artificial nail length.",
             "synonyms": [
-              "nail tips",
-              "artificial nails"
+              "acrylics",
+              "tips",
+              "fake nails"
             ],
             "antonyms": [
               "natural nails"
             ],
             "examples": [
-              "She gets extensions every month.",
-              "Extensions cost more than a basic manicure."
+              "She gets hair extensions every few months for extra volume.",
+              "Gel extensions look natural but need fills every couple of weeks."
             ],
-            "historicalEvolution": "From Latin extendere, 'to stretch out'; the beauty sense of added hair or nails is a 20th-century salon term."
+            "historicalEvolution": "“Extension” comes from Latin “extendere” (to stretch out); the beauty sense of added hair or nail length is late 20th century."
           }
         ],
         "pronunciation": {
           "slowIpa": "/noʊ ɪkˈstɛnʃənz/",
-          "fastIpa": "/noʊ ɪkˈstɛnʃənz/",
+          "fastIpa": "/noʊ ɪkˈstɛnʃn̩z/",
           "carefulSpeakerGuide": "no ex-TEN-sions",
           "fastSpeechFeatures": [
-            "Stress falls on the middle syllable '-ten-'.",
-            "The answer is clipped and final, closing the topic."
+            "“extensions”: the final syllable becomes a syllabic /n̩/, “ex-TEN-shnz.”",
+            "“No extensions”: the vowel of “no” glides into the unstressed /ɪ/ of “ex-” without a break."
           ],
-          "intonationAndChunking": "No ex-TEN-sions ↘ — a short falling clarification.",
-          "keyDifference": "Careful and fluent forms coincide; the phrase is already minimal."
+          "intonationAndChunking": "No exTENsions ↘ — one chunk with a fall; the focus is “extensions.”",
+          "keyDifference": "Carefully, “-sions” has a clear vowel; fluently, it shrinks to a syllabic /n/."
         },
-        "naturalSpeechIpa": "/noʊ ɪkˈstɛnʃənz/",
         "grammar": {
-          "structure": "A negative noun-phrase fragment answering the implied question about what is on her nails.",
+          "structure": "Verbless noun phrase: determiner (No) + plural noun (extensions).",
           "points": [
             {
-              "label": "Fragment answer",
-              "excerpt": "No extensions",
-              "explanation": "The fragment works because the question set up the frame: '(I have) no extensions (on)'. Nothing more is needed."
+              "label": "“No” + noun (verbless negative)",
+              "excerpt": "No extensions.",
+              "explanation": "Short for “I don’t have any extensions”; “no” before a noun negates its existence compactly, which suits a quick add-on remark."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a woman shaking her head slightly while showing her short natural nails during a phone call at home, soft daylight, medium close-up, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up comparison on a salon table of a woman’s short natural nails with neat gel polish next to a tray of unused long artificial nail tips, soft natural light, shallow depth of field; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/noʊ ɪkˈstɛnʃn̩z/"
       }
     },
     {
       "id": "10",
       "text": "Got it.",
       "speaker": "Amelia",
-      "ipa": "/ɡɑɾɪt/",
+      "ipa": "/ˈɡɑɾɪʔ/",
       "image": "rednote/live-lep010/10.webp",
       "sourcePanels": [
         18
@@ -715,157 +791,176 @@
       "analysis": {
         "translation": "明白了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Got it' is the default American service-industry acknowledgment: message received and noted.",
+          "status": "shared",
+          "explanation": "Yes — “Got it” is the standard quick acknowledgment in American service talk, also common in British English.",
           "evidence": [
-            "Receptionists, waiters, and support agents all confirm details with 'Got it'.",
-            "It promises the information has been registered, not just heard."
+            "“Got it” means “I understand / noted,” shorter and more casual than “I understand.”",
+            "The dropped subject (“I’ve got it”) is normal in this fixed phrase.",
+            "Receptionists use it to confirm information before moving on."
           ]
         },
         "terms": [
           {
-            "term": "got it",
-            "chinese": "听懂了；记下了",
-            "ipa": "/ɡɑt ɪt/",
-            "originalMeaning": "Understood and noted. The receptionist confirms she has registered the no-extensions detail.",
+            "term": "Got it",
+            "chinese": "明白了；知道了",
+            "ipa": "/ˈɡɑt ɪt/",
+            "originalMeaning": "An informal way to say you understand or have noted something; here the receptionist confirms she has noted “gel, no extensions.”",
             "synonyms": [
               "understood",
-              "noted",
-              "I see"
+              "okay",
+              "noted"
             ],
             "antonyms": [
-              "I'm confused",
-              "come again?"
+              "I’m not following",
+              "sorry, what?"
             ],
             "examples": [
-              "Got it, see you at three.",
-              "Okay, got it — no extensions."
+              "“Turn left at the gas station.” “Got it.”",
+              "Got it — I’ll send the report by Friday."
             ],
-            "historicalEvolution": "From 'get' in its 'receive, understand' sense; the clipped formula '(I) got it' is a 20th-century conversational staple."
+            "historicalEvolution": "From “I’ve got it,” using “get” in the sense “understand,” recorded since the 19th century; the clipped form spread widely in 20th-century speech."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɡɑt ɪt/",
-          "fastIpa": "/ɡɑɾɪt/",
+          "slowIpa": "/ˈɡɑt ɪt/",
+          "fastIpa": "/ˈɡɑɾɪʔ/",
           "carefulSpeakerGuide": "GOT it",
           "fastSpeechFeatures": [
-            "The /t/ of 'got' flaps into 'it': /ɡɑɾɪt/.",
-            "One brisk beat signals efficient acknowledgment."
+            "“Got it”: the first /t/ is flapped before the vowel, “GAH-dit.”",
+            "“it”: the final /t/ is often a glottal stop, “GAH-di’.”"
           ],
-          "intonationAndChunking": "GOT it ↘ — a crisp falling confirmation.",
-          "keyDifference": "Fluent delivery flaps the t and runs the words together; careful delivery separates them."
+          "intonationAndChunking": "GOT it ↘ — one chunk with a fall; the focus is “got.”",
+          "keyDifference": "Carefully, both /t/s are clear; fluently, the first becomes a flap and the second a glottal stop."
         },
-        "naturalSpeechIpa": "/ɡɑɾɪt/",
         "grammar": {
-          "structure": "An elliptical formula: '(I) got it', with subject dropped.",
+          "structure": "Clause with ellipsis of the subject and auxiliary: (I’ve) got + object (it).",
           "points": [
             {
-              "label": "Dropped subject",
-              "excerpt": "Got it",
-              "explanation": "Spoken acknowledgments routinely drop 'I'; the past-tense 'got' presents the understanding as already achieved."
+              "label": "Ellipsis of the subject",
+              "excerpt": "Got it.",
+              "explanation": "Short for “I’ve got it”; dropping the subject and auxiliary is standard in this fixed acknowledgment."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a salon receptionist typing a note into her booking system while nodding on the phone, bright salon desk, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a nail salon receptionist with a phone tucked to her shoulder, nodding as she types notes into a booking tablet on the front desk, bright natural light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡɑɾɪʔ/"
       }
     },
     {
       "id": "11",
       "text": "Any specific nail tech you'd like to book with?",
       "speaker": "Amelia",
-      "ipa": "/ˈɛni spəˈsɪfɪk neɪl tɛk jəd laɪk tə bʊk wɪð/",
+      "ipa": "/ˈɛni spəˈsɪfɪk ˈneɪl ˌtɛk jəd ˈlaɪk tə ˈbʊk wɪθ/",
       "image": "rednote/live-lep010/11.webp",
       "sourcePanels": [
         19
       ],
       "focus": "nail tech",
       "analysis": {
-        "translation": "你有没有想指定预约的美甲师？",
+        "translation": "有没有特别想约的美甲师？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'nail tech' is the everyday American shortening of 'nail technician', and the clipped 'Any specific...?' question is standard service talk.",
+          "status": "shared",
+          "explanation": "Yes — natural, casual receptionist phrasing; “nail tech” is the everyday American word, and dropping “Is there” is normal in speech.",
           "evidence": [
-            "Salons, clinics, and salons of all kinds ask 'Any specific...?' as a fragment question.",
-            "The stranded preposition in 'book with' is normal, natural English."
+            "“nail tech” (short for “nail technician”) is the common term in American salons.",
+            "“book with” + person means to make an appointment with a specific provider (book with Dr. Lee, book with Sarah).",
+            "The question omits “Is there,” starting directly with “Any,” which is normal in casual questions.",
+            "“you’d like to” is the polite, soft way to ask a preference."
           ]
         },
         "terms": [
           {
             "term": "nail tech",
             "chinese": "美甲师",
-            "ipa": "/neɪl tɛk/",
-            "originalMeaning": "Short for 'nail technician': the professional who does clients' nails. Regulars often request a specific one.",
+            "ipa": "/ˈneɪl ˌtɛk/",
+            "originalMeaning": "A nail technician, a professional who does manicures and pedicures; here the receptionist asks if the caller wants a particular one.",
             "synonyms": [
               "nail technician",
               "manicurist"
             ],
+            "antonyms": [],
+            "examples": [
+              "My nail tech always remembers which color I had last time.",
+              "The salon is hiring two licensed nail techs."
+            ],
+            "historicalEvolution": "“Tech,” a clipping of “technician,” dates from the mid-20th century; “nail tech” became a standard salon term in the late 20th century."
+          },
+          {
+            "term": "book with (someone)",
+            "chinese": "预约（某人）",
+            "ipa": "/ˈbʊk wɪθ/",
+            "originalMeaning": "To make an appointment with a specific service provider; here it means choosing which technician to see.",
+            "synonyms": [
+              "see",
+              "schedule with",
+              "make an appointment with"
+            ],
             "antonyms": [
-              "receptionist",
-              "salon owner"
+              "cancel with"
             ],
             "examples": [
-              "My nail tech is booked out for weeks.",
-              "Ask for Lisa, she's the best nail tech there."
+              "I always book with the same stylist because she knows my hair.",
+              "Can I book with Dr. Kim, or is she fully booked?"
             ],
-            "historicalEvolution": "'Tech' as a clipped form of 'technician' spread through 20th-century American workplaces; 'nail tech' followed as the industry professionalized."
+            "historicalEvolution": "An extension of “book” (reserve); attaching “with” + the provider is a modern service-industry pattern."
           },
           {
             "term": "specific",
-            "chinese": "指定的；特定的",
+            "chinese": "特定的；指定的",
             "ipa": "/spəˈsɪfɪk/",
-            "originalMeaning": "Particular, chosen in advance. She asks whether the caller has one technician in mind rather than anyone available.",
+            "originalMeaning": "Particular, as opposed to any one at all; here it asks if the caller has a particular technician in mind.",
             "synonyms": [
               "particular",
-              "certain",
-              "preferred"
+              "certain"
             ],
             "antonyms": [
               "any",
-              "whoever's free"
+              "general"
             ],
             "examples": [
-              "Do you have a specific color in mind?",
-              "He asked for a specific doctor."
+              "Is there a specific time that works best for you?",
+              "He asked for a specific brand of oat milk."
             ],
-            "historicalEvolution": "From Latin specificus, 'constituting a species'; the 'particular one' sense is standard since the 17th century."
+            "historicalEvolution": "From Late Latin “specificus,” related to “species” (kind); in English since the 17th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈɛni spəˈsɪfɪk neɪl tɛk jəd laɪk tə bʊk wɪð/",
-          "fastIpa": "/ˈɛni spəˈsɪfɪk neɪl tɛk jəd laɪk tə bʊk wɪð/",
-          "carefulSpeakerGuide": "AN-y spe-CI-fic NAIL TECH you'd like to BOOK with?",
+          "slowIpa": "/ˈɛni spəˈsɪfɪk ˈneɪl ˌtɛk jud ˈlaɪk tə ˈbʊk wɪθ/",
+          "fastIpa": "/ˈɛni spəˈsɪfɪk ˈneɪl ˌtɛk jəd ˈlaɪk tə ˈbʊk wɪθ/",
+          "carefulSpeakerGuide": "AN-y spe-CIF-ic NAIL tech / you’d LIKE to BOOK with",
           "fastSpeechFeatures": [
-            "'you'd' is a single syllable /jəd/ with a weak vowel.",
-            "'to' reduces to /tə/ before 'book'.",
-            "The question rises politely on 'with'."
+            "“you’d”: weakens to /jəd/.",
+            "“to”: weak /tə/.",
+            "“like to”: the /k/ is held without release before /t/.",
+            "“nail tech”: compound noun stressed on “NAIL.”"
           ],
-          "intonationAndChunking": "Any specific nail tech / you'd like to book WITH? ↗ — an open, rising offer.",
-          "keyDifference": "Fluent delivery weakens 'you'd' and 'to'; careful delivery restores them, but the rise stays."
+          "intonationAndChunking": "Any spe-CIFic NAIL tech ↗ / you’d like to BOOK with? ↗ — a yes/no question rising at the end; the focus is “specific” and “nail tech.”",
+          "keyDifference": "Carefully, “you’d” and “to” have full vowels; fluently they reduce and “like to book” runs together as one chunk."
         },
-        "naturalSpeechIpa": "/ˈɛni spəˈsɪfɪk neɪl tɛk jəd laɪk tə bʊk wɪð/",
         "grammar": {
-          "structure": "An elliptical question: '(Is there) any specific nail tech (that) you'd like to book with', with a contact relative clause and a stranded preposition.",
+          "structure": "Elliptical yes/no question: (Is there) + noun phrase (any specific nail tech) + reduced relative clause (you’d like to book with), ending in a stranded preposition.",
           "points": [
             {
-              "label": "Fragment question",
+              "label": "Ellipsis of “Is there”",
               "excerpt": "Any specific nail tech",
-              "explanation": "Service talk drops 'Is there/Do you have' when the frame is obvious; the fragment sounds brisk, not rude."
+              "explanation": "The full form is “Is there any specific nail tech...?”; casual questions often start with the noun phrase, and rising intonation marks it as a question."
             },
             {
-              "label": "Stranded preposition",
-              "excerpt": "book with",
-              "explanation": "The relative clause 'you'd like to book with' leaves 'with' at the end — the normal spoken pattern, not an error."
+              "label": "Contact relative clause with stranded preposition",
+              "excerpt": "you'd like to book with",
+              "explanation": "The relative pronoun is omitted and “with” stays at the end; “with whom you would like to book” would sound stiff on the phone."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a salon receptionist looking at a staff schedule on her monitor while asking a caller about technician preference, bright salon, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a nail salon front desk where a receptionist on the phone glances toward three nail technicians working at manicure stations behind her, bright natural light, colorful polish racks; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɛni spəˈsɪfɪk ˈneɪl ˌtɛk jəd ˈlaɪk tə ˈbʊk wɪθ/"
       }
     },
     {
       "id": "12",
       "text": "It's my first time, so whoever you recommend.",
       "speaker": "Taylor",
-      "ipa": "/ɪts maɪ fɚst taɪm soʊ huˈɛvɚ jə ˌrɛkəˈmɛnd/",
+      "ipa": "/ɪts mə ˈfɚs ˈtaɪm soʊ huˈɛvɚ jə ˌrɛkəˈmɛn/",
       "image": "rednote/live-lep010/12.webp",
       "sourcePanels": [
         21,
@@ -873,495 +968,530 @@
       ],
       "focus": "whoever you recommend",
       "analysis": {
-        "translation": "我第一次来，你们推荐哪位都可以。",
+        "translation": "我第一次来，你推荐谁都行。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — deferring to the shop with 'whoever you recommend' is a natural American way to handle a first visit; it trusts the receptionist's judgment.",
+          "status": "shared",
+          "explanation": "Yes — natural casual phrasing; “so whoever you recommend” is a common clipped way to defer to the other person’s choice.",
           "evidence": [
-            "'It's my first time' is the standard first-visit opener in US service settings.",
-            "The trailing fragment after 'so' leaves the choice entirely to the salon."
+            "“It’s my first time” is the usual way to say you have never been somewhere before.",
+            "“whoever you recommend” stands alone as an answer, with “I’ll go with” or “is fine” understood.",
+            "“so” links the reason to the preference casually, without a formal “therefore.”"
           ]
         },
         "terms": [
           {
-            "term": "whoever",
-            "chinese": "无论谁；哪一位都行",
-            "ipa": "/huˈɛvɚ/",
-            "originalMeaning": "Any person at all; the choice does not matter. She will happily take any technician the salon suggests.",
+            "term": "whoever you recommend",
+            "chinese": "你推荐谁都行",
+            "ipa": "/huˈɛvɚ ju ˌrɛkəˈmɛnd/",
+            "originalMeaning": "A way to leave the choice of person to someone else, meaning “any person you suggest is fine”; here the caller lets the receptionist pick the technician.",
             "synonyms": [
-              "anyone",
-              "any of them"
+              "anyone you suggest",
+              "your call",
+              "whoever’s available"
             ],
             "antonyms": [
-              "one specific person",
-              "nobody else"
+              "I’d like to book with",
+              "I have someone in mind"
             ],
             "examples": [
-              "Whoever answers the phone can help you.",
-              "Sit wherever — sorry, sit with whoever you like."
+              "I don’t know much about wine, so whatever you recommend.",
+              "For the moving help, whoever you recommend is fine with me."
             ],
-            "historicalEvolution": "A compound of 'who' + 'ever', used since Middle English for free-choice reference."
+            "historicalEvolution": "“Whoever” is from Middle English “who” + “ever”; using a free relative clause as a stand-alone answer is a common pattern in modern speech."
           },
           {
-            "term": "recommend",
-            "chinese": "推荐",
-            "ipa": "/ˌrɛkəˈmɛnd/",
-            "originalMeaning": "To suggest someone or something as worthy. She invites the receptionist to name the best technician for a newcomer.",
+            "term": "It's my first time",
+            "chinese": "我是第一次（来）",
+            "ipa": "/ɪts maɪ ˈfɚst ˈtaɪm/",
+            "originalMeaning": "A fixed way to say you have never done something or been somewhere before; here it explains why the caller has no preferred technician.",
             "synonyms": [
-              "suggest",
-              "put forward",
-              "vouch for"
+              "I’ve never been before",
+              "I’m new here"
             ],
             "antonyms": [
-              "warn against",
-              "discourage"
+              "I’m a regular",
+              "I’ve been here before"
             ],
             "examples": [
-              "Can you recommend a good dentist?",
-              "The hotel recommended this restaurant."
+              "It’s my first time skiing, so I’m taking a lesson.",
+              "Go easy on me — it’s my first time playing this game."
             ],
-            "historicalEvolution": "From Latin recommendare, 'to commend to someone'; the modern 'suggest as good' sense is standard since the 18th century."
+            "historicalEvolution": "A transparent everyday phrase; its use as a fixed explanation for inexperience is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪts maɪ fɚst taɪm soʊ huˈɛvɚ jə ˌrɛkəˈmɛnd/",
-          "fastIpa": "/ɪts maɪ fɚst taɪm soʊ huˈɛvɚ jə ˌrɛkəˈmɛnd/",
-          "carefulSpeakerGuide": "it's my FIRST TIME, so who-EV-er you re-com-MEND",
+          "slowIpa": "/ɪts maɪ ˈfɚst ˈtaɪm soʊ huˈɛvɚ ju ˌrɛkəˈmɛnd/",
+          "fastIpa": "/ɪts mə ˈfɚs ˈtaɪm soʊ huˈɛvɚ jə ˌrɛkəˈmɛn/",
+          "carefulSpeakerGuide": "it’s my FIRST TIME / so who-EV-er you rec-om-MEND",
           "fastSpeechFeatures": [
-            "'first' carries the rhotic /ɚ/ clearly.",
-            "Stress peaks on '-mend', the last content word."
+            "“first time”: the /t/ of “first” merges with the /t/ of “time,” “firs-time.”",
+            "“my”: may weaken to /mə/.",
+            "“you”: weak /jə/.",
+            "“recommend”: the final /d/ is often barely released, “reco-men.”"
           ],
-          "intonationAndChunking": "It's my first time, / so whoever you re-com-MEND ↘ — explanation, then open trust.",
-          "keyDifference": "Little reduction occurs beyond the weak 'you'; the sentence is delivered at an even, friendly pace."
+          "intonationAndChunking": "It’s my FIRST time ↘ / so whoever you recomMEND ↘ — two falling chunks; the focus is “first” and “recommend.”",
+          "keyDifference": "Carefully, “first” and “time” keep separate /t/ sounds; fluently, they share one, and “you” and the final /d/ reduce."
         },
-        "naturalSpeechIpa": "/ɪts maɪ fɚst taɪm soʊ huˈɛvɚ jə ˌrɛkəˈmɛnd/",
         "grammar": {
-          "structure": "A complex sentence with an elliptical conclusion: main clause 'It's my first time' + 'so' + free relative clause 'whoever you recommend' standing in for '(I'll book with) whoever you recommend'.",
+          "structure": "Main clause (It’s my first time) + coordinating conjunction (so) + elliptical clause consisting only of a free relative (whoever you recommend), with “I’ll go with” understood.",
           "points": [
             {
               "label": "Free relative clause",
               "excerpt": "whoever you recommend",
-              "explanation": "'Whoever you recommend' functions as a noun phrase — the person, whoever it is, that you recommend — and fills the object slot of the unspoken main verb."
+              "explanation": "“Whoever” means “the person that,” so the clause acts like a noun (“the person you recommend”); it implies any choice is acceptable."
             },
             {
-              "label": "Result marker 'so'",
-              "excerpt": "so whoever",
-              "explanation": "'So' marks her deference as the natural result of being a first-timer."
+              "label": "Ellipsis after “so”",
+              "excerpt": "so whoever you recommend",
+              "explanation": "The verb (“I’ll take” or “is fine”) is left out because the question makes it obvious; the clipped answer sounds easygoing."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a first-time customer shrugging with a smile on the phone, happy to take any recommendation, home setting, soft daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman on her phone shrugging with an easy smile while sitting on a park bench, soft daylight, relaxed body language showing she leaves the choice to someone else; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪts mə ˈfɚs ˈtaɪm soʊ huˈɛvɚ jə ˌrɛkəˈmɛn/"
       }
     },
     {
       "id": "13",
       "text": "I can get you in at two thirty.",
       "speaker": "Amelia",
-      "ipa": "/aɪ kən ɡɛtʃə ɪn ət tu ˈθɚɾi/",
+      "ipa": "/aɪ kən ˈɡɛtʃə ˈwɪn ət tu ˈθɚɾi/",
       "image": "rednote/live-lep010/13.webp",
       "sourcePanels": [
         25
       ],
       "focus": "get you in",
       "analysis": {
-        "translation": "我可以帮你安排在两点半。",
+        "translation": "我可以给你约两点半。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'get you in' is the classic American scheduling phrase used by salons, clinics, and repair shops when they find a client a slot.",
+          "status": "shared",
+          "explanation": "Yes — natural scheduling language; “get you in” is the everyday way American salons, clinics, and shops offer an open slot.",
           "evidence": [
-            "'get someone in' means fitting them into a schedule, not physically entering.",
-            "Times are given in the spoken form 'two thirty', not '14:30'."
+            "“get you in” means “find you an appointment,” especially when the schedule is busy.",
+            "“at two thirty” is the normal spoken form for 2:30.",
+            "“I can” offers availability without promising more."
           ]
         },
         "terms": [
           {
             "term": "get someone in",
-            "chinese": "给某人排进档期",
-            "ipa": "/ɡɛt ɪn/",
-            "originalMeaning": "To find and reserve a slot for someone in a busy schedule. She offers the caller the 2:30 opening.",
+            "chinese": "给某人排上预约",
+            "ipa": "/ˈɡɛt ... ˈɪn/",
+            "originalMeaning": "To find a person an appointment slot with a business or professional; here the receptionist offers the caller a 2:30 opening.",
             "synonyms": [
               "fit someone in",
               "squeeze someone in",
-              "book someone in"
+              "book someone"
             ],
             "antonyms": [
               "turn someone away",
-              "be booked solid"
+              "be fully booked"
             ],
             "examples": [
-              "Can you get me in on Friday?",
-              "The dentist got me in the same day."
+              "The dentist can get you in tomorrow morning if it’s urgent.",
+              "Let me see if we can get you in before the holiday rush."
             ],
-            "historicalEvolution": "From 'get' in its causative sense plus the path particle 'in': causing someone to enter the schedule."
+            "historicalEvolution": "An extension of “get in” (enter); the scheduling sense is common in 20th-century American service talk, though its first use is uncertain."
           },
           {
             "term": "two thirty",
             "chinese": "两点半",
-            "ipa": "/tu ˈθɚti/",
-            "originalMeaning": "The spoken clock form for 2:30. American service talk almost always uses this hour-plus-minutes pattern instead of 'half past two'.",
+            "ipa": "/ˌtu ˈθɚɾi/",
+            "originalMeaning": "The usual spoken way to say 2:30; Americans tend to read clock times as numbers rather than “half past two.”",
             "synonyms": [
-              "2:30",
-              "half past two (less common in the US)"
+              "half past two",
+              "2:30"
             ],
             "antonyms": [],
             "examples": [
-              "The meeting is at three forty-five.",
-              "We close at nine thirty."
+              "My flight leaves at six fifteen.",
+              "Let’s meet at noon instead of eleven forty-five."
             ],
-            "historicalEvolution": "The pattern of naming the hour then the minutes became standard with digital clocks in the late 20th century."
+            "historicalEvolution": "Reading times as hour + minutes became standard in American speech with digital clocks; “half past two” remains more common in British English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ kən ɡɛt jə ɪn ət tu ˈθɚti/",
-          "fastIpa": "/aɪ kən ɡɛtʃə ɪn ət tu ˈθɚɾi/",
-          "carefulSpeakerGuide": "I can GET you IN at two THIR-ty",
+          "slowIpa": "/aɪ kæn ɡɛt ju ɪn æt ˈtu ˈθɚti/",
+          "fastIpa": "/aɪ kən ˈɡɛtʃə ˈwɪn ət tu ˈθɚɾi/",
+          "carefulSpeakerGuide": "i can GET you IN / at TWO THIR-ty",
           "fastSpeechFeatures": [
-            "'get you' palatalizes to /ɡɛtʃə/.",
-            "The /t/ of 'thirty' flaps in fast speech: /ˈθɚɾi/.",
-            "'at' weakens to /ət/."
+            "“can”: weakens to /kən/.",
+            "“get you”: the /t/ and /j/ fuse into /tʃ/, and “you” weakens, giving “GET-cha.”",
+            "“you in”: a /w/ glide links “you” and “in,” “yuh-win.”",
+            "“thirty”: flapped /t/, “THIR-dee.”",
+            "“at”: weak /ət/."
           ],
-          "intonationAndChunking": "I can get you in / at two THIRTY ↘ — offer, then the concrete time.",
-          "keyDifference": "Fluent delivery fuses 'get you' and flaps 'thirty'; careful delivery keeps both separate and crisp."
+          "intonationAndChunking": "I can get you IN ↗ / at two THIRty ↘ — the focus is the time “two thirty.”",
+          "keyDifference": "Carefully, “can,” “get you,” and “at” are distinct; fluently, “can” reduces, “get you” blends, and “thirty” has a flap."
         },
-        "naturalSpeechIpa": "/aɪ kən ɡɛtʃə ɪn ət tu ˈθɚɾi/",
         "grammar": {
-          "structure": "One clause: subject 'I' + modal 'can' + causative verb phrase 'get you in' + time phrase 'at two thirty'.",
+          "structure": "Single clause: subject (I) + modal (can) + verb (get) + object (you) + particle (in) + time phrase (at two thirty).",
           "points": [
             {
-              "label": "Causative 'get'",
+              "label": "Phrasal verb + object",
               "excerpt": "get you in",
-              "explanation": "'Get + object + in' means arranging for the person to enter the schedule; the bare particle 'in' does the work an object would."
+              "explanation": "The pronoun object goes between “get” and “in”; “get in you” is impossible because pronouns must come before the particle."
             },
             {
-              "label": "Clock time with 'at'",
-              "excerpt": "at two thirty",
-              "explanation": "Clock times take the preposition 'at'; the spoken form names hour then minutes."
+              "label": "Modal of possibility",
+              "excerpt": "I can get you in",
+              "explanation": "“Can” states what is available; “I’ll get you in” would sound like a decision already made."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a salon receptionist pointing at an open 2:30 slot on her booking calendar while talking on the phone, bright salon, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a nail salon receptionist on the phone pointing with a pen at an open slot in a paper appointment book on the counter, bright natural light, polish bottles blurred behind; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ kən ˈɡɛtʃə ˈwɪn ət tu ˈθɚɾi/"
       }
     },
     {
       "id": "14",
       "text": "Perfect.",
       "speaker": "Taylor",
-      "ipa": "/ˈpɚfɪkt/",
+      "ipa": "/ˈpɚfɪk/",
       "image": "rednote/live-lep010/14.webp",
       "sourcePanels": [
         27
       ],
       "focus": "Perfect",
       "analysis": {
-        "translation": "太好了，正合适。",
+        "translation": "太好了。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — a one-word 'Perfect.' is the standard delighted acceptance in American service exchanges; it confirms the offer enthusiastically.",
+          "explanation": "Yes — “Perfect.” as an enthusiastic acknowledgment is very characteristic of American service and phone talk; British speakers would more often say “Lovely” or “Great.”",
           "evidence": [
-            "Callers answer good offers with 'Perfect.' across US service settings.",
-            "It is warmer than 'Okay' and brisker than 'That would be perfect'."
+            "“Perfect” here means “that works for me,” not literally flawless.",
+            "Americans use “Perfect” heavily when accepting arrangements on the phone.",
+            "The one-word reply accepts the offer and moves on."
           ]
         },
         "terms": [
           {
-            "term": "perfect",
-            "chinese": "正合我意；太好了",
+            "term": "Perfect (as a reply)",
+            "chinese": "太好了；正合适",
             "ipa": "/ˈpɚfɪkt/",
-            "originalMeaning": "As a response, 'Perfect' means the offer matches exactly what she wanted. Nothing needs changing.",
+            "originalMeaning": "A reply meaning “that suits me exactly” or “great”; here it accepts the 2:30 slot.",
             "synonyms": [
               "great",
-              "ideal",
+              "sounds good",
               "that works"
             ],
             "antonyms": [
-              "that doesn't work",
-              "no good"
+              "that doesn’t work",
+              "hmm, not ideal"
             ],
             "examples": [
-              "Two thirty? Perfect.",
-              "Perfect, I'll take it."
+              "“I’ll pick you up at seven.” “Perfect.”",
+              "Perfect, I’ll send over the paperwork today."
             ],
-            "historicalEvolution": "From Latin perfectus, 'completed'; the delighted-response use is a modern conversational development."
+            "historicalEvolution": "From Latin “perfectus” (completed); its use as a one-word reply of approval is modern informal speech, especially American."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ˈpɚfɪkt/",
-          "fastIpa": "/ˈpɚfɪkt/",
+          "fastIpa": "/ˈpɚfɪk/",
           "carefulSpeakerGuide": "PER-fect",
           "fastSpeechFeatures": [
-            "Stress on the first syllable, with a rhotic vowel.",
-            "A bright falling pitch shows genuine pleasure."
+            "“Perfect”: the final /t/ is often unreleased or dropped, “PER-fec.”"
           ],
-          "intonationAndChunking": "PERFECT ↘ — one delighted falling beat.",
-          "keyDifference": "Careful and fluent forms are identical; pitch carries the delight."
+          "intonationAndChunking": "PERfect ↘ — one chunk with a fall; the focus is the whole word.",
+          "keyDifference": "Carefully, the final /kt/ cluster is fully released; fluently, the /t/ is unreleased."
         },
-        "naturalSpeechIpa": "/ˈpɚfɪkt/",
         "grammar": {
-          "structure": "An elliptical response: '(That's) perfect', with subject and copula dropped.",
+          "structure": "Single adjective used as a complete reply (That’s perfect).",
           "points": [
             {
-              "label": "Elliptical evaluation",
-              "excerpt": "Perfect",
-              "explanation": "The dropped 'That's' is recovered from the offer just made; the single adjective delivers the whole judgment."
+              "label": "Verbless reply",
+              "excerpt": "Perfect.",
+              "explanation": "Short for “That’s perfect”; a single adjective is enough to accept an offer in conversation."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a delighted customer smiling broadly on the phone at home after getting her preferred appointment time, soft daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman on her phone smiling and giving a thumbs-up while standing in her kitchen, bright natural light, relaxed and pleased expression; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpɚfɪk/"
       }
     },
     {
       "id": "15",
       "text": "Roughly how long should I plan for?",
       "speaker": "Taylor",
-      "ipa": "/ˈrʌfli haʊ lɔŋ ʃədaɪ plæn fɔr/",
+      "ipa": "/ˈrʌfli haʊ ˈlɔŋ ʃədaɪ ˈplæn fɔr/",
       "image": "rednote/live-lep010/15.webp",
       "sourcePanels": [
         28
       ],
       "focus": "plan for",
       "analysis": {
-        "translation": "我大概要预留多长时间？",
+        "translation": "大概要预留多长时间？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Roughly how long...?' is the natural American way to ask for a duration estimate, and 'plan for' asks how much time to set aside.",
+          "status": "shared",
+          "explanation": "Yes — natural and idiomatic; “plan for” + amount of time is the usual way to ask how much time to set aside.",
           "evidence": [
-            "'roughly' signals an estimate is welcome, not an exact figure.",
-            "'plan for + time' is the standard budgeting phrase for appointments."
+            "“plan for” means to allow time or resources for something.",
+            "Fronting “Roughly” before “how long” is a natural spoken order that signals an estimate is fine.",
+            "The preposition “for” is left at the end of the question, which is normal in speech."
           ]
         },
         "terms": [
           {
+            "term": "plan for",
+            "chinese": "预留（时间）；为……做打算",
+            "ipa": "/ˈplæn fɔr/",
+            "originalMeaning": "To make allowance for something, such as time, cost, or a possible problem; here it asks how much time to set aside.",
+            "synonyms": [
+              "allow for",
+              "budget",
+              "set aside"
+            ],
+            "antonyms": [
+              "overlook",
+              "fail to plan for"
+            ],
+            "examples": [
+              "Plan for about an hour of traffic on the way to the airport.",
+              "We need to plan for rain, so bring a tent."
+            ],
+            "historicalEvolution": "“Plan” as a verb dates from the 18th century, from French; “plan for” with time or contingencies is a natural extension."
+          },
+          {
             "term": "roughly",
-            "chinese": "大概；大约",
+            "chinese": "大约；大概",
             "ipa": "/ˈrʌfli/",
-            "originalMeaning": "Approximately. She asks for a ballpark duration so she can arrange her Saturday.",
+            "originalMeaning": "Approximately, not exactly; here it tells the receptionist an estimate is enough.",
             "synonyms": [
               "about",
-              "around",
-              "approximately"
+              "approximately",
+              "around"
             ],
             "antonyms": [
               "exactly",
               "precisely"
             ],
             "examples": [
-              "The drive takes roughly two hours.",
-              "Roughly fifty people showed up."
+              "The drive is roughly three hours.",
+              "Roughly half the class showed up."
             ],
-            "historicalEvolution": "From 'rough' in its 'not exact' sense; the approximation adverb is standard since the 19th century."
-          },
-          {
-            "term": "plan for",
-            "chinese": "为……预留（时间）",
-            "ipa": "/plæn fɔr/",
-            "originalMeaning": "To allow time or resources for something in advance. Here she asks how much of her day the appointment will consume.",
-            "synonyms": [
-              "allow for",
-              "set aside time for",
-              "budget (time) for"
-            ],
-            "antonyms": [
-              "rush through",
-              "squeeze in (at the last minute)"
-            ],
-            "examples": [
-              "Plan for traffic on the way there.",
-              "How long should I plan for the interview?"
-            ],
-            "historicalEvolution": "'Plan' comes from Latin planum, 'a flat surface', via French plans and drawings; 'plan for' is its forward-looking phrasal use."
+            "historicalEvolution": "From “rough” (not smooth); the sense “approximately” developed by the 16th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈrʌfli haʊ lɔŋ ʃəd aɪ plæn fɔr/",
-          "fastIpa": "/ˈrʌfli haʊ lɔŋ ʃədaɪ plæn fɔr/",
-          "carefulSpeakerGuide": "ROUGH-ly how LONG should I PLAN for?",
+          "slowIpa": "/ˈrʌfli ˈhaʊ ˈlɔŋ ʃʊd aɪ ˈplæn fɔr/",
+          "fastIpa": "/ˈrʌfli haʊ ˈlɔŋ ʃədaɪ ˈplæn fɔr/",
+          "carefulSpeakerGuide": "ROUGH-ly / how LONG should i PLAN for",
           "fastSpeechFeatures": [
-            "'should I' links to /ʃədaɪ/.",
-            "The question rises on 'for', the stranded preposition."
+            "“should I”: weak /ʃəd/ links into “I,” “shuh-dai.”",
+            "“for”: stranded at the end, it keeps its full vowel /fɔr/.",
+            "“Roughly”: /f/ spelled “gh.”"
           ],
-          "intonationAndChunking": "Roughly / how long / should I plan FOR? ↗ — estimate, duration, then the ask.",
-          "keyDifference": "Fluent delivery links 'should I'; careful delivery separates them, but both end on the rise."
+          "intonationAndChunking": "ROUGHly ↘ / how LONG should I plan for? ↘ — a wh-question with a fall; the focus is “long.”",
+          "keyDifference": "Carefully, “should” keeps its vowel; fluently it weakens, while the final “for” stays full because prepositions at the end of a sentence are not reduced."
         },
-        "naturalSpeechIpa": "/ˈrʌfli haʊ lɔŋ ʃədaɪ plæn fɔr/",
         "grammar": {
-          "structure": "A wh-question: 'How long' + modal 'should' + subject 'I' + verb 'plan' + stranded preposition 'for'.",
+          "structure": "Wh-question: fronted approximator (Roughly) + wh-phrase (how long) + modal (should) + subject (I) + verb (plan) + stranded preposition (for).",
           "points": [
             {
               "label": "Stranded preposition",
               "excerpt": "plan for",
-              "explanation": "The question is 'how long should I plan for (it)?' — the object of 'for' is the appointment itself, left unspoken; ending with the preposition is natural spoken English."
+              "explanation": "The object of “for” is “how long,” which has moved to the front; leaving “for” at the end is the natural spoken order."
             },
             {
-              "label": "'should' for practical advice",
-              "excerpt": "should I plan",
-              "explanation": "'Should' asks what is sensible to allow, not what is morally right."
+              "label": "Modal for advice",
+              "excerpt": "should I",
+              "explanation": "“Should” asks what is advisable; “How long will it take?” is also common, but “should I plan for” focuses on what the caller should allow."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a customer glancing at a wall calendar while asking on the phone how long her appointment will take, home setting, soft daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman on the phone looking at her wristwatch while holding an open planner, standing in a sunny home office; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈrʌfli haʊ ˈlɔŋ ʃədaɪ ˈplæn fɔr/"
       }
     },
     {
       "id": "16",
       "text": "About an hour, including removal.",
       "speaker": "Amelia",
-      "ipa": "/əˈbaʊɾən ˈaʊɚ ɪnˈkludɪŋ rɪˈmuvəl/",
+      "ipa": "/əˈbaʊɾə ˈnaʊɚ ɪnˈkludɪŋ rɪˈmuvl̩/",
       "image": "rednote/live-lep010/16.webp",
       "sourcePanels": [
         30
       ],
       "focus": "removal",
       "analysis": {
-        "translation": "大约一个小时，包括卸甲。",
+        "translation": "一个小时左右，包括卸甲。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the clipped duration answer plus an 'including...' add-on is exactly how American service staff quote times.",
+          "status": "shared",
+          "explanation": "Yes — natural, concise salon answer; “removal” is the standard term for taking off old gel.",
           "evidence": [
-            "'About an hour' is the standard estimate formula.",
-            "Naming what the time includes prevents surprises, a US service norm."
+            "“About an hour” is the usual approximate answer for duration.",
+            "“including removal” adds a condition without a full clause.",
+            "“removal” in salon talk refers to soaking off old gel or acrylic."
           ]
         },
         "terms": [
           {
             "term": "removal",
-            "chinese": "卸除；去除",
+            "chinese": "卸甲；去除",
             "ipa": "/rɪˈmuvəl/",
-            "originalMeaning": "The act of taking something off or away. In the salon it means removing the old gel before the new set.",
+            "originalMeaning": "The act of taking something off or away; in salon talk it means soaking off old gel or acrylic before a new service.",
             "synonyms": [
               "taking off",
-              "removal service",
-              "stripping (paint)"
+              "soak-off"
             ],
             "antonyms": [
-              "application",
-              "putting on"
+              "application"
             ],
             "examples": [
-              "Removal of the old polish takes ten minutes.",
-              "The price includes removal."
+              "Gel removal is included if you book a new set.",
+              "Snow removal on our street is usually slow."
             ],
-            "historicalEvolution": "From Latin removere, 'to move back'; the noun 'removal' has covered taking things away since the 16th century."
+            "historicalEvolution": "From “remove” (Old French “remouvoir”) + “-al”; in English since the 16th century."
           },
           {
             "term": "including",
             "chinese": "包括",
             "ipa": "/ɪnˈkludɪŋ/",
-            "originalMeaning": "With something as part of the whole. The quoted hour already covers the removal step.",
+            "originalMeaning": "Used to show that something is part of a total; here the hour also covers taking off the old gel.",
             "synonyms": [
               "counting",
-              "with ... included"
+              "with"
             ],
             "antonyms": [
               "excluding",
               "not counting"
             ],
             "examples": [
-              "The tour takes three hours, including the boat ride.",
-              "Service is included in the price."
+              "Dinner was eighty dollars, including tip.",
+              "Everyone came, including my aunt from Ohio."
             ],
-            "historicalEvolution": "From Latin includere, 'to shut in'; the preposition use of the participle is standard since the 19th century."
+            "historicalEvolution": "From the verb “include” (Latin “includere,” to shut in); “including” as a preposition dates from the 17th century."
           }
         ],
         "pronunciation": {
           "slowIpa": "/əˈbaʊt ən ˈaʊɚ ɪnˈkludɪŋ rɪˈmuvəl/",
-          "fastIpa": "/əˈbaʊɾən ˈaʊɚ ɪnˈkludɪŋ rɪˈmuvəl/",
-          "carefulSpeakerGuide": "a-BOUT an HOU-r, in-CLU-ding re-MOV-al",
+          "fastIpa": "/əˈbaʊɾə ˈnaʊɚ ɪnˈkludɪŋ rɪˈmuvl̩/",
+          "carefulSpeakerGuide": "a-BOUT an HOUR / in-CLUD-ing re-MOV-al",
           "fastSpeechFeatures": [
-            "'about an' flaps together as /əˈbaʊɾən/.",
-            "The estimate's key word 'hour' keeps full stress."
+            "“About an”: the /t/ flaps before the vowel, “a-BOW-dan.”",
+            "“an hour”: the /n/ links onto “hour,” “a-NOWR.”",
+            "“removal”: syllabic /l̩/ at the end."
           ],
-          "intonationAndChunking": "About an HOUR, / including removal ↘ — estimate first, scope second.",
-          "keyDifference": "Fluent delivery flaps 'about an' into one run; careful delivery separates the words."
+          "intonationAndChunking": "About an HOUR ↘ / including reMOVal ↘ — two chunks; the focus is “hour” and “removal.”",
+          "keyDifference": "Carefully, “about an hour” has three separate words; fluently, the /t/ flaps and the /n/ links, making one smooth unit."
         },
-        "naturalSpeechIpa": "/əˈbaʊɾən ˈaʊɚ ɪnˈkludɪŋ rɪˈmuvəl/",
         "grammar": {
-          "structure": "An elliptical answer: '(It takes) about an hour' + participial phrase 'including removal'.",
+          "structure": "Verbless answer: approximate time noun phrase (About an hour) + prepositional phrase (including removal).",
           "points": [
             {
-              "label": "Participial add-on",
+              "label": "Ellipsis in an answer",
+              "excerpt": "About an hour",
+              "explanation": "The full form is “It takes about an hour”; the question supplies the verb, so the answer gives only the time."
+            },
+            {
+              "label": "“Including” + noun",
               "excerpt": "including removal",
-              "explanation": "The phrase 'including removal' attaches extra scope information without a second clause — efficient service-talk grammar."
+              "explanation": "“Including” works like a preposition, adding something counted in the total; it replaces “and that includes removal.”"
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a receptionist explaining appointment length on the phone while gesturing at her booking screen, bright salon, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a nail technician soaking off old gel polish from a client’s fingertips with foil wraps at a clean salon table, soft natural light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈbaʊɾə ˈnaʊɚ ɪnˈkludɪŋ rɪˈmuvl̩/"
       }
     },
     {
       "id": "17",
       "text": "What name should I put you down under?",
       "speaker": "Amelia",
-      "ipa": "/wʌt neɪm ʃədaɪ pʊtʃə daʊn ˈʌndɚ/",
+      "ipa": "/wʌt ˈneɪm ʃədaɪ ˈpʊtʃə ˈdaʊ ˈnʌndɚ/",
       "image": "rednote/live-lep010/17.webp",
       "sourcePanels": [
         32
       ],
       "focus": "put you down under",
       "analysis": {
-        "translation": "预约登记在什么名字下面？",
+        "translation": "预约写什么名字？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'What name should I put you down under?' is the classic American reservation-desk question, heard at salons, clinics, and restaurants alike.",
+          "status": "shared",
+          "explanation": "Yes — natural reservation phrasing; “put you down under” (a name) is the standard way to ask what name to book under.",
           "evidence": [
-            "'put someone down' means entering their name in the book or system.",
-            "The name goes 'under' a heading in the appointment book — the metaphor survives in software."
+            "“put you down” means to write someone into a list or schedule.",
+            "“under” + name means the booking will be filed under that name.",
+            "Ending with the preposition “under” is normal in a spoken wh-question.",
+            "Americans also say “What name should I put this under?” or “Can I get a name for the appointment?”"
           ]
         },
         "terms": [
           {
-            "term": "put down under",
-            "chinese": "以（某名字）登记",
-            "ipa": "/pʊt daʊn ˈʌndɚ/",
-            "originalMeaning": "To register someone under a particular name. The full pattern is 'put you down under + name': the booking will be filed under whatever name she gives.",
+            "term": "put someone down (for or under)",
+            "chinese": "把某人记上（预约）",
+            "ipa": "/ˈpʊt ... ˈdaʊn/",
+            "originalMeaning": "To write someone’s name on a list or schedule; here it means recording the appointment under a name. Beware: it also means “to criticize” someone, or “to euthanize” an animal.",
             "synonyms": [
-              "book under",
-              "register as",
-              "put under the name"
+              "write down",
+              "sign up",
+              "book"
+            ],
+            "antonyms": [
+              "take off the list",
+              "cross off"
+            ],
+            "examples": [
+              "Put me down for two tickets to the fundraiser.",
+              "Should I put you down as a maybe for Saturday?"
+            ],
+            "historicalEvolution": "“Put down” meaning “write down” is from the 16th century; the scheduling sense is a natural extension."
+          },
+          {
+            "term": "under (a name)",
+            "chinese": "以……的名字",
+            "ipa": "/ˈʌndɚ/",
+            "originalMeaning": "Filed or listed by a certain name; here it asks which name the booking should be listed by.",
+            "synonyms": [
+              "in the name of",
+              "for"
             ],
             "antonyms": [],
             "examples": [
-              "Put me down under Chen.",
-              "The reservation is under my wife's name."
+              "The reservation is under Martinez.",
+              "I left the package under my roommate’s name."
             ],
-            "historicalEvolution": "From the era of paper appointment books, where a name was written down under a date or heading; the phrasal verb kept the image."
+            "historicalEvolution": "“Under” in the sense of “in the name or category of” dates from Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wʌt neɪm ʃəd aɪ pʊt jə daʊn ˈʌndɚ/",
-          "fastIpa": "/wʌt neɪm ʃədaɪ pʊtʃə daʊn ˈʌndɚ/",
-          "carefulSpeakerGuide": "WHAT NAME should I put you DOWN UN-der?",
+          "slowIpa": "/ˈwʌt ˈneɪm ʃʊd aɪ ˈpʊt ju ˈdaʊn ˈʌndɚ/",
+          "fastIpa": "/wʌt ˈneɪm ʃədaɪ ˈpʊtʃə ˈdaʊ ˈnʌndɚ/",
+          "carefulSpeakerGuide": "what NAME should i PUT you DOWN UN-der",
           "fastSpeechFeatures": [
-            "'put you' palatalizes to /pʊtʃə/.",
-            "'should I' links to /ʃədaɪ/.",
-            "The question ends on the stressed 'under'."
+            "“should I”: /ʃədaɪ/, “shuh-dai.”",
+            "“put you”: /t/ + /j/ blend into /tʃ/, “PUT-cha.”",
+            "“down under”: the /n/ links onto “under,” “dow-NUN-der.”",
+            "“What”: the /t/ is often a glottal stop before /n/."
           ],
-          "intonationAndChunking": "What name / should I put you down UNDER? ↗ — a routine rising information question.",
-          "keyDifference": "Fluent delivery fuses 'put you' and 'should I'; careful delivery keeps them apart."
+          "intonationAndChunking": "What NAME should I put you down UNder? ↘ — a wh-question with a fall; the focus is “name.”",
+          "keyDifference": "Carefully, “put you” keeps /t/ and /j/ separate; fluently they blend into /tʃ/ and “down under” links."
         },
-        "naturalSpeechIpa": "/wʌt neɪm ʃədaɪ pʊtʃə daʊn ˈʌndɚ/",
         "grammar": {
-          "structure": "A wh-question: 'What name' + 'should I' + phrasal verb 'put you down' + stranded preposition 'under'.",
+          "structure": "Wh-question: wh-phrase (What name) + modal (should) + subject (I) + phrasal verb with object (put you down) + stranded preposition (under).",
           "points": [
             {
-              "label": "Stranded preposition",
-              "excerpt": "put you down under",
-              "explanation": "The question is 'under what name should I put you down?' reordered for speech; ending with 'under' is the natural spoken pattern."
+              "label": "Phrasal verb + object",
+              "excerpt": "put you down",
+              "explanation": "The pronoun “you” sits between “put” and “down”; the pronoun must come before the particle."
             },
             {
-              "label": "'put down' in bookings",
-              "excerpt": "put you down",
-              "explanation": "In service talk 'put someone down' means entering them in the schedule — unrelated to the insult or animal senses of 'put down'."
+              "label": "Stranded preposition",
+              "excerpt": "under",
+              "explanation": "“What name” is the object of “under” but moves to the front; ending with “under” is the natural spoken order (“Under what name should I put you down?” is formal)."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a receptionist with a pen over her appointment book asking a caller for the booking name, bright salon desk, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a nail salon receptionist holding a phone to her ear with a pen poised over an appointment book, waiting to write a name, bright natural light, polish displays blurred behind; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wʌt ˈneɪm ʃədaɪ ˈpʊtʃə ˈdaʊ ˈnʌndɚ/"
       }
     },
     {
       "id": "18",
       "text": "Great, Saturday at two thirty.",
       "speaker": "Amelia",
-      "ipa": "/ɡreɪt ˈsætɚdeɪ ət tu ˈθɚɾi/",
+      "ipa": "/ˈɡreɪt ˈsæɾɚˌdeɪ ət tu ˈθɚɾi/",
       "image": "rednote/live-lep010/18.webp",
       "sourcePanels": [
         36
@@ -1370,62 +1500,82 @@
       "analysis": {
         "translation": "好的，周六两点半。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — repeating the day and time back is the standard American booking-confirmation ritual; it locks the details for both sides.",
+          "status": "shared",
+          "explanation": "Yes — natural confirmation; repeating the day and time is standard practice when finalizing a booking.",
           "evidence": [
-            "US service staff confirm by echoing the appointment details.",
-            "'Great' as an opener signals everything is in order."
+            "“Great” acknowledges the information just given.",
+            "Restating “Saturday at two thirty” confirms the booking without a full sentence.",
+            "The day is given before the time, the normal order in American speech."
           ]
         },
         "terms": [
           {
-            "term": "great",
+            "term": "Great (as an acknowledgment)",
             "chinese": "好的；太好了",
             "ipa": "/ɡreɪt/",
-            "originalMeaning": "As a confirmation opener, 'Great' means everything checks out. It prefaces her echo of the booking details.",
+            "originalMeaning": "A reply meaning “good” or “okay,” acknowledging information or agreement; here it accepts the caller’s name before confirming the time.",
             "synonyms": [
               "perfect",
-              "sounds good",
-              "excellent"
+              "okay",
+              "wonderful"
+            ],
+            "antonyms": [
+              "oh no",
+              "that’s a problem"
+            ],
+            "examples": [
+              "Great, I’ll see you at the coffee shop.",
+              "“The package arrived.” “Great, thanks for letting me know.”"
+            ],
+            "historicalEvolution": "Old English “grēat” (big, coarse); the sense “excellent” developed in the 19th century and became a common reply word in the 20th."
+          },
+          {
+            "term": "day + at + time",
+            "chinese": "（某天）（几点）",
+            "ipa": "/æt/",
+            "originalMeaning": "The usual way to state an appointment: the day first, then “at” plus the clock time; here it confirms Saturday at 2:30.",
+            "synonyms": [
+              "on (day) at (time)"
             ],
             "antonyms": [],
             "examples": [
-              "Great, you're all booked.",
-              "Great, see you then."
+              "We’re meeting Tuesday at noon.",
+              "Your table is booked for Friday at eight."
             ],
-            "historicalEvolution": "Old English great meant 'big, coarse'; the approving conversational use grew in the 20th century."
+            "historicalEvolution": "“At” before a clock time is long-established English usage; dropping “on” before a weekday is especially common in American English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɡreɪt ˈsætɚˌdeɪ ət tu ˈθɚti/",
-          "fastIpa": "/ɡreɪt ˈsætɚdeɪ ət tu ˈθɚɾi/",
-          "carefulSpeakerGuide": "GREAT, SAT-ur-day at two THIR-ty",
+          "slowIpa": "/ˈɡreɪt ˈsætɚˌdeɪ æt ˈtu ˈθɚti/",
+          "fastIpa": "/ˈɡreɪt ˈsæɾɚˌdeɪ ət tu ˈθɚɾi/",
+          "carefulSpeakerGuide": "GREAT / SAT-ur-day at two THIR-ty",
           "fastSpeechFeatures": [
-            "The /t/ of 'Saturday' and 'thirty' flap in American speech.",
-            "'at' weakens to /ət/."
+            "“Saturday”: flapped /t/, “SA-der-day.”",
+            "“at”: weak form /ət/.",
+            "“thirty”: flapped /t/, “THIR-dee.”"
           ],
-          "intonationAndChunking": "Great, / Saturday at two THIRTY ↘ — a confirming fall on the time.",
-          "keyDifference": "Fluent delivery flaps both t's; careful delivery may keep them, but the confirmation fall stays."
+          "intonationAndChunking": "GREAT ↘ / SATurday at two THIRty ↘ — two falling chunks; the focus is the day and time.",
+          "keyDifference": "Carefully, each /t/ is clear; fluently, the medial /t/s flap and “at” weakens."
         },
-        "naturalSpeechIpa": "/ɡreɪt ˈsætɚdeɪ ət tu ˈθɚɾi/",
         "grammar": {
-          "structure": "An elliptical confirmation: '(That's) great' + the repeated appointment details 'Saturday at two thirty'.",
+          "structure": "Interjection (Great) + verbless noun phrase with a time prepositional phrase (Saturday at two thirty).",
           "points": [
             {
-              "label": "Echo confirmation",
+              "label": "Verbless confirmation",
               "excerpt": "Saturday at two thirty",
-              "explanation": "Repeating the slot back functions as the confirmation itself; no verb is needed because the exchange supplies it."
+              "explanation": "The full form is “You’re booked for Saturday at two thirty”; restating only the key details is the normal way to confirm."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a receptionist confirming an appointment entry on her screen with a satisfied nod, bright salon, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a nail salon receptionist on the phone writing an appointment into a booking book while smiling, bright natural light, salon interior softly blurred; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡreɪt ˈsæɾɚˌdeɪ ət tu ˈθɚɾi/"
       }
     },
     {
       "id": "19",
       "text": "Can I text your confirmation to this number?",
       "speaker": "Amelia",
-      "ipa": "/kənaɪ tɛkstʃɚ ˌkɑnfɚˈmeɪʃən tə ðɪs ˈnʌmbɚ/",
+      "ipa": "/kənaɪ ˈtɛks jɚ ˌkɑnfɚˈmeɪʃn̩ tə ðɪs ˈnʌmbɚ/",
       "image": "rednote/live-lep010/19.webp",
       "sourcePanels": [
         37,
@@ -1433,310 +1583,336 @@
       ],
       "focus": "confirmation",
       "analysis": {
-        "translation": "我把预约确认（短信）发到这个号码，可以吗？",
+        "translation": "预约确认短信发到这个号码可以吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — texting a booking confirmation is the default practice of US service businesses, and asking 'to this number?' checks the number already on file.",
+          "status": "shared",
+          "explanation": "Yes — natural modern service wording; “text” as a verb and “confirmation” for a booking notice are standard. Slightly more common variants are “Can I text you a confirmation at this number?” and “Is this a good number to text your confirmation to?”",
           "evidence": [
-            "'text + thing + to + number' is the standard sending pattern.",
-            "'confirmation' for the booking message is universal US service vocabulary."
+            "“text” as a verb meaning “send by text message” is standard American usage.",
+            "“your confirmation” refers to the confirmation of the caller’s appointment.",
+            "“to this number” names the destination of the message.",
+            "“Can I” asks permission politely and casually."
           ]
         },
         "terms": [
           {
-            "term": "confirmation",
-            "chinese": "（预约）确认（短信）",
-            "ipa": "/ˌkɑnfɚˈmeɪʃən/",
-            "originalMeaning": "A message or document that verifies a booking. She offers to text it to the number the caller is using.",
-            "synonyms": [
-              "booking confirmation",
-              "confirmation text",
-              "verification"
-            ],
-            "antonyms": [
-              "cancellation notice"
-            ],
-            "examples": [
-              "Did you get the confirmation email?",
-              "Your confirmation number is on the receipt."
-            ],
-            "historicalEvolution": "From Latin confirmare, 'to strengthen'; the booking-verification sense is a modern business usage."
-          },
-          {
-            "term": "text",
+            "term": "text (verb)",
             "chinese": "发短信",
             "ipa": "/tɛkst/",
-            "originalMeaning": "As a verb, to send a text message. She will text the confirmation rather than email or call back.",
+            "originalMeaning": "To send a text message to a phone; here it asks permission to send the confirmation by text.",
             "synonyms": [
               "message",
-              "send a text to"
+              "send a text"
             ],
             "antonyms": [
-              "call",
-              "email"
+              "call"
             ],
             "examples": [
-              "I'll text you the address.",
-              "She texted me a photo of the menu."
+              "Text me when you get home.",
+              "The pharmacy texts you when your prescription is ready."
             ],
-            "historicalEvolution": "The verb grew from the noun 'text message' in the 2000s as mobile messaging spread."
+            "historicalEvolution": "“Text” as a verb arose around 2000 with mobile-phone messaging; “text” itself is from Latin “textus” (woven)."
+          },
+          {
+            "term": "confirmation",
+            "chinese": "确认（信息）",
+            "ipa": "/ˌkɑnfɚˈmeɪʃən/",
+            "originalMeaning": "A message stating that an arrangement is officially set; here the appointment details sent by text.",
+            "synonyms": [
+              "confirmation text",
+              "reminder",
+              "booking details"
+            ],
+            "antonyms": [
+              "cancellation"
+            ],
+            "examples": [
+              "I didn’t get a confirmation email for my order.",
+              "Please bring your confirmation number to check-in."
+            ],
+            "historicalEvolution": "From Latin “confirmatio”; in English since the 14th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/kæn aɪ tɛkst jɔr ˌkɑnfɚˈmeɪʃən tə ðɪs ˈnʌmbɚ/",
-          "fastIpa": "/kənaɪ tɛkstʃɚ ˌkɑnfɚˈmeɪʃən tə ðɪs ˈnʌmbɚ/",
-          "carefulSpeakerGuide": "can I TEXT your con-fir-MA-tion to this NUM-ber?",
+          "slowIpa": "/kæn aɪ ˈtɛkst jʊr ˌkɑnfɚˈmeɪʃən tu ðɪs ˈnʌmbɚ/",
+          "fastIpa": "/kənaɪ ˈtɛks jɚ ˌkɑnfɚˈmeɪʃn̩ tə ðɪs ˈnʌmbɚ/",
+          "carefulSpeakerGuide": "can i TEXT your con-fir-MA-tion / to THIS NUM-ber",
           "fastSpeechFeatures": [
-            "'text your' palatalizes to /tɛkstʃɚ/.",
-            "'Can I' compresses to /kənaɪ/.",
-            "'to' weakens to /tə/."
+            "“text your”: the final /t/ of “text” often drops before /j/, “tex your.”",
+            "“your”: weakens to /jɚ/.",
+            "“confirmation”: syllabic /n̩/ at the end.",
+            "“to”: weak form /tə/."
           ],
-          "intonationAndChunking": "Can I text your confirmation / to this NUMBER? ↗ — offer, then the detail to verify.",
-          "keyDifference": "Fluent delivery fuses 'text your'; careful delivery separates the words but keeps the final rise."
+          "intonationAndChunking": "Can I TEXT your confirMAtion ↗ / to this NUMber? ↗ — a yes/no question rising at the end; the focus is “text” and “number.”",
+          "keyDifference": "Carefully, “text” keeps its /kst/ cluster; fluently, the /t/ drops and “your” and “to” reduce."
         },
-        "naturalSpeechIpa": "/kənaɪ tɛkstʃɚ ˌkɑnfɚˈmeɪʃən tə ðɪs ˈnʌmbɚ/",
         "grammar": {
-          "structure": "A permission question: 'Can I' + verb 'text' + object 'your confirmation' + destination phrase 'to this number'.",
+          "structure": "Yes/no question: modal (Can) + subject (I) + verb (text) + object (your confirmation) + prepositional phrase of destination (to this number).",
           "points": [
             {
-              "label": "Verb 'text' with destination",
-              "excerpt": "text your confirmation to this number",
-              "explanation": "'Text' takes the thing sent as its object and the destination with 'to', like 'send' — a pattern learners can copy directly."
+              "label": "Noun converted to a verb",
+              "excerpt": "text your confirmation",
+              "explanation": "“Text” works as a transitive verb taking the message as its object; the recipient is expressed with “to” + number."
             },
             {
-              "label": "Deictic 'this number'",
-              "excerpt": "this number",
-              "explanation": "'This' points to the number attached to the current call, which both sides can identify without saying it aloud."
+              "label": "Modal “can” for permission",
+              "excerpt": "Can I text",
+              "explanation": "“Can I” asks permission in a friendly, casual way; “May I” would sound overly formal."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a receptionist holding her phone ready to send a confirmation text while finishing a booking call, bright salon desk, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a smartphone on a kitchen counter lighting up with a new message notification, a woman’s hand with gel-polished nails reaching for it, soft natural light, the screen angled so no text is legible; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kənaɪ ˈtɛks jɚ ˌkɑnfɚˈmeɪʃn̩ tə ðɪs ˈnʌmbɚ/"
       }
     },
     {
       "id": "20",
       "text": "Yep, that works.",
       "speaker": "Taylor",
-      "ipa": "/jɛp ðæt wɚks/",
+      "ipa": "/jɛp ðæʔ ˈwɚks/",
       "image": "rednote/live-lep010/20.webp",
       "sourcePanels": [
         40
       ],
       "focus": "that works",
       "analysis": {
-        "translation": "嗯，可以，这样就行。",
+        "translation": "嗯，可以。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — 'Yep, that works' is peak casual American agreement: a relaxed yes plus the standard 'that works' acceptance formula.",
+          "explanation": "Yes — “Yep, that works” is characteristically American casual agreement; “that works” for accepting a plan is especially common in American speech.",
           "evidence": [
-            "'Yep' is the informal American variant of 'yes'.",
-            "'that works' accepts arrangements of all kinds — times, prices, plans."
+            "“Yep” is an informal yes typical of American speech.",
+            "“that works” means “that is acceptable to me,” used for times, plans, and arrangements.",
+            "The short, upbeat reply fits a casual phone booking."
           ]
         },
         "terms": [
           {
             "term": "that works",
-            "chinese": "这样可以；行得通",
-            "ipa": "/ðæt wɚks/",
-            "originalMeaning": "The arrangement is acceptable. 'That' points back at the proposal — texting the confirmation to her number.",
+            "chinese": "可以；行",
+            "ipa": "/ˈðæt ˈwɚks/",
+            "originalMeaning": "A casual way to say an arrangement is fine with you; here it agrees to receiving the confirmation by text.",
             "synonyms": [
-              "that's fine",
-              "works for me",
-              "sounds good"
+              "sounds good",
+              "that’s fine",
+              "okay"
             ],
             "antonyms": [
-              "that doesn't work",
-              "no good"
+              "that doesn’t work",
+              "that’s not good for me"
             ],
             "examples": [
-              "Tuesday at five? That works.",
-              "Cash or card — either works."
+              "“How about Thursday at four?” “That works.”",
+              "If you can drop it off tomorrow, that works for me."
             ],
-            "historicalEvolution": "From 'work' in its 'function, succeed' sense; the acceptance formula is a 20th-century conversational idiom."
+            "historicalEvolution": "An extension of “work” meaning “function successfully”; the scheduling sense is common in late 20th-century American English."
           },
           {
-            "term": "yep",
-            "chinese": "嗯；对",
+            "term": "Yep",
+            "chinese": "嗯；是的",
             "ipa": "/jɛp/",
-            "originalMeaning": "A casual spoken variant of 'yes', common across the US, especially in relaxed conversation.",
+            "originalMeaning": "An informal yes, more casual than “yes” or “yeah”; here it confirms the caller’s number.",
             "synonyms": [
               "yeah",
-              "yup",
+              "yes",
               "uh-huh"
             ],
             "antonyms": [
               "nope",
-              "nah"
+              "no"
             ],
             "examples": [
-              "Yep, I'm ready.",
-              "Did you lock the door? — Yep."
+              "“Did you lock the door?” “Yep.”",
+              "Yep, I’ll be there by six."
             ],
-            "historicalEvolution": "An altered pronunciation of 'yes' recorded since the late 19th century in American dialect speech."
+            "historicalEvolution": "An American variant of “yes” recorded from the late 19th century; the final /p/ reflects lips closing at the end of the word."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/jɛp ðæt wɚks/",
-          "fastIpa": "/jɛp ðæt wɚks/",
-          "carefulSpeakerGuide": "YEP, that WORKS",
+          "slowIpa": "/jɛp ðæt ˈwɚks/",
+          "fastIpa": "/jɛp ðæʔ ˈwɚks/",
+          "carefulSpeakerGuide": "YEP / that WORKS",
           "fastSpeechFeatures": [
-            "'Yep' is a quick, clipped beat.",
-            "Stress settles on 'works', the acceptance word."
+            "“Yep”: the /p/ is often unreleased.",
+            "“that works”: the /t/ of “that” becomes a glottal stop before /w/, “tha’ works.”"
           ],
-          "intonationAndChunking": "Yep, / that WORKS ↘ — casual yes, then a settled fall.",
-          "keyDifference": "Careful and fluent forms are nearly identical; the casualness is in the choice of 'yep'."
+          "intonationAndChunking": "YEP ↘ / that WORKS ↘ — two falling chunks; the focus is “works.”",
+          "keyDifference": "Carefully, “that” keeps a released /t/; fluently it becomes a glottal stop and the reply runs together."
         },
-        "naturalSpeechIpa": "/jɛp ðæt wɚks/",
         "grammar": {
-          "structure": "A two-part response: affirmation 'Yep' + clause 'that works' with dummy subject 'that'.",
+          "structure": "Response word (Yep) + clause: subject (that) + intransitive verb (works).",
           "points": [
             {
-              "label": "Acceptance formula",
+              "label": "Intransitive “work” (be acceptable)",
               "excerpt": "that works",
-              "explanation": "'That' refers to the whole proposal just made; 'works' judges it functional and acceptable — no literal work is involved."
+              "explanation": "“Work” here means “be acceptable” and takes no object; “that” refers to the text-confirmation plan. Present simple is used because it states a current fact about the plan."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a customer nodding happily on the phone at home, giving a thumbs-up to the arrangement, soft daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman on her phone nodding with a relaxed smile while leaning against a kitchen counter, bright natural light, casual home setting; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jɛp ðæʔ ˈwɚks/"
       }
     },
     {
       "id": "21",
       "text": "Thanks for fitting me in!",
       "speaker": "Taylor",
-      "ipa": "/θæŋks fɚ ˈfɪɾɪŋ mi ɪn/",
+      "ipa": "/ˈθæŋks fɚ ˈfɪɾɪŋ mi ˈɪn/",
       "image": "rednote/live-lep010/21.webp",
       "sourcePanels": [
         41
       ],
       "focus": "fitting me in",
       "analysis": {
-        "translation": "谢谢你帮我挤进档期！",
+        "translation": "谢谢你帮我排上！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'fit someone in' is the gracious American way to thank a business for squeezing you into a busy schedule.",
+          "status": "shared",
+          "explanation": "Yes — natural and polite; “fit me in” is the standard way to thank someone for making room in a busy schedule.",
           "evidence": [
-            "The phrase acknowledges the schedule was tight and the staff made room.",
-            "'Thanks for + -ing' is the standard gratitude frame."
+            "“fit me in” means to find space in a schedule for someone.",
+            "“Thanks for” + -ing gerund is the usual way to thank for an action.",
+            "The phrase implies the salon made an effort, which is polite even when the slot was available."
           ]
         },
         "terms": [
           {
             "term": "fit someone in",
-            "chinese": "在繁忙档期中挤出时间接待",
-            "ipa": "/fɪt ɪn/",
-            "originalMeaning": "To find a space for someone in a full schedule. She thanks the salon for managing to give her a Saturday slot.",
+            "chinese": "（在日程中）给某人挤出时间",
+            "ipa": "/ˈfɪt ... ˈɪn/",
+            "originalMeaning": "To find time for someone or something in a busy schedule; here the caller thanks the salon for giving her a slot. Literally, to make something fit inside a space.",
             "synonyms": [
               "squeeze someone in",
               "get someone in",
-              "make room for someone"
+              "make time for"
             ],
             "antonyms": [
               "turn someone away",
-              "be booked solid"
+              "be fully booked"
             ],
             "examples": [
-              "The doctor fit me in between patients.",
-              "Thanks for fitting us in on short notice."
+              "The doctor fit me in at the end of the day.",
+              "I’m trying to fit in a workout before my meeting."
             ],
-            "historicalEvolution": "From 'fit' (Old English fitt, a portion or match) in its 'be the right size' sense; the scheduling use pictures a slot as a space the person must fit into."
+            "historicalEvolution": "“Fit” as a verb meaning “be the right size” dates from the 16th century; “fit in” for scheduling is a figurative extension."
+          },
+          {
+            "term": "Thanks for + -ing",
+            "chinese": "谢谢你（做了某事）",
+            "ipa": "/ˈθæŋks fɚ/",
+            "originalMeaning": "A pattern for thanking someone for a specific action; here it thanks the receptionist for finding a slot.",
+            "synonyms": [
+              "I appreciate you + -ing",
+              "thank you for + -ing"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Thanks for picking me up from the airport.",
+              "Thanks for being so patient with me."
+            ],
+            "historicalEvolution": "“Thanks” as a short form of “thank you” dates from the 16th century; “for” + gerund is a standard pattern."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/θæŋks fɔr ˈfɪtɪŋ mi ɪn/",
-          "fastIpa": "/θæŋks fɚ ˈfɪɾɪŋ mi ɪn/",
-          "carefulSpeakerGuide": "THANKS for FIT-ting me IN!",
+          "slowIpa": "/ˈθæŋks fɔr ˈfɪtɪŋ mi ˈɪn/",
+          "fastIpa": "/ˈθæŋks fɚ ˈfɪɾɪŋ mi ˈɪn/",
+          "carefulSpeakerGuide": "THANKS for FIT-ting me IN",
           "fastSpeechFeatures": [
-            "The /t/ of 'fitting' flaps to /ɾ/.",
-            "'for' weakens to /fɚ/.",
-            "Warm rising-falling pitch carries the gratitude."
+            "“for”: weak form /fɚ/.",
+            "“fitting”: flapped /t/, “FID-ding.”",
+            "“me in”: a /j/ glide links them, “mee-yin.”"
           ],
-          "intonationAndChunking": "Thanks / for fitting me IN! ↗↘ — gratitude with a warm peak on 'in'.",
-          "keyDifference": "Fluent delivery flaps 'fitting' and weakens 'for'; careful delivery keeps both full."
+          "intonationAndChunking": "THANKS for fitting me IN ↘ — one chunk with a fall; the focus is “thanks” and “in.”",
+          "keyDifference": "Carefully, “fitting” has a clear /t/ and “for” is full; fluently, the /t/ flaps and “for” weakens."
         },
-        "naturalSpeechIpa": "/θæŋks fɚ ˈfɪɾɪŋ mi ɪn/",
         "grammar": {
-          "structure": "A gratitude formula: 'Thanks for' + gerund phrase 'fitting me in'.",
+          "structure": "Verbless thanking formula (Thanks) + prepositional phrase with a gerund clause (for fitting me in).",
           "points": [
             {
-              "label": "'Thanks for' + gerund",
-              "excerpt": "Thanks for fitting me in",
-              "explanation": "The gerund after 'for' names the favor received; the pattern extends to any kindness: 'Thanks for calling', 'Thanks for waiting'."
+              "label": "Gerund after a preposition",
+              "excerpt": "for fitting me in",
+              "explanation": "After “for,” the verb takes -ing form; “Thanks for fit me in” or “Thanks to fit me in” would be incorrect."
+            },
+            {
+              "label": "Phrasal verb + object",
+              "excerpt": "fitting me in",
+              "explanation": "The pronoun “me” sits between “fitting” and “in”; pronouns must precede the particle."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a grateful customer smiling into her phone, hand on her chest in thanks, home setting, soft daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a happy young woman on her phone, smiling warmly and pressing a hand to her chest in gratitude, standing by a window with soft daylight; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈθæŋks fɚ ˈfɪɾɪŋ mi ˈɪn/"
       }
     },
     {
       "id": "22",
       "text": "Of course.",
       "speaker": "Amelia",
-      "ipa": "/ə kɔrs/",
+      "ipa": "/əv ˈkɔrs/",
       "image": "rednote/live-lep010/22.webp",
       "sourcePanels": [
         43
       ],
       "focus": "Of course",
       "analysis": {
-        "translation": "当然（不用谢）。",
+        "translation": "不客气。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — answering thanks with 'Of course' is a warm, modern American alternative to 'You're welcome', common in friendly service settings.",
+          "status": "shared",
+          "explanation": "Yes — “Of course” as a reply to thanks is common in present-day American English, meaning “it was no trouble.”",
           "evidence": [
-            "It treats the favor as natural, nothing to make a fuss about.",
-            "Salons and cafés use it constantly with regulars and newcomers alike."
+            "“Of course” in response to thanks signals that helping was natural, warmer than a plain “You’re welcome.”",
+            "This reply has become very common in American service speech, especially among younger speakers.",
+            "It is also used in British English, so it is not uniquely American."
           ]
         },
         "terms": [
           {
-            "term": "of course",
-            "chinese": "当然；不用客气",
-            "ipa": "/əv kɔrs/",
-            "originalMeaning": "Beyond its 'obviously' sense, 'Of course' answers thanks by saying the help was only natural. Here it closes the call graciously.",
+            "term": "Of course (reply to thanks)",
+            "chinese": "不客气；应该的",
+            "ipa": "/əv ˈkɔrs/",
+            "originalMeaning": "A reply to thanks meaning “no need to thank me, it was natural to help”; here the receptionist accepts the caller’s thanks.",
             "synonyms": [
-              "you're welcome",
-              "my pleasure",
-              "absolutely"
+              "you’re welcome",
+              "no problem",
+              "my pleasure"
             ],
             "antonyms": [],
             "examples": [
-              "Thanks for your help. — Of course.",
-              "Of course, take your time."
+              "“Thanks for covering my shift.” “Of course!”",
+              "“I really appreciate your help.” “Of course, anytime.”"
             ],
-            "historicalEvolution": "From 'course' in its 'natural path' sense: 'of course' meant 'as a matter of course' from the 16th century."
+            "historicalEvolution": "“Of course” originally meant “in the natural course of things” (16th century); its use as a reply to thanks is more recent."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/əv kɔrs/",
-          "fastIpa": "/ə kɔrs/",
+          "slowIpa": "/ʌv ˈkɔrs/",
+          "fastIpa": "/əv ˈkɔrs/",
           "carefulSpeakerGuide": "of COURSE",
           "fastSpeechFeatures": [
-            "The /v/ of 'of' may drop in quick speech: /ə kɔrs/.",
-            "A warm falling pitch closes the exchange."
+            "“of”: weak form /əv/, sometimes just /ə/: “uh-COURSE.”",
+            "“course”: rhotic /kɔrs/ with a clear American /r/."
           ],
-          "intonationAndChunking": "Of COURSE ↘ — a gracious falling close.",
-          "keyDifference": "Fluent delivery may lose the /v/; careful delivery keeps it."
+          "intonationAndChunking": "of COURSE ↘ — one chunk with a fall; the focus is “course.”",
+          "keyDifference": "Carefully, “of” has a full vowel /ʌv/; fluently it reduces to /əv/ or /ə/."
         },
-        "naturalSpeechIpa": "/ə kɔrs/",
         "grammar": {
-          "structure": "An elliptical response formula answering the thanks in the previous turn.",
+          "structure": "Fixed prepositional phrase used as a complete reply.",
           "points": [
             {
-              "label": "Formulaic response",
-              "excerpt": "Of course",
-              "explanation": "The phrase stands alone as a complete reply; its literal 'as a matter of course' meaning explains why it works as 'you're welcome'."
+              "label": "Fixed expression",
+              "excerpt": "Of course.",
+              "explanation": "A set phrase that stands alone as a reply; here it accepts thanks rather than agreeing to a request."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a receptionist waving off thanks with a warm smile at the end of a booking call, bright salon, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a smiling nail salon receptionist on the phone with a warm, welcoming expression, front desk with polish displays behind her, bright natural light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əv ˈkɔrs/"
       }
     },
     {
       "id": "23",
       "text": "See you Saturday!",
       "speaker": "Amelia",
-      "ipa": "/si jə ˈsætɚdeɪ/",
+      "ipa": "/ˈsi jə ˈsæɾɚˌdeɪ/",
       "image": "rednote/live-lep010/23.webp",
       "sourcePanels": [
         44
@@ -1745,56 +1921,59 @@
       "analysis": {
         "translation": "周六见！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'See you Saturday!' is the standard American service farewell for an upcoming appointment; American English commonly drops 'on' before the day in this formula.",
+          "status": "shared",
+          "explanation": "Yes — “See you” + day is the standard friendly farewell in American English and elsewhere.",
           "evidence": [
-            "Shops close bookings with 'See you + day' every day.",
-            "The exclamation keeps the goodbye warm and forward-looking."
+            "“See you Saturday” drops “I’ll” and “on,” which is normal in a farewell.",
+            "Naming the day reminds the customer of the appointment."
           ]
         },
         "terms": [
           {
-            "term": "see you",
-            "chinese": "回头见；到时见",
-            "ipa": "/si jə/",
-            "originalMeaning": "Short for 'I'll see you', the universal farewell when a next meeting is expected. Followed directly by the day, it doubles as an appointment reminder.",
+            "term": "See you + day",
+            "chinese": "（某天）见",
+            "ipa": "/ˈsi ju/",
+            "originalMeaning": "A casual goodbye that names the next time you will meet; here it reminds the customer of Saturday’s appointment.",
             "synonyms": [
               "see you then",
-              "see you on Saturday (fuller form)"
+              "talk to you later"
             ],
-            "antonyms": [
-              "goodbye (final)"
-            ],
+            "antonyms": [],
             "examples": [
-              "See you Monday!",
-              "See you at the gym."
+              "See you Monday — have a great weekend!",
+              "See you tomorrow at practice."
             ],
-            "historicalEvolution": "Short for 'I will see you'; the day-name farewell formula is a 20th-century conversational pattern."
+            "historicalEvolution": "Short for “I’ll see you (on) ...”; this clipped farewell has been common since the 20th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/si jə ˈsætɚˌdeɪ/",
-          "fastIpa": "/si jə ˈsætɚdeɪ/",
-          "carefulSpeakerGuide": "SEE you SAT-ur-day!",
+          "slowIpa": "/ˈsi ju ˈsætɚˌdeɪ/",
+          "fastIpa": "/ˈsi jə ˈsæɾɚˌdeɪ/",
+          "carefulSpeakerGuide": "SEE you SAT-ur-day",
           "fastSpeechFeatures": [
-            "'you' weakens to /jə/ in the formula.",
-            "The /t/ of 'Saturday' flaps."
+            "“you”: weak form /jə/, “see-ya.”",
+            "“Saturday”: flapped /t/, “SA-der-day.”"
           ],
-          "intonationAndChunking": "See you / SATURDAY! ↗↘ — a bright, forward-looking goodbye.",
-          "keyDifference": "Fluent delivery weakens 'you' and flaps 'Saturday'; careful delivery restores both."
+          "intonationAndChunking": "See you SATurday ↘ — one chunk with a cheerful fall; the focus is “Saturday.”",
+          "keyDifference": "Carefully, “you” is full /ju/; fluently it reduces to /jə/ and “Saturday” has a flap."
         },
-        "naturalSpeechIpa": "/si jə ˈsætɚdeɪ/",
         "grammar": {
-          "structure": "An elliptical farewell: '(I'll) see you (on) Saturday', with subject, auxiliary, and preposition all dropped.",
+          "structure": "Elliptical clause: (I’ll) see + object (you) + time noun phrase (Saturday).",
           "points": [
             {
-              "label": "Dropped 'on' before days",
-              "excerpt": "See you Saturday",
-              "explanation": "In this farewell formula American English routinely omits 'on' before a day name; the fuller 'on Saturday' is equally correct."
+              "label": "Ellipsis of the subject",
+              "excerpt": "See you Saturday!",
+              "explanation": "Short for “I’ll see you on Saturday”; dropping “I’ll” is standard in farewells."
+            },
+            {
+              "label": "Bare weekday as a time adverbial",
+              "excerpt": "Saturday",
+              "explanation": "American English often drops “on” before a weekday; “See you on Saturday” is also correct but less casual."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a receptionist waving goodbye at the end of a phone booking, appointment calendar open in front of her, bright salon, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a nail salon receptionist waving goodbye while hanging up the phone at the front desk, bright natural light, polish displays behind her; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsi jə ˈsæɾɚˌdeɪ/"
       }
     }
   ]

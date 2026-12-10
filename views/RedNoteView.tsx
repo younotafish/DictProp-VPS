@@ -3,7 +3,7 @@ import { ListRestart, Loader2 } from 'lucide-react';
 import type { ItemChangeRequest, ReviewRating, StoredItem } from '../types';
 import { REDNOTE_COLLECTIONS, type RedNoteCollection, type RedNoteSentence, type RedNoteSource } from '../services/rednoteCatalog';
 import { VOCAB_THEMES, type VocabTheme, type VocabWord } from '../services/vocabCatalog';
-import { buildRedNoteStudyItems, indexRedNoteProgress } from '../services/rednoteProgress';
+import { buildRedNoteStudyItems, indexRedNoteProgress, withCurrentRedNoteAnalysis } from '../services/rednoteProgress';
 import {
   indexRedNoteDeletions, planRedNoteCollectionDeletion, planRedNoteSentenceDeletion,
   visibleRedNoteCollections,
@@ -24,6 +24,11 @@ import { RedNoteCollectionScreen } from './reading/RedNoteCollectionScreen';
 import { ContinueCard } from './reading/catalogListParts';
 import { useCatalogVisits } from './reading/useCatalogVisits';
 import { readStoredFolds, storeFolds } from './reading/rednoteFolds';
+
+/** Every catalog line by its id, for bringing the learner's analysis copies up to date. */
+const REDNOTE_SENTENCES_BY_ID: ReadonlyMap<string, RedNoteSentence> = new Map(
+  REDNOTE_COLLECTIONS.flatMap(collection => collection.sentences.map(sentence => [sentence.id, sentence] as const)),
+);
 
 // The themed-vocabulary section, catalog and screens, loads only when its entry card on the index is tapped.
 const VocabView = React.lazy(() => import('./VocabView').then(module => ({ default: module.VocabView })));
@@ -147,10 +152,17 @@ export const RedNoteView: React.FC<RedNoteViewProps> = ({
   // Records earlier builds wrote in a shape the server refuses (repairCatalogRecord) are put right once, here
   // where the tab's items are: the repaired copy is pushed as any edit is. Repairs are idempotent, so a list
   // that changes again finds nothing left to do.
+  // The same pass brings the learner's copies of RedNote analyses (their progress records' and favorites') up to
+  // the catalog's current analysis when it has been rewritten (withCurrentRedNoteAnalysis).
   useEffect(() => {
     if (!onRepairItem) return;
     for (const item of [...progressItems, ...vocabFavoriteItems]) {
       if (repairCatalogRecord(item)) onRepairItem(item.data.id, repairCatalogRecord);
+    }
+    for (const item of progressItems) {
+      if (withCurrentRedNoteAnalysis(item, REDNOTE_SENTENCES_BY_ID)) {
+        onRepairItem(item.data.id, live => withCurrentRedNoteAnalysis(live, REDNOTE_SENTENCES_BY_ID));
+      }
     }
   }, [progressItems, vocabFavoriteItems, onRepairItem]);
 

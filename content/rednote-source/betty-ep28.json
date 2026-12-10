@@ -13,236 +13,239 @@
       "id": "01",
       "text": "It's all over the keys.",
       "speaker": "Betty",
-      "ipa": "/ɪts ˈɔl ˈoʊvər ðə ˈkiz/",
+      "ipa": "/ɪts ˈɔˌloʊvɚ ðə ˈkiz/",
       "image": "rednote/betty-ep28/01.webp",
       "sourcePanels": [
         2
       ],
       "focus": "all over the keys",
       "analysis": {
-        "translation": "键盘上到处都是（汤）。",
+        "translation": "键盘上全是汤。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — “all over” is the everyday American way to say a liquid has spread across a whole surface. The subject of the spill (the noodle soup) is so obvious on screen that it is simply “it.”",
+          "status": "shared",
+          "explanation": "Yes — natural everyday English; \"all over\" is the idiomatic way to say a spill has spread across a surface.",
           "evidence": [
-            "“All over + surface” is the fixed spill pattern: all over the keys, all over my shirt.",
-            "The flat statement of fact, with no exclamation, reads as stunned disbelief."
+            "\"It's all over the keys\" is how a native speaker describes a mess spread everywhere on something.",
+            "\"the keys\" naturally means the keyboard keys in context; \"It's all over the keyboard\" would be equally natural."
           ]
         },
         "terms": [
           {
             "term": "all over",
-            "chinese": "到处都是；遍布",
-            "ipa": "/ɔl ˈoʊvər/",
-            "originalMeaning": "Spread across the entire surface of something, with no clean area left. For a spill on a keyboard, it means every key is soaked — the disaster is total, not partial.",
+            "chinese": "到处都是；满……都是",
+            "ipa": "/ˌɔl ˈoʊvɚ/",
+            "originalMeaning": "Spread across every part of a surface or place; here the soup covers the whole keyboard. It can also mean \"finished\" (\"It's all over\").",
             "synonyms": [
-              "all across",
+              "everywhere on",
               "covering",
-              "splashed over"
+              "splattered across"
             ],
-            "antonyms": [
-              "in one spot",
-              "barely on"
-            ],
+            "antonyms": [],
             "examples": [
-              "The coffee went all over the keys and the trackpad.",
-              "There was glitter all over the floor for weeks."
+              "The kids got paint all over the kitchen floor.",
+              "There's dog hair all over my black pants."
             ],
-            "historicalEvolution": "Over descends from Old English ofer; the distributive phrase “all over” for “in every part of a surface” has been standard English since the Middle Ages and is now the default spill report."
+            "historicalEvolution": "\"All over\" meaning \"over the whole surface\" has been used since Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪts ˈɔl ˈoʊvər ðə ˈkiz/",
-          "fastIpa": "/ɪts ˈɔl ˈoʊvər ðə ˈkiz/",
-          "carefulSpeakerGuide": "It's ALL Over the KEYS",
+          "slowIpa": "/ɪts ˈɔl ˈoʊvɚ ðə ˈkiz/",
+          "fastIpa": "/ɪts ˈɔˌloʊvɚ ðə ˈkiz/",
+          "carefulSpeakerGuide": "it's ALL O-ver the KEYS",
           "fastSpeechFeatures": [
-            "The three heavy words — all, over, keys — each take a beat; the sentence is short enough that nothing reduces."
+            "\"all over\": the /l/ links onto \"over\", sounding like \"aw-lover\".",
+            "\"over\": ends in r-colored /ɚ/.",
+            "\"keys\": the final \"s\" is voiced, /z/."
           ],
-          "intonationAndChunking": "It's ALL OVer the KEYS ↘ — a flat falling inventory of the damage.",
-          "keyDifference": "Careful and fluent versions nearly match; fluency just tightens the rhythm into a stunned report."
+          "intonationAndChunking": "it's ALL over the KEYS ↘ — stress on \"all\" for the extent of the damage, then a fall on \"keys\".",
+          "keyDifference": "Carefully, \"all\" and \"over\" are separate; fluently, the /l/ slides into \"over\" and \"the\" is barely heard."
         },
-        "naturalSpeechIpa": "/ɪts ˈɔl ˈoʊvər ðə ˈkiz/",
         "grammar": {
-          "structure": "Copular-locative clause: It + is + extent phrase (all over the keys). The keys stand in for the whole laptop — the part that matters.",
+          "structure": "A copular clause: subject \"It\" (the spilled soup) + \"'s\" + prepositional phrase \"all over the keys\".",
           "points": [
             {
-              "label": "Extent phrase as predicate",
+              "label": "Pronoun with situational reference",
+              "excerpt": "It's",
+              "explanation": "\"It\" refers to the spilled soup, which is obvious from the scene, so it never needs to be named."
+            },
+            {
+              "label": "Intensified preposition",
               "excerpt": "all over the keys",
-              "explanation": "“All over + NP” functions as the whole predicate after “is,” quantifying the coverage: not on some keys, on all of them. The totality is the news."
+              "explanation": "\"All\" intensifies \"over\" to mean covering everything; plain \"over the keys\" would not convey the spread."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of two hands holding a bowl of spicy noodles suspended directly above a laptop keyboard, red broth beginning to splash, tense kitchen light, close shot, no readable text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a laptop keyboard covered in red, oily noodle soup with a few noodles on the keys, a young woman's hands hovering above it in shock, an overturned bowl at the edge of the desk, warm desk lamp light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/ɪts ˈɔˌloʊvɚ ðə ˈkiz/"
       }
     },
     {
       "id": "02",
       "text": "Of all things, it had to be the spicy one.",
       "speaker": "Betty",
-      "ipa": "/əv ˈɔl ˈθɪŋz ɪt ˈhæɾə bi ðə ˈspaɪsi ˈwʌn/",
+      "ipa": "/ə ˈvɔl ˈθɪŋz ɪt ˈhæ tə bi ðə ˈspaɪsi wʌn/",
       "image": "rednote/betty-ep28/02.webp",
       "sourcePanels": [
         3
       ],
       "focus": "Of all things",
       "analysis": {
-        "translation": "那么多东西，偏偏是辣的这碗。",
+        "translation": "偏偏还是那碗辣的。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — “Of all things” is the standard American complaint opener for the worst possible variant, and “it had to be…” is the fatalistic frame that pairs with it. Of everything she could have spilled, fate chose the spicy noodles.",
+          "status": "shared",
+          "explanation": "Yes — idiomatic English; \"Of all things\" and \"it had to be\" together are a natural way to complain about the worst possible luck.",
           "evidence": [
-            "“Of all things/people/places” is a fixed exclamatory frame in American English.",
-            "“Had to be” expresses bitter inevitability — the outcome feels rigged against her."
+            "\"Of all things\" introduces the most unlucky or surprising choice among the possibilities.",
+            "\"it had to be\" expresses rueful inevitability, as if fate picked the worst option.",
+            "\"the spicy one\" uses \"one\" to avoid repeating \"bowl\" or \"noodles\"."
           ]
         },
         "terms": [
           {
             "term": "of all things",
-            "chinese": "偏偏（是这个）；在所有东西中",
-            "ipa": "/ʌv ɔl θɪŋz/",
-            "originalMeaning": "An exclamation marking that the actual outcome is the worst or most ironic candidate in the whole set. Not just any soup — the spicy one, the one that stains, burns, and smells forever.",
+            "chinese": "偏偏；什么不好偏偏是",
+            "ipa": "/əv ˈɔl ˈθɪŋz/",
+            "originalMeaning": "Used to show that something is surprising or especially unlucky compared with all other possibilities; here, that the spilled food was the spicy one.",
             "synonyms": [
-              "of everything",
-              "of all the luck",
-              "why did it have to be"
+              "of all the things",
+              "out of everything",
+              "wouldn't you know it"
             ],
-            "antonyms": [
-              "as expected",
-              "thankfully"
-            ],
+            "antonyms": [],
             "examples": [
-              "Of all things, the printer broke the morning of the deadline.",
-              "He spilled coffee on his only white shirt — of all things, on interview day."
+              "He proposed at a gas station, of all places.",
+              "She got sick on her wedding day, of all days."
             ],
-            "historicalEvolution": "The partitive “of all…” construction for picking the extreme member of a set is centuries old; the exasperated standalone use (“Of all things!”) is attested from the 18th century."
+            "historicalEvolution": "A long-standing English emphatic pattern; \"of all places\" and \"of all people\" follow the same model."
           },
           {
-            "term": "had to be",
-            "chinese": "偏偏是；注定是",
-            "ipa": "/hæd tə bi/",
-            "originalMeaning": "In this frame, “had to be” does not report an obligation — it complains that fate required the worst option. The past tense makes the disaster feel pre-written.",
+            "term": "it had to be",
+            "chinese": "偏偏是；怎么就非得是",
+            "ipa": "/ɪt ˈhæd tə bi/",
+            "originalMeaning": "A rueful phrase meaning that, by bad luck, the worst option was the one that happened; here, the spicy soup.",
             "synonyms": [
-              "it just had to be",
-              "of course it was"
+              "of course it was",
+              "naturally it was",
+              "just my luck"
             ],
-            "antonyms": [
-              "it luckily wasn't"
-            ],
+            "antonyms": [],
             "examples": [
-              "The one day I wear suede, it had to be the rainstorm.",
-              "It had to be the spicy one — the mild soup would have been too easy."
+              "The one day I forgot my umbrella, it had to rain.",
+              "Out of all the shirts, it had to be my white one that got stained."
             ],
-            "historicalEvolution": "Have to as obligation descends from medieval English; the fatalistic extension — the universe “requiring” the worst outcome — is a modern conversational irony built on the same grammar."
+            "historicalEvolution": "An ordinary use of \"have to\" for something seen as inevitable; no specific origin."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ʌv ˈɔl ˈθɪŋz ɪt ˈhæd tə bi ðə ˈspaɪsi ˈwʌn/",
-          "fastIpa": "/əv ˈɔl ˈθɪŋz ɪt ˈhæɾə bi ðə ˈspaɪsi ˈwʌn/",
-          "carefulSpeakerGuide": "Of ALL THINGS / it HAD to be the SPIcy one",
+          "slowIpa": "/əv ˈɔl ˈθɪŋz | ɪt ˈhæd tu bi ðə ˈspaɪsi ˌwʌn/",
+          "fastIpa": "/ə ˈvɔl ˈθɪŋz ɪt ˈhæ tə bi ðə ˈspaɪsi wʌn/",
+          "carefulSpeakerGuide": "of ALL THINGS / it HAD to be the SPI-cy one",
           "fastSpeechFeatures": [
-            "“had to” fuses into /hæɾə/ with the American flap.",
-            "“of” weakens to /əv/ at the front of the fluent run."
+            "\"Of all\": \"of\" weakens to /əv/ and its /v/ links onto \"all\", \"uh-vall\".",
+            "\"had to\": the /d/ merges with the /t/ of \"to\", so it sounds like \"ha-tuh\".",
+            "\"one\": unstressed at the end, since the new information is \"spicy\"."
           ],
-          "intonationAndChunking": "Of ALL THINGS ↗ / it HAD to be the SPIcy ONE ↘ — the opener rises in protest, then fate delivers the verdict.",
-          "keyDifference": "Careful delivery keeps “had to be” as three clear words; fluent delivery compresses them so the sentence rushes toward “the spicy one,” the actual culprit."
+          "intonationAndChunking": "of ALL THINGS / it HAD to be the SPIcy one ↘ — two chunks; the focus is on \"spicy\", with \"one\" trailing low.",
+          "keyDifference": "Carefully, \"of\" and \"had to\" are full; fluently, \"of all\" links, \"had to\" becomes \"ha-tuh\", and \"one\" is nearly swallowed."
         },
-        "naturalSpeechIpa": "/əv ˈɔl ˈθɪŋz ɪt ˈhæɾə bi ðə ˈspaɪsi ˈwʌn/",
         "grammar": {
-          "structure": "Exclamatory sentence: fronted partitive phrase (Of all things) + clause with subject it + had to be + predicate noun phrase (the spicy one).",
+          "structure": "Fronted emphatic phrase \"Of all things\" + main clause \"it had to be the spicy one\".",
           "points": [
             {
-              "label": "Fronted partitive exclamation",
-              "excerpt": "Of all things",
-              "explanation": "The phrase is lifted to the front to frame the whole clause as the worst-case pick from a set; the main clause then names the winner."
+              "label": "\"Had to\" for ironic inevitability",
+              "excerpt": "it had to be",
+              "explanation": "\"Had to\" here expresses bad luck, as if fate forced the worst outcome; it is not about obligation."
             },
             {
-              "label": "Fatalistic had to be",
-              "excerpt": "it had to be the spicy one",
-              "explanation": "Modal past “had to” presents the outcome as compulsory. A neutral report would use “it was the spicy one”; “had to be” adds the grievance."
+              "label": "Substitute \"one\"",
+              "excerpt": "the spicy one",
+              "explanation": "\"One\" replaces a countable noun already understood (the bowl), so the adjective \"spicy\" carries the new information."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a young woman staring down at a laptop keyboard soaked in red spicy noodle broth, noodles draped across the keys, her face a mask of disbelief, indoor light, medium close shot, no readable text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photo, a young woman at a desk staring in despair at a laptop drenched in bright red chili oil soup, a second untouched mild bowl of noodles sitting safely nearby, warm desk lamp light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/ə ˈvɔl ˈθɪŋz ɪt ˈhæ tə bi ðə ˈspaɪsi wʌn/"
       }
     },
     {
       "id": "03",
       "text": "I think it's completely done for.",
       "speaker": "Betty",
-      "ipa": "/aɪ ˈθɪŋk ɪts kəmˈplitli ˈdʌn ˈfɔr/",
+      "ipa": "/aɪ ˈθɪŋk ɪts kəmˈpliʔli ˈdʌn fɔr/",
       "image": "rednote/betty-ep28/03.webp",
       "sourcePanels": [
         4
       ],
       "focus": "done for",
       "analysis": {
-        "translation": "我觉得它彻底没救了。",
+        "translation": "我觉得它彻底完蛋了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — “done for” is the standard American verdict for anything beyond repair, from laptops to careers. Prefacing it with “I think” softens the diagnosis the way a doctor would — she is pronouncing the laptop dead.",
+          "status": "shared",
+          "explanation": "Yes — natural informal English; \"done for\" means ruined beyond saving, and \"completely\" is a natural intensifier with it.",
           "evidence": [
-            "“Done for” is a fixed predicate meaning ruined, finished, beyond saving.",
-            "“I think” as a hedge before bad news is ordinary American politeness, even toward a laptop."
+            "\"done for\" is the informal set phrase for something ruined or doomed.",
+            "\"I think\" softens the verdict, as speakers do when they fear the worst."
           ]
         },
         "terms": [
           {
             "term": "done for",
-            "chinese": "完蛋了；没救了",
-            "ipa": "/dʌn fɔr/",
-            "originalMeaning": "Finished, ruined, beyond recovery. Said of the soup-soaked laptop, it means no amount of rice or repair will bring it back. The phrase applies equally to people (“I'm done for”) and plans.",
+            "chinese": "完蛋了；报废了",
+            "ipa": "/ˈdʌn fɔr/",
+            "originalMeaning": "Ruined, broken beyond repair, or in serious trouble; here the laptop seems beyond saving.",
             "synonyms": [
-              "finished",
               "ruined",
-              "dead (of a machine)",
-              "toast (slang)"
+              "toast",
+              "a goner"
             ],
             "antonyms": [
-              "fine",
               "salvageable",
-              "good as new"
+              "good as new",
+              "fixable"
             ],
             "examples": [
-              "The phone went through the wash — it's completely done for.",
-              "After that third missed deadline, he knew the project was done for."
+              "If the boss finds out, we're done for.",
+              "These sneakers are done for, there's a hole in the sole."
             ],
-            "historicalEvolution": "Done for in the “ruined” sense is attested from the 19th century, growing out of “done” (cooked, finished) — the same metaphor that gives us “done” for cooked food: what is done is over, one way or another."
+            "historicalEvolution": "\"Done for\" in the sense of ruined or killed is recorded from the 19th century, from \"do for\" meaning to destroy or kill."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ ˈθɪŋk ɪts kəmˈplitli ˈdʌn ˈfɔr/",
-          "fastIpa": "/aɪ ˈθɪŋk ɪts kəmˈplitli ˈdʌn ˈfɔr/",
-          "carefulSpeakerGuide": "I THINK it's comPLETEly DONE for",
+          "slowIpa": "/aɪ ˈθɪŋk ɪts kəmˈplitli ˈdʌn fɔr/",
+          "fastIpa": "/aɪ ˈθɪŋk ɪts kəmˈpliʔli ˈdʌn fɔr/",
+          "carefulSpeakerGuide": "i THINK it's com-PLETE-ly DONE for",
           "fastSpeechFeatures": [
-            "The verdict phrase “done for” keeps full stress; the hedge “I think” runs lighter in front of it."
+            "\"think it's\": the /k/ links onto \"it's\", \"thing-kits\".",
+            "\"completely\": the /t/ before /l/ is a glottal stop.",
+            "\"for\": keeps its full vowel /fɔr/ here because it ends the phrase."
           ],
-          "intonationAndChunking": "I THINK ↗ / it's comPLETEly DONE for ↘ — the hedge rises hopefully, the verdict drops.",
-          "keyDifference": "Fluency changes little here — the sentence is delivered like a diagnosis in both versions, with DONE FOR carrying the fall."
+          "intonationAndChunking": "i think it's comPLETEly DONE for ↘ — the focus is on \"done\", with a resigned fall; \"for\" trails off.",
+          "keyDifference": "Carefully, \"completely\" has a clear /t/; fluently it is glottalized, and \"think it's\" runs together."
         },
-        "naturalSpeechIpa": "/aɪ ˈθɪŋk ɪts kəmˈplitli ˈdʌn ˈfɔr/",
         "grammar": {
-          "structure": "Hedged statement: matrix clause I think + embedded clause (it's completely done for), where the embedded clause carries the real content.",
+          "structure": "Main clause \"I think\" + content clause with zero \"that\": \"it's completely done for\".",
           "points": [
             {
-              "label": "I think as a hedge",
+              "label": "Zero \"that\" content clause",
               "excerpt": "I think it's",
-              "explanation": "The speaker commits to the embedded claim while formally marking it as judgment, not certainty — a courtesy hedge even when the patient is a laptop."
+              "explanation": "\"That\" after \"think\" is usually dropped in speech; \"I think\" hedges the verdict."
             },
             {
-              "label": "Totalizer before done for",
-              "excerpt": "completely done for",
-              "explanation": "“Completely” closes the last loophole: not partly damaged, entirely finished. Done for already implies total; the adverb is there for the record."
+              "label": "Fixed adjectival phrase",
+              "excerpt": "done for",
+              "explanation": "\"Done for\" works as a single adjective after \"be\"; \"for\" stays at the end and takes no object."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a young woman inspecting a soup-soaked laptop with the grave expression of a doctor delivering bad news, tissues in one hand, indoor light, medium shot, no readable text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photo, a young woman holding a dripping laptop upside down over a towel, its black screen dead, sauce stains on the keyboard, her face resigned, small apartment desk in warm lamp light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈθɪŋk ɪts kəmˈpliʔli ˈdʌn fɔr/"
       }
     },
     {
       "id": "04",
       "text": "I swear this thing is gonna smell like a cheap noodle shop for the rest of its life.",
       "speaker": "Betty",
-      "ipa": "/aɪ ˈswɛr ðɪs ˈθɪŋ ɪz ˈɡʌnə ˈsmɛl ˈlaɪk ə ˈtʃip ˈnudəl ˈʃɑp fər ðə ˈrɛst əv ɪts ˈlaɪf/",
+      "ipa": "/aɪ ˈswɛr ðɪs ˈθɪŋz ˈɡʌnə ˈsmɛɫ laɪk ə ˈtʃip ˈnudəɫ ʃɑp fɚ ðə ˈrɛstəv ɪts ˈlaɪf/",
       "image": "rednote/betty-ep28/04.webp",
       "sourcePanels": [
         5,
@@ -250,163 +253,208 @@
       ],
       "focus": "gonna smell like",
       "analysis": {
-        "translation": "我发誓，这东西这辈子都会散发着一股廉价面馆的味道。",
+        "translation": "我发誓，这玩意儿这辈子都会一股廉价面馆的味儿。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — gloriously natural American exaggeration. “I swear” opens a prediction she treats as certain, “gonna” keeps it spoken, and “for the rest of its life” stretches a smell into a life sentence.",
+          "status": "shared",
+          "explanation": "Yes — natural casual American speech; \"I swear\", \"gonna\" and \"for the rest of its life\" are all idiomatic, informal and widely used.",
           "evidence": [
-            "“I swear + clause” is the standard American way to vouch for a prediction or complaint.",
-            "“Gonna” (going to) is normal in this register of casual speech; writing it out as “going to” would sound stiff here."
+            "\"I swear\" introduces an emphatic, exaggerated prediction rather than a real oath.",
+            "\"gonna\" is the normal spoken form of \"going to\" in casual American English.",
+            "\"for the rest of its life\" humorously treats the laptop as a living thing.",
+            "\"this thing\" is the casual way to refer to an object you are frustrated with."
           ]
         },
         "terms": [
           {
             "term": "I swear",
-            "chinese": "我发誓；我敢说",
-            "ipa": "/aɪ swɛr/",
-            "originalMeaning": "An oath formula that upgrades a statement into a personal guarantee. She cannot know the laptop will smell forever — “I swear” lends the prediction courtroom weight for comic effect.",
+            "chinese": "我发誓；真的",
+            "ipa": "/aɪ ˈswɛr/",
+            "originalMeaning": "An emphatic opener meaning \"I really mean this\", not a formal oath; here it strengthens her exaggerated prediction.",
             "synonyms": [
-              "I promise",
-              "I guarantee",
-              "mark my words"
+              "honestly",
+              "I'm telling you",
+              "seriously"
             ],
-            "antonyms": [
-              "I doubt",
-              "maybe, maybe not"
-            ],
+            "antonyms": [],
             "examples": [
-              "I swear this thing is gonna smell like a cheap noodle shop for the rest of its life.",
-              "I swear, the traffic gets worse every single week."
+              "I swear, this printer hates me.",
+              "I swear I'll never eat there again."
             ],
-            "historicalEvolution": "Swear descends from Old English swerian, “to take an oath”; the conversational use — swearing to everyday predictions rather than testimony — is a centuries-old weakening of the oath into emphasis."
+            "historicalEvolution": "\"Swear\" is from Old English swerian (take an oath); the weakened use as a casual intensifier is long-standing in speech."
+          },
+          {
+            "term": "smell like",
+            "chinese": "闻起来像；有……的味道",
+            "ipa": "/ˈsmɛl ˌlaɪk/",
+            "originalMeaning": "To have the odor of something; here the laptop will keep the smell of a noodle shop.",
+            "synonyms": [
+              "reek of",
+              "smell of",
+              "stink of"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My jacket smells like campfire smoke.",
+              "The whole apartment smells like fresh coffee."
+            ],
+            "historicalEvolution": "\"Smell\" dates from Middle English; \"like\" after sense verbs (smell, look, sound) is standard, with \"smell of\" more frequent in British English."
           },
           {
             "term": "for the rest of its life",
-            "chinese": "在它剩下的这辈子里",
-            "ipa": "/fɔr ðə rɛst ʌv ɪts laɪf/",
-            "originalMeaning": "For the entire remaining existence of the thing. Applied to a laptop, the phrase gives the machine a lifespan and sentences it to smell of chili oil for all of it.",
+            "chinese": "这辈子；余生",
+            "ipa": "/fɚ ðə ˈrɛst əv ɪts ˈlaɪf/",
+            "originalMeaning": "Until the end of one's life; here used jokingly for the laptop's remaining working time.",
             "synonyms": [
               "forever",
-              "for good",
-              "to the end of its days"
+              "permanently",
+              "until it dies"
             ],
             "antonyms": [
-              "just for today",
+              "for a while",
               "temporarily"
             ],
             "examples": [
-              "That couch is gonna smell like campfire for the rest of its life.",
-              "He labeled the box, because the tape would outlast it for the rest of its life."
+              "He'll remember that embarrassing speech for the rest of his life.",
+              "This couch is going to have that stain for the rest of its life."
             ],
-            "historicalEvolution": "Rest here is the noun “remainder” (from Old French reste), not relaxation; “the rest of one's life” has been the standard English frame for a lifelong remainder since the early modern period."
+            "historicalEvolution": "A plain combination of \"the rest of\" and \"life\"; applying it to objects is a common humorous personification."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ ˈswɛr ðɪs ˈθɪŋ ɪz ˈɡʌnə ˈsmɛl ˈlaɪk ə ˈtʃip ˈnudəl ˈʃɑp fɔr ðə ˈrɛst ʌv ɪts ˈlaɪf/",
-          "fastIpa": "/aɪ ˈswɛr ðɪs ˈθɪŋ ɪz ˈɡʌnə ˈsmɛl ˈlaɪk ə ˈtʃip ˈnudəl ˈʃɑp fər ðə ˈrɛst əv ɪts ˈlaɪf/",
-          "carefulSpeakerGuide": "I SWEAR / this THING is gonna SMELL like a CHEAP NOOdle SHOP / for the REST of its LIFE",
+          "slowIpa": "/aɪ ˈswɛr ðɪs ˈθɪŋ ɪz ˈɡʌnə ˈsmɛl laɪk ə ˈtʃip ˈnudəl ˌʃɑp fɔr ðə ˈrɛst əv ɪts ˈlaɪf/",
+          "fastIpa": "/aɪ ˈswɛr ðɪs ˈθɪŋz ˈɡʌnə ˈsmɛɫ laɪk ə ˈtʃip ˈnudəɫ ʃɑp fɚ ðə ˈrɛstəv ɪts ˈlaɪf/",
+          "carefulSpeakerGuide": "i SWEAR / this THING is gonna SMELL like a CHEAP NOO-dle shop / for the REST of its LIFE",
           "fastSpeechFeatures": [
-            "“for the” reduces to /fər ðə/ in the fluent run.",
-            "“gonna” stays /ɡʌnə/ in both versions — it is the spoken form, not a reduction to fix."
+            "\"thing is\": \"is\" reduces to /z/ attached to \"thing\", \"thing's\".",
+            "\"gonna\": \"going to\" is spoken as /ˈɡʌnə/.",
+            "\"noodle\": the final syllable is a dark syllabic [ɫ], /ˈnudəɫ/.",
+            "\"rest of\": the /t/ links onto \"of\", which weakens to /əv/: \"res-tuv\"."
           ],
-          "intonationAndChunking": "I SWEAR ↗ / this THING is gonna SMELL like a CHEAP NOOdle shop ↘ / for the REST of its LIFE ↘ — the oath rises, the sentence (in both senses) falls twice.",
-          "keyDifference": "Careful delivery spaces the prophecy out word by word; fluent delivery lets the middle blur so the two heavy ends — I swear, for the rest of its life — frame the joke."
+          "intonationAndChunking": "i SWEAR / this THING's gonna SMELL like a CHEAP NOODle shop / for the REST of its LIFE ↘ — three chunks; stress on \"cheap noodle\" for the comic image, with a final fall on \"life\".",
+          "keyDifference": "Carefully, \"is\", \"going to\" and \"of\" are full; fluently, \"thing is\" becomes \"thing's\", \"going to\" becomes \"gonna\", and \"rest of\" links into \"res-tuv\"."
         },
-        "naturalSpeechIpa": "/aɪ ˈswɛr ðɪs ˈθɪŋ ɪz ˈɡʌnə ˈsmɛl ˈlaɪk ə ˈtʃip ˈnudəl ˈʃɑp fər ðə ˈrɛst əv ɪts ˈlaɪf/",
         "grammar": {
-          "structure": "Complex sentence: oath matrix (I swear) + content clause with subject this thing, future marker gonna, verb smell, comparison phrase (like a cheap noodle shop), and duration phrase (for the rest of its life).",
+          "structure": "Main clause \"I swear\" + zero-\"that\" content clause \"this thing is gonna smell like a cheap noodle shop\" + duration phrase \"for the rest of its life\".",
           "points": [
             {
-              "label": "Gonna for a confident prediction",
+              "label": "\"Be going to\" for prediction",
               "excerpt": "is gonna smell",
-              "explanation": "“Be gonna” predicts what she treats as inevitable. “Will smell” would be neutral; gonna is the voice of someone who can already smell it."
+              "explanation": "\"Be going to\" (spoken \"gonna\") predicts a future result from present evidence, the soaked keyboard; \"will smell\" would sound less tied to what she sees now."
             },
             {
-              "label": "Like-phrase of resemblance",
+              "label": "Sense verb + like + noun phrase",
               "excerpt": "smell like a cheap noodle shop",
-              "explanation": "Smell like + noun phrase gives the comparison a concrete source — not just “bad,” but a specific, recognizable, greasy smell world."
+              "explanation": "After sense verbs, \"like\" introduces a comparison with a noun phrase; an adjective would follow without \"like\" (\"smell bad\")."
+            },
+            {
+              "label": "Zero \"that\" content clause",
+              "excerpt": "I swear this thing",
+              "explanation": "\"That\" is dropped after \"I swear\", as is usual in speech, so the clause follows immediately."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a young woman holding a broth-soaked laptop at arm's length and wrinkling her nose at its smell, kitchen background, indoor light, medium shot, no readable text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photo, a young woman sniffing a sauce-stained laptop with a grimace, a paper towel in her other hand and an empty noodle bowl beside it, cramped desk in a small apartment, warm evening lamp light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈswɛr ðɪs ˈθɪŋz ˈɡʌnə ˈsmɛɫ laɪk ə ˈtʃip ˈnudəɫ ʃɑp fɚ ðə ˈrɛstəv ɪts ˈlaɪf/"
       }
     },
     {
       "id": "05",
       "text": "Well, there goes my entire week's work.",
       "speaker": "Betty",
-      "ipa": "/wɛl ðɛr ˈɡoʊz maɪ ɪnˈtaɪər ˈwiks ˈwɜrk/",
+      "ipa": "/ˈwɛɫ ðɚ ˈɡoʊz maɪ ɪnˈtaɪɚ ˈwiks ˈwɝk/",
       "image": "rednote/betty-ep28/05.webp",
       "sourcePanels": [
         9
       ],
       "focus": "there goes",
       "analysis": {
-        "translation": "唉，我整整一周的工作就这么没了。",
+        "translation": "得，我一整周的活儿全泡汤了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — “there goes X” is the standard American lament for watching something vanish in real time: money, plans, a week's work. “Well” up front is the sigh before the obituary.",
+          "status": "shared",
+          "explanation": "Yes — idiomatic English; \"there goes...\" is the natural way to lament something just lost, and \"a week's work\" is a standard measure phrase.",
           "evidence": [
-            "“There goes + possession” is a fixed frame for irreversible loss witnessed on the spot.",
-            "“Entire” before “week's work” totals the loss — not some of the work, all of it."
+            "\"there goes my...\" is a set pattern for announcing a loss with resignation.",
+            "\"my entire week's work\" uses the possessive of time, as in \"a day's pay\".",
+            "\"Well,\" at the start signals rueful acceptance."
           ]
         },
         "terms": [
           {
-            "term": "there goes",
-            "chinese": "……就这么没了",
-            "ipa": "/ðɛr ɡoʊz/",
-            "originalMeaning": "An exclamation watching something disappear or be ruined at this moment. The present tense is the sting: she is watching the week's work die as she says it.",
+            "term": "there goes...",
+            "chinese": "……泡汤了；……没了",
+            "ipa": "/ˈðɛr ˌɡoʊz/",
+            "originalMeaning": "Used to say, with resignation, that something has just been lost or ruined; here, a week of work on the laptop. Literally, pointing at something moving away.",
             "synonyms": [
-              "there went",
               "so much for",
-              "…is gone"
+              "goodbye to",
+              "that's the end of"
             ],
-            "antonyms": [
-              "saved",
-              "still intact"
-            ],
+            "antonyms": [],
             "examples": [
-              "The file corrupted without a backup — well, there goes my entire week's work.",
-              "There goes the deposit, I guess."
+              "It's raining. Well, there goes our picnic.",
+              "My flight got canceled, so there goes my weekend in Chicago."
             ],
-            "historicalEvolution": "The idiom plays on literal motion — a thing going away before your eyes (compare “there it goes!” at a departing train) — and has marked witnessed losses in English since the 17th century."
+            "historicalEvolution": "From the literal \"there goes X\" (X is moving away); the figurative sense of loss is long-standing in informal speech."
+          },
+          {
+            "term": "a week's work",
+            "chinese": "一周的工作",
+            "ipa": "/ə ˈwiks ˈwɝk/",
+            "originalMeaning": "The amount of work done or needed over a week; here, all the work she had on the laptop.",
+            "synonyms": [
+              "a whole week of work",
+              "seven days of effort"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The flood wiped out a week's work on the new deck.",
+              "She finished a week's work in two days."
+            ],
+            "historicalEvolution": "The possessive of time and measure (\"a day's journey\", \"a week's wages\") is an old English pattern."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wɛl ðɛr ˈɡoʊz maɪ ɪnˈtaɪər ˈwiks ˈwɜrk/",
-          "fastIpa": "/wɛl ðɛr ˈɡoʊz maɪ ɪnˈtaɪər ˈwiks ˈwɜrk/",
-          "carefulSpeakerGuide": "WELL / there GOES my enTIRE WEEK'S WORK",
+          "slowIpa": "/ˈwɛl | ˈðɛr ˈɡoʊz maɪ ɪnˈtaɪɚ ˈwiks ˈwɝk/",
+          "fastIpa": "/ˈwɛɫ ðɚ ˈɡoʊz maɪ ɪnˈtaɪɚ ˈwiks ˈwɝk/",
+          "carefulSpeakerGuide": "WELL / there GOES my en-TIRE WEEK'S WORK",
           "fastSpeechFeatures": [
-            "The lament is delivered slowly enough that nothing reduces — grief enunciates."
+            "\"there goes\": \"there\" weakens to /ðɚ/ before the stressed \"goes\".",
+            "\"my entire\": \"my\" glides straight into the weak first syllable of \"entire\", /maɪ‿ɪn/.",
+            "\"week's work\": the /s/ runs straight into /w/ with no pause.",
+            "\"entire\": a rhotic ending, /ɪnˈtaɪɚ/."
           ],
-          "intonationAndChunking": "WELL ↘ / there GOES my enTIRE WEEK'S WORK ↘ — two sighs; the possessive pile-up at the end is the whole loss in one breath.",
-          "keyDifference": "Careful and fluent versions differ only in weight: the fluent one drags slightly on GOES, watching the work leave."
+          "intonationAndChunking": "WELL ↘ / there GOES my enTIRE WEEK'S WORK ↘ — a sighing \"well\", then stress on \"goes\" and \"entire\", ending with a fall on \"work\".",
+          "keyDifference": "Carefully, \"there\" is full /ðɛr/ and \"my entire\" has a small break; fluently, \"there\" becomes /ðɚ/, \"my entire\" glides together, and \"well\" is a short sigh."
         },
-        "naturalSpeechIpa": "/wɛl ðɛr ˈɡoʊz maɪ ɪnˈtaɪər ˈwiks ˈwɜrk/",
         "grammar": {
-          "structure": "Exclamatory clause: discourse marker Well + there goes + subject noun phrase (my entire week's work), with the dummy-motion verb goes presenting the loss as departure.",
+          "structure": "Discourse marker \"Well\" + inverted clause: \"there\" + verb \"goes\" + subject \"my entire week's work\".",
           "points": [
             {
-              "label": "There goes construction",
+              "label": "Subject-verb inversion after \"there\"",
               "excerpt": "there goes my entire week's work",
-              "explanation": "The subject follows the verb — inversion typical of “there” exclamations — and “goes” is present tense because the loss is unfolding now, even though the work is already gone."
+              "explanation": "With a noun subject, the verb comes before the subject after \"there\"; with a pronoun, the order is normal (\"there it goes\")."
             },
             {
-              "label": "Possessive time span",
-              "excerpt": "my entire week's work",
-              "explanation": "“Week's” is a possessive of duration: the work belonging to one entire week. “Entire” stretches the span to its full length to maximize the loss."
+              "label": "Possessive of time",
+              "excerpt": "week's work",
+              "explanation": "The 's marks measurement (\"work of a week\"), not ownership, as in \"a day's pay\"."
+            },
+            {
+              "label": "Discourse marker",
+              "excerpt": "Well",
+              "explanation": "\"Well\" signals a pause and rueful acceptance before stating the loss."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a young woman staring at a black, dead laptop screen, a crumpled dirty tissue in her fist, shoulders slumped over a week's lost work, indoor light, medium shot, no readable text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photo, a young woman slumped back in her desk chair staring at a ruined laptop with a dead black screen, sticky notes of a week's tasks on the wall above it, soup stains on the desk, dim evening light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/ˈwɛɫ ðɚ ˈɡoʊz maɪ ɪnˈtaɪɚ ˈwiks ˈwɝk/"
       }
     },
     {
       "id": "06",
       "text": "I'm officially bankrupt, emotionally and financially.",
       "speaker": "Betty",
-      "ipa": "/aɪm əˈfɪʃəli ˈbæŋkrʌpt ɪˈmoʊʃənəli ən faɪˈnænʃəli/",
+      "ipa": "/aɪm əˈfɪʃəli ˈbæŋkrʌp ɪˈmoʊʃnəli ən fəˈnænʃəli/",
       "image": "rednote/betty-ep28/06.webp",
       "sourcePanels": [
         10,
@@ -414,86 +462,106 @@
       ],
       "focus": "officially bankrupt",
       "analysis": {
-        "translation": "我正式宣布破产——精神上和经济上双双破产。",
+        "translation": "我正式破产了，精神上和经济上都是。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a polished American comic sign-off. “Officially” borrows the language of announcements for a status no court granted, and the parallel adverbs “emotionally and financially” deliver the punchline in matching rhythm.",
+          "status": "shared",
+          "explanation": "Yes — natural humorous English; \"officially\" as a mock-formal intensifier and the paired adverbs are idiomatic, though \"emotionally bankrupt\" usually means unable to feel or care, so \"emotionally drained\" is the precise phrase for exhaustion.",
           "evidence": [
-            "“Officially” + an exaggerated status is a stock American joke frame (officially done, officially broke).",
-            "“Bankrupt” is literal for money and figurative for spirit — the pairing works because English lets it be both."
+            "\"officially\" is used jokingly to declare a state as if it were formally certified.",
+            "\"bankrupt\" is literal for money and figurative for emotions, a pun that works through the pairing.",
+            "\"emotionally bankrupt\" normally describes a person lacking feeling or empathy; she means \"emotionally drained\".",
+            "Adding \"emotionally and financially\" after a comma is a natural afterthought structure."
           ]
         },
         "terms": [
           {
-            "term": "officially (hyperbolic)",
-            "chinese": "正式（宣布）——夸张用法",
+            "term": "officially",
+            "chinese": "正式地",
             "ipa": "/əˈfɪʃəli/",
-            "originalMeaning": "Used jokingly to certify a self-declared status as if an authority had ruled on it. Nobody filed paperwork; the adverb is the paperwork.",
+            "originalMeaning": "Formally, by authority; in casual speech used humorously to declare that a state is now definite; here she jokingly declares her ruin.",
             "synonyms": [
-              "formally (in the joke frame)",
-              "certifiably",
-              "legitimately (casual)"
+              "now definitely",
+              "formally",
+              "certifiably"
             ],
             "antonyms": [
               "unofficially",
               "sort of"
             ],
             "examples": [
-              "After the third all-nighter, I'm officially a zombie.",
-              "The laptop died and took the files — I'm officially bankrupt, emotionally and financially."
+              "I'm officially obsessed with this show.",
+              "Summer is officially over, the pool closed today."
             ],
-            "historicalEvolution": "Official descends from Latin officium, “duty, service”; the joking self-certification use is a modern conversational extension — bureaucracy's vocabulary borrowed for private verdicts."
+            "historicalEvolution": "From \"official\" (14th century, via Latin officium, duty); the jokey \"I'm officially...\" is modern informal usage."
           },
           {
             "term": "bankrupt",
             "chinese": "破产的",
             "ipa": "/ˈbæŋkrʌpt/",
-            "originalMeaning": "Legally unable to pay one's debts; extended figuratively to total depletion of anything — money, energy, morale. She claims both bankruptcies at once.",
+            "originalMeaning": "Legally unable to pay one's debts; figuratively, completely lacking a quality; here she is out of money and out of emotional energy.",
             "synonyms": [
               "broke",
-              "insolvent",
-              "wiped out"
+              "ruined",
+              "drained"
             ],
             "antonyms": [
               "solvent",
-              "flush",
-              "in the black"
+              "well-off",
+              "flush"
             ],
             "examples": [
-              "The repair bill left him nearly bankrupt.",
-              "By Friday she was emotionally bankrupt and running on coffee."
+              "The airline went bankrupt after the fuel crisis.",
+              "After the trip, I'm basically bankrupt until payday."
             ],
-            "historicalEvolution": "Bankrupt comes from Italian banca rotta, “broken bench” — the money-changer's bench smashed when he failed; the word entered English in the 16th century and later stretched from ledgers to spirits."
+            "historicalEvolution": "From Italian banca rotta (broken bench), via French, in the 16th century; the figurative sense of lacking something followed later."
+          },
+          {
+            "term": "emotionally and financially",
+            "chinese": "精神上和经济上",
+            "ipa": "/ɪˈmoʊʃənəli ənd faɪˈnænʃəli/",
+            "originalMeaning": "In terms of feelings and in terms of money; a common paired phrase used to show a loss on both fronts.",
+            "synonyms": [
+              "mentally and financially",
+              "in every way"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Moving across the country drained us emotionally and financially.",
+              "The divorce left him wrecked emotionally and financially."
+            ],
+            "historicalEvolution": "A modern stock pairing of two adverbs in -ly; no specific origin."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm əˈfɪʃəli ˈbæŋkrʌpt ɪˈmoʊʃənəli ænd faɪˈnænʃəli/",
-          "fastIpa": "/aɪm əˈfɪʃəli ˈbæŋkrʌpt ɪˈmoʊʃənəli ən faɪˈnænʃəli/",
-          "carefulSpeakerGuide": "I'm ofFIcially BANKrupt / eMOtion'lly and fiNANcially",
+          "slowIpa": "/aɪm əˈfɪʃəli ˈbæŋkrʌpt | ɪˈmoʊʃənəli ænd faɪˈnænʃəli/",
+          "fastIpa": "/aɪm əˈfɪʃəli ˈbæŋkrʌp ɪˈmoʊʃnəli ən fəˈnænʃəli/",
+          "carefulSpeakerGuide": "i'm of-FI-cial-ly BANK-rupt / e-MO-tion-al-ly / and fi-NAN-cial-ly",
           "fastSpeechFeatures": [
-            "“and” between the twin adverbs reduces to /ən/ so the pair lands as one rhythm.",
-            "Both -ally adverbs keep their four-syllable march — the parallelism is the music."
+            "\"bankrupt\": the final /t/ is often dropped or unreleased before the pause.",
+            "\"emotionally\": shortens to four syllables, /ɪˈmoʊʃnəli/.",
+            "\"and\": reduces to /ən/.",
+            "\"financially\": the first vowel may reduce to /fə-/ in fast speech."
           ],
-          "intonationAndChunking": "I'm ofFIcially BANKrupt ↘ / eMOtion'lly and fiNANcially ↘ — announcement, then the itemized damages.",
-          "keyDifference": "Careful delivery reads the adverbs like a legal filing; fluent delivery speeds the pair into a drumroll, but the filing-cabinet formality never fully leaves."
+          "intonationAndChunking": "i'm ofFIcially BANKrupt ↘ / eMOtionally ↗ / and fiNANcially ↘ — a fall on \"bankrupt\", then a list rise on \"emotionally\" and the final fall on \"financially\".",
+          "keyDifference": "Carefully, \"bankrupt\" ends in /t/ and \"and\" is full; fluently, the /t/ drops, \"emotionally\" loses a syllable, and \"and\" becomes /ən/."
         },
-        "naturalSpeechIpa": "/aɪm əˈfɪʃəli ˈbæŋkrʌpt ɪˈmoʊʃənəli ən faɪˈnænʃəli/",
         "grammar": {
-          "structure": "Copular sentence with ellipsis: I'm officially bankrupt, [bankrupt] emotionally and financially — the second adjective is gapped, leaving the two domain adverbs in parallel.",
+          "structure": "Copular clause \"I'm officially bankrupt\" + afterthought adverb pair \"emotionally and financially\" set off by a comma.",
           "points": [
             {
-              "label": "Parallel adverb pair",
-              "excerpt": "emotionally and financially",
-              "explanation": "The matched -ally adverbs split the bankruptcy into two jurisdictions — feelings and money. The gapped repetition of “bankrupt” is understood; stating it twice would blunt the joke."
+              "label": "Sentence adverb",
+              "excerpt": "officially bankrupt",
+              "explanation": "\"Officially\" modifies the adjective, presenting the state as formally declared, which creates mock seriousness."
             },
             {
-              "label": "Self-certifying officially",
-              "excerpt": "I'm officially bankrupt",
-              "explanation": "The adverb performs the announcement it describes: saying “officially” makes it official, which is precisely the absurdity the line enjoys."
+              "label": "Coordinated adverbs as an afterthought",
+              "excerpt": "emotionally and financially",
+              "explanation": "The adverbs specify in what ways she is bankrupt; placing them after the comma adds them as a punchy afterthought instead of \"emotionally and financially bankrupt\"."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a young woman delivering a deadpan announcement to the camera, dead laptop beside her, the posture of someone reading a formal statement about her own ruin, indoor light, medium shot, no readable text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photo, a young woman lying face down on her bed beside a ruined laptop and an empty wallet, one arm hanging off the edge, dim evening light through the window; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/aɪm əˈfɪʃəli ˈbæŋkrʌp ɪˈmoʊʃnəli ən fəˈnænʃəli/"
       }
     }
   ]

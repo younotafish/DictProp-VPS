@@ -13,7 +13,7 @@
       "id": "01",
       "text": "Wait!",
       "speaker": "Betty",
-      "ipa": "/weɪt/",
+      "ipa": "/ˈweɪʔ/",
       "image": "rednote/betty-ep72/01.webp",
       "sourcePanels": [
         2
@@ -22,54 +22,55 @@
       "analysis": {
         "translation": "等等！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the reflex word as the coffee cup slips: one syllable of alarm before the sound registers. This caption state is so brief that the standard frame sweep missed it; it was recovered by a dense probe of the first seconds.",
+          "status": "shared",
+          "explanation": "Yes — a natural one-word exclamation in all varieties of English, used here to stop and listen when something seems wrong.",
           "evidence": [
-            "Standalone “Wait!” is the universal English alarm word — the mouth’s first response to a dropped cup or a strange sound."
+            "\"Wait!\" signals sudden alertness, not a request for someone else to wait.",
+            "Americans might also say \"Hold on\" or \"Shh\" in the same moment."
           ]
         },
         "terms": [
           {
-            "term": "wait",
-            "chinese": "等等；等一下",
+            "term": "Wait!",
+            "chinese": "等等！",
             "ipa": "/weɪt/",
-            "originalMeaning": "As a one-word imperative: hold on, stop. At the start of an accident it is not addressed to anyone in particular — it is the speaker trying to slow down events themselves.",
+            "originalMeaning": "An exclamation used to stop oneself or others and pay attention; here she freezes because she hears something.",
             "synonyms": [
-              "hold on",
-              "stop"
+              "Hold on!",
+              "Hang on!"
             ],
             "antonyms": [
-              "go ahead"
+              "Never mind."
             ],
             "examples": [
-              "Wait — my cup!",
-              "Wait, did you hear that?"
+              "Wait — did you hear that?",
+              "Wait, I think I left the stove on."
             ],
-            "historicalEvolution": "From Old Northern French waitier, “to watch, to lie in wait” — vigilance is built into the word’s history."
+            "historicalEvolution": "From Old North French \"waitier\" (\"to watch, guard\"); the sense \"to stay in expectation\" developed in Middle English, and the interjection use is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/weɪt/",
-          "fastIpa": "/weɪt/",
+          "slowIpa": "/ˈweɪt/",
+          "fastIpa": "/ˈweɪʔ/",
           "carefulSpeakerGuide": "WAIT",
           "fastSpeechFeatures": [
-            "A single startled syllable as the cup leaves her hand."
+            "\"Wait\": the final /t/ is cut off as a glottal stop."
           ],
-          "intonationAndChunking": "WAIT ↗↘ — a spike of alarm.",
-          "keyDifference": "Careful and fluent delivery are identical; alarms cannot be reduced."
+          "intonationAndChunking": "WAIT! ↘ — one sharp, falling syllable; the whole word is the focus.",
+          "keyDifference": "Carefully, the /t/ is released; when startled it is cut off with a glottal stop."
         },
-        "naturalSpeechIpa": "/weɪt/",
         "grammar": {
-          "structure": "A bare imperative: the verb alone as a complete utterance.",
+          "structure": "One-word imperative used as an exclamation.",
           "points": [
             {
-              "label": "One-word imperative",
-              "excerpt": "Wait",
-              "explanation": "A verb alone functions as a complete command when the situation supplies the rest — here, an accident in its first half-second."
+              "label": "Imperative as interjection",
+              "excerpt": "Wait!",
+              "explanation": "The bare imperative works as an interjection to halt activity and draw attention, here mainly her own."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, warm indoor evening light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: first-person view of a coffee cup slipping from a hand above a wooden living-room floor, the hand opening in alarm."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman in a cozy living room frozen mid-step with one hand raised and head tilted, listening intently, warm evening lamp light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈweɪʔ/"
       }
     },
     {
@@ -77,190 +78,195 @@
       "text": "What's that sound?",
       "sourceText": "what does that sound",
       "speaker": "Betty",
-      "ipa": "/wʌts ðæt saʊnd/",
+      "ipa": "/wʌts ðæʔ ˈsaʊnd/",
       "image": "rednote/betty-ep72/02.webp",
       "sourcePanels": [
         3
       ],
       "focus": "What's that sound",
       "analysis": {
-        "translation": "那是什么声音？",
+        "translation": "什么声音？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the corrected question is the natural American way to ask about an unidentified noise. The burned-in caption reads “what does that sound,” which is not a possible English question: it lacks the verb (“What does that sound like?” would ask about resemblance) and scrambles the word order. The natural form — the one taught here — is “What’s that sound?”",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; \"What's that noise?\" is equally common in American speech for an unexplained sound.",
           "evidence": [
-            "Caption error: “what does that sound” is ungrammatical — “sound” as a noun needs “what’s,” and as a verb it needs “like” after it.",
-            "“What’s that sound/noise?” is the standard American question for an unidentified noise."
+            "\"What's that sound?\": the contraction \"What's\" is the normal spoken form.",
+            "\"that\" points to something heard but not yet identified.",
+            "\"noise\" often suggests an unpleasant or unexpected sound, so \"What's that noise?\" is a common alternative."
           ]
         },
         "terms": [
           {
-            "term": "sound",
-            "chinese": "声音；声响",
-            "ipa": "/saʊnd/",
-            "originalMeaning": "Anything heard — here, the unexplained buzzing that turns out to be wings. “Sound” is the general word (a strange sound); “noise” implies something unwanted or loud, and she will have reason to switch soon.",
+            "term": "What's that sound?",
+            "chinese": "那是什么声音？",
+            "ipa": "/ˈwʌts ˈðæt ˈsaʊnd/",
+            "originalMeaning": "A question asking someone (or oneself) to identify a sound just heard; here it is her alarm at a buzzing or rustling.",
             "synonyms": [
-              "noise (unwanted sound)"
+              "What's that noise?",
+              "What was that?"
             ],
-            "antonyms": [
-              "silence"
-            ],
+            "antonyms": [],
             "examples": [
-              "What’s that sound? Is something in the kitchen?",
-              "I heard a sound from the hallway."
+              "What's that sound coming from the engine?",
+              "Shh — what's that sound? Is someone at the door?"
             ],
-            "historicalEvolution": "From Latin sonus, through French son — the word entered English in the 13th century and never left the ear."
+            "historicalEvolution": "Built from ordinary words; \"sound\" comes from Old French \"son,\" from Latin \"sonus,\" with an added final \"d\" in Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wʌts ðæt saʊnd/",
-          "fastIpa": "/wʌts ðæt saʊnd/",
-          "carefulSpeakerGuide": "WHAT'S that SOUND",
+          "slowIpa": "/ˈwʌts ˈðæt ˈsaʊnd/",
+          "fastIpa": "/wʌts ðæʔ ˈsaʊnd/",
+          "carefulSpeakerGuide": "WHAT'S THAT SOUND",
           "fastSpeechFeatures": [
-            "The question is asked frozen, hand open over the dropped cup — attention entirely on listening."
+            "\"that sound\": the /t/ becomes a glottal stop before /s/.",
+            "\"What's\": /wʌts/ with the American vowel /ʌ/."
           ],
-          "intonationAndChunking": "WHAT'S that SOUND ↗ — a genuine information question, rising: she really does not know yet.",
-          "keyDifference": "Careful delivery might expand to “What is that sound?”; fluent delivery keeps the contraction “What’s” — the question is a reflex."
+          "intonationAndChunking": "What's that SOUND? ↘ — a wh-question with a fall; focus on \"sound.\"",
+          "keyDifference": "Carefully, each word has equal stress; fluently \"what's that\" is quick and light, and the stress lands on \"sound.\""
         },
-        "naturalSpeechIpa": "/wʌts ðæt saʊnd/",
         "grammar": {
-          "structure": "A wh-question with a contracted copula: What + ’s (is) + that sound (subject complement structure — “that sound” is the subject, “what” asks its identity).",
+          "structure": "Wh-question: wh-word + contracted verb (What's) + subject noun phrase (that sound).",
           "points": [
             {
-              "label": "Caption error: what does that sound",
-              "excerpt": "What's that sound",
-              "explanation": "The caption’s “what does that sound” mixes two different questions: “What’s that sound?” (identity of a noise) and “What does that sound like?” (resemblance). Neither permits dropping the copula or the “like.” The corrected text uses the identity question, which is what she means."
+              "label": "Wh-question with \"be\"",
+              "excerpt": "What's that sound?",
+              "explanation": "\"What\" asks for identity; \"is\" is contracted onto it, and the demonstrative \"that\" refers to something heard nearby."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, warm indoor evening light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a hand frozen open above a spilled coffee cup on a living-room floor, the person listening hard toward a hallway."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman in a dim living room turning her head toward a corner with a puzzled, uneasy look, one hand near her ear, warm lamp light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wʌts ðæʔ ˈsaʊnd/"
       }
     },
     {
       "id": "03",
       "text": "Oh my God!",
       "speaker": "Betty",
-      "ipa": "/oʊ maɪ ɡɑd/",
+      "ipa": "/ˌoʊmaɪˈgɑd/",
       "image": "rednote/betty-ep72/03.webp",
       "sourcePanels": [
         4
       ],
       "focus": "Oh my God",
       "analysis": {
-        "translation": "我的天啊！",
+        "translation": "我的天哪！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the all-purpose American exclamation of shock, deployed the moment the cockroach appears beside the cup. It carries no religious content in this use; it is the default verbal flinch.",
+          "status": "shared",
+          "explanation": "Yes — natural, extremely common exclamation in American and other English; many Americans soften it to \"Oh my gosh\" in polite company.",
           "evidence": [
-            "“Oh my God” is the standard American shock exclamation across all registers of informal speech."
+            "\"Oh my God!\" expresses shock, fear, or surprise.",
+            "\"Oh my gosh\" and \"Oh my goodness\" are common American euphemisms for those who avoid saying \"God.\""
           ]
         },
         "terms": [
           {
-            "term": "oh my God",
-            "chinese": "我的天啊；天哪",
-            "ipa": "/oʊ maɪ ɡɑd/",
-            "originalMeaning": "An exclamation of shock, horror, delight, or disbelief — the emotional punctuation of American speech. Here it is pure horror: the sound has a source, and the source has wings.",
+            "term": "Oh my God",
+            "chinese": "我的天哪",
+            "ipa": "/ˌoʊ maɪ ˈgɑd/",
+            "originalMeaning": "An exclamation of shock, fear, or amazement; here it is her horror at seeing the bug. Abbreviated \"OMG\" in texting.",
             "synonyms": [
-              "oh my gosh (the softened version)",
-              "oh no"
+              "Oh my gosh",
+              "Oh no",
+              "Holy cow"
             ],
-            "antonyms": [
-              "calm down (the opposite advice)"
-            ],
+            "antonyms": [],
             "examples": [
-              "Oh my God, it can fly.",
-              "Oh my God, look at the size of it."
+              "Oh my God, is that a snake under the porch?",
+              "Oh my God, you got the job? That's amazing!"
             ],
-            "historicalEvolution": "A direct address worn into an interjection over centuries of English prayer and oath-taking; the exclamatory use is attested from the 19th century."
+            "historicalEvolution": "An old invocation of God that became a general exclamation of surprise; \"OMG\" spread with texting in the 2000s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊ maɪ ɡɑd/",
-          "fastIpa": "/oʊ maɪ ɡɑd/",
-          "carefulSpeakerGuide": "OH my GOD",
+          "slowIpa": "/oʊ ˈmaɪ ˈgɑd/",
+          "fastIpa": "/ˌoʊmaɪˈgɑd/",
+          "carefulSpeakerGuide": "oh my GOD",
           "fastSpeechFeatures": [
-            "A single gasped unit — the three words arrive as one flinch."
+            "\"Oh my God\": the three words run into one unit, \"oh-my-GOD.\"",
+            "\"God\": American /gɑd/ with an open vowel, not British /gɒd/."
           ],
-          "intonationAndChunking": "OH my GOD ↗↘ — up in shock, down in horror.",
-          "keyDifference": "Careful and fluent delivery coincide; exclamations are performed whole."
+          "intonationAndChunking": "Oh my GOD! ↘ — high pitch rising to \"God,\" then a sharp fall; focus on \"God.\"",
+          "keyDifference": "Carefully, three words with a small gap; fluently one fused exclamation with the pitch peak on \"God.\""
         },
-        "naturalSpeechIpa": "/oʊ maɪ ɡɑd/",
         "grammar": {
-          "structure": "A verbless exclamation: interjection phrase functioning as a complete utterance.",
+          "structure": "Interjection: \"Oh\" + vocative noun phrase (my God).",
           "points": [
             {
-              "label": "Exclamation as utterance",
-              "excerpt": "Oh my God",
-              "explanation": "Some phrases need no grammar because they are reactions, not propositions: they do not claim anything, they register something. “Oh my God” is the most frequent of these in American English."
+              "label": "Fixed exclamation",
+              "excerpt": "Oh my God!",
+              "explanation": "A frozen expression with no verb, used as a whole to express shock; its form doesn't change."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, warm indoor evening light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a downward view of white-socked feet beside a fallen coffee cup on a wooden floor, a large cockroach next to the cup."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman in a living room recoiling with both hands over her mouth, eyes wide, staring at a dark spot on the wall, warm evening lamp light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌoʊmaɪˈgɑd/"
       }
     },
     {
       "id": "04",
       "text": "It is flying!",
       "speaker": "Betty",
-      "ipa": "/ɪts ˈflaɪɪŋ/",
+      "ipa": "/ɪˈɾɪz ˈflaɪɪn/",
       "image": "rednote/betty-ep72/04.webp",
       "sourcePanels": [
         5
       ],
       "focus": "flying",
       "analysis": {
-        "translation": "它在飞！",
+        "translation": "它会飞！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the disbelief report in the present progressive: not “it flies” (a general capability) but “it is flying” — the wings are in motion now, in her living room. The caption writes the full “It is”; the spoken “It’s flying” is the same sentence contracted.",
+          "status": "shared",
+          "explanation": "Yes — natural; in quick speech most Americans would contract it to \"It's flying!\" The full \"It is\" can be stressed to express disbelief.",
           "evidence": [
-            "The progressive is the correct aspect for a flight happening at the moment of speech.",
-            "The shock value depends on the creature: cockroaches are not supposed to fly, so the progressive reads as an alarm."
+            "\"is flying\": present progressive for what is happening in front of her right now.",
+            "Uncontracted \"It is\" is uncommon in casual speech unless \"is\" is stressed.",
+            "\"It can fly!\" would focus on the ability rather than the action happening now."
           ]
         },
         "terms": [
           {
             "term": "fly",
-            "chinese": "飞；飞行",
+            "chinese": "飞",
             "ipa": "/flaɪ/",
-            "originalMeaning": "To move through the air on wings. Many cockroach species do have wings and can fly short distances — the fact she is discovering in the worst possible way. The verb’s horror here is its normality: flying is what the wings are for.",
+            "originalMeaning": "To move through the air with wings; here a cockroach, which normally crawls, has taken to the air.",
             "synonyms": [
-              "take off",
-              "glide"
+              "take flight",
+              "take off"
             ],
             "antonyms": [
-              "crawl (what it was supposed to do)"
+              "crawl",
+              "land"
             ],
             "examples": [
-              "It is flying — get the door!",
-              "The roach flew straight at the lamp."
+              "A bird flew into the window this morning.",
+              "Some beetles can fly, but they rarely do."
             ],
-            "historicalEvolution": "Old English fleogan, one of the oldest motion verbs in the language — flying has always been the marked, alarming way for a creature to move."
+            "historicalEvolution": "From Old English \"flēogan\"; one of the oldest verbs in the language."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪt ɪz ˈflaɪɪŋ/",
-          "fastIpa": "/ɪts ˈflaɪɪŋ/",
+          "slowIpa": "/ɪt ˈɪz ˈflaɪɪŋ/",
+          "fastIpa": "/ɪˈɾɪz ˈflaɪɪn/",
           "carefulSpeakerGuide": "it IS FLY-ing",
           "fastSpeechFeatures": [
-            "Fluent delivery contracts “it is” to “it’s” — the caption’s full form is the stunned, careful version."
+            "\"It is\": the /t/ flaps before the vowel, \"ih-DIZ.\"",
+            "\"flying\": a glide links the two vowels, /ˈflaɪjɪn/, with /ɪn/ in relaxed speech."
           ],
-          "intonationAndChunking": "it is FLY-ing ↗↘ — the pitch jumps on “flying,” the impossible fact.",
-          "keyDifference": "Careful delivery (the caption’s) expands “it is”; fluent delivery contracts it, and “flying” takes the whole shock."
+          "intonationAndChunking": "It is FLYing! ↘ — focus on \"flying,\" in a high, panicked pitch.",
+          "keyDifference": "Carefully, \"It is\" has a clear /t/; fluently it flaps to \"idiz,\" and \"flying\" ends in /ɪn/."
         },
-        "naturalSpeechIpa": "/ɪts ˈflaɪɪŋ/",
         "grammar": {
-          "structure": "A declarative clause in the present progressive: subject (It) + is + flying.",
+          "structure": "Main clause: subject (It) + present progressive (is flying).",
           "points": [
             {
-              "label": "Progressive for the alarming present",
+              "label": "Present progressive for an action in progress",
               "excerpt": "is flying",
-              "explanation": "“It is flying” reports an event in progress; “It flies” would state a species fact. The scene needs the event — the distinction is why the progressive exists."
+              "explanation": "The progressive describes what the insect is doing at this moment; \"It flies\" would describe a general ability or habit."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, warm indoor evening light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: first-person view of legs backing away across a living room as a large cockroach takes flight from the floor."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman in a living room ducking and pointing upward in alarm at a large brown cockroach in midair near a ceiling lamp, warm evening light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪˈɾɪz ˈflaɪɪn/"
       }
     },
     {
@@ -268,103 +274,89 @@
       "text": "It is flying at me!",
       "sourceText": "It is lying at me",
       "speaker": "Betty",
-      "ipa": "/ɪts ˈflaɪɪŋ əɾ mi/",
+      "ipa": "/ɪɾɪz ˈflaɪɪn ət ˈmi/",
       "image": "rednote/betty-ep72/05.webp",
       "sourcePanels": [
         6
       ],
       "focus": "flying at me",
       "analysis": {
-        "translation": "它朝我飞过来了！",
+        "translation": "它冲着我飞过来了！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the corrected sentence is natural, urgent American English. The burned-in caption contains a one-letter disaster: it reads “It is lying at me” — “lying” (reclining, or telling lies) instead of “flying.” The video’s own Chinese gloss （它在朝我飞过来） has it right. The text here restores “flying”: the cockroach is flying at her.",
+          "status": "shared",
+          "explanation": "Yes — natural; \"fly at\" captures an insect coming straight for her. In fast speech Americans would say \"It's flying at me!\" or \"It's coming right at me!\"",
           "evidence": [
-            "Caption error: “lying” for “flying” — a single letter changes wings into nonsense.",
-            "“Fly at someone” is the standard frame for a creature charging through the air toward a person."
+            "\"flying at me\": \"at\" marks a target, suggesting attack, unlike \"toward me.\"",
+            "\"It's coming right at me!\" is the most common American panic line here.",
+            "Uncontracted \"It is\" sounds a bit careful for a panicked moment."
           ]
         },
         "terms": [
           {
-            "term": "fly at",
-            "chinese": "朝……飞扑过来",
-            "ipa": "/flaɪ ət/",
-            "originalMeaning": "To charge through the air toward a target — used of insects, birds, and thrown objects. The preposition “at” aims the flight: not past her, not around the room, at her.",
+            "term": "fly at someone",
+            "chinese": "朝某人飞扑过来",
+            "ipa": "/ˈflaɪ æt ˌsʌmwʌn/",
+            "originalMeaning": "To fly or rush straight toward someone, as if attacking; here the cockroach heads directly for her.",
             "synonyms": [
-              "come at (on foot or in general)",
-              "charge at"
+              "come at",
+              "dive at",
+              "head straight for"
             ],
             "antonyms": [
               "fly away from",
-              "back off"
+              "retreat"
             ],
             "examples": [
-              "The moth flew at my face.",
-              "A bee flew at him and he dropped the ladder."
+              "The goose flew at us when we got too close to the nest.",
+              "A wasp kept flying at my face at the picnic."
             ],
-            "historicalEvolution": "“At” as the target preposition is Old English æt; the phrasal pattern “fly at” for an aerial charge is a straightforward, old extension."
-          },
-          {
-            "term": "lie",
-            "chinese": "躺；说谎（与 fly 混淆的词）",
-            "ipa": "/laɪ/",
-            "originalMeaning": "The word the caption printed by mistake. “Lie” means to recline (lie on the floor) or to say something false — neither can take “at me” in this scene. The error is a useful warning: lying and flying differ by one letter and one whole emergency.",
-            "synonyms": [
-              "recline",
-              "tell a lie"
-            ],
-            "antonyms": [
-              "fly (the correct word here)"
-            ],
-            "examples": [
-              "Don’t lie on the floor — there’s a roach.",
-              "He was lying about the wings; the photo showed them clearly."
-            ],
-            "historicalEvolution": "Old English leogan (tell a falsehood) and licgan (recline) — two different verbs that converged into one spelling, “lie,” which is why the word confuses learners and caption generators alike."
+            "historicalEvolution": "\"Fly at\" meaning \"to attack suddenly\" has been used since at least the 16th century, originally of hawks and animals."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪt ɪz ˈflaɪɪŋ ət mi/",
-          "fastIpa": "/ɪts ˈflaɪɪŋ əɾ mi/",
-          "carefulSpeakerGuide": "it is FLY-ing / AT ME",
+          "slowIpa": "/ɪt ɪz ˈflaɪɪŋ æt ˈmi/",
+          "fastIpa": "/ɪɾɪz ˈflaɪɪn ət ˈmi/",
+          "carefulSpeakerGuide": "it is FLY-ing / at ME",
           "fastSpeechFeatures": [
-            "“At” links toward “me” in the fluent run (/əɾ mi/) — the direction of the attack is one gesture."
+            "\"It is\": the /t/ flaps, \"ih-diz.\"",
+            "\"at\": weak form /ət/, with an unreleased /t/ before \"me.\"",
+            "\"me\": stressed, as the target."
           ],
-          "intonationAndChunking": "it is FLY-ing AT ME ↗↘ — the stress doubles: the fact (flying) and the target (me).",
-          "keyDifference": "Careful delivery expands “it is”; fluent delivery contracts it and throws the weight onto “at me,” the personal part of the emergency."
+          "intonationAndChunking": "It is FLYing at ME! ↘ — focus on \"me,\" high and panicked.",
+          "keyDifference": "Carefully, \"at\" is /æt/; fluently it is a quick /ət/ and the voice jumps on \"me.\""
         },
-        "naturalSpeechIpa": "/ɪts ˈflaɪɪŋ əɾ mi/",
         "grammar": {
-          "structure": "A declarative clause in the present progressive: subject (It) + is + flying + directional phrase (at me).",
+          "structure": "Main clause: subject (It) + present progressive (is flying) + prepositional phrase of target (at me).",
           "points": [
             {
-              "label": "Caption error: lying for flying",
+              "label": "\"At\" for a target",
               "excerpt": "flying at me",
-              "explanation": "The caption’s “lying” is a spelling-level error — the Chinese gloss and the picture both show flight. “Lie” cannot combine with “at me” to mean approach; the corrected text restores “flying.”"
+              "explanation": "After motion verbs, \"at\" marks a target and suggests aggression (\"throw at,\" \"come at\"); \"toward me\" would only give direction."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, warm indoor evening light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a hand thrown up defensively at the edge of a sofa as a large winged cockroach flies straight toward the camera."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman in a living room shielding her face with her arms as a large cockroach flies directly toward her, motion slightly blurred, warm lamp light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪɾɪz ˈflaɪɪn ət ˈmi/"
       }
     },
     {
       "id": "06",
       "text": "It is a cockroach.",
       "speaker": "Betty",
-      "ipa": "/ɪts ə ˈkɑkˌroʊtʃ/",
+      "ipa": "/ɪɾɪzə ˈkɑkroʊtʃ/",
       "image": "rednote/betty-ep72/06.webp",
       "sourcePanels": [
         8
       ],
       "focus": "cockroach",
       "analysis": {
-        "translation": "是一只蟑螂。",
+        "translation": "是只蟑螂。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the identification, delivered like a diagnosis: subject, copula, and the dreaded noun. “Cockroach” is the standard American word (regional slang shortens it to “roach,” which the next line’s joke depends on).",
+          "status": "shared",
+          "explanation": "Yes — correct and natural, though in a panic Americans would say \"It's a cockroach!\" or, informally, \"It's a roach!\"",
           "evidence": [
-            "“Cockroach” is the full standard term; “roach” is its everyday short form.",
-            "The flat “It is a…” frame is the grammar of identifying a creature."
+            "\"cockroach\" is the standard word; \"roach\" is the common informal American short form.",
+            "Uncontracted \"It is\" sounds measured; \"It's\" is the usual spoken form."
           ]
         },
         "terms": [
@@ -372,49 +364,48 @@
             "term": "cockroach",
             "chinese": "蟑螂",
             "ipa": "/ˈkɑkˌroʊtʃ/",
-            "originalMeaning": "The flat, fast, nearly indestructible household insect — here, one of the large flying species. The word is famous among learners for its odd history: it is Spanish “cucaracha” rebuilt by English ears into two familiar words, cock + roach.",
+            "originalMeaning": "A flat brown insect that lives in buildings and feeds on scraps; often shortened to \"roach\" in American English.",
             "synonyms": [
-              "roach (short form)"
+              "roach"
             ],
-            "antonyms": [
-              "beetle (a different insect, often confused)"
-            ],
+            "antonyms": [],
             "examples": [
-              "It is a cockroach — a big one.",
-              "The hotel room had cockroaches in the bathroom."
+              "We had to call an exterminator after we saw a cockroach in the kitchen.",
+              "Our first apartment had roaches, so we kept everything in sealed containers."
             ],
-            "historicalEvolution": "From Spanish cucaracha, folk-etymologized in the 17th century into “cock” + “roach” (a fish name) — a classic case of English digesting a foreign word into familiar parts."
+            "historicalEvolution": "Adapted in the 17th century from Spanish \"cucaracha\" and reshaped to look like English words (\"cock\" + \"roach\"); \"roach\" as a short form is chiefly American."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪt ɪz ə ˈkɑkˌroʊtʃ/",
-          "fastIpa": "/ɪts ə ˈkɑkˌroʊtʃ/",
-          "carefulSpeakerGuide": "it IS / a COCK-roach",
+          "slowIpa": "/ɪt ˈɪz ə ˈkɑkˌroʊtʃ/",
+          "fastIpa": "/ɪɾɪzə ˈkɑkroʊtʃ/",
+          "carefulSpeakerGuide": "it IS a COCK-roach",
           "fastSpeechFeatures": [
-            "The identification is blurted through a shaky camera move — the delivery is as unsteady as the footage."
+            "\"It is a\": flap /ɾ/ plus linking, \"ih-di-zuh.\"",
+            "\"cockroach\": the first /k/ of the cluster is unreleased, stress on \"COCK-.\""
           ],
-          "intonationAndChunking": "it is a COCK-roach ↘ — the fall lands on the species name, the confirmed horror.",
-          "keyDifference": "Careful delivery expands “it is”; fluent delivery contracts it and lets the two-syllable verdict “cockroach” land alone."
+          "intonationAndChunking": "It is a COCKroach ↘ — focus on \"cockroach,\" the identification.",
+          "keyDifference": "Carefully, \"It is a\" is three syllables with a clear /t/; fluently it compresses to \"idizuh.\""
         },
-        "naturalSpeechIpa": "/ɪts ə ˈkɑkˌroʊtʃ/",
         "grammar": {
-          "structure": "A declarative clause: subject (It) + copula (is) + indefinite noun-phrase complement (a cockroach) — classification by species.",
+          "structure": "Main clause: subject (It) + linking verb (is) + indefinite noun phrase complement (a cockroach).",
           "points": [
             {
-              "label": "A + species noun",
-              "excerpt": "a cockroach",
-              "explanation": "Identifying one member of a kind takes the indefinite article: “It is a cockroach,” “That is a spider.” The article does the classifying — this thing belongs to that kind."
+              "label": "Identifying \"be\" + indefinite article",
+              "excerpt": "is a cockroach",
+              "explanation": "\"A\" introduces the noun as a member of a category, naming what kind of thing \"it\" is."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, warm indoor evening light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a shaky, blurred view across a living room toward a side table as the camera recoils from a large cockroach."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a large brown cockroach on a light living-room wall, with a horrified young woman blurred in the foreground, warm lamp light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪɾɪzə ˈkɑkroʊtʃ/"
       }
     },
     {
       "id": "07",
       "text": "Flying cockroach!",
       "speaker": "Betty",
-      "ipa": "/ˈflaɪɪŋ ˈkɑkˌroʊtʃ/",
+      "ipa": "/ˈflaɪɪn ˈkɑkroʊtʃ/",
       "image": "rednote/betty-ep72/07.webp",
       "sourcePanels": [
         9
@@ -423,249 +414,272 @@
       "analysis": {
         "translation": "会飞的蟑螂！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a noun-phrase exclamation: the identification compressed into its most alarming two words. Not all cockroaches fly; the modifier is the emergency. As a fragment it follows the series’ pattern of naming the horror (compare “My laptop!”).",
+          "status": "shared",
+          "explanation": "Yes — a natural verbless exclamation anywhere in English; Americans would also say \"A flying roach!\"",
           "evidence": [
-            "The present-participle modifier “flying” before the noun is the standard way to mark the winged kind.",
-            "Exclamatory fragments name the threat when there is no time for a clause."
+            "\"Flying cockroach\": \"flying\" before the noun names a type or a current action.",
+            "Exclamations often drop the article (\"Flying cockroach!\"), like \"Fire!\""
           ]
         },
         "terms": [
           {
-            "term": "flying",
-            "chinese": "会飞的；正在飞的",
-            "ipa": "/ˈflaɪɪŋ/",
-            "originalMeaning": "Before a noun, the -ing form marks capability or current activity: a flying cockroach is one that flies (or is flying now). English uses the same form for both readings — the scene makes both true at once.",
+            "term": "flying cockroach",
+            "chinese": "会飞的蟑螂",
+            "ipa": "/ˈflaɪɪŋ ˈkɑkˌroʊtʃ/",
+            "originalMeaning": "A cockroach that flies, as some large species do in warm weather; here it is the reason for her panic.",
             "synonyms": [
-              "winged"
+              "flying roach"
             ],
-            "antonyms": [
-              "flightless",
-              "crawling"
-            ],
+            "antonyms": [],
             "examples": [
-              "A flying cockroach is my worst nightmare.",
-              "Flying insects kept hitting the porch light."
+              "In Florida, the flying cockroaches come out on hot, humid nights.",
+              "There's nothing worse than a flying cockroach in the shower."
             ],
-            "historicalEvolution": "The -ing form descends from the Old English present participle -ende, reshaped under the influence of the verbal noun ending -ing."
+            "historicalEvolution": "A descriptive compound of \"flying\" and \"cockroach\"; no special history."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ˈflaɪɪŋ ˈkɑkˌroʊtʃ/",
-          "fastIpa": "/ˈflaɪɪŋ ˈkɑkˌroʊtʃ/",
+          "fastIpa": "/ˈflaɪɪn ˈkɑkroʊtʃ/",
           "carefulSpeakerGuide": "FLY-ing COCK-roach",
           "fastSpeechFeatures": [
-            "Two hammered beats — the label is shouted as a warning to the room."
+            "\"flying\": the ending becomes /ɪn/ before /k/.",
+            "\"cockroach\": stress on the first syllable; /k/ before /r/ is unreleased."
           ],
-          "intonationAndChunking": "FLY-ing COCK-roach ↗↘ — a cry, peaking on the impossible combination.",
-          "keyDifference": "Careful and fluent delivery coincide; the fragment is already at minimum size."
+          "intonationAndChunking": "FLYing COCKroach! ↘ — high-pitched panic, with the focus on \"flying.\"",
+          "keyDifference": "Carefully, \"flying\" ends in /ŋ/; in a panicked shout it is /ɪn/ and \"FLY-\" carries the emphasis."
         },
-        "naturalSpeechIpa": "/ˈflaɪɪŋ ˈkɑkˌroʊtʃ/",
         "grammar": {
-          "structure": "A verbless exclamatory noun phrase: participial modifier (flying) + head noun (cockroach).",
+          "structure": "Verbless exclamation: present participle as adjective (Flying) + noun (cockroach), no article.",
           "points": [
             {
-              "label": "Participle as premodifier",
+              "label": "Participle as adjective",
               "excerpt": "Flying cockroach",
-              "explanation": "An -ing form before a noun classifies the kind (a flying X = an X that flies), while after the noun with a relative clause (“a cockroach that is flying”) it would report a current event. The caption chooses the classifying form — this is a type of monster, not just a moment."
+              "explanation": "The \"-ing\" form before a noun describes it (\"a cockroach that flies\"); the article is dropped in an exclamation."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, warm indoor evening light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a large cockroach with wings spread in mid-flight against a living-room television and window, frozen at the top of its arc."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman in a living room screaming and backing away while a cockroach flies across the room under a ceiling light, warm evening light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈflaɪɪn ˈkɑkroʊtʃ/"
       }
     },
     {
       "id": "08",
       "text": "Back up!",
       "speaker": "Betty",
-      "ipa": "/bæk ʌp/",
+      "ipa": "/ˌbæˈkʌp/",
       "image": "rednote/betty-ep72/08.webp",
       "sourcePanels": [
         10
       ],
       "focus": "Back up",
       "analysis": {
-        "translation": "后退！",
+        "translation": "快退后！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the self-directed command: “Back up!” orders her own body (and any companion) to retreat. The phrasal verb is the standard American one for moving backward away from a threat — the same words a driver uses for reversing a car.",
+          "status": "shared",
+          "explanation": "Yes — natural; \"back up\" for moving backward is everyday American speech and common elsewhere. \"Back off!\" would be said to a threat rather than to oneself.",
           "evidence": [
-            "“Back up” is the fixed phrasal verb for retreating or reversing.",
-            "As a bare imperative to oneself, it is the sound of a decision being executed."
+            "\"Back up!\": imperative phrasal verb meaning \"move backward.\"",
+            "Here it reads as a command to herself (or the room) to retreat."
           ]
         },
         "terms": [
           {
             "term": "back up",
-            "chinese": "后退；倒车",
-            "ipa": "/bæk ʌp/",
-            "originalMeaning": "To move backward, away from something. (The same phrasal verb also means to support a claim, to make a data backup, and to reverse a car — context separates the family of senses.) Here it is pure retreat: distance from the roach is safety.",
+            "chinese": "后退；往后退",
+            "ipa": "/ˌbæk ˈʌp/",
+            "originalMeaning": "To move backward, on foot or in a vehicle; here she retreats from the cockroach. It also means to support someone or copy computer files.",
             "synonyms": [
               "step back",
+              "move back",
               "retreat"
             ],
             "antonyms": [
-              "advance",
-              "move in"
+              "move forward",
+              "step up",
+              "approach"
             ],
             "examples": [
-              "Back up — it’s coming this way.",
-              "Back the car up slowly."
+              "Back up a little so I can open the door.",
+              "She backed up into the parking space on the first try."
             ],
-            "historicalEvolution": "From the body’s “back” plus the directional “up” (completive) — the retreat sense is recorded from the 19th century, the computing sense from the 20th."
+            "historicalEvolution": "\"Back\" as a verb meaning \"move backward\" dates from the 16th century; \"back up\" with this sense is common in American English from the 19th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/bæk ʌp/",
-          "fastIpa": "/bæk ʌp/",
+          "slowIpa": "/ˈbæk ˈʌp/",
+          "fastIpa": "/ˌbæˈkʌp/",
           "carefulSpeakerGuide": "BACK UP",
           "fastSpeechFeatures": [
-            "Two clipped beats, issued while her hand presses the sofa cushions — command and action simultaneous."
+            "\"Back up\": the /k/ links into \"up,\" \"ba-KUP.\"",
+            "\"up\": the final /p/ is unreleased."
           ],
-          "intonationAndChunking": "BACK UP ↘ — a hard fall: an order, not a suggestion.",
-          "keyDifference": "Careful and fluent delivery are identical; retreat orders are not reduced."
+          "intonationAndChunking": "Back UP! ↘ — stress on the particle \"up\"; a sharp command.",
+          "keyDifference": "Carefully, the two words are separate; fluently the /k/ carries over, giving \"ba-KUP.\""
         },
-        "naturalSpeechIpa": "/bæk ʌp/",
         "grammar": {
-          "structure": "A bare imperative with a phrasal verb (back up); subject “you” — here, herself — understood.",
+          "structure": "Imperative: phrasal verb (Back up) with no object.",
           "points": [
             {
-              "label": "Phrasal-verb imperative",
-              "excerpt": "Back up",
-              "explanation": "The particle “up” completes the verb’s meaning: “back” alone would be an adverb of return, but “back up” is the fixed unit for reversing or retreating."
+              "label": "Imperative of an intransitive phrasal verb",
+              "excerpt": "Back up!",
+              "explanation": "The base verb with no subject gives a command; the particle \"up\" takes the stress, as is normal for phrasal verbs."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, warm indoor evening light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a hand presses into a sofa cushion, pushing the body backward away from the floor where a cockroach is moving."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman in a living room stepping backward with a couch cushion held up in front of her, eyes fixed on a cockroach on the floor, warm lamp light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌbæˈkʌp/"
       }
     },
     {
       "id": "09",
       "text": "Just stay away.",
       "speaker": "Betty",
-      "ipa": "/dʒʌs steɪ əˈweɪ/",
+      "ipa": "/dʒəs ˈsteɪjəˈweɪ/",
       "image": "rednote/betty-ep72/09.webp",
       "sourcePanels": [
         11
       ],
       "focus": "stay away",
       "analysis": {
-        "translation": "离它远点。",
+        "translation": "你离我远点就行。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the strategy after retreat: “stay away” (keep your distance) with “just” shrinking the plan to its minimum — no heroics, no slipper, just distance. The caption catches her slipping her feet into plush slippers, the first stage of the evacuation.",
+          "status": "shared",
+          "explanation": "Yes — natural in all varieties; with the target obvious it means \"Stay away from me.\"",
           "evidence": [
-            "“Stay away (from…)” is the standard American distance-keeping formula — posted on signs and said to children.",
-            "“Just” before an imperative minimizes the ask: nothing more than this."
+            "\"stay away\": the standard phrasal verb for keeping a distance.",
+            "\"Just\" adds pleading insistence, as in \"Just leave me alone.\"",
+            "\"from me\" is understood from context."
           ]
         },
         "terms": [
           {
-            "term": "stay away",
-            "chinese": "离远点；别靠近",
-            "ipa": "/steɪ əˈweɪ/",
-            "originalMeaning": "To keep a distance and not approach. The full form takes “from” (“stay away from it”); with the danger in view, the object drops and the bare phrase is the whole plan.",
+            "term": "stay away (from)",
+            "chinese": "离……远点",
+            "ipa": "/ˌsteɪ əˈweɪ/",
+            "originalMeaning": "To keep a distance from someone or something; here she begs the cockroach not to come near.",
             "synonyms": [
               "keep away",
               "keep your distance"
             ],
             "antonyms": [
-              "go near",
+              "come closer",
               "approach"
             ],
             "examples": [
-              "Just stay away from the kitchen until it’s gone.",
-              "Stay away from the edge of the roof."
+              "Stay away from the edge — the rocks are slippery.",
+              "My doctor told me to stay away from fried food."
             ],
-            "historicalEvolution": "“Stay” (from Latin stare, to stand) plus “away” — standing off at a distance; the warning use is centuries old."
+            "historicalEvolution": "A simple combination of \"stay\" and \"away,\" in use since early modern English."
+          },
+          {
+            "term": "just",
+            "chinese": "就；只要",
+            "ipa": "/dʒʌst/",
+            "originalMeaning": "Used before an imperative to make a request sound urgent or reduced to the minimum; here it says \"all I want is for you to stay away.\"",
+            "synonyms": [
+              "please",
+              "simply"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Just give me five minutes, okay?",
+              "Just ignore him — he's trying to get a reaction."
+            ],
+            "historicalEvolution": "From Latin \"iustus\" (\"right, exact\"); its use to soften or intensify commands developed in modern English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/dʒʌst steɪ əˈweɪ/",
-          "fastIpa": "/dʒʌs steɪ əˈweɪ/",
-          "carefulSpeakerGuide": "JUST / STAY a-WAY",
+          "slowIpa": "/ˈdʒʌst ˈsteɪ əˈweɪ/",
+          "fastIpa": "/dʒəs ˈsteɪjəˈweɪ/",
+          "carefulSpeakerGuide": "JUST STAY a-WAY",
           "fastSpeechFeatures": [
-            "“Just” clips to /dʒʌs/ — the minimal plan is pronounced minimally."
+            "\"Just stay\": the /t/ of \"just\" drops before /st/, \"jus-stay.\"",
+            "\"stay away\": a /j/ glide links the vowels, \"stay-yuh-WAY.\""
           ],
-          "intonationAndChunking": "JUST STAY a-WAY ↘ — a low, careful fall: strategy whispered to oneself.",
-          "keyDifference": "Careful delivery gives “just stay away” three even words; fluent delivery clips “just” and lets “stay away” stand as the whole policy."
+          "intonationAndChunking": "Just stay aWAY ↘ — focus on \"away,\" with a pleading fall.",
+          "keyDifference": "Carefully, \"just\" keeps its /t/; fluently it drops and \"stay away\" glides into one run."
         },
-        "naturalSpeechIpa": "/dʒʌs steɪ əˈweɪ/",
         "grammar": {
-          "structure": "An imperative with a minimizing adverb: Just + stay away (verb + particle), the danger’s name omitted because it is visible.",
+          "structure": "Imperative: adverb (Just) + verb (stay) + adverb particle (away); the \"from\" phrase is omitted.",
           "points": [
             {
-              "label": "Just before an imperative",
+              "label": "\"Just\" + imperative",
               "excerpt": "Just stay away",
-              "explanation": "Before a command, “just” narrows it to the minimum sufficient action — compare “Just sit down,” “Just listen.” It can sound calming or exasperated; here it is a plan reduced to one rule."
+              "explanation": "\"Just\" before a command makes it sound urgent and minimal (\"that's all I ask\"), not rude."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, warm indoor evening light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: feet in white socks slipping into plush slippers on a living-room floor, the body edging away from an unseen threat."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman pressed against a living-room wall holding a cushion out in front of her like a shield, staring at a cockroach on the floor a few feet away, warm lamp light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dʒəs ˈsteɪjəˈweɪ/"
       }
     },
     {
       "id": "10",
       "text": "Why is it even flying?",
       "speaker": "Betty",
-      "ipa": "/waɪ ɪz ɪt ˈivən ˈflaɪɪŋ/",
+      "ipa": "/ˈwaɪ ɪzɪɾ ˈivən ˈflaɪɪn/",
       "image": "rednote/betty-ep72/10.webp",
       "sourcePanels": [
         12
       ],
       "focus": "even flying",
       "analysis": {
-        "translation": "它为什么居然会飞啊？",
+        "translation": "它怎么还会飞啊？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the metaphysical complaint inside the emergency: not “why is it flying” (a biology question) but “why is it even flying” — “even” protests that flight was not supposed to be among its abilities at all. The caption catches the moment her thrown slipper sticks to the wall: a miss.",
+          "status": "shared",
+          "explanation": "Yes — natural, colloquial English everywhere; \"even\" in a why-question expresses disbelief that something is happening at all.",
           "evidence": [
-            "“Even” inside a why-question marks the protested fact as beyond the pale of expectation.",
-            "The question is rhetorical — addressed to the universe, not to an entomologist."
+            "\"even\": emphatic use meaning \"at all,\" typical of casual exasperated questions.",
+            "\"Why is it even flying?\" is a rhetorical complaint, not a real question about insect biology."
           ]
         },
         "terms": [
           {
             "term": "even",
-            "chinese": "居然；甚至（表示出乎意料）",
+            "chinese": "居然；到底",
             "ipa": "/ˈivən/",
-            "originalMeaning": "A scalar particle that flags something as the extreme or unexpected case. Inside her question it says: walking was bad enough; flying crosses into the impermissible. Compare EP.71’s “not even looking” — the same word policing the minimum and the maximum.",
+            "originalMeaning": "Used in questions to express disbelief or annoyance that something is the case at all; here she can't believe the cockroach flies.",
             "synonyms": [
-              "actually (in questions, similar force)",
-              "at all"
+              "at all",
+              "in the first place"
             ],
-            "antonyms": [
-              "as expected (the unmarked case)"
-            ],
+            "antonyms": [],
             "examples": [
-              "Why is it even flying? Roaches aren’t supposed to fly.",
-              "Why did you even bring that up?"
+              "Why are you even here? You said you weren't coming.",
+              "What does that even mean?"
             ],
-            "historicalEvolution": "Old English efen, “level, equal” — the particle’s job is still about scales: it levels a surprising item with the scale’s far end."
+            "historicalEvolution": "From Old English \"efne\" (\"equally, exactly\"); the emphatic use in questions like \"What does that even mean?\" is a recent, colloquial development."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/waɪ ɪz ɪt ˈivən ˈflaɪɪŋ/",
-          "fastIpa": "/waɪ ɪz ɪt ˈivən ˈflaɪɪŋ/",
-          "carefulSpeakerGuide": "WHY is it / EV-en FLY-ing",
+          "slowIpa": "/ˈwaɪ ɪz ɪt ˈivən ˈflaɪɪŋ/",
+          "fastIpa": "/ˈwaɪ ɪzɪɾ ˈivən ˈflaɪɪn/",
+          "carefulSpeakerGuide": "WHY is it E-ven FLY-ing",
           "fastSpeechFeatures": [
-            "The question is shouted mid-throw — the slipper leaves her hand on “flying.”"
+            "\"is it even\": \"is it\" links and the /t/ flaps before \"even,\" \"izzi-DEE-vun.\"",
+            "\"even\": two syllables, the second reduced, /ˈivən/."
           ],
-          "intonationAndChunking": "WHY is it EV-en FLY-ing ↗↘ — a wail of protest: up on “why,” down through the impossible fact.",
-          "keyDifference": "Careful and fluent delivery are close; protest questions are performed, not reduced."
+          "intonationAndChunking": "WHY is it EVen FLYing? ↘ — the focus is \"even,\" with high pitch on \"why.\"",
+          "keyDifference": "Carefully, \"is it\" has a clear /t/; fluently it flaps so \"is it even\" sounds like \"izzideevun.\""
         },
-        "naturalSpeechIpa": "/waɪ ɪz ɪt ˈivən ˈflaɪɪŋ/",
         "grammar": {
-          "structure": "A wh-question in the present progressive: Why + is + it + even (particle) + flying.",
+          "structure": "Wh-question: wh-word (Why) + inverted auxiliary (is) + subject (it) + focus particle (even) + present participle (flying).",
           "points": [
             {
-              "label": "Even inside a question",
-              "excerpt": "is it even flying",
-              "explanation": "“Even” sits between the auxiliary and the main verb — the same mid-clause slot as EP.71’s “is not even looking.” In questions it adds outrage: the fact itself, not its manner, is being protested."
+              "label": "Wh-question in the present progressive",
+              "excerpt": "Why is it",
+              "explanation": "The auxiliary \"is\" moves before the subject to form the question; the progressive keeps it about what is happening now."
+            },
+            {
+              "label": "Emphatic \"even\" in questions",
+              "excerpt": "even flying",
+              "explanation": "\"Even\" before the verb adds disbelief (\"why at all\"); without it the line would be a neutral question."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, warm indoor evening light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a plush slipper stuck flat against a living-room wall where it was thrown and missed, a cockroach still airborne nearby."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of an exasperated young woman in a living room throwing up her hands and looking up at a cockroach flying near the curtains, warm evening light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwaɪ ɪzɪɾ ˈivən ˈflaɪɪn/"
       }
     },
     {
@@ -673,65 +687,65 @@
       "text": "I missed.",
       "sourceText": "I missed it's still coming",
       "speaker": "Betty",
-      "ipa": "/aɪ mɪst/",
+      "ipa": "/aɪ ˈmɪs/",
       "image": "rednote/betty-ep72/11.webp",
       "sourcePanels": [
         14
       ],
       "focus": "missed",
       "analysis": {
-        "translation": "我没打中。",
+        "translation": "没打中。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the two-word battle report. The burned-in caption glues this sentence to the next one without punctuation (“I missed it’s still coming”); they are two separate utterances and are carded separately, as here. “Miss” is the standard verb for failing to hit a target.",
+          "status": "shared",
+          "explanation": "Yes — natural, everyday English everywhere; \"miss\" without an object means failing to hit the target.",
           "evidence": [
-            "The caption’s run-on is a punctuation failure, not one sentence — the two halves have separate subjects and separate news.",
-            "“I missed” is the complete, standard report of a failed throw."
+            "\"missed\": intransitive \"miss\" means \"failed to hit,\" and the target (the bug) is obvious.",
+            "Past simple reports the throw that just failed."
           ]
         },
         "terms": [
           {
             "term": "miss",
-            "chinese": "没打中；错过",
+            "chinese": "没打中；没击中",
             "ipa": "/mɪs/",
-            "originalMeaning": "To fail to hit, catch, or reach what was aimed at — the slipper, the wall, the roach still airborne. The same verb covers missed buses and missed people (longing), but here it is purely ballistic.",
+            "originalMeaning": "To fail to hit or reach a target; here her thrown slipper didn't hit the cockroach. It also means to feel sad about someone's absence.",
             "synonyms": [
-              "fail to hit",
-              "be off target"
+              "fall short",
+              "go wide"
             ],
             "antonyms": [
               "hit",
-              "nail it (slang)"
+              "get"
             ],
             "examples": [
-              "I missed — the slipper is on the wall.",
-              "She threw the book and missed the shelf entirely."
+              "He swung at the ball and missed.",
+              "I tried to swat the fly but missed."
             ],
-            "historicalEvolution": "Old English missan, “to fail to hit” — one of the language’s oldest disappointment words, unchanged in its core sense."
+            "historicalEvolution": "From Old English \"missan\" (\"to fail to hit\"), one of the verb's oldest senses."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ mɪst/",
-          "fastIpa": "/aɪ mɪst/",
-          "carefulSpeakerGuide": "I MISSED",
+          "slowIpa": "/aɪ ˈmɪst/",
+          "fastIpa": "/aɪ ˈmɪs/",
+          "carefulSpeakerGuide": "i MISSED",
           "fastSpeechFeatures": [
-            "A flat, two-beat admission — the thrower’s report as she grabs a cushion instead."
+            "\"missed\": the \"-ed\" is /t/, often weak or dropped when another word follows quickly in speech."
           ],
-          "intonationAndChunking": "I MISSED ↘ — the fall of a failed attempt.",
-          "keyDifference": "Careful and fluent delivery are identical; the report is already minimal."
+          "intonationAndChunking": "I MISSED ↘ — focus on \"missed,\" in frustration.",
+          "keyDifference": "Carefully, \"missed\" ends in /st/; fluently the /t/ may be very light."
         },
-        "naturalSpeechIpa": "/aɪ mɪst/",
         "grammar": {
-          "structure": "A minimal declarative clause in the simple past: subject (I) + verb (missed), with the target (it/the roach) omitted as obvious.",
+          "structure": "Main clause: subject (I) + intransitive past-tense verb (missed).",
           "points": [
             {
-              "label": "Caption error: two sentences glued",
+              "label": "Verb used without an object",
               "excerpt": "I missed",
-              "explanation": "The caption runs “I missed” and “It’s still coming” together with no period and no capital to separate them. Read as one sentence it is ungrammatical; the fix is punctuation, and the two utterances are carded separately."
+              "explanation": "\"Miss\" can drop its object when the target is clear; \"I missed it\" is also correct but less typical for a failed throw."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, warm indoor evening light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: two hands grabbing a large sofa cushion to use as a shield, a thrown slipper visible on the floor beyond."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman in a living room grimacing after throwing a slipper, which lies on the floor beside a cockroach that is still on the wall, warm lamp light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈmɪs/"
       }
     },
     {
@@ -739,71 +753,73 @@
       "text": "It's still coming.",
       "sourceText": "I missed it's still coming",
       "speaker": "Betty",
-      "ipa": "/ɪts stɪl ˈkʌmɪŋ/",
+      "ipa": "/ɪtˈstɪl ˈkʌmɪn/",
       "image": "rednote/betty-ep72/12.webp",
       "sourcePanels": [
         14
       ],
       "focus": "still coming",
       "analysis": {
-        "translation": "它还在飞过来。",
+        "translation": "它还在往这边来。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the sequel report: the missed throw changed nothing. “Still” is the dread word — the approach continues past the point where it should have stopped. The caption glued this to “I missed” without punctuation; the two are separate utterances and are carded separately.",
+          "status": "shared",
+          "explanation": "Yes — natural and idiomatic everywhere; \"coming\" means moving toward the speaker.",
           "evidence": [
-            "“Still + progressive” is the standard frame for an unwelcome continuation.",
-            "“Coming” without a stated destination means coming toward the speaker — the camera’s position is the target."
+            "\"still coming\": \"still\" stresses the movement hasn't stopped despite her attempt.",
+            "\"coming\" implies direction toward her, so no \"at me\" is needed."
           ]
         },
         "terms": [
           {
-            "term": "still",
-            "chinese": "还；仍然",
-            "ipa": "/stɪl/",
-            "originalMeaning": "Continuing up to now, against expectation or hope. “Still” never merely reports duration — it protests it: the thing should have stopped and has not. (Not to be confused with the adjective “still,” motionless — a different word in use, though the same in spelling.)",
+            "term": "still coming",
+            "chinese": "还在过来",
+            "ipa": "/ˈstɪl ˈkʌmɪŋ/",
+            "originalMeaning": "Continuing to move toward the speaker; here the cockroach keeps advancing after she misses.",
             "synonyms": [
-              "yet (in questions and negatives)",
-              "even now"
+              "still heading this way",
+              "still on its way"
             ],
             "antonyms": [
-              "already (the opposite surprise)"
+              "backing off",
+              "going away"
             ],
             "examples": [
-              "It’s still coming — back up more.",
-              "The rain is still going at midnight."
+              "The storm's still coming, so stay inside.",
+              "We left early, but the guests are still coming in."
             ],
-            "historicalEvolution": "Old English stille, “motionless, quiet” — the adverb’s “up to now” sense grew from “continuously, without moving on.”"
+            "historicalEvolution": "\"Still\" in the sense \"continuing until now\" developed in early modern English from its older sense \"motionless, constantly.\""
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪts stɪl ˈkʌmɪŋ/",
-          "fastIpa": "/ɪts stɪl ˈkʌmɪŋ/",
-          "carefulSpeakerGuide": "IT'S STILL / COM-ing",
+          "slowIpa": "/ɪts ˈstɪl ˈkʌmɪŋ/",
+          "fastIpa": "/ɪtˈstɪl ˈkʌmɪn/",
+          "carefulSpeakerGuide": "it's STILL COM-ing",
           "fastSpeechFeatures": [
-            "Delivered hugging a cushion — the progressive is the sound of approach."
+            "\"It's still\": the two /s/ sounds merge into one long /s/, \"it-STILL.\"",
+            "\"coming\": ending /ɪn/ in relaxed speech."
           ],
-          "intonationAndChunking": "IT'S STILL COM-ing ↘ — the dread sits on “still”; the fall lands on the approaching verb.",
-          "keyDifference": "Careful and fluent delivery coincide; the sentence is a status report from behind a shield."
+          "intonationAndChunking": "It's STILL COMing ↘ — focus on \"still.\"",
+          "keyDifference": "Carefully, \"It's\" and \"still\" each have their own /s/; fluently they merge into one."
         },
-        "naturalSpeechIpa": "/ɪts stɪl ˈkʌmɪŋ/",
         "grammar": {
-          "structure": "A declarative clause in the present progressive: subject (It) + contracted copula (’s) + still (adverb) + coming.",
+          "structure": "Main clause: subject + contracted auxiliary (It's) + adverb (still) + present participle (coming).",
           "points": [
             {
-              "label": "Still between auxiliary and main verb",
+              "label": "Present progressive with \"still\"",
               "excerpt": "still coming",
-              "explanation": "“Still” takes the mid-clause slot — after the auxiliary, before the main verb — like “even” and “just” in this episode family. The position is fixed: “It’s coming still” would be a different, poetic sentence."
+              "explanation": "\"Still\" sits between the auxiliary and the \"-ing\" verb and shows the action is continuing despite expectations."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, warm indoor evening light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a large cushion held up as a shield in a living room, its holder peeking over the top at an approaching flying insect."
+        "imagePrompt": "Photorealistic 16:9 photo, low-angle medium shot of a cockroach crawling across a hardwood living-room floor toward a young woman's bare feet as she backs away holding a cushion, warm lamp light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪtˈstɪl ˈkʌmɪn/"
       }
     },
     {
       "id": "13",
       "text": "Why is it getting closer?",
       "speaker": "Betty",
-      "ipa": "/waɪ ɪz ɪt ˈɡɛɾɪŋ ˈkloʊsər/",
+      "ipa": "/ˈwaɪ ɪzɪʔ ˈgɛɾɪn ˈkloʊsɚ/",
       "image": "rednote/betty-ep72/13.webp",
       "sourcePanels": [
         15
@@ -812,184 +828,192 @@
       "analysis": {
         "translation": "它怎么越来越近了？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the protest escalates with the range: “getting closer” is the standard American way to describe a closing distance, with “get” marking the change in progress. The question is again addressed to no one — the roach does not negotiate.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; \"get closer\" is the standard way to describe gradual approach, and the why-question is a panicked complaint.",
           "evidence": [
-            "“Get + comparative” is the everyday American change-of-state pattern (get closer, get louder, get worse).",
-            "The rhetorical why-question protests a trajectory, not a cause."
+            "\"getting closer\": \"get\" + comparative describes a gradual change.",
+            "The progressive shows the change is happening as she speaks."
           ]
         },
         "terms": [
           {
             "term": "get closer",
-            "chinese": "越来越近；靠近过来",
-            "ipa": "/ɡɛt ˈkloʊsər/",
-            "originalMeaning": "To decrease in distance, progressively. “Get” turns the adjective into a process: not “it is close” (a state) but “it is getting closer” (a worsening). The comparative “closer” supplies the direction — nearer than a moment ago.",
+            "chinese": "越来越近；靠近",
+            "ipa": "/ˌgɛt ˈkloʊsɚ/",
+            "originalMeaning": "To move or become nearer; here the cockroach keeps approaching her.",
             "synonyms": [
-              "close in",
-              "approach"
+              "come closer",
+              "approach",
+              "close in"
             ],
             "antonyms": [
               "move away",
-              "keep its distance"
+              "back off"
             ],
             "examples": [
-              "Why is it getting closer? Back up!",
-              "The sound kept getting closer in the dark."
+              "The sirens are getting closer — something must have happened nearby.",
+              "As we got closer, we could see the smoke."
             ],
-            "historicalEvolution": "“Get” (Old Norse geta, to obtain, to reach) became English’s all-purpose change verb — to get + adjective is to arrive at a state."
+            "historicalEvolution": "\"Get\" + adjective for a change of state is attested from the 16th century; \"close\" (\"near\") comes from Old French \"clos.\""
           }
         ],
         "pronunciation": {
-          "slowIpa": "/waɪ ɪz ɪt ˈɡɛtɪŋ ˈkloʊsər/",
-          "fastIpa": "/waɪ ɪz ɪt ˈɡɛɾɪŋ ˈkloʊsər/",
-          "carefulSpeakerGuide": "WHY is it / GET-ting CLOS-er",
+          "slowIpa": "/ˈwaɪ ɪz ɪt ˈgɛtɪŋ ˈkloʊsɚ/",
+          "fastIpa": "/ˈwaɪ ɪzɪʔ ˈgɛɾɪn ˈkloʊsɚ/",
+          "carefulSpeakerGuide": "WHY is it GET-ting CLO-ser",
           "fastSpeechFeatures": [
-            "“Getting” flaps in the fluent run: /ˈɡɛɾɪŋ/ — the process word itself hurries."
+            "\"it getting\": the /t/ of \"it\" becomes a glottal stop before /g/.",
+            "\"getting\": the /t/ flaps, \"GED-in.\"",
+            "\"closer\": /s/ (not /z/) and an r-colored ending /ɚ/."
           ],
-          "intonationAndChunking": "WHY is it GET-ting CLOS-er ↗↘ — a rising protest that collapses as the range closes.",
-          "keyDifference": "Careful delivery keeps a crisp /t/ in “getting”; fluent delivery flaps it, and “closer” — the unbearable direction — takes the stress."
+          "intonationAndChunking": "WHY is it GETting CLOser? ↘ — focus on \"closer,\" with panic on \"why.\"",
+          "keyDifference": "Carefully, \"getting\" has a clear /t/; fluently it flaps to \"GED-in\" and \"is it\" shrinks to \"izzi'.\""
         },
-        "naturalSpeechIpa": "/waɪ ɪz ɪt ˈɡɛɾɪŋ ˈkloʊsər/",
         "grammar": {
-          "structure": "A wh-question in the present progressive: Why + is + it + getting closer (get + comparative adjective).",
+          "structure": "Wh-question: wh-word (Why) + inverted auxiliary (is) + subject (it) + present participle (getting) + comparative adjective (closer).",
           "points": [
             {
-              "label": "Get + comparative for change",
+              "label": "\"Get\" + comparative (gradual change)",
               "excerpt": "getting closer",
-              "explanation": "The pattern “get + comparative adjective” reports a change in progress: getting closer, getting darker, getting louder. The progressive of “get” doubles the process marking — change, ongoing now."
+              "explanation": "The progressive of \"get\" + a comparative describes a change in progress; \"coming closer\" stresses motion, \"getting closer\" stresses the shrinking distance."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, warm indoor evening light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: view over the top of a sofa cushion held as a shield, a large winged cockroach visibly nearer in the air of a living room."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman in a living room backing toward an open bedroom door with a cushion raised, a cockroach on the floor in the foreground only a couple of feet from her, warm lamp light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwaɪ ɪzɪʔ ˈgɛɾɪn ˈkloʊsɚ/"
       }
     },
     {
       "id": "14",
       "text": "The door is closed.",
       "speaker": "Betty",
-      "ipa": "/ðə dɔr ɪz kloʊzd/",
+      "ipa": "/ðə ˈdɔrz ˈkloʊzd/",
       "image": "rednote/betty-ep72/14.webp",
       "sourcePanels": [
         17
       ],
       "focus": "The door is closed",
       "analysis": {
-        "translation": "门已经关上了。",
+        "translation": "门关上了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the status report of the escape route: she has reached the door and shut it (the caption’s Chinese gloss carries a stray typed “i” before 门 — a caption artifact on the Chinese side only; the English is clean). “Is closed” states the resulting condition: sealed in, roach out. Or possibly the reverse — which is tomorrow’s problem.",
+          "status": "shared",
+          "explanation": "Yes — natural in all varieties; a simple statement of a state, here said with relief once she is safely behind it.",
           "evidence": [
-            "“Is closed” (be + past participle as adjective) is the standard way to state a door’s shut condition.",
-            "The Chinese-side stray character is a caption-generation glitch and does not touch the English line."
+            "\"is closed\": \"closed\" describes a state; \"The door's shut\" is a common alternative.",
+            "In speech many Americans would contract it: \"The door's closed.\""
           ]
         },
         "terms": [
           {
             "term": "closed",
-            "chinese": "关着的；关闭的",
+            "chinese": "关着的",
             "ipa": "/kloʊzd/",
-            "originalMeaning": "Shut — the state after closing. English distinguishes the state (“the door is closed”) from the action (“she closed the door”) and the scheduled status (“the store is closed”): one participle serves all three, and context sorts them.",
+            "originalMeaning": "Not open; here it confirms the door now separates her from the cockroach.",
             "synonyms": [
               "shut"
             ],
             "antonyms": [
-              "open",
-              "ajar (partly open)"
+              "open"
             ],
             "examples": [
-              "The door is closed — we’re safe.",
-              "Is the pharmacy closed on Sundays?"
+              "Keep the door closed so the cat doesn't get out.",
+              "The pharmacy is closed on Sundays."
             ],
-            "historicalEvolution": "From Latin clausus, “shut” — the participle of claudere, which also gives English “close” itself; the pair has been doubling as verb and adjective for centuries."
+            "historicalEvolution": "Past participle of \"close,\" from Old French \"clore\" (Latin \"claudere,\" \"to shut\"), used as an adjective since Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðə dɔr ɪz kloʊzd/",
-          "fastIpa": "/ðə dɔr ɪz kloʊzd/",
-          "carefulSpeakerGuide": "the DOOR / is CLOSED",
+          "slowIpa": "/ðə ˈdɔr ɪz ˈkloʊzd/",
+          "fastIpa": "/ðə ˈdɔrz ˈkloʊzd/",
+          "carefulSpeakerGuide": "the DOOR is CLOSED",
           "fastSpeechFeatures": [
-            "A hand on the door handle, voice dropping — the report of a secured position."
+            "\"door is\": \"is\" contracts to /z/, \"door's.\"",
+            "\"door\": rhotic /dɔr/ with a full American /r/.",
+            "\"closed\": /kloʊzd/, one syllable; the \"-ed\" is /d/."
           ],
-          "intonationAndChunking": "the DOOR is CLOSED ↘ — a relieved, final fall on the state that matters.",
-          "keyDifference": "Careful and fluent delivery coincide; the sentence is a status check, read plainly."
+          "intonationAndChunking": "The door is CLOSED ↘ — a relieved fall; focus on \"closed.\"",
+          "keyDifference": "Carefully, \"is\" is a full syllable; fluently \"door is\" becomes \"door's.\""
         },
-        "naturalSpeechIpa": "/ðə dɔr ɪz kloʊzd/",
         "grammar": {
-          "structure": "A declarative clause: subject (The door) + copula (is) + participial adjective (closed).",
+          "structure": "Main clause: subject (The door) + linking verb (is) + participial adjective (closed).",
           "points": [
             {
-              "label": "Stative passive",
+              "label": "Past participle as adjective (state)",
               "excerpt": "is closed",
-              "explanation": "Like EP.62’s “are ruined,” this is a state, not an event: nobody is closing the door in this sentence — it stands closed. Be + past participle covers both true passives and result states, and doors are the textbook case."
+              "explanation": "\"Closed\" describes the door's state, not an action; \"The door was closed by me\" would be a true passive about the action."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, dim hallway evening light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a hand gripping the handle of a closed white door from inside a darkened room, the hallway behind it shut out."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman leaning her back against a closed bedroom door, clutching a cushion and exhaling in relief, soft bedside lamp light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈdɔrz ˈkloʊzd/"
       }
     },
     {
       "id": "15",
       "text": "I'm not coming out.",
       "speaker": "Betty",
-      "ipa": "/aɪm nɑt ˈkʌmɪŋ aʊt/",
+      "ipa": "/ɑm ˈnɑʔ ˈkʌmɪˈnaʊt/",
       "image": "rednote/betty-ep72/15.webp",
       "sourcePanels": [
         19
       ],
       "focus": "coming out",
       "analysis": {
-        "translation": "我不出去（了）。",
+        "translation": "我不出去了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the final position, declared from behind the closed door: “I’m not coming out” is the standard American refusal to emerge — used by children in closets, suspects in standoffs, and adults who have ceded the living room to a cockroach. The progressive makes it a policy in force from now on.",
+          "status": "shared",
+          "explanation": "Yes — natural in all varieties; the present progressive states a firm decision about the near future.",
           "evidence": [
-            "“I’m not coming out” is the fixed barricade declaration in American English.",
-            "The negative progressive states an intention, not a current motion — she is already still."
+            "\"I'm not coming out\": present progressive for a decided plan or refusal.",
+            "\"coming out\" from her viewpoint inside the room means leaving it to face the bug."
           ]
         },
         "terms": [
           {
             "term": "come out",
-            "chinese": "出来",
-            "ipa": "/kʌm aʊt/",
-            "originalMeaning": "To emerge from an enclosed or hidden place. In the refusal form it draws the boundary of the episode: the apartment now belongs to the roach (compare EP.62’s kitchen belonging to the strawberries) and she is a resident of the room behind the door.",
+            "chinese": "出来；出去",
+            "ipa": "/ˌkʌm ˈaʊt/",
+            "originalMeaning": "To leave a room or enclosed place and appear outside; here she refuses to leave her room. It also means to reveal one's sexual orientation, a separate sense.",
             "synonyms": [
-              "emerge",
-              "come out of hiding"
+              "leave",
+              "go out",
+              "emerge"
             ],
             "antonyms": [
-              "go back in (the surrender of the room)"
+              "stay in",
+              "hide"
             ],
             "examples": [
-              "I’m not coming out until it’s gone.",
-              "The cat hid under the bed and would not come out."
+              "The kids won't come out of the pool.",
+              "Come out here — you have to see this sunset."
             ],
-            "historicalEvolution": "“Come” (Old English cuman, motion toward the speaker’s reference point) + “out” — emergence pictured from the side of those waiting outside."
+            "historicalEvolution": "\"Come out\" in the sense of leaving a place is found in Old English; the sense of disclosing sexual identity dates from the 20th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm nɑt ˈkʌmɪŋ aʊt/",
-          "fastIpa": "/aɪm nɑt ˈkʌmɪŋ aʊt/",
-          "carefulSpeakerGuide": "I'M NOT / COM-ing OUT",
+          "slowIpa": "/aɪm ˈnɑt ˈkʌmɪŋ ˈaʊt/",
+          "fastIpa": "/ɑm ˈnɑʔ ˈkʌmɪˈnaʊt/",
+          "carefulSpeakerGuide": "i'm NOT COM-ing OUT",
           "fastSpeechFeatures": [
-            "Muffled by the door and the dark — the declaration is made from inside the barricade."
+            "\"not coming\": the /t/ becomes a glottal stop before /k/.",
+            "\"coming out\": the ending /ɪn/ links into \"out,\" \"COM-ih-NOUT.\"",
+            "\"I'm\": reduced to /ɑm/."
           ],
-          "intonationAndChunking": "I'M NOT COM-ing OUT ↘ — a flat, permanent fall: a policy, not a mood.",
-          "keyDifference": "Careful and fluent delivery coincide; barricade declarations are pronounced in full."
+          "intonationAndChunking": "I'm NOT coming OUT ↘ — focus on \"not,\" with a firm fall on \"out.\"",
+          "keyDifference": "Carefully, \"coming\" ends in /ŋ/ and \"out\" stands alone; fluently \"coming out\" becomes \"cummi-NOUT.\""
         },
-        "naturalSpeechIpa": "/aɪm nɑt ˈkʌmɪŋ aʊt/",
         "grammar": {
-          "structure": "A negative declarative clause in the present progressive of intention: subject (I) + ’m + not + coming out.",
+          "structure": "Main clause: subject + contracted auxiliary (I'm) + negator (not) + present participle of a phrasal verb (coming out).",
           "points": [
             {
-              "label": "Negative progressive as intention",
+              "label": "Present progressive for a decided future",
               "excerpt": "I'm not coming out",
-              "explanation": "The present progressive with a negative states a settled intention about the near future — the same form as “I’m not going,” “I’m not apologizing.” It refuses more firmly than “I won’t come out,” which can sound like a prediction being defied."
+              "explanation": "The progressive expresses a fixed decision about what will happen; \"I won't come out\" would sound more like a refusal of a request."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, near-darkness, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a figure sits on the floor in a dark room with her back against a closed door, hiding until the coast is clear."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman sitting on her bed in a dim bedroom, wrapped in a blanket and hugging a cushion, staring warily at the closed door, soft bedside lamp light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɑm ˈnɑʔ ˈkʌmɪˈnaʊt/"
       }
     }
   ]

@@ -22,379 +22,418 @@
       ],
       "focus": "heavy",
       "analysis": {
-        "translation": "交通很拥堵。",
+        "translation": "路上车很多，堵得厉害。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Traffic is heavy' is the correct, natural American sentence. The dog's original line in sourceText, 'Why is the traffic so full today?', is the classic Chinglish error this episode teaches against: Chinese 满 (mǎn) does not map onto 'full' for traffic. Moving vehicles are described by weight and flow — 'heavy' — never by fullness.",
+          "status": "shared",
+          "explanation": "Yes — natural in American English and in other varieties; it is the standard way to say there are a lot of cars on the road, though in casual talk Americans more often say \"Traffic's bad\" or \"Traffic's terrible today.\"",
           "evidence": [
-            "Native speakers say 'heavy traffic' or 'traffic is heavy', never 'traffic is full'.",
-            "'full' is reserved for containers and spaces with a capacity: a full bus station lot, a full stomach — not a moving stream of cars."
+            "\"heavy\" is the normal collocation for dense traffic; \"traffic is full\" is not idiomatic in any variety, because \"full\" describes containers and venues, not flows.",
+            "Bare \"Traffic\" with no article is standard when talking about road conditions in general (\"Traffic is light this morning\").",
+            "The full form \"Traffic is\" sounds a little like a traffic report; in conversation the contraction \"Traffic's heavy\" is more typical."
           ]
         },
         "terms": [
           {
-            "term": "heavy",
-            "chinese": "（交通）繁忙的；拥堵的",
+            "term": "heavy (traffic)",
+            "chinese": "车流量大的；拥堵的",
             "ipa": "/ˈhɛvi/",
-            "originalMeaning": "For traffic, 'heavy' means dense and slow-moving, as if the road were weighed down with cars. It is the standard adjective for traffic volume in American English.",
+            "originalMeaning": "Of traffic: with a large number of vehicles, so movement is slow; here, it is the correct word for what the student wrongly called \"full.\" Literally, \"heavy\" means having great weight.",
             "synonyms": [
+              "bad",
               "congested",
-              "busy",
-              "bumper-to-bumper"
+              "dense"
             ],
             "antonyms": [
-              "light",
-              "clear",
-              "free-flowing"
+              "light"
             ],
             "examples": [
-              "Traffic is heavy on the bridge tonight.",
-              "We left early to avoid the heavy traffic."
+              "Traffic was so heavy on the bridge that I missed the first half of the meeting.",
+              "If you leave after seven, traffic should be pretty light."
             ],
-            "historicalEvolution": "Old English hefig, 'having weight'; the traffic sense pictures the road loaded down, a metaphor standard since the early automobile era."
-          },
-          {
-            "term": "traffic",
-            "chinese": "交通；车流",
-            "ipa": "/ˈtræfɪk/",
-            "originalMeaning": "The movement of vehicles on roads, an uncountable noun. It takes density adjectives (heavy, light) and flow verbs (move, back up), not capacity adjectives like 'full'.",
-            "synonyms": [
-              "road traffic",
-              "vehicle flow"
-            ],
-            "antonyms": [],
-            "examples": [
-              "Traffic was terrible this morning.",
-              "How's traffic on the way to the airport?"
-            ],
-            "historicalEvolution": "From Italian traffico, 'trade, movement of goods', extended to vehicle movement in the 19th century."
+            "historicalEvolution": "From Old English hefig, \"weighty,\" related to heave. Its extended sense of \"large in amount or intensity\" (heavy rain, heavy traffic) developed over centuries; \"heavy traffic\" became a set phrase with the rise of motor vehicles in the early twentieth century."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ˈtræfɪk ɪz ˈhɛvi/",
           "fastIpa": "/ˈtræfɪkɪz ˈhɛvi/",
-          "carefulSpeakerGuide": "TRAF-fic is HEAV-y",
+          "carefulSpeakerGuide": "TRAF-fic is / HEAV-y",
           "fastSpeechFeatures": [
-            "'Traffic is' links as /ˈtræfɪkɪz/.",
-            "Stress lands on 'heavy', the corrected word — the whole point of the lesson."
+            "\"Traffic is\": the final /k/ links straight into the vowel of \"is\", giving [ˈtræfɪkɪz].",
+            "\"is\": unstressed and short, [ɪz], carrying no stress between the two content words."
           ],
-          "intonationAndChunking": "Traffic is HEAVY ↘ — the correction lands with a firm fall.",
-          "keyDifference": "Fluent delivery links 'traffic is'; careful delivery separates them, but 'heavy' keeps the corrective stress."
+          "intonationAndChunking": "TRAFfic is / HEAVy ↘ — one thought group ending in a fall, with the information focus on \"heavy.\"",
+          "keyDifference": "Careful speech keeps a small break after \"Traffic\"; fluent speech runs \"Traffic-is\" together as three quick syllables before the stressed \"HEAV-y.\""
         },
-        "naturalSpeechIpa": "/ˈtræfɪkɪz ˈhɛvi/",
         "grammar": {
-          "structure": "One clause: subject 'Traffic' + copula 'is' + adjective 'heavy'.",
+          "structure": "Single main clause: subject \"Traffic\" + linking verb \"is\" + predicate adjective \"heavy.\"",
           "points": [
             {
-              "label": "Density adjective for traffic",
-              "excerpt": "Traffic is heavy",
-              "explanation": "The original line's error was lexical, not grammatical: 'full' measures how much a container holds, while traffic is a flow, measured by density — hence 'heavy'. The corrected sentence keeps the dog's meaning with the native adjective."
+              "label": "Zero article with an uncountable noun",
+              "excerpt": "Traffic is",
+              "explanation": "\"Traffic\" is an uncountable noun used here in a general sense (road conditions right now), so it takes no article and a singular verb. \"The traffic is heavy\" is also fine and points more to a specific road or moment."
             },
             {
-              "label": "Uncountable subject",
-              "excerpt": "Traffic is",
-              "explanation": "'Traffic' is uncountable, so it takes the singular 'is' even when thousands of cars are involved."
+              "label": "Linking verb + predicate adjective",
+              "excerpt": "is heavy",
+              "explanation": "\"Is\" links the subject to an adjective describing its state. The simple present reports the current condition, the way traffic reports do."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a cat driving and a dog in the passenger seat of a car stuck in dense, slow-moving traffic on a city street, brake lights ahead, daylight, medium shot from inside the car, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 wide shot from a slightly elevated angle of a multi-lane city highway densely packed with cars and trucks moving slowly bumper to bumper, brake lights glowing, at golden-hour late afternoon with warm natural light and light haze. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtræfɪkɪz ˈhɛvi/"
       }
     },
     {
       "id": "02",
       "text": "Now it's not moving at all!",
       "speaker": "狗",
-      "ipa": "/naʊ ɪts nɑt ˈmuvɪŋ əɾɔl/",
+      "ipa": "/ˈnaʊ ɪts ˈnɑʔ ˈmuvɪŋ əˈɾɔl/",
       "image": "rednote/live-lep015/02.webp",
       "sourcePanels": [
         5
       ],
       "focus": "not moving at all",
       "analysis": {
-        "translation": "现在（车流）彻底一动不动了！",
+        "translation": "现在完全动不了了！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'not moving at all' is the natural American complaint about gridlock; 'at all' strengthens the negative to total standstill.",
+          "status": "shared",
+          "explanation": "Yes — completely natural in American English and elsewhere for traffic that has come to a standstill; ordinary casual wording.",
           "evidence": [
-            "Drivers say 'We're not moving at all' in traffic jams every day.",
-            "The exclamation matches the frustration of a complete stop."
+            "\"not ... at all\" is the standard way to intensify a negative (\"not moving at all\" = completely stopped).",
+            "\"moving\" is the everyday verb for traffic flow; Americans also say \"We're not moving\" or \"It's at a dead stop.\"",
+            "\"Now\" at the start marks that the situation has just gotten worse, a very common conversational opener."
           ]
         },
         "terms": [
           {
-            "term": "at all",
-            "chinese": "一点也（不）；完全（不）",
-            "ipa": "/ət ɔl/",
-            "originalMeaning": "In negative sentences, 'at all' pushes the negation to the absolute limit: not even a little. The traffic is moving zero percent.",
+            "term": "not ... at all",
+            "chinese": "完全不；一点也不",
+            "ipa": "/nɑt ... ət ˈɔl/",
+            "originalMeaning": "A frame that makes a negative absolute: not in any way or to any degree; here, the cars have stopped completely.",
             "synonyms": [
-              "in the slightest",
-              "whatsoever"
+              "not in the least",
+              "not one bit",
+              "completely not"
             ],
-            "antonyms": [],
+            "antonyms": [
+              "completely",
+              "totally"
+            ],
             "examples": [
-              "I don't mind at all.",
-              "Nothing changed at all."
+              "I'm not tired at all, so let's keep going.",
+              "She didn't like the movie at all and walked out halfway through."
             ],
-            "historicalEvolution": "From the phrase 'at all (times/events)'; its negative-strengthening use has been standard since Middle English."
+            "historicalEvolution": "\"At all\" in the sense \"in any way\" dates from Middle English; its use as an intensifier in negatives and questions has been standard since at least the sixteenth century."
+          },
+          {
+            "term": "move (of traffic)",
+            "chinese": "（车流）走动；前进",
+            "ipa": "/muv/",
+            "originalMeaning": "Of traffic or a line of people: to advance or flow; here, the traffic is no longer advancing.",
+            "synonyms": [
+              "go",
+              "flow",
+              "budge"
+            ],
+            "antonyms": [
+              "stall",
+              "stand still"
+            ],
+            "examples": [
+              "The line at the DMV finally started moving after an hour.",
+              "Once we got past the accident, traffic started moving again."
+            ],
+            "historicalEvolution": "From Anglo-French mover, from Latin movere, \"to move\"; in English since the thirteenth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/naʊ ɪts nɑt ˈmuvɪŋ ət ɔl/",
-          "fastIpa": "/naʊ ɪts nɑt ˈmuvɪŋ əɾɔl/",
-          "carefulSpeakerGuide": "NOW it's not MOV-ing at ALL!",
+          "slowIpa": "/ˈnaʊ ɪts ˈnɑt ˈmuvɪŋ ət ˈɔl/",
+          "fastIpa": "/ˈnaʊ ɪts ˈnɑʔ ˈmuvɪŋ əˈɾɔl/",
+          "carefulSpeakerGuide": "NOW / it's NOT MOV-ing / at ALL",
           "fastSpeechFeatures": [
-            "'at all' flaps together as /əɾɔl/.",
-            "Stress peaks on 'not' and 'all', the total-stop words."
+            "\"at all\": the /t/ falls between vowels across the word boundary and becomes a flap, so it sounds like \"a-DALL\" [əˈɾɔl].",
+            "\"not moving\": the /t/ before a consonant is unreleased or glottalized, [nɑʔ].",
+            "\"at\": weak form [ət] with a reduced vowel."
           ],
-          "intonationAndChunking": "Now it's not moving / at ALL! ↗↘ — exasperation peaking on 'all'.",
-          "keyDifference": "Fluent delivery flaps 'at all' into one beat; careful delivery separates the words."
+          "intonationAndChunking": "NOW ↗ / it's not MOVing at ALL! ↘ — a short rise on \"Now,\" then a strong fall on \"ALL,\" which carries the main focus.",
+          "keyDifference": "Careful speech says \"at all\" as two clear words with a real /t/; fluent speech fuses them into \"a-dall\" and swallows the /t/ of \"not.\""
         },
-        "naturalSpeechIpa": "/naʊ ɪts nɑt ˈmuvɪŋ əɾɔl/",
         "grammar": {
-          "structure": "One clause: time adverb 'Now' + 'it's' + negated continuous 'not moving' + intensifier 'at all'.",
+          "structure": "Adverb \"Now\" + main clause: subject \"it\" + present progressive negative \"'s not moving\" + intensifier \"at all.\"",
           "points": [
             {
+              "label": "Present progressive (negative)",
+              "excerpt": "it's not moving",
+              "explanation": "The progressive describes what is happening at this very moment; the simple present \"it doesn't move\" would sound like a general habit, not the current standstill."
+            },
+            {
               "label": "Negative intensifier",
-              "excerpt": "not moving at all",
-              "explanation": "'At all' after a negation removes every exception: the cars are not creeping, inching, or rolling — they are stopped."
+              "excerpt": "at all",
+              "explanation": "\"At all\" at the end of a negative clause strengthens it to \"completely not.\" It only works with negatives and questions (\"Is it moving at all?\"), never in plain positive statements."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a frustrated dog in a car passenger seat staring at a completely stationary line of cars through the windshield, daylight, medium shot from inside the car, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot through a car's windshield from the passenger seat: a frustrated young man gripping the steering wheel and leaning back in exasperation as rows of stopped cars stretch ahead on a city road, overcast natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈnaʊ ɪts ˈnɑʔ ˈmuvɪŋ əˈɾɔl/"
       }
     },
     {
       "id": "03",
       "text": "Then it's backed up.",
       "speaker": "猫",
-      "ipa": "/ðɛn ɪts bækt ʌp/",
+      "ipa": "/ðɛnɪts ˈbæktʌp/",
       "image": "rednote/live-lep015/03.webp",
       "sourcePanels": [
         7
       ],
       "focus": "backed up",
       "analysis": {
-        "translation": "那就是堵住了，（车）排起长队了。",
+        "translation": "那就是堵死了。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — 'backed up' is the everyday American phrasal adjective for traffic queued behind a blockage; the cat offers it as the next-level description after 'not moving'.",
+          "explanation": "Yes — \"backed up\" is the everyday American way to describe traffic that has stopped and is queuing; the \"Then it's...\" frame works here as a teacher supplying the right word, while in ordinary conversation an American would say \"Yeah, it's totally backed up.\"",
           "evidence": [
-            "News and traffic reports say 'backed up for miles' constantly.",
-            "The episode's review card writes the same idea as a full sentence, 'Traffic is backed up.'"
+            "\"backed up\" for stopped, queuing traffic is characteristic of American speech; British speakers more often talk about \"queues\" or a \"tailback.\"",
+            "\"Then\" means \"in that case,\" responding to the new detail that traffic is \"not moving at all\"; this conditional-response use is standard everywhere.",
+            "\"it's\" refers loosely to the traffic; the contraction is the natural spoken form."
           ]
         },
         "terms": [
           {
             "term": "backed up",
-            "chinese": "（交通）堵成长队的",
-            "ipa": "/bækt ʌp/",
-            "originalMeaning": "Queued and unable to move because the way ahead is blocked. Traffic 'backs up' behind the obstruction like water behind a dam.",
+            "chinese": "堵住的；排起长队的",
+            "ipa": "/ˌbækt ˈʌp/",
+            "originalMeaning": "Of traffic, a line, a drain, or work: blocked so that things pile up behind the obstruction; here, cars are stopped in a long queue. The image is of a flow pushed backward by a blockage.",
             "synonyms": [
               "jammed",
               "gridlocked",
-              "bumper to bumper"
+              "at a standstill"
             ],
             "antonyms": [
               "flowing",
-              "clear",
-              "moving freely"
+              "moving",
+              "clear"
             ],
             "examples": [
-              "The highway is backed up for miles.",
-              "Traffic was backed up at the bridge."
+              "The freeway was backed up for miles after the accident.",
+              "Our kitchen sink is backed up again, so I'm calling a plumber."
             ],
-            "historicalEvolution": "From vehicles physically backing up behind an obstruction; the traffic sense is a 20th-century American development. The same phrasal verb also describes clogged drains and piled-up work."
+            "historicalEvolution": "The phrasal verb \"back up\" in the sense of accumulating behind an obstruction is recorded from the nineteenth century, first of water; its use for road traffic spread with automobiles in the twentieth century."
+          },
+          {
+            "term": "then (in that case)",
+            "chinese": "那么；那样的话",
+            "ipa": "/ðɛn/",
+            "originalMeaning": "Used to draw a conclusion from what someone has just said: in that case; here, it introduces the right word for the new situation.",
+            "synonyms": [
+              "in that case",
+              "so",
+              "if so"
+            ],
+            "antonyms": [],
+            "examples": [
+              "\"I'm not hungry.\" \"Then let's skip lunch.\"",
+              "If you can't make it Friday, then we'll meet on Monday."
+            ],
+            "historicalEvolution": "From Old English þanne/þænne, originally \"at that time\"; the inferential sense \"in that case\" developed in Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðɛn ɪts bækt ʌp/",
-          "fastIpa": "/ðɛn ɪts bækt ʌp/",
-          "carefulSpeakerGuide": "then it's BACKED UP",
+          "slowIpa": "/ðɛn ɪts ˈbækt ˈʌp/",
+          "fastIpa": "/ðɛnɪts ˈbæktʌp/",
+          "carefulSpeakerGuide": "THEN / it's BACKED UP",
           "fastSpeechFeatures": [
-            "The /kt/ cluster of 'backed' is crisp before 'up'.",
-            "Stress lands on 'backed up', the new expression being taught."
+            "\"backed up\": the final /t/ of \"backed\" links into the vowel of \"up,\" so it sounds like \"back-tup\" [ˈbæktʌp].",
+            "\"Then it's\": the /n/ links into the vowel of \"it's,\" giving [ðɛnɪts].",
+            "\"up\": the final /p/ is often unreleased at the end of the sentence."
           ],
-          "intonationAndChunking": "Then it's BACKED UP ↘ — the diagnosis delivered with a fall.",
-          "keyDifference": "Careful and fluent forms nearly coincide; the phrasal adjective stays intact."
+          "intonationAndChunking": "THEN ↗ / it's backed UP ↘ — a light rise on \"Then,\" then the focus falls on \"UP,\" the stressed particle of the phrasal verb.",
+          "keyDifference": "Careful speech separates \"backed\" and \"up\"; fluent speech links them as \"back-tup\" and puts the main stress on \"up.\""
         },
-        "naturalSpeechIpa": "/ðɛn ɪts bækt ʌp/",
         "grammar": {
-          "structure": "One clause: connector 'Then' + 'it's' + phrasal adjective 'backed up'.",
+          "structure": "Discourse adverb \"Then\" + main clause: subject \"it\" + linking verb \"'s\" + adjectival phrasal participle \"backed up.\"",
           "points": [
             {
-              "label": "Result connector 'then'",
-              "excerpt": "Then it's backed up",
-              "explanation": "'Then' draws the conclusion: if it is not moving at all, the correct label is 'backed up'."
+              "label": "Past participle as adjective (phrasal)",
+              "excerpt": "backed up",
+              "explanation": "The participle of the phrasal verb \"back up\" describes a resulting state after \"is,\" like \"blocked\" or \"stuck.\" The particle \"up\" is essential and carries the stress."
             },
             {
-              "label": "Phrasal adjective",
-              "excerpt": "it's backed up",
-              "explanation": "'Backed up' works as a single adjective after 'be'; it describes the traffic's state, not an action anyone performs."
+              "label": "Inferential \"then\"",
+              "excerpt": "Then",
+              "explanation": "\"Then\" means \"in that case,\" linking this answer to the previous speaker's statement; it is not about time here."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a long line of cars backed up behind a blockage on a city street, seen from a patient cat driver and dog passenger inside their car, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 aerial-style wide shot of a long line of stopped cars backed up behind a highway on-ramp for as far as the eye can see, while the opposite lanes are nearly empty, soft late-afternoon natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðɛnɪts ˈbæktʌp/"
       }
     },
     {
       "id": "04",
       "text": "And my patience is running out.",
       "speaker": "狗",
-      "ipa": "/ən maɪ ˈpeɪʃəns ɪz ˈrʌnɪŋ aʊt/",
+      "ipa": "/ən maɪ ˈpeɪʃənsɪz ˈrʌnɪŋ ˈaʊʔ/",
       "image": "rednote/live-lep015/04.webp",
       "sourcePanels": [
         9
       ],
       "focus": "running out",
       "analysis": {
-        "translation": "我的耐心也快耗光了。",
+        "translation": "我的耐心也快用完了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'my patience is running out' is the standard American idiom for reaching the end of one's tolerance, perfectly fitted to a traffic jam.",
+          "status": "shared",
+          "explanation": "Yes — natural in American English and everywhere else; a common, slightly dramatic way to say you are getting fed up.",
           "evidence": [
-            "'run out' is used for patience, time, money, and supplies alike.",
-            "The continuous 'is running out' pictures the patience draining in real time."
+            "\"patience is running out\" is a standard collocation; Americans also say \"I'm losing my patience\" or \"I'm running out of patience.\"",
+            "The present progressive \"is running out\" shows a process heading toward empty, not something already gone.",
+            "Starting with \"And\" adds this complaint to the previous one, which is normal in conversation."
           ]
         },
         "terms": [
           {
             "term": "run out",
-            "chinese": "耗尽；用完",
-            "ipa": "/rʌn aʊt/",
-            "originalMeaning": "To be used up and approach zero. Here the resource draining away is her patience, not a physical supply.",
+            "chinese": "用完；耗尽",
+            "ipa": "/ˌrʌn ˈaʊt/",
+            "originalMeaning": "Of a supply: to become used up so that none is left; with \"of,\" the person is the subject (\"run out of time\"). Here, the speaker's patience is nearly gone.",
             "synonyms": [
-              "wear thin (for patience)",
-              "be almost gone",
+              "be used up",
+              "dwindle",
               "dry up"
             ],
             "antonyms": [
               "last",
-              "hold out",
-              "be plentiful"
+              "hold out"
             ],
             "examples": [
-              "We're running out of time.",
-              "His luck finally ran out."
+              "We're running out of milk, so grab some on your way home.",
+              "Time ran out before I could finish the last question."
             ],
-            "historicalEvolution": "From 'run' in its flow sense plus 'out': a supply runs out of its container; the patience sense is a standard figurative extension."
+            "historicalEvolution": "\"Run out\" in the sense \"to come to an end, be exhausted\" is recorded from the sixteenth century, first of time and liquids."
           },
           {
-            "term": "patience",
-            "chinese": "耐心",
-            "ipa": "/ˈpeɪʃəns/",
-            "originalMeaning": "The ability to wait calmly. Hers is nearly gone after the traffic and the parking hunt.",
+            "term": "patience is running out",
+            "chinese": "快没耐心了",
+            "ipa": "/ˈpeɪʃəns ɪz ˈrʌnɪŋ ˈaʊt/",
+            "originalMeaning": "A fixed way to say someone is close to losing their temper, picturing patience as a supply that can be emptied; here, the speaker is fed up with the traffic.",
             "synonyms": [
-              "tolerance",
-              "endurance",
-              "calm"
+              "losing my patience",
+              "at the end of my rope",
+              "fed up"
             ],
             "antonyms": [
-              "impatience",
-              "irritation"
+              "patient",
+              "calm"
             ],
             "examples": [
-              "Thanks for your patience.",
-              "Driving in this city tests my patience."
+              "The kids kept fighting in the back seat, and my patience was running out.",
+              "Investors' patience is running out after three years of losses."
             ],
-            "historicalEvolution": "From Latin patientia, 'endurance', from pati, 'to suffer'; the word has carried calm endurance since Middle English."
+            "historicalEvolution": "A combination of \"patience\" (from Latin patientia, \"endurance\") with \"run out\"; the image of patience as a limited supply is long-standing in English, and the phrase is common in modern journalism and speech."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ənd maɪ ˈpeɪʃəns ɪz ˈrʌnɪŋ aʊt/",
-          "fastIpa": "/ən maɪ ˈpeɪʃəns ɪz ˈrʌnɪŋ aʊt/",
-          "carefulSpeakerGuide": "and my PA-tience is RUN-ning OUT",
+          "slowIpa": "/ænd maɪ ˈpeɪʃəns ɪz ˈrʌnɪŋ ˈaʊt/",
+          "fastIpa": "/ən maɪ ˈpeɪʃənsɪz ˈrʌnɪŋ ˈaʊʔ/",
+          "carefulSpeakerGuide": "and my PA-tience / is RUN-ning OUT",
           "fastSpeechFeatures": [
-            "'And' shrinks to /ən/ as she piles on complaints.",
-            "Stress builds to 'out', the empty end of the supply."
+            "\"And\": weak form [ən], with the /d/ dropped before the consonant of \"my.\"",
+            "\"patience is\": the /s/ links into \"is,\" giving [ˈpeɪʃənsɪz].",
+            "\"out\": the final /t/ is glottalized or unreleased at the end, [aʊʔ]."
           ],
-          "intonationAndChunking": "And my patience / is running OUT ↘ — one more grievance, draining away.",
-          "keyDifference": "Fluent delivery shrinks 'and'; careful delivery restores it."
+          "intonationAndChunking": "and my PAtience ↗ / is running OUT ↘ — a slight rise on the subject, then the focus falls on \"OUT.\"",
+          "keyDifference": "Careful speech gives \"And\" its full vowel and releases the final /t/; fluent speech reduces \"And\" to \"n\" and ends on a clipped \"ou'.\""
         },
-        "naturalSpeechIpa": "/ən maɪ ˈpeɪʃəns ɪz ˈrʌnɪŋ aʊt/",
         "grammar": {
-          "structure": "One clause: connector 'And' + subject 'my patience' + present continuous 'is running out'.",
+          "structure": "Coordinator \"And\" + main clause: subject \"my patience\" + present progressive of the phrasal verb \"is running out.\"",
           "points": [
             {
-              "label": "Continuous for a draining process",
+              "label": "Present progressive for a developing change",
               "excerpt": "is running out",
-              "explanation": "The present continuous presents the patience as mid-drain — not yet zero, which is why 'running out' differs from 'has run out' (already gone)."
+              "explanation": "The progressive shows a change in progress: the patience is not gone yet but is getting close. \"My patience has run out\" would mean it is already gone."
+            },
+            {
+              "label": "Intransitive phrasal verb",
+              "excerpt": "running out",
+              "explanation": "With the supply as subject, \"run out\" takes no object. With a person as subject you need \"of\": \"I'm running out of patience.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of an exasperated dog passenger slumping in a car seat, patience visibly gone, stuck in traffic, daylight, medium close-up from inside the car, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young man in the driver's seat of a stopped car, rubbing his temples with his eyes shut and jaw tight, a blurred line of brake lights visible through the windshield, overcast natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ən maɪ ˈpeɪʃənsɪz ˈrʌnɪŋ ˈaʊʔ/"
       }
     },
     {
       "id": "05",
       "text": "Great.",
       "speaker": "狗",
-      "ipa": "/ɡreɪt/",
+      "ipa": "/ˈɡreɪʔ/",
       "image": "rednote/live-lep015/05.webp",
       "sourcePanels": [
         10
       ],
       "focus": "Great",
       "analysis": {
-        "translation": "真棒。（反话）",
+        "translation": "真是太好了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — as used here, 'Great.' is sarcasm: the flat American irony that means the opposite. Said over a full parking lot, it means 'just what I didn't need'.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; said with a flat or falling tone, \"Great.\" is the standard sarcastic reaction to bad news in American English.",
           "evidence": [
-            "Tone does the whole job — the same word is sincere elsewhere.",
-            "Sarcastic 'Great.' is a stock American reaction to bad luck."
+            "\"Great\" used ironically to mean \"this is bad\" is extremely common in American speech; context and flat intonation signal the sarcasm.",
+            "Americans also say \"Perfect.\" or \"Just great.\" the same way."
           ]
         },
         "terms": [
           {
-            "term": "great",
-            "chinese": "（反讽）真棒",
+            "term": "Great. (sarcastic)",
+            "chinese": "好极了（反话）",
             "ipa": "/ɡreɪt/",
-            "originalMeaning": "In its ironic use, 'great' means 'terrible, just perfect in the worst way'. Context — a full parking lot after a traffic jam — flips the word's polarity.",
+            "originalMeaning": "Normally an expression of approval, but said flatly it means the opposite: \"this is annoying\"; here, the speaker reacts to yet another problem.",
             "synonyms": [
-              "just perfect (ironic)",
-              "wonderful (ironic)"
+              "Perfect.",
+              "Just what I needed.",
+              "Wonderful."
             ],
             "antonyms": [
-              "great (sincere)",
-              "excellent"
+              "Thank goodness.",
+              "What a relief."
             ],
             "examples": [
-              "My flight got canceled. Great.",
-              "Great, another meeting."
+              "\"Your flight's been delayed three hours.\" \"Great. Just great.\"",
+              "\"The printer's out of ink again.\" \"Perfect. Of course it is.\""
             ],
-            "historicalEvolution": "Old English great meant 'big'; the approving sense came later, and the ironic reversal is a modern conversational habit that depends entirely on tone."
+            "historicalEvolution": "From Old English great, \"big, coarse\"; the sense \"excellent\" is twentieth-century colloquial, and the ironic use followed naturally from it."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɡreɪt/",
-          "fastIpa": "/ɡreɪt/",
-          "carefulSpeakerGuide": "GREAT",
+          "slowIpa": "/ˈɡreɪt/",
+          "fastIpa": "/ˈɡreɪʔ/",
+          "carefulSpeakerGuide": "GREAT.",
           "fastSpeechFeatures": [
-            "A deliberately flat, falling delivery — the flatness is the sarcasm.",
-            "Slight extra length on the vowel sells the irony."
+            "\"Great\": the final /t/ is usually glottalized or unreleased, [ɡreɪʔ], which adds to the clipped, sarcastic sound."
           ],
-          "intonationAndChunking": "GREAT ↘ — one flat beat of irony.",
-          "keyDifference": "Careful and fluent forms are identical; delivery alone flips the meaning."
+          "intonationAndChunking": "GREAT. ↘ — a low, flat fall; a bright rising tone would sound sincere instead of sarcastic.",
+          "keyDifference": "Careful speech releases the /t/; casual sarcastic delivery clips it to a glottal stop and keeps the pitch low and flat."
         },
-        "naturalSpeechIpa": "/ɡreɪt/",
         "grammar": {
-          "structure": "A standalone evaluative token whose polarity is reversed by context.",
+          "structure": "One-word exclamation: the adjective \"Great\" standing alone as a reaction.",
           "points": [
             {
-              "label": "Irony by tone",
+              "label": "Elliptical exclamation",
               "excerpt": "Great",
-              "explanation": "Nothing in the word marks the sarcasm; the situation (another full place) and the flat fall invert it. Learners should listen for the flatness, not the word."
+              "explanation": "The adjective stands for a full clause like \"That's great\"; dropping the subject and verb is normal for quick reactions, and the meaning here is ironic."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a dog in a car staring at a completely full parking lot with a flat, sarcastic expression, daylight, medium shot from inside the car, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a young man in a car seat staring ahead with a flat, unimpressed expression and slumped shoulders, one hand resting limply on the steering wheel, a crowded outdoor parking area blurred through the windshield, soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡreɪʔ/"
       }
     },
     {
       "id": "06",
       "text": "The parking lot is full.",
       "speaker": "狗",
-      "ipa": "/ðə ˈpɑrkɪŋ lɑt ɪz fʊl/",
+      "ipa": "/ðə ˈpɑrkɪŋ ˌlɑɾɪz ˈfʊl/",
       "image": "rednote/live-lep015/06.webp",
       "sourcePanels": [
         10,
@@ -405,84 +444,86 @@
         "translation": "停车场满了。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — and this is the episode's key contrast: 'full' is CORRECT for a parking lot, because a lot is a bounded space with a capacity, unlike moving traffic. The cat approves this one.",
+          "explanation": "Yes — natural American English; \"parking lot\" is the American term (British English says \"car park\"), and \"full\" is correct here because a parking lot has a fixed capacity.",
           "evidence": [
-            "American signs literally read 'Lot Full'.",
-            "The same adjective that failed for traffic succeeds for a container-like space."
+            "\"parking lot\" is distinctively American; in Britain the same place is a \"car park.\"",
+            "\"full\" fits places and containers with a set capacity, which is exactly the boundary this lesson teaches.",
+            "Americans may also say \"The lot's full\" in quick speech."
           ]
         },
         "terms": [
           {
             "term": "parking lot",
             "chinese": "停车场",
-            "ipa": "/ˈpɑrkɪŋ lɑt/",
-            "originalMeaning": "An open area for parking cars, the standard American term (British: car park). This one has no space left.",
+            "ipa": "/ˈpɑrkɪŋ ˌlɑt/",
+            "originalMeaning": "An outdoor area where cars are parked, usually paved and divided into spaces; here, the one the speakers want to park in. A multi-level building is a \"parking garage\" or \"parking structure.\"",
             "synonyms": [
-              "car park (British)",
+              "lot",
               "parking area"
             ],
-            "antonyms": [
-              "parking garage (a structure)",
-              "driveway"
-            ],
+            "antonyms": [],
             "examples": [
-              "The parking lot is full.",
-              "We circled the parking lot twice."
+              "I'll meet you in the parking lot behind the grocery store.",
+              "The school's parking lot fills up by 7:45."
             ],
-            "historicalEvolution": "An American compound: 'parking' from the vehicle verb + 'lot', a measured piece of land (Old English hlot, a share)."
+            "historicalEvolution": "An American compound from the early twentieth century, combining \"parking\" with \"lot\" in its American sense of a plot of land."
           },
           {
-            "term": "full",
-            "chinese": "满的；没有空位了",
+            "term": "full (of a place)",
+            "chinese": "满了；没有空位",
             "ipa": "/fʊl/",
-            "originalMeaning": "Holding as much as capacity allows. A parking lot has a fixed number of spaces, so 'full' is the exact right word here.",
+            "originalMeaning": "Holding as many people or things as it can; used for places and containers with a set capacity; here, there is no room left for another car.",
             "synonyms": [
               "at capacity",
-              "completely full",
-              "packed (for people)"
+              "filled up"
             ],
             "antonyms": [
               "empty",
-              "half full",
-              "wide open"
+              "half-empty"
             ],
             "examples": [
-              "The lot is full, try the garage.",
-              "Is the theater full tonight?"
+              "The theater was full, so we had to watch the late show.",
+              "Sorry, this elevator is full; I'll wait for the next one."
             ],
-            "historicalEvolution": "Old English full, 'complete, filled'; its capacity sense is the word's oldest core meaning."
+            "historicalEvolution": "From Old English full, with cognates across the Germanic languages; the core sense \"filled to capacity\" has been stable since the earliest records."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðə ˈpɑrkɪŋ lɑt ɪz fʊl/",
-          "fastIpa": "/ðə ˈpɑrkɪŋ lɑt ɪz fʊl/",
-          "carefulSpeakerGuide": "the PARK-ing LOT is FULL",
+          "slowIpa": "/ðə ˈpɑrkɪŋ ˌlɑt ɪz ˈfʊl/",
+          "fastIpa": "/ðə ˈpɑrkɪŋ ˌlɑɾɪz ˈfʊl/",
+          "carefulSpeakerGuide": "the PARK-ing lot / is FULL",
           "fastSpeechFeatures": [
-            "Stress lands on 'lot' and 'full', the place and its state.",
-            "A flat, disappointed fall continues the sarcasm of 'Great.'"
+            "\"lot is\": the /t/ falls between vowels and becomes a flap, so it sounds like \"law-diz\" [lɑɾɪz].",
+            "\"The\": weak form [ðə] before a consonant.",
+            "\"full\": a dark /l/ at the end, [fʊɫ]."
           ],
-          "intonationAndChunking": "The parking lot is FULL ↘ — the verdict, falling flat.",
-          "keyDifference": "Little reduction occurs; the sentence is a plain report."
+          "intonationAndChunking": "the PARKing lot ↗ / is FULL ↘ — stress on PARK in the compound, then the focus falls on \"FULL.\"",
+          "keyDifference": "Careful speech keeps a true /t/ in \"lot\"; fluent American speech flaps it into \"lot-is\" → [lɑɾɪz]."
         },
-        "naturalSpeechIpa": "/ðə ˈpɑrkɪŋ lɑt ɪz fʊl/",
         "grammar": {
-          "structure": "One clause: subject 'The parking lot' + copula 'is' + adjective 'full'.",
+          "structure": "Single main clause: subject noun phrase \"The parking lot\" + linking verb \"is\" + predicate adjective \"full.\"",
           "points": [
             {
-              "label": "Capacity adjective, correctly used",
+              "label": "Compound noun stress",
+              "excerpt": "parking lot",
+              "explanation": "In a noun + noun compound the first element takes the main stress: PARKing lot. Stressing \"lot\" would sound like a description rather than the name of a place."
+            },
+            {
+              "label": "Linking verb + predicate adjective",
               "excerpt": "is full",
-              "explanation": "Unlike the traffic line, 'full' is precise here: the lot is a container with a countable capacity, and every unit of that capacity is taken."
+              "explanation": "\"Is\" links the subject to its current state; the simple present reports the situation right now."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a completely full parking lot with rows of parked cars and no empty spaces, a dog looking out from a circling car, daylight, wide shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 elevated wide shot of a large outdoor supermarket parking lot with every space filled by cars, a single car slowly circling an aisle looking for a space, bright midday natural sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈpɑrkɪŋ ˌlɑɾɪz ˈfʊl/"
       }
     },
     {
       "id": "07",
       "text": "There aren't any spots left.",
       "speaker": "猫",
-      "ipa": "/ðɛr ɑrnt ˈɛni spɑts lɛft/",
+      "ipa": "/ðɛr ˈɑrnɛni ˈspɑts ˈlɛft/",
       "image": "rednote/live-lep015/07.webp",
       "sourcePanels": [
         12,
@@ -490,139 +531,152 @@
       ],
       "focus": "spots left",
       "analysis": {
-        "translation": "已经没有（空）车位了。",
+        "translation": "一个空位都没有了。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — after the lead-in 'You can also say', the cat models the other natural American way to report a full lot: counting what remains, zero spots.",
+          "explanation": "Yes — natural American English; \"spot\" for a parking space is especially common in the U.S., where British speakers usually say \"space.\"",
           "evidence": [
-            "'spot' is the everyday American word for a single parking space.",
-            "'There aren't any... left' is the standard nothing-remains formula."
+            "\"spots\" meaning parking spaces is typical American usage; \"spaces\" is the more neutral or British choice.",
+            "\"There aren't any ... left\" is the standard way to say a supply is exhausted.",
+            "\"left\" after the noun means \"remaining,\" a very common postposed use."
           ]
         },
         "terms": [
           {
-            "term": "spot",
-            "chinese": "车位；位置",
+            "term": "spot (parking spot)",
+            "chinese": "车位",
             "ipa": "/spɑt/",
-            "originalMeaning": "Here, one parking space. A lot is full exactly when no spots remain.",
+            "originalMeaning": "A particular place, and in parking, one marked space for one car; here, the spaces in the lot.",
             "synonyms": [
               "parking space",
-              "space",
-              "opening"
+              "space"
             ],
             "antonyms": [],
             "examples": [
-              "I found a spot near the entrance.",
-              "There are no spots on this level."
+              "I finally found a spot right in front of the building.",
+              "Someone took my spot while I was backing in."
             ],
-            "historicalEvolution": "Old English/Middle Dutch spot, 'a small mark or place'; the parking sense is a 20th-century American application."
+            "historicalEvolution": "From Middle English spot, \"a small mark, stain\"; the sense \"a particular place\" is recorded from the seventeenth century, and \"parking spot\" is twentieth-century American."
           },
           {
-            "term": "left",
-            "chinese": "剩下的；剩余的",
+            "term": "left (remaining)",
+            "chinese": "剩下的",
             "ipa": "/lɛft/",
-            "originalMeaning": "Remaining after everything has been taken. 'No spots left' = the supply of spaces is exhausted.",
+            "originalMeaning": "Remaining after the rest has been used or taken; placed after the noun; here, no parking spaces remain.",
             "synonyms": [
               "remaining",
-              "still available"
+              "available"
             ],
             "antonyms": [
               "taken",
-              "gone"
+              "used up"
             ],
             "examples": [
-              "Are there any tickets left?",
-              "There's no time left."
+              "Is there any coffee left?",
+              "We only have two tickets left for Saturday."
             ],
-            "historicalEvolution": "The past participle of 'leave' used as an adjective: what is left is what the leavers did not take."
+            "historicalEvolution": "Past participle of \"leave,\" from Old English læfan, \"to allow to remain\"; the \"remaining\" sense goes back to Old English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðɛr ɑrnt ˈɛni spɑts lɛft/",
-          "fastIpa": "/ðɛr ɑrnt ˈɛni spɑts lɛft/",
-          "carefulSpeakerGuide": "there AREN'T an-y SPOTS LEFT",
+          "slowIpa": "/ðɛr ˈɑrnt ˈɛni ˈspɑts ˈlɛft/",
+          "fastIpa": "/ðɛr ˈɑrnɛni ˈspɑts ˈlɛft/",
+          "carefulSpeakerGuide": "there AREN'T any / SPOTS LEFT",
           "fastSpeechFeatures": [
-            "'aren't' is a single firm syllable /ɑrnt/.",
-            "Stress lands on 'spots left', the zero remainder."
+            "\"aren't any\": the /t/ after /n/ drops before the vowel, so it sounds like \"ar-nenny\" [ˈɑrnɛni].",
+            "\"There\": weak and quick, [ðɛr], with the r pronounced.",
+            "\"spots left\": the /ts/ cluster runs straight into the /l/, with no vowel added."
           ],
-          "intonationAndChunking": "There aren't any spots LEFT ↘ — an alternative phrasing, delivered as fact.",
-          "keyDifference": "Careful and fluent forms coincide; the formula resists reduction."
+          "intonationAndChunking": "there AREN'T any ↗ / spots LEFT ↘ — stress on the negative \"AREN'T,\" then the focus falls on \"LEFT.\"",
+          "keyDifference": "Careful speech pronounces the /t/ in \"aren't\"; fluent speech drops it and links straight into \"any.\""
         },
-        "naturalSpeechIpa": "/ðɛr ɑrnt ˈɛni spɑts lɛft/",
         "grammar": {
-          "structure": "An existential sentence: 'There' + negated plural copula 'aren't' + 'any spots' + postposed 'left'.",
+          "structure": "Existential clause: \"There\" + negative \"aren't\" + determiner \"any\" + noun \"spots\" + postposed participle \"left.\"",
           "points": [
             {
-              "label": "Existential negative",
-              "excerpt": "There aren't any spots left",
-              "explanation": "'There aren't any + plural noun' states non-existence; 'any' is required in the negative, and 'left' adds the sense of a depleted supply, not a space that never existed."
+              "label": "Existential there + negative",
+              "excerpt": "There aren't any spots",
+              "explanation": "\"There are\" introduces existence; with a plural noun the verb is plural (\"aren't\"). \"Not ... any\" is the neutral negative; \"There are no spots\" is slightly more emphatic."
+            },
+            {
+              "label": "Postposed participle",
+              "excerpt": "spots left",
+              "explanation": "\"Left\" follows the noun to mean \"remaining\" (a reduced form of \"that are left\"). Putting it before the noun would not work: \"left spots\" is not used this way."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a parking lot seen from a slowly circling car, every space occupied, a cat driver calmly stating the fact, daylight, wide shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 view from inside a car slowly driving down a parking lot aisle, both rows completely filled with parked cars on either side, the driver's hand on the wheel in the foreground, late-afternoon natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðɛr ˈɑrnɛni ˈspɑts ˈlɛft/"
       }
     },
     {
       "id": "08",
       "text": "Wait! I found one!",
       "speaker": "狗",
-      "ipa": "/weɪt aɪ faʊnd wʌn/",
+      "ipa": "/ˈweɪʔ aɪ ˈfaʊn ˈwʌn/",
       "image": "rednote/live-lep015/08.webp",
       "sourcePanels": [
         15
       ],
       "focus": "I found one",
       "analysis": {
-        "translation": "等等！我找到一个（车位）！",
+        "translation": "等等！我找到一个了！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the excited cry of every American driver circling a full lot; 'one' stands in for 'a spot' because the hunt has made the referent obvious.",
+          "status": "shared",
+          "explanation": "Yes — completely natural in American English and elsewhere; ordinary excited speech.",
           "evidence": [
-            "'Wait!' here is excitement, not a request to pause.",
-            "The discovery interrupts the cat's lesson mid-stream, as real finds do."
+            "\"Wait!\" as an interjection to stop the flow of conversation is standard; Americans also say \"Hold on!\"",
+            "\"one\" stands in for \"a spot,\" avoiding repetition of the noun from the previous line.",
+            "The simple past \"found\" reports a just-completed discovery; American English prefers it over \"I've found one\" in casual speech."
           ]
         },
         "terms": [
           {
-            "term": "one",
-            "chinese": "（指代）一个（车位）",
-            "ipa": "/wʌn/",
-            "originalMeaning": "As a substitute noun, 'one' replaces 'a spot': 'I found one' = I found a parking spot. The situation supplies the noun.",
+            "term": "Wait!",
+            "chinese": "等一下！",
+            "ipa": "/weɪt/",
+            "originalMeaning": "An interjection that stops the listener or the conversation because something new has come up; here, the speaker has just spotted a space.",
             "synonyms": [
-              "a spot (full form)",
-              "one space"
+              "Hold on!",
+              "Hang on!",
+              "Hold up!"
             ],
             "antonyms": [],
             "examples": [
-              "I found one near the back.",
-              "Grab one before it's taken."
+              "Wait, did you just say the meeting's canceled?",
+              "Hold on, I think I left my phone in the car."
             ],
-            "historicalEvolution": "Old English an, 'one'; its noun-substitute use after verbs like 'find' is a Middle English development."
+            "historicalEvolution": "From Old North French waitier, \"to watch, lie in wait\"; the imperative \"Wait!\" as an attention-getting interjection is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/weɪt aɪ faʊnd wʌn/",
-          "fastIpa": "/weɪt aɪ faʊnd wʌn/",
-          "carefulSpeakerGuide": "WAIT! I FOUND ONE!",
+          "slowIpa": "/ˈweɪt ‖ aɪ ˈfaʊnd ˈwʌn/",
+          "fastIpa": "/ˈweɪʔ aɪ ˈfaʊn ˈwʌn/",
+          "carefulSpeakerGuide": "WAIT! / i FOUND ONE!",
           "fastSpeechFeatures": [
-            "Two excited peaks: 'wait' and 'one'.",
-            "A fast, bright delivery — the hunt is over."
+            "\"found one\": the /d/ between /n/ and /w/ is usually dropped, so it sounds like \"foun one\" [faʊn wʌn].",
+            "\"Wait\": the final /t/ is glottalized before the pause, [weɪʔ]."
           ],
-          "intonationAndChunking": "Wait! / I found ONE! ↗↘ — alarm, then triumph.",
-          "keyDifference": "Careful and fluent forms are identical; excitement does the work."
+          "intonationAndChunking": "WAIT! ↘ / I found ONE! ↘ — two excited falls; the main focus is on \"ONE,\" the thing found.",
+          "keyDifference": "Careful speech releases both the /t/ of \"Wait\" and the /d/ of \"found\"; fluent speech glottalizes the first and drops the second."
         },
-        "naturalSpeechIpa": "/weɪt aɪ faʊnd wʌn/",
         "grammar": {
-          "structure": "Two linked utterances: attention cry 'Wait!' + clause 'I found one' in the simple past.",
+          "structure": "Imperative interjection \"Wait!\" + main clause: subject \"I\" + simple past \"found\" + pronoun object \"one.\"",
           "points": [
             {
-              "label": "Substitute 'one' after 'find'",
-              "excerpt": "I found one",
-              "explanation": "'Find' plus 'one' is complete because the search context names the quarry; adding 'a spot' is possible but slower than the moment allows."
+              "label": "Substitute pronoun \"one\"",
+              "excerpt": "found one",
+              "explanation": "\"One\" replaces a singular countable noun already mentioned (\"a spot\"). \"I found it\" would wrongly suggest a specific spot both people already knew about."
+            },
+            {
+              "label": "Simple past for a just-completed event",
+              "excerpt": "I found",
+              "explanation": "American English commonly uses the simple past for something that happened a second ago, where British English often prefers \"I've found one.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of an excited dog in a car pointing at a single empty parking space ahead, daylight, medium shot from inside the car, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot inside a car in a crowded parking lot: an excited young man in the passenger seat pointing eagerly through the windshield toward a gap between two parked cars, the driver turning to look, bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈweɪʔ aɪ ˈfaʊn ˈwʌn/"
       }
     },
     {
@@ -630,7 +684,7 @@
       "text": "That spot is taken.",
       "sourceText": "Never mind. That spot is full.",
       "speaker": "猫",
-      "ipa": "/ðæt spɑt ɪz ˈteɪkən/",
+      "ipa": "/ðæʔ ˈspɑɾɪz ˈteɪkn̩/",
       "image": "rednote/live-lep015/09.webp",
       "sourcePanels": [
         17,
@@ -638,66 +692,68 @@
       ],
       "focus": "taken",
       "analysis": {
-        "translation": "那个车位被占了。",
+        "translation": "那个车位有人了。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — 'That spot is taken' is the correct American sentence. The dog's original in sourceText, 'That spot is full', is the episode's second error: a single space cannot be 'full' — fullness describes the whole container (the lot), while one unit of it is 'taken' when occupied.",
+          "explanation": "Yes — natural American English; \"taken\" is the right word for a spot or seat someone already has (not \"full\"), and \"spot\" for a parking space is especially American.",
           "evidence": [
-            "Americans say a seat, a table, or a spot 'is taken' to mean someone has claimed it.",
-            "The contrast lot/full versus spot/taken is the lesson's core distinction."
+            "\"taken\" is the standard word for a single seat, space, or spot that someone occupies (\"Is this seat taken?\"); \"full\" describes a whole place, not one space.",
+            "\"spot\" for a parking space is the typical American choice; \"space\" is more neutral.",
+            "In quick speech Americans would usually contract it: \"That spot's taken.\""
           ]
         },
         "terms": [
           {
             "term": "taken",
-            "chinese": "被占了的；有人了的",
+            "chinese": "有人占了；已被占用",
             "ipa": "/ˈteɪkən/",
-            "originalMeaning": "Claimed or occupied by someone else. The spot the dog found was grabbed by the red car a moment earlier.",
+            "originalMeaning": "Of a seat, space, or spot: already occupied or claimed by someone; here, the space the student saw already has a car in it.",
             "synonyms": [
               "occupied",
-              "already taken",
-              "claimed"
+              "claimed",
+              "spoken for"
             ],
             "antonyms": [
               "free",
-              "available",
-              "open"
+              "open",
+              "available"
             ],
             "examples": [
-              "Sorry, this seat is taken.",
-              "All the good spots are taken."
+              "Excuse me, is this seat taken?",
+              "All the good spots near the entrance were already taken."
             ],
-            "historicalEvolution": "The past participle of 'take' (Old Norse taka, 'to seize') used as an adjective meaning 'claimed' — standard since the 19th century."
+            "historicalEvolution": "Past participle of \"take,\" from Late Old English tacan, borrowed from Old Norse taka; the adjectival sense \"occupied\" for seats and places is a modern colloquial development."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðæt spɑt ɪz ˈteɪkən/",
-          "fastIpa": "/ðæt spɑt ɪz ˈteɪkən/",
-          "carefulSpeakerGuide": "that SPOT is TA-ken",
+          "slowIpa": "/ðæt ˈspɑt ɪz ˈteɪkən/",
+          "fastIpa": "/ðæʔ ˈspɑɾɪz ˈteɪkn̩/",
+          "carefulSpeakerGuide": "THAT SPOT / is TAK-en",
           "fastSpeechFeatures": [
-            "Stress lands on 'taken', the corrected word.",
-            "A calm, teaching fall — correction, not mockery."
+            "\"spot is\": the /t/ falls between vowels and becomes a flap, so it sounds like \"spah-diz\" [spɑɾɪz].",
+            "\"That\": the /t/ before /s/ is glottalized, [ðæʔ].",
+            "\"taken\": the second syllable reduces to a syllabic /n/, [ˈteɪkn̩]."
           ],
-          "intonationAndChunking": "That spot is TAKEN ↘ — the right word, delivered evenly.",
-          "keyDifference": "Careful and fluent forms coincide; the correction is lexical, not phonetic."
+          "intonationAndChunking": "THAT spot ↗ / is TAKen ↘ — contrastive stress on \"THAT\" (that one, the one you saw), then the focus falls on \"TAKen.\"",
+          "keyDifference": "Careful speech keeps both /t/ sounds and says \"ta-ken\" in two full syllables; fluent speech glottalizes \"that,\" flaps \"spot is,\" and shortens \"taken\" to \"tay-kn.\""
         },
-        "naturalSpeechIpa": "/ðæt spɑt ɪz ˈteɪkən/",
         "grammar": {
-          "structure": "One clause: subject 'That spot' + copula 'is' + participial adjective 'taken'.",
+          "structure": "Single main clause: subject noun phrase \"That spot\" + linking verb \"is\" + participial adjective \"taken.\"",
           "points": [
             {
-              "label": "Unit versus container",
-              "excerpt": "That spot is taken",
-              "explanation": "The error in the original was a category mistake: 'full' measures a whole (the lot), 'taken' marks one unit of it as claimed. English assigns each scale its own adjective."
+              "label": "Past participle as predicate adjective",
+              "excerpt": "is taken",
+              "explanation": "\"Taken\" describes the spot's current state (occupied), not an action happening now; it works like \"is free\" or \"is open.\""
             },
             {
-              "label": "Participial adjective",
-              "excerpt": "is taken",
-              "explanation": "'Taken' is the past participle of 'take' working as an adjective: the spot's state results from someone taking it."
+              "label": "Demonstrative determiner",
+              "excerpt": "That spot",
+              "explanation": "\"That\" points to the specific spot the other speaker just found, at a distance from the speaker."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a red car sliding into the last parking space just ahead of a disappointed dog watching from his car, daylight, wide shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot from behind two young men in a car pulling toward what looked like an empty parking space, which turns out to have a small compact car tucked deep inside it, the passenger's shoulders dropping in disappointment, soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðæʔ ˈspɑɾɪz ˈteɪkn̩/"
       }
     },
     {
@@ -705,7 +761,7 @@
       "text": "This bus is packed.",
       "sourceText": "This bus is so full!",
       "speaker": "猫",
-      "ipa": "/ðɪs bʌs ɪz pækt/",
+      "ipa": "/ðɪs ˈbʌsɪz ˈpækt/",
       "image": "rednote/live-lep015/10.webp",
       "sourcePanels": [
         25,
@@ -713,135 +769,143 @@
       ],
       "focus": "packed",
       "analysis": {
-        "translation": "这巴士挤爆了。",
+        "translation": "这公交车挤爆了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'packed' is the idiomatic American word for a vehicle crammed with people. The dog's original in sourceText, 'This bus is so full!', is understandable but not what natives say: 'full' is flat for a people-filled vehicle, while 'packed' (or 'crowded') carries the squeezed feeling. Note this pair is a nuance upgrade rather than a hard error — the video gives no ✗ to the dog's line, the cat simply offers the better word after 'Or'.",
+          "status": "shared",
+          "explanation": "Yes — natural in American English and elsewhere; \"packed\" is the everyday word for a bus, train, or room crammed with people, more vivid than \"full.\"",
           "evidence": [
-            "Transit riders say 'packed train', 'packed bus' as a set phrase.",
-            "'so full' sounds translated; 'packed' sounds lived-in."
+            "\"packed\" means crammed with people, which is what the scene shows; \"full\" would only say there are no free seats.",
+            "Americans often intensify it: \"This bus is totally packed\" or \"packed like sardines.\"",
+            "\"This bus\" (rather than \"the bus\") fits because the speaker is standing in it."
           ]
         },
         "terms": [
           {
             "term": "packed",
-            "chinese": "挤满的；拥挤不堪的",
+            "chinese": "挤满人的；爆满的",
             "ipa": "/pækt/",
-            "originalMeaning": "Crammed with people, leaving almost no room to move. The bus is full the way a suitcase is packed — pressed in tight.",
+            "originalMeaning": "Extremely crowded, with people squeezed tightly together; here, the bus is crammed with passengers. Literally, \"packed\" means pressed into a container.",
             "synonyms": [
               "jam-packed",
-              "crowded",
-              "stuffed"
+              "crammed",
+              "crowded"
             ],
             "antonyms": [
               "empty",
-              "half-empty",
               "deserted"
             ],
             "examples": [
-              "The train was packed this morning.",
-              "The concert was packed."
+              "The subway was packed this morning, so I stood the whole way.",
+              "The bar gets packed on Friday nights."
             ],
-            "historicalEvolution": "From 'pack', a bundle (Middle Dutch pac); 'packed' for a crammed vehicle or venue is a 20th-century sense."
+            "historicalEvolution": "From the verb \"pack,\" from Middle Dutch or Low German pak, \"bundle\"; the sense \"crowded with people\" (a packed house, a packed room) is recorded from the nineteenth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðɪs bʌs ɪz pækt/",
-          "fastIpa": "/ðɪs bʌs ɪz pækt/",
-          "carefulSpeakerGuide": "this BUS is PACKED",
+          "slowIpa": "/ðɪs ˈbʌs ɪz ˈpækt/",
+          "fastIpa": "/ðɪs ˈbʌsɪz ˈpækt/",
+          "carefulSpeakerGuide": "THIS BUS / is PACKED",
           "fastSpeechFeatures": [
-            "Stress lands on 'packed', the upgraded word.",
-            "The /kt/ ending is crisp, closing the correction."
+            "\"bus is\": the /s/ links straight into the vowel of \"is,\" giving [ˈbʌsɪz].",
+            "\"packed\": the -ed ending is a plain /t/ after the voiceless /k/, one syllable [pækt], never \"pack-ed.\""
           ],
-          "intonationAndChunking": "This bus is PACKED ↘ — the better word, stated as fact.",
-          "keyDifference": "Careful and fluent forms coincide; the lesson is the word choice."
+          "intonationAndChunking": "this BUS ↗ / is PACKED ↘ — the focus falls strongly on \"PACKED.\"",
+          "keyDifference": "Careful speech separates \"bus\" and \"is\"; fluent speech links them into \"bus-iz\" and lands hard on a one-syllable \"packed.\""
         },
-        "naturalSpeechIpa": "/ðɪs bʌs ɪz pækt/",
         "grammar": {
-          "structure": "One clause: subject 'This bus' + copula 'is' + adjective 'packed'.",
+          "structure": "Single main clause: subject noun phrase \"This bus\" + linking verb \"is\" + participial adjective \"packed.\"",
           "points": [
             {
-              "label": "People-container adjective",
+              "label": "Participial adjective",
               "excerpt": "is packed",
-              "explanation": "For vehicles and venues filled with people, English prefers 'packed' or 'crowded' to 'full': 'packed' pictures bodies pressed together, which is the actual experience of a rush-hour bus."
+              "explanation": "\"Packed\" is a past participle used as an adjective for a state (crammed full), not an action; nobody is packing the bus right now."
+            },
+            {
+              "label": "Proximal demonstrative",
+              "excerpt": "This bus",
+              "explanation": "\"This\" marks the bus the speaker is on right now; \"that bus\" would point to one at a distance."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a city bus crammed with standing passengers pressed together, a cat and dog squeezed into their seats, daylight through the windows, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium-wide shot inside a city bus at rush hour, passengers squeezed shoulder to shoulder holding overhead rails, a young man in the middle wedged between commuters with an uncomfortable expression, natural daylight through the windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðɪs ˈbʌsɪz ˈpækt/"
       }
     },
     {
       "id": "11",
       "text": "Yeah. I noticed.",
       "speaker": "狗",
-      "ipa": "/jæ aɪ ˈnoʊtɪst/",
+      "ipa": "/ˈjæ aɪ ˈnoʊɾɪst/",
       "image": "rednote/live-lep015/11.webp",
       "sourcePanels": [
         30
       ],
       "focus": "I noticed",
       "analysis": {
-        "translation": "嗯，我感受到了。",
+        "translation": "嗯，我发现了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Yeah. I noticed.' is dry American understatement: squeezed into a bus seat, the dog 'notices' the crowd the way you'd 'notice' an elephant on your lap.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; said flatly, \"Yeah. I noticed.\" is a standard dry reply meaning \"you're stating the obvious.\"",
           "evidence": [
-            "The deadpan reply is a stock comic beat in American conversation.",
-            "'notice' understates what is physically unavoidable."
+            "\"I noticed\" with no object refers back to what was just said (that the bus is packed); this ellipsis is normal.",
+            "The flat delivery makes it a sarcastic \"Thanks, Captain Obvious\"; Americans also say \"Yeah, no kidding.\"",
+            "\"Yeah\" is the standard casual \"yes\" in American speech."
           ]
         },
         "terms": [
           {
-            "term": "notice",
-            "chinese": "注意到；感受到",
-            "ipa": "/ˈnoʊtɪs/",
-            "originalMeaning": "To become aware of something. Here the awareness is physical and total — she is pressed into her seat — which is what makes the mild verb funny.",
+            "term": "I noticed.",
+            "chinese": "我看出来了；还用你说",
+            "ipa": "/aɪ ˈnoʊtɪst/",
+            "originalMeaning": "Literally, \"I have become aware of it\"; as a short reply it often means \"that's obvious,\" especially with flat intonation; here, the speaker is being dry about how crowded the bus is.",
             "synonyms": [
-              "observe",
-              "become aware of",
-              "feel"
+              "No kidding.",
+              "You don't say.",
+              "Tell me about it."
             ],
-            "antonyms": [
-              "miss",
-              "overlook"
-            ],
+            "antonyms": [],
             "examples": [
-              "Yeah, I noticed the price went up.",
-              "I noticed you're limping."
+              "\"It's really hot in here.\" \"Yeah, I noticed.\"",
+              "\"You got a haircut!\" \"Thanks for noticing.\""
             ],
-            "historicalEvolution": "From Latin notitia, 'knowledge', via French notice; the 'perceive' verb sense is standard since the 18th century."
+            "historicalEvolution": "\"Notice\" comes from Latin notitia, \"knowledge,\" via French; the verb sense \"to perceive, become aware of\" dates from the eighteenth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/jæ aɪ ˈnoʊtɪst/",
-          "fastIpa": "/jæ aɪ ˈnoʊtɪst/",
-          "carefulSpeakerGuide": "YEAH. I NO-ticed",
+          "slowIpa": "/ˈjæ ‖ aɪ ˈnoʊtɪst/",
+          "fastIpa": "/ˈjæ aɪ ˈnoʊɾɪst/",
+          "carefulSpeakerGuide": "YEAH. / i NO-ticed.",
           "fastSpeechFeatures": [
-            "A dry, level delivery — no excitement at all.",
-            "The deadpan fall on 'noticed' carries the joke."
+            "\"noticed\": the /t/ between vowels becomes a flap, so it sounds like \"no-diced\" [ˈnoʊɾɪst].",
+            "\"noticed\": the -ed after voiceless /s/ is a plain /t/, giving a final /st/ cluster."
           ],
-          "intonationAndChunking": "Yeah. / I NOTICED ↘ — agreement, then deadpan.",
-          "keyDifference": "Careful and fluent forms are identical; dryness is the delivery."
+          "intonationAndChunking": "YEAH. ↘ / I NOticed. ↘ — two low, flat falls; the dryness comes from the lack of pitch movement.",
+          "keyDifference": "Careful speech pronounces a true /t/ in \"noticed\"; fluent American speech flaps it, and the low pitch carries the sarcasm."
         },
-        "naturalSpeechIpa": "/jæ aɪ ˈnoʊtɪst/",
         "grammar": {
-          "structure": "Two linked utterances: affirmation 'Yeah' + clause 'I noticed' in the simple past.",
+          "structure": "Response word \"Yeah\" + separate main clause: subject \"I\" + simple past verb \"noticed\" with its object left out.",
           "points": [
             {
-              "label": "Understatement",
+              "label": "Object ellipsis",
               "excerpt": "I noticed",
-              "explanation": "The past tense treats the crowding as a fact already registered; choosing the mild perception verb 'notice' for an overwhelming sensation is the humor."
+              "explanation": "The object (\"that it's packed\") is dropped because it was just said. Adding \"it\" (\"I noticed it\") is possible but sounds less natural as a reply."
+            },
+            {
+              "label": "Simple past",
+              "excerpt": "noticed",
+              "explanation": "The noticing already happened, so American English uses the simple past; \"I've noticed\" is also possible and slightly more emphatic."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a dog squeezed comically between passengers on a packed bus, giving a flat, deadpan look, daylight, medium close-up, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young man squeezed against the window of a crowded bus, giving a dry, unimpressed sideways glance to the friend next to him, other passengers pressed around them, soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈjæ aɪ ˈnoʊɾɪst/"
       }
     },
     {
       "id": "12",
       "text": "Now the restaurant is full too.",
       "speaker": "狗",
-      "ipa": "/naʊ ðə ˈrɛstrɑnt ɪz fʊl tu/",
+      "ipa": "/ˈnaʊ ðə ˈrɛstrɑnɪz ˈfʊl ˈtu/",
       "image": "rednote/live-lep015/12.webp",
       "sourcePanels": [
         33
@@ -850,158 +914,167 @@
       "analysis": {
         "translation": "现在连餐厅也满了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — and the cat lets this one stand: 'full' is correct for a restaurant, a venue with a fixed seating capacity. The dog has learned where the word belongs.",
+          "status": "shared",
+          "explanation": "Yes — natural in American English and elsewhere; \"full\" is correct for a restaurant with no free tables.",
           "evidence": [
-            "Restaurant hosts say 'We're full tonight' as standard phrasing.",
-            "'too' adds it to the day's list of full places."
+            "\"full\" fits a place with a fixed number of seats, like a restaurant, theater, or parking lot.",
+            "\"too\" at the end adds this to the earlier full places; American speech uses end-position \"too\" far more than \"also\" here.",
+            "\"Now\" signals that one more thing has gone wrong."
           ]
         },
         "terms": [
           {
-            "term": "full",
-            "chinese": "（场所）客满的",
-            "ipa": "/fʊl/",
-            "originalMeaning": "At capacity, with no seats available. For restaurants and theaters, 'full' is the exact industry word — the learner's success case in this episode.",
+            "term": "too (in addition)",
+            "chinese": "也",
+            "ipa": "/tu/",
+            "originalMeaning": "As well, in addition, usually placed at the end of the clause; here, the restaurant joins the list of full places.",
             "synonyms": [
-              "at capacity",
-              "packed (livelier)",
-              "booked solid (for reservations)"
+              "as well",
+              "also"
             ],
-            "antonyms": [
-              "empty",
-              "half empty",
-              "wide open"
-            ],
+            "antonyms": [],
             "examples": [
-              "The restaurant is full, but the bar has seats.",
-              "Come early; it fills up fast."
+              "I'll have a coffee too, please.",
+              "She speaks Spanish, and her brother does too."
             ],
-            "historicalEvolution": "Old English full, 'complete, filled'; the venue-capacity sense is a direct continuation of the word's core meaning."
+            "historicalEvolution": "A stressed spelling of \"to\" from Old English tō; the sense \"in addition\" developed in late Old English and Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/naʊ ðə ˈrɛstərɑnt ɪz fʊl tu/",
-          "fastIpa": "/naʊ ðə ˈrɛstrɑnt ɪz fʊl tu/",
-          "carefulSpeakerGuide": "NOW the REST-au-rant is FULL too",
+          "slowIpa": "/ˈnaʊ ðə ˈrɛstərɑnt ɪz ˈfʊl ˈtu/",
+          "fastIpa": "/ˈnaʊ ðə ˈrɛstrɑnɪz ˈfʊl ˈtu/",
+          "carefulSpeakerGuide": "NOW / the RES-tau-rant / is FULL TOO",
           "fastSpeechFeatures": [
-            "'restaurant' compresses to /ˈrɛstrɑnt/ in fluent American speech.",
-            "Stress lands on 'full too', the recurring misfortune."
+            "\"restaurant\": usually two or three syllables in fluent speech, [ˈrɛstrɑnt], not four.",
+            "\"restaurant is\": the /t/ after /n/ often drops before the vowel, giving [ˈrɛstrɑnɪz].",
+            "\"the\": weak form [ðə] before a consonant."
           ],
-          "intonationAndChunking": "Now the restaurant is full TOO ↘ — one more for the list.",
-          "keyDifference": "Fluent delivery compresses 'restaurant' to two syllables; careful delivery may give it three."
+          "intonationAndChunking": "NOW ↗ / the RESTaurant is FULL too ↘ — the focus falls on \"FULL\"; \"too\" keeps some stress but stays low.",
+          "keyDifference": "Careful speech gives \"restaurant\" its full syllables and a clear /t/; fluent speech compresses it to \"rest-ron\" and links straight into \"is.\""
         },
-        "naturalSpeechIpa": "/naʊ ðə ˈrɛstrɑnt ɪz fʊl tu/",
         "grammar": {
-          "structure": "One clause: time adverb 'Now' + subject 'the restaurant' + copula 'is' + adjective 'full' + additive 'too'.",
+          "structure": "Adverb \"Now\" + main clause: subject \"the restaurant\" + linking verb \"is\" + adjective \"full\" + additive adverb \"too.\"",
           "points": [
             {
-              "label": "Additive 'too'",
+              "label": "Additive adverb in end position",
               "excerpt": "full too",
-              "explanation": "Sentence-final 'too' enrolls the restaurant in the established series — traffic, lot, bus, now restaurant — which is the sentence's weary joke."
+              "explanation": "\"Too\" goes at the end of the clause in affirmative sentences. \"Also\" would normally come before the adjective (\"is also full\"), and in negatives you would use \"either\" (\"isn't open either\")."
+            },
+            {
+              "label": "Linking verb + predicate adjective",
+              "excerpt": "is full",
+              "explanation": "\"Is\" links the restaurant to its current state; \"full\" is right because a restaurant has a fixed number of seats."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a dog looking through a restaurant window at every table occupied, a cat behind the host stand, evening light, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of two young men standing at the host stand of a busy restaurant, the host shaking her head apologetically while every table behind her is occupied by diners, warm evening interior lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈnaʊ ðə ˈrɛstrɑnɪz ˈfʊl ˈtu/"
       }
     },
     {
       "id": "13",
       "text": "\"Full\" works.",
       "speaker": "猫",
-      "ipa": "/fʊl wɚks/",
+      "ipa": "/ˈfʊl ˌwɝks/",
       "image": "rednote/live-lep015/13.webp",
       "sourcePanels": [
         35
       ],
       "focus": "works",
       "analysis": {
-        "translation": "「Full」这个词（用在这里）是可以的。",
+        "translation": "这里用 full 就没问题。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'works' in the sense 'is acceptable, does the job' is standard American usage, and the cat's verdict confirms the dog's restaurant sentence.",
+          "status": "shared",
+          "explanation": "Yes — natural in American English and elsewhere; \"X works\" is a common casual way to say a word or option is acceptable.",
           "evidence": [
-            "Teachers and editors say 'that works' about word choices constantly.",
-            "The quotation marks in the caption mark 'full' as a word being discussed, not used."
+            "\"works\" meaning \"is acceptable, does the job\" is very common in everyday American speech (\"Tuesday works for me\").",
+            "Quoting the word (\"Full\") as the subject is the normal way to talk about a word itself.",
+            "A more explicit version would be \"Here, 'full' is fine.\""
           ]
         },
         "terms": [
           {
-            "term": "works",
-            "chinese": "（说法）行得通；成立",
-            "ipa": "/wɚks/",
-            "originalMeaning": "Is acceptable and does the job. The cat rules that 'full' is a legitimate choice for the restaurant.",
+            "term": "work (be acceptable)",
+            "chinese": "行得通；可以用",
+            "ipa": "/wɝk/",
+            "originalMeaning": "Of an option, plan, or word: to be suitable or acceptable; here, \"full\" is the right word for a restaurant.",
             "synonyms": [
-              "is fine",
-              "is correct",
-              "does the job"
+              "be fine",
+              "do",
+              "be OK"
             ],
             "antonyms": [
-              "doesn't work",
-              "is wrong"
+              "not work",
+              "be off"
             ],
             "examples": [
-              "'Full' works for parking lots.",
-              "That excuse doesn't work with me."
+              "Does 3 o'clock work for you?",
+              "That color doesn't really work with the rest of the room."
             ],
-            "historicalEvolution": "'Work' in the 'function acceptably' sense extends the machine metaphor to language; judging a phrase by whether it 'works' is a 20th-century conversational habit."
+            "historicalEvolution": "From Old English wyrcan, \"to do, make\"; the colloquial sense \"to be suitable, be satisfactory\" is a twentieth-century extension of the sense \"to function.\""
           }
         ],
         "pronunciation": {
-          "slowIpa": "/fʊl wɚks/",
-          "fastIpa": "/fʊl wɚks/",
-          "carefulSpeakerGuide": "\"FULL\" works",
+          "slowIpa": "/ˈfʊl ˈwɝks/",
+          "fastIpa": "/ˈfʊl ˌwɝks/",
+          "carefulSpeakerGuide": "FULL / WORKS.",
           "fastSpeechFeatures": [
-            "A slight pause and pitch lift around 'Full' mark it as a quoted word.",
-            "Stress settles on 'works', the verdict."
+            "\"Full works\": the dark /l/ runs directly into the /w/ with no pause, [fʊɫwɝks].",
+            "\"works\": the r-colored vowel [ɝ] is held, then the /ks/ cluster closes it."
           ],
-          "intonationAndChunking": "\"Full\" / WORKS ↘ — the word cited, then approved.",
-          "keyDifference": "Careful and fluent forms coincide; the citation intonation does the work."
+          "intonationAndChunking": "FULL works. ↘ — the focus is on the quoted word \"FULL\" (this time, that word is right), with a fall that leaves \"works\" lower.",
+          "keyDifference": "Careful speech gives both words equal weight with a slight pause; fluent speech stresses \"FULL\" and lets \"works\" follow at a lower pitch."
         },
-        "naturalSpeechIpa": "/fʊl wɚks/",
         "grammar": {
-          "structure": "A metalinguistic clause: quoted word 'Full' as subject + verb 'works'.",
+          "structure": "Single main clause: quoted word \"\"Full\"\" as subject + intransitive verb \"works.\"",
           "points": [
             {
-              "label": "Mention, not use",
-              "excerpt": "\"Full\" works",
-              "explanation": "The quotation marks show 'full' is being mentioned as a word, not used to describe anything; English marks this distinction in writing with quotes and in speech with a slight citation tone."
+              "label": "Word as subject (metalinguistic use)",
+              "excerpt": "\"Full\"",
+              "explanation": "The quotation marks show the word itself is the subject, so it takes a singular verb like any single noun: \"'Full' works,\" not \"work.\""
+            },
+            {
+              "label": "Intransitive verb",
+              "excerpt": "works",
+              "explanation": "\"Work\" here takes no object and means \"is acceptable\"; simple present for a general judgment."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a cat at a restaurant host stand nodding approval to a dog customer, a reservation book open between them, warm evening light, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman teacher in a busy restaurant entrance giving a small approving nod and a thumbs-up to a young man beside her, every table behind them filled with diners, warm natural evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈfʊl ˌwɝks/"
       }
     },
     {
       "id": "14",
       "text": "It's also crowded in here.",
       "speaker": "猫",
-      "ipa": "/ɪts ˈɔlsoʊ ˈkraʊdɪd ɪn hɪr/",
+      "ipa": "/ɪts ˈɔlsoʊ ˈkraʊɾəɾɪn ˈhɪr/",
       "image": "rednote/live-lep015/14.webp",
       "sourcePanels": [
         36
       ],
       "focus": "crowded",
       "analysis": {
-        "translation": "这里面人也很多，也可以说 crowded（拥挤）。",
+        "translation": "这里面也挺挤的。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'crowded' is the other natural American adjective for a place thick with people, and 'in here' is the everyday way to mean 'inside this place'.",
+          "status": "shared",
+          "explanation": "Yes — natural in American English and elsewhere; \"crowded\" is the standard word for a place with lots of people, though \"It's crowded in here, too\" or \"It's also really crowded\" would flow a bit more smoothly in speech.",
           "evidence": [
-            "Where 'packed' suggests no room at all, 'crowded' is a step milder.",
-            "The cat builds the learner's synonym ladder: full (capacity), crowded (people), packed (extreme)."
+            "\"crowded\" describes a place with many people in it, a different idea from \"full\" (no capacity left).",
+            "\"in here\" refers to the room the speaker is in, a natural spoken pairing with \"it's\" (\"It's hot in here\").",
+            "\"also\" before the adjective is grammatical; in casual speech Americans more often put \"too\" at the end."
           ]
         },
         "terms": [
           {
             "term": "crowded",
             "chinese": "拥挤的；人多的",
-            "ipa": "/ˈkraʊdɪd/",
-            "originalMeaning": "Filled with people, close together. The restaurant's dining room is thick with diners.",
+            "ipa": "/ˈkraʊdəd/",
+            "originalMeaning": "Full of people, often uncomfortably so; here, the restaurant has many people in it.",
             "synonyms": [
+              "busy",
               "packed",
-              "full of people",
-              "busy"
+              "jammed"
             ],
             "antonyms": [
               "empty",
@@ -1009,306 +1082,370 @@
               "deserted"
             ],
             "examples": [
-              "The subway is crowded at rush hour.",
-              "It's too crowded in here, let's step out."
+              "The beach gets really crowded on holiday weekends.",
+              "Let's go somewhere less crowded so we can actually talk."
             ],
-            "historicalEvolution": "From 'crowd' (Old English crudan, 'to press'); the adjective for people-filled places has been standard since the 18th century."
+            "historicalEvolution": "From the verb \"crowd,\" from Old English crūdan, \"to press, push\"; the sense \"filled with people\" is recorded from the seventeenth century."
+          },
+          {
+            "term": "in here",
+            "chinese": "这里面",
+            "ipa": "/ɪn ˈhɪr/",
+            "originalMeaning": "Inside the place where the speaker is now; here, inside the restaurant.",
+            "synonyms": [
+              "inside",
+              "in this place"
+            ],
+            "antonyms": [
+              "out there",
+              "outside"
+            ],
+            "examples": [
+              "It's freezing in here; can we turn the AC down?",
+              "Is anybody in here?"
+            ],
+            "historicalEvolution": "A combination of \"in\" and \"here,\" both from Old English; the pairing has been used since Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪts ˈɔlsoʊ ˈkraʊdɪd ɪn hɪr/",
-          "fastIpa": "/ɪts ˈɔlsoʊ ˈkraʊdɪd ɪn hɪr/",
-          "carefulSpeakerGuide": "it's AL-so CROWD-ed in HERE",
+          "slowIpa": "/ɪts ˈɔlsoʊ ˈkraʊdəd ɪn ˈhɪr/",
+          "fastIpa": "/ɪts ˈɔlsoʊ ˈkraʊɾəɾɪn ˈhɪr/",
+          "carefulSpeakerGuide": "it's AL-so / CROWD-ed / in HERE",
           "fastSpeechFeatures": [
-            "Stress lands on 'crowded' and 'here', the new word and the place.",
-            "An even, teaching pace."
+            "\"crowded\": the first /d/ between vowels is flapped, [ˈkraʊɾəd].",
+            "\"crowded in\": the final /d/ also flaps before the vowel of \"in,\" so it sounds like \"crow-də-din\" [ˈkraʊɾəɾɪn].",
+            "\"here\": rhotic [hɪr], with the r fully pronounced."
           ],
-          "intonationAndChunking": "It's also crowded / in HERE ↘ — the alternative word, offered calmly.",
-          "keyDifference": "Little reduction occurs; teaching sentences are delivered clearly."
+          "intonationAndChunking": "it's ALso CROWDed ↗ / in HERE ↘ — main focus on \"CROWDed,\" with a final fall on \"HERE.\"",
+          "keyDifference": "Careful speech pronounces both /d/ sounds in \"crowded in\"; fluent American speech turns both into quick flaps."
         },
-        "naturalSpeechIpa": "/ɪts ˈɔlsoʊ ˈkraʊdɪd ɪn hɪr/",
         "grammar": {
-          "structure": "One clause: 'It's' + additive adverb 'also' + adjective 'crowded' + place phrase 'in here'.",
+          "structure": "Single main clause: dummy subject \"It\" + linking verb \"'s\" + additive adverb \"also\" + adjective \"crowded\" + place phrase \"in here.\"",
           "points": [
             {
-              "label": "Additive 'also'",
-              "excerpt": "It's also crowded",
-              "explanation": "'Also' adds this description to the approved 'full': the two adjectives coexist, one for capacity, one for the feel of the room."
+              "label": "Dummy \"it\" for conditions",
+              "excerpt": "It's",
+              "explanation": "\"It\" refers to the general situation in a place, as in \"It's hot in here\"; it does not point to a specific noun."
+            },
+            {
+              "label": "Position of \"also\"",
+              "excerpt": "also crowded",
+              "explanation": "\"Also\" goes after \"be\" and before the adjective. \"Too\" would go at the end (\"It's crowded in here, too\"), which is more common in speech."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a crowded restaurant dining room with diners at every table, a cat host pointing out the crowd to a dog at the entrance, warm evening light, wide shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 wide interior shot of a busy casual restaurant at dinner time, tables close together and every seat taken, people waiting near the door, servers weaving through the crowd, warm natural evening lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪts ˈɔlsoʊ ˈkraʊɾəɾɪn ˈhɪr/"
       }
     },
     {
       "id": "15",
       "text": "And if all the tables are reserved?",
       "speaker": "狗",
-      "ipa": "/ən ɪf ɔl ðə ˈteɪbəlz ɚ rɪˈzɚvd/",
+      "ipa": "/ən ɪf ˈɔl ðə ˈteɪbl̩zɚ rɪˈzɝvd/",
       "image": "rednote/live-lep015/15.webp",
       "sourcePanels": [
         38
       ],
       "focus": "reserved",
       "analysis": {
-        "translation": "那如果所有的桌子都被预订了呢？",
+        "translation": "那要是所有桌子都被订了呢？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the dog now asks the precise follow-up, and 'reserved' is the correct American word for tables held by booking; her question shows she is learning the capacity vocabulary.",
+          "status": "shared",
+          "explanation": "Yes — natural in American English and elsewhere; a fragment question beginning with \"And if\" is a normal way to ask about the next case.",
           "evidence": [
-            "The fragment 'And if...?' is a natural spoken follow-up question.",
-            "'tables are reserved' is the host stand's own phrasing."
+            "\"And if ...?\" with no main clause is a common spoken question meaning \"And what if ...?\"",
+            "\"reserved\" is the standard word for tables someone has booked in advance; Americans say \"make a reservation\" more than \"book a table.\"",
+            "The passive \"are reserved\" focuses on the tables' state, not on who reserved them."
           ]
         },
         "terms": [
           {
             "term": "reserved",
             "chinese": "被预订的",
-            "ipa": "/rɪˈzɚvd/",
-            "originalMeaning": "Held for someone who booked ahead. A reserved table is occupied in advance even while it sits empty.",
+            "ipa": "/rɪˈzɝvd/",
+            "originalMeaning": "Booked or set aside in advance for a particular person; here, every table has already been booked.",
             "synonyms": [
               "booked",
-              "held",
-              "taken"
+              "taken",
+              "held"
             ],
             "antonyms": [
+              "open",
               "available",
-              "free",
-              "open for walk-ins"
+              "free"
             ],
             "examples": [
-              "All the tables are reserved tonight.",
-              "This seat is reserved."
+              "Sorry, this table is reserved for a party of six.",
+              "I reserved two seats for the 8 o'clock show."
             ],
-            "historicalEvolution": "From Latin reservare, 'to keep back'; the restaurant-booking sense has been standard since the 19th century."
+            "historicalEvolution": "From Old French reserver, from Latin reservare, \"to keep back\"; the sense \"to book in advance\" for seats and rooms became common in the nineteenth century."
+          },
+          {
+            "term": "And if ...?",
+            "chinese": "那如果……呢？",
+            "ipa": "/ənd ˈɪf/",
+            "originalMeaning": "A spoken question frame that asks about another possible situation, short for \"And what if ...?\"; here, the student asks what to say in a new case.",
+            "synonyms": [
+              "What if ...?",
+              "And suppose ...?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "And if it rains on Saturday? Do we still go?",
+              "And if they say no? What's the backup plan?"
+            ],
+            "historicalEvolution": "Formed from the ordinary conjunctions \"and\" and \"if\"; the elliptical question form has long been common in speech."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ənd ɪf ɔl ðə ˈteɪbəlz ɑr rɪˈzɚvd/",
-          "fastIpa": "/ən ɪf ɔl ðə ˈteɪbəlz ɚ rɪˈzɚvd/",
-          "carefulSpeakerGuide": "and if ALL the TA-bles are re-SERVED?",
+          "slowIpa": "/ænd ɪf ˈɔl ðə ˈteɪbəlz ɑr rɪˈzɝvd/",
+          "fastIpa": "/ən ɪf ˈɔl ðə ˈteɪbl̩zɚ rɪˈzɝvd/",
+          "carefulSpeakerGuide": "and IF / ALL the TA-bles / are re-SERVED?",
           "fastSpeechFeatures": [
-            "'And' shrinks to /ən/.",
-            "'are' reduces to /ɚ/.",
-            "The question rises on 'reserved', the new condition."
+            "\"And if\": weak form [ən], linked into \"if\" as [ənɪf].",
+            "\"tables are\": \"are\" reduces to [ɚ] and attaches to \"tables,\" [ˈteɪbl̩zɚ].",
+            "\"tables\": the second syllable is a syllabic /l/, [ˈteɪbl̩z]."
           ],
-          "intonationAndChunking": "And if all the tables / are reSERVED? ↗ — a hypothetical, rising.",
-          "keyDifference": "Fluent delivery shrinks 'and' and 'are'; careful delivery restores them."
+          "intonationAndChunking": "and if ALL the tables ↗ / are reSERVED? ↗ — a rising question tone; focus on \"ALL\" and \"reSERVED.\"",
+          "keyDifference": "Careful speech says \"and\" and \"are\" in full; fluent speech shrinks them to \"n\" and \"er\" and links them to the words around them."
         },
-        "naturalSpeechIpa": "/ən ɪf ɔl ðə ˈteɪbəlz ɚ rɪˈzɚvd/",
         "grammar": {
-          "structure": "An elliptical conditional question: 'And if' + clause 'all the tables are reserved', with the main clause ('what do we say then?') left unspoken.",
+          "structure": "Coordinator \"And\" + conditional clause \"if all the tables are reserved\" standing alone as a question, with the main clause (\"what do you say?\") left out.",
           "points": [
             {
-              "label": "Fragment conditional",
-              "excerpt": "And if all the tables are reserved",
-              "explanation": "Spoken follow-ups often state only the 'if' clause; the missing main clause — 'what is it called?' — is exactly what the cat answers next."
+              "label": "Elliptical conditional question",
+              "excerpt": "And if all the tables are reserved?",
+              "explanation": "The if-clause stands alone with rising intonation; the listener supplies \"what then?\" This is common in conversation and would be avoided in formal writing."
+            },
+            {
+              "label": "Passive (stative)",
+              "excerpt": "are reserved",
+              "explanation": "\"Be\" + past participle describes the tables' state, with no need to say who reserved them."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a dog studying a restaurant reservation book full of names, wondering about fully booked tables, warm evening light, medium close-up, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of an elegant, empty restaurant before dinner service, every table neatly set with glasses and napkins as if guests are expected, soft warm natural light from tall windows, a young man at the doorway looking in with a questioning expression. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ən ɪf ˈɔl ðə ˈteɪbl̩zɚ rɪˈzɝvd/"
       }
     },
     {
       "id": "16",
       "text": "Then it's fully booked.",
       "speaker": "猫",
-      "ipa": "/ðɛn ɪts ˈfʊli bʊkt/",
+      "ipa": "/ðɛnɪts ˈfʊli ˈbʊkt/",
       "image": "rednote/live-lep015/16.webp",
       "sourcePanels": [
         40
       ],
       "focus": "fully booked",
       "analysis": {
-        "translation": "那就是全部订满了。",
+        "translation": "那就是订满了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'fully booked' is the hospitality industry's standard American phrase for a restaurant or hotel with zero availability.",
+          "status": "shared",
+          "explanation": "Yes — natural in American English and elsewhere; \"fully booked\" is the standard phrase for a restaurant, hotel, or schedule with no reservations left, and Americans also say \"booked up\" or \"booked solid.\"",
           "evidence": [
-            "Hosts answer phones with 'We're fully booked tonight' daily.",
-            "The cat completes the dog's conditional with the term she was fishing for."
+            "\"fully booked\" is a fixed collocation used throughout the English-speaking world.",
+            "American casual alternatives include \"They're all booked up\" and \"We're booked solid.\"",
+            "\"Then\" means \"in that case,\" answering the previous \"And if ...?\" question."
           ]
         },
         "terms": [
           {
             "term": "fully booked",
-            "chinese": "全部订满",
-            "ipa": "/ˈfʊli bʊkt/",
-            "originalMeaning": "Completely booked, with no openings left. Every table is reserved, so the restaurant cannot seat anyone new.",
+            "chinese": "订满了",
+            "ipa": "/ˈfʊli ˈbʊkt/",
+            "originalMeaning": "Having no reservations or appointments left; used of restaurants, hotels, flights, and people's schedules; here, every table has been reserved.",
             "synonyms": [
+              "booked up",
               "booked solid",
-              "sold out (for ticketed events)",
-              "at capacity"
+              "sold out"
             ],
             "antonyms": [
-              "wide open",
-              "plenty of tables",
-              "taking walk-ins"
+              "available",
+              "wide open"
             ],
             "examples": [
-              "The hotel is fully booked for the holidays.",
-              "We're fully booked tonight."
+              "Every hotel downtown was fully booked for the conference.",
+              "My dentist is fully booked until next month."
             ],
-            "historicalEvolution": "'Book' for reservations comes from the era of ledger books; 'fully booked' is the industry's standard zero-availability formula."
+            "historicalEvolution": "\"Book\" in the sense \"to reserve\" (from entering a name in a book) is recorded from the nineteenth century; \"fully booked\" became a standard phrase in twentieth-century travel and hospitality."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðɛn ɪts ˈfʊli bʊkt/",
-          "fastIpa": "/ðɛn ɪts ˈfʊli bʊkt/",
-          "carefulSpeakerGuide": "then it's FULL-y BOOKED",
+          "slowIpa": "/ðɛn ɪts ˈfʊli ˈbʊkt/",
+          "fastIpa": "/ðɛnɪts ˈfʊli ˈbʊkt/",
+          "carefulSpeakerGuide": "THEN / it's FUL-ly BOOKED",
           "fastSpeechFeatures": [
-            "Stress lands on both halves of the formula, 'fully' and 'booked'.",
-            "A conclusive fall closes the lesson."
+            "\"Then it's\": the /n/ links into the vowel of \"it's,\" [ðɛnɪts].",
+            "\"booked\": the -ed is a plain /t/ after /k/, one syllable [bʊkt].",
+            "\"fully\" and \"booked\" share the same vowel [ʊ], not the long [u] of \"food.\""
           ],
-          "intonationAndChunking": "Then it's fully BOOKED ↘ — condition answered, term delivered.",
-          "keyDifference": "Careful and fluent forms coincide; the formula is delivered whole."
+          "intonationAndChunking": "THEN ↗ / it's fully BOOKED ↘ — the focus falls on \"BOOKED.\"",
+          "keyDifference": "Careful speech separates \"Then\" and \"it's\"; fluent speech links them and lands the fall on a one-syllable \"booked.\""
         },
-        "naturalSpeechIpa": "/ðɛn ɪts ˈfʊli bʊkt/",
         "grammar": {
-          "structure": "One clause: connector 'Then' + 'it's' + adverb 'fully' + participial adjective 'booked'.",
+          "structure": "Discourse adverb \"Then\" + main clause: subject \"it\" + linking verb \"'s\" + adverb \"fully\" + participial adjective \"booked.\"",
           "points": [
             {
-              "label": "Completing the conditional",
-              "excerpt": "Then it's fully booked",
-              "explanation": "'Then' picks up her 'if' clause and delivers the consequent: under that condition, this is the word. The pair forms a complete if–then across two speakers."
+              "label": "Adverb modifying a participial adjective",
+              "excerpt": "fully booked",
+              "explanation": "The adverb \"fully\" (not the adjective \"full\") modifies the participle \"booked\"; \"full booked\" is ungrammatical."
+            },
+            {
+              "label": "Inferential \"then\"",
+              "excerpt": "Then",
+              "explanation": "\"Then\" answers the conditional question: in that case, this is the word to use."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a cat host closing a full reservation book at a restaurant entrance while a dog looks on, warm evening light, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a restaurant host at a podium holding a phone to her ear and shaking her head apologetically, every table in the dining room behind her set and occupied, warm evening interior light, background softly blurred. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðɛnɪts ˈfʊli ˈbʊkt/"
       }
     },
     {
       "id": "17",
       "text": "My brain's full.",
       "speaker": "狗",
-      "ipa": "/maɪ breɪnz fʊl/",
+      "ipa": "/maɪˈbreɪnz ˈfʊɫ/",
       "image": "rednote/live-lep015/17.webp",
       "sourcePanels": [
         43
       ],
       "focus": "brain's full",
       "analysis": {
-        "translation": "我脑子已经满了（装不下了）。",
+        "translation": "我脑子装不下了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the closing joke extends 'full' to the brain as a container, a playful metaphor Americans use constantly ('my brain is fried/full', 'I can't take in another word').",
+          "status": "shared",
+          "explanation": "Yes — natural and playful in American English and elsewhere; it means \"I can't take in any more information.\"",
           "evidence": [
-            "After a lesson about capacity words, the brain-as-container joke lands the theme.",
-            "The metaphor works because brains are pictured as storage."
+            "\"My brain's full\" is a common humorous way to say you've learned too much at once; Americans also say \"My brain hurts\" or \"That's information overload.\"",
+            "\"brain's\" is the contraction of \"brain is,\" not a possessive.",
+            "It is different from \"My brain is fried,\" which means mentally exhausted."
           ]
         },
         "terms": [
           {
-            "term": "full",
-            "chinese": "（脑子）装满了",
-            "ipa": "/fʊl/",
-            "originalMeaning": "In this joking metaphorical use, 'full' means unable to absorb anything more. Her brain has reached capacity with new vocabulary.",
+            "term": "My brain's full.",
+            "chinese": "脑子装不下了",
+            "ipa": "/maɪ ˈbreɪnz ˈfʊl/",
+            "originalMeaning": "A joking way to say you can't absorb any more new information, treating the brain like a container; here, the student has had too many vocabulary rules at once.",
             "synonyms": [
-              "saturated",
-              "maxed out",
-              "can't take any more in"
+              "information overload",
+              "my head is spinning",
+              "I can't take in any more"
             ],
             "antonyms": [
-              "empty",
-              "fresh",
-              "clear-headed"
+              "I'm all ears",
+              "bring it on"
             ],
             "examples": [
-              "After six hours of class, my brain's full.",
-              "His brain is full of useless facts."
+              "After four hours of tax rules, my brain's full.",
+              "No more facts tonight, please. My brain is full."
             ],
-            "historicalEvolution": "Old English full, 'complete, filled'; the mind-as-container metaphor is a long-standing figurative extension, joked about in classrooms everywhere."
+            "historicalEvolution": "A modern colloquial joke built on the ordinary sense of \"full\"; of uncertain origin and not recorded as a fixed idiom."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/maɪ breɪnz fʊl/",
-          "fastIpa": "/maɪ breɪnz fʊl/",
-          "carefulSpeakerGuide": "my BRAIN'S FULL",
+          "slowIpa": "/maɪ ˈbreɪnz ˈfʊl/",
+          "fastIpa": "/maɪˈbreɪnz ˈfʊɫ/",
+          "carefulSpeakerGuide": "my BRAIN'S / FULL.",
           "fastSpeechFeatures": [
-            "'brain's' is one syllable /breɪnz/.",
-            "A comic, exhausted fall."
+            "\"brain's\": the contracted \"is\" is just a /z/ attached to the noun, [breɪnz].",
+            "\"full\": dark /l/ at the end, [fʊɫ]."
           ],
-          "intonationAndChunking": "My brain's FULL ↘ — the punchline's first half, delivered wearily.",
-          "keyDifference": "Careful and fluent forms are identical."
+          "intonationAndChunking": "my BRAIN'S ↗ / FULL. ↘ — stress on \"BRAIN'S\" (setting up a contrast with \"stomach\") and the main fall on \"FULL.\"",
+          "keyDifference": "Careful speech leaves a small break between \"brain's\" and \"full\"; fluent speech runs the whole line together as one quick group, with the contracted /z/ gliding straight into the /f/."
         },
-        "naturalSpeechIpa": "/maɪ breɪnz fʊl/",
         "grammar": {
-          "structure": "One clause: subject 'My brain' + contracted ''s' + adjective 'full'.",
+          "structure": "Single main clause: subject \"My brain\" + contracted linking verb \"'s\" + predicate adjective \"full.\"",
           "points": [
             {
-              "label": "Metaphorical capacity",
-              "excerpt": "My brain's full",
-              "explanation": "The literal capacity adjective is applied to the mind: the joke depends on the learner now knowing exactly which things 'full' can describe — and enjoying the stretch."
+              "label": "Contraction of \"is\"",
+              "excerpt": "brain's",
+              "explanation": "The \"'s\" here is \"is,\" not a possessive; it follows a noun subject in casual speech just as it follows pronouns (\"it's\")."
+            },
+            {
+              "label": "Figurative use of \"full\"",
+              "excerpt": "brain's full",
+              "explanation": "\"Full\" is applied to the brain as if it were a container with limited capacity, which matches the lesson's rule that \"full\" goes with things that have capacity."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a dog sitting outside a restaurant with a dazed, overloaded expression, head tilted, as if his brain can hold no more, evening light, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a young man sitting at a café table piled with open notebooks, both hands pressed to the sides of his head and eyes wide in mock overload, soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/maɪˈbreɪnz ˈfʊɫ/"
       }
     },
     {
       "id": "18",
       "text": "My stomach isn't.",
       "speaker": "狗",
-      "ipa": "/maɪ ˈstʌmək ˈɪzənt/",
+      "ipa": "/maɪ ˈstʌməˈkɪzn̩t/",
       "image": "rednote/live-lep015/18.webp",
       "sourcePanels": [
         43
       ],
       "focus": "My stomach isn't",
       "analysis": {
-        "translation": "我的肚子可还没满。",
+        "translation": "可我的肚子还没饱。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the punchline's second half is a classic elliptical contrast: 'My stomach isn't (full)'. The joke is that after all the full places, the one thing that should be full — her stomach, at a restaurant — is empty.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; a short elliptical reply that only works right after \"My brain's full,\" meaning \"but I'm still hungry.\"",
           "evidence": [
-            "Elliptical contrasts like 'Mine isn't' are a stock American comic pattern.",
-            "The hunger explains why the full restaurant is the day's final cruelty."
+            "\"isn't\" stands for \"isn't full\"; repeating only the auxiliary is the normal way to avoid repeating the adjective.",
+            "Using \"full\" of the stomach is standard (\"I'm full\" = I've eaten enough).",
+            "Americans might add \"but\" in speech: \"But my stomach isn't.\""
           ]
         },
         "terms": [
           {
-            "term": "isn't",
-            "chinese": "（此处省略 full）不是；没（满）",
-            "ipa": "/ˈɪzənt/",
-            "originalMeaning": "The contracted negative copula carries the whole joke: 'My stomach isn't' means 'my stomach is not full', with 'full' supplied by the previous sentence.",
+            "term": "full (after eating)",
+            "chinese": "饱了",
+            "ipa": "/fʊl/",
+            "originalMeaning": "Having eaten enough; usually said of a person (\"I'm full\") or the stomach; here, the understood word after \"isn't\" — the speaker is still hungry.",
             "synonyms": [
-              "is not",
-              "isn't full (full form)"
+              "stuffed",
+              "satisfied"
             ],
             "antonyms": [
-              "is",
-              "is full"
+              "hungry",
+              "starving"
             ],
             "examples": [
-              "My phone is charged, but his isn't.",
-              "The soup is hot; the salad isn't."
+              "No dessert for me, thanks. I'm full.",
+              "I ate so much pasta that I was full for the rest of the day."
             ],
-            "historicalEvolution": "'Isn't' as a contraction dates to the 17th century; its use as a one-word predicate carrier in contrasts is a standard modern pattern."
+            "historicalEvolution": "From Old English full; the sense \"having eaten enough\" goes back to Old English, alongside \"filled to capacity.\""
           }
         ],
         "pronunciation": {
           "slowIpa": "/maɪ ˈstʌmək ˈɪzənt/",
-          "fastIpa": "/maɪ ˈstʌmək ˈɪzənt/",
-          "carefulSpeakerGuide": "my STOM-ach IS-n't",
+          "fastIpa": "/maɪ ˈstʌməˈkɪzn̩t/",
+          "carefulSpeakerGuide": "my STOM-ach / IS-n't.",
           "fastSpeechFeatures": [
-            "Stress lands on 'isn't', the contrast word.",
-            "A beat of comic timing follows the first half."
+            "\"stomach isn't\": the /k/ links into the vowel of \"isn't,\" [ˈstʌməˈkɪzn̩t].",
+            "\"isn't\": the middle vowel disappears into a syllabic /n/, [ˈɪzn̩t], and the final /t/ is often barely released."
           ],
-          "intonationAndChunking": "My stomach ISN'T ↘ — the punchline lands on the negation.",
-          "keyDifference": "Careful and fluent forms are identical; timing is everything."
+          "intonationAndChunking": "my STOMach ↗ / ISn't. ↘ — contrastive stress on \"STOMach\" (versus \"brain\") and a final fall on \"ISn't.\"",
+          "keyDifference": "Careful speech separates \"stomach\" and \"isn't\" and gives \"isn't\" two clear syllables; fluent speech links them and reduces \"isn't\" to \"izn.\""
         },
-        "naturalSpeechIpa": "/maɪ ˈstʌmək ˈɪzənt/",
         "grammar": {
-          "structure": "An elliptical clause: subject 'My stomach' + negated copula 'isn't', with the adjective 'full' ellipsed.",
+          "structure": "Single main clause: subject \"My stomach\" + negative auxiliary \"isn't\" with the predicate \"full\" left out.",
           "points": [
             {
-              "label": "Adjective ellipsis",
-              "excerpt": "My stomach isn't",
-              "explanation": "The adjective 'full' is dropped because the parallel previous clause supplies it; the negation alone carries the contrast — and the hunger joke."
+              "label": "Verb phrase ellipsis",
+              "excerpt": "isn't",
+              "explanation": "Only the verb \"be\" and the negative remain; \"full\" is understood from the previous line. In ellipsis the contraction stays on \"not\" (\"isn't\"); \"My stomach's not\" is also possible, but \"My stomach's\" alone cannot end a sentence."
+            },
+            {
+              "label": "Contrastive stress",
+              "excerpt": "My stomach",
+              "explanation": "The new subject contrasts with \"My brain\" in the previous line, so it gets the stress; this pattern (X is ___ / Y isn't) is a common setup for a joke."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a dog patting his empty stomach outside a full restaurant, looking hopefully at the door, evening light, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young man at a café table pushing a stack of notebooks aside with one hand while patting his stomach with the other and glancing hopefully at a nearby plate of food, warm natural afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/maɪ ˈstʌməˈkɪzn̩t/"
       }
     }
   ]

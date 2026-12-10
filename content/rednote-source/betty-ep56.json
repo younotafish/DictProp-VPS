@@ -13,73 +13,71 @@
       "id": "01",
       "text": "Okay.",
       "speaker": "Betty",
-      "ipa": "/oʊˈkeɪ/",
+      "ipa": "/ˌoʊˈkeɪ/",
       "image": "rednote/betty-ep56/01.webp",
       "sourcePanels": [
         1
       ],
       "focus": "Okay",
       "analysis": {
-        "translation": "好吧。",
+        "translation": "好嘞。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "No — okay is not distinctively American in origin-terms, though it is now universal: this one-word Okay. is the deep breath before opening the delivery box, a flash frame of barely half a second that sets up the discovery. As a standalone it signals resigned readiness — she expects an ordinary lunch.",
+          "explanation": "Yes — natural everywhere; used on its own, \"Okay\" is a discourse marker that signals the speaker is moving on to the next thing.",
           "evidence": [
-            "Okay as a complete utterance marks acceptance and transition — 'right, let's see' — in every variety of English.",
-            "Its brevity here is the calm before the cilantro: the episode's shortest line carries the setup."
+            "\"Okay\" alone often marks a transition (\"Okay, let's see\") rather than agreement.",
+            "Although the word originated in American English, it is now used worldwide.",
+            "Spoken to oneself, it is how Americans mark the start of an activity, like opening a delivery."
           ]
         },
         "terms": [
           {
             "term": "okay",
-            "chinese": "好吧；行",
-            "ipa": "/oʊˈkeɪ/",
-            "originalMeaning": "The all-purpose acceptance word; standing alone before an action it means 'here goes' — resigned readiness rather than enthusiasm.",
+            "chinese": "好；行（转换话题时用）",
+            "ipa": "/ˌoʊˈkeɪ/",
+            "originalMeaning": "Used to show agreement or acceptance, or, as here, as a discourse marker to signal a transition or the start of an action.",
             "synonyms": [
               "all right",
-              "fine",
-              "well then"
+              "alright",
+              "so"
             ],
-            "antonyms": [
-              "no way",
-              "absolutely not"
-            ],
+            "antonyms": [],
             "examples": [
-              "Okay. Let's see what they sent.",
-              "Okay, deep breath, open the email."
+              "Okay, everyone, let's get started.",
+              "Okay, I think the laptop's finally charged."
             ],
-            "historicalEvolution": "OK is first attested in 1839 Boston as a jocular abbreviation of 'oll korrect'; okay is its later spelled-out form, now fully global."
+            "historicalEvolution": "OK first appeared in Boston newspapers in 1839 as a jokey abbreviation of \"oll korrect\" (all correct), popularized in the 1840 presidential campaign through \"Old Kinderhook\"; the spelling okay came later."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊˈkeɪ/",
-          "fastIpa": "/oʊˈkeɪ/",
+          "slowIpa": "/ˌoʊˈkeɪ/",
+          "fastIpa": "/ˌoʊˈkeɪ/",
           "carefulSpeakerGuide": "o-KAY",
           "fastSpeechFeatures": [
-            "A single word with final stress; nothing to reduce."
+            "\"Okay\": in quick self-talk the first syllable can shrink to [ə] or vanish, giving [əˈkeɪ] or just [ˈkeɪ]."
           ],
-          "intonationAndChunking": "O-KAY ↘ — one small falling beat of resignation.",
-          "keyDifference": "Careful and fluent delivery coincide; the word is a complete ritual by itself."
+          "intonationAndChunking": "oKAY. ↘ — one word, stress on KAY, with a small fall that signals moving on.",
+          "keyDifference": "Careful speech has two clear syllables; casual self-talk often reduces it to \"kay.\""
         },
-        "naturalSpeechIpa": "/oʊˈkeɪ/",
         "grammar": {
-          "structure": "A discourse-marker utterance standing as a complete turn: no clause, just the acceptance particle okay with sentence punctuation.",
+          "structure": "Single discourse marker functioning as a complete utterance.",
           "points": [
             {
-              "label": "Discourse marker as a full turn",
+              "label": "Discourse marker",
               "excerpt": "Okay",
-              "explanation": "Okay here does no propositional work — it manages the moment, closing whatever came before and bracing for the box. Punctuated as its own sentence, it is a beat of preparation, which is why the episode opens on it."
+              "explanation": "Here \"Okay\" doesn't answer anyone; it marks a transition, like a verbal bookmark before the next action."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: a home dining table with a sealed takeout container just set down, a young woman's hands hovering over it expectantly, soft daylight from a window, medium shot."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman in a cozy apartment opening her front door and taking a takeout bag from a delivery rider, smiling with anticipation; warm late-afternoon natural light from a hallway window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌoʊˈkeɪ/"
       }
     },
     {
       "id": "02",
       "text": "Food is here.",
       "speaker": "Betty",
-      "ipa": "/fud ɪz hɪr/",
+      "ipa": "/ˈfudz ˈhɪr/",
       "image": "rednote/betty-ep56/02.webp",
       "sourcePanels": [
         2
@@ -88,121 +86,124 @@
       "analysis": {
         "translation": "外卖到了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — Food is here is the natural American announcement when a delivery arrives; food stands for the whole order, and here marks arrival at the door or table, not just location.",
+          "status": "shared",
+          "explanation": "Yes — natural English everywhere; Americans would usually contract it to \"Food's here!\"",
           "evidence": [
-            "The food is here / Food's here is the fixed household announcement, called out to everyone in earshot.",
-            "Bare food (no article) treats the order as a mass event rather than a countable item."
+            "\"(Something) is here\" is the usual way to say a delivery or person has arrived.",
+            "\"Food\" without an article refers to the expected meal in general, which is idiomatic in this announcement.",
+            "In speech the contraction \"Food's here\" is more common than the full \"Food is here.\""
           ]
         },
         "terms": [
           {
-            "term": "food is here",
-            "chinese": "饭到了；外卖到了",
-            "ipa": "/fud ɪz hɪr/",
-            "originalMeaning": "The arrival announcement for a meal delivery: the food has crossed the threshold and eating can begin. Here is deictic — at this place, now.",
+            "term": "be here",
+            "chinese": "到了",
+            "ipa": "/bi ˈhɪr/",
+            "originalMeaning": "To have arrived at the speaker's location; here, the delivery has just come.",
             "synonyms": [
-              "the food's arrived",
-              "delivery's here"
+              "has arrived",
+              "has come",
+              "is ready"
             ],
             "antonyms": [
-              "still waiting",
-              "not here yet"
+              "is on its way",
+              "is late"
             ],
             "examples": [
-              "Food is here — come and eat!",
-              "She texted the group: food is here, hurry down."
+              "Your Uber is here — it's the gray Honda outside.",
+              "Pizza's here! Somebody grab plates."
             ],
-            "historicalEvolution": "Here in arrival announcements is an old deictic use; the delivery-app era made food is here a daily household formula."
+            "historicalEvolution": "Here comes from Old English hēr; \"to be here\" meaning \"to have arrived\" is an old and ordinary use."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/fuːd ɪz hɪːr/",
-          "fastIpa": "/fud ɪz hɪr/",
+          "slowIpa": "/ˈfud ɪz ˈhɪr/",
+          "fastIpa": "/ˈfudz ˈhɪr/",
           "carefulSpeakerGuide": "FOOD is HERE",
           "fastSpeechFeatures": [
-            "Is reduces to a light /ɪz/ between the two heavy words food and here."
+            "\"Food is\": \"is\" contracts to [z] and attaches to \"food\", giving [ˈfudz].",
+            "\"here\": rhotic [hɪr], with the r clearly pronounced."
           ],
-          "intonationAndChunking": "FOOD is HERE ↘ — a pleased falling announcement.",
-          "keyDifference": "Careful speech lengthens food and here; fluent delivery keeps them as the two beats of a familiar ritual."
+          "intonationAndChunking": "FOOD is HERE. ↘ — one thought group with a cheerful fall on HERE.",
+          "keyDifference": "Careful speech has three syllables with full \"is\"; natural speech says \"Food's here\" in two."
         },
-        "naturalSpeechIpa": "/fud ɪz hɪr/",
         "grammar": {
-          "structure": "One independent clause in the present simple: subject food + copula is + adverb here.",
+          "structure": "Single main clause: subject \"Food\" + verb \"is\" + locative adverb \"here\".",
           "points": [
             {
-              "label": "Copula + deictic here of arrival",
+              "label": "Zero article with a non-count noun",
               "excerpt": "Food is here",
-              "explanation": "Here with the present tense reports a completed arrival as a present state — the food is now in the here. English uses this same frame for people and parcels (the package is here), which is why no verb of motion is needed."
+              "explanation": "\"Food\" is a non-count noun used without an article as a general announcement. \"The food is here\" is also fine and points to the specific order."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: a takeout container being set on a home dining table next to chopsticks, a young woman's hands reaching for it with anticipation, soft daylight, medium shot."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman setting a paper takeout bag on a small apartment dining table and cheerfully starting to unpack it; soft natural light from a nearby window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈfudz ˈhɪr/"
       }
     },
     {
       "id": "03",
       "text": "Wait, what?",
       "speaker": "Betty",
-      "ipa": "/weɪt wʌt/",
+      "ipa": "/ˈweɪʔ ˈwʌʔ/",
       "image": "rednote/betty-ep56/03.webp",
       "sourcePanels": [
         3
       ],
       "focus": "Wait, what",
       "analysis": {
-        "translation": "等等，什么？",
+        "translation": "等等，啥？",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — Wait, what? is the standard American double-take: wait halts the moment, what? registers disbelief at what the opened box shows. The caption runs the two beats together; they form one reaction utterance and stay on one card.",
+          "explanation": "Yes — very natural and typical of casual American speech for a double take when you notice something unexpected.",
           "evidence": [
-            "Wait as a standalone brake ('hold on') is universal in American conversation.",
-            "The wait + what pairing is the fixed rhythm of the double-take, from sitcoms to real kitchens."
+            "\"Wait, what?\" is a fixed casual reaction meaning \"Hold on, did I see that right?\"",
+            "\"Wait\" interrupts the flow of the moment; \"what?\" expresses disbelief.",
+            "The combination is especially common in American speech and internet usage."
           ]
         },
         "terms": [
           {
-            "term": "wait, what",
-            "chinese": "等等，什么？（双重反应）",
-            "ipa": "/weɪt wʌt/",
-            "originalMeaning": "A two-beat reaction formula: wait stops time, what? protests reality. Together they mark the exact second expectations collapse.",
+            "term": "wait, what?",
+            "chinese": "等等，啥？",
+            "ipa": "/ˈweɪt ˈwʌt/",
+            "originalMeaning": "A casual reaction of sudden surprise or confusion, used when you notice or hear something unexpected; here, the moment she sees the food.",
             "synonyms": [
-              "hold on, what",
-              "wait, seriously?"
+              "hold on, what?",
+              "excuse me?",
+              "huh?"
             ],
-            "antonyms": [
-              "of course",
-              "as expected"
-            ],
+            "antonyms": [],
             "examples": [
-              "Wait, what? There's a fee for that?",
-              "He opened the bill — wait, what?"
+              "\"The meeting's been moved to 7 a.m.\" \"Wait, what?\"",
+              "Wait, what? You're moving to Denver next week?"
             ],
-            "historicalEvolution": "Wait as an interjection is a shortening of wait a minute; the wait-what double-take was cemented by American television comedy."
+            "historicalEvolution": "A combination of two ordinary words; its use as a set double-take phrase became very common in American speech in the 2000s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/weɪt wʌt/",
-          "fastIpa": "/weɪt wʌt/",
-          "carefulSpeakerGuide": "WAIT / WHAT",
+          "slowIpa": "/ˈweɪt | ˈwʌt/",
+          "fastIpa": "/ˈweɪʔ ˈwʌʔ/",
+          "carefulSpeakerGuide": "WAIT, / WHAT?",
           "fastSpeechFeatures": [
-            "Two monosyllables with a micro-pause between them; nothing reduces."
+            "\"Wait\": the final /t/ becomes a glottal stop before the pause, [ˈweɪʔ].",
+            "\"what\": the final /t/ is a glottal stop or unreleased, [ˈwʌʔ]."
           ],
-          "intonationAndChunking": "WAIT ↗ WHAT ↗↘ — a brake, then a rise-fall of disbelief.",
-          "keyDifference": "Careful and fluent delivery coincide; the pause between the beats is the meaning."
+          "intonationAndChunking": "WAIT, ↘ / WHAT? ↗ — two groups: a sharp stop on WAIT, then a high rise on WHAT showing disbelief.",
+          "keyDifference": "Careful speech releases both /t/ sounds; natural speech cuts them off with glottal stops, making each word short and abrupt."
         },
-        "naturalSpeechIpa": "/weɪt wʌt/",
         "grammar": {
-          "structure": "Two elliptical utterances in sequence: the imperative fragment wait (for wait a moment) and the one-word interrogative what?, with both missing clauses supplied by the opened box.",
+          "structure": "Imperative \"Wait\" + one-word wh-question \"what?\".",
           "points": [
             {
-              "label": "Stacked elliptical reactions",
-              "excerpt": "Wait, what?",
-              "explanation": "Neither half is a full clause, yet the sequence is a complete speech act: halt, then protest. English stacks such fragments freely in reaction position because the situation — a box full of cilantro — supplies every missing word."
+              "label": "Elliptical wh-question",
+              "excerpt": "what",
+              "explanation": "\"What?\" stands for \"What is this?\" or \"What just happened?\"; the rest is left out because the surprise is obvious from the situation."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: a young woman frozen with a takeout lid half lifted, staring down into the container in disbelief, chopsticks paused in her other hand, kitchen daylight, medium close shot."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young woman at her kitchen table freezing mid-motion as she opens a takeout container, eyebrows raised and mouth open in a double take; soft natural daylight from a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈweɪʔ ˈwʌʔ/"
       }
     },
     {
@@ -210,7 +211,7 @@
       "text": "The cilantro — a whole layer!",
       "sourceText": "the cilantry — a whole layer",
       "speaker": "Betty",
-      "ipa": "/ðə sɪˈlɑntroʊ ə hoʊl ˈleɪər/",
+      "ipa": "/ðə səˈlɑntroʊ | ə ˈhoʊl ˈleɪɚ/",
       "image": "rednote/betty-ep56/04.webp",
       "sourcePanels": [
         4,
@@ -218,74 +219,82 @@
       ],
       "focus": "a whole layer",
       "analysis": {
-        "translation": "那香菜——整整一层！",
+        "translation": "这香菜，铺了整整一层！",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — once corrected, the wording is natural American English, but the burned-in caption misspells the key word as “cilantry”: the herb is cilantro, c-i-l-a-n-t-r-o. The caption also splits the sentence across two caption states — “the cilantry”, then “a whole layer” — merged here into the single exclamation she actually says. The corrected text is on the card; the original is preserved in sourceText.",
+          "explanation": "Yes — natural exclamatory speech, and \"cilantro\" is the characteristically American word for the leaves of the coriander plant; British English calls them \"coriander.\"",
           "evidence": [
-            "Cilantro is the American word for the fresh herb (British English: coriander leaves) — the spelling cilantro is the only correct one.",
-            "A whole layer as an afterthought fragment is the natural way to quantify the horror: not a sprinkle, a stratum."
+            "\"cilantro\" is the standard American word for the herb; in the UK the leaves are \"coriander.\"",
+            "\"a whole layer\" uses \"whole\" for emphasis, stressing how much there is.",
+            "The verbless exclamation (noun + dash + noun phrase) is typical of spontaneous speech when reacting to something."
           ]
         },
         "terms": [
           {
             "term": "cilantro",
-            "chinese": "香菜（叶）",
+            "chinese": "香菜",
             "ipa": "/sɪˈlɑntroʊ/",
-            "originalMeaning": "The fresh leaves of the coriander plant, a love-it-or-hate-it herb; in American English cilantro is the standard name. The caption's cilantry is a letter-scramble misspelling, corrected by the creator in the comments.",
+            "originalMeaning": "The fresh leaves of the coriander plant, used as an herb in Mexican, Southeast Asian, and Chinese cooking; here, the topping she did not want.",
             "synonyms": [
-              "coriander leaves (BrE)",
+              "coriander",
               "Chinese parsley"
             ],
             "antonyms": [],
             "examples": [
-              "Ask for the tacos without cilantro.",
-              "A handful of cilantro goes on top."
+              "Can I get the tacos without cilantro? It tastes like soap to me.",
+              "Chop some cilantro and squeeze lime over the rice."
             ],
-            "historicalEvolution": "Cilantro is borrowed from Spanish (itself from Latin coriandrum); the misspelling cilantry swaps the -tro ending for -try and is not a word."
+            "historicalEvolution": "Borrowed into American English from Spanish cilantro, which comes ultimately from Latin coriandrum; the word spread in the U.S. with Mexican cuisine in the 20th century."
           },
           {
-            "term": "a whole layer",
-            "chinese": "整整一层",
-            "ipa": "/ə hoʊl ˈleɪər/",
-            "originalMeaning": "A complete covering stratum from edge to edge; whole insists nothing underneath shows through — the food is buried, not garnished.",
+            "term": "a whole (noun)",
+            "chinese": "整整一……",
+            "ipa": "/ə ˈhoʊl/",
+            "originalMeaning": "Used before a noun to stress that something is complete or larger than expected; here, the cilantro covers the entire surface of the dish.",
             "synonyms": [
-              "a full layer",
-              "a blanket of it"
+              "an entire",
+              "a full"
             ],
             "antonyms": [
-              "a sprinkle",
-              "a few leaves"
+              "a little",
+              "a bit of"
             ],
             "examples": [
-              "There was a whole layer of dust on the shelf.",
-              "A whole layer of frost covered the windshield."
+              "He ate a whole pizza by himself.",
+              "I spent a whole hour on hold with the bank."
             ],
-            "historicalEvolution": "Layer is from Old French lair-related forms of 'a thing laid down'; whole layer as an emphatic measure phrase is modern everyday English."
+            "historicalEvolution": "Whole comes from Old English hāl, \"healthy, unhurt\" (related to heal); the sense \"entire, complete\" developed in Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðə sɪˈlɑːntroʊ ə hoʊl ˈleɪər/",
-          "fastIpa": "/ðə sɪˈlɑntroʊ ə hoʊl ˈleɪər/",
-          "carefulSpeakerGuide": "the ci-LAN-tro / a WHOLE LAY-er",
+          "slowIpa": "/ðə sɪˈlɑntroʊ | ə ˈhoʊl ˈleɪər/",
+          "fastIpa": "/ðə səˈlɑntroʊ | ə ˈhoʊl ˈleɪɚ/",
+          "carefulSpeakerGuide": "the ci-LAN-tro / a WHOLE LAY-er!",
           "fastSpeechFeatures": [
-            "The weakens to /ðə/ and a to /ə/; the outrage concentrates in whole layer."
+            "\"cilantro\": the first vowel weakens to schwa, [səˈlɑntroʊ].",
+            "\"layer\": the final syllable is an r-colored vowel, [ˈleɪɚ], sometimes nearly one syllable, [lɛɚ].",
+            "\"whole\": dark l at the end, [hoʊɫ]."
           ],
-          "intonationAndChunking": "The ciLANtro — / a WHOLE LAYer ↗ — a dash of suspension, then the quantifying punch.",
-          "keyDifference": "Careful speech names the herb clearly; fluent delivery rushes past it to land on whole layer, the true scandal."
+          "intonationAndChunking": "The ciLANtro ↘ / a WHOLE LAYer! ↘ — two groups separated by the dash; the second is louder and higher, with the strongest stress on WHOLE.",
+          "keyDifference": "Careful speech gives \"ci-\" a clear [ɪ] and \"layer\" two syllables; excited speech weakens the first syllable of \"cilantro\" and squeezes \"layer.\""
         },
-        "naturalSpeechIpa": "/ðə sɪˈlɑntroʊ ə hoʊl ˈleɪər/",
         "grammar": {
-          "structure": "A noun phrase (the cilantro) completed by an appositive fragment (a whole layer) after a dash, standing as one exclamatory utterance with the verb ellipted.",
+          "structure": "Verbless exclamation: noun phrase \"The cilantro\" + dash + appositive noun phrase \"a whole layer\" describing it.",
           "points": [
             {
-              "label": "Appositive fragment after a dash",
-              "excerpt": "The cilantro — a whole layer",
-              "explanation": "The dash lets her correct her own sentence mid-flight: the cilantro was not the whole story, its quantity was. The appositive a whole layer re-specifies the noun phrase, and the missing verb (there is / look at) is supplied by her stare into the box."
+              "label": "Verbless exclamation",
+              "excerpt": "a whole layer",
+              "explanation": "Instead of a full clause (\"There's a whole layer of cilantro!\"), the speaker names the thing, then blurts out the shocking detail. This mirrors how people react in real time."
+            },
+            {
+              "label": "Definite article for a known referent",
+              "excerpt": "The cilantro",
+              "explanation": "\"The\" points to the cilantro she can see on her food right now, the one she had asked them to leave out."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: an open takeout container on a kitchen table completely covered edge to edge with a dense layer of fresh green cilantro leaves, a young woman's hand holding the lid back in horror, bright daylight, close shot."
+        "imagePrompt": "Photorealistic 16:9 overhead close-up of an opened takeout container of noodles completely covered by a thick layer of chopped fresh cilantro, with a young woman's hands holding the lid aside in dismay; soft natural daylight on a wooden table. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə səˈlɑntroʊ | ə ˈhoʊl ˈleɪɚ/"
       }
     },
     {
@@ -293,456 +302,455 @@
       "text": "I said no cilantro.",
       "sourceText": "I said no cilantry",
       "speaker": "Betty",
-      "ipa": "/aɪ sɛd noʊ sɪˈlɑntroʊ/",
+      "ipa": "/aɪ ˈsɛd ˈnoʊ səˈlɑntroʊ/",
       "image": "rednote/betty-ep56/05.webp",
       "sourcePanels": [
         6
       ],
       "focus": "no cilantro",
       "analysis": {
-        "translation": "我说了不要香菜。",
+        "translation": "我都说了不要香菜。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — I said no cilantro is the natural complaint formula: I said invokes the original order as evidence. The caption misspells the herb a second time — “I said no cilantry” — and the correction is the same: cilantro. The platform subtitle track silently normalizes both misspellings to cilantro, but the burned-in caption is the record, and it is wrong twice.",
+          "explanation": "Yes — natural and typical of American speech; \"no cilantro\" is exactly how Americans phrase a food order request, and \"cilantro\" is the American word.",
           "evidence": [
-            "I said + the original words is how Americans quote their own prior instruction back at a business.",
-            "No + food item is the ordering formula (no cilantro, no onions, no ice) — the phrase she is quoting is her own order line."
+            "\"no\" + ingredient is the standard way to order something left out (\"no onions,\" \"no ice\").",
+            "\"I said...\" in the past tense complains that a clear instruction was ignored.",
+            "\"cilantro\" is American; a British speaker would say \"no coriander.\""
           ]
         },
         "terms": [
           {
-            "term": "I said",
-            "chinese": "我（当时）说了",
-            "ipa": "/aɪ sɛd/",
-            "originalMeaning": "A self-quotation frame: the speaker cites her own earlier words as proof, shifting the dispute from taste to the record.",
+            "term": "I said no (something)",
+            "chinese": "我都说了不要……",
+            "ipa": "/aɪ ˈsɛd ˈnoʊ/",
+            "originalMeaning": "A complaint that you clearly asked for something to be left out and were ignored; here, the cilantro she had asked them to omit.",
             "synonyms": [
-              "I told them",
-              "I specifically asked"
+              "I asked for no",
+              "I specifically said no"
             ],
             "antonyms": [
-              "I forgot to mention",
-              "I never said"
+              "I asked for extra"
             ],
             "examples": [
-              "I said no nuts — my son is allergic.",
-              "I said Friday, not Thursday."
+              "I said no ice, but my soda is full of it.",
+              "I said no pickles — can you remake this?"
             ],
-            "historicalEvolution": "Said is the past of say (Old English secgan); I said as an evidence-invoking frame is a staple of complaint calls."
-          },
-          {
-            "term": "no cilantro",
-            "chinese": "不要香菜",
-            "ipa": "/noʊ sɪˈlɑntroʊ/",
-            "originalMeaning": "The order-formula negation: no before a food noun means 'exclude this ingredient entirely' — the exact instruction the kitchen ignored.",
-            "synonyms": [
-              "without cilantro",
-              "hold the cilantro"
-            ],
-            "antonyms": [
-              "extra cilantro",
-              "cilantro on top"
-            ],
-            "examples": [
-              "One burrito, no cilantro, please.",
-              "She wrote 'no cilantro' in the order notes."
-            ],
-            "historicalEvolution": "Hold the X and no X are the two standard American order-exclusion formulas, both from diner shorthand."
+            "historicalEvolution": "Said is the past tense of say (Old English secgan); the pattern \"no + noun\" for ordering without an item is ordinary modern restaurant English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ sɛd noʊ sɪˈlɑːntroʊ/",
-          "fastIpa": "/aɪ sɛd noʊ sɪˈlɑntroʊ/",
+          "slowIpa": "/aɪ ˈsɛd ˈnoʊ sɪˈlɑntroʊ/",
+          "fastIpa": "/aɪ ˈsɛd ˈnoʊ səˈlɑntroʊ/",
           "carefulSpeakerGuide": "I SAID / NO ci-LAN-tro",
           "fastSpeechFeatures": [
-            "Said and no carry the argument; cilantro lands last as the exhibit."
+            "\"said no\": the /d/ is unreleased before /n/, [ˈsɛd̚ ˈnoʊ].",
+            "\"cilantro\": the first vowel weakens to schwa, [səˈlɑntroʊ]."
           ],
-          "intonationAndChunking": "I SAID no ciLANtro ↘ — the fall of a customer reading the record aloud.",
-          "keyDifference": "Careful speech might expand this to I said I didn't want cilantro; the fluent complaint keeps the quoted order fragment, which is punchier."
+          "intonationAndChunking": "I SAID / NO cilantro. ↘ — two groups; the strongest stress is on NO, with a falling end.",
+          "keyDifference": "Careful speech releases the /d/ of \"said\"; fluent speech holds it unreleased, and the irritation is carried by the heavy stress on NO."
         },
-        "naturalSpeechIpa": "/aɪ sɛd noʊ sɪˈlɑntroʊ/",
         "grammar": {
-          "structure": "One independent clause: subject I + past verb said + quoted fragment no cilantro as its complement — her original order line embedded as direct speech without quotation marks.",
+          "structure": "Main clause \"I said\" + object \"no cilantro\" (a reported instruction in its shortest form).",
           "points": [
             {
-              "label": "Embedded self-quotation",
-              "excerpt": "I said no cilantro",
-              "explanation": "What follows said is not a that-clause but the verbatim order formula itself. Quoting the exact words matters legally and rhetorically: no cilantro was the instruction, so the error is the kitchen's, demonstrably."
+              "label": "Reported instruction as noun phrase",
+              "excerpt": "said no cilantro",
+              "explanation": "Instead of \"I said not to put cilantro in it,\" the speaker reports the instruction in the order-ticket form \"no cilantro\". This is shorter and stresses that the request was simple."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: a young woman at home holding a phone to her ear with one hand and pointing at an open takeout container full of cilantro with the other, indignant, kitchen daylight, medium shot."
+        "imagePrompt": "Photorealistic 16:9 medium shot of an annoyed young woman at her kitchen table holding a phone to her ear, frowning and pointing at an open takeout container heaped with cilantro; natural daylight from a nearby window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈsɛd ˈnoʊ səˈlɑntroʊ/"
       }
     },
     {
       "id": "06",
       "text": "Just pick them out.",
       "speaker": "Clerk",
-      "ipa": "/dʒʌst pɪk ðəm aʊt/",
+      "ipa": "/dʒʌs ˈpɪk əm ˈaʊt/",
       "image": "rednote/betty-ep56/06.webp",
       "sourcePanels": [
         7
       ],
       "focus": "pick them out",
       "analysis": {
-        "translation": "挑出来不就行了。",
+        "translation": "你自己挑出来不就行了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — Just pick them out is natural American English and perfectly terrible customer service: just minimizes the labor, and pick out is the right phrasal verb for removing pieces one by one. The clerk offers it as if a layer of cilantro were three stray leaves.",
+          "status": "not_american",
+          "explanation": "No — \"pick out\" and \"just\" are perfectly natural, but \"cilantro\" is a non-count noun, so Americans say \"Just pick it out.\" \"Them\" only works if the speaker is thinking of the individual leaves.",
           "evidence": [
-            "Just + imperative is the standard minimizing frame (just ignore it, just restart it).",
-            "Pick out with a plural pronoun — pick them out — is the natural form; the pronoun must sit inside the phrasal verb."
+            "\"cilantro\" is uncountable in American English, so the pronoun is \"it\": \"Just pick it out.\"",
+            "\"them\" would fit a count noun (\"the onions,\" \"the olives\"), which is likely transferred from Chinese with no count/non-count distinction.",
+            "\"Just\" + imperative minimizes the request, implying it's no big deal, which makes the reply sound dismissive."
           ]
         },
         "terms": [
           {
             "term": "pick out",
-            "chinese": "挑出来；拣出来",
-            "ipa": "/pɪk aʊt/",
-            "originalMeaning": "To remove selected items one by one from a mixture; here, to extract every cilantro leaf from a finished dish by hand — the labor the clerk is casually assigning.",
+            "chinese": "挑出来",
+            "ipa": "/ˌpɪk ˈaʊt/",
+            "originalMeaning": "To remove particular things from a mixture by hand; also, to choose one from a group. Here, removing the cilantro from the food.",
             "synonyms": [
               "pick off",
-              "fish out",
-              "remove one by one"
+              "remove",
+              "take out"
             ],
             "antonyms": [
-              "mix in",
-              "leave in"
+              "add",
+              "put in"
             ],
             "examples": [
-              "Pick out the burnt pieces before serving.",
-              "She picked the raisins out of her muffin."
+              "My son picks out all the mushrooms before he eats his pizza.",
+              "Can you help me pick out a gift for my mom?"
             ],
-            "historicalEvolution": "Pick is of uncertain origin (perhaps Middle Dutch); pick out as selective removal is a long-established phrasal verb."
+            "historicalEvolution": "Pick (Middle English piken, \"to pierce, pluck\") + out; \"pick out\" in both the \"remove\" and \"choose\" senses dates from at least the 1500s."
           },
           {
-            "term": "just",
-            "chinese": "就……就行了（轻描淡写）",
+            "term": "just (with an imperative)",
+            "chinese": "就……（轻描淡写）",
             "ipa": "/dʒʌst/",
-            "originalMeaning": "In imperatives, just shrinks the task: it frames the requested labor as trivial, which is exactly what makes the clerk's line so maddening.",
+            "originalMeaning": "Used before an imperative to make an action sound simple or minor; it can sound reassuring or, as here, dismissive.",
             "synonyms": [
               "simply",
-              "all you have to do is"
+              "only"
             ],
-            "antonyms": [
-              "go to the trouble of",
-              "laboriously"
-            ],
+            "antonyms": [],
             "examples": [
-              "Just refresh the page.",
-              "If it's cold, just microwave it."
+              "Just text me when you get there.",
+              "Just ignore him — he's trying to get a reaction."
             ],
-            "historicalEvolution": "Just is from Latin iustus, 'right, fair'; the minimizing adverb sense ('merely') developed in Middle English."
+            "historicalEvolution": "From Latin justus, \"right, exact\"; the adverb meaning \"exactly\" grew into \"merely, simply\" by the 1600s–1700s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/dʒʌst pɪk ðɛm aʊt/",
-          "fastIpa": "/dʒʌst pɪk ðəm aʊt/",
-          "carefulSpeakerGuide": "JUST PICK them OUT",
+          "slowIpa": "/ˈdʒʌst ˈpɪk ðəm ˈaʊt/",
+          "fastIpa": "/dʒʌs ˈpɪk əm ˈaʊt/",
+          "carefulSpeakerGuide": "just PICK them OUT",
           "fastSpeechFeatures": [
-            "Them reduces to /ðəm/ inside the phrasal verb; out takes the final stress."
+            "\"just pick\": the /t/ of \"just\" drops before /p/, [dʒʌs ˈpɪk].",
+            "\"them\": weak form without /ð/, [əm], linked to \"pick\": [ˈpɪkəm].",
+            "\"out\": the final /t/ is unreleased or a glottal stop."
           ],
-          "intonationAndChunking": "JUST pick them OUT ↘ — breezy, dismissive, a shrug you can hear.",
-          "keyDifference": "Careful speech pronounces them in full; fluent delivery tucks it inside pick them out as one chunk."
+          "intonationAndChunking": "just PICK them OUT. ↘ — one thought group; stress on PICK and OUT, falling flatly to sound offhand.",
+          "keyDifference": "Careful speech says \"just pick them out\" word by word; fluent speech gives \"jus pick'em out,\" with \"them\" shrinking to \"'em.\""
         },
-        "naturalSpeechIpa": "/dʒʌst pɪk ðəm aʊt/",
         "grammar": {
-          "structure": "One imperative clause: minimizer just + phrasal verb pick out + pronoun object them placed between verb and particle.",
+          "structure": "Imperative clause: adverb \"Just\" + phrasal verb \"pick ... out\" with the pronoun object \"them\" placed between verb and particle.",
           "points": [
             {
-              "label": "Pronoun inside a separable phrasal verb",
+              "label": "Separable phrasal verb with pronoun object",
               "excerpt": "pick them out",
-              "explanation": "With pronoun objects, the particle must follow: pick them out, never *pick out them. The clerk's grammar is flawless — it is the service that fails, a contrast the next card's echo throws into relief."
+              "explanation": "With a pronoun object, the pronoun must go between the verb and the particle (\"pick it out,\" not \"pick out it\"). With a noun, either order works (\"pick out the cilantro\" or \"pick the cilantro out\")."
+            },
+            {
+              "label": "Pronoun agreement with a non-count noun",
+              "excerpt": "them",
+              "explanation": "\"Them\" refers back to \"cilantro,\" which is uncountable and normally takes \"it.\" Use \"them\" only for count nouns such as \"the leaves.\""
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: a young woman listening on the phone with a flat stare, chopsticks poised over a takeout container buried in cilantro, kitchen daylight, medium close shot."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a bored-looking restaurant worker in an apron leaning on a counter, holding a phone to his ear and shrugging, with a busy takeout kitchen softly blurred behind him; natural fluorescent and window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dʒʌs ˈpɪk əm ˈaʊt/"
       }
     },
     {
       "id": "07",
       "text": "Pick them out?",
       "speaker": "Betty",
-      "ipa": "/pɪk ðəm aʊt/",
+      "ipa": "/ˈpɪkəm ˈaʊt/",
       "image": "rednote/betty-ep56/07.webp",
       "sourcePanels": [
         8
       ],
       "focus": "Pick them out",
       "analysis": {
-        "translation": "挑出来？（让我自己挑出来？）",
+        "translation": "挑出来？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — she repeats the clerk's exact words back as a rising question, the same echo device as Overreacting? in the leash episode: identical wording, reversed force. The words are the clerk's; the disbelief is hers.",
+          "status": "not_american",
+          "explanation": "No — the echo-question form is completely natural, but because it repeats the clerk's \"them\" for non-count \"cilantro,\" an American would say \"Pick it out?\"",
           "evidence": [
-            "Echo questions quote the previous speaker verbatim — paraphrasing would break the device.",
-            "Capitalized here as a sentence-initial fragment, Pick matches the text's own sentence case."
+            "Repeating the other person's words as a question (\"Pick it out?\") is a natural way to show outrage.",
+            "\"cilantro\" is uncountable, so the pronoun is \"it\" in American English.",
+            "The bare echo, with no subject, signals that she finds the suggestion absurd."
           ]
         },
         "terms": [
           {
             "term": "pick out",
-            "chinese": "挑出来；拣出来",
-            "ipa": "/pɪk aʊt/",
-            "originalMeaning": "Quoted, not used: she holds the clerk's instruction up to the light. The echo asks 'did you really just say that?' without adding a word.",
+            "chinese": "挑出来",
+            "ipa": "/ˌpɪk ˈaʊt/",
+            "originalMeaning": "To remove particular pieces from a mixture by hand; repeated as a question here, it rejects the clerk's suggestion as ridiculous.",
             "synonyms": [
-              "remove one by one",
-              "fish out"
+              "pick off",
+              "remove"
             ],
             "antonyms": [
-              "mix in",
-              "leave in"
+              "add",
+              "sprinkle on"
             ],
             "examples": [
-              "'Pick them out?' she said, staring at a salad full of onions.",
-              "Pick them out? There are hundreds."
+              "She picked out the raisins and left them on the side of her plate.",
+              "It took me ten minutes to pick out all the bones from the fish."
             ],
-            "historicalEvolution": "Echoic quotation as protest is the same device as the Overreacting? card — this series teaches it twice because real arguments run on it."
+            "historicalEvolution": "Pick + out, in use in the \"remove by hand\" sense since at least the 1500s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/pɪk ðɛm aʊt/",
-          "fastIpa": "/pɪk ðəm aʊt/",
-          "carefulSpeakerGuide": "PICK them OUT",
+          "slowIpa": "/ˈpɪk ðəm ˈaʊt/",
+          "fastIpa": "/ˈpɪkəm ˈaʊt/",
+          "carefulSpeakerGuide": "PICK them OUT?",
           "fastSpeechFeatures": [
-            "Them stays reduced as in the clerk's line — the quotation preserves even the rhythm."
+            "\"Pick them\": the weak form [əm] links to the /k/, [ˈpɪkəm].",
+            "\"out\": rising and drawn out, with the /t/ unreleased."
           ],
-          "intonationAndChunking": "PICK them OUT ↗ — a sharp incredulous rise.",
-          "keyDifference": "Segments identical to the clerk's delivery; only the rising melody converts instruction into protest."
+          "intonationAndChunking": "PICK them OUT? ↗ — one group with a steep rise toward OUT, expressing incredulity.",
+          "keyDifference": "Careful speech separates the three words; fluent indignant speech merges \"pick'em\" and puts a big upward swoop on OUT."
         },
-        "naturalSpeechIpa": "/pɪk ðəm aʊt/",
         "grammar": {
-          "structure": "A phrasal-verb fragment reissued as an echo question: verb pick + pronoun them + particle out, with the imperative force of the original converted by intonation into a challenge.",
+          "structure": "Echo question repeating the imperative \"pick them out\" from the previous line, with rising intonation.",
           "points": [
             {
-              "label": "Echo question of a phrasal verb",
-              "excerpt": "Pick them out?",
-              "explanation": "Nothing is rephrased and nothing added: repetition plus rising intonation is the complete grammar of the protest. The question mark asks the clerk to own his sentence — which he declines to do in the lines that follow."
+              "label": "Echo question",
+              "excerpt": "Pick them out",
+              "explanation": "The speaker repeats the clerk's command word for word as a question to challenge it. Rising intonation turns it into a question without any change in word order."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: a young woman holding chopsticks over a takeout container, already teasing cilantro leaves aside to reveal the food beneath, staring at her phone in disbelief, kitchen daylight, medium close shot."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young woman at home on the phone, staring in disbelief at a fork holding a clump of cilantro lifted from a heavily topped takeout bowl; natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpɪkəm ˈaʊt/"
       }
     },
     {
       "id": "08",
       "text": "The whole thing smells.",
       "speaker": "Betty",
-      "ipa": "/ðə hoʊl θɪŋ smɛlz/",
+      "ipa": "/ðə ˈhoʊl θɪŋ ˈsmɛlz/",
       "image": "rednote/betty-ep56/08.webp",
       "sourcePanels": [
         9
       ],
       "focus": "The whole thing",
       "analysis": {
-        "translation": "整个东西都串味了。",
+        "translation": "整份都是那股味儿了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — The whole thing smells is complete and natural as it stands: in American English, smell used alone, with no like-phrase, means 'smells bad'. The caption is cut off at this point — the implied like cilantro never appears on screen — but nothing is missing grammatically, and the card keeps the sentence exactly as captioned.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; \"smells\" with no complement means \"smells bad,\" and \"the whole thing\" is the everyday way to say \"all of it.\"",
           "evidence": [
-            "Bare smells (the milk smells, this smells) defaults to a bad smell in American speech; a good smell needs smells good or smells like roses.",
-            "The whole thing is the everyday way to indict an entire dish rather than one part of it."
+            "Intransitive \"smell\" with no adjective conventionally means \"smell bad\" (\"This milk smells\").",
+            "\"the whole thing\" is common casual English for \"the entire dish.\"",
+            "Here it implies the cilantro's smell has spread through all the food, so picking it out won't help."
           ]
         },
         "terms": [
           {
             "term": "the whole thing",
-            "chinese": "整个东西；全份（食物）",
-            "ipa": "/ðə hoʊl θɪŋ/",
-            "originalMeaning": "The entirety of the item under discussion, treated as one indivisible unit; here it argues the dish is contaminated throughout, not garnished on top.",
+            "chinese": "整个；整份",
+            "ipa": "/ðə ˈhoʊl ˈθɪŋ/",
+            "originalMeaning": "Everything, all of something, used casually for an object or situation; here, the entire meal.",
             "synonyms": [
               "all of it",
-              "the entire dish"
+              "the entire thing",
+              "everything"
             ],
             "antonyms": [
-              "one bite",
-              "the top layer"
+              "part of it",
+              "just a bit"
             ],
             "examples": [
-              "Just throw the whole thing out.",
-              "The whole thing took ten minutes."
+              "I watched the whole thing in one night.",
+              "The whole thing was a misunderstanding."
             ],
-            "historicalEvolution": "Whole is Old English hal, 'sound, entire'; the whole thing as a totality formula is modern conversational English."
+            "historicalEvolution": "A transparent combination of whole and thing, both Old English words; it is a long-standing casual phrase."
           },
           {
-            "term": "smells",
-            "chinese": "有（难闻的）气味",
-            "ipa": "/smɛlz/",
-            "originalMeaning": "Third-person present of smell used absolutely: with no complement, it conventionally means the odor is bad. The unfinished like cilantro would only have named what the nose already knows.",
+            "term": "smell (intransitive)",
+            "chinese": "有异味；发臭",
+            "ipa": "/smɛl/",
+            "originalMeaning": "To have an odor; used without a describing word, it means to have an unpleasant smell. Here, the cilantro smell has spread through the food.",
             "synonyms": [
-              "stinks",
-              "reeks"
+              "stink",
+              "reek"
             ],
             "antonyms": [
-              "smells fresh",
-              "has no smell"
+              "smell good",
+              "smell fresh"
             ],
             "examples": [
-              "The fridge smells — something died in there.",
-              "This towel smells; wash it again."
+              "Take out the trash — the kitchen smells.",
+              "My gym bag really smells after a week."
             ],
-            "historicalEvolution": "Smell is of uncertain origin (perhaps Old English smelian); the absolute bad-odor sense is a settled conversational implicature."
+            "historicalEvolution": "Of uncertain origin, first recorded in Middle English; the use without a complement to mean \"smell bad\" is also old."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðə hoʊl θɪŋ smɛlz/",
-          "fastIpa": "/ðə hoʊl θɪŋ smɛlz/",
-          "carefulSpeakerGuide": "The WHOLE THING SMELLS",
+          "slowIpa": "/ðə ˈhoʊl ˈθɪŋ ˈsmɛlz/",
+          "fastIpa": "/ðə ˈhoʊl θɪŋ ˈsmɛlz/",
+          "carefulSpeakerGuide": "the WHOLE THING / SMELLS",
           "fastSpeechFeatures": [
-            "Every content word is stressed; there is almost nothing to reduce in this short sentence."
+            "\"whole\": dark l, [hoʊɫ], sometimes vocalized slightly.",
+            "\"thing smells\": the /ŋ/ moves straight into /s/ with no pause.",
+            "\"smells\": final /lz/ cluster, both consonants voiced."
           ],
-          "intonationAndChunking": "The WHOLE thing SMELLS ↘ — a verdict that falls on smells.",
-          "keyDifference": "Careful and fluent delivery coincide; the sentence is already three heavy beats."
+          "intonationAndChunking": "The WHOLE thing / SMELLS. ↘ — stress on WHOLE and SMELLS, falling at the end; the focus is SMELLS.",
+          "keyDifference": "Careful speech gives \"thing\" its own stress; fluent speech subordinates it so WHOLE and SMELLS carry the emphasis."
         },
-        "naturalSpeechIpa": "/ðə hoʊl θɪŋ smɛlz/",
         "grammar": {
-          "structure": "One independent clause in the present simple: subject noun phrase the whole thing + intransitive verb smells, with the optional like-complement never supplied.",
+          "structure": "Single main clause: subject noun phrase \"The whole thing\" + intransitive verb \"smells\".",
           "points": [
             {
-              "label": "Absolute use of smell",
-              "excerpt": "The whole thing smells",
-              "explanation": "Smell can take a like-phrase (smells like cilantro) or an adjective (smells bad), but bare smells is not incomplete — convention fills the gap with 'badly'. The cut-off caption is therefore a presentational accident, not a grammatical one: the sentence she needed was already finished."
+              "label": "Intransitive \"smell\" meaning \"smell bad\"",
+              "excerpt": "smells",
+              "explanation": "\"Smell\" usually takes an adjective (\"smells good\"). With nothing after it, it conventionally means \"smells bad,\" so no extra word is needed."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: a young woman leaning away from an open takeout container, nose wrinkled, waving one hand in front of her face, kitchen daylight, medium close shot."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young woman holding a takeout container at arm's length and wrinkling her nose in disgust while holding her phone in the other hand; the food beneath is thick with cilantro; soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈhoʊl θɪŋ ˈsmɛlz/"
       }
     },
     {
       "id": "09",
       "text": "Not my problem.",
       "speaker": "Clerk",
-      "ipa": "/nɑt maɪ ˈprɑbləm/",
+      "ipa": "/ˈnɑʔ mə ˈprɑbləm/",
       "image": "rednote/betty-ep56/09.webp",
       "sourcePanels": [
         10
       ],
       "focus": "my problem",
       "analysis": {
-        "translation": "不关我事。",
+        "translation": "那不关我的事。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — Not my problem is the fixed American formula of refused responsibility: a verbless fragment with it's ellipted, and the flat period makes it colder than any full sentence would be.",
+          "status": "shared",
+          "explanation": "Yes — a common, curt fixed expression in American and British English, often heard as rude when said by someone in customer service.",
           "evidence": [
-            "Not my problem is a set phrase — the answer of hotlines, landlords, and clerks everywhere in the US.",
-            "The possessive does the boundary work: my problem versus your problem is the whole dispute."
+            "\"Not my problem\" is a clipped form of \"That's not my problem,\" a way to refuse responsibility.",
+            "Dropping \"That's\" makes it sound even more dismissive.",
+            "A related phrase is \"Not my job.\""
           ]
         },
         "terms": [
           {
             "term": "not my problem",
-            "chinese": "不关我事；不是我的问题",
-            "ipa": "/nɑt maɪ ˈprɑbləm/",
-            "originalMeaning": "A refusal formula disclaiming ownership of a trouble: the problem exists, but it is assigned to the other party.",
+            "chinese": "不关我的事",
+            "ipa": "/ˈnɑt maɪ ˈprɑbləm/",
+            "originalMeaning": "A dismissive phrase meaning that the speaker is not responsible for an issue and won't deal with it; here, the clerk refuses to take responsibility.",
             "synonyms": [
               "not my concern",
-              "not my responsibility",
-              "your problem"
+              "not my job",
+              "that's on you"
             ],
             "antonyms": [
-              "my fault",
-              "I'll fix it"
+              "I'll take care of it",
+              "my bad"
             ],
             "examples": [
-              "The pipes burst? Not my problem, call the landlord.",
-              "'Not my problem,' he said, and hung up."
+              "\"The printer's jammed again.\" \"Not my problem — call IT.\"",
+              "If you miss the bus, that's not my problem."
             ],
-            "historicalEvolution": "Problem is from Greek problema, 'a thing thrown forward'; not my problem as a refusal formula is 20th-century American."
+            "historicalEvolution": "A transparent phrase built from problem (from Greek problēma, \"something put forward\"); its use as a stock brush-off is modern colloquial English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/nɑt maɪ ˈprɑːbləm/",
-          "fastIpa": "/nɑt maɪ ˈprɑbləm/",
-          "carefulSpeakerGuide": "NOT MY PROB-lem",
+          "slowIpa": "/ˈnɑt maɪ ˈprɑbləm/",
+          "fastIpa": "/ˈnɑʔ mə ˈprɑbləm/",
+          "carefulSpeakerGuide": "NOT my PROB-lem",
           "fastSpeechFeatures": [
-            "Three beats, no reduction; the coldness is in the even delivery."
+            "\"Not my\": the /t/ becomes a glottal stop before /m/, [ˈnɑʔ].",
+            "\"my\": often weakened to [mə] in a dismissive delivery.",
+            "\"problem\": second syllable reduced to [bləm]."
           ],
-          "intonationAndChunking": "NOT my PROBlem ↘ — a flat, closed fall: case dismissed.",
-          "keyDifference": "Careful speech might restore It's not my problem; the fluent fragment is colder precisely because it bothers with less."
+          "intonationAndChunking": "NOT my PROBlem. ↘ — one group; stress on NOT and PROB, with a flat, bored fall.",
+          "keyDifference": "Careful speech has a clear /t/ and full \"my\"; casual speech has a glottal stop and \"muh,\" which sounds more dismissive."
         },
-        "naturalSpeechIpa": "/nɑt maɪ ˈprɑbləm/",
         "grammar": {
-          "structure": "A verbless fragment standing as a complete utterance: negator not + possessive noun phrase my problem, with subject and copula (it's) ellipted.",
+          "structure": "Verbless fragment: negator \"Not\" + noun phrase \"my problem\", standing for \"That's not my problem.\"",
           "points": [
             {
-              "label": "Ellipted copula in a refusal fragment",
+              "label": "Ellipsis of subject and verb",
               "excerpt": "Not my problem",
-              "explanation": "The full form is It's not my problem. Dropping it's leaves the refusal itself as the entire message — the same fragment economy as Not your problem? next, where she hands the formula back."
+              "explanation": "\"That's\" is dropped; the bare negated noun phrase is a common clipped pattern (\"Not my fault,\" \"Not today\"). The clipping makes it sound brusque."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: a young woman holding a phone away from her ear, staring at it in outrage after being brushed off, takeout container untouched beside her, kitchen daylight, medium close shot."
+        "imagePrompt": "Photorealistic 16:9 medium shot of an indifferent young restaurant clerk in an apron, phone pinned to his ear, examining his fingernails at a takeout counter while orders pile up behind him; natural kitchen and window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈnɑʔ mə ˈprɑbləm/"
       }
     },
     {
       "id": "10",
       "text": "Not your problem?",
       "speaker": "Betty",
-      "ipa": "/nɑt jʊr ˈprɑbləm/",
+      "ipa": "/ˈnɑtʃɚ ˈprɑbləm/",
       "image": "rednote/betty-ep56/10.webp",
       "sourcePanels": [
         11
       ],
       "focus": "your problem",
       "analysis": {
-        "translation": "不关你事？",
+        "translation": "不关你的事？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the third echo in this short episode: she returns the clerk's formula with only the possessive changed, my to your, and a rising question mark. The minimal edit is the accusation — the problem was made by his kitchen.",
+          "status": "shared",
+          "explanation": "Yes — a natural echo question in any variety; flipping \"my\" to \"your\" throws the clerk's own words back at him in outrage.",
           "evidence": [
-            "Changing only the possessive in an echo is the sharpest form of the device: everything else stays quoted.",
-            "Your problem in her mouth is sarcastic quotation, not agreement."
+            "Echoing with the pronoun changed (\"my\" → \"your\") is the normal way to repeat what someone said back to them.",
+            "The rising intonation turns it into an indignant challenge, not a real question.",
+            "A fuller version would be \"It's not your problem?\""
           ]
         },
         "terms": [
           {
             "term": "not your problem",
-            "chinese": "不关你事（反问复诵）",
-            "ipa": "/nɑt jʊr ˈprɑbləm/",
-            "originalMeaning": "The clerk's refusal quoted back at him: the phrase now exposes the dodge instead of performing it.",
+            "chinese": "不关你的事",
+            "ipa": "/ˈnɑt jʊr ˈprɑbləm/",
+            "originalMeaning": "Repeating the dismissive \"not my problem\" with the pronoun shifted; as an echo question it challenges the other person's refusal of responsibility.",
             "synonyms": [
-              "not your concern (echoed)",
-              "your responsibility, actually"
+              "you don't think it's your job?",
+              "you don't care?"
             ],
             "antonyms": [
-              "my problem",
-              "I'll handle it"
+              "your fault",
+              "your responsibility"
             ],
             "examples": [
-              "'Not your problem?' she repeated. 'You made it.'",
-              "Not your problem? Then whose is it?"
+              "\"Your package got lost.\" \"Not your problem? You're the delivery company!\"",
+              "Don't worry about the bill; it's not your problem."
             ],
-            "historicalEvolution": "The my-to-your possessive swap in echo questions is the minimal-pair protest of English argument — compare Not my problem in the previous card."
+            "historicalEvolution": "A transparent noun phrase; see \"not my problem,\" a modern colloquial brush-off."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/nɑt jʊːr ˈprɑːbləm/",
-          "fastIpa": "/nɑt jʊr ˈprɑbləm/",
-          "carefulSpeakerGuide": "NOT YOUR PROB-lem",
+          "slowIpa": "/ˈnɑt ˈjʊr ˈprɑbləm/",
+          "fastIpa": "/ˈnɑtʃɚ ˈprɑbləm/",
+          "carefulSpeakerGuide": "NOT YOUR PROB-lem?",
           "fastSpeechFeatures": [
-            "Your lightens to /jʊr/ in the fluent run, keeping the quotation's rhythm intact."
+            "\"Not your\": /t/ + /j/ merge into [tʃ], giving [ˈnɑtʃɚ].",
+            "\"your\": unstressed and weakened to [jɚ] or [ɚ] after the merger.",
+            "\"problem\": rising pitch on the final syllable."
           ],
-          "intonationAndChunking": "NOT your PROBlem ↗ — rising disbelief over the clerk's exact words.",
-          "keyDifference": "Segments match the clerk's line; the possessive swap and the rise do all the work."
+          "intonationAndChunking": "NOT YOUR PROBlem? ↗ — one group; strong stress on YOUR (the contrast with \"my\") and a sharp rise at the end.",
+          "keyDifference": "Careful speech keeps \"not\" and \"your\" separate; fluent speech fuses them into \"notcher,\" though here YOUR can stay stressed and full for contrast."
         },
-        "naturalSpeechIpa": "/nɑt jʊr ˈprɑbləm/",
         "grammar": {
-          "structure": "The same verbless fragment as the previous sentence — not + possessive noun phrase — reissued as an echo question with the possessive switched from my to your.",
+          "structure": "Echo question: verbless fragment \"Not your problem\" repeated from the previous line with the possessive changed and rising intonation.",
           "points": [
             {
-              "label": "Possessive swap in an echo",
-              "excerpt": "Not your problem?",
-              "explanation": "An echo question normally repeats wording exactly; here the single forced change, my to your, is the grammar of quotation itself (pronouns shift with the speaker). Keeping everything else identical spotlights that one word — ownership — as the entire argument."
+              "label": "Echo question with pronoun shift",
+              "excerpt": "Not your problem",
+              "explanation": "When repeating someone's words back to them, \"my\" becomes \"your\" because the speaker changes. Rising intonation makes it a challenge rather than a statement."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: a young woman gripping her phone, eyebrows raised in incredulous anger, repeating the clerk's words back, takeout container pushed aside, kitchen daylight, medium close shot."
+        "imagePrompt": "Photorealistic 16:9 close-up of an outraged young woman at her kitchen table pressing her phone to her ear with wide eyes and raised eyebrows, an open takeout container full of cilantro in front of her; natural daylight from a side window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈnɑtʃɚ ˈprɑbləm/"
       }
     },
     {
       "id": "11",
       "text": "I am not eating this.",
       "speaker": "Betty",
-      "ipa": "/aɪm nɑt ˈitɪŋ ðɪs/",
+      "ipa": "/aɪ ˈæm ˈnɑʔ ˈiɾɪn ˈðɪs/",
       "image": "rednote/betty-ep56/11.webp",
       "sourcePanels": [
         12,
@@ -750,131 +758,141 @@
       ],
       "focus": "eating this",
       "analysis": {
-        "translation": "这个我不吃。",
+        "translation": "这玩意儿我不吃了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — I am not eating this is the natural refusal, and the full uncontracted am not gives it a formal, final weight (I'm not eating this would be the casual version). The caption splits the sentence across two states — a flash-frame “I am not”, then “eating this” — merged here into the one sentence, pictured at the completing frame.",
+          "status": "shared",
+          "explanation": "Yes — natural English everywhere; the uncontracted \"I am not\" adds emphasis and finality, where neutral speech would say \"I'm not eating this.\"",
           "evidence": [
-            "Am not written out in full is a deliberate firmness device in speech and captions alike.",
-            "Eating this — with this pointing at the dish — is how Americans refuse food in front of them (compare I'm not touching this)."
+            "The present progressive \"am not eating\" states a firm refusal about the immediate future.",
+            "Not contracting (\"I am not\") is a normal way to stress a refusal in speech.",
+            "\"this\" points to the food in front of her, sounding a bit disgusted."
           ]
         },
         "terms": [
           {
-            "term": "not eating this",
-            "chinese": "（这个）不吃",
-            "ipa": "/nɑt ˈitɪŋ ðɪs/",
-            "originalMeaning": "A refusal of the specific food present, not of eating in general: this pins the refusal to the contaminated dish on the table.",
+            "term": "I am not (doing something)",
+            "chinese": "我才不……",
+            "ipa": "/aɪ ˈæm ˈnɑt/",
+            "originalMeaning": "An emphatic refusal using the present progressive for a decided future action; here, she refuses to eat the food.",
             "synonyms": [
-              "not touching this",
-              "not having any of this"
+              "I refuse to",
+              "no way am I",
+              "I won't"
             ],
             "antonyms": [
-              "eating this",
-              "finishing this"
+              "I'll gladly",
+              "I'm happy to"
             ],
             "examples": [
-              "The milk's expired — I'm not eating this.",
-              "He pushed the plate away: 'I am not eating this.'"
+              "I am not driving four hours just for one meeting.",
+              "I am not doing the dishes again tonight."
             ],
-            "historicalEvolution": "This as a deictic for the item at hand is Old English; the refusal formula I'm not eating this is modern table English."
+            "historicalEvolution": "Uses the present progressive for a planned future action, a pattern established in English by the 1600s–1700s; the uncontracted form for emphasis is ordinary modern usage."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ æm nɑt ˈiːtɪŋ ðɪs/",
-          "fastIpa": "/aɪm nɑt ˈitɪŋ ðɪs/",
-          "carefulSpeakerGuide": "I am NOT EAT-ing this",
+          "slowIpa": "/aɪ ˈæm ˈnɑt ˈiɾɪŋ ˈðɪs/",
+          "fastIpa": "/aɪ ˈæm ˈnɑʔ ˈiɾɪn ˈðɪs/",
+          "carefulSpeakerGuide": "I AM NOT / EAT-ing THIS",
           "fastSpeechFeatures": [
-            "In fluent speech I am compresses toward /aɪm/ even when the caption writes it out; the written fullness signals resolve, the stress on not delivers it."
+            "\"eating\": the /t/ between vowels becomes a flap, [ˈiɾɪŋ] or casually [ˈiɾɪn].",
+            "\"not eating\": the /t/ of \"not\" becomes a glottal stop before the vowel in emphatic speech, [ˈnɑʔ ˈiɾɪn].",
+            "\"I am\": stays uncontracted, with \"am\" fully stressed [æm]."
           ],
-          "intonationAndChunking": "I am NOT EAting THIS ↘ — a final fall on this: that dish, never.",
-          "keyDifference": "Careful speech honors the full I am; fluent delivery compresses it but keeps not and this at full weight — the refusal survives either way."
+          "intonationAndChunking": "I AM NOT / EATing THIS. ↘ — heavy stress on AM or NOT, a final fall on THIS; the focus is the refusal.",
+          "keyDifference": "Careful speech has a clear /t/ in both \"not\" and \"eating\"; fluent speech flaps \"eating\" and cuts \"not\" short, while keeping \"am\" strong for emphasis."
         },
-        "naturalSpeechIpa": "/aɪm nɑt ˈitɪŋ ðɪs/",
         "grammar": {
-          "structure": "One independent clause in the present progressive negative: subject I + am not + gerund-participle eating + demonstrative object this. Two caption halves — I am not / eating this — form this single clause.",
+          "structure": "Single main clause: subject \"I\" + auxiliary \"am\" + negator \"not\" + present participle \"eating\" + object \"this\".",
           "points": [
             {
-              "label": "Progressive negative as a standing refusal",
-              "excerpt": "I am not eating this",
-              "explanation": "The progressive negative refuses an action in the present scene rather than a habit: not I don't eat this (a general rule) but I am not eating this — this plate, tonight. The demonstrative this completes the pointing gesture the grammar makes."
+              "label": "Present progressive for a firm decision",
+              "excerpt": "am not eating",
+              "explanation": "The progressive here expresses a decision about the immediate future. It is stronger than \"I won't eat this\" because it presents the refusal as already in effect."
+            },
+            {
+              "label": "Uncontracted auxiliary for emphasis",
+              "excerpt": "I am not",
+              "explanation": "Using \"am\" instead of \"I'm\" puts stress on the auxiliary and makes the refusal sound final."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: a young woman pushing a takeout container firmly away across the table and closing its lid, arms crossed, phone call over, kitchen daylight, medium shot."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman at her kitchen table firmly pushing away an open takeout container heaped with cilantro, arms crossed, a phone face-down beside it; natural afternoon light through a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈæm ˈnɑʔ ˈiɾɪn ˈðɪs/"
       }
     },
     {
       "id": "12",
       "text": "Ugh.",
       "speaker": "Betty",
-      "ipa": "/ʌx/",
+      "ipa": "/ʌɡ/",
       "image": "rednote/betty-ep56/12.webp",
       "sourcePanels": [
         15
       ],
       "focus": "Ugh",
       "analysis": {
-        "translation": "唉（嫌弃又无奈）。",
+        "translation": "唉，烦死了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — Ugh is the universal American interjection of disgust and weary defeat, here standing alone after she hangs up and collapses: the whole complaint call compressed into one syllable.",
+          "status": "shared",
+          "explanation": "Yes — a natural interjection in American and British English that expresses disgust, frustration, or annoyance.",
           "evidence": [
-            "Ugh covers both disgust (the cilantro) and exasperation (the clerk) in a single grunt — context decides, and here both apply.",
-            "As a caption it is spelled ugh, the standard written form of the sound."
+            "\"Ugh\" is the standard written and spoken sound for frustration or disgust.",
+            "It is very common in casual American speech, especially among younger speakers.",
+            "Here it vents frustration with the whole situation, not with a specific person."
           ]
         },
         "terms": [
           {
             "term": "ugh",
-            "chinese": "唉；呃（嫌弃、无奈）",
-            "ipa": "/ʌx/",
-            "originalMeaning": "A guttural interjection expressing disgust, frustration, or exhausted surrender; alone as a sentence it delivers the emotional summary of the episode.",
+            "chinese": "唉；呃（烦躁、恶心）",
+            "ipa": "/ʌɡ/",
+            "originalMeaning": "An interjection expressing disgust, annoyance, or exasperation; here, frustration after the clerk refuses to help.",
             "synonyms": [
-              "yuck",
-              "gross",
-              "I give up"
+              "ew",
+              "argh",
+              "gross"
             ],
             "antonyms": [
-              "yum",
-              "finally"
+              "yay",
+              "yum"
             ],
             "examples": [
-              "Ugh, Mondays.",
-              "She opened the fridge — ugh, the milk again."
+              "Ugh, I left my lunch on the kitchen counter again.",
+              "Ugh, Monday already?"
             ],
-            "historicalEvolution": "Ugh is an imitative grunt first recorded in the 17th century for a cough-like sound; the disgust sense is its modern primary use."
+            "historicalEvolution": "An imitative spelling of a grunt of disgust, recorded from the 1700s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ʌx/",
-          "fastIpa": "/ʌx/",
+          "slowIpa": "/ʌɡ/",
+          "fastIpa": "/ʌɡ/",
           "carefulSpeakerGuide": "UGH",
           "fastSpeechFeatures": [
-            "One guttural syllable ending in a fricative scrape; nothing exists to reduce."
+            "\"Ugh\": often a drawn-out [ʌː] with the /ɡ/ barely released or replaced by a breathy ending, [ʌːh]."
           ],
-          "intonationAndChunking": "UGH ↘ — a low, falling groan.",
-          "keyDifference": "One sound, one delivery: careful and fluent forms are the same grunt."
+          "intonationAndChunking": "UGH. ↘ — one syllable, starting fairly high and falling with a sigh.",
+          "keyDifference": "A careful reading pronounces a clear /ɡ/; a real \"ugh\" is a groan, long and falling, with little or no /ɡ/."
         },
-        "naturalSpeechIpa": "/ʌx/",
         "grammar": {
-          "structure": "A pure interjection standing as a complete utterance — no clause, no grammar beyond the sound itself and its punctuation.",
+          "structure": "Single interjection functioning as a complete utterance.",
           "points": [
             {
-              "label": "Interjection as a complete turn",
+              "label": "Interjection",
               "excerpt": "Ugh",
-              "explanation": "Interjections are the one word class that needs no syntax at all: ugh comments on the entire preceding episode — the cilantro, the clerk, the hunger — and its period closes the call's story before the final line opens the hunger coda."
+              "explanation": "An interjection stands alone, outside sentence structure, and expresses emotion directly; here it signals giving up in frustration."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: a young woman collapsed back on a living-room couch, one arm draped over her eyes, the closed takeout container abandoned on the coffee table, late-afternoon light, wide shot."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a frustrated young woman slumping back in her chair at home, head tilted back and hands over her face, an untouched takeout container of cilantro-covered noodles on the table; soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʌɡ/"
       }
     },
     {
       "id": "13",
       "text": "I will just starve.",
       "speaker": "Betty",
-      "ipa": "/aɪl dʒʌst stɑrv/",
+      "ipa": "/aɪ wɪl dʒʌs ˈstɑrv/",
       "image": "rednote/betty-ep56/13.webp",
       "sourcePanels": [
         16,
@@ -882,77 +900,78 @@
       ],
       "focus": "starve",
       "analysis": {
-        "translation": "我干脆饿着算了。",
+        "translation": "那我饿着好了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — I will just starve is natural, melodramatic American surrender: just marks starving as the path of least resistance, and starve is comic hyperbole for skipping one meal. The caption splits it — “I will just”, then “starve” — merged here, pictured at the final frame.",
+          "status": "shared",
+          "explanation": "Yes — understood and grammatical, but in casual speech Americans almost always contract it: \"I'll just starve,\" often with \"then\" or \"Guess I'll just starve.\" The full \"I will\" sounds stiff here.",
           "evidence": [
-            "I'll just starve is a stock line of dramatic self-pity after a ruined meal.",
-            "Will (rather than going to) states a decision made on the spot — the surrender is chosen, not predicted."
+            "\"starve\" is used hyperbolically for \"go hungry for a while,\" common in American and British speech.",
+            "\"just\" adds resignation: \"I'll simply do without.\"",
+            "Uncontracted \"I will\" in a sulky, offhand remark sounds bookish; \"I'll\" is the natural form."
           ]
         },
         "terms": [
           {
             "term": "starve",
-            "chinese": "饿死；饿着",
+            "chinese": "挨饿；饿死",
             "ipa": "/stɑrv/",
-            "originalMeaning": "Literally to suffer or die from hunger; in everyday hyperbole, to go hungry for a meal. Nobody here is in danger — the exaggeration is the joke and the protest.",
+            "originalMeaning": "Literally, to suffer or die from lack of food; in everyday speech, often an exaggeration for being very hungry or going without a meal. Here, she would rather go hungry than eat the food.",
             "synonyms": [
               "go hungry",
-              "skip dinner"
+              "skip the meal",
+              "go without"
             ],
             "antonyms": [
-              "feast",
-              "eat well"
+              "eat",
+              "stuff yourself"
             ],
             "examples": [
-              "If the restaurant's closed, I'll just starve.",
-              "We starved until the pizza finally came."
+              "I'm starving — can we stop for food?",
+              "If you don't like dinner, you can starve, as far as I'm concerned."
             ],
-            "historicalEvolution": "Starve is Old English steorfan, 'to die' generally; it narrowed to death by hunger (or cold) and now serves mostly as hyperbole."
+            "historicalEvolution": "From Old English steorfan, \"to die\" (any death); the narrower sense \"die from hunger\" developed in the 1500s, and the casual \"be very hungry\" later."
           },
           {
-            "term": "just",
-            "chinese": "干脆；索性",
-            "ipa": "/dʒʌst/",
-            "originalMeaning": "In surrender formulas just marks the chosen option as the simplest available: no reordering, no cooking, no more arguing — just hunger.",
+            "term": "I'll just (do something)",
+            "chinese": "那我就……好了",
+            "ipa": "/aɪl ˈdʒʌst/",
+            "originalMeaning": "Used to announce a simple, often resigned or sarcastic decision; here, a sulky choice to go without food.",
             "synonyms": [
-              "simply",
-              "might as well"
+              "I guess I'll",
+              "fine, I'll"
             ],
-            "antonyms": [
-              "go to the trouble of",
-              "bother to"
-            ],
+            "antonyms": [],
             "examples": [
-              "Fine, I'll just walk home.",
-              "If nobody's cooking, I'll just starve."
+              "Fine, I'll just do it myself.",
+              "If nobody's coming, I'll just go home."
             ],
-            "historicalEvolution": "The resigning just of I'll just… is the minimizing adverb turned inward — the same word the clerk used against her in Just pick them out."
+            "historicalEvolution": "Will expressing intention plus just in the sense \"simply,\" common in modern spoken English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ wɪl dʒʌst stɑːrv/",
-          "fastIpa": "/aɪl dʒʌst stɑrv/",
-          "carefulSpeakerGuide": "I will JUST STARVE",
+          "slowIpa": "/aɪ ˈwɪl ˈdʒʌst ˈstɑrv/",
+          "fastIpa": "/aɪ wɪl dʒʌs ˈstɑrv/",
+          "carefulSpeakerGuide": "I WILL / just STARVE",
           "fastSpeechFeatures": [
-            "I will contracts to /aɪl/ in the fluent run; just and starve carry the melodrama."
+            "\"just starve\": the /t/ of \"just\" drops before /st/, [dʒʌs ˈstɑrv].",
+            "\"will\": dark l at the end, [wɪɫ].",
+            "\"starve\": rhotic [ɑr] with a voiced final /v/."
           ],
-          "intonationAndChunking": "I'll JUST STARVE ↘ — an operatic fall: tragedy over one lunch.",
-          "keyDifference": "Careful speech writes out I will, as the caption does; fluent delivery contracts it and leans theatrically on starve."
+          "intonationAndChunking": "I will just STARVE. ↘ — one group; a resigned fall with the focus on STARVE.",
+          "keyDifference": "Careful speech separates \"I will\" and releases the /t/ in \"just\"; fluent speech drops the /t/ and, in most speakers' mouths, would contract \"I will\" to \"I'll.\""
         },
-        "naturalSpeechIpa": "/aɪl dʒʌst stɑrv/",
         "grammar": {
-          "structure": "One independent clause: subject I + modal will + minimizer just + bare verb starve, intransitive. Two caption halves — I will just / starve — form this single clause.",
+          "structure": "Single main clause: subject \"I\" + modal \"will\" + adverb \"just\" + intransitive verb \"starve\".",
           "points": [
             {
-              "label": "Will of on-the-spot decision + just",
+              "label": "\"Will\" for a spontaneous decision",
               "excerpt": "I will just starve",
-              "explanation": "Will here is volitional, announcing a decision made at this moment, and just frames the decision as the minimal-effort option. Starve is intransitive — no object, no plan, just the state she elects — which is the grammar of giving up."
+              "explanation": "\"Will\" expresses a decision made at the moment of speaking. \"Just\" adds resignation. In speech the contracted \"I'll\" is usual; the full form sounds deliberate or stiff."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: a young woman sprawled dramatically on a living-room couch, stomach clutched with both hands, staring at the ceiling in theatrical hunger, the closed takeout container on the coffee table, soft evening light, wide shot."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a sulking young woman lying on a couch hugging a cushion, ignoring a closed takeout container on the coffee table, with an exaggerated resigned pout; warm natural evening light from a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ wɪl dʒʌs ˈstɑrv/"
       }
     }
   ]

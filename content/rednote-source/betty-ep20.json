@@ -13,7 +13,7 @@
       "id": "01",
       "text": "I'm trying to peel this bag open, but the friction is just not there.",
       "speaker": "Betty",
-      "ipa": "/aɪm ˈtraɪɪŋ tə pil ðɪs bæɡ ˈoʊpən bət ðə ˈfrɪkʃən ɪz dʒʌst nɑt ðɛr/",
+      "ipa": "/əm ˈtraɪɪn tə ˈpil ðɪs ˈbæɡ ˈoʊpən | bəʔ ðə ˈfrɪkʃən z ˈdʒʌs ˈnɑʔ ˈðɛr/",
       "image": "rednote/betty-ep20/01.webp",
       "sourcePanels": [
         1,
@@ -21,109 +21,100 @@
       ],
       "focus": "peel this bag open",
       "analysis": {
-        "translation": "我想把这个袋子撕开，可就是一点摩擦力都没有。",
+        "translation": "我想把这袋子撕开，可就是一点摩擦力都没有。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the on-screen caption splits one spoken sentence across two caption states; joined, it is natural American complaint speech, with peel open as the creator's own pinned teaching phrase and 'just not there' as a typical understated verdict.",
+          "status": "shared",
+          "explanation": "Yes — natural casual English, though \"the friction is just not there\" is a playful, slightly technical choice; the everyday American wording is \"I can't get a grip on it.\"",
           "evidence": [
-            "“Peel … open” is the natural American verb for separating the sealed lips of a plastic bag (the creator pinned it as the episode's teaching point).",
-            "“The friction is just not there” uses the spoken idiom of something 'not being there' to mean a needed quality is absent."
+            "\"peel this bag open\" is idiomatic for pulling apart a sealed seam, as on a snack or zip bag.",
+            "\"is just not there\" is a common casual frame (\"the motivation is just not there\") meaning something is lacking.",
+            "\"friction\" is a physics word; using it about your fingers sounds jokingly scientific rather than neutral.",
+            "\"I'm trying to ..., but ...\" is the standard way to narrate a struggle in progress."
           ]
         },
         "terms": [
           {
-            "term": "peel open",
-            "chinese": "撕开；剥开（封口）",
-            "ipa": "/pil ˈoʊpən/",
-            "originalMeaning": "To separate and pull back the sealed edges of a bag or packet; peel originally means stripping off skin or rind, and open marks the resulting state.",
+            "term": "peel something open",
+            "chinese": "把……撕开",
+            "ipa": "/ˈpil ˈsʌmθɪŋ ˈoʊpən/",
+            "originalMeaning": "To open something by pulling apart a sealed edge or layer, the way you peel a lid or a seam; here, separating the bag's sealed top.",
             "synonyms": [
               "pull open",
-              "pry open"
+              "tear open",
+              "rip open"
             ],
             "antonyms": [
-              "seal shut",
-              "press closed"
+              "seal",
+              "reseal"
             ],
             "examples": [
-              "Use both thumbs to peel the pouch open.",
-              "He peeled the envelope open along the edge."
+              "Peel the yogurt lid open slowly so it doesn't splash.",
+              "She peeled the envelope open with her thumbnail."
             ],
-            "historicalEvolution": "Peel comes from Latin pilare, 'to strip of hair', via French; its extension from fruit skins to seals, lids, and stickers is a modern everyday broadening."
+            "historicalEvolution": "\"peel\" comes via French from Latin pilare \"to strip of hair\"; the resultative pattern verb + object + \"open\" (pry it open, rip it open) is a long-standing English construction."
           },
           {
-            "term": "friction",
-            "chinese": "摩擦力",
-            "ipa": "/ˈfrɪkʃən/",
-            "originalMeaning": "The grip produced when two surfaces rub or press together; without it, her dry fingers slide uselessly over the plastic.",
+            "term": "the friction is just not there",
+            "chinese": "就是没有摩擦力",
+            "ipa": "/ðə ˈfrɪkʃən ɪz ˈdʒʌst ˈnɑt ˈðɛr/",
+            "originalMeaning": "\"Friction\" is the resistance that lets surfaces grip instead of slide; with \"is just not there,\" the line jokingly says her fingers can't get any grip on the plastic.",
             "synonyms": [
-              "grip",
-              "traction"
+              "I can't get a grip",
+              "my fingers keep slipping",
+              "there's no grip"
             ],
             "antonyms": [
-              "slipperiness",
-              "smoothness"
+              "I've got a good grip"
             ],
             "examples": [
-              "Wet hands have no friction on the jar lid.",
-              "These shoes have extra friction for icy sidewalks."
+              "These new tires feel great, but on ice the traction just isn't there.",
+              "I wanted to go to the gym tonight, but the motivation is just not there."
             ],
-            "historicalEvolution": "From Latin frictio, 'a rubbing', from fricare 'to rub'; the physics term entered ordinary speech for any situation where grip or resistance is missing."
-          },
-          {
-            "term": "just not there",
-            "chinese": "就是没有；根本不存在",
-            "ipa": "/dʒʌst nɑt ðɛr/",
-            "originalMeaning": "A spoken verdict that a needed quality or feeling is simply absent; just adds resignation, and there points at the situation rather than a place.",
-            "synonyms": [
-              "simply not there",
-              "nowhere to be found"
-            ],
-            "antonyms": [
-              "right there",
-              "plenty of it"
-            ],
-            "examples": [
-              "I tried to feel excited, but the energy was just not there.",
-              "The flavor is fine, but the heat is just not there."
-            ],
-            "historicalEvolution": "There has served as a dummy 'existence' pointer since Old English (compare there is); the evaluative 'not there' for missing qualities is a 20th-century conversational extension."
+            "historicalEvolution": "\"friction\" comes from Latin frictio \"rubbing\"; the casual frame \"X is just not there\" for something lacking is a modern conversational pattern."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm ˈtraɪɪŋ tu pil ðɪs bæɡ ˈoʊpən bʌt ðə ˈfrɪkʃən ɪz dʒʌst nɑt ðɛr/",
-          "fastIpa": "/aɪm ˈtraɪɪŋ tə pil ðɪs bæɡ ˈoʊpən bət ðə ˈfrɪkʃən ɪz dʒʌst nɑt ðɛr/",
-          "carefulSpeakerGuide": "I'm TRY-ing to PEEL this BAG O-pen / but the FRIC-tion is just NOT THERE",
+          "slowIpa": "/aɪm ˈtraɪɪŋ tu ˈpil ˈðɪs ˈbæɡ ˈoʊpən | bət ðə ˈfrɪkʃən ɪz ˈdʒʌst ˈnɑt ˈðɛr/",
+          "fastIpa": "/əm ˈtraɪɪn tə ˈpil ðɪs ˈbæɡ ˈoʊpən | bəʔ ðə ˈfrɪkʃən z ˈdʒʌs ˈnɑʔ ˈðɛr/",
+          "carefulSpeakerGuide": "I'm TRY-ing to PEEL this bag O-pen / but the FRIC-tion is JUST NOT THERE",
           "fastSpeechFeatures": [
-            "“to” before peel reduces to /tə/, and “but” weakens to /bət/ at the clause join.",
-            "“trying to” compresses toward /ˈtraɪɪŋtə/ in the fluent version."
+            "\"trying to\": -ing becomes /ɪn/ and \"to\" weakens to /tə/.",
+            "\"but the\": the /t/ of \"but\" becomes a glottal stop before /ð/.",
+            "\"friction is\": \"is\" reduces to /z/ after the noun.",
+            "\"just not\": the /t/ of \"just\" drops between consonants, /ˈdʒʌs ˈnɑʔ/."
           ],
-          "intonationAndChunking": "I'm trying to PEEL this bag Open ↗ / but the FRICtion is just not THERE ↘ — the effort rises, then the verdict falls.",
-          "keyDifference": "Careful delivery pronounces but in full and pauses at the comma; fluent delivery weakens but and runs the contrast in one breath."
+          "intonationAndChunking": "I'm trying to PEEL this bag OPEN ↗ / but the FRICTION ↘ / is just NOT THERE ↘ — focus on \"not there\", the complaint.",
+          "keyDifference": "Carefully, \"just not\" keeps both /t/s and \"is\" is full; fluently it becomes \"the friction's jus' no' there\" with dropped and glottalized /t/s."
         },
-        "naturalSpeechIpa": "/aɪm ˈtraɪɪŋ tə pil ðɪs bæɡ ˈoʊpən bət ðə ˈfrɪkʃən ɪz dʒʌst nɑt ðɛr/",
         "grammar": {
-          "structure": "Two clauses joined by but: a progressive main clause (I'm trying to peel this bag open) and a present-tense verdict clause (the friction is just not there). The burned-in captions split this one sentence into two states, which are merged here.",
+          "structure": "Main clause (I'm trying to peel this bag open) + coordinating \"but\" + main clause (the friction is just not there).",
           "points": [
             {
-              "label": "Resultative open",
-              "excerpt": "peel this bag open",
-              "explanation": "Peel takes the object this bag plus the result word open: the action (peeling) and its result (the bag ends up open) are packed into one verb phrase. Compare paint the door red, push the window open."
+              "label": "Present progressive + infinitive of attempt",
+              "excerpt": "I'm trying to peel",
+              "explanation": "\"try to\" + verb describes an attempt that may fail; the progressive shows it is happening right now."
             },
             {
-              "label": "Contrastive but-clause",
-              "excerpt": "but the friction is just not there",
-              "explanation": "But coordinates a second full clause that cancels the expectation set up by the first: effort in clause one, missing condition in clause two. Just softens not there into a resigned understatement rather than a flat denial."
+              "label": "Resultative object complement",
+              "excerpt": "peel this bag open",
+              "explanation": "The adjective \"open\" after the object names the intended result of peeling; compare \"pry the lid off.\""
+            },
+            {
+              "label": "Emphatic \"just\" with negation",
+              "excerpt": "is just not there",
+              "explanation": "\"just\" intensifies the negative (\"simply not\"); placing \"just\" before \"not\" is stronger than \"isn't there.\""
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, natural indoor light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a frustrated young woman in a kitchen using both thumbs to try to peel apart the sealed top of a clear plastic zip bag, close-up on her hands."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a young woman's hands straining to pull apart the sealed top of a glossy plastic snack bag, fingers slipping on the seam, her frustrated face softly out of focus behind, bright kitchen daylight; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text, packaging blank.",
+        "naturalSpeechIpa": "/əm ˈtraɪɪn tə ˈpil ðɪs ˈbæɡ ˈoʊpən | bəʔ ðə ˈfrɪkʃən z ˈdʒʌs ˈnɑʔ ˈðɛr/"
       }
     },
     {
       "id": "02",
       "text": "I even licked my fingers for extra grip, but it's completely slipping.",
       "speaker": "Betty",
-      "ipa": "/aɪ ˈivən lɪkt maɪ ˈfɪŋɡərz fər ˈɛkstrə ɡrɪp bət ɪts kəmˈplitli ˈslɪpɪŋ/",
+      "ipa": "/aɪ ˈivən ˈlɪkt mə ˈfɪŋɡɚz fɚ ˈɛkstrə ˈɡrɪp | bəɾɪts kəmˈplitli ˈslɪpɪn/",
       "image": "rednote/betty-ep20/02.webp",
       "sourcePanels": [
         3,
@@ -131,256 +122,271 @@
       ],
       "focus": "extra grip",
       "analysis": {
-        "translation": "我甚至舔了舔手指想增加抓力，可它还是滑得根本抓不住。",
+        "translation": "我还特意舔了舔手指想抓牢点，结果还是一个劲儿地打滑。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — licking your fingers for grip is a universally recognized American life hack (counting money, turning pages, opening bags), and the sentence reports it in plain, natural past-tense speech. The caption again splits one sentence across two states, merged here.",
+          "status": "not_american",
+          "explanation": "No — the first half is natural, but \"it's completely slipping\" mislabels what slips; Americans would say \"but my fingers keep slipping\" or \"but it's still too slippery.\"",
           "evidence": [
-            "“Licked my fingers for extra grip” names a real, familiar trick; the purpose phrase for extra grip is idiomatic American phrasing.",
-            "“It's completely slipping” uses the progressive to complain about an ongoing, uncontrollable process."
+            "\"I even licked my fingers for extra grip\" is idiomatic: \"for extra grip\" is a common purpose phrase.",
+            "\"it's completely slipping\" makes the bag the thing that slips; the natural complaint is about the fingers: \"my fingers keep slipping.\"",
+            "\"completely\" is an odd intensifier with ongoing \"slipping\"; \"keep slipping\" or \"still slipping\" expresses the repeated failure.",
+            "Natural American version: \"I even licked my fingers for a better grip, but they keep slipping.\""
           ]
         },
         "terms": [
           {
-            "term": "lick one's fingers",
-            "chinese": "舔手指",
-            "ipa": "/lɪk wʌnz ˈfɪŋɡərz/",
-            "originalMeaning": "To wet your fingertips with your tongue, done here not for taste but to add moisture so the fingers can grip smooth plastic.",
-            "synonyms": [
-              "wet one's fingers",
-              "moisten one's fingertips"
-            ],
-            "antonyms": [],
-            "examples": [
-              "She licked her fingers to turn the page.",
-              "Lick your fingers before you count the bills."
-            ],
-            "historicalEvolution": "Lick is Old English liccian, 'to pass the tongue over'; the grip trick is old household knowledge, long applied to counting paper money and turning book pages."
-          },
-          {
             "term": "extra grip",
-            "chinese": "额外的抓地力",
-            "ipa": "/ˈɛkstrə ɡrɪp/",
-            "originalMeaning": "Additional holding power between fingers and surface; grip is the firm hold itself, and extra marks it as more than the fingers naturally have.",
+            "chinese": "更好的抓力",
+            "ipa": "/ˈɛkstrə ˈɡrɪp/",
+            "originalMeaning": "Additional ability to hold something firmly without slipping; here, why she licked her fingers.",
             "synonyms": [
-              "better traction",
+              "a better grip",
+              "more traction",
               "a firmer hold"
             ],
             "antonyms": [
-              "no grip",
-              "a slippery hold"
+              "slipperiness",
+              "a loose grip"
             ],
             "examples": [
-              "Gloves with rubber dots give you extra grip.",
-              "Wipe the jar dry for extra grip before twisting."
+              "Rock climbers use chalk on their hands for extra grip.",
+              "I wrapped tape around the bat handle for extra grip."
             ],
-            "historicalEvolution": "Grip is Old English gripe, 'a grasp'; the product-and-sports sense of traction (tire grip, grip strength) spread in the 20th century and fed back into everyday phrases like this one."
+            "historicalEvolution": "\"grip\" goes back to Old English gripe \"grasp\"; the noun sense \"ability to hold without slipping\" is long established, and \"extra grip\" is a common modern collocation, especially in product descriptions."
           },
           {
-            "term": "slipping",
-            "chinese": "一直打滑；抓不住地滑",
-            "ipa": "/ˈslɪpɪŋ/",
-            "originalMeaning": "Sliding uncontrollably instead of holding; in the progressive it describes a process that keeps happening despite her efforts.",
+            "term": "keep slipping",
+            "chinese": "一直打滑",
+            "ipa": "/ˈkip ˈslɪpɪŋ/",
+            "originalMeaning": "To slide out of position again and again; the natural wording for what her fingers are doing, which the line expresses less naturally as \"it's completely slipping.\"",
             "synonyms": [
-              "sliding",
-              "skidding"
+              "keep sliding",
+              "won't hold"
             ],
             "antonyms": [
-              "holding",
-              "sticking"
+              "hold firm",
+              "stay put"
             ],
             "examples": [
-              "The bag keeps slipping out of my hands.",
-              "Careful, the ladder is slipping."
+              "My glasses keep slipping down my nose when I sweat.",
+              "The rug keeps slipping on the hardwood floor."
             ],
-            "historicalEvolution": "Slip is Middle English, probably from Middle Low German slippen, 'to glide'; the progressive 'keeps slipping' use for frustrating loss of control is standard modern speech."
+            "historicalEvolution": "\"slip\" is probably from Middle Low German slippen; \"keep + -ing\" for repeated action developed in Early Modern English."
+          },
+          {
+            "term": "even",
+            "chinese": "甚至；连……都",
+            "ipa": "/ˈivən/",
+            "originalMeaning": "A focusing adverb marking something as more extreme or surprising than expected; here, licking her fingers is the desperate extra step she took.",
+            "synonyms": [
+              "actually",
+              "went so far as to"
+            ],
+            "antonyms": [
+              "didn't even"
+            ],
+            "examples": [
+              "I even set three alarms, and I still overslept.",
+              "She even brought homemade cookies for the whole office."
+            ],
+            "historicalEvolution": "From Old English efen \"level, equal\"; the focusing-adverb sense \"to a surprising degree\" developed in Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ ˈivən lɪkt maɪ ˈfɪŋɡərz fɔr ˈɛkstrə ɡrɪp bʌt ɪts kəmˈplitli ˈslɪpɪŋ/",
-          "fastIpa": "/aɪ ˈivən lɪkt maɪ ˈfɪŋɡərz fər ˈɛkstrə ɡrɪp bət ɪts kəmˈplitli ˈslɪpɪŋ/",
-          "carefulSpeakerGuide": "I E-ven LICKED my FIN-gers / for EX-tra GRIP / but it's com-PLETE-ly SLIP-ping",
+          "slowIpa": "/aɪ ˈivən ˈlɪkt maɪ ˈfɪŋɡɚz fɚ ˈɛkstrə ˈɡrɪp | bət ɪts kəmˈplitli ˈslɪpɪŋ/",
+          "fastIpa": "/aɪ ˈivən ˈlɪkt mə ˈfɪŋɡɚz fɚ ˈɛkstrə ˈɡrɪp | bəɾɪts kəmˈplitli ˈslɪpɪn/",
+          "carefulSpeakerGuide": "i EV-en LICKED my FIN-gers / for EX-tra GRIP / but it's com-PLETE-ly SLIP-ping",
           "fastSpeechFeatures": [
-            "“for” reduces to /fər/ and “but” to /bət/ in the fluent run.",
-            "“licked my” links with the /t/ of licked gliding into my without a pause."
+            "\"licked my\": /kt/ cluster stays, with the /t/ unreleased before /m/.",
+            "\"for\": weakens to /fɚ/.",
+            "\"but it's\": the /t/ of \"but\" flaps before the vowel, /bəɾɪts/.",
+            "\"slipping\": -ing reduces to /ɪn/."
           ],
-          "intonationAndChunking": "I even LICKED my fingers for extra GRIP ↗ / but it's completely SLIPping ↘ — the proud trick rises, the failure falls.",
-          "keyDifference": "Careful speech separates the purpose phrase with a pause; fluent speech weakens for and but and drives straight to the stressed verdict slipping."
+          "intonationAndChunking": "I EVEN licked my fingers ↗ / for extra GRIP ↗ / but it's COMPLETELY SLIPPING ↘ — focus on \"even\" (her effort) and \"slipping\" (the failure).",
+          "keyDifference": "Carefully, \"but it's\" has a clear /t/ and \"for\" is full /fɔr/; fluently \"but it's\" becomes \"buh-dits\" and \"for\" is a quick /fɚ/."
         },
-        "naturalSpeechIpa": "/aɪ ˈivən lɪkt maɪ ˈfɪŋɡərz fər ˈɛkstrə ɡrɪp bət ɪts kəmˈplitli ˈslɪpɪŋ/",
         "grammar": {
-          "structure": "Two clauses joined by but: a past-tense report with a purpose phrase (I even licked my fingers for extra grip) and a progressive complaint clause (it's completely slipping). The burned-in captions split this one sentence into two states, merged here.",
+          "structure": "Main clause (I even licked my fingers) + purpose prepositional phrase (for extra grip) + coordinating \"but\" + main clause (it's completely slipping).",
           "points": [
             {
-              "label": "Purpose phrase with for",
+              "label": "Focusing adverb",
+              "excerpt": "I even licked",
+              "explanation": "\"even\" sits before the verb and marks the action as an extreme measure; placed elsewhere it would focus a different word."
+            },
+            {
+              "label": "Prepositional phrase of purpose",
               "excerpt": "for extra grip",
-              "explanation": "For + noun phrase states the goal of the action: she licked her fingers in order to get extra grip. English prefers this compact for-phrase over a full in-order-to clause in everyday speech."
+              "explanation": "\"for\" + noun gives the reason for the action; \"to get extra grip\" is the equivalent infinitive."
             },
             {
-              "label": "Scalar even",
-              "excerpt": "I even licked my fingers",
-              "explanation": "Even marks the action as the extreme end of a scale of efforts — she went as far as licking her fingers. Without even, the sentence merely reports; with it, the sentence complains."
-            },
-            {
-              "label": "Progressive of an uncontrolled process",
+              "label": "Present progressive",
               "excerpt": "it's completely slipping",
-              "explanation": "The present progressive presents slipping as ongoing and out of the speaker's control; the simple present it slips would sound like a general fact instead of a live frustration."
+              "explanation": "The progressive describes what is happening right now; \"it\" vaguely refers to the bag or the grip, which is why \"my fingers keep slipping\" is clearer."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, natural indoor light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a young woman at a kitchen table holding a plastic bag, fingertips raised to her mouth, about to lick them for grip, with a comically determined expression."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a young woman licking her fingertip while holding a sealed glossy plastic bag in her other hand, determined squint, kitchen counter in soft focus, bright natural daylight; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text, packaging blank.",
+        "naturalSpeechIpa": "/aɪ ˈivən ˈlɪkt mə ˈfɪŋɡɚz fɚ ˈɛkstrə ˈɡrɪp | bəɾɪts kəmˈplitli ˈslɪpɪn/"
       }
     },
     {
       "id": "03",
       "text": "Fine, I'll just tear it apart.",
       "speaker": "Betty",
-      "ipa": "/faɪn aɪl dʒʌst tɛr ɪt əˈpɑrt/",
+      "ipa": "/ˈfaɪn | əl dʒəs ˈtɛrɪɾəˈpɑrt/",
       "image": "rednote/betty-ep20/03.webp",
       "sourcePanels": [
         5
       ],
       "focus": "tear it apart",
       "analysis": {
-        "translation": "好吧，我干脆把它撕开。",
+        "translation": "行吧，我直接把它撕烂。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — sentence-initial “Fine,” as a concession and the phrasal verb tear apart are both everyday American choices; this is the moment gentle methods are abandoned.",
+          "status": "not_american",
+          "explanation": "No — for opening a package Americans say \"Fine, I'll just rip it open\" or \"tear it open\"; \"tear it apart\" means ripping it to pieces, which works only as deliberate exaggeration.",
           "evidence": [
-            "“Fine” at the start of a sentence, with a pause after it, conventionally means 'okay, have it that way' in American speech.",
-            "“Tear it apart” is the natural verb for ripping packaging open by force."
+            "\"Fine,\" as a sentence opener is a natural, slightly exasperated concession.",
+            "\"I'll just\" is idiomatic for a blunt, simple fallback plan.",
+            "\"tear it apart\" means destroy into pieces (also \"criticize harshly\"); the goal here is only to open the bag, which is \"tear it open.\""
           ]
         },
         "terms": [
           {
             "term": "tear apart",
-            "chinese": "撕开；扯碎",
-            "ipa": "/tɛr əˈpɑrt/",
-            "originalMeaning": "To pull something into pieces or force it open by ripping; here, to rip the bag's seal open after peeling failed. Apart marks the pieces ending up separated.",
+            "chinese": "撕碎；撕烂",
+            "ipa": "/ˈtɛr əˈpɑrt/",
+            "originalMeaning": "To rip something into pieces; figuratively, to criticize harshly or to cause great emotional pain. Here it overstates her plan, which is really to tear the bag open.",
             "synonyms": [
-              "rip apart",
-              "tear open"
+              "rip to pieces",
+              "shred",
+              "rip apart"
             ],
             "antonyms": [
-              "piece together",
-              "seal up"
+              "put together",
+              "piece together"
             ],
             "examples": [
-              "Just tear the box apart if the tape won't budge.",
-              "The dog tore the package apart in seconds."
+              "The puppy tore apart my slippers while I was at work.",
+              "The critics tore the movie apart in their reviews."
             ],
-            "historicalEvolution": "Tear is Old English teran, 'to rend'; separable phrasal verbs with apart (pull apart, take apart) became the standard way to express separation by force in modern English."
+            "historicalEvolution": "\"tear\" is from Old English teran; \"tear apart\" in the literal sense is long attested, and the figurative \"criticize severely\" sense is a later extension."
           },
           {
             "term": "fine",
-            "chinese": "好吧（认了）",
-            "ipa": "/faɪn/",
-            "originalMeaning": "As a one-word preface, fine concedes the situation and announces a change of plan; its tone here is resigned annoyance, not approval.",
+            "chinese": "行吧",
+            "ipa": "/ˈfaɪn/",
+            "originalMeaning": "A discourse marker of reluctant acceptance, often with irritation; here, she gives up on the gentle approach.",
             "synonyms": [
               "okay then",
+              "whatever",
               "all right"
             ],
-            "antonyms": [],
-            "examples": [
-              "Fine, we'll do it your way.",
-              "Fine, I'll just buy another one."
+            "antonyms": [
+              "no way",
+              "absolutely not"
             ],
-            "historicalEvolution": "Fine comes from Latin finis, 'end', through French; the concessive interjection use — closing an argument by yielding — is recorded from the 19th century."
+            "examples": [
+              "Fine, you can borrow the car, but bring it back with gas in it.",
+              "Fine, we'll watch your show, but I'm picking next time."
+            ],
+            "historicalEvolution": "From French fin \"finished, perfect\"; the curt, grudging-acceptance use of \"Fine\" as a standalone reply is a modern conversational development."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/faɪn aɪl dʒʌst tɛr ɪt əˈpɑrt/",
-          "fastIpa": "/faɪn aɪl dʒʌst tɛr ɪt əˈpɑrt/",
+          "slowIpa": "/ˈfaɪn | aɪl ˈdʒʌst ˈtɛr ɪt əˈpɑrt/",
+          "fastIpa": "/ˈfaɪn | əl dʒəs ˈtɛrɪɾəˈpɑrt/",
           "carefulSpeakerGuide": "FINE / I'll just TEAR it a-PART",
           "fastSpeechFeatures": [
-            "“I'll” is fully contracted and “it” links directly onto tear, so the fluent version is one quick run after the pause."
+            "\"I'll just\": \"I'll\" weakens to /əl/ and the /t/ of \"just\" drops before /t/.",
+            "\"tear it apart\": /r/ links into \"it\", and the /t/ of \"it\" flaps before the vowel of \"apart\", /ˈtɛrɪɾəˈpɑrt/."
           ],
-          "intonationAndChunking": "FINE ↘ / I'll just TEAR it aPART ↘ — the concession drops, then the decision lands hard on apart.",
-          "keyDifference": "The careful version pauses after Fine and articulates tear it apart word by word; the fluent version compresses everything between the two stresses."
+          "intonationAndChunking": "FINE ↘ / I'll just TEAR it aPART ↘ — focus on \"tear\" and \"apart\", the forceful solution.",
+          "keyDifference": "Carefully, \"tear it apart\" is three separate words with a clear /t/; fluently it is one chain, \"TEH-ri-də-PART.\""
         },
-        "naturalSpeechIpa": "/faɪn aɪl dʒʌst tɛr ɪt əˈpɑrt/",
         "grammar": {
-          "structure": "A discourse marker (Fine) plus one independent clause: subject I + contracted future 'll + adverb just + separable phrasal verb tear … apart with pronoun object it between verb and particle.",
+          "structure": "Discourse marker (Fine) + main clause: subject (I) + will (contracted) + adverb (just) + phrasal verb with object (tear it apart).",
           "points": [
             {
-              "label": "Separable phrasal verb with pronoun",
-              "excerpt": "tear it apart",
-              "explanation": "With a pronoun object, tear apart must split: tear it apart, never *tear apart it. The particle apart carries the result — the bag ends up in separated pieces."
+              "label": "\"will\" for a decision made at the moment",
+              "excerpt": "I'll just",
+              "explanation": "Contracted \"will\" announces a spontaneous decision; \"I'm going to\" would suggest a plan already formed."
             },
             {
-              "label": "Just as a minimizer",
-              "excerpt": "I'll just tear it apart",
-              "explanation": "Just here does not mean 'only just now'; it shrinks the decision to something simple and obvious — 'I'll simply resort to tearing it'. This softening just is one of the most common adverbs in American speech."
+              "label": "Separable phrasal verb with pronoun object",
+              "excerpt": "tear it apart",
+              "explanation": "With a pronoun object, the particle must follow it: \"tear it apart,\" never \"tear apart it.\""
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, natural indoor light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a young woman in a kitchen gripping a clear plastic bag with both hands and ripping its top open by force, mid-tear."
+        "imagePrompt": "Photorealistic 16:9 photo, medium close-up of a young woman forcefully ripping a sealed plastic snack bag open with both hands, the plastic tearing jaggedly, gritted-teeth expression, kitchen background, bright daylight; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text, packaging blank.",
+        "naturalSpeechIpa": "/ˈfaɪn | əl dʒəs ˈtɛrɪɾəˈpɑrt/"
       }
     },
     {
       "id": "04",
       "text": "Problem solved.",
       "speaker": "Betty",
-      "ipa": "/ˈprɑbləm sɑlvd/",
+      "ipa": "/ˈprɑbləm ˈsɑlvd/",
       "image": "rednote/betty-ep20/04.webp",
       "sourcePanels": [
         6
       ],
       "focus": "Problem solved",
       "analysis": {
-        "translation": "问题解决了。",
+        "translation": "搞定。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — “Problem solved” is a stock American two-word verdict, delivered deadpan after a brute-force fix; the creator uses it as a signature sign-off in several episodes.",
+          "status": "shared",
+          "explanation": "Yes — \"Problem solved\" is a natural, slightly smug formula used across English varieties when a fix works.",
           "evidence": [
-            "The verbless formula problem + past participle is a fixed conversational pattern (case closed, mission accomplished).",
-            "Said flatly after tearing the bag, it carries the dry, self-satisfied humor Americans use for trivial victories."
+            "\"Problem solved\" drops the article and verb (\"The problem is solved\"), as fixed spoken formulas do.",
+            "It often carries a self-satisfied or ironic tone, which fits a crude but effective fix."
           ]
         },
         "terms": [
           {
             "term": "problem solved",
-            "chinese": "问题解决了",
-            "ipa": "/ˈprɑbləm sɑlvd/",
-            "originalMeaning": "A complete verdict in two words: the difficulty no longer exists. Solved is the past participle of solve, and the missing is (problem is solved) is part of the formula's punch.",
+            "chinese": "搞定",
+            "ipa": "/ˈprɑbləm ˈsɑlvd/",
+            "originalMeaning": "A fixed phrase announcing that a difficulty has been dealt with, often with satisfaction or irony; here, the bag is finally open.",
             "synonyms": [
-              "all fixed",
-              "that's sorted",
-              "done and done"
+              "done",
+              "there we go",
+              "fixed"
             ],
             "antonyms": [
-              "problem unsolved",
-              "still stuck"
+              "still stuck",
+              "back to square one"
             ],
             "examples": [
-              "New batteries in the remote — problem solved.",
-              "We moved the meeting to Friday. Problem solved."
+              "The Wi-Fi was down, so I restarted the router. Problem solved.",
+              "No clean mugs? I'll use a cereal bowl. Problem solved."
             ],
-            "historicalEvolution": "Solve comes from Latin solvere, 'to loosen or release'; the clipped headline-style formula problem solved became a conversational catchphrase in the late 20th century."
+            "historicalEvolution": "An elliptical form of \"the problem is solved\"; its use as a standalone, often tongue-in-cheek tag is a modern conversational idiom."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈprɑbləm sɑlvd/",
-          "fastIpa": "/ˈprɑbləm sɑlvd/",
+          "slowIpa": "/ˈprɑbləm ˈsɑlvd/",
+          "fastIpa": "/ˈprɑbləm ˈsɑlvd/",
           "carefulSpeakerGuide": "PROB-lem SOLVED",
           "fastSpeechFeatures": [
-            "No reduction applies: both words keep full stress because the whole utterance is only two beats."
+            "\"problem\": second syllable reduces to a schwa, /ˈprɑbləm/.",
+            "\"solved\": final /vd/ is voiced; in quick speech the /d/ may be barely released."
           ],
-          "intonationAndChunking": "PROBlem SOLVED ↘ — a short, flat fall; the deadpan drop is the joke.",
-          "keyDifference": "Careful and fluent delivery nearly coincide; the fluent version is simply faster and flatter."
+          "intonationAndChunking": "PROBLEM SOLVED ↘ — one unit, final fall on \"solved\" for a satisfied close.",
+          "keyDifference": "Carefully, the /d/ of \"solved\" is audible; fluently it is often unreleased, and the phrase is said briskly with a confident fall."
         },
-        "naturalSpeechIpa": "/ˈprɑbləm sɑlvd/",
         "grammar": {
-          "structure": "A verbless minor sentence: noun Problem + past participle solved, with the copula and perfect auxiliary (has been / is) ellipted by convention.",
+          "structure": "Verbless elliptical clause: noun (Problem) + past participle (solved), standing for \"The problem is solved.\"",
           "points": [
             {
-              "label": "Ellipted verdict formula",
+              "label": "Ellipsis of article and auxiliary",
               "excerpt": "Problem solved",
-              "explanation": "The full form would be The problem is solved or The problem has been solved. Dropping the function words leaves a headline-style verdict; the same pattern gives Case closed and Consider it done."
+              "explanation": "The article and \"is\" are dropped, leaving noun + participle; the clipped form sounds snappier and more triumphant than the full sentence."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, natural indoor light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a young woman in a kitchen giving a small satisfied nod to the camera, a torn-open plastic bag in her hands, eyebrow raised."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman in a kitchen holding up a torn-open snack bag with a satisfied smirk, the ripped plastic edge visible, a few snacks spilling onto the counter, warm daylight; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text, packaging blank.",
+        "naturalSpeechIpa": "/ˈprɑbləm ˈsɑlvd/"
       }
     },
     {
@@ -388,84 +394,86 @@
       "text": "I'm taking a roll.",
       "sourceText": "I'm taking a roll on the patience for this",
       "speaker": "Betty",
-      "ipa": "/aɪm ˈteɪkɪŋ ə roʊl/",
+      "ipa": "/əm ˈteɪkɪn ə ˈroʊl/",
       "image": "rednote/betty-ep20/05.webp",
       "sourcePanels": [
         7
       ],
       "focus": "taking a roll",
       "analysis": {
-        "translation": "我（直接）拿一卷（新的）。",
+        "translation": "我拿个面包卷。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — but only in the author's clarified version. The burned-in caption, “I'm taking a roll on the patience for this,” is garbled and is not English anyone should imitate; the creator clarified in her own comment thread that the actual line is “I'm taking a roll. I don't have patience for this.” — she gives up on the torn bag and takes a fresh roll of bags. This card and the next use the clarified wording, with the garbled caption preserved as sourceText.",
+          "status": "not_american",
+          "explanation": "No — as worded it only means \"I'm taking a bread roll,\" which doesn't connect to the next line about patience; it is probably a slip for \"This is taking a toll on my patience.\"",
           "evidence": [
-            "The clarified “I'm taking a roll” is a natural elliptical remark when the roll of bags is visible in her hand.",
-            "The garbled caption mixes that clause with the next sentence's patience phrase, producing the non-existent pattern *a roll on the patience — evidence it is a captioning error, not a spoken idiom."
+            "\"taking a roll\" is not an idiom; its only natural reading is literally grabbing a bread roll (or a roll of tape or paper).",
+            "The burned-in caption, \"taking a roll on the patience,\" points to the idiom \"take a toll on,\" meaning to wear down.",
+            "Natural American wording for the likely intent: \"This is taking a toll on my patience\" or simply \"I'm losing my patience.\""
           ]
         },
         "terms": [
           {
             "term": "roll",
-            "chinese": "一卷（袋子/纸/胶带）",
-            "ipa": "/roʊl/",
-            "originalMeaning": "A length of material wound into a cylinder — here a roll of plastic bags; taking a roll means taking a whole fresh one instead of fighting the single torn bag.",
+            "chinese": "面包卷；小圆面包",
+            "ipa": "/ˈroʊl/",
+            "originalMeaning": "A small, individually baked piece of bread, such as a dinner roll; this is the only literal sense \"taking a roll\" can have in the line.",
             "synonyms": [
-              "a roll of bags",
-              "a spool"
+              "bun",
+              "dinner roll",
+              "bread roll"
             ],
-            "antonyms": [
-              "a single bag",
-              "one sheet"
-            ],
+            "antonyms": [],
             "examples": [
-              "Just take a new roll from the drawer.",
-              "We're out of paper towels — grab a roll from the closet."
+              "Can you pass the rolls? They're still warm.",
+              "I grabbed a roll and some coffee on the way out."
             ],
-            "historicalEvolution": "Roll comes from Latin rotula, 'little wheel', via French; the noun for wound-up material (a roll of film, a roll of tape) is standard from the 18th century on."
+            "historicalEvolution": "From Old French rolle, from Latin rotulus \"small wheel\"; the bread sense, from its rolled shape, is attested from the fifteenth or sixteenth century."
           },
           {
-            "term": "take",
-            "chinese": "拿；取（来用）",
-            "ipa": "/teɪk/",
-            "originalMeaning": "In this context take means to pick up and use something for yourself, not to steal or to carry away; I'm taking announces the choice as she does it.",
+            "term": "take a toll on",
+            "chinese": "对……造成损耗；消磨",
+            "ipa": "/ˈteɪk ə ˈtoʊl ɑn/",
+            "originalMeaning": "To gradually wear down or damage something such as health, energy, or patience; the likely intended expression behind this garbled line, as in \"taking a toll on my patience.\" Literally a toll is a fee you must pay.",
             "synonyms": [
-              "grab",
-              "get"
+              "wear down",
+              "wear on",
+              "drain"
             ],
             "antonyms": [
-              "leave",
-              "put back"
+              "restore",
+              "replenish"
             ],
             "examples": [
-              "I'm taking the big umbrella — it looks like rain.",
-              "Take a cart; you'll need it."
+              "Working night shifts started to take a toll on his health.",
+              "All this noise from the construction is taking a toll on my nerves."
             ],
-            "historicalEvolution": "Old English tacan (from Old Norse taka) replaced the native niman; its 'choose and use' sense is the everyday core of phrases like take a seat and take a roll."
+            "historicalEvolution": "\"toll\" comes from Old English, ultimately from Greek telos \"tax\"; the figurative \"take a toll\" for cumulative damage is attested from the nineteenth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm ˈteɪkɪŋ ə roʊl/",
-          "fastIpa": "/aɪm ˈteɪkɪŋ ə roʊl/",
-          "carefulSpeakerGuide": "I'm TA-king a ROLL",
+          "slowIpa": "/aɪm ˈteɪkɪŋ ə ˈroʊl/",
+          "fastIpa": "/əm ˈteɪkɪn ə ˈroʊl/",
+          "carefulSpeakerGuide": "I'm TAK-ing a ROLL",
           "fastSpeechFeatures": [
-            "The article a reduces to /ə/; taking and roll carry the two stresses."
+            "\"I'm\": weakens to /əm/.",
+            "\"taking a\": -ing becomes /ɪn/ and links to \"a\", /ˈteɪkɪnə/.",
+            "\"roll\": dark /l/ at the end, with a back, velarized quality."
           ],
-          "intonationAndChunking": "I'm TAking a ROLL ↘ — a flat, decided statement; she is already reaching for the roll.",
-          "keyDifference": "Little changes between careful and fluent delivery beyond the reduced article — the sentence is short and declarative."
+          "intonationAndChunking": "I'm taking a ROLL ↘ — focus on \"roll\".",
+          "keyDifference": "Carefully, \"taking\" ends in /ŋ/ and \"a\" stands apart; fluently \"takin'-a\" runs together and \"roll\" carries the only strong stress."
         },
-        "naturalSpeechIpa": "/aɪm ˈteɪkɪŋ ə roʊl/",
         "grammar": {
-          "structure": "One independent clause in the present progressive: subject I + 'm taking + object a roll, announcing an action underway as she speaks.",
+          "structure": "Simple clause: subject (I) + present progressive (am taking) + object noun phrase (a roll).",
           "points": [
             {
-              "label": "Progressive for an action in progress",
-              "excerpt": "I'm taking a roll",
-              "explanation": "Here the progressive is literal: she is in the act of taking the roll as she speaks, unlike the decision-announcing progressives elsewhere in these episodes. The object a roll is complete because the roll is visible on screen; out of context a listener would ask 'a roll of what?'"
+              "label": "Present progressive for an action in progress",
+              "excerpt": "I'm taking",
+              "explanation": "Describes an action happening right now; the intended idiom would need a different subject and object: \"This is taking a toll on my patience.\""
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, natural indoor light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a young woman standing in a kitchen doorway holding up a fresh roll of plastic bags with a flat, unimpressed expression."
+        "imagePrompt": "Photorealistic 16:9 photo, medium close-up of a young woman at a kitchen counter reaching into a torn-open plastic bag and pulling out a soft bread roll, mildly exasperated face, natural window light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text, packaging blank.",
+        "naturalSpeechIpa": "/əm ˈteɪkɪn ə ˈroʊl/"
       }
     },
     {
@@ -473,85 +481,74 @@
       "text": "I don't have patience for this.",
       "sourceText": "I'm taking a roll on the patience for this",
       "speaker": "Betty",
-      "ipa": "/aɪ doʊnt hæv ˈpeɪʃəns fər ðɪs/",
+      "ipa": "/aɪ ˈdoʊn hæv ˈpeɪʃəns fɚ ˈðɪs/",
       "image": "rednote/betty-ep20/06.webp",
       "sourcePanels": [
         7
       ],
       "focus": "don't have patience for this",
       "analysis": {
-        "translation": "我对这事可没耐心。",
+        "translation": "我可没这个耐心。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — in the author's clarified wording this is a natural American exasperation formula. It replaces the garbled burned-in caption “I'm taking a roll on the patience for this,” which the creator herself corrected in the comments to “I'm taking a roll. I don't have patience for this.” Learn the clarified sentence, not the caption.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; the slightly more common form is \"I don't have the patience for this,\" but both are idiomatic.",
           "evidence": [
-            "“Have patience for something” is the standard American frame for tolerating a slow or annoying process.",
-            "The demonstrative this, aimed at the whole bag struggle, is how Americans dismiss an entire situation in one word."
+            "\"have patience for\" + thing is an established collocation meaning \"be willing to put up with.\"",
+            "Native speakers usually add \"the\" (\"the patience for this\"); dropping it is still natural.",
+            "\"this\" refers vaguely to the whole annoying situation, as in \"I don't have time for this.\""
           ]
         },
         "terms": [
           {
-            "term": "patience",
-            "chinese": "耐心",
-            "ipa": "/ˈpeɪʃəns/",
-            "originalMeaning": "The capacity to tolerate delay or annoyance without losing your temper; here she states flatly that hers is gone. Patience is uncountable in this use.",
+            "term": "not have (the) patience for",
+            "chinese": "没耐心应付",
+            "ipa": "/ˈnɑt ˈhæv ðə ˈpeɪʃəns fɔr/",
+            "originalMeaning": "To be unwilling or unable to put up with something tedious or annoying; here, she is fed up with fighting the bag.",
             "synonyms": [
-              "tolerance",
-              "endurance"
-            ],
-            "antonyms": [
-              "impatience",
-              "a short fuse"
-            ],
-            "examples": [
-              "I don't have patience for slow websites.",
-              "Teaching kids takes a lot of patience."
-            ],
-            "historicalEvolution": "From Latin patientia, 'endurance', from pati, 'to suffer'; the word keeps its suffering root visible in the related word patient (a person enduring treatment)."
-          },
-          {
-            "term": "have patience for",
-            "chinese": "对……有耐心",
-            "ipa": "/hæv ˈpeɪʃəns fər/",
-            "originalMeaning": "The fixed frame have patience for + noun/gerund states what someone can or cannot tolerate; negated, it is a polite-to-blunt scale of exasperation.",
-            "synonyms": [
+              "can't be bothered with",
               "have no time for",
-              "can't put up with"
+              "can't deal with"
             ],
             "antonyms": [
-              "have all day for",
-              "don't mind at all"
+              "have all the patience in the world",
+              "put up with"
             ],
             "examples": [
-              "I don't have patience for excuses today.",
-              "She has patience for beginners but not for carelessness."
+              "I don't have the patience for long phone menus.",
+              "He doesn't have patience for people who show up late."
             ],
-            "historicalEvolution": "The frame builds on patience as a possessable quantity (have/lose patience), a metaphor in English since the 16th century; lose patience is its dynamic twin."
+            "historicalEvolution": "\"patience\" comes via French from Latin patientia \"endurance, suffering\"; \"have no patience for/with\" is a long-standing English pattern."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ doʊnt hæv ˈpeɪʃəns fɔr ðɪs/",
-          "fastIpa": "/aɪ doʊnt hæv ˈpeɪʃəns fər ðɪs/",
-          "carefulSpeakerGuide": "I DON'T have PA-tience for THIS",
+          "slowIpa": "/aɪ ˈdoʊnt ˈhæv ˈpeɪʃəns fɔr ˈðɪs/",
+          "fastIpa": "/aɪ ˈdoʊn hæv ˈpeɪʃəns fɚ ˈðɪs/",
+          "carefulSpeakerGuide": "i DON'T have PA-tience / for THIS",
           "fastSpeechFeatures": [
-            "“for” reduces to /fər/, throwing the final stress onto this.",
-            "“don't” keeps its full diphthong because the negation carries the sentence's force."
+            "\"don't have\": the /t/ of \"don't\" drops before /h/, /ˈdoʊn hæv/.",
+            "\"for this\": \"for\" weakens to /fɚ/.",
+            "\"patience\": the -ence is a reduced /əns/."
           ],
-          "intonationAndChunking": "I DON'T have PAtience for THIS ↘ — stress on don't and this brackets the complaint.",
-          "keyDifference": "Careful speech gives for its full vowel; fluent speech reduces it and lets this take the final fall alone."
+          "intonationAndChunking": "I DON'T have PATIENCE ↘ / for THIS ↘ — focus on \"don't\" and \"this\", stressing the refusal.",
+          "keyDifference": "Carefully, \"don't\" ends in a clear /t/ and \"for\" is full; fluently it is \"I don' have patience fer this.\""
         },
-        "naturalSpeechIpa": "/aɪ doʊnt hæv ˈpeɪʃəns fər ðɪs/",
         "grammar": {
-          "structure": "One independent clause: subject I + negated verb phrase don't have + object patience + prepositional phrase for this.",
+          "structure": "Main clause: subject (I) + negated verb (don't have) + object (patience) + prepositional phrase (for this).",
           "points": [
             {
-              "label": "Negated have + abstract noun",
-              "excerpt": "I don't have patience for this",
-              "explanation": "Have treats patience as a resource the speaker possesses or lacks. The negative don't have is stronger than I'm not patient: it declares the supply empty, and for this attaches the specific provocation."
+              "label": "Negative simple present with \"do\"",
+              "excerpt": "I don't have",
+              "explanation": "\"do\"-support forms the negative of lexical \"have\"; American English uses \"don't have,\" not \"haven't\" (\"I haven't patience\" sounds archaic or British)."
+            },
+            {
+              "label": "Uncountable noun without article",
+              "excerpt": "patience for this",
+              "explanation": "\"patience\" is uncountable, so no \"a\"; \"the patience\" is also common and refers to the amount needed for the task."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, natural indoor light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a young woman facing the camera with a flat, fed-up expression, holding a roll of plastic bags, clearly done with the whole struggle."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman leaning back from a kitchen counter with arms crossed and eyes rolled upward, a torn plastic bag and spilled snacks in front of her, natural afternoon light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈdoʊn hæv ˈpeɪʃəns fɚ ˈðɪs/"
       }
     }
   ]

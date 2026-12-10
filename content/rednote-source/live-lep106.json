@@ -13,533 +13,683 @@
       "id": "01",
       "text": "Hey, your dog's growling at mine!",
       "speaker": "女狗主",
-      "ipa": "/heɪ, jɚ dɔɡz ˈɡraʊlɪŋ ət maɪn/",
+      "ipa": "/ˈheɪ | jɚ ˈdɑɡz ˈɡraʊlɪn ət ˈmaɪn/",
       "image": "rednote/live-lep106/01.webp",
       "sourcePanels": [
         2
       ],
       "focus": "growling at",
       "analysis": {
-        "translation": "喂，你的狗在冲我的狗低吼！",
+        "translation": "喂，你家狗在冲我家狗低吼！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is how an American dog owner calls out a problem at a dog park: 'Hey' gets attention, and 'growling at mine' states the complaint precisely, with 'mine' standing in for 'my dog'.",
+          "status": "shared",
+          "explanation": "Yes — completely natural spoken English everywhere; the possessive \"mine\" standing in for \"my dog\" and \"growling at\" are standard, not distinctively American.",
           "evidence": [
-            "The possessive pronoun 'mine' for 'my dog' is everyday spoken economy at a dog park.",
-            "'Growl at' is the correct verb-plus-preposition pairing for directing the sound at a target."
+            "\"growl at\" is the normal verb for a dog's warning noise aimed at someone; \"bark at\" would mean a louder, different sound.",
+            "\"mine\" replaces \"my dog\" to avoid repeating the noun, exactly as speakers do in a quick complaint.",
+            "\"your dog's\" contracts \"your dog is\"; the contraction is the everyday spoken form.",
+            "\"Hey\" as an attention-getting opener to a stranger is informal but normal in American and British speech."
           ]
         },
         "terms": [
           {
-            "term": "growling at",
-            "chinese": "冲……低吼",
-            "ipa": "/ˈɡraʊlɪŋ æt/",
-            "originalMeaning": "Making the low warning sound directed at a specific target. The progressive form catches the behavior in progress — it is happening right now, which is why she speaks up.",
+            "term": "growl at (someone)",
+            "chinese": "冲……低吼；对……咆哮",
+            "ipa": "/ˈɡraʊl æt/",
+            "originalMeaning": "Make a low, rough, threatening sound in the throat toward someone, as an animal does; of people, say something in an angry, low voice. Here the man's dog is warning the woman's dog.",
             "synonyms": [
-              "snarling at",
-              "barking at"
+              "snarl at",
+              "snap at"
             ],
             "antonyms": [
-              "wagging at",
-              "playing with"
+              "wag at",
+              "nuzzle"
             ],
             "examples": [
-              "His dog started growling at the mailman.",
-              "If a dog is growling at yours, create distance."
+              "The cat started growling at the vacuum cleaner the second I turned it on.",
+              "He growled at me to close the door and went back to his laptop."
             ],
-            "historicalEvolution": "'Growl' is imitative (Middle English growlen, echoing the throat rumble); the directional 'at' construction mirrors other directed actions like 'bark at' and 'stare at'."
+            "historicalEvolution": "\"Growl\" appears in English in the 1600s, probably imitative of the sound; the figurative use for an angry human voice followed in the 1700s."
+          },
+          {
+            "term": "mine (= my one)",
+            "chinese": "我的（这里指我的狗）",
+            "ipa": "/ˈmaɪn/",
+            "originalMeaning": "Possessive pronoun that replaces \"my + noun\" when the noun is already clear; here it means \"my dog.\"",
+            "synonyms": [
+              "my dog"
+            ],
+            "antonyms": [
+              "yours"
+            ],
+            "examples": [
+              "Your phone's charging, but mine's completely dead.",
+              "That's not my coffee; mine had oat milk."
+            ],
+            "historicalEvolution": "From Old English \"mīn\"; its use as a stand-alone possessive pronoun has been standard since Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/heɪ, jɔr dɔɡz ˈɡraʊlɪŋ æt maɪn/",
-          "fastIpa": "/heɪ, jɚ dɔɡz ˈɡraʊlɪŋ ət maɪn/",
-          "carefulSpeakerGuide": "HEY, / your DOG'S GROWling at MINE!",
+          "slowIpa": "/ˈheɪ | jʊr ˈdɑɡz ˈɡraʊlɪŋ æt ˈmaɪn/",
+          "fastIpa": "/ˈheɪ | jɚ ˈdɑɡz ˈɡraʊlɪn ət ˈmaɪn/",
+          "carefulSpeakerGuide": "HEY / your DOG'S GROWL-ing at MINE!",
           "fastSpeechFeatures": [
-            "'Your' weakens to /jɚ/ and 'at' to /ət/ in the run-up to 'mine'."
+            "\"your\": reduces to [jɚ] before a stressed noun.",
+            "\"dog's\": the contracted \"is\" is just [z] attached to \"dog,\" [dɑɡz].",
+            "\"growling\": the ending often sounds [ɪn] in fast casual speech.",
+            "\"at mine\": \"at\" weakens to [ət] and its /t/ is unreleased before /m/."
           ],
-          "intonationAndChunking": "HEY ↗, / your dog's GROWling at MINE ↘! — alarm first, then the accusation lands on 'mine'.",
-          "keyDifference": "Fluent delivery compresses the possessives so the two stressed words are 'growling' and 'mine' — the behavior and the victim."
+          "intonationAndChunking": "HEY ↗ / your dog's growling at MINE! ↘ — two groups; the strongest focus falls on \"mine,\" the victim.",
+          "keyDifference": "Careful speech gives \"your\" and \"at\" full vowels; fluent, irritated speech squeezes them to [jɚ] and [ət] so the stress lands hard on \"dog's,\" \"growling\" and \"mine.\""
         },
-        "naturalSpeechIpa": "/heɪ, jɚ dɔɡz ˈɡraʊlɪŋ ət maɪn/",
         "grammar": {
-          "structure": "An exclamatory statement: 'Hey' as an attention-getter plus a present-progressive clause 'your dog's growling at mine' with the possessive pronoun 'mine' replacing 'my dog'.",
+          "structure": "Interjection \"Hey\" + main clause: subject \"your dog\" + contracted \"is\" + present participle \"growling\" + prepositional phrase \"at mine.\"",
           "points": [
             {
-              "label": "Possessive pronoun substitution",
-              "excerpt": "growling at mine",
-              "explanation": "'Mine' replaces the whole noun phrase 'my dog'; English uses the independent possessive (mine, yours, his) when the noun is already understood."
+              "label": "Present progressive",
+              "excerpt": "your dog's growling",
+              "explanation": "\"is growling\" describes an action happening right now; the simple present (\"your dog growls\") would sound like a general habit, not an alarm."
             },
             {
-              "label": "Present progressive for a live problem",
-              "excerpt": "dog's growling",
-              "explanation": "The progressive reports an action unfolding at this second — the right tense for demanding immediate attention."
+              "label": "Independent possessive pronoun",
+              "excerpt": "mine",
+              "explanation": "\"mine\" stands for \"my dog\"; it avoids repeating \"dog\" and contrasts sharply with \"your dog.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman in a light blue athletic jacket calling out urgently at a dog park while her Australian shepherd faces a chocolate Labrador that is growling, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a sunny fenced dog park: a medium-sized dog with bared teeth and lowered head growls at a smaller dog, while a woman in casual athleisure points at it and turns toward a man holding a leash; green grass, chain-link fence, soft afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈheɪ | jɚ ˈdɑɡz ˈɡraʊlɪn ət ˈmaɪn/"
       }
     },
     {
       "id": "02",
       "text": "She was only trying to play.",
       "speaker": "女狗主",
-      "ipa": "/ʃi wəz ˈoʊnli ˈtraɪɪŋ tə pleɪ/",
+      "ipa": "/ʃi wəz ˈoʊnli ˈtraɪɪn tə ˈpleɪ/",
       "image": "rednote/live-lep106/02.webp",
       "sourcePanels": [
         3
       ],
       "focus": "only trying to play",
       "analysis": {
-        "translation": "它只是想一起玩而已。",
+        "translation": "她就是想玩而已。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'was only trying to play' is the standard defense of a dog's intentions in American English. The past progressive plus 'only' shrinks the act to a harmless attempt, the same frame the woman used in the cafe scene.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; \"was only trying to\" is the standard defensive way to downplay what someone did, in American and British English alike.",
           "evidence": [
-            "At dog parks, intentions are argued exactly this way: play versus aggression is the central dispute.",
-            "'She' for a known female dog is automatic for American owners."
+            "\"only trying to play\" frames the dog's behavior as harmless, a common defensive formula (\"I was only trying to help\").",
+            "The past progressive \"was trying\" refers to the moment just before the growling.",
+            "\"just trying to play\" is an equally common, slightly more casual American variant."
           ]
         },
         "terms": [
           {
-            "term": "only trying to play",
-            "chinese": "只是想玩而已",
-            "ipa": "/ˈoʊnli ˈtraɪɪŋ tə pleɪ/",
-            "originalMeaning": "The minimizing frame again: 'try' makes it an attempt, 'only' caps the intention at play. It asks the listener to judge the motive, not just the visible scuffle.",
+            "term": "be only trying to (do something)",
+            "chinese": "只是想……而已",
+            "ipa": "/bi ˈoʊnli ˈtraɪɪŋ tu/",
+            "originalMeaning": "A defensive formula that says someone's intentions were harmless, so they shouldn't be blamed; here she insists her dog meant no harm.",
             "synonyms": [
-              "just wanted to play",
-              "was only playing"
+              "just trying to",
+              "only wanted to",
+              "didn't mean any harm"
             ],
             "antonyms": [
-              "was attacking",
-              "meant to fight"
+              "doing it on purpose",
+              "meant to"
             ],
             "examples": [
-              "Don't scold him — he was only trying to play.",
-              "The puppy was only trying to play with the older dog."
+              "Don't get mad at me — I was only trying to help.",
+              "He was only trying to be funny, but nobody laughed."
             ],
-            "historicalEvolution": "'Play' as the animal-activity noun and verb is Old English plegan, 'to move briskly, exercise'; the defense formula 'only trying to' is a modern conversational staple."
+            "historicalEvolution": "A transparent combination of \"only\" and \"try to\"; the defensive \"I was only trying to...\" pattern is long established in everyday English."
+          },
+          {
+            "term": "play (of animals)",
+            "chinese": "玩耍；嬉闹",
+            "ipa": "/ˈpleɪ/",
+            "originalMeaning": "Engage in activity for fun rather than seriously; for dogs, chasing, wrestling and play-biting that isn't real aggression. Here it contrasts with fighting.",
+            "synonyms": [
+              "mess around",
+              "roughhouse"
+            ],
+            "antonyms": [
+              "fight",
+              "attack"
+            ],
+            "examples": [
+              "The puppies were playing so hard they fell asleep in the middle of the rug.",
+              "Don't worry, they're just playing — that's how dogs wrestle."
+            ],
+            "historicalEvolution": "From Old English \"plegan\" (to exercise, frolic); the sense of amusing oneself, rather than working or fighting, is ancient."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ʃi wəz ˈoʊnli ˈtraɪɪŋ tə pleɪ/",
-          "fastIpa": "/ʃi wəz ˈoʊnli ˈtraɪɪŋ tə pleɪ/",
-          "carefulSpeakerGuide": "She was ONly TRYing to PLAY.",
+          "slowIpa": "/ʃi wʌz ˈoʊnli ˈtraɪɪŋ tu ˈpleɪ/",
+          "fastIpa": "/ʃi wəz ˈoʊnli ˈtraɪɪn tə ˈpleɪ/",
+          "carefulSpeakerGuide": "She was ON-ly TRY-ing to PLAY.",
           "fastSpeechFeatures": [
-            "'To' reduces to /tə/, and the rhythm settles on 'only' and 'play'."
+            "\"was\": weak form [wəz].",
+            "\"trying to\": \"-ing\" often [ɪn] and \"to\" reduces to [tə], [ˈtraɪɪn tə].",
+            "\"only\": keeps full stress because it carries the defensive meaning."
           ],
-          "intonationAndChunking": "She was only TRYing to PLAY ↘ — a defensive fall, case stated.",
-          "keyDifference": "Careful and fluent forms are close; the softening comes from 'only', not from reduction."
+          "intonationAndChunking": "She was ONLY trying to PLAY. ↘ — one group; contrastive stress on \"only\" and final focus on \"play.\"",
+          "keyDifference": "Careful speech gives \"was\" and \"to\" full vowels; fluent speech weakens them so \"ONLY\" and \"PLAY\" stand out as the defense."
         },
-        "naturalSpeechIpa": "/ʃi wəz ˈoʊnli ˈtraɪɪŋ tə pleɪ/",
         "grammar": {
-          "structure": "A past-progressive statement: 'She was trying to play' with the focus adverb 'only' before the verb phrase.",
+          "structure": "Single clause: subject \"She\" + past progressive \"was trying\" with focusing adverb \"only\" + to-infinitive complement \"to play.\"",
           "points": [
             {
-              "label": "Past progressive of intention",
-              "excerpt": "was only trying to play",
-              "explanation": "The progressive describes what the dog was in the middle of doing; combined with 'try', it reports an intention interrupted by the other owner's alarm."
+              "label": "Past progressive",
+              "excerpt": "was only trying",
+              "explanation": "The progressive presents the dog's action as ongoing at the moment of the incident and as an attempt, softening it; \"She only tried to play\" sounds flatter and less defensive."
+            },
+            {
+              "label": "Focusing adverb \"only\"",
+              "excerpt": "only trying to play",
+              "explanation": "\"only\" limits the intention to play and excludes anything worse; it sits before the verb phrase it focuses, as in natural speech."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman gesturing defensively toward her playful Australian shepherd at a dog park, explaining herself to an annoyed man, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a grassy dog park: a woman crouches with an open hand toward her friendly, tail-wagging retriever in a play bow, while looking up apologetically at another owner out of frame; bright natural daylight, trees softly blurred behind. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʃi wəz ˈoʊnli ˈtraɪɪn tə ˈpleɪ/"
       }
     },
     {
       "id": "03",
       "text": "Well, she's trying to take his ball.",
       "speaker": "男狗主",
-      "ipa": "/wɛl, ʃiz ˈtraɪɪŋ tə teɪk ɪz bɔl/",
+      "ipa": "/ˈwɛl | ʃiz ˈtraɪɪn tə ˈteɪk ɪz ˈbɔl/",
       "image": "rednote/live-lep106/03.webp",
       "sourcePanels": [
         5
       ],
       "focus": "take his ball",
       "analysis": {
-        "translation": "可你的狗想抢走它的球。",
+        "translation": "可她是想抢他的球啊。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Well,' opening a counter-argument is a hallmark of American disagreement, and 'trying to take his ball' states the rival reading of the same scene: not play, but theft.",
+          "status": "shared",
+          "explanation": "Yes — natural in all varieties; \"Well,\" as a pushback opener and \"take his ball\" are plain, idiomatic conversational English.",
           "evidence": [
-            "The discourse marker 'Well' signals 'here is my side' before any content arrives.",
-            "Both owners use 'trying to' — the fight is over what the dogs are trying to do."
+            "\"Well,\" at the start signals mild disagreement with what was just said.",
+            "\"take his ball\" is the natural verb here; \"steal\" would be more accusatory, \"grab\" more physical.",
+            "\"his\" refers to the speaker's male dog, a normal way Americans refer to pets."
           ]
         },
         "terms": [
           {
-            "term": "take his ball",
-            "chinese": "抢走它的球",
-            "ipa": "/teɪk hɪz bɔl/",
-            "originalMeaning": "To seize or carry off another dog's toy. 'Take' here is not neutral picking up; in context it means taking possession of something that belongs to the other dog.",
+            "term": "well (discourse marker)",
+            "chinese": "可是；嗯（表示不同意）",
+            "ipa": "/ˈwɛl/",
+            "originalMeaning": "At the start of a reply, signals that the speaker is about to add a qualification, correction or disagreement; here it pushes back on \"she was only trying to play.\"",
             "synonyms": [
-              "steal his ball",
-              "run off with his ball"
+              "but",
+              "actually"
             ],
             "antonyms": [
-              "share his ball",
-              "drop his ball"
+              "exactly",
+              "right"
             ],
             "examples": [
-              "The bigger dog tried to take his ball.",
-              "At the park, dogs take each other's toys all the time."
+              "\"The movie was great.\" \"Well, the ending was kind of weak.\"",
+              "Well, if you'd told me earlier, I could have helped."
             ],
-            "historicalEvolution": "'Take' is a Norse loan (Old Norse taka, 'to grasp, seize') that displaced native verbs in Middle English; its grasping core still colors phrases like this one."
+            "historicalEvolution": "The adverb \"well\" is Old English; its use as an introductory discourse particle in replies is recorded from Middle English and is very common in modern speech."
+          },
+          {
+            "term": "take (someone's) ball",
+            "chinese": "抢走（某人的）球",
+            "ipa": "/ˈteɪk hɪz ˈbɔl/",
+            "originalMeaning": "Remove something that belongs to someone else, often without permission; here the woman's dog is trying to get the other dog's ball.",
+            "synonyms": [
+              "grab",
+              "steal",
+              "snatch"
+            ],
+            "antonyms": [
+              "give back",
+              "return"
+            ],
+            "examples": [
+              "My little brother keeps taking my charger without asking.",
+              "Someone took my parking spot while I was backing in."
+            ],
+            "historicalEvolution": "\"Take\" comes from Old Norse \"taka\" and replaced Old English \"niman\"; the sense of taking what isn't yours is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wɛl, ʃiz ˈtraɪɪŋ tə teɪk hɪz bɔl/",
-          "fastIpa": "/wɛl, ʃiz ˈtraɪɪŋ tə teɪk ɪz bɔl/",
-          "carefulSpeakerGuide": "WELL, / she's TRYing to TAKE his BALL.",
+          "slowIpa": "/ˈwɛl | ʃiz ˈtraɪɪŋ tu ˈteɪk hɪz ˈbɔl/",
+          "fastIpa": "/ˈwɛl | ʃiz ˈtraɪɪn tə ˈteɪk ɪz ˈbɔl/",
+          "carefulSpeakerGuide": "WELL / she's TRY-ing to TAKE his BALL.",
           "fastSpeechFeatures": [
-            "'His' drops its /h/ to /ɪz/ in the unstressed run before 'ball'."
+            "\"trying to\": [ˈtraɪɪn tə] with weak \"to.\"",
+            "\"his\": the /h/ drops in an unstressed pronoun, [ɪz], linking to \"take\": [ˈteɪkɪz].",
+            "\"ball\": General American [bɔl] or [bɑl] with a dark L."
           ],
-          "intonationAndChunking": "WELL ↗, / she's trying to TAKE his BALL ↘ — the counter lands on 'take' and 'ball'.",
-          "keyDifference": "Fluent delivery weakens 'his' so the dispute's key words — take, ball — stand out."
+          "intonationAndChunking": "WELL ↗ / she's trying to take HIS ball. ↘ — two groups; focus on \"take\" and \"his\" (whose ball it is).",
+          "keyDifference": "Careful speech keeps the /h/ in \"his\"; fluent speech drops it and links \"take-iz,\" with a short rising \"Well\" before the main point."
         },
-        "naturalSpeechIpa": "/wɛl, ʃiz ˈtraɪɪŋ tə teɪk ɪz bɔl/",
         "grammar": {
-          "structure": "A statement with the discourse marker 'Well' and a present-progressive clause 'she's trying to take his ball'.",
+          "structure": "Discourse marker \"Well,\" + main clause: subject \"she\" + present progressive \"is trying\" + to-infinitive \"to take his ball.\"",
           "points": [
             {
-              "label": "Discourse marker 'Well'",
-              "excerpt": "Well, she's trying",
-              "explanation": "'Well' here does no grammatical work; it frames the sentence as a rebuttal and buys the speaker a beat — deleting it would make the line sound blunt."
+              "label": "Present progressive for an ongoing action",
+              "excerpt": "she's trying to take",
+              "explanation": "The present progressive says the attempt is happening right now, countering the other owner's past-tense \"was only trying to play.\""
+            },
+            {
+              "label": "Discourse marker",
+              "excerpt": "Well,",
+              "explanation": "Opens a reply that disagrees politely; without it, the line would sound blunter."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a man in a dark gray athletic top pointing at a tennis ball between two dogs at a dog park, making his counter-argument, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 close-up at ground level in a dog park: one dog clamps a bright tennis ball in its mouth while a second dog lunges toward it nose-first; out-of-focus legs of two owners standing behind on the grass; warm afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwɛl | ʃiz ˈtraɪɪn tə ˈteɪk ɪz ˈbɔl/"
       }
     },
     {
       "id": "04",
       "text": "Call her back!",
       "speaker": "男狗主",
-      "ipa": "/kɔl ɚ bæk/",
+      "ipa": "/ˈkɔlɚ ˈbæk/",
       "image": "rednote/live-lep106/04.webp",
       "sourcePanels": [
         6
       ],
       "focus": "Call her back",
       "analysis": {
-        "translation": "快把你的狗叫回来！",
+        "translation": "把你家狗叫回去！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Call her back!' is the exact command one American dog owner shouts to another. In this context 'call back' means summoning the dog to return, not returning a phone call — the phrasal verb's meaning is set entirely by the dog-park scene.",
+          "status": "shared",
+          "explanation": "Yes — natural and idiomatic everywhere for telling an owner to recall a dog; Americans also say \"Call your dog off!\" when the dog is actually attacking.",
           "evidence": [
-            "Owners routinely direct each other with bare imperatives when dogs are involved; politeness markers return once the dogs are separated.",
-            "The female pronoun 'her' shows the speaker knows or assumes the other dog's sex — normal at a dog park."
+            "\"call (a dog) back\" means summon it back to you by voice, a standard dog-owner expression.",
+            "\"her\" refers to the female dog; pets are routinely called he or she.",
+            "\"Call your dog off!\" is the stronger American alternative when a dog is going after someone."
           ]
         },
         "terms": [
           {
-            "term": "call back",
+            "term": "call (a dog) back",
             "chinese": "把（狗）叫回来",
-            "ipa": "/kɔl hɚ bæk/",
-            "originalMeaning": "To summon someone or an animal to come back to you. At a dog park it is the recall command passed between owners: your dog is the problem, so you must call her in. (The same words mean 'return a phone call' in office contexts.)",
+            "ipa": "/ˈkɔl ... ˈbæk/",
+            "originalMeaning": "Order a dog or person to return to you; for people it also means phone someone back. Here it means recall the dog by voice.",
             "synonyms": [
-              "call her in",
-              "get her back here",
-              "call her off"
+              "recall",
+              "call off",
+              "get (your dog)"
             ],
             "antonyms": [
-              "let her go",
-              "send her over"
+              "let go",
+              "send off"
             ],
             "examples": [
-              "Call her back before she reaches the gate!",
-              "He whistled to call the dog back."
+              "If your dog won't come when you call her back, keep her on the leash.",
+              "The coach called him back onto the bench after one bad play."
             ],
-            "historicalEvolution": "'Call' is Old English ceallian, 'to cry out, summon'; the phrasal verb with 'back' has meant summoning a return for centuries, long before its telephone sense arrived in the 20th century."
+            "historicalEvolution": "\"Call\" comes from Old Norse \"kalla\"; \"call back\" in the sense of summoning someone to return is recorded from the 1500s, and the telephone sense from the 1900s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/kɔl hɚ bæk/",
-          "fastIpa": "/kɔl ɚ bæk/",
+          "slowIpa": "/ˈkɔl hɚ ˈbæk/",
+          "fastIpa": "/ˈkɔlɚ ˈbæk/",
           "carefulSpeakerGuide": "CALL her BACK!",
           "fastSpeechFeatures": [
-            "'Her' reduces to /ɚ/, so the command is two hard beats: call, back."
+            "\"call her\": the /h/ of \"her\" drops and \"her\" links to the L, [ˈkɔlɚ].",
+            "\"back\": strong final stress, released /k/ in an urgent command."
           ],
-          "intonationAndChunking": "CALL her BACK ↘! — a short falling shout built to carry across a park.",
-          "keyDifference": "Almost nothing reduces except 'her'; urgency keeps 'call' and 'back' at full strength."
+          "intonationAndChunking": "CALL her BACK! ↘ — one urgent group; focus on \"back.\"",
+          "keyDifference": "Careful speech says \"call her\" as two words with /h/; fluent speech merges them into \"CALL-er BACK.\""
         },
-        "naturalSpeechIpa": "/kɔl ɚ bæk/",
         "grammar": {
-          "structure": "A bare imperative: verb phrase 'call her back' with the object 'her' between the verb and its particle.",
+          "structure": "Imperative: verb \"Call\" + object pronoun \"her\" + particle \"back.\"",
           "points": [
             {
-              "label": "Separable phrasal verb with a pronoun",
+              "label": "Imperative",
+              "excerpt": "Call her back!",
+              "explanation": "The bare verb with no subject gives a direct command; in an urgent moment no softener like \"please\" is used."
+            },
+            {
+              "label": "Separable phrasal verb with pronoun object",
               "excerpt": "Call her back",
-              "explanation": "With a pronoun object, the particle must split: 'call her back', never 'call back her'. The pronoun sits inside the phrasal verb."
+              "explanation": "With a pronoun object the particle must follow it: \"call her back,\" never \"call back her.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a man cupping his hands and shouting a recall command across a dog park while pointing at an Australian shepherd, urgent moment, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a dog park: a man stands tense, pointing urgently at a dog lunging toward his own dog, while a woman nearby cups her hands to call her dog; grass, scattered toys, bright midday light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkɔlɚ ˈbæk/"
       }
     },
     {
       "id": "05",
       "text": "It's my ball.",
       "speaker": "女狗主",
-      "ipa": "/ɪts maɪ bɔl/",
+      "ipa": "/ɪts ˈmaɪ bɔl/",
       "image": "rednote/live-lep106/05.webp",
       "sourcePanels": [
         7
       ],
       "focus": "my ball",
       "analysis": {
-        "translation": "这是我的球。",
+        "translation": "那是我的球。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — plain and universal: holding up the ball, she claims ownership with the simplest possible sentence. In the argument it functions as evidence — the ball was hers to share in the first place.",
+          "explanation": "Yes — natural, plain English everywhere; a short possessive correction with no regional marking.",
           "evidence": [
-            "Said while holding the ball up, the sentence is a claim of fact that reframes the dispute.",
-            "The stress naturally falls on 'my', contrasting her ownership with his dog's possession."
+            "\"It's my ball\" corrects the other owner's \"his ball\"; stress on \"my\" makes the contrast.",
+            "\"It's\" for an object already in view is the normal spoken form."
           ]
         },
         "terms": [
           {
-            "term": "my ball",
-            "chinese": "我的球",
-            "ipa": "/maɪ bɔl/",
-            "originalMeaning": "The possessive claim at the center of the dispute. 'My' asserts ownership; the whole quarrel is about whether owning the ball gives her the right to throw it into a group of dogs.",
+            "term": "It's my (something)",
+            "chinese": "那是我的……",
+            "ipa": "/ɪts ˈmaɪ/",
+            "originalMeaning": "A possessive correction stating who really owns something, usually with contrastive stress on \"my\"; here she corrects \"his ball.\"",
             "synonyms": [
-              "my toy",
-              "that ball is mine"
+              "that's mine",
+              "it belongs to me"
             ],
             "antonyms": [
-              "your ball",
-              "his ball"
+              "it's yours"
             ],
             "examples": [
-              "That's not the park's ball — it's my ball.",
-              "Bring my ball back, please."
+              "Hey, that's not your umbrella — it's my umbrella.",
+              "It's my car, so I get to pick the music."
             ],
-            "historicalEvolution": "'My' is the reduced form of Old English mīn used before nouns; the independent form 'mine' survives for stand-alone use, as in her opponent's 'growling at mine'."
+            "historicalEvolution": "A transparent everyday construction; \"it's\" as a contraction of \"it is\" is recorded from the 1600s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪts maɪ bɔl/",
-          "fastIpa": "/ɪts maɪ bɔl/",
+          "slowIpa": "/ɪts ˈmaɪ ˈbɔl/",
+          "fastIpa": "/ɪts ˈmaɪ bɔl/",
           "carefulSpeakerGuide": "It's MY ball.",
           "fastSpeechFeatures": [
-            "The contrastive stress on 'my' is the whole message; nothing reduces."
+            "\"my\": carries contrastive stress, so it keeps its full diphthong [maɪ] instead of weakening to [mə].",
+            "\"ball\": dark L, falling pitch, de-accented after the contrast."
           ],
-          "intonationAndChunking": "It's MY ball ↘ — ownership stated, full stop.",
-          "keyDifference": "Careful and fluent delivery match; emphasis, not reduction, does the work."
+          "intonationAndChunking": "It's MY ball. ↘ — one group; contrastive focus on \"my.\"",
+          "keyDifference": "Careful speech may stress \"ball\"; fluent, defensive speech piles the stress on \"MY\" and lets \"ball\" fall."
         },
-        "naturalSpeechIpa": "/ɪts maɪ bɔl/",
         "grammar": {
-          "structure": "A minimal statement: 'It's' (it is) + possessive noun phrase 'my ball' as complement.",
+          "structure": "Single clause: subject \"It\" + contracted \"is\" + noun phrase \"my ball.\"",
           "points": [
             {
-              "label": "Possessive determiner 'my'",
+              "label": "Contrastive stress on a determiner",
               "excerpt": "my ball",
-              "explanation": "'My' must attach to a noun; the stand-alone form is 'mine'. The pair 'my ball / at mine' in this scene shows both halves of the system."
+              "explanation": "Stressing \"my\" turns a plain statement into a correction of the previous \"his ball\"; the words alone don't show this, the stress does."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman at a dog park holding up a tennis ball in one hand as proof of ownership, the other owner looking on, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium close-up in a dog park: a woman places a hand on her chest and gestures toward a tennis ball on the grass, speaking firmly to a man in front of her; two dogs blurred in the background; soft afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪts ˈmaɪ bɔl/"
       }
     },
     {
       "id": "06",
       "text": "I brought it for everyone to share.",
       "speaker": "女狗主",
-      "ipa": "/aɪ brɔd ɪt fɚ ˈɛvriˌwʌn tə ʃɛr/",
+      "ipa": "/aɪ ˈbrɔɾɪt fɚ ˈɛvriwʌn tə ˈʃɛr/",
       "image": "rednote/live-lep106/06.webp",
       "sourcePanels": [
         9
       ],
       "focus": "for everyone to share",
       "analysis": {
-        "translation": "我带来就是想让大家一起玩的。",
+        "translation": "我带来是给大家一起玩的。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'I brought it for everyone to share' is natural American justification: the purpose phrase 'for everyone to share' converts the ball from private property into a public good, which is her moral high ground in the argument.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; \"for everyone to share\" is a standard infinitive construction for something meant to be used by a group.",
           "evidence": [
-            "Dog-park culture in the US genuinely runs on shared toys, so the claim is socially legible.",
-            "'Brought' (not 'took') is the right verb for carrying something to a place you also came to."
+            "\"bring something for everyone to share\" is a common pattern for snacks, toys and supplies.",
+            "\"brought\" (past of \"bring\") is right because she carried it to the park.",
+            "\"everyone\" includes all the dogs at the park, not just one."
           ]
         },
         "terms": [
           {
             "term": "for everyone to share",
-            "chinese": "给大家一起分享（玩）的",
-            "ipa": "/fɔr ˈɛvriˌwʌn tə ʃɛr/",
-            "originalMeaning": "A purpose phrase: the ball's intended users were the whole group. 'Share' here means use in common, taking turns, rather than dividing into pieces.",
+            "chinese": "给大家一起用（分享）",
+            "ipa": "/fɚ ˈɛvriˌwʌn tu ˈʃɛr/",
+            "originalMeaning": "Intended to be used or enjoyed by the whole group rather than one person; here the ball is meant for all the dogs.",
             "synonyms": [
-              "for all the dogs to play with",
-              "to share with everyone"
+              "for the group",
+              "for everybody",
+              "communal"
             ],
             "antonyms": [
-              "just for my dog",
-              "to keep to herself"
+              "for personal use",
+              "just for me"
             ],
             "examples": [
-              "I brought extra water for everyone to share.",
-              "She left a box of toys at the park for everyone to share."
+              "I brought a big bag of chips for everyone to share.",
+              "There's a pot of coffee in the break room for everyone to share."
             ],
-            "historicalEvolution": "'Share' as a verb grows from the noun 'share', a portion (Old English scearu, 'a cutting, division'); the communal-use sense — one thing, many users — is the modern extension heard here."
+            "historicalEvolution": "A regular \"for + noun + to-infinitive\" pattern; \"share\" in the sense of using something jointly dates from the 1500s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ brɔt ɪt fɔr ˈɛvriˌwʌn tə ʃɛr/",
-          "fastIpa": "/aɪ brɔd ɪt fɚ ˈɛvriˌwʌn tə ʃɛr/",
-          "carefulSpeakerGuide": "I BROUGHT it / for EVeryone to SHARE.",
+          "slowIpa": "/aɪ ˈbrɔt ɪt fɔr ˈɛvriˌwʌn tu ˈʃɛr/",
+          "fastIpa": "/aɪ ˈbrɔɾɪt fɚ ˈɛvriwʌn tə ˈʃɛr/",
+          "carefulSpeakerGuide": "I BROUGHT it / for EV-ery-one to SHARE.",
           "fastSpeechFeatures": [
-            "'Brought it' flaps to /brɔd ɪt/, and 'for' weakens to /fɚ/."
+            "\"brought it\": the /t/ flaps between vowels, [ˈbrɔɾɪt].",
+            "\"for\": weak form [fɚ].",
+            "\"to share\": \"to\" reduces to [tə]."
           ],
-          "intonationAndChunking": "I BROUGHT it for EVeryone to SHARE ↘ — the defense rests on 'everyone'.",
-          "keyDifference": "Fluent delivery flaps 'brought it' into one beat, so 'everyone to share' carries the argument."
+          "intonationAndChunking": "I BROUGHT it / for EVERYONE to SHARE. ↘ — two groups; focus on \"everyone\" and \"share.\"",
+          "keyDifference": "Careful speech separates \"brought\" and \"it\"; fluent speech flaps them into \"BRAW-dit\" and weakens \"for\" and \"to.\""
         },
-        "naturalSpeechIpa": "/aɪ brɔd ɪt fɚ ˈɛvriˌwʌn tə ʃɛr/",
         "grammar": {
-          "structure": "A past-tense statement 'I brought it' plus a purpose infinitive phrase 'for everyone to share'.",
+          "structure": "Main clause: subject \"I\" + past \"brought\" + object \"it\" + purpose phrase \"for everyone to share.\"",
           "points": [
             {
-              "label": "Purpose phrase with 'for + noun + infinitive'",
+              "label": "For + noun + to-infinitive",
               "excerpt": "for everyone to share",
-              "explanation": "The pattern 'for everyone to share' names both the beneficiaries ('everyone') and the intended action ('to share') — the compact way to state what something was brought for."
+              "explanation": "\"everyone\" is the logical subject of \"share\": it means \"so that everyone could share it.\" The object \"it\" is understood and not repeated after \"share.\""
+            },
+            {
+              "label": "Simple past",
+              "excerpt": "brought",
+              "explanation": "A completed past action; \"brought\" (not \"took\") is used because the movement was toward where they are now."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman at a dog park gesturing generously toward a group of dogs as she explains she brought the ball for all of them, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 wide shot in a public dog park: a woman tosses a tennis ball from a mesh bag toward a group of several playful dogs on the grass while other owners watch; bright, friendly morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈbrɔɾɪt fɚ ˈɛvriwʌn tə ˈʃɛr/"
       }
     },
     {
       "id": "07",
       "text": "You threw it into the middle of them.",
       "speaker": "男狗主",
-      "ipa": "/jə θru ɪt ˈɪntə ðə ˈmɪdəl əv ðəm/",
+      "ipa": "/ju ˈθruɪt ɪntə ðə ˈmɪɾl̩ əv əm/",
       "image": "rednote/live-lep106/07.webp",
       "sourcePanels": [
         11
       ],
       "focus": "into the middle of them",
       "analysis": {
-        "translation": "是你把球扔进狗群里的。",
+        "translation": "是你把球扔到它们中间的。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the counter-charge is phrased in concrete American terms: 'into the middle of them' paints the exact landing spot, turning her generosity defense into the cause of the fight.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; \"into the middle of them\" is the normal way to say she threw it right among the dogs.",
           "evidence": [
-            "'Threw into the middle' assigns agency: the problem is not the ball but where she threw it.",
-            "The stressed 'You' at the front does the accusing."
+            "\"threw it into the middle of\" stresses that the ball landed among the dogs, which started the fight.",
+            "\"right into the middle of them\" would add emphasis; Americans often add \"right.\"",
+            "\"them\" refers back to the dogs; context makes the reference clear."
           ]
         },
         "terms": [
           {
-            "term": "into the middle of them",
-            "chinese": "扔到它们中间",
-            "ipa": "/ˈɪntu ðə ˈmɪdəl ʌv ðəm/",
-            "originalMeaning": "Into the center of the group. 'Into' marks motion toward an interior point; the phrase accuses her of dropping a contested prize into the exact spot where dogs would fight over it.",
+            "term": "into the middle of (something)",
+            "chinese": "到……中间",
+            "ipa": "/ˈɪntu ðə ˈmɪdəl əv/",
+            "originalMeaning": "To a position surrounded by people, animals or things, often implying it causes trouble; here the ball landed among the dogs.",
             "synonyms": [
-              "right into the group",
-              "into the middle of the pack"
+              "among",
+              "right in the midst of"
             ],
             "antonyms": [
-              "off to the side",
-              "away from them"
+              "away from",
+              "off to the side"
             ],
             "examples": [
-              "He tossed the treat into the middle of the puppies.",
-              "Don't throw food into the middle of a group of dogs."
+              "The kid kicked the ball right into the middle of the picnic.",
+              "I walked into the middle of their argument without realizing it."
             ],
-            "historicalEvolution": "'Middle' is Old English middel, the central point; 'into' has marked motion-to-interior since Old English, distinct from static 'in' — the distinction this accusation depends on."
+            "historicalEvolution": "\"Middle\" is Old English \"middel\"; \"into the middle of\" is a transparent prepositional phrase in use for centuries."
+          },
+          {
+            "term": "throw (something) into",
+            "chinese": "把……扔进",
+            "ipa": "/ˈθroʊ ... ˈɪntu/",
+            "originalMeaning": "Send something through the air with your hand so it lands inside an area; here the ball landed among the dogs.",
+            "synonyms": [
+              "toss into",
+              "chuck into"
+            ],
+            "antonyms": [
+              "pull out of",
+              "keep out of"
+            ],
+            "examples": [
+              "Just throw your jacket into the back seat.",
+              "She threw the receipt into the trash without looking at it."
+            ],
+            "historicalEvolution": "\"Throw\" comes from Old English \"thrāwan\" (to twist, turn); the sense of hurling through the air developed in Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ju θru ɪt ˈɪntu ðə ˈmɪdəl ʌv ðəm/",
-          "fastIpa": "/jə θru ɪt ˈɪntə ðə ˈmɪdəl əv ðəm/",
-          "carefulSpeakerGuide": "YOU THREW it / INto the MIDdle of them.",
+          "slowIpa": "/ju ˈθru ɪt ˈɪntu ðə ˈmɪdəl əv ðɛm/",
+          "fastIpa": "/ju ˈθruɪt ɪntə ðə ˈmɪɾl̩ əv əm/",
+          "carefulSpeakerGuide": "YOU THREW it / into the MID-dle of them.",
           "fastSpeechFeatures": [
-            "'Into' reduces to /ˈɪntə/ and 'of them' to /əv ðəm/ in the unstressed tail."
+            "\"threw it\": linked with a glide, [ˈθruwɪt].",
+            "\"into\": reduces to [ɪntə] before a consonant.",
+            "\"middle\": the /d/ is flapped and the vowel becomes a syllabic L, [ˈmɪɾl̩].",
+            "\"of them\": \"them\" reduces to [əm]."
           ],
-          "intonationAndChunking": "YOU threw it into the MIDdle of them ↘ — blame lands on 'you' and 'middle'.",
-          "keyDifference": "Fluent delivery weakens everything after 'middle', so the accusation's geography is what sticks."
+          "intonationAndChunking": "YOU threw it / into the MIDDLE of them. ↘ — two groups; accusing stress on \"you\" and focus on \"middle.\"",
+          "keyDifference": "Careful speech says \"of them\" fully; fluent speech says \"MID-l of-em,\" with heavy blame-stress on \"YOU.\""
         },
-        "naturalSpeechIpa": "/jə θru ɪt ˈɪntə ðə ˈmɪdəl əv ðəm/",
         "grammar": {
-          "structure": "A simple past-tense statement: subject 'You' + 'threw' + object 'it' + directional phrase 'into the middle of them'.",
+          "structure": "Single clause: subject \"You\" + past \"threw\" + object \"it\" + directional prepositional phrase \"into the middle of them.\"",
           "points": [
             {
-              "label": "Directional 'into' vs static 'in'",
-              "excerpt": "threw it into the middle",
-              "explanation": "Throwing is motion, so the preposition must be 'into'; 'in the middle' would describe where the ball already was, not the act she is blamed for."
+              "label": "Simple past",
+              "excerpt": "You threw it",
+              "explanation": "A single completed action; stress on \"You\" assigns blame back to the other owner."
+            },
+            {
+              "label": "Complex preposition of direction",
+              "excerpt": "into the middle of them",
+              "explanation": "\"into\" shows movement to a destination, and \"the middle of them\" names the spot among the dogs; \"in the middle\" alone would describe location, not the throw's path."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a man at a dog park pointing toward the center of a cluster of dogs where a tennis ball lies, making an accusation, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 wide shot in a dog park: a tennis ball in mid-air lands among three excited dogs who all turn toward it, while a man in the foreground looks back at a woman with an accusing expression; bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ju ˈθruɪt ɪntə ðə ˈmɪɾl̩ əv əm/"
       }
     },
     {
       "id": "08",
       "text": "They were fine before that.",
       "speaker": "男狗主",
-      "ipa": "/ðeɪ wɚ faɪn bɪˈfɔr ðæt/",
+      "ipa": "/ðeɪ wɚ ˈfaɪn bəˈfɔr ðæt̚/",
       "image": "rednote/live-lep106/08.webp",
       "sourcePanels": [
         12
       ],
       "focus": "before that",
       "analysis": {
-        "translation": "之前它们明明都好好的。",
+        "translation": "在那之前它们都好好的。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'They were fine before that' is the classic American before-and-after argument: everything was calm until your action. 'Fine' understates the peace, which makes the contrast sharper.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; \"were fine\" is the standard casual way to say nothing was wrong.",
           "evidence": [
-            "'Before that' points at her throw as the dividing line of the story.",
-            "The sentence's simplicity is rhetorical — no details to dispute."
+            "\"fine\" meaning \"okay, getting along, no problem\" is the normal casual word.",
+            "\"before that\" points back to the throwing of the ball.",
+            "Americans might also say \"They were getting along fine until then.\""
           ]
         },
         "terms": [
           {
+            "term": "be fine",
+            "chinese": "好好的；没事",
+            "ipa": "/bi ˈfaɪn/",
+            "originalMeaning": "Be in an acceptable state, with no problem or trouble; here the dogs were getting along without conflict.",
+            "synonyms": [
+              "be okay",
+              "be all right",
+              "get along"
+            ],
+            "antonyms": [
+              "be at each other's throats",
+              "fight"
+            ],
+            "examples": [
+              "The kids were fine until someone mentioned ice cream.",
+              "Don't worry about me — I'm fine, just tired."
+            ],
+            "historicalEvolution": "\"Fine\" comes via Old French from Latin \"finis\" (end, limit); the casual meaning \"satisfactory, okay\" is recorded from the 1800s."
+          },
+          {
             "term": "before that",
             "chinese": "在那之前",
-            "ipa": "/bɪˈfɔr ðæt/",
-            "originalMeaning": "Prior to the event just mentioned. As a closing phrase it draws a timeline: peace on one side, trouble on the other, with her throw as the hinge.",
+            "ipa": "/bɪˈfɔr ˈðæt/",
+            "originalMeaning": "Earlier than the event just mentioned; here, before the ball was thrown.",
             "synonyms": [
               "until then",
               "up to that point"
             ],
             "antonyms": [
               "after that",
-              "from then on"
+              "since then"
             ],
             "examples": [
-              "The dogs were calm before that.",
-              "We never had this problem before that."
+              "I worked in sales for a while; before that, I was teaching.",
+              "The meeting got tense at the end, but before that, it went smoothly."
             ],
-            "historicalEvolution": "'Before' is Old English beforan, 'in front, in advance'; the anaphoric use 'before that' — pointing back at a just-narrated event — is a staple of spoken argument."
+            "historicalEvolution": "A transparent combination of Old English \"beforan\" and the demonstrative \"that.\""
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðeɪ wɚ faɪn bɪˈfɔr ðæt/",
-          "fastIpa": "/ðeɪ wɚ faɪn bɪˈfɔr ðæt/",
-          "carefulSpeakerGuide": "They were FINE / beFORE THAT.",
+          "slowIpa": "/ðeɪ wɚ ˈfaɪn bɪˈfɔr ˈðæt/",
+          "fastIpa": "/ðeɪ wɚ ˈfaɪn bəˈfɔr ðæt̚/",
+          "carefulSpeakerGuide": "They were FINE / be-FORE THAT.",
           "fastSpeechFeatures": [
-            "'Were' takes its weak rhotic form /wɚ/; the two beats are 'fine' and 'that'."
+            "\"were\": weak form [wɚ].",
+            "\"before\": first vowel reduces to [bə].",
+            "\"that\": final /t/ often unreleased or glottalized, [ðæt̚]."
           ],
-          "intonationAndChunking": "They were FINE before THAT ↘ — a closed, settled fall: case closed.",
-          "keyDifference": "Little reduces here; the argument is carried by the timeline contrast, not by speed."
+          "intonationAndChunking": "They were FINE ↘ / before THAT. ↘ — two groups; focus on \"fine,\" with \"that\" pointing at the throw.",
+          "keyDifference": "Careful speech keeps the /t/ of \"that\" audible; fluent speech cuts it off and reduces \"before\" to \"buh-FOR.\""
         },
-        "naturalSpeechIpa": "/ðeɪ wɚ faɪn bɪˈfɔr ðæt/",
         "grammar": {
-          "structure": "A past-tense statement: 'They were fine' + time adverbial 'before that'.",
+          "structure": "Single clause: subject \"They\" + past \"were\" + adjective \"fine\" + time adverbial \"before that.\"",
           "points": [
             {
-              "label": "Anaphoric time phrase",
+              "label": "Demonstrative \"that\" referring to an event",
               "excerpt": "before that",
-              "explanation": "'That' refers to her throw; the phrase turns a narrated event into a point on a timeline without repeating it."
+              "explanation": "\"that\" points back to the whole action in the previous line (throwing the ball), not to a thing."
+            },
+            {
+              "label": "Linking verb + adjective",
+              "excerpt": "They were fine",
+              "explanation": "\"were\" links the subject to a state; the simple past describes the situation as it was."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a man at a dog park gesturing back over his shoulder as if to say things were peaceful before, dogs now tense in the foreground, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a dog park: a man gestures with an open palm toward two dogs that now stand stiffly apart over a tennis ball, while explaining to a frustrated woman; green grass, warm natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðeɪ wɚ ˈfaɪn bəˈfɔr ðæt̚/"
       }
     },
     {
       "id": "09",
       "text": "Okay, blaming each other isn't helping.",
       "speaker": "女狗主",
-      "ipa": "/oʊˈkeɪ, ˈbleɪmɪŋ itʃ ˈʌðɚ ˈɪzn̩ ˈhɛlpɪŋ/",
+      "ipa": "/oʊˈkeɪ | ˈbleɪmɪŋ iˈtʃʌðɚ ˈɪzn̩ ˈhɛlpɪn/",
       "image": "rednote/live-lep106/09.webp",
       "sourcePanels": [
         13,
@@ -547,436 +697,526 @@
       ],
       "focus": "blaming each other",
       "analysis": {
-        "translation": "好了，互相指责也解决不了问题。",
+        "translation": "好了，互相指责也没用。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is the de-escalation sentence, and it is phrased the way Americans are coached to phrase it: name the shared behavior ('blaming each other') and judge the behavior, not the person. The gerund subject makes the activity itself the problem.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; \"X isn't helping\" is a common, slightly understated way to say something is making things worse or wasting time.",
           "evidence": [
-            "'Okay,' as an opener resets the conversation — a verbal deep breath.",
-            "'Isn't helping' is the standard American verdict on any counterproductive tactic."
+            "\"isn't helping\" is a standard de-escalation formula (\"Yelling isn't helping\").",
+            "A gerund phrase (\"blaming each other\") as subject is idiomatic for naming an activity.",
+            "\"Okay,\" opens a turn that changes direction, typical in American speech."
           ]
         },
         "terms": [
           {
-            "term": "blaming each other",
+            "term": "blame each other",
             "chinese": "互相指责",
-            "ipa": "/ˈbleɪmɪŋ itʃ ˈʌðɚ/",
-            "originalMeaning": "Each side assigning fault to the other. As a gerund phrase it becomes the subject of the sentence — the activity, not either person, is what gets criticized, which is why the line lowers the temperature.",
+            "ipa": "/ˈbleɪm ˌitʃ ˈʌðɚ/",
+            "originalMeaning": "Each side says the other is responsible for a problem; here both owners have been accusing each other.",
             "synonyms": [
-              "pointing fingers at each other",
-              "fault-finding"
+              "point fingers",
+              "accuse each other"
             ],
             "antonyms": [
-              "working it out",
-              "taking responsibility"
+              "take responsibility",
+              "own up"
             ],
             "examples": [
-              "Blaming each other isn't helping; let's just fix it.",
-              "The dogs settled once the owners stopped blaming each other."
+              "Instead of blaming each other, let's figure out how to fix the bug.",
+              "My parents spent the whole drive blaming each other for getting lost."
             ],
-            "historicalEvolution": "'Blame' came through Old French blâmer from Latin blasphemare, 'to speak ill of'; the reciprocal 'each other' construction lets the sentence accuse both sides symmetrically — and therefore neither."
+            "historicalEvolution": "\"Blame\" comes via Old French from Late Latin \"blasphemare\"; \"each other\" as a reciprocal pronoun is Old English in origin."
           },
           {
-            "term": "isn't helping",
-            "chinese": "没用、于事无补",
+            "term": "(something) isn't helping",
+            "chinese": "……没用；……只会添乱",
             "ipa": "/ˈɪzənt ˈhɛlpɪŋ/",
-            "originalMeaning": "The standard judgment that a tactic is producing nothing. It evaluates the strategy's results, leaving both people free to drop it without losing face.",
+            "originalMeaning": "A mild, understated way to say an action is making a situation no better or even worse; here it tells both people to stop arguing.",
             "synonyms": [
-              "isn't working",
-              "isn't doing any good"
+              "isn't doing any good",
+              "is making it worse",
+              "won't get us anywhere"
             ],
             "antonyms": [
               "is helping",
-              "is solving it"
+              "is doing some good"
             ],
             "examples": [
-              "Shouting isn't helping.",
-              "Checking the map again isn't helping; let's ask someone."
+              "Honking isn't helping — the traffic isn't moving anyway.",
+              "Panicking isn't helping; let's just call the landlord."
             ],
-            "historicalEvolution": "'Help' is Old English helpan; the progressive verdict 'isn't helping' — judging an ongoing activity by its ongoing lack of effect — is a distinctly modern conversational formula."
+            "historicalEvolution": "\"Help\" is Old English \"helpan\"; the understated negative \"isn't helping\" as a rebuke is a modern conversational use of uncertain specific origin."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊˈkeɪ, ˈbleɪmɪŋ itʃ ˈʌðɚ ˈɪzənt ˈhɛlpɪŋ/",
-          "fastIpa": "/oʊˈkeɪ, ˈbleɪmɪŋ itʃ ˈʌðɚ ˈɪzn̩ ˈhɛlpɪŋ/",
-          "carefulSpeakerGuide": "O-KAY, / BLAMing each Other ISn't HELPing.",
+          "slowIpa": "/oʊˈkeɪ | ˈbleɪmɪŋ ˌitʃ ˈʌðɚ ˈɪzənt ˈhɛlpɪŋ/",
+          "fastIpa": "/oʊˈkeɪ | ˈbleɪmɪŋ iˈtʃʌðɚ ˈɪzn̩ ˈhɛlpɪn/",
+          "carefulSpeakerGuide": "o-KAY / BLAM-ing each OTH-er / IS-n't HELP-ing.",
           "fastSpeechFeatures": [
-            "'Isn't' can compress to /ˈɪzn̩/ with a syllabic n in quick delivery."
+            "\"each other\": links into one unit, [iˈtʃʌðɚ].",
+            "\"isn't\": syllabic n and the /t/ often drops before /h/, [ˈɪzn̩].",
+            "\"helping\": ending [ɪn] in casual speech."
           ],
-          "intonationAndChunking": "O-KAY ↘, / BLAMing each other isn't HELPing ↘ — the reset, then the verdict.",
-          "keyDifference": "Fluent delivery keeps 'blaming each other' as one rhythmic chunk; the phrase must stay intelligible because it is the peace offering's core."
+          "intonationAndChunking": "OKAY ↘ / BLAMING each other / ISN'T helping. ↘ — three groups; focus on \"isn't.\"",
+          "keyDifference": "Careful speech pronounces the /t/ in \"isn't\"; fluent speech says \"IZ-n HELP-in,\" with a calming falling tone."
         },
-        "naturalSpeechIpa": "/oʊˈkeɪ, ˈbleɪmɪŋ itʃ ˈʌðɚ ˈɪzn̩ ˈhɛlpɪŋ/",
         "grammar": {
-          "structure": "A statement whose subject is a gerund phrase: 'Blaming each other' + 'isn't helping'.",
+          "structure": "Discourse marker \"Okay,\" + main clause: gerund-phrase subject \"blaming each other\" + present progressive negative \"isn't helping.\"",
           "points": [
             {
               "label": "Gerund phrase as subject",
-              "excerpt": "blaming each other isn't helping",
-              "explanation": "Turning the activity into the subject lets her criticize the pattern without a 'you' — the classic de-escalation grammar. A pronoun version ('You blaming me isn't helping') would restart the fight."
+              "excerpt": "blaming each other",
+              "explanation": "The -ing form names the activity and acts as a noun subject; a to-infinitive (\"To blame each other isn't helping\") would sound stiff."
             },
             {
-              "label": "Reciprocal pronoun",
-              "excerpt": "each other",
-              "explanation": "'Each other' distributes the blame to both sides equally; that symmetry is the sentence's fairness claim."
+              "label": "Intransitive \"help\" in the progressive",
+              "excerpt": "isn't helping",
+              "explanation": "\"help\" here has no object; the progressive describes what is happening right now in the argument."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman at a dog park holding both palms down in a calming gesture between two tense dogs lying face to face, proposing a truce, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a dog park: a woman raises both palms in a calming gesture toward a man who has been arguing with her, two tense dogs standing a few feet away; overcast soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊˈkeɪ | ˈbleɪmɪŋ iˈtʃʌðɚ ˈɪzn̩ ˈhɛlpɪn/"
       }
     },
     {
       "id": "10",
       "text": "He's guarding the ball.",
       "speaker": "女狗主",
-      "ipa": "/hiz ˈɡɑrdɪŋ ðə bɔl/",
+      "ipa": "/hiz ˈɡɑrdɪn ðə ˈbɔl/",
       "image": "rednote/live-lep106/10.webp",
       "sourcePanels": [
         15
       ],
       "focus": "guarding",
       "analysis": {
-        "translation": "它现在在护球。",
+        "translation": "他在护球。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'guarding' is the term American trainers use for resource guarding, a dog holding and defending a valued item. Naming the behavior technically moves the talk from blame to management.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; \"guarding\" is the standard dog-training word for a dog protecting a toy or food, as in \"resource guarding.\"",
           "evidence": [
-            "Once the behavior is named 'guarding', the correct response (don't reach for it) follows automatically.",
-            "The present progressive marks it as the dog's current state."
+            "\"guard\" with a toy or food as object is common dog-owner and trainer vocabulary.",
+            "\"He\" refers to the male dog; owners use he or she for pets.",
+            "The present progressive \"is guarding\" describes behavior happening right now."
           ]
         },
         "terms": [
           {
-            "term": "guarding",
-            "chinese": "护着（护食、护玩具）",
-            "ipa": "/ˈɡɑrdɪŋ/",
-            "originalMeaning": "Resource guarding: a dog staying over an item, tense and ready to defend it from approach. Trainers treat it as a stress behavior to manage, not naughtiness to punish.",
+            "term": "guard (something)",
+            "chinese": "护着；守着（不让别人碰）",
+            "ipa": "/ˈɡɑrd/",
+            "originalMeaning": "Protect something and keep others away from it; for dogs, defending a toy, food or space, often with growling or stiffening. Here the dog won't let others near the ball.",
             "synonyms": [
-              "resource guarding",
-              "protecting",
-              "hovering over"
+              "protect",
+              "defend",
+              "hoard"
             ],
             "antonyms": [
-              "sharing",
-              "dropping it",
-              "ignoring"
+              "share",
+              "give up",
+              "drop"
             ],
             "examples": [
-              "He's guarding the ball, so give him space.",
-              "Guarding is common in rescue dogs."
+              "Our dog guards her food bowl, so we feed her in a separate room.",
+              "The goalie guarded the net like his life depended on it."
             ],
-            "historicalEvolution": "'Guard' entered English from Old French garder, 'to watch, protect'; the dog-behavior term 'resource guarding' was popularized by American trainers in the late 20th century."
+            "historicalEvolution": "\"Guard\" comes from Old French \"garder,\" of Germanic origin; the dog-training term \"resource guarding\" is late twentieth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/hiz ˈɡɑrdɪŋ ðə bɔl/",
-          "fastIpa": "/hiz ˈɡɑrdɪŋ ðə bɔl/",
-          "carefulSpeakerGuide": "He's GUARDing the BALL.",
+          "slowIpa": "/hiz ˈɡɑrdɪŋ ðə ˈbɔl/",
+          "fastIpa": "/hiz ˈɡɑrdɪn ðə ˈbɔl/",
+          "carefulSpeakerGuide": "He's GUARD-ing the BALL.",
           "fastSpeechFeatures": [
-            "A clean, technical sentence — little reduces beyond the contraction 'He's'."
+            "\"guarding\": rhotic [ɑr], ending often [ɪn] in casual speech.",
+            "\"the\": weak [ðə] before a consonant."
           ],
-          "intonationAndChunking": "He's GUARDing the BALL ↘ — a calm diagnosis, deliberately unheated.",
-          "keyDifference": "Careful and fluent delivery are alike; the calm comes from tempo and level pitch."
+          "intonationAndChunking": "He's GUARDING the ball. ↘ — one group; focus on \"guarding,\" the explanation.",
+          "keyDifference": "Careful speech says \"guard-ING\"; fluent speech shortens it to \"GAR-din\" and lets \"the ball\" fall away."
         },
-        "naturalSpeechIpa": "/hiz ˈɡɑrdɪŋ ðə bɔl/",
         "grammar": {
-          "structure": "A present-progressive statement: 'He's guarding the ball', subject + contracted auxiliary + verb-ing + object.",
+          "structure": "Single clause: subject \"He\" + contracted \"is\" + present participle \"guarding\" + object \"the ball.\"",
           "points": [
             {
-              "label": "Progressive for a temporary state",
+              "label": "Present progressive",
               "excerpt": "He's guarding",
-              "explanation": "The progressive frames guarding as the dog's current, temporary condition — not his character — which keeps the plan focused on the next few minutes."
+              "explanation": "Describes behavior happening now; \"He guards the ball\" would describe a regular habit instead."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a chocolate Labrador lying with a tennis ball tucked between its paws, body tense over it, at a dog park, close medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 low-angle close-up in a dog park: a dog lies stiffly over a tennis ball between its front paws, head low and eyes hard, while another dog keeps a cautious distance; owners' legs blurred behind; natural afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hiz ˈɡɑrdɪn ðə ˈbɔl/"
       }
     },
     {
       "id": "11",
       "text": "Let's call the other dogs away.",
       "speaker": "女狗主",
-      "ipa": "/lɛts kɔl ðə ˈʌðɚ dɔɡz əˈweɪ/",
+      "ipa": "/lɛts ˈkɔl ði ˈʌðɚ ˈdɑɡz əˈweɪ/",
       "image": "rednote/live-lep106/11.webp",
       "sourcePanels": [
         16
       ],
       "focus": "call the other dogs away",
       "analysis": {
-        "translation": "先把其他的狗叫开吧。",
+        "translation": "我们先把别的狗叫开吧。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Let's call the other dogs away' is a practical American proposal: 'call away' is the phrasal verb for summoning something off and out of a situation, and 'Let's' recruits the other owner into the plan.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; \"call (dogs) away\" is clear and idiomatic for summoning animals away from a spot.",
           "evidence": [
-            "The proposal distributes the work: each owner calls their own dog.",
-            "'The other dogs' widens the fix beyond the two fighting dogs."
+            "\"call away\" means summon away from somewhere; with dogs it describes calling them by name or whistle.",
+            "\"Let's\" makes a cooperative suggestion, a shift from blaming to working together.",
+            "\"call the other dogs off\" is also used, but suggests stopping an attack."
           ]
         },
         "terms": [
           {
-            "term": "call away",
-            "chinese": "把……叫开、唤走",
-            "ipa": "/kɔl əˈweɪ/",
-            "originalMeaning": "To summon someone or an animal away from a place or activity. Here it clears the audience of dogs whose presence keeps the tension high.",
+            "term": "call (someone) away",
+            "chinese": "把……叫开",
+            "ipa": "/ˈkɔl əˈweɪ/",
+            "originalMeaning": "Summon a person or animal away from a place or activity; with people, it often means being needed elsewhere. Here it means calling the dogs away from the guarded ball.",
             "synonyms": [
               "call off",
-              "call back",
-              "wave away"
+              "recall",
+              "lure away"
             ],
             "antonyms": [
-              "call over",
-              "let them gather"
+              "send in",
+              "let loose"
             ],
             "examples": [
-              "Let's call the other dogs away.",
-              "She called her dog away from the fence."
+              "The manager was called away to deal with a customer complaint.",
+              "I called the kids away from the edge of the pool."
             ],
-            "historicalEvolution": "A transparent phrasal verb: 'call' (summon) plus 'away' (removal); the combination has been used for calling people and animals off a scene since the 19th century."
+            "historicalEvolution": "\"Call\" is from Old Norse \"kalla\"; \"call away\" for summoning someone elsewhere has been in English since at least the 1600s."
+          },
+          {
+            "term": "let's (do something)",
+            "chinese": "我们……吧",
+            "ipa": "/ˈlɛts/",
+            "originalMeaning": "A contraction of \"let us\" used to suggest doing something together; here it proposes a joint plan.",
+            "synonyms": [
+              "why don't we",
+              "how about we"
+            ],
+            "antonyms": [
+              "let's not"
+            ],
+            "examples": [
+              "Let's grab lunch before the meeting.",
+              "Let's take a five-minute break and come back to this."
+            ],
+            "historicalEvolution": "\"Let's\" as a contraction of \"let us\" is recorded from the late 1500s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/lɛts kɔl ðə ˈʌðɚ dɔɡz əˈweɪ/",
-          "fastIpa": "/lɛts kɔl ðə ˈʌðɚ dɔɡz əˈweɪ/",
-          "carefulSpeakerGuide": "LET'S call the Other DOGS aWAY.",
+          "slowIpa": "/ˈlɛts ˈkɔl ði ˈʌðɚ ˈdɑɡz əˈweɪ/",
+          "fastIpa": "/lɛts ˈkɔl ði ˈʌðɚ ˈdɑɡz əˈweɪ/",
+          "carefulSpeakerGuide": "Let's CALL the OTH-er DOGS a-WAY.",
           "fastSpeechFeatures": [
-            "The final 'away' takes the beat, marking the goal of the maneuver."
+            "\"the other\": \"the\" is [ði] before a vowel, linking to \"other.\"",
+            "\"dogs away\": final /z/ links straight into \"away,\" [ˈdɑɡzəˈweɪ]."
           ],
-          "intonationAndChunking": "LET'S call the other dogs aWAY ↘ — a plan stated as one smooth motion.",
-          "keyDifference": "Little reduces; proposals are delivered clearly so they can be acted on at once."
+          "intonationAndChunking": "Let's call the OTHER dogs aWAY. ↘ — one group; focus on \"other\" (not the guarding one) and \"away.\"",
+          "keyDifference": "Careful speech pauses before \"away\"; fluent speech links \"dogs-away\" into one smooth stretch."
         },
-        "naturalSpeechIpa": "/lɛts kɔl ðə ˈʌðɚ dɔɡz əˈweɪ/",
         "grammar": {
-          "structure": "A suggestion imperative: 'Let's' + verb phrase 'call the other dogs away' with object and particle.",
+          "structure": "Let's-imperative: \"Let's\" + base verb \"call\" + object \"the other dogs\" + particle \"away.\"",
           "points": [
             {
-              "label": "'Let's' inclusive imperative",
+              "label": "Let's + base verb (first-person imperative)",
               "excerpt": "Let's call",
-              "explanation": "'Let's' includes the listener in the action — the grammar of cooperation, replacing the earlier one-sided commands like 'Call her back!'."
+              "explanation": "Makes a suggestion that includes the speaker; it's gentler than a direct command and fits de-escalation."
+            },
+            {
+              "label": "Phrasal verb with object before the particle",
+              "excerpt": "call the other dogs away",
+              "explanation": "The object sits between verb and particle, the most natural order when the object is short; \"call away the other dogs\" is possible but less common."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of two dog owners at a dog park calling their dogs away from a tense pair of dogs, hands cupped, teamwork mood, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 wide shot in a dog park: a woman and a man stand a few steps apart, both clapping and calling as several dogs trot toward them, leaving one dog alone with a tennis ball in the middle of the grass; bright natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/lɛts ˈkɔl ði ˈʌðɚ ˈdɑɡz əˈweɪ/"
       }
     },
     {
       "id": "12",
       "text": "I've never seen him do this before.",
       "speaker": "男狗主",
-      "ipa": "/aɪv ˈnɛvɚ sin ɪm du ðɪs bɪˈfɔr/",
+      "ipa": "/aɪv ˈnɛvɚ ˈsinɪm ˈdu ðɪs bəˈfɔr/",
       "image": "rednote/live-lep106/12.webp",
       "sourcePanels": [
         18
       ],
       "focus": "never seen him do this before",
       "analysis": {
-        "translation": "我以前从没见过它这样。",
+        "translation": "我从没见过他这样。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'I've never seen him do this before' is the standard American owner's disclaimer: the present perfect with 'never' swears this behavior is out of character, which softens blame on the dog and the owner alike.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; \"I've never seen him do this before\" is the standard way owners say a behavior is out of character.",
           "evidence": [
-            "It defends the dog's character while admitting the facts of the moment.",
-            "'Do this' stays vague on purpose — the growling and guarding need no re-naming."
+            "\"never ... before\" is a common, slightly redundant emphasis that is fully idiomatic.",
+            "\"see him do this\" uses a bare infinitive after a perception verb, the normal pattern.",
+            "Americans also say \"He's never done this before.\""
           ]
         },
         "terms": [
           {
-            "term": "never seen him do this",
-            "chinese": "从没见过它这样",
-            "ipa": "/ˈnɛvɚ sin hɪm du ðɪs/",
-            "originalMeaning": "A present-perfect claim about all experience up to now: in the speaker's whole history with the dog, this behavior has zero occurrences. It is the strongest available statement that the dog is 'not like this'.",
+            "term": "I've never seen (someone) do this before",
+            "chinese": "我从没见过（某人）这样",
+            "ipa": "/aɪv ˈnɛvɚ ˈsin ... ˈdu ˈðɪs bɪˈfɔr/",
+            "originalMeaning": "A set way of saying a behavior is unusual and out of character; here the owner is surprised by his dog's aggression.",
             "synonyms": [
-              "he's never done this before",
-              "this is a first"
+              "this isn't like him",
+              "he's never done this",
+              "this is new"
             ],
             "antonyms": [
               "he does this all the time",
-              "typical of him"
+              "typical"
             ],
             "examples": [
-              "I've never seen him do this before — he's usually so calm.",
-              "She's never seen the cat act like this."
+              "I've never seen my dad cry before, so it really got to me.",
+              "Our printer's acting weird — I've never seen it do this before."
             ],
-            "historicalEvolution": "The 'have never + participle' frame for lifetime experience solidified in early modern English; 'before' appended at the end reinforces the up-to-now boundary."
+            "historicalEvolution": "A transparent combination of the present perfect with \"never\" and a perception-verb complement, common in modern English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪv ˈnɛvɚ sin hɪm du ðɪs bɪˈfɔr/",
-          "fastIpa": "/aɪv ˈnɛvɚ sin ɪm du ðɪs bɪˈfɔr/",
-          "carefulSpeakerGuide": "I've NEVer seen him DO this beFORE.",
+          "slowIpa": "/aɪv ˈnɛvɚ ˈsin hɪm ˈdu ˈðɪs bɪˈfɔr/",
+          "fastIpa": "/aɪv ˈnɛvɚ ˈsinɪm ˈdu ðɪs bəˈfɔr/",
+          "carefulSpeakerGuide": "I've NEV-er SEEN him DO this be-FORE.",
           "fastSpeechFeatures": [
-            "'Him' drops to /ɪm/; 'I've' is one quick syllable."
+            "\"seen him\": the /h/ drops and the words link, [ˈsinɪm].",
+            "\"I've\": the contracted \"have\" is just [v].",
+            "\"before\": reduced first syllable, [bəˈfɔr]."
           ],
-          "intonationAndChunking": "I've NEVer seen him do this beFORE ↘ — the disclaimer settles on 'before'.",
-          "keyDifference": "Fluent delivery lightens the pronouns so 'never' and 'before' — the two ends of the time claim — carry the sentence."
+          "intonationAndChunking": "I've NEVER seen him do this beFORE. ↘ — one group; strong focus on \"never.\"",
+          "keyDifference": "Careful speech keeps the /h/ in \"him\"; fluent speech says \"SEEN-im\" and lets the stress rise on \"NEVER.\""
         },
-        "naturalSpeechIpa": "/aɪv ˈnɛvɚ sin ɪm du ðɪs bɪˈfɔr/",
         "grammar": {
-          "structure": "A present-perfect statement: 'I've never seen him do this before', with the perception-verb pattern 'see + object + bare infinitive'.",
+          "structure": "Single clause: subject \"I\" + present perfect \"have never seen\" + object \"him\" + bare-infinitive complement \"do this\" + adverb \"before.\"",
           "points": [
             {
-              "label": "Perception verb with bare infinitive",
-              "excerpt": "seen him do this",
-              "explanation": "After 'see', the object takes the base verb without 'to': 'seen him do', not 'seen him to do'. The bare infinitive presents the act as a whole observed event."
+              "label": "Present perfect with never",
+              "excerpt": "I've never seen",
+              "explanation": "Covers the whole of the speaker's life up to now; the simple past (\"I never saw\") would sound like a closed past period."
             },
             {
-              "label": "Present perfect with 'never'",
-              "excerpt": "I've never seen",
-              "explanation": "The perfect spans the speaker's entire experience to date; 'never' makes the count zero, which is the disclaimer's force."
+              "label": "Perception verb + object + bare infinitive",
+              "excerpt": "seen him do this",
+              "explanation": "After \"see,\" the bare infinitive \"do\" presents the whole action; \"seen him doing this\" would focus on the action in progress."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a man looking down at his chocolate Labrador with genuine surprise and concern, shaking his head slightly, dog park, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a dog park: a man holding an empty leash stares at his stiff, ball-guarding dog with a bewildered, embarrassed expression, a woman beside him; soft natural daylight, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪv ˈnɛvɚ ˈsinɪm ˈdu ðɪs bəˈfɔr/"
       }
     },
     {
       "id": "13",
       "text": "I'll put the treats and spare toys away.",
       "speaker": "女狗主",
-      "ipa": "/aɪl pʊt ðə trits ən spɛr tɔɪz əˈweɪ/",
+      "ipa": "/əl ˈpʊʔ ðə ˈtrits ən ˈspɛr ˈtɔɪz əˈweɪ/",
       "image": "rednote/live-lep106/13.webp",
       "sourcePanels": [
         19
       ],
       "focus": "spare toys",
       "analysis": {
-        "translation": "我先把零食和备用玩具收起来。",
+        "translation": "我去把零食和多余的玩具收起来。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a concrete American peace-keeping move, plainly stated. 'Put away' is the household phrasal verb for storing things out of reach, and 'spare toys' uses 'spare' in its everyday sense of extra, kept in reserve.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; \"put away\" is the standard phrasal verb for storing things, and \"spare toys\" is clear and idiomatic.",
           "evidence": [
-            "Removing food and toys removes the resources dogs guard — the plan follows trainer logic.",
-            "'I'll' volunteers herself for the job, another cooperative signal."
+            "\"put (things) away\" means store them out of reach or out of sight.",
+            "\"treats\" is the standard owner word for dog snacks.",
+            "\"spare toys\" means the extra ones not in use; \"extra toys\" is an equally common American choice."
           ]
         },
         "terms": [
           {
-            "term": "spare toys",
-            "chinese": "备用玩具",
-            "ipa": "/spɛr tɔɪz/",
-            "originalMeaning": "Extra toys kept as backups or extras. 'Spare' as an adjective means additional and available if needed — a spare tire, a spare key, spare toys.",
+            "term": "put (something) away",
+            "chinese": "把……收起来",
+            "ipa": "/ˈpʊt əˈweɪ/",
+            "originalMeaning": "Put something back in its storage place or out of sight; here she removes items that dogs might fight over.",
             "synonyms": [
-              "extra toys",
-              "backup toys"
+              "store",
+              "pack up",
+              "stash"
             ],
             "antonyms": [
-              "the only toy",
-              "his favorite toy"
+              "take out",
+              "get out",
+              "leave out"
             ],
             "examples": [
-              "I'll put the treats and spare toys away.",
-              "Keep a spare leash in the car."
+              "Can you put the groceries away while I start dinner?",
+              "Put your phone away — we're eating."
             ],
-            "historicalEvolution": "'Spare' is Old English spær, 'scanty, frugal'; the 'extra in reserve' sense grew from the idea of something spared — kept aside rather than used up."
+            "historicalEvolution": "\"Put\" is late Old English; \"put away\" in the sense of storing something is recorded from Middle English."
           },
           {
-            "term": "treats",
-            "chinese": "（宠物的）零食",
-            "ipa": "/trits/",
-            "originalMeaning": "Small food rewards for pets. In a tense dog-park moment, treats on the ground are another guardable resource, which is why they go away with the toys.",
+            "term": "spare (adjective)",
+            "chinese": "多余的；备用的",
+            "ipa": "/ˈspɛr/",
+            "originalMeaning": "Extra, beyond what is being used, kept in case it is needed; here the extra toys lying around.",
             "synonyms": [
-              "snacks",
-              "rewards",
-              "kibble"
+              "extra",
+              "backup",
+              "leftover"
             ],
             "antonyms": [
-              "meals",
-              "dinner"
+              "essential",
+              "in use"
             ],
             "examples": [
-              "Keep treats in your pocket at the park.",
-              "Too many treats can upset a dog's stomach."
+              "We keep a spare key under the flowerpot.",
+              "Do you have a spare charger I could borrow?"
             ],
-            "historicalEvolution": "'Treat' as a food reward comes from the older sense 'an entertainment or gift given to someone' — something provided for pleasure, not nutrition."
+            "historicalEvolution": "From Old English \"spær\" (sparing, frugal); the sense \"extra, kept in reserve\" is recorded from the 1400s."
+          },
+          {
+            "term": "treat (for a pet)",
+            "chinese": "零食；奖励小食",
+            "ipa": "/ˈtrit/",
+            "originalMeaning": "A small special food given as a reward or pleasure; for dogs, a snack used in training. Here, snacks that could spark more fighting.",
+            "synonyms": [
+              "snack",
+              "goodie"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She keeps a bag of treats in her pocket for training.",
+              "The kids got a treat after the dentist."
+            ],
+            "historicalEvolution": "\"Treat\" comes via Old French from Latin \"tractare\" (to handle); the noun sense of something given for pleasure dates from the 1600s–1700s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪl pʊt ðə trits ənd spɛr tɔɪz əˈweɪ/",
-          "fastIpa": "/aɪl pʊt ðə trits ən spɛr tɔɪz əˈweɪ/",
-          "carefulSpeakerGuide": "I'll PUT the TREATS and SPARE TOYS aWAY.",
+          "slowIpa": "/aɪl ˈpʊt ðə ˈtrits ænd ˈspɛr ˈtɔɪz əˈweɪ/",
+          "fastIpa": "/əl ˈpʊʔ ðə ˈtrits ən ˈspɛr ˈtɔɪz əˈweɪ/",
+          "carefulSpeakerGuide": "I'll PUT the TREATS / and SPARE TOYS a-WAY.",
           "fastSpeechFeatures": [
-            "'And' reduces to /ən/, keeping the two stored items in one list rhythm."
+            "\"I'll\": often reduced to [əl] or [aɪl] with dark L.",
+            "\"put the\": the /t/ is glottalized before /ð/, [ˈpʊʔ ðə].",
+            "\"and\": weak form [ən].",
+            "\"toys away\": /z/ links into \"away,\" [ˈtɔɪzəˈweɪ]."
           ],
-          "intonationAndChunking": "I'll PUT the treats and spare toys aWAY ↘ — a tidy, practical fall.",
-          "keyDifference": "Fluent delivery groups the two objects into one sweep ending on 'away', the removal itself."
+          "intonationAndChunking": "I'll put the TREATS / and spare TOYS aWAY. ↘ — two groups; focus on \"treats\" and \"toys.\"",
+          "keyDifference": "Careful speech releases the /t/ of \"put\" and says \"and\" fully; fluent speech glottalizes \"pu'\" and squeezes \"and\" to [ən]."
         },
-        "naturalSpeechIpa": "/aɪl pʊt ðə trits ən spɛr tɔɪz əˈweɪ/",
         "grammar": {
-          "structure": "A future statement with 'will': subject + 'put ... away', a separable phrasal verb whose particle follows the object phrase.",
+          "structure": "Main clause: subject \"I\" + \"will\" (contracted) + phrasal verb \"put ... away\" split around the coordinated object \"the treats and spare toys.\"",
           "points": [
             {
-              "label": "Separable phrasal verb 'put away'",
+              "label": "Will for a spontaneous offer",
+              "excerpt": "I'll put",
+              "explanation": "\"will\" here volunteers to do something on the spot; \"I'm going to\" would sound pre-planned."
+            },
+            {
+              "label": "Separable phrasal verb with a long object",
               "excerpt": "put the treats and spare toys away",
-              "explanation": "With a full noun-phrase object, 'away' can follow the whole object; the storage sense of 'put away' is the domestic one — out of sight and out of reach."
+              "explanation": "The coordinated object sits between \"put\" and \"away\"; this is natural speech, though with a long object \"put away the treats and spare toys\" is also common."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman gathering dog treats and spare toys into a tote bag at a dog park bench, clearing the area, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a dog park: a woman zips a bag of dog treats and drops rubber toys into a tote bag, while dogs in the background are held apart by their owners; warm afternoon daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əl ˈpʊʔ ðə ˈtrits ən ˈspɛr ˈtɔɪz əˈweɪ/"
       }
     },
     {
       "id": "14",
       "text": "Don't reach for that ball while he's guarding it.",
       "speaker": "女狗主",
-      "ipa": "/doʊn ritʃ fɚ ðæt bɔl waɪl hiz ˈɡɑrdɪŋ ɪt/",
+      "ipa": "/ˈdoʊn ˈritʃ fɚ ðæʔ ˈbɔl | waɪl iz ˈɡɑrdɪŋ ɪt/",
       "image": "rednote/live-lep106/14.webp",
       "sourcePanels": [
         20
       ],
       "focus": "reach for",
       "analysis": {
-        "translation": "它现在正护着球，千万别伸手去抢。",
+        "translation": "他护着球的时候别伸手去拿。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Don't reach for that ball' is the precise safety warning: 'reach for' names the extended-hand motion that gets people bitten when a dog is guarding. The while-clause gives the reason in trainer language.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; \"reach for\" is the exact phrasal verb for stretching out a hand to take something.",
           "evidence": [
-            "The warning is timed to the guarding state — 'while he's guarding it' is the danger window.",
-            "This is the second scene in the set where a hand reaching toward a dog is the risky act."
+            "\"reach for\" means extend your arm to grab something, the right verb for a risky move near a guarding dog.",
+            "\"while he's guarding it\" sets the condition under which the action is dangerous.",
+            "\"Don't\" + base verb is a normal, direct warning."
           ]
         },
         "terms": [
           {
-            "term": "reach for",
-            "chinese": "伸手去够、去拿",
-            "ipa": "/ritʃ fɔr/",
-            "originalMeaning": "To extend a hand toward something in order to take it. Toward a guarding dog, the reach is the trigger motion — the dog reads the incoming hand as an attempt to steal.",
+            "term": "reach for (something)",
+            "chinese": "伸手去拿",
+            "ipa": "/ˈritʃ fɔr/",
+            "originalMeaning": "Stretch out your hand or arm to take hold of something; figuratively, try to achieve something (\"reach for the stars\"). Here it is the literal grab.",
             "synonyms": [
-              "grab at",
+              "grab for",
               "go for",
-              "stretch out for"
+              "make a grab for"
             ],
             "antonyms": [
               "pull back",
-              "keep your hand away"
+              "leave alone"
             ],
             "examples": [
-              "Don't reach for that ball while he's guarding it.",
-              "She reached for her phone."
+              "He reached for his phone the moment it buzzed.",
+              "Don't reach for the pan without an oven mitt."
             ],
-            "historicalEvolution": "'Reach' is Old English rǣcan, 'to stretch out'; 'for' aims the stretch at its target, making the phrasal verb mean purposeful grabbing rather than mere extension."
+            "historicalEvolution": "\"Reach\" is Old English \"rǣcan\" (to stretch out, extend); \"reach for\" is recorded from Middle English."
+          },
+          {
+            "term": "while (someone)'s (doing something)",
+            "chinese": "在……的时候",
+            "ipa": "/ˈwaɪl/",
+            "originalMeaning": "During the time that something is happening; here it limits the warning to the time the dog is guarding.",
+            "synonyms": [
+              "as long as",
+              "when"
+            ],
+            "antonyms": [
+              "after",
+              "once (he stops)"
+            ],
+            "examples": [
+              "Don't text while you're driving.",
+              "I'll clean the kitchen while you're putting the kids to bed."
+            ],
+            "historicalEvolution": "From Old English \"hwīl\" (a period of time); its use as a conjunction meaning \"during the time that\" is Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/doʊnt ritʃ fɔr ðæt bɔl waɪl hiz ˈɡɑrdɪŋ ɪt/",
-          "fastIpa": "/doʊn ritʃ fɚ ðæt bɔl waɪl hiz ˈɡɑrdɪŋ ɪt/",
-          "carefulSpeakerGuide": "DON'T REACH for that BALL / while he's GUARDing it.",
+          "slowIpa": "/ˈdoʊnt ˈritʃ fɔr ˈðæt ˈbɔl | waɪl hiz ˈɡɑrdɪŋ ɪt/",
+          "fastIpa": "/ˈdoʊn ˈritʃ fɚ ðæʔ ˈbɔl | waɪl iz ˈɡɑrdɪŋ ɪt/",
+          "carefulSpeakerGuide": "DON'T REACH for that BALL / while he's GUARD-ing it.",
           "fastSpeechFeatures": [
-            "'Don't' sheds its /t/ before 'reach', and 'for' weakens to /fɚ/."
+            "\"Don't\": final /t/ drops before /r/, [ˈdoʊn].",
+            "\"for\": weak form [fɚ].",
+            "\"that ball\": /t/ glottalized before /b/, [ðæʔ ˈbɔl].",
+            "\"he's\": /h/ drops after \"while,\" [waɪl iz]."
           ],
-          "intonationAndChunking": "Don't REACH for that BALL ↘ / while he's GUARDing it ↘ — prohibition first, reason second.",
-          "keyDifference": "Fluent delivery keeps the warning's three beats — reach, ball, guarding — and lightens everything between."
+          "intonationAndChunking": "DON'T reach for that BALL ↘ / while he's GUARDING it. ↘ — two groups; focus on \"don't\" and \"guarding.\"",
+          "keyDifference": "Careful speech says \"don't\" and \"that\" with clear /t/; fluent speech drops or glottalizes them and keeps a steady, low warning tone."
         },
-        "naturalSpeechIpa": "/doʊn ritʃ fɚ ðæt bɔl waɪl hiz ˈɡɑrdɪŋ ɪt/",
         "grammar": {
-          "structure": "A negative imperative 'Don't reach for that ball' plus a temporal clause 'while he's guarding it' in the present progressive.",
+          "structure": "Negative imperative \"Don't reach for that ball\" + adverbial clause of time \"while he's guarding it.\"",
           "points": [
             {
-              "label": "Temporal 'while' with progressive",
+              "label": "Negative imperative",
+              "excerpt": "Don't reach for that ball",
+              "explanation": "\"Don't\" + base verb gives a direct prohibition; no subject is needed."
+            },
+            {
+              "label": "Time clause with while + progressive",
               "excerpt": "while he's guarding it",
-              "explanation": "'While' plus the progressive frames the guarding as the ongoing background condition during which the reach is forbidden — the danger lasts exactly as long as the guarding does."
+              "explanation": "\"while\" with the present progressive marks the ongoing period during which the action is unsafe."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman holding up a warning hand to stop someone reaching toward a ball that a tense Labrador is guarding at a dog park, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a dog park: a woman gently holds back a man's arm as he leans toward a tennis ball that a stiff, growling dog is lying over; grass, scattered leashes, soft natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdoʊn ˈritʃ fɚ ðæʔ ˈbɔl | waɪl iz ˈɡɑrdɪŋ ɪt/"
       }
     },
     {
@@ -993,195 +1233,203 @@
         "translation": "好。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'Okay' alone is the universal acceptance token. After the warning, his one word signals agreement and compliance — the argument is over, and both sides know it from a single syllable pair.",
+          "explanation": "Yes — natural everywhere; \"Okay\" originated in American English but is now used worldwide as a short agreement.",
           "evidence": [
-            "Its brevity is the point: no conditions, no face-saving additions.",
-            "Placed after her plan and warning, it ratifies both."
+            "\"Okay\" alone accepts the instruction just given.",
+            "The word began in 1830s Boston slang and is now global, so it isn't distinctively American today."
           ]
         },
         "terms": [
           {
-            "term": "Okay",
-            "chinese": "好、行",
+            "term": "okay",
+            "chinese": "好；行",
             "ipa": "/oʊˈkeɪ/",
-            "originalMeaning": "As a standalone turn: agreement, acceptance, and readiness to proceed. Here it accepts her whole de-escalation plan at once.",
+            "originalMeaning": "Used to say yes, agree, or show you have understood; here it accepts the warning.",
             "synonyms": [
-              "All right",
-              "Fine",
-              "Got it"
+              "all right",
+              "sure",
+              "got it"
             ],
             "antonyms": [
-              "No way",
-              "Absolutely not"
+              "no way"
             ],
             "examples": [
-              "'Let's move the dogs apart.' 'Okay.'",
-              "Okay, I'll do it your way."
+              "\"Can you pick me up at six?\" \"Okay, see you then.\"",
+              "Okay, I think I understand what you mean now."
             ],
-            "historicalEvolution": "America's most famous export word: first printed in Boston in 1839 as a jocular abbreviation of 'oll korrect'; its origin was debated for a century before Allen Walker Read documented it in 1963–64."
+            "historicalEvolution": "First recorded in Boston newspapers in 1839 as \"O.K.,\" a joke abbreviation of \"oll korrect\"; popularized in the 1840 presidential campaign and now used worldwide."
           }
         ],
         "pronunciation": {
           "slowIpa": "/oʊˈkeɪ/",
           "fastIpa": "/oʊˈkeɪ/",
-          "carefulSpeakerGuide": "O-KAY.",
+          "carefulSpeakerGuide": "o-KAY.",
           "fastSpeechFeatures": [
-            "A two-syllable turn with nothing to reduce."
+            "\"Okay\": first syllable can shrink to a schwa, [əˈkeɪ], when said quickly."
           ],
-          "intonationAndChunking": "O-KAY ↘ — a short, settled fall: agreement given.",
-          "keyDifference": "Careful and fluent forms are identical; the settled tone does all the work."
+          "intonationAndChunking": "oKAY. ↘ — one group; a falling tone signals agreement, not a question.",
+          "keyDifference": "Careful speech gives both syllables; fluent speech often shortens to \"uh-KAY\" with a quick fall."
         },
-        "naturalSpeechIpa": "/oʊˈkeɪ/",
         "grammar": {
-          "structure": "A discourse particle standing as a complete turn, functioning as an affirmative response.",
+          "structure": "One-word response: interjection \"Okay.\"",
           "points": [
             {
-              "label": "Standalone response token",
+              "label": "Interjection as a complete response",
               "excerpt": "Okay",
-              "explanation": "Conversation allows single-word turns that answer an entire proposal; 'Okay' here accepts the plan, the warning, and the truce simultaneously."
+              "explanation": "A single word stands in for a full clause like \"I understand and won't do it\"; it is a complete turn in conversation."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a man giving a small conceding nod at a dog park, shoulders relaxing as he agrees to a plan, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium close-up in a dog park: a man nods and steps back with his hands raised slightly, accepting a woman's warning; a dog with a ball is blurred in the foreground; soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊˈkeɪ/"
       }
     },
     {
       "id": "16",
       "text": "Let's get them out of here.",
       "speaker": "男狗主",
-      "ipa": "/lɛts ɡɛt ðəm ˈaʊdə hɪr/",
+      "ipa": "/lɛts ˈɡɛɾəm ˈaʊɾə ˈhɪr/",
       "image": "rednote/live-lep106/16.webp",
       "sourcePanels": [
         22
       ],
       "focus": "get them out of here",
       "analysis": {
-        "translation": "咱们先带它们离开这儿吧。",
+        "translation": "咱们带它们离开这儿吧。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Let's get them out of here' is the natural American exit line for people and animals alike. 'Get out of here' treats the location itself as the problem, which ends the dispute without a loser.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere, and very common in American speech; \"get (someone) out of here\" means move them away from a bad situation quickly.",
           "evidence": [
-            "Blaming the place, not each other, is the final de-escalation move.",
-            "'Let's' keeps the cooperative frame she introduced."
+            "\"get them out of here\" is causative \"get\" + object + place, the everyday way to say remove someone from a spot.",
+            "\"out of here\" is often reduced to \"outta here\" in casual American speech.",
+            "\"Let's\" keeps the cooperative tone that has replaced the earlier blaming."
           ]
         },
         "terms": [
           {
-            "term": "get them out of here",
-            "chinese": "把它们带离这儿",
-            "ipa": "/ɡɛt ðəm aʊt ʌv hɪr/",
-            "originalMeaning": "To remove them from this place. The phrase bundles causation ('get them to leave') and direction ('out of here') into the standard spoken formula for clearing a scene.",
+            "term": "get (someone) out of here",
+            "chinese": "带……离开这儿",
+            "ipa": "/ˈɡɛt ... ˈaʊt əv ˈhɪr/",
+            "originalMeaning": "Remove a person or animal from the current place, usually because it is unsafe or unpleasant; here it means take the dogs away from the park scene.",
             "synonyms": [
-              "take them out of here",
-              "move them away",
-              "get them home"
+              "take them away",
+              "clear out",
+              "move them along"
             ],
             "antonyms": [
-              "leave them here",
-              "keep them in the middle"
+              "keep them here",
+              "bring them in"
             ],
             "examples": [
-              "The dogs are too wound up — let's get them out of here.",
-              "Get the kids out of here before it rains."
+              "This party is getting weird — let's get out of here.",
+              "Get the kids out of here before the fireworks start."
             ],
-            "historicalEvolution": "'Get' is Old Norse geta, 'to obtain, reach'; the causative pattern 'get + object + out' — arranging for something to be out — is a core modern English construction."
+            "historicalEvolution": "Causative \"get\" + object + place developed in Middle and Early Modern English; \"get out of here\" as a common spoken phrase is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/lɛts ɡɛt ðəm ˈaʊt ʌv hɪr/",
-          "fastIpa": "/lɛts ɡɛt ðəm ˈaʊdə hɪr/",
-          "carefulSpeakerGuide": "LET'S get them OUT of here.",
+          "slowIpa": "/ˈlɛts ˈɡɛt ðɛm ˈaʊt əv ˈhɪr/",
+          "fastIpa": "/lɛts ˈɡɛɾəm ˈaʊɾə ˈhɪr/",
+          "carefulSpeakerGuide": "Let's GET them OUT of HERE.",
           "fastSpeechFeatures": [
-            "'Out of' fuses to /ˈaʊdə/ in fluent speech, the classic 'outta' reduction."
+            "\"get them\": \"them\" reduces to [əm] and the /t/ flaps, [ˈɡɛɾəm].",
+            "\"out of\": flapped /t/ and \"of\" reduced to [ə], [ˈaʊɾə] (\"outta\").",
+            "\"here\": rhotic [hɪr], strong final stress."
           ],
-          "intonationAndChunking": "LET'S get them OUT of here ↘ — one motion, decided.",
-          "keyDifference": "Fluent delivery welds 'out of here' into a single tail, so the exit sounds like one step."
+          "intonationAndChunking": "Let's get them OUT of HERE. ↘ — one group; focus on \"out\" and \"here.\"",
+          "keyDifference": "Careful speech says \"get them out of\" word by word; fluent speech becomes \"GED-em OUD-a HERE.\""
         },
-        "naturalSpeechIpa": "/lɛts ɡɛt ðəm ˈaʊdə hɪr/",
         "grammar": {
-          "structure": "A suggestion imperative: 'Let's' + causative verb phrase 'get them out of here'.",
+          "structure": "Let's-imperative: \"Let's\" + causative \"get\" + object \"them\" + complex preposition \"out of\" + adverb \"here.\"",
           "points": [
             {
-              "label": "Causative 'get + object + particle'",
+              "label": "Causative get + object + place",
               "excerpt": "get them out of here",
-              "explanation": "'Get' here means 'cause to be': he is not leaving himself, he is arranging the dogs' removal — the same pattern as 'get the car out of the garage'."
+              "explanation": "\"get\" means cause them to move; the place phrase \"out of here\" gives the destination. \"Take them out of here\" is similar, but \"get\" adds a sense of effort or urgency."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of two dog owners leashing their dogs and leading them away from a crowded dog park area together, calm teamwork, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 wide shot of a dog park exit gate: a man and a woman, each holding a leashed dog, walk toward the gate side by side, glancing back at the open field; late afternoon golden light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/lɛts ˈɡɛɾəm ˈaʊɾə ˈhɪr/"
       }
     },
     {
       "id": "17",
       "text": "I'll bring your ball back later.",
       "speaker": "男狗主",
-      "ipa": "/aɪl brɪŋ jɚ bɔl bæk ˈleɪɾɚ/",
+      "ipa": "/aɪl ˈbrɪŋ jɚ ˈbɔl ˈbæk ˈleɪɾɚ/",
       "image": "rednote/live-lep106/17.webp",
       "sourcePanels": [
         24
       ],
       "focus": "bring your ball back",
       "analysis": {
-        "translation": "你的球我晚点还给你。",
+        "translation": "你的球我晚点给你送回来。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'I'll bring your ball back later' is the courteous American IOU for a borrowed or stranded item. 'Bring back' promises a return trip with the item in hand; 'later' keeps it comfortably unspecific.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; \"bring (something) back\" is the standard phrasal verb for returning an item.",
           "evidence": [
-            "It closes the last open thread of the dispute — the ball's ownership is honored in the end.",
-            "The promise repairs the relationship, not just the logistics."
+            "\"bring your ball back\" means return it to its owner.",
+            "\"I'll\" makes a spontaneous promise.",
+            "\"later\" leaves the time vague, which is typical when smoothing over a conflict."
           ]
         },
         "terms": [
           {
-            "term": "bring back",
-            "chinese": "带回来、还回来",
-            "ipa": "/brɪŋ bæk/",
-            "originalMeaning": "To return with something to its owner or place. 'Bring' aims the motion toward the person waiting; with 'back' it becomes a promise of restitution.",
+            "term": "bring (something) back",
+            "chinese": "把……还回来；送回来",
+            "ipa": "/ˈbrɪŋ ... ˈbæk/",
+            "originalMeaning": "Return something to the person or place it came from; also, make something exist again (\"bring back a tradition\"). Here, he'll return her ball.",
             "synonyms": [
               "return",
-              "give back",
-              "drop off later"
+              "give back"
             ],
             "antonyms": [
               "keep",
-              "take home"
+              "hold on to"
             ],
             "examples": [
-              "I'll bring your ball back later.",
-              "Please bring the ladder back when you're done."
+              "Can you bring my charger back when you're done with it?",
+              "I'll bring the dish back once I've washed it."
             ],
-            "historicalEvolution": "'Bring' is Old English bringan, 'to carry toward'; pairing it with 'back' to mean restoring something to its owner is as old as the phrasal-verb system itself."
+            "historicalEvolution": "\"Bring\" is Old English \"bringan\"; \"bring back\" for returning something is recorded from Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪl brɪŋ jɔr bɔl bæk ˈleɪtɚ/",
-          "fastIpa": "/aɪl brɪŋ jɚ bɔl bæk ˈleɪɾɚ/",
-          "carefulSpeakerGuide": "I'll BRING your ball BACK LAter.",
+          "slowIpa": "/aɪl ˈbrɪŋ jʊr ˈbɔl ˈbæk ˈleɪtɚ/",
+          "fastIpa": "/aɪl ˈbrɪŋ jɚ ˈbɔl ˈbæk ˈleɪɾɚ/",
+          "carefulSpeakerGuide": "I'll BRING your BALL BACK LA-ter.",
           "fastSpeechFeatures": [
-            "'Later' flaps to /ˈleɪɾɚ/, the American intervocalic t-flap."
+            "\"your\": reduced to [jɚ].",
+            "\"later\": /t/ flaps, [ˈleɪɾɚ]."
           ],
-          "intonationAndChunking": "I'll bring your ball back LAter ↘ — a relaxed promise with the fall on 'later'.",
-          "keyDifference": "Fluent delivery weakens 'your' and flaps 'later', so 'bring back' stands out as the commitment."
+          "intonationAndChunking": "I'll bring your ball BACK ↘ / LATER. ↘ — focus on \"back,\" with \"later\" as an afterthought.",
+          "keyDifference": "Careful speech says \"LAY-ter\" with a clear /t/; fluent American speech flaps it to \"LAY-der\" and weakens \"your.\""
         },
-        "naturalSpeechIpa": "/aɪl brɪŋ jɚ bɔl bæk ˈleɪɾɚ/",
         "grammar": {
-          "structure": "A future statement: 'I'll' + verb phrase 'bring your ball back' + time adverb 'later'.",
+          "structure": "Main clause: subject \"I\" + \"will\" (contracted) + phrasal verb \"bring ... back\" around object \"your ball\" + time adverb \"later.\"",
           "points": [
             {
-              "label": "Phrasal verb order with a noun object",
+              "label": "Will for a promise",
+              "excerpt": "I'll bring",
+              "explanation": "\"will\" made on the spot commits the speaker to a future action, a natural way to make an offer or promise."
+            },
+            {
+              "label": "Separable phrasal verb",
               "excerpt": "bring your ball back",
-              "explanation": "The object 'your ball' sits inside the phrasal verb, before the particle 'back' — the normal order for a full noun phrase, matching 'call her back' with a pronoun."
+              "explanation": "A short object goes between verb and particle; \"bring back your ball\" is possible but less typical."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a man holding a tennis ball and gesturing a promise to return it later as he walks his Labrador toward a dog park gate, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a dog park: a man holding his leashed dog and a slobbery tennis ball nods reassuringly to a woman, who holds her own dog's leash; grass and trees softly blurred, warm late-day light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪl ˈbrɪŋ jɚ ˈbɔl ˈbæk ˈleɪɾɚ/"
       }
     },
     {
       "id": "18",
       "text": "Thanks.",
       "speaker": "女狗主",
-      "ipa": "/θæŋks/",
+      "ipa": "/ˈθæŋks/",
       "image": "rednote/live-lep106/18.webp",
       "sourcePanels": [
         25
@@ -1191,139 +1439,146 @@
         "translation": "谢谢。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — a bare 'Thanks' is the light, standard acknowledgment in American English. After a resolved quarrel it lands softly: gratitude without reopening the conversation.",
+          "explanation": "Yes — natural everywhere; \"Thanks\" is the standard informal thank-you.",
           "evidence": [
-            "Brevity suits the moment — the dispute is closed and both are leaving.",
-            "'Thanks' is warmer and more casual than the full 'Thank you', fitting peers parting on good terms."
+            "\"Thanks\" is more casual than \"Thank you\" and fits a quick exchange between strangers.",
+            "It closes the conflict on a polite note."
           ]
         },
         "terms": [
           {
-            "term": "Thanks",
+            "term": "thanks",
             "chinese": "谢谢",
-            "ipa": "/θæŋks/",
-            "originalMeaning": "The everyday short form of gratitude. As a complete turn it acknowledges a promise or favor and signals the exchange is complete.",
+            "ipa": "/ˈθæŋks/",
+            "originalMeaning": "An informal way of saying thank you; here it accepts the offer to return the ball.",
             "synonyms": [
-              "Thank you",
-              "Thanks a lot",
-              "Appreciate it"
+              "thank you",
+              "appreciate it"
             ],
             "antonyms": [
-              "No thanks"
+              "no thanks"
             ],
             "examples": [
-              "'I'll bring it back later.' 'Thanks.'",
-              "Thanks for your help."
+              "Thanks for holding the door.",
+              "\"Here's your coffee.\" \"Thanks!\""
             ],
-            "historicalEvolution": "From Old English þancas, the plural of þanc, 'grateful thought'; the plural form became the fixed short thanks in modern English."
+            "historicalEvolution": "From Old English \"thanc\" (thought, gratitude); \"thanks\" as a standalone expression of gratitude is recorded from the 1500s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/θæŋks/",
-          "fastIpa": "/θæŋks/",
+          "slowIpa": "/ˈθæŋks/",
+          "fastIpa": "/ˈθæŋks/",
           "carefulSpeakerGuide": "THANKS.",
           "fastSpeechFeatures": [
-            "One syllable — nothing to reduce; warmth is in the tone."
+            "\"Thanks\": /æ/ is raised before the nasal, [θeəŋks] in many American accents; the /θ/ must stay a dental fricative, not [s]."
           ],
-          "intonationAndChunking": "THANKS ↘ — a brief, warm fall.",
-          "keyDifference": "Careful and fluent forms are identical; sincerity rides on softness, not length."
+          "intonationAndChunking": "THANKS. ↘ — one group; a falling tone sounds sincere.",
+          "keyDifference": "Careful and fluent delivery are nearly the same; fluent speech may raise the vowel and shorten the word."
         },
-        "naturalSpeechIpa": "/θæŋks/",
         "grammar": {
-          "structure": "A formulaic noun standing as a complete turn of thanks.",
+          "structure": "One-word response: the formula \"Thanks.\"",
           "points": [
             {
-              "label": "Formulaic standalone",
+              "label": "Fixed expression",
               "excerpt": "Thanks",
-              "explanation": "Like 'Sorry' or 'Okay', 'Thanks' is a complete conversational move; the verb ('I give you') has been ellipsed out of the language entirely."
+              "explanation": "A plural noun used alone as a complete thank-you; it doesn't need a subject or verb."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman giving a small grateful smile and wave as she turns to leave a dog park with her Australian shepherd, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium close-up in a dog park: a woman with her leashed dog gives a small grateful smile and nod to a man out of focus in the foreground; soft golden-hour light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈθæŋks/"
       }
     },
     {
       "id": "19",
       "text": "We'll just go for a quiet walk instead.",
       "speaker": "女狗主",
-      "ipa": "/wil dʒʌs ɡoʊ fɚ ə ˈkwaɪət wɔk ɪnˈstɛd/",
+      "ipa": "/wəl ˈdʒʌs ˈɡoʊ fɚr ə ˈkwaɪət ˈwɑk ɪnˈstɛd/",
       "image": "rednote/live-lep106/19.webp",
       "sourcePanels": [
         26
       ],
       "focus": "go for a quiet walk",
       "analysis": {
-        "translation": "我们还是去安安静静散个步吧。",
+        "translation": "那我们就去安安静静地散个步吧。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'go for a walk' is the fixed American phrase for a recreational stroll, and 'instead' closes the story by replacing the dog-park plan with a calmer one. The sentence is the scene's exhale.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; \"go for a walk\" is the standard collocation, and \"just ... instead\" cleanly marks a change of plan.",
           "evidence": [
-            "'Just' shrinks the new plan to something modest — no more excitement today.",
-            "'Quiet walk' is the deliberate opposite of the crowded park."
+            "\"go for a walk\" is the everyday collocation; \"take a walk\" is an equally common American variant.",
+            "\"quiet\" here means away from other dogs and noise.",
+            "\"just\" softens the plan as a simple alternative, and \"instead\" replaces the dog park."
           ]
         },
         "terms": [
           {
-            "term": "go for a quiet walk",
-            "chinese": "去安安静静散个步",
-            "ipa": "/ɡoʊ fɔr ə ˈkwaɪət wɔk/",
-            "originalMeaning": "To take a calm stroll. 'Go for a walk' is the set frame for walking as an activity rather than transport; 'quiet' specifies the low-stimulation version her dog now needs.",
+            "term": "go for a walk",
+            "chinese": "去散步",
+            "ipa": "/ˈɡoʊ fɚ ə ˈwɔk/",
+            "originalMeaning": "Take a walk for exercise or pleasure; with a dog, take it out walking. Here it replaces the park visit.",
             "synonyms": [
-              "take a quiet walk",
+              "take a walk",
               "go for a stroll"
             ],
             "antonyms": [
-              "go back to the dog park",
-              "stay in the crowd"
+              "stay in"
             ],
             "examples": [
-              "We'll just go for a quiet walk instead.",
-              "After dinner they went for a walk around the lake."
+              "Let's go for a walk after dinner — I need some air.",
+              "I go for a walk every morning before work."
             ],
-            "historicalEvolution": "The 'go for a + activity noun' pattern (go for a walk, a run, a swim) is a Germanic inheritance — Old English already paired motion verbs with action nouns this way."
+            "historicalEvolution": "\"Walk\" is Old English \"wealcan\" (to roll, toss); the noun sense of a stroll for pleasure and the phrase \"go for a walk\" are modern English."
           },
           {
             "term": "instead",
-            "chinese": "改为、代替",
+            "chinese": "改为；（换成）……",
             "ipa": "/ɪnˈstɛd/",
-            "originalMeaning": "In place of the original plan. Placed at the end of the sentence, it quietly cancels the dog-park session and substitutes the walk.",
+            "originalMeaning": "As an alternative or replacement for something else; here walking replaces staying at the dog park.",
             "synonyms": [
-              "instead of that",
+              "rather",
               "as an alternative"
             ],
             "antonyms": [
               "as planned",
-              "anyway"
+              "as well"
             ],
             "examples": [
-              "The park was too crowded, so we went home instead.",
-              "Let's walk instead of driving."
+              "The café was packed, so we got takeout instead.",
+              "If you can't make it Friday, let's meet Saturday instead."
             ],
-            "historicalEvolution": "From Middle English 'in stead' — 'in the place of' — where 'stead' meant place; the phrase fused into one word as it grammaticalized into an adverb."
+            "historicalEvolution": "From the phrase \"in stead\" (in the place of), with \"stead\" from Old English \"stede\" (place); written as one word from the 1600s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wil dʒʌst ɡoʊ fɔr ə ˈkwaɪət wɔk ɪnˈstɛd/",
-          "fastIpa": "/wil dʒʌs ɡoʊ fɚ ə ˈkwaɪət wɔk ɪnˈstɛd/",
-          "carefulSpeakerGuide": "We'll JUST go for a QUIet WALK inSTEAD.",
+          "slowIpa": "/wil ˈdʒʌst ˈɡoʊ fɔr ə ˈkwaɪət ˈwɔk ɪnˈstɛd/",
+          "fastIpa": "/wəl ˈdʒʌs ˈɡoʊ fɚr ə ˈkwaɪət ˈwɑk ɪnˈstɛd/",
+          "carefulSpeakerGuide": "We'll JUST GO for a QUI-et WALK / in-STEAD.",
           "fastSpeechFeatures": [
-            "'Just' clips to /dʒʌs/ before 'go', and 'for' weakens to /fɚ/."
+            "\"We'll\": reduced to [wəl] or [wil] with dark L.",
+            "\"just go\": /t/ drops between consonants, [ˈdʒʌs ˈɡoʊ].",
+            "\"for a\": [fɚr ə], the r linking into \"a.\"",
+            "\"walk\": many Americans say [wɑk] with the cot-caught merger."
           ],
-          "intonationAndChunking": "We'll just go for a QUIet walk inSTEAD ↘ — the substitute plan settles the scene.",
-          "keyDifference": "Fluent delivery runs 'we'll just go' as one light group, leaving 'quiet walk' and 'instead' as the two content beats."
+          "intonationAndChunking": "We'll just go for a QUIET WALK ↘ / inSTEAD. ↘ — two groups; focus on \"quiet walk,\" with \"instead\" closing the plan.",
+          "keyDifference": "Careful speech releases the /t/ of \"just\" and says \"for\" fully; fluent speech drops the /t/ and links \"for-a\" into [fɚrə]."
         },
-        "naturalSpeechIpa": "/wil dʒʌs ɡoʊ fɚ ə ˈkwaɪət wɔk ɪnˈstɛd/",
         "grammar": {
-          "structure": "A future statement: 'We'll' + 'just' + verb phrase 'go for a quiet walk' + sentence-final adverb 'instead'.",
+          "structure": "Single clause: subject \"We\" + \"will\" (contracted) + adverb \"just\" + verb phrase \"go for a quiet walk\" + adverb \"instead.\"",
           "points": [
             {
-              "label": "Sentence-final 'instead'",
-              "excerpt": "go for a quiet walk instead",
-              "explanation": "Ending with 'instead' lets the replaced plan stay unspoken — everyone knows it was the dog park. Fronting it ('Instead, we'll...') would sound more formal and planned."
+              "label": "Will for a decision made now",
+              "excerpt": "We'll just go",
+              "explanation": "\"will\" announces a plan decided at the moment of speaking; \"just\" downplays it as a simple option."
+            },
+            {
+              "label": "Adverb instead at clause end",
+              "excerpt": "instead",
+              "explanation": "Without an \"of\" phrase, \"instead\" refers back to the plan being replaced (playing in the park); it naturally comes at the end."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman walking her Australian shepherd on a quiet tree-lined path away from a dog park, peaceful end-of-day light, medium shot, natural daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 wide shot of a woman walking her leashed dog along a quiet, tree-lined path beside a park, the busy dog-park fence fading into the background; calm golden-hour light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wəl ˈdʒʌs ˈɡoʊ fɚr ə ˈkwaɪət ˈwɑk ɪnˈstɛd/"
       }
     }
   ]

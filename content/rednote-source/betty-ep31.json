@@ -13,48 +13,29 @@
       "id": "01",
       "text": "Oh my gosh, my pinky toe.",
       "speaker": "Betty",
-      "ipa": "/oʊ maɪ ˈɡɑʃ maɪ ˈpɪŋki ˈtoʊ/",
+      "ipa": "/oʊ mə ˈɡɑʃ mə ˈpɪŋki toʊ/",
       "image": "rednote/betty-ep31/01.webp",
       "sourcePanels": [
         3
       ],
       "focus": "pinky toe",
       "analysis": {
-        "translation": "哦天哪，我的小脚趾。",
+        "translation": "天哪，我的小脚趾。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — “oh my gosh” is the standard mild American exclamation (the minced-oath cousin of “oh my God”), and “pinky toe” is what Americans actually call the little toe — especially in the South and Midwest, and everywhere in casual speech.",
+          "explanation": "Yes — natural and distinctly American: \"Oh my gosh\" is the typical American minced oath, and \"pinky\" for the little finger or toe is chiefly American (and Scottish).",
           "evidence": [
-            "“Pinky” for the smallest digit applies to fingers and toes alike in American English.",
-            "The fragment structure — exclamation, then the body part — is the universal injury announcement."
+            "\"Oh my gosh\" is the softened, very common American alternative to \"Oh my God\".",
+            "\"pinky toe\" is everyday American usage; British speakers usually say \"little toe\".",
+            "The verbless \"my pinky toe\" works as a pain exclamation, like \"My finger!\""
           ]
         },
         "terms": [
           {
-            "term": "oh my gosh",
-            "chinese": "哦天哪（温和版感叹）",
-            "ipa": "/oʊ maɪ ɡɑʃ/",
-            "originalMeaning": "A softened exclamation of shock or pain, used where “oh my God” would feel too strong or too religious. It opens nearly every minor-disaster video in American social media.",
-            "synonyms": [
-              "oh my goodness",
-              "oh my God",
-              "oh wow"
-            ],
-            "antonyms": [
-              "whatever",
-              "no big deal"
-            ],
-            "examples": [
-              "Oh my gosh, my pinky toe — I saw stars.",
-              "Oh my gosh, did the vase survive that?"
-            ],
-            "historicalEvolution": "Gosh is an 18th-century minced oath — a deliberate deformation of “God” to keep the exclamation polite; the full phrase became a stock American opener in the 20th century."
-          },
-          {
             "term": "pinky toe",
             "chinese": "小脚趾",
-            "ipa": "/ˈpɪŋki toʊ/",
-            "originalMeaning": "The smallest toe. “Pinky” names the littlest digit of hand or foot; the toe's smallness is precisely why it finds every furniture leg in the house.",
+            "ipa": "/ˈpɪŋki ˌtoʊ/",
+            "originalMeaning": "The smallest toe on the foot; \"pinky\" by itself usually means the little finger. Here it is the toe she just stubbed.",
             "synonyms": [
               "little toe",
               "baby toe"
@@ -63,34 +44,58 @@
               "big toe"
             ],
             "examples": [
-              "She stubbed her pinky toe on the cabinet and hopped for a full minute.",
-              "The pinky toe always takes the hit — always."
+              "I stubbed my pinky toe on the bed frame again.",
+              "These sandals rub right against my pinky toe."
             ],
-            "historicalEvolution": "Pinky comes from Dutch pinkje, “little finger,” borrowed into colonial American English; its extension from the little finger to the little toe is a natural American generalization."
+            "historicalEvolution": "\"Pinky\" (also \"pinkie\") for the little finger comes from Dutch \"pinkje\" and spread in American and Scottish English in the 1800s; \"pinky toe\" extends it to the foot."
+          },
+          {
+            "term": "Oh my gosh",
+            "chinese": "天哪",
+            "ipa": "/ˌoʊ maɪ ˈɡɑʃ/",
+            "originalMeaning": "An exclamation of surprise, shock or pain; \"gosh\" is a euphemism for \"God\". Here it is her reaction to the sudden pain.",
+            "synonyms": [
+              "Oh my God",
+              "Oh my goodness",
+              "Oh no"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Oh my gosh, I left my laptop on the train.",
+              "Oh my gosh, this cake is amazing."
+            ],
+            "historicalEvolution": "\"Gosh\" appeared in the mid-1700s as a euphemistic alteration of \"God\"; \"Oh my gosh\" is especially associated with American speech."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊ maɪ ˈɡɑʃ maɪ ˈpɪŋki ˈtoʊ/",
-          "fastIpa": "/oʊ maɪ ˈɡɑʃ maɪ ˈpɪŋki ˈtoʊ/",
-          "carefulSpeakerGuide": "OH my GOSH / my PINKy TOE",
+          "slowIpa": "/oʊ maɪ ˈɡɑʃ maɪ ˈpɪŋki ˌtoʊ/",
+          "fastIpa": "/oʊ mə ˈɡɑʃ mə ˈpɪŋki toʊ/",
+          "carefulSpeakerGuide": "oh my GOSH, / my PIN-ky toe",
           "fastSpeechFeatures": [
-            "Two bursts with a gasp between them; nothing reduces in a pain cry."
+            "\"Oh my\": \"my\" weakens to /mə/ — /oʊ mə ˈɡɑʃ/.",
+            "\"gosh\": General American /ɑ/, not British /ɒ/.",
+            "\"pinky toe\": compound stress on PIN-, with \"toe\" unstressed."
           ],
-          "intonationAndChunking": "OH my GOSH ↗ / my PINKy TOE ↘ — the exclamation flies up, the injured party is named on the way down.",
-          "keyDifference": "Careful and fluent versions coincide; the only fluency here is speed — the words arrive as fast as the pain does."
+          "intonationAndChunking": "Oh my GOSH, ↘ / my PINky toe ↘ — two groups, each falling; focus on GOSH, then PINKY.",
+          "keyDifference": "Carefully, both \"my\"s are /maɪ/; fluently they shrink to /mə/, and the voice pivots on GOSH and PIN."
         },
-        "naturalSpeechIpa": "/oʊ maɪ ˈɡɑʃ maɪ ˈpɪŋki ˈtoʊ/",
         "grammar": {
-          "structure": "Exclamatory fragment: interjection (Oh my gosh) + noun phrase (my pinky toe) naming the injured part. The clause (“I stubbed…”) is supplied by the hopping.",
+          "structure": "Interjection \"Oh my gosh,\" + verbless noun phrase \"my pinky toe\".",
           "points": [
             {
-              "label": "Body-part fragment",
+              "label": "Interjection",
+              "excerpt": "Oh my gosh",
+              "explanation": "A fixed exclamation outside clause structure; it expresses the shock before the cause is named."
+            },
+            {
+              "label": "Verbless exclamation",
               "excerpt": "my pinky toe",
-              "explanation": "As in her drawer episode, the bare possessive noun phrase is a complete utterance of injury — the verb is the last thing pain produces."
+              "explanation": "A noun phrase alone names the injured body part; the situation supplies the rest."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a bare foot beside a wooden cabinet, the little toe just having struck the corner, a woman crouching down to grab her foot, indoor light, medium shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 close-up of a woman hopping on one foot in a bedroom, clutching her other bare foot by the toes next to the corner of a wooden dresser, face contorted in pain, soft morning daylight; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/oʊ mə ˈɡɑʃ mə ˈpɪŋki toʊ/"
       }
     },
     {
@@ -104,13 +109,14 @@
       ],
       "focus": "agony",
       "analysis": {
-        "translation": "那简直是剧痛。",
+        "translation": "疼死了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a compact American verdict. “Agony” is a strong word, but for a stubbed pinky toe the overstatement is conventional and understood; the Chinese subtitle's flat “那是痛苦” undersells how dramatic the English word choice is.",
+          "status": "shared",
+          "explanation": "Yes — natural and understood everywhere, though slightly literary; in the moment, Americans more often say \"That's agonizing,\" \"This is agony,\" or simply \"That kills.\"",
           "evidence": [
-            "Agony in everyday speech grades pain at the theatrical top of the scale — above “it hurts,” below actual emergencies.",
-            "The demonstrative “that” points back at the impact a second ago, treating it as an event with a name."
+            "\"agony\" means extreme physical pain and fits a stubbed toe as playful exaggeration.",
+            "\"That's\" refers back to the impact just felt; \"This is agony\" would describe the ongoing pain.",
+            "The wording is not regional; \"Oh, the agony\" is a common jokey variant."
           ]
         },
         "terms": [
@@ -118,315 +124,343 @@
             "term": "agony",
             "chinese": "剧痛；极度痛苦",
             "ipa": "/ˈæɡəni/",
-            "originalMeaning": "Intense suffering, physical or mental. Applied to a toe, it is calibrated exaggeration — everyone who has stubbed a pinky toe signs off on the diagnosis.",
+            "originalMeaning": "Extreme physical or mental suffering; here used hyperbolically for the pain of a stubbed toe.",
             "synonyms": [
-              "torment",
               "excruciating pain",
-              "misery"
+              "torture",
+              "torment"
             ],
             "antonyms": [
-              "a twinge",
-              "mild discomfort"
+              "relief",
+              "comfort"
             ],
             "examples": [
-              "The two seconds after a stubbed toe are pure agony.",
-              "Waiting for the test results was agony."
+              "Waiting for the test results was absolute agony.",
+              "He was in agony after pulling a muscle in his back."
             ],
-            "historicalEvolution": "Agony comes from Greek agonia, “a contest, struggle” (from agon, the athletic contest) — pain as a bout you are losing; it entered English through Late Latin in the 14th century."
+            "historicalEvolution": "From Greek \"agōnia\" (struggle, anguish), via Latin and Old French into late Middle English; first used of mental anguish, especially Christ's in Gethsemane, then extended to extreme physical pain."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ðæts ˈæɡəni/",
           "fastIpa": "/ðæts ˈæɡəni/",
-          "carefulSpeakerGuide": "That's AGony",
+          "carefulSpeakerGuide": "that's AG-o-ny",
           "fastSpeechFeatures": [
-            "Three syllables of judgment: AG-o-ny, with the stress front-loaded and the tail dying away like the throb."
+            "\"That's\": /t/ + /s/ form a tight cluster — /ðæts/.",
+            "\"agony\": stress on the first syllable, middle vowel reduced to /ə/ — /ˈæɡəni/."
           ],
-          "intonationAndChunking": "That's AGony ↘ — a diagnosis delivered through gritted teeth.",
-          "keyDifference": "Nothing reduces; fluent delivery just makes the first syllable heavier, the way the pain is heaviest at first impact."
+          "intonationAndChunking": "That's AGony ↘ — one group, a long, strained fall on AG; focus on AGONY.",
+          "keyDifference": "The two words are already short; in fluent pained delivery the first syllable of \"agony\" is stretched and the rest reduced, while careful speech gives each syllable more even length."
         },
-        "naturalSpeechIpa": "/ðæts ˈæɡəni/",
         "grammar": {
-          "structure": "Copular clause: contracted subject + be (That's) + predicate noun (agony). The noun is uncountable here — pain as a substance, not an event.",
+          "structure": "Single main clause: contracted subject + linking verb \"That's\" + noun complement \"agony\".",
           "points": [
             {
-              "label": "Abstract noun as predicate",
+              "label": "Uncountable noun as complement",
               "excerpt": "That's agony",
-              "explanation": "English grades experiences by filing them under abstract nouns — that's agony, that's heaven, that's torture. The frame needs no adjective and brooks no argument."
+              "explanation": "\"Agony\" is used without an article as a mass noun naming a state; \"an agony\" is rare and literary."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a young woman crouched down clutching her foot, face twisted in the two-second agony of a stubbed toe, an overturned drawer on the floor nearby, indoor light, medium close shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a woman sitting on the floor beside a bed frame, holding her bare foot with both hands and grimacing, eyes squeezed shut, soft natural morning light in a bedroom; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/ðæts ˈæɡəni/"
       }
     },
     {
       "id": "03",
       "text": "Why is it always the pinky toe?",
       "speaker": "Betty",
-      "ipa": "/waɪ ɪz ɪt ˈɔlweɪz ðə ˈpɪŋki ˈtoʊ/",
+      "ipa": "/ˈwaɪ ɪzɪɾ ˈɔlwez ðə ˈpɪŋki toʊ/",
       "image": "rednote/betty-ep31/03.webp",
       "sourcePanels": [
         5
       ],
       "focus": "always the pinky toe",
       "analysis": {
-        "translation": "为什么每次倒霉的总是小脚趾？",
+        "translation": "为什么每次撞到的都是小脚趾？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a natural rhetorical question. “Why is it always…” is the standard American complaint frame for a recurring injustice, and everyone who hears it knows the answer: because the pinky toe sticks out and finds the furniture first.",
+          "status": "shared",
+          "explanation": "Yes — a natural rhetorical complaint; \"Why is it always...?\" is a standard pattern in all varieties.",
           "evidence": [
-            "“Why is it always X?” expects no answer — it prosecutes the universe.",
-            "The cleft-like focus on “the pinky toe” makes the smallest body part the accused."
+            "\"Why is it always + noun?\" is a fixed frame for complaining about something that keeps happening.",
+            "\"always\" here expresses exasperation about a pattern, not a literal 100% claim.",
+            "\"pinky toe\" itself is the American word choice."
           ]
         },
         "terms": [
           {
-            "term": "why is it always …?",
-            "chinese": "为什么每次总是……？（抱怨句式）",
-            "ipa": "/waɪ ɪz ɪt ˈɔlweɪz/",
-            "originalMeaning": "A rhetorical frame for recurring misfortune: the speaker is not requesting information but filing a pattern as evidence. The “always” is statistical fiction and emotional fact.",
+            "term": "Why is it always ...?",
+            "chinese": "为什么总是……？",
+            "ipa": "/ˈwaɪ ɪz ɪt ˈɔlweɪz/",
+            "originalMeaning": "A rhetorical question frame for complaining that the same annoying thing keeps happening; here the pinky toe always takes the hit.",
             "synonyms": [
-              "why does it always…",
-              "of course it's…again"
+              "How come it's always ...?",
+              "Of course it's ..."
             ],
-            "antonyms": [
-              "for the first time ever",
-              "just this once"
-            ],
+            "antonyms": [],
             "examples": [
-              "Why is it always the pinky toe? The other toes never volunteer.",
-              "Why is it always raining on my one day off?"
+              "Why is it always the printer that breaks right before a deadline?",
+              "Why is it always me who has to take out the trash?"
             ],
-            "historicalEvolution": "Always descends from Old English ealne weg, “all the way, wholly”; the complaint frame built on it is a modern conversational universal — every language has one, and English's begins “why is it always…”"
+            "historicalEvolution": "A combination of a cleft-like \"it is\" with \"always\"; no specific history."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/waɪ ɪz ɪt ˈɔlweɪz ðə ˈpɪŋki ˈtoʊ/",
-          "fastIpa": "/waɪ ɪz ɪt ˈɔlweɪz ðə ˈpɪŋki ˈtoʊ/",
-          "carefulSpeakerGuide": "WHY is it ALways the PINKy TOE",
+          "slowIpa": "/ˈwaɪ ɪz ɪt ˈɔlweɪz ðə ˈpɪŋki ˌtoʊ/",
+          "fastIpa": "/ˈwaɪ ɪzɪɾ ˈɔlwez ðə ˈpɪŋki toʊ/",
+          "carefulSpeakerGuide": "WHY is it / AL-ways the PIN-ky toe?",
           "fastSpeechFeatures": [
-            "Delivered mid-hop; the question keeps its full form because the hopping supplies all the reduction anyone needs."
+            "\"is it always\": linked, and the /t/ of \"it\" flaps before the vowel — /ɪzɪɾ ˈɔlwez/.",
+            "\"always\": second syllable often reduced — /ˈɔlwez/ or /ˈɔlwɪz/.",
+            "\"pinky toe\": compound stress on PIN-."
           ],
-          "intonationAndChunking": "WHY is it ALways ↗ / the PINKy TOE ↘ — the question rises on ALWAYS, then indicts the toe on the fall.",
-          "keyDifference": "Fluent delivery tightens “is it” into the question's rhythm; the rhetorical rise-fall does the rest."
+          "intonationAndChunking": "WHY is it ALways / the PINky toe? ↘ — exasperated wh-question with a fall at the end; focus on PINKY.",
+          "keyDifference": "Carefully, \"is it\" ends with a crisp /t/ and \"always\" has a full /eɪ/; fluently, /t/ flaps into \"always\" and its last syllable reduces."
         },
-        "naturalSpeechIpa": "/waɪ ɪz ɪt ˈɔlweɪz ðə ˈpɪŋki ˈtoʊ/",
         "grammar": {
-          "structure": "Rhetorical wh-question: Why + is + it + always + predicate noun phrase (the pinky toe). Dummy-ish “it” stands for the general order of things.",
+          "structure": "Wh-question: \"Why\" + inverted \"is it\" + adverb \"always\" + complement noun phrase \"the pinky toe\".",
           "points": [
             {
-              "label": "Always in a rhetorical question",
+              "label": "Wh-question with subject–auxiliary inversion",
+              "excerpt": "Why is it",
+              "explanation": "\"Is\" moves before the subject \"it\" to form the question; here the question is rhetorical, a complaint rather than a request for information."
+            },
+            {
+              "label": "Cleft-like \"it is\" for focus",
               "excerpt": "is it always the pinky toe",
-              "explanation": "“Always” sits between the verb and the predicate — its neutral position — but the rhetoric inflates it: not “often,” not “again,” always. The exaggeration is the complaint."
+              "explanation": "\"It\" is empty and \"the pinky toe\" is the focused element, as in \"It's always the pinky toe (that gets hit)\"; the relative clause is understood."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a young woman hopping on one foot while clutching the other, demanding answers from the universe, a messy room with an overturned drawer behind her, indoor light, medium shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 close-up at floor level of a bare foot with a reddened little toe resting next to the sharp corner of a wooden dresser leg, a woman's hand cradling the foot, soft daylight in a bedroom; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/ˈwaɪ ɪzɪɾ ˈɔlwez ðə ˈpɪŋki toʊ/"
       }
     },
     {
       "id": "04",
       "text": "It's gonna swell up so bad.",
       "speaker": "Betty",
-      "ipa": "/ɪts ˈɡʌnə ˈswɛl ˈʌp soʊ ˈbæd/",
+      "ipa": "/ɪts ɡənə ˈswɛlʌp soʊ ˈbæd/",
       "image": "rednote/betty-ep31/04.webp",
       "sourcePanels": [
         6
       ],
       "focus": "swell up",
       "analysis": {
-        "translation": "它肯定会肿得很厉害。",
+        "translation": "肯定会肿得很厉害。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — natural casual American prognosis. “Swell up” is the everyday phrasal verb for a body part puffing up after injury, and “so bad” as a bare intensifier (for “so badly”) is widespread informal American usage.",
+          "explanation": "Yes — natural casual American speech; \"so bad\" as an adverb (\"swell up so bad\") is typical informal American usage, where formal English would say \"so badly\".",
           "evidence": [
-            "Body parts “swell up” — ankles, fingers, toes; the particle up marks the visible increase.",
-            "“So bad” after a verb is informal but ubiquitous in American speech; careful writing prefers “so badly.”"
+            "\"gonna\" for \"going to\" reflects normal relaxed American pronunciation.",
+            "\"swell up\" is the everyday phrasal verb for an injury puffing up.",
+            "\"so bad\" as an intensifying adverb is informal and especially common in American speech."
           ]
         },
         "terms": [
           {
             "term": "swell up",
             "chinese": "肿起来",
-            "ipa": "/swɛl ʌp/",
-            "originalMeaning": "To expand with fluid after an injury — the toe's predictable next act. The “up” is not direction so much as growth: the part gets bigger than it was.",
+            "ipa": "/ˈswɛl ˈʌp/",
+            "originalMeaning": "Of a body part, to become larger and puffy, usually from injury or infection; here her toe will puff up after the impact. \"Up\" stresses the completed increase.",
             "synonyms": [
               "puff up",
-              "blow up (of a body part)",
-              "inflate (figurative)"
+              "balloon"
             ],
             "antonyms": [
-              "go down (of swelling)",
-              "deflate"
+              "go down",
+              "shrink"
             ],
             "examples": [
-              "Give it an hour — it's gonna swell up so bad.",
-              "His ankle swelled up before they even reached the car."
+              "My eyes swell up every spring because of allergies.",
+              "Ice it right away so it doesn't swell up."
             ],
-            "historicalEvolution": "Swell descends from Old English swellan; the phrasal “swell up” for injured tissue is attested for centuries, the particle marking the completion of the expansion."
+            "historicalEvolution": "\"Swell\" is from Old English \"swellan\"; \"swell up\" with the completive particle is long established."
           },
           {
-            "term": "so bad (intensifier)",
-            "chinese": "……得很厉害（口语强化）",
-            "ipa": "/soʊ bæd/",
-            "originalMeaning": "In informal American English, “bad” moonlights as an adverb meaning “badly, severely.” It is the voice of someone watching a toe turn colors, not writing a report.",
+            "term": "so bad (informal adverb)",
+            "chinese": "特别厉害；非常",
+            "ipa": "/soʊ ˈbæd/",
+            "originalMeaning": "Informal intensifier meaning \"very much\" or \"severely\", used where standard English has \"so badly\"; here it means the swelling will be severe.",
             "synonyms": [
-              "so badly",
-              "real bad (dialectal)",
-              "terribly"
+              "really badly",
+              "like crazy"
             ],
             "antonyms": [
-              "a little",
-              "barely at all"
+              "barely",
+              "hardly at all"
             ],
             "examples": [
-              "My shoulder aches so bad after moving day.",
-              "It's gonna swell up so bad you'll need the bigger shoes."
+              "I want those concert tickets so bad.",
+              "My knee hurt so bad I had to sit down."
             ],
-            "historicalEvolution": "Flat adverbs — adjectives doing adverb work without -ly — are ancient in English (drive slow, hurt bad); standard edited prose trims them, but American speech keeps “so bad” fully alive."
+            "historicalEvolution": "The adverbial use of \"bad\" has been recorded since the 1800s and is widespread in informal American English, though usage guides prefer \"badly\" in writing."
+          },
+          {
+            "term": "gonna",
+            "chinese": "将要；会（going to 的口语形式）",
+            "ipa": "/ˈɡɑnə/",
+            "originalMeaning": "The spoken reduction of \"going to\" before a verb, expressing a prediction or plan; here a confident prediction.",
+            "synonyms": [
+              "going to",
+              "will"
+            ],
+            "antonyms": [],
+            "examples": [
+              "It's gonna rain all weekend.",
+              "I'm gonna grab a coffee before the meeting."
+            ],
+            "historicalEvolution": "Spellings like \"gonna\" representing the reduced pronunciation of \"going to\" appear in print from the early 1900s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪts ˈɡʌnə ˈswɛl ˈʌp soʊ ˈbæd/",
-          "fastIpa": "/ɪts ˈɡʌnə ˈswɛl ˈʌp soʊ ˈbæd/",
-          "carefulSpeakerGuide": "It's gonna SWELL UP so BAD",
+          "slowIpa": "/ɪts ˈɡɑnə ˈswɛl ˈʌp soʊ ˈbæd/",
+          "fastIpa": "/ɪts ɡənə ˈswɛlʌp soʊ ˈbæd/",
+          "carefulSpeakerGuide": "it's GON-na / SWELL UP / so BAD",
           "fastSpeechFeatures": [
-            "“gonna” stays in both versions — it is the spoken future here, not a slip.",
-            "UP and BAD take the twin peaks; the prognosis lands like a weather warning."
+            "\"gonna\": unstressed in fast speech — /ɡənə/.",
+            "\"swell up\": /l/ links into the vowel of \"up\" — /ˈswɛlʌp/.",
+            "\"bad\": the long American /æ/ is stretched for emphasis."
           ],
-          "intonationAndChunking": "It's gonna SWELL UP ↘ / so BAD ↘ — the prediction falls twice, swelling as it goes.",
-          "keyDifference": "Careful delivery might restore “going to” and “badly”; fluent delivery keeps gonna and bad — the prognosis is barroom medicine, not a clinic note."
+          "intonationAndChunking": "It's gonna SWELL UP / so BAD ↘ — two groups; heavy stress and fall on BAD; focus on SO BAD.",
+          "keyDifference": "Careful speech gives \"gonna\" a full /ɑ/ and pauses before \"up\"; fluent speech weakens it to /ɡənə/ and links \"swell up\" into one word."
         },
-        "naturalSpeechIpa": "/ɪts ˈɡʌnə ˈswɛl ˈʌp soʊ ˈbæd/",
         "grammar": {
-          "structure": "Predictive clause: subject It + gonna (going to) + phrasal verb (swell up) + degree phrase (so bad). The toe's future is stated as weather.",
+          "structure": "Single main clause: contracted subject \"It's\" + future \"gonna\" + phrasal verb \"swell up\" + degree adverbial \"so bad\".",
           "points": [
             {
-              "label": "Gonna for visible inevitability",
+              "label": "Be going to for prediction",
               "excerpt": "It's gonna swell up",
-              "explanation": "Gonna predicts from present evidence — the toe is already throbbing. “Will swell” would sound like a leaflet; gonna is the voice of experience."
+              "explanation": "\"Be going to\" predicts from present evidence (the toe just got hit); \"It will swell\" sounds less tied to what she sees now."
             },
             {
-              "label": "Flat adverb so bad",
-              "excerpt": "swell up so bad",
-              "explanation": "The degree phrase modifies the swelling's severity. In careful registers use “so badly”; in speech, “so bad” is the unmarked choice and part of this sentence's authenticity."
+              "label": "Phrasal verb",
+              "excerpt": "swell up",
+              "explanation": "The particle \"up\" adds completeness and is intransitive here; \"swell\" alone is possible but less colloquial."
+            },
+            {
+              "label": "Adjective used as adverb (informal)",
+              "excerpt": "so bad",
+              "explanation": "Informal speech uses \"bad\" for \"badly\" as an intensifier; in writing, \"so badly\" is expected."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a wide shot of a trashed room with an overturned drawer on the floor, a young woman standing amid the mess examining her swelling toe, indoor light, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 close-up of a woman sitting on the edge of her bed pressing a bag of frozen peas against her bare little toe, worried expression, soft natural bedroom light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/ɪts ɡənə ˈswɛlʌp soʊ ˈbæd/"
       }
     },
     {
       "id": "05",
       "text": "You know what?",
       "speaker": "Betty",
-      "ipa": "/jə ˈnoʊ ˈwʌt/",
+      "ipa": "/jə ˈnoʊ ˈwʌʔ/",
       "image": "rednote/betty-ep31/05.webp",
       "sourcePanels": [
         8
       ],
       "focus": "You know what",
       "analysis": {
-        "translation": "你知道吗？（我决定了）",
+        "translation": "你知道吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the classic American pivot phrase. “You know what?” asked to no one in particular announces that a decision has just been made; what follows is the decision, not information.",
+          "status": "shared",
+          "explanation": "Yes — a very common spoken formula, especially in American English, used to announce a decision or opinion that follows.",
           "evidence": [
-            "As a standalone question, “You know what?” is a discourse marker, not a request for an answer.",
-            "Addressed to the camera, it recruits the viewer as the confidant of the decision."
+            "\"You know what?\" does not ask for information; it signals \"here's what I've decided\".",
+            "It typically comes before a sudden resolution, as the next line shows.",
+            "Used across varieties but extremely frequent in American conversation."
           ]
         },
         "terms": [
           {
-            "term": "you know what?",
-            "chinese": "你知道吗？（话锋一转：我决定了）",
-            "ipa": "/ju noʊ wʌt/",
-            "originalMeaning": "A rhetorical hinge: whatever was being endured is over, and a new policy is about to be announced. Here it pivots from pain to surrender — the mess will be someone else's problem.",
+            "term": "You know what?",
+            "chinese": "你知道吗；算了，我决定了",
+            "ipa": "/ju ˈnoʊ ˈwʌt/",
+            "originalMeaning": "A discourse marker that grabs attention before a statement, often a sudden decision or blunt opinion; here it introduces her decision to leave the mess for later.",
             "synonyms": [
-              "you know what, forget it",
-              "actually, …",
-              "here's the thing"
+              "Guess what?",
+              "Here's the thing",
+              "Forget it"
             ],
-            "antonyms": [
-              "as I was saying",
-              "anyway, back to the pain"
-            ],
+            "antonyms": [],
             "examples": [
-              "You know what? I'm leaving this whole mess for future me.",
-              "You know what? Order the pizza. Cooking is cancelled."
+              "You know what? Let's just order in tonight.",
+              "You know what? I'm not even mad anymore."
             ],
-            "historicalEvolution": "The phrase grammaticalized in the 20th century from a genuine question into a pure discourse marker — the “what” is never answered, because the speaker is about to supply it herself."
+            "historicalEvolution": "Formed from the ordinary question \"Do you know what...?\"; its use as a fixed discourse marker became common in the 20th century."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ju ˈnoʊ ˈwʌt/",
-          "fastIpa": "/jə ˈnoʊ ˈwʌt/",
-          "carefulSpeakerGuide": "You know WHAT",
+          "fastIpa": "/jə ˈnoʊ ˈwʌʔ/",
+          "carefulSpeakerGuide": "you KNOW WHAT?",
           "fastSpeechFeatures": [
-            "“you” weakens to /jə/ in the fluent pivot; WHAT carries the turn."
+            "\"You\": weak form — /jə/.",
+            "\"what\": final /t/ is a glottal stop — /wʌʔ/."
           ],
-          "intonationAndChunking": "You know WHAT ↗ — a rising hook; the sentence deliberately does not resolve, the next one is the resolution.",
-          "keyDifference": "Careful delivery asks it like a real question; fluent delivery flattens it into the hinge it is — the rise is a door swinging open."
+          "intonationAndChunking": "You KNOW WHAT? ↘ — usually falling, not rising, because it is not a real question; focus on WHAT.",
+          "keyDifference": "Careful delivery has a full \"you\" and released /t/; fluent delivery is /jə ˈnoʊ ˈwʌʔ/, almost a single word."
         },
-        "naturalSpeechIpa": "/jə ˈnoʊ ˈwʌt/",
         "grammar": {
-          "structure": "Interrogative fragment functioning as a discourse marker: subject you + know + what. Its interrogative grammar is vestigial; its job is to announce a decision.",
+          "structure": "Elliptical question: subject \"You\" + verb \"know\" + object \"what\", with auxiliary \"Do\" omitted.",
           "points": [
             {
-              "label": "Rhetorical question as pivot",
-              "excerpt": "You know what",
-              "explanation": "The question form borrows the listener's attention for one beat; the speaker then answers it herself with the decision. Deleting it would make the next sentence sound abrupt — the pivot is the politeness."
+              "label": "Ellipsis of the auxiliary",
+              "excerpt": "You know what?",
+              "explanation": "The full form would be \"Do you know what?\"; dropping \"do\" is standard in this fixed discourse marker."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a close-up of a young woman's face pausing mid-pain, one eyebrow rising as a decision forms, indoor light, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a woman in a messy bedroom suddenly straightening up with a decisive, slightly defiant expression, one hand raised as if making up her mind, soft natural light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/jə ˈnoʊ ˈwʌʔ/"
       }
     },
     {
       "id": "06",
       "text": "I'm leaving this whole mess for future me to deal with.",
       "speaker": "Betty",
-      "ipa": "/aɪm ˈlivɪŋ ðɪs ˈhoʊl ˈmɛs fər ˈfjutʃər ˈmi tə ˈdil wɪð/",
+      "ipa": "/əm ˈlivɪn ðɪs ˈhoʊl ˈmɛs fɚ ˈfjutʃɚ ˈmi tə ˈdil wɪθ/",
       "image": "rednote/betty-ep31/06.webp",
       "sourcePanels": [
         9
       ],
       "focus": "future me",
       "analysis": {
-        "translation": "这烂摊子我全留给未来的我去收拾。",
+        "translation": "这一堆烂摊子我留给未来的自己去收拾。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a very current American internet-era sentence. “Future me” is the standard joking name for one's later self as a separate, exploitable person, and “leave X for future me to deal with” is the procrastinator's formal transfer of responsibility.",
+          "status": "shared",
+          "explanation": "Yes — natural, current informal English; \"future me\" is popular internet-era slang in American speech and elsewhere.",
           "evidence": [
-            "“Future me” (and “past me”) treat the self across time as different people — a fixed humorous frame in American online speech.",
-            "“Deal with” is the all-purpose American verb for handling an unwanted task."
+            "\"future me\" (no article) treats one's later self as a separate person, a common humorous usage.",
+            "\"leave ... for ... to deal with\" is the standard pattern for postponing a problem.",
+            "\"this whole mess\" is an idiomatic way to refer to an entire troublesome situation."
           ]
         },
         "terms": [
           {
             "term": "future me",
-            "chinese": "未来的我（背锅侠）",
-            "ipa": "/ˈfjutʃər mi/",
-            "originalMeaning": "One's own later self, personified as a separate colleague who can be assigned chores. The joke's structure: present me gets the relief, future me gets the mess — and they are legally the same person.",
+            "chinese": "未来的自己",
+            "ipa": "/ˈfjutʃɚ ˈmi/",
+            "originalMeaning": "Informal, humorous way of referring to yourself at a later time, as if another person; here the self who will have to clean up.",
             "synonyms": [
+              "future self",
               "tomorrow me",
-              "my future self"
+              "later me"
             ],
             "antonyms": [
-              "past me (the one who caused it)",
+              "past me",
               "present me"
             ],
             "examples": [
-              "I'm leaving this whole mess for future me to deal with.",
-              "Future me can figure out the taxes; present me is done."
+              "Future me is going to regret staying up this late.",
+              "I set out my gym clothes tonight as a favor to future me."
             ],
-            "historicalEvolution": "The personification of one's past and future selves is an old philosophical device (and a therapy technique) that internet humor turned into a daily idiom in the 2010s."
+            "historicalEvolution": "\"Future self\" is long established; the article-less \"future me\" spread through online and casual speech in the 2000s–2010s."
           },
           {
             "term": "deal with",
-            "chinese": "处理；应对",
-            "ipa": "/dil wɪð/",
-            "originalMeaning": "To handle something difficult or unpleasant — the mess, the paperwork, the consequences. It is deliberately vague: how future she will deal with it is future she's problem.",
+            "chinese": "处理；应付",
+            "ipa": "/ˈdil wɪð/",
+            "originalMeaning": "To take action to handle a problem or task; here cleaning up and coping with the mess.",
             "synonyms": [
               "handle",
               "take care of",
@@ -434,50 +468,75 @@
             ],
             "antonyms": [
               "ignore",
-              "leave for someone else (as done here)"
+              "put off"
             ],
             "examples": [
-              "The drawer, the clothes, the toe — future me can deal with all of it.",
-              "He left the inbox for Monday him to deal with."
+              "I'll deal with the emails after lunch.",
+              "She's good at dealing with difficult customers."
             ],
-            "historicalEvolution": "Deal descends from Old English dælan, “to divide, distribute”; “deal with” in the handling sense — distributing your attention across a problem — is attested from the 17th century."
+            "historicalEvolution": "\"Deal\" is from Old English \"dǣlan\" (to divide, share); \"deal with\" meaning to handle or cope developed in Middle and Early Modern English."
+          },
+          {
+            "term": "this whole mess",
+            "chinese": "这一整摊烂摊子",
+            "ipa": "/ðɪs ˈhoʊl ˈmɛs/",
+            "originalMeaning": "The entire untidy or troublesome situation; \"mess\" can mean literal disorder or a figurative problem, and \"whole\" stresses all of it.",
+            "synonyms": [
+              "this whole situation",
+              "all of this",
+              "this disaster"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Who's going to clean up this whole mess after the party?",
+              "I just want this whole mess with the landlord to be over."
+            ],
+            "historicalEvolution": "\"Mess\" originally meant a portion of food (Old French \"mes\"); the sense \"untidy state\" dates from the 1800s and \"difficult situation\" soon after."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm ˈlivɪŋ ðɪs ˈhoʊl ˈmɛs fɔr ˈfjutʃər ˈmi tə ˈdil wɪð/",
-          "fastIpa": "/aɪm ˈlivɪŋ ðɪs ˈhoʊl ˈmɛs fər ˈfjutʃər ˈmi tə ˈdil wɪð/",
-          "carefulSpeakerGuide": "I'm LEAVing this WHOLE MESS / for FUture ME to DEAL with",
+          "slowIpa": "/aɪm ˈlivɪŋ ðɪs ˈhoʊl ˈmɛs fɔr ˈfjutʃɚ ˈmi tu ˈdil wɪð/",
+          "fastIpa": "/əm ˈlivɪn ðɪs ˈhoʊl ˈmɛs fɚ ˈfjutʃɚ ˈmi tə ˈdil wɪθ/",
+          "carefulSpeakerGuide": "i'm LEAV-ing this WHOLE MESS / for FU-ture ME / to DEAL with",
           "fastSpeechFeatures": [
-            "“for” weakens to /fər/ in the fluent run; the transfer's paperwork is light, the mess is heavy.",
-            "The sentence ends on the stranded preposition “with” — natural in speech, unthinkable in formal prose."
+            "\"I'm\": reduced to /əm/.",
+            "\"leaving\": -ing relaxes to /ɪn/ — /ˈlivɪn/.",
+            "\"for\": weak rhotic form — /fɚ/.",
+            "\"to\": weak form — /tə/.",
+            "\"with\": final /ð/ often devoices to /θ/ at the end of the sentence."
           ],
-          "intonationAndChunking": "I'm LEAVing this WHOLE MESS ↘ / for FUture ME to DEAL with ↘ — the burden is named, then formally handed over.",
-          "keyDifference": "Careful delivery might avoid ending on “with”; fluent delivery strands it happily, because the handover, not the grammar, is the ceremony."
+          "intonationAndChunking": "I'm LEAVing this whole MESS / for FUture ME / to DEAL with ↘ — three groups; contrastive stress on ME; focus on FUTURE ME.",
+          "keyDifference": "Careful delivery gives \"for\" and \"to\" full vowels; fluent delivery reduces them to /fɚ/ and /tə/, so the stresses on LEAV, MESS, ME and DEAL stand out."
         },
-        "naturalSpeechIpa": "/aɪm ˈlivɪŋ ðɪs ˈhoʊl ˈmɛs fər ˈfjutʃər ˈmi tə ˈdil wɪð/",
         "grammar": {
-          "structure": "Complex clause: present progressive (I'm leaving) + object (this whole mess) + beneficiary phrase (for future me) + infinitive clause (to deal with) whose subject is future me.",
+          "structure": "Main clause \"I'm leaving this whole mess\" + prepositional phrase \"for future me\" + infinitive clause \"to deal with\" whose object is the mess.",
           "points": [
             {
-              "label": "Infinitive of assigned duty",
-              "excerpt": "for future me to deal with",
-              "explanation": "The for + noun + to-infinitive pattern names who owns the coming task. The stranded “with” (deal with what? — the mess, far back in the sentence) is standard spoken English."
+              "label": "Present progressive for a decision",
+              "excerpt": "I'm leaving",
+              "explanation": "The progressive presents a plan already made and starting now; \"I'll leave\" would sound like a decision being made on the spot."
             },
             {
-              "label": "Progressive of delegation",
-              "excerpt": "I'm leaving this whole mess",
-              "explanation": "The progressive makes the abandonment an act in progress: she is, at this moment, walking away from the mess — the leaving is the doing."
+              "label": "for + noun + to-infinitive",
+              "excerpt": "for future me to deal with",
+              "explanation": "\"For\" introduces the subject of the infinitive (future me will deal with it)."
+            },
+            {
+              "label": "Stranded preposition",
+              "excerpt": "to deal with",
+              "explanation": "The object of \"with\" is \"this whole mess\", already mentioned, so \"with\" ends the sentence; \"with which to deal\" would be stilted."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a young woman in a black dress and pearls walking away from a room in total disarray, clothes and an overturned drawer on the floor, indoor light, wide shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 wide shot of a woman limping out of a cluttered bedroom with clothes and a knocked-over box on the floor, glancing back at the mess with a careless shrug, warm evening light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/əm ˈlivɪn ðɪs ˈhoʊl ˈmɛs fɚ ˈfjutʃɚ ˈmi tə ˈdil wɪθ/"
       }
     },
     {
       "id": "07",
       "text": "Just wake me up next year.",
       "speaker": "Betty",
-      "ipa": "/dʒʌs ˈweɪk mi ˈʌp ˈnɛkst ˈjɪr/",
+      "ipa": "/dʒəs ˈweɪk miˈʌp ˈnɛks ˈjɪr/",
       "image": "rednote/betty-ep31/07.webp",
       "sourcePanels": [
         11
@@ -486,57 +545,65 @@
       "analysis": {
         "translation": "明年再叫醒我吧。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a natural hyperbolic surrender in American English. “Wake me up + time” is the ordinary request (wake me up at seven); stretching the time to “next year” converts an alarm setting into a refusal to participate in the present.",
+          "status": "shared",
+          "explanation": "Yes — natural, humorous hyperbole meaning \"I want to sleep through all of this\"; normal in all varieties.",
           "evidence": [
-            "The frame is the alarm-clock request, absurdly extended — the joke needs the ordinary frame to work.",
-            "Sentence-initial “just” gives the plea its exhausted simplicity: one small favor, a year's sleep."
+            "\"wake me up\" is the standard phrasal verb with the pronoun between verb and particle.",
+            "\"Just\" softens the request and makes it sound like a simple wish.",
+            "\"next year\" is a deliberate exaggeration, like \"Wake me up when it's over.\""
           ]
         },
         "terms": [
           {
-            "term": "wake me up next year",
-            "chinese": "明年再叫醒我（摆烂式夸张）",
-            "ipa": "/weɪk mi ʌp nɛkst jɪr/",
-            "originalMeaning": "A mock alarm request whose deadline is the surrender: she does not want to be woken for the cleanup, the toe, or the rest of this year. The hyperbole measures how done she is.",
+            "term": "wake (someone) up",
+            "chinese": "叫醒（某人）",
+            "ipa": "/ˈweɪk ˈʌp/",
+            "originalMeaning": "To rouse someone from sleep; here a joking request to sleep through her troubles. \"Wake me up when ... is over\" is a common humorous pattern.",
             "synonyms": [
-              "wake me when it's over",
-              "see you next year (joking)"
+              "get (someone) up",
+              "rouse"
             ],
             "antonyms": [
-              "wake me up at seven",
-              "set an alarm for six"
+              "let (someone) sleep",
+              "put to sleep"
             ],
             "examples": [
-              "The room's a disaster and my toe is purple — just wake me up next year.",
-              "Wake me up next year, when the renovation is finished."
+              "Can you wake me up at seven tomorrow?",
+              "Wake me up when this meeting's over."
             ],
-            "historicalEvolution": "Wake descends from Old English wacan; the “wake me up when…” surrender formula got a second life from the Green Day song “Wake Me Up When September Ends” (2004), after which Americans set ever-longer comic alarms."
+            "historicalEvolution": "\"Wake\" comes from Old English; the phrasal \"wake up\" is attested from Middle English."
           }
         ],
         "pronunciation": {
           "slowIpa": "/dʒʌst ˈweɪk mi ˈʌp ˈnɛkst ˈjɪr/",
-          "fastIpa": "/dʒʌs ˈweɪk mi ˈʌp ˈnɛkst ˈjɪr/",
-          "carefulSpeakerGuide": "Just WAKE me UP NEXT YEAR",
+          "fastIpa": "/dʒəs ˈweɪk miˈʌp ˈnɛks ˈjɪr/",
+          "carefulSpeakerGuide": "just WAKE me UP / NEXT YEAR",
           "fastSpeechFeatures": [
-            "“just” sheds its t: /dʒʌs/.",
-            "NEXT YEAR takes the final stress — the whole joke is the size of the deadline."
+            "\"Just\": the /t/ drops before /w/ and the vowel weakens — /dʒəs/.",
+            "\"me up\": linked — /miˈʌp/.",
+            "\"next year\": the /t/ drops in the /kst/ cluster — /ˈnɛks ˈjɪr/; some speakers further blend /s j/ into /ʃ/.",
+            "\"year\": rhotic — /jɪr/."
           ],
-          "intonationAndChunking": "Just WAKE me up ↘ / NEXT YEAR ↘ — the request falls, then the absurd deadline falls harder.",
-          "keyDifference": "Careful delivery pronounces every word of the alarm; fluent delivery rushes the setup so NEXT YEAR lands like a calendar flipping."
+          "intonationAndChunking": "Just WAKE me UP / next YEAR ↘ — two groups, final fall on YEAR; focus on NEXT YEAR.",
+          "keyDifference": "Careful speech keeps the /t/ in \"just\" and \"next\"; fluent speech drops both, so the line becomes /dʒəs ˈweɪk miˈʌp ˈnɛks ˈjɪr/."
         },
-        "naturalSpeechIpa": "/dʒʌs ˈweɪk mi ˈʌp ˈnɛkst ˈjɪr/",
         "grammar": {
-          "structure": "Imperative: minimizer Just + phrasal verb (wake me up) + time adjunct (next year). The imperative's understood subject is whoever survives her hibernation.",
+          "structure": "Imperative clause: adverb \"Just\" + phrasal verb \"wake ... up\" with object \"me\" + time adverbial \"next year\".",
           "points": [
             {
-              "label": "Deadline as punchline",
-              "excerpt": "next year",
-              "explanation": "The time adjunct carries the entire hyperbole — replace it with “at seven” and the sentence is a normal alarm request. English puts such adjuncts last, exactly where a punchline wants to be."
+              "label": "Imperative with softener",
+              "excerpt": "Just wake me up",
+              "explanation": "\"Just\" makes the command sound like a modest, simple request."
+            },
+            {
+              "label": "Separable phrasal verb with pronoun object",
+              "excerpt": "wake me up",
+              "explanation": "A pronoun object must go between verb and particle; \"wake up me\" is ungrammatical."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a young woman lying down in a pile of clothes spread on the floor, settling in to sleep amid the mess, indoor light, wide shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 shot of a woman lying in bed with the blanket pulled up to her nose, one foot with a bandaged little toe poking out, eyes closed in exaggerated surrender, soft dim afternoon light through curtains; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/dʒəs ˈweɪk miˈʌp ˈnɛks ˈjɪr/"
       }
     }
   ]

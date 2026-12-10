@@ -1,1349 +1,1596 @@
 {
- "id": "live-lep095",
- "source": "live",
- "title": "宠物医院：医生说你家猫胖，怎么回复",
- "eyebrow": "Live English 身临其境学英语",
- "description": "兽医说猫的体况评分 8/9，主人从「它不胖，只是毛茸茸」一路被说服到定量喂食计划：feel along his ribs、measured portions、gradual weight loss——宠物看病的全套英语，外加怎么跟兽医讲价式确认随访。烧录英文无错误；复盘卡有两处改写，与对白不完全一致，已按对白为准。",
- "level": "B1–B2",
- "accent": "sky",
- "sourceUrl": "https://www.rednote.com/discovery/item/6ae444270000000015009ff0?type=video&xsec_token=ABPXbgBGqkduoJURUKuXZSuWWAmMUzu2ZRI_fJ-EASWZ0=&xsec_source=pc_share",
- "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
- "sentences": [
-  {
-   "id": "01",
-   "text": "He's not fat.",
-   "speaker": "猫主人",
-   "ipa": "/hiz nɑt fæt/",
-   "image": "rednote/live-lep095/01.webp",
-   "sourcePanels": [
-    2
-   ],
-   "focus": "not fat",
-   "analysis": {
-    "translation": "它不胖。",
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "Yes — the blunt defensive denial is natural pet-owner speech; the contraction and the stress on 'not' do the arguing.",
-     "evidence": [
-      "Owners answer a vet's verdict about their own pet with exactly this directness.",
-      "The negation carries the stress — the sentence is a rebuttal, not a description."
-     ]
-    },
-    "terms": [
-     {
-      "term": "He's not fat",
-      "chinese": "它不胖（护崽式否认）",
-      "ipa": "/hiz nɑt fæt/",
-      "originalMeaning": "The instinctive defensive denial of a pet's weight problem; the chunk as a whole, not the word 'fat', is the learnable unit.",
-      "synonyms": [
-       "He's not overweight",
-       "He's just big-boned"
+  "id": "live-lep095",
+  "source": "live",
+  "title": "宠物医院：医生说你家猫胖，怎么回复",
+  "eyebrow": "Live English 身临其境学英语",
+  "description": "兽医说猫的体况评分 8/9，主人从「它不胖，只是毛茸茸」一路被说服到定量喂食计划：feel along his ribs、measured portions、gradual weight loss——宠物看病的全套英语，外加怎么跟兽医讲价式确认随访。烧录英文无错误；复盘卡有两处改写，与对白不完全一致，已按对白为准。",
+  "level": "B1–B2",
+  "accent": "sky",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6ae444270000000015009ff0?type=video&xsec_token=ABPXbgBGqkduoJURUKuXZSuWWAmMUzu2ZRI_fJ-EASWZ0=&xsec_source=pc_share",
+  "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
+  "sentences": [
+    {
+      "id": "01",
+      "text": "He's not fat.",
+      "speaker": "猫主人",
+      "ipa": "/hiz ˈnɑʔ ˈfæt/",
+      "image": "rednote/live-lep095/01.webp",
+      "sourcePanels": [
+        2
       ],
-      "antonyms": [
-       "He's obese"
-      ],
-      "examples": [
-       "He's not fat — he's fluffy.",
-       "She's not lazy, she's tired."
-      ],
-      "historicalEvolution": "Fat is Old English fǣtt, originally 'fattened, plump'; the blunt monosyllable is why the denial lands so hard — and why the owner immediately softens it with 'fluffy'."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/hiz nɑt fæt/",
-     "fastIpa": "/hiz nɑt fæt/",
-     "carefulSpeakerGuide": "He's NOT FAT",
-     "fastSpeechFeatures": [
-      "Both content beats are stressed; nothing reduces in a rebuttal."
-     ],
-     "intonationAndChunking": "He's not fat ↘ — a defensive, closed fall.",
-     "keyDifference": "Careful and fluent delivery coincide; argument keeps words full."
-    },
-    "naturalSpeechIpa": "/hiz nɑt fæt/",
-    "grammar": {
-     "structure": "Negative copular clause: 'He's' + 'not' + adjective 'fat'.",
-     "points": [
-      {
-       "label": "Stressed negation",
-       "excerpt": "not fat",
-       "explanation": "In rebuttals the negative particle takes the stress: she is not describing the cat, she is rejecting the vet's word."
+      "focus": "not fat",
+      "analysis": {
+        "translation": "它不胖。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural, defensive denial that any pet owner might say; it is plain everyday English in every variety.",
+          "evidence": [
+            "\"He\" for a male pet is normal for an owner who thinks of the cat as family.",
+            "\"fat\" is blunt; a vet would say \"overweight,\" which is why the owner's word sounds defensive.",
+            "Contracted \"He's not\" is the usual spoken negative."
+          ]
+        },
+        "terms": [
+          {
+            "term": "fat",
+            "chinese": "胖",
+            "ipa": "/fæt/",
+            "originalMeaning": "Having too much body fat; a blunt, often rude word for people, while \"overweight\" is the neutral or clinical choice; here the owner rejects the idea that the cat is overweight.",
+            "synonyms": [
+              "overweight",
+              "chubby",
+              "heavy"
+            ],
+            "antonyms": [
+              "thin",
+              "skinny",
+              "slim"
+            ],
+            "examples": [
+              "Our dog got fat after we started feeding him table scraps.",
+              "Doctors usually say \"overweight\" rather than \"fat.\""
+            ],
+            "historicalEvolution": "Old English fǣtt, \"fatted, plump\"; its use as an insult for people developed over time, which is why clinical language avoids it."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/hiz ˈnɑt ˈfæt/",
+          "fastIpa": "/hiz ˈnɑʔ ˈfæt/",
+          "carefulSpeakerGuide": "He's NOT FAT.",
+          "fastSpeechFeatures": [
+            "\"not fat\": the [t] of \"not\" becomes a glottal stop before [f], [ˈnɑʔ ˈfæt].",
+            "\"fat\": final [t] often unreleased."
+          ],
+          "intonationAndChunking": "He's NOT FAT. ↘ — one thought group; contrastive stress on \"not,\" rejecting the vet's verdict.",
+          "keyDifference": "Careful speech releases both [t] sounds; fluent, emphatic speech uses a glottal stop in \"not\" and a sharp fall."
+        },
+        "grammar": {
+          "structure": "Single clause: subject \"He\" + contracted \"is\" + \"not\" + adjective \"fat.\"",
+          "points": [
+            {
+              "label": "Contracted negative",
+              "excerpt": "He's not",
+              "explanation": "\"He's not\" and \"He isn't\" are both normal; \"He's not\" puts more weight on \"not,\" which suits a firm denial."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a veterinary exam room: a defensive young cat owner hugs a large, round orange tabby cat on the steel exam table while a calm veterinarian in a white coat looks on; bright, even clinic lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hiz ˈnɑʔ ˈfæt/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph inside a bright veterinary clinic exam room, a veterinarian in green scrubs with a stethoscope gently examining a large fluffy cat on the table while its owner watches, clean natural light, no text, no captions, no logos, no watermarks."
-   }
-  },
-  {
-   "id": "02",
-   "text": "He's just fluffy.",
-   "speaker": "猫主人",
-   "ipa": "/hiz dʒʌst ˈflʌfi/",
-   "image": "rednote/live-lep095/02.webp",
-   "sourcePanels": [
-    4
-   ],
-   "focus": "just fluffy",
-   "analysis": {
-    "translation": "它只是毛茸茸的。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'He's just fluffy' is the classic American pet-owner euphemism, half joke and half denial; 'fluffy' for an overweight cat is a recognized running gag in US pet culture.",
-     "evidence": [
-      "'Just' minimizes: nothing is wrong except the fur.",
-      "'Fluffy' describes coat volume, relocating the size from body to hair."
-     ]
-    },
-    "terms": [
-     {
-      "term": "fluffy",
-      "chinese": "毛茸茸的；蓬松的",
-      "ipa": "/ˈflʌfi/",
-      "originalMeaning": "Covered in soft, light, voluminous fur or hair; for pets, the affectionate euphemism that blames size on the coat.",
-      "synonyms": [
-       "furry",
-       "puffy",
-       "soft"
+    {
+      "id": "02",
+      "text": "He's just fluffy.",
+      "speaker": "猫主人",
+      "ipa": "/hiz dʒəs ˈflʌfi/",
+      "image": "rednote/live-lep095/02.webp",
+      "sourcePanels": [
+        4
       ],
-      "antonyms": [
-       "sleek",
-       "thin-coated"
-      ],
-      "examples": [
-       "He's not fat, he's just fluffy.",
-       "The puppy is so fluffy after a bath."
-      ],
-      "historicalEvolution": "Fluff is probably imitative of a soft puff of down (compare Dutch and Scandinavian forms); 'fluffy' for chubby pets became a stock joke in American pet culture."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/hiz dʒʌst ˈflʌfi/",
-     "fastIpa": "/hiz dʒʌst ˈflʌfi/",
-     "carefulSpeakerGuide": "He's just FLUF-fy",
-     "fastSpeechFeatures": [
-      "The stress lands on 'fluf-'; 'just' stays light."
-     ],
-     "intonationAndChunking": "He's just fluffy ↘ — a pleading fall, softer than the denial before it.",
-     "keyDifference": "No meaningful reduction; the euphemism is delivered intact."
-    },
-    "naturalSpeechIpa": "/hiz dʒʌst ˈflʌfi/",
-    "grammar": {
-     "structure": "Copular clause: 'He's' + minimizer 'just' + adjective 'fluffy'.",
-     "points": [
-      {
-       "label": "Minimizing 'just'",
-       "excerpt": "just fluffy",
-       "explanation": "'Just' shrinks the claim to the smallest possible explanation — only fur — which is the sentence's whole defensive strategy."
+      "focus": "just fluffy",
+      "analysis": {
+        "translation": "它就是毛多显得胖。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, casual English; \"just fluffy\" is exactly how an owner would excuse a heavy-looking cat.",
+          "evidence": [
+            "\"just\" minimizes: it claims the cat is only fluffy, nothing worse.",
+            "\"fluffy\" is the everyday word for a soft, puffy coat.",
+            "The sentence is common, half-joking pet-owner talk."
+          ]
+        },
+        "terms": [
+          {
+            "term": "fluffy",
+            "chinese": "毛茸茸的；蓬松的",
+            "ipa": "/ˈflʌfi/",
+            "originalMeaning": "Soft, light and puffy, like fur, feathers or whipped cream; here the owner claims the cat only looks big because of his thick coat. Often used jokingly as a euphemism for \"a little overweight.\"",
+            "synonyms": [
+              "fuzzy",
+              "furry",
+              "puffy"
+            ],
+            "antonyms": [
+              "sleek",
+              "short-haired"
+            ],
+            "examples": [
+              "The pancakes came out tall and fluffy.",
+              "Our neighbor's fluffy white dog looks like a cloud."
+            ],
+            "historicalEvolution": "From \"fluff,\" recorded from the late 1700s, probably an alteration of earlier \"flue\" (downy matter)."
+          },
+          {
+            "term": "just (minimizer)",
+            "chinese": "只是；不过是",
+            "ipa": "/dʒʌst/",
+            "originalMeaning": "Only; used to make something sound smaller or less serious than another explanation; here it downplays the cat's size.",
+            "synonyms": [
+              "only",
+              "simply",
+              "merely"
+            ],
+            "antonyms": [
+              "really",
+              "actually"
+            ],
+            "examples": [
+              "Don't worry, it's just a scratch.",
+              "I'm not mad — I'm just tired."
+            ],
+            "historicalEvolution": "From Latin justus, \"right, exact\"; the sense \"only, merely\" developed in English by the 1600s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/hiz ˈdʒʌst ˈflʌfi/",
+          "fastIpa": "/hiz dʒəs ˈflʌfi/",
+          "carefulSpeakerGuide": "He's JUST FLUF-fy.",
+          "fastSpeechFeatures": [
+            "\"just fluffy\": the [t] drops between [s] and [f], [dʒəs ˈflʌfi].",
+            "\"just\": the vowel can weaken to [ə] when the stress moves to \"fluffy.\""
+          ],
+          "intonationAndChunking": "He's just FLUFfy. ↘ — one thought group; focus on \"fluffy,\" the alternative explanation.",
+          "keyDifference": "Careful speech keeps the [t] in \"just\"; fluent speech drops it and lets \"fluffy\" carry the stress."
+        },
+        "grammar": {
+          "structure": "Single clause: subject \"He\" + contracted \"is\" + focusing adverb \"just\" + adjective \"fluffy.\"",
+          "points": [
+            {
+              "label": "Focusing adverb",
+              "excerpt": "just fluffy",
+              "explanation": "\"just\" restricts the claim to \"fluffy\" and nothing more, setting up a contrast with \"fat\" in the previous line."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of an owner's hands parting the very thick, puffy fur of a large long-haired cat on a veterinary exam table, the cat looking unimpressed; bright clinic lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hiz dʒəs ˈflʌfi/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph inside a bright veterinary clinic exam room, a veterinarian in green scrubs with a stethoscope gently examining a large fluffy cat on the table while its owner watches, clean natural light, no text, no captions, no logos, no watermarks."
-   }
-  },
-  {
-   "id": "03",
-   "text": "You can't judge him by one number.",
-   "speaker": "猫主人",
-   "ipa": "/jə kænt dʒʌdʒ ɪm baɪ wʌn ˈnʌmbər/",
-   "image": "rednote/live-lep095/03.webp",
-   "sourcePanels": [
-    5
-   ],
-   "focus": "judge him by one number",
-   "analysis": {
-    "translation": "你不能光凭一个数字来评判它。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'You can't judge him by one number' is a natural protest formula; Americans use 'you can't judge X by...' for people and pets alike when a single metric is doing the deciding.",
-     "evidence": [
-      "The generic 'you' addresses the practice, not just this vet — a standard rhetorical move.",
-      "'By one number' names the reduction she is objecting to."
-     ]
-    },
-    "terms": [
-     {
-      "term": "judge someone by",
-      "chinese": "凭……来评判某人",
-      "ipa": "/dʒʌdʒ ˈsʌmwʌn baɪ/",
-      "originalMeaning": "To form a verdict about someone based on a single piece of evidence; the 'by' phrase names the (insufficient) evidence.",
-      "synonyms": [
-       "judge by appearances",
-       "measure by"
+    {
+      "id": "03",
+      "text": "You can't judge him by one number.",
+      "speaker": "猫主人",
+      "ipa": "/jə ˈkæn ˈdʒʌdʒ ɪm baɪ ˈwʌn ˈnʌmbɚ/",
+      "image": "rednote/live-lep095/03.webp",
+      "sourcePanels": [
+        5
       ],
-      "antonyms": [
-       "judge fairly"
-      ],
-      "examples": [
-       "You can't judge him by one number.",
-       "Don't judge a book by its cover."
-      ],
-      "historicalEvolution": "Judge is from Latin iudex, 'one who declares the law'; the 'judge by' frame — verdict plus the standard used — is the same structure as the famous 'judge a book by its cover'."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ju kænt dʒʌdʒ hɪm baɪ wʌn ˈnʌmbər/",
-     "fastIpa": "/jə kænt dʒʌdʒ ɪm baɪ wʌn ˈnʌmbər/",
-     "carefulSpeakerGuide": "You CAN'T JUDGE him / by ONE NUM-ber",
-     "fastSpeechFeatures": [
-      "'You' and 'him' reduce to /jə/ and /ɪm/ in fluent speech.",
-      "'Can't' keeps its full stress — the prohibition is the point."
-     ],
-     "intonationAndChunking": "You can't judge him ↘ / by one number ↘ — the objection lands on the number.",
-     "keyDifference": "Fluent delivery shrinks the pronouns; careful delivery gives 'you can't judge him' courtroom spacing."
-    },
-    "naturalSpeechIpa": "/jə kænt dʒʌdʒ ɪm baɪ wʌn ˈnʌmbər/",
-    "grammar": {
-     "structure": "Modal negative clause: 'You can't judge him' + evidence phrase 'by one number'.",
-     "points": [
-      {
-       "label": "Generic 'you' protest",
-       "excerpt": "You can't judge him",
-       "explanation": "The 'you' is generic — anyone, the clinic, the system — which turns a personal complaint into a principle."
+      "focus": "judge him by one number",
+      "analysis": {
+        "translation": "你不能光凭一个数字就下结论吧。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, idiomatic English; \"judge someone by something\" is the standard pattern for forming an opinion from limited evidence.",
+          "evidence": [
+            "\"judge him by\" names the basis of the judgment.",
+            "\"one number\" stresses that a single figure is not enough evidence.",
+            "Generic \"You can't…\" states a principle the speaker thinks is obvious."
+          ]
+        },
+        "terms": [
+          {
+            "term": "judge (someone) by (something)",
+            "chinese": "凭……评判某人",
+            "ipa": "/ˈdʒʌdʒ baɪ/",
+            "originalMeaning": "To form an opinion of someone based on a particular thing, often unfairly or on too little evidence; here the owner objects to the vet's reliance on a single score.",
+            "synonyms": [
+              "evaluate by",
+              "assess on the basis of"
+            ],
+            "antonyms": [
+              "look at the whole picture"
+            ],
+            "examples": [
+              "You can't judge a restaurant by one bad meal.",
+              "Don't judge people by the cars they drive."
+            ],
+            "historicalEvolution": "\"Judge\" comes from Old French jugier, from Latin judicare; the proverb \"Don't judge a book by its cover\" reflects the same pattern."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ju ˈkænt ˈdʒʌdʒ hɪm baɪ ˈwʌn ˈnʌmbɚ/",
+          "fastIpa": "/jə ˈkæn ˈdʒʌdʒ ɪm baɪ ˈwʌn ˈnʌmbɚ/",
+          "carefulSpeakerGuide": "You CAN'T JUDGE him / by ONE NUM-ber.",
+          "fastSpeechFeatures": [
+            "\"can't judge\": the [t] is dropped or glottalized before [dʒ], [ˈkæn ˈdʒʌdʒ] — the full, stressed vowel still signals the negative.",
+            "\"him\": the [h] drops, [ɪm].",
+            "\"You\": weak form [jə]."
+          ],
+          "intonationAndChunking": "You CAN'T judge him ↗ / by ONE NUMber. ↘ — two thought groups; focus on \"one.\"",
+          "keyDifference": "Careful speech releases the [t] of \"can't\" and the [h] of \"him\"; fluent speech drops both and relies on the stressed [æ] to mark \"can't.\""
+        },
+        "grammar": {
+          "structure": "Single clause: generic subject \"You\" + modal \"can't\" + verb \"judge\" + object \"him\" + prepositional phrase \"by one number.\"",
+          "points": [
+            {
+              "label": "Generic \"you\"",
+              "excerpt": "You can't",
+              "explanation": "\"You\" means people in general, though it is aimed at the vet; it states a rule rather than a personal accusation."
+            },
+            {
+              "label": "Modal of impossibility or prohibition",
+              "excerpt": "can't judge",
+              "explanation": "\"can't\" here means \"it isn't right or reasonable to,\" a common way to object."
+            },
+            {
+              "label": "Preposition of basis",
+              "excerpt": "by one number",
+              "explanation": "\"by\" introduces the evidence used for the judgment."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a veterinary exam room: a cat owner gestures in protest at a veterinarian holding a clipboard, while a large tabby cat sits on the exam table between them; bright, even clinic lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jə ˈkæn ˈdʒʌdʒ ɪm baɪ ˈwʌn ˈnʌmbɚ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph inside a bright veterinary clinic exam room, a veterinarian in green scrubs with a stethoscope gently examining a large fluffy cat on the table while its owner watches, clean natural light, no text, no captions, no logos, no watermarks."
-   }
-  },
-  {
-   "id": "04",
-   "text": "His body condition score is eight out of nine.",
-   "speaker": "兽医",
-   "ipa": "/hɪz ˈbɑdi kənˈdɪʃən skɔr ɪz eɪt aʊt əv naɪn/",
-   "image": "rednote/live-lep095/04.webp",
-   "sourcePanels": [
-    8,
-    9
-   ],
-   "focus": "body condition score",
-   "analysis": {
-    "translation": "它的体况评分是 9 分里的 8 分。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'body condition score' (BCS) is the real technical term US vets use, and 'eight out of nine' is the standard fraction-reporting formula.",
-     "evidence": [
-      "The 9-point BCS scale is the actual American veterinary standard — the term is professional, not invented for the lesson.",
-      "'Out of' is the required preposition for scores and ratings."
-     ]
-    },
-    "terms": [
-     {
-      "term": "body condition score",
-      "chinese": "体况评分（BCS）",
-      "ipa": "/ˈbɑdi kənˈdɪʃən skɔr/",
-      "originalMeaning": "A veterinarian's standardized rating of an animal's fatness, on a 9-point scale in the US system; 8 of 9 means obese.",
-      "synonyms": [
-       "BCS",
-       "condition score"
+    {
+      "id": "04",
+      "text": "His body condition score is eight out of nine.",
+      "speaker": "兽医",
+      "ipa": "/ɪz ˈbɑɾi kənˈdɪʃn̩ ˈskɔr ɪz ˈeɪɾ aʊɾə ˈnaɪn/",
+      "image": "rednote/live-lep095/04.webp",
+      "sourcePanels": [
+        8,
+        9
       ],
-      "antonyms": [],
-      "examples": [
-       "His body condition score is eight out of nine.",
-       "A healthy body condition score is four or five."
-      ],
-      "historicalEvolution": "The compound is modern veterinary terminology: condition (Latin condicio, 'state, agreement') in its 'physical state' sense, scored like a test."
-     },
-     {
-      "term": "out of nine",
-      "chinese": "九分之（满分九分）",
-      "ipa": "/aʊt əv naɪn/",
-      "originalMeaning": "The score-reporting frame: achieved points 'out of' the maximum possible.",
-      "synonyms": [
-       "out of ten",
-       "out of five"
-      ],
-      "antonyms": [],
-      "examples": [
-       "She scored eight out of nine.",
-       "He got nine out of ten on the quiz."
-      ],
-      "historicalEvolution": "The 'out of' frame pictures the points as drawn out of a total pool — the standard English way to report any scaled score."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/hɪz ˈbɑdi kənˈdɪʃən skɔr ɪz eɪt aʊt ʌv naɪn/",
-     "fastIpa": "/hɪz ˈbɑdi kənˈdɪʃən skɔr ɪz eɪt aʊt əv naɪn/",
-     "carefulSpeakerGuide": "His BOD-y con-DI-tion SCORE / is EIGHT out of NINE",
-     "fastSpeechFeatures": [
-      "'Of' reduces to /əv/ in fluent speech.",
-      "The two numbers carry the stress — they are the verdict."
-     ],
-     "intonationAndChunking": "His body condition score is eight out of nine ↘ — a clinical, unhurried fall.",
-     "keyDifference": "Fluent delivery only lightens 'of'; the term and numbers stay fully articulated, as professional speech does."
-    },
-    "naturalSpeechIpa": "/hɪz ˈbɑdi kənˈdɪʃən skɔr ɪz eɪt aʊt əv naɪn/",
-    "grammar": {
-     "structure": "Declarative clause: subject 'His body condition score' + copula + score phrase 'eight out of nine'.",
-     "points": [
-      {
-       "label": "Score phrase 'out of'",
-       "excerpt": "eight out of nine",
-       "explanation": "The fraction is expressed as points taken 'out of' the total — the same frame as exam scores and star ratings."
+      "focus": "body condition score",
+      "analysis": {
+        "translation": "它的体况评分是九分里的八分。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — this is exactly how an American veterinarian reports a body condition score; \"eight out of nine\" is the standard way to state a score on a scale.",
+          "evidence": [
+            "\"body condition score\" is the real clinical term vets use for pet weight on a 1–9 (or 1–5) scale.",
+            "\"eight out of nine\" states the score and the scale's maximum together.",
+            "The calm, factual statement is typical professional register."
+          ]
+        },
+        "terms": [
+          {
+            "term": "body condition score",
+            "chinese": "体况评分",
+            "ipa": "/ˈbɑdi kənˈdɪʃən ˌskɔr/",
+            "originalMeaning": "A veterinary rating of an animal's body fat, judged by sight and touch on a fixed scale; here an 8 on a 9-point scale means clearly overweight.",
+            "synonyms": [
+              "BCS",
+              "body condition rating"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The vet said our dog's body condition score is a five, which is ideal.",
+              "Farmers check each cow's body condition score before winter."
+            ],
+            "historicalEvolution": "Body condition scoring developed in livestock science in the mid-20th century and was later adapted for dogs and cats; the 9-point pet scale is widely used in veterinary practice."
+          },
+          {
+            "term": "(eight) out of (nine)",
+            "chinese": "（九分）中的（八分）",
+            "ipa": "/aʊt əv/",
+            "originalMeaning": "Used to give a score together with the highest possible score; here it places the cat near the top of the overweight end of the scale.",
+            "synonyms": [
+              "on a scale of",
+              "of a possible"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'd give that movie a seven out of ten.",
+              "She got nineteen out of twenty on the quiz."
+            ],
+            "historicalEvolution": "\"Out of\" meaning \"from among\" is long established; its use for scores and ratios is standard in modern English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/hɪz ˈbɑdi kənˈdɪʃən ˈskɔr ɪz ˈeɪt aʊt əv ˈnaɪn/",
+          "fastIpa": "/ɪz ˈbɑɾi kənˈdɪʃn̩ ˈskɔr ɪz ˈeɪɾ aʊɾə ˈnaɪn/",
+          "carefulSpeakerGuide": "His BOD-y con-DI-tion SCORE / is EIGHT out of NINE.",
+          "fastSpeechFeatures": [
+            "\"body\": the /d/ flaps, [ˈbɑɾi].",
+            "\"eight out of\": both [t]s flap between vowels and \"of\" reduces to [ə], [ˈeɪɾ aʊɾə].",
+            "\"condition\": syllabic [n̩] at the end, [kənˈdɪʃn̩].",
+            "\"His\": the [h] may drop mid-utterance, [ɪz]."
+          ],
+          "intonationAndChunking": "His BODy conDItion SCORE ↗ / is EIGHT out of NINE. ↘ — two thought groups; focus on \"eight.\"",
+          "keyDifference": "Careful speech separates \"eight out of\" into three clear words; fluent speech flaps both [t]s and runs them into [eɪɾaʊɾə]."
+        },
+        "grammar": {
+          "structure": "Single clause: noun-phrase subject \"His body condition score\" + linking verb \"is\" + complement \"eight out of nine.\"",
+          "points": [
+            {
+              "label": "Compound noun",
+              "excerpt": "body condition score",
+              "explanation": "Two nouns modify \"score\": it is a score of body condition. English stacks nouns this way in technical terms."
+            },
+            {
+              "label": "Score + out of + maximum",
+              "excerpt": "eight out of nine",
+              "explanation": "The standard pattern for reporting a score with its scale; \"eight in nine\" would be wrong here."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a veterinary exam room: a veterinarian in a white coat calmly explains something to a worried cat owner while resting one hand on a large, round tabby cat on the exam table; bright, even clinic lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪz ˈbɑɾi kənˈdɪʃn̩ ˈskɔr ɪz ˈeɪɾ aʊɾə ˈnaɪn/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph inside a bright veterinary clinic exam room, a veterinarian in green scrubs with a stethoscope gently examining a large fluffy cat on the table while its owner watches, clean natural light, no text, no captions, no logos, no watermarks."
-   }
-  },
-  {
-   "id": "05",
-   "text": "Let me show you.",
-   "speaker": "兽医",
-   "ipa": "/lɛt mi ʃoʊ jə/",
-   "image": "rednote/live-lep095/05.webp",
-   "sourcePanels": [
-    10
-   ],
-   "focus": "Let me show you",
-   "analysis": {
-    "translation": "我来给你演示一下。",
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "Yes — 'Let me show you' is the standard demonstration opener for vets, doctors, and teachers; it moves the conversation from verdict to evidence.",
-     "evidence": [
-      "'Let me + verb' announces the professional's next action politely.",
-      "It promises proof rather than argument — the right move with a defensive client."
-     ]
-    },
-    "terms": [
-     {
-      "term": "Let me show you",
-      "chinese": "我来给你看/演示一下",
-      "ipa": "/lɛt mi ʃoʊ jə/",
-      "originalMeaning": "The formula that introduces a physical demonstration of what was just claimed.",
-      "synonyms": [
-       "Let me demonstrate",
-       "Watch this"
+    {
+      "id": "05",
+      "text": "Let me show you.",
+      "speaker": "兽医",
+      "ipa": "/ˈlɛʔ mi ˈʃoʊ jə/",
+      "image": "rednote/live-lep095/05.webp",
+      "sourcePanels": [
+        10
       ],
-      "antonyms": [],
-      "examples": [
-       "Let me show you how to feel his ribs.",
-       "Let me show you the X-ray."
-      ],
-      "historicalEvolution": "Let here is permission turned inward — 'allow me to show you' — the polite self-authorization professionals use before acting."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/lɛt mi ʃoʊ ju/",
-     "fastIpa": "/lɛt mi ʃoʊ jə/",
-     "carefulSpeakerGuide": "LET me SHOW you",
-     "fastSpeechFeatures": [
-      "'You' may lighten to /jə/; 'show' carries the stress."
-     ],
-     "intonationAndChunking": "Let me show you ↘ — calm and inviting.",
-     "keyDifference": "Fluent delivery lightens the pronoun; careful delivery keeps 'you' full."
-    },
-    "naturalSpeechIpa": "/lɛt mi ʃoʊ jə/",
-    "grammar": {
-     "structure": "Announcement clause: 'Let me' + 'show you', the professional's self-directed imperative.",
-     "points": [
-      {
-       "label": "Self-imperative 'let me'",
-       "excerpt": "Let me show you",
-       "explanation": "'Let me' asks the listener's leave while announcing action — softer than 'I will show you' and standard before demonstrations."
+      "focus": "Let me show you",
+      "analysis": {
+        "translation": "我给你看看。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"Let me show you\" is the standard, polite way to offer a demonstration in every variety of English.",
+          "evidence": [
+            "\"Let me\" + verb offers to do something for the listener.",
+            "It is calm and non-confrontational, fitting a vet answering an objection with evidence."
+          ]
+        },
+        "terms": [
+          {
+            "term": "let me show you",
+            "chinese": "我给你看看；我示范一下",
+            "ipa": "/ˈlɛt mi ˈʃoʊ ju/",
+            "originalMeaning": "A polite offer to demonstrate something rather than just explain it; here the vet is about to have the owner feel the cat's ribs.",
+            "synonyms": [
+              "here, I'll show you",
+              "let me demonstrate"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The printer's tricky — let me show you how it works.",
+              "Let me show you to your table."
+            ],
+            "historicalEvolution": "\"Let\" (Old English lǣtan, \"allow\") + object + verb has been used for offers and suggestions since Middle English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈlɛt mi ˈʃoʊ ju/",
+          "fastIpa": "/ˈlɛʔ mi ˈʃoʊ jə/",
+          "carefulSpeakerGuide": "Let me SHOW you.",
+          "fastSpeechFeatures": [
+            "\"Let me\": the [t] becomes a glottal stop before [m], [ˈlɛʔ mi].",
+            "\"you\": weak form [jə]."
+          ],
+          "intonationAndChunking": "Let me SHOW you. ↘ — one thought group; focus on \"show.\"",
+          "keyDifference": "Careful speech releases the [t] in \"let\"; fluent speech replaces it with a glottal stop and weakens \"you.\""
+        },
+        "grammar": {
+          "structure": "Imperative \"Let\" + object \"me\" + bare infinitive \"show\" + indirect object \"you.\"",
+          "points": [
+            {
+              "label": "Let + object + bare infinitive",
+              "excerpt": "Let me show you",
+              "explanation": "\"Let me\" is followed by a verb without \"to\"; it works as a polite offer, not a request for permission."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a veterinary exam room: a veterinarian gently guides a cat owner's hand toward the side of a calm, large tabby cat on the exam table; bright, even clinic lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlɛʔ mi ˈʃoʊ jə/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph inside a bright veterinary clinic exam room, a veterinarian in green scrubs with a stethoscope gently examining a large fluffy cat on the table while its owner watches, clean natural light, no text, no captions, no logos, no watermarks."
-   }
-  },
-  {
-   "id": "06",
-   "text": "Gently feel along his ribs.",
-   "speaker": "兽医",
-   "ipa": "/ˈdʒɛntli fil əˈlɔŋ ɪz rɪbz/",
-   "image": "rednote/live-lep095/06.webp",
-   "sourcePanels": [
-    11
-   ],
-   "focus": "feel along his ribs",
-   "analysis": {
-    "translation": "轻轻地沿着它的肋骨摸一摸。",
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "Yes — the instructional imperative with a manner adverb first ('Gently...') is exactly how vets and doctors guide a client's hand.",
-     "evidence": [
-      "Fronted 'gently' sets the manner before the action — the safe order for a physical instruction.",
-      "'Feel along' is the natural phrasal verb for palpating a line or surface."
-     ]
-    },
-    "terms": [
-     {
-      "term": "feel along",
-      "chinese": "沿着……摸索",
-      "ipa": "/fil əˈlɔŋ/",
-      "originalMeaning": "To run one's fingers along a surface or line to detect what is under it; the palpation verb of exams.",
-      "synonyms": [
-       "run your hand along",
-       "palpate"
+    {
+      "id": "06",
+      "text": "Gently feel along his ribs.",
+      "speaker": "兽医",
+      "ipa": "/ˈdʒɛnli ˈfil əˈlɔŋ ɪz ˈrɪbz/",
+      "image": "rednote/live-lep095/06.webp",
+      "sourcePanels": [
+        11
       ],
-      "antonyms": [],
-      "examples": [
-       "Gently feel along his ribs.",
-       "Feel along the seam for the tear."
-      ],
-      "historicalEvolution": "Along is Old English andlang, 'extending beside'; 'feel along' follows a line by touch — the hand travels the same path the eyes would."
-     },
-     {
-      "term": "ribs",
-      "chinese": "肋骨",
-      "ipa": "/rɪbz/",
-      "originalMeaning": "The curved bones forming the chest cage; in a body-condition check, the key landmark for feeling fat cover.",
-      "synonyms": [
-       "rib cage"
-      ],
-      "antonyms": [],
-      "examples": [
-       "You should feel the ribs under a thin layer of fat.",
-       "The vet checked the dog's ribs."
-      ],
-      "historicalEvolution": "Rib is Old English ribb; the palpation use — ribs as the readable surface of body condition — is standard in veterinary and medical English."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈdʒɛntli fil əˈlɔŋ hɪz rɪbz/",
-     "fastIpa": "/ˈdʒɛntli fil əˈlɔŋ ɪz rɪbz/",
-     "carefulSpeakerGuide": "GENT-ly FEEL / a-LONG his RIBS",
-     "fastSpeechFeatures": [
-      "'His' may reduce to /ɪz/ in fluent speech.",
-      "The path phrase carries the closing stress."
-     ],
-     "intonationAndChunking": "Gently feel along his ribs ↘ — slow, guiding fall.",
-     "keyDifference": "Fluent delivery lightens the possessive; the instruction otherwise stays deliberate."
-    },
-    "naturalSpeechIpa": "/ˈdʒɛntli fil əˈlɔŋ ɪz rɪbz/",
-    "grammar": {
-     "structure": "Imperative: manner adverb 'Gently' + verb 'feel' + path phrase 'along his ribs'.",
-     "points": [
-      {
-       "label": "Fronted manner adverb",
-       "excerpt": "Gently feel",
-       "explanation": "Putting 'gently' first frames the whole action before the hand moves — instruction-givers front the safety word."
+      "focus": "feel along his ribs",
+      "analysis": {
+        "translation": "轻轻摸一下它的肋骨。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural clinical instruction; \"feel along his ribs\" is how a vet would tell an owner to check body fat by touch.",
+          "evidence": [
+            "\"feel along\" means moving the hand along a surface while feeling it.",
+            "Fronted \"Gently\" softens the imperative and tells the owner how to do it.",
+            "\"his ribs\" keeps the personal \"he\" for the cat."
+          ]
+        },
+        "terms": [
+          {
+            "term": "feel along",
+            "chinese": "顺着摸",
+            "ipa": "/ˈfil əˈlɔŋ/",
+            "originalMeaning": "To move your hand along a surface while touching it to find or check something; here the owner runs a hand along the cat's side to find the ribs.",
+            "synonyms": [
+              "run your hand along",
+              "palpate"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Feel along the wall for the light switch.",
+              "The trainer felt along the horse's leg for any swelling."
+            ],
+            "historicalEvolution": "\"Feel\" is Old English fēlan; \"along\" is Old English andlang. The combination for searching by touch is a natural extension of both."
+          },
+          {
+            "term": "ribs",
+            "chinese": "肋骨",
+            "ipa": "/rɪbz/",
+            "originalMeaning": "The curved bones that form the chest wall; vets check how easily they can be felt to judge body fat. Here they are the test of whether the cat is overweight.",
+            "synonyms": [
+              "rib cage"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He cracked a rib falling off his bike.",
+              "You should be able to feel a healthy dog's ribs without pressing hard."
+            ],
+            "historicalEvolution": "Old English rib, related to German Rippe."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈdʒɛntli ˈfil əˈlɔŋ hɪz ˈrɪbz/",
+          "fastIpa": "/ˈdʒɛnli ˈfil əˈlɔŋ ɪz ˈrɪbz/",
+          "carefulSpeakerGuide": "GENT-ly FEEL a-LONG / his RIBS.",
+          "fastSpeechFeatures": [
+            "\"Gently\": the [t] often drops between [n] and [l], [ˈdʒɛnli].",
+            "\"feel along\": the dark [ɫ] links straight into \"along,\" [ˈfiɫ əˈlɔŋ].",
+            "\"his\": the [h] drops, [ɪz]."
+          ],
+          "intonationAndChunking": "GENTly FEEL aLONG ↗ / his RIBS. ↘ — two thought groups; focus on \"ribs.\"",
+          "keyDifference": "Careful speech keeps the [t] in \"gently\" and the [h] in \"his\"; fluent speech drops both and links \"feel along.\""
+        },
+        "grammar": {
+          "structure": "Imperative: adverb \"Gently\" + verb \"feel\" + prepositional phrase \"along his ribs.\"",
+          "points": [
+            {
+              "label": "Imperative",
+              "excerpt": "Gently feel along his ribs",
+              "explanation": "No subject is stated; in a clinic an imperative is a normal, polite instruction, softened by \"Gently.\""
+            },
+            {
+              "label": "Fronted adverb of manner",
+              "excerpt": "Gently feel",
+              "explanation": "Putting \"Gently\" first stresses how to touch the cat before the action itself; \"Feel gently along\" is also correct."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up in a veterinary clinic: a cat owner's hand gently presses along the side of a large tabby cat's chest while a veterinarian's hand guides it from above; bright, soft clinic lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdʒɛnli ˈfil əˈlɔŋ ɪz ˈrɪbz/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph inside a bright veterinary clinic exam room, a veterinarian in green scrubs with a stethoscope gently examining a large fluffy cat on the table while its owner watches, clean natural light, no text, no captions, no logos, no watermarks."
-   }
-  },
-  {
-   "id": "07",
-   "text": "They're difficult to feel, and he has no visible waist.",
-   "speaker": "兽医",
-   "ipa": "/ðɛr ˈdɪfəkəlt tə fil ən hi hæz noʊ ˈvɪzəbəl weɪst/",
-   "image": "rednote/live-lep095/07.webp",
-   "sourcePanels": [
-    12,
-    13
-   ],
-   "focus": "visible waist",
-   "analysis": {
-    "translation": "肋骨很难摸到，而且它没有明显的腰线。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'difficult to feel' and 'no visible waist' are the two standard findings of a US body-condition exam, phrased exactly as vets phrase them to owners.",
-     "evidence": [
-      "'Visible waist' is real BCS vocabulary — a healthy cat has a waist you can see from above.",
-      "The paired findings (touch + sight) mirror the actual exam criteria."
-     ]
-    },
-    "terms": [
-     {
-      "term": "visible waist",
-      "chinese": "看得见的腰线",
-      "ipa": "/ˈvɪzəbəl weɪst/",
-      "originalMeaning": "A waistline that can be seen from above or the side; its absence is a standard sign of excess fat in pets.",
-      "synonyms": [
-       "a defined waist",
-       "a tuck"
+    {
+      "id": "07",
+      "text": "They're difficult to feel, and he has no visible waist.",
+      "speaker": "兽医",
+      "ipa": "/ðɚ ˈdɪfəkəl tə ˈfil ən i hæz ˈnoʊ ˈvɪzəbl̩ ˈweɪst/",
+      "image": "rednote/live-lep095/07.webp",
+      "sourcePanels": [
+        12,
+        13
       ],
-      "antonyms": [
-       "no waist at all"
-      ],
-      "examples": [
-       "He has no visible waist from above.",
-       "A healthy dog shows a visible waist."
-      ],
-      "historicalEvolution": "Visible is Latin visibilis, 'that may be seen'; waist is Old English wæst, 'growth, middle' — the compound is modern clinical shorthand."
-     },
-     {
-      "term": "difficult to feel",
-      "chinese": "很难摸到",
-      "ipa": "/ˈdɪfəkəlt tə fil/",
-      "originalMeaning": "Hard to detect by touch because something (here, fat) covers it; the palpation finding phrased from the feeler's side.",
-      "synonyms": [
-       "hard to feel",
-       "barely palpable"
-      ],
-      "antonyms": [
-       "easy to feel"
-      ],
-      "examples": [
-       "The ribs are difficult to feel under the fat.",
-       "The lump was difficult to feel at first."
-      ],
-      "historicalEvolution": "The 'difficult to + verb' frame evaluates the action's ease — a standard clinical English pattern for reporting examination findings."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ðɛr ˈdɪfəkəlt tə fil ənd hi hæz noʊ ˈvɪzəbəl weɪst/",
-     "fastIpa": "/ðɛr ˈdɪfəkəlt tə fil ən hi hæz noʊ ˈvɪzəbəl weɪst/",
-     "carefulSpeakerGuide": "They're DIF-fi-cult to FEEL, / and he has NO VIS-i-ble WAIST",
-     "fastSpeechFeatures": [
-      "'And' reduces to /ən/ in fluent speech.",
-      "The negative 'no' keeps full stress — it is the second verdict."
-     ],
-     "intonationAndChunking": "They're difficult to feel ↘ / and he has no visible waist ↘ — two level clinical falls.",
-     "keyDifference": "Fluent delivery shrinks the connective; findings stay fully articulated."
-    },
-    "naturalSpeechIpa": "/ðɛr ˈdɪfəkəlt tə fil ən hi hæz noʊ ˈvɪzəbəl weɪst/",
-    "grammar": {
-     "structure": "Two coordinated findings: 'They're difficult to feel' + 'and he has no visible waist'.",
-     "points": [
-      {
-       "label": "Finding frame 'difficult to feel'",
-       "excerpt": "They're difficult to feel",
-       "explanation": "The adjective evaluates the examination action, not the ribs themselves — the standard subject-raising pattern of clinical reports ('the ribs are difficult to feel' = 'it is difficult to feel the ribs')."
+      "focus": "visible waist",
+      "analysis": {
+        "translation": "肋骨很难摸到，而且它也看不出腰身。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural professional English; \"difficult to feel\" and \"no visible waist\" are the standard signs of an overweight pet in veterinary language.",
+          "evidence": [
+            "\"They're difficult to feel\" uses the normal adjective + infinitive pattern.",
+            "\"visible waist\" is the clinical term for the inward curve behind the ribs seen from above.",
+            "\"has no visible waist\" is crisp; \"doesn't have a visible waist\" is the more conversational version."
+          ]
+        },
+        "terms": [
+          {
+            "term": "visible waist",
+            "chinese": "明显的腰身",
+            "ipa": "/ˈvɪzəbəl ˈweɪst/",
+            "originalMeaning": "A waist that can be seen, especially the narrowing behind an animal's ribs when viewed from above; a pet with no visible waist is overweight.",
+            "synonyms": [
+              "defined waist",
+              "waistline",
+              "tuck"
+            ],
+            "antonyms": [
+              "barrel shape",
+              "no waist"
+            ],
+            "examples": [
+              "A healthy dog should have a visible waist when you look down at it.",
+              "After losing two pounds, our cat finally has a visible waist."
+            ],
+            "historicalEvolution": "\"Waist\" comes from Middle English wast, probably related to \"wax\" (grow); \"visible\" is from Latin visibilis. The phrase is standard in modern veterinary guides."
+          },
+          {
+            "term": "difficult to feel",
+            "chinese": "很难摸到",
+            "ipa": "/ˈdɪfəkəlt tə ˈfil/",
+            "originalMeaning": "Hard to detect by touch; here the ribs are covered by too much fat to be felt easily.",
+            "synonyms": [
+              "hard to feel",
+              "hard to find"
+            ],
+            "antonyms": [
+              "easy to feel",
+              "easily felt"
+            ],
+            "examples": [
+              "His pulse was so weak it was difficult to feel.",
+              "The lump was small and difficult to feel."
+            ],
+            "historicalEvolution": "\"Difficult\" is a back-formation from \"difficulty\" (Latin difficultas), recorded from the late 1300s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ðɛr ˈdɪfəkəlt tu ˈfil ənd hi hæz ˈnoʊ ˈvɪzəbəl ˈweɪst/",
+          "fastIpa": "/ðɚ ˈdɪfəkəl tə ˈfil ən i hæz ˈnoʊ ˈvɪzəbl̩ ˈweɪst/",
+          "carefulSpeakerGuide": "They're DIF-fi-cult to FEEL, / and he has NO VIS-i-ble WAIST.",
+          "fastSpeechFeatures": [
+            "\"They're\": weak form [ðɚ].",
+            "\"difficult to\": the final [t] merges with the [t] of \"to,\" [ˈdɪfəkəl tə].",
+            "\"and he\": \"and\" reduces to [ən] and the [h] of \"he\" drops, [ən i].",
+            "\"visible\": syllabic [l̩], [ˈvɪzəbl̩]."
+          ],
+          "intonationAndChunking": "They're DIFficult to FEEL, ↗ / and he has NO VISible WAIST. ↘ — two thought groups; focus on \"no visible waist.\"",
+          "keyDifference": "Careful speech articulates \"and he\" and the [t] of \"difficult\"; fluent speech merges the [t]s and reduces \"and he\" to [əni]."
+        },
+        "grammar": {
+          "structure": "Two coordinated clauses: \"They're difficult to feel\" + \"and\" + \"he has no visible waist.\"",
+          "points": [
+            {
+              "label": "Adjective + to-infinitive with raised object",
+              "excerpt": "They're difficult to feel",
+              "explanation": "The subject \"They\" (the ribs) is the logical object of \"feel\": it means \"It is difficult to feel them.\" This is the usual pattern with \"difficult,\" \"easy\" and \"hard.\""
+            },
+            {
+              "label": "Negative determiner \"no\"",
+              "excerpt": "has no visible waist",
+              "explanation": "\"no\" + noun negates the noun directly; it sounds more definite and clinical than \"doesn't have a visible waist.\""
+            },
+            {
+              "label": "Pronoun reference",
+              "excerpt": "They're",
+              "explanation": "\"They\" refers back to \"his ribs\" in the previous line."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 high-angle shot looking down at a very round, barrel-shaped tabby cat standing on a veterinary exam table, with no narrowing behind the ribs, while a veterinarian's hand rests on its side; bright, even clinic lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðɚ ˈdɪfəkəl tə ˈfil ən i hæz ˈnoʊ ˈvɪzəbl̩ ˈweɪst/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph inside a bright veterinary clinic exam room, a veterinarian in green scrubs with a stethoscope gently examining a large fluffy cat on the table while its owner watches, clean natural light, no text, no captions, no logos, no watermarks."
-   }
-  },
-  {
-   "id": "08",
-   "text": "I thought that was just his fur.",
-   "speaker": "猫主人",
-   "ipa": "/aɪ θɔt ðət wəz dʒʌst ɪz fʌr/",
-   "image": "rednote/live-lep095/08.webp",
-   "sourcePanels": [
-    14
-   ],
-   "focus": "just his fur",
-   "analysis": {
-    "translation": "我还以为那只是它的毛呢。",
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "Yes — 'I thought that was just...' is the standard way to confess a mistaken belief you are now abandoning; the past tense does the conceding.",
-     "evidence": [
-      "'I thought' (not 'I think') signals the belief is being given up in real time.",
-      "'Just his fur' repeats her euphemism, now as an admission."
-     ]
-    },
-    "terms": [
-     {
-      "term": "I thought that was just",
-      "chinese": "我还以为那只是……",
-      "ipa": "/aɪ θɔt ðət wəz dʒʌst/",
-      "originalMeaning": "The confession frame for a belief now known to be wrong; the past tense marks the belief as abandoned.",
-      "synonyms": [
-       "I assumed it was just",
-       "I figured it was only"
+    {
+      "id": "08",
+      "text": "I thought that was just his fur.",
+      "speaker": "猫主人",
+      "ipa": "/aɪ ˈθɔʔ ðæt wəz dʒəs ɪz ˈfɝ/",
+      "image": "rednote/live-lep095/08.webp",
+      "sourcePanels": [
+        14
       ],
-      "antonyms": [
-       "I knew all along"
-      ],
-      "examples": [
-       "I thought that was just his fur.",
-       "I thought it was just the lighting."
-      ],
-      "historicalEvolution": "Think's past 'thought' does double duty in English: reporting past thinking and, as here, politely withdrawing a claim without saying 'I was wrong'."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪ θɔt ðæt wʌz dʒʌst hɪz fʌr/",
-     "fastIpa": "/aɪ θɔt ðət wəz dʒʌst ɪz fʌr/",
-     "carefulSpeakerGuide": "I THOUGHT / that was just his FUR",
-     "fastSpeechFeatures": [
-      "'That was' compresses to /ðət wəz/ and 'his' to /ɪz/ in fluent speech.",
-      "The stress lands on 'fur' — the excuse itself."
-     ],
-     "intonationAndChunking": "I thought that was just his fur ↘ — a sheepish, conceding fall.",
-     "keyDifference": "Fluent delivery compresses the reported clause; careful delivery separates 'that was just his fur' word by word."
-    },
-    "naturalSpeechIpa": "/aɪ θɔt ðət wəz dʒʌst ɪz fʌr/",
-    "grammar": {
-     "structure": "Belief-report clause: 'I thought' + past content clause 'that was just his fur'.",
-     "points": [
-      {
-       "label": "Past-in-past belief clause",
-       "excerpt": "thought that was",
-       "explanation": "The embedded clause backshifts to 'was' because the believing is past — and the backshift itself concedes the belief no longer holds."
+      "focus": "just his fur",
+      "analysis": {
+        "translation": "我还以为那只是它的毛呢。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, everyday English for admitting a mistaken belief.",
+          "evidence": [
+            "\"I thought…\" in the past signals that the belief has just been corrected.",
+            "\"just his fur\" uses \"just\" to mean \"only, nothing more.\"",
+            "\"that\" refers to the cat's bulk the vet just described."
+          ]
+        },
+        "terms": [
+          {
+            "term": "I thought (that)…",
+            "chinese": "我还以为……",
+            "ipa": "/aɪ ˈθɔt/",
+            "originalMeaning": "Used to state a belief you held until now, usually implying it turned out to be wrong; here the owner admits the bulk is not fur after all.",
+            "synonyms": [
+              "I assumed",
+              "I was under the impression"
+            ],
+            "antonyms": [
+              "I knew",
+              "I realized"
+            ],
+            "examples": [
+              "I thought the meeting was at three, not two.",
+              "Oh, I thought you were vegetarian."
+            ],
+            "historicalEvolution": "\"Thought\" is the past of Old English þencan, \"think\"; using the past tense to signal a corrected belief is a long-standing feature of English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪ ˈθɔt ðæt wʌz ˈdʒʌst hɪz ˈfɝ/",
+          "fastIpa": "/aɪ ˈθɔʔ ðæt wəz dʒəs ɪz ˈfɝ/",
+          "carefulSpeakerGuide": "I THOUGHT / that was JUST his FUR.",
+          "fastSpeechFeatures": [
+            "\"thought that\": the first [t] becomes a glottal stop before [ð], [ˈθɔʔ ðæt].",
+            "\"was\": weak form [wəz].",
+            "\"just his\": the [t] drops and the [h] drops, [dʒəs ɪz].",
+            "\"fur\": stressed r-colored vowel [fɝ]."
+          ],
+          "intonationAndChunking": "I THOUGHT ↗ / that was just his FUR. ↘ — two thought groups; focus on \"fur,\" with a rise on \"thought\" signaling surprise.",
+          "keyDifference": "Careful speech releases the [t]s and keeps the [h] in \"his\"; fluent speech glottalizes \"thought,\" drops the [t] of \"just\" and the [h]."
+        },
+        "grammar": {
+          "structure": "Main clause \"I thought\" + content clause with \"that\" omitted: \"that was just his fur,\" where \"that\" is the subject pronoun.",
+          "points": [
+            {
+              "label": "Past tense for a corrected belief",
+              "excerpt": "I thought",
+              "explanation": "The past tense shows the belief no longer holds; \"I think\" would mean the owner still believes it."
+            },
+            {
+              "label": "Backshift in reported thought",
+              "excerpt": "that was just his fur",
+              "explanation": "\"was\" matches the past \"thought\"; here \"that\" is a demonstrative subject (the bulk), not the conjunction."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium close-up in a veterinary exam room: a surprised cat owner presses a hand into the thick fur of a large tabby cat, eyebrows raised in realization, as the vet watches; bright, even clinic lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈθɔʔ ðæt wəz dʒəs ɪz ˈfɝ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph inside a bright veterinary clinic exam room, a veterinarian in green scrubs with a stethoscope gently examining a large fluffy cat on the table while its owner watches, clean natural light, no text, no captions, no logos, no watermarks."
-   }
-  },
-  {
-   "id": "09",
-   "text": "So you want me to feed him less?",
-   "speaker": "猫主人",
-   "ipa": "/soʊ jə wɑnt mi tə fid ɪm lɛs/",
-   "image": "rednote/live-lep095/09.webp",
-   "sourcePanels": [
-    16
-   ],
-   "focus": "feed him less",
-   "analysis": {
-    "translation": "所以你是想让我少喂它一点吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'So you want me to...?' is the standard American check-back question: it restates the implied instruction to confirm it, with a hint of resistance in the tone.",
-     "evidence": [
-      "'Want me to + verb' is the frame for confirming someone else's wishes for your actions.",
-      "Initial 'So' marks the sentence as a conclusion drawn from the vet's evidence."
-     ]
-    },
-    "terms": [
-     {
-      "term": "feed him less",
-      "chinese": "少喂它一点",
-      "ipa": "/fid ɪm lɛs/",
-      "originalMeaning": "To give an animal a smaller amount of food; the plain owner's phrasing of a diet instruction.",
-      "synonyms": [
-       "cut back his food",
-       "feed smaller portions"
+    {
+      "id": "09",
+      "text": "So you want me to feed him less?",
+      "speaker": "猫主人",
+      "ipa": "/soʊ jə ˈwɑn mi tə ˈfid ɪm ˈlɛs/",
+      "image": "rednote/live-lep095/09.webp",
+      "sourcePanels": [
+        16
       ],
-      "antonyms": [
-       "feed him more",
-       "free-feed"
-      ],
-      "examples": [
-       "So you want me to feed him less?",
-       "The vet said to feed the cat less."
-      ],
-      "historicalEvolution": "Feed is Old English fēdan, the causative of 'food' — to feed is to cause to eat; 'less' is the plain comparative of quantity."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/soʊ ju wɑnt mi tə fid hɪm lɛs/",
-     "fastIpa": "/soʊ jə wɑnt mi tə fid ɪm lɛs/",
-     "carefulSpeakerGuide": "So you WANT me / to FEED him LESS?",
-     "fastSpeechFeatures": [
-      "'You' and 'him' reduce to /jə/ and /ɪm/ in fluent speech.",
-      "The rise at the end asks the vet to confirm — and owns the reluctance."
-     ],
-     "intonationAndChunking": "So you want me to feed him less ↗ — a confirming, slightly resistant rise.",
-     "keyDifference": "Fluent delivery shrinks the pronouns; careful delivery spaces the check-back out and sounds more challenging."
-    },
-    "naturalSpeechIpa": "/soʊ jə wɑnt mi tə fid ɪm lɛs/",
-    "grammar": {
-     "structure": "Check-back question: inferential 'So' + 'you want me to feed him less' with rising intonation doing the questioning.",
-     "points": [
-      {
-       "label": "'Want me to' confirmation frame",
-       "excerpt": "you want me to feed him less",
-       "explanation": "The structure 'want + person + to-infinitive' reports another's desire for your action — the standard way to confirm an instruction before accepting it."
+      "focus": "feed him less",
+      "analysis": {
+        "translation": "所以你是想让我少喂它点？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural declarative question that checks the vet's meaning, normal in American and other varieties of English.",
+          "evidence": [
+            "\"So\" introduces a conclusion drawn from what was just said.",
+            "Statement word order with rising intonation asks for confirmation.",
+            "\"feed him less\" is the plain, everyday way to say reduce his food."
+          ]
+        },
+        "terms": [
+          {
+            "term": "So (discourse marker)",
+            "chinese": "所以；那么",
+            "ipa": "/soʊ/",
+            "originalMeaning": "Used at the start of a sentence to draw a conclusion from what was just said or to check you understand; here the owner sums up the vet's point.",
+            "synonyms": [
+              "So then",
+              "In other words",
+              "Okay, so"
+            ],
+            "antonyms": [],
+            "examples": [
+              "So you're saying the flight's canceled?",
+              "So we meet at seven, right?"
+            ],
+            "historicalEvolution": "Old English swā, \"in this way\"; its use to introduce a conclusion is long established, and sentence-initial \"So\" has become especially frequent in modern American speech."
+          },
+          {
+            "term": "want (someone) to",
+            "chinese": "想让某人……",
+            "ipa": "/ˈwɑnt tu/",
+            "originalMeaning": "To wish that another person would do something; here the owner checks what the vet expects of him.",
+            "synonyms": [
+              "expect someone to",
+              "would like someone to"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Do you want me to pick up dinner on the way home?",
+              "My boss wants us to finish by Friday."
+            ],
+            "historicalEvolution": "\"Want\" comes from Old Norse vanta, \"to lack\"; the sense \"desire\" developed by the 1700s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/soʊ ju ˈwɑnt mi tu ˈfid hɪm ˈlɛs/",
+          "fastIpa": "/soʊ jə ˈwɑn mi tə ˈfid ɪm ˈlɛs/",
+          "carefulSpeakerGuide": "So you WANT me / to FEED him LESS?",
+          "fastSpeechFeatures": [
+            "\"want me\": the [t] drops between [n] and [m], [ˈwɑn mi].",
+            "\"to\": weak form [tə].",
+            "\"feed him\": the [h] drops and links, [ˈfidɪm]."
+          ],
+          "intonationAndChunking": "So you WANT me ↗ / to feed him LESS? ↗ — two thought groups with a final rise; focus on \"less.\"",
+          "keyDifference": "Careful speech keeps the [t] in \"want\" and the [h] in \"him\"; fluent speech drops both and ends with a sharp rise of disbelief."
+        },
+        "grammar": {
+          "structure": "Discourse marker \"So\" + declarative clause \"you want me to feed him less\" used as a question: verb \"want\" + object \"me\" + to-infinitive phrase.",
+          "points": [
+            {
+              "label": "Declarative question",
+              "excerpt": "So you want me to feed him less",
+              "explanation": "Statement word order with a question mark and rising tone checks an inference; \"Do you want me to…?\" would be a neutral request for information."
+            },
+            {
+              "label": "Verb + object + to-infinitive",
+              "excerpt": "want me to feed",
+              "explanation": "\"want\" takes an object and a to-infinitive; \"want that I feed\" is a common learner error."
+            },
+            {
+              "label": "Comparative adverb",
+              "excerpt": "feed him less",
+              "explanation": "\"less\" modifies the verb, meaning \"a smaller amount\"; it is the comparative of \"little.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a veterinary exam room: a skeptical cat owner holds a small bag of cat food and looks questioningly at a veterinarian, a large tabby cat sitting on the exam table beside them; bright, even clinic lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/soʊ jə ˈwɑn mi tə ˈfid ɪm ˈlɛs/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph inside a bright veterinary clinic exam room, a veterinarian in green scrubs with a stethoscope gently examining a large fluffy cat on the table while its owner watches, clean natural light, no text, no captions, no logos, no watermarks."
-   }
-  },
-  {
-   "id": "10",
-   "text": "He already begs for food.",
-   "speaker": "猫主人",
-   "ipa": "/hi ɔlˈrɛdi bɛɡz fər fud/",
-   "image": "rednote/live-lep095/10.webp",
-   "sourcePanels": [
-    17
-   ],
-   "focus": "begs for food",
-   "analysis": {
-    "translation": "它已经（总是）在讨食了。",
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "Yes — 'begs for food' is the standard description of a pet's food-seeking behavior, and 'already' here protests that the problem exists even before any diet.",
-     "evidence": [
-      "Pet 'begging' is the recognized term — the animal's pleading behavior at the table or bowl.",
-      "'Already' marks the behavior as pre-existing, strengthening her worry."
-     ]
-    },
-    "terms": [
-     {
-      "term": "beg for food",
-      "chinese": "讨食",
-      "ipa": "/bɛɡ fər fud/",
-      "originalMeaning": "Of a pet, to plead for food with behavior — staring, pawing, meowing — until fed.",
-      "synonyms": [
-       "ask for food",
-       "mooch"
+    {
+      "id": "10",
+      "text": "He already begs for food.",
+      "speaker": "猫主人",
+      "ipa": "/hi ɑlˈrɛɾi ˈbɛɡz fɚ ˈfud/",
+      "image": "rednote/live-lep095/10.webp",
+      "sourcePanels": [
+        17
       ],
-      "antonyms": [
-       "ignore food"
-      ],
-      "examples": [
-       "He already begs for food at five in the morning.",
-       "The dog begs for food whenever we eat."
-      ],
-      "historicalEvolution": "Beg is probably from Old French begard (a religious mendicant); the pet sense is a humorous transfer — the animal as a little mendicant pleading at the table."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/hi ɔlˈrɛdi bɛɡz fɔr fud/",
-     "fastIpa": "/hi ɔlˈrɛdi bɛɡz fər fud/",
-     "carefulSpeakerGuide": "He al-READ-y BEGS for FOOD",
-     "fastSpeechFeatures": [
-      "'For' weakens to /fər/ in fluent speech.",
-      "The stress peaks on 'begs' — the behavior is her evidence."
-     ],
-     "intonationAndChunking": "He already begs for food ↘ — a worried, matter-of-fact fall.",
-     "keyDifference": "Fluent delivery only lightens 'for'; the habit report stays plain."
-    },
-    "naturalSpeechIpa": "/hi ɔlˈrɛdi bɛɡz fər fud/",
-    "grammar": {
-     "structure": "Present-habit clause: 'He already begs for food', simple present for a routine behavior.",
-     "points": [
-      {
-       "label": "Habitual present with 'already'",
-       "excerpt": "already begs",
-       "explanation": "The simple present reports the routine; 'already' places its start before now — the diet hasn't begun and the begging is already a problem."
+      "focus": "begs for food",
+      "analysis": {
+        "translation": "它现在就已经总是讨吃的了。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, everyday English; \"beg for food\" is the usual phrase for a pet pestering its owner to be fed.",
+          "evidence": [
+            "\"begs for food\" is the standard collocation for pets.",
+            "\"already\" implies that eating less will make the begging worse.",
+            "Present simple describes a habit."
+          ]
+        },
+        "terms": [
+          {
+            "term": "beg for food",
+            "chinese": "讨食；要吃的",
+            "ipa": "/ˈbɛɡ fɚ ˈfud/",
+            "originalMeaning": "To ask repeatedly for food, by voice or behavior; with pets it means meowing, pawing or staring to be fed. Here the owner worries the cat will be unhappy on a diet.",
+            "synonyms": [
+              "pester for food",
+              "ask for food",
+              "plead for food"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Our dog begs for food every time we sit down to eat.",
+              "Don't feed the cat from the table, or he'll start begging."
+            ],
+            "historicalEvolution": "\"Beg\" appears in Middle English, of uncertain origin; its use for pets asking for food is a natural extension of the human sense."
+          },
+          {
+            "term": "already",
+            "chinese": "已经",
+            "ipa": "/ɔlˈrɛdi/",
+            "originalMeaning": "By now or even before something happens; here it means the cat begs even now, before any diet starts.",
+            "synonyms": [
+              "even now",
+              "as it is"
+            ],
+            "antonyms": [
+              "not yet"
+            ],
+            "examples": [
+              "It's already dark at five o'clock.",
+              "I'm already tired, and we haven't even started."
+            ],
+            "historicalEvolution": "From Middle English al redy, \"fully prepared\"; the time sense \"by this time\" developed from it."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/hi ɔlˈrɛdi ˈbɛɡz fɔr ˈfud/",
+          "fastIpa": "/hi ɑlˈrɛɾi ˈbɛɡz fɚ ˈfud/",
+          "carefulSpeakerGuide": "He al-READ-y BEGS / for FOOD.",
+          "fastSpeechFeatures": [
+            "\"already\": the /d/ flaps, [ɑlˈrɛɾi], and many Americans use [ɑ] in the first syllable.",
+            "\"for\": weak form [fɚ].",
+            "\"begs for\": the [z] links into [f] with little pause."
+          ],
+          "intonationAndChunking": "He alREADy BEGS for FOOD. ↘ — one thought group; focus on \"already,\" the reason for the owner's worry.",
+          "keyDifference": "Careful speech gives \"for\" its full vowel and a [d] in \"already\"; fluent speech weakens \"for\" to [fɚ] and flaps the [d]."
+        },
+        "grammar": {
+          "structure": "Single clause: subject \"He\" + adverb \"already\" + verb \"begs\" + prepositional phrase \"for food.\"",
+          "points": [
+            {
+              "label": "Present simple for habit",
+              "excerpt": "begs for food",
+              "explanation": "The present simple describes repeated behavior; \"is begging\" would describe right now."
+            },
+            {
+              "label": "Adverb position",
+              "excerpt": "already begs",
+              "explanation": "\"already\" goes before a main verb; its job is to imply \"and it will be worse if he eats less.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a home kitchen: a large tabby cat sits by an empty food bowl, looking up and meowing at its owner, who is holding a bag of cat food; warm natural morning light from a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hi ɑlˈrɛɾi ˈbɛɡz fɚ ˈfud/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph inside a bright veterinary clinic exam room, a veterinarian in green scrubs with a stethoscope gently examining a large fluffy cat on the table while its owner watches, clean natural light, no text, no captions, no logos, no watermarks."
-   }
-  },
-  {
-   "id": "11",
-   "text": "I don't want him going hungry.",
-   "speaker": "猫主人",
-   "ipa": "/aɪ doʊnt wɑnt ɪm ˈɡoʊɪŋ ˈhʌŋɡri/",
-   "image": "rednote/live-lep095/11.webp",
-   "sourcePanels": [
-    18
-   ],
-   "focus": "going hungry",
-   "analysis": {
-    "translation": "我不想让它饿肚子。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'I don't want him going hungry' is the natural American construction: 'want + object + -ing' for a state you wish to prevent, warmer than the infinitive version.",
-     "evidence": [
-      "The -ing form pictures the ongoing state (being hungry over time) rather than a single event.",
-      "It is the standard phrasing of the owner's real fear, which the vet then answers."
-     ]
-    },
-    "terms": [
-     {
-      "term": "go hungry",
-      "chinese": "挨饿",
-      "ipa": "/ɡoʊ ˈhʌŋɡri/",
-      "originalMeaning": "To be without enough food for a period; 'go' marks entering and remaining in the state.",
-      "synonyms": [
-       "starve",
-       "be left hungry"
+    {
+      "id": "11",
+      "text": "I don't want him going hungry.",
+      "speaker": "猫主人",
+      "ipa": "/aɪ ˈdoʊn ˈwɑn ɪm ˈɡoʊɪn ˈhʌŋɡri/",
+      "image": "rednote/live-lep095/11.webp",
+      "sourcePanels": [
+        18
       ],
-      "antonyms": [
-       "be well fed"
-      ],
-      "examples": [
-       "I don't want him going hungry.",
-       "No child should go hungry."
-      ],
-      "historicalEvolution": "Go in its change-of-state sense ('go hungry', 'go bald', 'go quiet') is an old English pattern: the verb of motion becomes a verb of becoming, usually for unwelcome states."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪ doʊnt wɑnt hɪm ˈɡoʊɪŋ ˈhʌŋɡri/",
-     "fastIpa": "/aɪ doʊnt wɑnt ɪm ˈɡoʊɪŋ ˈhʌŋɡri/",
-     "carefulSpeakerGuide": "I DON'T want him / GO-ing HUNG-ry",
-     "fastSpeechFeatures": [
-      "'Him' reduces to /ɪm/ in fluent speech.",
-      "The emotional stress lands on 'hungry' — the feared state."
-     ],
-     "intonationAndChunking": "I don't want him going hungry ↘ — a protective, falling plea.",
-     "keyDifference": "Fluent delivery shrinks the pronoun; careful delivery gives 'him going hungry' full separation."
-    },
-    "naturalSpeechIpa": "/aɪ doʊnt wɑnt ɪm ˈɡoʊɪŋ ˈhʌŋɡri/",
-    "grammar": {
-     "structure": "Desire clause: 'I don't want' + object 'him' + gerund-participial 'going hungry'.",
-     "points": [
-      {
-       "label": "'Want + object + -ing' for states",
-       "excerpt": "want him going hungry",
-       "explanation": "With a state rather than an action, English prefers the -ing form after 'want + object': she opposes the continuing condition of his being hungry."
+      "focus": "going hungry",
+      "analysis": {
+        "translation": "我不想让它饿着。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural in casual speech; Americans also say \"I don't want him to go hungry,\" which is the more standard form, while \"want him going\" is a colloquial variant common in both British and American conversation.",
+          "evidence": [
+            "\"go hungry\" is the idiomatic way to say \"not have enough to eat.\"",
+            "\"want + object + -ing\" is colloquial; \"want him to go hungry\" is more frequent in American English.",
+            "The negative \"I don't want…\" expresses worry rather than a strict refusal."
+          ]
+        },
+        "terms": [
+          {
+            "term": "go hungry",
+            "chinese": "挨饿",
+            "ipa": "/ɡoʊ ˈhʌŋɡri/",
+            "originalMeaning": "To not have enough food to eat, often for a period of time; here the owner fears the diet will leave the cat hungry.",
+            "synonyms": [
+              "starve",
+              "be underfed",
+              "do without food"
+            ],
+            "antonyms": [
+              "eat well",
+              "be well fed"
+            ],
+            "examples": [
+              "No child in this school should go hungry.",
+              "We packed extra snacks so nobody would go hungry on the hike."
+            ],
+            "historicalEvolution": "\"Go\" + adjective for being in a state (go hungry, go barefoot) is recorded from Middle English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪ ˈdoʊnt ˈwɑnt hɪm ˈɡoʊɪŋ ˈhʌŋɡri/",
+          "fastIpa": "/aɪ ˈdoʊn ˈwɑn ɪm ˈɡoʊɪn ˈhʌŋɡri/",
+          "carefulSpeakerGuide": "I DON'T WANT him / GO-ing HUN-gry.",
+          "fastSpeechFeatures": [
+            "\"don't want\": the [t] of \"don't\" drops before [w], [ˈdoʊn ˈwɑn].",
+            "\"want him\": the [t] drops and the [h] drops, [ˈwɑnɪm].",
+            "\"going\": -ing relaxes to [ɪn]."
+          ],
+          "intonationAndChunking": "I DON'T WANT him ↗ / going HUNgry. ↘ — two thought groups; focus on \"hungry.\"",
+          "keyDifference": "Careful speech keeps the [t]s and the [h]; fluent speech drops them, producing [aɪ ˈdoʊn ˈwɑnɪm]."
+        },
+        "grammar": {
+          "structure": "Main clause \"I don't want\" + object \"him\" + participle phrase \"going hungry.\"",
+          "points": [
+            {
+              "label": "Want + object + -ing",
+              "excerpt": "want him going hungry",
+              "explanation": "A colloquial alternative to \"want him to go hungry\"; the -ing form pictures the ongoing situation the speaker wants to avoid."
+            },
+            {
+              "label": "Linking verb \"go\" + adjective",
+              "excerpt": "going hungry",
+              "explanation": "\"go\" here means \"be or become\" and takes an adjective, as in \"go bald\" or \"go quiet.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium close-up in a veterinary exam room: a worried cat owner cradles a large tabby cat protectively in both arms while talking to the vet; bright, even clinic lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈdoʊn ˈwɑn ɪm ˈɡoʊɪn ˈhʌŋɡri/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph inside a bright veterinary clinic exam room, a veterinarian in green scrubs with a stethoscope gently examining a large fluffy cat on the table while its owner watches, clean natural light, no text, no captions, no logos, no watermarks."
-   }
-  },
-  {
-   "id": "12",
-   "text": "I understand.",
-   "speaker": "兽医",
-   "ipa": "/aɪ ˌʌndərˈstænd/",
-   "image": "rednote/live-lep095/12.webp",
-   "sourcePanels": [
-    19
-   ],
-   "focus": "I understand",
-   "analysis": {
-    "translation": "我理解（你的心情）。",
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "Yes — 'I understand.' alone is the professional's empathy marker; it validates the client's fear before the reassurance that follows.",
-     "evidence": [
-      "Bare, it acknowledges feeling rather than facts — the correct target here.",
-      "Its calm placement between her fear and his plan is textbook client communication."
-     ]
-    },
-    "terms": [
-     {
-      "term": "I understand",
-      "chinese": "我理解（你的感受）",
-      "ipa": "/aɪ ˌʌndərˈstænd/",
-      "originalMeaning": "The professional empathy formula: I hear your concern and take it seriously.",
-      "synonyms": [
-       "I get it",
-       "I hear you"
+    {
+      "id": "12",
+      "text": "I understand.",
+      "speaker": "兽医",
+      "ipa": "/aɪ ˌʌnɚˈstæn/",
+      "image": "rednote/live-lep095/12.webp",
+      "sourcePanels": [
+        19
       ],
-      "antonyms": [
-       "I don't follow"
-      ],
-      "examples": [
-       "I understand — we won't starve him.",
-       "I understand your concern about the cost."
-      ],
-      "historicalEvolution": "Understand is Old English understandan, 'to stand among/under' — comprehension pictured as standing inside a matter; the standalone use as an empathy marker is its modern professional extension."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪ ˌʌndərˈstænd/",
-     "fastIpa": "/aɪ ˌʌndərˈstænd/",
-     "carefulSpeakerGuide": "I un-der-STAND",
-     "fastSpeechFeatures": [
-      "The stress falls on '-stand'; the sentence is one calm group."
-     ],
-     "intonationAndChunking": "I understand ↘ — a low, steady fall.",
-     "keyDifference": "No meaningful careful/fluent difference."
-    },
-    "naturalSpeechIpa": "/aɪ ˌʌndərˈstænd/",
-    "grammar": {
-     "structure": "Standalone acknowledgment clause: subject + verb with the object ('your fear') understood.",
-     "points": [
-      {
-       "label": "Object-less empathy use",
-       "excerpt": "I understand",
-       "explanation": "Dropping the object turns comprehension into pure acknowledgment — what is understood is her feeling, which needs no naming."
+      "focus": "I understand",
+      "analysis": {
+        "translation": "我理解。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"I understand\" is the standard empathetic acknowledgment in professional settings in every variety of English.",
+          "evidence": [
+            "It acknowledges the owner's worry before the vet offers reassurance.",
+            "It is a common, calm phrase in American medical and customer-service talk."
+          ]
+        },
+        "terms": [
+          {
+            "term": "I understand",
+            "chinese": "我理解",
+            "ipa": "/aɪ ˌʌndɚˈstænd/",
+            "originalMeaning": "Used to show sympathy with someone's feelings or concerns, not just that you follow what they said; here the vet acknowledges the owner's worry.",
+            "synonyms": [
+              "I get it",
+              "I hear you",
+              "That makes sense"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I understand — moving is stressful for everyone.",
+              "\"I'm nervous about the surgery.\" \"I understand.\""
+            ],
+            "historicalEvolution": "Old English understandan, literally \"stand among\" or \"stand close to\"; the sympathetic sense of acknowledging feelings is a modern conversational use."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪ ˌʌndɚˈstænd/",
+          "fastIpa": "/aɪ ˌʌnɚˈstæn/",
+          "carefulSpeakerGuide": "I un-der-STAND.",
+          "fastSpeechFeatures": [
+            "\"understand\": the first /d/ may drop or flap between [n] and [ɚ], [ˌʌnɚ-].",
+            "\"understand\": the final [d] is often unreleased or dropped, [-ˈstæn]."
+          ],
+          "intonationAndChunking": "I underSTAND. ↘ — one thought group; a gentle fall on \"stand.\"",
+          "keyDifference": "Careful speech pronounces both [d]s; fluent speech softens or drops them while keeping the stress on \"-stand.\""
+        },
+        "grammar": {
+          "structure": "Single clause: subject \"I\" + verb \"understand\"; the object (your concern) is understood.",
+          "points": [
+            {
+              "label": "Omitted object",
+              "excerpt": "I understand",
+              "explanation": "The object is left out because it is obvious from context; stative \"understand\" is not used in the progressive here."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium close-up in a veterinary exam room: a kind veterinarian in a white coat nods empathetically at a worried cat owner holding a large tabby cat; bright, soft clinic lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˌʌnɚˈstæn/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph inside a bright veterinary clinic exam room, a veterinarian in green scrubs with a stethoscope gently examining a large fluffy cat on the table while its owner watches, clean natural light, no text, no captions, no logos, no watermarks."
-   }
-  },
-  {
-   "id": "13",
-   "text": "We won't starve him.",
-   "speaker": "兽医",
-   "ipa": "/wi woʊnt stɑrv ɪm/",
-   "image": "rednote/live-lep095/13.webp",
-   "sourcePanels": [
-    20
-   ],
-   "focus": "starve him",
-   "analysis": {
-    "translation": "我们不会让它饿着的。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the vet answers her exact fear-word with its stronger cousin: she said 'hungry', he promises not 'starve' — the standard reassurance escalation in American client talk.",
-     "evidence": [
-      "'Won't' is a promise here, not a prediction — the professional commitment use of 'will'.",
-      "The institutional 'we' (the clinic) stands behind the promise."
-     ]
-    },
-    "terms": [
-     {
-      "term": "starve",
-      "chinese": "挨饿；使挨饿",
-      "ipa": "/stɑrv/",
-      "originalMeaning": "To suffer or cause to suffer from lack of food; stronger than 'go hungry' — which is why the promise uses it.",
-      "synonyms": [
-       "go hungry",
-       "deprive of food"
+    {
+      "id": "13",
+      "text": "We won't starve him.",
+      "speaker": "兽医",
+      "ipa": "/wi ˈwoʊn ˈstɑrv ɪm/",
+      "image": "rednote/live-lep095/13.webp",
+      "sourcePanels": [
+        20
       ],
-      "antonyms": [
-       "feed well",
-       "fatten up"
-      ],
-      "examples": [
-       "We won't starve him — just smaller portions.",
-       "The plants starved for light."
-      ],
-      "historicalEvolution": "Starve is Old English steorfan, originally 'to die' by any cause; it narrowed to death or suffering by hunger — the strength of the old meaning is what the reassurance borrows."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/wi woʊnt stɑrv hɪm/",
-     "fastIpa": "/wi woʊnt stɑrv ɪm/",
-     "carefulSpeakerGuide": "We WON'T STARVE him",
-     "fastSpeechFeatures": [
-      "'Him' may reduce to /ɪm/; 'won't starve' carries the full weight."
-     ],
-     "intonationAndChunking": "We won't starve him ↘ — a firm, kind fall.",
-     "keyDifference": "Fluent delivery lightens only the pronoun; promises stay deliberate."
-    },
-    "naturalSpeechIpa": "/wi woʊnt stɑrv ɪm/",
-    "grammar": {
-     "structure": "Promise clause: 'We won't' + 'starve him'.",
-     "points": [
-      {
-       "label": "Promissory 'won't'",
-       "excerpt": "won't starve him",
-       "explanation": "'Will not' from a professional about their own plan is a commitment, not a forecast — the clinic binds itself by the sentence."
+      "focus": "starve him",
+      "analysis": {
+        "translation": "我们不会饿着它的。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural, reassuring promise; \"starve\" is deliberately strong to dismiss the owner's fear.",
+          "evidence": [
+            "\"won't\" gives a firm promise about the future.",
+            "\"starve him\" uses the transitive sense, depriving someone of food.",
+            "Inclusive \"We\" presents the plan as shared between vet and owner."
+          ]
+        },
+        "terms": [
+          {
+            "term": "starve",
+            "chinese": "让……挨饿",
+            "ipa": "/stɑrv/",
+            "originalMeaning": "To give a person or animal too little food, or (intransitively) to suffer or die from lack of food; here the vet promises the diet won't deprive the cat. Informally, \"I'm starving\" just means very hungry.",
+            "synonyms": [
+              "deprive of food",
+              "underfeed"
+            ],
+            "antonyms": [
+              "overfeed",
+              "feed well"
+            ],
+            "examples": [
+              "Skipping breakfast and lunch is basically starving yourself.",
+              "I'm starving — let's get something to eat."
+            ],
+            "historicalEvolution": "Old English steorfan meant \"to die\"; by the 1500s the sense narrowed to dying or suffering from hunger."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/wi ˈwoʊnt ˈstɑrv hɪm/",
+          "fastIpa": "/wi ˈwoʊn ˈstɑrv ɪm/",
+          "carefulSpeakerGuide": "We WON'T STARVE him.",
+          "fastSpeechFeatures": [
+            "\"won't starve\": the [t] drops before [st], [ˈwoʊn ˈstɑrv].",
+            "\"starve him\": the [h] drops, [ˈstɑrvɪm]."
+          ],
+          "intonationAndChunking": "We WON'T STARVE him. ↘ — one thought group; contrastive stress on \"won't.\"",
+          "keyDifference": "Careful speech releases the [t] of \"won't\" and keeps the [h]; fluent speech drops both, so the long [oʊ] alone signals \"won't\" (versus \"want\")."
+        },
+        "grammar": {
+          "structure": "Single clause: subject \"We\" + negative modal \"won't\" + transitive verb \"starve\" + object \"him.\"",
+          "points": [
+            {
+              "label": "Will for a promise",
+              "excerpt": "We won't starve him",
+              "explanation": "\"won't\" (will not) here is a reassurance about the future, not a prediction; \"We're not going to starve him\" is an equally natural alternative."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a veterinary exam room: a veterinarian gently places a reassuring hand on a cat owner's shoulder while a large tabby cat sits contentedly on the exam table; bright, even clinic lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wi ˈwoʊn ˈstɑrv ɪm/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph inside a bright veterinary clinic exam room, a veterinarian in green scrubs with a stethoscope gently examining a large fluffy cat on the table while its owner watches, clean natural light, no text, no captions, no logos, no watermarks."
-   }
-  },
-  {
-   "id": "14",
-   "text": "Let's review his food and treats, then agree on measured portions.",
-   "speaker": "兽医",
-   "ipa": "/lɛts rɪˈvju ɪz fud ən trits ðɛn əˈɡri ɑn ˈmɛʒərd ˈpɔrʃənz/",
-   "image": "rednote/live-lep095/14.webp",
-   "sourcePanels": [
-    21,
-    22
-   ],
-   "focus": "measured portions",
-   "analysis": {
-    "translation": "我们来一起看看它的食物和零食，然后商定好定量的份量。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Let's review... then agree on...' is the standard American collaborative plan-making frame; 'measured portions' is the real term of pet weight management.",
-     "evidence": [
-      "'Let's' recruits the owner into the plan — the compliance strategy of modern vet care.",
-      "'Agree on' marks the portions as a joint decision, not an order."
-     ]
-    },
-    "terms": [
-     {
-      "term": "measured portions",
-      "chinese": "定好量的份量",
-      "ipa": "/ˈmɛʒərd ˈpɔrʃənz/",
-      "originalMeaning": "Food amounts that are weighed or measured out rather than guessed; the core tool of a pet diet plan.",
-      "synonyms": [
-       "controlled portions",
-       "weighed portions"
+    {
+      "id": "14",
+      "text": "Let's review his food and treats, then agree on measured portions.",
+      "speaker": "兽医",
+      "ipa": "/lɛts rəˈvju ɪz ˈfud ən ˈtrits ðɛn əˈɡri ɑn ˈmɛʒɚd ˈpɔrʃn̩z/",
+      "image": "rednote/live-lep095/14.webp",
+      "sourcePanels": [
+        21,
+        22
       ],
-      "antonyms": [
-       "free feeding",
-       "eyeballing it"
-      ],
-      "examples": [
-       "Then agree on measured portions.",
-       "Measured portions helped the dog lose weight."
-      ],
-      "historicalEvolution": "Portion is Latin portio, 'a share'; measured (from Latin mensura, 'a measuring') makes the share exact — the compound is modern dietetic terminology."
-     },
-     {
-      "term": "agree on",
-      "chinese": "商定；就……达成一致",
-      "ipa": "/əˈɡri ɑn/",
-      "originalMeaning": "To reach a joint decision about a plan or term after discussion.",
-      "synonyms": [
-       "decide on together",
-       "settle on"
-      ],
-      "antonyms": [
-       "disagree on"
-      ],
-      "examples": [
-       "Let's agree on a feeding plan.",
-       "They agreed on the price."
-      ],
-      "historicalEvolution": "Agree is from Old French a gre, 'to (someone's) pleasure' — to agree on a plan is to bring both parties' pleasure to the same point."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/lɛts rɪˈvju hɪz fud ənd trits ðɛn əˈɡri ɑn ˈmɛʒərd ˈpɔrʃənz/",
-     "fastIpa": "/lɛts rɪˈvju ɪz fud ən trits ðɛn əˈɡri ɑn ˈmɛʒərd ˈpɔrʃənz/",
-     "carefulSpeakerGuide": "Let's re-VIEW his FOOD and TREATS, / then a-GREE on MEA-sured POR-tions",
-     "fastSpeechFeatures": [
-      "'His' and 'and' reduce to /ɪz/ and /ən/ in fluent speech.",
-      "The plan's product — 'measured portions' — takes the closing stress."
-     ],
-     "intonationAndChunking": "Let's review his food and treats ↘ / then agree on measured portions ↘ — step one, step two, two practical falls.",
-     "keyDifference": "Fluent delivery compresses the inventory phrase; careful delivery lists 'food and treats' item by item."
-    },
-    "naturalSpeechIpa": "/lɛts rɪˈvju ɪz fud ən trits ðɛn əˈɡri ɑn ˈmɛʒərd ˈpɔrʃənz/",
-    "grammar": {
-     "structure": "Joint-plan structure: 'Let's review his food and treats' + sequenced 'then agree on measured portions' sharing the 'let's' frame.",
-     "points": [
-      {
-       "label": "Shared 'let's' across steps",
-       "excerpt": "review his food and treats, then agree on",
-       "explanation": "One 'let's' governs both steps; 'then' orders them — first audit the current feeding, then set the new amounts. The sequence is the method."
+      "focus": "measured portions",
+      "analysis": {
+        "translation": "我们先看看它吃的猫粮和零食，再一起定个定量喂食的份量。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, professional American English; \"measured portions\" and \"agree on\" are exactly what a vet would say when setting up a feeding plan.",
+          "evidence": [
+            "\"Let's\" makes the plan collaborative rather than an order.",
+            "\"food and treats\" is the standard pet-care pairing (meals versus snacks).",
+            "\"then\" joining two verb phrases without \"and\" is common in speech, though formal writing prefers \"and then.\"",
+            "\"measured portions\" means amounts measured out precisely."
+          ]
+        },
+        "terms": [
+          {
+            "term": "measured portions",
+            "chinese": "定量的份量",
+            "ipa": "/ˈmɛʒɚd ˈpɔrʃənz/",
+            "originalMeaning": "Servings of food measured to a set amount, for example with a cup or scale, instead of filling the bowl freely; here the planned way of feeding the cat.",
+            "synonyms": [
+              "fixed portions",
+              "portion control",
+              "set amounts"
+            ],
+            "antonyms": [
+              "free feeding",
+              "unlimited food"
+            ],
+            "examples": [
+              "The dietitian suggested measured portions of rice instead of eating straight from the pot.",
+              "We switched our dog to measured portions twice a day."
+            ],
+            "historicalEvolution": "\"Measure\" comes via Old French from Latin mensura; \"portion\" from Latin portio, \"share.\" The phrase is common in modern nutrition advice."
+          },
+          {
+            "term": "agree on",
+            "chinese": "商定；就……达成一致",
+            "ipa": "/əˈɡri ɑn/",
+            "originalMeaning": "To reach a shared decision about something; here the vet and owner will decide the portion size together.",
+            "synonyms": [
+              "settle on",
+              "decide on",
+              "work out"
+            ],
+            "antonyms": [
+              "disagree about",
+              "argue over"
+            ],
+            "examples": [
+              "We finally agreed on a date for the wedding.",
+              "Let's agree on a budget before we start shopping."
+            ],
+            "historicalEvolution": "\"Agree\" comes from Old French agreer, \"to please\"; \"agree on\" for reaching a joint decision is standard modern usage."
+          },
+          {
+            "term": "treats",
+            "chinese": "零食；奖励食品",
+            "ipa": "/trits/",
+            "originalMeaning": "Small extra snacks, especially ones given to pets as rewards; here they count as part of the cat's calorie intake.",
+            "synonyms": [
+              "snacks",
+              "goodies",
+              "rewards"
+            ],
+            "antonyms": [
+              "meals",
+              "regular food"
+            ],
+            "examples": [
+              "The dog sits perfectly when he knows there are treats.",
+              "We save sweet treats for the weekend."
+            ],
+            "historicalEvolution": "\"Treat\" (from Old French traitier, \"deal with\") came to mean \"something pleasant given\" by the 1700s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈlɛts rɪˈvju hɪz ˈfud ənd ˈtrits ˈðɛn əˈɡri ɑn ˈmɛʒɚd ˈpɔrʃənz/",
+          "fastIpa": "/lɛts rəˈvju ɪz ˈfud ən ˈtrits ðɛn əˈɡri ɑn ˈmɛʒɚd ˈpɔrʃn̩z/",
+          "carefulSpeakerGuide": "Let's re-VIEW his FOOD and TREATS, / then a-GREE on MEA-sured POR-tions.",
+          "fastSpeechFeatures": [
+            "\"his\": the [h] drops, [ɪz].",
+            "\"food and treats\": \"and\" reduces to [ən] and the [d] of \"food\" links into it.",
+            "\"agree on\": linked with a [j]-like glide, [əˈɡri jɑn].",
+            "\"portions\": syllabic [n̩], [ˈpɔrʃn̩z]."
+          ],
+          "intonationAndChunking": "Let's reVIEW his FOOD and TREATS, ↗ / then aGREE on MEAsured PORtions. ↘ — two thought groups; focus on \"measured portions.\"",
+          "keyDifference": "Careful speech articulates \"and\" and \"his\" fully; fluent speech reduces them and links \"agree on\" into one unit."
+        },
+        "grammar": {
+          "structure": "\"Let's\" + two coordinated verb phrases: \"review his food and treats\" + \"then agree on measured portions.\"",
+          "points": [
+            {
+              "label": "Let's for a suggestion",
+              "excerpt": "Let's review",
+              "explanation": "\"Let's\" (let us) + bare verb proposes a joint action; it includes the listener, making the vet sound collaborative."
+            },
+            {
+              "label": "Coordination with \"then\"",
+              "excerpt": "then agree on measured portions",
+              "explanation": "\"then\" links the second step without \"and\"; this is normal in speech but would usually be \"and then\" in formal writing."
+            },
+            {
+              "label": "Participial adjective",
+              "excerpt": "measured portions",
+              "explanation": "The past participle \"measured\" works as an adjective meaning \"that have been measured.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a veterinary consultation room: a veterinarian and a cat owner sit side by side at a counter examining a bag of cat food, a small box of treats and a measuring cup with a precise scoop of kibble; bright, even clinic lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/lɛts rəˈvju ɪz ˈfud ən ˈtrits ðɛn əˈɡri ɑn ˈmɛʒɚd ˈpɔrʃn̩z/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph inside a bright veterinary clinic exam room, a veterinarian in green scrubs with a stethoscope gently examining a large fluffy cat on the table while its owner watches, clean natural light, no text, no captions, no logos, no watermarks."
-   }
-  },
-  {
-   "id": "15",
-   "text": "He needs gradual weight loss, not skipped meals.",
-   "speaker": "兽医",
-   "ipa": "/hi nidz ˈɡrædʒuəl weɪt lɔs nɑt skɪpt milz/",
-   "image": "rednote/live-lep095/15.webp",
-   "sourcePanels": [
-    23,
-    24
-   ],
-   "focus": "gradual weight loss",
-   "analysis": {
-    "translation": "它需要循序渐进地减重，而不是跳过正餐。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'gradual weight loss, not skipped meals' is exactly the contrast US vets draw; skipping meals for cats is genuinely discouraged, so the correction is medically real, not just a language point.",
-     "evidence": [
-      "The 'X, not Y' correction frame replaces the feared method with the right one in a single breath.",
-      "'Gradual' is the safety word of pet dieting — rapid loss is dangerous for cats."
-     ]
-    },
-    "terms": [
-     {
-      "term": "gradual weight loss",
-      "chinese": "循序渐进地减重",
-      "ipa": "/ˈɡrædʒuəl weɪt lɔs/",
-      "originalMeaning": "Slow, steady reduction of body weight over weeks and months; the safe rate for animals and people.",
-      "synonyms": [
-       "slow weight loss",
-       "steady loss"
+    {
+      "id": "15",
+      "text": "He needs gradual weight loss, not skipped meals.",
+      "speaker": "兽医",
+      "ipa": "/hi ˈnidz ˈɡrædʒəl ˈweɪʔ lɔs ˈnɑʔ ˈskɪp ˈmilz/",
+      "image": "rednote/live-lep095/15.webp",
+      "sourcePanels": [
+        23,
+        24
       ],
-      "antonyms": [
-       "rapid weight loss",
-       "crash dieting"
-      ],
-      "examples": [
-       "He needs gradual weight loss.",
-       "Gradual weight loss is safer for cats."
-      ],
-      "historicalEvolution": "Gradual is from Latin gradus, 'a step' — by steps; the whole phrase encodes the step-by-step doctrine of safe dieting."
-     },
-     {
-      "term": "skipped meals",
-      "chinese": "跳过的正餐；漏掉的饭",
-      "ipa": "/skɪpt milz/",
-      "originalMeaning": "Meals that are deliberately not served or eaten; here, the wrong method the vet is ruling out.",
-      "synonyms": [
-       "missed meals"
-      ],
-      "antonyms": [
-       "measured meals"
-      ],
-      "examples": [
-       "Weight loss comes from portions, not skipped meals.",
-       "Skipped meals made the cat beg more."
-      ],
-      "historicalEvolution": "Skip (Old Norse skopa, 'to jump') gives the image of hopping over a meal in the day's sequence — the meal is jumped over, not shrunk."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/hi nidz ˈɡrædʒuəl weɪt lɔs nɑt skɪpt milz/",
-     "fastIpa": "/hi nidz ˈɡrædʒuəl weɪt lɔs nɑt skɪpt milz/",
-     "carefulSpeakerGuide": "He needs GRAD-u-al WEIGHT LOSS, / not SKIPPED MEALS",
-     "fastSpeechFeatures": [
-      "The stress contrast falls on 'gradual' versus 'skipped' — method against method.",
-      "No reduction in the correction half; clarity is the point."
-     ],
-     "intonationAndChunking": "He needs gradual weight loss ↘ / not skipped meals ↘ — the second fall corrects the first.",
-     "keyDifference": "Careful and fluent delivery nearly coincide; clinical corrections stay deliberate."
-    },
-    "naturalSpeechIpa": "/hi nidz ˈɡrædʒuəl weɪt lɔs nɑt skɪpt milz/",
-    "grammar": {
-     "structure": "Prescription clause: 'He needs' + positive object 'gradual weight loss' + corrective 'not skipped meals'.",
-     "points": [
-      {
-       "label": "'X, not Y' correction",
-       "excerpt": "gradual weight loss, not skipped meals",
-       "explanation": "The elliptical correction keeps only the swapped element: '(he needs) not skipped meals' — the standard frame for replacing a wrong method with a right one."
+      "focus": "gradual weight loss",
+      "analysis": {
+        "translation": "它需要的是循序渐进地减重，而不是不吃饭。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural professional English; the \"X, not Y\" contrast is a crisp, common way for a vet to correct a misunderstanding.",
+          "evidence": [
+            "\"gradual weight loss\" is the standard medical collocation.",
+            "\"skipped meals\" turns \"skip meals\" into a noun phrase to match \"weight loss.\"",
+            "The appended \"not…\" phrase corrects the owner's fear of starving the cat."
+          ]
+        },
+        "terms": [
+          {
+            "term": "gradual weight loss",
+            "chinese": "循序渐进地减重",
+            "ipa": "/ˈɡrædʒuəl ˈweɪt ˌlɔs/",
+            "originalMeaning": "Losing body weight slowly and steadily over time, which is safer than losing it fast; here it is the vet's goal for the cat.",
+            "synonyms": [
+              "slow weight loss",
+              "steady weight loss"
+            ],
+            "antonyms": [
+              "rapid weight loss",
+              "crash dieting"
+            ],
+            "examples": [
+              "Doctors recommend gradual weight loss of one to two pounds a week.",
+              "Gradual weight loss is easier to keep off."
+            ],
+            "historicalEvolution": "\"Gradual\" is from Medieval Latin gradualis, from gradus, \"step\"; \"weight loss\" is a 20th-century compound."
+          },
+          {
+            "term": "skip meals",
+            "chinese": "不吃饭；跳过一餐",
+            "ipa": "/ˈskɪp ˈmilz/",
+            "originalMeaning": "To not eat a meal you would normally have; here the vet rules out cutting meals as a way to slim the cat down.",
+            "synonyms": [
+              "miss meals",
+              "go without meals"
+            ],
+            "antonyms": [
+              "eat regularly",
+              "eat three meals a day"
+            ],
+            "examples": [
+              "I skipped lunch because of back-to-back calls.",
+              "Skipping meals can make you overeat later."
+            ],
+            "historicalEvolution": "\"Skip\" first meant \"jump lightly\" in Middle English; the sense \"leave out, pass over\" developed later."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/hi ˈnidz ˈɡrædʒuəl ˈweɪt lɔs ˈnɑt ˈskɪpt ˈmilz/",
+          "fastIpa": "/hi ˈnidz ˈɡrædʒəl ˈweɪʔ lɔs ˈnɑʔ ˈskɪp ˈmilz/",
+          "carefulSpeakerGuide": "He NEEDS GRAD-u-al WEIGHT loss, / NOT SKIPPED MEALS.",
+          "fastSpeechFeatures": [
+            "\"gradual\": often two syllables, [ˈɡrædʒəl].",
+            "\"weight loss\": the [t] becomes a glottal stop before [l], [ˈweɪʔ lɔs].",
+            "\"not skipped\": glottal stop in \"not\" before [s].",
+            "\"skipped meals\": the [t] of the -ed ending drops before [m], [ˈskɪp ˈmilz]."
+          ],
+          "intonationAndChunking": "He needs GRADual WEIGHT loss, ↗ / NOT SKIPPED MEALS. ↘ — two thought groups; contrastive focus on \"gradual\" versus \"skipped.\"",
+          "keyDifference": "Careful speech releases each [t] and the -ed ending; fluent speech uses glottal stops and drops the [t] of \"skipped,\" so the past participle is heard only from context."
+        },
+        "grammar": {
+          "structure": "Main clause \"He needs gradual weight loss\" + appended contrastive noun phrase \"not skipped meals.\"",
+          "points": [
+            {
+              "label": "Contrastive negation",
+              "excerpt": "gradual weight loss, not skipped meals",
+              "explanation": "\"X, not Y\" states what is right and rejects the alternative in one sentence, with the verb \"needs\" shared by both."
+            },
+            {
+              "label": "Participial adjective",
+              "excerpt": "skipped meals",
+              "explanation": "\"skipped\" (past participle) works as an adjective, turning the action \"skip meals\" into a noun phrase parallel to \"weight loss.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a veterinary clinic: a veterinarian weighs a large tabby cat on a pet scale while the attentive owner watches, a measuring cup of kibble on the counter beside them; bright, even clinic lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hi ˈnidz ˈɡrædʒəl ˈweɪʔ lɔs ˈnɑʔ ˈskɪp ˈmilz/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph inside a bright veterinary clinic exam room, a veterinarian in green scrubs with a stethoscope gently examining a large fluffy cat on the table while its owner watches, clean natural light, no text, no captions, no logos, no watermarks."
-   }
-  },
-  {
-   "id": "16",
-   "text": "And you'll check he's doing okay?",
-   "speaker": "猫主人",
-   "ipa": "/ən jul tʃɛk hiz ˈduɪŋ oʊˈkeɪ/",
-   "image": "rednote/live-lep095/16.webp",
-   "sourcePanels": [
-    25
-   ],
-   "focus": "doing okay",
-   "analysis": {
-    "translation": "那你会（定期）看看它状态好不好吧？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'you'll check he's doing okay?' with a rising tone is the natural American way to ask for follow-up monitoring; 'doing okay' is the plain, non-clinical status phrase owners use.",
-     "evidence": [
-      "Declarative word order with a questioning rise — the standard confirmation-seeking form.",
-      "'Doing okay' keeps the check in owner language rather than medical terms."
-     ]
-    },
-    "terms": [
-     {
-      "term": "doing okay",
-      "chinese": "状态还好；过得不错",
-      "ipa": "/ˈduɪŋ oʊˈkeɪ/",
-      "originalMeaning": "Being in an acceptable state — healthy, coping, nothing wrong; the plain-language status report owners and doctors exchange.",
-      "synonyms": [
-       "doing fine",
-       "doing well"
+    {
+      "id": "16",
+      "text": "And you'll check he's doing okay?",
+      "speaker": "猫主人",
+      "ipa": "/ən jəl ˈtʃɛk iz ˈduɪn oʊˈkeɪ/",
+      "image": "rednote/live-lep095/16.webp",
+      "sourcePanels": [
+        25
       ],
-      "antonyms": [
-       "doing poorly",
-       "struggling"
-      ],
-      "examples": [
-       "You'll check he's doing okay?",
-       "The puppy is doing okay after surgery."
-      ],
-      "historicalEvolution": "Okay — the famous American coinage of 1839 (probably from 'oll korrect') — is the default word for an acceptable state; 'doing okay' asks whether that state holds."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ənd jul tʃɛk hiz ˈduɪŋ oʊˈkeɪ/",
-     "fastIpa": "/ən jul tʃɛk hiz ˈduɪŋ oʊˈkeɪ/",
-     "carefulSpeakerGuide": "And you'll CHECK / he's DO-ing o-KAY?",
-     "fastSpeechFeatures": [
-      "'And' reduces to /ən/; the rise begins on 'okay'.",
-      "'You'll' is one syllable /jul/."
-     ],
-     "intonationAndChunking": "And you'll check he's doing okay ↗ — the rise asks for the promise.",
-     "keyDifference": "Fluent delivery lightens the connective; careful delivery separates 'you will check' and sounds more anxious."
-    },
-    "naturalSpeechIpa": "/ən jul tʃɛk hiz ˈduɪŋ oʊˈkeɪ/",
-    "grammar": {
-     "structure": "Confirmation question: 'And you'll check' + embedded clause 'he's doing okay', interrogative by intonation alone.",
-     "points": [
-      {
-       "label": "Statement-form question",
-       "excerpt": "you'll check he's doing okay?",
-       "explanation": "No inversion: the sentence is a statement wearing a question's intonation — the form for seeking reassurance rather than information."
+      "focus": "doing okay",
+      "analysis": {
+        "translation": "那你们会跟进看看它情况怎么样吧？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — understandable and acceptable in casual speech; \"check (that) he's doing okay\" is fine, though Americans more often say \"And you'll check on him to make sure he's doing okay?\" or \"And you'll keep an eye on how he's doing?\"",
+          "evidence": [
+            "\"And\" at the start adds a condition to the plan the vet proposed.",
+            "Declarative word order with a rising tone asks for confirmation.",
+            "\"check\" + a clause without \"that\" is slightly more British-leaning; \"make sure he's okay\" or \"check on him\" is more common in American speech.",
+            "\"doing okay\" is the casual American way to ask about wellbeing."
+          ]
+        },
+        "terms": [
+          {
+            "term": "doing okay",
+            "chinese": "状况还好",
+            "ipa": "/ˈduɪŋ oʊˈkeɪ/",
+            "originalMeaning": "Being in reasonably good health or spirits; here the owner wants assurance that the cat will be fine on the diet.",
+            "synonyms": [
+              "doing fine",
+              "doing all right",
+              "holding up"
+            ],
+            "antonyms": [
+              "struggling",
+              "not doing well"
+            ],
+            "examples": [
+              "Grandpa's doing okay after the surgery.",
+              "Hey, just checking in — are you doing okay?"
+            ],
+            "historicalEvolution": "\"OK\" originated in 1839 Boston newspapers as a jokey abbreviation of \"oll korrect\"; \"doing okay\" uses \"do\" in its old sense of \"fare.\""
+          },
+          {
+            "term": "check (that)",
+            "chinese": "确认；检查",
+            "ipa": "/tʃɛk/",
+            "originalMeaning": "To find out or make sure that something is true or in good condition; here the owner asks the vet to confirm the cat stays healthy.",
+            "synonyms": [
+              "make sure",
+              "check on",
+              "keep an eye on"
+            ],
+            "antonyms": [
+              "overlook",
+              "neglect"
+            ],
+            "examples": [
+              "Can you check that the stove is off before we leave?",
+              "I'll check on the kids and be right back."
+            ],
+            "historicalEvolution": "From Old French eschec, \"check (in chess),\" ultimately Persian shāh, \"king\"; the sense \"verify\" developed in English by the 1700s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ənd jul ˈtʃɛk hiz ˈduɪŋ oʊˈkeɪ/",
+          "fastIpa": "/ən jəl ˈtʃɛk iz ˈduɪn oʊˈkeɪ/",
+          "carefulSpeakerGuide": "And you'll CHECK / he's DO-ing o-KAY?",
+          "fastSpeechFeatures": [
+            "\"And\": reduced to [ən].",
+            "\"you'll\": weak form [jəl].",
+            "\"check he's\": the [h] drops, [ˈtʃɛkiz].",
+            "\"doing\": -ing relaxes to [ɪn]."
+          ],
+          "intonationAndChunking": "And you'll CHECK ↗ / he's doing oKAY? ↗ — two thought groups ending in a rise; focus on \"okay.\"",
+          "keyDifference": "Careful speech keeps the [h] of \"he's\" and full \"and\"; fluent speech links \"check he's\" into [tʃɛkiz] and weakens \"and\" and \"you'll.\""
+        },
+        "grammar": {
+          "structure": "Coordinator \"And\" + declarative clause \"you'll check\" + object content clause with \"that\" omitted: \"he's doing okay.\"",
+          "points": [
+            {
+              "label": "Declarative question",
+              "excerpt": "And you'll check he's doing okay",
+              "explanation": "Statement word order plus a rising tone asks for reassurance; \"Will you check…?\" would sound like a neutral request."
+            },
+            {
+              "label": "Omitted complementizer \"that\"",
+              "excerpt": "check he's doing okay",
+              "explanation": "\"that\" is dropped before the clause, normal in speech; \"check that he's\" is more standard in writing."
+            },
+            {
+              "label": "Present progressive for a current state",
+              "excerpt": "he's doing okay",
+              "explanation": "The progressive describes his ongoing condition during the diet."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a veterinary exam room: a hopeful cat owner looks earnestly at a veterinarian, holding a large tabby cat close, as the vet listens attentively; bright, even clinic lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ən jəl ˈtʃɛk iz ˈduɪn oʊˈkeɪ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph inside a bright veterinary clinic exam room, a veterinarian in green scrubs with a stethoscope gently examining a large fluffy cat on the table while its owner watches, clean natural light, no text, no captions, no logos, no watermarks."
-   }
-  },
-  {
-   "id": "17",
-   "text": "Yes.",
-   "speaker": "兽医",
-   "ipa": "/jɛs/",
-   "image": "rednote/live-lep095/17.webp",
-   "sourcePanels": [
-    26
-   ],
-   "focus": "Yes",
-   "analysis": {
-    "translation": "是的（会检查的）。",
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "Yes — the vet's bare 'Yes' grants the follow-up she asked for; in context it functions as a commitment, immediately cashed out by the specific plan in his next line.",
-     "evidence": [
-      "One-word confirmations from professionals carry the weight of the plan that follows.",
-      "The calm fall closes the negotiation."
-     ]
-    },
-    "terms": [
-     {
-      "term": "Yes",
-      "chinese": "是的（简短肯定回答）",
-      "ipa": "/jɛs/",
-      "originalMeaning": "The basic affirmative answer; alone, it confirms the previous question completely.",
-      "synonyms": [
-       "Yes, it is",
-       "Right"
+    {
+      "id": "17",
+      "text": "Yes.",
+      "speaker": "兽医",
+      "ipa": "/ˈjɛs/",
+      "image": "rednote/live-lep095/17.webp",
+      "sourcePanels": [
+        26
       ],
-      "antonyms": [
-       "No"
-      ],
-      "examples": [
-       "Will you check on him again soon? — Yes.",
-       "Is the plan ready? — Yes."
-      ],
-      "historicalEvolution": "Yes descends from Old English gēse, itself from gēa 'so' + sīe 'be it' — literally 'so be it'."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/jɛs/",
-     "fastIpa": "/jɛs/",
-     "carefulSpeakerGuide": "YES",
-     "fastSpeechFeatures": [
-      "A single fully stressed syllable."
-     ],
-     "intonationAndChunking": "Yes ↘ — short and binding.",
-     "keyDifference": "No careful/fluent difference at one syllable."
-    },
-    "naturalSpeechIpa": "/jɛs/",
-    "grammar": {
-     "structure": "One-word affirmative utterance granting the requested follow-up.",
-     "points": [
-      {
-       "label": "Elliptical commitment",
-       "excerpt": "Yes",
-       "explanation": "'Yes' = 'Yes, we'll check' — the following sentence spells out the schedule that this one word promised."
+      "focus": "Yes",
+      "analysis": {
+        "translation": "会的。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a plain, professional \"Yes\" is natural from a vet confirming a follow-up; casual alternatives would be \"Absolutely\" or \"Of course.\"",
+          "evidence": [
+            "A one-word \"Yes\" gives a firm, reassuring confirmation.",
+            "It answers the declarative question \"And you'll check…?\" directly."
+          ]
+        },
+        "terms": [
+          {
+            "term": "Yes",
+            "chinese": "是的；会的",
+            "ipa": "/jɛs/",
+            "originalMeaning": "Used to give an affirmative answer; here it confirms that the vet will monitor the cat. \"Yeah\" is the more casual spoken form.",
+            "synonyms": [
+              "Absolutely",
+              "Of course",
+              "Definitely"
+            ],
+            "antonyms": [
+              "No"
+            ],
+            "examples": [
+              "\"Is this seat taken?\" \"Yes, sorry.\"",
+              "\"Will you be there by six?\" \"Yes, I'll leave early.\""
+            ],
+            "historicalEvolution": "Old English gēse, probably from gēa (\"so\") + sīe (\"may it be\")."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈjɛs/",
+          "fastIpa": "/ˈjɛs/",
+          "carefulSpeakerGuide": "YES.",
+          "fastSpeechFeatures": [
+            "\"Yes\": a short, clipped vowel [ɛ] and a crisp [s]; not lengthened, which would sound hesitant."
+          ],
+          "intonationAndChunking": "YES. ↘ — one thought group; a firm fall signals certainty.",
+          "keyDifference": "In one word, careful and fluent forms are the same; a confident fall versus a rise changes it from a promise to a question."
+        },
+        "grammar": {
+          "structure": "One-word affirmative reply standing for \"Yes, we'll check he's doing okay.\"",
+          "points": [
+            {
+              "label": "Ellipsis",
+              "excerpt": "Yes",
+              "explanation": "The full answer is understood from the question; the next line then spells out the plan."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium close-up in a veterinary exam room: a veterinarian smiles and nods confidently at a cat owner, one hand resting on a large tabby cat; bright, even clinic lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈjɛs/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph inside a bright veterinary clinic exam room, a veterinarian in green scrubs with a stethoscope gently examining a large fluffy cat on the table while its owner watches, clean natural light, no text, no captions, no logos, no watermarks."
-   }
-  },
-  {
-   "id": "18",
-   "text": "We'll review his weight and appetite in two weeks.",
-   "speaker": "兽医",
-   "ipa": "/wil rɪˈvju ɪz weɪt ən ˈæpəˌtaɪt ɪn tu wiks/",
-   "image": "rednote/live-lep095/18.webp",
-   "sourcePanels": [
-    27,
-    28
-   ],
-   "focus": "weight and appetite",
-   "analysis": {
-    "translation": "两周后我们会复查它的体重和食欲。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'We'll review his weight and appetite in two weeks' is the standard US follow-up formulation: what will be checked, and the exact interval.",
-     "evidence": [
-      "'Review' does double duty in vet/medical English: examine again, and check progress.",
-      "'In two weeks' is the standard interval phrase for appointments."
-     ]
-    },
-    "terms": [
-     {
-      "term": "appetite",
-      "chinese": "食欲",
-      "ipa": "/ˈæpəˌtaɪt/",
-      "originalMeaning": "The desire to eat; in a diet plan, monitored alongside weight because a drop can signal trouble.",
-      "synonyms": [
-       "hunger",
-       "interest in food"
+    {
+      "id": "18",
+      "text": "We'll review his weight and appetite in two weeks.",
+      "speaker": "兽医",
+      "ipa": "/wəl rəˈvju ɪz ˈweɪɾ ən ˈæpəˌtaɪt ɪn ˈtu ˈwiks/",
+      "image": "rednote/live-lep095/18.webp",
+      "sourcePanels": [
+        27,
+        28
       ],
-      "antonyms": [
-       "loss of appetite"
-      ],
-      "examples": [
-       "We'll review his weight and appetite in two weeks.",
-       "Her appetite came back after the illness."
-      ],
-      "historicalEvolution": "Appetite is Latin appetitus, 'a longing for' (appetere, 'to seek after') — the body's seeking after food."
-     },
-     {
-      "term": "in two weeks",
-      "chinese": "两周后",
-      "ipa": "/ɪn tu wiks/",
-      "originalMeaning": "Two weeks from now; the standard interval phrase for follow-up appointments.",
-      "synonyms": [
-       "in two weeks' time",
-       "two weeks from now"
-      ],
-      "antonyms": [
-       "two weeks ago"
-      ],
-      "examples": [
-       "We'll review his weight in two weeks.",
-       "The stitches come out in two weeks."
-      ],
-      "historicalEvolution": "Week is Old English wice; the future 'in + span' construction measures the interval that must pass before the event."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/wil rɪˈvju hɪz weɪt ənd ˈæpəˌtaɪt ɪn tu wiks/",
-     "fastIpa": "/wil rɪˈvju ɪz weɪt ən ˈæpəˌtaɪt ɪn tu wiks/",
-     "carefulSpeakerGuide": "We'll re-VIEW his WEIGHT and AP-pe-tite / in TWO WEEKS",
-     "fastSpeechFeatures": [
-      "'His' and 'and' reduce to /ɪz/ and /ən/ in fluent speech.",
-      "The interval takes the closing stress — it is the appointment being made."
-     ],
-     "intonationAndChunking": "We'll review his weight and appetite ↘ / in two weeks ↘ — the plan seals on the date.",
-     "keyDifference": "Fluent delivery compresses the paired objects; careful delivery separates weight and appetite as two checklist items."
-    },
-    "naturalSpeechIpa": "/wil rɪˈvju ɪz weɪt ən ˈæpəˌtaɪt ɪn tu wiks/",
-    "grammar": {
-     "structure": "Follow-up clause: 'We'll review' + paired objects 'his weight and appetite' + interval 'in two weeks'.",
-     "points": [
-      {
-       "label": "Paired monitoring objects",
-       "excerpt": "his weight and appetite",
-       "explanation": "The two objects are the plan's two dials: the number that should fall (weight) and the signal that must not fall (appetite) — the pairing is the safety design of the diet."
+      "focus": "weight and appetite",
+      "analysis": {
+        "translation": "两周后我们再来看看它的体重和食欲。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural professional English; \"in two weeks\" is the normal way to schedule a follow-up, and \"review his weight\" fits medical register.",
+          "evidence": [
+            "\"in two weeks\" means two weeks from now, the standard future time phrase.",
+            "\"review\" is the clinical verb for reassessing progress; \"recheck\" is also common at American vets.",
+            "\"weight and appetite\" pairs the two things the owner is worried about."
+          ]
+        },
+        "terms": [
+          {
+            "term": "appetite",
+            "chinese": "食欲",
+            "ipa": "/ˈæpəˌtaɪt/",
+            "originalMeaning": "The natural desire to eat, and by extension a desire for anything; here the vet will check whether the cat is coping with less food.",
+            "synonyms": [
+              "hunger",
+              "desire for food"
+            ],
+            "antonyms": [
+              "loss of appetite"
+            ],
+            "examples": [
+              "The long hike gave everyone a huge appetite.",
+              "She has no appetite for risk."
+            ],
+            "historicalEvolution": "From Latin appetitus, \"desire toward,\" via Old French; in English since the 1300s."
+          },
+          {
+            "term": "in (two weeks)",
+            "chinese": "（两周）后",
+            "ipa": "/ɪn/",
+            "originalMeaning": "At the end of a period of time from now; here it schedules the follow-up two weeks from today.",
+            "synonyms": [
+              "two weeks from now",
+              "after two weeks"
+            ],
+            "antonyms": [
+              "two weeks ago"
+            ],
+            "examples": [
+              "The package should arrive in three days.",
+              "I'll call you back in ten minutes."
+            ],
+            "historicalEvolution": "\"In\" with a time period meaning \"at the end of\" is long established in English; learners often confuse it with \"after.\""
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/wil rɪˈvju hɪz ˈweɪt ənd ˈæpəˌtaɪt ɪn ˈtu ˈwiks/",
+          "fastIpa": "/wəl rəˈvju ɪz ˈweɪɾ ən ˈæpəˌtaɪt ɪn ˈtu ˈwiks/",
+          "carefulSpeakerGuide": "We'll re-VIEW his WEIGHT and AP-pe-tite / in TWO WEEKS.",
+          "fastSpeechFeatures": [
+            "\"weight and\": the [t] flaps before the vowel and \"and\" reduces, [ˈweɪɾ ən].",
+            "\"We'll\": weak form [wəl].",
+            "\"his\": the [h] drops, [ɪz].",
+            "\"appetite in\": the final [t] is unreleased or glottalized before \"in.\""
+          ],
+          "intonationAndChunking": "We'll reVIEW his WEIGHT and APpetite ↗ / in TWO WEEKS. ↘ — two thought groups; focus on \"two weeks.\"",
+          "keyDifference": "Careful speech keeps a clear [t] in \"weight\" and a full \"and\"; fluent speech flaps \"weight and\" into [weɪɾən]."
+        },
+        "grammar": {
+          "structure": "Single clause: subject \"We\" + \"'ll review\" + coordinated object \"his weight and appetite\" + time phrase \"in two weeks.\"",
+          "points": [
+            {
+              "label": "Will for a plan or promise",
+              "excerpt": "We'll review",
+              "explanation": "\"will\" here commits the clinic to a follow-up; it answers the owner's request for reassurance."
+            },
+            {
+              "label": "Time preposition \"in\"",
+              "excerpt": "in two weeks",
+              "explanation": "\"in\" + period means \"at the end of that period from now\"; \"after two weeks\" would sound less natural for a scheduled appointment."
+            },
+            {
+              "label": "Shared determiner",
+              "excerpt": "his weight and appetite",
+              "explanation": "One \"his\" covers both nouns joined by \"and.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot at a veterinary clinic front desk: a veterinarian hands a cat owner an appointment card while a large tabby cat peers out of a carrier on the counter; bright, even clinic lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wəl rəˈvju ɪz ˈweɪɾ ən ˈæpəˌtaɪt ɪn ˈtu ˈwiks/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph inside a bright veterinary clinic exam room, a veterinarian in green scrubs with a stethoscope gently examining a large fluffy cat on the table while its owner watches, clean natural light, no text, no captions, no logos, no watermarks."
-   }
-  },
-  {
-   "id": "19",
-   "text": "Okay, I can do that.",
-   "speaker": "猫主人",
-   "ipa": "/oʊˈkeɪ aɪ kən du ðæt/",
-   "image": "rednote/live-lep095/19.webp",
-   "sourcePanels": [
-    30
-   ],
-   "focus": "can do that",
-   "analysis": {
-    "translation": "好的，这个我能做到。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Okay, I can do that' is the standard American acceptance of a plan: agreement marker plus a capability commitment, warmer than a bare 'Okay'.",
-     "evidence": [
-      "'I can do that' commits to the specific plan just outlined — the compliance close vets listen for.",
-      "'Okay' opens as the acceptance signal before the commitment lands."
-     ]
-    },
-    "terms": [
-     {
-      "term": "I can do that",
-      "chinese": "这个我能做到",
-      "ipa": "/aɪ kən du ðæt/",
-      "originalMeaning": "The acceptance formula for a proposed plan: I accept it and judge it within my ability.",
-      "synonyms": [
-       "That works for me",
-       "I can manage that"
+    {
+      "id": "19",
+      "text": "Okay, I can do that.",
+      "speaker": "猫主人",
+      "ipa": "/oʊˈkeɪ aɪ kən ˈdu ˈðæt/",
+      "image": "rednote/live-lep095/19.webp",
+      "sourcePanels": [
+        30
       ],
-      "antonyms": [
-       "I can't do that"
-      ],
-      "examples": [
-       "Okay, I can do that.",
-       "Smaller portions twice a day? I can do that."
-      ],
-      "historicalEvolution": "The formula's force comes from 'can' — ability, not just willingness; the speaker certifies the plan is doable in her real life."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/oʊˈkeɪ aɪ kæn du ðæt/",
-     "fastIpa": "/oʊˈkeɪ aɪ kən du ðæt/",
-     "carefulSpeakerGuide": "O-KAY, / I can DO that",
-     "fastSpeechFeatures": [
-      "'Can' weakens to /kən/ in fluent speech — the commitment rides on 'do that'."
-     ],
-     "intonationAndChunking": "Okay ↘ / I can do that ↘ — agreement, then the promise.",
-     "keyDifference": "Fluent delivery lightens the modal; careful delivery gives 'can' full weight and sounds more solemn."
-    },
-    "naturalSpeechIpa": "/oʊˈkeɪ aɪ kən du ðæt/",
-    "grammar": {
-     "structure": "Acceptance structure: discourse marker 'Okay' + commitment clause 'I can do that'.",
-     "points": [
-      {
-       "label": "Capability commitment",
-       "excerpt": "can do that",
-       "explanation": "'That' points back to the whole plan — portions, no skipped meals, the two-week review — and 'can' certifies she can carry it. One pronoun closes the negotiation."
+      "focus": "can do that",
+      "analysis": {
+        "translation": "好吧，这我能做到。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"Okay, I can do that\" is a natural way to agree to a plan in American English and elsewhere.",
+          "evidence": [
+            "\"Okay\" signals acceptance after some resistance.",
+            "\"I can do that\" agrees while implying the plan seems manageable.",
+            "\"that\" refers to the whole plan the vet described."
+          ]
+        },
+        "terms": [
+          {
+            "term": "I can do that",
+            "chinese": "这我能做到；没问题",
+            "ipa": "/aɪ ˈkæn ˈdu ðæt/",
+            "originalMeaning": "A way of agreeing to a request or plan while saying it is manageable for you; here the owner accepts the diet and follow-up plan.",
+            "synonyms": [
+              "Sounds doable",
+              "I'm in",
+              "Deal"
+            ],
+            "antonyms": [
+              "I can't do that",
+              "No way"
+            ],
+            "examples": [
+              "\"Can you bring the dessert on Saturday?\" \"Sure, I can do that.\"",
+              "\"Walk twenty minutes a day.\" \"Okay, I can do that.\""
+            ],
+            "historicalEvolution": "A modern conversational formula built from ordinary words; \"can\" here expresses ability and willingness together."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/oʊˈkeɪ aɪ ˈkæn ˈdu ðæt/",
+          "fastIpa": "/oʊˈkeɪ aɪ kən ˈdu ˈðæt/",
+          "carefulSpeakerGuide": "O-KAY, / I CAN DO THAT.",
+          "fastSpeechFeatures": [
+            "\"can\": unstressed, so it weakens to [kən]; stressing it, [kæn], would sound emphatic or close to \"can't.\"",
+            "\"Okay, I\": linked with a [j]-like glide, [oʊˈkeɪ jaɪ].",
+            "\"that\": final [t] unreleased."
+          ],
+          "intonationAndChunking": "oKAY, ↗ / I can DO THAT. ↘ — two thought groups; focus on \"do that.\"",
+          "keyDifference": "Careful speech gives \"can\" its full [æ]; fluent speech reduces it to [kən], which also keeps it clearly distinct from \"can't\" [kænt]."
+        },
+        "grammar": {
+          "structure": "Discourse marker \"Okay\" + clause: subject \"I\" + modal \"can\" + verb \"do\" + object \"that.\"",
+          "points": [
+            {
+              "label": "Modal of ability",
+              "excerpt": "I can do that",
+              "explanation": "\"can\" expresses both ability and willingness; it sounds more committed than \"I'll try.\""
+            },
+            {
+              "label": "Discourse marker",
+              "excerpt": "Okay,",
+              "explanation": "\"Okay\" marks acceptance and closes the negotiation before the commitment."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a veterinary exam room: a cat owner, now smiling and convinced, holds a measuring cup and nods at the veterinarian, with a large tabby cat sitting on the exam table between them; bright, even clinic lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊˈkeɪ aɪ kən ˈdu ˈðæt/"
       }
-     ]
-    },
-    "imagePrompt": "Photorealistic 16:9 photograph inside a bright veterinary clinic exam room, a veterinarian in green scrubs with a stethoscope gently examining a large fluffy cat on the table while its owner watches, clean natural light, no text, no captions, no logos, no watermarks."
-   }
-  }
- ]
+    }
+  ]
 }

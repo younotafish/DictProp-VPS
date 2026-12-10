@@ -1,962 +1,937 @@
 {
- "accent": "rose",
- "sourceUrl": "https://www.rednote.com/discovery/item/6ac9b0660000000014000c0a?type=video&xsec_token=ABZgXu0W24DBqub0lGh_-pT0OugsGmTXFd6eDfwATF3PI=&xsec_source=pc_share",
- "description": "刚打扫完地板，外卖一进门就扣在地上——从发现袋子漏汤到瘫坐沙发看一地狼藉，学会洒漏事故的整套地道表达。",
- "eyebrow": "Betty场景英语练口语",
- "id": "betty-ep02",
- "level": "A2–B1",
- "sentences": [
-  {
-   "analysis": {
-    "americanEnglish": {
-     "evidence": [
-      "The question word 'Why' here asks for a cause she has not yet seen, which is exactly how Americans react aloud to a surprising physical clue.",
-      "'wet' is the ordinary adjective for a surface soaked by liquid, used here for a takeout bag dampened by leaking soup.",
-      "The simple present 'is' treats the dampness as a present, observable state, not a past event."
-     ],
-     "explanation": "Yes — 'Why is the bag wet?' is a completely natural, everyday American question for noticing an unexpected damp bag; the register is plain, spoken, and at-home, with no formal or regional marking.",
-     "status": "american"
-    },
-    "grammar": {
-     "points": [
-      {
-       "excerpt": "Why is the bag",
-       "explanation": "In a direct question the linking verb 'is' moves in front of the subject 'the bag'; the uninverted statement order would be 'The bag is wet'.",
-       "label": "Subject-auxiliary inversion in a why-question"
+  "accent": "rose",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6ac9b0660000000014000c0a?type=video&xsec_token=ABZgXu0W24DBqub0lGh_-pT0OugsGmTXFd6eDfwATF3PI=&xsec_source=pc_share",
+  "description": "刚打扫完地板，外卖一进门就扣在地上——从发现袋子漏汤到瘫坐沙发看一地狼藉，学会洒漏事故的整套地道表达。",
+  "eyebrow": "Betty场景英语练口语",
+  "id": "betty-ep02",
+  "level": "A2–B1",
+  "sentences": [
+    {
+      "analysis": {
+        "translation": "袋子怎么是湿的？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a plain, natural question in any variety of English; in quick American speech it is often contracted to \"Why's the bag wet?\"",
+          "evidence": [
+            "\"Why is the bag wet?\" uses the ordinary wh-question order with be.",
+            "\"wet\" is the everyday word for something soaked by liquid; \"soggy\" would stress that the paper has gone soft.",
+            "\"the bag\" for a takeout delivery bag is the normal American word."
+          ]
+        },
+        "terms": [
+          {
+            "term": "wet",
+            "chinese": "湿的",
+            "ipa": "/wɛt/",
+            "originalMeaning": "Covered with or soaked in water or another liquid; here, the delivery bag is damp because the food inside is leaking.",
+            "synonyms": [
+              "damp",
+              "soaked",
+              "soggy"
+            ],
+            "antonyms": [
+              "dry"
+            ],
+            "examples": [
+              "My socks got wet walking through the parking lot.",
+              "Don't sit there, the bench is still wet from the rain."
+            ],
+            "historicalEvolution": "From Old English wæt (moist, liquid), with relatives in other Germanic languages; its core meaning has stayed stable."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈwaɪ ɪz ðə ˈbæg ˈwɛt/",
+          "fastIpa": "/ˈwaɪjɪz ðə ˈbæg ˈwɛt̚/",
+          "carefulSpeakerGuide": "WHY is the BAG / WET",
+          "fastSpeechFeatures": [
+            "\"Why is\": a glide [j] links the two vowels, [ˈwaɪjɪz].",
+            "\"wet\": the final /t/ is often unreleased, [wɛt̚].",
+            "\"bag\": General American raises the vowel before /g/, close to [bæɪg]."
+          ],
+          "intonationAndChunking": "WHY is the bag WET? ↘ — a falling wh-question tune with the nucleus on WET.",
+          "keyDifference": "Careful speech separates \"why\" and \"is\" and releases the final /t/; fluent speech glides \"why-yis\" together and stops \"wet\" without a puff of air."
+        },
+        "grammar": {
+          "structure": "Main clause wh-question: \"Why\" (reason adverb) + verb \"is\" + subject \"the bag\" + predicate adjective \"wet\".",
+          "points": [
+            {
+              "label": "Wh-question with be inversion",
+              "excerpt": "Why is the bag wet",
+              "explanation": "With be as the main verb, the question inverts the verb and subject directly: \"is the bag\". No do-support is used, unlike \"Why does the bag feel wet?\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a young woman at her apartment door holding a brown paper takeout delivery bag with a dark wet stain spreading across the bottom, her face puzzled and worried; natural hallway light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwaɪjɪz ðə ˈbæg ˈwɛt̚/"
       },
-      {
-       "excerpt": "wet",
-       "explanation": "'wet' follows the linking verb and describes the subject's current state; it is not an adverb modifying a verb.",
-       "label": "Predicative adjective after 'be'"
-      }
-     ],
-     "structure": "Interrogative clause: question word 'Why' + inverted auxiliary 'is' + subject 'the bag' + predicative adjective 'wet'."
-    },
-    "imagePrompt": "Photorealistic 16:9 photograph, close medium shot of a young woman at her front door holding a takeout delivery bag with a dark wet patch spreading across the bottom, puzzled expression as she looks down at it, apartment entryway behind her, soft natural daylight, no text, no logos, no watermarks, no illustration, no typography.",
-    "naturalSpeechIpa": "/waɪz ðə bæɡ wɛt/",
-    "pronunciation": {
-     "carefulSpeakerGuide": "WHY is the BAG WET?",
-     "fastIpa": "/waɪz ðə bæɡ wɛt/",
-     "fastSpeechFeatures": [
-      "In 'Why is', the final sound of 'Why' links directly into 'is' and the vowel of 'is' weakens, giving /waɪz/.",
-      "'the' before the consonant in 'bag' is the weak form /ðə/, not the strong form used before a vowel."
-     ],
-     "intonationAndChunking": "Why is the bag WET? ↑ — one thought group with a rise on 'wet', the new and surprising information, inviting an explanation.",
-     "keyDifference": "Careful delivery keeps 'Why' and 'is' as two clear words; fluent delivery links them into /waɪz/ and keeps only 'bag' and 'wet' prominent.",
-     "slowIpa": "/waɪ ɪz ðə bæɡ wɛt/"
-    },
-    "terms": [
-     {
-      "antonyms": [
-       "dry"
+      "focus": "wet",
+      "id": "01",
+      "image": "rednote/betty-ep02/01.webp",
+      "ipa": "/ˈwaɪjɪz ðə ˈbæg ˈwɛt̚/",
+      "sourcePanels": [
+        2
       ],
-      "chinese": "湿的；被液体弄湿的",
-      "examples": [
-       "Your shoes are still wet from the rain, so leave them by the door.",
-       "The bottom of the box got wet and started to fall apart."
-      ],
-      "historicalEvolution": "Wet descends from Old English waet, 'wet, moist', related to waeter, 'water'; the adjective and verb have kept the same basic liquid sense in English for over a thousand years.",
-      "ipa": "/wɛt/",
-      "originalMeaning": "Covered or soaked with water or another liquid; in this scene the takeout bag is damp because soup or sauce has leaked through it, not because of rain.",
-      "synonyms": [
-       "damp",
-       "soaked",
-       "moist"
-      ],
-      "term": "wet"
-     }
-    ],
-    "translation": "袋子怎么湿了？"
-   },
-   "focus": "wet",
-   "id": "01",
-   "image": "rednote/betty-ep02/01.webp",
-   "ipa": "/waɪz ðə bæɡ wɛt/",
-   "sourcePanels": [
-    2
-   ],
-   "speaker": "Betty",
-   "text": "Why is the bag wet?"
-  },
-  {
-   "analysis": {
-    "americanEnglish": {
-     "evidence": [
-      "'Oh no' is a fixed two-word formula, not a literal question or command, and Americans use it automatically when a spill, mistake, or accident is discovered.",
-      "The full stop rather than an exclamation mark in the caption fits a sinking, dismayed delivery rather than a loud shout."
-     ],
-     "explanation": "Yes — 'Oh no.' is a completely natural, universal English exclamation for the moment something goes wrong; it is shared across English varieties and is especially common in American everyday speech as an instant reaction to bad news or a mishap.",
-     "status": "shared"
+      "speaker": "Betty",
+      "text": "Why is the bag wet?"
     },
-    "grammar": {
-     "points": [
-      {
-       "excerpt": "Oh no",
-       "explanation": "The utterance is complete as a reaction even though it has no subject or verb; English allows such minor sentences when the situation supplies the meaning.",
-       "label": "Standalone exclamation without a clause"
-      }
-     ],
-     "structure": "Minor sentence: a standalone exclamation made of the interjection 'Oh' plus 'no', with no subject or verb."
-    },
-    "imagePrompt": "Photorealistic 16:9 photograph, medium close-up of a young woman indoors freezing mid-motion with wide eyes and an open mouth in dismay as she stares down at a leaking takeout bag in her hands, living room softly blurred behind her, natural window light, no text, no logos, no watermarks, no illustration, no typography.",
-    "naturalSpeechIpa": "/oʊ ˈnoʊ/",
-    "pronunciation": {
-     "carefulSpeakerGuide": "oh NO",
-     "fastIpa": "/oʊ ˈnoʊ/",
-     "fastSpeechFeatures": [
-      "'oh' is short and unstressed, while 'no' carries the main stress and a longer diphthong /oʊ/.",
-      "There is no linking or reduction between the two words; the emotional weight is carried by pitch and length on 'no'."
-     ],
-     "intonationAndChunking": "Oh no ↘ — one very short thought group with a falling tone that signals dismay and resignation.",
-     "keyDifference": "Careful and fluent delivery are almost identical here; the difference is mainly emotional — fluent natural delivery lengthens and drops 'no' more strongly.",
-     "slowIpa": "/oʊ noʊ/"
-    },
-    "terms": [
-     {
-      "antonyms": [],
-      "chinese": "哦不；糟了；完了",
-      "examples": [
-       "Oh no — I left my keys inside and the door just locked.",
-       "She looked at the cracked phone screen and whispered, oh no."
-      ],
-      "historicalEvolution": "Oh is an old interjection for surprise or pain, attested in Middle English; its pairing with 'no' as a set phrase for dismay is a later conversational development, and the exact date of the fixed formula is uncertain.",
+    {
+      "analysis": {
+        "translation": "完了。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — the universal English exclamation of dismay; natural in America and everywhere else.",
+          "evidence": [
+            "\"Oh no\" is the default reaction to a small disaster happening right now.",
+            "Americans may stretch it (\"Oh nooo\") or swap in \"Oh crap\" in casual speech."
+          ]
+        },
+        "terms": [
+          {
+            "term": "Oh no",
+            "chinese": "糟了，完了",
+            "ipa": "/oʊ ˈnoʊ/",
+            "originalMeaning": "An exclamation of dismay or alarm when something bad happens or is about to; here, she realizes the takeout is spilling.",
+            "synonyms": [
+              "Uh-oh",
+              "Oh crap",
+              "Oh dear"
+            ],
+            "antonyms": [
+              "Phew",
+              "Yay"
+            ],
+            "examples": [
+              "Oh no, I left my wallet at the restaurant.",
+              "Oh no, the dog got into the trash again."
+            ],
+            "historicalEvolution": "A combination of the interjection oh and no, long used in English as a cry of dismay; no precise origin date is known."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈoʊ ˈnoʊ/",
+          "fastIpa": "/oʊ ˈnoʊ/",
+          "carefulSpeakerGuide": "oh NO",
+          "fastSpeechFeatures": [
+            "\"Oh no\": the two diphthongs [oʊ] run together with no break, and the second is lengthened for emotion, [oʊ ˈnoːʊ]."
+          ],
+          "intonationAndChunking": "Oh NO. ↘ — one thought group with a long fall on NO.",
+          "keyDifference": "Careful speech gives two even syllables; emotional speech drags out and falls on \"no\"."
+        },
+        "grammar": {
+          "structure": "Verbless exclamation: interjection \"Oh\" + \"no\" used as an interjection.",
+          "points": [
+            {
+              "label": "Interjection",
+              "excerpt": "Oh no",
+              "explanation": "A fixed exclamation with no subject or verb; \"no\" here does not answer a question but expresses dismay."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman in her clean apartment entryway, mouth open in dismay as a takeout bag tilts in her hand and sauce begins to drip onto the freshly mopped floor; soft natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊ ˈnoʊ/"
+      },
+      "focus": "Oh no",
+      "id": "02",
+      "image": "rednote/betty-ep02/02.webp",
       "ipa": "/oʊ ˈnoʊ/",
-      "originalMeaning": "A fixed exclamation expressing dismay, alarm, or regret at the moment something bad is noticed; here it reacts to the leaking bag and the spill that is about to be revealed.",
-      "synonyms": [
-       "oh dear",
-       "uh-oh",
-       "oh shoot"
+      "sourcePanels": [
+        3
       ],
-      "term": "oh no"
-     }
-    ],
-    "translation": "哦，不。"
-   },
-   "focus": "Oh no",
-   "id": "02",
-   "image": "rednote/betty-ep02/02.webp",
-   "ipa": "/oʊ ˈnoʊ/",
-   "sourcePanels": [
-    3
-   ],
-   "speaker": "Betty",
-   "text": "Oh no."
-  },
-  {
-   "analysis": {
-    "americanEnglish": {
-     "evidence": [
-      "'flip' in American speech commonly means to turn over suddenly, especially for a light container, lid, or vehicle.",
-      "'just' placed before the verb marks the event as immediate and complete — it happened moments ago, with no build-up.",
-      "The simple past 'flipped' reports a single finished accident, which is the normal tense for narrating a mishap."
-     ],
-     "explanation": "Yes — 'It just flipped.' is a natural, plain American way to report that a container suddenly tipped over; 'just' for something that happened a second ago and 'flip' for a quick overturning are both everyday spoken choices.",
-     "status": "american"
+      "speaker": "Betty",
+      "text": "Oh no."
     },
-    "grammar": {
-     "points": [
-      {
-       "excerpt": "just flipped",
-       "explanation": "'just' sits directly before the verb it modifies; that pre-verb position is what gives it the 'a moment ago' reading here.",
-       "label": "Adverb position before the main verb"
+    {
+      "analysis": {
+        "translation": "它一下子就翻了。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural casual English; Americans would also commonly say \"It just flipped over\" or \"It just tipped over.\"",
+          "evidence": [
+            "\"flipped\" means turned upside down suddenly; \"flipped over\" is a bit more common for containers, but bare \"flipped\" is fine in speech.",
+            "\"just\" here signals that it happened a moment ago and without warning.",
+            "The simple past for a just-completed event is standard in American English, where British speakers often prefer \"It's just flipped\"."
+          ]
+        },
+        "terms": [
+          {
+            "term": "flip (over)",
+            "chinese": "翻倒，翻过来",
+            "ipa": "/flɪp ˈoʊvər/",
+            "originalMeaning": "To turn over quickly so the top ends up on the bottom; here, the takeout container turned upside down.",
+            "synonyms": [
+              "tip over",
+              "turn over",
+              "overturn"
+            ],
+            "antonyms": [
+              "right",
+              "set upright"
+            ],
+            "examples": [
+              "The kayak flipped as soon as he leaned to the left.",
+              "Flip the pancakes once bubbles form on top."
+            ],
+            "historicalEvolution": "Probably imitative of a quick light movement, recorded from the 1500s; the sense of turning something over is later."
+          },
+          {
+            "term": "just",
+            "chinese": "刚刚；一下子",
+            "ipa": "/dʒʌst/",
+            "originalMeaning": "An adverb meaning \"a moment ago\" or \"simply, without warning\"; here it stresses that the container flipped suddenly, all by itself.",
+            "synonyms": [
+              "suddenly",
+              "just now",
+              "simply"
+            ],
+            "antonyms": [
+              "gradually"
+            ],
+            "examples": [
+              "The bus just left, we'll have to wait for the next one.",
+              "The screen just went black in the middle of my call."
+            ],
+            "historicalEvolution": "From Latin iustus (right, exact) via Old French; the adverb sense of \"exactly, just now\" developed in English from the 1600s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪt ˈdʒʌst ˈflɪpt/",
+          "fastIpa": "/ɪʔ dʒʌs ˈflɪpt/",
+          "carefulSpeakerGuide": "it JUST / FLIPPED",
+          "fastSpeechFeatures": [
+            "\"It just\": the /t/ of \"it\" is glottalized before /dʒ/, [ɪʔ dʒʌst].",
+            "\"just flipped\": the /t/ of \"just\" is dropped between /s/ and /f/, [dʒʌs ˈflɪpt].",
+            "\"flipped\": the -ed ending is a plain [t] after voiceless /p/."
+          ],
+          "intonationAndChunking": "It just FLIPPED. ↘ — one thought group; the fall on FLIPPED carries the news, with \"just\" lightly stressed.",
+          "keyDifference": "Careful speech pronounces \"just\" with its /t/; fluent speech drops it so it sounds like \"i' jus' FLIPPED\"."
+        },
+        "grammar": {
+          "structure": "Single main clause: subject \"It\" + adverb \"just\" + intransitive simple past verb \"flipped\".",
+          "points": [
+            {
+              "label": "Simple past with just",
+              "excerpt": "just flipped",
+              "explanation": "American English normally uses the simple past with \"just\" for something that happened a moment ago; British English tends to use \"has just flipped\"."
+            },
+            {
+              "label": "Intransitive verb",
+              "excerpt": "flipped",
+              "explanation": "\"Flip\" has no object here: the container flipped by itself. With an object it would mean someone turned it, as in \"I flipped it\"."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a takeout food container lying upside down on a shiny freshly cleaned wooden floor, soup and noodles spreading out from under it, a torn delivery bag and a woman's feet at the edge of the frame; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪʔ dʒʌs ˈflɪpt/"
       },
-      {
-       "excerpt": "flipped",
-       "explanation": "No object follows 'flipped' — the container itself performed the overturning, so the verb is used intransitively, unlike 'She flipped the container'.",
-       "label": "Intransitive use of 'flip'"
-      }
-     ],
-     "structure": "Declarative clause: subject 'It' + adverb 'just' + intransitive verb phrase 'flipped' in the simple past."
+      "focus": "flipped",
+      "id": "03",
+      "image": "rednote/betty-ep02/03.webp",
+      "ipa": "/ɪʔ dʒʌs ˈflɪpt/",
+      "sourcePanels": [
+        6
+      ],
+      "speaker": "Betty",
+      "text": "It just flipped."
     },
-    "imagePrompt": "Photorealistic 16:9 photograph, low-angle medium shot of a plastic takeout container tipped upside down on a clean apartment floor with sauce beginning to spill out, a woman crouching beside it reaching out in surprise, bright natural indoor light, no text, no logos, no watermarks, no illustration, no typography.",
-    "naturalSpeechIpa": "/ɪt dʒəs flɪpt/",
-    "pronunciation": {
-     "carefulSpeakerGuide": "it JUST FLIPPED",
-     "fastIpa": "/ɪt dʒəs flɪpt/",
-     "fastSpeechFeatures": [
-      "In 'just flipped', the final /t/ of 'just' is dropped before the following consonant, giving /dʒəs flɪpt/.",
-      "'It' is unstressed and short, with its final /t/ held lightly before the next word."
-     ],
-     "intonationAndChunking": "It just FLIPPED ↘ — one thought group, falling at the end, with the stress peak on 'flipped', the surprising event itself.",
-     "keyDifference": "Careful delivery pronounces the full cluster in 'just' /dʒʌst/; fluent delivery reduces it to /dʒəs/ and keeps the rhythm moving straight into 'flipped'.",
-     "slowIpa": "/ɪt dʒʌst flɪpt/"
-    },
-    "terms": [
-     {
-      "antonyms": [
-       "stay upright",
-       "right itself"
-      ],
-      "chinese": "翻转；翻倒；一下子翻过来",
-      "examples": [
-       "The kayak flipped when the wave hit it from the side.",
-       "He flipped the pancake and it landed half off the pan."
-      ],
-      "historicalEvolution": "Flip is probably imitative in origin, suggesting a quick flicking motion, and is attested in English from the late sixteenth century for a light, sharp movement; the sense of turning something over developed from that flicking motion.",
-      "ipa": "/flɪp/",
-      "originalMeaning": "To turn over quickly and suddenly; in this scene the food container tipped over in one quick motion and landed upside down, spilling its contents.",
-      "synonyms": [
-       "tip over",
-       "turn over",
-       "overturn"
-      ],
-      "term": "flip"
-     },
-     {
-      "antonyms": [],
-      "chinese": "刚刚；就一下；才",
-      "examples": [
-       "The glass just slipped right out of my hand.",
-       "I just put that cup down and the cat already knocked it over."
-      ],
-      "historicalEvolution": "Just descends through Old French juste from Latin iustus, 'lawful, right'; its time sense 'very recently' and its limiting sense 'only' developed in Middle and early modern English from the idea of exactness.",
-      "ipa": "/dʒʌst/",
-      "originalMeaning": "In this sentence, only a moment ago and in a single sudden action; it stresses how recent and abrupt the flipping was, not fairness or exactness, which are other senses of the same word.",
-      "synonyms": [
-       "a second ago",
-       "just now",
-       "suddenly"
-      ],
-      "term": "just"
-     }
-    ],
-    "translation": "它一下子就翻了。"
-   },
-   "focus": "flipped",
-   "id": "03",
-   "image": "rednote/betty-ep02/03.webp",
-   "ipa": "/ɪt dʒəs flɪpt/",
-   "sourcePanels": [
-    6
-   ],
-   "speaker": "Betty",
-   "text": "It just flipped."
-  },
-  {
-   "analysis": {
-    "americanEnglish": {
-     "evidence": [
-      "'all over' plus a place is a fixed American pattern for something spread across an entire surface, as in 'mud all over my shoes'.",
-      "The present tense 'is' describes the visible result state after the accident, not the flipping action itself.",
-      "The pronoun 'It' points back to the food and sauce as a single messy mass, which is how speakers refer to a spill."
-     ],
-     "explanation": "Yes — 'It is all over the floor.' is a natural American description of a spill spread across a surface; the caption keeps the full form 'It is' for clarity, while in speech Americans would more often contract it to 'It's', and 'all over' for wide, messy coverage is a very common spoken pattern.",
-     "status": "american"
-    },
-    "grammar": {
-     "points": [
-      {
-       "excerpt": "It is",
-       "explanation": "The caption writes the uncontracted 'It is' instead of the spoken contraction 'It's'; both are grammatical, and the full form is common in subtitles for readability.",
-       "label": "Full form 'It is' in the caption"
+    {
+      "analysis": {
+        "translation": "洒得满地都是。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"all over the floor\" is natural everywhere, but the uncontracted \"It is\" sounds stiff in casual speech; Americans would normally say \"It's all over the floor.\"",
+          "evidence": [
+            "\"all over the floor\" is the standard idiom for something spread across a whole surface.",
+            "\"It is\" without contraction sounds scripted unless \"is\" is stressed for emphasis (\"It IS all over the floor\").",
+            "Other natural options: \"It's everywhere\" or \"It spilled all over the floor.\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "all over (something)",
+            "chinese": "遍布，到处都是",
+            "ipa": "/ˈɔl ˈoʊvər/",
+            "originalMeaning": "Spread across every part of a surface or place; here, the spilled food covers the floor.",
+            "synonyms": [
+              "everywhere on",
+              "covering",
+              "across"
+            ],
+            "antonyms": [
+              "contained",
+              "in one spot"
+            ],
+            "examples": [
+              "The puppy tracked mud all over the carpet.",
+              "There's glitter all over my desk from the kids' project."
+            ],
+            "historicalEvolution": "A combination of all and over used together in English since Middle English to mean throughout a surface."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪt ˈɪz ˈɔl ˈoʊvər ðə ˈflɔr/",
+          "fastIpa": "/ɪɾ ɪz ɔl ˈoʊvər ðə ˈflɔr/",
+          "carefulSpeakerGuide": "it IS / ALL over the FLOOR",
+          "fastSpeechFeatures": [
+            "\"It is\": the /t/ is flapped between vowels, [ɪɾɪz].",
+            "\"is all over\": the words link vowel to vowel, [ɪz‿ɔl‿ˈoʊvər].",
+            "\"floor\": rhotic General American [flɔr], with a clear final /r/."
+          ],
+          "intonationAndChunking": "It is ALL over the FLOOR. ↘ — one thought group; stress on ALL and the main fall on FLOOR.",
+          "keyDifference": "Careful speech keeps \"It is\" as two clear words; fluent speech flaps it to \"i-dis\" and glides through \"all over\"."
+        },
+        "grammar": {
+          "structure": "Single main clause: subject \"It\" + verb \"is\" + prepositional phrase \"all over the floor\" as location complement.",
+          "points": [
+            {
+              "label": "Uncontracted be",
+              "excerpt": "It is",
+              "explanation": "The full form \"It is\" sounds emphatic or formal in speech; the contraction \"It's\" is the usual conversational choice."
+            },
+            {
+              "label": "Intensified prepositional phrase",
+              "excerpt": "all over the floor",
+              "explanation": "\"All\" intensifies \"over\", turning \"over the floor\" (on top of it) into \"covering the whole floor\"."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 high-angle shot of a freshly mopped living-room floor splashed with spilled soup, rice, and sauce spreading in all directions from an overturned takeout container, a dismayed woman standing at the edge of the mess; natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪɾ ɪz ɔl ˈoʊvər ðə ˈflɔr/"
       },
-      {
-       "excerpt": "all over the floor",
-       "explanation": "After the linking verb 'is', the phrase 'all over the floor' does the main descriptive work: it says where the spill is and how widely it has spread.",
-       "label": "Prepositional phrase as complement"
-      }
-     ],
-     "structure": "Declarative clause: subject 'It' + linking verb 'is' + prepositional phrase 'all over the floor' as a predicative complement describing location and spread."
-    },
-    "imagePrompt": "Photorealistic 16:9 photograph, wide shot of a freshly cleaned apartment floor now covered with spilled takeout food and sauce spread in a wide messy patch, overturned container at the center, a woman standing at the edge staring down in disbelief, bright natural daylight, no text, no logos, no watermarks, no illustration, no typography.",
-    "naturalSpeechIpa": "/ɪɾɪz ɔˈloʊvɚ ðə flɔr/",
-    "pronunciation": {
-     "carefulSpeakerGuide": "it is ALL O-ver the FLOOR",
-     "fastIpa": "/ɪɾɪz ɔˈloʊvɚ ðə flɔr/",
-     "fastSpeechFeatures": [
-      "In 'It is', the /t/ links into the next vowel and is flapped, giving /ɪɾɪz/.",
-      "'all over' links into one smooth unit /ɔˈloʊvɚ/, with the rhotic ending of 'over' clearly pronounced in General American.",
-      "'the' before 'floor' is the weak form /ðə/."
-     ],
-     "intonationAndChunking": "It is all over the FLOOR ↘ — one thought group with the main stress and fall on 'floor', the place now covered.",
-     "keyDifference": "Careful delivery separates 'It' and 'is' with a clear /t/; fluent delivery flaps that /t/ and runs 'all over' together as a single rhythmic chunk.",
-     "slowIpa": "/ɪt ɪz ɔl ˈoʊvɚ ðə flɔr/"
-    },
-    "terms": [
-     {
-      "antonyms": [
-       "in one spot",
-       "contained"
+      "focus": "all over the floor",
+      "id": "04",
+      "image": "rednote/betty-ep02/04.webp",
+      "ipa": "/ɪɾ ɪz ɔl ˈoʊvər ðə ˈflɔr/",
+      "sourcePanels": [
+        7
       ],
-      "chinese": "遍布；洒满；到处都是",
-      "examples": [
-       "The kids left toys all over the living room.",
-       "There was glitter all over the table after the craft project."
-      ],
-      "historicalEvolution": "Over descends from Old English ofer, 'above, across'; the intensifying combination 'all over' meaning 'throughout, in every part' is attested in English from the early modern period onward.",
-      "ipa": "/ɔl ˈoʊvɚ/",
-      "originalMeaning": "Spread across the whole of a surface or area; here the spilled food and sauce cover a wide patch of floor rather than staying in one spot. Literally, 'over' suggests covering a surface from above.",
-      "synonyms": [
-       "all across",
-       "everywhere on",
-       "covering"
-      ],
-      "term": "all over"
-     }
-    ],
-    "translation": "洒得满地都是。"
-   },
-   "focus": "all over the floor",
-   "id": "04",
-   "image": "rednote/betty-ep02/04.webp",
-   "ipa": "/ɪɾɪz ɔˈloʊvɚ ðə flɔr/",
-   "sourcePanels": [
-    7
-   ],
-   "speaker": "Betty",
-   "text": "It is all over the floor."
-  },
-  {
-   "analysis": {
-    "americanEnglish": {
-     "evidence": [
-      "'on the floor' is the ordinary prepositional phrase for something resting on the ground surface inside a room.",
-      "Calling the spilled takeout 'my dinner' rather than 'the food' is a natural personal framing that highlights the loss.",
-      "The simple present 'is' presents the sad result as a current fact to be contemplated."
-     ],
-     "explanation": "Yes — 'My dinner is on the floor.' is a natural, understated American way to state a ruined meal; the flat, literal wording is exactly what gives it its dry, disbelieving tone in everyday speech.",
-     "status": "american"
+      "speaker": "Betty",
+      "text": "It is all over the floor."
     },
-    "grammar": {
-     "points": [
-      {
-       "excerpt": "My dinner",
-       "explanation": "'My' marks the meal as hers, which is why the sentence reads as a personal loss rather than a neutral report about food.",
-       "label": "Possessive determiner in the subject"
+    {
+      "analysis": {
+        "translation": "我的晚饭掉地上了。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — plain, natural English everywhere; the simple statement of fact works as a lament.",
+          "evidence": [
+            "\"on the floor\" is the usual way to say something has fallen to the ground indoors.",
+            "\"My dinner\" is the normal American word for the evening meal; \"supper\" is regional or old-fashioned."
+          ]
+        },
+        "terms": [
+          {
+            "term": "on the floor",
+            "chinese": "在地上",
+            "ipa": "/ɑn ðə ˈflɔr/",
+            "originalMeaning": "Lying on the ground inside a building, often because it fell; here, her takeout dinner has fallen and is ruined.",
+            "synonyms": [
+              "on the ground"
+            ],
+            "antonyms": [
+              "on the table"
+            ],
+            "examples": [
+              "Your jacket is on the floor again, please hang it up.",
+              "I dropped my phone and it's been on the floor all night."
+            ],
+            "historicalEvolution": "Floor comes from Old English flor; the phrase on the floor is a plain prepositional combination with no special history."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/maɪ ˈdɪnər ɪz ɑn ðə ˈflɔr/",
+          "fastIpa": "/maɪ ˈdɪnərɪz ɑn ðə ˈflɔr/",
+          "carefulSpeakerGuide": "my DIN-ner / is on the FLOOR",
+          "fastSpeechFeatures": [
+            "\"dinner is\": the /r/ links into the vowel of \"is\", [ˈdɪnərɪz].",
+            "\"is on\": linked vowel to consonant to vowel, [ɪz‿ɑn].",
+            "\"the\": weak [ðə] before a consonant."
+          ],
+          "intonationAndChunking": "My DINner / is on the FLOOR. ↘ — two thought groups; the fall on FLOOR carries the disaster.",
+          "keyDifference": "Careful speech pauses after \"dinner\"; fluent speech links \"dinner-is-on\" into one smooth run."
+        },
+        "grammar": {
+          "structure": "Single main clause: subject \"My dinner\" + verb \"is\" + prepositional phrase of place \"on the floor\".",
+          "points": [
+            {
+              "label": "Be + prepositional phrase of place",
+              "excerpt": "is on the floor",
+              "explanation": "\"Be\" with a place phrase states where something is now. It describes the result of the spill rather than the falling itself (\"fell on the floor\")."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of an overturned takeout container with noodles and sauce splattered across a clean wooden floor, a pair of chopsticks still in their paper sleeve lying beside it, a woman's slippers at the frame edge; natural evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/maɪ ˈdɪnərɪz ɑn ðə ˈflɔr/"
       },
-      {
-       "excerpt": "on the floor",
-       "explanation": "The prepositional phrase completes the linking verb by giving the subject's location; removing it would leave the sentence unfinished.",
-       "label": "Locative complement after 'be'"
-      }
-     ],
-     "structure": "Declarative clause: subject noun phrase 'My dinner' + linking verb 'is' + prepositional phrase 'on the floor' as a locative complement."
-    },
-    "imagePrompt": "Photorealistic 16:9 photograph, medium wide shot of spilled takeout food spread across an apartment floor with an empty dining table in the background, a woman standing nearby looking down at what was supposed to be her dinner, warm evening indoor light mixed with natural window light, no text, no logos, no watermarks, no illustration, no typography.",
-    "naturalSpeechIpa": "/maɪ ˈdɪnɚz ɑn ðə flɔr/",
-    "pronunciation": {
-     "carefulSpeakerGuide": "my DIN-ner is on the FLOOR",
-     "fastIpa": "/maɪ ˈdɪnɚz ɑn ðə flɔr/",
-     "fastSpeechFeatures": [
-      "In 'dinner is', the final rhotic of 'dinner' links into 'is' and the vowel of 'is' weakens, giving /ˈdɪnɚz/.",
-      "'on the' runs together lightly as /ɑn ðə/, with 'the' in its weak form before a consonant."
-     ],
-     "intonationAndChunking": "My dinner / is on the FLOOR ↘ — two light thought groups with the fall on 'floor', the word that carries the bad news.",
-     "keyDifference": "Careful delivery keeps 'dinner' and 'is' separate; fluent delivery links them into /ˈdɪnɚz/ and lets the sentence land heavily on 'floor'.",
-     "slowIpa": "/maɪ ˈdɪnɚ ɪz ɑn ðə flɔr/"
-    },
-    "terms": [
-     {
-      "antonyms": [
-       "on the table",
-       "on a plate"
+      "focus": "on the floor",
+      "id": "05",
+      "image": "rednote/betty-ep02/05.webp",
+      "ipa": "/maɪ ˈdɪnərɪz ɑn ðə ˈflɔr/",
+      "sourcePanels": [
+        8
       ],
-      "chinese": "在地上；在地板上",
-      "examples": [
-       "Don't leave your backpack on the floor where people will trip over it.",
-       "He found his glasses on the floor under the couch."
-      ],
-      "historicalEvolution": "Floor descends from Old English flor, 'floor, ground, bottom of a room', a Germanic word; the phrase 'on the floor' has remained a plain locative expression throughout the history of English.",
-      "ipa": "/ɑn ðə flɔr/",
-      "originalMeaning": "Resting on the floor surface; literally a location, but in this context it carries a tone of disbelief and loss, because dinner belongs on a table, not on the ground.",
-      "synonyms": [
-       "on the ground",
-       "down on the floorboards"
-      ],
-      "term": "on the floor"
-     }
-    ],
-    "translation": "我的晚饭在地上了。"
-   },
-   "focus": "on the floor",
-   "id": "05",
-   "image": "rednote/betty-ep02/05.webp",
-   "ipa": "/maɪ ˈdɪnɚz ɑn ðə flɔr/",
-   "sourcePanels": [
-    8
-   ],
-   "speaker": "Betty",
-   "text": "My dinner is on the floor."
-  },
-  {
-   "analysis": {
-    "americanEnglish": {
-     "evidence": [
-      "Here 'literally' is accurate in the strict dictionary sense: the food is physically on the floor, not figuratively ruined.",
-      "Younger and mainstream American speakers also use 'literally' as a general intensifier, and this sentence plays on both readings at once for comic disbelief.",
-      "Repeating the previous sentence with one added adverb is a natural spoken pattern for stunned emphasis."
-     ],
-     "explanation": "Yes — 'My dinner is literally on the floor.' is very natural in current American speech, and this is the textbook case where 'literally' is used in its strict sense — the dinner really is on the floor — while also borrowing the emphatic force of its looser colloquial use as an intensifier.",
-     "status": "american"
+      "speaker": "Betty",
+      "text": "My dinner is on the floor."
     },
-    "grammar": {
-     "points": [
-      {
-       "excerpt": "literally",
-       "explanation": "Placed between the verb and the complement, 'literally' comments on the truth of the whole claim — this is really the case — rather than modifying a single verb action.",
-       "label": "Adverb modifying the whole predication"
+    {
+      "analysis": {
+        "translation": "我的晚饭真的就这么掉地上了。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural casual English; \"literally\" is used, accurately, to stress that the dinner really is on the floor, which Americans say often for emphasis.",
+          "evidence": [
+            "\"literally\" placed before the predicate stresses that a disbelief-worthy situation is actually true.",
+            "Here \"literally\" is used in its literal sense, so even strict style guides would accept it.",
+            "Emphatic \"literally\" is especially frequent in young American speech but is now common across English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "literally",
+            "chinese": "真的，确实",
+            "ipa": "/ˈlɪɾərəli/",
+            "originalMeaning": "Strictly, \"in the exact, real sense of the words\"; in casual speech, also an intensifier meaning \"really, truly\". Here it is literally true and adds emphasis to her disbelief.",
+            "synonyms": [
+              "actually",
+              "really",
+              "truly"
+            ],
+            "antonyms": [
+              "figuratively",
+              "metaphorically"
+            ],
+            "examples": [
+              "I literally just sat down when the doorbell rang.",
+              "The store is literally across the street, so we can walk."
+            ],
+            "historicalEvolution": "From Late Latin litteralis (of letters), recorded in English from the 1500s meaning \"word for word\"; its use as a general intensifier dates back at least to the 1700s and became very common in the late 20th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/maɪ ˈdɪnər ɪz ˈlɪtərəli ɑn ðə ˈflɔr/",
+          "fastIpa": "/maɪ ˈdɪnərɪz ˈlɪɾərəli ɑn ðə ˈflɔr/",
+          "carefulSpeakerGuide": "my DIN-ner is / LIT-er-al-ly / on the FLOOR",
+          "fastSpeechFeatures": [
+            "\"literally\": the /t/ becomes a flap, [ˈlɪɾərəli]; very fast speech may squeeze it to [ˈlɪɾrəli].",
+            "\"dinner is\": the /r/ links into \"is\", [ˈdɪnərɪz].",
+            "\"literally on\": the final vowel glides into \"on\", [-li‿ɑn]."
+          ],
+          "intonationAndChunking": "My DINner is / LITerally / on the FLOOR. ↘ — strong stress on LIT and the final fall on FLOOR.",
+          "keyDifference": "Careful speech gives \"literally\" four syllables with a clear /t/; fluent speech flaps the /t/ and may compress it to three syllables."
+        },
+        "grammar": {
+          "structure": "Single main clause: subject \"My dinner\" + verb \"is\" + focusing adverb \"literally\" + prepositional phrase \"on the floor\".",
+          "points": [
+            {
+              "label": "Focusing/emphasizing adverb",
+              "excerpt": "is literally on the floor",
+              "explanation": "\"Literally\" sits after \"is\" and before the complement, the normal position for adverbs with be. It emphasizes that the situation, though hard to believe, is real."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman crouching on a freshly cleaned floor and staring in disbelief at her spilled takeout dinner, hands raised to her face; soft natural evening light from a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/maɪ ˈdɪnərɪz ˈlɪɾərəli ɑn ðə ˈflɔr/"
       },
-      {
-       "excerpt": "My dinner is literally on the floor",
-       "explanation": "The sentence repeats the previous line word for word except for the inserted adverb; that minimal change is the joke and the emphasis device.",
-       "label": "Repetition with added emphasis"
-      }
-     ],
-     "structure": "Declarative clause: subject 'My dinner' + linking verb 'is' + adverb 'literally' + prepositional phrase 'on the floor' as a locative complement."
-    },
-    "imagePrompt": "Photorealistic 16:9 photograph, slightly low medium shot emphasizing spilled dinner food spread across a clean apartment floor in the foreground, a woman in the background staring at it with stunned disbelief, hands slightly raised, natural window light, no text, no logos, no watermarks, no illustration, no typography.",
-    "naturalSpeechIpa": "/maɪ ˈdɪnɚz ˈlɪɾɚəli ɑn ðə flɔr/",
-    "pronunciation": {
-     "carefulSpeakerGuide": "my DIN-ner is LIT-er-al-ly on the FLOOR",
-     "fastIpa": "/maɪ ˈdɪnɚz ˈlɪɾɚəli ɑn ðə flɔr/",
-     "fastSpeechFeatures": [
-      "In 'literally', the middle /t/ is flapped in fluent American speech, giving /ˈlɪɾɚəli/.",
-      "In 'dinner is', the rhotic ending of 'dinner' links into a reduced 'is', giving /ˈdɪnɚz/.",
-      "The four syllables of 'literally' compress rhythmically, with the weakest syllable barely separated."
-     ],
-     "intonationAndChunking": "My dinner / is LITERALLY / on the FLOOR ↘ — 'literally' gets its own emphatic beat before the fall on 'floor', which is the information focus.",
-     "keyDifference": "Careful delivery gives 'literally' a clear /t/ and four even syllables; fluent delivery flaps the /t/ and leans on the word as one emphatic burst.",
-     "slowIpa": "/maɪ ˈdɪnɚ ɪz ˈlɪtɚəli ɑn ðə flɔr/"
-    },
-    "terms": [
-     {
-      "antonyms": [
-       "figuratively",
-       "metaphorically"
+      "focus": "literally",
+      "id": "06",
+      "image": "rednote/betty-ep02/06.webp",
+      "ipa": "/maɪ ˈdɪnərɪz ˈlɪɾərəli ɑn ðə ˈflɔr/",
+      "sourcePanels": [
+        9,
+        10
       ],
-      "chinese": "真的就； literally 字面意义上地",
-      "examples": [
-       "The instructions literally say to add the eggs last, so do not mix them in yet.",
-       "I was so tired after the move that I literally fell asleep on the couch in my coat."
-      ],
-      "historicalEvolution": "Literally derives from Latin littera, 'letter', via the sense 'to the letter, exactly as written'; the strict sense is centuries old, while the loose intensifier use is attested from the eighteenth century onward and remains debated, though it is now widespread in American speech.",
-      "ipa": "/ˈlɪtɚəli/",
-      "originalMeaning": "In the literal, exact sense of the words, without metaphor or exaggeration; here the dinner is actually, physically on the floor. In looser modern speech the same word also works as a pure intensifier, which is why the line feels both precise and emphatic.",
-      "synonyms": [
-       "actually",
-       "truly",
-       "in the literal sense"
-      ],
-      "term": "literally"
-     }
-    ],
-    "translation": "我的晚饭真就躺在地上了。"
-   },
-   "focus": "literally",
-   "id": "06",
-   "image": "rednote/betty-ep02/06.webp",
-   "ipa": "/maɪ ˈdɪnɚz ˈlɪɾɚəli ɑn ðə flɔr/",
-   "sourcePanels": [
-    9,
-    10
-   ],
-   "speaker": "Betty",
-   "text": "My dinner is literally on the floor."
-  },
-  {
-   "analysis": {
-    "americanEnglish": {
-     "evidence": [
-      "'not even' plus a minimal amount ('one bite') is a fixed American pattern for emphasizing that not even the smallest part happened.",
-      "'have a bite' is the ordinary collocation for tasting food; 'one bite' names the smallest possible unit of eating.",
-      "The present perfect 'have had' is the natural tense for an expected experience that has failed to happen up to now."
-     ],
-     "explanation": "Yes — 'I have not even had one bite.' is a natural American complaint about losing food before tasting it; the caption keeps the full form 'have not' for clarity, while speech would usually contract it to 'haven't', and the present perfect correctly ties the missed meal to the present moment.",
-     "status": "american"
+      "speaker": "Betty",
+      "text": "My dinner is literally on the floor."
     },
-    "grammar": {
-     "points": [
-      {
-       "excerpt": "have not even had",
-       "explanation": "The first 'have' is the perfect auxiliary and the second 'had' is the past participle of the main verb meaning 'eat'; the negation and 'even' sit between them, which is the standard position in a perfect clause.",
-       "label": "Present perfect with stacked 'have had'"
+    {
+      "analysis": {
+        "translation": "我连一口都还没吃呢。",
+        "americanEnglish": {
+          "status": "not_american",
+          "explanation": "No — grammatical but stiff: the uncontracted \"have not\" and \"had one bite\" sound like a textbook. A natural American would say \"I haven't even had a bite\" or \"I didn't even get one bite.\"",
+          "evidence": [
+            "\"I have not\" without contraction sounds formal or written in casual speech; \"I haven't\" is normal.",
+            "\"had one bite\" is understandable, but Americans usually say \"had a bite\", \"taken a bite\", or, for emphasis, \"a single bite\".",
+            "\"not even\" is the right emphasizer here and is used naturally."
+          ]
+        },
+        "terms": [
+          {
+            "term": "not even",
+            "chinese": "连……都没有",
+            "ipa": "/ˈnɑt ˈivən/",
+            "originalMeaning": "Used to stress that something is less than the minimum you would expect; here, she did not get a single bite before the food fell.",
+            "synonyms": [
+              "not so much as",
+              "not a single"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He didn't even say goodbye before he left.",
+              "I've been so busy I haven't even checked my email today."
+            ],
+            "historicalEvolution": "Even, from Old English efne (equally, exactly), developed its emphasizing sense by the 1500s; not even combines it with negation."
+          },
+          {
+            "term": "have a bite",
+            "chinese": "吃一口",
+            "ipa": "/hæv ə ˈbaɪt/",
+            "originalMeaning": "To eat a small mouthful of food; here, she had not eaten any of her dinner yet.",
+            "synonyms": [
+              "take a bite",
+              "have a taste"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can I have a bite of your burger?",
+              "She had one bite of the cake and decided it was too sweet."
+            ],
+            "historicalEvolution": "Bite as a noun meaning a mouthful dates from Middle English, from the Old English verb bitan; the light-verb pattern have a bite is modern."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪ ˈhæv ˈnɑt ˈivən hæd ˈwʌn ˈbaɪt/",
+          "fastIpa": "/aɪ hæv ˈnɑɾ ˈivən hæd ˈwʌm ˈbaɪt/",
+          "carefulSpeakerGuide": "i have NOT / EV-en had / ONE BITE",
+          "fastSpeechFeatures": [
+            "\"not even\": the /t/ is flapped before the vowel, [ˈnɑɾ ˈivən].",
+            "\"one bite\": the /n/ assimilates to [m] before /b/, [ˈwʌm ˈbaɪt].",
+            "\"bite\": the final /t/ is often unreleased or glottalized, [baɪt̚]."
+          ],
+          "intonationAndChunking": "I have NOT / EVen had / ONE BITE. ↘ — stresses on NOT, EV and ONE; the final fall on BITE.",
+          "keyDifference": "Careful speech says \"not\" with a clear /t/ and \"one\" with /n/; fluent speech flaps \"not even\" and turns \"one bite\" into \"wum-bite\"."
+        },
+        "grammar": {
+          "structure": "Single main clause: subject \"I\" + present perfect negative \"have not ... had\" with focusing adverb \"even\" + object \"one bite\".",
+          "points": [
+            {
+              "label": "Present perfect negative",
+              "excerpt": "have not even had",
+              "explanation": "The present perfect links the past to now: up to this moment she has eaten nothing. \"Even\" goes between \"not\" and the past participle, its normal position."
+            },
+            {
+              "label": "Focusing adverb even",
+              "excerpt": "not even",
+              "explanation": "\"Even\" after \"not\" stresses that the minimum, one bite, did not happen, making the loss feel worse."
+            },
+            {
+              "label": "Numeral for emphasis",
+              "excerpt": "one bite",
+              "explanation": "\"One\" instead of \"a\" stresses the number; Americans more often say \"a single bite\" for this effect."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman sitting on her floor beside a spilled, untouched takeout meal, holding clean unused chopsticks and looking at the camera with a crestfallen face; warm natural evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ hæv ˈnɑɾ ˈivən hæd ˈwʌm ˈbaɪt/"
       },
-      {
-       "excerpt": "have not",
-       "explanation": "The caption uses uncontracted 'have not' instead of spoken 'haven't'; both are correct, and subtitles often prefer the full form for learners.",
-       "label": "Full-form negation in the caption"
+      "focus": "not even",
+      "id": "07",
+      "image": "rednote/betty-ep02/07.webp",
+      "ipa": "/aɪ hæv ˈnɑɾ ˈivən hæd ˈwʌm ˈbaɪt/",
+      "sourcePanels": [
+        11,
+        12
+      ],
+      "speaker": "Betty",
+      "text": "I have not even had one bite."
+    },
+    {
+      "analysis": {
+        "translation": "纸巾！",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural and characteristically American: \"paper towels\" is the American word for disposable kitchen towels, which British speakers call \"kitchen roll\".",
+          "evidence": [
+            "\"paper towels\" is the standard American term; British English uses \"kitchen roll\" or \"kitchen paper\".",
+            "Shouting just the noun is a natural way to demand something urgently."
+          ]
+        },
+        "terms": [
+          {
+            "term": "paper towels",
+            "chinese": "厨房纸巾",
+            "ipa": "/ˈpeɪpər ˌtaʊəlz/",
+            "originalMeaning": "Thick disposable paper sheets on a roll, used for wiping spills and drying hands; here, she needs them to clean up the spilled food.",
+            "synonyms": [
+              "kitchen roll",
+              "paper towel roll"
+            ],
+            "antonyms": [
+              "cloth towels",
+              "rags"
+            ],
+            "examples": [
+              "Grab some paper towels, the coffee's dripping off the table.",
+              "We go through so many paper towels when the kids cook."
+            ],
+            "historicalEvolution": "Disposable paper towels were introduced in the United States in the early 20th century; the term has been standard in American English since then."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈpeɪpər ˌtaʊəlz/",
+          "fastIpa": "/ˈpeɪpər ˌtaʊlz/",
+          "carefulSpeakerGuide": "PA-per TOW-els",
+          "fastSpeechFeatures": [
+            "\"paper towels\": the /r/ of \"paper\" is clearly pronounced in rhotic speech, [ˈpeɪpər].",
+            "\"towels\": often compressed to one syllable, [taʊlz]."
+          ],
+          "intonationAndChunking": "PAper towels! ↘ — one urgent thought group with compound stress on PA.",
+          "keyDifference": "Careful speech gives \"towels\" two syllables; urgent fluent speech squeezes it to one."
+        },
+        "grammar": {
+          "structure": "Verbless exclamation: compound noun phrase \"Paper towels\" standing alone as an urgent request.",
+          "points": [
+            {
+              "label": "Noun compound",
+              "excerpt": "Paper towels",
+              "explanation": "\"Paper\" works as a noun modifier: towels made of paper. Like most noun compounds, stress falls on the first word."
+            },
+            {
+              "label": "Verbless exclamation",
+              "excerpt": "Paper towels!",
+              "explanation": "Saying only the noun is a common spoken shortcut for \"I need paper towels!\" when there is no time for a full sentence."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman rushing across her kitchen toward a roll of paper towels on the counter, one arm outstretched, with a spilled takeout meal on the floor behind her; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpeɪpər ˌtaʊlz/"
       },
-      {
-       "excerpt": "one bite",
-       "explanation": "The numeral 'one' before 'bite' deliberately names the smallest possible amount, which is what 'not even' needs in order to work as an emphasis pattern.",
-       "label": "Minimal-quantity object"
-      }
-     ],
-     "structure": "Declarative clause in the present perfect: subject 'I' + auxiliary 'have' + negation 'not' + focusing adverb 'even' + past participle 'had' + object 'one bite'."
+      "focus": "Paper towels",
+      "id": "08",
+      "image": "rednote/betty-ep02/08.webp",
+      "ipa": "/ˈpeɪpər ˌtaʊlz/",
+      "sourcePanels": [
+        13
+      ],
+      "speaker": "Betty",
+      "text": "Paper towels!"
     },
-    "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a woman kneeling beside spilled takeout food on an apartment floor, looking at it with a heartbroken expression, untouched chopsticks still in their wrapper in her hand, soft natural indoor light, no text, no logos, no watermarks, no illustration, no typography.",
-    "naturalSpeechIpa": "/aɪ həv nɑɾ ˈivən hæd wʌn baɪt/",
-    "pronunciation": {
-     "carefulSpeakerGuide": "I have NOT E-ven had ONE BITE",
-     "fastIpa": "/aɪ həv nɑɾ ˈivən hæd wʌn baɪt/",
-     "fastSpeechFeatures": [
-      "In 'have not', 'have' reduces to the weak form /həv/ in fluent speech.",
-      "In 'not even', the final /t/ of 'not' links into the vowel of 'even' and is flapped, giving /nɑɾ ˈivən/.",
-      "The two occurrences of 'had' and 'have' stay distinct: the auxiliary weakens while the main verb 'had' keeps its full vowel."
-     ],
-     "intonationAndChunking": "I have not even / had ONE BITE ↘ — the fall lands on 'one bite', the minimal amount that was denied, which is the information focus.",
-     "keyDifference": "Careful delivery pronounces a full 'have' and a clear /t/ in 'not'; fluent delivery weakens 'have' to /həv/ and flaps the /t/ of 'not' into 'even'.",
-     "slowIpa": "/aɪ hæv nɑt ˈivən hæd wʌn baɪt/"
-    },
-    "terms": [
-     {
-      "antonyms": [
-       "at least",
-       "already"
-      ],
-      "chinese": "连……都（不/没）；甚至连",
-      "examples": [
-       "He did not even look up when I walked into the room.",
-       "We did not even get one photo before the battery died."
-      ],
-      "historicalEvolution": "Even in this focusing sense descends from Old English efen in its sense of 'level, equal', extended to mark something as a surprising equal case; the negative pattern 'not even' has been a standard English emphasis device since Middle English.",
-      "ipa": "/nɑt ˈivən/",
-      "originalMeaning": "Used before a surprisingly small or minimal thing to emphasize that even that did not happen; here, not even a single bite was eaten before the dinner was lost.",
-      "synonyms": [
-       "not so much as",
-       "not a single"
-      ],
-      "term": "not even"
-     },
-     {
-      "antonyms": [
-       "finish the whole meal",
-       "eat it all"
-      ],
-      "chinese": "吃一口；尝一口",
-      "examples": [
-       "Just have one bite of the cake before you say you do not like it.",
-       "She had one bite of the soup and pushed the bowl away."
-      ],
-      "historicalEvolution": "Bite descends from Old English bitan, 'to bite', with the noun for a mouthful developing early; 'have a bite' as a light-verb eating expression is a later, everyday conversational formation.",
-      "ipa": "/hæv wʌn baɪt/",
-      "originalMeaning": "To eat a single mouthful of food; 'have' here is the light verb used for eating and drinking, and 'one bite' is the smallest unit — a single mouthful — which is what makes the loss feel so unfair.",
-      "synonyms": [
-       "take one bite",
-       "have a taste",
-       "try a mouthful"
-      ],
-      "term": "have one bite"
-     }
-    ],
-    "translation": "我连一口都还没吃上。"
-   },
-   "focus": "not even",
-   "id": "07",
-   "image": "rednote/betty-ep02/07.webp",
-   "ipa": "/aɪ həv nɑɾ ˈivən hæd wʌn baɪt/",
-   "sourcePanels": [
-    11,
-    12
-   ],
-   "speaker": "Betty",
-   "text": "I have not even had one bite."
-  },
-  {
-   "analysis": {
-    "americanEnglish": {
-     "evidence": [
-      "A bare noun phrase used as an urgent call — naming the needed object instead of forming a full sentence — is a normal spoken pattern during a small emergency.",
-      "In American English, 'paper towels' specifically means the thick, absorbent sheets on a kitchen roll, not 'tissues', which are the soft facial sheets in a box.",
-      "The plural is natural because the product is almost always used and bought as multiple sheets on a roll."
-     ],
-     "explanation": "Yes — shouting 'Paper towels!' as a one-phrase call for the thing you urgently need is completely natural in American homes, and 'paper towels' is the standard American term for the disposable kitchen roll used for spills, distinct from cloth towels and from facial tissues.",
-     "status": "american"
-    },
-    "grammar": {
-     "points": [
-      {
-       "excerpt": "Paper towels",
-       "explanation": "With no subject or verb, the phrase still works as a complete move in conversation: in context it means 'I need the paper towels, now', and the situation supplies the rest.",
-       "label": "Noun phrase as a complete utterance"
-      }
-     ],
-     "structure": "Minor sentence: a standalone plural noun phrase with no verb, used as an exclamatory call for the named item."
-    },
-    "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a woman in a home kitchen turning urgently toward a counter with one hand raised as if calling out, a roll of white paper towels visible on the counter beside the sink, spill cleanup about to begin, bright natural window light, no text, no logos, no watermarks, no illustration, no typography.",
-    "naturalSpeechIpa": "/ˈpeɪpɚ ˈtaʊəlz/",
-    "pronunciation": {
-     "carefulSpeakerGuide": "PA-per TOW-els!",
-     "fastIpa": "/ˈpeɪpɚ ˈtaʊəlz/",
-     "fastSpeechFeatures": [
-      "Both content words keep strong stress even in fast speech because the phrase is shouted as an urgent call.",
-      "The diphthong in 'towels' /aʊ/ is fully pronounced, and the final plural /z/ is voiced after the vowel."
-     ],
-     "intonationAndChunking": "Paper TOWELS! ↘ — one short burst with a sharp fall, functioning as a call for immediate help rather than a statement.",
-     "keyDifference": "There is almost no reduction here: careful and fluent delivery match, because an urgent shout keeps every syllable clear and stressed.",
-     "slowIpa": "/ˈpeɪpɚ ˈtaʊəlz/"
-    },
-    "terms": [
-     {
-      "antonyms": [],
-      "chinese": "厨房纸巾；擦手纸巾（卷筒式）",
-      "examples": [
-       "Grab a paper towel and wipe up that coffee before it stains the counter.",
-       "We keep a roll of paper towels next to the sink for spills."
-      ],
-      "historicalEvolution": "Towel descends through Old French toalle from a Germanic word for a washing cloth; paper towels as a disposable product appeared in the early twentieth century in the United States, and the compound 'paper towel' became the standard household term as rolls replaced cloth for kitchen cleanup.",
-      "ipa": "/ˈpeɪpɚ ˈtaʊəl/",
-      "originalMeaning": "A thick, absorbent disposable sheet of paper, usually torn from a kitchen roll, used for wiping spills and drying hands. It is not a tissue: tissues are thin, soft facial sheets from a box, meant for noses and faces, and they fall apart in a big liquid spill.",
-      "synonyms": [
-       "kitchen roll sheet",
-       "paper hand towel"
-      ],
-      "term": "paper towel"
-     }
-    ],
-    "translation": "厨房纸巾！"
-   },
-   "focus": "Paper towels",
-   "id": "08",
-   "image": "rednote/betty-ep02/08.webp",
-   "ipa": "/ˈpeɪpɚ ˈtaʊəlz/",
-   "sourcePanels": [
-    13
-   ],
-   "speaker": "Betty",
-   "text": "Paper towels!"
-  },
-  {
-   "analysis": {
-    "americanEnglish": {
-     "evidence": [
-      "Americans treat 'paper towels' as a plural count noun for the sheets on the roll, so the question takes 'are', not 'is'.",
-      "'the' signals the household's known supply — the roll that is supposed to be somewhere — rather than paper towels in general.",
-      "A bare 'where' question with no softener is natural between people at home during an urgent cleanup."
-     ],
-     "explanation": "Yes — 'Where are the paper towels?' is the standard American question for locating a household staple in a hurry; the plural verb 'are' matching the plural 'paper towels', and the definite article for a known household item, are both exactly as a native speaker would say it mid-cleanup.",
-     "status": "american"
-    },
-    "grammar": {
-     "points": [
-      {
-       "excerpt": "are the paper towels",
-       "explanation": "The verb is plural 'are' because 'paper towels' is grammatically plural; a singular verb would only fit the singular form 'the paper towel'.",
-       "label": "Plural agreement with 'paper towels'"
+    {
+      "analysis": {
+        "translation": "纸巾在哪儿？",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural everyday American English; \"paper towels\" is the American term (British: \"kitchen roll\").",
+          "evidence": [
+            "\"paper towels\" marks the line as American; British speakers would ask \"Where's the kitchen roll?\"",
+            "\"Where are the ...?\" with \"the\" assumes a known, usual place for them in the home."
+          ]
+        },
+        "terms": [
+          {
+            "term": "paper towels",
+            "chinese": "厨房纸巾",
+            "ipa": "/ˈpeɪpər ˌtaʊəlz/",
+            "originalMeaning": "Disposable absorbent paper sheets on a roll for wiping and drying; here, she is searching for them to clean the spill.",
+            "synonyms": [
+              "kitchen roll",
+              "paper towel roll"
+            ],
+            "antonyms": [
+              "dish towels",
+              "rags"
+            ],
+            "examples": [
+              "We're out of paper towels, can you add them to the shopping list?",
+              "He wrapped the sandwich in a paper towel and ran out the door."
+            ],
+            "historicalEvolution": "An American term from the early 20th century, when rolls of disposable paper towels first went on sale."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈwɛr ɑr ðə ˈpeɪpər ˌtaʊəlz/",
+          "fastIpa": "/ˈwɛrər ðə ˈpeɪpər ˌtaʊlz/",
+          "carefulSpeakerGuide": "WHERE are the / PA-per tow-els",
+          "fastSpeechFeatures": [
+            "\"Where are\": \"are\" reduces to a weak [ər] and links to \"where\", [ˈwɛrər].",
+            "\"towels\": compressed to one syllable, [taʊlz].",
+            "\"the\": weak [ðə] before a consonant."
+          ],
+          "intonationAndChunking": "WHERE are the PAper towels? ↘ — a falling wh-question; the nucleus is on PA.",
+          "keyDifference": "Careful speech says \"where are\" as two words; fluent speech merges them into \"WHERE-er\"."
+        },
+        "grammar": {
+          "structure": "Main clause wh-question: \"Where\" + verb \"are\" + subject \"the paper towels\".",
+          "points": [
+            {
+              "label": "Wh-question with be inversion",
+              "excerpt": "Where are the paper towels",
+              "explanation": "\"Are\" comes before the subject. It is plural to agree with \"towels\"; in casual speech many Americans still say \"Where's the paper towels?\", which is common but nonstandard."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman frantically opening kitchen cabinets in search of something, a spilled takeout meal visible on the floor behind her; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwɛrər ðə ˈpeɪpər ˌtaʊlz/"
       },
-      {
-       "excerpt": "the paper towels",
-       "explanation": "'the' shows she means the specific supply that belongs in this home and should be findable, not paper towels in the abstract.",
-       "label": "Definite article for a known household item"
-      }
-     ],
-     "structure": "Interrogative clause: question word 'Where' + inverted plural verb 'are' + subject noun phrase 'the paper towels'."
-    },
-    "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a woman searching an apartment kitchen with cabinet doors open, looking around in frustration for a roll of paper towels while a spill waits on the floor behind her, natural daylight from a window, no text, no logos, no watermarks, no illustration, no typography.",
-    "naturalSpeechIpa": "/wɛr ɚ ðə ˈpeɪpɚ ˈtaʊəlz/",
-    "pronunciation": {
-     "carefulSpeakerGuide": "WHERE are the PA-per TOW-els?",
-     "fastIpa": "/wɛr ɚ ðə ˈpeɪpɚ ˈtaʊəlz/",
-     "fastSpeechFeatures": [
-      "In fluent speech 'are' reduces to the weak rhotic form /ɚ/ after 'Where', giving /wɛr ɚ/.",
-      "'the' is the weak form /ðə/ before the consonant that starts 'paper'."
-     ],
-     "intonationAndChunking": "Where are the paper TOWELS? ↑ — one thought group rising at the end, with the stress peak on 'towels', the object being searched for.",
-     "keyDifference": "Careful delivery gives 'are' a full vowel /ɑr/; fluent delivery shrinks it to /ɚ/ so the question rides quickly to the stressed item name.",
-     "slowIpa": "/wɛr ɑr ðə ˈpeɪpɚ ˈtaʊəlz/"
-    },
-    "terms": [
-     {
-      "antonyms": [],
-      "chinese": "厨房纸巾（复数，指那一卷/那一包）",
-      "examples": [
-       "Where are the paper towels? I thought we bought a new pack last week.",
-       "The paper towels are in the cabinet under the sink, behind the soap."
+      "focus": "paper towels",
+      "id": "09",
+      "image": "rednote/betty-ep02/09.webp",
+      "ipa": "/ˈwɛrər ðə ˈpeɪpər ˌtaʊlz/",
+      "sourcePanels": [
+        14
       ],
-      "historicalEvolution": "The plural household use grew with the product itself: as disposable paper towels spread through American kitchens in the twentieth century, speakers settled on the plural 'paper towels' for the supply, in the same way they say 'the scissors' for a paired household tool.",
-      "ipa": "/ˈpeɪpɚ ˈtaʊəlz/",
-      "originalMeaning": "The household supply of disposable absorbent paper sheets, spoken of in the plural because the roll holds many sheets; in this searching question the phrase means the specific roll she expects to find somewhere in the apartment.",
-      "synonyms": [
-       "the roll of paper towels",
-       "the kitchen towels"
-      ],
-      "term": "paper towels"
-     }
-    ],
-    "translation": "厨房纸巾在哪儿？"
-   },
-   "focus": "paper towels",
-   "id": "09",
-   "image": "rednote/betty-ep02/09.webp",
-   "ipa": "/wɛr ɚ ðə ˈpeɪpɚ ˈtaʊəlz/",
-   "sourcePanels": [
-    14
-   ],
-   "speaker": "Betty",
-   "text": "Where are the paper towels?"
-  },
-  {
-   "analysis": {
-    "americanEnglish": {
-     "evidence": [
-      "Americans routinely use 'go' for liquids spreading — 'the water went all over the counter' — not only for people traveling.",
-      "The present continuous 'is going' presents the spreading as happening right now and still in progress, which matches watching a spill widen.",
-      "'everywhere' here is conversational hyperbole for 'all across the floor', a normal spoken exaggeration in a mishap."
-     ],
-     "explanation": "Yes — 'It's going everywhere.' is a natural American way to describe a liquid spreading out of control; using 'go' for the movement of a spill and 'everywhere' as a loose, exasperated exaggeration are both ordinary spoken choices. The line is delivered across two caption beats, and the second beat repeats 'everywhere' on its own — an exasperated echo for emphasis, restored in the text here; the repetition is part of the spoken line, not a stutter.",
-     "status": "american"
+      "speaker": "Betty",
+      "text": "Where are the paper towels?"
     },
-    "grammar": {
-     "points": [
-      {
-       "excerpt": "going",
-       "explanation": "The -ing form with the auxiliary inside 'It's' shows an action in progress at the moment of speaking; the simple present 'goes' would sound like a habitual fact instead.",
-       "label": "Present continuous for an unfolding event"
+    {
+      "analysis": {
+        "translation": "流得到处都是——到处都是。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural casual English; repeating \"everywhere\" mirrors real panicked speech, and \"It's going everywhere\" is a common way to describe liquid spreading.",
+          "evidence": [
+            "\"going everywhere\" is the idiomatic way to say a liquid is spreading or splashing in all directions.",
+            "Repeating the key word is a natural spoken way to show alarm.",
+            "Alternatives: \"It's spreading everywhere\" or \"It's getting everywhere.\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "go everywhere",
+            "chinese": "流得到处都是",
+            "ipa": "/goʊ ˈɛvriˌwɛr/",
+            "originalMeaning": "Of a liquid or loose material: to spread or scatter in every direction, out of control; here, the spilled soup keeps spreading across the floor.",
+            "synonyms": [
+              "spread",
+              "get everywhere",
+              "splash all over"
+            ],
+            "antonyms": [
+              "stay put",
+              "be contained"
+            ],
+            "examples": [
+              "I opened the soda too fast and it went everywhere.",
+              "Be careful with that bag of flour or it'll go everywhere."
+            ],
+            "historicalEvolution": "A combination of go (Old English gan) and everywhere (Middle English); the sense of spreading uncontrollably is a natural extension of go meaning move."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪts ˈgoʊɪŋ ˈɛvriˌwɛr | ˈɛvriˌwɛr/",
+          "fastIpa": "/ɪts ˈgoʊɪn ˈɛvriˌwɛr | ˈɛvriˌwɛr/",
+          "carefulSpeakerGuide": "it's GO-ing / EV-ery-where / EV-ery-where",
+          "fastSpeechFeatures": [
+            "\"going everywhere\": the ending of \"going\" often reduces to [-ɪn] and links to the vowel of \"everywhere\", [ˈgoʊɪn‿ˈɛvri-].",
+            "\"everywhere\": usually three syllables, [ˈɛvriˌwɛr], not four.",
+            "\"It's\": a quick, unstressed [ɪts]."
+          ],
+          "intonationAndChunking": "It's going EVerywhere ↘ / EVerywhere. ↘ — two falls; the repetition is louder or higher, showing rising panic.",
+          "keyDifference": "Careful speech says \"going\" with -ing and pauses neatly; fluent speech says \"goin' everywhere\" in one rush, then repeats the word with more force."
+        },
+        "grammar": {
+          "structure": "Main clause: subject \"It\" + present progressive \"'s going\" + adverb \"everywhere\"; then a dash and an elliptical repetition \"everywhere\".",
+          "points": [
+            {
+              "label": "Present progressive for an ongoing action",
+              "excerpt": "It's going everywhere",
+              "explanation": "The progressive shows the spreading is happening right now and continuing. The simple past \"It went everywhere\" would describe a finished spill."
+            },
+            {
+              "label": "Repetition for emphasis",
+              "excerpt": "everywhere — everywhere",
+              "explanation": "The word is repeated after a dash as a spoken intensifier, showing growing alarm rather than adding new information."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 high-angle shot of brown soup spreading across a shiny clean floor in several directions from an overturned takeout container, a woman's hands frantically pressing paper towels into the puddle; bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪts ˈgoʊɪn ˈɛvriˌwɛr | ˈɛvriˌwɛr/"
       },
-      {
-       "excerpt": "everywhere",
-       "explanation": "'everywhere' completes the motion verb by giving its direction and range; without it, 'It's going' would leave the spreading undescribed.",
-       "label": "Adverb of place as complement"
+      "focus": "everywhere",
+      "id": "10",
+      "image": "rednote/betty-ep02/10.webp",
+      "ipa": "/ɪts ˈgoʊɪn ˈɛvriˌwɛr | ˈɛvriˌwɛr/",
+      "sourcePanels": [
+        15,
+        16
+      ],
+      "speaker": "Betty",
+      "text": "It's going everywhere — everywhere."
+    },
+    {
+      "analysis": {
+        "translation": "我现在一点都不饿了。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — completely natural casual English everywhere; it expresses losing your appetite out of frustration.",
+          "evidence": [
+            "\"not ... anymore\" is the usual way to say a state has ended; American English writes \"anymore\" as one word.",
+            "\"even\" adds emotional emphasis: the disaster has killed her appetite entirely."
+          ]
+        },
+        "terms": [
+          {
+            "term": "not ... anymore",
+            "chinese": "不再……了",
+            "ipa": "/nɑt ... ˌɛniˈmɔr/",
+            "originalMeaning": "Used in negative sentences to say something that used to be true is no longer true; here, she was hungry before but has lost her appetite.",
+            "synonyms": [
+              "no longer",
+              "not any longer"
+            ],
+            "antonyms": [
+              "still"
+            ],
+            "examples": [
+              "We don't go to that gym anymore since it raised its prices.",
+              "She doesn't live here anymore, she moved to Denver."
+            ],
+            "historicalEvolution": "Formed from any + more; the one-word spelling anymore is standard in American English, while British English often writes any more."
+          },
+          {
+            "term": "not even",
+            "chinese": "连……都不",
+            "ipa": "/ˈnɑt ˈivən/",
+            "originalMeaning": "Stresses that something is true to a surprising or extreme degree; here, the mess has left her with no appetite at all.",
+            "synonyms": [
+              "not at all",
+              "not in the least"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'm not even mad, I'm just impressed you pulled it off.",
+              "He's not even tired after running ten miles."
+            ],
+            "historicalEvolution": "Even developed its emphasizing sense in English by the 1500s; not even pairs it with negation."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪm ˈnɑt ˈivən ˈhʌŋgri ˌɛniˈmɔr/",
+          "fastIpa": "/aɪm ˈnɑɾ ˈivən ˈhʌŋgri ˌɛniˈmɔr/",
+          "carefulSpeakerGuide": "i'm NOT EV-en / HUN-gry / an-y-MORE",
+          "fastSpeechFeatures": [
+            "\"not even\": the /t/ is flapped before the vowel, [ˈnɑɾ ˈivən].",
+            "\"even\": the second vowel is often reduced or syllabic, [ˈivn̩].",
+            "\"hungry anymore\": the final vowel of \"hungry\" glides into \"anymore\", [ˈhʌŋgri‿ˌɛni-]."
+          ],
+          "intonationAndChunking": "I'm not EVen HUNgry / anyMORE. ↘ — stresses on EV and HUN, with a final fall on MORE.",
+          "keyDifference": "Careful speech keeps the /t/ in \"not\"; fluent speech flaps it and runs \"hungry anymore\" together."
+        },
+        "grammar": {
+          "structure": "Single main clause: subject \"I\" + contracted \"am\" + \"not even\" + predicate adjective \"hungry\" + time adverb \"anymore\".",
+          "points": [
+            {
+              "label": "Negative + anymore",
+              "excerpt": "not even hungry anymore",
+              "explanation": "\"Anymore\" at the end of a negative clause means \"no longer\" and implies a change from before. It needs a negative; \"I'm hungry anymore\" is not standard."
+            },
+            {
+              "label": "Focusing adverb even",
+              "excerpt": "not even",
+              "explanation": "\"Even\" after \"not\" adds emotional weight: she has lost even the basic feeling of hunger."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman slumped on a couch, chin in hand, looking flatly at a ruined takeout meal on the floor nearby; dim warm evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪm ˈnɑɾ ˈivən ˈhʌŋgri ˌɛniˈmɔr/"
       },
-      {
-       "label": "Emphatic echo repetition",
-       "excerpt": "everywhere — everywhere",
-       "explanation": "Repeating the final adverb after a pause is a spoken emphasis device: the second 'everywhere' adds no new information, it doubles the alarm. The video's two caption states show exactly this two-beat delivery — the full phrase, then the last word again."
-      }
-     ],
-     "structure": "Declarative clause in the present continuous: subject contraction 'It's' (= It is) + verb phrase 'going' + adverb 'everywhere' of direction and extent — followed by an emphatic echo repetition of 'everywhere' as its own beat."
-    },
-    "imagePrompt": "Photorealistic 16:9 photograph, wide shot of dark sauce spreading outward in thin streams across a light apartment floor from an overturned takeout container, a woman crouching at the edge watching the liquid widen with alarm, natural indoor light, no text, no logos, no watermarks, no illustration, no typography.",
-    "naturalSpeechIpa": "/ɪts ˈɡoʊn ˈɛvriwɛr, ˈɛvriwɛr/",
-    "pronunciation": {
-     "carefulSpeakerGuide": "it's GO-ing EV-ery-where",
-     "fastIpa": "/ɪts ˈɡoʊn ˈɛvriwɛr, ˈɛvriwɛr/",
-     "fastSpeechFeatures": [
-      "In fluent speech 'going' loses its final velar nasal and surfaces as /ˈɡoʊn/, the common casual reduction often written 'goin'.",
-      "'everywhere' compresses from a careful three-beat shape into a smoother /ˈɛvriwɛr/ with a clear final rhotic.",
-      "The echoed 'everywhere' is given a fresh, full stress rather than mumbled — the repetition is the point."
-     ],
-     "intonationAndChunking": "It's going EVerywhere ↘ — EVerywhere ↘ — two thought groups; the second repeats the fall, pure emphasis.",
-     "keyDifference": "Careful delivery keeps the full /ɪŋ/ ending on 'going'; fluent delivery reduces it to /n/ and pours the rhythm into 'everywhere' — and in both, the echoed second 'everywhere' gets its own full stress.",
-     "slowIpa": "/ɪts ˈɡoʊɪŋ ˈɛvriˌwɛr, ˈɛvriˌwɛr/"
-    },
-    "terms": [
-     {
-      "antonyms": [
-       "stay in one place",
-       "stay contained"
+      "focus": "not even hungry anymore",
+      "id": "11",
+      "image": "rednote/betty-ep02/11.webp",
+      "ipa": "/aɪm ˈnɑɾ ˈivən ˈhʌŋgri ˌɛniˈmɔr/",
+      "sourcePanels": [
+        18,
+        19
       ],
-      "chinese": "流得到处都是；蔓延开来",
-      "examples": [
-       "The juice spilled and went everywhere before I could grab a towel.",
-       "Once the pipe leaked, water started going everywhere in the basement."
-      ],
-      "historicalEvolution": "Go descends from Old English gan, 'to go, proceed'; its extension to liquids and spreading substances is an old, natural widening of the motion sense, and 'everywhere' itself is a compound of 'every' and 'where' attested since Middle English.",
-      "ipa": "/ɡoʊ ˈɛvriwɛr/",
-      "originalMeaning": "For a liquid or mess, to spread in every direction beyond where it started; here the spilled sauce keeps flowing outward across the floor instead of staying in one puddle.",
-      "synonyms": [
-       "spread everywhere",
-       "get all over the place",
-       "run everywhere"
-      ],
-      "term": "go everywhere"
-     }
-    ],
-    "translation": "（汤汁）流得到处都是——到处都是。"
-   },
-   "focus": "everywhere",
-   "id": "10",
-   "image": "rednote/betty-ep02/10.webp",
-   "ipa": "/ɪts ˈɡoʊn ˈɛvriwɛr, ˈɛvriwɛr/",
-   "sourcePanels": [
-    15,
-    16
-   ],
-   "speaker": "Betty",
-   "text": "It's going everywhere — everywhere."
-  },
-  {
-   "analysis": {
-    "americanEnglish": {
-     "evidence": [
-      "In American English, negative sentences about a stopped state take 'anymore' at the end — 'I'm not tired anymore' — rather than 'any longer' in casual speech.",
-      "'not even hungry' stretches 'not even' from a minimal action to a basic bodily feeling, which is a natural spoken extension of the pattern.",
-      "The contraction 'I'm' is the normal spoken form; the full 'I am' would sound stiff in this emotional aside."
-     ],
-     "explanation": "Yes — 'I'm not even hungry anymore.' is a very natural American way to say a feeling has completely disappeared after an ordeal; the combination of 'not even' for total loss and sentence-final 'anymore' for a change of state is a hallmark of everyday American speech.",
-     "status": "american"
+      "speaker": "Betty",
+      "text": "I'm not even hungry anymore."
     },
-    "grammar": {
-     "points": [
-      {
-       "excerpt": "anymore",
-       "explanation": "Sentence-final 'anymore' is licensed by the negation 'not': it says the state of hunger held before and has now ended. Without the negation, this use would be nonstandard in mainstream American English.",
-       "label": "Negative polarity 'anymore'"
+    {
+      "analysis": {
+        "translation": "我就坐这儿，看着这一地狼藉吧。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural casual English everywhere; \"I'm just going to sit here and ...\" is a common way to express defeated resignation.",
+          "evidence": [
+            "\"just going to\" (spoken \"just gonna\") is the normal informal way to state an immediate plan.",
+            "\"sit here and + verb\" suggests helpless, passive behavior.",
+            "\"this mess\" is the everyday word for a messy, chaotic scene."
+          ]
+        },
+        "terms": [
+          {
+            "term": "mess",
+            "chinese": "一团糟，狼藉",
+            "ipa": "/mɛs/",
+            "originalMeaning": "A dirty or untidy state of things, or a confused, difficult situation; here, the spilled food all over the floor.",
+            "synonyms": [
+              "disaster",
+              "chaos",
+              "shambles"
+            ],
+            "antonyms": [
+              "order",
+              "neatness"
+            ],
+            "examples": [
+              "The kids made a huge mess in the kitchen baking cookies.",
+              "Sorry about the mess, we just moved in."
+            ],
+            "historicalEvolution": "From Old French mes (a portion of food), from Latin missus (a course at a meal); the sense of a jumbled mixture came by the 1800s, and of an untidy state soon after."
+          },
+          {
+            "term": "sit here and (do something)",
+            "chinese": "坐在这儿（干某事）",
+            "ipa": "/ˈsɪt ˈhɪr ənd/",
+            "originalMeaning": "A pattern that presents an action as passive or helpless, often in frustration; here, she gives up and just stares at the mess.",
+            "synonyms": [
+              "just stay here and",
+              "sit around and"
+            ],
+            "antonyms": [
+              "get up and",
+              "jump in and"
+            ],
+            "examples": [
+              "I'm not going to sit here and listen to you insult my friends.",
+              "We can't just sit here and wait for the storm to pass."
+            ],
+            "historicalEvolution": "Uses sit (Old English sittan) with coordinated and; the frustrated, passive nuance comes from context and has no special history."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪm ˈdʒʌst ˈgoʊɪŋ tu ˈsɪt ˈhɪr ænd ˈlʊk æt ðɪs ˈmɛs/",
+          "fastIpa": "/aɪm dʒʌs ˈgʌnə ˈsɪt ˈhɪrən ˈlʊkəʔ ðɪs ˈmɛs/",
+          "carefulSpeakerGuide": "i'm JUST going to / SIT HERE / and LOOK at this MESS",
+          "fastSpeechFeatures": [
+            "\"going to\": reduced to \"gonna\", [ˈgʌnə].",
+            "\"just going\": the /t/ of \"just\" drops before /g/, [dʒʌs].",
+            "\"here and\": \"and\" weakens to [ən] and links to the /r/, [ˈhɪrən].",
+            "\"look at this\": [ˈlʊkəʔ ðɪs], with the /t/ of \"at\" glottalized."
+          ],
+          "intonationAndChunking": "I'm just gonna SIT HERE / and LOOK at this MESS. ↘ — two thought groups, flat and weary, with the final fall on MESS.",
+          "keyDifference": "Careful speech says \"going to\" and \"and\" in full; fluent speech uses \"gonna\" and \"'n\", making the line sound tired and resigned."
+        },
+        "grammar": {
+          "structure": "Main clause: subject \"I\" + \"'m just going to\" + coordinated bare infinitives \"sit here\" and \"look at this mess\".",
+          "points": [
+            {
+              "label": "Be going to for an immediate intention",
+              "excerpt": "I'm just going to sit here",
+              "explanation": "\"Be going to\" announces what she has decided to do next. \"Just\" adds a sense of giving up: this is all she will do."
+            },
+            {
+              "label": "Coordinated verb phrases",
+              "excerpt": "sit here and look at this mess",
+              "explanation": "Both \"sit\" and \"look\" depend on \"going to\"; \"to\" is not repeated before the second verb."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 wide shot of a young woman sitting slumped on the edge of a sofa in a clean apartment, staring blankly at spilled takeout food and crumpled paper towels on the floor in front of her; soft dim evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪm dʒʌs ˈgʌnə ˈsɪt ˈhɪrən ˈlʊkəʔ ðɪs ˈmɛs/"
       },
-      {
-       "excerpt": "not even hungry",
-       "explanation": "'even' scopes over the adjective 'hungry' and presents hunger — the weakest, most basic expected state — as absent too, which is what makes the line an exaggeration of defeat.",
-       "label": "Focusing 'even' before an adjective"
-      }
-     ],
-     "structure": "Declarative clause: subject contraction 'I'm' (= I am) + negation 'not' + focusing adverb 'even' + predicative adjective 'hungry' + time adverb 'anymore'."
-    },
-    "imagePrompt": "Photorealistic 16:9 photograph, medium shot of a tired woman sitting back on her heels beside a messy spill on an apartment floor, appetite and energy gone, shoulders slumped as she stares at the mess, soft evening indoor light, no text, no logos, no watermarks, no illustration, no typography.",
-    "naturalSpeechIpa": "/aɪm nɑɾ ˈivən ˈhʌŋɡri ˌɛniˈmɔr/",
-    "pronunciation": {
-     "carefulSpeakerGuide": "I'm NOT E-ven HUN-gry an-y-MORE",
-     "fastIpa": "/aɪm nɑɾ ˈivən ˈhʌŋɡri ˌɛniˈmɔr/",
-     "fastSpeechFeatures": [
-      "In 'not even', the final /t/ of 'not' links into 'even' and is flapped, giving /nɑɾ ˈivən/.",
-      "'hungry' keeps its /ŋɡ/ cluster clearly, while the unstressed first syllable of 'anymore' stays light before the final stress."
-     ],
-     "intonationAndChunking": "I'm not even HUNGRY / anymore ↘ — the sentence trails off with a fall on 'anymore', marking the finished change of state as the information focus.",
-     "keyDifference": "Careful delivery separates 'not' and 'even' with a clear /t/; fluent delivery flaps that /t/ and lets the sentence sink wearily into 'anymore'.",
-     "slowIpa": "/aɪm nɑt ˈivən ˈhʌŋɡri ˌɛniˈmɔr/"
-    },
-    "terms": [
-     {
-      "antonyms": [
-       "still",
-       "at least somewhat"
+      "focus": "this mess",
+      "id": "12",
+      "image": "rednote/betty-ep02/12.webp",
+      "ipa": "/aɪm dʒʌs ˈgʌnə ˈsɪt ˈhɪrən ˈlʊkəʔ ðɪs ˈmɛs/",
+      "sourcePanels": [
+        20,
+        21
       ],
-      "chinese": "连……都（不）；根本（不）",
-      "examples": [
-       "After the long flight, I was not even tired — I just wanted a shower.",
-       "He was so nervous that he was not even thirsty anymore."
-      ],
-      "historicalEvolution": "The focusing use of 'even' grew from its older sense of 'level, equal' in Old and Middle English; pairing it with a negation to mark a surprising minimal case has been standard English for centuries.",
-      "ipa": "/nɑt ˈivən/",
-      "originalMeaning": "Here it emphasizes totality: she has lost even the basic feeling of hunger itself, the minimum you would expect after missing dinner; the phrase pushes the negation down to the smallest possible degree and finds nothing there.",
-      "synonyms": [
-       "not at all",
-       "not in the least"
-      ],
-      "term": "not even"
-     },
-     {
-      "antonyms": [
-       "still"
-      ],
-      "chinese": "再也（不）；（状态）已经不……了",
-      "examples": [
-       "I do not live in that apartment anymore.",
-       "She does not check her email at night anymore."
-      ],
-      "historicalEvolution": "Anymore is a compound of 'any' and 'more', written as one word in American English for the time sense; its restriction to negative and question contexts in standard usage developed as the word grammaticalized during the modern period.",
-      "ipa": "/ˌɛniˈmɔr/",
-      "originalMeaning": "In a negative sentence, from now or from that point on, a former state no longer holds; here her hunger, which existed before the spill, has stopped because of the mess and the frustration.",
-      "synonyms": [
-       "any longer",
-       "no longer"
-      ],
-      "term": "anymore"
-     }
-    ],
-    "translation": "我现在连饿都不饿了。"
-   },
-   "focus": "not even hungry anymore",
-   "id": "11",
-   "image": "rednote/betty-ep02/11.webp",
-   "ipa": "/aɪm nɑɾ ˈivən ˈhʌŋɡri ˌɛniˈmɔr/",
-   "sourcePanels": [
-    18,
-    19
-   ],
-   "speaker": "Betty",
-   "text": "I'm not even hungry anymore."
-  },
-  {
-   "analysis": {
-    "americanEnglish": {
-     "evidence": [
-      "'be going to' is the everyday American future for a decision made at the moment of speaking, and here the decision is deliberately to do nothing.",
-      "'just' softens and limits the plan — nothing more than sitting — which is a common American minimizing use.",
-      "'this mess' with the near demonstrative 'this' is the natural way to point at a visible, present disaster while talking about it."
-     ],
-     "explanation": "Yes — 'I'm just going to sit here and look at this mess.' is a natural American declaration of giving up for the moment; 'just going to' plus two plain, inactive verbs captures the resigned, do-nothing mood exactly as a native speaker would phrase it after a small disaster.",
-     "status": "american"
-    },
-    "grammar": {
-     "points": [
-      {
-       "excerpt": "sit here and look at this mess",
-       "explanation": "One 'going to' governs both bare infinitives, 'sit' and 'look'; the second verb does not repeat 'to', because the two actions form a single announced plan.",
-       "label": "Shared 'going to' across coordinated verbs"
-      },
-      {
-       "excerpt": "this mess",
-       "explanation": "'this' marks the mess as near, present, and visible to both speaker and viewer, which is stronger and more exasperated than the neutral 'the mess'.",
-       "label": "Demonstrative pointing at the visible mess"
-      },
-      {
-       "excerpt": "just going to",
-       "explanation": "'just' placed before 'going to' limits the whole plan to something small and unimpressive; that limitation is what creates the giving-up tone.",
-       "label": "Minimizing adverb before the future marker"
-      }
-     ],
-     "structure": "Declarative clause: subject contraction 'I'm' + adverb 'just' + future construction 'going to' + coordinated bare verb phrases 'sit here' and 'look at this mess'."
-    },
-    "imagePrompt": "Photorealistic 16:9 photograph, wide shot of a woman sitting on a couch in a living room, chin resting in one hand, staring blankly at a large spilled-food mess on the floor in front of her, doing nothing to clean it, soft natural evening light, no text, no logos, no watermarks, no illustration, no typography.",
-    "naturalSpeechIpa": "/aɪm dʒəs ˈɡənə sɪt hɪr ən lʊk æt ðɪs mɛs/",
-    "pronunciation": {
-     "carefulSpeakerGuide": "I'm JUST GO-ing to SIT here / and LOOK at this MESS",
-     "fastIpa": "/aɪm dʒəs ˈɡənə sɪt hɪr ən lʊk æt ðɪs mɛs/",
-     "fastSpeechFeatures": [
-      "In fluent speech 'going to' reduces to /ˈɡənə/, the well-known 'gonna' reduction, while 'just' loses its final /t/ before it, giving /dʒəs ˈɡənə/.",
-      "'and' reduces to the weak form /ən/ between the two verbs.",
-      "'look at' links smoothly, with the /t/ of 'at' held lightly before 'this'."
-     ],
-     "intonationAndChunking": "I'm just going to SIT here / and look at this MESS ↘ — two thought groups, the second landing with a flat fall on 'mess', the sight she has given up on.",
-     "keyDifference": "Careful delivery pronounces 'going to' as two full words; fluent delivery compresses them to /ˈɡənə/ and weakens 'just' and 'and', so the sentence sounds like one resigned breath.",
-     "slowIpa": "/aɪm dʒʌst ˈɡoʊɪŋ tə sɪt hɪr ənd lʊk æt ðɪs mɛs/"
-    },
-    "terms": [
-     {
-      "antonyms": [
-       "tidiness",
-       "order"
-      ],
-      "chinese": "狼藉；烂摊子；一团糟",
-      "examples": [
-       "The kitchen was a complete mess after the birthday party.",
-       "He made a mess of the presentation and had to redo the slides."
-      ],
-      "historicalEvolution": "Mess entered Middle English from Old French mes, 'a portion of food, a dish', from Latin missus, 'something sent or placed'; the sense shifted from a serving of food to a mixed dish, then to any disordered mixture, and finally to untidiness and trouble in general.",
-      "ipa": "/mɛs/",
-      "originalMeaning": "A dirty, disordered state or the thing causing it; here it names the whole spread of spilled food and sauce on the floor, viewed as one miserable sight to contemplate. The word also extends to difficult situations more generally.",
-      "synonyms": [
-       "disaster area",
-       "wreck",
-       "chaos"
-      ],
-      "term": "mess"
-     },
-     {
-      "antonyms": [
-       "definitely going to deal with"
-      ],
-      "chinese": "就打算；干脆就（摆烂语气）",
-      "examples": [
-       "I am just going to stay home tonight and do nothing.",
-       "She said she was just going to sit on the porch until the rain stopped."
-      ],
-      "historicalEvolution": "The future use of 'going to' developed in early modern English from literal motion toward a purpose, gradually bleaching into a general intention and future marker; the minimizing adverb 'just' in front of it is a later conversational softener.",
-      "ipa": "/dʒʌst ˈɡoʊɪŋ tə/",
-      "originalMeaning": "The future marker 'going to' limited by 'just': the plan is nothing more than the simple action that follows. In this scene it carries a giving-up tone — instead of cleaning, she will simply sit and stare, and that smallness is the point.",
-      "synonyms": [
-       "just gonna",
-       "simply going to",
-       "might as well"
-      ],
-      "term": "just going to"
-     }
-    ],
-    "translation": "我就在这儿坐着，看着这一地狼藉吧。"
-   },
-   "focus": "this mess",
-   "id": "12",
-   "image": "rednote/betty-ep02/12.webp",
-   "ipa": "/aɪm dʒəs ˈɡənə sɪt hɪr ən lʊk æt ðɪs mɛs/",
-   "sourcePanels": [
-    20,
-    21
-   ],
-   "speaker": "Betty",
-   "text": "I'm just going to sit here and look at this mess."
-  }
- ],
- "source": "betty",
- "sourceNote": "原视频 © Betty场景英语练口语 · 小红书",
- "title": "刚打扫完，外卖扣地上了"
+      "speaker": "Betty",
+      "text": "I'm just going to sit here and look at this mess."
+    }
+  ],
+  "source": "betty",
+  "sourceNote": "原视频 © Betty场景英语练口语 · 小红书",
+  "title": "刚打扫完，外卖扣地上了"
 }

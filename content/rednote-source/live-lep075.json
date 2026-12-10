@@ -13,124 +13,167 @@
       "id": "01",
       "text": "Okay, skin...",
       "speaker": "顾客",
-      "ipa": "/oʊˈkeɪ skɪn/",
+      "ipa": "/ˌoʊˈkeɪ ˈskɪn/",
       "image": "rednote/live-lep075/01.webp",
       "sourcePanels": [
         2
       ],
       "focus": "skin",
       "analysis": {
-        "translation": "嗯，皮肤……（那个涂在皮肤上的叫什么来着）",
+        "translation": "好，护肤……",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — trailing off mid-thought ('Okay, skin...') is natural thinking-aloud in American English too; the unfinished fragment honestly shows a speaker organizing her words.",
+          "explanation": "Yes — a natural thinking-aloud fragment while scanning shelves; \"skin\" here is shorthand for the face or complexion section, as in \"skin products.\"",
           "evidence": [
-            "Americans narrate their own word searches exactly like this: 'Okay, so the thing for your skin…'",
-            "The ellipsis is doing the work — she has the concept, not the word."
+            "\"Okay,\" opens a moment of self-directed thinking.",
+            "A trailing single noun like \"skin...\" is how people name a category to themselves while browsing.",
+            "Store signage would say \"Skincare\" or \"Complexion\"; the bare word is fine in speech."
           ]
         },
         "terms": [
           {
             "term": "skin",
-            "chinese": "皮肤",
+            "chinese": "肌肤；底妆（类）",
             "ipa": "/skɪn/",
-            "originalMeaning": "Here just the starting point of her search: the product goes on the skin. In beauty retail, 'skin' anchors a whole vocabulary family — skincare, skin tone, skin type.",
+            "originalMeaning": "The outer covering of the body; in beauty retail, shorthand for products applied to the face's skin, such as skincare or complexion makeup. Here she is looking for face-base products.",
             "synonyms": [
-              "complexion (the face's skin)",
-              "epidermis (technical)"
+              "complexion",
+              "skincare"
             ],
             "antonyms": [],
             "examples": [
-              "Okay, skin... what do they call the stuff you put on it?",
-              "This cream is for dry skin."
+              "The skin section is on the left, next to the cleansers.",
+              "She spends more on skin than on makeup these days."
             ],
-            "historicalEvolution": "Old Norse skinn ('hide, pelt') replaced the native Old English word; the beauty industry's 'skincare' compound is a 20th-century formation."
+            "historicalEvolution": "Skin comes from Old Norse skinn, 'animal hide'; its use as beauty-industry shorthand for skin products is modern."
+          },
+          {
+            "term": "Okay,",
+            "chinese": "好",
+            "ipa": "/oʊˈkeɪ/",
+            "originalMeaning": "Used to start a new step or to collect one's thoughts; here she begins sorting through the products.",
+            "synonyms": [
+              "Alright,",
+              "So,"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Okay, let's see what we need for dinner.",
+              "Okay, first things first: where's the charger?"
+            ],
+            "historicalEvolution": "OK began in 1830s Boston as a jokey abbreviation of \"oll korrect\"; it became a worldwide discourse marker through American English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊˈkeɪ skɪn/",
-          "fastIpa": "/oʊˈkeɪ skɪn/",
-          "carefulSpeakerGuide": "O-KAY / SKIN...",
+          "slowIpa": "/oʊˈkeɪ ˈskɪn/",
+          "fastIpa": "/ˌoʊˈkeɪ ˈskɪn/",
+          "carefulSpeakerGuide": "o-KAY, / SKIN...",
           "fastSpeechFeatures": [
-            "The voice trails off on 'skin' — pitch falls and volume fades into thought."
+            "\"Okay\": the first syllable is light and short, [ˌoʊˈkeɪ].",
+            "\"skin\": unaspirated k after s, [skɪn], drawn out as she trails off."
           ],
-          "intonationAndChunking": "Okay, / skin... — an unfinished thought, left hanging on purpose.",
-          "keyDifference": "A fragment: careful and fluent delivery are the same; the trailing-off is the meaning."
+          "intonationAndChunking": "oKAY, → / SKIN... → — level, trailing tone of someone thinking; focus on \"skin.\"",
+          "keyDifference": "Careful speech gives \"Okay\" two full syllables; casual speech shortens the first and stretches \"skin\" while thinking."
         },
         "grammar": {
-          "structure": "Fragment: discourse marker (Okay) + single noun — an abandoned start, kept as a real utterance.",
+          "structure": "Discourse marker \"Okay,\" + one-word noun fragment \"skin\" left unfinished.",
           "points": [
             {
-              "label": "自言自语式起头",
-              "excerpt": "Okay, skin...",
-              "explanation": "组织语言时把已想到的词先说出来，是真实的口语过程。学习时不必每句都完整——但要知道这是「起头碎片」，正式表达要靠后面的完整句。"
+              "label": "Noun fragment",
+              "excerpt": "skin...",
+              "explanation": "A single noun names the category she is thinking about; the ellipsis shows the thought is incomplete."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a woman at a cosmetics counter thinking hard, looking at rows of makeup bottles, searching for a word, no text.",
-        "naturalSpeechIpa": "/oʊˈkeɪ skɪn/"
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman tourist standing in a bright department-store cosmetics aisle, scanning rows of complexion products with a thoughtful, slightly lost expression, finger on her chin; soft overhead retail lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌoʊˈkeɪ ˈskɪn/"
       }
     },
     {
       "id": "02",
       "text": "What do they even call this thing?",
       "speaker": "顾客",
-      "ipa": "/wʌt də ðeɪ ˈivən kɔl ðɪs θɪŋ/",
+      "ipa": "/ˈwʌɾə ðeɪ ˈivən ˈkɔl ðɪs ˈθɪŋ/",
       "image": "rednote/live-lep075/02.webp",
       "sourcePanels": [
         4
       ],
       "focus": "even call this thing",
       "analysis": {
-        "translation": "这个东西到底叫什么？",
+        "translation": "这东西到底叫什么来着？",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — 'What do they even call this thing?' is the exasperated American formula for a missing word; 'they' means 'people in general, the ones who know'.",
+          "explanation": "Yes — very natural casual American: \"even\" adds exasperation to the question, and generic \"they\" means people in general.",
           "evidence": [
-            "The impersonal 'they' ('What do they call it in English?') is standard for naming questions.",
-            "'Even' adds the frustration of a long search — very conversational American."
+            "\"What do they even call...\" uses emphatic \"even\" to show bafflement, especially common in American speech.",
+            "Generic \"they\" refers to people or the industry at large, not anyone specific.",
+            "\"this thing\" is the usual placeholder for an object you can't name."
           ]
         },
         "terms": [
           {
-            "term": "what do they call…?",
-            "chinese": "（这东西）叫什么？（人们都管它叫什么）",
-            "ipa": "/wʌt də ðeɪ kɔl/",
-            "originalMeaning": "The naming question: not 'what is its name in a dictionary' but 'what's the word people actually use'. The essential survival question for learners.",
+            "term": "even",
+            "chinese": "到底；究竟",
+            "ipa": "/ˈivən/",
+            "originalMeaning": "In questions, adds frustration or disbelief, implying the speaker can't make sense of something at all; here she can't even name the product.",
             "synonyms": [
-              "what's this called?",
-              "what's the word for this?"
+              "exactly",
+              "on earth",
+              "anyway"
             ],
             "antonyms": [],
             "examples": [
-              "What do they even call this thing? — Foundation.",
-              "What do you call the thing that opens bottles?"
+              "What does that word even mean?",
+              "Why are we even having this meeting?"
             ],
-            "historicalEvolution": "'Call' in the naming sense is Old English ceallian's descendant; the impersonal 'they' for 'people in general' is equally old."
+            "historicalEvolution": "Even is Old English efen, 'level, equal'; its emphatic use in questions to express exasperation has grown markedly in recent American speech."
+          },
+          {
+            "term": "What do they call ...?",
+            "chinese": "……叫什么？",
+            "ipa": "/ˈwʌt du ðeɪ ˈkɔl/",
+            "originalMeaning": "A way to ask the usual name of something, with \"they\" meaning people in general; here she asks the English name of a product.",
+            "synonyms": [
+              "What's ... called?",
+              "What's the word for ...?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "What do they call those little sandwiches at tea parties?",
+              "What do they call it when you can't stop yawning?"
+            ],
+            "historicalEvolution": "Call in the sense 'to name' dates to Middle English; generic they for 'people in general' is centuries old."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wʌt du ðeɪ ˈivən kɔl ðɪs θɪŋ/",
-          "fastIpa": "/wʌt də ðeɪ ˈivən kɔl ðɪs θɪŋ/",
-          "carefulSpeakerGuide": "WHAT do they E-ven call this THING",
+          "slowIpa": "/ˈwʌt du ðeɪ ˈivən ˈkɔl ðɪs ˈθɪŋ/",
+          "fastIpa": "/ˈwʌɾə ðeɪ ˈivən ˈkɔl ðɪs ˈθɪŋ/",
+          "carefulSpeakerGuide": "WHAT do they EV-en CALL this THING?",
           "fastSpeechFeatures": [
-            "'do' weakens to /də/; 'even' carries the emotional stress."
+            "\"What do\": t flaps and \"do\" reduces, [ˈwʌɾə].",
+            "\"even\": often [ˈivn̩] with a syllabic n.",
+            "\"this thing\": s and th run together, [ðɪs θɪŋ]."
           ],
-          "intonationAndChunking": "What do they EVEN call this thing? ↗ — the rise of a genuine, slightly desperate question.",
-          "keyDifference": "Fluent speech shrinks 'do' and stresses 'even'; careful speech evens everything out and loses the feeling."
+          "intonationAndChunking": "What do they EVen call this THING? ↘ — one group; peaks on \"even\" and \"thing,\" falling at the end.",
+          "keyDifference": "Careful speech says \"What do\" as two words; fluent speech collapses them into [wʌɾə]."
         },
         "grammar": {
-          "structure": "Wh-question: What + do + they + call + this thing — 'call + object' with the name itself as the answer.",
+          "structure": "Wh-question: \"What\" (object) + auxiliary \"do\" + subject \"they\" + adverb \"even\" + verb \"call\" + object \"this thing.\"",
           "points": [
             {
-              "label": "call 的命名用法",
-              "excerpt": "call this thing",
-              "explanation": "问名称的骨架是 call：What do you call this?（这叫什么）/ It's called foundation（它叫……）。比 What's its name 更地道、更常用。"
+              "label": "Verb with object + complement (call X Y)",
+              "excerpt": "What do they even call this thing",
+              "explanation": "\"Call\" takes an object (\"this thing\") and a name; \"What\" asks for the name, so it moves to the front."
+            },
+            {
+              "label": "Emphatic even in a question",
+              "excerpt": "even call",
+              "explanation": "\"Even\" sits before the main verb and adds exasperation; without it the question is neutral."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a woman holding up a foundation bottle at a makeup counter, asking the saleswoman what it is called, no text.",
-        "naturalSpeechIpa": "/wʌt də ðeɪ ˈivən kɔl ðɪs θɪŋ/"
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a young woman at a cosmetics counter holding up a bottle of liquid foundation and squinting at it in confusion; bright, clean store lighting and blurred shelves behind. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwʌɾə ðeɪ ˈivən ˈkɔl ðɪs ˈθɪŋ/"
       }
     },
     {
@@ -138,7 +181,7 @@
       "text": "Oh honey. This is called foundation.",
       "speaker": "店员",
       "sourceText": "Face paint?",
-      "ipa": "/oʊ ˈhʌni ðɪs ɪz kɔld faʊnˈdeɪʃən/",
+      "ipa": "/oʊ ˈhʌni ðɪsɪz ˈkɔɫd faʊnˈdeɪʃn̩/",
       "image": "rednote/live-lep075/03.webp",
       "sourcePanels": [
         3,
@@ -146,411 +189,472 @@
       ],
       "focus": "foundation",
       "analysis": {
-        "translation": "哎呀亲爱的，这个叫粉底液（foundation）。",
+        "translation": "哎哟亲爱的，这个叫粉底液。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — 'foundation' is the only correct word, and 'Oh honey' is a warm, very American (especially Southern-flavored) softener from a friendly saleswoman. The customer's guess in the original line, 'Face paint?', is the mistake: face paint is the colored paint children wear at parties, never a makeup base.",
+          "explanation": "Yes — characteristically American: a salesclerk calling a stranger \"honey\" is common in parts of the US, especially the South, and \"Oh honey\" adds a gently pitying, amused tone.",
           "evidence": [
-            "Every US cosmetics counter sells 'foundation' — the word is on every bottle.",
-            "'Face paint' in American English means party/Halloween face painting for kids, exactly as the clerk explains next."
+            "\"Oh honey\" from a salesperson is a warm, slightly patronizing American service-counter style.",
+            "\"This is called...\" is the standard way to give the name of something.",
+            "\"foundation\" is the normal American and international term for base makeup."
           ]
         },
         "terms": [
           {
-            "term": "foundation",
-            "chinese": "粉底液；粉底",
-            "ipa": "/faʊnˈdeɪʃən/",
-            "originalMeaning": "The skin-colored base layer of makeup that evens out skin tone — named by metaphor: it is the 'base' everything else is built on, like a building's foundation.",
-            "synonyms": [
-              "base makeup",
-              "foundation makeup"
-            ],
-            "antonyms": [],
-            "examples": [
-              "This is called foundation — face paint is for kids.",
-              "She matched the foundation to her skin tone."
-            ],
-            "historicalEvolution": "From Latin fundare ('to lay a base'); the cosmetics sense is a 20th-century metaphorical extension — the makeup that forms the base layer."
-          },
-          {
             "term": "honey",
-            "chinese": "亲爱的（亲切的称呼）",
+            "chinese": "亲爱的",
             "ipa": "/ˈhʌni/",
-            "originalMeaning": "As an address term, 'honey' (or 'hon') is a warm, slightly maternal way for service staff — especially women — to speak to customers in the US. Tone decides whether it feels sweet or patronizing.",
+            "originalMeaning": "A term of endearment for a loved one, also used by some Americans toward strangers, especially in service jobs; \"Oh honey\" can signal gentle sympathy or amusement at someone's mistake.",
             "synonyms": [
-              "hon",
               "sweetie",
+              "hon",
               "dear"
             ],
             "antonyms": [],
             "examples": [
-              "Oh honey, that color is perfect on you.",
-              "Listen, hon, let me show you the right shade."
+              "\"Can I get you a refill, honey?\" the waitress asked.",
+              "Oh honey, that dress is way too big for you."
             ],
-            "historicalEvolution": "The sweet substance (Old English hunig) became an endearment by the 14th century; its service-industry use is a hallmark of American, especially Southern, hospitality speech."
+            "historicalEvolution": "Honey as a term of endearment goes back to Middle English; its everyday use with strangers is especially associated with American service speech."
+          },
+          {
+            "term": "foundation",
+            "chinese": "粉底（液）",
+            "ipa": "/faʊnˈdeɪʃən/",
+            "originalMeaning": "A skin-colored liquid, cream or powder makeup applied as a base to even out the complexion; literally, the base of a building.",
+            "synonyms": [
+              "base",
+              "foundation makeup"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I need a foundation that's a shade lighter for winter.",
+              "She blended the foundation with a damp sponge."
+            ],
+            "historicalEvolution": "From Latin fundatio, 'a founding'; 'base of a structure' is the older sense, and the cosmetics sense of a base layer dates from the late 1800s or early 1900s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊ ˈhʌni ðɪs ɪz kɔld faʊnˈdeɪʃən/",
-          "fastIpa": "/oʊ ˈhʌni ðɪs ɪz kɔld faʊnˈdeɪʃən/",
-          "carefulSpeakerGuide": "Oh HON-ey / This is called foun-DA-tion",
+          "slowIpa": "/ˈoʊ ˈhʌni ðɪs ɪz ˈkɔld faʊnˈdeɪʃən/",
+          "fastIpa": "/oʊ ˈhʌni ðɪsɪz ˈkɔɫd faʊnˈdeɪʃn̩/",
+          "carefulSpeakerGuide": "OH HON-ey. / THIS is called foun-DA-tion.",
           "fastSpeechFeatures": [
-            "'This is called' runs as one teaching unit — the 'is called' frame stays clear because the new word follows."
+            "\"This is\": linked, [ðɪsɪz].",
+            "\"called\": dark l, [kɔɫd].",
+            "\"foundation\": final syllable reduces to a syllabic n, [faʊnˈdeɪʃn̩]."
           ],
-          "intonationAndChunking": "Oh honey. ↘ / This is called FOUNDATION. ↘ — affection first, then the answer with the new word stressed.",
-          "keyDifference": "Almost no reduction: correction sentences are delivered for clarity."
+          "intonationAndChunking": "OH HONey. ↘ / This is called founDAtion. ↘ — a drawn-out, sympathetic \"Oh honey,\" then a clear fall on the new word.",
+          "keyDifference": "Careful speech keeps \"This is\" apart and says \"-tion\" as [ʃən]; fluent speech links them and reduces the ending to [ʃn̩]."
         },
         "grammar": {
-          "structure": "Interjection (Oh honey) + passive naming: This is called + noun (foundation).",
+          "structure": "Interjection + vocative \"Oh honey.\" + passive clause \"This is called foundation.\"",
           "points": [
             {
-              "label": "is called 命名句式",
+              "label": "Passive with call + name",
               "excerpt": "This is called foundation",
-              "explanation": "介绍名称的万能句：This is called X / It's called X。被动语态省去了「谁这么叫」，重点全在名称本身——学新词时先把这个框架练熟。"
+              "explanation": "\"Be called\" gives the name of something; the bare noun \"foundation\" is the name, so it takes no article."
             },
             {
-              "label": "face paint 为什么错",
-              "excerpt": "foundation",
-              "explanation": "paint 在英语里是「颜料、油漆」，face paint 专指儿童派对、万圣节往脸上画图案的彩绘；化妆品的「底」是 foundation（建筑地基的比喻）。按中文「粉底」逐字拼词就会拼出这种错词。"
+              "label": "Vocative",
+              "excerpt": "Oh honey",
+              "explanation": "\"Honey\" addresses the listener directly; it sets a warm or pitying tone before the correction."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a friendly saleswoman at a cosmetics counter holding up a bottle of foundation, kindly correcting a customer, no text.",
-        "naturalSpeechIpa": "/oʊ ˈhʌni ðɪs ɪz kɔld faʊnˈdeɪʃən/"
+        "imagePrompt": "Photorealistic 16:9 medium shot at a department-store makeup counter: a friendly middle-aged saleswoman smiles indulgently as she holds up a bottle of foundation to a confused young customer; bright, flattering retail lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊ ˈhʌni ðɪsɪz ˈkɔɫd faʊnˈdeɪʃn̩/"
       }
     },
     {
       "id": "04",
       "text": "Face paint is for kids at birthday parties.",
       "speaker": "店员",
-      "ipa": "/feɪs peɪnt ɪz fər kɪdz ət ˈbərθˌdeɪ ˈpɑrtiz/",
+      "ipa": "/ˈfeɪs ˌpeɪnɪz fər ˈkɪdz ət ˈbɜrθdeɪ ˈpɑrɾiz/",
       "image": "rednote/live-lep075/04.webp",
       "sourcePanels": [
         7
       ],
       "focus": "Face paint",
       "analysis": {
-        "translation": "脸彩是小孩子过生日派对时玩的。",
+        "translation": "Face paint 是给小朋友在生日派对上画脸用的。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is the clerk's evidence sentence: in the US, face paint belongs to kids' birthday parties and Halloween, which is why the word can't mean foundation.",
+          "status": "shared",
+          "explanation": "Yes — natural and idiomatic everywhere; \"face paint\" really is what children get at parties and fairs, so the correction is accurate.",
           "evidence": [
-            "American party stores sell 'face paint kits' next to balloons and costumes.",
-            "'X is for…' is the standard way to assign a thing to its proper users."
+            "\"Face paint\" means colored paint for designs on the face, not makeup.",
+            "\"is for kids\" uses \"be for\" to state who something is intended for.",
+            "\"kids at birthday parties\" is the typical setting where Americans would see face painting."
           ]
         },
         "terms": [
           {
             "term": "face paint",
-            "chinese": "脸彩；面部彩绘（儿童派对、万圣节用）",
-            "ipa": "/feɪs peɪnt/",
-            "originalMeaning": "Bright, washable paint for drawing designs on faces — tigers, butterflies, superheroes — at parties and festivals. Never a cosmetic base product.",
+            "chinese": "人体彩绘颜料；画脸颜料",
+            "ipa": "/ˈfeɪs ˌpeɪnt/",
+            "originalMeaning": "Colorful paint used to draw designs on the face, for children's parties, sports fans or costumes; here it is contrasted with everyday makeup.",
             "synonyms": [
-              "face painting colors",
-              "party makeup (for kids)"
+              "face painting",
+              "body paint"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The kids lined up for face paint at the county fair.",
+              "Fans showed up with team colors in face paint."
+            ],
+            "historicalEvolution": "Decorative face painting is ancient; the compound face paint has been used in English since at least the 1800s."
+          },
+          {
+            "term": "be for",
+            "chinese": "是给……用的",
+            "ipa": "/bi fɔr/",
+            "originalMeaning": "To be intended for a certain person or purpose; here it says face paint belongs to kids' parties, not adults' daily makeup.",
+            "synonyms": [
+              "be meant for",
+              "be intended for"
             ],
             "antonyms": [
-              "foundation (the product she actually meant)"
+              "not be meant for"
             ],
             "examples": [
-              "Face paint is for kids at birthday parties, not for covering your skin at work.",
-              "The school fair had a face paint booth."
+              "That table is for staff only.",
+              "These snacks are for the road trip, so don't open them yet."
             ],
-            "historicalEvolution": "A transparent compound (face + paint); the party sense crystallized in the 20th century as children's parties commercialized."
+            "historicalEvolution": "For expressing purpose or intended recipient goes back to Old English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/feɪs peɪnt ɪz fɔr kɪdz æt ˈbərθˌdeɪ ˈpɑrtiz/",
-          "fastIpa": "/feɪs peɪnt ɪz fər kɪdz ət ˈbərθˌdeɪ ˈpɑrtiz/",
-          "carefulSpeakerGuide": "FACE PAINT is for KIDS at BIRTH-day PAR-ties",
+          "slowIpa": "/ˈfeɪs ˌpeɪnt ɪz fɔr ˈkɪdz æt ˈbɜrθˌdeɪ ˈpɑrtiz/",
+          "fastIpa": "/ˈfeɪs ˌpeɪnɪz fər ˈkɪdz ət ˈbɜrθdeɪ ˈpɑrɾiz/",
+          "carefulSpeakerGuide": "FACE paint is for KIDS / at BIRTH-day PAR-ties.",
           "fastSpeechFeatures": [
-            "'for' and 'at' reduce to /fər/ and /ət/ between the content words."
+            "\"paint is\": t after n drops before the vowel, [peɪnɪz].",
+            "\"for\": weak form [fər].",
+            "\"at\": weak form [ət].",
+            "\"parties\": t flaps after r, [ˈpɑrɾiz]."
           ],
-          "intonationAndChunking": "Face paint / is for kids at birthday parties. ↘ — the contrast word 'kids' carries the correction.",
-          "keyDifference": "Fluent speech weakens the two prepositions; careful speech pronounces them fully."
+          "intonationAndChunking": "FACE paint ↗ / is for KIDS / at BIRTHday parties. ↘ — the topic rises, then a dismissive fall; focus on \"kids.\"",
+          "keyDifference": "Careful speech says \"paint is for\" in full; fluent speech gives [peɪnɪz fər] and flaps the t in \"parties.\""
         },
         "grammar": {
-          "structure": "Subject (Face paint) + is for + user group (kids) + occasion phrase (at birthday parties).",
+          "structure": "Single clause: subject \"Face paint\" + \"is\" + prepositional complement \"for kids\" + place adverbial \"at birthday parties.\"",
           "points": [
             {
-              "label": "is for 表用途归属",
+              "label": "Compound noun stress",
+              "excerpt": "Face paint",
+              "explanation": "Noun + noun compound with stress on the first word, as with \"birthday party.\""
+            },
+            {
+              "label": "Simple present for a general statement",
               "excerpt": "is for kids",
-              "explanation": "X is for Y = 「X 是给 Y 用的 / 是为 Y 准备的」：This button is for emergencies。纠正用错词时，先说它「真正是给谁的」是最清楚的讲法。"
+              "explanation": "Present tense states what the product is generally used for, not a single occasion."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a children's birthday party table with bright face paints and brushes, a child with a painted butterfly on her cheek, no text.",
-        "naturalSpeechIpa": "/feɪs peɪnt ɪz fər kɪdz ət ˈbərθˌdeɪ ˈpɑrtiz/"
+        "imagePrompt": "Photorealistic 16:9 medium shot of a cosmetics saleswoman shaking her head with an amused smile while a young customer looks embarrassed; in the soft-focus background through the store window, a child with a painted butterfly face walks by with a balloon; bright natural retail lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈfeɪs ˌpeɪnɪz fər ˈkɪdz ət ˈbɜrθdeɪ ˈpɑrɾiz/"
       }
     },
     {
       "id": "05",
       "text": "What do you call this?",
       "speaker": "顾客",
-      "ipa": "/wʌt də jə kɔl ðɪs/",
+      "ipa": "/ˈwʌɾəjə ˈkɔl ðɪs/",
       "image": "rednote/live-lep075/05.webp",
       "sourcePanels": [
         9
       ],
       "focus": "call this",
       "analysis": {
-        "translation": "这个叫什么？",
+        "translation": "那这个叫什么？",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — having learned the frame, she now asks it directly: 'What do you call this?' is the compact, correct naming question in any variety of English.",
+          "explanation": "Yes — the standard way in any English to ask the name of something you're holding or pointing at.",
           "evidence": [
-            "The direct 'you' version is the one learners should default to.",
-            "Holding the product up supplies the missing context — no extra words needed."
+            "\"What do you call this?\" uses generic \"you\" to ask for the usual name.",
+            "\"this\" points at a product in hand."
           ]
         },
         "terms": [
           {
-            "term": "call",
-            "chinese": "称呼；把……叫做",
-            "ipa": "/kɔl/",
-            "originalMeaning": "In naming questions, 'call' means 'name': What do you call this? = What name do you give this? The answer comes back as 'It's called…'.",
+            "term": "What do you call ...?",
+            "chinese": "……叫什么？",
+            "ipa": "/ˈwʌt du ju ˈkɔl/",
+            "originalMeaning": "A standard question for asking the name of something, with \"you\" meaning people in general.",
             "synonyms": [
-              "name",
-              "term"
+              "What's this called?",
+              "What's the word for this?"
             ],
             "antonyms": [],
             "examples": [
-              "What do you call this? — Concealer.",
-              "What do you call a person who can't sleep? An insomniac."
+              "What do you call the little plastic tip on a shoelace?",
+              "What do you call a baby kangaroo?"
             ],
-            "historicalEvolution": "From Old Norse kalla ('cry out, name'); the naming sense has been central since Middle English."
+            "historicalEvolution": "Call meaning 'to name' dates to Middle English; generic you is long established in English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wʌt du ju kɔl ðɪs/",
-          "fastIpa": "/wʌt də jə kɔl ðɪs/",
-          "carefulSpeakerGuide": "WHAT do you CALL this",
+          "slowIpa": "/ˈwʌt du ju ˈkɔl ðɪs/",
+          "fastIpa": "/ˈwʌɾəjə ˈkɔl ðɪs/",
+          "carefulSpeakerGuide": "WHAT do you CALL this?",
           "fastSpeechFeatures": [
-            "'do you' reduces to /də jə/ in the well-worn question frame."
+            "\"What do you\": collapses to [ˈwʌɾəjə], often spelled \"whaddaya.\"",
+            "\"call this\": l links smoothly into th, [kɔl ðɪs]."
           ],
-          "intonationAndChunking": "What do you call THIS? ↗ — rise on the object being named.",
-          "keyDifference": "The fluent version compresses 'what do you' into two light beats; careful speech gives each word a syllable."
+          "intonationAndChunking": "What do you CALL this? ↘ — one group; focus on \"call,\" with \"this\" low.",
+          "keyDifference": "Careful speech has three words, \"What do you\"; fluent speech fuses them into [wʌɾəjə]."
         },
         "grammar": {
-          "structure": "Wh-question: What + do + you + call + this — the shortest form of the naming question.",
+          "structure": "Wh-question: \"What\" + auxiliary \"do\" + subject \"you\" + verb \"call\" + object \"this.\"",
           "points": [
             {
-              "label": "问名称的最短句式",
-              "excerpt": "What do you call this?",
-              "explanation": "把 What do they call…? 里的 they 换成 you，就是直接问眼前的人。这句加手势（举起物品）可以在全世界任何柜台通用。"
+              "label": "Wh-question with do-support",
+              "excerpt": "What do you call this",
+              "explanation": "\"What\" asks for the name (the complement of \"call\"), so it moves to the front and \"do\" carries the question."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a woman holding up a small makeup tube at a cosmetics counter, asking its name, no text.",
-        "naturalSpeechIpa": "/wʌt də jə kɔl ðɪs/"
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a young woman at a makeup counter holding up a small tube of concealer toward a saleswoman with a curious, questioning look; bright clean store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwʌɾəjə ˈkɔl ðɪs/"
       }
     },
     {
       "id": "06",
       "text": "For hiding the dark circles?",
       "speaker": "顾客",
-      "ipa": "/fər ˈhaɪdɪŋ ðə dɑrk ˈsərkəlz/",
+      "ipa": "/fər ˈhaɪɾɪŋ ðə ˈdɑrk ˈsɜrkəlz/",
       "image": "rednote/live-lep075/06.webp",
       "sourcePanels": [
         10
       ],
       "focus": "dark circles",
       "analysis": {
-        "translation": "就是用来遮黑眼圈的那个？",
+        "translation": "用来遮黑眼圈的那个？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — describing a product by its job ('for hiding the dark circles') is exactly how Americans ask when the name escapes them, and 'dark circles' is the standard term for under-eye shadows.",
+          "status": "shared",
+          "explanation": "Yes — a natural follow-up fragment describing what the product does; \"dark circles\" is the standard term, and Americans would say \"cover\" or \"hide\" equally.",
           "evidence": [
-            "Beauty counters across the US sell 'dark circle' correctors and concealers under that name.",
-            "The 'For + -ing' fragment works as a follow-up question with the product in hand."
+            "\"dark circles\" is the everyday term for shadows under the eyes.",
+            "\"For hiding...\" uses for + -ing to state purpose, normal in speech.",
+            "\"the dark circles\" refers to her own, understood from context; \"under-eye circles\" is also common."
           ]
         },
         "terms": [
           {
             "term": "dark circles",
             "chinese": "黑眼圈",
-            "ipa": "/dɑrk ˈsərkəlz/",
-            "originalMeaning": "The shadowed, bluish skin under the eyes from tiredness, thin skin or genetics — called 'circles' because they arc under each eye.",
+            "ipa": "/ˈdɑrk ˈsɜrkəlz/",
+            "originalMeaning": "Darker skin under the eyes, often from tiredness or genetics; here, what she wants to cover up.",
             "synonyms": [
               "under-eye circles",
-              "eye bags (puffiness, slightly different)"
+              "bags under your eyes"
             ],
             "antonyms": [],
             "examples": [
-              "I need something for hiding the dark circles.",
-              "One night without sleep and the dark circles show."
+              "Three nights of bad sleep left me with dark circles.",
+              "Cold cucumber slices supposedly help with dark circles."
             ],
-            "historicalEvolution": "A descriptive compound that became the beauty industry's standard term in the 20th century; Chinese 黑眼圈 is an independent parallel image."
+            "historicalEvolution": "A descriptive phrase from dark and circle; its use for under-eye shadows is common in modern English and beauty marketing."
+          },
+          {
+            "term": "hide",
+            "chinese": "遮住；掩盖",
+            "ipa": "/haɪd/",
+            "originalMeaning": "To keep something from being seen; in makeup, to cover a blemish or shadow so it isn't visible.",
+            "synonyms": [
+              "cover",
+              "conceal",
+              "mask"
+            ],
+            "antonyms": [
+              "show",
+              "highlight"
+            ],
+            "examples": [
+              "He wore a hat to hide his bad haircut.",
+              "A little green primer can hide redness."
+            ],
+            "historicalEvolution": "Hide is Old English hȳdan, 'to conceal'; the meaning has stayed stable."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/fɔr ˈhaɪdɪŋ ðə dɑrk ˈsərkəlz/",
-          "fastIpa": "/fər ˈhaɪdɪŋ ðə dɑrk ˈsərkəlz/",
-          "carefulSpeakerGuide": "For HID-ing the DARK CIR-cles",
+          "slowIpa": "/fɔr ˈhaɪdɪŋ ðə ˈdɑrk ˈsɜrkəlz/",
+          "fastIpa": "/fər ˈhaɪɾɪŋ ðə ˈdɑrk ˈsɜrkəlz/",
+          "carefulSpeakerGuide": "For HID-ing the DARK CIR-cles?",
           "fastSpeechFeatures": [
-            "'for' reduces to /fər/; 'hiding' flaps its /d/ lightly."
+            "\"For\": weak form [fər].",
+            "\"hiding\": d flaps between vowels, [ˈhaɪɾɪŋ].",
+            "\"circles\": final syllable has a syllabic l, [ˈsɜrkl̩z]."
           ],
-          "intonationAndChunking": "For hiding the dark CIRCLES? ↗ — a fragment with a question rise: 'the one for this job?'",
-          "keyDifference": "Only 'for' weakens; the descriptive phrase stays fully pronounced."
+          "intonationAndChunking": "For HIDing the DARK CIRcles? ↗ — one group rising at the end as a check; focus on \"dark circles.\"",
+          "keyDifference": "Careful speech says \"for\" fully and a clear d in \"hiding\"; fluent speech weakens \"for\" and flaps the d."
         },
         "grammar": {
-          "structure": "Fragment: For + gerund (hiding) + object (the dark circles) — purpose phrase standing alone as a question.",
+          "structure": "Prepositional-phrase fragment: \"For\" + gerund \"hiding\" + object \"the dark circles,\" spoken as a question.",
           "points": [
             {
-              "label": "用功能描述物品",
-              "excerpt": "For hiding the dark circles?",
-              "explanation": "想不起名称时，用 For + 动名词把功能说出来：the one for opening cans（开罐头的那个）。柜台问物的万能迂回句，和 LEP.74 里 the one who uses hands 是同一策略。"
+              "label": "For + gerund for purpose",
+              "excerpt": "For hiding the dark circles",
+              "explanation": "\"For + -ing\" states what a product is used for; \"to hide\" would also work, but \"for hiding\" fits describing a tool's function."
+            },
+            {
+              "label": "Ellipsis of the main clause",
+              "excerpt": "For hiding",
+              "explanation": "The full question \"Is this for hiding...?\" is shortened to the key phrase, as is normal in conversation."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a woman pointing under her eyes at a makeup counter, describing a product by what it hides, no text.",
-        "naturalSpeechIpa": "/fər ˈhaɪdɪŋ ðə dɑrk ˈsərkəlz/"
+        "imagePrompt": "Photorealistic 16:9 close-up of a young woman at a cosmetics counter pointing to the tired shadows under her own eyes while holding a concealer tube, looking at the saleswoman; soft, even store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/fər ˈhaɪɾɪŋ ðə ˈdɑrk ˈsɜrkəlz/"
       }
     },
     {
       "id": "07",
       "text": "It's called concealer.",
       "speaker": "店员",
-      "ipa": "/ɪts kɔld kənˈsilər/",
+      "ipa": "/ɪts ˈkɔl kənˈsilər/",
       "image": "rednote/live-lep075/07.webp",
       "sourcePanels": [
         12
       ],
       "focus": "concealer",
       "analysis": {
-        "translation": "它叫遮瑕膏（concealer）。",
+        "translation": "这个叫遮瑕膏。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'It's called…' plus the product name is the mirror answer to 'What do you call this?', and 'concealer' is the universal cosmetics term.",
+          "explanation": "Yes — the standard name and a natural way to give it; used in the US and elsewhere.",
           "evidence": [
-            "The call/called pair is the standard naming exchange in English.",
-            "'Concealer' is printed on the product category in every US drugstore."
+            "\"concealer\" is the normal cosmetics term, used without an article as a product category.",
+            "\"It's called...\" is the usual short form for naming something."
           ]
         },
         "terms": [
           {
             "term": "concealer",
-            "chinese": "遮瑕膏；遮瑕产品",
+            "chinese": "遮瑕膏",
             "ipa": "/kənˈsilər/",
-            "originalMeaning": "A pigmented cream or stick that hides ('conceals') specific spots — dark circles, blemishes, redness — as opposed to foundation, which covers the whole face.",
+            "originalMeaning": "A thick makeup used to cover dark circles, blemishes or redness; literally, 'something that conceals.'",
             "synonyms": [
-              "cover-up (product, informal)",
-              "corrector (color-correcting type)"
+              "cover-up",
+              "corrector"
             ],
-            "antonyms": [],
+            "antonyms": [
+              "highlighter"
+            ],
             "examples": [
-              "It's called concealer — you dab it just under the eyes.",
-              "Foundation evens everything out; concealer targets the spots."
+              "I dab a little concealer under my eyes before meetings.",
+              "This concealer is too orange for my skin tone."
             ],
-            "historicalEvolution": "From Latin concelare ('hide thoroughly'); the noun 'concealer' for the cosmetic is a 20th-century product word."
+            "historicalEvolution": "From conceal (Latin concelare, 'to hide') + -er; as the name of a makeup product it dates from the mid-1900s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪts kɔld kənˈsilər/",
-          "fastIpa": "/ɪts kɔld kənˈsilər/",
-          "carefulSpeakerGuide": "It's called con-CEAL-er",
+          "slowIpa": "/ɪts ˈkɔld kənˈsilər/",
+          "fastIpa": "/ɪts ˈkɔl kənˈsilər/",
+          "carefulSpeakerGuide": "It's CALLED con-CEAL-er.",
           "fastSpeechFeatures": [
-            "Stress lands on the middle syllable: con-CEAL-er; the final /r/ is rhotic."
+            "\"called concealer\": d drops before k, [kɔl kən-].",
+            "\"concealer\": first syllable reduced, [kən]."
           ],
-          "intonationAndChunking": "It's called CONCEALER. ↘ — the new word gets full stress and a closing fall.",
-          "keyDifference": "A teaching answer: identical in both registers."
+          "intonationAndChunking": "It's called conCEALer. ↘ — one group; focus on the new word.",
+          "keyDifference": "Careful speech keeps the d of \"called\"; fluent speech drops it before \"concealer.\""
         },
         "grammar": {
-          "structure": "It's called + noun — passive naming frame in its shortest form.",
+          "structure": "Passive clause: subject \"It\" + \"'s called\" + name \"concealer.\"",
           "points": [
             {
-              "label": "concealer 与 foundation 的分工",
-              "excerpt": "concealer",
-              "explanation": "concealer 是「点状遮瑕」（黑眼圈、痘印），foundation 是「全脸打底」。词根 conceal = 藏起来，记住这个词根，分工就不会混。"
+              "label": "Passive with call + name",
+              "excerpt": "It's called concealer",
+              "explanation": "\"Be called\" gives the name; \"concealer\" is a mass noun naming a product type, so no article."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a saleswoman holding up a small concealer tube at a bright cosmetics counter, no text.",
-        "naturalSpeechIpa": "/ɪts kɔld kənˈsilər/"
+        "imagePrompt": "Photorealistic 16:9 medium shot of a saleswoman dabbing a small dot of concealer under a young customer's eye at a bright makeup counter, the customer watching in a hand mirror; soft, flattering daylight from a store window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪts ˈkɔl kənˈsilər/"
       }
     },
     {
       "id": "08",
       "text": "Okay — this one I know.",
       "speaker": "顾客",
-      "ipa": "/oʊˈkeɪ ðɪs wʌn aɪ noʊ/",
+      "ipa": "/ˌoʊˈkeɪ ˈðɪs wʌn aɪ ˈnoʊ/",
       "image": "rednote/live-lep075/08.webp",
       "sourcePanels": [
         14
       ],
       "focus": "this one I know",
       "analysis": {
-        "translation": "好——这个我知道。",
+        "translation": "好，这个我知道。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — fronting the object ('this one I know') for emphasis is natural spoken English; it spotlights her one moment of confidence.",
+          "explanation": "Yes — natural everywhere; fronting \"this one\" contrasts it with the items she didn't know.",
           "evidence": [
-            "Object fronting marks contrast: 'This one I know, that one I don't.'",
-            "The dash-pause rhythm is typical of self-commentary while shopping."
+            "\"this one I know\" puts the object first for contrast, common in speech.",
+            "\"Okay\" marks a shift to something she is confident about."
           ]
         },
         "terms": [
           {
             "term": "this one I know",
-            "chinese": "这个我（可）认识；这个我知道",
-            "ipa": "/ðɪs wʌn aɪ noʊ/",
-            "originalMeaning": "A fronted-object declaration of recognition: of all these products, THIS one is familiar. The word order itself carries the pride.",
+            "chinese": "这个我知道",
+            "ipa": "/ˈðɪs wʌn aɪ ˈnoʊ/",
+            "originalMeaning": "Said to claim confidence about one item in a series, contrasting it with others you didn't know.",
             "synonyms": [
-              "I know this one (neutral order)",
-              "this one I've got"
+              "I know this one",
+              "I've got this one"
             ],
             "antonyms": [
-              "this one I don't know"
+              "No idea about this one"
             ],
             "examples": [
-              "Okay — this one I know. Lipstick!",
-              "That street I know; this one I'm not sure about."
+              "The rest of the quiz was hard, but this one I know.",
+              "I can't name most of these birds, but that one I know: it's a cardinal."
             ],
-            "historicalEvolution": "Object topicalization is as old as English itself; modern spoken English keeps it as an emphasis device."
+            "historicalEvolution": "A transparent phrase; fronting an object for contrast is a long-standing feature of English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊˈkeɪ ðɪs wʌn aɪ noʊ/",
-          "fastIpa": "/oʊˈkeɪ ðɪs wʌn aɪ noʊ/",
-          "carefulSpeakerGuide": "O-KAY / THIS one I KNOW",
+          "slowIpa": "/oʊˈkeɪ ˈðɪs wʌn aɪ ˈnoʊ/",
+          "fastIpa": "/ˌoʊˈkeɪ ˈðɪs wʌn aɪ ˈnoʊ/",
+          "carefulSpeakerGuide": "o-KAY / THIS one I KNOW.",
           "fastSpeechFeatures": [
-            "A deliberate pause after 'Okay' mirrors the dash in the caption."
+            "\"this one\": s links into w, [ðɪs wʌn].",
+            "\"one I\": n links into the vowel, [wʌnaɪ]."
           ],
-          "intonationAndChunking": "Okay — / this one I KNOW. ↘ — confidence rises through the sentence and lands on 'know'.",
-          "keyDifference": "No reductions; emphasis is carried by word order and stress."
+          "intonationAndChunking": "oKAY → / THIS one ↘ I KNOW. ↘ — contrastive stress on \"this\"; \"know\" closes with a confident fall.",
+          "keyDifference": "Careful speech separates every word; fluent speech links \"one I\" and puts the main peak on \"this.\""
         },
         "grammar": {
-          "structure": "Fronted object: this one (object) + I know — subject and verb follow the topicalized object.",
+          "structure": "Discourse marker \"Okay\" + clause with fronted object \"this one\" + subject \"I\" + verb \"know.\"",
           "points": [
             {
-              "label": "宾语前置表强调",
+              "label": "Object fronting for contrast",
               "excerpt": "this one I know",
-              "explanation": "把宾语提到句首（this one I know）是为了对比强调：「这个我认识（言下之意别的都不认识）」。口语里合法且常用，别当成语序错误。"
+              "explanation": "Moving the object before the subject highlights it in contrast with the earlier products; \"I know this one\" is neutral."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a woman at a lipstick wall picking up a tube with a confident smile, no text.",
-        "naturalSpeechIpa": "/oʊˈkeɪ ðɪs wʌn aɪ noʊ/"
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman at a cosmetics counter brightening with confidence as she picks up a lipstick, the saleswoman watching with raised eyebrows; bright store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌoʊˈkeɪ ˈðɪs wʌn aɪ ˈnoʊ/"
       }
     },
     {
       "id": "09",
       "text": "Lipstick.",
       "speaker": "顾客",
-      "ipa": "/ˈlɪpˌstɪk/",
+      "ipa": "/ˈlɪpstɪk/",
       "image": "rednote/live-lep075/09.webp",
       "sourcePanels": [
         15
       ],
       "focus": "Lipstick",
       "analysis": {
-        "translation": "口红！",
+        "translation": "口红。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — a triumphant one-word answer is the natural payoff of the naming game, and 'lipstick' is the universal term.",
+          "explanation": "Yes — the standard term everywhere, said alone as an answer.",
           "evidence": [
-            "Naming the product alone, with a check mark from the clerk, completes the exchange.",
-            "No article is needed when simply naming what's in your hand."
+            "\"Lipstick\" is the universal English name for the product.",
+            "A one-word answer is natural after \"this one I know.\""
           ]
         },
         "terms": [
@@ -558,174 +662,187 @@
             "term": "lipstick",
             "chinese": "口红",
             "ipa": "/ˈlɪpˌstɪk/",
-            "originalMeaning": "Colored cosmetic in stick form for the lips — a transparent compound: lip + stick, the shape giving the name.",
+            "originalMeaning": "Colored cosmetic in stick form applied to the lips; also used for lip color in general.",
             "synonyms": [
-              "lip color (product-line term)"
+              "lip color"
             ],
-            "antonyms": [
-              "lip balm (no color)",
-              "lip gloss (sheer shine)"
-            ],
+            "antonyms": [],
             "examples": [
-              "Lipstick. — Yes! You got one right.",
-              "She reapplied her lipstick after lunch."
+              "She keeps a red lipstick in her bag for nights out.",
+              "There's lipstick on your coffee cup."
             ],
-            "historicalEvolution": "A 19th-century compound; the push-up tube format in the early 1900s made 'lipstick' an everyday word worldwide."
+            "historicalEvolution": "A compound of lip and stick, recorded from the late 1800s, when lip color in stick form became commercially available."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ˈlɪpˌstɪk/",
-          "fastIpa": "/ˈlɪpˌstɪk/",
-          "carefulSpeakerGuide": "LIP-stick",
+          "fastIpa": "/ˈlɪpstɪk/",
+          "carefulSpeakerGuide": "LIP-stick.",
           "fastSpeechFeatures": [
-            "The /p/ is unreleased before /st/; stress on the first syllable."
+            "\"Lipstick\": p is unreleased before s, [lɪp̚stɪk].",
+            "\"-stick\": unaspirated t after s."
           ],
-          "intonationAndChunking": "LIPSTICK! ↗ — a small victory shout.",
-          "keyDifference": "One word; no contrast."
+          "intonationAndChunking": "LIPstick. ↘ — one group, a confident fall; stress on the first syllable.",
+          "keyDifference": "Careful speech gives \"stick\" a secondary stress; fluent speech makes it lighter and leaves the p unreleased."
         },
         "grammar": {
-          "structure": "Bare noun as a complete answer — the product name alone.",
+          "structure": "One-word noun answer.",
           "points": [
             {
-              "label": "名词单独成答",
-              "excerpt": "Lipstick.",
-              "explanation": "在「这叫什么」的问答里，直接报出名称就是完整回答，不用补 It's a lipstick。语境已经把句子撑起来了。"
+              "label": "Compound noun stress",
+              "excerpt": "Lipstick",
+              "explanation": "A noun + noun compound written as one word, stressed on the first part."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a woman triumphantly holding up a lipstick at a cosmetics counter, no text.",
-        "naturalSpeechIpa": "/ˈlɪpˌstɪk/"
+        "imagePrompt": "Photorealistic 16:9 close-up of a young woman at a makeup counter holding up an open red lipstick with a proud smile, the saleswoman blurred in the foreground; warm, bright retail lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlɪpstɪk/"
       }
     },
     {
       "id": "10",
       "text": "Yes!",
       "speaker": "店员",
-      "ipa": "/jɛs/",
+      "ipa": "/ˈjɛs/",
       "image": "rednote/live-lep075/10.webp",
       "sourcePanels": [
         17
       ],
       "focus": "Yes",
       "analysis": {
-        "translation": "对啦！",
+        "translation": "对！",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — the clerk's applauding 'Yes!' is encouragement, not information: the standard cheer for a learner's small win.",
+          "explanation": "Yes — an enthusiastic one-word confirmation, natural in every variety of English.",
           "evidence": [
-            "Teachers and clerks reward correct answers with an enthusiastic 'Yes!'.",
-            "The rising, lengthened delivery distinguishes praise from plain agreement."
+            "\"Yes!\" with exclamation confirms the answer and praises it.",
+            "Americans might also say \"You got it!\" or \"That's right!\""
           ]
         },
         "terms": [
           {
-            "term": "yes",
-            "chinese": "对！（喝彩式的肯定）",
+            "term": "Yes!",
+            "chinese": "对！没错！",
             "ipa": "/jɛs/",
-            "originalMeaning": "Beyond agreement: as an exclamation it celebrates — 'Yes! You got it.' The formal counterpart of casual 'yeah', chosen here for emphasis.",
+            "originalMeaning": "Said emphatically to confirm a right answer or to celebrate success; here the clerk approves the customer's answer.",
             "synonyms": [
-              "exactly",
-              "that's it",
-              "you got it"
+              "You got it!",
+              "That's right!",
+              "Correct!"
             ],
             "antonyms": [
-              "no",
-              "not quite"
+              "Nope!",
+              "Not quite."
             ],
             "examples": [
-              "Lipstick. — Yes! Finally!",
-              "Yes! That's the word."
+              "\"Is it the blue one?\" \"Yes! Finally!\"",
+              "Yes! We got the tickets!"
             ],
-            "historicalEvolution": "Old English gēse ('yes, so be it'); its use as a cheer is a modern, sports-and-classroom extension."
+            "historicalEvolution": "Yes is Old English gēse; its use as a triumphant exclamation is a modern intensification of the ordinary reply."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/jɛs/",
-          "fastIpa": "/jɛs/",
-          "carefulSpeakerGuide": "YES",
+          "slowIpa": "/ˈjɛs/",
+          "fastIpa": "/ˈjɛs/",
+          "carefulSpeakerGuide": "YES!",
           "fastSpeechFeatures": [
-            "Lengthened and bright — praise stretches the vowel."
+            "\"Yes!\": the vowel is lengthened and the s held for emphasis, [jɛːs]."
           ],
-          "intonationAndChunking": "YES! ↗ — pure encouragement.",
-          "keyDifference": "None; tone is everything."
+          "intonationAndChunking": "YES! ↘ — a high, sharp fall; the whole word is the focus.",
+          "keyDifference": "There is little difference; enthusiastic delivery stretches the vowel and pitch."
         },
         "grammar": {
-          "structure": "One-word exclamation functioning as praise for the previous answer.",
+          "structure": "One-word affirmative reply.",
           "points": [
             {
-              "label": "Yes 与 Yeah 的场合差",
+              "label": "Sentence word",
               "excerpt": "Yes!",
-              "explanation": "平时随口肯定用 Yeah；要刻意强调、鼓励、喝彩时反而用更「正式」的 Yes!——正式程度在这里变成了情绪强度。"
+              "explanation": "\"Yes\" stands for a whole clause (\"Yes, that's right\"); the exclamation shows enthusiasm."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a saleswoman clapping with delight at a cosmetics counter as her customer names a product correctly, no text.",
-        "naturalSpeechIpa": "/jɛs/"
+        "imagePrompt": "Photorealistic 16:9 medium shot of a cheerful saleswoman at a cosmetics counter clapping once and smiling broadly at a young customer holding a lipstick; bright store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈjɛs/"
       }
     },
     {
       "id": "11",
       "text": "Yeah. Dust for your face.",
       "speaker": "顾客",
-      "ipa": "/jæ dʌst fər jər feɪs/",
+      "ipa": "/ˈjæ ˈdʌs fər jər ˈfeɪs/",
       "image": "rednote/live-lep075/11.webp",
       "sourcePanels": [
         21
       ],
       "focus": "Dust for your face",
       "analysis": {
-        "translation": "对啊，就是扑在脸上的粉嘛。",
+        "translation": "对了，还有给脸用的粉。",
         "americanEnglish": {
-          "status": "shared",
-          "explanation": "Yes — as a description her logic is clear ('dust for your face' does describe powder), which is exactly the joke: a sensible description is still not the word. Native speakers coin such descriptions too when a name escapes them.",
+          "status": "not_american",
+          "explanation": "No — \"dust for your face\" is a learner's improvised description, not what anyone calls the product; Americans say \"powder,\" \"face powder\" or \"setting powder.\"",
           "evidence": [
-            "Descriptive coinages ('face dust') are understood by listeners even though they aren't the term.",
-            "Her doubled-down explanation shows the universal learner move: defend the description, not the word."
+            "\"dust\" suggests dirt or household dust, so applying it to makeup sounds odd and slightly funny.",
+            "The idiomatic product names are \"powder,\" \"face powder\" and \"setting powder.\"",
+            "\"Yeah.\" as a lead-in to the next item is natural casual speech."
           ]
         },
         "terms": [
           {
             "term": "dust",
-            "chinese": "粉末；灰尘（此处被借来指散粉）",
+            "chinese": "灰尘；粉末",
             "ipa": "/dʌst/",
-            "originalMeaning": "Fine dry powder — on furniture it's dirt; as a verb ('dust the cake with sugar') it means sprinkle lightly. Her coinage borrows the powder sense, but 'face dust' is not a product name.",
+            "originalMeaning": "Fine dry particles, usually dirt in the air or on surfaces; here she uses it, unidiomatically, for loose face powder.",
             "synonyms": [
-              "powder (the correct product word)",
-              "fine particles"
+              "powder",
+              "particles"
             ],
-            "antonyms": [
-              "liquid",
-              "cream"
-            ],
+            "antonyms": [],
             "examples": [
-              "Yeah — dust for your face. (Her invention; the word is 'powder'.)",
-              "Dust the top with cocoa before serving."
+              "There's a layer of dust on top of the bookshelf.",
+              "Chalk dust got all over my black jeans."
             ],
-            "historicalEvolution": "Old English dūst; the verb 'to dust' (sprinkle or remove dust) is a later, famously two-faced development — it can add or remove powder depending on context."
+            "historicalEvolution": "Dust is Old English dūst; its core meaning of fine dry particles has been stable for over a thousand years."
+          },
+          {
+            "term": "face powder",
+            "chinese": "蜜粉；散粉",
+            "ipa": "/ˈfeɪs ˌpaʊdər/",
+            "originalMeaning": "Fine cosmetic powder brushed on the face to reduce shine or set makeup; the correct term for what she describes.",
+            "synonyms": [
+              "setting powder",
+              "powder"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A little face powder keeps my forehead from getting shiny.",
+              "She dusted on some face powder before the photos."
+            ],
+            "historicalEvolution": "Cosmetic face powders are ancient; the English compound face powder is recorded from the 1800s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/jæ dʌst fɔr jɔr feɪs/",
-          "fastIpa": "/jæ dʌst fər jər feɪs/",
-          "carefulSpeakerGuide": "YEAH / DUST for your FACE",
+          "slowIpa": "/ˈjæ ˈdʌst fɔr jʊr ˈfeɪs/",
+          "fastIpa": "/ˈjæ ˈdʌs fər jər ˈfeɪs/",
+          "carefulSpeakerGuide": "YEAH. / DUST for your FACE.",
           "fastSpeechFeatures": [
-            "'for your' reduces to /fər jər/ — the description rushes out in one breath."
+            "\"dust for\": the t drops between s and f, [dʌs fər].",
+            "\"for your\": both weaken, [fər jər]."
           ],
-          "intonationAndChunking": "Yeah. ↘ / Dust for your face. ↘ — deadpan confidence: she believes her own coinage.",
-          "keyDifference": "Fluent speech shrinks 'for your'; the invented phrase itself is pronounced with total (misplaced) confidence."
+          "intonationAndChunking": "YEAH. ↘ / DUST for your FACE. ↘ — focus on \"dust\" and \"face.\"",
+          "keyDifference": "Careful speech keeps the t in \"dust\" and full \"for your\"; fluent speech drops the t and reduces both to [fər jər]."
         },
         "grammar": {
-          "structure": "Yeah + noun phrase (Dust for your face) — a descriptive definition offered as if it were the name.",
+          "structure": "Response word \"Yeah.\" + noun-phrase fragment \"Dust\" + prepositional modifier \"for your face.\"",
           "points": [
             {
-              "label": "描述 ≠ 名称",
+              "label": "Noun phrase with a purpose modifier",
               "excerpt": "Dust for your face",
-              "explanation": "dust for your face 把散粉的样子说得很准，但英语里这个产品叫 powder。学词汇时要分清：描述能帮人猜到，名称才能让人买到——这正是本集反复在教的事。"
+              "explanation": "\"for your face\" says what the dust is used on, an improvised description in place of the product name."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a customer earnestly explaining her invented word for face powder at a cosmetics counter, no text.",
-        "naturalSpeechIpa": "/jæ dʌst fər jər feɪs/"
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman at a makeup counter holding up a compact of loose face powder and miming brushing it onto her cheek, with a hesitant grin, while the saleswoman watches; bright retail lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈjæ ˈdʌs fər jər ˈfeɪs/"
       }
     },
     {
@@ -733,7 +850,7 @@
       "text": "This is called powder.",
       "speaker": "店员",
       "sourceText": "And this is... face dust?",
-      "ipa": "/ðɪs ɪz kɔld ˈpaʊdər/",
+      "ipa": "/ðɪsɪz ˈkɔl ˈpaʊdər/",
       "image": "rednote/live-lep075/12.webp",
       "sourcePanels": [
         19,
@@ -742,143 +859,138 @@
       ],
       "focus": "powder",
       "analysis": {
-        "translation": "这个叫散粉（powder）。",
+        "translation": "这个叫蜜粉。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'powder' is the product word (face powder), and the correction follows the episode's ritual: the wrong coinage first ('face dust', with the clerk echoing it in disbelief), then 'This is called powder.' Note 'dust' misleads because its home meaning is dirt — nobody sells 'dust' for faces.",
+          "explanation": "Yes — natural everywhere; \"powder\" is the usual short name, with \"face powder\" or \"setting powder\" when more precision is needed.",
           "evidence": [
-            "US counters sell 'face powder', 'setting powder', 'loose powder' — never 'face dust'.",
-            "'Dust' in a beauty context survives only as a verb: 'dust powder over the face'."
+            "\"powder\" alone is understood as face powder at a makeup counter.",
+            "\"This is called...\" is the standard way to give a name."
           ]
         },
         "terms": [
           {
             "term": "powder",
-            "chinese": "散粉；蜜粉（定妆用）",
+            "chinese": "粉；蜜粉",
             "ipa": "/ˈpaʊdər/",
-            "originalMeaning": "In makeup: the fine, dry cosmetic dusted over foundation to set it and cut shine. 'Powder' is the mass word for any finely ground substance — the product takes the general word as its name.",
+            "originalMeaning": "Any substance in fine dry particles; in makeup, face powder used to set foundation and reduce shine.",
             "synonyms": [
               "face powder",
-              "setting powder",
-              "loose powder"
+              "setting powder"
             ],
-            "antonyms": [
-              "liquid foundation",
-              "cream"
-            ],
+            "antonyms": [],
             "examples": [
-              "This is called powder — you dust it on with a big brush.",
-              "A little powder will take the shine off."
+              "I always carry a compact of powder for touch-ups.",
+              "Use a big fluffy brush to apply the powder lightly."
             ],
-            "historicalEvolution": "From Latin pulvis ('dust') via Old French poudre; gunpowder, baking powder and face powder are all children of the same word."
+            "historicalEvolution": "From Old French poudre, from Latin pulvis, 'dust'; the cosmetic sense has existed since the late Middle Ages."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðɪs ɪz kɔld ˈpaʊdər/",
-          "fastIpa": "/ðɪs ɪz kɔld ˈpaʊdər/",
-          "carefulSpeakerGuide": "This is called POW-der",
+          "slowIpa": "/ðɪs ɪz ˈkɔld ˈpaʊdər/",
+          "fastIpa": "/ðɪsɪz ˈkɔl ˈpaʊdər/",
+          "carefulSpeakerGuide": "THIS is called POW-der.",
           "fastSpeechFeatures": [
-            "The diphthong /aʊ/ in 'powder' is full and clear — the teaching word is never reduced."
+            "\"This is\": linked, [ðɪsɪz].",
+            "\"called powder\": d drops before p, [kɔl ˈpaʊdər]."
           ],
-          "intonationAndChunking": "This is called POWDER. ↘ — same ritual cadence as the foundation correction.",
-          "keyDifference": "None; corrections are pronounced at full clarity."
+          "intonationAndChunking": "This is called POWder. ↘ — one group; focus on the correct word.",
+          "keyDifference": "Careful speech keeps the d of \"called\" and separates \"This is\"; fluent speech links and drops."
         },
         "grammar": {
-          "structure": "This is called + noun (powder) — the naming frame, third use in this episode.",
+          "structure": "Passive clause: subject \"This\" + \"is called\" + name \"powder.\"",
           "points": [
             {
-              "label": "为什么不能说 face dust",
-              "excerpt": "powder",
-              "explanation": "dust 的核心义是「灰尘、脏粉末」，face dust 听起来像「脸上的灰」；而 powder 本身就是「细粉末」的通称，美妆产品直接拿它当名：face powder / loose powder。选词时要查这个词在母语者耳朵里的第一联想。"
+              "label": "Passive with call + name",
+              "excerpt": "This is called powder",
+              "explanation": "\"Be called\" introduces a name; \"powder\" is a mass noun used as the product category, so no article."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a saleswoman presenting a round compact of face powder to a customer at a cosmetics counter, no text.",
-        "naturalSpeechIpa": "/ðɪs ɪz kɔld ˈpaʊdər/"
+        "imagePrompt": "Photorealistic 16:9 medium shot of a saleswoman at a cosmetics counter lightly tapping a fluffy brush into a pot of loose face powder while showing a young customer; soft, bright natural light from a store window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðɪsɪz ˈkɔl ˈpaʊdər/"
       }
     },
     {
       "id": "13",
       "text": "Okay, okay.",
       "speaker": "顾客",
-      "ipa": "/oʊˈkeɪ oʊˈkeɪ/",
+      "ipa": "/ˌoʊˈkeɪ oʊˈkeɪ/",
       "image": "rednote/live-lep075/13.webp",
       "sourcePanels": [
         24
       ],
       "focus": "Okay, okay",
       "analysis": {
-        "translation": "好好好（知道啦）。",
+        "translation": "好，好。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a doubled 'Okay, okay' is the good-humored surrender in American English: 'I get it, I get it' — used when a joke or correction has landed.",
+          "status": "shared",
+          "explanation": "Yes — doubling \"okay\" to show you're taking information in is natural everywhere.",
           "evidence": [
-            "Doubling softens 'okay' from agreement into playful concession.",
-            "It often pairs with a laugh or a wave — exactly her reaction here."
+            "Repeated \"Okay, okay\" signals 'I get it, let me process this.'",
+            "Depending on tone, it can also mean 'all right, stop, I understand.'"
           ]
         },
         "terms": [
           {
             "term": "okay, okay",
-            "chinese": "好好好；知道啦知道啦",
+            "chinese": "好好好；行行行",
             "ipa": "/oʊˈkeɪ oʊˈkeɪ/",
-            "originalMeaning": "The repeated form signals cheerful surrender: your point is made, no more correcting needed. Single 'okay' agrees; doubled 'okay' concedes with a smile.",
+            "originalMeaning": "A doubled \"okay\" showing the speaker accepts or is absorbing what was said, sometimes with mild impatience; here she is taking in the new words.",
             "synonyms": [
-              "alright, alright",
-              "I get it, I get it"
+              "all right, all right",
+              "got it, got it"
             ],
-            "antonyms": [
-              "no, wait (resisting)"
-            ],
+            "antonyms": [],
             "examples": [
-              "Okay, okay — powder, not face dust!",
-              "Okay, okay, I'll stop teasing you."
+              "Okay, okay, I'll call her back tonight.",
+              "Okay, okay, I get it, you were right."
             ],
-            "historicalEvolution": "'Okay' (from the 1839 Boston abbreviation fad 'O.K.' for 'oll korrect') is America's most exported word; doubling it for concession is a spoken rhythm device."
+            "historicalEvolution": "OK began as an 1830s American abbreviation of \"oll korrect\"; repeating it for emphasis is ordinary conversational doubling."
           }
         ],
         "pronunciation": {
           "slowIpa": "/oʊˈkeɪ oʊˈkeɪ/",
-          "fastIpa": "/oʊˈkeɪ oʊˈkeɪ/",
-          "carefulSpeakerGuide": "O-KAY / O-KAY",
+          "fastIpa": "/ˌoʊˈkeɪ oʊˈkeɪ/",
+          "carefulSpeakerGuide": "o-KAY, / o-KAY.",
           "fastSpeechFeatures": [
-            "Second 'okay' is lighter and faster than the first — a fading concession."
+            "\"Okay, okay\": the two words link, [oʊˈkeɪ‿oʊˈkeɪ], with the first syllable of each light."
           ],
-          "intonationAndChunking": "Okay, ↗ okay. ↘ — rise then fall: protest melting into acceptance.",
-          "keyDifference": "No reductions; the doubling and the melody carry the meaning."
+          "intonationAndChunking": "oKAY, ↗ / oKAY. ↘ — a rise then a fall; the second \"okay\" closes the thought.",
+          "keyDifference": "Careful speech pauses between the two; fluent speech runs them together with the second falling."
         },
         "grammar": {
-          "structure": "Repeated discourse marker as a complete utterance of concession.",
+          "structure": "Repeated discourse marker \"Okay, okay.\"",
           "points": [
             {
-              "label": "重复即语气",
+              "label": "Reduplication for emphasis",
               "excerpt": "Okay, okay",
-              "explanation": "英语里重复一个词常常改变语气：Okay, okay（投降）、Fine, fine（不耐烦地答应）、Sure, sure（敷衍）。听的时候要听出重复背后的情绪。"
+              "explanation": "Repeating the word intensifies acknowledgment; a single \"okay\" would sound more neutral."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a laughing woman waving both hands in playful surrender at a cosmetics counter, no text.",
-        "naturalSpeechIpa": "/oʊˈkeɪ oʊˈkeɪ/"
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman at a cosmetics counter nodding rapidly with her eyes on four products laid out in front of her, mentally memorizing them; bright store lighting, the saleswoman blurred nearby. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌoʊˈkeɪ oʊˈkeɪ/"
       }
     },
     {
       "id": "14",
       "text": "Foundation, concealer, lipstick, powder.",
       "speaker": "顾客",
-      "ipa": "/faʊnˈdeɪʃən kənˈsilər ˈlɪpˌstɪk ˈpaʊdər/",
+      "ipa": "/faʊnˈdeɪʃn̩ kənˈsilər ˈlɪpstɪk ˈpaʊdər/",
       "image": "rednote/live-lep075/14.webp",
       "sourcePanels": [
         26
       ],
       "focus": "Foundation, concealer, lipstick, powder",
       "analysis": {
-        "translation": "粉底液、遮瑕膏、口红、散粉（我都学会了）。",
+        "translation": "粉底液、遮瑕、口红、蜜粉。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — reciting a new vocabulary list aloud, item by item, is how learners everywhere seal a lesson; the four words are the episode's correct product names in teaching order.",
+          "explanation": "Yes — the four standard product names, said as a list to memorize them; correct in American and other English.",
           "evidence": [
-            "The list deliberately pairs the two corrected words (foundation, powder) with the two she got or was given (concealer, lipstick).",
-            "List intonation — each item slightly rising until the last falls — is standard."
+            "All four are the normal everyday names for these cosmetics.",
+            "Listing bare nouns is how people rehearse new vocabulary aloud."
           ]
         },
         "terms": [
@@ -886,97 +998,81 @@
             "term": "foundation",
             "chinese": "粉底液",
             "ipa": "/faʊnˈdeɪʃən/",
-            "originalMeaning": "The base layer of makeup that evens skin tone — the word she first missed as 'face paint'.",
+            "originalMeaning": "Skin-toned base makeup that evens out the complexion; literally, the base of a building.",
             "synonyms": [
-              "base makeup"
+              "base"
             ],
             "antonyms": [],
             "examples": [
-              "Foundation first, then concealer.",
-              "This foundation matches my skin perfectly."
+              "Her foundation matched her skin perfectly.",
+              "I only wear foundation for weddings and job interviews."
             ],
-            "historicalEvolution": "Latin fundare ('lay a base') — the building metaphor transferred to makeup in the 20th century."
+            "historicalEvolution": "From Latin fundatio, 'a founding'; the makeup sense of a base layer dates from around the early 1900s."
           },
           {
             "term": "concealer",
             "chinese": "遮瑕膏",
             "ipa": "/kənˈsilər/",
-            "originalMeaning": "The spot-hider for dark circles and blemishes — from 'conceal', to hide.",
+            "originalMeaning": "Thick makeup that covers blemishes, redness or dark circles.",
             "synonyms": [
-              "cover-up (informal)"
+              "cover-up",
+              "corrector"
             ],
             "antonyms": [],
             "examples": [
-              "Concealer goes under the eyes.",
-              "Just a dot of concealer on the spot."
+              "A good concealer can hide a pimple completely.",
+              "Pat the concealer in with your ring finger."
             ],
-            "historicalEvolution": "Latin concelare ('hide thoroughly'); the cosmetic noun is a 20th-century product word."
-          },
-          {
-            "term": "lipstick",
-            "chinese": "口红",
-            "ipa": "/ˈlɪpˌstɪk/",
-            "originalMeaning": "Lip color in stick form — the one word she knew on sight.",
-            "synonyms": [
-              "lip color"
-            ],
-            "antonyms": [
-              "lip balm"
-            ],
-            "examples": [
-              "Lipstick was the only one she got right away.",
-              "A red lipstick for the evening."
-            ],
-            "historicalEvolution": "A transparent 19th-century compound, lip + stick, popularized by the swivel tube."
+            "historicalEvolution": "From conceal + -er; the cosmetic product name dates from the mid-1900s."
           },
           {
             "term": "powder",
-            "chinese": "散粉",
+            "chinese": "蜜粉",
             "ipa": "/ˈpaʊdər/",
-            "originalMeaning": "The setting powder she called 'face dust' — fine dry particles dusted over makeup.",
+            "originalMeaning": "In makeup, fine face powder used to set foundation and reduce shine; generally, any fine dry particles.",
             "synonyms": [
               "face powder",
               "setting powder"
             ],
-            "antonyms": [
-              "liquid foundation"
-            ],
+            "antonyms": [],
             "examples": [
-              "Powder sets the foundation.",
-              "Loose powder with a big brush."
+              "A light layer of powder keeps your makeup in place all day.",
+              "She swept powder across her nose before the interview."
             ],
-            "historicalEvolution": "From Latin pulvis via French poudre — the same root as 'pulverize'."
+            "historicalEvolution": "From Old French poudre, from Latin pulvis, 'dust'."
           }
         ],
         "pronunciation": {
           "slowIpa": "/faʊnˈdeɪʃən kənˈsilər ˈlɪpˌstɪk ˈpaʊdər/",
-          "fastIpa": "/faʊnˈdeɪʃən kənˈsilər ˈlɪpˌstɪk ˈpaʊdər/",
-          "carefulSpeakerGuide": "Foun-DA-tion / con-CEAL-er / LIP-stick / POW-der",
+          "fastIpa": "/faʊnˈdeɪʃn̩ kənˈsilər ˈlɪpstɪk ˈpaʊdər/",
+          "carefulSpeakerGuide": "foun-DA-tion, / con-CEAL-er, / LIP-stick, / POW-der.",
           "fastSpeechFeatures": [
-            "Each list item is its own beat; no reductions inside the words being memorized."
+            "\"foundation\": final syllable becomes a syllabic n, [ʃn̩].",
+            "\"concealer\": first syllable reduced to [kən].",
+            "\"lipstick\": p unreleased before s."
           ],
-          "intonationAndChunking": "Foundation ↗, concealer ↗, lipstick ↗, powder ↘ — classic list melody: rises, then a closing fall.",
-          "keyDifference": "Recitation is careful speech by nature; the two versions coincide."
+          "intonationAndChunking": "founDAtion, ↗ / conCEALer, ↗ / LIPstick, ↗ / POWder. ↘ — list intonation: rises on each item, a fall on the last.",
+          "keyDifference": "Careful speech says each word slowly with full vowels; fluent recitation reduces the unstressed syllables, as in [faʊnˈdeɪʃn̩]."
         },
         "grammar": {
-          "structure": "Noun list as a complete utterance — a recitation, not a sentence.",
+          "structure": "List of four bare nouns separated by commas, with no verb.",
           "points": [
             {
-              "label": "清单语调",
-              "excerpt": "Foundation, concealer, lipstick, powder.",
-              "explanation": "朗读清单时前面各项微微上扬、最后一项下沉，表示「列完了」。这个语调模式在点单、报名字、背单词时都通用。"
+              "label": "Asyndetic list",
+              "excerpt": "Foundation, concealer, lipstick, powder",
+              "explanation": "Items are listed without \"and,\" which suits rehearsing words one by one; adding \"and\" before the last would sound like a finished list."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a proud customer at a cosmetics counter reciting the names of four products laid out in front of her, no text.",
-        "naturalSpeechIpa": "/faʊnˈdeɪʃən kənˈsilər ˈlɪpˌstɪk ˈpaʊdər/"
+        "imagePrompt": "Photorealistic 16:9 overhead-angled medium shot of a young woman at a cosmetics counter touching four products in a row (a foundation bottle, a concealer tube, a lipstick and a powder compact) as she recites them, the saleswoman watching; bright, clean store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/faʊnˈdeɪʃn̩ kənˈsilər ˈlɪpstɪk ˈpaʊdər/"
       }
     },
     {
       "id": "15",
       "text": "How did I do?",
       "speaker": "顾客",
-      "ipa": "/haʊ dɪd aɪ du/",
+      "ipa": "/ˈhaʊ dɪɾaɪ ˈdu/",
       "image": "rednote/live-lep075/15.webp",
       "sourcePanels": [
         27
@@ -985,60 +1081,60 @@
       "analysis": {
         "translation": "我表现得怎么样？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'How did I do?' is the standard American request for a verdict on your own performance, from job interviews to karaoke.",
+          "status": "shared",
+          "explanation": "Yes — the standard, natural way in any English to ask for feedback on how you performed.",
           "evidence": [
-            "The question invites evaluation, not information — she wants praise or a grade.",
-            "It follows a performance (here, the recitation) as naturally as a bow."
+            "\"How did I do?\" uses \"do\" to mean 'perform' on a test or task.",
+            "Simple past refers to the attempt just completed."
           ]
         },
         "terms": [
           {
-            "term": "how did I do?",
-            "chinese": "我做得怎么样？我表现如何？",
-            "ipa": "/haʊ dɪd aɪ du/",
-            "originalMeaning": "The performance-review question: 'do' stands for whatever you just performed. The expected answers are verdicts: 'Great!', 'Pretty impressive.'",
+            "term": "How did I do?",
+            "chinese": "我表现得怎么样？",
+            "ipa": "/ˈhaʊ dɪd aɪ ˈdu/",
+            "originalMeaning": "A question asking for feedback on your performance in a test, task or attempt just finished.",
             "synonyms": [
-              "how was that?",
-              "did I do okay?"
+              "How was that?",
+              "Did I get it right?"
             ],
             "antonyms": [],
             "examples": [
-              "I recited all four — how did I do?",
-              "After the presentation he asked, 'How did I do?'"
+              "I just finished the practice exam. How did I do?",
+              "\"How did I do?\" she asked after her first driving lesson."
             ],
-            "historicalEvolution": "'Do' as the all-purpose performance verb is ancient; this evaluative question crystallized with modern performance culture (auditions, interviews, lessons)."
+            "historicalEvolution": "Do in the sense 'perform, fare' (\"do well\") is long established; the question form is a standard modern idiom."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/haʊ dɪd aɪ du/",
-          "fastIpa": "/haʊ dɪd aɪ du/",
-          "carefulSpeakerGuide": "HOW did I DO",
+          "slowIpa": "/ˈhaʊ dɪd aɪ ˈdu/",
+          "fastIpa": "/ˈhaʊ dɪɾaɪ ˈdu/",
+          "carefulSpeakerGuide": "HOW did I DO?",
           "fastSpeechFeatures": [
-            "Four clean beats; hopeful speakers lengthen the final 'do'."
+            "\"did I\": d flaps before the vowel, [dɪɾaɪ]."
           ],
-          "intonationAndChunking": "How did I DO? ↗ — an open, hopeful rise inviting praise.",
-          "keyDifference": "No reductions; the question is short and bright in both registers."
+          "intonationAndChunking": "How did I DO? ↘ — one group; focus on \"do,\" with a hopeful fall or slight rise.",
+          "keyDifference": "Careful speech says \"did I\" as two words; fluent speech flaps them into [dɪɾaɪ]."
         },
         "grammar": {
-          "structure": "How + did + I + do — past-tense evaluation question with 'do' as the main verb.",
+          "structure": "Wh-question: \"How\" + past auxiliary \"did\" + subject \"I\" + main verb \"do.\"",
           "points": [
             {
-              "label": "do 的双重身份",
-              "excerpt": "How did I do?",
-              "explanation": "这句里有两个 do：did 是助动词（构成过去疑问），do 是实义动词（做、表现）。How did I do = 「我刚才做得怎么样」，专门用来求评价。"
+              "label": "Do as auxiliary and main verb",
+              "excerpt": "did I do",
+              "explanation": "\"Did\" is the past auxiliary for the question; \"do\" is the main verb meaning 'perform.' Both are needed."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a woman looking expectantly at a saleswoman after reciting her new vocabulary, awaiting a verdict, no text.",
-        "naturalSpeechIpa": "/haʊ dɪd aɪ du/"
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman at a cosmetics counter looking hopefully at the saleswoman with raised eyebrows and a nervous smile, hands clasped; bright store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈhaʊ dɪɾaɪ ˈdu/"
       }
     },
     {
       "id": "16",
       "text": "Honestly? For someone who called powder \"face dust,\" pretty impressive.",
       "speaker": "店员",
-      "ipa": "/ˈɑnəstli fər ˈsʌmwʌn hu kɔld ˈpaʊdər feɪs dʌst ˈprɪti ɪmˈprɛsɪv/",
+      "ipa": "/ˈɑnəsli fər ˈsʌmwən u ˈkɔl ˈpaʊdər ˈfeɪs ˈdʌst ˈprɪɾi ɪmˈprɛsɪv/",
       "image": "rednote/live-lep075/16.webp",
       "sourcePanels": [
         28,
@@ -1046,82 +1142,104 @@
       ],
       "focus": "pretty impressive",
       "analysis": {
-        "translation": "说实话？对一个把散粉叫成「脸上的灰」的人来说，相当了不起了。",
+        "translation": "说实话？对一个把蜜粉叫成“脸灰”的人来说，相当不错了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the teasing verdict structure ('For someone who…, pretty impressive') is classic American friendly ribbing: the compliment is real, and so is the joke. 'Pretty' here means 'quite, rather' — a very American intensifier.",
+          "status": "shared",
+          "explanation": "Yes — natural, playful casual speech in American and other English: a teasing \"Honestly?\" lead-in, a \"For someone who...\" standard of comparison, and a verbless \"pretty impressive.\"",
           "evidence": [
-            "'Honestly?' as a one-word preface promises a candid (here, comic) verdict.",
-            "Quoting her error back ('face dust') inside the praise is affectionate teasing, standard between friendly Americans."
+            "\"Honestly?\" as a one-word question previews a candid verdict.",
+            "\"For someone who called powder 'face dust'\" sets a low baseline, making the praise affectionately backhanded.",
+            "\"pretty impressive\" drops \"that was\"; \"pretty\" means 'fairly,' common in casual speech."
           ]
         },
         "terms": [
           {
-            "term": "pretty impressive",
-            "chinese": "相当令人印象深刻；挺厉害的",
-            "ipa": "/ˈprɪti ɪmˈprɛsɪv/",
-            "originalMeaning": "'Pretty' as an adverb means 'quite, fairly' — it upgrades 'impressive' to a warm, slightly surprised compliment. Not about looks at all.",
+            "term": "Honestly?",
+            "chinese": "说实话？",
+            "ipa": "/ˈɑnəstli/",
+            "originalMeaning": "Said alone, often as a question, to signal that a frank opinion is coming; here it leads into teasing praise.",
             "synonyms": [
-              "really impressive",
-              "quite an achievement"
+              "To be honest?",
+              "Truthfully?"
             ],
-            "antonyms": [
-              "pretty unimpressive",
-              "not great"
-            ],
+            "antonyms": [],
             "examples": [
-              "For a first try, that's pretty impressive.",
-              "She learned all four words in a minute — pretty impressive."
+              "Honestly? I liked the first version better.",
+              "\"Do you want to go?\" \"Honestly? Not really.\""
             ],
-            "historicalEvolution": "'Pretty' (Old English prættig, 'crafty') became a beauty adjective, then weakened into an intensifier ('pretty good', 'pretty sure') in the 18th–19th centuries — a path linguists call subjectification."
+            "historicalEvolution": "From honest (Latin honestus, 'honorable'); its use as a sentence adverb meaning 'speaking frankly' grew common in the 1900s."
           },
           {
-            "term": "honestly",
-            "chinese": "说实话；坦白讲",
-            "ipa": "/ˈɑnəstli/",
-            "originalMeaning": "As a sentence opener, 'Honestly?' / 'Honestly,' promises an unvarnished verdict. Alone with a rise, it asks 'do you want my real opinion?'",
+            "term": "for someone who",
+            "chinese": "对一个……的人来说",
+            "ipa": "/fər ˈsʌmwʌn hu/",
+            "originalMeaning": "Introduces a standard to judge against, meaning 'considering that the person...'; here it frames the result against her weak start.",
             "synonyms": [
-              "frankly",
-              "to be honest"
+              "considering you",
+              "given that you"
+            ],
+            "antonyms": [],
+            "examples": [
+              "For someone who never cooks, that was a great dinner.",
+              "You're pretty calm for someone who just lost their wallet."
+            ],
+            "historicalEvolution": "For in the sense 'considering, relative to' (\"tall for his age\") is long established in English."
+          },
+          {
+            "term": "pretty impressive",
+            "chinese": "相当厉害；挺不错",
+            "ipa": "/ˈprɪti ɪmˈprɛsɪv/",
+            "originalMeaning": "Quite good enough to earn admiration; \"pretty\" means 'fairly, quite' and softens the praise. Here it delivers a friendly verdict.",
+            "synonyms": [
+              "not bad at all",
+              "really good"
             ],
             "antonyms": [
-              "to sugarcoat it (the opposite move)"
+              "pretty bad",
+              "unimpressive"
             ],
             "examples": [
-              "Honestly? You did great.",
-              "Honestly, I expected worse."
+              "Running a half marathon in your first year is pretty impressive.",
+              "The view from the rooftop was pretty impressive."
             ],
-            "historicalEvolution": "From Latin honestus ('honorable'); the discourse-marker use ('frankly speaking') developed as English speakers began flagging candor explicitly."
+            "historicalEvolution": "Pretty as an adverb meaning 'fairly' dates from the 1500s; impressive (from impress) took its sense 'arousing admiration' in the 1800s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈɑnəstli fɔr ˈsʌmwʌn hu kɔld ˈpaʊdər feɪs dʌst ˈprɪti ɪmˈprɛsɪv/",
-          "fastIpa": "/ˈɑnəstli fər ˈsʌmwʌn hu kɔld ˈpaʊdər feɪs dʌst ˈprɪti ɪmˈprɛsɪv/",
-          "carefulSpeakerGuide": "HON-est-ly / for SOME-one who called POW-der FACE DUST / PRET-ty im-PRESS-ive",
+          "slowIpa": "/ˈɑnəstli fɔr ˈsʌmwʌn hu ˈkɔld ˈpaʊdər ˈfeɪs ˈdʌst ˈprɪti ɪmˈprɛsɪv/",
+          "fastIpa": "/ˈɑnəsli fər ˈsʌmwən u ˈkɔl ˈpaʊdər ˈfeɪs ˈdʌst ˈprɪɾi ɪmˈprɛsɪv/",
+          "carefulSpeakerGuide": "HON-est-ly? / For SOME-one who CALLED POW-der \"FACE DUST,\" / PRET-ty im-PRESS-ive.",
           "fastSpeechFeatures": [
-            "'for' reduces to /fər/; the /t/ in 'pretty' flaps: /ˈprɪti/.",
-            "The quoted error 'face dust' is pronounced with comic precision."
+            "\"Honestly\": the t usually drops, [ˈɑnəsli].",
+            "\"someone who\": h drops after n, [ˈsʌmwən u].",
+            "\"called powder\": d drops before p, [kɔl ˈpaʊdər].",
+            "\"pretty\": t flaps, [ˈprɪɾi]."
           ],
-          "intonationAndChunking": "Honestly? ↗ / For someone who called powder 'face dust,' / pretty IMPRESSIVE. ↘ — setup, tease, then the warm verdict.",
-          "keyDifference": "Fluent speech flaps 'pretty' and shrinks 'for'; careful speech keeps the joke but loses some snap."
+          "intonationAndChunking": "HONestly? ↗ / for someone who called POWder \"FACE DUST,\" ↗ / pretty imPRESSive. ↘ — a teasing rise, a setup group, then the verdict falls; focus on \"face dust\" and \"impressive.\"",
+          "keyDifference": "Careful speech keeps the t in \"honestly,\" the h in \"who\" and the d in \"called\"; fluent speech drops all three and flaps \"pretty.\""
         },
         "grammar": {
-          "structure": "Verdict fragment: Honestly? + for-phrase (For someone who called powder 'face dust') + adjective phrase (pretty impressive) — the subject and verb ('you did') are ellipted.",
+          "structure": "One-word question \"Honestly?\" + fronted adverbial \"For someone who called powder 'face dust'\" (containing a relative clause) + verbless verdict \"pretty impressive.\"",
           "points": [
             {
-              "label": "For someone who… 评价框架",
-              "excerpt": "For someone who called powder",
-              "explanation": "「对一个……的人来说」用 For someone who + 过去式从句：For someone who just started, this is great. 先抑后扬的调侃式表扬全靠这个框架撑起来。"
+              "label": "Defining relative clause",
+              "excerpt": "someone who called powder",
+              "explanation": "\"who called powder 'face dust'\" identifies the person; past tense refers to her earlier mistake."
             },
             {
-              "label": "pretty 作程度副词",
+              "label": "Verb with object + complement (call X Y)",
+              "excerpt": "called powder \"face dust,\"",
+              "explanation": "\"Call\" takes an object (\"powder\") and the name given to it (\"face dust\")."
+            },
+            {
+              "label": "Ellipsis of subject and verb",
               "excerpt": "pretty impressive",
-              "explanation": "pretty 修饰形容词时是「相当、挺」：pretty good / pretty sure / pretty much。和「漂亮」无关，是美式口语里最高频的程度词之一。"
+              "explanation": "\"That was\" is dropped, leaving just the adjective phrase as the verdict, which sounds casual and quick."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a saleswoman giving an amused, impressed verdict to a customer at a cosmetics counter, thumbs up, no text.",
-        "naturalSpeechIpa": "/ˈɑnəstli fər ˈsʌmwʌn hu kɔld ˈpaʊdər feɪs dʌst ˈprɪti ɪmˈprɛsɪv/"
+        "imagePrompt": "Photorealistic 16:9 medium shot of a saleswoman at a cosmetics counter giving a playful, teasing smile and a small nod of approval to a young customer who laughs with relief; bright, warm store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɑnəsli fər ˈsʌmwən u ˈkɔl ˈpaʊdər ˈfeɪs ˈdʌst ˈprɪɾi ɪmˈprɛsɪv/"
       }
     }
   ]

@@ -13,7 +13,7 @@
       "id": "01",
       "text": "Wait, is that a ticket?",
       "speaker": "女主",
-      "ipa": "/weɪt ɪz ðætə ˈtɪkɪt/",
+      "ipa": "/ˈweɪʔ ɪz ˈðæɾə ˈtɪkɪt/",
       "image": "rednote/live-lep012/01.webp",
       "sourcePanels": [
         2
@@ -22,11 +22,12 @@
       "analysis": {
         "translation": "等等，那是罚单吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'ticket' is the universal American word for a traffic or parking citation, and spotting one on the windshield is a familiar American dread.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; a startled, everyday reaction on spotting a parking ticket on your car.",
           "evidence": [
-            "In the US, a 'ticket' from an officer means a fine, not an admission pass.",
-            "'Wait,' as an opener signals she has just noticed something alarming."
+            "\"Wait,\" as a sentence opener is the standard spoken marker of sudden realization or alarm.",
+            "\"ticket\" alone is understood as a parking or traffic citation in context; Americans rarely say \"penalty notice.\"",
+            "\"is that a…?\" with distal \"that\" fits an object a few steps away, like a slip under a windshield wiper."
           ]
         },
         "terms": [
@@ -34,144 +35,184 @@
             "term": "ticket",
             "chinese": "罚单",
             "ipa": "/ˈtɪkɪt/",
-            "originalMeaning": "A formal notice of a traffic or parking violation, usually with a fine. The officer is writing one beside her car.",
+            "originalMeaning": "An official notice that you have broken a traffic or parking rule and must pay a fine or appear in court. Here the speaker spots one on her car.",
             "synonyms": [
               "citation",
-              "parking ticket"
+              "parking ticket",
+              "fine"
+            ],
+            "antonyms": [
+              "warning"
+            ],
+            "examples": [
+              "I got a ticket for going 15 over on the freeway.",
+              "If you park there overnight, you'll come back to a ticket."
+            ],
+            "historicalEvolution": "From French étiquet(te), 'label, note'; in English 'ticket' meant a short written notice from the 1500s, and the sense 'traffic or parking summons' is American, from the early 1900s."
+          },
+          {
+            "term": "Wait,",
+            "chinese": "等等",
+            "ipa": "/weɪt/",
+            "originalMeaning": "A discourse marker that interrupts the flow of talk or thought to signal surprise, a sudden realization, or a request to pause. Here it marks the moment she notices the ticket.",
+            "synonyms": [
+              "Hold on,",
+              "Hang on,"
             ],
             "antonyms": [],
             "examples": [
-              "I got a ticket for speeding.",
-              "There's a ticket on your windshield."
+              "Wait, did you already pay for this?",
+              "Wait, I think I left my phone in the car."
             ],
-            "historicalEvolution": "From Old French etiquet, a small attached note; the traffic-violation sense is a 20th-century American development."
+            "historicalEvolution": "The verb 'wait' is from Old North French waitier, 'to watch'; its use as a bare interjection opening a sentence is a modern colloquial development."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/weɪt ɪz ðæt ə ˈtɪkɪt/",
-          "fastIpa": "/weɪt ɪz ðætə ˈtɪkɪt/",
-          "carefulSpeakerGuide": "WAIT, is that a TICK-et?",
+          "slowIpa": "/ˈweɪt ɪz ˈðæt ə ˈtɪkɪt/",
+          "fastIpa": "/ˈweɪʔ ɪz ˈðæɾə ˈtɪkɪt/",
+          "carefulSpeakerGuide": "WAIT / is THAT a TICK-et",
           "fastSpeechFeatures": [
-            "'that a' links as /ðætə/.",
-            "The question rises sharply on 'ticket', the feared object."
+            "\"Wait,\": final /t/ before the pause is glottalized, [weɪʔ].",
+            "\"that a\": /t/ between vowels becomes a flap, [ðæɾə].",
+            "\"a\": weak form [ə], linked onto \"that.\""
           ],
-          "intonationAndChunking": "Wait, / is that a TICKET? ↗ — alarm rising into a question.",
-          "keyDifference": "Fluent delivery links 'that a'; careful delivery separates them, but the alarmed rise stays."
+          "intonationAndChunking": "WAIT ↘ / is that a TICKet ↗ — a sharp fall on the interjection, then a yes/no question rising on TICKet, the information focus.",
+          "keyDifference": "Careful speech releases both /t/ sounds in \"Wait\" and \"that\"; fluent speech glottalizes the first and flaps the second, so \"that a\" sounds like \"tha-duh.\""
         },
-        "naturalSpeechIpa": "/weɪt ɪz ðætə ˈtɪkɪt/",
         "grammar": {
-          "structure": "A yes/no question preceded by the attention marker 'Wait': subject 'that' + copula 'is' (inverted) + object 'a ticket'.",
+          "structure": "Interjection \"Wait,\" + yes/no question: verb \"is\" + subject \"that\" + complement \"a ticket\".",
           "points": [
             {
-              "label": "Attention marker 'Wait'",
-              "excerpt": "Wait, is that a ticket",
-              "explanation": "'Wait' here does not ask anyone to pause; it buys a beat while she processes the surprise."
+              "label": "Yes/no question with subject–verb inversion",
+              "excerpt": "is that a ticket?",
+              "explanation": "\"Be\" moves in front of the subject \"that\" to form the question; no auxiliary \"do\" is needed with \"be.\" A declarative with rising pitch (\"That's a ticket?\") would sound more like disbelief at something already confirmed."
             },
             {
-              "label": "Deictic subject",
-              "excerpt": "is that a ticket",
-              "explanation": "'That' points at the paper in the officer's hands — near enough to fear, not yet in hers."
+              "label": "Demonstrative pronoun",
+              "excerpt": "that",
+              "explanation": "\"That\" points to something at a distance from the speaker, here the paper on her car; \"this\" would suggest she is already holding it."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a shocked woman coming out of a convenience store and spotting a police officer writing a ticket beside her car, red-painted curb nearby, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman in casual clothes walking out of a convenience store holding a bottle of water, stopping mid-step with a startled expression as she sees a blank slip of paper tucked under the windshield wiper of her parked sedan at the curb; bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈweɪʔ ɪz ˈðæɾə ˈtɪkɪt/"
       }
     },
     {
       "id": "02",
       "text": "I just ran in to grab some water.",
       "speaker": "女主",
-      "ipa": "/aɪ dʒʌst ræn ɪn tə ɡræb səm ˈwɔɾɚ/",
+      "ipa": "/aɪ ˈdʒʌs ˈræˈnɪn tə ˈɡræb səm ˈwɔɾɚ/",
       "image": "rednote/live-lep012/02.webp",
       "sourcePanels": [
         4
       ],
       "focus": "grab",
       "analysis": {
-        "translation": "我就是跑进店里买了瓶水。",
+        "translation": "我就进去买了瓶水而已。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — 'grab' for a quick, casual purchase and 'run in' for a brief dash into a shop are peak everyday American English; the whole sentence is her 'it was only a minute' defense.",
+          "explanation": "Yes — natural, casual American English; \"run in\" and \"grab\" are the typical American way to describe a very quick errand.",
           "evidence": [
-            "'grab some water' pictures a thirty-second errand, minimizing the offense.",
-            "'just' shrinks the errand further: nothing more than that."
+            "\"grab some water\" uses \"grab\" for quickly getting or buying something, a strongly American colloquial habit.",
+            "\"ran in\" means went into a store for just a moment; British speakers would more often say \"popped in.\"",
+            "\"just\" minimizes the act, the standard way to downplay a rule-breaking moment."
           ]
         },
         "terms": [
           {
             "term": "grab",
-            "chinese": "顺手买；拿",
+            "chinese": "（顺手）买；拿",
             "ipa": "/ɡræb/",
-            "originalMeaning": "To get or buy something quickly and casually. She presents the water run as a tiny, harmless errand.",
+            "originalMeaning": "In casual speech, to get, buy, or eat something quickly and without fuss. Here it means she bought a bottle of water in a hurry. Literally, to seize suddenly with the hand.",
             "synonyms": [
               "pick up",
-              "get quickly",
-              "snag (informal)"
+              "get"
             ],
             "antonyms": [],
             "examples": [
-              "Let me grab a coffee before the meeting.",
-              "He grabbed an umbrella on his way out."
+              "Want to grab lunch after the meeting?",
+              "I'll grab a coffee on the way to the office."
             ],
-            "historicalEvolution": "Probably from Middle Dutch or Low German grabben, 'to snatch'; the casual 'quick purchase' sense is modern American."
+            "historicalEvolution": "From Middle Dutch or Middle Low German grabben, 'to seize'; the casual 'get or buy quickly' sense grew in 20th-century American speech."
           },
           {
             "term": "run in",
-            "chinese": "跑进（店里）",
-            "ipa": "/rʌn ɪn/",
-            "originalMeaning": "To dash briefly into a place. The errand's brevity is her whole argument: she was gone a moment.",
+            "chinese": "（快速）进去一下",
+            "ipa": "/ˌrʌn ˈɪn/",
+            "originalMeaning": "To go into a building, usually a store, very briefly while someone or something waits outside. Here it explains why she left the car where it was.",
             "synonyms": [
               "pop in",
-              "dash in",
-              "duck in"
+              "duck in",
+              "stop in"
             ],
-            "antonyms": [
-              "stay",
-              "linger"
-            ],
+            "antonyms": [],
             "examples": [
-              "I'll just run in and ask.",
-              "She ran in for milk."
+              "Keep the engine running; I'm just going to run in for some milk.",
+              "She ran in to drop off the package and was back in two minutes."
             ],
-            "historicalEvolution": "A path phrasal verb from 'run' + 'in'; the brief-errand sense is a conversational staple."
+            "historicalEvolution": "A literal combination of 'run' and 'in'; the weakened sense 'go in briefly,' with no actual running, is long established in colloquial English."
+          },
+          {
+            "term": "just (minimizing)",
+            "chinese": "只是；就",
+            "ipa": "/dʒʌst/",
+            "originalMeaning": "An adverb that makes an action sound small, brief, or harmless. Here it frames the parking violation as trivial.",
+            "synonyms": [
+              "only",
+              "simply"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I was just asking a question; no need to get upset.",
+              "It's just a scratch, nothing serious."
+            ],
+            "historicalEvolution": "From Latin justus, 'righteous, exact'; the sense 'merely, only' developed in English by the 1600s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ dʒʌst ræn ɪn tə ɡræb səm ˈwɔtɚ/",
-          "fastIpa": "/aɪ dʒʌst ræn ɪn tə ɡræb səm ˈwɔɾɚ/",
-          "carefulSpeakerGuide": "I just RAN IN to GRAB some WA-ter",
+          "slowIpa": "/aɪ ˈdʒʌst ˈræn ˈɪn tu ˈɡræb sʌm ˈwɔtɚ/",
+          "fastIpa": "/aɪ ˈdʒʌs ˈræˈnɪn tə ˈɡræb səm ˈwɔɾɚ/",
+          "carefulSpeakerGuide": "i JUST ran IN / to GRAB some WA-ter",
           "fastSpeechFeatures": [
-            "The /t/ of 'water' flaps to /ɾ/ in American speech.",
-            "'some' weakens to /səm/.",
-            "'to' reduces to /tə/ before 'grab'."
+            "\"just ran\": the /t/ of \"just\" drops between /s/ and /r/, [dʒʌs ræn].",
+            "\"ran in\": the /n/ links into the vowel, [ræˈnɪn].",
+            "\"to\": weak form [tə].",
+            "\"some\": weak form [səm].",
+            "\"water\": the /t/ becomes a flap, [ˈwɔɾɚ]."
           ],
-          "intonationAndChunking": "I just ran in / to grab some WATER ↘ — a minimizing explanation, falling flat.",
-          "keyDifference": "Fluent delivery flaps 'water' and weakens 'some'; careful delivery restores both."
+          "intonationAndChunking": "I just ran IN ↗ / to grab some WAter ↘ — a slight rise to show more is coming, then a fall on WAter, the information focus.",
+          "keyDifference": "Careful speech keeps the /t/ in \"just\" and a full \"to\"; fluent speech drops that /t/, links \"ran in,\" weakens \"to\" and \"some,\" and flaps \"water.\""
         },
-        "naturalSpeechIpa": "/aɪ dʒʌst ræn ɪn tə ɡræb səm ˈwɔɾɚ/",
         "grammar": {
-          "structure": "One clause: subject 'I' + minimizing 'just' + past verb 'ran in' + purpose infinitive 'to grab some water'.",
+          "structure": "Main clause: subject \"I\" + adverb \"just\" + past verb \"ran in\" + infinitive of purpose \"to grab some water\".",
           "points": [
             {
-              "label": "Purpose infinitive",
-              "excerpt": "ran in to grab",
-              "explanation": "'To grab...' states why she ran in; the errand's purpose is her defense."
+              "label": "Phrasal verb (intransitive)",
+              "excerpt": "ran in",
+              "explanation": "\"In\" is an adverb particle, not a preposition: there is no object, and the place (the store) is understood from context."
             },
             {
-              "label": "Minimizing 'just'",
-              "excerpt": "just ran in",
-              "explanation": "'Just' frames the action as small and brief — the first word of nearly every 'it was only a minute' defense."
+              "label": "Infinitive of purpose",
+              "excerpt": "to grab some water",
+              "explanation": "The to-infinitive gives the reason for running in; it is shorter and more natural in speech than \"in order to\" or \"so that I could.\""
+            },
+            {
+              "label": "Simple past",
+              "excerpt": "ran",
+              "explanation": "A single completed action just before the present moment; American speakers use the simple past here, while \"I've just run in\" would sound British."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a woman hurrying out of a small store holding a water bottle, explaining herself to a police officer, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman hurrying out of a small convenience store holding a bottle of water, her car parked right at the red-painted curb outside, a police officer standing beside it; afternoon daylight, slightly wide composition showing store entrance and car. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈdʒʌs ˈræˈnɪn tə ˈɡræb səm ˈwɔɾɚ/"
       }
     },
     {
       "id": "03",
       "text": "Is this your car?",
       "speaker": "警察",
-      "ipa": "/ɪzðɪs jɚ kɑr/",
+      "ipa": "/ɪz ðɪs jɚ ˈkɑr/",
       "image": "rednote/live-lep012/03.webp",
       "sourcePanels": [
         6
@@ -181,143 +222,141 @@
         "translation": "这是你的车吗？",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — the ownership check is the standard opening question of traffic officers in every English-speaking country, delivered here in the plainest possible form.",
+          "explanation": "Yes — natural everywhere; the standard neutral question an officer or attendant asks to identify a car's owner.",
           "evidence": [
-            "Officers establish ownership before discussing the violation.",
-            "The deictic 'this' points at the car beside them."
+            "\"Is this your car?\" is the plain, expected opener; \"Is this vehicle yours?\" would sound stiff outside a report.",
+            "\"this\" fits because the officer is standing next to the car."
           ]
         },
         "terms": [
           {
-            "term": "Is this your",
-            "chinese": "这是你的……吗（确认归属）",
-            "ipa": "/ɪz ðɪs jɔr/",
-            "originalMeaning": "The standard ownership-check pattern: 'Is this your + thing?' The officer confirms the car is hers before issuing anything.",
+            "term": "Is this your car?",
+            "chinese": "这是你的车吗？",
+            "ipa": "/ɪz ˈðɪs jʊr ˈkɑr/",
+            "originalMeaning": "A standard question to confirm who owns or is responsible for a vehicle, typical of police officers, tow drivers, or parking staff. Here the officer confirms he is talking to the driver.",
             "synonyms": [
-              "Does this belong to you?",
-              "Is this yours?"
+              "Is this vehicle yours?",
+              "Are you the owner of this car?"
             ],
-            "antonyms": [
-              "This isn't mine",
-              "Not my car"
-            ],
+            "antonyms": [],
             "examples": [
-              "Is this your bag?",
-              "Is this your umbrella?"
+              "Is this your car? You're blocking my driveway.",
+              "The valet came over and asked, \"Is this your car, ma'am?\""
             ],
-            "historicalEvolution": "Deictic 'this' plus a possessive is an ancient pattern; its role as the officer's procedural opening is a modern formula."
+            "historicalEvolution": "Ordinary English question structure; 'car' for an automobile dates from the 1890s, shortened from 'motorcar.'"
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪz ðɪs jɔr kɑr/",
-          "fastIpa": "/ɪzðɪs jɚ kɑr/",
-          "carefulSpeakerGuide": "is this your CAR?",
+          "slowIpa": "/ɪz ˈðɪs jʊr ˈkɑr/",
+          "fastIpa": "/ɪz ðɪs jɚ ˈkɑr/",
+          "carefulSpeakerGuide": "is THIS your CAR",
           "fastSpeechFeatures": [
-            "'Is this' links to /ɪzðɪs/.",
-            "'your' weakens to /jɚ/.",
-            "The question rises neutrally on 'car'."
+            "\"your\": weak form [jɚ].",
+            "\"Is this\": /z/ before /ð/ is often partly devoiced and the two blend smoothly, [ɪz ðɪs]."
           ],
-          "intonationAndChunking": "Is this your CAR? ↗ — a neutral, procedural rise.",
-          "keyDifference": "Fluent delivery links 'is this' and weakens 'your'; careful delivery separates them."
+          "intonationAndChunking": "is this your CAR ↗ — one thought group with a yes/no rise; the information focus is CAR, though an officer may stress YOUR when checking ownership.",
+          "keyDifference": "Careful speech gives \"your\" its full vowel [jʊr]; fluent speech reduces it to [jɚ] and runs the four words together."
         },
-        "naturalSpeechIpa": "/ɪzðɪs jɚ kɑr/",
         "grammar": {
-          "structure": "A yes/no question: inverted copula 'Is' + deictic subject 'this' + possessive noun phrase 'your car'.",
+          "structure": "Yes/no question: verb \"Is\" + subject \"this\" + complement \"your car\".",
           "points": [
             {
-              "label": "Deictic subject 'this'",
-              "excerpt": "Is this your car",
-              "explanation": "'This' stands for the car both are looking at; the question tests her claim to it before anything else."
+              "label": "Yes/no question with be-inversion",
+              "excerpt": "Is this your car?",
+              "explanation": "\"Is\" comes before the subject \"this\"; with the verb \"be\" no \"do\" is used. \"This\" is a demonstrative pronoun referring to the car right beside the speakers."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a police officer gesturing at a sedan parked by a red curb while asking its owner a question, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a uniformed police officer holding a ticket book beside a parked silver sedan at a curb, turning to address a young woman approaching with a water bottle; neutral daylight on a quiet commercial street, officer and woman framed on either side of the car. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪz ðɪs jɚ ˈkɑr/"
       }
     },
     {
       "id": "04",
       "text": "You're parked in a fire lane.",
       "speaker": "警察",
-      "ipa": "/jɚ pɑrkt ɪnə faɪr leɪn/",
+      "ipa": "/jɚ ˈpɑrktɪnə ˈfaɪɚ leɪn/",
       "image": "rednote/live-lep012/04.webp",
       "sourcePanels": [
         8
       ],
       "focus": "fire lane",
       "analysis": {
-        "translation": "你把车停在消防通道上了。",
+        "translation": "你停在消防通道上了。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — fire lanes, marked by red curbs and signs, are a fixture of American parking lots, and 'You're parked in...' is how officers state the violation.",
+          "explanation": "Yes — natural American English; \"fire lane\" is the standard US term, and \"You're parked in\" is how officers state the violation.",
           "evidence": [
-            "Blocking a fire lane is a ticketable offense across the US.",
-            "The statement is factual, not accusatory in wording — the fact itself accuses."
+            "\"fire lane\" is the common American name for the marked strip kept free for fire trucks; in the UK it is usually a \"fire route\" or \"fire access\" area.",
+            "\"You're parked in\" uses \"parked\" as an adjective-like participle describing a state, the normal way to say where a car is.",
+            "\"in a fire lane\" takes \"in\"; Americans park \"in\" a lane or space and \"on\" a street."
           ]
         },
         "terms": [
           {
             "term": "fire lane",
             "chinese": "消防通道",
-            "ipa": "/faɪr leɪn/",
-            "originalMeaning": "A marked lane that must stay open for fire trucks and ambulances, usually with a red curb and 'No Parking' signs. Her car is sitting in one.",
+            "ipa": "/ˈfaɪɚ ˌleɪn/",
+            "originalMeaning": "A marked area, often a red-painted curb or striped zone, that must stay clear so fire trucks can reach a building; parking there brings a fine or towing. Here it names the violation.",
             "synonyms": [
-              "emergency lane",
-              "fire access road"
+              "fire zone",
+              "fire access lane"
             ],
             "antonyms": [
-              "regular parking space",
-              "loading zone"
+              "parking space"
             ],
             "examples": [
-              "Never park in a fire lane.",
-              "The fire lane must stay clear at all times."
+              "The mall tows anyone who parks in the fire lane.",
+              "Don't wait in the fire lane; pull into a spot."
             ],
-            "historicalEvolution": "A 20th-century American term from fire-safety codes, as suburbs and shopping centers built marked emergency access into parking lots."
+            "historicalEvolution": "An American compound of 'fire' and 'lane' that became common with 20th-century fire codes; its exact first use is uncertain."
           },
           {
-            "term": "parked",
-            "chinese": "（车）停着",
-            "ipa": "/pɑrkt/",
-            "originalMeaning": "In the state of having been parked. 'You're parked' describes where her car sits, not the act of parking it.",
+            "term": "be parked in/on",
+            "chinese": "（车）停在……",
+            "ipa": "/bi ˈpɑrkt/",
+            "originalMeaning": "To have one's car standing in a particular place; describes a state rather than the act of parking. Here it states where her car is.",
             "synonyms": [
-              "stopped (temporarily)",
-              "left (a car)"
+              "have parked in",
+              "be stopped in"
             ],
-            "antonyms": [
-              "driving",
-              "in motion"
-            ],
+            "antonyms": [],
             "examples": [
-              "You're parked on the line.",
-              "His truck is parked out front."
+              "I'm parked on the third level of the garage.",
+              "Whose truck is parked across the driveway?"
             ],
-            "historicalEvolution": "From 'park' in its vehicle sense, an American development of the 19th century from parking carriages in a park-like enclosure."
+            "historicalEvolution": "'Park' as a verb for leaving a vehicle dates from the early 1900s, extended from leaving military vehicles in an artillery 'park.'"
           }
         ],
         "pronunciation": {
-          "slowIpa": "/jɔr pɑrkt ɪn ə faɪr leɪn/",
-          "fastIpa": "/jɚ pɑrkt ɪnə faɪr leɪn/",
-          "carefulSpeakerGuide": "you're PARKED in a FIRE LANE",
+          "slowIpa": "/jʊr ˈpɑrkt ɪn ə ˈfaɪɚ ˌleɪn/",
+          "fastIpa": "/jɚ ˈpɑrktɪnə ˈfaɪɚ leɪn/",
+          "carefulSpeakerGuide": "you're PARKED / in a FIRE lane",
           "fastSpeechFeatures": [
-            "'You're' compresses to /jɚ/.",
-            "'in a' links as /ɪnə/.",
-            "Stress falls on 'parked' and 'fire lane', the violation's two facts."
+            "\"You're\": weak form [jɚ].",
+            "\"parked in a\": the /t/ of the -ed ending links into the vowel, [ˈpɑrktɪnə].",
+            "\"fire lane\": compound stress falls on \"fire,\" which is usually two syllables, [ˈfaɪɚ]."
           ],
-          "intonationAndChunking": "You're parked / in a FIRE LANE ↘ — a flat statement of fact.",
-          "keyDifference": "Fluent delivery weakens 'you're' and 'in a'; careful delivery restores them."
+          "intonationAndChunking": "you're parked in a FIRE lane ↘ — one statement with a fall; the information focus is FIRE, the compound's stressed part.",
+          "keyDifference": "Careful speech separates \"parked / in a\"; fluent speech reduces \"You're,\" links \"parked in a\" into one run, and keeps the main stress on FIRE."
         },
-        "naturalSpeechIpa": "/jɚ pɑrkt ɪnə faɪr leɪn/",
         "grammar": {
-          "structure": "One clause: subject 'You' + contracted ''re' + participial adjective 'parked' + place phrase 'in a fire lane'.",
+          "structure": "Main clause: subject \"You\" + \"'re\" + participle \"parked\" + prepositional phrase \"in a fire lane\".",
           "points": [
             {
-              "label": "'be parked' as state",
-              "excerpt": "You're parked in",
-              "explanation": "'Parked' works like an adjective here: it describes the car's resulting state, which is what makes the violation current and ongoing."
+              "label": "Be + past participle (stative)",
+              "excerpt": "You're parked",
+              "explanation": "\"Parked\" describes the car's current state, not an action in progress; \"You parked in a fire lane\" would describe the past act, while this form says the problem exists right now."
+            },
+            {
+              "label": "Noun compound",
+              "excerpt": "fire lane",
+              "explanation": "The first noun classifies the second: a lane for fire trucks. Stress goes on the first noun, as in most English compounds."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a sedan parked beside a red-painted curb with a fire lane sign, a police officer pointing at the sign, daylight, wide shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 wide shot of a sedan parked against a red-painted curb with diagonal white stripes in front of a shopping center entrance, a police officer standing at the car and pointing down at the curb while a young woman with a water bottle listens; bright daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jɚ ˈpɑrktɪnə ˈfaɪɚ leɪn/"
       }
     },
     {
@@ -331,68 +370,65 @@
       ],
       "focus": "Yeah",
       "analysis": {
-        "translation": "嗯，是我的车。",
+        "translation": "嗯，是。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — her 'Yeah.' is the reluctant American yes: an admission, not an agreement, answering the officer's ownership question from two turns earlier.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere in casual speech; a short, slightly sheepish admission.",
           "evidence": [
-            "She answers 'Is this your car?' only after he has added the fire-lane statement.",
-            "The flat tone owns the car without enthusiasm."
+            "\"Yeah\" is the normal informal \"yes\"; with a police officer it is common, though \"Yes\" or \"Yes, sir/officer\" sounds more respectful."
           ]
         },
         "terms": [
           {
-            "term": "yeah",
+            "term": "Yeah",
             "chinese": "嗯；是的",
             "ipa": "/jæ/",
-            "originalMeaning": "The casual American yes. Here it admits ownership of the car, accepting responsibility for what follows.",
+            "originalMeaning": "The informal form of \"yes,\" used to agree, confirm, or admit something. Here it reluctantly admits she parked there.",
             "synonyms": [
-              "yep",
               "yes",
+              "yep",
               "uh-huh"
             ],
             "antonyms": [
               "no",
-              "nah",
               "nope"
             ],
             "examples": [
-              "Is this yours? — Yeah.",
-              "Yeah, that's my car."
+              "\"Are you coming tonight?\" \"Yeah, I'll be there by eight.\"",
+              "Yeah, I know I'm late. Traffic was terrible."
             ],
-            "historicalEvolution": "An American respelling of the spoken form of 'yes', recorded since the early 20th century."
+            "historicalEvolution": "A colloquial variant of 'yes' recorded in American English from the early 1900s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/jæ/",
+          "slowIpa": "/ˈjɛə/",
           "fastIpa": "/jæ/",
           "carefulSpeakerGuide": "YEAH",
           "fastSpeechFeatures": [
-            "A single flat syllable, slightly falling.",
-            "No rise: this is an answer, not a question."
+            "\"Yeah\": the gliding vowel [ɛə] shortens to a single [æ] in quick, low-energy delivery."
           ],
-          "intonationAndChunking": "YEAH ↘ — a resigned admission.",
-          "keyDifference": "Careful and fluent forms are identical; tone turns it into an admission."
+          "intonationAndChunking": "YEAH ↘ — a low, short fall signals reluctant admission; the whole word is the focus.",
+          "keyDifference": "Careful speech draws the vowel out as [jɛə]; a quick, sheepish delivery clips it to [jæ] with lower pitch."
         },
-        "naturalSpeechIpa": "/jæ/",
         "grammar": {
-          "structure": "A standalone affirmation answering the earlier question 'Is this your car?'.",
+          "structure": "Single-word response standing in for a full clause (\"Yes, I'm parked in a fire lane\").",
           "points": [
             {
-              "label": "Delayed answer",
-              "excerpt": "Yeah",
-              "explanation": "Dialogue does not always answer in order: the officer asked two things, and her 'Yeah' reaches back to the ownership question, the one that matters legally."
+              "label": "Response word (ellipsis)",
+              "excerpt": "Yeah.",
+              "explanation": "The word replaces a full affirmative answer whose content is recoverable from the officer's line; repeating the clause would sound defensive or unnatural."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a woman reluctantly admitting ownership of her car to a police officer, shoulders slumped, daylight, medium close-up, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young woman holding a water bottle beside her car, nodding with an embarrassed half-smile as she faces a police officer who is partly visible in the foreground; soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jæ/"
       }
     },
     {
       "id": "06",
       "text": "I didn't see the sign.",
       "speaker": "女主",
-      "ipa": "/aɪ ˈdɪdn si ðə saɪn/",
+      "ipa": "/aɪ ˈdɪdn̩ ˈsi ðə ˈsaɪn/",
       "image": "rednote/live-lep012/06.webp",
       "sourcePanels": [
         12
@@ -402,147 +438,197 @@
         "translation": "我没看到那个标志。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — the plainest possible explanation, and a familiar one to officers everywhere; not seeing a sign is an explanation, not a legal defense.",
+          "explanation": "Yes — natural everywhere; the standard excuse a driver gives for a parking or traffic violation.",
           "evidence": [
-            "'the sign' needs no description — both can see it now.",
-            "The simple past keeps the claim small and factual."
+            "\"didn't see the sign\" is the stock phrasing of this excuse; \"I didn't notice the sign\" is equally natural.",
+            "\"the sign\" uses \"the\" because both speakers know which posted sign is meant."
           ]
         },
         "terms": [
           {
-            "term": "sign",
-            "chinese": "告示牌；标志",
-            "ipa": "/saɪn/",
-            "originalMeaning": "A posted notice or marker carrying a rule or information. The fire-lane sign was posted by her car.",
+            "term": "the sign",
+            "chinese": "（那个）标志牌",
+            "ipa": "/ðə ˈsaɪn/",
+            "originalMeaning": "A posted board giving a rule, direction, or warning, such as a no-parking or fire-lane sign. Here it is the sign marking the fire lane.",
             "synonyms": [
-              "posted notice",
-              "marker"
+              "the posted notice",
+              "the marking"
             ],
             "antonyms": [],
             "examples": [
-              "Didn't you see the sign?",
-              "The sign says no parking."
+              "Follow the signs for the airport parking garage.",
+              "There's a sign that says no left turn after 4 p.m."
             ],
-            "historicalEvolution": "From Latin signum, a mark or token; the posted-notice sense has been standard since Middle English."
+            "historicalEvolution": "From Latin signum, 'mark, token,' via Old French; the sense 'board displaying a notice' developed in Middle English."
+          },
+          {
+            "term": "didn't see",
+            "chinese": "没看见",
+            "ipa": "/ˈdɪdənt ˈsi/",
+            "originalMeaning": "Failed to notice something, often used as an excuse for breaking a rule unknowingly. Here it offers a reason without denying the violation.",
+            "synonyms": [
+              "didn't notice",
+              "missed"
+            ],
+            "antonyms": [
+              "noticed",
+              "spotted"
+            ],
+            "examples": [
+              "Sorry, I didn't see your text until this morning.",
+              "He didn't see the step and almost tripped."
+            ],
+            "historicalEvolution": "Ordinary negative past of 'see,' an Old English verb; 'didn't' is a contraction recorded from the 1600s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ ˈdɪdənt si ðə saɪn/",
-          "fastIpa": "/aɪ ˈdɪdn si ðə saɪn/",
-          "carefulSpeakerGuide": "I DID-n't see the SIGN",
+          "slowIpa": "/aɪ ˈdɪdənt ˈsi ðə ˈsaɪn/",
+          "fastIpa": "/aɪ ˈdɪdn̩ ˈsi ðə ˈsaɪn/",
+          "carefulSpeakerGuide": "i DID-n't SEE / the SIGN",
           "fastSpeechFeatures": [
-            "'didn't' compresses toward /dɪdn/.",
-            "Stress lands on 'sign', the thing she missed."
+            "\"didn't\": the second /d/ is released through the nose into a syllabic [n̩] and the final /t/ is dropped before \"see,\" [ˈdɪdn̩].",
+            "\"the\": weak form [ðə]."
           ],
-          "intonationAndChunking": "I didn't see / the SIGN ↘ — a flat explanation.",
-          "keyDifference": "Fluent delivery trims 'didn't'; careful delivery gives it two full syllables."
+          "intonationAndChunking": "i DIDn't see the SIGN ↘ — stress on the negative and on SIGN; the information focus is SIGN, with DIDn't carrying contrastive weight.",
+          "keyDifference": "Careful speech says \"did-ent\" with a final /t/; fluent speech uses a nasal-released [dn̩] and drops the /t/ before \"see.\""
         },
-        "naturalSpeechIpa": "/aɪ ˈdɪdn si ðə saɪn/",
         "grammar": {
-          "structure": "One clause in the simple past negative: subject 'I' + 'didn't' + verb 'see' + object 'the sign'.",
+          "structure": "Main clause: subject \"I\" + negative auxiliary \"didn't\" + verb \"see\" + object \"the sign\".",
           "points": [
             {
               "label": "Simple past negative",
               "excerpt": "didn't see",
-              "explanation": "'Didn't + base verb' reports a single past non-event: at the relevant moment, the sign never registered."
+              "explanation": "\"Did\" carries tense and negation, so \"see\" stays in its base form; the simple past reports a single moment of not noticing."
+            },
+            {
+              "label": "Definite article for shared reference",
+              "excerpt": "the sign",
+              "explanation": "\"The\" signals a specific sign both speakers can identify from the situation; \"a sign\" would suggest she doesn't know whether one exists."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a driver glancing up at a no-parking sign she had overlooked, palm to her forehead, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman gesturing apologetically toward a red fire-lane sign on a pole partly hidden behind a leafy shrub, a police officer beside her writing in a ticket book, her car at the curb; daylight with soft shadows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈdɪdn̩ ˈsi ðə ˈsaɪn/"
       }
     },
     {
       "id": "07",
       "text": "I assumed a quick stop was okay.",
       "speaker": "女主",
-      "ipa": "/aɪ əˈsumd ə kwɪk stɑp wəz oʊˈkeɪ/",
+      "ipa": "/aɪ əˈsumdə ˈkwɪk ˈstɑp wəz oʊˈkeɪ/",
       "image": "rednote/live-lep012/07.webp",
       "sourcePanels": [
         13
       ],
       "focus": "assumed",
       "analysis": {
-        "translation": "我还以为停一小会儿没关系。",
+        "translation": "我以为就停一下没关系。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'I assumed...' is the classic American admission of acting on a guess; officers hear it daily, and it explains without excusing.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; in casual American speech \"I figured\" or \"I thought\" is more common than \"assumed,\" but the wording is fully idiomatic.",
           "evidence": [
-            "'assume' concedes she never verified the rule.",
-            "'a quick stop' shrinks the violation to its smallest size."
+            "\"assumed … was okay\" is a normal way to admit a mistaken belief; \"I figured it'd be fine\" is the more colloquial American option.",
+            "\"a quick stop\" is the natural collocation for briefly stopping a car.",
+            "\"was\" follows the past tense of \"assumed\" through backshift in reported thought."
           ]
         },
         "terms": [
           {
             "term": "assume",
-            "chinese": "想当然地以为",
+            "chinese": "以为；想当然地认为",
             "ipa": "/əˈsum/",
-            "originalMeaning": "To take something for granted without checking. She supposed a brief stop would be tolerated, and never looked for the sign.",
+            "originalMeaning": "To accept something as true without checking. Here it admits she took for granted that a brief stop was allowed.",
             "synonyms": [
-              "figured",
-              "took it for granted",
-              "guessed"
+              "figure",
+              "take for granted",
+              "suppose"
             ],
             "antonyms": [
-              "verified",
-              "checked",
-              "confirmed"
+              "verify",
+              "check"
             ],
             "examples": [
-              "I assumed you were coming.",
-              "Don't assume it's free — check the price."
+              "I assumed the meeting was canceled because nobody showed up.",
+              "Don't assume everyone has read the email."
             ],
-            "historicalEvolution": "From Latin assumere, 'to take up'; the 'suppose without proof' sense is standard since the 16th century."
+            "historicalEvolution": "From Latin assumere, 'to take up'; the sense 'to suppose without proof' is recorded in English from the late 1500s."
           },
           {
             "term": "a quick stop",
-            "chinese": "短暂停留",
-            "ipa": "/ə kwɪk stɑp/",
-            "originalMeaning": "A brief pause in a journey. The phrase minimizes: a stop measured in moments, not a parking job.",
+            "chinese": "停一下；短暂停留",
+            "ipa": "/ə ˈkwɪk ˈstɑp/",
+            "originalMeaning": "A brief halt, especially stopping a car for a minute or two to run an errand. Here it frames her parking as harmless.",
             "synonyms": [
+              "a quick stop-off",
               "a brief stop",
-              "a minute's stop"
+              "a pit stop"
             ],
             "antonyms": [
-              "long-term parking",
-              "leaving the car all day"
+              "an extended stay"
             ],
             "examples": [
-              "It was just a quick stop for coffee.",
-              "We made a quick stop at the pharmacy."
+              "We made a quick stop at the gas station before getting on the highway.",
+              "It's just a quick stop; I'll be back in five minutes."
             ],
-            "historicalEvolution": "'Stop' as a noun for a pause in travel is an 18th-century development; 'quick stop' is its everyday modern pairing."
+            "historicalEvolution": "An ordinary adjective-noun collocation; 'stop' as a noun for a brief halt in a journey dates from the 1600s."
+          },
+          {
+            "term": "okay (acceptable)",
+            "chinese": "可以；没问题",
+            "ipa": "/oʊˈkeɪ/",
+            "originalMeaning": "Allowed or acceptable. Here it means permitted by the parking rules.",
+            "synonyms": [
+              "fine",
+              "allowed",
+              "all right"
+            ],
+            "antonyms": [
+              "not allowed",
+              "against the rules"
+            ],
+            "examples": [
+              "Is it okay if I bring my dog?",
+              "The landlord said painting the walls was okay."
+            ],
+            "historicalEvolution": "Originated in Boston newspapers in 1839 as a jokey abbreviation of 'oll korrect'; it spread worldwide from American English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ əˈsumd ə kwɪk stɑp wʌz oʊˈkeɪ/",
-          "fastIpa": "/aɪ əˈsumd ə kwɪk stɑp wəz oʊˈkeɪ/",
-          "carefulSpeakerGuide": "I as-SUMED a quick STOP was o-KAY",
+          "slowIpa": "/aɪ əˈsumd ə ˈkwɪk ˈstɑp wʌz oʊˈkeɪ/",
+          "fastIpa": "/aɪ əˈsumdə ˈkwɪk ˈstɑp wəz oʊˈkeɪ/",
+          "carefulSpeakerGuide": "i as-SUMED / a QUICK STOP / was o-KAY",
           "fastSpeechFeatures": [
-            "'was' weakens to /wəz/.",
-            "Stress on 'assumed' owns the guess; stress on 'quick' shrinks it."
+            "\"assumed a\": the /d/ links into the article, [əˈsumdə].",
+            "\"was\": weak form [wəz].",
+            "\"stop was\": /p/ is often unreleased before /w/."
           ],
-          "intonationAndChunking": "I assumed / a quick stop was okay ↘ — explanation trailing into hope.",
-          "keyDifference": "Fluent delivery weakens 'was'; careful delivery restores it."
+          "intonationAndChunking": "i asSUMED ↗ / a quick STOP was oKAY ↘ — the first group rises slightly, the second falls; the information focus is oKAY, with as SUMED carrying an apologetic tone.",
+          "keyDifference": "Careful speech keeps \"was\" full and separates \"assumed / a\"; fluent speech links \"assumed a\" and reduces \"was\" to [wəz]."
         },
-        "naturalSpeechIpa": "/aɪ əˈsumd ə kwɪk stɑp wəz oʊˈkeɪ/",
         "grammar": {
-          "structure": "A complex sentence: main clause 'I assumed' + content clause '(that) a quick stop was okay' with the complementizer dropped.",
+          "structure": "Main clause \"I assumed\" + object clause with \"that\" omitted: \"a quick stop was okay\".",
           "points": [
             {
-              "label": "Dropped 'that'",
+              "label": "Zero that-clause (omitted complementizer)",
               "excerpt": "assumed a quick stop was okay",
-              "explanation": "After verbs like 'assume', 'that' is routinely omitted in speech; the clause still reports her past belief, backshifted to 'was'."
+              "explanation": "After verbs of thinking like \"assume,\" \"that\" is usually dropped in speech; \"I assumed that a quick stop…\" is correct but more formal."
+            },
+            {
+              "label": "Backshift in reported thought",
+              "excerpt": "was okay",
+              "explanation": "The past tense \"was\" follows the past \"assumed,\" placing the belief at the time she parked, not now."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a driver explaining with open palms that she thought a brief stop was harmless, police officer listening, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman with a water bottle shrugging and explaining herself to a police officer beside her car at a red curb outside a convenience store, the officer listening with a neutral expression; midday daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ əˈsumdə ˈkwɪk ˈstɑp wəz oʊˈkeɪ/"
       }
     },
     {
       "id": "08",
       "text": "Even a quick stop can block emergency vehicles.",
       "speaker": "警察",
-      "ipa": "/ˈivɪn ə kwɪk stɑp kən blɑk ɪˈmɚdʒənsi ˈviɪkəlz/",
+      "ipa": "/ˈivənə ˈkwɪk ˈstɑp kən ˈblɑk ɪˈmɝdʒənsi ˈviəkəlz/",
       "image": "rednote/live-lep012/08.webp",
       "sourcePanels": [
         14,
@@ -550,194 +636,199 @@
       ],
       "focus": "emergency vehicles",
       "analysis": {
-        "translation": "哪怕只停一小会儿，也可能挡住应急车辆。",
+        "translation": "哪怕只停一下，也可能挡住紧急车辆。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the officer's reply is standard American safety reasoning: 'even' concedes her point's smallest version and still finds it dangerous.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; clear, official-sounding reasoning typical of a police officer or safety notice.",
           "evidence": [
-            "'emergency vehicles' is the official collective term for fire trucks, ambulances, and police cars.",
-            "'can block' states a possibility, not a certainty — enough for the rule."
+            "\"Even a quick stop\" picks up her own words and turns them against her, a natural spoken rebuttal.",
+            "\"block emergency vehicles\" is the standard collocation; \"emergency vehicles\" covers fire trucks, ambulances, and police cars.",
+            "\"can\" expresses possibility, which is the realistic claim; \"will\" would overstate it."
           ]
         },
         "terms": [
           {
-            "term": "block",
-            "chinese": "挡住；堵塞",
-            "ipa": "/blɑk/",
-            "originalMeaning": "To obstruct a passage. Her car sits where a fire truck would need to pass.",
+            "term": "emergency vehicle",
+            "chinese": "紧急车辆；救援车辆",
+            "ipa": "/ɪˈmɝdʒənsi ˌvihɪkəl/",
+            "originalMeaning": "A fire truck, ambulance, police car, or similar vehicle responding to an emergency. Here it explains why the fire lane must stay open.",
             "synonyms": [
-              "obstruct",
-              "bar",
-              "clog"
-            ],
-            "antonyms": [
-              "clear",
-              "open up"
-            ],
-            "examples": [
-              "A fallen tree blocked the road.",
-              "Don't block the driveway."
-            ],
-            "historicalEvolution": "From Old French bloc, a block of wood; the 'obstruct' verb sense follows directly from putting a block in the way."
-          },
-          {
-            "term": "emergency vehicles",
-            "chinese": "应急车辆",
-            "ipa": "/ɪˈmɚdʒənsi ˈviɪkəlz/",
-            "originalMeaning": "The official term for fire trucks, ambulances, and police vehicles responding to calls. The fire lane exists for them.",
-            "synonyms": [
-              "first-responder vehicles",
-              "rescue vehicles"
-            ],
-            "antonyms": [
-              "regular traffic",
-              "civilian cars"
-            ],
-            "examples": [
-              "Pull over for emergency vehicles.",
-              "Emergency vehicles need a clear lane."
-            ],
-            "historicalEvolution": "'Emergency' from Latin emergere, 'to rise up'; the official vehicle category is a 20th-century administrative term."
-          },
-          {
-            "term": "even",
-            "chinese": "哪怕；甚至",
-            "ipa": "/ˈivɪn/",
-            "originalMeaning": "As a scalar adverb, 'even' takes the weakest case and shows the claim still holds: if even a quick stop is a problem, any stop is.",
-            "synonyms": [
-              "including even",
-              "so much as"
+              "first responders",
+              "fire trucks and ambulances"
             ],
             "antonyms": [],
             "examples": [
-              "Even a small leak can flood the basement.",
-              "He didn't even look up."
+              "Pull over to the right when an emergency vehicle comes up behind you.",
+              "The street was closed to everyone except emergency vehicles."
             ],
-            "historicalEvolution": "Old English efen meant 'level, equal'; the scalar 'even' of surprise developed in Middle English."
+            "historicalEvolution": "A 20th-century compound from 'emergency' (Latin emergere, 'to rise out') and 'vehicle' (Latin vehiculum, 'carriage'); common in traffic law."
+          },
+          {
+            "term": "block",
+            "chinese": "挡住；堵住",
+            "ipa": "/blɑk/",
+            "originalMeaning": "To stand in the way so that something cannot pass or get through. Here a parked car could stop fire trucks from reaching the building.",
+            "synonyms": [
+              "obstruct",
+              "get in the way of"
+            ],
+            "antonyms": [
+              "clear",
+              "make way for"
+            ],
+            "examples": [
+              "A delivery truck was blocking the whole lane.",
+              "Please don't block the exit with your bags."
+            ],
+            "historicalEvolution": "From Middle French bloquer; the sense 'to obstruct' is recorded in English from the 1600s."
+          },
+          {
+            "term": "even (focus adverb)",
+            "chinese": "即使；哪怕",
+            "ipa": "/ˈivən/",
+            "originalMeaning": "An adverb that marks the least likely or most extreme case, implying the claim holds for all others too. Here it says that if a brief stop is a problem, any stop is.",
+            "synonyms": [
+              "even just",
+              "still"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Even a small donation makes a difference.",
+              "Even my grandmother uses that app now."
+            ],
+            "historicalEvolution": "Old English efne, 'level, equal'; the emphasizing adverb sense developed in Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈivɪn ə kwɪk stɑp kæn blɑk ɪˈmɚdʒənsi ˈviɪkəlz/",
-          "fastIpa": "/ˈivɪn ə kwɪk stɑp kən blɑk ɪˈmɚdʒənsi ˈviɪkəlz/",
-          "carefulSpeakerGuide": "EV-en a quick STOP can BLOCK e-MER-gen-cy VE-hi-cles",
+          "slowIpa": "/ˈivən ə ˈkwɪk ˈstɑp kæn ˈblɑk ɪˈmɝdʒənsi ˈvihɪkəlz/",
+          "fastIpa": "/ˈivənə ˈkwɪk ˈstɑp kən ˈblɑk ɪˈmɝdʒənsi ˈviəkəlz/",
+          "carefulSpeakerGuide": "EVEN a QUICK STOP / can BLOCK / e-MER-gen-cy VE-hi-cles",
           "fastSpeechFeatures": [
-            "'can' weakens to /kən/ — it states possibility, not the sentence's focus.",
-            "Stress builds through 'block' to the long final phrase."
+            "\"Even a\": /n/ links into the article, [ˈivənə].",
+            "\"can\": weak form [kən] before the main verb.",
+            "\"vehicles\": the /h/ is dropped in fluent American speech, [ˈviəkəlz].",
+            "\"stop can\": /p/ is unreleased before /k/."
           ],
-          "intonationAndChunking": "Even a quick stop / can block emergency VEHICLES ↘ — the weakest case, then the danger.",
-          "keyDifference": "Fluent delivery weakens 'can'; careful delivery gives it full /kæn/, which would wrongly stress it."
+          "intonationAndChunking": "EVen a quick STOP ↗ / can block emergency VEhicles ↘ — EVen is emphatic, the first group rises, and the fall lands on VEhicles, the information focus.",
+          "keyDifference": "Careful speech says full \"can\" and pronounces the /h/ in \"vehicles\"; fluent speech weakens \"can\" to [kən] and says \"vee-uh-kulz.\""
         },
-        "naturalSpeechIpa": "/ˈivɪn ə kwɪk stɑp kən blɑk ɪˈmɚdʒənsi ˈviɪkəlz/",
         "grammar": {
-          "structure": "One clause: scalar adverb 'Even' + subject 'a quick stop' + modal 'can' + verb 'block' + object 'emergency vehicles'.",
+          "structure": "Main clause: subject \"Even a quick stop\" + modal \"can\" + verb \"block\" + object \"emergency vehicles\".",
           "points": [
             {
-              "label": "Scalar 'even'",
+              "label": "Focus adverb modifying a noun phrase",
               "excerpt": "Even a quick stop",
-              "explanation": "'Even' places 'a quick stop' at the harmless end of the scale and shows the danger still applies — the officer's whole rebuttal in one word."
+              "explanation": "\"Even\" attaches to the subject noun phrase and marks it as the extreme case; placed elsewhere (\"A quick stop can even block…\") it would shift focus to the verb."
             },
             {
               "label": "Modal of possibility",
               "excerpt": "can block",
-              "explanation": "'Can' claims only that blocking is possible; fire-lane law is built on exactly that possibility."
+              "explanation": "\"Can\" states a general possibility; \"could\" would sound more hypothetical and \"will\" would claim certainty."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a police officer explaining to a driver how a parked car could block a fire truck's path along a red-curbed lane, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 wide shot of a red fire truck with lights on stuck behind a car parked in a striped fire lane in front of an apartment building, a police officer gesturing at the scene; daytime, clear light, low camera angle emphasizing the blocked lane. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈivənə ˈkwɪk ˈstɑp kən ˈblɑk ɪˈmɝdʒənsi ˈviəkəlz/"
       }
     },
     {
       "id": "09",
       "text": "I'll move it right now.",
       "speaker": "女主",
-      "ipa": "/aɪl muvɪt raɪt naʊ/",
+      "ipa": "/ɑl ˈmuvɪʔ ˈraɪʔ ˈnaʊ/",
       "image": "rednote/live-lep012/09.webp",
       "sourcePanels": [
         17
       ],
       "focus": "right now",
       "analysis": {
-        "translation": "我现在就把车挪走。",
+        "translation": "我马上就挪车。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'I'll move it right now' is the standard cooperative response to an American officer: an immediate, unqualified promise to fix the problem.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; a prompt, cooperative promise.",
           "evidence": [
-            "'right now' adds urgency and good faith.",
-            "The contracted 'I'll' marks a decision made on the spot."
+            "\"I'll\" expresses a decision made on the spot, the normal form for offers and promises.",
+            "\"move it\" with \"it\" for the car is natural once the car is the topic.",
+            "\"right now\" intensifies \"now\" and signals urgency."
           ]
         },
         "terms": [
           {
             "term": "right now",
             "chinese": "马上；立刻",
-            "ipa": "/raɪt naʊ/",
-            "originalMeaning": "Immediately, this very moment. She promises the car will move without any delay.",
+            "ipa": "/ˌraɪt ˈnaʊ/",
+            "originalMeaning": "Immediately, at this very moment. Here it stresses that she will act at once.",
             "synonyms": [
-              "immediately",
               "right away",
+              "immediately",
               "this second"
             ],
             "antonyms": [
               "later",
-              "eventually",
-              "when I get to it"
+              "in a while"
             ],
             "examples": [
-              "I'll do it right now.",
-              "We need a plumber right now."
+              "I can't talk right now; can I call you back?",
+              "If we leave right now, we'll make the 6:15 train."
             ],
-            "historicalEvolution": "'Right' as an intensifier of time words ('right now', 'right here') is an old pattern meaning 'exactly, precisely'."
+            "historicalEvolution": "'Right' as an intensifier meaning 'exactly' is old in English; 'right now' is especially common in American usage from the 1800s."
           },
           {
-            "term": "move it",
-            "chinese": "把（车）挪走",
-            "ipa": "/muv ɪt/",
-            "originalMeaning": "To relocate the car. 'It' is the car, identified by the whole scene; 'move' covers the short drive to a legal space.",
+            "term": "move (a car)",
+            "chinese": "挪（车）",
+            "ipa": "/muv/",
+            "originalMeaning": "To drive a parked vehicle to a different spot. Here it means taking her car out of the fire lane.",
             "synonyms": [
-              "move the car",
-              "relocate it"
+              "repark",
+              "pull out"
             ],
             "antonyms": [
-              "leave it",
-              "keep it there"
+              "leave it"
             ],
             "examples": [
-              "I'll move it to the other side.",
-              "Can you move it forward a bit?"
+              "Can you move your car? I need to get out of the garage.",
+              "We have to move the cars before the street sweeper comes."
             ],
-            "historicalEvolution": "'Move' from Latin movere; the car-relocation use is an everyday modern application."
+            "historicalEvolution": "From Latin movere via Anglo-French; the vehicle sense is a natural extension of the general meaning."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪl muv ɪt raɪt naʊ/",
-          "fastIpa": "/aɪl muvɪt raɪt naʊ/",
-          "carefulSpeakerGuide": "I'll MOVE it RIGHT NOW",
+          "slowIpa": "/aɪl ˈmuv ɪt ˈraɪt ˈnaʊ/",
+          "fastIpa": "/ɑl ˈmuvɪʔ ˈraɪʔ ˈnaʊ/",
+          "carefulSpeakerGuide": "i'll MOVE it / right NOW",
           "fastSpeechFeatures": [
-            "'move it' links as /muvɪt/.",
-            "Double stress on 'move' and 'right now' performs cooperation."
+            "\"I'll\": often reduced to [ɑl].",
+            "\"move it\": /v/ links into \"it,\" [ˈmuvɪt].",
+            "\"it right\": the /t/ of \"it\" is glottalized before /r/, [ɪʔ].",
+            "\"right now\": the /t/ is glottalized before /n/, [raɪʔ naʊ]."
           ],
-          "intonationAndChunking": "I'll move it / right NOW ↘ — promise, then immediacy.",
-          "keyDifference": "Fluent delivery links 'move it'; careful delivery separates the words."
+          "intonationAndChunking": "i'll MOVE it / right NOW ↘ — a single fall on NOW, the information focus.",
+          "keyDifference": "Careful speech releases both /t/ sounds; fluent speech glottalizes them and blends \"move it\" into one word."
         },
-        "naturalSpeechIpa": "/aɪl muvɪt raɪt naʊ/",
         "grammar": {
-          "structure": "One clause: subject 'I' + future ''ll' + verb phrase 'move it' + time adverbial 'right now'.",
+          "structure": "Main clause: subject \"I\" + modal \"'ll\" + verb \"move\" + object \"it\" + time adverbial \"right now\".",
           "points": [
             {
-              "label": "Spontaneous future ''ll'",
+              "label": "Will for spontaneous decisions",
               "excerpt": "I'll move it",
-              "explanation": "''ll' is chosen at the moment of speaking — a decision and a promise in one, the classic use of the contracted future."
+              "explanation": "\"Will\" signals a promise made at the moment of speaking; \"I'm going to move it\" would suggest she had already planned to."
+            },
+            {
+              "label": "Intensified time adverbial",
+              "excerpt": "right now",
+              "explanation": "\"Right\" strengthens \"now\" to mean 'this instant,' reassuring the officer of her cooperation."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a driver fishing out her car keys and hurrying toward her car to move it, police officer watching, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman quickly opening the driver's door of her car parked at a red curb, keys in hand, glancing back at a police officer holding a ticket book; daylight, motion suggesting haste. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɑl ˈmuvɪʔ ˈraɪʔ ˈnaʊ/"
       }
     },
     {
       "id": "10",
       "text": "Could you give me a warning this time?",
       "speaker": "女主",
-      "ipa": "/kədʒə ɡɪv mi ə ˈwɔrnɪŋ ðɪs taɪm/",
+      "ipa": "/kʊdʒə ˈɡɪmiə ˈwɔrnɪŋ ðɪs ˈtaɪm/",
       "image": "rednote/live-lep012/10.webp",
       "sourcePanels": [
         19,
@@ -745,158 +836,181 @@
       ],
       "focus": "warning",
       "analysis": {
-        "translation": "这次能只给我一个（口头）警告吗？",
+        "translation": "这次能不能就给我个警告？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — asking an American officer for 'a warning this time' is a recognized, hopeful move; officers do have the discretion to warn instead of ticket.",
+          "status": "shared",
+          "explanation": "Yes — natural and polite; the most idiomatic American version is \"Could you let me off with a warning this time?\" but this wording is fully natural.",
           "evidence": [
-            "'this time' asks for a one-time exception, not a rule change.",
-            "'Could you' keeps the plea courteous."
+            "\"Could you…?\" is the polite request form; \"Can you…?\" would be more casual.",
+            "\"give me a warning\" means skip the ticket and just warn her; \"let me off with a warning\" is the set phrase Americans often use.",
+            "\"this time\" implies it is a first offense and she won't repeat it."
           ]
         },
         "terms": [
           {
-            "term": "warning",
-            "chinese": "警告（不开单）",
-            "ipa": "/ˈwɔrnɪŋ/",
-            "originalMeaning": "In a traffic stop, a formal caution given instead of a ticket. She asks to be let off with words rather than a fine.",
+            "term": "give someone a warning",
+            "chinese": "给某人一个警告（不罚款）",
+            "ipa": "/ˈɡɪv ˌsʌmˌwʌn ə ˈwɔrnɪŋ/",
+            "originalMeaning": "Of police, to caution a driver about a violation without issuing a fine. Here she asks to be excused from the ticket.",
             "synonyms": [
-              "a verbal warning",
-              "a pass (this time)"
+              "let someone off with a warning",
+              "let it slide"
             ],
             "antonyms": [
-              "a ticket",
-              "a citation"
+              "give someone a ticket",
+              "write someone up"
             ],
             "examples": [
-              "The officer let her off with a warning.",
-              "This is your last warning."
+              "The officer gave me a warning for the broken taillight.",
+              "I was speeding, but he just gave me a warning."
             ],
-            "historicalEvolution": "From Old English war(e)nian, 'to give notice'; the police sense of a caution in place of a penalty is modern."
+            "historicalEvolution": "'Warning' is from Old English warnian, 'to caution'; its use for a police caution instead of a penalty is modern."
           },
           {
             "term": "this time",
-            "chinese": "这次",
-            "ipa": "/ðɪs taɪm/",
-            "originalMeaning": "On this occasion. The phrase quietly promises there will not be a next time.",
+            "chinese": "这一次",
+            "ipa": "/ˌðɪs ˈtaɪm/",
+            "originalMeaning": "On this particular occasion, often implying an exception that won't be repeated. Here it frames the request as a one-time favor.",
             "synonyms": [
               "just this once",
               "on this occasion"
             ],
             "antonyms": [
               "every time",
-              "as always"
+              "next time"
             ],
             "examples": [
-              "Let it slide this time.",
-              "This time, read the sign first."
+              "I'll let it go this time, but don't be late again.",
+              "This time, let's book the hotel in advance."
             ],
-            "historicalEvolution": "'This time' as an occasion marker is an old deictic pattern; in pleas it conventionally implies a first offense."
+            "historicalEvolution": "An ordinary demonstrative phrase; 'time' meaning 'occasion' dates from Old English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/kʊd jə ɡɪv mi ə ˈwɔrnɪŋ ðɪs taɪm/",
-          "fastIpa": "/kədʒə ɡɪv mi ə ˈwɔrnɪŋ ðɪs taɪm/",
-          "carefulSpeakerGuide": "could you GIVE me a WARN-ing this TIME?",
+          "slowIpa": "/kʊd ju ˈɡɪv mi ə ˈwɔrnɪŋ ðɪs ˈtaɪm/",
+          "fastIpa": "/kʊdʒə ˈɡɪmiə ˈwɔrnɪŋ ðɪs ˈtaɪm/",
+          "carefulSpeakerGuide": "could you GIVE me a WARN-ing / this TIME",
           "fastSpeechFeatures": [
-            "'could you' fuses to /kədʒə/.",
-            "The plea rises hopefully on 'time'."
+            "\"Could you\": /d/ + /j/ merge into [dʒ] and \"you\" weakens, [kʊdʒə].",
+            "\"give me\": the /v/ assimilates and drops, [ˈɡɪmi].",
+            "\"me a\": the two vowels link with a glide, [miə]."
           ],
-          "intonationAndChunking": "Could you give me a warning / this TIME? ↗ — the request, then the one-time plea.",
-          "keyDifference": "Fluent delivery fuses 'could you'; careful delivery separates it, but the hopeful rise stays."
+          "intonationAndChunking": "could you give me a WARNing ↗ / this TIME ↗ — a hopeful rising yes/no question; the information focus is WARNing.",
+          "keyDifference": "Careful speech says \"could you give me\" word by word; fluent speech blends it into \"cudja gimme.\""
         },
-        "naturalSpeechIpa": "/kədʒə ɡɪv mi ə ˈwɔrnɪŋ ðɪs taɪm/",
         "grammar": {
-          "structure": "A polite request question: 'Could you' + verb 'give' + indirect object 'me' + direct object 'a warning' + occasion phrase 'this time'.",
+          "structure": "Yes/no question: modal \"Could\" + subject \"you\" + verb \"give\" + indirect object \"me\" + direct object \"a warning\" + time adverbial \"this time\".",
           "points": [
             {
-              "label": "Double object with 'give'",
-              "excerpt": "give me a warning",
-              "explanation": "'Give + person + thing' needs no preposition; the 'thing' here is a discretionary act of leniency."
+              "label": "Polite request with could",
+              "excerpt": "Could you",
+              "explanation": "\"Could\" is past in form but refers to the present; it is more tentative and polite than \"Can you,\" fitting a request to a police officer."
             },
             {
-              "label": "Plea-limiting 'this time'",
-              "excerpt": "a warning this time",
-              "explanation": "'This time' bounds the request to a single exception — the smallest possible ask, chosen to be easy to grant."
+              "label": "Ditransitive verb",
+              "excerpt": "give me a warning",
+              "explanation": "\"Give\" takes two objects: the recipient \"me\" before the thing \"a warning\"; \"give a warning to me\" is grammatical but sounds unnatural here."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a driver pleading hopefully with a police officer, hands clasped, asking for a warning instead of a ticket, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman with pleading eyes and hands pressed together facing a police officer who is holding a ticket book and pen, beside her car at a red curb; daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kʊdʒə ˈɡɪmiə ˈwɔrnɪŋ ðɪs ˈtaɪm/"
       }
     },
     {
       "id": "11",
       "text": "I'm still issuing the ticket.",
       "speaker": "警察",
-      "ipa": "/aɪm stɪl ˈɪʃuɪŋ ðə ˈtɪkɪt/",
+      "ipa": "/ɑm ˈstɪl ˈɪʃuɪn ðə ˈtɪkɪt/",
       "image": "rednote/live-lep012/11.webp",
       "sourcePanels": [
         22
       ],
       "focus": "issuing the ticket",
       "analysis": {
-        "translation": "这张罚单我还是要开。",
+        "translation": "罚单我还是得开。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'issue' is the official verb American officers use for writing a citation, and 'still' politely refuses her plea without hostility.",
+          "status": "shared",
+          "explanation": "Yes — natural, slightly official wording; in casual speech American officers also say \"I'm still going to write you a ticket.\"",
           "evidence": [
-            "'I'm issuing' reports an action already under way on his tablet.",
-            "The refusal is procedural, not personal."
+            "\"issue the ticket\" is the formal, procedural collocation police use; \"write you a ticket\" is the everyday equivalent.",
+            "\"still\" signals that her request doesn't change his decision.",
+            "Present progressive \"I'm issuing\" describes an action already underway, which is accurate as he writes it."
           ]
         },
         "terms": [
           {
-            "term": "issue",
-            "chinese": "开具（罚单）",
-            "ipa": "/ˈɪʃu/",
-            "originalMeaning": "To officially give out a document. Officers 'issue' tickets, permits, and warnings; the word marks the act as formal and recorded.",
+            "term": "issue a ticket",
+            "chinese": "开罚单",
+            "ipa": "/ˈɪʃu ə ˈtɪkɪt/",
+            "originalMeaning": "Of an official, to formally give someone a citation for a violation. Here the officer confirms he is writing the parking ticket.",
             "synonyms": [
-              "write (a ticket)",
-              "give (a ticket)",
-              "hand out"
+              "write a ticket",
+              "cite",
+              "give a ticket"
             ],
             "antonyms": [
-              "void",
-              "dismiss",
-              "tear up"
+              "let off with a warning"
             ],
             "examples": [
-              "The officer issued two tickets.",
-              "Permits are issued by the city."
+              "The city issued over 2,000 parking tickets during the parade.",
+              "Officers can issue a ticket for texting while driving."
             ],
-            "historicalEvolution": "From Latin exire via French issue, 'a going out'; the official-document sense grew as bureaucracies formalized."
+            "historicalEvolution": "'Issue' comes from Old French issue, 'exit'; the sense 'to give out officially' developed by the 1600s and is standard in legal and administrative English."
+          },
+          {
+            "term": "still (despite)",
+            "chinese": "还是；仍然",
+            "ipa": "/stɪl/",
+            "originalMeaning": "Nevertheless; in spite of what was just said. Here it refuses her request politely but firmly.",
+            "synonyms": [
+              "anyway",
+              "nonetheless"
+            ],
+            "antonyms": [],
+            "examples": [
+              "It was raining, but we still went hiking.",
+              "I know you're busy, but I still need that report today."
+            ],
+            "historicalEvolution": "Old English stille, 'motionless'; the senses 'up to now' and 'nevertheless' developed in Middle and Early Modern English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm stɪl ˈɪʃuɪŋ ðə ˈtɪkɪt/",
-          "fastIpa": "/aɪm stɪl ˈɪʃuɪŋ ðə ˈtɪkɪt/",
-          "carefulSpeakerGuide": "I'm STILL IS-su-ing the TICK-et",
+          "slowIpa": "/aɪm ˈstɪl ˈɪʃuɪŋ ðə ˈtɪkɪt/",
+          "fastIpa": "/ɑm ˈstɪl ˈɪʃuɪn ðə ˈtɪkɪt/",
+          "carefulSpeakerGuide": "i'm STILL / IS-su-ing the TICK-et",
           "fastSpeechFeatures": [
-            "Stress on 'still' carries the refusal.",
-            "The sentence is delivered evenly, without anger."
+            "\"I'm\": often reduced to [ɑm].",
+            "\"still\": dark /l/ at the end, [stɪɫ].",
+            "\"issuing\": the -ing ending often relaxes to [ɪn] in quick speech."
           ],
-          "intonationAndChunking": "I'm STILL / issuing the ticket ↘ — the plea answered, the process continuing.",
-          "keyDifference": "Little reduction occurs; official statements are enunciated."
+          "intonationAndChunking": "i'm STILL ↗ / ISsuing the TICKet ↘ — STILL carries contrastive stress against her request; the fall on TICKet ends the statement firmly.",
+          "keyDifference": "Careful speech keeps a full [aɪm] and [ɪŋ]; fluent speech reduces \"I'm\" and may soften -ing to [ɪn], but STILL stays strong."
         },
-        "naturalSpeechIpa": "/aɪm stɪl ˈɪʃuɪŋ ðə ˈtɪkɪt/",
         "grammar": {
-          "structure": "One clause in the present continuous: subject 'I' + ''m' + adverb 'still' + verb 'issuing' + object 'the ticket'.",
+          "structure": "Main clause: subject \"I\" + \"'m\" + adverb \"still\" + present participle \"issuing\" + object \"the ticket\".",
           "points": [
             {
-              "label": "Refusing 'still'",
+              "label": "Present progressive",
+              "excerpt": "I'm still issuing",
+              "explanation": "The progressive describes an action in process now; \"I'll still issue\" would refer to the future, while this says the ticket is already being written."
+            },
+            {
+              "label": "Adverb position",
               "excerpt": "still issuing",
-              "explanation": "'Still' says the action continues despite what was just said — a compact, courteous 'no' to her request for a warning."
+              "explanation": "\"Still\" goes after the auxiliary \"'m\" and before the participle, its normal mid-sentence position."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a police officer calmly continuing to enter a ticket on his tablet while declining a driver's plea, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 close-up of a police officer's hands writing a parking ticket on a clipboard beside a car, the disappointed face of a young woman softly out of focus in the background; daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɑm ˈstɪl ˈɪʃuɪn ðə ˈtɪkɪt/"
       }
     },
     {
       "id": "12",
       "text": "This lane has to stay clear.",
       "speaker": "警察",
-      "ipa": "/ðɪs leɪn hæstə steɪ klɪr/",
+      "ipa": "/ðɪs ˈleɪn ˈhæstə ˈsteɪ ˈklɪr/",
       "image": "rednote/live-lep012/12.webp",
       "sourcePanels": [
         23,
@@ -904,92 +1018,92 @@
       ],
       "focus": "stay clear",
       "analysis": {
-        "translation": "这条通道必须保持畅通。",
+        "translation": "这条通道必须一直保持畅通。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'stay clear' is the language of American safety signage, and 'has to' states the rule as a necessity, not a preference.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; plain, rule-stating language.",
           "evidence": [
-            "The sentence gives the reason for the ticket in six words.",
-            "'this lane' keeps the focus on the space, not on her."
+            "\"has to\" expresses an external rule; it is the more conversational alternative to \"must.\"",
+            "\"stay clear\" means remain empty and unblocked; \"be kept clear\" is the more formal variant on signs."
           ]
         },
         "terms": [
           {
             "term": "stay clear",
-            "chinese": "保持畅通；无遮挡",
-            "ipa": "/steɪ klɪr/",
-            "originalMeaning": "To remain unobstructed. The lane's whole purpose is to be empty whenever an emergency vehicle needs it.",
+            "chinese": "保持畅通",
+            "ipa": "/ˌsteɪ ˈklɪr/",
+            "originalMeaning": "To remain free of obstacles. Here it means the fire lane must stay empty at all times. With \"of\" it can also mean avoid something (\"stay clear of him\").",
             "synonyms": [
               "stay open",
-              "remain unobstructed",
-              "be kept clear"
+              "be kept clear",
+              "remain unobstructed"
             ],
             "antonyms": [
               "get blocked",
               "be obstructed"
             ],
             "examples": [
-              "This exit has to stay clear.",
-              "Keep the hallway clear of boxes."
+              "The hallway has to stay clear in case of a fire drill.",
+              "Keep the driveway clear so the moving truck can back in."
             ],
-            "historicalEvolution": "'Clear' from Latin clarus, 'bright, distinct', extended to 'free of obstruction'; 'stay clear' is its signage formula."
+            "historicalEvolution": "'Clear' meaning 'free of obstruction' is from Old French cler, 'bright, clear'; the obstruction sense dates from Middle English."
           },
           {
-            "term": "has to",
+            "term": "have to",
             "chinese": "必须",
-            "ipa": "/hæz tə/",
-            "originalMeaning": "Is required to. The obligation comes from the fire code, not from the officer's mood.",
+            "ipa": "/ˈhæf tu/",
+            "originalMeaning": "To be required by a rule or circumstance. Here it states a regulation, not the officer's personal wish.",
             "synonyms": [
               "must",
-              "needs to",
-              "is required to"
+              "need to",
+              "be required to"
             ],
             "antonyms": [
-              "may",
-              "can choose to"
+              "don't have to",
+              "be optional"
             ],
             "examples": [
-              "The lane has to stay clear.",
-              "You have to wear a seatbelt."
+              "You have to show your ID at the front desk.",
+              "Sorry, I have to leave early today."
             ],
-            "historicalEvolution": "'Have to' replaced 'must' as the everyday obligation form in the 19th century; third-person 'has to' is its singular form."
+            "historicalEvolution": "'Have' plus infinitive in the sense of obligation developed in Middle English and became the dominant spoken form over 'must.'"
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðɪs leɪn hæz tə steɪ klɪr/",
-          "fastIpa": "/ðɪs leɪn hæstə steɪ klɪr/",
-          "carefulSpeakerGuide": "this LANE has to STAY CLEAR",
+          "slowIpa": "/ðɪs ˈleɪn hæz tu ˈsteɪ ˈklɪr/",
+          "fastIpa": "/ðɪs ˈleɪn ˈhæstə ˈsteɪ ˈklɪr/",
+          "carefulSpeakerGuide": "THIS LANE / HAS to stay CLEAR",
           "fastSpeechFeatures": [
-            "'has to' compresses to /hæstə/.",
-            "Stress lands on 'lane' and 'clear', the rule's subject and demand."
+            "\"has to\": /z/ devoices before /t/ and \"to\" weakens, [ˈhæstə].",
+            "\"stay clear\": the two stressed syllables keep an even rhythm, with the focal stress on \"clear.\""
           ],
-          "intonationAndChunking": "This lane / has to stay CLEAR ↘ — a rule stated, not argued.",
-          "keyDifference": "Fluent delivery fuses 'has to'; careful delivery separates it."
+          "intonationAndChunking": "this LANE ↗ / has to stay CLEAR ↘ — the topic rises slightly, and the fall on CLEAR gives the information focus.",
+          "keyDifference": "Careful speech says \"has to\" as [hæz tu]; fluent speech always devoices it to \"hasta\" [ˈhæstə]."
         },
-        "naturalSpeechIpa": "/ðɪs leɪn hæstə steɪ klɪr/",
         "grammar": {
-          "structure": "One clause: subject 'This lane' + obligation 'has to' + verb phrase 'stay clear'.",
+          "structure": "Main clause: subject \"This lane\" + semi-modal \"has to\" + linking verb \"stay\" + adjective complement \"clear\".",
           "points": [
             {
-              "label": "'stay' + adjective",
-              "excerpt": "stay clear",
-              "explanation": "'Stay' here means 'remain in a state': the lane must continuously be clear, not just be cleared once."
+              "label": "Semi-modal of obligation",
+              "excerpt": "has to",
+              "explanation": "\"Have to\" expresses obligation from an outside rule and, unlike \"must,\" agrees with the subject (\"has\"); it is the normal choice in speech."
             },
             {
-              "label": "External obligation",
-              "excerpt": "has to stay",
-              "explanation": "'Has to' points to a rule outside the speaker — the fire code — which is why arguing cannot change it."
+              "label": "Linking verb + adjective",
+              "excerpt": "stay clear",
+              "explanation": "\"Stay\" works like \"be\" and takes the adjective \"clear,\" describing an ongoing state rather than an action."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of an empty fire lane with a red curb stretching along a storefront, kept completely clear of cars, daylight, wide shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 wide shot of an empty fire lane along a building, red-painted curb and diagonal white stripes, a police officer gesturing along its length while a young woman listens beside her car; even daylight, camera at curb level looking down the lane. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðɪs ˈleɪn ˈhæstə ˈsteɪ ˈklɪr/"
       }
     },
     {
       "id": "13",
       "text": "Okay.",
       "speaker": "女主",
-      "ipa": "/oʊˈkeɪ/",
+      "ipa": "/oˈkeɪ/",
       "image": "rednote/live-lep012/13.webp",
       "sourcePanels": [
         26
@@ -998,156 +1112,152 @@
       "analysis": {
         "translation": "好吧。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this 'Okay.' is the resigned American acceptance: the argument is over and the ticket is coming.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; a resigned acceptance of the officer's decision.",
           "evidence": [
-            "Its flat fall contrasts with an enthusiastic 'Okay!'.",
-            "Accepting without further protest is the wise move in a traffic stop."
+            "\"Okay\" said with a falling tone shows acceptance without enthusiasm; it is American in origin but now used worldwide."
           ]
         },
         "terms": [
           {
-            "term": "okay",
-            "chinese": "好吧（认了）",
+            "term": "Okay (resigned acceptance)",
+            "chinese": "好吧",
             "ipa": "/oʊˈkeɪ/",
-            "originalMeaning": "The all-purpose agreement token, here in its resigned key: she accepts the ticket and moves on to practical questions.",
+            "originalMeaning": "A response that accepts something, often reluctantly, depending on tone. Here it signals she gives up arguing.",
             "synonyms": [
-              "alright",
-              "fine",
-              "understood"
+              "Fine",
+              "All right",
+              "Fair enough"
             ],
             "antonyms": [
-              "no way",
-              "absolutely not"
+              "No way"
             ],
             "examples": [
-              "Okay, I'll pay it online.",
-              "Okay. What do I do next?"
+              "\"We're out of the large size.\" \"Okay, I'll take a medium.\"",
+              "Okay, I get it. I'll be more careful."
             ],
-            "historicalEvolution": "First printed in 1839 in Boston as a joking abbreviation of 'oll korrect'; its tone, from eager to resigned, is set entirely by delivery."
+            "historicalEvolution": "Originated in Boston newspapers in 1839 as a jokey abbreviation of 'oll korrect'; it spread worldwide from American English."
           }
         ],
         "pronunciation": {
           "slowIpa": "/oʊˈkeɪ/",
-          "fastIpa": "/oʊˈkeɪ/",
+          "fastIpa": "/oˈkeɪ/",
           "carefulSpeakerGuide": "o-KAY",
           "fastSpeechFeatures": [
-            "A flat, falling delivery — no rise, no energy.",
-            "The second syllable drops away, closing the argument."
+            "\"Okay\": the first vowel shortens from the diphthong [oʊ] to a brief [o] while the stress stays on the second syllable."
           ],
-          "intonationAndChunking": "O-KAY ↘ — one flat beat of resignation.",
-          "keyDifference": "Careful and fluent forms are identical; the fall is the meaning."
+          "intonationAndChunking": "oKAY ↘ — a low, drawn-out fall signals resignation; a high rise would sound like a question.",
+          "keyDifference": "Careful speech gives both syllables full vowels; quick resigned delivery shortens the first and drops pitch on KAY."
         },
-        "naturalSpeechIpa": "/oʊˈkeɪ/",
         "grammar": {
-          "structure": "A standalone discourse token functioning as a complete response.",
+          "structure": "Single-word response accepting the previous statement.",
           "points": [
             {
-              "label": "Resigned acceptance",
-              "excerpt": "Okay",
-              "explanation": "The token concedes the whole previous exchange; what it accepts — the ticket — is fully specified by context."
+              "label": "Interjection as a complete turn",
+              "excerpt": "Okay.",
+              "explanation": "The word functions as a full reply, showing acceptance; tone, not grammar, carries whether it is cheerful or resigned."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a driver accepting a ticket from an officer with a resigned nod, daylight, medium close-up, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young woman beside her car exhaling and nodding in resigned acceptance, shoulders slightly dropped, a police officer's arm with a ticket book at the edge of the frame; soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oˈkeɪ/"
       }
     },
     {
       "id": "14",
       "text": "How do I find out what the fine is?",
       "speaker": "女主",
-      "ipa": "/haʊ dəwaɪ faɪnd aʊt wʌt ðə faɪn ɪz/",
+      "ipa": "/ˈhaʊ də aɪ faɪnˈdaʊʔ wʌʔ ðə ˈfaɪn ɪz/",
       "image": "rednote/live-lep012/14.webp",
       "sourcePanels": [
         28
       ],
       "focus": "fine",
       "analysis": {
-        "translation": "我要怎么查罚款是多少？",
+        "translation": "那我怎么知道要罚多少钱？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'find out' for discovering official information and 'fine' for the money penalty are both standard American usage; US tickets typically do not print the amount, so the question is a real one.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; a practical question in plain spoken English.",
           "evidence": [
-            "Many US jurisdictions make drivers look the fine up online or by phone.",
-            "'How do I...?' asks for the procedure, not the amount itself."
+            "\"find out\" is the everyday phrasal verb for getting information; \"learn\" or \"determine\" would sound stiff.",
+            "\"what the fine is\" correctly uses statement word order inside an embedded question.",
+            "\"How do I…?\" is the standard way to ask for a procedure."
           ]
         },
         "terms": [
           {
             "term": "find out",
-            "chinese": "查明；打听",
-            "ipa": "/faɪnd aʊt/",
-            "originalMeaning": "To discover information by asking or checking. She wants the procedure for learning her penalty.",
+            "chinese": "查明；弄清楚",
+            "ipa": "/ˌfaɪnd ˈaʊt/",
+            "originalMeaning": "To discover a fact, by asking, checking, or by chance. Here she wants to know how to learn the amount owed.",
             "synonyms": [
-              "check",
+              "figure out",
               "look up",
-              "ask"
+              "learn"
             ],
-            "antonyms": [
-              "guess",
-              "assume"
-            ],
+            "antonyms": [],
             "examples": [
-              "Find out when the office closes.",
-              "I need to find out my balance."
+              "I'll find out when the store opens and text you.",
+              "We only found out about the party the day before."
             ],
-            "historicalEvolution": "A phrasal verb from 'find' + 'out' (out of hiding, into knowledge), standard since the 19th century."
+            "historicalEvolution": "Combination of 'find' (Old English findan) with the particle 'out,' used in the sense 'discover' since the 1500s."
           },
           {
             "term": "fine",
             "chinese": "罚款",
             "ipa": "/faɪn/",
-            "originalMeaning": "As a noun: money paid as a penalty. Her fine is the amount the ticket will cost if she pays it.",
+            "originalMeaning": "A sum of money paid as a penalty for breaking a rule or law. Here it is the amount she owes for the parking ticket.",
             "synonyms": [
               "penalty",
-              "fee (for a violation)"
+              "charge"
             ],
             "antonyms": [
-              "refund",
-              "reward"
+              "refund"
             ],
             "examples": [
-              "The fine for speeding is $250.",
-              "He paid the fine online."
+              "The fine for parking in a handicapped spot is $350.",
+              "The library charges a small fine for late books."
             ],
-            "historicalEvolution": "From Latin finis, 'end' — a fine was originally the payment that ended a legal matter."
+            "historicalEvolution": "From Old French fin, 'end, settlement,' from Latin finis; the meaning moved from a final payment settling a dispute to a monetary penalty by the 1500s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/haʊ də aɪ faɪnd aʊt wʌt ðə faɪn ɪz/",
-          "fastIpa": "/haʊ dəwaɪ faɪnd aʊt wʌt ðə faɪn ɪz/",
-          "carefulSpeakerGuide": "HOW do I FIND OUT what the FINE is?",
+          "slowIpa": "/ˈhaʊ du aɪ ˈfaɪnd ˈaʊt ˈwʌt ðə ˈfaɪn ɪz/",
+          "fastIpa": "/ˈhaʊ də aɪ faɪnˈdaʊʔ wʌʔ ðə ˈfaɪn ɪz/",
+          "carefulSpeakerGuide": "HOW do i FIND OUT / WHAT the FINE is",
           "fastSpeechFeatures": [
-            "'do I' links to /dəwaɪ/.",
-            "The question rises gently on 'is'."
+            "\"do\": weak form [də].",
+            "\"find out\": the /d/ links into \"out,\" [faɪnˈdaʊt].",
+            "\"out what\": /t/ is glottalized before /w/, [aʊʔ wʌ].",
+            "\"what the\": /t/ is glottalized before /ð/, [wʌʔ ðə]."
           ],
-          "intonationAndChunking": "How do I find out / what the FINE is? ↗ — procedure first, then the unknown amount.",
-          "keyDifference": "Fluent delivery links 'do I'; careful delivery separates them."
+          "intonationAndChunking": "how do i find OUT ↗ / what the FINE is ↘ — a wh-question falling at the end; the information focus is FINE, while \"is\" stays unstressed.",
+          "keyDifference": "Careful speech separates \"find / out / what\"; fluent speech links \"find out\" into \"fine-DOUT\" and glottalizes the /t/ sounds."
         },
-        "naturalSpeechIpa": "/haʊ dəwaɪ faɪnd aʊt wʌt ðə faɪn ɪz/",
         "grammar": {
-          "structure": "A wh-question containing an embedded question: 'How do I find out' + object clause 'what the fine is'.",
+          "structure": "Wh-question \"How do I find out\" + embedded wh-clause object \"what the fine is\".",
           "points": [
             {
-              "label": "Embedded question word order",
+              "label": "Embedded question (statement word order)",
               "excerpt": "what the fine is",
-              "explanation": "Inside a larger sentence, the embedded question uses statement order — 'what the fine is', not 'what is the fine'. This is one of the most common advanced-learner errors."
+              "explanation": "Inside a larger sentence, the question uses subject + verb order; \"what is the fine\" would be wrong here because the clause is the object of \"find out.\""
             },
             {
-              "label": "Procedure question 'How do I'",
-              "excerpt": "How do I find out",
-              "explanation": "'How do I...?' asks for the method or channel, which is why the officer answers by pointing to the ticket's instructions."
+              "label": "Phrasal verb + clause object",
+              "excerpt": "find out what",
+              "explanation": "\"Find out\" takes a whole wh-clause as its object, the common pattern for seeking information."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a driver studying the back of a parking ticket to find instructions for looking up the fine, daylight, medium close-up, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman holding a parking ticket and looking up at a police officer with a questioning expression, the officer pointing at the slip; beside a parked car on a sunny street. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈhaʊ də aɪ faɪnˈdaʊʔ wʌʔ ðə ˈfaɪn ɪz/"
       }
     },
     {
       "id": "15",
       "text": "The ticket explains how to check that and what your options are.",
       "speaker": "警察",
-      "ipa": "/ðə ˈtɪkɪt ɪkˈspleɪnz haʊ tə tʃɛk ðæt ən wʌtʃɚ ˈɑpʃənz ɑr/",
+      "ipa": "/ðə ˈtɪkɪɾ ɪkˈspleɪnz ˈhaʊ tə ˈtʃɛk ˈðæɾən ˈwʌtʃɚ ˈɑpʃənz ɑr/",
       "image": "rednote/live-lep012/15.webp",
       "sourcePanels": [
         29,
@@ -1155,93 +1265,92 @@
       ],
       "focus": "options",
       "analysis": {
-        "translation": "罚单上写明了怎么查询，以及你有哪些处理办法。",
+        "translation": "罚单上写了怎么查，也写了你有哪些处理方式。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — American tickets really do print the response options (pay, contest, or appear), and officers routinely deflect questions to the document like this.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; clear, procedural wording typical of an officer.",
           "evidence": [
-            "'your options' in US legal-consumer language means the choices officially open to you.",
-            "The officer answers the procedure question without quoting any amount."
+            "\"The ticket explains\" treats the document as the explainer, a common and natural way to refer people to written instructions.",
+            "\"what your options are\" is the standard phrase for choices like paying, contesting, or attending traffic school.",
+            "\"check that\" uses \"that\" to point back to the fine amount she just asked about."
           ]
         },
         "terms": [
           {
             "term": "options",
-            "chinese": "可选办法；处理方式",
+            "chinese": "（可选的）处理方式；选择",
             "ipa": "/ˈɑpʃənz/",
-            "originalMeaning": "The choices available for responding to the ticket — typically paying the fine or contesting it in court.",
+            "originalMeaning": "The choices available to someone in a situation. Here it refers to ways of handling the ticket, such as paying online or contesting it.",
             "synonyms": [
               "choices",
-              "alternatives",
-              "courses of action"
+              "alternatives"
             ],
-            "antonyms": [
-              "no choice",
-              "a single outcome"
-            ],
+            "antonyms": [],
             "examples": [
-              "What are my options here?",
-              "Paying online is the easiest option."
+              "Let's look at all our options before we sign the lease.",
+              "If the flight is canceled, the airline will tell you your options."
             ],
-            "historicalEvolution": "From Latin optio, 'choice'; the plural 'your options' is the standard phrase of American consumer and legal guidance."
+            "historicalEvolution": "From Latin optio, 'choice,' via French; in English from the 1600s."
           },
           {
-            "term": "explain",
-            "chinese": "说明；写明",
-            "ipa": "/ɪkˈspleɪn/",
-            "originalMeaning": "To make something clear. Here the ticket document itself 'explains' — the instructions printed on it do the telling.",
+            "term": "what your options are",
+            "chinese": "你有哪些选择",
+            "ipa": "/ˈwʌt jʊr ˈɑpʃənz ˈɑr/",
+            "originalMeaning": "A common phrase used when explaining choices in an official or service context. Here it covers paying or disputing the ticket.",
             "synonyms": [
-              "describe",
-              "spell out",
-              "lay out"
+              "what you can do",
+              "your choices"
             ],
-            "antonyms": [
-              "hide",
-              "leave unclear"
-            ],
+            "antonyms": [],
             "examples": [
-              "The manual explains how to reset it.",
-              "She explained the rules twice."
+              "Talk to a lawyer about what your options are.",
+              "The counselor will explain what your options are for next semester."
             ],
-            "historicalEvolution": "From Latin explanare, 'to make flat and clear'; documents 'explaining' things is a standard modern extension."
+            "historicalEvolution": "A regular embedded question; its use in customer-service and legal contexts is a modern convention."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðə ˈtɪkɪt ɪkˈspleɪnz haʊ tə tʃɛk ðæt ənd wʌt jɔr ˈɑpʃənz ɑr/",
-          "fastIpa": "/ðə ˈtɪkɪt ɪkˈspleɪnz haʊ tə tʃɛk ðæt ən wʌtʃɚ ˈɑpʃənz ɑr/",
-          "carefulSpeakerGuide": "the TICK-et ex-PLAINS how to CHECK that and what your OP-tions are",
+          "slowIpa": "/ðə ˈtɪkɪt ɪkˈspleɪnz ˈhaʊ tu ˈtʃɛk ˈðæt ænd ˈwʌt jʊr ˈɑpʃənz ˈɑr/",
+          "fastIpa": "/ðə ˈtɪkɪɾ ɪkˈspleɪnz ˈhaʊ tə ˈtʃɛk ˈðæɾən ˈwʌtʃɚ ˈɑpʃənz ɑr/",
+          "carefulSpeakerGuide": "the TICK-et ex-PLAINS / HOW to CHECK that / and WHAT your OP-tions are",
           "fastSpeechFeatures": [
-            "'and' reduces to /ən/ between the two clauses.",
-            "'what your' palatalizes to /wʌtʃɚ/.",
-            "'to' weakens to /tə/ before 'check'."
+            "\"ticket explains\": the final /t/ flaps before the vowel, [ˈtɪkɪɾ ɪk-].",
+            "\"that and\": /t/ flaps and \"and\" weakens, [ˈðæɾən].",
+            "\"what your\": /t/ + /j/ merge into [tʃ] and \"your\" weakens, [ˈwʌtʃɚ].",
+            "\"to\": weak form [tə]."
           ],
-          "intonationAndChunking": "The ticket explains / how to check that / and what your options ARE ↘ — a procedural answer in three beats.",
-          "keyDifference": "Fluent delivery shrinks 'and' and 'what your'; careful delivery restores them."
+          "intonationAndChunking": "the ticket exPLAINS ↗ / how to CHECK that ↗ / and what your OPtions are ↘ — a list-like rise on each early group and a final fall; the information focus is OPtions.",
+          "keyDifference": "Careful speech keeps every /t/ and full \"and\" and \"your\"; fluent speech flaps \"ticket explains\" and \"that and,\" and turns \"what your\" into \"wotcher.\""
         },
-        "naturalSpeechIpa": "/ðə ˈtɪkɪt ɪkˈspleɪnz haʊ tə tʃɛk ðæt ən wʌtʃɚ ˈɑpʃənz ɑr/",
         "grammar": {
-          "structure": "One clause with a compound object: subject 'The ticket' + verb 'explains' + two coordinated embedded clauses, 'how to check that' and 'what your options are'.",
+          "structure": "Main clause \"The ticket explains\" + two coordinated objects: \"how to check that\" and \"what your options are\".",
           "points": [
             {
-              "label": "Coordinated embedded clauses",
-              "excerpt": "how to check that and what your options are",
-              "explanation": "Two different embedded forms share one verb: a 'how to + verb' infinitive clause and a 'what' noun clause — the ticket covers both the lookup and the choices."
+              "label": "Wh-word + infinitive",
+              "excerpt": "how to check that",
+              "explanation": "\"How to\" + verb is a reduced question meaning 'how you can check'; it avoids repeating a subject."
             },
             {
-              "label": "Document as subject",
-              "excerpt": "The ticket explains",
-              "explanation": "English lets a document 'explain', 'say', or 'show' — the paper stands in for its printed instructions."
+              "label": "Embedded question (statement word order)",
+              "excerpt": "what your options are",
+              "explanation": "The verb \"are\" comes after the subject \"your options,\" as required in an embedded question; \"what are your options\" is the direct-question form."
+            },
+            {
+              "label": "Coordination of unlike objects",
+              "excerpt": "and what your options are",
+              "explanation": "\"And\" joins an infinitive clause with a finite clause; both work as objects of \"explains,\" so the mix is natural."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a police officer pointing at the printed instructions on the back of a ticket while a driver reads along, daylight, medium close-up, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 close-up over a police officer's shoulder as he hands a printed parking ticket to a young woman and points to a section of it, her eyes on the paper; beside a parked car in daylight, shallow depth of field so the paper surface reads as blank. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈtɪkɪɾ ɪkˈspleɪnz ˈhaʊ tə ˈtʃɛk ˈðæɾən ˈwʌtʃɚ ˈɑpʃənz ɑr/"
       }
     },
     {
       "id": "16",
       "text": "Got it.",
       "speaker": "女主",
-      "ipa": "/ɡɑɾɪt/",
+      "ipa": "/ˈɡɑɾɪʔ/",
       "image": "rednote/live-lep012/16.webp",
       "sourcePanels": [
         32
@@ -1250,141 +1359,145 @@
       "analysis": {
         "translation": "明白了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Got it.' closes the information exchange in standard American fashion: instructions received and understood.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; a quick, casual acknowledgment that information has been understood. It is especially frequent in American speech.",
           "evidence": [
-            "It accepts the officer's deflection to the document without complaint.",
-            "The brevity signals she is done asking about the fine."
+            "\"Got it\" drops the subject \"I've,\" which is normal in this fixed response.",
+            "It means 'I understand,' not 'I received it'; \"Understood\" is the more formal option."
           ]
         },
         "terms": [
           {
-            "term": "got it",
-            "chinese": "明白了",
-            "ipa": "/ɡɑt ɪt/",
-            "originalMeaning": "Understood and noted. She confirms she will read the ticket for the fine and her options.",
+            "term": "Got it.",
+            "chinese": "明白了；知道了",
+            "ipa": "/ˈɡɑt ɪt/",
+            "originalMeaning": "A casual response meaning 'I understand' or 'noted.' Here she acknowledges the officer's explanation. Literally, 'I have obtained it.'",
             "synonyms": [
-              "understood",
-              "noted",
-              "I see"
+              "Understood",
+              "Makes sense",
+              "Gotcha"
             ],
             "antonyms": [
-              "I'm confused",
-              "come again?"
+              "I don't follow"
             ],
             "examples": [
-              "Got it, I'll check online.",
-              "Okay, got it — pay or contest."
+              "\"Turn left at the second light.\" \"Got it.\"",
+              "Got it, I'll send the files by noon."
             ],
-            "historicalEvolution": "From 'get' in its 'receive, understand' sense; the clipped formula '(I) got it' is a 20th-century conversational staple."
+            "historicalEvolution": "From 'I've got it,' where 'got' means 'grasped mentally'; the clipped form became a standard spoken acknowledgment in the 20th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɡɑt ɪt/",
-          "fastIpa": "/ɡɑɾɪt/",
+          "slowIpa": "/ˈɡɑt ɪt/",
+          "fastIpa": "/ˈɡɑɾɪʔ/",
           "carefulSpeakerGuide": "GOT it",
           "fastSpeechFeatures": [
-            "The /t/ of 'got' flaps into 'it': /ɡɑɾɪt/.",
-            "One brisk beat of acknowledgment."
+            "\"Got it\": the /t/ of \"got\" flaps before the vowel, [ˈɡɑɾɪ].",
+            "\"it\": the final /t/ is glottalized, [ɪʔ]."
           ],
-          "intonationAndChunking": "GOT it ↘ — a crisp closing confirmation.",
-          "keyDifference": "Fluent delivery flaps the t; careful delivery separates the words."
+          "intonationAndChunking": "GOT it ↘ — a short fall on GOT; the whole phrase is the focus.",
+          "keyDifference": "Careful speech releases both /t/ sounds; fluent speech gives \"GAH-dih\" with a flap and a glottal stop."
         },
-        "naturalSpeechIpa": "/ɡɑɾɪt/",
         "grammar": {
-          "structure": "An elliptical formula: '(I) got it', with the subject dropped.",
+          "structure": "Fixed response with subject and auxiliary omitted: \"(I've) got it\".",
           "points": [
             {
-              "label": "Dropped subject",
-              "excerpt": "Got it",
-              "explanation": "The past-tense 'got' presents understanding as already achieved, which is why the formula closes topics efficiently."
+              "label": "Ellipsis of the subject and auxiliary",
+              "excerpt": "Got it.",
+              "explanation": "\"I've\" is dropped, as is normal in casual responses; the full \"I've got it\" can sound like 'I'll handle it' rather than 'I understand.'"
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a driver nodding over the ticket in her hands, understanding the instructions, daylight, medium close-up, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman holding a parking ticket and nodding with understanding at a police officer beside her car; natural daylight, relaxed body language. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡɑɾɪʔ/"
       }
     },
     {
       "id": "17",
       "text": "Can I park over there instead?",
       "speaker": "女主",
-      "ipa": "/kənaɪ pɑrk ˈoʊvɚ ðɛr ɪnˈstɛd/",
+      "ipa": "/kənaɪ ˈpɑrk oʊvɚ ˈðɛr ɪnˈstɛd/",
       "image": "rednote/live-lep012/17.webp",
       "sourcePanels": [
         33
       ],
       "focus": "instead",
       "analysis": {
-        "translation": "那我可以停到那边去吗？",
+        "translation": "那我能停到那边去吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — asking where she may park instead is the practical American close to a ticket encounter, and sentence-final 'instead' is the natural way to propose the alternative.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; a practical question about an alternative.",
           "evidence": [
-            "'over there' plus a gesture identifies the legal spaces.",
-            "She asks permission rather than assuming, having learned the lesson."
+            "\"Can I…?\" asks permission in casual speech; \"May I\" would sound overly formal here.",
+            "\"over there\" points to a place some distance away, usually with a gesture.",
+            "\"instead\" at the end signals replacing the current spot."
           ]
         },
         "terms": [
           {
             "term": "instead",
-            "chinese": "改而；代替",
+            "chinese": "（作为替代）改为；换成",
             "ipa": "/ɪnˈstɛd/",
-            "originalMeaning": "As an alternative. She proposes the regular spaces in place of the fire lane.",
+            "originalMeaning": "As a substitute or alternative to something already mentioned. Here it means parking there rather than in the fire lane.",
             "synonyms": [
               "as an alternative",
-              "in its place",
               "rather"
             ],
             "antonyms": [],
             "examples": [
-              "Can I sit here instead?",
-              "We took the train instead."
+              "The café was closed, so we got pizza instead.",
+              "Can we meet on Thursday instead?"
             ],
-            "historicalEvolution": "From 'in' + 'stead' (Old English stede, 'place'): literally 'in the place of', standard since Middle English."
+            "historicalEvolution": "From Middle English 'in stede,' 'in the place (of)'; written as one word from the 1600s."
           },
           {
             "term": "over there",
-            "chinese": "在那边",
-            "ipa": "/ˈoʊvɚ ðɛr/",
-            "originalMeaning": "At that place, at a distance. She points toward the regular parking spaces across the lot.",
+            "chinese": "那边",
+            "ipa": "/ˌoʊvɚ ˈðɛr/",
+            "originalMeaning": "In that place, at some distance from the speaker, often with a gesture. Here it points to nearby parking spaces.",
             "synonyms": [
-              "over on that side",
-              "there"
+              "there",
+              "across the way"
             ],
             "antonyms": [
-              "over here",
-              "right here"
+              "over here"
             ],
             "examples": [
-              "Park over there by the fence.",
-              "The keys are over there."
+              "Your keys are over there on the counter.",
+              "Let's sit over there by the window."
             ],
-            "historicalEvolution": "A deictic phrase pairing 'over' (across a space) with 'there' (distal place), ancient in structure."
+            "historicalEvolution": "A combination of 'over' and 'there' used for distant location since Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/kæn aɪ pɑrk ˈoʊvɚ ðɛr ɪnˈstɛd/",
-          "fastIpa": "/kənaɪ pɑrk ˈoʊvɚ ðɛr ɪnˈstɛd/",
-          "carefulSpeakerGuide": "can I PARK o-ver THERE in-STEAD?",
+          "slowIpa": "/kæn aɪ ˈpɑrk ˈoʊvɚ ˈðɛr ɪnˈstɛd/",
+          "fastIpa": "/kənaɪ ˈpɑrk oʊvɚ ˈðɛr ɪnˈstɛd/",
+          "carefulSpeakerGuide": "can i PARK / over THERE in-STEAD",
           "fastSpeechFeatures": [
-            "'Can I' compresses to /kənaɪ/.",
-            "The question rises on 'instead', the proposed change."
+            "\"Can I\": \"can\" weakens to [kən] and links into \"I,\" [kənaɪ].",
+            "\"park over\": /k/ links into the vowel of \"over.\"",
+            "\"instead\": stress on the second syllable, [ɪnˈstɛd]."
           ],
-          "intonationAndChunking": "Can I park / over there / inSTEAD? ↗ — permission asked for the alternative.",
-          "keyDifference": "Fluent delivery shrinks 'can I'; careful delivery restores it."
+          "intonationAndChunking": "can i park over THERE ↗ / inSTEAD ↗ — a yes/no rise; the information focus is THERE, usually with a pointing gesture.",
+          "keyDifference": "Careful speech gives \"can\" its full vowel and separates the words; fluent speech says \"k'nai park\" and links \"park over.\""
         },
-        "naturalSpeechIpa": "/kənaɪ pɑrk ˈoʊvɚ ðɛr ɪnˈstɛd/",
         "grammar": {
-          "structure": "A permission question: 'Can I' + verb 'park' + place phrase 'over there' + alternative marker 'instead'.",
+          "structure": "Yes/no question: modal \"Can\" + subject \"I\" + verb \"park\" + place adverbial \"over there\" + adverb \"instead\".",
           "points": [
             {
-              "label": "Sentence-final 'instead'",
-              "excerpt": "park over there instead",
-              "explanation": "Placed at the end, 'instead' frames the whole proposal as a replacement for the illegal parking — no 'of' phrase is needed because the replaced option is obvious."
+              "label": "Can for permission",
+              "excerpt": "Can I park",
+              "explanation": "\"Can\" asks whether something is allowed; in modern American speech it is the normal choice, with \"may\" reserved for formal settings."
+            },
+            {
+              "label": "Sentence-final adverb",
+              "excerpt": "instead?",
+              "explanation": "\"Instead\" goes at the end and refers back to the fire lane already mentioned, so no \"of\" phrase is needed."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a driver pointing across a parking lot toward open regular spaces while asking an officer if she may move there, daylight, wide shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman by her car pointing toward a row of ordinary parking spaces across a small lot while a police officer turns to look where she points; daylight, wide enough to show both the curb and the lot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kənaɪ ˈpɑrk oʊvɚ ˈðɛr ɪnˈstɛd/"
       }
     },
     {
@@ -1392,92 +1505,93 @@
       "text": "Yes, those are regular parking spaces.",
       "sourceText": "those are regular parking spaces.",
       "speaker": "警察",
-      "ipa": "/jɛs ðoʊz ɚ ˈrɛɡjəlɚ ˈpɑrkɪŋ ˈspeɪsɪz/",
+      "ipa": "/ˈjɛs ðoʊzɚ ˈrɛɡjəlɚ ˈpɑrkɪŋ speɪsɪz/",
       "image": "rednote/live-lep012/18.webp",
       "sourcePanels": [
         34
       ],
       "focus": "parking spaces",
       "analysis": {
-        "translation": "对，那些是普通停车位。",
+        "translation": "可以，那边是普通车位。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the sentence is plain, natural American English. Note the video's burned-in caption shows only 'those are regular parking spaces.' starting with a lowercase letter: the officer's reply actually begins with 'Yes,' (as the audio confirms), so this card restores the complete sentence and keeps the caption as shown in sourceText.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; a clear, helpful answer.",
           "evidence": [
-            "'regular parking spaces' is the standard term for ordinary legal spots, as opposed to a fire lane.",
-            "The restored 'Yes,' answers her question before the explanation."
+            "\"regular parking spaces\" uses \"regular\" for 'ordinary, unrestricted,' a very common American usage; \"normal\" would also work.",
+            "\"parking spaces\" is standard in American and British English; \"parking spots\" is the more casual American alternative.",
+            "\"those\" points to the spaces at a distance, matching her \"over there.\""
           ]
         },
         "terms": [
           {
             "term": "parking space",
             "chinese": "停车位",
-            "ipa": "/ˈpɑrkɪŋ speɪs/",
-            "originalMeaning": "A marked area where one car may legally park. The spaces she points at are ordinary ones, open to anyone.",
+            "ipa": "/ˈpɑrkɪŋ ˌspeɪs/",
+            "originalMeaning": "A marked area where one vehicle may legally park. Here it refers to ordinary spots in the lot.",
             "synonyms": [
               "parking spot",
-              "stall"
+              "space",
+              "spot"
             ],
             "antonyms": [
-              "fire lane",
               "no-parking zone"
             ],
             "examples": [
-              "There are no parking spaces left.",
-              "She backed into a parking space."
+              "It took us 20 minutes to find a parking space downtown.",
+              "There are two reserved parking spaces for visitors."
             ],
-            "historicalEvolution": "A compound of 'parking' (from the American verb for leaving a vehicle) + 'space'; marked individual spaces are a 20th-century parking-lot fixture."
+            "historicalEvolution": "A 20th-century compound from 'parking' and 'space,' spread with car ownership."
           },
           {
-            "term": "regular",
-            "chinese": "普通的；常规的",
+            "term": "regular (ordinary)",
+            "chinese": "普通的",
             "ipa": "/ˈrɛɡjəlɚ/",
-            "originalMeaning": "Ordinary, standard. 'Regular' here contrasts the normal spaces with the special-purpose fire lane.",
+            "originalMeaning": "Normal or standard, without special restrictions or features. Here it means spaces without fire-lane, handicapped, or reserved restrictions.",
             "synonyms": [
-              "ordinary",
+              "normal",
               "standard",
-              "normal"
+              "ordinary"
             ],
             "antonyms": [
-              "special",
-              "restricted",
-              "reserved"
+              "reserved",
+              "restricted"
             ],
             "examples": [
-              "A regular coffee, please.",
-              "Regular spaces are free after six."
+              "I'll have a regular coffee, nothing fancy.",
+              "Is this a regular ticket or a VIP pass?"
             ],
-            "historicalEvolution": "From Latin regularis, 'according to a rule'; the 'ordinary, usual' sense is standard since the 17th century."
+            "historicalEvolution": "From Latin regularis, 'according to rule'; the sense 'ordinary, normal' is especially common in American English since the 1800s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/jɛs ðoʊz ɑr ˈrɛɡjəlɚ ˈpɑrkɪŋ ˈspeɪsɪz/",
-          "fastIpa": "/jɛs ðoʊz ɚ ˈrɛɡjəlɚ ˈpɑrkɪŋ ˈspeɪsɪz/",
-          "carefulSpeakerGuide": "YES, those are REG-u-lar PARK-ing SPA-ces",
+          "slowIpa": "/ˈjɛs ðoʊz ɑr ˈrɛɡjəlɚ ˈpɑrkɪŋ ˌspeɪsɪz/",
+          "fastIpa": "/ˈjɛs ðoʊzɚ ˈrɛɡjəlɚ ˈpɑrkɪŋ speɪsɪz/",
+          "carefulSpeakerGuide": "YES / those are REG-u-lar PARK-ing spac-es",
           "fastSpeechFeatures": [
-            "'are' reduces to /ɚ/ in fluent speech.",
-            "Stress lands on 'regular' and 'spaces', the classifying words."
+            "\"those are\": \"are\" weakens to [ɚ] and links to \"those,\" [ðoʊzɚ].",
+            "\"regular\": the middle syllable is reduced, [ˈrɛɡjəlɚ].",
+            "\"parking spaces\": compound stress on \"parking.\""
           ],
-          "intonationAndChunking": "Yes, / those are regular parking SPACES ↘ — confirmation, then classification.",
-          "keyDifference": "Fluent delivery weakens 'are'; careful delivery restores it."
+          "intonationAndChunking": "YES ↘ / those are REGular PARKing spaces ↘ — a quick confirming fall, then a fall on the description; the information focus is REGular.",
+          "keyDifference": "Careful speech keeps \"those / are\" apart; fluent speech blends them into \"thoze-er\" and runs the noun phrase together."
         },
-        "naturalSpeechIpa": "/jɛs ðoʊz ɚ ˈrɛɡjəlɚ ˈpɑrkɪŋ ˈspeɪsɪz/",
         "grammar": {
-          "structure": "One clause: answer particle 'Yes' + demonstrative subject 'those' + copula 'are' + noun-phrase complement 'regular parking spaces'.",
+          "structure": "Response word \"Yes,\" + main clause: subject \"those\" + verb \"are\" + noun phrase complement \"regular parking spaces\".",
           "points": [
             {
-              "label": "Caption truncation note",
-              "excerpt": "those are regular parking spaces",
-              "explanation": "The burned-in caption drops the opening 'Yes,' and begins lowercase mid-reply; the restored text gives the officer's complete sentence, and sourceText preserves the caption exactly as it appears on screen."
+              "label": "Short answer + supporting clause",
+              "excerpt": "Yes, those are",
+              "explanation": "\"Yes\" answers the permission question; the clause then gives the reason. This is more helpful than \"Yes, you can.\""
             },
             {
-              "label": "Distal demonstrative",
-              "excerpt": "those are",
-              "explanation": "'Those' points across the lot; the plural demonstrative matches the plural 'spaces'."
+              "label": "Noun compound with adjective",
+              "excerpt": "regular parking spaces",
+              "explanation": "\"Parking\" classifies \"spaces\" as a compound, and \"regular\" modifies the whole compound, so it goes first."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a row of ordinary marked parking spaces in a sunny lot, a police officer gesturing toward them, daylight, wide shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 wide shot of a police officer gesturing toward a row of empty painted parking spaces in a small lot while a young woman by her car follows his gesture; sunny daylight, clear depth from the curb to the lot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈjɛs ðoʊzɚ ˈrɛɡjəlɚ ˈpɑrkɪŋ speɪsɪz/"
       }
     },
     {
@@ -1494,143 +1608,166 @@
         "translation": "谢谢。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — a bare 'Thanks.' closes the encounter politely; thanking even the officer who ticketed her is standard American courtesy and keeps the ending civil.",
+          "explanation": "Yes — natural everywhere; a polite, brief thanks.",
           "evidence": [
-            "The gratitude is for the information and the confirmation, not the ticket.",
-            "One word is enough because the exchange is complete."
+            "\"Thanks\" is the casual form of \"Thank you\"; to an officer giving bad news it reads as polite but short."
           ]
         },
         "terms": [
           {
-            "term": "thanks",
+            "term": "Thanks.",
             "chinese": "谢谢",
             "ipa": "/θæŋks/",
-            "originalMeaning": "The casual standalone gratitude word. She thanks the officer for answering her questions.",
+            "originalMeaning": "A short, informal expression of gratitude. Here it politely closes the exchange with the officer.",
             "synonyms": [
-              "thank you",
-              "thanks a lot"
+              "Thank you",
+              "Appreciate it"
             ],
             "antonyms": [],
             "examples": [
-              "Thanks for your help.",
-              "Thanks, officer."
+              "Thanks for holding the door.",
+              "\"Here's your coffee.\" \"Thanks!\""
             ],
-            "historicalEvolution": "From Old English þancas, the plural of 'thank' (a grateful thought); the standalone plural became the casual formula."
+            "historicalEvolution": "From Old English thanc, 'thought, gratitude'; 'thanks' as a standalone expression dates from the 1500s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/θæŋks/",
+          "slowIpa": "/ˈθæŋks/",
           "fastIpa": "/θæŋks/",
           "carefulSpeakerGuide": "THANKS",
           "fastSpeechFeatures": [
-            "A single soft syllable, gently falling.",
-            "Politeness, not enthusiasm, is the tone."
+            "\"Thanks\": the /k/ is very light between [ŋ] and [s], sometimes nearly [θæŋs]."
           ],
-          "intonationAndChunking": "THANKS ↘ — one courteous beat.",
-          "keyDifference": "Careful and fluent forms are identical."
+          "intonationAndChunking": "THANKS ↘ — a single fall; the whole word is the focus.",
+          "keyDifference": "Careful speech releases the /k/; quick speech can blur it so the word ends in [ŋs]."
         },
-        "naturalSpeechIpa": "/θæŋks/",
         "grammar": {
-          "structure": "A standalone gratitude token functioning as a complete turn.",
+          "structure": "Single-word formula expressing gratitude.",
           "points": [
             {
-              "label": "Closing formula",
-              "excerpt": "Thanks",
-              "explanation": "The token closes the encounter; its object — his answers — is fully specified by the exchange."
+              "label": "Fixed expression",
+              "excerpt": "Thanks.",
+              "explanation": "A plural noun used alone as a complete utterance; it works like \"Thank you\" but is more casual."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a driver giving a small polite nod of thanks to a police officer as their conversation ends, daylight, medium close-up, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman giving a small polite nod to a police officer as she opens her car door to move it; daylight on a quiet street. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/θæŋks/"
       }
     },
     {
       "id": "20",
       "text": "Next time, I'm checking the signs before I get out.",
       "speaker": "女主",
-      "ipa": "/nɛkst taɪm aɪm ˈtʃɛkɪŋ ðə saɪnz bɪˈfɔr aɪ ɡɛɾaʊt/",
+      "ipa": "/ˈnɛks ˈtaɪm ɑm ˈtʃɛkɪn ðə ˈsaɪnz bɪˈfɔr aɪ ɡɛˈɾaʊt/",
       "image": "rednote/live-lep012/20.webp",
       "sourcePanels": [
         37
       ],
       "focus": "get out",
       "analysis": {
-        "translation": "下次，我下车之前一定先看标志。",
+        "translation": "下次我下车前一定先看清标志。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Next time, I'm...' is the classic American lesson-learned formula, and using the present continuous for a personal resolution is exactly how natives phrase it.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; a resolution in casual spoken English.",
           "evidence": [
-            "The sentence turns the ticket into a rule for herself.",
-            "'get out' for leaving a car is universal everyday English."
+            "\"I'm checking\" uses the present progressive for a firm decision about the future, a common and natural spoken choice; \"I'll check\" is also fine.",
+            "\"get out\" for leaving a car is standard; \"get out of the car\" is implied.",
+            "\"Next time,\" fronted, sets the frame for a lesson learned."
           ]
         },
         "terms": [
           {
-            "term": "get out",
+            "term": "get out (of a car)",
             "chinese": "下车",
-            "ipa": "/ɡɛt aʊt/",
-            "originalMeaning": "To leave a vehicle. Her new rule: check the signs before getting out of the car at all.",
+            "ipa": "/ˌɡɛt ˈaʊt/",
+            "originalMeaning": "To leave a vehicle or enclosed space. Here it means stepping out of her car after parking.",
             "synonyms": [
+              "get out of the car",
               "step out",
-              "climb out"
+              "hop out"
             ],
             "antonyms": [
-              "get in",
-              "get back in"
+              "get in"
             ],
             "examples": [
-              "Wait in the car — don't get out.",
-              "He got out and looked at the sign."
+              "Wait until the car stops before you get out.",
+              "He got out and walked the rest of the way."
             ],
-            "historicalEvolution": "A path phrasal verb from 'get' + 'out', the mirror of 'get in', standard for centuries."
+            "historicalEvolution": "A combination of 'get' (Old Norse geta) and 'out' used in the sense 'leave' since the 1500s."
           },
           {
             "term": "next time",
             "chinese": "下次",
-            "ipa": "/nɛkst taɪm/",
-            "originalMeaning": "On the future occasion like this one. The phrase opens her resolution like a chapter heading.",
+            "ipa": "/ˈnɛkst ˌtaɪm/",
+            "originalMeaning": "On the next occasion, often used when promising to do better. Here it introduces her resolution.",
             "synonyms": [
               "from now on",
               "in the future"
             ],
             "antonyms": [
-              "last time",
-              "this time"
+              "last time"
             ],
             "examples": [
-              "Next time, book earlier.",
-              "Next time, I'm driving."
+              "Next time, let's leave earlier to avoid traffic.",
+              "I'll bring an umbrella next time."
             ],
-            "historicalEvolution": "'Next' is Old English niehst, 'nearest'; 'next time' as a resolution opener is a long-standing conversational pattern."
+            "historicalEvolution": "An ordinary adjective-noun phrase; 'time' meaning 'occasion' dates from Old English."
+          },
+          {
+            "term": "check the signs",
+            "chinese": "看清标志",
+            "ipa": "/ˈtʃɛk ðə ˈsaɪnz/",
+            "originalMeaning": "To read posted signs carefully to learn the rules of a place. Here she resolves to look at parking signs before leaving the car.",
+            "synonyms": [
+              "read the signs",
+              "look at the signs"
+            ],
+            "antonyms": [
+              "ignore the signs"
+            ],
+            "examples": [
+              "Always check the signs before parking on a street in the city.",
+              "Check the signs; some lanes become bus-only after 4 p.m."
+            ],
+            "historicalEvolution": "'Check' meaning 'verify' developed in American English in the 1700s from the sense 'to restrain or test'; ultimately from Persian shāh via chess."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/nɛkst taɪm aɪm ˈtʃɛkɪŋ ðə saɪnz bɪˈfɔr aɪ ɡɛt aʊt/",
-          "fastIpa": "/nɛkst taɪm aɪm ˈtʃɛkɪŋ ðə saɪnz bɪˈfɔr aɪ ɡɛɾaʊt/",
-          "carefulSpeakerGuide": "NEXT TIME, I'm CHECK-ing the SIGNS be-fore I get OUT",
+          "slowIpa": "/ˈnɛkst ˈtaɪm aɪm ˈtʃɛkɪŋ ðə ˈsaɪnz bɪˈfɔr aɪ ˈɡɛt ˈaʊt/",
+          "fastIpa": "/ˈnɛks ˈtaɪm ɑm ˈtʃɛkɪn ðə ˈsaɪnz bɪˈfɔr aɪ ɡɛˈɾaʊt/",
+          "carefulSpeakerGuide": "NEXT TIME / i'm CHECK-ing the SIGNS / be-FORE i get OUT",
           "fastSpeechFeatures": [
-            "'get out' flaps together as /ɡɛɾaʊt/.",
-            "Stress lands on 'signs' and 'out', the resolution's two actions."
+            "\"next time\": the /t/ of \"next\" drops between /s/ and /t/, [nɛks taɪm].",
+            "\"I'm\": reduced to [ɑm].",
+            "\"checking\": -ing relaxes to [ɪn] in casual speech.",
+            "\"get out\": the /t/ flaps before the vowel, [ɡɛˈɾaʊt]."
           ],
-          "intonationAndChunking": "Next time, / I'm checking the signs / before I get OUT ↘ — a vow in three beats.",
-          "keyDifference": "Fluent delivery flaps 'get out'; careful delivery separates the words."
+          "intonationAndChunking": "NEXT time ↗ / i'm CHECKing the SIGNS ↘ / before i get OUT ↘ — the frame rises, the main clause falls on SIGNS, the information focus, and the time clause adds a final fall.",
+          "keyDifference": "Careful speech keeps the /t/ in \"next\" and releases \"get out\"; fluent speech drops that /t/, reduces \"I'm,\" and links \"get out\" into \"geh-DOUT.\""
         },
-        "naturalSpeechIpa": "/nɛkst taɪm aɪm ˈtʃɛkɪŋ ðə saɪnz bɪˈfɔr aɪ ɡɛɾaʊt/",
         "grammar": {
-          "structure": "One complex sentence: time opener 'Next time' + main clause 'I'm checking the signs' + subordinate time clause 'before I get out'.",
+          "structure": "Fronted time adverbial \"Next time,\" + main clause \"I'm checking the signs\" + subordinate time clause \"before I get out\".",
           "points": [
             {
-              "label": "Present continuous as resolution",
-              "excerpt": "I'm checking the signs",
-              "explanation": "The continuous here is not about the present moment; after 'Next time' it states a firm future habit — the standard grammar of New-Year-style resolutions."
+              "label": "Present progressive for future decisions",
+              "excerpt": "I'm checking",
+              "explanation": "The present progressive presents a future action as already settled; it sounds more determined than \"I'll check.\""
             },
             {
-              "label": "'before' clause",
+              "label": "Present simple in a future time clause",
               "excerpt": "before I get out",
-              "explanation": "The subordinate clause orders the two actions: signs first, exit second — the whole lesson in one word order."
+              "explanation": "After \"before,\" English uses the present simple for future meaning; \"before I will get out\" is ungrammatical."
+            },
+            {
+              "label": "Fronted adverbial",
+              "excerpt": "Next time,",
+              "explanation": "Placing the time phrase first sets the frame for the resolution and is set off by a comma."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a driver pausing with her hand on the car door, looking up to check the parking signs before stepping out, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman standing beside her car, now parked in a regular space, carefully looking up at a parking sign on a pole with a thoughtful expression; daylight, the sign's face angled away so no text is visible. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈnɛks ˈtaɪm ɑm ˈtʃɛkɪn ðə ˈsaɪnz bɪˈfɔr aɪ ɡɛˈɾaʊt/"
       }
     }
   ]

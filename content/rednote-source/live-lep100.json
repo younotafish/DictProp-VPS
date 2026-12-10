@@ -1,907 +1,1030 @@
 {
- "id": "live-lep100",
- "source": "live",
- "title": "如何用英文说「停车」？",
- "eyebrow": "Live English 身临其境学英语",
- "description": "打车喊「Stop the car!」会把司机吓到急刹：小汽车靠边停要说 pull over，公交车到站下车要说 let me off——同一个「停」，两种车两种说法，一集讲清。",
- "level": "B1–B2",
- "accent": "sky",
- "sourceUrl": "https://www.rednote.com/discovery/item/6a1028e7000000000702ff22?type=video&xsec_token=ABx2XHbHEoB4k-JP7_GgDYZdvsTfjCBJpPsayZCvJxPlQ=&xsec_source=pc_share",
- "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
- "sentences": [
-  {
-   "id": "01",
-   "text": "Oh, it's here!",
-   "speaker": "女乘客",
-   "ipa": "/oʊ ɪts hɪr/",
-   "image": "rednote/live-lep100/01.webp",
-   "sourcePanels": [
-    1
-   ],
-   "focus": "it's here",
-   "analysis": {
-    "translation": "噢，到了！就是这儿！",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'It's here!' is the natural cry when your destination appears; passengers say it to themselves as much as to the driver.",
-     "evidence": [
-      "'Here' points at the arriving place, not an object being handed over.",
-      "The contraction 'it's' keeps it instant and excited."
-     ]
-    },
-    "terms": [
-     {
-      "term": "it's here",
-      "chinese": "到了；就是这儿",
-      "ipa": "/ɪts hɪr/",
-      "originalMeaning": "The destination or place has come into view; we have arrived at it.",
-      "synonyms": [
-       "we're here",
-       "that's it"
+  "id": "live-lep100",
+  "source": "live",
+  "title": "如何用英文说「停车」？",
+  "eyebrow": "Live English 身临其境学英语",
+  "description": "打车喊「Stop the car!」会把司机吓到急刹：小汽车靠边停要说 pull over，公交车到站下车要说 let me off——同一个「停」，两种车两种说法，一集讲清。",
+  "level": "B1–B2",
+  "accent": "sky",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6a1028e7000000000702ff22?type=video&xsec_token=ABx2XHbHEoB4k-JP7_GgDYZdvsTfjCBJpPsayZCvJxPlQ=&xsec_source=pc_share",
+  "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
+  "sentences": [
+    {
+      "id": "01",
+      "text": "Oh, it's here!",
+      "speaker": "女乘客",
+      "ipa": "/oʊ ɪts ˈhɪr/",
+      "image": "rednote/live-lep100/01.webp",
+      "sourcePanels": [
+        1
       ],
-      "antonyms": [
-       "not yet",
-       "still far"
-      ],
-      "examples": [
-       "Oh, it's here — the blue gate on the left.",
-       "Wait, it's here! Slow down, this is my stop."
-      ],
-      "historicalEvolution": "A deictic arrival formula: 'here' anchors the speaker's location, so 'it's here' means the journey's target and the speaker have met."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/oʊ ɪts hɪr/",
-     "fastIpa": "/oʊ ɪts hɪr/",
-     "carefulSpeakerGuide": "OH, / it's HERE!",
-     "fastSpeechFeatures": [
-      "'here' takes the stress and a bright, rising-falling pitch — pure recognition."
-     ],
-     "intonationAndChunking": "Oh, it's here! ↗ — destination spotted.",
-     "keyDifference": "Careful and fluent forms are nearly identical; only the excitement changes."
-    },
-    "naturalSpeechIpa": "/oʊ ɪts hɪr/",
-    "grammar": {
-     "structure": "An elliptical arrival exclamation: 'Oh' + 'it's here' with the destination as 'it'.",
-     "points": [
-      {
-       "label": "Arrival deixis",
-       "excerpt": "it's here",
-       "explanation": "'It' is the place they were heading to; 'here' works because she can see it — the whole sentence is a trigger for the (wrong) command that follows."
+      "focus": "it's here",
+      "analysis": {
+        "translation": "哦，到了！",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — this is the normal, natural way to announce that you have reached your stop or that something you were waiting for has arrived, used the same way across English-speaking regions.",
+          "evidence": [
+            "\"it's here\" uses a vague \"it\" for the place or thing everyone in the situation already has in mind, which is how speakers naturally refer to an expected arrival.",
+            "\"Oh\" marks sudden noticing, a very common spoken opener.",
+            "An American passenger might equally say \"Oh, this is me!\" or \"Oh, this is my stop!\"; \"it's here\" is fine but slightly less specific."
+          ]
+        },
+        "terms": [
+          {
+            "term": "it's here",
+            "chinese": "到了；来了",
+            "ipa": "/ɪts ˈhɪr/",
+            "originalMeaning": "Announces that something expected has arrived or that a place you were heading for has been reached; here the passenger realizes the car is at her destination.",
+            "synonyms": [
+              "we're here",
+              "this is it",
+              "here we are"
+            ],
+            "antonyms": [
+              "it's not here yet"
+            ],
+            "examples": [
+              "My package finally came — it's here!",
+              "Grab your coats, the Uber's here."
+            ],
+            "historicalEvolution": "Built from ordinary words; \"here\" goes back to Old English hēr, and the announcing use of \"it's here\" is a natural extension of everyday speech rather than a coined phrase."
+          },
+          {
+            "term": "this is me",
+            "chinese": "我到了（就在这儿下）",
+            "ipa": "/ˈðɪs ɪz ˈmi/",
+            "originalMeaning": "Casual American way of saying \"this is my stop or my house\" when a ride reaches your destination; the more specific alternative to the line's \"it's here.\"",
+            "synonyms": [
+              "this is my stop",
+              "this is good right here"
+            ],
+            "antonyms": [],
+            "examples": [
+              "\"Right here on the left — this is me. Thanks for the ride!\"",
+              "When the train pulled into Oak Park, she stood up and said, \"Well, this is me.\""
+            ],
+            "historicalEvolution": "A colloquial use of the identifying \"this is,\" where the speaker stands in for their destination; of uncertain date, common in modern conversational English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈoʊ | ɪts ˈhɪr/",
+          "fastIpa": "/oʊ ɪts ˈhɪr/",
+          "carefulSpeakerGuide": "OH, / it's HERE!",
+          "fastSpeechFeatures": [
+            "\"it's\": unstressed and short, [ɪts], attached directly to \"here.\"",
+            "\"here\": rhotic [hɪr], with the r fully pronounced, not British [hɪə]."
+          ],
+          "intonationAndChunking": "OH ↗ / it's HERE! ↘ — the interjection rises slightly in surprise, then a sharp fall on \"here\"; the focus is \"here.\"",
+          "keyDifference": "Careful speech pauses after \"Oh\"; fluent speech runs the interjection straight into \"it's here\" as one excited breath."
+        },
+        "grammar": {
+          "structure": "Interjection \"Oh\" + main clause with contracted subject-verb \"it's\" and locative adverb \"here.\"",
+          "points": [
+            {
+              "label": "Contraction of \"it is\"",
+              "excerpt": "it's",
+              "explanation": "\"It is\" reduces to \"it's\" in speech; the full form would sound stiff or emphatic in an excited announcement."
+            },
+            {
+              "label": "Situational \"it\"",
+              "excerpt": "it's here",
+              "explanation": "\"It\" points to whatever both speakers already have in mind (the stop, the destination) without naming it; English uses this vague \"it\" freely when the situation makes the reference obvious."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot from the back seat of a taxi in a city street at midday: a young woman leans forward, eyes lighting up, pointing out the side window at a building entrance as the driver glances back; soft natural daylight through the windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊ ɪts ˈhɪr/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo inside a sedan car in daylight: a young woman in a pink polka-dot blouse in the passenger seat pointing eagerly out the window, an older male driver gripping the wheel, city street outside, medium shot, natural light, no text or logos."
-   }
-  },
-  {
-   "id": "02",
-   "text": "Could you pull over?",
-   "speaker": "女乘客",
-   "ipa": "/kədʒə pʊl ˈoʊvɚ/",
-   "image": "rednote/live-lep100/02.webp",
-   "sourcePanels": [
-    2,
-    8
-   ],
-   "focus": "pull over",
-   "analysis": {
-    "translation": "您能靠边停车吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Could you pull over?' is THE polite way to ask a driver of a car to stop at the curb. The burned-in line she actually shouted, 'Stop the car!', is an emergency command and made the driver slam the brakes.",
-     "evidence": [
-      "'Could you...?' softens the request into a favor, not an order.",
-      "'Pull over' means steer to the side and stop — a routine stop, not an emergency."
-     ]
-    },
-    "terms": [
-     {
-      "term": "pull over",
-      "chinese": "靠边停车",
-      "ipa": "/pʊl ˈoʊvɚ/",
-      "originalMeaning": "To move a vehicle to the side of the road and stop.",
-      "synonyms": [
-       "stop at the curb",
-       "pull in"
+    {
+      "id": "02",
+      "text": "Could you pull over?",
+      "speaker": "女乘客",
+      "ipa": "/kʊdʒə pʊˈloʊvɚ/",
+      "image": "rednote/live-lep100/02.webp",
+      "sourcePanels": [
+        2,
+        8
       ],
-      "antonyms": [
-       "keep going",
-       "drive on"
-      ],
-      "examples": [
-       "Could you pull over by that pharmacy?",
-       "The officer signaled for us to pull over."
-      ],
-      "historicalEvolution": "From the physical image of pulling a horse-drawn carriage aside; police usage ('Pull over!') made it universal in the car era."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/kʊd ju pʊl ˈoʊvɚ/",
-     "fastIpa": "/kədʒə pʊl ˈoʊvɚ/",
-     "carefulSpeakerGuide": "Could you pull OVer?",
-     "fastSpeechFeatures": [
-      "Fluent speech blends 'could you' into /kədʒə/; 'pull over' keeps clear stress on 'o-'."
-     ],
-     "intonationAndChunking": "Could you pull over? ↗ — a request, rising politely.",
-     "keyDifference": "The fluent version compresses 'could you' to /kədʒə/; the careful version separates the words but keeps the same polite shape."
-    },
-    "naturalSpeechIpa": "/kədʒə pʊl ˈoʊvɚ/",
-    "grammar": {
-     "structure": "A polite request: modal 'Could you' + phrasal verb 'pull over', with the place ('here/at the curb') left to context.",
-     "points": [
-      {
-       "label": "Request softener",
-       "excerpt": "Could you",
-       "explanation": "'Could you' instead of an imperative turns a command into a request — the exact upgrade this episode teaches over 'Stop the car!'"
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo inside a sedan car in daylight: a young woman in a pink polka-dot blouse in the passenger seat pointing eagerly out the window, an older male driver gripping the wheel, city street outside, medium shot, natural light, no text or logos."
-   },
-   "sourceText": "Stop the car!"
-  },
-  {
-   "id": "03",
-   "text": "Ouch!",
-   "speaker": "女乘客",
-   "ipa": "/aʊtʃ/",
-   "image": "rednote/live-lep100/03.webp",
-   "sourcePanels": [
-    3
-   ],
-   "focus": "Ouch",
-   "analysis": {
-    "translation": "哎哟！",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Ouch!' is the universal American pain cry; after the emergency brake throws her forward, it is the only word needed.",
-     "evidence": [
-      "A single interjection carries the whole reaction — pain plus surprise.",
-      "Also spelled 'ow' in writing; 'ouch' is the fuller spoken form."
-     ]
-    },
-    "terms": [
-     {
-      "term": "ouch",
-      "chinese": "哎哟（疼痛时的感叹词）",
-      "ipa": "/aʊtʃ/",
-      "originalMeaning": "An involuntary cry when something suddenly hurts.",
-      "synonyms": [
-       "ow",
-       "yeow"
-      ],
-      "antonyms": [
-       "ah (pleasure)",
-       "phew"
-      ],
-      "examples": [
-       "Ouch! That tray is hot.",
-       "Ouch — I bit my tongue."
-      ],
-      "historicalEvolution": "Imitative in origin: a conventionalized spelling of the natural pain sound, in print since the 1830s."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aʊtʃ/",
-     "fastIpa": "/aʊtʃ/",
-     "carefulSpeakerGuide": "OUCH!",
-     "fastSpeechFeatures": [
-      "Short, sharp, high-pitched — the vowel does the work."
-     ],
-     "intonationAndChunking": "Ouch! — a yelp, not a statement.",
-     "keyDifference": "No careful/fluent contrast; pain sounds the same at any speed."
-    },
-    "naturalSpeechIpa": "/aʊtʃ/",
-    "grammar": {
-     "structure": "A bare interjection standing alone as a complete utterance.",
-     "points": [
-      {
-       "label": "Interjection as sentence",
-       "excerpt": "Ouch!",
-       "explanation": "No grammar is missing — interjections like 'Ouch!' are licensed full turns when the body supplies the context."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo inside a sedan car in daylight: a young woman in a pink polka-dot blouse in the passenger seat pointing eagerly out the window, an older male driver gripping the wheel, city street outside, medium shot, natural light, no text or logos."
-   }
-  },
-  {
-   "id": "04",
-   "text": "Oh, what's wrong?",
-   "speaker": "司机A",
-   "ipa": "/oʊ wʌts rɔŋ/",
-   "image": "rednote/live-lep100/04.webp",
-   "sourcePanels": [
-    5
-   ],
-   "focus": "what's wrong",
-   "analysis": {
-    "translation": "哦，怎么了？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Oh, what's wrong?' is the natural worried response. The burned-in caption 'what's wrong oh' [sic] scrambles the word order and drops the question mark; the natural order puts 'Oh' first.",
-     "evidence": [
-      "'What's wrong?' is the default American check-in when someone cries out.",
-      "A sentence-initial 'Oh' signals the speaker has just registered the problem."
-     ]
-    },
-    "terms": [
-     {
-      "term": "what's wrong",
-      "chinese": "怎么了；出什么事了",
-      "ipa": "/wʌts rɔŋ/",
-      "originalMeaning": "A question asking what the problem is, used when someone looks hurt, upset, or alarmed.",
-      "synonyms": [
-       "what happened",
-       "what's the matter"
-      ],
-      "antonyms": [
-       "all good",
-       "nothing"
-      ],
-      "examples": [
-       "You look pale — what's wrong?",
-       "What's wrong with the engine? It won't start."
-      ],
-      "historicalEvolution": "Built from 'what is wrong (with...)'; the 'with' phrase is dropped when the trouble is obvious from context."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/oʊ wʌts rɔŋ/",
-     "fastIpa": "/oʊ wʌts rɔŋ/",
-     "carefulSpeakerGuide": "OH, / what's WRONG?",
-     "fastSpeechFeatures": [
-      "'wrong' carries the stress; the pitch rises with concern."
-     ],
-     "intonationAndChunking": "Oh, what's wrong? ↗ — alarm registering.",
-     "keyDifference": "Careful and fluent forms match; concern is carried by pitch, not reduction."
-    },
-    "naturalSpeechIpa": "/oʊ wʌts rɔŋ/",
-    "grammar": {
-     "structure": "A wh-question with sentence-initial discourse marker 'Oh': 'Oh, what's wrong?'",
-     "points": [
-      {
-       "label": "Discourse marker position",
-       "excerpt": "Oh",
-       "explanation": "'Oh' belongs at the front as a reaction signal; the caption's trailing 'oh' is a word-order error, not a variant."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo inside a sedan car in daylight: a young woman in a pink polka-dot blouse in the passenger seat pointing eagerly out the window, an older male driver gripping the wheel, city street outside, medium shot, natural light, no text or logos."
-   },
-   "sourceText": "what's wrong oh"
-  },
-  {
-   "id": "05",
-   "text": "Oh, saying \"stop the car\" is more common for emergencies.",
-   "speaker": "司机A",
-   "ipa": "/oʊ ˈseɪɪŋ stɑp ðə kɑr ɪz mɔr ˈkɑmən fɚ ɪˈmɝdʒənsiz/",
-   "image": "rednote/live-lep100/05.webp",
-   "sourcePanels": [
-    7
-   ],
-   "focus": "emergencies",
-   "analysis": {
-    "translation": "哦，「stop the car」这种说法更常用于紧急情况。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the driver explains register, not grammar: 'stop the car' is grammatical but belongs to emergencies. His wording is a gentle, face-saving correction.",
-     "evidence": [
-      "Quoting the phrase as a thing ('saying \"stop the car\"') is how Americans talk about language itself.",
-      "'More common for emergencies' hedges politely instead of saying 'you were wrong'."
-     ]
-    },
-    "terms": [
-     {
-      "term": "emergency",
-      "chinese": "紧急情况；急诊",
-      "ipa": "/ɪˈmɝdʒənsi/",
-      "originalMeaning": "A sudden serious situation needing immediate action; plural 'emergencies'.",
-      "synonyms": [
-       "crisis",
-       "urgent situation"
-      ],
-      "antonyms": [
-       "routine",
-       "false alarm"
-      ],
-      "examples": [
-       "This line is for emergencies only.",
-       "The ER handles emergencies around the clock."
-      ],
-      "historicalEvolution": "From Latin 'emergere', 'to rise out' — an emergency is what suddenly surfaces and demands attention."
-     },
-     {
-      "term": "more common for",
-      "chinese": "更常用于……",
-      "ipa": "/mɔr ˈkɑmən fɔr/",
-      "originalMeaning": "Used or appropriate more often in the stated situation.",
-      "synonyms": [
-       "usually for",
-       "typically used for"
-      ],
-      "antonyms": [
-       "rare in",
-       "never used for"
-      ],
-      "examples": [
-       "That tone is more common for close friends.",
-       "Short forms are more common for texting."
-      ],
-      "historicalEvolution": "A register-comparison formula: it corrects by statistics, not by blame."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/oʊ ˈseɪɪŋ stɑp ðə kɑr ɪz mɔr ˈkɑmən fɔr ɪˈmɝdʒənsiz/",
-     "fastIpa": "/oʊ ˈseɪɪŋ stɑp ðə kɑr ɪz mɔr ˈkɑmən fɚ ɪˈmɝdʒənsiz/",
-     "carefulSpeakerGuide": "OH, / SAYing \"stop the CAR\" / is more COMMon for eMERgencies",
-     "fastSpeechFeatures": [
-      "'for' weakens to /fɚ/ in fluent speech; the quoted phrase is spoken with quoting intonation."
-     ],
-     "intonationAndChunking": "Oh, saying \"stop the car\" ↘ / is more common for emergencies ↘ — a soft correction.",
-     "keyDifference": "The fluent version mainly reduces 'for' and speeds the quote; the careful version articulates the quoted words one by one."
-    },
-    "naturalSpeechIpa": "/oʊ ˈseɪɪŋ stɑp ðə kɑr ɪz mɔr ˈkɑmən fɚ ɪˈmɝdʒənsiz/",
-    "grammar": {
-     "structure": "A metalinguistic statement: gerund subject 'saying \"stop the car\"' + 'is more common for emergencies'.",
-     "points": [
-      {
-       "label": "Gerund subject",
-       "excerpt": "saying \"stop the car\"",
-       "explanation": "The quoted command is treated as a noun — the thing being discussed — so the verb is singular 'is'."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo inside a sedan car in daylight: a young woman in a pink polka-dot blouse in the passenger seat pointing eagerly out the window, an older male driver gripping the wheel, city street outside, medium shot, natural light, no text or logos."
-   }
-  },
-  {
-   "id": "06",
-   "text": "Next time, say \"could you pull over?\"",
-   "speaker": "司机A",
-   "ipa": "/nɛks taɪm seɪ kədʒə pʊl ˈoʊvɚ/",
-   "image": "rednote/live-lep100/06.webp",
-   "sourcePanels": [
-    8
-   ],
-   "focus": "Next time",
-   "analysis": {
-    "translation": "下次，你就说「could you pull over?」。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Next time, say...' is the classic American coaching formula: no blame for this time, a script for the future.",
-     "evidence": [
-      "Fronted 'Next time' frames the advice as forward-looking, which keeps it kind.",
-      "The quoted model sentence is given in its polite 'could you' form."
-     ]
-    },
-    "terms": [
-     {
-      "term": "next time",
-      "chinese": "下次",
-      "ipa": "/nɛkst taɪm/",
-      "originalMeaning": "On the next occasion; used to give advice without dwelling on the current mistake.",
-      "synonyms": [
-       "in the future",
-       "from now on"
-      ],
-      "antonyms": [
-       "this time",
-       "last time"
-      ],
-      "examples": [
-       "Next time, text me before you leave.",
-       "Next time, say it with a smile."
-      ],
-      "historicalEvolution": "A coaching staple: 'Next time, ...' converts an error into a plan, which is why teachers and drivers both use it."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/nɛkst taɪm seɪ kʊd ju pʊl ˈoʊvɚ/",
-     "fastIpa": "/nɛks taɪm seɪ kədʒə pʊl ˈoʊvɚ/",
-     "carefulSpeakerGuide": "NEXT TIME, / say \"could you pull OVer?\"",
-     "fastSpeechFeatures": [
-      "'next' + 'time' links as /nɛks taɪm/; the quoted request keeps its own rising politeness."
-     ],
-     "intonationAndChunking": "Next time, say \"could you pull over?\" ↗ — instruction with a script.",
-     "keyDifference": "Fluent speech compresses 'could you' inside the quote; careful speech keeps the model sentence extra clear, since it is meant to be memorized."
-    },
-    "naturalSpeechIpa": "/nɛks taɪm seɪ kədʒə pʊl ˈoʊvɚ/",
-    "grammar": {
-     "structure": "An imperative with a fronted time phrase: 'Next time, say X', where X is a quoted model sentence.",
-     "points": [
-      {
-       "label": "Quoted model",
-       "excerpt": "say \"could you pull over?\"",
-       "explanation": "'Say' introduces the exact words to copy — the learner is handed a ready-made line, not a rule."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo inside a sedan car in daylight: a young woman in a pink polka-dot blouse in the passenger seat pointing eagerly out the window, an older male driver gripping the wheel, city street outside, medium shot, natural light, no text or logos."
-   }
-  },
-  {
-   "id": "07",
-   "text": "Oh... sorry.",
-   "speaker": "女乘客",
-   "ipa": "/oʊ ˈsɑri/",
-   "image": "rednote/live-lep100/07.webp",
-   "sourcePanels": [
-    9
-   ],
-   "focus": "sorry",
-   "analysis": {
-    "translation": "噢……不好意思。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — a trailing 'Oh... sorry.' is the natural embarrassed apology after realizing your shout caused the scare. The caption 'Oh...Sorry' lacks final punctuation and capitalizes oddly; the spoken form is what matters.",
-     "evidence": [
-      "The pause inside 'Oh...' marks the moment of realization.",
-      "A bare 'sorry' after a mishap is complete and sufficient in American English."
-     ]
-    },
-    "terms": [
-     {
-      "term": "sorry",
-      "chinese": "对不起；不好意思",
-      "ipa": "/ˈsɑri/",
-      "originalMeaning": "An apology word ranging from deep regret to a light social smoothing after small mishaps.",
-      "synonyms": [
-       "my apologies",
-       "pardon me"
-      ],
-      "antonyms": [
-       "no worries (response)",
-       "whatever"
-      ],
-      "examples": [
-       "Oh... sorry. I didn't see your foot there.",
-       "Sorry, could you repeat that?"
-      ],
-      "historicalEvolution": "Old English 'sarig', 'sore, grieved' — the same root as 'sore'; it slid from 'distressed' to the standard apology."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/oʊ ˈsɑri/",
-     "fastIpa": "/oʊ ˈsɑri/",
-     "carefulSpeakerGuide": "OH... / SORry.",
-     "fastSpeechFeatures": [
-      "A hesitant fall on 'sorry' — embarrassment lives in the timing."
-     ],
-     "intonationAndChunking": "Oh... sorry. ↘ — realization, then apology.",
-     "keyDifference": "No reduction contrast; the pause is the message."
-    },
-    "naturalSpeechIpa": "/oʊ ˈsɑri/",
-    "grammar": {
-     "structure": "An elliptical apology: reaction marker 'Oh...' + the single word 'sorry', with 'I'm' understood.",
-     "points": [
-      {
-       "label": "Dropped subject",
-       "excerpt": "sorry",
-       "explanation": "Spoken apologies often drop 'I'm' in the moment; the full 'I'm sorry' returns when the apology needs weight."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo inside a sedan car in daylight: a young woman in a pink polka-dot blouse in the passenger seat pointing eagerly out the window, an older male driver gripping the wheel, city street outside, medium shot, natural light, no text or logos."
-   },
-   "sourceText": "Oh...Sorry"
-  },
-  {
-   "id": "08",
-   "text": "Could you let me off?",
-   "speaker": "女乘客",
-   "ipa": "/kədʒə lɛɾ mi ɔf/",
-   "image": "rednote/live-lep100/08.webp",
-   "sourcePanels": [
-    11
-   ],
-   "focus": "let me off",
-   "analysis": {
-    "translation": "您能让我下车吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — on buses and trains, 'Could you let me off?' is the correct request; 'pull over' (her burned-in line) is for cars that can stop anywhere. The bus driver himself models this exact sentence.",
-     "evidence": [
-      "'Let me off' is the fixed transit phrasal verb for being allowed to get out.",
-      "Keeping 'Could you' preserves the politeness while the verb changes."
-     ]
-    },
-    "terms": [
-     {
-      "term": "let someone off",
-      "chinese": "让某人下车",
-      "ipa": "/lɛt ɔf/",
-      "originalMeaning": "To allow a passenger to get out of a bus, train, or car at a stop.",
-      "synonyms": [
-       "drop off",
-       "let out"
-      ],
-      "antonyms": [
-       "keep on",
-       "carry past"
-      ],
-      "examples": [
-       "Could you let me off at the next stop?",
-       "The driver let us off right by the gate."
-      ],
-      "historicalEvolution": "One of several 'let off' senses (others: excuse from punishment, emit); the transit sense comes from being 'let off' the vehicle at a stop."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/kʊd ju lɛt mi ɔf/",
-     "fastIpa": "/kədʒə lɛɾ mi ɔf/",
-     "carefulSpeakerGuide": "Could you let me OFF?",
-     "fastSpeechFeatures": [
-      "Fluent speech flaps the 't' of 'let' (/lɛɾ mi ɔf/) and blends 'could you' to /kədʒə/."
-     ],
-     "intonationAndChunking": "Could you let me off? ↗ — same polite rise, new verb.",
-     "keyDifference": "The careful version separates 'let me off'; the fluent version flaps and blends, but the phrasal verb itself never changes."
-    },
-    "naturalSpeechIpa": "/kədʒə lɛɾ mi ɔf/",
-    "grammar": {
-     "structure": "A polite request: 'Could you' + 'let me off', the transit-specific replacement for 'pull over'.",
-     "points": [
-      {
-       "label": "Phrasal verb choice",
-       "excerpt": "let me off",
-       "explanation": "The episode's whole point is lexical, not grammatical: vehicles that stop only at fixed stops take 'let off', free-stopping cars take 'pull over'."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo inside a city bus: a young woman in a pink polka-dot blouse standing in the aisle holding a rail, speaking to a blond male bus driver in a white shirt and tie at the front, passengers seated behind, daylight, medium shot, no text or logos."
-   },
-   "sourceText": "Could you pull over here?"
-  },
-  {
-   "id": "09",
-   "text": "You mean, could you let me off?",
-   "speaker": "司机B",
-   "ipa": "/jə min kədʒə lɛɾ mi ɔf/",
-   "image": "rednote/live-lep100/09.webp",
-   "sourcePanels": [
-    12,
-    13
-   ],
-   "focus": "You mean",
-   "analysis": {
-    "translation": "你是说，能让我下车吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the driver offers the corrected wording as a check: 'You mean, could you let me off?' 'You mean…' is the standard English way to propose what someone was trying to say. Note the burned-in caption splits his sentence across two frames — 'You mean,' then a lowercase 'could you let me off?' — the lowercase c is just the split-caption layout, not a new sentence, and both frames are one utterance by the driver, never part of the passenger's line before it.",
-     "evidence": [
-      "'You mean, …?' proposes a corrected version and invites confirmation — a classic repair move in conversation.",
-      "The ✓ badge on the second frame confirms this phrasing is the episode's model answer.",
-      "The split caption's lowercase 'could' shows the sentence continues across the two frames."
-     ]
-    },
-    "terms": [
-     {
-      "term": "You mean…?",
-      "chinese": "你是说……？（替对方把话说清/纠正）",
-      "ipa": "/jə min/",
-      "originalMeaning": "A repair formula: the listener restates what the speaker presumably intended, often with the corrected wording, and checks it. Teachers and native speakers use it constantly when a sentence misfires.",
-      "synonyms": [
-       "You want to say…",
-       "Do you mean…?"
-      ],
-      "antonyms": [],
-      "examples": [
-       "'I will go yesterday' — you mean, you went yesterday?",
-       "You mean the meeting moved to Friday?"
-      ],
-      "historicalEvolution": "Mean in the sense 'intend, signify' is Old English mǣnan; the checking formula 'you mean…' is a long-standing conversational repair device."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ju min kʊd ju lɛt mi ɔf/",
-     "fastIpa": "/jə min kədʒə lɛɾ mi ɔf/",
-     "carefulSpeakerGuide": "You MEAN, could you let me OFF?",
-     "fastSpeechFeatures": [
-      "'You' reduces to /jə/ at the start of the repair formula.",
-      "'Could you' blends to /kədʒə/ and 'let' flaps, exactly as in the corrected version the passenger should use."
-     ],
-     "intonationAndChunking": "You mean ↗, / could you let me off? ↗ — the checking rise, then the model sentence.",
-     "keyDifference": "Careful delivery separates the two halves at the comma; fluent delivery runs them as one checking-and-modeling gesture."
-    },
-    "naturalSpeechIpa": "/jə min kədʒə lɛɾ mi ɔf/",
-    "grammar": {
-     "structure": "A two-part repair turn: checking formula 'You mean,' + the corrected question 'could you let me off?' offered as the model.",
-     "points": [
-      {
-       "label": "One sentence across two caption frames",
-       "excerpt": "You mean, could you let me off",
-       "explanation": "Frames 12 and 13 are a single utterance by the driver: 'You mean,' opens it and 'could you let me off?' completes it. The burned-in lowercase 'could' is the visible seam of the split — the sentence must be read whole, and it belongs to the driver, not to the passenger's earlier line."
+      "focus": "pull over",
+      "analysis": {
+        "translation": "能靠边停一下吗？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — this is exactly what an American passenger says to a taxi or rideshare driver to be let out; \"pull over\" is standard in all major varieties, and the \"Could you...?\" frame makes it politely casual.",
+          "evidence": [
+            "\"pull over\" is the standard phrasal verb for moving a car to the side of the road and stopping.",
+            "\"Could you\" softens the request; a bare \"Stop the car!\" sounds like an emergency or an order.",
+            "Americans often add a location: \"Could you pull over right here?\" or \"anywhere up here is fine.\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "pull over",
+            "chinese": "靠边停车",
+            "ipa": "/ˌpʊl ˈoʊvɚ/",
+            "originalMeaning": "To steer a vehicle to the side of the road and stop; here the passenger asks the driver to stop so she can get out. Also used of police making a driver stop (\"get pulled over\").",
+            "synonyms": [
+              "pull off",
+              "stop",
+              "pull up"
+            ],
+            "antonyms": [
+              "pull out",
+              "keep going",
+              "drive on"
+            ],
+            "examples": [
+              "I had to pull over because I couldn't see through the rain.",
+              "He got pulled over for going 20 over the limit."
+            ],
+            "historicalEvolution": "Originally of horse-drawn vehicles, where the driver pulled the reins to move over; carried over to cars in the early twentieth century."
+          },
+          {
+            "term": "Could you ...?",
+            "chinese": "能不能……？",
+            "ipa": "/ˈkʊd ju/",
+            "originalMeaning": "A polite request frame that asks about someone's willingness rather than giving an order; here it turns \"pull over\" into a courteous request.",
+            "synonyms": [
+              "Can you ...?",
+              "Would you mind ...?",
+              "Would you ...?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Could you send me that file when you get a chance?",
+              "Could you hold the door for a second?"
+            ],
+            "historicalEvolution": "\"Could\" began as the past tense of \"can\"; its use as a softer, more tentative present-tense request developed in Middle and Early Modern English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈkʊd ju ˌpʊl ˈoʊvɚ/",
+          "fastIpa": "/kʊdʒə pʊˈloʊvɚ/",
+          "carefulSpeakerGuide": "could-you PULL-O-ver?",
+          "fastSpeechFeatures": [
+            "\"Could you\": the /d/ and /j/ merge by assimilation into [dʒ], giving [kʊdʒə].",
+            "\"pull over\": the dark /l/ links into the vowel of \"over,\" [pʊˈloʊvɚ].",
+            "\"over\": unstressed final syllable is r-colored schwa [ɚ]."
+          ],
+          "intonationAndChunking": "could you pull OVer? ↗ — one thought group with a rise at the end of the yes/no question; the focus falls on \"over\" (the action).",
+          "keyDifference": "Careful speech keeps \"could you\" as two clear words; fluent speech blends them into \"couldja\" and links \"pull\" to \"over.\""
+        },
+        "grammar": {
+          "structure": "Yes/no question: modal \"Could\" + subject \"you\" + phrasal verb \"pull over\" (intransitive, no object).",
+          "points": [
+            {
+              "label": "Modal for polite request",
+              "excerpt": "Could you",
+              "explanation": "\"Could\" here is not past time; it makes the request more tentative and polite than \"Can you\" or an imperative."
+            },
+            {
+              "label": "Intransitive phrasal verb",
+              "excerpt": "pull over",
+              "explanation": "\"Pull over\" takes no object when the driver is moving their own car (\"pull the car over\" is also possible); the particle \"over\" adds the idea of moving to the side."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 shot from the back seat of a taxi on a busy city street: a young woman leans toward the driver and gestures politely toward the curb on the right, the driver nodding and turning the wheel; natural afternoon light through the windshield. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kʊdʒə pʊˈloʊvɚ/"
       },
-      {
-       "label": "Embedded model question",
-       "excerpt": "could you let me off?",
-       "explanation": "The driver quotes the sentence the passenger should have said; inside the quote it keeps its question form and its polite 'could you' frame."
+      "sourceText": "Stop the car!"
+    },
+    {
+      "id": "03",
+      "text": "Ouch!",
+      "speaker": "女乘客",
+      "ipa": "/ˈaʊtʃ/",
+      "image": "rednote/live-lep100/03.webp",
+      "sourcePanels": [
+        3
+      ],
+      "focus": "Ouch",
+      "analysis": {
+        "translation": "哎哟！",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"Ouch!\" is the standard English cry of sudden pain, here after being jolted by a hard stop; it is used everywhere English is spoken.",
+          "evidence": [
+            "\"Ouch\" is the normal reaction to a bump, pinch or jolt; \"ow\" is an equally common American alternative.",
+            "As a one-word exclamation it needs no grammar beyond the exclamation mark."
+          ]
+        },
+        "terms": [
+          {
+            "term": "ouch",
+            "chinese": "哎哟（疼）",
+            "ipa": "/aʊtʃ/",
+            "originalMeaning": "An exclamation of sudden physical pain, also used jokingly for a remark that stings; here the passenger is jolted when the car stops abruptly.",
+            "synonyms": [
+              "ow",
+              "yikes"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Ouch! I just stubbed my toe on the coffee table.",
+              "\"He said your cooking was bland.\" \"Ouch, that hurts.\""
+            ],
+            "historicalEvolution": "Recorded in American English from the 1830s; probably borrowed from Pennsylvania German \"autsch,\" an expression of pain."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈaʊtʃ/",
+          "fastIpa": "/ˈaʊtʃ/",
+          "carefulSpeakerGuide": "OUCH!",
+          "fastSpeechFeatures": [
+            "\"Ouch\": the diphthong [aʊ] is sharp and short when the pain is sudden, ending in a strong [tʃ]."
+          ],
+          "intonationAndChunking": "OUCH! ↘ — a single stressed syllable with a quick, high fall; the whole word is the focus.",
+          "keyDifference": "There is little difference: a real yelp is shorter and higher-pitched than a careful citation form."
+        },
+        "grammar": {
+          "structure": "A single interjection forming a complete utterance.",
+          "points": [
+            {
+              "label": "Interjection",
+              "excerpt": "Ouch!",
+              "explanation": "An interjection stands alone without subject or verb to express an immediate feeling; English uses \"Ouch!\" for pain rather than a full sentence like \"That hurt.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-medium shot inside a taxi that has just braked hard: a young woman in the back seat is thrown forward against her seat belt, wincing and rubbing her shoulder, the driver turning back in concern; daylight city street visible through the windshield. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈaʊtʃ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a blond bus driver in a white shirt and tie at the wheel of a city bus, turning to offer a passenger the right words, daylight through the windshield, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "10",
-   "text": "Isn't it the same thing?",
-   "speaker": "女乘客",
-   "ipa": "/ˈɪzənɪt ðə seɪm θɪŋ/",
-   "image": "rednote/live-lep100/10.webp",
-   "sourcePanels": [
-    14
-   ],
-   "focus": "the same thing",
-   "analysis": {
-    "translation": "这难道不是一个意思吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Isn't it the same thing?' is the natural pushback when a distinction feels pointless; the negative question expects agreement.",
-     "evidence": [
-      "Negative yes/no questions ('Isn't it...?') argue rather than ask — they mean 'surely it is'.",
-      "'The same thing' is the plain way to claim two expressions are interchangeable."
-     ]
+    {
+      "id": "04",
+      "text": "Oh, what's wrong?",
+      "speaker": "司机A",
+      "ipa": "/oʊ wʌts ˈrɔŋ/",
+      "image": "rednote/live-lep100/04.webp",
+      "sourcePanels": [
+        5
+      ],
+      "focus": "what's wrong",
+      "analysis": {
+        "translation": "哦，怎么了？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"What's wrong?\" is the everyday way to ask someone what the problem is when they seem hurt or upset, natural in American and all other English.",
+          "evidence": [
+            "\"what's wrong\" asks about a problem the speaker has just noticed; it fits a cry like \"Ouch!\"",
+            "\"Oh\" signals the driver's surprise and concern.",
+            "Americans might also say \"Are you okay?\" in this exact moment."
+          ]
+        },
+        "terms": [
+          {
+            "term": "What's wrong?",
+            "chinese": "怎么了？",
+            "ipa": "/ˌwʌts ˈrɔŋ/",
+            "originalMeaning": "Asks what problem someone is having when they seem hurt, upset or in trouble; here the driver reacts to the passenger's cry.",
+            "synonyms": [
+              "What's the matter?",
+              "Are you okay?",
+              "What happened?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "You've barely touched your food — what's wrong?",
+              "What's wrong with the printer? It keeps jamming."
+            ],
+            "historicalEvolution": "\"Wrong\" comes from late Old English, from Old Norse rangr \"crooked\"; the question \"What's wrong?\" is ordinary compositional English with no special origin."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈoʊ | ˌwʌts ˈrɔŋ/",
+          "fastIpa": "/oʊ wʌts ˈrɔŋ/",
+          "carefulSpeakerGuide": "OH, / what's WRONG?",
+          "fastSpeechFeatures": [
+            "\"what's\": the /t/ is absorbed into the cluster [ts], said quickly and unstressed.",
+            "\"wrong\": many Americans say [rɔŋ]; speakers with the cot-caught merger say [rɑŋ]."
+          ],
+          "intonationAndChunking": "OH ↗ / what's WRONG? ↘ — a falling wh-question, the usual pattern; the focus is \"wrong.\"",
+          "keyDifference": "Careful speech separates \"Oh\" with a pause; fluent speech runs it straight into the question with stress only on \"wrong.\""
+        },
+        "grammar": {
+          "structure": "Interjection \"Oh\" + wh-question with \"what\" as subject and contracted \"is\" + predicate adjective \"wrong.\"",
+          "points": [
+            {
+              "label": "Wh-question with subject \"what\"",
+              "excerpt": "what's wrong",
+              "explanation": "\"What\" is the subject, so there is no auxiliary inversion; \"is\" contracts to \"'s\" and \"wrong\" is a predicate adjective meaning \"not right.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot inside a stopped taxi: the middle-aged driver twists around in his seat with a worried look toward a young woman in the back who is wincing and holding her forehead; daylight street scene through the windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊ wʌts ˈrɔŋ/"
+      },
+      "sourceText": "what's wrong oh"
     },
-    "terms": [
-     {
-      "term": "the same thing",
-      "chinese": "同一回事；一个意思",
-      "ipa": "/ðə seɪm θɪŋ/",
-      "originalMeaning": "Identical in meaning or effect; used to claim two options make no difference.",
-      "synonyms": [
-       "the same difference (jocular)",
-       "identical"
+    {
+      "id": "05",
+      "text": "Oh, saying \"stop the car\" is more common for emergencies.",
+      "speaker": "司机A",
+      "ipa": "/oʊ ˈseɪɪn ˈstɑp ðə ˈkɑr z ˈmɔr ˈkɑmən fɚrɪˈmɝdʒənsiz/",
+      "image": "rednote/live-lep100/05.webp",
+      "sourcePanels": [
+        7
       ],
-      "antonyms": [
-       "a different thing",
-       "not the same"
-      ],
-      "examples": [
-       "A cab and a taxi — isn't it the same thing?",
-       "Call it dinner or supper, it's the same thing."
-      ],
-      "historicalEvolution": "A challenge formula: asserting sameness is how learners (and natives) test whether a distinction is real."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈɪzənt ɪt ðə seɪm θɪŋ/",
-     "fastIpa": "/ˈɪzənɪt ðə seɪm θɪŋ/",
-     "carefulSpeakerGuide": "ISn't it the SAME THING?",
-     "fastSpeechFeatures": [
-      "Fluent speech runs 'isn't it' together as /ˈɪzənɪt/; stress falls on 'same thing', the claim itself."
-     ],
-     "intonationAndChunking": "Isn't it the same thing? ↗ — a challenge, not a query.",
-     "keyDifference": "The fluent version fuses 'isn't it'; the careful version separates it, which sounds more like a genuine question."
-    },
-    "naturalSpeechIpa": "/ˈɪzənɪt ðə seɪm θɪŋ/",
-    "grammar": {
-     "structure": "A negative interrogative: 'Isn't it the same thing?' expecting the answer 'yes, it is'.",
-     "points": [
-      {
-       "label": "Negative question bias",
-       "excerpt": "Isn't it",
-       "explanation": "Starting with 'Isn't' loads the question — she is defending her 'pull over', not neutrally asking."
+      "focus": "emergencies",
+      "analysis": {
+        "translation": "哦，说 \"stop the car\" 一般是紧急情况才用的。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — understandable and close to natural, though an American would more likely say \"'Stop the car' is more for emergencies\" or \"is what you say in an emergency\"; \"common for emergencies\" is a slightly loose collocation.",
+          "evidence": [
+            "A gerund subject quoting a phrase (\"saying 'stop the car'\") is natural spoken English.",
+            "\"common for emergencies\" is a mild mismatch: frequency (\"common\") pairs better with \"in emergencies.\"",
+            "\"more for emergencies\" or \"usually for emergencies\" is the smoother American wording."
+          ]
+        },
+        "terms": [
+          {
+            "term": "emergency",
+            "chinese": "紧急情况",
+            "ipa": "/ɪˈmɝdʒənsi/",
+            "originalMeaning": "A sudden, dangerous situation that needs action right away; here it marks \"Stop the car!\" as something said only when there is real danger.",
+            "synonyms": [
+              "crisis",
+              "urgent situation"
+            ],
+            "antonyms": [
+              "routine situation"
+            ],
+            "examples": [
+              "Keep some cash in your glove box for emergencies.",
+              "Only call this number if it's a real emergency."
+            ],
+            "historicalEvolution": "From Medieval Latin emergentia, from Latin emergere \"to rise out\"; in the 1600s it meant an unexpected occurrence, and the sense of an urgent, dangerous situation became dominant later."
+          },
+          {
+            "term": "be more for",
+            "chinese": "更适合……用；多用于……",
+            "ipa": "/bi ˈmɔr fɚ/",
+            "originalMeaning": "Casual way to say something is mainly suited to or used in a certain situation; the more natural way to express the line's \"more common for.\"",
+            "synonyms": [
+              "be mainly used for",
+              "be meant for"
+            ],
+            "antonyms": [],
+            "examples": [
+              "That jacket is more for hiking than for the office.",
+              "Texting is fine, but calling is more for urgent stuff."
+            ],
+            "historicalEvolution": "A colloquial combination of \"more\" with purpose \"for\"; no specific origin is recorded."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈoʊ | ˈseɪɪŋ ˈstɑp ðə ˈkɑr | ɪz ˈmɔr ˈkɑmən fɚ ɪˈmɝdʒənsiz/",
+          "fastIpa": "/oʊ ˈseɪɪn ˈstɑp ðə ˈkɑr z ˈmɔr ˈkɑmən fɚrɪˈmɝdʒənsiz/",
+          "carefulSpeakerGuide": "OH, / SAY-ing \"STOP the CAR\" / is MORE COM-mon for e-MER-gen-cies.",
+          "fastSpeechFeatures": [
+            "\"saying\": the ending often reduces to [ɪn], [ˈseɪɪn].",
+            "\"car is\": \"is\" shrinks to [z] after \"car.\"",
+            "\"for emergencies\": weak \"for\" [fɚ] links with an r into the vowel, [fɚrɪˈmɝdʒənsiz].",
+            "\"common\": [ˈkɑmən], with the unrounded American vowel."
+          ],
+          "intonationAndChunking": "OH / SAYing \"STOP the CAR\" ↘ / is more COMmon for eMERgencies ↘ — the quoted phrase forms its own group; the main focus is \"emergencies.\"",
+          "keyDifference": "Careful speech pauses around the quoted phrase and keeps \"is\" full; fluent speech reduces \"is\" to [z] and runs \"for emergencies\" together."
+        },
+        "grammar": {
+          "structure": "Interjection \"Oh\" + main clause: gerund-phrase subject \"saying 'stop the car'\" + linking verb \"is\" + comparative adjective phrase \"more common\" + prepositional phrase \"for emergencies.\"",
+          "points": [
+            {
+              "label": "Gerund phrase as subject",
+              "excerpt": "saying \"stop the car\"",
+              "explanation": "The -ing form makes the act of saying the phrase into a noun-like subject; this is the standard way to talk about an action as a topic (an infinitive \"To say...\" would sound formal)."
+            },
+            {
+              "label": "Comparative adjective",
+              "excerpt": "more common",
+              "explanation": "Two-syllable \"common\" can take \"more\" or \"-er\" (\"commoner\"); \"more common\" is far more frequent in speech. The comparison is implied: more common in emergencies than in ordinary stops."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot inside a stopped taxi: a calm middle-aged driver turns around and explains with an open hand gesture to a slightly embarrassed young woman in the back seat; soft daylight, city street outside. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊ ˈseɪɪn ˈstɑp ðə ˈkɑr z ˈmɔr ˈkɑmən fɚrɪˈmɝdʒənsiz/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo inside a city bus: a young woman in a pink polka-dot blouse standing in the aisle holding a rail, speaking to a blond male bus driver in a white shirt and tie at the front, passengers seated behind, daylight, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "11",
-   "text": "No. \"Pull over\" means stop anywhere.",
-   "speaker": "司机B",
-   "ipa": "/noʊ ˈpʊl ˈoʊvɚ minz stɑp ˈɛniˌwɛr/",
-   "image": "rednote/live-lep100/11.webp",
-   "sourcePanels": [
-    15
-   ],
-   "focus": "stop anywhere",
-   "analysis": {
-    "translation": "不一样。「pull over」是随便在哪儿都能停的意思。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'X means Y' is the standard American way to define a phrase on the spot; his definition is the episode's core contrast.",
-     "evidence": [
-      "Quoting 'pull over' as a term, then glossing it, mirrors dictionary style in speech.",
-      "'Stop anywhere' captures the freedom that makes it wrong for buses."
-     ]
-    },
-    "terms": [
-     {
-      "term": "stop anywhere",
-      "chinese": "随处停车",
-      "ipa": "/stɑp ˈɛniˌwɛr/",
-      "originalMeaning": "To halt at any point one chooses, not only at designated places.",
-      "synonyms": [
-       "stop wherever you like",
-       "pull up anywhere"
+    {
+      "id": "06",
+      "text": "Next time, say \"could you pull over?\"",
+      "speaker": "司机A",
+      "ipa": "/ˈnɛks ˈtaɪm ˈseɪ kʊdʒə pʊˈloʊvɚ/",
+      "image": "rednote/live-lep100/06.webp",
+      "sourcePanels": [
+        8
       ],
-      "antonyms": [
-       "stop only at stops",
-       "keep to the route"
-      ],
-      "examples": [
-       "Taxis can stop anywhere on this street.",
-       "Don't stop anywhere near the crosswalk."
-      ],
-      "historicalEvolution": "'Anywhere' in affirmative sentences means 'at any place at all' — the freedom is the point here."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/noʊ ˈpʊl ˈoʊvɚ minz stɑp ˈɛniˌwɛr/",
-     "fastIpa": "/noʊ ˈpʊl ˈoʊvɚ minz stɑp ˈɛniˌwɛr/",
-     "carefulSpeakerGuide": "NO. / \"PULL OVer\" means STOP ANYwhere.",
-     "fastSpeechFeatures": [
-      "A firm falling 'No.' first — the correction is blunt before it is explained."
-     ],
-     "intonationAndChunking": "No. ↘ \"Pull over\" means stop anywhere ↘ — verdict, then definition.",
-     "keyDifference": "Little reduction; definitions are delivered at teaching pace."
-    },
-    "naturalSpeechIpa": "/noʊ ˈpʊl ˈoʊvɚ minz stɑp ˈɛniˌwɛr/",
-    "grammar": {
-     "structure": "A definition sentence: quoted term as subject + 'means' + plain-language gloss.",
-     "points": [
-      {
-       "label": "Metalinguistic 'means'",
-       "excerpt": "\"Pull over\" means",
-       "explanation": "'Means' defines expressions themselves; the quotation marks in writing mark that the words, not driving, are the subject."
+      "focus": "Next time",
+      "analysis": {
+        "translation": "下次就说 \"could you pull over?\"",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural, friendly piece of advice; \"Next time, say ...\" is how speakers everywhere correct someone gently.",
+          "evidence": [
+            "\"Next time\" fronted as a time adverbial is the usual way to frame advice for the future.",
+            "The bare imperative \"say\" is friendly here, not bossy, because it is advice.",
+            "The quoted request \"could you pull over?\" is itself standard."
+          ]
+        },
+        "terms": [
+          {
+            "term": "next time",
+            "chinese": "下次",
+            "ipa": "/ˈnɛks(t) ˌtaɪm/",
+            "originalMeaning": "On the next occasion something similar happens; often used to give friendly advice or a gentle correction, as the driver does here.",
+            "synonyms": [
+              "in the future",
+              "from now on"
+            ],
+            "antonyms": [
+              "last time"
+            ],
+            "examples": [
+              "Next time, just text me and I'll pick you up.",
+              "We'll try the other restaurant next time."
+            ],
+            "historicalEvolution": "An ordinary combination of \"next\" (Old English nīehsta \"nearest\") and \"time\"; no special origin."
+          },
+          {
+            "term": "pull over",
+            "chinese": "靠边停车",
+            "ipa": "/ˌpʊl ˈoʊvɚ/",
+            "originalMeaning": "To move a vehicle to the side of the road and stop; here it is the phrase the driver recommends for asking to be dropped off.",
+            "synonyms": [
+              "pull off",
+              "stop",
+              "pull up"
+            ],
+            "antonyms": [
+              "pull out",
+              "keep going"
+            ],
+            "examples": [
+              "Can you pull over at the gas station? I need a snack.",
+              "We pulled over to take pictures of the sunset."
+            ],
+            "historicalEvolution": "First used of horse-drawn vehicles, where the driver pulled the reins to move aside; applied to cars from the early twentieth century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈnɛkst ˈtaɪm | ˈseɪ | ˈkʊd ju ˌpʊl ˈoʊvɚ/",
+          "fastIpa": "/ˈnɛks ˈtaɪm ˈseɪ kʊdʒə pʊˈloʊvɚ/",
+          "carefulSpeakerGuide": "NEXT TIME, / SAY / \"could-you PULL O-ver?\"",
+          "fastSpeechFeatures": [
+            "\"next time\": the /t/ of \"next\" drops before the /t/ of \"time,\" [ˈnɛks ˈtaɪm].",
+            "\"could you\": /d/ + /j/ assimilate to [dʒ], [kʊdʒə].",
+            "\"pull over\": the /l/ links straight into \"over,\" [pʊˈloʊvɚ]."
+          ],
+          "intonationAndChunking": "NEXT time ↘ / SAY / could you pull OVer? ↗ — the advice frame falls, then the quoted question rises; the focus is the quoted phrase.",
+          "keyDifference": "Careful speech releases the /t/ in \"next\" and separates \"could you\"; fluent speech drops that /t/ and blends \"couldja.\""
+        },
+        "grammar": {
+          "structure": "Fronted time adverbial \"Next time\" + imperative \"say\" + quoted direct speech (a yes/no question) as its object.",
+          "points": [
+            {
+              "label": "Fronted time adverbial",
+              "excerpt": "Next time",
+              "explanation": "Placing \"next time\" first sets the frame for the advice; it is a noun phrase used adverbially, with no preposition needed (not \"in next time\")."
+            },
+            {
+              "label": "Imperative",
+              "excerpt": "say",
+              "explanation": "The base verb with no subject gives an instruction; in friendly advice an imperative sounds helpful, not rude."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot inside a taxi parked at the curb: the friendly driver half-turns with a smile and a raised finger, as if giving a helpful tip, to a young woman in the back seat who listens and nods; warm daylight through the windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈnɛks ˈtaɪm ˈseɪ kʊdʒə pʊˈloʊvɚ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo inside a city bus: a young woman in a pink polka-dot blouse standing in the aisle holding a rail, speaking to a blond male bus driver in a white shirt and tie at the front, passengers seated behind, daylight, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "12",
-   "text": "Buses don't do that.",
-   "speaker": "司机B",
-   "ipa": "/ˈbʌsəz doʊnt du ðæt/",
-   "image": "rednote/live-lep100/12.webp",
-   "sourcePanels": [
-    16
-   ],
-   "focus": "don't do that",
-   "analysis": {
-    "translation": "公交车可不能那样（随处停）。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Buses don't do that' settles the argument with a general rule about the vehicle class, a very American way to end a 'why not?' debate.",
-     "evidence": [
-      "Plural 'buses' with no article states a rule about all buses.",
-      "'Do that' points back to stopping anywhere — no need to repeat it."
-     ]
+    {
+      "id": "07",
+      "text": "Oh... sorry.",
+      "speaker": "女乘客",
+      "ipa": "/oʊ ˈsɑri/",
+      "image": "rednote/live-lep100/07.webp",
+      "sourcePanels": [
+        9
+      ],
+      "focus": "sorry",
+      "analysis": {
+        "translation": "哦……不好意思。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a short, sheepish apology, completely natural in American and all other English.",
+          "evidence": [
+            "\"sorry\" alone is the everyday casual apology; \"I'm sorry\" would be slightly more serious.",
+            "The trailing \"Oh...\" with a pause shows embarrassment as the speaker realizes her mistake."
+          ]
+        },
+        "terms": [
+          {
+            "term": "sorry",
+            "chinese": "不好意思；抱歉",
+            "ipa": "/ˈsɑri/",
+            "originalMeaning": "A short apology for a small mistake or inconvenience; here the passenger apologizes, a little embarrassed, for causing the sudden stop.",
+            "synonyms": [
+              "my bad",
+              "my mistake",
+              "excuse me"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Sorry, I didn't see you were waiting.",
+              "Sorry — I meant Tuesday, not Thursday."
+            ],
+            "historicalEvolution": "From Old English sārig \"distressed, full of sorrow,\" related to \"sore\" rather than \"sorrow\"; its use as a stand-alone apology developed in Modern English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈoʊ | ˈsɑri/",
+          "fastIpa": "/oʊ ˈsɑri/",
+          "carefulSpeakerGuide": "OH... / SOR-ry.",
+          "fastSpeechFeatures": [
+            "\"sorry\": General American [ˈsɑri] (some speakers [ˈsɔri]); never the Canadian-style [ˈsɔːri] with a long vowel.",
+            "\"Oh...\": drawn out on a level or slightly falling pitch to show hesitation."
+          ],
+          "intonationAndChunking": "OH... → / SORry ↘ — a level, lingering \"Oh\" and a soft fall on \"sorry\"; the focus is \"sorry.\"",
+          "keyDifference": "The pause after \"Oh\" stays in both styles because it carries the embarrassment; fluent speech just says \"sorry\" more softly and quickly."
+        },
+        "grammar": {
+          "structure": "Interjection \"Oh\" + pause + elliptical apology \"sorry\" (short for \"I'm sorry\").",
+          "points": [
+            {
+              "label": "Ellipsis of subject and verb",
+              "excerpt": "sorry",
+              "explanation": "\"I'm\" is left out, leaving the adjective alone as a complete apology; this clipped form is the normal casual apology."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-medium shot in the back seat of a taxi: a young woman gives a small embarrassed smile and a little apologetic wave of her hand toward the driver; soft daylight from the window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊ ˈsɑri/"
+      },
+      "sourceText": "Oh...Sorry"
     },
-    "terms": [
-     {
-      "term": "don't do that",
-      "chinese": "不那样做；不能那么干",
-      "ipa": "/doʊnt du ðæt/",
-      "originalMeaning": "A refusal formula: the subject does not / must not perform the action just mentioned.",
-      "synonyms": [
-       "can't do that",
-       "don't work that way"
+    {
+      "id": "08",
+      "text": "Could you let me off?",
+      "speaker": "女乘客",
+      "ipa": "/kʊdʒə ˈlɛʔ mi ˈɔf/",
+      "image": "rednote/live-lep100/08.webp",
+      "sourcePanels": [
+        11
       ],
-      "antonyms": [
-       "do that all the time",
-       "are free to"
-      ],
-      "examples": [
-       "Sorry, our buses don't do that — stops only.",
-       "Rental cars don't do that; you return them to a lot."
-      ],
-      "historicalEvolution": "The anaphoric 'that' lets the sentence legislate without re-describing the act."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈbʌsəz doʊnt du ðæt/",
-     "fastIpa": "/ˈbʌsəz doʊnt du ðæt/",
-     "carefulSpeakerGuide": "BUSes don't DO THAT.",
-     "fastSpeechFeatures": [
-      "Stress on 'buses' and 'that' — category versus act."
-     ],
-     "intonationAndChunking": "Buses don't do that. ↘ — rule stated, case closed.",
-     "keyDifference": "Careful and fluent forms coincide; finality is in the falling pitch."
+      "focus": "let me off",
+      "analysis": {
+        "translation": "能让我下车吗？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"Could you let me off?\" is natural and polite, especially with \"here\" or \"at the next stop\"; on many American city buses riders signal a stop with the cord or button instead, but asking the driver this way is normal when needed.",
+          "evidence": [
+            "\"let me off\" is the standard phrasal verb for being allowed to get out of a bus, train or car.",
+            "\"Could you\" makes it a polite request.",
+            "Adding a place sounds more complete: \"Could you let me off here?\" or \"at the next stop?\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "let someone off",
+            "chinese": "让某人下车",
+            "ipa": "/ˌlɛt ˈsʌmˌwʌn ˈɔf/",
+            "originalMeaning": "To allow someone to get out of a bus, train or other vehicle; here the passenger asks the bus driver to stop and let her out. Separately, it can mean to excuse someone from a punishment (\"let him off with a warning\").",
+            "synonyms": [
+              "drop someone off",
+              "let someone out"
+            ],
+            "antonyms": [
+              "let someone on",
+              "pick someone up"
+            ],
+            "examples": [
+              "The driver let us off right in front of the museum.",
+              "Can you let me off at the corner? I'll walk from there."
+            ],
+            "historicalEvolution": "Combines \"let\" (allow) with the particle \"off\" meaning away from a vehicle, as in \"get off\"; the vehicle sense is long established in English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈkʊd ju ˈlɛt mi ˈɔf/",
+          "fastIpa": "/kʊdʒə ˈlɛʔ mi ˈɔf/",
+          "carefulSpeakerGuide": "could-you LET me OFF?",
+          "fastSpeechFeatures": [
+            "\"Could you\": /d/ + /j/ merge to [dʒ], [kʊdʒə].",
+            "\"let me\": the /t/ before /m/ is usually a glottal stop, [ˈlɛʔ mi].",
+            "\"off\": [ɔf] for many Americans, [ɑf] for speakers with the cot-caught merger."
+          ],
+          "intonationAndChunking": "could you let me OFF? ↗ — one group rising at the end; the focus is \"off.\"",
+          "keyDifference": "Careful speech releases the /t/ in \"let\"; fluent speech replaces it with a glottal stop and blends \"couldja.\""
+        },
+        "grammar": {
+          "structure": "Yes/no question: modal \"Could\" + subject \"you\" + separable phrasal verb \"let ... off\" with the pronoun object \"me\" between verb and particle.",
+          "points": [
+            {
+              "label": "Separable phrasal verb with pronoun object",
+              "excerpt": "let me off",
+              "explanation": "A pronoun object must go between the verb and the particle: \"let me off,\" never \"let off me.\""
+            },
+            {
+              "label": "Modal for polite request",
+              "excerpt": "Could you",
+              "explanation": "\"Could\" softens the request; it refers to the present, not the past."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot inside a city bus: a young woman with a tote bag stands near the front door and politely speaks to the bus driver, who glances at her in the mirror; daylight streaming through large bus windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kʊdʒə ˈlɛʔ mi ˈɔf/"
+      },
+      "sourceText": "Could you pull over here?"
     },
-    "naturalSpeechIpa": "/ˈbʌsəz doʊnt du ðæt/",
-    "grammar": {
-     "structure": "A generic present-tense rule: plural subject 'Buses' + 'don't do that'.",
-     "points": [
-      {
-       "label": "Generic plural",
-       "excerpt": "Buses",
-       "explanation": "No 'the' — she is not talking about this bus but buses as a class, which is what makes it a rule rather than a refusal."
+    {
+      "id": "09",
+      "text": "You mean, could you let me off?",
+      "speaker": "司机B",
+      "ipa": "/jə ˈmin kʊdʒə ˈlɛʔ mi ˈɔf/",
+      "image": "rednote/live-lep100/09.webp",
+      "sourcePanels": [
+        12,
+        13
+      ],
+      "focus": "You mean",
+      "analysis": {
+        "translation": "你是说 \"could you let me off?\" 吧？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"You mean ...?\" is a natural way to check or gently correct what someone said; the wording is ordinary everywhere.",
+          "evidence": [
+            "\"You mean\" plus a rephrasing is the standard conversational way to clarify or correct.",
+            "Said with rising intonation, it works as a question even though it has statement word order."
+          ]
+        },
+        "terms": [
+          {
+            "term": "you mean",
+            "chinese": "你是说……",
+            "ipa": "/ju ˈmin/",
+            "originalMeaning": "A conversational frame for checking or correcting what someone said by offering a rephrasing; here the driver politely supplies the right phrase.",
+            "synonyms": [
+              "do you mean",
+              "you're saying",
+              "in other words"
+            ],
+            "antonyms": [],
+            "examples": [
+              "\"The guy with the beard?\" \"You mean Dave?\"",
+              "You mean you've never seen Star Wars?"
+            ],
+            "historicalEvolution": "\"Mean\" comes from Old English mǣnan \"to intend, signify\"; the reduced question \"You mean ...?\" (from \"Do you mean ...?\") is a long-standing feature of conversation."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ju ˈmin | ˈkʊd ju ˈlɛt mi ˈɔf/",
+          "fastIpa": "/jə ˈmin kʊdʒə ˈlɛʔ mi ˈɔf/",
+          "carefulSpeakerGuide": "you MEAN, / could-you LET me OFF?",
+          "fastSpeechFeatures": [
+            "\"You\": weak form [jə] before the stressed \"mean.\"",
+            "\"could you\": assimilated to [kʊdʒə].",
+            "\"let me\": glottal stop for /t/, [ˈlɛʔ mi]."
+          ],
+          "intonationAndChunking": "you MEAN ↗ / could you let me OFF? ↗ — two rising groups; the focus is the corrected phrase \"let me off.\"",
+          "keyDifference": "Careful speech says full \"you\" and pauses after \"mean\"; fluent speech weakens \"you\" and runs straight into the corrected phrase."
+        },
+        "grammar": {
+          "structure": "Reduced question \"You mean\" (for \"Do you mean\") + quoted yes/no question as its object.",
+          "points": [
+            {
+              "label": "Declarative question (auxiliary omitted)",
+              "excerpt": "You mean",
+              "explanation": "The auxiliary \"Do\" is dropped and statement word order kept; rising intonation alone makes it a question. This is normal in casual speech when checking understanding."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot at the front of a city bus: the uniformed bus driver turns his head toward a young woman standing by the door, one eyebrow raised in a helpful, clarifying expression; bright daylight through the windshield. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jə ˈmin kʊdʒə ˈlɛʔ mi ˈɔf/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo inside a city bus: a young woman in a pink polka-dot blouse standing in the aisle holding a rail, speaking to a blond male bus driver in a white shirt and tie at the front, passengers seated behind, daylight, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "13",
-   "text": "We only stop at bus stops, so we say let me off.",
-   "speaker": "司机B",
-   "ipa": "/wi ˈoʊnli stɑp ət bʌs stɑps soʊ wi seɪ lɛɾ mi ɔf/",
-   "image": "rednote/live-lep100/13.webp",
-   "sourcePanels": [
-    17,
-    18
-   ],
-   "focus": "bus stops",
-   "analysis": {
-    "translation": "我们只在公交站停车，所以我们（要下车时）就说 let me off。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the driver's closing summary chains rule to wording: because buses stop only at stops, the language is 'let me off'. A model of how Americans explain usage by mechanism.",
-     "evidence": [
-      "'So' marks the wording as a consequence of the rule.",
-      "Quoting 'let me off' inside the sentence repeats the target phrase one last time for memory."
-     ]
-    },
-    "terms": [
-     {
-      "term": "bus stop",
-      "chinese": "公交站",
-      "ipa": "/bʌs stɑp/",
-      "originalMeaning": "A designated place where buses stop for passengers.",
-      "synonyms": [
-       "stop",
-       "station (for trains)"
+    {
+      "id": "10",
+      "text": "Isn't it the same thing?",
+      "speaker": "女乘客",
+      "ipa": "/ˈɪzn̩ɪ ðə ˈseɪm ˈθɪŋ/",
+      "image": "rednote/live-lep100/10.webp",
+      "sourcePanels": [
+        14
       ],
-      "antonyms": [
-       "depot",
-       "garage"
-      ],
-      "examples": [
-       "We only stop at bus stops on this route.",
-       "The bus stop is right outside the library."
-      ],
-      "historicalEvolution": "A transparent compound; the system's fixed points are exactly why 'let me off' exists."
-     },
-     {
-      "term": "so we say",
-      "chinese": "所以我们就说……",
-      "ipa": "/soʊ wi seɪ/",
-      "originalMeaning": "A formula for presenting the customary wording as the conclusion of a rule.",
-      "synonyms": [
-       "that's why we say",
-       "so you say"
-      ],
-      "antonyms": [
-       "so we do",
-       "so it is"
-      ],
-      "examples": [
-       "We knock first, so we say 'come in' after.",
-       "In clinics we say 'check in', so we say that at the desk."
-      ],
-      "historicalEvolution": "The 'so we say' frame teaches language as social convention: the rule explains the phrase."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/wi ˈoʊnli stɑp æt bʌs stɑps soʊ wi seɪ lɛt mi ɔf/",
-     "fastIpa": "/wi ˈoʊnli stɑp ət bʌs stɑps soʊ wi seɪ lɛɾ mi ɔf/",
-     "carefulSpeakerGuide": "We ONly STOP at BUS STOPS, / so we say LET me OFF",
-     "fastSpeechFeatures": [
-      "In fluent speech 'at' reduces to /ət/ and the 't' of 'let' flaps before 'me'."
-     ],
-     "intonationAndChunking": "We only stop at bus stops, / so we say let me off ↘ — rule, then wording.",
-     "keyDifference": "The fluent version lightens the function words; the careful version gives 'at bus stops' full weight, underlining the rule."
-    },
-    "naturalSpeechIpa": "/wi ˈoʊnli stɑp ət bʌs stɑps soʊ wi seɪ lɛɾ mi ɔf/",
-    "grammar": {
-     "structure": "A result clause chain: rule clause 'We only stop at bus stops' + 'so' + metalinguistic conclusion 'we say let me off'.",
-     "points": [
-      {
-       "label": "Restrictive 'only'",
-       "excerpt": "only stop at bus stops",
-       "explanation": "'Only' before the verb limits the whole action — the single word that forbids 'pull over' for buses."
+      "focus": "the same thing",
+      "analysis": {
+        "translation": "这不是一个意思吗？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural negative question asking whether two things are equivalent; Americans also say \"Isn't that the same thing?\"",
+          "evidence": [
+            "\"Isn't it ...?\" expects agreement, matching her assumption that both phrases mean the same.",
+            "\"the same thing\" is the standard collocation for equivalence.",
+            "\"Isn't that the same thing?\" is slightly more common, since \"that\" points back to what was just said."
+          ]
+        },
+        "terms": [
+          {
+            "term": "the same thing",
+            "chinese": "一回事；一个意思",
+            "ipa": "/ðə ˈseɪm ˈθɪŋ/",
+            "originalMeaning": "Something equivalent to or no different from another thing; here she thinks \"pull over\" and \"let me off\" mean the same.",
+            "synonyms": [
+              "no different",
+              "equivalent",
+              "one and the same"
+            ],
+            "antonyms": [
+              "a different thing",
+              "not the same"
+            ],
+            "examples": [
+              "Being busy and being productive aren't the same thing.",
+              "I ordered the same thing I always get."
+            ],
+            "historicalEvolution": "An ordinary phrase built from \"same\" (from Old Norse sami) and \"thing\" (Old English þing); no special origin."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɪzənt ɪt ðə ˈseɪm ˈθɪŋ/",
+          "fastIpa": "/ˈɪzn̩ɪ ðə ˈseɪm ˈθɪŋ/",
+          "carefulSpeakerGuide": "IS-n't it the SAME THING?",
+          "fastSpeechFeatures": [
+            "\"Isn't\": syllabic n, [ˈɪzn̩], and its /t/ often disappears before the vowel of \"it.\"",
+            "\"it the\": the /t/ of \"it\" is unreleased or a glottal stop before \"the.\"",
+            "\"thing\": voiceless [θ], not [s] or [t]."
+          ],
+          "intonationAndChunking": "ISn't it the SAME thing? ↗ — one group; a negative question seeking confirmation often rises at the end; the focus is \"same.\"",
+          "keyDifference": "Careful speech pronounces both /t/ sounds; fluent speech squeezes \"Isn't it\" into roughly \"Izzn-i.\""
+        },
+        "grammar": {
+          "structure": "Negative yes/no question: contracted \"Isn't\" + subject \"it\" + complement noun phrase \"the same thing.\"",
+          "points": [
+            {
+              "label": "Negative question",
+              "excerpt": "Isn't it",
+              "explanation": "The negative contraction in front signals that the speaker expects a \"yes\"; \"Is it the same thing?\" would be a neutral question without that assumption."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot at the front of a city bus: a young woman standing by the door tilts her head with a puzzled, questioning look at the bus driver, palms slightly raised; daylight through the windshield. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɪzn̩ɪ ðə ˈseɪm ˈθɪŋ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo inside a city bus: a young woman in a pink polka-dot blouse standing in the aisle holding a rail, speaking to a blond male bus driver in a white shirt and tie at the front, passengers seated behind, daylight, medium shot, no text or logos."
-   }
-  }
- ]
+    {
+      "id": "11",
+      "text": "No. \"Pull over\" means stop anywhere.",
+      "speaker": "司机B",
+      "ipa": "/ˈnoʊ pʊˈloʊvɚ minz ˈstɑp ˈɛniwɛr/",
+      "image": "rednote/live-lep100/11.webp",
+      "sourcePanels": [
+        15
+      ],
+      "focus": "stop anywhere",
+      "analysis": {
+        "translation": "不是。\"Pull over\" 是说随便哪儿都能停。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural casual explanation; \"means stop anywhere\" (a quoted imperative after \"means\") is colloquial but common, and \"means you stop anywhere\" or \"means stopping wherever\" would be smoother in careful speech.",
+          "evidence": [
+            "\"X means stop\" uses a bare verb as if quoting an instruction, which is normal in speech.",
+            "\"anywhere\" captures the contrast with fixed bus stops, though strictly \"pull over\" means move to the side of the road and stop.",
+            "A blunt \"No.\" at the start is a normal, friendly correction in casual American talk."
+          ]
+        },
+        "terms": [
+          {
+            "term": "pull over",
+            "chinese": "靠边停车",
+            "ipa": "/ˌpʊl ˈoʊvɚ/",
+            "originalMeaning": "To move a car to the side of the road and stop wherever is convenient; the driver uses it to contrast flexible stopping with buses' fixed stops.",
+            "synonyms": [
+              "pull off",
+              "pull up",
+              "stop"
+            ],
+            "antonyms": [
+              "pull out",
+              "drive on"
+            ],
+            "examples": [
+              "There's no shoulder on this bridge, so I can't pull over.",
+              "Just pull over anywhere you can find a spot."
+            ],
+            "historicalEvolution": "From horse-drawn traffic, where the driver pulled the reins to move aside; used of cars since the early twentieth century."
+          },
+          {
+            "term": "anywhere",
+            "chinese": "随便哪里",
+            "ipa": "/ˈɛniˌwɛr/",
+            "originalMeaning": "In or at any place at all, with no restriction; here it means a car can stop at any convenient spot rather than a designated one.",
+            "synonyms": [
+              "wherever",
+              "any place",
+              "anyplace"
+            ],
+            "antonyms": [
+              "nowhere",
+              "only at set stops"
+            ],
+            "examples": [
+              "Sit anywhere you like — it's open seating.",
+              "You can pay with your phone almost anywhere now."
+            ],
+            "historicalEvolution": "From Middle English, combining \"any\" and \"where\"; the variant \"anyplace\" is chiefly American."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈnoʊ | ˌpʊl ˈoʊvɚ | ˈminz ˈstɑp ˈɛniˌwɛr/",
+          "fastIpa": "/ˈnoʊ pʊˈloʊvɚ minz ˈstɑp ˈɛniwɛr/",
+          "carefulSpeakerGuide": "NO. / \"PULL O-ver\" / means STOP AN-y-where.",
+          "fastSpeechFeatures": [
+            "\"Pull over\": /l/ links into \"over,\" [pʊˈloʊvɚ].",
+            "\"stop anywhere\": the /p/ links into the vowel of \"anywhere,\" [ˈstɑˈpɛniwɛr].",
+            "\"anywhere\": rhotic ending [wɛr]."
+          ],
+          "intonationAndChunking": "NO ↘ / PULL over / means stop ANywhere ↘ — a firm fall on \"No,\" then the main focus on \"anywhere,\" the point of contrast with buses.",
+          "keyDifference": "Careful speech pauses after \"No\" and around the quoted phrase; fluent speech links \"stop anywhere\" and gives \"means\" little stress."
+        },
+        "grammar": {
+          "structure": "Response word \"No.\" + main clause: quoted phrase \"Pull over\" as subject + verb \"means\" + bare-verb complement \"stop anywhere.\"",
+          "points": [
+            {
+              "label": "Quoted phrase as subject",
+              "excerpt": "\"Pull over\" means",
+              "explanation": "A word or phrase being talked about can be the subject of a sentence; it takes singular agreement (\"means\") because it is one expression."
+            },
+            {
+              "label": "Bare infinitive after \"means\" (colloquial)",
+              "excerpt": "means stop anywhere",
+              "explanation": "In casual definitions, a bare verb can follow \"means\" as if quoting the instruction; careful style prefers \"means stopping anywhere\" or \"means you can stop anywhere.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 shot from inside a city bus: the bus driver, one hand on the wheel, gestures toward the curb outside while explaining to a young woman standing beside him; daylight street with parked cars visible through the windshield. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈnoʊ pʊˈloʊvɚ minz ˈstɑp ˈɛniwɛr/"
+      }
+    },
+    {
+      "id": "12",
+      "text": "Buses don't do that.",
+      "speaker": "司机B",
+      "ipa": "/ˈbʌsɪz doʊn ˈdu ðæt/",
+      "image": "rednote/live-lep100/12.webp",
+      "sourcePanels": [
+        16
+      ],
+      "focus": "don't do that",
+      "analysis": {
+        "translation": "公交车可不这样。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — short and natural; \"don't do that\" is the ordinary way to say something isn't how a group behaves, used the same way everywhere.",
+          "evidence": [
+            "Plural \"Buses\" with simple present states a general rule about all buses.",
+            "\"do that\" stands in for the verb phrase just mentioned (stopping anywhere), a very common pattern in speech."
+          ]
+        },
+        "terms": [
+          {
+            "term": "don't do that",
+            "chinese": "不这么做",
+            "ipa": "/ˈdoʊnt ˈdu ˈðæt/",
+            "originalMeaning": "Says a person or group does not behave in the way just described; here \"do that\" replaces \"stop anywhere.\"",
+            "synonyms": [
+              "don't work that way",
+              "aren't like that"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Most cats come when you call them? No, cats don't do that.",
+              "Some restaurants split the check, but this place doesn't do that."
+            ],
+            "historicalEvolution": "Ordinary use of \"do\" as a pro-verb with \"that,\" a pattern found in English for centuries."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈbʌsɪz ˈdoʊnt ˈdu ˈðæt/",
+          "fastIpa": "/ˈbʌsɪz doʊn ˈdu ðæt/",
+          "carefulSpeakerGuide": "BUS-es DON'T DO that.",
+          "fastSpeechFeatures": [
+            "\"don't do\": the /t/ of \"don't\" drops before /d/, [doʊn ˈdu].",
+            "\"that\": final /t/ unreleased or a glottal stop at the end of the sentence, [ðæʔ]."
+          ],
+          "intonationAndChunking": "BUSes don't DO that ↘ — one group with contrastive stress on \"Buses\" (versus cars) and a fall; the focus is \"Buses.\"",
+          "keyDifference": "Careful speech releases every /t/; fluent speech drops the /t/ of \"don't\" and stresses \"Buses\" as the contrast."
+        },
+        "grammar": {
+          "structure": "Simple sentence: plural subject \"Buses\" + negative simple present \"don't do\" + demonstrative object \"that.\"",
+          "points": [
+            {
+              "label": "Simple present for general truth",
+              "excerpt": "Buses don't do",
+              "explanation": "The simple present with a bare plural subject states a general rule about all buses, not a particular moment."
+            },
+            {
+              "label": "Pro-form \"do that\"",
+              "excerpt": "do that",
+              "explanation": "\"Do that\" replaces the previously mentioned action \"stop anywhere,\" avoiding repetition."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 wide shot of a city bus waiting at a marked bus stop with a shelter, passengers stepping off onto the sidewalk while cars pass on the street; clear daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbʌsɪz doʊn ˈdu ðæt/"
+      }
+    },
+    {
+      "id": "13",
+      "text": "We only stop at bus stops, so we say let me off.",
+      "speaker": "司机B",
+      "ipa": "/wi ˈoʊnli ˈstɑpət ˈbʌs stɑps soʊ wi ˈseɪ ˈlɛʔ mi ˈɔf/",
+      "image": "rednote/live-lep100/13.webp",
+      "sourcePanels": [
+        17,
+        18
+      ],
+      "focus": "bus stops",
+      "analysis": {
+        "translation": "我们只在公交站停，所以要说 \"let me off\"。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural casual speech, though the logic is slightly off: it is the passenger who says \"let me off,\" so an American driver would more likely say \"so you say 'let me off'\" or \"so people say 'let me off.'\"",
+          "evidence": [
+            "\"only stop at bus stops\" places \"only\" before the verb, the normal spoken position even though it limits \"at bus stops.\"",
+            "\"so\" joining two clauses to show a result is standard conversational English.",
+            "\"we say\" suggests the drivers say it; \"you say\" (generic you) fits the speaker's point better."
+          ]
+        },
+        "terms": [
+          {
+            "term": "bus stop",
+            "chinese": "公交车站",
+            "ipa": "/ˈbʌs ˌstɑp/",
+            "originalMeaning": "A designated place at the roadside where buses stop to let passengers on and off.",
+            "synonyms": [
+              "stop",
+              "bus shelter"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'll meet you at the bus stop in front of the library.",
+              "We waited at the bus stop for twenty minutes in the rain."
+            ],
+            "historicalEvolution": "A compound of \"bus\" (clipped from omnibus, nineteenth century) and \"stop\"; in use since the early twentieth century."
+          },
+          {
+            "term": "let someone off",
+            "chinese": "让某人下车",
+            "ipa": "/ˌlɛt ˈsʌmˌwʌn ˈɔf/",
+            "originalMeaning": "To allow someone to get out of a vehicle; here it is the phrase the driver says passengers should use on a bus.",
+            "synonyms": [
+              "let someone out",
+              "drop someone off"
+            ],
+            "antonyms": [
+              "let someone on",
+              "pick someone up"
+            ],
+            "examples": [
+              "The shuttle will let you off right at the terminal.",
+              "Ask the driver to let you off at Fifth Street."
+            ],
+            "historicalEvolution": "\"Let\" (allow) plus \"off\" (away from a vehicle, as in \"get off\"); long established in English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/wi ˈoʊnli ˈstɑp æt ˈbʌs ˌstɑps | ˈsoʊ wi ˈseɪ | ˈlɛt mi ˈɔf/",
+          "fastIpa": "/wi ˈoʊnli ˈstɑpət ˈbʌs stɑps soʊ wi ˈseɪ ˈlɛʔ mi ˈɔf/",
+          "carefulSpeakerGuide": "we ON-ly STOP at BUS stops, / so we SAY / \"LET me OFF.\"",
+          "fastSpeechFeatures": [
+            "\"stop at\": weak \"at\" [ət] links to the /p/, [ˈstɑpət].",
+            "\"bus stops\": the two /s/ sounds merge into one long [s].",
+            "\"let me\": glottal stop for /t/, [ˈlɛʔ mi]."
+          ],
+          "intonationAndChunking": "we ONly stop at BUS stops ↘ / so we SAY / LET me OFF ↘ — the focus is \"bus stops\" in the first group and the quoted phrase at the end.",
+          "keyDifference": "Careful speech keeps \"at\" full and separates \"bus\" and \"stops\"; fluent speech weakens \"at\" and merges the /s/ sounds."
+        },
+        "grammar": {
+          "structure": "Main clause \"We only stop at bus stops\" + coordinating conjunction \"so\" + result clause \"we say let me off,\" with the quoted phrase as object of \"say.\"",
+          "points": [
+            {
+              "label": "Position of \"only\"",
+              "excerpt": "only stop at bus stops",
+              "explanation": "\"Only\" sits before the verb but restricts \"at bus stops\"; this mid position is the normal spoken choice, while \"stop only at bus stops\" is more precise and more formal."
+            },
+            {
+              "label": "Result with \"so\"",
+              "excerpt": "so we say",
+              "explanation": "\"So\" introduces the consequence of the first clause; in speech it is preferred to \"therefore.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot from inside a city bus pulled up at a bus stop shelter: the driver points toward the open front door and the stop outside, explaining to a young woman with a tote bag who is about to step off; bright daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wi ˈoʊnli ˈstɑpət ˈbʌs stɑps soʊ wi ˈseɪ ˈlɛʔ mi ˈɔf/"
+      }
+    }
+  ]
 }

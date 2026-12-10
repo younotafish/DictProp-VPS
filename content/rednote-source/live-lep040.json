@@ -1,1646 +1,1986 @@
 {
- "id": "live-lep040",
- "source": "live",
- "title": "意面到底有什么区别",
- "eyebrow": "Live English 身临其境学英语",
- "description": "一句 \"Pasta is pasta\" 引爆了一堂意面课：spaghetti、penne、tagliatelle、lasagna、ravioli 逐个讲清形状与挂酱方式。学 coat、cling to、layered with、stuffed pasta 等食物描述词；女A 发明的 pasta with storage、pasta cake、pasta dumplings 是玩笑绰号，分析里有标注，别当真词汇用。",
- "level": "B1",
- "accent": "sky",
- "sourceUrl": "https://www.rednote.com/discovery/item/6a8eb49d000000000303fc66?type=video&xsec_token=ABCx_XSlDoOcDOEibmO0CSVrMCQFd-wLi0s7h28nGXwm8=&xsec_source=pc_share",
- "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
- "sentences": [
-  {
-   "id": "01",
-   "text": "I'll just get spaghetti.",
-   "speaker": "女A",
-   "ipa": "/aɪl dʒʌs ɡɛt spəˈɡɛti/",
-   "image": "rednote/live-lep040/01.webp",
-   "sourcePanels": [
-    2
-   ],
-   "focus": "just get spaghetti",
-   "analysis": {
-    "translation": "我就点意大利面（spaghetti）好了。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — \"I'll just get...\" is the default American ordering decision: \"just\" shrinks the decision, \"get\" is the all-purpose order verb. The comedy starts here, because \"spaghetti\" is one specific pasta, not pasta in general.",
-     "evidence": [
-      "In American usage 'spaghetti' is both the dish and the shape — her mistake is treating it as the generic word.",
-      "'Get' at restaurants covers ordering anything: get the soup, get a coffee."
-     ]
-    },
-    "terms": [
-     {
-      "term": "get (ordering)",
-      "chinese": "点（菜），要（一份）",
-      "ipa": "/ɡɛt/",
-      "originalMeaning": "At a table, \"get\" is the neutral verb of ordering: \"I'll get the salad.\" It skips the ceremony of \"order\" and the servility of \"have\".",
-      "synonyms": [
-       "order",
-       "have",
-       "go with"
+  "id": "live-lep040",
+  "source": "live",
+  "title": "意面到底有什么区别",
+  "eyebrow": "Live English 身临其境学英语",
+  "description": "一句 \"Pasta is pasta\" 引爆了一堂意面课：spaghetti、penne、tagliatelle、lasagna、ravioli 逐个讲清形状与挂酱方式。学 coat、cling to、layered with、stuffed pasta 等食物描述词；女A 发明的 pasta with storage、pasta cake、pasta dumplings 是玩笑绰号，分析里有标注，别当真词汇用。",
+  "level": "B1",
+  "accent": "sky",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6a8eb49d000000000303fc66?type=video&xsec_token=ABCx_XSlDoOcDOEibmO0CSVrMCQFd-wLi0s7h28nGXwm8=&xsec_source=pc_share",
+  "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
+  "sentences": [
+    {
+      "id": "01",
+      "text": "I'll just get spaghetti.",
+      "speaker": "女A",
+      "ipa": "/aɪl dʒəs ˈɡɛt spəˈɡɛɾi/",
+      "image": "rednote/live-lep040/01.webp",
+      "sourcePanels": [
+        2
       ],
-      "antonyms": [],
-      "examples": [
-       "I'll get the salmon.",
-       "What are you getting?"
-      ],
-      "historicalEvolution": "From Old Norse geta, 'obtain' — the restaurant sense is just 'obtain' with a menu in hand."
-     },
-     {
-      "term": "spaghetti",
-      "chinese": "意大利细面（特指细长圆面条）",
-      "ipa": "/spəˈɡɛti/",
-      "originalMeaning": "The long thin strands — one shape among hundreds. Using it as the word for all pasta is the episode's founding error.",
-      "synonyms": [
-       "pasta (the general word)"
-      ],
-      "antonyms": [],
-      "examples": [
-       "Kids love spaghetti.",
-       "Spaghetti with tomato sauce is the classic."
-      ],
-      "historicalEvolution": "Italian spaghetto, 'little string' (spago, string) — the name is a size description, which is exactly the point of the episode."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪl dʒʌst ɡɛt spəˈɡɛti/",
-     "fastIpa": "/aɪl dʒʌs ɡɛt spəˈɡɛti/",
-     "carefulSpeakerGuide": "I'll just GET spa-GHET-ti",
-     "fastSpeechFeatures": [
-      "'just' compresses to /dʒʌs/.",
-      "Said with a shrug — the wrongest confidence in the episode."
-     ],
-     "intonationAndChunking": "I'll just get spaghetti ↘ — a small sentence that offends a nation.",
-     "keyDifference": "Fluent delivery shrinks \"just\"; the shrug is in the tone."
-    },
-    "naturalSpeechIpa": "/aɪl dʒʌs ɡɛt spəˈɡɛti/",
-    "grammar": {
-     "structure": "A decision statement: subject \"I\" + \"'ll\" + minimizer \"just\" + verb \"get\" + object \"spaghetti\".",
-     "points": [
-      {
-       "label": "Just as minimizer",
-       "excerpt": "I'll just get spaghetti",
-       "explanation": "Before a verb, 'just' scales the act down ('nothing fancy, only this') — in ordering it signals a quick, low-fuss decision."
+      "focus": "just get spaghetti",
+      "analysis": {
+        "translation": "我就点个意大利面吧。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — this is exactly how Americans order at a restaurant; \"I'll get\" for ordering is especially American, where British speakers more often say \"I'll have\".",
+          "evidence": [
+            "\"I'll get + dish\" is the everyday American ordering formula; \"I'll have\" is shared, but \"get\" leans American.",
+            "\"just\" softens the choice and signals \"nothing fancy, the simple option\".",
+            "Using the bare noun \"spaghetti\" without \"the\" or \"some\" is normal when naming a dish you order."
+          ]
+        },
+        "terms": [
+          {
+            "term": "I'll just get …",
+            "chinese": "我就点……吧",
+            "ipa": "/aɪl ˈdʒʌst ˈɡɛt/",
+            "originalMeaning": "A casual way to order food or pick an item, with \"just\" marking it as the simple, low-effort choice; here the speaker settles on the plainest dish without thinking much about it.",
+            "synonyms": [
+              "I'll have",
+              "I'll go with",
+              "I'll take"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'm not that hungry, so I'll just get a side salad.",
+              "Everything looks great, but I'll just get the burger."
+            ],
+            "historicalEvolution": "\"Get\" meaning \"obtain\" is very old; its use to order food in a restaurant (\"I'll get the soup\") became common in twentieth-century American speech and is now standard there."
+          },
+          {
+            "term": "spaghetti",
+            "chinese": "意大利细面",
+            "ipa": "/spəˈɡɛti/",
+            "originalMeaning": "Long, thin, solid, round strands of pasta; here the default, most familiar pasta the speaker picks without considering other shapes.",
+            "synonyms": [
+              "noodles",
+              "pasta"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We had spaghetti and meatballs at my grandma's every Sunday.",
+              "Snap the spaghetti in half if your pot is too small."
+            ],
+            "historicalEvolution": "Borrowed from Italian spaghetti, plural of spaghetto, a diminutive of spago \"string, twine\"; recorded in English from the mid-nineteenth century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪl ˈdʒʌst ˈɡɛt spəˈɡɛti/",
+          "fastIpa": "/aɪl dʒəs ˈɡɛt spəˈɡɛɾi/",
+          "carefulSpeakerGuide": "I'll just GET / spa-GHET-ti.",
+          "fastSpeechFeatures": [
+            "\"just get\": the /t/ of \"just\" drops before /ɡ/, giving [dʒəs ɡɛt].",
+            "\"spaghetti\": the /t/ between vowels is flapped, so it sounds like [spəˈɡɛɾi].",
+            "\"I'll\": said as one syllable [aɪl], never \"I will\" in casual ordering."
+          ],
+          "intonationAndChunking": "I'll just get spaGHEtti ↘ — one thought group with a relaxed falling tune; the focus is on \"spaghetti\", the choice.",
+          "keyDifference": "Careful speech releases the /t/ in \"just\" and \"spaghetti\"; fluent speech drops the first and flaps the second, so the line flows as one quick unit."
+        },
+        "grammar": {
+          "structure": "Main clause: subject \"I\" + contracted will + adverb \"just\" + verb \"get\" + object \"spaghetti\".",
+          "points": [
+            {
+              "label": "Will for a decision made at the moment",
+              "excerpt": "I'll just get",
+              "explanation": "\"Will\" (contracted) announces a choice made right now, as when ordering; \"I'm going to get\" would suggest she had planned it."
+            },
+            {
+              "label": "Focusing adverb just",
+              "excerpt": "just get",
+              "explanation": "\"Just\" means \"simply, only this\" and downplays the choice; it sits before the main verb."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a cozy Italian restaurant: a young woman closes a large menu with a shrug and points casually at one line while a smiling waiter writes on a notepad; her friend across the table looks slightly dismayed; warm evening light from pendant lamps. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪl dʒəs ˈɡɛt spəˈɡɛɾi/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a young woman in a pasta restaurant confidently announcing she will just get spaghetti, menu in hand, cozy Italian restaurant, medium shot, no readable text or logos."
-   }
-  },
-  {
-   "id": "02",
-   "text": "Pasta is pasta.",
-   "speaker": "女A",
-   "ipa": "/ˈpɑstə ɪz ˈpɑstə/",
-   "image": "rednote/live-lep040/02.webp",
-   "sourcePanels": [
-    3
-   ],
-   "focus": "Pasta is pasta",
-   "analysis": {
-    "translation": "意面不都一样嘛。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — \"X is X\" is the classic American dismissal construction (\"Boys will be boys\", \"Business is business\"): repeating the noun declares the category uniform and the distinctions beneath discussion. Here it is a provocation, and it works.",
-     "evidence": [
-      "The construction sounds like a tautology but performs a judgment: differences do not matter.",
-      "Said about pasta to a pasta lover, it is a declaration of war."
-     ]
-    },
-    "terms": [
-     {
-      "term": "X is X (dismissal tautology)",
-      "chinese": "……不都一样嘛（同义反复式断言）",
-      "ipa": "/ɪz/",
-      "originalMeaning": "Repeating the noun with \"is\" asserts that the category is uniform and further distinctions are pedantry: \"Pasta is pasta.\" It ends arguments — or starts them.",
-      "synonyms": [
-       "it's all the same",
-       "same difference"
+    {
+      "id": "02",
+      "text": "Pasta is pasta.",
+      "speaker": "女A",
+      "ipa": "/ˈpɑstəz ˈpɑstə/",
+      "image": "rednote/live-lep040/02.webp",
+      "sourcePanels": [
+        3
       ],
-      "antonyms": [
-       "every kind is different"
-      ],
-      "examples": [
-       "Wine is wine — just pour it.",
-       "A car's a car, it just needs to run."
-      ],
-      "historicalEvolution": "The pattern is ancient ('I am that I am') but its dismissive use is modern conversational rhetoric — grammar as a shrug."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈpɑstə ɪz ˈpɑstə/",
-     "fastIpa": "/ˈpɑstə ɪz ˈpɑstə/",
-     "carefulSpeakerGuide": "PAS-ta is PAS-ta",
-     "fastSpeechFeatures": [
-      "Both copies stressed equally — the symmetry is the argument."
-     ],
-     "intonationAndChunking": "Pasta is pasta ↘ — case closed, in four words.",
-     "keyDifference": "Careful and fluent versions coincide."
-    },
-    "naturalSpeechIpa": "/ˈpɑstə ɪz ˈpɑstə/",
-    "grammar": {
-     "structure": "A copular statement: subject \"Pasta\" + \"is\" + the same noun repeated as complement — a tautology used as an argument.",
-     "points": [
-      {
-       "label": "Tautology as stance",
-       "excerpt": "Pasta is pasta",
-       "explanation": "Repeating the noun after 'is' contributes no information and therefore must contribute attitude: 'the distinctions you are about to list do not count'. The listener hears a door closing."
+      "focus": "Pasta is pasta",
+      "analysis": {
+        "translation": "意面不都一样嘛。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — the \"X is X\" tautology is a natural, everyday way to say the differences don't matter, used across English.",
+          "evidence": [
+            "\"Pasta is pasta\" follows the common pattern of \"a job is a job\" and \"a deal is a deal\", meaning all kinds are basically the same.",
+            "The flat, dismissive tone fits casual speech; Americans pronounce \"pasta\" with the vowel of \"father\", unlike British /ˈpæstə/."
+          ]
+        },
+        "terms": [
+          {
+            "term": "X is X",
+            "chinese": "……就是……，都一样",
+            "ipa": "/ˈɛks ɪz ˈɛks/",
+            "originalMeaning": "A tautology that dismisses distinctions: every kind of X is basically the same, so it doesn't matter which; here the speaker claims all pasta is interchangeable.",
+            "synonyms": [
+              "it's all the same",
+              "it doesn't matter",
+              "what's the difference"
+            ],
+            "antonyms": [
+              "they're not all the same",
+              "it makes a difference"
+            ],
+            "examples": [
+              "I don't care which brand you buy; paper towels are paper towels.",
+              "Rain or shine, a game is a game, and we're playing."
+            ],
+            "historicalEvolution": "Tautologies like \"business is business\" and \"boys will be boys\" have been used in English for centuries; the open \"X is X\" frame is a productive pattern rather than a single idiom."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈpɑstə ɪz ˈpɑstə/",
+          "fastIpa": "/ˈpɑstəz ˈpɑstə/",
+          "carefulSpeakerGuide": "PAS-ta is PAS-ta.",
+          "fastSpeechFeatures": [
+            "\"pasta is\": \"is\" contracts onto the schwa, giving [ˈpɑstəz].",
+            "\"pasta\": American /ɑ/ as in \"father\", not the /æ/ of British speech."
+          ],
+          "intonationAndChunking": "PASta is PASta ↘ — one group; both nouns stressed, with a final fall that sounds closed and dismissive.",
+          "keyDifference": "Careful speech gives \"is\" its own syllable; fluent speech fuses it into [ˈpɑstəz], which makes the line sound more offhand."
+        },
+        "grammar": {
+          "structure": "Simple clause: subject \"Pasta\" + linking verb \"is\" + subject complement \"pasta\".",
+          "points": [
+            {
+              "label": "Tautology with a linking verb",
+              "excerpt": "Pasta is pasta",
+              "explanation": "Repeating the same noun as subject and complement is not empty: it means \"all kinds of pasta belong to one category, so differences are irrelevant\"."
+            },
+            {
+              "label": "Uncountable noun without an article",
+              "excerpt": "Pasta",
+              "explanation": "\"Pasta\" is a mass noun used generically, so it takes no article; \"a pasta\" would mean one type or dish."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up at a restaurant table: a woman waves her hand dismissively over an open menu with a bored expression, while her friend opposite stares at her in mock horror; a bread basket is not yet on the table; warm, soft evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpɑstəz ˈpɑstə/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman waving a hand dismissively in a pasta restaurant, declaring pasta is pasta, her friend staring in disbelief, cozy Italian restaurant, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "03",
-   "text": "You just offended Italy before the bread even arrived.",
-   "speaker": "女B",
-   "ipa": "/jə dʒʌs əˈfɛndɪd ˈɪtəli bɪˈfɔr ðə brɛd ˈivən əˈraɪvd/",
-   "image": "rednote/live-lep040/03.webp",
-   "sourcePanels": [
-    4
-   ],
-   "focus": "before the bread even arrived",
-   "analysis": {
-    "translation": "面包都还没上桌，你就已经把整个意大利得罪了。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — this is sparkling American hyperbole: \"offended Italy\" (a whole nation, personified) plus the time joke \"before the bread even arrived\" — the complimentary bread basket is the meal's starting gun, so she has set a speed record for offense.",
-     "evidence": [
-      "'Even' is the comedy engine: the offense outran the bread.",
-      "Personifying a country ('offended Italy') is standard American exaggeration for cultural blunders."
-     ]
-    },
-    "terms": [
-     {
-      "term": "offend (a whole country)",
-      "chinese": "得罪（把整个国家都得罪了）",
-      "ipa": "/əˈfɛnd/",
-      "originalMeaning": "To insult or outrage. Scaled up to a nation, it becomes comic hyperbole for a cultural faux pas: some acts \"offend Italy\", others \"offend France\".",
-      "synonyms": [
-       "insult",
-       "outrage",
-       "horrify"
+    {
+      "id": "03",
+      "text": "You just offended Italy before the bread even arrived.",
+      "speaker": "女B",
+      "ipa": "/jə dʒəs əˈfɛndəd ˈɪɾəli bəˈfɔr ðə ˈbrɛd ˈivən əˈraɪvd/",
+      "image": "rednote/live-lep040/03.webp",
+      "sourcePanels": [
+        4
       ],
-      "antonyms": [
-       "delight",
-       "impress"
-      ],
-      "examples": [
-       "He put ketchup on it and offended Italy.",
-       "You just offended every grandmother in Naples."
-      ],
-      "historicalEvolution": "From Latin offendere, 'to strike against' — the social blow keeps the physical echo."
-     },
-     {
-      "term": "before the bread even arrived",
-      "chinese": "面包都还没上（桌）呢（夸张的时间锚）",
-      "ipa": "/bɪˈfɔr ðə brɛd ˈivən əˈraɪvd/",
-      "originalMeaning": "A comic time-anchor: the free bread is the first thing to reach an Italian-restaurant table, so \"before the bread even arrived\" means \"within seconds of sitting down\".",
-      "synonyms": [
-       "before we even sat down",
-       "before the menus came"
-      ],
-      "antonyms": [],
-      "examples": [
-       "He complained before the bread even arrived.",
-       "She offended the chef before the water even came."
-      ],
-      "historicalEvolution": "A modern restaurant-culture idiom — it needs the shared ritual (bread first) to work as a stopwatch."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ju dʒʌst əˈfɛndɪd ˈɪtəli bɪˈfɔr ðə brɛd ˈivən əˈraɪvd/",
-     "fastIpa": "/jə dʒʌs əˈfɛndɪd ˈɪtəli bɪˈfɔr ðə brɛd ˈivən əˈraɪvd/",
-     "carefulSpeakerGuide": "You just of-FEND-ed IT-a-ly / be-FORE the BREAD EV-en ar-RIVED",
-     "fastSpeechFeatures": [
-      "'you' reduces to /jə/ and 'just' to /dʒʌs/.",
-      "Delivered with theatrical horror — the punchline rides \"even\"."
-     ],
-     "intonationAndChunking": "You just offended Italy ↗ / before the bread even arrived ↘ — a speed record, announced.",
-     "keyDifference": "Fluent delivery shrinks the pronouns so the hyperbole — Italy, bread, even — lands at full weight."
-    },
-    "naturalSpeechIpa": "/jə dʒʌs əˈfɛndɪd ˈɪtəli bɪˈfɔr ðə brɛd ˈivən əˈraɪvd/",
-    "grammar": {
-     "structure": "A statement: subject \"You\" + \"just\" (just now) + verb \"offended\" + object \"Italy\" + a time clause \"before the bread even arrived\" (past perfect implied speed).",
-     "points": [
-      {
-       "label": "Even in time clauses",
-       "excerpt": "before the bread even arrived",
-       "explanation": "'Even' inside the 'before' clause marks the bread's arrival as the earliest imaginable milestone — the offense beat even that. Without 'even' the sentence is a schedule; with it, a joke."
+      "focus": "before the bread even arrived",
+      "analysis": {
+        "translation": "面包都还没上，你就把整个意大利得罪了。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural, playful American exaggeration; \"just\" with the simple past for something that happened a moment ago is the typical American choice, where British speakers often prefer \"You've just offended\".",
+          "evidence": [
+            "\"You just offended\" uses the simple past with \"just\", the normal American way to report a very recent action.",
+            "\"offended Italy\" is a humorous metonymy: the country stands for Italians and their food culture.",
+            "\"before the bread even arrived\" refers to the complimentary bread brought at the start of a restaurant meal, and \"even\" stresses how early the offense came."
+          ]
+        },
+        "terms": [
+          {
+            "term": "offend",
+            "chinese": "冒犯；得罪",
+            "ipa": "/əˈfɛnd/",
+            "originalMeaning": "To make someone feel insulted or upset by what you say or do; here jokingly applied to a whole country whose cuisine was belittled.",
+            "synonyms": [
+              "insult",
+              "upset",
+              "disrespect"
+            ],
+            "antonyms": [
+              "please",
+              "flatter",
+              "honor"
+            ],
+            "examples": [
+              "I hope I didn't offend your mom by skipping dessert.",
+              "Putting pineapple on pizza seems to offend half the internet."
+            ],
+            "historicalEvolution": "From Old French offendre and Latin offendere \"to strike against\"; the sense \"to hurt someone's feelings\" developed in late Middle English."
+          },
+          {
+            "term": "before (something) even (happens)",
+            "chinese": "还没……就已经……",
+            "ipa": "/bɪˈfɔr ˈivən/",
+            "originalMeaning": "An emphatic time frame meaning \"absurdly early, before the very first step\"; here it says the offense happened at the very start of the meal.",
+            "synonyms": [
+              "right off the bat",
+              "before things even got started",
+              "already"
+            ],
+            "antonyms": [
+              "eventually",
+              "at long last"
+            ],
+            "examples": [
+              "He quit before his first shift even started.",
+              "We were lost before we even left the parking lot."
+            ],
+            "historicalEvolution": "\"Even\" as an intensifier marking something as surprising dates to Middle English; its use inside time clauses like this is long established."
+          },
+          {
+            "term": "just (with the simple past)",
+            "chinese": "刚刚",
+            "ipa": "/dʒʌst/",
+            "originalMeaning": "\"A moment ago\"; in American English it commonly goes with the simple past; here it marks the remark as having been made seconds earlier.",
+            "synonyms": [
+              "a second ago",
+              "right now",
+              "only just"
+            ],
+            "antonyms": [
+              "long ago",
+              "a while back"
+            ],
+            "examples": [
+              "Did you just call me by my sister's name?",
+              "I just sent you the link, so check your email."
+            ],
+            "historicalEvolution": "The \"very recently\" sense of just dates to the seventeenth century; its pairing with the simple past is much more common in American than British usage."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ju ˈdʒʌst əˈfɛndɪd ˈɪtəli bɪˈfɔr ðə ˈbrɛd ˈivən əˈraɪvd/",
+          "fastIpa": "/jə dʒəs əˈfɛndəd ˈɪɾəli bəˈfɔr ðə ˈbrɛd ˈivən əˈraɪvd/",
+          "carefulSpeakerGuide": "You just of-FEND-ed IT-a-ly / be-FORE the BREAD / E-ven ar-RIVED.",
+          "fastSpeechFeatures": [
+            "\"You\": weak form [jə] at the start of the sentence.",
+            "\"just offended\": the /t/ of \"just\" drops before the vowel cluster, giving [dʒəs əˈfɛndəd].",
+            "\"Italy\": the /t/ is flapped, [ˈɪɾəli].",
+            "\"before\": unstressed first syllable reduces to [bə]."
+          ],
+          "intonationAndChunking": "You just offended ITaly ↗ / before the bread EVen arrived ↘ — two groups; the main focus is on \"Italy\" and the second peak on \"even\".",
+          "keyDifference": "Careful speech separates every word; fluent speech reduces \"you\", \"just\" and \"before\" so that ITaly and EVen stand out as the two beats."
+        },
+        "grammar": {
+          "structure": "Main clause \"You just offended Italy\" + adverbial time clause \"before the bread even arrived\".",
+          "points": [
+            {
+              "label": "Simple past with just",
+              "excerpt": "You just offended",
+              "explanation": "American English uses the simple past with \"just\" for an action seconds ago; \"You've just offended\" is also correct and is the more British option."
+            },
+            {
+              "label": "Adverbial clause of time",
+              "excerpt": "before the bread even arrived",
+              "explanation": "A \"before\" clause in the simple past places the offense ahead of an expected event; \"even\" adds surprise at how early it was."
+            },
+            {
+              "label": "Metonymy",
+              "excerpt": "offended Italy",
+              "explanation": "The country name stands for its people and culture, a common humorous exaggeration."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot at a restaurant table: one woman clutches her chest in mock outrage, eyes wide, while her friend shrugs holding a menu; a waiter approaches in the background carrying a basket of sliced bread; warm candlelight and soft ambient restaurant light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jə dʒəs əˈfɛndəd ˈɪɾəli bəˈfɔr ðə ˈbrɛd ˈivən əˈraɪvd/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a horrified woman in an Italian restaurant announcing her friend has offended Italy before the bread arrived, empty table with no bread basket yet, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "04",
-   "text": "They're just different shapes.",
-   "speaker": "女A",
-   "ipa": "/ðɛr dʒʌs ˈdɪfrənt ʃeɪps/",
-   "image": "rednote/live-lep040/04.webp",
-   "sourcePanels": [
-    5
-   ],
-   "focus": "different shapes",
-   "analysis": {
-    "translation": "它们只是形状不一样而已。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — a perfectly natural line that happens to be the exact wrong defense: shapes are the whole point of pasta. Her \"just\" tries to minimize the one variable that matters.",
-     "evidence": [
-      "'Just' again — her second minimization in three lines.",
-      "'They' refers to all the pastas as a class."
-     ]
-    },
-    "terms": [
-     {
-      "term": "shape",
-      "chinese": "形状（意面的分类本质）",
-      "ipa": "/ʃeɪp/",
-      "originalMeaning": "The form of a thing. For pasta, shape is identity: hundreds of shapes exist precisely because form changes how sauce behaves — the episode's thesis.",
-      "synonyms": [
-       "form",
-       "cut"
+    {
+      "id": "04",
+      "text": "They're just different shapes.",
+      "speaker": "女A",
+      "ipa": "/ðɚ dʒəs ˈdɪfrənʔ ˈʃeɪps/",
+      "image": "rednote/live-lep040/04.webp",
+      "sourcePanels": [
+        5
       ],
-      "antonyms": [],
-      "examples": [
-       "Pasta comes in hundreds of shapes.",
-       "Same dough, different shape, different dish."
-      ],
-      "historicalEvolution": "From Old English sceap ('created thing') — a word about what a maker made, fitting for shaped dough."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ðɛr dʒʌst ˈdɪfrənt ʃeɪps/",
-     "fastIpa": "/ðɛr dʒʌs ˈdɪfrənt ʃeɪps/",
-     "carefulSpeakerGuide": "They're just DIFF-'rent SHAPES",
-     "fastSpeechFeatures": [
-      "'different' compresses to two syllables /ˈdɪfrənt/.",
-      "Said as if it settles the matter — it does the opposite."
-     ],
-     "intonationAndChunking": "They're just different shapes ↘ — the defense that convicts her.",
-     "keyDifference": "Fluent delivery compresses \"different\"; the shrug stays."
-    },
-    "naturalSpeechIpa": "/ðɛr dʒʌs ˈdɪfrənt ʃeɪps/",
-    "grammar": {
-     "structure": "A copular statement: subject \"They\" + \"'re\" + minimizer \"just\" + adjective \"different\" + noun \"shapes\".",
-     "points": [
-      {
-       "label": "Just + adjective phrase",
-       "excerpt": "They're just different shapes",
-       "explanation": "'Just' before the complement downgrades it ('merely') — she concedes the fact (different shapes) while denying its importance, which is the episode's whole argument in one word."
+      "focus": "different shapes",
+      "analysis": {
+        "translation": "不就是形状不一样嘛。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural casual English everywhere for brushing off a difference as superficial.",
+          "evidence": [
+            "\"just\" here means \"merely\", minimizing the difference.",
+            "\"They're\" refers back to the kinds of pasta, a natural pronoun choice in conversation."
+          ]
+        },
+        "terms": [
+          {
+            "term": "just (meaning merely)",
+            "chinese": "只不过；不过是",
+            "ipa": "/dʒʌst/",
+            "originalMeaning": "\"Only, nothing more than\", used to make something seem minor; here it dismisses the shapes as a trivial difference.",
+            "synonyms": [
+              "merely",
+              "only",
+              "simply"
+            ],
+            "antonyms": [
+              "actually",
+              "really"
+            ],
+            "examples": [
+              "Relax, it's just a scratch.",
+              "Don't worry about the email; it's just a reminder."
+            ],
+            "historicalEvolution": "Just developed from \"exactly\" to the minimizing sense \"merely\" by around the eighteenth century."
+          },
+          {
+            "term": "different shapes",
+            "chinese": "不同的形状",
+            "ipa": "/ˈdɪfərənt ˈʃeɪps/",
+            "originalMeaning": "Varying forms or outlines of objects; here the speaker claims pasta types differ only in form, not in function or flavor.",
+            "synonyms": [
+              "different forms",
+              "various shapes"
+            ],
+            "antonyms": [
+              "the same shape",
+              "identical"
+            ],
+            "examples": [
+              "The cookie cutters come in different shapes for every holiday.",
+              "These ice trays make cubes in different shapes."
+            ],
+            "historicalEvolution": "A literal combination; \"shape\" comes from Old English gesceap \"form, creation\"."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ðɛr ˈdʒʌst ˈdɪfərənt ˈʃeɪps/",
+          "fastIpa": "/ðɚ dʒəs ˈdɪfrənʔ ˈʃeɪps/",
+          "carefulSpeakerGuide": "They're JUST DIF-fer-ent SHAPES.",
+          "fastSpeechFeatures": [
+            "\"They're\": weak form [ðɚ].",
+            "\"just different\": the /t/ of \"just\" drops before /d/, giving [dʒəs ˈdɪfrənt].",
+            "\"different\": the middle vowel drops, giving two syllables [ˈdɪfrənt], and the final /t/ becomes a glottal stop before \"shapes\"."
+          ],
+          "intonationAndChunking": "They're just DIFferent shapes ↘ — one group; focus on \"different\" with a flat, dismissive fall.",
+          "keyDifference": "Careful speech says \"dif-fer-ent\" in three syllables with a clear /t/; fluent speech uses two syllables and swallows the /t/."
+        },
+        "grammar": {
+          "structure": "Simple clause: subject \"They\" + contracted linking verb \"'re\" + adverb \"just\" + complement noun phrase \"different shapes\".",
+          "points": [
+            {
+              "label": "Focusing adverb before the complement",
+              "excerpt": "just different shapes",
+              "explanation": "\"Just\" limits the complement to \"nothing but different shapes\", which is how the speaker minimizes the difference."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a woman at a restaurant table holding up two pieces of dry pasta, one long and one tube-shaped, with a skeptical shrug, as her friend leans in ready to argue; warm restaurant lighting, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðɚ dʒəs ˈdɪfrənʔ ˈʃeɪps/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman shrugging in a pasta restaurant, saying the pastas are just different shapes, her friend unconvinced, cozy Italian restaurant, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "05",
-   "text": "Different shapes hold sauce differently.",
-   "speaker": "女B",
-   "ipa": "/ˈdɪfrənt ʃeɪps hoʊld sɔs ˈdɪfrəntli/",
-   "image": "rednote/live-lep040/05.webp",
-   "sourcePanels": [
-    6
-   ],
-   "focus": "hold sauce differently",
-   "analysis": {
-    "translation": "不同的形状挂酱的方式也不同。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the thesis sentence, built on a neat parallel: \"shapes... differently\" echoes \"different shapes\" and turns her own words into the rebuttal. \"Hold sauce\" is the correct culinary verb — shapes carry, trap or shed sauce.",
-     "evidence": [
-      "The sentence is a chiasmus-like flip of her line: different shapes → hold differently.",
-      "'Hold' for sauce is how food writing actually talks: ridges hold, tubes trap, strands coat."
-     ]
-    },
-    "terms": [
-     {
-      "term": "hold (sauce)",
-      "chinese": "挂住（酱汁），裹住",
-      "ipa": "/hoʊld/",
-      "originalMeaning": "Of a pasta shape: to carry and retain sauce on or in itself. Each shape is an engineering answer to this verb — tubes trap it, ribbons carry it, shells cup it.",
-      "synonyms": [
-       "carry",
-       "catch",
-       "trap"
+    {
+      "id": "05",
+      "text": "Different shapes hold sauce differently.",
+      "speaker": "女B",
+      "ipa": "/ˈdɪfrənʔ ˈʃeɪps hoʊl ˈsɔs ˈdɪfrəntli/",
+      "image": "rednote/live-lep040/05.webp",
+      "sourcePanels": [
+        6
       ],
-      "antonyms": [
-       "shed",
-       "let slide off"
-      ],
-      "examples": [
-       "Ridged pasta holds chunky sauce well.",
-       "Smooth tubes hold less sauce."
-      ],
-      "historicalEvolution": "'Hold' as 'contain and keep' is the oldest sense of the verb (hold water, hold a note) — sauce is the delicious case."
-     },
-     {
-      "term": "differently",
-      "chinese": "以不同的方式",
-      "ipa": "/ˈdɪfrəntli/",
-      "originalMeaning": "In a different way. Placed at the end, it mirrors the opening \"different shapes\" and completes the flip of 女A's sentence.",
-      "synonyms": [
-       "in different ways"
-      ],
-      "antonyms": [
-       "the same way",
-       "identically"
-      ],
-      "examples": [
-       "Twins can still dress differently.",
-       "Each shape cooks differently."
-      ],
-      "historicalEvolution": "The adverb of 'different' (Latin differre, 'carry apart') — the sentence literally carries its two halves apart and back."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈdɪfrənt ʃeɪps hoʊld sɔs ˈdɪfrəntli/",
-     "fastIpa": "/ˈdɪfrənt ʃeɪps hoʊld sɔs ˈdɪfrəntli/",
-     "carefulSpeakerGuide": "DIFF-'rent SHAPES / HOLD SAUCE / DIFF-'rent-ly",
-     "fastSpeechFeatures": [
-      "Three clean beats — a thesis delivered like a headline."
-     ],
-     "intonationAndChunking": "Different shapes hold sauce differently ↘ — the rebuttal, complete.",
-     "keyDifference": "Careful and fluent versions coincide; the parallel needs its clarity."
-    },
-    "naturalSpeechIpa": "/ˈdɪfrənt ʃeɪps hoʊld sɔs ˈdɪfrəntli/",
-    "grammar": {
-     "structure": "A statement: subject \"Different shapes\" + verb \"hold\" + object \"sauce\" + adverb \"differently\".",
-     "points": [
-      {
-       "label": "Adverb echo",
-       "excerpt": "hold sauce differently",
-       "explanation": "Ending on the adverb of the opening adjective ('different... differently') welds the sentence shut: form (different shapes) determines function (differently) — the grammar performs the argument."
+      "focus": "hold sauce differently",
+      "analysis": {
+        "translation": "形状不同，挂酱的方式就不同。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, slightly expert-sounding English; \"hold sauce\" is the standard way cooks and food writers describe how pasta carries sauce.",
+          "evidence": [
+            "\"hold sauce\" is a common culinary collocation, as in \"ridges help the pasta hold sauce\".",
+            "Repeating \"different\" and \"differently\" deliberately echoes the previous line to rebut it."
+          ]
+        },
+        "terms": [
+          {
+            "term": "hold sauce",
+            "chinese": "挂住酱汁；挂酱",
+            "ipa": "/ˈhoʊld ˈsɔs/",
+            "originalMeaning": "Of pasta or other food, to keep sauce on or in it rather than letting it slide off; here the speaker argues that shape determines how much sauce each piece carries.",
+            "synonyms": [
+              "grab sauce",
+              "pick up sauce",
+              "carry sauce"
+            ],
+            "antonyms": [
+              "shed sauce",
+              "let sauce slide off"
+            ],
+            "examples": [
+              "Rigatoni has ridges, so it holds sauce really well.",
+              "Toast the bread first so it holds the dressing without getting soggy."
+            ],
+            "historicalEvolution": "\"Hold\" in the sense \"contain, retain\" is Old English; its routine use about pasta and sauce belongs to modern cookbook and food-media language."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈdɪfərənt ˈʃeɪps ˈhoʊld ˈsɔs ˈdɪfərəntli/",
+          "fastIpa": "/ˈdɪfrənʔ ˈʃeɪps hoʊl ˈsɔs ˈdɪfrəntli/",
+          "carefulSpeakerGuide": "DIF-fer-ent SHAPES / hold SAUCE / DIF-fer-ent-ly.",
+          "fastSpeechFeatures": [
+            "\"Different shapes\": the /t/ becomes a glottal stop before /ʃ/.",
+            "\"hold sauce\": the /d/ drops between /l/ and /s/, giving [hoʊl ˈsɔs].",
+            "\"differently\": said in three syllables, [ˈdɪfrəntli]."
+          ],
+          "intonationAndChunking": "Different SHAPES ↗ / hold sauce DIFferently ↘ — two groups; the final focus falls on \"differently\", the point of the rebuttal.",
+          "keyDifference": "Careful speech pronounces every consonant cluster; fluent speech simplifies \"different shapes\" and \"hold sauce\" and makes \"differently\" the clear peak."
+        },
+        "grammar": {
+          "structure": "Simple clause: subject \"Different shapes\" + verb \"hold\" + object \"sauce\" + manner adverb \"differently\".",
+          "points": [
+            {
+              "label": "Simple present for a general truth",
+              "excerpt": "hold sauce",
+              "explanation": "The simple present states a general fact about pasta, not something happening now."
+            },
+            {
+              "label": "Adjective and adverb of the same root",
+              "excerpt": "Different shapes hold sauce differently",
+              "explanation": "\"Different\" modifies the noun and \"differently\" modifies the verb; the parallel repetition ties cause (shape) to effect (how sauce sticks)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 overhead close-up of three small plates of pasta in tomato sauce, spaghetti, penne and wide ribbon noodles, with a woman's hand pointing a fork at the sauce clinging inside the penne; natural daylight on a wooden restaurant table. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdɪfrənʔ ˈʃeɪps hoʊl ˈsɔs ˈdɪfrəntli/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman in a pasta restaurant delivering the thesis that different shapes hold sauce differently, gesturing at plates of various pastas, cozy Italian restaurant, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "06",
-   "text": "Pasta professor, teach me.",
-   "speaker": "女A",
-   "ipa": "/ˈpɑstə prəˈfɛsɚ titʃ mi/",
-   "image": "rednote/live-lep040/06.webp",
-   "sourcePanels": [
-    7
-   ],
-   "focus": "Pasta professor",
-   "analysis": {
-    "translation": "\"意面教授\"，教教我吧。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — mock-titles are a beloved American teasing device: promote your friend to \"professor\" of whatever they just lectured about, then surrender with \"teach me\". Affectionate, not hostile.",
-     "evidence": [
-      "The title is invented on the spot from the topic: pasta professor, parking professor, spreadsheet professor.",
-      "'Teach me' converts the argument into a lesson — she loses gracefully and gets a show."
-     ]
-    },
-    "terms": [
-     {
-      "term": "professor (mock title)",
-      "chinese": "教授（戏谑封号）",
-      "ipa": "/prəˈfɛsɚ/",
-      "originalMeaning": "Used jokingly for anyone displaying deep knowledge of a narrow topic: \"Okay, pasta professor.\" The mock promotion praises and teases at once.",
-      "synonyms": [
-       "expert (mock-formal)",
-       "guru (mock)"
+    {
+      "id": "06",
+      "text": "Pasta professor, teach me.",
+      "speaker": "女A",
+      "ipa": "/ˈpɑstə prəˈfɛsɚ ˈtitʃ mi/",
+      "image": "rednote/live-lep040/06.webp",
+      "sourcePanels": [
+        7
       ],
-      "antonyms": [
-       "amateur",
-       "beginner"
-      ],
-      "examples": [
-       "Fine, professor, explain taxes to me.",
-       "Our pasta professor has spoken."
-      ],
-      "historicalEvolution": "Latin professor, 'one who declares publicly' — the joke needs the grandeur of the real title against the smallness of the topic."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈpɑstə prəˈfɛsɚ titʃ mi/",
-     "fastIpa": "/ˈpɑstə prəˈfɛsɚ titʃ mi/",
-     "carefulSpeakerGuide": "PAS-ta pro-FESS-or, / TEACH me",
-     "fastSpeechFeatures": [
-      "Said with a grin and raised hands — surrender as comedy."
-     ],
-     "intonationAndChunking": "Pasta professor ↗, teach me ↘ — the white flag, waving cheerfully.",
-     "keyDifference": "Careful and fluent versions coincide."
-    },
-    "naturalSpeechIpa": "/ˈpɑstə prəˈfɛsɚ titʃ mi/",
-    "grammar": {
-     "structure": "Two fragments: a vocative mock-title \"Pasta professor\" + the imperative \"teach me\".",
-     "points": [
-      {
-       "label": "Vocative + imperative",
-       "excerpt": "Pasta professor, teach me",
-       "explanation": "Addressing someone by a (mock) title before the imperative is the grammar of playful surrender — compare 'Okay, chef, I'm listening'."
+      "focus": "Pasta professor",
+      "analysis": {
+        "translation": "意面教授，快给我上课。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural playful English; a jokey title like \"pasta professor\" plus a direct imperative is how friends tease someone who is showing off expertise.",
+          "evidence": [
+            "\"Pasta professor\" is a mock title: noun + \"professor\" for someone acting like an expert in a narrow topic.",
+            "The bare imperative \"teach me\" sounds friendly and teasing here, not rude, because of the joking address before it.",
+            "Many Americans would add a softener such as \"Okay, pasta professor, teach me\", but the bare version is fine in banter."
+          ]
+        },
+        "terms": [
+          {
+            "term": "pasta professor",
+            "chinese": "意面教授",
+            "ipa": "/ˈpɑstə prəˈfɛsər/",
+            "originalMeaning": "A made-up, teasing title for someone lecturing about pasta; the pattern \"[topic] professor\" mocks a person who suddenly acts like an authority.",
+            "synonyms": [
+              "pasta expert",
+              "pasta nerd",
+              "Professor Pasta"
+            ],
+            "antonyms": [
+              "pasta novice"
+            ],
+            "examples": [
+              "Okay, coffee professor, which beans should I buy?",
+              "Thanks for the lecture, Professor Grammar."
+            ],
+            "historicalEvolution": "Not a fixed term; it follows a long-standing joking use of titles such as \"professor\" or \"doctor\" for self-appointed experts."
+          },
+          {
+            "term": "teach me",
+            "chinese": "教教我",
+            "ipa": "/ˈtitʃ mi/",
+            "originalMeaning": "A direct request to be shown or told how something works; here a playful invitation to start the lesson.",
+            "synonyms": [
+              "enlighten me",
+              "show me",
+              "school me"
+            ],
+            "antonyms": [],
+            "examples": [
+              "You can actually do a cartwheel? Teach me!",
+              "Your sourdough always turns out perfect, so teach me your ways."
+            ],
+            "historicalEvolution": "\"Teach\" comes from Old English tǣcan \"to show, point out\"; the casual exclamation \"Teach me!\" is a modern conversational use."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈpɑstə prəˈfɛsər ˈtitʃ mi/",
+          "fastIpa": "/ˈpɑstə prəˈfɛsɚ ˈtitʃ mi/",
+          "carefulSpeakerGuide": "PAS-ta pro-FES-sor, / TEACH me.",
+          "fastSpeechFeatures": [
+            "\"professor\": first syllable reduces to [prə] and the ending is an r-colored schwa [sɚ].",
+            "\"teach me\": \"me\" is unstressed and attaches to \"teach\" as [ˈtitʃ mi]."
+          ],
+          "intonationAndChunking": "PASta proFESsor ↗ / TEACH me ↘ — the vocative rises slightly, then the request falls; focus on \"teach\".",
+          "keyDifference": "Careful speech gives \"pro-\" a full vowel; fluent speech reduces it and runs the title smoothly into the command."
+        },
+        "grammar": {
+          "structure": "Vocative noun phrase \"Pasta professor\" + imperative clause \"teach me\".",
+          "points": [
+            {
+              "label": "Vocative",
+              "excerpt": "Pasta professor",
+              "explanation": "A noun phrase used to address the listener, set off by a comma; it carries the teasing tone."
+            },
+            {
+              "label": "Imperative",
+              "excerpt": "teach me",
+              "explanation": "The base verb with no subject makes a direct request; between friends this sounds eager rather than bossy."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a restaurant: a woman rests her chin on her hands and leans forward with exaggerated eager attention, while her friend sits up straight like a teacher holding a fork as a pointer; warm afternoon window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpɑstə prəˈfɛsɚ ˈtitʃ mi/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman playfully surrendering in a pasta restaurant, dubbing her friend the pasta professor and asking to be taught, both laughing, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "07",
-   "text": "Spaghetti, long and smooth.",
-   "speaker": "女B",
-   "ipa": "/spəˈɡɛti lɔŋ ən smuð/",
-   "image": "rednote/live-lep040/07.webp",
-   "sourcePanels": [
-    8
-   ],
-   "focus": "Spaghetti",
-   "analysis": {
-    "translation": "Spaghetti：细长、光滑。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the lesson format begins: name, comma, properties. Catalog style — the same shape as a menu or a field guide, and the template every following card repeats.",
-     "evidence": [
-      "Properties are chosen for sauce logic: long and smooth → sauce coats, nothing traps.",
-      "The fragment style is deliberate cataloging, not broken English."
-     ]
-    },
-    "terms": [
-     {
-      "term": "smooth",
-      "chinese": "光滑的（表面无纹路）",
-      "ipa": "/smuð/",
-      "originalMeaning": "Without ridges or roughness. For pasta, smooth surfaces let sauce slide and coat rather than cling in grooves — a real functional distinction (smooth vs ridged penne is a genuine debate).",
-      "synonyms": [
-       "sleek",
-       "unridged"
+    {
+      "id": "07",
+      "text": "Spaghetti, long and smooth.",
+      "speaker": "女B",
+      "ipa": "/spəˈɡɛɾi ˈlɔŋ ən ˈsmuð/",
+      "image": "rednote/live-lep040/07.webp",
+      "sourcePanels": [
+        8
       ],
-      "antonyms": [
-       "ridged",
-       "rough"
-      ],
-      "examples": [
-       "Smooth pasta needs a sauce that clings.",
-       "The strands are long and smooth."
-      ],
-      "historicalEvolution": "Old English smōþ — a word that has itself stayed smooth, barely changing in a thousand years."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/spəˈɡɛti lɔŋ ænd smuð/",
-     "fastIpa": "/spəˈɡɛti lɔŋ ən smuð/",
-     "carefulSpeakerGuide": "Spa-GHET-ti, / LONG and SMOOTH",
-     "fastSpeechFeatures": [
-      "'and' reduces to /ən/.",
-      "Catalog rhythm: name, pause, two adjectives."
-     ],
-     "intonationAndChunking": "Spaghetti — long and smooth ↘ — catalog entry number one.",
-     "keyDifference": "Fluent delivery lightens \"and\"; the catalog beats stay."
-    },
-    "naturalSpeechIpa": "/spəˈɡɛti lɔŋ ən smuð/",
-    "grammar": {
-     "structure": "A catalog fragment: noun \"Spaghetti\" + appositive adjectives \"long and smooth\" (for \"which is long and smooth\").",
-     "points": [
-      {
-       "label": "Catalog fragments",
-       "excerpt": "Spaghetti, long and smooth",
-       "explanation": "Dropping 'which is' leaves the field-guide fragment — the lesson's house style, repeated for penne, tagliatelle, lasagna and ravioli."
+      "focus": "Spaghetti",
+      "analysis": {
+        "translation": "意大利细面，又长又滑。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural spoken fragment for running through items one by one, like a menu or a quick lesson.",
+          "evidence": [
+            "Naming the item and then giving adjectives (\"Spaghetti, long and smooth\") is a normal list-style shorthand in speech.",
+            "\"long and smooth\" is the natural pair for describing spaghetti's surface and shape."
+          ]
+        },
+        "terms": [
+          {
+            "term": "long and smooth",
+            "chinese": "又长又光滑",
+            "ipa": "/ˈlɔŋ ənd ˈsmuð/",
+            "originalMeaning": "Describing something extended and with an even surface free of ridges; here it explains that spaghetti's surface lets sauce coat it rather than catch in it.",
+            "synonyms": [
+              "long and sleek",
+              "slender and even"
+            ],
+            "antonyms": [
+              "short and ridged",
+              "rough"
+            ],
+            "examples": [
+              "Brush your hair until it's long and smooth.",
+              "The trail was long and smooth, perfect for biking."
+            ],
+            "historicalEvolution": "Both adjectives are Old English (lang, smōþ); the pairing is a plain descriptive combination, not a fixed idiom."
+          },
+          {
+            "term": "spaghetti",
+            "chinese": "意大利细面",
+            "ipa": "/spəˈɡɛti/",
+            "originalMeaning": "Long, thin, solid round pasta strands; here introduced as the first shape in the lesson.",
+            "synonyms": [
+              "thin noodles",
+              "long pasta"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The kids want spaghetti for dinner again.",
+              "Twirl the spaghetti against your spoon so it doesn't splash."
+            ],
+            "historicalEvolution": "From Italian spaghetti, \"little strings\", from spago \"string\"; in English since the nineteenth century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/spəˈɡɛti ˈlɔŋ ənd ˈsmuð/",
+          "fastIpa": "/spəˈɡɛɾi ˈlɔŋ ən ˈsmuð/",
+          "carefulSpeakerGuide": "spa-GHET-ti, / LONG and SMOOTH.",
+          "fastSpeechFeatures": [
+            "\"spaghetti\": flapped /t/, [spəˈɡɛɾi].",
+            "\"and\": weak form [ən] with the /d/ dropped before /s/.",
+            "\"smooth\": ends in voiced /ð/, not /θ/."
+          ],
+          "intonationAndChunking": "spaGHEtti ↗ / LONG and SMOOTH ↘ — the item name rises as a heading, then the description falls; focus on \"smooth\".",
+          "keyDifference": "Careful speech pauses after the name and says \"and\" fully; fluent speech flaps the /t/ and shrinks \"and\" to [ən]."
+        },
+        "grammar": {
+          "structure": "Verbless fragment: head noun \"Spaghetti\" + descriptive adjective phrase \"long and smooth\".",
+          "points": [
+            {
+              "label": "Ellipsis of the verb",
+              "excerpt": "Spaghetti, long and smooth",
+              "explanation": "\"Spaghetti is long and smooth\" is reduced to a note-like fragment, typical of listing items in a quick explanation."
+            },
+            {
+              "label": "Coordinated adjectives",
+              "excerpt": "long and smooth",
+              "explanation": "Two adjectives joined by \"and\" describe the noun after it, like a postpositive description."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a woman lifting a forkful of glossy plain spaghetti above a white plate at a restaurant table, the long smooth strands hanging down, her friend watching attentively in soft focus; warm natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/spəˈɡɛɾi ˈlɔŋ ən ˈsmuð/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman in a pasta restaurant beginning the lesson with spaghetti, long smooth strands twirled on a fork, cozy Italian restaurant, medium close shot, no text or logos."
-   }
-  },
-  {
-   "id": "08",
-   "text": "Sauce coats the strands.",
-   "speaker": "女B",
-   "ipa": "/sɔs koʊts ðə strændz/",
-   "image": "rednote/live-lep040/08.webp",
-   "sourcePanels": [
-    9
-   ],
-   "focus": "coats the strands",
-   "analysis": {
-    "translation": "酱汁裹在面条上。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — \"coat\" is the professional verb for a thin even layer (sauce coats pasta, chocolate coats strawberries), and \"strands\" is the correct word for individual spaghetti pieces.",
-     "evidence": [
-      "Food writing lives on such verbs: coat, cling, trap, cup, carry — each shape gets its own.",
-      "'Strands' (not 'noodles' here) matches spaghetti's string-like form."
-     ]
-    },
-    "terms": [
-     {
-      "term": "coat",
-      "chinese": "裹上，覆上一层",
-      "ipa": "/koʊt/",
-      "originalMeaning": "To cover with a thin layer. Of sauce on pasta: it should coat each strand evenly — the test of a well-emulsified sauce is that it coats instead of pooling.",
-      "synonyms": [
-       "cover",
-       "glaze",
-       "dress"
+    {
+      "id": "08",
+      "text": "Sauce coats the strands.",
+      "speaker": "女B",
+      "ipa": "/ˈsɔs koʊts ðə ˈstrænz/",
+      "image": "rednote/live-lep040/08.webp",
+      "sourcePanels": [
+        9
       ],
-      "antonyms": [
-       "pool",
-       "slide off"
-      ],
-      "examples": [
-       "The sauce coats the strands evenly.",
-       "Toss until the cheese coats everything."
-      ],
-      "historicalEvolution": "From the garment word 'coat' (a covering layer) — the kitchen borrowed the wardrobe's metaphor: the sauce dresses the pasta."
-     },
-     {
-      "term": "strand",
-      "chinese": "一根（细长的面条、头发等）",
-      "ipa": "/strænd/",
-      "originalMeaning": "A single thin length of something string-like: a strand of hair, of pearls, of spaghetti. The counter-word for long pasta.",
-      "synonyms": [
-       "string",
-       "thread"
-      ],
-      "antonyms": [],
-      "examples": [
-       "One strand stuck to the pot.",
-       "Twirl a few strands on the fork."
-      ],
-      "historicalEvolution": "Old English strand meant the shore; the 'single thread' sense is a later sea-born metaphor (a rope's strand) that reached the kitchen."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/sɔs koʊts ðə strændz/",
-     "fastIpa": "/sɔs koʊts ðə strændz/",
-     "carefulSpeakerGuide": "SAUCE COATS the STRANDS",
-     "fastSpeechFeatures": [
-      "Short and declarative — a law of the pasta universe."
-     ],
-     "intonationAndChunking": "Sauce coats the strands ↘ — property and consequence in five words.",
-     "keyDifference": "Careful and fluent versions coincide."
-    },
-    "naturalSpeechIpa": "/sɔs koʊts ðə strændz/",
-    "grammar": {
-     "structure": "A statement: subject \"Sauce\" + verb \"coats\" + object \"the strands\".",
-     "points": [
-      {
-       "label": "Generic present",
-       "excerpt": "Sauce coats the strands",
-       "explanation": "The simple present states a standing truth of the category — not this plate, but spaghetti as such. The whole lesson is spoken in this generic present."
+      "focus": "coats the strands",
+      "analysis": {
+        "translation": "酱汁会裹在面条上。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, precise food vocabulary used across English; \"coat\" is the standard cooking verb for a thin, even layer of sauce.",
+          "evidence": [
+            "\"coats\" is the usual culinary verb, as in \"toss until the sauce coats the pasta\".",
+            "\"strands\" is the normal count noun for individual pieces of long pasta."
+          ]
+        },
+        "terms": [
+          {
+            "term": "coat",
+            "chinese": "裹上；覆盖一层",
+            "ipa": "/koʊt/",
+            "originalMeaning": "To cover a surface with a thin, even layer of a liquid or powder; here the sauce forms a film over each piece of spaghetti.",
+            "synonyms": [
+              "cover",
+              "glaze",
+              "cling to"
+            ],
+            "antonyms": [
+              "strip",
+              "slide off"
+            ],
+            "examples": [
+              "Toss the chicken in flour until every piece is lightly coated.",
+              "Stir the popcorn so the butter coats all of it."
+            ],
+            "historicalEvolution": "The verb comes from the noun coat (Old French cote, a garment); the sense \"cover with a layer\" developed by the seventeenth century."
+          },
+          {
+            "term": "strand",
+            "chinese": "（一）根；一缕",
+            "ipa": "/strænd/",
+            "originalMeaning": "A single long, thin piece of something such as hair, thread or pasta; here each individual noodle.",
+            "synonyms": [
+              "noodle",
+              "thread",
+              "string"
+            ],
+            "antonyms": [],
+            "examples": [
+              "There's a strand of hair in my coffee.",
+              "She tucked a loose strand behind her ear."
+            ],
+            "historicalEvolution": "Recorded from the late fifteenth century for the twisted parts of a rope, of uncertain origin; extended later to hair and other thin pieces."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈsɔs ˈkoʊts ðə ˈstrændz/",
+          "fastIpa": "/ˈsɔs koʊts ðə ˈstrænz/",
+          "carefulSpeakerGuide": "SAUCE COATS the STRANDS.",
+          "fastSpeechFeatures": [
+            "\"strands\": the /d/ is weakened or dropped in the cluster /ndz/, giving [strænz].",
+            "\"the\": weak form [ðə] before a consonant.",
+            "\"Sauce\": many Americans say [sɔs], others [sɑs]; both are General American."
+          ],
+          "intonationAndChunking": "Sauce COATS the strands ↘ — one group; focus on \"coats\", the key verb.",
+          "keyDifference": "Careful speech releases every consonant in \"coats\" and \"strands\"; fluent speech simplifies the final cluster of \"strands\"."
+        },
+        "grammar": {
+          "structure": "Simple clause: subject \"Sauce\" + verb \"coats\" + object \"the strands\".",
+          "points": [
+            {
+              "label": "Simple present for a general fact",
+              "excerpt": "Sauce coats",
+              "explanation": "Describes what normally happens with spaghetti; third-person -s agrees with the uncountable subject \"Sauce\"."
+            },
+            {
+              "label": "Transitive verb + object",
+              "excerpt": "coats the strands",
+              "explanation": "\"Coat\" takes the thing covered as its object; \"the\" refers to spaghetti's strands just mentioned."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 macro close-up of spaghetti being tossed in a pan with a glossy red tomato sauce evenly coating each strand, steam rising, a wooden spoon at the edge of frame; warm kitchen light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɔs koʊts ðə ˈstrænz/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of glossy sauce coating strands of spaghetti being twirled on a fork in an Italian restaurant, steam rising, close shot, no text or logos."
-   }
-  },
-  {
-   "id": "09",
-   "text": "And the little pipes?",
-   "speaker": "女A",
-   "ipa": "/ən ðə ˈlɪɾəl paɪps/",
-   "image": "rednote/live-lep040/09.webp",
-   "sourcePanels": [
-    11
-   ],
-   "focus": "little pipes",
-   "analysis": {
-    "translation": "那那些小管子呢？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — a learner's perfect question: she describes the shape she sees (\"little pipes\") instead of guessing a name, and \"And the...?\" is the natural list-continuation question. Her description is also accidentally accurate — penne are little pipes.",
-     "evidence": [
-      "Describing by shape when the word is missing is a core survival strategy in any language.",
-      "The rising 'And the little pipes?' asks for the next catalog entry."
-     ]
-    },
-    "terms": [
-     {
-      "term": "pipe (shape description)",
-      "chinese": "管子（用形状描述不认识的东西）",
-      "ipa": "/paɪp/",
-      "originalMeaning": "A tube. As a shape-description it lets a learner point at penne without knowing the word — and it is geometrically honest.",
-      "synonyms": [
-       "tube",
-       "straw (for thinner)"
+    {
+      "id": "09",
+      "text": "And the little pipes?",
+      "speaker": "女A",
+      "ipa": "/ən ðə ˈlɪɾl̩ ˈpaɪps/",
+      "image": "rednote/live-lep040/09.webp",
+      "sourcePanels": [
+        11
       ],
-      "antonyms": [],
-      "examples": [
-       "What are the little pipes called?",
-       "The little pipes are my favorite."
-      ],
-      "historicalEvolution": "From Latin pipa (a reed instrument) — tubes have been pipes since music was made from reeds."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ænd ðə ˈlɪtəl paɪps/",
-     "fastIpa": "/ən ðə ˈlɪɾəl paɪps/",
-     "carefulSpeakerGuide": "And the LIT-tle PIPES?",
-     "fastSpeechFeatures": [
-      "'little' flaps to /ˈlɪɾəl/ and 'and' reduces to /ən/.",
-      "A bright rise — the student is enjoying the catalog."
-     ],
-     "intonationAndChunking": "And the little pipes? ↗ — next entry, please.",
-     "keyDifference": "Fluent delivery flaps the \"little\"; the question rise stays bright."
-    },
-    "naturalSpeechIpa": "/ən ðə ˈlɪɾəl paɪps/",
-    "grammar": {
-     "structure": "An elliptical question: \"And (what about) the little pipes?\" — the list-continuation fragment.",
-     "points": [
-      {
-       "label": "And the X? continuation",
-       "excerpt": "And the little pipes?",
-       "explanation": "In a list or lesson, 'And the...?' asks for the next item's entry — the missing verb ('what about / tell me about') is supplied by the catalog context."
+      "focus": "little pipes",
+      "analysis": {
+        "translation": "那这些小管子呢？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural elliptical follow-up; \"little pipes\" is a layperson's description, though Americans would more often call penne \"little tubes\".",
+          "evidence": [
+            "\"And the …?\" is the standard way to move to the next item in casual questioning.",
+            "\"pipes\" is understandable and playful, but \"tubes\" is the more common American word for tube-shaped pasta."
+          ]
+        },
+        "terms": [
+          {
+            "term": "And the …?",
+            "chinese": "那……呢？",
+            "ipa": "/ænd ðə/",
+            "originalMeaning": "An elliptical question that asks the same thing about the next item; here it asks about the tube-shaped pasta.",
+            "synonyms": [
+              "What about …?",
+              "How about …?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The kitchen looks great. And the bathroom?",
+              "I packed the snacks. And the sunscreen?"
+            ],
+            "historicalEvolution": "A natural use of \"and\" to continue a line of questioning; not a fixed idiom."
+          },
+          {
+            "term": "little tubes / little pipes",
+            "chinese": "小管子",
+            "ipa": "/ˈlɪtəl ˈpaɪps/",
+            "originalMeaning": "An informal description of short hollow pasta; here the speaker doesn't know the name \"penne\" and describes its shape instead.",
+            "synonyms": [
+              "tubes",
+              "tube pasta",
+              "penne"
+            ],
+            "antonyms": [
+              "strands",
+              "noodles"
+            ],
+            "examples": [
+              "My son only eats the pasta that looks like little tubes.",
+              "Buy the little tubes, not the bow ties."
+            ],
+            "historicalEvolution": "Plain descriptive English; \"pipe\" comes from Old English pīpe, a musical pipe, later any hollow tube."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ænd ðə ˈlɪtəl ˈpaɪps/",
+          "fastIpa": "/ən ðə ˈlɪɾl̩ ˈpaɪps/",
+          "carefulSpeakerGuide": "And the LIT-tle PIPES?",
+          "fastSpeechFeatures": [
+            "\"And\": weak form [ən] with the /d/ dropped before \"the\".",
+            "\"little\": flapped /t/ and syllabic /l/, [ˈlɪɾl̩]."
+          ],
+          "intonationAndChunking": "And the little PIPES? ↗ — one group with a rising tune for a yes/no-like follow-up; focus on \"pipes\".",
+          "keyDifference": "Careful speech says \"and\" and \"little\" fully; fluent speech reduces them so the question is mostly carried by PIPES."
+        },
+        "grammar": {
+          "structure": "Elliptical question: conjunction \"And\" + noun phrase \"the little pipes\"; the rest (\"what about\" / \"what do they do\") is understood.",
+          "points": [
+            {
+              "label": "Ellipsis",
+              "excerpt": "And the little pipes?",
+              "explanation": "Only the new topic is kept; rising intonation turns the noun phrase into a question that means \"What about the little pipes?\"."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a woman at a restaurant table holding up a single piece of penne between two fingers and peering at it curiously, her friend smiling across the table; warm, soft indoor light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ən ðə ˈlɪɾl̩ ˈpaɪps/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a curious woman in a pasta restaurant pointing at a plate of penne and asking about the little pipes, cozy Italian restaurant, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "10",
-   "text": "Penne, sauce gets inside, and clings to the outside.",
-   "speaker": "女B",
-   "ipa": "/ˈpɛneɪ sɔs ɡɛts ɪnˈsaɪd ən klɪŋz tə ði ˈaʊtˌsaɪd/",
-   "image": "rednote/live-lep040/10.webp",
-   "sourcePanels": [
-    12,
-    13
-   ],
-   "focus": "clings to the outside",
-   "analysis": {
-    "translation": "Penne（通心粉/笔管面）：酱汁能进到里面，也能挂在外壁上。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the penne entry doubles the spaghetti logic: a tube works both surfaces, so the sentence has two clauses, inside and outside. \"Cling\" is the exact verb for sauce holding onto a surface.",
-     "evidence": [
-      "The parallel inside/outside structure mirrors the tube's two working surfaces.",
-      "'Gets inside' is plain speech doing technical work — no jargon needed."
-     ]
-    },
-    "terms": [
-     {
-      "term": "penne",
-      "chinese": "笔管面，通心斜管面",
-      "ipa": "/ˈpɛneɪ/",
-      "originalMeaning": "Short tubes cut at an angle, smooth or ridged. The name means \"pens/quills\" in Italian — the angle cut looks like a quill's nib, and the tube traps sauce inside.",
-      "synonyms": [
-       "tube pasta",
-       "mostaccioli (similar)"
+    {
+      "id": "10",
+      "text": "Penne, sauce gets inside, and clings to the outside.",
+      "speaker": "女B",
+      "ipa": "/ˈpɛneɪ ˈsɔs ɡɛts ɪnˈsaɪd ən ˈklɪŋz tə ði aʊtˈsaɪd/",
+      "image": "rednote/live-lep040/10.webp",
+      "sourcePanels": [
+        12,
+        13
       ],
-      "antonyms": [],
-      "examples": [
-       "Penne holds sauce inside the tube.",
-       "Baked penne is a Sunday classic."
-      ],
-      "historicalEvolution": "Italian penne, plural of penna, 'feather, quill' — the nib-shaped cut gave the name."
-     },
-     {
-      "term": "cling to",
-      "chinese": "紧贴，挂住（不滑落）",
-      "ipa": "/klɪŋ tu/",
-      "originalMeaning": "To stick and stay. For sauce: it clings to the outside of the penne instead of sliding off — the verb of successful adhesion, used also for wet clothes and toddlers.",
-      "synonyms": [
-       "stick to",
-       "hold onto",
-       "adhere to"
-      ],
-      "antonyms": [
-       "slide off",
-       "fall away"
-      ],
-      "examples": [
-       "The sauce clings to the ridges.",
-       "Wet leaves cling to the windshield."
-      ],
-      "historicalEvolution": "Old English clingan, 'to shrivel, adhere' — the sticking sense survived; toddlers and sauces still do it."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈpɛneɪ sɔs ɡɛts ɪnˈsaɪd ænd klɪŋz tu ði ˈaʊtˌsaɪd/",
-     "fastIpa": "/ˈpɛneɪ sɔs ɡɛts ɪnˈsaɪd ən klɪŋz tə ði ˈaʊtˌsaɪd/",
-     "carefulSpeakerGuide": "PEN-ne, / sauce gets in-SIDE, / and CLINGS to the OUT-side",
-     "fastSpeechFeatures": [
-      "'and' reduces to /ən/ and the second 'to' to /tə/.",
-      "The inside/outside parallel gets two balanced beats."
-     ],
-     "intonationAndChunking": "Penne — sauce gets inside, and clings to the outside ↘ — both surfaces accounted for.",
-     "keyDifference": "Fluent delivery lightens the connectors; the inside/outside contrast stays crisp."
-    },
-    "naturalSpeechIpa": "/ˈpɛneɪ sɔs ɡɛts ɪnˈsaɪd ən klɪŋz tə ði ˈaʊtˌsaɪd/",
-    "grammar": {
-     "structure": "A catalog statement: subject \"Penne\" + two coordinated clauses about \"sauce\" — \"sauce gets inside\" + \"(sauce) clings to the outside\".",
-     "points": [
-      {
-       "label": "Coordinated catalog clauses",
-       "excerpt": "sauce gets inside, and clings to the outside",
-       "explanation": "The second clause drops its repeated subject ('sauce') — standard coordination — letting inside and outside sit side by side as the tube's two virtues."
+      "focus": "clings to the outside",
+      "analysis": {
+        "translation": "通心粉，酱汁能钻进里面，外面也挂得住。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural spoken English with list-style shorthand; \"clings to\" is the standard verb for sauce sticking to food.",
+          "evidence": [
+            "Naming the item first (\"Penne,\") and then commenting on it is a normal spoken topic structure.",
+            "\"gets inside\" is casual and clear; \"clings to the outside\" is a common cooking description.",
+            "In writing it would read \"With penne, sauce gets inside and clings to the outside\"."
+          ]
+        },
+        "terms": [
+          {
+            "term": "cling to",
+            "chinese": "粘附在；紧贴",
+            "ipa": "/ˈklɪŋ tu/",
+            "originalMeaning": "To stick or hold tightly to something; here the sauce stays on the outside of the pasta instead of sliding off.",
+            "synonyms": [
+              "stick to",
+              "adhere to",
+              "coat"
+            ],
+            "antonyms": [
+              "slide off",
+              "drip off"
+            ],
+            "examples": [
+              "Wet sand clings to your feet after the beach.",
+              "Her dress clung to her in the humid air."
+            ],
+            "historicalEvolution": "From Old English clingan \"to stick together, shrink\"; the sense \"hold on tightly\" was established in Middle English."
+          },
+          {
+            "term": "get inside",
+            "chinese": "进到里面",
+            "ipa": "/ˈɡɛt ɪnˈsaɪd/",
+            "originalMeaning": "To enter or reach the inside of something; here sauce flows into the hollow middle of the pasta.",
+            "synonyms": [
+              "go inside",
+              "fill",
+              "seep in"
+            ],
+            "antonyms": [
+              "stay out"
+            ],
+            "examples": [
+              "Close the window before the bugs get inside.",
+              "Water got inside my phone case."
+            ],
+            "historicalEvolution": "A common combination of \"get\" (movement) with an adverb of place; standard since early modern English."
+          },
+          {
+            "term": "penne",
+            "chinese": "斜管面；通心粉",
+            "ipa": "/ˈpɛneɪ/",
+            "originalMeaning": "Short tube-shaped pasta cut diagonally at the ends; here named as the answer to \"little pipes\".",
+            "synonyms": [
+              "tube pasta",
+              "ziti",
+              "rigatoni"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'll make penne with vodka sauce tonight.",
+              "Penne is easier for kids to eat than spaghetti."
+            ],
+            "historicalEvolution": "From Italian penne, \"quills, pens\", for the diagonal cut that resembles a quill tip; used in English since the twentieth century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈpɛneɪ ˈsɔs ˈɡɛts ɪnˈsaɪd ənd ˈklɪŋz tu ði ˌaʊtˈsaɪd/",
+          "fastIpa": "/ˈpɛneɪ ˈsɔs ɡɛts ɪnˈsaɪd ən ˈklɪŋz tə ði aʊtˈsaɪd/",
+          "carefulSpeakerGuide": "PEN-ne, / SAUCE gets in-SIDE, / and CLINGS to the out-SIDE.",
+          "fastSpeechFeatures": [
+            "\"gets inside\": the /s/ links straight into the vowel, [ɡɛts‿ɪnˈsaɪd].",
+            "\"and clings\": \"and\" reduces to [ən].",
+            "\"to the\": \"to\" reduces to [tə]; \"the\" is [ði] before the vowel of \"outside\"."
+          ],
+          "intonationAndChunking": "PENne ↗ / sauce gets inSIDE ↗ / and clings to the OUTside ↘ — three groups; contrastive focus on \"inside\" and \"outside\".",
+          "keyDifference": "Careful speech pauses at each comma; fluent speech links \"gets inside\" and reduces \"and\" and \"to\", leaving the stresses on the contrasting inSIDE and OUTside."
+        },
+        "grammar": {
+          "structure": "Topic noun \"Penne\" + clause with subject \"sauce\" and two coordinated predicates: \"gets inside\" and \"clings to the outside\".",
+          "points": [
+            {
+              "label": "Topic fronting",
+              "excerpt": "Penne,",
+              "explanation": "The noun is named first as the topic, then a full clause comments on it; common in spoken lists, where writing would use \"With penne,\"."
+            },
+            {
+              "label": "Coordinated verb phrases with a shared subject",
+              "excerpt": "gets inside, and clings to the outside",
+              "explanation": "Both verbs share the subject \"sauce\", so it is not repeated; the comma before \"and\" just marks a pause."
+            },
+            {
+              "label": "Prepositional verb",
+              "excerpt": "clings to the outside",
+              "explanation": "\"Cling\" requires \"to\" before its object; \"the outside\" is a noun phrase meaning the outer surface."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 macro close-up of penne in a creamy tomato sauce, sauce visibly filling the hollow tubes and coating the ridged outsides, a fork lifting one piece toward the camera; warm restaurant lighting, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpɛneɪ ˈsɔs ɡɛts ɪnˈsaɪd ən ˈklɪŋz tə ði aʊtˈsaɪd/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman explaining penne in a pasta restaurant, showing how sauce gets inside the tube and clings outside, plate of penne in front of her, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "11",
-   "text": "So, pasta with storage!",
-   "speaker": "女A",
-   "ipa": "/soʊ ˈpɑstə wɪð ˈstɔrɪdʒ/",
-   "image": "rednote/live-lep040/11.webp",
-   "sourcePanels": [
-    14
-   ],
-   "focus": "pasta with storage",
-   "analysis": {
-    "translation": "所以说，这就是\"带仓储的意面\"！",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "No — not as real English vocabulary: \"pasta with storage\" is 女A's joke nickname for penne, invented on the spot (the tube \"stores\" sauce inside). It is funny precisely because it is not a term; do not use it at a restaurant — this card teaches the joke, not a word.",
-     "evidence": [
-      "Her nickname logic is warehousing: a tube is pasta that comes with storage space.",
-      "The exclamation and grin mark it as coinage, not vocabulary — and 女B's later corrections confirm the game."
-     ]
-    },
-    "terms": [
-     {
-      "term": "storage",
-      "chinese": "储物空间，仓储",
-      "ipa": "/ˈstɔrɪdʒ/",
-      "originalMeaning": "Space for keeping things. Her joke treats the penne tube as built-in storage for sauce — a learner's metaphor, delightful and completely unofficial.",
-      "synonyms": [
-       "storage space",
-       "a place to keep things"
+    {
+      "id": "11",
+      "text": "So, pasta with storage!",
+      "speaker": "女A",
+      "ipa": "/soʊ ˈpɑstə wɪθ ˈstɔrɪdʒ/",
+      "image": "rednote/live-lep040/11.webp",
+      "sourcePanels": [
+        14
       ],
-      "antonyms": [],
-      "examples": [
-       "This closet has great storage.",
-       "Her joke: penne is pasta with storage for the sauce."
-      ],
-      "historicalEvolution": "From 'store' (Latin instaurare, to set up) — the -age suffix makes it the abstract stuff of keeping, which is why the joke sounds technical."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/soʊ ˈpɑstə wɪð ˈstɔrɪdʒ/",
-     "fastIpa": "/soʊ ˈpɑstə wɪð ˈstɔrɪdʒ/",
-     "carefulSpeakerGuide": "So, / PAS-ta with STOR-age!",
-     "fastSpeechFeatures": [
-      "Announced like a product launch — that is the joke."
-     ],
-     "intonationAndChunking": "So, pasta with storage! ↗ — a coinage, unveiled.",
-     "keyDifference": "Careful and fluent versions coincide."
-    },
-    "naturalSpeechIpa": "/soʊ ˈpɑstə wɪð ˈstɔrɪdʒ/",
-    "grammar": {
-     "structure": "A naming fragment: inferential \"So\" + the coined noun phrase \"pasta with storage\" (noun + prepositional phrase \"with storage\").",
-     "points": [
-      {
-       "label": "With-phrase nicknames",
-       "excerpt": "pasta with storage",
-       "explanation": "'Noun + with + noun' is English's nickname machine ('the guy with the hat') — she uses it to baptize penne by its feature, the classic learner coinage pattern."
+      "focus": "pasta with storage",
+      "analysis": {
+        "translation": "所以，这是自带储物空间的意面！",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural as a joke; \"with storage\" borrows the language of furniture listings (\"a bed with storage\"). It is a playful nickname, not a real term for penne.",
+          "evidence": [
+            "\"So,\" introduces a conclusion the speaker has drawn, here a deliberately silly one.",
+            "\"with storage\" is common American retail wording for furniture with built-in space; applying it to pasta makes it humorous.",
+            "Americans might also say \"pasta with built-in storage\", which makes the furniture reference even clearer."
+          ]
+        },
+        "terms": [
+          {
+            "term": "with storage",
+            "chinese": "带储物空间的",
+            "ipa": "/wɪθ ˈstɔrɪdʒ/",
+            "originalMeaning": "A product description meaning \"having built-in space to keep things\", used for furniture and vehicles; here jokingly applied to hollow pasta that holds sauce inside.",
+            "synonyms": [
+              "with built-in storage",
+              "with extra space"
+            ],
+            "antonyms": [
+              "without storage"
+            ],
+            "examples": [
+              "We bought an ottoman with storage for the living room.",
+              "I need a bed frame with storage underneath."
+            ],
+            "historicalEvolution": "\"Storage\" (from store + -age) dates to the seventeenth century; \"with storage\" as a product feature is modern retail language."
+          },
+          {
+            "term": "So, … (conclusion)",
+            "chinese": "所以说……",
+            "ipa": "/soʊ/",
+            "originalMeaning": "A discourse marker introducing the speaker's summary or conclusion from what was just said; here it presents a joking takeaway.",
+            "synonyms": [
+              "So basically",
+              "In other words",
+              "Which means"
+            ],
+            "antonyms": [],
+            "examples": [
+              "So, you're saying we have to leave at five?",
+              "So, the meeting is canceled after all?"
+            ],
+            "historicalEvolution": "\"So\" as a connective meaning \"therefore\" goes back to Old English swā; its frequent use to open a conversational turn is a modern trend."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈsoʊ ˈpɑstə wɪθ ˈstɔrɪdʒ/",
+          "fastIpa": "/soʊ ˈpɑstə wɪθ ˈstɔrɪdʒ/",
+          "carefulSpeakerGuide": "SO, / PAS-ta with STOR-age!",
+          "fastSpeechFeatures": [
+            "\"with storage\": /θ/ and /s/ run together, often heard as [wɪθˈstɔrɪdʒ] with a light /θ/.",
+            "\"storage\": American [ˈstɔrɪdʒ] with a clear /r/."
+          ],
+          "intonationAndChunking": "SO ↗ / pasta with STORage ↘ — a short lead-in, then an excited fall; focus on \"storage\".",
+          "keyDifference": "Careful speech separates \"with\" and \"storage\"; fluent speech blends the /θs/ cluster and puts all the energy on STOR-."
+        },
+        "grammar": {
+          "structure": "Discourse marker \"So\" + verbless noun phrase \"pasta with storage\" used as an exclamation.",
+          "points": [
+            {
+              "label": "Noun phrase with a prepositional modifier",
+              "excerpt": "pasta with storage",
+              "explanation": "\"With storage\" postmodifies \"pasta\", naming a feature, the same way product names are built (\"a bed with storage\")."
+            },
+            {
+              "label": "Ellipsis",
+              "excerpt": "So, pasta with storage!",
+              "explanation": "\"So it's pasta with storage!\" is cut down to the noun phrase, typical of quick exclamations."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot at a restaurant table: a woman holds a single piece of penne up to her eye like a telescope, grinning, while her friend covers her face in exasperation; plates of pasta on the table; warm natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/soʊ ˈpɑstə wɪθ ˈstɔrɪdʒ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a delighted woman in a pasta restaurant unveiling her joke name for penne — pasta with storage — while her friend shakes her head, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "12",
-   "text": "Tagliatelle, wide ribbons, great with rich, thick sauces.",
-   "speaker": "女B",
-   "ipa": "/ˌtɑljəˈtɛli waɪd ˈrɪbənz ɡreɪt wɪð rɪtʃ θɪk ˈsɔsəz/",
-   "image": "rednote/live-lep040/12.webp",
-   "sourcePanels": [
-    15,
-    16
-   ],
-   "focus": "wide ribbons",
-   "analysis": {
-    "translation": "Tagliatelle（宽条面）：宽宽的带子，配浓厚酱汁特别搭。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the catalog continues: name, shape (\"wide ribbons\"), then the pairing rule (\"great with rich, thick sauces\"). \"Great with\" is the standard American pairing formula for food and drink.",
-     "evidence": [
-      "The entry adds a new slot: after shape comes the match — wide ribbons need heavy sauces they can carry.",
-      "'Rich' and 'thick' are the two axes of a heavy sauce: fat and body."
-     ]
-    },
-    "terms": [
-     {
-      "term": "ribbon (pasta shape)",
-      "chinese": "带状（宽面条的形状描述）",
-      "ipa": "/ˈrɪbən/",
-      "originalMeaning": "A long flat strip. For pasta, \"ribbons\" names the family of flat noodles — tagliatelle, fettuccine, pappardelle — by their gift-wrap shape.",
-      "synonyms": [
-       "strip",
-       "band",
-       "flat noodle"
+    {
+      "id": "12",
+      "text": "Tagliatelle, wide ribbons, great with rich, thick sauces.",
+      "speaker": "女B",
+      "ipa": "/ˌtɑljəˈtɛli ˈwaɪd ˈrɪbənz ˈɡreɪʔ wɪθ ˈrɪtʃ ˈθɪk ˈsɔsəz/",
+      "image": "rednote/live-lep040/12.webp",
+      "sourcePanels": [
+        15,
+        16
       ],
-      "antonyms": [],
-      "examples": [
-       "Cut the dough into wide ribbons.",
-       "Ribbon pasta carries creamy sauces."
-      ],
-      "historicalEvolution": "From Old French riban — the pasta sense is pure visual metaphor, and English menus use it constantly."
-     },
-     {
-      "term": "rich (sauce)",
-      "chinese": "浓郁的（油脂丰厚）",
-      "ipa": "/rɪtʃ/",
-      "originalMeaning": "Of food: full of fat and flavor — cream, butter, egg, meat. A rich sauce is heavy in the pleasurable sense, and it needs a pasta that can carry the weight.",
-      "synonyms": [
-       "creamy",
-       "hearty",
-       "decadent"
-      ],
-      "antonyms": [
-       "light",
-       "thin",
-       "watery"
-      ],
-      "examples": [
-       "The sauce is rich and thick.",
-       "Too rich for a weeknight."
-      ],
-      "historicalEvolution": "'Rich' moved from wealth to food by the 18th century — a rich sauce is one that spends ingredients lavishly."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˌtɑljəˈtɛli waɪd ˈrɪbənz ɡreɪt wɪð rɪtʃ θɪk ˈsɔsɪz/",
-     "fastIpa": "/ˌtɑljəˈtɛli waɪd ˈrɪbənz ɡreɪt wɪð rɪtʃ θɪk ˈsɔsəz/",
-     "carefulSpeakerGuide": "Ta-glia-TEL-le, / WIDE RIB-bons, / GREAT with RICH, THICK SAUC-es",
-     "fastSpeechFeatures": [
-      "'with' may voice to /wɪð/ before 'rich' in fluent speech; the catalog rhythm keeps three beats.",
-      "The adjectives stack: rich, thick — two weights at once."
-     ],
-     "intonationAndChunking": "Tagliatelle — wide ribbons, great with rich, thick sauces ↘ — the heaviest entry so far.",
-     "keyDifference": "Fluent delivery keeps the catalog beats; only \"sauces\" lightens its vowel."
-    },
-    "naturalSpeechIpa": "/ˌtɑljəˈtɛli waɪd ˈrɪbənz ɡreɪt wɪð rɪtʃ θɪk ˈsɔsəz/",
-    "grammar": {
-     "structure": "A catalog fragment: noun \"Tagliatelle\" + appositive \"wide ribbons\" + pairing phrase \"great with rich, thick sauces\".",
-     "points": [
-      {
-       "label": "Great with for pairings",
-       "excerpt": "great with rich, thick sauces",
-       "explanation": "'Great with + food' is the menu formula for matches ('great with lamb', 'great with a bold red') — the lesson's third slot, after name and shape."
+      "focus": "wide ribbons",
+      "analysis": {
+        "translation": "宽扁面，宽宽的面带，配浓郁厚重的酱汁特别好吃。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural menu-style description; \"wide ribbons\" and \"great with rich, thick sauces\" are typical food-writing phrases.",
+          "evidence": [
+            "\"ribbons\" is a standard way to describe flat, wide pasta.",
+            "\"great with\" means \"pairs well with\", common in casual food talk.",
+            "\"rich\" for a sauce means heavy in fat, cream or meat, a stock culinary word."
+          ]
+        },
+        "terms": [
+          {
+            "term": "ribbon",
+            "chinese": "带状物；面带",
+            "ipa": "/ˈrɪbən/",
+            "originalMeaning": "A long, narrow strip of fabric, or anything with that flat strip shape; here the flat, wide pasta strands.",
+            "synonyms": [
+              "strip",
+              "band"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Slice the zucchini into thin ribbons with a peeler.",
+              "Ribbons of smoke rose from the candle."
+            ],
+            "historicalEvolution": "From Old French riban, of uncertain origin; extended figuratively to any narrow strip by the seventeenth century."
+          },
+          {
+            "term": "great with",
+            "chinese": "跟……很配",
+            "ipa": "/ˈɡreɪt wɪθ/",
+            "originalMeaning": "Going especially well with a particular food or thing; here tagliatelle is recommended with heavy sauces.",
+            "synonyms": [
+              "goes well with",
+              "pairs well with",
+              "perfect with"
+            ],
+            "antonyms": [
+              "doesn't go with",
+              "clashes with"
+            ],
+            "examples": [
+              "This salsa is great with grilled fish.",
+              "Sparkling water is great with a squeeze of lime."
+            ],
+            "historicalEvolution": "\"Great\" as an informal \"very good\" is common from the nineteenth century; \"great with\" for food pairing is everyday modern usage."
+          },
+          {
+            "term": "rich (sauce)",
+            "chinese": "浓郁的；油润的",
+            "ipa": "/rɪtʃ/",
+            "originalMeaning": "Of food, full of fat, cream, butter or meat and strongly flavored; here describes heavy sauces like ragù or cream sauce.",
+            "synonyms": [
+              "hearty",
+              "heavy",
+              "indulgent"
+            ],
+            "antonyms": [
+              "light",
+              "delicate"
+            ],
+            "examples": [
+              "The cheesecake is so rich I can only eat half a slice.",
+              "She made a rich beef stew for the snowstorm."
+            ],
+            "historicalEvolution": "\"Rich\" meant \"powerful, wealthy\" in Old English; the food sense \"abundant in fat or flavor\" is recorded from the sixteenth century."
+          },
+          {
+            "term": "tagliatelle",
+            "chinese": "宽扁面",
+            "ipa": "/ˌtɑljəˈtɛli/",
+            "originalMeaning": "Long, flat, ribbon-shaped egg pasta; here introduced as the third shape.",
+            "synonyms": [
+              "fettuccine",
+              "ribbon pasta"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The restaurant makes its tagliatelle fresh every morning.",
+              "Tagliatelle with mushrooms is my go-to winter dinner."
+            ],
+            "historicalEvolution": "From Italian tagliatelle, from tagliare \"to cut\"; used in English since the late nineteenth century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˌtɑljəˈtɛli ˈwaɪd ˈrɪbənz ˈɡreɪt wɪθ ˈrɪtʃ ˈθɪk ˈsɔsəz/",
+          "fastIpa": "/ˌtɑljəˈtɛli ˈwaɪd ˈrɪbənz ˈɡreɪʔ wɪθ ˈrɪtʃ ˈθɪk ˈsɔsəz/",
+          "carefulSpeakerGuide": "tal-ya-TEL-ly, / WIDE RIB-bons, / GREAT with RICH, THICK SAU-ces.",
+          "fastSpeechFeatures": [
+            "\"great with\": the /t/ becomes a glottal stop before /w/, [ˈɡreɪʔ wɪθ].",
+            "\"tagliatelle\": Americanized as [ˌtɑljəˈtɛli], with the Italian \"gli\" said as /lj/.",
+            "\"ribbons\": second syllable reduces to [bənz]."
+          ],
+          "intonationAndChunking": "tagliaTELle ↗ / wide RIBbons ↗ / great with RICH, THICK SAUces ↘ — three groups like a list; the final focus is on \"rich, thick sauces\".",
+          "keyDifference": "Careful speech releases the /t/ of \"great\" and gives each comma a pause; fluent speech glottalizes it and runs the description together after the name."
+        },
+        "grammar": {
+          "structure": "Verbless fragment: head noun \"Tagliatelle\" + appositive \"wide ribbons\" + adjective phrase \"great with rich, thick sauces\".",
+          "points": [
+            {
+              "label": "Appositive noun phrase",
+              "excerpt": "wide ribbons",
+              "explanation": "Renames and describes \"Tagliatelle\" right after it, without a verb."
+            },
+            {
+              "label": "Adjective + prepositional complement",
+              "excerpt": "great with rich, thick sauces",
+              "explanation": "\"Great\" takes a \"with\" phrase saying what the pasta pairs well with; \"is\" is left out, as in a menu note."
+            },
+            {
+              "label": "Coordinate adjectives",
+              "excerpt": "rich, thick sauces",
+              "explanation": "The comma between two adjectives of the same kind is equivalent to \"rich and thick\"."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a shallow bowl of tagliatelle in a thick meat ragù, wide flat ribbons twirled around a fork held by a woman's hand, grated cheese on top; warm, soft restaurant light on a linen tablecloth. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌtɑljəˈtɛli ˈwaɪd ˈrɪbənz ˈɡreɪʔ wɪθ ˈrɪtʃ ˈθɪk ˈsɔsəz/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman presenting wide ribbon pasta with a rich meat sauce in an Italian restaurant, steam rising, cozy setting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "13",
-   "text": "Bigger pasta!",
-   "speaker": "女A",
-   "ipa": "/ˈbɪɡɚ ˈpɑstə/",
-   "image": "rednote/live-lep040/13.webp",
-   "sourcePanels": [
-    17
-   ],
-   "focus": "Bigger pasta",
-   "analysis": {
-    "translation": "\"更大的意面\"！",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "No — again a joke, not a rule or a term: hearing \"wide ribbons\", 女A reduces tagliatelle to \"bigger pasta\", a toddler-logic summary that 女B immediately rejects (\"That is not the rule!\"). Learn it as her running gag — each shape gets a reductive nickname.",
-     "evidence": [
-      "Her learning style in the episode: compress each entry into a slogan — storage, bigger, cake, dumplings.",
-      "The professor keeps rejecting the slogans; the comedy is the compression itself."
-     ]
-    },
-    "terms": [
-     {
-      "term": "bigger (comparative)",
-      "chinese": "更大的（比较级）",
-      "ipa": "/ˈbɪɡɚ/",
-      "originalMeaning": "The comparative of \"big\". As her whole analysis of tagliatelle, it is comically insufficient — width, not overall size, is the variable, as 女B protests.",
-      "synonyms": [
-       "larger",
-       "wider (the accurate one here)"
+    {
+      "id": "13",
+      "text": "Bigger pasta!",
+      "speaker": "女A",
+      "ipa": "/ˈbɪɡɚ ˈpɑstə/",
+      "image": "rednote/live-lep040/13.webp",
+      "sourcePanels": [
+        17
       ],
-      "antonyms": [
-       "smaller",
-       "narrower"
-      ],
-      "examples": [
-       "This apartment is bigger than ours.",
-       "Her summary of ribbons: bigger pasta."
-      ],
-      "historicalEvolution": "'Big' plus the comparative -er — one of the oldest comparison patterns in English (Old English comparatives in -ra)."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈbɪɡɚ ˈpɑstə/",
-     "fastIpa": "/ˈbɪɡɚ ˈpɑstə/",
-     "carefulSpeakerGuide": "BIG-ger PAS-ta!",
-     "fastSpeechFeatures": [
-      "Two thumps — a slogan, not a sentence."
-     ],
-     "intonationAndChunking": "Bigger pasta! ↗ — the slogan version of a ribbon.",
-     "keyDifference": "Careful and fluent versions coincide."
-    },
-    "naturalSpeechIpa": "/ˈbɪɡɚ ˈpɑstə/",
-    "grammar": {
-     "structure": "A fragment: comparative adjective \"Bigger\" + noun \"pasta\" — an exclamatory nickname, not a clause.",
-     "points": [
-      {
-       "label": "Comparative as nickname",
-       "excerpt": "Bigger pasta",
-       "explanation": "Dropping the standard of comparison ('bigger than spaghetti') leaves the comparative floating as a label — acceptable in jokes and headlines, not in descriptions."
+      "focus": "Bigger pasta",
+      "analysis": {
+        "translation": "那就是大号意面！",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural, playful exclamation in which the speaker jumps to a deliberately oversimplified conclusion.",
+          "evidence": [
+            "A bare comparative noun phrase (\"Bigger pasta!\") works as a quick summary, like saying \"So it's just bigger pasta!\"."
+          ]
+        },
+        "terms": [
+          {
+            "term": "bigger (as a quick summary)",
+            "chinese": "更大的；大号的",
+            "ipa": "/ˈbɪɡər/",
+            "originalMeaning": "The comparative of \"big\"; used in an exclamatory noun phrase, it sums up a difference too simply; here the speaker reduces tagliatelle to \"pasta, only larger\".",
+            "synonyms": [
+              "larger",
+              "wider",
+              "a bigger version"
+            ],
+            "antonyms": [
+              "smaller",
+              "thinner"
+            ],
+            "examples": [
+              "So an SUV is basically a bigger car?",
+              "It's the same phone, just bigger."
+            ],
+            "historicalEvolution": "\"Big\" appears in Middle English, of uncertain origin; the comparative \"bigger\" is regular."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈbɪɡər ˈpɑstə/",
+          "fastIpa": "/ˈbɪɡɚ ˈpɑstə/",
+          "carefulSpeakerGuide": "BIG-ger PAS-ta!",
+          "fastSpeechFeatures": [
+            "\"Bigger\": the ending is an r-colored schwa [ɚ], not a full vowel."
+          ],
+          "intonationAndChunking": "BIGger pasta! ↘ — one group; focus on \"bigger\" with an excited fall.",
+          "keyDifference": "Careful speech gives both words equal weight; fluent speech hits BIG- hard and lets \"pasta\" trail off as known information."
+        },
+        "grammar": {
+          "structure": "Verbless exclamation: comparative adjective \"Bigger\" + noun \"pasta\".",
+          "points": [
+            {
+              "label": "Comparative adjective",
+              "excerpt": "Bigger",
+              "explanation": "The -er form compares tagliatelle with the pasta already discussed, without \"than\" because the comparison is clear from context."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot at a restaurant table: a woman holds up a wide ribbon of pasta next to a thin strand of spaghetti with a triumphant grin, while her friend raises a finger to object; warm, bright daylight from a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbɪɡɚ ˈpɑstə/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman triumphantly summarizing ribbon pasta as bigger pasta in an Italian restaurant, her friend about to object, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "14",
-   "text": "That is not the rule!",
-   "speaker": "女B",
-   "ipa": "/ðæt ɪz nɑt ðə rul/",
-   "image": "rednote/live-lep040/14.webp",
-   "sourcePanels": [
-    18
-   ],
-   "focus": "That is not the rule",
-   "analysis": {
-    "translation": "规则不是这样的！（不是\"越大越好\"）",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — \"That is not the rule\" is a natural, emphatic correction: it rejects not the fact (ribbons are wider) but the principle she extracted (bigger = the point). Teachers and parents say it daily.",
-     "evidence": [
-      "'The rule' claims she has not just mislabeled a pasta but mislearned the lesson's logic.",
-      "The exclamation keeps it comic — a professor defending her subject's honor."
-     ]
-    },
-    "terms": [
-     {
-      "term": "rule (principle)",
-      "chinese": "规则，原理（这里指\"规律\"）",
-      "ipa": "/rul/",
-      "originalMeaning": "The governing principle behind the cases. 女B's complaint: 女A keeps replacing principles (shape determines sauce) with slogans (bigger).",
-      "synonyms": [
-       "principle",
-       "point",
-       "logic"
+    {
+      "id": "14",
+      "text": "That is not the rule!",
+      "speaker": "女B",
+      "ipa": "/ˈðæt ɪz ˈnɑʔ ðə ˈrul/",
+      "image": "rednote/live-lep040/14.webp",
+      "sourcePanels": [
+        18
       ],
-      "antonyms": [
-       "exception"
-      ],
-      "examples": [
-       "That is not the rule — shape matters, not size.",
-       "The rule is: match the sauce to the shape."
-      ],
-      "historicalEvolution": "From Latin regula, a straight stick for measuring — rules still measure cases against a standard."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ðæt ɪz nɑt ðə rul/",
-     "fastIpa": "/ðæt ɪz nɑt ðə rul/",
-     "carefulSpeakerGuide": "That is NOT the RULE!",
-     "fastSpeechFeatures": [
-      "The stress lands on \"not\" and \"rule\" — a principle is being defended."
-     ],
-     "intonationAndChunking": "That is not the rule! ↘ — the professor, scandalized.",
-     "keyDifference": "Careful and fluent versions coincide."
-    },
-    "naturalSpeechIpa": "/ðæt ɪz nɑt ðə rul/",
-    "grammar": {
-     "structure": "A negative statement: subject \"That\" + \"is not\" + complement \"the rule\" — rejecting an inferred principle.",
-     "points": [
-      {
-       "label": "That is not the rule",
-       "excerpt": "That is not the rule",
-       "explanation": "The correction targets the generalization, not the example: her slogan might fit this case while violating the principle — the distinction every teacher eventually has to make."
+      "focus": "That is not the rule",
+      "analysis": {
+        "translation": "根本不是这么回事！",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural emphatic English; leaving \"That is not\" uncontracted signals exasperated insistence.",
+          "evidence": [
+            "Saying \"is not\" instead of \"That's not\" puts heavy stress on \"not\" for emphasis.",
+            "\"the rule\" means the principle that decides which pasta suits which sauce; \"That's not how it works\" would be an equally natural option."
+          ]
+        },
+        "terms": [
+          {
+            "term": "That's not the rule",
+            "chinese": "规矩不是这样的",
+            "ipa": "/ˈðæts ˈnɑt ðə ˈrul/",
+            "originalMeaning": "A rebuttal meaning the other person's principle or explanation is wrong; here the speaker rejects \"bigger pasta\" as the logic behind the shapes.",
+            "synonyms": [
+              "That's not how it works",
+              "That's not the point",
+              "It doesn't work that way"
+            ],
+            "antonyms": [
+              "Exactly",
+              "That's the idea"
+            ],
+            "examples": [
+              "\"Whoever gets home first cooks?\" \"That is not the rule!\"",
+              "Louder doesn't mean right; that's not the rule."
+            ],
+            "historicalEvolution": "\"Rule\" comes via Old French from Latin regula \"straight stick, standard\"; the rebuttal is ordinary modern usage, not a fixed idiom."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈðæt ˈɪz ˈnɑt ðə ˈrul/",
+          "fastIpa": "/ˈðæt ɪz ˈnɑʔ ðə ˈrul/",
+          "carefulSpeakerGuide": "THAT is NOT the RULE!",
+          "fastSpeechFeatures": [
+            "\"not the\": the /t/ becomes a glottal stop before /ð/, [nɑʔ ðə].",
+            "\"That is\": kept apart rather than contracted, so \"is\" is clear and \"not\" can carry strong stress."
+          ],
+          "intonationAndChunking": "That is NOT the rule! ↘ — one group; strong focus on \"not\", with a final fall on \"rule\".",
+          "keyDifference": "Careful speech fully releases the /t/ of \"not\"; fluent speech glottalizes it but keeps \"that is\" uncontracted for emphasis."
+        },
+        "grammar": {
+          "structure": "Simple negative clause: subject \"That\" + linking verb \"is\" + \"not\" + complement \"the rule\".",
+          "points": [
+            {
+              "label": "Uncontracted negative for emphasis",
+              "excerpt": "That is not",
+              "explanation": "Avoiding the contraction \"That's not\" lets the speaker stress \"not\" heavily, signaling strong disagreement."
+            },
+            {
+              "label": "Demonstrative reference",
+              "excerpt": "That",
+              "explanation": "\"That\" points back to the other person's claim (\"Bigger pasta!\"), not to a physical object."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a restaurant: a woman holds both palms up in exasperated protest, eyebrows raised, while her friend across the table grins mischievously over a plate of pasta; warm indoor lighting, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈðæt ɪz ˈnɑʔ ðə ˈrul/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of an indignant woman in a pasta restaurant insisting that is not the rule, finger raised, her friend grinning, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "15",
-   "text": "That's pasta?",
-   "speaker": "女A",
-   "ipa": "/ðæts ˈpɑstə/",
-   "image": "rednote/live-lep040/15.webp",
-   "sourcePanels": [
-    19
-   ],
-   "focus": "That's pasta",
-   "analysis": {
-    "translation": "这也是意面？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — \"That's pasta?\" is the declarative question: statement word order with a rising tune, expressing disbelief. Lasagna sheets break her mental image of pasta as strands and tubes, and the grammar registers the shock.",
-     "evidence": [
-      "Declarative questions need no inversion — the rise alone asks.",
-      "Her category of pasta is expanding in real time: strands, tubes, ribbons, now sheets."
-     ]
-    },
-    "terms": [
-     {
-      "term": "that's (surprise check)",
-      "chinese": "这（也）是……（不敢相信的确认）",
-      "ipa": "/ðæts/",
-      "originalMeaning": "\"That is\" compressed, used with rising intonation to check an unbelievable classification: \"That's pasta?\" \"That's the boss?\"",
-      "synonyms": [
-       "that counts as pasta?",
-       "really, that?"
+    {
+      "id": "15",
+      "text": "That's pasta?",
+      "speaker": "女A",
+      "ipa": "/ðæts ˈpɑstə/",
+      "image": "rednote/live-lep040/15.webp",
+      "sourcePanels": [
+        19
       ],
-      "antonyms": [],
-      "examples": [
-       "'That's a vegetable?' 'Botanically, yes.'",
-       "Wait, that's the appetizer?"
-      ],
-      "historicalEvolution": "The contraction that's (that + is) is the spoken default; the surprise use adds only the rising tune."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ðæts ˈpɑstə/",
-     "fastIpa": "/ðæts ˈpɑstə/",
-     "carefulSpeakerGuide": "That's PAS-ta?",
-     "fastSpeechFeatures": [
-      "All the meaning is in the rise and the pause before it."
-     ],
-     "intonationAndChunking": "That's pasta? ↗ — a category boundary, dissolving.",
-     "keyDifference": "Careful and fluent versions coincide."
-    },
-    "naturalSpeechIpa": "/ðæts ˈpɑstə/",
-    "grammar": {
-     "structure": "A declarative question: subject \"That\" + contracted \"'s\" (is) + complement \"pasta\", with rising intonation supplying the question force.",
-     "points": [
-      {
-       "label": "Declarative questions",
-       "excerpt": "That's pasta",
-       "explanation": "English can ask by intonation alone when the speaker is checking something just claimed — the flatter the statement form, the stronger the disbelief it can carry."
+      "focus": "That's pasta",
+      "analysis": {
+        "translation": "这也算意面？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural surprised question formed with statement word order and rising intonation.",
+          "evidence": [
+            "\"That's pasta?\" keeps statement order; the rising tone turns it into a question of disbelief, more natural here than \"Is that pasta?\".",
+            "\"That\" points at the dish being shown, typical of reacting to something in view."
+          ]
+        },
+        "terms": [
+          {
+            "term": "That's X?",
+            "chinese": "这也算……？",
+            "ipa": "/ˈðæts/",
+            "originalMeaning": "A declarative question showing surprise or doubt that something belongs to a category; here the speaker can't believe a layered dish counts as pasta.",
+            "synonyms": [
+              "That counts as …?",
+              "Is that really …?",
+              "You call that …?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "That's your car? I thought it was a rental.",
+              "That's a salad? It's mostly bacon."
+            ],
+            "historicalEvolution": "Questions formed by intonation alone with statement word order are long established in spoken English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈðæts ˈpɑstə/",
+          "fastIpa": "/ðæts ˈpɑstə/",
+          "carefulSpeakerGuide": "THAT'S PAS-ta?",
+          "fastSpeechFeatures": [
+            "\"That's\": the /ts/ cluster runs straight into the /p/ of \"pasta\" without a pause.",
+            "\"pasta\": high rising pitch through the final syllable signals surprise."
+          ],
+          "intonationAndChunking": "That's PASta? ↗ — one group with a high, sharp rise; focus on \"pasta\", the category being questioned.",
+          "keyDifference": "Careful speech stresses both words; fluent speech de-stresses \"that's\" and puts a steep rise on PASta."
+        },
+        "grammar": {
+          "structure": "Declarative question: subject \"That\" + contracted \"'s\" + complement \"pasta\", made a question by rising intonation.",
+          "points": [
+            {
+              "label": "Declarative question",
+              "excerpt": "That's pasta?",
+              "explanation": "Statement word order with a rising tone expresses surprise or disbelief; the inverted \"Is that pasta?\" is a neutral request for information."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up at a restaurant table: a woman stares in surprise at a thick square slice of layered lasagna on a plate, fork paused in midair, eyebrows raised; her friend's hand presents the dish proudly; warm evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðæts ˈpɑstə/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman staring in disbelief at a wide lasagna sheet in a pasta restaurant, asking if that is pasta, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "16",
-   "text": "Lasagna, wide pasta sheets layered with sauces, cheese, and fillings.",
-   "speaker": "女B",
-   "ipa": "/ləˈzɑnjə waɪd ˈpɑstə ʃits ˈleɪɚd wɪð ˈsɔsəz tʃiz ən ˈfɪlɪŋz/",
-   "image": "rednote/live-lep040/16.webp",
-   "sourcePanels": [
-    20,
-    21
-   ],
-   "focus": "layered with",
-   "analysis": {
-    "translation": "Lasagna（千层宽面）：宽大的面片，层层叠着酱汁、芝士和馅料。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the catalog reaches its extreme case: the \"shape\" is a sheet and the dish is architecture. \"Layered with\" is the correct construction verb, and the list of three (sauces, cheese, and fillings) follows the standard American serial-comma pattern.",
-     "evidence": [
-      "Note the plural 'sauces' — a lasagna stacks more than one (tomato and béchamel, classically).",
-      "'Sheets' completes her category expansion: pasta can be flat architecture."
-     ]
-    },
-    "terms": [
-     {
-      "term": "layered with",
-      "chinese": "层层铺/叠着……",
-      "ipa": "/ˈleɪɚd wɪð/",
-      "originalMeaning": "Built in layers covered with something. The passive participle phrase describes the construction: sheets layered with sauces — each stratum a different ingredient.",
-      "synonyms": [
-       "stacked with",
-       "built up with"
+    {
+      "id": "16",
+      "text": "Lasagna, wide pasta sheets layered with sauces, cheese, and fillings.",
+      "speaker": "女B",
+      "ipa": "/ləˈzɑnjə ˈwaɪd ˈpɑstə ˈʃits ˈleɪɚd wɪð ˈsɔsəz ˈtʃiz ən ˈfɪlɪŋz/",
+      "image": "rednote/live-lep040/16.webp",
+      "sourcePanels": [
+        20,
+        21
       ],
-      "antonyms": [
-       "topped with (only the top)"
-      ],
-      "examples": [
-       "The cake is layered with cream.",
-       "Sheets layered with cheese bake into lasagna."
-      ],
-      "historicalEvolution": "From 'layer' (a stratum, related to 'lair', a place where something lies) — cooking borrowed geology's favorite word."
-     },
-     {
-      "term": "sheet (pasta)",
-      "chinese": "面片（宽平的整片面）",
-      "ipa": "/ʃit/",
-      "originalMeaning": "A flat broad piece — of paper, of ice, of pasta. Lasagna sheets are the pasta family's flatware: the shape is the sheet itself.",
-      "synonyms": [
-       "layer",
-       "flat piece"
-      ],
-      "antonyms": [],
-      "examples": [
-       "Boil the lasagna sheets first.",
-       "Lay one sheet in the dish."
-      ],
-      "historicalEvolution": "Old English scēte, a cloth or covering — the pasta sheet covers the dish exactly like its namesakes cover beds."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ləˈzɑnjə waɪd ˈpɑstə ʃits ˈleɪɚd wɪð ˈsɔsɪz tʃiz ænd ˈfɪlɪŋz/",
-     "fastIpa": "/ləˈzɑnjə waɪd ˈpɑstə ʃits ˈleɪɚd wɪð ˈsɔsəz tʃiz ən ˈfɪlɪŋz/",
-     "carefulSpeakerGuide": "La-SA-gna, / WIDE PAS-ta SHEETS / LAY-ered with SAUC-es, CHEESE, and FILL-ings",
-     "fastSpeechFeatures": [
-      "'and' reduces to /ən/ before 'fillings'.",
-      "The three-item list gets the classic listing tune: up, up, down."
-     ],
-     "intonationAndChunking": "Lasagna — wide pasta sheets layered with sauces, cheese, and fillings ↘ — architecture, catalogued.",
-     "keyDifference": "Fluent delivery lightens \"sauces\" and \"and\"; the list rhythm stays."
-    },
-    "naturalSpeechIpa": "/ləˈzɑnjə waɪd ˈpɑstə ʃits ˈleɪɚd wɪð ˈsɔsəz tʃiz ən ˈfɪlɪŋz/",
-    "grammar": {
-     "structure": "A catalog statement: noun \"Lasagna\" + appositive \"wide pasta sheets\" + participial phrase \"layered with sauces, cheese, and fillings\" describing how the sheets are built.",
-     "points": [
-      {
-       "label": "Participial description",
-       "excerpt": "sheets layered with sauces",
-       "explanation": "The reduced relative '(which are) layered with...' attaches the construction method to the shape — the catalog's most complex entry gets its most complex grammar."
-      },
-      {
-       "label": "Serial comma list",
-       "excerpt": "sauces, cheese, and fillings",
-       "explanation": "The three-item list with the Oxford comma before 'and' is the American standard — each layer gets its own comma-separated slot."
+      "focus": "layered with",
+      "analysis": {
+        "translation": "千层面，就是宽宽的面皮，一层层叠上酱汁、奶酪和馅料。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural menu-style description; \"lasagna\" is the American spelling and form, where British English usually writes \"lasagne\".",
+          "evidence": [
+            "\"Lasagna\" (with -a) is standard in American English; \"lasagne\" is the usual British form.",
+            "\"layered with\" is the standard cooking description for stacked ingredients.",
+            "\"pasta sheets\" and \"fillings\" are the normal terms for lasagna's components."
+          ]
+        },
+        "terms": [
+          {
+            "term": "layered with",
+            "chinese": "与……层层相叠",
+            "ipa": "/ˈleɪərd wɪθ/",
+            "originalMeaning": "Arranged in alternating layers with other ingredients or materials; here the pasta sheets alternate with sauce, cheese and filling.",
+            "synonyms": [
+              "stacked with",
+              "alternated with",
+              "interleaved with"
+            ],
+            "antonyms": [
+              "mixed together",
+              "tossed with"
+            ],
+            "examples": [
+              "The cake is layered with whipped cream and strawberries.",
+              "She wore a T-shirt layered with a denim jacket."
+            ],
+            "historicalEvolution": "\"Layer\" is from Middle English, \"one who lays\"; the verb \"to layer\", arranging in layers, became common in the twentieth century."
+          },
+          {
+            "term": "pasta sheet",
+            "chinese": "面皮；意面片",
+            "ipa": "/ˈpɑstə ˈʃit/",
+            "originalMeaning": "A thin, flat, wide piece of pasta dough; here the broad layers of lasagna.",
+            "synonyms": [
+              "lasagna noodle",
+              "pasta layer"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Roll the dough into thin pasta sheets before cutting.",
+              "You can buy no-boil pasta sheets at most grocery stores."
+            ],
+            "historicalEvolution": "\"Sheet\" (Old English scēte, a cloth) has long meant any broad, thin piece; \"pasta sheet\" is modern cooking vocabulary."
+          },
+          {
+            "term": "filling",
+            "chinese": "馅料",
+            "ipa": "/ˈfɪlɪŋ/",
+            "originalMeaning": "Food used to fill or be layered inside another food; here ingredients such as meat, ricotta or vegetables.",
+            "synonyms": [
+              "stuffing",
+              "layers"
+            ],
+            "antonyms": [
+              "topping",
+              "crust"
+            ],
+            "examples": [
+              "The pie has a cherry filling.",
+              "What kind of filling do you want in your burrito?"
+            ],
+            "historicalEvolution": "From the verb fill (Old English fyllan); the food sense \"what fills a pie or sandwich\" dates from the nineteenth century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ləˈzɑnjə ˈwaɪd ˈpɑstə ˈʃits ˈleɪərd wɪθ ˈsɔsəz ˈtʃiz ənd ˈfɪlɪŋz/",
+          "fastIpa": "/ləˈzɑnjə ˈwaɪd ˈpɑstə ˈʃits ˈleɪɚd wɪð ˈsɔsəz ˈtʃiz ən ˈfɪlɪŋz/",
+          "carefulSpeakerGuide": "la-ZAH-nya, / WIDE PAS-ta SHEETS / LAY-ered with SAU-ces, / CHEESE, and FILL-ings.",
+          "fastSpeechFeatures": [
+            "\"Lasagna\": American [ləˈzɑnjə] with /z/ and the vowel of \"father\".",
+            "\"layered\": two syllables with an r-colored vowel, [ˈleɪɚd].",
+            "\"with sauces\": \"with\" may be voiced [wɪð] and is unstressed.",
+            "\"and fillings\": \"and\" reduces to [ən]."
+          ],
+          "intonationAndChunking": "laSAgna ↗ / wide pasta SHEETS ↗ / LAYered with SAUces ↗ / CHEESE ↗ / and FILLings ↘ — a list with rises on each item and a final fall.",
+          "keyDifference": "Careful speech pauses at every comma; fluent speech reduces \"with\" and \"and\" and lets the listed nouns carry the rhythm."
+        },
+        "grammar": {
+          "structure": "Verbless fragment: head noun \"Lasagna\" + appositive \"wide pasta sheets\" modified by the participle phrase \"layered with sauces, cheese, and fillings\".",
+          "points": [
+            {
+              "label": "Reduced relative clause with a past participle",
+              "excerpt": "layered with sauces, cheese, and fillings",
+              "explanation": "Equivalent to \"that are layered with\"; the passive participle describes how the sheets are arranged."
+            },
+            {
+              "label": "Appositive noun phrase",
+              "excerpt": "wide pasta sheets",
+              "explanation": "Defines \"Lasagna\" without a verb; \"pasta\" works as a noun modifier before \"sheets\"."
+            },
+            {
+              "label": "List with a serial comma",
+              "excerpt": "sauces, cheese, and fillings",
+              "explanation": "Three objects of \"with\"; the comma before \"and\" (the Oxford comma) is the usual choice in American style."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 side-view close-up of a freshly cut square of lasagna on a white plate, its alternating layers of pasta sheets, red meat sauce, white ricotta and melted cheese clearly visible, a spatula just pulling away; warm restaurant light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ləˈzɑnjə ˈwaɪd ˈpɑstə ˈʃits ˈleɪɚd wɪð ˈsɔsəz ˈtʃiz ən ˈfɪlɪŋz/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman presenting a lasagna with visible layers of pasta sheets, sauces and cheese in an Italian restaurant, cozy setting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "17",
-   "text": "Oh, pasta cake!",
-   "speaker": "女A",
-   "ipa": "/oʊ ˈpɑstə keɪk/",
-   "image": "rednote/live-lep040/17.webp",
-   "sourcePanels": [
-    22
-   ],
-   "focus": "pasta cake",
-   "analysis": {
-    "translation": "噢，\"意面蛋糕\"！",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "No — the third joke nickname: a layered sheet dish becomes \"pasta cake\". As with \"storage\" and \"bigger\", it is her comic compression, not English vocabulary — a real menu would never say it, and 女B's next line (\"Never say that in Italy\") delivers the verdict.",
-     "evidence": [
-      "The nickname logic is visible: layers + flat + baked = cake.",
-      "'Oh' marks this coinage as a sudden inspiration — the most dangerous kind."
-     ]
-    },
-    "terms": [
-     {
-      "term": "cake (joke extension)",
-      "chinese": "蛋糕（戏谑引申：层叠状食物）",
-      "ipa": "/keɪk/",
-      "originalMeaning": "Her metaphor: anything layered and baked is a cake. English does allow playful compounds (crab cakes are real), but \"pasta cake\" is her invention — funny at this table, baffling at a restaurant.",
-      "synonyms": [
-       "lasagna (the real word)"
+    {
+      "id": "17",
+      "text": "Oh, pasta cake!",
+      "speaker": "女A",
+      "ipa": "/oʊ ˈpɑstə ˈkeɪk/",
+      "image": "rednote/live-lep040/17.webp",
+      "sourcePanels": [
+        22
       ],
-      "antonyms": [],
-      "examples": [
-       "\"Oh, pasta cake!\" she announced, proudly wrong.",
-       "Meatloaf is not a cake either."
-      ],
-      "historicalEvolution": "Old Norse kaka — English loves food compounds (cheesecake, fishcake), which is exactly why her coinage sounds plausible and is not."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/oʊ ˈpɑstə keɪk/",
-     "fastIpa": "/oʊ ˈpɑstə keɪk/",
-     "carefulSpeakerGuide": "OH, / PAS-ta CAKE!",
-     "fastSpeechFeatures": [
-      "Said like a eureka — the worst ideas arrive with fanfare."
-     ],
-     "intonationAndChunking": "Oh, pasta cake! ↗ — inspiration, unfortunately.",
-     "keyDifference": "Careful and fluent versions coincide."
-    },
-    "naturalSpeechIpa": "/oʊ ˈpɑstə keɪk/",
-    "grammar": {
-     "structure": "An exclamatory fragment: change-of-state \"Oh\" + the coined compound \"pasta cake\".",
-     "points": [
-      {
-       "label": "Noun-noun coinage",
-       "excerpt": "pasta cake",
-       "explanation": "English's noun-noun compounding lets her mint 'pasta cake' instantly — grammar permits the coinage; culture rejects it. Both halves of that lesson are worth learning."
+      "focus": "pasta cake",
+      "analysis": {
+        "translation": "哦，意面蛋糕！",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural as a joke; \"pasta cake\" is the speaker's made-up nickname for lasagna, not what anyone calls it.",
+          "evidence": [
+            "\"Oh,\" marks a sudden realization, here a deliberately silly one.",
+            "\"pasta cake\" compares lasagna's layers to a layer cake; it is wordplay, not a real food term for lasagna."
+          ]
+        },
+        "terms": [
+          {
+            "term": "Oh, … (realization)",
+            "chinese": "哦，原来是……",
+            "ipa": "/oʊ/",
+            "originalMeaning": "An interjection that signals the speaker has just understood or noticed something; here it introduces a joking interpretation.",
+            "synonyms": [
+              "Ah",
+              "Oh, I get it",
+              "Oh, so"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Oh, that's why the door wouldn't open.",
+              "Oh, you meant next Friday!"
+            ],
+            "historicalEvolution": "\"Oh\" (earlier O) has been an English interjection since Middle English; the realization use is long established."
+          },
+          {
+            "term": "pasta cake",
+            "chinese": "意面蛋糕",
+            "ipa": "/ˈpɑstə ˈkeɪk/",
+            "originalMeaning": "Here a jokey nickname that treats lasagna's stacked layers like a layer cake; not a standard name for lasagna, so don't use it as a real term.",
+            "synonyms": [
+              "layered pasta",
+              "lasagna"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My nephew calls lasagna \"pasta cake\", and now the whole family does.",
+              "He jokingly called the casserole a pasta cake."
+            ],
+            "historicalEvolution": "A playful compound in this skit, modeled on \"layer cake\"; not an established term for lasagna."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈoʊ ˈpɑstə ˈkeɪk/",
+          "fastIpa": "/oʊ ˈpɑstə ˈkeɪk/",
+          "carefulSpeakerGuide": "OH, / PAS-ta CAKE!",
+          "fastSpeechFeatures": [
+            "\"Oh\": a quick gliding diphthong [oʊ] with a rising-falling pitch of realization.",
+            "\"cake\": final /k/ often unreleased at the end of the exclamation."
+          ],
+          "intonationAndChunking": "OH ↗↘ / pasta CAKE! ↘ — the interjection, then the exclamation with focus on \"cake\", the new and funny part.",
+          "keyDifference": "Careful speech pauses after \"Oh\"; fluent speech runs it right into \"pasta cake\" with the stress landing on CAKE."
+        },
+        "grammar": {
+          "structure": "Interjection \"Oh\" + verbless noun phrase \"pasta cake\" used as an exclamation.",
+          "points": [
+            {
+              "label": "Noun + noun compound",
+              "excerpt": "pasta cake",
+              "explanation": "The first noun says what the cake is made of, as in \"carrot cake\"; the stress falls on the second noun in this joking coinage."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot at a restaurant table: a woman points delightedly at a tall layered slice of lasagna as if it were a birthday cake, pretending to blow out a candle, while her friend facepalms; warm, cheerful lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊ ˈpɑstə ˈkeɪk/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman joyfully dubbing lasagna a pasta cake in an Italian restaurant, her friend wincing, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "18",
-   "text": "Never say that in Italy.",
-   "speaker": "女B",
-   "ipa": "/ˈnɛvɚ seɪ ðæt ɪn ˈɪtəli/",
-   "image": "rednote/live-lep040/18.webp",
-   "sourcePanels": [
-    23
-   ],
-   "focus": "Never say that",
-   "analysis": {
-    "translation": "千万别在意大利这么说。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — \"Never say that in Italy\" is the natural mock-warning: the negative imperative plus the place where the offense would be fatal. It is the episode's second Italy joke, bookending \"You just offended Italy\".",
-     "evidence": [
-      "The warning is comic, but the form is real: 'Never say that in...' is how Americans mark phrases as locally dangerous.",
-      "'That' points back at the coinage — pasta cake — without dignifying it by repetition."
-     ]
-    },
-    "terms": [
-     {
-      "term": "never say that",
-      "chinese": "千万别这么说（禁忌警告公式）",
-      "ipa": "/ˈnɛvɚ seɪ ðæt/",
-      "originalMeaning": "\"Never + imperative\" is the strongest advice form in English, used for real taboos and, as here, for jokes about them. The place phrase (\"in Italy\") localizes the danger.",
-      "synonyms": [
-       "don't ever say that",
-       "whatever you do, not that"
+    {
+      "id": "18",
+      "text": "Never say that in Italy.",
+      "speaker": "女B",
+      "ipa": "/ˈnɛvɚ ˈseɪ ˈðæɾ ɪn ˈɪɾəli/",
+      "image": "rednote/live-lep040/18.webp",
+      "sourcePanels": [
+        23
       ],
-      "antonyms": [
-       "feel free to say that"
-      ],
-      "examples": [
-       "Never say that in front of his mother.",
-       "Never call it pasta cake in Italy."
-      ],
-      "historicalEvolution": "The absolute 'never' in advice is as old as proverbs ('Never say never' being the self-defeating exception)."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈnɛvɚ seɪ ðæt ɪn ˈɪtəli/",
-     "fastIpa": "/ˈnɛvɚ seɪ ðæt ɪn ˈɪtəli/",
-     "carefulSpeakerGuide": "NEV-er SAY that in IT-a-ly",
-     "fastSpeechFeatures": [
-      "Mock-grave delivery — a warning intoned like a travel documentary."
-     ],
-     "intonationAndChunking": "Never say that in Italy ↘ — sentence passed.",
-     "keyDifference": "Careful and fluent versions coincide."
-    },
-    "naturalSpeechIpa": "/ˈnɛvɚ seɪ ðæt ɪn ˈɪtəli/",
-    "grammar": {
-     "structure": "A negative imperative: \"Never\" + verb \"say\" + object \"that\" + place phrase \"in Italy\".",
-     "points": [
-      {
-       "label": "Never imperatives",
-       "excerpt": "Never say that",
-       "explanation": "Fronting 'never' makes the prohibition absolute and proverb-like — stronger than 'Don't say that', which is why it suits both real taboos and comic ones."
+      "focus": "Never say that",
+      "analysis": {
+        "translation": "在意大利千万别这么说。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, emphatic advice; \"Never say that\" is a common half-joking warning.",
+          "evidence": [
+            "\"Never\" at the start of an imperative is stronger than \"Don't\", giving a warning tone.",
+            "\"that\" refers back to the phrase \"pasta cake\"."
+          ]
+        },
+        "terms": [
+          {
+            "term": "Never say that",
+            "chinese": "千万别这么说",
+            "ipa": "/ˈnɛvər ˈseɪ ˈðæt/",
+            "originalMeaning": "A strong negative command warning someone against saying something; here a mock-serious warning about calling lasagna \"pasta cake\".",
+            "synonyms": [
+              "Don't ever say that",
+              "Don't you dare say that"
+            ],
+            "antonyms": [
+              "Go ahead and say it"
+            ],
+            "examples": [
+              "Never say that in front of my mother.",
+              "Never say that to a nurse on a quiet shift."
+            ],
+            "historicalEvolution": "\"Never\" is from Old English nǣfre \"not ever\"; using it to open an imperative is long-standing emphatic usage."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈnɛvər ˈseɪ ˈðæt ɪn ˈɪtəli/",
+          "fastIpa": "/ˈnɛvɚ ˈseɪ ˈðæɾ ɪn ˈɪɾəli/",
+          "carefulSpeakerGuide": "NEV-er SAY THAT / in IT-a-ly.",
+          "fastSpeechFeatures": [
+            "\"that in\": the /t/ flaps across the word boundary before the vowel, [ðæɾ ɪn].",
+            "\"Italy\": flapped /t/, [ˈɪɾəli].",
+            "\"Never\": ending is an r-colored schwa [ɚ]."
+          ],
+          "intonationAndChunking": "NEVer say that ↗ / in ITaly ↘ — two groups; focus on \"never\", with a secondary peak on \"Italy\".",
+          "keyDifference": "Careful speech releases the /t/ in \"that\" and \"Italy\"; fluent speech flaps both, so \"that in Italy\" flows as [ðæɾ ɪn ˈɪɾəli]."
+        },
+        "grammar": {
+          "structure": "Negative imperative \"Never say that\" + place adverbial \"in Italy\".",
+          "points": [
+            {
+              "label": "Negative imperative with never",
+              "excerpt": "Never say that",
+              "explanation": "\"Never\" + base verb forbids the action at any time; it sounds firmer than \"Don't say that\"."
+            },
+            {
+              "label": "Place adverbial",
+              "excerpt": "in Italy",
+              "explanation": "Limits the warning to a setting, implying, humorously, that Italians would be offended."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a restaurant: a woman leans across the table with a finger to her lips in a serious shushing gesture, glancing around nervously, while her friend grins over a plate of lasagna; warm, soft evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈnɛvɚ ˈseɪ ˈðæɾ ɪn ˈɪɾəli/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman gravely warning her friend never to say that in Italy, Italian restaurant setting, both trying not to laugh, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "19",
-   "text": "And this?",
-   "speaker": "女A",
-   "ipa": "/ən ðɪs/",
-   "image": "rednote/live-lep040/19.webp",
-   "sourcePanels": [
-    24
-   ],
-   "focus": "And this",
-   "analysis": {
-    "translation": "那这个呢？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the minimal continuation question: after sheets comes something small and stuffed, and her \"And this?\" (pointing) is the natural way to keep a visual catalog moving.",
-     "evidence": [
-      "Two words and a gesture — the catalog is now a game she wants to continue.",
-      "Compare her earlier 'And the little pipes?' — the questions shrink as the rhythm builds."
-     ]
-    },
-    "terms": [
-     {
-      "term": "and this? (pointing question)",
-      "chinese": "那这个呢？（指着问）",
-      "ipa": "/ænd ðɪs/",
-      "originalMeaning": "The pointing question: \"and\" continues the series, \"this\" plus a gesture selects the item. It works in shops, museums and menus everywhere.",
-      "synonyms": [
-       "what about this one?",
-       "and that?"
+    {
+      "id": "19",
+      "text": "And this?",
+      "speaker": "女A",
+      "ipa": "/ən ˈðɪs/",
+      "image": "rednote/live-lep040/19.webp",
+      "sourcePanels": [
+        24
       ],
-      "antonyms": [],
-      "examples": [
-       "'And this?' she asked, pointing at the ravioli.",
-       "We did spaghetti, penne — and this?"
-      ],
-      "historicalEvolution": "Deictic 'this' (Old English þis) does the pointing that the finger merely underlines."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ænd ðɪs/",
-     "fastIpa": "/ən ðɪs/",
-     "carefulSpeakerGuide": "And THIS?",
-     "fastSpeechFeatures": [
-      "'and' reduces to /ən/.",
-      "Pure rise — two syllables, one question."
-     ],
-     "intonationAndChunking": "And this? ↗ — the catalog rolls on.",
-     "keyDifference": "Fluent delivery shrinks \"and\"; the point carries the rest."
-    },
-    "naturalSpeechIpa": "/ən ðɪs/",
-    "grammar": {
-     "structure": "An elliptical question: \"And (what is) this?\" — the continuation fragment with a deictic subject.",
-     "points": [
-      {
-       "label": "Shrinking questions",
-       "excerpt": "And this?",
-       "explanation": "As a routine establishes itself, questions compress: 'And the little pipes?' became 'And this?' — shared context lets grammar evaporate, a hallmark of natural dialogue."
+      "focus": "And this",
+      "analysis": {
+        "translation": "那这个呢？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — the standard short follow-up when pointing at the next item.",
+          "evidence": [
+            "\"And this?\" relies on context and a gesture; \"What about this one?\" is an equally natural option."
+          ]
+        },
+        "terms": [
+          {
+            "term": "And this?",
+            "chinese": "那这个呢？",
+            "ipa": "/ænd ˈðɪs/",
+            "originalMeaning": "A minimal question asking about the next thing being pointed at; here it asks about the ravioli on display.",
+            "synonyms": [
+              "What about this one?",
+              "How about this?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "This one's yours, and this?",
+              "Okay, the red cable goes there. And this?"
+            ],
+            "historicalEvolution": "An ordinary elliptical use of \"and\" with a demonstrative; not a fixed idiom."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈænd ˈðɪs/",
+          "fastIpa": "/ən ˈðɪs/",
+          "carefulSpeakerGuide": "And THIS?",
+          "fastSpeechFeatures": [
+            "\"And\": weak form [ən], the /d/ dropped before /ð/."
+          ],
+          "intonationAndChunking": "And THIS? ↗ — one short group with a rise; focus on \"this\".",
+          "keyDifference": "Careful speech says a full \"and\"; fluent speech reduces it to [ən] so the question is basically a rising THIS."
+        },
+        "grammar": {
+          "structure": "Elliptical question: conjunction \"And\" + demonstrative pronoun \"this\".",
+          "points": [
+            {
+              "label": "Ellipsis",
+              "excerpt": "And this?",
+              "explanation": "Stands for \"And what is this?\"; the missing words are clear from the previous questions and the gesture."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up at a restaurant table: a woman's finger points at a plate of square ravioli in butter sauce while she looks up questioningly at her friend; warm, natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ən ˈðɪs/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman pointing at a plate of ravioli in a pasta restaurant and asking and this, eager expression, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "20",
-   "text": "Ravioli, stuffed pasta.",
-   "speaker": "女B",
-   "ipa": "/ˌræviˈoʊli stʌft ˈpɑstə/",
-   "image": "rednote/live-lep040/20.webp",
-   "sourcePanels": [
-    25
-   ],
-   "focus": "stuffed pasta",
-   "analysis": {
-    "translation": "Ravioli（意式馄饨/饺子）：里面包着馅的意面。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the final catalog entry is the simplest: name plus defining property. \"Stuffed pasta\" is the real category term (ravioli, tortellini, agnolotti) — filling inside dough, which of course triggers her last nickname.",
-     "evidence": [
-      "'Stuffed' is the technical adjective — the same word as stuffed peppers and stuffed animals, here culinary.",
-      "The entry is two beats long; the professor knows the punchline is coming."
-     ]
-    },
-    "terms": [
-     {
-      "term": "stuffed pasta",
-      "chinese": "包馅意面（真实类别词）",
-      "ipa": "/stʌft ˈpɑstə/",
-      "originalMeaning": "Pasta with a filling sealed inside: ravioli, tortellini, cappelletti. \"Stuffed\" is the genuine category adjective — unlike 女A's coinages, this one appears on real menus.",
-      "synonyms": [
-       "filled pasta",
-       "pasta parcels (British menus)"
+    {
+      "id": "20",
+      "text": "Ravioli, stuffed pasta.",
+      "speaker": "女B",
+      "ipa": "/ˌræviˈoʊli ˈstʌf ˈpɑstə/",
+      "image": "rednote/live-lep040/20.webp",
+      "sourcePanels": [
+        25
       ],
-      "antonyms": [
-       "flat pasta",
-       "strand pasta"
-      ],
-      "examples": [
-       "Stuffed pasta needs only butter and sage.",
-       "The menu has a whole stuffed pasta section."
-      ],
-      "historicalEvolution": "From Old French estoffer, 'to fill with material' — the same stuffing as cushions and turkeys, miniaturized into dough."
-     },
-     {
-      "term": "ravioli",
-      "chinese": "意式小方饺，云吞式意面",
-      "ipa": "/ˌræviˈoʊli/",
-      "originalMeaning": "Small square or round pasta parcels with filling, served in sauce or broth. In American English the word is both singular-in-effect and plural — \"a ravioli\" is heard, \"ravioli\" covers the plate.",
-      "synonyms": [
-       "tortellini (ring-shaped cousins)"
-      ],
-      "antonyms": [],
-      "examples": [
-       "The ravioli are stuffed with ricotta.",
-       "Cheese ravioli is the safe order."
-      ],
-      "historicalEvolution": "Italian ravioli, plural of raviolo — possibly from Genoese rabiole, 'leftovers', since fillings were a thrifty use of them."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˌræviˈoʊli stʌft ˈpɑstə/",
-     "fastIpa": "/ˌræviˈoʊli stʌft ˈpɑstə/",
-     "carefulSpeakerGuide": "Ra-vi-O-li, / STUFFED PAS-ta",
-     "fastSpeechFeatures": [
-      "Delivered evenly — the calm before the dumplings."
-     ],
-     "intonationAndChunking": "Ravioli — stuffed pasta ↘ — the last entry, filed.",
-     "keyDifference": "Careful and fluent versions coincide."
-    },
-    "naturalSpeechIpa": "/ˌræviˈoʊli stʌft ˈpɑstə/",
-    "grammar": {
-     "structure": "A catalog fragment: noun \"Ravioli\" + appositive adjective phrase \"stuffed pasta\" (for \"which is stuffed pasta\").",
-     "points": [
-      {
-       "label": "Appositive definition",
-       "excerpt": "Ravioli, stuffed pasta",
-       "explanation": "The comma appositive defines by category: ravioli IS the stuffed kind. After six entries, the pattern needs no verb at all — the catalog grammar is fully established."
+      "focus": "stuffed pasta",
+      "analysis": {
+        "translation": "意式饺子，有馅的意面。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural definition-style fragment; \"stuffed pasta\" is the standard term for pasta with a filling.",
+          "evidence": [
+            "\"stuffed pasta\" is the usual category name for ravioli, tortellini and similar shapes.",
+            "The \"Name, description\" pattern matches the previous items in the lesson."
+          ]
+        },
+        "terms": [
+          {
+            "term": "stuffed pasta",
+            "chinese": "带馅意面",
+            "ipa": "/ˈstʌft ˈpɑstə/",
+            "originalMeaning": "Pasta made with a filling sealed inside, such as cheese or meat; here the category ravioli belongs to.",
+            "synonyms": [
+              "filled pasta"
+            ],
+            "antonyms": [
+              "plain pasta",
+              "dried pasta"
+            ],
+            "examples": [
+              "Tortellini is another kind of stuffed pasta.",
+              "Fresh stuffed pasta only needs a few minutes to cook."
+            ],
+            "historicalEvolution": "\"Stuffed\" in the cooking sense (filled with another food) dates to the sixteenth century; \"stuffed pasta\" is modern culinary vocabulary."
+          },
+          {
+            "term": "ravioli",
+            "chinese": "意式饺子",
+            "ipa": "/ˌræviˈoʊli/",
+            "originalMeaning": "Small square or round pasta pockets with a filling; here the next shape in the lesson.",
+            "synonyms": [
+              "stuffed pasta",
+              "tortellini"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We had butternut squash ravioli at the new place downtown.",
+              "Canned ravioli was my favorite after-school snack."
+            ],
+            "historicalEvolution": "From Italian ravioli, of uncertain origin; recorded in English from the seventeenth century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˌræviˈoʊli ˈstʌft ˈpɑstə/",
+          "fastIpa": "/ˌræviˈoʊli ˈstʌf ˈpɑstə/",
+          "carefulSpeakerGuide": "rav-ee-OH-lee, / STUFFED PAS-ta.",
+          "fastSpeechFeatures": [
+            "\"stuffed pasta\": the /t/ of \"-ed\" is usually dropped between /f/ and /p/, giving [ˈstʌf ˈpɑstə].",
+            "\"ravioli\": American [ˌræviˈoʊli], first syllable with /æ/."
+          ],
+          "intonationAndChunking": "ravi-OLi ↗ / STUFFED pasta ↘ — name, then definition; focus on \"stuffed\", the distinguishing feature.",
+          "keyDifference": "Careful speech releases the past-tense /t/ of \"stuffed\"; fluent speech drops it in the /ftp/ cluster."
+        },
+        "grammar": {
+          "structure": "Verbless fragment: head noun \"Ravioli\" + appositive noun phrase \"stuffed pasta\".",
+          "points": [
+            {
+              "label": "Past participle as adjective",
+              "excerpt": "stuffed pasta",
+              "explanation": "\"Stuffed\" is a passive participle meaning \"filled with something\"; it comes before the noun as an ordinary adjective."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 macro close-up of a woman's fork cutting a square ravioli in half on a plate, revealing the creamy ricotta and spinach filling inside, sage butter glistening around it; warm, soft restaurant lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌræviˈoʊli ˈstʌf ˈpɑstə/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman presenting a plate of ravioli, explaining it is stuffed pasta, Italian restaurant, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "21",
-   "text": "So, pasta dumplings!",
-   "speaker": "女A",
-   "ipa": "/soʊ ˈpɑstə ˈdʌmplɪŋz/",
-   "image": "rednote/live-lep040/21.webp",
-   "sourcePanels": [
-    26
-   ],
-   "focus": "pasta dumplings",
-   "analysis": {
-    "translation": "所以说，这就是\"意面饺子\"！",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "No — the final joke nickname, and her most defensible one: ravioli genuinely resemble dumplings, and cross-cultural comparisons like this are how learners anchor new foods. Still a coinage, not a menu term — say \"ravioli\" in the restaurant, enjoy \"pasta dumplings\" as the memory hook.",
-     "evidence": [
-      "The comparison is cross-cultural anchoring: a Chinese learner maps ravioli onto 饺子 — an excellent memory device.",
-      "Her four nicknames form the episode's running gag: storage, bigger, cake, dumplings."
-     ]
-    },
-    "terms": [
-     {
-      "term": "dumpling",
-      "chinese": "饺子，包馅面食（跨文化类比）",
-      "ipa": "/ˈdʌmplɪŋ/",
-      "originalMeaning": "Dough wrapped around a filling — a family that spans Chinese jiaozi, Polish pierogi and, by her logic, ravioli. As a nickname it teaches the shape; as an order it would confuse the waiter.",
-      "synonyms": [
-       "jiaozi (Chinese)",
-       "pierogi (Polish)"
+    {
+      "id": "21",
+      "text": "So, pasta dumplings!",
+      "speaker": "女A",
+      "ipa": "/soʊ ˈpɑstə ˈdʌmplɪŋz/",
+      "image": "rednote/live-lep040/21.webp",
+      "sourcePanels": [
+        26
       ],
-      "antonyms": [],
-      "examples": [
-       "Ravioli are basically pasta dumplings — as a joke.",
-       "She ordered dumplings at the Chinese place next door."
-      ],
-      "historicalEvolution": "Probably from 'dump' in an old sense 'lump' plus the diminutive -ling: a little lump — an affectionate word for an unglamorous food."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/soʊ ˈpɑstə ˈdʌmplɪŋz/",
-     "fastIpa": "/soʊ ˈpɑstə ˈdʌmplɪŋz/",
-     "carefulSpeakerGuide": "So, / PAS-ta DUMP-lings!",
-     "fastSpeechFeatures": [
-      "The fourth unveiling — by now the professor just waits for it."
-     ],
-     "intonationAndChunking": "So, pasta dumplings! ↗ — the gag, completed.",
-     "keyDifference": "Careful and fluent versions coincide."
-    },
-    "naturalSpeechIpa": "/soʊ ˈpɑstə ˈdʌmplɪŋz/",
-    "grammar": {
-     "structure": "A naming fragment: inferential \"So\" + the coined compound \"pasta dumplings\".",
-     "points": [
-      {
-       "label": "So + coinage",
-       "excerpt": "So, pasta dumplings",
-       "explanation": "Her signature move, repeated from 'So, pasta with storage!': 'So' claims the nickname follows logically from the lesson — the mock-logic is the joke's engine."
+      "focus": "pasta dumplings",
+      "analysis": {
+        "translation": "所以，意面饺子！",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural as a playful comparison; \"pasta dumplings\" is the speaker's joking label, though English food writing does sometimes compare ravioli to dumplings.",
+          "evidence": [
+            "\"So,\" introduces the speaker's (deliberately simplistic) conclusion.",
+            "\"pasta dumplings\" maps ravioli onto a familiar food; it is not the normal name for ravioli."
+          ]
+        },
+        "terms": [
+          {
+            "term": "dumpling",
+            "chinese": "饺子；面团包",
+            "ipa": "/ˈdʌmplɪŋ/",
+            "originalMeaning": "A small piece of dough, often wrapped around a filling, that is boiled, steamed or fried; here used to recast ravioli as a familiar food.",
+            "synonyms": [
+              "pot sticker",
+              "wonton"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We made pork dumplings together for Lunar New Year.",
+              "The soup came with fluffy dumplings on top."
+            ],
+            "historicalEvolution": "Recorded from the early seventeenth century, possibly related to \"dump\" in a sense of \"lump\"; origin uncertain."
+          },
+          {
+            "term": "pasta dumplings",
+            "chinese": "意面饺子",
+            "ipa": "/ˈpɑstə ˈdʌmplɪŋz/",
+            "originalMeaning": "Here a joking nickname for ravioli; understandable, but not the standard name, so use \"ravioli\" or \"stuffed pasta\" in real life.",
+            "synonyms": [
+              "ravioli",
+              "stuffed pasta"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My kids call ravioli \"pasta dumplings\".",
+              "Think of pierogi as Polish dumplings."
+            ],
+            "historicalEvolution": "A playful compound in this skit, not an established culinary term."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈsoʊ ˈpɑstə ˈdʌmplɪŋz/",
+          "fastIpa": "/soʊ ˈpɑstə ˈdʌmplɪŋz/",
+          "carefulSpeakerGuide": "SO, / PAS-ta DUMP-lings!",
+          "fastSpeechFeatures": [
+            "\"dumplings\": the /p/ is lightly released between /m/ and /l/, [ˈdʌmplɪŋz]."
+          ],
+          "intonationAndChunking": "SO ↗ / pasta DUMPlings! ↘ — a lead-in, then the exclamation with focus on \"dumplings\".",
+          "keyDifference": "Careful speech separates \"So\" with a pause; fluent speech runs it straight into the phrase, stressing DUMP-."
+        },
+        "grammar": {
+          "structure": "Discourse marker \"So\" + verbless noun phrase \"pasta dumplings\" used as an exclamation.",
+          "points": [
+            {
+              "label": "Noun + noun compound",
+              "excerpt": "pasta dumplings",
+              "explanation": "\"Pasta\" names the material of the dumplings, a productive pattern like \"rice noodles\"."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot at a restaurant table: a woman holds up a ravioli on her fork beside a small bamboo steamer of Chinese dumplings, beaming at the comparison, while her friend rolls her eyes; warm, bright natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/soʊ ˈpɑstə ˈdʌmplɪŋz/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a woman triumphantly declaring ravioli to be pasta dumplings in an Italian restaurant, her friend resigned and amused, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "22",
-   "text": "You're doing this on purpose now!",
-   "speaker": "女B",
-   "ipa": "/jər ˈduɪŋ ðɪs ɑn ˈpɝpəs naʊ/",
-   "image": "rednote/live-lep040/22.webp",
-   "sourcePanels": [
-    27
-   ],
-   "focus": "on purpose",
-   "analysis": {
-    "translation": "你现在就是故意的吧！",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'on purpose' is the standard American idiom for doing something deliberately, and 'You're doing this on purpose now!' is exactly how a native speaker calls out teasing. The final 'now' is the tell: she has just caught on that every joke pasta name was deliberate.",
-     "evidence": [
-      "'On purpose' is the fixed phrase for intentional action; its natural opposite is 'by accident'.",
-      "'Doing this' points back at the whole string of joke names for the pastas, so no noun is needed.",
-      "Sentence-final 'now' marks the moment of realization, a common pattern in playful accusations."
-     ]
-    },
-    "terms": [
-     {
-      "term": "on purpose",
-      "chinese": "故意地；有意地",
-      "ipa": "/ɑn ˈpɝpəs/",
-      "originalMeaning": "Deliberately, with intent. Used when an action is clearly planned rather than accidental — here, 女A's joke names for each pasta shape.",
-      "synonyms": [
-       "deliberately",
-       "intentionally"
+    {
+      "id": "22",
+      "text": "You're doing this on purpose now!",
+      "speaker": "女B",
+      "ipa": "/jɚ ˈduɪn ðɪs ɑn ˈpɝpəs ˈnaʊ/",
+      "image": "rednote/live-lep040/22.webp",
+      "sourcePanels": [
+        27
       ],
-      "antonyms": [
-       "by accident",
-       "accidentally",
-       "unintentionally"
-      ],
-      "examples": [
-       "You left the empty carton in the fridge on purpose, didn't you?",
-       "He stepped on my foot, but it wasn't on purpose."
-      ],
-      "historicalEvolution": "Purpose comes from Old French porpos, 'intention, aim'; 'on purpose' has meant 'with a set intention' since the 1500s and is permanently paired against 'by accident'."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/jʊr ˈduɪŋ ðɪs ɑn ˈpɝpəs naʊ/",
-     "fastIpa": "/jər ˈduɪŋ ðɪs ɑn ˈpɝpəs naʊ/",
-     "carefulSpeakerGuide": "You're DO-ing this on PUR-pose NOW!",
-     "fastSpeechFeatures": [
-      "'You're' reduces to /jər/ in fluent speech.",
-      "The stress lands on 'purpose' and on the final 'now', giving the line its accusatory punch."
-     ],
-     "intonationAndChunking": "You're doing this / on purpose / now! ↘ — mock outrage, falling at the end.",
-     "keyDifference": "Careful delivery separates every word; fluent delivery rides on the two stresses, 'PURpose' and 'NOW'."
-    },
-    "naturalSpeechIpa": "/jər ˈduɪŋ ðɪs ɑn ˈpɝpəs naʊ/",
-    "grammar": {
-     "structure": "Present-continuous accusation: subject 'You' + 'are doing' + object 'this' + manner phrase 'on purpose' + time marker 'now'.",
-     "points": [
-      {
-       "label": "Present continuous for an ongoing pattern",
-       "excerpt": "You're doing this",
-       "explanation": "'Are doing' frames the joking as a pattern in progress, not a single act — she is commenting on the whole run of pasta jokes, not just the last one."
-      },
-      {
-       "label": "Idiom of intent",
-       "excerpt": "on purpose",
-       "explanation": "'On purpose' is a fixed adverbial phrase; English has no single verb for this, so intent is carried by the phrase. Contrast 'by accident'."
-      },
-      {
-       "label": "Sentence-final 'now'",
-       "excerpt": "now",
-       "explanation": "Final 'now' does not give the clock time; it marks 'at this point, as I now realize' — the moment the penny drops."
+      "focus": "on purpose",
+      "analysis": {
+        "translation": "你现在就是故意的吧！",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural, mildly exasperated accusation used everywhere in English.",
+          "evidence": [
+            "\"on purpose\" is the everyday phrase for \"deliberately\".",
+            "The present progressive \"You're doing this\" frames the behavior as ongoing and annoying.",
+            "\"now\" means \"by this point\", implying the first mistakes may have been honest but these are not."
+          ]
+        },
+        "terms": [
+          {
+            "term": "on purpose",
+            "chinese": "故意地",
+            "ipa": "/ɑn ˈpɜrpəs/",
+            "originalMeaning": "Deliberately, with intention, not by accident; here the speaker suspects her friend is making silly guesses deliberately.",
+            "synonyms": [
+              "deliberately",
+              "intentionally",
+              "purposely"
+            ],
+            "antonyms": [
+              "by accident",
+              "accidentally",
+              "by mistake"
+            ],
+            "examples": [
+              "Did you leave the door unlocked on purpose?",
+              "He's late on purpose so he doesn't have to help set up."
+            ],
+            "historicalEvolution": "\"Purpose\" comes from Old French porpos \"aim, intention\"; \"on purpose\" has been used since the late sixteenth century."
+          },
+          {
+            "term": "now (meaning by this point)",
+            "chinese": "这下；到这会儿",
+            "ipa": "/naʊ/",
+            "originalMeaning": "At this stage, as opposed to before, often implying a change; here it suggests the friend has shifted from honest confusion to teasing.",
+            "synonyms": [
+              "at this point",
+              "by now"
+            ],
+            "antonyms": [
+              "at first",
+              "before"
+            ],
+            "examples": [
+              "Okay, now you're just being dramatic.",
+              "He was polite at first, but now he's ignoring my texts."
+            ],
+            "historicalEvolution": "From Old English nū; the sense marking a new stage in a situation is long established."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/jʊr ˈduɪŋ ˈðɪs ɑn ˈpɜrpəs ˈnaʊ/",
+          "fastIpa": "/jɚ ˈduɪn ðɪs ɑn ˈpɝpəs ˈnaʊ/",
+          "carefulSpeakerGuide": "You're DO-ing this on PUR-pose NOW!",
+          "fastSpeechFeatures": [
+            "\"You're\": weak form [jɚ].",
+            "\"doing\": casual -ing as [ɪn], giving [ˈduɪn].",
+            "\"this on\": the /s/ links into the vowel, [ðɪs‿ɑn]."
+          ],
+          "intonationAndChunking": "You're doing this on PURpose now! ↘ — one group; main focus on \"purpose\", with \"now\" tacked on at the end.",
+          "keyDifference": "Careful speech says \"you are doing\" clearly; fluent speech reduces \"you're\" and \"doing\" and links \"this on\", leaving PUR- as the peak."
+        },
+        "grammar": {
+          "structure": "Main clause: subject \"You\" + present progressive \"'re doing\" + object \"this\" + manner adverbial \"on purpose\" + time adverb \"now\".",
+          "points": [
+            {
+              "label": "Present progressive for ongoing behavior",
+              "excerpt": "You're doing this",
+              "explanation": "Describes what the listener is doing at this moment, with an annoyed tone; the simple present \"You do this\" would describe a habit."
+            },
+            {
+              "label": "Prepositional phrase as adverb",
+              "excerpt": "on purpose",
+              "explanation": "A fixed phrase that functions like the adverb \"deliberately\", placed after the object."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot at a restaurant table: a woman points an accusing finger with narrowed eyes and a half-smile at her friend, who grins innocently and shrugs over plates of different pastas; warm evening restaurant light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jɚ ˈduɪn ðɪs ɑn ˈpɝpəs ˈnaʊ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a young woman at an Italian restaurant table laughing in mock outrage and pointing at her friend across a wooden box of pasta samples, warm trattoria light, medium shot, no text, no logos."
-   }
-  },
-  {
-   "id": "23",
-   "text": "I'm learning~",
-   "speaker": "女A",
-   "ipa": "/aɪm ˈlɚnɪŋ/",
-   "image": "rednote/live-lep040/23.webp",
-   "sourcePanels": [
-    28
-   ],
-   "focus": "I'm learning",
-   "analysis": {
-    "translation": "我在学嘛~（拖长音的撒娇语气）",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the burned-in caption keeps the tilde: \"I'm learning~\" is sung, not said — the drawn-out, sing-song delivery of a student pleading progress as her defense. The line itself is the episode's sweet thesis: her nicknames ARE learning, just mid-process.",
-     "evidence": [
-      "The '~' in the caption is a tone mark borrowed from texting — it instructs the reader to hear the sing-song.",
-      "'I'm learning' as a defense claims effort over accuracy — the professor's smile concedes it."
-     ]
-    },
-    "terms": [
-     {
-      "term": "I'm learning (defense)",
-      "chinese": "我在学嘛（以\"在进步\"作答）",
-      "ipa": "/aɪm ˈlɚnɪŋ/",
-      "originalMeaning": "The student's plea: present continuous as a shield — not \"I know\" but \"I am in the process\", which asks the teacher to grade the trajectory, not the answer.",
-      "synonyms": [
-       "I'm getting there",
-       "I'm trying"
+    {
+      "id": "23",
+      "text": "I'm learning~",
+      "speaker": "女A",
+      "ipa": "/aɪm ˈlɝnɪŋ/",
+      "image": "rednote/live-lep040/23.webp",
+      "sourcePanels": [
+        28
       ],
-      "antonyms": [
-       "I give up",
-       "I know this already"
-      ],
-      "examples": [
-       "'Wrong again.' 'Hey — I'm learning~'",
-       "She's learning; give her time."
-      ],
-      "historicalEvolution": "The continuous aspect as self-defense is modern, but 'learn' itself (Old English leornian) has always meant the process, not the prize."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪm ˈlɚnɪŋ/",
-     "fastIpa": "/aɪm ˈlɚnɪŋ/",
-     "carefulSpeakerGuide": "I'm LEARN-ing~",
-     "fastSpeechFeatures": [
-      "The final syllable stretches and rises — the sing-song is the punctuation."
-     ],
-     "intonationAndChunking": "I'm learning~ ↗ — progress, pleaded musically.",
-     "keyDifference": "Careful delivery clips the line; fluent delivery sings it, tilde and all."
-    },
-    "naturalSpeechIpa": "/aɪm ˈlɚnɪŋ/",
-    "grammar": {
-     "structure": "A statement in the present continuous: subject \"I\" + \"'m\" + verb \"learning\" — with the caption's tilde marking a sing-song, drawn-out delivery.",
-     "points": [
-      {
-       "label": "Continuous as process claim",
-       "excerpt": "I'm learning",
-       "explanation": "The present continuous claims an ongoing process rather than a completed state — her whole defense in one aspect: judge the learning, not the nicknames."
+      "focus": "I'm learning",
+      "analysis": {
+        "translation": "我这不是在学嘛~",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, playful self-defense; \"I'm learning!\" is a common way to excuse mistakes as part of the process.",
+          "evidence": [
+            "The present progressive \"I'm learning\" presents learning as ongoing, which excuses the errors.",
+            "The sing-song delivery (marked by the tilde) signals teasing innocence."
+          ]
+        },
+        "terms": [
+          {
+            "term": "I'm learning",
+            "chinese": "我在学嘛",
+            "ipa": "/aɪm ˈlɜrnɪŋ/",
+            "originalMeaning": "A light excuse meaning \"I'm still figuring this out, so give me a break\"; here it playfully defends the silly nicknames.",
+            "synonyms": [
+              "I'm still learning",
+              "I'm new at this",
+              "Give me a break"
+            ],
+            "antonyms": [
+              "I know what I'm doing"
+            ],
+            "examples": [
+              "Sorry, I burned the toast again. I'm learning!",
+              "Don't laugh at my parallel parking. I'm learning."
+            ],
+            "historicalEvolution": "\"Learn\" is from Old English leornian; the excuse \"I'm (still) learning\" is ordinary modern conversational usage."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪm ˈlɜrnɪŋ/",
+          "fastIpa": "/aɪm ˈlɝnɪŋ/",
+          "carefulSpeakerGuide": "I'm LEARN-ing.",
+          "fastSpeechFeatures": [
+            "\"learning\": stressed r-colored vowel [ɝ], and the ending is drawn out in a sing-song tune."
+          ],
+          "intonationAndChunking": "I'm LEARNing~ ↗↘ — one group with a playful rise-fall stretched over \"learning\"; focus on \"learning\".",
+          "keyDifference": "Careful speech is flat and short; fluent, playful delivery lengthens LEARN-ing with a sing-song pitch."
+        },
+        "grammar": {
+          "structure": "Simple clause: subject \"I\" + contracted \"'m\" + present participle \"learning\" (present progressive, no object).",
+          "points": [
+            {
+              "label": "Present progressive",
+              "excerpt": "I'm learning",
+              "explanation": "Shows an ongoing process; it implies \"I haven't finished learning yet\", which serves as an excuse, unlike the simple present \"I learn\"."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot at a restaurant table: a woman tilts her head with an innocent, sweet smile and raises her hands in playful surrender, while her friend shakes her head and laughs; plates of assorted pasta between them; warm evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪm ˈlɝnɪŋ/"
       }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo of a young woman pleading with a sing-song smile that she is learning, hands clasped, her friend laughing in a pasta restaurant, medium shot, no text or logos."
-   }
-  }
- ]
+    }
+  ]
 }

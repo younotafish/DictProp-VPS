@@ -1,1274 +1,1354 @@
 {
- "id": "live-lep068",
- "source": "live",
- "title": "等菜半小时不敢催？用英语这样问！",
- "eyebrow": "Live English 身临其境学英语",
- "description": "餐厅里等菜半个多小时，白猫想催又怕显得不耐烦，金毛狗示范礼貌催单：招手叫住服务员、先体谅厨房忙、再请对方方便时查一下进度，最后店家送上免费面包致歉。",
- "level": "B1–B2",
- "accent": "sky",
- "sourceUrl": "https://www.rednote.com/discovery/item/6af2b35c000000002b0343bc?type=video&xsec_token=ABTKhVo2RpZF1JqeUnC9GqfZGELvUtiFZdR1YHiPDnL18=&xsec_source=pc_share",
- "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
- "sentences": [
-  {
-   "id": "01",
-   "text": "It's been over half an hour since we ordered.",
-   "speaker": "猫",
-   "ipa": "/ɪts bɪn ˈoʊvɚ hæf ən ˈaʊɚ sɪns wi ˈɔrdɚd/",
-   "image": "rednote/live-lep068/01.webp",
-   "sourcePanels": [
-    2,
-    3
-   ],
-   "focus": "over half an hour",
-   "analysis": {
-    "translation": "我们点完菜已经半个多小时了。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'It's been over half an hour since we ordered' is the standard American way to measure a wait from the moment of ordering.",
-     "evidence": [
-      "'Over' before durations means 'more than' — the excess is the complaint.",
-      "The since-clause anchors the clock at the order, the only start time that matters."
-     ]
-    },
-    "terms": [
-     {
-      "term": "it's been over",
-      "chinese": "已经超过……（时间）了",
-      "ipa": "/ɪts bɪn ˈoʊvɚ/",
-      "originalMeaning": "More time has passed than the stated amount.",
-      "synonyms": [
-       "it's been more than",
-       "we're past"
+  "id": "live-lep068",
+  "source": "live",
+  "title": "等菜半小时不敢催？用英语这样问！",
+  "eyebrow": "Live English 身临其境学英语",
+  "description": "餐厅里等菜半个多小时，白猫想催又怕显得不耐烦，金毛狗示范礼貌催单：招手叫住服务员、先体谅厨房忙、再请对方方便时查一下进度，最后店家送上免费面包致歉。",
+  "level": "B1–B2",
+  "accent": "sky",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6af2b35c000000002b0343bc?type=video&xsec_token=ABTKhVo2RpZF1JqeUnC9GqfZGELvUtiFZdR1YHiPDnL18=&xsec_source=pc_share",
+  "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
+  "sentences": [
+    {
+      "id": "01",
+      "text": "It's been over half an hour since we ordered.",
+      "speaker": "猫",
+      "ipa": "/ɪts bɪn ˈoʊvɚ ˈhæfən ˈaʊɚ sɪns wi ˈɔrdɚd/",
+      "image": "rednote/live-lep068/01.webp",
+      "sourcePanels": [
+        2,
+        3
       ],
-      "antonyms": [
-       "it's been under",
-       "it's only been"
-      ],
-      "examples": [
-       "It's been over half an hour since we ordered.",
-       "It's been over an hour."
-      ],
-      "historicalEvolution": "The present perfect of 'be' turned into a stopwatch."
-     },
-     {
-      "term": "since we ordered",
-      "chinese": "自从我们点了菜",
-      "ipa": "/sɪns wi ˈɔrdɚd/",
-      "originalMeaning": "From the moment the order was placed.",
-      "synonyms": [
-       "since we sat down",
-       "since we got here"
-      ],
-      "antonyms": [
-       "until we ordered"
-      ],
-      "examples": [
-       "It's been forty minutes since we ordered.",
-       "It's been ten minutes since we ordered."
-      ],
-      "historicalEvolution": "Restaurant waits are measured from the order, not the arrival."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɪts bɪn ˈoʊvɚ hæf ən ˈaʊɚ sɪns wi ˈɔrdɚd/",
-     "fastIpa": "/ɪts bɪn ˈoʊvɚ hæf ən ˈaʊɚ sɪns wi ˈɔrdɚd/",
-     "carefulSpeakerGuide": "It's been OVer / HALF an HOUr / since we ORdered",
-     "fastSpeechFeatures": [
-      "Stress counts the time: 'over', 'half an hour', 'ordered'."
-     ],
-     "intonationAndChunking": "It's been over half an hour since we ordered ↘ — the wait, quantified.",
-     "keyDifference": "No heavy reduction; the stopwatch is read aloud."
-    },
-    "naturalSpeechIpa": "/ɪts bɪn ˈoʊvɚ hæf ən ˈaʊɚ sɪns wi ˈɔrdɚd/",
-    "grammar": {
-     "structure": "A present perfect statement with a since-clause: 'It's been over half an hour [since we ordered]'.",
-     "points": [
-      {
-       "label": "Since-clause clock",
-       "excerpt": "since we ordered",
-       "explanation": "'Since' + past-tense clause sets the zero point; the perfect in the main clause measures from it to now."
+      "focus": "over half an hour",
+      "analysis": {
+        "translation": "我们点完菜都过去半个多小时了。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, idiomatic wording in American and British English alike for complaining about a long wait.",
+          "evidence": [
+            "“It's been … since …” is the standard frame for elapsed time.",
+            "“over half an hour” means more than thirty minutes; “more than half an hour” is equally natural.",
+            "“since we ordered” pinpoints the starting moment with the past simple."
+          ]
+        },
+        "terms": [
+          {
+            "term": "it's been ... since",
+            "chinese": "自从……已经过去了……",
+            "ipa": "/ɪts ˈbɪn … ˈsɪns/",
+            "originalMeaning": "A frame for saying how much time has passed after an event; here it measures the wait after ordering.",
+            "synonyms": [
+              "it has been ... since",
+              "... have passed since"
+            ],
+            "antonyms": [],
+            "examples": [
+              "It’s been three years since I last saw my cousins.",
+              "It’s been a while since we talked — how are you?"
+            ],
+            "historicalEvolution": "The present perfect with since for elapsed time is long established; the contraction it's for it has is common in speech."
+          },
+          {
+            "term": "over half an hour",
+            "chinese": "半个多小时",
+            "ipa": "/ˈoʊvər ˈhæf ən ˈaʊər/",
+            "originalMeaning": "More than thirty minutes; here it stresses how long the wait has become.",
+            "synonyms": [
+              "more than half an hour",
+              "upwards of thirty minutes"
+            ],
+            "antonyms": [
+              "under half an hour",
+              "less than half an hour"
+            ],
+            "examples": [
+              "The train was delayed for over half an hour.",
+              "I spent over half an hour looking for parking."
+            ],
+            "historicalEvolution": "“Half an hour” is recorded from Middle English; over meaning “more than” with numbers is long established, despite old style-guide objections."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪts ˈbɪn ˈoʊvər ˈhæf ən ˈaʊər | ˈsɪns wi ˈɔrdərd/",
+          "fastIpa": "/ɪts bɪn ˈoʊvɚ ˈhæfən ˈaʊɚ sɪns wi ˈɔrdɚd/",
+          "carefulSpeakerGuide": "It's been O-ver HALF an HOUR / since we OR-dered.",
+          "fastSpeechFeatures": [
+            "“half an hour”: links into one unit, [ˈhæfənˈaʊɚ].",
+            "“an”: unstressed, reduced to [ən].",
+            "“been”: weak, short [bɪn]."
+          ],
+          "intonationAndChunking": "It's been over HALF an hour / since we ORdered. ↘ — two groups; focus on “half an hour.”",
+          "keyDifference": "Careful speech separates “half,” “an,” “hour”; fluent speech links them into [hæfənaʊɚ]."
+        },
+        "grammar": {
+          "structure": "Main clause “It's been over half an hour” + adverbial clause of time “since we ordered.”",
+          "points": [
+            {
+              "label": "Present perfect with since",
+              "excerpt": "It's been over half an hour since",
+              "explanation": "’s = has; the present perfect measures time up to now, and since marks the starting point."
+            },
+            {
+              "label": "Past simple in a since-clause",
+              "excerpt": "since we ordered",
+              "explanation": "The since-clause names a finished moment in the past, so it takes the past simple, not the present perfect."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a busy casual restaurant: a young woman at a table with empty place settings glances at her wristwatch with mild frustration, her friend across from her looking toward the kitchen; warm evening restaurant lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪts bɪn ˈoʊvɚ ˈhæfən ˈaʊɚ sɪns wi ˈɔrdɚd/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a white cat and a golden retriever sitting at a restaurant table with only water glasses in front of them, a waitress in the background carrying plates to another table, warm bistro light, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "02",
-   "text": "How do I ask without sounding impatient?",
-   "speaker": "猫",
-   "ipa": "/haʊ də aɪ æsk wɪˈðaʊt ˈsaʊndɪŋ ɪmˈpeɪʃənt/",
-   "image": "rednote/live-lep068/02.webp",
-   "sourcePanels": [
-    4,
-    5
-   ],
-   "focus": "sounding impatient",
-   "analysis": {
-    "translation": "我该怎么问，才不会显得不耐烦？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — worrying about 'sounding impatient' is peak American service politeness: the complaint must be wrapped so the asker stays likable.",
-     "evidence": [
-      "'Sound' + adjective judges how one comes across, not how one feels.",
-      "The whole episode is the answer to this meta-question."
-     ]
-    },
-    "terms": [
-     {
-      "term": "sound impatient",
-      "chinese": "听起来不耐烦",
-      "ipa": "/saʊnd ɪmˈpeɪʃənt/",
-      "originalMeaning": "To give the impression of impatience, whatever you actually feel.",
-      "synonyms": [
-       "sound rude",
-       "come across as pushy"
+    {
+      "id": "02",
+      "text": "How do I ask without sounding impatient?",
+      "speaker": "猫",
+      "ipa": "/ˈhaʊ dəwaɪ ˈæsk wɪˈðaʊʔ ˈsaʊndɪn ɪmˈpeɪʃənt/",
+      "image": "rednote/live-lep068/02.webp",
+      "sourcePanels": [
+        4,
+        5
       ],
-      "antonyms": [
-       "sound patient",
-       "sound calm"
-      ],
-      "examples": [
-       "How do I ask without sounding impatient?",
-       "I don't want to sound impatient, but..."
-      ],
-      "historicalEvolution": "From Latin 'impatientem', not bearing — impatience as a load one visibly carries."
-     },
-     {
-      "term": "how do I ask",
-      "chinese": "我该怎么问（开口）",
-      "ipa": "/haʊ du aɪ æsk/",
-      "originalMeaning": "A request for wording, not permission — 'how do I phrase this?'",
-      "synonyms": [
-       "how should I ask",
-       "what do I say"
-      ],
-      "antonyms": [
-       "can I ask"
-      ],
-      "examples": [
-       "How do I ask without sounding impatient?",
-       "How do I ask for a raise?"
-      ],
-      "historicalEvolution": "The meta-question of modern politeness: asking how to ask."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/haʊ du aɪ æsk wɪˈðaʊt ˈsaʊndɪŋ ɪmˈpeɪʃənt/",
-     "fastIpa": "/haʊ də aɪ æsk wɪˈðaʊt ˈsaʊndɪŋ ɪmˈpeɪʃənt/",
-     "carefulSpeakerGuide": "HOW do I ASK / withOUT SOUNDing / imPAtient?",
-     "fastSpeechFeatures": [
-      "'do I' lightens to /də aɪ/.",
-      "Stress on the feared impression — the constraint."
-     ],
-     "intonationAndChunking": "How do I ask without sounding impatient? ↗ — the episode's brief.",
-     "keyDifference": "Fluent delivery shrinks the frame; the worry stays full-size."
-    },
-    "naturalSpeechIpa": "/haʊ də aɪ æsk wɪˈðaʊt ˈsaʊndɪŋ ɪmˈpeɪʃənt/",
-    "grammar": {
-     "structure": "A how-question with a without-phrase: 'How do I ask [without sounding impatient]?'",
-     "points": [
-      {
-       "label": "Without + gerund",
-       "excerpt": "without sounding",
-       "explanation": "The negative gerund names the impression to avoid — the constraint the whole phrasing must satisfy."
+      "focus": "sounding impatient",
+      "analysis": {
+        "translation": "我该怎么问才不会显得不耐烦？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural everywhere. “Without sounding + adjective” is the idiomatic way to worry about how one comes across.",
+          "evidence": [
+            "“sound” + adjective describes the impression one’s words give.",
+            "“without -ing” is the normal pattern after a verb like ask.",
+            "“How do I” is the casual way to ask for advice."
+          ]
+        },
+        "terms": [
+          {
+            "term": "without sounding",
+            "chinese": "又不显得……",
+            "ipa": "/wɪˈðaʊt ˈsaʊndɪŋ/",
+            "originalMeaning": "Without giving the impression of being something through the way one speaks; here the speaker wants to avoid seeming impatient.",
+            "synonyms": [
+              "without coming across as",
+              "without seeming"
+            ],
+            "antonyms": [],
+            "examples": [
+              "How do I ask for a raise without sounding greedy?",
+              "She turned down the offer without sounding ungrateful."
+            ],
+            "historicalEvolution": "Sound as a linking verb meaning “seem from what is heard or said” is recorded from the 1600s."
+          },
+          {
+            "term": "impatient",
+            "chinese": "不耐烦的",
+            "ipa": "/ɪmˈpeɪʃənt/",
+            "originalMeaning": "Annoyed by waiting or delay; here the speaker fears seeming pushy toward the server.",
+            "synonyms": [
+              "pushy",
+              "irritated",
+              "antsy"
+            ],
+            "antonyms": [
+              "patient",
+              "understanding"
+            ],
+            "examples": [
+              "The kids got impatient after an hour in the car.",
+              "I didn’t mean to sound impatient on the phone."
+            ],
+            "historicalEvolution": "From Latin impatiens “not enduring,” entering English via French in the late 1300s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈhaʊ du aɪ ˈæsk wɪˈðaʊt ˈsaʊndɪŋ ɪmˈpeɪʃənt/",
+          "fastIpa": "/ˈhaʊ dəwaɪ ˈæsk wɪˈðaʊʔ ˈsaʊndɪn ɪmˈpeɪʃənt/",
+          "carefulSpeakerGuide": "HOW do I ASK / with-OUT SOUND-ing im-PA-tient?",
+          "fastSpeechFeatures": [
+            "“do I”: “do” weakens to [də] and links with a glide, [dəwaɪ].",
+            "“without sounding”: the /t/ is a glottal stop before /s/, [wɪˈðaʊʔ].",
+            "“sounding”: casual -ing as [ɪn]."
+          ],
+          "intonationAndChunking": "How do I ASK / without sounding imPAtient? ↘ — two groups; focus on “impatient.”",
+          "keyDifference": "Careful speech releases every /t/ and keeps [ɪŋ]; fluent speech uses a glottal stop and [ɪn]."
+        },
+        "grammar": {
+          "structure": "Wh-question “How do I ask” + prepositional phrase with a gerund clause “without sounding impatient.”",
+          "points": [
+            {
+              "label": "Preposition + gerund",
+              "excerpt": "without sounding impatient",
+              "explanation": "After a preposition, the verb takes the -ing form; the implied subject is the same as the main clause (I)."
+            },
+            {
+              "label": "Linking verb + adjective",
+              "excerpt": "sounding impatient",
+              "explanation": "Sound is a linking verb, so it takes an adjective, not an adverb (“impatiently” would be wrong)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot at a restaurant table: a young woman leans toward her friend and whispers with a worried, hesitant expression, glancing at a passing server; warm evening interior lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈhaʊ dəwaɪ ˈæsk wɪˈðaʊʔ ˈsaʊndɪn ɪmˈpeɪʃənt/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a white cat and a golden retriever sitting at a restaurant table with only water glasses in front of them, a waitress in the background carrying plates to another table, warm bistro light, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "03",
-   "text": "I can flag her down when she walks by.",
-   "speaker": "狗",
-   "ipa": "/aɪ kən flæɡ ɚ daʊn wɛn ʃi wɔks baɪ/",
-   "image": "rednote/live-lep068/03.webp",
-   "sourcePanels": [
-    6
-   ],
-   "focus": "flag her down",
-   "analysis": {
-    "translation": "等她走过的时候，我可以招手把她叫住。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'flag someone down' is the standard American phrasal verb for waving down waiters, taxis, and passing cars.",
-     "evidence": [
-      "The plan is timed to her route: 'when she walks by'.",
-      "Offering to do the flagging is the episode's division of labor."
-     ]
-    },
-    "terms": [
-     {
-      "term": "flag someone down",
-      "chinese": "招手把（某人）叫住",
-      "ipa": "/flæɡ ˈsʌmwʌn daʊn/",
-      "originalMeaning": "To signal a moving person or vehicle to stop for you.",
-      "synonyms": [
-       "wave down",
-       "get her attention"
+    {
+      "id": "03",
+      "text": "I can flag her down when she walks by.",
+      "speaker": "狗",
+      "ipa": "/aɪ kən ˈflægɚ ˈdaʊn wɛn ʃi ˈwɔks ˈbaɪ/",
+      "image": "rednote/live-lep068/03.webp",
+      "sourcePanels": [
+        6
       ],
-      "antonyms": [
-       "let her pass"
-      ],
-      "examples": [
-       "I can flag her down when she walks by.",
-       "We flagged down a taxi."
-      ],
-      "historicalEvolution": "From signal flags — waving a flag to stop a train or ship, transferred to hands."
-     },
-     {
-      "term": "walk by",
-      "chinese": "路过；走过",
-      "ipa": "/wɔk baɪ/",
-      "originalMeaning": "To pass a place on foot.",
-      "synonyms": [
-       "pass by",
-       "come by"
-      ],
-      "antonyms": [
-       "stop",
-       "stay"
-      ],
-      "examples": [
-       "She walks by every few minutes.",
-       "A waiter walked by."
-      ],
-      "historicalEvolution": "The particle 'by' marks passing a point — the waiter's route is the opportunity."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪ kæn flæɡ hɚ daʊn wɛn ʃi wɔks baɪ/",
-     "fastIpa": "/aɪ kən flæɡ ɚ daʊn wɛn ʃi wɔks baɪ/",
-     "carefulSpeakerGuide": "I can FLAG her DOWN / when she WALKS BY",
-     "fastSpeechFeatures": [
-      "'can' reduces to /kən/; 'her' to /ɚ/.",
-      "Stress on the signal and the moment."
-     ],
-     "intonationAndChunking": "I can flag her down when she walks by ↘ — plan offered.",
-     "keyDifference": "Fluent delivery trims the pronouns; the flagging stays vivid."
-    },
-    "naturalSpeechIpa": "/aɪ kən flæɡ ɚ daʊn wɛn ʃi wɔks baɪ/",
-    "grammar": {
-     "structure": "A plan statement: 'I can flag her down' + time clause 'when she walks by'.",
-     "points": [
-      {
-       "label": "Separable phrasal verb",
-       "excerpt": "flag her down",
-       "explanation": "The object sits inside the phrasal verb; with pronouns it must: 'flag her down', never 'flag down her'."
+      "focus": "flag her down",
+      "analysis": {
+        "translation": "等她走过来的时候，我可以招手叫住她。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural American wording; “flag down” for getting a server’s or driver’s attention is common in American and British English.",
+          "evidence": [
+            "“flag her down” is the idiomatic phrasal verb for signaling someone to stop.",
+            "The object pronoun goes between flag and down.",
+            "“when she walks by” uses present simple for a future moment."
+          ]
+        },
+        "terms": [
+          {
+            "term": "flag down",
+            "chinese": "招手叫住；拦下",
+            "ipa": "/ˈflæg ˈdaʊn/",
+            "originalMeaning": "To wave at someone, especially a driver or server, to make them stop; literally, to signal with a flag. Here the speaker plans to catch the server.",
+            "synonyms": [
+              "wave down",
+              "get someone's attention",
+              "hail"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We flagged down a cab outside the hotel.",
+              "I tried to flag down the bartender, but he was slammed."
+            ],
+            "historicalEvolution": "From the practice of stopping a train or vehicle by waving a flag, recorded in American English from the late 1800s."
+          },
+          {
+            "term": "walk by",
+            "chinese": "从旁边走过",
+            "ipa": "/ˈwɔk ˈbaɪ/",
+            "originalMeaning": "To pass near someone or something on foot; here the server passing the table.",
+            "synonyms": [
+              "pass by",
+              "go past"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I walk by that bakery every morning.",
+              "He walked right by me without saying hi."
+            ],
+            "historicalEvolution": "By as an adverb meaning “past” is recorded from Old English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪ kæn ˈflæg hɚ ˈdaʊn | wɛn ʃi ˈwɔks ˈbaɪ/",
+          "fastIpa": "/aɪ kən ˈflægɚ ˈdaʊn wɛn ʃi ˈwɔks ˈbaɪ/",
+          "carefulSpeakerGuide": "I can FLAG her DOWN / when she WALKS BY.",
+          "fastSpeechFeatures": [
+            "“flag her”: the /h/ of “her” drops, [flægɚ].",
+            "“can”: unstressed, [kən].",
+            "“walks”: the l is silent, [wɔks]."
+          ],
+          "intonationAndChunking": "I can flag her DOWN / when she walks BY. ↘ — two groups; focus on “down” and “by.”",
+          "keyDifference": "Careful speech keeps the /h/ in “her”; fluent speech drops it so “flag her” sounds like [flægɚ]."
+        },
+        "grammar": {
+          "structure": "Main clause “I can flag her down” + adverbial clause of time “when she walks by.”",
+          "points": [
+            {
+              "label": "Separable phrasal verb with a pronoun object",
+              "excerpt": "flag her down",
+              "explanation": "With a pronoun object, it must go between verb and particle; “flag down her” is wrong."
+            },
+            {
+              "label": "Present simple in a future time clause",
+              "excerpt": "when she walks by",
+              "explanation": "After when, the present simple refers to the future; “when she will walk by” is wrong."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a busy restaurant: a young man at a table raises his hand politely toward a server walking past with a tray, his friend watching; warm evening lighting, other diners blurred in background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ kən ˈflægɚ ˈdaʊn wɛn ʃi ˈwɔks ˈbaɪ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a white cat and a golden retriever sitting at a restaurant table with only water glasses in front of them, a waitress in the background carrying plates to another table, warm bistro light, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "04",
-   "text": "Excuse me.",
-   "speaker": "狗",
-   "ipa": "/ɪkˈskjuz mi/",
-   "image": "rednote/live-lep068/04.webp",
-   "sourcePanels": [
-    8
-   ],
-   "focus": "Excuse me",
-   "analysis": {
-    "translation": "不好意思，打扰一下。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the plain, level 'Excuse me.' is the correct American summons for staff: polite, brief, and paired with a raised hand.",
-     "evidence": [
-      "Level tone here, unlike the challenging rise of the line episode — context tunes the same words.",
-      "It is said as she passes, timed to the flag-down."
-     ]
-    },
-    "terms": [
-     {
-      "term": "excuse me",
-      "chinese": "打扰一下（招呼服务员）",
-      "ipa": "/ɪkˈskjuz mi/",
-      "originalMeaning": "The standard attention formula for staff and strangers.",
-      "synonyms": [
-       "pardon me"
+    {
+      "id": "04",
+      "text": "Excuse me.",
+      "speaker": "狗",
+      "ipa": "/skjuz mi/",
+      "image": "rednote/live-lep068/04.webp",
+      "sourcePanels": [
+        8
       ],
-      "antonyms": [
-       "hey you"
-      ],
-      "examples": [
-       "Excuse me, could you check on our order?",
-       "Excuse me, miss."
-      ],
-      "historicalEvolution": "The formula pre-forgives the interruption it performs."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɪkˈskjuz mi/",
-     "fastIpa": "/ɪkˈskjuz mi/",
-     "carefulSpeakerGuide": "exCUSE me",
-     "fastSpeechFeatures": [
-      "Level, courteous — a tap on the attention."
-     ],
-     "intonationAndChunking": "Excuse me ↘ — staff summoned.",
-     "keyDifference": "Identical in both speeds; politeness is the tune."
-    },
-    "naturalSpeechIpa": "/ɪkˈskjuz mi/",
-    "grammar": {
-     "structure": "A fixed attention formula used as a complete utterance.",
-     "points": [
-      {
-       "label": "Summons formula",
-       "excerpt": "Excuse me.",
-       "explanation": "Two words do the whole job when the hand is raised — the gesture is half the grammar."
+      "focus": "Excuse me",
+      "analysis": {
+        "translation": "不好意思。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — the standard polite way to get someone’s attention, in American English and everywhere else.",
+          "evidence": [
+            "“Excuse me” is the normal opener for interrupting or catching a server.",
+            "It is polite without being apologetic."
+          ]
+        },
+        "terms": [
+          {
+            "term": "excuse me",
+            "chinese": "打扰一下；不好意思",
+            "ipa": "/ɪkˈskjuz mi/",
+            "originalMeaning": "A polite phrase used to get attention, interrupt, or pass someone; here it calls the server over.",
+            "synonyms": [
+              "pardon me",
+              "sorry to bother you"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Excuse me, is this seat taken?",
+              "Excuse me, could you tell me where the restrooms are?"
+            ],
+            "historicalEvolution": "Excuse comes from Latin excusare “free from blame”; “excuse me” as an attention-getter is recorded from the 1600s–1700s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪkˈskjuz ˈmi/",
+          "fastIpa": "/skjuz mi/",
+          "carefulSpeakerGuide": "ex-CUSE me.",
+          "fastSpeechFeatures": [
+            "“Excuse”: the first syllable often nearly disappears in quick speech, [ˈskjuz mi].",
+            "“me”: unstressed, light [mi]."
+          ],
+          "intonationAndChunking": "exCUSE me? ↗ — when calling someone over, a gentle rise invites a response.",
+          "keyDifference": "Careful speech keeps all of [ɪkˈskjuz]; fluent speech may clip it to [skjuz mi]."
+        },
+        "grammar": {
+          "structure": "Imperative fixed expression: verb “Excuse” + object “me.”",
+          "points": [
+            {
+              "label": "Fixed expression",
+              "excerpt": "Excuse me",
+              "explanation": "A set imperative used as an attention-getter; the verb here is pronounced with /z/, unlike the noun excuse with /s/."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a restaurant: a young man at a table raises his hand and smiles politely as a server pauses beside him with a notepad; warm evening interior lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/skjuz mi/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a white cat and a golden retriever sitting at a restaurant table with only water glasses in front of them, a waitress in the background carrying plates to another table, warm bistro light, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "05",
-   "text": "I know the kitchen's probably slammed right now, but we ordered about half an hour ago.",
-   "speaker": "狗",
-   "ipa": "/aɪ noʊ ðə ˈkɪtʃənz ˈprɑbəbli slæmd raɪt naʊ bət wi ˈɔrdɚd əˈbaʊt hæf ən ˈaʊɚ əˈɡoʊ/",
-   "image": "rednote/live-lep068/05.webp",
-   "sourcePanels": [
-    10,
-    11,
-    12
-   ],
-   "focus": "slammed",
-   "analysis": {
-    "translation": "我知道厨房这会儿可能忙不过来，不过我们半小时前就点好菜了。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the model polite complaint: concede the kitchen is 'slammed' (restaurant slang for overwhelmed), then state the fact. 'Slammed' is exactly what American servers say about a crushed kitchen.",
-     "evidence": [
-      "Leading with the kitchen's excuse disarms the server before the complaint lands.",
-      "'About half an hour ago' is precise without being petty."
-     ]
-    },
-    "terms": [
-     {
-      "term": "slammed",
-      "chinese": "忙得不可开交的；爆满的",
-      "ipa": "/slæmd/",
-      "originalMeaning": "Of a restaurant, bar, or kitchen: overwhelmed with orders; also generally swamped.",
-      "synonyms": [
-       "swamped",
-       "buried",
-       "in the weeds (kitchen slang)"
+    {
+      "id": "05",
+      "text": "I know the kitchen's probably slammed right now, but we ordered about half an hour ago.",
+      "speaker": "狗",
+      "ipa": "/aɪ ˈnoʊ ðə ˈkɪtʃənz ˈprɑbli ˈslæmd raɪʔ ˈnaʊ bət wi ˈɔrdɚd əˈbaʊɾ ˈhæfən ˈaʊɚ əˈgoʊ/",
+      "image": "rednote/live-lep068/05.webp",
+      "sourcePanels": [
+        10,
+        11,
+        12
       ],
-      "antonyms": [
-       "dead",
-       "slow"
-      ],
-      "examples": [
-       "The kitchen's slammed tonight.",
-       "We got slammed at lunch."
-      ],
-      "historicalEvolution": "From 'slam' — work hitting like a door; the restaurant sense is late-20th-century American."
-     },
-     {
-      "term": "I know..., but",
-      "chinese": "我知道……，不过……",
-      "ipa": "/aɪ noʊ bʌt/",
-      "originalMeaning": "The concession frame: acknowledge their side, then state yours.",
-      "synonyms": [
-       "I understand..., but",
-       "I get that..., but"
-      ],
-      "antonyms": [
-       "no excuse"
-      ],
-      "examples": [
-       "I know you're busy, but we ordered a while ago.",
-       "I know it's late, but..."
-      ],
-      "historicalEvolution": "The two-beat structure of every well-bred American complaint."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪ noʊ ðə ˈkɪtʃənz ˈprɑbəbli slæmd raɪt naʊ bʌt wi ˈɔrdɚd əˈbaʊt hæf ən ˈaʊɚ əˈɡoʊ/",
-     "fastIpa": "/aɪ noʊ ðə ˈkɪtʃənz ˈprɑbəbli slæmd raɪt naʊ bət wi ˈɔrdɚd əˈbaʊt hæf ən ˈaʊɚ əˈɡoʊ/",
-     "carefulSpeakerGuide": "I KNOW / the KITchen's PRObably SLAMMED right NOW, / but we ORdered / aBOUT HALF an HOUr aGO",
-     "fastSpeechFeatures": [
-      "'but' lightens to /bət/.",
-      "Two big chunks: their excuse, then his fact."
-     ],
-     "intonationAndChunking": "I know the kitchen's probably slammed right now, / but we ordered about half an hour ago ↘ — complaint, pre-softened.",
-     "keyDifference": "Fluent delivery runs the concession quickly and slows for the fact."
-    },
-    "naturalSpeechIpa": "/aɪ noʊ ðə ˈkɪtʃənz ˈprɑbəbli slæmd raɪt naʊ bət wi ˈɔrdɚd əˈbaʊt hæf ən ˈaʊɚ əˈɡoʊ/",
-    "grammar": {
-     "structure": "A compound sentence: concessive clause 'I know the kitchen's probably slammed right now' + contrast clause 'but we ordered about half an hour ago'.",
-     "points": [
-      {
-       "label": "Concession before claim",
-       "excerpt": "I know the kitchen's probably slammed right now",
-       "explanation": "The speaker pays the empathy first; the 'but' clause then spends it on the fact."
-      },
-      {
-       "label": "Hedged certainty",
-       "excerpt": "probably slammed",
-       "explanation": "'Probably' softens the concession — he doesn't know the kitchen, he grants it."
+      "focus": "slammed",
+      "analysis": {
+        "translation": "我知道厨房现在可能忙疯了，但我们大概半小时前就点了。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural, tactful American restaurant talk. “Slammed” meaning extremely busy is characteristically American informal usage, and acknowledging the kitchen first softens the complaint.",
+          "evidence": [
+            "“slammed” is American slang for overwhelmed with work, common in restaurants.",
+            "“I know …, but …” concedes the other side before raising the issue.",
+            "“probably” keeps the assumption polite.",
+            "“about half an hour ago” states the facts without exaggeration."
+          ]
+        },
+        "terms": [
+          {
+            "term": "slammed",
+            "chinese": "忙疯了；忙得不可开交",
+            "ipa": "/slæmd/",
+            "originalMeaning": "Informal: extremely busy, with too much work coming in at once; here the speaker assumes the kitchen has too many orders.",
+            "synonyms": [
+              "swamped",
+              "slammed with orders",
+              "overwhelmed"
+            ],
+            "antonyms": [
+              "dead",
+              "slow",
+              "quiet"
+            ],
+            "examples": [
+              "I can’t talk right now — I’m slammed at work.",
+              "The coffee shop gets slammed every morning around eight."
+            ],
+            "historicalEvolution": "From slam “hit hard,” recorded from the 1600s; the slang sense “very busy” arose in late-20th-century American English, especially in restaurant work."
+          },
+          {
+            "term": "I know ..., but",
+            "chinese": "我知道……，但是……",
+            "ipa": "/aɪ ˈnoʊ … bʌt/",
+            "originalMeaning": "A softening frame that acknowledges the other side’s situation before raising a request or complaint; here it shows understanding before mentioning the wait.",
+            "synonyms": [
+              "I understand ..., but",
+              "I realize ..., but"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I know you’re busy, but could you look at this quickly?",
+              "I know it’s last minute, but can we move the meeting?"
+            ],
+            "historicalEvolution": "A long-standing concessive pattern in English conversation; no specific origin."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪ ˈnoʊ ðə ˈkɪtʃənz ˈprɑbəbli ˈslæmd raɪt ˈnaʊ | bət wi ˈɔrdɚd əˈbaʊt ˈhæf ən ˈaʊər əˈgoʊ/",
+          "fastIpa": "/aɪ ˈnoʊ ðə ˈkɪtʃənz ˈprɑbli ˈslæmd raɪʔ ˈnaʊ bət wi ˈɔrdɚd əˈbaʊɾ ˈhæfən ˈaʊɚ əˈgoʊ/",
+          "carefulSpeakerGuide": "I KNOW the KITCH-en's PROB-ab-ly SLAMMED right NOW, / but we OR-dered a-BOUT HALF an HOUR a-GO.",
+          "fastSpeechFeatures": [
+            "“probably”: shortened to two syllables, [ˈprɑbli].",
+            "“right now”: the /t/ becomes a glottal stop before /n/, [raɪʔ naʊ].",
+            "“about half”: the /t/ flaps or weakens before the vowel-like start, [əˈbaʊɾ hæf] in quick speech.",
+            "“half an hour”: linked into [hæfənaʊɚ]."
+          ],
+          "intonationAndChunking": "I know the kitchen's probably SLAMMED right now, ↗ / but we ordered about half an hour aGO. ↘ — the concession rises, the point falls; focus on “slammed” and “half an hour ago.”",
+          "keyDifference": "Careful speech says “probably” in three syllables and releases each /t/; fluent speech shortens it to [ˈprɑbli] and glottalizes “right.”"
+        },
+        "grammar": {
+          "structure": "Main clause “I know” + complement clause (that omitted) “the kitchen's probably slammed right now,” + coordinator “but” + main clause “we ordered about half an hour ago.”",
+          "points": [
+            {
+              "label": "Contraction of is after a noun",
+              "excerpt": "kitchen's probably slammed",
+              "explanation": "’s = is; slammed is an adjective-like participle describing the kitchen’s state, not a passive action."
+            },
+            {
+              "label": "Concession + but",
+              "excerpt": "I know the kitchen's probably slammed right now, but",
+              "explanation": "The first clause grants the server’s situation, so the second, the complaint, sounds reasonable rather than demanding."
+            },
+            {
+              "label": "Past simple with ago",
+              "excerpt": "ordered about half an hour ago",
+              "explanation": "Ago points to a finished past time, so it takes the past simple, never the present perfect."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a busy restaurant at dinner: a polite young man at a table speaks with an understanding smile to a hurried server, gesturing toward the open kitchen where cooks are rushing; warm evening lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈnoʊ ðə ˈkɪtʃənz ˈprɑbli ˈslæmd raɪʔ ˈnaʊ bət wi ˈɔrdɚd əˈbaʊɾ ˈhæfən ˈaʊɚ əˈgoʊ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a white cat and a golden retriever sitting at a restaurant table with only water glasses in front of them, a waitress in the background carrying plates to another table, warm bistro light, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "06",
-   "text": "Could you check on our order when you get a chance?",
-   "speaker": "狗",
-   "ipa": "/kədʒə tʃɛk ɑn ɑr ˈɔrdɚ wɛn jə ɡɛɾ ə tʃæns/",
-   "image": "rednote/live-lep068/06.webp",
-   "sourcePanels": [
-    13,
-    14
-   ],
-   "focus": "check on our order",
-   "analysis": {
-    "translation": "你方便的时候，能帮我们看看我们的菜做到哪儿了吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Could you check on our order' plus 'when you get a chance' is the gold-standard polite follow-up: a specific ask wrapped in a no-rush clause.",
-     "evidence": [
-      "'Check on' = go see how something is progressing.",
-      "'When you get a chance' formally removes the deadline while keeping the request."
-     ]
-    },
-    "terms": [
-     {
-      "term": "check on",
-      "chinese": "去查看（进展如何）",
-      "ipa": "/tʃɛk ɑn/",
-      "originalMeaning": "To look in on something or someone to see its state.",
-      "synonyms": [
-       "check on the order",
-       "look into"
+    {
+      "id": "06",
+      "text": "Could you check on our order when you get a chance?",
+      "speaker": "狗",
+      "ipa": "/kʊdʒə ˈtʃɛkɑn ɑr ˈɔrdɚ wɛn jə ˈgɛɾə ˈtʃæns/",
+      "image": "rednote/live-lep068/06.webp",
+      "sourcePanels": [
+        13,
+        14
       ],
-      "antonyms": [
-       "ignore",
-       "forget about"
-      ],
-      "examples": [
-       "Could you check on our order?",
-       "Let me check on the kids."
-      ],
-      "historicalEvolution": "From 'check' as inspection — checking on is inspecting with care."
-     },
-     {
-      "term": "when you get a chance",
-      "chinese": "你方便的时候",
-      "ipa": "/wɛn ju ɡɛt ə tʃæns/",
-      "originalMeaning": "Whenever it becomes convenient for you; the universal request-softener.",
-      "synonyms": [
-       "when you have a moment",
-       "no rush"
-      ],
-      "antonyms": [
-       "right now",
-       "immediately"
-      ],
-      "examples": [
-       "Could you check on our order when you get a chance?",
-       "Send it when you get a chance."
-      ],
-      "historicalEvolution": "A chance here is a spare moment — time treated as something that arrives."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/kʊd ju tʃɛk ɑn aʊr ˈɔrdɚ wɛn ju ɡɛt ə tʃæns/",
-     "fastIpa": "/kədʒə tʃɛk ɑn ɑr ˈɔrdɚ wɛn jə ɡɛɾ ə tʃæns/",
-     "carefulSpeakerGuide": "Could you CHECK on our ORder / when you GET a CHANCE?",
-     "fastSpeechFeatures": [
-      "'could you' fuses to /kədʒə/; 'get a' flaps to /ɡɛɾ ə/.",
-      "Stress on the ask, then the softener."
-     ],
-     "intonationAndChunking": "Could you check on our order / when you get a chance? ↗ — the model ask.",
-     "keyDifference": "Fluent delivery glues the frame; the courtesy clause stays intact."
-    },
-    "naturalSpeechIpa": "/kədʒə tʃɛk ɑn ɑr ˈɔrdɚ wɛn jə ɡɛɾ ə tʃæns/",
-    "grammar": {
-     "structure": "A polite request question: 'Could you check on our order' + softening time clause 'when you get a chance'.",
-     "points": [
-      {
-       "label": "Request + release valve",
-       "excerpt": "when you get a chance",
-       "explanation": "The time clause hands the timing to the server — the politeness that makes the request costless to grant."
+      "focus": "check on our order",
+      "analysis": {
+        "translation": "你方便的时候能帮我们看看菜做到哪儿了吗？",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — idiomatic, polite American wording. “When you get a chance” is a characteristically American softener for requests, and “check on our order” is the standard phrase.",
+          "evidence": [
+            "“check on our order” is the usual way to ask a server to find out its status.",
+            "“when you get a chance” is a very common American politeness tag.",
+            "“Could you” keeps the request soft."
+          ]
+        },
+        "terms": [
+          {
+            "term": "check on",
+            "chinese": "查看一下（进度、情况）",
+            "ipa": "/ˈtʃɛk ɑn/",
+            "originalMeaning": "To find out the state or progress of something or someone; here to ask the kitchen how far along the order is.",
+            "synonyms": [
+              "look into",
+              "follow up on",
+              "find out about"
+            ],
+            "antonyms": [
+              "ignore"
+            ],
+            "examples": [
+              "Can you check on the kids? They’re awfully quiet.",
+              "I called to check on the status of my refund."
+            ],
+            "historicalEvolution": "Check comes ultimately from Persian shah via the chess term “check”; the sense “examine, verify” dates from the 1700s–1800s, and check on is 20th-century."
+          },
+          {
+            "term": "when you get a chance",
+            "chinese": "你方便的时候；有空时",
+            "ipa": "/wɛn ju ˈgɛt ə ˈtʃæns/",
+            "originalMeaning": "A polite tag meaning “whenever you have a free moment,” used to make a request sound less urgent.",
+            "synonyms": [
+              "when you have a moment",
+              "whenever you can",
+              "no rush"
+            ],
+            "antonyms": [
+              "right away",
+              "immediately"
+            ],
+            "examples": [
+              "Could you send me that file when you get a chance?",
+              "Give me a call when you get a chance."
+            ],
+            "historicalEvolution": "Chance meaning “opportunity” is recorded from Middle English; the polite tag is common in modern American usage."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/kʊd ju ˈtʃɛk ɑn ˈaʊər ˈɔrdɚ | wɛn ju ˈgɛt ə ˈtʃæns/",
+          "fastIpa": "/kʊdʒə ˈtʃɛkɑn ɑr ˈɔrdɚ wɛn jə ˈgɛɾə ˈtʃæns/",
+          "carefulSpeakerGuide": "Could you CHECK on our OR-der / when you GET a CHANCE?",
+          "fastSpeechFeatures": [
+            "“Could you”: /d/ + /j/ merge into [dʒ], [kʊdʒə].",
+            "“check on”: linked, [tʃɛkɑn].",
+            "“our”: often reduced to [ɑr].",
+            "“get a”: the /t/ flaps, [gɛɾə]."
+          ],
+          "intonationAndChunking": "Could you check on our ORder ↗ / when you get a CHANCE? ↘ — the request rises, the softener falls gently; focus on “order.”",
+          "keyDifference": "Careful speech separates “could you” and “get a”; fluent speech merges them into [kʊdʒə] and [gɛɾə]."
+        },
+        "grammar": {
+          "structure": "Yes/no request: modal “Could” + subject “you” + phrasal verb “check on” + object “our order” + adverbial clause “when you get a chance.”",
+          "points": [
+            {
+              "label": "Modal could for a polite request",
+              "excerpt": "Could you check on",
+              "explanation": "A question with could is a softened request, not a real question about ability."
+            },
+            {
+              "label": "Present simple in a future time clause",
+              "excerpt": "when you get a chance",
+              "explanation": "After when, the present simple refers to a future moment."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a restaurant: a young man at a table speaks politely to a server holding a notepad, one hand gesturing gently toward the kitchen; the server nods attentively; warm evening lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kʊdʒə ˈtʃɛkɑn ɑr ˈɔrdɚ wɛn jə ˈgɛɾə ˈtʃæns/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a white cat and a golden retriever sitting at a restaurant table with only water glasses in front of them, a waitress in the background carrying plates to another table, warm bistro light, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "07",
-   "text": "Let me chase down an update for you.",
-   "speaker": "服务员",
-   "ipa": "/lɛt mi tʃeɪs daʊn ən ˈʌpdeɪt fɚ jə/",
-   "image": "rednote/live-lep068/07.webp",
-   "sourcePanels": [
-    15
-   ],
-   "focus": "chase down an update",
-   "analysis": {
-    "translation": "我去帮你们追问一下最新进展。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'chase down an update' is lively American service language: the server promises to hunt the information, not just 'check'.",
-     "evidence": [
-      "'Chase down' promises effort — the kitchen must be pursued.",
-      "'An update' is the deliverable: news, not the food itself."
-     ]
-    },
-    "terms": [
-     {
-      "term": "chase down",
-      "chinese": "追到；打听到（结果）",
-      "ipa": "/tʃeɪs daʊn/",
-      "originalMeaning": "To pursue something until you obtain it — information, people, paperwork.",
-      "synonyms": [
-       "track down",
-       "hunt down"
+    {
+      "id": "07",
+      "text": "Let me chase down an update for you.",
+      "speaker": "服务员",
+      "ipa": "/ˈlɛmi ˈtʃeɪs ˈdaʊnən ˈʌpdeɪt fɚ jə/",
+      "image": "rednote/live-lep068/07.webp",
+      "sourcePanels": [
+        15
       ],
-      "antonyms": [
-       "wait for",
-       "give up on"
-      ],
-      "examples": [
-       "Let me chase down an update for you.",
-       "I chased down the package for a week."
-      ],
-      "historicalEvolution": "The particle 'down' marks pursuit to the ground — hunting vocabulary in office clothes."
-     },
-     {
-      "term": "an update",
-      "chinese": "最新进展（消息）",
-      "ipa": "/ən ˈʌpdeɪt/",
-      "originalMeaning": "Current information about how something is progressing.",
-      "synonyms": [
-       "a status update",
-       "news"
-      ],
-      "antonyms": [
-       "a guess",
-       "silence"
-      ],
-      "examples": [
-       "Chase down an update for us.",
-       "Any update on our order?"
-      ],
-      "historicalEvolution": "From 'up to date' — the noun for freshness itself."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/lɛt mi tʃeɪs daʊn ən ˈʌpdeɪt fɔr ju/",
-     "fastIpa": "/lɛt mi tʃeɪs daʊn ən ˈʌpdeɪt fɚ jə/",
-     "carefulSpeakerGuide": "LET me / CHASE DOWN an UPdate / for you",
-     "fastSpeechFeatures": [
-      "'for' reduces to /fɚ/; 'you' to /jə/.",
-      "Stress on the hunt and its object."
-     ],
-     "intonationAndChunking": "Let me chase down an update for you ↘ — errand accepted.",
-     "keyDifference": "Fluent delivery lightens the beneficiary; the effort stays loud."
-    },
-    "naturalSpeechIpa": "/lɛt mi tʃeɪs daʊn ən ˈʌpdeɪt fɚ jə/",
-    "grammar": {
-     "structure": "An offer formula: 'Let me chase down an update for you' — 'let me' volunteering the speaker.",
-     "points": [
-      {
-       "label": "Volunteering 'let me'",
-       "excerpt": "Let me",
-       "explanation": "'Let me' + verb is how service staff accept a task in one breath — no 'I will' needed."
+      "focus": "chase down an update",
+      "analysis": {
+        "translation": "我去帮您问问进度。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes, with a note — “chase down” is American (British says “chase up”), and the line is understandable, but “chase down an update” sounds office-like for a server. Most American servers would say “Let me go check on that for you.”",
+          "evidence": [
+            "“chase down” meaning track down information is American usage; Britain prefers “chase up.”",
+            "“an update” is office vocabulary; servers usually say “check on that.”",
+            "“Let me … for you” is a standard service offer."
+          ]
+        },
+        "terms": [
+          {
+            "term": "chase down",
+            "chinese": "追查；去催问",
+            "ipa": "/ˈtʃeɪs ˈdaʊn/",
+            "originalMeaning": "To track down or pursue something until you get it, such as information or a person; literally, to run after and catch. Here the server will go find out about the order.",
+            "synonyms": [
+              "track down",
+              "follow up on",
+              "check on"
+            ],
+            "antonyms": [
+              "let slide",
+              "drop"
+            ],
+            "examples": [
+              "I spent all morning chasing down a missing invoice.",
+              "Let me chase down the right person and get back to you."
+            ],
+            "historicalEvolution": "Chase comes from Old French chacier “to hunt”; the figurative American sense “track down information” developed in the 20th century."
+          },
+          {
+            "term": "let me ... for you",
+            "chinese": "我来帮您……",
+            "ipa": "/ˈlɛt mi … fɔr ju/",
+            "originalMeaning": "A service phrase offering to do something on the customer’s behalf.",
+            "synonyms": [
+              "I'll ... for you",
+              "allow me to"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Let me grab you a fresh fork.",
+              "Let me look that up for you."
+            ],
+            "historicalEvolution": "Let me as an offer is long established in English; the “for you” tag is typical of customer-service talk."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈlɛt mi ˈtʃeɪs ˈdaʊn ən ˈʌpˌdeɪt fɔr ju/",
+          "fastIpa": "/ˈlɛmi ˈtʃeɪs ˈdaʊnən ˈʌpdeɪt fɚ jə/",
+          "carefulSpeakerGuide": "Let me CHASE DOWN an UP-date for you.",
+          "fastSpeechFeatures": [
+            "“Let me”: the /t/ drops before /m/, [lɛmi].",
+            "“down an”: the /n/ links to “an,” [daʊnən].",
+            "“for you”: both words weaken, [fɚ jə]."
+          ],
+          "intonationAndChunking": "Let me chase down an UPdate for you. ↘ — one group; focus on “update.”",
+          "keyDifference": "Careful speech keeps the /t/ in “let”; fluent speech says [lɛmi] and reduces “for you” to [fɚ jə]."
+        },
+        "grammar": {
+          "structure": "Imperative “Let” + object “me” + bare infinitive phrase “chase down an update” + benefactive phrase “for you.”",
+          "points": [
+            {
+              "label": "Let me + bare infinitive",
+              "excerpt": "Let me chase down",
+              "explanation": "Let takes an object and a bare infinitive (no “to”); “Let me” offers to do something."
+            },
+            {
+              "label": "Phrasal verb + object",
+              "excerpt": "chase down an update",
+              "explanation": "With a noun object, the particle can come before or after it: “chase down an update” or “chase an update down.”"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a restaurant: a friendly server nods reassuringly at a table of two customers and turns toward the kitchen doors, notepad in hand; warm evening lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlɛmi ˈtʃeɪs ˈdaʊnən ˈʌpdeɪt fɚ jə/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a white cat and a golden retriever sitting at a restaurant table with only water glasses in front of them, a waitress in the background carrying plates to another table, warm bistro light, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "08",
-   "text": "Sorry about the wait.",
-   "speaker": "服务员",
-   "ipa": "/ˈsɑri əˈbaʊt ðə weɪt/",
-   "image": "rednote/live-lep068/08.webp",
-   "sourcePanels": [
-    17
-   ],
-   "focus": "Sorry about the wait",
-   "analysis": {
-    "translation": "不好意思，让你们久等了。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Sorry about the wait' is the fixed American apology for any delay, from restaurants to phone queues.",
-     "evidence": [
-      "'The wait' names the delay as a thing endured.",
-      "It precedes the explanation — apology first, facts second."
-     ]
-    },
-    "terms": [
-     {
-      "term": "sorry about the wait",
-      "chinese": "不好意思，让你们久等了",
-      "ipa": "/ˈsɑri əˈbaʊt ðə weɪt/",
-      "originalMeaning": "The standard apology for making someone wait.",
-      "synonyms": [
-       "sorry for the delay",
-       "thanks for waiting"
+    {
+      "id": "08",
+      "text": "Sorry about the wait.",
+      "speaker": "服务员",
+      "ipa": "/ˈsɑri əˈbaʊʔ ðə ˈweɪt/",
+      "image": "rednote/live-lep068/08.webp",
+      "sourcePanels": [
+        17
       ],
-      "antonyms": [
-       "no apology"
-      ],
-      "examples": [
-       "Sorry about the wait — your table is ready.",
-       "Sorry about the wait, the kitchen is slammed."
-      ],
-      "historicalEvolution": "The formula pairs with its twin 'Thanks for your patience' — the two halves of delay etiquette."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈsɑri əˈbaʊt ðə weɪt/",
-     "fastIpa": "/ˈsɑri əˈbaʊt ðə weɪt/",
-     "carefulSpeakerGuide": "SORry / aBOUT the WAIT",
-     "fastSpeechFeatures": [
-      "Even stress — routine sincerity."
-     ],
-     "intonationAndChunking": "Sorry about the wait ↘ — apology delivered.",
-     "keyDifference": "No reduction; the formula is spoken whole."
-    },
-    "naturalSpeechIpa": "/ˈsɑri əˈbaʊt ðə weɪt/",
-    "grammar": {
-     "structure": "A fixed apology phrase: 'Sorry about' + the noun 'the wait'.",
-     "points": [
-      {
-       "label": "Apology frame",
-       "excerpt": "Sorry about the wait",
-       "explanation": "The frame takes any mishap noun — the wait, the mix-up, the noise — and apologizes for the category."
+      "focus": "Sorry about the wait",
+      "analysis": {
+        "translation": "抱歉让你们久等了。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a standard, natural apology for a delay in American and British English.",
+          "evidence": [
+            "“Sorry about the wait” is the usual casual apology in restaurants.",
+            "“Sorry for the wait” is equally common."
+          ]
+        },
+        "terms": [
+          {
+            "term": "sorry about the wait",
+            "chinese": "抱歉久等了",
+            "ipa": "/ˈsɑri əˈbaʊt ðə ˈweɪt/",
+            "originalMeaning": "A fixed apology for keeping someone waiting; here the server apologizes for the slow food.",
+            "synonyms": [
+              "sorry for the wait",
+              "thanks for waiting",
+              "sorry to keep you waiting"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Sorry about the wait — we’re short-staffed today.",
+              "“Sorry about the wait.” “No worries, we just sat down.”"
+            ],
+            "historicalEvolution": "Wait as a noun meaning “period of waiting” is recorded from the 1500s; the apology is a modern service formula."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈsɑri əˈbaʊt ðə ˈweɪt/",
+          "fastIpa": "/ˈsɑri əˈbaʊʔ ðə ˈweɪt/",
+          "carefulSpeakerGuide": "SOR-ry a-BOUT the WAIT.",
+          "fastSpeechFeatures": [
+            "“about the”: the /t/ becomes a glottal stop before /ð/, [əˈbaʊʔ ðə].",
+            "“wait”: final /t/ is often unreleased, [weɪt̚]."
+          ],
+          "intonationAndChunking": "SORry about the WAIT. ↘ — one group; stress on “sorry” and “wait.”",
+          "keyDifference": "Careful speech releases the /t/ of “about”; fluent speech replaces it with a glottal stop."
+        },
+        "grammar": {
+          "structure": "Elliptical clause: [I'm] + adjective “Sorry” + prepositional phrase “about the wait.”",
+          "points": [
+            {
+              "label": "Ellipsis of the subject and verb",
+              "excerpt": "Sorry about the wait",
+              "explanation": "“I’m” is dropped, as is normal in casual apologies."
+            },
+            {
+              "label": "Sorry about/for + noun",
+              "excerpt": "about the wait",
+              "explanation": "Sorry takes about or for before the thing apologized for; “wait” is a noun here."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a busy restaurant: a server returns to a table of two diners with an apologetic smile and a slight bow of the head, hand on her chest; warm evening lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɑri əˈbaʊʔ ðə ˈweɪt/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a white cat and a golden retriever sitting at a restaurant table with only water glasses in front of them, a waitress in the background carrying plates to another table, warm bistro light, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "09",
-   "text": "The kitchen's slammed tonight, and one of your dishes got held up.",
-   "speaker": "服务员",
-   "ipa": "/ðə ˈkɪtʃənz slæmd təˈnaɪt ən wʌn əv jɚ ˈdɪʃəz ɡɑt hɛld ʌp/",
-   "image": "rednote/live-lep068/09.webp",
-   "sourcePanels": [
-    18,
-    19
-   ],
-   "focus": "got held up",
-   "analysis": {
-    "translation": "今晚厨房忙翻了，你们有一道菜被耽搁了。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'got held up' is the standard passive for delays of dishes, flights, and people; the explanation names a cause without naming a culprit.",
-     "evidence": [
-      "'Got' + past participle is the spoken American passive.",
-      "One dish is singled out — the rest of the order is implicitly fine."
-     ]
-    },
-    "terms": [
-     {
-      "term": "get held up",
-      "chinese": "被耽搁；被拖住",
-      "ipa": "/ɡɛt hɛld ʌp/",
-      "originalMeaning": "To be delayed by circumstances.",
-      "synonyms": [
-       "be delayed",
-       "get stuck"
+    {
+      "id": "09",
+      "text": "The kitchen's slammed tonight, and one of your dishes got held up.",
+      "speaker": "服务员",
+      "ipa": "/ðə ˈkɪtʃənz ˈslæmd təˈnaɪt ən ˈwʌnə jɚ ˈdɪʃɪz gɑɾ ˈhɛldʌp/",
+      "image": "rednote/live-lep068/09.webp",
+      "sourcePanels": [
+        18,
+        19
       ],
-      "antonyms": [
-       "arrive on time",
-       "sail through"
-      ],
-      "examples": [
-       "One of your dishes got held up.",
-       "I got held up at work."
-      ],
-      "historicalEvolution": "From 'hold up' as robbery — a holdup stops you; the delay sense kept the stopping, dropped the gun."
-     },
-     {
-      "term": "slammed tonight",
-      "chinese": "今晚忙翻了",
-      "ipa": "/slæmd təˈnaɪt/",
-      "originalMeaning": "The kitchen's state this evening, offered as the explanation.",
-      "synonyms": [
-       "packed tonight",
-       "crazy tonight"
-      ],
-      "antonyms": [
-       "dead tonight"
-      ],
-      "examples": [
-       "The kitchen's slammed tonight.",
-       "We're slammed tonight, sorry."
-      ],
-      "historicalEvolution": "The restaurant sense again — here it does explanatory duty."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ðə ˈkɪtʃənz slæmd təˈnaɪt ənd wʌn əv jʊr ˈdɪʃəz ɡɑt hɛld ʌp/",
-     "fastIpa": "/ðə ˈkɪtʃənz slæmd təˈnaɪt ən wʌn əv jɚ ˈdɪʃəz ɡɑt hɛld ʌp/",
-     "carefulSpeakerGuide": "The KITchen's SLAMMED toNIGHT, / and ONE of your DISHes / got HELD UP",
-     "fastSpeechFeatures": [
-      "'and' reduces to /ən/.",
-      "Cause first, casualty second — explanation order."
-     ],
-     "intonationAndChunking": "The kitchen's slammed tonight, / and one of your dishes got held up ↘ — account given.",
-     "keyDifference": "Fluent delivery runs the coordination light; the delay lands on 'held up'."
-    },
-    "naturalSpeechIpa": "/ðə ˈkɪtʃənz slæmd təˈnaɪt ən wʌn əv jɚ ˈdɪʃəz ɡɑt hɛld ʌp/",
-    "grammar": {
-     "structure": "Two coordinated clauses: 'The kitchen's slammed tonight' + 'one of your dishes got held up'.",
-     "points": [
-      {
-       "label": "Get-passive",
-       "excerpt": "got held up",
-       "explanation": "'Got' + participle is the everyday passive for mishaps; it assigns no agent, which is why service English loves it."
+      "focus": "got held up",
+      "analysis": {
+        "translation": "今晚厨房忙疯了，你们有道菜给耽搁了。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural American restaurant talk: “slammed” for very busy is American slang, and “got held up” is the casual way to say delayed.",
+          "evidence": [
+            "“The kitchen's slammed” is common American service-industry slang.",
+            "“got held up” is an everyday get-passive meaning was delayed.",
+            "“one of your dishes” blames a single item, not the whole order."
+          ]
+        },
+        "terms": [
+          {
+            "term": "slammed",
+            "chinese": "忙疯了",
+            "ipa": "/slæmd/",
+            "originalMeaning": "Informal: extremely busy; here it explains why the kitchen is behind.",
+            "synonyms": [
+              "swamped",
+              "overwhelmed",
+              "busy"
+            ],
+            "antonyms": [
+              "slow",
+              "dead",
+              "quiet"
+            ],
+            "examples": [
+              "We were slammed all weekend with the holiday rush.",
+              "Sorry I didn’t reply — I’ve been slammed."
+            ],
+            "historicalEvolution": "From slam “hit hard”; the “very busy” sense is late-20th-century American slang, common in restaurants."
+          },
+          {
+            "term": "get held up",
+            "chinese": "被耽搁；被拖延",
+            "ipa": "/ˈgɛt ˈhɛld ˈʌp/",
+            "originalMeaning": "To be delayed by something; here one dish is late coming out of the kitchen.",
+            "synonyms": [
+              "be delayed",
+              "get stuck",
+              "run late"
+            ],
+            "antonyms": [
+              "go smoothly",
+              "come out on time"
+            ],
+            "examples": [
+              "Sorry I’m late — I got held up in traffic.",
+              "The shipment got held up at customs."
+            ],
+            "historicalEvolution": "Hold up meaning “delay, stop” is recorded from the 1800s; it also means “rob,” a separate American sense."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ðə ˈkɪtʃənz ˈslæmd təˈnaɪt | ənd ˈwʌn əv jɔr ˈdɪʃɪz gɑt ˈhɛld ˈʌp/",
+          "fastIpa": "/ðə ˈkɪtʃənz ˈslæmd təˈnaɪt ən ˈwʌnə jɚ ˈdɪʃɪz gɑɾ ˈhɛldʌp/",
+          "carefulSpeakerGuide": "The KITCH-en's SLAMMED to-NIGHT, / and ONE of your DISH-es got HELD UP.",
+          "fastSpeechFeatures": [
+            "“one of your”: “of” drops to [ə], [wʌnə jɚ].",
+            "“got held”: the /t/ is flapped or glottal before /h/, [gɑɾ hɛld]~[gɑʔ hɛld].",
+            "“held up”: the /d/ links into “up,” [hɛldʌp]."
+          ],
+          "intonationAndChunking": "The kitchen's SLAMMED tonight, ↗ / and one of your dishes got held UP. ↘ — two groups; focus on “slammed” and “held up.”",
+          "keyDifference": "Careful speech pronounces “of” and “and” fully; fluent speech reduces them to [ə] and [ən] and links “held up.”"
+        },
+        "grammar": {
+          "structure": "Main clause “The kitchen's slammed tonight,” + coordinator “and” + main clause “one of your dishes got held up.”",
+          "points": [
+            {
+              "label": "Get-passive",
+              "excerpt": "got held up",
+              "explanation": "Get + past participle forms a casual passive, often for something unplanned or unwelcome; “was held up” is more neutral."
+            },
+            {
+              "label": "One of + plural noun",
+              "excerpt": "one of your dishes",
+              "explanation": "“One of” needs a plural noun, but the verb agrees with “one,” so it is singular."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a restaurant: a server stands at a table explaining apologetically to two diners, while behind her the open kitchen is crowded with cooks rushing over sizzling pans; warm evening lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈkɪtʃənz ˈslæmd təˈnaɪt ən ˈwʌnə jɚ ˈdɪʃɪz gɑɾ ˈhɛldʌp/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a white cat and a golden retriever sitting at a restaurant table with only water glasses in front of them, a waitress in the background carrying plates to another table, warm bistro light, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "10",
-   "text": "Do you have an estimate for how much longer it'll be?",
-   "speaker": "狗",
-   "ipa": "/də jə hæv ən ˈɛstəmət fɚ haʊ mʌtʃ ˈlɔŋɡɚ ɪɾəl bi/",
-   "image": "rednote/live-lep068/10.webp",
-   "sourcePanels": [
-    20,
-    21
-   ],
-   "focus": "have an estimate",
-   "analysis": {
-    "translation": "你能估一下大概还要多久吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — asking for 'an estimate' is the polite American way to demand a time without demanding the food; it asks for information, not miracles.",
-     "evidence": [
-      "The noun 'estimate' makes the request professional, not impatient.",
-      "'How much longer it'll be' embeds the time question inside the request."
-     ]
-    },
-    "terms": [
-     {
-      "term": "an estimate",
-      "chinese": "一个估计；大概（时间）",
-      "ipa": "/ən ˈɛstəmət/",
-      "originalMeaning": "An approximate figure offered in good faith.",
-      "synonyms": [
-       "a rough idea",
-       "a ballpark"
+    {
+      "id": "10",
+      "text": "Do you have an estimate for how much longer it'll be?",
+      "speaker": "狗",
+      "ipa": "/dʒə ˈhæv ən ˈɛstəmət fɚ ˈhaʊ mʌtʃ ˈlɔŋgɚ ˈɪɾəl bi/",
+      "image": "rednote/live-lep068/10.webp",
+      "sourcePanels": [
+        20,
+        21
       ],
-      "antonyms": [
-       "an exact time",
-       "a promise"
-      ],
-      "examples": [
-       "Do you have an estimate for how much longer it'll be?",
-       "Can you give me an estimate?"
-      ],
-      "historicalEvolution": "From Latin 'aestimare', to appraise — an estimate is an appraisal of the future."
-     },
-     {
-      "term": "how much longer it'll be",
-      "chinese": "还要多久（才会好）",
-      "ipa": "/haʊ mʌtʃ ˈlɔŋɡɚ ɪtəl bi/",
-      "originalMeaning": "The remaining time until something is ready.",
-      "synonyms": [
-       "how long it'll take"
-      ],
-      "antonyms": [
-       "how long it's been"
-      ],
-      "examples": [
-       "How much longer it'll be is anyone's guess.",
-       "Do you know how much longer it'll be?"
-      ],
-      "historicalEvolution": "The embedded question keeps statement order: 'how much longer it'll be', not 'will it be'."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/du ju hæv ən ˈɛstəmət fɔr haʊ mʌtʃ ˈlɔŋɡɚ ɪtəl bi/",
-     "fastIpa": "/də jə hæv ən ˈɛstəmət fɚ haʊ mʌtʃ ˈlɔŋɡɚ ɪɾəl bi/",
-     "carefulSpeakerGuide": "Do you HAVE an EStimate / for HOW much LONGer / it'll BE?",
-     "fastSpeechFeatures": [
-      "'do you' lightens to /də jə/; 'it'll' flaps to /ɪɾəl/.",
-      "Stress on the estimate and the duration."
-     ],
-     "intonationAndChunking": "Do you have an estimate for how much longer it'll be? ↗ — a time, requested politely.",
-     "keyDifference": "Fluent delivery fuses the small words; the ask stays precise."
-    },
-    "naturalSpeechIpa": "/də jə hæv ən ˈɛstəmət fɚ haʊ mʌtʃ ˈlɔŋɡɚ ɪɾəl bi/",
-    "grammar": {
-     "structure": "A yes–no question with an embedded question: 'Do you have an estimate [for how much longer it'll be]?'",
-     "points": [
-      {
-       "label": "Embedded question order",
-       "excerpt": "how much longer it'll be",
-       "explanation": "Inside another sentence, the question flattens to statement order — subject 'it' before the verb 'll be'."
+      "focus": "have an estimate",
+      "analysis": {
+        "translation": "大概还要多久，你心里有数吗？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural and polite, if a bit formal for a restaurant. Many Americans would say “Any idea how much longer it’ll be?”",
+          "evidence": [
+            "“an estimate for” is correct but sounds slightly businesslike here.",
+            "“how much longer it'll be” is the idiomatic way to ask about remaining wait time.",
+            "“Any idea how much longer?” is the more casual American option."
+          ]
+        },
+        "terms": [
+          {
+            "term": "have an estimate",
+            "chinese": "有个估计；大概知道",
+            "ipa": "/ˈhæv ən ˈɛstəmət/",
+            "originalMeaning": "To have an approximate figure for time, cost or amount; here the customer asks for a rough wait time.",
+            "synonyms": [
+              "have a rough idea",
+              "have a ballpark"
+            ],
+            "antonyms": [
+              "have no idea"
+            ],
+            "examples": [
+              "Do you have an estimate for when the repairs will be done?",
+              "The contractor didn’t have an estimate yet."
+            ],
+            "historicalEvolution": "Estimate comes from Latin aestimare “to value”; the noun sense “approximate calculation” is recorded from the 1500s–1600s."
+          },
+          {
+            "term": "how much longer",
+            "chinese": "还要多久",
+            "ipa": "/ˈhaʊ ˈmʌtʃ ˈlɔŋgər/",
+            "originalMeaning": "Asking how much additional time remains before something happens; here before the dish arrives.",
+            "synonyms": [
+              "how long until",
+              "how much more time"
+            ],
+            "antonyms": [],
+            "examples": [
+              "How much longer until we get there?",
+              "How much longer do you need on the report?"
+            ],
+            "historicalEvolution": "Long for duration and much as a degree modifier of comparatives are both long established in English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/du ju ˈhæv ən ˈɛstəmət fɔr ˈhaʊ ˈmʌtʃ ˈlɔŋgər ˈɪtəl bi/",
+          "fastIpa": "/dʒə ˈhæv ən ˈɛstəmət fɚ ˈhaʊ mʌtʃ ˈlɔŋgɚ ˈɪɾəl bi/",
+          "carefulSpeakerGuide": "Do you HAVE an ES-ti-mate / for how much LON-ger it'll BE?",
+          "fastSpeechFeatures": [
+            "“Do you”: merges to [dʒə] in casual speech.",
+            "“it'll”: the /t/ flaps, [ˈɪɾəl].",
+            "“for”: weakens to [fɚ].",
+            "“have an”: linked, [hævən]."
+          ],
+          "intonationAndChunking": "Do you have an ESTimate ↗ / for how much LONGer it'll be? ↗ — a rising yes/no question; focus on “longer.”",
+          "keyDifference": "Careful speech says “Do you” and “it will” clearly; fluent speech gives [dʒə] and a flapped [ɪɾəl]."
+        },
+        "grammar": {
+          "structure": "Yes/no question “Do you have an estimate” + prepositional phrase “for” + embedded wh-clause “how much longer it'll be.”",
+          "points": [
+            {
+              "label": "Embedded question word order",
+              "excerpt": "how much longer it'll be",
+              "explanation": "Inside a larger sentence, the wh-clause uses statement order (it’ll be), not question order (will it be)."
+            },
+            {
+              "label": "Much + comparative",
+              "excerpt": "much longer",
+              "explanation": "Much modifies the comparative longer; “how much longer” asks for the additional amount of time."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a restaurant: a young man looks up politely at a server standing by the table, open palm raised in a questioning gesture; the server glances back toward the kitchen; warm evening lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dʒə ˈhæv ən ˈɛstəmət fɚ ˈhaʊ mʌtʃ ˈlɔŋgɚ ˈɪɾəl bi/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a white cat and a golden retriever sitting at a restaurant table with only water glasses in front of them, a waitress in the background carrying plates to another table, warm bistro light, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "11",
-   "text": "It should be about five more minutes.",
-   "speaker": "服务员",
-   "ipa": "/ɪt ʃəd bi əˈbaʊt faɪv mɔr ˈmɪnəts/",
-   "image": "rednote/live-lep068/11.webp",
-   "sourcePanels": [
-    22
-   ],
-   "focus": "five more minutes",
-   "analysis": {
-    "translation": "应该再有五分钟左右就好。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'It should be about five more minutes' is the standard hedged ETA: 'should' plus 'about' doubles the softness every diner learns to decode.",
-     "evidence": [
-      "Veteran diners hear 'five more minutes' as a genre, not a measurement.",
-      "'More' counts from now, not from the order."
-     ]
-    },
-    "terms": [
-     {
-      "term": "five more minutes",
-      "chinese": "再有五分钟",
-      "ipa": "/faɪv mɔr ˈmɪnəts/",
-      "originalMeaning": "The classic short-ETA unit of restaurants and parents.",
-      "synonyms": [
-       "a few more minutes"
+    {
+      "id": "11",
+      "text": "It should be about five more minutes.",
+      "speaker": "服务员",
+      "ipa": "/ɪʔ ʃəd bi əˈbaʊʔ ˈfaɪv mɔr ˈmɪnəts/",
+      "image": "rednote/live-lep068/11.webp",
+      "sourcePanels": [
+        22
       ],
-      "antonyms": [
-       "an hour more"
-      ],
-      "examples": [
-       "It should be about five more minutes.",
-       "Five more minutes, I promise."
-      ],
-      "historicalEvolution": "The restaurant five minutes is a social unit, elastic by design."
-     },
-     {
-      "term": "should be about",
-      "chinese": "应该大概是……",
-      "ipa": "/ʃʊd bi əˈbaʊt/",
-      "originalMeaning": "A double hedge: expectation ('should') plus approximation ('about').",
-      "synonyms": [
-       "will be around",
-       "might be about"
-      ],
-      "antonyms": [
-       "will definitely be"
-      ],
-      "examples": [
-       "It should be about five more minutes.",
-       "It should be about ready."
-      ],
-      "historicalEvolution": "Two hedges stacked is the native grammar of estimates."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɪt ʃʊd bi əˈbaʊt faɪv mɔr ˈmɪnəts/",
-     "fastIpa": "/ɪt ʃəd bi əˈbaʊt faɪv mɔr ˈmɪnəts/",
-     "carefulSpeakerGuide": "It SHOULD be / aBOUT FIVE MORE MINutes",
-     "fastSpeechFeatures": [
-      "'should' reduces to /ʃəd/.",
-      "Stress on the number — the part everyone remembers."
-     ],
-     "intonationAndChunking": "It should be about five more minutes ↘ — ETA issued.",
-     "keyDifference": "Fluent delivery clips the hedges; the five minutes ring out."
-    },
-    "naturalSpeechIpa": "/ɪt ʃəd bi əˈbaʊt faɪv mɔr ˈmɪnəts/",
-    "grammar": {
-     "structure": "A hedged prediction: 'It should be about five more minutes' — modal + approximation + duration.",
-     "points": [
-      {
-       "label": "Double hedge",
-       "excerpt": "should be about",
-       "explanation": "Neither word commits: 'should' expects, 'about' approximates — the ETA is armored against being wrong."
+      "focus": "five more minutes",
+      "analysis": {
+        "translation": "应该再过五分钟左右就好。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; the standard way for a server to give a cautious time estimate.",
+          "evidence": [
+            "“should” expresses a reasonable expectation without a firm promise.",
+            "“about five more minutes” is the idiomatic way to give remaining time."
+          ]
+        },
+        "terms": [
+          {
+            "term": "five more minutes",
+            "chinese": "再五分钟",
+            "ipa": "/ˈfaɪv ˈmɔr ˈmɪnəts/",
+            "originalMeaning": "Five additional minutes on top of the time already passed; here the expected remaining wait.",
+            "synonyms": [
+              "another five minutes",
+              "five minutes or so"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Just five more minutes and I’ll be ready.",
+              "The cookies need five more minutes in the oven."
+            ],
+            "historicalEvolution": "More after a number meaning “additional” is long established in English."
+          },
+          {
+            "term": "should",
+            "chinese": "应该（会）",
+            "ipa": "/ʃʊd/",
+            "originalMeaning": "A modal expressing what is likely or expected; here the server’s best guess, not a guarantee.",
+            "synonyms": [
+              "ought to",
+              "will probably"
+            ],
+            "antonyms": [
+              "shouldn't",
+              "won't"
+            ],
+            "examples": [
+              "The package should arrive by Friday.",
+              "It should stop raining by the afternoon."
+            ],
+            "historicalEvolution": "Should is the past form of Old English sculan “owe, must”; its sense of probability developed in Middle English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪt ʃʊd ˈbi əˈbaʊt ˈfaɪv ˈmɔr ˈmɪnəts/",
+          "fastIpa": "/ɪʔ ʃəd bi əˈbaʊʔ ˈfaɪv mɔr ˈmɪnəts/",
+          "carefulSpeakerGuide": "It should BE a-BOUT FIVE MORE MIN-utes.",
+          "fastSpeechFeatures": [
+            "“It should”: the /t/ becomes a glottal stop before /ʃ/, [ɪʔ ʃəd].",
+            "“should”: weak form [ʃəd].",
+            "“about five”: glottal /t/ before /f/, [əˈbaʊʔ faɪv]."
+          ],
+          "intonationAndChunking": "It should be about FIVE more minutes. ↘ — one group; focus on “five.”",
+          "keyDifference": "Careful speech releases each /t/; fluent speech uses glottal stops and weak [ʃəd]."
+        },
+        "grammar": {
+          "structure": "Main clause: subject “It” + modal “should” + verb “be” + time phrase “about five more minutes.”",
+          "points": [
+            {
+              "label": "Modal should for expectation",
+              "excerpt": "It should be",
+              "explanation": "Should here means “I expect,” not obligation; it hedges the estimate."
+            },
+            {
+              "label": "Number + more + noun",
+              "excerpt": "five more minutes",
+              "explanation": "“More” follows the number to mean additional; “more five minutes” is wrong."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a restaurant: a server holds up five fingers with a reassuring smile to two diners at a table; warm evening interior lighting, kitchen doors blurred behind. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪʔ ʃəd bi əˈbaʊʔ ˈfaɪv mɔr ˈmɪnəts/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a white cat and a golden retriever sitting at a restaurant table with only water glasses in front of them, a waitress in the background carrying plates to another table, warm bistro light, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "12",
-   "text": "We appreciate your patience.",
-   "speaker": "服务员",
-   "ipa": "/wi əˈpriʃieɪtʃɚ ˈpeɪʃəns/",
-   "image": "rednote/live-lep068/12.webp",
-   "sourcePanels": [
-    23
-   ],
-   "focus": "appreciate your patience",
-   "analysis": {
-    "translation": "感谢你们的耐心等候。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'We appreciate your patience' is the institutional thank-you of American service, printed on signs and said by every airline, clinic, and restaurant.",
-     "evidence": [
-      "'We' is the house speaking.",
-      "It thanks the virtue (patience) rather than the fact of waiting."
-     ]
-    },
-    "terms": [
-     {
-      "term": "appreciate your patience",
-      "chinese": "感谢您的耐心",
-      "ipa": "/əˈpriʃieɪt jʊr ˈpeɪʃəns/",
-      "originalMeaning": "The formal service thank-you for waiting without complaint.",
-      "synonyms": [
-       "thank you for your patience",
-       "thanks for waiting"
+    {
+      "id": "12",
+      "text": "We appreciate your patience.",
+      "speaker": "服务员",
+      "ipa": "/wi əˈpriʃieɪtʃɚ ˈpeɪʃəns/",
+      "image": "rednote/live-lep068/12.webp",
+      "sourcePanels": [
+        23
       ],
-      "antonyms": [
-       "sorry about the wait (its pair)"
-      ],
-      "examples": [
-       "We appreciate your patience.",
-       "Thank you, we appreciate your patience."
-      ],
-      "historicalEvolution": "From Latin 'appretiare', to set a price — appreciation as valuing what the waiting cost."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/wi əˈpriʃieɪt jʊr ˈpeɪʃəns/",
-     "fastIpa": "/wi əˈpriʃieɪtʃɚ ˈpeɪʃəns/",
-     "carefulSpeakerGuide": "We apPREciate / your PAtience",
-     "fastSpeechFeatures": [
-      "'appreciate your' fuses to /əˈpriʃieɪtʃɚ/.",
-      "Measured stress — the formula is recited, not improvised."
-     ],
-     "intonationAndChunking": "We appreciate your patience ↘ — thanks, officially.",
-     "keyDifference": "Fluent delivery glides the formula; careful delivery gives it ceremony."
-    },
-    "naturalSpeechIpa": "/wi əˈpriʃieɪtʃɚ ˈpeɪʃəns/",
-    "grammar": {
-     "structure": "An institutional statement: 'We appreciate your patience' — plural 'we' of the establishment.",
-     "points": [
-      {
-       "label": "Institutional we",
-       "excerpt": "We appreciate",
-       "explanation": "The speaker vanishes into the house; gratitude becomes policy, which is why it pairs with 'sorry about the wait'."
+      "focus": "appreciate your patience",
+      "analysis": {
+        "translation": "感谢你们的耐心等待。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — a standard American customer-service formula, heard in restaurants, stores and recorded messages; slightly formal but natural from staff.",
+          "evidence": [
+            "“We appreciate your patience” is a stock American service phrase.",
+            "“appreciate” is a more formal “thank you for.”",
+            "Using “we” speaks for the whole restaurant."
+          ]
+        },
+        "terms": [
+          {
+            "term": "appreciate your patience",
+            "chinese": "感谢您的耐心",
+            "ipa": "/əˈpriʃiˌeɪt jɔr ˈpeɪʃəns/",
+            "originalMeaning": "A polite formula thanking customers for waiting without complaining; here the server thanks the diners for waiting.",
+            "synonyms": [
+              "thanks for your patience",
+              "thanks for waiting"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We appreciate your patience while we fix the system.",
+              "Thanks so much — I really appreciate your patience."
+            ],
+            "historicalEvolution": "Appreciate comes from Late Latin appretiare “to set a price on”; the sense “be grateful for” developed in the 1700s–1800s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/wi əˈpriʃiˌeɪt jɔr ˈpeɪʃəns/",
+          "fastIpa": "/wi əˈpriʃieɪtʃɚ ˈpeɪʃəns/",
+          "carefulSpeakerGuide": "We ap-PRE-ci-ate your PA-tience.",
+          "fastSpeechFeatures": [
+            "“appreciate your”: /t/ + /j/ merge into [tʃ], [əˈpriʃieɪtʃɚ].",
+            "“your”: weakens to [jɚ]."
+          ],
+          "intonationAndChunking": "We apPREciate your PAtience. ↘ — one group; focus on “patience.”",
+          "keyDifference": "Careful speech separates “appreciate” and “your”; fluent speech merges /t j/ into [tʃ]."
+        },
+        "grammar": {
+          "structure": "Main clause: subject “We” + verb “appreciate” + object “your patience.”",
+          "points": [
+            {
+              "label": "Appreciate + noun object",
+              "excerpt": "appreciate your patience",
+              "explanation": "Appreciate needs a direct object; “We appreciate” alone or “appreciate for” is wrong."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a restaurant: a server places a basket of warm bread on a table and smiles gratefully at two diners; soft warm evening lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wi əˈpriʃieɪtʃɚ ˈpeɪʃəns/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a white cat and a golden retriever sitting at a restaurant table with only water glasses in front of them, a waitress in the background carrying plates to another table, warm bistro light, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "13",
-   "text": "It's on the house.",
-   "speaker": "服务员",
-   "ipa": "/ɪts ɑn ðə haʊs/",
-   "image": "rednote/live-lep068/13.webp",
-   "sourcePanels": [
-    24
-   ],
-   "focus": "on the house",
-   "analysis": {
-    "translation": "这份（面包）是店里免费送的。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'on the house' is the fixed American idiom for a free item paid by the establishment, the classic apology gift.",
-     "evidence": [
-      "The 'house' is the business itself.",
-      "It arrives with the bread basket — compensation in kind."
-     ]
-    },
-    "terms": [
-     {
-      "term": "on the house",
-      "chinese": "店家请客；免费赠送",
-      "ipa": "/ɑn ðə haʊs/",
-      "originalMeaning": "Free, at the establishment's expense.",
-      "synonyms": [
-       "free",
-       "complimentary",
-       "on us"
+    {
+      "id": "13",
+      "text": "It's on the house.",
+      "speaker": "服务员",
+      "ipa": "/ɪtsɑn ðə ˈhaʊs/",
+      "image": "rednote/live-lep068/13.webp",
+      "sourcePanels": [
+        24
       ],
-      "antonyms": [
-       "on your tab",
-       "charged"
-      ],
-      "examples": [
-       "It's on the house.",
-       "Drinks are on the house tonight."
-      ],
-      "historicalEvolution": "American from the early 1900s — the 'house' (saloon, then restaurant) absorbs the cost."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɪts ɑn ðə haʊs/",
-     "fastIpa": "/ɪts ɑn ðə haʊs/",
-     "carefulSpeakerGuide": "It's ON the HOUSE",
-     "fastSpeechFeatures": [
-      "Stress on the idiom's ends — free, from them."
-     ],
-     "intonationAndChunking": "It's on the house ↘ — compensation served.",
-     "keyDifference": "No reduction; good news is enunciated."
-    },
-    "naturalSpeechIpa": "/ɪts ɑn ðə haʊs/",
-    "grammar": {
-     "structure": "An idiom statement: 'It is on the house' — the price lands on the establishment.",
-     "points": [
-      {
-       "label": "Fixed idiom",
-       "excerpt": "on the house",
-       "explanation": "The phrase is unchangeable: not 'by the house' or 'from the house' — idioms are memorized wholes."
+      "focus": "on the house",
+      "analysis": {
+        "translation": "这个免费送你们。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a well-known idiom for something given free by a restaurant or bar, used in American and British English.",
+          "evidence": [
+            "“on the house” means paid for by the business.",
+            "“It's” points to the bread being set down."
+          ]
+        },
+        "terms": [
+          {
+            "term": "on the house",
+            "chinese": "免费；店家请客",
+            "ipa": "/ɑn ðə ˈhaʊs/",
+            "originalMeaning": "Given free by the restaurant, bar or business; literally, charged to the house (the establishment). Here the bread is a free apology.",
+            "synonyms": [
+              "free",
+              "complimentary",
+              "on us"
+            ],
+            "antonyms": [
+              "on the bill",
+              "extra"
+            ],
+            "examples": [
+              "The bartender said our second round was on the house.",
+              "Dessert’s on the house since it’s your birthday."
+            ],
+            "historicalEvolution": "From “house” meaning an inn or tavern; “on the house” is recorded in the late 1800s, probably American."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪts ɑn ðə ˈhaʊs/",
+          "fastIpa": "/ɪtsɑn ðə ˈhaʊs/",
+          "carefulSpeakerGuide": "It's on the HOUSE.",
+          "fastSpeechFeatures": [
+            "“It's on”: the /s/ links into “on,” [ɪtsɑn].",
+            "“the”: weak [ðə]."
+          ],
+          "intonationAndChunking": "It's on the HOUSE. ↘ — one group; focus on “house.”",
+          "keyDifference": "Careful speech separates “it’s” and “on”; fluent speech links them so stress lands only on “house.”"
+        },
+        "grammar": {
+          "structure": "Main clause: subject “It” + linking verb “’s” + prepositional phrase “on the house.”",
+          "points": [
+            {
+              "label": "Idiomatic prepositional phrase",
+              "excerpt": "on the house",
+              "explanation": "Works like an adjective after be, meaning free; the article “the” is fixed and can’t be dropped."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up in a restaurant: a server sets a basket of warm bread on the table and waves off payment with a friendly smile, the two diners looking pleasantly surprised; warm evening lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪtsɑn ðə ˈhaʊs/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a white cat and a golden retriever sitting at a restaurant table with only water glasses in front of them, a waitress in the background carrying plates to another table, warm bistro light, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "14",
-   "text": "Oh, that's really nice of you.",
-   "speaker": "狗",
-   "ipa": "/oʊ ðæts ˈrɪli naɪs əv jə/",
-   "image": "rednote/live-lep068/14.webp",
-   "sourcePanels": [
-    25
-   ],
-   "focus": "nice of you",
-   "analysis": {
-    "translation": "啊，那真是太谢谢你了。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'That's really nice of you' is the standard American thank-you for an unexpected kindness, crediting the person's character, not just the act.",
-     "evidence": [
-      "The 'of you' construction judges the giver: nice of you, kind of you, sweet of you.",
-      "'Oh' marks the pleasant surprise of the free bread."
-     ]
-    },
-    "terms": [
-     {
-      "term": "nice of you",
-      "chinese": "你真是好心；太感谢你了",
-      "ipa": "/naɪs əv ju/",
-      "originalMeaning": "Kind of you — praise aimed at the person behind the act.",
-      "synonyms": [
-       "kind of you",
-       "sweet of you"
+    {
+      "id": "14",
+      "text": "Oh, that's really nice of you.",
+      "speaker": "狗",
+      "ipa": "/oʊ ðæts ˈrili ˈnaɪsəvjə/",
+      "image": "rednote/live-lep068/14.webp",
+      "sourcePanels": [
+        25
       ],
-      "antonyms": [
-       "nice for you (different: lucky you)"
-      ],
-      "examples": [
-       "Oh, that's really nice of you.",
-       "It was nice of you to bring bread."
-      ],
-      "historicalEvolution": "The 'of' construction (adjective + of + person) is English's character-judgment frame."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/oʊ ðæts ˈrɪli naɪs əv ju/",
-     "fastIpa": "/oʊ ðæts ˈrɪli naɪs əv jə/",
-     "carefulSpeakerGuide": "OH, / that's REALly NICE of you",
-     "fastSpeechFeatures": [
-      "'of you' lightens to /əv jə/.",
-      "Stress swells on 'really nice' — gratitude measured."
-     ],
-     "intonationAndChunking": "Oh, that's really nice of you ↘ — thanks, warmly.",
-     "keyDifference": "Fluent delivery shrinks the frame; the warmth stays."
-    },
-    "naturalSpeechIpa": "/oʊ ðæts ˈrɪli naɪs əv jə/",
-    "grammar": {
-     "structure": "A gratitude statement: 'That's really nice of you' — adjective-of-person construction.",
-     "points": [
-      {
-       "label": "Character adjective + of",
-       "excerpt": "nice of you",
-       "explanation": "'Nice of you' praises who she is; 'nice for you' would praise her luck — one preposition flips the meaning."
+      "focus": "nice of you",
+      "analysis": {
+        "translation": "哦，你们真贴心。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — the natural, warm way to thank someone for a kind gesture, in American English and elsewhere.",
+          "evidence": [
+            "“That's really nice of you” is a standard thank-you for a kind act.",
+            "“Oh,” shows pleasant surprise.",
+            "Americans also say “That’s so nice of you.”"
+          ]
+        },
+        "terms": [
+          {
+            "term": "nice of you",
+            "chinese": "你真好；你们真贴心",
+            "ipa": "/ˈnaɪs əv ju/",
+            "originalMeaning": "Used in “That’s nice of you” to thank someone for a kind act; here the free bread.",
+            "synonyms": [
+              "kind of you",
+              "sweet of you",
+              "thoughtful of you"
+            ],
+            "antonyms": [
+              "rude of you"
+            ],
+            "examples": [
+              "That’s so nice of you to drive me to the airport.",
+              "It was really nice of them to send flowers."
+            ],
+            "historicalEvolution": "Nice once meant “foolish” (from Latin nescius “ignorant”); the sense “kind, pleasant” developed by the 1700s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈoʊ | ðæts ˈrili ˈnaɪs əv ju/",
+          "fastIpa": "/oʊ ðæts ˈrili ˈnaɪsəvjə/",
+          "carefulSpeakerGuide": "OH, / that's REAL-ly NICE of you.",
+          "fastSpeechFeatures": [
+            "“nice of you”: linked into one unit, [naɪsəvjə].",
+            "“of”: weak [əv]; “you”: weak [jə]."
+          ],
+          "intonationAndChunking": "OH, ↗ / that's really NICE of you. ↘ — surprised rise, then a fall; focus on “nice.”",
+          "keyDifference": "Careful speech says “of you” fully; fluent speech runs “nice of you” together as [naɪsəvjə]."
+        },
+        "grammar": {
+          "structure": "Interjection “Oh,” + main clause “that's really nice” + prepositional phrase “of you.”",
+          "points": [
+            {
+              "label": "Adjective + of + person",
+              "excerpt": "nice of you",
+              "explanation": "With adjectives judging behavior (nice, kind, rude), “of” introduces the person who acted; “nice for you” would mean good for you."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a restaurant: a young man smiles warmly and places his hand on his chest in thanks as a server sets down a free bread basket, his friend smiling too; warm evening lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊ ðæts ˈrili ˈnaɪsəvjə/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a white cat and a golden retriever sitting at a restaurant table with only water glasses in front of them, a waitress in the background carrying plates to another table, warm bistro light, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "15",
-   "text": "Next time, I'll ask instead of staring at the kitchen door.",
-   "speaker": "猫",
-   "ipa": "/nɛkst taɪm aɪl æsk ɪnˈstɛd əv ˈstɛrɪŋ ət ðə ˈkɪtʃən dɔr/",
-   "image": "rednote/live-lep068/15.webp",
-   "sourcePanels": [
-    27,
-    28
-   ],
-   "focus": "instead of staring",
-   "analysis": {
-    "translation": "下次我就直接开口问，不一直盯着厨房门了。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the episode's moral in one line: 'I'll ask instead of staring' converts a half-hour of silent suffering into a policy for next time.",
-     "evidence": [
-      "'Next time' opens the lesson-learned frame.",
-      "'Instead of' + gerund contrasts the new plan with the old behavior."
-     ]
-    },
-    "terms": [
-     {
-      "term": "instead of",
-      "chinese": "而不是；代替",
-      "ipa": "/ɪnˈstɛd əv/",
-      "originalMeaning": "In place of — followed by a noun or gerund.",
-      "synonyms": [
-       "rather than",
-       "in place of"
+    {
+      "id": "15",
+      "text": "Next time, I'll ask instead of staring at the kitchen door.",
+      "speaker": "猫",
+      "ipa": "/ˈnɛks ˈtaɪm ɑl ˈæsk ɪnˈstɛɾəv ˈstɛrɪŋ əʔ ðə ˈkɪtʃən ˈdɔr/",
+      "image": "rednote/live-lep068/15.webp",
+      "sourcePanels": [
+        27,
+        28
       ],
-      "antonyms": [
-       "as well as",
-       "in addition to"
-      ],
-      "examples": [
-       "I'll ask instead of staring at the kitchen door.",
-       "Text instead of calling."
-      ],
-      "historicalEvolution": "From 'in stead' — 'stead' is the old word for place (as in 'homestead')."
-     },
-     {
-      "term": "stare at",
-      "chinese": "一直盯着看",
-      "ipa": "/stɛr æt/",
-      "originalMeaning": "To look fixedly, often rudely or anxiously.",
-      "synonyms": [
-       "glare at",
-       "watch"
-      ],
-      "antonyms": [
-       "glance at",
-       "ignore"
-      ],
-      "examples": [
-       "Staring at the kitchen door won't help.",
-       "Don't stare at your phone."
-      ],
-      "historicalEvolution": "Old English 'starian', to look with fixed eyes — the anxiety is ancient."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/nɛkst taɪm aɪl æsk ɪnˈstɛd əv ˈstɛrɪŋ æt ðə ˈkɪtʃən dɔr/",
-     "fastIpa": "/nɛkst taɪm aɪl æsk ɪnˈstɛd əv ˈstɛrɪŋ ət ðə ˈkɪtʃən dɔr/",
-     "carefulSpeakerGuide": "NEXT time, / I'll ASK / inSTEAD of STARing / at the KITchen DOOR",
-     "fastSpeechFeatures": [
-      "'at' reduces to /ət/.",
-      "Stress marches: resolution, action, rejected habit."
-     ],
-     "intonationAndChunking": "Next time, I'll ask instead of staring at the kitchen door ↘ — lesson filed.",
-     "keyDifference": "Fluent delivery trims the small words; the resolve stays heavy."
-    },
-    "naturalSpeechIpa": "/nɛkst taɪm aɪl æsk ɪnˈstɛd əv ˈstɛrɪŋ ət ðə ˈkɪtʃən dɔr/",
-    "grammar": {
-     "structure": "A resolution statement: time frame 'Next time' + 'I'll ask' + contrast phrase 'instead of staring at the kitchen door'.",
-     "points": [
-      {
-       "label": "Instead-of contrast",
-       "excerpt": "instead of staring",
-       "explanation": "The gerund after 'instead of' names the rejected behavior — the sentence is a before/after photo of the speaker."
+      "focus": "instead of staring",
+      "analysis": {
+        "translation": "下次我直接开口问，不再一直盯着厨房门了。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural and idiomatic everywhere; “instead of + -ing” is the normal way to contrast a better action with a worse one.",
+          "evidence": [
+            "“Next time, I'll” states a resolution for the future.",
+            "“instead of staring” contrasts the new behavior with the old one.",
+            "“staring at the kitchen door” describes silent, anxious watching."
+          ]
+        },
+        "terms": [
+          {
+            "term": "instead of",
+            "chinese": "而不是；代替",
+            "ipa": "/ɪnˈstɛd əv/",
+            "originalMeaning": "In place of; used to contrast what one does with an alternative. Here asking replaces silent waiting.",
+            "synonyms": [
+              "rather than",
+              "in place of"
+            ],
+            "antonyms": [
+              "as well as",
+              "along with"
+            ],
+            "examples": [
+              "Let’s walk instead of taking an Uber.",
+              "I had a salad instead of fries."
+            ],
+            "historicalEvolution": "From “in stead of,” literally “in the place of,” using Old English stede “place”; written as one word from the 1600s."
+          },
+          {
+            "term": "stare at",
+            "chinese": "盯着看",
+            "ipa": "/ˈstɛr æt/",
+            "originalMeaning": "To look at something fixedly for a long time; here watching the kitchen door, hoping the food appears.",
+            "synonyms": [
+              "gaze at",
+              "fixate on",
+              "eye"
+            ],
+            "antonyms": [
+              "glance at",
+              "ignore"
+            ],
+            "examples": [
+              "I stared at the screen for an hour and wrote nothing.",
+              "It’s rude to stare at people on the subway."
+            ],
+            "historicalEvolution": "Stare comes from Old English starian “to gaze fixedly.”"
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈnɛkst ˈtaɪm | aɪl ˈæsk ɪnˈstɛd əv ˈstɛrɪŋ ət ðə ˈkɪtʃən ˈdɔr/",
+          "fastIpa": "/ˈnɛks ˈtaɪm ɑl ˈæsk ɪnˈstɛɾəv ˈstɛrɪŋ əʔ ðə ˈkɪtʃən ˈdɔr/",
+          "carefulSpeakerGuide": "NEXT TIME, / I'll ASK / in-STEAD of STAR-ing at the KITCH-en DOOR.",
+          "fastSpeechFeatures": [
+            "“Next time”: the /t/ of “next” drops before /t/, [nɛks taɪm].",
+            "“instead of”: the /d/ flaps before the vowel, [ɪnˈstɛɾəv].",
+            "“at the”: the /t/ becomes a glottal stop before /ð/, [əʔ ðə]."
+          ],
+          "intonationAndChunking": "NEXT time, ↗ / I'll ASK / instead of STARing at the kitchen door. ↘ — three groups; contrastive focus on “ask” and “staring.”",
+          "keyDifference": "Careful speech keeps the /t/ in “next” and the /d/ in “instead”; fluent speech drops one and flaps the other."
+        },
+        "grammar": {
+          "structure": "Fronted time adverbial “Next time,” + main clause “I'll ask” + prepositional phrase with a gerund “instead of staring at the kitchen door.”",
+          "points": [
+            {
+              "label": "Will for a resolution",
+              "excerpt": "I'll ask",
+              "explanation": "Will here expresses a decision or promise about future behavior."
+            },
+            {
+              "label": "Preposition + gerund",
+              "excerpt": "instead of staring",
+              "explanation": "“Of” is a preposition, so the verb after it takes -ing; “instead of stare” is wrong."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a restaurant: a young woman at a table laughs sheepishly while her friend grins, both glancing toward the swinging kitchen door as a server comes out with plates; warm evening lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈnɛks ˈtaɪm ɑl ˈæsk ɪnˈstɛɾəv ˈstɛrɪŋ əʔ ðə ˈkɪtʃən ˈdɔr/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a white cat and a golden retriever sitting at a restaurant table with only water glasses in front of them, a waitress in the background carrying plates to another table, warm bistro light, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "16",
-   "text": "Because the door was starting to look nervous.",
-   "speaker": "狗",
-   "ipa": "/bɪˈkɔz ðə dɔr wəz ˈstɑrɾɪŋ tə lʊk ˈnɝvəs/",
-   "image": "rednote/live-lep068/16.webp",
-   "sourcePanels": [
-    29
-   ],
-   "focus": "look nervous",
-   "analysis": {
-    "translation": "因为那扇门都快被你盯得紧张了。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — a joke built on transferred anxiety: the door 'looks nervous' because the cat stared at it so long. The humor is dry American teasing between friends.",
-     "evidence": [
-      "The because-clause answers an unstated 'why' — the punchline needs no setup repeated.",
-      "Personifying the door lets him tease without accusing."
-     ]
-    },
-    "terms": [
-     {
-      "term": "look nervous",
-      "chinese": "看起来很紧张",
-      "ipa": "/lʊk ˈnɝvəs/",
-      "originalMeaning": "To appear anxious; here, absurdly, of a door.",
-      "synonyms": [
-       "seem nervous",
-       "look tense"
+    {
+      "id": "16",
+      "text": "Because the door was starting to look nervous.",
+      "speaker": "狗",
+      "ipa": "/kəz ðə ˈdɔr wəz ˈstɑrɾɪŋ tə ˈlʊk ˈnɝvəs/",
+      "image": "rednote/live-lep068/16.webp",
+      "sourcePanels": [
+        29
       ],
-      "antonyms": [
-       "look calm",
-       "look relaxed"
-      ],
-      "examples": [
-       "The door was starting to look nervous.",
-       "You look nervous."
-      ],
-      "historicalEvolution": "The joke works by moving a human adjective onto furniture — deadpan personification."
-     },
-     {
-      "term": "starting to",
-      "chinese": "开始变得……",
-      "ipa": "/ˈstɑrtɪŋ tə/",
-      "originalMeaning": "Beginning to enter a state; the inchoative frame.",
-      "synonyms": [
-       "beginning to",
-       "getting"
-      ],
-      "antonyms": [
-       "stopping",
-       "already"
-      ],
-      "examples": [
-       "The door was starting to look nervous.",
-       "It's starting to rain."
-      ],
-      "historicalEvolution": "The gradual-onset frame is how English narrates slow changes — including jokes."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/bɪˈkɔz ðə dɔr wəz ˈstɑrtɪŋ tə lʊk ˈnɝvəs/",
-     "fastIpa": "/bɪˈkɔz ðə dɔr wəz ˈstɑrɾɪŋ tə lʊk ˈnɝvəs/",
-     "carefulSpeakerGuide": "beCAUSE / the DOOR / was STARTing to look / NERVous",
-     "fastSpeechFeatures": [
-      "'starting' flaps to /ˈstɑrɾɪŋ/.",
-      "Deadpan stress — the absurd noun phrase gets no special emphasis."
-     ],
-     "intonationAndChunking": "Because the door was starting to look nervous ↘ — punchline, deadpan.",
-     "keyDifference": "Fluent delivery keeps the joke dry; exaggerating would kill it."
-    },
-    "naturalSpeechIpa": "/bɪˈkɔz ðə dɔr wəz ˈstɑrɾɪŋ tə lʊk ˈnɝvəs/",
-    "grammar": {
-     "structure": "A because-clause standing alone as a punchline: 'Because the door was starting to look nervous' — the main clause lives in the previous speaker's line.",
-     "points": [
-      {
-       "label": "Split-sentence joke",
-       "excerpt": "Because",
-       "explanation": "The dog completes the cat's sentence with a because-clause — grammar shared across speakers, the rhythm of banter."
+      "focus": "look nervous",
+      "analysis": {
+        "translation": "因为那扇门都快被你盯得紧张了。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural as a playful retort. Starting a reply with “Because” as a fragment is normal in conversation, and personifying the door is ordinary humorous exaggeration.",
+          "evidence": [
+            "A “Because …” fragment answering the previous line is common in casual speech.",
+            "“was starting to” shows a change in progress.",
+            "“look nervous” uses look as a linking verb with an adjective."
+          ]
+        },
+        "terms": [
+          {
+            "term": "start to look",
+            "chinese": "开始显得……",
+            "ipa": "/ˈstɑrt tə ˈlʊk/",
+            "originalMeaning": "To begin to appear a certain way; here the door, jokingly, begins to seem nervous under the constant staring.",
+            "synonyms": [
+              "begin to seem",
+              "start looking"
+            ],
+            "antonyms": [],
+            "examples": [
+              "After three hours of hiking, the kids were starting to look tired.",
+              "The plan is starting to look pretty good."
+            ],
+            "historicalEvolution": "Look as a linking verb meaning “appear” is recorded from Middle English."
+          },
+          {
+            "term": "nervous",
+            "chinese": "紧张的",
+            "ipa": "/ˈnɝvəs/",
+            "originalMeaning": "Worried and tense; here applied playfully to an object, as if it felt watched.",
+            "synonyms": [
+              "anxious",
+              "uneasy",
+              "jittery"
+            ],
+            "antonyms": [
+              "calm",
+              "relaxed"
+            ],
+            "examples": [
+              "I always get nervous before giving a presentation.",
+              "The dog gets nervous during thunderstorms."
+            ],
+            "historicalEvolution": "Nervous meant “sinewy, strong” in late Middle English; the sense “easily agitated” developed in the 1700s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/bɪˈkʌz ðə ˈdɔr wəz ˈstɑrtɪŋ tə ˈlʊk ˈnɝvəs/",
+          "fastIpa": "/kəz ðə ˈdɔr wəz ˈstɑrɾɪŋ tə ˈlʊk ˈnɝvəs/",
+          "carefulSpeakerGuide": "Be-CAUSE the DOOR was START-ing to LOOK NER-vous.",
+          "fastSpeechFeatures": [
+            "“Because”: casually clipped to [kəz].",
+            "“starting”: the /t/ after /r/ flaps, [ˈstɑrɾɪŋ].",
+            "“was,” “to”: weak forms [wəz], [tə]."
+          ],
+          "intonationAndChunking": "Because the DOOR / was starting to look NERvous. ↘ — two groups; focus on “door” and “nervous.”",
+          "keyDifference": "Careful speech says the full [bɪˈkʌz]; fluent speech clips it to [kəz] and flaps “starting.”"
+        },
+        "grammar": {
+          "structure": "Subordinate clause used alone as a reply: “Because” + subject “the door” + past progressive “was starting” + infinitive “to look nervous.”",
+          "points": [
+            {
+              "label": "Because-clause as a standalone reply",
+              "excerpt": "Because the door",
+              "explanation": "In conversation, a because-clause can attach to the previous speaker’s sentence, giving a reason for it; in formal writing it would be a fragment."
+            },
+            {
+              "label": "Past progressive of start + to-infinitive",
+              "excerpt": "was starting to look nervous",
+              "explanation": "The progressive shows a change that was underway; “look” is a linking verb, so it takes the adjective “nervous.”"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a restaurant: a young man grins teasingly at his friend, who covers her face in embarrassment, as a server pushes through the swinging kitchen door with their plates; warm evening lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kəz ðə ˈdɔr wəz ˈstɑrɾɪŋ tə ˈlʊk ˈnɝvəs/"
       }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo of a white cat and a golden retriever sitting at a restaurant table with only water glasses in front of them, a waitress in the background carrying plates to another table, warm bistro light, medium shot, no readable text, no logos."
-   }
-  }
- ]
+    }
+  ]
 }

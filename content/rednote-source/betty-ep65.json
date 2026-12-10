@@ -13,7 +13,7 @@
       "id": "01",
       "text": "Oh, literally a lightning strike!",
       "speaker": "Betty",
-      "ipa": "/oʊ ˈlɪɾərəli ə ˈlaɪtnɪŋ straɪk/",
+      "ipa": "/oʊ ˈlɪɾɚəliə ˈlaɪʔnɪŋ ˌstraɪk/",
       "image": "rednote/betty-ep65/01.webp",
       "sourcePanels": [
         3,
@@ -21,82 +21,90 @@
       ],
       "focus": "lightning strike",
       "analysis": {
-        "translation": "哦，简直就像被雷劈了一样！",
+        "translation": "哎哟，简直是被雷劈了！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — an exclamatory fragment built on the standard American hyperbole: a static shock inflated into a “lightning strike,” with “literally” thrown in as the (technically inaccurate, universally used) intensifier. The caption shows two utterances on two lines at once — this one and “Cut it out!” — and they are carded separately. The video’s Chinese gloss mangles the structure, turning the lightning into a subject that “cuts” something.",
+          "status": "shared",
+          "explanation": "Yes — natural as an exaggerated reaction; \"literally\" used as an intensifier for something not literally true is very common in casual American (and British) speech, though some careful speakers object to it.",
           "evidence": [
-            "“Literally” as a pure intensifier for a figurative claim is everyday American usage, whatever style guides say.",
-            "“Lightning strike” is the fixed noun phrase for a bolt hitting something."
+            "\"literally\" here means \"really, totally,\" not \"in fact\": it was a static shock, not lightning.",
+            "The verbless exclamation (\"literally a lightning strike!\") is normal in a sudden reaction.",
+            "A slightly more common American phrasing is \"That was like getting struck by lightning!\""
           ]
         },
         "terms": [
           {
-            "term": "lightning strike",
-            "chinese": "雷击；闪电击中",
-            "ipa": "/ˈlaɪtnɪŋ straɪk/",
-            "originalMeaning": "A lightning bolt hitting a person, tree, or building. Applied to a doorknob static shock, it is comic inflation — the smallest electric event described with the vocabulary of the largest one.",
+            "term": "literally (intensifier)",
+            "chinese": "简直；真的是",
+            "ipa": "/ˈlɪɾɚəli/",
+            "originalMeaning": "Originally \"in the exact, non-figurative sense\"; in casual speech it is often an intensifier for exaggeration, as here, where a static shock is called a lightning strike.",
             "synonyms": [
-              "a bolt of lightning (the flash itself)"
+              "totally",
+              "basically",
+              "practically"
             ],
             "antonyms": [
-              "a static shock (what actually happened)"
+              "figuratively",
+              "sort of"
             ],
             "examples": [
-              "The lightning strike knocked out power to the whole street.",
-              "Surviving a lightning strike is rare."
+              "I literally ran all the way to the station.",
+              "This line is literally taking forever."
             ],
-            "historicalEvolution": "“Lightning” is the Middle English lightening, “a making light” — the sky flashing; “strike” names the hit, and the compound became standard in the age of weather reporting."
+            "historicalEvolution": "From Latin \"littera\" (letter), \"literally\" meant \"word for word\" from the 16th century; the intensifying use for non-literal statements is recorded since the late 18th century and has become very common, though still criticized."
           },
           {
-            "term": "literally",
-            "chinese": "真的；简直（夸张强调）",
-            "ipa": "/ˈlɪtərəli/",
-            "originalMeaning": "Strictly, “word for word, actually.” In modern American speech it doubles as an intensifier for figurative claims — “literally a lightning strike” means “as good as.” Purists object; everyone understands. Betty means the shock felt enormous, not that weather occurred indoors.",
+            "term": "lightning strike",
+            "chinese": "雷击；被雷劈",
+            "ipa": "/ˈlaɪtnɪŋ ˌstraɪk/",
+            "originalMeaning": "A bolt of lightning hitting something; here, an exaggeration for a sharp static shock.",
             "synonyms": [
-              "actually",
-              "truly",
-              "in every way that matters"
+              "lightning bolt",
+              "bolt from the blue"
             ],
-            "antonyms": [
-              "figuratively (the strict opposite)"
-            ],
+            "antonyms": [],
             "examples": [
-              "I was literally shaking after the espresso.",
-              "The line at the DMV was literally endless."
+              "A lightning strike knocked out the power on our street.",
+              "The old oak tree survived a lightning strike last summer."
             ],
-            "historicalEvolution": "From Latin littera, “a letter” — the word began as “to the letter,” and the intensifier use grew out of that precision claim in the 19th–20th centuries."
+            "historicalEvolution": "\"Lightning\" comes from Middle English \"lightenen\" (to flash); the compound \"lightning strike\" is a modern standard term."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊ ˈlɪtərəli ə ˈlaɪtnɪŋ straɪk/",
-          "fastIpa": "/oʊ ˈlɪɾərəli ə ˈlaɪtnɪŋ straɪk/",
-          "carefulSpeakerGuide": "OH / LIT-er-al-ly / a LIGHT-ning STRIKE",
+          "slowIpa": "/oʊ ˈlɪtɚəli ə ˈlaɪtnɪŋ ˌstraɪk/",
+          "fastIpa": "/oʊ ˈlɪɾɚəliə ˈlaɪʔnɪŋ ˌstraɪk/",
+          "carefulSpeakerGuide": "OH / LIT-er-al-ly a LIGHT-ning strike!",
           "fastSpeechFeatures": [
-            "“Literally” compresses and flaps in the fluent run: /ˈlɪɾərəli/ — four syllables squeezed toward three."
+            "\"literally\": /t/ flaps, and many speakers squeeze it to three syllables, \"LID-ruh-lee.\"",
+            "\"lightning\": the /t/ becomes a glottal stop before /n/, \"LIGH'-ning.\"",
+            "\"literally a\": the final /i/ glides into the article."
           ],
-          "intonationAndChunking": "OH ↗ / LIT-er-al-ly a LIGHT-ning STRIKE ↘ — the exclamation peaks on “lightning strike,” the inflated claim.",
-          "keyDifference": "Careful delivery pronounces “literally” in full; fluent delivery squeezes it, because the word is doing emphasis, not information."
+          "intonationAndChunking": "OH ↘ / LITerally a LIGHTning strike! ↘ — two groups; high pitch on \"literally,\" main focus on \"lightning.\"",
+          "keyDifference": "Careful speech says \"lit-er-al-ly\" with a /t/; fluent American speech flaps or compresses it, and \"lightning\" has a glottal stop instead of a /t/."
         },
-        "naturalSpeechIpa": "/oʊ ˈlɪɾərəli ə ˈlaɪtnɪŋ straɪk/",
         "grammar": {
-          "structure": "An exclamatory noun-phrase fragment: interjection (Oh) + intensifier (literally) + noun phrase (a lightning strike). The clause (“That was…”) is omitted.",
+          "structure": "Interjection (Oh) + verbless exclamation: adverb (literally) + noun phrase (a lightning strike).",
           "points": [
             {
-              "label": "Exclamatory fragment",
-              "excerpt": "literally a lightning strike",
-              "explanation": "The missing frame is “That was literally a lightning strike.” In exclamations English drops the predictable frame and keeps the evaluative phrase — the part that carries the feeling."
+              "label": "Verbless exclamation",
+              "excerpt": "literally a lightning strike!",
+              "explanation": "Subject and verb (\"That was\") are dropped in a quick reaction; the noun phrase alone carries the comparison."
+            },
+            {
+              "label": "Noun + noun compound",
+              "excerpt": "lightning strike",
+              "explanation": "\"Lightning\" modifies \"strike\" and takes the main stress, as is usual in compound nouns (LIGHTning strike)."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright indoor daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman jerks her hand back from a metal doorknob as a visible static spark jumps, her hair beginning to lift, comic shock on her face."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a woman in a winter sweater jerking her hand back from a metal door handle with a startled grimace, dry winter apartment hallway, soft cool daylight; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊ ˈlɪɾɚəliə ˈlaɪʔnɪŋ ˌstraɪk/"
       }
     },
     {
       "id": "02",
       "text": "Cut it out!",
       "speaker": "Betty",
-      "ipa": "/kʌɾ ɪɾ aʊt/",
+      "ipa": "/ˈkʌɾɪˈɾaʊt̚/",
       "image": "rednote/betty-ep65/02.webp",
       "sourcePanels": [
         3,
@@ -104,24 +112,25 @@
       ],
       "focus": "Cut it out",
       "analysis": {
-        "translation": "别闹了！住手！",
+        "translation": "别电我了！",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — “Cut it out!” is the classic American command to stop an annoying behavior, aimed here at the static electricity (or fate) itself. The video’s Chinese gloss 把它切断了 is a mistranslation: the idiom has nothing to do with cutting anything — it means “stop it.” The caption shows it on the same screen as the lightning line; the two utterances are carded separately.",
+          "explanation": "Yes — natural, and \"Cut it out!\" is a characteristically American idiom for \"Stop it!\"; here she says it humorously to the static electricity.",
           "evidence": [
-            "“Cut it out” is a dictionary-listed American idiom meaning “stop doing that.”",
-            "The literal reading (cut something off) is impossible here — there is nothing to cut — which is the proof the idiom is at work."
+            "\"Cut it out\" meaning \"stop doing that\" is strongly associated with American speech; British speakers more often say \"Stop it!\" or \"Pack it in!\"",
+            "\"it\" refers vaguely to whatever annoying thing is happening.",
+            "Addressing an object or force as if it were a person is a common comic move."
           ]
         },
         "terms": [
           {
             "term": "cut it out",
-            "chinese": "别闹了；住手；停下",
-            "ipa": "/kʌt ɪt aʊt/",
-            "originalMeaning": "Stop doing that — a command to end annoying behavior, from a parent’s “cut it out, you two” to Betty yelling at static electricity. The “it” is the behavior, and nothing is literally cut. Tone ranges from playful to genuinely angry.",
+            "chinese": "住手；别闹了",
+            "ipa": "/ˈkʌt ɪt ˈaʊt/",
+            "originalMeaning": "Informal command meaning \"stop doing that,\" usually to someone being annoying; here she yells it at the static shocks.",
             "synonyms": [
-              "knock it off",
               "stop it",
+              "knock it off",
               "quit it"
             ],
             "antonyms": [
@@ -129,41 +138,43 @@
               "go on"
             ],
             "examples": [
-              "Cut it out — I’m trying to sleep.",
-              "The kids were throwing paper planes until the teacher told them to cut it out."
+              "Cut it out, you two — I'm trying to drive.",
+              "He kept poking me until I told him to cut it out."
             ],
-            "historicalEvolution": "Early 20th-century American; one account traces it to cutting a passage out of a performance or film — stop that bit — though the exact origin is uncertain."
+            "historicalEvolution": "\"Cut out\" meaning \"stop, leave off\" is recorded in American English from the late 19th century; the imperative \"Cut it out!\" became a common American expression by the early 20th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/kʌt ɪt aʊt/",
-          "fastIpa": "/kʌɾ ɪɾ aʊt/",
-          "carefulSpeakerGuide": "CUT it OUT",
+          "slowIpa": "/ˈkʌt ɪt ˈaʊt/",
+          "fastIpa": "/ˈkʌɾɪˈɾaʊt̚/",
+          "carefulSpeakerGuide": "CUT it OUT!",
           "fastSpeechFeatures": [
-            "Both /t/s flap and link in the fluent run: /kʌɾ ɪɾ aʊt/ — the command comes out as one barked unit."
+            "\"Cut it\": /t/ flaps before the vowel, \"cuh-dit.\"",
+            "\"it out\": second /t/ also flaps, \"i-dout.\"",
+            "\"out\": final /t/ unreleased."
           ],
-          "intonationAndChunking": "CUT it OUT ↘ — a single hard fall; commands to stop do not rise.",
-          "keyDifference": "Careful delivery separates “cut / it / out”; fluent delivery fuses them with flaps, and only the final “out” keeps its full weight."
+          "intonationAndChunking": "CUT it OUT! ↘ — one group; stress on \"cut\" and a sharp fall on \"out.\"",
+          "keyDifference": "Carefully there are three distinct /t/s; fluent American speech flaps the first two, so it sounds like \"cuh-di-DOUT.\""
         },
-        "naturalSpeechIpa": "/kʌɾ ɪɾ aʊt/",
         "grammar": {
-          "structure": "An imperative with a phrasal-prepositional verb: Cut + it (object) + out (particle). Subject “you” understood — here addressed to a force of nature.",
+          "structure": "Imperative clause: phrasal verb (Cut ... out) with pronoun object (it) between verb and particle.",
           "points": [
             {
-              "label": "Idiomatic phrasal imperative",
-              "excerpt": "Cut it out",
-              "explanation": "The object “it” splits the verb and particle, as pronouns must (“cut it out,” never “cut out it”). The whole unit is idiomatic: its meaning (stop) cannot be assembled from “cut” plus “out.”"
+              "label": "Imperative with separable phrasal verb",
+              "excerpt": "Cut it out!",
+              "explanation": "The pronoun \"it\" must sit between \"cut\" and \"out\"; the fixed idiom is never \"cut out it.\""
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright indoor daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman shakes her zapped hand and scolds the air itself in her bedroom doorway, hair crackling with static, fed up with being shocked."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman in a fuzzy winter sweater shaking her stinging hand and scowling at a metal doorknob, dry indoor winter air with soft window light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkʌɾɪˈɾaʊt̚/"
       }
     },
     {
       "id": "03",
       "text": "I'm a walking power grid.",
       "speaker": "Betty",
-      "ipa": "/aɪm ə ˈwɔkɪŋ ˈpaʊər ɡrɪd/",
+      "ipa": "/aɪmə ˈwɑkɪn ˈpaʊɚ ˌɡrɪd/",
       "image": "rednote/betty-ep65/03.webp",
       "sourcePanels": [
         5,
@@ -171,82 +182,81 @@
       ],
       "focus": "a walking power grid",
       "analysis": {
-        "translation": "我就是个行走的电网。",
+        "translation": "我简直就是个人形电网。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — built on the productive American frame “a walking X” (a walking encyclopedia, a walking disaster): a person who embodies or generates X wherever they go. A “power grid” is the whole electricity network of a region, so the claim is that she personally outputs grid-level static. The caption state spans two scenes (bathroom, then bedroom) and is carded once.",
+          "status": "shared",
+          "explanation": "Yes — a natural, playful use of the \"walking + noun\" pattern; strictly a power grid distributes electricity rather than shocking people, so Americans might also say \"I'm a walking static generator\" or \"a human taser,\" but the meaning is clear.",
           "evidence": [
-            "“A walking + noun” is a set American metaphor frame for a person who personifies a thing.",
-            "“Power grid” is the standard term for a regional electricity network."
+            "\"a walking ...\" is a common humorous pattern (\"a walking encyclopedia,\" \"a walking disaster\").",
+            "\"power grid\" is the standard term for the electricity network.",
+            "The metaphor is loose but readily understood as \"I'm full of electricity.\""
           ]
         },
         "terms": [
           {
-            "term": "power grid",
-            "chinese": "电网（供电网络）",
-            "ipa": "/ˈpaʊər ɡrɪd/",
-            "originalMeaning": "The interconnected network that delivers electricity from power plants to homes. Claiming to be one means she generates and discharges power everywhere she goes — every doorknob and faucet is a socket.",
+            "term": "a walking + noun",
+            "chinese": "活生生的……；行走的……",
+            "ipa": "/ə ˈwɔkɪŋ/",
+            "originalMeaning": "A pattern describing a person as the living embodiment of something; here she calls herself a walking power grid because she keeps getting shocked.",
             "synonyms": [
-              "the grid",
-              "electrical grid"
+              "a human ...",
+              "a living ..."
             ],
-            "antonyms": [
-              "a single outlet (the scale she is not)"
-            ],
+            "antonyms": [],
             "examples": [
-              "The storm knocked out the power grid for three counties.",
-              "Solar panels can feed extra power back into the grid."
+              "My grandpa is a walking encyclopedia of baseball stats.",
+              "I trip over everything — I'm a walking disaster."
             ],
-            "historicalEvolution": "“Grid” (a lattice of wires, from “gridiron”) met “power” in the early 20th century as regional networks were built and named."
+            "historicalEvolution": "Uses of \"walking\" meaning \"in living human form\" (\"a walking dictionary\") are recorded from the 17th–18th centuries."
           },
           {
-            "term": "a walking ...",
-            "chinese": "活脱脱一个……；行走的……",
-            "ipa": "/ə ˈwɔkɪŋ/",
-            "originalMeaning": "A metaphor frame: “a walking X” turns a person into the walking embodiment of X — a walking encyclopedia knows everything, a walking disaster breaks everything. The frame is humorous by default and takes almost any noun.",
+            "term": "power grid",
+            "chinese": "电网",
+            "ipa": "/ˈpaʊɚ ˌɡrɪd/",
+            "originalMeaning": "The network of power lines and stations that delivers electricity; used here as a joke for being full of electricity.",
             "synonyms": [
-              "a human ... (a human power grid)",
-              "the embodiment of ..."
+              "electrical grid",
+              "the grid"
             ],
-            "antonyms": [
-              "nothing like a ..."
-            ],
+            "antonyms": [],
             "examples": [
-              "My grandfather is a walking encyclopedia of baseball.",
-              "After the toddler years, our house was a walking disaster zone."
+              "The heat wave put a huge strain on the power grid.",
+              "Their cabin is completely off the power grid."
             ],
-            "historicalEvolution": "The figurative “walking” for a personified abstraction is attested from the 19th century and became a favorite frame of American humor writing."
+            "historicalEvolution": "\"Grid\" (a network of lines) for electricity distribution dates from the early 20th century, notably Britain's 1920s National Grid; \"power grid\" is the common American term."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm ə ˈwɔkɪŋ ˈpaʊər ɡrɪd/",
-          "fastIpa": "/aɪm ə ˈwɔkɪŋ ˈpaʊər ɡrɪd/",
-          "carefulSpeakerGuide": "I'M / a WALK-ing POW-er GRID",
+          "slowIpa": "/aɪm ə ˈwɔkɪŋ ˈpaʊɚ ˌɡrɪd/",
+          "fastIpa": "/aɪmə ˈwɑkɪn ˈpaʊɚ ˌɡrɪd/",
+          "carefulSpeakerGuide": "i'm a WALK-ing POW-er grid",
           "fastSpeechFeatures": [
-            "The line is delivered deadpan, like a diagnosis — the comedy is in the flatness, not the reductions."
+            "\"I'm a\": /m/ links into the article, \"ai-muh.\"",
+            "\"walking\": -ing reduced to [ɪn]; many Americans say /ˈwɑkɪn/.",
+            "\"power\": two syllables with rhotic ending, sometimes nearly one, [ˈpaʊɚ]."
           ],
-          "intonationAndChunking": "I'M a WALK-ing POW-er GRID ↘ — the fall lands on “grid,” the absurd job title she has just given herself.",
-          "keyDifference": "Careful and fluent delivery are close; fluent speech just smooths “I’m a” into the run-up so “walking power grid” arrives as one label."
+          "intonationAndChunking": "I'm a WALKing POWer grid ↘ — one group; stress on \"walking\" and main focus on \"power,\" since compound nouns stress their first part.",
+          "keyDifference": "Careful speech separates \"I'm a\" and says \"walking\" with /ŋ/; fluently it is \"aimuh WAHkin POWer grid,\" with \"grid\" low and light."
         },
-        "naturalSpeechIpa": "/aɪm ə ˈwɔkɪŋ ˈpaʊər ɡrɪd/",
         "grammar": {
-          "structure": "A declarative clause: subject (I) + contracted copula (’m) + noun-phrase complement (a walking power grid), with “walking” as an attributive participle modifying the metaphorical noun.",
+          "structure": "Main clause: subject + contracted copula (I'm) + noun phrase complement (a walking power grid).",
           "points": [
             {
-              "label": "Metaphorical noun complement",
+              "label": "Participial adjective + compound noun",
               "excerpt": "a walking power grid",
-              "explanation": "The copula equates the speaker with the noun phrase — not literally (she is not infrastructure) but as a classification joke. “Walking” forces the metaphorical reading: grids do not walk, so the phrase must mean “a person who acts like one.”"
+              "explanation": "\"Walking\" works as an adjective meaning \"in human form,\" and \"power grid\" is a noun + noun compound; the metaphor is stated directly without \"like.\""
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright indoor daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman in a bathrobe stands in a bathroom doorway with her hair standing out from static, presenting herself like a human power station."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman in a wool sweater in a dry winter living room, her hair standing up with static as she cautiously holds her fingertip near a metal lamp, cool soft daylight; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪmə ˈwɑkɪn ˈpaʊɚ ˌɡrɪd/"
       }
     },
     {
       "id": "04",
       "text": "Look at this.",
       "speaker": "Betty",
-      "ipa": "/lʊk ət ðɪs/",
+      "ipa": "/ˈlʊkət̚ ˈðɪs/",
       "image": "rednote/betty-ep65/04.webp",
       "sourcePanels": [
         7,
@@ -254,129 +264,152 @@
       ],
       "focus": "Look at this",
       "analysis": {
-        "translation": "你看看这个。",
+        "translation": "你们看看这个。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the universal attention-directing imperative, said to the camera as her hair stands on end from static. The caption state covers two half-second shots (back of her head with hair lifting, then her face with hair exploding outward) — one utterance, one card, first shot as the image.",
+          "status": "shared",
+          "explanation": "Yes — completely natural everywhere; \"Look at this\" is the everyday way to direct attention to something you are showing.",
           "evidence": [
-            "“Look at this” is the default American imperative for presenting visible evidence.",
-            "The command is aimed at the audience — the fourth-wall address that drives the whole series."
+            "\"Look at this\" is a standard attention-getter, used here to show her frizzy, static-charged hair.",
+            "\"Look at\" (not \"see\") is used for deliberately directing one's eyes."
           ]
         },
         "terms": [
           {
             "term": "look at this",
-            "chinese": "看看这个（展示证据时的固定说法）",
-            "ipa": "/lʊk ət ðɪs/",
-            "originalMeaning": "An imperative that presents proof: not “glance in that direction” but “witness this.” The demonstrative “this” claims the evidence is near and undeniable — here, her electrified hair.",
+            "chinese": "看看这个",
+            "ipa": "/ˈlʊk æt ˈðɪs/",
+            "originalMeaning": "A spoken formula to direct someone's attention to something you are pointing to or showing, often with surprise or dismay; here, her static-frizzed hair.",
             "synonyms": [
               "check this out",
-              "get a load of this (more slangy)"
+              "get a load of this"
             ],
-            "antonyms": [
-              "ignore this",
-              "never mind"
-            ],
+            "antonyms": [],
             "examples": [
-              "Look at this — my hair is standing straight up.",
-              "Look at this stain. It wasn’t there yesterday."
+              "Look at this — the package came completely crushed.",
+              "Oh, look at this view from the balcony!"
             ],
-            "historicalEvolution": "“Look” is Old English locian; the evidence-presenting imperative with “this” is a conversational universal that American vlog speech made a catchphrase."
+            "historicalEvolution": "\"Look\" is Old English \"lōcian\"; \"look at\" has been the standard combination for directing one's gaze since Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/lʊk ət ðɪs/",
-          "fastIpa": "/lʊk ət ðɪs/",
+          "slowIpa": "/ˈlʊk æt ˈðɪs/",
+          "fastIpa": "/ˈlʊkət̚ ˈðɪs/",
           "carefulSpeakerGuide": "LOOK at THIS",
           "fastSpeechFeatures": [
-            "The two content words take equal stress — the command is a gesture in sentence form."
+            "\"Look at\": /k/ links into a weak \"at\" /ət/, \"loo-kut.\"",
+            "\"at this\": /t/ unreleased before /ð/."
           ],
-          "intonationAndChunking": "LOOK at THIS ↘ — falling and final; the hair does the rest of the talking.",
-          "keyDifference": "Careful and fluent delivery coincide — three syllables, nowhere to reduce."
+          "intonationAndChunking": "LOOK at THIS ↘ — one group; stress on \"look\" and \"this,\" the focus, with a fall.",
+          "keyDifference": "Carefully \"at\" is /æt/; fluently it becomes a quick /ət/ glued to \"look,\" with the /t/ held before \"this.\""
         },
-        "naturalSpeechIpa": "/lʊk ət ðɪs/",
         "grammar": {
-          "structure": "An imperative: verb (Look) + prepositional phrase (at this). Subject “you” (the viewer) understood.",
+          "structure": "Imperative clause: prepositional verb (Look at) + demonstrative object (this).",
           "points": [
             {
-              "label": "Look at vs look",
-              "excerpt": "Look at this",
-              "explanation": "“Look” alone aims the eyes; “look at + object” fixes them on a target. Presenting evidence requires the target form — the “at this” is what turns a glance into testimony."
+              "label": "Imperative of a prepositional verb",
+              "excerpt": "Look at this.",
+              "explanation": "\"Look\" needs \"at\" before its object; \"Look this\" is wrong. The imperative here is an invitation, not an order."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright indoor daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: the back of a woman’s head with every strand of hair standing straight out from static electricity, her hand raised beside it in presentation."
+        "imagePrompt": "Photorealistic 16:9 photo, medium close-up of a young woman facing a mirror and holding up a strand of her frizzy static-charged hair with a dismayed expression, wool scarf, dry winter bathroom with soft natural light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlʊkət̚ ˈðɪs/"
       }
     },
     {
       "id": "05",
       "text": "I've been zapped all day.",
       "speaker": "Betty",
-      "ipa": "/aɪv bɪn zæpt ɔl deɪ/",
+      "ipa": "/aɪv bɪn ˈzæpt̚ ɔl ˈdeɪ/",
       "image": "rednote/betty-ep65/05.webp",
       "sourcePanels": [
         9
       ],
       "focus": "zapped",
       "analysis": {
-        "translation": "我今天一整天都在被电。",
+        "translation": "我被电了一整天了。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — “zapped” is the standard informal American verb for getting an electric shock (or, by extension, being hit by any sudden energy — a deadline, a laser, bad news). The present perfect with “all day” frames the zapping as a repeated campaign, not a single event: the day itself is the attacker.",
+          "explanation": "Yes — natural, and \"zapped\" for getting a small electric shock is informal and especially common in American speech.",
           "evidence": [
-            "“Zap” is the dictionary-listed informal verb for a sudden electric hit.",
-            "“I’ve been + participle + all day” is the standard frame for a repeated grievance spanning the day."
+            "\"zapped\" is casual for being hit by a small electric shock.",
+            "\"I've been zapped\" is a present perfect passive, connecting repeated shocks to now.",
+            "\"all day\" signals repetition across the whole day."
           ]
         },
         "terms": [
           {
-            "term": "zapped",
-            "chinese": "被电到了；被击中了",
-            "ipa": "/zæpt/",
-            "originalMeaning": "Hit by a sudden electric shock — the past participle of “zap,” an echoic word born in comic books for ray guns and electric bolts. For static shocks it is the only verb Americans really use; “electrocuted” would claim a far more serious (often fatal) event.",
+            "term": "zap",
+            "chinese": "电一下；电击",
+            "ipa": "/ˈzæp/",
+            "originalMeaning": "Informal verb meaning to hit with a sudden small electric shock, or to destroy or heat quickly (zap leftovers in the microwave); here, static shocks.",
             "synonyms": [
-              "shocked",
-              "jolted"
+              "shock",
+              "jolt",
+              "get shocked"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I got zapped every time I touched the car door.",
+              "Just zap the soup in the microwave for a minute."
+            ],
+            "historicalEvolution": "Imitative of a sudden electric sound; popularized by American comic strips in the 1920s–30s, and the verb \"zap\" is recorded from the 1940s."
+          },
+          {
+            "term": "all day",
+            "chinese": "一整天",
+            "ipa": "/ˈɔl ˈdeɪ/",
+            "originalMeaning": "Throughout the whole day, often implying something tiresome kept happening; here, repeated shocks.",
+            "synonyms": [
+              "the whole day",
+              "all day long"
             ],
             "antonyms": [
-              "grounded (protected from shocks)"
+              "just once"
             ],
             "examples": [
-              "I keep getting zapped by the car door handle.",
-              "The old microwave zapped him when he touched the frame."
+              "I've been in meetings all day.",
+              "It rained all day, so we stayed inside."
             ],
-            "historicalEvolution": "“Zap” appeared in 1920s–40s American comics as the sound of a ray or spark; the verb followed the sound, as onomatopoeia often does."
+            "historicalEvolution": "An ordinary phrase used since Old English (\"ealne dæg\")."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪv bɪn zæpt ɔl deɪ/",
-          "fastIpa": "/aɪv bɪn zæpt ɔl deɪ/",
-          "carefulSpeakerGuide": "I'VE been ZAPPED / ALL DAY",
+          "slowIpa": "/aɪv bɪn ˈzæpt ˈɔl ˈdeɪ/",
+          "fastIpa": "/aɪv bɪn ˈzæpt̚ ɔl ˈdeɪ/",
+          "carefulSpeakerGuide": "i've been ZAPPED all DAY",
           "fastSpeechFeatures": [
-            "Delivered as a weary summary — the reductions are minimal because the sentence is a closing report on the day."
+            "\"been\": unstressed /bɪn/.",
+            "\"zapped\": past-tense ending is /t/ after /p/, and it is unreleased before \"all.\"",
+            "\"all\": many Americans say /ɑl/."
           ],
-          "intonationAndChunking": "I'VE been ZAPPED ALL DAY ↘ — the fall stretches over “all day,” the duration being the grievance.",
-          "keyDifference": "Careful delivery separates “I have been zapped”; fluent delivery contracts to “I’ve been” and leans on “all day” — the complaint is about the timespan, not the shock."
+          "intonationAndChunking": "I've been ZAPPED all DAY ↘ — one group; stress on \"zapped\" and a weary fall on \"day.\"",
+          "keyDifference": "Carefully \"zapped all\" has a released /t/; fluently it's held, and \"I've been\" runs together as a quick unstressed lead-in."
         },
-        "naturalSpeechIpa": "/aɪv bɪn zæpt ɔl deɪ/",
         "grammar": {
-          "structure": "A declarative clause in the present perfect passive: subject (I) + ’ve (have) + been + zapped (past participle) + duration phrase (all day).",
+          "structure": "Main clause: subject + contracted auxiliary (I've) + passive present perfect (been zapped) + time adverbial (all day).",
           "points": [
             {
-              "label": "Present perfect passive for repeated hits",
+              "label": "Present perfect passive",
               "excerpt": "I've been zapped",
-              "explanation": "The passive keeps the focus on the victim — who or what zapped her (doorknobs, faucets, the air) is too various to name. The perfect aspect plus “all day” stretches the events across the whole day up to now."
+              "explanation": "\"Have been + past participle\" is passive (she receives the shocks) in the present perfect, linking repeated past events to now; \"I was zapped\" would sound like one finished event."
+            },
+            {
+              "label": "Duration adverbial",
+              "excerpt": "all day",
+              "explanation": "\"All day\" with the present perfect describes something repeated up to the present moment."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright indoor daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman with flyaway strands of hair stuck to both cheeks by static stares at the camera in exhausted resignation."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a tired young woman in a fuzzy sweater sitting on a couch and wincing as a tiny static spark jumps from her fingertip to a metal lamp, dry winter apartment with soft late-afternoon light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪv bɪn ˈzæpt̚ ɔl ˈdeɪ/"
       }
     },
     {
       "id": "06",
       "text": "Ah, I swear winter is just a survival horror game.",
       "speaker": "Betty",
-      "ipa": "/ɑ aɪ swɛr ˈwɪntər ɪz dʒʌs ə sərˈvaɪvəl ˈhɔrər ɡeɪm/",
+      "ipa": "/ɑ aɪ ˈswɛr ˈwɪnɚ ɪz ˈdʒʌstə sɚˈvaɪvəl ˈhɔrɚ ˌɡeɪm/",
       "image": "rednote/betty-ep65/06.webp",
       "sourcePanels": [
         11
@@ -385,73 +418,79 @@
       "analysis": {
         "translation": "啊，我发誓，冬天根本就是一场生存恐怖游戏。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the closing verdict in two American staples: “I swear” as an oath of sincerity (not literal swearing) and a video-game genre label, “survival horror game,” borrowed as a metaphor for a season where the environment itself attacks you. The caption’s lowercase “ah” is the creator’s style.",
+          "status": "shared",
+          "explanation": "Yes — natural casual English; \"I swear\" as an emphatic opener and \"just\" meaning \"simply, nothing but\" are both very common in American speech, and \"survival horror game\" is a standard video-game genre name.",
           "evidence": [
-            "“I swear” before a claim is the standard American sincerity marker in informal speech.",
-            "“Survival horror” is a fixed game-genre compound (Resident Evil, Silent Hill) that younger American speakers use as a general metaphor for hostile environments."
+            "\"I swear\" here is an emphasis marker, not a real oath.",
+            "\"just\" means \"nothing more than,\" making the exaggeration sharper.",
+            "\"survival horror game\" is the established genre term (e.g., zombie games)."
           ]
         },
         "terms": [
           {
             "term": "I swear",
-            "chinese": "我发誓；真的（强调语气）",
-            "ipa": "/aɪ swɛr/",
-            "originalMeaning": "An oath formula meaning “I am completely serious” — no actual oath is taken. Placed before a verdict, it upgrades an opinion into sworn testimony, which is why it suits a closing line.",
+            "chinese": "我发誓；说真的",
+            "ipa": "/aɪ ˈswɛr/",
+            "originalMeaning": "Used before a statement to emphasize that you really mean it, often in exasperation or exaggeration; here it introduces her mock verdict on winter.",
             "synonyms": [
-              "I promise",
               "honestly",
-              "no joke"
+              "I'm telling you",
+              "seriously"
             ],
-            "antonyms": [
-              "just kidding (the retraction)"
-            ],
+            "antonyms": [],
             "examples": [
-              "I swear, this traffic gets worse every week.",
-              "I swear winter lasts six months in this city."
+              "I swear this printer hates me.",
+              "I swear, if he's late again, I'm leaving without him."
             ],
-            "historicalEvolution": "From Old English swerian, “to take an oath”; the casual sincerity use is the courtroom formula worn down into conversation."
+            "historicalEvolution": "\"Swear\" (Old English \"swerian\") means to take an oath; the casual emphatic \"I swear\" in everyday statements is long established and very common today."
           },
           {
             "term": "survival horror game",
             "chinese": "生存恐怖游戏",
-            "ipa": "/sərˈvaɪvəl ˈhɔrər ɡeɪm/",
-            "originalMeaning": "A video-game genre in which a vulnerable character scavenges scarce resources while being hunted — Resident Evil is the template. As a metaphor: an environment where merely getting through the day is the game, and the season is the monster.",
+            "ipa": "/sɚˈvaɪvəl ˈhɔrɚ ˌɡeɪm/",
+            "originalMeaning": "A video-game genre in which the player must survive frightening threats with limited resources; used here to say winter feels like a constant fight against danger.",
             "synonyms": [
-              "a nightmare (the non-gaming equivalent)"
+              "horror game",
+              "nightmare"
             ],
-            "antonyms": [
-              "a walk in the park (the opposite experience)"
-            ],
+            "antonyms": [],
             "examples": [
-              "Commuting in the blizzard was a survival horror game.",
-              "Black Friday shopping is basically a survival horror game."
+              "He stayed up all night playing a survival horror game with zombies.",
+              "Grocery shopping the day before a snowstorm is a survival horror game."
             ],
-            "historicalEvolution": "The genre label was coined in the 1990s around Capcom’s Resident Evil (“survival horror” was its marketing phrase) and escaped gaming into general metaphor in the 2010s."
+            "historicalEvolution": "\"Survival horror\" became a widely used genre label in the mid-1990s, popularized by the marketing of the game Resident Evil."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɑ aɪ swɛr ˈwɪntər ɪz dʒʌst ə sərˈvaɪvəl ˈhɔrər ɡeɪm/",
-          "fastIpa": "/ɑ aɪ swɛr ˈwɪntər ɪz dʒʌs ə sərˈvaɪvəl ˈhɔrər ɡeɪm/",
-          "carefulSpeakerGuide": "AH / I SWEAR / WIN-ter is just / a sur-VI-val HOR-ror GAME",
+          "slowIpa": "/ɑ aɪ ˈswɛr ˈwɪntɚ ɪz ˈdʒʌst ə sɚˈvaɪvəl ˈhɔrɚ ˌɡeɪm/",
+          "fastIpa": "/ɑ aɪ ˈswɛr ˈwɪnɚ ɪz ˈdʒʌstə sɚˈvaɪvəl ˈhɔrɚ ˌɡeɪm/",
+          "carefulSpeakerGuide": "AH / i SWEAR / WIN-ter is JUST a sur-VI-val HOR-ror game",
           "fastSpeechFeatures": [
-            "“Just” clips to /dʒʌs/ before the article — the metaphor phrase “a survival horror game” is delivered as one solid label."
+            "\"winter\": the /t/ after /n/ often drops in casual American speech, \"WIN-er.\"",
+            "\"just a\": /t/ links into the article, \"jus-ta.\"",
+            "\"horror\": rhotic in both syllables, /ˈhɔrɚ/.",
+            "\"survival\": first syllable reduced to /sɚ/."
           ],
-          "intonationAndChunking": "AH ↘ / I SWEAR WIN-ter is just a sur-VI-val HOR-ror GAME ↘ — the verdict fall lands on “game,” the metaphor that sums up the day.",
-          "keyDifference": "Careful delivery gives “I swear” courtroom weight; fluent delivery treats it as a lead-in and pours the emphasis into the genre label."
+          "intonationAndChunking": "AH ↘ / I SWEAR ↘ / WINter is JUST a surVIval HORror game ↘ — three groups; final focus on \"horror,\" the start of the compound, with a fall through \"game.\"",
+          "keyDifference": "Careful speech keeps the /t/ in \"winter\" and separates \"just a\"; fluently it becomes \"WIN-er\" and \"jus-ta,\" and the line rolls quickly toward \"HORror game.\""
         },
-        "naturalSpeechIpa": "/ɑ aɪ swɛr ˈwɪntər ɪz dʒʌs ə sərˈvaɪvəl ˈhɔrər ɡeɪm/",
         "grammar": {
-          "structure": "A declarative clause with an oath parenthetical: I swear + clause (winter is just a survival horror game), where the embedded clause has subject (winter) + copula (is) + just + noun-phrase complement.",
+          "structure": "Interjection (Ah) + emphatic main clause (I swear) + object clause with zero \"that\": subject (winter) + copula (is) + focusing adverb (just) + noun phrase complement (a survival horror game).",
           "points": [
             {
-              "label": "I swear as a parenthetical oath",
+              "label": "Emphatic \"I swear\" + zero-that clause",
               "excerpt": "I swear winter is",
-              "explanation": "“I swear” sits outside the grammar of the main clause — remove it and “Winter is just a survival horror game” stands complete. Its job is purely attitudinal: it swears the speaker in as a witness to her own verdict."
+              "explanation": "\"I swear\" introduces a clause without \"that\"; it adds emphasis rather than a literal oath."
+            },
+            {
+              "label": "Focusing adverb \"just\"",
+              "excerpt": "just a survival horror game",
+              "explanation": "\"Just\" means \"nothing but, simply\" here, sharpening the exaggeration; it is not the time sense \"a moment ago.\""
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright indoor daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman with static-frizzed hair closes her eyes and delivers a solemn verdict to the camera, one hand raised like a witness taking an oath."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman bundled in a puffy coat and scarf standing tensely at her front door, hand hovering warily over the metal doorknob, wild static-frizzed hair, gray winter light from a window; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɑ aɪ ˈswɛr ˈwɪnɚ ɪz ˈdʒʌstə sɚˈvaɪvəl ˈhɔrɚ ˌɡeɪm/"
       }
     }
   ]

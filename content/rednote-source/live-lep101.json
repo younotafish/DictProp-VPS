@@ -1,967 +1,1156 @@
 {
- "id": "live-lep101",
- "source": "live",
- "title": "排队时如何用英语沟通？",
- "eyebrow": "Live English 身临其境学英语",
- "description": "四个排队小场景的地道说法对照：想先排说 go ahead of me、插队是 cut in line、提醒去队尾说 the line starts back there、请人占位是 hold my spot——全是把中式直译换成美式搭配的实例。",
- "level": "B1–B2",
- "accent": "sky",
- "sourceUrl": "https://www.rednote.com/discovery/item/6a102889000000000702fd04?type=video&xsec_token=ABx2XHbHEoB4k-JP7_GgDYZW6-7XEhsINpszFCp3EC3Mw=&xsec_source=pc_share",
- "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
- "sentences": [
-  {
-   "id": "01",
-   "text": "Excuse me. I'm in a hurry.",
-   "speaker": "女A",
-   "ipa": "/ɪkˈskjuz mi aɪm ɪn ə ˈhɝi/",
-   "image": "rednote/live-lep101/01.webp",
-   "sourcePanels": [
-    1
-   ],
-   "focus": "in a hurry",
-   "analysis": {
-    "translation": "打扰一下，我赶时间。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Excuse me' plus a reason ('I'm in a hurry') is the polite American opener before asking a queue favor; the reason does the softening.",
-     "evidence": [
-      "Leading with the reason makes the coming request feel justified, not pushy.",
-      "'In a hurry' is the standard phrase — not 'in hurry' or 'hurry up' about oneself."
-     ]
-    },
-    "terms": [
-     {
-      "term": "in a hurry",
-      "chinese": "赶时间",
-      "ipa": "/ɪn ə ˈhɝi/",
-      "originalMeaning": "Needing to move fast because time is short.",
-      "synonyms": [
-       "pressed for time",
-       "in a rush"
+  "id": "live-lep101",
+  "source": "live",
+  "title": "排队时如何用英语沟通？",
+  "eyebrow": "Live English 身临其境学英语",
+  "description": "四个排队小场景的地道说法对照：想先排说 go ahead of me、插队是 cut in line、提醒去队尾说 the line starts back there、请人占位是 hold my spot——全是把中式直译换成美式搭配的实例。",
+  "level": "B1–B2",
+  "accent": "sky",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6a102889000000000702fd04?type=video&xsec_token=ABx2XHbHEoB4k-JP7_GgDYZW6-7XEhsINpszFCp3EC3Mw=&xsec_source=pc_share",
+  "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
+  "sentences": [
+    {
+      "id": "01",
+      "text": "Excuse me. I'm in a hurry.",
+      "speaker": "女A",
+      "ipa": "/skjuz mi aɪmɪnə ˈhɝi/",
+      "image": "rednote/live-lep101/01.webp",
+      "sourcePanels": [
+        1
       ],
-      "antonyms": [
-       "with time to spare",
-       "unhurried"
-      ],
-      "examples": [
-       "Sorry, I'm in a hurry — can I go first?",
-       "He ate in a hurry and ran for the train."
-      ],
-      "historicalEvolution": "From 'hurry', probably imitative of quick movement (compare 'hurly-burly'); the 'in a...' frame treats hurry as a state you are inside."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɪkˈskjuz mi aɪm ɪn ə ˈhɝi/",
-     "fastIpa": "/ɪkˈskjuz mi aɪm ɪn ə ˈhɝi/",
-     "carefulSpeakerGuide": "exCUSE me. / I'm in a HURry.",
-     "fastSpeechFeatures": [
-      "No heavy reduction; the appeal is earnest and clear."
-     ],
-     "intonationAndChunking": "Excuse me. / I'm in a hurry. ↘ — polite urgency.",
-     "keyDifference": "Careful and fluent forms nearly coincide; urgency is in pace, not slurring."
-    },
-    "naturalSpeechIpa": "/ɪkˈskjuz mi aɪm ɪn ə ˈhɝi/",
-    "grammar": {
-     "structure": "Two sentences: attention-getter 'Excuse me' + reason statement 'I'm in a hurry'.",
-     "points": [
-      {
-       "label": "Reason-first politeness",
-       "excerpt": "I'm in a hurry",
-       "explanation": "She states her circumstance before her request — American queue etiquette wants the justification up front."
+      "focus": "in a hurry",
+      "analysis": {
+        "translation": "不好意思，我赶时间。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural, polite opener for asking a favor from a stranger; both parts are standard everywhere English is spoken.",
+          "evidence": [
+            "\"Excuse me\" is the normal way to get a stranger's attention before a request.",
+            "\"I'm in a hurry\" is the everyday way to say you are short on time; \"I'm kind of in a rush\" is an equally common American variant.",
+            "Giving the reason first prepares the listener for the favor that follows."
+          ]
+        },
+        "terms": [
+          {
+            "term": "in a hurry",
+            "chinese": "赶时间；很急",
+            "ipa": "/ɪn ə ˈhɝi/",
+            "originalMeaning": "Needing to do something or get somewhere quickly because time is short; here it is the reason the speaker gives for asking to go first.",
+            "synonyms": [
+              "in a rush",
+              "pressed for time",
+              "short on time"
+            ],
+            "antonyms": [
+              "in no hurry",
+              "taking your time"
+            ],
+            "examples": [
+              "Sorry I can't chat — I'm in a hurry to catch my train.",
+              "She left in such a hurry that she forgot her phone."
+            ],
+            "historicalEvolution": "\"Hurry\" appears in English in the late 1500s, of uncertain origin, possibly imitative; \"in a hurry\" has been common since the 1700s."
+          },
+          {
+            "term": "excuse me",
+            "chinese": "打扰一下；不好意思",
+            "ipa": "/ɪkˈskjuz mi/",
+            "originalMeaning": "A polite phrase for getting a stranger's attention, interrupting, or asking to pass; here it opens a request to someone in line.",
+            "synonyms": [
+              "pardon me",
+              "sorry to bother you"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Excuse me, do you know if this train stops at Penn Station?",
+              "Excuse me — could I squeeze past you?"
+            ],
+            "historicalEvolution": "\"Excuse\" comes via Old French from Latin excusare \"to free from blame\"; \"excuse me\" as a polite attention-getter is long established in Modern English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪkˈskjuz mi | aɪm ɪn ə ˈhɝi/",
+          "fastIpa": "/skjuz mi aɪmɪnə ˈhɝi/",
+          "carefulSpeakerGuide": "ex-CUSE me. / I'm in a HUR-ry.",
+          "fastSpeechFeatures": [
+            "\"Excuse me\": the first syllable often drops in quick speech, [skjuz mi].",
+            "\"I'm in a\": linked into one stretch, [aɪmɪnə].",
+            "\"hurry\": General American [ˈhɝi] with an r-colored vowel, not British [ˈhʌri]."
+          ],
+          "intonationAndChunking": "exCUSE me ↗ / I'm in a HURry ↘ — a slight rise to get attention, then a fall; the focus is \"hurry.\"",
+          "keyDifference": "Careful speech says all of \"excuse\" and pauses before \"I'm\"; fluent speech clips it to \"'scuse me\" and links \"I'm in a.\""
+        },
+        "grammar": {
+          "structure": "Formula \"Excuse me\" (imperative form) + simple sentence: contracted subject-verb \"I'm\" + prepositional phrase \"in a hurry\" as complement.",
+          "points": [
+            {
+              "label": "Fixed expression",
+              "excerpt": "Excuse me",
+              "explanation": "Imperative in form but used as a politeness formula; it is not a real order."
+            },
+            {
+              "label": "Prepositional phrase as complement",
+              "excerpt": "I'm in a hurry",
+              "explanation": "\"In a hurry\" works like an adjective after \"be\"; note the article \"a\" — not \"I'm in hurry.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a coffee shop line: a young woman in a work blazer, glancing at her watch, politely leans toward another woman ahead of her in line to speak; warm natural light from large windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/skjuz mi aɪmɪnə ˈhɝi/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of two young women standing in a queue inside a bright transit station, one with long dark curly hair in a white ruffled blouse, the other blond in a blue shirt, other travelers lined up behind them, daylight, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "02",
-   "text": "Can I go ahead of you?",
-   "speaker": "女A",
-   "ipa": "/kən aɪ ɡoʊ əˈhɛd əv jə/",
-   "image": "rednote/live-lep101/02.webp",
-   "sourcePanels": [
-    2,
-    4
-   ],
-   "focus": "go ahead of you",
-   "analysis": {
-    "translation": "我可以排到你前面先走吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Can I go ahead of you?' is the idiomatic way to ask to move in front of someone in line. Her burned-in first try, 'Can I stand in front of you?', is a word-for-word translation that sounds like asking to physically stand facing the person.",
-     "evidence": [
-      "'Go ahead of' is the fixed queue phrase for passing someone's position.",
-      "The favor is framed as permission ('Can I...?'), the standard softener."
-     ]
+    {
+      "id": "02",
+      "text": "Can I go ahead of you?",
+      "speaker": "女A",
+      "ipa": "/kən aɪ ɡoʊ əˈhɛdəvjə/",
+      "image": "rednote/live-lep101/02.webp",
+      "sourcePanels": [
+        2,
+        4
+      ],
+      "focus": "go ahead of you",
+      "analysis": {
+        "translation": "我能排你前面吗？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"Can I go ahead of you?\" is exactly how Americans ask to be let ahead in a line, unlike the literal \"stand in front of you\"; an even more polite version is \"Would you mind if I went ahead of you?\"",
+          "evidence": [
+            "\"go ahead of\" describes moving to a place in front of someone in a line or queue.",
+            "\"Can I\" is the normal casual way to ask permission in American speech.",
+            "\"Mind if I go ahead of you?\" is a common, softer alternative."
+          ]
+        },
+        "terms": [
+          {
+            "term": "go ahead of someone",
+            "chinese": "排到某人前面",
+            "ipa": "/ˌɡoʊ əˈhɛd əv ˈsʌmˌwʌn/",
+            "originalMeaning": "To take a place in front of someone in a line, or to go before them in order; here the speaker asks to be let ahead in the queue.",
+            "synonyms": [
+              "go before someone",
+              "go in front of someone",
+              "skip ahead of someone"
+            ],
+            "antonyms": [
+              "go after someone",
+              "wait your turn"
+            ],
+            "examples": [
+              "You only have one item — go ahead of me.",
+              "He let an elderly man go ahead of him at the pharmacy."
+            ],
+            "historicalEvolution": "\"Ahead\" was originally a nautical word (\"at the head\" of a ship), first recorded around 1600; \"go ahead of\" in the sense of order or position is ordinary Modern English."
+          },
+          {
+            "term": "Can I ...?",
+            "chinese": "我能……吗？",
+            "ipa": "/ˈkæn aɪ/",
+            "originalMeaning": "The standard casual way to ask for permission; here it asks whether the speaker may move ahead.",
+            "synonyms": [
+              "May I ...?",
+              "Mind if I ...?",
+              "Could I ...?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can I borrow your charger for a minute?",
+              "Can I sit here, or is this seat taken?"
+            ],
+            "historicalEvolution": "\"Can\" originally meant \"know how to\" in Old English; its permission sense, once criticized in favor of \"may,\" is now the normal choice in everyday speech."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈkæn aɪ ˌɡoʊ əˈhɛd əv ju/",
+          "fastIpa": "/kən aɪ ɡoʊ əˈhɛdəvjə/",
+          "carefulSpeakerGuide": "can I go a-HEAD of you?",
+          "fastSpeechFeatures": [
+            "\"Can\": weak form [kən] at the start of the question.",
+            "\"ahead of you\": linked, with weak \"of\" [əv] and \"you\" [jə], [əˈhɛdəvjə].",
+            "\"go ahead\": a [w]-like glide links \"go\" to \"ahead.\""
+          ],
+          "intonationAndChunking": "can I go aHEAD of you? ↗ — one group rising at the end of the yes/no question; the focus is \"ahead.\"",
+          "keyDifference": "Careful speech says full \"can\" and \"you\"; fluent speech weakens both and links \"ahead of you\" into one unit."
+        },
+        "grammar": {
+          "structure": "Yes/no question: modal \"Can\" + subject \"I\" + verb \"go\" + prepositional phrase \"ahead of you.\"",
+          "points": [
+            {
+              "label": "Modal of permission",
+              "excerpt": "Can I",
+              "explanation": "\"Can\" asks for permission; \"May I\" is more formal and \"Could I\" a little softer."
+            },
+            {
+              "label": "Complex preposition",
+              "excerpt": "ahead of you",
+              "explanation": "\"Ahead of\" works as one preposition meaning \"in front of\" in an order or line; with \"go\" it describes moving into that position, which is why it sounds more natural than \"stand in front of you.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a supermarket checkout line: a hurried young woman holding a single item gestures politely toward the space ahead of another woman with a full cart, asking to go first; bright even store lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kən aɪ ɡoʊ əˈhɛdəvjə/"
+      },
+      "sourceText": "Can I stand in front of you?"
     },
-    "terms": [
-     {
-      "term": "go ahead of someone",
-      "chinese": "排到某人前面；先于某人",
-      "ipa": "/ɡoʊ əˈhɛd əv/",
-      "originalMeaning": "To move in front of someone in a line or sequence, with their permission.",
-      "synonyms": [
-       "cut ahead of (ruder)",
-       "go before"
+    {
+      "id": "03",
+      "text": "Oh, do you mean you want to go ahead of me?",
+      "speaker": "女B",
+      "ipa": "/oʊ dəjə ˈmin jə ˈwɑnə ɡoʊ əˈhɛdəv ˈmi/",
+      "image": "rednote/live-lep101/03.webp",
+      "sourcePanels": [
+        3
       ],
-      "antonyms": [
-       "wait behind",
-       "stay after"
-      ],
-      "examples": [
-       "Can I go ahead of you? I only have one item.",
-       "She let the ambulance go ahead of her car."
-      ],
-      "historicalEvolution": "From 'go' + 'ahead' (a- + head, 'in front'): the line is imagined as a column with a head, and you ask to move toward it."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/kæn aɪ ɡoʊ əˈhɛd əv ju/",
-     "fastIpa": "/kən aɪ ɡoʊ əˈhɛd əv jə/",
-     "carefulSpeakerGuide": "Can I go aHEAD of you?",
-     "fastSpeechFeatures": [
-      "Fluent speech weakens 'can' to /kən/ and 'you' to /jə/; 'ahead' keeps the stress."
-     ],
-     "intonationAndChunking": "Can I go ahead of you? ↗ — the favor asked cleanly.",
-     "keyDifference": "The careful version gives 'can I' full value; the fluent version lightens the function words and leans on 'ahead'."
-    },
-    "naturalSpeechIpa": "/kən aɪ ɡoʊ əˈhɛd əv jə/",
-    "grammar": {
-     "structure": "A permission question: 'Can I go ahead of you?' with the phrasal pattern 'go ahead of + person'.",
-     "points": [
-      {
-       "label": "Idiomatic collocation",
-       "excerpt": "go ahead of you",
-       "explanation": "English encodes queue-jumping-with-permission as 'go ahead of', not 'stand in front of' — 'stand in front of' describes position, not turn order."
+      "focus": "go ahead of me",
+      "analysis": {
+        "translation": "哦，你是想排我前面吗？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural wording for checking what someone wants, though in real life the request was already clear, so an American would usually just answer; the line exists to model the phrase.",
+          "evidence": [
+            "\"do you mean\" + a content clause is the standard way to confirm someone's meaning.",
+            "\"you want to\" states the other person's wish plainly and casually.",
+            "\"go ahead of me\" mirrors the request with the pronoun switched."
+          ]
+        },
+        "terms": [
+          {
+            "term": "go ahead of someone",
+            "chinese": "排到某人前面",
+            "ipa": "/ˌɡoʊ əˈhɛd əv ˈsʌmˌwʌn/",
+            "originalMeaning": "To take a place in front of someone in a line; here the listener restates the request to confirm it.",
+            "synonyms": [
+              "go before someone",
+              "go in front of someone"
+            ],
+            "antonyms": [
+              "go after someone"
+            ],
+            "examples": [
+              "The nurse let the kid with the cut go ahead of everyone.",
+              "Do you want to go ahead of me? I'm still deciding."
+            ],
+            "historicalEvolution": "\"Ahead\" began as a nautical term around 1600 meaning \"at the head\"; its use for position in a line is ordinary Modern English."
+          },
+          {
+            "term": "do you mean",
+            "chinese": "你是说……吗",
+            "ipa": "/də jə ˈmin/",
+            "originalMeaning": "A question frame for checking that you understood what someone said; here it introduces the restated request.",
+            "synonyms": [
+              "you mean",
+              "are you saying"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Do you mean this Friday or next Friday?",
+              "When you say \"soon,\" do you mean today?"
+            ],
+            "historicalEvolution": "\"Mean\" is from Old English mǣnan \"to intend, signify\"; the question frame is ordinary English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈoʊ | ˈdu ju ˈmin | ju ˈwɑnt tə ˌɡoʊ əˈhɛd əv ˈmi/",
+          "fastIpa": "/oʊ dəjə ˈmin jə ˈwɑnə ɡoʊ əˈhɛdəv ˈmi/",
+          "carefulSpeakerGuide": "OH, / do you MEAN / you WANT to go a-HEAD of ME?",
+          "fastSpeechFeatures": [
+            "\"do you\": both words weaken, [dəjə].",
+            "\"want to\": reduced to \"wanna\" [ˈwɑnə].",
+            "\"ahead of\": weak \"of\" links to the /d/, [əˈhɛdəv]."
+          ],
+          "intonationAndChunking": "OH / do you MEAN / you want to go aHEAD of ME? ↗ — the final group rises; the focus is \"me,\" contrasting with the speaker's \"you.\"",
+          "keyDifference": "Careful speech keeps \"do you\" and \"want to\" full; fluent speech says \"d'ya mean you wanna go ahead of me?\""
+        },
+        "grammar": {
+          "structure": "Interjection \"Oh\" + yes/no question \"do you mean\" + content clause (with \"that\" omitted) \"you want to go ahead of me.\"",
+          "points": [
+            {
+              "label": "Content clause with \"that\" omitted",
+              "excerpt": "do you mean you want",
+              "explanation": "\"That\" is left out after \"mean,\" as is normal in speech; the clause keeps statement word order (\"you want\"), not question order."
+            },
+            {
+              "label": "Verb + to-infinitive",
+              "excerpt": "want to go",
+              "explanation": "\"Want\" takes a to-infinitive; in speech \"want to\" is usually pronounced \"wanna.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a coffee shop line: a woman turns around with a friendly, slightly surprised look toward a hurried young woman behind her, one hand open in a questioning gesture; soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊ dəjə ˈmin jə ˈwɑnə ɡoʊ əˈhɛdəv ˈmi/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of two young women standing in a queue inside a bright transit station, one with long dark curly hair in a white ruffled blouse, the other blond in a blue shirt, other travelers lined up behind them, daylight, medium shot, no text or logos."
-   },
-   "sourceText": "Can I stand in front of you?"
-  },
-  {
-   "id": "03",
-   "text": "Oh, do you mean you want to go ahead of me?",
-   "speaker": "女B",
-   "ipa": "/oʊ dʒə min jə ˈwɑnə ɡoʊ əˈhɛd əv mi/",
-   "image": "rednote/live-lep101/03.webp",
-   "sourcePanels": [
-    3
-   ],
-   "focus": "go ahead of me",
-   "analysis": {
-    "translation": "噢，你是说你想排到我前面吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Do you mean you want to...?' is the standard American clarification echo: repeat the request in correct words so the other person can confirm.",
-     "evidence": [
-      "The echo quietly supplies the idiomatic phrase without lecturing.",
-      "'Do you mean' checks intent before granting — natural service-counter rhythm."
-     ]
-    },
-    "terms": [
-     {
-      "term": "do you mean",
-      "chinese": "你是说……吗",
-      "ipa": "/du ju min/",
-      "originalMeaning": "A clarification formula: 'is this what you intend?' before acting on a request.",
-      "synonyms": [
-       "are you saying",
-       "you mean"
+    {
+      "id": "04",
+      "text": "Oh, sure.",
+      "speaker": "女B",
+      "ipa": "/oʊ ˈʃʊr/",
+      "image": "rednote/live-lep101/04.webp",
+      "sourcePanels": [
+        5
       ],
-      "antonyms": [
-       "you said",
-       "obviously"
-      ],
-      "examples": [
-       "Do you mean you want it gift-wrapped?",
-       "Do you mean tonight or tomorrow?"
-      ],
-      "historicalEvolution": "The verb 'mean' (intend) turns the question into a check on the speaker's intention, not on the words."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/oʊ du ju min ju wɑnt tə ɡoʊ əˈhɛd əv mi/",
-     "fastIpa": "/oʊ dʒə min jə ˈwɑnə ɡoʊ əˈhɛd əv mi/",
-     "carefulSpeakerGuide": "OH, / do you MEAN / you want to go aHEAD of me?",
-     "fastSpeechFeatures": [
-      "Fluent speech blends 'do you' to /dʒə/ and 'want to' to /ˈwɑnə/."
-     ],
-     "intonationAndChunking": "Oh, do you mean you want to go ahead of me? ↗ — checking before granting.",
-     "keyDifference": "The fluent version is a stream of reductions; the careful version separates each word, which is how the clarification sounds when spoken slowly."
-    },
-    "naturalSpeechIpa": "/oʊ dʒə min jə ˈwɑnə ɡoʊ əˈhɛd əv mi/",
-    "grammar": {
-     "structure": "A clarification question embedding the corrected phrase: 'do you mean you want to go ahead of me?'",
-     "points": [
-      {
-       "label": "Echo with correction",
-       "excerpt": "you want to go ahead of me",
-       "explanation": "She mirrors the request back with 'go ahead of me' substituted in — the learner hears her own sentence repaired in real time."
+      "focus": "Oh, sure",
+      "analysis": {
+        "translation": "哦，当然可以。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"Sure\" as a friendly yes to a request is very frequent in American speech and natural elsewhere too.",
+          "evidence": [
+            "\"Sure\" grants permission warmly and casually; \"Of course\" is slightly more emphatic.",
+            "\"Oh\" signals a quick, unbothered reaction."
+          ]
+        },
+        "terms": [
+          {
+            "term": "sure",
+            "chinese": "当然；行啊",
+            "ipa": "/ʃʊr/",
+            "originalMeaning": "A casual, friendly \"yes\" in answer to a request or offer; here it gives permission to go first.",
+            "synonyms": [
+              "of course",
+              "go ahead",
+              "no problem"
+            ],
+            "antonyms": [
+              "no",
+              "sorry, no"
+            ],
+            "examples": [
+              "\"Can I grab one of these?\" \"Sure, help yourself.\"",
+              "\"Want to split a pizza?\" \"Sure, why not.\""
+            ],
+            "historicalEvolution": "From Old French seur, from Latin securus \"free from care\"; its use as a stand-alone \"yes\" developed in nineteenth-century American English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈoʊ | ˈʃʊr/",
+          "fastIpa": "/oʊ ˈʃʊr/",
+          "carefulSpeakerGuide": "OH, / SURE.",
+          "fastSpeechFeatures": [
+            "\"sure\": [ʃʊr]; many Americans say [ʃɝ] in quick speech."
+          ],
+          "intonationAndChunking": "OH / SURE ↘ — a light \"Oh\" and a friendly fall on \"sure\"; the focus is \"sure.\"",
+          "keyDifference": "Careful speech separates the two words; fluent speech runs them together and may reduce \"sure\" to [ʃɝ]."
+        },
+        "grammar": {
+          "structure": "Interjection \"Oh\" + one-word response \"sure\" standing for a full answer.",
+          "points": [
+            {
+              "label": "Ellipsis in a response",
+              "excerpt": "sure",
+              "explanation": "The adverb stands for a full answer like \"Sure, you can go ahead of me\"; English answers requests this briefly in casual speech."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a coffee shop line: a smiling woman steps aside and waves a younger woman forward with an open hand, letting her go first; warm natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊ ˈʃʊr/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of two young women standing in a queue inside a bright transit station, one with long dark curly hair in a white ruffled blouse, the other blond in a blue shirt, other travelers lined up behind them, daylight, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "04",
-   "text": "Oh, sure.",
-   "speaker": "女B",
-   "ipa": "/oʊ ʃʊr/",
-   "image": "rednote/live-lep101/04.webp",
-   "sourcePanels": [
-    5
-   ],
-   "focus": "Oh, sure",
-   "analysis": {
-    "translation": "噢，当然可以。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Oh, sure.' is the breezy American grant: the 'oh' marks the small surprise, 'sure' gives instant permission. The video even frames it in quotes as a ready-to-use reply.",
-     "evidence": [
-      "'Sure' alone is a complete yes in American English — warmer than 'yes', lighter than 'certainly'.",
-      "Granting queue favors quickly and cheerfully is the social norm being modeled."
-     ]
-    },
-    "terms": [
-     {
-      "term": "sure",
-      "chinese": "当然；没问题",
-      "ipa": "/ʃʊr/",
-      "originalMeaning": "As a reply, an easy, friendly 'yes'.",
-      "synonyms": [
-       "of course",
-       "absolutely"
+    {
+      "id": "05",
+      "text": "Thank you!",
+      "speaker": "女A",
+      "ipa": "/ˈθæŋkju/",
+      "image": "rednote/live-lep101/05.webp",
+      "sourcePanels": [
+        6
       ],
-      "antonyms": [
-       "no way",
-       "sorry, no"
-      ],
-      "examples": [
-       "Can I borrow your pen? — Oh, sure.",
-       "Sure, go right ahead."
-      ],
-      "historicalEvolution": "From Latin 'securus', 'free from care' — the reply still carries that unbothered ease."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/oʊ ʃʊr/",
-     "fastIpa": "/oʊ ʃʊr/",
-     "carefulSpeakerGuide": "OH, SURE.",
-     "fastSpeechFeatures": [
-      "A quick rise-fall — generosity without ceremony."
-     ],
-     "intonationAndChunking": "Oh, sure. ↘ — granted on the spot.",
-     "keyDifference": "No reduction contrast; brevity is the politeness."
-    },
-    "naturalSpeechIpa": "/oʊ ʃʊr/",
-    "grammar": {
-     "structure": "A two-word granting formula: reaction 'Oh' + assent 'sure'.",
-     "points": [
-      {
-       "label": "Assent particle",
-       "excerpt": "sure",
-       "explanation": "No verb is needed: in replies, 'sure' functions as a complete affirmative speech act."
+      "focus": "Thank you",
+      "analysis": {
+        "translation": "谢谢你！",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — the standard expression of thanks, natural in every variety of English.",
+          "evidence": [
+            "\"Thank you\" is slightly fuller than \"Thanks\" and fits thanking a stranger for a favor.",
+            "The exclamation mark reflects warm, genuine gratitude."
+          ]
+        },
+        "terms": [
+          {
+            "term": "thank you",
+            "chinese": "谢谢你",
+            "ipa": "/ˈθæŋk ju/",
+            "originalMeaning": "The standard way to express gratitude; here it thanks a stranger for letting the speaker go ahead.",
+            "synonyms": [
+              "thanks",
+              "I appreciate it",
+              "thanks so much"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Thank you for holding the elevator!",
+              "Thank you so much for coming tonight."
+            ],
+            "historicalEvolution": "Shortened from \"I thank you\"; \"thank\" comes from Old English þancian, related to \"think.\""
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈθæŋk ju/",
+          "fastIpa": "/ˈθæŋkju/",
+          "carefulSpeakerGuide": "THANK you!",
+          "fastSpeechFeatures": [
+            "\"Thank\": voiceless [θ] at the start, not [s] or [t]; the vowel is raised before [ŋ] for many Americans.",
+            "\"you\": attached to the /k/, [ˈθæŋkju]."
+          ],
+          "intonationAndChunking": "THANK you! ↘ — one group, stress on \"thank\" with a warm fall; the focus is \"thank.\"",
+          "keyDifference": "Little changes: fluent speech links \"thank\" and \"you\" more tightly and may weaken \"you\" to [jə]."
+        },
+        "grammar": {
+          "structure": "Fixed expression: verb \"Thank\" + object \"you,\" with the subject \"I\" omitted.",
+          "points": [
+            {
+              "label": "Fixed expression (subject omitted)",
+              "excerpt": "Thank you!",
+              "explanation": "Historically \"I thank you\"; the subject is always dropped in the modern formula."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a coffee shop line: a young woman steps forward to the counter and turns back with a grateful smile and a small wave to the woman who let her go ahead; warm natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈθæŋkju/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of two young women standing in a queue inside a bright transit station, one with long dark curly hair in a white ruffled blouse, the other blond in a blue shirt, other travelers lined up behind them, daylight, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "05",
-   "text": "Thank you!",
-   "speaker": "女A",
-   "ipa": "/θæŋk jə/",
-   "image": "rednote/live-lep101/05.webp",
-   "sourcePanels": [
-    6
-   ],
-   "focus": "Thank you",
-   "analysis": {
-    "translation": "谢谢！",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Thank you!' with bright energy is the expected close after a favor is granted; skipping it would read as entitled.",
-     "evidence": [
-      "Thanks escalates with exclamation after someone gives up their spot in line.",
-      "'Thank you' (full form) is slightly warmer than a flat 'thanks' here."
-     ]
+    {
+      "id": "06",
+      "text": "Oh, look! She's cutting in line.",
+      "speaker": "女A",
+      "ipa": "/oʊ ˈlʊk ʃiz ˈkʌɾɪn ɪn ˈlaɪn/",
+      "image": "rednote/live-lep101/06.webp",
+      "sourcePanels": [
+        8,
+        10
+      ],
+      "focus": "cutting in line",
+      "analysis": {
+        "translation": "哎，你看！她在插队。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — \"cutting in line\" is the characteristically American way to say someone is pushing in; British English says \"jumping the queue,\" and the literal \"breaking the line\" is not idiomatic.",
+          "evidence": [
+            "\"cut in line\" is distinctively American; British and Australian speakers say \"jump the queue\" or \"queue-jump.\"",
+            "\"line\" is the American word for what British English calls a \"queue.\"",
+            "\"Oh, look!\" is a natural way to draw someone's attention to something happening now."
+          ]
+        },
+        "terms": [
+          {
+            "term": "cut in line",
+            "chinese": "插队",
+            "ipa": "/ˌkʌt ɪn ˈlaɪn/",
+            "originalMeaning": "To push into a line ahead of people who were already waiting, without permission; here a stranger jumps into the queue.",
+            "synonyms": [
+              "cut",
+              "butt in line",
+              "jump the line"
+            ],
+            "antonyms": [
+              "wait your turn",
+              "get in the back of the line"
+            ],
+            "examples": [
+              "Some guy tried to cut in line at the DMV and everyone glared at him.",
+              "My kids fight about who cut in line for the slide."
+            ],
+            "historicalEvolution": "From \"cut in\" meaning to push in or interrupt, recorded from the 1800s; \"cut in line\" became the usual American phrase in the twentieth century."
+          },
+          {
+            "term": "Oh, look!",
+            "chinese": "哎，你看！",
+            "ipa": "/ˈoʊ ˈlʊk/",
+            "originalMeaning": "A spoken attention-getter for pointing out something happening right now.",
+            "synonyms": [
+              "Hey, look!",
+              "Check it out!",
+              "Look at that!"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Oh, look! It's starting to snow.",
+              "Oh, look — they finally opened the new taco place."
+            ],
+            "historicalEvolution": "An everyday combination of the interjection \"oh\" and the imperative \"look\" (Old English lōcian); no special origin."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈoʊ ˈlʊk | ʃiz ˈkʌtɪŋ ɪn ˈlaɪn/",
+          "fastIpa": "/oʊ ˈlʊk ʃiz ˈkʌɾɪn ɪn ˈlaɪn/",
+          "carefulSpeakerGuide": "OH, LOOK! / she's CUT-ting in LINE.",
+          "fastSpeechFeatures": [
+            "\"cutting\": the /t/ between vowels is flapped, [ˈkʌɾɪn].",
+            "\"cutting\": the -ing ending often reduces to [ɪn].",
+            "\"She's\": contracted, [ʃiz]."
+          ],
+          "intonationAndChunking": "oh LOOK! ↘ / she's CUTting in LINE ↘ — an urgent fall on \"look,\" then a fall on \"line\"; the focus is \"cutting in line.\"",
+          "keyDifference": "Careful speech has a clear /t/ in \"cutting\"; fluent American speech flaps it, so it sounds like \"cudding in line.\""
+        },
+        "grammar": {
+          "structure": "Interjection \"Oh\" + imperative \"look!\" + simple sentence: contracted subject-auxiliary \"She's\" + present participle \"cutting\" + prepositional phrase \"in line.\"",
+          "points": [
+            {
+              "label": "Present progressive",
+              "excerpt": "She's cutting",
+              "explanation": "\"Is\" + -ing describes an action happening right now, in front of the speakers; the simple present \"she cuts\" would mean a habit."
+            },
+            {
+              "label": "Prepositional phrase without article",
+              "excerpt": "in line",
+              "explanation": "\"In line\" takes no article in this idiom (compare \"wait in line\"); \"in the line\" is used only when a particular line is specified."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium-wide shot of a queue at a food truck: two women in line exchange annoyed looks as another woman casually slips into the line near the front ahead of them; bright midday outdoor light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊ ˈlʊk ʃiz ˈkʌɾɪn ɪn ˈlaɪn/"
+      },
+      "sourceText": "Oh, look! She's breaking the line."
     },
-    "terms": [
-     {
-      "term": "thank you",
-      "chinese": "谢谢",
-      "ipa": "/θæŋk ju/",
-      "originalMeaning": "The standard gratitude formula, full form of 'thanks'.",
-      "synonyms": [
-       "thanks",
-       "thanks so much"
+    {
+      "id": "07",
+      "text": "Yeah, looks like she's cutting in line.",
+      "speaker": "女B",
+      "ipa": "/jæ ˈlʊks laɪk ʃiz ˈkʌɾɪn ɪn ˈlaɪn/",
+      "image": "rednote/live-lep101/07.webp",
+      "sourcePanels": [
+        10
       ],
-      "antonyms": [
-       "(silence)",
-       "whatever"
-      ],
-      "examples": [
-       "Thank you! You saved me ten minutes.",
-       "Thank you for holding the door."
-      ],
-      "historicalEvolution": "From Old English 'thanc', 'thought, gratitude' — thanking began as 'thinking well of' someone."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/θæŋk ju/",
-     "fastIpa": "/θæŋk jə/",
-     "carefulSpeakerGuide": "THANK you!",
-     "fastSpeechFeatures": [
-      "Fluent speech lightens 'you' to /jə/ after /k/."
-     ],
-     "intonationAndChunking": "Thank you! ↗ — bright and brief.",
-     "keyDifference": "The fluent version clips 'you'; the careful version sounds formal by comparison."
-    },
-    "naturalSpeechIpa": "/θæŋk jə/",
-    "grammar": {
-     "structure": "A bare gratitude formula standing as a complete turn.",
-     "points": [
-      {
-       "label": "Formula as sentence",
-       "excerpt": "Thank you!",
-       "explanation": "Fixed social formulas need no subject or object; the favor itself is the understood object."
+      "focus": "looks like",
+      "analysis": {
+        "translation": "是啊，看样子她在插队。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural casual American speech: \"looks like\" with the subject dropped is everyday conversation, and \"cutting in line\" is the American idiom.",
+          "evidence": [
+            "\"looks like\" with \"It\" omitted is normal in casual speech.",
+            "\"looks like\" + a full clause (\"she's cutting\") is common in American English; formal writing prefers \"it looks as if.\"",
+            "\"cutting in line\" is the American phrase; British English says \"jumping the queue.\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "looks like",
+            "chinese": "看起来；看样子",
+            "ipa": "/ˈlʊks ˌlaɪk/",
+            "originalMeaning": "Introduces what appears to be true based on what you see; casual for \"it seems that.\" Here it agrees with the observation that someone is cutting in.",
+            "synonyms": [
+              "seems like",
+              "it looks as if",
+              "apparently"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Looks like it's going to rain — bring an umbrella.",
+              "Looks like we're the first ones here."
+            ],
+            "historicalEvolution": "\"Like\" used as a conjunction (\"looks like it will rain\") has been common in American speech since the nineteenth century, though long criticized in formal style."
+          },
+          {
+            "term": "cut in line",
+            "chinese": "插队",
+            "ipa": "/ˌkʌt ɪn ˈlaɪn/",
+            "originalMeaning": "To push into a line ahead of people already waiting; the second speaker confirms what she sees.",
+            "synonyms": [
+              "cut",
+              "butt in line",
+              "jump the line"
+            ],
+            "antonyms": [
+              "wait your turn"
+            ],
+            "examples": [
+              "It's rude to cut in line, even if you're late.",
+              "Someone cut in line at the coffee shop this morning."
+            ],
+            "historicalEvolution": "From \"cut in\" (push in, interrupt), recorded from the 1800s; the line sense became the usual American expression in the twentieth century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈjæ | ˈlʊks laɪk ʃiz ˈkʌtɪŋ ɪn ˈlaɪn/",
+          "fastIpa": "/jæ ˈlʊks laɪk ʃiz ˈkʌɾɪn ɪn ˈlaɪn/",
+          "carefulSpeakerGuide": "YEAH, / LOOKS like / she's CUT-ting in LINE.",
+          "fastSpeechFeatures": [
+            "\"Yeah\": casual [jæ] or [jɛə], not [jes].",
+            "\"cutting\": flapped /t/ and reduced ending, [ˈkʌɾɪn].",
+            "\"like she's\": the /k/ is lightly released before [ʃ]."
+          ],
+          "intonationAndChunking": "YEAH ↘ / LOOKS like she's cutting in LINE ↘ — agreement first, then one falling group; the focus is \"line,\" with stress on \"looks\" for the speaker's judgment.",
+          "keyDifference": "Careful speech separates \"looks like\" from the clause; fluent speech runs it all together with a flapped \"cutting.\""
+        },
+        "grammar": {
+          "structure": "Response word \"Yeah\" + elliptical clause \"(It) looks like\" + finite clause \"she's cutting in line\" after \"like.\"",
+          "points": [
+            {
+              "label": "Ellipsis of the subject",
+              "excerpt": "looks like",
+              "explanation": "The dummy subject \"It\" is dropped, as often happens at the start of casual spoken sentences."
+            },
+            {
+              "label": "\"Like\" as a conjunction",
+              "excerpt": "looks like she's cutting",
+              "explanation": "\"Like\" introduces a full clause here, meaning \"as if\"; it is standard in conversation, while formal writing uses \"looks as if\" or \"seems that.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a queue at a food truck: two women standing in line nod knowingly to each other while looking toward a woman who has slipped in near the front; bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jæ ˈlʊks laɪk ʃiz ˈkʌɾɪn ɪn ˈlaɪn/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of two young women standing in a queue inside a bright transit station, one with long dark curly hair in a white ruffled blouse, the other blond in a blue shirt, other travelers lined up behind them, daylight, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "06",
-   "text": "Oh, look! She's cutting in line.",
-   "speaker": "女A",
-   "ipa": "/oʊ lʊk ʃiz ˈkʌɾɪŋ ɪn laɪn/",
-   "image": "rednote/live-lep101/06.webp",
-   "sourcePanels": [
-    8,
-    10
-   ],
-   "focus": "cutting in line",
-   "analysis": {
-    "translation": "噢，看！她在插队。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'cut in line' is the American verb for queue-jumping; her burned-in 'She's breaking the line' is not an English collocation. The corrected sentence keeps her 'Oh, look!' frame and swaps in the real phrase.",
-     "evidence": [
-      "Americans say 'cut in line' or 'cut the line'; British speakers say 'jump the queue'.",
-      "'Breaking the line' would suggest physically snapping something — lines are not 'broken' in English."
-     ]
+    {
+      "id": "08",
+      "text": "Hey! Uh, the line starts back there.",
+      "speaker": "女A",
+      "ipa": "/ˈheɪ ʌ ðə ˈlaɪn stɑrts ˈbæk ðɛr/",
+      "image": "rednote/live-lep101/08.webp",
+      "sourcePanels": [
+        12,
+        13
+      ],
+      "focus": "the line starts back there",
+      "analysis": {
+        "translation": "嘿！呃，队尾在后面那儿。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — \"The line starts back there\" is a natural, polite-but-firm American way to tell someone to go to the end of the line; the literal \"the line is behind us\" is not idiomatic.",
+          "evidence": [
+            "\"line\" is the American word; British English says \"the queue starts back there.\"",
+            "\"starts back there\" names where the line begins, a tactful way to send someone to the end without accusing them.",
+            "\"Hey!\" grabs attention, and \"Uh\" softens what follows, which is typical of a polite American confrontation.",
+            "A blunter version is \"The back of the line is over there.\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "the line starts back there",
+            "chinese": "队尾在后面",
+            "ipa": "/ðə ˈlaɪn ˈstɑrts ˈbæk ˌðɛr/",
+            "originalMeaning": "A set way of telling someone who has pushed in that they need to go to the end of the queue; here it politely confronts the person cutting in.",
+            "synonyms": [
+              "the back of the line is over there",
+              "the end of the line is back there"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Excuse me, sir, the line actually starts back there.",
+              "Sorry, the line starts back by the door."
+            ],
+            "historicalEvolution": "A recent conversational formula built from ordinary words; \"line\" in the sense of a queue of people is recorded in American English from the nineteenth century."
+          },
+          {
+            "term": "back there",
+            "chinese": "后面那儿",
+            "ipa": "/ˈbæk ˌðɛr/",
+            "originalMeaning": "At a place behind the speaker or farther away; often with a pointing gesture. Here it points toward the end of the line.",
+            "synonyms": [
+              "over there",
+              "behind us",
+              "at the back"
+            ],
+            "antonyms": [
+              "up here",
+              "up front"
+            ],
+            "examples": [
+              "I left my jacket back there on the bench.",
+              "Is that a gas station back there? We just passed it."
+            ],
+            "historicalEvolution": "An ordinary combination of \"back\" (Old English bæc) and \"there\"; no special origin."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈheɪ | ˈʌ | ðə ˈlaɪn ˈstɑrts ˈbæk ˌðɛr/",
+          "fastIpa": "/ˈheɪ ʌ ðə ˈlaɪn stɑrts ˈbæk ðɛr/",
+          "carefulSpeakerGuide": "HEY! / uh, / the LINE starts BACK there.",
+          "fastSpeechFeatures": [
+            "\"starts\": rhotic [stɑrts] with a clear r, not British [stɑːts].",
+            "\"back there\": the /k/ is unreleased before [ð], [ˈbæk̚ ðɛr].",
+            "\"there\": rhotic [ðɛr]."
+          ],
+          "intonationAndChunking": "HEY! ↘ / uh → / the LINE starts BACK there ↘ — a sharp \"Hey,\" a level hesitation, then a fall; the focus is \"back.\"",
+          "keyDifference": "Careful speech releases the /k/ in \"back\"; fluent speech holds it unreleased and runs \"back there\" together."
+        },
+        "grammar": {
+          "structure": "Interjection \"Hey!\" + filler \"Uh\" + simple sentence: subject \"the line\" + verb \"starts\" + adverb phrase \"back there.\"",
+          "points": [
+            {
+              "label": "Simple present for a current state",
+              "excerpt": "the line starts back there",
+              "explanation": "The simple present describes where the line begins as a fact; \"is starting\" would wrongly suggest something in motion."
+            },
+            {
+              "label": "Adverb phrase of place",
+              "excerpt": "back there",
+              "explanation": "\"Back\" specifies direction (behind) and \"there\" the place; together they point to a spot behind the speaker, which is more natural than \"behind us\" here."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a queue at a food truck: a young woman in line taps the shoulder of a woman who has slipped in ahead and politely points with her thumb toward the long line stretching behind them; bright daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈheɪ ʌ ðə ˈlaɪn stɑrts ˈbæk ðɛr/"
+      },
+      "sourceText": "Hey! Uh, the line is behind us."
     },
-    "terms": [
-     {
-      "term": "cut in line",
-      "chinese": "插队",
-      "ipa": "/kʌt ɪn laɪn/",
-      "originalMeaning": "To move into a queue ahead of people who were waiting, without permission.",
-      "synonyms": [
-       "cut the line",
-       "budge in (regional)"
+    {
+      "id": "09",
+      "text": "Yeah, the line starts back there.",
+      "speaker": "女B",
+      "ipa": "/jæ ðə ˈlaɪn stɑrts ˈbæk ðɛr/",
+      "image": "rednote/live-lep101/09.webp",
+      "sourcePanels": [
+        13
       ],
-      "antonyms": [
-       "wait your turn",
-       "line up"
-      ],
-      "examples": [
-       "Oh, look! She's cutting in line.",
-       "He tried to cut in line at the airport."
-      ],
-      "historicalEvolution": "The image is slicing into the column at a point you did not earn; 'cut' for sudden intrusion appears in many phrases (cut in traffic, cut into a conversation)."
-     },
-     {
-      "term": "break the line",
-      "chinese": "（错误搭配）把队「弄断」",
-      "ipa": "/breɪk ðə laɪn/",
-      "originalMeaning": "A non-existent collocation: English does not use 'break' for joining a queue improperly.",
-      "synonyms": [
-       "(no natural use)"
-      ],
-      "antonyms": [
-       "cut in line",
-       "wait in line"
-      ],
-      "examples": [
-       "Learners say 'break the line' by translating 插队 word for word.",
-       "The sign said not to break the line of sight."
-      ],
-      "historicalEvolution": "A cautionary non-phrase: 'break' pairs with rules, records, and silences — not with queues."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/oʊ lʊk ʃiz ˈkʌtɪŋ ɪn laɪn/",
-     "fastIpa": "/oʊ lʊk ʃiz ˈkʌɾɪŋ ɪn laɪn/",
-     "carefulSpeakerGuide": "OH, LOOK! / she's CUTting in LINE",
-     "fastSpeechFeatures": [
-      "Fluent speech flaps the 't' of 'cutting' to /ɾ/."
-     ],
-     "intonationAndChunking": "Oh, look! She's cutting in line ↘ — offense spotted and named.",
-     "keyDifference": "The fluent version flaps 'cutting'; the careful version keeps the /t/, which sounds more deliberate."
-    },
-    "naturalSpeechIpa": "/oʊ lʊk ʃiz ˈkʌɾɪŋ ɪn laɪn/",
-    "grammar": {
-     "structure": "An observation exclamation: 'Oh, look!' + present-continuous report 'She's cutting in line'.",
-     "points": [
-      {
-       "label": "Present continuous for live action",
-       "excerpt": "She's cutting in line",
-       "explanation": "The continuous aspect reports an offense in progress — exactly what pointing fingers need."
+      "focus": "starts back there",
+      "analysis": {
+        "translation": "对，队尾在后面那儿。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — repeating the friend's words to back her up is natural; \"the line starts back there\" is the idiomatic American way to direct someone to the end of the line.",
+          "evidence": [
+            "\"Yeah\" agrees with and supports the previous speaker.",
+            "\"line\" rather than British \"queue\" marks the wording as American.",
+            "\"starts back there\" tactfully points to where the line begins."
+          ]
+        },
+        "terms": [
+          {
+            "term": "the line starts back there",
+            "chinese": "队尾在后面",
+            "ipa": "/ðə ˈlaɪn ˈstɑrts ˈbæk ˌðɛr/",
+            "originalMeaning": "A set way of telling someone who has pushed in to go to the end of the queue; here the second speaker backs up her friend.",
+            "synonyms": [
+              "the back of the line is over there",
+              "you need to go to the back"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We're all waiting too — the line starts back there.",
+              "If you're here for tickets, the line starts back by the fountain."
+            ],
+            "historicalEvolution": "A recent conversational formula from ordinary words; \"line\" for a queue of people is recorded in American English from the nineteenth century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈjæ | ðə ˈlaɪn ˈstɑrts ˈbæk ˌðɛr/",
+          "fastIpa": "/jæ ðə ˈlaɪn stɑrts ˈbæk ðɛr/",
+          "carefulSpeakerGuide": "YEAH, / the LINE starts BACK there.",
+          "fastSpeechFeatures": [
+            "\"Yeah\": casual [jæ].",
+            "\"starts\": rhotic [stɑrts].",
+            "\"back there\": unreleased /k/ before [ð]."
+          ],
+          "intonationAndChunking": "YEAH ↘ / the LINE starts BACK there ↘ — a firm agreeing \"Yeah,\" then a fall with the focus on \"back.\"",
+          "keyDifference": "Careful speech pauses after \"Yeah\" and releases the /k/; fluent speech links everything into one firm phrase."
+        },
+        "grammar": {
+          "structure": "Response word \"Yeah\" + simple sentence: subject \"the line\" + verb \"starts\" + adverb phrase \"back there.\"",
+          "points": [
+            {
+              "label": "Simple present for a current state",
+              "excerpt": "the line starts back there",
+              "explanation": "The simple present states where the line begins as a fact; the progressive would sound wrong for a fixed position."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a queue at a food truck: two women in line both point toward the end of the long queue behind them, facing a woman who has slipped in ahead; bright daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jæ ðə ˈlaɪn stɑrts ˈbæk ðɛr/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of two young women standing in a queue inside a bright transit station, one with long dark curly hair in a white ruffled blouse, the other blond in a blue shirt, other travelers lined up behind them, daylight, medium shot, no text or logos."
-   },
-   "sourceText": "Oh, look! She's breaking the line."
-  },
-  {
-   "id": "07",
-   "text": "Yeah, looks like she's cutting in line.",
-   "speaker": "女B",
-   "ipa": "/jæ lʊks laɪk ʃiz ˈkʌɾɪŋ ɪn laɪn/",
-   "image": "rednote/live-lep101/07.webp",
-   "sourcePanels": [
-    10
-   ],
-   "focus": "looks like",
-   "analysis": {
-    "translation": "是啊，看起来她确实在插队。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Yeah, looks like...' is the casual American agreement-with-evidence formula: confirm what the other person saw, in the correct words.",
-     "evidence": [
-      "'Looks like' hedges on visual evidence — she agrees without having watched the whole thing.",
-      "The corrected phrase is repeated verbatim so the learner hears it twice."
-     ]
-    },
-    "terms": [
-     {
-      "term": "looks like",
-      "chinese": "看起来好像",
-      "ipa": "/lʊks laɪk/",
-      "originalMeaning": "Seems to be, judging by appearance; introduces a visual inference.",
-      "synonyms": [
-       "seems like",
-       "appears to be"
+    {
+      "id": "10",
+      "text": "Um, I need to go to the washroom.",
+      "speaker": "女A",
+      "ipa": "/ʌm aɪ ˈnitə ɡoʊɾə ðə ˈwɑʃrum/",
+      "image": "rednote/live-lep101/10.webp",
+      "sourcePanels": [
+        14
       ],
-      "antonyms": [
-       "definitely is",
-       "clearly isn't"
-      ],
-      "examples": [
-       "Yeah, looks like she's cutting in line.",
-       "Looks like rain — take an umbrella."
-      ],
-      "historicalEvolution": "From 'look' (appearance) + 'like' (similar to): the scene resembles the stated conclusion."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/jæ lʊks laɪk ʃiz ˈkʌtɪŋ ɪn laɪn/",
-     "fastIpa": "/jæ lʊks laɪk ʃiz ˈkʌɾɪŋ ɪn laɪn/",
-     "carefulSpeakerGuide": "YEAH, / LOOKS like she's CUTting in LINE",
-     "fastSpeechFeatures": [
-      "Fluent speech flaps 'cutting' and runs 'looks like' as one beat."
-     ],
-     "intonationAndChunking": "Yeah, looks like she's cutting in line ↘ — agreement with evidence.",
-     "keyDifference": "The fluent version drops 'it' and flaps; the careful version restores 'it looks like', slightly more formal."
-    },
-    "naturalSpeechIpa": "/jæ lʊks laɪk ʃiz ˈkʌɾɪŋ ɪn laɪn/",
-    "grammar": {
-     "structure": "An elliptical agreement: 'Yeah, (it) looks like she's cutting in line' with the dummy subject dropped.",
-     "points": [
-      {
-       "label": "Dropped dummy subject",
-       "excerpt": "looks like",
-       "explanation": "Casual speech drops the empty 'it' before 'looks like' — the scene itself is the subject."
+      "focus": "washroom",
+      "analysis": {
+        "translation": "嗯，我得去趟洗手间。",
+        "americanEnglish": {
+          "status": "not_american",
+          "explanation": "No — \"washroom\" is the usual word in Canada, not the United States; an American would say \"I need to go to the bathroom\" (or \"the restroom\" in a public place).",
+          "evidence": [
+            "\"washroom\" is characteristically Canadian; Americans rarely use it in speech.",
+            "\"bathroom\" is the everyday American word, even for a public toilet; \"restroom\" is common in public settings.",
+            "\"I need to go to the bathroom\" is the natural American way to excuse yourself.",
+            "\"I need to\" itself is natural and polite."
+          ]
+        },
+        "terms": [
+          {
+            "term": "go to the bathroom",
+            "chinese": "上厕所",
+            "ipa": "/ˌɡoʊ tə ðə ˈbæθˌrum/",
+            "originalMeaning": "The everyday American way to say you need to use the toilet; it is what an American would say instead of the line's \"go to the washroom.\"",
+            "synonyms": [
+              "use the restroom",
+              "use the bathroom"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can you watch my bag? I need to go to the bathroom.",
+              "Let's stop at the next exit — the kids have to go to the bathroom."
+            ],
+            "historicalEvolution": "\"Bathroom\" originally meant a room with a bath; the euphemistic sense of a room with a toilet became standard in American English in the twentieth century."
+          },
+          {
+            "term": "washroom",
+            "chinese": "洗手间",
+            "ipa": "/ˈwɑʃˌrum/",
+            "originalMeaning": "A room with a toilet and sink, especially a public one; the normal word in Canadian English, whereas Americans say \"restroom\" or \"bathroom.\"",
+            "synonyms": [
+              "restroom",
+              "bathroom",
+              "toilet"
+            ],
+            "antonyms": [],
+            "examples": [
+              "In Toronto, signs in the mall point you to the washrooms.",
+              "The washrooms are just past the food court."
+            ],
+            "historicalEvolution": "Recorded in nineteenth-century American English for a room for washing; it later became a euphemism for a toilet and now survives mainly in Canada."
+          },
+          {
+            "term": "need to",
+            "chinese": "得；需要",
+            "ipa": "/ˈnid tu/",
+            "originalMeaning": "Expresses necessity, often a personal or physical need; here it gives a polite reason for stepping out of line.",
+            "synonyms": [
+              "have to",
+              "have got to",
+              "gotta"
+            ],
+            "antonyms": [
+              "don't need to",
+              "don't have to"
+            ],
+            "examples": [
+              "I need to call my mom back before dinner.",
+              "You don't need to bring anything — we've got plenty of food."
+            ],
+            "historicalEvolution": "\"Need\" comes from Old English nēod \"necessity\"; \"need to\" + verb is the usual modern form, replacing the older modal use (\"need I go?\") in American speech."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈʌm | aɪ ˈnid tə ˌɡoʊ tə ðə ˈwɑʃˌrum/",
+          "fastIpa": "/ʌm aɪ ˈnitə ɡoʊɾə ðə ˈwɑʃrum/",
+          "carefulSpeakerGuide": "UM, / I NEED to go to the WASH-room.",
+          "fastSpeechFeatures": [
+            "\"need to\": /d/ + /t/ merge into one [t], [ˈnitə].",
+            "\"go to\": the /t/ of weak \"to\" is flapped after the vowel, [ɡoʊɾə].",
+            "\"washroom\": [ˈwɑʃrum]; Americans would say \"bathroom\" [ˈbæθrum] here."
+          ],
+          "intonationAndChunking": "UM → / I NEED to go to the WASHroom ↘ — a level hesitation, then a fall; the focus is \"washroom,\" with stress on \"need\" for urgency.",
+          "keyDifference": "Careful speech says \"need to\" and \"go to\" in full; fluent speech says \"neeta\" and \"go-da.\""
+        },
+        "grammar": {
+          "structure": "Filler \"Um\" + simple sentence: subject \"I\" + verb \"need\" + to-infinitive \"to go\" + prepositional phrase \"to the washroom.\"",
+          "points": [
+            {
+              "label": "\"Need\" + to-infinitive",
+              "excerpt": "need to go",
+              "explanation": "\"Need to\" expresses necessity; it is softer and more personal than \"have to\" or \"must.\""
+            },
+            {
+              "label": "Definite article with a facility",
+              "excerpt": "to the washroom",
+              "explanation": "\"The\" is used because the speaker means the restroom of this place, known to both; English uses \"the\" with such shared facilities (\"go to the bathroom\")."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a queue in a busy airport café: a young woman with a slightly uncomfortable expression leans toward the woman behind her in line and points toward a corridor at the side; bright indoor lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʌm aɪ ˈnitə ɡoʊɾə ðə ˈwɑʃrum/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of two young women standing in a queue inside a bright transit station, one with long dark curly hair in a white ruffled blouse, the other blond in a blue shirt, other travelers lined up behind them, daylight, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "08",
-   "text": "Hey! Uh, the line starts back there.",
-   "speaker": "女A",
-   "ipa": "/heɪ ə ðə laɪn stɑrts bæk ðɛr/",
-   "image": "rednote/live-lep101/08.webp",
-   "sourcePanels": [
-    12,
-    13
-   ],
-   "focus": "the line starts back there",
-   "analysis": {
-    "translation": "嘿！那个……队伍是从后面排起的。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'The line starts back there' is the standard polite correction for a queue-jumper: it gives information instead of an accusation. Her burned-in 'The line is behind us' is a translation artifact that confuses more than it corrects.",
-     "evidence": [
-      "'Starts back there' points to where the queue begins — the fact the cutter needs.",
-      "The filler 'uh' while she searches for words is natural, not an error."
-     ]
+    {
+      "id": "11",
+      "text": "Can you hold my spot?",
+      "speaker": "女A",
+      "ipa": "/kən jə ˈhoʊl maɪ ˈspɑt/",
+      "image": "rednote/live-lep101/11.webp",
+      "sourcePanels": [
+        15,
+        17
+      ],
+      "focus": "hold my spot",
+      "analysis": {
+        "translation": "你能帮我占一下位吗？",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — \"Can you hold my spot?\" is the everyday American way to ask someone to keep your place in line; \"save my spot\" is equally common, while \"keep my place\" sounds more British.",
+          "evidence": [
+            "\"hold my spot\" pairs \"hold\" (keep for someone) with \"spot\" (place), a characteristically American collocation.",
+            "\"spot\" for a position in a line is casual American usage; British English tends to say \"keep my place in the queue.\"",
+            "\"Can you\" is the normal casual request frame."
+          ]
+        },
+        "terms": [
+          {
+            "term": "hold someone's spot",
+            "chinese": "帮某人占位",
+            "ipa": "/ˌhoʊld ˈsʌmˌwʌnz ˈspɑt/",
+            "originalMeaning": "To keep someone's place in a line or a seat for them while they are briefly away; here the speaker asks the woman behind her to keep her place.",
+            "synonyms": [
+              "save someone's spot",
+              "save someone's place",
+              "keep someone's place"
+            ],
+            "antonyms": [
+              "give up your spot",
+              "lose your spot"
+            ],
+            "examples": [
+              "Can you hold my spot? I left my wallet in the car.",
+              "I'll get there early and hold a spot for us near the stage."
+            ],
+            "historicalEvolution": "\"Hold\" in the sense of reserving something (\"hold a table\") is long established; \"spot\" for a place or position is common informal usage, and the pairing is modern colloquial American English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈkæn ju ˈhoʊld maɪ ˈspɑt/",
+          "fastIpa": "/kən jə ˈhoʊl maɪ ˈspɑt/",
+          "carefulSpeakerGuide": "can you HOLD my SPOT?",
+          "fastSpeechFeatures": [
+            "\"Can you\": weak forms [kən jə].",
+            "\"hold my\": the /d/ often drops between /l/ and /m/, [ˈhoʊl maɪ].",
+            "\"spot\": final /t/ unreleased or glottalized, [ˈspɑʔ]."
+          ],
+          "intonationAndChunking": "can you HOLD my SPOT? ↗ — one rising group; the focus is \"spot,\" with \"hold\" also stressed.",
+          "keyDifference": "Careful speech pronounces the /d/ in \"hold\" and releases the /t/; fluent speech drops the /d/ and clips the /t/."
+        },
+        "grammar": {
+          "structure": "Yes/no question: modal \"Can\" + subject \"you\" + verb \"hold\" + object noun phrase \"my spot.\"",
+          "points": [
+            {
+              "label": "Modal for a casual request",
+              "excerpt": "Can you",
+              "explanation": "\"Can you\" asks about ability but works as a friendly request; \"Could you\" would be slightly more polite."
+            },
+            {
+              "label": "Verb + possessive object",
+              "excerpt": "hold my spot",
+              "explanation": "\"Hold\" means keep something reserved; the possessive \"my\" shows whose place it is."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a queue in a busy airport café: a young woman turns to the woman behind her with a hopeful look, gesturing to the floor space she is standing on, about to step away; bright indoor lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kən jə ˈhoʊl maɪ ˈspɑt/"
+      },
+      "sourceText": "Can you, uh, keep my place?"
     },
-    "terms": [
-     {
-      "term": "the line starts back there",
-      "chinese": "队伍是从后面排起的",
-      "ipa": "/ðə laɪn stɑrts bæk ðɛr/",
-      "originalMeaning": "The standard direction given to someone who has joined a queue at the wrong end.",
-      "synonyms": [
-       "the end of the line is back there",
-       "the line forms back there"
+    {
+      "id": "12",
+      "text": "Oh, you want me to hold your spot?",
+      "speaker": "女B",
+      "ipa": "/oʊ jə ˈwɑn mi tə ˈhoʊl jɚ ˈspɑt/",
+      "image": "rednote/live-lep101/12.webp",
+      "sourcePanels": [
+        16
       ],
-      "antonyms": [
-       "the line starts here",
-       "front of the line"
-      ],
-      "examples": [
-       "Excuse me, the line starts back there.",
-       "The line starts back there, by the door."
-      ],
-      "historicalEvolution": "A script from service culture: stating where the line 'starts' corrects without the word 'you' or blame."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/heɪ ə ðə laɪn stɑrts bæk ðɛr/",
-     "fastIpa": "/heɪ ə ðə laɪn stɑrts bæk ðɛr/",
-     "carefulSpeakerGuide": "HEY! Uh, / the LINE STARTS BACK THERE.",
-     "fastSpeechFeatures": [
-      "Stress walks to 'back there', the payload of the correction."
-     ],
-     "intonationAndChunking": "Hey! Uh, the line starts back there ↘ — correction delivered as directions.",
-     "keyDifference": "Little reduction; corrections are pronounced clearly enough to be obeyed."
-    },
-    "naturalSpeechIpa": "/heɪ ə ðə laɪn stɑrts bæk ðɛr/",
-    "grammar": {
-     "structure": "A corrected statement: hesitation 'Hey! Uh,' + information sentence 'the line starts back there'.",
-     "points": [
-      {
-       "label": "Information instead of accusation",
-       "excerpt": "the line starts back there",
-       "explanation": "The grammar is a plain statement about the line, not about the person — the politeness is structural."
+      "focus": "hold your spot",
+      "analysis": {
+        "translation": "哦，你是想让我帮你占位？",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — a natural echo question for confirming a request, and \"hold your spot\" is the American collocation for keeping someone's place.",
+          "evidence": [
+            "Statement word order with rising intonation (\"you want me to...?\") is the normal way to confirm a request in conversation.",
+            "\"want me to\" + verb is the usual way to restate what someone is asking you to do.",
+            "\"hold your spot\" is characteristically American; British English prefers \"keep your place.\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "hold someone's spot",
+            "chinese": "帮某人占位",
+            "ipa": "/ˌhoʊld ˈsʌmˌwʌnz ˈspɑt/",
+            "originalMeaning": "To keep someone's place in a line or a seat while they step away; here the listener restates the request to confirm it.",
+            "synonyms": [
+              "save someone's spot",
+              "save someone's place"
+            ],
+            "antonyms": [
+              "lose your spot"
+            ],
+            "examples": [
+              "Will you hold my spot while I grab a coffee?",
+              "She held our spot in the parade crowd for two hours."
+            ],
+            "historicalEvolution": "\"Hold\" meaning to reserve (\"hold a room\") is long established; its pairing with informal \"spot\" is modern colloquial American English."
+          },
+          {
+            "term": "want someone to do something",
+            "chinese": "想让某人做某事",
+            "ipa": "/ˈwɑnt ˈsʌmˌwʌn tu ˈdu ˈsʌmθɪŋ/",
+            "originalMeaning": "The pattern for saying what you would like another person to do; here it restates the other woman's request.",
+            "synonyms": [
+              "would like someone to",
+              "need someone to"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Do you want me to pick you up after work?",
+              "My boss wants us to finish the report by Friday."
+            ],
+            "historicalEvolution": "\"Want\" comes from Old Norse vanta \"to lack\"; its sense of \"desire\" developed in the 1700s, and the \"want someone to\" pattern is standard Modern English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈoʊ | ju ˈwɑnt mi tə ˈhoʊld jɚ ˈspɑt/",
+          "fastIpa": "/oʊ jə ˈwɑn mi tə ˈhoʊl jɚ ˈspɑt/",
+          "carefulSpeakerGuide": "OH, / you WANT me to HOLD your SPOT?",
+          "fastSpeechFeatures": [
+            "\"want me\": the /t/ drops between /n/ and /m/, [ˈwɑn mi].",
+            "\"hold your\": the /d/ often drops or blends toward [dʒ]; [ˈhoʊl jɚ] is common.",
+            "\"your\": weak rhotic form [jɚ]."
+          ],
+          "intonationAndChunking": "OH / you WANT me to hold your SPOT? ↗ — rising confirmation question; the focus is \"spot.\"",
+          "keyDifference": "Careful speech keeps the /t/ in \"want\" and the /d/ in \"hold\"; fluent speech drops both and weakens \"your.\""
+        },
+        "grammar": {
+          "structure": "Interjection \"Oh\" + declarative question: subject \"you\" + verb \"want\" + object \"me\" + to-infinitive clause \"to hold your spot.\"",
+          "points": [
+            {
+              "label": "Declarative question",
+              "excerpt": "you want me to hold your spot?",
+              "explanation": "Statement word order with rising intonation checks that the speaker understood; \"Do you want me to...?\" would be a more neutral, open question."
+            },
+            {
+              "label": "Verb + object + to-infinitive",
+              "excerpt": "want me to hold",
+              "explanation": "\"Want\" takes an object and a to-infinitive (\"want me to hold\"), not a that-clause (\"want that I hold\" is wrong)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a queue in a busy airport café: a friendly woman in line raises her eyebrows and points to herself, then to the spot in front of her, checking with the young woman about to step away; bright indoor lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊ jə ˈwɑn mi tə ˈhoʊl jɚ ˈspɑt/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of two young women standing in a queue inside a bright transit station, one with long dark curly hair in a white ruffled blouse, the other blond in a blue shirt, other travelers lined up behind them, daylight, medium shot, no text or logos."
-   },
-   "sourceText": "Hey! Uh, the line is behind us."
-  },
-  {
-   "id": "09",
-   "text": "Yeah, the line starts back there.",
-   "speaker": "女B",
-   "ipa": "/jæ ðə laɪn stɑrts bæk ðɛr/",
-   "image": "rednote/live-lep101/09.webp",
-   "sourcePanels": [
-    13
-   ],
-   "focus": "starts back there",
-   "analysis": {
-    "translation": "没错，队伍是从后面排起的。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the second voice repeats the correction verbatim; in American public spaces, a bystander's echo is what turns one person's remark into social pressure.",
-     "evidence": [
-      "Repetition by a second speaker is a real enforcement mechanism in queues.",
-      "'Yeah' up front aligns her with the first speaker before the cutter can argue."
-     ]
-    },
-    "terms": [
-     {
-      "term": "back there",
-      "chinese": "在后面那边",
-      "ipa": "/bæk ðɛr/",
-      "originalMeaning": "At that place behind or further back, usually with a pointing gesture.",
-      "synonyms": [
-       "over there",
-       "behind us"
+    {
+      "id": "13",
+      "text": "Sure.",
+      "speaker": "女B",
+      "ipa": "/ˈʃɝ/",
+      "image": "rednote/live-lep101/13.webp",
+      "sourcePanels": [
+        18
       ],
-      "antonyms": [
-       "right here",
-       "up front"
-      ],
-      "examples": [
-       "The line starts back there, past the rope.",
-       "Your gate is back there, on the left."
-      ],
-      "historicalEvolution": "A deictic pair with 'back here': the queue's geography is described from the speaker's position."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/jæ ðə laɪn stɑrts bæk ðɛr/",
-     "fastIpa": "/jæ ðə laɪn stɑrts bæk ðɛr/",
-     "carefulSpeakerGuide": "YEAH, / the LINE STARTS BACK THERE.",
-     "fastSpeechFeatures": [
-      "Same stress map as the first delivery — the echo is meant to sound identical."
-     ],
-     "intonationAndChunking": "Yeah, the line starts back there ↘ — second voice, same words.",
-     "keyDifference": "Careful and fluent forms coincide; solidarity is in the repetition."
-    },
-    "naturalSpeechIpa": "/jæ ðə laɪn stɑrts bæk ðɛr/",
-    "grammar": {
-     "structure": "A backing statement: 'Yeah' + the same information sentence, repeated word for word.",
-     "points": [
-      {
-       "label": "Verbatim echo as support",
-       "excerpt": "the line starts back there",
-       "explanation": "Repeating the exact sentence — not a paraphrase — signals a united front; the grammar's sameness is the point."
+      "focus": "Sure",
+      "analysis": {
+        "translation": "行啊。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"Sure\" on its own is a warm, casual yes, especially frequent in American speech but natural everywhere.",
+          "evidence": [
+            "A one-word \"Sure\" is the normal relaxed way to agree to a small favor.",
+            "\"No problem\" or \"Of course\" would be equally natural replies."
+          ]
+        },
+        "terms": [
+          {
+            "term": "sure",
+            "chinese": "行啊；没问题",
+            "ipa": "/ʃʊr/",
+            "originalMeaning": "A casual, friendly \"yes\" to a request or offer; here it agrees to keep the other woman's place.",
+            "synonyms": [
+              "no problem",
+              "of course",
+              "you got it"
+            ],
+            "antonyms": [
+              "no",
+              "sorry, I can't"
+            ],
+            "examples": [
+              "\"Can you send me the address?\" \"Sure, one sec.\"",
+              "\"Mind if I open the window?\" \"Sure, go ahead.\""
+            ],
+            "historicalEvolution": "From Old French seur, from Latin securus \"free from care\"; its use as a stand-alone \"yes\" developed in nineteenth-century American English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈʃʊr/",
+          "fastIpa": "/ˈʃɝ/",
+          "carefulSpeakerGuide": "SURE.",
+          "fastSpeechFeatures": [
+            "\"Sure\": careful [ʃʊr] often reduces to [ʃɝ] in quick, casual speech."
+          ],
+          "intonationAndChunking": "SURE ↘ — a single friendly fall; the whole word is the focus.",
+          "keyDifference": "Careful speech has the [ʊ] vowel before r; fluent speech merges it into an r-colored [ɝ]."
+        },
+        "grammar": {
+          "structure": "One-word response standing for a full affirmative answer.",
+          "points": [
+            {
+              "label": "Ellipsis in a response",
+              "excerpt": "Sure.",
+              "explanation": "The adverb alone answers the request, standing for \"Sure, I'll hold your spot\"; this brevity is normal in casual replies."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a queue in a busy airport café: a smiling woman gives a reassuring nod and a thumbs-up to a young woman who is stepping out of line toward a side corridor; bright indoor lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈʃɝ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of two young women standing in a queue inside a bright transit station, one with long dark curly hair in a white ruffled blouse, the other blond in a blue shirt, other travelers lined up behind them, daylight, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "10",
-   "text": "Um, I need to go to the washroom.",
-   "speaker": "女A",
-   "ipa": "/əm aɪ nid tə ɡoʊ tə ðə ˈwɑʃˌrum/",
-   "image": "rednote/live-lep101/10.webp",
-   "sourcePanels": [
-    14
-   ],
-   "focus": "washroom",
-   "analysis": {
-    "translation": "嗯……我想去一下洗手间。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'I need to go to the washroom' is natural North American English; 'washroom' is the Canadian-preferred term and is fully understood in the US, where 'restroom' is the most common public-sign word.",
-     "evidence": [
-      "'I need to go to the...' is the standard lead-in before asking someone to hold your place.",
-      "Announcing the errand first is what makes the coming favor reasonable."
-     ]
-    },
-    "terms": [
-     {
-      "term": "washroom",
-      "chinese": "洗手间",
-      "ipa": "/ˈwɑʃˌrum/",
-      "originalMeaning": "A room with a toilet (and sink); the usual Canadian term, common in US homes and understood everywhere in the US.",
-      "synonyms": [
-       "restroom",
-       "bathroom"
+    {
+      "id": "14",
+      "text": "Thanks!",
+      "speaker": "女A",
+      "ipa": "/ˈθæŋks/",
+      "image": "rednote/live-lep101/14.webp",
+      "sourcePanels": [
+        19
       ],
-      "antonyms": [
-       "kitchen",
-       "locker room"
-      ],
-      "examples": [
-       "Um, I need to go to the washroom.",
-       "The washroom is down the hall on the right."
-      ],
-      "historicalEvolution": "A euphemism compound ('wash' + 'room') from the era when naming the fixture itself was impolite; 'restroom' is its American twin."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/əm aɪ nid tə ɡoʊ tə ðə ˈwɑʃˌrum/",
-     "fastIpa": "/əm aɪ nid tə ɡoʊ tə ðə ˈwɑʃˌrum/",
-     "carefulSpeakerGuide": "UM, / I NEED to go to the WASHroom.",
-     "fastSpeechFeatures": [
-      "'to' reduces to /tə/ twice; 'washroom' carries the information stress."
-     ],
-     "intonationAndChunking": "Um, I need to go to the washroom ↘ — errand announced.",
-     "keyDifference": "The fluent version lightens the 'to's; the careful version sounds like reading a sign aloud."
-    },
-    "naturalSpeechIpa": "/əm aɪ nid tə ɡoʊ tə ðə ˈwɑʃˌrum/",
-    "grammar": {
-     "structure": "A need statement: filler 'Um' + 'I need to go to the washroom', setting up the request that follows.",
-     "points": [
-      {
-       "label": "Need formula",
-       "excerpt": "I need to go to the",
-       "explanation": "'I need to' states the errand as necessity, not whim — the social license for leaving the line."
+      "focus": "Thanks",
+      "analysis": {
+        "translation": "谢啦！",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"Thanks!\" is the casual, everyday way to express gratitude, natural in all varieties of English.",
+          "evidence": [
+            "\"Thanks\" is more casual than \"Thank you\" and suits a quick favor.",
+            "The exclamation mark conveys cheerful appreciation."
+          ]
+        },
+        "terms": [
+          {
+            "term": "thanks",
+            "chinese": "谢啦",
+            "ipa": "/θæŋks/",
+            "originalMeaning": "A casual way of saying thank you; here it thanks the other woman for agreeing to keep the speaker's place.",
+            "synonyms": [
+              "thank you",
+              "appreciate it",
+              "thanks a lot"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Thanks! I owe you one.",
+              "Thanks for the ride — see you tomorrow."
+            ],
+            "historicalEvolution": "From the plural noun \"thanks\" (Old English þanc \"thought, gratitude\"); its use as a stand-alone expression of gratitude dates from at least the sixteenth century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈθæŋks/",
+          "fastIpa": "/ˈθæŋks/",
+          "carefulSpeakerGuide": "THANKS!",
+          "fastSpeechFeatures": [
+            "\"Thanks\": voiceless [θ] at the start, not [s] or [t]; the cluster [ŋks] is fully pronounced."
+          ],
+          "intonationAndChunking": "THANKS! ↘ — one stressed syllable with a bright fall; the whole word is the focus.",
+          "keyDifference": "There is little difference; a hurried speaker shortens the vowel and the [k] can be very light."
+        },
+        "grammar": {
+          "structure": "One-word expression of gratitude (plural noun used as an interjection).",
+          "points": [
+            {
+              "label": "Fixed expression",
+              "excerpt": "Thanks!",
+              "explanation": "A plural noun used on its own as a complete utterance; it is the casual counterpart of \"Thank you.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a busy airport café: a young woman hurrying out of a queue toward a side corridor glances back over her shoulder with a grateful smile at the woman holding her place; bright indoor lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈθæŋks/"
       }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo of two young women standing in a queue inside a bright transit station, one with long dark curly hair in a white ruffled blouse, the other blond in a blue shirt, other travelers lined up behind them, daylight, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "11",
-   "text": "Can you hold my spot?",
-   "speaker": "女A",
-   "ipa": "/kən jə hoʊld maɪ spɑt/",
-   "image": "rednote/live-lep101/11.webp",
-   "sourcePanels": [
-    15,
-    17
-   ],
-   "focus": "hold my spot",
-   "analysis": {
-    "translation": "你能帮我占一下位置吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Can you hold my spot?' is the idiomatic request; her burned-in 'keep my place' mixes two near-misses ('keep' and 'place') and is not what Americans say in a line.",
-     "evidence": [
-      "'Hold' is the verb for keeping something reserved temporarily — spots, seats, tables.",
-      "'Spot' is the queue word for your position; 'place' belongs to rankings and addresses."
-     ]
-    },
-    "terms": [
-     {
-      "term": "hold my spot",
-      "chinese": "帮我占着位置",
-      "ipa": "/hoʊld maɪ spɑt/",
-      "originalMeaning": "To keep someone's place in a queue while they step away briefly.",
-      "synonyms": [
-       "save my spot",
-       "hold my place"
-      ],
-      "antonyms": [
-       "take my spot",
-       "give up my spot"
-      ],
-      "examples": [
-       "Can you hold my spot? I'll be right back.",
-       "She held my spot while I grabbed a coffee."
-      ],
-      "historicalEvolution": "From 'hold' in its keeping sense (hold a reservation, hold the line) + 'spot' as a marked position — a place you can guard."
-     },
-     {
-      "term": "keep my place",
-      "chinese": "（错误搭配）占位",
-      "ipa": "/kip maɪ pleɪs/",
-      "originalMeaning": "A learner literalism: neither 'keep' nor 'place' is the queue collocation in American English.",
-      "synonyms": [
-       "(not idiomatic)"
-      ],
-      "antonyms": [
-       "hold my spot",
-       "save my place"
-      ],
-      "examples": [
-       "Dictionaries won't list 'keep my place' for queues.",
-       "He kept his place in the history books — a different, figurative sense."
-      ],
-      "historicalEvolution": "Included as a warning: each word is understandable, but the combination is not the phrase — collocations, not vocabulary, are what fail here."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/kæn ju hoʊld maɪ spɑt/",
-     "fastIpa": "/kən jə hoʊld maɪ spɑt/",
-     "carefulSpeakerGuide": "Can you HOLD my SPOT?",
-     "fastSpeechFeatures": [
-      "Fluent speech weakens 'can you' to /kən jə/; 'hold my spot' stays crisp."
-     ],
-     "intonationAndChunking": "Can you hold my spot? ↗ — small favor, standard words.",
-     "keyDifference": "The fluent version compresses the modal frame; the careful version separates 'can you', sounding more formal."
-    },
-    "naturalSpeechIpa": "/kən jə hoʊld maɪ spɑt/",
-    "grammar": {
-     "structure": "A favor question: 'Can you hold my spot?' — modal + 'hold' + position noun.",
-     "points": [
-      {
-       "label": "Collocation over translation",
-       "excerpt": "hold my spot",
-       "explanation": "Both content words are fixed by convention: 'hold' (not 'keep') and 'spot' (not 'place') — the sentence is short, so the collocation is the entire lesson."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo of two young women standing in a queue inside a bright transit station, one with long dark curly hair in a white ruffled blouse, the other blond in a blue shirt, other travelers lined up behind them, daylight, medium shot, no text or logos."
-   },
-   "sourceText": "Can you, uh, keep my place?"
-  },
-  {
-   "id": "12",
-   "text": "Oh, you want me to hold your spot?",
-   "speaker": "女B",
-   "ipa": "/oʊ jə ˈwɑnə hoʊld jɚ spɑt/",
-   "image": "rednote/live-lep101/12.webp",
-   "sourcePanels": [
-    16
-   ],
-   "focus": "hold your spot",
-   "analysis": {
-    "translation": "噢，你是想让我帮你占位置吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Oh, you want me to hold your spot?' is the comprehension echo again: she restates the favor in the correct phrase before agreeing.",
-     "evidence": [
-      "'You want me to...?' confirms the task and quietly models 'your spot' (not 'your place').",
-      "The echo gives the learner a second hearing of the target phrase from the other chair."
-     ]
-    },
-    "terms": [
-     {
-      "term": "you want me to",
-      "chinese": "你是想让我……吗",
-      "ipa": "/ju wɑnt mi tə/",
-      "originalMeaning": "A confirmation formula restating a request as the hearer's task.",
-      "synonyms": [
-       "you'd like me to",
-       "shall I"
-      ],
-      "antonyms": [
-       "I'll do it",
-       "you said"
-      ],
-      "examples": [
-       "Oh, you want me to hold your spot?",
-       "You want me to sign here?"
-      ],
-      "historicalEvolution": "Built on 'want someone to do something' — the grammar of delegated tasks, softened here into a check."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/oʊ ju wɑnt mi tə hoʊld jʊr spɑt/",
-     "fastIpa": "/oʊ jə ˈwɑnə hoʊld jɚ spɑt/",
-     "carefulSpeakerGuide": "OH, / you WANT me to HOLD your SPOT?",
-     "fastSpeechFeatures": [
-      "Fluent speech runs 'want me to' toward /ˈwɑnə/ and 'your' to /jɚ/."
-     ],
-     "intonationAndChunking": "Oh, you want me to hold your spot? ↗ — task confirmed before the yes.",
-     "keyDifference": "The fluent version is heavily blended; the careful version articulates 'want me to', which can sound like a challenge if over-stressed."
-    },
-    "naturalSpeechIpa": "/oʊ jə ˈwɑnə hoʊld jɚ spɑt/",
-    "grammar": {
-     "structure": "A confirmation question: 'you want me to hold your spot?' with rising intonation doing the question work.",
-     "points": [
-      {
-       "label": "Statement-question intonation",
-       "excerpt": "you want me to hold your spot?",
-       "explanation": "No inversion — the declarative word order plus a rise turns the restatement into a check, the casual American way to confirm favors."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo of two young women standing in a queue inside a bright transit station, one with long dark curly hair in a white ruffled blouse, the other blond in a blue shirt, other travelers lined up behind them, daylight, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "13",
-   "text": "Sure.",
-   "speaker": "女B",
-   "ipa": "/ʃʊr/",
-   "image": "rednote/live-lep101/13.webp",
-   "sourcePanels": [
-    18
-   ],
-   "focus": "Sure",
-   "analysis": {
-    "translation": "没问题。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — a standalone 'Sure.' is the complete American yes for small favors; nothing else is required.",
-     "evidence": [
-      "One-word grants are warmer than they look — hesitation would be the rude part.",
-      "Compare 'Oh, sure.' earlier: same word, extra sparkle for the bigger favor."
-     ]
-    },
-    "terms": [
-     {
-      "term": "sure",
-      "chinese": "没问题；当然",
-      "ipa": "/ʃʊr/",
-      "originalMeaning": "A complete, friendly affirmative answer to a request.",
-      "synonyms": [
-       "sure thing",
-       "of course"
-      ],
-      "antonyms": [
-       "can't",
-       "sorry"
-      ],
-      "examples": [
-       "Can you hold my spot? — Sure.",
-       "Sure, I'll watch your bag."
-      ],
-      "historicalEvolution": "From Latin 'securus' — the answer still performs being unbothered."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ʃʊr/",
-     "fastIpa": "/ʃʊr/",
-     "carefulSpeakerGuide": "SURE.",
-     "fastSpeechFeatures": [
-      "A single falling beat — instant and final."
-     ],
-     "intonationAndChunking": "Sure. ↘ — favor granted.",
-     "keyDifference": "No careful/fluent difference at one word."
-    },
-    "naturalSpeechIpa": "/ʃʊr/",
-    "grammar": {
-     "structure": "A one-word speech act: assent with no verb, subject, or object.",
-     "points": [
-      {
-       "label": "Bare assent",
-       "excerpt": "Sure.",
-       "explanation": "Fixed reply words ('Sure.', 'Deal.') are full turns; grammar is supplied by the request they answer."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo of two young women standing in a queue inside a bright transit station, one with long dark curly hair in a white ruffled blouse, the other blond in a blue shirt, other travelers lined up behind them, daylight, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "14",
-   "text": "Thanks!",
-   "speaker": "女A",
-   "ipa": "/θæŋks/",
-   "image": "rednote/live-lep101/14.webp",
-   "sourcePanels": [
-    19
-   ],
-   "focus": "Thanks",
-   "analysis": {
-    "translation": "谢谢！",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Thanks!' closes the exchange; American queue favors run on this quick thank-you loop.",
-     "evidence": [
-      "Exclaimed 'Thanks!' is the casual twin of 'Thank you!' — same warmth, one beat shorter.",
-      "Ending on gratitude (not on the favor) is the social full stop."
-     ]
-    },
-    "terms": [
-     {
-      "term": "thanks",
-      "chinese": "谢谢",
-      "ipa": "/θæŋks/",
-      "originalMeaning": "The everyday gratitude word, slightly more casual than 'thank you'.",
-      "synonyms": [
-       "thank you",
-       "thanks a lot"
-      ],
-      "antonyms": [
-       "(nothing)",
-       "yeah"
-      ],
-      "examples": [
-       "Thanks! I'll be two minutes.",
-       "Thanks for waiting."
-      ],
-      "historicalEvolution": "Plural in form from Old English 'thancas' (grateful thoughts) — historically a noun turned interjection."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/θæŋks/",
-     "fastIpa": "/θæŋks/",
-     "carefulSpeakerGuide": "THANKS!",
-     "fastSpeechFeatures": [
-      "Bright, short, final — pitch falls with a smile."
-     ],
-     "intonationAndChunking": "Thanks! ↗ — loop closed.",
-     "keyDifference": "Identical in both registers; speed is the only variable."
-    },
-    "naturalSpeechIpa": "/θæŋks/",
-    "grammar": {
-     "structure": "A bare gratitude interjection closing the scene.",
-     "points": [
-      {
-       "label": "Closing formula",
-       "excerpt": "Thanks!",
-       "explanation": "Like 'Sure.', it is a complete turn; the favor-grant-thanks triangle needs no further grammar."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo of two young women standing in a queue inside a bright transit station, one with long dark curly hair in a white ruffled blouse, the other blond in a blue shirt, other travelers lined up behind them, daylight, medium shot, no text or logos."
-   }
-  }
- ]
+    }
+  ]
 }

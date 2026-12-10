@@ -13,7 +13,7 @@
       "id": "01",
       "text": "She did it!",
       "speaker": "女球迷",
-      "ipa": "/ʃi dɪd ɪt/",
+      "ipa": "/ʃi ˈdɪɾɪt̚/",
       "image": "rednote/live-lep030/01.webp",
       "sourcePanels": [
         2
@@ -22,510 +22,543 @@
       "analysis": {
         "translation": "她做到了！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the universal victory cry. 'She did it!' needs no object because the whole stadium knows what 'it' is: the title. The exclamation is the standard American formula for a completed feat witnessed live.",
+          "status": "shared",
+          "explanation": "Yes — the standard triumphant exclamation after someone achieves something hard, natural everywhere.",
           "evidence": [
-            "'Did it!' is the set celebration for an achieved goal, from graduations to championships.",
-            "The pronoun 'it' refers to the entire endeavor, not a single shot."
+            "“did it” with a vague “it” means “achieved the goal”; the goal is obvious from context.",
+            "Americans also shout “She won!” or “She actually did it!”"
           ]
         },
         "terms": [
           {
             "term": "do it",
-            "chinese": "做到；完成（那件大事）",
-            "ipa": "/du ɪt/",
-            "originalMeaning": "To accomplish the thing attempted; in victory cries, the whole campaign — the match, the title — compressed into 'it'.",
+            "chinese": "做到；成功",
+            "ipa": "/ˈdu ɪt/",
+            "originalMeaning": "To succeed at a difficult goal everyone was hoping for, with “it” standing for the achievement. Here it means Zheng won the title.",
             "synonyms": [
               "pull it off",
-              "achieve it",
-              "make it happen"
+              "make it",
+              "win"
             ],
             "antonyms": [
               "fall short",
               "blow it"
             ],
             "examples": [
-              "She did it — she actually won the whole tournament.",
-              "After three years of trying, he finally did it."
+              "You did it! You passed the bar exam!",
+              "After three tries, we finally did it and reached the summit."
             ],
-            "historicalEvolution": "The formula gained its modern charge from sports broadcasting, where 'she did it!' over the final point is the caller's simplest and strongest line."
+            "historicalEvolution": "An ordinary verb phrase; the celebratory “You did it!” sense, where “it” is the long-awaited success, is common in modern informal English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ʃi dɪd ɪt/",
-          "fastIpa": "/ʃi dɪd ɪt/",
+          "slowIpa": "/ʃi ˈdɪd ɪt/",
+          "fastIpa": "/ʃi ˈdɪɾɪt̚/",
           "carefulSpeakerGuide": "she DID it!",
           "fastSpeechFeatures": [
-            "Three quick beats with the stress on 'did'; the /d/ of 'did' links into 'it'."
+            "“did it”: the /d/ between vowels is flapped and links to “it,” [ˈdɪɾɪt].",
+            "“it”: the final /t/ is unreleased."
           ],
-          "intonationAndChunking": "she DID it ↘! — one falling burst of triumph; the whole stadium's knowledge is inside 'it'.",
-          "keyDifference": "Careful and fluent delivery are identical; the cry is built for noise."
+          "intonationAndChunking": "she DID it ↘ — one excited group with a high start and sharp fall on DID.",
+          "keyDifference": "Careful speech separates “did” and “it”; fluent speech fuses them into “di-dit.”"
         },
-        "naturalSpeechIpa": "/ʃi dɪd ɪt/",
         "grammar": {
-          "structure": "Complete declarative exclamation: subject 'she' + past verb 'did' + object 'it'.",
+          "structure": "Main clause: subject “She” + past-tense verb “did” + object pronoun “it.”",
           "points": [
             {
-              "label": "Totalizing object 'it'",
+              "label": "Simple past for a just-completed event",
               "excerpt": "did it",
-              "explanation": "The object pronoun swallows the entire achievement — every match of the fortnight — because at the moment of victory the details no longer matter. The grammar of the cry is deliberately total: subject, deed, done."
+              "explanation": "American English commonly uses the simple past for something that has just happened; “She's done it!” is also possible but more British-sounding in this exclamation."
             }
           ]
         },
-        "imagePrompt": "A young woman tennis fan leaping up in a stadium seat, arms raised, celebrating a championship point, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of an ecstatic young woman fan in a packed tennis stadium leaping up with both arms raised, her friend beside her cheering; bright evening stadium floodlights, no branded signage. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʃi ˈdɪɾɪt̚/"
       }
     },
     {
       "id": "02",
       "text": "Zheng is the US Open champion.",
       "speaker": "女球迷",
-      "ipa": "/dʒʌŋ ɪz ðə ju ɛs ˈoʊpən ˈtʃæmpiən/",
+      "ipa": "/ˈdʒʌŋz ðə ˌjuɛs ˈoʊpən ˈtʃæmpiən/",
       "image": "rednote/live-lep030/02.webp",
       "sourcePanels": [
         3
       ],
       "focus": "US Open champion",
       "analysis": {
-        "translation": "Zheng 是美网冠军。",
+        "translation": "郑现在是美网冠军了！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the announcement form: present tense 'is' confers the title the second it is won. The champion's name in the burned-in caption is 'Zheng'; auto-transcripts elsewhere render it 'Zhang' or even 'Jenny', but the on-screen caption is authoritative for names in this series.",
+          "status": "shared",
+          "explanation": "Yes — natural sports talk; in writing Americans usually spell the tournament “U.S. Open.”",
           "evidence": [
-            "Sports titles are conferred in the present tense: 'X is the champion'.",
-            "'US Open champion' follows the standard tournament-plus-title pattern."
+            "“the US Open champion” uses the tournament name as a modifier, the normal way to name a title.",
+            "Present tense “is” states her new status, which fits announcing a result."
           ]
         },
         "terms": [
           {
             "term": "US Open champion",
-            "chinese": "美国网球公开赛冠军",
-            "ipa": "/ju ɛs ˈoʊpən ˈtʃæmpiən/",
-            "originalMeaning": "The winner of the US Open, the year's final Grand Slam, played in New York; the title is held until the next year's tournament.",
+            "chinese": "美网冠军",
+            "ipa": "/ˌju ˈɛs ˈoʊpən ˈtʃæmpiən/",
+            "originalMeaning": "The winner of the US Open, the tennis Grand Slam tournament held in New York every late summer. Here it states the title Zheng has just won.",
             "synonyms": [
               "US Open winner",
-              "the title holder"
+              "US Open titlist"
             ],
             "antonyms": [
-              "the runner-up",
-              "the defending champion (last year's)"
+              "runner-up",
+              "finalist"
             ],
             "examples": [
-              "Zheng is the US Open champion.",
-              "The US Open champion takes home the trophy tonight."
+              "He became the youngest US Open champion in decades.",
+              "Last year's US Open champion lost in the first round this time."
             ],
-            "historicalEvolution": "'Champion' is from Latin campus, 'field' — originally the fighter who stood on the field of combat; tennis keeps the word for the one left standing."
-          },
-          {
-            "term": "Zheng",
-            "chinese": "郑（球员姓氏，字幕为准）",
-            "ipa": "/dʒʌŋ/",
-            "originalMeaning": "The champion's surname as printed in the burned-in caption. Spoken English renders the pinyin 'Zh' as an initial /dʒ/ sound; transcripts that write 'Zhang' or 'Jenny' are mishearing the name.",
-            "synonyms": [
-              "(caption spelling: Zheng)"
-            ],
-            "antonyms": [
-              "Zhang (transcript error)",
-              "Jenny (transcript error)"
-            ],
-            "examples": [
-              "Zheng is the US Open champion.",
-              "The crowd chanted Zheng's name."
-            ],
-            "historicalEvolution": "Pinyin 'zh' represents a retroflex sound English lacks; English speakers approximate it with /dʒ/, which is why automated transcripts guess other names."
+            "historicalEvolution": "The tournament began in 1881 as the U.S. National Championships and became the US Open in 1968, when professionals were admitted; champion comes from Latin campio “fighter,” via French."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/dʒʌŋ ɪz ðə ju ɛs ˈoʊpən ˈtʃæmpiən/",
-          "fastIpa": "/dʒʌŋ ɪz ðə ju ɛs ˈoʊpən ˈtʃæmpiən/",
-          "carefulSpeakerGuide": "ZHENG / is the US O-pen / CHAM-pi-on",
+          "slowIpa": "/ˈdʒʌŋ ɪz ðə ˌju ˈɛs ˈoʊpən ˈtʃæmpiən/",
+          "fastIpa": "/ˈdʒʌŋz ðə ˌjuɛs ˈoʊpən ˈtʃæmpiən/",
+          "carefulSpeakerGuide": "ZHENG is the U-S O-pen CHAM-pi-on.",
           "fastSpeechFeatures": [
-            "The name is delivered carefully by fans precisely because its spelling matters to them; the title phrase carries the stress."
+            "“Zheng is”: “is” contracts to [z] after the name, [ˈdʒʌŋz].",
+            "“US Open”: the letters run together, [juɛs ˈoʊpən], with stress on “Open.”"
           ],
-          "intonationAndChunking": "ZHENG is the US Open CHAM-pion ↘ — an announcement fall; focus on 'champion', the new fact.",
-          "keyDifference": "Careful delivery separates the name and title; fluent delivery runs the announcement as one headline, as stadium speech does."
+          "intonationAndChunking": "ZHENG is the US Open CHAMpion ↘ — one group; the final fall on CHAMpion delivers the news.",
+          "keyDifference": "Careful speech says “Zheng is” as two words; fluent speech contracts it to “Zheng's.” Americans usually say the name with an English “J” or “Zh” sound."
         },
-        "naturalSpeechIpa": "/dʒʌŋ ɪz ðə ju ɛs ˈoʊpən ˈtʃæmpiən/",
         "grammar": {
-          "structure": "Declarative clause: subject 'Zheng' + present copula 'is' + title noun phrase 'the US Open champion'.",
+          "structure": "Main clause: subject “Zheng” + linking verb “is” + noun phrase complement “the US Open champion.”",
           "points": [
             {
-              "label": "Present tense of conferral",
-              "excerpt": "is the US Open champion",
-              "explanation": "The title exists from the moment of the final point, so the present tense is not a summary but the conferral itself — the same grammar as 'you are the winner'. Yesterday she was a finalist; the copula marks the change of state."
-            },
-            {
-              "label": "Name authority note",
-              "excerpt": "Zheng",
-              "explanation": "Names in this series follow the burned-in caption over any transcript: the caption reads 'Zheng', while machine transcripts of the audio produce 'Zhang' and 'Jenny'. Learners quoting the champion should use the captioned name."
+              "label": "Proper noun as modifier",
+              "excerpt": "the US Open champion",
+              "explanation": "The tournament name works like an adjective before “champion”; “the” is needed because there is only one champion per year."
             }
           ]
         },
-        "imagePrompt": "A young woman fan in a stadium pointing at the court and announcing the new champion to the crowd around her, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 wide shot of an Asian woman tennis player on a hard court falling to her knees in triumph, racket dropped, as a packed night stadium erupts behind her; bright stadium floodlights, no branded signage. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdʒʌŋz ðə ˌjuɛs ˈoʊpən ˈtʃæmpiən/"
       }
     },
     {
       "id": "03",
       "text": "What a comeback!",
       "speaker": "男球迷",
-      "ipa": "/wʌt ə ˈkʌmˌbæk/",
+      "ipa": "/ˈwʌɾə ˈkʌmbæk/",
       "image": "rednote/live-lep030/03.webp",
       "sourcePanels": [
         4
       ],
       "focus": "comeback",
       "analysis": {
-        "translation": "多么惊人的逆转啊！",
+        "translation": "这逆转太精彩了！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the standard sports exclamation. 'What a comeback!' uses the 'What a + noun!' frame, and 'comeback' is the precise term for winning after trailing — the story of this final, as the later lines confirm (an early break lost, then the rally).",
+          "status": "shared",
+          "explanation": "Yes — a stock sports exclamation used everywhere.",
           "evidence": [
-            "'What a + noun!' is the everyday exclamatory frame for impressive things.",
-            "'Comeback' is the core noun of sports narrative in American English."
+            "“What a + noun!” is the standard exclamative frame.",
+            "“comeback” is the usual sports word for winning after being behind."
           ]
         },
         "terms": [
           {
             "term": "comeback",
-            "chinese": "逆转；后来居上；翻盘",
+            "chinese": "逆转；反败为胜",
             "ipa": "/ˈkʌmˌbæk/",
-            "originalMeaning": "A recovery from a losing position to victory; also used for a performer's return to success. In this final, Zheng trailed early and won.",
+            "originalMeaning": "A recovery from a losing position to win, or a return to success after a decline. Here it means Zheng won after trailing.",
             "synonyms": [
               "turnaround",
-              "rally (in scoring)",
-              "fightback"
+              "rally",
+              "reversal"
             ],
             "antonyms": [
               "collapse",
-              "blowout loss"
+              "choke"
             ],
             "examples": [
-              "What a comeback — she was down a break in the third.",
-              "The veteran's comeback stunned the crowd."
+              "The Patriots' comeback in that Super Bowl is still legendary.",
+              "Vinyl records have made a huge comeback."
             ],
-            "historicalEvolution": "A transparent compound of 'come' + 'back'; American sports writing made it the headline word for reversed fortunes in the 20th century."
+            "historicalEvolution": "From the verb phrase “come back”; the noun meaning a return to former success is recorded from the early 1900s, especially in American sports writing."
+          },
+          {
+            "term": "What a (noun)!",
+            "chinese": "多么……啊！",
+            "ipa": "/ˈwʌt ə/",
+            "originalMeaning": "An exclamation pattern expressing strong admiration or surprise about the noun. Here it praises the comeback.",
+            "synonyms": [
+              "Such a (noun)!",
+              "That was some (noun)!"
+            ],
+            "antonyms": [],
+            "examples": [
+              "What a view! I can see the whole city.",
+              "What a day. I'm going straight to bed."
+            ],
+            "historicalEvolution": "Exclamative “what a” is attested since Middle English and remains the most common exclamation frame for singular nouns."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wʌt ə ˈkʌmˌbæk/",
-          "fastIpa": "/wʌt ə ˈkʌmˌbæk/",
+          "slowIpa": "/ˈwʌt ə ˈkʌmˌbæk/",
+          "fastIpa": "/ˈwʌɾə ˈkʌmbæk/",
           "carefulSpeakerGuide": "WHAT a COME-back!",
           "fastSpeechFeatures": [
-            "'What a' runs light and fast; the noun carries the whole exclamation."
+            "“What a”: the /t/ between vowels is flapped, [ˈwʌɾə], “wuh-da.”"
           ],
-          "intonationAndChunking": "WHAT a COME-back ↘! — focus on 'comeback', the story of the match in one word.",
-          "keyDifference": "Careful and fluent delivery match; the frame is a fixed exclamatory unit."
+          "intonationAndChunking": "what a COMEback ↘ — one group with a high, excited fall on COME.",
+          "keyDifference": "Careful speech says a clear t in “what”; fluent speech flaps it to “wha-da.”"
         },
-        "naturalSpeechIpa": "/wʌt ə ˈkʌmˌbæk/",
         "grammar": {
-          "structure": "Exclamatory noun phrase: 'What a' + noun 'comeback', the full clause ('that was a comeback') ellipted.",
+          "structure": "Exclamative phrase: “What a” + noun “comeback” (no verb).",
           "points": [
             {
-              "label": "'What a' exclamatory frame",
-              "excerpt": "What a comeback!",
-              "explanation": "The frame evaluates without predicating: no verb is needed because the judgment is the message. It belongs to the family of spectator cries ('What a shot!', 'What a save!') that let a crowd react in one breath."
+              "label": "Exclamative What a + noun",
+              "excerpt": "What a comeback",
+              "explanation": "With a singular countable noun, “What a” expresses strong feeling; no verb is needed, and the word order differs from a question."
             }
           ]
         },
-        "imagePrompt": "A young man tennis fan in a stadium seat with both hands on his head in amazement at the turnaround, medium close shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of two tennis fans in a night stadium, a man with hands on his head in disbelief and a woman cheering, the crowd on its feet behind them; bright floodlights, no branded signage. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwʌɾə ˈkʌmbæk/"
       }
     },
     {
       "id": "04",
       "text": "Unbelievable.",
       "speaker": "女球迷",
-      "ipa": "/ˌʌnbɪˈlivəbəl/",
+      "ipa": "/ˌʌnbəˈlivəbl̩/",
       "image": "rednote/live-lep030/04.webp",
       "sourcePanels": [
         5
       ],
       "focus": "Unbelievable",
       "analysis": {
-        "translation": "难以置信。",
+        "translation": "简直不敢相信。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the one-word verdict of stunned fans everywhere. As a standalone, 'Unbelievable' does not accuse anyone of lying; it certifies that the witnessed event exceeded expectation — the standard American sports-crowd use.",
+          "status": "shared",
+          "explanation": "Yes — a natural one-word exclamation of amazement everywhere.",
           "evidence": [
-            "Standalone 'Unbelievable.' is a stock reaction to witnessed feats.",
-            "The falling contour marks awe; a rising one would mark doubt."
+            "“Unbelievable.” used alone expresses awe; it can also express annoyance, but the cheering context makes it positive.",
+            "Casual American alternatives: “Insane.” “Incredible.” “I can't believe it.”"
           ]
         },
         "terms": [
           {
             "term": "unbelievable",
-            "chinese": "难以置信的；不可思议的（赞叹）",
-            "ipa": "/ˌʌnbɪˈlivəbəl/",
-            "originalMeaning": "So extraordinary it strains belief; in fan speech, pure praise for what was just seen with one's own eyes.",
+            "chinese": "难以置信",
+            "ipa": "/ˌʌnbəˈlivəbəl/",
+            "originalMeaning": "So extraordinary that it is hard to believe, used for amazing good or bad events. Here it expresses awe at the comeback.",
             "synonyms": [
               "incredible",
-              "unreal",
-              "mind-blowing"
+              "amazing",
+              "insane"
             ],
             "antonyms": [
-              "ordinary",
-              "expected",
-              "routine"
+              "predictable",
+              "ordinary"
             ],
             "examples": [
-              "That rally was unbelievable.",
-              "Unbelievable — she saved three match points."
+              "The food at that little place was unbelievable.",
+              "It's unbelievable that he still hasn't called back."
             ],
-            "historicalEvolution": "Built from 'believe' with the double negative machinery un- + -able: 'not able to be believed'. The admiring sense overtook the literal one in sports and entertainment talk."
+            "historicalEvolution": "Formed from un- + believable; recorded from the 1500s, with the colloquial sense “amazingly good” common in the 20th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˌʌnbɪˈlivəbəl/",
-          "fastIpa": "/ˌʌnbɪˈlivəbəl/",
-          "carefulSpeakerGuide": "un-be-LIEV-a-ble",
+          "slowIpa": "/ˌʌnbəˈlivəbəl/",
+          "fastIpa": "/ˌʌnbəˈlivəbl̩/",
+          "carefulSpeakerGuide": "un-be-LIEV-a-ble.",
           "fastSpeechFeatures": [
-            "Five syllables with the stress on 'liev'; delivered slowly enough to savor."
+            "“-able”: the final syllable becomes a syllabic l, [bl̩]."
           ],
-          "intonationAndChunking": "un-be-LIEV-able ↘ — a long falling sigh of awe; the whole word is the reaction.",
-          "keyDifference": "Careful and fluent delivery are the same word; only the awe in the pacing separates it from a complaint."
+          "intonationAndChunking": "unbeLIEVable ↘ — one word with the main stress on LIEV and a slow, emphatic fall.",
+          "keyDifference": "Careful speech says five syllables; fluent speech compresses the ending to “-vuh-bl.”"
         },
-        "naturalSpeechIpa": "/ˌʌnbɪˈlivəbəl/",
         "grammar": {
-          "structure": "A single adjective functioning as a complete exclamatory utterance, its subject ('that rally', 'this win') supplied by the moment.",
+          "structure": "Single adjective used as an exclamation (understood: “That's unbelievable”).",
           "points": [
             {
-              "label": "Evaluative adjective as utterance",
-              "excerpt": "Unbelievable.",
-              "explanation": "The adjective evaluates an event too large for its clause; dropping the subject lets the word cover everything at once — the comeback, the rally, the title. One-word evaluations are the small change of crowd speech."
+              "label": "Adjective as an exclamation",
+              "excerpt": "Unbelievable",
+              "explanation": "The subject and verb are dropped, as in most quick emotional reactions; the adjective alone carries the meaning."
             }
           ]
         },
-        "imagePrompt": "A young woman fan in a stadium seat with her mouth open in disbelief and joy, hands pressed to her cheeks, medium close shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young woman tennis fan in a stadium with wide eyes and hands over her mouth in amazed disbelief, blurred cheering crowd behind her; bright night floodlights, no branded signage. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌʌnbəˈlivəbl̩/"
       }
     },
     {
       "id": "05",
       "text": "The whole stadium is on its feet.",
       "speaker": "女球迷",
-      "ipa": "/ðə hoʊl ˈsteɪdiəm ɪz ɑn ɪts fit/",
+      "ipa": "/ðə ˈhoʊl ˈsteɪdiəmz ˈɑn ɪts ˈfit/",
       "image": "rednote/live-lep030/05.webp",
       "sourcePanels": [
         6
       ],
       "focus": "on its feet",
       "analysis": {
-        "translation": "整个体育场的人都站起来了。",
+        "translation": "全场观众都站起来了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the standard description of a standing ovation in progress. A stadium 'on its feet' is sports English for every spectator standing to applaud; the present tense catches the ovation while it is still happening.",
+          "status": "shared",
+          "explanation": "Yes — a standard idiom for a crowd standing to cheer, used in American and other sports talk.",
           "evidence": [
-            "'The crowd is on its feet' is a fixed broadcast phrase for a standing ovation.",
-            "The collective singular ('stadium… its') treats the crowd as one body."
+            "“on its feet” is the fixed phrase for a crowd rising to applaud.",
+            "“The whole stadium” stands for the people in it, a normal figure of speech."
           ]
         },
         "terms": [
           {
-            "term": "on its feet",
-            "chinese": "全场起立（鼓掌欢呼）",
-            "ipa": "/ɑn ɪts fit/",
-            "originalMeaning": "Standing up in applause and excitement; said of a crowd as a single body rising together.",
+            "term": "be on its feet",
+            "chinese": "（全场）起立",
+            "ipa": "/bi ˈɑn ɪts ˈfit/",
+            "originalMeaning": "Of a crowd or audience: to be standing up, usually to cheer or give an ovation (“on one's feet” for a person). Here it means the entire crowd rose to celebrate.",
             "synonyms": [
-              "on their feet",
-              "standing and roaring"
+              "give a standing ovation",
+              "stand up and cheer"
             ],
             "antonyms": [
-              "seated",
-              "sitting in silence"
+              "stay seated"
             ],
             "examples": [
-              "The whole stadium is on its feet.",
-              "That point brought the crowd to its feet."
+              "By the final song, the whole theater was on its feet.",
+              "The crowd was on its feet for the last two minutes of the game."
             ],
-            "historicalEvolution": "The phrase rests on the plain posture: feet are what a seated crowd is off, and an ovation begins by getting onto them."
+            "historicalEvolution": "“On one's feet” meaning “standing” is old; its use for an audience rising together in excitement is a familiar 20th-century sports and theater phrase."
+          },
+          {
+            "term": "the whole (noun)",
+            "chinese": "整个……",
+            "ipa": "/ðə ˈhoʊl/",
+            "originalMeaning": "All of something, used here with a place to mean all the people in it. Here it stresses that everyone in the stadium stood.",
+            "synonyms": [
+              "the entire",
+              "all of the"
+            ],
+            "antonyms": [
+              "part of the",
+              "half the"
+            ],
+            "examples": [
+              "The whole office went out for lunch to celebrate.",
+              "The whole neighborhood lost power last night."
+            ],
+            "historicalEvolution": "From Old English hāl “healthy, unhurt, complete”; the sense “entire” developed early."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðə hoʊl ˈsteɪdiəm ɪz ɑn ɪts fit/",
-          "fastIpa": "/ðə hoʊl ˈsteɪdiəm ɪz ɑn ɪts fit/",
-          "carefulSpeakerGuide": "the WHOLE STA-di-um / is on its FEET",
+          "slowIpa": "/ðə ˈhoʊl ˈsteɪdiəm ɪz ˈɑn ɪts ˈfit/",
+          "fastIpa": "/ðə ˈhoʊl ˈsteɪdiəmz ˈɑn ɪts ˈfit/",
+          "carefulSpeakerGuide": "the WHOLE STA-di-um is ON its FEET.",
           "fastSpeechFeatures": [
-            "'Stadium' is three syllables with first-syllable stress; 'whole' takes an early peak to totalize the crowd."
+            "“stadium is”: “is” contracts to [z], [ˈsteɪdiəmz].",
+            "“on its”: linked smoothly, [ˈɑnɪts]."
           ],
-          "intonationAndChunking": "the whole STA-dium is on its FEET ↘ — focus on 'whole' and 'feet': totality and posture.",
-          "keyDifference": "Careful delivery separates 'is on its'; fluent delivery links them, keeping the ovation's two markers stressed."
+          "intonationAndChunking": "the WHOLE STAdium's on its FEET ↘ — one group; strong stress on WHOLE and a final fall on FEET.",
+          "keyDifference": "Careful speech keeps “is” as a separate word; fluent speech contracts it to “stadium's.”"
         },
-        "naturalSpeechIpa": "/ðə hoʊl ˈsteɪdiəm ɪz ɑn ɪts fit/",
         "grammar": {
-          "structure": "Declarative clause: subject 'The whole stadium' + present copula 'is' + posture phrase 'on its feet'.",
+          "structure": "Main clause: subject “The whole stadium” + verb “is” + prepositional phrase “on its feet.”",
           "points": [
             {
-              "label": "Collective subject, singular agreement",
-              "excerpt": "The whole stadium is",
-              "explanation": "Ten thousand people are grammatically one 'stadium' with one pair of 'feet' — the singular possessive 'its' completes the metaphor of the crowd as a single creature rising. Broadcast English prefers this collective form for ovations."
+              "label": "Metonymy",
+              "excerpt": "The whole stadium",
+              "explanation": "The place stands for the people in it, which makes the image bigger and more vivid than “Everyone in the stadium.”"
             },
             {
-              "label": "Present tense of the ongoing scene",
+              "label": "Singular agreement",
               "excerpt": "is on its feet",
-              "explanation": "Not 'stood up' (a completed act) but 'is on its feet' — the ovation as a current state the speaker is inside of, which is why the sentence feels like a live report."
+              "explanation": "“Stadium” is singular, so it takes “is” and “its”; the plural “feet” is part of the fixed idiom."
             }
           ]
         },
-        "imagePrompt": "A packed tennis stadium with the entire crowd standing and applauding, shot from within the stands, wide shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 wide shot of a packed night tennis stadium with thousands of spectators standing and applauding around a lit blue hard court; bright floodlights, no branded signage. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈhoʊl ˈsteɪdiəmz ˈɑn ɪts ˈfit/"
       }
     },
     {
       "id": "06",
       "text": "I thought that long rally on match point would never end.",
       "speaker": "女球迷",
-      "ipa": "/aɪ θɔt ðət lɔŋ ˈræli ɑn mætʃ pɔɪnt wʊd ˈnɛvɚ ɛnd/",
+      "ipa": "/aɪ ˈθɔt̚ ðæt̚ ˈlɔŋ ˈræli ɑn ˈmætʃ pɔɪnt wəd ˈnɛvɚ ˈɛnd/",
       "image": "rednote/live-lep030/06.webp",
       "sourcePanels": [
         7
       ],
       "focus": "long rally on match point",
       "analysis": {
-        "translation": "我当时觉得赛点上那个长拉锯回合永远不会结束。",
+        "translation": "赛点上那一分来回拉锯那么久，我还以为永远打不完了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural fan retrospection. 'Rally' is the term for one continuous exchange of shots, 'match point' for the point that decides the match, and 'would never end' is the standard hyperbole for a rally that stretched tension past comfort.",
+          "status": "shared",
+          "explanation": "Yes — natural, precise tennis talk that any American fan would say.",
           "evidence": [
-            "'Rally' and 'match point' are the basic scoring vocabulary every tennis fan commands.",
-            "'I thought… would never…' is the natural frame for reliving suspense."
+            "“rally” is the standard tennis term for an exchange of shots.",
+            "“on match point” is the normal preposition for something happening at that score.",
+            "“I thought … would never end” is a common way to describe something that felt endless."
           ]
         },
         "terms": [
           {
             "term": "rally",
-            "chinese": "（网球）回合；多拍相持；拉锯",
+            "chinese": "（网球等）多拍来回",
             "ipa": "/ˈræli/",
-            "originalMeaning": "One continuous exchange of shots between the players, from serve to the point's end; a 'long rally' can run dozens of strokes.",
+            "originalMeaning": "In tennis and similar sports, a sequence of shots hit back and forth before a point ends. Here it is the long exchange on the deciding point.",
             "synonyms": [
               "exchange",
-              "long point"
+              "point"
             ],
-            "antonyms": [
-              "ace (one shot)",
-              "double fault"
-            ],
+            "antonyms": [],
             "examples": [
-              "That long rally on match point would never end.",
-              "The crowd gasped through a thirty-shot rally."
+              "That was a thirty-shot rally. Both players were exhausted.",
+              "She's great at staying in long rallies from the baseline."
             ],
-            "historicalEvolution": "From French rallier, 'to gather again' — troops regrouping; in racket sports the word settled on the ball being gathered and returned, again and again."
+            "historicalEvolution": "From French rallier “reassemble”; the sports sense of a series of returns dates from the late 1800s."
           },
           {
             "term": "match point",
-            "chinese": "赛点（赢下这一分即赢得全场）",
-            "ipa": "/mætʃ pɔɪnt/",
-            "originalMeaning": "A point that, if won by the leading player, ends the match; the highest-tension point in tennis.",
+            "chinese": "赛点",
+            "ipa": "/ˈmætʃ ˌpɔɪnt/",
+            "originalMeaning": "A point that, if won by the leading player, wins the whole match. Here it is the final point of the championship.",
             "synonyms": [
-              "championship point (in a final)"
+              "championship point"
             ],
             "antonyms": [
-              "break point",
-              "set point"
+              "break point"
             ],
             "examples": [
-              "She saved two match points before winning.",
-              "The rally came on match point, with everything on it."
+              "He saved three match points and still won.",
+              "She double-faulted on match point."
             ],
-            "historicalEvolution": "A transparent compound of the contest and its deciding point; the term is shared across racket sports."
+            "historicalEvolution": "A compound of match and point used in tennis since the late 1800s."
+          },
+          {
+            "term": "would never end",
+            "chinese": "永远不会结束",
+            "ipa": "/wʊd ˈnɛvɚ ˈɛnd/",
+            "originalMeaning": "Used after a past verb like “thought” to say something seemed endless at the time. Here it describes how long the final rally felt.",
+            "synonyms": [
+              "would go on forever",
+              "would last forever"
+            ],
+            "antonyms": [
+              "would be over quickly"
+            ],
+            "examples": [
+              "I thought that meeting would never end.",
+              "The drive felt like it would never end."
+            ],
+            "historicalEvolution": "Uses would as the past of will for a future seen from the past, a pattern long established in English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ θɔt ðæt lɔŋ ˈræli ɑn mætʃ pɔɪnt wʊd ˈnɛvɚ ɛnd/",
-          "fastIpa": "/aɪ θɔt ðət lɔŋ ˈræli ɑn mætʃ pɔɪnt wʊd ˈnɛvɚ ɛnd/",
-          "carefulSpeakerGuide": "I THOUGHT / that LONG RAL-ly / on MATCH POINT / would NEV-er END",
+          "slowIpa": "/aɪ ˈθɔt ðæt ˈlɔŋ ˈræli | ɑn ˈmætʃ ˌpɔɪnt | wʊd ˈnɛvɚ ˈɛnd/",
+          "fastIpa": "/aɪ ˈθɔt̚ ðæt̚ ˈlɔŋ ˈræli ɑn ˈmætʃ pɔɪnt wəd ˈnɛvɚ ˈɛnd/",
+          "carefulSpeakerGuide": "I THOUGHT that LONG RAL-ly / on MATCH point / would NEV-er END.",
           "fastSpeechFeatures": [
-            "'That' as complementizer weakens to /ðət/ in fluent speech.",
-            "The long sentence keeps climbing through its noun phrases and lands on 'end' — the thing that would not come."
+            "“thought that”: both /t/ sounds are unreleased before the next consonant, [θɔt̚ ðæt̚].",
+            "“point would”: the /t/ of “point” is barely heard before /w/.",
+            "“would”: weak form [wəd]."
           ],
-          "intonationAndChunking": "I thought that long rally on match point / would never END ↘ — focus on 'never end', the felt eternity of the point.",
-          "keyDifference": "Careful delivery articulates 'that' fully; fluent delivery weakens it and runs the rally description as one held breath, mimicking the rally itself."
+          "intonationAndChunking": "I thought that LONG RALly on MATCH point ↗ / would NEVer END ↘ — a long subject that holds up, then a fall on NEVer END, the focus.",
+          "keyDifference": "Careful speech releases each t and gives “would” a full vowel; fluent speech holds the t's and says “wuhd.”"
         },
-        "naturalSpeechIpa": "/aɪ θɔt ðət lɔŋ ˈræli ɑn mætʃ pɔɪnt wʊd ˈnɛvɚ ɛnd/",
         "grammar": {
-          "structure": "Main clause 'I thought' + complement clause 'that long rally on match point would never end', with 'would' as the past-of-will inside the reported thought.",
+          "structure": "Main clause “I thought” + complement clause (zero “that”): subject “that long rally on match point” + “would never end.”",
           "points": [
             {
-              "label": "Reported thought with 'would'",
-              "excerpt": "I thought that long rally on match point would never end",
-              "explanation": "Her past thought is reported with backshift: the original 'this will never end' becomes 'would never end'. The 'would' keeps the suspense in its original future-facing form — at the time, the end was still ahead and doubted."
+              "label": "Demonstrative that, not a conjunction",
+              "excerpt": "that long rally",
+              "explanation": "“That” points to the specific rally both fans just watched; the conjunction “that” after “thought” is omitted here, which is normal in speech."
             },
             {
-              "label": "Stacked prepositional specification",
-              "excerpt": "rally on match point",
-              "explanation": "'On match point' locates the rally at the match's most leveraged moment; the preposition 'on' is tennis's standard for the situation a point is played under ('on break point', 'on serve')."
+              "label": "Future in the past",
+              "excerpt": "would never end",
+              "explanation": "After past-tense “thought,” “will” shifts to “would” to express what seemed likely from that past moment."
+            },
+            {
+              "label": "Postmodifying prepositional phrase",
+              "excerpt": "on match point",
+              "explanation": "The phrase follows the noun “rally” and says when it happened; tennis uses “on” for actions at a given score."
             }
           ]
         },
-        "imagePrompt": "Two tennis fans in stadium seats leaning forward with tense expressions, reliving a long rally, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 wide shot of a long baseline rally in a night tennis final, two players stretched at opposite ends of a blue hard court while tense spectators lean forward; bright floodlights, no branded signage. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈθɔt̚ ðæt̚ ˈlɔŋ ˈræli ɑn ˈmætʃ pɔɪnt wəd ˈnɛvɚ ˈɛnd/"
       }
     },
     {
       "id": "07",
       "text": "Same.",
       "speaker": "男球迷",
-      "ipa": "/seɪm/",
+      "ipa": "/ˈseɪːm/",
       "image": "rednote/live-lep030/07.webp",
       "sourcePanels": [
         8
       ],
       "focus": "Same",
       "analysis": {
-        "translation": "我也是（同感）。",
+        "translation": "我也是。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the minimal agreement token of current American speech. 'Same.' as a complete reply means 'I felt exactly that'; its brevity is the solidarity — no elaboration could agree harder.",
+          "status": "shared",
+          "explanation": "Yes — natural casual agreement, especially among younger American speakers; it is informal, so not for formal settings.",
           "evidence": [
-            "Standalone 'Same' is a recognized agreement response among younger American speakers.",
-            "It answers feelings and experiences, not factual questions."
+            "“Same.” alone means “I felt or thought the same,” clipped from “Same here.”",
+            "More neutral options are “Same here,” “Me too,” or “So did I.”"
           ]
         },
         "terms": [
           {
-            "term": "same",
-            "chinese": "同感；我也是",
-            "ipa": "/seɪm/",
-            "originalMeaning": "As a standalone reply: my experience or feeling matches yours exactly; a one-word bond between speakers.",
+            "term": "Same.",
+            "chinese": "我也是；同感。",
+            "ipa": "/ˈseɪm/",
+            "originalMeaning": "A very informal one-word reply meaning “I feel or think the same way.” Here it agrees that he also thought the rally would never end.",
             "synonyms": [
-              "me too",
-              "same here",
-              "ditto"
+              "Same here.",
+              "Me too.",
+              "So did I."
             ],
             "antonyms": [
-              "not me",
-              "couldn't relate"
+              "Not me."
             ],
             "examples": [
-              "I thought that rally would never end. — Same.",
-              "I'm still shaking. — Same."
+              "“I'm starving.” “Same. Let's grab tacos.”",
+              "“I didn't understand a word of that lecture.” “Same.”"
             ],
-            "historicalEvolution": "'Same' is from Old Norse samr; its standalone empathic use spread through internet-era speech into everyday conversation in the 2010s."
+            "historicalEvolution": "Clipped from “Same here,” which dates from the 1800s; bare “Same.” as a reply spread widely in casual speech and online writing in the 2010s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/seɪm/",
-          "fastIpa": "/seɪm/",
-          "carefulSpeakerGuide": "SAME",
+          "slowIpa": "/ˈseɪm/",
+          "fastIpa": "/ˈseɪːm/",
+          "carefulSpeakerGuide": "SAME.",
           "fastSpeechFeatures": [
-            "One syllable, one beat; delivered with a nod in the voice."
+            "“Same”: often drawn out with a long diphthong for emphasis, [seɪːm]."
           ],
-          "intonationAndChunking": "SAME ↘ — a single falling token of total agreement.",
-          "keyDifference": "Careful and fluent delivery are identical; the word is already minimal."
+          "intonationAndChunking": "SAME ↘ — a single word with a flat-to-falling tone of total agreement.",
+          "keyDifference": "Careful speech says a short, neutral “same”; emphatic casual speech stretches the vowel."
         },
-        "naturalSpeechIpa": "/seɪm/",
         "grammar": {
-          "structure": "A single adjective functioning as a complete responsive utterance, its clause ('I feel the same') ellipted.",
+          "structure": "Single adjective as a reply, with the rest understood (“Same here” / “I thought the same”).",
           "points": [
             {
-              "label": "Elliptical agreement",
-              "excerpt": "Same.",
-              "explanation": "The reply keeps only the word that matches — sameness itself. Dropping 'I feel' makes the agreement feel instantaneous, the conversational equivalent of two fans turning to each other at the same second."
+              "label": "Ellipsis",
+              "excerpt": "Same",
+              "explanation": "Everything except the key word is dropped because the earlier sentence supplies it; this is typical of very informal agreement."
             }
           ]
         },
-        "imagePrompt": "A young man fan in a stadium seat nodding emphatically at the woman beside him, medium close shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a young man tennis fan in a stadium nodding emphatically with a relieved grin toward the woman next to him; bright night floodlights and a blurred cheering crowd, no branded signage. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈseɪːm/"
       }
     },
     {
       "id": "08",
       "text": "She stayed calm, changed direction, and attacked the open court.",
       "speaker": "男球迷",
-      "ipa": "/ʃi steɪd kɑm tʃeɪndʒd dəˈrɛkʃən ən əˈtækt ði ˈoʊpən kɔrt/",
+      "ipa": "/ʃi ˈsteɪd ˈkɑm ˈtʃeɪndʒ dəˈrɛkʃən ən əˈtæk ði ˈoʊpən ˈkɔrt/",
       "image": "rednote/live-lep030/08.webp",
       "sourcePanels": [
         9,
@@ -534,366 +567,390 @@
       ],
       "focus": "attacked the open court",
       "analysis": {
-        "translation": "她保持冷静，改变击球方向，专打空当。",
+        "translation": "她稳住心态，变线，然后打向空当。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a natural three-beat match analysis. The parallel verbs trace the winning pattern: composure ('stayed calm'), the tactical switch ('changed direction'), and the kill ('attacked the open court') — the open court being the undefended space every tennis tactic aims to create.",
+          "status": "shared",
+          "explanation": "Yes — natural tennis commentary; “changed direction” is clear, though commentators more often say “changed direction on the ball” or “went down the line.”",
           "evidence": [
-            "Three-verb parallel summaries are the standard shape of quick sports analysis.",
-            "'Open court' is the precise tactical term for undefended space."
+            "“stayed calm” is the everyday collocation for keeping composure.",
+            "“attacked the open court” is standard tennis jargon for hitting into the empty side.",
+            "The three verb phrases in a list with “and” before the last make a clear play-by-play sequence."
           ]
         },
         "terms": [
           {
             "term": "attack the open court",
-            "chinese": "进攻空当；把球打向无人区",
-            "ipa": "/əˈtæk ði ˈoʊpən kɔrt/",
-            "originalMeaning": "To hit the ball into the part of the court the opponent has left undefended; the payoff shot of a well-built rally.",
+            "chinese": "攻向空当",
+            "ipa": "/əˈtæk ði ˈoʊpən ˈkɔrt/",
+            "originalMeaning": "In tennis, to hit an aggressive shot into the part of the court the opponent cannot cover. Here it describes how Zheng won the final point.",
             "synonyms": [
               "hit into the open court",
               "go for the open space"
             ],
             "antonyms": [
-              "hit it back to her",
-              "play it safe down the middle"
+              "play it safe",
+              "hit it back to the opponent"
             ],
             "examples": [
-              "She changed direction and attacked the open court.",
-              "Once she moved her opponent wide, she attacked the open court."
+              "Once he pulled her wide, he attacked the open court with a forehand.",
+              "Coaches teach juniors to move the opponent first and then attack the open court."
             ],
-            "historicalEvolution": "'Court' is from Latin cohors, an enclosed yard; the 'open' part is the yard left empty — tennis tactics in one adjective."
+            "historicalEvolution": "A tennis coaching phrase combining attack with “open court,” the uncovered area; of uncertain first date but standard in modern commentary."
           },
           {
             "term": "change direction",
-            "chinese": "改变击球方向；变线",
-            "ipa": "/tʃeɪndʒ dəˈrɛkʃən/",
-            "originalMeaning": "To send the ball a different way than the rally's established pattern — down the line instead of cross-court — wrong-footing the opponent.",
+            "chinese": "变线；改变方向",
+            "ipa": "/ˈtʃeɪndʒ dəˈrɛkʃən/",
+            "originalMeaning": "To alter the course of something; in tennis, to hit the ball to a different side than the rally pattern. Here it means Zheng switched the ball's direction to wrong-foot her opponent.",
             "synonyms": [
-              "redirect the ball",
-              "go down the line"
+              "switch directions",
+              "go down the line",
+              "redirect the ball"
             ],
             "antonyms": [
-              "keep it cross-court",
-              "repeat the pattern"
+              "keep it crosscourt",
+              "stay the course"
             ],
             "examples": [
-              "She stayed calm and changed direction at the perfect moment.",
-              "Changing direction on a running ball is the hardest shot in tennis."
+              "The key is changing direction when your opponent least expects it.",
+              "The company changed direction after the new CEO arrived."
             ],
-            "historicalEvolution": "'Direction' is from Latin directio, 'a making straight'; changing it mid-rally breaks the geometry the opponent has settled into."
+            "historicalEvolution": "A literal phrase; direction comes from Latin directio “a straightening,” entering English in the 1400s."
           },
           {
             "term": "stay calm",
-            "chinese": "保持冷静；稳住心态",
-            "ipa": "/steɪ kɑm/",
-            "originalMeaning": "To keep one's composure under pressure; in a final, the mental skill that makes the physical skills available.",
+            "chinese": "保持冷静",
+            "ipa": "/ˈsteɪ ˈkɑm/",
+            "originalMeaning": "To remain composed and not panic under pressure. Here it describes Zheng's composure on the decisive point.",
             "synonyms": [
-              "keep one's cool",
-              "stay composed"
+              "keep your cool",
+              "stay composed",
+              "keep a cool head"
             ],
             "antonyms": [
               "panic",
-              "fall apart",
-              "rush"
+              "lose your cool",
+              "crack"
             ],
             "examples": [
-              "She stayed calm even on match point.",
-              "The champion stayed calm after losing the first set."
+              "Stay calm and call 911 if anyone's hurt.",
+              "She stayed calm during the interview even when they pushed her."
             ],
-            "historicalEvolution": "'Calm' arrived through Italian calma, the still heat of midday; the sporting use prizes the same stillness under a hotter pressure."
+            "historicalEvolution": "Stay used as a linking verb with an adjective dates from the 1500s; calm came from Italian or French, ultimately from Late Latin cauma “heat of midday rest.”"
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ʃi steɪd kɑm tʃeɪndʒd dəˈrɛkʃən ænd əˈtækt ði ˈoʊpən kɔrt/",
-          "fastIpa": "/ʃi steɪd kɑm tʃeɪndʒd dəˈrɛkʃən ən əˈtækt ði ˈoʊpən kɔrt/",
-          "carefulSpeakerGuide": "she STAYED CALM, / CHANGED di-REC-tion, / and at-TACKED / the O-pen COURT",
+          "slowIpa": "/ʃi ˈsteɪd ˈkɑm | ˈtʃeɪndʒd dəˈrɛkʃən | ənd əˈtækt ði ˈoʊpən ˈkɔrt/",
+          "fastIpa": "/ʃi ˈsteɪd ˈkɑm ˈtʃeɪndʒ dəˈrɛkʃən ən əˈtæk ði ˈoʊpən ˈkɔrt/",
+          "carefulSpeakerGuide": "she STAYED CALM / CHANGED di-REC-tion / and at-TACKED the O-pen COURT.",
           "fastSpeechFeatures": [
-            "'And' reduces to /ən/ before the final verb; the first two verbs run asyndetically with comma pauses.",
-            "Each verb phrase takes its own stress peak, like three points on a chart."
+            "“changed direction”: the /d/ of “changed” merges into the /d/ of “direction,” [tʃeɪndʒ dəˈrɛkʃən].",
+            "“attacked the”: the /t/ ending of “attacked” disappears before /ð/, [əˈtæk ði].",
+            "“calm”: the l is silent in most American speech, [kɑm].",
+            "“and”: reduced to [ən]."
           ],
-          "intonationAndChunking": "she stayed CALM, changed di-REC-tion, / and attacked the open COURT ↘ — a rising list that lands on the payoff; focus on the final verb phrase.",
-          "keyDifference": "Careful delivery separates the three actions; fluent delivery links them into one flowing analysis, the rhythm of a fan who has watched a lot of tennis."
+          "intonationAndChunking": "she stayed CALM ↗ / changed diRECtion ↗ / and attacked the open COURT ↘ — a list of three rising, rising, falling; the final focus is the open COURT.",
+          "keyDifference": "Careful speech pronounces every past-tense ending; fluent speech drops the ones that clash with the next consonant."
         },
-        "naturalSpeechIpa": "/ʃi steɪd kɑm tʃeɪndʒd dəˈrɛkʃən ən əˈtækt ði ˈoʊpən kɔrt/",
         "grammar": {
-          "structure": "One clause with a three-part compound predicate sharing the subject 'she': 'stayed calm', 'changed direction', 'attacked the open court'.",
+          "structure": "Main clause: subject “She” + three coordinated past-tense verb phrases “stayed calm,” “changed direction,” “and attacked the open court.”",
           "points": [
             {
-              "label": "Compound predicate as tactical sequence",
-              "excerpt": "stayed calm, changed direction, and attacked",
-              "explanation": "The three verbs are ordered as cause and effect: calm enables the change, the change creates the opening, the attack takes it. The parallel past-tense forms make the sequence read like a formula — which, in tennis, it is."
+              "label": "Coordinated verb phrases in a list",
+              "excerpt": "stayed calm, changed direction, and attacked the open court",
+              "explanation": "One subject governs three actions in order; commas separate them and “and” comes before the last, with the serial comma usual in American writing."
             },
             {
-              "label": "Adjective as result state",
+              "label": "Linking verb stay + adjective",
               "excerpt": "stayed calm",
-              "explanation": "'Stayed' plus adjective reports the maintenance of a state under attack — not becoming calm but refusing to stop being calm. The verb choice credits her with active composure through the whole rally."
+              "explanation": "“Stay” here means “remain,” so it takes an adjective, not an adverb (not *stayed calmly)."
             }
           ]
         },
-        "imagePrompt": "A young man fan in a stadium seat analyzing the match with hand gestures, miming a change of direction, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 action shot of an Asian woman tennis player striking a forehand into the empty side of a blue hard court while her opponent is stranded wide; night stadium floodlights, no branded signage. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʃi ˈsteɪd ˈkɑm ˈtʃeɪndʒ dəˈrɛkʃən ən əˈtæk ði ˈoʊpən ˈkɔrt/"
       }
     },
     {
       "id": "09",
       "text": "She pulled it off.",
       "speaker": "女球迷",
-      "ipa": "/ʃi pʊld ɪt ɔf/",
+      "ipa": "/ʃi ˈpʊldɪɾˈɔf/",
       "image": "rednote/live-lep030/09.webp",
       "sourcePanels": [
         12
       ],
       "focus": "pulled it off",
       "analysis": {
-        "translation": "她真的打成了（把这场逆转拿下了）。",
+        "translation": "她硬是拿下来了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'pull it off' is the idiom for succeeding at something difficult or unlikely, exactly calibrated to a comeback win. It credits difficulty: not just 'she won', but she won the hard way.",
+          "status": "shared",
+          "explanation": "Yes — a very common idiom in American and other English for succeeding at something difficult.",
           "evidence": [
-            "'Pull it off' is the standard idiom for an improbable success.",
-            "The pronoun 'it' stands for the whole unlikely enterprise."
+            "“pulled it off” is the standard informal phrasal verb for succeeding against the odds.",
+            "The pronoun “it” comes between “pulled” and “off,” as required with a separable phrasal verb."
           ]
         },
         "terms": [
           {
-            "term": "pull it off",
-            "chinese": "把（难事）办成；成功拿下",
-            "ipa": "/pʊl ɪt ɔf/",
-            "originalMeaning": "To succeed in something difficult, risky, or unlikely; implies the outcome was in doubt until late.",
+            "term": "pull (something) off",
+            "chinese": "（克服困难）做成；拿下",
+            "ipa": "/ˈpʊl ... ˈɔf/",
+            "originalMeaning": "To succeed in doing something difficult or unlikely. Here it means Zheng managed to win despite being behind.",
             "synonyms": [
-              "bring it off",
-              "make it happen",
-              "come through"
+              "manage",
+              "succeed",
+              "carry off"
             ],
             "antonyms": [
+              "fail",
               "blow it",
-              "fall short",
-              "choke"
+              "fall short"
             ],
             "examples": [
-              "Nobody thought she could win from a set down, but she pulled it off.",
-              "He pulled off the surprise party without her suspecting a thing."
+              "Nobody thought we could finish the project in a week, but we pulled it off.",
+              "Can he really pull off a surprise party without her finding out?"
             ],
-            "historicalEvolution": "The image is of pulling a trick or feat cleanly away from failure; the idiom settled in American English in the early 20th century for improbable successes."
+            "historicalEvolution": "The figurative sense “succeed in” arose in the 1800s, possibly from winning a prize or contest; its exact origin is uncertain."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ʃi pʊld ɪt ɔf/",
-          "fastIpa": "/ʃi pʊld ɪt ɔf/",
-          "carefulSpeakerGuide": "she PULLED it OFF",
+          "slowIpa": "/ʃi ˈpʊld ɪt ˈɔf/",
+          "fastIpa": "/ʃi ˈpʊldɪɾˈɔf/",
+          "carefulSpeakerGuide": "she PULLED it OFF.",
           "fastSpeechFeatures": [
-            "'Pulled it' links as /pʊldɪt/; 'off' takes the closing stress."
+            "“pulled it off”: the words link, and the /t/ of “it” is flapped before “off,” [pʊldɪɾˈɔf]."
           ],
-          "intonationAndChunking": "she PULLED it OFF ↘ — focus on 'off', the particle that completes the feat.",
-          "keyDifference": "Careful delivery separates 'pulled / it / off'; fluent delivery links them into the single idiom gesture."
+          "intonationAndChunking": "she PULLED it OFF ↘ — one group; the main stress and fall land on OFF, with secondary stress on PULLED.",
+          "keyDifference": "Careful speech separates the three words; fluent speech runs them together as “pull-di-doff.”"
         },
-        "naturalSpeechIpa": "/ʃi pʊld ɪt ɔf/",
         "grammar": {
-          "structure": "Complete declarative clause: subject 'she' + phrasal verb 'pulled off' with pronoun object 'it' between verb and particle.",
+          "structure": "Main clause: subject “She” + separable phrasal verb “pulled … off” with pronoun object “it.”",
           "points": [
             {
-              "label": "Pronoun inside the phrasal verb",
+              "label": "Separable phrasal verb with pronoun object",
               "excerpt": "pulled it off",
-              "explanation": "With pronoun objects, English places the pronoun between the verb and its particle — 'pulled it off', never 'pulled off it'. The idiom's unity is proven by the split: the feat is one act even though the words separate."
-            },
-            {
-              "label": "Difficulty presupposed",
-              "excerpt": "pulled it off",
-              "explanation": "The idiom cannot be used for easy wins; choosing it is itself the analysis — the speaker asserts the win was improbable, which is the whole story of the comeback."
+              "explanation": "With a pronoun object, the pronoun must go between the verb and the particle; *pulled off it is ungrammatical."
             }
           ]
         },
-        "imagePrompt": "A young woman fan in a stadium seat shaking her head in admiration, applauding the champion, medium close shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of an Asian woman tennis player on a hard court clenching her fist and shouting in triumph after the final point, the night crowd blurred behind her; bright floodlights, no branded signage. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʃi ˈpʊldɪɾˈɔf/"
       }
     },
     {
       "id": "10",
       "text": "I still can't believe we saw it live.",
       "speaker": "男球迷",
-      "ipa": "/aɪ stɪl kænt bɪˈliv wi sɔ ɪt laɪv/",
+      "ipa": "/aɪ ˈstɪl ˈkæn bəˈliv wi ˈsɔ ɪt ˈlaɪv/",
       "image": "rednote/live-lep030/10.webp",
       "sourcePanels": [
         13
       ],
       "focus": "saw it live",
       "analysis": {
-        "translation": "我还是不敢相信我们是在现场亲眼看的。",
+        "translation": "我到现在还是不敢相信，我们居然在现场看到了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural fan wonder. 'Saw it live' distinguishes being in the stadium from watching a broadcast — the premium sports experience — and 'still' marks the disbelief as surviving even after the event has ended.",
+          "status": "shared",
+          "explanation": "Yes — natural and idiomatic in American and other English.",
           "evidence": [
-            "'See it live' is the standard contrast with watching on screen.",
-            "'Still can't believe' is the set frame for lingering astonishment."
+            "“can't believe” is the standard way to express amazement.",
+            "“saw it live” uses “live” as an adverb meaning “in person, as it happened.”",
+            "“still” emphasizes that the amazement hasn't worn off."
           ]
         },
         "terms": [
           {
-            "term": "see it live",
-            "chinese": "在现场亲眼看；现场观看",
-            "ipa": "/si ɪt laɪv/",
-            "originalMeaning": "To witness an event in person, in the venue, as it happens — not through a screen or a replay.",
+            "term": "see (something) live",
+            "chinese": "在现场看到",
+            "ipa": "/ˈsi ... ˈlaɪv/",
+            "originalMeaning": "To watch an event in person or as it happens, not on a recording. Here it means the fans were in the stadium for the win.",
             "synonyms": [
-              "be there in person",
-              "watch it in the stadium"
+              "see in person",
+              "watch firsthand"
             ],
             "antonyms": [
-              "watch it on TV",
-              "catch the highlights"
+              "watch a replay",
+              "see on TV"
             ],
             "examples": [
-              "I still can't believe we saw it live.",
-              "Nothing beats seeing a final live."
+              "I finally saw my favorite band live last summer.",
+              "Have you ever seen a rocket launch live?"
             ],
-            "historicalEvolution": "'Live' in the performance sense (a 'live' show) is a broadcast-era word — radio's term for 'happening now' transferred to being physically present."
+            "historicalEvolution": "The adjective live (“alive”) gained the broadcasting sense “not recorded” in the 1930s; “see something live” extends that to in-person viewing."
           },
           {
-            "term": "still",
-            "chinese": "仍然；到现在还",
-            "ipa": "/stɪl/",
-            "originalMeaning": "Up to the present moment, despite time passing; here it measures how long the astonishment has lasted.",
+            "term": "can't believe",
+            "chinese": "不敢相信",
+            "ipa": "/ˈkænt bəˈliv/",
+            "originalMeaning": "Used to express strong surprise, delight, or shock, not literal disbelief. Here it conveys how amazing the experience felt.",
             "synonyms": [
-              "even now",
-              "to this moment"
+              "can hardly believe",
+              "am amazed"
             ],
             "antonyms": [
-              "no longer",
-              "already over it"
+              "am not surprised",
+              "saw it coming"
             ],
             "examples": [
-              "I still can't believe we won.",
-              "She still talks about that concert."
+              "I can't believe it's already December.",
+              "She can't believe she got the job."
             ],
-            "historicalEvolution": "Old English stille meant 'motionless'; the temporal sense — unmoved by time — grows from the same root image."
+            "historicalEvolution": "Believe comes from Old English belȳfan; the emotional use of “can't believe” for amazement is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ stɪl kænt bɪˈliv wi sɔ ɪt laɪv/",
-          "fastIpa": "/aɪ stɪl kænt bɪˈliv wi sɔ ɪt laɪv/",
-          "carefulSpeakerGuide": "I STILL / can't be-LIEVE / we SAW it LIVE",
+          "slowIpa": "/aɪ ˈstɪl ˈkænt bəˈliv | wi ˈsɔ ɪt ˈlaɪv/",
+          "fastIpa": "/aɪ ˈstɪl ˈkæn bəˈliv wi ˈsɔ ɪt ˈlaɪv/",
+          "carefulSpeakerGuide": "I STILL CAN'T be-LIEVE / we SAW it LIVE.",
           "fastSpeechFeatures": [
-            "'Can't' keeps its full vowel under stress; 'saw it' links as /sɔɪt/."
+            "“can't believe”: the /t/ of “can't” drops or is glottal before /b/, but the full vowel [æ] keeps it distinct from “can.”",
+            "“live”: pronounced [laɪv] (rhymes with “five”), not [lɪv].",
+            "“saw it”: linked, [sɔɪt]."
           ],
-          "intonationAndChunking": "I still can't be-LIEVE we saw it LIVE ↘ — focus travels from 'still' to 'live', duration to presence.",
-          "keyDifference": "Careful delivery separates 'saw / it / live'; fluent delivery links them, keeping the two poles of wonder stressed."
+          "intonationAndChunking": "I STILL can't beLIEVE ↗ / we saw it LIVE ↘ — two groups; focus on STILL and LIVE.",
+          "keyDifference": "Careful speech releases the t of “can't”; fluent speech drops it, relying on the stressed [æ] vowel to signal the negative."
         },
-        "naturalSpeechIpa": "/aɪ stɪl kænt bɪˈliv wi sɔ ɪt laɪv/",
         "grammar": {
-          "structure": "Main clause 'I still can't believe' + complement clause 'we saw it live' with 'that' omitted.",
+          "structure": "Main clause “I still can't believe” + object clause with zero “that”: “we saw it live.”",
           "points": [
             {
-              "label": "Lingering-state 'still'",
-              "excerpt": "still can't believe",
-              "explanation": "'Still' positions the disbelief on a timeline: it began during the match and has failed to end. The adverb converts a reaction into a duration, which is the fan's real claim — this one will stay with us."
+              "label": "Object clause without that",
+              "excerpt": "believe we saw it live",
+              "explanation": "The conjunction “that” is dropped after “believe,” which is normal in speech."
             },
             {
-              "label": "Adverbial 'live'",
-              "excerpt": "saw it live",
-              "explanation": "'Live' works as an adverb of manner/place after the object — no preposition needed. The single word carries the whole contrast with the millions who watched on screens."
+              "label": "Live as an adverb",
+              "excerpt": "live",
+              "explanation": "Here “live” means “in person, in real time” and modifies “saw”; it is pronounced like “five,” unlike the verb “live.”"
             }
           ]
         },
-        "imagePrompt": "A young man fan in a stadium seat looking around at the arena in wonder, taking in that he was there, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of two young tennis fans in stadium seats, one holding up a phone recording the court and both grinning in disbelief, celebration below; bright night floodlights, no branded signage. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈstɪl ˈkæn bəˈliv wi ˈsɔ ɪt ˈlaɪv/"
       }
     },
     {
       "id": "11",
       "text": "Her serve got stronger when the pressure was highest.",
       "speaker": "男球迷",
-      "ipa": "/hɝ sɝv ɡɑt ˈstrɔŋɡɚ wɛn ðə ˈprɛʃɚ wʌz ˈhaɪɪst/",
+      "ipa": "/hɚ ˈsɝv ɡɑt̚ ˈstrɔŋɡɚ wɛn ðə ˈprɛʃɚ wəz ˈhaɪəst/",
       "image": "rednote/live-lep030/11.webp",
       "sourcePanels": [
         14
       ],
       "focus": "when the pressure was highest",
       "analysis": {
-        "translation": "压力最大的时候，她的发球反而更强了。",
+        "translation": "压力最大的时候，她的发球反而更狠了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural performance analysis. 'Her serve got stronger' uses the change-of-state 'got', and the superlative time clause 'when the pressure was highest' states the champion's paradox: her best came at the worst moment. Note the two caption states for this sentence are ordered by their English; the burned-in Chinese lines under them are swapped relative to the English, so learners should follow the English order, which is the correct one.",
+          "status": "shared",
+          "explanation": "Yes — natural and clear sports talk everywhere.",
           "evidence": [
-            "'Got stronger/weaker' is the everyday change-of-state frame for performance.",
-            "Superlative time clauses ('when it mattered most', 'when the pressure was highest') are stock sports analysis."
+            "“got stronger” uses get + comparative for a change, the usual spoken choice over “became stronger.”",
+            "“when the pressure was highest” is a standard way to describe crunch time; commentators also say “when it mattered most.”"
           ]
         },
         "terms": [
           {
             "term": "serve",
-            "chinese": "发球；发球环节（网球）",
-            "ipa": "/sɝv/",
-            "originalMeaning": "The shot that starts each point, and by extension a player's whole serving game — the one shot fully under the player's control.",
+            "chinese": "发球",
+            "ipa": "/ˈsɝv/",
+            "originalMeaning": "As a noun in tennis and volleyball, the shot that starts each point, or a player's ability at it. Here it refers to Zheng's serving in the final.",
             "synonyms": [
-              "service game",
-              "the delivery"
+              "service",
+              "delivery"
             ],
             "antonyms": [
-              "the return",
-              "the rally shots"
+              "return"
             ],
             "examples": [
-              "Her serve got stronger as the match went on.",
-              "He won ninety percent of points on his first serve."
+              "His serve is clocked at over 130 miles per hour.",
+              "She's been working on her second serve all season."
             ],
-            "historicalEvolution": "From Latin servire through the old ball-game sense of putting the ball in play for others; tennis kept 'service' and shortened it to 'serve'."
+            "historicalEvolution": "From the verb serve, from Latin servire; the tennis noun sense dates from the 1600s, from serving the ball to the opponent."
           },
           {
-            "term": "pressure",
-            "chinese": "压力；压迫感",
-            "ipa": "/ˈprɛʃɚ/",
-            "originalMeaning": "The mental and competitive weight of a moment; in a final it peaks on the biggest points.",
+            "term": "when the pressure is highest",
+            "chinese": "在压力最大的时候",
+            "ipa": "/wɛn ðə ˈprɛʃɚ ɪz ˈhaɪəst/",
+            "originalMeaning": "At the most critical, high-stakes moments of a competition or situation. Here it means the deciding points of the final.",
             "synonyms": [
-              "the heat",
-              "the stakes",
-              "stress"
+              "when it matters most",
+              "in the clutch",
+              "under pressure"
             ],
             "antonyms": [
-              "comfort",
-              "a dead rubber (nothing at stake)"
+              "when nothing is at stake"
             ],
             "examples": [
-              "She plays her best under pressure.",
-              "The pressure was highest in the tiebreak."
+              "Great closers deliver when the pressure is highest.",
+              "He makes his best decisions when the pressure is highest."
             ],
-            "historicalEvolution": "From Latin pressura, 'a pressing'; the psychological sense presses on the mind the way weight presses on the body."
+            "historicalEvolution": "“Pressure” came from Latin pressura; its figurative sense of stress or demands is recorded from the 1600s."
+          },
+          {
+            "term": "get stronger",
+            "chinese": "变得更强",
+            "ipa": "/ˈɡɛt ˈstrɔŋɡɚ/",
+            "originalMeaning": "To become stronger, with “get” as an informal linking verb of change. Here it describes the serve improving under pressure.",
+            "synonyms": [
+              "become stronger",
+              "improve",
+              "pick up"
+            ],
+            "antonyms": [
+              "get weaker",
+              "fall off"
+            ],
+            "examples": [
+              "The storm got stronger overnight.",
+              "Your legs will get stronger if you keep running."
+            ],
+            "historicalEvolution": "“Get” + adjective for a change of state became common in the 1600s and is now the usual spoken form."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/hɝ sɝv ɡɑt ˈstrɔŋɡɚ wɛn ðə ˈprɛʃɚ wʌz ˈhaɪɪst/",
-          "fastIpa": "/hɝ sɝv ɡɑt ˈstrɔŋɡɚ wɛn ðə ˈprɛʃɚ wʌz ˈhaɪɪst/",
-          "carefulSpeakerGuide": "her SERVE / got STRONG-er / when the PRES-sure / was HIGH-est",
+          "slowIpa": "/hɝ ˈsɝv ˈɡɑt ˈstrɔŋɡɚ | wɛn ðə ˈprɛʃɚ wəz ˈhaɪəst/",
+          "fastIpa": "/hɚ ˈsɝv ɡɑt̚ ˈstrɔŋɡɚ wɛn ðə ˈprɛʃɚ wəz ˈhaɪəst/",
+          "carefulSpeakerGuide": "her SERVE got STRONG-er / when the PRES-sure was HIGH-est.",
           "fastSpeechFeatures": [
-            "'Got' is /ɡɑt/ in General American; 'highest' is two syllables with a clear /ɪst/ ending."
+            "“got stronger”: the /t/ of “got” is unreleased before /s/.",
+            "“her”: weak form [hɚ].",
+            "“stronger”: the /ɡ/ is pronounced, [ˈstrɔŋɡɚ], unlike “singer.”",
+            "“was”: weak form [wəz]."
           ],
-          "intonationAndChunking": "her serve got STRONG-er / when the pressure was HIGH-est ↘ — the improvement first, then its extreme condition; focus on 'highest'.",
-          "keyDifference": "Careful delivery separates the time clause; fluent delivery runs it on as the explanation, keeping the superlative as the destination."
+          "intonationAndChunking": "her SERVE got STRONGer ↗ / when the pressure was HIGHest ↘ — two groups; focus on STRONGer and HIGHest.",
+          "keyDifference": "Careful speech releases the t in “got” and keeps “her” and “was” full; fluent speech holds the t and weakens both function words."
         },
-        "naturalSpeechIpa": "/hɝ sɝv ɡɑt ˈstrɔŋɡɚ wɛn ðə ˈprɛʃɚ wʌz ˈhaɪɪst/",
         "grammar": {
-          "structure": "Main clause 'Her serve got stronger' + temporal clause 'when the pressure was highest'.",
+          "structure": "Main clause “Her serve got stronger” + adverbial time clause “when the pressure was highest.”",
           "points": [
             {
-              "label": "Change-of-state 'got'",
-              "excerpt": "serve got stronger",
-              "explanation": "'Got' plus comparative reports a process completed across the match: the serve of the third set is stronger than the serve of the first. 'Was stronger' would only compare states; 'got' narrates the growth — the analyst's real point."
+              "label": "get + comparative adjective",
+              "excerpt": "got stronger",
+              "explanation": "“Get” as a linking verb shows change; the comparative adjective tells the direction of the change."
             },
             {
-              "label": "Superlative in the time clause",
+              "label": "Adverbial clause of time",
               "excerpt": "when the pressure was highest",
-              "explanation": "The superlative picks out the extreme moment of the match and claims her peak coincided with it. The sentence is the definition of a champion's performance curve, stated in one subordinate clause."
+              "explanation": "The “when” clause sets the condition in the past tense, matching “got.”"
             },
             {
-              "label": "Caption order caution",
-              "excerpt": "when the pressure was highest",
-              "explanation": "The two burned-in Chinese subtitle lines for this sentence appear in swapped order relative to the English; the English sequence — serve strengthening as pressure peaks — is the correct reading, and the analysis follows it."
+              "label": "Superlative without the",
+              "excerpt": "was highest",
+              "explanation": "When a superlative compares one thing with itself at different times, “the” is usually dropped: “was highest,” not “was the highest.”"
             }
           ]
         },
-        "imagePrompt": "A young man fan in a stadium seat making an admiring point about the champion's serve, miming a serving motion, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 action shot of an Asian woman tennis player at full stretch in her service motion, ball tossed high, on a hard court in a tense packed night stadium; bright floodlights, no branded signage. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hɚ ˈsɝv ɡɑt̚ ˈstrɔŋɡɚ wɛn ðə ˈprɛʃɚ wəz ˈhaɪəst/"
       }
     },
     {
       "id": "12",
       "text": "She never gave up, even after losing that early break.",
       "speaker": "女球迷",
-      "ipa": "/ʃi ˈnɛvɚ ɡeɪv ʌp ˈivən ˈæftɚ ˈluzɪŋ ðæt ˈɝli breɪk/",
+      "ipa": "/ʃi ˈnɛvɚ ɡeɪˈvʌp ˈivən ˈæftɚ ˈluzɪn ðæt̚ ˈɝli ˈbreɪk/",
       "image": "rednote/live-lep030/12.webp",
       "sourcePanels": [
         15,
@@ -901,406 +958,439 @@
       ],
       "focus": "losing that early break",
       "analysis": {
-        "translation": "哪怕开局就被破发，她也从没放弃。",
+        "translation": "就算一开局就被破了发球局，她也从没放弃。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural resilience narrative. 'Never gave up' is the stock phrase for competitive persistence, and 'losing that early break' uses tennis's precise term: a 'break' is winning a game on the opponent's serve, so losing one early put her behind from the start. The two caption states for this sentence carry Chinese subtitles that are swapped relative to the English; the English order — never giving up despite the early break — is the correct one.",
+          "status": "not_american",
+          "explanation": "No — the spirit is natural, but “losing that early break” is loose tennis talk: “lose the break” normally means giving back a break you had won. For being broken early, American fans and commentators say “even after going down an early break” or “even after getting broken early.”",
           "evidence": [
-            "'Give up' is the universal phrasal verb for surrendering effort.",
-            "'Break' (of serve) is core tennis vocabulary every fan uses."
+            "“She never gave up, even after …” is perfectly natural.",
+            "In tennis, “a break” is winning the opponent's service game, so you “get” or “go up” a break and “go down” a break; “lose the break” suggests surrendering a lead.",
+            "Natural American version: “She never gave up, even after going down an early break.”"
           ]
         },
         "terms": [
           {
             "term": "give up",
-            "chinese": "放弃；认输",
-            "ipa": "/ɡɪv ʌp/",
-            "originalMeaning": "To stop trying; negated across a whole match ('never gave up'), it becomes the definition of a fighter.",
+            "chinese": "放弃",
+            "ipa": "/ˈɡɪv ˈʌp/",
+            "originalMeaning": "To stop trying, especially when something gets hard. Here it means Zheng kept fighting despite being behind.",
             "synonyms": [
               "quit",
               "throw in the towel",
-              "concede"
+              "lose heart"
             ],
             "antonyms": [
-              "keep fighting",
-              "hang in",
-              "battle on"
+              "keep going",
+              "persevere",
+              "hang in there"
             ],
             "examples": [
-              "She never gave up, even after losing that early break.",
-              "He gave up after the second set."
+              "Don't give up. You're almost at the top.",
+              "He gave up on learning the guitar after two weeks."
             ],
-            "historicalEvolution": "The phrase pictures handing one's effort upward to fate or the opponent; the boxing cousin 'throw in the towel' names the same surrender."
+            "historicalEvolution": "A phrasal verb from Middle English; the sense “stop trying, surrender” is recorded from the 1500s."
           },
           {
-            "term": "break (of serve)",
-            "chinese": "破发（局）；被破发",
-            "ipa": "/breɪk/",
-            "originalMeaning": "In tennis, to win a game while the opponent serves; 'losing a break' means being broken — surrendering a service game and falling behind.",
+            "term": "lose a break",
+            "chinese": "（网球）丢掉破发优势；（此句意为）被破发",
+            "ipa": "/ˈluz ə ˈbreɪk/",
+            "originalMeaning": "In tennis, a “break” is winning the opponent's service game; to “lose a break” normally means to give back a break lead you had earned. In this line the speaker means being broken early, which fans would usually phrase as “go down a break” or “get broken.”",
             "synonyms": [
-              "break of serve",
-              "dropping serve"
+              "get broken",
+              "drop serve",
+              "go down a break"
             ],
             "antonyms": [
-              "holding serve",
-              "an ace"
+              "go up a break",
+              "break back"
             ],
             "examples": [
-              "Losing that early break put her a game down.",
-              "She broke back immediately after losing the break."
+              "She went up a break in the second set but lost the break two games later.",
+              "He went down an early break and spent the whole set chasing."
             ],
-            "historicalEvolution": "The term pictures the server's advantage being broken: serve is expected to hold, and the returner 'breaks' the pattern."
+            "historicalEvolution": "“Break (of serve)” as a tennis term dates from the 20th century; “go up/down a break” and “lose the break” are standard modern commentary phrasing."
+          },
+          {
+            "term": "even after (doing something)",
+            "chinese": "即使在……之后",
+            "ipa": "/ˈivən ˈæftɚ/",
+            "originalMeaning": "Introduces a setback that might have been expected to stop someone, stressing the surprise. Here it highlights the early setback.",
+            "synonyms": [
+              "despite",
+              "in spite of"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She kept smiling even after the flight was canceled.",
+              "Even after ten years, he still remembers my birthday."
+            ],
+            "historicalEvolution": "Even as a focusing adverb meaning “unexpectedly” developed in Middle English; the combination with after is ordinary."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ʃi ˈnɛvɚ ɡeɪv ʌp ˈivən ˈæftɚ ˈluzɪŋ ðæt ˈɝli breɪk/",
-          "fastIpa": "/ʃi ˈnɛvɚ ɡeɪv ʌp ˈivən ˈæftɚ ˈluzɪŋ ðæt ˈɝli breɪk/",
-          "carefulSpeakerGuide": "she NEV-er GAVE UP, / EV-en AF-ter / LOS-ing that EAR-ly BREAK",
+          "slowIpa": "/ʃi ˈnɛvɚ ˈɡeɪv ˈʌp | ˈivən ˈæftɚ ˈluzɪŋ ðæt ˈɝli ˈbreɪk/",
+          "fastIpa": "/ʃi ˈnɛvɚ ɡeɪˈvʌp ˈivən ˈæftɚ ˈluzɪn ðæt̚ ˈɝli ˈbreɪk/",
+          "carefulSpeakerGuide": "she NEV-er GAVE UP / E-ven AF-ter LOS-ing that EAR-ly BREAK.",
           "fastSpeechFeatures": [
-            "'Never' and 'gave up' carry the main stress; the concessive clause runs after as the obstacle overcome.",
-            "'Even' adds its scalar peak before 'after'."
+            "“gave up”: the /v/ links into the vowel, [ɡeɪˈvʌp].",
+            "“losing”: the -ing is often [ɪn].",
+            "“that early”: the /t/ is unreleased or glottal before the vowel in careful-fast speech, [ðæt̚ ˈɝli]; a flap [ðæɾ ˈɝli] is also common."
           ],
-          "intonationAndChunking": "she never gave UP / even after losing that early BREAK ↘ — defiance first, obstacle second; focus on 'never' and 'break'.",
-          "keyDifference": "Careful delivery separates the concessive clause with a pause; fluent delivery links it as the expected tail of a resilience story."
+          "intonationAndChunking": "she NEVer gave UP ↘ / EVen after losing that EARly BREAK ↘ — two groups; focus on NEVer and EARly.",
+          "keyDifference": "Careful speech pauses before “even” and says “losing” with a full -ing; fluent speech links “gave-up” and drops the g."
         },
-        "naturalSpeechIpa": "/ʃi ˈnɛvɚ ɡeɪv ʌp ˈivən ˈæftɚ ˈluzɪŋ ðæt ˈɝli breɪk/",
         "grammar": {
-          "structure": "Main clause 'She never gave up' + concessive gerund clause 'even after losing that early break'.",
+          "structure": "Main clause “She never gave up” + adverbial phrase “even after losing that early break” (preposition + gerund phrase).",
           "points": [
             {
-              "label": "Absolute negator 'never'",
+              "label": "Intransitive phrasal verb",
               "excerpt": "never gave up",
-              "explanation": "'Never' stretches the denial across the entire match: at no point, not even the lowest, did she surrender. The time-total negator is what turns a match report into a character judgment."
+              "explanation": "“Give up” takes no object here, meaning “stop trying”; “never” goes before the main verb."
             },
             {
-              "label": "Concessive 'even after'",
-              "excerpt": "even after losing that early break",
-              "explanation": "'Even' marks the break as the point where giving up would have been most understandable; the gerund clause supplies the obstacle without a subject change, keeping her as the continuous hero of both clauses."
+              "label": "Preposition + gerund",
+              "excerpt": "after losing that early break",
+              "explanation": "After a preposition, a verb takes the -ing form; the subject “she” is understood from the main clause."
             },
             {
-              "label": "Caption order caution",
-              "excerpt": "losing that early break",
-              "explanation": "As with the previous sentence, the burned-in Chinese lines for the two states are swapped relative to the English; read in English order — persistence first, the early break as its obstacle — the sentence is coherent and correct."
+              "label": "Focusing adverb even",
+              "excerpt": "even after",
+              "explanation": "“Even” marks the setback as the strongest reason she might have quit, which makes her perseverance more striking."
             }
           ]
         },
-        "imagePrompt": "A young woman fan in a stadium seat speaking admiringly about the champion's fightback, fist clenched in emphasis, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a determined Asian woman tennis player toweling off at the changeover bench, jaw set and eyes focused, while the scoreboard area stays out of frame; bright night stadium floodlights, no branded signage. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʃi ˈnɛvɚ ɡeɪˈvʌp ˈivən ˈæftɚ ˈluzɪn ðæt̚ ˈɝli ˈbreɪk/"
       }
     },
     {
       "id": "13",
       "text": "That's championship tennis.",
       "speaker": "男球迷",
-      "ipa": "/ðæts ˈtʃæmpiənˌʃɪp ˈtɛnɪs/",
+      "ipa": "/ðæts ˈtʃæmpiənʃɪp ˈtɛnɪs/",
       "image": "rednote/live-lep030/13.webp",
       "sourcePanels": [
         17
       ],
       "focus": "championship tennis",
       "analysis": {
-        "translation": "这才是冠军级的网球。",
+        "translation": "这才叫冠军级的网球！",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — the connoisseur's verdict formula. 'That's championship tennis' does not describe the event but classifies the quality: tennis of the standard that wins championships. Fans and commentators use the exact frame ('That's championship X') across sports.",
+          "explanation": "Yes — natural, and the “That's championship + sport” formula is a typical American sports-commentary phrase.",
           "evidence": [
-            "'That's championship…' is a stock classification verdict in American sports talk.",
-            "The demonstrative 'that' points at the performance just witnessed."
+            "“That's championship tennis/basketball/football” is a stock line in American broadcasts and fan talk for play worthy of a title.",
+            "“championship” used as a modifier before a sport means “of the quality needed to win titles.”"
           ]
         },
         "terms": [
           {
-            "term": "championship tennis",
-            "chinese": "冠军级别的网球（表现）",
-            "ipa": "/ˈtʃæmpiənˌʃɪp ˈtɛnɪs/",
-            "originalMeaning": "Tennis played at the level that wins titles — not merely good shots, but the right shots at the highest-pressure moments.",
+            "term": "championship (+ noun)",
+            "chinese": "冠军级的……",
+            "ipa": "/ˈtʃæmpiənˌʃɪp/",
+            "originalMeaning": "Used before a noun to mean “of the standard expected from champions,” as in “championship tennis.” Here it praises the quality of Zheng's play.",
             "synonyms": [
-              "title-winning tennis",
-              "elite-level play"
+              "world-class",
+              "title-winning",
+              "elite"
             ],
             "antonyms": [
-              "club-level tennis",
-              "sloppy play"
+              "amateur",
+              "sloppy"
             ],
             "examples": [
-              "Saving match points and attacking the open court — that's championship tennis.",
-              "The final set was pure championship tennis."
+              "That's championship defense right there.",
+              "They played championship basketball in the second half."
             ],
-            "historicalEvolution": "The compound rates quality by the prize: play is measured against the standard of the one who ends up holding the trophy."
+            "historicalEvolution": "Championship (champion + -ship) appeared in the 1700s for “being a champion”; its attributive use for top-level quality is modern sports usage."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðæts ˈtʃæmpiənˌʃɪp ˈtɛnɪs/",
-          "fastIpa": "/ðæts ˈtʃæmpiənˌʃɪp ˈtɛnɪs/",
-          "carefulSpeakerGuide": "that's CHAM-pi-on-ship TEN-nis",
+          "slowIpa": "/ˈðæts ˈtʃæmpiənˌʃɪp ˈtɛnəs/",
+          "fastIpa": "/ðæts ˈtʃæmpiənʃɪp ˈtɛnɪs/",
+          "carefulSpeakerGuide": "THAT'S CHAM-pi-on-ship TEN-nis.",
           "fastSpeechFeatures": [
-            "The long compound noun carries two stress peaks, 'cham-' and 'ten-'."
+            "“championship”: often three syllables, [ˈtʃæmpjənʃɪp].",
+            "“championship tennis”: the /p/ is unreleased before /t/."
           ],
-          "intonationAndChunking": "that's championship TEN-nis ↘ — a classifying fall; the performance is filed under its highest category.",
-          "keyDifference": "Careful and fluent delivery match; the verdict formula is delivered whole."
+          "intonationAndChunking": "that's CHAMpionship TENnis ↘ — one group; strongest stress on CHAM, final fall on TENnis.",
+          "keyDifference": "Careful speech gives four syllables and releases the p; fluent speech compresses “cham-pyun-ship” and holds the p."
         },
-        "naturalSpeechIpa": "/ðæts ˈtʃæmpiənˌʃɪp ˈtɛnɪs/",
         "grammar": {
-          "structure": "Declarative clause: subject 'that' + contracted copula 'is' + classifying noun phrase 'championship tennis'.",
+          "structure": "Main clause: subject “That” + contracted “'s” (is) + noun phrase “championship tennis.”",
           "points": [
             {
-              "label": "Classifying copula",
-              "excerpt": "That's championship tennis",
-              "explanation": "Like 'was the clue' in the spoiler episode, the copula assigns a category rather than describing: the performance is placed in the class 'championship tennis'. The sentence is a filing decision by a self-appointed judge — the fan."
+              "label": "Noun used as modifier",
+              "excerpt": "championship tennis",
+              "explanation": "“Championship” works like an adjective; “tennis” is uncountable here, so there is no article."
+            },
+            {
+              "label": "Demonstrative that for evaluation",
+              "excerpt": "That's",
+              "explanation": "“That” refers back to the play just described and labels it; this structure is common for judging what you have just seen."
             }
           ]
         },
-        "imagePrompt": "A young man fan in a stadium seat nodding with a connoisseur's approval, delivering his verdict on the final, medium close shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a male tennis fan in a stadium applauding with an admiring nod while looking down at the court, the night crowd celebrating around him; bright floodlights, no branded signage. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðæts ˈtʃæmpiənʃɪp ˈtɛnɪs/"
       }
     },
     {
       "id": "14",
       "text": "She earned every cheer in this place.",
       "speaker": "男球迷",
-      "ipa": "/ʃi ɝnd ˈɛvri tʃɪr ɪn ðɪs pleɪs/",
+      "ipa": "/ʃi ˈɝnd‿ɛvri ˈtʃɪr ɪn ðɪs ˈpleɪs/",
       "image": "rednote/live-lep030/14.webp",
       "sourcePanels": [
         18
       ],
       "focus": "earned every cheer",
       "analysis": {
-        "translation": "这满场的欢呼，都是她应得的。",
+        "translation": "全场每一声欢呼都是她应得的。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural tribute language. 'Earned' converts applause from a gift into a wage: the crowd's cheers were worked for. 'Every cheer in this place' totalizes the payment — not one cheer was charity.",
+          "status": "shared",
+          "explanation": "Yes — natural and idiomatic; “in this place” for the venue is a common casual American way to refer to an arena.",
           "evidence": [
-            "'Earned' for deserved acclaim is standard American praise vocabulary.",
-            "'In this place' for the arena is natural deictic speech from inside it."
+            "“earned every cheer” uses earn in the sense “deserve because of effort.”",
+            "“in this place” meaning “in this venue” is informal and common in sports talk (“The noise in this place is insane”)."
           ]
         },
         "terms": [
           {
-            "term": "earn",
-            "chinese": "凭努力赢得；挣得（应得的回报）",
-            "ipa": "/ɝn/",
-            "originalMeaning": "To gain something through effort or merit; applied to applause, it says the ovation was payment for work, not generosity.",
+            "term": "earn (something)",
+            "chinese": "赢得；应得",
+            "ipa": "/ˈɝn/",
+            "originalMeaning": "To deserve something because of your effort or behavior, not only to be paid. Here it means the cheers are deserved recognition for her play.",
             "synonyms": [
               "deserve",
-              "win (through effort)"
+              "merit",
+              "win"
             ],
             "antonyms": [
-              "be given",
-              "get for free"
+              "not deserve"
             ],
             "examples": [
-              "She earned every cheer in this place.",
-              "He earned the promotion with two years of late nights."
+              "After that week, you've earned a day off.",
+              "She earned her teammates' respect by working harder than anyone."
             ],
-            "historicalEvolution": "Old English earnian, 'to labor for, merit'; wages and cheers are both earnings in the word's economy."
+            "historicalEvolution": "From Old English earnian “to gain by labor”; the sense “to deserve” is equally old."
           },
           {
-            "term": "every cheer",
-            "chinese": "每一声欢呼（全部）",
-            "ipa": "/ˈɛvri tʃɪr/",
-            "originalMeaning": "'Every' plus a singular countable noun distributes the total over each unit: cheer by cheer, all of them deserved.",
+            "term": "every cheer in this place",
+            "chinese": "这里的每一声欢呼",
+            "ipa": "/ˈɛvri ˈtʃɪr ɪn ˈðɪs ˈpleɪs/",
+            "originalMeaning": "All of the applause and shouting in the venue, treated one cheer at a time. Here it emphasizes that all the crowd's noise is deserved.",
             "synonyms": [
-              "each and every cheer",
-              "all the applause"
+              "all the applause here",
+              "every bit of this ovation"
             ],
-            "antonyms": [
-              "a few cheers",
-              "polite applause"
-            ],
+            "antonyms": [],
             "examples": [
-              "She earned every cheer in this place.",
-              "Every cheer from the home crowd lifted the team."
+              "Listen to the noise; every cheer in this place is for him.",
+              "The band deserved every cheer in this place tonight."
             ],
-            "historicalEvolution": "'Cheer' began as the word for one's face or mood (Greek kara, 'head', through French); a cheer became the shout that shows the mood."
+            "historicalEvolution": "Cheer originally meant “face, expression” (from Old French chiere); the sense “shout of encouragement” developed in the 1700s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ʃi ɝnd ˈɛvri tʃɪr ɪn ðɪs pleɪs/",
-          "fastIpa": "/ʃi ɝnd ˈɛvri tʃɪr ɪn ðɪs pleɪs/",
-          "carefulSpeakerGuide": "she EARNED / EV-ery CHEER / in this PLACE",
+          "slowIpa": "/ʃi ˈɝnd ˈɛvri ˈtʃɪr ɪn ˈðɪs ˈpleɪs/",
+          "fastIpa": "/ʃi ˈɝnd‿ɛvri ˈtʃɪr ɪn ðɪs ˈpleɪs/",
+          "carefulSpeakerGuide": "she EARNED EV-ery CHEER in THIS PLACE.",
           "fastSpeechFeatures": [
-            "'Earned' is one syllable /ɝnd/; 'every' compresses to two syllables in fluent speech."
+            "“earned every”: the /d/ links straight into the vowel, [ˈɝndɛvri].",
+            "“cheer in”: the r links to the vowel, [ˈtʃɪrɪn]."
           ],
-          "intonationAndChunking": "she EARNED every CHEER in this place ↘ — focus on 'earned' and 'every': merit and totality.",
-          "keyDifference": "Careful delivery gives 'every' three syllables; fluent delivery compresses it while keeping the distributive force on 'cheer'."
+          "intonationAndChunking": "she EARNED EVery CHEER in this PLACE ↘ — one group; stress on EARNED and EVery, ending with a firm fall.",
+          "keyDifference": "Careful speech separates “earned” and “every”; fluent speech links them into “ern-devry.”"
         },
-        "naturalSpeechIpa": "/ʃi ɝnd ˈɛvri tʃɪr ɪn ðɪs pleɪs/",
         "grammar": {
-          "structure": "Declarative clause: subject 'she' + past verb 'earned' + object 'every cheer' + place phrase 'in this place'.",
+          "structure": "Main clause: subject “She” + past-tense verb “earned” + object “every cheer in this place” (with prepositional phrase).",
           "points": [
             {
-              "label": "Distributive 'every'",
-              "excerpt": "earned every cheer",
-              "explanation": "'Every' audits the ovation cheer by cheer and finds each one deserved — a stronger claim than 'earned the cheers', which could allow a few free ones. The distributive grammar is the tribute's precision."
+              "label": "Quantifier every + singular noun",
+              "excerpt": "every cheer",
+              "explanation": "“Every” takes a singular noun and stresses each item individually, which sounds more emphatic than “all the cheers.”"
             },
             {
-              "label": "Merit verb with applause object",
-              "excerpt": "earned every cheer",
-              "explanation": "Treating cheers as earnable wages recasts the crowd as employers paying for value received; the metaphor dignifies both sides — her labor, their honest payment."
+              "label": "Simple past for a completed achievement",
+              "excerpt": "earned",
+              "explanation": "The past tense presents the deserving as already done through her play, even though the cheering continues."
             }
           ]
         },
-        "imagePrompt": "A young man fan in a stadium seat applauding warmly toward the court, surrounded by a cheering crowd, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 wide shot of an Asian woman tennis player standing alone at center court with her arms raised, the packed night stadium on its feet cheering for her; bright floodlights, no branded signage. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʃi ˈɝnd‿ɛvri ˈtʃɪr ɪn ðɪs ˈpleɪs/"
       }
     },
     {
       "id": "15",
       "text": "Congratulations, Zheng!",
       "speaker": "女球迷",
-      "ipa": "/kənˌɡrætʃəˈleɪʃənz dʒʌŋ/",
+      "ipa": "/kəŋˌɡrædʒəˈleɪʃənz ˈdʒʌŋ/",
       "image": "rednote/live-lep030/15.webp",
       "sourcePanels": [
         19
       ],
       "focus": "Congratulations",
       "analysis": {
-        "translation": "恭喜你，Zheng！",
+        "translation": "恭喜你，郑！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the direct-address congratulation, shouted to the champion herself. Note the burned-in Chinese subtitle under this frame omits the name, but the English caption includes 'Zheng', and the English is the complete form of the line.",
+          "status": "shared",
+          "explanation": "Yes — the standard congratulation everywhere.",
           "evidence": [
-            "'Congratulations, + name!' is the standard direct congratulation formula.",
-            "Fans address athletes by name across the stadium as if in conversation — normal sports behavior."
+            "“Congratulations” is always plural in this use; Americans casually shorten it to “Congrats!”"
           ]
         },
         "terms": [
           {
-            "term": "congratulations",
-            "chinese": "恭喜；祝贺",
+            "term": "Congratulations!",
+            "chinese": "恭喜！",
             "ipa": "/kənˌɡrætʃəˈleɪʃənz/",
-            "originalMeaning": "The formal-plural word of praise for an achievement; used alone with a name, it is the complete congratulatory act.",
+            "originalMeaning": "An expression of praise and happiness for someone's success or good news, always used in the plural. Here the fan shouts it to Zheng.",
             "synonyms": [
-              "congrats (informal)",
-              "well done",
-              "way to go"
+              "Congrats!",
+              "Well done!",
+              "Way to go!"
             ],
             "antonyms": [
-              "condolences (the opposite occasion)",
-              "better luck next time"
+              "Condolences."
             ],
             "examples": [
-              "Congratulations, Zheng!",
-              "Congratulations on the title!"
+              "Congratulations on the new job!",
+              "I heard you got engaged. Congratulations!"
             ],
-            "historicalEvolution": "From Latin congratulari, 'to rejoice with'; the English word kept the plural form from the older practice of offering many rejoicings at once."
+            "historicalEvolution": "From Latin congratulari “wish joy”; the plural interjection is recorded from the 1600s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/kənˌɡrætʃəˈleɪʃənz dʒʌŋ/",
-          "fastIpa": "/kənˌɡrætʃəˈleɪʃənz dʒʌŋ/",
-          "carefulSpeakerGuide": "con-GRAT-u-LA-tions, / ZHENG!",
+          "slowIpa": "/kənˌɡrætʃəˈleɪʃənz | ˈdʒʌŋ/",
+          "fastIpa": "/kəŋˌɡrædʒəˈleɪʃənz ˈdʒʌŋ/",
+          "carefulSpeakerGuide": "con-grat-u-LA-tions / ZHENG!",
           "fastSpeechFeatures": [
-            "The long word peaks on '-la-'; the name lands after it like a signature."
+            "“Congratulations”: the /n/ assimilates to [ŋ] before /ɡ/, and many Americans voice the middle consonant, [ɡrædʒə].",
+            "“-tions”: weak [ʃənz]."
           ],
-          "intonationAndChunking": "congratulations, ZHENG ↘! — the praise rises through the long word and lands on the name.",
-          "keyDifference": "Careful delivery gives the full five syllables; in a roaring stadium the word may compress, but fans here articulate it as a formal tribute."
+          "intonationAndChunking": "congratuLAtions ↘ / ZHENG ↘ — two groups, both falling; main stress on LA.",
+          "keyDifference": "Careful speech says “-grat-chu-” with a clear n; fluent American speech says “cong-gradge-uh-LAY-shunz.”"
         },
-        "naturalSpeechIpa": "/kənˌɡrætʃəˈleɪʃənz dʒʌŋ/",
         "grammar": {
-          "structure": "An exclamatory utterance: congratulation formula + vocative 'Zheng', with the praised achievement understood.",
+          "structure": "Interjection “Congratulations” + vocative “Zheng.”",
           "points": [
             {
-              "label": "Vocative after the formula",
-              "excerpt": "Congratulations, Zheng!",
-              "explanation": "The name after the comma personalizes the mass cheer: among twenty thousand voices, the formula-plus-name pretends a one-to-one address. The grammar mirrors 'Sorry, everyone' from the queue episode — formula first, addressee second."
+              "label": "Plural noun as interjection",
+              "excerpt": "Congratulations",
+              "explanation": "The noun is always plural as a greeting; the singular “congratulation” is not used this way."
+            },
+            {
+              "label": "Vocative",
+              "excerpt": "Zheng",
+              "explanation": "The name addresses Zheng directly, even though she cannot hear the fans; the comma separates it."
             }
           ]
         },
-        "imagePrompt": "A young woman fan in a stadium seat shouting congratulations toward the court with both hands cupped around her mouth, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a joyful young woman fan standing in stadium seats, hands cupped around her mouth, shouting toward the court in celebration, crowd and floodlights behind her; no branded signage. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kəŋˌɡrædʒəˈleɪʃənz ˈdʒʌŋ/"
       }
     },
     {
       "id": "16",
       "text": "You make so many fans proud tonight!",
       "speaker": "女球迷",
-      "ipa": "/ju meɪk soʊ ˈmɛni fænz praʊd təˈnaɪt/",
+      "ipa": "/jə ˈmeɪk soʊ ˈmɛni ˈfænz ˈpraʊd təˈnaɪt̚/",
       "image": "rednote/live-lep030/16.webp",
       "sourcePanels": [
         20
       ],
       "focus": "make so many fans proud",
       "analysis": {
-        "translation": "今晚你让这么多球迷为你骄傲！",
+        "translation": "今晚你让好多球迷都为你骄傲！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural tribute grammar: 'make + object + adjective' states the effect she has on the crowd, and 'so many fans' scales it from the speaker to the multitude. 'Tonight' dates the pride to this evening's performance.",
+          "status": "not_american",
+          "explanation": "No — the tense is off: for something that already happened tonight, Americans say “You made so many fans proud tonight!” The present “make” sounds like a habit or a non-native slip.",
           "evidence": [
-            "'Make someone proud' is the set causative phrase for inspiring pride.",
-            "Fans routinely speak for the collective ('so many fans') in tributes."
+            "“make someone proud” is natural, but the event is complete, so past “made” is needed.",
+            "Simple present “make” with “tonight” reads as a general truth or schedule, which doesn't fit a finished match.",
+            "Natural American versions: “You made so many fans proud tonight!” or “You made us all so proud tonight!”"
           ]
         },
         "terms": [
           {
-            "term": "make someone proud",
-            "chinese": "让某人感到骄傲；给某人长脸",
-            "ipa": "/meɪk ˈsʌmˌwʌn praʊd/",
-            "originalMeaning": "To cause pride in others through one's achievement; the fans' pride is presented as her creation.",
+            "term": "make (someone) proud",
+            "chinese": "让（某人）骄傲",
+            "ipa": "/ˈmeɪk ... ˈpraʊd/",
+            "originalMeaning": "To do something that causes others to feel pride in you. Here it means Zheng's win gave her fans a sense of pride.",
             "synonyms": [
-              "fill someone with pride",
-              "do someone proud"
+              "do (someone) proud",
+              "make (someone) happy"
             ],
             "antonyms": [
-              "make someone ashamed",
-              "let someone down"
+              "let (someone) down",
+              "disappoint",
+              "embarrass"
             ],
             "examples": [
-              "You make so many fans proud tonight!",
-              "Her gold medal made the whole country proud."
+              "You made your parents so proud at graduation.",
+              "I just want to make my team proud."
             ],
-            "historicalEvolution": "'Proud' is from Latin prodesse, 'to be of value', through French prud, 'valiant'; making others proud is producing value they can feel as their own."
+            "historicalEvolution": "Causative make + adjective is an old English pattern; proud comes from late Old English prūd, from Old French prud “brave, valiant.”"
           },
           {
-            "term": "so many fans",
-            "chinese": "这么多球迷（数不清的）",
-            "ipa": "/soʊ ˈmɛni fænz/",
-            "originalMeaning": "'So many' with a plural count noun expresses a multitude beyond easy counting — the stadium's worth of supporters.",
+            "term": "so many",
+            "chinese": "这么多",
+            "ipa": "/ˈsoʊ ˈmɛni/",
+            "originalMeaning": "An intensifier with plural countable nouns meaning “a very large number of.” Here it stresses how many fans felt pride.",
             "synonyms": [
-              "countless fans",
-              "thousands of fans"
+              "a lot of",
+              "countless",
+              "tons of"
             ],
             "antonyms": [
-              "a few fans",
-              "one fan"
+              "so few",
+              "hardly any"
             ],
             "examples": [
-              "She has so many fans in this city.",
-              "So many fans stayed for the ceremony."
+              "There were so many people at the farmers market today.",
+              "I have so many emails to answer."
             ],
-            "historicalEvolution": "The 'so + adjective' degree construction ('so many', 'so much') turns quantity into emotion: the number is felt, not counted."
+            "historicalEvolution": "So as an intensifier dates from Old English swā; “so many” is a long-established combination."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ju meɪk soʊ ˈmɛni fænz praʊd təˈnaɪt/",
-          "fastIpa": "/ju meɪk soʊ ˈmɛni fænz praʊd təˈnaɪt/",
-          "carefulSpeakerGuide": "you MAKE / so MAN-y FANS / PROUD to-NIGHT!",
+          "slowIpa": "/ju ˈmeɪk ˈsoʊ ˈmɛni ˈfænz ˈpraʊd təˈnaɪt/",
+          "fastIpa": "/jə ˈmeɪk soʊ ˈmɛni ˈfænz ˈpraʊd təˈnaɪt̚/",
+          "carefulSpeakerGuide": "you MAKE SO MAN-y FANS PROUD to-NIGHT!",
           "fastSpeechFeatures": [
-            "'Tonight' is /təˈnaɪt/ with a weak first syllable; 'proud' takes the emotional peak before it."
+            "“You”: weakened to [jə].",
+            "“fans proud”: the /z/ runs straight into /p/.",
+            "“tonight”: the first vowel is a weak schwa, [təˈnaɪt]."
           ],
-          "intonationAndChunking": "you make so many fans PROUD tonight ↘! — focus on 'proud', the feeling she manufactures.",
-          "keyDifference": "Careful delivery separates 'make / fans / proud'; fluent delivery links the causative chain into one tribute."
+          "intonationAndChunking": "you make SO many fans PROUD toNIGHT ↘ — one group; strong stress on SO and PROUD with an excited fall.",
+          "keyDifference": "Careful speech gives “you” and “to-” full vowels; fluent speech reduces both and releases nothing at the end of “tonight.”"
         },
-        "naturalSpeechIpa": "/ju meɪk soʊ ˈmɛni fænz praʊd təˈnaɪt/",
         "grammar": {
-          "structure": "Declarative exclamation: subject 'you' + causative 'make' + object 'so many fans' + adjective complement 'proud' + time adjunct 'tonight'.",
+          "structure": "Main clause: subject “You” + verb “make” + object “so many fans” + adjective complement “proud” + time adverb “tonight.”",
           "points": [
             {
-              "label": "Causative 'make' + adjective",
+              "label": "Causative make + object + adjective",
               "excerpt": "make so many fans proud",
-              "explanation": "The construction assigns her agency over the crowd's emotion: she is the cause, their pride the effect. It is the strongest tribute grammar available — stronger than 'we are proud of you', which leaves the cause unspoken."
+              "explanation": "“Make” + object + adjective means “cause them to feel …”; no “to be” or “feel” is needed."
             },
             {
-              "label": "Speaker for the multitude",
-              "excerpt": "so many fans",
-              "explanation": "The speaker counts herself into an uncounted crowd and speaks in its name; 'so many' avoids a false precise figure while claiming a scale no one in the stadium would dispute."
+              "label": "Tense mismatch with tonight",
+              "excerpt": "make",
+              "explanation": "Because the match is over, the natural form is past “made”; the simple present is used for habits, so “You make so many fans proud” would mean “you always do.”"
             }
           ]
         },
-        "imagePrompt": "A young woman fan in a stadium seat shouting a tribute toward the court, surrounded by cheering fans, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 wide shot of a packed night tennis stadium full of cheering spectators with arms raised, a young woman fan in the foreground shouting proudly toward the court with tears of joy; bright floodlights, no flags with text or branded signage. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jə ˈmeɪk soʊ ˈmɛni ˈfænz ˈpraʊd təˈnaɪt̚/"
       }
     },
     {
       "id": "17",
       "text": "Absolutely, let's celebrate, and save our voices for the trophy ceremony.",
       "speaker": "男球迷",
-      "ipa": "/ˌæbsəˈlutli lɛts ˈsɛləˌbreɪt ən seɪv ɑr ˈvɔɪsɪz fɚ ðə ˈtroʊfi ˈsɛrəˌmoʊni/",
+      "ipa": "/ˌæbsəˈluʔli lɛts ˈsɛləbreɪt ən ˈseɪv ɑr ˈvɔɪsəz fɚ ðə ˈtroʊfi ˈsɛrəmoʊni/",
       "image": "rednote/live-lep030/17.webp",
       "sourcePanels": [
         21,
@@ -1308,108 +1398,110 @@
       ],
       "focus": "save our voices",
       "analysis": {
-        "translation": "当然，我们庆祝吧，不过留着嗓子等颁奖仪式再喊。",
+        "translation": "那当然！咱们好好庆祝一下，不过嗓子先留着点，等颁奖典礼的时候再喊。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a natural closing plan in three beats: agreement ('Absolutely'), proposal ('let's celebrate'), and one practical rider ('save our voices for the trophy ceremony'). The sentence is split across two caption states in the video — it is one sentence, not two, and is carded as one.",
+          "status": "shared",
+          "explanation": "Yes — natural overall, though “Absolutely” sits a little oddly after an exclamation rather than a question, and joining “let's celebrate” and “save our voices” with “and” blurs the contrast; a native might say “Absolutely! Let's celebrate, but save some voice for the trophy ceremony.”",
           "evidence": [
-            "'Let's celebrate' is the standard victory proposal.",
-            "'Save your voice' is the everyday idiom for rationing a hoarse resource."
+            "“Absolutely” as an emphatic “yes” is very common in American speech.",
+            "“save our voices for” is idiomatic for not shouting yourself hoarse before a later moment.",
+            "“trophy ceremony” is understood; tennis broadcasts more often say “trophy presentation.”"
           ]
         },
         "terms": [
           {
-            "term": "save one's voice",
-            "chinese": "留着嗓子；省着嗓子（等重要时刻再喊）",
-            "ipa": "/seɪv wʌnz vɔɪs/",
-            "originalMeaning": "To stop shouting now so the voice survives for a later, more important moment; the fans treat their voices as a budget.",
+            "term": "save (something) for",
+            "chinese": "把……留到",
+            "ipa": "/ˈseɪv ... fɔr/",
+            "originalMeaning": "To keep something in reserve for a later use or moment. Here it means not shouting themselves hoarse before the trophy ceremony.",
             "synonyms": [
-              "rest one's voice",
-              "keep some voice in reserve"
+              "keep for",
+              "hold onto for",
+              "reserve for"
             ],
             "antonyms": [
-              "scream oneself hoarse",
-              "blow out one's voice"
+              "use up",
+              "waste",
+              "blow"
             ],
             "examples": [
-              "Let's save our voices for the trophy ceremony.",
-              "The choir saved their voices before the evening show."
+              "Save some room for dessert.",
+              "I'm saving my energy for the last mile."
             ],
-            "historicalEvolution": "'Save' here is the thrift sense — keeping a resource by not spending it — applied to the body's most perishable instrument."
-          },
-          {
-            "term": "trophy ceremony",
-            "chinese": "颁奖仪式；捧杯仪式",
-            "ipa": "/ˈtroʊfi ˈsɛrəˌmoʊni/",
-            "originalMeaning": "The formal presentation of the trophy to the champion after the final; the emotional peak fans stay in their seats for.",
-            "synonyms": [
-              "the presentation",
-              "the awards ceremony"
-            ],
-            "antonyms": [
-              "the warm-up",
-              "the coin toss"
-            ],
-            "examples": [
-              "They stayed in their seats for the trophy ceremony.",
-              "The trophy ceremony began with the national anthem."
-            ],
-            "historicalEvolution": "'Trophy' is from Greek tropaion, a monument to a routed enemy; the ceremony is the modern ritual built around lifting it."
+            "historicalEvolution": "From Latin salvare “make safe”; the sense “keep for later” developed in Middle English."
           },
           {
             "term": "absolutely",
-            "chinese": "当然；绝对（完全赞同）",
+            "chinese": "当然；绝对",
             "ipa": "/ˌæbsəˈlutli/",
-            "originalMeaning": "As an agreement opener: complete, unqualified yes to the other fan's tribute and mood.",
+            "originalMeaning": "An emphatic “yes” or strong agreement in conversation. Here it agrees enthusiastically with the other fan.",
             "synonyms": [
               "definitely",
-              "one hundred percent",
+              "totally",
               "for sure"
             ],
             "antonyms": [
-              "not really",
-              "maybe"
+              "absolutely not",
+              "no way"
             ],
             "examples": [
-              "Absolutely, let's celebrate.",
-              "Would you come again next year? Absolutely."
+              "“Can I bring a friend?” “Absolutely.”",
+              "Absolutely, let's do it."
             ],
-            "historicalEvolution": "The Latin absolutus ('freed, complete') again: an agreement with nothing held back."
+            "historicalEvolution": "From absolute, borrowed from Latin absolutus “unrestricted”; the standalone “yes” sense is recorded from the late 1800s and became very common in American speech."
+          },
+          {
+            "term": "trophy ceremony",
+            "chinese": "颁奖典礼",
+            "ipa": "/ˈtroʊfi ˈsɛrəˌmoʊni/",
+            "originalMeaning": "The formal event after a final where the winner is handed the trophy. Here it is what the fans plan to stay for.",
+            "synonyms": [
+              "trophy presentation",
+              "awards ceremony"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Most fans stayed in their seats for the trophy ceremony.",
+              "The trophy ceremony started right after the final whistle."
+            ],
+            "historicalEvolution": "Trophy comes from Greek tropaion, a monument marking a victory; ceremony from Latin caerimonia; the compound is modern sports usage."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˌæbsəˈlutli lɛts ˈsɛləˌbreɪt ænd seɪv aʊr ˈvɔɪsɪz fɔr ðə ˈtroʊfi ˈsɛrəˌmoʊni/",
-          "fastIpa": "/ˌæbsəˈlutli lɛts ˈsɛləˌbreɪt ən seɪv ɑr ˈvɔɪsɪz fɚ ðə ˈtroʊfi ˈsɛrəˌmoʊni/",
-          "carefulSpeakerGuide": "ab-so-LUTE-ly, / let's CEL-e-brate, / and SAVE our VOIC-es / for the TRO-phy CER-e-mo-ny",
+          "slowIpa": "/ˌæbsəˈlutli | ˈlɛts ˈsɛləˌbreɪt | ənd ˈseɪv aʊr ˈvɔɪsəz fɔr ðə ˈtroʊfi ˈsɛrəˌmoʊni/",
+          "fastIpa": "/ˌæbsəˈluʔli lɛts ˈsɛləbreɪt ən ˈseɪv ɑr ˈvɔɪsəz fɚ ðə ˈtroʊfi ˈsɛrəmoʊni/",
+          "carefulSpeakerGuide": "AB-so-LUTE-ly / let's CEL-e-brate / and SAVE our VOI-ces for the TRO-phy CER-e-mo-ny.",
           "fastSpeechFeatures": [
-            "'And' reduces to /ən/ and 'for' to /fɚ/ in fluent delivery; 'our' may weaken to /ɑr/.",
-            "Three stress groups mirror the three beats: agreement, celebration, conservation."
+            "“Absolutely”: the /t/ before /l/ becomes a glottal stop, [ˌæbsəˈluʔli].",
+            "“our”: often pronounced [ɑr] in American speech.",
+            "“for”: weak form [fɚ].",
+            "“and”: reduced to [ən]."
           ],
-          "intonationAndChunking": "ab-so-LUTE-ly ↘ / let's CEL-ebrate ↗ / and save our voices for the trophy CER-emony ↘ — a plan in three falls and rises, ending on the ceremony still to come.",
-          "keyDifference": "Careful delivery separates the three parts with pauses; fluent delivery links them into one forward-moving plan, reducing only the small connectors."
+          "intonationAndChunking": "absoLUTEly ↘ / let's CELebrate ↗ / and SAVE our VOICes for the TROphy ceremony ↘ — three groups; final focus on SAVE and TROphy.",
+          "keyDifference": "Careful speech releases the t in “absolutely” and keeps “and,” “our,” and “for” full; fluent speech glottalizes the t and weakens the function words."
         },
-        "naturalSpeechIpa": "/ˌæbsəˈlutli lɛts ˈsɛləˌbreɪt ən seɪv ɑr ˈvɔɪsɪz fɚ ðə ˈtroʊfi ˈsɛrəˌmoʊni/",
         "grammar": {
-          "structure": "Three coordinated parts: agreement marker 'Absolutely' + inclusive imperative 'let's celebrate' + coordinated imperative 'save our voices for the trophy ceremony'.",
+          "structure": "Response adverb “Absolutely,” + “let's” governing two coordinated bare infinitives: “celebrate” and “save our voices for the trophy ceremony.”",
           "points": [
             {
-              "label": "Coordinated imperatives under one plan",
-              "excerpt": "let's celebrate, and save our voices",
-              "explanation": "The second imperative drops its own 'let's' and borrows the first's — the celebration and the voice-saving are one plan, not two. The shared frame is what makes the rider feel like strategy rather than a damper."
+              "label": "Let's + bare infinitive",
+              "excerpt": "let's celebrate",
+              "explanation": "“Let's” (let us) makes a suggestion that includes the speaker; the verb that follows has no “to.”"
             },
             {
-              "label": "Resource metaphor for the voice",
-              "excerpt": "save our voices for",
-              "explanation": "'Save X for Y' is the grammar of budgeting (money, room, energy); applying it to voices after a final is both practical and comic — the fans are already hoarse, and the sentence knows it."
+              "label": "Coordinated verbs under let's",
+              "excerpt": "celebrate, and save",
+              "explanation": "Both verbs depend on “let's”; “but” would better show the contrast between celebrating now and holding back for later."
             },
             {
-              "label": "One sentence across two caption states",
+              "label": "save + object + for",
               "excerpt": "save our voices for the trophy ceremony",
-              "explanation": "The video splits this sentence across two burned-in caption states; it is a single sentence with one plan, and it is carded as one — splitting it would orphan the rider from the celebration it qualifies."
+              "explanation": "The object comes after “save,” and “for” introduces the later moment it is kept for."
             }
           ]
         },
-        "imagePrompt": "Two tennis fans in stadium seats settling back with happy, hoarse smiles, saving their cheers for the trophy presentation, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of two tennis fans in stadium seats high-fiving and laughing, the man pointing toward a podium being set up on court for the trophy presentation; bright night floodlights, no branded signage. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌæbsəˈluʔli lɛts ˈsɛləbreɪt ən ˈseɪv ɑr ˈvɔɪsəz fɚ ðə ˈtroʊfi ˈsɛrəmoʊni/"
       }
     }
   ]

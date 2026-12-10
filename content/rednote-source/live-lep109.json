@@ -13,7 +13,7 @@
       "id": "01",
       "text": "Is your dog a boy or a girl?",
       "speaker": "路人女",
-      "ipa": "/ɪz jɚ dɔɡ ə bɔɪ ɔr ə ɡɜrl/",
+      "ipa": "/ɪz jɚ ˈdɔɡ ə ˈbɔɪ ɚ ə ˈɡɝl/",
       "image": "rednote/live-lep109/01.webp",
       "sourcePanels": [
         2
@@ -22,128 +22,124 @@
       "analysis": {
         "translation": "你家狗狗是公的还是母的？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — asking whether a dog is 'a boy or a girl' is the standard friendly opener with an American dog owner. Owners themselves use 'boy' and 'girl' for their pets, so the question matches how they think about the dog.",
+          "status": "shared",
+          "explanation": "Yes — natural, friendly everyday English; American pet owners routinely call pets boys and girls.",
           "evidence": [
-            "The question is safe small talk — it asks about the dog, not the owner.",
-            "The either/or frame makes it answerable in two words."
+            "\"a boy or a girl\" for a pet is the warm, normal choice; \"male or female\" sounds clinical in small talk.",
+            "The \"A or B?\" question expects one of the two as the answer, not yes or no."
           ]
         },
         "terms": [
           {
-            "term": "a boy or a girl",
+            "term": "boy or girl (of a pet)",
             "chinese": "公的还是母的",
-            "ipa": "/ə bɔɪ ɔr ə ɡɜrl/",
-            "originalMeaning": "The standard either/or question about a pet's sex. 'Boy' and 'girl' are the everyday words owners use; the technical 'male or female' sounds veterinary by comparison.",
+            "ipa": "/ˈbɔɪ ɔr ˈɡɝl/",
+            "originalMeaning": "The everyday way to ask or state a pet's sex; here a stranger opens a friendly conversation about the dog.",
             "synonyms": [
-              "male or female",
-              "a he or a she"
+              "male or female"
             ],
-            "antonyms": [
-              "a puppy or an adult",
-              "a purebred or a mix"
-            ],
+            "antonyms": [],
             "examples": [
-              "Is your dog a boy or a girl?",
-              "Their cat is a girl named Miso."
+              "What a cute kitten — is it a boy or a girl?",
+              "The vet asked whether our new puppy was a boy or a girl."
             ],
-            "historicalEvolution": "Pet-keeping English has long borrowed the human pair 'boy/girl' for animals whose sex matters to their care and naming; the alternative 'male/female' belongs to biology and forms."
+            "historicalEvolution": "\"Boy\" and \"girl\" applied affectionately to animals is long established in informal English; both words have uncertain earlier origins."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪz jɔr dɔɡ ə bɔɪ ɔr ə ɡɜrl/",
-          "fastIpa": "/ɪz jɚ dɔɡ ə bɔɪ ɔr ə ɡɜrl/",
-          "carefulSpeakerGuide": "Is your DOG / a BOY or a GIRL?",
+          "slowIpa": "/ɪz jʊr ˈdɔɡ ə ˈbɔɪ ɔr ə ˈɡɝl/",
+          "fastIpa": "/ɪz jɚ ˈdɔɡ ə ˈbɔɪ ɚ ə ˈɡɝl/",
+          "carefulSpeakerGuide": "Is your DOG / a BOY / or a GIRL?",
           "fastSpeechFeatures": [
-            "'Your' weakens to /jɚ/; the two options carry equal beats."
+            "\"your\": weak form [jɚ].",
+            "\"or a\": reduced to [ɚ ə], almost one syllable.",
+            "\"girl\": one r-colored syllable, [ɡɝl]."
           ],
-          "intonationAndChunking": "Is your dog a BOY or a GIRL ↗? — the rise offers the choice.",
-          "keyDifference": "Fluent delivery keeps the either/or pair crisp, since the answer is one of them."
+          "intonationAndChunking": "Is your DOG / a BOY ↗ / or a GIRL? ↘ — an alternative question: rise on the first option, fall on the last.",
+          "keyDifference": "Careful speech pronounces \"or\" fully; fluent speech reduces it to [ɚ] and relies on the rise-fall pattern to mark the choice."
         },
-        "naturalSpeechIpa": "/ɪz jɚ dɔɡ ə bɔɪ ɔr ə ɡɜrl/",
         "grammar": {
-          "structure": "A yes/no-style question with an alternative complement: 'Is your dog a boy or a girl', offering two noun complements to choose between.",
+          "structure": "Question with \"Is\" + subject \"your dog\" + complement \"a boy or a girl,\" two noun phrases joined by \"or.\"",
           "points": [
             {
-              "label": "Alternative question structure",
+              "label": "Alternative question",
               "excerpt": "a boy or a girl",
-              "explanation": "Unlike a true yes/no question, this form expects the answer to select one of the two options — the intonation rises on the first and falls or rises lightly on the second."
+              "explanation": "Two options joined by \"or\" make an alternative question; the answer is one option, and the falling tone on the last item shows the list is closed."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a smiling woman in a pink top asking a man about his dog at the entrance of a riverside dog park, friendly small talk, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at the entrance of a sunny dog park: a smiling woman bends slightly toward a stocky brown mixed-breed dog on a leash while chatting with its owner; green grass and a chain-link fence behind them; natural midday light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪz jɚ ˈdɔɡ ə ˈbɔɪ ɚ ə ˈɡɝl/"
       }
     },
     {
       "id": "02",
       "text": "He's a boy.",
       "speaker": "狗主人",
-      "ipa": "/hiz ə bɔɪ/",
+      "ipa": "/hizə ˈbɔɪ/",
       "image": "rednote/live-lep109/02.webp",
       "sourcePanels": [
         4
       ],
       "focus": "a boy",
       "analysis": {
-        "translation": "是公的。",
+        "translation": "公的。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'He's a boy' is the complete, natural answer, mirroring the question's wording. American owners answer in the same boy/girl terms without hesitation.",
+          "explanation": "Yes — natural everyday English; owners refer to a male pet as \"he.\"",
           "evidence": [
-            "The answer echoes the question's frame, the normal rhythm of small talk.",
-            "Committing to 'he' from here on is the practical point of the exchange."
+            "\"He\" rather than \"it\" is normal for a pet whose sex is known.",
+            "Repeating the chosen option, \"a boy,\" is the usual short answer to an alternative question."
           ]
         },
         "terms": [
           {
-            "term": "a boy",
-            "chinese": "公的（雄性）",
-            "ipa": "/ə bɔɪ/",
-            "originalMeaning": "The male classification for the dog, in owner language. Once given, it licenses the pronoun 'he' for the rest of the conversation — which is exactly how the scene proceeds.",
+            "term": "boy (for a male pet)",
+            "chinese": "公的；男孩",
+            "ipa": "/bɔɪ/",
+            "originalMeaning": "Informally, a male animal, especially a pet; here the owner says the dog is male.",
             "synonyms": [
-              "a male",
-              "a he"
+              "male"
             ],
             "antonyms": [
-              "a girl",
-              "a female"
+              "girl"
             ],
             "examples": [
-              "He's a boy.",
-              "Our rescue is a boy, about two years old."
+              "Who's a good boy? You are!",
+              "Both of our cats are boys, and they fight constantly."
             ],
-            "historicalEvolution": "'Boy' for a male animal mirrors the human term, from Old English-era usage for a young male; pet English prefers it over the clinical 'male' in conversation."
+            "historicalEvolution": "\"Boy\" appears in Middle English, of uncertain origin; its affectionate use for male animals is informal and long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/hiz ə bɔɪ/",
-          "fastIpa": "/hiz ə bɔɪ/",
+          "slowIpa": "/hiz ə ˈbɔɪ/",
+          "fastIpa": "/hizə ˈbɔɪ/",
           "carefulSpeakerGuide": "He's a BOY.",
           "fastSpeechFeatures": [
-            "One beat on 'boy'; the answer is as short as the question allows."
+            "\"He's a\": linked, [hizə]."
           ],
-          "intonationAndChunking": "He's a BOY ↘ — a simple, friendly fall.",
-          "keyDifference": "Careful and fluent forms are identical; brevity is the courtesy here."
+          "intonationAndChunking": "He's a BOY. ↘ — one thought group; focus on \"boy,\" the answer.",
+          "keyDifference": "Careful speech separates \"He's\" and \"a\"; fluent speech links them as [hizə]."
         },
-        "naturalSpeechIpa": "/hiz ə bɔɪ/",
         "grammar": {
-          "structure": "A minimal statement: 'He's' + noun complement 'a boy'.",
+          "structure": "Single clause: subject \"He\" + contracted \"'s\" (is) + complement \"a boy.\"",
           "points": [
             {
-              "label": "Mirrored complement",
-              "excerpt": "He's a boy",
-              "explanation": "The answer reuses the question's noun ('a boy') as its complement — the echo pattern that keeps small talk smooth and unambiguous."
+              "label": "Personal pronoun for an animal",
+              "excerpt": "He's",
+              "explanation": "English uses \"he\" or \"she\" for pets whose sex is known and who are treated as individuals; \"it\" is used for unknown or impersonal animals."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a dog owner in an olive shirt smiling as he answers a question about his mixed-breed dog at a dog park entrance, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a dog park gate: a friendly young man holding a leash smiles as he answers a woman's question, his stocky mixed-breed dog sitting calmly at his feet; natural afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hizə ˈbɔɪ/"
       }
     },
     {
       "id": "03",
       "text": "What breed is he?",
       "speaker": "路人女",
-      "ipa": "/wʌt brid ɪz hi/",
+      "ipa": "/wʌʔ ˈbrid ɪz i/",
       "image": "rednote/live-lep109/03.webp",
       "sourcePanels": [
         6
@@ -152,129 +148,127 @@
       "analysis": {
         "translation": "它是什么品种？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'What breed is he?' is the standard American question about a dog's type, asked at every dog park daily. 'Breed' is the everyday noun; no owner finds the question itself rude — what follows is where she goes wrong.",
+          "status": "shared",
+          "explanation": "Yes — the standard question for asking about a dog's type.",
           "evidence": [
-            "The question is the natural sequel to the boy/girl opener.",
-            "'Breed' covers both purebred types and, loosely, a mix's makeup."
+            "\"What breed is he?\" is the usual way to ask; \"What kind of dog is he?\" is a more casual alternative.",
+            "\"he\" keeps the owner's pronoun, a polite touch."
           ]
         },
         "terms": [
           {
             "term": "breed",
-            "chinese": "（动物的）品种",
+            "chinese": "品种",
             "ipa": "/brid/",
-            "originalMeaning": "A recognized type of domestic animal, such as a Labrador or a pit bull. Asking a dog's breed is the basic taxonomy question of dog culture — and, as this scene shows, guesses about breed can carry unfair assumptions.",
+            "originalMeaning": "A group of animals of one species with a recognized, consistent appearance and traits, produced by selective breeding; here the woman asks what kind of dog it is.",
             "synonyms": [
-              "type",
-              "kind (looser)"
+              "kind",
+              "type"
             ],
-            "antonyms": [
-              "species",
-              "gender"
-            ],
+            "antonyms": [],
             "examples": [
-              "What breed is he?",
-              "Some breeds need more exercise than others."
+              "Golden retrievers are one of the most popular breeds in the US.",
+              "We wanted a breed that doesn't shed much."
             ],
-            "historicalEvolution": "From Old English brēdan, 'to produce offspring, cherish'; the noun 'breed' for a stock or lineage developed in the 16th century as animal breeding became systematic."
+            "historicalEvolution": "From Old English brēdan 'to nourish, keep warm'; the noun for a distinct line of animals is recorded from the 1500s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wʌt brid ɪz hi/",
-          "fastIpa": "/wʌt brid ɪz hi/",
+          "slowIpa": "/ˈwʌt ˈbrid ɪz hi/",
+          "fastIpa": "/wʌʔ ˈbrid ɪz i/",
           "carefulSpeakerGuide": "What BREED is he?",
           "fastSpeechFeatures": [
-            "The question word and 'breed' take the beats; 'is he' runs light."
+            "\"What breed\": the /t/ becomes a glottal stop before /b/, [wʌʔ ˈbrid].",
+            "\"is he\": the /h/ drops, [ɪz i]."
           ],
-          "intonationAndChunking": "What BREED is he ↗? — an open, curious rise.",
-          "keyDifference": "Little reduces; information questions keep their key noun at full strength."
+          "intonationAndChunking": "What BREED is he? ↘ — a falling wh-question; focus on \"breed.\"",
+          "keyDifference": "Careful speech releases the /t/ and keeps the /h/ of \"he\"; fluent speech glottalizes the /t/ and drops the /h/, so it sounds like \"wha-BREED-izzy.\""
         },
-        "naturalSpeechIpa": "/wʌt brid ɪz hi/",
         "grammar": {
-          "structure": "A wh-question: 'What breed' as complement, inverted auxiliary 'is', subject 'he'.",
+          "structure": "Wh-question: \"What breed\" (question phrase as complement) + verb \"is\" + subject \"he.\"",
           "points": [
             {
-              "label": "Complement question with 'what'",
-              "excerpt": "What breed is he",
-              "explanation": "The question asks for a classification to fill the complement slot — 'He is a ___' — so 'what breed' fronts as a unit, not just 'what'."
+              "label": "Interrogative determiner",
+              "excerpt": "What breed",
+              "explanation": "\"What\" acts as a determiner before the noun \"breed\"; the whole phrase moves to the front, and \"is\" comes before the subject \"he.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman looking at a mixed-breed dog with genuine curiosity at a dog park entrance, asking its owner about it, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot outside a dog park: a curious woman tilts her head and looks at a muscular short-haired mixed-breed dog while asking its owner a question; trees and a fence in soft focus behind; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wʌʔ ˈbrid ɪz i/"
       }
     },
     {
       "id": "04",
       "text": "We adopted him.",
       "speaker": "狗主人",
-      "ipa": "/wi əˈdɑptɪd ɪm/",
+      "ipa": "/wi əˈdɑptəɾ ɪm/",
       "image": "rednote/live-lep109/04.webp",
       "sourcePanels": [
         8
       ],
       "focus": "adopted",
       "analysis": {
-        "translation": "它是我們領養的。",
+        "translation": "它是我们领养的。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'We adopted him' is the standard American way to say a pet came from a shelter or rescue. 'Adopt' for animals is fully normal in the US, borrowed from the human process and carrying the same warmth.",
+          "status": "shared",
+          "explanation": "Yes — natural; \"adopt\" is the standard American word for taking a pet from a shelter or rescue group.",
           "evidence": [
-            "The answer quietly redirects the breed question: origin first, type second.",
-            "It also sets up 'He's a mix' — adoption explains why the breed is unknown."
+            "\"adopt\" for getting a shelter pet is standard American usage; British speakers also say \"rehome\" or \"rescue.\"",
+            "The simple past \"adopted\" states a completed event; it indirectly answers the breed question, since shelter dogs often have unknown ancestry."
           ]
         },
         "terms": [
           {
-            "term": "adopted",
-            "chinese": "领养了",
-            "ipa": "/əˈdɑptɪd/",
-            "originalMeaning": "Took an animal from a shelter or rescue into one's home permanently. For pets, 'adopt' is the respectful standard term — shelters run 'adoption' events, never 'sales' of rescued animals.",
+            "term": "adopt",
+            "chinese": "领养",
+            "ipa": "/əˈdɑpt/",
+            "originalMeaning": "To legally take another's child into your family; with pets, to take an animal from a shelter or rescue group as your own. Here the owner got the dog from a shelter.",
             "synonyms": [
-              "rescued",
-              "took him in",
-              "got him from the shelter"
+              "rescue",
+              "take in"
             ],
             "antonyms": [
-              "bought him",
-              "bred him"
+              "surrender",
+              "give up"
             ],
             "examples": [
-              "We adopted him.",
-              "They adopted two cats last spring."
+              "We adopted two kittens from the local animal shelter.",
+              "If you're thinking about getting a dog, consider adopting instead of buying."
             ],
-            "historicalEvolution": "From Latin adoptāre, 'to choose for oneself'; the animal sense is a 20th-century extension of the child-adoption word, spread by the shelter movement's language of commitment."
+            "historicalEvolution": "From Latin adoptare 'choose for oneself'; in English since late Middle English for children, extended to pets in the 20th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wi əˈdɑptɪd hɪm/",
-          "fastIpa": "/wi əˈdɑptɪd ɪm/",
-          "carefulSpeakerGuide": "We aDOPTed him.",
+          "slowIpa": "/wi əˈdɑptəd hɪm/",
+          "fastIpa": "/wi əˈdɑptəɾ ɪm/",
+          "carefulSpeakerGuide": "We a-DOPT-ed him.",
           "fastSpeechFeatures": [
-            "'Him' reduces to /ɪm/; 'adopted' carries the sentence."
+            "\"him\": the /h/ drops after the verb, [ɪm].",
+            "\"adopted him\": the final /d/ links to the vowel of [ɪm] and is often flapped, [əˈdɑptəɾ ɪm]."
           ],
-          "intonationAndChunking": "We aDOPTed him ↘ — a simple fact, warmly owned.",
-          "keyDifference": "Fluent delivery drops the /h/ of 'him', keeping the verb as the news."
+          "intonationAndChunking": "We aDOPTed him. ↘ — one thought group; focus on \"adopted.\"",
+          "keyDifference": "Careful speech keeps the /h/ in \"him\"; fluent speech drops it and links it to \"adopted,\" sounding like \"a-DOP-tid-im.\""
         },
-        "naturalSpeechIpa": "/wi əˈdɑptɪd ɪm/",
         "grammar": {
-          "structure": "A simple past-tense statement: 'We adopted him', subject + verb + object.",
+          "structure": "Single clause: subject \"We\" + past-tense verb \"adopted\" + object \"him.\"",
           "points": [
             {
-              "label": "Past tense for a completed life event",
+              "label": "Simple past for a completed event",
               "excerpt": "We adopted him",
-              "explanation": "The simple past places the adoption as a finished event in the dog's biography — background fact, not current process."
+              "explanation": "The simple past places the adoption at a finished time in the past; it explains why the owners lack breed information."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a proud dog owner patting his mixed-breed dog as he tells a woman they adopted him, dog park entrance, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a dog park entrance: a young man kneels beside his stocky mixed-breed dog, ruffling its ears affectionately, while a woman stands nearby listening; natural afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wi əˈdɑptəɾ ɪm/"
       }
     },
     {
       "id": "05",
       "text": "He's a mix, but we don't know which breeds.",
       "speaker": "狗主人",
-      "ipa": "/hiz ə mɪks, bət wi doʊnt noʊ wɪtʃ bridz/",
+      "ipa": "/hizə ˈmɪks bət wi doʊn noʊ ˈwɪtʃ ˈbridz/",
       "image": "rednote/live-lep109/05.webp",
       "sourcePanels": [
         9,
@@ -282,282 +276,313 @@
       ],
       "focus": "a mix",
       "analysis": {
-        "translation": "是只混种犬，不过我们也不知道具体混了哪些品种。",
+        "translation": "它是混血的，不过我们也不知道混了哪些品种。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'a mix' is the everyday American noun for a mixed-breed dog (also 'a mixed breed'; the affectionate older word is 'mutt'). The honest 'we don't know which breeds' is a common adopter's answer.",
+          "status": "shared",
+          "explanation": "Yes — natural everyday English; \"a mix\" is the normal short form of \"a mixed breed.\"",
           "evidence": [
-            "Calling a dog 'a mix' carries no stigma in modern American pet culture.",
-            "The plural 'breeds' in the second half quietly multiplies the possibilities."
+            "\"a mix\" is everyday dog-owner talk; \"a mutt\" is the casual alternative and \"a mixed breed\" the neutral one.",
+            "\"which breeds\" leaves out the rest of the clause (which breeds he's a mix of), a natural ellipsis."
           ]
         },
         "terms": [
           {
-            "term": "a mix",
-            "chinese": "混种犬",
-            "ipa": "/ə mɪks/",
-            "originalMeaning": "A dog of mixed breed — parents of different breeds or unknown lineage. As a noun it classifies the dog without apology; owners often pair it with a DNA-test joke or a shrug, as here.",
+            "term": "mix (dog)",
+            "chinese": "混种狗；串串",
+            "ipa": "/mɪks/",
+            "originalMeaning": "Generally, a combination of different things; for a dog, one whose parents are of different or unknown breeds. Here the owner says the dog's ancestry is mixed.",
             "synonyms": [
-              "a mixed breed",
-              "a mutt (affectionate or dated)"
+              "mixed breed",
+              "mutt"
             ],
             "antonyms": [
-              "a purebred",
-              "a pedigree dog"
+              "purebred"
             ],
             "examples": [
-              "He's a mix, but we don't know which breeds.",
-              "Our mix turned out to be part husky."
+              "Our dog is a lab-shepherd mix we got from a rescue.",
+              "Mixes from the shelter are often healthier than people expect."
             ],
-            "historicalEvolution": "'Mix' as a noun for blended stock comes from the verb 'mix' (Old English miscian); its dog sense is a 20th-century shortening of 'mixed breed'."
+            "historicalEvolution": "\"Mix\" is a back-formation from mixed (from Latin mixtus); its use for a mixed-breed animal is a modern informal development."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/hiz ə mɪks, bət wi doʊnt noʊ wɪtʃ bridz/",
-          "fastIpa": "/hiz ə mɪks, bət wi doʊnt noʊ wɪtʃ bridz/",
-          "carefulSpeakerGuide": "He's a MIX, / but we DON'T know which BREEDS.",
+          "slowIpa": "/hiz ə ˈmɪks bʌt wi ˈdoʊnt ˈnoʊ ˈwɪtʃ ˈbridz/",
+          "fastIpa": "/hizə ˈmɪks bət wi doʊn noʊ ˈwɪtʃ ˈbridz/",
+          "carefulSpeakerGuide": "He's a MIX, / but we DON'T KNOW / which BREEDS.",
           "fastSpeechFeatures": [
-            "The two halves balance: mix stated, breeds unknown — the shrug is in the rhythm."
+            "\"He's a\": linked, [hizə].",
+            "\"don't know\": the /t/ drops before /n/, [doʊn noʊ].",
+            "\"but\": weak form [bət]."
           ],
-          "intonationAndChunking": "He's a MIX ↗, / but we don't know which BREEDS ↘ — answer, then honest limit.",
-          "keyDifference": "Little reduces; the sentence is delivered like a shrug in words."
+          "intonationAndChunking": "He's a MIX, ↗ / but we don't KNOW ↗ / which BREEDS. ↘ — three short groups; focus on \"mix,\" then on \"breeds.\"",
+          "keyDifference": "Careful speech pronounces the /t/ of \"don't\"; fluent speech drops it, so \"don't know\" sounds like \"dohn-NO.\""
         },
-        "naturalSpeechIpa": "/hiz ə mɪks, bət wi doʊnt noʊ wɪtʃ bridz/",
         "grammar": {
-          "structure": "Two coordinated clauses: 'He's a mix' and 'we don't know which breeds', the second containing an embedded interrogative 'which breeds (he is)'.",
+          "structure": "Two clauses joined by \"but\": \"He's a mix\" + \"we don't know which breeds,\" the second containing an elliptical embedded question.",
           "points": [
             {
-              "label": "Embedded question with ellipsis",
-              "excerpt": "we don't know which breeds",
-              "explanation": "The embedded clause drops its tail — 'which breeds (he is a mix of)' — because the first clause supplies it; the pattern 'don't know which/what/who' plus a bare remnant is standard spoken economy."
+              "label": "Contrast with but",
+              "excerpt": "but we don't know",
+              "explanation": "\"But\" adds information that limits the first clause: he is mixed, yet the details are unknown."
+            },
+            {
+              "label": "Elliptical embedded question",
+              "excerpt": "which breeds",
+              "explanation": "The full form would be \"which breeds he's a mix of\"; English drops the predictable rest of an embedded question after its wh-phrase."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a dog owner shrugging with open palms beside his mixed-breed dog at a dog park, cheerfully admitting he doesn't know its breeds, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a dog park: an owner shrugs good-naturedly while holding the leash of a brown-and-white mixed-breed dog with floppy ears and a broad chest, talking to a curious woman; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hizə ˈmɪks bət wi doʊn noʊ ˈwɪtʃ ˈbridz/"
       }
     },
     {
       "id": "06",
       "text": "He looks like a pit bull, though.",
       "speaker": "路人女",
-      "ipa": "/hi lʊks laɪk ə pɪt bʊl, ðoʊ/",
+      "ipa": "/hi ˈlʊks laɪkə ˈpɪʔ bʊl ðoʊ/",
       "image": "rednote/live-lep109/06.webp",
       "sourcePanels": [
         12
       ],
       "focus": "pit bull",
       "analysis": {
-        "translation": "不过，它看起来很像比特犬。",
+        "translation": "不过它看着像比特犬啊。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'looks like a pit bull' is a natural observation, and the trailing 'though' is the very American way to add a counterpoint after the fact. The sentence is where her small talk starts to turn into stereotyping, which the owner hears immediately.",
+          "status": "shared",
+          "explanation": "Yes — natural everyday English; sentence-final \"though\" is especially frequent in American speech.",
           "evidence": [
-            "'Though' at the end softens and hedges the claim — but it also smuggles in the 'but' of the conversation.",
-            "Naming a breed by looks alone is the move the scene criticizes."
+            "\"looks like + noun\" is the standard pattern for resemblance.",
+            "Sentence-final \"though\" adds a counterpoint softly, very common in casual American speech.",
+            "\"pit bull\" is the everyday American name for a type of muscular, blocky-headed dog."
           ]
         },
         "terms": [
           {
             "term": "pit bull",
             "chinese": "比特犬",
-            "ipa": "/pɪt bʊl/",
-            "originalMeaning": "A type of muscular, short-coated dog (including the American Pit Bull Terrier and similar breeds). In American public debate the name carries a reputation for aggression that owners strongly contest — the charge packed into this casual sentence.",
+            "ipa": "/ˈpɪt ˌbʊl/",
+            "originalMeaning": "A loose name for several muscular, short-haired terrier breeds and their mixes, especially the American Pit Bull Terrier; often applied to any dog with a broad head and stocky build. Here the woman judges the dog by appearance.",
             "synonyms": [
-              "a pit bull type",
-              "a bully breed"
+              "pittie",
+              "bully breed"
             ],
-            "antonyms": [
-              "a poodle",
-              "a retriever"
-            ],
+            "antonyms": [],
             "examples": [
-              "He looks like a pit bull, though.",
-              "Pit bulls are banned in some housing complexes."
+              "Our neighbor's pit bull is the sweetest dog on the block.",
+              "Some apartment buildings still ban pit bulls."
             ],
-            "historicalEvolution": "The name joins 'pit' — the fighting pit where the dogs were once set on animals — with 'bull', from their bull-baiting ancestry; the breed's name is a fossil of a brutal sport."
+            "historicalEvolution": "From pit (the ring used for dog fighting) + bull (from bulldog); the name became common in the 20th century."
           },
           {
-            "term": "looks like",
-            "chinese": "看起来像",
-            "ipa": "/lʊks laɪk/",
-            "originalMeaning": "Resembles in appearance. The phrase judges by surface only — which is the owner's exact complaint: a look was treated as a fact about character.",
+            "term": "though (sentence-final)",
+            "chinese": "不过；可是",
+            "ipa": "/ðoʊ/",
+            "originalMeaning": "At the end of a sentence, an adverb meaning 'however'; it adds a contrasting point softly. Here it sets her observation against \"we don't know which breeds.\"",
             "synonyms": [
-              "resembles",
-              "looks just like"
+              "however",
+              "but still"
             ],
-            "antonyms": [
-              "actually is",
-              "turns out to be"
-            ],
+            "antonyms": [],
             "examples": [
-              "She looks like her mother.",
-              "That cloud looks like a ship."
+              "The movie was long. I liked it, though.",
+              "It's expensive. It's really well made, though."
             ],
-            "historicalEvolution": "'Like' as a comparison word is Old English gelīc, 'similar'; 'look like' — seem by appearance — has been the standard resemblance frame since Middle English."
+            "historicalEvolution": "From Old Norse þó; the adverbial 'however' use at the end of a clause is long established in English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/hi lʊks laɪk ə pɪt bʊl, ðoʊ/",
-          "fastIpa": "/hi lʊks laɪk ə pɪt bʊl, ðoʊ/",
-          "carefulSpeakerGuide": "He LOOKS like a PIT BULL, though.",
+          "slowIpa": "/hi ˈlʊks laɪk ə ˈpɪt ˌbʊl ðoʊ/",
+          "fastIpa": "/hi ˈlʊks laɪkə ˈpɪʔ bʊl ðoʊ/",
+          "carefulSpeakerGuide": "He LOOKS like a PIT bull, / THOUGH.",
           "fastSpeechFeatures": [
-            "The trailing 'though' is spoken lightly, almost thrown away — which is how such hedges sound."
+            "\"like a\": linked, [laɪkə].",
+            "\"pit bull\": the /t/ becomes a glottal stop before /b/, [pɪʔ bʊl].",
+            "\"though\": unstressed and low, tagged onto the end."
           ],
-          "intonationAndChunking": "He looks like a PIT bull, though ↘ — the observation lands, the hedge trails after.",
-          "keyDifference": "Fluent delivery keeps 'pit bull' at full weight; the afterthought 'though' is deliberately casual."
+          "intonationAndChunking": "He looks like a PIT bull, ↘ / though. ↗ — main fall on \"pit bull\" (the focus), with a small rise on \"though\" that signals a challenge.",
+          "keyDifference": "Careful speech releases the /t/ of \"pit\"; fluent speech glottalizes it and drops \"though\" to a quick low tag."
         },
-        "naturalSpeechIpa": "/hi lʊks laɪk ə pɪt bʊl, ðoʊ/",
         "grammar": {
-          "structure": "A statement: 'He looks like a pit bull' plus the sentence-final concessive adverb 'though'.",
+          "structure": "Single clause: subject \"He\" + verb \"looks like\" + noun phrase \"a pit bull\" + sentence-final adverb \"though.\"",
           "points": [
             {
-              "label": "Sentence-final 'though'",
-              "excerpt": "looks like a pit bull, though",
-              "explanation": "Moved to the end, 'though' works as a softener meaning 'but I admit' — a hallmark of spoken English that written style usually renders as a fronted 'although'."
+              "label": "Look like + noun phrase",
+              "excerpt": "looks like a pit bull",
+              "explanation": "\"Look like\" is followed by a noun phrase to express resemblance; with an adjective, English uses \"look\" alone (\"He looks strong\")."
+            },
+            {
+              "label": "Sentence-final though",
+              "excerpt": "though",
+              "explanation": "As an adverb at the end, \"though\" means 'however'; as a conjunction at the start (\"Though he's a mix...\") it would mean 'although.'"
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman studying a muscular mixed-breed dog with a doubtful expression at a dog park, the owner beginning to frown, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a dog park gate: a woman eyes a broad-headed, muscular short-haired mixed-breed dog with a wary expression, while the owner beside her stiffens slightly; natural midday light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hi ˈlʊks laɪkə ˈpɪʔ bʊl ðoʊ/"
       }
     },
     {
       "id": "07",
       "text": "Aren't they aggressive?",
       "speaker": "路人女",
-      "ipa": "/ɑrnt ðeɪ əˈɡrɛsɪv/",
+      "ipa": "/ɑrn ðeɪ əˈɡrɛsɪv/",
       "image": "rednote/live-lep109/07.webp",
       "sourcePanels": [
         13
       ],
       "focus": "aggressive",
       "analysis": {
-        "translation": "比特犬不是很有攻击性吗？",
+        "translation": "它们不是挺凶的吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Aren't they aggressive?' is a negative question, the form English uses when the speaker expects agreement with a belief. It voices the breed stereotype as if it were common knowledge — precisely what offends the owner.",
+          "status": "shared",
+          "explanation": "Yes — natural English; the negative question presents a stereotype as something the speaker expects to be confirmed.",
           "evidence": [
-            "The generic 'they' indicts the whole breed at once.",
-            "Negative questions ('Aren't they...?') pressure the listener to confirm, which is why this one lands as an accusation."
+            "\"Aren't they ...?\" signals the speaker expects 'yes,' so it sounds like an assumption, not a neutral question.",
+            "\"aggressive\" is the standard word for animals inclined to attack.",
+            "\"they\" refers to pit bulls as a group, which is what makes the question a generalization."
           ]
         },
         "terms": [
           {
             "term": "aggressive",
-            "chinese": "有攻击性的",
+            "chinese": "有攻击性的；凶",
             "ipa": "/əˈɡrɛsɪv/",
-            "originalMeaning": "Ready to attack or confront. Applied to a breed, it states a temperament as a fact of nature — the generalization the scene is built to challenge.",
+            "originalMeaning": "Ready or likely to attack or confront; of dogs, prone to growling, snapping or biting. Here she applies a breed stereotype. In business it can be positive: 'bold, forceful.'",
             "synonyms": [
-              "hostile",
-              "attack-prone",
-              "dangerous"
+              "vicious",
+              "hostile"
             ],
             "antonyms": [
               "gentle",
-              "docile",
-              "friendly"
+              "docile"
             ],
             "examples": [
-              "Aren't they aggressive?",
-              "An aggressive dog needs training, whatever its breed."
+              "The dog only gets aggressive when someone goes near his food bowl.",
+              "Some drivers get really aggressive in rush-hour traffic."
             ],
-            "historicalEvolution": "From Latin aggressus, 'attacked', past participle of aggredī, 'to approach, attack'; the temperament sense — a disposition to attack — is a 19th–20th century development."
+            "historicalEvolution": "From Latin aggredi 'to approach, attack'; aggressive appears in English in the early 1800s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɑrnt ðeɪ əˈɡrɛsɪv/",
-          "fastIpa": "/ɑrnt ðeɪ əˈɡrɛsɪv/",
-          "carefulSpeakerGuide": "AREN'T they agGRESSive?",
+          "slowIpa": "/ˈɑrnt ðeɪ əˈɡrɛsɪv/",
+          "fastIpa": "/ɑrn ðeɪ əˈɡrɛsɪv/",
+          "carefulSpeakerGuide": "AREN'T they ag-GRES-sive?",
           "fastSpeechFeatures": [
-            "The stress sits on 'aggressive'; 'aren't they' is the expectant frame."
+            "\"Aren't they\": the /t/ drops before /ð/, [ɑrn ðeɪ]."
           ],
-          "intonationAndChunking": "AREN'T they agGRESSive ↗? — the rise demands agreement.",
-          "keyDifference": "Little reduces; the loaded word 'aggressive' is given full value."
+          "intonationAndChunking": "AREN'T they agGRESsive? ↗ — a negative yes/no question with a rise; focus on \"aggressive.\"",
+          "keyDifference": "Careful speech releases the /t/ of \"aren't\"; fluent speech drops it, so the line sounds like \"arn-they a-GRES-sive.\""
         },
-        "naturalSpeechIpa": "/ɑrnt ðeɪ əˈɡrɛsɪv/",
         "grammar": {
-          "structure": "A negative yes/no question: inverted 'Aren't' + generic subject 'they' + adjective complement 'aggressive'.",
+          "structure": "Negative yes/no question: \"Aren't\" + subject \"they\" + adjective \"aggressive.\"",
           "points": [
             {
-              "label": "Negative question expecting 'yes'",
-              "excerpt": "Aren't they aggressive",
-              "explanation": "English negative questions typically voice the speaker's own belief and invite confirmation — the opposite of a neutral inquiry like 'Are they aggressive?', which would ask in genuine doubt."
+              "label": "Negative yes/no question",
+              "excerpt": "Aren't they",
+              "explanation": "A negative question expects agreement; \"Are they aggressive?\" would be neutral, while \"Aren't they\" reveals the speaker's assumption."
+            },
+            {
+              "label": "Generic they",
+              "excerpt": "they",
+              "explanation": "\"They\" refers to pit bulls as a type, not to this dog, which turns the question into a generalization about the breed."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman asking a pointed question with raised eyebrows while looking at a muscular dog, warning mood, dog park, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a dog park entrance: a woman takes a half step back from a calm, muscular mixed-breed dog and asks a question with a doubtful frown, while the dog's owner looks taken aback; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɑrn ðeɪ əˈɡrɛsɪv/"
       }
     },
     {
       "id": "08",
       "text": "So, does he bite?",
       "speaker": "路人女",
-      "ipa": "/soʊ, dəz hi baɪt/",
+      "ipa": "/soʊ dəz i ˈbaɪt/",
       "image": "rednote/live-lep109/08.webp",
       "sourcePanels": [
         14
       ],
       "focus": "does he bite",
       "analysis": {
-        "translation": "所以，它会咬人吗？",
+        "translation": "所以，它咬人吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'does he bite?' is the blunt, standard question about any animal's danger, and 'So,' presents it as the conclusion of her reasoning: breed, therefore biting. The owner hears the logic, not just the question.",
+          "status": "shared",
+          "explanation": "Yes — \"Does he bite?\" is the standard question to a dog owner; the opening \"So,\" ties it to her previous assumption.",
           "evidence": [
-            "The inferential 'So' is what wounds — it shows her working from stereotype to verdict.",
-            "About a specific dog, the question is legitimate in isolation; sequence makes it an insult."
+            "\"So,\" introduces a follow-up that builds on what was just said; here it links the stereotype to a concrete fear.",
+            "\"does he bite?\" in the simple present asks about the dog's habits, not about a single event.",
+            "\"bite\" with no object means 'bite people,' the normal phrasing for dogs."
           ]
         },
         "terms": [
           {
-            "term": "bite",
+            "term": "so (discourse marker)",
+            "chinese": "那么；所以",
+            "ipa": "/soʊ/",
+            "originalMeaning": "At the start of a sentence, a marker that moves the conversation to a follow-up or conclusion; here it bridges from \"aren't they aggressive\" to her real worry.",
+            "synonyms": [
+              "well",
+              "then"
+            ],
+            "antonyms": [],
+            "examples": [
+              "So, how was the trip?",
+              "So, are we still on for dinner tonight?"
+            ],
+            "historicalEvolution": "From Old English swā; the sentence-opening discourse use has become very frequent in modern American speech."
+          },
+          {
+            "term": "bite (of a dog, no object)",
             "chinese": "咬人",
             "ipa": "/baɪt/",
-            "originalMeaning": "As an intransitive verb: to be in the habit of biting. 'Does he bite?' asks about disposition, not a single act — whether this animal is a biter.",
+            "originalMeaning": "Used without an object, to have the habit of biting people or animals; here she asks if the dog is dangerous.",
             "synonyms": [
               "snap",
-              "nip",
-              "attack"
+              "nip"
             ],
-            "antonyms": [
-              "lick",
-              "play gently"
-            ],
+            "antonyms": [],
             "examples": [
-              "So, does he bite?",
-              "Careful — that dog bites."
+              "Don't worry, he barks a lot but he doesn't bite.",
+              "Ask the owner before you pet a dog — some of them bite."
             ],
-            "historicalEvolution": "Old English bītan, 'to bite, cut with the teeth'; the habitual question 'does it bite?' has been asked of dogs and horses for centuries."
+            "historicalEvolution": "From Old English bītan; the intransitive 'have a habit of biting' use is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/soʊ, dʌz hi baɪt/",
-          "fastIpa": "/soʊ, dəz hi baɪt/",
+          "slowIpa": "/ˈsoʊ dʌz hi ˈbaɪt/",
+          "fastIpa": "/soʊ dəz i ˈbaɪt/",
           "carefulSpeakerGuide": "SO, / does he BITE?",
           "fastSpeechFeatures": [
-            "'Does' weakens to /dəz/; 'bite' takes the full beat."
+            "\"does he\": \"does\" weakens to [dəz] and the /h/ drops, [dəz i].",
+            "\"bite\": the final /t/ is often unreleased before the pause."
           ],
-          "intonationAndChunking": "SO ↗, / does he BITE ↗? — conclusion drawn, question fired.",
-          "keyDifference": "Fluent delivery lightens the auxiliary so the feared act — bite — stands alone at the end."
+          "intonationAndChunking": "SO, ↗ / does he BITE? ↗ — a short lead-in, then a rising yes/no question; focus on \"bite.\"",
+          "keyDifference": "Careful speech gives \"does he\" two clear words; fluent speech blends them into [dəzi] so \"bite\" stands out."
         },
-        "naturalSpeechIpa": "/soʊ, dəz hi baɪt/",
         "grammar": {
-          "structure": "A yes/no question with do-support: inferential 'So' + 'does he bite', the simple present marking a habitual disposition.",
+          "structure": "Discourse marker \"So,\" + yes/no question with do-support: \"does\" + subject \"he\" + bare verb \"bite.\"",
           "points": [
             {
-              "label": "Simple present for disposition",
+              "label": "Discourse marker",
+              "excerpt": "So,",
+              "explanation": "\"So\" here does not mean 'therefore' in a strict sense; it signals a follow-up question based on what came before."
+            },
+            {
+              "label": "Present simple for habit or disposition",
               "excerpt": "does he bite",
-              "explanation": "The simple present asks about a standing trait ('is biting something he does?'), not a current action — that is why it judges the dog's character, and why it stings."
+              "explanation": "The simple present asks what the dog generally does; \"Is he biting?\" would refer to right now, and \"Will he bite?\" to a specific moment."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman leaning back slightly as she asks whether a dog bites, the owner's face darkening, dog park entrance, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a dog park gate: a woman keeps her hands close to her body and looks down nervously at a sitting mixed-breed dog, while its owner tightens his grip on the leash and frowns; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/soʊ dəz i ˈbaɪt/"
       }
     },
     {
       "id": "09",
       "text": "You don't know his breed, but you've already decided he's dangerous?",
       "speaker": "狗主人",
-      "ipa": "/jə doʊnt noʊ ɪz brid, bət juv ɔlˈrɛdi dɪˈsaɪdɪd hiz ˈdeɪndʒərəs/",
+      "ipa": "/jə doʊn ˈnoʊ ɪz ˈbrid bət juv ɔlˈrɛdi dɪˈsaɪdɪd iz ˈdeɪndʒərəs/",
       "image": "rednote/live-lep109/09.webp",
       "sourcePanels": [
         16,
@@ -565,90 +590,78 @@
       ],
       "focus": "already decided",
       "analysis": {
-        "translation": "你连它是什么品种都不知道，就已经认定它很危险了？",
+        "translation": "你连它什么品种都不知道，就已经认定它危险了？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is the owner's indictment, built as a single rhetorical question: the contrast between 'don't know' and 'already decided' exposes the leap. 'Already' is the prosecutorial word — the verdict came before the evidence.",
+          "status": "shared",
+          "explanation": "Yes — natural, pointed spoken English; a statement said as a question to express disbelief is very common in American conversation.",
           "evidence": [
-            "The question form demands no answer; it presents the contradiction for her to sit with.",
-            "'Decided he's dangerous' names her mental act, not her words — he is judging her reasoning."
+            "A declarative sentence with rising intonation signals disbelief or challenge, not a real request for information.",
+            "\"you've already decided\" (present perfect + already) stresses that the judgment came too early; \"you already decided\" is equally common in American speech.",
+            "\"decided he's dangerous\" uses \"decide\" in the sense 'conclude,' natural and slightly accusatory."
           ]
         },
         "terms": [
           {
-            "term": "already decided",
-            "chinese": "已经（草率地）认定了",
-            "ipa": "/ɔlˈrɛdi dɪˈsaɪdɪd/",
-            "originalMeaning": "Reached a conclusion in advance. With 'already', the deciding is framed as premature — done before the facts were in — which is the essence of prejudice the scene is naming.",
+            "term": "decide (that) ...",
+            "chinese": "认定；断定",
+            "ipa": "/dɪˈsaɪd ðæt/",
+            "originalMeaning": "Besides 'make a choice,' to come to a conclusion or firm belief, often too quickly; here the owner accuses her of having already judged the dog dangerous.",
             "synonyms": [
-              "made up your mind",
-              "judged in advance"
+              "conclude",
+              "make up your mind"
             ],
             "antonyms": [
-              "kept an open mind",
-              "waited to see"
+              "keep an open mind"
             ],
             "examples": [
-              "You don't know his breed, but you've already decided he's dangerous?",
-              "She'd already decided the movie was bad before it started."
+              "She decided he was rude before he even said a word.",
+              "I've decided the old printer is just not worth fixing."
             ],
-            "historicalEvolution": "'Already' is Middle English 'al redy', 'all ready, quite prepared'; its modern use — sooner than expected or justified — is what gives the accusation its edge."
-          },
-          {
-            "term": "dangerous",
-            "chinese": "危险的",
-            "ipa": "/ˈdeɪndʒərəs/",
-            "originalMeaning": "Likely to cause harm. Applied to an individual dog without evidence, it is the label the owner is fighting: once a dog is called dangerous, rules and fear follow.",
-            "synonyms": [
-              "a threat",
-              "unsafe"
-            ],
-            "antonyms": [
-              "harmless",
-              "safe",
-              "gentle"
-            ],
-            "examples": [
-              "You've already decided he's dangerous?",
-              "A loose dog near traffic is in a dangerous spot, not a dangerous dog."
-            ],
-            "historicalEvolution": "From Old French dangereux, 'difficult, haughty', from dangier, 'power, jurisdiction' — the word originally described someone with power over you, and slid into 'able to harm'."
+            "historicalEvolution": "From Latin decidere 'to cut off, settle'; in English from late Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ju doʊnt noʊ hɪz brid, bət juv ɔlˈrɛdi dɪˈsaɪdɪd hiz ˈdeɪndʒərəs/",
-          "fastIpa": "/jə doʊnt noʊ ɪz brid, bət juv ɔlˈrɛdi dɪˈsaɪdɪd hiz ˈdeɪndʒərəs/",
-          "carefulSpeakerGuide": "You DON'T know his BREED, / but you've alREADy deCIDed he's DANgerous?",
+          "slowIpa": "/ju ˈdoʊnt ˈnoʊ hɪz ˈbrid bʌt juv ɔlˈrɛdi dɪˈsaɪdɪd hiz ˈdeɪndʒərəs/",
+          "fastIpa": "/jə doʊn ˈnoʊ ɪz ˈbrid bət juv ɔlˈrɛdi dɪˈsaɪdɪd iz ˈdeɪndʒərəs/",
+          "carefulSpeakerGuide": "You DON'T KNOW his BREED, / but you've al-READ-y de-CID-ed / he's DAN-ger-ous?",
           "fastSpeechFeatures": [
-            "'His' drops its /h/ in both halves; the contrast beats are 'don't know' versus 'already decided'."
+            "\"don't know\": the /t/ drops before /n/, [doʊn ˈnoʊ].",
+            "\"his\" and \"he's\": the /h/ drops in unstressed position, [ɪz], [iz].",
+            "\"but\": weak form [bət].",
+            "\"dangerous\": three syllables, [ˈdeɪndʒərəs]."
           ],
-          "intonationAndChunking": "You DON'T know his breed ↗, / but you've already decided he's DANgerous ↗? — the question rises twice, like two counts in an indictment.",
-          "keyDifference": "Fluent delivery compresses the pronouns so the logical contrast — ignorance versus verdict — carries the sentence."
+          "intonationAndChunking": "You don't know his BREED, ↗ / but you've alREADy decided ↗ / he's DANgerous? ↗ — rising through to the end to show disbelief; the focus is \"already,\" with strong stress on \"dangerous.\"",
+          "keyDifference": "Careful speech pronounces every /h/ and /t/; fluent speech drops them in \"don't,\" \"his\" and \"he's,\" and the rising pitch carries the incredulity."
         },
-        "naturalSpeechIpa": "/jə doʊnt noʊ ɪz brid, bət juv ɔlˈrɛdi dɪˈsaɪdɪd hiz ˈdeɪndʒərəs/",
         "grammar": {
-          "structure": "A rhetorical question joining two clauses with 'but': a negative present 'You don't know his breed' and a present perfect 'you've already decided he's dangerous' with an embedded content clause.",
+          "structure": "Two clauses joined by \"but\": \"You don't know his breed\" + \"you've already decided\" with a content clause (no \"that\") \"he's dangerous\"; said as a declarative question.",
           "points": [
             {
-              "label": "Present perfect for a completed mental act",
-              "excerpt": "you've already decided",
-              "explanation": "The perfect presents the decision as done and its result — a fixed judgment — still in force; 'already' inside it marks the decision as earlier than it should have been."
+              "label": "Declarative question",
+              "excerpt": "you've already decided he's dangerous?",
+              "explanation": "Statement word order with question intonation expresses surprise or challenge; the inverted \"Have you already decided...?\" would sound like a genuine question."
             },
             {
-              "label": "Embedded clause after 'decided'",
-              "excerpt": "decided he's dangerous",
-              "explanation": "The content clause drops 'that'; its subject is the dog and its complement the contested label 'dangerous' — the whole stereotype compressed into three words."
+              "label": "Present perfect with already",
+              "excerpt": "you've already decided",
+              "explanation": "The present perfect with \"already\" says the conclusion is in place now, sooner than expected; American English also allows \"you already decided.\""
+            },
+            {
+              "label": "Content clause (zero that)",
+              "excerpt": "he's dangerous",
+              "explanation": "This clause is the object of \"decided\"; \"that\" is normally left out in speech."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of an offended dog owner confronting a woman with a pointed rhetorical question at a dog park, his dog standing calmly beside him, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a dog park gate: a young man holding his dog's leash gestures toward the dog with an incredulous, annoyed expression as he faces a slightly embarrassed woman; natural afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jə doʊn ˈnoʊ ɪz ˈbrid bət juv ɔlˈrɛdi dɪˈsaɪdɪd iz ˈdeɪndʒərəs/"
       }
     },
     {
       "id": "10",
       "text": "I didn't mean it like that.",
       "speaker": "路人女",
-      "ipa": "/aɪ ˈdɪdn̩ min ɪt laɪk ðæt/",
+      "ipa": "/aɪ ˈdɪdn̩ ˈminɪʔ laɪk ˈðæt/",
       "image": "rednote/live-lep109/10.webp",
       "sourcePanels": [
         19
@@ -657,76 +670,79 @@
       "analysis": {
         "translation": "我不是那个意思。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'I didn't mean it like that' is America's standard walk-back: it disputes the interpretation, not the words. It is the first repair move in any conversation where a remark has landed as an insult.",
+          "status": "shared",
+          "explanation": "Yes — a standard phrase for saying your words were taken the wrong way.",
           "evidence": [
-            "The phrase asks the listener to re-read her intent, shifting the argument from content to meaning.",
-            "It almost always arrives with an explanation or apology attached — here, both follow."
+            "\"I didn't mean it like that\" is the everyday way to correct a misunderstanding of what you said.",
+            "\"it\" refers to her own remark, and \"like that\" to the offensive interpretation."
           ]
         },
         "terms": [
           {
-            "term": "mean it like that",
-            "chinese": "是那个意思、本意如此",
-            "ipa": "/min ɪt laɪk ðæt/",
-            "originalMeaning": "To intend a remark in the (offensive) way it was taken. The formula denies the hostile intent while implicitly conceding the words could carry it — a partial apology that keeps the speaker's dignity.",
+            "term": "I didn't mean it like that",
+            "chinese": "我不是那个意思",
+            "ipa": "/aɪ ˈdɪdənt ˈmin ɪt laɪk ˈðæt/",
+            "originalMeaning": "A set phrase saying the listener has taken your words more negatively than intended; here she tries to soften her assumption about the dog.",
             "synonyms": [
-              "meant it that way",
-              "intended it as an insult"
+              "That's not what I meant",
+              "That came out wrong"
             ],
-            "antonyms": [
-              "meant it kindly",
-              "was just asking"
-            ],
+            "antonyms": [],
             "examples": [
-              "I didn't mean it like that.",
-              "Sorry, I didn't mean it like that — I was just curious."
+              "When I said your haircut was different, I didn't mean it like that.",
+              "Sorry, I didn't mean it like that — I just meant we're running late."
             ],
-            "historicalEvolution": "'Mean' in the intention sense is Old English mǣnan, 'to intend, signify'; the repair formula 'didn't mean it like that' is a fixed piece of modern conversational first aid."
+            "historicalEvolution": "\"Mean\" comes from Old English mǣnan 'intend, signify'; the phrase is a modern conversational formula."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ ˈdɪdənt min ɪt laɪk ðæt/",
-          "fastIpa": "/aɪ ˈdɪdn̩ min ɪt laɪk ðæt/",
-          "carefulSpeakerGuide": "I DIDn't MEAN it like THAT.",
+          "slowIpa": "/aɪ ˈdɪdənt ˈmin ɪt laɪk ˈðæt/",
+          "fastIpa": "/aɪ ˈdɪdn̩ ˈminɪʔ laɪk ˈðæt/",
+          "carefulSpeakerGuide": "I DID-n't MEAN it / like THAT.",
           "fastSpeechFeatures": [
-            "'Didn't' can compress to a syllabic n; 'that' — the offensive reading — takes the stress."
+            "\"didn't\": the final /t/ drops before /m/, [ˈdɪdn̩].",
+            "\"mean it like\": linked, with the /t/ of \"it\" as a glottal stop, [ˈminɪʔ laɪk]."
           ],
-          "intonationAndChunking": "I didn't mean it like THAT ↘ — the denial falls on the interpretation being rejected.",
-          "keyDifference": "Fluent delivery lightens the frame so 'that' — his reading of her words — is what gets denied."
+          "intonationAndChunking": "I DIDn't MEAN it ↗ / like THAT. ↘ — two groups; contrastive focus falls on \"that.\"",
+          "keyDifference": "Careful speech releases both /t/ sounds; fluent speech drops one and glottalizes the other, putting the weight on \"that.\""
         },
-        "naturalSpeechIpa": "/aɪ ˈdɪdn̩ min ɪt laɪk ðæt/",
         "grammar": {
-          "structure": "A negative past-tense statement: 'I didn't mean it like that', with 'it' referring to her preceding remarks and 'like that' specifying the interpretation.",
+          "structure": "Single clause: subject \"I\" + negative past \"didn't mean\" + object \"it\" + manner phrase \"like that.\"",
           "points": [
             {
-              "label": "Anaphoric 'like that'",
-              "excerpt": "mean it like that",
-              "explanation": "'Like that' points back to the owner's characterization of her words — 'in that (insulting) way'. The vagueness is strategic: she rejects his reading without repeating it."
+              "label": "Past simple negative",
+              "excerpt": "I didn't mean it",
+              "explanation": "\"Didn't\" + bare verb refers to her intention at the moment she spoke; the object \"it\" stands for her earlier remark."
+            },
+            {
+              "label": "Manner adverbial",
+              "excerpt": "like that",
+              "explanation": "\"Like that\" means 'in that way,' pointing to the hostile interpretation the owner gave her words."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman holding both hands up in a placating 'that's not what I meant' gesture toward an offended dog owner, dog park, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a dog park gate: a flustered woman raises both palms apologetically toward a dog owner, who stands with arms crossed beside his calm mixed-breed dog; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈdɪdn̩ ˈminɪʔ laɪk ˈðæt/"
       }
     },
     {
       "id": "11",
       "text": "I just don't want to get bitten.",
       "speaker": "路人女",
-      "ipa": "/aɪ dʒʌs doʊnt wɑnt tə ɡɛt ˈbɪtən/",
+      "ipa": "/aɪ dʒəs ˈdoʊn ˈwɑnə ɡɛt ˈbɪʔn̩/",
       "image": "rednote/live-lep109/11.webp",
       "sourcePanels": [
         21
       ],
       "focus": "get bitten",
       "analysis": {
-        "translation": "我只是不想被咬。",
+        "translation": "我就是不想被咬而已。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'get bitten' is the natural American passive for animal attacks on people: the 'get' passive focuses on the person it happens to. Her defense is honest — fear, not malice — and the sentence reframes her questions as self-protection.",
+          "status": "shared",
+          "explanation": "Yes — natural everyday English; \"get bitten\" is the normal informal passive.",
           "evidence": [
-            "Americans say 'get bitten', 'get stung', 'get scratched' for animal injuries — the get-passive is the default here.",
-            "'Just' minimizes her motive to a single, reasonable fear."
+            "\"get bitten\" is the everyday passive; \"be bitten\" sounds more formal.",
+            "\"just\" softens the statement, presenting her motive as simple and reasonable."
           ]
         },
         "terms": [
@@ -734,116 +750,135 @@
             "term": "get bitten",
             "chinese": "被咬",
             "ipa": "/ɡɛt ˈbɪtən/",
-            "originalMeaning": "To be bitten — the get-passive presents the event as something that happens to the subject, usually unwanted and partly accidental. It is the standard way to talk about animal bites, stings, and similar mishaps.",
+            "originalMeaning": "To be bitten, in the informal get-passive; here her fear of being hurt by the dog.",
             "synonyms": [
-              "be bitten",
-              "get nipped"
+              "be bitten"
             ],
-            "antonyms": [
-              "do the biting",
-              "bite someone"
-            ],
+            "antonyms": [],
             "examples": [
-              "I just don't want to get bitten.",
-              "He got bitten at the dog park last summer."
+              "I always get bitten by mosquitoes when we go camping.",
+              "The mail carrier got bitten by a dog on her route."
             ],
-            "historicalEvolution": "The get-passive grew from 'get' meaning 'come to be' (Old Norse geta); it became the informal passive of mishaps in the 18th–19th centuries and never left everyday speech."
+            "historicalEvolution": "\"Bite\" goes back to Old English bītan; the get-passive became common in informal English from the 18th century on."
+          },
+          {
+            "term": "just (softener)",
+            "chinese": "只是；就是",
+            "ipa": "/dʒʌst/",
+            "originalMeaning": "Only, simply; used to make a statement sound smaller or less demanding; here it presents her motive as harmless.",
+            "synonyms": [
+              "simply",
+              "only"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I just want to get some sleep tonight.",
+              "We're just looking, thanks."
+            ],
+            "historicalEvolution": "From Latin justus 'righteous'; the adverb sense 'only, simply' developed in early modern English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ dʒʌst doʊnt wɑnt tə ɡɛt ˈbɪtən/",
-          "fastIpa": "/aɪ dʒʌs doʊnt wɑnt tə ɡɛt ˈbɪtən/",
-          "carefulSpeakerGuide": "I JUST don't WANT to get BITten.",
+          "slowIpa": "/aɪ ˈdʒʌst ˈdoʊnt ˈwɑnt tu ɡɛt ˈbɪtən/",
+          "fastIpa": "/aɪ dʒəs ˈdoʊn ˈwɑnə ɡɛt ˈbɪʔn̩/",
+          "carefulSpeakerGuide": "I JUST don't WANT / to get BIT-ten.",
           "fastSpeechFeatures": [
-            "'Just' clips to /dʒʌs/; 'get bitten' lands as the feared outcome."
+            "\"just don't\": the /t/ of \"just\" drops before /d/, [dʒəs ˈdoʊn].",
+            "\"want to\": becomes \"wanna\" [ˈwɑnə].",
+            "\"bitten\": glottal stop plus syllabic n, [ˈbɪʔn̩]."
           ],
-          "intonationAndChunking": "I just don't WANT to get BITten ↘ — a plain, disarming fall.",
-          "keyDifference": "Fluent delivery runs 'just don't want to' as one light group, leaving 'bitten' exposed — the fear itself."
+          "intonationAndChunking": "I just DON'T want ↗ / to get BITten. ↘ — two groups; the focus is \"bitten.\"",
+          "keyDifference": "Careful speech says \"want to\" and \"just\" in full; fluent speech uses \"wanna,\" drops the /t/ of \"just\" and glottalizes \"bitten.\""
         },
-        "naturalSpeechIpa": "/aɪ dʒʌs doʊnt wɑnt tə ɡɛt ˈbɪtən/",
         "grammar": {
-          "structure": "A negative statement with a catenative verb: 'I don't want to get bitten', embedding the get-passive infinitive 'to get bitten'.",
+          "structure": "Single clause: subject \"I\" + adverb \"just\" + negative \"don't want\" + infinitive \"to get bitten.\"",
           "points": [
             {
-              "label": "Get-passive infinitive",
-              "excerpt": "to get bitten",
-              "explanation": "After 'want to', the get-passive infinitive keeps her as the affected party; the 'be' passive ('to be bitten') would sound formal and report-like in this personal defense."
+              "label": "Get-passive",
+              "excerpt": "get bitten",
+              "explanation": "\"Get\" + past participle stresses something bad happening to the subject; it is more informal and dynamic than \"be bitten.\""
+            },
+            {
+              "label": "Want + to-infinitive",
+              "excerpt": "don't want to get bitten",
+              "explanation": "\"Want\" takes a to-infinitive; the negative goes on \"want\" (\"don't want to\"), the natural English way to express an unwanted outcome."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman explaining herself earnestly with a hand on her chest to a dog owner at a dog park, self-protective honesty, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a dog park gate: a woman holds her hands close to her chest and keeps her distance from a sitting mixed-breed dog, explaining herself with an anxious smile to the owner; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ dʒəs ˈdoʊn ˈwɑnə ɡɛt ˈbɪʔn̩/"
       }
     },
     {
       "id": "12",
       "text": "It's fine to ask.",
       "speaker": "狗主人",
-      "ipa": "/ɪts faɪn tə æsk/",
+      "ipa": "/ɪts ˈfaɪn tə ˈæsk/",
       "image": "rednote/live-lep109/12.webp",
       "sourcePanels": [
         23
       ],
       "focus": "fine to ask",
       "analysis": {
-        "translation": "你当然可以问。",
+        "translation": "问一下没关系。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'It's fine to ask' is the owner's measured concession, and its precision matters: he separates the act of asking (fine) from the assumption behind her questions (not fine). The next sentence draws exactly that line.",
+          "status": "shared",
+          "explanation": "Yes — natural everyday English for reassuring someone that a question is acceptable.",
           "evidence": [
-            "'Fine' here grants permission rather than describing quality.",
-            "The short sentence cools the exchange before he explains the real problem."
+            "\"It's fine to ask\" grants permission and lowers tension; \"It's okay to ask\" is equally common.",
+            "It sets up a contrast: asking is fine, the assumption is not."
           ]
         },
         "terms": [
           {
-            "term": "It's fine to ask",
-            "chinese": "问是可以的",
-            "ipa": "/ɪts faɪn tu æsk/",
-            "originalMeaning": "A permission formula: the act named is acceptable. It concedes the narrow point — questions are allowed — while reserving the larger complaint about assumptions.",
+            "term": "it's fine to ...",
+            "chinese": "……没关系；可以……",
+            "ipa": "/ɪts ˈfaɪn tu/",
+            "originalMeaning": "A frame saying an action is acceptable; here the owner says asking whether the dog bites is reasonable.",
             "synonyms": [
-              "There's nothing wrong with asking",
-              "You're welcome to ask"
+              "it's okay to",
+              "feel free to"
             ],
             "antonyms": [
-              "You shouldn't ask",
-              "Don't ask"
+              "it's not okay to"
             ],
             "examples": [
-              "It's fine to ask.",
-              "It's fine to ask about his name and age."
+              "It's fine to bring your kids — the party's very casual.",
+              "It's fine to text me if you're running late."
             ],
-            "historicalEvolution": "The extraposition pattern 'It's fine to...' — dummy 'it' plus adjective plus infinitive — is a core English device for judging an action without naming an actor."
+            "historicalEvolution": "\"Fine\" comes via Old French fin; its use for 'acceptable, all right' became common in the 19th and 20th centuries."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪts faɪn tu æsk/",
-          "fastIpa": "/ɪts faɪn tə æsk/",
-          "carefulSpeakerGuide": "It's FINE to ASK.",
+          "slowIpa": "/ɪts ˈfaɪn tu ˈæsk/",
+          "fastIpa": "/ɪts ˈfaɪn tə ˈæsk/",
+          "carefulSpeakerGuide": "It's FINE / to ASK.",
           "fastSpeechFeatures": [
-            "'To' weakens to /tə/; 'fine' and 'ask' share the weight evenly — a balanced concession."
+            "\"to\": weak form [tə].",
+            "\"ask\": General American [æsk], never the British [ɑːsk]."
           ],
-          "intonationAndChunking": "It's FINE to ask ↘ — calm, measured, deliberate.",
-          "keyDifference": "Careful and fluent forms are close; the calm is in the unhurried pace."
+          "intonationAndChunking": "It's FINE to ask. ↘ — one group; contrastive focus on \"fine,\" setting up the \"but\" that follows.",
+          "keyDifference": "Careful speech gives \"to\" a full vowel; fluent speech reduces it, so \"fine\" carries the emphasis."
         },
-        "naturalSpeechIpa": "/ɪts faɪn tə æsk/",
         "grammar": {
-          "structure": "An extraposed statement: dummy subject 'It' + 'is fine' + infinitive clause 'to ask' as the real subject.",
+          "structure": "Anticipatory \"It\" + \"'s fine\" + extraposed to-infinitive subject \"to ask.\"",
           "points": [
             {
-              "label": "Extraposition with 'it'",
+              "label": "Anticipatory it + adjective + to-infinitive",
               "excerpt": "It's fine to ask",
-              "explanation": "English prefers 'It's fine to ask' over 'To ask is fine'; the dummy 'it' holds the subject seat while the infinitive — the thing being judged — waits at the end where the emphasis falls."
+              "explanation": "\"It\" stands in for the real subject \"to ask,\" which moves to the end; \"To ask is fine\" is grammatical but stiff."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a dog owner calming down, one hand raised in a 'asking is fine' gesture as he begins to explain himself, dog park, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a dog park gate: a dog owner raises an open hand in a calming gesture toward a woman, his expression firm but fair, his mixed-breed dog sitting quietly beside him; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪts ˈfaɪn tə ˈæsk/"
       }
     },
     {
       "id": "13",
       "text": "It's the assumption about his breed that bothers me.",
       "speaker": "狗主人",
-      "ipa": "/ɪts ðə əˈsʌmpʃən əˈbaʊ ɪz brid ðət ˈbɑðɚz mi/",
+      "ipa": "/ɪts ði əˈsʌmʃən əˈbaʊɾɪz ˈbrid ðət ˈbɑðɚz mi/",
       "image": "rednote/live-lep109/13.webp",
       "sourcePanels": [
         24,
@@ -851,92 +886,97 @@
       ],
       "focus": "assumption",
       "analysis": {
-        "translation": "让我不舒服的是，你凭猜测的品种就对它下了判断。",
+        "translation": "让我不舒服的，是你对它品种的那种预设。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is a cleft sentence, the advanced American tool for pinpointing exactly what bothers you: 'It's the assumption... that bothers me' isolates the one thing. 'Assumption' is the precise noun for a belief taken up without evidence.",
+          "status": "shared",
+          "explanation": "Yes — natural, articulate spoken English; the cleft sentence pinpoints exactly what the problem is.",
           "evidence": [
-            "The sentence corrects her aim: not her questions, her premise.",
-            "It is the scene's thesis, and the grammar — a cleft — is chosen to make the target unmissable."
+            "The it-cleft \"It's ... that bothers me\" isolates one thing as the problem, a natural way to separate the question from the assumption.",
+            "\"bothers me\" is the everyday, mild way to say something annoys or upsets you.",
+            "\"assumption about\" is the standard collocation."
           ]
         },
         "terms": [
           {
             "term": "assumption",
-            "chinese": "主观臆断、预设",
+            "chinese": "（未经证实的）假定；想当然",
             "ipa": "/əˈsʌmpʃən/",
-            "originalMeaning": "Something taken to be true without proof. Here it names her unexamined belief that a pit-bull-looking dog is dangerous — the hidden premise that turned small talk into insult.",
+            "originalMeaning": "Something accepted as true without proof; here her belief that the dog is dangerous because of how its breed looks.",
             "synonyms": [
               "presumption",
-              "prejudice (stronger)",
-              "stereotype"
+              "preconception"
             ],
             "antonyms": [
-              "fact",
-              "observation",
-              "evidence"
+              "established fact"
             ],
             "examples": [
-              "It's the assumption about his breed that bothers me.",
-              "Don't make assumptions about people you just met."
+              "Don't make assumptions about people based on their accent.",
+              "The whole plan rested on the assumption that prices would stay low."
             ],
-            "historicalEvolution": "From Latin assumere, 'to take up'; the noun traveled from law and logic — a thing taken for granted in an argument — into everyday speech for unexamined beliefs."
+            "historicalEvolution": "From Latin assumptio 'a taking up'; in English from Middle English, first in a religious sense, then 'something taken for granted' from the 1500s."
           },
           {
-            "term": "bothers me",
-            "chinese": "让我不舒服、困扰我",
-            "ipa": "/ˈbɑðɚz mi/",
-            "originalMeaning": "Troubles or irks me. 'Bother' is milder than 'angers' — it names a persistent discomfort, which keeps his complaint measured even while it is serious.",
+            "term": "bother (someone)",
+            "chinese": "让……不舒服；让……烦",
+            "ipa": "/ˈbɑðɚ/",
+            "originalMeaning": "To trouble, annoy or upset someone; here it names what upsets the owner.",
             "synonyms": [
-              "troubles me",
-              "gets to me",
-              "rubs me the wrong way"
+              "annoy",
+              "get to"
             ],
             "antonyms": [
-              "doesn't bother me",
-              "is fine with me"
+              "reassure",
+              "please"
             ],
             "examples": [
-              "It's the assumption that bothers me.",
-              "The noise doesn't bother me anymore."
+              "It really bothers me when people don't clean up after their dogs.",
+              "Does the music bother you? I can turn it down."
             ],
-            "historicalEvolution": "'Bother' is first recorded in Irish English in the 18th century, possibly from Irish bodhaire, 'deafness, confusion'; its mildness is exactly calibrated here."
+            "historicalEvolution": "First recorded in the early 1700s, possibly of Irish origin; the exact source is uncertain."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪts ðə əˈsʌmpʃən əˈbaʊt hɪz brid ðət ˈbɑðɚz mi/",
-          "fastIpa": "/ɪts ðə əˈsʌmpʃən əˈbaʊ ɪz brid ðət ˈbɑðɚz mi/",
-          "carefulSpeakerGuide": "It's the aSSUMPtion about his BREED / that BOTHers me.",
+          "slowIpa": "/ɪts ði əˈsʌmpʃən əˈbaʊt hɪz ˈbrid ðæt ˈbɑðɚz mi/",
+          "fastIpa": "/ɪts ði əˈsʌmʃən əˈbaʊɾɪz ˈbrid ðət ˈbɑðɚz mi/",
+          "carefulSpeakerGuide": "It's the as-SUMP-tion / a-bout his BREED / that BOTH-ers me.",
           "fastSpeechFeatures": [
-            "'His' drops its /h/ and 'about' weakens, keeping 'assumption' and 'breed' as the twin peaks."
+            "\"the assumption\": \"the\" is [ði] before a vowel.",
+            "\"assumption\": the /p/ is often lost, [əˈsʌmʃən].",
+            "\"about his\": /h/ drops and the /t/ flaps, [əˈbaʊɾɪz].",
+            "\"that\": weak form [ðət]."
           ],
-          "intonationAndChunking": "It's the aSSUMPtion about his breed / that BOTHers ME ↘ — the cleft's focus falls exactly where he aims it.",
-          "keyDifference": "Fluent delivery compresses the frame 'it's the... that' so the focused phrase — the assumption — dominates the sentence."
+          "intonationAndChunking": "It's the asSUMPtion about his BREED ↘ / that BOTHers me. ↘ — the focus is \"assumption,\" the element the cleft highlights; \"bothers me\" is secondary.",
+          "keyDifference": "Careful speech says each word clearly; fluent speech flaps \"about his,\" weakens \"that,\" and keeps the main stress firmly on \"assumption.\""
         },
-        "naturalSpeechIpa": "/ɪts ðə əˈsʌmpʃən əˈbaʊ ɪz brid ðət ˈbɑðɚz mi/",
         "grammar": {
-          "structure": "An it-cleft: 'It's' + focused noun phrase 'the assumption about his breed' + relative clause 'that bothers me'.",
+          "structure": "It-cleft: \"It's\" + focused noun phrase \"the assumption about his breed\" + relative-like clause \"that bothers me.\"",
           "points": [
             {
-              "label": "It-cleft for precise focus",
+              "label": "It-cleft sentence",
               "excerpt": "It's the assumption about his breed that bothers me",
-              "explanation": "The cleft splits the sentence to spotlight one element: of everything she did, the assumption is the problem. The plain version — 'The assumption about his breed bothers me' — states the same fact with less surgical emphasis."
+              "explanation": "\"It is X that...\" puts X in focus and implies a contrast: not the question, but the assumption. The plain version \"The assumption about his breed bothers me\" loses that contrast."
             },
             {
-              "label": "Relative clause completing the cleft",
+              "label": "Noun + preposition",
+              "excerpt": "assumption about his breed",
+              "explanation": "\"Assumption\" takes \"about\" for its topic; \"assumption that...\" would introduce its content as a clause."
+            },
+            {
+              "label": "Subject-verb agreement in a cleft",
               "excerpt": "that bothers me",
-              "explanation": "The 'that'-clause supplies the judgment about the focused item; 'that' here is a relative pronoun, not a conjunction, and cannot be dropped in this cleft pattern as freely as in contact clauses."
+              "explanation": "The verb agrees with the focused noun \"assumption\" (singular), hence \"bothers.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a dog owner speaking earnestly and precisely to a woman, one finger raised to make his exact point, his dog calm beside him, dog park, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium close-up at a dog park: a calm but serious young man explains something to a woman, one hand resting protectively on his mixed-breed dog's back, while she listens with a thoughtful, slightly guilty expression; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪts ði əˈsʌmʃən əˈbaʊɾɪz ˈbrid ðət ˈbɑðɚz mi/"
       }
     },
     {
       "id": "14",
       "text": "You're right.",
       "speaker": "路人女",
-      "ipa": "/jər raɪt/",
+      "ipa": "/jɚ ˈraɪt̚/",
       "image": "rednote/live-lep109/14.webp",
       "sourcePanels": [
         26
@@ -946,62 +986,61 @@
         "translation": "你说得对。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'You're right' is the complete concession, as in the cafe scene: it grants his point without conditions and unlocks the apology that follows.",
+          "explanation": "Yes — the standard way to concede a point in all varieties of English.",
           "evidence": [
-            "Here it concedes the cleft sentence's exact claim — the assumption was the problem.",
-            "Its brevity after his long sentence balances the exchange."
+            "\"You're right\" concedes directly; \"Fair point\" or \"That's fair\" are common, slightly lighter American alternatives."
           ]
         },
         "terms": [
           {
-            "term": "You're right",
+            "term": "you're right",
             "chinese": "你说得对",
-            "ipa": "/jɔr raɪt/",
-            "originalMeaning": "The standard concession formula: the speaker grants the other's point in full. In this scene it accepts not just a fact but a judgment about her own behavior.",
+            "ipa": "/jʊr ˈraɪt/",
+            "originalMeaning": "A formula for agreeing that the other person is correct, often conceding an argument; here she accepts the owner's criticism.",
             "synonyms": [
-              "That's right",
-              "Fair point"
+              "fair point",
+              "that's fair"
             ],
             "antonyms": [
-              "You're wrong",
-              "I disagree"
+              "you're wrong"
             ],
             "examples": [
-              "'It's the assumption that bothers me.' 'You're right.'",
-              "You're right — I judged him too fast."
+              "You're right — we should have left earlier.",
+              "Okay, you're right, I did forget to call her back."
             ],
-            "historicalEvolution": "'Right' meaning 'correct' descends from Old English riht, 'straight, just'; the concession formula is centuries old and unchanged."
+            "historicalEvolution": "\"Right\" comes from Old English riht 'straight, just'; the sense 'correct' is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/jɔr raɪt/",
-          "fastIpa": "/jər raɪt/",
+          "slowIpa": "/jʊr ˈraɪt/",
+          "fastIpa": "/jɚ ˈraɪt̚/",
           "carefulSpeakerGuide": "You're RIGHT.",
           "fastSpeechFeatures": [
-            "'You're' compresses to /jər/, leaving 'right' alone with the weight."
+            "\"You're\": weak form [jɚ].",
+            "\"right\": the final /t/ is unreleased, [raɪt̚]."
           ],
-          "intonationAndChunking": "You're RIGHT ↘ — settled, unqualified.",
-          "keyDifference": "Careful and fluent forms differ only in the pronoun's weight; the concession is in the fall."
+          "intonationAndChunking": "You're RIGHT. ↘ — one group; focus on \"right.\"",
+          "keyDifference": "Careful speech says \"You're\" as [jʊr]; fluent speech reduces it to [jɚ] and leaves the /t/ unreleased."
         },
-        "naturalSpeechIpa": "/jər raɪt/",
         "grammar": {
-          "structure": "A minimal statement: 'You're' + adjective complement 'right', the conceded proposition understood.",
+          "structure": "Single clause: subject \"You\" + contracted copula \"'re\" + adjective \"right.\"",
           "points": [
             {
-              "label": "Adjective 'right' as complement",
+              "label": "Copula + adjective",
               "excerpt": "You're right",
-              "explanation": "'Right' judges his claim as correct; the pattern 'be right about X' is how English concedes arguments, point by point."
+              "explanation": "\"Right\" here means 'correct' and describes the person, not the statement; English says \"You're right,\" not \"You're correct about it\" in casual speech."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman nodding with a chastened expression, conceding a point to a dog owner at a dog park, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a dog park gate: a woman nods with a sheepish, conceding expression, one hand on her chest, while the dog owner's face begins to soften; his mixed-breed dog sits between them; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jɚ ˈraɪt̚/"
       }
     },
     {
       "id": "15",
       "text": "I jumped to conclusions, and I'm sorry.",
       "speaker": "路人女",
-      "ipa": "/aɪ dʒʌmpt tə kənˈkluʒənz, ən aɪm ˈsɑri/",
+      "ipa": "/aɪ ˈdʒʌmt tə kənˈkluʒənz ən aɪm ˈsɑri/",
       "image": "rednote/live-lep109/15.webp",
       "sourcePanels": [
         28,
@@ -1009,300 +1048,307 @@
       ],
       "focus": "jumped to conclusions",
       "analysis": {
-        "translation": "是我太草率地下了结论，对不起。",
+        "translation": "是我想当然了，对不起。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'jumped to conclusions' is the fixed American idiom for deciding too fast on too little evidence, and pairing it with 'I'm sorry' names the fault and apologizes in one breath. It is the exact confession this scene has been building toward.",
+          "status": "shared",
+          "explanation": "Yes — natural and sincere; Americans might also put the apology first: \"Sorry, I jumped to conclusions.\"",
           "evidence": [
-            "The idiom concedes the process error, not just the outcome — she judged before knowing.",
-            "Self-accusation in the standard idiom is easier for the other side to accept than a vague apology."
+            "\"jump to conclusions\" is the standard idiom for judging too quickly without evidence.",
+            "Admitting the fault, then apologizing — \"I jumped to conclusions, and I'm sorry\" — is a natural, complete apology."
           ]
         },
         "terms": [
           {
             "term": "jump to conclusions",
-            "chinese": "草率下结论",
-            "ipa": "/dʒʌmp tu kənˈkluʒənz/",
-            "originalMeaning": "To decide too quickly, before the facts are in. The 'jump' is the leap over the missing evidence — here, from a dog's looks to its character.",
+            "chinese": "草率下结论；想当然",
+            "ipa": "/ˈdʒʌmp tə kənˈkluʒənz/",
+            "originalMeaning": "To judge or decide something quickly without enough information; here she admits she judged the dog by its looks. Literally, to leap to an end point without taking the steps in between.",
             "synonyms": [
               "rush to judgment",
-              "judge too quickly"
+              "make assumptions"
             ],
             "antonyms": [
-              "wait and see",
-              "keep an open mind"
+              "keep an open mind",
+              "reserve judgment"
             ],
             "examples": [
-              "I jumped to conclusions, and I'm sorry.",
-              "Don't jump to conclusions — ask him first."
+              "Let's not jump to conclusions until we hear his side of the story.",
+              "I saw the empty fridge and jumped to the conclusion that my roommate ate everything."
             ],
-            "historicalEvolution": "The phrase appears in print by the mid-18th century; the image is of leaping straight to the end of an argument, skipping every step between — the ancestor of the modern logic-textbook warning."
+            "historicalEvolution": "The image of leaping to a conclusion is long established; the idiom in this form is well attested by the 19th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ dʒʌmpt tu kənˈkluʒənz, ənd aɪm ˈsɑri/",
-          "fastIpa": "/aɪ dʒʌmpt tə kənˈkluʒənz, ən aɪm ˈsɑri/",
-          "carefulSpeakerGuide": "I JUMPED to conCLUsions, / and I'm SORry.",
+          "slowIpa": "/aɪ ˈdʒʌmpt tu kənˈkluʒənz ænd aɪm ˈsɑri/",
+          "fastIpa": "/aɪ ˈdʒʌmt tə kənˈkluʒənz ən aɪm ˈsɑri/",
+          "carefulSpeakerGuide": "I JUMPED to con-CLU-sions, / and I'm SOR-ry.",
           "fastSpeechFeatures": [
-            "'To' weakens to /tə/ and 'and' to /ən/, keeping 'jumped' and 'sorry' as the confession's pillars."
+            "\"jumped to\": the /p/ weakens and the /t/ merges with \"to,\" [ˈdʒʌmt tə].",
+            "\"and\": weak form [ən]."
           ],
-          "intonationAndChunking": "I JUMPED to conclusions ↗, / and I'm SORry ↘ — fault named, apology delivered.",
-          "keyDifference": "Fluent delivery welds the idiom into one chunk; native listeners hear 'jumped to conclusions' as a single word-like unit."
+          "intonationAndChunking": "I JUMPED to conCLUsions, ↗ / and I'm SORry. ↘ — two groups; the focus is \"sorry,\" with strong stress on \"jumped.\"",
+          "keyDifference": "Careful speech separates \"jumped\" and \"to\" and says \"and\" fully; fluent speech merges the /t/ sounds and reduces \"and\" to [ən]."
         },
-        "naturalSpeechIpa": "/aɪ dʒʌmpt tə kənˈkluʒənz, ən aɪm ˈsɑri/",
         "grammar": {
-          "structure": "Two coordinated clauses: 'I jumped to conclusions' (past tense) and 'I'm sorry' (apology formula).",
+          "structure": "Two clauses joined by \"and\": \"I jumped to conclusions\" (past) + \"I'm sorry\" (present).",
           "points": [
             {
-              "label": "Idiom as a single verb phrase",
-              "excerpt": "jumped to conclusions",
-              "explanation": "The idiom's meaning lives in the whole phrase; the plural 'conclusions' is fixed — 'jumped to a conclusion' would sound like a deliberate edit, not the idiom."
+              "label": "Simple past for a completed act",
+              "excerpt": "I jumped to conclusions",
+              "explanation": "The simple past names what she did a moment ago as a finished act; American English prefers it over \"I've jumped to conclusions.\""
+            },
+            {
+              "label": "Coordination of past and present",
+              "excerpt": "and I'm sorry",
+              "explanation": "\"And\" joins the admitted act (past) with her present feeling; mixing tenses across coordinated clauses is normal when the times differ."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman apologizing sincerely with a hand on her chest to a dog owner at a dog park, regretful expression, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a dog park gate: a woman apologizes sincerely with a regretful expression, slightly bowing her head, as the dog owner listens and his mixed-breed dog wags its tail; warm natural afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈdʒʌmt tə kənˈkluʒənz ən aɪm ˈsɑri/"
       }
     },
     {
       "id": "16",
       "text": "How does he usually react to strangers?",
       "speaker": "路人女",
-      "ipa": "/haʊ dəz hi ˈjuʒuəli riˈækt tə ˈstreɪndʒɚz/",
+      "ipa": "/haʊ dəz i ˈjuʒəli riˈæktə ˈstreɪndʒɚz/",
       "image": "rednote/live-lep109/16.webp",
       "sourcePanels": [
         30
       ],
       "focus": "react to strangers",
       "analysis": {
-        "translation": "它平时见到陌生人会有什么反应？",
+        "translation": "它平时见到陌生人一般什么反应？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is the corrected way to ask: 'How does he usually react to strangers?' asks about the individual dog's observed habits instead of a breed's reputation. 'Usually' and 'react' are the words that fix her earlier approach.",
+          "status": "shared",
+          "explanation": "Yes — natural, considerate English; it is the kind of open question dog owners appreciate.",
           "evidence": [
-            "The question targets this dog's track record, which the owner can actually answer.",
-            "It models the scene's lesson: ask about the animal in front of you."
+            "\"react to strangers\" is the standard collocation for describing a dog's temperament.",
+            "\"usually\" asks about typical behavior rather than a yes-or-no judgment, which is why it sounds respectful."
           ]
         },
         "terms": [
           {
-            "term": "react to strangers",
-            "chinese": "对陌生人作出反应",
-            "ipa": "/riˈækt tu ˈstreɪndʒɚz/",
-            "originalMeaning": "To respond in behavior when meeting unfamiliar people. For dogs, owners answer with the individual's history — shy, friendly, barky — not a breed label.",
+            "term": "react to",
+            "chinese": "对……作出反应",
+            "ipa": "/riˈækt tu/",
+            "originalMeaning": "To respond or behave in a certain way because of something; here it asks how the dog behaves around people it doesn't know.",
             "synonyms": [
-              "respond to strangers",
-              "act around new people"
+              "respond to",
+              "behave around"
             ],
             "antonyms": [
-              "ignore everyone",
-              "greet everyone"
+              "ignore"
             ],
             "examples": [
-              "How does he usually react to strangers?",
-              "Our cat reacts badly to strangers and hides."
+              "How did your parents react to the news?",
+              "My cat reacts to the vacuum like it's a monster."
             ],
-            "historicalEvolution": "'React' is from Latin reagere, 'to act back'; 'stranger' is from Old French estrangier, 'outsider' — the dog's response to outsiders is the natural pairing of the two words."
-          },
-          {
-            "term": "usually",
-            "chinese": "平时、通常",
-            "ipa": "/ˈjuʒuəli/",
-            "originalMeaning": "In the normal run of things. Adding 'usually' converts the question from a verdict about character into a request for typical behavior — with room for exceptions.",
-            "synonyms": [
-              "normally",
-              "generally",
-              "typically"
-            ],
-            "antonyms": [
-              "right now",
-              "this one time"
-            ],
-            "examples": [
-              "How does he usually react to strangers?",
-              "She usually walks him in the morning."
-            ],
-            "historicalEvolution": "From Latin ūsus, 'use, custom', through 'usual' — the adverb marks the customary case, which is precisely the evidence-based framing the scene teaches."
+            "historicalEvolution": "Formed from re- + act, modeled on Medieval Latin reagere; in English from the 1600s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/haʊ dʌz hi ˈjuʒuəli riˈækt tu ˈstreɪndʒɚz/",
-          "fastIpa": "/haʊ dəz hi ˈjuʒuəli riˈækt tə ˈstreɪndʒɚz/",
-          "carefulSpeakerGuide": "HOW does he USUally reACT to STRANGers?",
+          "slowIpa": "/ˈhaʊ dʌz hi ˈjuʒuəli riˈækt tu ˈstreɪndʒɚz/",
+          "fastIpa": "/haʊ dəz i ˈjuʒəli riˈæktə ˈstreɪndʒɚz/",
+          "carefulSpeakerGuide": "HOW does he U-su-al-ly re-ACT / to STRANG-ers?",
           "fastSpeechFeatures": [
-            "'Does' weakens to /dəz/ and 'to' to /tə/, keeping 'usually' and 'react' as the informative beats."
+            "\"does he\": [dəz i], with the /h/ dropped.",
+            "\"usually\": often three syllables, [ˈjuʒəli].",
+            "\"react to\": the two /t/ sounds merge into one, [riˈæktə]."
           ],
-          "intonationAndChunking": "HOW does he usually reACT to strangers ↗? — a genuine, open rise: real curiosity this time.",
-          "keyDifference": "Fluent delivery compresses the auxiliaries so the question's method words — usually, react — stand out."
+          "intonationAndChunking": "How does he USually reACT ↗ / to STRANGers? ↘ — a falling wh-question; focus on \"strangers.\"",
+          "keyDifference": "Careful speech says \"react\" and \"to\" separately and \"usually\" in four syllables; fluent speech merges the /t/ sounds and shortens \"usually.\""
         },
-        "naturalSpeechIpa": "/haʊ dəz hi ˈjuʒuəli riˈækt tə ˈstreɪndʒɚz/",
         "grammar": {
-          "structure": "A wh-question about manner and habit: 'How does he usually react to strangers', with do-support and a frequency adverb inside the verb phrase.",
+          "structure": "Wh-question: \"How\" + auxiliary \"does\" + subject \"he\" + frequency adverb \"usually\" + bare verb \"react\" + prepositional phrase \"to strangers.\"",
           "points": [
             {
-              "label": "Frequency adverb placement",
-              "excerpt": "he usually react",
-              "explanation": "'Usually' sits between subject and main verb (after the auxiliary 'does' in the question's deep structure) — the standard slot for adverbs of frequency, marking the question as about habits, not this moment."
+              "label": "Wh-question with do-support",
+              "excerpt": "How does he usually react",
+              "explanation": "In present-simple questions, \"does\" carries tense and agreement, so the main verb stays bare (\"react,\" not \"reacts\"); the frequency adverb sits between subject and main verb."
+            },
+            {
+              "label": "Verb + dependent preposition",
+              "excerpt": "react to strangers",
+              "explanation": "\"React\" takes \"to\" before the thing responded to; \"react with\" would instead name the response (\"react with fear\")."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman asking a genuinely curious question about a dog's behavior, notebook-like attentiveness, the owner warming to her, dog park, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a dog park gate: a woman now crouched at a respectful distance asks the owner a question with genuine interest, while the stocky mixed-breed dog watches her calmly; natural afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/haʊ dəz i ˈjuʒəli riˈæktə ˈstreɪndʒɚz/"
       }
     },
     {
       "id": "17",
       "text": "He needs time to get comfortable.",
       "speaker": "狗主人",
-      "ipa": "/hi nidz taɪm tə ɡɛt ˈkʌmftɚbəl/",
+      "ipa": "/hi ˈnidz ˈtaɪm tə ɡɛt̚ ˈkʌmftɚbl̩/",
       "image": "rednote/live-lep109/17.webp",
       "sourcePanels": [
         31
       ],
       "focus": "get comfortable",
       "analysis": {
-        "translation": "它需要一点时间才能放松下来。",
+        "translation": "它得花点时间才能放松下来。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'needs time to get comfortable' is how American owners describe a shy dog's warm-up period. 'Get comfortable' is the change-of-state phrase for settling from wary to relaxed.",
+          "status": "shared",
+          "explanation": "Yes — natural everyday English for describing a shy or cautious animal or person.",
           "evidence": [
-            "The answer gives a management rule, not a label: give him time.",
-            "It replaces her breed question with an individual, actionable fact."
+            "\"get comfortable\" for relaxing around new people is everyday American usage.",
+            "\"needs time to\" is the usual way to say a change can't be rushed."
           ]
         },
         "terms": [
           {
             "term": "get comfortable",
-            "chinese": "放松下来、适应",
+            "chinese": "放松下来；适应",
             "ipa": "/ɡɛt ˈkʌmftɚbəl/",
-            "originalMeaning": "To gradually become at ease in a new situation or with new people. 'Get' marks the process; comfort is the destination state the dog reaches at his own pace.",
+            "originalMeaning": "To become relaxed and at ease, physically or socially; here the dog needs time before it relaxes around a stranger.",
             "synonyms": [
               "warm up",
               "settle in",
               "relax"
             ],
             "antonyms": [
-              "stay on edge",
-              "get more nervous"
+              "tense up",
+              "get nervous"
             ],
             "examples": [
-              "He needs time to get comfortable.",
-              "Let the cat get comfortable before you pick her up."
+              "It took me a few weeks to get comfortable at my new job.",
+              "Kick off your shoes and get comfortable — dinner's almost ready."
             ],
-            "historicalEvolution": "'Comfortable' descends from Latin confortāre, 'to strengthen greatly' — being comforted was originally being fortified; the modern 'at ease' sense settled in the 18th century."
+            "historicalEvolution": "\"Comfortable\" comes via Old French confortable; the sense 'at ease' became common from the 1700s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/hi nidz taɪm tu ɡɛt ˈkʌmfərtəbəl/",
-          "fastIpa": "/hi nidz taɪm tə ɡɛt ˈkʌmftɚbəl/",
-          "carefulSpeakerGuide": "He NEEDS TIME / to get COMfortable.",
+          "slowIpa": "/hi ˈnidz ˈtaɪm tu ɡɛt ˈkʌmftɚbəl/",
+          "fastIpa": "/hi ˈnidz ˈtaɪm tə ɡɛt̚ ˈkʌmftɚbl̩/",
+          "carefulSpeakerGuide": "He NEEDS TIME / to get COM-fort-a-ble.",
           "fastSpeechFeatures": [
-            "'Comfortable' compresses to three syllables /ˈkʌmftɚbəl/ in fluent speech, its middle vowel swallowed."
+            "\"comfortable\": three syllables in American speech, [ˈkʌmftɚbl̩].",
+            "\"get comfortable\": the /t/ of \"get\" is unreleased before /k/.",
+            "\"to\": weak form [tə]."
           ],
-          "intonationAndChunking": "He needs TIME to get COMfortable ↘ — a patient, instructional fall.",
-          "keyDifference": "Fluent delivery drops a syllable inside 'comfortable', the word's normal spoken shape in America."
+          "intonationAndChunking": "He needs TIME ↗ / to get COMfortable. ↘ — two groups; focus on \"time\" and then \"comfortable.\"",
+          "keyDifference": "Careful speech may say \"com-for-ta-ble\" in four syllables; fluent American speech uses three, [ˈkʌmftɚbl̩], and holds the /t/ of \"get.\""
         },
-        "naturalSpeechIpa": "/hi nidz taɪm tə ɡɛt ˈkʌmftɚbəl/",
         "grammar": {
-          "structure": "A statement with a catenative pattern: 'He needs time' + infinitive of purpose 'to get comfortable', containing the change-of-state 'get + adjective'.",
+          "structure": "Single clause: subject \"He\" + verb \"needs\" + object \"time\" + to-infinitive \"to get comfortable.\"",
           "points": [
             {
-              "label": "Change-of-state 'get + adjective'",
+              "label": "Noun + to-infinitive",
+              "excerpt": "time to get comfortable",
+              "explanation": "The infinitive tells what the time is for; \"time for getting comfortable\" is possible but less natural."
+            },
+            {
+              "label": "Get + adjective (change of state)",
               "excerpt": "get comfortable",
-              "explanation": "'Get' plus an adjective describes becoming, not being: the dog is not comfortable yet, and the sentence schedules the transition — the same 'get' as in 'get bitten', here with a welcome outcome."
+              "explanation": "\"Get\" with an adjective means 'become'; \"be comfortable\" would describe a state, not the process of relaxing."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a dog owner gesturing 'give him a moment' while his dog stands at a cautious distance from a stranger at a dog park, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a dog park: a cautious mixed-breed dog half-hides behind its owner's legs, peeking at a woman who waits quietly a few steps away; the owner speaks to her reassuringly; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hi ˈnidz ˈtaɪm tə ɡɛt̚ ˈkʌmftɚbl̩/"
       }
     },
     {
       "id": "18",
       "text": "Please give him some space for now.",
       "speaker": "狗主人",
-      "ipa": "/pliz ɡɪv ɪm səm speɪs fɚ naʊ/",
+      "ipa": "/pliz ˈɡɪv ɪm səm ˈspeɪs fɚ ˈnaʊ/",
       "image": "rednote/live-lep109/18.webp",
       "sourcePanels": [
         33
       ],
       "focus": "give him some space",
       "analysis": {
-        "translation": "现在请先和它保持一点距离。",
+        "translation": "现在请先给它一点空间。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'give him some space' is the standard American request for physical and social distance, used for dogs and people alike. 'For now' keeps it temporary and therefore easy to accept.",
+          "status": "shared",
+          "explanation": "Yes — natural, polite everyday English; \"give someone space\" is the standard way to ask someone to keep their distance.",
           "evidence": [
-            "Distance is the practical management tool for a wary dog; the phrase asks for it politely.",
-            "The phrase works identically for a stressed colleague — space as a courtesy."
+            "\"give him some space\" is the standard idiom for keeping physical or emotional distance.",
+            "\"for now\" limits the request in time, which softens it.",
+            "\"Please\" plus an imperative is a polite, direct request."
           ]
         },
         "terms": [
           {
-            "term": "give him some space",
-            "chinese": "给他留一点空间/距离",
-            "ipa": "/ɡɪv hɪm səm speɪs/",
-            "originalMeaning": "To keep a respectful distance and stop approaching. For a dog it means no reaching, no looming, no eye-contact pressure — room for the animal to relax.",
+            "term": "give someone (some) space",
+            "chinese": "给某人一点空间；别靠太近",
+            "ipa": "/ˈɡɪv ˈsʌmˌwʌn ˈspeɪs/",
+            "originalMeaning": "To stay physically away from someone, or to leave them emotionally alone for a while; here, not to approach the dog.",
             "synonyms": [
-              "back off a little",
-              "keep your distance"
+              "keep your distance",
+              "back off"
             ],
             "antonyms": [
-              "crowd him",
-              "come closer"
+              "crowd someone",
+              "get in someone's face"
             ],
             "examples": [
-              "Please give him some space for now.",
-              "Give her some space — she's overwhelmed."
+              "She's upset right now, so let's give her some space.",
+              "Give the deer plenty of space if you see one on the trail."
             ],
-            "historicalEvolution": "'Space' is from Latin spatium, 'room, extent'; the social sense — room to breathe around a person — grew with the 20th-century language of personal boundaries."
+            "historicalEvolution": "\"Space\" comes via Old French espace from Latin spatium; the 'personal distance' sense is a 20th-century development."
           },
           {
             "term": "for now",
-            "chinese": "暂时、眼下先",
-            "ipa": "/fɔr naʊ/",
-            "originalMeaning": "For the present moment, with change expected later. It turns a restriction into a temporary arrangement — the dog may welcome her once he has settled.",
+            "chinese": "暂时；目前先",
+            "ipa": "/fɚ ˈnaʊ/",
+            "originalMeaning": "For the present time, with the suggestion that things may change later; here the distance is only needed until the dog relaxes.",
             "synonyms": [
-              "for the moment",
-              "right now"
+              "for the time being",
+              "for the moment"
             ],
             "antonyms": [
-              "forever",
-              "from now on"
+              "for good",
+              "permanently"
             ],
             "examples": [
-              "Please give him some space for now.",
-              "For now, let's just watch."
+              "Let's leave the boxes in the garage for now.",
+              "That's all I've got for now — I'll send more details tomorrow."
             ],
-            "historicalEvolution": "A compressed prepositional phrase: 'for' plus the deictic 'now'; its softening power comes from pointing at the clock rather than at her character."
+            "historicalEvolution": "A combination of two Old English-derived words; the phrase is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/pliz ɡɪv hɪm səm speɪs fɔr naʊ/",
-          "fastIpa": "/pliz ɡɪv ɪm səm speɪs fɚ naʊ/",
-          "carefulSpeakerGuide": "Please GIVE him some SPACE / for NOW.",
+          "slowIpa": "/ˈpliz ˈɡɪv hɪm sʌm ˈspeɪs fɔr ˈnaʊ/",
+          "fastIpa": "/pliz ˈɡɪv ɪm səm ˈspeɪs fɚ ˈnaʊ/",
+          "carefulSpeakerGuide": "PLEASE give him some SPACE / for NOW.",
           "fastSpeechFeatures": [
-            "'Him' reduces to /ɪm/ and 'for' to /fɚ/, leaving 'space' and 'now' as the instruction's beats."
+            "\"give him\": the /h/ drops, [ˈɡɪv ɪm], almost \"givim.\"",
+            "\"some\": weak form [səm].",
+            "\"for\": weak form [fɚ]."
           ],
-          "intonationAndChunking": "Please give him some SPACE for now ↘ — polite, firm, temporary.",
-          "keyDifference": "Fluent delivery lightens the pronouns so 'space' — the thing being requested — carries the sentence."
+          "intonationAndChunking": "Please give him some SPACE ↘ / for NOW. ↘ — two groups; the focus is \"space.\"",
+          "keyDifference": "Careful speech keeps the /h/ of \"him\" and the full vowels of \"some\" and \"for\"; fluent speech drops and weakens them so \"space\" and \"now\" carry the stress."
         },
-        "naturalSpeechIpa": "/pliz ɡɪv ɪm səm speɪs fɚ naʊ/",
         "grammar": {
-          "structure": "An imperative: 'Please give him some space' (double-object 'give') + time qualifier 'for now'.",
+          "structure": "Polite imperative: \"Please\" + verb \"give\" + indirect object \"him\" + direct object \"some space\" + time adverbial \"for now.\"",
           "points": [
             {
-              "label": "Double-object 'give'",
+              "label": "Double-object verb",
               "excerpt": "give him some space",
-              "explanation": "'Give' takes the beneficiary 'him' and the thing 'some space' directly, without 'to' — the compact pattern for granting room, time, or a chance (compare 'give me a chance')."
+              "explanation": "\"Give\" takes the recipient first (\"him\") and the thing given second (\"some space\"); \"give some space to him\" is possible but unidiomatic here."
+            },
+            {
+              "label": "Polite imperative",
+              "excerpt": "Please give",
+              "explanation": "\"Please\" before an imperative makes a direct request polite; it remains firmer than \"Could you give him some space?\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a dog owner politely gesturing for a woman to step back a little from his wary dog at a dog park, respectful distance, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a dog park: an owner holds his hand out, palm toward a woman in a gentle 'please wait' gesture, while his shy mixed-breed dog stands close to his leg; natural afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/pliz ˈɡɪv ɪm səm ˈspeɪs fɚ ˈnaʊ/"
       }
     },
     {
       "id": "19",
       "text": "Of course.",
       "speaker": "路人女",
-      "ipa": "/əv kɔrs/",
+      "ipa": "/əv ˈkɔrs/",
       "image": "rednote/live-lep109/19.webp",
       "sourcePanels": [
         35
@@ -1312,63 +1358,61 @@
         "translation": "当然。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'Of course' is the ready, ungrudging agreement: of course she will keep her distance. After her apology, the phrase signals willing cooperation, not mere obedience.",
+          "explanation": "Yes — natural English for readily agreeing to a request.",
           "evidence": [
-            "It accepts the instruction as obviously reasonable — repairing her earlier pushiness.",
-            "Standing alone, it needs no addition; the compliance is complete."
+            "\"Of course\" in response to a request signals willing agreement.",
+            "In reply to a factual question it can sound like 'obviously' and seem condescending; here, answering a request, it is polite."
           ]
         },
         "terms": [
           {
-            "term": "Of course",
-            "chinese": "当然、没问题",
-            "ipa": "/ʌv kɔrs/",
-            "originalMeaning": "A ready affirmative that treats the request as plainly reasonable. In this scene it also quietly concedes the moral: distance was always the right default.",
+            "term": "of course",
+            "chinese": "当然",
+            "ipa": "/əv ˈkɔrs/",
+            "originalMeaning": "Certainly; used to agree readily or to say something is expected; here she willingly agrees to keep her distance.",
             "synonyms": [
-              "Certainly",
-              "Absolutely",
-              "Sure"
+              "sure",
+              "absolutely"
             ],
             "antonyms": [
-              "No way",
-              "I'd rather not"
+              "no way"
             ],
             "examples": [
-              "'Please give him some space.' 'Of course.'",
-              "Of course I'll ask next time."
+              "\"Can I borrow your charger?\" \"Of course.\"",
+              "Of course we'll come to your graduation."
             ],
-            "historicalEvolution": "Originally 'of course' meant 'as a matter of course' — following the natural course of things (Latin cursus, a running); the agreement sense treats the answer as the natural course to take."
+            "historicalEvolution": "Originally 'in the ordinary course of things'; the phrase is recorded from the 1500s, and the sense 'naturally, certainly' developed from that."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ʌv kɔrs/",
-          "fastIpa": "/əv kɔrs/",
-          "carefulSpeakerGuide": "Of COURSE.",
+          "slowIpa": "/ʌv ˈkɔrs/",
+          "fastIpa": "/əv ˈkɔrs/",
+          "carefulSpeakerGuide": "of COURSE.",
           "fastSpeechFeatures": [
-            "'Of' weakens to /əv/; 'course' carries the assent."
+            "\"of\": weak form [əv], sometimes just [ə]."
           ],
-          "intonationAndChunking": "Of COURSE ↘ — warm and immediate.",
-          "keyDifference": "Careful and fluent forms differ only in the first vowel; readiness is in the tempo."
+          "intonationAndChunking": "of COURSE. ↘ — one group; falling tone on \"course,\" the focus.",
+          "keyDifference": "Careful speech gives \"of\" a full vowel; fluent speech reduces it so the phrase sounds like \"uh-COURSE.\""
         },
-        "naturalSpeechIpa": "/əv kɔrs/",
         "grammar": {
-          "structure": "A prepositional phrase standing as a complete affirmative turn.",
+          "structure": "A fixed prepositional phrase used alone as a full reply.",
           "points": [
             {
-              "label": "Standalone response phrase",
-              "excerpt": "Of course",
-              "explanation": "Like 'You're right', the phrase answers an entire instruction by itself; its content — 'what you ask is natural' — is carried by convention, not by grammar."
+              "label": "Fixed expression",
+              "excerpt": "Of course.",
+              "explanation": "\"Of course\" works as a complete answer meaning 'certainly'; no subject or verb is needed because the request it agrees to is understood."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman stepping back with an agreeable nod, giving a wary dog generous space at a dog park, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a dog park: a woman nods agreeably and raises both hands slightly as she steps back from a shy mixed-breed dog, its owner giving a small appreciative smile; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əv ˈkɔrs/"
       }
     },
     {
       "id": "20",
       "text": "I won't come any closer.",
       "speaker": "路人女",
-      "ipa": "/aɪ woʊnt kʌm ˈɛni ˈkloʊsɚ/",
+      "ipa": "/aɪ ˈwoʊn kʌm ɛni ˈkloʊsɚ/",
       "image": "rednote/live-lep109/20.webp",
       "sourcePanels": [
         36
@@ -1377,56 +1421,62 @@
       "analysis": {
         "translation": "我不会再靠近了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'I won't come any closer' is the precise promise the situation needs: a negative commitment about distance. 'Any closer' measures her position against the dog's comfort line and freezes it.",
+          "status": "shared",
+          "explanation": "Yes — natural everyday English for promising to keep your distance.",
           "evidence": [
-            "The promise is specific and verifiable — he can watch her keep it.",
-            "'Won't' gives the commitment full force, stronger than 'I'll try not to'."
+            "\"won't\" expresses a promise or willingness here, not just a prediction.",
+            "\"any closer\" after a negative means 'closer than I am now,' the standard pattern."
           ]
         },
         "terms": [
           {
-            "term": "any closer",
-            "chinese": "再近一点（也不）",
-            "ipa": "/ˈɛni ˈkloʊsɚ/",
-            "originalMeaning": "To any nearer position. In a negative sentence, 'any' plus the comparative 'closer' sets the threshold at zero: not even a step nearer.",
+            "term": "come any closer",
+            "chinese": "再靠近一点",
+            "ipa": "/ˈkʌm ˈɛni ˈkloʊsɚ/",
+            "originalMeaning": "Used in negatives and questions to mean move nearer than one already is; here she promises not to approach the dog further.",
             "synonyms": [
-              "any nearer",
-              "one step closer"
+              "get any closer",
+              "come any nearer"
             ],
             "antonyms": [
-              "much farther",
-              "way back"
+              "back away",
+              "step back"
             ],
             "examples": [
-              "I won't come any closer.",
-              "Don't come any closer to the edge."
+              "Don't come any closer — the floor's still wet.",
+              "We couldn't get any closer to the stage because of the crowd."
             ],
-            "historicalEvolution": "'Closer' is the comparative of 'close' (near), from Latin clausus, 'shut' — nearness measured as a narrowing gap; the 'any + comparative' pattern under negation is a fixed polarity construction."
+            "historicalEvolution": "\"Close\" as an adjective meaning 'near' comes via Old French clos 'shut, enclosed'; \"any\" + comparative in negatives is a long-standing English pattern."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ woʊnt kʌm ˈɛni ˈkloʊsɚ/",
-          "fastIpa": "/aɪ woʊnt kʌm ˈɛni ˈkloʊsɚ/",
-          "carefulSpeakerGuide": "I WON'T come ANY CLOSER.",
+          "slowIpa": "/aɪ ˈwoʊnt ˈkʌm ˈɛni ˈkloʊsɚ/",
+          "fastIpa": "/aɪ ˈwoʊn kʌm ɛni ˈkloʊsɚ/",
+          "carefulSpeakerGuide": "I WON'T come an-y CLOS-er.",
           "fastSpeechFeatures": [
-            "The beats stack up at the end — any, closer — the promise's measurable edge."
+            "\"won't come\": the /t/ drops or is unreleased before /k/, [ˈwoʊn kʌm].",
+            "\"closer\": with /s/, not /z/ — [ˈkloʊsɚ] (nearer), unlike \"closer\" [ˈkloʊzɚ] (a person who closes)."
           ],
-          "intonationAndChunking": "I won't come ANY closer ↘ — a firm, reassuring stop.",
-          "keyDifference": "Little reduces; promises are spoken at full clarity."
+          "intonationAndChunking": "I WON'T come any CLOSer. ↘ — one group; the focus is \"closer,\" with strong stress on \"won't.\"",
+          "keyDifference": "Careful speech releases the /t/ in \"won't\"; fluent speech drops it, and clear stress on \"won't\" keeps it from sounding like \"want.\""
         },
-        "naturalSpeechIpa": "/aɪ woʊnt kʌm ˈɛni ˈkloʊsɚ/",
         "grammar": {
-          "structure": "A negative future statement: 'I won't' + verb phrase 'come any closer', with 'any' licensed by the negation.",
+          "structure": "Single clause: subject \"I\" + negative modal \"won't\" + verb \"come\" + adverbial \"any closer.\"",
           "points": [
             {
-              "label": "Negative polarity 'any + comparative'",
-              "excerpt": "won't come any closer",
-              "explanation": "Under negation, 'any' widens the ban to every degree: not a little closer, not at all closer. A positive version would need 'some closer' — which English does not say — one reason this exact frame is the standard promise."
+              "label": "Will not for a promise",
+              "excerpt": "I won't come",
+              "explanation": "\"Won't\" here commits the speaker to an action (a promise), not a prediction; \"I'm not going to come\" would sound more like a plan."
+            },
+            {
+              "label": "Any + comparative in a negative",
+              "excerpt": "any closer",
+              "explanation": "In negatives, \"any\" before a comparative means 'at all more'; in a positive sentence English would use \"a bit closer\" instead."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a woman standing still at a respectful distance from a wary dog, hands relaxed at her sides, keeping her promise, dog park, medium shot, bright daylight, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 wide-medium shot at a sunny dog park gate: a woman stands still a respectful few steps away with her hands relaxed at her sides, while the owner nods and his mixed-breed dog sniffs the air calmly; natural afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈwoʊn kʌm ɛni ˈkloʊsɚ/"
       }
     }
   ]

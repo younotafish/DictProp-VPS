@@ -13,7 +13,7 @@
       "id": "01",
       "text": "Wait, what was that?",
       "speaker": "主角",
-      "ipa": "/ˈweɪt ˈwʌt wəz ˈðæt/",
+      "ipa": "/weɪʔ | wʌʔ wəz ˈðæt/",
       "image": "rednote/betty-ep34/01.webp",
       "sourcePanels": [
         2,
@@ -22,58 +22,74 @@
       ],
       "focus": "what was that",
       "analysis": {
-        "translation": "等等，刚才那是什么声音？",
+        "translation": "等等，什么声音？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the universal American reaction to an unexplained night noise. The video's captions spell it out word by word (“Wait / what was / that”); assembled, it is the standard startled question, with “that” pointing at a sound, not a sight.",
+          "status": "shared",
+          "explanation": "Yes — \"Wait, what was that?\" is the natural reaction to a sudden sound, in American English and every other variety.",
           "evidence": [
-            "“What was that?” is the fixed question for unidentified sounds and movements.",
-            "The fronted “Wait” is the self-interruption that buys a second of listening."
+            "\"Wait\" as an opening discourse marker signals that something just caught the speaker's attention.",
+            "\"What was that?\" is the standard question about a sound you just heard; past \"was\" because the sound has already happened."
           ]
         },
         "terms": [
           {
-            "term": "what was that?",
-            "chinese": "那是什么（声音）？",
-            "ipa": "/wʌt wəz ðæt/",
-            "originalMeaning": "The reflexive question for anything unexplained — a buzz, a thud, a shadow. In a dark bedroom at 3 a.m., the “that” is a mosquito's whine passing the ear.",
+            "term": "wait",
+            "chinese": "等等",
+            "ipa": "/weɪt/",
+            "originalMeaning": "Used at the start of an utterance as a discourse marker to stop the flow and draw attention to something just noticed; here she freezes at a noise.",
             "synonyms": [
-              "what's that noise",
-              "did you hear that"
+              "hold on",
+              "hang on",
+              "hold up"
             ],
-            "antonyms": [
-              "I know exactly what that was",
-              "nothing (dismissive)"
-            ],
+            "antonyms": [],
             "examples": [
-              "A buzz by her ear in the dark — “Wait, what was that?”",
-              "The pipes knocked at midnight and he sat up: “What was that?”"
+              "Wait, did you lock the car?",
+              "Wait, isn't the meeting tomorrow?"
             ],
-            "historicalEvolution": "The formula pairs the interrogative what with the distal demonstrative that — the thing is already past, already “that,” by the time the question forms; the pattern is centuries old."
+            "historicalEvolution": "From the verb \"wait\" (Middle English, from Old North French); its use as a sentence-initial attention marker is a modern conversational development."
+          },
+          {
+            "term": "what was that?",
+            "chinese": "那是什么声音？",
+            "ipa": "/ˈwʌt wəz ˈðæt/",
+            "originalMeaning": "A set question about a sound or movement you just sensed but could not identify; here she has just heard buzzing.",
+            "synonyms": [
+              "did you hear that?",
+              "what's that noise?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "What was that? It sounded like glass breaking downstairs.",
+              "Whoa, what was that? Something just ran past the window."
+            ],
+            "historicalEvolution": "An ordinary question formed from \"what\" + past \"was\" + \"that\"; it has no special history beyond its frequent use as a reaction to sudden noises."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈweɪt ˈwʌt wʌz ˈðæt/",
-          "fastIpa": "/ˈweɪt ˈwʌt wəz ˈðæt/",
-          "carefulSpeakerGuide": "WAIT / WHAT was THAT",
+          "slowIpa": "/ˈweɪt | ˈwʌt wʌz ˈðæt/",
+          "fastIpa": "/weɪʔ | wʌʔ wəz ˈðæt/",
+          "carefulSpeakerGuide": "WAIT / what was THAT",
           "fastSpeechFeatures": [
-            "“was” weakens to /wəz/ in the fluent run; the question's weight sits on WHAT and THAT."
+            "\"Wait\": the final t is a glottal stop before the pause, [weɪʔ].",
+            "\"what was\": the t before w becomes a glottal stop, [wʌʔ wəz].",
+            "\"was\": weak form [wəz]."
           ],
-          "intonationAndChunking": "WAIT ↗ / WHAT was THAT ↗ — two rises: the brake, then the question, both hanging in the dark.",
-          "keyDifference": "Careful delivery asks it slowly, listening between the words; fluent delivery fires it whole — the ear needs the silence after, not before."
+          "intonationAndChunking": "WAIT → / what was THAT ↘ — two groups; the focus is on \"that\".",
+          "keyDifference": "Carefully, both t's in \"wait\" and \"what\" are released; fluently, both become glottal catches and \"was\" shrinks to [wəz]."
         },
-        "naturalSpeechIpa": "/ˈweɪt ˈwʌt wəz ˈðæt/",
         "grammar": {
-          "structure": "Interrogative sentence: discourse brake (Wait) + wh-question with past-tense copula (what was that). The subject of the mystery is the demonstrative that.",
+          "structure": "Discourse marker \"Wait\" + wh-question \"what was that?\" (subject \"that\", linking verb \"was\", wh-complement \"what\").",
           "points": [
             {
-              "label": "Past tense for a vanished stimulus",
-              "excerpt": "what was that",
-              "explanation": "The sound is already gone, so the question is past tense even a half-second later. “What is that” would claim the noise is still happening — at 3 a.m., she is not that lucky."
+              "label": "Wh-question with past tense",
+              "excerpt": "what was that?",
+              "explanation": "\"What\" is the complement fronted to the start, and \"that\" refers to the noise. Past \"was\" is used because the sound has already ended; \"What is that?\" would suggest it is still going on or visible."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a dark bedroom at night, a hand groping across the bedsheets, the sleeper woken by an unseen mosquito, faint moonlight, close shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman lying in bed in a dark bedroom at night, suddenly opening her eyes and lifting her head off the pillow, listening intently; dim blue moonlight from a window, a faint glow from a phone on the nightstand, close-medium shot at pillow level. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/weɪʔ | wʌʔ wəz ˈðæt/"
       }
     },
     {
@@ -87,66 +103,66 @@
       ],
       "focus": "Oh no",
       "analysis": {
-        "translation": "哦不。",
+        "translation": "不是吧。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the identification lands: the whine means a mosquito is in the room, and “Oh no” is the correct American size of despair for losing a night's sleep one bite at a time.",
+          "status": "shared",
+          "explanation": "Yes — \"Oh no\" is the natural reaction when you realize something annoying is about to happen, in American English and elsewhere.",
           "evidence": [
-            "As a follow-up beat, “Oh no” here is realization, not fresh shock — the sound has been named.",
-            "The flat delivery distinguishes it from the morning's alarm “Oh no” in the bus episode: same words, slower dread."
+            "\"Oh no\" expresses dread as well as dismay: here, at the thought of a mosquito.",
+            "The interjection is universal, not regionally marked."
           ]
         },
         "terms": [
           {
-            "term": "oh no (realization)",
-            "chinese": "哦不（意识到糟了）",
-            "ipa": "/oʊ noʊ/",
-            "originalMeaning": "The second flavor of “oh no”: not the gasp of discovery but the groan of understanding. The night is about to become a hunting expedition nobody scheduled.",
+            "term": "oh no",
+            "chinese": "不是吧；糟了",
+            "ipa": "/oʊ ˈnoʊ/",
+            "originalMeaning": "An interjection of dismay or dread at something bad you have just noticed; here she realizes what the sound means.",
             "synonyms": [
-              "oh no",
-              "not this",
-              "great (sarcastic)"
+              "uh-oh",
+              "ugh",
+              "oh great"
             ],
             "antonyms": [
-              "oh good",
-              "phew"
+              "phew",
+              "oh good"
             ],
             "examples": [
-              "The buzz circled back. “Oh no.” It was going to be a long night.",
-              "Oh no — the itching started before she even found the bite."
+              "Oh no, it's starting to rain and I didn't bring a jacket.",
+              "Oh no, not this song again."
             ],
-            "historicalEvolution": "The exclamation's two flavors — shock and realization — are carried entirely by timing and tone; the words, from Old English interjection stock, have not changed in centuries."
+            "historicalEvolution": "A long-established spoken combination of \"oh\" and \"no\"; no single origin is recorded."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊ ˈnoʊ/",
+          "slowIpa": "/ˈoʊ ˈnoʊ/",
           "fastIpa": "/oʊ ˈnoʊ/",
-          "carefulSpeakerGuide": "OH NO",
+          "carefulSpeakerGuide": "oh NO",
           "fastSpeechFeatures": [
-            "Slower than a gasp: the two vowels drag slightly, the sound of a plan for sleep being cancelled."
+            "\"Oh no\": spoken as one unit, [oʊˈnoʊ], often quietly and drawn out when whispered in bed."
           ],
-          "intonationAndChunking": "OH NO ↘ — a low falling groan; the night is young and already lost.",
-          "keyDifference": "Careful and fluent coincide; dread has one speed at 3 a.m."
+          "intonationAndChunking": "oh NO ↘ — one group with a low, drawn-out fall on \"no\".",
+          "keyDifference": "Carefully, both words have equal weight; in dread, \"oh\" is quick and \"no\" is long and low."
         },
-        "naturalSpeechIpa": "/oʊ ˈnoʊ/",
         "grammar": {
-          "structure": "Interjection utterance functioning as a complete sentence of realization, following the identification of the sound.",
+          "structure": "A verbless exclamation made of the interjection \"Oh no\".",
           "points": [
             {
-              "label": "Standalone interjection as verdict",
-              "excerpt": "Oh no",
-              "explanation": "Following the question “what was that?”, the interjection delivers the answer's emotional half: whatever it was, it is bad. The grammar is zero; the sequencing does everything."
+              "label": "Interjection",
+              "excerpt": "Oh no.",
+              "explanation": "A fixed interjection expressing dismay; \"no\" does not answer anything. It works as a full utterance by itself."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a hand reaching for a phone on a nightstand in a dark bedroom, the sleeper giving up on sleep, faint screen glow, close shot, no readable text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman in bed at night pulling the duvet up to her nose with a dreading expression, eyes looking up toward the dark ceiling; dim bedroom lit by faint streetlight through curtains, close-up from beside the bed. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊ ˈnoʊ/"
       }
     },
     {
       "id": "03",
       "text": "It is a mosquito.",
       "speaker": "主角",
-      "ipa": "/ɪt ˈɪz ə məˈskiɾoʊ/",
+      "ipa": "/ɪɾ ɪz ə məˈskiɾoʊ/",
       "image": "rednote/betty-ep34/03.webp",
       "sourcePanels": [
         7,
@@ -154,13 +170,14 @@
       ],
       "focus": "mosquito",
       "analysis": {
-        "translation": "是只蚊子。",
+        "translation": "是蚊子。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the identification stated in full form. The captions build it in two chunks (“it is a / mosquito”); assembled with the narration's uncontracted “it is,” it reads like a field report from the dark.",
+          "status": "not_american",
+          "explanation": "No — the words are right, but uncontracted \"It is\" sounds stiff when muttering to yourself in the dark; Americans say \"It's a mosquito\" (or just \"A mosquito.\").",
           "evidence": [
-            "“Mosquito” is the only American word for the insect — no dialect rival exists.",
-            "The uncontracted “it is” gives the ID a deliberate, flashlight-in-hand formality."
+            "Casual spoken English contracts \"it is\" to \"it's\" unless \"is\" is stressed for emphasis.",
+            "\"Mosquito\" is the standard word in all varieties.",
+            "Natural version: \"It's a mosquito.\" or \"Ugh, a mosquito.\""
           ]
         },
         "terms": [
@@ -168,52 +185,48 @@
             "term": "mosquito",
             "chinese": "蚊子",
             "ipa": "/məˈskiˌtoʊ/",
-            "originalMeaning": "The blood-feeding fly whose whine is the episode's villain. Identifying it converts a mystery noise into a known enemy with known habits: it will land, it will bite, it will not be caught easily.",
+            "originalMeaning": "A small flying insect whose females bite and suck blood, often leaving an itchy bump; here it is the one buzzing around her bedroom.",
             "synonyms": [
-              "skeeter (US Southern/informal nickname)",
-              "the mosquito"
+              "skeeter"
             ],
-            "antonyms": [
-              "a fly (a different, larger insect)",
-              "a moth"
-            ],
+            "antonyms": [],
             "examples": [
-              "It is a mosquito — that's why the buzz keeps circling my ear.",
-              "One mosquito in a tent can out-argue four sleepy campers."
+              "We got eaten alive by mosquitoes at the lake last night.",
+              "Put on bug spray if you're going to sit outside after dark; the mosquitoes are bad."
             ],
-            "historicalEvolution": "Mosquito is Spanish for “little fly” (mosca + diminutive -ito), borrowed into English in the 16th century as the insect's fame spread from the tropics; the American South added the affectionate nickname “skeeter.”"
+            "historicalEvolution": "Borrowed in the sixteenth century from Spanish or Portuguese \"mosquito\", literally \"little fly\", a diminutive of \"mosca\" (fly)."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪt ˈɪz ə məˈskiˌtoʊ/",
-          "fastIpa": "/ɪt ˈɪz ə məˈskiɾoʊ/",
-          "carefulSpeakerGuide": "It IS a mosQUIto",
+          "slowIpa": "/ˈɪt ˈɪz ə məˈskitoʊ/",
+          "fastIpa": "/ɪɾ ɪz ə məˈskiɾoʊ/",
+          "carefulSpeakerGuide": "it IS a mos-QUI-to",
           "fastSpeechFeatures": [
-            "The final -to of “mosquito” flaps in the fluent run: /məˈskiɾoʊ/.",
-            "The insect's name carries stress on its middle syllable — mos-QUI-to — in both versions."
+            "\"It is\": the t between vowels flaps, [ɪɾ ɪz].",
+            "\"mosquito\": the t between vowels flaps, [məˈskiɾoʊ], and the first syllable is a weak schwa."
           ],
-          "intonationAndChunking": "It IS a mosQUIto ↘ — the identification falls like a charge being read.",
-          "keyDifference": "Careful delivery gives the insect its full three syllables; fluent delivery flaps the last one but keeps the uncontracted frame — this narrator files reports, even at 3 a.m."
+          "intonationAndChunking": "it is a mosQUIto ↘ — one group; the focus is on \"mosquito\".",
+          "keyDifference": "Carefully, \"mosquito\" has a clear t and \"it is\" is two full words; fluently, both t's flap and \"it is a\" runs together as \"ih-dizza\"."
         },
-        "naturalSpeechIpa": "/ɪt ˈɪz ə məˈskiɾoʊ/",
         "grammar": {
-          "structure": "Copular clause: subject It + is + indefinite predicate (a mosquito). Assembled from the video's two caption chunks (“it is a” + “mosquito”) into the complete identification.",
+          "structure": "Main clause: subject \"It\" + linking verb \"is\" + noun phrase \"a mosquito\".",
           "points": [
             {
-              "label": "Indefinite article of classification",
-              "excerpt": "is a mosquito",
-              "explanation": "“A” files the sound's source into a species. The whole episode turns on this classification: a noise can be ignored, a mosquito cannot."
+              "label": "Identifying \"it\"",
+              "excerpt": "It is a mosquito",
+              "explanation": "\"It\" refers to the unknown source of the sound and \"is a mosquito\" identifies it. English uses \"it\" for an unidentified thing even when it turns out to be an animal."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a phone flashlight beam sweeping a dark bedroom ceiling hunting for a mosquito, dust in the beam, night atmosphere, medium shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: macro close-up of a single mosquito hovering in the dark air of a bedroom, softly lit by a nearby bedside lamp, with a blurred young woman in bed in the background squinting toward it; shallow depth of field, warm lamp light against dark surroundings. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪɾ ɪz ə məˈskiɾoʊ/"
       }
     },
     {
       "id": "04",
       "text": "Where is it?",
       "speaker": "主角",
-      "ipa": "/ˈwɛr ɪz ɪt/",
+      "ipa": "/ˈwɛrɪzɪʔ/",
       "image": "rednote/betty-ep34/04.webp",
       "sourcePanels": [
         9,
@@ -223,62 +236,61 @@
       "analysis": {
         "translation": "它在哪儿？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the hunter's question. “Where is it?” with the pronoun referring to the mosquito is the natural American search cry; the captions split it (“Where is / it”) across two frames of flashlight sweeping.",
+          "status": "shared",
+          "explanation": "Yes — \"Where is it?\" is a natural question in every variety; an American hunting a bug might also say \"Where'd it go?\"",
           "evidence": [
-            "Search questions about small flying things default to this exact form.",
-            "The rising intonation is the sound of a search still in progress."
+            "In this wh-question, \"is\" stays uncontracted at the end of the clause before \"it\", so the full form is normal.",
+            "\"Where'd it go?\" is the common alternative when something has just disappeared."
           ]
         },
         "terms": [
           {
             "term": "where is it?",
-            "chinese": "它在哪儿？（搜寻之问）",
-            "ipa": "/wɛr ɪz ɪt/",
-            "originalMeaning": "The question every mosquito hunt is built from. Its cruelty is structural: the answer expires instantly, because the thing asked about has wings.",
+            "chinese": "它在哪儿？",
+            "ipa": "/ˈwɛr ɪz ɪt/",
+            "originalMeaning": "The basic question asking for the location of a thing; here she is searching the room for the mosquito.",
             "synonyms": [
-              "where'd it go",
-              "where is the thing"
+              "where'd it go?",
+              "where is the thing?"
             ],
-            "antonyms": [
-              "right here (the answer that never comes)"
-            ],
+            "antonyms": [],
             "examples": [
-              "The buzz stopped. “Where is it?” Nowhere she could see.",
-              "Where is it? It was on the wall a second ago."
+              "I know I put the remote down somewhere. Where is it?",
+              "Where is it? The package said it was delivered at noon."
             ],
-            "historicalEvolution": "The wh-adverb where descends from Old English hwær; the search question it heads is among the oldest sentence shapes in the language — and the mosquito has been winning it since before English existed."
+            "historicalEvolution": "An ordinary wh-question; \"where\" comes from Old English \"hwǣr\"."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈwɛr ɪz ɪt/",
-          "fastIpa": "/ˈwɛr ɪz ɪt/",
-          "carefulSpeakerGuide": "WHERE is IT",
+          "slowIpa": "/ˈwɛr ˈɪz ɪt/",
+          "fastIpa": "/ˈwɛrɪzɪʔ/",
+          "carefulSpeakerGuide": "WHERE is it",
           "fastSpeechFeatures": [
-            "Two peaks with a valley between — WHERE opens the search, IT is the quarry."
+            "\"Where is it\": the r links into \"is\" and \"is\" into \"it\", making one word, [ˈwɛrɪzɪt].",
+            "\"it\": the final t is a glottal stop before the pause, [ɪʔ]."
           ],
-          "intonationAndChunking": "WHERE is IT ↗ — the rise hangs unfinished, because the search is.",
-          "keyDifference": "Fluent delivery tightens the middle; the question's rise survives at any speed — it is the search itself."
+          "intonationAndChunking": "WHERE is it ↘ — one group with a falling wh-question tone; the focus is on \"where\".",
+          "keyDifference": "Carefully, three separate words; fluently, \"where-iz-it\" is one linked unit ending in a glottal catch."
         },
-        "naturalSpeechIpa": "/ˈwɛr ɪz ɪt/",
         "grammar": {
-          "structure": "Wh-question: Where + is + subject it. Assembled from the caption chunks “Where is” + “it”; the locative question targets a moving referent.",
+          "structure": "Wh-question: wh-word \"Where\" + verb \"is\" + subject \"it\" (subject-verb inversion).",
           "points": [
             {
-              "label": "Question about a moving referent",
-              "excerpt": "Where is it",
-              "explanation": "The grammar assumes a findable location; the situation denies one. That mismatch — a well-formed question with an expiring answer — is the episode's engine."
+              "label": "Subject-verb inversion in a wh-question",
+              "excerpt": "Where is it?",
+              "explanation": "The question word comes first and \"is\" moves before the subject \"it\". A statement order (\"Where it is?\") is a common learner error; that order is used only in embedded clauses (\"I don't know where it is\")."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a flashlight beam raking across a dark ceiling corner searching for a mosquito, tense night atmosphere, medium shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman sitting up in bed at night, head tilted, eyes darting around the dim room as she scans the walls for a tiny insect; low warm light from a bedside lamp, medium shot from the foot of the bed. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwɛrɪzɪʔ/"
       }
     },
     {
       "id": "05",
       "text": "I can hear it.",
       "speaker": "主角",
-      "ipa": "/aɪ kən ˈhɪr ɪt/",
+      "ipa": "/aɪ kn̩ ˈhɪrɪʔ/",
       "image": "rednote/betty-ep34/05.webp",
       "sourcePanels": [
         11,
@@ -286,66 +298,65 @@
       ],
       "focus": "hear it",
       "analysis": {
-        "translation": "我能听见它。",
+        "translation": "我听得见它。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural perception reporting. “I can hear it” is the standard American way to report a faint, intermittent sound — the mosquito is audible evidence without a location.",
+          "status": "shared",
+          "explanation": "Yes — \"I can hear it\" is natural in American English and elsewhere; English uses \"can\" with perception verbs for what you are sensing right now.",
           "evidence": [
-            "“Can hear” is the idiom for perception in progress; “hear” alone would sound like a general ability claim.",
-            "The captions build the line as “I can / hear it” — the modal chunk first, the perception second."
+            "\"Can hear\" is the normal way to report an ongoing sound; \"I'm hearing it\" would be unnatural here.",
+            "The wording is neutral and regionally unmarked."
           ]
         },
         "terms": [
           {
             "term": "can hear",
-            "chinese": "能听见；听得到",
-            "ipa": "/kæn hɪr/",
-            "originalMeaning": "Perception with the modal: the sound is reaching her, whether she wants it or not. “Can” here is not permission or skill — it is the grammar English uses for senses in action.",
+            "chinese": "听得见",
+            "ipa": "/kən ˈhɪr/",
+            "originalMeaning": "\"Can\" plus a perception verb (hear, see, smell) reports what you are perceiving at the moment; here she hears the mosquito's whine.",
             "synonyms": [
-              "can hear it",
-              "hear it (bare, less common)",
-              "it's audible"
+              "hear",
+              "pick up"
             ],
             "antonyms": [
-              "can't hear a thing",
-              "deaf to it"
+              "can't hear"
             ],
             "examples": [
-              "I can hear it — high, thin, and always near my left ear.",
-              "From the hallway you can hear the whole argument."
+              "Can you hear me okay, or should I turn up the mic?",
+              "I can hear the neighbors' TV through the wall."
             ],
-            "historicalEvolution": "Hear descends from Old English hieran; the “can + sense verb” pattern for ongoing perception (can see, can hear, can smell) is a fixed feature of modern English grammar."
+            "historicalEvolution": "Using \"can\" with verbs of perception for a current sensation is long established in English; \"can\" comes from Old English \"cunnan\" (know, be able)."
           }
         ],
         "pronunciation": {
           "slowIpa": "/aɪ ˈkæn ˈhɪr ɪt/",
-          "fastIpa": "/aɪ kən ˈhɪr ɪt/",
+          "fastIpa": "/aɪ kn̩ ˈhɪrɪʔ/",
           "carefulSpeakerGuide": "I can HEAR it",
           "fastSpeechFeatures": [
-            "“can” weakens to /kən/ in the fluent run — the perception, not the ability, is the news."
+            "\"can\": positive \"can\" reduces to [kən] or [kn̩]; a full [kæn] would sound like contrast or like \"can't\".",
+            "\"hear it\": the r links into \"it\", [ˈhɪrɪt], and the final t is a glottal stop."
           ],
-          "intonationAndChunking": "I can HEAR it ↘ — a grim report; the fall says the hearing is not voluntary.",
-          "keyDifference": "Careful delivery stresses CAN, claiming the evidence; fluent delivery reduces it, because at 3 a.m. the hearing is simply a fact of the dark."
+          "intonationAndChunking": "I can HEAR it ↘ — one group; the focus is on \"hear\", setting up the contrast with \"see\" in the next line.",
+          "keyDifference": "Careful speech gives \"can\" a full [æ]; fluent speech reduces it to [kn̩], which is also how listeners tell it apart from stressed \"can't\"."
         },
-        "naturalSpeechIpa": "/aɪ kən ˈhɪr ɪt/",
         "grammar": {
-          "structure": "Perception clause: subject I + can + hear + object it. Assembled from the caption chunks “I can” + “hear it.” The modal marks the perception as live.",
+          "structure": "Main clause: subject \"I\" + modal \"can\" + perception verb \"hear\" + object \"it\".",
           "points": [
             {
-              "label": "Can with sense verbs",
-              "excerpt": "can hear it",
-              "explanation": "English reports live perception with can + bare infinitive: I can hear it (now, actually reaching me). Dropping “can” (“I hear it”) is possible but reads as narration rather than experience."
+              "label": "Modal \"can\" with a perception verb",
+              "excerpt": "can hear",
+              "explanation": "With hear, see, smell and feel, English uses \"can\" instead of the progressive to describe what you perceive right now. \"I am hearing it\" sounds wrong in this sense."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a person lying still in a dark bedroom, listening intently, one ear turned toward an invisible mosquito, flashlight resting nearby, night atmosphere, medium close shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman in bed at night cupping one hand behind her ear, eyes narrowed in concentration as she listens in the darkness; dim bedroom lit by faint moonlight, close-up from the side. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ kn̩ ˈhɪrɪʔ/"
       }
     },
     {
       "id": "06",
       "text": "I just cannot see it.",
       "speaker": "主角",
-      "ipa": "/aɪ ˈdʒʌs ˈkænɑt ˈsi ɪt/",
+      "ipa": "/aɪ dʒəs ˈkænɑʔ ˈsijɪʔ/",
       "image": "rednote/betty-ep34/06.webp",
       "sourcePanels": [
         13,
@@ -353,67 +364,88 @@
       ],
       "focus": "cannot see it",
       "analysis": {
-        "translation": "我就是看不见它。",
+        "translation": "就是看不见它。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the natural frustrated counterpart to the previous line, with “just” doing the emotional work: hearing, yes; seeing, never. The narration keeps “cannot” uncontracted, and “see” is enlarged on screen — the missing sense gets the typographic stress.",
+          "status": "not_american",
+          "explanation": "No — the idea is natural, but \"cannot\" sounds formal or written in a frustrated aside; Americans say \"I just can't see it.\" (\"I just CANnot\" is possible only as heavy emphasis.)",
           "evidence": [
-            "“Just” before a negative ability is the standard American frustration intensifier (“I just can't find it”).",
-            "The hear/see contrast is the episode's thesis in two clauses."
+            "In casual speech the negative modal is almost always contracted to \"can't\".",
+            "\"Just\" here correctly means \"simply\" and adds frustration.",
+            "Natural version: \"I just can't see it.\" or \"I just can't find it.\""
           ]
         },
         "terms": [
           {
-            "term": "just (frustration)",
-            "chinese": "就是；偏偏（无奈强化）",
+            "term": "just",
+            "chinese": "就是；偏偏",
             "ipa": "/dʒʌst/",
-            "originalMeaning": "In negative ability sentences, “just” marks the failure as total and faintly unfair: the eyes are open, the light is on, the mosquito is simply not seeable. It is emphasis, not time and not fairness.",
+            "originalMeaning": "An adverb meaning \"simply\" that adds emphasis or frustration to a statement; here it stresses that seeing it is the one thing she can't do.",
             "synonyms": [
               "simply",
-              "at all (in the negative tail)",
-              "for the life of me (in the fuller idiom)"
+              "really"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I just don't get why the printer keeps jamming.",
+              "She just wouldn't listen."
+            ],
+            "historicalEvolution": "From Latin \"justus\" (righteous, exact) via Old French; the adverb meaning \"exactly\" led to the modern emphatic \"simply\" sense."
+          },
+          {
+            "term": "cannot",
+            "chinese": "不能；没法",
+            "ipa": "/ˈkænɑt/",
+            "originalMeaning": "The full negative of \"can\", written as one word; it is formal or emphatic, while speech normally uses \"can't\". Here it carries her frustration.",
+            "synonyms": [
+              "can't",
+              "be unable to"
             ],
             "antonyms": [
-              "easily",
-              "clearly"
+              "can"
             ],
             "examples": [
-              "I just cannot see it — it lands, it bites, it vanishes.",
-              "I just can't get the lid off this jar."
+              "I can't find my keys anywhere.",
+              "Visitors cannot park in the staff lot."
             ],
-            "historicalEvolution": "Just descends from Latin justus, “right, exact”; its career as a pure emphasizer — shrinking or sharpening whatever it touches — is a Middle English development that American speech uses constantly."
+            "historicalEvolution": "\"Can not\" came to be written as one word by the early modern period; the contraction \"can't\" appeared in the seventeenth century and now dominates speech."
           }
         ],
         "pronunciation": {
           "slowIpa": "/aɪ ˈdʒʌst ˈkænɑt ˈsi ɪt/",
-          "fastIpa": "/aɪ ˈdʒʌs ˈkænɑt ˈsi ɪt/",
-          "carefulSpeakerGuide": "I JUST CANnot SEE it",
+          "fastIpa": "/aɪ dʒəs ˈkænɑʔ ˈsijɪʔ/",
+          "carefulSpeakerGuide": "I JUST / CAN-not SEE it",
           "fastSpeechFeatures": [
-            "“just” sheds its t in the fluent run: /dʒʌs/.",
-            "“cannot” keeps its full two syllables — the narration's formal tread holds even in frustration."
+            "\"just cannot\": the t of \"just\" drops between s and k, [dʒəs ˈkæn-].",
+            "\"cannot see\": the t before s becomes a glottal stop, [ˈkænɑʔ ˈsi].",
+            "\"see it\": a [j] glide links the vowels, [ˈsijɪt], and the final t is a glottal stop."
           ],
-          "intonationAndChunking": "I JUST CANnot SEE it ↘ — the failure is itemized and filed; SEE gets the loudest fall, being the sense that failed.",
-          "keyDifference": "Careful delivery gives “just cannot” full weight; fluent delivery clips “just” and lets the uncontracted CANNOT carry the stubbornness."
+          "intonationAndChunking": "I just CANnot SEE it ↘ — one group; the contrastive focus is on \"see\" (versus \"hear\" in the previous line).",
+          "keyDifference": "Carefully, \"just\" and \"cannot\" end in released t's; fluently, \"just\" loses its t, \"cannot\" ends in a glottal catch, and the stress shifts to \"see\"."
         },
-        "naturalSpeechIpa": "/aɪ ˈdʒʌs ˈkænɑt ˈsi ɪt/",
         "grammar": {
-          "structure": "Negative perception clause: subject I + just + cannot + see + object it. Assembled from the caption chunks “I just” + “cannot see it,” and paired by design with the preceding affirmative “I can hear it.”",
+          "structure": "Main clause: subject \"I\" + adverb \"just\" + negative modal \"cannot\" + verb \"see\" + object \"it\".",
           "points": [
             {
-              "label": "Mirrored perception pair",
-              "excerpt": "cannot see it",
-              "explanation": "The clause is built as the negative mirror of “I can hear it” — same subject, same object, opposite sense. The rhetoric is in the symmetry: one channel open, one channel dark."
+              "label": "Negative modal",
+              "excerpt": "cannot see",
+              "explanation": "\"Cannot\" + base verb denies ability. It is one word in writing; the uncontracted form adds formality or strong emphasis, so in casual speech \"can't\" is expected."
+            },
+            {
+              "label": "Focusing adverb",
+              "excerpt": "just cannot",
+              "explanation": "\"Just\" placed before the modal means \"simply\" and adds exasperation; placed elsewhere (\"I can't see it just yet\") it would mean something else."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a flashlight beam sweeping a dark wall and finding nothing, the hunter squinting into the beam's edge, night atmosphere, medium shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a frustrated young woman standing on her bed at night in pajamas, squinting up at a plain white ceiling, hands raised and ready to clap, unable to spot the insect; dim bedroom lit by a single bedside lamp, medium-wide shot from a low angle. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ dʒəs ˈkænɑʔ ˈsijɪʔ/"
       }
     },
     {
       "id": "07",
       "text": "It was right there.",
       "speaker": "主角",
-      "ipa": "/ɪt wəz ˈraɪt ˈðɛr/",
+      "ipa": "/ɪʔ wəz raɪʔ ˈðɛr/",
       "image": "rednote/betty-ep34/07.webp",
       "sourcePanels": [
         15,
@@ -423,64 +455,63 @@
       "analysis": {
         "translation": "它刚才就在那儿。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the standard American lament of the vanished target. “Right there” claims exact, recent presence; the past tense “was” admits it is already a historical claim.",
+          "status": "shared",
+          "explanation": "Yes — \"It was right there\" is the natural way to say something was in an exact spot a moment ago, in American English and elsewhere.",
           "evidence": [
-            "“Right there” is the fixed precision locative — the spot can practically be pointed at.",
-            "Every mosquito hunter alive has said this sentence, in this tense."
+            "\"Right there\" means \"exactly in that spot\"; \"right\" is a common intensifier.",
+            "Past \"was\" implies it is not there now, which is the point."
           ]
         },
         "terms": [
           {
             "term": "right there",
             "chinese": "就在那儿",
-            "ipa": "/raɪt ðɛr/",
-            "originalMeaning": "That exact spot, no other. The “right” is the precision booster (as in right here, right now) — and its precision is what makes the disappearance outrageous: she is not wrong about the spot; the spot is wrong about still having a mosquito.",
+            "ipa": "/ˌraɪt ˈðɛr/",
+            "originalMeaning": "Exactly in that place, usually while pointing; \"right\" intensifies \"there\". Here she points at the spot where the mosquito was.",
             "synonyms": [
-              "right there",
               "just there",
-              "on that very spot"
+              "in that exact spot"
             ],
             "antonyms": [
-              "somewhere around here",
-              "long gone (the truth)"
+              "nowhere near there"
             ],
             "examples": [
-              "It was right there — on the wall, above the lamp. Gone now.",
-              "The keys were right there when I left."
+              "Park right there, next to the blue car.",
+              "My phone was right there on the table a second ago."
             ],
-            "historicalEvolution": "Right as a locative intensifier is a Middle English habit; “right there” pointing at an emptiness is one of its most human uses — the deictic outlives the thing it pointed at."
+            "historicalEvolution": "\"Right\" as an adverb meaning \"exactly, directly\" goes back to Old English; \"right there\" is especially common in American speech."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪt wʌz ˈraɪt ˈðɛr/",
-          "fastIpa": "/ɪt wəz ˈraɪt ˈðɛr/",
-          "carefulSpeakerGuide": "It was RIGHT THERE",
+          "slowIpa": "/ˈɪt ˈwʌz ˈraɪt ˈðɛr/",
+          "fastIpa": "/ɪʔ wəz raɪʔ ˈðɛr/",
+          "carefulSpeakerGuide": "it was right THERE",
           "fastSpeechFeatures": [
-            "“was” weakens to /wəz/ in the fluent run; RIGHT THERE is one fused gesture of pointing."
+            "\"It was\": the t before w is a glottal stop, [ɪʔ wəz].",
+            "\"right there\": the t before ð is a glottal stop, [raɪʔ ˈðɛr]."
           ],
-          "intonationAndChunking": "It was RIGHT THERE ↘ — the fall is an accusation aimed at an empty wall.",
-          "keyDifference": "Careful delivery separates was-right-there into evidence; fluent delivery fuses the pointing phrase — the gesture matters more than the grammar."
+          "intonationAndChunking": "it was right THERE ↘ — one group; the focus is on \"there\", often with a pointing gesture.",
+          "keyDifference": "Carefully, \"it\" and \"right\" end in released t's; fluently, both are glottal catches and \"was\" weakens to [wəz]."
         },
-        "naturalSpeechIpa": "/ɪt wəz ˈraɪt ˈðɛr/",
         "grammar": {
-          "structure": "Past copular clause: It + was + locative (right there). Assembled from the caption chunks “It was” + “right there.” The past tense is the whole tragedy in miniature.",
+          "structure": "Main clause: subject \"It\" + past linking verb \"was\" + place adverbial \"right there\".",
           "points": [
             {
-              "label": "Past tense of a vanished presence",
-              "excerpt": "was right there",
-              "explanation": "The locative is present (“there” is still there) but the tenant is past. English forces the choice: was for the mosquito, is for the wall — and the sentence picks the mosquito."
+              "label": "Past simple implying change",
+              "excerpt": "It was right there",
+              "explanation": "The past \"was\" implies that it is no longer there; English often uses a past statement like this to complain that something has moved or vanished."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a flashlight beam fixed on an empty patch of bedroom wall where a mosquito sat a second ago, night atmosphere, medium shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman in pajamas standing on her bed at night, pointing a phone flashlight at an empty patch of bedroom wall, her face puzzled and annoyed; the beam makes a bright circle on the wall, the rest of the room dark, medium shot from the side. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪʔ wəz raɪʔ ˈðɛr/"
       }
     },
     {
       "id": "08",
       "text": "I swear it was right there.",
       "speaker": "主角",
-      "ipa": "/aɪ ˈswɛr ɪt wəz ˈraɪt ˈðɛr/",
+      "ipa": "/aɪ ˈswɛrɪʔ wəz raɪʔ ˈðɛr/",
       "image": "rednote/betty-ep34/08.webp",
       "sourcePanels": [
         17,
@@ -490,64 +521,63 @@
       "analysis": {
         "translation": "我发誓它刚才就在那儿。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the escalation is pure American argument. When the evidence vanishes, the witness swears: “I swear” lends oath-weight to a claim nobody in the room can check, addressed here to an audience of none.",
+          "status": "shared",
+          "explanation": "Yes — \"I swear\" as a casual intensifier (\"I'm telling you\") is very natural in American English and common elsewhere.",
           "evidence": [
-            "“I swear + clause” is the standard vouching formula when proof is unavailable.",
-            "Repeating the previous sentence under oath is the natural rhetoric of the disbelieved — even when the skeptic is yourself."
+            "\"I swear\" here is not a formal oath but a casual way to insist something is true.",
+            "\"That\" is dropped before the clause (\"I swear [that] it was...\"), which is normal in speech."
           ]
         },
         "terms": [
           {
             "term": "I swear",
-            "chinese": "我发誓（我说的千真万确）",
-            "ipa": "/aɪ swɛr/",
-            "originalMeaning": "An oath formula vouching for a doubtful-sounding truth. The mosquito was there; the wall is empty; the oath bridges the gap between what she saw and what can be shown.",
+            "chinese": "我发誓；我保证",
+            "ipa": "/aɪ ˈswɛr/",
+            "originalMeaning": "A casual phrase used to insist that something is true, even when no one doubts you; literally, to make a solemn promise. Here she insists the mosquito really was there.",
             "synonyms": [
-              "I promise",
-              "I saw it, I swear",
-              "honest to God (stronger)"
+              "I'm telling you",
+              "honestly",
+              "I promise"
             ],
-            "antonyms": [
-              "I might have imagined it",
-              "maybe not"
-            ],
+            "antonyms": [],
             "examples": [
-              "I swear it was right there — the wall still has the shadow of it.",
-              "I swear the remote was on this table."
+              "I swear I put the keys back on the hook.",
+              "I swear, this traffic gets worse every year."
             ],
-            "historicalEvolution": "Swear descends from Old English swerian, “to take an oath”; the conversational vouching use — swearing to trivial domestic facts — is the oath's long retirement into emphasis."
+            "historicalEvolution": "From Old English \"swerian\" (to take an oath); the weakened conversational use as an intensifier is a modern development."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ ˈswɛr ɪt wʌz ˈraɪt ˈðɛr/",
-          "fastIpa": "/aɪ ˈswɛr ɪt wəz ˈraɪt ˈðɛr/",
-          "carefulSpeakerGuide": "I SWEAR / it was RIGHT THERE",
+          "slowIpa": "/aɪ ˈswɛr ɪt ˈwʌz ˈraɪt ˈðɛr/",
+          "fastIpa": "/aɪ ˈswɛrɪʔ wəz raɪʔ ˈðɛr/",
+          "carefulSpeakerGuide": "i SWEAR / it was right THERE",
           "fastSpeechFeatures": [
-            "The oath takes its own beat before the claim repeats; “was” weakens to /wəz/ under the oath's shadow."
+            "\"swear it\": the r links straight into \"it\", [ˈswɛrɪt].",
+            "\"it was\": the t before w is a glottal stop, [ɪʔ wəz].",
+            "\"right there\": the t before ð is a glottal stop, [raɪʔ ˈðɛr]."
           ],
-          "intonationAndChunking": "I SWEAR ↗ / it was RIGHT THERE ↘ — the oath rises in protest, the claim falls in insistence.",
-          "keyDifference": "Careful delivery gives the oath legal weight; fluent delivery rushes the repeated claim — she has said it before, and the saying-again is the point."
+          "intonationAndChunking": "i SWEAR / it was right THERE ↘ — two groups; stress on \"swear\" and the main focus on \"there\".",
+          "keyDifference": "Carefully, there is a break after \"swear\" and the t's are released; fluently, \"swear it\" links as \"sweh-rit\" and the whole line runs in one breath."
         },
-        "naturalSpeechIpa": "/aɪ ˈswɛr ɪt wəz ˈraɪt ˈðɛr/",
         "grammar": {
-          "structure": "Oath matrix (I swear) + embedded past clause (it was right there). Assembled from the caption chunks “I swear it was” + “right there.” The embedded clause repeats the previous sentence verbatim under oath.",
+          "structure": "Main clause \"I swear\" + object clause \"it was right there\", with the complementizer \"that\" omitted.",
           "points": [
             {
-              "label": "Verbatim repetition under oath",
+              "label": "Zero \"that\" in a content clause",
               "excerpt": "I swear it was right there",
-              "explanation": "Repeating a claim word-for-word inside an oath frame is a credibility device: no new evidence is added, only commitment. The grammar stays identical so the oath can do all the upgrading."
+              "explanation": "\"Swear\" takes a clause as its object; \"that\" can be left out after common reporting verbs, and in casual speech it almost always is."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a person in a dark bedroom gesturing emphatically at an empty wall, insisting to no one that the mosquito was there, flashlight in hand, night atmosphere, medium shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman in pajamas kneeling on her bed at night, one hand pressed to her chest and the other pointing at a spot on the wall lit by a phone flashlight, an exasperated, insistent expression; dark bedroom, medium shot, flashlight as the main light source. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈswɛrɪʔ wəz raɪʔ ˈðɛr/"
       }
     },
     {
       "id": "09",
       "text": "Okay, that one was on me.",
       "speaker": "主角",
-      "ipa": "/oʊˈkeɪ ðæt ˈwʌn wəz ˈɑn mi/",
+      "ipa": "/oʊˈkeɪ | ðæʔ ˈwʌn wəz ɑn ˈmi/",
       "image": "rednote/betty-ep34/09.webp",
       "sourcePanels": [
         20,
@@ -556,65 +586,90 @@
       ],
       "focus": "on me",
       "analysis": {
-        "translation": "好吧，刚才那只就叮在我身上。",
+        "translation": "好吧，这下怪我。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — and it sets up the episode's pun. “On me” here is literal: the mosquito was physically on her body. American ears will also hear the idiom “on me” (my fault / my treat) hovering — the next line cashes the double meaning in.",
+          "explanation": "Yes — \"That one's on me\" (my fault) is natural, colloquial American English; the line plays on the phrase, since the mosquito was also physically on her.",
           "evidence": [
-            "Locative “on me” for insects and stains is plain American description.",
-            "The resigned opener “Okay” concedes the point to the mosquito before the report."
+            "\"On me\" meaning \"my fault\" or \"my responsibility\" is a characteristically American colloquialism.",
+            "\"That one\" points to one specific instance, here the attempt or the bite.",
+            "Americans would usually contract it: \"That one's on me.\""
           ]
         },
         "terms": [
           {
-            "term": "on me",
-            "chinese": "在我身上（字面）；双关：算我的",
-            "ipa": "/ɑn mi/",
-            "originalMeaning": "Literally: physically on my body — the mosquito landed and fed undetected. The phrase's second life as an idiom (“that's on me” = my fault; “drinks are on me” = I'll pay) is what the next caption exploits with “literally.”",
+            "term": "be on someone",
+            "chinese": "怪某人；是某人的责任",
+            "ipa": "/bi ˈɑn ˌsʌmwʌn/",
+            "originalMeaning": "To be someone's fault or responsibility (it also means \"someone is paying\": \"drinks are on me\"); literally, resting on top of someone. Here she admits the miss was her fault, while the mosquito was literally on her.",
             "synonyms": [
-              "on my skin",
-              "right on me"
+              "be my fault",
+              "be my bad",
+              "be on my head"
             ],
             "antonyms": [
-              "on the wall",
-              "across the room"
+              "be on you",
+              "be not my fault"
             ],
             "examples": [
-              "Okay, that one was on me — I felt the bite before I saw it.",
-              "The mosquito wasn't near me; it was on me."
+              "Sorry I missed the deadline, that's on me.",
+              "If the launch slips, it's on the whole team, not just you."
             ],
-            "historicalEvolution": "The locative use is as old as the preposition (Old English on/an); the fault idiom (“on me”) is a 20th-century American growth from the image of a burden resting on someone — the pun needs both."
+            "historicalEvolution": "Extends \"on\" in the sense of a burden resting on someone; the \"my fault\" sense spread in American speech in the late twentieth century, alongside the older \"I'm paying\" sense."
+          },
+          {
+            "term": "that one",
+            "chinese": "这一次；那一下",
+            "ipa": "/ˈðæt ˌwʌn/",
+            "originalMeaning": "Refers to one particular instance out of several (a shot, a mistake, a joke); here it picks out this one miss.",
+            "synonyms": [
+              "that time",
+              "this one"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'll let that one slide, but don't be late again.",
+              "That one was a lucky guess."
+            ],
+            "historicalEvolution": "An ordinary use of the pronoun \"one\" after a demonstrative; it is common for referring to events as well as objects."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊˈkeɪ ðæt ˈwʌn wʌz ˈɑn mi/",
-          "fastIpa": "/oʊˈkeɪ ðæt ˈwʌn wəz ˈɑn mi/",
-          "carefulSpeakerGuide": "oKAY / that ONE was ON ME",
+          "slowIpa": "/ˌoʊˈkeɪ | ˈðæt ˈwʌn ˈwʌz ˈɑn ˈmi/",
+          "fastIpa": "/oʊˈkeɪ | ðæʔ ˈwʌn wəz ɑn ˈmi/",
+          "carefulSpeakerGuide": "o-KAY / that ONE was on ME",
           "fastSpeechFeatures": [
-            "“was” weakens to /wəz/; the preposition phrase ON ME takes the final stress — location is the confession."
+            "\"that one\": the t before w is a glottal stop, [ðæʔ ˈwʌn].",
+            "\"was on\": \"was\" weakens to [wəz] and links into \"on\", [wəzɑn].",
+            "\"me\": the vowel is lengthened as the punchline word, [ˈmiː]."
           ],
-          "intonationAndChunking": "oKAY ↘ / that ONE was ON ME ↘ — concession first, then the itchy evidence.",
-          "keyDifference": "Careful delivery separates the report into beats; fluent delivery slumps through “that one was” so ON ME lands with the bite."
+          "intonationAndChunking": "oKAY → / that ONE was on ME ↘ — two groups; the focus is on \"me\".",
+          "keyDifference": "Carefully, each word is separate; fluently, \"that\" ends in a glottal catch, \"was on\" links, and all the weight lands on a stretched \"me\"."
         },
-        "naturalSpeechIpa": "/oʊˈkeɪ ðæt ˈwʌn wəz ˈɑn mi/",
         "grammar": {
-          "structure": "Copular clause: discourse marker Okay + subject (that one) + was + locative (on me). Assembled from three caption chunks (“Okay” / “that one” / “was on me”). “That one” individuates this mosquito pass from the evening's many.",
+          "structure": "Discourse marker \"Okay\" + main clause: subject \"that one\" + past linking verb \"was\" + prepositional phrase \"on me\".",
           "points": [
             {
-              "label": "That one for an individual instance",
-              "excerpt": "that one was on me",
-              "explanation": "“That one” picks a single episode out of a series — this bite, not the others. The individuation matters: earlier passes were on the wall; this one achieved contact."
+              "label": "Prepositional phrase as predicate",
+              "excerpt": "was on me",
+              "explanation": "\"On me\" after \"be\" works as a predicate meaning \"my fault\". The same structure can also be read literally (located on my body), which is what makes the line work as a pun."
+            },
+            {
+              "label": "Discourse marker",
+              "excerpt": "Okay,",
+              "explanation": "\"Okay\" at the start concedes a point and marks a change of direction, here admitting a mistake."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a person in a dark bedroom swatting at the air with a phone, motion blur, a fresh bite dawning on her arm, night atmosphere, medium shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman sitting in bed at night who has just slapped her own forearm, wincing and looking down at the red mark with a sheepish half-smile; warm bedside lamp light, dark room, close-medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊˈkeɪ | ðæʔ ˈwʌn wəz ɑn ˈmi/"
       }
     },
     {
       "id": "10",
       "text": "Literally on me.",
       "speaker": "主角",
-      "ipa": "/ˈlɪɾərəli ˈɑn mi/",
+      "ipa": "/ˈlɪɾɚəli ɑn ˈmi/",
       "image": "rednote/betty-ep34/10.webp",
       "sourcePanels": [
         23,
@@ -622,67 +677,68 @@
       ],
       "focus": "Literally",
       "analysis": {
-        "translation": "真的就（叮）在我身上。",
+        "translation": "真的就在我身上。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — and for once, “literally” is literally correct. The follow-up fragment insists the previous “on me” was no idiom: the mosquito was physically on her. The joke depends on the audience knowing “literally” is usually abused — here it is precision equipment.",
+          "status": "shared",
+          "explanation": "Yes — \"Literally on me\" is a natural verbless follow-up that uses \"literally\" in its strict sense to point out the double meaning of the previous line.",
           "evidence": [
-            "The fragment repeats the location with the intensifier promoted to first position — a standard American punchline structure.",
-            "The episode knowingly plays the literal/idiom double meaning of “on me.”"
+            "\"Literally\" here signals the physical sense: the mosquito was actually on her skin.",
+            "Verbless follow-ups that repeat and sharpen a phrase are normal in casual speech.",
+            "Both strict and intensifying uses of \"literally\" are common across varieties."
           ]
         },
         "terms": [
           {
-            "term": "literally (proper use)",
-            "chinese": "字面意义上地；真的就",
+            "term": "literally",
+            "chinese": "字面意义上地；真的",
             "ipa": "/ˈlɪtərəli/",
-            "originalMeaning": "In its strict sense: the words mean exactly what they say. After a phrase that could be idiom (“on me”), “literally” disambiguates — the mosquito's feet were on her skin. A rare, correct, and therefore funny deployment.",
+            "originalMeaning": "In the exact, physical sense of the words, not figuratively (also widely used as a casual intensifier); here it marks that \"on me\" was true in the physical sense too.",
             "synonyms": [
-              "actually on me",
-              "physically on me",
-              "in the literal sense"
+              "actually",
+              "quite literally",
+              "physically"
             ],
             "antonyms": [
               "figuratively",
-              "so to speak"
+              "metaphorically"
             ],
             "examples": [
-              "Not near me, not around me — literally on me.",
-              "The sign said “mind the gap,” and he literally fell in it."
+              "The restaurant is literally across the street from my office.",
+              "I mean that literally: the roof caved in."
             ],
-            "historicalEvolution": "Literally descends from Latin littera, “letter” — true to the letter of the words. Its strict use survives best exactly here: correcting a phrase the listener might have taken figuratively."
+            "historicalEvolution": "From Latin \"littera\" (letter), meaning \"according to the letter\"; recorded in English from the sixteenth century, and used as an intensifier since at least the eighteenth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈlɪtərəli ˈɑn mi/",
-          "fastIpa": "/ˈlɪɾərəli ˈɑn mi/",
-          "carefulSpeakerGuide": "LITerally ON ME",
+          "slowIpa": "/ˈlɪtərəli ˈɑn ˈmi/",
+          "fastIpa": "/ˈlɪɾɚəli ɑn ˈmi/",
+          "carefulSpeakerGuide": "LIT-er-al-ly / on ME",
           "fastSpeechFeatures": [
-            "“literally” takes the American flap in the fluent run: /ˈlɪɾərəli/ — the correction itself is casual.",
-            "The fragment is two stress groups: the adverb, then the location it certifies."
+            "\"literally\": the t between vowels flaps and the following syllable is r-colored, [ˈlɪɾɚəli]; many speakers shorten it further to [ˈlɪtrəli].",
+            "\"on me\": \"on\" is unstressed and runs into \"me\"."
           ],
-          "intonationAndChunking": "LITerally ON ME ↘ — the punchline falls once, precisely.",
-          "keyDifference": "Careful delivery gives “literally” four deliberate syllables, savoring the correctness; fluent delivery flaps it — the precision is in the meaning, not the enunciation."
+          "intonationAndChunking": "LITerally / on ME ↘ — the stress on \"literally\" then a final focus on \"me\".",
+          "keyDifference": "Carefully, \"literally\" has four clear syllables with a t; fluently, it has a flap and often only three syllables."
         },
-        "naturalSpeechIpa": "/ˈlɪɾərəli ˈɑn mi/",
         "grammar": {
-          "structure": "Adverbial fragment: intensifier (Literally) + locative phrase (on me), repeating the previous predicate with the ambiguity removed. The clause it completes is the one just spoken.",
+          "structure": "A verbless fragment: adverb \"Literally\" + prepositional phrase \"on me\", elliptical for \"It was literally on me.\"",
           "points": [
             {
-              "label": "Fragment as disambiguation",
-              "excerpt": "Literally on me",
-              "explanation": "The fragment adds no new event — it re-reads the last one. By fronting “literally,” the speaker files a correction to her own sentence: construe the previous line at face value."
+              "label": "Ellipsis",
+              "excerpt": "Literally on me.",
+              "explanation": "Subject and verb (\"It was\") are left out because the previous line supplies them. Repeating just the key phrase with an adverb is a normal way to add a comment in conversation."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a mosquito sitting on a person's arm in the dark, lit by a phone flashlight, the joke made visible, night atmosphere, extreme close shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: close-up of a young woman's forearm in dim lamplight with a small squashed mosquito and a tiny red bite mark, her other hand hovering just above it; her face is out of focus in the background with a wry expression, warm low light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlɪɾɚəli ɑn ˈmi/"
       }
     },
     {
       "id": "11",
       "text": "Fine, you win.",
       "speaker": "主角",
-      "ipa": "/ˈfaɪn ju ˈwɪn/",
+      "ipa": "/ˈfaɪn | jə ˈwɪn/",
       "image": "rednote/betty-ep34/11.webp",
       "sourcePanels": [
         25,
@@ -692,64 +748,85 @@
       "analysis": {
         "translation": "行吧，你赢了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the standard American surrender formula. “Fine” concedes, “you win” signs the treaty; addressed to a mosquito, it grants the insect full diplomatic recognition.",
+          "status": "shared",
+          "explanation": "Yes — \"Fine, you win\" is the natural way to give up an argument or struggle with grudging acceptance, in American English and elsewhere.",
           "evidence": [
-            "“Fine, you win” is a fixed capitulation pair in American speech, from playgrounds to negotiations.",
-            "The present tense “win” treats the contest as decided at the moment of concession."
+            "\"Fine\" as an interjection signals reluctant agreement.",
+            "\"You win\" is the standard concession, said here to the mosquito."
           ]
         },
         "terms": [
           {
-            "term": "fine, you win",
-            "chinese": "行吧，你赢了（认输公式）",
-            "ipa": "/faɪn ju wɪn/",
-            "originalMeaning": "A two-part surrender: “fine” accepts the unacceptable, “you win” names the victor. The mosquito's prize is announced in the next lines: blood rights and her sleep schedule.",
+            "term": "fine",
+            "chinese": "行吧；好吧",
+            "ipa": "/faɪn/",
+            "originalMeaning": "As an interjection, a grudging \"all right\" said when you accept something you don't like; here she gives up the hunt.",
             "synonyms": [
-              "okay, you win",
-              "I give up",
-              "uncle (the old playground surrender word)"
+              "okay, fine",
+              "whatever",
+              "all right"
             ],
             "antonyms": [
-              "not over yet",
-              "rematch"
+              "no way",
+              "never"
             ],
             "examples": [
-              "She killed the flashlight. “Fine, you win.”",
-              "After the fourth alarm snooze, he told the morning, “Fine, you win.”"
+              "Fine, we'll watch your show, but I pick next time.",
+              "Fine, I'll call him myself."
             ],
-            "historicalEvolution": "Fine in the concessive sense comes from the adjective of quality via “that's fine” (acceptable); the surrender formula pairs it with the contest verb to close arguments in two beats."
+            "historicalEvolution": "From Old French \"fin\" (finished, perfect); the interjection of grudging acceptance is a modern conversational use."
+          },
+          {
+            "term": "you win",
+            "chinese": "你赢了；我认输",
+            "ipa": "/ju ˈwɪn/",
+            "originalMeaning": "A set phrase used to concede an argument or contest; here she admits the mosquito has beaten her.",
+            "synonyms": [
+              "I give up",
+              "I surrender",
+              "you've got me"
+            ],
+            "antonyms": [
+              "I win",
+              "game on"
+            ],
+            "examples": [
+              "Okay, you win, we'll get pizza.",
+              "You win, I'll admit the movie was better than the book."
+            ],
+            "historicalEvolution": "A straightforward use of \"win\" (Old English \"winnan\", to struggle); used as a concession formula in everyday disputes."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈfaɪn ju ˈwɪn/",
-          "fastIpa": "/ˈfaɪn ju ˈwɪn/",
+          "slowIpa": "/ˈfaɪn | ˈju ˈwɪn/",
+          "fastIpa": "/ˈfaɪn | jə ˈwɪn/",
           "carefulSpeakerGuide": "FINE / you WIN",
           "fastSpeechFeatures": [
-            "Two clipped beats, treaty-style; nothing reduces at a signing ceremony."
+            "\"Fine\": drawn out with a falling pitch, conveying resignation.",
+            "\"you\": weakens to [jə] before the stressed \"win\"."
           ],
-          "intonationAndChunking": "FINE ↘ / you WIN ↘ — concession, then coronation, both falling.",
-          "keyDifference": "Careful and fluent are identical — surrender formulas are minted coins, spent whole."
+          "intonationAndChunking": "FINE ↘ / you WIN ↘ — two falling groups; the focus is on \"win\".",
+          "keyDifference": "Carefully, \"you\" keeps its full [u]; in a resigned sigh it reduces to [jə], and \"fine\" is stretched out."
         },
-        "naturalSpeechIpa": "/ˈfaɪn ju ˈwɪn/",
         "grammar": {
-          "structure": "Two-part utterance: concessive interjection (Fine) + declarative clause (you win). Assembled from the caption chunks “Fine” + “you win” as she turns the flashlight off and lies back down.",
+          "structure": "Interjection \"Fine\" + main clause: subject \"you\" + intransitive verb \"win\".",
           "points": [
             {
-              "label": "Present-tense concession",
+              "label": "Simple present for a performative concession",
               "excerpt": "you win",
-              "explanation": "The simple present declares the result effective now. “You won” would report a finished match; “you win” performs the concession — saying it is the losing."
+              "explanation": "The simple present here declares the result at the moment of speaking, like a ruling. \"You won\" would describe a finished contest; \"you win\" concedes it right now."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a person in a dark bedroom switching off a phone flashlight and lying back down in surrender, night atmosphere, medium shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman flopping back onto her pillow at night with arms spread wide in surrender, eyes closed in exasperated defeat, a phone flashlight lying switched off beside her; dim bedroom lit by faint moonlight, overhead medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈfaɪn | jə ˈwɪn/"
       }
     },
     {
       "id": "12",
       "text": "Take my blood.",
       "speaker": "主角",
-      "ipa": "/ˈteɪk maɪ ˈblʌd/",
+      "ipa": "/teɪk mə ˈblʌd/",
       "image": "rednote/betty-ep34/12.webp",
       "sourcePanels": [
         27,
@@ -757,65 +834,68 @@
       ],
       "focus": "my blood",
       "analysis": {
-        "translation": "我的血你拿去喝吧。",
+        "translation": "我的血你拿去吧。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a natural mock-heroic offer. The imperative “take my blood” parodies the language of noble sacrifice (take my money, take my life) and spends it on a mosquito: the treaty terms are blood in exchange for sleep.",
+          "status": "shared",
+          "explanation": "Yes — \"Take my blood\" works naturally as a joking line of surrender to a mosquito; Americans might add \"Just\" (\"Just take my blood\") or say \"Go ahead, bite me.\"",
           "evidence": [
-            "“Take my X” is a productive American surrender-offer frame, sincere in dramas and comic here.",
-            "The offer is technically accurate — blood is precisely what the mosquito came for."
+            "\"Take my ___\" is a familiar surrender pattern (\"Take my money\").",
+            "The imperative addressed to the mosquito makes it a humorous offer, not an order.",
+            "Nothing regionally marked."
           ]
         },
         "terms": [
           {
-            "term": "take my blood",
-            "chinese": "拿我的血去吧（投降式献祭）",
-            "ipa": "/teɪk maɪ blʌd/",
-            "originalMeaning": "The victor's spoils, formally granted. Framing the bite as a tribute payment converts a defeat into a negotiated settlement — she is not being eaten; she is paying.",
+            "term": "take my ___",
+            "chinese": "拿走我的……吧",
+            "ipa": "/ˈteɪk maɪ/",
+            "originalMeaning": "An imperative used to give something up with resignation or exaggerated eagerness (\"Take my money!\"); here she offers her blood to the mosquito.",
             "synonyms": [
-              "have my blood",
-              "drink up (the taunt version)"
+              "help yourself to",
+              "have"
             ],
             "antonyms": [
-              "not a drop",
-              "fight for every inch"
+              "keep away from",
+              "hands off"
             ],
             "examples": [
-              "Take my blood — just let me sleep.",
-              "He told the parking meter, “Take my money,” and fed it four quarters."
+              "Fine, take my last fry, I'm full anyway.",
+              "A new phone with a week-long battery? Take my money."
             ],
-            "historicalEvolution": "The sacrificial offer frame descends from oath and prayer language (“take my life”); its modern comic use spends the grandeur on trivia, which is exactly this sentence's mechanism."
+            "historicalEvolution": "An ordinary imperative of \"take\" (late Old English, from Old Norse \"taka\"); \"Take my money\" became a popular joking formula online in the 2010s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈteɪk maɪ ˈblʌd/",
-          "fastIpa": "/ˈteɪk maɪ ˈblʌd/",
-          "carefulSpeakerGuide": "TAKE my BLOOD",
+          "slowIpa": "/ˈteɪk ˈmaɪ ˈblʌd/",
+          "fastIpa": "/teɪk mə ˈblʌd/",
+          "carefulSpeakerGuide": "take my BLOOD",
           "fastSpeechFeatures": [
-            "An offering in two beats; BLOOD is held a fraction — the tribute is named with ceremony."
+            "\"take my\": the k is unreleased before m, [teɪk̚].",
+            "\"my\": in casual speech it can weaken to [mə].",
+            "\"blood\": the vowel is [ʌ], as in \"cup\", not [u]."
           ],
-          "intonationAndChunking": "TAKE my BLOOD ↘ — the treaty term is pronounced and the matter is closed.",
-          "keyDifference": "Nothing reduces; mock ceremony enunciates its terms in both versions."
+          "intonationAndChunking": "take my BLOOD ↘ — one group; the focus is on \"blood\".",
+          "keyDifference": "Carefully, \"my\" keeps its full diphthong; in a resigned mutter it weakens to [mə] and only \"blood\" is stressed."
         },
-        "naturalSpeechIpa": "/ˈteɪk maɪ ˈblʌd/",
         "grammar": {
-          "structure": "Imperative: verb Take + possessive object phrase (my blood), addressed to the mosquito. Assembled from the caption chunks “Take my” + “blood.” The imperative grants what the mosquito was going to steal anyway — the grant is the dignity.",
+          "structure": "Imperative clause: verb \"Take\" + object \"my blood\", addressed to the mosquito.",
           "points": [
             {
-              "label": "Imperative of concession",
-              "excerpt": "Take my blood",
-              "explanation": "An imperative normally asserts the speaker's power; here it performs the opposite — permission for the inevitable. The grammar of command is borrowed to dress a surrender as a decision."
+              "label": "Imperative as an offer",
+              "excerpt": "Take my blood.",
+              "explanation": "The imperative here is an offer or permission, not an order, as in \"Take a seat\" or \"Have a cookie\". Its meaning comes from context, not from the verb form."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a person lying in bed in a dark room with one arm offered up in mock surrender to an unseen mosquito, night atmosphere, medium shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman lying in bed in the dark with one bare arm stretched out over the duvet in an offering gesture, eyes shut and face resigned; faint blue night light, overhead close-medium shot. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/teɪk mə ˈblʌd/"
       }
     },
     {
       "id": "13",
       "text": "Just let me sleep.",
       "speaker": "主角",
-      "ipa": "/ˈdʒʌs ˈlɛt mi ˈslip/",
+      "ipa": "/dʒəs ˈlɛmi ˈslip/",
       "image": "rednote/betty-ep34/13.webp",
       "sourcePanels": [
         29,
@@ -823,59 +903,64 @@
       ],
       "focus": "let me sleep",
       "analysis": {
-        "translation": "只求让我睡觉。",
+        "translation": "就让我睡觉吧。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the closing plea is plain, natural American English. “Just let me sleep” is the universal bargain of the exhausted: everything else is negotiable, sleep is the one demand. It is also the treaty's final clause — the video ends on it.",
+          "status": "shared",
+          "explanation": "Yes — \"Just let me sleep\" is a natural plea in American English and elsewhere; \"just\" softens it and adds weariness.",
           "evidence": [
-            "“Let me + verb” is the standard plea frame when someone (or something) is preventing you.",
-            "Sentence-initial “just” shrinks the demand to its minimum: not victory, not revenge — sleep."
+            "\"Let me\" + verb is the normal way to ask to be allowed to do something.",
+            "\"Just\" signals she asks for nothing more than this."
           ]
         },
         "terms": [
           {
             "term": "just let me",
-            "chinese": "就让我……吧（最低限度的恳求）",
-            "ipa": "/dʒʌst lɛt mi/",
-            "originalMeaning": "A minimal-demand formula: just + let me + the one thing. The minimizer is the rhetoric — after losing the war, she negotiates for the single concession that matters.",
+            "chinese": "就让我……吧",
+            "ipa": "/ˈdʒʌst ˈlɛt mi/",
+            "originalMeaning": "A plea asking only to be allowed to do one thing, with \"just\" meaning \"only\" or \"simply\"; here she begs the mosquito to leave her in peace.",
             "synonyms": [
-              "all I ask is sleep",
-              "let me sleep, that's all"
+              "please let me",
+              "can I just"
             ],
             "antonyms": [
-              "let me win",
-              "let me hunt it all night"
+              "don't let me"
             ],
             "examples": [
-              "Take my blood, just let me sleep — the treaty of 3 a.m.",
-              "He told the group chat, “Just let me sleep, we'll plan tomorrow.”"
+              "Just let me finish this email and I'll be right there.",
+              "Just let me know when you get home safe."
             ],
-            "historicalEvolution": "Let descends from Old English lætan, “to allow”; the plea frame “just let me…” pairs permission with minimization, a combination American speech reaches for whenever dignity and exhaustion negotiate."
+            "historicalEvolution": "\"Let\" (Old English \"lǣtan\", to allow) + object + bare verb is long established; \"just\" as a softener in requests is a modern conversational habit."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ˈdʒʌst ˈlɛt mi ˈslip/",
-          "fastIpa": "/ˈdʒʌs ˈlɛt mi ˈslip/",
-          "carefulSpeakerGuide": "Just LET me SLEEP",
+          "fastIpa": "/dʒəs ˈlɛmi ˈslip/",
+          "carefulSpeakerGuide": "JUST let me SLEEP",
           "fastSpeechFeatures": [
-            "“just” sheds its t in the fluent plea: /dʒʌs/.",
-            "SLEEP is lengthened — the word itself yawns."
+            "\"just let\": the t of \"just\" drops between s and l, [dʒəs ˈlɛt].",
+            "\"let me\": the t assimilates to m and nearly disappears, giving [ˈlɛmi] (\"lemme\").",
+            "\"sleep\": long vowel [i] with an unreleased p at the end."
           ],
-          "intonationAndChunking": "Just LET me SLEEP ↘ — the final fall of the episode is a head hitting the pillow.",
-          "keyDifference": "Careful delivery pleads word by word; fluent delivery clips “just” and lets SLEEP stretch — exhaustion edits better than any teacher."
+          "intonationAndChunking": "just let me SLEEP ↘ — one group; the focus is on \"sleep\", said with a tired fall.",
+          "keyDifference": "Carefully, \"just\" and \"let\" end in clear t's; fluently, they become \"jus' lemme\" and the line ends on a long, weary \"sleep\"."
         },
-        "naturalSpeechIpa": "/ˈdʒʌs ˈlɛt mi ˈslip/",
         "grammar": {
-          "structure": "Imperative plea: minimizer Just + let + object me + bare infinitive sleep. Assembled from the caption chunks “Just let me” + “sleep.” The sentence is the treaty's condition and the episode's last line.",
+          "structure": "Imperative clause: adverb \"Just\" + verb \"let\" + object \"me\" + bare infinitive \"sleep\".",
           "points": [
             {
-              "label": "Let-permission plea",
+              "label": "\"Let\" + object + bare infinitive",
               "excerpt": "let me sleep",
-              "explanation": "“Let me” asks the mosquito — now the room's governing power — for permission to do the most basic thing. The causative-permissive let is the grammar of the powerless, deployed with full comic awareness."
+              "explanation": "\"Let\" takes an object and a verb without \"to\": \"let me sleep\", not \"let me to sleep\". It means \"allow me to sleep\"."
+            },
+            {
+              "label": "Softening adverb",
+              "excerpt": "Just",
+              "explanation": "\"Just\" at the start of an imperative softens it and suggests she asks for nothing more, turning a command into a weary plea."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a person finally lying down to sleep in a dark bedroom, surrender complete, blanket pulled up, night atmosphere, medium shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: an exhausted young woman burrowed under her duvet at night with a pillow pressed over her ears, only her tired eyes visible; dark bedroom with faint moonlight through curtains, close-up at mattress level. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dʒəs ˈlɛmi ˈslip/"
       }
     }
   ]

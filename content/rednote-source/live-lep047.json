@@ -1,1183 +1,1455 @@
 {
- "id": "live-lep047",
- "source": "live",
- "title": "替我点餐？我自己来",
- "eyebrow": "Live English 身临其境学英语",
- "description": "猫咪餐厅里，黑白猫自作主张替灰猫点了三文鱼，灰猫礼貌而坚定地表示要自己点餐：先要多一分钟看菜单，再选了烤鸡，还问清了一份的分量。黑白猫认错改点，最后还拿「要我帮你点甜品吗」开玩笑。一集学会 order for myself、would you mind giving me another minute、be tempted to、portion、go with、switch to 等点餐与表达自主的句式。",
- "level": "B1–B2",
- "accent": "sky",
- "sourceUrl": "https://www.rednote.com/discovery/item/6af42d49000000002b004584?type=video&xsec_token=ABhtUZebTNpm1_kaS9S2xBTTCD_r4ZTi7VqcqgkX8u_4s=&xsec_source=pc_share",
- "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
- "sentences": [
-  {
-   "id": "01",
-   "text": "Are you two ready to order?",
-   "speaker": "服务员",
-   "ipa": "/ɑr jə tu ˈrɛdi tə ˈɔrdɚ/",
-   "image": "rednote/live-lep047/01.webp",
-   "sourcePanels": [
-    2
-   ],
-   "focus": "ready to order",
-   "analysis": {
-    "translation": "两位准备好点餐了吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — this is the standard American server opener at any sit-down restaurant.",
-     "evidence": [
-      "'You two' addresses a pair naturally — no need for 'both of you'.",
-      "The question is a gentle prompt, not pressure; the polite answer may be a request for more time, as the gray cat shows."
-     ]
-    },
-    "terms": [
-     {
-      "term": "ready to order",
-      "chinese": "准备好点餐了",
-      "ipa": "/ˈrɛdi tə ˈɔrdɚ/",
-      "originalMeaning": "Prepared to tell the server what one wants to eat; the state every server's visit checks for.",
-      "synonyms": [
-       "ready",
-       "set to order"
+  "id": "live-lep047",
+  "source": "live",
+  "title": "替我点餐？我自己来",
+  "eyebrow": "Live English 身临其境学英语",
+  "description": "猫咪餐厅里，黑白猫自作主张替灰猫点了三文鱼，灰猫礼貌而坚定地表示要自己点餐：先要多一分钟看菜单，再选了烤鸡，还问清了一份的分量。黑白猫认错改点，最后还拿「要我帮你点甜品吗」开玩笑。一集学会 order for myself、would you mind giving me another minute、be tempted to、portion、go with、switch to 等点餐与表达自主的句式。",
+  "level": "B1–B2",
+  "accent": "sky",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6af42d49000000002b004584?type=video&xsec_token=ABhtUZebTNpm1_kaS9S2xBTTCD_r4ZTi7VqcqgkX8u_4s=&xsec_source=pc_share",
+  "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
+  "sentences": [
+    {
+      "id": "01",
+      "text": "Are you two ready to order?",
+      "speaker": "服务员",
+      "ipa": "/ɚ jə ˈtu ˈrɛɾi ɾə ˈɔrdɚ/",
+      "image": "rednote/live-lep047/01.webp",
+      "sourcePanels": [
+        2
       ],
-      "antonyms": [
-       "still looking",
-       "not ready"
-      ],
-      "examples": [
-       "Are you two ready to order?",
-       "We're ready to order now."
-      ],
-      "historicalEvolution": "'Order' for food came from arranging items in a sequence (Latin 'ordo', a row) — you set your choices in a row for the kitchen."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɑr ju tu ˈrɛdi tə ˈɔrdɚ/",
-     "fastIpa": "/ɑr jə tu ˈrɛdi tə ˈɔrdɚ/",
-     "carefulSpeakerGuide": "Are you TWO / READ-y to ORD-er?",
-     "fastSpeechFeatures": [
-      "'you' lightens to /jə/ in fluent speech."
-     ],
-     "intonationAndChunking": "Are you two ready to ORder? ↗ — the server's standard check-in.",
-     "keyDifference": "Only 'you' reduces."
-    },
-    "naturalSpeechIpa": "/ɑr jə tu ˈrɛdi tə ˈɔrdɚ/",
-    "grammar": {
-     "structure": "A yes/no question with 'are' inverted: subject 'you two', adjective 'ready', and the infinitive 'to order'.",
-     "points": [
-      {
-       "label": "Adjective plus infinitive",
-       "excerpt": "ready to order",
-       "explanation": "'Ready to' names preparedness for the named act — the frame for 'ready to leave', 'ready to pay'."
+      "focus": "ready to order",
+      "analysis": {
+        "translation": "两位可以点餐了吗？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a standard server's question in American restaurants and elsewhere; very casual American servers also say \"Are you guys ready to order?\"",
+          "evidence": [
+            "\"ready to order\" is the fixed phrase servers use to start taking an order.",
+            "\"you two\" is a friendly, natural way to address a pair.",
+            "\"you guys\" is the more distinctly American casual alternative."
+          ]
+        },
+        "terms": [
+          {
+            "term": "ready to order",
+            "chinese": "准备好点餐",
+            "ipa": "/ˈrɛdi tu ˈɔrdər/",
+            "originalMeaning": "Having decided what to eat or drink and prepared to tell the server; the usual way a server opens the order.",
+            "synonyms": [
+              "ready",
+              "all set",
+              "good to order"
+            ],
+            "antonyms": [
+              "still deciding",
+              "need a few more minutes"
+            ],
+            "examples": [
+              "We're not quite ready to order yet. Could you give us a minute?",
+              "Let me know when you're ready to order."
+            ],
+            "historicalEvolution": "\"Order\" in the sense of requesting goods or food comes from the older sense \"command\", from Old French ordre; the restaurant phrase is modern and standard."
+          },
+          {
+            "term": "you two",
+            "chinese": "你们两位",
+            "ipa": "/ju ˈtu/",
+            "originalMeaning": "A way to address exactly two people together; here, the server addresses the pair at the table.",
+            "synonyms": [
+              "you both",
+              "you guys"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Are you two coming to the party on Saturday?",
+              "You two look like you've known each other forever."
+            ],
+            "historicalEvolution": "Pronoun + numeral apposition is long established in English; it fills the gap left by \"you\" having no separate plural form."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɑr ju ˈtu ˈrɛdi tu ˈɔrdər/",
+          "fastIpa": "/ɚ jə ˈtu ˈrɛɾi ɾə ˈɔrdɚ/",
+          "carefulSpeakerGuide": "are you TWO / READ-y to OR-der?",
+          "fastSpeechFeatures": [
+            "\"Are you\": weak forms [ɚ jə].",
+            "\"ready to\": the /d/ in \"ready\" is a flap, and \"to\" after a vowel flaps too: [ˈrɛɾi ɾə].",
+            "\"order\": General American [ˈɔrdɚ] with both /r/ sounds."
+          ],
+          "intonationAndChunking": "Are you TWO ↗ / ready to ORder? ↗ — a yes/no question rising at the end; the focus is ORder.",
+          "keyDifference": "Careful speech gives \"are\", \"you\" and \"to\" full vowels; fluent speech says \"er-yuh TWO RED-ee-duh ORder\"."
+        },
+        "grammar": {
+          "structure": "Yes/no question: \"Are\" + subject \"you two\" + adjective \"ready\" + to-infinitive \"to order\".",
+          "points": [
+            {
+              "label": "Adjective + to-infinitive",
+              "excerpt": "ready to order",
+              "explanation": "The infinitive says what they are ready for; it is the standard pattern after \"ready\"."
+            },
+            {
+              "label": "Pronoun + numeral in apposition",
+              "excerpt": "you two",
+              "explanation": "The numeral makes clear that \"you\" is plural and means both people at the table."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a smiling waiter with a notepad standing beside a small restaurant table where two young men sit with open menus; cozy bistro interior, warm natural light from a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɚ jə ˈtu ˈrɛɾi ɾə ˈɔrdɚ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a cat waiter with a notepad asking two cat diners at a restaurant table if they are ready to order, cozy restaurant light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "02",
-   "text": "He'll have the grilled salmon, and I'll have the same.",
-   "speaker": "黑白猫",
-   "ipa": "/hil hæv ðə ɡrɪld ˈsæmən ən aɪl hæv ðə seɪm/",
-   "image": "rednote/live-lep047/02.webp",
-   "sourcePanels": [
-    4,
-    5
-   ],
-   "focus": "grilled salmon",
-   "analysis": {
-    "translation": "他要烤三文鱼，我也来一份一样的。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'He'll have...' is the standard American formula for ordering on someone else's behalf, and 'I'll have the same' is its everyday twin. The burned-in caption splits the sentence across two panels, the second starting lowercase [sic].",
-     "evidence": [
-      "Ordering for a companion is normal when invited; the episode's point is that he was not invited to.",
-      "'Have' in restaurant English means 'order and eat', not possess."
-     ]
-    },
-    "terms": [
-     {
-      "term": "grilled salmon",
-      "chinese": "烤三文鱼",
-      "ipa": "/ɡrɪld ˈsæmən/",
-      "originalMeaning": "Salmon cooked on a grill; a default order at American restaurants.",
-      "synonyms": [
-       "grilled fish",
-       "the salmon"
+    {
+      "id": "02",
+      "text": "He'll have the grilled salmon, and I'll have the same.",
+      "speaker": "黑白猫",
+      "ipa": "/hɪl hæv ðə ˈɡrɪl ˈsæmən ən aɪl hæv ðə ˈseɪm/",
+      "image": "rednote/live-lep047/02.webp",
+      "sourcePanels": [
+        4,
+        5
       ],
-      "antonyms": [],
-      "examples": [
-       "He'll have the grilled salmon.",
-       "The grilled salmon comes with vegetables."
-      ],
-      "historicalEvolution": "'Salmon' is from Latin 'salmo' — the silent l in pronunciation is a spelling restoration most speakers ignore in speech."
-     },
-     {
-      "term": "have the same",
-      "chinese": "来一份一样的",
-      "ipa": "/hæv ðə seɪm/",
-      "originalMeaning": "To order the identical dish as someone else.",
-      "synonyms": [
-       "the same for me",
-       "I'll have what she's having"
-      ],
-      "antonyms": [
-       "something different"
-      ],
-      "examples": [
-       "And I'll have the same.",
-       "Two burgers, and he'll have the same."
-      ],
-      "historicalEvolution": "The formula is so standard that 'I'll have what she's having' became a film-famous line (When Harry Met Sally, 1989)."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/hil hæv ðə ɡrɪld ˈsæmən ənd aɪl hæv ðə seɪm/",
-     "fastIpa": "/hil hæv ðə ɡrɪld ˈsæmən ən aɪl hæv ðə seɪm/",
-     "carefulSpeakerGuide": "He'll HAVE / the GRILLED SAL-mon, / and I'll have the SAME",
-     "fastSpeechFeatures": [
-      "'and' reduces to /ən/ between the two orders."
-     ],
-     "intonationAndChunking": "He'll have the grilled SALmon, / and I'll have the SAME ↘ — both orders placed in one breath.",
-     "keyDifference": "Only 'and' shrinks."
-    },
-    "naturalSpeechIpa": "/hil hæv ðə ɡrɪld ˈsæmən ən aɪl hæv ðə seɪm/",
-    "grammar": {
-     "structure": "Two coordinated clauses with volitional 'will': 'He'll have X' and 'I'll have the same', the second's object anaphoric.",
-     "points": [
-      {
-       "label": "Ordering 'have'",
-       "excerpt": "He'll have the grilled salmon",
-       "explanation": "Restaurant 'have' means 'order and be served' — 'I'll have the soup' is a decision, not a statement about possession."
+      "focus": "grilled salmon",
+      "analysis": {
+        "translation": "他要烤三文鱼，我也要一样的。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural ordering language in American English and elsewhere; \"He'll have… I'll have the same\" is the standard way to order for two.",
+          "evidence": [
+            "\"will have\" (\"He'll have\", \"I'll have\") is the usual ordering verb in restaurants.",
+            "\"I'll have the same\" is the common way to repeat someone else's order.",
+            "\"grilled salmon\" is everyday menu vocabulary."
+          ]
+        },
+        "terms": [
+          {
+            "term": "I'll have",
+            "chinese": "我要（点餐用语）",
+            "ipa": "/aɪl ˈhæv/",
+            "originalMeaning": "The standard way to order food or drink in a restaurant; with \"he'll have\" it orders for someone else.",
+            "synonyms": [
+              "I'll take",
+              "I'll get",
+              "I'd like"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'll have the burger, medium rare.",
+              "She'll have an iced tea, and I'll have a lemonade."
+            ],
+            "historicalEvolution": "\"Have\" meaning eat or drink dates back centuries; \"I'll have…\" as an ordering formula is standard in modern English."
+          },
+          {
+            "term": "grilled salmon",
+            "chinese": "烤三文鱼",
+            "ipa": "/ˈɡrɪld ˈsæmən/",
+            "originalMeaning": "Salmon cooked over direct heat on a grill; a common menu item. Note that the \"l\" in \"salmon\" is silent.",
+            "synonyms": [
+              "broiled salmon",
+              "seared salmon"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The grilled salmon comes with rice and a side salad.",
+              "We made grilled salmon with lemon and dill for dinner."
+            ],
+            "historicalEvolution": "\"Salmon\" comes from Old French saumon, from Latin salmo; the silent \"l\" was added to the spelling later to match Latin. \"Grill\" comes from French gril \"gridiron\"."
+          },
+          {
+            "term": "the same",
+            "chinese": "一样的",
+            "ipa": "/ðə ˈseɪm/",
+            "originalMeaning": "Identical to what was just mentioned; in ordering, \"the same\" means the same dish as the person before.",
+            "synonyms": [
+              "the same thing",
+              "ditto"
+            ],
+            "antonyms": [
+              "something different"
+            ],
+            "examples": [
+              "\"I'll have the pancakes.\" \"Make that two, I'll have the same.\"",
+              "She ordered a latte, and I got the same."
+            ],
+            "historicalEvolution": "\"Same\" comes from Old Norse samr; used with \"the\" as a pronoun since Middle English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/hil ˈhæv ðə ˈɡrɪld ˈsæmən | ənd aɪl ˈhæv ðə ˈseɪm/",
+          "fastIpa": "/hɪl hæv ðə ˈɡrɪl ˈsæmən ən aɪl hæv ðə ˈseɪm/",
+          "carefulSpeakerGuide": "he'll have the GRILLED SAL-mon / and I'LL have the SAME",
+          "fastSpeechFeatures": [
+            "\"He'll\": often shortened to [hɪl].",
+            "\"grilled salmon\": the /d/ drops between /l/ and /s/: [ˈɡrɪl ˈsæmən].",
+            "\"salmon\": silent \"l\", [ˈsæmən].",
+            "\"and\": weak form [ən]."
+          ],
+          "intonationAndChunking": "He'll have the grilled SALmon, ↗ / and I'll have the SAME. ↘ — the first clause stays open, and the second falls on SAME.",
+          "keyDifference": "Careful speech pronounces the /d/ in \"grilled\" and a full \"and\"; fluent speech says \"GRILL SAMmon un\"."
+        },
+        "grammar": {
+          "structure": "Two coordinated main clauses: \"He'll have the grilled salmon\" + \"and\" + \"I'll have the same\".",
+          "points": [
+            {
+              "label": "\"Will have\" for ordering",
+              "excerpt": "He'll have the grilled salmon",
+              "explanation": "\"Will\" + \"have\" is the conventional way to state an order. Using \"he'll\" means the speaker is ordering on his friend's behalf."
+            },
+            {
+              "label": "Pro-form \"the same\"",
+              "excerpt": "I'll have the same",
+              "explanation": "\"The same\" stands for \"the grilled salmon\" and avoids repeating it."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a cozy restaurant: one young man confidently points at a menu and speaks to the waiter while his friend across the table raises a hand as if about to object; warm window light, waiter holding a notepad. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hɪl hæv ðə ˈɡrɪl ˈsæmən ən aɪl hæv ðə ˈseɪm/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a black-and-white cat confidently ordering for his gray cat companion at a restaurant table while the waiter writes, cozy light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "03",
-   "text": "Actually, would you mind giving me another minute?",
-   "speaker": "灰猫",
-   "ipa": "/ˈæktʃəli wʊdʒə maɪnd ˈɡɪvɪŋ mi əˈnʌðɚ ˈmɪnɪt/",
-   "image": "rednote/live-lep047/03.webp",
-   "sourcePanels": [
-    7,
-    8
-   ],
-   "focus": "another minute",
-   "analysis": {
-    "translation": "其实，我还想再看一下，能再给我一点时间吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Would you mind giving me another minute?' is the model polite American request for more menu time. The burned-in caption splits it across two panels, the second starting lowercase [sic].",
-     "evidence": [
-      "'Would you mind' plus the -ing form is the softest standard request frame.",
-      "'Another minute' means one more short while — not a literal sixty seconds."
-     ]
-    },
-    "terms": [
-     {
-      "term": "another minute",
-      "chinese": "再一小会儿、再一点时间",
-      "ipa": "/əˈnʌðɚ ˈmɪnɪt/",
-      "originalMeaning": "A little more time, conventionally 'a minute' regardless of the actual seconds.",
-      "synonyms": [
-       "a bit more time",
-       "another moment"
+    {
+      "id": "03",
+      "text": "Actually, would you mind giving me another minute?",
+      "speaker": "灰猫",
+      "ipa": "/ˈækʃəli wʊdʒə ˈmaɪn ˈɡɪvɪŋ mi əˈnʌðɚ ˈmɪnɪt/",
+      "image": "rednote/live-lep047/03.webp",
+      "sourcePanels": [
+        7,
+        8
       ],
-      "antonyms": [],
-      "examples": [
-       "Would you mind giving me another minute?",
-       "Give me another minute to decide."
-      ],
-      "historicalEvolution": "'Minute' is from Latin 'minuta' (a small part — of an hour); its use for any short wait is centuries old."
-     },
-     {
-      "term": "would you mind",
-      "chinese": "你介意……吗、能请你……吗",
-      "ipa": "/wʊd ju maɪnd/",
-      "originalMeaning": "A polite request frame: 'Would you mind doing...?' asks permission while requesting the act.",
-      "synonyms": [
-       "could I ask you to",
-       "is it okay if"
-      ],
-      "antonyms": [],
-      "examples": [
-       "Would you mind giving me another minute?",
-       "Would you mind closing the window?"
-      ],
-      "historicalEvolution": "'Mind' in the sense 'object to' is Old English 'mynd' (memory, thought) turned toward caring about a thing."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈæktʃuəli wʊd ju maɪnd ˈɡɪvɪŋ mi əˈnʌðɚ ˈmɪnɪt/",
-     "fastIpa": "/ˈæktʃəli wʊdʒə maɪnd ˈɡɪvɪŋ mi əˈnʌðɚ ˈmɪnɪt/",
-     "carefulSpeakerGuide": "AC-tu-al-ly, / would you MIND / GIV-ing me an-OTH-er MIN-ute?",
-     "fastSpeechFeatures": [
-      "'would you' fuses toward /wʊdʒə/; 'actually' compresses to /ˈæktʃəli/."
-     ],
-     "intonationAndChunking": "Actually, would you mind giving me another MINute? ↗ — a boundary, politely drawn.",
-     "keyDifference": "Fluent delivery fuses the request frame; the ask itself stays complete."
-    },
-    "naturalSpeechIpa": "/ˈæktʃəli wʊdʒə maɪnd ˈɡɪvɪŋ mi əˈnʌðɚ ˈmɪnɪt/",
-    "grammar": {
-     "structure": "A polite request: 'would you mind' plus the gerund phrase 'giving me another minute', opened by the softener 'Actually'.",
-     "points": [
-      {
-       "label": "'Would you mind' plus -ing",
-       "excerpt": "mind giving me",
-       "explanation": "After 'mind', the verb must be the -ing form — 'mind giving', never 'mind to give' or 'mind give'."
-      },
-      {
-       "label": "Softening 'actually'",
-       "excerpt": "Actually, would you mind",
-       "explanation": "Sentence-initial 'actually' here gently corrects the situation — 'in fact, I am not ready' — without confrontation."
+      "focus": "another minute",
+      "analysis": {
+        "translation": "等一下，能再给我一分钟吗？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — polite and natural everywhere; in a casual American restaurant people also say \"Could I get another minute?\" or \"Can I have a sec?\"",
+          "evidence": [
+            "\"Actually,\" at the start politely signals a correction to what was just said.",
+            "\"would you mind + -ing\" is a courteous request form.",
+            "\"another minute\" is the usual phrase for asking for more time with a menu."
+          ]
+        },
+        "terms": [
+          {
+            "term": "would you mind",
+            "chinese": "你介意……吗；能不能……",
+            "ipa": "/wʊd ju ˈmaɪnd/",
+            "originalMeaning": "A polite way to ask someone to do something, followed by a verb in -ing; here, asking the server to wait.",
+            "synonyms": [
+              "could you",
+              "would it be OK if you"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Would you mind closing the window? It's freezing.",
+              "Would you mind sending me the slides after the meeting?"
+            ],
+            "historicalEvolution": "\"Mind\" meaning object to or be bothered by developed from \"mind\" as \"pay attention to\"; the polite \"Would you mind…?\" formula is long established."
+          },
+          {
+            "term": "another minute",
+            "chinese": "再一分钟；再一会儿",
+            "ipa": "/əˈnʌðər ˈmɪnɪt/",
+            "originalMeaning": "A little more time, not literally sixty seconds; here, more time to read the menu.",
+            "synonyms": [
+              "a few more minutes",
+              "a little more time",
+              "another sec"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can you give me another minute? I'm almost done.",
+              "We just need another minute to decide."
+            ],
+            "historicalEvolution": "\"Minute\" comes from Medieval Latin minuta \"small part\"; its loose use for a short time is long standing."
+          },
+          {
+            "term": "actually",
+            "chinese": "其实；等等（用于纠正或改口）",
+            "ipa": "/ˈæktʃuəli/",
+            "originalMeaning": "A discourse marker that introduces a correction, contrast, or change of mind politely; here, it stops the other person's order.",
+            "synonyms": [
+              "in fact",
+              "wait",
+              "hang on"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Actually, I think the meeting is at four, not three.",
+              "Actually, can I change my order to a salad?"
+            ],
+            "historicalEvolution": "From \"actual\", from Late Latin actualis \"active, practical\"; its use as a softening conversational marker grew in the twentieth century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈæktʃuəli | wʊd ju ˈmaɪnd ˈɡɪvɪŋ mi əˈnʌðər ˈmɪnɪt/",
+          "fastIpa": "/ˈækʃəli wʊdʒə ˈmaɪn ˈɡɪvɪŋ mi əˈnʌðɚ ˈmɪnɪt/",
+          "carefulSpeakerGuide": "AC-tu-al-ly / would you MIND GIV-ing me an-OTH-er MIN-ute?",
+          "fastSpeechFeatures": [
+            "\"Actually\": shortened to three syllables, often [ˈækʃəli].",
+            "\"would you\": /d/ + /j/ merge into [dʒ]: [wʊdʒə].",
+            "\"mind giving\": the /d/ drops before /ɡ/: [ˈmaɪn ˈɡɪvɪŋ]."
+          ],
+          "intonationAndChunking": "ACtually, ↗ / would you MIND giving me another MINute? ↗ — a short rise on \"Actually\", then a polite rise at the end; focus on MINute.",
+          "keyDifference": "Careful speech says \"AC-tu-al-ly\" and \"would you\" separately; fluent speech says \"AK-shuh-lee, WUH-juh MIND\"."
+        },
+        "grammar": {
+          "structure": "Discourse marker \"Actually,\" + yes/no question: \"would\" + subject \"you\" + \"mind\" + gerund clause \"giving me another minute\".",
+          "points": [
+            {
+              "label": "\"Would you mind\" + gerund",
+              "excerpt": "would you mind giving",
+              "explanation": "\"Mind\" takes an -ing form, not a to-infinitive (\"mind to give\" is wrong). Literally it asks whether the server objects, so \"No, not at all\" would mean yes."
+            },
+            {
+              "label": "Sentence adverb as a discourse marker",
+              "excerpt": "Actually,",
+              "explanation": "Placed first, it signals that the speaker is correcting the previous order without sounding rude."
+            },
+            {
+              "label": "Double-object verb",
+              "excerpt": "giving me another minute",
+              "explanation": "\"Give\" takes the person (\"me\") and then the thing (\"another minute\") with no preposition."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot at a restaurant table: a young man politely raises one finger toward a waiter while keeping his eyes on an open menu, his friend looking surprised across the table; warm window light, cozy bistro setting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈækʃəli wʊdʒə ˈmaɪn ˈɡɪvɪŋ mi əˈnʌðɚ ˈmɪnɪt/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a gray cat at a restaurant table raising a paw politely to ask the waiter for another minute with the menu, cozy light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "04",
-   "text": "Of course.",
-   "speaker": "服务员",
-   "ipa": "/əv kɔrs/",
-   "image": "rednote/live-lep047/04.webp",
-   "sourcePanels": [
-    9
-   ],
-   "focus": "Of course",
-   "analysis": {
-    "translation": "当然可以。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the server's 'Of course' grants the extra minute as a matter of routine hospitality.",
-     "evidence": [
-      "It costs the server nothing and reassures the guest — the hospitality formula at work.",
-      "Its warmth contrasts with the black-and-white cat's presumption."
-     ]
-    },
-    "terms": [
-     {
-      "term": "of course",
-      "chinese": "当然、没问题",
-      "ipa": "/əv kɔrs/",
-      "originalMeaning": "A set phrase granting a request as obviously reasonable.",
-      "synonyms": [
-       "certainly",
-       "absolutely"
+    {
+      "id": "04",
+      "text": "Of course.",
+      "speaker": "服务员",
+      "ipa": "/əˈkɔrs/",
+      "image": "rednote/live-lep047/04.webp",
+      "sourcePanels": [
+        9
       ],
-      "antonyms": [
-       "of course not"
-      ],
-      "examples": [
-       "Would you mind...? — Of course.",
-       "Of course, take your time."
-      ],
-      "historicalEvolution": "Originally 'of the ordinary course of things' — what follows the normal course is granted without thought."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/əv kɔrs/",
-     "fastIpa": "/əv kɔrs/",
-     "carefulSpeakerGuide": "Of COURSE",
-     "fastSpeechFeatures": [
-      "A smiling fall — no hesitation."
-     ],
-     "intonationAndChunking": "Of COURSE ↘ — granted, gladly.",
-     "keyDifference": "No reduction; the formula is already minimal."
-    },
-    "naturalSpeechIpa": "/əv kɔrs/",
-    "grammar": {
-     "structure": "A prepositional phrase functioning as a complete grant.",
-     "points": [
-      {
-       "label": "Formulaic grant",
-       "excerpt": "Of course.",
-       "explanation": "The missing clause — 'I don't mind at all' — is the hospitality the phrase performs."
+      "focus": "Of course",
+      "analysis": {
+        "translation": "当然可以。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a standard polite yes in all varieties of English; a server might also say \"Sure, take your time.\"",
+          "evidence": [
+            "\"Of course\" grants a request warmly and politely.",
+            "Nothing about it is regionally marked."
+          ]
+        },
+        "terms": [
+          {
+            "term": "of course",
+            "chinese": "当然",
+            "ipa": "/əv ˈkɔrs/",
+            "originalMeaning": "Used to say yes politely and readily to a request; here, the server agrees to wait.",
+            "synonyms": [
+              "sure",
+              "certainly",
+              "no problem"
+            ],
+            "antonyms": [],
+            "examples": [
+              "\"Can I bring my dog?\" \"Of course.\"",
+              "\"Do you mind if I call you later?\" \"Of course not.\""
+            ],
+            "historicalEvolution": "From \"of course\" meaning \"in the ordinary course of things\", recorded since the 1500s; the sense \"certainly, naturally\" followed."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/əv ˈkɔrs/",
+          "fastIpa": "/əˈkɔrs/",
+          "carefulSpeakerGuide": "of COURSE.",
+          "fastSpeechFeatures": [
+            "\"of\": the /v/ often drops before /k/: [əˈkɔrs]."
+          ],
+          "intonationAndChunking": "of COURSE. ↘ — one fall on COURSE.",
+          "keyDifference": "Careful speech keeps the /v/ of \"of\"; fluent speech says \"uh-COURSE\"."
+        },
+        "grammar": {
+          "structure": "Fixed prepositional phrase used as a complete reply.",
+          "points": [
+            {
+              "label": "Fixed expression",
+              "excerpt": "Of course",
+              "explanation": "It replaces a full answer like \"Of course I can give you another minute\"."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a friendly waiter smiling and closing his notepad beside a restaurant table where a young man studies a menu; warm window light, cozy bistro interior. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈkɔrs/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a cat waiter smiling and nodding graciously at a restaurant table, cozy light, close-up, no text or logos."
-   }
-  },
-  {
-   "id": "05",
-   "text": "I'll come back in a minute.",
-   "speaker": "服务员",
-   "ipa": "/aɪl kʌm bæk ɪn ə ˈmɪnɪt/",
-   "image": "rednote/live-lep047/05.webp",
-   "sourcePanels": [
-    10
-   ],
-   "focus": "come back",
-   "analysis": {
-    "translation": "我一会儿再过来。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'I'll come back in a minute' is the server's standard exit line when a table needs time.",
-     "evidence": [
-      "'In a minute' means shortly, not in sixty measured seconds.",
-      "The promise manages the table's rhythm: no hovering, no abandonment."
-     ]
-    },
-    "terms": [
-     {
-      "term": "come back",
-      "chinese": "回来、再过来",
-      "ipa": "/kʌm bæk/",
-      "originalMeaning": "To return to a place or person after leaving.",
-      "synonyms": [
-       "return",
-       "be back"
+    {
+      "id": "05",
+      "text": "I'll come back in a minute.",
+      "speaker": "服务员",
+      "ipa": "/aɪl kʌm ˈbækɪnə ˈmɪnɪt/",
+      "image": "rednote/live-lep047/05.webp",
+      "sourcePanels": [
+        10
       ],
-      "antonyms": [
-       "leave for good"
-      ],
-      "examples": [
-       "I'll come back in a minute.",
-       "Come back when you're ready to order."
-      ],
-      "historicalEvolution": "One of the oldest phrasal patterns in English — motion verb plus return adverb."
-     },
-     {
-      "term": "in a minute",
-      "chinese": "一会儿、马上",
-      "ipa": "/ɪn ə ˈmɪnɪt/",
-      "originalMeaning": "In a very short time; a conventional near-future, not a timed promise.",
-      "synonyms": [
-       "in a moment",
-       "shortly"
-      ],
-      "antonyms": [
-       "in an hour",
-       "much later"
-      ],
-      "examples": [
-       "I'll come back in a minute.",
-       "The soup will be out in a minute."
-      ],
-      "historicalEvolution": "'Minute' from Latin 'minuta' (small part); the vague-time use is as old as clocks in taverns."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪl kʌm bæk ɪn ə ˈmɪnɪt/",
-     "fastIpa": "/aɪl kʌm bæk ɪn ə ˈmɪnɪt/",
-     "carefulSpeakerGuide": "I'll COME BACK / in a MIN-ute",
-     "fastSpeechFeatures": [
-      "A light, departing rhythm — she is already turning away."
-     ],
-     "intonationAndChunking": "I'll come back in a MINute ↘ — the table is given its space.",
-     "keyDifference": "No notable reduction."
-    },
-    "naturalSpeechIpa": "/aɪl kʌm bæk ɪn ə ˈmɪnɪt/",
-    "grammar": {
-     "structure": "Future 'will' contracted, the phrasal verb 'come back', and the near-future time phrase 'in a minute'.",
-     "points": [
-      {
-       "label": "'In' plus short span for near future",
-       "excerpt": "in a minute",
-       "explanation": "'In five minutes', 'in a moment' — the preposition schedules the return without precision."
+      "focus": "come back",
+      "analysis": {
+        "translation": "我一会儿再过来。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural and common everywhere; American servers also often say \"I'll give you a few minutes\" or \"I'll be right back.\"",
+          "evidence": [
+            "\"come back\" is the usual verb for a server returning to a table.",
+            "\"in a minute\" means shortly, not after exactly one minute."
+          ]
+        },
+        "terms": [
+          {
+            "term": "come back",
+            "chinese": "回来；再过来",
+            "ipa": "/ˌkʌm ˈbæk/",
+            "originalMeaning": "To return to a place or person; here, the server will return to the table.",
+            "synonyms": [
+              "return",
+              "be back",
+              "check back"
+            ],
+            "antonyms": [
+              "leave",
+              "go away"
+            ],
+            "examples": [
+              "I'll come back for my jacket after lunch.",
+              "Can you come back tomorrow? The manager is out today."
+            ],
+            "historicalEvolution": "A combination of \"come\" (Old English cuman) and \"back\"; used for returning since Middle English."
+          },
+          {
+            "term": "in a minute",
+            "chinese": "一会儿；马上",
+            "ipa": "/ɪn ə ˈmɪnɪt/",
+            "originalMeaning": "Very soon, after a short time from now; not literally one minute.",
+            "synonyms": [
+              "shortly",
+              "in a moment",
+              "in a sec"
+            ],
+            "antonyms": [
+              "much later"
+            ],
+            "examples": [
+              "I'll call you back in a minute. I'm driving.",
+              "Dinner will be ready in a minute."
+            ],
+            "historicalEvolution": "\"In\" + a period of time meaning \"after that much time from now\" is long established; \"minute\" comes from Medieval Latin minuta."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪl ˌkʌm ˈbæk ɪn ə ˈmɪnɪt/",
+          "fastIpa": "/aɪl kʌm ˈbækɪnə ˈmɪnɪt/",
+          "carefulSpeakerGuide": "i'll come BACK / in a MIN-ute",
+          "fastSpeechFeatures": [
+            "\"back in a\": the /k/ links into \"in\" and the article: [ˈbækɪnə].",
+            "\"minute\": the final /t/ is often unreleased or a glottal stop."
+          ],
+          "intonationAndChunking": "I'll come BACK / in a MINute. ↘ — two light stresses, with the final fall on MINute.",
+          "keyDifference": "Careful speech separates \"back in a\"; fluent speech runs it into \"BACK-in-uh\"."
+        },
+        "grammar": {
+          "structure": "Main clause: subject \"I\" + \"'ll\" + phrasal verb \"come back\" + time adverbial \"in a minute\".",
+          "points": [
+            {
+              "label": "\"Will\" for a promise or offer",
+              "excerpt": "I'll come back",
+              "explanation": "\"Will\" here is a spontaneous promise to the customer, decided on the spot."
+            },
+            {
+              "label": "\"In\" + time for the future",
+              "excerpt": "in a minute",
+              "explanation": "\"In\" + a time span means after that time from now; \"after a minute\" would sound odd for the future."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a waiter turning away from a restaurant table with a reassuring smile and a small wave, two young men at the table with menus; warm window light, softly blurred bistro background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪl kʌm ˈbækɪnə ˈmɪnɪt/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a cat waiter stepping away from a restaurant table with a smile, promising to return shortly, cozy light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "06",
-   "text": "I assumed you'd want the salmon again.",
-   "speaker": "黑白猫",
-   "ipa": "/aɪ əˈsumd jud wɑnt ðə ˈsæmən əˈɡɛn/",
-   "image": "rednote/live-lep047/06.webp",
-   "sourcePanels": [
-    12
-   ],
-   "focus": "assumed",
-   "analysis": {
-    "translation": "我以为你还想点三文鱼呢。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'I assumed...' is the standard American confession of an unexamined guess, and 'again' supplies his evidence: she had it last time.",
-     "evidence": [
-      "The past tense 'assumed' already half-apologizes — the assumption is over.",
-      "Habit ('again') is a weak basis for ordering for someone, which is the episode's point."
-     ]
-    },
-    "terms": [
-     {
-      "term": "assumed",
-      "chinese": "以为、想当然地认为",
-      "ipa": "/əˈsumd/",
-      "originalMeaning": "Took something for granted without checking; here, that her taste would repeat itself.",
-      "synonyms": [
-       "figured",
-       "took for granted"
+    {
+      "id": "06",
+      "text": "I assumed you'd want the salmon again.",
+      "speaker": "黑白猫",
+      "ipa": "/aɪ əˈsumd jəd ˈwɑn ðə ˈsæmən əˈɡɛn/",
+      "image": "rednote/live-lep047/06.webp",
+      "sourcePanels": [
+        12
       ],
-      "antonyms": [
-       "asked",
-       "checked"
-      ],
-      "examples": [
-       "I assumed you'd want the salmon again.",
-       "Don't assume — ask her."
-      ],
-      "historicalEvolution": "From Latin 'assumere' (to take to oneself) — an assumption is a conclusion taken without earning it."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪ əˈsumd jud wɑnt ðə ˈsæmən əˈɡɛn/",
-     "fastIpa": "/aɪ əˈsumd jud wɑnt ðə ˈsæmən əˈɡɛn/",
-     "carefulSpeakerGuide": "I as-SUMED / you'd WANT the SAL-mon a-GAIN",
-     "fastSpeechFeatures": [
-      "'you'd' is one quick syllable inside the explanation."
-     ],
-     "intonationAndChunking": "I assumed you'd want the salmon aGAIN ↘ — the excuse, half apology.",
-     "keyDifference": "No strong reduction; explanations are delivered whole."
-    },
-    "naturalSpeechIpa": "/aɪ əˈsumd jud wɑnt ðə ˈsæmən əˈɡɛn/",
-    "grammar": {
-     "structure": "Past-tense main clause 'I assumed' plus the embedded clause 'you'd want the salmon again' with 'that' omitted.",
-     "points": [
-      {
-       "label": "Embedded clause after 'assumed'",
-       "excerpt": "assumed you'd want",
-       "explanation": "The thing assumed is a full clause; 'that' is dropped in speech as usual."
+      "focus": "assumed",
+      "analysis": {
+        "translation": "我以为你还会想吃三文鱼呢。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural and neutral in all varieties of English.",
+          "evidence": [
+            "\"I assumed\" is the normal verb for believing something without checking.",
+            "\"you'd want\" correctly backshifts \"you'll want\" into the past.",
+            "\"again\" implies he has ordered the salmon before."
+          ]
+        },
+        "terms": [
+          {
+            "term": "assume",
+            "chinese": "以为；想当然地认为",
+            "ipa": "/əˈsum/",
+            "originalMeaning": "To believe something is true without checking or proof; here, the speaker took his friend's choice for granted.",
+            "synonyms": [
+              "take for granted",
+              "presume",
+              "figure"
+            ],
+            "antonyms": [
+              "check",
+              "ask"
+            ],
+            "examples": [
+              "I assumed the store would be open on Sunday, but it wasn't.",
+              "Don't assume everyone knows the plan. Send an email."
+            ],
+            "historicalEvolution": "From Latin assumere \"to take up\"; in English from the 1400s, first meaning take on or adopt, with the sense \"suppose to be true\" by the 1500s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪ əˈsumd jud ˈwɑnt ðə ˈsæmən əˈɡɛn/",
+          "fastIpa": "/aɪ əˈsumd jəd ˈwɑn ðə ˈsæmən əˈɡɛn/",
+          "carefulSpeakerGuide": "i as-SUMED / you'd WANT the SAL-mon a-GAIN",
+          "fastSpeechFeatures": [
+            "\"you'd\": weak form [jəd].",
+            "\"want the\": the /t/ drops before /ð/: [ˈwɑn ðə].",
+            "\"assumed\": General American [əˈsumd], without the /j/ of British [əˈsjuːmd]."
+          ],
+          "intonationAndChunking": "I asSUMED ↗ / you'd want the SALmon aGAIN. ↘ — the focus is SALmon, with a fall on aGAIN.",
+          "keyDifference": "Careful speech pronounces the /t/ in \"want\"; fluent speech says \"WAN-thuh\" and weakens \"you'd\"."
+        },
+        "grammar": {
+          "structure": "Main clause \"I assumed\" + object content clause (with \"that\" omitted) \"you'd want the salmon again\".",
+          "points": [
+            {
+              "label": "Content clause with \"that\" omitted",
+              "excerpt": "I assumed you'd want",
+              "explanation": "\"That\" is commonly left out after verbs of thinking in speech; including it would sound more formal."
+            },
+            {
+              "label": "\"Would\" as future-in-the-past",
+              "excerpt": "you'd want",
+              "explanation": "\"You'd\" = \"you would\": the backshifted form of \"you'll want\", describing what he expected at that earlier moment."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young man at a restaurant table shrugging apologetically with open palms toward his friend, who sits with a closed menu and a mildly unimpressed expression; warm window light, cozy bistro. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ əˈsumd jəd ˈwɑn ðə ˈsæmən əˈɡɛn/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a black-and-white cat explaining himself sheepishly to a gray cat at a restaurant table, cozy light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "07",
-   "text": "I was just trying to save you some time.",
-   "speaker": "黑白猫",
-   "ipa": "/aɪ wəz dʒəs ˈtraɪɪŋ tə seɪv jə sʌm taɪm/",
-   "image": "rednote/live-lep047/07.webp",
-   "sourcePanels": [
-    14
-   ],
-   "focus": "save you some time",
-   "analysis": {
-    "translation": "我就是想帮你省点时间。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'I was just trying to...' is the standard American good-intention defense, and 'save you some time' is its classic beneficiary.",
-     "evidence": [
-      "'Just' minimizes the fault by shrinking the motive to kindness.",
-      "The past continuous 'was trying' presents the intention as ongoing background, not a single grab."
-     ]
-    },
-    "terms": [
-     {
-      "term": "save you some time",
-      "chinese": "帮你省点时间",
-      "ipa": "/seɪv ju sʌm taɪm/",
-      "originalMeaning": "To spare someone effort or waiting by doing something efficiently on their behalf.",
-      "synonyms": [
-       "save you the trouble",
-       "speed things up for you"
+    {
+      "id": "07",
+      "text": "I was just trying to save you some time.",
+      "speaker": "黑白猫",
+      "ipa": "/aɪ wəz dʒʌs ˈtraɪɪn tə ˈseɪv jə səm ˈtaɪm/",
+      "image": "rednote/live-lep047/07.webp",
+      "sourcePanels": [
+        14
       ],
-      "antonyms": [
-       "waste your time"
-      ],
-      "examples": [
-       "I was just trying to save you some time.",
-       "This shortcut will save you some time."
-      ],
-      "historicalEvolution": "'Save' came through French from Latin 'salvare' (to make safe) — saving time treats minutes as things kept safe."
-     },
-     {
-      "term": "trying to help",
-      "chinese": "想帮忙",
-      "ipa": "/ˈtraɪɪŋ tə hɛlp/",
-      "originalMeaning": "Attempting to be useful; the classic motive offered after an unwelcome intervention. (See the full turn: 'I know you were trying to help.')",
-      "synonyms": [
-       "trying to be helpful",
-       "meaning well"
-      ],
-      "antonyms": [
-       "trying to control"
-      ],
-      "examples": [
-       "I was just trying to help.",
-       "She means well — she's trying to help."
-      ],
-      "historicalEvolution": "'Try' came through French from Latin 'tritare' (to thresh, test) — trying began as testing a thing out."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪ wəz dʒʌst ˈtraɪɪŋ tə seɪv ju sʌm taɪm/",
-     "fastIpa": "/aɪ wəz dʒəs ˈtraɪɪŋ tə seɪv jə sʌm taɪm/",
-     "carefulSpeakerGuide": "I was JUST TRY-ing / to SAVE you some TIME",
-     "fastSpeechFeatures": [
-      "'just' trims to /dʒəs/ and 'you' to /jə/ in fluent speech."
-     ],
-     "intonationAndChunking": "I was just trying to save you some TIME ↘ — the kind motive, presented for the defense.",
-     "keyDifference": "Fluent delivery lightens the small words around the intention."
-    },
-    "naturalSpeechIpa": "/aɪ wəz dʒəs ˈtraɪɪŋ tə seɪv jə sʌm taɪm/",
-    "grammar": {
-     "structure": "Past continuous 'was trying' plus the infinitive phrase 'to save you some time' — intention plus its intended benefit.",
-     "points": [
-      {
-       "label": "Continuous for background intention",
-       "excerpt": "was just trying to save",
-       "explanation": "The continuous backgrounds the motive across the whole ordering moment, softening it from a decision into a drift."
+      "focus": "save you some time",
+      "analysis": {
+        "translation": "我只是想帮你省点时间。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural and neutral everywhere; a typical defensive explanation.",
+          "evidence": [
+            "\"I was just trying to…\" is the common way to explain good intentions after a misstep.",
+            "\"save you some time\" is a standard collocation."
+          ]
+        },
+        "terms": [
+          {
+            "term": "save someone time",
+            "chinese": "帮某人节省时间",
+            "ipa": "/ˈseɪv ˌsʌmwʌn ˈtaɪm/",
+            "originalMeaning": "To spare someone the time or effort something would take; here, sparing his friend the work of choosing.",
+            "synonyms": [
+              "spare someone the trouble",
+              "speed things up for someone"
+            ],
+            "antonyms": [
+              "waste someone's time"
+            ],
+            "examples": [
+              "I printed the forms in advance to save you some time.",
+              "Booking online will save you a lot of time at the airport."
+            ],
+            "historicalEvolution": "\"Save\" comes from Old French sauver \"rescue, keep safe\"; the sense of not spending time or money developed in the 1500s and 1600s."
+          },
+          {
+            "term": "just trying to",
+            "chinese": "只是想要……",
+            "ipa": "/ˈdʒʌst ˈtraɪɪŋ tu/",
+            "originalMeaning": "A phrase that downplays your action as well-meant, often to defend yourself; here, he defends ordering for his friend.",
+            "synonyms": [
+              "only trying to",
+              "merely trying to"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Sorry, I was just trying to help.",
+              "Relax, I'm just trying to make conversation."
+            ],
+            "historicalEvolution": "\"Just\" meaning only or merely is recorded since the 1600s; its defensive use with \"trying to\" is a regular modern pattern."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪ wəz ˈdʒʌst ˈtraɪɪŋ tu ˈseɪv ju səm ˈtaɪm/",
+          "fastIpa": "/aɪ wəz dʒʌs ˈtraɪɪn tə ˈseɪv jə səm ˈtaɪm/",
+          "carefulSpeakerGuide": "i was JUST TRY-ing to SAVE you some TIME",
+          "fastSpeechFeatures": [
+            "\"just trying\": the /t/ of \"just\" drops before another consonant: [dʒʌs ˈtraɪɪn].",
+            "\"to\" and \"you\": weak forms [tə] and [jə].",
+            "\"some\": weak form [səm]."
+          ],
+          "intonationAndChunking": "I was JUST trying to save you some TIME. ↘ — stress on JUST to show innocent intent, with the final fall on TIME.",
+          "keyDifference": "Careful speech says each function word fully; fluent speech compresses \"trying to save you\" into \"TRY-in-tuh SAVE-yuh\"."
+        },
+        "grammar": {
+          "structure": "Main clause: subject \"I\" + past progressive \"was trying\" + to-infinitive \"to save you some time\" (ditransitive verb with two objects).",
+          "points": [
+            {
+              "label": "Past progressive for intention",
+              "excerpt": "I was just trying",
+              "explanation": "The progressive presents the action as an ongoing attempt, focusing on his intention rather than the result. \"Just\" minimizes it."
+            },
+            {
+              "label": "Double-object verb",
+              "excerpt": "save you some time",
+              "explanation": "\"Save\" takes the person (\"you\") and then the thing saved (\"some time\") with no preposition."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-medium shot of a young man at a restaurant table with a hand on his chest, explaining earnestly to his friend across the table, who listens with arms folded; warm window light, menus on the table. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ wəz dʒʌs ˈtraɪɪn tə ˈseɪv jə səm ˈtaɪm/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a black-and-white cat spreading his paws earnestly to explain his good intentions at a restaurant table, cozy light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "08",
-   "text": "I know you were trying to help, but I'd rather order for myself.",
-   "speaker": "灰猫",
-   "ipa": "/aɪ noʊ jə wɚ ˈtraɪɪŋ tə hɛlp bət aɪd ˈræðɚ ˈɔrdɚ fɚ maɪˈsɛlf/",
-   "image": "rednote/live-lep047/08.webp",
-   "sourcePanels": [
-    16,
-    17
-   ],
-   "focus": "order for myself",
-   "analysis": {
-    "translation": "我知道你是想帮忙，不过我还是想自己点。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — this is the model American boundary sentence: gratitude first ('I know you were trying to help'), then the preference ('I'd rather order for myself'). The burned-in caption splits it across two panels, the second starting lowercase [sic].",
-     "evidence": [
-      "'Order for myself' — not 'order by myself' — is the correct preposition: ordering on one's own behalf.",
-      "'I'd rather' states a preference without anger, which is why the friendship survives the correction."
-     ]
-    },
-    "terms": [
-     {
-      "term": "order for myself",
-      "chinese": "自己点（餐）、亲自点",
-      "ipa": "/ˈɔrdɚ fɔr maɪˈsɛlf/",
-      "originalMeaning": "To choose and order one's own food rather than letting someone else decide.",
-      "synonyms": [
-       "order my own",
-       "choose for myself"
+    {
+      "id": "08",
+      "text": "I know you were trying to help, but I'd rather order for myself.",
+      "speaker": "灰猫",
+      "ipa": "/aɪ ˈnoʊ jə wɚ ˈtraɪɪn tə ˈhɛlp bət aɪd ˈræðɚ ˈɔrdɚ fɚ maɪˈsɛlf/",
+      "image": "rednote/live-lep047/08.webp",
+      "sourcePanels": [
+        16,
+        17
       ],
-      "antonyms": [
-       "have someone order for me"
-      ],
-      "examples": [
-       "I'd rather order for myself.",
-       "Let her order for herself."
-      ],
-      "historicalEvolution": "The reflexive 'myself' stresses the self as beneficiary — 'for myself' means 'on my own behalf'."
-     },
-     {
-      "term": "trying to help",
-      "chinese": "想帮忙、出于好意",
-      "ipa": "/ˈtraɪɪŋ tə hɛlp/",
-      "originalMeaning": "Making an effort to be useful; acknowledging it concedes the motive while rejecting the act.",
-      "synonyms": [
-       "meaning well",
-       "trying to be helpful"
-      ],
-      "antonyms": [
-       "trying to take over"
-      ],
-      "examples": [
-       "I know you were trying to help.",
-       "He was only trying to help."
-      ],
-      "historicalEvolution": "'Help' is Old English 'helpan' — one of the language's core social verbs since before the Norman Conquest."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪ noʊ ju wɚ ˈtraɪɪŋ tə hɛlp bʌt aɪd ˈræðɚ ˈɔrdɚ fɔr maɪˈsɛlf/",
-     "fastIpa": "/aɪ noʊ jə wɚ ˈtraɪɪŋ tə hɛlp bət aɪd ˈræðɚ ˈɔrdɚ fɚ maɪˈsɛlf/",
-     "carefulSpeakerGuide": "I KNOW / you were TRY-ing to HELP, / but I'd RATH-er / ORD-er for my-SELF",
-     "fastSpeechFeatures": [
-      "'but' and 'for' lighten in fluent speech; 'myself' takes the final stress."
-     ],
-     "intonationAndChunking": "I know you were trying to HELP, / but I'd rather order for mySELF ↘ — the boundary, kindly and firmly set.",
-     "keyDifference": "Fluent delivery shrinks the connectors; the boundary words stay full."
-    },
-    "naturalSpeechIpa": "/aɪ noʊ jə wɚ ˈtraɪɪŋ tə hɛlp bət aɪd ˈræðɚ ˈɔrdɚ fɚ maɪˈsɛlf/",
-    "grammar": {
-     "structure": "A concessive main clause 'I know you were trying to help' plus a contrast clause with 'would rather' and the base verb 'order'.",
-     "points": [
-      {
-       "label": "Concession before boundary",
-       "excerpt": "I know you were trying to help, but",
-       "explanation": "Granting the motive first ('I know') is what makes the 'but' clause land as preference rather than attack."
-      },
-      {
-       "label": "'Would rather' plus base verb",
-       "excerpt": "I'd rather order",
-       "explanation": "The preference frame takes the bare verb — 'rather order', not 'rather to order'."
+      "focus": "order for myself",
+      "analysis": {
+        "translation": "我知道你是好心，但我更想自己点。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, polite, and firm in all varieties of English; a good model for disagreeing without sounding rude.",
+          "evidence": [
+            "\"I know you were trying to help, but…\" acknowledges good intentions before objecting.",
+            "\"I'd rather\" is a soft, common way to state a preference.",
+            "\"order for myself\" clearly means make my own choice."
+          ]
+        },
+        "terms": [
+          {
+            "term": "would rather",
+            "chinese": "宁愿；更想",
+            "ipa": "/wʊd ˈræðər/",
+            "originalMeaning": "Prefer to do one thing rather than another, followed by a bare verb; here, he prefers to choose his own food.",
+            "synonyms": [
+              "prefer to",
+              "would sooner"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'd rather stay in tonight. I'm exhausted.",
+              "Would you rather walk or take the bus?"
+            ],
+            "historicalEvolution": "\"Rather\" comes from Old English hrathor \"sooner, earlier\"; \"would rather\" for preference is recorded from the 1500s."
+          },
+          {
+            "term": "order for oneself",
+            "chinese": "自己点餐",
+            "ipa": "/ˈɔrdər fɔr wʌnˈsɛlf/",
+            "originalMeaning": "To place your own order instead of having someone else choose; here, he wants to choose his own dish.",
+            "synonyms": [
+              "choose for oneself",
+              "make one's own order"
+            ],
+            "antonyms": [
+              "order for someone else"
+            ],
+            "examples": [
+              "My little brother finally wants to order for himself at restaurants.",
+              "Thanks, but I'd like to order for myself."
+            ],
+            "historicalEvolution": "A regular combination of \"order\" and \"for\" + reflexive pronoun, where \"for oneself\" means without help."
+          },
+          {
+            "term": "I know …, but",
+            "chinese": "我知道……，但是……",
+            "ipa": "/aɪ ˈnoʊ … bʌt/",
+            "originalMeaning": "A pattern for acknowledging someone's point or intention before disagreeing, which softens the objection.",
+            "synonyms": [
+              "I get that …, but",
+              "I appreciate …, but"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I know it's late, but can we talk for five minutes?",
+              "I know you mean well, but I need to figure this out myself."
+            ],
+            "historicalEvolution": "A regular concessive pattern in conversational English; no special history."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪ ˈnoʊ ju wɜr ˈtraɪɪŋ tu ˈhɛlp | bʌt aɪd ˈræðər ˈɔrdər fɔr maɪˈsɛlf/",
+          "fastIpa": "/aɪ ˈnoʊ jə wɚ ˈtraɪɪn tə ˈhɛlp bət aɪd ˈræðɚ ˈɔrdɚ fɚ maɪˈsɛlf/",
+          "carefulSpeakerGuide": "i KNOW you were TRY-ing to HELP / but I'D RATH-er OR-der for my-SELF",
+          "fastSpeechFeatures": [
+            "\"you were\": weak forms [jə wɚ].",
+            "\"but\": weak form [bət].",
+            "\"for myself\": \"for\" reduces to [fɚ], with stress on SELF."
+          ],
+          "intonationAndChunking": "I KNOW you were trying to HELP, ↗ / but I'd RATHer order for mySELF. ↘ — the first chunk rises to signal more is coming; the main fall is on mySELF, the contrast with his friend ordering.",
+          "keyDifference": "Careful speech gives \"you were\", \"but\" and \"for\" full vowels; fluent speech reduces them and lets RATHer and SELF carry the stress."
+        },
+        "grammar": {
+          "structure": "Two main clauses joined by \"but\": \"I know (that) you were trying to help\" (with a content clause) + \"I'd rather order for myself\".",
+          "points": [
+            {
+              "label": "Concession + \"but\"",
+              "excerpt": "I know you were trying to help, but",
+              "explanation": "The first clause grants the other person's point; \"but\" then turns to the speaker's real position. This order makes the objection sound fair."
+            },
+            {
+              "label": "\"Would rather\" + bare infinitive",
+              "excerpt": "I'd rather order",
+              "explanation": "\"Would rather\" takes a bare verb, not \"to order\". It states a preference more softly than \"I want to\"."
+            },
+            {
+              "label": "Reflexive pronoun for independence",
+              "excerpt": "for myself",
+              "explanation": "\"For myself\" means on my own behalf and by my own choice, stressing his independence."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young man at a restaurant table holding up a menu with a calm, firm smile while his friend across the table listens with a sheepish expression; warm window light, cozy bistro. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈnoʊ jə wɚ ˈtraɪɪn tə ˈhɛlp bət aɪd ˈræðɚ ˈɔrdɚ fɚ maɪˈsɛlf/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a gray cat speaking calmly and firmly to a black-and-white cat at a restaurant table, holding her own menu, cozy light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "09",
-   "text": "You're right. I should've asked what you wanted.",
-   "speaker": "黑白猫",
-   "ipa": "/jɚ raɪt aɪ ˈʃʊdəv æskt wʌt jə ˈwɑntɪd/",
-   "image": "rednote/live-lep047/09.webp",
-   "sourcePanels": [
-    19,
-    20
-   ],
-   "focus": "should've asked",
-   "analysis": {
-    "translation": "你说得对。我应该先问你想吃什么。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'You're right' plus 'I should've asked' is the complete American apology pattern: concede, then name the better action.",
-     "evidence": [
-      "'Should've' (should have) judges his own past behavior — the grammar of regret.",
-      "The embedded question 'what you wanted' backshifts 'want' to match the past frame."
-     ]
-    },
-    "terms": [
-     {
-      "term": "should've asked",
-      "chinese": "应该先问的",
-      "ipa": "/ˈʃʊdəv æskt/",
-      "originalMeaning": "Should have asked: the better action that was not taken, used in apologies and regrets.",
-      "synonyms": [
-       "ought to have asked",
-       "should have checked"
+    {
+      "id": "09",
+      "text": "You're right. I should've asked what you wanted.",
+      "speaker": "黑白猫",
+      "ipa": "/jɚ ˈraɪt aɪ ˈʃʊɾə ˈæst wʌtʃə ˈwɑnɪd/",
+      "image": "rednote/live-lep047/09.webp",
+      "sourcePanels": [
+        19,
+        20
       ],
-      "antonyms": [
-       "shouldn't have assumed"
-      ],
-      "examples": [
-       "I should've asked what you wanted.",
-       "You should've asked first."
-      ],
-      "historicalEvolution": "'Should' is the old past of 'shall' (Old English 'sceal' — owing); 'should have' turned that debt toward the past."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/jɔr raɪt aɪ ˈʃʊdəv æskt wʌt ju ˈwɑntɪd/",
-     "fastIpa": "/jɚ raɪt aɪ ˈʃʊdəv æskt wʌt jə ˈwɑntɪd/",
-     "carefulSpeakerGuide": "You're RIGHT. / I SHOULD've ASKED / what you WANT-ed",
-     "fastSpeechFeatures": [
-      "'should've' is a single light beat before 'asked'.",
-      "'you're' and 'you' lighten in fluent speech."
-     ],
-     "intonationAndChunking": "You're RIGHT. I should've asked what you WANTed ↘ — a clean apology.",
-     "keyDifference": "Fluent delivery compresses the modals; the concession stays clear."
-    },
-    "naturalSpeechIpa": "/jɚ raɪt aɪ ˈʃʊdəv æskt wʌt jə ˈwɑntɪd/",
-    "grammar": {
-     "structure": "Concession sentence plus 'should have' with the past participle 'asked' and an embedded question in backshifted past.",
-     "points": [
-      {
-       "label": "Regret with 'should have'",
-       "excerpt": "should've asked",
-       "explanation": "'Should have' plus a participle grades a past action as wrong — the standard apology grammar."
-      },
-      {
-       "label": "Backshifted embedded question",
-       "excerpt": "what you wanted",
-       "explanation": "Inside a past frame, 'want' becomes 'wanted' and the question takes statement order — no 'did you want'."
+      "focus": "should've asked",
+      "analysis": {
+        "translation": "你说得对。我应该先问问你想吃什么的。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural and neutral everywhere; a clean, sincere apology.",
+          "evidence": [
+            "\"You're right\" concedes the point quickly and graciously.",
+            "\"I should've asked\" is the standard way to admit a past mistake.",
+            "\"what you wanted\" keeps statement word order inside the embedded question, as English requires."
+          ]
+        },
+        "terms": [
+          {
+            "term": "should have asked",
+            "chinese": "本该问一下的",
+            "ipa": "/ˈʃʊd əv ˈæskt/",
+            "originalMeaning": "Says that asking would have been the right thing to do but didn't happen; a common way to admit a mistake. In speech it is usually \"should've\".",
+            "synonyms": [
+              "ought to have asked"
+            ],
+            "antonyms": [
+              "shouldn't have assumed"
+            ],
+            "examples": [
+              "I should have asked before borrowing your car.",
+              "You should've asked for directions. We've been driving in circles."
+            ],
+            "historicalEvolution": "\"Should\" is the past form of Old English sculan \"owe, be obliged\"; \"should have\" + past participle for unfulfilled past obligation is long established."
+          },
+          {
+            "term": "you're right",
+            "chinese": "你说得对",
+            "ipa": "/jʊr ˈraɪt/",
+            "originalMeaning": "Used to agree that someone is correct, often while admitting your own mistake.",
+            "synonyms": [
+              "fair enough",
+              "good point",
+              "I stand corrected"
+            ],
+            "antonyms": [
+              "you're wrong"
+            ],
+            "examples": [
+              "You're right, the store does close at nine.",
+              "You're right. I was out of line."
+            ],
+            "historicalEvolution": "\"Right\" in the sense of correct comes from Old English riht \"straight, just\"; the phrase is ordinary modern usage."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/jʊr ˈraɪt | aɪ ˈʃʊd əv ˈæskt wʌt ju ˈwɑntɪd/",
+          "fastIpa": "/jɚ ˈraɪt aɪ ˈʃʊɾə ˈæst wʌtʃə ˈwɑnɪd/",
+          "carefulSpeakerGuide": "you're RIGHT. / i SHOULD'VE ASKED / what you WANT-ed",
+          "fastSpeechFeatures": [
+            "\"should've\": the /d/ flaps and \"have\" reduces to [ə] before a consonant: [ˈʃʊɾə].",
+            "\"asked\": the /k/ usually drops: [æst].",
+            "\"what you\": /t/ + /j/ merge into [tʃ]: [wʌtʃə].",
+            "\"wanted\": the /t/ after /n/ drops: [ˈwɑnɪd]."
+          ],
+          "intonationAndChunking": "You're RIGHT. ↘ / I should've ASKED ↗ / what you WANTed. ↘ — two sentences; the second has its main stress on ASKED.",
+          "keyDifference": "Careful speech says \"should have asked what you wanted\"; fluent speech says \"SHOULD-uh AST whatchuh WAN-id\"."
+        },
+        "grammar": {
+          "structure": "Two sentences: (1) \"You're right.\" (subject + be + adjective); (2) \"I should've asked\" + embedded wh-clause \"what you wanted\" as the object.",
+          "points": [
+            {
+              "label": "Modal perfect: should have + past participle",
+              "excerpt": "should've asked",
+              "explanation": "It expresses a past action that was the right thing to do but didn't happen, here an apology. \"I should ask\" would be about now or the future."
+            },
+            {
+              "label": "Embedded question with statement word order",
+              "excerpt": "what you wanted",
+              "explanation": "Inside another clause, a wh-question uses normal order (\"what you wanted\", not \"what did you want\"). The past tense follows \"asked\"."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young man at a restaurant table nodding apologetically with a hand raised in concession toward his friend, who smiles slightly while looking at the menu; warm window light, cozy bistro. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jɚ ˈraɪt aɪ ˈʃʊɾə ˈæst wʌtʃə ˈwɑnɪd/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a black-and-white cat nodding in honest apology across a restaurant table, cozy light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "10",
-   "text": "I'm tempted to try the roast chicken this time.",
-   "speaker": "灰猫",
-   "ipa": "/aɪm ˈtɛmptɪd tə traɪ ðə roʊst ˈtʃɪkɪn ðɪs taɪm/",
-   "image": "rednote/live-lep047/10.webp",
-   "sourcePanels": [
-    22
-   ],
-   "focus": "tempted to try",
-   "analysis": {
-    "translation": "我这次有点想试试烤鸡。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'I'm tempted to...' is the standard American way to voice a leaning without committing, perfect at a menu. The episode's menus print 'Roasted Chicken' while the spoken line says 'roast chicken' — both forms circulate, the spoken one here.",
-     "evidence": [
-      "'This time' marks the break from her usual salmon — the whole episode in two words.",
-      "'Tempted' admits the pull of the untried option while the decision is still soft."
-     ]
-    },
-    "terms": [
-     {
-      "term": "tempted to try",
-      "chinese": "有点想试试、被吸引想尝尝",
-      "ipa": "/ˈtɛmptɪd tə traɪ/",
-      "originalMeaning": "Feeling drawn to attempt or taste something new; 'be tempted to' voices an inclination.",
-      "synonyms": [
-       "thinking of trying",
-       "leaning toward trying"
+    {
+      "id": "10",
+      "text": "I'm tempted to try the roast chicken this time.",
+      "speaker": "灰猫",
+      "ipa": "/aɪm ˈtɛmtɪd tə ˈtraɪ ðə ˈroʊs ˈtʃɪkən ðɪs ˈtaɪm/",
+      "image": "rednote/live-lep047/10.webp",
+      "sourcePanels": [
+        22
       ],
-      "antonyms": [
-       "not interested in trying"
-      ],
-      "examples": [
-       "I'm tempted to try the roast chicken this time.",
-       "She was tempted to try the special."
-      ],
-      "historicalEvolution": "'Tempt' is from Latin 'temptare' (to test, try) — being tempted began as being put to the test."
-     },
-     {
-      "term": "this time",
-      "chinese": "这次",
-      "ipa": "/ðɪs taɪm/",
-      "originalMeaning": "On this occasion, in contrast with previous ones.",
-      "synonyms": [
-       "this once",
-       "today"
-      ],
-      "antonyms": [
-       "as usual",
-       "last time"
-      ],
-      "examples": [
-       "I'll try the chicken this time.",
-       "This time, I'm ordering for myself."
-      ],
-      "historicalEvolution": "The contrastive use of 'this time' — against an implied 'last time' — is as old as the phrase."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪm ˈtɛmptɪd tə traɪ ðə roʊst ˈtʃɪkɪn ðɪs taɪm/",
-     "fastIpa": "/aɪm ˈtɛmptɪd tə traɪ ðə roʊst ˈtʃɪkɪn ðɪs taɪm/",
-     "carefulSpeakerGuide": "I'm TEMPT-ed / to TRY the roast CHICK-en / this TIME",
-     "fastSpeechFeatures": [
-      "A musing, unhurried rhythm — the pleasure of choosing for herself."
-     ],
-     "intonationAndChunking": "I'm tempted to try the roast chicken this TIME ↘ — her own choice, savored.",
-     "keyDifference": "No notable reduction."
-    },
-    "naturalSpeechIpa": "/aɪm ˈtɛmptɪd tə traɪ ðə roʊst ˈtʃɪkɪn ðɪs taɪm/",
-    "grammar": {
-     "structure": "Subject plus 'am tempted' (adjectival passive) plus the infinitive 'to try' and its object, closed by the contrastive 'this time'.",
-     "points": [
-      {
-       "label": "'Be tempted to'",
-       "excerpt": "I'm tempted to try",
-       "explanation": "The construction voices inclination without decision — weaker than 'I'll try', stronger than 'maybe'."
+      "focus": "tempted to try",
+      "analysis": {
+        "translation": "这次我有点想试试烤鸡。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; \"I'm tempted to try…\" is a common way to say you are leaning toward something new. American menus say both \"roast chicken\" and \"roasted chicken.\"",
+          "evidence": [
+            "\"I'm tempted to\" expresses a strong but not final inclination.",
+            "\"this time\" contrasts with what he usually orders.",
+            "\"roast chicken\" is standard; \"roasted chicken\" is also common on US menus."
+          ]
+        },
+        "terms": [
+          {
+            "term": "be tempted to",
+            "chinese": "很想……；忍不住想……",
+            "ipa": "/bi ˈtɛmptɪd tu/",
+            "originalMeaning": "To feel a strong wish to do something, often something you aren't sure you should do; here, he is leaning toward trying a new dish.",
+            "synonyms": [
+              "be inclined to",
+              "feel like",
+              "be leaning toward"
+            ],
+            "antonyms": [
+              "be reluctant to"
+            ],
+            "examples": [
+              "I'm tempted to skip the gym and order pizza.",
+              "She was tempted to quit, but she stuck with it."
+            ],
+            "historicalEvolution": "\"Tempt\" comes from Latin temptare \"to test, try\"; in English from the 1200s, first in the religious sense of enticing to sin, later of any attraction."
+          },
+          {
+            "term": "roast chicken",
+            "chinese": "烤鸡",
+            "ipa": "/ˈroʊst ˈtʃɪkən/",
+            "originalMeaning": "A whole or half chicken cooked in an oven; a classic restaurant and home dish.",
+            "synonyms": [
+              "roasted chicken",
+              "rotisserie chicken"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We had roast chicken and vegetables for Sunday dinner.",
+              "I grabbed a roast chicken from the grocery store on the way home."
+            ],
+            "historicalEvolution": "\"Roast\" comes from Old French rostir; using \"roast\" as an adjective (roast beef, roast chicken) is long established."
+          },
+          {
+            "term": "this time",
+            "chinese": "这次",
+            "ipa": "/ðɪs ˈtaɪm/",
+            "originalMeaning": "On this occasion, as opposed to earlier ones; here, it contrasts with his usual salmon.",
+            "synonyms": [
+              "for once",
+              "on this occasion"
+            ],
+            "antonyms": [
+              "as usual",
+              "every time"
+            ],
+            "examples": [
+              "I'll pay this time. You got it last week.",
+              "This time, let's leave early and beat the traffic."
+            ],
+            "historicalEvolution": "An ordinary combination of \"this\" and \"time\" in its sense of occasion."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪm ˈtɛmptɪd tu ˈtraɪ ðə ˈroʊst ˈtʃɪkən ðɪs ˈtaɪm/",
+          "fastIpa": "/aɪm ˈtɛmtɪd tə ˈtraɪ ðə ˈroʊs ˈtʃɪkən ðɪs ˈtaɪm/",
+          "carefulSpeakerGuide": "i'm TEMPT-ed to TRY the ROAST CHICK-en / this TIME",
+          "fastSpeechFeatures": [
+            "\"tempted\": the /p/ between /m/ and /t/ is usually dropped: [ˈtɛmtɪd].",
+            "\"roast chicken\": the /t/ drops between /s/ and /tʃ/: [ˈroʊs ˈtʃɪkən].",
+            "\"to\": weak form [tə]."
+          ],
+          "intonationAndChunking": "I'm TEMPted to try the ROAST CHICKen ↗ / this TIME. ↘ — main focus on ROAST CHICKen, then a fall on TIME.",
+          "keyDifference": "Careful speech pronounces the /p/ in \"tempted\" and the /t/ in \"roast\"; fluent speech drops both."
+        },
+        "grammar": {
+          "structure": "Main clause: subject \"I\" + \"'m\" + participial adjective \"tempted\" + to-infinitive \"to try the roast chicken\" + time adverbial \"this time\".",
+          "points": [
+            {
+              "label": "Adjective + to-infinitive",
+              "excerpt": "I'm tempted to try",
+              "explanation": "\"Tempted\" (a past participle used as an adjective) takes a to-infinitive for the action desired. It sounds less decided than \"I'll try\"."
+            },
+            {
+              "label": "Time adverbial for contrast",
+              "excerpt": "this time",
+              "explanation": "Placed at the end, it implies a contrast with previous visits."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-medium shot of a young man at a restaurant table pointing to a menu item with a thoughtful, intrigued expression, while a server passes behind carrying a plate of golden roast chicken; warm window light, cozy bistro. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪm ˈtɛmtɪd tə ˈtraɪ ðə ˈroʊs ˈtʃɪkən ðɪs ˈtaɪm/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a gray cat studying a restaurant menu with interest, one paw hovering over the roast chicken, cozy light, medium shot, no readable text or logos."
-   }
-  },
-  {
-   "id": "11",
-   "text": "How big is the portion?",
-   "speaker": "灰猫",
-   "ipa": "/haʊ bɪɡ ɪz ðə ˈpɔrʃən/",
-   "image": "rednote/live-lep047/11.webp",
-   "sourcePanels": [
-    24
-   ],
-   "focus": "portion",
-   "analysis": {
-    "translation": "这道菜一份有多大？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — asking about portion size before ordering is a standard American restaurant question, and 'portion' is the exact word for it.",
-     "evidence": [
-      "The question is practical: half a chicken is a lot for one cat.",
-      "'How big' is the natural size question — not 'how much is the portion' (which would ask price)."
-     ]
-    },
-    "terms": [
-     {
-      "term": "portion",
-      "chinese": "（食物的）一份、分量",
-      "ipa": "/ˈpɔrʃən/",
-      "originalMeaning": "The amount of food served to one person; restaurants size, shrink, and supersize portions.",
-      "synonyms": [
-       "serving",
-       "helping"
+    {
+      "id": "11",
+      "text": "How big is the portion?",
+      "speaker": "灰猫",
+      "ipa": "/haʊ ˈbɪɡɪz ðə ˈpɔrʃn̩/",
+      "image": "rednote/live-lep047/11.webp",
+      "sourcePanels": [
+        24
       ],
-      "antonyms": [],
-      "examples": [
-       "How big is the portion?",
-       "The portions here are huge."
-      ],
-      "historicalEvolution": "From Latin 'portio' (a share, part) — a portion is your share of the whole dish."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/haʊ bɪɡ ɪz ðə ˈpɔrʃən/",
-     "fastIpa": "/haʊ bɪɡ ɪz ðə ˈpɔrʃən/",
-     "carefulSpeakerGuide": "HOW BIG / is the POR-tion?",
-     "fastSpeechFeatures": [
-      "A practical rise on 'portion' — the unknown she needs measured."
-     ],
-     "intonationAndChunking": "How big is the PORtion? ↗ — due diligence before ordering.",
-     "keyDifference": "No reduction; the question is businesslike."
-    },
-    "naturalSpeechIpa": "/haʊ bɪɡ ɪz ðə ˈpɔrʃən/",
-    "grammar": {
-     "structure": "A 'how' question with inversion: 'How big is the portion?' — adjective, verb, subject.",
-     "points": [
-      {
-       "label": "'How big' for size",
-       "excerpt": "How big is the portion",
-       "explanation": "Size questions use 'how' plus the adjective — 'how big', 'how long', 'how much' for uncountable amounts."
+      "focus": "portion",
+      "analysis": {
+        "translation": "那一份有多大？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; Americans also ask \"How big is it?\" or \"Is it a big portion?\"",
+          "evidence": [
+            "\"portion\" is the standard restaurant word for the amount of food served.",
+            "\"How big is…?\" is the normal way to ask about size."
+          ]
+        },
+        "terms": [
+          {
+            "term": "portion",
+            "chinese": "（食物的）一份；份量",
+            "ipa": "/ˈpɔrʃən/",
+            "originalMeaning": "The amount of food served to one person; more generally, a part of something. Here, how much chicken comes in one order.",
+            "synonyms": [
+              "serving",
+              "helping",
+              "portion size"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The portions at that diner are huge, so we usually share.",
+              "Kids' meals come in smaller portions."
+            ],
+            "historicalEvolution": "From Latin portio \"share, part\", via Old French; in English since the 1200s, with the food-serving sense from the 1700s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈhaʊ ˈbɪɡ ɪz ðə ˈpɔrʃən/",
+          "fastIpa": "/haʊ ˈbɪɡɪz ðə ˈpɔrʃn̩/",
+          "carefulSpeakerGuide": "how BIG is the POR-tion?",
+          "fastSpeechFeatures": [
+            "\"big is\": the /ɡ/ links into \"is\": [ˈbɪɡɪz].",
+            "\"portion\": the last syllable becomes a syllabic [n̩]: [ˈpɔrʃn̩]."
+          ],
+          "intonationAndChunking": "How BIG is the PORtion? ↘ — a wh-question falling at the end; the focus is BIG.",
+          "keyDifference": "Careful speech says \"big\" and \"is\" separately and gives \"portion\" two clear syllables; fluent speech says \"BIG-iz the PORSHn\"."
+        },
+        "grammar": {
+          "structure": "Wh-question: \"How big\" (wh-word + adjective) + verb \"is\" + subject \"the portion\".",
+          "points": [
+            {
+              "label": "\"How\" + adjective question",
+              "excerpt": "How big is",
+              "explanation": "\"How\" + an adjective asks about degree; the adjective moves to the front with \"how\", and the verb comes before the subject."
+            },
+            {
+              "label": "Definite article for the item discussed",
+              "excerpt": "the portion",
+              "explanation": "\"The\" refers to the serving of the roast chicken just mentioned."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young man at a restaurant table looking up from a menu to ask a waiter, holding his hands slightly apart as if measuring a size; warm window light, cozy bistro setting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/haʊ ˈbɪɡɪz ðə ˈpɔrʃn̩/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a gray cat asking the waiter about the size of a dish before ordering, cozy restaurant light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "12",
-   "text": "It's half a chicken, and it comes with mashed potatoes.",
-   "speaker": "服务员",
-   "ipa": "/ɪts hæf ə ˈtʃɪkɪn ən ɪt kʌmz wɪð mæʃt pəˈteɪtoʊz/",
-   "image": "rednote/live-lep047/12.webp",
-   "sourcePanels": [
-    26,
-    27
-   ],
-   "focus": "mashed potatoes",
-   "analysis": {
-    "translation": "一份是半只鸡，还配土豆泥。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'comes with' is the standard American menu phrase for what a dish includes, and 'mashed potatoes' is the classic side. The burned-in caption splits the sentence across two panels, the second starting lowercase [sic].",
-     "evidence": [
-      "'Half a chicken' answers the size question concretely — no ounces needed.",
-      "Servers routinely add the included side in the same breath."
-     ]
-    },
-    "terms": [
-     {
-      "term": "mashed potatoes",
-      "chinese": "土豆泥",
-      "ipa": "/mæʃt pəˈteɪtoʊz/",
-      "originalMeaning": "Potatoes boiled and crushed with butter and milk into a soft side dish.",
-      "synonyms": [
-       "mashed potato",
-       "whipped potatoes"
+    {
+      "id": "12",
+      "text": "It's half a chicken, and it comes with mashed potatoes.",
+      "speaker": "服务员",
+      "ipa": "/ɪts ˈhæfə ˈtʃɪkən ən ɪt ˈkʌmz wɪð ˈmæʃ pəˈteɪɾoʊz/",
+      "image": "rednote/live-lep047/12.webp",
+      "sourcePanels": [
+        26,
+        27
       ],
-      "antonyms": [
-       "fries",
-       "baked potatoes"
-      ],
-      "examples": [
-       "It comes with mashed potatoes.",
-       "She ordered extra mashed potatoes."
-      ],
-      "historicalEvolution": "'Mash' is Old English 'masc' (a soft mixture) — the dish is named for its texture."
-     },
-     {
-      "term": "comes with",
-      "chinese": "配有、附带",
-      "ipa": "/kʌmz wɪð/",
-      "originalMeaning": "Includes as part of the order, without extra charge or asking.",
-      "synonyms": [
-       "includes",
-       "is served with"
-      ],
-      "antonyms": [
-       "costs extra"
-      ],
-      "examples": [
-       "The chicken comes with mashed potatoes.",
-       "Does it come with a salad?"
-      ],
-      "historicalEvolution": "The menu use of 'come with' treats the side as the dish's traveling companion — a 20th-century restaurant idiom."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɪts hæf ə ˈtʃɪkɪn ənd ɪt kʌmz wɪð mæʃt pəˈteɪtoʊz/",
-     "fastIpa": "/ɪts hæf ə ˈtʃɪkɪn ən ɪt kʌmz wɪð mæʃt pəˈteɪtoʊz/",
-     "carefulSpeakerGuide": "It's HALF a CHICK-en, / and it COMES with / MASHED po-TA-toes",
-     "fastSpeechFeatures": [
-      "'and' reduces to /ən/ between the two facts."
-     ],
-     "intonationAndChunking": "It's half a chicken, / and it comes with mashed poTAtoes ↘ — the full picture, delivered helpfully.",
-     "keyDifference": "Only 'and' shrinks."
-    },
-    "naturalSpeechIpa": "/ɪts hæf ə ˈtʃɪkɪn ən ɪt kʌmz wɪð mæʃt pəˈteɪtoʊz/",
-    "grammar": {
-     "structure": "Two coordinated clauses: a size statement 'It's half a chicken' and an inclusion statement 'it comes with mashed potatoes'.",
-     "points": [
-      {
-       "label": "Menu 'comes with'",
-       "excerpt": "comes with mashed potatoes",
-       "explanation": "The verb phrase answers the unasked follow-up — what else is on the plate — before she needs to ask."
+      "focus": "mashed potatoes",
+      "analysis": {
+        "translation": "是半只鸡，配土豆泥。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural and typical of American restaurant talk; \"mashed potatoes\" is the American name (British menus often say \"mash\"), and \"comes with\" is the usual US way to describe sides.",
+          "evidence": [
+            "\"mashed potatoes\" is the everyday American term; \"mash\" is the common British one.",
+            "\"it comes with…\" is how US servers normally list the side dishes.",
+            "\"half a chicken\" uses the standard predeterminer order."
+          ]
+        },
+        "terms": [
+          {
+            "term": "half a chicken",
+            "chinese": "半只鸡",
+            "ipa": "/ˈhæf ə ˈtʃɪkən/",
+            "originalMeaning": "One half of a whole chicken; a common restaurant portion for roast chicken.",
+            "synonyms": [
+              "a half chicken"
+            ],
+            "antonyms": [
+              "a whole chicken"
+            ],
+            "examples": [
+              "The rotisserie place sells half a chicken for nine dollars.",
+              "I could only finish half a sandwich."
+            ],
+            "historicalEvolution": "\"Half\" comes from Old English healf; the order \"half a\" + noun has been standard since Middle English."
+          },
+          {
+            "term": "come with",
+            "chinese": "配有；附带",
+            "ipa": "/ˈkʌm wɪð/",
+            "originalMeaning": "To be included with something, especially as part of a set or meal; here, the side served with the chicken.",
+            "synonyms": [
+              "be served with",
+              "include",
+              "be accompanied by"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Does the burger come with fries?",
+              "The phone comes with a charger and a case."
+            ],
+            "historicalEvolution": "\"Come with\" meaning accompany is old; the sense of being included with a purchase is modern and very common in American retail and restaurant talk."
+          },
+          {
+            "term": "mashed potatoes",
+            "chinese": "土豆泥",
+            "ipa": "/ˈmæʃt pəˈteɪtoʊz/",
+            "originalMeaning": "Potatoes boiled and crushed into a smooth, soft mass, usually with butter and milk; a classic American side dish.",
+            "synonyms": [
+              "mash",
+              "whipped potatoes"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We always have mashed potatoes and gravy at Thanksgiving.",
+              "Do you want mashed potatoes or fries with that?"
+            ],
+            "historicalEvolution": "\"Mash\" comes from Old English masc- \"mixture\"; \"mashed potatoes\" is recorded from the 1700s. \"Potato\" comes from Spanish patata, from a Caribbean word."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪts ˈhæf ə ˈtʃɪkən | ænd ɪt ˈkʌmz wɪð ˈmæʃt pəˈteɪtoʊz/",
+          "fastIpa": "/ɪts ˈhæfə ˈtʃɪkən ən ɪt ˈkʌmz wɪð ˈmæʃ pəˈteɪɾoʊz/",
+          "carefulSpeakerGuide": "it's HALF a CHICK-en / and it COMES with MASHED po-TA-toes",
+          "fastSpeechFeatures": [
+            "\"half a\": the /f/ links into the article: [ˈhæfə]; the \"l\" is silent.",
+            "\"mashed potatoes\": the /t/ of \"-ed\" drops before /p/: [ˈmæʃ pəˈteɪɾoʊz].",
+            "\"potatoes\": the second /t/ flaps: [pəˈteɪɾoʊz]."
+          ],
+          "intonationAndChunking": "It's HALF a chicken, ↗ / and it comes with MASHED poTAtoes. ↘ — the focus is HALF in the first chunk and MASHED poTAtoes in the second.",
+          "keyDifference": "Careful speech pronounces \"mashed\" with a final /t/ and a clear /t/ in \"potatoes\"; fluent speech says \"MASH puh-TAY-doze\"."
+        },
+        "grammar": {
+          "structure": "Two coordinated main clauses: \"It's half a chicken\" + \"and\" + \"it comes with mashed potatoes\".",
+          "points": [
+            {
+              "label": "Predeterminer \"half\"",
+              "excerpt": "half a chicken",
+              "explanation": "\"Half\" comes before the article (\"half a chicken\", not \"a half chicken\" in this pattern), like \"half an hour\"."
+            },
+            {
+              "label": "Simple present for a fixed fact",
+              "excerpt": "it comes with",
+              "explanation": "The simple present describes how the dish is always served, a general fact about the menu."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a plate with half a golden roast chicken and a generous scoop of creamy mashed potatoes, held by a waiter beside a restaurant table where a young man looks on; warm natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪts ˈhæfə ˈtʃɪkən ən ɪt ˈkʌmz wɪð ˈmæʃ pəˈteɪɾoʊz/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a cat waiter describing a generous half-chicken portion with mashed potatoes to a diner, cozy restaurant light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "13",
-   "text": "Great, I'll go with the chicken.",
-   "speaker": "灰猫",
-   "ipa": "/ɡreɪt aɪl ɡoʊ wɪð ðə ˈtʃɪkɪn/",
-   "image": "rednote/live-lep047/13.webp",
-   "sourcePanels": [
-    28
-   ],
-   "focus": "go with",
-   "analysis": {
-    "translation": "太好了，我就选烤鸡。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'I'll go with...' is the standard American decision formula, closing her deliberation in one line. This line has no burned-in Chinese caption in the video — the translation here is supplied by this analysis.",
-     "evidence": [
-      "'Go with' accepts one option from the set she has been weighing.",
-      "The cheerful 'Great' marks satisfaction with the portion answer."
-     ]
-    },
-    "terms": [
-     {
-      "term": "go with",
-      "chinese": "选、就定（这个）",
-      "ipa": "/ɡoʊ wɪð/",
-      "originalMeaning": "To decide on an option after consideration.",
-      "synonyms": [
-       "pick",
-       "choose"
+    {
+      "id": "13",
+      "text": "Great, I'll go with the chicken.",
+      "speaker": "灰猫",
+      "ipa": "/ɡreɪt aɪl ˈɡoʊ wɪðə ˈtʃɪkən/",
+      "image": "rednote/live-lep047/13.webp",
+      "sourcePanels": [
+        28
       ],
-      "antonyms": [
-       "pass on",
-       "skip"
-      ],
-      "examples": [
-       "Great, I'll go with the chicken.",
-       "I'll go with the lager."
-      ],
-      "historicalEvolution": "'Go with' pictures the chosen dish accompanying you — the same choosing sense the bartender used in the bar episode."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɡreɪt aɪl ɡoʊ wɪð ðə ˈtʃɪkɪn/",
-     "fastIpa": "/ɡreɪt aɪl ɡoʊ wɪð ðə ˈtʃɪkɪn/",
-     "carefulSpeakerGuide": "GREAT, / I'll GO with the CHICK-en",
-     "fastSpeechFeatures": [
-      "A bright, decided rhythm — her own order at last."
-     ],
-     "intonationAndChunking": "Great, I'll go with the CHICKen ↘ — decision made, by herself.",
-     "keyDifference": "No reduction; the moment is savored."
-    },
-    "naturalSpeechIpa": "/ɡreɪt aɪl ɡoʊ wɪð ðə ˈtʃɪkɪn/",
-    "grammar": {
-     "structure": "An evaluative opener 'Great' plus the volitional clause 'I'll go with the chicken'.",
-     "points": [
-      {
-       "label": "Decision 'will'",
-       "excerpt": "I'll go with",
-       "explanation": "As at every counter, 'will' announces a decision made in the moment of speaking."
+      "focus": "go with",
+      "analysis": {
+        "translation": "好，那我就要烤鸡。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural ordering language everywhere; \"I'll go with…\" is especially common in American restaurants.",
+          "evidence": [
+            "\"I'll go with…\" is a common, relaxed way to state a final choice.",
+            "\"Great,\" at the start reacts positively to the server's information."
+          ]
+        },
+        "terms": [
+          {
+            "term": "go with",
+            "chinese": "选；就要（某个）",
+            "ipa": "/ˈɡoʊ wɪð/",
+            "originalMeaning": "To choose one option after considering others; here, his final choice of dish.",
+            "synonyms": [
+              "choose",
+              "pick",
+              "settle on"
+            ],
+            "antonyms": [
+              "pass on",
+              "skip"
+            ],
+            "examples": [
+              "I think I'll go with the vegetarian option.",
+              "We went with a smaller apartment closer to work."
+            ],
+            "historicalEvolution": "\"Go with\" meaning accompany is old; the \"choose\" sense is a twentieth-century informal development, common in American English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɡreɪt | aɪl ˈɡoʊ wɪð ðə ˈtʃɪkən/",
+          "fastIpa": "/ɡreɪt aɪl ˈɡoʊ wɪðə ˈtʃɪkən/",
+          "carefulSpeakerGuide": "GREAT / i'll GO with the CHICK-en",
+          "fastSpeechFeatures": [
+            "\"Great\": the final /t/ is unreleased before the pause.",
+            "\"with the\": the two /ð/ sounds merge: [wɪðə]."
+          ],
+          "intonationAndChunking": "GREAT, ↘ / I'll go with the CHICKen. ↘ — two falls; the focus is CHICKen.",
+          "keyDifference": "Careful speech separates \"with\" and \"the\"; fluent speech merges them into one [ð]."
+        },
+        "grammar": {
+          "structure": "Interjection \"Great,\" + main clause: subject \"I\" + \"'ll\" + phrasal verb \"go with\" + object \"the chicken\".",
+          "points": [
+            {
+              "label": "\"Will\" for a decision made now",
+              "excerpt": "I'll go with",
+              "explanation": "\"Will\" marks a decision made at that moment, after hearing about the portion."
+            },
+            {
+              "label": "Prepositional verb + object",
+              "excerpt": "go with the chicken",
+              "explanation": "\"Go with\" acts as one verb meaning choose; the object always follows \"with\"."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young man at a restaurant table closing his menu and handing it to a waiter with a satisfied smile; warm window light, cozy bistro, his friend watching across the table. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɡreɪt aɪl ˈɡoʊ wɪðə ˈtʃɪkən/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a gray cat closing her menu with satisfaction and ordering the roast chicken herself, cozy restaurant light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "14",
-   "text": "Actually, can I switch to the chicken, too?",
-   "speaker": "黑白猫",
-   "ipa": "/ˈæktʃəli kən aɪ swɪtʃ tə ðə ˈtʃɪkɪn tu/",
-   "image": "rednote/live-lep047/14.webp",
-   "sourcePanels": [
-    31,
-    32
-   ],
-   "focus": "switch to",
-   "analysis": {
-    "translation": "那个，我也能改成烤鸡吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'switch to' is the standard American verb for changing an order, and his 'too' politely joins her choice. The burned-in caption splits the question across two panels, the second starting lowercase [sic].",
-     "evidence": [
-      "Changing an order before it is cooked is routine; the server confirms it instantly.",
-      "The opener 'Actually' signals a change of mind — its other everyday job besides softening."
-     ]
-    },
-    "terms": [
-     {
-      "term": "switch to",
-      "chinese": "改成、换成",
-      "ipa": "/swɪtʃ tə/",
-      "originalMeaning": "To change from one choice to another, especially an order or plan.",
-      "synonyms": [
-       "change to",
-       "swap to"
+    {
+      "id": "14",
+      "text": "Actually, can I switch to the chicken, too?",
+      "speaker": "黑白猫",
+      "ipa": "/ˈækʃəli kənaɪ ˈswɪtʃ tə ðə ˈtʃɪkən tu/",
+      "image": "rednote/live-lep047/14.webp",
+      "sourcePanels": [
+        31,
+        32
       ],
-      "antonyms": [
-       "stick with"
-      ],
-      "examples": [
-       "Can I switch to the chicken, too?",
-       "He switched to the window seat."
-      ],
-      "historicalEvolution": "'Switch' began as a noun for a flexible twig or rod, then a railroad lever — the verb kept the lever's quick-change sense."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈæktʃuəli kən aɪ swɪtʃ tə ðə ˈtʃɪkɪn tu/",
-     "fastIpa": "/ˈæktʃəli kən aɪ swɪtʃ tə ðə ˈtʃɪkɪn tu/",
-     "carefulSpeakerGuide": "AC-tu-al-ly, / can I SWITCH / to the CHICK-en, TOO?",
-     "fastSpeechFeatures": [
-      "'can' weakens to /kən/; 'actually' compresses in fluent speech."
-     ],
-     "intonationAndChunking": "Actually, can I switch to the chicken, TOO? ↗ — a convert joins the order.",
-     "keyDifference": "Fluent delivery compresses the frame; the change itself is clear."
-    },
-    "naturalSpeechIpa": "/ˈæktʃəli kən aɪ swɪtʃ tə ðə ˈtʃɪkɪn tu/",
-    "grammar": {
-     "structure": "A modal request question: 'can I switch to the chicken', with the additive 'too' after a comma.",
-     "points": [
-      {
-       "label": "Additive 'too' in requests",
-       "excerpt": "switch to the chicken, too",
-       "explanation": "Final 'too' asks to be included in the same change — one word joining her decision."
+      "focus": "switch to",
+      "analysis": {
+        "translation": "那个，我也能改成烤鸡吗？",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural and typical American restaurant talk; \"switch to\" is the everyday American verb for changing an order, where British speakers often say \"change to.\"",
+          "evidence": [
+            "\"switch to\" for changing your order is characteristic of casual American speech.",
+            "\"Actually,\" signals a change of mind politely.",
+            "\"too\" at the end adds him to the other person's choice."
+          ]
+        },
+        "terms": [
+          {
+            "term": "switch to",
+            "chinese": "换成；改成",
+            "ipa": "/ˈswɪtʃ tu/",
+            "originalMeaning": "To change from one thing to another; here, changing his order from salmon to chicken.",
+            "synonyms": [
+              "change to",
+              "swap to",
+              "go with instead"
+            ],
+            "antonyms": [
+              "stick with"
+            ],
+            "examples": [
+              "I switched to decaf after six p.m.",
+              "Can we switch to a different room? This one's too noisy."
+            ],
+            "historicalEvolution": "\"Switch\" first meant a thin stick, then a device for diverting trains; the verb meaning change from one thing to another is American from the late nineteenth century."
+          },
+          {
+            "term": "actually",
+            "chinese": "那个……；其实（用于改口）",
+            "ipa": "/ˈæktʃuəli/",
+            "originalMeaning": "A discourse marker introducing a correction or change of mind; here, he revises his earlier order.",
+            "synonyms": [
+              "wait",
+              "on second thought",
+              "in fact"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Actually, I'll have a water instead of soda.",
+              "Actually, let's meet at noon. I have a call at eleven."
+            ],
+            "historicalEvolution": "From \"actual\", from Late Latin actualis; its use as a softening conversational marker grew in the twentieth century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈæktʃuəli | kæn aɪ ˈswɪtʃ tu ðə ˈtʃɪkən | ˈtu/",
+          "fastIpa": "/ˈækʃəli kənaɪ ˈswɪtʃ tə ðə ˈtʃɪkən tu/",
+          "carefulSpeakerGuide": "AC-tu-al-ly / can i SWITCH to the CHICK-en / TOO?",
+          "fastSpeechFeatures": [
+            "\"Actually\": often [ˈækʃəli].",
+            "\"can I\": weak [kən] linked to \"I\": [kənaɪ].",
+            "\"to the\": \"to\" weakens to [tə] before the unstressed article."
+          ],
+          "intonationAndChunking": "ACtually, ↗ / can I SWITCH to the CHICKen, ↗ / TOO? ↗ — rises throughout for a polite request; the focus is CHICKen.",
+          "keyDifference": "Careful speech pronounces \"actually\" in four syllables and \"can\" with a full vowel; fluent speech says \"AK-shuh-lee, k'nI SWITCH tuh the CHICKen, too?\""
+        },
+        "grammar": {
+          "structure": "Discourse marker \"Actually,\" + yes/no question: \"can\" + subject \"I\" + verb \"switch\" + prepositional phrase \"to the chicken\" + additive adverb \"too\".",
+          "points": [
+            {
+              "label": "Modal question as a request",
+              "excerpt": "can I switch",
+              "explanation": "Asking permission with \"can I\" is the usual casual way to change an order."
+            },
+            {
+              "label": "Additive \"too\" at the end",
+              "excerpt": "too",
+              "explanation": "\"Too\" means as well, linking his choice to his friend's. It goes at the end in positive sentences (\"either\" is used in negatives)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young man at a restaurant table raising his hand with a slightly sheepish grin toward a waiter, while his friend across the table hides a smile; warm window light, cozy bistro. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈækʃəli kənaɪ ˈswɪtʃ tə ðə ˈtʃɪkən tu/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a black-and-white cat asking the waiter to change his order to the chicken as well, cozy restaurant light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "15",
-   "text": "Sure, I can do that.",
-   "speaker": "服务员",
-   "ipa": "/ʃʊr aɪ kən du ðæt/",
-   "image": "rednote/live-lep047/15.webp",
-   "sourcePanels": [
-    33
-   ],
-   "focus": "can do that",
-   "analysis": {
-    "translation": "当然，可以帮你改。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'I can do that' is the standard server's can-do confirmation for a change request.",
-     "evidence": [
-      "It answers capability and willingness in one breath.",
-      "The calm acceptance models the restaurant's flexibility — changes before cooking are easy."
-     ]
-    },
-    "terms": [
-     {
-      "term": "can do that",
-      "chinese": "可以办到、没问题",
-      "ipa": "/kən du ðæt/",
-      "originalMeaning": "A confirmation that a requested change or action is possible and will be done.",
-      "synonyms": [
-       "no problem",
-       "consider it done"
+    {
+      "id": "15",
+      "text": "Sure, I can do that.",
+      "speaker": "服务员",
+      "ipa": "/ʃɚ aɪ kən ˈdu ðæt/",
+      "image": "rednote/live-lep047/15.webp",
+      "sourcePanels": [
+        33
       ],
-      "antonyms": [
-       "can't do that"
-      ],
-      "examples": [
-       "Sure, I can do that.",
-       "Can you add a chair? — I can do that."
-      ],
-      "historicalEvolution": "The phrase belongs to the American can-do service family, alongside the bolder standalone 'Can do.'"
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ʃʊr aɪ kən du ðæt/",
-     "fastIpa": "/ʃʊr aɪ kən du ðæt/",
-     "carefulSpeakerGuide": "SURE, / I can DO that",
-     "fastSpeechFeatures": [
-      "'can' keeps its weak form /kən/ — confidence without emphasis."
-     ],
-     "intonationAndChunking": "Sure, I can do THAT ↘ — change approved.",
-     "keyDifference": "No further reduction; the formula is complete."
-    },
-    "naturalSpeechIpa": "/ʃʊr aɪ kən du ðæt/",
-    "grammar": {
-     "structure": "A yes-word plus a modal clause: 'I can do that', with 'that' pointing back at the whole requested change.",
-     "points": [
-      {
-       "label": "Anaphoric 'that'",
-       "excerpt": "do that",
-       "explanation": "One pronoun-sized word holds the entire switch-to-chicken request — conversation's standard compression."
+      "focus": "can do that",
+      "analysis": {
+        "translation": "好的，没问题。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — a typical American service reply; \"Sure, I can do that\" is a friendly, can-do way to agree to a change.",
+          "evidence": [
+            "\"Sure\" as a casual yes is characteristic of American speech.",
+            "\"I can do that\" is common in American service language to confirm a request is possible."
+          ]
+        },
+        "terms": [
+          {
+            "term": "I can do that",
+            "chinese": "这个可以；没问题",
+            "ipa": "/aɪ kæn ˈdu ðæt/",
+            "originalMeaning": "A friendly way to say a request is possible and you'll handle it; here, the server agrees to change the order.",
+            "synonyms": [
+              "no problem",
+              "will do",
+              "that's fine"
+            ],
+            "antonyms": [
+              "I can't do that"
+            ],
+            "examples": [
+              "\"Can you move my appointment to Friday?\" \"Sure, I can do that.\"",
+              "\"Could you add extra cheese?\" \"I can do that.\""
+            ],
+            "historicalEvolution": "An ordinary combination of \"can\" + \"do\" + \"that\", common as a service formula in modern American English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈʃʊr | aɪ kæn ˈdu ˈðæt/",
+          "fastIpa": "/ʃɚ aɪ kən ˈdu ðæt/",
+          "carefulSpeakerGuide": "SURE / i can DO that",
+          "fastSpeechFeatures": [
+            "\"Sure\": reduced to [ʃɚ].",
+            "\"can\": weak form [kən] because it is not stressed."
+          ],
+          "intonationAndChunking": "SURE, ↘ / I can DO that. ↘ — two falls; the stress on DO confirms the action.",
+          "keyDifference": "Careful speech stresses \"can\"; fluent speech weakens it to [kən]. A stressed \"CAN\" would sound like a contrast."
+        },
+        "grammar": {
+          "structure": "Response word \"Sure,\" + main clause: subject \"I\" + modal \"can\" + verb \"do\" + object \"that\".",
+          "points": [
+            {
+              "label": "Modal \"can\" for ability and willingness",
+              "excerpt": "I can do that",
+              "explanation": "\"Can\" says the change is possible and the server is willing; \"that\" refers back to switching to the chicken."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a smiling waiter nodding and jotting a correction on his notepad beside a restaurant table with two young men; warm window light, cozy bistro. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʃɚ aɪ kən ˈdu ðæt/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a cat waiter smiling and noting an order change in her pad, cozy restaurant light, close-up, no text or logos."
-   }
-  },
-  {
-   "id": "16",
-   "text": "Want me to order dessert for you?",
-   "speaker": "黑白猫",
-   "ipa": "/wɑnt mi tə ˈɔrdɚ dɪˈzɚt fɚ jə/",
-   "image": "rednote/live-lep047/16.webp",
-   "sourcePanels": [
-    35
-   ],
-   "focus": "order dessert for you",
-   "analysis": {
-    "translation": "要我帮你点甜品吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the joke lands because the formula is innocent: 'Want me to...?' offers help, and the callback shows he has learned to ask first.",
-     "evidence": [
-      "The same offer at the episode's start was the offense; as a question, it is the lesson learned.",
-      "'Order dessert for you' reuses the 'order for someone' frame — now with consent requested."
-     ]
-    },
-    "terms": [
-     {
-      "term": "order dessert for you",
-      "chinese": "帮你点甜品",
-      "ipa": "/ˈɔrdɚ dɪˈzɚt fɔr ju/",
-      "originalMeaning": "To choose and order dessert on someone else's behalf — here offered as a question, not assumed.",
-      "synonyms": [
-       "get you dessert",
-       "order you a dessert"
+    {
+      "id": "16",
+      "text": "Want me to order dessert for you?",
+      "speaker": "黑白猫",
+      "ipa": "/ˈwɑn mi tə ˈɔrdɚ dɪˈzɝt fɚ ju/",
+      "image": "rednote/live-lep047/16.webp",
+      "sourcePanels": [
+        35
       ],
-      "antonyms": [
-       "let you order your own dessert"
-      ],
-      "examples": [
-       "Want me to order dessert for you?",
-       "He ordered dessert for the table."
-      ],
-      "historicalEvolution": "'Dessert' is from French 'desservir' — to clear the table: the sweet course that comes after the table is cleared."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/wɑnt mi tə ˈɔrdɚ dɪˈzɚt fɔr ju/",
-     "fastIpa": "/wɑnt mi tə ˈɔrdɚ dɪˈzɚt fɚ jə/",
-     "carefulSpeakerGuide": "Want me / to ORD-er des-SERT / for YOU?",
-     "fastSpeechFeatures": [
-      "'for you' lightens toward /fɚ jə/ in fluent speech."
-     ],
-     "intonationAndChunking": "Want me to order dessert for YOU? ↗ — the teasing callback.",
-     "keyDifference": "Fluent delivery shrinks the tail; the joke's setup stays clear."
-    },
-    "naturalSpeechIpa": "/wɑnt mi tə ˈɔrdɚ dɪˈzɚt fɚ jə/",
-    "grammar": {
-     "structure": "An elliptical offer question: '(Do you) want me to order dessert for you?' with the frame dropped and 'me' plus infinitive inside.",
-     "points": [
-      {
-       "label": "'Want me to' revisited",
-       "excerpt": "Want me to order dessert for you",
-       "explanation": "The same offer pattern the bystander used in the gym episode — help proposed as a question, consent first."
+      "focus": "order dessert for you",
+      "analysis": {
+        "translation": "要我帮你点甜点吗？",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural casual American English; dropping \"Do you\" is typical of American speech, and \"dessert\" is the American word where British speakers often say \"pudding.\"",
+          "evidence": [
+            "\"Want me to…?\" with \"Do you\" omitted is a very common casual American offer.",
+            "\"dessert\" is the standard American term for the sweet course.",
+            "\"order … for you\" is the right pattern for ordering on someone's behalf."
+          ]
+        },
+        "terms": [
+          {
+            "term": "want me to",
+            "chinese": "要我……吗",
+            "ipa": "/ˈwɑnt mi tu/",
+            "originalMeaning": "A casual way of offering to do something, short for \"Do you want me to…?\"; here, a teasing offer.",
+            "synonyms": [
+              "should I",
+              "shall I",
+              "do you want me to"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Want me to pick you up from the airport?",
+              "Want me to text you the address?"
+            ],
+            "historicalEvolution": "\"Want\" meaning wish for (from Old Norse vanta \"to lack\") followed by object + to-infinitive is long standard; dropping \"Do you\" is a modern casual habit."
+          },
+          {
+            "term": "order for someone",
+            "chinese": "替某人点（菜）",
+            "ipa": "/ˈɔrdər fɔr ˌsʌmwʌn/",
+            "originalMeaning": "To place an order on someone else's behalf, choosing for them; here, the earlier mistake turned into a joke.",
+            "synonyms": [
+              "order on someone's behalf",
+              "choose for someone"
+            ],
+            "antonyms": [
+              "let someone order for themselves"
+            ],
+            "examples": [
+              "I'll order for you if you're running late.",
+              "My dad always orders for the whole table."
+            ],
+            "historicalEvolution": "A regular combination of \"order\" and \"for\"; \"order\" in the sense of requesting goods comes from the older sense \"command\"."
+          },
+          {
+            "term": "dessert",
+            "chinese": "甜点",
+            "ipa": "/dɪˈzɝt/",
+            "originalMeaning": "The sweet course eaten at the end of a meal. Not to be confused with \"desert\" (/ˈdɛzɚt/, a dry region).",
+            "synonyms": [
+              "sweets",
+              "pudding"
+            ],
+            "antonyms": [
+              "appetizer"
+            ],
+            "examples": [
+              "Let's save room for dessert. The cheesecake here is amazing.",
+              "We skipped dessert and went straight home."
+            ],
+            "historicalEvolution": "From French dessert, from desservir \"to clear the table\", since it was served after the main dishes were removed; in English from the 1600s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈwɑnt mi tu ˈɔrdər dɪˈzɝt fɔr ju/",
+          "fastIpa": "/ˈwɑn mi tə ˈɔrdɚ dɪˈzɝt fɚ ju/",
+          "carefulSpeakerGuide": "WANT me to OR-der des-SERT / for YOU?",
+          "fastSpeechFeatures": [
+            "\"Want me\": the /t/ drops between /n/ and /m/: [ˈwɑn mi].",
+            "\"to\": weak form [tə].",
+            "\"dessert\": stress on the second syllable, [dɪˈzɝt], unlike \"desert\"."
+          ],
+          "intonationAndChunking": "WANT me to order desSERT ↗ / for YOU? ↗ — a rising question; extra stress on YOU makes the teasing reference to the earlier mistake.",
+          "keyDifference": "Careful speech pronounces \"want me to\" fully; fluent speech says \"WAN-me-tuh\" and weakens \"for\" to [fɚ]."
+        },
+        "grammar": {
+          "structure": "Elliptical yes/no question: (Do you) + \"Want\" + object \"me\" + to-infinitive \"to order dessert for you\".",
+          "points": [
+            {
+              "label": "Ellipsis of auxiliary and subject",
+              "excerpt": "Want me to",
+              "explanation": "\"Do you\" is dropped, as is common in casual questions; rising intonation marks it as a question."
+            },
+            {
+              "label": "Want + object + to-infinitive",
+              "excerpt": "Want me to order",
+              "explanation": "The object (\"me\") is the person who would do the action. \"Want that I order\" is wrong in English."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young man at a restaurant table grinning playfully and holding up a small dessert menu toward his friend, who laughs and shakes his head; plates of roast chicken and mashed potatoes on the table, warm window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwɑn mi tə ˈɔrdɚ dɪˈzɝt fɚ ju/"
       }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo of a black-and-white cat grinning as he slides the dessert menu toward a gray cat and asks before ordering, cozy restaurant light, medium shot, no readable text or logos."
-   }
-  }
- ]
+    }
+  ]
 }

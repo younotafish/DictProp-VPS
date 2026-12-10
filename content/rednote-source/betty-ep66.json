@@ -13,159 +13,193 @@
       "id": "01",
       "text": "Oh, it stings like crazy.",
       "speaker": "Betty",
-      "ipa": "/oʊ ɪt stɪŋz laɪk ˈkreɪzi/",
+      "ipa": "/oʊ ɪt ˈstɪŋz laɪk ˈkreɪzi/",
       "image": "rednote/betty-ep66/01.webp",
       "sourcePanels": [
         2
       ],
       "focus": "stings",
       "analysis": {
-        "translation": "哦，疼得要命，刺痛得厉害。",
+        "translation": "哎哟，疼死了，火辣辣的。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — “sting” is the exact American verb for this pain: the sharp, burning prickle of a small burn, a bee, or an antiseptic on a cut. “Like crazy” is the everyday intensifier — not madness, just degree: it stings a lot. The caption’s lowercase start is the creator’s style.",
+          "status": "shared",
+          "explanation": "Yes — natural, casual spoken English everywhere; \"like crazy\" is informal but standard in American speech, not uniquely American.",
           "evidence": [
-            "“Sting” is the default verb for sharp surface pain from burns, bites, and cuts.",
-            "“Like crazy” is a fixed American intensifier meaning “to an extreme degree.”"
+            "\"it stings\" is the exact verb for the sharp, burning pain of a burn, cut, or insect bite; \"it hurts\" would be vaguer.",
+            "\"like crazy\" is a common informal intensifier after a verb (\"stings like crazy,\" \"itches like crazy\").",
+            "\"Oh,\" as a pain reaction fits casual speech; \"Ow\" is the other common choice."
           ]
         },
         "terms": [
           {
             "term": "sting",
-            "chinese": "刺痛；蜇痛",
-            "ipa": "/stɪŋ/",
-            "originalMeaning": "To hurt with a sharp, burning, prickling pain — the pain of a bee sting, hot oil, or soap in the eyes. It names a quality of pain, not just pain in general: brief, hot, and localized.",
+            "chinese": "刺痛；火辣辣地疼",
+            "ipa": "/ˈstɪŋ/",
+            "originalMeaning": "To cause or feel a sharp, burning, prickling pain, as from a burn, a cut, antiseptic, or an insect; here, the pain of the fresh oil burn on her knuckle.",
             "synonyms": [
-              "burn (for a steadier heat pain)",
-              "smart"
+              "burn",
+              "smart",
+              "throb"
             ],
             "antonyms": [
-              "ache (a dull, deep pain)",
-              "itch"
+              "soothe",
+              "feel numb"
             ],
             "examples": [
-              "The cut stings when the water hits it.",
-              "Cold wind made her eyes sting."
+              "The hand sanitizer really stings if you have a paper cut.",
+              "My eyes always sting when I chop onions."
             ],
-            "historicalEvolution": "Old English stingan, “to pierce with a point” — the word began with the insect’s weapon and widened to the sensation itself."
+            "historicalEvolution": "From Old English stingan \"to pierce, stab\"; the sense of feeling a sharp smarting pain developed from the action of insects' stings."
           },
           {
             "term": "like crazy",
-            "chinese": "得要命；厉害极了",
+            "chinese": "疯狂地；特别厉害",
             "ipa": "/laɪk ˈkreɪzi/",
-            "originalMeaning": "An informal intensifier meaning “very much, to an extreme”: hurt like crazy, work like crazy, miss you like crazy. It attaches to verbs and a few adjectives and never means anyone is actually crazy.",
+            "originalMeaning": "Informal: to an extreme degree, very intensely or very fast; here, it intensifies how much the burn stings.",
             "synonyms": [
               "like mad",
-              "a lot",
-              "so much"
+              "like nobody's business",
+              "really badly"
             ],
             "antonyms": [
               "a little",
               "barely"
             ],
             "examples": [
-              "My feet hurt like crazy after the hike.",
-              "It rained like crazy last night."
+              "We had to study like crazy the week before finals.",
+              "The new café has been selling cold brew like crazy all summer."
             ],
-            "historicalEvolution": "An Americanism from the early 20th century, when “crazy” became the all-purpose slang measure of excess."
+            "historicalEvolution": "An informal 20th-century adverbial phrase, parallel to the older \"like mad\"; recorded in American English from the early-to-mid 1900s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊ ɪt stɪŋz laɪk ˈkreɪzi/",
-          "fastIpa": "/oʊ ɪt stɪŋz laɪk ˈkreɪzi/",
-          "carefulSpeakerGuide": "OH / it STINGS / like CRA-zy",
+          "slowIpa": "/oʊ | ɪt ˈstɪŋz laɪk ˈkreɪzi/",
+          "fastIpa": "/oʊ ɪt ˈstɪŋz laɪk ˈkreɪzi/",
+          "carefulSpeakerGuide": "OH / it STINGS like CRA-zy",
           "fastSpeechFeatures": [
-            "The wince is in the delivery: a sharp intake on “stings,” then the intensifier spills out."
+            "\"it stings\": the /t/ of \"it\" is unreleased before /s/, so it sounds like a quick \"i(t)-stings.\"",
+            "\"stings like\": /z/ runs straight into /l/ with no pause.",
+            "\"like crazy\": the /k/ of \"like\" is unreleased before the /k/ of \"crazy,\" so the two /k/ sounds merge into one held stop."
           ],
-          "intonationAndChunking": "OH ↗ / it STINGS like CRA-zy ↘ — pain peaks on “stings,” and “like crazy” measures it.",
-          "keyDifference": "Careful and fluent delivery are close — pain reports are blurted in both; the fluent run just chains “it stings” tighter."
+          "intonationAndChunking": "OH ↘ / it STINGS like CRAZY ↘ — a pained \"Oh,\" then one falling group; focus on \"stings,\" with extra force on \"crazy.\"",
+          "keyDifference": "Carefully, \"like\" and \"crazy\" each get a released /k/; fluently the two /k/ sounds merge and the whole line runs together as \"it-STINGS-like-CRAzy.\""
         },
-        "naturalSpeechIpa": "/oʊ ɪt stɪŋz laɪk ˈkreɪzi/",
         "grammar": {
-          "structure": "A declarative clause: interjection (Oh) + subject (it) + verb (stings) + degree phrase (like crazy).",
+          "structure": "Interjection (Oh) + main clause: subject (it) + verb (stings) + adverbial intensifier (like crazy).",
           "points": [
             {
-              "label": "Like crazy as a degree adverbial",
-              "excerpt": "stings like crazy",
-              "explanation": "“Like crazy” behaves like “a lot”: it grades the verb. It cannot start the sentence naturally in this sense and it never takes a comparison object — the “like” is fossilized inside the idiom."
+              "label": "Intransitive verb, simple present",
+              "excerpt": "it stings",
+              "explanation": "Simple present here describes a current sensation, as with feel-verbs like \"hurt\" and \"itch\"; \"it's stinging\" is also possible and stresses that it is happening right now."
+            },
+            {
+              "label": "Adverbial intensifier",
+              "excerpt": "like crazy",
+              "explanation": "\"like crazy\" works as an adverb modifying \"stings\" and always follows the verb; it cannot go before it (*\"it like crazy stings\")."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright kitchen daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman holds her hand above a frying pan of hot oil, wincing, red spots of oil burn visible on the back of her hand."
+        "imagePrompt": "Photorealistic 16:9 photo, medium close-up of a young woman in a home kitchen wincing and shaking her hand, the other hand gripping her wrist, a frying pan with hot oil on the stove behind her, warm late-afternoon window light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊ ɪt ˈstɪŋz laɪk ˈkreɪzi/"
       }
     },
     {
       "id": "02",
       "text": "That's a nasty burn.",
       "speaker": "Betty",
-      "ipa": "/ðæts ə ˈnæsti bɜrn/",
+      "ipa": "/ðæts ə ˈnæsti ˈbɝn/",
       "image": "rednote/betty-ep66/02.webp",
       "sourcePanels": [
         3
       ],
       "focus": "nasty burn",
       "analysis": {
-        "translation": "这烫得可不轻。",
+        "translation": "这下烫得可不轻。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — “nasty” is the American all-purpose adjective for something bad in a visceral way: a nasty burn, a nasty cut, a nasty fall. It grades the injury as worse than minor without going medical. The caption’s lowercase start is the creator’s style.",
+          "status": "shared",
+          "explanation": "Yes — completely natural in American and other varieties of English; \"nasty\" is the everyday word for an injury that looks bad or painful.",
           "evidence": [
-            "“Nasty” before an injury noun is the standard spoken severity grade between “small” and “serious.”",
-            "“That’s a…” is the classic assessment frame for something just inspected."
+            "\"a nasty burn\" is a fixed collocation, like \"a nasty cut\" or \"a nasty fall.\"",
+            "\"That's a ...\" is the usual way to assess something you are looking at."
           ]
         },
         "terms": [
           {
-            "term": "nasty",
-            "chinese": "（伤、病）厉害的；严重的",
-            "ipa": "/ˈnæsti/",
-            "originalMeaning": "Bad in a way that makes you wince: dirty, painful, or severe. Of injuries it means “worse than it looks” — a nasty burn needs attention. The word also covers weather (a nasty storm), tastes, and behavior (a nasty remark).",
+            "term": "nasty burn",
+            "chinese": "严重的烫伤",
+            "ipa": "/ˈnæsti ˈbɝn/",
+            "originalMeaning": "A burn that is painful, ugly, or worse than minor; \"nasty\" here means \"bad, serious\" rather than \"disgusting\" or \"mean.\" She is assessing the burn on her hand.",
             "synonyms": [
-              "bad",
-              "serious",
-              "ugly (a nasty scar)"
+              "bad burn",
+              "serious burn",
+              "painful burn"
             ],
             "antonyms": [
-              "minor",
-              "slight",
-              "superficial"
+              "minor burn",
+              "slight burn"
             ],
             "examples": [
-              "That’s a nasty burn — run it under cold water.",
-              "He took a nasty fall on the ice."
+              "He got a nasty burn from the radiator pipe.",
+              "Wear oven mitts, or you'll end up with a nasty burn."
             ],
-            "historicalEvolution": "Origin uncertain — possibly from Dutch nestig, “dirty” — the word entered English meaning filthy and widened into the general-purpose “very bad.”"
+            "historicalEvolution": "\"nasty\" (late Middle English, of uncertain origin) first meant \"filthy\"; the milder sense \"unpleasant, serious\" for injuries, weather, and situations is established by the 19th century."
+          },
+          {
+            "term": "nasty",
+            "chinese": "（伤势、病等）严重的，厉害的",
+            "ipa": "/ˈnæsti/",
+            "originalMeaning": "Of an injury, illness, or accident: bad and painful; in other contexts it can mean unkind or disgusting, so the noun it modifies decides the sense.",
+            "synonyms": [
+              "bad",
+              "severe",
+              "ugly"
+            ],
+            "antonyms": [
+              "mild",
+              "minor"
+            ],
+            "examples": [
+              "She's been fighting a nasty cold all week.",
+              "That was a nasty fall — are you sure you're okay?"
+            ],
+            "historicalEvolution": "Of uncertain origin, recorded in late Middle English meaning \"filthy\"; weakened over time to general \"unpleasant\" and \"serious.\""
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðæts ə ˈnæsti bɜrn/",
-          "fastIpa": "/ðæts ə ˈnæsti bɜrn/",
-          "carefulSpeakerGuide": "THAT'S / a NAS-ty BURN",
+          "slowIpa": "/ˈðæts ə ˈnæsti ˈbɝn/",
+          "fastIpa": "/ðæts ə ˈnæsti ˈbɝn/",
+          "carefulSpeakerGuide": "THAT'S a NAS-ty BURN",
+          "intonationAndChunking": "That's a nasty BURN ↘ — one thought group, falling; focus on \"burn,\" with secondary stress on \"nasty.\"",
           "fastSpeechFeatures": [
-            "The assessment is delivered like a diagnosis — level and certain."
+            "\"That's a\": /s/ links straight into the weak article /ə/, \"tha-tsa.\"",
+            "\"a\": reduced to schwa /ə/."
           ],
-          "intonationAndChunking": "THAT'S a NAS-ty BURN ↘ — the fall lands on “burn,” the thing being graded.",
-          "keyDifference": "Careful and fluent delivery coincide; verdicts this short are not reduced, they are pronounced."
+          "keyDifference": "Carefully, \"That's\" and \"a\" are separate; fluently they fuse into \"thatsa,\" and \"burn\" carries the fall."
         },
-        "naturalSpeechIpa": "/ðæts ə ˈnæsti bɜrn/",
         "grammar": {
-          "structure": "A declarative clause: subject (That) + contracted copula (’s) + noun-phrase complement (a nasty burn).",
+          "structure": "Main clause: demonstrative subject + contracted copula (That's) + noun phrase complement (a nasty burn).",
           "points": [
             {
-              "label": "That’s a + noun as assessment",
-              "excerpt": "That's a nasty burn",
-              "explanation": "The frame classifies the thing in front of the speaker: “That’s a deep cut,” “That’s a big dog.” The demonstrative “that” keeps the assessment at inspection distance — she is looking at her own hand as if it were evidence."
+              "label": "Demonstrative pronoun + copula",
+              "excerpt": "That's",
+              "explanation": "\"That\" points to something visible (the burn); \"That's\" is the normal spoken contraction of \"that is.\""
+            },
+            {
+              "label": "Attributive adjective",
+              "excerpt": "a nasty burn",
+              "explanation": "The adjective sits before the noun; the indefinite article treats it as one instance being judged."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright kitchen daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a close look at the back of a woman’s hand with a red oil burn across the knuckle, her face in the background delivering a grim assessment."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a woman's hand held up under kitchen lights, a small red blistering burn on one knuckle, her other hand cradling it, softly blurred stovetop behind, natural window light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðæts ə ˈnæsti ˈbɝn/"
       }
     },
     {
       "id": "03",
       "text": "Right on the knuckle.",
       "speaker": "Betty",
-      "ipa": "/raɪt ɑn ðə ˈnʌkəl/",
+      "ipa": "/ˈraɪɾɑn ðə ˈnʌkəl/",
       "image": "rednote/betty-ep66/03.webp",
       "sourcePanels": [
         5
@@ -174,11 +208,11 @@
       "analysis": {
         "translation": "正好烫在指关节上。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a location fragment answering the unasked question “where?”: “right on the knuckle,” the worst spot, where skin stretches over bone and every bend reopens the burn. “Right on” again marks the exact point, as in EP.63’s “right on the bridge.”",
+          "status": "shared",
+          "explanation": "Yes — a natural spoken fragment in any variety of English; \"right on\" for exact location is everyday usage.",
           "evidence": [
-            "“Right on + body part” is the standard exact-location frame for injuries.",
-            "“Knuckle” is the everyday word for a finger joint — no anatomical term is used in speech."
+            "\"Right on the ...\" uses \"right\" as an intensifier meaning \"exactly,\" common in speech (\"right on the nose,\" \"right in the eye\").",
+            "Dropping \"It's\" or \"It got me\" is normal when the context makes the subject obvious."
           ]
         },
         "terms": [
@@ -186,284 +220,331 @@
             "term": "knuckle",
             "chinese": "指关节",
             "ipa": "/ˈnʌkəl/",
-            "originalMeaning": "Any of the finger joints, especially the ones that bulge when you make a fist. Burns and scrapes land there often because the knuckles lead the hand into the world — and hurt disproportionately because the skin is thin and always moving.",
+            "originalMeaning": "A joint of a finger, especially the bony bump where the finger meets the hand; here, the spot the hot oil hit.",
             "synonyms": [
               "finger joint"
             ],
             "antonyms": [
-              "palm",
               "fingertip"
             ],
             "examples": [
-              "He scraped his knuckles on the wall.",
-              "The burn is right on the knuckle, so it hurts every time I bend my finger."
+              "I scraped my knuckles on the brick wall.",
+              "He cracks his knuckles every time he gets nervous."
             ],
-            "historicalEvolution": "From Middle Low German knökel, “little bone” — the word names the bumps of bone under the skin."
+            "historicalEvolution": "From Middle English knokel, related to Middle Low German and Middle Dutch words for a small bone; originally also used of other joints such as the knee and elbow."
+          },
+          {
+            "term": "right on",
+            "chinese": "正好在……上",
+            "ipa": "/ˈraɪt ɑn/",
+            "originalMeaning": "\"right\" + a preposition means \"exactly, directly\" at a place or time; here, the burn landed exactly on the knuckle, the worst spot.",
+            "synonyms": [
+              "exactly on",
+              "smack on",
+              "directly on"
+            ],
+            "antonyms": [
+              "just off",
+              "near"
+            ],
+            "examples": [
+              "The bird landed right on my windshield.",
+              "The package showed up right on time."
+            ],
+            "historicalEvolution": "\"right\" as an adverb meaning \"exactly, straight\" goes back to Old English riht; its use as an intensifier before prepositions is long established. (The separate slang interjection \"Right on!\" is a 1960s Americanism.)"
           }
         ],
         "pronunciation": {
-          "slowIpa": "/raɪt ɑn ðə ˈnʌkəl/",
-          "fastIpa": "/raɪt ɑn ðə ˈnʌkəl/",
-          "carefulSpeakerGuide": "RIGHT on / the KNUCK-le",
+          "slowIpa": "/ˈraɪt ɑn ðə ˈnʌkəl/",
+          "fastIpa": "/ˈraɪɾɑn ðə ˈnʌkəl/",
+          "carefulSpeakerGuide": "RIGHT on the KNUCK-le",
           "fastSpeechFeatures": [
-            "A short, pointed fragment — the location is tapped out like a finger pointing at the spot."
+            "\"right on\": the /t/ flaps between vowels, \"rai-ddon\" /ˈraɪɾɑn/.",
+            "\"the\": weak /ðə/ before a consonant.",
+            "\"knuckle\": the k is silent, and the second syllable is a syllabic /l/, often heard as /ˈnʌkl̩/."
           ],
-          "intonationAndChunking": "RIGHT on the KNUCK-le ↘ — the precision word “right” and the body part share the stress.",
-          "keyDifference": "Careful and fluent delivery coincide; location fragments are already minimal."
+          "intonationAndChunking": "RIGHT on the KNUCKLE ↘ — one falling group; focus on \"knuckle,\" with emphasis on \"right.\"",
+          "keyDifference": "Carefully \"right on\" keeps a clear /t/; fluently it flaps to \"rai-ddon,\" and the phrase is one smooth unit."
         },
-        "naturalSpeechIpa": "/raɪt ɑn ðə ˈnʌkəl/",
         "grammar": {
-          "structure": "A verbless prepositional-phrase fragment: Right (precision intensifier) + on the knuckle (location phrase). The clause (“It landed / It burned me”) is omitted and understood.",
+          "structure": "Verbless fragment: adverbial intensifier (Right) + prepositional phrase of place (on the knuckle); the clause \"It got me\" or \"It's\" is understood from the previous line.",
           "points": [
             {
-              "label": "Right as precision intensifier",
-              "excerpt": "Right on the knuckle",
-              "explanation": "Before a preposition, “right” means “exactly, precisely” — right on the knuckle, right in the middle, right at the door. It rules out “near” and “around.”"
+              "label": "Ellipsis",
+              "excerpt": "Right on the knuckle.",
+              "explanation": "Only the new information (where) is said; subject and verb are recoverable from \"That's a nasty burn,\" which is typical of conversation."
+            },
+            {
+              "label": "Intensifying adverb before a prepositional phrase",
+              "excerpt": "Right on",
+              "explanation": "\"Right\" modifies the prepositional phrase, meaning \"exactly\"; it must come before the preposition."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright kitchen daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: an extreme close-up of a red burn mark sitting exactly on a finger knuckle, the hand flexed slightly in front of a stove."
+        "imagePrompt": "Photorealistic 16:9 photo, extreme close-up of a woman's hand with a fresh red burn mark right on the middle knuckle, her finger pointing at it, kitchen counter blurred behind, soft daylight; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈraɪɾɑn ðə ˈnʌkəl/"
       }
     },
     {
       "id": "04",
       "text": "My hand is officially out of commission.",
       "speaker": "Betty",
-      "ipa": "/maɪ hænd ɪz əˈfɪʃəli aʊɾ əv kəˈmɪʃən/",
+      "ipa": "/maɪ ˈhænz əˈfɪʃəli ˈaʊɾə kəˈmɪʃən/",
       "image": "rednote/betty-ep66/04.webp",
       "sourcePanels": [
         6
       ],
       "focus": "out of commission",
       "analysis": {
-        "translation": "我的手正式宣布罢工了。",
+        "translation": "我这只手正式宣告罢工了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — “out of commission” is the standard American idiom for something (a machine, a car, a body part) that is not working and cannot be used. “Officially” is the comic bureaucrat in the sentence: it pretends the shutdown has been formally announced. The caption’s lowercase start is the creator’s style.",
+          "status": "shared",
+          "explanation": "Yes — natural, idiomatic, and lightly humorous in American English; \"out of commission\" and jokey \"officially\" are both everyday, though not exclusive to the US.",
           "evidence": [
-            "“Out of commission” is the fixed idiom for out of service, used of machines and people alike.",
-            "“Officially” as a mock-formal intensifier is a common American joke device (“I’m officially done”)."
+            "\"out of commission\" is the standard idiom for a machine, vehicle, or body part that temporarily cannot be used.",
+            "\"officially\" is used playfully to announce a state as if declaring it formally (\"I'm officially exhausted\").",
+            "Applying a machine idiom to a body part is a common, natural exaggeration."
           ]
         },
         "terms": [
           {
             "term": "out of commission",
-            "chinese": "不能用了；罢工了；停用中",
-            "ipa": "/aʊt əv kəˈmɪʃən/",
-            "originalMeaning": "Out of working order — originally said of ships and machines taken out of active service, now used for anything from an elevator to a sprained ankle. It implies a formal status, not a momentary glitch: the hand is not resting, it is decommissioned.",
+            "chinese": "无法使用；暂时报废",
+            "ipa": "/ˌaʊt əv kəˈmɪʃən/",
+            "originalMeaning": "Not working or not usable, usually temporarily, because of damage, illness, or repair; here, her burned hand can't be used. Literally, a ship \"out of commission\" is not in active service.",
             "synonyms": [
+              "out of action",
               "out of order",
-              "down",
-              "out of service"
+              "laid up"
             ],
             "antonyms": [
+              "up and running",
               "in working order",
-              "back in service"
+              "back in action"
             ],
             "examples": [
-              "The printer is out of commission again.",
-              "With this flu, I’m out of commission for the week."
+              "The elevator's out of commission, so we'll have to take the stairs.",
+              "I was out of commission for a week with the flu."
             ],
-            "historicalEvolution": "A naval term: a ship “in commission” is in active service under orders; striking it from the list put it “out of commission.” The phrase sailed into general use in the 19th century."
+            "historicalEvolution": "From naval use: a warship \"in commission\" was manned and in active service, and \"out of commission\" was not (18th–19th century); later extended to machines, vehicles, and people."
           },
           {
             "term": "officially",
-            "chinese": "正式地（此处是戏谑的「官方宣布」）",
+            "chinese": "正式地（戏谑用法）",
             "ipa": "/əˈfɪʃəli/",
-            "originalMeaning": "In form, “according to the authorities.” In jokes like this one, it lends a fake press-release tone to a personal verdict — the speaker appoints herself the authority who certifies the hand’s shutdown.",
+            "originalMeaning": "Formally, by proper authority; in casual speech it is used humorously to declare that a state has clearly been reached, as she does about her hand.",
             "synonyms": [
-              "formally",
-              "on the record"
+              "now definitely",
+              "formally"
             ],
             "antonyms": [
-              "unofficially",
-              "roughly"
+              "unofficially"
             ],
             "examples": [
-              "I’m officially too old for all-night drives.",
-              "Summer is officially over — the pool is closed."
+              "It's 2 a.m., and I'm officially too tired to think.",
+              "With this cold front, winter is officially here."
             ],
-            "historicalEvolution": "From Latin officialis, “of a duty or office”; the mock-formal conversational use is a modern extension of the bureaucratic word."
+            "historicalEvolution": "From \"official\" (Latin officialis, \"of duty\"), in English since Middle English; the jokey declarative use is modern and colloquial."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/maɪ hænd ɪz əˈfɪʃəli aʊt əv kəˈmɪʃən/",
-          "fastIpa": "/maɪ hænd ɪz əˈfɪʃəli aʊɾ əv kəˈmɪʃən/",
-          "carefulSpeakerGuide": "my HAND / is of-FI-cial-ly / OUT of com-MIS-sion",
+          "slowIpa": "/maɪ ˈhænd ɪz əˈfɪʃəli ˌaʊt əv kəˈmɪʃən/",
+          "fastIpa": "/maɪ ˈhænz əˈfɪʃəli ˈaʊɾə kəˈmɪʃən/",
+          "carefulSpeakerGuide": "my HAND is of-FI-cial-ly / OUT of com-MIS-sion",
           "fastSpeechFeatures": [
-            "“Out of” flaps together in the fluent run: /aʊɾ əv/ — the idiom is pronounced as one block."
+            "\"hand is\": the /d/ is weak or dropped, and \"is\" reduces to /z/, \"han'z.\"",
+            "\"out of\": the /t/ flaps and \"of\" loses its /v/ before a consonant, \"ow-da\" /ˈaʊɾə/.",
+            "\"commission\": first syllable reduces to /kə/; stress on \"-MIS-.\""
           ],
-          "intonationAndChunking": "my HAND is of-FI-cial-ly OUT of com-MIS-sion ↘ — a mock announcement, with the final fall on “commission” like a stamp coming down.",
-          "keyDifference": "Careful delivery gives “officially” its full bureaucratic four syllables; fluent delivery keeps them too — the word is the joke — and only “out of” compresses."
+          "intonationAndChunking": "My HAND is officially ↗ / out of comMISSion ↘ — focus on \"out of commission,\" with a playful lift on \"officially.\"",
+          "keyDifference": "Carefully, \"out of\" has a clear /t/ and /v/; fluently it becomes \"outta,\" and \"hand is\" fuses to \"hanz.\""
         },
-        "naturalSpeechIpa": "/maɪ hænd ɪz əˈfɪʃəli aʊɾ əv kəˈmɪʃən/",
         "grammar": {
-          "structure": "A declarative clause: subject (My hand) + copula (is) + adverb (officially) + idiom complement (out of commission).",
+          "structure": "Main clause: subject (My hand) + copula (is) + sentence adverb (officially) + prepositional idiom as complement (out of commission).",
           "points": [
             {
-              "label": "Adverb before an idiom complement",
-              "excerpt": "officially out of commission",
-              "explanation": "“Officially” modifies the whole state, not a verb of announcing: the hand is not announced, it simply counts as officially out. Sentence adverbs like this grade the speaker’s stance toward the fact."
+              "label": "Copula + prepositional phrase as complement",
+              "excerpt": "is officially out of commission",
+              "explanation": "\"Out of commission\" works like an adjective after \"be,\" describing a state; it can't take \"very\" but can take \"completely\" or \"totally.\""
+            },
+            {
+              "label": "Adverb position",
+              "excerpt": "is officially",
+              "explanation": "The adverb goes after the verb \"be\" (not before it), the normal mid-position for adverbs with \"be.\""
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright kitchen daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman holds up her burned hand like an official exhibit, palm out, solemnly declaring it out of service in her kitchen."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman sitting at a kitchen table holding up her bandaged hand with a resigned, half-joking expression, a spatula abandoned on the counter beside her, soft evening light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/maɪ ˈhænz əˈfɪʃəli ˈaʊɾə kəˈmɪʃən/"
       }
     },
     {
       "id": "05",
       "text": "Oh, thank goodness for the freezer.",
       "speaker": "Betty",
-      "ipa": "/oʊ θæŋk ˈɡʊdnəs fər ðə ˈfrizər/",
+      "ipa": "/oʊ ˈθæŋ(k) ˈɡʊnəs fɚ ðə ˈfrizɚ/",
       "image": "rednote/betty-ep66/05.webp",
       "sourcePanels": [
         8
       ],
       "focus": "thank goodness",
       "analysis": {
-        "translation": "哦，谢天谢地还有冰柜。",
+        "translation": "哎，幸好有冰箱。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — “Thank goodness for X” is the standard American gratitude formula when a thing rescues you; “goodness” is the softened stand-in for “God” that keeps the phrase usable everywhere. Here the freezer’s cold interior is the first aid her burned hand needs. (The caption says freezer while the shot shows her hand inside the fridge — the formula, not the appliance label, is the lesson.)",
+          "status": "shared",
+          "explanation": "Yes — natural across English; \"thank goodness for ...\" is a common way to express relief and gratitude for something helpful.",
           "evidence": [
-            "“Thank goodness for…” is a fixed gratitude frame in American English.",
-            "“Goodness” as a euphemism for “God” in exclamations is centuries-old standard practice."
+            "\"thank goodness for + noun\" is a fixed pattern (\"thank goodness for coffee\").",
+            "\"goodness\" is a mild substitute for \"God,\" typical of polite or family-friendly speech.",
+            "\"the freezer\" is the precise word for the frozen compartment; Americans also say \"thank God for the freezer\" informally."
           ]
         },
         "terms": [
           {
             "term": "thank goodness for",
-            "chinese": "谢天谢地有……",
-            "ipa": "/θæŋk ˈɡʊdnəs fər/",
-            "originalMeaning": "A gratitude formula aimed at luck rather than a person: thank goodness for the freezer, for seatbelts, for neighbors with ladders. It credits the existence of the thing, not anyone’s kindness.",
+            "chinese": "幸亏有……；多亏了……",
+            "ipa": "/ˈθæŋk ˈɡʊdnəs fɔr/",
+            "originalMeaning": "A fixed expression of relief and gratitude that something exists or is available; here, she is grateful the freezer can cool her burn.",
             "synonyms": [
-              "thank God for (the direct form)",
-              "thank heavens for"
+              "thank God for",
+              "thank heavens for",
+              "good thing there's"
             ],
             "antonyms": [
-              "curse the day (the opposite sentiment)"
+              "curse"
             ],
             "examples": [
-              "Thank goodness for the spare tire.",
-              "Thank goodness for air conditioning in August."
+              "Thank goodness for GPS — I'd be lost without it.",
+              "Thank goodness for air conditioning on days like this."
             ],
-            "historicalEvolution": "“Goodness” replaced “God” in polite exclamations from the 18th century on, letting speakers keep the force of the oath without taking the name."
-          },
-          {
-            "term": "freezer",
-            "chinese": "冰柜；冰箱冷冻室",
-            "ipa": "/ˈfrizər/",
-            "originalMeaning": "The below-zero compartment or appliance that keeps food frozen — and, in an emergency, the coldest surface in the house to press a burn against. Everyday American English distinguishes “freezer” (frozen) from “fridge” (merely cold).",
-            "synonyms": [
-              "icebox (old-fashioned)"
-            ],
-            "antonyms": [
-              "fridge (cold, not frozen)"
-            ],
-            "examples": [
-              "Put the ice cream in the freezer, not the fridge.",
-              "She held the burn against the freezer shelf."
-            ],
-            "historicalEvolution": "From “freeze” (Old English freosan) + the instrument suffix -er — the box that freezes, named in the age of home refrigeration."
+            "historicalEvolution": "\"goodness\" as a euphemism for \"God\" in exclamations dates from the 17th–18th centuries; \"thank goodness\" is recorded by the 19th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊ θæŋk ˈɡʊdnəs fər ðə ˈfrizər/",
-          "fastIpa": "/oʊ θæŋk ˈɡʊdnəs fər ðə ˈfrizər/",
-          "carefulSpeakerGuide": "OH / THANK GOOD-ness / for the FREEZ-er",
+          "slowIpa": "/oʊ | ˈθæŋk ˈɡʊdnəs fɚ ðə ˈfrizɚ/",
+          "fastIpa": "/oʊ ˈθæŋ(k) ˈɡʊnəs fɚ ðə ˈfrizɚ/",
+          "carefulSpeakerGuide": "OH / THANK GOOD-ness for the FREEZ-er",
           "fastSpeechFeatures": [
-            "The gratitude is sighed out — a long, relieved delivery with no sharp reductions."
+            "\"thank goodness\": the /k/ is unreleased or dropped before /ɡ/.",
+            "\"goodness\": the /d/ is often swallowed before /n/, \"goo-ness.\"",
+            "\"for the\": \"for\" reduces to /fɚ/.",
+            "\"freezer\": final -er is r-colored /ɚ/."
           ],
-          "intonationAndChunking": "OH ↘ / THANK GOOD-ness for the FREEZ-er ↘ — relief falls gently; the focus is the rescuer, “the freezer.”",
-          "keyDifference": "Careful and fluent delivery are close; fluent speech just lets “for the” run light and unstressed into the stressed “freezer.”"
+          "intonationAndChunking": "OH ↘ / thank GOODness for the FREEZer ↘ — relief sigh, then focus on \"freezer.\"",
+          "keyDifference": "Careful speech keeps \"thank\" and \"goodness\" separate with a full /fɔr/; fluent speech runs \"thank-goodness-fer-the\" together and saves the stress for \"goodness\" and \"freezer.\""
         },
-        "naturalSpeechIpa": "/oʊ θæŋk ˈɡʊdnəs fər ðə ˈfrizər/",
         "grammar": {
-          "structure": "An elliptical exclamation of gratitude: (I) thank goodness + for-phrase (for the freezer). The subject and the act of thanking are compressed into the formula.",
+          "structure": "Interjection (Oh) + exclamatory formula (thank goodness) + prepositional phrase naming the cause of gratitude (for the freezer).",
           "points": [
             {
-              "label": "Thank goodness for + rescuer",
+              "label": "Fixed expression",
               "excerpt": "thank goodness for the freezer",
-              "explanation": "The “for” phrase names what is being thanked for — the thing whose existence saved the speaker. The pattern takes any noun: “thank goodness for smartphones,” “thank goodness for you.”"
+              "explanation": "An imperative-shaped formula with no subject; \"for\" introduces what you're grateful for. Use \"thank goodness (that) + clause\" for a situation: \"thank goodness it wasn't worse.\""
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright kitchen daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman presses her burned hand against the cold inner wall of an open freezer, eyes closed in relief."
+        "imagePrompt": "Photorealistic 16:9 photo, medium close-up of a young woman pressing a bag of frozen peas onto her hand in front of an open freezer, cold air mist, her face relaxing in relief, cool light from the freezer mixed with warm kitchen light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊ ˈθæŋ(k) ˈɡʊnəs fɚ ðə ˈfrizɚ/"
       }
     },
     {
       "id": "06",
       "text": "The cold really takes the edge off.",
       "speaker": "Betty",
-      "ipa": "/ðə koʊld ˈrɪli teɪks ði ɛdʒ ɔf/",
+      "ipa": "/ðə ˈkoʊl ˈrili ˈteɪks ði ˈɛdʒɔf/",
       "image": "rednote/betty-ep66/06.webp",
       "sourcePanels": [
         9
       ],
       "focus": "takes the edge off",
       "analysis": {
-        "translation": "这凉意真能缓解疼痛。",
+        "translation": "冰一冰确实能缓解不少。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — “take the edge off” is a core American idiom: to reduce the sharpness or intensity of something unpleasant — pain, hunger, stress, a harsh taste. The cold does not cure the burn; it blunts it. The video’s Chinese gloss 「会让人退缩」 is a mistranslation — nothing retreats here; the pain is dulled.",
+          "status": "shared",
+          "explanation": "Yes — natural idiomatic English everywhere; \"take the edge off\" is the standard way to say something reduces pain, hunger, or stress a bit.",
           "evidence": [
-            "“Take the edge off (the pain)” is a dictionary-standard idiom use.",
-            "The gloss’s “retreat” reading confuses the idiom with “back off” — the English is correct and idiomatic."
+            "\"takes the edge off\" is a fixed idiom meaning \"makes less intense,\" commonly used about pain.",
+            "\"The cold\" as a noun for coldness is natural here.",
+            "\"really\" adds emphasis before the idiom, common in speech."
           ]
         },
         "terms": [
           {
             "term": "take the edge off",
-            "chinese": "缓解；减轻（疼痛、不适、饥饿、紧张）",
-            "ipa": "/teɪk ðə ɛdʒ ɔf/",
-            "originalMeaning": "To blunt the sharpest part of an unpleasant sensation or feeling. The image is a blade: removing the edge leaves the thing present but no longer cutting. Used for pain, hunger (“a snack takes the edge off”), anxiety, and even strong flavors.",
+            "chinese": "缓解；减轻（痛苦等）",
+            "ipa": "/ˈteɪk ði ˈɛdʒ ɔf/",
+            "originalMeaning": "To make something unpleasant such as pain, hunger, anxiety, or cold less intense without removing it entirely; here, the cold eases the burn's sting. Literally, to blunt a blade's sharp edge.",
             "synonyms": [
+              "ease",
               "dull",
-              "blunt",
-              "soften",
-              "ease"
+              "soften"
             ],
             "antonyms": [
-              "sharpen",
+              "make worse",
               "intensify",
-              "make worse"
+              "aggravate"
             ],
             "examples": [
-              "The cold water really takes the edge off the burn.",
-              "A coffee takes the edge off my morning headache."
+              "A quick snack will take the edge off until dinner.",
+              "A hot shower took the edge off my sore muscles."
             ],
-            "historicalEvolution": "The literal phrase (removing a blade’s edge) is old; the figurative use for sensations is attested from the 19th century and is now the dominant one."
+            "historicalEvolution": "Figurative use of blunting a blade's edge, recorded in English since at least the 17th century for reducing the sharpness of feelings or sensations."
+          },
+          {
+            "term": "the cold",
+            "chinese": "冷；寒冷（的作用）",
+            "ipa": "/ðə ˈkoʊld/",
+            "originalMeaning": "Coldness as a thing in itself (cold temperature or a cold object's effect); here, the chill of the freezer on her hand. With \"a,\" \"a cold\" means the illness instead.",
+            "synonyms": [
+              "the chill",
+              "the ice"
+            ],
+            "antonyms": [
+              "the heat"
+            ],
+            "examples": [
+              "The cold makes my knees ache in the winter.",
+              "Bring gloves — the cold up there is brutal."
+            ],
+            "historicalEvolution": "From Old English cald; the nominal use \"the cold\" for low temperature is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðə koʊld ˈrɪli teɪks ðə ɛdʒ ɔf/",
-          "fastIpa": "/ðə koʊld ˈrɪli teɪks ði ɛdʒ ɔf/",
-          "carefulSpeakerGuide": "the COLD / REAL-ly / TAKES the EDGE OFF",
+          "slowIpa": "/ðə ˈkoʊld ˈrili ˈteɪks ði ˈɛdʒ ɔf/",
+          "fastIpa": "/ðə ˈkoʊl ˈrili ˈteɪks ði ˈɛdʒɔf/",
+          "carefulSpeakerGuide": "the COLD / REAL-ly TAKES the EDGE OFF",
           "fastSpeechFeatures": [
-            "“The” before a vowel sound shifts to /ði/ (“thee edge”) even in fluent speech — a small, automatic American adjustment."
+            "\"cold really\": the /d/ is often dropped between /l/ and /r/, \"cole really.\"",
+            "\"the edge\": \"the\" is /ði/ before a vowel.",
+            "\"edge off\": /dʒ/ links into the vowel of \"off,\" \"eh-joff.\""
           ],
-          "intonationAndChunking": "the COLD REAL-ly TAKES the EDGE OFF ↘ — a relieved, descending verdict; the focus is the idiom itself, “takes the edge off.”",
-          "keyDifference": "Careful delivery separates “takes / the / edge / off”; fluent delivery runs the idiom as one block with “the” lightened — idioms are pronounced as units."
+          "intonationAndChunking": "The COLD ↗ / really takes the EDGE off ↘ — topic \"the cold,\" then focus on \"edge.\"",
+          "keyDifference": "Carefully each word is distinct; fluently \"cold\" loses its /d/ and \"edge off\" links into one sound group."
         },
-        "naturalSpeechIpa": "/ðə koʊld ˈrɪli teɪks ði ɛdʒ ɔf/",
         "grammar": {
-          "structure": "A declarative clause: subject (The cold) + intensifier (really) + verb phrase (takes the edge off), where the idiom’s object is the fixed noun “the edge” and the thing dulled (the pain) is understood.",
+          "structure": "Main clause: subject (The cold) + adverb (really) + idiomatic verb phrase (takes the edge off); the object (the pain) is understood.",
           "points": [
             {
-              "label": "Fixed-object idiom",
+              "label": "Idiom with understood object",
               "excerpt": "takes the edge off",
-              "explanation": "In this idiom the object is frozen: it is always “the edge,” never “its edge” or “an edge.” The sufferer’s pain is not named in the sentence at all — the idiom assumes you know whose edge is being taken off."
+              "explanation": "The full form is \"take the edge off something\"; when the context makes the thing obvious, the object is dropped. Simple present states what it does generally and right now."
+            },
+            {
+              "label": "Emphatic adverb",
+              "excerpt": "really takes",
+              "explanation": "\"really\" before the verb intensifies it (\"truly\"); placed after (\"takes the edge off really\") would sound wrong."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright kitchen daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman keeps her burned hand pressed to a cold freezer wall, her expression softening as the cold dulls the pain."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a woman's hand resting on a frozen ice pack on a kitchen counter, her face in the background calmer and relieved, faint condensation on the pack, soft natural daylight; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈkoʊl ˈrili ˈteɪks ði ˈɛdʒɔf/"
       }
     },
     {
       "id": "07",
       "text": "I'm calling it quits on cooking — takeout for the rest of the week.",
       "speaker": "Betty",
-      "ipa": "/aɪm ˈkɔlɪŋ ɪɾ kwɪts ɑn ˈkʊkɪŋ ˈteɪkˌaʊt fər ðə rɛst əv ðə wik/",
+      "ipa": "/aɪm ˈkɔlɪn ɪt ˈkwɪts ɑn ˈkʊkɪn | ˈteɪkaʊt fɚ ðə ˈrɛstə ðə ˈwik/",
       "image": "rednote/betty-ep66/07.webp",
       "sourcePanels": [
         11,
@@ -471,101 +552,113 @@
       ],
       "focus": "calling it quits",
       "analysis": {
-        "translation": "我不做饭了——这周剩下的日子全点外卖。",
+        "translation": "我不做饭了，这周剩下几天全靠外卖。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — two everyday American pieces joined as one decision: “call it quits” (to stop an activity for good) and the verbless plan “takeout for the rest of the week.” The second half is a separate caption state in the video — the continuation of the same utterance — so the two are consolidated into one sentence here, with the image from the completing panel.",
+          "explanation": "Yes — natural, casual American English; \"takeout\" is the American word (British English says \"takeaway\"), and \"calling it quits\" is a common idiom.",
           "evidence": [
-            "“Call it quits” is the standard American idiom for abandoning an activity.",
-            "“Takeout” is the American word for restaurant food eaten at home (British: takeaway)."
+            "\"takeout\" for restaurant food taken home is characteristically American and Canadian; Britain uses \"takeaway.\"",
+            "\"calling it quits on + noun\" is a standard idiom for giving something up.",
+            "The dash introduces the consequence as a verbless fragment, a natural spoken shortcut for \"it's takeout for the rest of the week.\"",
+            "\"for the rest of the week\" is the usual time phrase."
           ]
         },
         "terms": [
           {
             "term": "call it quits",
-            "chinese": "决定不干了；就此罢手",
-            "ipa": "/kɔl ɪt kwɪts/",
-            "originalMeaning": "To declare an activity finished — you are not pausing, you are quitting. “Quits” is an old adjective meaning “even, settled, free of obligation”: calling it quits settles the account. “On cooking” names the abandoned activity.",
+            "chinese": "罢手；不干了",
+            "ipa": "/ˈkɔl ɪt ˈkwɪts/",
+            "originalMeaning": "To stop doing something, either for the day or for good, often after frustration; \"on + noun\" names the activity. Here, she gives up cooking for the week.",
             "synonyms": [
-              "call it a day (for today only)",
+              "give up",
               "throw in the towel",
-              "give up on"
+              "quit"
             ],
             "antonyms": [
               "keep at it",
-              "stick with it"
+              "stick with it",
+              "soldier on"
             ],
             "examples": [
-              "After the third leak, they called it quits on the renovation.",
-              "She called it quits on the band after five years."
+              "After ten hours of painting, we called it quits for the night.",
+              "They called it quits after six years of marriage."
             ],
-            "historicalEvolution": "“Quits” comes from Latin quietus, “at rest, discharged” — to be quits was to owe nothing; “call it quits” is recorded from the 19th century."
+            "historicalEvolution": "\"quits\" (\"even, settled\") is from medieval Latin quittus \"discharged\"; \"cry quits\" was used from the 17th century, and \"call it quits\" is recorded from the late 19th century, originally of being even with someone."
           },
           {
             "term": "takeout",
-            "chinese": "外卖（买回来吃的食物）",
+            "chinese": "外卖",
             "ipa": "/ˈteɪkˌaʊt/",
-            "originalMeaning": "Food bought at a restaurant to eat elsewhere — the American term (British English says “takeaway”). As a plan after a cooking injury it needs no verb: “takeout for the rest of the week” is a complete schedule in five words.",
+            "originalMeaning": "Prepared restaurant food bought to eat elsewhere, usually at home; here, what she'll live on instead of cooking.",
             "synonyms": [
-              "takeaway (British)",
-              "delivery (brought to you)"
+              "delivery",
+              "carryout",
+              "to-go food"
             ],
             "antonyms": [
-              "home cooking (what she is quitting)"
+              "home cooking",
+              "dining in"
             ],
             "examples": [
-              "We do takeout every Friday.",
-              "No cooking tonight — it’s a takeout night."
+              "We were too tired to cook, so we ordered Thai takeout.",
+              "There's leftover takeout in the fridge if you're hungry."
             ],
-            "historicalEvolution": "An American compound from the 1940s–50s, when “take out” food became a restaurant category of its own."
+            "historicalEvolution": "American compound from the verb phrase \"take out,\" used for restaurant food bought to go from the mid-20th century; British English uses \"takeaway.\""
           },
           {
             "term": "for the rest of the week",
-            "chinese": "在本周剩下的时间里",
-            "ipa": "/fər ðə rɛst əv ðə wik/",
-            "originalMeaning": "From now until the week ends — a bounded sentence for the injured hand: the ban on cooking has an expiry date, which makes the vow realistic instead of dramatic.",
+            "chinese": "这周剩下的日子",
+            "ipa": "/fɚ ðə ˈrɛst əv ðə ˈwik/",
+            "originalMeaning": "From now until the end of the current week; here, how long her takeout plan lasts.",
             "synonyms": [
-              "for the rest of the day",
-              "through Sunday"
+              "until the weekend",
+              "through the end of the week"
             ],
             "antonyms": [
-              "forever (the unbounded version)"
+              "just for today"
             ],
             "examples": [
-              "I’m taking the train for the rest of the week.",
-              "Leftovers for the rest of the week, then we shop again."
+              "It's supposed to rain for the rest of the week.",
+              "I'm working from home for the rest of the week."
             ],
-            "historicalEvolution": "“Rest” here is the remainder (from Old French reste, what is left behind), not relaxation — the two “rests” are different words that converged in spelling."
+            "historicalEvolution": "Built from \"rest\" in the sense \"remainder\" (from Old French reste), in English since late Middle English; the phrase itself is an ordinary combination."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm ˈkɔlɪŋ ɪt kwɪts ɑn ˈkʊkɪŋ ˈteɪkˌaʊt fər ðə rɛst əv ðə wik/",
-          "fastIpa": "/aɪm ˈkɔlɪŋ ɪɾ kwɪts ɑn ˈkʊkɪŋ ˈteɪkˌaʊt fər ðə rɛst əv ðə wik/",
-          "carefulSpeakerGuide": "I'M CALL-ing it QUITS / on COOK-ing — TAKE-out / for the REST of the WEEK",
+          "slowIpa": "/aɪm ˈkɔlɪŋ ɪt ˈkwɪts ɑn ˈkʊkɪŋ | ˈteɪkˌaʊt fɚ ðə ˈrɛst əv ðə ˈwik/",
+          "fastIpa": "/aɪm ˈkɔlɪn ɪt ˈkwɪts ɑn ˈkʊkɪn | ˈteɪkaʊt fɚ ðə ˈrɛstə ðə ˈwik/",
+          "carefulSpeakerGuide": "i'm CALL-ing it QUITS on COOK-ing / TAKE-out / for the REST of the WEEK",
           "fastSpeechFeatures": [
-            "“It” flaps lightly against “quits” in the fluent run: /ɪɾ kwɪts/.",
-            "The dash is a real pause — the plan is announced as a second, separate beat after the vow."
+            "\"calling\" and \"cooking\": -ing is reduced to /ɪn/.",
+            "\"it quits\": the /t/ of \"it\" is unreleased before /k/.",
+            "\"rest of the\": \"of\" loses /v/ before \"the,\" \"RES-tuh-the.\"",
+            "\"for\": weak /fɚ/."
           ],
-          "intonationAndChunking": "I'M CALL-ing it QUITS on COOK-ing ↘ / TAKE-out for the REST of the WEEK ↘ — vow first, then the replacement plan, each with its own fall.",
-          "keyDifference": "Careful delivery separates the vow and the plan into two clear statements; fluent delivery keeps the pause but runs each half tighter, like a decision being announced while walking away from the stove."
+          "intonationAndChunking": "I'm calling it QUITS on cooking ↘ / TAKEout ↗ / for the rest of the WEEK ↘ — focus on \"quits\" and \"takeout,\" a short pause at the dash.",
+          "keyDifference": "Carefully, \"rest of the\" keeps its /v/ and the -ing endings have /ŋ/; fluently it's \"callin' it quits on cookin',\" \"rest-uh-the week.\""
         },
-        "naturalSpeechIpa": "/aɪm ˈkɔlɪŋ ɪɾ kwɪts ɑn ˈkʊkɪŋ ˈteɪkˌaʊt fər ðə rɛst əv ðə wik/",
         "grammar": {
-          "structure": "Two coordinated parts: a full clause (I’m calling it quits on cooking) + a verbless plan phrase (takeout for the rest of the week), joined by a dash that works like “and instead.”",
+          "structure": "Main clause: subject (I) + present progressive idiom (am calling it quits) + prepositional phrase (on cooking) — dash — verbless fragment: noun (takeout) + time phrase (for the rest of the week).",
           "points": [
             {
-              "label": "Call it quits on + activity",
-              "excerpt": "calling it quits on cooking",
-              "explanation": "The idiom takes “on” plus the abandoned activity (“call it quits on the project”). The progressive “I’m calling” presents the quitting as happening at the moment of speech — a decision performed, not reported."
+              "label": "Present progressive for a decision",
+              "excerpt": "I'm calling it quits",
+              "explanation": "The progressive announces a decision taking effect now; \"I call it quits\" would sound like a habit, and \"I'll call it quits\" like a plan just being made."
             },
             {
-              "label": "Verbless plan phrase",
+              "label": "Preposition + gerund",
+              "excerpt": "on cooking",
+              "explanation": "After a preposition, a verb takes the -ing form; \"on\" names what is being given up."
+            },
+            {
+              "label": "Verbless fragment after a dash",
               "excerpt": "takeout for the rest of the week",
-              "explanation": "The second half drops its verb (“We’ll have takeout…”) because the decision context supplies it. Such fragments are normal in announcements and plans."
+              "explanation": "The dash introduces the consequence; \"it's\" or \"I'm getting\" is understood, which keeps the line punchy."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright kitchen daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman closes a cookbook and turns away from the stove with finality, phone in her good hand, ready to order takeout instead."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman on a couch with a bandaged hand, cheerfully scrolling a food-delivery app on her phone, a stack of takeout containers on the coffee table, cozy evening lamp light; screen content blurred; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪm ˈkɔlɪn ɪt ˈkwɪts ɑn ˈkʊkɪn | ˈteɪkaʊt fɚ ðə ˈrɛstə ðə ˈwik/"
       }
     }
   ]

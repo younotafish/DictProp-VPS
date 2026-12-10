@@ -13,220 +13,253 @@
       "id": "01",
       "text": "Whoa, get off! Get down!",
       "speaker": "Victim",
-      "ipa": "/woʊ ɡɛt ɔf ɡɛt daʊn/",
+      "ipa": "/ˈwoʊ | ɡɛˈɾɔf | ɡɛʔ ˈdaʊn/",
       "image": "rednote/betty-ep55/01.webp",
       "sourcePanels": [
         4
       ],
       "focus": "get off",
       "analysis": {
-        "translation": "哇，下去！下去！",
+        "translation": "哇，走开！下去！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — get off and get down are exactly the commands an American shouts at a dog jumping up on them; whoa opens it as a startled brake. The burned-in caption is all lowercase with no punctuation; the exclamation points here restore the shouted delivery.",
+          "status": "shared",
+          "explanation": "Yes — exactly what an American (or any English speaker) shouts when a dog jumps up on them; natural, urgent, and informal.",
           "evidence": [
-            "Get off is the standard command to a dog (or person) physically on you — compare get off me.",
-            "Get down is the paired command to a jumping dog, the everyday alternative to the trained command off."
+            "\"Whoa\" is the standard startled interjection when something comes at you suddenly.",
+            "\"Get off!\" tells the dog to stop jumping on or touching the speaker's body.",
+            "\"Get down!\" is the usual command for a dog to put its front paws back on the ground; \"Down!\" alone is also common."
           ]
         },
         "terms": [
           {
-            "term": "get off",
-            "chinese": "下去；离开（我身上）",
-            "ipa": "/ɡɛt ɔf/",
-            "originalMeaning": "To climb down from or stop touching someone or something; said to a jumping dog it orders the paws off the person's body. Off marks separation and removal.",
-            "synonyms": [
-              "get down",
-              "back off",
-              "get away"
-            ],
-            "antonyms": [
-              "stay on",
-              "jump up"
-            ],
-            "examples": [
-              "Get off the counter — cats don't belong there.",
-              "I told the puppy to get off my lap."
-            ],
-            "historicalEvolution": "Off is Old English of, 'away from'; get off as a removal command is the modern phrasal-verb heir of that separation sense."
-          },
-          {
             "term": "whoa",
-            "chinese": "哇；吁（喝止声）",
+            "chinese": "哇；哎哟",
             "ipa": "/woʊ/",
-            "originalMeaning": "A startled cry meaning 'stop, slow down'; originally a command to a horse, now a general brake on any sudden event.",
+            "originalMeaning": "An interjection of surprise or alarm, or a call to slow down or stop; here, a startled reaction to the dog lunging.",
             "synonyms": [
-              "hold on",
-              "easy there"
+              "hey",
+              "woah",
+              "yikes"
             ],
             "antonyms": [],
             "examples": [
-              "Whoa, that's way too much salt.",
-              "Whoa — watch where you're going!"
+              "Whoa, slow down — you almost hit that cyclist.",
+              "Whoa, this place is way bigger than I expected."
             ],
-            "historicalEvolution": "Whoa began as a horse-handler's stop command (a variant of ho) and broadened in 19th-century American speech into a general exclamation of surprise."
+            "historicalEvolution": "A variant of ho, a call used to make horses stop, recorded from the 1800s; it later broadened to general surprise."
+          },
+          {
+            "term": "get off",
+            "chinese": "走开；别扑我",
+            "ipa": "/ˌɡɛt ˈɔf/",
+            "originalMeaning": "A command to stop touching, climbing on, or leaning on someone or something; here, telling the dog to stop jumping on her.",
+            "synonyms": [
+              "get away",
+              "back off",
+              "let go"
+            ],
+            "antonyms": [
+              "come here",
+              "get on"
+            ],
+            "examples": [
+              "Get off the couch, buddy — you're shedding everywhere.",
+              "Hey, get off me! That tickles!"
+            ],
+            "historicalEvolution": "Get combined with the adverb off in the sense \"remove oneself from a surface,\" in use since Middle English."
+          },
+          {
+            "term": "get down",
+            "chinese": "下去；趴下",
+            "ipa": "/ˌɡɛt ˈdaʊn/",
+            "originalMeaning": "To move from a higher position to the ground; as a dog command it means \"put your paws back on the floor.\" Here, ordering the dog off her.",
+            "synonyms": [
+              "down",
+              "off"
+            ],
+            "antonyms": [
+              "get up",
+              "jump up"
+            ],
+            "examples": [
+              "Get down from that counter before you fall.",
+              "Max, get down! Don't jump on the guests."
+            ],
+            "historicalEvolution": "Get + down in the physical sense \"descend\" dates from Middle English; its use as a standard dog-training command is modern."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/woʊː ɡɛt ɔːf ɡɛt daʊn/",
-          "fastIpa": "/woʊ ɡɛt ɔf ɡɛt daʊn/",
-          "carefulSpeakerGuide": "WHOA / GET OFF / GET DOWN",
+          "slowIpa": "/ˈwoʊ | ˈɡɛt ˈɔf | ˈɡɛt ˈdaʊn/",
+          "fastIpa": "/ˈwoʊ | ɡɛˈɾɔf | ɡɛʔ ˈdaʊn/",
+          "carefulSpeakerGuide": "WHOA, / get OFF! / get DOWN!",
           "fastSpeechFeatures": [
-            "The /t/ of get links into off and down with no pause — the two commands run as one urgent burst."
+            "\"get off\": the /t/ before a vowel becomes a flap, [ɡɛˈɾɔf].",
+            "\"get down\": the /t/ becomes a glottal stop before /d/, [ɡɛʔ ˈdaʊn].",
+            "\"off\": many Americans say [ɑf] instead of [ɔf]."
           ],
-          "intonationAndChunking": "WHOA ↗ GET OFF ↘ GET DOWN ↘ — alarm first, then two sharp falling commands.",
-          "keyDifference": "Careful speech separates the commands; fluent delivery fires them as a single burst while the dog is mid-jump."
+          "intonationAndChunking": "WHOA ↗ / get OFF! ↘ / get DOWN! ↘ — three short thought groups; a rising startle, then two sharp falling commands with stress on OFF and DOWN.",
+          "keyDifference": "Careful speech separates each /t/; real shouted speech flaps \"get off\" into \"geh-doff\" and swallows the /t/ in \"get down.\""
         },
-        "naturalSpeechIpa": "/woʊ ɡɛt ɔf ɡɛt daʊn/",
         "grammar": {
-          "structure": "Two bare imperatives (get off, get down) preceded by the interjection whoa, with the subject — the dog — unexpressed.",
+          "structure": "Interjection \"Whoa,\" + two imperative clauses, each verb \"get\" + adverbial particle (\"off,\" \"down\"); the subject is understood.",
           "points": [
             {
-              "label": "Paired imperatives to an animal",
-              "excerpt": "get off! Get down!",
-              "explanation": "Imperatives to dogs omit the subject as imperatives do, and the pairing covers both halves of the problem: off removes the paws from her body, down returns the dog to the floor. Either alone would leave the command incomplete."
+              "label": "Imperative of a phrasal verb",
+              "excerpt": "get off",
+              "explanation": "\"Get\" + particle forms a phrasal verb of movement. With no object, \"off\" means \"off me\"; the imperative gives an urgent command."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: inside a bright apartment elevator, a large husky rearing up with its front paws against a young woman pressed to the wall, her hands raised defensively, the dog's leash trailing loose on the floor, shot at close range in natural indoor light."
+        "imagePrompt": "Photorealistic 16:9 medium shot inside a residential elevator: an unleashed husky jumps up with its front paws on a startled young woman's chest, and she flinches back against the elevator wall with her hands raised; the dog's owner stands casually beside them; even overhead elevator light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwoʊ | ɡɛˈɾɔf | ɡɛʔ ˈdaʊn/"
       }
     },
     {
       "id": "02",
       "text": "What is wrong with you?",
       "speaker": "Dog owner",
-      "ipa": "/wʌt ɪz rɔŋ wɪð ju/",
+      "ipa": "/ˈwʌɾ ˈɪz ˈrɔŋ wɪθ jə/",
       "image": "rednote/betty-ep55/02.webp",
       "sourcePanels": [
         5
       ],
       "focus": "wrong with you",
       "analysis": {
-        "translation": "你怎么回事？",
+        "translation": "你有毛病吧？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — What is wrong with you? is the standard American challenge to someone whose reaction seems unreasonable; the dog owner turns it on the victim, blaming her for flinching. The speaker attribution follows the dialogue logic in the source notes: this line and the two that follow are the owner's voice.",
+          "status": "shared",
+          "explanation": "Yes — a very common, rude American way to say someone is behaving badly or strangely; also used in British English. The uncontracted \"is\" makes it more emphatic than the usual \"What's wrong with you?\"",
           "evidence": [
-            "What's wrong with you? is the everyday contracted form; the full form here sounds slightly more formal and more offended.",
-            "The question is rhetorical blame, not a request for a diagnosis."
+            "\"What's wrong with you?\" in this tone is an accusation (\"You're acting crazy\"), not a sincere question about health.",
+            "Saying \"What is\" instead of \"What's,\" with stress on \"is\" or \"wrong,\" adds exasperation.",
+            "Close alternatives: \"What's your problem?\" \"Are you crazy?\""
           ]
         },
         "terms": [
           {
-            "term": "what is wrong with you",
-            "chinese": "你怎么回事？（责备）",
-            "ipa": "/wʌt ɪz rɔŋ wɪð ju/",
-            "originalMeaning": "A rhetorical challenge implying the other person's behavior, not their health, is the problem; wrong with you locates the fault inside the person.",
+            "term": "what's wrong with you?",
+            "chinese": "你有毛病吧？你怎么回事？",
+            "ipa": "/ˈwʌts ˈrɔŋ wɪð ju/",
+            "originalMeaning": "Literally a question about someone's health, but said angrily it accuses the person of behaving unreasonably; here, a hostile reaction to the other person's outburst.",
             "synonyms": [
-              "what's your problem",
-              "what's gotten into you"
+              "what's your problem?",
+              "are you crazy?",
+              "what's the matter with you?"
             ],
             "antonyms": [
-              "you're right",
-              "fair enough"
+              "are you okay?"
             ],
             "examples": [
-              "What is wrong with you? You can't just grab people's bags.",
-              "He laughed at the funeral — what is wrong with him?"
+              "You just ran a red light! What's wrong with you?",
+              "What is wrong with you? Why would you tell her that?"
             ],
-            "historicalEvolution": "Wrong is Old Norse rangr, 'crooked, unjust'; the what's-wrong-with-you challenge is a 20th-century American conversational formula."
+            "historicalEvolution": "Wrong in the sense \"out of order, amiss\" dates from Middle English; the accusatory use of the question is common in 20th-century speech."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wʌt ɪz rɔŋ wɪð juː/",
-          "fastIpa": "/wʌt ɪz rɔŋ wɪð ju/",
-          "carefulSpeakerGuide": "WHAT is WRONG with you",
+          "slowIpa": "/ˈwʌt ˈɪz ˈrɔŋ wɪð ˈju/",
+          "fastIpa": "/ˈwʌɾ ˈɪz ˈrɔŋ wɪθ jə/",
+          "carefulSpeakerGuide": "WHAT IS WRONG with YOU?",
           "fastSpeechFeatures": [
-            "Is stays light and unstressed; the weight falls on wrong and you, the two blame words."
+            "\"What is\": the /t/ flaps before the vowel, [ˈwʌɾ ˈɪz].",
+            "\"with you\": the /ð/ often devoices to [θ] before /j/, and \"you\" weakens to [jə].",
+            "\"wrong\": many Americans say [rɑŋ]."
           ],
-          "intonationAndChunking": "WHAT is WRONG with YOU ↗ — a rising, accusatory question that expects no answer.",
-          "keyDifference": "Careful speech spreads the stress evenly; fluent delivery concentrates everything on wrong and you."
+          "intonationAndChunking": "What IS WRONG with you? ↘ — one thought group; a wh-question with a falling end, strongest stress on IS or WRONG.",
+          "keyDifference": "Careful speech separates every word; fluent, irritated speech flaps \"what is\" into \"wuh-diz\" and weakens \"you\" so the stress stays on the accusation."
         },
-        "naturalSpeechIpa": "/wʌt ɪz rɔŋ wɪð ju/",
         "grammar": {
-          "structure": "One interrogative clause: question word what + copula is + predicative adjective phrase wrong with you.",
+          "structure": "Wh-question: subject \"What\" + verb \"is\" + adjective \"wrong\" + prepositional phrase \"with you\".",
           "points": [
             {
-              "label": "Rhetorical wh-question of blame",
-              "excerpt": "What is wrong with you?",
-              "explanation": "Formally a question about a fault, functionally an accusation. Wrong with you frames the victim's normal flinch as a personal defect — which is why the victim's later lines escalate instead of answering it."
+              "label": "Wh-word as subject (no inversion)",
+              "excerpt": "What is wrong",
+              "explanation": "Because \"what\" is the subject, there is no auxiliary \"do\" and no inversion. Using the full form \"is\" instead of \"What's\" puts extra stress on the verb for emphasis."
+            },
+            {
+              "label": "Adjective + \"with\"",
+              "excerpt": "wrong with you",
+              "explanation": "\"Wrong with\" + person/thing names where the problem lies (\"What's wrong with the car?\")."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: inside an apartment elevator, a woman in her thirties standing protectively beside a large husky, glaring at another woman with an offended expression, one hand raised in a 'calm down' gesture, medium shot in flat indoor light."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a residential elevator: a defensive dog owner holding no leash scowls and gestures dismissively at a shaken young woman, while a husky sits between them; harsh-but-natural overhead elevator lighting, steel walls. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwʌɾ ˈɪz ˈrɔŋ wɪθ jə/"
       }
     },
     {
       "id": "03",
       "text": "Relax.",
       "speaker": "Dog owner",
-      "ipa": "/rɪˈlæks/",
+      "ipa": "/rəˈlæks/",
       "image": "rednote/betty-ep55/03.webp",
       "sourcePanels": [
         6
       ],
       "focus": "Relax",
       "analysis": {
-        "translation": "放松点。",
+        "translation": "淡定点。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a one-word Relax. is the classic American dismissive command, and from a dog owner whose pet is jumping on a stranger it lands as pure deflection: the problem, she claims, is the victim's tension.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; said to someone upset, it is dismissive and usually makes them angrier.",
           "evidence": [
-            "Relax as a bare imperative is a fixed calming formula — and a notorious one, since ordering someone to relax rarely relaxes them.",
-            "Paired with He doesn't bite, it forms the standard two-part brush-off of an irresponsible owner."
+            "\"Relax\" as a one-word imperative tells someone their reaction is excessive.",
+            "Americans also say \"Chill,\" \"Calm down,\" or \"Take it easy\" in the same situation.",
+            "In a conflict it implies the speaker thinks the other person is overreacting."
           ]
         },
         "terms": [
           {
             "term": "relax",
-            "chinese": "放松点；别紧张",
+            "chinese": "放松；别激动",
             "ipa": "/rɪˈlæks/",
-            "originalMeaning": "To release physical and mental tension; as a one-word command it tells the listener their reaction, not the situation, is excessive.",
+            "originalMeaning": "To become less tense or anxious; as a command to an upset person it means \"stop overreacting.\" Here, the dog owner brushes off the woman's fear.",
             "synonyms": [
               "calm down",
-              "take it easy",
-              "chill out"
+              "chill",
+              "take it easy"
             ],
             "antonyms": [
-              "tense up",
+              "panic",
               "freak out"
             ],
             "examples": [
-              "Relax, it's just a drill.",
-              "She told me to relax, which made it worse."
+              "Relax, the flight's only delayed twenty minutes.",
+              "I can't relax until I hear back about the job."
             ],
-            "historicalEvolution": "Relax is from Latin relaxare, 'to loosen again'; the dismissive imperative use is modern conversational American."
+            "historicalEvolution": "From Latin relaxare, \"to loosen\"; in English from the 1400s for loosening something, and \"to become less tense\" from the 1900s."
           }
         ],
         "pronunciation": {
           "slowIpa": "/rɪˈlæks/",
-          "fastIpa": "/rɪˈlæks/",
+          "fastIpa": "/rəˈlæks/",
           "carefulSpeakerGuide": "re-LAX",
           "fastSpeechFeatures": [
-            "A single two-syllable word with final stress; there is nothing to reduce."
+            "\"Relax\": the first vowel weakens to schwa, [rəˈlæks].",
+            "\"Relax\": dismissive delivery often stretches the stressed vowel, [rəˈlæːks]."
           ],
-          "intonationAndChunking": "ReLAX ↘ — one flat falling beat, delivered like a verdict.",
-          "keyDifference": "Careful and fluent delivery coincide; the flatness is the message."
+          "intonationAndChunking": "reLAX. ↘ — one word, a long falling pitch on LAX; the dismissive tone comes from the drawl.",
+          "keyDifference": "Careful speech gives \"re-\" a clear vowel; casual speech reduces it to \"ruh\" and stretches the stressed syllable."
         },
-        "naturalSpeechIpa": "/rɪˈlæks/",
         "grammar": {
-          "structure": "A single bare imperative with subject and object unexpressed — the whole speech act is the one verb.",
+          "structure": "One-word imperative clause: verb \"Relax\" with understood subject \"you\".",
           "points": [
             {
-              "label": "One-word imperative as dismissal",
+              "label": "Imperative",
               "excerpt": "Relax",
-              "explanation": "An imperative needs no subject, and this one needs no object either: relax is used absolutely, ordering a state change in the listener. Its brevity is what makes it dismissive — no reason is offered because, to the owner, none is needed."
+              "explanation": "The base form gives a direct command. With no softener (\"Just relax\" or \"Please relax\"), it sounds curt and dismissive."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: inside an apartment elevator, a woman holding a husky's collar loosely, palm raised toward another woman in a placating gesture, her expression unbothered, medium close shot in flat indoor light."
+        "imagePrompt": "Photorealistic 16:9 medium shot in an apartment elevator: a casually dressed dog owner raises both palms in a dismissive calm-down gesture toward an upset young woman pressed against the wall, while a husky without a leash wags its tail at her feet; even overhead elevator light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/rəˈlæks/"
       }
     },
     {
       "id": "04",
       "text": "He doesn't bite.",
       "speaker": "Dog owner",
-      "ipa": "/hi ˈdʌzənt baɪt/",
+      "ipa": "/i ˈdʌzn̩ ˈbaɪt/",
       "image": "rednote/betty-ep55/04.webp",
       "sourcePanels": [
         6
@@ -235,404 +268,408 @@
       "analysis": {
         "translation": "它不咬人。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — He doesn't bite is the stock reassurance of American dog owners everywhere; bite needs no object because the understood object is 'people, you, anyone'. Note the owner calls the dog he, the normal pronoun for a pet whose sex is known.",
+          "status": "shared",
+          "explanation": "Yes — the standard reassurance dog owners give in American English and everywhere else.",
           "evidence": [
-            "Doesn't bite is the fixed reassurance formula, heard at every dog park and front door in the US.",
-            "The present simple states a permanent character trait, not a promise about this moment — which is exactly the victim's problem."
+            "The simple present \"doesn't bite\" describes the dog's general habit, not one moment.",
+            "Using \"He\" for a pet dog is normal and natural in American speech; \"it\" sounds detached.",
+            "\"He's friendly\" is the other common line owners use in this situation."
           ]
         },
         "terms": [
           {
-            "term": "bite",
-            "chinese": "咬",
-            "ipa": "/baɪt/",
-            "originalMeaning": "To cut or grip with the teeth; used absolutely (with no object) it describes a dog's general disposition toward people.",
+            "term": "he doesn't bite",
+            "chinese": "它不咬人",
+            "ipa": "/hi ˈdʌzənt ˈbaɪt/",
+            "originalMeaning": "A set reassurance meaning a dog or animal is harmless and never bites people; here, the owner uses it to dismiss the woman's fear.",
             "synonyms": [
-              "snap at",
-              "nip"
+              "he's friendly",
+              "he's harmless",
+              "he won't hurt you"
             ],
             "antonyms": [
-              "lick",
-              "nuzzle"
+              "he bites",
+              "he's aggressive"
             ],
             "examples": [
-              "Don't worry, the cat doesn't bite.",
-              "The sign warned that the dog might bite."
+              "You can pet her — she doesn't bite.",
+              "Don't worry about the cat; he hisses, but he doesn't bite."
             ],
-            "historicalEvolution": "Bite is Old English bitan; the object-less disposition use (the dog bites / doesn't bite) is centuries old."
+            "historicalEvolution": "A transparent use of bite (Old English bītan) in the habitual present; the phrase is a familiar formula, sometimes used jokingly of people (\"Come in, I don't bite\")."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/hiː ˈdʌzənt baɪt/",
-          "fastIpa": "/hi ˈdʌzənt baɪt/",
-          "carefulSpeakerGuide": "He DOES-n't BITE",
+          "slowIpa": "/hi ˈdʌzənt ˈbaɪt/",
+          "fastIpa": "/i ˈdʌzn̩ ˈbaɪt/",
+          "carefulSpeakerGuide": "he DOES-n't BITE",
           "fastSpeechFeatures": [
-            "He weakens to a light /hi/; the stress pattern is a reassuring seesaw ending on bite."
+            "\"He\": the /h/ often drops when unstressed, [i].",
+            "\"doesn't\": the second syllable becomes a syllabic [n̩], and the /t/ drops or becomes a glottal stop before /b/.",
+            "\"bite\": the final /t/ is usually unreleased."
           ],
-          "intonationAndChunking": "He DOESn't BITE ↘ — a calm, closed fall meant to end the discussion.",
-          "keyDifference": "Careful speech gives he its full length; fluent delivery lightens it and leans on doesn't bite as one reassurance chunk."
+          "intonationAndChunking": "He DOESn't BITE. ↘ — one thought group; stress on DOES and BITE, falling to sound reassuring.",
+          "keyDifference": "Careful speech says \"does-ent\" with a clear /t/; fluent speech gives \"duzn\" with no /t/ before \"bite.\""
         },
-        "naturalSpeechIpa": "/hi ˈdʌzənt baɪt/",
         "grammar": {
-          "structure": "One independent clause in the present simple: subject he + negative auxiliary doesn't + bare verb bite, with the object ellipted.",
+          "structure": "Single main clause: subject \"He\" + negative auxiliary \"doesn't\" + verb \"bite\" (intransitive).",
           "points": [
             {
-              "label": "Present simple for a permanent trait",
-              "excerpt": "He doesn't bite",
-              "explanation": "The simple present doesn't report this moment — it certifies the dog's character in general. That is the rhetorical trick: a jumping, uncontrolled dog is answered with a claim about his nature, as if the nature settled the behavior."
+              "label": "Simple present for habits and characteristics",
+              "excerpt": "doesn't bite",
+              "explanation": "The simple present states what the dog generally does. \"He isn't biting\" would only describe this moment and would not reassure anyone."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: inside an apartment elevator, a husky standing on all fours looking up with its mouth closed while its owner gestures reassuringly, a second woman keeping her distance against the wall, medium shot in flat indoor light."
+        "imagePrompt": "Photorealistic 16:9 medium shot in an apartment elevator: a dog owner smiles and pats the head of an unleashed husky while speaking breezily to a tense young woman who keeps her distance with arms crossed protectively; natural overhead elevator light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/i ˈdʌzn̩ ˈbaɪt/"
       }
     },
     {
       "id": "05",
       "text": "I don't care.",
       "speaker": "Victim",
-      "ipa": "/aɪ doʊnt kɛr/",
+      "ipa": "/aɪ ˈdoʊn ˈkɛr/",
       "image": "rednote/betty-ep55/05.webp",
       "sourcePanels": [
         7
       ],
       "focus": "don't care",
       "analysis": {
-        "translation": "我才不管。",
+        "translation": "我不管。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — I don't care is the standard American brush-back: the dog's temperament is irrelevant to her, because the issue is the missing leash, not the dog's intentions.",
+          "status": "shared",
+          "explanation": "Yes — natural in all varieties; here it means \"that's irrelevant to me,\" a blunt rejection of the owner's excuse.",
           "evidence": [
-            "Don't care used absolutely — no about-phrase — dismisses the whole preceding argument in one stroke.",
-            "The flat period delivery, not an exclamation, is what makes it cold rather than panicked."
+            "\"I don't care\" rejects the other person's argument as beside the point.",
+            "Said firmly, it is assertive rather than indifferent; Americans might add \"I don't care if he bites or not.\"",
+            "The full-word \"don't\" with stress makes the refusal clear."
           ]
         },
         "terms": [
           {
-            "term": "don't care",
-            "chinese": "不管；不在乎",
-            "ipa": "/doʊnt kɛr/",
-            "originalMeaning": "To regard something as irrelevant to your position; standing alone it rejects the other speaker's entire line of defense.",
+            "term": "I don't care",
+            "chinese": "我不管；我才不在乎",
+            "ipa": "/aɪ ˈdoʊnt ˈkɛr/",
+            "originalMeaning": "A statement that something does not matter to you; in an argument it dismisses the other person's point as irrelevant. Here, the dog's harmlessness does not change her demand.",
             "synonyms": [
-              "couldn't care less",
-              "it doesn't matter to me"
+              "that doesn't matter",
+              "so what",
+              "that's beside the point"
             ],
             "antonyms": [
-              "care deeply",
-              "mind a lot"
+              "that matters",
+              "fair enough"
             ],
             "examples": [
-              "He can apologize all day — I don't care.",
-              "Rain or shine, I don't care, we're going."
+              "I don't care who started it — you both need to apologize.",
+              "Honestly, I don't care where we eat as long as it's soon."
             ],
-            "historicalEvolution": "Care is Old English cearu, 'sorrow, concern'; the dismissive standalone I don't care is a modern conversational formula."
+            "historicalEvolution": "Care comes from Old English caru, \"sorrow, concern\"; the verb sense \"to feel interest or concern\" is old, and \"I don't care\" is a long-standing everyday phrase."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ doʊnt kɛr/",
-          "fastIpa": "/aɪ doʊnt kɛr/",
+          "slowIpa": "/aɪ ˈdoʊnt ˈkɛr/",
+          "fastIpa": "/aɪ ˈdoʊn ˈkɛr/",
           "carefulSpeakerGuide": "I DON'T CARE",
           "fastSpeechFeatures": [
-            "No reduction: all three beats are stressed, which is what makes the line land as a wall."
+            "\"don't care\": the /t/ drops or becomes a glottal stop before /k/, [ˈdoʊn ˈkɛr].",
+            "\"care\": rhotic [kɛr], with a clear American r."
           ],
-          "intonationAndChunking": "I DON'T CARE ↘ — three even falling beats, a door closing.",
-          "keyDifference": "Careful and fluent delivery coincide — the refusal to reduce anything is the coldness."
+          "intonationAndChunking": "I DON'T CARE. ↘ — one thought group; firm, even stress on DON'T and CARE with a final fall.",
+          "keyDifference": "Careful speech releases the /t/ in \"don't\"; fluent speech swallows it, so \"don't care\" sounds like \"doan care.\""
         },
-        "naturalSpeechIpa": "/aɪ doʊnt kɛr/",
         "grammar": {
-          "structure": "One independent clause: subject I + negative auxiliary don't + verb care, used absolutely with no about-complement.",
+          "structure": "Single main clause: subject \"I\" + negative auxiliary \"don't\" + verb \"care\"; the object (\"whether he bites\") is understood.",
           "points": [
             {
-              "label": "Absolute use of care",
-              "excerpt": "I don't care",
-              "explanation": "Care normally takes an about-phrase (care about safety); dropping it makes the indifference total — not 'I don't care about that point' but 'nothing you say changes anything'. The ellipsis is the escalation."
+              "label": "Simple present negative",
+              "excerpt": "don't care",
+              "explanation": "\"Do not\" + base verb forms the present negative. \"Care\" is used without an object because what she doesn't care about is clear from the previous line."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: inside an apartment elevator, a young woman flattened against the wall with her arms crossed, staring coldly past a large husky and its owner, unimpressed, medium shot in flat indoor light."
+        "imagePrompt": "Photorealistic 16:9 medium shot in an apartment elevator: a young woman stands her ground with a stern expression, one hand raised firmly in a stop gesture toward a casual dog owner, while an unleashed husky sniffs at her shoes; natural overhead elevator light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈdoʊn ˈkɛr/"
       }
     },
     {
       "id": "06",
       "text": "Put him on a leash.",
       "speaker": "Victim",
-      "ipa": "/pʊt ɪm ɑn ə liʃ/",
+      "ipa": "/ˈpʊɾɪm ɑnə ˈliʃ/",
       "image": "rednote/betty-ep55/06.webp",
       "sourcePanels": [
         9
       ],
       "focus": "on a leash",
       "analysis": {
-        "translation": "给它拴上牵引绳。",
+        "translation": "给它拴上绳。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — Put him on a leash is the natural American command; leash is the everyday American word (British English more often says lead). This sentence was once flagged as doubtful in the collection notes and is now verified: the burned-in caption is on screen from about 10.5 seconds, clean by 11 seconds, and the platform subtitle track agrees.",
+          "explanation": "Yes — natural, and characteristically American: \"leash\" is the everyday American word for a dog's lead, where British speakers usually say \"lead.\"",
           "evidence": [
-            "Put an animal on a leash is the fixed collocation — not *tie him with a leash or *wear a leash.",
-            "Him for a pet dog is normal when the sex is known or assumed; the episode's own Chinese caption uses the animal pronoun for the same dog."
+            "\"leash\" is the standard American term; British English prefers \"Put him on a lead.\"",
+            "\"put (a dog) on a leash\" is the usual collocation; \"keep your dog on a leash\" appears on American signs.",
+            "Calling the dog \"him\" follows the owner's \"He doesn't bite\" and is normal for pets."
           ]
         },
         "terms": [
           {
-            "term": "leash",
-            "chinese": "牵引绳；狗绳",
-            "ipa": "/liʃ/",
-            "originalMeaning": "The strap attached to a dog's collar or harness so the handler controls it; to put a dog on a leash is to attach and hold that strap.",
+            "term": "put a dog on a leash",
+            "chinese": "给（狗）拴上绳",
+            "ipa": "/ˈpʊt ə ˈdɔɡ ɑn ə ˈliʃ/",
+            "originalMeaning": "To attach a strap or cord to a dog's collar so it can be held and controlled; figuratively, \"keep someone on a short leash\" means to restrict their freedom. Here, literal: she wants the dog restrained.",
             "synonyms": [
-              "lead (esp. BrE)",
-              "tether"
-            ],
-            "antonyms": [],
-            "examples": [
-              "Dogs must be on a leash in the park.",
-              "He let the leash go slack."
-            ],
-            "historicalEvolution": "Leash is from Latin laxa via Old French laisse, 'a loose cord'; the American preference for leash over lead is a settled regional split."
-          },
-          {
-            "term": "put on a leash",
-            "chinese": "拴上牵引绳",
-            "ipa": "/pʊt ɑn ə liʃ/",
-            "originalMeaning": "To attach a leash to an animal and take control of it; the phrase names the whole act — clip it on and hold it — not just owning a leash.",
-            "synonyms": [
-              "leash up",
-              "clip the leash on"
+              "leash",
+              "tie up",
+              "restrain"
             ],
             "antonyms": [
-              "take off the leash",
-              "let off-leash"
+              "let off the leash",
+              "let loose"
             ],
             "examples": [
-              "Please put your dog on a leash near the playground.",
-              "She leashed up both dogs before the walk."
+              "Dogs have to be on a leash anywhere in the park except the dog run.",
+              "Can you put Biscuit on his leash? We're heading out."
             ],
-            "historicalEvolution": "The put-on phrasing treats the leash like gear the animal wears, parallel to put on a collar."
+            "historicalEvolution": "Leash comes from Old French laisse, from Latin laxa, \"loose\" (the cord left slack); it entered English in the 1300s for hounds in hunting."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/pʊt hɪm ɑn ə liːʃ/",
-          "fastIpa": "/pʊt ɪm ɑn ə liʃ/",
-          "carefulSpeakerGuide": "PUT him ON a LEASH",
+          "slowIpa": "/ˈpʊt ɪm ˈɑn ə ˈliʃ/",
+          "fastIpa": "/ˈpʊɾɪm ɑnə ˈliʃ/",
+          "carefulSpeakerGuide": "PUT him / on a LEASH",
           "fastSpeechFeatures": [
-            "Him reduces to /ɪm/ after put, and on a runs together as /ɑn ə/ — leash carries the whole command."
+            "\"Put him\": the /h/ of \"him\" drops and the /t/ flaps, giving [ˈpʊɾɪm].",
+            "\"on a\": linked into one unit, [ɑnə].",
+            "\"leash\": long [i] and a clear final [ʃ]."
           ],
-          "intonationAndChunking": "PUT him on a LEASH ↘ — a falling command, with leash as the non-negotiable word.",
-          "keyDifference": "Careful speech pronounces him in full; fluent delivery swallows it to /ɪm/ and spends the stress on leash."
+          "intonationAndChunking": "PUT him / on a LEASH. ↘ — two small thought groups with the information focus and the fall on LEASH.",
+          "keyDifference": "Careful speech says \"put him\" with a clear /t/ and /h/; fluent speech merges them into \"puddim.\""
         },
-        "naturalSpeechIpa": "/pʊt ɪm ɑn ə liʃ/",
         "grammar": {
-          "structure": "One imperative clause: verb put + object him + prepositional phrase on a leash, subject (you) unexpressed.",
+          "structure": "Single imperative clause: verb \"Put\" + object \"him\" + locative prepositional phrase \"on a leash\".",
           "points": [
             {
-              "label": "Put + object + on-phrase",
+              "label": "Verb + object + prepositional phrase",
               "excerpt": "Put him on a leash",
-              "explanation": "Put takes an object and a locative phrase: put the book on the shelf, put the dog on a leash. The on-phrase is not decoration — a leash lying on the elevator floor, as in this scene, is precisely a dog not on a leash in this construction's sense, because nobody is holding the other end."
+              "explanation": "\"Put\" requires both an object and a place or state complement; \"on a leash\" names the resulting state. The bare imperative turns it into a firm demand."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: inside an apartment elevator, a woman crouching to pick up a loose dog leash from the floor beside a husky while another woman points down at the leash insistently, medium shot in flat indoor light."
+        "imagePrompt": "Photorealistic 16:9 medium shot in an apartment elevator: a firm young woman points down at a husky with no leash while looking sternly at its owner, who holds a coiled leash loosely in one hand without using it; natural overhead elevator light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpʊɾɪm ɑnə ˈliʃ/"
       }
     },
     {
       "id": "07",
       "text": "Overreacting.",
       "speaker": "Dog owner",
-      "ipa": "/ˌoʊvərriˈæktɪŋ/",
+      "ipa": "/ˌoʊvɚriˈæktɪn/",
       "image": "rednote/betty-ep55/07.webp",
       "sourcePanels": [
         11
       ],
       "focus": "Overreacting",
       "analysis": {
-        "translation": "（说她）反应过度。",
+        "translation": "反应过度。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a lone Overreacting. is the owner's verdict: a participial fragment with you are ellipted, dismissing the victim's whole protest as disproportionate. The platform track shows the word twice in a row — the owner's dismissal here, then the victim's incredulous echo in the next card.",
+          "status": "shared",
+          "explanation": "Yes — acceptable as a clipped, muttered jab in casual speech, but the usual full form is \"You're overreacting\"; a bare \"Overreacting\" sounds like a sarcastic aside rather than a statement.",
           "evidence": [
-            "Sentence fragments like Overreacting. or Ridiculous. are standard spoken verdicts in American English.",
-            "Overreact is the everyday verb for a response judged bigger than its cause."
+            "\"overreact\" is the standard word for reacting more strongly than a situation deserves.",
+            "Dropping \"You're\" is a casual ellipsis that makes it sound like an under-the-breath comment.",
+            "More typical American wording: \"You're overreacting,\" \"Somebody's overreacting,\" or \"Drama queen.\""
           ]
         },
         "terms": [
           {
             "term": "overreact",
-            "chinese": "反应过度",
+            "chinese": "反应过度；小题大做",
             "ipa": "/ˌoʊvərriˈækt/",
-            "originalMeaning": "To respond more strongly than the situation warrants; the -ing fragment form delivers the judgment as a label on the other person's behavior.",
+            "originalMeaning": "To respond with more emotion or force than a situation calls for; here, the owner claims the woman is making too much of the dog jumping on her.",
             "synonyms": [
-              "freak out",
-              "make a big deal out of it"
+              "make a big deal",
+              "blow it out of proportion",
+              "freak out"
             ],
             "antonyms": [
-              "take it in stride",
+              "underreact",
               "stay calm"
             ],
             "examples": [
-              "It's one scratch — you're overreacting.",
-              "Markets overreacted to the rumor."
+              "I think you're overreacting — it's just one bad grade.",
+              "Sorry I overreacted last night; I was really tired."
             ],
-            "historicalEvolution": "Overreact is a 20th-century formation (over- + react, from Latin reagere); the fragment verdict use is conversational."
+            "historicalEvolution": "Formed from over- + react; recorded from the mid-1900s and very common since the 1960s."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ˌoʊvərriˈæktɪŋ/",
-          "fastIpa": "/ˌoʊvərriˈæktɪŋ/",
+          "fastIpa": "/ˌoʊvɚriˈæktɪn/",
           "carefulSpeakerGuide": "o-ver-re-ACT-ing",
           "fastSpeechFeatures": [
-            "One long word with the stress on -act-; delivered flat, it sounds like a stamp coming down."
+            "\"over-\": the vowel + r become a single r-colored vowel, [oʊvɚ].",
+            "\"-ing\": casual speech often uses [ɪn] instead of [ɪŋ].",
+            "\"react\": the /kt/ cluster stays, but the /t/ may be lightly released before the vowel."
           ],
-          "intonationAndChunking": "OverREACTing ↘ — a flat falling verdict.",
-          "keyDifference": "Careful and fluent delivery coincide; the word is already a single chunk."
+          "intonationAndChunking": "overreACTing. ↘ — one word; primary stress on ACT, with a dismissive falling pitch.",
+          "keyDifference": "Careful speech keeps five clear syllables and a final [ŋ]; a muttered delivery blurs \"over\" into \"ovr\" and ends in \"-in.\""
         },
-        "naturalSpeechIpa": "/ˌoʊvərriˈæktɪŋ/",
         "grammar": {
-          "structure": "A participial fragment standing as a complete utterance: present participle overreacting with subject and auxiliary (you are) ellipted.",
+          "structure": "Verbless fragment: present participle \"Overreacting\" standing for the clause \"You're overreacting.\"",
           "points": [
             {
-              "label": "Ellipted progressive as a verdict",
+              "label": "Ellipsis of the subject and auxiliary",
               "excerpt": "Overreacting",
-              "explanation": "The full form is You're overreacting. Dropping the frame leaves only the accusation itself — the same fragment shape as Sold out in the flash-sale episode. Fragments like this judge rather than describe, which is why the victim repeats it back as a question next."
+              "explanation": "\"You're\" is dropped, leaving only the participle of the present progressive. The fragment sounds like a muttered verdict rather than a direct statement to the person."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: inside an apartment elevator, a woman rolling her eyes beside her husky, waving one hand dismissively at another woman, medium shot in flat indoor light."
+        "imagePrompt": "Photorealistic 16:9 medium shot in an apartment elevator: a dog owner rolls her eyes and looks away while holding her unleashed husky's collar loosely, as a visibly upset young woman glares at her; natural overhead elevator light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌoʊvɚriˈæktɪn/"
       }
     },
     {
       "id": "08",
       "text": "Overreacting?",
       "speaker": "Victim",
-      "ipa": "/ˌoʊvərriˈæktɪŋ/",
+      "ipa": "/ˌoʊvɚriˈæktɪŋ/",
       "image": "rednote/betty-ep55/08.webp",
       "sourcePanels": [
         11
       ],
       "focus": "Overreacting",
       "analysis": {
-        "translation": "反应过度？（我这叫反应过度？）",
+        "translation": "我反应过度？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — repeating the other person's word back with rising intonation is the universal American move of incredulous challenge: Overreacting? means 'you dare call this overreacting?' Compare the identical echo device in the cilantro episode (Pick them out?).",
+          "status": "shared",
+          "explanation": "Yes — a natural echo question in any variety; repeating the other person's word with rising pitch shows outrage.",
           "evidence": [
-            "Echo questions repeat the exact wording being challenged — changing the word would weaken the challenge.",
-            "The question mark is carried entirely by intonation; the word itself is unchanged from the owner's line."
+            "Echoing someone's last word as a question (\"Overreacting?\") challenges it as absurd.",
+            "It sets up a rebuttal, which follows in the next line (\"It's the law\").",
+            "Americans also say \"I'm overreacting?\" with the same meaning."
           ]
         },
         "terms": [
           {
-            "term": "overreact",
+            "term": "overreacting",
             "chinese": "反应过度",
-            "ipa": "/ˌoʊvərriˈækt/",
-            "originalMeaning": "Here the word is quoted, not used: the victim holds the owner's label up for inspection, and the rising tone disputes it.",
+            "ipa": "/ˌoʊvərriˈæktɪŋ/",
+            "originalMeaning": "Reacting more strongly than the situation deserves; repeated here as a question, it rejects the accusation as ridiculous.",
             "synonyms": [
-              "exaggerate",
-              "blow up"
+              "making a big deal",
+              "blowing it out of proportion"
             ],
             "antonyms": [
-              "underreact",
-              "shrug off"
+              "underreacting",
+              "keeping calm"
             ],
             "examples": [
-              "'Overreacting?' she repeated, staring at the dent in her car.",
-              "Overreacting? The dog was on my chest."
+              "Am I overreacting, or was that comment really rude?",
+              "Everyone said I was overreacting until the pipe actually burst."
             ],
-            "historicalEvolution": "Echoic repetition of an opponent's word is an ancient rhetorical device; in modern American speech it is the default signal of disbelief."
+            "historicalEvolution": "From the verb overreact (over- + react), recorded from the mid-1900s."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ˌoʊvərriˈæktɪŋ/",
-          "fastIpa": "/ˌoʊvərriˈæktɪŋ/",
-          "carefulSpeakerGuide": "o-ver-re-ACT-ing",
+          "fastIpa": "/ˌoʊvɚriˈæktɪŋ/",
+          "carefulSpeakerGuide": "o-ver-re-ACT-ing?",
           "fastSpeechFeatures": [
-            "The same sounds as the owner's flat verdict — only the melody changes, which is the whole point of the echo."
+            "\"over-\": becomes r-colored [oʊvɚ].",
+            "\"-ing\": an indignant echo often keeps a full [ɪŋ] because the word is drawn out."
           ],
-          "intonationAndChunking": "OverREACTing ↗ — a sharp rise: disbelief, inviting the owner to defend the word.",
-          "keyDifference": "Careful and fluent forms are identical in segments; the key difference from the previous card is purely intonational."
+          "intonationAndChunking": "overreACTing? ↗ — one word with a sharp rise from ACT to the end, signaling incredulous echo.",
+          "keyDifference": "Careful speech is even and clear; in real indignant speech the pitch leaps up on ACT and stays high, which carries the outrage."
         },
-        "naturalSpeechIpa": "/ˌoʊvərriˈæktɪŋ/",
         "grammar": {
-          "structure": "The same participial fragment as the previous sentence, reissued as an echo question: wording identical, illocutionary force reversed by intonation.",
+          "structure": "Echo question: the participle \"Overreacting\" repeated from the previous turn with rising intonation, standing for \"I'm overreacting?\"",
           "points": [
             {
               "label": "Echo question",
-              "excerpt": "Overreacting?",
-              "explanation": "An echo question repeats a fragment of the previous utterance to challenge it. Nothing is added and nothing is rephrased — the repetition itself, plus rising intonation and the question mark, converts the owner's verdict into an accusation against her."
+              "excerpt": "Overreacting",
+              "explanation": "Repeating the other speaker's word as a question challenges it rather than asking for information. No inversion or auxiliary is needed; rising intonation alone makes it a question."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: inside an apartment elevator, a young woman staring in disbelief at a dog owner beside a husky, eyebrows raised, one hand pressed to her own chest, medium close shot in flat indoor light."
+        "imagePrompt": "Photorealistic 16:9 close-up in an apartment elevator: a young woman turns toward a dog owner with wide eyes, raised eyebrows and an open palm in a gesture of indignant disbelief, a husky partly visible at the bottom of the frame; natural overhead light on steel walls. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌoʊvɚriˈæktɪŋ/"
       }
     },
     {
       "id": "09",
       "text": "It's the law.",
       "speaker": "Victim",
-      "ipa": "/ɪts ðə lɔ/",
+      "ipa": "/ɪts ðə ˈlɑ/",
       "image": "rednote/betty-ep55/09.webp",
       "sourcePanels": [
         13
       ],
       "focus": "the law",
       "analysis": {
-        "translation": "这是法律规定。",
+        "translation": "这是法律规定的。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — It's the law is the natural American trump card, but note the correction: the burned-in caption reads “it's law”, dropping the definite article. English requires the law here — law as an institution takes the — so the card's text restores it: It's the law. The original caption is preserved in sourceText.",
+          "status": "shared",
+          "explanation": "Yes — natural in American English and everywhere else; a standard way to say something is legally required, not optional.",
           "evidence": [
-            "It's the law is a fixed formula for ending an argument — the law needs no further citation in casual speech.",
-            "Bare *it's law is not an English option: institutional law is the law, like the rules or the speed limit."
+            "\"It's the law\" is a fixed phrase meaning \"this is legally required.\"",
+            "\"It\" refers back to keeping a dog on a leash, mentioned earlier.",
+            "In the U.S. many cities have leash laws, so the claim fits American life."
           ]
         },
         "terms": [
           {
-            "term": "the law",
-            "chinese": "法律（规定）",
-            "ipa": "/ðə lɔ/",
-            "originalMeaning": "The body of rules in force, spoken of as a single authority; with the definite article it names the institution, without it the phrase collapses.",
+            "term": "it's the law",
+            "chinese": "这是法律规定",
+            "ipa": "/ɪts ðə ˈlɔ/",
+            "originalMeaning": "A set phrase meaning something is legally required or forbidden, so there is no room for debate; here, keeping the dog leashed.",
             "synonyms": [
-              "the rules",
-              "the regulation"
+              "it's required by law",
+              "it's mandatory",
+              "it's not optional"
             ],
             "antonyms": [
-              "lawlessness",
-              "a suggestion"
+              "it's optional",
+              "it's up to you"
             ],
             "examples": [
-              "You can't park here — it's the law.",
-              "The law requires dogs on leashes in most cities."
+              "Buckle up — it's the law in this state.",
+              "You have to pay sales tax on that. It's the law."
             ],
-            "historicalEvolution": "Law is Old Norse lagu, 'that which is laid down'; the institutional the law is its modern civic sense."
+            "historicalEvolution": "Law comes from Old English lagu, borrowed from Old Norse, \"something laid down\"; \"it's the law\" is a long-standing everyday phrase."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪts ðə lɔː/",
-          "fastIpa": "/ɪts ðə lɔ/",
-          "carefulSpeakerGuide": "It's the LAW",
+          "slowIpa": "/ˈɪts ðə ˈlɔ/",
+          "fastIpa": "/ɪts ðə ˈlɑ/",
+          "carefulSpeakerGuide": "it's the LAW",
           "fastSpeechFeatures": [
-            "It's contracts to one syllable and the weakens to /ðə/, leaving law to carry the full weight."
+            "\"law\": many Americans merge the vowel to [ɑ], [lɑ]; never an r at the end.",
+            "\"It's the\": the /s/ links straight into /ð/, sometimes sounding like [ɪts ə]."
           ],
-          "intonationAndChunking": "It's the LAW ↘ — a final falling verdict: authority has spoken.",
-          "keyDifference": "Careful speech may lengthen the vowel of law; fluent delivery keeps the same shape, just harder."
+          "intonationAndChunking": "It's the LAW. ↘ — one thought group; the fall and focus are on LAW.",
+          "keyDifference": "Careful speech keeps a clear /ð/ in \"the\"; fluent speech can blend \"it's the\" so the /ð/ almost disappears."
         },
-        "naturalSpeechIpa": "/ɪts ðə lɔ/",
         "grammar": {
-          "structure": "One independent clause: contracted subject + copula It's + definite noun phrase the law as complement. The source caption packs this and the next two sentences into one caption state; they are split into three cards.",
+          "structure": "Single main clause: subject \"It\" + linking verb \"'s\" (is) + complement noun phrase \"the law\".",
           "points": [
             {
-              "label": "Definite article with institutional law",
+              "label": "Anaphoric \"it\"",
               "excerpt": "It's the law",
-              "explanation": "The original caption's *it's law omits the article, but English treats law-as-institution like the government or the rules — definite and singular in reference. Restoring the gives the idiomatic formula Americans actually say."
+              "explanation": "\"It\" refers back to the earlier demand (putting the dog on a leash). The definite article \"the law\" means the law in general, not one specific statute."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: inside an apartment elevator, a young woman pointing firmly at a loose leash on the floor while a husky's owner looks away, the pointing hand in the foreground, medium shot in flat indoor light."
+        "imagePrompt": "Photorealistic 16:9 medium shot in an apartment elevator: a composed young woman calmly points to a posted building notice near the elevator buttons while facing a dog owner whose husky has no leash; the notice is shown as a blank, unreadable panel; natural overhead light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪts ðə ˈlɑ/"
       }
     },
     {
       "id": "10",
       "text": "I'm calling the cops.",
       "speaker": "Victim",
-      "ipa": "/aɪm ˈkɔlɪŋ ðə kɑps/",
+      "ipa": "/əm ˈkɑlɪn ðə ˈkɑps/",
       "image": "rednote/betty-ep55/10.webp",
       "sourcePanels": [
         13
@@ -642,304 +679,297 @@
         "translation": "我要报警了。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — I'm calling the cops is the everyday American threat; cops is the informal word for police officers, and call the cops is the fixed phrase for summoning them. In the source caption this sentence runs on from the previous one with no punctuation; it is split here at the sentence boundary.",
+          "explanation": "Yes — natural and very typical of American speech; \"the cops\" is the everyday informal word for the police, and \"I'm calling...\" announces an action that is about to happen.",
           "evidence": [
-            "Call the cops is the colloquial standard; call the police is the neutral variant.",
-            "The progressive (I'm calling) presents the act as already beginning — a stronger threat than I'll call."
+            "\"call the cops\" is the standard informal American collocation; the neutral form is \"call the police.\"",
+            "\"cops\" is used in British English too, but it is more frequent and less marked in American speech.",
+            "The present progressive \"I'm calling\" signals an immediate, decided plan, often while reaching for the phone."
           ]
         },
         "terms": [
           {
-            "term": "cops",
-            "chinese": "警察（口语）",
-            "ipa": "/kɑps/",
-            "originalMeaning": "Informal plural for police officers; slightly irreverent but completely ordinary in speech, including in the threat call the cops.",
-            "synonyms": [
-              "police",
-              "officers"
-            ],
-            "antonyms": [
-              "civilians",
-              "bystanders"
-            ],
-            "examples": [
-              "Someone called the cops about the noise.",
-              "The cops showed up in five minutes."
-            ],
-            "historicalEvolution": "Cop is usually traced to copper, one who 'cops' (captures) criminals, from the verb cop, 'to seize'."
-          },
-          {
             "term": "call the cops",
             "chinese": "报警",
-            "ipa": "/kɔl ðə kɑps/",
-            "originalMeaning": "To phone the police and report a problem; as a threat it announces that the dispute is leaving private argument and entering official record.",
+            "ipa": "/ˈkɔl ðə ˈkɑps/",
+            "originalMeaning": "To phone the police to report a problem; informal. Here, a threat backed by action.",
             "synonyms": [
               "call the police",
-              "call 911"
+              "call 911",
+              "report it"
             ],
-            "antonyms": [
-              "handle it yourself",
-              "let it go"
-            ],
+            "antonyms": [],
             "examples": [
-              "If the music doesn't stop, I'm calling the cops.",
-              "She called the cops on a suspicious car."
+              "If the neighbors keep partying at 3 a.m., I'm calling the cops.",
+              "Someone called the cops when they saw smoke coming out of the garage."
             ],
-            "historicalEvolution": "Call the cops is a 20th-century American set phrase, built on cop in its police sense."
+            "historicalEvolution": "Cop for a police officer dates from the mid-1800s, probably from the verb cop, \"to seize, catch,\" or a shortening of copper; it is not an acronym."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm ˈkɔːlɪŋ ðə kɑːps/",
-          "fastIpa": "/aɪm ˈkɔlɪŋ ðə kɑps/",
-          "carefulSpeakerGuide": "I'm CALL-ing the COPS",
+          "slowIpa": "/aɪm ˈkɔlɪŋ ðə ˈkɑps/",
+          "fastIpa": "/əm ˈkɑlɪn ðə ˈkɑps/",
+          "carefulSpeakerGuide": "I'm CALL-ing / the COPS",
           "fastSpeechFeatures": [
-            "The weakens to /ðə/; calling and cops take the two main stresses."
+            "\"I'm\": often reduced to [əm] in fast speech.",
+            "\"calling\": many Americans use [ɑ], and \"-ing\" becomes [ɪn], giving [ˈkɑlɪn].",
+            "\"cops\": unrounded American [ɑ], not British [ɒ]."
           ],
-          "intonationAndChunking": "I'm CALLing the COPS ↘ — a threat delivered as a decision already made.",
-          "keyDifference": "Careful speech separates I'm calling into three clear beats; fluent delivery compresses it and leans on cops."
+          "intonationAndChunking": "I'm CALLing / the COPS. ↘ — two short groups; the final fall and the information focus are on COPS.",
+          "keyDifference": "Careful speech gives full \"I'm\" and \"calling\"; fluent speech shortens it to \"um callin' the cops.\""
         },
-        "naturalSpeechIpa": "/aɪm ˈkɔlɪŋ ðə kɑps/",
         "grammar": {
-          "structure": "One independent clause in the present progressive: subject I + 'm calling + object the cops, announcing an action presented as already underway.",
+          "structure": "Single main clause: subject \"I\" + auxiliary \"'m\" + present participle \"calling\" + object \"the cops\".",
           "points": [
             {
-              "label": "Progressive of imminent action as threat",
-              "excerpt": "I'm calling the cops",
-              "explanation": "The progressive is doing threat work: I'm calling means the phone is effectively already out, unlike the future I'll call, which leaves room to back down. Announcing an irreversible step in progress is what gives the line its force."
+              "label": "Present progressive for an immediate plan",
+              "excerpt": "I'm calling",
+              "explanation": "The present progressive here announces a decision being carried out now or right away. \"I'll call the cops\" would sound like a conditional warning; \"I'm calling\" says it is already happening."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: inside an apartment elevator, a young woman holding up her smartphone toward a dog owner in a clear warning gesture, a husky between them, medium shot in flat indoor light."
+        "imagePrompt": "Photorealistic 16:9 medium shot in an apartment elevator: a determined young woman holds her phone to her ear, looking straight at a startled dog owner who is now grabbing her husky's collar; natural overhead elevator light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əm ˈkɑlɪn ðə ˈkɑps/"
       }
     },
     {
       "id": "11",
       "text": "Understand, crazy lady?",
       "speaker": "Victim",
-      "ipa": "/ˌʌndərˈstænd ˈkreɪzi ˈleɪdi/",
+      "ipa": "/ˌʌndɚˈstæn | ˈkreɪzi ˈleɪɾi/",
       "image": "rednote/betty-ep55/11.webp",
       "sourcePanels": [
         13
       ],
       "focus": "crazy lady",
       "analysis": {
-        "translation": "明白吗，疯女人？",
+        "translation": "听懂了吗，疯女人？",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — Understand, ...? as a clipped check-for-compliance and crazy lady as a retaliatory insult are both natural spoken American English, if rude; she throws the owner's own dismissiveness back at her. The platform subtitle track mishears this as 'understand crazily' — the burned-in caption's crazy lady is correct.",
+          "explanation": "Yes — natural, rude, and American-sounding; \"crazy lady\" is a common informal American insult, and a bare \"Understand?\" is a curt, scolding check. \"Got it?\" would be more casual.",
           "evidence": [
-            "Bare Understand? (for Do you understand?) is a common clipped challenge in confrontations.",
-            "Crazy lady is a stock insult pairing; lady keeps a mocking veneer of politeness over crazy."
+            "\"crazy lady\" as a form of address is a familiar American insult for a woman seen as unreasonable.",
+            "\"Understand?\" alone is a stern, parent-like check; \"You understand?\" or \"Got it?\" is more common in casual speech.",
+            "The comma marks \"crazy lady\" as a vocative, addressed directly to the other person."
           ]
         },
         "terms": [
           {
             "term": "crazy lady",
-            "chinese": "疯女人（骂人话）",
+            "chinese": "疯女人",
             "ipa": "/ˈkreɪzi ˈleɪdi/",
-            "originalMeaning": "A dismissive insult for a woman judged irrational; here it is a deliberate counter-insult, returning the owner's overreacting charge in kind.",
+            "originalMeaning": "An informal, insulting label for a woman considered irrational or unhinged; here used to address the other person contemptuously.",
             "synonyms": [
+              "lunatic",
               "nutcase",
-              "madwoman"
+              "psycho"
             ],
-            "antonyms": [
-              "reasonable person",
-              "sane adult"
-            ],
+            "antonyms": [],
             "examples": [
-              "Some crazy lady was yelling at the bus driver.",
-              "Don't be the crazy lady who argues with the gate agent."
+              "Some crazy lady started yelling at me in the parking lot for no reason.",
+              "My little brother calls me the crazy cat lady because I have three cats."
             ],
-            "historicalEvolution": "Crazy is from craze, originally 'cracked' (like cracked pottery); crazy lady as a stock phrase is modern colloquial American."
+            "historicalEvolution": "Crazy originally meant \"cracked, full of flaws\" (from craze, \"to crack\") and came to mean \"mentally unsound\" by the 1600s; the insulting phrase \"crazy lady\" is modern colloquial American usage."
           },
           {
-            "term": "understand",
-            "chinese": "明白吗？（单独立句的喝问）",
+            "term": "understand?",
+            "chinese": "听懂了吗？",
             "ipa": "/ˌʌndərˈstænd/",
-            "originalMeaning": "Standing alone before a vocative, Understand? checks compliance rather than comprehension — it means 'is that clear?' with an edge.",
+            "originalMeaning": "A short question meaning \"Is that clear?\", used to make sure a warning or order has been received; it sounds stern and condescending.",
             "synonyms": [
-              "got it",
-              "clear?"
+              "got it?",
+              "is that clear?",
+              "capiche?"
             ],
-            "antonyms": [
-              "whatever",
-              "never mind"
-            ],
+            "antonyms": [],
             "examples": [
-              "No parking here. Understand?",
-              "You will be quiet, understand?"
+              "You're home by eleven. Understand?",
+              "No phones at the dinner table, understand?"
             ],
-            "historicalEvolution": "Understand is Old English understandan, 'to stand among'; the clipped compliance-check use is conversational."
+            "historicalEvolution": "From Old English understandan, literally \"stand among\" or \"stand under\"; the clipped one-word check is a modern spoken use."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˌʌndərˈstænd ˈkreɪziː ˈleɪdiː/",
-          "fastIpa": "/ˌʌndərˈstænd ˈkreɪzi ˈleɪdi/",
-          "carefulSpeakerGuide": "un-der-STAND / CRA-zy LA-dy",
+          "slowIpa": "/ˌʌndərˈstænd | ˈkreɪzi ˈleɪdi/",
+          "fastIpa": "/ˌʌndɚˈstæn | ˈkreɪzi ˈleɪɾi/",
+          "carefulSpeakerGuide": "un-der-STAND, / CRA-zy LA-dy?",
           "fastSpeechFeatures": [
-            "Understand keeps its final stress; crazy lady runs as one insult chunk with stress on both heads."
+            "\"Understand\": the final /d/ often drops before the pause and \"crazy\", [ˌʌndɚˈstæn].",
+            "\"lady\": the /d/ between vowels becomes a flap, [ˈleɪɾi].",
+            "\"under-\": the vowel + r merge into [ɚ]."
           ],
-          "intonationAndChunking": "UnderSTAND ↗ CRAzy LAdy ↗ — two rising jabs, a challenge and an insult.",
-          "keyDifference": "Careful speech might expand this to Do you understand?; fluent confrontation clips it to the single word."
+          "intonationAndChunking": "underSTAND? ↗ / crazy LAdy? — the rise on STAND makes it a question; the vocative \"crazy lady\" follows on a low tag with a small rise.",
+          "keyDifference": "Careful speech releases the /d/ in \"understand\" and gives \"lady\" a clear [d]; fluent speech drops that /d/ and turns the one in \"lady\" into a quick flap, [ˈleɪɾi]."
         },
-        "naturalSpeechIpa": "/ˌʌndərˈstænd ˈkreɪzi ˈleɪdi/",
         "grammar": {
-          "structure": "An elliptical interrogative: verb understand with subject and auxiliary (do you) ellipted, followed by the vocative noun phrase crazy lady set off by a comma.",
+          "structure": "Verb-only question \"Understand?\" (for \"Do you understand?\") + vocative noun phrase \"crazy lady\".",
           "points": [
             {
-              "label": "Vocative after a clipped question",
-              "excerpt": "Understand, crazy lady?",
-              "explanation": "The comma marks crazy lady as a vocative — the person addressed, not part of the clause. The clipping (no do you) plus the insulting vocative is the whole register: this is no longer an argument about the dog but a dominance exchange."
+              "label": "Ellipsis of the auxiliary and subject",
+              "excerpt": "Understand",
+              "explanation": "\"Do you\" is dropped, leaving the bare verb with rising intonation. The clipped form sounds commanding, like a parent checking that an order was heard."
+            },
+            {
+              "label": "Vocative",
+              "excerpt": "crazy lady",
+              "explanation": "A noun phrase set off by a comma that names the person being addressed. Here the vocative is an insult, which makes the whole line hostile."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: inside an apartment elevator, a young woman leaning slightly toward a dog owner with a pointed finger and a contemptuous expression, the husky looking up between them, medium close shot in flat indoor light."
+        "imagePrompt": "Photorealistic 16:9 medium shot outside an apartment elevator in a lobby: two women face off, one stepping away with a husky and glaring back over her shoulder with a contemptuous expression, the other holding her phone and standing firm; natural daylight from lobby windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌʌndɚˈstæn | ˈkreɪzi ˈleɪɾi/"
       }
     },
     {
       "id": "12",
       "text": "Yeah, yeah, keep walking.",
       "speaker": "Victim",
-      "ipa": "/jæ jæ kip ˈwɔkɪŋ/",
+      "ipa": "/jæ jæ | kip ˈwɑkɪn/",
       "image": "rednote/betty-ep55/12.webp",
       "sourcePanels": [
         15
       ],
       "focus": "keep walking",
       "analysis": {
-        "translation": "是啊是啊，赶紧走吧。",
+        "translation": "行行行，赶紧走吧。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — doubled Yeah, yeah is the standard American wave-off ('whatever, sure'), and keep walking dismisses the owner out of the elevator and out of the conversation. The source caption joins this to the next sentence with and; the two are separate imperatives and are split here.",
+          "explanation": "Yes — natural, and typically American in flavor: a doubled \"Yeah, yeah\" brushes off what someone said, and \"keep walking\" tells them to leave without another word.",
           "evidence": [
-            "Yeah, yeah (doubled) signals impatient dismissal, the opposite of the agreeing single yeah.",
-            "Keep walking is the set dismissal told to someone whose exit you are hurrying along."
+            "\"Yeah, yeah\" (two quick yeahs) means \"Whatever, I'm not listening,\" not agreement.",
+            "\"keep walking\" is a common American dismissal meaning \"just move along, don't stop to argue.\"",
+            "Together they mark the end of the argument; \"Whatever, just go\" is a close equivalent."
           ]
         },
         "terms": [
           {
-            "term": "keep walking",
-            "chinese": "继续走；走你的吧",
-            "ipa": "/kip ˈwɔkɪŋ/",
-            "originalMeaning": "To continue moving without stopping; as a command to a departing opponent it means 'leave, and don't stop to argue'.",
+            "term": "yeah, yeah",
+            "chinese": "行行行；知道了知道了",
+            "ipa": "/ˈjæ ˈjæ/",
+            "originalMeaning": "A dismissive reply showing impatience or disbelief, meaning \"Sure, whatever\"; here, brushing off the other woman's parting insult.",
             "synonyms": [
-              "move along",
-              "keep moving"
+              "whatever",
+              "sure, sure",
+              "uh-huh"
             ],
             "antonyms": [
-              "stop",
+              "you're right",
+              "good point"
+            ],
+            "examples": [
+              "\"You should really clean your room.\" \"Yeah, yeah, I'll do it later.\"",
+              "\"I'll pay you back next week, I promise.\" \"Yeah, yeah.\""
+            ],
+            "historicalEvolution": "Yeah is an informal form of yes recorded from the early 1900s; repeating it for sarcastic or impatient effect is a common modern spoken pattern."
+          },
+          {
+            "term": "keep walking",
+            "chinese": "接着走吧；赶紧走",
+            "ipa": "/ˌkip ˈwɔkɪŋ/",
+            "originalMeaning": "Literally, continue walking; as a dismissal it means \"move along, don't stop here or argue.\" Here, telling the dog owner to leave.",
+            "synonyms": [
+              "move along",
+              "get lost",
+              "beat it"
+            ],
+            "antonyms": [
+              "stay",
               "come back"
             ],
             "examples": [
-              "Nothing to see here — keep walking.",
-              "He muttered an insult and kept walking."
+              "A guy started heckling us, and my friend just told him to keep walking.",
+              "If anyone tries to sell you a timeshare out there, just keep walking."
             ],
-            "historicalEvolution": "Keep + -ing for uninterrupted continuation is an old English pattern; keep walking as a street dismissal is modern urban American."
-          },
-          {
-            "term": "yeah, yeah",
-            "chinese": "是啊是啊（不耐烦的敷衍）",
-            "ipa": "/jæ jæ/",
-            "originalMeaning": "Doubling yeah flips it from agreement to dismissal: 'I've heard enough.' The repetition, not the word, carries the impatience.",
-            "synonyms": [
-              "whatever",
-              "sure, sure"
-            ],
-            "antonyms": [
-              "really?",
-              "tell me more"
-            ],
-            "examples": [
-              "Yeah, yeah, I'll do the dishes later.",
-              "He waved me off with a yeah, yeah."
-            ],
-            "historicalEvolution": "Yeah is a colloquial variant of yes (from Old English gea); the dismissive doubling is a 20th-century conversational device."
+            "historicalEvolution": "Keep + -ing in the sense \"continue doing\" is common from the 1500s on; the dismissive use is modern colloquial English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/jæː jæː kiːp ˈwɔːkɪŋ/",
-          "fastIpa": "/jæ jæ kip ˈwɔkɪŋ/",
-          "carefulSpeakerGuide": "YEAH YEAH / KEEP WALK-ing",
+          "slowIpa": "/ˈjæ ˈjæ | ˈkip ˈwɔkɪŋ/",
+          "fastIpa": "/jæ jæ | kip ˈwɑkɪn/",
+          "carefulSpeakerGuide": "YEAH, yeah, / keep WALK-ing",
           "fastSpeechFeatures": [
-            "Yeah, yeah compresses into two quick beats before the command; walking keeps its -ing light."
+            "\"Yeah, yeah\": said quickly on a low pitch, the second almost unstressed.",
+            "\"walking\": many Americans use [ɑ], and \"-ing\" becomes [ɪn], [ˈwɑkɪn].",
+            "\"keep walking\": the /p/ is unreleased before /w/."
           ],
-          "intonationAndChunking": "YEAH YEAH ↘ KEEP WALKing ↘ — dismissal first, then the marching order.",
-          "keyDifference": "Careful speech would space the yeahs politely; fluent delivery runs them together as one brush-off."
+          "intonationAndChunking": "YEAH, yeah ↘ / keep WALKing. ↘ — two groups, both falling and flat, signaling boredom; focus on WALKing.",
+          "keyDifference": "Careful speech gives both yeahs equal weight; real dismissive speech rattles them off fast and low, with the second barely voiced."
         },
-        "naturalSpeechIpa": "/jæ jæ kip ˈwɔkɪŋ/",
         "grammar": {
-          "structure": "A dismissive interjection phrase (yeah, yeah) followed by one imperative clause: keep + gerund walking, subject unexpressed.",
+          "structure": "Reduplicated interjection \"Yeah, yeah,\" + imperative clause: verb \"keep\" + gerund complement \"walking\".",
           "points": [
             {
-              "label": "Keep + -ing imperative",
+              "label": "Verb \"keep\" + -ing (continuation)",
               "excerpt": "keep walking",
-              "explanation": "Keep + -ing commands continuation of an action already in progress — she is already walking away. Unlike Walk!, which would start the motion, keep walking forbids the one thing the owner might do: stop and re-engage."
+              "explanation": "\"Keep\" takes an -ing form to mean \"continue doing.\" As an imperative it tells the person to carry on leaving rather than stopping to argue."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: inside an open apartment elevator, a woman leading her husky out into the hallway and walking away while another woman points after her from inside the elevator, medium wide shot in flat indoor light."
+        "imagePrompt": "Photorealistic 16:9 medium-wide shot of an apartment lobby: a young woman stands by the elevator with a dismissive wave of her hand while a dog owner leads a husky toward the exit door, glancing back angrily; natural daylight streaming through glass doors. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jæ jæ | kip ˈwɑkɪn/"
       }
     },
     {
       "id": "13",
       "text": "Buy a muzzle.",
       "speaker": "Victim",
-      "ipa": "/baɪ ə ˈmʌzəl/",
+      "ipa": "/ˈbaɪə ˈmʌzl̩/",
       "image": "rednote/betty-ep55/13.webp",
       "sourcePanels": [
         15
       ],
       "focus": "muzzle",
       "analysis": {
-        "translation": "（给它）买个嘴套吧。",
+        "translation": "给它买个嘴套吧。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — Buy a muzzle is a natural parting shot: if the dog won't be leashed, muzzle it. The platform subtitle track mishears this as 'by a muzzle'; the burned-in caption's buy is correct. The caption joins it to the previous sentence with and; split here as its own imperative.",
+          "status": "shared",
+          "explanation": "Yes — natural in American and British English; a curt parting shot implying the dog is dangerous enough to need its mouth covered.",
           "evidence": [
-            "Muzzle is the standard word for the strap device fitted over a dog's snout.",
-            "A short imperative as a final line — advice that is really an insult — is a classic American exit line."
+            "\"muzzle\" is the standard word for the cage or strap that covers a dog's mouth.",
+            "The bare imperative \"Buy a muzzle\" is deliberately rude advice, not a real suggestion.",
+            "\"Get a muzzle\" is equally common in American speech."
           ]
         },
         "terms": [
           {
             "term": "muzzle",
-            "chinese": "（狗的）嘴套；口套",
+            "chinese": "（狗的）嘴套",
             "ipa": "/ˈmʌzəl/",
-            "originalMeaning": "A device fitted over an animal's snout to prevent biting; also the snout itself. Recommending one implies the dog is a biter whatever the owner claims.",
+            "originalMeaning": "A guard of straps or wire put over an animal's mouth to stop it biting; also an animal's snout, or the open end of a gun barrel. Figuratively, to muzzle someone is to silence them. Here, the guard for the dog.",
             "synonyms": [
-              "snout guard",
+              "mouth guard",
               "basket muzzle"
             ],
             "antonyms": [],
             "examples": [
-              "The vet tech put a muzzle on the nervous dog.",
-              "Large dogs need a muzzle on the ferry."
+              "The vet asked us to put a muzzle on him before the shots.",
+              "Some airlines require larger dogs to wear a muzzle in the terminal."
             ],
-            "historicalEvolution": "Muzzle is from Old French musel, 'little snout'; the restraint device took the name of the body part it covers."
+            "historicalEvolution": "From Old French musel, a diminutive related to the word for \"snout\"; in English from the 1300s for an animal's nose and mouth, and soon after for a device placed over it."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/baɪ ə ˈmʌzəl/",
-          "fastIpa": "/baɪ ə ˈmʌzəl/",
+          "slowIpa": "/ˈbaɪ ə ˈmʌzəl/",
+          "fastIpa": "/ˈbaɪə ˈmʌzl̩/",
           "carefulSpeakerGuide": "BUY a MUZ-zle",
           "fastSpeechFeatures": [
-            "A reduces to /ə/; buy and muzzle carry equal, contemptuous weight."
+            "\"Buy a\": the diphthong glides straight into the schwa, [ˈbaɪə].",
+            "\"muzzle\": the second syllable becomes a syllabic [l̩], [ˈmʌzl̩]."
           ],
-          "intonationAndChunking": "BUY a MUZzle ↘ — one final falling jab as the doors close.",
-          "keyDifference": "Careful and fluent delivery are close; fluent speech just clips the article and hardens the fall."
+          "intonationAndChunking": "BUY a MUZzle. ↘ — one thought group; the fall and focus land on MUZzle.",
+          "keyDifference": "Careful speech says \"muz-zul\" with a clear schwa; fluent speech gives a syllabic l, \"muzl.\""
         },
-        "naturalSpeechIpa": "/baɪ ə ˈmʌzəl/",
         "grammar": {
-          "structure": "One imperative clause: verb buy + indefinite noun phrase a muzzle, with the beneficiary (for him, the dog) unexpressed and understood.",
+          "structure": "Single imperative clause: verb \"Buy\" + object noun phrase \"a muzzle\"; the indirect object (\"for him\") is understood.",
           "points": [
             {
-              "label": "Imperative with ellipted beneficiary",
+              "label": "Imperative",
               "excerpt": "Buy a muzzle",
-              "explanation": "English imperatives can drop a for-phrase when the beneficiary is obvious — nobody thinks she should muzzle herself. The missing for him is part of the sting: the purchase is assigned to the owner, the muzzle to the dog."
+              "explanation": "The bare imperative gives curt advice. The indefinite \"a\" means any muzzle, since the dog does not have one yet."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render: a woman walking a husky away down an apartment hallway, seen from behind, while another woman watches from an open elevator doorway with a contemptuous expression, medium wide shot in flat indoor light."
+        "imagePrompt": "Photorealistic 16:9 medium shot in an apartment building lobby: a young woman calls out with a stern look toward a dog owner walking away with a husky, the dog's bare mouth clearly visible as it looks back; natural daylight through the glass entrance. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbaɪə ˈmʌzl̩/"
       }
     }
   ]

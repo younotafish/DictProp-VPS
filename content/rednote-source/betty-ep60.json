@@ -13,93 +13,99 @@
       "id": "01",
       "text": "I finally finished my homemade soup.",
       "speaker": "Betty",
-      "ipa": "/aɪ ˈfaɪnəli ˈfɪnɪʃt maɪ ˈhoʊmˈmeɪd sup/",
+      "ipa": "/aɪ ˈfaɪnəli ˈfɪnɪʃ mə ˌhoʊmˈmeɪd ˈsup/",
       "image": "rednote/betty-ep60/01.webp",
       "sourcePanels": [
         1
       ],
       "focus": "homemade soup",
       "analysis": {
-        "translation": "我终于把自制汤熬好了。",
+        "translation": "我自己熬的汤终于做好了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — finally before the verb is the standard American marker of long effort reaching its end, and homemade is the fixed word for food made at home from scratch, carrying a small charge of pride that the rest of the episode is about to destroy.",
+          "status": "not_american",
+          "explanation": "No — the words are natural, but \"finished my homemade soup\" most readily means she finished eating it. To mean she finished cooking it, Americans say \"I finally finished making my homemade soup\" or \"My homemade soup is finally done.\"",
           "evidence": [
-            "Finally + past tense celebrates a completed effort (I finally finished the report).",
-            "Homemade contrasts with store-bought and canned — the value claim is built into the adjective."
+            "\"finish\" + a food noun (\"finish my soup\") normally means eat all of it; \"finish making\" or \"is done\" removes the ambiguity.",
+            "\"homemade\" is the standard word for food made at home rather than bought.",
+            "\"finally\" before the verb naturally conveys that it took a long time."
           ]
         },
         "terms": [
           {
             "term": "homemade",
             "chinese": "自制的；家里做的",
-            "ipa": "/ˈhoʊmˈmeɪd/",
-            "originalMeaning": "Made at home rather than bought ready-made; for food it implies scratch ingredients and personal effort, which is why the word carries pride.",
+            "ipa": "/ˌhoʊmˈmeɪd/",
+            "originalMeaning": "Made at home rather than bought from a store or restaurant, usually implying more care or effort; here it stresses the work she put into the soup.",
             "synonyms": [
               "home-cooked",
-              "made from scratch"
+              "from scratch",
+              "handmade"
             ],
             "antonyms": [
               "store-bought",
-              "canned"
+              "premade"
             ],
             "examples": [
-              "Nothing beats homemade bread.",
-              "She sells homemade jam at the farmers market."
+              "Nothing beats homemade chicken noodle soup when you're sick.",
+              "She brought homemade cookies to the office."
             ],
-            "historicalEvolution": "A transparent compound of home + made, in use since the 18th century; its warm connotation grew as factory food became the default it contrasts with."
+            "historicalEvolution": "A compound of home + made, recorded from the 1600s; its positive \"made with care\" connotation for food is modern."
           },
           {
-            "term": "finally",
-            "chinese": "终于",
-            "ipa": "/ˈfaɪnəli/",
-            "originalMeaning": "After a long wait or effort, at last; placed before the verb it comments on the whole event — the finishing feels overdue.",
+            "term": "finish making",
+            "chinese": "做完；做好",
+            "ipa": "/ˈfɪnɪʃ ˈmeɪkɪŋ/",
+            "originalMeaning": "To complete the process of preparing something; the natural wording for what this line means.",
             "synonyms": [
-              "at last",
-              "in the end"
+              "be done making",
+              "wrap up"
             ],
-            "antonyms": [],
+            "antonyms": [
+              "start making"
+            ],
             "examples": [
-              "The package finally arrived.",
-              "We finally sold the old car."
+              "I just finished making dinner, so come sit down.",
+              "Let me finish making this smoothie and I'll call you back."
             ],
-            "historicalEvolution": "From final (Latin finalis, 'of the end'); the 'at long last' emotional sense is a medieval development of the plain 'in the end'."
+            "historicalEvolution": "Finish comes from Old French finir, from Latin finire \"to end\"; finish + -ing form for completing an activity is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ ˈfaɪnəli ˈfɪnɪʃt maɪ ˈhoʊmˈmeɪd sup/",
-          "fastIpa": "/aɪ ˈfaɪnəli ˈfɪnɪʃt maɪ ˈhoʊmˈmeɪd sup/",
-          "carefulSpeakerGuide": "I FIN-al-ly FIN-ished my HOME-made SOUP",
+          "slowIpa": "/aɪ ˈfaɪnəli ˈfɪnɪʃt maɪ ˌhoʊmˈmeɪd ˈsup/",
+          "fastIpa": "/aɪ ˈfaɪnəli ˈfɪnɪʃ mə ˌhoʊmˈmeɪd ˈsup/",
+          "carefulSpeakerGuide": "i FI-nal-ly FIN-ished / my HOME-made SOUP.",
           "fastSpeechFeatures": [
-            "Little reduces: the sentence is a proud announcement, spoken in full, rounded syllables."
+            "\"finished my\": the /t/ of -ed is dropped before /m/, [ˈfɪnɪʃ mə].",
+            "\"my\": weak form [mə] in fast speech.",
+            "\"homemade\": the two /m/ sounds merge into one long [m], [ˌhoʊˈmeɪd]."
           ],
-          "intonationAndChunking": "I FINally FINished my homemade SOUP ↘ — a satisfied, settling fall.",
-          "keyDifference": "Careful and fluent delivery coincide; pride slows this sentence down in both registers."
+          "intonationAndChunking": "I FInally FINished ↗ / my homemade SOUP. ↘ — stress on FInally for relief; focus on SOUP.",
+          "keyDifference": "Careful speech says \"finished\" with a final t and \"my\" fully; fluent speech says \"FIN-ish muh home-MADE SOUP\"."
         },
-        "naturalSpeechIpa": "/aɪ ˈfaɪnəli ˈfɪnɪʃt maɪ ˈhoʊmˈmeɪd sup/",
         "grammar": {
-          "structure": "One independent clause in the simple past: subject I + adverb finally + verb finished + object noun phrase my homemade soup.",
+          "structure": "Single main clause: subject \"I\" + adverb \"finally\" + simple past \"finished\" + object \"my homemade soup\".",
           "points": [
             {
-              "label": "Pre-verbal finally",
+              "label": "Simple past with finally",
               "excerpt": "finally finished",
-              "explanation": "Finally sits between subject and verb, the neutral American slot for sentence adverbs; it scopes over the whole finishing, not just the verb — the waiting, stirring, and watching are all inside its comment."
+              "explanation": "\"Finally\" before the verb shows the action ended after a long effort. The simple past reports it as just completed."
             },
             {
-              "label": "Compound adjective before the noun",
-              "excerpt": "my homemade soup",
-              "explanation": "Homemade pre-modifies soup inside the noun phrase; the possessive my comes first because determiners outrank adjectives in English noun-phrase order."
+              "label": "Finish + noun vs. finish + -ing",
+              "excerpt": "finished my homemade soup",
+              "explanation": "With a food noun, \"finish\" usually means eat or drink it all. \"Finished making my soup\" would clearly mean cooking it."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a young woman in pajamas in a home kitchen lifting the lid of a pot of soup with a proud, tired smile, steam rising, warm evening light, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young Asian woman in a home kitchen lifting the lid off a large pot of steaming homemade soup on the stove, smiling with relief, ladle in hand; soft natural late-afternoon window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈfaɪnəli ˈfɪnɪʃ mə ˌhoʊmˈmeɪd ˈsup/"
       }
     },
     {
       "id": "02",
       "text": "It's been cooling down perfectly.",
       "speaker": "Betty",
-      "ipa": "/ɪts bɪn ˈkulɪŋ daʊn ˈpɜrfɪktli/",
+      "ipa": "/ɪts bɪn ˈkulɪn ˈdaʊn ˈpɝfɪkli/",
       "image": "rednote/betty-ep60/02.webp",
       "sourcePanels": [
         2,
@@ -109,70 +115,74 @@
       ],
       "focus": "cooling down",
       "analysis": {
-        "translation": "它一直在好好地放凉。",
+        "translation": "它一直在好好地放凉呢。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the present perfect progressive is exactly right for a process that started earlier and is still running smoothly up to this moment, and cool down is the set phrasal verb for food gradually losing heat. One fidelity note: the video's Chinese subtitle renders the line as 'already completely cooled', but the English progressive describes an ongoing process, not a finished state.",
+          "status": "shared",
+          "explanation": "Yes — understandable and acceptable, though \"perfectly\" is a slightly odd fit for cooling; Americans would more likely say \"It's been cooling off nicely\" or \"It's been cooling perfectly on the counter.\"",
           "evidence": [
-            "It's been + -ing reports a process with duration up to now (It's been raining all day).",
-            "Perfectly as the manner adverb sells the calm before the disaster — everything is going right, on camera, for four shots."
+            "\"cool down\" and \"cool off\" are both standard for food losing heat.",
+            "The present perfect progressive \"It's been cooling\" correctly describes a process that started earlier and is still going on.",
+            "\"nicely\" is the more usual adverb for a process going well; \"perfectly\" suggests a precise result."
           ]
         },
         "terms": [
           {
             "term": "cool down",
-            "chinese": "放凉；冷却",
-            "ipa": "/kul daʊn/",
-            "originalMeaning": "To become gradually cooler, or to let something become cooler; for food it is the passive waiting stage between cooking and serving. The particle down tracks the temperature's direction.",
+            "chinese": "冷却；放凉",
+            "ipa": "/kul ˈdaʊn/",
+            "originalMeaning": "To become less hot; also figuratively, to become calmer. Here the soup is slowly losing heat after cooking.",
             "synonyms": [
               "cool off",
-              "lose heat"
+              "get cold",
+              "chill"
             ],
             "antonyms": [
               "heat up",
               "warm up"
             ],
             "examples": [
-              "Let the pie cool down before you slice it.",
-              "The engine needs to cool down first."
+              "Let the cake cool down before you add the frosting.",
+              "Give him a few minutes to cool down before you talk to him."
             ],
-            "historicalEvolution": "Cool is Old English col; the down particle for decreasing scales (cool down, calm down, slow down) is a systematic English pattern for processes descending toward rest."
+            "historicalEvolution": "Cool is from Old English cōl; adding the particle down to show a decrease is a common phrasal-verb pattern from the Early Modern period."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪts bɪn ˈkulɪŋ daʊn ˈpɜrfɪktli/",
-          "fastIpa": "/ɪts bɪn ˈkulɪŋ daʊn ˈpɜrfɪktli/",
-          "carefulSpeakerGuide": "it's been COOL-ing DOWN PER-fect-ly",
+          "slowIpa": "/ɪts ˈbɪn ˈkulɪŋ ˈdaʊn ˈpɝfɪktli/",
+          "fastIpa": "/ɪts bɪn ˈkulɪn ˈdaʊn ˈpɝfɪkli/",
+          "carefulSpeakerGuide": "it's BEEN COOL-ing DOWN / PER-fect-ly.",
           "fastSpeechFeatures": [
-            "Been surfaces in its weak form /bɪn/ inside the perfect progressive — the standard American reduction."
+            "\"It's been\": \"been\" is unstressed [bɪn] in American speech.",
+            "\"cooling\": -ing reduces to [ɪn].",
+            "\"perfectly\": the /t/ between /k/ and /l/ drops, [ˈpɝfɪkli]."
           ],
-          "intonationAndChunking": "It's been COOLing down PERfectly ↘ — dreamy and contented, eyes half closed; the calm is the setup.",
-          "keyDifference": "Careful speech might give been a fuller vowel; fluent speech keeps /bɪn/ and lets perfectly carry the mood."
+          "intonationAndChunking": "It's been COOLing DOWN ↗ / PERfectly. ↘ — a satisfied, falling PERfectly ends the line.",
+          "keyDifference": "Careful speech says \"perfectly\" with a t; fluent speech says \"PER-fick-lee\" and runs \"its-bin\" together."
         },
-        "naturalSpeechIpa": "/ɪts bɪn ˈkulɪŋ daʊn ˈpɜrfɪktli/",
         "grammar": {
-          "structure": "One independent clause in the present perfect progressive: subject It + contracted 's been + present participle cooling down + manner adverb perfectly.",
+          "structure": "Single main clause: subject \"It\" + present perfect progressive \"'s been cooling down\" + manner adverb \"perfectly\".",
           "points": [
             {
               "label": "Present perfect progressive",
               "excerpt": "It's been cooling down",
-              "explanation": "Has been + -ing (contracted to 's been) stretches the cooling from a past start to the present moment and leaves it unfinished — the soup is still warm, still in progress. That open-endedness is why the simple past (It cooled down) would be wrong here: it would close a process the scene needs alive."
+              "explanation": "This form describes a process that began in the past and continues up to now. \"It's cooling down\" would only describe the present moment."
             },
             {
-              "label": "Phrasal verb with directional particle",
-              "excerpt": "cooling down",
-              "explanation": "Cool down is intransitive here — no object; the soup itself cools. Down is not a place but a direction on the temperature scale, the same down as in prices went down."
+              "label": "Contraction of has",
+              "excerpt": "It's been",
+              "explanation": "Here \"'s\" stands for \"has\", not \"is\"; the past participle \"been\" signals this."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a pot of soup resting on a stovetop in a home kitchen, gentle steam curling up as it cools, a young woman beside it with eyes closed in contentment, and a black-and-white cat in the background reaching a paw toward the counter, warm evening light, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a pot of homemade soup resting on a wooden kitchen counter, wisps of steam rising, a young Asian woman nearby wiping her hands on a towel with a contented look, a cat sitting on a stool next to the counter; soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪts bɪn ˈkulɪn ˈdaʊn ˈpɝfɪkli/"
       }
     },
     {
       "id": "03",
       "text": "Oh no!",
       "speaker": "Betty",
-      "ipa": "/oʊ noʊ/",
+      "ipa": "/oʊ ˈnoʊ/",
       "image": "rednote/betty-ep60/03.webp",
       "sourcePanels": [
         2,
@@ -182,452 +192,495 @@
       ],
       "focus": "Oh no",
       "analysis": {
-        "translation": "哦，不！",
+        "translation": "哎呀，不要啊！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — Oh no! is the universal American alarm interjection, fired the instant a disaster becomes visible; it is a complete reaction in two syllables and asks for no reply.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; the standard exclamation when something goes wrong in front of you.",
           "evidence": [
-            "Oh no! is the fixed dismay formula, distinct from a plain No (a refusal) and from Uh-oh (which anticipates trouble before it lands).",
-            "On screen it shares a caption state with the previous sentence, but it is a separate utterance and gets its own card."
+            "\"Oh no!\" is the universal English cry of dismay at a sudden accident.",
+            "Said with alarm and a rising-falling pitch, it signals she sees the disaster happening."
           ]
         },
         "terms": [
           {
             "term": "oh no",
-            "chinese": "哦不；糟了",
-            "ipa": "/oʊ noʊ/",
-            "originalMeaning": "A fixed interjection of dismay at a mishap already happening or just discovered; the falling-rising melody carries alarm that the bare words do not.",
+            "chinese": "哎呀；糟了",
+            "ipa": "/oʊ ˈnoʊ/",
+            "originalMeaning": "An exclamation of alarm or dismay when something bad happens or is about to happen; here she sees the soup about to spill.",
             "synonyms": [
-              "oh dear",
-              "uh-oh (before the fact)"
+              "uh-oh",
+              "no way",
+              "oh my God"
             ],
-            "antonyms": [],
+            "antonyms": [
+              "phew",
+              "thank goodness"
+            ],
             "examples": [
-              "Oh no — I left the stove on.",
-              "The vase tipped over. Oh no."
+              "Oh no, the dog got into the trash again.",
+              "Oh no! I forgot to save the file."
             ],
-            "historicalEvolution": "Oh is the ancient interjection of emotion in English; oh no as a set dismay formula is attested from the 19th century and was cemented by radio, cartoons, and sitcoms."
+            "historicalEvolution": "A combination of two very old English words; its use as a set exclamation of dismay is long established in spoken English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊ noʊ/",
-          "fastIpa": "/oʊ noʊ/",
-          "carefulSpeakerGuide": "OH NO",
+          "slowIpa": "/ˈoʊ ˈnoʊ/",
+          "fastIpa": "/oʊ ˈnoʊ/",
+          "carefulSpeakerGuide": "OH NO!",
           "fastSpeechFeatures": [
-            "Two long diphthongs, nothing to reduce; volume and pitch do all the work."
+            "\"Oh no\": the two diphthongs glide together, with \"no\" lengthened for alarm, [oʊ ˈnoːʊ]."
           ],
-          "intonationAndChunking": "OH NO ↗↘ — a spike of alarm as the pot tips.",
-          "keyDifference": "Careful and fluent delivery are identical; an interjection has only one register."
+          "intonationAndChunking": "Oh NO! ↗↘ — a high rise-fall on NO conveys shock.",
+          "keyDifference": "There is little reduction; fluent speech blends the two words and stretches \"no\" with a high, sharp pitch."
         },
-        "naturalSpeechIpa": "/oʊ noʊ/",
         "grammar": {
-          "structure": "A bare interjection standing as a complete utterance; the entire clause it reacts to (the pot is falling) is supplied by the picture.",
+          "structure": "A two-word exclamation: interjection \"Oh\" + \"no\", used as a complete utterance.",
           "points": [
             {
               "label": "Interjection as a complete utterance",
-              "excerpt": "Oh no",
-              "explanation": "Interjections are grammatically independent: no subject, no verb, no argument structure. The exclamation point and the melody mark the speech act — registering disaster — as fully as any clause could."
+              "excerpt": "Oh no!",
+              "explanation": "An exclamation needs no subject or verb; it reports an emotional reaction directly."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a pot of soup tipping off a stovetop in a home kitchen, soup arcing through the air, a young woman lunging forward too late with her mouth open in alarm, a black-and-white cat recoiling, warm evening light, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a home kitchen: a cat on the counter knocks a pot of soup over the edge, mid-tip, while a young Asian woman rushes in with arms outstretched and mouth open in alarm; soft natural window light, motion frozen. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊ ˈnoʊ/"
       }
     },
     {
       "id": "04",
       "text": "Are you kidding right now?",
       "speaker": "Betty",
-      "ipa": "/ɑr jə ˈkɪdɪŋ raɪt naʊ/",
+      "ipa": "/ər jə ˈkɪɾɪn raɪʔ ˈnaʊ/",
       "image": "rednote/betty-ep60/04.webp",
       "sourcePanels": [
         6
       ],
       "focus": "kidding right now",
       "analysis": {
-        "translation": "你现在是在开玩笑吗？！",
+        "translation": "你在逗我吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — Are you kidding (me)? is the standard American incredulous challenge; it does not ask whether a joke is being told — it protests that reality has become unacceptable. Right now adds 'at this, of all moments'. The addressee is a cat, which is the joke and also completely normal pet-owner behavior.",
+          "status": "not_american",
+          "explanation": "No — the set American phrase is \"Are you kidding me right now?\"; leaving out \"me\" before \"right now\" sounds clipped and slightly off. \"Are you kidding?\" alone is also natural.",
           "evidence": [
-            "Are you kidding? and its twin Are you serious? are the fixed disbelief pair in American speech.",
-            "The progressive (are you kidding) frames the offense as in progress, matching the still-spreading soup."
+            "\"Are you kidding me?\" is the fixed exclamation of disbelief; \"me\" is normally present.",
+            "\"right now\" added at the end is a common American intensifier, as in \"Are you serious right now?\"",
+            "Without \"me\", \"Are you kidding right now?\" reads like a literal question about joking at this moment."
           ]
         },
         "terms": [
           {
-            "term": "are you kidding",
-            "chinese": "你在开玩笑吧？！",
-            "ipa": "/ɑr jə ˈkɪdɪŋ/",
-            "originalMeaning": "A rhetorical question expressing disbelief and protest: 'this cannot be acceptable'. The object me is usually dropped in modern speech; the challenge survives without it.",
+            "term": "are you kidding me (right now)?",
+            "chinese": "你在逗我吗？开什么玩笑？",
+            "ipa": "/ɑr ju ˈkɪdɪŋ mi raɪt ˈnaʊ/",
+            "originalMeaning": "An exclamation of disbelief or outrage at something someone has just done, not a real question about joking; here she reacts to the cat ruining her soup.",
             "synonyms": [
-              "you must be joking",
-              "are you serious"
+              "are you serious?",
+              "you've got to be kidding",
+              "seriously?"
             ],
             "antonyms": [],
             "examples": [
-              "Sixty dollars for parking? Are you kidding?",
-              "Are you kidding — the deadline was today?"
+              "You ate my leftovers? Are you kidding me right now?",
+              "The flight's delayed again? Are you kidding me?"
             ],
-            "historicalEvolution": "Kid as a verb meaning 'to tease, deceive playfully' is 19th-century American slang, probably from kid 'young goat' via 'make a fool of'; the incredulous question formula followed within decades."
+            "historicalEvolution": "Kid meaning \"tease, fool\" is 19th-century slang; \"Are you kidding me?\" became a common exclamation in 20th-century American speech, and the add-on \"right now\" spread in the 2000s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɑr juː ˈkɪdɪŋ raɪt naʊ/",
-          "fastIpa": "/ɑr jə ˈkɪdɪŋ raɪt naʊ/",
-          "carefulSpeakerGuide": "are you KID-ding RIGHT NOW",
+          "slowIpa": "/ɑr ju ˈkɪdɪŋ raɪt ˈnaʊ/",
+          "fastIpa": "/ər jə ˈkɪɾɪn raɪʔ ˈnaʊ/",
+          "carefulSpeakerGuide": "are you KID-ding / right NOW?",
           "fastSpeechFeatures": [
-            "You reduces to /jə/ after are in the fluent run; kidding and right now keep full weight."
+            "\"Are you\": both words reduce, [ər jə].",
+            "\"kidding\": the /d/ between vowels flaps and -ing becomes [ɪn], [ˈkɪɾɪn].",
+            "\"right now\": the /t/ is glottalized before /n/, [raɪʔ ˈnaʊ]."
           ],
-          "intonationAndChunking": "Are you KIDding right NOW ↗ — an incredulous rise that does not expect an answer.",
-          "keyDifference": "Careful speech gives you its full vowel; fluent speech reduces it, and the outrage concentrates in kidding right now."
+          "intonationAndChunking": "Are you KIDding ↗ / right NOW? ↘ — strong stress on KID and NOW; a fall on NOW makes it an exclamation rather than a question.",
+          "keyDifference": "Careful speech says \"are you\" fully; fluent speech says \"er-ya KIDdin' rai' NOW?\" with a flap and a glottal stop."
         },
-        "naturalSpeechIpa": "/ɑr jə ˈkɪdɪŋ raɪt naʊ/",
         "grammar": {
-          "structure": "One interrogative clause in the present progressive: auxiliary Are + subject you + kidding + time phrase right now, with the object me ellipted; rhetorical in force, not information-seeking.",
+          "structure": "Yes/no question used as an exclamation: auxiliary \"Are\" + subject \"you\" + present participle \"kidding\" + time adverbial \"right now\".",
           "points": [
             {
-              "label": "Rhetorical progressive question",
+              "label": "Rhetorical yes/no question",
               "excerpt": "Are you kidding",
-              "explanation": "The progressive is doing quiet work: not Do you kid (a habit) but Are you kidding — is this outrageous act unfolding now. Rhetorical questions borrow question grammar to make statements, and the missing answer is the point."
+              "explanation": "The question form expresses outrage, not a request for information. The standard set phrase includes \"me\": \"Are you kidding me?\""
             },
             {
-              "label": "Ellipted object of kidding",
+              "label": "Present progressive with right now",
               "excerpt": "kidding right now",
-              "explanation": "Kid normally takes an object (kidding me), but the formula has worn it away; the victim is obvious — she is standing in the soup. Formulaic ellipsis of this kind is learned with the phrase, not derived on the spot."
+              "explanation": "\"Right now\" intensifies the progressive, stressing that this is happening in front of her at this very moment."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a young woman in pajamas staring wide-eyed straight at a black-and-white cat sitting innocently beside a spilled pot on a kitchen floor, soup pooled around them, warm evening light, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young Asian woman standing in a kitchen with her hands spread in disbelief, staring down at a cat sitting calmly beside an overturned pot and a puddle of soup on the floor; soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ər jə ˈkɪɾɪn raɪʔ ˈnaʊ/"
       }
     },
     {
       "id": "05",
       "text": "I spent ages cooking this.",
       "speaker": "Betty",
-      "ipa": "/aɪ spɛnt ˈeɪdʒɪz ˈkʊkɪŋ ðɪs/",
+      "ipa": "/aɪ ˈspɛn ˈeɪdʒɪz ˈkʊkɪn ðɪs/",
       "image": "rednote/betty-ep60/05.webp",
       "sourcePanels": [
         7
       ],
       "focus": "spent ages",
       "analysis": {
-        "translation": "我花了好长时间才熬好这锅汤。",
+        "translation": "我花了好久才做好的。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — spent ages is everyday hyperbole for a very long time in American English (shared with British usage), and spend + time + -ing is the required grammatical frame: the time is the object, the activity rides in the participle clause.",
+          "explanation": "Yes — natural, though \"ages\" leans British; Americans use it too, but more often say \"I spent forever making this\" or \"I spent hours cooking this.\"",
           "evidence": [
-            "Spend time doing something is the fixed pattern — never spend time to do in this sense.",
-            "Ages pluralizes an already long unit to stretch it further; nobody means literal epochs."
+            "\"spend\" + time + -ing (\"spent ages cooking\") is the standard pattern for how long an activity took.",
+            "\"ages\" for \"a very long time\" is common in British speech and understood, though less frequent, in American speech.",
+            "\"this\" points to the soup on the floor, making the complaint immediate."
           ]
         },
         "terms": [
           {
-            "term": "spend ages",
-            "chinese": "花了很久很久",
-            "ipa": "/spɛnd ˈeɪdʒɪz/",
-            "originalMeaning": "To take a very long time over something; ages is conversational exaggeration for hours. Paired with an -ing clause it itemizes what the time bought — here, one pot of soup.",
+            "term": "spend (time) doing something",
+            "chinese": "花（时间）做某事",
+            "ipa": "/spɛnd/",
+            "originalMeaning": "To use a period of time on an activity; here she stresses how long the cooking took.",
             "synonyms": [
-              "spend forever",
-              "take ages"
+              "put in time",
+              "devote time to",
+              "take"
             ],
             "antonyms": [
-              "make in no time",
-              "whip up"
+              "save time"
             ],
             "examples": [
-              "I spent ages looking for parking.",
-              "She spent ages on that haircut."
+              "I spent the whole weekend painting the bedroom.",
+              "He spends way too much time scrolling on his phone."
             ],
-            "historicalEvolution": "Age in the sense 'a long era' is medieval; ages as a bare exaggeration for duration (I waited ages) is a 19th-century conversational development."
+            "historicalEvolution": "Spend comes from Old English spendan, from Latin expendere \"to pay out\"; its use with time dates from Middle English."
+          },
+          {
+            "term": "ages",
+            "chinese": "好久；很长时间",
+            "ipa": "/ˈeɪdʒɪz/",
+            "originalMeaning": "An informal, exaggerated way to say a very long time; here it describes how long she cooked the soup. Americans often say \"forever\" instead.",
+            "synonyms": [
+              "forever",
+              "hours",
+              "a long time"
+            ],
+            "antonyms": [
+              "no time",
+              "a second"
+            ],
+            "examples": [
+              "I haven't seen you in ages!",
+              "It took ages to find a parking spot downtown."
+            ],
+            "historicalEvolution": "From age \"a long period\", from Old French aage; the hyperbolic plural \"ages\" for \"a long time\" is attested from the 1800s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ spɛnt ˈeɪdʒɪz ˈkʊkɪŋ ðɪs/",
-          "fastIpa": "/aɪ spɛnt ˈeɪdʒɪz ˈkʊkɪŋ ðɪs/",
-          "carefulSpeakerGuide": "I SPENT A-ges COOK-ing this",
+          "slowIpa": "/aɪ ˈspɛnt ˈeɪdʒɪz ˈkʊkɪŋ ðɪs/",
+          "fastIpa": "/aɪ ˈspɛn ˈeɪdʒɪz ˈkʊkɪn ðɪs/",
+          "carefulSpeakerGuide": "i SPENT A-ges / COOK-ing THIS.",
           "fastSpeechFeatures": [
-            "Spent ages runs as one rhythmic block; this stays light because the soup's identity is already established."
+            "\"spent ages\": the /t/ after /n/ often drops before a vowel, [ˈspɛn ˈeɪdʒɪz].",
+            "\"cooking\": -ing reduces to [ɪn]."
           ],
-          "intonationAndChunking": "I spent AGES cooking THIS ↘ — the weight falls on ages: time is the loss being mourned.",
-          "keyDifference": "Careful and fluent delivery nearly coincide; grief, like pride earlier, slows the sentence down."
+          "intonationAndChunking": "I spent AGes ↗ / COOKing this. ↘ — the main stress is on AGes; a second stress lands on COOKing.",
+          "keyDifference": "Careful speech releases the t in \"spent\"; fluent speech says \"SPEN-AY-jiz COOK-in this\"."
         },
-        "naturalSpeechIpa": "/aɪ spɛnt ˈeɪdʒɪz ˈkʊkɪŋ ðɪs/",
         "grammar": {
-          "structure": "One independent clause in the simple past: subject I + verb spent + time object ages + participial clause cooking this specifying what the time was spent on.",
+          "structure": "Single main clause: subject \"I\" + simple past \"spent\" + time object \"ages\" + -ing participle clause \"cooking this\".",
           "points": [
             {
-              "label": "Spend + time + -ing pattern",
+              "label": "Spend + time + -ing form",
               "excerpt": "spent ages cooking",
-              "explanation": "Spend treats time like money: the amount (ages) is the direct object, and the -ing clause says what it purchased. The pattern forbids an infinitive here — spent ages to cook would be ungrammatical — because the participle presents the activity as simultaneous with the spending."
+              "explanation": "After \"spend\" + a time expression, the activity takes the -ing form. \"Spent ages to cook\" is a common learner error."
             },
             {
-              "label": "Demonstrative object",
-              "excerpt": "cooking this",
-              "explanation": "This points at the soup — or rather at its remains. Demonstratives let a speaker indict a whole situation with one word when the evidence is literally on the floor."
+              "label": "Demonstrative pronoun for something present",
+              "excerpt": "this",
+              "explanation": "\"This\" points to the soup in front of her. \"It\" would be possible but less vivid."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a young woman in pajamas kneeling beside a pool of spilled soup on a kitchen floor, holding an empty pot, glaring sideways at a black-and-white cat sitting primly in the mess, warm evening light, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young Asian woman kneeling on a kitchen floor beside a spilled pot of soup, gesturing at the mess with both hands toward a cat perched on the counter, her face exasperated; soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈspɛn ˈeɪdʒɪz ˈkʊkɪn ðɪs/"
       }
     },
     {
       "id": "06",
       "text": "And you just ruined everything in 2 seconds.",
       "speaker": "Betty",
-      "ipa": "/ən jə dʒʌst ˈruɪnd ˈɛvriθɪŋ ɪn tu ˈsɛkəndz/",
+      "ipa": "/ən jə dʒəs ˈruɪnd ˈɛvriθɪŋ ɪn ˈtu ˈsɛkənz/",
       "image": "rednote/betty-ep60/06.webp",
       "sourcePanels": [
         8
       ],
       "focus": "ruined everything",
       "analysis": {
-        "translation": "而你只用两秒钟就把一切都毁了。",
+        "translation": "结果你两秒钟就全给毁了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — sentence-initial And continues the accusation from the previous line, and just before the verb shrinks the cat's effort to nothing: the contrast between ages of cooking and 2 seconds of destruction is the whole sentence. The caption writes the numeral 2, the video's own styling; spoken, it is two seconds.",
+          "status": "shared",
+          "explanation": "Yes — natural English everywhere; \"in two seconds\" is ordinary exaggeration for \"almost instantly\".",
           "evidence": [
-            "Just + verb in complaints minimizes the agent's effort (You just walked in and broke it).",
-            "In + a duration (in two seconds, in five minutes) measures how fast a result was completed."
+            "\"just\" with the simple past (\"you just ruined\") means \"a moment ago\" and is standard in American English.",
+            "\"ruined everything\" is the usual hyperbolic complaint.",
+            "\"in 2 seconds\" uses \"in\" for the time something took, contrasting with \"spent ages\" in the line before."
           ]
         },
         "terms": [
           {
-            "term": "ruin",
-            "chinese": "毁掉；糟蹋",
-            "ipa": "/ˈruɪn/",
-            "originalMeaning": "To destroy or spoil something completely so its value is gone; with everything it is total — the soup, the evening, and the cook's composure in one word.",
+            "term": "ruin everything",
+            "chinese": "把一切都毁了",
+            "ipa": "/ˈruɪn ˈɛvriˌθɪŋ/",
+            "originalMeaning": "To spoil a whole situation or effort completely, often said in exaggeration; here the cat has spoiled all her work.",
             "synonyms": [
-              "destroy",
-              "spoil",
-              "wreck"
+              "wreck everything",
+              "mess everything up",
+              "blow it"
             ],
             "antonyms": [
-              "save",
-              "fix"
+              "save the day"
             ],
             "examples": [
-              "Rain ruined the picnic.",
-              "Don't ruin the surprise."
+              "One bad comment ruined everything for him.",
+              "Don't tell her about the party, or you'll ruin everything."
             ],
-            "historicalEvolution": "From Latin ruina, 'a collapse, a falling down' — the word still pictures something built up crashing down, which is precisely this scene."
+            "historicalEvolution": "Ruin comes from Latin ruina \"collapse\" through Old French; \"ruin everything\" is a transparent modern combination."
           },
           {
-            "term": "in 2 seconds",
-            "chinese": "在短短两秒钟之内",
-            "ipa": "/ɪn tu ˈsɛkəndz/",
-            "originalMeaning": "A completion-time phrase: in + duration states how long an achievement took from start to finish. Set against ages in the previous sentence, it is an accusation disguised as a measurement.",
+            "term": "in two seconds",
+            "chinese": "两秒钟之内；一眨眼",
+            "ipa": "/ɪn ˈtu ˈsɛkəndz/",
+            "originalMeaning": "Very quickly, almost instantly; an exaggeration, not a precise measurement. Here it contrasts the quick spill with the long cooking.",
             "synonyms": [
+              "in a flash",
               "in no time",
-              "within seconds"
+              "in a split second"
             ],
             "antonyms": [
-              "after hours of work"
+              "over a long time"
             ],
             "examples": [
-              "He solved the puzzle in 30 seconds.",
-              "The toddler emptied the shelf in ten seconds flat."
+              "I'll be ready in two seconds.",
+              "The toddler emptied the whole drawer in two seconds."
             ],
-            "historicalEvolution": "The in + span measure construction is Old English in origin; its use as a boast-or-blame stopwatch is a modern conversational sharpening."
+            "historicalEvolution": "A hyperbolic use of a precise time phrase; the pattern \"in + short time\" for speed is long established in English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ənd juː dʒʌst ˈruɪnd ˈɛvriˌθɪŋ ɪn tu ˈsɛkəndz/",
-          "fastIpa": "/ən jə dʒʌst ˈruɪnd ˈɛvriθɪŋ ɪn tu ˈsɛkəndz/",
-          "carefulSpeakerGuide": "and you JUST RU-ined EV-ery-thing in TWO SEC-onds",
+          "slowIpa": "/ænd ju ˈdʒʌst ˈruɪnd ˈɛvriθɪŋ ɪn ˈtu ˈsɛkəndz/",
+          "fastIpa": "/ən jə dʒəs ˈruɪnd ˈɛvriθɪŋ ɪn ˈtu ˈsɛkənz/",
+          "carefulSpeakerGuide": "and you JUST RU-ined EV-ery-thing / in TWO SEC-onds.",
           "fastSpeechFeatures": [
-            "And reduces to /ən/ and you to /jə/ in the fluent run — the connective tissue melts so ruined everything can land.",
-            "Everything compresses its middle syllable in fluent speech: /ˈɛvriθɪŋ/."
+            "\"And you\": reduces to [ən jə].",
+            "\"just ruined\": the /t/ of \"just\" drops before /r/, [dʒəs ˈruɪnd].",
+            "\"seconds\": the /d/ in /ndz/ is usually dropped, [ˈsɛkənz]."
           ],
-          "intonationAndChunking": "And you just RUined EVerything / in two SEconds ↘ — two falling groups: the crime, then the stopwatch.",
-          "keyDifference": "Careful speech articulates and you in full; fluent speech reduces both and turns the sentence into a single arc of blame."
+          "intonationAndChunking": "And you just RUINED EVerything ↘ / in TWO SEConds. ↘ — stress on RUINED, then contrastive focus on TWO.",
+          "keyDifference": "Careful speech releases every consonant; fluent speech says \"n-ya jus RU-ind EVrything in TWO SEK-enz\"."
         },
-        "naturalSpeechIpa": "/ən jə dʒʌst ˈruɪnd ˈɛvriθɪŋ ɪn tu ˈsɛkəndz/",
         "grammar": {
-          "structure": "One independent clause: coordinating opener And + subject you + minimizer just + simple-past verb ruined + object everything + completion-time phrase in 2 seconds.",
+          "structure": "Coordinator \"And\" + main clause: subject \"you\" + adverb \"just\" + simple past \"ruined\" + object \"everything\" + time-span phrase \"in 2 seconds\".",
           "points": [
             {
-              "label": "Sentence-initial And as continuation",
-              "excerpt": "And you just ruined everything",
-              "explanation": "The initial And welds this sentence to the previous one as a single two-part accusation: my ages of work, and your two seconds. Splitting the contrast across two sentences gives each half its own punch."
+              "label": "Just + simple past for a very recent action",
+              "excerpt": "you just ruined",
+              "explanation": "American English often uses \"just\" with the simple past for something that happened a moment ago; British English tends to prefer \"you've just ruined\"."
             },
             {
-              "label": "Completion-time in-phrase",
+              "label": "In + time span",
               "excerpt": "in 2 seconds",
-              "explanation": "In + duration after a telic verb measures the time to completion — the spill took two seconds from paw to floor. It differs from for + duration (which measures how long something lasted) and the choice is obligatory for a finished result."
+              "explanation": "\"In\" gives how long it took to complete the action. \"For 2 seconds\" would describe a duration, not a completion."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of soup spread across kitchen floor tiles in a wide glossy pool, an overturned empty pot lying in it, a black-and-white cat's pawprints trailing away, a young woman standing over the scene in disbelief, warm evening light, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a home kitchen: a young Asian woman stands over a large puddle of spilled soup and an overturned pot, glaring at a cat licking its paw on the counter; soft natural window light, the empty stove behind her. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ən jə dʒəs ˈruɪnd ˈɛvriθɪŋ ɪn ˈtu ˈsɛkənz/"
       }
     },
     {
       "id": "07",
       "text": "Honestly, I've got zero patience left.",
       "speaker": "Betty",
-      "ipa": "/ˈɑnəstli aɪv ɡɑt ˈzɪroʊ ˈpeɪʃəns lɛft/",
+      "ipa": "/ˈɑnəsli aɪv ˈɡɑʔ ˈzɪroʊ ˈpeɪʃəns ˈlɛft/",
       "image": "rednote/betty-ep60/07.webp",
       "sourcePanels": [
         11
       ],
       "focus": "zero patience left",
       "analysis": {
-        "translation": "说真的，我的耐心已经一点都不剩了。",
+        "translation": "说真的，我已经一点耐心都没了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — Honestly as a sentence opener is the standard American frankness signal before a verdict, I've got is the conversational possessive (have got = have), and zero patience left measures the emotional tank at empty with accountant's precision.",
+          "status": "shared",
+          "explanation": "Yes — natural, casual English; \"zero\" as an emphatic \"no\" is very common in American speech, and \"I've got\" is fine in both British and American English.",
           "evidence": [
-            "Have got for possession is normal American conversation (I've got no time), not a British import in this use.",
-            "Zero + noun + left is the absolute-exhaustion formula (zero energy left, zero dollars left)."
+            "\"Honestly,\" at the start is a common discourse marker of exasperation, not literally about truth.",
+            "\"zero\" before a noun (\"zero patience\") is a casual intensifier meaning \"none at all\".",
+            "\"left\" after the noun means \"remaining\"; Americans might also say \"I'm out of patience.\""
           ]
         },
         "terms": [
           {
-            "term": "zero patience left",
-            "chinese": "一点耐心都不剩了",
-            "ipa": "/ˈzɪroʊ ˈpeɪʃəns lɛft/",
-            "originalMeaning": "No patience remaining at all; left is the postposed participle of remainder, and zero makes the depletion total rather than approximate. The phrase announces that the next provocation will not be absorbed.",
-            "synonyms": [
-              "at the end of my rope",
-              "out of patience"
-            ],
-            "antonyms": [
-              "endlessly patient"
-            ],
-            "examples": [
-              "After the third delay, I had zero patience left.",
-              "Zero patience left — just fix it."
-            ],
-            "historicalEvolution": "Left as a remainder marker (nothing left, no time left) is the past participle of leave in its 'remain' branch; zero-quantifying emotions is a modern bookkeeping metaphor."
-          },
-          {
-            "term": "honestly",
+            "term": "honestly (discourse marker)",
             "chinese": "说真的；老实说",
             "ipa": "/ˈɑnəstli/",
-            "originalMeaning": "A discourse adverb announcing frank speech: what follows is the unvarnished verdict, not the polite version. It softens nothing — it warns.",
+            "originalMeaning": "A sentence opener that adds frankness or exasperation to what follows, rather than claiming truth; here it marks her frustration.",
             "synonyms": [
+              "seriously",
               "frankly",
-              "to be honest"
+              "I swear"
             ],
             "antonyms": [],
             "examples": [
-              "Honestly, the soup was better yesterday.",
-              "I don't know, honestly."
+              "Honestly, I don't know why I bother.",
+              "Honestly, that movie was way better than I expected."
             ],
-            "historicalEvolution": "From honest (Latin honestus, 'honorable'); sentence-initial honestly as a frankness marker is a 20th-century conversational routine."
+            "historicalEvolution": "From honest, from Old French honeste, from Latin honestus \"honorable\"; its use as an exasperated discourse marker is a feature of modern spoken English."
+          },
+          {
+            "term": "zero (something) left",
+            "chinese": "一点……都不剩",
+            "ipa": "/ˈzɪroʊ ˌsʌmθɪŋ ˈlɛft/",
+            "originalMeaning": "None of something remaining at all; \"zero\" replaces \"no\" for emphasis. Here she has run out of patience entirely.",
+            "synonyms": [
+              "none left",
+              "no more",
+              "all out of"
+            ],
+            "antonyms": [
+              "plenty left"
+            ],
+            "examples": [
+              "My phone has zero battery left.",
+              "I have zero energy left after that workout."
+            ],
+            "historicalEvolution": "Zero comes from Italian zero via Arabic sifr; its use as an emphatic determiner (\"zero chance\") is a late 20th-century colloquial development."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈɑnəstli aɪv ɡɑt ˈzɪroʊ ˈpeɪʃəns lɛft/",
-          "fastIpa": "/ˈɑnəstli aɪv ɡɑt ˈzɪroʊ ˈpeɪʃəns lɛft/",
-          "carefulSpeakerGuide": "HON-est-ly / I've got ZE-ro PA-tience LEFT",
+          "slowIpa": "/ˈɑnəstli | aɪv ˈɡɑt ˈzɪroʊ ˈpeɪʃəns ˈlɛft/",
+          "fastIpa": "/ˈɑnəsli aɪv ˈɡɑʔ ˈzɪroʊ ˈpeɪʃəns ˈlɛft/",
+          "carefulSpeakerGuide": "HON-est-ly, / i've got ZE-ro PA-tience LEFT.",
           "fastSpeechFeatures": [
-            "I've got runs as one contracted block; zero patience left is all content words and reduces nothing."
+            "\"Honestly\": the /t/ drops between /s/ and /l/, [ˈɑnəsli].",
+            "\"got zero\": the /t/ is glottalized before /z/, [ɡɑʔ ˈzɪroʊ].",
+            "\"I've\": the /v/ is light and can nearly vanish, [aɪv]."
           ],
-          "intonationAndChunking": "HONestly / I've got ZEro patience LEFT ↘ — a weary fall on left: the tank gauge reads empty.",
-          "keyDifference": "Careful and fluent delivery coincide; exhaustion, like the ultimatum in the salon episode, refuses reduction."
+          "intonationAndChunking": "HONestly, ↘ / I've got ZEro patience LEFT. ↘ — a weary fall on HONestly, then heavy focus on ZEro.",
+          "keyDifference": "Careful speech says \"honestly\" with a t and releases the t of \"got\"; fluent speech says \"ON-es-lee, I've ga' ZEE-ro PAY-shuns LEFT\"."
         },
-        "naturalSpeechIpa": "/ˈɑnəstli aɪv ɡɑt ˈzɪroʊ ˈpeɪʃəns lɛft/",
         "grammar": {
-          "structure": "One independent clause: sentence adverb Honestly + subject I + have got ('ve got) + object noun phrase zero patience + postposed participle left expressing remainder.",
+          "structure": "Discourse marker \"Honestly,\" + main clause: subject \"I\" + \"'ve got\" + object noun phrase \"zero patience\" + postmodifier \"left\".",
           "points": [
             {
-              "label": "Have got as present possession",
+              "label": "Have got for possession",
               "excerpt": "I've got",
-              "explanation": "I've got looks like a present perfect but means simple present possession — there is no past event of getting being reported. American conversation uses have got and have almost interchangeably, with got adding a touch of emphasis."
+              "explanation": "\"Have got\" means \"have\" (possession) in informal speech. It is common in American English too, especially contracted."
             },
             {
-              "label": "Postposed participle of remainder",
+              "label": "Past participle as a postmodifier",
               "excerpt": "zero patience left",
-              "explanation": "Left follows the noun it modifies, the fixed position for this participle (compare money left, no time left). It converts the noun phrase into a measurement: patience, quantity zero, remainder none."
+              "explanation": "\"Left\" follows the noun and means \"remaining\". It works like a reduced relative clause: \"patience that is left\"."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a young woman in pajamas in a kitchen with one hand pressed to her forehead and eyes closed in a pained smile of total exasperation, spilled soup on the floor behind her, warm evening light, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young Asian woman sitting on a kitchen floor beside a spilled pot of soup, pressing her fingertips to her temples with eyes closed, while a cat watches from the counter; soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɑnəsli aɪv ˈɡɑʔ ˈzɪroʊ ˈpeɪʃəns ˈlɛft/"
       }
     },
     {
       "id": "08",
       "text": "Looks like I'm cleaning up again.",
       "speaker": "Betty",
-      "ipa": "/lʊks laɪk aɪm ˈklinɪŋ ʌp əˈɡɛn/",
+      "ipa": "/ˈlʊks laɪk‿aɪm ˈklinɪn ˈʌpəˈɡɛn/",
       "image": "rednote/betty-ep60/08.webp",
       "sourcePanels": [
         12
       ],
       "focus": "cleaning up",
       "analysis": {
-        "translation": "看来我又得收拾残局了。",
+        "translation": "看来我又得收拾了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — Looks like + clause is the standard American resigned-inference formula, and dropping the subject It is normal casual speech (Looks like rain). Clean up is the set phrasal verb for restoring order after a mess, and again quietly testifies that this cat has done this before.",
+          "status": "shared",
+          "explanation": "Yes — natural, casual English; \"Looks like\" with the subject \"It\" dropped is very common in American speech, and \"clean up\" is the standard phrasal verb.",
           "evidence": [
-            "Looks like introduces an inference from visible evidence — the evidence here is a floor full of soup.",
-            "The progressive I'm cleaning up presents the chore as already decided, a fate rather than a plan."
+            "\"Looks like\" is short for \"It looks like\", a casual way to state a conclusion.",
+            "\"clean up\" means tidy a mess completely; the present progressive \"I'm cleaning up\" presents it as the next thing that will happen.",
+            "\"again\" signals a resigned sense of repetition."
           ]
         },
         "terms": [
           {
-            "term": "clean up",
-            "chinese": "打扫；收拾（残局）",
-            "ipa": "/klin ʌp/",
-            "originalMeaning": "To make a place clean and orderly again, especially after a mess or an event; as an intransitive it takes no object — the whole scene is the understood object.",
-            "synonyms": [
-              "tidy up",
-              "mop up (for liquids)"
-            ],
-            "antonyms": [
-              "make a mess"
-            ],
-            "examples": [
-              "We cleaned up after the party.",
-              "Cleaning up glitter takes forever."
-            ],
-            "historicalEvolution": "Clean is Old English clæne, 'pure, clear'; the up particle adds the 'completely, to a finished state' sense (eat up, tidy up) that phrasal verbs developed in Middle English."
-          },
-          {
             "term": "looks like",
             "chinese": "看来；看样子",
-            "ipa": "/lʊks laɪk/",
-            "originalMeaning": "An inference marker: the visible evidence suggests that... With the subject It dropped it is pure conversational shorthand, and its tone ranges from neutral forecast to weary resignation.",
+            "ipa": "/ˈlʊks laɪk/",
+            "originalMeaning": "A casual way to say what seems true from what you can see, with \"It\" usually dropped; here she resigns herself to cleaning.",
             "synonyms": [
-              "it seems",
+              "seems like",
+              "I guess",
               "apparently"
             ],
             "antonyms": [],
             "examples": [
-              "Looks like the meeting moved to Monday.",
-              "Looks like we're walking home."
+              "Looks like it's going to rain.",
+              "Looks like we're the first ones here."
             ],
-            "historicalEvolution": "Like as a comparison word is Old English; the looks like evidential formula with ellipted It is a modern spoken routine."
+            "historicalEvolution": "Look like for \"appear\" dates from the 1500s; \"look like\" + clause, used as a conjunction, is especially common in modern American speech."
+          },
+          {
+            "term": "clean up",
+            "chinese": "收拾；打扫干净",
+            "ipa": "/klin ˈʌp/",
+            "originalMeaning": "To make a place clean and tidy, especially after a mess; here she must clean the spilled soup.",
+            "synonyms": [
+              "tidy up",
+              "mop up",
+              "straighten up"
+            ],
+            "antonyms": [
+              "make a mess",
+              "mess up"
+            ],
+            "examples": [
+              "Can you help me clean up after the party?",
+              "Clean up your room before your grandparents get here."
+            ],
+            "historicalEvolution": "Clean comes from Old English clǣne; the phrasal verb clean up, with up meaning \"completely\", is recorded from the 1800s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/lʊks laɪk aɪm ˈklinɪŋ ʌp əˈɡɛn/",
-          "fastIpa": "/lʊks laɪk aɪm ˈklinɪŋ ʌp əˈɡɛn/",
-          "carefulSpeakerGuide": "LOOKS like I'm CLEAN-ing UP a-GAIN",
+          "slowIpa": "/ˈlʊks laɪk aɪm ˈklinɪŋ ˈʌp əˈɡɛn/",
+          "fastIpa": "/ˈlʊks laɪk‿aɪm ˈklinɪn ˈʌpəˈɡɛn/",
+          "carefulSpeakerGuide": "LOOKS like / i'm CLEAN-ing UP a-GAIN.",
           "fastSpeechFeatures": [
-            "No strong reductions: the sentence is delivered at mop-fetching speed, flat and resigned."
+            "\"like I'm\": the /k/ links into \"I'm\", [laɪk‿aɪm].",
+            "\"cleaning up\": -ing reduces to [ɪn] and links to \"up\", [ˈklinɪˈnʌp].",
+            "\"up again\": the /p/ links into the weak vowel of \"again\", [ˈʌpəˈɡɛn]."
           ],
-          "intonationAndChunking": "LOOKS like / I'm cleaning UP aGAIN ↘ — the last word carries the history: again is the real complaint.",
-          "keyDifference": "Careful speech might restore the missing It; fluent speech drops it, and the formula runs as a single sigh."
+          "intonationAndChunking": "LOOKS like ↗ / I'm CLEANing up aGAIN. ↘ — a resigned, low fall on aGAIN.",
+          "keyDifference": "Careful speech says each word separately; fluent speech links it into \"LOOKS-lie-kime CLEE-ni-NUP-uh-GEN\"."
         },
-        "naturalSpeechIpa": "/lʊks laɪk aɪm ˈklinɪŋ ʌp əˈɡɛn/",
         "grammar": {
-          "structure": "One main clause with ellipted subject: (It) looks like + finite clause I'm cleaning up again, where the progressive presents the imminent chore and again marks it as a repeat.",
+          "structure": "Matrix \"Looks like\" (subject \"It\" omitted) + clause \"I'm cleaning up again\": subject \"I\" + present progressive phrasal verb \"'m cleaning up\" + adverb \"again\".",
           "points": [
             {
-              "label": "Ellipted It in looks like",
+              "label": "Ellipsis of the subject",
               "excerpt": "Looks like",
-              "explanation": "Standard English would write It looks like; casual speech drops the dummy subject because it carries no information. The like-clause that follows is a full finite clause — not an infinitive — which is why I'm appears in full subject-verb form."
+              "explanation": "Casual speech drops the dummy subject \"It\". \"Like\" here works as a conjunction introducing a full clause, which is standard in American speech."
             },
             {
-              "label": "Progressive for an imminent settled action",
-              "excerpt": "I'm cleaning up again",
-              "explanation": "The progressive here is not about this second (she is still standing in the soup) but about an arrangement already fixed by circumstance — the same progressive as I'm working tomorrow. Again, a single adverb, supplies the backstory of a repeat offender cat."
+              "label": "Present progressive for near future",
+              "excerpt": "I'm cleaning up",
+              "explanation": "The progressive treats the cleanup as already decided and about to happen. \"I'll clean up\" would sound like a fresh offer."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a young woman in pajamas resignedly wringing out a mop over a bucket in a kitchen, a black-and-white cat watching from a safe distance, the floor half cleaned, warm evening light, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young Asian woman kneeling on a kitchen floor with a mop and a roll of paper towels, wiping up a puddle of spilled soup with a resigned expression, while a cat watches from the counter; soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlʊks laɪk‿aɪm ˈklinɪn ˈʌpəˈɡɛn/"
       }
     }
   ]

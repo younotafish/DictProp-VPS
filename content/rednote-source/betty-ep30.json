@@ -13,287 +13,320 @@
       "id": "01",
       "text": "It's scalding hot.",
       "speaker": "Betty",
-      "ipa": "/ɪts ˈskɔldɪŋ ˈhɑt/",
+      "ipa": "/ɪts ˈskɔldɪn ˈhɑt̚/",
       "image": "rednote/betty-ep30/01.webp",
       "sourcePanels": [
         4
       ],
       "focus": "scalding hot",
       "analysis": {
-        "translation": "烫死了，滚烫的。",
+        "translation": "烫死了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — “scalding hot” is the everyday American verdict for liquid hot enough to burn. Scalding is stronger than “very hot”: it names the injury the liquid can cause.",
+          "status": "shared",
+          "explanation": "Yes — \"scalding hot\" is the standard collocation for a liquid hot enough to burn skin, natural in all varieties.",
           "evidence": [
-            "Scald is the specific verb/noun for burns from hot liquid or steam — the exact accident in this episode.",
-            "The adjective pair “scalding hot” is a fixed intensifying collocation in American kitchens."
+            "\"scalding\" is used specifically for hot liquids and steam, which fits spilled soup exactly.",
+            "\"scalding hot\" is a fixed intensifying pair, like \"freezing cold\"."
           ]
         },
         "terms": [
           {
             "term": "scalding hot",
-            "chinese": "滚烫的；烫得能伤人",
-            "ipa": "/ˈskɔldɪŋ hɑt/",
-            "originalMeaning": "Hot enough to scald — to burn skin with liquid or steam. Soup fresh off the stove qualifies; the word carries the burn inside it, which is why it is her first word after the spill.",
+            "chinese": "滚烫的",
+            "ipa": "/ˈskɔldɪŋ ˈhɑt/",
+            "originalMeaning": "So hot that it burns the skin — said mainly of liquids or steam; here the spilled soup on her foot. To \"scald\" is literally to burn with hot liquid.",
             "synonyms": [
-              "piping hot",
               "boiling hot",
-              "burning hot"
+              "piping hot",
+              "searing"
             ],
             "antonyms": [
-              "lukewarm",
-              "room-temperature"
+              "ice-cold",
+              "lukewarm"
             ],
             "examples": [
-              "Careful, the soup is scalding hot — let it sit a minute.",
-              "He grabbed the scalding hot pan without a mitt."
+              "Careful, the coffee's scalding hot — let it sit a minute.",
+              "The shower went scalding hot the second someone flushed a toilet."
             ],
-            "historicalEvolution": "Scald comes from Latin excaldare, “to wash in hot water,” through Old French; the intensifier use (“scalding hot”) grew as the burn sense made it the strongest rung on the kitchen heat ladder."
+            "historicalEvolution": "\"Scald\" came into Middle English around 1200 from Old North French \"escalder\", from Late Latin \"excaldare\" (to wash in hot water)."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ɪts ˈskɔldɪŋ ˈhɑt/",
-          "fastIpa": "/ɪts ˈskɔldɪŋ ˈhɑt/",
-          "carefulSpeakerGuide": "It's SCALDing HOT",
+          "fastIpa": "/ɪts ˈskɔldɪn ˈhɑt̚/",
+          "carefulSpeakerGuide": "it's SCALD-ing / HOT",
           "fastSpeechFeatures": [
-            "A yelp in two beats — SCALDING and HOT both take full stress and nothing reduces."
+            "\"scalding\": -ing often relaxes to /ɪn/ — /ˈskɔldɪn/; many Americans with the cot–caught merger say /ˈskɑldɪn/.",
+            "\"hot\": the final /t/ is unreleased — /hɑt̚/."
           ],
-          "intonationAndChunking": "It's SCALDing HOT ↗↘ — the pitch spikes with the burn, then drops.",
-          "keyDifference": "Careful and fluent are the same shout; pain does not do weak forms."
+          "intonationAndChunking": "It's SCALDing HOT ↘ — one group, high on SCALD, fall on HOT; focus on SCALDING.",
+          "keyDifference": "Carefully, \"-ing\" is /ɪŋ/ and \"hot\" ends with an audible /t/; fluently, /ɪn/ and an unreleased /t̚/."
         },
-        "naturalSpeechIpa": "/ɪts ˈskɔldɪŋ ˈhɑt/",
         "grammar": {
-          "structure": "Copular clause: It (the soup) + is + adjective phrase (scalding hot), where the participle adjective scalding intensifies hot.",
+          "structure": "Single main clause: contracted subject + verb \"It's\" + adjective phrase \"scalding hot\".",
           "points": [
             {
-              "label": "Participle intensifier",
+              "label": "Intensifying participle before an adjective",
               "excerpt": "scalding hot",
-              "explanation": "“Scalding” behaves like “boiling” in “boiling hot” — a process adjective converted into a degree word. It outranks “very hot” because it implies what the heat does to skin."
+              "explanation": "The participle \"scalding\" works like an adverb of degree on \"hot\" (compare \"freezing cold\", \"soaking wet\"); it says how hot and what kind of heat."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a young woman sitting on a kitchen floor clutching her foot, an overturned bowl of hot soup spilled beside her, steam rising, indoor light, medium shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 shot of a bowl of steaming soup tipped over on a living-room rug next to a woman's bare foot, which she is pulling back in pain, warm evening lamplight, camera low at floor level; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/ɪts ˈskɔldɪn ˈhɑt̚/"
       }
     },
     {
       "id": "02",
       "text": "My foot is literally on fire.",
       "speaker": "Betty",
-      "ipa": "/maɪ ˈfʊt ɪz ˈlɪɾərəli ɑn ˈfaɪər/",
+      "ipa": "/mə ˈfʊɾɪz ˈlɪɾɚəli ɑn ˈfaɪɚ/",
       "image": "rednote/betty-ep30/02.webp",
       "sourcePanels": [
         5
       ],
       "focus": "literally on fire",
       "analysis": {
-        "translation": "我的脚简直像着火了一样。",
+        "translation": "我的脚简直要烧起来了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American hyperbole. “On fire” for a burning sensation is conventional figurative speech, and “literally” is the popular (technically loose) intensifier — her foot is not burning, it just feels exactly that way.",
+          "status": "shared",
+          "explanation": "Yes — natural, informal hyperbole; using \"literally\" as an intensifier for a non-literal claim is very common in American speech, though many careful speakers dislike it.",
           "evidence": [
-            "Skin that feels “on fire” is a stock American description of burns, sunburn, and hot sauce alike.",
-            "Casual American “literally” often means “I'm not exaggerating the feeling,” even when the literal claim is false — style guides object, speakers persist."
+            "\"on fire\" describes a burning sensation, as in \"My throat is on fire.\"",
+            "\"literally\" here intensifies rather than meaning \"actually\" — widespread in casual US and UK speech, frowned on in formal writing.",
+            "A slightly more precise version would be \"My foot feels like it's on fire.\""
           ]
         },
         "terms": [
           {
-            "term": "literally",
-            "chinese": "简直；实打实地（口语强调）",
-            "ipa": "/ˈlɪtərəli/",
-            "originalMeaning": "In strict use, “in the literal sense”; in everyday American speech, also a general intensifier for vivid claims. Here it insists the burning feeling is total — while the foot is, strictly, merely scalded.",
+            "term": "be on fire",
+            "chinese": "（像）着火了；火辣辣地疼",
+            "ipa": "/ɑn ˈfaɪɚ/",
+            "originalMeaning": "Literally, burning with flames; figuratively, feeling an intense burning sensation (or, of a person, performing brilliantly). Here it describes the burn on her foot.",
             "synonyms": [
-              "actually",
-              "truly",
-              "seriously"
+              "burning",
+              "stinging",
+              "blazing"
+            ],
+            "antonyms": [
+              "numb",
+              "cool"
+            ],
+            "examples": [
+              "That hot sauce was amazing, but my mouth is on fire.",
+              "After the 10K my calves were on fire."
+            ],
+            "historicalEvolution": "\"On fire\" meaning burning dates from Middle English; figurative uses for strong sensations or excitement are later extensions."
+          },
+          {
+            "term": "literally (intensifier)",
+            "chinese": "简直；真的是",
+            "ipa": "/ˈlɪtɚəli/",
+            "originalMeaning": "Strictly \"in the actual sense of the words\"; informally used to intensify an exaggeration. Here it stresses how intense the burning feels, not that there are flames.",
+            "synonyms": [
+              "totally",
+              "seriously",
+              "practically"
             ],
             "antonyms": [
               "figuratively",
-              "metaphorically"
+              "sort of"
             ],
             "examples": [
-              "After the spill, my foot is literally on fire.",
-              "The hike was so steep my legs were literally on fire by noon."
+              "I literally ran all the way here to make the train.",
+              "The line was literally around the block."
             ],
-            "historicalEvolution": "Literally descends from Latin littera, “letter” — sense-for-sense exactness. The loose intensifier use is attested in respected fiction since the 18th century and remains a famous usage controversy."
-          },
-          {
-            "term": "on fire",
-            "chinese": "着火了；像火烧一样",
-            "ipa": "/ɑn faɪər/",
-            "originalMeaning": "Literally, burning; figuratively, a sensation of burning heat or pain. The soup makes her foot feel ablaze — no flame required for the phrase to do its work.",
-            "synonyms": [
-              "burning up",
-              "ablaze (figurative)",
-              "searing"
-            ],
-            "antonyms": [
-              "cool",
-              "numb"
-            ],
-            "examples": [
-              "My foot is on fire — get me cold water, now.",
-              "That salsa set my mouth on fire."
-            ],
-            "historicalEvolution": "Fire is Old English fyr; “on fire” for the body-sensation of burning is a natural metaphor extension, recorded in figurative uses for centuries."
+            "historicalEvolution": "From Latin \"littera\" (letter) via late Middle English; the intensifying use has been recorded since the 1700s and drew criticism by the early 1900s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/maɪ ˈfʊt ɪz ˈlɪtərəli ɑn ˈfaɪər/",
-          "fastIpa": "/maɪ ˈfʊt ɪz ˈlɪɾərəli ɑn ˈfaɪər/",
-          "carefulSpeakerGuide": "My FOOT is LITerally on FIRE",
+          "slowIpa": "/maɪ ˈfʊt ɪz ˈlɪtɚəli ɑn ˈfaɪɚ/",
+          "fastIpa": "/mə ˈfʊɾɪz ˈlɪɾɚəli ɑn ˈfaɪɚ/",
+          "carefulSpeakerGuide": "my FOOT is / LIT-er-al-ly on FIRE",
           "fastSpeechFeatures": [
-            "“literally” takes the American flap in fluent speech: /ˈlɪɾərəli/.",
-            "The diphthong in “fire” stretches under stress — the word burns a little longer."
+            "\"foot is\": /t/ between vowels flaps — /ˈfʊɾɪz/.",
+            "\"literally\": the /t/ flaps — /ˈlɪɾɚəli/; some speakers compress it further to /ˈlɪtrəli/.",
+            "\"fire\": rhotic, one or two syllables — /ˈfaɪɚ/."
           ],
-          "intonationAndChunking": "My FOOT is LITerally on FIRE ↘ — the claim escalates to FIRE and drops there, case closed.",
-          "keyDifference": "Careful delivery articulates “literally” with a true t; fluent delivery flaps it, saving all the heat for FIRE."
+          "intonationAndChunking": "My FOOT is / LITerally on FIRE ↘ — strong stress on LIT and FIRE; focus on ON FIRE.",
+          "keyDifference": "Careful speech releases the /t/ in \"foot\" and \"literally\"; fluent speech flaps both and runs the clause as one breath."
         },
-        "naturalSpeechIpa": "/maɪ ˈfʊt ɪz ˈlɪɾərəli ɑn ˈfaɪər/",
         "grammar": {
-          "structure": "Copular clause: subject (my foot) + is + intensifier (literally) + state phrase (on fire). The prepositional phrase functions as the adjective.",
+          "structure": "Single main clause: subject \"My foot\" + linking verb \"is\" + adverb \"literally\" + prepositional complement \"on fire\".",
           "points": [
             {
-              "label": "Intensified state phrase",
+              "label": "Prepositional phrase as subject complement",
               "excerpt": "is literally on fire",
-              "explanation": "“On fire” is a prepositional predicate, like “on duty” or “on sale.” Adding “literally” before it is the modern intensifier move — it claims the metaphor is a measurement."
+              "explanation": "\"On fire\" follows the linking verb \"is\" like an adjective; the adverb \"literally\" sits between them and intensifies the whole description."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a young woman on a kitchen floor gripping her scalded foot, face twisted in pain, spilled soup around her, indoor light, medium shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 close-up of a woman sitting on a rug clutching her reddened bare foot with both hands, mouth open in pain, a spilled soup bowl beside her, warm indoor evening light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/mə ˈfʊɾɪz ˈlɪɾɚəli ɑn ˈfaɪɚ/"
       }
     },
     {
       "id": "03",
       "text": "It hurts so much.",
       "speaker": "Betty",
-      "ipa": "/ɪt ˈhɜrts soʊ ˈmʌtʃ/",
+      "ipa": "/ɪʔ ˈhɝtsoʊ ˈmʌtʃ/",
       "image": "rednote/betty-ep30/03.webp",
       "sourcePanels": [
         6
       ],
       "focus": "hurts so much",
       "analysis": {
-        "translation": "太疼了。",
+        "translation": "疼死我了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the plain American pain report again, here for a burn. The repetition across her accident videos is realistic: “it hurts so much” is what people actually say while hopping around a kitchen.",
+          "status": "shared",
+          "explanation": "Yes — the everyday way to say something is very painful, natural in every variety of English.",
           "evidence": [
-            "“Hurt” covers burn pain as readily as impact pain — it is the all-purpose verb.",
-            "“So much” post-verbally is the natural spoken intensifier."
+            "\"It hurts\" with \"it\" standing for the pain is the standard spoken formula.",
+            "\"so much\" is an ordinary informal intensifier; Americans also say \"It hurts so bad.\""
           ]
         },
         "terms": [
           {
-            "term": "so much (intensifier)",
-            "chinese": "太……了；……得厉害",
-            "ipa": "/soʊ mʌtʃ/",
-            "originalMeaning": "After verbs of feeling and sensation, “so much” measures intensity rather than quantity: the pain is not counted, it is weighed. It turns a plain report into a plea.",
+            "term": "hurt so much",
+            "chinese": "疼得厉害",
+            "ipa": "/ˈhɝt soʊ ˈmʌtʃ/",
+            "originalMeaning": "Intransitive \"hurt\" means to be painful; \"so much\" intensifies it. Here it is her complaint about the burn.",
             "synonyms": [
-              "so badly",
-              "a lot",
-              "like crazy (slang)"
+              "hurt like crazy",
+              "be killing me",
+              "hurt so bad"
             ],
             "antonyms": [
-              "a little",
-              "barely"
+              "not hurt at all",
+              "feel fine"
             ],
             "examples": [
-              "It hurts so much I can't put weight on it.",
-              "She missed the coast so much she drove back every weekend."
+              "My back hurts so much I can barely sit down.",
+              "The flu shot didn't hurt nearly as much as I thought it would."
             ],
-            "historicalEvolution": "Much descends from Old English mycel, “great in amount”; the degree use of “so much” after verbs is a Middle English development that now anchors everyday emotional measurement."
+            "historicalEvolution": "\"Hurt\" entered English around 1200 from Old French \"hurter\" (to strike); the intransitive sense \"to be painful\" developed later in Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪt ˈhɜrts soʊ ˈmʌtʃ/",
-          "fastIpa": "/ɪt ˈhɜrts soʊ ˈmʌtʃ/",
-          "carefulSpeakerGuide": "It HURTS so MUCH",
+          "slowIpa": "/ɪt ˈhɝts soʊ ˈmʌtʃ/",
+          "fastIpa": "/ɪʔ ˈhɝtsoʊ ˈmʌtʃ/",
+          "carefulSpeakerGuide": "it HURTS / so MUCH",
           "fastSpeechFeatures": [
-            "Both peaks stay hard; the /ts/ of “hurts” clips like a wince."
+            "\"It\": final /t/ becomes a glottal stop before /h/ — /ɪʔ/.",
+            "\"hurts so\": the two /s/ sounds merge — /ˈhɝtsoʊ/."
           ],
-          "intonationAndChunking": "It HURTS so MUCH ↘ — the second peak is the louder one: MUCH is where the pain is.",
-          "keyDifference": "No reduction occurs — the sentence is two stresses and a tail, identical in careful and fluent delivery."
+          "intonationAndChunking": "It HURTS so MUCH ↘ — one group with a stretched \"so\" and a fall on MUCH; focus on MUCH.",
+          "keyDifference": "Careful speech keeps both /s/ sounds and a released /t/; fluent speech glottalizes the /t/ and fuses \"hurts so\"."
         },
-        "naturalSpeechIpa": "/ɪt ˈhɜrts soʊ ˈmʌtʃ/",
         "grammar": {
-          "structure": "Simple present clause: subject It (the foot) + hurts + degree phrase (so much). Present tense: the burning is now.",
+          "structure": "Single main clause: subject \"It\" + intransitive verb \"hurts\" + degree adverbial \"so much\".",
           "points": [
             {
-              "label": "Post-verbal degree phrase",
-              "excerpt": "hurts so much",
-              "explanation": "Placed after the verb, “so much” grades the sensation. Fronting it is impossible; the slot after verbs of feeling is its fixed home."
+              "label": "Simple present for a current state",
+              "excerpt": "It hurts",
+              "explanation": "\"Hurt\" as a state verb takes the simple present for pain felt right now."
+            },
+            {
+              "label": "Degree adverbial",
+              "excerpt": "so much",
+              "explanation": "An exclamatory intensifier with no following \"that\" clause; it means \"extremely\"."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a young woman sitting on the floor squeezing her eyes shut, both hands hovering over her scalded foot, spilled soup nearby, indoor light, medium close shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a woman sitting on the kitchen floor holding her red, scalded foot, eyes shut tight, a dropped ladle and soup splashed nearby, natural evening light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/ɪʔ ˈhɝtsoʊ ˈmʌtʃ/"
       }
     },
     {
       "id": "04",
       "text": "I need cold water right now.",
       "speaker": "Betty",
-      "ipa": "/aɪ ˈniɾ ˈkoʊld ˈwɔɾər ˈraɪt ˈnaʊ/",
+      "ipa": "/aɪ ˈnid ˈkoʊl ˈwɔɾɚ ˌraɪʔ ˈnaʊ/",
       "image": "rednote/betty-ep30/04.webp",
       "sourcePanels": [
         7
       ],
       "focus": "right now",
       "analysis": {
-        "translation": "我现在就要冷水。",
+        "translation": "我现在马上要冷水。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the exact first-aid sentence American kids are taught for burns: cold water, right now. The burned-in caption runs this together with the start of her next thought (“and the rug”); the two utterances are split into separate cards here.",
+          "status": "shared",
+          "explanation": "Yes — natural and urgent; \"right now\" is the everyday intensifier of immediacy in American and other varieties.",
           "evidence": [
-            "Cool running water is the standard first aid for a scald in the US, and the sentence is its shout form.",
-            "“Right now” appended to a need is the ordinary American urgency marker — not “immediately,” which sounds written."
+            "\"need + noun\" states the requirement directly.",
+            "\"right now\" adds urgency more strongly than plain \"now\".",
+            "\"cold water\" without an article is correct for an unspecified amount of a mass noun."
           ]
         },
         "terms": [
           {
             "term": "right now",
-            "chinese": "马上；现在立刻",
-            "ipa": "/raɪt naʊ/",
-            "originalMeaning": "This very moment, with no queue and no delay. In a burn, it is the difference between first aid and a worse blister; the “right” sharpens “now” into a demand.",
+            "chinese": "马上；立刻",
+            "ipa": "/ˌraɪt ˈnaʊ/",
+            "originalMeaning": "Immediately, at this very moment; here it signals that the burn needs cooling without delay. \"Right\" intensifies \"now\".",
             "synonyms": [
-              "right this second",
-              "immediately (formal)",
-              "this instant"
+              "immediately",
+              "this second",
+              "ASAP"
             ],
             "antonyms": [
               "later",
-              "whenever",
-              "in a bit"
+              "eventually"
             ],
             "examples": [
-              "I need cold water right now — the soup got my whole foot.",
-              "Drop the game and come here right now."
+              "I need you to come downstairs right now.",
+              "Right now I'm just trying to get through finals."
             ],
-            "historicalEvolution": "Now is Old English nu; prefixing “right” to time words as an intensifier (“right now,” “right here,” “right away”) is a Middle English habit that American speech has made its urgency signature."
+            "historicalEvolution": "\"Right\" as an intensifier meaning \"exactly\" goes back to Middle English; \"right now\" has long been common, especially in American usage."
+          },
+          {
+            "term": "cold water (for a burn)",
+            "chinese": "冷水（冲烫伤）",
+            "ipa": "/ˈkoʊld ˈwɔtɚ/",
+            "originalMeaning": "Cool running water, the standard first aid for a minor burn; here what she wants on her foot immediately.",
+            "synonyms": [
+              "cool water",
+              "running water"
+            ],
+            "antonyms": [
+              "hot water"
+            ],
+            "examples": [
+              "Run the burn under cold water for at least ten minutes.",
+              "She splashed cold water on her face to wake herself up."
+            ],
+            "historicalEvolution": "A transparent Old English combination; no separate history."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ ˈnid ˈkoʊld ˈwɔtər ˈraɪt ˈnaʊ/",
-          "fastIpa": "/aɪ ˈniɾ ˈkoʊld ˈwɔɾər ˈraɪt ˈnaʊ/",
-          "carefulSpeakerGuide": "I NEED COLD WAter RIGHT NOW",
+          "slowIpa": "/aɪ ˈnid ˈkoʊld ˈwɔtɚ ˈraɪt ˈnaʊ/",
+          "fastIpa": "/aɪ ˈnid ˈkoʊl ˈwɔɾɚ ˌraɪʔ ˈnaʊ/",
+          "carefulSpeakerGuide": "i NEED / COLD WA-ter / right NOW",
           "fastSpeechFeatures": [
-            "“need” and “water” both flap in the fluent run: /niɾ/, /wɔɾər/.",
-            "RIGHT NOW keeps two full stresses — urgency enunciates its deadline."
+            "\"cold water\": the /d/ drops between /l/ and /w/ — /ˈkoʊl ˈwɔɾɚ/.",
+            "\"water\": the /t/ flaps — /ˈwɔɾɚ/.",
+            "\"right now\": the /t/ becomes a glottal stop before /n/ — /ˌraɪʔ ˈnaʊ/."
           ],
-          "intonationAndChunking": "I NEED COLD WAter ↘ / RIGHT NOW ↘ — item, then deadline, both falling like orders.",
-          "keyDifference": "Careful delivery spaces the demand out; fluent delivery glues the middle words and slams the door on RIGHT NOW."
+          "intonationAndChunking": "I need COLD WAter / right NOW ↘ — two groups; strong fall on NOW; focus on COLD WATER and NOW.",
+          "keyDifference": "Careful speech keeps the /d/ of \"cold\" and a true /t/ in \"water\" and \"right\"; fluent speech drops the /d/, flaps \"water\" and glottalizes \"right\"."
         },
-        "naturalSpeechIpa": "/aɪ ˈniɾ ˈkoʊld ˈwɔɾər ˈraɪt ˈnaʊ/",
         "grammar": {
-          "structure": "Simple present clause: subject I + need + object (cold water) + urgency adjunct (right now). A statement in grammar, a command in force.",
+          "structure": "Single main clause: subject \"I\" + verb \"need\" + object \"cold water\" + time adverbial \"right now\".",
           "points": [
             {
-              "label": "Need-statement as demand",
-              "excerpt": "I need cold water right now",
-              "explanation": "Declaring a need with a deadline does the work of an imperative without giving anyone an order — the standard American way to summon help from whoever is in earshot."
+              "label": "Mass noun with zero article",
+              "excerpt": "cold water",
+              "explanation": "\"Water\" is uncountable, so no \"a\" is used; \"some cold water\" would sound less urgent."
+            },
+            {
+              "label": "Time adverbial at the end",
+              "excerpt": "right now",
+              "explanation": "Placed last, where English puts new and emphatic information, so it receives the final stress."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a young woman on a kitchen floor reaching out urgently and calling for cold water, spilled soup beside her, indoor light, medium shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 shot of a woman hurriedly holding her bare foot under a running bathtub faucet, a look of relief and pain, bright natural bathroom light, camera at side angle; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈnid ˈkoʊl ˈwɔɾɚ ˌraɪʔ ˈnaʊ/"
       }
     },
     {
@@ -307,58 +340,56 @@
       ],
       "focus": "the rug",
       "analysis": {
-        "translation": "还有地毯（也遭殃了）。",
+        "translation": "还有地毯。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — as a fragment. She breaks off from her own emergency to register collateral damage: “And the rug—” introduces the next discovery, that the soup has soaked into the rug's fabric. Spoken American English trails off like this constantly; the fragment is the first half of a thought the next sentence completes.",
+          "status": "shared",
+          "explanation": "Yes — a natural elliptical add-on that turns attention to a second problem; normal in all varieties.",
           "evidence": [
-            "Sentence fragments with “And + noun” are a normal spoken device for adding a newly noticed item.",
-            "The thought is finished by the following sentence about the soup absorbing into the fabric."
+            "Starting with \"And\" plus a noun phrase is standard in speech to add one more item to a complaint.",
+            "\"the rug\" uses \"the\" because the rug in the room is known to the listener."
           ]
         },
         "terms": [
           {
-            "term": "and the rug (trailing fragment)",
-            "chinese": "还有地毯——（话说一半的碎片）",
-            "ipa": "/ænd ðə rʌɡ/",
-            "originalMeaning": "An interrupted add-on: the rug enters the casualty list mid-scream. The fragment's job is pure pointing — the damage report continues in the next breath.",
+            "term": "And the (noun).",
+            "chinese": "还有……（又一个问题）",
+            "ipa": "/ænd ðə/",
+            "originalMeaning": "An elliptical spoken pattern that adds one more item to a list of problems, with \"oh no\" or \"look at\" understood; here she notices the soup has also ruined the rug.",
             "synonyms": [
-              "and the rug, too",
-              "plus the rug"
+              "Plus the ...",
+              "Oh, and the ..."
             ],
-            "antonyms": [
-              "just the foot",
-              "nothing else"
-            ],
+            "antonyms": [],
             "examples": [
-              "The soup got my foot, my socks, and the rug.",
-              "She surveyed the spill: the floor, her foot, and the rug."
+              "The car's making that noise again. And the brakes.",
+              "We're late, it's raining, and the umbrella's at home."
             ],
-            "historicalEvolution": "Rug is a Scandinavian loan (compare Norwegian rugge, “coarse cloth”) that entered English in the 16th century; the trailing “and the…” inventory fragment is as old as spoken listing itself."
+            "historicalEvolution": "A general feature of spoken English ellipsis; no specific origin."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ænd ðə ˈrʌɡ/",
           "fastIpa": "/ən ðə ˈrʌɡ/",
-          "carefulSpeakerGuide": "And the RUG",
+          "carefulSpeakerGuide": "and the RUG",
           "fastSpeechFeatures": [
-            "“and” reduces to /ən/ — the fragment is all tail, pointing at RUG."
+            "\"And\": weak form with the /d/ dropped before /ð/ — /ən/.",
+            "\"rug\": General American /ʌ/, with a fully voiced or slightly devoiced final /ɡ/."
           ],
-          "intonationAndChunking": "And the RUG ↗ — the fragment rises and hangs unfinished, waiting for its verb in the next sentence.",
-          "keyDifference": "Careful delivery would sound oddly formal for a fragment; fluent delivery lets it trail exactly as she does — noticed, named, unfinished."
+          "intonationAndChunking": "And the RUG ↘ — one short group, dismayed fall on RUG; focus on RUG.",
+          "keyDifference": "Carefully, \"and\" is /ænd/; fluently it is just /ən/, so the phrase is almost \"un-the-RUG\"."
         },
-        "naturalSpeechIpa": "/ən ðə ˈrʌɡ/",
         "grammar": {
-          "structure": "Verbless fragment: conjunction And + definite noun phrase (the rug). It is the front half of an observation whose predicate arrives in the following sentence.",
+          "structure": "Coordinator \"And\" + noun phrase \"the rug\", with the predicate left out (ellipsis).",
           "points": [
             {
-              "label": "Interrupted add-on fragment",
-              "excerpt": "And the rug",
-              "explanation": "The fragment demonstrates real spoken syntax: speakers bolt new information onto a running sentence and sometimes never finish the join. The next sentence retroactively supplies what the rug's fate was."
+              "label": "Ellipsis",
+              "excerpt": "And the rug.",
+              "explanation": "The rest of the clause (\"look at the rug\" / \"the rug is ruined too\") is understood from the situation; speech often leaves it out to sound immediate."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a kitchen rug soaked with spilled soup, dark broth spreading through the fabric fibers, a bare foot at the edge of the frame, indoor light, close shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 high-angle shot of a cream-colored living-room rug with a large orange soup stain soaking in, an overturned bowl beside it and a woman's hand pointing at the stain, soft evening lamplight; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/ən ðə ˈrʌɡ/"
       }
     },
     {
@@ -366,289 +397,313 @@
       "text": "The soup is completely absorbed into the fabric.",
       "sourceText": "the soup completely absorbed into the fabric",
       "speaker": "Betty",
-      "ipa": "/ðə ˈsup ɪz kəmˈplitli əbˈzɔrbd ˈɪntə ðə ˈfæbrɪk/",
+      "ipa": "/ðə ˈsups kəmˈplitli əbˈzɔrbd ˈɪntə ðə ˈfæbrɪk/",
       "image": "rednote/betty-ep30/06.webp",
       "sourcePanels": [
         8
       ],
       "focus": "absorbed into the fabric",
       "analysis": {
-        "translation": "汤汁已经完全被织物吸收进去了。",
+        "translation": "汤全都渗进地毯里了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "No — not as captioned. The burned-in subtitle drops the verb: “the soup completely absorbed into the fabric” is a fragment, not a sentence. Natural American English needs the passive: “The soup is completely absorbed into the fabric” (or the active “the fabric absorbed the soup completely”). The corrected version is the text above; the caption's verb-less original is preserved in sourceText.",
+          "status": "not_american",
+          "explanation": "No — grammatical, but the stative passive \"is completely absorbed into the fabric\" sounds like a product label, not a person reacting to a spill. An American would say \"The soup soaked right into the rug\" or \"The soup's totally soaked into the carpet.\"",
           "evidence": [
-            "English cannot leave a passive participle (“absorbed”) without its auxiliary “is/was.”",
-            "“Absorbed into the fabric” is the natural collocation for liquid soaking into cloth."
+            "\"is absorbed into\" is technical, textbook register; for a spill, Americans use \"soak into\" / \"soak through\".",
+            "\"the fabric\" is oddly distant when the rug was just named; speakers would repeat \"the rug\" or say \"it\".",
+            "\"completely\" works, but \"right\" or \"totally\" (\"soaked right in\") fits casual speech better.",
+            "Natural version: \"The soup soaked right into the rug.\""
           ]
         },
         "terms": [
           {
-            "term": "absorbed into",
-            "chinese": "被吸收进……",
-            "ipa": "/əbˈzɔrbd ˈɪntə/",
-            "originalMeaning": "Taken in completely by a porous material — the soup did not sit on the rug; it became part of it. The passive framing keeps the soup as the subject of its own disaster report.",
+            "term": "be absorbed into",
+            "chinese": "被吸进；渗入",
+            "ipa": "/əbˈzɔrbd ˈɪntu/",
+            "originalMeaning": "To be taken in and held by a material, as a sponge takes in water; here the soup has been taken in by the rug. Common in technical or descriptive writing.",
             "synonyms": [
-              "soaked into",
-              "sank into",
-              "was soaked up by"
+              "soak into",
+              "seep into",
+              "sink into"
             ],
             "antonyms": [
-              "sat on top of",
-              "beaded on"
+              "bead up",
+              "run off"
             ],
             "examples": [
-              "The soup is completely absorbed into the fabric — rinsing won't save this rug.",
-              "The ink absorbed into the paper before she could blot it."
+              "The lotion is absorbed into your skin within a minute.",
+              "Most of the rain was absorbed into the dry soil."
             ],
-            "historicalEvolution": "Absorb comes from Latin absorbere, “to swallow up” — the liquid is swallowed by the cloth; the word entered English in the 15th century and is now the standard term for soaking in."
+            "historicalEvolution": "\"Absorb\" entered late Middle English via French from Latin \"absorbere\" (to swallow up)."
           },
           {
-            "term": "fabric",
-            "chinese": "织物；布料",
-            "ipa": "/ˈfæbrɪk/",
-            "originalMeaning": "Cloth as a material, without naming the garment or rug itself. Choosing “the fabric” over “the rug” zooms into the fibers — the level at which the soup is now permanent.",
+            "term": "soak into",
+            "chinese": "渗进；浸透",
+            "ipa": "/ˈsoʊk ˈɪntu/",
+            "originalMeaning": "Of a liquid, to pass into a material and saturate it — the everyday verb Americans would use for this spill.",
             "synonyms": [
-              "material",
-              "cloth",
-              "textile"
+              "seep into",
+              "sink into"
             ],
             "antonyms": [
-              "hard surface",
-              "tile"
+              "run off"
             ],
             "examples": [
-              "Once tomato soup is in the fabric, the smell moves in too.",
-              "The tag said the fabric could not be machine washed."
+              "Blot the wine fast before it soaks into the couch.",
+              "The oil had soaked into the cardboard box."
             ],
-            "historicalEvolution": "Fabric descends from Latin fabrica, “a workshop, a thing made” — anything constructed; its narrowing to woven cloth happened in the 17th century."
+            "historicalEvolution": "\"Soak\" is from Old English \"socian\"; \"soak into\" for a liquid entering a material is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðə ˈsup ɪz kəmˈplitli əbˈzɔrbd ˈɪntə ðə ˈfæbrɪk/",
-          "fastIpa": "/ðə ˈsup ɪz kəmˈplitli əbˈzɔrbd ˈɪntə ðə ˈfæbrɪk/",
-          "carefulSpeakerGuide": "The SOUP is comPLETEly abSORBED into the FABric",
+          "slowIpa": "/ðə ˈsup ɪz kəmˈplitli əbˈzɔrbd ˈɪntu ðə ˈfæbrɪk/",
+          "fastIpa": "/ðə ˈsups kəmˈplitli əbˈzɔrbd ˈɪntə ðə ˈfæbrɪk/",
+          "carefulSpeakerGuide": "the SOUP is / com-PLETE-ly ab-SORBED / in-to the FAB-ric",
           "fastSpeechFeatures": [
-            "“into the” runs together as /ɪntə ðə/ in fluent speech.",
-            "The participle “absorbed” keeps its /bd/ cluster — the swallowed consonants suit the swallowed soup."
+            "\"soup is\": contracts to \"soup's\" — /ˈsups/.",
+            "\"absorbed\": spelled -s- is voiced /z/, and -ed is /d/ — /əbˈzɔrbd/.",
+            "\"into\": unstressed, vowel reduces — /ˈɪntə/.",
+            "\"completely\": the /t/ before /l/ is often glottalized or unreleased."
           ],
-          "intonationAndChunking": "The SOUP is comPLETEly abSORBED ↘ / into the FABric ↘ — a damage report read over the evidence.",
-          "keyDifference": "Careful delivery underlines the corrected “is”; fluent delivery still keeps it — dropping it is the caption's error, not a feature of natural speech."
+          "intonationAndChunking": "The SOUP's / comPLETEly abSORBED / into the FABric ↘ — three groups, final fall on FAB; focus on COMPLETELY ABSORBED.",
+          "keyDifference": "Carefully, \"is\" and \"into\" are full; fluently, \"soup's\" contracts and \"into\" weakens to /ˈɪntə/, so the long clause flows in three beats."
         },
-        "naturalSpeechIpa": "/ðə ˈsup ɪz kəmˈplitli əbˈzɔrbd ˈɪntə ðə ˈfæbrɪk/",
         "grammar": {
-          "structure": "Passive clause (corrected): subject (the soup) + is + degree adverb (completely) + past participle (absorbed) + path phrase (into the fabric). The caption omitted the auxiliary, breaking the passive.",
+          "structure": "Single main clause: subject \"The soup\" + linking \"is\" + adverb \"completely\" + participial adjective \"absorbed\" + prepositional phrase \"into the fabric\".",
           "points": [
             {
-              "label": "Restored passive auxiliary",
+              "label": "Stative passive",
               "excerpt": "is completely absorbed",
-              "explanation": "A passive needs be + participle; “completely” slips between them as the degree adverb. The caption's version — participle with no auxiliary — is the error this card corrects."
+              "explanation": "\"Be + past participle\" describes the resulting state, not the action; that is why it sounds static. The active \"soaked into\" describes the event and is what speakers normally use."
             },
             {
-              "label": "Into for penetration",
-              "excerpt": "absorbed into the fabric",
-              "explanation": "“Into” marks movement from surface to interior: the soup did not land on the rug, it entered it. “Onto” would have kept the soup on the surface and the rug salvageable."
+              "label": "Directional preposition \"into\"",
+              "excerpt": "into the fabric",
+              "explanation": "\"Into\" marks movement from outside to inside; \"in the fabric\" would describe only location."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of soup soaked deep into the fibers of a kitchen rug, the dark stain fully absorbed with no liquid left on the surface, indoor light, extreme close shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 close-up of a dark wet soup stain spreading through the fibers of a woven living-room rug, a woman's hand pressing a paper towel against it in dismay, warm evening light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/ðə ˈsups kəmˈplitli əbˈzɔrbd ˈɪntə ðə ˈfæbrɪk/"
       }
     },
     {
       "id": "07",
       "text": "Well, there goes my weekend.",
       "speaker": "Betty",
-      "ipa": "/wɛl ðɛr ˈɡoʊz maɪ ˈwikɛnd/",
+      "ipa": "/wɛl ðɚ ˈɡoʊz mə ˈwikɛnd/",
       "image": "rednote/betty-ep30/07.webp",
       "sourcePanels": [
         10
       ],
       "focus": "there goes my weekend",
       "analysis": {
-        "translation": "唉，我的周末就这么泡汤了。",
+        "translation": "得，我的周末泡汤了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the standard American lament, this time for a plan rather than an object. A scalded foot means the weekend's plans are cancelled; “there goes” watches them leave.",
+          "status": "shared",
+          "explanation": "Yes — \"Well, there goes my...\" is a natural, idiomatic lament, very common in American speech and shared with other varieties.",
           "evidence": [
-            "“There goes my weekend” is a set lament — money, weekends, and sleep are its most common subjects.",
-            "The opening “well” is the resignation sigh that conventionally introduces it."
+            "\"There goes + my + noun\" is a fixed rueful pattern meaning \"that's ruined now\".",
+            "\"Well,\" signals resigned acceptance before the comment.",
+            "\"weekend\" with first-syllable stress is the standard American pronunciation."
           ]
         },
         "terms": [
           {
-            "term": "there goes my weekend",
-            "chinese": "我的周末就这么没了",
-            "ipa": "/ðɛr ɡoʊz maɪ ˈwikɛnd/",
-            "originalMeaning": "The whole weekend — rest, plans, errands — cancelled by one bowl of soup. The phrase converts a schedule into a departing object you can watch roll away.",
+            "term": "there goes (something)",
+            "chinese": "……泡汤了",
+            "ipa": "/ðɛr ˈɡoʊz/",
+            "originalMeaning": "A rueful exclamation meaning something is lost or ruined because of what just happened; here her weekend will go to dealing with the burn and the rug. Literally it points at something moving away.",
             "synonyms": [
-              "so much for my weekend",
-              "there went my weekend"
+              "so much for",
+              "say goodbye to",
+              "kiss ... goodbye"
             ],
-            "antonyms": [
-              "weekend saved",
-              "plans intact"
-            ],
+            "antonyms": [],
             "examples": [
-              "A sprained ankle on Friday night — well, there goes my weekend.",
-              "The car died Saturday morning; there goes my weekend, basically."
+              "My boss wants the report by Monday. There goes Sunday.",
+              "The repair is $900 — there goes my vacation fund."
             ],
-            "historicalEvolution": "Weekend entered English in the 19th century as industrial work standardized the five-day week; the “there goes” lament attached itself to the weekend as soon as the weekend became precious."
+            "historicalEvolution": "\"There goes\" for something departing is old; the figurative use for a lost plan or hope is attested at least since the 1800s."
+          },
+          {
+            "term": "well (discourse marker)",
+            "chinese": "得；唉",
+            "ipa": "/wɛl/",
+            "originalMeaning": "A discourse marker that introduces a reaction, often resignation or a shift in thought; here it signals she accepts the bad news.",
+            "synonyms": [
+              "oh well",
+              "so"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Well, that didn't go the way I planned.",
+              "Well, I guess we're ordering pizza then."
+            ],
+            "historicalEvolution": "\"Well\" as an introductory interjection dates back to Old English and has been common in speech ever since."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wɛl ðɛr ˈɡoʊz maɪ ˈwikɛnd/",
-          "fastIpa": "/wɛl ðɛr ˈɡoʊz maɪ ˈwikɛnd/",
-          "carefulSpeakerGuide": "WELL / there GOES my WEEKend",
+          "slowIpa": "/wɛl ðɛr ˈɡoʊz maɪ ˈwiˌkɛnd/",
+          "fastIpa": "/wɛl ðɚ ˈɡoʊz mə ˈwikɛnd/",
+          "carefulSpeakerGuide": "WELL, / there GOES / my WEEK-end",
           "fastSpeechFeatures": [
-            "Delivered flat and slow; the formula resists reduction — resignation enunciates."
+            "\"Well\": dark /ɫ/, often lengthened in a resigned tone.",
+            "\"There\": unstressed — /ðɚ/.",
+            "\"my\": weak /mə/.",
+            "\"weekend\": American stress on WEEK — /ˈwikɛnd/."
           ],
-          "intonationAndChunking": "WELL ↘ / there GOES my WEEKend ↘ — two descending sighs, the second burying the plans.",
-          "keyDifference": "Careful and fluent versions are nearly the same; fluent delivery just lets GOES drag a fraction longer, watching the weekend leave."
+          "intonationAndChunking": "WELL, ↘ / there GOES my WEEKend ↘ — a sighing fall on WELL, then a rueful fall on WEEK; focus on WEEKEND.",
+          "keyDifference": "Careful speech gives \"there\" a full vowel; fluent speech reduces it to /ðɚ/ and runs \"there goes my weekend\" as one chunk after the pause."
         },
-        "naturalSpeechIpa": "/wɛl ðɛr ˈɡoʊz maɪ ˈwikɛnd/",
         "grammar": {
-          "structure": "Exclamatory clause: Well + there goes + subject (my weekend). Present tense for a loss still unfolding — the weekend has not happened yet and already is gone.",
+          "structure": "Discourse marker \"Well,\" + inverted clause: adverb \"there\" + verb \"goes\" + subject \"my weekend\".",
           "points": [
             {
-              "label": "There goes + plan",
+              "label": "Discourse marker",
+              "excerpt": "Well,",
+              "explanation": "Outside the clause structure; it frames what follows as a resigned reaction."
+            },
+            {
+              "label": "Subject–verb inversion after \"there\"",
               "excerpt": "there goes my weekend",
-              "explanation": "The frame extends from objects to time: a weekend can “go” like a dropped glass. The possessive “my” personalizes the schedule into property that can be lost."
+              "explanation": "With a full noun subject the verb comes first (\"there goes my weekend\"); with a pronoun it would be \"there it goes\"."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a wide shot of a young woman sitting on a kitchen floor with her eyes closed, catching her breath amid spilled soup, the weekend visibly cancelled, indoor light, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a woman sitting on her couch with an ice pack on her foot, looking at a soup-stained rug with a resigned sigh, a Saturday-morning sunlit apartment; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/wɛl ðɚ ˈɡoʊz mə ˈwikɛnd/"
       }
     },
     {
       "id": "08",
       "text": "Call an ambulance.",
       "speaker": "Betty",
-      "ipa": "/ˈkɔl ən ˈæmbjələns/",
+      "ipa": "/ˈkɔlən ˈæmbjələns/",
       "image": "rednote/betty-ep30/08.webp",
       "sourcePanels": [
         11
       ],
       "focus": "an ambulance",
       "analysis": {
-        "translation": "叫救护车。",
+        "translation": "快叫救护车。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the standard American emergency imperative. In the US you “call an ambulance” (by dialing 911); the phrase is the stock escalation, here deployed for a scalded foot, which is the exaggeration the episode ends on.",
+          "status": "shared",
+          "explanation": "Yes — the standard emergency imperative in all varieties; here it is used as exaggeration for a minor burn.",
           "evidence": [
-            "“Call an ambulance” is the fixed collocation — “call the ambulance” would imply a specific known vehicle.",
-            "The bare imperative to no one in particular is how Americans shout for emergency help."
+            "\"Call an ambulance\" is the fixed phrase; Americans also say \"Call 911\".",
+            "\"an\" before the vowel sound of \"ambulance\" is required."
           ]
         },
         "terms": [
           {
             "term": "call an ambulance",
             "chinese": "叫救护车",
-            "ipa": "/kɔl ən ˈæmbjələns/",
-            "originalMeaning": "Summon emergency medical transport. Shouted at the room at large, it marks the moment self-treatment is declared over — proportionate or not.",
+            "ipa": "/ˈkɔl ən ˈæmbjələns/",
+            "originalMeaning": "To phone for emergency medical transport; here said with exaggeration, since the burn is not life-threatening.",
             "synonyms": [
               "call 911",
-              "get an ambulance",
-              "call for help"
+              "get an ambulance"
             ],
-            "antonyms": [
-              "walk it off",
-              "handle it yourself"
-            ],
+            "antonyms": [],
             "examples": [
-              "He's clutching his chest — call an ambulance!",
-              "For a soup burn she yelled “call an ambulance,” which tells you the pain scale."
+              "He collapsed on the court, and someone called an ambulance.",
+              "It's just a sprained ankle — you don't need to call an ambulance."
             ],
-            "historicalEvolution": "Ambulance comes from French hôpital ambulant, “walking hospital” — the field hospitals that followed Napoleon's armies; the vehicle sense settled in English in the late 19th century."
+            "historicalEvolution": "\"Ambulance\" came from French \"hôpital ambulant\" (mobile field hospital) in the early 1800s; it came to mean a vehicle for the sick or injured later that century."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ˈkɔl æn ˈæmbjələns/",
-          "fastIpa": "/ˈkɔl ən ˈæmbjələns/",
-          "carefulSpeakerGuide": "CALL an AMbulance",
+          "fastIpa": "/ˈkɔlən ˈæmbjələns/",
+          "carefulSpeakerGuide": "CALL an / AM-bu-lance",
           "fastSpeechFeatures": [
-            "The article shrinks to /ən/; CALL and AMBULANCE carry the shout."
+            "\"Call an\": /l/ links into the weak article — /ˈkɔlən/.",
+            "\"ambulance\": three syllables with reduced middle — /ˈæmbjələns/.",
+            "Speakers with the cot–caught merger say \"call\" as /kɑl/."
           ],
-          "intonationAndChunking": "CALL an AMbulance ↘ — an order thrown at the whole room, falling with authority.",
-          "keyDifference": "Careful delivery gives “an” its full form; fluent delivery reduces it — in a real shout, the vehicle matters, not the article."
+          "intonationAndChunking": "CALL an AMbulance ↘ — one group, fall on AM; focus on AMBULANCE.",
+          "keyDifference": "Carefully, \"an\" is /æn/; fluently it is /ən/ and attaches to \"call\"."
         },
-        "naturalSpeechIpa": "/ˈkɔl ən ˈæmbjələns/",
         "grammar": {
-          "structure": "Bare imperative: verb Call + object noun phrase (an ambulance). The burned-in caption runs this together with the following verdict (“I'm done”); the two are separate utterances and are split here.",
+          "structure": "Imperative clause: verb \"Call\" + object \"an ambulance\" (understood subject \"you\").",
           "points": [
             {
-              "label": "Indefinite article in emergencies",
-              "excerpt": "an ambulance",
-              "explanation": "“An” requests any unit of the category — speed over identity. The definite “the ambulance” would presume a specific vehicle already known to both speakers."
+              "label": "Imperative",
+              "excerpt": "Call an ambulance",
+              "explanation": "The base verb with no subject issues an urgent instruction; in an emergency, no \"please\" is expected."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a young woman on a kitchen floor shouting toward someone off-camera for an ambulance, one hand raised in command, spilled soup around her, indoor light, medium shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a woman lying back dramatically on a living-room rug, one hand over her forehead and the other holding up her slightly red foot, a soup bowl tipped nearby, warm evening light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/ˈkɔlən ˈæmbjələns/"
       }
     },
     {
       "id": "09",
       "text": "I'm done.",
       "speaker": "Betty",
-      "ipa": "/aɪm ˈdʌn/",
+      "ipa": "/ɑm ˈdʌn/",
       "image": "rednote/betty-ep30/09.webp",
       "sourcePanels": [
         11
       ],
       "focus": "I'm done",
       "analysis": {
-        "translation": "我不行了，我完了。",
+        "translation": "我不行了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — in this context “I'm done” means “I can't go on; I've got nothing left,” the white-flag sentence of American English. It is exhaustion speaking, not a task report — though the same words can mean “I've finished” elsewhere, the floor, the soup, and the ambulance request fix the sense here.",
+          "status": "shared",
+          "explanation": "Yes — \"I'm done\" meaning \"I give up / I can't take any more\" is natural, informal and very common in American speech, also used elsewhere.",
           "evidence": [
-            "After a disaster, “I'm done” conventionally means defeated and depleted, not merely finished.",
-            "It pairs with “I'm done with…” (EP.25's shopping vow) as the shorter, subject-less collapse."
+            "\"done\" here means finished emotionally, not finished with a task.",
+            "The contraction \"I'm\" keeps it casual; it often stands alone as a final verdict."
           ]
         },
         "terms": [
           {
-            "term": "I'm done (white flag)",
-            "chinese": "我不行了；我完了",
-            "ipa": "/aɪm dʌn/",
-            "originalMeaning": "A declaration of total depletion: body, patience, and dignity all spent. Said lying metaphorically (and nearly literally) in the wreckage of the soup, it closes the episode.",
+            "term": "I'm done.",
+            "chinese": "我不行了；我受够了",
+            "ipa": "/aɪm ˈdʌn/",
+            "originalMeaning": "Informally, \"I give up\" or \"I can't take any more\"; in neutral use, \"I've finished\". Here she gives up after a run of bad luck.",
             "synonyms": [
-              "I'm finished",
+              "I give up",
               "I can't anymore",
-              "I'm wiped out"
+              "I'm over it"
             ],
             "antonyms": [
-              "I'm fine",
-              "I've got more in me"
+              "I'm good",
+              "Bring it on"
             ],
             "examples": [
-              "Between the burn and the rug, she just whispered, “I'm done.”",
-              "Third flat tire this month? I'm done — the car is sold."
+              "Three flat tires in one month? I'm done.",
+              "After the third meeting ran late, she just said, \"I'm done,\" and logged off."
             ],
-            "historicalEvolution": "Done is the old participle of do; “I'm done” as a surrender formula is a 20th-century American conversational staple, the shortest possible white flag."
+            "historicalEvolution": "\"Done\" meaning \"finished\" after \"be\" is centuries old; the emotional \"I'm done\" (I quit, I've had enough) became widespread in informal speech in recent decades."
           }
         ],
         "pronunciation": {
           "slowIpa": "/aɪm ˈdʌn/",
-          "fastIpa": "/aɪm ˈdʌn/",
-          "carefulSpeakerGuide": "I'm DONE",
+          "fastIpa": "/ɑm ˈdʌn/",
+          "carefulSpeakerGuide": "i'm DONE",
           "fastSpeechFeatures": [
-            "Two beats, the second dropped like a body onto the floor."
+            "\"I'm\": in quick speech the diphthong flattens toward /ɑm/.",
+            "\"done\": /ʌ/, not /ɑ/ — rhymes with \"fun\"."
           ],
-          "intonationAndChunking": "I'm DONE ↘ — the flattest fall in the episode; nothing rises after it.",
-          "keyDifference": "No reduction is possible or wanted — the fluent version is simply quieter, which is worse."
+          "intonationAndChunking": "I'm DONE ↘ — one group, flat final fall on DONE; focus on DONE.",
+          "keyDifference": "Carefully, \"I'm\" is /aɪm/; fluently it can shorten to /ɑm/, leaving all the weight on DONE."
         },
-        "naturalSpeechIpa": "/aɪm ˈdʌn/",
         "grammar": {
-          "structure": "Copular clause: subject I + contracted be + predicative done. It follows the ambulance imperative in the same caption state but is its own utterance — the verdict after the order.",
+          "structure": "Single main clause: contracted subject + linking verb \"I'm\" + adjective \"done\".",
           "points": [
             {
-              "label": "Done as a state, not an action",
+              "label": "Participial adjective as complement",
               "excerpt": "I'm done",
-              "explanation": "Here “done” is an adjective of condition (depleted), not the participle of a completed task — the ambiguity is resolved by context: she has finished nothing except suffering."
+              "explanation": "\"Done\" works as an adjective (finished), not as a passive; \"I've done\" would need an object and mean something different."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph of a young woman lying flat on her back on the kitchen floor staring at the ceiling, completely spent, an empty soup bowl beside her, indoor light, wide shot, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 wide shot of a woman lying flat on her back on a living-room floor with her eyes closed in exasperation, a wet towel around her foot and a stained rug nearby, soft late-evening lamplight; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/ɑm ˈdʌn/"
       }
     }
   ]

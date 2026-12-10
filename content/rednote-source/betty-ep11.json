@@ -13,81 +13,76 @@
       "id": "01",
       "text": "Unbelievable.",
       "speaker": "Betty",
-      "ipa": "/ˌʌnbɪˈlivəbəl/",
+      "ipa": "/ˌʌnbəˈlivəbl̩/",
       "image": "rednote/betty-ep11/01.webp",
       "sourcePanels": [
         2
       ],
       "focus": "Unbelievable",
       "analysis": {
-        "translation": "难以置信。",
+        "translation": "简直不敢相信。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American English as a one-word exclamation. Americans routinely let a single evaluative adjective stand as a complete utterance of shock or disbelief; tone decides whether it is delighted or, as here, appalled.",
+          "status": "shared",
+          "explanation": "Yes — a natural one-word exclamation of exasperation in American and all other English.",
           "evidence": [
-            "One-word adjective exclamations (\"Unbelievable.\" \"Ridiculous.\" \"Typical.\") are a standard American reaction format",
-            "The word works for good and bad surprises alike, which is idiomatically accurate here — the horror dawns a beat later",
-            "No subject or verb is needed because the scene supplies both"
+            "\"Unbelievable.\" on its own commonly expresses annoyance at a frustrating mistake, not literal disbelief.",
+            "The flat, falling delivery signals irritation; a rising tone would sound amazed instead.",
+            "Americans also say \"I can't believe this\" or \"Are you kidding me?\" in the same situation."
           ]
         },
         "terms": [
           {
             "term": "unbelievable",
-            "chinese": "难以置信的",
-            "ipa": "/ˌʌnbɪˈlivəbəl/",
-            "originalMeaning": "Too extraordinary to be believed. Built as un- (not) + believe + -able (able to be): literally \"not able to be believed.\" In speech it grades any extreme — prices, luck, incompetence, weather — and needs a tone of voice to say which direction the extreme runs.",
+            "chinese": "简直不敢相信；太离谱了",
+            "ipa": "/ˌʌnbəˈlivəbəl/",
+            "originalMeaning": "Hard to believe; as an exclamation, it expresses shock or, very often, exasperation at something annoying. Here, irritation at her own mistake.",
             "synonyms": [
               "incredible",
-              "unreal",
-              "mind-blowing"
+              "ridiculous",
+              "unreal"
             ],
             "antonyms": [
-              "believable",
-              "ordinary",
-              "predictable"
+              "typical",
+              "expected"
             ],
             "examples": [
-              "The traffic was unbelievable — three hours for ten miles.",
-              "She got the promotion after one year. Unbelievable."
+              "Unbelievable — the train is late again.",
+              "The view from the top was unbelievable."
             ],
-            "historicalEvolution": "Believe descends from Old English belīefan. The adjective unbelievable is a later, transparent formation, and its standalone exclamatory use is a modern conversational development — the adjective swallowing the whole sentence it would normally serve in."
+            "historicalEvolution": "Formed from un- + believable; recorded since the 16th century, with the exasperated interjection use common in modern colloquial English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˌʌnbɪˈlivəbəl/",
-          "fastIpa": "/ˌʌnbɪˈlivəbəl/",
-          "carefulSpeakerGuide": "Un-be-LIEV-a-ble",
+          "slowIpa": "/ˌʌnbəˈlivəbəl/",
+          "fastIpa": "/ˌʌnbəˈlivəbl̩/",
+          "carefulSpeakerGuide": "un-be-LIEV-a-ble",
           "fastSpeechFeatures": [
-            "Stress lands on LIEV, with a lighter secondary beat on the first syllable.",
-            "The final syllable is a quick [bəl], never a heavy -bull."
+            "\"-able\": the final syllable becomes a syllabic l, [bl̩], with no real vowel.",
+            "\"be-\": reduced to [bə], not [bi].",
+            "\"LIEV\": the stressed syllable carries a long [i] and the pitch peak."
           ],
-          "intonationAndChunking": "Unbelievable ↘. A single falling word-group; the fall does the work of a whole sentence of disbelief.",
-          "keyDifference": "Careful and fluent delivery nearly coincide; fluency mainly shortens the unstressed syllables around the LIEV peak."
+          "intonationAndChunking": "unbeLIEVable ↘ — one thought group; the focus is on \"LIEV\", with a heavy, exasperated fall.",
+          "keyDifference": "Carefully, all five syllables are audible; fluently, \"be\" and \"-able\" shrink to [bə] and [bl̩], so it sounds like \"un-buh-LEEV-uh-bl\"."
         },
-        "naturalSpeechIpa": "/ˌʌnbɪˈlivəbəl/",
         "grammar": {
-          "structure": "A one-word elliptical utterance: the adjective unbelievable standing alone, with a subject and copula (\"This is...\") omitted.",
+          "structure": "A single adjective used as a complete exclamation; the subject and verb (\"This is\") are understood.",
           "points": [
             {
-              "label": "Adjective as a complete utterance",
-              "excerpt": "Unbelievable",
-              "explanation": "Conversation licenses this reduction when the evaluated thing is right in front of both parties (or the camera). The full form \"This is unbelievable\" would narrate; the fragment reacts."
-            },
-            {
-              "label": "Negative prefix + -able suffix",
-              "excerpt": "Unbelievable",
-              "explanation": "The word is assembled from un- + believe + -able. The morphology is fully regular, which is why English speakers can coin parallels on the fly: unmissable, unputdownable."
+              "label": "Ellipsis in an exclamation",
+              "excerpt": "Unbelievable.",
+              "explanation": "The full form would be \"This is unbelievable\"; dropping \"This is\" makes the reaction quicker and more emotional."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a young woman in a bathroom holding up a bottle of hair product with her mouth open in shock, wet hair dripping, medium shot, bright bathroom light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman in a steamy shower with wet hair full of product, staring in disbelief at a plastic bottle in her hand, mouth open in exasperation, the bottle's label turned away from the camera. Medium close-up, soft diffuse bathroom light through steam. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌʌnbəˈlivəbl̩/"
       }
     },
     {
       "id": "02",
       "text": "I grabbed the wrong bottle.",
       "speaker": "Betty",
-      "ipa": "/aɪ ɡræbd ðə rɔŋ ˈbɑɾəl/",
+      "ipa": "/aɪ ˈɡræb ðə ˈrɔŋ ˈbɑɾl̩/",
       "image": "rednote/betty-ep11/02.webp",
       "sourcePanels": [
         3,
@@ -97,91 +92,85 @@
       "analysis": {
         "translation": "我拿错瓶子了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American English. \"Grab\" is the everyday American verb for snatching something up quickly and without much thought, and the wrong + noun is the standard frame for identifying a mistaken object. Both choices carry the haste that caused the accident.",
+          "status": "shared",
+          "explanation": "Yes — natural everyday English; \"grab\" is the usual casual verb for picking something up quickly.",
           "evidence": [
-            "\"Grab\" (not \"grasp\" or \"take\") is the default American verb for a quick, careless pick-up",
-            "\"The wrong bottle/turn/person\" is a fixed American mistake-reporting frame",
-            "The simple past narrates the single completed blunder cleanly"
+            "\"grabbed\" sounds more natural in casual speech than \"took\" or \"picked up\" for a quick, careless reach.",
+            "\"the wrong bottle\" uses \"the\" even on first mention, which is the fixed pattern with \"wrong\" (and \"right\").",
+            "The simple past reports a completed mistake she has just discovered."
           ]
         },
         "terms": [
           {
             "term": "grab",
-            "chinese": "随手抓起，拿（匆忙地）",
-            "ipa": "/ɡræb/",
-            "originalMeaning": "To seize suddenly and roughly, or to pick up quickly without ceremony. It implies speed and low attention — exactly the shower-grab that starts this episode. Figuratively it also means seizing opportunities (grab a coffee, grab the chance).",
+            "chinese": "（随手/匆忙地）拿；抓",
+            "ipa": "/ˈɡræb/",
+            "originalMeaning": "To take hold of something quickly or roughly; in casual use, simply to get or take something (grab a coffee). Here, she reached for a bottle without looking.",
             "synonyms": [
+              "take",
               "snatch",
-              "seize",
-              "snag"
+              "pick up"
             ],
             "antonyms": [
-              "carefully select",
-              "set down",
-              "put back"
+              "put down",
+              "let go of"
             ],
             "examples": [
-              "I grabbed my umbrella and ran for the bus.",
-              "Grab a towel — the pipe is leaking."
+              "Can you grab me a water while you're in the kitchen?",
+              "Let's grab lunch after the meeting."
             ],
-            "historicalEvolution": "Grab is likely from Middle Dutch or Low German grabben, \"to snatch,\" entering English in the sixteenth century. Its casual American career — grab lunch, grab a seat — softened the roughness into everyday quickness."
+            "historicalEvolution": "From Middle Dutch or Middle Low German grabben; recorded in English from the 16th century, with the casual sense of getting something quickly spreading in 20th-century speech."
           },
           {
-            "term": "the wrong bottle",
-            "chinese": "错的那瓶（拿错的东西）",
-            "ipa": "/ðə rɔŋ ˈbɑtəl/",
-            "originalMeaning": "A representative of the frame the wrong + noun: the mistaken member of an obvious set. The frame reports errors economically — the wrong turn, the wrong exit, the wrong person — always implying a right one was available and missed.",
+            "term": "the wrong + noun",
+            "chinese": "错的（某物）",
+            "ipa": "/ðə ˈrɔŋ/",
+            "originalMeaning": "Not the one that was intended or needed, used with \"the\" even when first mentioned (the wrong bus, the wrong number); here, a bottle other than the shampoo.",
             "synonyms": [
-              "the incorrect one",
-              "the other one (by mistake)"
+              "the incorrect",
+              "a different"
             ],
             "antonyms": [
-              "the right bottle",
-              "the correct one"
+              "the right"
             ],
             "examples": [
-              "He took the wrong train and ended up across town.",
-              "Sorry, I dialed the wrong number."
+              "I got on the wrong train and ended up in New Jersey.",
+              "Sorry, I think you have the wrong number."
             ],
-            "historicalEvolution": "Wrong comes from Old Norse rangr, \"crooked, unjust\" — the mistaken thing is the crooked one. The definite frame the wrong X crystallized because mistakes are usually identified against one specific intended alternative."
+            "historicalEvolution": "Wrong comes from late Old English wrang, from Old Norse, originally \"crooked\"; the pattern \"the wrong X\" for a mistaken choice is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ ɡræbd ðə rɔŋ ˈbɑtəl/",
-          "fastIpa": "/aɪ ɡræbd ðə rɔŋ ˈbɑɾəl/",
-          "carefulSpeakerGuide": "I GRABBED the WRONG BOT-tle",
+          "slowIpa": "/aɪ ˈɡræbd ðə ˈrɔŋ ˈbɑtəl/",
+          "fastIpa": "/aɪ ˈɡræb ðə ˈrɔŋ ˈbɑɾl̩/",
+          "carefulSpeakerGuide": "i GRABBED the / WRONG BOT-tle",
           "fastSpeechFeatures": [
-            "The /t/ in \"bottle\" flaps in American speech: [ˈbɑɾəl].",
-            "\"The\" reduces to [ðə] and the confession's stress lands on WRONG."
+            "\"grabbed the\": the d is swallowed before th, so it sounds like \"GRAB the\" [ɡræb ðə].",
+            "\"bottle\": the t flaps and the ending is a syllabic l, giving \"BAH-dl\" [ˈbɑɾl̩].",
+            "\"wrong\": the w is silent; American [rɔŋ] (many speakers [rɑŋ])."
           ],
-          "intonationAndChunking": "I grabbed the wrong bottle ↘. One thought group with the peak on WRONG — the adjective carries the whole confession.",
-          "keyDifference": "Careful delivery gives bottle a crisp [t]; fluent delivery flaps it, and the sentence tightens around grabbed... wrong."
+          "intonationAndChunking": "I GRABBED the WRONG BOTtle ↘ — the focus is on \"wrong\", the key mistake, with a fall continuing through \"bottle\".",
+          "keyDifference": "Carefully, \"grabbed\" ends in [bd] and \"bottle\" has a true t; fluently, the d disappears into \"the\" and \"bottle\" becomes \"BAH-dl\"."
         },
-        "naturalSpeechIpa": "/aɪ ɡræbd ðə rɔŋ ˈbɑɾəl/",
         "grammar": {
-          "structure": "Simple past clause: subject I + verb grabbed + noun-phrase object \"the wrong bottle.\"",
+          "structure": "Single main clause: subject \"I\" + simple past verb \"grabbed\" + object noun phrase \"the wrong bottle\".",
           "points": [
             {
-              "label": "Definite article for the uniquely wrong item",
+              "label": "Definite article with \"wrong\"",
               "excerpt": "the wrong bottle",
-              "explanation": "The is required because both the right and wrong bottles are identifiable in the scene; a wrong bottle would sound like one mistake among hypothetical others. The definiteness is what makes the confession specific."
-            },
-            {
-              "label": "Simple past for the completed blunder",
-              "excerpt": "I grabbed",
-              "explanation": "The grab is finished and its consequences are unfolding, so the simple past is exact. The present perfect (\"I've grabbed\") would tie it more tightly to the present moment; the plain past narrates it as the episode's inciting incident."
+              "explanation": "English uses \"the\" with \"wrong\" because there is one right choice and the speaker picked the bottle that wasn't it; \"a wrong bottle\" sounds unnatural."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a young woman in a shower reaching blindly toward two similar bottles on a shelf and taking the wrong one, water running, medium shot, steamy bathroom light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: close shot of a wet hand in a shower holding up a plastic bottle of hair product, while an identical-looking bottle sits on the shower shelf behind, a young woman's frustrated face in soft focus; labels turned away. Shallow depth of field, soft steamy bathroom light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈɡræb ðə ˈrɔŋ ˈbɑɾl̩/"
       }
     },
     {
       "id": "03",
       "text": "It's the conditioner.",
       "speaker": "Betty",
-      "ipa": "/ɪts ðə kənˈdɪʃənɚ/",
+      "ipa": "/ɪts ðə kənˈdɪʃnɚ/",
       "image": "rednote/betty-ep11/03.webp",
       "sourcePanels": [
         5,
@@ -189,14 +178,14 @@
       ],
       "focus": "conditioner",
       "analysis": {
-        "translation": "是护发素。",
+        "translation": "这是护发素。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American English, a clipped identification sentence. \"Conditioner\" unqualified means hair conditioner in American bathrooms (the full form is hair conditioner), and the definite article identifies the one specific bottle in her hand.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; \"conditioner\" is the standard word in American English for the product used after shampoo.",
           "evidence": [
-            "American product shelves label the pair \"shampoo\" and \"conditioner\" — the episode's whole premise",
-            "The short copular identification \"It's the X\" is how Americans reveal a discovered identity",
-            "No qualifier is needed: in a shower context, conditioner can only be the hair product"
+            "\"It's the conditioner\" identifies which bottle she grabbed, with \"the\" pointing to the familiar shower product.",
+            "\"conditioner\" alone, without \"hair\", is how Americans name it in a shower context.",
+            "\"It's\" + noun is the normal way to identify something you've just realized."
           ]
         },
         "terms": [
@@ -204,45 +193,45 @@
             "term": "conditioner",
             "chinese": "护发素",
             "ipa": "/kənˈdɪʃənɚ/",
-            "originalMeaning": "A cream applied to hair after (or, in her case, instead of) shampoo to smooth, detangle, and add slip — it coats rather than cleans, which is why it produces no lather and leaves hair heavy. Variants include leave-in conditioner and deep conditioner.",
+            "originalMeaning": "A product used after shampoo to make hair softer and smoother; more generally, a substance that improves something's condition. Here, the bottle she used by mistake.",
             "synonyms": [
               "hair conditioner",
-              "conditioning treatment"
+              "rinse"
             ],
             "antonyms": [
-              "shampoo",
-              "clarifying shampoo"
+              "shampoo"
             ],
             "examples": [
-              "Work the conditioner through the ends, not the scalp.",
-              "This leave-in conditioner keeps my curls from frizzing."
+              "I ran out of conditioner, so my hair is super frizzy today.",
+              "Leave the conditioner in for a couple of minutes before you rinse."
             ],
-            "historicalEvolution": "Conditioner is condition (from Latin condicio, a stipulation or state) plus the agent suffix -er: that which puts hair into a good state. The cosmetic sense dates from the early twentieth century, when branded hair preparations replaced soap for washing hair."
+            "historicalEvolution": "From the verb condition (to bring into a good state) + -er; the hair-care sense became common in the 20th century as the product spread."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ɪts ðə kənˈdɪʃənɚ/",
-          "fastIpa": "/ɪts ðə kənˈdɪʃənɚ/",
-          "carefulSpeakerGuide": "It's the con-DI-tion-er",
+          "fastIpa": "/ɪts ðə kənˈdɪʃnɚ/",
+          "carefulSpeakerGuide": "it's the / con-DI-tion-er",
           "fastSpeechFeatures": [
-            "The word's four syllables compress around the stressed DI, with the ending fully r-colored: [kənˈdɪʃənɚ].",
-            "\"It's the\" runs together as a quick [ɪts ðə] lead-in."
+            "\"conditioner\": the first syllable reduces to [kən], and the middle schwa often drops, [kənˈdɪʃnɚ].",
+            "\"It's the\": the ts runs into th, so \"the\" is short and light.",
+            "\"-er\": a rhotic [ɚ] at the end, with the r clearly heard."
           ],
-          "intonationAndChunking": "It's the conditioner ↘. One revelation-shaped thought group, pitch peaking on -DI- and falling like a curtain.",
-          "keyDifference": "Careful and fluent delivery are close; fluency mainly trims the lead-in so the product name lands as the punchline."
+          "intonationAndChunking": "It's the conDItioner ↘ — one group; the focus is on \"conditioner\", with the fall on \"DI\".",
+          "keyDifference": "Carefully, \"conditioner\" has four syllables; fluently, it is closer to three, [kənˈdɪʃnɚ], and \"It's the\" is a quick unstressed lead-in."
         },
-        "naturalSpeechIpa": "/ɪts ðə kənˈdɪʃənɚ/",
         "grammar": {
-          "structure": "Copular identification clause: subject It + contracted 's + definite noun phrase \"the conditioner\" as complement.",
+          "structure": "Single main clause: subject \"It\" (the bottle) + linking verb \"'s\" + noun phrase \"the conditioner\".",
           "points": [
             {
-              "label": "Definite complement for identification",
-              "excerpt": "the conditioner",
-              "explanation": "The article the (not a) marks this as the specific, known item — the bottle from the shelf pair. \"It's a conditioner\" would classify the product type; \"It's the conditioner\" identifies the culprit."
+              "label": "Identifying \"It's the ...\"",
+              "excerpt": "It's the conditioner",
+              "explanation": "\"It\" refers to the bottle she grabbed, and \"the\" treats conditioner as the familiar product in her shower; \"It's conditioner\" would just classify it, while \"the\" makes it a specific realization."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a young woman holding a bottle of hair conditioner up to the camera with a look of dawning horror, wet hair plastered flat, medium close-up, bright bathroom light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman in a shower squinting at the back of a plastic bottle with sudden realization, water dripping from her hair, a second bottle on the shelf behind her; labels turned away from the camera. Close-up, soft steamy bathroom light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪts ðə kənˈdɪʃnɚ/"
       }
     },
     {
@@ -258,94 +247,114 @@
       ],
       "focus": "volume",
       "analysis": {
-        "translation": "它把（头发的）蓬松感全毁了。",
+        "translation": "它把我头发的蓬松感全压没了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American English in beauty-register vocabulary. In hair talk, \"volume\" means lift and fullness (volumizing shampoo is a supermarket staple), and strip is the standard verb for removing something coating or built up — the joke being that conditioner, which should add smoothness, is stripping the one thing she wants.",
+          "status": "not_american",
+          "explanation": "No — the grammar is fine, but the collocation is off: conditioner weighs hair down rather than \"stripping\" it, and Americans don't \"strip the volume.\" Natural versions: \"It's totally weighing my hair down\" or \"It's killing all my volume.\"",
           "evidence": [
-            "\"Volume\" for hair fullness is universal in American hair-product marketing",
-            "\"Strip\" + object (strip the paint, strip the moisture) is the ordinary American removal verb",
-            "Present progressive frames the damage as visibly in progress while she speaks"
+            "\"strip\" in hair talk means removing oils or color (\"this shampoo strips my hair\"), which is the opposite of what heavy conditioner does.",
+            "\"strip the volume\" is not an established collocation; Americans say conditioner \"weighs your hair down\" or makes it \"flat\".",
+            "\"the volume\" sounds detached; speakers say \"my volume\" or \"all the volume\" about their own hair.",
+            "\"volume\" itself is the normal American hair-care word for body or fullness."
           ]
         },
         "terms": [
           {
             "term": "volume",
-            "chinese": "（头发的）蓬松感，发量感",
+            "chinese": "（头发的）蓬松度；丰盈感",
             "ipa": "/ˈvɑljum/",
-            "originalMeaning": "In hair care, the lift, body, and fullness of hair — how much space it occupies and how it springs from the roots. It has nothing to do with sound in this context; the same word also means a book, an amount, and loudness, and context alone sorts them out.",
+            "originalMeaning": "In hair care, the fullness or body of hair; generally, amount, loudness or the space something fills. Here, the fullness she is losing.",
             "synonyms": [
               "body",
-              "lift",
-              "fullness"
+              "fullness",
+              "lift"
             ],
             "antonyms": [
               "flatness",
               "limpness"
             ],
             "examples": [
-              "This mousse gives fine hair real volume at the roots.",
-              "Humidity kills my hair's volume by noon."
+              "This mousse gives my hair a lot of volume.",
+              "Fine hair loses volume when it gets humid."
             ],
-            "historicalEvolution": "Volume comes from Latin volumen, a rolled scroll — hence a book. The senses branched: physical bulk, quantity, then loudness (via the control that raises bulk of sound). The hair sense is a twentieth-century beauty-industry branch of the bulk meaning."
+            "historicalEvolution": "From Old French volume, from Latin volumen (a roll of writing, a scroll); it moved from \"book\" to \"bulk, size\" in the 16th century, and the hair-care sense is a modern marketing extension."
           },
           {
             "term": "strip",
-            "chinese": "剥除， stripping the volume：把蓬松感剥掉",
-            "ipa": "/strɪp/",
-            "originalMeaning": "To remove a layer or coating completely, often roughly: strip paint, strip a bed, strip the leaves. Applied to hair volume, it pictures the conditioner peeling away lift that shampoo and styling would have built.",
+            "chinese": "去除；剥掉",
+            "ipa": "/ˈstrɪp/",
+            "originalMeaning": "To remove a covering or layer from something, or to remove something completely (strip paint, strip someone of a title); in hair care, to remove natural oils or color. Here it is used loosely for losing volume.",
             "synonyms": [
               "remove",
-              "take off",
-              "flatten out"
+              "take away",
+              "wash out"
             ],
             "antonyms": [
-              "build up",
               "add",
-              "boost"
+              "restore"
             ],
             "examples": [
-              "We stripped the old paint before repainting the door.",
-              "Harsh shampoo can strip the color from dyed hair."
+              "Harsh shampoos can strip the natural oils from your scalp.",
+              "We spent the weekend stripping old paint off the deck."
             ],
-            "historicalEvolution": "Strip is from Old English strīepan/bestrȳpan, \"to plunder, remove.\" Its modern career runs through any total removal of a surface layer, which makes it a vivid choice for invisible hair lift being peeled away."
+            "historicalEvolution": "From Old English strypan, related to Dutch stroopen; the sense of removing a layer has been central since Middle English."
+          },
+          {
+            "term": "weigh down",
+            "chinese": "（使头发）塌、沉",
+            "ipa": "/ˈweɪ ˈdaʊn/",
+            "originalMeaning": "To make something heavy so it sags or can't rise, and figuratively to burden someone; in hair care, products that make hair flat. It is the natural verb for what conditioner does in this line.",
+            "synonyms": [
+              "flatten",
+              "make limp"
+            ],
+            "antonyms": [
+              "lift",
+              "add volume to"
+            ],
+            "examples": [
+              "Heavy oils will weigh down fine hair.",
+              "Don't let one bad grade weigh you down."
+            ],
+            "historicalEvolution": "A transparent combination of weigh (Old English wegan, to carry, lift) + down; both the literal and figurative senses have been common since at least the 19th century."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ɪts kəmˈplitli ˈstrɪpɪŋ ðə ˈvɑljum/",
           "fastIpa": "/ɪts kəmˈpliʔli ˈstrɪpɪŋ ðə ˈvɑljum/",
-          "carefulSpeakerGuide": "It's com-PLETE-ly STRIP-ping the VOL-ume",
+          "carefulSpeakerGuide": "it's com-PLETE-ly / STRIP-ping the VOL-ume",
           "fastSpeechFeatures": [
-            "The /t/ in \"completely\" glottalizes in fluent American speech: [kəmˈpliʔli].",
-            "\"The\" reduces to [ðə], and STRIP-ping carries the main rhythmic peak."
+            "\"completely\": the t before l is a glottal stop, [kəmˈpliʔli].",
+            "\"stripping the\": the ng ending is kept and links into a weak \"the\" [ðə].",
+            "\"volume\": American [ˈvɑljum], with [ɑ] rather than British [ɒ]."
           ],
-          "intonationAndChunking": "It's completely stripping the volume ↘. One damage-report thought group, peaking on STRIP-ping and falling on VOL-ume, the victim.",
-          "keyDifference": "Careful delivery releases the /t/ in completely; fluent delivery glottalizes it and tightens the sentence around the stripping action."
+          "intonationAndChunking": "It's comPLETEly / STRIPping the VOLume ↘ — two groups; the focus is on \"volume\", with emphasis also on \"completely\".",
+          "keyDifference": "Carefully, \"completely\" has a released t; fluently, it becomes a glottal stop and the line moves quickly to the stressed \"STRIP\" and \"VOL\"."
         },
-        "naturalSpeechIpa": "/ɪts kəmˈpliʔli ˈstrɪpɪŋ ðə ˈvɑljum/",
         "grammar": {
-          "structure": "Present-progressive clause: subject It + contracted 's + degree adverb completely + present participle stripping + object \"the volume.\"",
+          "structure": "Single main clause: subject \"It\" (the conditioner) + adverb \"completely\" + present progressive \"'s stripping\" + object \"the volume\".",
           "points": [
             {
-              "label": "Progressive for damage in progress",
+              "label": "Present progressive for an effect happening now",
               "excerpt": "It's completely stripping",
-              "explanation": "The progressive shows the conditioner actively flattening her hair as she speaks — an ongoing process she can watch. A simple present (\"strips\") would describe a general property of conditioner rather than this live disaster."
+              "explanation": "The progressive describes what the product is doing to her hair at this moment; the simple present (\"strips\") would state a general property of the product."
             },
             {
-              "label": "Definite article for the known asset",
+              "label": "Article choice with a body attribute",
               "excerpt": "the volume",
-              "explanation": "The volume is definite because it is her hair's specific, expected fullness — a known quantity being destroyed. \"Volume\" without the article would sound like a product claim on a label."
+              "explanation": "\"The\" treats volume as a general quality; when talking about your own hair, English usually prefers a possessive (\"my volume\") or \"all the volume\"."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a young woman looking in dismay at her wet hair hanging flat and lifeless against her head in a bathroom mirror, medium shot, bright bathroom light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman in a bathroom touching her flat, limp, wet-looking hair in the mirror with a dismayed expression, a bottle of hair product on the counter with its label turned away. Medium shot over her shoulder showing her reflection, soft bathroom vanity light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪts kəmˈpliʔli ˈstrɪpɪŋ ðə ˈvɑljum/"
       }
     },
     {
       "id": "05",
       "text": "My hair looks incredibly greasy.",
       "speaker": "Betty",
-      "ipa": "/maɪ hɛr lʊks ɪnˈkrɛdəbli ˈɡrisi/",
+      "ipa": "/maɪ ˈhɛr ˈlʊksɪnˈkrɛdəbli ˈɡrisi/",
       "image": "rednote/betty-ep11/05.webp",
       "sourcePanels": [
         10,
@@ -353,95 +362,89 @@
       ],
       "focus": "greasy",
       "analysis": {
-        "translation": "我的头发看起来油得难以置信。",
+        "translation": "我头发看起来油得不行。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American English. \"Greasy\" is the ordinary American adjective for oily hair and skin, \"looks\" + adjective is the standard appearance frame, and incredibly as an intensifier neatly echoes the episode's opening \"Unbelievable.\"",
+          "status": "shared",
+          "explanation": "Yes — natural everyday English; \"greasy\" is the usual word for oily-looking hair in American and British English.",
           "evidence": [
-            "Americans describe second-day hair as \"greasy,\" never \"oily\" in casual speech (oily is the skin-type label)",
-            "\"Looks\" + adjective is the default frame for mirror judgments",
-            "\"Incredibly\" as a degree adverb is routine American emphasis"
+            "\"greasy\" is the standard, slightly negative word for hair that looks oily or unwashed.",
+            "\"looks\" + adjective is the correct pattern for appearance (not \"looks incredibly greasily\").",
+            "\"incredibly\" is a common conversational intensifier for a strong negative reaction."
           ]
         },
         "terms": [
           {
             "term": "greasy",
-            "chinese": "油腻的",
+            "chinese": "油腻的；油乎乎的",
             "ipa": "/ˈɡrisi/",
-            "originalMeaning": "Covered in or soaked with grease or oil. It applies to hair, skin, food, and machinery, always with a note of disgust — greasy is the unpleasant side of oily. Hair washed with conditioner alone is the textbook case.",
+            "originalMeaning": "Covered with or full of grease or oil; of hair or skin, looking oily and unwashed. Here, her hair after the wrong product.",
             "synonyms": [
               "oily",
-              "slick",
-              "slimy (stronger)"
+              "slick"
             ],
             "antonyms": [
               "clean",
-              "fresh",
-              "dry and fluffy"
+              "dry",
+              "fluffy"
             ],
             "examples": [
-              "By the third day, my hair looks greasy at the roots.",
-              "The diner served greasy fries in a paper basket."
+              "My hair gets greasy if I skip a day of washing.",
+              "We stopped for greasy diner food on the road trip."
             ],
-            "historicalEvolution": "Grease comes from Old French graisse, from Latin crassus, \"thick, fat.\" The adjective greasy has carried its faint disgust for centuries — it describes not just oil but the unpleasant feeling oil leaves behind."
+            "historicalEvolution": "From grease (from Old French craisse, Latin crassus, fat) + -y; in use since the 16th century. Most Americans say [ˈɡrisi], while some Southern and Midland speakers say [ˈɡrizi]."
           },
           {
             "term": "incredibly",
-            "chinese": "难以置信地，极其",
+            "chinese": "极其；非常",
             "ipa": "/ɪnˈkrɛdəbli/",
-            "originalMeaning": "To a degree that strains belief; in practice, a strong intensifier meaning extremely. It is the adverb form of incredible, twin of the episode's opening unbelievable, and it upgrades greasy from a fact to an outrage.",
+            "originalMeaning": "Extremely; used as an intensifier before adjectives, and literally \"in a way that is hard to believe\". Here it strengthens \"greasy\".",
             "synonyms": [
               "extremely",
-              "unbelievably",
-              "ridiculously"
+              "super",
+              "really"
             ],
             "antonyms": [
               "slightly",
-              "barely",
-              "somewhat"
+              "barely"
             ],
             "examples": [
-              "The hotel room was incredibly small.",
-              "She was incredibly kind to the new intern."
+              "The hike was incredibly steep near the top.",
+              "She's incredibly good at remembering names."
             ],
-            "historicalEvolution": "Incredible is Latin incredibilis, \"not to be believed,\" borrowed whole. The adverb's slide from literal disbelief to pure intensifier mirrors the path of unbelievably and literally — English keeps recruiting disbelief words as amplifiers."
+            "historicalEvolution": "From incredible (Latin incredibilis, unbelievable) + -ly; the weakened intensifier use (\"very\") has been common since the 20th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/maɪ hɛr lʊks ɪnˈkrɛdəbli ˈɡrisi/",
-          "fastIpa": "/maɪ hɛr lʊks ɪnˈkrɛdəbli ˈɡrisi/",
-          "carefulSpeakerGuide": "My HAIR looks in-CRED-i-bly GREAS-y",
+          "slowIpa": "/maɪ ˈhɛr ˈlʊks ɪnˈkrɛdəbli ˈɡrisi/",
+          "fastIpa": "/maɪ ˈhɛr ˈlʊksɪnˈkrɛdəbli ˈɡrisi/",
+          "carefulSpeakerGuide": "my HAIR looks / in-CRED-i-bly GREAS-y",
           "fastSpeechFeatures": [
-            "\"Looks incredibly\" links so the /s/ hands into the vowel without a break.",
-            "The peaks fall on HAIR and GREAS-y, with incredibly as a rising runway between them."
+            "\"looks incredibly\": the s links straight into the vowel, \"LOOK-sin-CRED-uh-blee\".",
+            "\"incredibly\": the second-to-last vowel is a schwa, [ɪnˈkrɛdəbli].",
+            "\"hair\": American [hɛr] with a full r, not British [heə]."
           ],
-          "intonationAndChunking": "My hair looks incredibly greasy ↘. One mirror-report thought group, pitch climbing through \"incredibly\" and landing hard on GREAS-y.",
-          "keyDifference": "Careful and fluent delivery differ mainly in speed; the sentence has no strong reductions, so its disgust is carried by stress and pitch."
+          "intonationAndChunking": "My HAIR looks / inCREDibly GREASy ↘ — focus on \"greasy\", with emphatic stress on \"incredibly\" too.",
+          "keyDifference": "Carefully, \"looks\" and \"incredibly\" are separate words; fluently, they link, and the stress peaks on \"CRED\" and \"GREAS\"."
         },
-        "naturalSpeechIpa": "/maɪ hɛr lʊks ɪnˈkrɛdəbli ˈɡrisi/",
         "grammar": {
-          "structure": "Copular-like clause with a perception verb: subject \"My hair\" + looks + adjective phrase \"incredibly greasy\" as complement.",
+          "structure": "Single main clause: subject \"My hair\" + linking verb \"looks\" + adverb \"incredibly\" + predicate adjective \"greasy\".",
           "points": [
             {
-              "label": "look + adjective for appearance",
-              "excerpt": "My hair looks",
-              "explanation": "Look here is a linking verb reporting visual evidence; it takes an adjective directly, not an adverb — \"looks greasy,\" never \"looks greasily.\" The frame hedges slightly: it reports how the hair appears, which at a mirror is the judgment that matters."
-            },
-            {
-              "label": "Degree adverb inside the complement",
-              "excerpt": "incredibly greasy",
-              "explanation": "Incredibly scopes over greasy alone, grading the oiliness. Its placement directly before the adjective is obligatory for this reading; sentence-initial incredibly would comment on the whole claim instead."
+              "label": "Linking verb + adjective",
+              "excerpt": "looks incredibly greasy",
+              "explanation": "\"Look\" here means \"appear\", so it takes an adjective (\"greasy\"), not an adverb; \"incredibly\" is an adverb because it modifies the adjective."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a young woman examining her visibly oily, stringy hair in a bathroom mirror with disgust, holding a strand between two fingers, medium close-up, bright bathroom light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman in a bathroom pulling up a strand of slick, oily-looking wet hair between her fingers and grimacing at it in the mirror. Medium close-up, soft bathroom vanity lighting with light steam. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/maɪ ˈhɛr ˈlʊksɪnˈkrɛdəbli ˈɡrisi/"
       }
     },
     {
       "id": "06",
       "text": "The worst part is, it won't lather up — it's only making it worse.",
       "speaker": "Betty",
-      "ipa": "/ðə wɝst pɑrt ɪz ɪt woʊnt ˈlæðɚ ʌp ɪts ˈoʊnli ˈmeɪkɪn ɪt wɝs/",
+      "ipa": "/ðə ˈwɝs ˈpɑrɾɪz ɪʔ ˈwoʊn ˈlæðɚˈrʌp ɪts ˈoʊnli ˈmeɪkɪŋɪʔ ˈwɝs/",
       "image": "rednote/betty-ep11/06.webp",
       "sourcePanels": [
         12,
@@ -452,86 +455,114 @@
       ],
       "focus": "lather up",
       "analysis": {
-        "translation": "最惨的是，它根本不起泡——只会越洗越糟。",
+        "translation": "最糟的是，它根本搓不出泡沫——越弄越糟。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American English. \"The worst part is\" is the standard American complaint-escalation frame, lather is the correct word for shampoo foam, and won't applied to a product gives it the stubborn personality Americans love to assign to misbehaving objects.",
+          "status": "shared",
+          "explanation": "Yes — natural conversational English; \"The worst part is,\" and \"it's only making it worse\" are both everyday spoken patterns, and \"lather up\" is the right verb for foaming.",
           "evidence": [
-            "\"The worst part is...\" is a fixed American frame for topping a complaint",
-            "\"Lather up\" is the phrasal verb on American shampoo bottles and in barbershop talk",
-            "Personifying \"won't\" (\"the car won't start,\" \"the jar won't open\") is deeply idiomatic American English"
+            "\"The worst part is,\" + clause is a very common spoken way to introduce the most frustrating detail.",
+            "\"won't lather up\" uses \"won't\" for something that refuses to work, as Americans say of machines and products (\"the car won't start\").",
+            "\"it's only making it worse\" is a standard idiom; the two \"it\"s refer loosely to the product and the situation, which is normal in speech."
           ]
         },
         "terms": [
           {
+            "term": "the worst part is",
+            "chinese": "最糟糕的是",
+            "ipa": "/ðə ˈwɝst ˈpɑrt ɪz/",
+            "originalMeaning": "A spoken frame that introduces the most unpleasant detail of a situation; here it leads into the fact that the product won't foam.",
+            "synonyms": [
+              "the worst thing is",
+              "what's worse"
+            ],
+            "antonyms": [
+              "the best part is"
+            ],
+            "examples": [
+              "The worst part is, I paid for the tickets and we didn't even go.",
+              "The worst part is, nobody told me the meeting was canceled."
+            ],
+            "historicalEvolution": "A transparent combination of worst + part; its use as a sentence-opening frame followed by a comma is a feature of modern conversational English."
+          },
+          {
             "term": "lather up",
-            "chinese": "打出泡沫，起泡",
-            "ipa": "/ˈlæðɚ ʌp/",
-            "originalMeaning": "To work soap or shampoo into a foam, or (of the product) to produce that foam. Lather is the foam itself — the white bubbles that signal cleaning agents at work. Conditioner famously refuses to lather, which is the tell that exposes her mistake.",
+            "chinese": "起泡沫；打出泡沫",
+            "ipa": "/ˈlæðɚ ˈʌp/",
+            "originalMeaning": "Of soap or shampoo, to form foam; also to cover something or yourself in foam (lather up your hands). Here, the conditioner won't foam like shampoo.",
             "synonyms": [
               "foam up",
-              "work into a lather",
               "suds up"
             ],
             "antonyms": [
-              "stay flat",
-              "not foam at all"
+              "rinse off"
             ],
             "examples": [
-              "Massage the shampoo in until it lathers up.",
-              "This natural soap doesn't lather up much, but it cleans well."
+              "This natural soap doesn't lather up as much as the cheap stuff.",
+              "Lather up your hands for at least twenty seconds."
             ],
-            "historicalEvolution": "Lather comes from Old English lēaþor, the foam of soap — and, distantly, a word for washing itself. The phrasal verb lather up adds the completive particle up, the same up in eat up and finish up: foam, fully achieved."
+            "historicalEvolution": "Lather goes back to Old English leathor, a kind of soap or washing soda; the verb sense of forming suds is long established, and \"up\" adds the sense of building to completion."
           },
           {
-            "term": "the worst part is",
-            "chinese": "最惨的是；最糟糕的是",
-            "ipa": "/ðə wɝst pɑrt ɪz/",
-            "originalMeaning": "A frame that announces the most aggravating element of a situation is still to come. It ranks the troubles: everything before was merely bad; the clause after is delivers the peak grievance.",
+            "term": "make it worse",
+            "chinese": "让情况更糟；越弄越糟",
+            "ipa": "/ˈmeɪk ɪt ˈwɝs/",
+            "originalMeaning": "To cause a bad situation to become even worse; often \"only making it worse\" for an attempted fix that backfires. Here, scrubbing on is making her hair worse.",
             "synonyms": [
-              "the worst thing is",
-              "to make matters worse"
+              "make matters worse",
+              "aggravate"
             ],
             "antonyms": [
-              "the best part is",
-              "the silver lining is"
+              "make it better",
+              "fix"
             ],
             "examples": [
-              "The flight was delayed — and the worst part is, they lost our bags too.",
-              "The worst part is, I had just washed the car."
+              "Scratching a mosquito bite only makes it worse.",
+              "Don't text him again — you'll just make it worse."
             ],
-            "historicalEvolution": "Worst is the superlative of bad, from Old English wyrsta. The framing phrase the worst part is belongs to a family of ranking openers (the best part is, the funny part is) that conversational English uses to steer a story's emphasis."
+            "historicalEvolution": "A plain combination of make + worse (Old English wiersa); the fixed phrase \"make matters worse\" and its pronoun version are long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðə wɝst pɑrt ɪz ɪt woʊnt ˈlæðɚ ʌp ɪts ˈoʊnli ˈmeɪkɪŋ ɪt wɝs/",
-          "fastIpa": "/ðə wɝst pɑrt ɪz ɪt woʊnt ˈlæðɚ ʌp ɪts ˈoʊnli ˈmeɪkɪn ɪt wɝs/",
-          "carefulSpeakerGuide": "The WORST part is / it WON'T LATH-er UP / it's ON-ly MAK-ing it WORSE",
+          "slowIpa": "/ðə ˈwɝst ˈpɑrt ɪz | ɪt ˈwoʊnt ˈlæðɚ ˈʌp | ɪts ˈoʊnli ˈmeɪkɪŋ ɪt ˈwɝs/",
+          "fastIpa": "/ðə ˈwɝs ˈpɑrɾɪz ɪʔ ˈwoʊn ˈlæðɚˈrʌp ɪts ˈoʊnli ˈmeɪkɪŋɪʔ ˈwɝs/",
+          "carefulSpeakerGuide": "the WORST PART is, / it WON'T LATH-er UP / — it's ON-ly MAK-ing it WORSE",
           "fastSpeechFeatures": [
-            "\"Making\" fronts to [ˈmeɪkɪn] in casual delivery.",
-            "The em-dash pause is real: a beat of silence separates the failure (won't lather) from its consequence (making it worse).",
-            "\"Won't\" keeps a full, unreleased [t̚] — the refusal is in the pronunciation too."
+            "\"worst part\": the t of \"worst\" drops before p, [ˈwɝs ˈpɑrt].",
+            "\"part is\": the t after r flaps before the vowel, giving \"PAR-diz\" [ˈpɑrɾɪz].",
+            "\"won't lather\": the t is dropped, [ˈwoʊn ˈlæðɚ].",
+            "\"lather up\": the r links to \"up\", [ˈlæðɚˈrʌp].",
+            "\"making it\": linked, with the final t of \"it\" as a glottal stop, [ˈmeɪkɪŋɪʔ]."
           ],
-          "intonationAndChunking": "The worst part is / it won't lather up / — it's only making it worse ↘. Three thought groups in a crescendo: the frame, the failure, then the damning consequence with a heavy fall.",
-          "keyDifference": "Careful delivery releases every consonant and pauses neatly at the comma; fluent delivery clips -ing to -in' and lets the dash become a dramatic beat before the verdict."
+          "intonationAndChunking": "The WORST PART is ↗ / it WON'T LATHer UP ↘ / it's ONly MAKing it WORSE ↘ — three groups; the first rises to build suspense, the focus falls on \"won't lather up\" and finally on \"worse\".",
+          "keyDifference": "Carefully, the speaker pauses at the comma and dash and releases every t; fluently, \"worst part is\" runs together with a flap, \"won't\" loses its t and the last group speeds up to \"WORSE\"."
         },
-        "naturalSpeechIpa": "/ðə wɝst pɑrt ɪz ɪt woʊnt ˈlæðɚ ʌp ɪts ˈoʊnli ˈmeɪkɪn ɪt wɝs/",
         "grammar": {
-          "structure": "A frame clause \"The worst part is\" + a content clause \"it won't lather up,\" extended after a dash by a parallel progressive clause \"it's only making it worse.\"",
+          "structure": "Main clause \"The worst part is\" + complement clause with zero \"that\": \"it won't lather up\"; then, after a dash, a second main clause \"it's only making it worse\" that adds a consequence.",
           "points": [
             {
-              "label": "won't as refusal, not future",
-              "excerpt": "it won't lather up",
-              "explanation": "With an inanimate subject, won't expresses stubborn resistance rather than prediction: the conditioner \"refuses\" to foam. This personifying use is idiomatic and far more expressive than \"doesn't lather.\""
+              "label": "Pseudo-cleft frame with zero \"that\"",
+              "excerpt": "The worst part is,",
+              "explanation": "\"The worst part is\" puts the key information at the end; in speech \"that\" is dropped and a comma or pause stands in its place (\"The worst part is that it won't...\")."
             },
             {
-              "label": "make + object + comparative adjective",
-              "excerpt": "making it worse",
-              "explanation": "Make takes an object (it = the hair situation) plus an adjective describing the resulting state, here the comparative worse. Only before making focuses the blame: the product does nothing but worsen things."
+              "label": "\"won't\" for refusal",
+              "excerpt": "won't lather up",
+              "explanation": "\"Will not\" here means the product refuses to behave, as with \"the door won't open\"; it is about present refusal, not the future."
+            },
+            {
+              "label": "Present progressive with \"only\"",
+              "excerpt": "it's only making it worse",
+              "explanation": "\"Only\" means \"all it does is\"; the progressive shows the worsening is happening as she keeps scrubbing."
+            },
+            {
+              "label": "Dash between clauses",
+              "excerpt": "up — it's",
+              "explanation": "The dash joins two independent clauses where the second explains or adds to the first, matching the speaker's pause; a period or \"and\" would weaken the link."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of hands rubbing shampoo-less hair with no foam at all, flat wet strands and a frustrated expression visible in a steamy bathroom mirror, medium close-up, bright bathroom light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman in a shower vigorously rubbing her wet, slick hair with both hands, no foam at all, her face scrunched in frustration as water runs down. Medium close-up, soft steamy bathroom light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈwɝs ˈpɑrɾɪz ɪʔ ˈwoʊn ˈlæðɚˈrʌp ɪts ˈoʊnli ˈmeɪkɪŋɪʔ ˈwɝs/"
       }
     },
     {
@@ -545,68 +576,66 @@
       ],
       "focus": "Whatever",
       "analysis": {
-        "translation": "随便吧。（爱咋咋地）",
+        "translation": "随便吧。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American English, and a cultural signature: standalone \"Whatever.\" with a falling, eye-roll intonation is the classic American dismissal, signaling that the speaker has stopped caring and is moving on. It is dismissive by design and would be rude aimed at a person; aimed at her own hair disaster, it is pure comedy.",
+          "status": "shared",
+          "explanation": "Yes — a natural, very common dismissive interjection; it is especially associated with casual American speech but is used everywhere.",
           "evidence": [
-            "The one-word dismissal is a fixed feature of American conversational culture, famous since the 1990s",
-            "Its force depends entirely on intonation — flat and falling — which the period in the caption represents",
-            "Self-directed use converts rudeness into resignation, a common monologue move"
+            "\"Whatever.\" said alone signals giving up or not caring anymore.",
+            "Said to yourself it sounds resigned; said to another person it can sound rude or dismissive.",
+            "The falling tone matters: a rising \"Whatever?\" would be a question."
           ]
         },
         "terms": [
           {
             "term": "whatever",
-            "chinese": "随便吧；爱咋咋地（摆烂语气）",
+            "chinese": "随便吧；无所谓了",
             "ipa": "/wʌtˈɛvɚ/",
-            "originalMeaning": "As a full sentence, whatever abandons the argument: \"I no longer care; let it be what it will be.\" The literal pronoun meaning (\"anything that\") is buried under the attitude — indifference with a garnish of defiance.",
+            "originalMeaning": "As an interjection, used to show that you no longer care or are giving up on something; it can be dismissive when said to someone. Here she accepts the bad result.",
             "synonyms": [
-              "suit yourself",
-              "fine, forget it",
-              "I give up"
+              "forget it",
+              "oh well",
+              "never mind"
             ],
-            "antonyms": [
-              "I care deeply",
-              "let's fix this properly"
-            ],
+            "antonyms": [],
             "examples": [
-              "He criticized her playlist again. \"Whatever,\" she said, turning it up.",
-              "The recipe failed twice. Whatever — we're ordering pizza."
+              "Whatever, I'll just wear the blue shirt.",
+              "\"You're doing it wrong.\" \"Whatever.\""
             ],
-            "historicalEvolution": "Whatever is a compound of what + ever, originally an emphatic indefinite pronoun (\"anything at all\"). The dismissive interjection is a late twentieth-century American development, popularized in the 1990s and now understood worldwide as verbal eye-roll."
+            "historicalEvolution": "From what + ever, an old pronoun and determiner; the standalone dismissive interjection became strongly associated with American youth speech in the late 20th century."
           }
         ],
         "pronunciation": {
           "slowIpa": "/wʌtˈɛvɚ/",
           "fastIpa": "/wəˈɾɛvɚ/",
-          "carefulSpeakerGuide": "What-EV-er",
+          "carefulSpeakerGuide": "what-EV-er",
           "fastSpeechFeatures": [
-            "The /t/ flaps in fluent speech: [wəˈɾɛvɚ], and the first vowel reduces to schwa.",
-            "Stress sits squarely on EV, with the syllables before and after minimized — the shrug is built into the rhythm."
+            "\"what-ever\": the t flaps across the word-internal boundary, giving \"wuh-DEV-er\" [wəˈɾɛvɚ].",
+            "\"what-\": the vowel reduces to schwa.",
+            "\"-er\": ends in a clear rhotic [ɚ]."
           ],
-          "intonationAndChunking": "Whatever ↘. One word, one thought group, falling and flattening — any rise would turn it into a question and ruin the dismissal.",
-          "keyDifference": "Careful delivery gives three full syllables; fluent delivery flaps and compresses it into a two-beat verbal shrug."
+          "intonationAndChunking": "whatEVer ↘ — one group; the focus is on \"EV\", with a long, flat fall that sounds resigned.",
+          "keyDifference": "Carefully, the t is a clear stop; fluently, it flaps and the first vowel reduces, so it sounds like \"wuh-DEV-er\"."
         },
-        "naturalSpeechIpa": "/wəˈɾɛvɚ/",
         "grammar": {
-          "structure": "A one-word utterance: the indefinite pronoun whatever functioning as a complete illocutionary act, with all clausal material omitted.",
+          "structure": "A single word used as a complete utterance (discourse marker), with no clause.",
           "points": [
             {
-              "label": "Pronoun as a complete speech act",
-              "excerpt": "Whatever",
-              "explanation": "No verb or subject can be restored without changing the meaning — \"I accept whatever happens\" is a paraphrase, not the underlying sentence. The word's grammar here is pragmatic: it performs surrender rather than describing it."
+              "label": "Discourse marker as a full utterance",
+              "excerpt": "Whatever.",
+              "explanation": "\"Whatever\" normally introduces a clause (\"whatever you want\"), but alone it functions as a closing remark that dismisses the situation."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a young woman rolling her eyes with a resigned shrug in front of a bathroom mirror, wet flat hair wrapped loosely in a towel, medium shot, bright bathroom light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman standing in a bathroom with wet, flat hair, shrugging with an eye-roll and a resigned half-smile, a towel in one hand. Medium shot, soft bathroom light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wəˈɾɛvɚ/"
       }
     },
     {
       "id": "08",
       "text": "I'm just going to towel dry it and call it a wet look.",
       "speaker": "Betty",
-      "ipa": "/aɪm dʒʌst ˈɡʌnə ˈtaʊəl draɪ ɪt ənd kɔl ɪt ə wɛt lʊk/",
+      "ipa": "/aɪm dʒəs ɡənə ˈtaʊəl ˈdraɪjɪt ən ˈkɔlɪɾə ˈwɛʔ ˈlʊk/",
       "image": "rednote/betty-ep11/08.webp",
       "sourcePanels": [
         21,
@@ -617,104 +646,107 @@
       ],
       "focus": "wet look",
       "analysis": {
-        "translation": "我干脆用毛巾把它擦干，然后管它叫湿发造型。",
+        "translation": "我就用毛巾擦干，就当这是湿发造型吧。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American English, and the rescue strategy is pure naming judo: \"call it a wet look\" rebrands the disaster as a fashion choice. \"Wet look\" is a real term in American hairstyling, towel dry is the standard verb on hair-care labels, and call it + noun is the everyday American rebranding frame (as in \"call it a day\").",
+          "status": "shared",
+          "explanation": "Yes — natural casual English; Americans would more often say \"call it the wet look,\" since \"the wet look\" is the established name of the hairstyle, but \"a wet look\" is still understood and acceptable.",
           "evidence": [
-            "\"Towel dry\" and its partners \"blow dry\" and \"air dry\" are the standard American hair-care verbs",
-            "\"Wet look\" names an actual deliberate hairstyle, which is what makes the rebrand plausible and funny",
-            "\"Call it\" + noun phrase is the fixed American frame for assigning a (face-saving) name"
+            "\"towel dry\" (usually spelled towel-dry) is the normal verb for drying hair with a towel.",
+            "\"call it X\" is a common way to declare a result to be something more flattering than it is.",
+            "\"I'm just going to\" (\"I'm just gonna\") is the usual casual way to announce an easy, give-up solution.",
+            "\"the wet look\" with \"the\" is the fixed fashion term; \"a wet look\" treats it as one look among others."
           ]
         },
         "terms": [
           {
-            "term": "towel dry",
+            "term": "towel-dry",
             "chinese": "用毛巾擦干",
-            "ipa": "/ˈtaʊəl draɪ/",
-            "originalMeaning": "To dry something with a towel rather than with heat or air. Towel works as a verb (towel off, towel dry), and the compound belongs to a tidy family: blow dry (with a dryer), air dry (with nothing), pat dry (with gentle pressure).",
+            "ipa": "/ˈtaʊəl ˌdraɪ/",
+            "originalMeaning": "To dry something, especially hair, by rubbing or patting it with a towel instead of using a hair dryer; here, her quick fix.",
             "synonyms": [
-              "dry with a towel",
-              "towel off"
+              "pat dry",
+              "air-dry"
             ],
             "antonyms": [
-              "blow dry",
-              "air dry"
+              "blow-dry"
             ],
             "examples": [
-              "Towel dry your hair gently to avoid frizz.",
-              "He towel dried the car after washing it."
+              "Towel-dry your hair before you put the leave-in conditioner in.",
+              "I just towel-dried the dog after his bath."
             ],
-            "historicalEvolution": "Towel comes from Old French toaille. Its conversion into a verb is a routine English zero-derivation; the compound towel dry became standard as hair-care instructions professionalized in the twentieth century."
+            "historicalEvolution": "A compound verb from towel + dry, formed like blow-dry; it is common in 20th-century hair-care and laundry instructions."
           },
           {
-            "term": "wet look",
+            "term": "call it something",
+            "chinese": "就当作是……；把它叫作……",
+            "ipa": "/ˈkɔl ɪt/",
+            "originalMeaning": "To label a situation or result in a particular way, often to make the best of it (call it a day, call it even); here, she rebrands her greasy hair as a style.",
+            "synonyms": [
+              "pass it off as",
+              "label it"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The cake fell apart, so I'm calling it a trifle.",
+              "You pay for dinner and we'll call it even."
+            ],
+            "historicalEvolution": "Call meaning \"to name\" goes back to Old Norse kalla; the pattern \"call it + noun\" for declaring an outcome is long established, as in \"call it a day\"."
+          },
+          {
+            "term": "the wet look",
             "chinese": "湿发造型",
-            "ipa": "/wɛt lʊk/",
-            "originalMeaning": "A deliberate hairstyle that makes hair appear freshly wet — glossy, sleek, and separated — achieved with gels and oils. By claiming the name, she converts an accident into an aesthetic; the term must exist in fashion for the joke to land.",
+            "ipa": "/ðə ˈwɛt ˈlʊk/",
+            "originalMeaning": "A hairstyle (or fashion style) that looks glossy and wet on purpose, usually created with gel; here she jokingly claims her greasy hair is this style.",
             "synonyms": [
-              "wet-look hairstyle",
-              "sleek glossy style"
+              "slicked-back look",
+              "glossy look"
             ],
             "antonyms": [
-              "voluminous blowout",
-              "matte dry style"
+              "the dry look"
             ],
             "examples": [
-              "The model wore a wet look with a sharp side part.",
-              "This gel gives you a wet look that lasts all day."
+              "The wet look was all over the runway this season.",
+              "He uses a strong gel to get the wet look."
             ],
-            "historicalEvolution": "Look in the sense of a styled appearance is a fashion-industry use that grew in the twentieth century (compare \"the Audrey look\"). Wet look as a named style cycles in and out of runway fashion, which keeps the phrase recognizable."
-          },
-          {
-            "term": "call it",
-            "chinese": "管它叫……；称之为……",
-            "ipa": "/kɔl ɪt/",
-            "originalMeaning": "In the frame call + object + noun, to declare something to be the named thing. It ranges from neutral naming to face-saving rebranding; here the declaration is an act of pure spin — if she calls it a style, it is one.",
-            "synonyms": [
-              "name it",
-              "declare it",
-              "pass it off as"
-            ],
-            "antonyms": [
-              "call it what it is",
-              "admit it's a mess"
-            ],
-            "examples": [
-              "The soup is basically leftovers, but call it rustic and it sells.",
-              "Let's call it a day and go home."
-            ],
-            "historicalEvolution": "Call comes from Old Norse kalla, \"to cry out, name.\" The naming construction call it X is ancient, but its use as a rebranding device — renaming to change perception — is a distinctly modern, marketing-flavored extension."
+            "historicalEvolution": "\"Wet look\" has been used in fashion since about the 1960s for shiny fabrics and later for glossy hairstyles; \"the dry look\" was a contrasting men's hair-product slogan."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm dʒʌst ˈɡoʊɪŋ tu ˈtaʊəl draɪ ɪt ənd kɔl ɪt ə wɛt lʊk/",
-          "fastIpa": "/aɪm dʒʌst ˈɡʌnə ˈtaʊəl draɪ ɪt ənd kɔl ɪt ə wɛt lʊk/",
-          "carefulSpeakerGuide": "I'm JUST GO-ing to TOW-el DRY it / and CALL it a WET LOOK",
+          "slowIpa": "/aɪm dʒʌst ˈɡoʊɪŋ tu ˈtaʊəl ˈdraɪ ɪt ænd ˈkɔl ɪt ə ˈwɛt ˈlʊk/",
+          "fastIpa": "/aɪm dʒəs ɡənə ˈtaʊəl ˈdraɪjɪt ən ˈkɔlɪɾə ˈwɛʔ ˈlʊk/",
+          "carefulSpeakerGuide": "i'm just GO-ing to / TOW-el DRY it / and CALL it a WET LOOK",
           "fastSpeechFeatures": [
-            "\"Going to\" reduces to gonna [ˈɡʌnə], marking the plan as breezy improvisation.",
-            "\"Dry it\" and \"call it\" link smoothly, their final consonants handing into the pronouns."
+            "\"going to\": reduced to \"gonna\" [ɡənə].",
+            "\"just going\": the t of \"just\" drops before g, [dʒəs].",
+            "\"dry it\": a [j] glide links the two words, [ˈdraɪjɪt].",
+            "\"call it a\": linked, with the t of \"it\" flapped before \"a\", giving \"CALL-i-duh\" [ˈkɔlɪɾə].",
+            "\"wet look\": the t is a glottal stop before l, [ˈwɛʔ ˈlʊk]."
           ],
-          "intonationAndChunking": "I'm just going to towel dry it / and call it a wet look ↘. Two thought groups joined by and; the second carries the punchline, with a flourish on WET LOOK.",
-          "keyDifference": "Careful delivery spells out going to and separates the two actions; fluent delivery collapses gonna and lets the sentence glide into its rebranding punchline."
+          "intonationAndChunking": "I'm just gonna TOWel DRY it ↗ / and CALL it a WET LOOK ↘ — the first group rises; the focus is on \"wet look\", delivered with a self-satisfied fall.",
+          "keyDifference": "Carefully, \"going to\" and \"call it a\" are fully articulated; fluently, they become \"gonna\" and \"CALL-i-duh\", and \"wet\" loses its released t."
         },
-        "naturalSpeechIpa": "/aɪm dʒʌst ˈɡʌnə ˈtaʊəl draɪ ɪt ənd kɔl ɪt ə wɛt lʊk/",
         "grammar": {
-          "structure": "Future-intention clause with coordinated verb phrases: subject I + 'm going to + [towel dry it] + and + [call it a wet look], sharing the single going to.",
+          "structure": "Main clause \"I'm just going to\" + two coordinated infinitive phrases: \"towel dry it\" and \"call it a wet look\" (verb + object + object complement).",
           "points": [
             {
-              "label": "Coordinated verbs under one going to",
-              "excerpt": "towel dry it and call it",
-              "explanation": "The second verb phrase omits a repeated going to because the coordinator and carries both actions under the first auxiliary. The plan is one package: dry it, then name it."
+              "label": "be going to + coordinated verbs",
+              "excerpt": "going to towel dry it and call it",
+              "explanation": "One \"going to\" governs both verbs, linked by \"and\"; \"just\" signals a minimal, easy plan."
             },
             {
-              "label": "call + object + noun complement",
+              "label": "Verb + object + object complement",
               "excerpt": "call it a wet look",
-              "explanation": "Call takes an object (it, the hair) and a noun-phrase complement naming what the object will be called. No to be is possible here — \"call it to be a wet look\" is ungrammatical — because call itself performs the naming."
+              "explanation": "\"Call\" takes an object (\"it\") and a noun phrase describing it (\"a wet look\"), like \"call him a genius\"; no \"as\" is used."
+            },
+            {
+              "label": "Compound verb",
+              "excerpt": "towel dry",
+              "explanation": "The noun \"towel\" specifies the method of drying; such compounds (blow-dry, air-dry) act as single verbs and take an object."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a young woman patting her wet hair with a towel and then posing with a sly, satisfied smile, presenting her flat wet hairstyle as if it were high fashion, medium shot, bright bathroom light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman in front of a bathroom mirror, hair wrapped in a towel turban with a few slick strands showing, striking a confident, playful model pose as if presenting a new style. Medium shot, soft warm vanity lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪm dʒəs ɡənə ˈtaʊəl ˈdraɪjɪt ən ˈkɔlɪɾə ˈwɛʔ ˈlʊk/"
       }
     }
   ]

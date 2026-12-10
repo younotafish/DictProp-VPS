@@ -14,7 +14,7 @@
       "text": "I can't believe I bought all this.",
       "sourceText": "I can't believe i bought all this",
       "speaker": "Betty",
-      "ipa": "/aɪ kænʔ bɪˈliv aɪ bɔɾ ɔl ðɪs/",
+      "ipa": "/aɪ ˈkænʔ bəˈliv aɪ ˈbɔɾ ɔl ˈðɪs/",
       "image": "rednote/betty-ep07/01.webp",
       "sourcePanels": [
         2,
@@ -22,186 +22,176 @@
       ],
       "focus": "can't believe",
       "analysis": {
-        "translation": "我简直不敢相信，我居然买了这一堆东西。",
+        "translation": "真不敢相信这些全是我买的。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the corrected sentence is completely natural present-day American English, the standard way to open a rueful monologue about your own shopping. One caption repair was needed: the burned-in caption's second half reads \"i bought all this\" with a lowercase i; the pronoun I is always capitalized in standard written English, and the analysis uses the corrected form.",
+          "status": "shared",
+          "explanation": "Yes — completely natural; \"I can't believe I ...\" is the everyday way to express shock or regret at your own actions, in American and other varieties.",
           "evidence": [
-            "\"can't believe\" + a full clause is the default American exclamation of shocked regret, far more common in speech than \"I cannot believe that...\"",
-            "\"all this\" treats the pile of purchases as one undifferentiated mass, exactly how Americans gesture at a heap of shopping",
-            "The past tense \"bought\" presents the spree as a finished, regrettable fact, which is the natural framing for buyer's-remorse talk"
+            "\"I can't believe\" expresses disbelief or dismay, not literal doubt; it is followed by a clause without \"that.\"",
+            "\"all this\" points to the pile of things in front of her without naming them, which is natural when the objects are visible.",
+            "Simple past \"bought\" refers to the completed shopping spree."
           ]
         },
         "terms": [
           {
             "term": "can't believe",
-            "chinese": "简直不敢相信（震惊/懊恼的开场）",
-            "ipa": "/kænt bɪˈliv/",
-            "originalMeaning": "Literally \"am unable to believe,\" but in conversation the literal disbelief has weakened into an intensifier: the speaker states a fact she fully believes and flags it as shocking, absurd, or regrettable. It is followed by a full clause (with that usually dropped) naming the shocking fact.",
+            "chinese": "真不敢相信",
+            "ipa": "/ˌkænt bɪˈliv/",
+            "originalMeaning": "Used to express shock, amazement, or regret about something that has really happened; here it shows dismay at how much she bought.",
             "synonyms": [
               "can't get over",
-              "can't wrap my head around",
-              "can hardly believe"
+              "it's unbelievable that"
             ],
             "antonyms": [
-              "saw it coming",
-              "fully expected"
+              "of course",
+              "no surprise"
             ],
             "examples": [
-              "I can't believe the airline lost both of our suitcases.",
-              "She can't believe she locked her keys in the car twice in one week."
+              "I can't believe it's already December.",
+              "She couldn't believe he remembered her birthday."
             ],
-            "historicalEvolution": "Believe descends from Old English belīefan, \"to have faith or confidence in.\" The exclamatory can't believe pattern is a much later conversational development: by the twentieth century it had become a routine spoken frame in which inability to believe is hyperbolic rather than literal."
+            "historicalEvolution": "A regular use of \"believe\" (Old English \"gelēfan\"); the weakened sense of surprise rather than literal disbelief is long established in conversation."
           },
           {
             "term": "all this",
-            "chinese": "这一堆（眼前的全部东西）",
-            "ipa": "/ɔl ðɪs/",
-            "originalMeaning": "The demonstrative this points at things physically present; all this gathers them into a single mass instead of counting items. Here it refers to the heap of delivery boxes at her feet, judged as one embarrassing whole.",
+            "chinese": "这么多东西；这一切",
+            "ipa": "/ˈɔl ˈðɪs/",
+            "originalMeaning": "A pronoun phrase meaning \"everything here,\" used for a visible collection of things or a whole situation; here it points to the pile of purchases.",
             "synonyms": [
-              "all this stuff",
-              "this whole pile",
-              "everything here"
+              "all of this",
+              "everything here",
+              "all this stuff"
             ],
             "antonyms": [
-              "just this one thing",
-              "almost nothing"
+              "none of this"
             ],
             "examples": [
-              "How did I end up with all this in my cart?",
-              "Take all this back to the storage room, please."
+              "Who's going to eat all this food?",
+              "I need a break from all this stress."
             ],
-            "historicalEvolution": "This comes from Old English þes, the near demonstrative. Using the singular this for a visible collection treated as a mass is an old and stable feature of English; all this as a rueful gesture toward clutter is a natural modern extension of it."
+            "historicalEvolution": "A regular combination of \"all\" and the demonstrative \"this\"; it is a compositional phrase."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ kænt bɪˈliv aɪ bɔt ɔl ðɪs/",
-          "fastIpa": "/aɪ kænʔ bɪˈliv aɪ bɔɾ ɔl ðɪs/",
-          "carefulSpeakerGuide": "I CAN'T be-LIEVE / I BOUGHT ALL this",
+          "slowIpa": "/aɪ ˈkænt bɪˈliv aɪ ˈbɔt ˈɔl ˈðɪs/",
+          "fastIpa": "/aɪ ˈkænʔ bəˈliv aɪ ˈbɔɾ ɔl ˈðɪs/",
+          "carefulSpeakerGuide": "i CAN'T be-LIEVE / i BOUGHT ALL THIS.",
           "fastSpeechFeatures": [
-            "The final /t/ of \"can't\" is glottalized to [ʔ] before the next consonant: can't [kænʔ].",
-            "\"bought all\" links across the word boundary and the /t/ surfaces as a flap [ɾ]: bought‿all [bɔɾ ɔl].",
-            "Both instances of \"I\" stay short and light; stress lands on BELIEVE and ALL."
+            "\"can't believe\": the /t/ becomes a glottal stop before /b/; stress and [æ] keep it distinct from \"can.\"",
+            "\"believe\": the first vowel reduces to [ə].",
+            "\"bought all\": the /t/ flaps before the vowel, [ˈbɔɾ ɔl]; many Americans say [bɑt] with the cot-caught merger."
           ],
-          "intonationAndChunking": "I can't believe / I bought all this ↘. Two thought groups with a micro-pause after \"believe\"; pitch peaks on ALL THIS, the visible evidence, then falls.",
-          "keyDifference": "Careful delivery releases both /t/ sounds and separates every word; fluent delivery glottalizes the first /t/, flaps the second into \"all,\" and compresses the two unstressed pronouns."
+          "intonationAndChunking": "I CAN'T beLIEVE ↗ / I bought ALL THIS ↘ — two thought groups; the focus is on \"all this.\"",
+          "keyDifference": "Carefully, \"bought\" ends in a clear /t/; fluently it flaps into \"all,\" and the stress peaks on \"ALL THIS.\""
         },
-        "naturalSpeechIpa": "/aɪ kænʔ bɪˈliv aɪ bɔɾ ɔl ðɪs/",
         "grammar": {
-          "structure": "Main clause \"I can't believe\" + a nominal that-clause \"I bought all this\" as its object, with the conjunction that omitted; the object clause is a complete subject-verb-object sentence of its own.",
+          "structure": "Main clause \"I can't believe\" + object content clause \"I bought all this\" with \"that\" omitted.",
           "points": [
             {
-              "label": "Omitted that in the object clause",
-              "excerpt": "I bought all this",
-              "explanation": "English routinely drops the conjunction that after verbs like believe, think, and know when the clause is short and clear: \"I can't believe (that) I bought all this.\" Keeping that would sound slightly more formal and emphatic; dropping it is the conversational default."
+              "label": "Content clause without that",
+              "excerpt": "can't believe I bought",
+              "explanation": "The clause \"I bought all this\" is the object of \"believe.\" \"That\" is usually left out after common verbs of thinking in speech."
             },
             {
-              "label": "can't + base verb",
-              "excerpt": "I can't believe",
-              "explanation": "Can't is the contracted negative of can plus the base verb believe. Here it does not report a real inability; it is a conventionalized frame of shocked disbelief, and the contraction (rather than cannot) marks the informal spoken register."
-            },
-            {
-              "label": "Singular this for a pile treated as a mass",
-              "excerpt": "all this",
-              "explanation": "She says all this, not all these, because the purchases are viewed as one heap rather than as individual items. These would itemize the boxes; this swallows them into a single regrettable mass, which is exactly the comic point."
+              "label": "Simple past",
+              "excerpt": "bought all this",
+              "explanation": "The simple past refers to the completed shopping. \"I've bought\" would also be possible but sounds more like news than shocked hindsight."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a young woman sitting on a living-room floor surrounded by a pile of unopened cardboard delivery boxes, holding up an extremely long paper shopping receipt with a stunned, disbelieving expression, medium shot, soft natural window light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 wide shot of a young woman standing in her apartment surrounded by stacks of opened delivery boxes and shopping bags, hands on her head in disbelief, holding a long paper receipt; bright natural daylight from a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈkænʔ bəˈliv aɪ ˈbɔɾ ɔl ˈðɪs/"
       }
     },
     {
       "id": "02",
       "text": "It was a total impulse buy.",
       "speaker": "Betty",
-      "ipa": "/ɪɾ wəz ə ˈtoʊɾəl ˈɪmpʌls baɪ/",
+      "ipa": "/ɪʔ wəz ə ˈtoʊɾəl ˈɪmpəls baɪ/",
       "image": "rednote/betty-ep07/02.webp",
       "sourcePanels": [
         4
       ],
       "focus": "impulse buy",
       "analysis": {
-        "translation": "这完全就是一次冲动消费。",
+        "translation": "完全是一时冲动买的。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is idiomatic American retail English. \"Impulse buy\" is the standard American term for an unplanned purchase (stores design checkout lanes around it), and total used as an intensifying adjective before a noun is everyday American colloquial style.",
+          "status": "shared",
+          "explanation": "Yes — natural everyday English; \"impulse buy\" is a standard term in American and British retail and conversation, and \"a total ...\" is a common casual intensifier.",
           "evidence": [
-            "\"Impulse buy\" (and the verb phrase \"buy on impulse\") is the fixed American term used by retailers, personal-finance writers, and shoppers alike",
-            "Intensifier \"total\" before a noun, as in \"a total disaster\" or \"a total impulse buy,\" is characteristic informal American usage",
-            "The past tense \"was\" delivers a verdict on a completed act, the natural way Americans sum up a purchase after the fact"
+            "\"impulse buy\" uses \"buy\" as a noun meaning a purchase, a standard everyday usage.",
+            "\"a total impulse buy\": \"total\" as an intensifier (complete, utter) is casual and very common in American speech.",
+            "\"It was\" treats the whole spree as one purchase decision, which is natural looking back."
           ]
         },
         "terms": [
           {
             "term": "impulse buy",
-            "chinese": "冲动消费（买下的东西）；冲动购买",
-            "ipa": "/ˈɪmpʌls baɪ/",
-            "originalMeaning": "A purchase made on sudden urge, without planning or comparison. Impulse is the sudden urge itself; as a noun phrase, an impulse buy names both the act and the item bought. The verb version is buy on impulse.",
+            "chinese": "冲动消费；一时冲动买的东西",
+            "ipa": "/ˈɪmpʌls ˌbaɪ/",
+            "originalMeaning": "A purchase made suddenly without planning, or the item bought that way; here it describes her shopping spree.",
             "synonyms": [
-              "spur-of-the-moment purchase",
-              "unplanned purchase",
-              "splurge"
+              "impulse purchase",
+              "spur-of-the-moment purchase"
             ],
             "antonyms": [
-              "planned purchase",
-              "carefully considered buy"
+              "planned purchase"
             ],
             "examples": [
-              "The scented candle by the register was a total impulse buy.",
-              "He put the kayak back, proud that he had resisted an impulse buy."
+              "The candy by the checkout is designed for impulse buys.",
+              "That kayak was an impulse buy, and I've used it once."
             ],
-            "historicalEvolution": "Impulse comes from Latin impulsus, \"a push or drive.\" Retail psychology adopted impulse buying as a technical term in the mid-twentieth century, when self-service stores began engineering checkout displays to trigger exactly this kind of unplanned purchase."
+            "historicalEvolution": "From the marketing term \"impulse buying,\" used in American retail from the mid-twentieth century; \"impulse buy\" as a noun followed."
           },
           {
             "term": "total",
-            "chinese": "彻头彻尾的，完全的（加强语气）",
+            "chinese": "完全的；十足的",
             "ipa": "/ˈtoʊtəl/",
-            "originalMeaning": "Beyond its counting sense (the total of a bill), total works as an intensifying adjective meaning complete or utter: a total stranger, a total mess. Here it certifies that the purchase was impulse through and through, with no planning mixed in.",
+            "originalMeaning": "Complete, absolute, used before a noun to intensify it; here it stresses that the purchase was purely impulsive.",
             "synonyms": [
               "complete",
               "utter",
               "absolute"
             ],
             "antonyms": [
-              "partial",
-              "half-hearted"
+              "partial"
             ],
             "examples": [
-              "The surprise party was a total success.",
-              "I made a total fool of myself at karaoke."
+              "The party was a total disaster.",
+              "He's a total stranger to me."
             ],
-            "historicalEvolution": "Total comes from Medieval Latin totalis, from totus, \"whole.\" The intensifier use grew out of phrases like total darkness and total loss, then spread in the twentieth century into casual American speech as a general-purpose amplifier."
+            "historicalEvolution": "From Latin \"totus,\" whole; its use as a casual intensifier before nouns (a total mess) is common in modern informal English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪt wʌz ə ˈtoʊtəl ˈɪmpʌls baɪ/",
-          "fastIpa": "/ɪɾ wəz ə ˈtoʊɾəl ˈɪmpʌls baɪ/",
-          "carefulSpeakerGuide": "It was a TO-tal IM-pulse BUY",
+          "slowIpa": "/ɪt wʌz ə ˈtoʊtəl ˈɪmpʌls ˌbaɪ/",
+          "fastIpa": "/ɪʔ wəz ə ˈtoʊɾəl ˈɪmpəls baɪ/",
+          "carefulSpeakerGuide": "it was a TO-tal IM-pulse buy.",
           "fastSpeechFeatures": [
-            "\"It was\" compresses to [ɪɾ wəz], the /t/ flapping into the weak was.",
-            "The /t/ in \"total\" flaps between vowels: [ˈtoʊɾəl].",
-            "The article \"a\" reduces to schwa [ə] and attaches to the following stressed phrase."
+            "\"It was\": the /t/ becomes a glottal stop and \"was\" weakens, [ɪʔ wəz].",
+            "\"total\": the middle /t/ is flapped, [ˈtoʊɾəl].",
+            "\"impulse buy\": compound-noun stress falls on \"IMpulse,\" not on \"buy.\""
           ],
-          "intonationAndChunking": "It was a total impulse buy ↘. One short thought group; the verdict stress falls on IM-pulse BUY, with total as a secondary peak before it.",
-          "keyDifference": "Careful delivery gives \"it\" and \"was\" full forms and a crisp /t/ in total; fluent delivery flaps both t's and shrinks the function words so the sentence rides on its three content peaks."
+          "intonationAndChunking": "It was a TOtal IMpulse buy ↘ — one thought group; the focus is on \"total\" and \"impulse.\"",
+          "keyDifference": "Carefully, \"It\" and \"total\" keep clear /t/ sounds; fluently they become a glottal stop and a flap, and the stress gathers on \"TOtal IMpulse.\""
         },
-        "naturalSpeechIpa": "/ɪɾ wəz ə ˈtoʊɾəl ˈɪmpʌls baɪ/",
         "grammar": {
-          "structure": "A single copular clause: subject It (referring back to the purchase just surveyed) + past-tense linking verb was + noun-phrase complement \"a total impulse buy,\" which classifies the event.",
+          "structure": "Main clause: subject \"It\" + linking verb \"was\" + noun phrase \"a total impulse buy.\"",
           "points": [
             {
-              "label": "Past-tense copula as a verdict",
-              "excerpt": "It was",
-              "explanation": "Was places the purchase in the finished past and frames the sentence as a judgment delivered after the fact. Is would describe a standing habit; was closes the case on this one spree."
+              "label": "Compound noun with buy as a noun",
+              "excerpt": "impulse buy",
+              "explanation": "\"Buy\" works as a noun meaning a purchase, and \"impulse\" modifies it. The compound takes stress on the first word."
             },
             {
-              "label": "Indefinite article with a classifying noun phrase",
+              "label": "Intensifying adjective",
               "excerpt": "a total impulse buy",
-              "explanation": "The article a plus adjective plus compound noun assigns the event to a category: one instance of the class \"impulse buys.\" The ordering total before impulse buy follows the English pattern of intensifier first, then the compound noun."
+              "explanation": "\"Total\" here does not mean a sum; it means \"complete,\" emphasizing the noun. It only works before nouns that can be judged as complete examples of something."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a young woman standing in a living room full of shopping bags and delivery boxes, holding up one small unneeded purchase and shaking her head at herself with a rueful smile, medium shot, natural indoor light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman sitting on her living-room floor among unopened boxes, holding up a quirky novelty gadget with a sheepish, guilty expression; soft natural daylight, warm tones. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪʔ wəz ə ˈtoʊɾəl ˈɪmpəls baɪ/"
       }
     },
     {
@@ -209,7 +199,7 @@
       "text": "I have severe buyer's remorse.",
       "sourceText": "i have severe buyer s remorse",
       "speaker": "Betty",
-      "ipa": "/aɪ həv sɪˈvɪr ˈbaɪərz rɪˈmɔrs/",
+      "ipa": "/aɪ hæv səˈvɪr ˈbaɪərz rəˈmɔrs/",
       "image": "rednote/betty-ep07/03.webp",
       "sourcePanels": [
         5,
@@ -217,93 +207,93 @@
       ],
       "focus": "buyer's remorse",
       "analysis": {
-        "translation": "我买完之后后悔得要命。",
+        "translation": "我现在买完后悔死了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — once the caption is repaired, this is a textbook American sentence: buyer's remorse is the fixed American name for post-purchase regret. The burned-in caption is defective in two ways: it begins with a lowercase \"i\" and truncates the possessive to \"buyer s,\" cutting the 's off mid-word. The corrected form restores the capital I and the possessive buyer's.",
+          "status": "shared",
+          "explanation": "Yes — natural, with a mock-medical tone; \"buyer's remorse\" is standard, though in casual speech Americans more often say \"I have major buyer's remorse\" or \"serious buyer's remorse.\"",
           "evidence": [
-            "\"Buyer's remorse\" is a set phrase in American English, used by realtors, car dealers, and retailers with a legally defined cooling-off sense in some sales contexts",
-            "\"Severe\" intensifies the remorse in a slightly mock-clinical way Americans use for comic self-diagnosis, like \"a severe case of the Mondays\"",
-            "The possessive \"buyer's\" (not \"buyers\") is the standard form: the remorse belongs to the individual buyer"
+            "\"buyer's remorse\" is the established term for regret after a purchase.",
+            "\"have\" + a condition (like \"have a headache\") makes the remorse sound like a symptom, a common humorous framing.",
+            "\"severe\" is a clinical intensifier; \"major\" or \"serious\" would be the more everyday choice, but \"severe\" works as playful exaggeration."
           ]
         },
         "terms": [
           {
             "term": "buyer's remorse",
-            "chinese": "买家懊悔；买完就后悔",
+            "chinese": "买后后悔",
             "ipa": "/ˈbaɪərz rɪˈmɔrs/",
-            "originalMeaning": "The regret a buyer feels after a purchase, especially an expensive or impulsive one, once the excitement fades and the cost sinks in. Remorse is stronger than regret: it carries self-blame, not just disappointment.",
+            "originalMeaning": "The regret or anxiety you feel after buying something, especially something expensive or unnecessary; here it names her regret over the spree.",
             "synonyms": [
               "post-purchase regret",
-              "shopper's regret"
+              "second thoughts"
             ],
             "antonyms": [
-              "buyer's satisfaction",
-              "zero regrets"
+              "satisfaction",
+              "no regrets"
             ],
             "examples": [
-              "A week after buying the sports car, he was deep in buyer's remorse.",
-              "The store's generous return policy takes the sting out of buyer's remorse."
+              "I had serious buyer's remorse after signing the car loan.",
+              "Most stores let you return things if buyer's remorse kicks in."
             ],
-            "historicalEvolution": "Remorse comes through Old French from Latin remordere, \"to bite again\" — regret pictured as something that keeps biting. The compound buyer's remorse spread in twentieth-century American sales and real-estate writing and is now the everyday label for the feeling."
+            "historicalEvolution": "Recorded in American English from the mid-twentieth century, especially in real estate and car sales; it is now general."
           },
           {
             "term": "severe",
-            "chinese": "严重的，厉害的",
-            "ipa": "/sɪˈvɪr/",
-            "originalMeaning": "Strict or harsh in its older sense; in modern use, intense or extreme in degree, of pain, weather, illness, or feelings. Here it upgrades ordinary regret to a near-medical condition, which is the joke.",
+            "chinese": "严重的",
+            "ipa": "/səˈvɪr/",
+            "originalMeaning": "Very serious or intense, usually used for bad conditions such as pain, weather, or illness; here it jokingly treats her regret as a medical condition.",
             "synonyms": [
+              "serious",
               "intense",
-              "acute",
-              "extreme"
+              "acute"
             ],
             "antonyms": [
               "mild",
               "slight"
             ],
             "examples": [
-              "She came down with a severe cold the day before her trip.",
-              "He felt severe embarrassment when the microphone stayed on."
+              "There's a severe storm warning for tonight.",
+              "He has a severe peanut allergy."
             ],
-            "historicalEvolution": "Severe comes from Latin severus, \"stern, strict.\" English first used it of stern people and discipline, then extended it to anything harsh in degree — storms, pain, and eventually comic self-diagnoses like this one."
+            "historicalEvolution": "From Latin \"severus,\" strict or serious, via French; the sense \"very bad or intense\" developed in English in the seventeenth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ hæv sɪˈvɪr ˈbaɪərz rɪˈmɔrs/",
-          "fastIpa": "/aɪ həv sɪˈvɪr ˈbaɪərz rɪˈmɔrs/",
-          "carefulSpeakerGuide": "I HAVE se-VERE BUY-er's re-MORSE",
+          "slowIpa": "/aɪ ˈhæv səˈvɪr ˈbaɪərz rɪˈmɔrs/",
+          "fastIpa": "/aɪ hæv səˈvɪr ˈbaɪərz rəˈmɔrs/",
+          "carefulSpeakerGuide": "i HAVE se-VERE / BUY-er's re-MORSE.",
           "fastSpeechFeatures": [
-            "\"Have\" weakens to [həv] in fluent delivery, its vowel reducing to schwa.",
-            "The possessive ending of \"buyer's\" links straight into \"remorse,\" so the phrase flows as one unit: [ˈbaɪərz rɪˈmɔrs].",
-            "Primary stress lands on MORSE, the emotional payload of the sentence."
+            "\"have\": as a main verb it keeps its full vowel [hæv], though it loses stress.",
+            "\"severe\": stress on the second syllable, [səˈvɪr].",
+            "\"buyer's remorse\": two strong beats, on \"BUY\" and \"MORSE\"; \"remorse\" begins with a reduced [rə]."
           ],
-          "intonationAndChunking": "I have severe buyer's remorse ↘. One thought group, rising slightly through \"severe buyer's\" and falling on \"remorse\" like a doctor delivering a diagnosis.",
-          "keyDifference": "Careful delivery pronounces \"have\" with a full [æ] and separates buyer's from remorse; fluent delivery weakens have and fuses the possessive phrase into a single rhythmic block."
+          "intonationAndChunking": "I have seVERE ↗ / buyer's reMORSE ↘ — two thought groups; the focus is on \"remorse.\"",
+          "keyDifference": "Carefully, \"have\" is stressed and \"remorse\" begins with [rɪ]; fluently \"have\" loses stress and the first syllable of \"remorse\" weakens to [rə]."
         },
-        "naturalSpeechIpa": "/aɪ həv sɪˈvɪr ˈbaɪərz rɪˈmɔrs/",
         "grammar": {
-          "structure": "Simple present-tense clause: subject I + verb have + noun-phrase object \"severe buyer's remorse,\" where the possessive buyer's modifies remorse and severe grades it.",
+          "structure": "Main clause: subject \"I\" + verb \"have\" + object noun phrase \"severe buyer's remorse.\"",
           "points": [
             {
-              "label": "Possessive 's marking whose remorse",
-              "excerpt": "buyer's remorse",
-              "explanation": "The apostrophe-s makes buyer possessive: the remorse that belongs to the buyer. This is precisely what the original caption broke, printing \"buyer s\" with the possessive ending severed. The plural-looking buyers' would mean the remorse of buyers in general, which is not the set phrase."
+              "label": "Have + condition",
+              "excerpt": "I have severe buyer's remorse",
+              "explanation": "\"Have\" is used for conditions and feelings treated like ailments. The simple present describes her current state; the progressive \"I'm having\" would also be natural and slightly more conversational."
             },
             {
-              "label": "have + abstract noun for a felt state",
-              "excerpt": "I have",
-              "explanation": "Have here means \"experience or suffer from,\" as in have a headache or have doubts. The present tense states her current condition rather than a past event, which keeps the regret live on screen."
+              "label": "Possessive compound, uncountable",
+              "excerpt": "buyer's remorse",
+              "explanation": "The possessive \"buyer's\" classifies the kind of remorse rather than naming a specific buyer. The phrase is uncountable, so it takes no article."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a young woman sitting among opened delivery boxes in a living room, pressing her palms to her cheeks with an expression of intense post-shopping regret, medium close-up, warm natural indoor light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young woman sitting on a couch, clutching a long shopping receipt to her chest with a pained, regretful face, shopping bags piled beside her; soft natural window light, muted tones. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ hæv səˈvɪr ˈbaɪərz rəˈmɔrs/"
       }
     },
     {
       "id": "04",
       "text": "I literally splurged on garbage.",
       "speaker": "Betty",
-      "ipa": "/aɪ ˈlɪɾərəli splɝdʒd ɑn ˈɡɑrbɪdʒ/",
+      "ipa": "/aɪ ˈlɪɾərəli ˈsplɜrdʒdɑn ˈgɑrbɪdʒ/",
       "image": "rednote/betty-ep07/04.webp",
       "sourcePanels": [
         8,
@@ -311,94 +301,114 @@
       ],
       "focus": "splurged on",
       "analysis": {
-        "translation": "我真的是把钱挥霍在一堆垃圾上了。",
+        "translation": "我真的是花大钱买了一堆垃圾。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — this is thoroughly colloquial American English. \"Splurge on\" is the everyday American verb for blowing money on something, and literally used as a pure intensifier (\"actually, in fact\") is a well-established feature of informal American speech, however much usage purists grumble about it.",
+          "explanation": "Yes — natural casual American English; \"garbage\" for worthless stuff is the American word, and \"literally\" as an emphatic intensifier is very common in informal speech.",
           "evidence": [
-            "\"Splurge on\" + object is the standard American way to describe indulgent spending, common in lifestyle and personal-finance writing",
-            "Intensifier \"literally\" meaning \"really, truly\" rather than \"in the literal sense\" is entrenched in American conversation",
-            "\"Garbage\" is the American word choice here; British English would more likely say \"rubbish\" or \"junk\" in this dismissive sense"
+            "\"garbage\" is the American choice; British speakers would more likely say \"rubbish.\"",
+            "\"literally\" here intensifies rather than meaning \"actually, word for word\"; it is common in casual speech though some editors object to it.",
+            "\"splurged on\" is the standard collocation for spending a lot on something indulgent."
           ]
         },
         "terms": [
           {
             "term": "splurge on",
-            "chinese": "挥霍钱买……；放纵地花钱在……上",
-            "ipa": "/splɝdʒ ɑn/",
-            "originalMeaning": "To spend a lot of money freely and self-indulgently on something, usually as a rare treat — or, as here, as a rueful confession. Splurge names the blowout itself; the preposition on introduces what the money went on.",
+            "chinese": "在……上挥霍；大手大脚买",
+            "ipa": "/ˈsplɜrdʒ ɑn/",
+            "originalMeaning": "To spend a lot of money freely on something you don't really need, usually as a treat; here she regrets spending big on worthless items.",
             "synonyms": [
               "blow money on",
-              "spend big on",
-              "go all out on"
+              "go overboard on",
+              "treat yourself to"
             ],
             "antonyms": [
-              "save up for",
-              "skimp on"
+              "save",
+              "skimp on",
+              "cut back on"
             ],
             "examples": [
-              "For their anniversary, they splurged on a beachfront hotel.",
-              "I splurged on concert tickets and ate instant noodles for a week."
+              "We splurged on a nice hotel for our anniversary.",
+              "I don't usually splurge on shoes, but these were perfect."
             ],
-            "historicalEvolution": "Splurge is an American coinage of the nineteenth century, probably blending splash and surge; it first meant a showy display and then settled into its modern spending sense. Splurge on remains the dominant collocation."
+            "historicalEvolution": "First recorded in American English in the early nineteenth century as a showy display; its origin is uncertain, possibly an expressive blend of words like \"splash\" and \"surge.\""
           },
           {
             "term": "literally",
-            "chinese": "真的是（口语强调，相当于 really/actually）",
+            "chinese": "真的；简直",
             "ipa": "/ˈlɪtərəli/",
-            "originalMeaning": "Its strict meaning is \"in the literal sense, exactly as the words say.\" In conversation it has also become an intensifier that insists on the force of what follows — here, that the splurging was real and total, not a figure of speech.",
+            "originalMeaning": "In a strict, exact sense; in informal speech, also used just for emphasis. Here it simply intensifies her complaint.",
             "synonyms": [
-              "really",
+              "seriously",
               "actually",
-              "truly"
+              "totally"
             ],
             "antonyms": [
-              "figuratively",
-              "sort of"
+              "figuratively"
             ],
             "examples": [
-              "I literally ran all the way to the station.",
-              "The puppy is literally the cutest thing I have ever seen."
+              "I literally just walked in the door.",
+              "That movie was literally three hours long."
             ],
-            "historicalEvolution": "Literally derives from Latin littera, \"letter,\" and originally meant \"letter by letter, exactly.\" The intensifier use is centuries old — it appears in classic novels — but it became a signature of casual American speech in the late twentieth century and remains a usage controversy."
+            "historicalEvolution": "From Latin \"littera,\" letter; it first meant \"according to the letter,\" and its emphatic use, recorded since the eighteenth century, has become very common in modern speech."
+          },
+          {
+            "term": "garbage",
+            "chinese": "垃圾；破烂货",
+            "ipa": "/ˈgɑrbɪdʒ/",
+            "originalMeaning": "Waste to be thrown away, and figuratively anything worthless or of very poor quality; here it describes the things she bought.",
+            "synonyms": [
+              "junk",
+              "trash",
+              "crap"
+            ],
+            "antonyms": [
+              "quality stuff",
+              "treasure"
+            ],
+            "examples": [
+              "Can you take the garbage out tonight?",
+              "That movie was total garbage."
+            ],
+            "historicalEvolution": "From Middle English, where it first meant animal entrails; the general sense of waste developed later and became the standard American word."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ ˈlɪtərəli splɝdʒd ɑn ˈɡɑrbɪdʒ/",
-          "fastIpa": "/aɪ ˈlɪɾərəli splɝdʒd ɑn ˈɡɑrbɪdʒ/",
-          "carefulSpeakerGuide": "I LIT-er-al-ly SPLURGED on GAR-bage",
+          "slowIpa": "/aɪ ˈlɪtərəli ˈsplɜrdʒd ɑn ˈgɑrbɪdʒ/",
+          "fastIpa": "/aɪ ˈlɪɾərəli ˈsplɜrdʒdɑn ˈgɑrbɪdʒ/",
+          "carefulSpeakerGuide": "i LIT-er-al-ly / SPLURGED on GAR-bage.",
           "fastSpeechFeatures": [
-            "The /t/ in \"literally\" flaps in fluent speech: [ˈlɪɾərəli], and the word often compresses toward three beats.",
-            "\"Splurged on\" links so the past-tense -ed and the preposition run together: [splɝdʒd ɑn].",
-            "The sentence's rhythmic peaks are LIT-, SPLURGED, and GAR-, with \"I\" and \"on\" reduced."
+            "\"literally\": the /t/ is flapped, [ˈlɪɾərəli]; some speakers shorten it to three syllables.",
+            "\"splurged on\": the final /d/ links straight into \"on,\" [ˈsplɜrdʒdɑn].",
+            "\"garbage\": the second syllable reduces to [bɪdʒ], with rhotic [ɑr] in the first."
           ],
-          "intonationAndChunking": "I literally splurged on garbage ↘. A single confessional thought group; pitch climbs on \"literally splurged\" and drops dismissively on \"garbage.\"",
-          "keyDifference": "Careful delivery spells out literally in four even syllables with a released /t/; fluent delivery flaps and compresses it, letting splurged on garbage carry the weight."
+          "intonationAndChunking": "I LITerally ↗ / SPLURGED on GARbage ↘ — two thought groups; the focus is on \"garbage.\"",
+          "keyDifference": "Carefully, \"literally\" has a clear /t/ and \"splurged\" ends before a break; fluently the /t/ flaps and \"splurged on\" runs together."
         },
-        "naturalSpeechIpa": "/aɪ ˈlɪɾərəli splɝdʒd ɑn ˈɡɑrbɪdʒ/",
         "grammar": {
-          "structure": "Simple past-tense clause: subject I + intensifier adverb literally + phrasal verb splurged on + object garbage. No subordinate clauses; the force comes from word choice, not syntax.",
+          "structure": "Main clause: subject \"I\" + adverb \"literally\" + simple past verb \"splurged\" + prepositional object \"on garbage.\"",
           "points": [
             {
-              "label": "Pre-verbal intensifier placement",
-              "excerpt": "literally splurged",
-              "explanation": "Literally sits directly before the verb it amplifies. Placing it at the end (\"I splurged on garbage, literally\") would sound like an afterthought; before the verb it works as part of the confession itself."
+              "label": "Verb + preposition",
+              "excerpt": "splurged on garbage",
+              "explanation": "\"Splurge\" takes \"on\" to name what the money went to. Without \"on,\" you'd need a different structure such as \"splurged $500.\""
             },
             {
-              "label": "splurge on as a prepositional verb",
-              "excerpt": "splurged on garbage",
-              "explanation": "Splurge needs the preposition on to take an object naming what the money went on; \"splurged garbage\" would be ungrammatical. The past tense splurged closes the spending off as a completed, regrettable act."
+              "label": "Uncountable noun",
+              "excerpt": "garbage",
+              "explanation": "\"Garbage\" is uncountable, so it has no article or plural; it covers the whole pile of items at once."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a young woman looking down in dismay at a spread of cheap, useless trinkets and opened packages on a coffee table, one hand on her forehead, medium shot, natural indoor light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman holding up a flimsy, cheap-looking plastic gadget with a disgusted look while kneeling among torn packaging and boxes on her apartment floor; bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈlɪɾərəli ˈsplɜrdʒdɑn ˈgɑrbɪdʒ/"
       }
     },
     {
       "id": "05",
       "text": "Wait, this might actually break the bank.",
       "speaker": "Betty",
-      "ipa": "/weɪt ðɪs maɪɾ ˈæktʃəli breɪk ðə bæŋk/",
+      "ipa": "/ˈweɪʔ | ðɪs maɪɾ ˈæktʃəli ˈbreɪk ðə ˈbæŋk/",
       "image": "rednote/betty-ep07/05.webp",
       "sourcePanels": [
         10,
@@ -406,87 +416,86 @@
       ],
       "focus": "break the bank",
       "analysis": {
-        "translation": "等等，这搞不好真的会让我破产。",
+        "translation": "等等，这下可能真要把我掏空了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural, idiomatic American English. \"Break the bank\" is the standard American idiom for costing so much it ruins you financially, and the sentence-opening \"Wait\" as a self-interruption is characteristic of American conversational monologue.",
+          "status": "shared",
+          "explanation": "Yes — natural everyday English; \"break the bank\" is a common idiom in American and British English, most often heard in the negative but fine in the positive.",
           "evidence": [
-            "\"Break the bank\" is a fixed idiom in American English, most often heard in the reassuring negative \"won't break the bank\"",
-            "Sentence-initial \"Wait\" used to brake and redirect one's own train of thought is typical American spoken style",
-            "\"Might actually\" — modal plus actually for dawning realization — is a very common American hedge-plus-alarm combination"
+            "\"break the bank\" means cost more than you can afford; it usually appears as \"won't break the bank,\" so the positive use sounds slightly emphatic.",
+            "\"might actually\" signals a realization: something she hadn't taken seriously turns out to be possible.",
+            "\"Wait,\" marks a sudden new thought."
           ]
         },
         "terms": [
           {
             "term": "break the bank",
-            "chinese": "贵到让人破产；花光老本",
-            "ipa": "/breɪk ðə bæŋk/",
-            "originalMeaning": "To cost so much that it exhausts someone's money. The image is of winning — or spending — more than the bank (originally a casino's reserve) can pay. In everyday use it is usually exaggerated: the speaker fears a serious financial hit, not literal bankruptcy.",
+            "chinese": "花光所有钱；超出承受能力",
+            "ipa": "/ˌbreɪk ðə ˈbæŋk/",
+            "originalMeaning": "To cost more than you can afford; here she realizes the spree may wreck her budget. Literally, in gambling, it meant winning all the money a casino had available.",
             "synonyms": [
               "cost a fortune",
-              "clean me out",
-              "wipe out my savings"
+              "blow the budget",
+              "cost an arm and a leg"
             ],
             "antonyms": [
-              "be a bargain",
-              "cost next to nothing"
+              "be affordable",
+              "be a bargain"
             ],
             "examples": [
-              "A decent espresso machine doesn't have to break the bank.",
-              "Replacing the roof nearly broke the bank, but it had to be done."
+              "A weekend camping trip won't break the bank.",
+              "Fixing the roof could really break the bank this year."
             ],
-            "historicalEvolution": "The phrase comes from gambling: in nineteenth-century casinos, to break the bank meant to win more than the house's table reserve held. It then generalized, first to any huge win, and later — especially in American usage — to any huge cost."
+            "historicalEvolution": "From gambling, where a player who won more than the house's funds was said to break the bank; the figurative sense about spending developed in the twentieth century."
           },
           {
             "term": "actually",
-            "chinese": "居然真的；实际上（表示意识到严重性）",
+            "chinese": "真的；其实",
             "ipa": "/ˈæktʃuəli/",
-            "originalMeaning": "In its basic sense, actually corrects or specifies what is true. Placed after a modal like might, it adds a note of dawning alarm: the bad outcome is not hypothetical hand-wringing but a real possibility she has just noticed.",
+            "originalMeaning": "In fact, often contrary to what was expected; here it marks her realization that the cost is a real problem.",
             "synonyms": [
               "really",
-              "genuinely",
-              "truly"
+              "in fact"
             ],
             "antonyms": [
-              "barely",
-              "not really"
+              "supposedly"
             ],
             "examples": [
-              "This rain might actually flood the basement.",
-              "I checked the price, and it might actually fit our budget."
+              "The test was actually easier than I expected.",
+              "Wait, is that actually your car?"
             ],
-            "historicalEvolution": "Actually comes from actual, from Late Latin actualis, \"pertaining to action.\" Middle English used it for \"in fact, in reality\"; the softening, realizing, and correcting uses all grew from that factual core."
+            "historicalEvolution": "From \"actual,\" from Latin \"actualis,\" relating to acts; the contrastive \"in fact\" sense is common in modern speech."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/weɪt ðɪs maɪt ˈæktʃuəli breɪk ðə bæŋk/",
-          "fastIpa": "/weɪt ðɪs maɪɾ ˈæktʃəli breɪk ðə bæŋk/",
-          "carefulSpeakerGuide": "WAIT / this might AC-tu-al-ly break the BANK",
+          "slowIpa": "/ˈweɪt | ðɪs ˈmaɪt ˈæktʃuəli ˈbreɪk ðə ˈbæŋk/",
+          "fastIpa": "/ˈweɪʔ | ðɪs maɪɾ ˈæktʃəli ˈbreɪk ðə ˈbæŋk/",
+          "carefulSpeakerGuide": "WAIT, / this MIGHT AC-tu-al-ly / BREAK the BANK.",
           "fastSpeechFeatures": [
-            "\"Might actually\" links and the /t/ flaps: [maɪɾ ˈæktʃəli].",
-            "\"Actually\" compresses from four syllables toward three in fluent speech.",
-            "\"The\" before \"bank\" reduces to a quick [ðə] attached to \"break.\""
+            "\"might actually\": the /t/ flaps before the vowel, [maɪɾ ˈæktʃəli].",
+            "\"actually\": often shrinks to three syllables, [ˈæktʃəli].",
+            "\"break the\": the /k/ is unreleased before \"the.\"",
+            "\"Wait\": final /t/ is a glottal stop before the pause."
           ],
-          "intonationAndChunking": "Wait / this might actually break the bank ↘. \"Wait\" is its own sharp thought group with a level, halting pitch; the main clause then rises through \"might actually\" and falls hard on \"bank.\"",
-          "keyDifference": "Careful delivery separates might and actually with a full /t/ and four-syllable actually; fluent delivery flaps the link and squeezes actually down, throwing all the weight onto break the bank."
+          "intonationAndChunking": "WAIT ↗ / this might ACtually ↗ / break the BANK ↘ — three thought groups; the focus is on \"bank.\"",
+          "keyDifference": "Carefully, \"might\" ends with a clear /t/ and \"actually\" has four syllables; fluently they blend into [maɪɾ ˈæktʃəli]."
         },
-        "naturalSpeechIpa": "/weɪt ðɪs maɪɾ ˈæktʃəli breɪk ðə bæŋk/",
         "grammar": {
-          "structure": "Discourse marker Wait + a single declarative clause: subject this + modal might + adverb actually + verb phrase break the bank, where the idiom functions as verb + object.",
+          "structure": "Discourse marker \"Wait,\" + main clause: subject \"this\" + modal \"might\" + adverb \"actually\" + verb phrase \"break the bank.\"",
           "points": [
             {
-              "label": "Modal might for a feared possibility",
-              "excerpt": "this might actually break the bank",
-              "explanation": "Might marks the outcome as possible, not certain — the fear is still forming. Will would sound like a prediction; might keeps it at the level of a dawning worry, and actually sharpens that worry from inside the modal phrase."
+              "label": "Modal of possibility",
+              "excerpt": "might actually break",
+              "explanation": "\"Might\" presents the outcome as a real possibility rather than a certainty. \"Actually\" sits between the modal and the verb and signals that this is more serious than she assumed."
             },
             {
-              "label": "Adverb between modal and main verb",
-              "excerpt": "might actually break",
-              "explanation": "English places short adverbs like actually, really, and just in the slot between the modal auxiliary and the main verb. Moving actually to the front (\"Actually, this might...\") would turn it into a correction of someone else rather than a self-directed alarm."
+              "label": "Idiom as verb phrase",
+              "excerpt": "break the bank",
+              "explanation": "The article \"the\" is fixed; \"break a bank\" or \"break my bank\" would sound wrong."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a young woman frozen mid-gesture with a worried expression, staring at a phone calculator and a stack of bills on a table, delivery boxes behind her, medium shot, natural indoor light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young woman sitting among shopping bags, staring wide-eyed at her banking app on her phone, one hand covering her mouth; soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈweɪʔ | ðɪs maɪɾ ˈæktʃəli ˈbreɪk ðə ˈbæŋk/"
       }
     },
     {
@@ -494,7 +503,7 @@
       "text": "How am I going to pay rent?",
       "sourceText": "How am i going to pay rent?",
       "speaker": "Betty",
-      "ipa": "/haʊ əm aɪ ˈɡʌnə peɪ rɛnt/",
+      "ipa": "/ˈhaʊ əm aɪ ˈgʌnə ˈpeɪ ˈrɛnt/",
       "image": "rednote/betty-ep07/06.webp",
       "sourcePanels": [
         12,
@@ -502,92 +511,88 @@
       ],
       "focus": "pay rent",
       "analysis": {
-        "translation": "我拿什么交房租啊？",
+        "translation": "我房租可怎么交啊？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the corrected sentence is natural American English, a rhetorical question Americans ask themselves when money gets tight. The burned-in caption writes \"How am i going\" with a lowercase i in the middle of the sentence; the pronoun I is always capitalized in standard written English, and the analysis uses the corrected form.",
+          "status": "shared",
+          "explanation": "Yes — natural everyday English; \"pay rent\" without an article is common in American speech, and \"How am I going to ...?\" is the standard way to voice worry.",
           "evidence": [
-            "\"How am I going to...?\" is the standard American frame for despairing over a near-future obligation",
-            "\"Pay rent\" with no article is the fixed American collocation for a tenant's monthly payment",
-            "The question is rhetorical rather than information-seeking, a common American monologue device for dramatizing a money problem"
+            "\"pay rent\" and \"pay the rent\" are both natural; the bare form treats rent as a general monthly obligation.",
+            "\"How am I going to ...?\" is a rhetorical question expressing panic, not a request for instructions.",
+            "In speech, \"going to\" here is usually \"gonna.\""
           ]
         },
         "terms": [
           {
             "term": "pay rent",
             "chinese": "交房租",
-            "ipa": "/peɪ rɛnt/",
-            "originalMeaning": "To make the regular payment for living in a rented home. Rent appears bare, with no article, because the phrase names the recurring obligation itself rather than one specific sum; the landlord's side of the same transaction is charge rent or collect rent.",
+            "ipa": "/ˌpeɪ ˈrɛnt/",
+            "originalMeaning": "To make the regular payment for living in a home you don't own; here it is the bill she now fears she can't cover.",
             "synonyms": [
               "make rent",
-              "cover the rent"
+              "cover rent"
             ],
             "antonyms": [
-              "collect rent",
-              "own outright"
+              "fall behind on rent"
             ],
             "examples": [
-              "His paycheck barely covers groceries after he pays rent.",
-              "They split the apartment three ways so everyone can pay rent on time."
+              "I pay rent on the first of every month.",
+              "He picked up extra shifts just to pay rent."
             ],
-            "historicalEvolution": "Rent comes from Old French rente, \"income, payment,\" from a Latin root meaning to give back. The bare-noun pattern in pay rent belongs to a family of institutional phrases (pay tax, pay tuition) where the noun names the obligation rather than a physical object."
+            "historicalEvolution": "\"Rent\" comes from Old French \"rente,\" income or payment; its use for a tenant's regular payment dates from Middle English."
           },
           {
-            "term": "be going to",
-            "chinese": "（在此）可怎么……（对近未来的无奈/打算）",
-            "ipa": "/bi ˈɡoʊɪŋ tu/",
-            "originalMeaning": "The standard near-future form: a present intention or an outcome already visibly on its way. Inside a how-question it stops being a plan and becomes a cry of helplessness — the speaker sees the deadline coming and no way to meet it.",
+            "term": "how am I going to",
+            "chinese": "我该怎么……啊",
+            "ipa": "/ˈhaʊ æm aɪ ˈgoʊɪŋ tu/",
+            "originalMeaning": "A rhetorical frame expressing worry about whether something is even possible; here it voices her panic about money.",
             "synonyms": [
-              "be supposed to",
-              "be about to"
+              "how will I ever",
+              "how on earth am I going to"
             ],
-            "antonyms": [
-              "have no intention of",
-              "be nowhere near"
-            ],
+            "antonyms": [],
             "examples": [
-              "How are we going to fit all of this in the car?",
-              "She's going to love the surprise party."
+              "How am I going to finish all this by Friday?",
+              "How am I going to tell my parents?"
             ],
-            "historicalEvolution": "Be going to grammaticalized from literal motion (going somewhere in order to do something) between the fifteenth and seventeenth centuries; by modern times the motion sense had faded, leaving a pure future marker that fluent speech reduces to gonna."
+            "historicalEvolution": "A regular question with \"be going to\" future; its use as a worried rhetorical formula is ordinary conversational English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/haʊ æm aɪ ˈɡoʊɪŋ tu peɪ rɛnt/",
-          "fastIpa": "/haʊ əm aɪ ˈɡʌnə peɪ rɛnt/",
-          "carefulSpeakerGuide": "HOW am I GO-ing to pay RENT",
+          "slowIpa": "/ˈhaʊ æm aɪ ˈgoʊɪŋ tu ˈpeɪ ˈrɛnt/",
+          "fastIpa": "/ˈhaʊ əm aɪ ˈgʌnə ˈpeɪ ˈrɛnt/",
+          "carefulSpeakerGuide": "HOW am i GO-ing to / PAY RENT?",
           "fastSpeechFeatures": [
-            "\"Going to\" reduces to the classic fluent form gonna [ˈɡʌnə].",
-            "\"Am\" weakens to [əm] and clings to \"how.\"",
-            "The final /t/ of \"rent\" is held and released sharply, giving the question its desperate snap."
+            "\"How am I\": \"am\" weakens to [əm] and the words run together, [ˈhaʊ əm aɪ].",
+            "\"going to\": reduces to \"gonna\" [ˈgʌnə] before the verb.",
+            "\"rent\": the final /t/ is often unreleased."
           ],
-          "intonationAndChunking": "How am I going to pay rent ↗. A rhetorical question, so the pitch rises and stays up rather than falling — she is appealing to the universe, not requesting information; focus falls on RENT.",
-          "keyDifference": "Careful delivery keeps \"going to\" in full and \"am\" with a clear [æ]; fluent delivery collapses going to into gonna and shrinks am, so the sentence is carried by HOW and RENT."
+          "intonationAndChunking": "HOW am I gonna PAY RENT ↘ — one thought group with a wh-question fall; the focus is on \"rent,\" with extra stress on \"how\" for panic.",
+          "keyDifference": "Carefully, every word of \"am I going to\" is pronounced; fluently it becomes [əm aɪ ˈgʌnə], and the stress rests on \"HOW\" and \"RENT.\""
         },
-        "naturalSpeechIpa": "/haʊ əm aɪ ˈɡʌnə peɪ rɛnt/",
         "grammar": {
-          "structure": "A wh-question: interrogative adverb How + inverted auxiliary am + subject I + going to + base verb pay + object rent. No answer is expected; the form stages a dilemma.",
+          "structure": "Wh-question: \"How\" + inverted auxiliary \"am\" + subject \"I\" + \"going to\" + verb phrase \"pay rent.\"",
           "points": [
             {
-              "label": "Subject–auxiliary inversion in questions",
-              "excerpt": "How am I going",
-              "explanation": "The auxiliary am moves in front of the subject I, the obligatory question order in English. The caption error corrected in this sentence sits inside this very span: the original wrote a lowercase \"i\" for the subject pronoun."
+              "label": "Wh-question with be going to",
+              "excerpt": "How am I going to",
+              "explanation": "The auxiliary \"am\" moves before the subject to form the question. \"Be going to\" frames a near-future necessity she can't see a way to meet."
             },
             {
-              "label": "Bare noun after pay",
+              "label": "Zero article",
               "excerpt": "pay rent",
-              "explanation": "Rent takes no article here because it names the recurring obligation, not a particular pile of money. \"Pay the rent\" is possible when one specific month's payment is in focus, but the bare form is the default collocation for the duty itself."
+              "explanation": "\"Rent\" without \"the\" treats it as a general recurring payment, the way people say \"pay tax\" or \"make rent.\" \"Pay the rent\" is equally correct and points to this month's specific bill."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a young woman sitting at a kitchen table with her head in her hands, staring at a laptop showing a bank balance beside a monthly budget notebook, medium shot, evening indoor light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman sitting on the floor of her apartment beside a pile of shopping boxes, staring anxiously at a calendar on her phone with a hand clutching her hair; soft overcast daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈhaʊ əm aɪ ˈgʌnə ˈpeɪ ˈrɛnt/"
       }
     },
     {
       "id": "07",
       "text": "Problem solved.",
       "speaker": "Betty",
-      "ipa": "/ˈprɑbləm sɑlvd/",
+      "ipa": "/ˈprɑbləm ˈsɑɫvd/",
       "image": "rednote/betty-ep07/07.webp",
       "sourcePanels": [
         16
@@ -596,71 +601,64 @@
       "analysis": {
         "translation": "问题解决了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — \"Problem solved\" is a fixed, breezy American wrap-up line, delivered with mock-finality after a fix is announced. Its clipped, verbless shape is the point: Americans use it as a verbal mic-drop, often with comic overconfidence, exactly as here — the \"solution\" is simply returning everything.",
+          "status": "shared",
+          "explanation": "Yes — a natural, very common catchphrase in American and other varieties, said with satisfaction when you hit on a fix.",
           "evidence": [
-            "The two-word formula is a stock American closing line in conversation, work chat, and comedy writing",
-            "Dropping the article and copula (\"The problem is solved\") is what gives it the brisk, case-closed tone",
-            "It frequently carries ironic confidence when the fix is obvious or drastic, which matches this context"
+            "\"Problem solved\" is a fixed expression that drops the article and \"is.\"",
+            "It is casual and slightly triumphant, fitting an announcement before she reveals her plan."
           ]
         },
         "terms": [
           {
             "term": "problem solved",
-            "chinese": "问题解决了；搞定",
-            "ipa": "/ˈprɑbləm sɑlvd/",
-            "originalMeaning": "A complete utterance built from a noun plus a past participle, announcing that a difficulty has been dealt with. It compresses \"the problem has been solved\" into a two-beat verdict and is often said with a flourish, sometimes ironically.",
+            "chinese": "问题解决；搞定",
+            "ipa": "/ˈprɑbləm ˈsɑlvd/",
+            "originalMeaning": "A fixed exclamation meaning \"that takes care of it,\" said when you've found a solution; here it announces her decision to return everything.",
             "synonyms": [
-              "all taken care of",
-              "done and done",
-              "sorted out"
+              "done",
+              "easy fix",
+              "there we go"
             ],
             "antonyms": [
-              "still stuck",
               "back to square one"
             ],
             "examples": [
-              "The printer jammed again — I cleared the tray and restarted it. Problem solved.",
-              "Forgot the meeting? Just move it to Friday. Problem solved."
+              "Can't decide? Get both flavors — problem solved.",
+              "The car wouldn't start, so I called a ride. Problem solved."
             ],
-            "historicalEvolution": "Solve comes from Latin solvere, \"to loosen or release,\" so a solved problem is literally one that has been untied. The clipped announcement problem solved is a modern conversational formula, part of a family of headline-style fragments (case closed, mission accomplished) used as punchlines."
+            "historicalEvolution": "A reduced form of \"the problem is solved\"; its use as a catchphrase is modern and has no single known origin."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈprɑbləm sɑlvd/",
-          "fastIpa": "/ˈprɑbləm sɑlvd/",
-          "carefulSpeakerGuide": "PROB-lem SOLVED",
+          "slowIpa": "/ˈprɑbləm ˈsɑlvd/",
+          "fastIpa": "/ˈprɑbləm ˈsɑɫvd/",
+          "carefulSpeakerGuide": "PROB-lem SOLVED.",
           "fastSpeechFeatures": [
-            "The final /d/ of \"solved\" is typically unreleased [d̚] at the pause, which gives the line its clipped finality.",
-            "Stress falls on both content peaks, PROB- and SOLVED, with nothing reduced between them."
+            "\"solved\": dark [ɫ] before /v/, with the final /d/ lightly voiced.",
+            "\"problem\": the second syllable reduces to [ləm]."
           ],
-          "intonationAndChunking": "Problem solved ↘. One compact thought group with a decisive fall — the pitch shape of a gavel coming down.",
-          "keyDifference": "There is almost no gap between careful and fluent delivery here; the phrase is already maximally compressed, and only the unreleased final /d/ marks the fluent version."
+          "intonationAndChunking": "PROBlem SOLVED ↘ — one thought group with a decisive fall; the focus is on \"solved.\"",
+          "keyDifference": "Very little reduction occurs; the difference is mostly in the darker /l/ and the confident falling tone on \"SOLVED.\""
         },
-        "naturalSpeechIpa": "/ˈprɑbləm sɑlvd/",
         "grammar": {
-          "structure": "An elliptical declarative: subject (the) problem + past participle solved, with the article and the copula (is/has been) omitted. The full form would be \"The problem is solved.\"",
+          "structure": "Verbless clause: noun \"Problem\" + past participle \"solved,\" with the article and verb omitted.",
           "points": [
             {
-              "label": "Copula and article ellipsis",
+              "label": "Ellipsis in a fixed expression",
               "excerpt": "Problem solved",
-              "explanation": "English allows this headline-style omission in punchy announcements: the listener effortlessly restores \"The problem is solved.\" Restoring the full form would sound like a status report; the fragment sounds like a triumph."
-            },
-            {
-              "label": "Past participle as a result state",
-              "excerpt": "solved",
-              "explanation": "Solved is the past participle of solve used adjectivally: it describes the problem's resulting state rather than narrating an action, which is why no agent (who solved it) is needed or wanted."
+              "explanation": "A shortened \"The problem is solved\": the article and \"is\" are dropped for a snappy announcement. The full sentence would sound flat and over-explained."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a young woman triumphantly hugging a large cardboard delivery box in a living room full of packages, chin raised with a satisfied, case-closed expression, medium shot, natural indoor light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman standing up among shopping boxes with a sudden confident grin, snapping her fingers, a roll of packing tape in her other hand; bright natural daylight in a small apartment. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈprɑbləm ˈsɑɫvd/"
       }
     },
     {
       "id": "08",
       "text": "I'm returning everything.",
       "speaker": "Betty",
-      "ipa": "/aɪm rɪˈtɝnɪŋ ˈɛvriθɪŋ/",
+      "ipa": "/əm rəˈtɜrnɪŋ ˈɛvriθɪŋ/",
       "image": "rednote/betty-ep07/08.webp",
       "sourcePanels": [
         18,
@@ -668,92 +666,68 @@
       ],
       "focus": "return",
       "analysis": {
-        "translation": "我要把东西全都退掉。",
+        "translation": "我要把东西全退了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural American English. In retail contexts, return is the ordinary American verb for taking merchandise back to the store, and the present progressive here announces a decision already made, a very American way to declare a plan with resolve.",
+          "status": "shared",
+          "explanation": "Yes — natural everyday English; \"return\" is the standard verb for taking purchases back to a store, and the present progressive announces a firm plan.",
           "evidence": [
-            "\"Return\" is the default verb on American receipts and return policies; \"take back\" is its informal twin",
-            "Present progressive for a settled immediate decision (\"I'm returning it tomorrow\") is standard American usage",
-            "\"Everything\" as the total object mirrors the earlier \"all this,\" a tidy American rhetorical pairing of totalizers"
+            "\"returning\" in shopping means taking items back for a refund; no \"back\" is needed.",
+            "The present progressive \"I'm returning\" signals a decision already made, sounding firmer than \"I'll return.\"",
+            "\"everything\" covers the whole haul in one word."
           ]
         },
         "terms": [
           {
             "term": "return",
-            "chinese": "退货；退回",
-            "ipa": "/rɪˈtɝn/",
-            "originalMeaning": "In shopping, to bring or send purchased merchandise back to the seller for a refund or exchange. The same verb covers returning library books, rental cars, and favors; the retail sense is defined by the store's return policy and a deadline, usually thirty or ninety days.",
+            "chinese": "退货；退还",
+            "ipa": "/rɪˈtɜrn/",
+            "originalMeaning": "To take or send something back, especially a purchase to a store for a refund; here she plans to undo the whole spree.",
             "synonyms": [
               "take back",
               "send back"
             ],
             "antonyms": [
               "keep",
-              "hold on to"
+              "buy"
             ],
             "examples": [
-              "You can return the shoes within sixty days if they don't fit.",
-              "She returned the blender because it leaked."
+              "I need to return these jeans; they're too tight.",
+              "You can return it within 30 days with the receipt."
             ],
-            "historicalEvolution": "Return comes from Old French retourner, \"to turn back.\" The commercial sense — goods turning back to the seller — grew with modern retail and its standardized return policies in the nineteenth and twentieth centuries."
-          },
-          {
-            "term": "everything",
-            "chinese": "所有东西，一件不留",
-            "ipa": "/ˈɛvriθɪŋ/",
-            "originalMeaning": "The totalizing pronoun: every thing, without exception. Where \"all this\" gestured at the pile, everything makes the sweep absolute — every box goes back, which is what makes the decision funny and final.",
-            "synonyms": [
-              "the whole lot",
-              "all of it"
-            ],
-            "antonyms": [
-              "nothing",
-              "just one thing"
-            ],
-            "examples": [
-              "After the breakup, he returned everything she had given him.",
-              "The store took back everything, no questions asked."
-            ],
-            "historicalEvolution": "Everything is a compound of every (Old English ǣfre ǣlc, \"ever each\") and thing. As a single pronoun it has long served English as the all-inclusive counterpart to nothing, and its rhetorical force here depends on that absoluteness."
+            "historicalEvolution": "From Old French \"retorner,\" to turn back; the retail sense of returning merchandise is a modern extension of \"give back.\""
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm rɪˈtɝnɪŋ ˈɛvriˌθɪŋ/",
-          "fastIpa": "/aɪm rɪˈtɝnɪŋ ˈɛvriθɪŋ/",
-          "carefulSpeakerGuide": "I'm re-TURN-ing EV-ery-thing",
+          "slowIpa": "/aɪm rɪˈtɜrnɪŋ ˈɛvriˌθɪŋ/",
+          "fastIpa": "/əm rəˈtɜrnɪŋ ˈɛvriθɪŋ/",
+          "carefulSpeakerGuide": "I'm re-TURN-ing / EV-ry-thing.",
           "fastSpeechFeatures": [
-            "\"Everything\" compresses in fluent speech, its middle vowel weakening: [ˈɛvriθɪŋ].",
-            "The r-colored vowel in \"returning\" [ɝ] stays fully rhotic, a General American signature.",
-            "\"I'm\" and \"returning\" link smoothly with no pause before the object."
+            "\"I'm\": weakens to [əm] before the verb.",
+            "\"returning\": the first vowel reduces to [ə], [rəˈtɜrnɪŋ].",
+            "\"everything\": three syllables, [ˈɛvriθɪŋ], not four."
           ],
-          "intonationAndChunking": "I'm returning everything ↘. One resolute thought group; pitch peaks on EV-erything, the total sweep, and falls firmly.",
-          "keyDifference": "Careful delivery gives everything four distinct syllables and a secondary stress at the end; fluent delivery squeezes it toward three beats and lets the falling intonation carry the determination."
+          "intonationAndChunking": "I'm reTURNing EVerything ↘ — one thought group; the focus is on \"everything.\"",
+          "keyDifference": "Carefully, \"I'm\" and \"re-\" keep full vowels; fluently both reduce, and the stress lands on \"TURN\" and \"EV.\""
         },
-        "naturalSpeechIpa": "/aɪm rɪˈtɝnɪŋ ˈɛvriθɪŋ/",
         "grammar": {
-          "structure": "Present-progressive clause: subject I + contracted auxiliary 'm + present participle returning + object everything. The progressive aspect encodes a decision already taken, not an action happening this second.",
+          "structure": "Main clause: subject \"I\" + present progressive \"'m returning\" + object \"everything.\"",
           "points": [
             {
-              "label": "Present progressive for a decided plan",
-              "excerpt": "I'm returning",
-              "explanation": "She is not returning anything at this moment — she is kneeling among boxes. The progressive here marks an arrangement already settled in her mind, the same use as \"I'm leaving tomorrow.\" The simple future \"I will return\" would sound more like a promise made on the spot."
-            },
-            {
-              "label": "Indefinite pronoun as object",
-              "excerpt": "everything",
-              "explanation": "Everything is a singular indefinite pronoun acting as the verb's object; it needs no noun after it and takes singular agreement when it is a subject. Its absoluteness is the joke: not some things, not most things — everything."
+              "label": "Present progressive for a future plan",
+              "excerpt": "I'm returning everything",
+              "explanation": "The present progressive presents a decision as already settled. \"I'll return everything\" would sound more like a decision made on the spot or a promise."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a young woman carrying a large cardboard box toward a front door, several more sealed delivery boxes lined up behind her ready to go back, determined expression, medium shot, natural indoor light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman taping up a stack of cardboard boxes on her apartment floor with a determined expression, return labels on the boxes; bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əm rəˈtɜrnɪŋ ˈɛvriθɪŋ/"
       }
     },
     {
       "id": "09",
       "text": "I'm not letting an impulse buy break the bank.",
       "speaker": "Betty",
-      "ipa": "/aɪm nɑt ˈlɛɾɪŋ ən ˈɪmpʌls baɪ breɪk ðə bæŋk/",
+      "ipa": "/əm ˈnɑʔ ˈlɛɾɪŋ ən ˈɪmpəls baɪ ˈbreɪk ðə ˈbæŋk/",
       "image": "rednote/betty-ep07/09.webp",
       "sourcePanels": [
         20,
@@ -761,68 +735,103 @@
       ],
       "focus": "let",
       "analysis": {
-        "translation": "我绝不会让一次冲动消费把我拖到破产。",
+        "translation": "我才不会让一时冲动的消费把我掏空。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural, forceful American English. The let-construction with a bare infinitive is how Americans phrase refusal to permit an outcome, and recycling the episode's two key phrases (impulse buy, break the bank) inside a vow is a tidy piece of American comic writing.",
+          "status": "shared",
+          "explanation": "Yes — natural everyday English; \"I'm not letting X do Y\" is a common way to state a firm resolution, and both idioms are used correctly.",
           "evidence": [
-            "\"Not letting X happen\" is the standard American frame for drawing a line, as in \"I'm not letting this ruin my weekend\"",
-            "The causative let + object + bare infinitive pattern is core everyday grammar, not a bookish construction",
-            "Repeating \"break the bank\" first as a fear and then as a vow mirrors a common American rhetorical callback"
+            "\"I'm not letting\" uses the present progressive to express determination, stronger than \"I won't let.\"",
+            "\"let + object + bare verb\" (\"let an impulse buy break\") is the correct causative pattern.",
+            "Combining \"impulse buy\" and \"break the bank\" is natural and recaps the episode's two key expressions."
           ]
         },
         "terms": [
           {
-            "term": "let",
-            "chinese": "让（允许、使……发生）",
-            "ipa": "/lɛt/",
-            "originalMeaning": "To allow or permit something to happen. In the pattern let + person/thing + bare verb, the subject grants or withholds permission for an event; negated, it becomes a vow of prevention — she is refusing the purchase any power over her finances.",
+            "term": "not let something do something",
+            "chinese": "不让……做……",
+            "ipa": "/ˌnɑt ˈlɛt/",
+            "originalMeaning": "To refuse to allow something to happen or someone to do something; here she refuses to let a careless purchase ruin her finances.",
             "synonyms": [
-              "allow",
-              "permit",
-              "stand for"
+              "not allow",
+              "refuse to let"
             ],
             "antonyms": [
-              "prevent",
-              "stop",
-              "forbid"
+              "allow",
+              "let"
             ],
             "examples": [
-              "Don't let one bad meeting ruin your whole day.",
-              "She refused to let the injury end her season."
+              "I'm not letting one bad day ruin my whole week.",
+              "Don't let him talk you into it."
             ],
-            "historicalEvolution": "Let comes from Old English lǣtan, \"to allow, leave, or cause.\" Its permissive sense is ancient, and the modern construction with a bare infinitive (let him go, let it break) has been stable for centuries."
+            "historicalEvolution": "\"Let\" comes from Old English \"lǣtan,\" to allow or leave; the causative \"let someone do\" pattern is ancient."
+          },
+          {
+            "term": "impulse buy",
+            "chinese": "冲动消费",
+            "ipa": "/ˈɪmpʌls ˌbaɪ/",
+            "originalMeaning": "An unplanned purchase made on a sudden urge; here it stands for her spree as a whole.",
+            "synonyms": [
+              "impulse purchase",
+              "spur-of-the-moment purchase"
+            ],
+            "antonyms": [
+              "planned purchase"
+            ],
+            "examples": [
+              "Those scented candles were an impulse buy at the checkout.",
+              "I try to wait 24 hours before any impulse buy over $50."
+            ],
+            "historicalEvolution": "From American retail's \"impulse buying\" in the mid-twentieth century; \"impulse buy\" as a noun followed."
+          },
+          {
+            "term": "break the bank",
+            "chinese": "超出承受能力；让人破产",
+            "ipa": "/ˌbreɪk ðə ˈbæŋk/",
+            "originalMeaning": "To cost more than you can afford; here she vows not to let that happen. It originally meant winning all of a casino's money.",
+            "synonyms": [
+              "blow the budget",
+              "cost a fortune"
+            ],
+            "antonyms": [
+              "stay on budget"
+            ],
+            "examples": [
+              "A good winter coat doesn't have to break the bank.",
+              "We found a wedding venue that didn't break the bank."
+            ],
+            "historicalEvolution": "From gambling, where winning more than the house could pay was \"breaking the bank\"; the spending sense developed in the twentieth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm nɑt ˈlɛtɪŋ ən ˈɪmpʌls baɪ breɪk ðə bæŋk/",
-          "fastIpa": "/aɪm nɑt ˈlɛɾɪŋ ən ˈɪmpʌls baɪ breɪk ðə bæŋk/",
-          "carefulSpeakerGuide": "I'm NOT LET-ting an IM-pulse BUY break the BANK",
+          "slowIpa": "/aɪm ˈnɑt ˈlɛtɪŋ ən ˈɪmpʌls ˌbaɪ ˈbreɪk ðə ˈbæŋk/",
+          "fastIpa": "/əm ˈnɑʔ ˈlɛɾɪŋ ən ˈɪmpəls baɪ ˈbreɪk ðə ˈbæŋk/",
+          "carefulSpeakerGuide": "I'm NOT LET-ting / an IM-pulse buy / BREAK the BANK.",
           "fastSpeechFeatures": [
-            "The /t/ in \"letting\" flaps between vowels: [ˈlɛɾɪŋ].",
-            "\"An\" reduces to [ən] and attaches to \"impulse.\"",
-            "\"Not\" keeps a full, unreleased [t̚] to carry the refusal's force."
+            "\"not letting\": the /t/ of \"not\" is a glottal stop before /l/, [nɑʔ].",
+            "\"letting\": the middle /t/ is flapped, [ˈlɛɾɪŋ].",
+            "\"an\": weak form [ən], linking into \"impulse.\"",
+            "\"impulse buy\": compound stress on \"IM.\""
           ],
-          "intonationAndChunking": "I'm not letting an impulse buy / break the bank ↘. Two thought groups: the refusal builds through \"impulse buy,\" then the feared outcome lands with a hard fall on \"bank.\"",
-          "keyDifference": "Careful delivery releases the /t/ in letting and separates each word; fluent delivery flaps letting and compresses the articles, while not stays heavy and deliberate."
+          "intonationAndChunking": "I'm NOT letting ↗ / an IMpulse buy ↗ / break the BANK ↘ — three thought groups; contrastive stress on \"not,\" final focus on \"bank.\"",
+          "keyDifference": "Carefully, \"not\" and \"letting\" keep clear /t/ sounds; fluently they become a glottal stop and a flap, and \"NOT\" carries strong emphasis."
         },
-        "naturalSpeechIpa": "/aɪm nɑt ˈlɛɾɪŋ ən ˈɪmpʌls baɪ breɪk ðə bæŋk/",
         "grammar": {
-          "structure": "Negative present-progressive clause containing a causative complement: subject I + 'm not letting + object \"an impulse buy\" + bare infinitive verb phrase \"break the bank.\"",
+          "structure": "Main clause: subject \"I\" + negative present progressive \"'m not letting\" + object \"an impulse buy\" + bare infinitive phrase \"break the bank.\"",
           "points": [
             {
-              "label": "let + object + bare infinitive",
-              "excerpt": "letting an impulse buy break the bank",
-              "explanation": "After let, the following verb appears without to: let it break, not \"let it to break.\" The object (an impulse buy) is the thing being permitted or, here, refused permission, and break the bank is what it would do."
+              "label": "Present progressive for determination",
+              "excerpt": "I'm not letting",
+              "explanation": "The negative progressive expresses a firm resolve about what she will and won't allow. It sounds more emphatic than \"I won't let.\""
             },
             {
-              "label": "Negative progressive as a vow",
-              "excerpt": "I'm not letting",
-              "explanation": "The present progressive under negation expresses a standing refusal in force right now — stronger and more personal than \"I won't let,\" which can sound like a one-time promise. It presents self-control as an ongoing action she is performing."
+              "label": "Causative let + object + bare infinitive",
+              "excerpt": "letting an impulse buy break the bank",
+              "explanation": "\"Let\" takes an object followed by a bare infinitive with no \"to\": \"let it break,\" never \"let it to break.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a young woman sealing the last of several delivery boxes with packing tape, jaw set with determination, wallet safely tucked away on a shelf behind her, medium shot, natural indoor light. No text, captions, logos, or watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman stacking sealed return boxes by her apartment door, standing tall with arms crossed and a resolute smile; bright natural daylight from a nearby window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əm ˈnɑʔ ˈlɛɾɪŋ ən ˈɪmpəls baɪ ˈbreɪk ðə ˈbæŋk/"
       }
     }
   ]

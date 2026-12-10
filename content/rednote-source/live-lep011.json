@@ -13,70 +13,77 @@
       "id": "01",
       "text": "Our chair's coming.",
       "speaker": "男友",
-      "ipa": "/aʊɚ tʃɛrz ˈkʌmɪŋ/",
+      "ipa": "/ɑr ˈtʃɛrz ˈkʌmɪn/",
       "image": "rednote/live-lep011/01.webp",
       "sourcePanels": [
         2
       ],
       "focus": "chair",
       "analysis": {
-        "translation": "我们的缆车来了。",
+        "translation": "我们的缆车椅子过来了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — at American ski resorts the chairlift seat is simply 'the chair', and riders announce its arrival exactly like this.",
+          "status": "shared",
+          "explanation": "Yes — natural, casual skier talk anywhere English is spoken; nothing in it is distinctively American.",
           "evidence": [
-            "'Chair' is skiers' shorthand for a chairlift seat.",
-            "The present continuous marks something arriving right now."
+            "“chair” is the normal short word skiers use for one seat unit of a chairlift; “our chair” means the one we are about to board.",
+            "“chair's coming” uses the contracted “’s” for “is”, the usual spoken form.",
+            "The present progressive “is coming” for something moving toward you is standard in every variety."
           ]
         },
         "terms": [
           {
             "term": "chair",
-            "chinese": "（滑雪）缆车座椅",
+            "chinese": "缆车座椅",
             "ipa": "/tʃɛr/",
-            "originalMeaning": "Short for a chairlift seat. Their two-person chair is swinging around toward the loading area.",
+            "originalMeaning": "In skiing, one seat (or bench) on a chairlift; here, the next empty chair that the couple will sit on.",
             "synonyms": [
               "chairlift seat",
               "lift chair"
             ],
             "antonyms": [],
             "examples": [
-              "Our chair is next.",
-              "Grab the chair as it comes around."
+              "We waited at the line and let the next chair scoop us up.",
+              "The wind was so strong that the chairs were swinging on the cable."
             ],
-            "historicalEvolution": "Shortened from 'chairlift', the lift system named for its chair-like seats, in use at ski areas since the 1930s."
+            "historicalEvolution": "Chair goes back through Old French chaiere to Latin cathedra, seat; the ski sense followed the invention of the chairlift in the United States in the 1930s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aʊɚ tʃɛrz ˈkʌmɪŋ/",
-          "fastIpa": "/aʊɚ tʃɛrz ˈkʌmɪŋ/",
-          "carefulSpeakerGuide": "our CHAIR'S COM-ing",
+          "slowIpa": "/ˈaʊɚ ˈtʃɛrz ˈkʌmɪŋ/",
+          "fastIpa": "/ɑr ˈtʃɛrz ˈkʌmɪn/",
+          "carefulSpeakerGuide": "our CHAIR'S / COM-ing",
           "fastSpeechFeatures": [
-            "'chair's' contracts 'chair is' into one beat /tʃɛrz/.",
-            "Stress peaks on 'coming', the arrival itself."
+            "“Our”: the two-syllable [ˈaʊɚ] shrinks to a single syllable [ɑr], very common in casual American speech.",
+            "“chair's”: the contraction gives one syllable [tʃɛrz], with the /z/ running straight into “coming”.",
+            "“coming”: casual -ing as [ɪn]."
           ],
-          "intonationAndChunking": "Our chair's COMING ↘ — a brisk announcement as the chair arrives.",
-          "keyDifference": "Careful and fluent forms match; the contraction is standard in both."
+          "intonationAndChunking": "Our CHAIR'S coming ↘ — one thought group with a fall; the focus is on CHAIR.",
+          "keyDifference": "Careful speech gives “our” two syllables and ends “coming” with [ŋ]; fluent speech says [ɑr] and [ˈkʌmɪn]."
         },
-        "naturalSpeechIpa": "/aʊɚ tʃɛrz ˈkʌmɪŋ/",
         "grammar": {
-          "structure": "One clause: possessive subject 'Our chair' + contracted ''s' (= is) + present participle 'coming'.",
+          "structure": "Single main clause: subject “Our chair” + contracted auxiliary “’s” + present participle “coming”.",
           "points": [
             {
-              "label": "Present continuous for arrival",
+              "label": "Present progressive for an approaching event",
               "excerpt": "chair's coming",
-              "explanation": "The continuous presents the chair's approach as in progress and imminent — the signal to get ready."
+              "explanation": "“Is coming” describes the chair moving toward them right now, so they must get ready; the simple present “comes” would sound like a timetable fact, not a live warning."
+            },
+            {
+              "label": "Contraction of is",
+              "excerpt": "chair's",
+              "explanation": "The noun + ’s here is “chair is”, not a possessive; contracting after a noun is normal in speech."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a couple at a ski lift loading area watching their chairlift seat swing around toward them, snowy mountain, bright winter daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot from behind a young couple in ski gear standing at the loading line of a ski chairlift, the man turning to the woman and pointing as an empty chair swings around the bullwheel toward them; snowy mountain, bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɑr ˈtʃɛrz ˈkʌmɪn/"
       }
     },
     {
       "id": "02",
       "text": "Let's go!",
       "speaker": "男友",
-      "ipa": "/lɛts ɡoʊ/",
+      "ipa": "/lɛtsˈɡoʊ/",
       "image": "rednote/live-lep011/02.webp",
       "sourcePanels": [
         3
@@ -85,65 +92,64 @@
       "analysis": {
         "translation": "走吧！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Let's go!' is the universal American departure cry, brisk and encouraging.",
+          "status": "shared",
+          "explanation": "Yes — a universal, natural way to urge someone to move now.",
           "evidence": [
-            "It urges joint immediate movement.",
-            "The exclamation gives it energy rather than impatience here."
+            "“Let's go” is the standard first-person plural invitation to start moving.",
+            "With an exclamation it signals urgency, here because the chair is arriving."
           ]
         },
         "terms": [
           {
             "term": "let's go",
-            "chinese": "走吧；出发",
-            "ipa": "/lɛts ɡoʊ/",
-            "originalMeaning": "The rallying call to start moving together. He says it as their chair arrives.",
+            "chinese": "走吧；我们走",
+            "ipa": "/ˌlɛts ˈɡoʊ/",
+            "originalMeaning": "A call to start moving or begin something together right away; here, urging his girlfriend to step up and board.",
             "synonyms": [
               "come on",
-              "let's move",
-              "here we go"
+              "here we go",
+              "let's move"
             ],
             "antonyms": [
               "wait",
               "hold on"
             ],
             "examples": [
-              "The lift is here — let's go!",
-              "Let's go, we're late."
+              "The movie starts in ten minutes, so let's go.",
+              "Shoes on, everybody — let's go!"
             ],
-            "historicalEvolution": "From 'let us go'; the rallying suggestion use has been standard for centuries."
+            "historicalEvolution": "Let's is a contraction of let us, used since Early Modern English for suggestions that include the speaker."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/lɛts ɡoʊ/",
-          "fastIpa": "/lɛts ɡoʊ/",
-          "carefulSpeakerGuide": "let's GO!",
+          "slowIpa": "/ˈlɛts ˈɡoʊ/",
+          "fastIpa": "/lɛtsˈɡoʊ/",
+          "carefulSpeakerGuide": "let's GO",
           "fastSpeechFeatures": [
-            "One urgent beat, stress on 'go'.",
-            "A rising-falling pitch makes it an invitation, not an order."
+            "“Let's go”: the /ts/ cluster runs straight into /ɡ/ with no gap, so the phrase sounds like one word [lɛtsˈɡoʊ]."
           ],
-          "intonationAndChunking": "Let's GO! ↗↘ — a bright call to move.",
-          "keyDifference": "Careful and fluent forms are identical; energy comes from pitch."
+          "intonationAndChunking": "Let's GO! ↘ — one group, energetic fall on GO.",
+          "keyDifference": "Careful speech gives both words weight; fluent speech weakens “let's” and drives the stress onto GO."
         },
-        "naturalSpeechIpa": "/lɛts ɡoʊ/",
         "grammar": {
-          "structure": "A hortative imperative: 'Let's' + 'go' as a complete turn.",
+          "structure": "First-person plural imperative: “Let's” (let us) + bare infinitive “go”.",
           "points": [
             {
-              "label": "Hortative 'let's'",
+              "label": "Let's + bare infinitive",
               "excerpt": "Let's go",
-              "explanation": "'Let's' includes the speaker in the action, so the command lands as shared momentum."
+              "explanation": "“Let's” makes a suggestion or command that includes the speaker; the verb after it is the bare infinitive, never “to go”."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a skier stepping forward eagerly as the chairlift arrives, gesturing for his partner to follow, snowy loading area, bright daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a ski chairlift loading area: a young man in a ski jacket and goggles eagerly gestures forward to his girlfriend as an empty chair approaches behind them, other skiers queuing in the background; crisp sunny winter light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/lɛtsˈɡoʊ/"
       }
     },
     {
       "id": "03",
       "text": "Hang on.",
       "speaker": "女主",
-      "ipa": "/hæŋ ɑn/",
+      "ipa": "/hæˈŋɑn/",
       "image": "rednote/live-lep011/03.webp",
       "sourcePanels": [
         5
@@ -152,65 +158,64 @@
       "analysis": {
         "translation": "等一下。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Hang on' is the friendly American way to ask for a pause, softer than 'Wait!' and warmer than 'Hold on a moment'.",
+          "status": "shared",
+          "explanation": "Yes — a very common, natural way to ask someone to wait, used across all varieties of English.",
           "evidence": [
-            "It asks the other person to pause without sounding rude.",
-            "Skiers and shoppers alike use it dozens of times a day."
+            "“Hang on” is informal and a little softer than a bare “Wait!”.",
+            "Americans also commonly say “Hold on” or “Wait a sec” in the same spot."
           ]
         },
         "terms": [
           {
             "term": "hang on",
-            "chinese": "等一下；稍等",
-            "ipa": "/hæŋ ɑn/",
-            "originalMeaning": "Wait a moment. She stops her boyfriend because she is not ready to board.",
+            "chinese": "等一下",
+            "ipa": "/ˌhæŋ ˈɑn/",
+            "originalMeaning": "Informal: wait for a short time; here, she stops her boyfriend from rushing her onto the lift. Literally, to hold tightly to something.",
             "synonyms": [
               "hold on",
-              "wait a moment",
-              "one second"
+              "wait a sec",
+              "just a minute"
             ],
             "antonyms": [
-              "let's go",
+              "go ahead",
               "hurry up"
             ],
             "examples": [
-              "Hang on, I need my gloves.",
-              "Hang on a second, let me think."
+              "Hang on, I think I left my keys in the car.",
+              "Can you hang on for two minutes while I finish this email?"
             ],
-            "historicalEvolution": "From physically holding on; the 'wait' sense developed in the 19th century."
+            "historicalEvolution": "Hang on first meant to cling or hold fast; the sense of waiting, as if holding the line, became common in the twentieth century, especially on the telephone."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/hæŋ ɑn/",
-          "fastIpa": "/hæŋ ɑn/",
-          "carefulSpeakerGuide": "HANG on",
+          "slowIpa": "/ˈhæŋ ˈɑn/",
+          "fastIpa": "/hæˈŋɑn/",
+          "carefulSpeakerGuide": "hang ON",
           "fastSpeechFeatures": [
-            "Stress on 'hang'; the phrase is one firm beat.",
-            "A level pitch asks for patience without pleading."
+            "“Hang on”: the final /ŋ/ links into the vowel of “on”, so it sounds like [hæˈŋɑn]."
           ],
-          "intonationAndChunking": "HANG on ↘ — a short, calm stop signal.",
-          "keyDifference": "Careful and fluent forms match; firmness is in the stress."
+          "intonationAndChunking": "Hang ON ↘ — a short falling command; focus on ON.",
+          "keyDifference": "Careful speech separates the two words; fluent speech links them into one unit with stress on “on”."
         },
-        "naturalSpeechIpa": "/hæŋ ɑn/",
         "grammar": {
-          "structure": "An imperative phrasal verb functioning as a complete turn.",
+          "structure": "Imperative phrasal verb with no object: “Hang on”.",
           "points": [
             {
-              "label": "Phrasal imperative",
+              "label": "Imperative of an intransitive phrasal verb",
               "excerpt": "Hang on",
-              "explanation": "The bare phrasal verb works as a full instruction; no subject is needed in imperatives."
+              "explanation": "The bare verb with no subject gives a direct request; as with most phrasal verbs, the particle “on” carries the stress."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a woman skier holding up a hand to pause her partner at a chairlift entrance, adjusting her gear, snowy daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a ski lift loading line: a young woman in ski gear holds up one gloved hand to stop her boyfriend while fumbling with her ski poles, her face anxious; snowy resort, bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hæˈŋɑn/"
       }
     },
     {
       "id": "04",
       "text": "I'm not ready to load yet.",
       "speaker": "女主",
-      "ipa": "/aɪm nɑt ˈrɛdi tə loʊd jɛt/",
+      "ipa": "/aɪm ˈnɑʔ ˈrɛɾi ɾə ˈloʊd jɛt/",
       "image": "rednote/live-lep011/04.webp",
       "sourcePanels": [
         6
@@ -219,88 +224,71 @@
       "analysis": {
         "translation": "我还没准备好上缆车。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — at ski lifts and airports alike, American English uses 'load' for boarding; lift operators announce 'loading' all day.",
+          "status": "shared",
+          "explanation": "Yes — natural ski-resort English. “Load” is the lift industry's word for getting on; casual skiers more often say “get on (the lift)”, but “load” is widely understood at American resorts.",
           "evidence": [
-            "'load' is the operator's own verb for getting onto the lift.",
-            "'not ... yet' is the standard way to say more time is needed."
+            "“load” used intransitively for boarding a chairlift comes from lift-operator and signage language (“Prepare to load”).",
+            "“not ready to … yet” is the ordinary way to say you need more time.",
+            "A more everyday version is “I'm not ready to get on yet.”"
           ]
         },
         "terms": [
           {
             "term": "load",
-            "chinese": "上（缆车/车）",
+            "chinese": "上（缆车）",
             "ipa": "/loʊd/",
-            "originalMeaning": "To board a lift or vehicle; ski areas call the boarding spot the loading area. She is not ready to get on the chair.",
+            "originalMeaning": "To board a ski lift or other ride at the loading point; here, to sit down on the moving chair. In general use, to put cargo or people into a vehicle.",
             "synonyms": [
-              "board",
-              "get on"
+              "get on",
+              "board"
             ],
             "antonyms": [
               "unload",
               "get off"
             ],
             "examples": [
-              "Wait for the signal to load.",
-              "Passengers are loading now."
+              "Wait for the chair to pass, then move up to the line and get ready to load.",
+              "Snowboarders usually load with their back foot out of the binding."
             ],
-            "historicalEvolution": "From Old English hladan/hlæst, 'a burden'; the boarding sense comes from treating passengers as what a vehicle takes on."
-          },
-          {
-            "term": "yet",
-            "chinese": "（否定句中）还（没）",
-            "ipa": "/jɛt/",
-            "originalMeaning": "Up to now. In negatives, 'yet' says the expected thing has not happened but still will.",
-            "synonyms": [
-              "so far",
-              "up to now"
-            ],
-            "antonyms": [
-              "already",
-              "by now (in positives)"
-            ],
-            "examples": [
-              "The store isn't open yet.",
-              "I haven't finished yet."
-            ],
-            "historicalEvolution": "Old English giet, 'still, up to now'; its negative-sentence use is one of the oldest patterns in English."
+            "historicalEvolution": "From Old English lād, way or carrying; the verb meaning to put a burden on something dates from the 1500s, and the ride-boarding sense is modern amusement-park and ski-lift jargon."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm nɑt ˈrɛdi tə loʊd jɛt/",
-          "fastIpa": "/aɪm nɑt ˈrɛdi tə loʊd jɛt/",
-          "carefulSpeakerGuide": "I'm not READ-y to LOAD yet",
+          "slowIpa": "/aɪm ˈnɑt ˈrɛdi tu ˈloʊd ˈjɛt/",
+          "fastIpa": "/aɪm ˈnɑʔ ˈrɛɾi ɾə ˈloʊd jɛt/",
+          "carefulSpeakerGuide": "I'm NOT READ-y / to LOAD yet",
           "fastSpeechFeatures": [
-            "'to' weakens to /tə/ before 'load'.",
-            "Stress lands on 'ready' and 'load', the two content points."
+            "“not”: the final /t/ becomes a glottal stop [ʔ] before “ready”.",
+            "“ready to”: both /d/ and the /t/ of “to” are flapped between vowels, [ˈrɛɾi ɾə].",
+            "“to”: weak form with a schwa."
           ],
-          "intonationAndChunking": "I'm not ready / to load YET ↘ — a calm explanation, ending on the unfinished state.",
-          "keyDifference": "Little reduction occurs; the sentence is short and deliberate."
+          "intonationAndChunking": "I'm NOT ready ↘ / to LOAD yet ↘ — focus on NOT, with a secondary peak on LOAD.",
+          "keyDifference": "Careful speech pronounces “not” and “to” in full; fluent speech says [nɑʔ] and runs “ready to” together as [ˈrɛɾiɾə]."
         },
-        "naturalSpeechIpa": "/aɪm nɑt ˈrɛdi tə loʊd jɛt/",
         "grammar": {
-          "structure": "One clause: subject 'I' + ''m' + negated adjective phrase 'not ready to load' + time adverb 'yet'.",
+          "structure": "Main clause “I'm not ready” + infinitive complement “to load” + adverb “yet”.",
           "points": [
             {
-              "label": "'ready to' + verb",
+              "label": "Adjective + to-infinitive",
               "excerpt": "ready to load",
-              "explanation": "'Ready to + verb' names what she is unprepared to do; the infinitive completes the adjective."
+              "explanation": "“Ready” takes a to-infinitive naming the action you are prepared for; “ready for loading” is possible but stiffer."
             },
             {
-              "label": "Negative 'yet'",
+              "label": "Yet in a negative statement",
               "excerpt": "not ready to load yet",
-              "explanation": "'Yet' at the end of a negative sentence marks the state as temporary — she will be ready shortly."
+              "explanation": "“Not … yet” means not up to now but expected soon; it signals she will be ready shortly, unlike a flat “I'm not ready.”"
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a nervous first-time skier at a chairlift loading area asking for more time, fumbling with her equipment, snowy daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a chairlift loading area: a flustered young woman in ski gear steps back from the loading line, shaking her head while her boyfriend waits by the approaching chair; snowy mountain backdrop, bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪm ˈnɑʔ ˈrɛɾi ɾə ˈloʊd jɛt/"
       }
     },
     {
       "id": "05",
       "text": "My poles are tangled, and my backpack's loose.",
       "speaker": "女主",
-      "ipa": "/maɪ poʊlz ɚ ˈtæŋɡəld ən maɪ ˈbækˌpæks lus/",
+      "ipa": "/maɪ ˈpoʊlzɚ ˈtæŋɡl̩d | ən maɪ ˈbækpæks ˈlus/",
       "image": "rednote/live-lep011/05.webp",
       "sourcePanels": [
         8,
@@ -311,248 +299,285 @@
         "translation": "我的雪杖缠在一起了，背包也松了。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — a plain factual list of two small equipment problems; 'tangled' for straps and poles crossing each other is exactly the word a native speaker would pick.",
+          "explanation": "Yes — natural and clear; ordinary wording used across English varieties.",
           "evidence": [
-            "'tangled' covers cords, straps, and hair in everyday English.",
-            "The parallel 'my X is...' structure lists problems efficiently."
+            "“poles” is the normal skier's shorthand for ski poles.",
+            "“tangled” is the standard word for straps or cords twisted together.",
+            "“backpack's loose” uses the spoken contraction of “is” after a noun; “loose” means not tightly fastened."
           ]
         },
         "terms": [
           {
             "term": "tangled",
-            "chinese": "缠在一起的；打结的",
+            "chinese": "缠在一起的",
             "ipa": "/ˈtæŋɡəld/",
-            "originalMeaning": "Twisted together into a confusing mess. Her ski poles have crossed and caught on each other.",
+            "originalMeaning": "Twisted together in a messy knot that is hard to undo; here, her poles and their straps are caught up with each other.",
             "synonyms": [
+              "twisted",
               "knotted",
-              "twisted up",
-              "in a tangle"
+              "snarled"
             ],
             "antonyms": [
               "untangled",
-              "straightened out",
-              "neat"
+              "straightened out"
             ],
             "examples": [
-              "The Christmas lights are all tangled.",
-              "Her headphones got tangled in her bag."
+              "My earbuds are always tangled when I pull them out of my pocket.",
+              "The dog ran around the tree until its leash was completely tangled."
             ],
-            "historicalEvolution": "From the noun 'tangle', probably Scandinavian in origin (compare Norwegian tang, seaweed masses); the verb is recorded from the 18th century."
+            "historicalEvolution": "From Middle English tangilen, to entangle, probably of Scandinavian origin; the exact source is uncertain."
+          },
+          {
+            "term": "ski poles",
+            "chinese": "雪杖",
+            "ipa": "/ˈski ˌpoʊlz/",
+            "originalMeaning": "The two sticks a skier holds for balance and pushing; in the line simply “poles”.",
+            "synonyms": [
+              "poles",
+              "ski sticks"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Plant your poles a little ahead of you when you turn.",
+              "Beginners sometimes learn their first runs without ski poles."
+            ],
+            "historicalEvolution": "Pole is from Old English pāl, stake, from Latin pālus; “ski pole” is the standard American term, while British skiers also say “ski sticks”."
           },
           {
             "term": "loose",
-            "chinese": "松的；没固定好的",
+            "chinese": "松的",
             "ipa": "/lus/",
-            "originalMeaning": "Not firmly attached or tightened. Her backpack is hanging slack and could swing or slip while she boards.",
+            "originalMeaning": "Not firmly fastened or tight; here, her backpack straps have slipped and the pack is hanging loosely.",
             "synonyms": [
               "slack",
-              "unsecured",
-              "floppy"
+              "unfastened"
             ],
             "antonyms": [
               "tight",
-              "secure",
-              "fastened"
+              "secure"
             ],
             "examples": [
-              "This screw is loose.",
-              "He wore a loose jacket over his gear."
+              "One of the screws on the cabinet door is loose.",
+              "These jeans feel loose since I started running."
             ],
-            "historicalEvolution": "Old Norse lauss, 'free, unbound'; the 'not tight' sense has been central for centuries."
+            "historicalEvolution": "From Old Norse lauss, free or unbound, borrowed into Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/maɪ poʊlz ɑr ˈtæŋɡəld ənd maɪ ˈbækˌpæks lus/",
-          "fastIpa": "/maɪ poʊlz ɚ ˈtæŋɡəld ən maɪ ˈbækˌpæks lus/",
-          "carefulSpeakerGuide": "my POLES are TAN-gled, and my BACK-pack's LOOSE",
+          "slowIpa": "/maɪ ˈpoʊlz ɑr ˈtæŋɡəld | ænd maɪ ˈbækˌpæks ˈlus/",
+          "fastIpa": "/maɪ ˈpoʊlzɚ ˈtæŋɡl̩d | ən maɪ ˈbækpæks ˈlus/",
+          "carefulSpeakerGuide": "my POLES are TAN-gled / and my BACK-pack's LOOSE",
           "fastSpeechFeatures": [
-            "'are' reduces to /ɚ/ in fluent speech.",
-            "'and' shrinks to /ən/ between the two problems.",
-            "Parallel stress on 'tangled' and 'loose' mirrors the two faults."
+            "“poles are”: “are” weakens to [ɚ] and links to the /z/, giving [ˈpoʊlzɚ].",
+            "“tangled”: the second syllable becomes syllabic [l̩], [ˈtæŋɡl̩d].",
+            "“and”: weak form [ən].",
+            "“loose” ends in voiceless [s], not [z]."
           ],
-          "intonationAndChunking": "My poles are TANGLED, / and my backpack's LOOSE ↘ — two problems listed in parallel.",
-          "keyDifference": "Fluent delivery weakens 'are' and 'and'; careful delivery restores them."
+          "intonationAndChunking": "My POLES are TANGLED ↗ / and my BACKpack's LOOSE ↘ — a slight rise on the first problem, a fall on the second; focus on TANGLED and LOOSE.",
+          "keyDifference": "Careful speech gives “are” and “and” full vowels; fluent speech reduces them to [ɚ] and [ən] and moves fast through the list."
         },
-        "naturalSpeechIpa": "/maɪ poʊlz ɚ ˈtæŋɡəld ən maɪ ˈbækˌpæks lus/",
         "grammar": {
-          "structure": "Two coordinated clauses: 'My poles are tangled' + 'and' + 'my backpack's loose' (with 'backpack's' = backpack is).",
+          "structure": "Two coordinated main clauses joined by “and”: “My poles are tangled” + “my backpack's loose”.",
           "points": [
             {
-              "label": "Coordination of problems",
-              "excerpt": "are tangled, and my backpack's loose",
-              "explanation": "Two equal clauses joined by 'and' present the two faults as one combined reason for the delay."
+              "label": "Linking verb + participial adjective",
+              "excerpt": "are tangled",
+              "explanation": "“Tangled” describes the poles' current state rather than an action someone did, so it works like an adjective after “are”."
             },
             {
-              "label": "Possessive-looking contraction",
-              "excerpt": "backpack's loose",
-              "explanation": "'Backpack's' here is 'backpack is', not possession — context and the adjective 'loose' make it clear."
+              "label": "Coordination of clauses",
+              "excerpt": ", and my backpack's loose",
+              "explanation": "The comma + “and” joins two separate problems as a list of reasons she isn't ready."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a skier looking down at her crossed, tangled ski poles and a slipping backpack at a lift entrance, snowy daylight, medium close-up, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 close-medium shot of a young woman in ski clothes at a chairlift queue, struggling with two ski poles whose wrist straps are twisted together while her backpack hangs half off one shoulder; snowy resort background, natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/maɪ ˈpoʊlzɚ ˈtæŋɡl̩d | ən maɪ ˈbækpæks ˈlus/"
       }
     },
     {
       "id": "06",
       "text": "We're holding everyone up.",
       "speaker": "男友",
-      "ipa": "/wɪr ˈhoʊldɪŋ ˈɛvriwʌn ʌp/",
+      "ipa": "/wɚ ˈhoʊldɪŋ ˈɛvriwʌˈnʌp/",
       "image": "rednote/live-lep011/06.webp",
       "sourcePanels": [
         11
       ],
       "focus": "holding everyone up",
       "analysis": {
-        "translation": "我们把大家都耽误了（害得大家都在等）。",
+        "translation": "我们把后面的人都耽误了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'hold up' in the delay sense is everyday American English; the sentence is the standard apology-in-advance for making a line wait.",
+          "status": "shared",
+          "explanation": "Yes — natural, idiomatic everyday English in any variety.",
           "evidence": [
-            "'We're holding everyone up' is heard in lines, traffic, and group activities across the US.",
-            "The continuous aspect stresses the delay is happening now."
+            "“hold someone up” is the standard phrasal verb for delaying people.",
+            "Americans also say “We're holding up the line” in exactly this situation.",
+            "Present progressive stresses that the delay is happening right now."
           ]
         },
         "terms": [
           {
-            "term": "hold up",
-            "chinese": "耽误；使停滞",
-            "ipa": "/hoʊld ʌp/",
-            "originalMeaning": "To delay people or a process. The couple's slow boarding is making the whole lift line wait.",
+            "term": "hold someone up",
+            "chinese": "耽误某人；让某人等",
+            "ipa": "/ˌhoʊld ... ˈʌp/",
+            "originalMeaning": "To delay someone or make them wait; here, the couple is keeping the skiers behind them from boarding. Literally, to support something from below.",
             "synonyms": [
               "delay",
-              "make everyone wait",
-              "slow down the line"
+              "keep waiting",
+              "slow down"
             ],
             "antonyms": [
-              "keep things moving",
-              "speed up"
+              "speed up",
+              "hurry along"
             ],
             "examples": [
-              "Sorry we're holding everyone up.",
-              "The accident held up traffic for an hour."
+              "Sorry I'm late — a crash on the freeway held me up.",
+              "Let's not hold the meeting up; we can finish this later."
             ],
-            "historicalEvolution": "'Hold up' in the 'stop, delay' sense is 19th-century American, separate from its later 'rob' sense."
+            "historicalEvolution": "Hold up in the sense of delay or stop is recorded from the nineteenth century; the related sense of robbing someone at gunpoint is American and later."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wɪr ˈhoʊldɪŋ ˈɛvriˌwʌn ʌp/",
-          "fastIpa": "/wɪr ˈhoʊldɪŋ ˈɛvriwʌn ʌp/",
-          "carefulSpeakerGuide": "we're HOLD-ing EV-ery-one UP",
+          "slowIpa": "/wɪr ˈhoʊldɪŋ ˈɛvriˌwʌn ˈʌp/",
+          "fastIpa": "/wɚ ˈhoʊldɪŋ ˈɛvriwʌˈnʌp/",
+          "carefulSpeakerGuide": "we're HOLD-ing / EV-ery-one UP",
           "fastSpeechFeatures": [
-            "'everyone' compresses to three syllables /ˈɛvriwʌn/.",
-            "The particle 'up' gets its own stress at the end."
+            "“We're”: reduced to [wɚ].",
+            "“everyone up”: the /n/ links into “up”, [ˈɛvriwʌˈnʌp]."
           ],
-          "intonationAndChunking": "We're holding / everyone UP ↘ — awareness falling into mild guilt.",
-          "keyDifference": "Fluent delivery compresses 'everyone'; careful delivery may give it four syllables."
+          "intonationAndChunking": "We're HOLDing everyone UP ↘ — one group; stress on HOLD and the particle UP.",
+          "keyDifference": "Careful speech separates “everyone” and “up”; fluent speech links them and reduces “we're”."
         },
-        "naturalSpeechIpa": "/wɪr ˈhoʊldɪŋ ˈɛvriwʌn ʌp/",
         "grammar": {
-          "structure": "One clause in the present continuous: 'We' + ''re' + phrasal verb 'holding ... up' + object 'everyone'.",
+          "structure": "Main clause: subject “We” + present progressive “’re holding” + object “everyone” + particle “up”.",
           "points": [
             {
-              "label": "Split phrasal verb",
+              "label": "Separable phrasal verb + object",
               "excerpt": "holding everyone up",
-              "explanation": "With a noun object, 'hold up' can split: the object 'everyone' sits between the verb and the particle."
+              "explanation": "The object sits between verb and particle; “holding up everyone” is possible but less natural with a short pronoun-like object."
+            },
+            {
+              "label": "Present progressive",
+              "excerpt": "We're holding",
+              "explanation": "Describes the delay as happening at this moment, which is why it pressures her to hurry."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of an impatient queue forming behind a slow couple at a chairlift entrance, the boyfriend glancing back apologetically, snowy daylight, wide shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 wide shot at a ski chairlift loading area: a young man glances back at a growing line of impatient skiers while his girlfriend fumbles with her gear at the front; empty chairs passing by, bright alpine daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wɚ ˈhoʊldɪŋ ˈɛvriwʌˈnʌp/"
       }
     },
     {
       "id": "07",
       "text": "I'd rather take a minute than lose my balance.",
       "speaker": "女主",
-      "ipa": "/aɪd ˈræðɚ teɪkə ˈmɪnɪt ðən luz maɪ ˈbæləns/",
+      "ipa": "/aɪd ˈræðɚ ˈteɪkə ˈmɪnɪt̚ ðən ˈluz mə ˈbæləns/",
       "image": "rednote/live-lep011/07.webp",
       "sourcePanels": [
         13
       ],
       "focus": "lose my balance",
       "analysis": {
-        "translation": "我宁可多花一分钟，也不想失去平衡摔倒。",
+        "translation": "我宁愿多花一分钟，也不想摔倒。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'I'd rather... than...' is the standard American preference frame, and 'take a minute' for spending a short time is a characteristic American phrase.",
+          "status": "shared",
+          "explanation": "Yes — natural, idiomatic English; the would rather … than frame and both collocations are standard everywhere.",
           "evidence": [
-            "'take a minute' means spending about a minute, not taking anything physical.",
-            "The comparison weighs safety against the group's impatience."
+            "“I'd rather X than Y” is the everyday way to state a preference.",
+            "“take a minute” means spend a little extra time, a very common casual collocation.",
+            "“lose my balance” is the standard phrase for starting to fall."
           ]
         },
         "terms": [
           {
-            "term": "I'd rather ... than ...",
+            "term": "would rather ... than",
             "chinese": "宁愿……也不……",
-            "ipa": "/aɪd ˈræðɚ ðən/",
-            "originalMeaning": "The preference pattern: I would rather do A than do B. She chooses a one-minute delay over the risk of falling.",
+            "ipa": "/wʊd ˈræðɚ ... ðæn/",
+            "originalMeaning": "Used to say you prefer one action to another; here, she prefers a short delay to falling.",
             "synonyms": [
-              "I'd sooner ... than ...",
-              "I prefer to ... rather than ..."
+              "prefer to … rather than",
+              "would sooner … than"
             ],
             "antonyms": [],
             "examples": [
-              "I'd rather walk than wait for the bus.",
-              "I'd rather take a minute than lose my balance."
+              "I'd rather stay in tonight than go to another loud bar.",
+              "She'd rather pay a little more than wait three weeks for shipping."
             ],
-            "historicalEvolution": "'Rather' comes from Old English hraþor, 'more quickly, sooner'; the preference comparison developed in Middle English."
+            "historicalEvolution": "Rather is the old comparative of Old English hrathe, quickly; “sooner” led to “preferably”, giving had rather and later would rather."
           },
           {
-            "term": "lose my balance",
-            "chinese": "失去平衡",
-            "ipa": "/luz maɪ ˈbæləns/",
-            "originalMeaning": "To become unsteady and risk falling. On a moving chairlift platform, that is her real fear.",
+            "term": "take a minute",
+            "chinese": "花点时间",
+            "ipa": "/ˈteɪk ə ˈmɪnɪt/",
+            "originalMeaning": "To spend a short amount of time on something instead of rushing; here, to pause and get her gear sorted.",
             "synonyms": [
-              "get unsteady",
-              "wobble",
-              "lose my footing"
+              "take a moment",
+              "take a sec",
+              "take my time"
             ],
             "antonyms": [
-              "keep my balance",
-              "stay steady"
+              "rush",
+              "hurry"
             ],
             "examples": [
-              "He lost his balance on the ice.",
-              "Hold the rail so you don't lose your balance."
+              "Take a minute to read the contract before you sign it.",
+              "He took a minute to calm down before calling her back."
             ],
-            "historicalEvolution": "'Balance' comes from Latin bilanx, 'two scales'; the body-steadiness sense is a direct metaphor from weighing scales."
+            "historicalEvolution": "A modern colloquial collocation; “minute” here means a short, unspecified time rather than exactly sixty seconds."
+          },
+          {
+            "term": "lose one's balance",
+            "chinese": "失去平衡",
+            "ipa": "/ˈluz wʌnz ˈbæləns/",
+            "originalMeaning": "To become unsteady and start to fall; here, to wobble or fall while getting on the moving chair.",
+            "synonyms": [
+              "become unsteady",
+              "lose one's footing"
+            ],
+            "antonyms": [
+              "keep one's balance",
+              "regain one's balance"
+            ],
+            "examples": [
+              "He lost his balance on the icy sidewalk and landed on his hip.",
+              "Hold the railing so you don't lose your balance on the stairs."
+            ],
+            "historicalEvolution": "Balance comes via Old French from Latin bilanx, having two scales; the sense of bodily steadiness dates from the 1600s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪd ˈræðɚ teɪk ə ˈmɪnɪt ðən luz maɪ ˈbæləns/",
-          "fastIpa": "/aɪd ˈræðɚ teɪkə ˈmɪnɪt ðən luz maɪ ˈbæləns/",
-          "carefulSpeakerGuide": "I'd RATH-er take a MIN-ute than lose my BAL-ance",
+          "slowIpa": "/aɪd ˈræðɚ ˈteɪk ə ˈmɪnɪt ðæn ˈluz maɪ ˈbæləns/",
+          "fastIpa": "/aɪd ˈræðɚ ˈteɪkə ˈmɪnɪt̚ ðən ˈluz mə ˈbæləns/",
+          "carefulSpeakerGuide": "I'd RATH-er / TAKE a MIN-ute / than LOSE my BAL-ance",
           "fastSpeechFeatures": [
-            "'take a' links as /teɪkə/.",
-            "'than' weakens to /ðən/, keeping the comparison light.",
-            "Stress balances on 'minute' and 'balance', the two weighed options."
+            "“take a”: the /k/ links into the article, [ˈteɪkə].",
+            "“minute than”: the final /t/ is unreleased before /ð/.",
+            "“than”: weak form [ðən].",
+            "“my”: can reduce to [mə] in quick speech."
           ],
-          "intonationAndChunking": "I'd rather take a MINUTE / than lose my BALANCE ↘ — the safer option lands last.",
-          "keyDifference": "Fluent delivery links 'take a' and weakens 'than'; careful delivery separates them."
+          "intonationAndChunking": "I'd RATHer take a MINute ↗ / than lose my BALance ↘ — a rise on the preferred option, a fall on the rejected one; contrastive focus on MINUTE vs BALANCE.",
+          "keyDifference": "Careful speech gives “than” and “my” full vowels; fluent speech weakens them and links “take a”."
         },
-        "naturalSpeechIpa": "/aɪd ˈræðɚ teɪkə ˈmɪnɪt ðən luz maɪ ˈbæləns/",
         "grammar": {
-          "structure": "One clause built on a comparison: 'I'd rather' + bare infinitive 'take' + 'than' + bare infinitive 'lose'.",
+          "structure": "Main clause “I'd rather take a minute” + comparative “than” + bare-infinitive phrase “lose my balance”.",
           "points": [
             {
-              "label": "'would rather ... than' comparison",
-              "excerpt": "rather take a minute than lose",
-              "explanation": "Both verbs stay in the bare infinitive after 'rather' and 'than'; adding 'to' to the second verb would be an error."
-            },
-            {
-              "label": "'take a minute'",
-              "excerpt": "take a minute",
-              "explanation": "'Take + time expression' measures duration spent — the minute is spent, not carried away."
+              "label": "Would rather + bare infinitive + than",
+              "excerpt": "I'd rather take a minute than lose my balance",
+              "explanation": "Both verbs are bare infinitives; “’d” here is “would”, not “had”. Learners often wrongly add “to” (“than to lose”)."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a cautious skier taking a moment to steady herself on the snowy platform while the chairlift approaches, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman skier at a chairlift loading area calmly adjusting her backpack straps with a determined expression, while her boyfriend waits beside her; a chair passes empty behind them, bright natural mountain light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪd ˈræðɚ ˈteɪkə ˈmɪnɪt̚ ðən ˈluz mə ˈbæləns/"
       }
     },
     {
       "id": "08",
       "text": "Excuse me, could you slow the lift down?",
       "speaker": "女主",
-      "ipa": "/skjuz mi kədʒə sloʊ ðə lɪft daʊn/",
+      "ipa": "/ˈskjuz mi | kʊdʒə ˈsloʊ ðə ˈlɪf ˈdaʊn/",
       "image": "rednote/live-lep011/08.webp",
       "sourcePanels": [
         16,
@@ -563,220 +588,218 @@
       "analysis": {
         "translation": "不好意思，能把缆车放慢一点吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — pairing 'Excuse me' with 'could you...?' is the polite American way to ask staff for an adjustment, and asking a lift operator to slow the lift is a normal, recognized request.",
+          "status": "shared",
+          "explanation": "Yes — polite and natural; this is exactly how a skier asks a lift operator at an American resort, and it works in other varieties too.",
           "evidence": [
-            "'Could you' keeps the request courteous to a stranger in uniform.",
-            "'Slow the lift down' uses the separable phrasal verb exactly as operators do."
+            "“Excuse me” is the standard attention-getter before a request to a stranger.",
+            "“could you …?” is the usual polite request form.",
+            "“slow the lift down” is the normal phrasal verb; lift operators do slow chairlifts for beginners."
           ]
         },
         "terms": [
           {
-            "term": "slow down",
-            "chinese": "放慢；减速",
-            "ipa": "/sloʊ daʊn/",
-            "originalMeaning": "To reduce speed. She asks the operator to run the chairlift more slowly so she can board safely.",
+            "term": "slow something down",
+            "chinese": "把……放慢",
+            "ipa": "/ˈsloʊ ... ˈdaʊn/",
+            "originalMeaning": "To make something move or happen more slowly; here, to reduce the chairlift's speed so she can board safely.",
             "synonyms": [
-              "ease off",
-              "reduce the speed",
-              "take it slower"
+              "reduce the speed of",
+              "slow"
             ],
             "antonyms": [
-              "speed up",
-              "accelerate"
+              "speed something up"
             ],
             "examples": [
-              "Slow down, the road is icy.",
-              "The train slowed down before the station."
+              "Can you slow the video down so I can see the steps?",
+              "Heavy rain slowed traffic down all the way into the city."
             ],
-            "historicalEvolution": "A path phrasal verb built from the adjective 'slow' (Old English slaw) plus 'down'; the speed sense is centuries old."
+            "historicalEvolution": "The verb slow is from Old English slāwian; adding “down” to emphasize reduction is a later English phrasal pattern."
           },
           {
             "term": "lift",
-            "chinese": "缆车；升降设备",
+            "chinese": "缆车；吊椅",
             "ipa": "/lɪft/",
-            "originalMeaning": "Here, the chairlift system itself. In ski contexts American speakers say 'the lift' for the whole installation; in buildings the same word is British for elevator, which Americans call an elevator.",
+            "originalMeaning": "At a ski resort, a machine that carries skiers uphill, especially a chairlift; here, the chairlift she is boarding.",
             "synonyms": [
               "chairlift",
-              "the lift line"
+              "ski lift"
             ],
             "antonyms": [],
             "examples": [
-              "The lift stops at the top of the ridge.",
-              "Which lift goes to the back bowls?"
+              "The lifts close at four, so we have time for two more runs.",
+              "We rode the lift up and skied down the back side of the mountain."
             ],
-            "historicalEvolution": "From Old English lyft, 'air'; the mechanical 'lifting device' sense grew with 19th-century machinery."
+            "historicalEvolution": "From Old Norse lypta, to raise; the noun for a mechanical hoist appears in the nineteenth century, and the ski sense in the twentieth. Note that a building elevator is a “lift” only in British English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪkˈskjuz mi kʊd jə sloʊ ðə lɪft daʊn/",
-          "fastIpa": "/skjuz mi kədʒə sloʊ ðə lɪft daʊn/",
-          "carefulSpeakerGuide": "ex-CUSE me, could you SLOW the LIFT DOWN?",
+          "slowIpa": "/ɪkˈskjuz mi | kʊd ju ˈsloʊ ðə ˈlɪft ˈdaʊn/",
+          "fastIpa": "/ˈskjuz mi | kʊdʒə ˈsloʊ ðə ˈlɪf ˈdaʊn/",
+          "carefulSpeakerGuide": "ex-CUSE me / could you SLOW the LIFT DOWN",
           "fastSpeechFeatures": [
-            "'Excuse me' clips to /skjuz mi/ at conversational speed.",
-            "'could you' fuses to /kədʒə/.",
-            "The request rises politely on 'down'."
+            "“Excuse”: the unstressed first syllable often drops, [ˈskjuz].",
+            "“could you”: /d/ + /j/ coalesce into [dʒ], [kʊdʒə].",
+            "“lift down”: the /t/ between /f/ and /d/ is dropped, [lɪf ˈdaʊn]."
           ],
-          "intonationAndChunking": "Excuse me, / could you slow the lift DOWN? ↗ — polite opener, then the request.",
-          "keyDifference": "Fluent delivery clips the opener and fuses 'could you'; careful delivery keeps both full."
+          "intonationAndChunking": "ExCUSE me ↗ / could you SLOW the lift DOWN? ↗ — a polite rise on the attention-getter and on the yes/no question; focus on SLOW.",
+          "keyDifference": "Careful speech says every syllable of “excuse” and keeps “could you” apart; fluent speech says [ˈskjuz mi] and [kʊdʒə]."
         },
-        "naturalSpeechIpa": "/skjuz mi kədʒə sloʊ ðə lɪft daʊn/",
         "grammar": {
-          "structure": "A polite request: attention formula 'Excuse me' + modal question 'could you slow the lift down?'",
+          "structure": "Attention-getter “Excuse me” + yes/no question with modal “could”: subject “you” + phrasal verb “slow … down” with object “the lift”.",
           "points": [
             {
-              "label": "Separable phrasal verb",
-              "excerpt": "slow the lift down",
-              "explanation": "The object 'the lift' sits between the verb 'slow' and the particle 'down' — the required order with a full noun phrase here."
+              "label": "Polite request with could",
+              "excerpt": "could you slow the lift down",
+              "explanation": "“Could you …?” is a softer, more polite request than “Can you …?” or an imperative; it suits asking a staff member for a favor."
             },
             {
-              "label": "Softened request",
-              "excerpt": "could you slow",
-              "explanation": "'Could you...?' asks about willingness, the standard courtesy upgrade from 'can you' when addressing staff."
+              "label": "Separable phrasal verb + object",
+              "excerpt": "slow the lift down",
+              "explanation": "A noun object can go before or after “down”; placing it in the middle is very common in speech."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a woman skier politely addressing a chairlift operator in a blue uniform at the control panel, snowy station, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman in ski gear at a chairlift loading station leaning toward a lift attendant in a resort uniform jacket by the control hut, politely asking for help; chairs moving on the cable behind, bright natural winter daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈskjuz mi | kʊdʒə ˈsloʊ ðə ˈlɪf ˈdaʊn/"
       }
     },
     {
       "id": "09",
       "text": "Sure.",
       "speaker": "工作人员",
-      "ipa": "/ʃʊr/",
+      "ipa": "/ʃɝ/",
       "image": "rednote/live-lep011/09.webp",
       "sourcePanels": [
         19
       ],
       "focus": "Sure",
       "analysis": {
-        "translation": "可以。",
+        "translation": "没问题。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — the operator's one-word 'Sure.' is the standard no-fuss American yes from staff to a guest request.",
+          "explanation": "Yes — “Sure” as a one-word yes to a request is characteristically American and very common in service settings; British speakers more often say “Of course” or “No problem”.",
           "evidence": [
-            "It grants the request instantly, without conditions.",
-            "The flat brevity matches the working register of lift staff."
+            "“Sure” agreeing to a favor is a hallmark of everyday American speech.",
+            "It sounds friendly and casual, right for a lift attendant."
           ]
         },
         "terms": [
           {
             "term": "sure",
-            "chinese": "可以；当然",
+            "chinese": "当然；没问题",
             "ipa": "/ʃʊr/",
-            "originalMeaning": "As a staff response, 'Sure.' means 'yes, I'll do that'. The operator agrees to slow the lift.",
+            "originalMeaning": "Informal reply meaning yes, I'll do it, or of course; here, the attendant agrees to slow the lift.",
             "synonyms": [
               "of course",
               "no problem",
-              "absolutely"
+              "certainly"
             ],
             "antonyms": [
               "no",
-              "can't do that"
+              "sorry, I can't"
             ],
             "examples": [
-              "Can you slow it down? — Sure.",
-              "Sure, one moment."
+              "“Can I borrow your charger?” “Sure, it's on my desk.”",
+              "Sure, I can pick the kids up after practice."
             ],
-            "historicalEvolution": "From Latin securus, 'free from care'; the hearty agreement sense is a modern conversational development."
+            "historicalEvolution": "From Old French sur, safe or certain, from Latin securus; the use of sure as an adverb meaning yes is chiefly American, recorded from the nineteenth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ʃʊr/",
-          "fastIpa": "/ʃʊr/",
+          "slowIpa": "/ˈʃʊr/",
+          "fastIpa": "/ʃɝ/",
           "carefulSpeakerGuide": "SURE",
           "fastSpeechFeatures": [
-            "A single steady syllable, level and brief.",
-            "The rhotic /r/ is fully sounded."
+            "“Sure”: in casual American speech the vowel often merges with the r into [ʃɝ]."
           ],
-          "intonationAndChunking": "SURE ↘ — one beat of instant agreement.",
-          "keyDifference": "Careful and fluent forms are the same; brevity is the professional style."
+          "intonationAndChunking": "SURE ↘ — a friendly fall, sometimes drawn out.",
+          "keyDifference": "Careful speech has a distinct [ʊ] before the r; fluent American speech says a single r-colored vowel [ʃɝ]."
         },
-        "naturalSpeechIpa": "/ʃʊr/",
         "grammar": {
-          "structure": "A standalone response token functioning as a complete turn.",
+          "structure": "One-word response: adverb “Sure” standing for a full agreement such as “Sure, I'll slow it down.”",
           "points": [
             {
-              "label": "Agreement token",
+              "label": "Elliptical response",
               "excerpt": "Sure",
-              "explanation": "The single word grants the whole request; the action it promises is recovered from her question."
+              "explanation": "The rest of the answer is understood from the request, so one word is a complete, natural reply."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a chairlift operator giving a reassuring nod while reaching for the speed control, snowy lift station, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a friendly ski lift attendant in a resort jacket and beanie nodding and reaching for the lift control panel beside the loading area, snow-covered slope behind; soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʃɝ/"
       }
     },
     {
       "id": "10",
       "text": "Stay behind the line.",
       "speaker": "工作人员",
-      "ipa": "/steɪ bɪˈhaɪnd ðə laɪn/",
+      "ipa": "/ˈsteɪ bəˈhaɪn ðə ˈlaɪn/",
       "image": "rednote/live-lep011/10.webp",
       "sourcePanels": [
         20
       ],
       "focus": "behind the line",
       "analysis": {
-        "translation": "先在线后面等着。",
+        "translation": "站在线后面。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — short imperative instructions like this are the working register of American lift operators, and 'the line' is the painted loading line on the snow.",
+          "status": "shared",
+          "explanation": "Yes — a standard, natural safety instruction in any variety of English.",
           "evidence": [
-            "Safety instructions are given as bare imperatives.",
-            "Everyone at a US ski area knows the loading line convention."
+            "“Stay behind the line” is ordinary instruction wording at lifts, platforms and crosswalks.",
+            "“Stay” stresses keeping your position until told to move, stronger than “Stand”."
           ]
         },
         "terms": [
           {
-            "term": "behind the line",
-            "chinese": "在线后面",
-            "ipa": "/bɪˈhaɪnd ðə laɪn/",
-            "originalMeaning": "On the waiting side of the marked loading line. Riders must wait there until their chair arrives.",
+            "term": "stay behind the line",
+            "chinese": "待在线后",
+            "ipa": "/ˈsteɪ bɪˌhaɪnd ðə ˈlaɪn/",
+            "originalMeaning": "A safety instruction to remain on the waiting side of a marked line until it is your turn; here, the painted or board line before the lift's loading spot.",
             "synonyms": [
-              "behind the mark",
-              "back at the line"
+              "wait behind the line",
+              "stay back"
             ],
             "antonyms": [
-              "past the line",
-              "in the loading zone"
+              "step up to the line",
+              "move forward"
             ],
             "examples": [
-              "Please stay behind the line until the chair comes.",
-              "Kids must wait behind the line."
+              "Passengers must stay behind the yellow line until the train stops.",
+              "Please stay behind the line until the next window opens."
             ],
-            "historicalEvolution": "Painted queue and loading lines are a 20th-century safety practice; the phrase is its standard instruction."
+            "historicalEvolution": "A transparent modern instruction combining stay, behind and line; it is common in transit and safety signage."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/steɪ bɪˈhaɪnd ðə laɪn/",
-          "fastIpa": "/steɪ bɪˈhaɪnd ðə laɪn/",
+          "slowIpa": "/ˈsteɪ bɪˈhaɪnd ðə ˈlaɪn/",
+          "fastIpa": "/ˈsteɪ bəˈhaɪn ðə ˈlaɪn/",
           "carefulSpeakerGuide": "STAY be-HIND the LINE",
           "fastSpeechFeatures": [
-            "Stress falls on 'stay' and 'line', the instruction's two anchors.",
-            "A level, authoritative pitch."
+            "“behind the”: the /d/ drops between /n/ and /ð/, [bəˈhaɪn ðə].",
+            "“be-”: the unstressed vowel reduces toward schwa."
           ],
-          "intonationAndChunking": "Stay behind the LINE ↘ — a firm falling instruction.",
-          "keyDifference": "Little reduction occurs; safety instructions are enunciated."
+          "intonationAndChunking": "STAY behind the LINE ↘ — one command, falling at the end; focus on LINE.",
+          "keyDifference": "Careful speech pronounces the /d/ of “behind”; fluent speech drops it before “the”."
         },
-        "naturalSpeechIpa": "/steɪ bɪˈhaɪnd ðə laɪn/",
         "grammar": {
-          "structure": "An imperative sentence: verb 'Stay' + place phrase 'behind the line', with the subject 'you' understood.",
+          "structure": "Imperative: verb “Stay” + prepositional phrase of place “behind the line”.",
           "points": [
             {
-              "label": "Bare imperative",
+              "label": "Imperative + prepositional phrase of place",
               "excerpt": "Stay behind the line",
-              "explanation": "Imperatives drop the subject; the directness is professional, not rude, in a safety context."
+              "explanation": "“Stay” plus a place phrase tells you to keep a position; “the line” is definite because it is the specific marked line in front of them."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of skiers waiting behind a painted line on the snow at a chairlift entrance while an operator gestures them back, daylight, wide shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 low-angle shot of skis of two skiers waiting just behind a painted blue line on the packed snow at a chairlift loading area, a lift attendant gesturing in the background; bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsteɪ bəˈhaɪn ðə ˈlaɪn/"
       }
     },
     {
       "id": "11",
       "text": "Backpack off, pole straps off your wrists.",
       "speaker": "工作人员",
-      "ipa": "/ˈbækˌpæk ɔf poʊl stræps ɔf jɚ rɪsts/",
+      "ipa": "/ˈbækpæˈkɔf | ˈpoʊlstræps ˈɔf jɚ ˈrɪsts/",
       "image": "rednote/live-lep011/11.webp",
       "sourcePanels": [
         21,
@@ -784,154 +807,153 @@
       ],
       "focus": "pole straps",
       "analysis": {
-        "translation": "把背包摘下来，雪杖的腕带也从手腕上脱下来。",
+        "translation": "背包摘下来，雪杖腕带从手腕上脱掉。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — verbless clipped instructions ('Backpack off') are characteristic of American safety briefings, where speed and clarity matter more than full sentences.",
+          "status": "shared",
+          "explanation": "Yes — natural clipped instruction-speak, the way a lift attendant or coach rattles off steps; fine in any variety.",
           "evidence": [
-            "The pattern 'X off' tells riders what to remove without a verb.",
-            "Lift-safety rules in the US do require packs off and straps off wrists before loading."
+            "Verbless “Backpack off” is a common spoken shortcut for “Take your backpack off.”",
+            "“pole straps” is the usual term for the wrist loops on ski poles.",
+            "Taking straps “off your wrists” before riding is standard lift-safety advice."
           ]
         },
         "terms": [
           {
             "term": "pole straps",
             "chinese": "雪杖腕带",
-            "ipa": "/poʊl stræps/",
-            "originalMeaning": "The loops on ski pole handles that go around the wrists. They must come off before loading so the poles cannot snag.",
+            "ipa": "/ˈpoʊl ˌstræps/",
+            "originalMeaning": "The loops at the top of ski poles that go around the wrists; here, she must slip them off so the poles can't snag on the chair.",
             "synonyms": [
               "wrist straps",
-              "pole loops"
+              "wrist loops"
             ],
             "antonyms": [],
             "examples": [
-              "Take the pole straps off your wrists.",
-              "Her pole strap got caught on the chair."
+              "Put your hand up through the pole strap, then grip the handle.",
+              "My pole strap snapped halfway down the run."
             ],
-            "historicalEvolution": "'Strap' is from Old English stropp, a band or thong; the ski-pole sense is a 20th-century equipment term."
+            "historicalEvolution": "A compound of pole and strap; strap is a variant of strop, from Latin struppus, a band."
           },
           {
             "term": "off",
-            "chinese": "（脱）下来；取下",
+            "chinese": "（摘）下来；脱掉",
             "ipa": "/ɔf/",
-            "originalMeaning": "In 'backpack off', the particle 'off' carries the whole instruction: remove it. The pattern is 'item + off' for things to be taken off the body.",
+            "originalMeaning": "Adverb meaning removed from a body or surface; here, used without a verb as a quick command to take things off.",
             "synonyms": [
-              "remove",
-              "take off"
+              "removed",
+              "taken off"
             ],
             "antonyms": [
-              "on",
-              "keep on"
+              "on"
             ],
             "examples": [
-              "Hats off inside, please.",
-              "Coats off before the X-ray."
+              "Shoes off at the door, please.",
+              "Hats off during the national anthem."
             ],
-            "historicalEvolution": "Old English of, 'away from'; its use as a removal particle in clipped instructions is long established."
+            "historicalEvolution": "Off began as an emphatic form of of in Middle English and became a separate word by about 1600."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈbækˌpæk ɔf poʊl stræps ɔf jɔr rɪsts/",
-          "fastIpa": "/ˈbækˌpæk ɔf poʊl stræps ɔf jɚ rɪsts/",
-          "carefulSpeakerGuide": "BACK-pack OFF, pole STRAPS off your WRISTS",
+          "slowIpa": "/ˈbækˌpæk ˈɔf | ˈpoʊl ˌstræps ˈɔf jʊr ˈrɪsts/",
+          "fastIpa": "/ˈbækpæˈkɔf | ˈpoʊlstræps ˈɔf jɚ ˈrɪsts/",
+          "carefulSpeakerGuide": "BACK-pack OFF / POLE straps OFF your WRISTS",
           "fastSpeechFeatures": [
-            "'your' weakens to /jɚ/.",
-            "The two instructions keep a parallel rhythm: item, then 'off'."
+            "“Backpack off”: the /k/ links into “off”, [ˈbækpæˈkɔf].",
+            "“your”: weak form [jɚ].",
+            "“wrists”: the /sts/ cluster is often simplified, so the /t/ is barely heard."
           ],
-          "intonationAndChunking": "Backpack OFF, / pole straps off your WRISTS ↘ — two clipped commands in a row.",
-          "keyDifference": "Fluent delivery weakens 'your'; careful delivery restores it, but the clipped shape stays."
+          "intonationAndChunking": "BACKpack OFF ↘ / POLE straps OFF your WRISTS ↘ — two parallel commands, each ending in a fall; stress on OFF.",
+          "keyDifference": "Careful speech separates every word and pronounces the full /sts/ in “wrists”; fluent speech links “backpack off” and blurs the cluster."
         },
-        "naturalSpeechIpa": "/ˈbækˌpæk ɔf poʊl stræps ɔf jɚ rɪsts/",
         "grammar": {
-          "structure": "Two verbless imperative fragments: '(Take your) backpack off' and '(take the) pole straps off your wrists'.",
+          "structure": "Two parallel verbless commands: noun phrase “Backpack” + adverb “off”; noun phrase “pole straps” + “off your wrists”.",
           "points": [
             {
-              "label": "Verbless instruction",
+              "label": "Verbless imperative (noun + particle)",
               "excerpt": "Backpack off",
-              "explanation": "Safety briefings drop the verb when the action is obvious; the particle 'off' alone signals removal."
+              "explanation": "A noun plus an adverb like “off” or “on” works as a short command, with the verb “take” understood; common in instructions and checklists."
             },
             {
-              "label": "Parallel structure",
-              "excerpt": "pole straps off your wrists",
-              "explanation": "The second fragment expands the first with a body location, 'your wrists', because that detail is not obvious."
+              "label": "Prepositional phrase of separation",
+              "excerpt": "off your wrists",
+              "explanation": "“Off” here is a preposition showing where the straps come from; “your” reaches back to make both items the listener's."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a skier removing her backpack and slipping pole straps off her wrists at a chairlift entrance while an operator watches, snowy daylight, medium close-up, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a ski lift loading area: a lift attendant demonstrates while a young woman slides her backpack off her shoulders and pulls her wrists out of her ski pole straps; snow and lift chairs in the background, natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbækpæˈkɔf | ˈpoʊlstræps ˈɔf jɚ ˈrɪsts/"
       }
     },
     {
       "id": "12",
       "text": "Okay.",
       "speaker": "女主",
-      "ipa": "/oʊˈkeɪ/",
+      "ipa": "/oˈkeɪ/",
       "image": "rednote/live-lep011/12.webp",
       "sourcePanels": [
         24
       ],
       "focus": "Okay",
       "analysis": {
-        "translation": "好。",
+        "translation": "好的。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — her 'Okay.' acknowledges the operator's instructions and signals she will comply.",
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; “Okay” is American in origin but now standard across English.",
           "evidence": [
-            "A standalone 'Okay' after instructions means 'understood, will do'.",
-            "Its calm tone replaces her earlier panic."
+            "“Okay” acknowledges an instruction and signals she will comply.",
+            "The word originated in nineteenth-century American English but is no longer distinctively American."
           ]
         },
         "terms": [
           {
             "term": "okay",
-            "chinese": "好；知道了",
-            "ipa": "/oʊˈkeɪ/",
-            "originalMeaning": "The all-purpose acknowledgment. After the safety instructions, it means she has understood and will follow them.",
+            "chinese": "好的",
+            "ipa": "/ˌoʊˈkeɪ/",
+            "originalMeaning": "Used to show agreement or that you have understood; here, she accepts the attendant's instructions.",
             "synonyms": [
-              "alright",
+              "all right",
               "got it",
-              "understood"
+              "sure"
             ],
             "antonyms": [
-              "no",
-              "wait"
+              "no way"
             ],
             "examples": [
-              "Okay, I'll take the straps off.",
-              "Okay. Your turn next."
+              "Okay, I'll text you when I'm on my way.",
+              "“Turn left at the light.” “Okay.”"
             ],
-            "historicalEvolution": "First printed in 1839 in Boston as a joking abbreviation of 'oll korrect'; it became the world's most recognized agreement word."
+            "historicalEvolution": "From the abbreviation O.K., a joking spelling of “oll korrect” popular in Boston newspapers around 1839 and spread by the 1840 presidential campaign."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊˈkeɪ/",
-          "fastIpa": "/oʊˈkeɪ/",
+          "slowIpa": "/ˌoʊˈkeɪ/",
+          "fastIpa": "/oˈkeɪ/",
           "carefulSpeakerGuide": "o-KAY",
           "fastSpeechFeatures": [
-            "Stress on the second syllable.",
-            "A settling fall shows compliance."
+            "“Okay”: the first vowel shortens to a plain [o] and the stress moves fully onto “-kay”."
           ],
-          "intonationAndChunking": "O-KAY ↘ — one beat of acknowledgment.",
-          "keyDifference": "Careful and fluent forms are identical."
+          "intonationAndChunking": "oKAY ↘ — a short fall showing acceptance.",
+          "keyDifference": "Careful speech gives both syllables a full diphthong; fluent speech clips the first."
         },
-        "naturalSpeechIpa": "/oʊˈkeɪ/",
         "grammar": {
-          "structure": "A standalone discourse token functioning as a complete response.",
+          "structure": "One-word response: interjection “Okay”.",
           "points": [
             {
-              "label": "Response token",
+              "label": "Interjection as a response",
               "excerpt": "Okay",
-              "explanation": "The token accepts the instructions as a whole; each individual instruction is answered by this one word."
+              "explanation": "Stands alone as a full reply acknowledging the instruction; no subject or verb is needed."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a skier nodding in understanding at a chairlift operator's instructions, snowy station, daylight, medium close-up, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a young woman in ski gear at a chairlift loading area nodding as she pulls her hands free of her ski pole straps, a lift attendant partially visible beside her; bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oˈkeɪ/"
       }
     },
     {
       "id": "13",
       "text": "Like this?",
       "speaker": "女主",
-      "ipa": "/laɪk ðɪs/",
+      "ipa": "/laɪk̚ ˈðɪs/",
       "image": "rednote/live-lep011/13.webp",
       "sourcePanels": [
         25
@@ -941,63 +963,61 @@
         "translation": "这样吗？",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'Like this?' is the universal check-back question when copying a demonstration; it asks 'am I doing it the way you showed me?'",
+          "explanation": "Yes — the natural short question for checking you are doing something correctly.",
           "evidence": [
-            "Learners in every hands-on setting ask it.",
-            "The rising intonation does the questioning; no verb is needed."
+            "“Like this?” is the standard way to ask for confirmation while showing an action.",
+            "Rising intonation alone makes it a question; no verb is needed."
           ]
         },
         "terms": [
           {
             "term": "like this",
-            "chinese": "像这样；这样（做）",
-            "ipa": "/laɪk ðɪs/",
-            "originalMeaning": "In this manner, as demonstrated. She holds her poles the way she was told and checks whether it matches.",
+            "chinese": "这样",
+            "ipa": "/ˈlaɪk ˌðɪs/",
+            "originalMeaning": "In this way, used while showing an action; here, she holds up her poles to check she has done it right.",
             "synonyms": [
               "this way",
-              "like so"
+              "this way?"
             ],
             "antonyms": [
-              "not like that",
-              "the other way"
+              "like that"
             ],
             "examples": [
-              "You hold it like this.",
-              "Like this? — Yes, exactly."
+              "Fold the napkin like this, then tuck it under the fork.",
+              "Do I hold the racket like this?"
             ],
-            "historicalEvolution": "'Like' from Old English gelic, 'similar in form'; paired with the deictic 'this' it points at the visible demonstration."
+            "historicalEvolution": "Like as a preposition meaning in the manner of goes back to Middle English, from Old English gelīc, similar."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/laɪk ðɪs/",
-          "fastIpa": "/laɪk ðɪs/",
-          "carefulSpeakerGuide": "like THIS?",
+          "slowIpa": "/ˈlaɪk ˈðɪs/",
+          "fastIpa": "/laɪk̚ ˈðɪs/",
+          "carefulSpeakerGuide": "like THIS",
           "fastSpeechFeatures": [
-            "Stress and rise both land on 'this'.",
-            "The question is carried entirely by intonation."
+            "“like this”: the /k/ is held but not released before /ð/, [laɪk̚ ˈðɪs]."
           ],
-          "intonationAndChunking": "Like THIS? ↗ — a rising check for confirmation.",
-          "keyDifference": "Careful and fluent forms are identical; the rise is the grammar."
+          "intonationAndChunking": "Like THIS? ↗ — a single rising question; focus on THIS.",
+          "keyDifference": "Careful speech releases the /k/; fluent speech closes it silently and jumps to “this”."
         },
-        "naturalSpeechIpa": "/laɪk ðɪs/",
         "grammar": {
-          "structure": "An elliptical question: '(Is it) like this?', with subject and verb supplied by the demonstration context.",
+          "structure": "Elliptical question: prepositional phrase “Like this” standing for “Do I do it like this?”",
           "points": [
             {
-              "label": "Demonstration check",
-              "excerpt": "Like this",
-              "explanation": "The phrase points at her own action; the missing clause 'is this how you want it' is recovered from the scene."
+              "label": "Elliptical question",
+              "excerpt": "Like this?",
+              "explanation": "Subject and verb are dropped because the action is visible; rising intonation turns the phrase into a yes/no question."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a skier holding both poles in one hand and looking questioningly at the lift operator for confirmation, snowy daylight, medium close-up, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman skier holding both ski poles together in one gloved hand and looking questioningly at a lift attendant, chairlift loading area behind her; crisp natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/laɪk̚ ˈðɪs/"
       }
     },
     {
       "id": "14",
       "text": "Yep.",
       "speaker": "工作人员",
-      "ipa": "/jɛp/",
+      "ipa": "/jɛp̚/",
       "image": "rednote/live-lep011/14.webp",
       "sourcePanels": [
         26
@@ -1006,352 +1026,424 @@
       "analysis": {
         "translation": "对。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Yep.' is the operator's casual one-word confirmation, the relaxed counterpart of 'yes' in working American speech.",
+          "status": "shared",
+          "explanation": "Yes — a very common informal yes; heavily used in American speech but also heard in British and Australian English.",
           "evidence": [
-            "Staff confirm a customer's attempt with 'Yep' countless times a day.",
-            "Its brevity keeps the loading rhythm moving."
+            "“Yep” is a casual form of “yes” that sounds friendly and quick.",
+            "It is fine in speech and texting but too casual for formal writing."
           ]
         },
         "terms": [
           {
             "term": "yep",
-            "chinese": "对；没错",
+            "chinese": "对；嗯",
             "ipa": "/jɛp/",
-            "originalMeaning": "A casual spoken variant of 'yes'. He confirms her pole position is correct.",
+            "originalMeaning": "Informal yes; here, the attendant confirms she is doing it correctly.",
             "synonyms": [
               "yeah",
-              "yup",
-              "that's right"
+              "yes",
+              "uh-huh"
             ],
             "antonyms": [
-              "nope",
-              "not quite"
+              "nope"
             ],
             "examples": [
-              "Is this right? — Yep.",
-              "Yep, just like that."
+              "“Are you coming tonight?” “Yep, I'll be there by eight.”",
+              "Yep, that's the right exit."
             ],
-            "historicalEvolution": "An altered pronunciation of 'yes' recorded since the late 19th century in American dialect speech."
+            "historicalEvolution": "A colloquial alteration of yes, recorded in American English from the late nineteenth century; the final /p/ comes from closing the lips at the end of the word."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/jɛp/",
-          "fastIpa": "/jɛp/",
+          "slowIpa": "/ˈjɛp/",
+          "fastIpa": "/jɛp̚/",
           "carefulSpeakerGuide": "YEP",
           "fastSpeechFeatures": [
-            "One clipped syllable with a quick fall.",
-            "The final /p/ is crisp, closing the check."
+            "“Yep”: the final /p/ is usually unreleased; the lips just close, [jɛp̚]."
           ],
-          "intonationAndChunking": "YEP ↘ — one beat of confirmation.",
-          "keyDifference": "Careful and fluent forms are identical."
+          "intonationAndChunking": "YEP ↘ — a quick, firm fall.",
+          "keyDifference": "Careful speech may release the /p/ with a puff of air; fluent speech closes the lips silently."
         },
-        "naturalSpeechIpa": "/jɛp/",
         "grammar": {
-          "structure": "A standalone affirmation token functioning as a complete turn.",
+          "structure": "One-word response: informal interjection “Yep”.",
           "points": [
             {
-              "label": "Affirmation token",
+              "label": "Interjection as a response",
               "excerpt": "Yep",
-              "explanation": "The single word answers her 'Like this?' completely; the proposition confirmed is the one she just demonstrated."
+              "explanation": "Answers the yes/no question on its own; the full meaning (“Yes, like that”) is understood."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a lift operator giving a short confirming nod to a skier's correct pole position, snowy station, daylight, medium close-up, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a ski lift attendant in a resort jacket giving a quick thumbs-up to a beginner skier holding her poles, chairlift loading area behind; bright natural daylight on snow. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jɛp̚/"
       }
     },
     {
       "id": "15",
       "text": "Make sure those loose straps are secure.",
       "speaker": "工作人员",
-      "ipa": "/meɪk ʃʊr ðoʊz lus stræps ɚ sɪˈkjʊr/",
+      "ipa": "/meɪk ˈʃɚ ðoʊz ˈluˌstræpsɚ səˈkjʊr/",
       "image": "rednote/live-lep011/15.webp",
       "sourcePanels": [
         27
       ],
       "focus": "secure",
       "analysis": {
-        "translation": "把那些松开的带子都固定好（确保它们牢靠）。",
+        "translation": "把那些松着的带子都系好。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Make sure...' is the standard American safety-check formula, and 'secure' as an adjective for 'fastened firmly' is the operator's precise word.",
+          "status": "shared",
+          "explanation": "Yes — understandable and acceptable, though “loose straps are secure” puts two near-opposites side by side; an American attendant would more likely say “Make sure any loose straps are tucked in” or “… are secured.”",
           "evidence": [
-            "'Make sure + clause' is how US staff phrase verification steps.",
-            "The loose/secure contrast is the whole point of the check."
+            "“Make sure” + clause is the normal way to give a safety reminder.",
+            "“loose straps” here means dangling straps, a common phrase in lift-safety warnings.",
+            "“tucked in” or the participle “secured” avoids the slight clash between “loose” and the adjective “secure”."
           ]
         },
         "terms": [
           {
             "term": "make sure",
-            "chinese": "确保；务必",
-            "ipa": "/meɪk ʃʊr/",
-            "originalMeaning": "To check and guarantee that something is so. He tells her to verify the straps before the chair arrives.",
+            "chinese": "确保",
+            "ipa": "/ˌmeɪk ˈʃʊr/",
+            "originalMeaning": "To check or act so that something is definitely true or done; here, to check every strap is fastened.",
             "synonyms": [
               "ensure",
               "check that",
-              "be sure to"
+              "see to it that"
             ],
             "antonyms": [
-              "assume",
-              "leave to chance"
+              "neglect",
+              "overlook"
             ],
             "examples": [
-              "Make sure the door is locked.",
-              "Make sure you bring your ID."
+              "Make sure the stove is off before you leave.",
+              "I always make sure I have a charger in my bag."
             ],
-            "historicalEvolution": "From 'sure' (Latin securus, 'free from care'); 'make sure' as a verification formula is standard since the 19th century."
+            "historicalEvolution": "A set phrase since Early Modern English, combining make and sure in the sense of certain."
           },
           {
             "term": "secure",
-            "chinese": "牢靠的；固定好的",
+            "chinese": "牢固的；系紧的",
             "ipa": "/sɪˈkjʊr/",
-            "originalMeaning": "As an adjective: firmly fastened, not likely to come loose. The straps must be tight and stable, the opposite of how they are now.",
+            "originalMeaning": "Firmly fastened so it will not come loose or move; here, the straps must be tied down so they can't catch on the lift.",
             "synonyms": [
-              "firm",
+              "fastened",
               "tight",
-              "fastened"
+              "firmly attached"
             ],
             "antonyms": [
               "loose",
-              "slack",
-              "wobbly"
+              "unfastened"
             ],
             "examples": [
-              "Is the ladder secure?",
-              "Keep the load secure with straps."
+              "Check that the ladder is secure before you climb it.",
+              "Make sure the kayak is secure on the roof rack."
             ],
-            "historicalEvolution": "From Latin securus, 'free from care'; the physical 'firmly fixed' sense has been standard since the 16th century."
+            "historicalEvolution": "From Latin securus, free from care (se- without + cura care); the sense of firmly fixed developed in English by the 1600s."
+          },
+          {
+            "term": "loose straps",
+            "chinese": "松散的带子",
+            "ipa": "/ˈlus ˈstræps/",
+            "originalMeaning": "Straps left hanging rather than buckled or tucked away; at a lift, they can snag on the chair.",
+            "synonyms": [
+              "dangling straps",
+              "hanging straps"
+            ],
+            "antonyms": [
+              "fastened straps"
+            ],
+            "examples": [
+              "Tuck in any loose straps before you put your bag on the conveyor belt.",
+              "Loose straps on a stroller can get caught in an escalator."
+            ],
+            "historicalEvolution": "A transparent modern combination of loose and straps, common in safety instructions."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/meɪk ʃʊr ðoʊz lus stræps ɑr sɪˈkjʊr/",
-          "fastIpa": "/meɪk ʃʊr ðoʊz lus stræps ɚ sɪˈkjʊr/",
-          "carefulSpeakerGuide": "make SURE those LOOSE STRAPS are se-CURE",
+          "slowIpa": "/ˈmeɪk ˈʃʊr ðoʊz ˈlus ˈstræps ɑr sɪˈkjʊr/",
+          "fastIpa": "/meɪk ˈʃɚ ðoʊz ˈluˌstræpsɚ səˈkjʊr/",
+          "carefulSpeakerGuide": "make SURE / those LOOSE STRAPS are se-CURE",
           "fastSpeechFeatures": [
-            "'are' reduces to /ɚ/.",
-            "Stress contrasts 'loose' (the problem) with 'secure' (the goal)."
+            "“sure”: casual [ʃɚ].",
+            "“loose straps”: the two /s/ sounds merge into one long [s].",
+            "“straps are”: “are” weakens to [ɚ] and links, [ˈstræpsɚ].",
+            "“secure”: first syllable reduces to [sə]."
           ],
-          "intonationAndChunking": "Make sure / those loose straps / are se-CURE ↘ — the goal word lands last.",
-          "keyDifference": "Fluent delivery weakens 'are'; careful delivery restores it, but the loose–secure contrast stays stressed."
+          "intonationAndChunking": "Make SURE ↗ / those LOOSE straps are seCURE ↘ — focus falls on secURE.",
+          "keyDifference": "Careful speech separates “loose” and “straps” and gives “are” a full vowel; fluent speech merges the /s/ sounds and says [ˈstræpsɚ]."
         },
-        "naturalSpeechIpa": "/meɪk ʃʊr ðoʊz lus stræps ɚ sɪˈkjʊr/",
         "grammar": {
-          "structure": "An imperative with an embedded clause: 'Make sure' + content clause 'those loose straps are secure'.",
+          "structure": "Imperative “Make sure” + content clause (no “that”): subject “those loose straps” + linking verb “are” + adjective “secure”.",
           "points": [
             {
-              "label": "'make sure' + clause",
+              "label": "Imperative + content clause with zero that",
               "excerpt": "Make sure those loose straps are secure",
-              "explanation": "'Make sure' takes a full clause with no 'that' needed; the clause states the condition to be verified, not an action to perform directly."
+              "explanation": "“Make sure” takes a full clause; “that” is normally left out in speech."
+            },
+            {
+              "label": "Demonstrative determiner",
+              "excerpt": "those loose straps",
+              "explanation": "“Those” points at the specific straps the attendant can see hanging from her gear."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a skier tightening and checking her pole straps under a lift operator's watchful eye, snowy station, daylight, medium close-up, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 close-up of a lift attendant's gloved hand pointing at a dangling backpack strap on a young woman skier, who is buckling it, at a chairlift loading area; bright natural daylight on snow. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/meɪk ˈʃɚ ðoʊz ˈluˌstræpsɚ səˈkjʊr/"
       }
     },
     {
       "id": "16",
       "text": "Keep both poles in one hand.",
       "speaker": "工作人员",
-      "ipa": "/kip boʊθ poʊlz ɪn wʌn hænd/",
+      "ipa": "/kip̚ ˈboʊθ ˈpoʊlzɪn ˈwʌn ˈhænd/",
       "image": "rednote/live-lep011/16.webp",
       "sourcePanels": [
         28
       ],
       "focus": "in one hand",
       "analysis": {
-        "translation": "两根雪杖都拿在同一只手里。",
+        "translation": "两根雪杖都拿在一只手里。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — a clear, economical instruction; 'keep + object + place phrase' is the standard way to tell someone how to hold equipment.",
+          "explanation": "Yes — clear, natural instruction wording in any variety; it is standard advice for boarding a chairlift.",
           "evidence": [
-            "'both' makes clear neither pole may stay in the other hand.",
-            "The instruction leaves the other hand free for the chair, the practical reason behind it."
+            "“Keep” + object + place phrase is the normal way to tell someone to hold something in a position.",
+            "“in one hand” is the usual phrase, leaving the other hand free for the chair."
           ]
         },
         "terms": [
           {
-            "term": "keep",
-            "chinese": "保持；拿着",
-            "ipa": "/kip/",
-            "originalMeaning": "To hold or maintain in a state. She must keep both poles gathered in a single hand for the whole loading.",
+            "term": "in one hand",
+            "chinese": "用一只手",
+            "ipa": "/ɪn ˈwʌn ˈhænd/",
+            "originalMeaning": "Held by a single hand, leaving the other free; here, so she can grab the chair or the bar with her free hand.",
+            "synonyms": [
+              "single-handed",
+              "in a single hand"
+            ],
+            "antonyms": [
+              "in both hands",
+              "with both hands"
+            ],
+            "examples": [
+              "She carried her coffee in one hand and her laptop in the other.",
+              "Hold the bag in one hand and the leash in the other."
+            ],
+            "historicalEvolution": "A transparent everyday phrase; nothing idiomatic about its origin."
+          },
+          {
+            "term": "keep something in",
+            "chinese": "把……保持在（某处）",
+            "ipa": "/ˈkip ... ɪn/",
+            "originalMeaning": "To hold or leave something in a certain place or position; here, to hold the poles together the whole time.",
             "synonyms": [
               "hold",
-              "keep hold of",
-              "maintain"
+              "leave"
             ],
             "antonyms": [
               "let go of",
               "drop"
             ],
             "examples": [
-              "Keep both hands on the rail.",
-              "Keep your ticket in one pocket."
+              "Keep your passport in an inside pocket.",
+              "Keep your hands inside the car at all times."
             ],
-            "historicalEvolution": "Old English cepan, 'to seize, hold'; the 'maintain a state' sense is one of its oldest."
+            "historicalEvolution": "Keep comes from late Old English cēpan, to seize or observe; the sense of holding something in a place developed in Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/kip boʊθ poʊlz ɪn wʌn hænd/",
-          "fastIpa": "/kip boʊθ poʊlz ɪn wʌn hænd/",
-          "carefulSpeakerGuide": "KEEP both POLES in one HAND",
+          "slowIpa": "/ˈkip ˈboʊθ ˈpoʊlz ɪn ˈwʌn ˈhænd/",
+          "fastIpa": "/kip̚ ˈboʊθ ˈpoʊlzɪn ˈwʌn ˈhænd/",
+          "carefulSpeakerGuide": "KEEP BOTH POLES / in ONE HAND",
           "fastSpeechFeatures": [
-            "Stress anchors on 'keep', 'poles', and 'hand'.",
-            "The /θ/ of 'both' is fully sounded for clarity."
+            "“Keep both”: the /p/ is unreleased before /b/, [kip̚ ˈboʊθ].",
+            "“poles in”: the /z/ links to “in”, [ˈpoʊlzɪn]."
           ],
-          "intonationAndChunking": "Keep both poles / in one HAND ↘ — instruction, then the key detail.",
-          "keyDifference": "Safety instructions resist reduction; careful and fluent forms nearly coincide."
+          "intonationAndChunking": "Keep BOTH poles ↗ / in ONE hand ↘ — contrastive focus on BOTH and ONE.",
+          "keyDifference": "Careful speech separates every word; fluent speech links “poles in” and doesn't release the /p/ of “keep”."
         },
-        "naturalSpeechIpa": "/kip boʊθ poʊlz ɪn wʌn hænd/",
         "grammar": {
-          "structure": "An imperative: verb 'Keep' + object 'both poles' + place complement 'in one hand'.",
+          "structure": "Imperative “Keep” + object “both poles” + place phrase “in one hand”.",
           "points": [
             {
-              "label": "'keep' + object + complement",
+              "label": "Keep + object + prepositional complement",
               "excerpt": "Keep both poles in one hand",
-              "explanation": "'Keep' here is not 'retain ownership' but 'hold in a position': the place phrase completes the instruction."
+              "explanation": "“Keep” means maintain a state, so the place phrase is required; “Hold” would describe the action without stressing that it lasts."
+            },
+            {
+              "label": "Contrast of quantifiers",
+              "excerpt": "both poles in one hand",
+              "explanation": "“Both” and “one” set up the contrast: two poles, a single hand."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a skier gripping both ski poles in one hand at a chairlift entrance, free hand ready to grab the chair, snowy daylight, medium close-up, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a beginner woman skier gripping both ski poles together in her left hand while her right hand reaches back for an approaching chairlift seat, a lift attendant watching; bright natural mountain daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kip̚ ˈboʊθ ˈpoʊlzɪn ˈwʌn ˈhænd/"
       }
     },
     {
       "id": "17",
       "text": "When should we raise the bar?",
       "speaker": "女主",
-      "ipa": "/wɛn ʃədwi reɪz ðə bɑr/",
+      "ipa": "/wɛn ʃəd wi ˈreɪz ðə ˈbɑr/",
       "image": "rednote/live-lep011/17.webp",
       "sourcePanels": [
         29
       ],
       "focus": "raise the bar",
       "analysis": {
-        "translation": "我们应该什么时候抬起安全杆？",
+        "translation": "我们什么时候把安全杆抬起来？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — asking 'When should we...?' about a safety step is exactly what a first-time rider in the US would ask; on a chairlift 'the bar' is unambiguously the safety bar.",
+          "status": "shared",
+          "explanation": "Yes — natural chairlift talk; “raise the bar” here is the literal safety bar. Americans also say “put the bar up” or “lift the bar”. Out of context the phrase would suggest the idiom about higher standards.",
           "evidence": [
-            "'should' asks for the correct procedure, not permission.",
-            "Note the same words form the famous idiom 'raise the bar' (set higher standards) — here the meaning is purely literal."
+            "“the bar” is the normal skier's shorthand for the chairlift's safety bar.",
+            "“should we …?” asks what the right procedure is.",
+            "The everyday alternative is “When do we put the bar up?”"
           ]
         },
         "terms": [
           {
             "term": "raise the bar",
-            "chinese": "抬起（缆车）安全杆",
-            "ipa": "/reɪz ðə bɑr/",
-            "originalMeaning": "Here, literally to lift the chairlift's safety bar so riders can get off. The identical phrase is also the well-known idiom meaning 'to set a higher standard', but on the lift it is physical.",
+            "chinese": "抬起安全杆；（比喻）提高标准",
+            "ipa": "/ˈreɪz ðə ˈbɑr/",
+            "originalMeaning": "Literally here, to lift the chairlift's safety bar before getting off. As an idiom, it means to set a higher standard.",
             "synonyms": [
-              "lift the bar",
-              "put the bar up"
+              "put the bar up",
+              "lift the bar"
             ],
             "antonyms": [
               "lower the bar",
-              "pull the bar down"
+              "put the bar down"
             ],
             "examples": [
-              "Don't raise the bar too early.",
-              "Raise the bar as we approach the top."
+              "Her first novel raised the bar for everyone in her writing group.",
+              "Wait until you're near the top before you put the bar up."
             ],
-            "historicalEvolution": "'Bar' from Old French barre, a rod or beam; the literal lift sense is direct, while the 'higher standard' idiom comes from high-jump and pole-vault bars in the 20th century."
+            "historicalEvolution": "The idiom comes from the high jump and pole vault, where the crossbar is raised after each round; the chairlift use is simply literal."
+          },
+          {
+            "term": "safety bar",
+            "chinese": "安全杆",
+            "ipa": "/ˈseɪfti ˌbɑr/",
+            "originalMeaning": "The hinged metal bar on a chairlift that is lowered across riders' laps; called just “the bar” in the line.",
+            "synonyms": [
+              "restraint bar",
+              "the bar"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Pull the safety bar down as soon as you sit.",
+              "The kids were swinging their legs under the safety bar."
+            ],
+            "historicalEvolution": "A modern compound; chairlift safety bars became standard in the later twentieth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wɛn ʃəd wi reɪz ðə bɑr/",
-          "fastIpa": "/wɛn ʃədwi reɪz ðə bɑr/",
-          "carefulSpeakerGuide": "WHEN should we RAISE the BAR?",
+          "slowIpa": "/ˈwɛn ʃʊd wi ˈreɪz ðə ˈbɑr/",
+          "fastIpa": "/wɛn ʃəd wi ˈreɪz ðə ˈbɑr/",
+          "carefulSpeakerGuide": "WHEN should we / RAISE the BAR",
           "fastSpeechFeatures": [
-            "'should we' links to /ʃədwi/.",
-            "The question rises on 'bar'."
+            "“should”: weak form [ʃəd].",
+            "“raise the”: /z/ runs straight into /ð/ with no break."
           ],
-          "intonationAndChunking": "When should we / raise the BAR? ↗ — timing first, then the action.",
-          "keyDifference": "Fluent delivery links 'should we'; careful delivery separates them."
+          "intonationAndChunking": "WHEN should we raise the BAR? ↘ — a wh-question with a fall; focus on WHEN and BAR.",
+          "keyDifference": "Careful speech gives “should” a full vowel; fluent speech reduces it to [ʃəd]."
         },
-        "naturalSpeechIpa": "/wɛn ʃədwi reɪz ðə bɑr/",
         "grammar": {
-          "structure": "A wh-question: 'When' + modal 'should' + subject 'we' + verb phrase 'raise the bar'.",
+          "structure": "Wh-question: “When” + modal “should” + subject “we” + verb phrase “raise the bar”.",
           "points": [
             {
-              "label": "'should' for correct procedure",
-              "excerpt": "should we raise",
-              "explanation": "'Should' asks what the right practice is — the done thing at the right moment — rather than what is allowed."
+              "label": "Modal should for asking the right procedure",
+              "excerpt": "When should we raise the bar",
+              "explanation": "“Should” asks what is correct or advisable; “When do we raise the bar?” asks the routine and is equally natural."
+            },
+            {
+              "label": "Subject–auxiliary inversion",
+              "excerpt": "should we",
+              "explanation": "In a wh-question the modal comes before the subject."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of two skiers seated on a moving chairlift looking up at the safety bar, wondering when to lift it, snowy mountain backdrop, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young couple sitting on a moving chairlift with the metal safety bar lowered across their laps, the woman turning to ask the man a question, snowy pine-covered slope below; bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wɛn ʃəd wi ˈreɪz ðə ˈbɑr/"
       }
     },
     {
       "id": "18",
       "text": "At the sign near the top.",
       "speaker": "工作人员",
-      "ipa": "/ət ðə saɪn nɪr ðə tɑp/",
+      "ipa": "/ət̚ ðə ˈsaɪn nɪr ðə ˈtɑp/",
       "image": "rednote/live-lep011/18.webp",
       "sourcePanels": [
         30
       ],
       "focus": "near the top",
       "analysis": {
-        "translation": "到山顶附近的那个标志那里（再抬）。",
+        "translation": "到靠近山顶的那个牌子那儿。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — a prepositional-phrase answer is the natural spoken reply to a 'when' question whose answer is really a place on the route.",
+          "explanation": "Yes — a natural fragment answer in any variety of English.",
           "evidence": [
-            "The answer gives a landmark instead of a time, which is how lift instructions work.",
-            "Ellipsis of 'raise it' is supplied by her question."
+            "The bare prepositional phrase answers “When …?” by pointing to a place along the ride.",
+            "“near the top” is the common way to refer to the upper end of a lift or hill."
           ]
         },
         "terms": [
           {
             "term": "near the top",
-            "chinese": "在接近山顶处",
-            "ipa": "/nɪr ðə tɑp/",
-            "originalMeaning": "Close to the summit end of the lift. The sign near the top station is the signal point for raising the bar.",
+            "chinese": "靠近顶端",
+            "ipa": "/ˈnɪr ðə ˈtɑp/",
+            "originalMeaning": "Close to the highest point; here, close to where the lift unloads.",
             "synonyms": [
-              "by the summit",
-              "close to the top station"
+              "close to the top",
+              "just before the top"
             ],
             "antonyms": [
-              "at the bottom",
-              "halfway up"
+              "near the bottom"
             ],
             "examples": [
-              "The snow gets deeper near the top.",
-              "There's a lodge near the top of the gondola."
+              "There's a great view near the top of the trail.",
+              "The cereal is on the shelf near the top."
             ],
-            "historicalEvolution": "'Top' is Old English topp, a summit or highest point; ski usage simply applies it to the lift's upper end."
+            "historicalEvolution": "A transparent phrase; top in the sense of highest point is from Old English topp."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ət ðə saɪn nɪr ðə tɑp/",
-          "fastIpa": "/ət ðə saɪn nɪr ðə tɑp/",
-          "carefulSpeakerGuide": "at the SIGN near the TOP",
+          "slowIpa": "/æt ðə ˈsaɪn ˈnɪr ðə ˈtɑp/",
+          "fastIpa": "/ət̚ ðə ˈsaɪn nɪr ðə ˈtɑp/",
+          "carefulSpeakerGuide": "at the SIGN / near the TOP",
           "fastSpeechFeatures": [
-            "'at' weakens to /ət/.",
-            "Stress lands on 'sign' and 'top', the two landmarks."
+            "“At the”: weak [ət] with the /t/ unreleased before /ð/.",
+            "“the”: weak form [ðə] before consonants."
           ],
-          "intonationAndChunking": "At the sign / near the TOP ↘ — a falling, factual answer.",
-          "keyDifference": "Little reduction beyond the weak 'at'; landmark answers are delivered plainly."
+          "intonationAndChunking": "At the SIGN ↗ / near the TOP ↘ — focus on SIGN, with TOP completing the description.",
+          "keyDifference": "Careful speech says a full [æt]; fluent speech weakens it to [ət̚]."
         },
-        "naturalSpeechIpa": "/ət ðə saɪn nɪr ðə tɑp/",
         "grammar": {
-          "structure": "An elliptical answer: a place phrase 'At the sign near the top' standing in for '(Raise it) at the sign near the top'.",
+          "structure": "Elliptical answer: prepositional phrase “At the sign” + postmodifying phrase “near the top”.",
           "points": [
             {
-              "label": "Place-for-time answer",
-              "excerpt": "At the sign near the top",
-              "explanation": "Her 'when' is answered with a 'where' because on a moving lift, position is the practical clock."
+              "label": "Elliptical answer",
+              "excerpt": "At the sign near the top.",
+              "explanation": "Stands for “Raise it at the sign near the top”; the question supplies the missing verb."
+            },
+            {
+              "label": "Prepositional phrase as postmodifier",
+              "excerpt": "the sign near the top",
+              "explanation": "“Near the top” identifies which sign, so “the” is definite."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a small instructional sign on a pole near the top station of a chairlift, skiers approaching, snowy daylight, wide shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 wide shot from a chairlift looking uphill toward the unloading station, a roadside-style sign post visible on a pole beside the cable near the top, with a lift attendant's arm pointing ahead in the foreground; bright natural mountain light. The sign is blank-faced with no readable lettering. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ət̚ ðə ˈsaɪn nɪr ðə ˈtɑp/"
       }
     },
     {
       "id": "19",
       "text": "Give everyone a heads-up first.",
       "speaker": "工作人员",
-      "ipa": "/ɡɪv ˈɛvriwʌn ə hɛdzʌp fɚst/",
+      "ipa": "/ɡɪv ˈɛvriwʌnə ˈhɛdzʌp ˈfɝst/",
       "image": "rednote/live-lep011/19.webp",
       "sourcePanels": [
         31,
@@ -1359,110 +1451,118 @@
       ],
       "focus": "heads-up",
       "analysis": {
-        "translation": "先给大家提个醒。",
+        "translation": "先跟大家打个招呼。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — 'give someone a heads-up' is a signature American phrase for warning people in advance, used in workplaces, sports, and daily life.",
+          "explanation": "Yes — natural and characteristically American: “heads-up” in the sense of a warning originated in American English and is very common in everyday speech.",
           "evidence": [
-            "The noun 'heads-up' for an advance warning is characteristically American.",
-            "'first' sequences it before the action, a standard safety habit."
+            "“give someone a heads-up” is the standard American collocation for warning or alerting someone in advance.",
+            "“first” means before you raise the bar.",
+            "British English also uses “heads-up” now, but it remains strongly American in flavor."
           ]
         },
         "terms": [
           {
-            "term": "heads-up",
-            "chinese": "事先提醒；预警",
-            "ipa": "/hɛdz ʌp/",
-            "originalMeaning": "An advance warning that lets people prepare. Before raising the bar, riders should warn everyone sharing the chair.",
+            "term": "give someone a heads-up",
+            "chinese": "提前提醒某人",
+            "ipa": "/ˈɡɪv ... ə ˈhɛdzˌʌp/",
+            "originalMeaning": "To warn or tell someone in advance about something that is about to happen; here, to tell the others on the chair before lifting the bar so they don't get hit.",
             "synonyms": [
-              "advance warning",
-              "a word of warning",
-              "notice"
+              "warn",
+              "let someone know",
+              "tip someone off"
             ],
-            "antonyms": [],
+            "antonyms": [
+              "catch someone off guard",
+              "surprise"
+            ],
             "examples": [
-              "Thanks for the heads-up.",
-              "Give me a heads-up before you visit."
+              "Can you give me a heads-up before your parents come over?",
+              "Thanks for the heads-up about the road closure."
             ],
-            "historicalEvolution": "From the warning cry 'heads up!' (watch out above), used in sports and workplaces since the early 20th century; the noun use followed."
+            "historicalEvolution": "From the shouted warning “Heads up!”, meaning look up, recorded in American English in the early twentieth century; the noun meaning advance notice is from the later twentieth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɡɪv ˈɛvriˌwʌn ə hɛdz ʌp fɚst/",
-          "fastIpa": "/ɡɪv ˈɛvriwʌn ə hɛdzʌp fɚst/",
-          "carefulSpeakerGuide": "give EV-ery-one a HEADS-UP FIRST",
+          "slowIpa": "/ˈɡɪv ˈɛvriˌwʌn ə ˈhɛdzˌʌp ˈfɝst/",
+          "fastIpa": "/ɡɪv ˈɛvriwʌnə ˈhɛdzʌp ˈfɝst/",
+          "carefulSpeakerGuide": "GIVE EV-ery-one / a HEADS-up FIRST",
           "fastSpeechFeatures": [
-            "'everyone' compresses to /ˈɛvriwʌn/.",
-            "'heads-up' runs together as /hɛdzʌp/.",
-            "'first' weakens its vowel to /fɚst/ after the stress peak."
+            "“everyone a”: the /n/ links into the article, [ˈɛvriwʌnə].",
+            "“heads-up”: the /z/ links into “up”, [ˈhɛdzʌp]."
           ],
-          "intonationAndChunking": "Give everyone / a heads-up FIRST ↘ — the warning, sequenced before the action.",
-          "keyDifference": "Fluent delivery compresses 'everyone' and 'heads-up'; careful delivery separates them."
+          "intonationAndChunking": "Give EVeryone a HEADS-up ↗ / FIRST ↘ — main focus on HEADS-up, with FIRST as a final add-on.",
+          "keyDifference": "Careful speech separates “everyone” and “a”; fluent speech links them and runs the whole command together."
         },
-        "naturalSpeechIpa": "/ɡɪv ˈɛvriwʌn ə hɛdzʌp fɚst/",
         "grammar": {
-          "structure": "An imperative with a double-object pattern: 'Give' + indirect object 'everyone' + direct object 'a heads-up' + sequencer 'first'.",
+          "structure": "Imperative “Give” + indirect object “everyone” + direct object “a heads-up” + adverb “first”.",
           "points": [
             {
-              "label": "Double object with 'give'",
+              "label": "Ditransitive verb (indirect + direct object)",
               "excerpt": "Give everyone a heads-up",
-              "explanation": "'Give + person + thing' needs no preposition; the 'thing' here is information, a warning delivered in advance."
+              "explanation": "The recipient comes before the thing given, the usual order; “give a heads-up to everyone” is possible but heavier."
+            },
+            {
+              "label": "Adverb of sequence",
+              "excerpt": "first",
+              "explanation": "“First” means before doing the action just discussed (raising the bar)."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a skier turning to warn fellow chairlift passengers before lifting the safety bar, snowy mountain, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of three skiers on a moving chairlift, the young woman on the end turning to the others and speaking as she rests a hand on the lowered safety bar, unloading station visible ahead; bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɡɪv ˈɛvriwʌnə ˈhɛdzʌp ˈfɝst/"
       }
     },
     {
       "id": "20",
       "text": "Could you let them know I'll need help getting off?",
       "speaker": "女主",
-      "ipa": "/kədʒə lɛtəm noʊ aɪl nid hɛlp ˈɡɛɾɪŋ ɔf/",
+      "ipa": "/kʊdʒə ˈlɛɾəm ˈnoʊ ɑl ˈnid ˈhɛlp ˈɡɛɾɪŋ ˈɔf/",
       "image": "rednote/live-lep011/20.webp",
       "sourcePanels": [
         34
       ],
       "focus": "getting off",
       "analysis": {
-        "translation": "你能告诉（山顶的）他们，我下车时需要帮忙吗？",
+        "translation": "能麻烦你跟上面的人说一声，我下缆车时需要帮忙吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'let them know' is the standard American phrase for passing a message along, and 'getting off' is the everyday verb for leaving a lift or vehicle.",
+          "status": "shared",
+          "explanation": "Yes — natural, polite request wording used across English varieties.",
           "evidence": [
-            "Asking staff to relay a message is a recognized lift-area routine.",
-            "'need help getting off' states the need plainly without drama."
+            "“Could you let them know …?” is a standard polite request to pass on information.",
+            "“them” refers to the staff at the top; context makes it clear.",
+            "“need help getting off” uses the normal -ing complement after “help”."
           ]
         },
         "terms": [
           {
-            "term": "let them know",
-            "chinese": "告诉他们；通知他们",
-            "ipa": "/lɛt ðɛm noʊ/",
-            "originalMeaning": "To inform people; to pass a message on. She asks the operator to tell the top-station staff about her in advance.",
+            "term": "let someone know",
+            "chinese": "告诉某人；通知某人",
+            "ipa": "/ˈlɛt ... ˈnoʊ/",
+            "originalMeaning": "To tell someone or inform them about something; here, to pass a message to the attendants at the top.",
             "synonyms": [
-              "tell them",
-              "inform them",
-              "pass the word"
+              "tell",
+              "inform",
+              "give someone a heads-up"
             ],
             "antonyms": [
-              "keep it from them",
-              "say nothing"
+              "keep someone in the dark"
             ],
             "examples": [
-              "Let them know we're running late.",
-              "Could you let her know I called?"
+              "Let me know if you need a ride to the airport.",
+              "Can you let the team know the meeting moved to three?"
             ],
-            "historicalEvolution": "From causative 'let' (allow) weakened into 'inform': letting someone know means causing them to know, a pattern standard since Middle English."
+            "historicalEvolution": "Uses let in its sense of allow or cause; the phrase is long established in English."
           },
           {
             "term": "get off",
             "chinese": "下（车/缆车）",
-            "ipa": "/ɡɛt ɔf/",
-            "originalMeaning": "To leave or dismount from a vehicle or lift. Unloading from a moving chair is the hard part for a beginner.",
+            "ipa": "/ˌɡɛt ˈɔf/",
+            "originalMeaning": "To leave a vehicle, ride or lift; here, to stand up and ski off the chairlift at the top.",
             "synonyms": [
-              "get out (of a car)",
-              "unload (lift term)",
-              "disembark (formal)"
+              "unload",
+              "climb off",
+              "dismount"
             ],
             "antonyms": [
               "get on",
@@ -1470,240 +1570,267 @@
             ],
             "examples": [
               "We get off at the next stop.",
-              "She needs help getting off the lift."
+              "Wait for the bus to stop completely before you get off."
             ],
-            "historicalEvolution": "A path phrasal verb from 'get' + 'off' (away from a surface), the mirror image of 'get on'."
+            "historicalEvolution": "A combination of get and off recorded since Middle English; the sense of leaving a vehicle is common from the nineteenth century."
+          },
+          {
+            "term": "need help doing something",
+            "chinese": "做某事需要帮忙",
+            "ipa": "/ˈnid ˈhɛlp .../",
+            "originalMeaning": "To require assistance with an action; here, with getting off the lift safely.",
+            "synonyms": [
+              "need a hand with"
+            ],
+            "antonyms": [
+              "manage on one's own"
+            ],
+            "examples": [
+              "Do you need help carrying those boxes?",
+              "My grandma needs help getting in and out of the car."
+            ],
+            "historicalEvolution": "The -ing complement after help is a common modern English pattern."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/kʊd jə lɛt ðɛm noʊ aɪl nid hɛlp ˈɡɛtɪŋ ɔf/",
-          "fastIpa": "/kədʒə lɛtəm noʊ aɪl nid hɛlp ˈɡɛɾɪŋ ɔf/",
-          "carefulSpeakerGuide": "could you LET them KNOW I'll need HELP GET-ting OFF?",
+          "slowIpa": "/kʊd ju ˈlɛt ðɛm ˈnoʊ aɪl ˈnid ˈhɛlp ˈɡɛtɪŋ ˈɔf/",
+          "fastIpa": "/kʊdʒə ˈlɛɾəm ˈnoʊ ɑl ˈnid ˈhɛlp ˈɡɛɾɪŋ ˈɔf/",
+          "carefulSpeakerGuide": "could you LET them KNOW / I'll NEED HELP / GET-ting OFF",
           "fastSpeechFeatures": [
-            "'could you' fuses to /kədʒə/.",
-            "'let them' compresses to /lɛtəm/.",
-            "The /t/ of 'getting' flaps to /ɾ/."
+            "“could you”: coalesces to [kʊdʒə].",
+            "“let them”: “them” weakens to [əm] and the /t/ flaps, [ˈlɛɾəm].",
+            "“I'll”: reduces to [ɑl].",
+            "“getting”: flapped /t/, [ˈɡɛɾɪŋ]."
           ],
-          "intonationAndChunking": "Could you let them know / I'll need help getting OFF? ↗ — request, then the message.",
-          "keyDifference": "Fluent delivery fuses 'could you' and flaps 'getting'; careful delivery keeps both crisp."
+          "intonationAndChunking": "Could you let them KNOW ↗ / I'll need HELP getting OFF? ↗ — polite rise at the end; focus on HELP.",
+          "keyDifference": "Careful speech says “them” and “I'll” in full; fluent speech gives [ˈlɛɾəm] and [ɑl] and flaps “getting”."
         },
-        "naturalSpeechIpa": "/kədʒə lɛtəm noʊ aɪl nid hɛlp ˈɡɛɾɪŋ ɔf/",
         "grammar": {
-          "structure": "A polite request with an embedded statement: 'Could you let them know' + content clause 'I'll need help getting off'.",
+          "structure": "Polite yes/no question “Could you let them know” + object clause with zero that: “I'll need help getting off”.",
           "points": [
             {
-              "label": "Relay pattern 'let them know'",
-              "excerpt": "let them know I'll need help",
-              "explanation": "'Let them know' takes a whole clause as the message; the future ''ll' inside it reports her anticipated need."
+              "label": "Let + object + bare infinitive",
+              "excerpt": "let them know",
+              "explanation": "“Let” is followed by an object and a bare infinitive, never “to know”."
             },
             {
-              "label": "'need help' + gerund",
-              "excerpt": "need help getting off",
-              "explanation": "After 'need help', the activity takes the -ing form: 'help (with) getting off' compressed into 'help getting off'."
+              "label": "Object clause with zero that",
+              "excerpt": "I'll need help getting off",
+              "explanation": "The clause is what they should be told; “that” is dropped, as is usual in speech. “Will” predicts a need at the top."
+            },
+            {
+              "label": "Need help + -ing",
+              "excerpt": "help getting off",
+              "explanation": "After “need help”, the action takes the -ing form; “help to get off” is less natural here."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a nervous skier asking a lift operator to pass a message to the top station, holding her poles tightly, snowy daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a chairlift loading station: a nervous young woman skier speaks to a lift attendant who holds a handheld two-way radio, the next chair arriving behind her; bright natural daylight on snow. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kʊdʒə ˈlɛɾəm ˈnoʊ ɑl ˈnid ˈhɛlp ˈɡɛɾɪŋ ˈɔf/"
       }
     },
     {
       "id": "21",
       "text": "Absolutely.",
       "speaker": "工作人员",
-      "ipa": "/ˌæbsəˈlutli/",
+      "ipa": "/ˌæbsəˈluʔli/",
       "image": "rednote/live-lep011/21.webp",
       "sourcePanels": [
         35
       ],
       "focus": "Absolutely",
       "analysis": {
-        "translation": "当然，没问题。",
+        "translation": "当然没问题。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — a standalone 'Absolutely.' is the heartiest American yes, stronger than 'Sure' and common from service staff.",
+          "explanation": "Yes — natural; an enthusiastic one-word “Absolutely” to agree to a request is especially typical of American service talk.",
           "evidence": [
-            "It promises the relay without hesitation.",
-            "The four confident syllables reassure the nervous rider."
+            "“Absolutely” as a stand-alone yes is very common in American customer-facing speech.",
+            "It sounds warmer and more emphatic than “Sure” or “Yes”."
           ]
         },
         "terms": [
           {
             "term": "absolutely",
-            "chinese": "当然；完全可以",
+            "chinese": "当然；绝对可以",
             "ipa": "/ˌæbsəˈlutli/",
-            "originalMeaning": "As a response, 'Absolutely' means 'yes, completely, without question'. He will radio the top station.",
+            "originalMeaning": "Used as an emphatic yes; in general use, completely or totally. Here, the attendant gladly agrees to radio ahead.",
             "synonyms": [
               "of course",
               "definitely",
-              "sure thing"
+              "certainly"
             ],
             "antonyms": [
-              "no way",
-              "not a chance"
+              "absolutely not",
+              "no way"
             ],
             "examples": [
-              "Can you help me? — Absolutely.",
-              "Absolutely, I'll be there."
+              "“Can I bring a friend?” “Absolutely!”",
+              "The hotel staff were absolutely wonderful."
             ],
-            "historicalEvolution": "From Latin absolutus, 'set free, complete'; the hearty standalone agreement is a 20th-century conversational use."
+            "historicalEvolution": "From absolute, via Old French from Latin absolutus, unrestricted; the use as a one-word emphatic yes became common in the twentieth century."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ˌæbsəˈlutli/",
-          "fastIpa": "/ˌæbsəˈlutli/",
+          "fastIpa": "/ˌæbsəˈluʔli/",
           "carefulSpeakerGuide": "ab-so-LUTE-ly",
           "fastSpeechFeatures": [
-            "Stress on the third syllable '-lute-'.",
-            "A firm falling pitch closes the promise."
+            "“-lutely”: the /t/ before /l/ becomes a glottal stop, [ˈluʔli]."
           ],
-          "intonationAndChunking": "Ab-so-LUTE-ly ↘ — a confident falling yes.",
-          "keyDifference": "Careful and fluent forms coincide; the word resists reduction."
+          "intonationAndChunking": "abso-LUTEly ↘ — a warm, strong fall on LUTE.",
+          "keyDifference": "Careful speech releases a clear /t/; fluent speech uses a glottal stop."
         },
-        "naturalSpeechIpa": "/ˌæbsəˈlutli/",
         "grammar": {
-          "structure": "A standalone adverb functioning as a complete response.",
+          "structure": "One-word response: adverb “Absolutely” standing for a full yes.",
           "points": [
             {
-              "label": "Adverb as answer",
+              "label": "Adverb as an elliptical response",
               "excerpt": "Absolutely",
-              "explanation": "The adverb answers the whole request clause; its completeness ('without qualification') is exactly the reassurance she needs."
+              "explanation": "The adverb alone answers the request; the full sense (“Absolutely, I'll tell them”) is understood."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a lift operator giving a confident, reassuring nod to a nervous skier, radio in hand, snowy station, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a smiling ski lift attendant raising a handheld two-way radio to his mouth beside the lift hut, chairlift and snowy slope behind; bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌæbsəˈluʔli/"
       }
     },
     {
       "id": "22",
       "text": "I'll radio ahead.",
       "speaker": "工作人员",
-      "ipa": "/aɪl ˈreɪdioʊ əˈhɛd/",
+      "ipa": "/ɑl ˈreɪdioʊ wəˈhɛd/",
       "image": "rednote/live-lep011/22.webp",
       "sourcePanels": [
         36
       ],
       "focus": "radio ahead",
       "analysis": {
-        "translation": "我会用对讲机提前通知上面。",
+        "translation": "我用对讲机提前跟上面说一声。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'radio' as a verb and 'ahead' for sending word up the mountain are standard American patrol and operations vocabulary.",
+          "status": "shared",
+          "explanation": "Yes — natural; “radio” as a verb with “ahead” is standard in English for staff, police and pilots.",
           "evidence": [
-            "Mountain staff communicate by radio as a matter of routine.",
-            "The contracted 'I'll' makes it an immediate commitment."
+            "“radio” used as a verb means send a message by two-way radio.",
+            "“ahead” means to the place you are going, before you arrive, as in “call ahead”."
           ]
         },
         "terms": [
           {
             "term": "radio ahead",
-            "chinese": "用无线电提前通知",
-            "ipa": "/ˈreɪdiˌoʊ əˈhɛd/",
-            "originalMeaning": "To send a radio message to people further along before someone arrives. He will warn the top-station operator that she needs help unloading.",
+            "chinese": "提前用对讲机通知",
+            "ipa": "/ˈreɪdioʊ əˈhɛd/",
+            "originalMeaning": "To send a radio message to people at a destination before someone arrives; here, to tell the top attendants she will need help.",
             "synonyms": [
-              "call ahead (by phone)",
-              "send word ahead"
+              "call ahead",
+              "give them a heads-up by radio"
             ],
             "antonyms": [],
             "examples": [
-              "The patrol radioed ahead to the summit.",
-              "I'll radio ahead so they're ready for us."
+              "The ranger radioed ahead to let the camp know we were coming.",
+              "I'll call ahead and see if they have a table for six."
             ],
-            "historicalEvolution": "'Radio' became a verb in the early 20th century with wireless communication; 'ahead' marks the message traveling before the person."
+            "historicalEvolution": "Radio, short for radiotelegraphy, appears in the early twentieth century and was used as a verb from the 1910s–20s; “ahead” follows the pattern of “call ahead”."
           }
         ],
         "pronunciation": {
           "slowIpa": "/aɪl ˈreɪdiˌoʊ əˈhɛd/",
-          "fastIpa": "/aɪl ˈreɪdioʊ əˈhɛd/",
+          "fastIpa": "/ɑl ˈreɪdioʊ wəˈhɛd/",
           "carefulSpeakerGuide": "I'll RA-di-o a-HEAD",
           "fastSpeechFeatures": [
-            "'radio' compresses from three syllables toward two in fast speech.",
-            "Stress lands on 'head', the destination of the message."
+            "“I'll”: reduces to [ɑl].",
+            "“radio ahead”: a [w] glide links the final [oʊ] to the schwa of “ahead”."
           ],
-          "intonationAndChunking": "I'll radio a-HEAD ↘ — a settled commitment.",
-          "keyDifference": "Fluent delivery trims 'radio'; careful delivery gives it three full syllables."
+          "intonationAndChunking": "I'll RAdio aHEAD ↘ — one group; stress on RA and HEAD, final fall.",
+          "keyDifference": "Careful speech keeps “radio” and “ahead” apart; fluent speech glides them together with [w]."
         },
-        "naturalSpeechIpa": "/aɪl ˈreɪdioʊ əˈhɛd/",
         "grammar": {
-          "structure": "One clause: subject 'I' + future ''ll' + verb 'radio' (converted from the noun) + particle 'ahead'.",
+          "structure": "Main clause: subject “I” + contracted “’ll” + verb “radio” + adverb “ahead”.",
           "points": [
             {
-              "label": "Noun-to-verb conversion",
+              "label": "Will for a spontaneous offer",
+              "excerpt": "I'll radio",
+              "explanation": "“’ll” is used for a decision made at the moment of speaking; “I'm going to radio” would suggest a plan already made."
+            },
+            {
+              "label": "Noun used as a verb",
               "excerpt": "radio ahead",
-              "explanation": "English freely converts equipment nouns into verbs — 'radio', 'phone', 'text'; 'ahead' adds the 'in advance' meaning."
+              "explanation": "English often turns a device noun into a verb (radio, text, phone); “ahead” adds “to the destination in advance”."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a lift operator speaking into a handheld radio to alert the summit station, snowy lift terminal, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a ski lift attendant at the bottom station speaking into a handheld two-way radio while looking up the lift line, chairs carrying skiers uphill behind him; bright natural daylight on snow. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɑl ˈreɪdioʊ wəˈhɛd/"
       }
     },
     {
       "id": "23",
       "text": "There's the sign.",
       "speaker": "男友",
-      "ipa": "/ðɛrz ðə saɪn/",
+      "ipa": "/ˈðɚz ðə ˈsaɪn/",
       "image": "rednote/live-lep011/23.webp",
       "sourcePanels": [
         38
       ],
       "focus": "the sign",
       "analysis": {
-        "translation": "标志到了（就在那儿）。",
+        "translation": "牌子到了。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'There's the...' is the universal spoken formula for spotting the thing you have been watching for.",
+          "explanation": "Yes — the natural way to point something out as it comes into view, in any variety.",
           "evidence": [
-            "The presentative 'there's' announces a sighting, not a location fact.",
-            "It triggers the next step in their plan: raising the bar."
+            "“There's …” with stress on “There” points to something now visible, not just existence.",
+            "“the sign” is definite because it was just mentioned."
           ]
         },
         "terms": [
           {
             "term": "there's",
-            "chinese": "（指着）那就是；到了",
+            "chinese": "……就在那儿（指出某物）",
             "ipa": "/ðɛrz/",
-            "originalMeaning": "In its pointing use, 'there's + noun' announces that the awaited thing has appeared. The sign they were told about is now in view.",
+            "originalMeaning": "Used with stress to point out something you can now see; here, the sign telling them to raise the bar.",
             "synonyms": [
-              "there it is",
-              "that's the one"
+              "here's",
+              "look, there's"
             ],
             "antonyms": [],
             "examples": [
-              "There's the sign, slow down.",
-              "There's our exit."
+              "There's our bus — run!",
+              "Oh, there's my phone; I thought I'd lost it."
             ],
-            "historicalEvolution": "'There is' used to point at something just spotted is an old deictic pattern, contracted in speech for centuries."
+            "historicalEvolution": "There is goes back to Old English; the contraction there's is common in speech from Early Modern English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðɛrz ðə saɪn/",
-          "fastIpa": "/ðɛrz ðə saɪn/",
-          "carefulSpeakerGuide": "there's the SIGN",
+          "slowIpa": "/ˈðɛrz ðə ˈsaɪn/",
+          "fastIpa": "/ˈðɚz ðə ˈsaɪn/",
+          "carefulSpeakerGuide": "THERE'S the SIGN",
           "fastSpeechFeatures": [
-            "'there's' is a single syllable /ðɛrz/.",
-            "Stress and a slight rise land on 'sign', the spotted landmark."
+            "“There's”: the vowel reduces toward [ɚ], giving [ðɚz].",
+            "“There's the”: /z/ runs straight into /ð/."
           ],
-          "intonationAndChunking": "There's the SIGN ↗↘ — the small peak of a successful sighting.",
-          "keyDifference": "Careful and fluent forms match; the contraction is standard."
+          "intonationAndChunking": "THERE'S the SIGN ↘ — stress on THERE (pointing) and SIGN, falling.",
+          "keyDifference": "Careful speech has a clear [ɛr] in “there's”; fluent speech shortens it to [ðɚz]."
         },
-        "naturalSpeechIpa": "/ðɛrz ðə saɪn/",
         "grammar": {
-          "structure": "A presentative sentence: 'There's' + definite noun phrase 'the sign'.",
+          "structure": "Presentational clause: deictic “There” + contracted “’s” + subject “the sign”.",
           "points": [
             {
-              "label": "Presentative 'there's'",
+              "label": "Deictic there (pointing), not existential",
               "excerpt": "There's the sign",
-              "explanation": "Unlike existential 'there is' for new information, this use points at a specific, expected item — hence the definite 'the sign'."
+              "explanation": "Stressed “there” points to a place; unlike existential “there's a …”, it takes a definite noun and means “look, it's over there”."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of skiers on a chairlift spotting the instructional sign near the top station, one pointing, snowy daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 over-the-shoulder shot from a moving chairlift, a young man pointing ahead at a blank square sign on a post beside the lift line near the top station, snowy slope and pine trees below; bright natural daylight. The sign face carries no readable lettering. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈðɚz ðə ˈsaɪn/"
       }
     },
     {
       "id": "24",
       "text": "Ready for the bar?",
       "speaker": "男友",
-      "ipa": "/ˈrɛdi fɚ ðə bɑr/",
+      "ipa": "/ˈrɛɾi fɚ ðə ˈbɑr/",
       "image": "rednote/live-lep011/24.webp",
       "sourcePanels": [
         39
@@ -1712,74 +1839,82 @@
       "analysis": {
         "translation": "准备好抬杆了吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the clipped check 'Ready for the bar?' is natural chairlift talk; shared context makes 'the bar' unambiguous between skiers.",
+          "status": "shared",
+          "explanation": "Yes — natural clipped speech; with the bar already the topic, “Ready for the bar?” is clear. Out of context, “Ready to put the bar up?” would be more explicit.",
           "evidence": [
-            "Riders coordinate the bar lift with a quick check like this.",
-            "Dropping 'Are you' is standard in quick spoken questions."
+            "Dropping “Are you” before “ready” is very common in casual American and British speech.",
+            "“the bar” refers to raising the safety bar, understood from the earlier exchange."
           ]
         },
         "terms": [
           {
-            "term": "the bar",
-            "chinese": "（缆车）安全杆",
-            "ipa": "/ðə bɑr/",
-            "originalMeaning": "In this context, the chairlift's safety bar that folds down over riders' laps. He checks she is ready before lifting it.",
+            "term": "ready for",
+            "chinese": "为……做好准备",
+            "ipa": "/ˈrɛdi fɔr/",
+            "originalMeaning": "Prepared for an event or action; here, prepared for him to raise the safety bar.",
             "synonyms": [
-              "the safety bar",
-              "the restraining bar"
+              "set for",
+              "prepared for"
             ],
-            "antonyms": [],
+            "antonyms": [
+              "not ready for",
+              "unprepared for"
+            ],
             "examples": [
-              "Hands on the bar, please.",
-              "Wait for the sign to lift the bar."
+              "Are you ready for the interview tomorrow?",
+              "The kids are ready for bed."
             ],
-            "historicalEvolution": "'Bar' from Old French barre, a rod or beam; the chairlift safety bar keeps the direct physical sense."
+            "historicalEvolution": "Ready comes from Old English rǣde, prepared; ready for + noun has been used since Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈrɛdi fɔr ðə bɑr/",
-          "fastIpa": "/ˈrɛdi fɚ ðə bɑr/",
-          "carefulSpeakerGuide": "READ-y for the BAR?",
+          "slowIpa": "/ˈrɛdi fɔr ðə ˈbɑr/",
+          "fastIpa": "/ˈrɛɾi fɚ ðə ˈbɑr/",
+          "carefulSpeakerGuide": "READ-y for the BAR",
           "fastSpeechFeatures": [
-            "'for' weakens to /fɚ/.",
-            "The question rises on 'bar'."
+            "“for”: weak form [fɚ].",
+            "“ready”: the /d/ is a quick flap [ɾ]."
           ],
-          "intonationAndChunking": "Ready / for the BAR? ↗ — a quick coordination check.",
-          "keyDifference": "Fluent delivery weakens 'for'; careful delivery restores it."
+          "intonationAndChunking": "READy for the BAR? ↗ — a yes/no rise; focus on BAR.",
+          "keyDifference": "Careful speech says a full [fɔr]; fluent speech weakens it to [fɚ]."
         },
-        "naturalSpeechIpa": "/ˈrɛdi fɚ ðə bɑr/",
         "grammar": {
-          "structure": "An elliptical question: '(Are you) ready for the bar?', with subject and auxiliary dropped.",
+          "structure": "Elliptical yes/no question: “(Are you) ready for the bar?”",
           "points": [
             {
-              "label": "Dropped auxiliary",
-              "excerpt": "Ready for the bar",
-              "explanation": "Quick check questions drop 'Are you' when the situation is shared; the adjective 'ready' carries the question with rising intonation."
+              "label": "Ellipsis of subject and auxiliary",
+              "excerpt": "Ready for the bar?",
+              "explanation": "“Are you” is dropped, which is normal in casual questions; rising intonation keeps it a question."
+            },
+            {
+              "label": "Noun standing for an action",
+              "excerpt": "the bar",
+              "explanation": "“The bar” stands for “raising the bar”; context fills in the action."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a skier turning to his partner with a hand on the chairlift safety bar, checking she is ready, snowy mountain backdrop, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young couple on a chairlift nearing the top station, the man gripping the lowered safety bar and glancing at his girlfriend, who nods; snowy slope and lift station ahead, bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈrɛɾi fɚ ðə ˈbɑr/"
       }
     },
     {
       "id": "25",
       "text": "Ready.",
       "speaker": "女主",
-      "ipa": "/ˈrɛdi/",
+      "ipa": "/ˈrɛɾi/",
       "image": "rednote/live-lep011/25.webp",
       "sourcePanels": [
         40
       ],
       "focus": "Ready",
       "analysis": {
-        "translation": "准备好了。",
+        "translation": "好了。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — the one-word 'Ready.' is the universal confirmation in any coordinated physical task.",
+          "explanation": "Yes — answering “Ready …?” with “Ready.” is natural in every variety.",
           "evidence": [
-            "It answers his check completely.",
-            "Its calm brevity contrasts with her earlier panic — she has settled."
+            "Repeating the key word of a question is a common way to answer yes.",
+            "It sounds more decisive than “Yes”."
           ]
         },
         "terms": [
@@ -1787,52 +1922,52 @@
             "term": "ready",
             "chinese": "准备好了",
             "ipa": "/ˈrɛdi/",
-            "originalMeaning": "Prepared and willing. Her single word confirms she is set for the bar to come up.",
+            "originalMeaning": "Prepared to act right now; here, she confirms he can raise the bar.",
             "synonyms": [
               "all set",
-              "good to go"
+              "good to go",
+              "set"
             ],
             "antonyms": [
-              "not ready",
-              "hang on"
+              "not yet",
+              "not ready"
             ],
             "examples": [
-              "Ready when you are.",
-              "Dinner's ready."
+              "“Can we leave?” “Ready when you are.”",
+              "Dinner's ready — come and eat."
             ],
-            "historicalEvolution": "Old English ræde, 'prepared, equipped'; the one-word confirmation is a conversational staple."
+            "historicalEvolution": "From Old English rǣde, prepared, with the later -y suffix."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ˈrɛdi/",
-          "fastIpa": "/ˈrɛdi/",
+          "fastIpa": "/ˈrɛɾi/",
           "carefulSpeakerGuide": "READ-y",
           "fastSpeechFeatures": [
-            "Two even syllables with a settling fall.",
-            "No hesitation sounds remain in her voice."
+            "“ready”: the /d/ between vowels becomes a flap [ɾ]."
           ],
-          "intonationAndChunking": "READ-y ↘ — one calm beat of confirmation.",
-          "keyDifference": "Careful and fluent forms are identical."
+          "intonationAndChunking": "READy ↘ — a short, firm fall.",
+          "keyDifference": "Careful speech has a clear /d/; fluent speech uses a quick flap."
         },
-        "naturalSpeechIpa": "/ˈrɛdi/",
         "grammar": {
-          "structure": "An elliptical answer: '(I'm) ready', with subject and copula dropped.",
+          "structure": "One-word elliptical answer: adjective “Ready” standing for “I'm ready.”",
           "points": [
             {
-              "label": "Elliptical confirmation",
+              "label": "Echo answer (ellipsis)",
               "excerpt": "Ready",
-              "explanation": "The adjective alone answers because his question supplied the frame 'ready for the bar'."
+              "explanation": "Repeats the key word of the question in place of a full “Yes, I'm ready.”"
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a skier giving a calm nod on a chairlift, hands ready on the safety bar, snowy daylight, medium close-up, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young woman on a chairlift nodding confidently with both ski poles in one hand, the lowered safety bar in front of her and the top station approaching; bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈrɛɾi/"
       }
     },
     {
       "id": "26",
       "text": "Keep your tips up.",
       "speaker": "画外音",
-      "ipa": "/kip jɚ tɪps ʌp/",
+      "ipa": "/kip jɚ ˈtɪpˈsʌp/",
       "image": "rednote/live-lep011/26.webp",
       "sourcePanels": [
         44,
@@ -1840,86 +1975,106 @@
       ],
       "focus": "tips up",
       "analysis": {
-        "translation": "把雪板前端抬起来！",
+        "translation": "把雪板板头翘起来。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Keep your tips up!' is the standard shouted instruction at American chairlift unloading areas, called out by top-station staff.",
+          "status": "shared",
+          "explanation": "Yes — standard skier instruction; “tips” for the front ends of skis is the normal term in any variety.",
           "evidence": [
-            "'tips' for ski tips is universal ski vocabulary.",
-            "The imperative is shouted because the chair keeps moving."
+            "“Keep your tips up” is a familiar reminder on chairlifts so the ski fronts don't catch the snow when unloading.",
+            "“Keep” + object + adverb tells someone to hold a position."
           ]
         },
         "terms": [
           {
             "term": "tips",
-            "chinese": "雪板前端；板头",
+            "chinese": "雪板板头",
             "ipa": "/tɪps/",
-            "originalMeaning": "The upturned front ends of the skis. Keeping them raised prevents them catching on the unloading ramp.",
+            "originalMeaning": "The front, upturned ends of skis; in general use, the pointed end of something. Here, she must lift the fronts of her skis as she arrives at the ramp.",
             "synonyms": [
               "ski tips",
-              "the front of your skis"
+              "fronts of the skis"
             ],
             "antonyms": [
-              "tails (the back ends of skis)"
+              "tails"
             ],
             "examples": [
-              "Keep your tips up when you unload.",
-              "Her tips crossed and she fell."
+              "Cross your ski tips and you'll fall flat on your face.",
+              "The tips of my skis are scratched from the rocks."
             ],
-            "historicalEvolution": "'Tip' (Old Norse typpi, a point) for the upturned front of a ski is a 20th-century skiing term."
+            "historicalEvolution": "Tip in the sense of a pointed end is from Middle English, probably related to Dutch or Low German tip; the ski sense is a modern specialization."
+          },
+          {
+            "term": "keep something up",
+            "chinese": "让……保持向上",
+            "ipa": "/ˈkip ... ˈʌp/",
+            "originalMeaning": "To hold something in a raised position; here, hold the ski tips up. Also used figuratively for continuing an effort (“keep it up”).",
+            "synonyms": [
+              "hold up",
+              "keep raised"
+            ],
+            "antonyms": [
+              "let drop",
+              "keep down"
+            ],
+            "examples": [
+              "Keep your chin up when you jog.",
+              "Keep your arms up until the paint dries on your nails."
+            ],
+            "historicalEvolution": "Combines keep, in its sense of maintain, with up; recorded since Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/kip jɔr tɪps ʌp/",
-          "fastIpa": "/kip jɚ tɪps ʌp/",
+          "slowIpa": "/ˈkip jʊr ˈtɪps ˈʌp/",
+          "fastIpa": "/kip jɚ ˈtɪpˈsʌp/",
           "carefulSpeakerGuide": "KEEP your TIPS UP",
           "fastSpeechFeatures": [
-            "'your' weakens to /jɚ/ even in a shout.",
-            "All three content words carry stress, built for distance."
+            "“your”: weak form [jɚ].",
+            "“tips up”: the /s/ links into “up”, [ˈtɪpˈsʌp]."
           ],
-          "intonationAndChunking": "Keep your tips UP ↗ — a projected shout across the platform.",
-          "keyDifference": "Shouted instructions resist reduction; only 'your' weakens."
+          "intonationAndChunking": "Keep your TIPS UP ↘ — one command; focus on TIPS and the particle UP.",
+          "keyDifference": "Careful speech separates “tips” and “up”; fluent speech links them and reduces “your”."
         },
-        "naturalSpeechIpa": "/kip jɚ tɪps ʌp/",
         "grammar": {
-          "structure": "An imperative: 'Keep' + object 'your tips' + particle 'up'.",
+          "structure": "Imperative “Keep” + object “your tips” + adverb complement “up”.",
           "points": [
             {
-              "label": "'keep' + object + particle",
+              "label": "Keep + object + adverb complement",
               "excerpt": "Keep your tips up",
-              "explanation": "'Keep X up' means holding X in a raised position continuously — not a single lift but a maintained posture until she is clear."
+              "explanation": "“Keep” means hold in a state; “up” is the state. Leaving out “up” would make the sentence meaningless."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a lift attendant at the top station shouting guidance to arriving skiers, gesturing at their ski tips, snowy platform, daylight, wide shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 side view of two skiers on a chairlift approaching the snowy unloading ramp, both lifting the fronts of their skis so the tips point upward, the safety bar raised; bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kip jɚ ˈtɪpˈsʌp/"
       }
     },
     {
       "id": "27",
       "text": "Okay, that was way less stressful.",
       "speaker": "女主",
-      "ipa": "/oʊˈkeɪ ðæt wəz weɪ lɛs ˈstrɛsfəl/",
+      "ipa": "/oʊˈkeɪ | ðæt̚ wəz ˈweɪ ˈlɛˈstrɛsfəl/",
       "image": "rednote/live-lep011/27.webp",
       "sourcePanels": [
         48
       ],
       "focus": "way less stressful",
       "analysis": {
-        "translation": "好吧，整个过程比想象中轻松多了，没那么紧张。",
+        "translation": "好吧，这次轻松多了。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — 'way' as an intensifier before a comparative is distinctly casual American English, and 'that was...' is the standard way to sum up an experience just finished.",
+          "explanation": "Yes — natural casual speech; “way” as an intensifier before a comparative (“way less”, “way better”) is characteristically American informal English.",
           "evidence": [
-            "'way less' is heard constantly in American conversation; 'much less' is the formal alternative.",
-            "The past tense reviews the whole ride as a completed experience."
+            "“way less stressful” uses “way” to mean “much”, a hallmark of casual American speech.",
+            "“Okay,” at the start marks a change of thought after the tense moment.",
+            "In neutral or formal register: “much less stressful”."
           ]
         },
         "terms": [
           {
-            "term": "way",
-            "chinese": "非常；远远（程度副词）",
+            "term": "way (intensifier)",
+            "chinese": "……得多；远远",
             "ipa": "/weɪ/",
-            "originalMeaning": "As an informal intensifier, 'way' means 'much, far'. The ride was far less stressful than she feared.",
+            "originalMeaning": "Informal adverb meaning much or far, used before comparatives and “too”; here, it stresses how much easier the ride was.",
             "synonyms": [
               "much",
               "far",
@@ -1927,19 +2082,19 @@
             ],
             "antonyms": [
               "slightly",
-              "a bit"
+              "a little"
             ],
             "examples": [
-              "This bag is way too heavy.",
-              "He's way better at this than me."
+              "This apartment is way bigger than our old one.",
+              "That test was way harder than I expected."
             ],
-            "historicalEvolution": "From the noun 'way' (a road, a distance): 'way' as an intensifier pictures a long distance from the standard, a 20th-century American development."
+            "historicalEvolution": "A shortening of “away” in phrases like “away back”; the intensifier before comparatives is recorded in American English from the early twentieth century and became very common later."
           },
           {
             "term": "stressful",
-            "chinese": "让人紧张的；压力大的",
+            "chinese": "让人紧张的；有压力的",
             "ipa": "/ˈstrɛsfəl/",
-            "originalMeaning": "Causing stress or anxiety. She rates the whole lift experience, which turned out milder than expected.",
+            "originalMeaning": "Causing worry, pressure or nervous tension; here, about getting off the lift.",
             "synonyms": [
               "nerve-racking",
               "tense",
@@ -1947,44 +2102,44 @@
             ],
             "antonyms": [
               "relaxing",
-              "calm",
-              "easy"
+              "easy",
+              "calm"
             ],
             "examples": [
-              "Moving house is stressful.",
-              "It was a stressful week at work."
+              "Moving across the country with two kids was incredibly stressful.",
+              "Holiday travel is always stressful for me."
             ],
-            "historicalEvolution": "Built from 'stress' (from Latin strictus via French) + '-ful'; the adjective is a 20th-century formation."
+            "historicalEvolution": "From stress + -ful; the psychological sense of stress was popularized in the mid-twentieth century, and stressful followed."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊˈkeɪ ðæt wʌz weɪ lɛs ˈstrɛsfəl/",
-          "fastIpa": "/oʊˈkeɪ ðæt wəz weɪ lɛs ˈstrɛsfəl/",
-          "carefulSpeakerGuide": "o-KAY, that was WAY less STRESS-ful",
+          "slowIpa": "/oʊˈkeɪ | ˈðæt wʌz ˈweɪ ˈlɛs ˈstrɛsfəl/",
+          "fastIpa": "/oʊˈkeɪ | ðæt̚ wəz ˈweɪ ˈlɛˈstrɛsfəl/",
+          "carefulSpeakerGuide": "o-KAY / that was WAY LESS STRESS-ful",
           "fastSpeechFeatures": [
-            "'was' weakens to /wəz/.",
-            "Stress peaks on 'way' and 'stressful', the verdict words."
+            "“that was”: /t/ unreleased before /w/; “was” weak [wəz].",
+            "“less stressful”: the two /s/ sounds merge into one."
           ],
-          "intonationAndChunking": "Okay, / that was WAY less STRESSFUL ↘ — relief settling into a summary.",
-          "keyDifference": "Fluent delivery weakens 'was'; careful delivery restores it, but 'way' stays the loudest word."
+          "intonationAndChunking": "oKAY ↘ / that was WAY less STRESSful ↘ — strong focus on WAY.",
+          "keyDifference": "Careful speech gives “was” a full vowel and separates “less” and “stressful”; fluent speech weakens “was” and merges the /s/."
         },
-        "naturalSpeechIpa": "/oʊˈkeɪ ðæt wəz weɪ lɛs ˈstrɛsfəl/",
         "grammar": {
-          "structure": "One clause: subject 'that' + past copula 'was' + comparative phrase 'way less stressful'.",
+          "structure": "Discourse marker “Okay,” + main clause: subject “that” + past “was” + comparative adjective phrase “way less stressful”.",
           "points": [
             {
-              "label": "Informal intensifier 'way'",
+              "label": "Comparative with less + intensifier",
               "excerpt": "way less stressful",
-              "explanation": "'Way' intensifies the comparative 'less stressful' the way 'much' would in formal style; its informality matches her relieved tone."
+              "explanation": "Long adjectives form the downward comparative with “less”; “way” intensifies it. The comparison (than she expected, or than boarding) is implied."
             },
             {
-              "label": "Summative 'that'",
-              "excerpt": "that was",
-              "explanation": "'That' gathers the whole just-finished experience — boarding, riding, unloading — into one judged event."
+              "label": "Discourse marker",
+              "excerpt": "Okay",
+              "explanation": "Opens a reaction, signaling relief that the hard part is over."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a relieved skier standing safely at the top of the lift, laughing with relief, snowy summit, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a relieved young woman skier gliding away from the chairlift unloading ramp, exhaling and smiling at her boyfriend beside her, chairlift station behind; bright natural mountain daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊˈkeɪ | ðæt̚ wəz ˈweɪ ˈlɛˈstrɛsfəl/"
       }
     },
     {
@@ -1998,127 +2153,130 @@
       ],
       "focus": "Yeah",
       "analysis": {
-        "translation": "嗯。",
+        "translation": "是啊。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Yeah.' is the relaxed American agreement, here carrying a hint of apology before he says sorry outright.",
+          "status": "shared",
+          "explanation": "Yes — the most common casual yes in American speech, and widely used elsewhere too.",
           "evidence": [
-            "It agrees with her assessment that the ride went fine.",
-            "Its softness sets up the apology that follows."
+            "“Yeah” agrees with what was just said; here, that it was less stressful.",
+            "It is casual: fine in conversation, not in formal writing."
           ]
         },
         "terms": [
           {
             "term": "yeah",
-            "chinese": "嗯；是的",
-            "ipa": "/jæ/",
-            "originalMeaning": "The casual American yes. Here it agrees with her verdict and opens the way to his apology.",
+            "chinese": "是啊；对",
+            "ipa": "/jɛə/",
+            "originalMeaning": "Informal yes, also used to show agreement; here, he agrees with her.",
             "synonyms": [
-              "yep",
               "yes",
-              "uh-huh"
+              "yep",
+              "right"
             ],
             "antonyms": [
-              "no",
               "nah",
-              "nope"
+              "no"
             ],
             "examples": [
-              "Yeah, I agree.",
-              "Yeah, that went fine."
+              "“That was a great movie.” “Yeah, I loved it.”",
+              "Yeah, I can meet you at noon."
             ],
-            "historicalEvolution": "An American respelling of the spoken form of 'yes', recorded since the early 20th century."
+            "historicalEvolution": "A casual spoken form of yes, recorded from the early twentieth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/jæ/",
+          "slowIpa": "/ˈjɛə/",
           "fastIpa": "/jæ/",
           "carefulSpeakerGuide": "YEAH",
           "fastSpeechFeatures": [
-            "A single soft syllable, slightly drawn out.",
-            "A gentle fall signals agreement without argument."
+            "“Yeah”: often a short single vowel [jæ] in quick American speech."
           ],
-          "intonationAndChunking": "YEAH ↘ — one quiet beat of agreement.",
-          "keyDifference": "Careful and fluent forms are identical."
+          "intonationAndChunking": "YEAH ↘ — a soft fall of agreement.",
+          "keyDifference": "Careful speech glides [ɛə]; fluent speech clips it to [jæ]."
         },
-        "naturalSpeechIpa": "/jæ/",
         "grammar": {
-          "structure": "A standalone affirmation token functioning as a complete turn.",
+          "structure": "One-word response: interjection “Yeah”.",
           "points": [
             {
-              "label": "Affirmation token",
+              "label": "Interjection of agreement",
               "excerpt": "Yeah",
-              "explanation": "The token ratifies her summary; the fuller response — his apology — follows in the next turn."
+              "explanation": "Agrees with the previous statement without repeating it."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a skier nodding quietly in agreement beside his partner at the summit, snowy daylight, medium close-up, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young man in ski gear nodding with a sheepish smile at his girlfriend on the snow just past the chairlift unloading area; bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jæ/"
       }
     },
     {
       "id": "29",
       "text": "Sorry I rushed you.",
       "speaker": "男友",
-      "ipa": "/ˈsɑri aɪ rʌʃtʃə/",
+      "ipa": "/ˈsɑri aɪ ˈrʌʃtʃə/",
       "image": "rednote/live-lep011/29.webp",
       "sourcePanels": [
         50
       ],
       "focus": "rushed you",
       "analysis": {
-        "translation": "抱歉，刚才不该催你。",
+        "translation": "抱歉刚才催你了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Sorry I...' with the 'that' dropped is the natural American apology shape, and 'rush someone' is the exact verb for hurrying a person.",
+          "status": "shared",
+          "explanation": "Yes — a natural, sincere informal apology used across English varieties.",
           "evidence": [
-            "The apology names his specific fault rather than a vague 'sorry'.",
-            "It closes the small conflict the ride created."
+            "“Sorry (that) I …” with the subject kept and “I'm” dropped is the common casual apology form.",
+            "“rush someone” means hurry them too much, the exact sense here."
           ]
         },
         "terms": [
           {
             "term": "rush someone",
             "chinese": "催促某人",
-            "ipa": "/rʌʃ/",
-            "originalMeaning": "To make someone hurry, often unfairly. He apologizes for pressuring her at the lift entrance.",
+            "ipa": "/ˈrʌʃ .../",
+            "originalMeaning": "To make someone hurry or act faster than they want; here, he apologizes for pushing her to board before she was ready.",
             "synonyms": [
               "hurry someone",
-              "pressure someone to hurry"
+              "pressure someone",
+              "push someone"
             ],
             "antonyms": [
               "give someone time",
               "let someone take their time"
             ],
             "examples": [
-              "Sorry I rushed you this morning.",
-              "Don't rush me, I'm thinking."
+              "Don't rush me — I'm still deciding what to order.",
+              "I felt rushed at the doctor's office and forgot my questions."
             ],
-            "historicalEvolution": "'Rush' comes through Anglo-Norman from Old French ruser, 'to drive back'; the 'hurry a person' transitive use is standard modern English."
+            "historicalEvolution": "From Anglo-French russher, to drive back, related to Old French ruser; the sense of hurrying someone along developed later in English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈsɑri aɪ rʌʃt jə/",
-          "fastIpa": "/ˈsɑri aɪ rʌʃtʃə/",
-          "carefulSpeakerGuide": "SOR-ry I RUSHED you",
+          "slowIpa": "/ˈsɑri aɪ ˈrʌʃt ju/",
+          "fastIpa": "/ˈsɑri aɪ ˈrʌʃtʃə/",
+          "carefulSpeakerGuide": "SOR-ry / I RUSHED you",
           "fastSpeechFeatures": [
-            "'rushed you' palatalizes to /rʌʃtʃə/.",
-            "Stress lands on 'rushed', the admitted fault."
+            "“rushed you”: the /t/ of the past ending merges with /j/ into [tʃ], [ˈrʌʃtʃə]."
           ],
-          "intonationAndChunking": "Sorry / I RUSHED you ↘ — an apology that owns the specific fault.",
-          "keyDifference": "Fluent delivery fuses 'rushed you'; careful delivery separates them."
+          "intonationAndChunking": "SORry I RUSHED you ↘ — focus on RUSHED; falling, sincere.",
+          "keyDifference": "Careful speech says [ˈrʌʃt ju]; fluent speech blends it into [ˈrʌʃtʃə]."
         },
-        "naturalSpeechIpa": "/ˈsɑri aɪ rʌʃtʃə/",
         "grammar": {
-          "structure": "An elliptical apology: '(I'm) sorry (that) I rushed you', with subject, copula, and complementizer all dropped.",
+          "structure": "Elliptical main clause “(I'm) sorry” + content clause with zero that: “I rushed you”.",
           "points": [
             {
-              "label": "Dropped 'that'",
-              "excerpt": "Sorry I rushed you",
-              "explanation": "After 'sorry', the clause 'I rushed you' attaches directly; inserting 'that' is possible but heavier than natural speech."
+              "label": "Ellipsis of the subject and verb",
+              "excerpt": "Sorry",
+              "explanation": "“I'm” is dropped, the normal casual form of an apology."
+            },
+            {
+              "label": "Simple past in a clause after sorry",
+              "excerpt": "I rushed you",
+              "explanation": "The past tense places the rushing at the lift entrance, now finished; “Sorry for rushing you” is an equally natural alternative."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a skier turning to his partner with an apologetic expression at the summit, snowy daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young man in ski gear putting a hand on his girlfriend's shoulder apologetically on a snowy slope near a chairlift's top station, she smiling in forgiveness; bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɑri aɪ ˈrʌʃtʃə/"
       }
     }
   ]

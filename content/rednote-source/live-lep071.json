@@ -1,2021 +1,2313 @@
 {
- "id": "live-lep071",
- "source": "live",
- "title": "带狗看医生，英语你会说吗？",
- "eyebrow": "Live English 身临其境学英语",
- "description": "大丹犬看兽医时差点咬到人，兽医建议戴篮式嘴套，主人怕吓到狗、也怕别人误会；双方最后谈妥：先谈止痛与镇静完成今天的检查，嘴套训练等他舒服了再慢慢用奖励引导。",
- "level": "B1–B2",
- "accent": "sky",
- "sourceUrl": "https://www.rednote.com/discovery/item/6aed79cb000000001201ba7d?type=video&xsec_token=ABDn9XuvCBFvBrkCMpLJsY7iNdLaOcDCk-v2Jsi_CEu8A=&xsec_source=pc_share",
- "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
- "sentences": [
-  {
-   "id": "01",
-   "text": "Let's pause.",
-   "speaker": "兽医",
-   "ipa": "/lɛts pɔz/",
-   "image": "rednote/live-lep071/01.webp",
-   "sourcePanels": [
-    3
-   ],
-   "focus": "Let's pause",
-   "analysis": {
-    "translation": "我们先暂停一下。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Let's pause' is the calm professional stop-word of American clinics and meetings alike; it halts the procedure without alarm.",
-     "evidence": [
-      "Said right after the near-bite — control regained in two words.",
-      "'Let's' includes everyone in the stop, so nobody is blamed."
-     ]
-    },
-    "terms": [
-     {
-      "term": "let's pause",
-      "chinese": "先暂停一下",
-      "ipa": "/lɛts pɔz/",
-      "originalMeaning": "A joint stop to an activity in progress.",
-      "synonyms": [
-       "let's stop here",
-       "hold on"
+  "id": "live-lep071",
+  "source": "live",
+  "title": "带狗看医生，英语你会说吗？",
+  "eyebrow": "Live English 身临其境学英语",
+  "description": "大丹犬看兽医时差点咬到人，兽医建议戴篮式嘴套，主人怕吓到狗、也怕别人误会；双方最后谈妥：先谈止痛与镇静完成今天的检查，嘴套训练等他舒服了再慢慢用奖励引导。",
+  "level": "B1–B2",
+  "accent": "sky",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6aed79cb000000001201ba7d?type=video&xsec_token=ABDn9XuvCBFvBrkCMpLJsY7iNdLaOcDCk-v2Jsi_CEu8A=&xsec_source=pc_share",
+  "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
+  "sentences": [
+    {
+      "id": "01",
+      "text": "Let's pause.",
+      "speaker": "兽医",
+      "ipa": "/lɛts ˈpɔz/",
+      "image": "rednote/live-lep071/01.webp",
+      "sourcePanels": [
+        3
       ],
-      "antonyms": [
-       "keep going"
-      ],
-      "examples": [
-       "Let's pause and talk about options.",
-       "Let's pause the exam."
-      ],
-      "historicalEvolution": "From Greek 'pausa' via Latin — a halt that expects a restart."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/lɛts pɔz/",
-     "fastIpa": "/lɛts pɔz/",
-     "carefulSpeakerGuide": "Let's PAUSE",
-     "fastSpeechFeatures": [
-      "Short, level — calm authority."
-     ],
-     "intonationAndChunking": "Let's pause ↘ — procedure halted.",
-     "keyDifference": "Nothing reduces; safety is spoken plainly."
-    },
-    "naturalSpeechIpa": "/lɛts pɔz/",
-    "grammar": {
-     "structure": "A joint imperative: 'Let's pause' — the professional's reset button.",
-     "points": [
-      {
-       "label": "Inclusive imperative",
-       "excerpt": "Let's",
-       "explanation": "'Let's' makes the stop a shared decision, not an order — bedside manner in grammar."
+      "focus": "Let's pause",
+      "analysis": {
+        "translation": "先停一下。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"Let's pause\" is natural everywhere for calmly stopping an activity, especially in a professional setting; it is not distinctively American.",
+          "evidence": [
+            "\"Let's\" + bare verb is the standard way to propose a joint action without sounding like an order.",
+            "\"pause\" signals a temporary stop, so it sounds calmer than \"Stop!\" — fitting for a vet who wants to defuse a tense moment.",
+            "In casual American speech you would also hear \"Let's take a second\" or \"Hang on, let's stop for a sec.\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "Let's pause",
+            "chinese": "我们先停一下",
+            "ipa": "/ˈlɛts ˈpɔz/",
+            "originalMeaning": "A polite, collaborative way to suggest stopping something temporarily so the situation can be reassessed; here the vet halts the exam after a near bite without blaming anyone.",
+            "synonyms": [
+              "Let's stop for a second",
+              "Let's take a break",
+              "Hold on"
+            ],
+            "antonyms": [
+              "Let's keep going",
+              "Let's continue"
+            ],
+            "examples": [
+              "Let's pause here and pick this up after lunch.",
+              "This conversation is getting heated, so let's pause and come back to it tomorrow."
+            ],
+            "historicalEvolution": "Let's is a contraction of \"let us\" used for suggestions since Early Modern English; pause came into English in the 1400s via French from Latin pausa, from Greek pausis, \"a stopping.\""
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈlɛts ˈpɔz/",
+          "fastIpa": "/lɛts ˈpɔz/",
+          "carefulSpeakerGuide": "let's PAUSE.",
+          "fastSpeechFeatures": [
+            "\"Let's\": the /ts/ cluster runs straight into /p/, so there is no gap between the words.",
+            "\"pause\": the final s is voiced /z/, not /s/; many Americans with the cot–caught merger say [pɑz]."
+          ],
+          "intonationAndChunking": "let's PAUSE ↘ — one thought group with a calm fall on \"pause\"; the focus is the action of stopping.",
+          "keyDifference": "Carefully, both words carry stress; fluently, \"let's\" is reduced and all the weight falls on a long, falling \"PAUSE.\""
+        },
+        "grammar": {
+          "structure": "One imperative clause with first-person-plural \"let's\" + bare infinitive \"pause.\"",
+          "points": [
+            {
+              "label": "Let's + bare infinitive (suggestion)",
+              "excerpt": "Let's pause",
+              "explanation": "\"Let's\" includes the speaker, so it proposes a shared action rather than commanding the listener; \"Pause!\" alone would sound like an order to the owner."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a bright veterinary exam room: a female vet in navy scrubs steps back from the exam table with one palm raised in a calm stop gesture, while a worried owner holds the leash of a large tense Great Dane; soft overhead clinic lighting, neutral walls. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/lɛts ˈpɔz/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a veterinarian in green scrubs speaking calmly with a blonde dog owner in a denim jacket beside a large Great Dane on an exam table in a bright veterinary clinic, a basket muzzle resting on the table, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "02",
-   "text": "He nearly caught my hand.",
-   "speaker": "兽医",
-   "ipa": "/hi ˈnɪrli kɔt maɪ hænd/",
-   "image": "rednote/live-lep071/02.webp",
-   "sourcePanels": [
-    4
-   ],
-   "focus": "nearly caught",
-   "analysis": {
-    "translation": "他刚才差点咬到我的手。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'nearly caught my hand' describes a near-bite precisely; 'catch' for a snap of the jaws is natural American usage.",
-     "evidence": [
-      "The understatement is professional: a fact, not an accusation against the dog.",
-      "'Nearly' keeps it a warning, not an injury report."
-     ]
-    },
-    "terms": [
-     {
-      "term": "nearly",
-      "chinese": "差点；几乎",
-      "ipa": "/ˈnɪrli/",
-      "originalMeaning": "Almost, but not quite — for events that narrowly didn't happen.",
-      "synonyms": [
-       "almost",
-       "just about"
+    {
+      "id": "02",
+      "text": "He nearly caught my hand.",
+      "speaker": "兽医",
+      "ipa": "/i ˈnɪrli ˈkɔʔ maɪ ˈhænd/",
+      "image": "rednote/live-lep071/02.webp",
+      "sourcePanels": [
+        4
       ],
-      "antonyms": [
-       "completely",
-       "not at all"
-      ],
-      "examples": [
-       "He nearly caught my hand.",
-       "I nearly fell."
-      ],
-      "historicalEvolution": "Old English 'neah', near — nearly is 'closely' worn into 'almost'."
-     },
-     {
-      "term": "catch",
-      "chinese": "（一下子）咬住；抓到",
-      "ipa": "/kætʃ/",
-      "originalMeaning": "Here, of jaws closing on something; generally, to seize or intercept.",
-      "synonyms": [
-       "grab",
-       "snap at"
-      ],
-      "antonyms": [
-       "miss"
-      ],
-      "examples": [
-       "He nearly caught my hand.",
-       "The dog caught the ball."
-      ],
-      "historicalEvolution": "From Latin 'captiare', to chase and seize."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/hi ˈnɪrli kɔt maɪ hænd/",
-     "fastIpa": "/hi ˈnɪrli kɔt maɪ hænd/",
-     "carefulSpeakerGuide": "He NEARly / CAUGHT my HAND",
-     "fastSpeechFeatures": [
-      "Stress on the narrowness and the target."
-     ],
-     "intonationAndChunking": "He nearly caught my hand ↘ — incident reported.",
-     "keyDifference": "No reduction; near-misses are stated exactly."
-    },
-    "naturalSpeechIpa": "/hi ˈnɪrli kɔt maɪ hænd/",
-    "grammar": {
-     "structure": "A near-miss statement: 'He nearly caught my hand' — adverb of narrow escape + past verb.",
-     "points": [
-      {
-       "label": "Narrow-escape adverb",
-       "excerpt": "nearly caught",
-       "explanation": "'Nearly' converts the bite into a near-bite — the whole negotiation depends on that one word's precision."
+      "focus": "nearly caught",
+      "analysis": {
+        "translation": "他差点咬到我的手。",
+        "americanEnglish": {
+          "status": "not_american",
+          "explanation": "No — it is understandable, but \"caught my hand\" for a dog's bite and the choice of \"nearly\" lean British; an American vet would more likely say \"He almost got my hand\" or \"He almost bit me.\"",
+          "evidence": [
+            "\"caught\" meaning \"bit\" or \"struck\" is common in British English (\"the dog caught my hand\"); in American English \"caught my hand\" first suggests grabbing or snagging.",
+            "Americans typically use \"got\" for a bite or hit that lands: \"He almost got me.\"",
+            "\"nearly\" is fine in American English, but \"almost\" is the more common choice in casual speech.",
+            "Natural American versions: \"He almost got my hand\" / \"He almost bit me there.\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "nearly catch (someone)",
+            "chinese": "差点咬到；差点碰到",
+            "ipa": "/ˈnɪrli ˈkætʃ/",
+            "originalMeaning": "To almost hit, bite, or make contact with someone or something; here it means the dog's teeth came close to the vet's hand. The core sense of catch is \"seize,\" extended to \"strike or reach.\"",
+            "synonyms": [
+              "almost get",
+              "almost bite",
+              "just miss"
+            ],
+            "antonyms": [
+              "miss by a mile"
+            ],
+            "examples": [
+              "The swing came back and nearly caught her in the face.",
+              "I nearly caught my finger in the car door."
+            ],
+            "historicalEvolution": "Catch came into Middle English from Anglo-Norman cachier, \"to chase,\" and later took on \"seize\" and \"strike\"; nearly in the sense \"almost\" dates from the 1500s."
+          },
+          {
+            "term": "get (someone)",
+            "chinese": "咬到；打到",
+            "ipa": "/ˈɡɛt/",
+            "originalMeaning": "Informal American way to say an attack, bite, or hit reached its target (\"The dog got me\"); it is the natural American alternative to \"caught\" in this line.",
+            "synonyms": [
+              "bite",
+              "hit",
+              "reach"
+            ],
+            "antonyms": [
+              "miss"
+            ],
+            "examples": [
+              "The mosquitoes really got me last night.",
+              "I tried to dodge, but the snowball got me right in the neck."
+            ],
+            "historicalEvolution": "Get is from Old Norse geta, \"obtain\"; its informal sense of \"hit\" or \"harm\" someone is recorded from the 1800s and is very common in modern American speech."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/hi ˈnɪrli ˈkɔt maɪ ˈhænd/",
+          "fastIpa": "/i ˈnɪrli ˈkɔʔ maɪ ˈhænd/",
+          "carefulSpeakerGuide": "he NEAR-ly CAUGHT my HAND.",
+          "fastSpeechFeatures": [
+            "\"He\": the /h/ often drops at the start of a quick turn, giving [i].",
+            "\"caught my\": the /t/ before /m/ becomes a glottal stop [kɔʔ], unreleased.",
+            "\"caught\": many Americans with the cot–caught merger say [kɑt].",
+            "\"hand\": the final /d/ is lightly released or unreleased at the end of the phrase."
+          ],
+          "intonationAndChunking": "he NEARly caught my HAND ↘ — one thought group; the focus is \"nearly\" (how close it came), with the fall on \"hand.\"",
+          "keyDifference": "Careful speech releases the /t/ of \"caught\" and keeps the /h/ in \"he\"; fluent speech drops the /h/ and swallows the /t/ into a glottal stop."
+        },
+        "grammar": {
+          "structure": "One simple past clause: subject \"He\" + adverb \"nearly\" + verb \"caught\" + object \"my hand.\"",
+          "points": [
+            {
+              "label": "Adverb of degree before the verb",
+              "excerpt": "nearly caught",
+              "explanation": "\"Nearly\" sits between the subject and the past-tense verb and means the action did not actually happen; \"He caught my hand nearly\" is not possible."
+            },
+            {
+              "label": "Simple past",
+              "excerpt": "caught",
+              "explanation": "The irregular past of catch reports a single moment that has just ended, which is why the vet is calling a pause."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up in a veterinary exam room: a vet quickly pulls her gloved hand back from the open jaws of a large Great Dane whose head is turned sharply toward her, the owner's hands on the dog's collar in the background; crisp clinic lighting, slight motion blur on the hand. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/i ˈnɪrli ˈkɔʔ maɪ ˈhænd/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a veterinarian in green scrubs speaking calmly with a blonde dog owner in a denim jacket beside a large Great Dane on an exam table in a bright veterinary clinic, a basket muzzle resting on the table, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "03",
-   "text": "I'd like to discuss a basket muzzle.",
-   "speaker": "兽医",
-   "ipa": "/aɪd laɪk tə dɪˈskʌs ə ˈbæskət ˈmʌzəl/",
-   "image": "rednote/live-lep071/03.webp",
-   "sourcePanels": [
-    5
-   ],
-   "focus": "basket muzzle",
-   "analysis": {
-    "translation": "我想跟你商量一下篮式嘴套的事。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'I'd like to discuss...' is the professional American opener for a delicate proposal, and 'basket muzzle' is the correct term for the cage-style muzzle that lets dogs pant and drink.",
-     "evidence": [
-      "'Discuss' promises a conversation, not an order.",
-      "Naming the specific type (basket, not fabric) signals expertise."
-     ]
-    },
-    "terms": [
-     {
-      "term": "basket muzzle",
-      "chinese": "篮式嘴套",
-      "ipa": "/ˈbæskət ˈmʌzəl/",
-      "originalMeaning": "A rigid, cage-like muzzle that covers the snout while allowing panting and drinking.",
-      "synonyms": [
-       "cage muzzle"
+    {
+      "id": "03",
+      "text": "I'd like to discuss a basket muzzle.",
+      "speaker": "兽医",
+      "ipa": "/aɪd ˈlaɪkə dɪˈskʌs ə ˈbæskɪt ˈmʌzəl/",
+      "image": "rednote/live-lep071/03.webp",
+      "sourcePanels": [
+        5
       ],
-      "antonyms": [
-       "fabric muzzle (closes the mouth)"
-      ],
-      "examples": [
-       "I'd like to discuss a basket muzzle.",
-       "A basket muzzle lets him pant."
-      ],
-      "historicalEvolution": "Named for its woven, basket-like structure."
-     },
-     {
-      "term": "I'd like to discuss",
-      "chinese": "我想商量一下……",
-      "ipa": "/aɪd laɪk tə dɪˈskʌs/",
-      "originalMeaning": "A professional's soft proposal opener.",
-      "synonyms": [
-       "I'd like to talk about",
-       "can we discuss"
-      ],
-      "antonyms": [
-       "you have to (order)"
-      ],
-      "examples": [
-       "I'd like to discuss a basket muzzle.",
-       "I'd like to discuss the options."
-      ],
-      "historicalEvolution": "The conditional 'would like' keeps proposals negotiable."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪd laɪk tə dɪˈskʌs ə ˈbæskət ˈmʌzəl/",
-     "fastIpa": "/aɪd laɪk tə dɪˈskʌs ə ˈbæskət ˈmʌzəl/",
-     "carefulSpeakerGuide": "I'd LIKE / to disCUSS / a BASket MUZzle",
-     "fastSpeechFeatures": [
-      "Stress on the discussion and the device."
-     ],
-     "intonationAndChunking": "I'd like to discuss a basket muzzle ↘ — proposal tabled.",
-     "keyDifference": "Fluent delivery keeps the professional register — full forms, measured pace."
-    },
-    "naturalSpeechIpa": "/aɪd laɪk tə dɪˈskʌs ə ˈbæskət ˈmʌzəl/",
-    "grammar": {
-     "structure": "A proposal statement: 'I'd like to discuss a basket muzzle' — polite want + discussion verb + technical noun.",
-     "points": [
-      {
-       "label": "Soft proposal",
-       "excerpt": "I'd like to discuss",
-       "explanation": "The vet proposes a topic, not a decision — the owner is invited into the choice, which is why she can refuse and still stay in the conversation."
+      "focus": "basket muzzle",
+      "analysis": {
+        "translation": "我想跟你商量一下用篮式嘴套的事。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — it is grammatical and polite, though a bit formal; in a real American clinic a vet would more often say \"I'd like to talk about using a basket muzzle.\"",
+          "evidence": [
+            "\"I'd like to\" is the standard polite way to announce what you want to do.",
+            "\"discuss\" takes a direct object with no \"about\" — \"discuss a basket muzzle,\" never \"discuss about.\"",
+            "Discussing an object directly is slightly compressed; \"talk about using a basket muzzle\" or \"talk to you about a basket muzzle\" sounds more conversational.",
+            "\"basket muzzle\" is the normal term in American vet and dog-training settings."
+          ]
+        },
+        "terms": [
+          {
+            "term": "basket muzzle",
+            "chinese": "篮式嘴套",
+            "ipa": "/ˈbæskɪt ˈmʌzəl/",
+            "originalMeaning": "A cage-like muzzle that fits over a dog's snout and prevents biting while still letting the dog open its mouth to pant and drink; here the vet proposes one for safety during the exam.",
+            "synonyms": [
+              "cage muzzle"
+            ],
+            "antonyms": [
+              "soft muzzle",
+              "cloth muzzle"
+            ],
+            "examples": [
+              "Our trainer recommended a basket muzzle for walks in busy parks.",
+              "She spent two weeks getting her rescue dog used to a basket muzzle with treats."
+            ],
+            "historicalEvolution": "Muzzle, from Old French musel (\"snout\"), meant an animal's nose and mouth in Middle English and later the device fitted over it; basket muzzle is a modern descriptive compound."
+          },
+          {
+            "term": "I'd like to discuss",
+            "chinese": "我想谈谈；我想商量一下",
+            "ipa": "/aɪd ˈlaɪk tə dɪˈskʌs/",
+            "originalMeaning": "A polite, somewhat formal way to raise a topic you want to talk through; here the vet introduces a sensitive proposal gently.",
+            "synonyms": [
+              "I want to talk about",
+              "I'd like to go over",
+              "I'd like to bring up"
+            ],
+            "antonyms": [
+              "I'd rather not get into"
+            ],
+            "examples": [
+              "I'd like to discuss the timeline before we sign anything.",
+              "Before we wrap up, I'd like to discuss next quarter's budget."
+            ],
+            "historicalEvolution": "Discuss entered English in the 1300s from Latin discussus (\"shaken apart\"), first meaning \"disperse,\" then \"examine\" and \"talk over\"; I'd is a contraction of \"I would.\""
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪd ˈlaɪk tu dɪˈskʌs ə ˈbæskɪt ˈmʌzəl/",
+          "fastIpa": "/aɪd ˈlaɪkə dɪˈskʌs ə ˈbæskɪt ˈmʌzəl/",
+          "carefulSpeakerGuide": "i'd LIKE to dis-CUSS / a BAS-ket MUZ-zle.",
+          "fastSpeechFeatures": [
+            "\"like to\": the /t/ of \"to\" is nearly lost after /k/ and the vowel reduces, giving [ˈlaɪkə].",
+            "\"discuss a\": the final /s/ links into the weak article [dɪˈskʌsə].",
+            "\"basket\": the /t/ is often unreleased before /m/, [ˈbæskɪt̚].",
+            "\"muzzle\": the second syllable is a syllabic /l/, [ˈmʌzl̩]."
+          ],
+          "intonationAndChunking": "i'd like to disCUSS / a BASket MUZzle ↘ — two groups; the new information and main stress fall on \"basket muzzle.\"",
+          "keyDifference": "Carefully, \"like to\" has a full /tu/; fluently it shrinks to [laɪkə] and \"discuss a\" runs together, leaving the stress on \"BASket.\""
+        },
+        "grammar": {
+          "structure": "Main clause \"I'd like\" + infinitive complement \"to discuss\" + direct object noun phrase \"a basket muzzle.\"",
+          "points": [
+            {
+              "label": "Would like + to-infinitive",
+              "excerpt": "I'd like to discuss",
+              "explanation": "\"Would like\" softens \"want,\" which suits a professional raising a sensitive idea; the contraction \"I'd\" keeps it conversational."
+            },
+            {
+              "label": "Transitive verb with direct object",
+              "excerpt": "discuss a basket muzzle",
+              "explanation": "\"Discuss\" takes its topic directly; adding \"about\" (a common learner error) would be wrong."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a vet clinic: a veterinarian holds up a plastic basket muzzle and shows it to a hesitant owner standing beside a large Great Dane on a leash; both are mid-conversation, soft daylight from a window mixed with clinic lights. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪd ˈlaɪkə dɪˈskʌs ə ˈbæskɪt ˈmʌzəl/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a veterinarian in green scrubs speaking calmly with a blonde dog owner in a denim jacket beside a large Great Dane on an exam table in a bright veterinary clinic, a basket muzzle resting on the table, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "04",
-   "text": "No.",
-   "speaker": "主人",
-   "ipa": "/noʊ/",
-   "image": "rednote/live-lep071/04.webp",
-   "sourcePanels": [
-    6
-   ],
-   "focus": "No",
-   "analysis": {
-    "translation": "不行。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the bare 'No.' with a hand raised is a complete refusal; owners may refuse any non-emergency measure for their animal.",
-     "evidence": [
-      "One syllable, full stop — no reasons offered yet.",
-      "Its bluntness is why the vet must persuade, not instruct."
-     ]
-    },
-    "terms": [
-     {
-      "term": "no",
-      "chinese": "不行；不",
-      "ipa": "/noʊ/",
-      "originalMeaning": "The plain refusal.",
-      "synonyms": [
-       "no way",
-       "absolutely not"
+    {
+      "id": "04",
+      "text": "No.",
+      "speaker": "主人",
+      "ipa": "/ˈnoʊ/",
+      "image": "rednote/live-lep071/04.webp",
+      "sourcePanels": [
+        6
       ],
-      "antonyms": [
-       "yes",
-       "okay"
-      ],
-      "examples": [
-       "No. People will think he's aggressive.",
-       "Just say no."
-      ],
-      "historicalEvolution": "Old English 'na' — the refusal is as old as the language."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/noʊ/",
-     "fastIpa": "/noʊ/",
-     "carefulSpeakerGuide": "NO",
-     "fastSpeechFeatures": [
-      "Falling, firm — a wall in one syllable."
-     ],
-     "intonationAndChunking": "No ↘ — refused.",
-     "keyDifference": "Nothing to reduce; refusal is minimal by design."
-    },
-    "naturalSpeechIpa": "/noʊ/",
-    "grammar": {
-     "structure": "A one-word refusal — the shortest complete utterance in English.",
-     "points": [
-      {
-       "label": "Standalone refusal",
-       "excerpt": "No.",
-       "explanation": "The word carries the whole speech act; everything after it in the episode is negotiation around this syllable."
+      "focus": "No",
+      "analysis": {
+        "translation": "不行。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a flat \"No\" is natural everywhere as an instant refusal, though on its own it sounds blunt; Americans often soften it, as in \"No, I don't think so\" or \"I'd really rather not.\"",
+          "evidence": [
+            "A bare \"No\" works as a complete reply to a proposal.",
+            "Without a softener it signals a strong emotional reaction rather than a considered decision.",
+            "Softer American options: \"Oh, no, I don't want that\" / \"I'd rather not.\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "No.",
+            "chinese": "不行；不要",
+            "ipa": "/ˈnoʊ/",
+            "originalMeaning": "A one-word refusal or negative reply; as a standalone turn it rejects a proposal firmly, here the vet's muzzle suggestion.",
+            "synonyms": [
+              "Absolutely not",
+              "No way",
+              "I'd rather not"
+            ],
+            "antonyms": [
+              "Yes",
+              "Okay",
+              "Sure"
+            ],
+            "examples": [
+              "\"Can I borrow your car this weekend?\" \"No.\"",
+              "She asked if I was quitting, and I just said no."
+            ],
+            "historicalEvolution": "From Old English nā (\"never, not at all\"), from ne (\"not\") + ā (\"ever\"); its use as a standalone reply dates back to Old and Middle English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈnoʊ/",
+          "fastIpa": "/ˈnoʊ/",
+          "carefulSpeakerGuide": "NO.",
+          "fastSpeechFeatures": [
+            "\"No\": a full diphthong /oʊ/ that glides upward; avoid a flat pure [o]."
+          ],
+          "intonationAndChunking": "NO ↘ — a single sharp fall signals a firm refusal; a rise (NO ↗) would sound like disbelief instead.",
+          "keyDifference": "There is no reduction; the difference is in pitch: a quick, sharp fall sounds decisive, while a longer drawn-out fall sounds hurt or pleading."
+        },
+        "grammar": {
+          "structure": "A single negative response word standing for a full clause (\"No, I don't want a muzzle\").",
+          "points": [
+            {
+              "label": "Response word (clausal ellipsis)",
+              "excerpt": "No",
+              "explanation": "\"No\" replaces a whole negative sentence that the listener reconstructs from the previous line, so no verb is needed."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium close-up in a vet clinic: a dog owner shakes her head firmly, one hand on her large Great Dane's neck, while a vet holding a basket muzzle pauses in front of her; soft clinic lighting, shallow depth of field on the owner's face. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈnoʊ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a veterinarian in green scrubs speaking calmly with a blonde dog owner in a denim jacket beside a large Great Dane on an exam table in a bright veterinary clinic, a basket muzzle resting on the table, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "05",
-   "text": "People will think he's aggressive.",
-   "speaker": "主人",
-   "ipa": "/ˈpipəl wɪl θɪŋk hiz əˈɡrɛsɪv/",
-   "image": "rednote/live-lep071/05.webp",
-   "sourcePanels": [
-    7
-   ],
-   "focus": "aggressive",
-   "analysis": {
-    "translation": "别人会觉得他有攻击性。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the owner's fear is reputational: 'People will think...' is how Americans voice the judgment of strangers, and 'aggressive' is the label dog owners dread.",
-     "evidence": [
-      "A muzzled dog reads as dangerous to the public — the stigma is real.",
-      "'Aggressive' of dogs means attack-prone, a formal-sounding label."
-     ]
-    },
-    "terms": [
-     {
-      "term": "aggressive",
-      "chinese": "有攻击性的",
-      "ipa": "/əˈɡrɛsɪv/",
-      "originalMeaning": "Ready to attack; of dogs, the label that changes how strangers and insurers treat them.",
-      "synonyms": [
-       "reactive (trainer term)",
-       "hostile"
+    {
+      "id": "05",
+      "text": "People will think he's aggressive.",
+      "speaker": "主人",
+      "ipa": "/ˈpipəl əl ˈθɪŋk iz əˈɡrɛsɪv/",
+      "image": "rednote/live-lep071/05.webp",
+      "sourcePanels": [
+        7
       ],
-      "antonyms": [
-       "gentle",
-       "friendly"
-      ],
-      "examples": [
-       "People will think he's aggressive.",
-       "An aggressive dog needs training."
-      ],
-      "historicalEvolution": "From Latin 'aggredi', to approach/step toward — aggression as advancing on others."
-     },
-     {
-      "term": "people will think",
-      "chinese": "别人会觉得……",
-      "ipa": "/ˈpipəl wɪl θɪŋk/",
-      "originalMeaning": "The imagined judgment of strangers, invoked as an argument.",
-      "synonyms": [
-       "people will say",
-       "everyone will assume"
-      ],
-      "antonyms": [
-       "nobody will notice"
-      ],
-      "examples": [
-       "People will think he's aggressive.",
-       "People will think we're lost."
-      ],
-      "historicalEvolution": "The anonymous 'people' are society's jury in everyday argument."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈpipəl wɪl θɪŋk hiz əˈɡrɛsɪv/",
-     "fastIpa": "/ˈpipəl wɪl θɪŋk hiz əˈɡrɛsɪv/",
-     "carefulSpeakerGuide": "PEOple will THINK / he's agGRESsive",
-     "fastSpeechFeatures": [
-      "Stress on the public and the label."
-     ],
-     "intonationAndChunking": "People will think he's aggressive ↘ — the stigma argument.",
-     "keyDifference": "No heavy reduction; fears are stated fully."
-    },
-    "naturalSpeechIpa": "/ˈpipəl wɪl θɪŋk hiz əˈɡrɛsɪv/",
-    "grammar": {
-     "structure": "A prediction statement: 'People will think [he's aggressive]' — future + content clause.",
-     "points": [
-      {
-       "label": "Reputation future",
-       "excerpt": "will think",
-       "explanation": "The future tense stages a scene that hasn't happened — public opinion as a forecast, offered as a reason."
+      "focus": "aggressive",
+      "analysis": {
+        "translation": "别人会觉得他很凶的。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, everyday wording in any English variety for voicing a worry about how others will judge someone.",
+          "evidence": [
+            "\"People will think\" is the normal way to express fear of other people's judgment.",
+            "\"aggressive\" is the standard word Americans use for a dog that bites or threatens to bite.",
+            "\"he\" for a pet is normal when the owner sees the dog as part of the family."
+          ]
+        },
+        "terms": [
+          {
+            "term": "aggressive",
+            "chinese": "有攻击性的；凶的",
+            "ipa": "/əˈɡrɛsɪv/",
+            "originalMeaning": "Ready or likely to attack or confront; for animals it means prone to biting or threatening, and for people or business it can mean forceful or assertive. Here it is the label the owner fears others will put on her dog.",
+            "synonyms": [
+              "vicious",
+              "hostile",
+              "dangerous"
+            ],
+            "antonyms": [
+              "gentle",
+              "friendly",
+              "docile"
+            ],
+            "examples": [
+              "Our neighbor's dog gets aggressive whenever someone walks past the fence.",
+              "The startup is known for its aggressive hiring."
+            ],
+            "historicalEvolution": "From French agressif, from Latin aggressus, \"attacked, approached\"; recorded in English from the early 1800s, with the positive business sense (\"assertive\") developing in the 1900s."
+          },
+          {
+            "term": "people will think",
+            "chinese": "别人会以为",
+            "ipa": "/ˈpipəl wɪl ˈθɪŋk/",
+            "originalMeaning": "A common frame for worrying about how others will judge you or someone close to you; here it introduces the owner's fear of stigma.",
+            "synonyms": [
+              "people will assume",
+              "everyone will think",
+              "it'll look like"
+            ],
+            "antonyms": [
+              "nobody will care"
+            ],
+            "examples": [
+              "If I leave the party this early, people will think I'm rude.",
+              "Don't wear that to the interview — people will think you didn't try."
+            ],
+            "historicalEvolution": "A transparent combination of ordinary words; think is from Old English þencan, and will as a future marker developed from Old English willan, \"want.\""
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈpipəl wɪl ˈθɪŋk hiz əˈɡrɛsɪv/",
+          "fastIpa": "/ˈpipəl əl ˈθɪŋk iz əˈɡrɛsɪv/",
+          "carefulSpeakerGuide": "PEO-ple will THINK / he's ag-GRES-sive.",
+          "fastSpeechFeatures": [
+            "\"people will\": \"will\" weakens to [əl] and blends with the dark l of \"people.\"",
+            "\"think he's\": the /h/ of \"he's\" drops, giving [θɪŋk iz].",
+            "\"he's aggressive\": the /z/ links into the first vowel, [izəˈɡrɛsɪv]."
+          ],
+          "intonationAndChunking": "PEOple will THINK / he's agGRESsive ↘ — the information focus is \"aggressive,\" with the main fall on its stressed syllable.",
+          "keyDifference": "Careful speech keeps a full \"will\" and the /h/ in \"he's\"; fluent speech reduces both so \"think he's aggressive\" flows as one unit."
+        },
+        "grammar": {
+          "structure": "Main clause \"People will think\" + reduced object clause \"(that) he's aggressive.\"",
+          "points": [
+            {
+              "label": "Will for prediction",
+              "excerpt": "People will think",
+              "explanation": "\"Will\" predicts a likely reaction based on the speaker's belief; \"are going to think\" would also work but sounds more certain and immediate."
+            },
+            {
+              "label": "Object clause with omitted that",
+              "excerpt": "think he's aggressive",
+              "explanation": "After \"think,\" the conjunction \"that\" is normally dropped in speech; the clause is what people would believe."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a busy veterinary waiting room: an anxious owner kneels protectively beside her Great Dane, glancing over her shoulder at other pet owners who are looking over warily; soft fluorescent lighting, slightly crowded background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpipəl əl ˈθɪŋk iz əˈɡrɛsɪv/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a veterinarian in green scrubs speaking calmly with a blonde dog owner in a denim jacket beside a large Great Dane on an exam table in a bright veterinary clinic, a basket muzzle resting on the table, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "06",
-   "text": "He isn't normally like this.",
-   "speaker": "主人",
-   "ipa": "/hi ˈɪzənt ˈnɔrməli laɪk ðɪs/",
-   "image": "rednote/live-lep071/06.webp",
-   "sourcePanels": [
-    8
-   ],
-   "focus": "normally like this",
-   "analysis": {
-    "translation": "他平时不是这样的。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'He isn't normally like this' is what every owner (and parent) says at the vet and the school: the classic character defense.",
-     "evidence": [
-      "'Normally' concedes today is abnormal while defending the dog's true self.",
-      "The sentence asks for the behavior to be read as pain, not temperament."
-     ]
-    },
-    "terms": [
-     {
-      "term": "normally",
-      "chinese": "平时；通常",
-      "ipa": "/ˈnɔrməli/",
-      "originalMeaning": "Usually; in normal circumstances.",
-      "synonyms": [
-       "usually",
-       "typically"
+    {
+      "id": "06",
+      "text": "He isn't normally like this.",
+      "speaker": "主人",
+      "ipa": "/hi ˈɪzn̩ ˈnɔrməli laɪk ˈðɪs/",
+      "image": "rednote/live-lep071/06.webp",
+      "sourcePanels": [
+        8
       ],
-      "antonyms": [
-       "never",
-       "right now"
-      ],
-      "examples": [
-       "He isn't normally like this.",
-       "She's normally very calm."
-      ],
-      "historicalEvolution": "From Latin 'norma', a carpenter's square — normal is what fits the square."
-     },
-     {
-      "term": "like this",
-      "chinese": "这个样子；这样（反常）",
-      "ipa": "/laɪk ðɪs/",
-      "originalMeaning": "Behaving in this (unusual) way.",
-      "synonyms": [
-       "like that",
-       "this way"
-      ],
-      "antonyms": [
-       "normal",
-       "himself"
-      ],
-      "examples": [
-       "He isn't normally like this.",
-       "Don't act like this."
-      ],
-      "historicalEvolution": "The deictic 'this' points at the present behavior — the exception, not the rule."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/hi ˈɪzənt ˈnɔrməli laɪk ðɪs/",
-     "fastIpa": "/hi ˈɪzənt ˈnɔrməli laɪk ðɪs/",
-     "carefulSpeakerGuide": "He ISn't / NORMally / like THIS",
-     "fastSpeechFeatures": [
-      "Stress on the normality being defended."
-     ],
-     "intonationAndChunking": "He isn't normally like this ↘ — character witness statement.",
-     "keyDifference": "No reduction; the defense is earnest."
-    },
-    "naturalSpeechIpa": "/hi ˈɪzənt ˈnɔrməli laɪk ðɪs/",
-    "grammar": {
-     "structure": "A character defense: 'He isn't normally like this' — negated copula + frequency adverb + manner phrase.",
-     "points": [
-      {
-       "label": "Frequency shield",
-       "excerpt": "normally",
-       "explanation": "One adverb splits the dog into two: the normal one (hers) and today's (the pain's)."
+      "focus": "normally like this",
+      "analysis": {
+        "translation": "他平时不这样的。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural in all varieties; in casual American speech \"He's not normally like this\" or \"He's not usually like this\" is slightly more common than \"isn't.\"",
+          "evidence": [
+            "\"not normally like this\" is the standard way to say a behavior is out of character.",
+            "Americans tend to contract the subject (\"He's not\") rather than the negative (\"He isn't\") in speech, but both are fine.",
+            "\"usually\" is an equally common alternative to \"normally.\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "not normally like this",
+            "chinese": "平时不是这样",
+            "ipa": "/ˈnɑt ˈnɔrməli ˈlaɪk ˈðɪs/",
+            "originalMeaning": "Used to say that someone's current behavior or state is unusual for them; here the owner insists the dog's snapping is out of character.",
+            "synonyms": [
+              "not usually like this",
+              "not himself",
+              "out of character"
+            ],
+            "antonyms": [
+              "always like this",
+              "typical"
+            ],
+            "examples": [
+              "Sorry, I'm not normally like this — I just haven't slept.",
+              "The baby's not normally this fussy; I think she's teething."
+            ],
+            "historicalEvolution": "Normally (from normal, Latin normalis, \"made with a carpenter's square\") took on the sense \"usually\" in the 1800s; \"like this\" for a manner or state is long established."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/hi ˈɪzənt ˈnɔrməli ˈlaɪk ˈðɪs/",
+          "fastIpa": "/hi ˈɪzn̩ ˈnɔrməli laɪk ˈðɪs/",
+          "carefulSpeakerGuide": "he IS-n't NOR-mal-ly / like THIS.",
+          "fastSpeechFeatures": [
+            "\"isn't\": the /t/ is usually dropped before a consonant and the n is syllabic, [ˈɪzn̩].",
+            "\"normally\": three syllables but the middle vowel is a quick schwa, [ˈnɔrməli].",
+            "\"like this\": the /k/ is unreleased before /ð/."
+          ],
+          "intonationAndChunking": "he ISn't NORmally / like THIS ↘ — the focus is the contrast in \"normally,\" with a final fall on \"this.\"",
+          "keyDifference": "Carefully, \"isn't\" ends with a released /t/; fluently it becomes [ɪzn̩] and links straight into \"normally.\""
+        },
+        "grammar": {
+          "structure": "One simple present clause: subject \"He\" + negative \"isn't\" + adverb \"normally\" + complement \"like this.\"",
+          "points": [
+            {
+              "label": "Simple present for habitual state",
+              "excerpt": "He isn't normally",
+              "explanation": "The simple present describes the dog's usual character; the adverb \"normally\" contrasts it with what is happening right now."
+            },
+            {
+              "label": "Prepositional phrase as complement",
+              "excerpt": "like this",
+              "explanation": "\"Like this\" functions as the complement of \"be,\" meaning \"in this state\"; \"this\" points to the behavior in front of them."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a vet exam room: a distressed owner strokes the head of her tense, wide-eyed Great Dane and looks pleadingly at the veterinarian; warm window light mixed with clinic lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hi ˈɪzn̩ ˈnɔrməli laɪk ˈðɪs/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a veterinarian in green scrubs speaking calmly with a blonde dog owner in a denim jacket beside a large Great Dane on an exam table in a bright veterinary clinic, a basket muzzle resting on the table, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "07",
-   "text": "He's in pain.",
-   "speaker": "兽医",
-   "ipa": "/hiz ɪn peɪn/",
-   "image": "rednote/live-lep071/07.webp",
-   "sourcePanels": [
-    9
-   ],
-   "focus": "in pain",
-   "analysis": {
-    "translation": "他现在很疼。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'He's in pain' is the standard clinical and everyday phrase; the vet reframes the biting as a symptom in three words.",
-     "evidence": [
-      "'In pain' is a state phrase — pain as a place the patient is inside.",
-      "The short sentence redirects blame from dog to condition."
-     ]
-    },
-    "terms": [
-     {
-      "term": "in pain",
-      "chinese": "在疼痛中；很疼",
-      "ipa": "/ɪn peɪn/",
-      "originalMeaning": "Suffering physical pain.",
-      "synonyms": [
-       "hurting",
-       "in discomfort"
+    {
+      "id": "07",
+      "text": "He's in pain.",
+      "speaker": "兽医",
+      "ipa": "/hizɪn ˈpeɪn/",
+      "image": "rednote/live-lep071/07.webp",
+      "sourcePanels": [
+        9
       ],
-      "antonyms": [
-       "comfortable",
-       "pain-free"
-      ],
-      "examples": [
-       "He's in pain.",
-       "The dog is in pain after surgery."
-      ],
-      "historicalEvolution": "Old English 'pin' from Latin 'poena', punishment — pain was once a penalty."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/hiz ɪn peɪn/",
-     "fastIpa": "/hiz ɪn peɪn/",
-     "carefulSpeakerGuide": "He's in PAIN",
-     "fastSpeechFeatures": [
-      "One stress peak — the diagnosis."
-     ],
-     "intonationAndChunking": "He's in pain ↘ — reframed.",
-     "keyDifference": "Minimal form; the reframe is the content."
-    },
-    "naturalSpeechIpa": "/hiz ɪn peɪn/",
-    "grammar": {
-     "structure": "A diagnostic statement: 'He's in pain' — copula + state phrase.",
-     "points": [
-      {
-       "label": "State phrase",
-       "excerpt": "in pain",
-       "explanation": "The preposition 'in' treats pain as an environment — the key to the episode's whole argument: behavior changes inside it."
+      "focus": "in pain",
+      "analysis": {
+        "translation": "他是疼得难受。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"He's in pain\" is the standard, natural way in all varieties to say someone is hurting.",
+          "evidence": [
+            "\"in pain\" (no article) is the fixed phrase for being in a state of pain.",
+            "Spoken by the vet, it reframes the snapping as a pain response rather than a personality problem.",
+            "\"He's hurting\" is a slightly more casual American alternative."
+          ]
+        },
+        "terms": [
+          {
+            "term": "in pain",
+            "chinese": "疼痛；很疼",
+            "ipa": "/ɪn ˈpeɪn/",
+            "originalMeaning": "Experiencing physical (or emotional) pain; here the vet explains the cause of the dog's behavior.",
+            "synonyms": [
+              "hurting",
+              "suffering",
+              "sore"
+            ],
+            "antonyms": [
+              "comfortable",
+              "pain-free"
+            ],
+            "examples": [
+              "She was clearly in pain after twisting her ankle on the trail.",
+              "If your cat is hiding and won't eat, it might be in pain."
+            ],
+            "historicalEvolution": "Pain came into Middle English from Old French peine, from Latin poena, \"penalty\"; the sense \"bodily suffering\" was established by the 1300s, and \"in pain\" as a state phrase soon after."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/hiz ɪn ˈpeɪn/",
+          "fastIpa": "/hizɪn ˈpeɪn/",
+          "carefulSpeakerGuide": "he's in PAIN.",
+          "fastSpeechFeatures": [
+            "\"He's in\": the /z/ links directly into \"in,\" [hizɪn].",
+            "\"pain\": the /p/ is aspirated [pʰ] and the vowel is a full diphthong /eɪ/."
+          ],
+          "intonationAndChunking": "he's in PAIN ↘ — one group; the focus and fall are on \"pain,\" the new explanation.",
+          "keyDifference": "Careful speech separates \"He's\" and \"in\"; fluent speech links them so only \"PAIN\" stands out."
+        },
+        "grammar": {
+          "structure": "One clause: subject \"He\" + linking verb \"'s\" (is) + prepositional phrase \"in pain.\"",
+          "points": [
+            {
+              "label": "Be + prepositional phrase of state",
+              "excerpt": "in pain",
+              "explanation": "\"In\" + an abstract noun with no article describes a state (in pain, in trouble, in love); \"in a pain\" would be wrong."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up in a vet exam room: a Great Dane lies stiffly on a padded mat with ears pinned back and a strained expression, as a veterinarian crouches nearby and gently points toward the dog's hind leg while explaining to the owner; soft diffused lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hizɪn ˈpeɪn/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a veterinarian in green scrubs speaking calmly with a blonde dog owner in a denim jacket beside a large Great Dane on an exam table in a bright veterinary clinic, a basket muzzle resting on the table, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "08",
-   "text": "Even a friendly dog can bite, and I can't safely continue like this.",
-   "speaker": "兽医",
-   "ipa": "/ˈivən ə ˈfrɛndli dɔɡ kən baɪt ən aɪ kænt ˈseɪfli kənˈtɪnju laɪk ðɪs/",
-   "image": "rednote/live-lep071/08.webp",
-   "sourcePanels": [
-    10,
-    11
-   ],
-   "focus": "Even a friendly dog can bite",
-   "analysis": {
-    "translation": "再温顺的狗也可能咬人，而现在这样，我没法安全地继续检查。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Even a friendly dog can bite' is a sentence American vets and trainers say verbatim; it universalizes the risk so the owner doesn't hear an insult.",
-     "evidence": [
-      "'Even' removes the personal edge: it's about dogs, not her dog.",
-      "The second clause states the professional boundary plainly."
-     ]
-    },
-    "terms": [
-     {
-      "term": "even",
-      "chinese": "甚至；连……都",
-      "ipa": "/ˈivən/",
-      "originalMeaning": "Used to mark the surprising extreme case that proves the rule.",
-      "synonyms": [
-       "including",
-       "surprisingly"
+    {
+      "id": "08",
+      "text": "Even a friendly dog can bite, and I can't safely continue like this.",
+      "speaker": "兽医",
+      "ipa": "/ˈivənə ˈfrɛndli ˈdɔɡ kən ˈbaɪt | ən aɪ ˈkæn ˈseɪfli kənˈtɪnju laɪk ˈðɪs/",
+      "image": "rednote/live-lep071/08.webp",
+      "sourcePanels": [
+        10,
+        11
       ],
-      "antonyms": [
-       "only",
-       "just"
-      ],
-      "examples": [
-       "Even a friendly dog can bite.",
-       "Even experts make mistakes."
-      ],
-      "historicalEvolution": "Old English 'efen', level — the word levels all cases to one rule."
-     },
-     {
-      "term": "safely continue",
-      "chinese": "安全地继续",
-      "ipa": "/ˈseɪfli kənˈtɪnju/",
-      "originalMeaning": "To go on without risk of injury.",
-      "synonyms": [
-       "keep going safely"
-      ],
-      "antonyms": [
-       "stop safely"
-      ],
-      "examples": [
-       "I can't safely continue like this.",
-       "We can safely continue now."
-      ],
-      "historicalEvolution": "The adverb placement ('safely continue') is the professional register of risk."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈivən ə ˈfrɛndli dɔɡ kæn baɪt ənd aɪ kænt ˈseɪfli kənˈtɪnju laɪk ðɪs/",
-     "fastIpa": "/ˈivən ə ˈfrɛndli dɔɡ kən baɪt ən aɪ kænt ˈseɪfli kənˈtɪnju laɪk ðɪs/",
-     "carefulSpeakerGuide": "EVen / a FRIENDly DOG can BITE, / and I CAN'T / SAFEly conTINue / like THIS",
-     "fastSpeechFeatures": [
-      "'can' in the first clause reduces to /kən/; 'can't' keeps full stress.",
-      "Two movements: the rule, then the boundary."
-     ],
-     "intonationAndChunking": "Even a friendly dog can bite, / and I can't safely continue like this ↘ — rule and limit.",
-     "keyDifference": "Fluent delivery lightens the first modal; the refusal 'can't' never reduces."
-    },
-    "naturalSpeechIpa": "/ˈivən ə ˈfrɛndli dɔɡ kən baɪt ən aɪ kænt ˈseɪfli kənˈtɪnju laɪk ðɪs/",
-    "grammar": {
-     "structure": "Two coordinated clauses: general rule 'Even a friendly dog can bite' + boundary 'I can't safely continue like this'.",
-     "points": [
-      {
-       "label": "Universal 'even'",
-       "excerpt": "Even a friendly dog",
-       "explanation": "Starting from the friendliest case makes the rule exceptionless — if even friendly dogs bite, hers may too, without shame."
+      "focus": "Even a friendly dog can bite",
+      "analysis": {
+        "translation": "再温顺的狗也会咬人，这样下去我没办法安全地继续检查。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — clear, natural professional speech in any variety; a vet in the U.S. might say exactly this to explain a safety rule without blaming the dog.",
+          "evidence": [
+            "\"Even a friendly dog can bite\" is a common warning in American vet and dog-safety messaging.",
+            "\"can\" here expresses general possibility, not ability.",
+            "\"I can't safely continue\" puts the adverb before the main verb, which is normal and sounds measured.",
+            "\"like this\" refers to the current situation (unrestrained, in pain) without spelling it out."
+          ]
+        },
+        "terms": [
+          {
+            "term": "even a friendly dog can bite",
+            "chinese": "再友善的狗也会咬人",
+            "ipa": "/ˈivən ə ˈfrɛndli ˈdɔɡ kən ˈbaɪt/",
+            "originalMeaning": "A common safety saying: any dog, however gentle, may bite under stress or pain; \"even\" marks the friendly dog as the least likely case. Here it depersonalizes the vet's request.",
+            "synonyms": [
+              "any dog can bite",
+              "every dog has its limits"
+            ],
+            "antonyms": [
+              "he'd never bite"
+            ],
+            "examples": [
+              "Ask before you pet a stranger's puppy — even a friendly dog can bite if it's startled.",
+              "We tell every new volunteer that even a friendly dog can bite when it's scared."
+            ],
+            "historicalEvolution": "A modern safety slogan built from ordinary words; even as a scalar intensifier (\"even a child knows\") has been used since Middle English."
+          },
+          {
+            "term": "can't safely continue",
+            "chinese": "无法安全地继续",
+            "ipa": "/ˈkænt ˈseɪfli kənˈtɪnju/",
+            "originalMeaning": "A professional way of saying it is too risky to go on with a task; here the vet explains why the exam must stop without restraint.",
+            "synonyms": [
+              "it isn't safe to keep going",
+              "can't proceed safely"
+            ],
+            "antonyms": [
+              "can safely proceed",
+              "it's safe to continue"
+            ],
+            "examples": [
+              "With this much ice on the road, we can't safely continue tonight.",
+              "The electrician said he couldn't safely continue until the power was shut off."
+            ],
+            "historicalEvolution": "Continue came into English in the 1300s via French from Latin continuare, \"join together\"; safely is from safe, from Old French sauf, Latin salvus, \"unharmed.\""
+          },
+          {
+            "term": "like this",
+            "chinese": "这样（下去）",
+            "ipa": "/ˈlaɪk ˈðɪs/",
+            "originalMeaning": "In this way or under these conditions; here it means \"without a muzzle and with the dog in pain.\"",
+            "synonyms": [
+              "this way",
+              "under these conditions",
+              "as things are"
+            ],
+            "antonyms": [
+              "differently",
+              "another way"
+            ],
+            "examples": [
+              "We can't keep living like this — something has to change.",
+              "If you hold the brush like this, the lines come out smoother."
+            ],
+            "historicalEvolution": "Like as a preposition meaning \"in the manner of\" comes from Old English gelīc, \"similar\"; \"like this\" has been common since Middle English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈivən ə ˈfrɛndli ˈdɔɡ kæn ˈbaɪt | ænd aɪ ˈkænt ˈseɪfli kənˈtɪnju ˈlaɪk ˈðɪs/",
+          "fastIpa": "/ˈivənə ˈfrɛndli ˈdɔɡ kən ˈbaɪt | ən aɪ ˈkæn ˈseɪfli kənˈtɪnju laɪk ˈðɪs/",
+          "carefulSpeakerGuide": "E-ven a FRIEND-ly DOG can BITE, / and I CAN'T SAFE-ly con-TIN-ue / like THIS.",
+          "fastSpeechFeatures": [
+            "\"Even a\": the n links into the article, [ˈivənə].",
+            "\"can bite\": \"can\" weakens to [kən] because it is unstressed.",
+            "\"and I\": \"and\" reduces to [ən].",
+            "\"can't safely\": the /t/ is dropped before /s/, so the negative is carried by the full vowel [kæn], unlike weak [kən].",
+            "\"friendly\": the /d/ is light or dropped between n and l, [ˈfrɛnli]."
+          ],
+          "intonationAndChunking": "EVen a FRIENDly dog can BITE ↘ / and I CAN'T SAFEly conTINue / like THIS ↘ — two clauses; focus on \"friendly\" (the surprising case) and \"can't safely.\"",
+          "keyDifference": "In careful speech both \"can\" and \"can't\" have /æ/ and a clear /t/; fluently, positive \"can\" shrinks to [kən] while \"can't\" keeps a full [kæn] with stress — that vowel contrast, not the /t/, signals the negative."
+        },
+        "grammar": {
+          "structure": "Two independent clauses joined by \"and\": (1) \"Even a friendly dog can bite\"; (2) \"I can't safely continue like this.\"",
+          "points": [
+            {
+              "label": "Focusing adverb even",
+              "excerpt": "Even a friendly dog",
+              "explanation": "\"Even\" before the noun phrase marks it as the least expected case, implying \"so certainly this dog in pain can bite.\""
+            },
+            {
+              "label": "Modal can for general possibility",
+              "excerpt": "can bite",
+              "explanation": "\"Can\" states what is possible in general, not a prediction; \"will bite\" would wrongly suggest it always happens."
+            },
+            {
+              "label": "Adverb between modal and main verb",
+              "excerpt": "can't safely continue",
+              "explanation": "The manner adverb sits after the modal, focusing on safety; \"can't continue safely\" is also correct but puts more weight on \"safely.\""
+            },
+            {
+              "label": "Coordination with and",
+              "excerpt": ", and I",
+              "explanation": "\"And\" links a general rule to its specific consequence; the comma before it is standard when joining two full clauses."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a veterinary exam room: a calm veterinarian stands a safe step away from a tense Great Dane and explains with open hands to its worried owner, a closed medical kit on the counter; bright, even clinic lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈivənə ˈfrɛndli ˈdɔɡ kən ˈbaɪt | ən aɪ ˈkæn ˈseɪfli kənˈtɪnju laɪk ˈðɪs/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a veterinarian in green scrubs speaking calmly with a blonde dog owner in a denim jacket beside a large Great Dane on an exam table in a bright veterinary clinic, a basket muzzle resting on the table, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "09",
-   "text": "But won't that scare him even more?",
-   "speaker": "主人",
-   "ipa": "/bʌt woʊnt ðæt skɛr hɪm ˈivən mɔr/",
-   "image": "rednote/live-lep071/09.webp",
-   "sourcePanels": [
-    12
-   ],
-   "focus": "scare him",
-   "analysis": {
-    "translation": "可那样不会让他更害怕吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'won't that scare him even more?' is the worried owner's natural objection: negative question, welfare first.",
-     "evidence": [
-      "The concern is the dog's fear, not her image — the conversation improves here.",
-      "'Even more' presumes he's already scared — common ground."
-     ]
-    },
-    "terms": [
-     {
-      "term": "scare",
-      "chinese": "吓到；使害怕",
-      "ipa": "/skɛr/",
-      "originalMeaning": "To frighten.",
-      "synonyms": [
-       "frighten",
-       "spook"
+    {
+      "id": "09",
+      "text": "But won't that scare him even more?",
+      "speaker": "主人",
+      "ipa": "/bət ˈwoʊn ˈðæʔ ˈskɛrɪm ˈivən ˈmɔr/",
+      "image": "rednote/live-lep071/09.webp",
+      "sourcePanels": [
+        12
       ],
-      "antonyms": [
-       "calm",
-       "reassure"
-      ],
-      "examples": [
-       "Won't that scare him even more?",
-       "Loud noises scare him."
-      ],
-      "historicalEvolution": "From Old Norse 'skirra', to frighten — a Viking loanword."
-     },
-     {
-      "term": "even more",
-      "chinese": "更加；越发",
-      "ipa": "/ˈivən mɔr/",
-      "originalMeaning": "To a still greater degree.",
-      "synonyms": [
-       "even less",
-       "even worse"
-      ],
-      "antonyms": [
-       "less"
-      ],
-      "examples": [
-       "It'll scare him even more.",
-       "I like it even more now."
-      ],
-      "historicalEvolution": "The intensifier 'even' grading a comparative — degree on degree."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/bʌt woʊnt ðæt skɛr hɪm ˈivən mɔr/",
-     "fastIpa": "/bʌt woʊnt ðæt skɛr hɪm ˈivən mɔr/",
-     "carefulSpeakerGuide": "But WON'T that / SCARE him / EVen MORE?",
-     "fastSpeechFeatures": [
-      "Stress climbs to 'even more' — the added fear is the objection."
-     ],
-     "intonationAndChunking": "But won't that scare him even more? ↗ — welfare objection.",
-     "keyDifference": "No heavy reduction; the worry is fully voiced."
-    },
-    "naturalSpeechIpa": "/bʌt woʊnt ðæt skɛr hɪm ˈivən mɔr/",
-    "grammar": {
-     "structure": "A negative yes–no question: 'Won't that scare him even more?' — the form expects agreement with the worry.",
-     "points": [
-      {
-       "label": "Worried question",
-       "excerpt": "won't that scare him",
-       "explanation": "The negative question presumes the answer 'yes, it might' — it asks the vet to solve the fear, not deny it."
+      "focus": "scare him",
+      "analysis": {
+        "translation": "可那样不会让他更害怕吗？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural, idiomatic objection in any English variety; the negative question signals the owner already expects the answer \"yes.\"",
+          "evidence": [
+            "\"won't that...?\" is the normal way to raise a worry as a question.",
+            "\"scare him\" is the everyday word; \"frighten\" would sound slightly more formal.",
+            "\"even more\" intensifies the comparison: he is already scared."
+          ]
+        },
+        "terms": [
+          {
+            "term": "scare (someone)",
+            "chinese": "吓到（某人）",
+            "ipa": "/ˈskɛr/",
+            "originalMeaning": "To make a person or animal feel afraid; here the owner fears the muzzle will frighten her dog.",
+            "synonyms": [
+              "frighten",
+              "spook",
+              "startle"
+            ],
+            "antonyms": [
+              "calm",
+              "reassure",
+              "soothe"
+            ],
+            "examples": [
+              "Fireworks scare our dog so badly she hides in the bathtub.",
+              "Sorry, I didn't mean to scare you — I thought you heard me come in."
+            ],
+            "historicalEvolution": "From Middle English skerren, from Old Norse skirra, \"to frighten\"; the verb has been common since the 1500s."
+          },
+          {
+            "term": "even more",
+            "chinese": "更加；更",
+            "ipa": "/ˈivən ˈmɔr/",
+            "originalMeaning": "To a still greater degree than now; here it assumes the dog is already frightened.",
+            "synonyms": [
+              "still more",
+              "further"
+            ],
+            "antonyms": [
+              "less"
+            ],
+            "examples": [
+              "The second season was even more popular than the first.",
+              "Leaving it until tomorrow will just make it even more stressful."
+            ],
+            "historicalEvolution": "Even as an intensifier before comparatives developed from its sense \"exactly, fully\" in Old and Middle English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/bʌt ˈwoʊnt ˈðæt ˈskɛr hɪm ˈivən ˈmɔr/",
+          "fastIpa": "/bət ˈwoʊn ˈðæʔ ˈskɛrɪm ˈivən ˈmɔr/",
+          "carefulSpeakerGuide": "but WON'T that SCARE him / E-ven MORE?",
+          "fastSpeechFeatures": [
+            "\"But\": weakens to [bət].",
+            "\"won't that\": the /t/ of \"won't\" drops before /ð/, [woʊn ðæt].",
+            "\"that scare\": the final /t/ becomes a glottal stop before /s/.",
+            "\"scare him\": the /h/ drops and the r links, [ˈskɛrɪm]."
+          ],
+          "intonationAndChunking": "but WON'T that SCARE him / EVen MORE? ↗ — a yes/no question rising at the end; the focus is \"even more.\" A fall instead would sound like an argument rather than a worry.",
+          "keyDifference": "Careful speech keeps every /t/ and the /h/ of \"him\"; fluent speech drops the /h/ and blurs \"won't that\" into [woʊn ðæʔ]."
+        },
+        "grammar": {
+          "structure": "Discourse connector \"But\" + negative yes/no question with auxiliary \"won't\" + subject \"that\" + verb phrase \"scare him even more.\"",
+          "points": [
+            {
+              "label": "Negative yes/no question",
+              "excerpt": "won't that scare him",
+              "explanation": "A negative question expresses an expected \"yes\" and a concern, not a neutral request for information; \"Will that scare him?\" would sound more neutral."
+            },
+            {
+              "label": "But as discourse connector",
+              "excerpt": "But",
+              "explanation": "Starting with \"But\" signals an objection to the vet's previous point; this is normal in speech."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a vet clinic: a worried owner hugs her trembling Great Dane close while looking doubtfully at a basket muzzle the veterinarian is holding out; soft natural light from a window, clinic shelves blurred behind. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/bət ˈwoʊn ˈðæʔ ˈskɛrɪm ˈivən ˈmɔr/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a veterinarian in green scrubs speaking calmly with a blonde dog owner in a denim jacket beside a large Great Dane on an exam table in a bright veterinary clinic, a basket muzzle resting on the table, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "10",
-   "text": "It could if we force him to wear it.",
-   "speaker": "兽医",
-   "ipa": "/ɪt kʊd ɪf wi fɔrs hɪm tə wɛr ɪt/",
-   "image": "rednote/live-lep071/10.webp",
-   "sourcePanels": [
-    14
-   ],
-   "focus": "force him",
-   "analysis": {
-    "translation": "如果硬给他戴上，确实有可能会（吓到他）。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the vet concedes the risk honestly: 'It could, if we force him' — the concession builds the trust the rest of the plan needs.",
-     "evidence": [
-      "Notice the conditional: the danger is in the forcing, not the muzzle.",
-      "Conceding a point is the professional's persuasion tool."
-     ]
-    },
-    "terms": [
-     {
-      "term": "force him to wear it",
-      "chinese": "强迫他戴上",
-      "ipa": "/fɔrs hɪm tə wɛr ɪt/",
-      "originalMeaning": "To make him wear it against his will.",
-      "synonyms": [
-       "make him wear it"
+    {
+      "id": "10",
+      "text": "It could if we force him to wear it.",
+      "speaker": "兽医",
+      "ipa": "/ɪt ˈkʊɾ ɪf wi ˈfɔrsɪm tə ˈwɛrɪt/",
+      "image": "rednote/live-lep071/10.webp",
+      "sourcePanels": [
+        14
       ],
-      "antonyms": [
-       "let him get used to it"
-      ],
-      "examples": [
-       "If we force him to wear it, he'll panic.",
-       "Don't force him to wear it."
-      ],
-      "historicalEvolution": "From Latin 'fortia', strength — force as applied strength."
-     },
-     {
-      "term": "it could",
-      "chinese": "（确实）有可能会",
-      "ipa": "/ɪt kʊd/",
-      "originalMeaning": "Short answer conceding possibility: yes, it could (scare him).",
-      "synonyms": [
-       "it might",
-       "it would"
-      ],
-      "antonyms": [
-       "it couldn't"
-      ],
-      "examples": [
-       "It could if we force him.",
-       "It could rain."
-      ],
-      "historicalEvolution": "The elliptical modal answer — the verb (scare him) is borrowed from the question."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɪt kʊd ɪf wi fɔrs hɪm tə wɛr ɪt/",
-     "fastIpa": "/ɪt kʊd ɪf wi fɔrs hɪm tə wɛr ɪt/",
-     "carefulSpeakerGuide": "It COULD / if we FORCE him / to WEAR it",
-     "fastSpeechFeatures": [
-      "Stress on the condition — force is the variable."
-     ],
-     "intonationAndChunking": "It could if we force him to wear it ↘ — risk conceded, cause named.",
-     "keyDifference": "No reduction; concessions in clinics are precise."
-    },
-    "naturalSpeechIpa": "/ɪt kʊd ɪf wi fɔrs hɪm tə wɛr ɪt/",
-    "grammar": {
-     "structure": "A conditional concession: 'It could [scare him] if we force him to wear it' — ellipted main clause + if-clause.",
-     "points": [
-      {
-       "label": "Concession structure",
-       "excerpt": "It could if",
-       "explanation": "Agreeing with the condition relocates the problem: not the muzzle, but the method — the pivot the whole plan turns on."
+      "focus": "force him",
+      "analysis": {
+        "translation": "如果我们硬给他戴，确实可能会。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural, concise reply in all varieties; \"It could\" picks up the owner's question with ellipsis instead of repeating \"scare him.\"",
+          "evidence": [
+            "\"It could\" is a short answer that leaves out \"scare him even more,\" which is how native speakers answer yes/no questions.",
+            "\"force him to wear it\" is the standard pattern force + object + to-infinitive.",
+            "The conditional \"if we...\" names the specific condition under which the fear is justified."
+          ]
+        },
+        "terms": [
+          {
+            "term": "force (someone) to do something",
+            "chinese": "强迫（某人）做某事",
+            "ipa": "/ˈfɔrs ... tə ˈdu ˈsʌmθɪŋ/",
+            "originalMeaning": "To make someone do something against their will, using pressure or physical strength; here it means putting the muzzle on without training.",
+            "synonyms": [
+              "make (someone) do",
+              "push (someone) into",
+              "pressure (someone) into"
+            ],
+            "antonyms": [
+              "let (someone) choose",
+              "coax",
+              "encourage"
+            ],
+            "examples": [
+              "Nobody forced you to sign up — you volunteered.",
+              "If you force kids to practice piano, some of them end up hating it."
+            ],
+            "historicalEvolution": "Force came into Middle English from Old French force, from Late Latin fortia, \"strength\"; the verb \"compel\" sense is recorded from the 1300s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪt ˈkʊd ɪf wi ˈfɔrs hɪm tu ˈwɛr ɪt/",
+          "fastIpa": "/ɪt ˈkʊɾ ɪf wi ˈfɔrsɪm tə ˈwɛrɪt/",
+          "carefulSpeakerGuide": "it COULD / if we FORCE him to WEAR it.",
+          "fastSpeechFeatures": [
+            "\"could if\": the /d/ between vowels becomes a flap, [ˈkʊɾɪf].",
+            "\"force him\": the /h/ drops, [ˈfɔrsɪm].",
+            "\"to\": weak form [tə].",
+            "\"wear it\": the r links into \"it\" and the final /t/ is unreleased, [ˈwɛrɪt̚]."
+          ],
+          "intonationAndChunking": "it COULD ↗ / if we FORCE him to wear it ↘ — the first group is a partial concession, slightly rising; the focus is \"force,\" which names the condition.",
+          "keyDifference": "Careful speech separates \"could\" and \"if\" with a clear /d/; fluent speech flaps it, and \"force him\" and \"wear it\" each fuse into one word."
+        },
+        "grammar": {
+          "structure": "Elliptical main clause \"It could (scare him even more)\" + conditional clause \"if we force him to wear it.\"",
+          "points": [
+            {
+              "label": "Ellipsis after a modal",
+              "excerpt": "It could",
+              "explanation": "The verb phrase \"scare him even more\" is left out because it was just said; English answers echo the auxiliary or modal rather than repeating the full verb."
+            },
+            {
+              "label": "First conditional (present in if-clause)",
+              "excerpt": "if we force him",
+              "explanation": "The if-clause uses the simple present for a possible future action; \"if we will force him\" would be wrong."
+            },
+            {
+              "label": "Verb + object + to-infinitive",
+              "excerpt": "force him to wear it",
+              "explanation": "\"Force\" takes an object and a to-infinitive; compare \"make him wear it,\" where make takes a bare infinitive."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a vet exam room: a veterinarian kneels at eye level with a wary Great Dane, holding a basket muzzle loosely at her side instead of putting it on, while the owner watches; soft warm lighting, calm atmosphere. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪt ˈkʊɾ ɪf wi ˈfɔrsɪm tə ˈwɛrɪt/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a veterinarian in green scrubs speaking calmly with a blonde dog owner in a denim jacket beside a large Great Dane on an exam table in a bright veterinary clinic, a basket muzzle resting on the table, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "11",
-   "text": "We need a different approach, not just to hold him down.",
-   "speaker": "兽医",
-   "ipa": "/wi nid ə ˈdɪfrənt əˈproʊtʃ nɑt dʒʌs tə hoʊld hɪm daʊn/",
-   "image": "rednote/live-lep071/11.webp",
-   "sourcePanels": [
-    15,
-    16
-   ],
-   "focus": "hold him down",
-   "analysis": {
-    "translation": "我们需要换一种处理方式，而不是光把他按住。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'a different approach' is the professional American phrase for changing method, and 'hold him down' names the crude option being rejected.",
-     "evidence": [
-      "The sentence contrasts method with force — the episode's thesis.",
-      "'Not just' sets the floor: restraint alone is not a plan."
-     ]
-    },
-    "terms": [
-     {
-      "term": "approach",
-      "chinese": "处理方式；方法",
-      "ipa": "/əˈproʊtʃ/",
-      "originalMeaning": "A way of dealing with a problem or person.",
-      "synonyms": [
-       "method",
-       "way"
+    {
+      "id": "11",
+      "text": "We need a different approach, not just to hold him down.",
+      "speaker": "兽医",
+      "ipa": "/wi ˈnid ə ˈdɪfrənt əˈproʊtʃ | ˈnɑʔ ˈdʒʌs tə ˈhoʊldɪm ˈdaʊn/",
+      "image": "rednote/live-lep071/11.webp",
+      "sourcePanels": [
+        15,
+        16
       ],
-      "antonyms": [
-       "force (the rejected option)"
-      ],
-      "examples": [
-       "We need a different approach.",
-       "Try a gentler approach."
-      ],
-      "historicalEvolution": "From Latin 'appropiare', to come nearer — an approach is how you come at a problem."
-     },
-     {
-      "term": "hold him down",
-      "chinese": "把他按住",
-      "ipa": "/hoʊld hɪm daʊn/",
-      "originalMeaning": "To restrain physically by pressing down.",
-      "synonyms": [
-       "pin him down",
-       "restrain him"
-      ],
-      "antonyms": [
-       "let him go"
-      ],
-      "examples": [
-       "Not just to hold him down.",
-       "Two techs held him down."
-      ],
-      "historicalEvolution": "The particle 'down' completes the restraint — down is where force pins things."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/wi nid ə ˈdɪfrənt əˈproʊtʃ nɑt dʒʌst tə hoʊld hɪm daʊn/",
-     "fastIpa": "/wi nid ə ˈdɪfrənt əˈproʊtʃ nɑt dʒʌs tə hoʊld hɪm daʊn/",
-     "carefulSpeakerGuide": "We NEED / a DIFferent apPROACH, / not JUST / to HOLD him DOWN",
-     "fastSpeechFeatures": [
-      "'just' clips to /dʒʌs/.",
-      "Stress on the new method and the rejected force."
-     ],
-     "intonationAndChunking": "We need a different approach, / not just to hold him down ↘ — plan reframed.",
-     "keyDifference": "Fluent delivery trims 'just'; the contrast stays sharp."
-    },
-    "naturalSpeechIpa": "/wi nid ə ˈdɪfrənt əˈproʊtʃ nɑt dʒʌs tə hoʊld hɪm daʊn/",
-    "grammar": {
-     "structure": "A proposal with a negative parallel: 'We need a different approach, not just to hold him down' — noun phrase against infinitive phrase.",
-     "points": [
-      {
-       "label": "Not-just contrast",
-       "excerpt": "not just to hold him down",
-       "explanation": "The rejected method is named only to be demoted: it may be part of care, never the whole of it."
+      "focus": "hold him down",
+      "analysis": {
+        "translation": "我们得换个办法，不能光靠按住他。",
+        "americanEnglish": {
+          "status": "not_american",
+          "explanation": "No — the meaning is clear, but \"not just to hold him down\" doesn't fit grammatically with \"a different approach\"; an American would say \"We need a different approach — not just holding him down\" or \"We can't just hold him down.\"",
+          "evidence": [
+            "\"a different approach\" is a noun phrase, so the contrast should also be a noun or -ing form (\"not just holding him down\"), not a to-infinitive.",
+            "\"not just to hold him down\" sounds like it answers \"Why do we need it?\" (purpose), which is not what the vet means.",
+            "Natural American options: \"We need a different approach. We can't just hold him down.\" / \"We need a better plan than just holding him down.\"",
+            "\"hold him down\" itself is the normal phrasal verb for physically restraining an animal or person."
+          ]
+        },
+        "terms": [
+          {
+            "term": "hold (someone) down",
+            "chinese": "按住；压住",
+            "ipa": "/ˈhoʊld ... ˈdaʊn/",
+            "originalMeaning": "To restrain a person or animal physically, keeping them from moving or getting up; figuratively, to keep someone from progressing. Here it means pinning the dog for the exam.",
+            "synonyms": [
+              "restrain",
+              "pin down",
+              "hold still"
+            ],
+            "antonyms": [
+              "let go",
+              "release"
+            ],
+            "examples": [
+              "It took two nurses to hold him down for the shot.",
+              "She feels like her old job was holding her down."
+            ],
+            "historicalEvolution": "Hold is from Old English healdan, \"keep, grasp\"; the phrasal verb hold down for physical restraint dates from Middle English, with \"keep in a low position\" senses following."
+          },
+          {
+            "term": "a different approach",
+            "chinese": "另一种办法",
+            "ipa": "/ə ˈdɪfrənt əˈproʊtʃ/",
+            "originalMeaning": "Another method or way of handling a problem; here the vet means a gentler plan than restraint.",
+            "synonyms": [
+              "another way",
+              "a new strategy",
+              "a different tactic"
+            ],
+            "antonyms": [
+              "the same approach"
+            ],
+            "examples": [
+              "Yelling hasn't worked, so let's try a different approach with the kids.",
+              "The new manager took a completely different approach to meetings."
+            ],
+            "historicalEvolution": "Approach came into Middle English from Old French aprochier, from Late Latin appropiare, \"draw near\"; the sense \"method of dealing with something\" is from the 1800s–1900s."
+          },
+          {
+            "term": "not just",
+            "chinese": "不只是；不光是",
+            "ipa": "/ˈnɑt ˈdʒʌst/",
+            "originalMeaning": "Used to say that something is more than, or other than, a simple option; here it rejects restraint as the only tool.",
+            "synonyms": [
+              "not only",
+              "not merely",
+              "not simply"
+            ],
+            "antonyms": [
+              "only",
+              "just"
+            ],
+            "examples": [
+              "This is not just a job for me — it's something I care about.",
+              "We want people to come back, not just visit once."
+            ],
+            "historicalEvolution": "Just in the sense \"merely, only\" developed in the 1600s from its earlier meaning \"exactly\" (from Latin justus, \"right\")."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/wi ˈnid ə ˈdɪfərənt əˈproʊtʃ | ˈnɑt ˈdʒʌst tu ˈhoʊld hɪm ˈdaʊn/",
+          "fastIpa": "/wi ˈnid ə ˈdɪfrənt əˈproʊtʃ | ˈnɑʔ ˈdʒʌs tə ˈhoʊldɪm ˈdaʊn/",
+          "carefulSpeakerGuide": "we NEED a DIF-fer-ent ap-PROACH, / NOT just to HOLD him DOWN.",
+          "fastSpeechFeatures": [
+            "\"need a\": the /d/ links into the article, [ˈnidə].",
+            "\"different\": two syllables in fluent speech, [ˈdɪfrənt].",
+            "\"not just\": the /t/ of \"not\" is a glottal stop, and the /t/ of \"just\" drops before \"to,\" [nɑʔ dʒʌs tə].",
+            "\"hold him\": the /h/ drops, [ˈhoʊldɪm]."
+          ],
+          "intonationAndChunking": "we need a DIFferent apPROACH ↘ / NOT just to hold him DOWN ↘ — focus on \"different\" and the contrastive \"NOT.\"",
+          "keyDifference": "Careful speech gives \"different\" three syllables and keeps both /t/ sounds in \"not just\"; fluent speech compresses \"different\" and turns \"not just to\" into [nɑʔ dʒʌs tə]."
+        },
+        "grammar": {
+          "structure": "Main clause \"We need a different approach\" + appended contrastive phrase \"not just to hold him down\" (non-parallel).",
+          "points": [
+            {
+              "label": "Non-parallel contrast",
+              "excerpt": "not just to hold him down",
+              "explanation": "The contrast should match \"a different approach\" in form (\"not just holding him down\"); the to-infinitive makes the phrase read like a purpose, which is why it sounds off."
+            },
+            {
+              "label": "Phrasal verb with pronoun object",
+              "excerpt": "hold him down",
+              "explanation": "With a pronoun object, the particle must follow the pronoun: \"hold him down,\" never \"hold down him.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a vet clinic: a veterinarian gently gestures \"stop\" to a vet tech who is about to restrain a large Great Dane on the floor, while the owner looks on with relief; soft clinic lighting, calm composition. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wi ˈnid ə ˈdɪfrənt əˈproʊtʃ | ˈnɑʔ ˈdʒʌs tə ˈhoʊldɪm ˈdaʊn/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a veterinarian in green scrubs speaking calmly with a blonde dog owner in a denim jacket beside a large Great Dane on an exam table in a bright veterinary clinic, a basket muzzle resting on the table, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "12",
-   "text": "Can he even open his mouth in that?",
-   "speaker": "主人",
-   "ipa": "/kən hi ˈivən ˈoʊpən hɪz maʊθ ɪn ðæt/",
-   "image": "rednote/live-lep071/12.webp",
-   "sourcePanels": [
-    18
-   ],
-   "focus": "open his mouth",
-   "analysis": {
-    "translation": "戴着那个，他还能张开嘴吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the practical owner's question: can the dog still function in the device? 'Even' carries her skepticism.",
-     "evidence": [
-      "She tests the muzzle against the dog's basic needs — the right question.",
-      "'In that' refers to the basket muzzle being held up."
-     ]
-    },
-    "terms": [
-     {
-      "term": "even",
-      "chinese": "还能（表示怀疑）",
-      "ipa": "/ˈivən/",
-      "originalMeaning": "Here, a skeptic's marker: is it even possible at all?",
-      "synonyms": [
-       "at all"
+    {
+      "id": "12",
+      "text": "Can he even open his mouth in that?",
+      "speaker": "主人",
+      "ipa": "/kən i ˈivən ˈoʊpənɪz ˈmaʊθ ɪn ˈðæt/",
+      "image": "rednote/live-lep071/12.webp",
+      "sourcePanels": [
+        18
       ],
-      "antonyms": [
-       "easily"
-      ],
-      "examples": [
-       "Can he even open his mouth in that?",
-       "Can he even breathe?"
-      ],
-      "historicalEvolution": "The doubt sense of 'even' — the extreme case questioned."
-     },
-     {
-      "term": "open his mouth",
-      "chinese": "张开嘴",
-      "ipa": "/ˈoʊpən hɪz maʊθ/",
-      "originalMeaning": "To part the jaws — for panting, drinking, taking treats.",
-      "synonyms": [
-       "close his mouth"
-      ],
-      "antonyms": [
-       "shut his mouth"
-      ],
-      "examples": [
-       "Can he even open his mouth in that?",
-       "Open your mouth for the dentist."
-      ],
-      "historicalEvolution": "Plain words for the function the next answer will certify."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/kæn hi ˈivən ˈoʊpən hɪz maʊθ ɪn ðæt/",
-     "fastIpa": "/kən hi ˈivən ˈoʊpən hɪz maʊθ ɪn ðæt/",
-     "carefulSpeakerGuide": "Can he EVen / Open his MOUTH / in THAT?",
-     "fastSpeechFeatures": [
-      "'can' reduces to /kən/.",
-      "Stress on the doubt and the basic function."
-     ],
-     "intonationAndChunking": "Can he even open his mouth in that? ↗ — function questioned.",
-     "keyDifference": "Fluent delivery lightens 'can'; the skepticism stays in 'even'."
-    },
-    "naturalSpeechIpa": "/kən hi ˈivən ˈoʊpən hɪz maʊθ ɪn ðæt/",
-    "grammar": {
-     "structure": "A capability question: 'Can he even open his mouth in that?' — modal + skeptical 'even' + scene pronoun 'that'.",
-     "points": [
-      {
-       "label": "Skeptical 'even'",
-       "excerpt": "Can he even",
-       "explanation": "Placing 'even' before the verb questions the minimum function — if he can't open his mouth, nothing else matters."
+      "focus": "open his mouth",
+      "analysis": {
+        "translation": "戴着那个他还能张嘴吗？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, idiomatic everyday speech in any variety; \"even\" adds skepticism and \"in that\" means \"while wearing that.\"",
+          "evidence": [
+            "\"even\" in a yes/no question signals doubt that it is possible at all.",
+            "\"in that\" for wearing something (\"Can you run in those shoes?\") is very common in casual speech.",
+            "\"open his mouth\" is the plain, natural phrase."
+          ]
+        },
+        "terms": [
+          {
+            "term": "even (in questions)",
+            "chinese": "到底；甚至还能",
+            "ipa": "/ˈivən/",
+            "originalMeaning": "In a question, \"even\" expresses doubt or surprise that something is possible or true at all; here the owner doubts the dog can open his mouth.",
+            "synonyms": [
+              "really",
+              "at all",
+              "actually"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Do you even know where we're going?",
+              "Is this printer even plugged in?"
+            ],
+            "historicalEvolution": "From Old English efen, \"level, equal\"; its emphatic adverb use developed in Middle English, and the skeptical use in questions is common in modern speech."
+          },
+          {
+            "term": "in that",
+            "chinese": "戴着那个；穿着那个",
+            "ipa": "/ɪn ˈðæt/",
+            "originalMeaning": "\"In\" + a garment or device means \"wearing it\"; here \"that\" points to the basket muzzle.",
+            "synonyms": [
+              "wearing that",
+              "with that on"
+            ],
+            "antonyms": [
+              "without it"
+            ],
+            "examples": [
+              "You're going hiking in those sandals?",
+              "She looked great in that green dress."
+            ],
+            "historicalEvolution": "\"In\" for being dressed in something is very old, found in Old English and common throughout English's history."
+          },
+          {
+            "term": "open (one's) mouth",
+            "chinese": "张嘴",
+            "ipa": "/ˈoʊpən ... ˈmaʊθ/",
+            "originalMeaning": "To part the lips and jaws; figuratively, to start speaking. Here it is literal: can the dog move its jaw inside the muzzle?",
+            "synonyms": [
+              "open wide",
+              "part (one's) lips"
+            ],
+            "antonyms": [
+              "close (one's) mouth",
+              "keep (one's) mouth shut"
+            ],
+            "examples": [
+              "Open your mouth and say \"ah\" for me.",
+              "Every time he opens his mouth in meetings, someone rolls their eyes."
+            ],
+            "historicalEvolution": "Both words are native Old English (openian, mūþ); the figurative sense \"start to speak\" appears in Middle English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/kæn hi ˈivən ˈoʊpən hɪz ˈmaʊθ ɪn ˈðæt/",
+          "fastIpa": "/kən i ˈivən ˈoʊpənɪz ˈmaʊθ ɪn ˈðæt/",
+          "carefulSpeakerGuide": "can he E-ven O-pen his MOUTH / in THAT?",
+          "fastSpeechFeatures": [
+            "\"Can he\": \"can\" weakens to [kən] and the /h/ of \"he\" drops, [kəni].",
+            "\"open his\": the /h/ drops and the words fuse, [ˈoʊpənɪz].",
+            "\"mouth in\": the /θ/ links into \"in\" without a pause.",
+            "\"that\": the final /t/ is usually unreleased or glottalized, [ðæʔ]."
+          ],
+          "intonationAndChunking": "can he EVen open his MOUTH / in THAT? ↗ — a yes/no question rising at the end; extra stress on \"even\" carries the doubt, and \"that\" is stressed because it points at the muzzle.",
+          "keyDifference": "Carefully, \"Can he\" and \"open his\" each keep their /h/; fluently both drop it, so the line sounds like [kəni ˈivən ˈoʊpənɪz ˈmaʊθ ɪn ˈðæʔ]."
+        },
+        "grammar": {
+          "structure": "Yes/no question: modal \"Can\" + subject \"he\" + focusing adverb \"even\" + verb phrase \"open his mouth\" + prepositional phrase \"in that.\"",
+          "points": [
+            {
+              "label": "Yes/no question with modal can",
+              "excerpt": "Can he even open",
+              "explanation": "Subject–modal inversion forms the question; \"can\" asks about physical possibility, and \"even\" after the subject turns it into a skeptical question."
+            },
+            {
+              "label": "Prepositional phrase (in = wearing)",
+              "excerpt": "in that",
+              "explanation": "\"In\" + a garment or device means \"wearing\"; \"that\" is a demonstrative pointing at the muzzle the vet is holding."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up in a vet clinic: an owner's hand points skeptically at a plastic basket muzzle held up by a veterinarian beside the head of a calm Great Dane; shallow depth of field, soft side lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kən i ˈivən ˈoʊpənɪz ˈmaʊθ ɪn ˈðæt/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a veterinarian in green scrubs speaking calmly with a blonde dog owner in a denim jacket beside a large Great Dane on an exam table in a bright veterinary clinic, a basket muzzle resting on the table, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "13",
-   "text": "With the right fit, he can pant and drink.",
-   "speaker": "兽医",
-   "ipa": "/wɪð ðə raɪt fɪt hi kən pænt ən drɪŋk/",
-   "image": "rednote/live-lep071/13.webp",
-   "sourcePanels": [
-    19,
-    20
-   ],
-   "focus": "the right fit",
-   "analysis": {
-    "translation": "只要尺寸合适、戴得对，他就能张嘴喘气、也能喝水。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the professional's conditional reassurance: 'with the right fit' makes function depend on sizing, and 'pant and drink' lists exactly what a basket muzzle preserves.",
-     "evidence": [
-      "Panting is how dogs cool themselves — the safety-critical function.",
-      "The answer meets the question function for function."
-     ]
-    },
-    "terms": [
-     {
-      "term": "the right fit",
-      "chinese": "合适的尺寸/贴合度",
-      "ipa": "/ðə raɪt fɪt/",
-      "originalMeaning": "Correct sizing and adjustment for the wearer.",
-      "synonyms": [
-       "a proper fit",
-       "the correct size"
+    {
+      "id": "13",
+      "text": "With the right fit, he can pant and drink.",
+      "speaker": "兽医",
+      "ipa": "/wɪðə ˈraɪʔ ˈfɪt | i kən ˈpæn ən ˈdrɪŋk/",
+      "image": "rednote/live-lep071/13.webp",
+      "sourcePanels": [
+        19,
+        20
       ],
-      "antonyms": [
-       "a bad fit",
-       "the wrong size"
-      ],
-      "examples": [
-       "With the right fit, he can pant and drink.",
-       "Shoes need the right fit."
-      ],
-      "historicalEvolution": "From 'fit' as suitability — the garment sense extended to gear."
-     },
-     {
-      "term": "pant",
-      "chinese": "（狗）张嘴喘气；气喘吁吁",
-      "ipa": "/pænt/",
-      "originalMeaning": "To breathe fast with the mouth open and tongue out, as dogs do to cool down.",
-      "synonyms": [
-       "breathe heavily"
-      ],
-      "antonyms": [
-       "breathe normally"
-      ],
-      "examples": [
-       "He can pant and drink.",
-       "The dog panted after the run."
-      ],
-      "historicalEvolution": "From Old French 'pantaisier', to gasp — an imitative word for labored breath."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/wɪð ðə raɪt fɪt hi kæn pænt ənd drɪŋk/",
-     "fastIpa": "/wɪð ðə raɪt fɪt hi kən pænt ən drɪŋk/",
-     "carefulSpeakerGuide": "With the RIGHT FIT, / he can PANT / and DRINK",
-     "fastSpeechFeatures": [
-      "'and' reduces to /ən/.",
-      "Stress on the condition and the two preserved functions."
-     ],
-     "intonationAndChunking": "With the right fit, / he can pant and drink ↘ — functions certified.",
-     "keyDifference": "Fluent delivery runs 'can' light; the functions are the news."
-    },
-    "naturalSpeechIpa": "/wɪð ðə raɪt fɪt hi kən pænt ən drɪŋk/",
-    "grammar": {
-     "structure": "A conditional statement: fronted condition 'With the right fit' + capability clause 'he can pant and drink'.",
-     "points": [
-      {
-       "label": "Fronted condition",
-       "excerpt": "With the right fit,",
-       "explanation": "Putting the condition first makes the promise conditional on correct sizing — the professional's escape hatch and instruction in one."
+      "focus": "the right fit",
+      "analysis": {
+        "translation": "只要尺寸合适，他能喘气，也能喝水。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural and precise in all varieties; \"the right fit\" is the normal way to talk about correct sizing.",
+          "evidence": [
+            "\"With the right fit\" uses \"with\" to state a condition (= if it fits properly).",
+            "\"pant\" is the exact verb for a dog's rapid open-mouth breathing.",
+            "The short paired verbs \"pant and drink\" answer the owner's question directly."
+          ]
+        },
+        "terms": [
+          {
+            "term": "the right fit",
+            "chinese": "尺寸合适",
+            "ipa": "/ðə ˈraɪt ˈfɪt/",
+            "originalMeaning": "Correct sizing for something worn, or more broadly a good match between a person and a role; here it means the muzzle is sized correctly.",
+            "synonyms": [
+              "a proper fit",
+              "the correct size",
+              "a good fit"
+            ],
+            "antonyms": [
+              "a poor fit",
+              "the wrong size"
+            ],
+            "examples": [
+              "Running shoes only help if you get the right fit.",
+              "We liked her experience, but she just wasn't the right fit for the team."
+            ],
+            "historicalEvolution": "Fit as a noun meaning \"the way something fits\" is recorded from the 1800s; the figurative \"good match\" sense for people and jobs is 20th-century."
+          },
+          {
+            "term": "pant",
+            "chinese": "（狗）喘气；哈气",
+            "ipa": "/ˈpænt/",
+            "originalMeaning": "To breathe quickly and shallowly with the mouth open, as dogs do to cool down or after exertion; here it is the key function a basket muzzle allows.",
+            "synonyms": [
+              "breathe hard",
+              "gasp",
+              "huff"
+            ],
+            "antonyms": [
+              "breathe normally"
+            ],
+            "examples": [
+              "The dog was panting in the back seat, so we turned up the AC.",
+              "By the top of the stairs I was panting."
+            ],
+            "historicalEvolution": "Recorded from the 1400s, probably from Old French pantaisier, \"to be breathless,\" of uncertain deeper origin."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/wɪð ðə ˈraɪt ˈfɪt | hi kæn ˈpænt ænd ˈdrɪŋk/",
+          "fastIpa": "/wɪðə ˈraɪʔ ˈfɪt | i kən ˈpæn ən ˈdrɪŋk/",
+          "carefulSpeakerGuide": "with the RIGHT FIT, / he can PANT and DRINK.",
+          "fastSpeechFeatures": [
+            "\"With the\": the two /ð/ sounds merge into one, [wɪðə].",
+            "\"right fit\": the /t/ of \"right\" becomes a glottal stop before /f/.",
+            "\"can pant\": \"can\" weakens to [kən].",
+            "\"pant and\": the /t/ drops between n and the weak \"and\" [ən], giving [ˈpænən]."
+          ],
+          "intonationAndChunking": "with the RIGHT FIT ↗ / he can PANT ↗ and DRINK ↘ — a rising first group sets up the condition; the list rises then falls, with focus on the two verbs.",
+          "keyDifference": "Careful speech releases every /t/; fluent speech glottalizes \"right,\" drops the /t/ in \"pant and,\" and merges \"with the.\""
+        },
+        "grammar": {
+          "structure": "Fronted prepositional phrase \"With the right fit\" (condition) + main clause \"he can pant and drink\" with two coordinated verbs.",
+          "points": [
+            {
+              "label": "Conditional with-phrase",
+              "excerpt": "With the right fit",
+              "explanation": "\"With\" + noun phrase can replace an if-clause (\"If it fits right\"); putting it first sets the condition before the claim."
+            },
+            {
+              "label": "Coordinated verbs after a modal",
+              "excerpt": "can pant and drink",
+              "explanation": "One modal \"can\" governs both bare verbs, so it is not repeated before \"drink.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a bright vet clinic: a Great Dane wearing a well-fitted plastic basket muzzle laps water from a steel bowl, its mouth open, while the owner kneels beside it looking surprised and relieved; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wɪðə ˈraɪʔ ˈfɪt | i kən ˈpæn ən ˈdrɪŋk/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a veterinarian in green scrubs speaking calmly with a blonde dog owner in a denim jacket beside a large Great Dane on an exam table in a bright veterinary clinic, a basket muzzle resting on the table, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "14",
-   "text": "It doesn't hold his mouth shut.",
-   "speaker": "兽医",
-   "ipa": "/ɪt ˈdʌzənt hoʊld hɪz maʊθ ʃʌt/",
-   "image": "rednote/live-lep071/14.webp",
-   "sourcePanels": [
-    21
-   ],
-   "focus": "hold his mouth shut",
-   "analysis": {
-    "translation": "它不会把他的嘴箍住、让他张不开。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the reassurance targets the owner's mental image: this muzzle is not a clamp. 'Hold shut' names exactly what it does not do.",
-     "evidence": [
-      "Fabric muzzles do hold mouths shut — the distinction is the selling point.",
-      "Negating the feared function is the reassurance pattern."
-     ]
-    },
-    "terms": [
-     {
-      "term": "hold shut",
-      "chinese": "箍住；使保持关闭",
-      "ipa": "/hoʊld ʃʌt/",
-      "originalMeaning": "To keep something closed by pressure.",
-      "synonyms": [
-       "clamp shut",
-       "keep shut"
+    {
+      "id": "14",
+      "text": "It doesn't hold his mouth shut.",
+      "speaker": "兽医",
+      "ipa": "/ɪt ˈdʌzn̩ ˈhoʊldɪz ˈmaʊθ ˈʃʌt/",
+      "image": "rednote/live-lep071/14.webp",
+      "sourcePanels": [
+        21
       ],
-      "antonyms": [
-       "hold open"
-      ],
-      "examples": [
-       "It doesn't hold his mouth shut.",
-       "The lid is held shut."
-      ],
-      "historicalEvolution": "The resultative pattern: verb + object + state ('hold his mouth shut')."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɪt ˈdʌzənt hoʊld hɪz maʊθ ʃʌt/",
-     "fastIpa": "/ɪt ˈdʌzənt hoʊld hɪz maʊθ ʃʌt/",
-     "carefulSpeakerGuide": "It DOESn't / HOLD his MOUTH SHUT",
-     "fastSpeechFeatures": [
-      "Stress on the negation and the denied state."
-     ],
-     "intonationAndChunking": "It doesn't hold his mouth shut ↘ — fear removed.",
-     "keyDifference": "No reduction beyond 'doesn't'; denials of fear are explicit."
-    },
-    "naturalSpeechIpa": "/ɪt ˈdʌzənt hoʊld hɪz maʊθ ʃʌt/",
-    "grammar": {
-     "structure": "A negative statement: 'It doesn't hold his mouth shut' — device + negated verb + resultative phrase.",
-     "points": [
-      {
-       "label": "Resultative",
-       "excerpt": "hold his mouth shut",
-       "explanation": "'Hold X shut' describes maintaining a state, not an action — the sentence denies a permanent condition, which is the fear."
+      "focus": "hold his mouth shut",
+      "analysis": {
+        "translation": "它不会把他的嘴绑死。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, plain wording in any variety; \"hold (something) shut\" is the usual pattern for keeping something closed.",
+          "evidence": [
+            "\"hold his mouth shut\" uses verb + object + adjective, the normal way to describe keeping something closed.",
+            "\"It\" clearly refers back to the basket muzzle.",
+            "The line contrasts the basket muzzle with tight cloth muzzles that clamp the jaw."
+          ]
+        },
+        "terms": [
+          {
+            "term": "hold (something) shut",
+            "chinese": "使（某物）保持闭合",
+            "ipa": "/ˈhoʊld ... ˈʃʌt/",
+            "originalMeaning": "To keep something closed by pressure or force; here it means the muzzle does not clamp the dog's jaws together.",
+            "synonyms": [
+              "keep closed",
+              "clamp shut",
+              "hold closed"
+            ],
+            "antonyms": [
+              "hold open",
+              "prop open"
+            ],
+            "examples": [
+              "The box was so full I had to tape it to hold it shut.",
+              "Can you hold the door shut while I find the key?"
+            ],
+            "historicalEvolution": "Shut is from Old English scyttan, \"bolt (a door)\"; its use as an adjective after verbs like hold and keep (\"keep it shut\") is long established."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪt ˈdʌzənt ˈhoʊld hɪz ˈmaʊθ ˈʃʌt/",
+          "fastIpa": "/ɪt ˈdʌzn̩ ˈhoʊldɪz ˈmaʊθ ˈʃʌt/",
+          "carefulSpeakerGuide": "it DOES-n't HOLD his MOUTH SHUT.",
+          "fastSpeechFeatures": [
+            "\"doesn't\": the /t/ drops before /h/ and the n is syllabic, [ˈdʌzn̩].",
+            "\"hold his\": the /h/ of \"his\" drops, [ˈhoʊldɪz].",
+            "\"mouth shut\": /θ/ goes straight into /ʃ/, and the final /t/ is unreleased."
+          ],
+          "intonationAndChunking": "it DOESn't hold his mouth SHUT ↘ — one group; the contrastive stress on \"doesn't\" corrects the owner's assumption, with a final fall on \"shut.\"",
+          "keyDifference": "Careful speech has a clear /t/ in \"doesn't\" and /h/ in \"his\"; fluent speech drops both."
+        },
+        "grammar": {
+          "structure": "Negative simple present clause: subject \"It\" + \"doesn't hold\" + object \"his mouth\" + object complement \"shut.\"",
+          "points": [
+            {
+              "label": "Object + adjective complement",
+              "excerpt": "hold his mouth shut",
+              "explanation": "The adjective \"shut\" describes the result state of the object, like \"keep the door open\"; \"hold his mouth to be shut\" would be wrong."
+            },
+            {
+              "label": "Simple present for general fact",
+              "excerpt": "It doesn't hold",
+              "explanation": "The simple present states how this type of muzzle always works, not what is happening right now."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up in a vet clinic: a veterinarian demonstrates a plastic basket muzzle on a calm Great Dane, gently showing with her fingers the open space inside around the dog's slightly open jaws, while the owner leans in to look; soft overhead lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪt ˈdʌzn̩ ˈhoʊldɪz ˈmaʊθ ˈʃʌt/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a veterinarian in green scrubs speaking calmly with a blonde dog owner in a denim jacket beside a large Great Dane on an exam table in a bright veterinary clinic, a basket muzzle resting on the table, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "15",
-   "text": "He's never worn one.",
-   "speaker": "主人",
-   "ipa": "/hiz ˈnɛvɚ wɔrn wʌn/",
-   "image": "rednote/live-lep071/15.webp",
-   "sourcePanels": [
-    22
-   ],
-   "focus": "never worn one",
-   "analysis": {
-    "translation": "他以前从来没戴过（嘴套）。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'He's never worn one' states the inexperience problem in the standard present perfect; 'one' stands in for the muzzle.",
-     "evidence": [
-      "Zero experience is the fact the training plan must respect.",
-      "The perfect tense spans his whole life up to now."
-     ]
-    },
-    "terms": [
-     {
-      "term": "never worn one",
-      "chinese": "从来没戴过（这种东西）",
-      "ipa": "/ˈnɛvɚ wɔrn wʌn/",
-      "originalMeaning": "Has no experience of wearing the item at any time.",
-      "synonyms": [
-       "never tried one"
+    {
+      "id": "15",
+      "text": "He's never worn one.",
+      "speaker": "主人",
+      "ipa": "/hiz ˈnɛvər ˈwɔrn wʌn/",
+      "image": "rednote/live-lep071/15.webp",
+      "sourcePanels": [
+        22
       ],
-      "antonyms": [
-       "worn one before"
-      ],
-      "examples": [
-       "He's never worn one.",
-       "She's never worn a muzzle."
-      ],
-      "historicalEvolution": "The pronoun 'one' replaces the counted noun — muzzle, in context."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/hiz ˈnɛvɚ wɔrn wʌn/",
-     "fastIpa": "/hiz ˈnɛvɚ wɔrn wʌn/",
-     "carefulSpeakerGuide": "He's NEVer / WORN ONE",
-     "fastSpeechFeatures": [
-      "Stress on the zero and the substitute pronoun."
-     ],
-     "intonationAndChunking": "He's never worn one ↘ — baseline stated.",
-     "keyDifference": "No reduction; inexperience is the datum."
-    },
-    "naturalSpeechIpa": "/hiz ˈnɛvɚ wɔrn wʌn/",
-    "grammar": {
-     "structure": "A present perfect negative: 'He's never worn one' — 'never' between auxiliary and participle.",
-     "points": [
-      {
-       "label": "Lifetime perfect",
-       "excerpt": "never worn",
-       "explanation": "The perfect with 'never' audits an entire life for an experience and finds none — the baseline the plan starts from."
+      "focus": "never worn one",
+      "analysis": {
+        "translation": "他从来没戴过这种东西。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural and idiomatic in all varieties; the present perfect with \"never\" is the standard way to talk about life experience.",
+          "evidence": [
+            "\"He's\" here is \"He has,\" not \"He is.\"",
+            "\"never worn\" uses the past participle of wear, which learners often confuse with \"wore.\"",
+            "\"one\" stands for \"a muzzle,\" avoiding repetition."
+          ]
+        },
+        "terms": [
+          {
+            "term": "have never worn one",
+            "chinese": "从来没戴过（这种东西）",
+            "ipa": "/hæv ˈnɛvər ˈwɔrn ˈwʌn/",
+            "originalMeaning": "A present perfect pattern meaning something has not happened at any time up to now; with \"one\" replacing a noun already mentioned. Here it explains why the owner fears the dog's reaction.",
+            "synonyms": [
+              "has no experience with one",
+              "has never had one on"
+            ],
+            "antonyms": [
+              "is used to wearing one",
+              "has worn one before"
+            ],
+            "examples": [
+              "I've never worn a suit to work — is that a problem?",
+              "My grandpa has never owned a smartphone."
+            ],
+            "historicalEvolution": "Wear is from Old English werian; its past participle worn arose by analogy with verbs like bear/borne. The present perfect of experience with \"never\" has been standard since Early Modern English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/hiz ˈnɛvər ˈwɔrn ˈwʌn/",
+          "fastIpa": "/hiz ˈnɛvər ˈwɔrn wʌn/",
+          "carefulSpeakerGuide": "he's NEV-er WORN one.",
+          "fastSpeechFeatures": [
+            "\"He's\": contracted to [hiz]; it must not be heard as \"he is.\"",
+            "\"never worn\": the r of \"never\" is pronounced and leads into /w/ with no pause.",
+            "\"worn\": rhotic [wɔrn], not British [wɔːn]."
+          ],
+          "intonationAndChunking": "he's NEVer WORN one ↘ — one group; the focus is \"never,\" with a fall through \"worn one.\"",
+          "keyDifference": "Careful speech stresses \"one\" lightly; fluent speech makes it nearly unstressed, so the weight is on \"NEVer.\""
+        },
+        "grammar": {
+          "structure": "Present perfect clause: subject \"He\" + contracted auxiliary \"'s\" (has) + \"never\" + past participle \"worn\" + pronoun object \"one.\"",
+          "points": [
+            {
+              "label": "Present perfect of experience",
+              "excerpt": "He's never worn",
+              "explanation": "\"Has never + past participle\" means at no time up to now; the simple past \"He never wore one\" would sound like a finished period in the past."
+            },
+            {
+              "label": "Substitute pronoun one",
+              "excerpt": "one",
+              "explanation": "\"One\" replaces \"a muzzle\" (a countable noun with \"a\"); \"it\" would mean that specific muzzle."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a vet clinic: an owner holds an unfamiliar basket muzzle awkwardly in her hands and looks uncertainly from it to her Great Dane, who sniffs it curiously; soft natural light, clinic background slightly blurred. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hiz ˈnɛvər ˈwɔrn wʌn/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a veterinarian in green scrubs speaking calmly with a blonde dog owner in a denim jacket beside a large Great Dane on an exam table in a bright veterinary clinic, a basket muzzle resting on the table, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "16",
-   "text": "What's the alternative?",
-   "speaker": "主人",
-   "ipa": "/wʌts ði ɔlˈtɝnətɪv/",
-   "image": "rednote/live-lep071/16.webp",
-   "sourcePanels": [
-    23
-   ],
-   "focus": "alternative",
-   "analysis": {
-    "translation": "那还有别的办法吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'What's the alternative?' is the standard American pivot question when a proposal is refused: it asks the expert to produce plan B.",
-     "evidence": [
-      "The question reopens the conversation her 'No' closed.",
-      "It assumes alternatives exist — a vet's job is to have them."
-     ]
-    },
-    "terms": [
-     {
-      "term": "alternative",
-      "chinese": "替代方案；别的办法",
-      "ipa": "/ɔlˈtɝnətɪv/",
-      "originalMeaning": "Another possible course of action.",
-      "synonyms": [
-       "option",
-       "plan B"
+    {
+      "id": "16",
+      "text": "What's the alternative?",
+      "speaker": "主人",
+      "ipa": "/wʌts ði ɔlˈtɝnəɾɪv/",
+      "image": "rednote/live-lep071/16.webp",
+      "sourcePanels": [
+        23
       ],
-      "antonyms": [
-       "the only way"
-      ],
-      "examples": [
-       "What's the alternative?",
-       "The alternative is sedation."
-      ],
-      "historicalEvolution": "From Latin 'alternare', to do by turns — one thing taken in place of another."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/wʌts ði ɔlˈtɝnətɪv/",
-     "fastIpa": "/wʌts ði ɔlˈtɝnətɪv/",
-     "carefulSpeakerGuide": "WHAT'S / the alTERnative?",
-     "fastSpeechFeatures": [
-      "Stress on the requested plan B."
-     ],
-     "intonationAndChunking": "What's the alternative? ↗ — plan B requested.",
-     "keyDifference": "No reduction; the pivot is crisp."
-    },
-    "naturalSpeechIpa": "/wʌts ði ɔlˈtɝnətɪv/",
-    "grammar": {
-     "structure": "A wh-question: 'What's the alternative?' — the whole negotiation in four words.",
-     "points": [
-      {
-       "label": "Pivot question",
-       "excerpt": "What's the alternative?",
-       "explanation": "Asking for the alternative transfers the problem back to the expert — refusal becomes collaboration."
+      "focus": "alternative",
+      "analysis": {
+        "translation": "那还有别的办法吗？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural, common question in all varieties for asking what other option exists; Americans also say \"What are the other options?\"",
+          "evidence": [
+            "\"the alternative\" with \"the\" assumes there is one main other option.",
+            "Asked right after a refusal, it signals willingness to keep talking rather than ending the discussion.",
+            "\"What's the alternative?\" can also be rhetorical (\"there isn't one\"), but here intonation makes it a real question."
+          ]
+        },
+        "terms": [
+          {
+            "term": "What's the alternative?",
+            "chinese": "那还有什么别的办法？",
+            "ipa": "/ˈwʌts ði ɔlˈtɝnətɪv/",
+            "originalMeaning": "A question asking what other option is available; it can also be rhetorical, meaning there is no better choice. Here it is a genuine request for another plan.",
+            "synonyms": [
+              "What else can we do?",
+              "What are my options?",
+              "Is there another way?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "\"I hate commuting.\" \"Sure, but what's the alternative — moving?\"",
+              "If we don't fix the roof now, what's the alternative?"
+            ],
+            "historicalEvolution": "Alternative comes from Medieval Latin alternativus, from Latin alternare, \"do by turns\"; its noun sense \"another possible choice\" is recorded from the 1800s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈwʌts ði ɔlˈtɝnətɪv/",
+          "fastIpa": "/wʌts ði ɔlˈtɝnəɾɪv/",
+          "carefulSpeakerGuide": "what's the al-TER-na-tive?",
+          "fastSpeechFeatures": [
+            "\"the\": before a vowel it is [ði], not [ðə].",
+            "\"alternative\": the /t/ after the schwa is flapped, [ɔlˈtɝnəɾɪv].",
+            "\"alternative\": stress on the second syllable, -TER-; many Americans say [ɑl-] for the first vowel."
+          ],
+          "intonationAndChunking": "what's the alTERnative? ↘ — a wh-question with the normal falling tone on the stressed syllable; a rise would sound surprised.",
+          "keyDifference": "Careful speech releases the /t/ in \"-tive\"; fluent speech flaps the middle /t/ and links \"what's the\" tightly."
+        },
+        "grammar": {
+          "structure": "Wh-question: \"What\" + contracted \"is\" + subject noun phrase \"the alternative.\"",
+          "points": [
+            {
+              "label": "Wh-question with contracted is",
+              "excerpt": "What's the alternative",
+              "explanation": "\"What's\" = \"What is\"; the contraction is standard in speech, and \"the\" assumes a single, specific other option."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a vet exam room: an owner standing beside her Great Dane turns her palms up questioningly toward the veterinarian, who has set the basket muzzle down on the counter and is listening; warm natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wʌts ði ɔlˈtɝnəɾɪv/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a veterinarian in green scrubs speaking calmly with a blonde dog owner in a denim jacket beside a large Great Dane on an exam table in a bright veterinary clinic, a basket muzzle resting on the table, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "17",
-   "text": "Let's discuss pain relief and whether sedation would help us examine him safely today.",
-   "speaker": "兽医",
-   "ipa": "/lɛts dɪˈskʌs peɪn rɪˈlif ən ˈwɛðɚ sɪˈdeɪʃən wʊd hɛlp ʌs ɪɡˈzæmən hɪm ˈseɪfli təˈdeɪ/",
-   "image": "rednote/live-lep071/17.webp",
-   "sourcePanels": [
-    25,
-    26,
-    27
-   ],
-   "focus": "pain relief",
-   "analysis": {
-    "translation": "我们来谈谈止痛，以及今天能不能用镇静的方式安全地完成检查。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the professional alternative, stated in proper clinical vocabulary: 'pain relief', 'sedation', 'examine him safely'. This is how American vets present plan B.",
-     "evidence": [
-      "Two options are tabled at once: comfort (pain relief) and procedure (sedation).",
-      "'Today' scopes the sedation to this visit, not a lifestyle."
-     ]
-    },
-    "terms": [
-     {
-      "term": "pain relief",
-      "chinese": "止痛；缓解疼痛",
-      "ipa": "/peɪn rɪˈlif/",
-      "originalMeaning": "Medication or treatment that reduces pain.",
-      "synonyms": [
-       "pain control",
-       "pain management"
+    {
+      "id": "17",
+      "text": "Let's discuss pain relief and whether sedation would help us examine him safely today.",
+      "speaker": "兽医",
+      "ipa": "/lɛts dɪˈskʌs ˈpeɪn rɪˈlif | ən ˈwɛðər sɪˈdeɪʃən wəd ˈhɛlpəs ɪɡˈzæmɪnɪm ˈseɪfli təˈdeɪ/",
+      "image": "rednote/live-lep071/17.webp",
+      "sourcePanels": [
+        25,
+        26,
+        27
       ],
-      "antonyms": [
-       "pain itself"
-      ],
-      "examples": [
-       "Let's discuss pain relief.",
-       "Pain relief for dogs after surgery."
-      ],
-      "historicalEvolution": "From Latin 'relevare', to lift again — relief as a weight lifted."
-     },
-     {
-      "term": "sedation",
-      "chinese": "镇静（处理）",
-      "ipa": "/sɪˈdeɪʃən/",
-      "originalMeaning": "Calming a patient with medication for a procedure; lighter than full anesthesia.",
-      "synonyms": [
-       "sedative (the drug)",
-       "calming"
-      ],
-      "antonyms": [
-       "anesthesia (deeper)"
-      ],
-      "examples": [
-       "Whether sedation would help us examine him.",
-       "Sedation for nail trims."
-      ],
-      "historicalEvolution": "From Latin 'sedare', to settle — sedation settles the patient."
-     },
-     {
-      "term": "examine him safely",
-      "chinese": "安全地给他做检查",
-      "ipa": "/ɪɡˈzæmən hɪm ˈseɪfli/",
-      "originalMeaning": "To carry out the examination without injury to anyone.",
-      "synonyms": [
-       "check him safely"
-      ],
-      "antonyms": [
-       "examine him roughly"
-      ],
-      "examples": [
-       "Examine him safely today.",
-       "We examined him safely."
-      ],
-      "historicalEvolution": "The adverb 'safely' carries the episode's whole concern."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/lɛts dɪˈskʌs peɪn rɪˈlif ənd ˈwɛðɚ sɪˈdeɪʃən wʊd hɛlp ʌs ɪɡˈzæmən hɪm ˈseɪfli təˈdeɪ/",
-     "fastIpa": "/lɛts dɪˈskʌs peɪn rɪˈlif ən ˈwɛðɚ sɪˈdeɪʃən wʊd hɛlp ʌs ɪɡˈzæmən hɪm ˈseɪfli təˈdeɪ/",
-     "carefulSpeakerGuide": "Let's disCUSS / PAIN reLIEF / and WHETHer seDAtion / would HELP us / exAMine him SAFEly / toDAY",
-     "fastSpeechFeatures": [
-      "'and' reduces to /ən/.",
-      "A measured, itemizing delivery — options laid out one by one."
-     ],
-     "intonationAndChunking": "Let's discuss pain relief / and whether sedation would help us examine him safely today ↘ — plan B, in full.",
-     "keyDifference": "Fluent delivery keeps the clinical register; terms are pronounced whole."
-    },
-    "naturalSpeechIpa": "/lɛts dɪˈskʌs peɪn rɪˈlif ən ˈwɛðɚ sɪˈdeɪʃən wʊd hɛlp ʌs ɪɡˈzæmən hɪm ˈseɪfli təˈdeɪ/",
-    "grammar": {
-     "structure": "A proposal with a coordinated object: 'Let's discuss [pain relief] and [whether sedation would help us examine him safely today]' — noun phrase + embedded whether-clause.",
-     "points": [
-      {
-       "label": "Whether-clause as topic",
-       "excerpt": "whether sedation would help",
-       "explanation": "The second discussion topic is a whole question packaged as a noun — 'whether...' lets a dilemma sit on the table beside a drug name."
+      "focus": "pain relief",
+      "analysis": {
+        "translation": "我们来聊聊止痛的问题，以及要不要用点镇静，好让我们今天能安全地给他做检查。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, clear professional speech in any variety; it is exactly how an American vet would frame next steps.",
+          "evidence": [
+            "\"pain relief\" is the standard everyday term; \"pain management\" would be more clinical.",
+            "\"whether sedation would help\" uses \"whether\" for an open yes/no question inside a statement.",
+            "\"help us examine him\" uses help + bare infinitive, very common in American English.",
+            "\"Let's discuss\" is slightly formal but appropriate for a professional; \"Let's talk about\" is the casual option."
+          ]
+        },
+        "terms": [
+          {
+            "term": "pain relief",
+            "chinese": "止痛；缓解疼痛",
+            "ipa": "/ˈpeɪn rɪˌlif/",
+            "originalMeaning": "Treatment or medicine that reduces pain; here the vet suggests treating the dog's pain first.",
+            "synonyms": [
+              "pain management",
+              "painkillers",
+              "analgesia"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The doctor gave her something for pain relief after the surgery.",
+              "A heating pad offers quick pain relief for cramps."
+            ],
+            "historicalEvolution": "Relief came into Middle English from Old French relief, \"assistance,\" from relever, \"raise up\"; pain relief as a set compound became common in the 20th century."
+          },
+          {
+            "term": "sedation",
+            "chinese": "镇静（处理）",
+            "ipa": "/sɪˈdeɪʃən/",
+            "originalMeaning": "The use of drugs to make a person or animal calm or sleepy; here a medical option to make the exam safe.",
+            "synonyms": [
+              "tranquilization"
+            ],
+            "antonyms": [
+              "alertness"
+            ],
+            "examples": [
+              "The dentist offered light sedation for the wisdom tooth extraction.",
+              "Our cat needed sedation just to get her nails trimmed."
+            ],
+            "historicalEvolution": "From Latin sedatio, from sedare, \"to settle, calm\"; used in English since the 1500s, with the medical drug sense from the 1800s."
+          },
+          {
+            "term": "examine (someone)",
+            "chinese": "检查（身体）",
+            "ipa": "/ɪɡˈzæmɪn/",
+            "originalMeaning": "To look at or check someone carefully, especially for medical reasons; here it means doing the physical exam.",
+            "synonyms": [
+              "check",
+              "look over",
+              "assess"
+            ],
+            "antonyms": [
+              "overlook"
+            ],
+            "examples": [
+              "The doctor examined my knee and ordered an X-ray.",
+              "They'll examine the car before giving us a quote."
+            ],
+            "historicalEvolution": "From Old French examiner, from Latin examinare, \"weigh, test,\" from examen, \"the tongue of a balance\"; in English since the 1300s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈlɛts dɪˈskʌs ˈpeɪn rɪˈlif | ænd ˈwɛðər sɪˈdeɪʃən wʊd ˈhɛlp ʌs ɪɡˈzæmɪn hɪm ˈseɪfli təˈdeɪ/",
+          "fastIpa": "/lɛts dɪˈskʌs ˈpeɪn rɪˈlif | ən ˈwɛðər sɪˈdeɪʃən wəd ˈhɛlpəs ɪɡˈzæmɪnɪm ˈseɪfli təˈdeɪ/",
+          "carefulSpeakerGuide": "let's dis-CUSS / PAIN re-LIEF / and WHE-ther se-DA-tion / would HELP us ex-AM-ine him / SAFE-ly to-DAY.",
+          "fastSpeechFeatures": [
+            "\"and whether\": \"and\" reduces to [ən].",
+            "\"would\": weak form [wəd] before \"help.\"",
+            "\"help us\": the /p/ links into the weak vowel, [ˈhɛlpəs].",
+            "\"examine him\": the /h/ drops, [ɪɡˈzæmɪnɪm].",
+            "\"examine\": the x is voiced [ɡz], not [ks]."
+          ],
+          "intonationAndChunking": "let's disCUSS / PAIN reLIEF ↗ / and WHETHer seDAtion / would help us exAMine him / SAFEly toDAY ↘ — the two topics (\"pain relief,\" \"sedation\") get the main stresses, and the sentence falls on \"today.\"",
+          "keyDifference": "Careful speech pronounces every function word fully; fluent speech reduces \"and,\" \"would,\" \"us\" and \"him\" so the content words stand out."
+        },
+        "grammar": {
+          "structure": "Imperative \"Let's discuss\" + two coordinated objects: noun phrase \"pain relief\" and noun clause \"whether sedation would help us examine him safely today.\"",
+          "points": [
+            {
+              "label": "Whether-clause as object",
+              "excerpt": "whether sedation would help",
+              "explanation": "\"Whether\" turns a yes/no question into a noun clause that can be the object of \"discuss\"; after \"discuss,\" and when joined to a noun phrase, \"whether\" is preferred over \"if.\""
+            },
+            {
+              "label": "Would for a hypothetical outcome",
+              "excerpt": "would help",
+              "explanation": "\"Would\" frames sedation as a possibility being considered, not a decision; \"will help\" would sound already decided."
+            },
+            {
+              "label": "Help + object + bare infinitive",
+              "excerpt": "help us examine him",
+              "explanation": "After \"help,\" the infinitive can drop \"to\"; \"help us to examine\" is correct but more formal."
+            },
+            {
+              "label": "Coordinated objects of different forms",
+              "excerpt": "pain relief and whether",
+              "explanation": "\"And\" joins a noun phrase and a noun clause as two topics; both function as objects of \"discuss,\" so the coordination is acceptable."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a vet clinic consultation corner: a veterinarian sits facing a dog owner, pointing to a small medication vial and a syringe on a tray as she explains, while a Great Dane rests on the floor between them; soft warm lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/lɛts dɪˈskʌs ˈpeɪn rɪˈlif | ən ˈwɛðər sɪˈdeɪʃən wəd ˈhɛlpəs ɪɡˈzæmɪnɪm ˈseɪfli təˈdeɪ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a veterinarian in green scrubs speaking calmly with a blonde dog owner in a denim jacket beside a large Great Dane on an exam table in a bright veterinary clinic, a basket muzzle resting on the table, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "18",
-   "text": "What would that involve, and what are the risks?",
-   "speaker": "主人",
-   "ipa": "/wʌt wʊd ðæt ɪnˈvɑlv ən wʌt ɑr ðə rɪsks/",
-   "image": "rednote/live-lep071/18.webp",
-   "sourcePanels": [
-    28,
-    29
-   ],
-   "focus": "would that involve",
-   "analysis": {
-    "translation": "具体要怎么做？又有哪些风险？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'What would that involve?' is the educated American consumer's due-diligence question, and pairing it with 'what are the risks?' is exactly how medical decisions are interrogated in the US.",
-     "evidence": [
-      "She asks process and risk in one breath — consent culture in two questions.",
-      "'That' refers to the sedation plan just proposed."
-     ]
-    },
-    "terms": [
-     {
-      "term": "What would that involve?",
-      "chinese": "那具体需要怎么做？",
-      "ipa": "/wʌt wʊd ðæt ɪnˈvɑlv/",
-      "originalMeaning": "Asking what steps, effort, or procedures something entails.",
-      "synonyms": [
-       "what does that include",
-       "what's involved"
+    {
+      "id": "18",
+      "text": "What would that involve, and what are the risks?",
+      "speaker": "主人",
+      "ipa": "/ˈwʌʔ wəd ˈðæɾ ɪnˈvɑlv | ən ˈwʌɾ ər ðə ˈrɪsks/",
+      "image": "rednote/live-lep071/18.webp",
+      "sourcePanels": [
+        28,
+        29
       ],
-      "antonyms": [
-       "what's the price"
-      ],
-      "examples": [
-       "What would that involve, and what are the risks?",
-       "What would moving involve?"
-      ],
-      "historicalEvolution": "From Latin 'involvere', to roll in — what's rolled into the plan."
-     },
-     {
-      "term": "risks",
-      "chinese": "风险",
-      "ipa": "/rɪsks/",
-      "originalMeaning": "Possible harms or downsides of a course of action.",
-      "synonyms": [
-       "side effects",
-       "dangers"
-      ],
-      "antonyms": [
-       "benefits",
-       "safety"
-      ],
-      "examples": [
-       "What are the risks of sedation?",
-       "Know the risks first."
-      ],
-      "historicalEvolution": "Via Italian 'risco' — the hazards itemized before consent."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/wʌt wʊd ðæt ɪnˈvɑlv ənd wʌt ɑr ðə rɪsks/",
-     "fastIpa": "/wʌt wʊd ðæt ɪnˈvɑlv ən wʌt ɑr ðə rɪsks/",
-     "carefulSpeakerGuide": "WHAT would that inVOLVE, / and WHAT / are the RISKS?",
-     "fastSpeechFeatures": [
-      "'and' reduces to /ən/.",
-      "Parallel stress — the two questions weigh equally."
-     ],
-     "intonationAndChunking": "What would that involve, / and what are the risks? ↗ — consent, interrogated.",
-     "keyDifference": "Fluent delivery keeps both questions distinct; no corner is cut."
-    },
-    "naturalSpeechIpa": "/wʌt wʊd ðæt ɪnˈvɑlv ən wʌt ɑr ðə rɪsks/",
-    "grammar": {
-     "structure": "Two coordinated wh-questions: 'What would that involve?' + 'what are the risks?' — process and danger in parallel.",
-     "points": [
-      {
-       "label": "Due-diligence pair",
-       "excerpt": "What would that involve",
-       "explanation": "The pairing is the informed-consent script: what happens, and what can go wrong — owners who ask both get real answers."
+      "focus": "would that involve",
+      "analysis": {
+        "translation": "那具体要怎么做？有什么风险？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural and well-formed in any variety; these are exactly the two questions an informed American client asks about a procedure.",
+          "evidence": [
+            "\"What would that involve?\" is the standard way to ask what a procedure includes.",
+            "\"would\" keeps it hypothetical because nothing has been agreed yet.",
+            "\"what are the risks?\" is the fixed question for medical decisions."
+          ]
+        },
+        "terms": [
+          {
+            "term": "What would that involve?",
+            "chinese": "那具体包括什么？要怎么做？",
+            "ipa": "/ˈwʌt wʊd ˈðæt ɪnˈvɑlv/",
+            "originalMeaning": "A question asking what steps, effort or requirements a plan includes; here the owner asks what sedation would mean in practice.",
+            "synonyms": [
+              "What does that entail?",
+              "What's involved?",
+              "What would that look like?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "\"We could switch to a standing desk.\" \"What would that involve?\"",
+              "I'm interested in the job — what would it involve day to day?"
+            ],
+            "historicalEvolution": "Involve came into English in the 1300s from Latin involvere, \"roll into, wrap up\"; the sense \"include as a necessary part\" developed in the 1600s–1700s."
+          },
+          {
+            "term": "the risks",
+            "chinese": "风险",
+            "ipa": "/ðə ˈrɪsks/",
+            "originalMeaning": "The possible dangers or bad outcomes of an action; here the side effects of sedation.",
+            "synonyms": [
+              "the dangers",
+              "the downsides",
+              "side effects"
+            ],
+            "antonyms": [
+              "the benefits"
+            ],
+            "examples": [
+              "Before you sign, make sure you understand the risks.",
+              "The surgeon explained the risks and benefits in plain English."
+            ],
+            "historicalEvolution": "From French risque, from Italian risco, of uncertain earlier origin; recorded in English from the 1600s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈwʌt wʊd ˈðæt ɪnˈvɑlv | ænd ˈwʌt ɑr ðə ˈrɪsks/",
+          "fastIpa": "/ˈwʌʔ wəd ˈðæɾ ɪnˈvɑlv | ən ˈwʌɾ ər ðə ˈrɪsks/",
+          "carefulSpeakerGuide": "WHAT would THAT in-VOLVE, / and WHAT are the RISKS?",
+          "fastSpeechFeatures": [
+            "\"What would\": the /t/ becomes a glottal stop before /w/, and \"would\" weakens to [wəd].",
+            "\"that involve\": the /t/ flaps before the vowel, [ðæɾɪnˈvɑlv].",
+            "\"what are\": the /t/ flaps and \"are\" reduces to [ər], giving [ˈwʌɾər].",
+            "\"risks\": the final cluster /sks/ is fully pronounced in careful speech and often simplified to [rɪss] in fast speech."
+          ],
+          "intonationAndChunking": "what would that inVOLVE ↘ / and what are the RISKS ↘ — two wh-questions, each falling; focus on \"involve\" and \"risks.\"",
+          "keyDifference": "Careful speech releases the /t/ in \"what\" and \"that\"; fluent speech flaps or glottalizes them and reduces \"would\" and \"are.\""
+        },
+        "grammar": {
+          "structure": "Two coordinated wh-questions: \"What would that involve\" and \"what are the risks.\"",
+          "points": [
+            {
+              "label": "Would for a hypothetical plan",
+              "excerpt": "What would that involve",
+              "explanation": "\"Would\" marks sedation as not yet decided; \"What does that involve?\" would ask about the procedure in general."
+            },
+            {
+              "label": "Coordinated questions",
+              "excerpt": ", and what are the risks",
+              "explanation": "\"And\" joins two full questions in one turn, which is natural when asking for a complete picture."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium close-up in a vet clinic: a dog owner leans forward attentively with a concerned, questioning expression as a veterinarian across from her holds a clipboard; a Great Dane lies quietly at the owner's feet; soft diffused light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwʌʔ wəd ˈðæɾ ɪnˈvɑlv | ən ˈwʌɾ ər ðə ˈrɪsks/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a veterinarian in green scrubs speaking calmly with a blonde dog owner in a denim jacket beside a large Great Dane on an exam table in a bright veterinary clinic, a basket muzzle resting on the table, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "19",
-   "text": "I'll explain before you decide.",
-   "speaker": "兽医",
-   "ipa": "/aɪl ɪkˈspleɪn bəˈfɔr jə dɪˈsaɪd/",
-   "image": "rednote/live-lep071/19.webp",
-   "sourcePanels": [
-    30
-   ],
-   "focus": "before you decide",
-   "analysis": {
-    "translation": "我会先解释清楚，然后由你来决定。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'I'll explain before you decide' is the informed-consent promise in one line: information first, authority with the owner.",
-     "evidence": [
-      "The sequence is the ethics: explain, then decide.",
-      "'You decide' hands the authority explicitly to her."
-     ]
-    },
-    "terms": [
-     {
-      "term": "before you decide",
-      "chinese": "在你做决定之前",
-      "ipa": "/bɪˈfɔr ju dɪˈsaɪd/",
-      "originalMeaning": "Prior to your decision — the information window.",
-      "synonyms": [
-       "before you choose"
+    {
+      "id": "19",
+      "text": "I'll explain before you decide.",
+      "speaker": "兽医",
+      "ipa": "/al ɪkˈspleɪn bɪˈfɔr jə dɪˈsaɪd/",
+      "image": "rednote/live-lep071/19.webp",
+      "sourcePanels": [
+        30
       ],
-      "antonyms": [
-       "after you decide"
-      ],
-      "examples": [
-       "I'll explain before you decide.",
-       "Ask questions before you decide."
-      ],
-      "historicalEvolution": "Decision grammar: the time clause protects the decider."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪl ɪkˈspleɪn bɪˈfɔr ju dɪˈsaɪd/",
-     "fastIpa": "/aɪl ɪkˈspleɪn bəˈfɔr jə dɪˈsaɪd/",
-     "carefulSpeakerGuide": "I'll exPLAIN / beFORE / you deCIDE",
-     "fastSpeechFeatures": [
-      "'before' lightens to /bəˈfɔr/; 'you' to /jə/.",
-      "Stress on the two verbs — his duty, her right."
-     ],
-     "intonationAndChunking": "I'll explain before you decide ↘ — authority handed over.",
-     "keyDifference": "Fluent delivery trims the frame; the promise is full."
-    },
-    "naturalSpeechIpa": "/aɪl ɪkˈspleɪn bəˈfɔr jə dɪˈsaɪd/",
-    "grammar": {
-     "structure": "A promise with a time clause: 'I'll explain [before you decide]' — speaker's action precedes the owner's.",
-     "points": [
-      {
-       "label": "Consent sequence",
-       "excerpt": "explain before you decide",
-       "explanation": "The order is the ethics: her decision must come after his explanation, and the grammar enforces it."
+      "focus": "before you decide",
+      "analysis": {
+        "translation": "你做决定之前，我会先跟你讲清楚。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural and reassuring in any variety; an American vet might also say \"I'll walk you through it before you decide.\"",
+          "evidence": [
+            "\"I'll\" makes an on-the-spot promise.",
+            "\"before you decide\" uses the simple present for a future action, which is required after time conjunctions.",
+            "\"explain\" is used here without an object, understood as \"explain it.\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "before you decide",
+            "chinese": "在你做决定之前",
+            "ipa": "/bɪˈfɔr ju dɪˈsaɪd/",
+            "originalMeaning": "A time clause meaning \"prior to your making a choice\"; here it reassures the owner that she stays in control of the decision.",
+            "synonyms": [
+              "before you make up your mind",
+              "before you choose"
+            ],
+            "antonyms": [
+              "after you decide"
+            ],
+            "examples": [
+              "Take a look at both apartments before you decide.",
+              "Sleep on it before you decide anything."
+            ],
+            "historicalEvolution": "Decide came into English in the 1300s via French from Latin decidere, \"cut off\"; before is native Old English beforan."
+          },
+          {
+            "term": "walk (someone) through",
+            "chinese": "一步步给（某人）讲解",
+            "ipa": "/ˈwɔk ... ˈθru/",
+            "originalMeaning": "To explain something step by step; it is not in this line but is the common American alternative to \"I'll explain.\"",
+            "synonyms": [
+              "explain",
+              "talk (someone) through",
+              "go over"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can you walk me through how the new software works?",
+              "The agent walked us through every page of the contract."
+            ],
+            "historicalEvolution": "Walk through first meant rehearsing a play by walking the movements (early 1900s); the sense \"explain step by step\" spread later in the 20th century, especially in American English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪl ɪkˈspleɪn bɪˈfɔr ju dɪˈsaɪd/",
+          "fastIpa": "/al ɪkˈspleɪn bɪˈfɔr jə dɪˈsaɪd/",
+          "carefulSpeakerGuide": "i'll ex-PLAIN / be-FORE you de-CIDE.",
+          "fastSpeechFeatures": [
+            "\"I'll\": often reduced to [al] or [aəl] in quick speech.",
+            "\"I'll explain\": the dark l links into the next vowel, [alɪkˈspleɪn].",
+            "\"you\": weak form [jə].",
+            "\"before\": rhotic [bɪˈfɔr], with the r linking into \"you.\""
+          ],
+          "intonationAndChunking": "i'll exPLAIN / beFORE you deCIDE ↘ — focus on \"before,\" which carries the reassurance about order; final fall on \"decide.\"",
+          "keyDifference": "Careful speech has a full diphthong in \"I'll\" and full \"you\"; fluent speech gives [al] and [jə]."
+        },
+        "grammar": {
+          "structure": "Main clause \"I'll explain\" + adverbial time clause \"before you decide.\"",
+          "points": [
+            {
+              "label": "Will for an offer or promise",
+              "excerpt": "I'll explain",
+              "explanation": "\"Will\" here is a spontaneous commitment made while speaking; \"I'm going to explain\" would sound pre-planned."
+            },
+            {
+              "label": "Present simple in a future time clause",
+              "excerpt": "before you decide",
+              "explanation": "After before, when, until and similar conjunctions, English uses the present simple for the future; \"before you will decide\" is wrong."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a vet consultation room: a veterinarian sits beside a dog owner and points to an open printed treatment plan on a clipboard while speaking reassuringly, the owner nodding, a Great Dane lying calmly nearby; soft warm lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/al ɪkˈspleɪn bɪˈfɔr jə dɪˈsaɪd/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a veterinarian in green scrubs speaking calmly with a blonde dog owner in a denim jacket beside a large Great Dane on an exam table in a bright veterinary clinic, a basket muzzle resting on the table, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "20",
-   "text": "Muzzle training can wait until he's comfortable.",
-   "speaker": "兽医",
-   "ipa": "/ˈmʌzəl ˈtreɪnɪŋ kən weɪt ʌnˈtɪl hiz ˈkʌmftɚbəl/",
-   "image": "rednote/live-lep071/20.webp",
-   "sourcePanels": [
-    31
-   ],
-   "focus": "Muzzle training",
-   "analysis": {
-    "translation": "嘴套适应训练可以等他舒服些了再开始。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'can wait' is the professional's de-escalation: the muzzle becomes homework, not today's battle, and 'muzzle training' is the real trainer term for gradual desensitization.",
-     "evidence": [
-      "Postponement respects both the dog's pain and the owner's refusal.",
-      "'Until he's comfortable' sets a welfare condition, not a date."
-     ]
-    },
-    "terms": [
-     {
-      "term": "muzzle training",
-      "chinese": "嘴套适应训练",
-      "ipa": "/ˈmʌzəl ˈtreɪnɪŋ/",
-      "originalMeaning": "Gradually teaching a dog to accept a muzzle happily, with treats and time.",
-      "synonyms": [
-       "muzzle conditioning"
+    {
+      "id": "20",
+      "text": "Muzzle training can wait until he's comfortable.",
+      "speaker": "兽医",
+      "ipa": "/ˈmʌzl̩ ˈtʃreɪnɪŋ kən ˈweɪɾ ənˈtɪl iz ˈkʌmftərbəl/",
+      "image": "rednote/live-lep071/20.webp",
+      "sourcePanels": [
+        31
       ],
-      "antonyms": [
-       "forcing a muzzle"
-      ],
-      "examples": [
-       "Muzzle training can wait until he's comfortable.",
-       "Start muzzle training at home."
-      ],
-      "historicalEvolution": "The training sense: behavior shaped in steps, the modern humane standard."
-     },
-     {
-      "term": "can wait",
-      "chinese": "可以等；不急",
-      "ipa": "/kæn weɪt/",
-      "originalMeaning": "Is not urgent; can be postponed safely.",
-      "synonyms": [
-       "can be postponed"
-      ],
-      "antonyms": [
-       "can't wait (urgent)"
-      ],
-      "examples": [
-       "Muzzle training can wait.",
-       "It can wait until tomorrow."
-      ],
-      "historicalEvolution": "Patience as a clinical decision — waiting prescribed like medicine."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈmʌzəl ˈtreɪnɪŋ kæn weɪt ʌnˈtɪl hiz ˈkʌmfɚtəbəl/",
-     "fastIpa": "/ˈmʌzəl ˈtreɪnɪŋ kən weɪt ʌnˈtɪl hiz ˈkʌmftɚbəl/",
-     "carefulSpeakerGuide": "MUZzle TRAINing / can WAIT / unTIL he's COMFortable",
-     "fastSpeechFeatures": [
-      "'comfortable' compresses to three syllables: /ˈkʌmftɚbəl/.",
-      "Stress on the deferral and its condition."
-     ],
-     "intonationAndChunking": "Muzzle training can wait until he's comfortable ↘ — pressure released.",
-     "keyDifference": "Fluent delivery squeezes 'comfortable'; the kindness is unhurried."
-    },
-    "naturalSpeechIpa": "/ˈmʌzəl ˈtreɪnɪŋ kən weɪt ʌnˈtɪl hiz ˈkʌmftɚbəl/",
-    "grammar": {
-     "structure": "A postponement statement: 'Muzzle training can wait [until he's comfortable]' — subject + modal phrase + condition clause.",
-     "points": [
-      {
-       "label": "Welfare condition",
-       "excerpt": "until he's comfortable",
-       "explanation": "The 'until' clause makes the dog's state the trigger — the schedule belongs to the patient."
+      "focus": "Muzzle training",
+      "analysis": {
+        "translation": "嘴套训练可以等他舒服了再说。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural in all varieties; \"X can wait\" is the everyday way to say something can be postponed.",
+          "evidence": [
+            "\"can wait\" with a non-human subject (\"Muzzle training can wait\") means it is not urgent.",
+            "\"until he's comfortable\" uses the present simple for a future condition, as required after \"until.\"",
+            "\"comfortable\" here means \"not in pain,\" a common medical use in American English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "muzzle training",
+            "chinese": "嘴套训练",
+            "ipa": "/ˈmʌzəl ˌtreɪnɪŋ/",
+            "originalMeaning": "Gradually teaching a dog to accept and wear a muzzle calmly, usually with treats; here the vet postpones it until the dog has recovered.",
+            "synonyms": [
+              "muzzle conditioning"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We started muzzle training early so vet visits would be less stressful.",
+              "Muzzle training takes patience, but most dogs pick it up in a few weeks."
+            ],
+            "historicalEvolution": "A modern compound from dog training; muzzle comes from Old French musel, \"snout.\""
+          },
+          {
+            "term": "can wait",
+            "chinese": "可以晚点再说；不急",
+            "ipa": "/kən ˈweɪt/",
+            "originalMeaning": "Said of a task or matter that is not urgent and can be done later; here it puts training off.",
+            "synonyms": [
+              "can be put off",
+              "isn't urgent",
+              "can hold off"
+            ],
+            "antonyms": [
+              "can't wait",
+              "is urgent"
+            ],
+            "examples": [
+              "The dishes can wait — come sit down.",
+              "Whatever it is, it can wait until Monday."
+            ],
+            "historicalEvolution": "Wait comes from Old North French waitier, \"watch\"; its use with a thing as the subject (\"it can wait\") is recorded from the 1800s."
+          },
+          {
+            "term": "comfortable",
+            "chinese": "舒服；不疼了",
+            "ipa": "/ˈkʌmftərbəl/",
+            "originalMeaning": "Physically at ease and free from pain; in medical contexts it often means a patient's pain is under control. Here it means the dog is no longer hurting.",
+            "synonyms": [
+              "at ease",
+              "pain-free",
+              "relaxed"
+            ],
+            "antonyms": [
+              "uncomfortable",
+              "in pain"
+            ],
+            "examples": [
+              "The nurse said Dad is resting and comfortable.",
+              "These shoes are comfortable enough to walk in all day."
+            ],
+            "historicalEvolution": "From Anglo-Norman confortable, \"strengthening,\" from Old French conforter; the modern sense \"physically at ease\" developed in the 1700s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈmʌzəl ˈtreɪnɪŋ kæn ˈweɪt ənˈtɪl hiz ˈkʌmftərbəl/",
+          "fastIpa": "/ˈmʌzl̩ ˈtʃreɪnɪŋ kən ˈweɪɾ ənˈtɪl iz ˈkʌmftərbəl/",
+          "carefulSpeakerGuide": "MUZ-zle TRAIN-ing / can WAIT / un-TIL he's COMF-ter-ble.",
+          "fastSpeechFeatures": [
+            "\"training\": /tr/ is affricated to [tʃr].",
+            "\"can wait\": \"can\" weakens to [kən].",
+            "\"wait until\": the /t/ flaps before the vowel, [ˈweɪɾənˈtɪl].",
+            "\"he's\": the /h/ drops after \"until,\" [ɪz].",
+            "\"comfortable\": usually three syllables in American speech, [ˈkʌmftərbəl]."
+          ],
+          "intonationAndChunking": "MUZzle training / can WAIT ↘ / until he's COMFortable ↘ — focus on \"wait\" and \"comfortable.\"",
+          "keyDifference": "Careful speech gives \"comfortable\" four syllables and a clear /t/ in \"wait\"; fluent speech compresses it to three and flaps the /t/."
+        },
+        "grammar": {
+          "structure": "Main clause with noun-compound subject \"Muzzle training\" + \"can wait\" + time clause \"until he's comfortable.\"",
+          "points": [
+            {
+              "label": "Noun + noun compound",
+              "excerpt": "Muzzle training",
+              "explanation": "The first noun tells what the training is about; English uses \"muzzle training,\" not \"the training of muzzle.\""
+            },
+            {
+              "label": "Present simple after until",
+              "excerpt": "until he's comfortable",
+              "explanation": "The present simple refers to a future point; \"until he will be comfortable\" is wrong."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a vet clinic: a veterinarian sets a basket muzzle aside on a shelf while the owner gently strokes her resting Great Dane, which lies relaxed on a blanket; soft warm lighting, calm mood. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmʌzl̩ ˈtʃreɪnɪŋ kən ˈweɪɾ ənˈtɪl iz ˈkʌmftərbəl/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a veterinarian in green scrubs speaking calmly with a blonde dog owner in a denim jacket beside a large Great Dane on an exam table in a bright veterinary clinic, a basket muzzle resting on the table, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "21",
-   "text": "Okay.",
-   "speaker": "主人",
-   "ipa": "/oʊˈkeɪ/",
-   "image": "rednote/live-lep071/21.webp",
-   "sourcePanels": [
-    32
-   ],
-   "focus": "Okay",
-   "analysis": {
-    "translation": "好。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the owner's 'Okay.' accepts the new plan; after this much negotiation, one word signals the turn.",
-     "evidence": [
-      "It follows her reading the paperwork — acceptance with information.",
-      "The whole episode's tension drains into this syllable pair."
-     ]
-    },
-    "terms": [
-     {
-      "term": "okay",
-      "chinese": "好；行",
+    {
+      "id": "21",
+      "text": "Okay.",
+      "speaker": "主人",
       "ipa": "/oʊˈkeɪ/",
-      "originalMeaning": "Agreement or acceptance.",
-      "synonyms": [
-       "alright",
-       "fine"
+      "image": "rednote/live-lep071/21.webp",
+      "sourcePanels": [
+        32
       ],
-      "antonyms": [
-       "no"
-      ],
-      "examples": [
-       "Okay, let's do that.",
-       "Okay."
-      ],
-      "historicalEvolution": "America's most exported word — origin debated (Boston 1839 'oll korrect' is the leading theory)."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/oʊˈkeɪ/",
-     "fastIpa": "/oʊˈkeɪ/",
-     "carefulSpeakerGuide": "oKAY",
-     "fastSpeechFeatures": [
-      "Level fall — settled, not enthusiastic."
-     ],
-     "intonationAndChunking": "Okay ↘ — plan accepted.",
-     "keyDifference": "Nothing reduces; agreement is complete."
-    },
-    "naturalSpeechIpa": "/oʊˈkeɪ/",
-    "grammar": {
-     "structure": "A one-word acceptance.",
-     "points": [
-      {
-       "label": "Negotiated okay",
-       "excerpt": "Okay.",
-       "explanation": "This 'okay' is earned: it accepts sedation discussion, postpones training, and keeps her authority — a treaty in two syllables."
+      "focus": "Okay",
+      "analysis": {
+        "translation": "好吧。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"Okay\" is natural everywhere for accepting a plan; it originated in American English but is now used worldwide.",
+          "evidence": [
+            "\"Okay\" as a one-word turn signals agreement, sometimes reluctant depending on tone.",
+            "The spelling \"Okay\" and \"OK\" are both standard in American writing."
+          ]
+        },
+        "terms": [
+          {
+            "term": "Okay.",
+            "chinese": "好吧；行",
+            "ipa": "/ˌoʊˈkeɪ/",
+            "originalMeaning": "A word of agreement or acceptance; tone shows whether it is eager or reluctant. Here it accepts the vet's plan.",
+            "synonyms": [
+              "All right",
+              "Sure",
+              "Fine"
+            ],
+            "antonyms": [
+              "No",
+              "No way"
+            ],
+            "examples": [
+              "\"Can we meet at six instead?\" \"Okay, that works.\"",
+              "Okay, let's try it your way."
+            ],
+            "historicalEvolution": "First recorded in Boston newspapers in 1839 as OK, a jokey abbreviation of \"oll korrect\" (\"all correct\"), and popularized by the 1840 presidential campaign (\"Old Kinderhook\")."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˌoʊˈkeɪ/",
+          "fastIpa": "/oʊˈkeɪ/",
+          "carefulSpeakerGuide": "o-KAY.",
+          "fastSpeechFeatures": [
+            "\"Okay\": stress on the second syllable; the first vowel often shortens toward [ə] in casual speech, [əˈkeɪ]."
+          ],
+          "intonationAndChunking": "oKAY ↘ — a short fall signals settled agreement; a drawn-out \"okaaay\" with a rise would signal doubt.",
+          "keyDifference": "Careful speech gives both syllables full vowels; fluent speech reduces the first syllable and keeps the stress on \"KAY.\""
+        },
+        "grammar": {
+          "structure": "A single response word functioning as a complete turn.",
+          "points": [
+            {
+              "label": "Response word",
+              "excerpt": "Okay",
+              "explanation": "Like \"yes,\" it stands for a whole clause of agreement (\"Okay, let's do that\") and needs no verb."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium close-up in a vet clinic: a dog owner exhales and nods with a small, relieved smile while resting her hand on her Great Dane's head, a veterinarian across from her; soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊˈkeɪ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a veterinarian in green scrubs speaking calmly with a blonde dog owner in a denim jacket beside a large Great Dane on an exam table in a bright veterinary clinic, a basket muzzle resting on the table, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "22",
-   "text": "I want him treated without anyone getting hurt.",
-   "speaker": "主人",
-   "ipa": "/aɪ wɑnt hɪm ˈtriɾəd wɪˈðaʊt ˈɛniwʌn ˈɡɛɾɪŋ hɝt/",
-   "image": "rednote/live-lep071/22.webp",
-   "sourcePanels": [
-    33,
-    34
-   ],
-   "focus": "getting hurt",
-   "analysis": {
-    "translation": "我希望他得到治疗，同时不让任何人受伤。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the owner's bottom line states both goals at once: treatment for the dog, safety for everyone — the sentence the whole negotiation was heading toward.",
-     "evidence": [
-      "'Anyone' includes the dog, the vet, and herself.",
-      "'Without anyone getting hurt' is the standard safety formula."
-     ]
-    },
-    "terms": [
-     {
-      "term": "get hurt",
-      "chinese": "受伤",
-      "ipa": "/ɡɛt hɝt/",
-      "originalMeaning": "To be injured.",
-      "synonyms": [
-       "get injured",
-       "get bitten (specific)"
+    {
+      "id": "22",
+      "text": "I want him treated without anyone getting hurt.",
+      "speaker": "主人",
+      "ipa": "/aɪ ˈwɑnɪm ˈtriɾɪd wɪˈðaʊʔ ˈɛniwʌn ˈɡɛɾɪŋ ˈhɝt/",
+      "image": "rednote/live-lep071/22.webp",
+      "sourcePanels": [
+        33,
+        34
       ],
-      "antonyms": [
-       "stay safe"
-      ],
-      "examples": [
-       "I want him treated without anyone getting hurt.",
-       "Be careful not to get hurt."
-      ],
-      "historicalEvolution": "The get-passive of mishaps again — injuries happen to people in this grammar."
-     },
-     {
-      "term": "treated",
-      "chinese": "得到治疗",
-      "ipa": "/ˈtritəd/",
-      "originalMeaning": "Given medical care.",
-      "synonyms": [
-       "seen",
-       "cared for"
-      ],
-      "antonyms": [
-       "ignored"
-      ],
-      "examples": [
-       "I want him treated today.",
-       "He was treated for pain."
-      ],
-      "historicalEvolution": "From Latin 'tractare', to handle — treatment as handling with care."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪ wɑnt hɪm ˈtritəd wɪˈðaʊt ˈɛniwʌn ˈɡɛtɪŋ hɝt/",
-     "fastIpa": "/aɪ wɑnt hɪm ˈtriɾəd wɪˈðaʊt ˈɛniwʌn ˈɡɛɾɪŋ hɝt/",
-     "carefulSpeakerGuide": "I WANT him TREATed / withOUT / ANYone / GETting HURT",
-     "fastSpeechFeatures": [
-      "'treated' and 'getting' flap to /ˈtriɾəd/, /ˈɡɛɾɪŋ/.",
-      "Stress on both goals: treated, and nobody hurt."
-     ],
-     "intonationAndChunking": "I want him treated / without anyone getting hurt ↘ — terms of agreement.",
-     "keyDifference": "Fluent delivery flaps the participles; the conditions stay firm."
-    },
-    "naturalSpeechIpa": "/aɪ wɑnt hɪm ˈtriɾəd wɪˈðaʊt ˈɛniwʌn ˈɡɛɾɪŋ hɝt/",
-    "grammar": {
-     "structure": "A want-statement with a passive infinitive and a without-phrase: 'I want him treated [without anyone getting hurt]'.",
-     "points": [
-      {
-       "label": "Want + passive",
-       "excerpt": "want him treated",
-       "explanation": "'Want someone done' compresses a passive: she wants the treatment performed, by the vet, on the dog — three roles in four words."
+      "focus": "getting hurt",
+      "analysis": {
+        "translation": "我希望他能得到治疗，同时谁也别受伤。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, idiomatic wording in all varieties; \"want + object + past participle\" and \"without anyone getting hurt\" are both very common in American speech.",
+          "evidence": [
+            "\"I want him treated\" (want + object + past participle) is the normal compact form of \"I want him to be treated.\"",
+            "\"get hurt\" is the everyday passive for injury; \"be hurt\" is more formal.",
+            "\"without anyone getting hurt\" uses the -ing form after \"without,\" with \"anyone\" as its subject."
+          ]
+        },
+        "terms": [
+          {
+            "term": "get hurt",
+            "chinese": "受伤",
+            "ipa": "/ˈɡɛt ˈhɝt/",
+            "originalMeaning": "To become injured, physically or emotionally; here it means no person (or the dog) is bitten or harmed.",
+            "synonyms": [
+              "be injured",
+              "get injured",
+              "be harmed"
+            ],
+            "antonyms": [
+              "stay safe",
+              "come out unharmed"
+            ],
+            "examples": [
+              "Be careful on that ladder — I don't want you to get hurt.",
+              "Nobody got hurt, but the car was totaled."
+            ],
+            "historicalEvolution": "Hurt comes from Old French hurter, \"strike, knock\"; the get-passive (\"get hurt\") became common in the 1700s–1800s and is especially frequent in informal American English."
+          },
+          {
+            "term": "want (someone) treated",
+            "chinese": "希望（某人）得到治疗",
+            "ipa": "/ˈwɑnt ... ˈtritɪd/",
+            "originalMeaning": "Want + object + past participle expresses a desire for something to be done to someone; here the owner wants the dog to receive care.",
+            "synonyms": [
+              "want (someone) to be treated",
+              "need (someone) seen"
+            ],
+            "antonyms": [
+              "want (someone) left alone"
+            ],
+            "examples": [
+              "I want this fixed before the guests arrive.",
+              "She wanted the whole room painted by Friday."
+            ],
+            "historicalEvolution": "Treat comes from Old French traitier, from Latin tractare, \"handle\"; the medical sense dates from the 1700s, and the want + object + participle pattern is long established."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪ ˈwɑnt hɪm ˈtritɪd wɪˈðaʊt ˈɛniˌwʌn ˈɡɛtɪŋ ˈhɝt/",
+          "fastIpa": "/aɪ ˈwɑnɪm ˈtriɾɪd wɪˈðaʊʔ ˈɛniwʌn ˈɡɛɾɪŋ ˈhɝt/",
+          "carefulSpeakerGuide": "i WANT him TREAT-ed / with-OUT AN-y-one GET-ting HURT.",
+          "fastSpeechFeatures": [
+            "\"want him\": the /t/ drops between n and the weak \"him,\" and the /h/ goes too, [ˈwɑnɪm].",
+            "\"treated\": the /t/ between vowels is flapped, [ˈtriɾɪd].",
+            "\"without anyone\": the /t/ becomes a glottal stop before the vowel or links lightly.",
+            "\"getting\": flapped /t/, [ˈɡɛɾɪŋ].",
+            "\"hurt\": rhotic [hɝt], with an r-colored vowel."
+          ],
+          "intonationAndChunking": "i want him TREATed / withOUT anyone getting HURT ↘ — two groups; focus on \"treated\" and \"hurt.\"",
+          "keyDifference": "Careful speech separates \"want him\" and releases each /t/; fluent speech fuses [wɑnɪm] and flaps \"treated\" and \"getting.\""
+        },
+        "grammar": {
+          "structure": "Main clause \"I want him treated\" (verb + object + past participle) + prepositional phrase \"without\" + gerund clause \"anyone getting hurt.\"",
+          "points": [
+            {
+              "label": "Want + object + past participle",
+              "excerpt": "want him treated",
+              "explanation": "The participle shows a passive meaning (he is to be treated); it is shorter and more natural in speech than \"want him to be treated.\""
+            },
+            {
+              "label": "Without + subject + -ing",
+              "excerpt": "without anyone getting hurt",
+              "explanation": "After a preposition, a clause takes the -ing form, and \"anyone\" acts as its subject; \"without anyone gets hurt\" is wrong."
+            },
+            {
+              "label": "Get-passive",
+              "excerpt": "getting hurt",
+              "explanation": "\"Get\" + past participle stresses an unwanted change of state and is the usual informal choice for injuries."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a vet clinic: a dog owner stands beside her Great Dane with her hand on her chest, speaking earnestly to a veterinarian and a vet tech who keep a calm, safe distance from the dog; bright even clinic lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈwɑnɪm ˈtriɾɪd wɪˈðaʊʔ ˈɛniwʌn ˈɡɛɾɪŋ ˈhɝt/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a veterinarian in green scrubs speaking calmly with a blonde dog owner in a denim jacket beside a large Great Dane on an exam table in a bright veterinary clinic, a basket muzzle resting on the table, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "23",
-   "text": "Can you also show me how to introduce the muzzle later?",
-   "speaker": "主人",
-   "ipa": "/kən jə ˈɔlsoʊ ʃoʊ mi haʊ tə ˌɪntrəˈdus ðə ˈmʌzəl ˈleɪɾɚ/",
-   "image": "rednote/live-lep071/23.webp",
-   "sourcePanels": [
-    35,
-    36
-   ],
-   "focus": "introduce the muzzle",
-   "analysis": {
-    "translation": "之后你也能教教我，怎么让他慢慢适应嘴套吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'show me how to introduce the muzzle' uses 'introduce' in the trainer's sense: present something new gradually so the dog accepts it.",
-     "evidence": [
-      "She now volunteers for the homework she refused an hour ago — the negotiation's fruit.",
-      "'Later' accepts the vet's postponement and schedules the learning."
-     ]
-    },
-    "terms": [
-     {
-      "term": "introduce",
-      "chinese": "（逐步）引入；让……接触",
-      "ipa": "/ˌɪntrəˈdus/",
-      "originalMeaning": "To bring something new into someone's experience, gradually in training contexts.",
-      "synonyms": [
-       "get him used to",
-       "start him on"
+    {
+      "id": "23",
+      "text": "Can you also show me how to introduce the muzzle later?",
+      "speaker": "主人",
+      "ipa": "/kən jə ˈɔlsoʊ ˈʃoʊ mi ˈhaʊ ɾə ˌɪntrəˈdus ðə ˈmʌzl̩ ˈleɪɾər/",
+      "image": "rednote/live-lep071/23.webp",
+      "sourcePanels": [
+        35,
+        36
       ],
-      "antonyms": [
-       "force on"
-      ],
-      "examples": [
-       "Show me how to introduce the muzzle later.",
-       "Introduce new foods slowly."
-      ],
-      "historicalEvolution": "From Latin 'introducere', to lead in — leading the dog to the muzzle, step by step."
-     },
-     {
-      "term": "show me how to",
-      "chinese": "教教我怎么做……",
-      "ipa": "/ʃoʊ mi haʊ tə/",
-      "originalMeaning": "Teach me the method, by demonstration.",
-      "synonyms": [
-       "teach me how to",
-       "walk me through"
-      ],
-      "antonyms": [
-       "tell me about"
-      ],
-      "examples": [
-       "Can you show me how to introduce the muzzle?",
-       "Show me how to brush his teeth."
-      ],
-      "historicalEvolution": "The request for demonstration, not description — learning by watching."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/kæn ju ˈɔlsoʊ ʃoʊ mi haʊ tə ˌɪntrəˈdus ðə ˈmʌzəl ˈleɪtɚ/",
-     "fastIpa": "/kən jə ˈɔlsoʊ ʃoʊ mi haʊ tə ˌɪntrəˈdus ðə ˈmʌzəl ˈleɪɾɚ/",
-     "carefulSpeakerGuide": "Can you ALso / SHOW me / HOW to / inTroDUCE the MUZzle / LATer?",
-     "fastSpeechFeatures": [
-      "'can you' lightens to /kən jə/; 'later' flaps to /ˈleɪɾɚ/.",
-      "Stress on the teaching and the tool."
-     ],
-     "intonationAndChunking": "Can you also show me how to introduce the muzzle later? ↗ — homework requested.",
-     "keyDifference": "Fluent delivery trims the frame; the request is earnest."
-    },
-    "naturalSpeechIpa": "/kən jə ˈɔlsoʊ ʃoʊ mi haʊ tə ˌɪntrəˈdus ðə ˈmʌzəl ˈleɪɾɚ/",
-    "grammar": {
-     "structure": "A request question with an embedded how-clause: 'Can you also show me [how to introduce the muzzle later]?'",
-     "points": [
-      {
-       "label": "Embedded how-to",
-       "excerpt": "how to introduce",
-       "explanation": "The infinitive clause packages the whole future lesson as the object of 'show me' — a request for a skill, not a fact."
+      "focus": "introduce the muzzle",
+      "analysis": {
+        "translation": "你之后能不能也教教我，怎么让他慢慢接受嘴套？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural in all varieties; \"introduce\" is the standard word in American dog training for getting an animal used to something new.",
+          "evidence": [
+            "\"Can you also show me...?\" is a polite, everyday request.",
+            "\"how to introduce the muzzle\" uses introduce in its training sense: present something gradually so the animal accepts it.",
+            "\"later\" at the end marks this as a separate, future request."
+          ]
+        },
+        "terms": [
+          {
+            "term": "introduce (something to an animal)",
+            "chinese": "让（动物）逐步接受某物",
+            "ipa": "/ˌɪntrəˈdus/",
+            "originalMeaning": "To bring something new to a person or animal for the first time, often gradually; in training it means getting the animal used to an object step by step. Here it means getting the dog used to the muzzle.",
+            "synonyms": [
+              "get (him) used to",
+              "acclimate (him) to",
+              "familiarize (him) with"
+            ],
+            "antonyms": [
+              "force on (him)"
+            ],
+            "examples": [
+              "Introduce the new cat slowly so your older cat doesn't feel threatened.",
+              "We introduced the crate by leaving treats inside it."
+            ],
+            "historicalEvolution": "From Latin introducere, \"lead in\"; in English since the 1400s, with the sense \"bring into use or acquaintance\" developing in the 1500s."
+          },
+          {
+            "term": "show (someone) how to",
+            "chinese": "教（某人）怎么做",
+            "ipa": "/ˈʃoʊ ... ˈhaʊ tə/",
+            "originalMeaning": "To teach someone a practical skill by demonstrating it; here the owner asks for a hands-on lesson.",
+            "synonyms": [
+              "teach (someone) how to",
+              "walk (someone) through"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can you show me how to change the printer cartridge?",
+              "My grandma showed me how to make dumplings from scratch."
+            ],
+            "historicalEvolution": "Show is from Old English scēawian, \"look at\"; the sense \"demonstrate, teach\" was established by Middle English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/kæn ju ˈɔlsoʊ ˈʃoʊ mi ˈhaʊ tu ˌɪntrəˈdus ðə ˈmʌzəl ˈleɪtər/",
+          "fastIpa": "/kən jə ˈɔlsoʊ ˈʃoʊ mi ˈhaʊ ɾə ˌɪntrəˈdus ðə ˈmʌzl̩ ˈleɪɾər/",
+          "carefulSpeakerGuide": "can you AL-so SHOW me / HOW to in-tro-DUCE the MUZ-zle / LAT-er?",
+          "fastSpeechFeatures": [
+            "\"Can you\": [kən jə], both weak.",
+            "\"how to\": the /t/ is often flapped after the vowel, [ˈhaʊɾə].",
+            "\"introduce\": American [ˌɪntrəˈdus], without the British /j/ glide (\"-dyoos\").",
+            "\"later\": flapped /t/, [ˈleɪɾər]."
+          ],
+          "intonationAndChunking": "can you ALso SHOW me / how to introDUCE the MUZzle / LATer? ↗ — a polite yes/no question with a final rise; focus on \"introduce the muzzle.\"",
+          "keyDifference": "Careful speech keeps a full \"to\" and a clear /t/ in \"later\"; fluent speech flaps both and reduces \"Can you.\""
+        },
+        "grammar": {
+          "structure": "Yes/no question: \"Can you\" + adverb \"also\" + \"show me\" + wh-infinitive clause \"how to introduce the muzzle\" + time adverb \"later.\"",
+          "points": [
+            {
+              "label": "Can you...? as a polite request",
+              "excerpt": "Can you also show me",
+              "explanation": "\"Can you\" asks a favor rather than about ability; \"also\" sits before the main verb and adds this request to the plan already agreed."
+            },
+            {
+              "label": "Wh-word + to-infinitive",
+              "excerpt": "how to introduce the muzzle",
+              "explanation": "\"How to + verb\" is a reduced question clause meaning \"how I should introduce\"; it acts as the second object of \"show.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a vet clinic: a veterinarian holds a basket muzzle with a small treat inside toward a curious Great Dane while the owner kneels beside her watching closely and copying the hand position; soft warm lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kən jə ˈɔlsoʊ ˈʃoʊ mi ˈhaʊ ɾə ˌɪntrəˈdus ðə ˈmʌzl̩ ˈleɪɾər/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a veterinarian in green scrubs speaking calmly with a blonde dog owner in a denim jacket beside a large Great Dane on an exam table in a bright veterinary clinic, a basket muzzle resting on the table, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "24",
-   "text": "I don't want him to be scared of it.",
-   "speaker": "主人",
-   "ipa": "/aɪ doʊn wɑnt hɪm tə bi skɛrd əv ɪt/",
-   "image": "rednote/live-lep071/24.webp",
-   "sourcePanels": [
-    37
-   ],
-   "focus": "scared of it",
-   "analysis": {
-    "translation": "我不想让他怕这个东西。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the owner's final condition is emotional, not medical: the dog must not learn to fear the muzzle. Modern American pet care treats that as a real outcome.",
-     "evidence": [
-      "'Scared of' is the everyday fear phrase for animals and children.",
-      "It echoes her earlier 'won't that scare him' — the worry, now a requirement."
-     ]
-    },
-    "terms": [
-     {
-      "term": "scared of",
-      "chinese": "害怕（某物）",
-      "ipa": "/skɛrd əv/",
-      "originalMeaning": "Afraid of something.",
-      "synonyms": [
-       "afraid of",
-       "frightened of"
+    {
+      "id": "24",
+      "text": "I don't want him to be scared of it.",
+      "speaker": "主人",
+      "ipa": "/aɪ ˈdoʊn ˈwɑnɪm tə bi ˈskɛrdəvɪt/",
+      "image": "rednote/live-lep071/24.webp",
+      "sourcePanels": [
+        37
       ],
-      "antonyms": [
-       "fine with",
-       "used to"
-      ],
-      "examples": [
-       "I don't want him to be scared of it.",
-       "He's scared of the vacuum."
-      ],
-      "historicalEvolution": "From the same Old Norse root as 'scare' — the state that follows the fright."
-     },
-     {
-      "term": "I don't want him to",
-      "chinese": "我不想让他……",
-      "ipa": "/aɪ doʊnt wɑnt hɪm tə/",
-      "originalMeaning": "A protective wish about someone else's experience.",
-      "synonyms": [
-       "I want him to (positive)"
-      ],
-      "antonyms": [
-       "I don't care if he"
-      ],
-      "examples": [
-       "I don't want him to be scared of it.",
-       "I don't want her to worry."
-      ],
-      "historicalEvolution": "The want + object + infinitive frame is how English states hopes for others."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪ doʊnt wɑnt hɪm tə bi skɛrd əv ɪt/",
-     "fastIpa": "/aɪ doʊn wɑnt hɪm tə bi skɛrd əv ɪt/",
-     "carefulSpeakerGuide": "I DON'T WANT him / to be SCARED of it",
-     "fastSpeechFeatures": [
-      "'don't' compresses to /doʊn/.",
-      "Stress on the protection and the feared state."
-     ],
-     "intonationAndChunking": "I don't want him to be scared of it ↘ — condition set.",
-     "keyDifference": "Fluent delivery clips 'don't'; the condition is tender and firm."
-    },
-    "naturalSpeechIpa": "/aɪ doʊn wɑnt hɪm tə bi skɛrd əv ɪt/",
-    "grammar": {
-     "structure": "A protective wish: 'I don't want him to be scared of it' — negated want + object + infinitive of state.",
-     "points": [
-      {
-       "label": "Protective negation",
-       "excerpt": "don't want him to be",
-       "explanation": "The negation guards his future feelings — the sentence sets the emotional success criterion for the training."
+      "focus": "scared of it",
+      "analysis": {
+        "translation": "我不想让他害怕那个东西。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, everyday wording in all varieties; \"scared of\" is the most common casual way to say \"afraid of\" in American English.",
+          "evidence": [
+            "\"want + object + to-infinitive\" is the correct pattern; \"I don't want that he is scared\" would be a common learner error.",
+            "\"scared of\" is more casual and more frequent in American speech than \"afraid of\" or \"frightened of.\"",
+            "\"it\" refers back to the muzzle."
+          ]
+        },
+        "terms": [
+          {
+            "term": "be scared of",
+            "chinese": "害怕",
+            "ipa": "/bi ˈskɛrd əv/",
+            "originalMeaning": "To feel fear toward someone or something; here the owner hopes the dog won't come to fear the muzzle.",
+            "synonyms": [
+              "be afraid of",
+              "be frightened of",
+              "fear"
+            ],
+            "antonyms": [
+              "be comfortable with",
+              "be unafraid of"
+            ],
+            "examples": [
+              "My son is scared of the dark, so we leave a nightlight on.",
+              "Don't be scared of asking questions in class."
+            ],
+            "historicalEvolution": "From the verb scare (Middle English skerren, from Old Norse skirra); the adjective scared with \"of\" is common from the 1800s, especially in American English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪ ˈdoʊnt ˈwɑnt hɪm tu bi ˈskɛrd əv ɪt/",
+          "fastIpa": "/aɪ ˈdoʊn ˈwɑnɪm tə bi ˈskɛrdəvɪt/",
+          "carefulSpeakerGuide": "i DON'T WANT him / to be SCARED of it.",
+          "fastSpeechFeatures": [
+            "\"don't want\": the /t/ of \"don't\" drops before /w/, [doʊn ˈwɑnt].",
+            "\"want him\": the /t/ and /h/ drop, [ˈwɑnɪm].",
+            "\"to be\": \"to\" weakens to [tə].",
+            "\"scared of it\": all three words link, [ˈskɛrdəvɪt]."
+          ],
+          "intonationAndChunking": "i DON'T want him / to be SCARED of it ↘ — focus on \"scared\"; \"of it\" is unstressed and trails off in the fall.",
+          "keyDifference": "Careful speech separates \"of\" and \"it\" and keeps the /t/ in \"don't\"; fluent speech runs \"scared of it\" into one word."
+        },
+        "grammar": {
+          "structure": "Negative main clause \"I don't want\" + object \"him\" + to-infinitive \"to be scared of it.\"",
+          "points": [
+            {
+              "label": "Want + object + to-infinitive",
+              "excerpt": "want him to be scared",
+              "explanation": "English uses object + to-infinitive after \"want,\" not a that-clause; the negative goes on \"don't want,\" not on the infinitive."
+            },
+            {
+              "label": "Adjective + preposition",
+              "excerpt": "scared of it",
+              "explanation": "\"Scared\" takes \"of\" before the thing feared; \"scared about\" means worried about an event, not afraid of an object."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium close-up in a vet clinic: a dog owner gently holds her Great Dane's face in her hands and looks into its eyes protectively, a basket muzzle resting on the counter behind them; soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈdoʊn ˈwɑnɪm tə bi ˈskɛrdəvɪt/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a veterinarian in green scrubs speaking calmly with a blonde dog owner in a denim jacket beside a large Great Dane on an exam table in a bright veterinary clinic, a basket muzzle resting on the table, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "25",
-   "text": "Of course.",
-   "speaker": "兽医",
-   "ipa": "/əv kɔrs/",
-   "image": "rednote/live-lep071/25.webp",
-   "sourcePanels": [
-    38
-   ],
-   "focus": "Of course",
-   "analysis": {
-    "translation": "当然可以。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Of course.' grants the teaching request graciously; the vet's easiest yes of the day.",
-     "evidence": [
-      "It promises future help, closing the visit on collaboration.",
-      "The formula suits requests that cost little and mean much."
-     ]
-    },
-    "terms": [
-     {
-      "term": "of course",
-      "chinese": "当然可以",
-      "ipa": "/əv kɔrs/",
-      "originalMeaning": "A warm, unhesitating yes.",
-      "synonyms": [
-       "sure",
-       "absolutely"
+    {
+      "id": "25",
+      "text": "Of course.",
+      "speaker": "兽医",
+      "ipa": "/əf ˈkɔrs/",
+      "image": "rednote/live-lep071/25.webp",
+      "sourcePanels": [
+        38
       ],
-      "antonyms": [
-       "unfortunately not"
-      ],
-      "examples": [
-       "Can you show me later? — Of course.",
-       "Of course, we'll practice together."
-      ],
-      "historicalEvolution": "The gracious yes — as things naturally go."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/əv kɔrs/",
-     "fastIpa": "/əv kɔrs/",
-     "carefulSpeakerGuide": "of COURSE",
-     "fastSpeechFeatures": [
-      "Warm rise-fall — gladly."
-     ],
-     "intonationAndChunking": "Of course ↘ — promised.",
-     "keyDifference": "The phrase is already minimal."
-    },
-    "naturalSpeechIpa": "/əv kɔrs/",
-    "grammar": {
-     "structure": "A fixed affirmative phrase granting the request.",
-     "points": [
-      {
-       "label": "Promise in a formula",
-       "excerpt": "Of course.",
-       "explanation": "Beyond assent, it commits: the teaching will happen — the formula carries the promise."
+      "focus": "Of course",
+      "analysis": {
+        "translation": "当然可以。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"Of course\" is natural everywhere as a warm yes to a request; note that as an answer to a factual question it can sound like \"obviously,\" so learners should save it for requests and permission.",
+          "evidence": [
+            "Replying to \"Can you show me...?\", \"Of course\" signals a willing yes.",
+            "As a reply to a fact question (\"Do you speak English?\"), it can sound condescending; \"Yes\" or \"Sure\" is safer there.",
+            "Americans also commonly say \"Absolutely\" or \"Sure\" in this slot."
+          ]
+        },
+        "terms": [
+          {
+            "term": "Of course.",
+            "chinese": "当然可以",
+            "ipa": "/əv ˈkɔrs/",
+            "originalMeaning": "A polite, willing \"yes\" to a request; it can also mean \"obviously\" when confirming a fact. Here the vet happily agrees to teach the owner.",
+            "synonyms": [
+              "Absolutely",
+              "Sure",
+              "Definitely"
+            ],
+            "antonyms": [
+              "No way",
+              "Of course not"
+            ],
+            "examples": [
+              "\"Mind if I sit here?\" \"Of course — go ahead.\"",
+              "\"Could you send me the slides?\" \"Of course, I'll email them tonight.\""
+            ],
+            "historicalEvolution": "Originally \"of course\" meant \"in the regular order of things\" (1500s), from course in the sense \"customary procedure\"; the sense \"naturally, certainly\" developed by the 1700s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/əv ˈkɔrs/",
+          "fastIpa": "/əf ˈkɔrs/",
+          "carefulSpeakerGuide": "of COURSE.",
+          "fastSpeechFeatures": [
+            "\"of\": weak [əv], often devoiced to [əf] before the voiceless /k/.",
+            "\"course\": rhotic [kɔrs], not British [kɔːs]."
+          ],
+          "intonationAndChunking": "of COURSE ↘ — a warm fall on \"course\"; the focus is the full willingness.",
+          "keyDifference": "Careful speech keeps a voiced [əv]; fluent speech often devoices it to [əf] so the phrase sounds like one word."
+        },
+        "grammar": {
+          "structure": "A fixed prepositional phrase used as a complete response.",
+          "points": [
+            {
+              "label": "Fixed expression as a response",
+              "excerpt": "Of course",
+              "explanation": "The phrase replaces a full clause (\"Of course I'll show you\"); \"Of course yes\" would be redundant."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a vet clinic: a smiling veterinarian nods warmly and places a reassuring hand on the owner's arm, while a relaxed Great Dane sits between them; soft warm lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əf ˈkɔrs/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of a veterinarian in green scrubs speaking calmly with a blonde dog owner in a denim jacket beside a large Great Dane on an exam table in a bright veterinary clinic, a basket muzzle resting on the table, medium shot, no readable text, no logos."
-   }
-  },
-  {
-   "id": "26",
-   "text": "We'll take it slowly and use rewards.",
-   "speaker": "兽医",
-   "ipa": "/wil teɪk ɪt ˈsloʊli ən juz rɪˈwɔrdz/",
-   "image": "rednote/live-lep071/26.webp",
-   "sourcePanels": [
-    39
-   ],
-   "focus": "take it slowly",
-   "analysis": {
-    "translation": "我们会慢慢来，用奖励引导他适应。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the modern humane training formula in one line: 'take it slowly' plus 'rewards' — positive reinforcement, the American training standard.",
-     "evidence": [
-      "'Take it slowly' is the general American idiom for unhurried progress.",
-      "'Rewards' in training means treats and praise, technically 'reinforcers'."
-     ]
-    },
-    "terms": [
-     {
-      "term": "take it slowly",
-      "chinese": "慢慢来；不着急",
-      "ipa": "/teɪk ɪt ˈsloʊli/",
-      "originalMeaning": "To proceed at an unhurried, careful pace.",
-      "synonyms": [
-       "go slow",
-       "take our time"
+    {
+      "id": "26",
+      "text": "We'll take it slowly and use rewards.",
+      "speaker": "兽医",
+      "ipa": "/wəl ˈteɪkɪt ˈsloʊli ən ˈjuz rɪˈwɔrdz/",
+      "image": "rednote/live-lep071/26.webp",
+      "sourcePanels": [
+        39
       ],
-      "antonyms": [
-       "rush it",
-       "force it"
-      ],
-      "examples": [
-       "We'll take it slowly and use rewards.",
-       "Take it slowly with a new dog."
-      ],
-      "historicalEvolution": "The idiom treats the process as something carried — take it at the pace it can bear."
-     },
-     {
-      "term": "rewards",
-      "chinese": "奖励（零食/表扬）",
-      "ipa": "/rɪˈwɔrdz/",
-      "originalMeaning": "In animal training, treats or praise given for desired behavior.",
-      "synonyms": [
-       "treats",
-       "positive reinforcement"
-      ],
-      "antonyms": [
-       "punishment"
-      ],
-      "examples": [
-       "Use rewards, not force.",
-       "Small rewards work best."
-      ],
-      "historicalEvolution": "From Old French 'rewarder', to regard — a reward is regard made tangible."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/wil teɪk ɪt ˈsloʊli ənd juz rɪˈwɔrdz/",
-     "fastIpa": "/wil teɪk ɪt ˈsloʊli ən juz rɪˈwɔrdz/",
-     "carefulSpeakerGuide": "We'll TAKE it SLOWly / and use reWARDS",
-     "fastSpeechFeatures": [
-      "'and' reduces to /ən/.",
-      "Stress on the pace and the kindness."
-     ],
-     "intonationAndChunking": "We'll take it slowly and use rewards ↘ — the humane plan, sealed.",
-     "keyDifference": "Fluent delivery keeps the promise unhurried — the delivery performs the method."
-    },
-    "naturalSpeechIpa": "/wil teɪk ɪt ˈsloʊli ən juz rɪˈwɔrdz/",
-    "grammar": {
-     "structure": "A plan statement: 'We'll take it slowly and use rewards' — two coordinated verb phrases under one future.",
-     "points": [
-      {
-       "label": "Method pair",
-       "excerpt": "take it slowly and use rewards",
-       "explanation": "Pace and tool are promised together — the humane method in a single breath, answering her fear condition exactly."
+      "focus": "take it slowly",
+      "analysis": {
+        "translation": "我们会慢慢来，多用奖励。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural in all varieties; in casual American speech \"We'll take it slow\" is even more common, with \"slow\" as a flat adverb.",
+          "evidence": [
+            "\"take it slowly\" / \"take it slow\" is the fixed idiom for proceeding gradually and patiently.",
+            "\"take it slow\" (flat adverb) is widely used in American speech; \"slowly\" sounds a little more careful, suiting a professional.",
+            "\"use rewards\" reflects standard positive-reinforcement dog training vocabulary."
+          ]
+        },
+        "terms": [
+          {
+            "term": "take it slow(ly)",
+            "chinese": "慢慢来",
+            "ipa": "/ˈteɪk ɪt ˈsloʊ(li)/",
+            "originalMeaning": "To proceed gradually and without pressure; here the vet promises gradual, patient muzzle training. \"It\" refers generally to the process.",
+            "synonyms": [
+              "go slow",
+              "take your time",
+              "ease into it"
+            ],
+            "antonyms": [
+              "rush it",
+              "hurry"
+            ],
+            "examples": [
+              "It's your first marathon, so take it slow in the first few miles.",
+              "We just started dating, and we're taking it slow."
+            ],
+            "historicalEvolution": "Take it + adverb (\"take it easy,\" \"take it slow\") is a 20th-century colloquial pattern; slow as a flat adverb is older than slowly and has been used since Middle English."
+          },
+          {
+            "term": "use rewards",
+            "chinese": "用奖励（引导）",
+            "ipa": "/ˈjuz rɪˈwɔrdz/",
+            "originalMeaning": "To motivate behavior with treats, praise or other positives; in training it refers to positive reinforcement. Here it means treats to build a good association with the muzzle.",
+            "synonyms": [
+              "use positive reinforcement",
+              "use treats"
+            ],
+            "antonyms": [
+              "use punishment"
+            ],
+            "examples": [
+              "Teachers who use rewards often see better participation.",
+              "We used rewards to get our puppy to sit on command."
+            ],
+            "historicalEvolution": "Reward came into English from Anglo-Norman rewarder, \"regard, look at\"; the sense \"something given for good behavior\" developed in Middle English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/wil ˈteɪk ɪt ˈsloʊli ænd ˈjuz rɪˈwɔrdz/",
+          "fastIpa": "/wəl ˈteɪkɪt ˈsloʊli ən ˈjuz rɪˈwɔrdz/",
+          "carefulSpeakerGuide": "we'll TAKE it SLOW-ly / and USE re-WARDS.",
+          "fastSpeechFeatures": [
+            "\"We'll\": often reduced to [wəl] or [wɪl].",
+            "\"take it\": the /k/ links into \"it,\" and the final /t/ is unreleased before /s/, [ˈteɪkɪt̚].",
+            "\"and\": weak [ən].",
+            "\"rewards\": rhotic [rɪˈwɔrdz], with the final /dz/ voiced."
+          ],
+          "intonationAndChunking": "we'll take it SLOWly ↗ / and use reWARDS ↘ — two groups; focus on \"slowly\" and \"rewards,\" the two parts of the plan.",
+          "keyDifference": "Careful speech keeps \"We'll\" and \"and\" full; fluent speech reduces both and links \"take it\" into one word."
+        },
+        "grammar": {
+          "structure": "One clause with subject \"We\" + \"'ll\" (will) governing two coordinated verb phrases: \"take it slowly\" and \"use rewards.\"",
+          "points": [
+            {
+              "label": "Will for a promise or plan",
+              "excerpt": "We'll take it slowly",
+              "explanation": "\"Will\" commits to an approach on the spot, reassuring the owner; one \"will\" covers both verbs."
+            },
+            {
+              "label": "Fixed expression with dummy it",
+              "excerpt": "take it slowly",
+              "explanation": "\"It\" does not refer to a specific noun; it stands for the whole process, as in \"take it easy.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a quiet vet clinic room: an owner offers a treat to her Great Dane as it calmly sniffs a basket muzzle held loosely by a smiling veterinarian kneeling beside them; soft warm afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wəl ˈteɪkɪt ˈsloʊli ən ˈjuz rɪˈwɔrdz/"
       }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo of a veterinarian in green scrubs speaking calmly with a blonde dog owner in a denim jacket beside a large Great Dane on an exam table in a bright veterinary clinic, a basket muzzle resting on the table, medium shot, no readable text, no logos."
-   }
-  }
- ]
+    }
+  ]
 }

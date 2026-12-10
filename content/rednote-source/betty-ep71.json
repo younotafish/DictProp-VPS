@@ -13,63 +13,65 @@
       "id": "01",
       "text": "Wait!",
       "speaker": "Betty",
-      "ipa": "/weɪt/",
+      "ipa": "/ˈweɪʔ/",
       "image": "rednote/betty-ep71/01.webp",
       "sourcePanels": [
         2
       ],
       "focus": "Wait",
       "analysis": {
-        "translation": "等等！",
+        "translation": "等一下！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the one-word alarm as a child’s hand tips a whole bottle of orange juice toward her laptop. There is no time for a sentence; the imperative is pure reflex.",
+          "status": "shared",
+          "explanation": "Yes — a natural one-word exclamation in every variety of English, used to react to something going wrong.",
           "evidence": [
-            "Standalone “Wait!” is the universal English brake pedal — the fastest possible attempt to stop an action in progress."
+            "\"Wait!\" as an outburst signals alarm or sudden realization, not a literal request to pause.",
+            "Americans also say \"Hey!\" or \"Whoa, whoa!\" in the same moment."
           ]
         },
         "terms": [
           {
-            "term": "wait",
-            "chinese": "等等；等一下",
+            "term": "Wait!",
+            "chinese": "等等！；哎哎！",
             "ipa": "/weɪt/",
-            "originalMeaning": "As a one-word imperative: stop, hold on, don’t. Shouted at an unfolding accident, it is less a request than a reflex — the word the mouth produces before the brain has a plan.",
+            "originalMeaning": "An exclamation used to stop an action or react to sudden alarm; here it is her reflex as the juice spills.",
             "synonyms": [
-              "hold on",
-              "stop"
+              "Hold on!",
+              "Hey!",
+              "Whoa!"
             ],
             "antonyms": [
-              "go ahead"
+              "Go ahead."
             ],
             "examples": [
-              "Wait — don’t pour that there!",
-              "Wait, something’s wrong."
+              "Wait! You forgot your keys on the table.",
+              "Wait, wait — don't hit send yet."
             ],
-            "historicalEvolution": "From Old Northern French waitier, “to watch, to lie in wait” — the word began in watching and ambush, and still carries that alertness."
+            "historicalEvolution": "From Old North French \"waitier\" (\"to watch, guard\"); the sense \"to stay in expectation\" developed in Middle English, and the interjection use is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/weɪt/",
-          "fastIpa": "/weɪt/",
+          "slowIpa": "/ˈweɪt/",
+          "fastIpa": "/ˈweɪʔ/",
           "carefulSpeakerGuide": "WAIT",
           "fastSpeechFeatures": [
-            "A single sharp syllable at the moment of the spill — no reduction is possible."
+            "\"Wait\": the final /t/ is usually a glottal stop or unreleased in an exclamation."
           ],
-          "intonationAndChunking": "WAIT ↗↘ — a startled spike as the juice tips.",
-          "keyDifference": "Careful and fluent delivery are identical; alarms have nothing to reduce."
+          "intonationAndChunking": "WAIT! ↘ — a sharp, high fall on one stressed syllable; the whole word is the focus.",
+          "keyDifference": "Carefully, the /t/ is released; in a startled outburst it is cut off with a glottal stop and the pitch starts high."
         },
-        "naturalSpeechIpa": "/weɪt/",
         "grammar": {
-          "structure": "A bare imperative consisting of the verb alone; everything else is supplied by the emergency.",
+          "structure": "One-word imperative used as an exclamation.",
           "points": [
             {
-              "label": "One-word imperative",
-              "excerpt": "Wait",
-              "explanation": "A verb alone can be a complete command when the situation fills in the rest. The shorter the utterance, the more urgent it reads."
+              "label": "Imperative as interjection",
+              "excerpt": "Wait!",
+              "explanation": "The bare imperative works like an interjection, expressing alarm rather than telling someone to wait."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright high-speed train interior light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: first-person view of a child’s small hand tipping a bottle of orange juice over an open laptop on a train tray table, juice mid-splash."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot inside a high-speed train of a young woman reaching out in alarm as a toddler in the next seat tips a juice bottle toward her open laptop, natural daylight through the train window; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈweɪʔ/"
       }
     },
     {
@@ -83,13 +85,13 @@
       ],
       "focus": "My laptop",
       "analysis": {
-        "translation": "我的笔记本电脑！",
+        "translation": "我的电脑！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the exclamatory fragment again (compare EP.62’s “My white shirt!”): in a disaster, people name the casualty. The whole claim — my laptop is soaked, possibly dead — is carried by the noun phrase and the situation.",
+          "status": "shared",
+          "explanation": "Yes — a natural verbless exclamation anywhere English is spoken; naming the damaged object is the normal panicked reaction.",
           "evidence": [
-            "Exclamatory noun-phrase fragments are the natural spoken reaction to sudden damage.",
-            "The possessive “my” does the emotional work: the victim object is hers."
+            "\"My laptop!\": possessive + noun as a cry of dismay, like \"My phone!\"",
+            "\"laptop\" is the everyday word; \"computer\" would also be heard."
           ]
         },
         "terms": [
@@ -97,20 +99,19 @@
             "term": "laptop",
             "chinese": "笔记本电脑",
             "ipa": "/ˈlæpˌtɑp/",
-            "originalMeaning": "A portable computer — named for the place it was designed to sit. In this scene it is also her work machine, which is why a bottle of juice is a catastrophe and not a cleanup.",
+            "originalMeaning": "A portable computer that folds open; here it is the device the juice is ruining. Stressed on the first syllable.",
             "synonyms": [
-              "notebook (computer)",
+              "notebook computer",
               "computer"
             ],
             "antonyms": [
-              "desktop",
-              "tablet"
+              "desktop"
             ],
             "examples": [
-              "My laptop got soaked on the train.",
-              "Close your laptop before the meeting starts."
+              "I always bring my laptop on the train so I can work.",
+              "My laptop died right before my presentation."
             ],
-            "historicalEvolution": "A 1980s compound of “lap” + “top,” coined as the counterpart of “desktop” when portable computers arrived."
+            "historicalEvolution": "Coined in the 1980s from \"lap\" + \"top,\" on the model of \"desktop.\""
           }
         ],
         "pronunciation": {
@@ -118,30 +119,31 @@
           "fastIpa": "/maɪ ˈlæpˌtɑp/",
           "carefulSpeakerGuide": "my LAP-top",
           "fastSpeechFeatures": [
-            "A cry, not a sentence — delivered in one rising-falling burst."
+            "\"laptop\": the first /p/ is unreleased before /t/, so the two stops blend.",
+            "\"-top\": the vowel is the American /ɑ/, not British /ɒ/."
           ],
-          "intonationAndChunking": "my LAP-top ↗↘ — a wail over the casualty.",
-          "keyDifference": "Careful and fluent delivery coincide; the fragment is already minimal."
+          "intonationAndChunking": "My LAPtop! ↘ — high, falling pitch on \"LAP-\"; the focus is the laptop.",
+          "keyDifference": "Carefully, the /p/ in \"lap\" is released; in a panicked cry it is held and the pitch jumps on the first syllable."
         },
-        "naturalSpeechIpa": "/maɪ ˈlæpˌtɑp/",
         "grammar": {
-          "structure": "A verbless exclamatory noun phrase: possessive (my) + noun (laptop), with the predicate (“is ruined / got soaked”) supplied by the scene.",
+          "structure": "Verbless exclamation: possessive determiner (My) + noun (laptop).",
           "points": [
             {
-              "label": "Exclamatory fragment",
-              "excerpt": "My laptop",
-              "explanation": "English drops the whole clause in sudden-damage moments and names the victim. The missing predicate is the most predictable part, so it is the part that goes."
+              "label": "Noun phrase as exclamation",
+              "excerpt": "My laptop!",
+              "explanation": "A noun phrase alone can serve as an exclamation, naming what is at stake; no verb is needed because the situation supplies the meaning."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright high-speed train interior light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: an open laptop on a train tray table covered in orange juice, screen already dark, a hand reaching for tissues."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up on a train tray table of orange juice spreading across an open laptop keyboard while a woman's hands lift it in panic, soft daylight from the train window; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/maɪ ˈlæpˌtɑp/"
       }
     },
     {
       "id": "03",
       "text": "The juice is all over my laptop.",
       "speaker": "Betty",
-      "ipa": "/ðə dʒus ɪz ɔl ˈoʊvər maɪ ˈlæpˌtɑp/",
+      "ipa": "/ðə ˈdʒusɪz ˌɔˈloʊvɚ mə ˈlæpˌtɑp/",
       "image": "rednote/betty-ep71/03.webp",
       "sourcePanels": [
         5,
@@ -150,726 +152,803 @@
       ],
       "focus": "all over",
       "analysis": {
-        "translation": "果汁洒得我笔记本电脑上到处都是。",
+        "translation": "果汁洒得我电脑上到处都是。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the damage report in standard form: “all over” is the American extent phrase for a liquid that has covered a surface completely. The caption shows the sentence in three states (“the juice” / “It is all over” / “my laptop”); consolidated here into the full sentence, with the completing panel as the image.",
+          "status": "shared",
+          "explanation": "Yes — natural, though in the moment Americans more often say \"There's juice all over my laptop!\"; \"the juice\" works because the spilled juice is already known.",
           "evidence": [
-            "“All over + surface” is the fixed frame for total coverage by a spill.",
-            "The caption’s middle state capitalizes “It” because it starts a caption, not a sentence — the consolidated text reads it as one clause."
+            "\"all over my laptop\": \"all over\" meaning covering a surface is everyday spoken English.",
+            "\"There's juice all over...\" is the more typical existential form for a new mess.",
+            "\"The juice\": the definite article refers to the specific juice everyone just saw spill."
           ]
         },
         "terms": [
           {
             "term": "all over",
-            "chinese": "到处都是；洒满了",
-            "ipa": "/ɔl ˈoʊvər/",
-            "originalMeaning": "Covering the whole surface or area, with no clean part spared. For spills it is the verdict phrase: not a splash on the corner, but juice in the keyboard, on the screen, everywhere the laptop has a surface.",
+            "chinese": "到处都是；满……都是",
+            "ipa": "/ˌɔl ˈoʊvɚ/",
+            "originalMeaning": "Covering or spread across the whole surface of something; here the juice has spread over her laptop.",
             "synonyms": [
-              "all across",
-              "covering"
+              "everywhere on",
+              "covering",
+              "all across"
             ],
             "antonyms": [
-              "in one spot",
-              "just on the edge"
+              "nowhere near",
+              "off"
             ],
             "examples": [
-              "The juice is all over my laptop.",
-              "There were crumbs all over the seat."
+              "The dog tracked mud all over the kitchen floor.",
+              "You've got frosting all over your face."
             ],
-            "historicalEvolution": "An old pairing of the totality word “all” with the coverage word “over” — the phrase has reported total messes for centuries."
-          },
-          {
-            "term": "juice",
-            "chinese": "果汁",
-            "ipa": "/dʒus/",
-            "originalMeaning": "The liquid pressed or squeezed from fruit — here, a whole bottle of orange juice, which matters: juice is sugary and sticky, so it is worse for a keyboard than water would be.",
-            "synonyms": [
-              "orange juice"
-            ],
-            "antonyms": [
-              "water (the luckier spill)"
-            ],
-            "examples": [
-              "The kid spilled juice on the keyboard.",
-              "Wipe up the juice before it dries sticky."
-            ],
-            "historicalEvolution": "From Latin jus, “broth, sauce” — the word began with cooking liquids before it settled on fruit."
+            "historicalEvolution": "\"All\" used as an intensifier before prepositions (\"all over,\" \"all around\") dates back to Old and Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðə dʒus ɪz ɔl ˈoʊvər maɪ ˈlæpˌtɑp/",
-          "fastIpa": "/ðə dʒus ɪz ɔl ˈoʊvər maɪ ˈlæpˌtɑp/",
-          "carefulSpeakerGuide": "the JUICE / is ALL O-ver / my LAP-top",
+          "slowIpa": "/ðə ˈdʒus ɪz ˈɔl ˈoʊvɚ maɪ ˈlæpˌtɑp/",
+          "fastIpa": "/ðə ˈdʒusɪz ˌɔˈloʊvɚ mə ˈlæpˌtɑp/",
+          "carefulSpeakerGuide": "the JUICE is / ALL O-ver my LAP-top",
           "fastSpeechFeatures": [
-            "The extent phrase “all over” takes the sentence’s main stress — the coverage is the catastrophe."
+            "\"juice is\": links straight through, \"JOO-siz.\"",
+            "\"all over\": the /l/ links into \"over,\" \"aw-LOH-ver,\" with r-colored /ɚ/.",
+            "\"my\": weakens to /mə/ before \"laptop.\""
           ],
-          "intonationAndChunking": "the JUICE is ALL O-ver my LAP-top ↘ — the fall sweeps across “all over” and lands on the victim, “my laptop.”",
-          "keyDifference": "Careful delivery separates “is all over my” into even words; fluent delivery leans on “all over” and lets the rest frame it."
+          "intonationAndChunking": "The JUICE is / ALL over my LAPtop ↘ — focus on \"all over,\" with the final fall on \"laptop.\"",
+          "keyDifference": "Carefully, each word is separate; fluently \"juice is\" and \"all over\" link, and \"my\" shrinks to \"muh.\""
         },
-        "naturalSpeechIpa": "/ðə dʒus ɪz ɔl ˈoʊvər maɪ ˈlæpˌtɑp/",
         "grammar": {
-          "structure": "A declarative clause: subject (The juice) + copula (is) + extent phrase (all over my laptop).",
+          "structure": "Main clause: subject (The juice) + linking verb (is) + prepositional phrase as complement (all over my laptop).",
           "points": [
             {
-              "label": "All over + surface",
-              "excerpt": "all over my laptop",
-              "explanation": "“All over” works as a single extent unit before a surface noun: all over the floor, all over my shirt. It asserts complete coverage — stronger than “on” alone, which would allow a single spot."
+              "label": "Prepositional phrase as complement",
+              "excerpt": "is all over my laptop",
+              "explanation": "After \"be,\" the phrase \"all over my laptop\" gives location; \"all\" intensifies \"over\" to mean the whole surface."
+            },
+            {
+              "label": "Definite article for known reference",
+              "excerpt": "The juice",
+              "explanation": "\"The\" points to the particular juice just spilled; \"There's juice all over...\" would instead introduce it as new information."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright high-speed train interior light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a hand wipes orange juice off a laptop keyboard with tissues on a train tray table, juice pooled across the keys."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up overhead shot of an open laptop on a train tray table with sticky orange juice pooled over the keyboard and dripping off the edge, a tipped juice bottle beside it, natural window light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈdʒusɪz ˌɔˈloʊvɚ mə ˈlæpˌtɑp/"
       }
     },
     {
       "id": "04",
       "text": "Just went black.",
       "speaker": "Betty",
-      "ipa": "/dʒʌs wɛnt blæk/",
+      "ipa": "/dʒʌs ˈwɛn ˈblæk/",
       "image": "rednote/betty-ep71/04.webp",
       "sourcePanels": [
         8
       ],
       "focus": "went black",
       "analysis": {
-        "translation": "（屏幕）直接黑屏了。",
+        "translation": "直接黑屏了。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — as far as it goes: this is the tail of a longer sentence (“…and the screen just went black”) whose first half never appears as a caption. The fragment is kept as shown and marked incomplete. The phrase itself — “went black” — is exactly how Americans report a screen dying suddenly.",
+          "explanation": "Yes — natural casual American speech; dropping \"It\" is normal in a rushed reaction, and \"just\" with the simple past for a very recent event is a characteristically American pattern (British speakers often prefer \"It's just gone black\").",
           "evidence": [
-            "“The screen went black” is the standard report of a sudden display failure.",
-            "The caption preserves only the second half; no earlier caption supplies the subject."
+            "\"Just went\": \"just\" + simple past for something that happened a moment ago is the usual American choice.",
+            "\"went black\": \"go black\" is the standard way to say a screen suddenly turns off.",
+            "Omitting the subject (\"It just went black\") is normal in informal speech."
           ]
         },
         "terms": [
           {
             "term": "go black",
-            "chinese": "黑屏；变黑",
-            "ipa": "/ɡoʊ blæk/",
-            "originalMeaning": "Of a screen: to go dark suddenly and completely, usually signaling failure. “Go + adjective” is English’s change-of-state pattern (go black, go silent, go dead) — the screen did not turn a color, it entered a state.",
+            "chinese": "黑屏",
+            "ipa": "/ˌgoʊ ˈblæk/",
+            "originalMeaning": "Of a screen or display: to suddenly show nothing because it has shut off or failed; here her laptop died from the spill.",
             "synonyms": [
               "go dark",
-              "die (of a screen, informal)"
+              "die",
+              "cut out"
             ],
             "antonyms": [
               "light up",
               "come back on"
             ],
             "examples": [
-              "The screen just went black and never came back.",
-              "The TV went black in the middle of the game."
+              "The TV went black in the middle of the game.",
+              "My phone screen went black, but I could still hear the call."
             ],
-            "historicalEvolution": "The “go” of change (Old English gan) has carried state-changes for a thousand years; the screen sense is the pattern’s newest job."
+            "historicalEvolution": "Built on \"go\" + adjective for a change of state (\"go red,\" \"go quiet\"); the screen sense spread with television and computers in the 20th century."
+          },
+          {
+            "term": "just",
+            "chinese": "刚刚",
+            "ipa": "/dʒʌst/",
+            "originalMeaning": "A moment ago, very recently; here it marks that the screen failed right then.",
+            "synonyms": [
+              "a second ago",
+              "right then"
+            ],
+            "antonyms": [
+              "a while ago",
+              "long ago"
+            ],
+            "examples": [
+              "I just got home, so give me a minute.",
+              "She just left — you might catch her in the parking lot."
+            ],
+            "historicalEvolution": "From Latin \"iustus\" (\"right, exact\") via Old French; the time sense \"exactly now, very recently\" developed in early modern English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/dʒʌst wɛnt blæk/",
-          "fastIpa": "/dʒʌs wɛnt blæk/",
-          "carefulSpeakerGuide": "JUST went BLACK",
+          "slowIpa": "/ˈdʒʌst ˈwɛnt ˈblæk/",
+          "fastIpa": "/dʒʌs ˈwɛn ˈblæk/",
+          "carefulSpeakerGuide": "JUST WENT BLACK",
           "fastSpeechFeatures": [
-            "“Just” clips to /dʒʌs/ in the fluent run — the suddenness is in the verb phrase."
+            "\"Just went\": the /t/ of \"just\" drops between /s/ and /w/, \"jus-went.\"",
+            "\"went black\": the /t/ drops between /n/ and /b/, \"wen-black.\""
           ],
-          "intonationAndChunking": "JUST went BLACK ↘ — a flat, dead fall for a dead screen.",
-          "keyDifference": "Careful delivery gives the fragment full value; fluent delivery clips “just” and drops the sentence like the screen dropped."
+          "intonationAndChunking": "Just went BLACK ↘ — one group, falling on \"black,\" the focus.",
+          "keyDifference": "Carefully, both /t/ sounds are pronounced; fluently both drop, giving \"jus-wen-BLACK.\""
         },
-        "naturalSpeechIpa": "/dʒʌs wɛnt blæk/",
         "grammar": {
-          "structure": "A fragment: adverb (just) + verb phrase (went black), missing its subject (“the screen”) and the clause’s first half, which the video never captions.",
+          "structure": "Main clause with the subject (It) omitted: time adverb (Just) + verb of change (went) + adjective complement (black).",
           "points": [
             {
-              "label": "Fragment: missing subject and first half",
+              "label": "Ellipsis of the subject",
               "excerpt": "Just went black",
-              "explanation": "The caption begins mid-sentence; a complete report would be “And the screen just went black.” The card keeps the fragment honestly rather than inventing the missing words."
+              "explanation": "The obvious subject \"It\" (the laptop or its screen) is left out, which is common in fast, emotional speech."
             },
             {
-              "label": "Go + adjective of state",
+              "label": "\"Go\" + adjective (change of state)",
               "excerpt": "went black",
-              "explanation": "“Go” before an adjective marks entry into a (usually unwelcome) state: go black, go quiet, go wrong. It differs from “become” in flavor — “go” is the spoken, sudden one."
+              "explanation": "\"Go\" + adjective describes a sudden, often unwanted change (\"go dead,\" \"go quiet\"); \"became black\" would sound unnatural here."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright high-speed train interior light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a finger pointing at a completely black laptop screen on a train tray table, juice still glistening on the keyboard."
+        "imagePrompt": "Photorealistic 16:9 photo, medium close-up of a shocked young woman on a train staring at a dead black laptop screen with juice on the keyboard, a child's hand holding an empty bottle at the edge of the frame, soft window light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dʒʌs ˈwɛn ˈblæk/"
       }
     },
     {
       "id": "05",
       "text": "Are you serious?",
       "speaker": "家长",
-      "ipa": "/ɑr jə ˈsɪriəs/",
+      "ipa": "/ɚ jə ˈsɪriəs/",
       "image": "rednote/betty-ep71/05.webp",
       "sourcePanels": [
         10
       ],
       "focus": "Are you serious",
       "analysis": {
-        "translation": "你是认真的吗？（家长不耐烦地反问）",
+        "translation": "不会吧？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — and the tone is the lesson: “Are you serious?” from the parent is not a question but an objection — how dare you make a scene. The same words can be amazed (“Are you serious? That’s great news!”) or hostile; here, with her impatient expression, it is the hostile use: the complaint itself is treated as the offense.",
+          "status": "shared",
+          "explanation": "Yes — natural in all varieties, and very common in American speech as a reaction of disbelief or irritation rather than a literal question.",
           "evidence": [
-            "“Are you serious?” is a fixed American challenge whose meaning flips with tone — delight or disbelief or rebuke.",
-            "Addressed to a victim mid-cleanup, it functions as “stop overreacting,” the parent’s whole defense in four words."
+            "\"Are you serious?\" works as an exclamation of disbelief, with no real answer expected.",
+            "Close American equivalents: \"Seriously?\" and \"You've got to be kidding me.\""
           ]
         },
         "terms": [
           {
-            "term": "serious",
-            "chinese": "认真的；严肃的",
-            "ipa": "/ˈsɪriəs/",
-            "originalMeaning": "Not joking; in earnest. In the challenge use, the parent questions whether Betty’s reaction is genuinely warranted — implying it is theater. The word polices proportion: serious matters deserve scenes; juice, in her framing, does not.",
+            "term": "Are you serious?",
+            "chinese": "你认真的吗？；不会吧？",
+            "ipa": "/ɑr ju ˈsɪriəs/",
+            "originalMeaning": "A rhetorical question expressing disbelief, shock, or annoyance at what someone did or said; here it reacts to the spill and its aftermath.",
             "synonyms": [
-              "in earnest",
-              "for real"
+              "Seriously?",
+              "You're kidding.",
+              "No way."
             ],
             "antonyms": [
-              "kidding",
-              "joking"
+              "Makes sense.",
+              "Fair enough."
             ],
             "examples": [
-              "Are you serious? It’s just a laptop, buy a new one.",
-              "I’m serious — the train leaves in five minutes."
+              "Are you serious? The flight's delayed again?",
+              "He wants us to redo the whole thing — are you serious?"
             ],
-            "historicalEvolution": "From Latin serius, “weighty, grave” — seriousness began as heaviness, and the word still weighs reactions."
+            "historicalEvolution": "\"Serious\" comes from Latin \"serius\" (\"grave, earnest\"); the rhetorical use as an exclamation of disbelief is modern colloquial English."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ɑr ju ˈsɪriəs/",
-          "fastIpa": "/ɑr jə ˈsɪriəs/",
+          "fastIpa": "/ɚ jə ˈsɪriəs/",
           "carefulSpeakerGuide": "are you SE-ri-ous",
           "fastSpeechFeatures": [
-            "“You” reduces to /jə/; the challenge rides on a hard falling contour, not on the small words."
+            "\"Are you\": \"are\" reduces to /ɚ/ and \"you\" to /jə/, \"er-yuh.\"",
+            "\"serious\": three syllables, stressed on \"SE-,\" with an American /ɪr/."
           ],
-          "intonationAndChunking": "are you SE-ri-ous ↘ — falling and cold: a rebuke wearing a question’s clothes.",
-          "keyDifference": "Careful delivery could sound like a genuine question; fluent delivery — clipped “you,” hard fall — is unmistakably a challenge."
+          "intonationAndChunking": "Are you SERious? ↗ or ↘ — a rise for genuine disbelief, a fall for exasperation; focus on \"serious.\"",
+          "keyDifference": "Carefully, \"are you\" is full /ɑr ju/; fluently it shrinks to \"er-yuh\" and all the weight lands on \"SE-.\""
         },
-        "naturalSpeechIpa": "/ɑr jə ˈsɪriəs/",
         "grammar": {
-          "structure": "A yes/no question in the simple present: Are + you + serious (adjective complement).",
+          "structure": "Yes/no question: inverted verb (Are) + subject (you) + adjective complement (serious).",
           "points": [
             {
-              "label": "Question form, challenge function",
-              "excerpt": "Are you serious",
-              "explanation": "Like EP.68’s “What are you doing?”, the grammar asks and the pragmatics accuse. The expected response is not “yes” but a backing-down — which Betty refuses to give."
+              "label": "Rhetorical yes/no question",
+              "excerpt": "Are you serious?",
+              "explanation": "The question form is used to express disbelief rather than to ask for information; \"Seriously?\" is the clipped version."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright high-speed train interior light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman in the neighboring train seat turns with an impatient, incredulous expression toward the passenger whose laptop was just soaked."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot on a train of a woman holding a dripping laptop and turning in disbelief toward a parent absorbed in a phone, a child with a juice bottle between them, natural daylight; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɚ jə ˈsɪriəs/"
       }
     },
     {
       "id": "06",
       "text": "The kid just poured juice on my laptop.",
       "speaker": "Betty",
-      "ipa": "/ðə kɪd dʒəs pɔrd dʒus ɑn maɪ ˈlæpˌtɑp/",
+      "ipa": "/ðə ˈkɪd dʒəs ˈpɔrd ˈdʒusɑn mə ˈlæpˌtɑp/",
       "image": "rednote/betty-ep71/06.webp",
       "sourcePanels": [
         11
       ],
       "focus": "poured juice on",
       "analysis": {
-        "translation": "那孩子刚把果汁泼到我的笔记本电脑上了。",
+        "translation": "那孩子刚把果汁倒在我电脑上了。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — the factual restatement, delivered to the parent as the charge sheet: subject (the kid), action (poured), substance (juice), target (my laptop). “Pour on” is the right verb — a tipped bottle releasing its contents onto a surface.",
+          "explanation": "Yes — natural American English; \"just\" with the simple past for a very recent event is the typical American choice, where British speakers often say \"has just poured.\"",
           "evidence": [
-            "“Pour X on Y” is the standard frame for liquid deliberately or accidentally tipped onto something.",
-            "“Just” marks the event as seconds old — the evidence is still wet."
+            "\"just poured\": \"just\" + simple past (not present perfect) is characteristic of American usage.",
+            "\"The kid\": \"kid\" for a child is informal and very common in American speech.",
+            "\"poured juice on\": \"pour\" suggests a whole stream, stronger than \"spilled.\""
           ]
         },
         "terms": [
           {
-            "term": "pour",
-            "chinese": "倒；泼；倾倒",
-            "ipa": "/pɔr/",
-            "originalMeaning": "To cause liquid to flow out of a container in a stream. A child tipping a bottle is pouring, however unintentional the aim; the verb describes the flow, not the intent — which is why it works as a neutral charge.",
+            "term": "pour something on",
+            "chinese": "把……倒在……上",
+            "ipa": "/ˈpɔr ˌsʌmθɪŋ ɑn/",
+            "originalMeaning": "To make a liquid flow onto a surface in a stream; here it stresses that the child dumped the juice, not just spilled a drop.",
             "synonyms": [
-              "spill (the accidental-result word)",
-              "tip over"
+              "dump something on",
+              "spill something on",
+              "splash something on"
             ],
             "antonyms": [
-              "sip",
-              "drink"
+              "wipe off",
+              "mop up"
             ],
             "examples": [
-              "The kid just poured juice on my laptop.",
-              "Pour the water over the ice."
+              "He poured syrup on everything, even the eggs.",
+              "Don't pour water on a grease fire."
             ],
-            "historicalEvolution": "Of uncertain origin (possibly from a Latin word for a spout); the verb has described controlled and uncontrolled flows alike since Middle English."
+            "historicalEvolution": "\"Pour\" appears in Middle English around 1300; its origin is uncertain."
           },
           {
             "term": "kid",
-            "chinese": "孩子；小孩",
+            "chinese": "小孩",
             "ipa": "/kɪd/",
-            "originalMeaning": "The everyday American word for a child — neutral in most contexts (“a kid on a train”), though in an accusation it can carry an edge. The formal word would be “child”; the parent’s defense will use the same word back: “He’s just a kid.”",
+            "originalMeaning": "Informal word for a child; here it refers to the child in the next seat. Literally, a young goat.",
             "synonyms": [
               "child",
-              "youngster"
+              "little one"
             ],
             "antonyms": [
               "adult",
               "grown-up"
             ],
             "examples": [
-              "The kid next to me spilled his juice.",
-              "Kids were playing in the aisle."
+              "The kids are playing in the backyard.",
+              "My neighbor's kid mows our lawn in the summer."
             ],
-            "historicalEvolution": "From Old Norse kið, a young goat; the child sense is centuries-old slang that became the American default."
+            "historicalEvolution": "Originally \"young goat\" (from Old Norse \"kið\"); used as slang for a child from the late 1500s, and now neutral-informal."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðə kɪd dʒʌst pɔrd dʒus ɑn maɪ ˈlæpˌtɑp/",
-          "fastIpa": "/ðə kɪd dʒəs pɔrd dʒus ɑn maɪ ˈlæpˌtɑp/",
+          "slowIpa": "/ðə ˈkɪd ˈdʒʌst ˈpɔrd ˈdʒus ɑn maɪ ˈlæpˌtɑp/",
+          "fastIpa": "/ðə ˈkɪd dʒəs ˈpɔrd ˈdʒusɑn mə ˈlæpˌtɑp/",
           "carefulSpeakerGuide": "the KID / just POURED JUICE / on my LAP-top",
           "fastSpeechFeatures": [
-            "“Just” clips to /dʒəs/; the charge is laid out in three even beats — who, what, where."
+            "\"just poured\": the /t/ of \"just\" drops before /p/ and the vowel reduces, \"jus.\"",
+            "\"juice on\": the /s/ links into \"on,\" \"JOO-son.\"",
+            "\"poured\": rhotic /pɔrd/, one syllable."
           ],
-          "intonationAndChunking": "the KID just POURED JUICE on my LAP-top ↘ — a prosecutor’s fall; each fact gets its own stress.",
-          "keyDifference": "Careful delivery separates every word of the charge; fluent delivery clips “just” and runs the facts together without losing their order."
+          "intonationAndChunking": "The KID / just POURED JUICE on my LAPtop ↘ — focus on \"poured juice,\" with a final fall on \"laptop.\"",
+          "keyDifference": "Carefully, \"just\" is full with its /t/; fluently it is a quick \"jus\" and \"juice on my\" runs together."
         },
-        "naturalSpeechIpa": "/ðə kɪd dʒəs pɔrd dʒus ɑn maɪ ˈlæpˌtɑp/",
         "grammar": {
-          "structure": "A declarative clause in the simple past: subject (The kid) + adverb (just) + verb (poured) + object (juice) + target phrase (on my laptop).",
+          "structure": "Main clause: subject (The kid) + time adverb (just) + past verb (poured) + object (juice) + prepositional phrase of goal (on my laptop).",
           "points": [
             {
-              "label": "Pour + substance + on + target",
+              "label": "\"Just\" + past simple",
+              "excerpt": "just poured",
+              "explanation": "American English commonly uses the simple past with \"just\" for a very recent action; \"has just poured\" means the same and is the more British choice."
+            },
+            {
+              "label": "Verb + object + prepositional phrase of goal",
               "excerpt": "poured juice on my laptop",
-              "explanation": "The frame assigns the liquid a path: out of the bottle, onto the laptop. “On” marks the landing surface — compare “poured juice into a glass,” where the path ends inside a container."
+              "explanation": "\"Pour\" needs both the liquid (object) and where it lands (\"on ...\"); \"into\" would suggest a container."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright high-speed train interior light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a two-panel-feel moment in one frame: a juice-soaked laptop on a tray table while its owner turns to address the parent in the next seat."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot inside a train of a young woman explaining with an outstretched hand toward her juice-soaked laptop, a small boy holding an empty juice bottle in the next seat, natural window light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈkɪd dʒəs ˈpɔrd ˈdʒusɑn mə ˈlæpˌtɑp/"
       }
     },
     {
       "id": "07",
       "text": "And then the parent is not even looking.",
       "speaker": "Betty",
-      "ipa": "/ən ðɛn ðə ˈpɛrənt ɪz nɑt ˈivən ˈlʊkɪŋ/",
+      "ipa": "/ən ˈðɛn ðə ˈpɛrənɪz ˈnɑɾ ˈivən ˈlʊkɪn/",
       "image": "rednote/betty-ep71/07.webp",
       "sourcePanels": [
         12
       ],
       "focus": "not even looking",
       "analysis": {
-        "translation": "而那位家长甚至连看都不看一眼。",
+        "translation": "而且家长连看都不看一眼。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — Betty shifts into narration mode here (she is retelling the incident): the grievance widens from the spill to the supervision. “Not even looking” is the key charge — “not even” marks the minimum expected action that was not done. A parent who was not even looking cannot claim the accident was unforeseeable.",
+          "status": "not_american",
+          "explanation": "No — understandable, but \"And then\" wrongly implies a later event and \"the parent\" sounds clinical; Americans would say \"And his mom's not even looking\" or \"And the dad isn't even paying attention.\"",
           "evidence": [
-            "“Not even + -ing” is the standard frame for a failed minimum obligation.",
-            "The present progressive in a retelling (“is not even looking”) puts the listener inside the moment being narrated."
+            "\"And then\" signals sequence, but the parent's inattention is happening at the same time; plain \"And\" fits.",
+            "\"the parent\" is a category word; in speech Americans name the role: \"his mom,\" \"his dad.\"",
+            "\"is not even looking\": the full \"is not\" sounds stiff; \"isn't\" or \"'s not\" is normal.",
+            "\"not even looking\" itself is idiomatic for complaining about inattention."
           ]
         },
         "terms": [
           {
             "term": "not even",
-            "chinese": "甚至连……都不",
-            "ipa": "/nɑt ˈivən/",
-            "originalMeaning": "A scalar minimizer: it picks the smallest, easiest item on the scale (looking!) and says even that did not happen. If the minimum failed, everything above it — supervising, apologizing — failed too.",
+            "chinese": "连……都不",
+            "ipa": "/ˌnɑt ˈivən/",
+            "originalMeaning": "Used to stress that something minimal or expected is not happening; here it highlights that the parent doesn't so much as look.",
             "synonyms": [
               "not so much as",
-              "without even"
+              "not at all"
             ],
             "antonyms": [
-              "not only (the opposite direction)"
+              "at least"
             ],
             "examples": [
-              "She didn’t even look up when the juice spilled.",
-              "He left without even saying goodbye."
+              "He's not even trying to hide it.",
+              "She didn't even say thank you."
             ],
-            "historicalEvolution": "“Even” here is the old adjective meaning “level, equal” worn into a scalar particle: it levels the smallest item with the largest claim."
+            "historicalEvolution": "\"Even\" as an emphatic particle comes from Old English \"efne\" (\"equally, exactly\"); \"not even\" for emphasis is long established."
           },
           {
-            "term": "parent",
-            "chinese": "家长；父母（一方）",
-            "ipa": "/ˈpɛrənt/",
-            "originalMeaning": "The responsible adult — used here instead of “mother” because the role, not the person, is the charge: the parent qua supervisor. American English uses “the parent” in exactly this institutional way (schools, trains, liability).",
+            "term": "look",
+            "chinese": "看着；留意",
+            "ipa": "/lʊk/",
+            "originalMeaning": "To direct one's eyes at something; in the progressive without an object, it means paying attention to what is going on, as the parent is not.",
             "synonyms": [
-              "the mom (the informal identification)"
+              "pay attention",
+              "watch"
             ],
             "antonyms": [
-              "the kid (the other party)"
+              "ignore",
+              "look away"
             ],
             "examples": [
-              "The parent is not even looking at her own child.",
-              "Parents are responsible for their kids on the train."
+              "I turned around for one second, and when I wasn't looking, the dog ate my sandwich.",
+              "Nobody was looking, so he grabbed an extra cookie."
             ],
-            "historicalEvolution": "From Latin parens, “the one who brings forth” — the word has always named the role before the person."
+            "historicalEvolution": "From Old English \"lōcian\" (\"to look, see\"); the sense of paying attention follows naturally from it."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ənd ðɛn ðə ˈpɛrənt ɪz nɑt ˈivən ˈlʊkɪŋ/",
-          "fastIpa": "/ən ðɛn ðə ˈpɛrənt ɪz nɑt ˈivən ˈlʊkɪŋ/",
-          "carefulSpeakerGuide": "and THEN / the PAR-ent / is NOT EV-en LOOK-ing",
+          "slowIpa": "/ænd ˈðɛn ðə ˈpɛrənt ɪz ˈnɑt ˈivən ˈlʊkɪŋ/",
+          "fastIpa": "/ən ˈðɛn ðə ˈpɛrənɪz ˈnɑɾ ˈivən ˈlʊkɪn/",
+          "carefulSpeakerGuide": "and THEN / the PAR-ent is NOT E-ven LOOK-ing",
           "fastSpeechFeatures": [
-            "“And then” compresses to /ən ðɛn/ as the narration rolls; the charge words “not even looking” stay full."
+            "\"And\": weak /ən/ with the /d/ dropped.",
+            "\"parent is\": the /t/ after /n/ drops before the vowel, \"PAIR-uh-niz.\"",
+            "\"not even\": the /t/ flaps, \"nah-DEE-vun.\"",
+            "\"looking\": the ending is /ɪn/ in relaxed speech."
           ],
-          "intonationAndChunking": "and THEN the PAR-ent is NOT EV-en LOOK-ing ↘ — the fall lands on the failed minimum, “looking.”",
-          "keyDifference": "Careful delivery separates the narrative frame; fluent delivery shrinks “and then” to a hinge and lets “not even looking” carry the indictment."
+          "intonationAndChunking": "And THEN / the PARent is NOT EVen LOOKing ↘ — focus on \"not even,\" with a final fall on \"looking.\"",
+          "keyDifference": "Carefully, \"parent is not\" has a clear /t/ in each word; fluently it runs as \"PAIR-uh-niz NAH-dee-vun.\""
         },
-        "naturalSpeechIpa": "/ən ðɛn ðə ˈpɛrənt ɪz nɑt ˈivən ˈlʊkɪŋ/",
         "grammar": {
-          "structure": "A declarative clause in the present progressive (narrative present): subject (the parent) + is + not even + looking.",
+          "structure": "Discourse marker (And then) + main clause: subject (the parent) + present progressive in the negative (is not ... looking) with the focus particle (even).",
           "points": [
             {
-              "label": "Not even before the -ing form",
+              "label": "Present progressive for an ongoing action",
               "excerpt": "is not even looking",
-              "explanation": "“Even” inserts between the auxiliary and the main verb, after the negator: is not even looking. The position matters — “is even not looking” is impossible — because “even” scopes over the verb phrase it precedes."
+              "explanation": "The progressive shows the inattention is happening right now, as she speaks; \"doesn't look\" would describe a habit."
+            },
+            {
+              "label": "Focus particle \"even\"",
+              "excerpt": "not even",
+              "explanation": "\"Even\" after \"not\" marks the least one would expect; placed before \"looking,\" it stresses that the parent doesn't do even that."
+            },
+            {
+              "label": "Discourse marker",
+              "excerpt": "And then",
+              "explanation": "\"And then\" normally adds the next event in a sequence; here, for a simultaneous situation, plain \"And\" would be the better connector."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright high-speed train interior light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman in a train seat stares down at her phone, oblivious, while juice drips from the neighboring tray table."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot on a train of a mother absorbed in her phone with headphones in, while her small son beside her holds an empty juice bottle and a woman across the aisle holds a dripping laptop, natural window light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ən ˈðɛn ðə ˈpɛrənɪz ˈnɑɾ ˈivən ˈlʊkɪn/"
       }
     },
     {
       "id": "08",
       "text": "Could you please do something?",
       "speaker": "Betty",
-      "ipa": "/kədʒə pliz du ˈsʌmθɪŋ/",
+      "ipa": "/kʊdʒə ˈpliz ˈdu ˈsʌmθɪŋ/",
       "image": "rednote/betty-ep71/08.webp",
       "sourcePanels": [
         13
       ],
       "focus": "do something",
       "analysis": {
-        "translation": "你能不能做点什么？",
+        "translation": "你能不能管一管啊？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the appeal to the responsible adult, in the polite request form (“Could you please…?”) wrapped around a deliberately vague demand (“do something”). The vagueness is the point: any action — apologize, help wipe, discipline the child — would satisfy it, and none is forthcoming.",
+          "status": "shared",
+          "explanation": "Yes — natural in American and other English; the polite request frame with a strained tone is a common way to show controlled anger.",
           "evidence": [
-            "“Could you please + verb?” is the standard polite-but-firm request.",
-            "“Do something” as a demand means “act, in any way” — its openness is a measure of desperation."
+            "\"Could you please\" is the standard polite request; with stress on \"please\" it sounds exasperated.",
+            "\"do something\" means \"take action to deal with this,\" a very common complaint."
           ]
         },
         "terms": [
           {
             "term": "do something",
-            "chinese": "做点什么；采取点行动",
-            "ipa": "/du ˈsʌmθɪŋ/",
-            "originalMeaning": "To take some action — unspecified. Said to the person responsible, it is both a request and an accusation: the doing is their job, and its absence is the problem. Compare the parent’s world, where nothing needs doing because nothing is wrong.",
+            "chinese": "管一管；想想办法",
+            "ipa": "/ˈdu ˌsʌmθɪŋ/",
+            "originalMeaning": "To take action to fix or stop a problem; here she wants the parent to deal with the child and the mess.",
             "synonyms": [
               "take action",
               "step in",
-              "help out"
+              "deal with it"
             ],
             "antonyms": [
-              "do nothing",
-              "sit there"
+              "stand by",
+              "do nothing"
             ],
             "examples": [
-              "Could you please do something about your kid?",
-              "The laptop is smoking — do something!"
+              "The faucet's been leaking for a week — can you please do something?",
+              "Somebody needs to do something about the parking situation."
             ],
-            "historicalEvolution": "The indefinite “something” doing duty for “anything at all” is an old conversational pattern; the plea sense is modern and universal."
+            "historicalEvolution": "A natural combination of \"do\" (Old English \"dōn\") and \"something\"; its use as a plea for action is long-standing."
+          },
+          {
+            "term": "Could you please...?",
+            "chinese": "能不能请你……？",
+            "ipa": "/ˈkʊd ju ˈpliz/",
+            "originalMeaning": "A polite request frame; with sharp stress it can signal impatience, as here.",
+            "synonyms": [
+              "Would you please...?",
+              "Can you...?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Could you please turn the music down a little?",
+              "Could you please send me the file again?"
+            ],
+            "historicalEvolution": "\"Could\" (past form of \"can\") came to be used for polite present requests in early modern English; \"please\" is short for \"if you please.\""
           }
         ],
         "pronunciation": {
-          "slowIpa": "/kʊd ju pliz du ˈsʌmθɪŋ/",
-          "fastIpa": "/kədʒə pliz du ˈsʌmθɪŋ/",
-          "carefulSpeakerGuide": "COULD you PLEASE / DO SOME-thing",
+          "slowIpa": "/kʊd ju ˈpliz ˈdu ˈsʌmθɪŋ/",
+          "fastIpa": "/kʊdʒə ˈpliz ˈdu ˈsʌmθɪŋ/",
+          "carefulSpeakerGuide": "could you PLEASE / DO SOME-thing",
           "fastSpeechFeatures": [
-            "“Could you” palatalizes to /kədʒə/ — even an angry request keeps the polite machinery in fluent speech."
+            "\"Could you\": /d/ + /j/ merges into /dʒ/, \"cuh-juh.\"",
+            "\"please\": long, stressed vowel carrying the impatience.",
+            "\"something\": the /θ/ is kept, often with a light /ɪŋ/ or /ɪn/ ending."
           ],
-          "intonationAndChunking": "COULD you PLEASE do SOME-thing ↗ — the request rises, but the stress on “something” makes it a demand.",
-          "keyDifference": "Careful delivery separates “could you please do”; fluent delivery fuses the politeness formula and lands on “do something,” the actual content."
+          "intonationAndChunking": "Could you PLEASE / DO something? ↘ — a fall rather than a rise shows annoyance; focus on \"please\" and \"do.\"",
+          "keyDifference": "Carefully, \"could you\" keeps /d/ and /j/ apart; fluently it becomes \"cuh-juh,\" and stress on \"please\" turns the request into a demand."
         },
-        "naturalSpeechIpa": "/kədʒə pliz du ˈsʌmθɪŋ/",
         "grammar": {
-          "structure": "An interrogative request: Could (modal) + you (subject) + please (politeness marker) + do something (verb phrase).",
+          "structure": "Yes/no question used as a request: modal (Could) + subject (you) + politeness marker (please) + verb phrase (do something).",
           "points": [
             {
-              "label": "Please inside the request",
-              "excerpt": "Could you please do",
-              "explanation": "“Please” sits between the subject and the verb in could-requests — the polite position. Moving it to the end (“do something, please”) sounds more pleading or more sarcastic, depending on tone."
+              "label": "Modal question as a request",
+              "excerpt": "Could you please",
+              "explanation": "\"Could you\" asks about ability in form but functions as a polite request; \"please\" between subject and verb is the normal position."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright high-speed train interior light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a passenger gestures with open hands toward the parent in the next seat, pleading with her to do something about the spilled juice."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot on a train of a young woman leaning toward a parent who is scrolling on a phone, gesturing at her juice-soaked laptop with a strained expression, natural window light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kʊdʒə ˈpliz ˈdu ˈsʌmθɪŋ/"
       }
     },
     {
       "id": "09",
       "text": "He's just a kid.",
       "speaker": "家长",
-      "ipa": "/hiz dʒʌs ə kɪd/",
+      "ipa": "/hiz ˈdʒʌstə ˈkɪd/",
       "image": "rednote/betty-ep71/09.webp",
       "sourcePanels": [
         14
       ],
       "focus": "just a kid",
       "analysis": {
-        "translation": "他只是个孩子。",
+        "translation": "他还只是个孩子。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the most famous parental defense in American English: “He’s just a kid” asks for the child to be judged by a child’s standard, and quietly asks for the parent to be judged by none. The minimizer “just” does all the work — the same word Betty used for her timeline (“just poured”), now used against her.",
+          "status": "shared",
+          "explanation": "Yes — a natural, very common excuse in American and other English for a child's behavior.",
           "evidence": [
-            "“He’s just a kid” is a fixed formula in American disputes about children’s behavior.",
-            "“Just” shrinks the subject’s responsibility to the minimum the category allows."
+            "\"just a kid\": \"just\" means \"only,\" downplaying responsibility.",
+            "\"He's just a kid\" is a set excuse phrase; \"He's only a child\" is a more formal version."
           ]
         },
         "terms": [
           {
             "term": "just a kid",
-            "chinese": "只是个孩子而已",
-            "ipa": "/dʒʌst ə kɪd/",
-            "originalMeaning": "A defense by category: children spill things; therefore this spill is weather, not negligence. The phrase is true and incomplete at the same time — which is why it infuriates victims: it answers the child’s blame and ignores the parent’s.",
+            "chinese": "只是个孩子",
+            "ipa": "/ˌdʒʌst ə ˈkɪd/",
+            "originalMeaning": "Only a child, so not fully responsible; used to excuse behavior, as the parent does here.",
             "synonyms": [
               "only a child",
-              "just a child"
+              "too young to know better"
             ],
             "antonyms": [
-              "a grown adult (who should know better)"
+              "old enough to know better"
             ],
             "examples": [
-              "Don’t be mad — he’s just a kid.",
-              "She’s just a kid; she didn’t mean it."
+              "Go easy on him — he's just a kid.",
+              "I was just a kid when we moved to Texas."
             ],
-            "historicalEvolution": "The minimizing “just” (Latin justus worn into “merely”) met the goat-turned-child “kid” in modern American speech, where the formula became a cultural fixture."
+            "historicalEvolution": "\"Just\" in the sense \"only, merely\" developed in the 17th century; combined with \"kid\" (slang for child since the 16th century), it is a familiar modern phrase."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/hiz dʒʌst ə kɪd/",
-          "fastIpa": "/hiz dʒʌs ə kɪd/",
-          "carefulSpeakerGuide": "HE'S JUST / a KID",
+          "slowIpa": "/hiz ˈdʒʌst ə ˈkɪd/",
+          "fastIpa": "/hiz ˈdʒʌstə ˈkɪd/",
+          "carefulSpeakerGuide": "he's JUST a KID",
           "fastSpeechFeatures": [
-            "“Just” clips to /dʒʌs/ — the defense is tossed off as obvious."
+            "\"just a\": the /t/ links into the weak \"a\" /ə/, \"JUS-tuh.\"",
+            "\"kid\": the final /d/ is often unreleased."
           ],
-          "intonationAndChunking": "HE'S JUST a KID ↘ — a settling fall: the category is supposed to end the discussion.",
-          "keyDifference": "Careful delivery gives “just a kid” full weight; fluent delivery clips it into the throwaway the parent intends it to be."
+          "intonationAndChunking": "He's JUST a KID ↘ — focus on \"just\" and \"kid\"; a dismissive fall.",
+          "keyDifference": "Carefully, \"just\" and \"a\" are separate; fluently they merge as \"JUS-tuh.\""
         },
-        "naturalSpeechIpa": "/hiz dʒʌs ə kɪd/",
         "grammar": {
-          "structure": "A declarative clause: subject (He) + contracted copula (’s) + minimizer (just) + noun-phrase complement (a kid).",
+          "structure": "Main clause: subject + contracted verb (He's) + focus adverb (just) + noun phrase complement (a kid).",
           "points": [
             {
-              "label": "Just before a noun phrase",
+              "label": "Focus adverb \"just\" (= only)",
               "excerpt": "just a kid",
-              "explanation": "Before a noun phrase, “just” means “merely, only” — the same minimizing job it did in EP.61’s “just a little dirt.” Both parents and offenders reach for it when a category should excuse an act."
+              "explanation": "\"Just\" here means \"only, merely,\" minimizing the child's responsibility; it is a different use from the time adverb \"just\" (\"just poured\")."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright high-speed train interior light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a mother shrugs beside her child in a train seat, palms half-raised in the universal he-is-just-a-kid defense."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot on a train of a parent glancing up from a phone with a dismissive shrug, an arm around a small boy, while a frustrated woman holds a dripping laptop across from them, natural daylight; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hiz ˈdʒʌstə ˈkɪd/"
       }
     },
     {
       "id": "10",
       "text": "Kids do that.",
       "speaker": "家长",
-      "ipa": "/kɪdz du ðæt/",
+      "ipa": "/ˈkɪdz ˈdu ðæt/",
       "image": "rednote/betty-ep71/10.webp",
       "sourcePanels": [
         14
       ],
       "focus": "do that",
       "analysis": {
-        "translation": "孩子都这样。",
+        "translation": "小孩子都这样。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the defense generalized: not just this kid, but kids as a class “do that.” The simple present makes it a law of nature — spills are what kids are for — and a law of nature has no defendant. The caption runs it straight after “He’s just a kid” in one state (with a lower-case k, the caption style); the two sentences are carded separately.",
+          "status": "shared",
+          "explanation": "Yes — natural, everyday English everywhere; a generic statement used as an excuse, close to the idiom \"Kids will be kids.\"",
           "evidence": [
-            "“Kids do that” is the standard generalization move in American parenting disputes.",
-            "The habitual simple present (“do”) presents the behavior as a permanent trait of the category."
+            "\"Kids\": a bare plural for a generic statement about all children.",
+            "\"do that\": \"do\" + \"that\" stands in for the specific action (spilling), avoiding repetition."
           ]
         },
         "terms": [
           {
-            "term": "kids do that",
-            "chinese": "孩子都这样；小孩嘛，就会干这种事",
-            "ipa": "/kɪdz du ðæt/",
-            "originalMeaning": "A claim about the category, not the child: spilling is in the nature of kids, so no one is at fault. As rhetoric it is airtight and useless — it explains everything and obligates nobody.",
+            "term": "do that",
+            "chinese": "就会这样；会干这种事",
+            "ipa": "/ˈdu ˈðæt/",
+            "originalMeaning": "A pro-form that refers back to an action just mentioned or seen; here it means \"spill things\" and normalizes the behavior.",
             "synonyms": [
-              "that’s what kids do",
-              "boys will be boys (the notorious cousin)"
+              "act like that",
+              "do things like that"
             ],
-            "antonyms": [
-              "my kid would never (the opposite claim)"
-            ],
+            "antonyms": [],
             "examples": [
-              "They break things, they spill things — kids do that.",
-              "Don’t take it personally; kids do that at this age."
+              "Cats do that — they knock stuff off tables for fun.",
+              "Don't worry about the noise; old houses do that."
             ],
-            "historicalEvolution": "The generic simple present for category behavior is as old as proverbs; this exact shrug-formula is a modern American parenting staple."
+            "historicalEvolution": "\"Do\" as a substitute verb for an earlier verb phrase has been part of English since Old English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/kɪdz du ðæt/",
-          "fastIpa": "/kɪdz du ðæt/",
-          "carefulSpeakerGuide": "KIDS / do THAT",
+          "slowIpa": "/ˈkɪdz ˈdu ˈðæt/",
+          "fastIpa": "/ˈkɪdz ˈdu ðæt/",
+          "carefulSpeakerGuide": "KIDS DO THAT",
           "fastSpeechFeatures": [
-            "Three beats, evenly dropped — the proverb rhythm."
+            "\"Kids\": the /dz/ cluster stays voiced before /d/.",
+            "\"that\": unstressed and its /t/ unreleased at the end."
           ],
-          "intonationAndChunking": "KIDS do THAT ↘ — the fall lands on “that,” the unspeakable category of kid behavior.",
-          "keyDifference": "Careful and fluent delivery coincide; proverbs are pronounced whole."
+          "intonationAndChunking": "KIDS DO that ↘ — the stress on \"do\" asserts it is normal; \"that\" is old information.",
+          "keyDifference": "Carefully, all three words get equal weight; fluently \"that\" is light and the fall comes on \"do.\""
         },
-        "naturalSpeechIpa": "/kɪdz du ðæt/",
         "grammar": {
-          "structure": "A declarative clause in the habitual simple present: subject (Kids, generic plural) + verb (do) + demonstrative object (that).",
+          "structure": "Main clause: generic plural subject (Kids) + simple-present verb (do) + demonstrative object (that).",
           "points": [
             {
-              "label": "Generic plural + simple present",
+              "label": "Simple present for general truths",
               "excerpt": "Kids do that",
-              "explanation": "Bare plural “kids” refers to the whole category, and the simple present states its timeless habit. Changing to “the kid did that” would return the sentence to one child and one act — and to the realm of blame."
+              "explanation": "The simple present with a bare plural states what is generally true of a group, turning the incident into normal behavior."
+            },
+            {
+              "label": "\"Do\" + demonstrative as a pro-form",
+              "excerpt": "do that",
+              "explanation": "\"Do that\" replaces the full verb phrase (\"spill juice\"), which is understood from context."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright high-speed train interior light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a child stands in a train aisle in the distance while his mother shrugs in the foreground seat, the spilled juice between them."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot on a train of a relaxed parent waving one hand dismissively without looking up from a phone, a small boy kicking his legs beside her, a woman across the aisle holding a wet laptop, natural window light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈkɪdz ˈdu ðæt/"
       }
     },
     {
       "id": "11",
       "text": "You do not have to be so dramatic.",
       "speaker": "家长",
-      "ipa": "/ju doʊnt hæv tə bi soʊ drəˈmætɪk/",
+      "ipa": "/jə ˈdu nɑʔ ˈhæftə bi ˈsoʊ drəˈmæɾɪk/",
       "image": "rednote/betty-ep71/11.webp",
       "sourcePanels": [
         15
       ],
       "focus": "so dramatic",
       "analysis": {
-        "translation": "你没必要这么小题大做。",
+        "translation": "你没必要这么夸张吧。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the counter-accusation in its standard form: the victim’s reaction is reclassified as performance. “Dramatic” is the key word — it claims her anger is acting, not feeling. The caption uses the full “do not,” and Betty presents the line as the parent’s attitude quoted in her retelling; the uncontracted form fits its courtroom coldness.",
+          "status": "shared",
+          "explanation": "Yes — natural, though in speech Americans would contract it: \"You don't have to be so dramatic.\" \"Dramatic\" meaning overreacting is very common in American casual speech.",
           "evidence": [
-            "“You don’t have to be so dramatic” is a fixed American put-down in arguments.",
-            "“So + adjective” measures the reaction as excessive — the same “so” as in “so gross,” now aimed at a person."
+            "\"so dramatic\": \"dramatic\" for someone who overreacts is an everyday American put-down.",
+            "\"do not have to\" means \"there's no need,\" not \"you mustn't.\"",
+            "The full \"do not\" sounds stiff or pointed; \"don't\" is the default spoken form."
           ]
         },
         "terms": [
           {
             "term": "dramatic",
-            "chinese": "夸张的；小题大做的；戏剧化的",
-            "ipa": "/drəˈmætɪk/",
-            "originalMeaning": "In the insult sense: behaving as if in a play — emotions enlarged for an audience. Calling a reaction “dramatic” denies its sincerity, which is why it stings more than “loud” or “angry” would. (The neutral sense — a dramatic improvement, a dramatic view — is positive or factual.)",
+            "chinese": "夸张；小题大做",
+            "ipa": "/drəˈmæɾɪk/",
+            "originalMeaning": "Of a person: reacting with exaggerated emotion; used dismissively, as the parent does here. The literal sense is \"related to drama or the theater.\"",
             "synonyms": [
               "over the top",
-              "melodramatic",
-              "theatrical"
+              "overreacting",
+              "melodramatic"
             ],
             "antonyms": [
               "calm",
-              "measured",
-              "low-key"
+              "low-key",
+              "reasonable"
             ],
             "examples": [
-              "You do not have to be so dramatic — it’s one spilled drink.",
-              "Don’t be dramatic; the scratch is tiny."
+              "Stop being so dramatic — it's just a paper cut.",
+              "He's a little dramatic when he doesn't get his way."
             ],
-            "historicalEvolution": "From Greek drama, “action, a play” — the insult sense (“behaving for effect”) is a 20th-century conversational development."
+            "historicalEvolution": "From Late Latin \"dramaticus\" and Greek \"drama\" (\"action, play\"); the sense \"exaggerated, theatrical\" in behavior developed later, and the dismissive \"so dramatic\" is common in modern colloquial speech."
           },
           {
-            "term": "have to",
-            "chinese": "必须；不得不（这里是「没必要」）",
-            "ipa": "/hæv tu/",
-            "originalMeaning": "In the negative — “you do not have to” — it removes an obligation: there is no need. The parent uses it as a command in disguise: not “you needn’t” as information, but “stop” as instruction.",
+            "term": "don't have to",
+            "chinese": "不必；没必要",
+            "ipa": "/ˈdoʊnt ˈhæf tə/",
+            "originalMeaning": "There is no need or obligation to; here it tells her to tone it down. Not the same as \"mustn't\" (a prohibition).",
             "synonyms": [
-              "need to (the positive twin)",
-              "must (stronger)"
+              "there's no need to",
+              "needn't"
             ],
             "antonyms": [
-              "must not (a prohibition — different meaning!)"
+              "have to",
+              "must"
             ],
             "examples": [
-              "You don’t have to shout; I can hear you.",
-              "You have to book the train in advance."
+              "You don't have to bring anything — we've got plenty of food.",
+              "We don't have to decide tonight."
             ],
-            "historicalEvolution": "“Have to” grew from possession (“have a thing to do”) into obligation in Middle English — one of English’s two great necessity verbs, beside “must.”"
+            "historicalEvolution": "\"Have to\" expressing obligation developed in Middle English from \"have\" + infinitive; the negative \"don't have to\" became the standard way to deny obligation."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ju du nɑt hæv tu bi soʊ drəˈmætɪk/",
-          "fastIpa": "/ju doʊnt hæv tə bi soʊ drəˈmætɪk/",
-          "carefulSpeakerGuide": "you do NOT HAVE to / be SO dra-MAT-ic",
+          "slowIpa": "/ju ˈdu ˈnɑt ˈhæv tə bi ˈsoʊ drəˈmæɾɪk/",
+          "fastIpa": "/jə ˈdu nɑʔ ˈhæftə bi ˈsoʊ drəˈmæɾɪk/",
+          "carefulSpeakerGuide": "you do NOT HAVE to be / SO dra-MAT-ic",
           "fastSpeechFeatures": [
-            "Fluent delivery contracts “do not” to “don’t” and reduces “have to” toward /hæftə/ — the caption’s full forms are the careful, quoted version."
+            "\"have to\": /v/ devoices before /t/, giving \"HAF-tuh\" /ˈhæftə/.",
+            "\"not\": the /t/ becomes a glottal stop before /h/.",
+            "\"dramatic\": the /t/ flaps, \"druh-MAD-ik.\""
           ],
-          "intonationAndChunking": "you do NOT HAVE to be SO dra-MAT-ic ↘ — the fall lands on “dramatic,” the reclassification itself.",
-          "keyDifference": "Careful delivery (the caption’s) keeps “do not have to” expanded, like a quotation read aloud; fluent delivery contracts it into the everyday put-down."
+          "intonationAndChunking": "You do NOT HAVE to be / SO draMATic ↘ — focus on \"so dramatic,\" with a condescending fall.",
+          "keyDifference": "Carefully, \"have to\" is /hæv tu/ and \"dramatic\" has a clear /t/; fluently they become \"HAF-tuh\" and \"druh-MAD-ik.\""
         },
-        "naturalSpeechIpa": "/ju doʊnt hæv tə bi soʊ drəˈmætɪk/",
         "grammar": {
-          "structure": "A negative declarative clause: subject (You) + do not (negated auxiliary) + have to (semi-modal) + be + degree phrase (so dramatic).",
+          "structure": "Main clause: subject (You) + negative semi-modal (do not have to) + infinitive (be) + intensifier + adjective (so dramatic).",
           "points": [
             {
-              "label": "Do not have to ≠ must not",
-              "excerpt": "do not have to be",
-              "explanation": "“You don’t have to be so dramatic” removes a necessity (no need to be); “You must not be so dramatic” would forbid it. Learners routinely swap them — this sentence is the “no need” member of the pair."
+              "label": "\"Don't have to\" (lack of obligation)",
+              "excerpt": "do not have to",
+              "explanation": "The negative of \"have to\" says something is unnecessary; \"must not\" would forbid it, which is a different meaning."
+            },
+            {
+              "label": "\"So\" + adjective",
+              "excerpt": "so dramatic",
+              "explanation": "\"So\" intensifies the adjective and implies \"this much\"; it is used without a following \"that\" clause in conversation."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright high-speed train interior light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a mother looks sideways at the complaining passenger with cool dismissal, phone in hand, unimpressed by the fuss."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot on a train of a parent rolling her eyes and holding up a hand to a visibly upset young woman clutching a wet laptop, a child between them, natural window light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jə ˈdu nɑʔ ˈhæftə bi ˈsoʊ drəˈmæɾɪk/"
       }
     },
     {
       "id": "12",
       "text": "She just blamed me.",
       "speaker": "Betty",
-      "ipa": "/ʃi dʒəs bleɪmd mi/",
+      "ipa": "/ʃi dʒəs ˈbleɪmd ˈmi/",
       "image": "rednote/betty-ep71/12.webp",
       "sourcePanels": [
         16
       ],
       "focus": "blamed me",
       "analysis": {
-        "translation": "她反倒还怪起我来了。",
+        "translation": "她居然还怪我。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — the retelling’s summary of the injustice: the one person with no fault in the scene (Betty) received the blame. “Blame” is the exact verb for assigning fault, and the past tense files the parent’s move as a completed outrage.",
+          "explanation": "Yes — natural American speech; \"just\" with the simple past for something that happened seconds ago is the typical American pattern (British often \"She's just blamed me\").",
           "evidence": [
-            "“Blame someone” is the standard frame for assigning fault — no preposition needed before the person.",
-            "“Just” here marks the act as the latest, crowning item in a list of wrongs."
+            "\"just blamed\": \"just\" + simple past is the usual American way to report an event that just happened.",
+            "\"blamed me\": stressing \"me\" conveys outrage that the blame landed on the victim.",
+            "Said aside to the camera, it works like a disbelieving comment."
           ]
         },
         "terms": [
           {
-            "term": "blame",
-            "chinese": "责怪；归咎于",
-            "ipa": "/bleɪm/",
-            "originalMeaning": "To hold someone responsible for something bad. “Blame” takes the person directly (“blame me”), the fault with “for” (“blame me for the spill”), or the fault as subject (“blame the juice”). The parent’s genius was reversing the direction of the verb.",
+            "term": "blame someone",
+            "chinese": "怪某人；把责任推给某人",
+            "ipa": "/ˈbleɪm ˌsʌmwʌn/",
+            "originalMeaning": "To say or feel that someone is responsible for something bad; here the parent shifts responsibility to her.",
             "synonyms": [
-              "fault",
+              "point the finger at",
+              "hold responsible",
               "pin it on"
             ],
             "antonyms": [
-              "praise",
-              "thank"
+              "take responsibility",
+              "apologize to"
             ],
             "examples": [
-              "She just blamed me for her kid’s mess.",
-              "Don’t blame the train for your late start."
+              "Don't blame me — I wasn't even home.",
+              "He always blames the weather for his bad golf."
             ],
-            "historicalEvolution": "From Old French blasmer, ultimately Greek blasphemein, “to speak ill of” — blame began as bad words about someone and became the assignment of fault."
+            "historicalEvolution": "From Old French \"blasmer,\" from Late Latin \"blasphemare\" (\"to reproach\"), the same root as \"blaspheme\"; in English since about 1200."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ʃi dʒʌst bleɪmd mi/",
-          "fastIpa": "/ʃi dʒəs bleɪmd mi/",
-          "carefulSpeakerGuide": "she JUST / BLAMED me",
+          "slowIpa": "/ʃi ˈdʒʌst ˈbleɪmd ˈmi/",
+          "fastIpa": "/ʃi dʒəs ˈbleɪmd ˈmi/",
+          "carefulSpeakerGuide": "she JUST BLAMED / ME",
           "fastSpeechFeatures": [
-            "“Just” clips to /dʒəs/; “blamed me” is delivered as one indignant unit."
+            "\"just blamed\": the /t/ drops before /b/ and the vowel weakens, \"jus.\"",
+            "\"blamed me\": the /d/ is barely released before /m/."
           ],
-          "intonationAndChunking": "she JUST BLAMED me ↘ — the fall lands on “me,” the wrong target.",
-          "keyDifference": "Careful delivery separates the three beats; fluent delivery clips “just” and lets the reversed blame land harder."
+          "intonationAndChunking": "She just BLAMED ME ↘ — the strongest stress on \"me,\" in disbelief.",
+          "keyDifference": "Carefully, \"just\" has a full vowel and /t/; fluently it is a quick \"jus,\" and the weight shifts to \"blamed me.\""
         },
-        "naturalSpeechIpa": "/ʃi dʒəs bleɪmd mi/",
         "grammar": {
-          "structure": "A declarative clause in the simple past: subject (She) + adverb (just) + verb (blamed) + object (me).",
+          "structure": "Main clause: subject (She) + time adverb (just) + past verb (blamed) + object (me).",
           "points": [
             {
-              "label": "Blame + person",
-              "excerpt": "blamed me",
-              "explanation": "“Blame” takes the blamed person as its direct object with no preposition. The common learner pattern “blame on me” is wrong in this frame — “on” appears only in the different construction “put the blame on me.”"
+              "label": "\"Just\" + past simple",
+              "excerpt": "just blamed",
+              "explanation": "\"Just\" marks a moment ago; American English uses the simple past here where British English often prefers the present perfect."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright high-speed train interior light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a passenger clenches her fist over a juice-stained tray table, recounting the injustice of being blamed for the spill."
+        "imagePrompt": "Photorealistic 16:9 photo, medium close-up on a train of a young woman turning toward the window in disbelief, holding a dead, juice-stained laptop, a parent and child blurred in the next seat, natural daylight; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʃi dʒəs ˈbleɪmd ˈmi/"
       }
     },
     {
       "id": "13",
       "text": "I'm done.",
       "speaker": "Betty",
-      "ipa": "/aɪm dʌn/",
+      "ipa": "/ɑm ˈdʌn/",
       "image": "rednote/betty-ep71/13.webp",
       "sourcePanels": [
         17
@@ -878,64 +957,63 @@
       "analysis": {
         "translation": "我受够了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — “I’m done” is the standard American declaration of exhausted tolerance: not “I have finished a task” but “my patience is finished.” Context decides between the two readings; a clenched fist over a dead laptop leaves no doubt.",
+          "status": "shared",
+          "explanation": "Yes — a very common, natural way in American and other English to say you are fed up and finished with a situation.",
           "evidence": [
-            "“I’m done” as “I’ve had enough” is everyday American speech (“I’m done with this day”).",
-            "The fuller version arrives in the next beat (“I am absolutely done”), confirming the tolerance reading."
+            "\"I'm done\": \"done\" means \"finished with, unwilling to continue,\" not just \"completed.\"",
+            "Close equivalents: \"I've had it\" and \"I'm over it.\""
           ]
         },
         "terms": [
           {
-            "term": "I'm done",
-            "chinese": "我受够了；我不干了",
-            "ipa": "/aɪm dʌn/",
-            "originalMeaning": "I have reached the end of my willingness. “Done” began as the participle of finishing work; the emotional sense declares the speaker herself finished — cooked, spent, out of patience. It can be quiet (a decision) or loud (an explosion); the next line decides which.",
+            "term": "be done",
+            "chinese": "受够了；不想再管了",
+            "ipa": "/bi ˈdʌn/",
+            "originalMeaning": "To be completely fed up with something or someone and unwilling to continue; here she gives up on the situation. Literally, to have finished.",
             "synonyms": [
-              "I’ve had it",
-              "I’m fed up",
-              "that’s it for me"
+              "have had it",
+              "be fed up",
+              "be over it"
             ],
             "antonyms": [
-              "I’m in",
-              "keep going"
+              "be willing to keep going"
             ],
             "examples": [
-              "The parent blamed me and I was just done.",
-              "Three delays in one day — I’m done."
+              "Three hours on hold? I'm done.",
+              "She was done with his excuses and moved out."
             ],
-            "historicalEvolution": "“Done” is the old past participle of “do” (Old English don); the “had enough” sense is a 20th-century American conversational staple."
+            "historicalEvolution": "\"Done\" (past participle of \"do\") has long meant \"finished\"; the emotional sense \"fed up, through with it\" is a modern colloquial extension."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm dʌn/",
-          "fastIpa": "/aɪm dʌn/",
-          "carefulSpeakerGuide": "I'M DONE",
+          "slowIpa": "/aɪm ˈdʌn/",
+          "fastIpa": "/ɑm ˈdʌn/",
+          "carefulSpeakerGuide": "i'm DONE",
           "fastSpeechFeatures": [
-            "Two beats, dropped like a gavel — the first of a two-line crescendo."
+            "\"I'm\": often reduced to /ɑm/ or /əm/ in fast speech."
           ],
-          "intonationAndChunking": "I'M DONE ↘ — a hard, short fall: the patience gauge hits empty.",
-          "keyDifference": "Careful and fluent delivery are identical; declarations this short are not reduced."
+          "intonationAndChunking": "I'm DONE ↘ — a firm, low fall on \"done,\" the focus.",
+          "keyDifference": "Carefully, \"I'm\" is /aɪm/; fluently the diphthong flattens to /ɑm/ and all the weight lands on \"done.\""
         },
-        "naturalSpeechIpa": "/aɪm dʌn/",
         "grammar": {
-          "structure": "A minimal declarative clause: subject (I) + contracted copula (’m) + adjective complement (done).",
+          "structure": "Main clause: subject + contracted verb (I'm) + participial adjective complement (done).",
           "points": [
             {
-              "label": "Done as a state adjective",
+              "label": "Participial adjective after \"be\"",
               "excerpt": "I'm done",
-              "explanation": "“Done” after “be” describes the speaker’s state, not an action: she is not doing anything — she is finished. The same frame gives “I’m done with him” (relationship over) and “the laptop is done for” (destroyed)."
+              "explanation": "\"Done\" works as an adjective meaning \"finished with it\"; \"I've done\" would be a verb form and would not carry this meaning."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright high-speed train interior light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a passenger sits back from a dead, juice-stained laptop with an expression of total fed-up finality."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot on a train of a young woman closing a ruined laptop and shoving it into her bag with a tight-lipped, exhausted expression, the parent in the next seat on a phone, natural window light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɑm ˈdʌn/"
       }
     },
     {
       "id": "14",
       "text": "I am absolutely done.",
       "speaker": "Betty",
-      "ipa": "/aɪ æm ˌæbsəˈlutli dʌn/",
+      "ipa": "/aɪ ˈæm ˌæbsəˈluʔli ˈdʌn/",
       "image": "rednote/betty-ep71/14.webp",
       "sourcePanels": [
         18
@@ -944,58 +1022,63 @@
       "analysis": {
         "translation": "我彻底受够了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the crescendo, engineered in grammar: the contraction expands (“I am,” not “I’m”) and the intensifier “absolutely” removes all remaining doubt. The caption runs this line to the end of the video — there is no recap card — so the series’ last word on the parent is a doubled, formalized “done.”",
+          "status": "shared",
+          "explanation": "Yes — natural; here the uncontracted \"I am\" plus \"absolutely\" escalates the previous \"I'm done,\" a common pattern in emphatic American speech.",
           "evidence": [
-            "Expanding a contraction plus adding “absolutely” is the standard two-step intensification in American arguments.",
-            "“Absolutely” before an adjective of completion means “completely, without remainder.”"
+            "\"absolutely done\": \"absolutely\" intensifies a complete state; \"so done\" is a more slangy alternative.",
+            "\"I am\" uncontracted adds weight after the contracted \"I'm done.\""
           ]
         },
         "terms": [
           {
             "term": "absolutely",
-            "chinese": "彻底地；完全地",
+            "chinese": "彻底；完全",
             "ipa": "/ˌæbsəˈlutli/",
-            "originalMeaning": "Completely, without qualification. Before “done” it forecloses negotiation: not mostly done, not nearly done — done in full. It is the adverb people reach for when the plain word was not believed the first time.",
+            "originalMeaning": "Completely, totally; used to intensify words that describe an all-or-nothing state, as with \"done\" here.",
             "synonyms": [
               "completely",
               "totally",
               "utterly"
             ],
             "antonyms": [
-              "somewhat",
-              "almost",
-              "kind of"
+              "partly",
+              "somewhat"
             ],
             "examples": [
-              "I am absolutely done with this airline.",
-              "The laptop is absolutely dead."
+              "I'm absolutely exhausted after that hike.",
+              "You're absolutely right — I should have called first."
             ],
-            "historicalEvolution": "From Latin absolutus, “set free, completed” (the past participle of absolvere) — what is absolute is finished and unbound, which is exactly her state."
+            "historicalEvolution": "From Latin \"absolutus\" (\"loosened, complete\"); \"absolutely\" as an intensifier has been common since the 19th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ æm ˌæbsəˈlutli dʌn/",
-          "fastIpa": "/aɪ æm ˌæbsəˈlutli dʌn/",
-          "carefulSpeakerGuide": "I AM / AB-so-lute-ly DONE",
+          "slowIpa": "/aɪ ˈæm ˌæbsəˈlutli ˈdʌn/",
+          "fastIpa": "/aɪ ˈæm ˌæbsəˈluʔli ˈdʌn/",
+          "carefulSpeakerGuide": "i AM / AB-so-LUTE-ly DONE",
           "fastSpeechFeatures": [
-            "The full “I am” is kept even in fluent delivery — expanding the contraction is the emphasis device, and reducing it would undo the line."
+            "\"absolutely\": the /t/ before /l/ becomes a glottal stop, \"ab-suh-LOO'-lee.\"",
+            "\"am\": kept full and stressed for emphasis."
           ],
-          "intonationAndChunking": "I AM AB-so-lute-ly DONE ↘ — a slow, final fall across the whole sentence: the last word of the episode in every sense.",
-          "keyDifference": "Careful delivery is the performance — where the previous line contracted, this one expands. The contrast between “I’m done” and “I am absolutely done” is the lesson."
+          "intonationAndChunking": "I AM / ABsoLUTEly DONE ↘ — stress on \"am,\" \"-lute-,\" and \"done\"; the focus is \"absolutely done.\"",
+          "keyDifference": "Carefully, \"absolutely\" has a clear /t/; fluently it is a glottal stop, while \"am\" stays strong to escalate from \"I'm done.\""
         },
-        "naturalSpeechIpa": "/aɪ æm ˌæbsəˈlutli dʌn/",
         "grammar": {
-          "structure": "A declarative clause: subject (I) + full copula (am) + intensifier (absolutely) + adjective complement (done).",
+          "structure": "Main clause: subject (I) + uncontracted linking verb (am) + intensifying adverb (absolutely) + adjective (done).",
           "points": [
             {
-              "label": "Expansion as intensification",
-              "excerpt": "I am absolutely done",
-              "explanation": "English speakers intensify by undoing reductions: “I’m done” → “I am done” → “I am absolutely done.” Each step slows the sentence and adds weight — the grammar of a final straw."
+              "label": "Intensifier with a non-gradable adjective",
+              "excerpt": "absolutely done",
+              "explanation": "\"Done\" is all-or-nothing, so it takes \"absolutely\" or \"completely\" rather than \"very\"; \"very done\" is unnatural."
+            },
+            {
+              "label": "Uncontracted \"be\" for emphasis",
+              "excerpt": "I am",
+              "explanation": "After saying \"I'm done,\" the full form lets her stress \"am\" and raise the intensity."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright high-speed train interior light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a passenger faces the camera over a ruined laptop with an expression of complete and final exasperation as the scene ends."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman standing up from her train seat with her bag over her shoulder and a ruined laptop under her arm, walking away from a parent and child, natural window light along the aisle; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈæm ˌæbsəˈluʔli ˈdʌn/"
       }
     }
   ]

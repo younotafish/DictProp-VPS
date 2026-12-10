@@ -27,6 +27,8 @@ interface RawSentence {
   sourcePanels: number[];
   focus: string;
   analysis: SentenceAnalysis;
+  /** A short hash of `analysis`, stamped by the catalog build; see RedNoteSentence.analysisRev. */
+  analysisRev?: string;
 }
 
 interface RawCollection {
@@ -63,6 +65,11 @@ export interface RedNoteSentence {
   sourcePanels: number[];
   focus: string;
   analysis: SentenceAnalysis;
+  /**
+   * Which version of the analysis this is (a hash the catalog build stamps): the copies of it a progress record or a
+   * favorite carries are stamped with it too, so a rewritten analysis replaces them (RedNoteView's refresh).
+   */
+  analysisRev?: string;
   position: number;
 }
 
@@ -113,6 +120,7 @@ function buildCatalog(source: RawCatalog): RedNoteCollection[] {
         sourcePanels: sentence.sourcePanels,
         focus: sentence.focus,
         analysis: sentence.analysis,
+        ...(sentence.analysisRev ? { analysisRev: sentence.analysisRev } : {}),
         position,
       };
     });

@@ -29,6 +29,8 @@ export interface RedNoteFavoriteDraft {
   imageUrl: string;
   /** The line's original recording, where it has one, as the record's audioUrl ('/rednote-audio/<collection id>/<line number>.mp3'). */
   audioUrl?: string;
+  /** The catalog analysis version the draft's analysis is (RedNoteSentence.analysisRev). */
+  analysisRev?: string;
 }
 
 /** A favorite's item id: its line's catalog id behind a prefix no catalog progress record uses. */
@@ -50,6 +52,7 @@ export function createRedNoteFavoriteItem(
       sourceSense: draft.sourceSense,
       rednoteFavoriteOf: draft.catalogSentenceId,
       analysis: draft.analysis,
+      ...(draft.analysisRev ? { catalogAnalysisRev: draft.analysisRev } : {}),
       imageUrl: draft.imageUrl,
       ...(draft.audioUrl ? { audioUrl: draft.audioUrl } : {}),
     },
@@ -68,6 +71,7 @@ export function redNoteFavoriteDraft(sentence: RedNoteSentence): RedNoteFavorite
     analysis: sentence.analysis,
     imageUrl: `/${sentence.image}`,
     ...(sentence.audio ? { audioUrl: `/${sentence.audio}` } : {}),
+    ...(sentence.analysisRev ? { analysisRev: sentence.analysisRev } : {}),
   };
 }
 
@@ -86,6 +90,7 @@ export function redNoteFavoriteDraftFromCatalogData(data: SentenceData): RedNote
     analysis: data.analysis,
     imageUrl: data.imageUrl,
     ...(data.audioUrl ? { audioUrl: data.audioUrl } : {}),
+    ...(data.catalogAnalysisRev ? { analysisRev: data.catalogAnalysisRev } : {}),
   };
 }
 

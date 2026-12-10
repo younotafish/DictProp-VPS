@@ -13,65 +13,74 @@
       "id": "01",
       "text": "Hi, I just ordered an Uber.",
       "speaker": "乘客",
-      "ipa": "/haɪ aɪ dʒəst ˈɔrdərd ən ˈubər/",
+      "ipa": "/ˈhaɪ aɪ dʒəs ˈɔrdɚdən ˈubɚ/",
       "image": "rednote/live-lep077/01.webp",
       "sourcePanels": [
         2
       ],
       "focus": "ordered an Uber",
       "analysis": {
-        "translation": "你好，我刚叫了一辆 Uber。",
+        "translation": "你好，我刚叫了一辆Uber。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'I just ordered an Uber' is exactly how Americans announce themselves at the pickup curb; the brand name functions as the common noun for the ride.",
+          "status": "shared",
+          "explanation": "Yes — natural and clear; Americans also often say “I just called an Uber” or “I requested an Uber,” and with the driver right there, “Are you my Uber?” is even more typical.",
           "evidence": [
-            "'Order an Uber' (like 'get an Uber') is the standard phrase, even though you technically book a ride in an app.",
-            "'Just' marks the booking as seconds old — the driver is matching a fresh request."
+            "“an Uber” uses the brand name as a countable noun for one ride or car, standard in American speech.",
+            "“ordered” works; “called” and “got” are equally common in casual speech.",
+            "“just” with the simple past marks a very recent action, typical American usage."
           ]
         },
         "terms": [
           {
             "term": "order an Uber",
-            "chinese": "叫一辆 Uber（网约车）",
-            "ipa": "/ˈɔrdər ən ˈubər/",
-            "originalMeaning": "To request a ride through the app. Americans 'order' rides the way they order food — the service verb transferred wholesale to rideshare.",
+            "chinese": "叫Uber；打网约车",
+            "ipa": "/ˈɔrdɚ ən ˈubɚ/",
+            "originalMeaning": "To request a ride through the Uber app; here the passenger explains she is waiting for the car she booked.",
             "synonyms": [
-              "get an Uber",
               "call an Uber",
-              "request a ride (app language)"
+              "get an Uber",
+              "book a ride",
+              "request a ride"
             ],
             "antonyms": [
               "cancel the ride"
             ],
             "examples": [
-              "Hi, I just ordered an Uber — are you my driver?",
-              "I'll order an Uber to the airport."
+              "It's raining, so let's just order an Uber.",
+              "I'll call an Uber once we finish dinner."
             ],
-            "historicalEvolution": "Uber (founded 2009, from German über, 'above') genericized within a decade: the company name became the verb phrase for any app-hailed ride."
+            "historicalEvolution": "Uber was founded in 2009; using the brand as a noun (“an Uber”) and verb (“to Uber”) became common in the 2010s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/haɪ aɪ dʒʌst ˈɔrdərd ən ˈubər/",
-          "fastIpa": "/haɪ aɪ dʒəst ˈɔrdərd ən ˈubər/",
-          "carefulSpeakerGuide": "HI / I just OR-dered an U-ber",
+          "slowIpa": "/ˈhaɪ | aɪ ˈdʒʌst ˈɔrdɚd ən ˈubɚ/",
+          "fastIpa": "/ˈhaɪ aɪ dʒəs ˈɔrdɚdən ˈubɚ/",
+          "carefulSpeakerGuide": "HI, / I just OR-dered an U-ber.",
           "fastSpeechFeatures": [
-            "'just' reduces to /dʒəst/; 'ordered an' links with the flap inside 'ordered'."
+            "“just ordered”: the /t/ drops before the vowel is reached, [dʒəs ˈɔrdɚd].",
+            "“ordered an”: the /d/ links into the weak article, [ˈɔrdɚdən].",
+            "“Uber”: rhotic ending [ˈubɚ]."
           ],
-          "intonationAndChunking": "Hi, / I just ordered an Uber. ↘ — a greeting, then the identifying fact.",
-          "keyDifference": "Fluent speech shrinks 'just'; careful speech gives it the full vowel."
+          "intonationAndChunking": "HI, ↗ / I just ORdered an UBer. ↘ — focus on “Uber,” which identifies her purpose.",
+          "keyDifference": "Careful speech separates “ordered” and “an”; fluent speech drops the /t/ in “just” and links “ordered an” into one run."
         },
         "grammar": {
-          "structure": "I + just + ordered (past) + an Uber — present-perfect meaning delivered in simple past, normal in American speech.",
+          "structure": "Greeting “Hi,” + clause “I just ordered an Uber” (subject + adverb + simple past verb + object).",
           "points": [
             {
-              "label": "just + 过去时（美式）",
-              "excerpt": "just ordered",
-              "explanation": "美式英语里「刚刚做完」常用 just + 一般过去时（I just ordered / I just ate），英式更偏好现在完成时（I've just ordered）。两种都对，场合在美国就用前者更自然。"
+              "label": "Simple past with “just”",
+              "excerpt": "I just ordered",
+              "explanation": "American English commonly uses the simple past with “just” for a very recent action; “I've just ordered” is also correct."
+            },
+            {
+              "label": "Brand name as countable noun",
+              "excerpt": "an Uber",
+              "explanation": "The indefinite article turns the brand into “one Uber ride or car.”"
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a woman with a suitcase approaching a black car at an airport pickup curb, phone in hand, no text.",
-        "naturalSpeechIpa": "/haɪ aɪ dʒəst ˈɔrdərd ən ˈubər/"
+        "imagePrompt": "Photorealistic 16:9 medium shot at an airport arrivals pickup curb: a young Asian woman with a rolling suitcase holds up her phone showing a ride app and speaks to a driver standing beside a sedan; overcast natural daylight, terminal signage blurred and unreadable. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈhaɪ aɪ dʒəs ˈɔrdɚdən ˈubɚ/"
       }
     },
     {
@@ -79,76 +88,77 @@
       "text": "Are you my driver for the City Hotel?",
       "speaker": "乘客",
       "sourceText": "Are you my driver for city hotel?",
-      "ipa": "/ər jə maɪ ˈdraɪvər fər ðə ˈsɪti hoʊˈtɛl/",
+      "ipa": "/ɚjə mə ˈdraɪvɚ fɚ ðə ˈsɪɾi hoʊˈtɛl/",
       "image": "rednote/live-lep077/02.webp",
       "sourcePanels": [
         3
       ],
       "focus": "my driver",
       "analysis": {
-        "translation": "你是去城市酒店方向的我的司机吗？",
+        "translation": "你是送我去City Hotel的司机吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "No — not as she said it in the video: 'Are you my driver for city hotel?' drops the article and strings the destination on unnaturally, and the video never corrects this line. This card teaches the repaired version with 'the City Hotel'; the most natural real-world split is two short sentences: 'Are you my driver? I'm going to the City Hotel.'",
+          "status": "shared",
+          "explanation": "Yes — clear and natural; Americans also say “Are you my Uber?” or “Are you here for Lin?” The caption's “for city hotel” without “the” is a learner error that the spoken line fixes.",
           "evidence": [
-            "Hotel names take 'the' in English: the City Hotel, the Hilton.",
-            "Drivers confirm identity by name, not by destination — which is why his answer pivots to 'confirm your name'."
+            "“my driver” means the driver assigned to my booking.",
+            "“for the City Hotel” names the destination; “to the City Hotel” is slightly more common.",
+            "Hotel names generally take “the.”"
           ]
         },
         "terms": [
           {
             "term": "my driver",
-            "chinese": "（接我的）司机",
-            "ipa": "/maɪ ˈdraɪvər/",
-            "originalMeaning": "In rideshare talk, 'my driver' is the driver assigned to your request — the possessive marks the booking, not ownership.",
+            "chinese": "我的司机；接我的司机",
+            "ipa": "/maɪ ˈdraɪvɚ/",
+            "originalMeaning": "The driver assigned to pick you up; here she checks that this is the person matched to her ride.",
             "synonyms": [
-              "the driver assigned to me",
-              "my Uber driver"
+              "my Uber",
+              "my ride"
             ],
-            "antonyms": [
-              "my passenger (the driver's view)"
-            ],
+            "antonyms": [],
             "examples": [
-              "Are you my driver? I'm Lin, going to the City Hotel.",
-              "My driver is two minutes away."
+              "My driver is two minutes away.",
+              "Excuse me, are you my driver? I'm Sarah."
             ],
-            "historicalEvolution": "'Driver' (one who drives animals, then vehicles) gained its assigned-service sense with taxis and was fully personalized by rideshare apps."
+            "historicalEvolution": "Driver, from drive (Old English drifan), meant one who drives animals, later vehicles; “my driver” for an app-assigned driver is 2010s usage."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɑr ju maɪ ˈdraɪvər fɔr ðə ˈsɪti hoʊˈtɛl/",
-          "fastIpa": "/ər jə maɪ ˈdraɪvər fər ðə ˈsɪti hoʊˈtɛl/",
-          "carefulSpeakerGuide": "Are you my DRI-ver for the CIT-y ho-TEL",
+          "slowIpa": "/ɑr ju maɪ ˈdraɪvɚ fɔr ðə ˈsɪti hoʊˈtɛl/",
+          "fastIpa": "/ɚjə mə ˈdraɪvɚ fɚ ðə ˈsɪɾi hoʊˈtɛl/",
+          "carefulSpeakerGuide": "Are you my DRIV-er / for the CI-ty ho-TEL?",
           "fastSpeechFeatures": [
-            "'Are you' compresses to /ər jə/; 'for the' runs as /fər ðə/."
+            "“Are you”: reduces to [ɚjə].",
+            "“City”: the /t/ flaps, [ˈsɪɾi].",
+            "“for”: weakens to [fɚ]."
           ],
-          "intonationAndChunking": "Are you my driver / for the City Hotel? ↗ — identity check first, destination second.",
-          "keyDifference": "Fluent speech shrinks the frame; the hotel name stays fully pronounced for clarity."
+          "intonationAndChunking": "Are you my DRIVer ↗ / for the City hoTEL? ↗ — yes/no rise; focus on “driver” and “hotel.”",
+          "keyDifference": "Careful speech gives “are,” “you,” “for” full vowels; fluent speech reduces them and flaps the /t/ in “City.”"
         },
         "grammar": {
-          "structure": "Are you + my driver + for-phrase (destination) — with the article 'the' required before the hotel's name.",
+          "structure": "Yes/no question: “Are” + subject “you” + complement “my driver” + prepositional phrase “for the City Hotel.”",
           "points": [
             {
-              "label": "酒店名前的 the 不能省",
-              "excerpt": "for the City Hotel",
-              "explanation": "原句 for city hotel 漏掉了 the：英语里具体酒店、建筑的名称前几乎都要 the（the Hilton, the airport）。这是中国学生最高频的冠词遗漏之一。"
+              "label": "Yes/no question with inversion",
+              "excerpt": "Are you my driver",
+              "explanation": "The verb “are” moves before the subject to form a question."
             },
             {
-              "label": "更自然的说法",
-              "excerpt": "Are you my driver",
-              "explanation": "母语者通常拆成两句：Are you my driver? I'm going to the City Hotel. 一句确认身份、一句报目的地，比把目的地硬塞进问句清楚得多。"
+              "label": "Definite article with a hotel name",
+              "excerpt": "the City Hotel",
+              "explanation": "Hotel names usually take “the”; omitting it, as in the caption, sounds like a learner error."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a passenger leaning toward a car window at an airport curb, checking whether this is her driver, no text.",
-        "naturalSpeechIpa": "/ər jə maɪ ˈdraɪvər fər ðə ˈsɪti hoʊˈtɛl/"
+        "imagePrompt": "Photorealistic 16:9 medium two-shot at an airport pickup lane: a young woman with luggage leans slightly toward a friendly middle-aged driver standing by an open car door, asking a question; soft daylight, blurred traffic behind. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɚjə mə ˈdraɪvɚ fɚ ðə ˈsɪɾi hoʊˈtɛl/"
       }
     },
     {
       "id": "03",
       "text": "Yes, that's me.",
       "speaker": "司机",
-      "ipa": "/jɛs ðæts mi/",
+      "ipa": "/ˈjɛs ðæts ˈmi/",
       "image": "rednote/live-lep077/03.webp",
       "sourcePanels": [
         4
@@ -158,120 +168,121 @@
         "translation": "对，就是我。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'That's me' is the standard identity confirmation in American English, used by drivers, receptionists and anyone being picked out of a crowd.",
+          "explanation": "Yes — the standard natural way to confirm you are the person being asked about, in all English.",
           "evidence": [
-            "English uses 'that' for the role or description and 'me' for the person: 'Are you the driver?' — 'That's me.'",
-            "The alternative 'Yes, I am' is also fine but slightly stiffer."
+            "“that's me” confirms identity; “It's me” would not fit this kind of question.",
+            "“Yes,” is slightly more formal than “Yep” or “Yeah,” appropriate for a driver."
           ]
         },
         "terms": [
           {
             "term": "that's me",
-            "chinese": "就是我；是我本人",
-            "ipa": "/ðæts mi/",
-            "originalMeaning": "The identity-claim formula: the description you just gave points at me. Also used for photos ('That's me in the red jacket') and for owning up to things.",
+            "chinese": "就是我",
+            "ipa": "/ˈðæts ˈmi/",
+            "originalMeaning": "Used to confirm you are the person mentioned or asked about; here the driver confirms he is her driver.",
             "synonyms": [
-              "yes, I am",
-              "that would be me (playful)"
+              "that'd be me",
+              "yep, me",
+              "you got it"
             ],
             "antonyms": [
               "not me",
               "wrong person"
             ],
             "examples": [
-              "Are you my driver? — Yes, that's me.",
-              "Who ordered the huge pizza? — That's me."
+              "“Table for Jensen?” “That's me.”",
+              "“Who's the owner of the blue car?” “That's me, sorry.”"
             ],
-            "historicalEvolution": "A modern conversational crystallization of 'that (person) is me'; its playful variant 'that would be me' adds mock formality."
+            "historicalEvolution": "The object pronoun me after be (“it's me,” “that's me”) has been normal in speech since at least the 1600s, despite prescriptive “It is I.”"
           }
         ],
         "pronunciation": {
-          "slowIpa": "/jɛs ðæts mi/",
-          "fastIpa": "/jɛs ðæts mi/",
-          "carefulSpeakerGuide": "YES / that's ME",
+          "slowIpa": "/ˈjɛs | ˈðæts ˈmi/",
+          "fastIpa": "/ˈjɛs ðæts ˈmi/",
+          "carefulSpeakerGuide": "YES, / that's ME.",
           "fastSpeechFeatures": [
-            "'me' is lengthened slightly — the identity lands on it."
+            "“that's”: the vowel is clear [æ]; the [ts] cluster stays before “me.”"
           ],
-          "intonationAndChunking": "Yes, / that's ME. ↘ — confirmation with the weight on 'me'.",
-          "keyDifference": "None; a three-word formula."
+          "intonationAndChunking": "YES, ↘ / that's ME. ↘ — two short falls; focus on “me.”",
+          "keyDifference": "Careful speech pauses after “Yes”; fluent speech runs the two parts together with stress only on “me.”"
         },
         "grammar": {
-          "structure": "Yes + that's me — demonstrative (that = the person described) + object pronoun (me) as complement.",
+          "structure": "Response “Yes,” + copular clause “that's me.”",
           "points": [
             {
-              "label": "表语用宾格 me",
+              "label": "Object pronoun after “be”",
               "excerpt": "that's me",
-              "explanation": "口语英语里 be 动词后的人称代词用宾格：That's me / It's me，而不是古板的 That is I。考试语法和真实口语在这里以口语为准。"
+              "explanation": "Everyday English uses “me” after “be”; “That is I” is formal and sounds stilted."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a smiling driver nodding at a passenger through an open car window at an airport curb, no text.",
-        "naturalSpeechIpa": "/jɛs ðæts mi/"
+        "imagePrompt": "Photorealistic 16:9 medium shot at an airport curb: a smiling middle-aged driver nods and points to himself beside his sedan as a young woman with a suitcase approaches; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈjɛs ðæts ˈmi/"
       }
     },
     {
       "id": "04",
       "text": "Please confirm your name.",
       "speaker": "司机",
-      "ipa": "/pliz kənˈfərm jər neɪm/",
+      "ipa": "/pliz kənˈfɝm jɚ ˈneɪm/",
       "image": "rednote/live-lep077/04.webp",
       "sourcePanels": [
         5
       ],
       "focus": "confirm your name",
       "analysis": {
-        "translation": "请让我确认一下你的名字。",
+        "translation": "请确认一下你的名字。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — name confirmation is a scripted safety step in US rideshare: drivers are trained to have the passenger state their name rather than guessing it.",
+          "status": "shared",
+          "explanation": "Yes — grammatical and natural, though a bit formal; most American rideshare drivers ask “Can I get your name?” or “Who am I picking up?”",
           "evidence": [
-            "Uber's own safety guidance tells drivers to ask 'What's your name?' and riders to verify the driver's name and plate.",
-            "'Confirm' is the professional verb for this verification step."
+            "“Please confirm” is common in written or official requests.",
+            "In casual speech, a question form sounds friendlier than an imperative.",
+            "“confirm your name” is the standard collocation in service contexts."
           ]
         },
         "terms": [
           {
-            "term": "confirm",
-            "chinese": "确认；核实",
-            "ipa": "/kənˈfərm/",
-            "originalMeaning": "To verify that something is correct — a name, a booking, a time. More formal and more procedural than 'check'.",
+            "term": "confirm your name",
+            "chinese": "确认你的名字",
+            "ipa": "/kənˈfɝm jɚ ˈneɪm/",
+            "originalMeaning": "To state your name so someone can check it matches a record; here the driver checks the booking.",
             "synonyms": [
-              "verify",
-              "double-check"
+              "verify your name",
+              "tell me your name",
+              "who am I picking up?"
             ],
-            "antonyms": [
-              "deny",
-              "cancel"
-            ],
+            "antonyms": [],
             "examples": [
-              "Please confirm your name for safety.",
-              "Can you confirm the pickup address?"
+              "Before we start, can you confirm your name and date of birth?",
+              "The receptionist asked me to confirm my name at check-in."
             ],
-            "historicalEvolution": "From Latin confirmare ('make firm'); its verification sense grew with bureaucracy and booking systems."
+            "historicalEvolution": "Confirm comes via Old French from Latin confirmare, “to strengthen”; the sense “to verify” is recorded from the 1500s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/pliz kənˈfərm jɔr neɪm/",
-          "fastIpa": "/pliz kənˈfərm jər neɪm/",
-          "carefulSpeakerGuide": "PLEASE con-FIRM your NAME",
+          "slowIpa": "/ˈpliz kənˈfɝm jɔr ˈneɪm/",
+          "fastIpa": "/pliz kənˈfɝm jɚ ˈneɪm/",
+          "carefulSpeakerGuide": "PLEASE con-FIRM your NAME.",
           "fastSpeechFeatures": [
-            "'your' reduces to /jər/; 'confirm' keeps stress on the second syllable."
+            "“your”: weakens to [jɚ].",
+            "“confirm”: first syllable reduces to [kən], stress on [ˈfɝm]."
           ],
-          "intonationAndChunking": "Please confirm your NAME. ↘ — polite but procedural: a safety step, not small talk.",
-          "keyDifference": "Only 'your' weakens; the instruction stays crisp."
+          "intonationAndChunking": "Please conFIRM your NAME. ↘ — one falling group; focus on “name.”",
+          "keyDifference": "Careful speech gives “your” a full [jɔr]; fluent speech reduces it to [jɚ]."
         },
         "grammar": {
-          "structure": "Imperative: Please + confirm + your name — polite command form used by service staff.",
+          "structure": "Imperative clause: “Please” + verb “confirm” + object “your name.”",
           "points": [
             {
-              "label": "confirm 与 check 的分工",
-              "excerpt": "confirm your name",
-              "explanation": "check 是「看一下」，confirm 是「核对无误」：核对身份、订单、时间用 confirm 更专业。Please confirm… 是服务场景的标准开场。"
+              "label": "Polite imperative",
+              "excerpt": "Please confirm",
+              "explanation": "“Please” softens the imperative, but it still sounds procedural; “Can you confirm your name?” sounds warmer in conversation."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a rideshare driver politely asking his passenger to confirm her name at the curb, no text.",
-        "naturalSpeechIpa": "/pliz kənˈfərm jər neɪm/"
+        "imagePrompt": "Photorealistic 16:9 medium shot at an airport curb: a driver holds up his phone glancing at the screen while asking a young woman with luggage for her name; she smiles and starts to answer; natural overcast daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/pliz kənˈfɝm jɚ ˈneɪm/"
       }
     },
     {
@@ -279,146 +290,155 @@
       "text": "Sure! It's Lin.",
       "speaker": "乘客",
       "sourceText": "Sure! it's Lin.",
-      "ipa": "/ʃʊr ɪts lɪn/",
+      "ipa": "/ˈʃɚ ɪts ˈlɪn/",
       "image": "rednote/live-lep077/05.webp",
       "sourcePanels": [
         6
       ],
       "focus": "Sure",
       "analysis": {
-        "translation": "好的！我是 Lin。",
+        "translation": "好的！我叫Lin。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Sure!' is the breezy American yes to a procedural request. (The original caption writes 'it's' with a lowercase i after the exclamation mark [sic] — a caption typo; the spoken line is perfect.)",
+          "status": "shared",
+          "explanation": "Yes — natural; “It's Lin” is exactly how English speakers give their name when asked to confirm it.",
           "evidence": [
-            "'Sure!' answers requests more warmly than 'Okay' in US service encounters.",
-            "Giving just the first name is the norm in rideshare verification."
+            "“Sure!” agrees readily to the request.",
+            "“It's Lin.” uses “it” to refer to “my name,” the normal pattern; “I am Lin” sounds less natural here."
           ]
         },
         "terms": [
           {
             "term": "sure",
-            "chinese": "当然；好的（爽快答应）",
+            "chinese": "好的；当然",
             "ipa": "/ʃʊr/",
-            "originalMeaning": "As an answer, 'Sure!' means 'gladly, no problem' — warmer than 'yes', lighter than 'of course'.",
+            "originalMeaning": "An informal yes, agreeing to a request; here she readily agrees to give her name.",
             "synonyms": [
               "of course",
-              "absolutely",
-              "you bet"
+              "okay",
+              "certainly",
+              "no problem"
             ],
             "antonyms": [
-              "no way",
-              "sorry, I can't"
+              "no",
+              "no way"
             ],
             "examples": [
-              "Please confirm your name. — Sure! It's Lin.",
-              "Can you wait a second? — Sure!"
+              "“Can you pass the salt?” “Sure.”",
+              "Sure, I can meet you at three."
             ],
-            "historicalEvolution": "From Latin securus ('free from care') via French; the standalone agreeable 'Sure!' is a 20th-century American signature."
+            "historicalEvolution": "From Old French seur, Latin securus, “safe, certain”; the reply “sure” meaning “yes” is recorded in American English from the 1800s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ʃʊr ɪts lɪn/",
-          "fastIpa": "/ʃʊr ɪts lɪn/",
-          "carefulSpeakerGuide": "SURE / It's LIN",
+          "slowIpa": "/ˈʃʊr | ɪts ˈlɪn/",
+          "fastIpa": "/ˈʃɚ ɪts ˈlɪn/",
+          "carefulSpeakerGuide": "SURE! / It's LIN.",
           "fastSpeechFeatures": [
-            "'Sure' is bright and short; the name gets the stress."
+            "“Sure”: often [ʃɚ] in quick American speech rather than [ʃʊr].",
+            "“It's”: unstressed [ɪts], sometimes just [ts]."
           ],
-          "intonationAndChunking": "Sure! ↗ / It's Lin. ↘ — cheerful compliance, then the fact.",
-          "keyDifference": "None; a formula plus a name."
+          "intonationAndChunking": "SURE! ↘ / It's LIN. ↘ — focus on “Lin,” the new information.",
+          "keyDifference": "Careful speech gives “Sure” a full vowel and a pause; fluent speech centralizes it to [ʃɚ] and moves right into “It's Lin.”"
         },
         "grammar": {
-          "structure": "Sure! + It's + name — self-identification with 'it' as the dummy subject.",
+          "structure": "Response word “Sure!” + copular clause “It's Lin.”",
           "points": [
             {
-              "label": "It's + 人名 的自我介绍",
+              "label": "“it” referring to “my name”",
               "excerpt": "It's Lin",
-              "explanation": "报名字时英语习惯说 It's Lin（字面「这是 Lin」），而不是 I am Lin 更常见于正式场合。电话、核对身份、敲门应答都用 It's…。"
+              "explanation": "“It” stands for “my name,” a usual way to answer “What's your name?” or “Confirm your name.”"
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a passenger cheerfully giving her name to a rideshare driver at an airport curb, no text.",
-        "naturalSpeechIpa": "/ʃʊr ɪts lɪn/"
+        "imagePrompt": "Photorealistic 16:9 medium close-up at an airport curb: a young woman with a suitcase smiles brightly and answers the driver, gesturing to herself, while he checks his phone; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈʃɚ ɪts ˈlɪn/"
       }
     },
     {
       "id": "06",
       "text": "Perfect! You can put your luggage in the trunk.",
       "speaker": "司机",
-      "ipa": "/ˈpərfɪkt jə kən pʊt jər ˈlʌɡɪdʒ ɪn ðə trʌŋk/",
+      "ipa": "/ˈpɝfɪk jə kən ˈpʊʔ jɚ ˈlʌɡɪdʒ ɪn ðə ˈtrʌŋk/",
       "image": "rednote/live-lep077/06.webp",
       "sourcePanels": [
         7
       ],
       "focus": "in the trunk",
       "analysis": {
-        "translation": "好的！你可以把行李放到后备箱里。",
+        "translation": "好嘞！你可以把行李放在后备箱里。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — two American markers in one line: 'Perfect!' as the service worker's all-purpose receipt, and 'trunk' for the car's luggage compartment (British: 'boot').",
+          "explanation": "Yes — natural American service speech; “trunk” is the American word (British English says “boot”), and “Perfect!” is a typical upbeat acknowledgment.",
           "evidence": [
-            "US drivers, hosts and receptionists confirm with 'Perfect!' dozens of times a day.",
-            "'Put your luggage in the trunk' is the curb-side instruction everywhere in the US."
+            "“trunk” is American; British English uses “boot.”",
+            "“Perfect!” as a cheerful “great, thanks” is very common in American customer-facing talk.",
+            "“You can put” makes an offer or instruction sound polite."
           ]
         },
         "terms": [
           {
             "term": "trunk",
-            "chinese": "（汽车）后备箱",
+            "chinese": "后备箱",
             "ipa": "/trʌŋk/",
-            "originalMeaning": "The enclosed luggage space at the back of a car in American English. The same word means an elephant's nose and a large travel chest — the car part was named after the chest that used to be strapped to the back.",
+            "originalMeaning": "The enclosed storage space at the back of a car (American English); here it is where her luggage goes.",
             "synonyms": [
-              "cargo area (SUVs)",
+              "cargo area",
               "boot (British)"
-            ],
-            "antonyms": [
-              "back seat (where luggage shouldn't go)"
-            ],
-            "examples": [
-              "You can put your luggage in the trunk.",
-              "Pop the trunk — I'll grab the bags."
-            ],
-            "historicalEvolution": "From Latin truncus ('tree trunk, block'); travel trunks were mounted on early automobiles, and the compartment inherited the name."
-          },
-          {
-            "term": "luggage",
-            "chinese": "行李（总称）",
-            "ipa": "/ˈlʌɡɪdʒ/",
-            "originalMeaning": "The uncountable collective word for suitcases and bags you travel with — no plural, no 'a luggage'.",
-            "synonyms": [
-              "bags",
-              "baggage (airline term)"
             ],
             "antonyms": [],
             "examples": [
-              "Put your luggage in the trunk.",
-              "How much luggage are you bringing?"
+              "I keep a blanket and jumper cables in my trunk.",
+              "Pop the trunk and I'll load the groceries."
             ],
-            "historicalEvolution": "From 'lug' (drag) + '-age': literally 'the stuff you lug around'; 16th-century coinage that outlasted its military origins."
+            "historicalEvolution": "Trunk, “a large travel box,” comes from Latin truncus; in the early 1900s it was used for the luggage box on a car and then for the car's built-in compartment in American English."
+          },
+          {
+            "term": "perfect! (acknowledgment)",
+            "chinese": "好的；太好了",
+            "ipa": "/ˈpɝfɪkt/",
+            "originalMeaning": "An upbeat way to say “good, that's what I needed”; here the driver acknowledges her name matches.",
+            "synonyms": [
+              "great",
+              "awesome",
+              "got it"
+            ],
+            "antonyms": [],
+            "examples": [
+              "“I'll be there at six.” “Perfect, see you then.”",
+              "Perfect, that's all I need for now."
+            ],
+            "historicalEvolution": "From Latin perfectus, “completed”; its use as a one-word acknowledgment is common modern conversational usage."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈpərfɪkt ju kæn pʊt jɔr ˈlʌɡɪdʒ ɪn ðə trʌŋk/",
-          "fastIpa": "/ˈpərfɪkt jə kən pʊt jər ˈlʌɡɪdʒ ɪn ðə trʌŋk/",
-          "carefulSpeakerGuide": "PER-fect / You can put your LUG-gage in the TRUNK",
+          "slowIpa": "/ˈpɝfɪkt | ju kæn ˈpʊt jɔr ˈlʌɡɪdʒ ɪn ðə ˈtrʌŋk/",
+          "fastIpa": "/ˈpɝfɪk jə kən ˈpʊʔ jɚ ˈlʌɡɪdʒ ɪn ðə ˈtrʌŋk/",
+          "carefulSpeakerGuide": "PER-fect! / You can PUT your LUG-gage / in the TRUNK.",
           "fastSpeechFeatures": [
-            "'You can' compresses to /jə kən/; 'your' to /jər/ — the instruction's frame shrinks around 'luggage' and 'trunk'."
+            "“Perfect! You”: the final /t/ drops in the cluster, [ˈpɝfɪk].",
+            "“can”: weak form [kən].",
+            "“put your”: the /t/ is glottalized before /j/, [ˈpʊʔ jɚ]; some speakers blend it to [ˈpʊtʃɚ]."
           ],
-          "intonationAndChunking": "Perfect! ↗ / You can put your luggage in the trunk. ↘ — receipt, then direction.",
-          "keyDifference": "Fluent speech reduces 'you can your'; careful speech restores them."
+          "intonationAndChunking": "PERfect! ↘ / You can PUT your LUGgage ↗ / in the TRUNK. ↘ — focus on “trunk.”",
+          "keyDifference": "Careful speech says “can” with full [æ] and releases /t/s; fluent speech uses [kən] and glottalizes or blends the /t/ in “put your.”"
         },
         "grammar": {
-          "structure": "You can + put + object (your luggage) + place phrase (in the trunk) — permission plus instruction.",
+          "structure": "Acknowledgment “Perfect!” + clause “You can put your luggage in the trunk” (subject + modal + verb + object + location).",
           "points": [
             {
-              "label": "luggage 不可数",
+              "label": "Modal “can” for polite instruction",
+              "excerpt": "You can put",
+              "explanation": "“can” presents the instruction as an option, softer than “Put your luggage in the trunk.”"
+            },
+            {
+              "label": "Uncountable noun",
               "excerpt": "your luggage",
-              "explanation": "luggage 是不可数名词：不能说 a luggage / luggages，要用 some luggage、a piece of luggage（一件行李）。同类：baggage、furniture、advice。"
+              "explanation": "“luggage” is uncountable: “a piece of luggage,” never “luggages.”"
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a driver opening the trunk of a black sedan at an airport curb, inviting the passenger to load her suitcase, no text.",
-        "naturalSpeechIpa": "/ˈpərfɪkt jə kən pʊt jər ˈlʌɡɪdʒ ɪn ðə trʌŋk/"
+        "imagePrompt": "Photorealistic 16:9 medium shot at an airport curb: a driver opens the trunk of a sedan and gestures inside while a young woman wheels her suitcase toward it; natural daylight, terminal behind softly blurred. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈpɝfɪk jə kən ˈpʊʔ jɚ ˈlʌɡɪdʒ ɪn ðə ˈtrʌŋk/"
       }
     },
     {
@@ -426,65 +446,71 @@
       "text": "Oh, let me fix that for you.",
       "speaker": "司机",
       "sourceText": "Oh, let me fix that for you",
-      "ipa": "/oʊ lɛt mi fɪks ðæt fər jə/",
+      "ipa": "/oʊ ˈlɛʔ mi ˈfɪks ðæʔ fɚ jə/",
       "image": "rednote/live-lep077/07.webp",
       "sourcePanels": [
         10
       ],
       "focus": "fix that for you",
       "analysis": {
-        "translation": "噢，我来帮你纠正一下。",
+        "translation": "哦，我来帮你改一下这句话吧。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Let me fix that for you' repurposes the repair verb 'fix' for language: a kind, service-minded way to offer a correction. (The original caption drops the final period [sic]; the spoken sentence is complete.)",
+          "status": "shared",
+          "explanation": "Yes — natural; “let me fix that for you” is an everyday way to offer to correct something, here the passenger's wording.",
           "evidence": [
-            "Teachers and helpful natives say 'Let me fix that for you' before rephrasing a learner's sentence.",
-            "'Fix' for correcting wording is common in American workplaces too: 'Fix that sentence in the doc.'"
+            "“fix” means correct or repair, very common in American speech.",
+            "“let me ... for you” is a friendly offer of help.",
+            "“that” refers to what she just said; in context it means her sentence."
           ]
         },
         "terms": [
           {
-            "term": "fix",
-            "chinese": "纠正；修正（说法）",
-            "ipa": "/fɪks/",
-            "originalMeaning": "To repair or correct. Here what gets fixed is not a machine but a sentence — 'fix that' = 'say it the right way'.",
+            "term": "let me fix that for you",
+            "chinese": "我来帮你改一下",
+            "ipa": "/ˈlɛt mi ˈfɪks ˈðæt fɚ ju/",
+            "originalMeaning": "A friendly offer to correct or repair something for someone; here the driver offers to correct her English.",
             "synonyms": [
-              "correct",
-              "rephrase",
-              "clean up"
+              "let me correct that",
+              "here, let me help",
+              "allow me"
             ],
-            "antonyms": [
-              "leave as is"
-            ],
+            "antonyms": [],
             "examples": [
-              "Oh, let me fix that for you: 'How long will it take?'",
-              "Can you fix this sentence for me?"
+              "Your collar's folded under. Let me fix that for you.",
+              "There's a typo in your email; let me fix that for you."
             ],
-            "historicalEvolution": "From Latin fixus ('fastened'); the repair sense ('fix a car') and the correction sense both grow from 'set right'."
+            "historicalEvolution": "Fix, from Latin fixus, “fastened,” took on the sense “to repair, put right” in American English in the 1700s–1800s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊ lɛt mi fɪks ðæt fɔr ju/",
-          "fastIpa": "/oʊ lɛt mi fɪks ðæt fər jə/",
-          "carefulSpeakerGuide": "OH / let me FIX that for you",
+          "slowIpa": "/oʊ | ˈlɛt mi ˈfɪks ˈðæt fɔr ju/",
+          "fastIpa": "/oʊ ˈlɛʔ mi ˈfɪks ðæʔ fɚ jə/",
+          "carefulSpeakerGuide": "OH, / let me FIX that for you.",
           "fastSpeechFeatures": [
-            "'for you' reduces to /fər jə/; 'let me' stays intact as the offer's frame."
+            "“let me”: glottal /t/ before /m/, [ˈlɛʔ mi].",
+            "“that for”: glottal /t/ before /f/, [ðæʔ fɚ].",
+            "“for you”: weak [fɚ jə]."
           ],
-          "intonationAndChunking": "Oh, / let me fix that for you. ↘ — gentle, teacherly fall.",
-          "keyDifference": "Only 'for you' weakens; the offer itself is fully pronounced."
+          "intonationAndChunking": "OH, ↘ / let me FIX that for you. ↘ — focus on “fix.”",
+          "keyDifference": "Careful speech releases the /t/s in “let” and “that”; fluent speech replaces them with glottal stops and weakens “for you.”"
         },
         "grammar": {
-          "structure": "Let me + fix + that + for you — an offer formula (let me = allow me to).",
+          "structure": "Interjection “Oh,” + imperative “let me fix that for you” (let + object + bare verb + object + benefactive phrase).",
           "points": [
             {
-              "label": "let me 表主动提供帮助",
+              "label": "“let me” offer",
               "excerpt": "let me fix that",
-              "explanation": "Let me do… 是「我来……吧」的主动请缨：Let me help / Let me get that。比 I will 更柔和，是服务与教学场景的默认开场。"
+              "explanation": "“let me + bare verb” is a common way to offer to do something; it is not a request for permission."
+            },
+            {
+              "label": "Benefactive “for”",
+              "excerpt": "for you",
+              "explanation": "“for you” shows who benefits from the action."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a driver smiling kindly, about to correct his passenger's English as she loads her suitcase, no text.",
-        "naturalSpeechIpa": "/oʊ lɛt mi fɪks ðæt fər jə/"
+        "imagePrompt": "Photorealistic 16:9 medium two-shot at an airport curb beside a sedan: a friendly driver raises a finger with a helpful smile, correcting a young woman's phrasing as she listens attentively, holding her suitcase handle; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊ ˈlɛʔ mi ˈfɪks ðæʔ fɚ jə/"
       }
     },
     {
@@ -492,7 +518,7 @@
       "text": "How long will it take to get to the hotel?",
       "speaker": "司机",
       "sourceText": "How long we drive to hotel?",
-      "ipa": "/haʊ lɔŋ wɪl ɪt teɪk tə ɡɛt tə ðə hoʊˈtɛl/",
+      "ipa": "/ˈhaʊ ˈlɔŋ wɪlɪt ˈteɪk tə ˈɡɛɾə ðə hoʊˈtɛl/",
       "image": "rednote/live-lep077/08.webp",
       "sourcePanels": [
         8,
@@ -500,248 +526,283 @@
       ],
       "focus": "How long will it take",
       "analysis": {
-        "translation": "去酒店要多长时间？",
+        "translation": "到酒店要多久？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'How long will it take to get to…?' is the universal American travel-time question. Her original line, 'How long we drive to hotel?', is the episode's flagged error (red ✗ in the video): it lacks the 'will it take' structure entirely and drops 'the' before 'hotel'.",
+          "status": "shared",
+          "explanation": "Yes — the correct, natural way to ask about travel time; it replaces the learner's “How long we drive to hotel?” Casual alternatives: “How long to the hotel?”",
           "evidence": [
-            "English asks duration with 'How long will it take', never with 'how long drive'.",
-            "The pattern extends everywhere: 'How long will it take to fix / to learn / to walk there?'"
+            "“How long will it take” uses dummy “it” for time needed.",
+            "“to get to” is the standard way to say “arrive at” a place.",
+            "“the hotel” needs the article; the learner version left out “will it take,” the subject and “the.”"
           ]
         },
         "terms": [
           {
-            "term": "how long will it take to…?",
-            "chinese": "……需要多长时间？",
-            "ipa": "/haʊ lɔŋ wɪl ɪt teɪk tə/",
-            "originalMeaning": "The duration-question machine: How long + will it take + to + verb. 'It' is a dummy subject; 'take' measures the time a process consumes.",
+            "term": "how long will it take (to)",
+            "chinese": "要花多长时间",
+            "ipa": "/ˈhaʊ ˈlɔŋ wɪl ɪt ˈteɪk/",
+            "originalMeaning": "The standard question asking how much time something needs; here it asks how long the drive is.",
             "synonyms": [
-              "how much time will it take to…?",
-              "how long does it take to…? (habitual)"
+              "how long does it take",
+              "how long is the drive",
+              "how far is it"
             ],
             "antonyms": [],
             "examples": [
-              "How long will it take to get to the hotel?",
-              "How long will it take to charge the car?"
+              "How long will it take to fix my laptop?",
+              "How long does it take to walk to the station?"
             ],
-            "historicalEvolution": "'Take' in the sense 'require (time)' is Old English tacan's descendant; the 'it takes…' frame has been the standard duration idiom for centuries."
+            "historicalEvolution": "Take in the sense “require (time)” is recorded from the 1500s."
+          },
+          {
+            "term": "get to",
+            "chinese": "到达",
+            "ipa": "/ˈɡɛt tu/",
+            "originalMeaning": "To arrive at or reach a place; here it means reaching the hotel.",
+            "synonyms": [
+              "reach",
+              "arrive at",
+              "make it to"
+            ],
+            "antonyms": [
+              "leave",
+              "depart from"
+            ],
+            "examples": [
+              "Text me when you get to the office.",
+              "It took us an hour to get to the beach."
+            ],
+            "historicalEvolution": "Get comes from Old Norse geta; “get to,” “arrive at,” is recorded from the 1500s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/haʊ lɔŋ wɪl ɪt teɪk tu ɡɛt tu ðə hoʊˈtɛl/",
-          "fastIpa": "/haʊ lɔŋ wɪl ɪt teɪk tə ɡɛt tə ðə hoʊˈtɛl/",
-          "carefulSpeakerGuide": "HOW LONG will it TAKE to GET to the ho-TEL",
+          "slowIpa": "/ˈhaʊ ˈlɔŋ wɪl ɪt ˈteɪk tu ˈɡɛt tu ðə hoʊˈtɛl/",
+          "fastIpa": "/ˈhaʊ ˈlɔŋ wɪlɪt ˈteɪk tə ˈɡɛɾə ðə hoʊˈtɛl/",
+          "carefulSpeakerGuide": "HOW LONG will it TAKE / to GET to the ho-TEL?",
           "fastSpeechFeatures": [
-            "Both 'to's reduce to /tə/; 'will it' links as /wɪl ɪt/ without a break."
+            "“will it”: linked, [wɪlɪt]; some speakers reduce it further to [ɫɪt].",
+            "“get to”: the /t/s merge and flap, [ˈɡɛɾə].",
+            "“to”: weak [tə]."
           ],
-          "intonationAndChunking": "How long will it take / to get to the hotel? ↗ — the question rises on the destination.",
-          "keyDifference": "Fluent speech shrinks the two 'to's; careful speech pronounces the frame word by word."
+          "intonationAndChunking": "HOW LONG will it TAKE ↘ / to GET to the hoTEL? ↘ — a wh-question, falling at the end; focus on “how long.”",
+          "keyDifference": "Careful speech says “to” with full [u] twice; fluent speech weakens both and flaps “get to” into [ˈɡɛɾə]."
         },
         "grammar": {
-          "structure": "How long + will it take + to get to the hotel — future duration question with dummy 'it'.",
+          "structure": "Wh-question: “How long” + inverted “will it take” + infinitive clause “to get to the hotel.”",
           "points": [
             {
-              "label": "问时长的唯一骨架",
-              "excerpt": "How long will it take to get",
-              "explanation": "「去某地要多久」不能按中文拼成 How long drive to…：英语必须用 How long will it take to get to + 地点。错误版同时缺了 will it take 结构和 hotel 前的 the，是本集标红的典型中式句。"
+              "label": "Dummy “it” + “take” + to-infinitive",
+              "excerpt": "will it take to get",
+              "explanation": "“it” is an empty subject; the to-infinitive names the activity that needs time. The learner's “How long we drive” lacked the auxiliary and inversion."
+            },
+            {
+              "label": "Wh-question with auxiliary inversion",
+              "excerpt": "How long will it",
+              "explanation": "In a wh-question the auxiliary “will” comes before the subject “it.”"
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a passenger in the back seat of a car asking the driver how long the ride to her hotel will take, no text.",
-        "naturalSpeechIpa": "/haʊ lɔŋ wɪl ɪt teɪk tə ɡɛt tə ðə hoʊˈtɛl/"
+        "imagePrompt": "Photorealistic 16:9 interior shot from the back seat of a car leaving an airport: a young woman leans forward to ask the driver a question, a highway and city skyline visible through the windshield in soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈhaʊ ˈlɔŋ wɪlɪt ˈteɪk tə ˈɡɛɾə ðə hoʊˈtɛl/"
       }
     },
     {
       "id": "09",
       "text": "Oh, that's right.",
       "speaker": "乘客",
-      "ipa": "/oʊ ðæts raɪt/",
+      "ipa": "/oʊ ðæts ˈraɪʔ/",
       "image": "rednote/live-lep077/09.webp",
       "sourcePanels": [
         12
       ],
       "focus": "that's right",
       "analysis": {
-        "translation": "噢，对，是这么说。",
+        "translation": "哦，对哦。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'Oh, that's right' is the learner's receipt for a correction: she recognizes the right form as the one she half-knew.",
+          "explanation": "Yes — natural; here it acknowledges a correction, roughly “oh, right, that's how you say it.” “Oh, right” alone is also common.",
           "evidence": [
-            "The phrase confirms the correction rather than her own earlier line.",
-            "It often precedes repeating the correct form aloud — the learning move."
+            "“that's right” usually confirms someone else's statement; here it shows she recognizes the correct form.",
+            "“Oh,” marks sudden realization."
           ]
         },
         "terms": [
           {
             "term": "that's right",
-            "chinese": "对，是那样；没错",
-            "ipa": "/ðæts raɪt/",
-            "originalMeaning": "'That (version) is correct.' Said by the person who was just corrected, it means 'yes — that's the form I was reaching for'.",
+            "chinese": "对；没错",
+            "ipa": "/ˈðæts ˈraɪt/",
+            "originalMeaning": "Used to agree that something is correct or to show you've remembered it; here she accepts the correction.",
             "synonyms": [
-              "that's it",
-              "right, right",
-              "of course (realization)"
+              "right",
+              "of course",
+              "exactly",
+              "you're right"
             ],
             "antonyms": [
-              "that's wrong"
+              "that's wrong",
+              "no"
             ],
             "examples": [
-              "'How long will it take?' — Oh, that's right.",
-              "That's right — I knew it sounded off."
+              "Oh, that's right, the store closes early on Sundays.",
+              "“You're from Ohio, right?” “That's right.”"
             ],
-            "historicalEvolution": "'Right' as 'correct' is Old English riht; the confirming formula 'that's right' is its modern conversational form."
+            "historicalEvolution": "Right, Old English riht, “straight, just,” has meant “correct” since Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊ ðæts raɪt/",
-          "fastIpa": "/oʊ ðæts raɪt/",
-          "carefulSpeakerGuide": "OH / that's RIGHT",
+          "slowIpa": "/oʊ | ˈðæts ˈraɪt/",
+          "fastIpa": "/oʊ ðæts ˈraɪʔ/",
+          "carefulSpeakerGuide": "OH, / that's RIGHT.",
           "fastSpeechFeatures": [
-            "A small 'oh' of recognition, then the firm 'right'."
+            "“right”: final /t/ often a glottal stop, [ˈraɪʔ]."
           ],
-          "intonationAndChunking": "Oh, / that's RIGHT. ↘ — realization settling into certainty.",
-          "keyDifference": "None; a receipt formula."
+          "intonationAndChunking": "OH, ↘ / that's RIGHT. ↘ — focus on “right.”",
+          "keyDifference": "Careful speech releases the /t/ of “right”; fluent speech ends in a glottal stop."
         },
         "grammar": {
-          "structure": "Oh + that's right — demonstrative + be + adjective (right = correct).",
+          "structure": "Interjection “Oh,” + copular clause “that's right.”",
           "points": [
             {
-              "label": "right 的「正确」义",
+              "label": "Fixed response",
               "excerpt": "that's right",
-              "explanation": "right 在这里是形容词「正确的」：That's right（对）/ You're right（你说得对）/ the right way（正确的说法）。和方向义「右边」是同一个词的两个义项。"
+              "explanation": "A set phrase in which “that” refers to the previous statement; it agrees or acknowledges."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a passenger in a car nodding as a corrected English sentence clicks for her, no text.",
-        "naturalSpeechIpa": "/oʊ ðæts raɪt/"
+        "imagePrompt": "Photorealistic 16:9 close-up inside a car: a young woman in the back seat nods with a small embarrassed smile, realizing her mistake, while the driver glances back kindly; soft daylight through the windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊ ðæts ˈraɪʔ/"
       }
     },
     {
       "id": "10",
       "text": "I'll keep that in mind.",
       "speaker": "乘客",
-      "ipa": "/aɪl kip ðæt ɪn maɪnd/",
+      "ipa": "/al ˈkip ðæɾɪn ˈmaɪnd/",
       "image": "rednote/live-lep077/10.webp",
       "sourcePanels": [
         13
       ],
       "focus": "keep that in mind",
       "analysis": {
-        "translation": "我会记住这一点的。",
+        "translation": "我会记住的。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'I'll keep that in mind' is the standard promise to remember a tip, used identically in American workplaces and classrooms.",
+          "explanation": "Yes — a natural, common way to say you'll remember advice or a correction, used across English.",
           "evidence": [
-            "The phrase thanks the corrector and commits to the correction in one move.",
-            "Its workplace twin is 'Keep in mind that…' (remember that…)."
+            "“keep that in mind” means remember it for future use.",
+            "“I'll” is the willingness/promise use of “will.”"
           ]
         },
         "terms": [
           {
-            "term": "keep in mind",
-            "chinese": "记住；记在心里",
-            "ipa": "/kip ɪn maɪnd/",
-            "originalMeaning": "To hold something in memory for future use. 'Keep that in mind' stores a specific tip; 'keep in mind that…' introduces a fact to remember.",
+            "term": "keep (something) in mind",
+            "chinese": "记住；放在心上",
+            "ipa": "/ˈkip ... ɪn ˈmaɪnd/",
+            "originalMeaning": "To remember information and consider it later; here she promises to remember the correct phrasing.",
             "synonyms": [
               "bear in mind",
               "remember",
-              "note"
+              "make a note of"
             ],
             "antonyms": [
               "forget",
-              "overlook"
+              "ignore"
             ],
             "examples": [
-              "I'll keep that in mind — 'How long will it take?'",
-              "Keep in mind, the office closes early on Fridays."
+              "Keep in mind that the museum is closed on Mondays.",
+              "Thanks for the tip; I'll keep it in mind."
             ],
-            "historicalEvolution": "'Mind' as the seat of memory is Old English gemynd; 'keep in mind' treats memory as a container you deliberately hold things in."
+            "historicalEvolution": "Mind, Old English gemynd, “memory”; “keep in mind” is recorded from the 1500s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪl kip ðæt ɪn maɪnd/",
-          "fastIpa": "/aɪl kip ðæt ɪn maɪnd/",
-          "carefulSpeakerGuide": "I'll KEEP that in MIND",
+          "slowIpa": "/aɪl ˈkip ˈðæt ɪn ˈmaɪnd/",
+          "fastIpa": "/al ˈkip ðæɾɪn ˈmaɪnd/",
+          "carefulSpeakerGuide": "I'll KEEP that in MIND.",
           "fastSpeechFeatures": [
-            "'that in' links smoothly; the promise lands on 'mind'."
+            "“that in”: the /t/ flaps before the vowel, [ðæɾɪn].",
+            "“I'll”: reduces to [al] or [əl].",
+            "“mind”: the final /d/ is lightly released or unreleased."
           ],
-          "intonationAndChunking": "I'll keep that in MIND. ↘ — a small, sincere commitment.",
-          "keyDifference": "None — promise formulas are pronounced in full."
+          "intonationAndChunking": "I'll KEEP that in MIND. ↘ — focus on “mind.”",
+          "keyDifference": "Careful speech releases the /t/ in “that”; fluent speech flaps it and links “that in.”"
         },
         "grammar": {
-          "structure": "I'll + keep + that + in mind — future commitment with a fixed prepositional idiom.",
+          "structure": "Simple clause: subject “I” + modal “'ll” + verb “keep” + object “that” + prepositional phrase “in mind.”",
           "points": [
             {
-              "label": "keep … in mind 的结构",
+              "label": "Separable fixed expression",
               "excerpt": "keep that in mind",
-              "explanation": "要记的东西放在 keep 和 in mind 中间：keep the address in mind / keep it in mind。反过来提醒别人是 Keep in mind that + 句子。"
+              "explanation": "A short object like “that” goes between “keep” and “in mind”; a long object goes at the end: “keep in mind that...”."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a passenger repeating a corrected phrase to herself in the back seat, determined to remember it, no text.",
-        "naturalSpeechIpa": "/aɪl kip ðæt ɪn maɪnd/"
+        "imagePrompt": "Photorealistic 16:9 medium shot inside a car: a young passenger nods thoughtfully and taps her temple, showing she will remember, as the driver smiles in the rearview mirror; soft daylight, highway outside. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/al ˈkip ðæɾɪn ˈmaɪnd/"
       }
     },
     {
       "id": "11",
       "text": "Thank you!",
       "speaker": "乘客",
-      "ipa": "/θæŋk ju/",
+      "ipa": "/ˈθæŋkjə/",
       "image": "rednote/live-lep077/11.webp",
       "sourcePanels": [
         14
       ],
       "focus": "Thank you",
       "analysis": {
-        "translation": "谢谢你！",
+        "translation": "谢谢！",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — a full 'Thank you!' (not the lighter 'Thanks') fits here: he gave her a free English lesson, a favor above the ride itself.",
+          "explanation": "Yes — the standard expression of thanks in all English.",
           "evidence": [
-            "Americans upgrade to 'Thank you!' when the help goes beyond the transaction.",
-            "It closes the correction sequence before the ride talk resumes."
+            "“Thank you” is slightly more emphatic than “Thanks.”",
+            "Exclamation reflects warm, sincere gratitude."
           ]
         },
         "terms": [
           {
             "term": "thank you",
-            "chinese": "谢谢你",
-            "ipa": "/θæŋk ju/",
-            "originalMeaning": "The full gratitude formula — historically short for 'I thank you'. The unshortened form carries more weight than 'Thanks'.",
+            "chinese": "谢谢",
+            "ipa": "/ˈθæŋk ju/",
+            "originalMeaning": "The standard expression of gratitude; here she thanks the driver for the correction.",
             "synonyms": [
-              "thanks a lot",
-              "thank you so much (stronger)"
+              "thanks",
+              "I appreciate it",
+              "much appreciated"
             ],
             "antonyms": [],
             "examples": [
-              "Thank you! I'll keep that in mind.",
-              "Thank you for the correction."
+              "Thank you for holding the door.",
+              "Thank you, that was really helpful."
             ],
-            "historicalEvolution": "Old English þancian ('to thank', from þanc, 'thought/gratitude'); the standalone formula replaced the full clause by the early modern period."
+            "historicalEvolution": "Shortened from “I thank you”; thank comes from Old English þancian."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/θæŋk ju/",
-          "fastIpa": "/θæŋk ju/",
-          "carefulSpeakerGuide": "THANK you",
+          "slowIpa": "/ˈθæŋk ju/",
+          "fastIpa": "/ˈθæŋkjə/",
+          "carefulSpeakerGuide": "THANK you!",
           "fastSpeechFeatures": [
-            "Bright and complete — gratitude is not reduced."
+            "“Thank”: starts with [θ], not [s] or [t].",
+            "“you”: weakens to [jə] and links to the [k]."
           ],
-          "intonationAndChunking": "THANK you! ↗ — a warm peak on 'thank'.",
-          "keyDifference": "None; the full form is the point."
+          "intonationAndChunking": "THANK you! ↘ — high on “thank,” falling; focus on “thank.”",
+          "keyDifference": "Careful speech gives “you” a full [u]; fluent speech reduces it to [jə]."
         },
         "grammar": {
-          "structure": "Formulaic utterance: (I) thank you — subject ellipted, verb + object remaining.",
+          "structure": "Formula: verb “Thank” + object “you,” with the subject “I” omitted.",
           "points": [
             {
-              "label": "Thanks 与 Thank you 的梯度",
-              "excerpt": "Thank you!",
-              "explanation": "小事用 Thanks，超出预期的帮助用 Thank you!，大恩用 Thank you so much。和 LEP.73 里换杯水的 Thanks. 对照，正好是一组梯度。"
+              "label": "Ellipsis of the subject",
+              "excerpt": "Thank you",
+              "explanation": "Short for “I thank you”; the subject is always dropped in this formula."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a passenger smiling gratefully at her driver from the back seat, no text.",
-        "naturalSpeechIpa": "/θæŋk ju/"
+        "imagePrompt": "Photorealistic 16:9 close-up inside a car: a young woman in the back seat smiles warmly and says thanks to the driver, who smiles back in the rearview mirror; soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈθæŋkjə/"
       }
     },
     {
@@ -749,66 +810,96 @@
       "text": "Um... About forty minutes if traffic is smooth.",
       "speaker": "司机",
       "sourceText": "Emm... About forty minutes if traffic is smooth.",
-      "ipa": "/ʌm əˈbaʊt ˈfɔrti ˈmɪnɪts ɪf ˈtræfɪk ɪz smuð/",
+      "ipa": "/əm əˈbaʊʔ ˈfɔrɾi ˈmɪnəts ɪf ˈtræfɪks ˈsmuð/",
       "image": "rednote/live-lep077/12.webp",
       "sourcePanels": [
         16
       ],
       "focus": "traffic is smooth",
       "analysis": {
-        "translation": "嗯……如果路况顺畅的话，大概四十分钟。",
+        "translation": "呃……路上不堵的话，大概四十分钟。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — estimating a ride as 'about forty minutes if traffic is smooth' is exactly a US driver's answer: a round number, hedged by the traffic condition. (The caption again spells the hesitation 'Emm...' [sic]; read it as 'Um...'.)",
+          "status": "not_american",
+          "explanation": "No — understandable, but “if traffic is smooth” calques the Chinese phrase for “smooth-flowing traffic”; Americans say “About forty minutes if traffic's light,” “if there's no traffic,” or “if traffic cooperates.”",
           "evidence": [
-            "American time estimates default to 'about + round number'.",
-            "'Traffic is smooth / light / heavy' is the everyday traffic scale; 'smooth' is the episode's chosen word and a natural one."
+            "“traffic is smooth” is rare in American speech; “light traffic” vs. “heavy traffic” is the standard pair.",
+            "“About forty minutes” is a natural elliptical answer to “How long will it take?”",
+            "“if there's no traffic” is the most common casual phrasing."
           ]
         },
         "terms": [
           {
-            "term": "traffic is smooth",
-            "chinese": "路况顺畅；不堵车",
-            "ipa": "/ˈtræfɪk ɪz smuð/",
-            "originalMeaning": "'Smooth' traffic flows without stops — the opposite of congested. Drivers also say 'traffic is light' (few cars) or 'moving well'.",
+            "term": "if traffic is light",
+            "chinese": "如果路上不堵",
+            "ipa": "/ɪf ˈtræfɪk ɪz ˈlaɪt/",
+            "originalMeaning": "If there are few cars on the road; the idiomatic American wording for what this line calls “traffic is smooth.”",
             "synonyms": [
-              "traffic is light",
-              "traffic is moving"
+              "if there's no traffic",
+              "if traffic cooperates",
+              "if the roads are clear"
             ],
             "antonyms": [
-              "traffic is heavy",
-              "traffic is backed up"
+              "if traffic is heavy",
+              "if there's traffic",
+              "if we hit traffic"
             ],
             "examples": [
-              "About forty minutes if traffic is smooth.",
-              "Traffic was smooth all the way to the airport."
+              "It's twenty minutes to downtown if traffic is light.",
+              "We'll make it by seven if traffic cooperates."
             ],
-            "historicalEvolution": "'Traffic' (from Italian traffico, 'trade, movement') narrowed from commerce to vehicles in the 19th century; 'smooth' for unimpeded flow is its natural partner metaphor."
+            "historicalEvolution": "Traffic, from Italian traffico, “trade,” came to mean vehicles moving on roads in the 1800s; “light” and “heavy” traffic followed in the 20th century."
+          },
+          {
+            "term": "about (+ amount)",
+            "chinese": "大约",
+            "ipa": "/əˈbaʊt/",
+            "originalMeaning": "Approximately; used before numbers and amounts; here it gives an estimated travel time.",
+            "synonyms": [
+              "around",
+              "roughly",
+              "approximately"
+            ],
+            "antonyms": [
+              "exactly",
+              "precisely"
+            ],
+            "examples": [
+              "The movie is about two hours long.",
+              "I'll be there in about ten minutes."
+            ],
+            "historicalEvolution": "About, Old English onbutan, “on the outside of”; the sense “approximately” is recorded from the 1300s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ʌm əˈbaʊt ˈfɔrti ˈmɪnɪts ɪf ˈtræfɪk ɪz smuð/",
-          "fastIpa": "/ʌm əˈbaʊt ˈfɔrti ˈmɪnɪts ɪf ˈtræfɪk ɪz smuð/",
-          "carefulSpeakerGuide": "UM / a-BOUT FOR-ty MIN-utes if TRAF-fic is SMOOTH",
+          "slowIpa": "/ʌm | əˈbaʊt ˈfɔrti ˈmɪnəts ɪf ˈtræfɪk ɪz ˈsmuð/",
+          "fastIpa": "/əm əˈbaʊʔ ˈfɔrɾi ˈmɪnəts ɪf ˈtræfɪks ˈsmuð/",
+          "carefulSpeakerGuide": "Um... / a-BOUT FOR-ty MIN-utes / if TRAF-fic is SMOOTH.",
           "fastSpeechFeatures": [
-            "The /t/ in 'forty' flaps for most Americans: /ˈfɔrti/ approaches 'fordy'.",
-            "'if traffic' links without a pause."
+            "“about forty”: glottal /t/ before /f/, [əˈbaʊʔ ˈfɔr-].",
+            "“forty”: the /t/ flaps after /r/, [ˈfɔrɾi].",
+            "“traffic is”: “is” contracts onto the noun, [ˈtræfɪks].",
+            "“smooth”: ends in voiced [ð]."
           ],
-          "intonationAndChunking": "Um... / About forty minutes / if traffic is smooth. ↘ — estimate first, condition as the tail.",
-          "keyDifference": "Fluent speech flaps 'forty'; careful speech keeps a crisp /t/."
+          "intonationAndChunking": "Um... → / aBOUT FORty MINutes ↗ / if TRAFfic is SMOOTH. ↘ — focus on “forty minutes.”",
+          "keyDifference": "Careful speech keeps “traffic is” as two words; fluent speech contracts it to [ˈtræfɪks] and flaps “forty.”"
         },
         "grammar": {
-          "structure": "Elliptical answer: (It'll take) about forty minutes + if-clause (if traffic is smooth) — condition after the estimate.",
+          "structure": "Filler “Um...” + elliptical answer “About forty minutes” + conditional clause “if traffic is smooth.”",
           "points": [
             {
-              "label": "if 条件句的后置",
+              "label": "Elliptical answer",
+              "excerpt": "About forty minutes",
+              "explanation": "Short for “It will take about forty minutes”; answering with just the information is normal in conversation."
+            },
+            {
+              "label": "Conditional clause in the present",
               "excerpt": "if traffic is smooth",
-              "explanation": "报时间时先给数字、再补条件：About forty minutes if traffic is smooth. if 从句后置是口语估算的常态，不必每次都把 If… 放在句首。"
+              "explanation": "The present tense after “if” refers to the future trip; “if traffic will be smooth” would be wrong. “traffic” is uncountable, so no article."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a driver glancing at the road ahead, estimating the drive time to a hotel, no text.",
-        "naturalSpeechIpa": "/ʌm əˈbaʊt ˈfɔrti ˈmɪnɪts ɪf ˈtræfɪk ɪz smuð/"
+        "imagePrompt": "Photorealistic 16:9 interior shot from the back seat: a driver glances at the navigation map on his dashboard phone while answering a passenger, a freely flowing highway ahead under natural daylight; screen content blurred and unreadable. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əm əˈbaʊʔ ˈfɔrɾi ˈmɪnəts ɪf ˈtræfɪks ˈsmuð/"
       }
     },
     {
@@ -816,127 +907,156 @@
       "text": "How do I pay you?",
       "speaker": "乘客",
       "sourceText": "How I pay you?",
-      "ipa": "/haʊ də aɪ peɪ ju/",
+      "ipa": "/ˈhaʊ ɾə ˈpeɪ jə/",
       "image": "rednote/live-lep077/13.webp",
       "sourcePanels": [
         17
       ],
       "focus": "How do I pay you",
       "analysis": {
-        "translation": "我该怎么付钱给你？",
+        "translation": "我要怎么付钱给你？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "No — not in her original form: 'How I pay you?' keeps statement word order and drops the auxiliary 'do' — a classic learner question that the video leaves uncorrected (the driver just moves on to payment methods). This card teaches the correct 'How do I pay you?' Memorize the frame: English questions need the helper verb.",
+          "status": "shared",
+          "explanation": "Yes — correct and natural; it fixes the learner's “How I pay you?” by adding the auxiliary “do.” With Uber, “How do I pay?” or “Do I pay you or the app?” is also common.",
           "evidence": [
-            "Present-simple questions require do/does: 'How do I pay?', 'Where does it stop?'",
-            "Statement-order questions ('How I pay you?') are understood but instantly mark the speaker as a learner."
+            "“How do I” is the standard way to ask about a method or procedure.",
+            "“do” is required for question inversion with a main verb.",
+            "“pay you” names who receives the money."
           ]
         },
         "terms": [
           {
-            "term": "pay",
-            "chinese": "付款；付钱给……",
-            "ipa": "/peɪ/",
-            "originalMeaning": "'Pay you' = hand the money to you personally. In a rideshare the honest answer is usually 'you don't pay me — it goes through the app', which is where the conversation goes next.",
+            "term": "How do I ...?",
+            "chinese": "我该怎么……？",
+            "ipa": "/ˈhaʊ du aɪ/",
+            "originalMeaning": "A question pattern asking for the method of doing something; here she asks about payment options.",
             "synonyms": [
-              "pay for (the thing)",
-              "settle up"
+              "What's the best way to ...?",
+              "How should I ...?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "How do I get to the subway from here?",
+              "How do I turn off notifications on this thing?"
+            ],
+            "historicalEvolution": "Do-support in questions became standard in English during the 1500s–1600s."
+          },
+          {
+            "term": "pay (someone)",
+            "chinese": "付钱给（某人）",
+            "ipa": "/ˈpeɪ/",
+            "originalMeaning": "To give someone money for goods or a service; here it asks how to pay the driver.",
+            "synonyms": [
+              "settle up with",
+              "pay for the ride"
             ],
             "antonyms": [
-              "owe",
-              "be owed"
+              "get paid",
+              "owe"
             ],
             "examples": [
-              "How do I pay you? — It goes through the app.",
-              "Can I pay you in cash?"
+              "Can I pay you back tomorrow?",
+              "We paid the contractor half up front."
             ],
-            "historicalEvolution": "From Latin pacare ('to pacify' — a payment pacified a creditor); the word has meant settling debts for a thousand years."
+            "historicalEvolution": "Pay comes via Old French paier from Latin pacare, “to pacify,” i.e. to satisfy a creditor."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/haʊ du aɪ peɪ ju/",
-          "fastIpa": "/haʊ də aɪ peɪ ju/",
-          "carefulSpeakerGuide": "HOW do I PAY you",
+          "slowIpa": "/ˈhaʊ du aɪ ˈpeɪ ju/",
+          "fastIpa": "/ˈhaʊ ɾə ˈpeɪ jə/",
+          "carefulSpeakerGuide": "HOW do I PAY you?",
           "fastSpeechFeatures": [
-            "'do' reduces to /də/ before 'I'; the question's content words stay strong."
+            "“do I”: collapses to [ɾə] or [dəaɪ] in fast speech.",
+            "“you”: weak [jə]."
           ],
-          "intonationAndChunking": "How do I PAY you? ↗ — a practical question with a clean rise.",
-          "keyDifference": "Fluent speech lightens 'do'; careful speech restores it — but in neither version may 'do' be deleted."
+          "intonationAndChunking": "HOW do I PAY you? ↘ — wh-question with a fall; focus on “pay.”",
+          "keyDifference": "Careful speech says “do I” as [du aɪ]; fluent speech compresses it to a near-single syllable."
         },
         "grammar": {
-          "structure": "How + do + I + pay + you — wh-question with do-support, the piece her original line was missing.",
+          "structure": "Wh-question: “How” + auxiliary “do” + subject “I” + verb “pay” + object “you.”",
           "points": [
             {
-              "label": "疑问句必须有助动词 do",
-              "excerpt": "How do I pay you?",
-              "explanation": "原句 How I pay you? [sic] 是把陈述句直接加问号——中国学生最顽固的错误之一。一般现在时提问必须请 do/does 出场：How do I…? / What does it…?，动词随之用原形。"
+              "label": "Do-support in a wh-question",
+              "excerpt": "How do I pay",
+              "explanation": "With a main verb, a question needs “do” before the subject; “How I pay you?” lacks it and is ungrammatical."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a passenger in a car asking the driver how to pay for the ride, holding her phone and wallet, no text.",
-        "naturalSpeechIpa": "/haʊ də aɪ peɪ ju/"
+        "imagePrompt": "Photorealistic 16:9 interior shot inside a car: a young woman in the back seat holds her wallet and looks questioningly at the driver, who half-turns to answer; soft daylight through windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈhaʊ ɾə ˈpeɪ jə/"
       }
     },
     {
       "id": "14",
       "text": "Haha, no such thing as a cash card!",
       "speaker": "司机",
-      "ipa": "/hɑhɑ noʊ sʌtʃ θɪŋ əz ə kæʃ kɑrd/",
+      "ipa": "/hɑˈhɑ noʊ ˈsʌtʃ ˈθɪŋəzə ˈkæʃ ˈkɑrd/",
       "image": "rednote/live-lep077/14.webp",
       "sourcePanels": [
         19
       ],
       "focus": "no such thing as",
       "analysis": {
-        "translation": "哈哈，根本没有「现金卡」这种东西！",
+        "translation": "哈哈，没有“现金卡”这种说法！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'No such thing as…' is the playful American dismissal of an invented category; his laughter plus the formula corrects without scolding.",
+          "status": "shared",
+          "explanation": "Yes — natural casual speech; “(There's) no such thing as ...” is the usual way to say something doesn't exist. Strictly, “cash card” does exist (some debit and gift cards), so “Nobody says ‘cash card’” would be more accurate.",
           "evidence": [
-            "The frame dismisses the concept, not the person: 'There's no such thing as a free lunch.'",
-            "It sets up his real question — 'You mean a credit card, right?'"
+            "“no such thing as” is a fixed phrase meaning “does not exist.”",
+            "The subject “There's” is dropped, common in casual speech.",
+            "“Haha” is laughter rendered as speech, friendly rather than mocking."
           ]
         },
         "terms": [
           {
-            "term": "no such thing as",
-            "chinese": "根本没有……这种东西（说法）",
-            "ipa": "/noʊ sʌtʃ θɪŋ əz/",
-            "originalMeaning": "The denial formula: the category itself doesn't exist. Full form: 'There's no such thing as X.' Here the subject is dropped in laughter.",
+            "term": "(there's) no such thing as",
+            "chinese": "根本没有……这种东西",
+            "ipa": "/ˈnoʊ ˈsʌtʃ ˌθɪŋ æz/",
+            "originalMeaning": "Used to say that something does not exist or is not real; here the driver says “cash card” is not a thing in English.",
             "synonyms": [
-              "doesn't exist",
-              "not a thing (slangy)"
+              "there isn't any",
+              "that doesn't exist",
+              "nobody says"
             ],
-            "antonyms": [],
+            "antonyms": [
+              "there's such a thing as"
+            ],
             "examples": [
-              "No such thing as a cash card — you mean a credit card.",
-              "There's no such thing as too much garlic."
+              "There's no such thing as a free lunch.",
+              "There's no such thing as a dumb question."
             ],
-            "historicalEvolution": "'Such' (Old English swylc, 'so-like') plus 'thing' built the non-existence formula; it has been dismissing imaginary categories for centuries."
+            "historicalEvolution": "The phrase “no such thing” is recorded from the 1500s and has long been used to deny something exists."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/hɑhɑ noʊ sʌtʃ θɪŋ æz ə kæʃ kɑrd/",
-          "fastIpa": "/hɑhɑ noʊ sʌtʃ θɪŋ əz ə kæʃ kɑrd/",
-          "carefulSpeakerGuide": "Ha-ha / NO such THING as a CASH CARD",
+          "slowIpa": "/hɑˈhɑ | ˈnoʊ ˈsʌtʃ ˈθɪŋ æz ə ˈkæʃ ˈkɑrd/",
+          "fastIpa": "/hɑˈhɑ noʊ ˈsʌtʃ ˈθɪŋəzə ˈkæʃ ˈkɑrd/",
+          "carefulSpeakerGuide": "Ha-HA, / no SUCH thing as a CASH CARD!",
           "fastSpeechFeatures": [
-            "'as a' runs together as /əz ə/; the invented term gets mock-solemn clarity."
+            "“thing as a”: links into one run, [ˈθɪŋəzə].",
+            "“as”: weak [əz].",
+            "“card”: rhotic [ˈkɑrd]."
           ],
-          "intonationAndChunking": "Haha, / no such thing as a cash card! ↗ — amusement rising into the dismissal.",
-          "keyDifference": "Fluent speech links 'thing as a'; careful speech separates them."
+          "intonationAndChunking": "HaHA, ↘ / no SUCH thing as a CASH CARD! ↘ — focus on “cash card,” the term being rejected.",
+          "keyDifference": "Careful speech separates “as a”; fluent speech links “thing as a” and weakens “as” to [əz]."
         },
         "grammar": {
-          "structure": "(There's) no such thing as + noun phrase — existential denial with the opener ellipted.",
+          "structure": "Laughter “Haha,” + elliptical existential clause “[There's] no such thing as a cash card.”",
           "points": [
             {
-              "label": "no such thing as 的否定存在",
+              "label": "Ellipsis of “There's”",
               "excerpt": "no such thing as a cash card",
-              "explanation": "否定某个东西「存在」的说法：There's no such thing as X（根本没有 X 这回事）。比 X doesn't exist 更口语、更有画面感，常用于纠正生造概念。"
+              "explanation": "Short for “There's no such thing as a cash card”; dropping “There's” makes it sound quick and casual."
+            },
+            {
+              "label": "“such” + noun + “as”",
+              "excerpt": "such thing as",
+              "explanation": "“such ... as” introduces the example being denied; “no” negates the whole noun phrase."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a driver laughing kindly in the front seat while telling his passenger that her invented card type doesn't exist, no text.",
-        "naturalSpeechIpa": "/hɑhɑ noʊ sʌtʃ θɪŋ əz ə kæʃ kɑrd/"
+        "imagePrompt": "Photorealistic 16:9 interior shot in a car: a cheerful driver laughs good-naturedly as he glances back at his young passenger, who holds up a bank card with a puzzled look; soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hɑˈhɑ noʊ ˈsʌtʃ ˈθɪŋəzə ˈkæʃ ˈkɑrd/"
       }
     },
     {
@@ -944,7 +1064,7 @@
       "text": "You mean a credit card, right?",
       "speaker": "司机",
       "sourceText": "Can I use cash card?",
-      "ipa": "/jə min ə ˈkrɛdɪt kɑrd raɪt/",
+      "ipa": "/jə ˈminə ˈkrɛɾɪʔ ˌkɑrd ˈraɪʔ/",
       "image": "rednote/live-lep077/15.webp",
       "sourcePanels": [
         18,
@@ -952,80 +1072,90 @@
       ],
       "focus": "credit card",
       "analysis": {
-        "translation": "你是想说信用卡，对吧？",
+        "translation": "你是说信用卡吧？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'You mean…, right?' is the standard American repair offer: guess the intended word and hand it back for confirmation. Her original 'Can I use cash card?' mixes two opposites — cash is paper money, a card is plastic; the video flags 'cash card' with a red ✗.",
+          "status": "shared",
+          "explanation": "Yes — natural; “You mean ..., right?” is a common, polite way to check what someone meant.",
           "evidence": [
-            "In US English the card family is credit card / debit card / gift card — 'cash card' is not among them.",
-            "'You mean…?' is how natives correct each other without embarrassment."
+            "“You mean” offers a correction gently.",
+            "The tag “right?” asks for confirmation, very common in American speech.",
+            "Americans often just say “card” and distinguish “credit” and “debit” only when it matters."
           ]
         },
         "terms": [
           {
-            "term": "credit card",
-            "chinese": "信用卡",
-            "ipa": "/ˈkrɛdɪt kɑrd/",
-            "originalMeaning": "The card that borrows the bank's money per purchase, billed later — as opposed to a debit card, which spends your own balance immediately.",
+            "term": "you mean ..., right?",
+            "chinese": "你是说……对吧？",
+            "ipa": "/ju ˈmin ... ˈraɪt/",
+            "originalMeaning": "A pattern used to check or gently correct what someone meant; here it suggests “credit card” instead of “cash card.”",
             "synonyms": [
-              "charge card (a variant that requires full monthly payment)"
-            ],
-            "antonyms": [
-              "debit card",
-              "cash"
-            ],
-            "examples": [
-              "You mean a credit card, right?",
-              "I put the hotel on my credit card."
-            ],
-            "historicalEvolution": "'Credit' (Latin credere, 'trust') — the card, introduced in the 1950s (Diners Club, then bank cards), made 'trust' plastic."
-          },
-          {
-            "term": "you mean…?",
-            "chinese": "你是想说……吧？",
-            "ipa": "/jə min/",
-            "originalMeaning": "The mind-reading check: offer your best guess of the intended word or meaning and let the speaker confirm. The kindest correction tool in conversation.",
-            "synonyms": [
-              "do you mean…?",
-              "you're saying…?"
+              "do you mean",
+              "I think you mean",
+              "are you talking about"
             ],
             "antonyms": [],
             "examples": [
-              "You mean a credit card, right?",
-              "You mean the meeting moved?"
+              "You mean the Italian place on Fifth, right?",
+              "You mean next Friday, right? Not this one?"
             ],
-            "historicalEvolution": "'Mean' in the 'intend to convey' sense is Old English mænan; the checking formula is its modern conversational crystallization."
+            "historicalEvolution": "Mean comes from Old English mænan, “to intend, signify”; the tag “right?” for confirmation is common in 20th-century American speech."
+          },
+          {
+            "term": "credit card",
+            "chinese": "信用卡",
+            "ipa": "/ˈkrɛdɪt ˌkɑrd/",
+            "originalMeaning": "A card that lets you buy things now and pay the bank later; here it is the correct term the driver supplies.",
+            "synonyms": [
+              "card",
+              "plastic (informal)"
+            ],
+            "antonyms": [
+              "cash",
+              "debit card"
+            ],
+            "examples": [
+              "Do you take credit cards?",
+              "I put the plane tickets on my credit card."
+            ],
+            "historicalEvolution": "The phrase is recorded from the late 1800s; plastic credit cards became widespread in the US in the 1950s–60s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ju min ə ˈkrɛdɪt kɑrd raɪt/",
-          "fastIpa": "/jə min ə ˈkrɛdɪt kɑrd raɪt/",
-          "carefulSpeakerGuide": "You MEAN a CRED-it CARD / RIGHT",
+          "slowIpa": "/ju ˈmin ə ˈkrɛdɪt ˌkɑrd | ˈraɪt/",
+          "fastIpa": "/jə ˈminə ˈkrɛɾɪʔ ˌkɑrd ˈraɪʔ/",
+          "carefulSpeakerGuide": "You MEAN a CRED-it card, / RIGHT?",
           "fastSpeechFeatures": [
-            "'You' reduces to /jə/; the offered word 'credit card' is pronounced at full clarity — it's the lesson."
+            "“mean a”: links, [ˈminə].",
+            "“credit”: /d/ flaps, /t/ becomes a glottal stop before /k/, [ˈkrɛɾɪʔ].",
+            "“right”: final glottal stop, [ˈraɪʔ]."
           ],
-          "intonationAndChunking": "You mean a CREDIT CARD, / right? ↗ — the guess, then the confirmation tag.",
-          "keyDifference": "Fluent speech shrinks 'you'; the correction itself is never reduced."
+          "intonationAndChunking": "You mean a CREDit card, ↘ / RIGHT? ↗ — fall on the suggestion, rise on the tag; focus on “credit.”",
+          "keyDifference": "Careful speech releases the /t/ in “credit”; fluent speech flaps the /d/ and glottalizes the /t/, linking “mean a.”"
         },
         "grammar": {
-          "structure": "You mean + noun phrase + right? — guess-and-confirm repair structure.",
+          "structure": "Declarative clause “You mean a credit card” + tag “right?” used as a confirmation question.",
           "points": [
             {
-              "label": "cash card 为什么不存在",
-              "excerpt": "credit card",
-              "explanation": "cash（现金）和 card（卡）是两种对立的支付媒介，拼在一起自相矛盾。英语的卡类词汇按「钱从哪来」分类：credit card 刷银行的钱、debit card 刷自己的余额、gift card 刷预存的钱——没有 cash card 的位置。"
+              "label": "Declarative question with a tag",
+              "excerpt": "credit card, right?",
+              "explanation": "A statement plus “right?” asks for confirmation; it is softer than a direct correction like “It's called a credit card.”"
+            },
+            {
+              "label": "Compound noun stress",
+              "excerpt": "a credit card",
+              "explanation": "In the compound “credit card,” the main stress falls on “credit.”"
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a driver turning slightly to offer his passenger the right word for the card she means, no text.",
-        "naturalSpeechIpa": "/jə min ə ˈkrɛdɪt kɑrd raɪt/"
+        "imagePrompt": "Photorealistic 16:9 interior shot from the back seat: a driver turns slightly and gestures toward a credit card the young passenger is holding up, with a helpful questioning look; soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jə ˈminə ˈkrɛɾɪʔ ˌkɑrd ˈraɪʔ/"
       }
     },
     {
       "id": "16",
       "text": "You can pay with your credit card in the Uber app, or just cash if you want.",
       "speaker": "司机",
-      "ipa": "/jə kən peɪ wɪð jər ˈkrɛdɪt kɑrd ɪn ði ˈubər æp ɔr dʒəst kæʃ ɪf jə wɑnt/",
+      "ipa": "/jə kən ˈpeɪ wɪθ jɚ ˈkrɛɾɪʔ ˌkɑrd ɪn ði ˈubɚ ˈæp ɚ dʒəs ˈkæʃ ɪf jə ˈwɑnt/",
       "image": "rednote/live-lep077/16.webp",
       "sourcePanels": [
         21,
@@ -1034,183 +1164,237 @@
       ],
       "focus": "pay with your credit card",
       "analysis": {
-        "translation": "你可以在 Uber 软件里用信用卡支付，或者想付现金也行。",
+        "translation": "你可以在Uber App里用信用卡付，想付现金也行。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is the practical truth of US rideshare: payment lives in the app. (The video's Chinese captions under the three split panels are swapped between the first two panels [per the prep notes]; the English order given here is the correct one.)",
+          "status": "shared",
+          "explanation": "Yes — natural casual phrasing; “or just cash” is an elliptical alternative that sounds normal in speech. (In the US, Uber rides are normally paid in the app; cash is accepted only in some markets.)",
           "evidence": [
-            "'Pay with + instrument' (pay with a card / with cash / with your phone) is the standard payment frame.",
-            "'Or just cash if you want' leaves the choice open in classic American service style."
+            "“pay with your credit card” uses “with” for the means of payment; “pay by credit card” is a more formal variant.",
+            "“or just cash” leaves out “pay with”; “just” presents cash as the simple option.",
+            "“if you want” makes the alternative optional and friendly."
           ]
         },
         "terms": [
           {
-            "term": "pay with",
-            "chinese": "用……支付",
-            "ipa": "/peɪ wɪð/",
-            "originalMeaning": "'With' names the instrument of payment: pay with a credit card, with cash, with Apple Pay. Contrast 'pay for' (the thing bought) and 'pay' + person (the recipient).",
+            "term": "pay with (a card / cash)",
+            "chinese": "用……付款",
+            "ipa": "/ˈpeɪ wɪθ/",
+            "originalMeaning": "To use a particular method of payment; here it names the credit card and cash options.",
             "synonyms": [
-              "pay by (card)",
-              "use"
+              "pay by",
+              "use",
+              "put it on (a card)"
             ],
             "antonyms": [],
             "examples": [
-              "You can pay with your credit card in the app.",
-              "Can I pay with my phone?"
+              "Can I pay with Apple Pay?",
+              "I usually pay with cash at the farmers market."
             ],
-            "historicalEvolution": "'Pay' from Latin pacare; the instrument-marking 'with' is the old Germanic tool-marker applied to money."
+            "historicalEvolution": "With marking the instrument (“pay with gold”) is old in English; “pay with a card” is 20th-century usage."
+          },
+          {
+            "term": "if you want",
+            "chinese": "如果你想的话",
+            "ipa": "/ɪf ju ˈwɑnt/",
+            "originalMeaning": "Used to offer an option without pressure; here it presents cash as optional.",
+            "synonyms": [
+              "if you'd like",
+              "if you prefer",
+              "if that's easier"
+            ],
+            "antonyms": [],
+            "examples": [
+              "You can stay for dinner if you want.",
+              "I can drive if you want."
+            ],
+            "historicalEvolution": "Want in the sense “wish, desire” developed from an earlier sense “lack” by the 1700s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ju kæn peɪ wɪð jɔr ˈkrɛdɪt kɑrd ɪn ði ˈubər æp ɔr dʒʌst kæʃ ɪf ju wɑnt/",
-          "fastIpa": "/jə kən peɪ wɪð jər ˈkrɛdɪt kɑrd ɪn ði ˈubər æp ɔr dʒəst kæʃ ɪf jə wɑnt/",
-          "carefulSpeakerGuide": "You can PAY with your CRED-it CARD in the U-ber APP / or just CASH if you WANT",
+          "slowIpa": "/ju kæn ˈpeɪ wɪθ jɔr ˈkrɛdɪt ˌkɑrd ɪn ði ˈubɚ ˈæp | ɔr ˈdʒʌst ˈkæʃ ɪf ju ˈwɑnt/",
+          "fastIpa": "/jə kən ˈpeɪ wɪθ jɚ ˈkrɛɾɪʔ ˌkɑrd ɪn ði ˈubɚ ˈæp ɚ dʒəs ˈkæʃ ɪf jə ˈwɑnt/",
+          "carefulSpeakerGuide": "You can PAY with your CRED-it card / in the U-ber APP, / or just CASH / if you WANT.",
           "fastSpeechFeatures": [
-            "'You can' compresses to /jə kən/ and 'or just' to /ɔr dʒəst/ — the options frame shrinks around the two payment methods."
+            "“can”: weak [kən].",
+            "“credit card”: flapped /d/, glottal /t/, [ˈkrɛɾɪʔ ˌkɑrd].",
+            "“or just”: “or” weakens to [ɚ], and the /t/ of “just” drops before /k/, [ɚ dʒəs ˈkæʃ].",
+            "“the Uber”: “the” is [ði] before the vowel."
           ],
-          "intonationAndChunking": "You can pay with your credit card in the Uber app, / or just cash if you want. ↘ — option A in one breath, option B as the relaxed tail.",
-          "keyDifference": "Fluent speech reduces the frame words heavily; careful speech makes the sentence sound like a terms-and-conditions reading."
+          "intonationAndChunking": "You can PAY with your CREDit card ↗ / in the Uber APP, ↗ / or just CASH ↘ / if you WANT. ↘ — list intonation: rise on the first option, fall on the last; focus on “app” and “cash.”",
+          "keyDifference": "Careful speech gives “can,” “your,” “or” full vowels; fluent speech reduces them and drops the /t/ in “just.”"
         },
         "grammar": {
-          "structure": "You can pay with X in the app, or (you can pay) just cash if you want — two options coordinated, second verb phrase ellipted.",
+          "structure": "Main clause “You can pay with your credit card in the Uber app” + coordinated elliptical alternative “or just cash” + conditional “if you want.”",
           "points": [
             {
-              "label": "pay 的三个搭配别混",
-              "excerpt": "pay with your credit card",
-              "explanation": "pay + 人（pay you 付给你）、pay for + 物（pay for the ride 付车费）、pay with + 工具（pay with a card 用卡付）。介词决定钱往哪走，是中国学生的高频混淆点。"
+              "label": "Modal “can” for options",
+              "excerpt": "You can pay",
+              "explanation": "“can” presents what is possible or allowed, offering choices rather than giving orders."
+            },
+            {
+              "label": "Ellipsis in coordination",
+              "excerpt": "or just cash",
+              "explanation": "“pay with” is understood from the first clause, so only the new option “cash” is said."
+            },
+            {
+              "label": "Ellipsis after “want”",
+              "excerpt": "if you want",
+              "explanation": "“to pay with cash” is left out after “want”; “if you want to” is also common."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a driver explaining payment options to his passenger, gesturing at her phone with the ride app open, no text.",
-        "naturalSpeechIpa": "/jə kən peɪ wɪð jər ˈkrɛdɪt kɑrd ɪn ði ˈubər æp ɔr dʒəst kæʃ ɪf jə wɑnt/"
+        "imagePrompt": "Photorealistic 16:9 interior shot inside a car: the driver holds up his phone showing a payment screen in one hand and gestures to cash with the other while the passenger listens; screen content blurred and unreadable; soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jə kən ˈpeɪ wɪθ jɚ ˈkrɛɾɪʔ ˌkɑrd ɪn ði ˈubɚ ˈæp ɚ dʒəs ˈkæʃ ɪf jə ˈwɑnt/"
       }
     },
     {
       "id": "17",
       "text": "Great, I'll just use my card in the app.",
       "speaker": "乘客",
-      "ipa": "/ɡreɪt aɪl dʒəst juz maɪ kɑrd ɪn ði æp/",
+      "ipa": "/ˈɡreɪʔ al dʒəs ˈjuz mə ˈkɑrdɪn ði ˈæp/",
       "image": "rednote/live-lep077/17.webp",
       "sourcePanels": [
         25
       ],
       "focus": "use my card in the app",
       "analysis": {
-        "translation": "好的，那我就直接在软件里用我的卡付。",
+        "translation": "好的，那我就直接在App里用卡付吧。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — she lands the plane perfectly: repeating the driver's own structure back ('use my card in the app') is how learners consolidate, and how natives confirm a plan.",
+          "status": "shared",
+          "explanation": "Yes — natural casual speech; “I'll just use my card” is a typical way to make a simple choice.",
           "evidence": [
-            "'I'll just…' announces a simple decision with no fuss.",
-            "Echoing the correct phrase right after hearing it is the episode's whole learning method."
+            "“Great,” shows she's happy with the options.",
+            "“I'll just” signals a quick, easy decision.",
+            "“my card in the app” is understood as the card saved in the Uber app."
           ]
         },
         "terms": [
           {
-            "term": "in the app",
-            "chinese": "在软件里；在 App 内（完成）",
-            "ipa": "/ɪn ði æp/",
-            "originalMeaning": "The modern location phrase for digital actions: pay in the app, check in the app, change it in the app — the app is treated as a place where things happen.",
+            "term": "I'll just",
+            "chinese": "那我就……吧",
+            "ipa": "/aɪl ˈdʒʌst/",
+            "originalMeaning": "Used to announce a simple decision, with “just” making it sound easy and minimal; here she chooses the app.",
             "synonyms": [
-              "through the app",
-              "on the app (also heard)"
+              "I'll go ahead and",
+              "I think I'll",
+              "I'll simply"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'll just grab a sandwich on the way.",
+              "Never mind, I'll just do it myself."
+            ],
+            "historicalEvolution": "Just as a softening adverb (“simply, only”) is recorded from the 1600s."
+          },
+          {
+            "term": "use my card",
+            "chinese": "用卡付款",
+            "ipa": "/ˈjuz maɪ ˈkɑrd/",
+            "originalMeaning": "To pay by card; here it means the card linked to her Uber account.",
+            "synonyms": [
+              "pay by card",
+              "put it on my card",
+              "charge it to my card"
             ],
             "antonyms": [
-              "in person",
-              "at the counter"
+              "pay cash"
             ],
             "examples": [
-              "I'll just use my card in the app.",
-              "You can tip your driver in the app."
+              "Can I use my card here?",
+              "I'll just use my card; I don't have any cash on me."
             ],
-            "historicalEvolution": "'App' (short for application, popularized after 2008) quickly acquired the spatial 'in the app' framing as phones became the venue of daily transactions."
+            "historicalEvolution": "Card, via French carte from Latin charta, “paper”; “card” alone for a payment card is late-20th-century usage."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɡreɪt aɪl dʒʌst juz maɪ kɑrd ɪn ði æp/",
-          "fastIpa": "/ɡreɪt aɪl dʒəst juz maɪ kɑrd ɪn ði æp/",
-          "carefulSpeakerGuide": "GREAT / I'll just USE my CARD in the APP",
+          "slowIpa": "/ˈɡreɪt | aɪl ˈdʒʌst ˈjuz maɪ ˈkɑrd ɪn ði ˈæp/",
+          "fastIpa": "/ˈɡreɪʔ al dʒəs ˈjuz mə ˈkɑrdɪn ði ˈæp/",
+          "carefulSpeakerGuide": "GREAT, / I'll just USE my CARD / in the APP.",
           "fastSpeechFeatures": [
-            "'just' reduces to /dʒəst/; 'in the app' links with /ði/ before the vowel."
+            "“Great”: final glottal stop, [ˈɡreɪʔ].",
+            "“just use”: the /t/ drops before the consonant /j/, [dʒəs ˈjuz].",
+            "“card in”: linked, [ˈkɑrdɪn].",
+            "“my”: weak [mə]."
           ],
-          "intonationAndChunking": "Great, / I'll just use my card in the app. ↘ — decision announced, case closed.",
-          "keyDifference": "Only 'just' shrinks; the plan itself is stated in full."
+          "intonationAndChunking": "GREAT, ↘ / I'll just USE my CARD ↗ / in the APP. ↘ — focus on “card” and “app.”",
+          "keyDifference": "Careful speech releases the /t/s in “Great” and “just”; fluent speech drops or glottalizes them and links “card in.”"
         },
         "grammar": {
-          "structure": "Great + I'll just use + object (my card) + place (in the app) — decision statement echoing the offered option.",
+          "structure": "Acknowledgment “Great,” + clause “I'll just use my card in the app” (subject + modal + adverb + verb + object + place).",
           "points": [
             {
-              "label": "I'll just… 的决定语气",
+              "label": "“will” for an on-the-spot decision",
               "excerpt": "I'll just use",
-              "explanation": "I'll just + 动词 = 「那我就干脆……吧」，表示在几个选项里轻松选定一个：I'll just take the train. just 在这里是「就这么简单地」。"
+              "explanation": "“will” marks a decision made right now; “just” makes it sound simple."
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a passenger settling back in a car seat, confirming on her phone that she will pay by card in the app, no text.",
-        "naturalSpeechIpa": "/ɡreɪt aɪl dʒəst juz maɪ kɑrd ɪn ði æp/"
+        "imagePrompt": "Photorealistic 16:9 close-up in the back seat of a car: a young woman smiles and taps a payment option on her phone, screen content blurred and unreadable, while the driver's shoulder is visible ahead; soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɡreɪʔ al dʒəs ˈjuz mə ˈkɑrdɪn ði ˈæp/"
       }
     },
     {
       "id": "18",
       "text": "Thank you so much!",
       "speaker": "乘客",
-      "ipa": "/θæŋk ju soʊ mʌtʃ/",
+      "ipa": "/ˈθæŋkjə ˈsoʊ ˈmʌtʃ/",
       "image": "rednote/live-lep077/18.webp",
       "sourcePanels": [
         26
       ],
       "focus": "so much",
       "analysis": {
-        "translation": "非常感谢！",
+        "translation": "太感谢你了！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the ride's final line upgrades to the top of the gratitude scale: he drove her, taught her, and fixed her payment confusion.",
+          "status": "shared",
+          "explanation": "Yes — a warm, natural expression of thanks in all English.",
           "evidence": [
-            "'Thank you so much' is the standard big-favor closer in American speech.",
-            "It bookends her simple 'Thank you!' from the first correction — the gratitude grew with the help."
+            "“so much” intensifies “Thank you,” sounding sincere and enthusiastic.",
+            "Very common in American speech, but not exclusive to it."
           ]
         },
         "terms": [
           {
-            "term": "so much",
-            "chinese": "非常；太……了（加强感谢）",
-            "ipa": "/soʊ mʌtʃ/",
-            "originalMeaning": "In thanks, 'so much' measures the gratitude as a quantity: Thank you so much = thanks to a great amount. It can also stand alone as the whole thank-you.",
+            "term": "thank you so much",
+            "chinese": "太感谢了",
+            "ipa": "/ˈθæŋk ju ˈsoʊ ˈmʌtʃ/",
+            "originalMeaning": "An emphatic expression of thanks; here she thanks the driver warmly for his help.",
             "synonyms": [
-              "very much",
-              "a lot",
-              "a ton (casual)"
+              "thanks a lot",
+              "thank you very much",
+              "I really appreciate it"
             ],
             "antonyms": [],
             "examples": [
-              "Thank you so much for everything!",
-              "Thanks so much — you made it easy."
+              "Thank you so much for coming tonight.",
+              "Thank you so much, you really saved me."
             ],
-            "historicalEvolution": "'Much' (Old English mycel, 'great') with 'so' forms the standard intensified quantity phrase; its gratitude use is formulaic."
+            "historicalEvolution": "“So much” as an intensifier after “thank you” became common in the 20th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/θæŋk ju soʊ mʌtʃ/",
-          "fastIpa": "/θæŋk ju soʊ mʌtʃ/",
-          "carefulSpeakerGuide": "THANK you SO MUCH",
+          "slowIpa": "/ˈθæŋk ju ˈsoʊ ˈmʌtʃ/",
+          "fastIpa": "/ˈθæŋkjə ˈsoʊ ˈmʌtʃ/",
+          "carefulSpeakerGuide": "THANK you so MUCH!",
           "fastSpeechFeatures": [
-            "'so much' is lengthened and warm — gratitude stretches its words."
+            "“Thank you”: [θ] onset, “you” weakens and links, [ˈθæŋkjə].",
+            "“so”: often lengthened for warmth."
           ],
-          "intonationAndChunking": "Thank you SO MUCH! ↗ — the peak of the episode's politeness arc.",
-          "keyDifference": "None; full-form gratitude."
+          "intonationAndChunking": "THANK you SO MUCH! ↘ — peaks on “thank” and “so,” falling on “much”; focus on “so much.”",
+          "keyDifference": "Careful speech gives “you” a full [u]; fluent speech reduces it and stretches “so” for emphasis."
         },
         "grammar": {
-          "structure": "Thank you + so much (degree adverbial) — the maximal standard gratitude formula.",
+          "structure": "Formula “Thank you” (subject omitted) + intensifying adverb phrase “so much.”",
           "points": [
             {
-              "label": "致谢梯度的顶格",
-              "excerpt": "Thank you so much",
-              "explanation": "Thanks < Thank you < Thank you so much。本集她从 Thank you! 升级到 Thank you so much!，正是因为对方的帮助从「纠正一句话」变成了「全程包办」——感谢要随恩情涨价。"
+              "label": "Degree adverb phrase",
+              "excerpt": "so much",
+              "explanation": "“so much” intensifies the thanks; it follows the object “you,” never “Thank so much you.”"
             }
           ]
         },
-        "imagePrompt": "Photorealistic scene: a passenger waving warm thanks to her driver as the car ride ends happily, no text.",
-        "naturalSpeechIpa": "/θæŋk ju soʊ mʌtʃ/"
+        "imagePrompt": "Photorealistic 16:9 medium shot inside a car: a young woman in the back seat beams and puts a hand over her heart in thanks as the driver smiles back in the rearview mirror, city streets passing outside in soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈθæŋkjə ˈsoʊ ˈmʌtʃ/"
       }
     }
   ]

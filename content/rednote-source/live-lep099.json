@@ -1,1802 +1,1972 @@
 {
- "id": "live-lep099",
- "source": "live",
- "title": "快餐店点餐（像本地人一样地道点餐）",
- "eyebrow": "Live English 身临其境学英语",
- "description": "快餐柜台五个高频纠错点一次集齐：套餐说 meal/combo 不说 set、to go 是打包带走不是「去哪儿」、规格说 medium 不说 regular、去冰说 no ice 不说 minus ice、小票是 receipt 不是 money paper。",
- "level": "B1–B2",
- "accent": "sky",
- "sourceUrl": "https://www.rednote.com/discovery/item/6a1029d1000000000803e117?type=video&xsec_token=ABx2XHbHEoB4k-JP7_GgDYZRE9k-QQeI8Fxd_8W7fe4l4=&xsec_source=pc_share",
- "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
- "sentences": [
-  {
-   "id": "01",
-   "text": "Can I take your order?",
-   "speaker": "店员",
-   "ipa": "/kən aɪ teɪk jɚ ˈɔrdɚ/",
-   "image": "rednote/live-lep099/01.webp",
-   "sourcePanels": [
-    1
-   ],
-   "focus": "take your order",
-   "analysis": {
-    "translation": "请问您要点什么？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Can I take your order?' is the standard American counter greeting; the whole episode unfolds from this one routine question.",
-     "evidence": [
-      "'Take your order' is the fixed phrase — orders are 'taken', not 'received' or 'written' in counter speech.",
-      "The question is a ritual opener: it invites, it does not really ask permission."
-     ]
-    },
-    "terms": [
-     {
-      "term": "take your order",
-      "chinese": "为您点餐；记下您的订单",
-      "ipa": "/teɪk jʊr ˈɔrdɚ/",
-      "originalMeaning": "To record what a customer wants to buy, especially food and drinks.",
-      "synonyms": [
-       "get your order",
-       "write down your order"
+  "id": "live-lep099",
+  "source": "live",
+  "title": "快餐店点餐（像本地人一样地道点餐）",
+  "eyebrow": "Live English 身临其境学英语",
+  "description": "快餐柜台五个高频纠错点一次集齐：套餐说 meal/combo 不说 set、to go 是打包带走不是「去哪儿」、规格说 medium 不说 regular、去冰说 no ice 不说 minus ice、小票是 receipt 不是 money paper。",
+  "level": "B1–B2",
+  "accent": "sky",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6a1029d1000000000803e117?type=video&xsec_token=ABx2XHbHEoB4k-JP7_GgDYZRE9k-QQeI8Fxd_8W7fe4l4=&xsec_source=pc_share",
+  "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
+  "sentences": [
+    {
+      "id": "01",
+      "text": "Can I take your order?",
+      "speaker": "店员",
+      "ipa": "/kənaɪ ˈteɪk jɚ ˈɔrdɚ/",
+      "image": "rednote/live-lep099/01.webp",
+      "sourcePanels": [
+        1
       ],
-      "antonyms": [
-       "serve your order",
-       "cook your order"
-      ],
-      "examples": [
-       "Can I take your order?",
-       "She took our order at the drive-thru."
-      ],
-      "historicalEvolution": "From 'take' in its receiving sense (take a message, take notes): the server takes the order the way a secretary takes dictation."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/kæn aɪ teɪk jʊr ˈɔrdɚ/",
-     "fastIpa": "/kən aɪ teɪk jɚ ˈɔrdɚ/",
-     "carefulSpeakerGuide": "Can I TAKE your ORder?",
-     "fastSpeechFeatures": [
-      "Fluent speech weakens 'can' to /kən/ and 'your' to /jɚ/; the cashier's brightness is in the pitch."
-     ],
-     "intonationAndChunking": "Can I take your order? ↗ — the counter ritual opens.",
-     "keyDifference": "The careful version sounds like a job interview; the fluent version is the actual sound of American counters."
-    },
-    "naturalSpeechIpa": "/kən aɪ teɪk jɚ ˈɔrdɚ/",
-    "grammar": {
-     "structure": "A ritual service question: modal 'Can I' + fixed phrase 'take your order'.",
-     "points": [
-      {
-       "label": "Fixed phrase",
-       "excerpt": "take your order",
-       "explanation": "The collocation is the lesson in miniature: service English is built from such ready-made frames, and this is the first one of the episode."
+      "focus": "take your order",
+      "analysis": {
+        "translation": "您要点什么？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"Can I take your order?\" is a standard, natural opener for a server or cashier everywhere; at American fast-food counters you will also often hear \"What can I get for you?\" or \"What can I get started for you?\"",
+          "evidence": [
+            "\"Take someone's order\" is the fixed collocation for a server writing down or entering what a customer wants.",
+            "\"Can I\" offers service; \"May I take your order?\" is a more formal sit-down-restaurant version.",
+            "At US counters, \"What can I get for you?\" is at least as common as this line."
+          ]
+        },
+        "terms": [
+          {
+            "term": "take someone's order",
+            "chinese": "给某人点单",
+            "ipa": "/ˈteɪk ˈsʌmˌwʌnz ˈɔrdɚ/",
+            "originalMeaning": "Of a server or cashier, to ask for and record what a customer wants to buy; here the cashier invites the customer to order.",
+            "synonyms": [
+              "get someone's order",
+              "take down someone's order",
+              "ring someone up"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Our server took our order and came back with drinks right away.",
+              "Sorry for the wait — are you ready for me to take your order?"
+            ],
+            "historicalEvolution": "\"Order\" in the commercial sense \"a request for goods\" dates from the 1700s; \"take an order\" followed in shop and restaurant use."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/kæn aɪ ˈteɪk jʊr ˈɔrdɚ/",
+          "fastIpa": "/kənaɪ ˈteɪk jɚ ˈɔrdɚ/",
+          "carefulSpeakerGuide": "can i TAKE your OR-der?",
+          "fastSpeechFeatures": [
+            "\"Can I\": \"can\" weakens to /kən/ and links into \"I,\" /kənaɪ/.",
+            "\"your\": unstressed, reduced to /jɚ/.",
+            "\"order\": General American often flaps the /d/ after /r/, close to /ˈɔrɾɚ/."
+          ],
+          "intonationAndChunking": "Can I take your ORder? ↗ — one group, rising for a yes-no question; the focus is \"order.\"",
+          "keyDifference": "Careful speech says /kæn/ and /jʊr/; fluent cashier speech runs it together as \"k'nai TAKE yer ORder.\""
+        },
+        "grammar": {
+          "structure": "Main clause as a yes-no question: modal \"Can\" + subject \"I\" + verb \"take\" + object \"your order.\"",
+          "points": [
+            {
+              "label": "\"Can I\" as an offer",
+              "excerpt": "Can I take your order?",
+              "explanation": "\"Can I\" + verb here offers service rather than asking permission; it is the counter equivalent of \"I'm ready to take your order.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph, medium shot at a fast-food counter: a friendly young cashier in a cap and uniform stands behind a register screen, smiling at a customer who is looking up at the menu boards, bright overhead and window light, clean modern restaurant interior. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kənaɪ ˈteɪk jɚ ˈɔrdɚ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a fast-food counter: a smiling blond cashier in an apron and baseball cap behind the register, facing a young woman customer with long gray-purple hair in a black-and-white racing jacket, menu boards above, bright interior, medium shot, no readable text or logos."
-   }
-  },
-  {
-   "id": "02",
-   "text": "One cheeseburger meal, please.",
-   "speaker": "顾客",
-   "ipa": "/wʌn ˈtʃizˌbɝɡɚ mil pliz/",
-   "image": "rednote/live-lep099/02.webp",
-   "sourcePanels": [
-    2,
-    4
-   ],
-   "focus": "cheeseburger meal",
-   "analysis": {
-    "translation": "请给我来一份芝士汉堡套餐。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — at American fast-food counters the bundle is a 'meal' (or a 'combo'), never a 'set'. Her burned-in 'One cheeseburger set, please.' is the episode's first error: 'set' is the Chinglish word for a bundle, borrowed from set-menu vocabulary.",
-     "evidence": [
-      "'Meal' names the burger-fries-drink bundle on every US menu board.",
-      "'Combo' is the co-equal alternative — the cashier offers both words in the next two lines."
-     ]
+    {
+      "id": "02",
+      "text": "One cheeseburger meal, please.",
+      "speaker": "顾客",
+      "ipa": "/ˈwʌn ˈtʃizbɝɡɚ ˈmil ˈpliz/",
+      "image": "rednote/live-lep099/02.webp",
+      "sourcePanels": [
+        2,
+        4
+      ],
+      "focus": "cheeseburger meal",
+      "analysis": {
+        "translation": "一份芝士汉堡套餐，谢谢。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — \"One cheeseburger meal, please\" is exactly how Americans order at a fast-food counter; a burger + fries + drink bundle is a \"meal\" or \"combo,\" while \"set\" is not used for this in the US.",
+          "evidence": [
+            "\"Cheeseburger meal\" uses \"meal\" for the bundled burger, fries and drink, the standard US chain term.",
+            "\"Set\" for a fixed bundle is East Asian or British-influenced (\"set menu\") and sounds wrong at a US counter.",
+            "The noun phrase + \"please\" pattern is the normal way to order without a full sentence."
+          ]
+        },
+        "terms": [
+          {
+            "term": "meal",
+            "chinese": "（快餐）套餐",
+            "ipa": "/mil/",
+            "originalMeaning": "In fast-food ordering, a bundle of a main item with a side and a drink at one price; generally, any occasion of eating or the food eaten. Here \"cheeseburger meal\" means a cheeseburger with fries and a drink.",
+            "synonyms": [
+              "combo",
+              "value meal",
+              "combo meal"
+            ],
+            "antonyms": [
+              "à la carte",
+              "just the sandwich"
+            ],
+            "examples": [
+              "I'll get the chicken sandwich meal with a Sprite.",
+              "Do you want just the burger or make it a meal?"
+            ],
+            "historicalEvolution": "\"Meal\" is Old English mæl, \"fixed time, occasion of eating\"; the fast-food sense of a priced bundle spread with US chains' \"value meals\" from the 1980s onward."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈwʌn ˈtʃizˌbɝɡɚ ˈmil, ˈpliz/",
+          "fastIpa": "/ˈwʌn ˈtʃizbɝɡɚ ˈmil ˈpliz/",
+          "carefulSpeakerGuide": "ONE CHEESE-bur-ger MEAL / PLEASE",
+          "fastSpeechFeatures": [
+            "\"cheeseburger\": stress on the first syllable, CHEESE-burger, with r-colored /ɝ/ and /ɚ/.",
+            "\"meal\": the final /l/ is a dark l, so the word sounds close to two beats, /miəl/."
+          ],
+          "intonationAndChunking": "One CHEESEburger MEAL ↘ / please — two groups; the focus is \"meal,\" the item being ordered.",
+          "keyDifference": "Careful speech pauses before \"please\"; fluent speech runs it on with a light, low tag."
+        },
+        "grammar": {
+          "structure": "A verbless noun phrase (\"One cheeseburger meal\") functioning as an order, followed by the politeness marker \"please.\"",
+          "points": [
+            {
+              "label": "Noun phrase as a request",
+              "excerpt": "One cheeseburger meal, please",
+              "explanation": "Ordering with just the item + \"please\" is normal at counters; the implied verb (\"I'll have\") is dropped. The number \"one\" replaces the article for clarity about quantity."
+            },
+            {
+              "label": "Noun used as modifier",
+              "excerpt": "cheeseburger meal",
+              "explanation": "\"Cheeseburger\" acts like an adjective describing which meal; the head noun is \"meal,\" so it is \"one cheeseburger meal,\" not \"one meal of cheeseburger.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph, medium shot at a fast-food counter: a customer holds up one finger while ordering from a cashier, a tray with a cheeseburger, fries and a soft drink visible on the counter nearby, bright daylight through large windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwʌn ˈtʃizbɝɡɚ ˈmil ˈpliz/"
+      },
+      "sourceText": "One cheeseburger set, please."
     },
-    "terms": [
-     {
-      "term": "meal",
-      "chinese": "套餐（快餐）；一餐",
-      "ipa": "/mil/",
-      "originalMeaning": "At fast-food counters: the bundled combination of a main item, side, and drink. Generally: an occasion of eating.",
-      "synonyms": [
-       "combo",
-       "value meal"
+    {
+      "id": "03",
+      "text": "Oh, like a cheeseburger meal?",
+      "speaker": "店员",
+      "ipa": "/oʊ laɪkə ˈtʃizbɝɡɚ ˈmil/",
+      "image": "rednote/live-lep099/03.webp",
+      "sourcePanels": [
+        3
       ],
-      "antonyms": [
-       "single item",
-       "à la carte"
-      ],
-      "examples": [
-       "One cheeseburger meal, please.",
-       "The meal comes with fries and a drink."
-      ],
-      "historicalEvolution": "Old English 'mæl', a measure or fixed time — a meal was first a measured portion at a set time, which is why it can name the bundle."
-     },
-     {
-      "term": "set",
-      "chinese": "套装；成套（点餐勿用）",
-      "ipa": "/sɛt/",
-      "originalMeaning": "A group of matching things; in learner English for food bundles it is a mistranslation — US counters do not sell 'sets' of burgers.",
-      "synonyms": [
-       "kit",
-       "collection"
-      ],
-      "antonyms": [
-       "meal (food)",
-       "combo (food)"
-      ],
-      "examples": [
-       "A tea set is a real thing — cups in a set.",
-       "Order the set and a US cashier will hesitate."
-      ],
-      "historicalEvolution": "Included as a false friend: 'set' is correct for dishes and tools, wrong for the fast-food bundle — the word exists, the collocation doesn't."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/wʌn ˈtʃizˌbɝɡɚ mil pliz/",
-     "fastIpa": "/wʌn ˈtʃizˌbɝɡɚ mil pliz/",
-     "carefulSpeakerGuide": "ONE CHEESEburger MEAL, please.",
-     "fastSpeechFeatures": [
-      "Flat, quick, counter-paced — orders are delivered like items on a list."
-     ],
-     "intonationAndChunking": "One cheeseburger meal, please ↘ — the corrected order.",
-     "keyDifference": "Careful and fluent forms coincide; confidence is the only upgrade."
-    },
-    "naturalSpeechIpa": "/wʌn ˈtʃizˌbɝɡɚ mil pliz/",
-    "grammar": {
-     "structure": "An elliptical order: quantity 'One' + item phrase 'cheeseburger meal' + 'please', with the verb ('I'd like') understood.",
-     "points": [
-      {
-       "label": "Order ellipsis",
-       "excerpt": "One cheeseburger meal, please",
-       "explanation": "Counter orders drop the verb phrase entirely — the menu context supplies 'I want', and the shorter form is the native one, not a shortcut."
+      "focus": "like a cheeseburger meal",
+      "analysis": {
+        "translation": "哦，是说芝士汉堡套餐吗？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"Oh, like a cheeseburger meal?\" is natural casual speech; \"like\" as a hedge to check meaning is especially associated with American speech but is now common across English.",
+          "evidence": [
+            "\"Oh\" marks that the cashier is processing what was said.",
+            "\"Like a ...?\" offers a candidate interpretation, roughly \"Do you mean something like ...?\"",
+            "Hedging \"like\" is informal; in more careful service talk: \"Do you mean the cheeseburger meal?\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "like (hedge)",
+            "chinese": "比如说；就是……那种",
+            "ipa": "/laɪk/",
+            "originalMeaning": "An informal discourse marker that softens a statement or offers an approximate or example interpretation; here the cashier checks what the customer means.",
+            "synonyms": [
+              "you mean",
+              "sort of",
+              "kind of"
+            ],
+            "antonyms": [
+              "exactly",
+              "precisely"
+            ],
+            "examples": [
+              "We need something cheap, like a hostel or an Airbnb.",
+              "\"I want a pet.\" \"Like a dog?\""
+            ],
+            "historicalEvolution": "\"Like\" meaning \"such as\" is old; its use as a loose hedge or filler became highly visible in American youth speech from the late 20th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈoʊ, laɪk ə ˈtʃizˌbɝɡɚ ˈmil/",
+          "fastIpa": "/oʊ laɪkə ˈtʃizbɝɡɚ ˈmil/",
+          "carefulSpeakerGuide": "OH / like a CHEESE-bur-ger MEAL?",
+          "fastSpeechFeatures": [
+            "\"like a\": the /k/ links into the reduced article, /laɪkə/.",
+            "\"a\": the schwa /ə/, never /eɪ/ here."
+          ],
+          "intonationAndChunking": "OH ↘ / like a CHEESEburger MEAL? ↗ — two groups; the focus is \"cheeseburger meal,\" rising to check.",
+          "keyDifference": "Careful speech separates \"like\" and \"a\"; fluent speech glides them together as \"lie-kuh.\""
+        },
+        "grammar": {
+          "structure": "Interjection \"Oh\" + elliptical question built on the noun phrase \"a cheeseburger meal,\" introduced by hedging \"like.\"",
+          "points": [
+            {
+              "label": "Discourse marker \"like\"",
+              "excerpt": "like a cheeseburger meal",
+              "explanation": "\"Like\" here is not a verb or a comparison; it introduces a tentative interpretation (\"something like ...\"), making the check sound casual rather than corrective."
+            },
+            {
+              "label": "Elliptical question",
+              "excerpt": "Oh, like a cheeseburger meal?",
+              "explanation": "The full question (\"Do you mean ...?\") is reduced to a noun phrase with rising intonation, which is typical in quick spoken clarification."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph, medium shot at a fast-food counter: the cashier leans slightly forward with a friendly, questioning look, one hand hovering over the touchscreen register, while the customer across the counter looks unsure, bright natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊ laɪkə ˈtʃizbɝɡɚ ˈmil/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a fast-food counter: a smiling blond cashier in an apron and baseball cap behind the register, facing a young woman customer with long gray-purple hair in a black-and-white racing jacket, menu boards above, bright interior, medium shot, no readable text or logos."
-   },
-   "sourceText": "One cheeseburger set, please."
-  },
-  {
-   "id": "03",
-   "text": "Oh, like a cheeseburger meal?",
-   "speaker": "店员",
-   "ipa": "/oʊ laɪk ə ˈtʃizˌbɝɡɚ mil/",
-   "image": "rednote/live-lep099/03.webp",
-   "sourcePanels": [
-    3
-   ],
-   "focus": "like a cheeseburger meal",
-   "analysis": {
-    "translation": "哦，你是说芝士汉堡套餐吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Oh, like a cheeseburger meal?' is the cashier's gentle repair: she guesses the intended item in correct words and lets the customer just nod.",
-     "evidence": [
-      "'Like...' before a guess means 'something like / do you mean'.",
-      "Repair-by-guess is the politest correction style in service encounters — no error is ever named."
-     ]
-    },
-    "terms": [
-     {
-      "term": "like",
-      "chinese": "像……这样的；比如（用于猜测确认）",
-      "ipa": "/laɪk/",
-      "originalMeaning": "Introducing an example or a guess: 'something like this?'",
-      "synonyms": [
-       "such as",
-       "as in"
+    {
+      "id": "04",
+      "text": "Like a combo?",
+      "speaker": "店员",
+      "ipa": "/laɪkə ˈkɑmboʊ/",
+      "image": "rednote/live-lep099/04.webp",
+      "sourcePanels": [
+        4
       ],
-      "antonyms": [
-       "unlike",
-       "exactly"
-      ],
-      "examples": [
-       "Oh, like a cheeseburger meal?",
-       "You mean, like, tomorrow?"
-      ],
-      "historicalEvolution": "From Old English 'gelic', 'having the form of' — the guessing use still trades in resemblance."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/oʊ laɪk ə ˈtʃizˌbɝɡɚ mil/",
-     "fastIpa": "/oʊ laɪk ə ˈtʃizˌbɝɡɚ mil/",
-     "carefulSpeakerGuide": "OH, / LIKE a CHEESEburger MEAL?",
-     "fastSpeechFeatures": [
-      "A helpful rise at the end — the guess is genuinely offered, not sarcastic."
-     ],
-     "intonationAndChunking": "Oh, like a cheeseburger meal? ↗ — repair disguised as a question.",
-     "keyDifference": "Little reduction; guesses are pronounced clearly enough to be confirmed."
-    },
-    "naturalSpeechIpa": "/oʊ laɪk ə ˈtʃizˌbɝɡɚ mil/",
-    "grammar": {
-     "structure": "A clarification fragment: 'Oh, like a cheeseburger meal?' — a guessed item offered for confirmation.",
-     "points": [
-      {
-       "label": "Guess fragment",
-       "excerpt": "like a cheeseburger meal?",
-       "explanation": "No verb at all: the guess is a noun phrase with a question rise, and the customer's 'yeah' completes the exchange."
+      "focus": "a combo",
+      "analysis": {
+        "translation": "就是那种组合套餐？",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — \"Like a combo?\" is natural casual American; \"combo\" for a fast-food bundle is a characteristically American term.",
+          "evidence": [
+            "\"Combo\" (short for combination) is the everyday US word for a burger, side and drink bundle.",
+            "\"Like a ...?\" with rising intonation offers a synonym to confirm understanding."
+          ]
+        },
+        "terms": [
+          {
+            "term": "combo",
+            "chinese": "组合套餐",
+            "ipa": "/ˈkɑmboʊ/",
+            "originalMeaning": "Informal for a combination; in fast food, a priced bundle of a main item, side and drink. Here it rephrases \"meal\" to confirm the order.",
+            "synonyms": [
+              "meal",
+              "combo meal",
+              "value meal"
+            ],
+            "antonyms": [
+              "à la carte"
+            ],
+            "examples": [
+              "The number three combo comes with curly fries.",
+              "Is it cheaper if I get it as a combo?"
+            ],
+            "historicalEvolution": "A clipping of \"combination\" used from the early 20th century (first for music groups); the fast-food sense became common in the US in the late 20th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈlaɪk ə ˈkɑmboʊ/",
+          "fastIpa": "/laɪkə ˈkɑmboʊ/",
+          "carefulSpeakerGuide": "like a COM-bo?",
+          "fastSpeechFeatures": [
+            "\"like a\": linked as /laɪkə/.",
+            "\"combo\": General American /ɑ/ in the first syllable, not British /ɒ/."
+          ],
+          "intonationAndChunking": "Like a COMbo? ↗ — one group rising on \"combo,\" the focus.",
+          "keyDifference": "Careful speech gives \"like\" its own beat; fluent speech makes the line two quick beats, \"lie-kuh COM-bo.\""
+        },
+        "grammar": {
+          "structure": "Elliptical question: hedging \"like\" + noun phrase \"a combo,\" with rising intonation.",
+          "points": [
+            {
+              "label": "Elliptical question",
+              "excerpt": "Like a combo?",
+              "explanation": "A fragment standing for \"Do you mean something like a combo?\"; it offers an alternative word to make sure both people mean the same thing."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph, close-medium shot at a fast-food counter: the cashier gestures toward a tray holding a burger, fries and a drink as if to show what a combo is, the customer nodding with recognition, bright natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/laɪkə ˈkɑmboʊ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a fast-food counter: a smiling blond cashier in an apron and baseball cap behind the register, facing a young woman customer with long gray-purple hair in a black-and-white racing jacket, menu boards above, bright interior, medium shot, no readable text or logos."
-   }
-  },
-  {
-   "id": "04",
-   "text": "Like a combo?",
-   "speaker": "店员",
-   "ipa": "/laɪk ə ˈkɑmboʊ/",
-   "image": "rednote/live-lep099/04.webp",
-   "sourcePanels": [
-    4
-   ],
-   "focus": "a combo",
-   "analysis": {
-    "translation": "像套餐（combo）那种？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Like a combo?' offers the second menu word for the same bundle; many US chains label it 'combo' where others say 'meal'.",
-     "evidence": [
-      "Offering two synonyms doubles the learner's chance of recognizing the menu board.",
-      "The fragment continues the previous guess — together they form one repair."
-     ]
-    },
-    "terms": [
-     {
-      "term": "combo",
-      "chinese": "套餐；组合",
-      "ipa": "/ˈkɑmboʊ/",
-      "originalMeaning": "Short for 'combination': a bundled set sold as one item, especially food.",
-      "synonyms": [
-       "meal deal",
-       "bundle"
+    {
+      "id": "05",
+      "text": "Oh, yeah. A meal, like a combo.",
+      "speaker": "顾客",
+      "ipa": "/oʊ ˈjæ ə ˈmil laɪkə ˈkɑmboʊ/",
+      "image": "rednote/live-lep099/05.webp",
+      "sourcePanels": [
+        5,
+        6
       ],
-      "antonyms": [
-       "single",
-       "separate items"
-      ],
-      "examples": [
-       "Like a combo?",
-       "The combo saves two dollars."
-      ],
-      "historicalEvolution": "Clipped from 'combination' in early 20th-century American English (first for jazz bands, then for everything bundled) — the clipping itself is a souvenir of US menu culture."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/laɪk ə ˈkɑmboʊ/",
-     "fastIpa": "/laɪk ə ˈkɑmboʊ/",
-     "carefulSpeakerGuide": "Like a COMbo?",
-     "fastSpeechFeatures": [
-      "Short, bright, rising — a label held up for a nod."
-     ],
-     "intonationAndChunking": "Like a combo? ↗ — the other word for the same thing.",
-     "keyDifference": "Identical across speeds; fragments travel light."
-    },
-    "naturalSpeechIpa": "/laɪk ə ˈkɑmboʊ/",
-    "grammar": {
-     "structure": "A second guess fragment: 'Like a combo?' — parallel to the previous line, swapping in the synonym.",
-     "points": [
-      {
-       "label": "Synonym stacking",
-       "excerpt": "a combo",
-       "explanation": "She does not correct twice; she offers the chain's other label — the pair of fragments teaches the equivalence meal = combo."
+      "focus": "A meal, like a combo",
+      "analysis": {
+        "translation": "哦对，套餐，就是组合套餐。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — \"Oh, yeah. A meal, like a combo.\" is natural casual American speech, using both US fast-food terms and \"like\" to equate them.",
+          "evidence": [
+            "\"Oh, yeah\" signals sudden recognition: \"right, that's it.\"",
+            "\"A meal, like a combo\" restates the item with a synonym; \"like\" here means \"in other words.\"",
+            "Both \"meal\" and \"combo\" are standard at US counters."
+          ]
+        },
+        "terms": [
+          {
+            "term": "oh, yeah",
+            "chinese": "哦，对",
+            "ipa": "/ˈoʊ ˈjæ/",
+            "originalMeaning": "An informal response showing that you suddenly understand or remember; here the customer confirms the cashier's suggestion.",
+            "synonyms": [
+              "right",
+              "oh, right",
+              "exactly"
+            ],
+            "antonyms": [
+              "no, not that"
+            ],
+            "examples": [
+              "Oh, yeah, I forgot we had a meeting at two.",
+              "\"Was that the place with the patio?\" \"Oh, yeah, that one.\""
+            ],
+            "historicalEvolution": "Combines the interjection \"oh\" with colloquial \"yeah\" (recorded from the early 1900s); a common American conversational pair."
+          },
+          {
+            "term": "combo",
+            "chinese": "组合套餐",
+            "ipa": "/ˈkɑmboʊ/",
+            "originalMeaning": "A fast-food bundle of a main item, side and drink; here the customer accepts it as the right word for what she wants.",
+            "synonyms": [
+              "meal",
+              "value meal",
+              "combo meal"
+            ],
+            "antonyms": [
+              "à la carte"
+            ],
+            "examples": [
+              "I'll take the spicy chicken combo with a lemonade.",
+              "Their kids' combo comes with a small toy."
+            ],
+            "historicalEvolution": "A clipping of \"combination\"; its fast-food sense became common in the US in the late 20th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈoʊ, ˈjæ. ə ˈmil, laɪk ə ˈkɑmboʊ/",
+          "fastIpa": "/oʊ ˈjæ ə ˈmil laɪkə ˈkɑmboʊ/",
+          "carefulSpeakerGuide": "oh YEAH / a MEAL / like a COM-bo",
+          "fastSpeechFeatures": [
+            "\"Oh, yeah\": glided together, /oʊˈjæ/.",
+            "\"yeah. A meal\": \"a\" reduces to /ə/ and can attach to \"yeah.\"",
+            "\"like a\": linked, /laɪkə/."
+          ],
+          "intonationAndChunking": "oh YEAH ↘ / a MEAL ↗ / like a COMbo ↘ — three groups; the focus moves from recognition to \"combo,\" the settled word.",
+          "keyDifference": "Careful speech pauses between all three chunks; fluent speech compresses \"oh yeah\" and \"like a\" so the line sounds quick and relieved."
+        },
+        "grammar": {
+          "structure": "Response \"Oh, yeah\" + verbless noun phrase \"A meal\" + appositive clarification \"like a combo.\"",
+          "points": [
+            {
+              "label": "Response marker",
+              "excerpt": "Oh, yeah",
+              "explanation": "\"Oh\" signals new understanding and \"yeah\" agrees; together they accept the cashier's suggestion."
+            },
+            {
+              "label": "Appositive with \"like\"",
+              "excerpt": "A meal, like a combo",
+              "explanation": "The second noun phrase renames the first; \"like\" works as \"that is,\" a casual way to give an equivalent term."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph, medium shot at a fast-food counter: a customer smiles with relief and nods while pointing at a menu board out of frame, the cashier smiling back and tapping the register, bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊ ˈjæ ə ˈmil laɪkə ˈkɑmboʊ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a fast-food counter: a smiling blond cashier in an apron and baseball cap behind the register, facing a young woman customer with long gray-purple hair in a black-and-white racing jacket, menu boards above, bright interior, medium shot, no readable text or logos."
-   }
-  },
-  {
-   "id": "05",
-   "text": "Oh, yeah. A meal, like a combo.",
-   "speaker": "顾客",
-   "ipa": "/oʊ jæ ə mil laɪk ə ˈkɑmboʊ/",
-   "image": "rednote/live-lep099/05.webp",
-   "sourcePanels": [
-    5,
-    6
-   ],
-   "focus": "A meal, like a combo",
-   "analysis": {
-    "translation": "啊，对。套餐，就像 combo 那种。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the customer repeats both new words back ('A meal, like a combo'), the learn-on-the-spot echo that this series loves: the correction is complete only when she says it herself.",
-     "evidence": [
-      "Echoing the offered words is how Americans confirm at counters — no grammar of agreement needed.",
-      "Her 'Oh, yeah' marks the lightbulb moment."
-     ]
-    },
-    "terms": [
-     {
-      "term": "oh, yeah",
-      "chinese": "啊，对；哦，是的",
-      "ipa": "/oʊ jæ/",
-      "originalMeaning": "A recognition formula: the penny drops and agreement follows.",
-      "synonyms": [
-       "oh, right",
-       "that's it"
-      ],
-      "antonyms": [
-       "no",
-       "not really"
-      ],
-      "examples": [
-       "Oh, yeah. A meal, like a combo.",
-       "Oh, yeah — I remember now."
-      ],
-      "historicalEvolution": "The 'oh' of new information (the 'oh-preface' linguists study) plus 'yeah': realization and assent in two syllables."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/oʊ jæ ə mil laɪk ə ˈkɑmboʊ/",
-     "fastIpa": "/oʊ jæ ə mil laɪk ə ˈkɑmboʊ/",
-     "carefulSpeakerGuide": "OH, YEAH. / A MEAL, / like a COMbo.",
-     "fastSpeechFeatures": [
-      "The echo slows slightly on the new words — she is installing them."
-     ],
-     "intonationAndChunking": "Oh, yeah. A meal, like a combo ↘ — correction absorbed.",
-     "keyDifference": "Careful and fluent forms match; the pause before the echo is the learning happening."
-    },
-    "naturalSpeechIpa": "/oʊ jæ ə mil laɪk ə ˈkɑmboʊ/",
-    "grammar": {
-     "structure": "An acknowledgment echo: 'Oh, yeah' + the two offered labels repeated as one confirmation.",
-     "points": [
-      {
-       "label": "Echo as learning",
-       "excerpt": "A meal, like a combo",
-       "explanation": "She repeats the pair with the cashier's own 'like' — the echo is not parroting; it re-files the order under the new word."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo at a fast-food counter: a smiling blond cashier in an apron and baseball cap behind the register, facing a young woman customer with long gray-purple hair in a black-and-white racing jacket, menu boards above, bright interior, medium shot, no readable text or logos."
-   }
-  },
-  {
-   "id": "06",
-   "text": "No worries.",
-   "speaker": "店员",
-   "ipa": "/noʊ ˈwɝiz/",
-   "image": "rednote/live-lep099/06.webp",
-   "sourcePanels": [
-    7
-   ],
-   "focus": "No worries",
-   "analysis": {
-    "translation": "没事儿。（别在意）",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'No worries.' is the all-purpose American smoother: it answers apologies, thanks, and small confusions with the same two words.",
-     "evidence": [
-      "Originally Australian, now fully naturalized in US service speech.",
-      "It closes the error without a trace — the cashier moves the order forward."
-     ]
-    },
-    "terms": [
-     {
-      "term": "no worries",
-      "chinese": "没事儿；别担心",
+    {
+      "id": "06",
+      "text": "No worries.",
+      "speaker": "店员",
       "ipa": "/noʊ ˈwɝiz/",
-      "originalMeaning": "A relaxed reassurance: 'it is not a problem at all'.",
-      "synonyms": [
-       "no problem",
-       "it's fine"
+      "image": "rednote/live-lep099/06.webp",
+      "sourcePanels": [
+        7
       ],
-      "antonyms": [
-       "big deal",
-       "problem"
-      ],
-      "examples": [
-       "No worries. Is it to go?",
-       "No worries — happens all the time."
-      ],
-      "historicalEvolution": "From Australian English of the 1960s-80s, globalized by media; the plural 'worries' treats troubles as countable things that number zero here."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/noʊ ˈwɝiz/",
-     "fastIpa": "/noʊ ˈwɝiz/",
-     "carefulSpeakerGuide": "No WORries.",
-     "fastSpeechFeatures": [
-      "A warm falling contour — dismissal of the problem, not of the person."
-     ],
-     "intonationAndChunking": "No worries. ↘ — smoothed over, moving on.",
-     "keyDifference": "Identical across registers; only warmth varies."
-    },
-    "naturalSpeechIpa": "/noʊ ˈwɝiz/",
-    "grammar": {
-     "structure": "A bare reassurance formula standing as a complete turn before the next question.",
-     "points": [
-      {
-       "label": "Formula as turn",
-       "excerpt": "No worries.",
-       "explanation": "Like 'Sure.', it needs no subject or verb — the situation supplies both, and brevity is the kindness."
+      "focus": "No worries",
+      "analysis": {
+        "translation": "没事儿。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"No worries\" originated in Australian English but is now very common in casual American speech, especially among younger speakers, as \"no problem\" or \"it's fine.\"",
+          "evidence": [
+            "\"No worries\" reassures the customer that the mix-up was no trouble.",
+            "Older or more traditional American speakers may prefer \"No problem\" or \"You're good\"; \"You're good\" is distinctly American."
+          ]
+        },
+        "terms": [
+          {
+            "term": "No worries",
+            "chinese": "没事；没关系",
+            "ipa": "/ˌnoʊ ˈwɝiz/",
+            "originalMeaning": "An informal reassurance meaning \"It's no problem\" or \"Don't worry about it\"; here the cashier tells the customer the confusion is fine.",
+            "synonyms": [
+              "no problem",
+              "you're good",
+              "all good"
+            ],
+            "antonyms": [],
+            "examples": [
+              "\"Sorry I'm late!\" \"No worries, we just sat down.\"",
+              "No worries if you can't make it — we'll catch up next week."
+            ],
+            "historicalEvolution": "Recorded in Australian English from the 1960s–70s; it spread to British and American casual speech in the 1990s and 2000s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈnoʊ ˈwɝiz/",
+          "fastIpa": "/noʊ ˈwɝiz/",
+          "carefulSpeakerGuide": "no WOR-ries",
+          "fastSpeechFeatures": [
+            "\"worries\": General American uses the r-colored vowel /ɝ/, so it rhymes with \"furries,\" not British /ˈwʌriz/."
+          ],
+          "intonationAndChunking": "no WORries ↘ — one group, stress on \"wor-,\" a relaxed fall; the focus is the reassurance.",
+          "keyDifference": "Careful speech gives \"no\" full stress too; fluent speech keeps it light and puts all the weight on \"WOR.\""
+        },
+        "grammar": {
+          "structure": "A verbless fixed expression: determiner \"No\" + plural noun \"worries.\"",
+          "points": [
+            {
+              "label": "Fixed expression",
+              "excerpt": "No worries",
+              "explanation": "A frozen noun phrase that works as a complete reply; it is always plural (\"No worry\" is wrong)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph, medium close-up at a fast-food counter: a relaxed cashier gives a reassuring smile and an easy wave of the hand toward a slightly embarrassed customer, warm bright interior light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/noʊ ˈwɝiz/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a fast-food counter: a smiling blond cashier in an apron and baseball cap behind the register, facing a young woman customer with long gray-purple hair in a black-and-white racing jacket, menu boards above, bright interior, medium shot, no readable text or logos."
-   }
-  },
-  {
-   "id": "07",
-   "text": "Is it to go?",
-   "speaker": "店员",
-   "ipa": "/ɪz ɪt tə ɡoʊ/",
-   "image": "rednote/live-lep099/07.webp",
-   "sourcePanels": [
-    7
-   ],
-   "focus": "to go",
-   "analysis": {
-    "translation": "是带走吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Is it to go?' is the standard counter question about takeout; the customer's confusion in the next line comes from hearing 'go' as travel, when 'to go' is a fixed food category.",
-     "evidence": [
-      "The question has exactly two answers in this world: 'to go' or 'for here / dine in'.",
-      "'It' is the order, not the customer — the food is what goes."
-     ]
-    },
-    "terms": [
-     {
-      "term": "to go",
-      "chinese": "打包带走；外带",
-      "ipa": "/tə ɡoʊ/",
-      "originalMeaning": "For food: prepared to be taken away. As a category it answers 'for here or to go?'",
-      "synonyms": [
-       "takeout",
-       "to take away (BrE)"
+    {
+      "id": "07",
+      "text": "Is it to go?",
+      "speaker": "店员",
+      "ipa": "/ɪzɪ tə ˈɡoʊ/",
+      "image": "rednote/live-lep099/07.webp",
+      "sourcePanels": [
+        7
       ],
-      "antonyms": [
-       "for here",
-       "dine in"
-      ],
-      "examples": [
-       "Is it to go?",
-       "Two burgers to go."
-      ],
-      "historicalEvolution": "Ellipsis of 'to go (with you)': the food 'goes' — so fixed that 'to go' behaves like an adjective on menus and in questions."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɪz ɪt tə ɡoʊ/",
-     "fastIpa": "/ɪz ɪt tə ɡoʊ/",
-     "carefulSpeakerGuide": "Is it to GO?",
-     "fastSpeechFeatures": [
-      "'to' reduces to /tə/; 'go' takes the stress — the category word is the question."
-     ],
-     "intonationAndChunking": "Is it to go? ↗ — the fork in the order.",
-     "keyDifference": "The fluent version's reduced 'to' is what trips learners; the careful version ('to go' fully pronounced) is rarely heard at real counters."
-    },
-    "naturalSpeechIpa": "/ɪz ɪt tə ɡoʊ/",
-    "grammar": {
-     "structure": "A yes/no question with the takeout marker as predicate: 'Is it to go?'",
-     "points": [
-      {
-       "label": "Category as predicate",
-       "excerpt": "Is it to go?",
-       "explanation": "'To go' functions like an adjective ('is it takeout?') — infinitives do not normally sit there, which is exactly why learners misparse it as motion."
+      "focus": "to go",
+      "analysis": {
+        "translation": "是带走吗？",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — \"Is it to go?\" is natural American counter talk; \"to go\" is the American term for takeaway. Cashiers more often ask \"For here or to go?\" but this shorter form is fine.",
+          "evidence": [
+            "\"To go\" means the food will be taken out, the American equivalent of British \"takeaway.\"",
+            "\"It\" refers to the order as a whole.",
+            "\"For here or to go?\" is the standard American either-or version of this question."
+          ]
+        },
+        "terms": [
+          {
+            "term": "to go",
+            "chinese": "外带；打包带走",
+            "ipa": "/tə ˈɡoʊ/",
+            "originalMeaning": "Of restaurant food or drink, to be taken away and eaten elsewhere; here the cashier asks if the order is takeout.",
+            "synonyms": [
+              "takeout",
+              "to take away",
+              "carryout"
+            ],
+            "antonyms": [
+              "for here",
+              "dine-in"
+            ],
+            "examples": [
+              "Can I get a large coffee to go?",
+              "We grabbed sandwiches to go and ate them in the park."
+            ],
+            "historicalEvolution": "An American diner and lunch-counter usage recorded from the early-to-mid 20th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɪz ɪt tu ˈɡoʊ/",
+          "fastIpa": "/ɪzɪ tə ˈɡoʊ/",
+          "carefulSpeakerGuide": "is it to GO?",
+          "fastSpeechFeatures": [
+            "\"Is it\": /z/ links into \"it,\" /ɪzɪt/.",
+            "\"it to\": the two /t/ sounds merge into one, /ɪzɪ tə/.",
+            "\"to\": weakened to /tə/."
+          ],
+          "intonationAndChunking": "Is it to GO? ↗ — one group rising on \"go,\" the focus.",
+          "keyDifference": "Careful speech pronounces two /t/ sounds; fluent speech merges them and sounds like \"iz-ih-tuh-GO.\""
+        },
+        "grammar": {
+          "structure": "Yes-no question: inverted \"Is\" + subject \"it\" + predicate phrase \"to go.\"",
+          "points": [
+            {
+              "label": "Fixed phrase as predicate",
+              "excerpt": "to go",
+              "explanation": "\"To go\" here is not an infinitive of purpose; it is a fixed phrase acting like an adjective (\"takeout\") after \"be.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph, medium shot at a fast-food counter: the cashier holds a paper takeout bag in one hand and a plastic tray in the other, raising them slightly as if offering a choice to the customer, bright natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪzɪ tə ˈɡoʊ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a fast-food counter: a smiling blond cashier in an apron and baseball cap behind the register, facing a young woman customer with long gray-purple hair in a black-and-white racing jacket, menu boards above, bright interior, medium shot, no readable text or logos."
-   }
-  },
-  {
-   "id": "08",
-   "text": "To go? ... Umm...",
-   "speaker": "顾客",
-   "ipa": "/tə ɡoʊ əm/",
-   "image": "rednote/live-lep099/08.webp",
-   "sourcePanels": [
-    8
-   ],
-   "focus": "To go?",
-   "analysis": {
-    "translation": "带走？……额……（没听懂）",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — echoing the strange words with a rise ('To go?') plus a stalled 'Umm...' is exactly how a confused customer sounds; the echo is a request for explanation in disguise.",
-     "evidence": [
-      "Repeating the unknown phrase is the universal 'what does that mean?' without the words.",
-      "The trailing hesitation invites the cashier to explain — which she does."
-     ]
-    },
-    "terms": [
-     {
-      "term": "umm",
-      "chinese": "额……（迟疑声）",
-      "ipa": "/əm/",
-      "originalMeaning": "A filled pause expressing hesitation or confusion.",
-      "synonyms": [
-       "uh",
-       "er"
+    {
+      "id": "08",
+      "text": "To go? ... Umm...",
+      "speaker": "顾客",
+      "ipa": "/tə ˈɡoʊ əːm/",
+      "image": "rednote/live-lep099/08.webp",
+      "sourcePanels": [
+        8
       ],
-      "antonyms": [
-       "aha",
-       "got it"
-      ],
-      "examples": [
-       "To go? ... Umm...",
-       "Umm, can I think about it?"
-      ],
-      "historicalEvolution": "Pure hesitation noise, spelled by convention; its length is proportional to the confusion."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/tə ɡoʊ əm/",
-     "fastIpa": "/tə ɡoʊ əm/",
-     "carefulSpeakerGuide": "To GO? ... UMM...",
-     "fastSpeechFeatures": [
-      "Rise, then a long flat hum — comprehension failing in real time."
-     ],
-     "intonationAndChunking": "To go? ↗ ... Umm... — the misunderstanding, audible.",
-     "keyDifference": "No careful version exists; nobody hesitates carefully."
-    },
-    "naturalSpeechIpa": "/tə ɡoʊ əm/",
-    "grammar": {
-     "structure": "An echo fragment plus hesitation: the misunderstood phrase repeated as a question, then a filled pause.",
-     "points": [
-      {
-       "label": "Echo question",
-       "excerpt": "To go?",
-       "explanation": "Repeating a phrase with rising intonation is a complete interrogative move — grammar supplied by pitch alone."
+      "focus": "To go?",
+      "analysis": {
+        "translation": "带走？……呃……",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — echoing \"To go?\" and hesitating with \"Umm\" is natural; the echo shows the speaker does not know the American phrase \"to go.\"",
+          "evidence": [
+            "\"To go?\" is an echo question repeating an unfamiliar phrase.",
+            "\"Umm\" is the standard American hesitation filler while thinking."
+          ]
+        },
+        "terms": [
+          {
+            "term": "to go",
+            "chinese": "外带",
+            "ipa": "/tə ˈɡoʊ/",
+            "originalMeaning": "Of restaurant food, to be taken away rather than eaten on site; here the customer repeats it because she doesn't understand it.",
+            "synonyms": [
+              "takeout",
+              "carryout",
+              "to take away"
+            ],
+            "antonyms": [
+              "for here",
+              "dine-in"
+            ],
+            "examples": [
+              "I'll get the soup to go, please.",
+              "Most mornings he orders his breakfast to go."
+            ],
+            "historicalEvolution": "An American food-service usage from the early-to-mid 20th century."
+          },
+          {
+            "term": "um",
+            "chinese": "呃；嗯（犹豫）",
+            "ipa": "/əm/",
+            "originalMeaning": "A filler sound that shows hesitation while the speaker thinks; here the customer stalls because she is unsure what \"to go\" means.",
+            "synonyms": [
+              "uh",
+              "er",
+              "well"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Um, I think I left my keys in the car.",
+              "So the plan is, um, we meet at noon?"
+            ],
+            "historicalEvolution": "An imitative hesitation sound, recorded in writing since at least the 1600s; American spelling favors \"um\" and \"umm\" over British \"erm.\""
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/tu ˈɡoʊ? ... ˈʌm/",
+          "fastIpa": "/tə ˈɡoʊ əːm/",
+          "carefulSpeakerGuide": "to GO? / ummm...",
+          "fastSpeechFeatures": [
+            "\"To\": weakened to /tə/ even in the echo.",
+            "\"Umm\": a held, closed-lip hum /əːm/ that signals thinking."
+          ],
+          "intonationAndChunking": "to GO? ↗ / ummm... → — two groups; the first rises in confusion, the filler stays level; the focus is \"go.\"",
+          "keyDifference": "Careful speech says /tu/; fluent speech uses /tə/ and drags out the filler."
+        },
+        "grammar": {
+          "structure": "Echo question \"To go?\" followed by a pause and the hesitation filler \"Umm.\"",
+          "points": [
+            {
+              "label": "Echo question",
+              "excerpt": "To go?",
+              "explanation": "Repeating someone's words with rising intonation shows you heard them but don't understand or are surprised."
+            },
+            {
+              "label": "Hesitation filler",
+              "excerpt": "Umm",
+              "explanation": "A filler holds the turn while the speaker thinks; it carries no meaning but tells the listener to wait."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph, medium close-up at a fast-food counter: a customer looks up and to the side with a puzzled frown, finger on chin, while the cashier waits patiently behind the register, soft bright natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/tə ˈɡoʊ əːm/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a fast-food counter: a smiling blond cashier in an apron and baseball cap behind the register, facing a young woman customer with long gray-purple hair in a black-and-white racing jacket, menu boards above, bright interior, medium shot, no readable text or logos."
-   }
-  },
-  {
-   "id": "09",
-   "text": "Like, where am I going?",
-   "speaker": "顾客",
-   "ipa": "/laɪk wɛr əm aɪ ˈɡoʊɪŋ/",
-   "image": "rednote/live-lep099/09.webp",
-   "sourcePanels": [
-    9
-   ],
-   "focus": "where am I going",
-   "analysis": {
-    "translation": "意思是，我要去哪儿吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — as English, the sentence is perfectly formed; its role is the misunderstanding itself. She parses 'to go' as literal travel and asks the only question that parse allows. The line is flagged in the video as the error demonstration: 'to go' at a counter never asks where you are going.",
-     "evidence": [
-      "Filler 'Like,' opens her guess at the meaning — a hedge before a wrong interpretation.",
-      "The cashier's fix works by paraphrase ('take the food and leave'), not by grammar correction."
-     ]
-    },
-    "terms": [
-     {
-      "term": "where am I going",
-      "chinese": "我要去哪儿",
-      "ipa": "/wɛr æm aɪ ˈɡoʊɪŋ/",
-      "originalMeaning": "A literal travel question — included here as the misreading of 'to go' that the episode exists to cure.",
-      "synonyms": [
-       "where to",
-       "where are we headed"
+    {
+      "id": "09",
+      "text": "Like, where am I going?",
+      "speaker": "顾客",
+      "ipa": "/laɪk wɛr əm aɪ ˈɡoʊɪŋ/",
+      "image": "rednote/live-lep099/09.webp",
+      "sourcePanels": [
+        9
       ],
-      "antonyms": [
-       "to go (food)",
-       "for here"
-      ],
-      "examples": [
-       "Like, where am I going? — a learner's literal parse of a takeout question.",
-       "Where am I going? The taxi driver asked for the address."
-      ],
-      "historicalEvolution": "A teaching specimen: every word is correct and the sentence is still wrong for the scene — idiom beats composition."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/laɪk wɛr æm aɪ ˈɡoʊɪŋ/",
-     "fastIpa": "/laɪk wɛr əm aɪ ˈɡoʊɪŋ/",
-     "carefulSpeakerGuide": "LIKE, / WHERE am I GOing?",
-     "fastSpeechFeatures": [
-      "Fluent speech reduces 'am' to /əm/; the bewildered rise stretches the end."
-     ],
-     "intonationAndChunking": "Like, where am I going? ↗ — the idiom, taken literally.",
-     "keyDifference": "The careful version sounds like a genuine travel question — which is precisely the problem the episode is fixing."
-    },
-    "naturalSpeechIpa": "/laɪk wɛr əm aɪ ˈɡoʊɪŋ/",
-    "grammar": {
-     "structure": "A literal wh-question built by misparsing the idiom: 'Like, where am I going?'",
-     "points": [
-      {
-       "label": "Misparse mechanics",
-       "excerpt": "where am I going",
-       "explanation": "She treats 'go' as the main verb of motion and supplies its missing destination question — flawless grammar built on a wrong dictionary entry for 'to go'."
+      "focus": "where am I going",
+      "analysis": {
+        "translation": "就是……我要去哪儿？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"Like, where am I going?\" is natural casual speech; \"like\" at the start voices the speaker's puzzled thought, a use strongly associated with American speech.",
+          "evidence": [
+            "Initial \"like\" introduces a spontaneous thought or reaction, roughly \"I mean.\"",
+            "\"Where am I going?\" shows the literal reading of \"to go\" as movement."
+          ]
+        },
+        "terms": [
+          {
+            "term": "like (discourse marker)",
+            "chinese": "就是说；我是说",
+            "ipa": "/laɪk/",
+            "originalMeaning": "An informal sentence-initial marker that introduces a thought, reaction, or clarification; here it voices the customer's confused interpretation.",
+            "synonyms": [
+              "I mean",
+              "so",
+              "you know"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Like, how was I supposed to know the store closed at six?",
+              "Like, do you actually want to go, or are you just being nice?"
+            ],
+            "historicalEvolution": "This use of \"like\" spread in American speech from the mid-to-late 20th century and is now common across English, though it marks casual register."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈlaɪk, ˈwɛr æm aɪ ˈɡoʊɪŋ/",
+          "fastIpa": "/laɪk wɛr əm aɪ ˈɡoʊɪŋ/",
+          "carefulSpeakerGuide": "LIKE / where am i GO-ing?",
+          "fastSpeechFeatures": [
+            "\"am\": unstressed, reduced to /əm/.",
+            "\"where am\": the /r/ links into the vowel, /wɛrəm/.",
+            "\"going\": two clear syllables, /ˈɡoʊɪŋ/ (not \"gonna\" here, since it is a main verb)."
+          ],
+          "intonationAndChunking": "LIKE → / where am I GOing? ↘ — two groups; \"like\" stays level, the wh-question falls on \"going,\" the focus.",
+          "keyDifference": "Careful speech says /æm/; fluent speech reduces it to /əm/ and links \"where am I\" into one unit."
+        },
+        "grammar": {
+          "structure": "Discourse marker \"Like\" + wh-question: \"where\" + inverted auxiliary \"am\" + subject \"I\" + present participle \"going.\"",
+          "points": [
+            {
+              "label": "Present progressive for a plan",
+              "excerpt": "where am I going",
+              "explanation": "The present progressive refers to a near-future plan or current movement; the customer takes \"to go\" as asking about her destination."
+            },
+            {
+              "label": "Discourse marker",
+              "excerpt": "Like",
+              "explanation": "Set off by a comma, \"Like\" is outside the clause's grammar; it frames what follows as the speaker's own puzzled thought."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph, medium shot at a fast-food counter: a confused customer spreads her hands palms up and glances toward the exit door, while the cashier suppresses a smile, bright daylight through large windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/laɪk wɛr əm aɪ ˈɡoʊɪŋ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a fast-food counter: a smiling blond cashier in an apron and baseball cap behind the register, facing a young woman customer with long gray-purple hair in a black-and-white racing jacket, menu boards above, bright interior, medium shot, no readable text or logos."
-   }
-  },
-  {
-   "id": "10",
-   "text": "Like, are you gonna take the food and leave?",
-   "speaker": "店员",
-   "ipa": "/laɪk ɑr jə ˈɡʌnə teɪk ðə fud ənd liv/",
-   "image": "rednote/live-lep099/10.webp",
-   "sourcePanels": [
-    10,
-    11
-   ],
-   "focus": "take the food and leave",
-   "analysis": {
-    "translation": "意思是，你要把食物拿上走人吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the cashier unpacks the idiom into plain actions ('take the food and leave'), the model repair move: define the phrase by expanding it, not by translating it.",
-     "evidence": [
-      "'Gonna' is the natural spoken form of 'going to' — universal in US casual speech.",
-      "The paraphrase names the two physical acts inside 'to go'."
-     ]
-    },
-    "terms": [
-     {
-      "term": "gonna",
-      "chinese": "将要（going to 的口语形式）",
-      "ipa": "/ˈɡʌnə/",
-      "originalMeaning": "Informal spoken reduction of 'going to' for future intention.",
-      "synonyms": [
-       "going to",
-       "about to"
+    {
+      "id": "10",
+      "text": "Like, are you gonna take the food and leave?",
+      "speaker": "店员",
+      "ipa": "/laɪk ɚjə ˈɡʌnə ˈteɪk ðə ˈfud n̩ ˈliv/",
+      "image": "rednote/live-lep099/10.webp",
+      "sourcePanels": [
+        10,
+        11
       ],
-      "antonyms": [
-       "gonna (never in formal writing)",
-       "must"
-      ],
-      "examples": [
-       "Are you gonna take the food and leave?",
-       "I'm gonna grab a coffee."
-      ],
-      "historicalEvolution": "A century of fast speech worn into a word: 'going to' → 'gonna' is so complete that dictionaries now list it, though formal writing still bans it."
-     },
-     {
-      "term": "take the food and leave",
-      "chinese": "把食物拿上走人",
-      "ipa": "/teɪk ðə fud ənd liv/",
-      "originalMeaning": "The literal expansion of 'to go': pick up the food and exit with it.",
-      "synonyms": [
-       "take it to go",
-       "carry out"
-      ],
-      "antonyms": [
-       "eat here",
-       "dine in"
-      ],
-      "examples": [
-       "Like, are you gonna take the food and leave?",
-       "He took the food and left without a word."
-      ],
-      "historicalEvolution": "Included as the episode's own gloss: when an idiom fails, Americans expand it into its physical script."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/laɪk ɑr ju ˈɡʌnə teɪk ðə fud ənd liv/",
-     "fastIpa": "/laɪk ɑr jə ˈɡʌnə teɪk ðə fud ənd liv/",
-     "carefulSpeakerGuide": "LIKE, / are you GONna TAKE the FOOD and LEAVE?",
-     "fastSpeechFeatures": [
-      "Fluent speech weakens 'you' to /jə/ after 'are'; 'gonna' is already the reduced form."
-     ],
-     "intonationAndChunking": "Like, are you gonna take the food and leave? ↗ — the idiom, unpacked.",
-     "keyDifference": "The careful version ('are you going to take...') sounds like a textbook; the fluent 'gonna' version is the counter's real voice."
-    },
-    "naturalSpeechIpa": "/laɪk ɑr jə ˈɡʌnə teɪk ðə fud ənd liv/",
-    "grammar": {
-     "structure": "A yes/no question paraphrasing the idiom: 'are you gonna take the food and leave?'",
-     "points": [
-      {
-       "label": "Idiom expansion",
-       "excerpt": "take the food and leave",
-       "explanation": "The two coordinated verbs spell out what 'to go' compresses — the repair strategy is expansion, turning one opaque chunk into two transparent actions."
+      "focus": "take the food and leave",
+      "analysis": {
+        "translation": "就是，你是要拿了吃的就走吗？",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — \"Like, are you gonna take the food and leave?\" is natural casual American speech; a cashier explaining \"to go\" in plain words would say exactly this, with \"gonna\" as the normal spoken form of \"going to.\"",
+          "evidence": [
+            "\"Like\" here introduces a rephrasing, roughly \"I mean.\"",
+            "\"Gonna\" is the standard casual pronunciation of \"going to\" in American speech.",
+            "\"Take the food and leave\" explains \"to go\" with two coordinated plain verbs; a cashier might also say \"take it with you.\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "gonna",
+            "chinese": "要；打算（going to 的口语形式）",
+            "ipa": "/ˈɡʌnə/",
+            "originalMeaning": "Informal spoken form of \"going to\" for future plans or intentions; used only before a verb. Here it asks about the customer's plan.",
+            "synonyms": [
+              "going to",
+              "planning to",
+              "will"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I'm gonna grab a coffee before the meeting.",
+              "Are you gonna finish those fries?"
+            ],
+            "historicalEvolution": "A phonetic reduction of \"going to,\" recorded in writing from the early 1900s and very common in American speech."
+          },
+          {
+            "term": "take something and leave",
+            "chinese": "拿了就走",
+            "ipa": "/ˈteɪk ˈsʌmθɪŋ ən ˈliv/",
+            "originalMeaning": "To pick something up and go away with it rather than staying; here it explains what \"to go\" means at a restaurant.",
+            "synonyms": [
+              "take something with you",
+              "grab something and go",
+              "take something out"
+            ],
+            "antonyms": [
+              "stay and eat",
+              "eat in"
+            ],
+            "examples": [
+              "Most people just take their coffee and leave.",
+              "He took the package and left without saying a word."
+            ],
+            "historicalEvolution": "A transparent coordination of two common verbs; not an idiom, but a natural plain-language paraphrase."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈlaɪk, ɑr ju ˈɡʌnə ˈteɪk ðə ˈfud ænd ˈliv/",
+          "fastIpa": "/laɪk ɚjə ˈɡʌnə ˈteɪk ðə ˈfud n̩ ˈliv/",
+          "carefulSpeakerGuide": "LIKE / are you gonna TAKE the FOOD / and LEAVE?",
+          "fastSpeechFeatures": [
+            "\"are you\": both reduced, /ɚjə/.",
+            "\"gonna\": /ˈɡʌnə/ for \"going to.\"",
+            "\"food and leave\": \"and\" shrinks to a syllabic /n̩/ and the /d/ of \"food\" links into it."
+          ],
+          "intonationAndChunking": "LIKE → / are you gonna take the FOOD ↗ / and LEAVE? ↗ — three groups; focus on \"food\" and \"leave.\"",
+          "keyDifference": "Careful speech says \"are you going to\" and a full \"and\"; fluent speech says \"er-yuh gonna\" and \"food'n leave.\""
+        },
+        "grammar": {
+          "structure": "Discourse marker \"Like\" + yes-no question: \"are\" + subject \"you\" + \"gonna\" + coordinated verb phrases \"take the food\" and \"leave.\"",
+          "points": [
+            {
+              "label": "\"Be going to\" future (gonna)",
+              "excerpt": "are you gonna take",
+              "explanation": "\"Be going to\" asks about an intention already formed; \"gonna\" is its spoken form and is followed by a base verb. \"Will you take\" would sound more like a request."
+            },
+            {
+              "label": "Coordinated verb phrases",
+              "excerpt": "take the food and leave",
+              "explanation": "Two verb phrases share the subject \"you\" and the future \"gonna\"; the order shows sequence: first take, then leave."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph, medium shot at a fast-food counter: the cashier mimes picking up a paper bag and points toward the exit door while explaining to a customer who is listening intently, bright natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/laɪk ɚjə ˈɡʌnə ˈteɪk ðə ˈfud n̩ ˈliv/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a fast-food counter: a smiling blond cashier in an apron and baseball cap behind the register, facing a young woman customer with long gray-purple hair in a black-and-white racing jacket, menu boards above, bright interior, medium shot, no readable text or logos."
-   }
-  },
-  {
-   "id": "11",
-   "text": "Oh, uh, not to go. I'm gonna eat here.",
-   "speaker": "顾客",
-   "ipa": "/oʊ ʌ nɑt tə ɡoʊ aɪm ˈɡʌnə iɾ hɪr/",
-   "image": "rednote/live-lep099/11.webp",
-   "sourcePanels": [
-    12,
-    13
-   ],
-   "focus": "I'm gonna eat here",
-   "analysis": {
-    "translation": "哦，呃，不带走。我就在这儿吃。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Not to go. I'm gonna eat here.' answers in the counter's own categories: she negates the option and states her choice in plain words.",
-     "evidence": [
-      "Answering with the category ('not to go') shows the idiom has been re-filed correctly.",
-      "'Eat here' is the plain-language twin of the formal 'dine in' she learns next."
-     ]
-    },
-    "terms": [
-     {
-      "term": "eat here",
-      "chinese": "在这儿吃；堂食（口语）",
-      "ipa": "/it hɪr/",
-      "originalMeaning": "To eat at the place where the food is bought.",
-      "synonyms": [
-       "dine in",
-       "for here"
+    {
+      "id": "11",
+      "text": "Oh, uh, not to go. I'm gonna eat here.",
+      "speaker": "顾客",
+      "ipa": "/oʊ ə ˈnɑʔ tə ˈɡoʊ aɪm ɡʌnə ˈit ˈhɪr/",
+      "image": "rednote/live-lep099/11.webp",
+      "sourcePanels": [
+        12,
+        13
       ],
-      "antonyms": [
-       "to go",
-       "take out"
-      ],
-      "examples": [
-       "I'm gonna eat here.",
-       "We usually eat here on Fridays."
-      ],
-      "historicalEvolution": "The plain verb does the job before the technical term arrives — 'eat here' is understood everywhere, 'dine in' is the industry's label for it."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/oʊ ʌ nɑt tə ɡoʊ aɪm ˈɡʌnə it hɪr/",
-     "fastIpa": "/oʊ ʌ nɑt tə ɡoʊ aɪm ˈɡʌnə iɾ hɪr/",
-     "carefulSpeakerGuide": "OH, uh, / NOT to GO. / I'm gonna EAT HERE.",
-     "fastSpeechFeatures": [
-      "Fluent speech flaps 'eat' before 'here' (/iɾ hɪr/) in fast delivery."
-     ],
-     "intonationAndChunking": "Oh, uh, not to go. / I'm gonna eat here ↘ — answer, both ways.",
-     "keyDifference": "The careful version separates the fragments; the fluent version is the sound of a customer who has got it."
-    },
-    "naturalSpeechIpa": "/oʊ ʌ nɑt tə ɡoʊ aɪm ˈɡʌnə iɾ hɪr/",
-    "grammar": {
-     "structure": "A two-part answer: negated category fragment 'not to go' + full statement 'I'm gonna eat here'.",
-     "points": [
-      {
-       "label": "Category negation",
-       "excerpt": "not to go",
-       "explanation": "She negates the fixed phrase as a unit — proof the chunk has been learned whole, not word by word."
+      "focus": "I'm gonna eat here",
+      "analysis": {
+        "translation": "哦，呃，不带走，我在这儿吃。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"Oh, uh, not to go. I'm gonna eat here.\" is natural, casual and clear; at an American counter the shortest answer is simply \"For here.\"",
+          "evidence": [
+            "\"Not to go\" negates the cashier's phrase directly, an acceptable casual answer.",
+            "\"I'm gonna eat here\" states the plan with casual \"gonna.\"",
+            "\"For here\" is the conventional American counter reply, the opposite of \"to go.\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "for here",
+            "chinese": "堂食；在这儿吃",
+            "ipa": "/fɚ ˈhɪr/",
+            "originalMeaning": "The standard American counter phrase meaning the food will be eaten in the restaurant, the opposite of \"to go\"; \"I'm gonna eat here\" in this line says the same thing in plain words.",
+            "synonyms": [
+              "dining in",
+              "eating here",
+              "eat in"
+            ],
+            "antonyms": [
+              "to go",
+              "takeout"
+            ],
+            "examples": [
+              "\"For here or to go?\" \"For here, thanks.\"",
+              "Two coffees for here, please — we'll grab a table."
+            ],
+            "historicalEvolution": "Paired with \"to go\" in American counter service from the mid-20th century."
+          },
+          {
+            "term": "uh",
+            "chinese": "呃",
+            "ipa": "/ə/",
+            "originalMeaning": "A short hesitation filler used while finding words; here the customer gathers herself before answering.",
+            "synonyms": [
+              "um",
+              "er",
+              "well"
+            ],
+            "antonyms": [],
+            "examples": [
+              "It's, uh, a little more expensive than I expected.",
+              "Uh, can you say that again?"
+            ],
+            "historicalEvolution": "An imitative hesitation sound; \"uh\" is the usual American spelling, where British writing often uses \"er.\""
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈoʊ, ə, ˈnɑt tu ˈɡoʊ. aɪm ˈɡʌnə ˈit ˈhɪr/",
+          "fastIpa": "/oʊ ə ˈnɑʔ tə ˈɡoʊ aɪm ɡʌnə ˈit ˈhɪr/",
+          "carefulSpeakerGuide": "OH / uh / NOT to GO / i'm gonna EAT HERE",
+          "fastSpeechFeatures": [
+            "\"not to\": the first /t/ is a glottal stop /ʔ/ before the second, /nɑʔ tə/.",
+            "\"I'm gonna\": /aɪm ɡʌnə/, sometimes even /aɪmənə/ in very fast speech.",
+            "\"eat here\": the /t/ is unreleased before /h/."
+          ],
+          "intonationAndChunking": "OH → / uh → / NOT to go ↘ / I'm gonna eat HERE ↘ — four groups; contrastive stress on \"not\" and focus on \"here.\"",
+          "keyDifference": "Careful speech releases both /t/ sounds in \"not to\" and says \"going to\"; fluent speech glottalizes \"not\" and uses \"gonna.\""
+        },
+        "grammar": {
+          "structure": "Interjections \"Oh, uh\" + verbless negative fragment \"not to go\" + main clause \"I'm gonna eat here\" (subject + be going to + verb + place adverb).",
+          "points": [
+            {
+              "label": "Negative fragment",
+              "excerpt": "not to go",
+              "explanation": "\"Not\" negates the cashier's phrase alone, without a full clause (\"It's not to go\"); this is normal in quick replies."
+            },
+            {
+              "label": "\"Be going to\" future (gonna)",
+              "excerpt": "I'm gonna eat here",
+              "explanation": "States a plan already decided; \"I'll eat here\" would sound like a decision made on the spot."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph, medium shot at a fast-food counter: a customer shakes her head with a sheepish smile and points down at the floor of the restaurant, indicating she will stay, the cashier nodding, empty tables visible behind, bright daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊ ə ˈnɑʔ tə ˈɡoʊ aɪm ɡʌnə ˈit ˈhɪr/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a fast-food counter: a smiling blond cashier in an apron and baseball cap behind the register, facing a young woman customer with long gray-purple hair in a black-and-white racing jacket, menu boards above, bright interior, medium shot, no readable text or logos."
-   }
-  },
-  {
-   "id": "12",
-   "text": "OK, you are dining in.",
-   "speaker": "店员",
-   "ipa": "/oʊˈkeɪ ju ɑr ˈdaɪnɪŋ ɪn/",
-   "image": "rednote/live-lep099/12.webp",
-   "sourcePanels": [
-    14
-   ],
-   "focus": "dining in",
-   "analysis": {
-    "translation": "好的，那你是堂食。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'OK, you are dining in' hands her the industry term as a confirmation; the full form 'you are' (not 'you're') gives it a small, deliberate, teaching weight.",
-     "evidence": [
-      "'Dining in' is the staff-side label; customers more often say 'for here' or 'eat here'.",
-      "Confirmations at counters often restate the order in house vocabulary."
-     ]
-    },
-    "terms": [
-     {
-      "term": "dine in",
-      "chinese": "堂食；在店里吃",
-      "ipa": "/daɪn ɪn/",
-      "originalMeaning": "To eat at the restaurant; the staff term, opposite of 'to go'.",
-      "synonyms": [
-       "eat in",
-       "for here"
+    {
+      "id": "12",
+      "text": "OK, you are dining in.",
+      "speaker": "店员",
+      "ipa": "/oʊˈkeɪ jɚ ˈdaɪnɪŋ ˈɪn/",
+      "image": "rednote/live-lep099/12.webp",
+      "sourcePanels": [
+        14
       ],
-      "antonyms": [
-       "to go",
-       "takeout"
-      ],
-      "examples": [
-       "OK, you are dining in.",
-       "Dine-in customers get free refills."
-      ],
-      "historicalEvolution": "From 'dine' (Latin 'disjejunare', to break one's fast) — the formal verb survives in the industry's category label while daily speech says 'eat'."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/oʊˈkeɪ ju ɑr ˈdaɪnɪŋ ɪn/",
-     "fastIpa": "/oʊˈkeɪ ju ɑr ˈdaɪnɪŋ ɪn/",
-     "carefulSpeakerGuide": "O-KAY, / you are DINing IN.",
-     "fastSpeechFeatures": [
-      "Even, confirming stress — the order is being written into the system."
-     ],
-     "intonationAndChunking": "OK, you are dining in ↘ — category assigned.",
-     "keyDifference": "Little reduction; the uncontracted 'you are' is the cashier's teaching emphasis."
-    },
-    "naturalSpeechIpa": "/oʊˈkeɪ ju ɑr ˈdaɪnɪŋ ɪn/",
-    "grammar": {
-     "structure": "A confirmation statement: 'OK' + 'you are dining in' — the customer's plain answer re-labeled in house terms.",
-     "points": [
-      {
-       "label": "Present continuous of category",
-       "excerpt": "are dining in",
-       "explanation": "The continuous presents 'dining in' as the mode she is now in — a status, not a future act — which is why staff phrase confirmations this way."
+      "focus": "dining in",
+      "analysis": {
+        "translation": "好，那您是堂食。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"OK, you are dining in\" is understandable and grammatical, but slightly stiff: \"dine in\" appears on US menus and signs, while a cashier would usually say \"OK, for here\" or \"OK, you're eating here,\" with the contraction \"you're.\"",
+          "evidence": [
+            "\"Dining in\" is common in written restaurant language (\"dine-in or carryout\") but less common in counter chat.",
+            "Uncontracted \"you are\" sounds deliberate or teacherly; casual speech uses \"you're.\"",
+            "The present progressive describes the customer's current arrangement."
+          ]
+        },
+        "terms": [
+          {
+            "term": "dine in",
+            "chinese": "堂食；在店内用餐",
+            "ipa": "/ˈdaɪn ˈɪn/",
+            "originalMeaning": "To eat a meal inside the restaurant rather than taking it away; here the cashier labels the customer's choice.",
+            "synonyms": [
+              "eat in",
+              "eat here",
+              "for here"
+            ],
+            "antonyms": [
+              "take out",
+              "get it to go"
+            ],
+            "examples": [
+              "The diner is open for takeout only, so you can't dine in right now.",
+              "We decided to dine in so the fries wouldn't get cold."
+            ],
+            "historicalEvolution": "\"Dine\" comes from Old French disner; \"dine in\" as the opposite of takeout became common restaurant usage in the late 20th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈoʊˈkeɪ, ju ɑr ˈdaɪnɪŋ ˈɪn/",
+          "fastIpa": "/oʊˈkeɪ jɚ ˈdaɪnɪŋ ˈɪn/",
+          "carefulSpeakerGuide": "o-KAY / you are DIN-ing IN",
+          "fastSpeechFeatures": [
+            "\"you are\": in fluent speech this collapses to /jɚ/, sounding like \"you're.\"",
+            "\"dining in\": /ŋ/ links into the vowel of \"in,\" /ˈdaɪnɪŋɪn/."
+          ],
+          "intonationAndChunking": "o-KAY ↘ / you're dining IN ↘ — two groups; the focus is \"in,\" the contrast with \"to go.\"",
+          "keyDifference": "Careful speech says \"you ARE\" in two full syllables; fluent speech reduces it to \"yer\" and stresses \"IN.\""
+        },
+        "grammar": {
+          "structure": "Response \"OK\" + main clause: subject \"you\" + \"are\" + present participle \"dining\" + particle \"in.\"",
+          "points": [
+            {
+              "label": "Present progressive for an arrangement",
+              "excerpt": "you are dining in",
+              "explanation": "The progressive describes the customer's plan for this visit; it confirms the arrangement rather than stating a habit (\"you dine in\")."
+            },
+            {
+              "label": "Phrasal verb (intransitive)",
+              "excerpt": "dining in",
+              "explanation": "\"In\" completes the verb's meaning (\"inside the restaurant\"); there is no object."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph, medium shot at a fast-food counter: the cashier places a plastic tray on the counter instead of a bag, smiling at the customer, with restaurant tables and booths visible in the background, bright natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊˈkeɪ jɚ ˈdaɪnɪŋ ˈɪn/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a fast-food counter: a smiling blond cashier in an apron and baseball cap behind the register, facing a young woman customer with long gray-purple hair in a black-and-white racing jacket, menu boards above, bright interior, medium shot, no readable text or logos."
-   }
-  },
-  {
-   "id": "13",
-   "text": "Yes, I'm dining in.",
-   "speaker": "顾客",
-   "ipa": "/jɛs aɪm ˈdaɪnɪŋ ɪn/",
-   "image": "rednote/live-lep099/13.webp",
-   "sourcePanels": [
-    15
-   ],
-   "focus": "I'm dining in",
-   "analysis": {
-    "translation": "对，我堂食。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Yes, I'm dining in.' is the learn-on-the-spot echo again: she repeats the house term in the first person, claiming it.",
-     "evidence": [
-      "First-person echo is this series' signature of a completed correction.",
-      "The contraction returns ('I'm') — the term is hers now, so the delivery relaxes."
-     ]
-    },
-    "terms": [
-     {
-      "term": "I'm dining in",
-      "chinese": "我堂食",
-      "ipa": "/aɪm ˈdaɪnɪŋ ɪn/",
-      "originalMeaning": "The first-person use of the staff category: I will eat here.",
-      "synonyms": [
-       "I'm eating here",
-       "for me, for here"
+    {
+      "id": "13",
+      "text": "Yes, I'm dining in.",
+      "speaker": "顾客",
+      "ipa": "/jɛs aɪm ˈdaɪnɪŋ ˈɪn/",
+      "image": "rednote/live-lep099/13.webp",
+      "sourcePanels": [
+        15
       ],
-      "antonyms": [
-       "I'm taking it to go",
-       "to go for me"
-      ],
-      "examples": [
-       "Yes, I'm dining in.",
-       "We're dining in tonight."
-      ],
-      "historicalEvolution": "An adopted label: within fifteen seconds the industry's word has become the customer's own — the episode's whole pedagogy in one echo."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/jɛs aɪm ˈdaɪnɪŋ ɪn/",
-     "fastIpa": "/jɛs aɪm ˈdaɪnɪŋ ɪn/",
-     "carefulSpeakerGuide": "YES, / I'm DINing IN.",
-     "fastSpeechFeatures": [
-      "A satisfied fall — new word, worn immediately."
-     ],
-     "intonationAndChunking": "Yes, I'm dining in ↘ — term claimed.",
-     "keyDifference": "Careful and fluent forms coincide; fluency here is social, not phonetic."
-    },
-    "naturalSpeechIpa": "/jɛs aɪm ˈdaɪnɪŋ ɪn/",
-    "grammar": {
-     "structure": "An echo confirmation: 'Yes' + the cashier's sentence with person swapped.",
-     "points": [
-      {
-       "label": "Person-swap echo",
-       "excerpt": "I'm dining in",
-       "explanation": "Changing 'you are' to 'I'm' is the only grammar work — the rest is verbatim adoption, which is how formulaic language is actually acquired."
+      "focus": "I'm dining in",
+      "analysis": {
+        "translation": "对，我堂食。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"Yes, I'm dining in\" is correct and polite, just a bit formal for a fast-food counter, where \"Yeah, for here\" is the usual reply.",
+          "evidence": [
+            "\"I'm dining in\" repeats the cashier's phrase to confirm.",
+            "\"Yes\" instead of \"Yeah\" and \"dining\" instead of \"eating\" make the line sound careful.",
+            "\"For here\" is the conventional short answer in the US."
+          ]
+        },
+        "terms": [
+          {
+            "term": "dine in",
+            "chinese": "堂食",
+            "ipa": "/ˈdaɪn ˈɪn/",
+            "originalMeaning": "To eat in the restaurant instead of taking food away; here the customer confirms she will stay.",
+            "synonyms": [
+              "eat in",
+              "eat here",
+              "for here"
+            ],
+            "antonyms": [
+              "take out",
+              "get it to go"
+            ],
+            "examples": [
+              "If you dine in, they bring the food to your table.",
+              "Most customers dine in at lunch and order delivery at night."
+            ],
+            "historicalEvolution": "\"Dine\" comes from Old French disner; \"dine in\" as the opposite of takeout became common restaurant usage in the late 20th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈjɛs, aɪm ˈdaɪnɪŋ ˈɪn/",
+          "fastIpa": "/jɛs aɪm ˈdaɪnɪŋ ˈɪn/",
+          "carefulSpeakerGuide": "YES / i'm DIN-ing IN",
+          "fastSpeechFeatures": [
+            "\"I'm\": the contraction is one syllable, /aɪm/.",
+            "\"dining in\": /ŋ/ links straight into \"in.\""
+          ],
+          "intonationAndChunking": "YES ↘ / I'm dining IN ↘ — two groups; the focus is \"in.\"",
+          "keyDifference": "Careful speech pauses after \"Yes\"; fluent speech runs it on with only a slight break."
+        },
+        "grammar": {
+          "structure": "Response \"Yes\" + main clause: subject \"I\" + contracted \"'m\" + present participle \"dining\" + particle \"in.\"",
+          "points": [
+            {
+              "label": "Echo confirmation",
+              "excerpt": "I'm dining in",
+              "explanation": "Repeating the other speaker's phrase with the subject changed (you → I) confirms clearly; the contraction \"I'm\" keeps it natural."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph, medium close-up at a fast-food counter: a customer nods confidently and gestures toward an empty booth behind her, the cashier smiling and entering the order on the register, bright natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jɛs aɪm ˈdaɪnɪŋ ˈɪn/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a fast-food counter: a smiling blond cashier in an apron and baseball cap behind the register, facing a young woman customer with long gray-purple hair in a black-and-white racing jacket, menu boards above, bright interior, medium shot, no readable text or logos."
-   }
-  },
-  {
-   "id": "14",
-   "text": "Size of your meal?",
-   "speaker": "店员",
-   "ipa": "/saɪz əv jɚ mil/",
-   "image": "rednote/live-lep099/14.webp",
-   "sourcePanels": [
-    16
-   ],
-   "focus": "Size of your meal",
-   "analysis": {
-    "translation": "那套餐要多大规格的？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Size of your meal?' is counter shorthand: the full question ('What size is your meal?') compressed to its variable, because the choices are on the board.",
-     "evidence": [
-      "Elliptical questions are the norm at counters — speed is a feature.",
-      "The expected answers are the size words themselves: small, medium, large."
-     ]
-    },
-    "terms": [
-     {
-      "term": "size",
-      "chinese": "规格；尺寸；大小",
-      "ipa": "/saɪz/",
-      "originalMeaning": "How big something is; at counters, the portion category.",
-      "synonyms": [
-       "portion",
-       "dimension"
+    {
+      "id": "14",
+      "text": "Size of your meal?",
+      "speaker": "店员",
+      "ipa": "/ˈsaɪz ə jɚ ˈmil/",
+      "image": "rednote/live-lep099/14.webp",
+      "sourcePanels": [
+        16
       ],
-      "antonyms": [
-       "weight",
-       "price"
-      ],
-      "examples": [
-       "Size of your meal?",
-       "What size are the fries?"
-      ],
-      "historicalEvolution": "From Latin 'assisa', a fixed standard — sizes began as legally fixed measures, and menu sizes still pretend to be."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/saɪz əv jʊr mil/",
-     "fastIpa": "/saɪz əv jɚ mil/",
-     "carefulSpeakerGuide": "SIZE of your MEAL?",
-     "fastSpeechFeatures": [
-      "A brisk rise — the next decision, please."
-     ],
-     "intonationAndChunking": "Size of your meal? ↗ — shorthand question.",
-     "keyDifference": "The fluent version weakens 'your' to /jɚ/; the careful version sounds like a survey form."
-    },
-    "naturalSpeechIpa": "/saɪz əv jɚ mil/",
-    "grammar": {
-     "structure": "An elliptical question: noun phrase 'Size of your meal?' with 'what' and the verb ellipsed.",
-     "points": [
-      {
-       "label": "Counter ellipsis",
-       "excerpt": "Size of your meal?",
-       "explanation": "The missing frame ('What ... do you want?') is supplied by the menu board; the question names only the decision to be made."
+      "focus": "Size of your meal",
+      "analysis": {
+        "translation": "套餐要什么尺寸？",
+        "americanEnglish": {
+          "status": "not_american",
+          "explanation": "No — \"Size of your meal?\" is understandable but not how American cashiers ask; they say \"What size?\", \"What size would you like?\" or \"What size meal?\"",
+          "evidence": [
+            "Dropping \"What's the\" leaves a noun phrase that sounds clipped and form-like, as if reading a field label.",
+            "\"Size of your meal\" is grammatical as a phrase, but spoken English asks with \"what size\" + noun.",
+            "Natural American: \"What size meal would you like?\" or simply \"What size?\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "What size?",
+            "chinese": "要多大的？／什么尺寸？",
+            "ipa": "/ˈwʌt ˈsaɪz/",
+            "originalMeaning": "The standard way to ask which size (small, medium, large) someone wants; this line's \"Size of your meal?\" is a clipped, less natural version of it.",
+            "synonyms": [
+              "What size would you like?",
+              "Small, medium, or large?",
+              "What size meal?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "\"I'll take a latte.\" \"What size?\"",
+              "What size would you like for the fries?"
+            ],
+            "historicalEvolution": "\"Size\" comes from Old French sise, a shortening of assise; asking \"what size\" for sold goods is standard Modern English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈsaɪz əv jʊr ˈmil/",
+          "fastIpa": "/ˈsaɪz ə jɚ ˈmil/",
+          "carefulSpeakerGuide": "SIZE of your MEAL?",
+          "fastSpeechFeatures": [
+            "\"of\": reduced to /əv/ or just /ə/ before a consonant.",
+            "\"your\": reduced to /jɚ/."
+          ],
+          "intonationAndChunking": "SIZE of your MEAL? ↗ — one group rising at the end; the focus is \"size.\"",
+          "keyDifference": "Careful speech keeps /əv/ and /jʊr/; fluent speech blurs them to \"size-uh-yer MEAL.\""
+        },
+        "grammar": {
+          "structure": "A verbless noun phrase used as a question: head noun \"Size\" + prepositional phrase \"of your meal,\" with \"What's the\" omitted.",
+          "points": [
+            {
+              "label": "Ellipsis in a question",
+              "excerpt": "Size of your meal?",
+              "explanation": "The question word and verb (\"What's the\") are dropped, leaving a noun phrase with rising intonation; this sounds clipped. A wh-question (\"What size?\") is the natural form."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph, close-medium shot at a fast-food counter: the cashier holds up three empty paper drink cups of increasing size side by side, smiling at the customer who studies them, bright natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsaɪz ə jɚ ˈmil/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a fast-food counter: a smiling blond cashier in an apron and baseball cap behind the register, facing a young woman customer with long gray-purple hair in a black-and-white racing jacket, menu boards above, bright interior, medium shot, no readable text or logos."
-   }
-  },
-  {
-   "id": "15",
-   "text": "Just a medium, please.",
-   "speaker": "顾客",
-   "ipa": "/dʒəs ə ˈmidiəm pliz/",
-   "image": "rednote/live-lep099/15.webp",
-   "sourcePanels": [
-    17,
-    18
-   ],
-   "focus": "medium",
-   "analysis": {
-    "translation": "就中份吧，谢谢。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — fast-food sizes in the US are 'small, medium, large'; her burned-in 'Just regular.' is the episode's error: 'regular' describes normality, not a portion, and no US menu board lists it as a size.",
-     "evidence": [
-      "'Just' keeps the order minimal — the standard softener for a simple choice.",
-      "The corrected answer names a size the kitchen actually stocks."
-     ]
+    {
+      "id": "15",
+      "text": "Just a medium, please.",
+      "speaker": "顾客",
+      "ipa": "/dʒəs ə ˈmidiəm ˈpliz/",
+      "image": "rednote/live-lep099/15.webp",
+      "sourcePanels": [
+        17,
+        18
+      ],
+      "focus": "medium",
+      "analysis": {
+        "translation": "中份就行，谢谢。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"Just a medium, please\" is a natural, polite fast-food answer; \"medium\" is the standard middle size at most US chains, though some chains do use \"regular.\"",
+          "evidence": [
+            "\"A medium\" uses the adjective as a noun, normal when the item is understood.",
+            "\"Just\" softens the answer, meaning \"nothing special, only this.\"",
+            "\"Regular\" is not wrong in the US, but its meaning varies by chain, so \"medium\" is clearer."
+          ]
+        },
+        "terms": [
+          {
+            "term": "a medium",
+            "chinese": "中份；中号",
+            "ipa": "/ə ˈmidiəm/",
+            "originalMeaning": "The middle size of a food or drink, used as a noun when the item is understood; here it means a medium meal.",
+            "synonyms": [
+              "a regular",
+              "the middle size",
+              "a medium-size one"
+            ],
+            "antonyms": [
+              "a small",
+              "a large"
+            ],
+            "examples": [
+              "I'll have a medium iced tea, please.",
+              "Do you want a small or a medium?"
+            ],
+            "historicalEvolution": "\"Medium\" comes from Latin medium \"middle\"; its use as a size label for food and clothing is 20th-century commercial English."
+          },
+          {
+            "term": "just (softener)",
+            "chinese": "就；只要",
+            "ipa": "/dʒəst/",
+            "originalMeaning": "Only, simply; used to make a request or answer sound modest and easy; here it signals that a medium is all the customer needs.",
+            "synonyms": [
+              "only",
+              "simply",
+              "merely"
+            ],
+            "antonyms": [
+              "also",
+              "plus"
+            ],
+            "examples": [
+              "Just a quick question before you go.",
+              "I'll just have water, thanks."
+            ],
+            "historicalEvolution": "\"Just\" comes from Latin justus \"right, exact\"; the sense \"only, simply\" developed in the 1600s–1700s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈdʒʌst ə ˈmidiəm, ˈpliz/",
+          "fastIpa": "/dʒəs ə ˈmidiəm ˈpliz/",
+          "carefulSpeakerGuide": "just a ME-di-um / PLEASE",
+          "fastSpeechFeatures": [
+            "\"Just a\": the /t/ drops between /s/ and the vowel, /dʒəsə/.",
+            "\"medium\": three syllables, /ˈmidiəm/, stress on the first."
+          ],
+          "intonationAndChunking": "just a MEdium ↘ / please — two groups; the focus is \"medium.\"",
+          "keyDifference": "Careful speech keeps the /t/ of \"just\"; fluent speech drops it, \"jus-uh MEdium.\""
+        },
+        "grammar": {
+          "structure": "Verbless reply: adverb \"Just\" + noun phrase \"a medium\" + \"please.\"",
+          "points": [
+            {
+              "label": "Adjective used as a noun",
+              "excerpt": "a medium",
+              "explanation": "\"Medium\" is normally an adjective, but with \"a\" it stands for \"a medium-size meal\"; the noun is omitted because the context supplies it."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph, medium shot at a fast-food counter: a customer points to the middle-sized cup among three cups displayed on the counter while the cashier nods, bright natural light, clean modern interior. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dʒəs ə ˈmidiəm ˈpliz/"
+      },
+      "sourceText": "Just regular."
     },
-    "terms": [
-     {
-      "term": "medium",
-      "chinese": "中份；中号",
-      "ipa": "/ˈmidiəm/",
-      "originalMeaning": "The middle size in a three-size system.",
-      "synonyms": [
-       "regular (wrong here)",
-       "mid-size"
+    {
+      "id": "16",
+      "text": "OK, a medium meal.",
+      "speaker": "店员",
+      "ipa": "/oʊˈkeɪ ə ˈmidiəm ˈmil/",
+      "image": "rednote/live-lep099/16.webp",
+      "sourcePanels": [
+        18
       ],
-      "antonyms": [
-       "small",
-       "large"
-      ],
-      "examples": [
-       "Just a medium, please.",
-       "A medium fries and a Coke."
-      ],
-      "historicalEvolution": "From Latin 'medius', middle — the size word is a position word, which is why it slots into any three-tier menu."
-     },
-     {
-      "term": "regular",
-      "chinese": "普通的；常规的（非尺寸词）",
-      "ipa": "/ˈrɛɡjəlɚ/",
-      "originalMeaning": "Usual or standard in kind — not a portion size on US menus (though 'regular' survives in a few chains' coffee sizes, it is not the general word).",
-      "synonyms": [
-       "usual",
-       "standard"
-      ],
-      "antonyms": [
-       "medium",
-       "large"
-      ],
-      "examples": [
-       "Just regular. — a US cashier will ask 'small, medium, or large?'",
-       "The regular menu, not the value menu."
-      ],
-      "historicalEvolution": "Included as the episode's trap: 'regular' feels like it should mean the standard size, but the size system's middle word is 'medium'."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/dʒʌst ə ˈmidiəm pliz/",
-     "fastIpa": "/dʒəs ə ˈmidiəm pliz/",
-     "carefulSpeakerGuide": "JUST a MEdium, please.",
-     "fastSpeechFeatures": [
-      "Fluent speech drops the /t/ of 'just' before the vowel."
-     ],
-     "intonationAndChunking": "Just a medium, please ↘ — the size, correctly named.",
-     "keyDifference": "The careful version sounds like a first day at the counter; the fluent clipped version is the regular customer's."
-    },
-    "naturalSpeechIpa": "/dʒəs ə ˈmidiəm pliz/",
-    "grammar": {
-     "structure": "An elliptical answer: 'Just a medium, please' — the size word standing in for the whole meal phrase.",
-     "points": [
-      {
-       "label": "Size as answer",
-       "excerpt": "Just a medium",
-       "explanation": "The single size adjective-noun answers 'Size of your meal?' completely — ellipsis again, powered by the board."
+      "focus": "a medium meal",
+      "analysis": {
+        "translation": "好，中份套餐。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"OK, a medium meal\" is a natural read-back confirmation at a counter in any English variety.",
+          "evidence": [
+            "Repeating the order as a noun phrase is the standard way cashiers confirm.",
+            "\"Medium meal\" is normal chain wording in the US."
+          ]
+        },
+        "terms": [
+          {
+            "term": "a medium meal",
+            "chinese": "中份套餐",
+            "ipa": "/ə ˈmidiəm ˈmil/",
+            "originalMeaning": "A fast-food combo with a medium side and medium drink; here the cashier confirms the size.",
+            "synonyms": [
+              "a medium combo",
+              "a regular meal"
+            ],
+            "antonyms": [
+              "a large meal",
+              "a small meal"
+            ],
+            "examples": [
+              "A medium meal is plenty for me; the large is way too much.",
+              "Can I upgrade this to a medium meal?"
+            ],
+            "historicalEvolution": "Combines the size label \"medium\" with the fast-food sense of \"meal,\" a late 20th-century US chain usage."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈoʊˈkeɪ, ə ˈmidiəm ˈmil/",
+          "fastIpa": "/oʊˈkeɪ ə ˈmidiəm ˈmil/",
+          "carefulSpeakerGuide": "o-KAY / a ME-di-um MEAL",
+          "fastSpeechFeatures": [
+            "\"medium meal\": the /m/ at the end of \"medium\" runs straight into \"meal,\" with no gap.",
+            "\"a\": reduced to /ə/."
+          ],
+          "intonationAndChunking": "o-KAY ↘ / a MEdium MEAL ↘ — two groups; the focus is \"medium,\" the new detail.",
+          "keyDifference": "Careful speech separates \"medium\" and \"meal\"; fluent speech joins them across the shared /m/."
+        },
+        "grammar": {
+          "structure": "Response \"OK\" + verbless noun phrase \"a medium meal\" used as a confirmation.",
+          "points": [
+            {
+              "label": "Noun phrase as confirmation",
+              "excerpt": "a medium meal",
+              "explanation": "The adjective \"medium\" now comes before its noun \"meal,\" making the confirmation complete and unambiguous."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph, close-medium shot at a fast-food counter: the cashier taps the register screen while repeating the order, the customer watching and nodding, warm bright interior light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊˈkeɪ ə ˈmidiəm ˈmil/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a fast-food counter: a smiling blond cashier in an apron and baseball cap behind the register, facing a young woman customer with long gray-purple hair in a black-and-white racing jacket, menu boards above, bright interior, medium shot, no readable text or logos."
-   },
-   "sourceText": "Just regular."
-  },
-  {
-   "id": "16",
-   "text": "OK, a medium meal.",
-   "speaker": "店员",
-   "ipa": "/oʊˈkeɪ ə ˈmidiəm mil/",
-   "image": "rednote/live-lep099/16.webp",
-   "sourcePanels": [
-    18
-   ],
-   "focus": "a medium meal",
-   "analysis": {
-    "translation": "好的，中份套餐。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'OK, a medium meal.' is the cashier's read-back: the order repeated in final form as it enters the system.",
-     "evidence": [
-      "Read-backs are the accuracy ritual of counters and phone orders alike.",
-      "Her confirmation teaches the full noun phrase behind the customer's fragment."
-     ]
-    },
-    "terms": [
-     {
-      "term": "a medium meal",
-      "chinese": "一份中份套餐",
-      "ipa": "/ə ˈmidiəm mil/",
-      "originalMeaning": "The complete menu item: size + bundle noun.",
-      "synonyms": [
-       "a medium combo",
-       "a medium"
+    {
+      "id": "17",
+      "text": "Anything else?",
+      "speaker": "店员",
+      "ipa": "/ˈɛniθɪŋ ˈɛls/",
+      "image": "rednote/live-lep099/17.webp",
+      "sourcePanels": [
+        19
       ],
-      "antonyms": [
-       "a large meal",
-       "a small meal"
-      ],
-      "examples": [
-       "OK, a medium meal.",
-       "She ordered a medium meal with no ice."
-      ],
-      "historicalEvolution": "The confirmation expands the ellipsis back into the full phrase — the system's memory of the order."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/oʊˈkeɪ ə ˈmidiəm mil/",
-     "fastIpa": "/oʊˈkeɪ ə ˈmidiəm mil/",
-     "carefulSpeakerGuide": "O-KAY, / a MEdium MEAL.",
-     "fastSpeechFeatures": [
-      "Even, registering stress — the sound of a button being pressed."
-     ],
-     "intonationAndChunking": "OK, a medium meal ↘ — order locked.",
-     "keyDifference": "No reduction contrast; read-backs are deliberately clear."
-    },
-    "naturalSpeechIpa": "/oʊˈkeɪ ə ˈmidiəm mil/",
-    "grammar": {
-     "structure": "A read-back fragment: acknowledgment 'OK' + full item phrase.",
-     "points": [
-      {
-       "label": "Read-back expansion",
-       "excerpt": "a medium meal",
-       "explanation": "Where the customer said the fragment, the cashier says the whole — the pair of lines together shows ellipsis and its full form side by side."
+      "focus": "Anything else",
+      "analysis": {
+        "translation": "还要别的吗？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"Anything else?\" is the universal short question servers and cashiers use; in the US you will also hear \"Will that be all?\" or \"Anything else for you?\"",
+          "evidence": [
+            "\"Anything else?\" is short for \"Would you like anything else?\"",
+            "\"Anything\" (not \"something\") is the normal choice in open questions."
+          ]
+        },
+        "terms": [
+          {
+            "term": "Anything else?",
+            "chinese": "还要别的吗？",
+            "ipa": "/ˈɛniˌθɪŋ ˈɛls/",
+            "originalMeaning": "A standard short question asking whether someone wants or needs more; here the cashier asks if the order is complete.",
+            "synonyms": [
+              "Will that be all?",
+              "Is that everything?",
+              "Anything else for you?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "\"Two bagels, please.\" \"Anything else?\"",
+              "Anything else I can help you with today?"
+            ],
+            "historicalEvolution": "\"Else\" is Old English elles \"otherwise\"; \"anything else\" as a service question is long established."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɛniθɪŋ ˈɛls/",
+          "fastIpa": "/ˈɛniθɪŋ ˈɛls/",
+          "carefulSpeakerGuide": "AN-y-thing ELSE?",
+          "fastSpeechFeatures": [
+            "\"anything else\": /ŋ/ links into the vowel of \"else,\" /ˈɛniθɪŋɛls/.",
+            "\"else\": dark /l/ before /s/."
+          ],
+          "intonationAndChunking": "ANything ELSE? ↗ — one group rising on \"else,\" the focus.",
+          "keyDifference": "Careful speech separates the two words; fluent speech links them, and some speakers say \"anythin' else\" with /n/ for /ŋ/."
+        },
+        "grammar": {
+          "structure": "Elliptical yes-no question: indefinite pronoun \"Anything\" + postmodifier \"else,\" with \"Would you like\" omitted.",
+          "points": [
+            {
+              "label": "Indefinite pronoun + \"else\"",
+              "excerpt": "Anything else",
+              "explanation": "\"Else\" comes after the pronoun it modifies (\"anything else,\" not \"else anything\"); \"anything\" is used because the question is open and expects either answer."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph, medium shot at a fast-food counter: the cashier looks up from the register with raised eyebrows and an open, inviting smile, the customer glancing at the menu boards, bright natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɛniθɪŋ ˈɛls/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a fast-food counter: a smiling blond cashier in an apron and baseball cap behind the register, facing a young woman customer with long gray-purple hair in a black-and-white racing jacket, menu boards above, bright interior, medium shot, no readable text or logos."
-   }
-  },
-  {
-   "id": "17",
-   "text": "Anything else?",
-   "speaker": "店员",
-   "ipa": "/ˈɛniˌθɪŋ ɛls/",
-   "image": "rednote/live-lep099/17.webp",
-   "sourcePanels": [
-    19
-   ],
-   "focus": "Anything else",
-   "analysis": {
-    "translation": "还要别的吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Anything else?' is the universal closing question of American counters; it opens the door for add-ons and starts the goodbye.",
-     "evidence": [
-      "Two words, total ellipsis — 'Do you want' is understood.",
-      "Answering 'That's all' is its ritual pair."
-     ]
+    {
+      "id": "18",
+      "text": "A Coke with no ice, please.",
+      "speaker": "顾客",
+      "ipa": "/ə ˈkoʊk wɪθ noʊ ˈaɪs ˈpliz/",
+      "image": "rednote/live-lep099/18.webp",
+      "sourcePanels": [
+        20,
+        24
+      ],
+      "focus": "with no ice",
+      "analysis": {
+        "translation": "一杯可乐，不要冰，谢谢。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"A Coke with no ice, please\" is natural ordering English; \"no ice\" is how Americans ask, and \"Coke\" is the usual brand name for cola.",
+          "evidence": [
+            "\"With no ice\" (or \"no ice\" alone) is the standard request; \"minus ice\" is not used.",
+            "\"Coke\" is capitalized as a brand name; many Americans use it for any cola.",
+            "\"Without ice\" is an equally natural alternative."
+          ]
+        },
+        "terms": [
+          {
+            "term": "with no ice",
+            "chinese": "去冰；不加冰",
+            "ipa": "/wɪθ ˈnoʊ ˈaɪs/",
+            "originalMeaning": "Without any ice added to a drink; here the customer asks for her Coke without ice.",
+            "synonyms": [
+              "no ice",
+              "without ice",
+              "hold the ice"
+            ],
+            "antonyms": [
+              "with ice",
+              "extra ice",
+              "on the rocks"
+            ],
+            "examples": [
+              "Can I get an iced tea with no ice? I want more tea.",
+              "A lemonade with no ice, please."
+            ],
+            "historicalEvolution": "A transparent phrase; \"no ice\" became a routine fast-food request as heavy icing of fountain drinks became standard in the US."
+          },
+          {
+            "term": "Coke",
+            "chinese": "可乐（可口可乐）",
+            "ipa": "/koʊk/",
+            "originalMeaning": "A trademark for Coca-Cola, often used loosely for any cola; here it is the drink in the meal.",
+            "synonyms": [
+              "Coca-Cola",
+              "cola",
+              "soda"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Is Pepsi okay? We don't have Coke.",
+              "He grabbed a Diet Coke from the fridge."
+            ],
+            "historicalEvolution": "A nickname for Coca-Cola from the early 1900s that the company trademarked in 1945."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ə ˈkoʊk wɪθ ˈnoʊ ˈaɪs, ˈpliz/",
+          "fastIpa": "/ə ˈkoʊk wɪθ noʊ ˈaɪs ˈpliz/",
+          "carefulSpeakerGuide": "a COKE / with NO ICE / PLEASE",
+          "fastSpeechFeatures": [
+            "\"Coke with\": the /k/ is unreleased before /w/.",
+            "\"no ice\": a /w/ glide links the vowels, /noʊwaɪs/."
+          ],
+          "intonationAndChunking": "a COKE ↘ / with no ICE ↘ / please — three groups; the focus is \"no ice,\" the special request.",
+          "keyDifference": "Careful speech pauses between items; fluent speech glides \"no ice\" into \"no-wice\" and runs on \"please.\""
+        },
+        "grammar": {
+          "structure": "Verbless noun phrase used as an order: \"A Coke\" + prepositional postmodifier \"with no ice\" + \"please.\"",
+          "points": [
+            {
+              "label": "Prepositional phrase as postmodifier",
+              "excerpt": "with no ice",
+              "explanation": "The phrase after the noun specifies how the drink is prepared; \"with no\" + noun is the usual way to exclude something in orders (\"a burger with no onions\")."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph, close shot at a fast-food drink station: a cashier fills a paper cup with cola from a fountain machine, the ice dispenser untouched, the customer watching from the counter, bright natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ə ˈkoʊk wɪθ noʊ ˈaɪs ˈpliz/"
+      },
+      "sourceText": "And for the drink, a coke...minus ice, please."
     },
-    "terms": [
-     {
-      "term": "anything else",
-      "chinese": "还要别的吗；其他任何东西",
-      "ipa": "/ˈɛniˌθɪŋ ɛls/",
-      "originalMeaning": "Any other thing; as a counter question, an invitation to add items.",
-      "synonyms": [
-       "something else",
-       "more"
+    {
+      "id": "19",
+      "text": "Minus ice? You can just say \"no ice\" or \"ice-free.\"",
+      "speaker": "店员",
+      "ipa": "/ˈmaɪnəs ˈaɪs jə kən dʒəs ˈseɪ ˈnoʊ ˈaɪs ɚ ˈaɪsfri/",
+      "image": "rednote/live-lep099/19.webp",
+      "sourcePanels": [
+        21
       ],
-      "antonyms": [
-       "that's all",
-       "nothing"
-      ],
-      "examples": [
-       "Anything else?",
-       "Anything else I can do for you?"
-      ],
-      "historicalEvolution": "The 'anything + else' frame belongs to offers and questions; in statements English switches to 'nothing else' — polarity is baked into the phrase."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈɛniˌθɪŋ ɛls/",
-     "fastIpa": "/ˈɛniˌθɪŋ ɛls/",
-     "carefulSpeakerGuide": "ANYthing ELSE?",
-     "fastSpeechFeatures": [
-      "A friendly rise — door open, clock ticking."
-     ],
-     "intonationAndChunking": "Anything else? ↗ — the ritual opening for extras.",
-     "keyDifference": "Identical across speeds; warmth is optional, the words are not."
-    },
-    "naturalSpeechIpa": "/ˈɛniˌθɪŋ ɛls/",
-    "grammar": {
-     "structure": "An elliptical closing question: 'Anything else?' with the offer verb ellipsed.",
-     "points": [
-      {
-       "label": "Offer ellipsis",
-       "excerpt": "Anything else?",
-       "explanation": "The fragment is complete because the ritual is: at this point in the script, only additions are possible."
+      "focus": "ice-free",
+      "analysis": {
+        "translation": "“减冰”？你直接说“不要冰”或者“去冰”就行。",
+        "americanEnglish": {
+          "status": "not_american",
+          "explanation": "No — the first half is fine, but \"ice-free\" is not how Americans order a drink; it suggests roads or harbors. The natural American advice would be: \"You can just say 'no ice' or 'without ice.'\"",
+          "evidence": [
+            "\"Minus ice?\" as an echo question correctly flags the unusual wording.",
+            "\"You can just say ...\" is a natural, friendly way to suggest better wording.",
+            "\"No ice\" is the standard order; \"ice-free\" describes places or surfaces (\"ice-free roads\"), not drinks.",
+            "Better pair: \"no ice\" or \"without ice\" (or \"hold the ice\" in casual diner talk)."
+          ]
+        },
+        "terms": [
+          {
+            "term": "minus",
+            "chinese": "减去；不带",
+            "ipa": "/ˈmaɪnəs/",
+            "originalMeaning": "A preposition meaning \"less\" in arithmetic, and informally \"without\"; in drink orders it sounds odd, which is why the cashier echoes it.",
+            "synonyms": [
+              "without",
+              "less",
+              "excluding"
+            ],
+            "antonyms": [
+              "plus",
+              "with"
+            ],
+            "examples": [
+              "Ten minus four is six.",
+              "The trip was perfect, minus the flight delay."
+            ],
+            "historicalEvolution": "From Latin minus \"less\"; used in English arithmetic from the 1400s, and in the informal sense \"without\" from the 1800s."
+          },
+          {
+            "term": "no ice",
+            "chinese": "不要冰；去冰",
+            "ipa": "/ˈnoʊ ˈaɪs/",
+            "originalMeaning": "The standard way to order a drink without ice; here the cashier offers it as the correct phrase.",
+            "synonyms": [
+              "without ice",
+              "hold the ice",
+              "with no ice"
+            ],
+            "antonyms": [
+              "extra ice",
+              "light ice",
+              "with ice"
+            ],
+            "examples": [
+              "Large Sprite, no ice, please.",
+              "I always order no ice so I get more soda."
+            ],
+            "historicalEvolution": "A transparent counter phrase, routine in US fast food where drinks come iced by default."
+          },
+          {
+            "term": "ice-free",
+            "chinese": "无冰的（多指路面、港口不结冰）",
+            "ipa": "/ˈaɪsˌfri/",
+            "originalMeaning": "Free of ice, normally said of roads, ports, or surfaces; it is not a usual drink-order term, so \"no ice\" is the better choice.",
+            "synonyms": [
+              "clear of ice",
+              "unfrozen",
+              "without ice"
+            ],
+            "antonyms": [
+              "icy",
+              "iced",
+              "frozen"
+            ],
+            "examples": [
+              "The port stays ice-free all winter thanks to a warm current.",
+              "Crews worked overnight to keep the bridge ice-free."
+            ],
+            "historicalEvolution": "Formed with the suffix \"-free\" (\"free of\"), a productive English pattern since the 1800s; \"ice-free\" is chiefly used of waters and roads."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈmaɪnəs ˈaɪs? ju kæn ˈdʒʌst ˈseɪ ˈnoʊ ˈaɪs ɔr ˈaɪsˌfri/",
+          "fastIpa": "/ˈmaɪnəs ˈaɪs jə kən dʒəs ˈseɪ ˈnoʊ ˈaɪs ɚ ˈaɪsfri/",
+          "carefulSpeakerGuide": "MI-nus ICE? / you can just SAY / NO ICE / or ICE-free",
+          "fastSpeechFeatures": [
+            "\"minus ice\": the /s/ links into the vowel, /ˈmaɪnəsaɪs/.",
+            "\"you can\": both weakened, /jə kən/.",
+            "\"just say\": the /t/ drops between /s/ and /s/, /dʒəs ˈseɪ/.",
+            "\"or\": weakened to /ɚ/."
+          ],
+          "intonationAndChunking": "MInus ICE? ↗ / you can just SAY ↘ / NO ICE ↗ / or ICE-free ↘ — four groups; list intonation rises on the first option and falls on the last; focus on the two suggested phrases.",
+          "keyDifference": "Careful speech separates every word and says /ɔr/; fluent speech reduces \"you can just\" to \"yuh-k'n-jus\" and \"or\" to /ɚ/."
+        },
+        "grammar": {
+          "structure": "Echo question \"Minus ice?\" + main clause: subject \"You\" + modal \"can\" + adverb \"just\" + verb \"say\" + quoted object with alternatives \"no ice\" or \"ice-free.\"",
+          "points": [
+            {
+              "label": "Echo question",
+              "excerpt": "Minus ice?",
+              "explanation": "Repeating the customer's odd phrase with a rise politely signals that it sounds unusual before offering better wording."
+            },
+            {
+              "label": "Modal \"can\" + \"just\" for a suggestion",
+              "excerpt": "You can just say",
+              "explanation": "\"Can\" offers an option and \"just\" means \"simply,\" so the advice sounds easy and friendly rather than corrective (\"You should say\")."
+            },
+            {
+              "label": "Quoted words as object",
+              "excerpt": "\"no ice\" or \"ice-free.\"",
+              "explanation": "The quotation marks show the words are being mentioned as phrases to use, not part of the speaker's own statement; \"or\" coordinates the two options."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph, medium shot at a fast-food counter: a friendly cashier holds up a cola cup with no ice inside, gently explaining to an attentive customer, bright natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmaɪnəs ˈaɪs jə kən dʒəs ˈseɪ ˈnoʊ ˈaɪs ɚ ˈaɪsfri/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a fast-food counter: a smiling blond cashier in an apron and baseball cap behind the register, facing a young woman customer with long gray-purple hair in a black-and-white racing jacket, menu boards above, bright interior, medium shot, no readable text or logos."
-   }
-  },
-  {
-   "id": "18",
-   "text": "A Coke with no ice, please.",
-   "speaker": "顾客",
-   "ipa": "/ə koʊk wɪð noʊ aɪs pliz/",
-   "image": "rednote/live-lep099/18.webp",
-   "sourcePanels": [
-    20,
-    24
-   ],
-   "focus": "with no ice",
-   "analysis": {
-    "translation": "请给我一杯不加冰的可乐。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'A Coke with no ice, please' is the corrected order: the drink named, the ice instruction in the standard 'with no ice' frame. Her burned-in version reached for a math word — 'a coke... minus ice' — which no American says at a counter.",
-     "evidence": [
-      "'With no X' is the removal frame (with no onions, with no pickles).",
-      "Capital-C 'Coke' is the brand; in parts of the South it doubles as the generic word for soda."
-     ]
-    },
-    "terms": [
-     {
-      "term": "with no ice",
-      "chinese": "不加冰",
-      "ipa": "/wɪð noʊ aɪs/",
-      "originalMeaning": "Served without ice; the standard removal frame 'with no + ingredient'.",
-      "synonyms": [
-       "no ice",
-       "ice-free"
+    {
+      "id": "20",
+      "text": "If you just want a little bit, say \"light ice.\"",
+      "speaker": "店员",
+      "ipa": "/ɪf jə dʒəs ˈwɑnə ˈlɪɾl̩ ˈbɪt ˈseɪ ˈlaɪt ˈaɪs/",
+      "image": "rednote/live-lep099/20.webp",
+      "sourcePanels": [
+        22,
+        23
       ],
-      "antonyms": [
-       "with ice",
-       "light ice"
-      ],
-      "examples": [
-       "A Coke with no ice, please.",
-       "A burger with no onions."
-      ],
-      "historicalEvolution": "The 'with no...' construction is the menu's subtraction grammar: the drink is described by what was withheld."
-     },
-     {
-      "term": "minus ice",
-      "chinese": "减冰（错误说法）",
-      "ipa": "/ˈmaɪnəs aɪs/",
-      "originalMeaning": "A learner's arithmetic transfer: 'minus' belongs to math and temperatures, not to drink instructions.",
-      "synonyms": [
-       "(not used for orders)",
-       "less ice (still nonstandard)"
-      ],
-      "antonyms": [
-       "no ice",
-       "light ice"
-      ],
-      "examples": [
-       "Minus ice? — the cashier has to translate.",
-       "It was minus five outside. (correct: temperature)"
-      ],
-      "historicalEvolution": "Included as a domain error: 'minus' is real English in the wrong department — counters subtract with 'no' and 'without', not with arithmetic."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ə koʊk wɪð noʊ aɪs pliz/",
-     "fastIpa": "/ə koʊk wɪð noʊ aɪs pliz/",
-     "carefulSpeakerGuide": "A COKE / with NO ICE, please.",
-     "fastSpeechFeatures": [
-      "Crisp and final — the re-order is delivered like a native's."
-     ],
-     "intonationAndChunking": "A Coke with no ice, please ↘ — the fix, spoken by the learner herself.",
-     "keyDifference": "Careful and fluent forms coincide; the upgrade is lexical, not phonetic."
-    },
-    "naturalSpeechIpa": "/ə koʊk wɪð noʊ aɪs pliz/",
-    "grammar": {
-     "structure": "A corrected order: item 'A Coke' + removal phrase 'with no ice' + 'please'. The burned-in original tried the same job with 'minus ice'.",
-     "points": [
-      {
-       "label": "Removal frame",
-       "excerpt": "with no ice",
-       "explanation": "One frame handles every subtraction on the menu — the learner who owns 'with no X' never needs 'minus' at a counter again."
+      "focus": "light ice",
+      "analysis": {
+        "translation": "如果你只想要一点点冰，就说“少冰”。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — \"If you just want a little bit, say 'light ice'\" is natural, and \"light ice\" is the established American ordering term (common at Starbucks and fast-food chains).",
+          "evidence": [
+            "\"Light ice\" is US counter jargon for less ice than usual; \"easy ice\" is also heard.",
+            "\"A little bit\" refers back to ice without repeating the noun.",
+            "\"If you just want ..., say ...\" is a natural conditional + imperative piece of advice."
+          ]
+        },
+        "terms": [
+          {
+            "term": "light ice",
+            "chinese": "少冰",
+            "ipa": "/ˈlaɪt ˈaɪs/",
+            "originalMeaning": "Less ice than the standard amount in a drink; \"light\" in orders means \"a smaller amount of.\" Here the cashier teaches it as the phrase for a little ice.",
+            "synonyms": [
+              "easy ice",
+              "less ice",
+              "a little ice"
+            ],
+            "antonyms": [
+              "extra ice",
+              "no ice"
+            ],
+            "examples": [
+              "Can I get a large iced coffee with light ice?",
+              "I always order light ice so the drink doesn't get watery."
+            ],
+            "historicalEvolution": "Follows the older ordering use of \"light\" (\"light mayo,\" \"light on the sauce\"); \"light ice\" spread with coffee-chain customization in the 2000s."
+          },
+          {
+            "term": "a little bit",
+            "chinese": "一点点",
+            "ipa": "/ə ˈlɪɾl̩ ˈbɪt/",
+            "originalMeaning": "A small amount; here it stands for a small amount of ice.",
+            "synonyms": [
+              "a bit",
+              "a little",
+              "a touch"
+            ],
+            "antonyms": [
+              "a lot",
+              "plenty"
+            ],
+            "examples": [
+              "Add a little bit of salt to the pasta water.",
+              "I'm a little bit nervous about the interview."
+            ],
+            "historicalEvolution": "\"Bit\" originally meant \"a bite, a morsel\" (Old English bita); \"a little bit\" as \"a small amount\" is long established."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪf ju ˈdʒʌst wɑnt ə ˈlɪtl̩ ˈbɪt, ˈseɪ ˈlaɪt ˈaɪs/",
+          "fastIpa": "/ɪf jə dʒəs ˈwɑnə ˈlɪɾl̩ ˈbɪt ˈseɪ ˈlaɪt ˈaɪs/",
+          "carefulSpeakerGuide": "if you just WANT a LIT-tle BIT / say LIGHT ICE",
+          "fastSpeechFeatures": [
+            "\"just want\": the /t/ of \"just\" drops before /w/, /dʒəs ˈwɑnt/.",
+            "\"want a\": /nt/ before a vowel simplifies to /n/, /ˈwɑnə/.",
+            "\"little\": the middle /t/ is flapped, /ˈlɪɾl̩/.",
+            "\"light ice\": the /t/ is flapped or linked before the vowel, /laɪɾaɪs/."
+          ],
+          "intonationAndChunking": "if you just want a LITtle BIT ↗ / say LIGHT ICE ↘ — two groups; the condition rises, the instruction falls with focus on \"light ice.\"",
+          "keyDifference": "Careful speech keeps every /t/; fluent speech drops or flaps them: \"jus-WAN-uh LIDDLE bit, say LIGH-dice.\""
+        },
+        "grammar": {
+          "structure": "Conditional clause \"If you just want a little bit\" + main clause imperative \"say\" + quoted object \"light ice.\"",
+          "points": [
+            {
+              "label": "Conditional clause + imperative",
+              "excerpt": "If you just want a little bit, say",
+              "explanation": "A present-tense if-clause sets a condition and the imperative gives the advice for that case; this is a common way to give instructions (zero conditional with an imperative)."
+            },
+            {
+              "label": "Noun omitted after quantifier",
+              "excerpt": "a little bit",
+              "explanation": "\"Of ice\" is left out because ice is already the topic; adding it would sound repetitive."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph, close-medium shot at a fast-food counter: the cashier holds a clear cup with only a few ice cubes at the bottom, showing it to the customer with a helpful smile, bright natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪf jə dʒəs ˈwɑnə ˈlɪɾl̩ ˈbɪt ˈseɪ ˈlaɪt ˈaɪs/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a fast-food counter: a smiling blond cashier in an apron and baseball cap behind the register, facing a young woman customer with long gray-purple hair in a black-and-white racing jacket, menu boards above, bright interior, medium shot, no readable text or logos."
-   },
-   "sourceText": "And for the drink, a coke...minus ice, please."
-  },
-  {
-   "id": "19",
-   "text": "Minus ice? You can just say \"no ice\" or \"ice-free.\"",
-   "speaker": "店员",
-   "ipa": "/ˈmaɪnəs aɪs ju kən dʒəs seɪ noʊ aɪs ɔr aɪs fri/",
-   "image": "rednote/live-lep099/19.webp",
-   "sourcePanels": [
-    21
-   ],
-   "focus": "ice-free",
-   "analysis": {
-    "translation": "「减冰」？你直接说「no ice」或者「ice-free」就行啦。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the cashier echoes the error as a question ('Minus ice?') and then hands over the two correct formulas; 'You can just say...' is the standard American way to give a phrase.",
-     "evidence": [
-      "Quoting the target phrases inside the sentence is how spoken corrections are delivered.",
-      "'Ice-free' is offered as the adjective twin of 'no ice'."
-     ]
+    {
+      "id": "21",
+      "text": "Can I get a receipt, please?",
+      "speaker": "顾客",
+      "ipa": "/kənaɪ ˈɡɛɾə rəˈsit ˈpliz/",
+      "image": "rednote/live-lep099/21.webp",
+      "sourcePanels": [
+        25,
+        28
+      ],
+      "focus": "a receipt",
+      "analysis": {
+        "translation": "能给我一张小票吗？",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — \"Can I get a receipt, please?\" is exactly how Americans ask; \"Can I get ...?\" is the typical American request frame at a counter.",
+          "evidence": [
+            "\"Can I get ...?\" is the standard American ordering and requesting frame; British speakers more often say \"Can I have ...?\"",
+            "\"Receipt\" is the word for the printed record of a purchase; \"money paper\" is not English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "Can I get ...?",
+            "chinese": "能给我……吗？",
+            "ipa": "/ˈkæn aɪ ˈɡɛt/",
+            "originalMeaning": "The everyday American way to ask for something at a shop or restaurant; here it requests the receipt.",
+            "synonyms": [
+              "Could I get ...?",
+              "Can I have ...?",
+              "May I have ...?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Can I get a refill on my coffee?",
+              "Can I get extra napkins, please?"
+            ],
+            "historicalEvolution": "Spread in late 20th-century American English as a casual ordering frame; once criticized as less polite than \"May I have,\" it is now standard."
+          },
+          {
+            "term": "receipt",
+            "chinese": "收据；小票",
+            "ipa": "/rɪˈsit/",
+            "originalMeaning": "A printed or emailed record showing what was bought and paid; here the customer asks for one. The \"p\" is silent.",
+            "synonyms": [
+              "proof of purchase",
+              "sales slip",
+              "bill"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Keep your receipt in case you need to return it.",
+              "Do you want your receipt in the bag?"
+            ],
+            "historicalEvolution": "From Anglo-French receite, from Latin recepta \"received\"; the silent \"p\" was added in spelling in the 1500s to echo the Latin."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/kæn aɪ ˈɡɛt ə rɪˈsit, ˈpliz/",
+          "fastIpa": "/kənaɪ ˈɡɛɾə rəˈsit ˈpliz/",
+          "carefulSpeakerGuide": "can i GET a re-CEIPT / PLEASE?",
+          "fastSpeechFeatures": [
+            "\"Can I\": weakened and linked, /kənaɪ/.",
+            "\"get a\": /t/ flapped before the vowel, /ɡɛɾə/.",
+            "\"receipt\": silent \"p\"; stress on the second syllable, /rɪˈsit/."
+          ],
+          "intonationAndChunking": "Can I get a reCEIPT ↗ / please — one main group rising on \"receipt,\" the focus, then a light tag.",
+          "keyDifference": "Careful speech separates \"can I get a\"; fluent speech says \"k'nai GEDDuh reCEIPT.\""
+        },
+        "grammar": {
+          "structure": "Yes-no question: modal \"Can\" + subject \"I\" + verb \"get\" + object \"a receipt\" + \"please.\"",
+          "points": [
+            {
+              "label": "\"Can I get\" for requests",
+              "excerpt": "Can I get a receipt",
+              "explanation": "Framing the request around the speaker receiving (\"Can I get\") rather than the listener giving (\"Can you give me\") is the conventional American counter style."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph, medium shot at a fast-food counter: a customer holds out an open hand toward the cashier, who is tearing a paper slip from a small printer beside the register, bright natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kənaɪ ˈɡɛɾə rəˈsit ˈpliz/"
+      },
+      "sourceText": "And... Can you give me the... money paper?"
     },
-    "terms": [
-     {
-      "term": "ice-free",
-      "chinese": "去冰的；无冰的",
-      "ipa": "/aɪs fri/",
-      "originalMeaning": "Containing no ice; an adjective for drinks and, elsewhere, surfaces.",
-      "synonyms": [
-       "no-ice",
-       "without ice"
+    {
+      "id": "22",
+      "text": "You mean the receipt?",
+      "speaker": "店员",
+      "ipa": "/jə ˈmin ðə rəˈsit/",
+      "image": "rednote/live-lep099/22.webp",
+      "sourcePanels": [
+        26
       ],
-      "antonyms": [
-       "with ice",
-       "extra ice"
-      ],
-      "examples": [
-       "You can just say \"no ice\" or \"ice-free.\"",
-       "An ice-free Coke, please."
-      ],
-      "historicalEvolution": "The suffix '-free' (sugar-free, duty-free) marks absence as a feature — here it turns the subtraction into a product spec."
-     },
-     {
-      "term": "you can just say",
-      "chinese": "你直接说……就行",
-      "ipa": "/ju kæn dʒʌst seɪ/",
-      "originalMeaning": "A formula for supplying the exact words someone should use.",
-      "synonyms": [
-       "just say",
-       "the word is"
-      ],
-      "antonyms": [
-       "you should say",
-       "repeat after me"
-      ],
-      "examples": [
-       "You can just say \"no ice.\"",
-       "You can just say thanks."
-      ],
-      "historicalEvolution": "The 'just' minimizes the correction — the right words are presented as the easy option, not as homework."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈmaɪnəs aɪs ju kæn dʒʌst seɪ noʊ aɪs ɔr aɪs fri/",
-     "fastIpa": "/ˈmaɪnəs aɪs ju kən dʒəs seɪ noʊ aɪs ɔr aɪs fri/",
-     "carefulSpeakerGuide": "MINus ICE? / You can just say \"NO ICE\" / or \"ICE-FREE.\"",
-     "fastSpeechFeatures": [
-      "Fluent speech weakens 'can' to /kən/ and drops the /t/ of 'just' before /s/."
-     ],
-     "intonationAndChunking": "Minus ice? ↗ You can just say \"no ice\" or \"ice-free\" ↘ — error echoed, formulas delivered.",
-     "keyDifference": "The careful version slows the quoted formulas further; they are the cargo of the sentence."
-    },
-    "naturalSpeechIpa": "/ˈmaɪnəs aɪs ju kən dʒəs seɪ noʊ aɪs ɔr aɪs fri/",
-    "grammar": {
-     "structure": "A correction sentence: echo question 'Minus ice?' + instruction 'You can just say X or Y' with the two formulas quoted.",
-     "points": [
-      {
-       "label": "Quoted formulas",
-       "excerpt": "say \"no ice\" or \"ice-free\"",
-       "explanation": "The quoted chunks are objects of 'say' — language handed over as tools, the same metalinguistic move as the driving episode's 'say \"could you pull over?\"'."
+      "focus": "You mean",
+      "analysis": {
+        "translation": "你是说小票吗？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"You mean the receipt?\" is a natural, friendly clarification in any English variety.",
+          "evidence": [
+            "\"You mean ...?\" without \"Do\" is the usual casual form of \"Do you mean ...?\"",
+            "\"The receipt\" uses the definite article because it is the receipt for this order."
+          ]
+        },
+        "terms": [
+          {
+            "term": "You mean ...?",
+            "chinese": "你是说……？",
+            "ipa": "/ju ˈmin/",
+            "originalMeaning": "A casual question checking what someone intends to say, often offering the right word; here the cashier supplies \"receipt.\"",
+            "synonyms": [
+              "Do you mean ...?",
+              "Are you talking about ...?",
+              "Like ...?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "You mean the guy with the red jacket?",
+              "\"The thing for the TV.\" \"You mean the remote?\""
+            ],
+            "historicalEvolution": "\"Mean\" in the sense \"intend to express\" goes back to Old English mænan; dropping \"do\" in casual questions is common in modern speech."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ju ˈmin ðə rɪˈsit/",
+          "fastIpa": "/jə ˈmin ðə rəˈsit/",
+          "carefulSpeakerGuide": "you MEAN the re-CEIPT?",
+          "fastSpeechFeatures": [
+            "\"You\": weakened to /jə/.",
+            "\"mean the\": /n/ before /ð/ often becomes dental, so the two run together."
+          ],
+          "intonationAndChunking": "you mean the reCEIPT? ↗ — one group rising on \"receipt,\" the focus.",
+          "keyDifference": "Careful speech gives \"you\" a full /u/; fluent speech reduces it and stresses only \"mean\" and \"-ceipt.\""
+        },
+        "grammar": {
+          "structure": "Declarative-form question: subject \"You\" + verb \"mean\" + object \"the receipt,\" with rising intonation and no auxiliary \"do.\"",
+          "points": [
+            {
+              "label": "Declarative question",
+              "excerpt": "You mean the receipt?",
+              "explanation": "Statement word order with rising intonation asks for confirmation of something the speaker already suspects; \"Do you mean\" would be a more neutral open question."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph, close-medium shot at a fast-food counter: a smiling cashier holds up a small paper receipt between two fingers with a questioning look toward the customer, bright natural light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jə ˈmin ðə rəˈsit/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a fast-food counter: a smiling blond cashier in an apron and baseball cap behind the register, facing a young woman customer with long gray-purple hair in a black-and-white racing jacket, menu boards above, bright interior, medium shot, no readable text or logos."
-   }
-  },
-  {
-   "id": "20",
-   "text": "If you just want a little bit, say \"light ice.\"",
-   "speaker": "店员",
-   "ipa": "/ɪf ju dʒəs wɑnt ə ˈlɪɾəl bɪt seɪ laɪt aɪs/",
-   "image": "rednote/live-lep099/20.webp",
-   "sourcePanels": [
-    22,
-    23
-   ],
-   "focus": "light ice",
-   "analysis": {
-    "translation": "如果你只要一点点冰，就说「light ice」。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'light ice' is the standard middle setting between 'no ice' and regular ice, and the cashier teaches it as a conditional: situation first, formula second.",
-     "evidence": [
-      "Coffee shops run on the same word: 'light ice', 'light syrup'.",
-      "The if-clause names the desire, the imperative hands over the words."
-     ]
-    },
-    "terms": [
-     {
-      "term": "light ice",
-      "chinese": "少冰",
-      "ipa": "/laɪt aɪs/",
-      "originalMeaning": "A small amount of ice — less than standard, more than none.",
-      "synonyms": [
-       "easy on the ice",
-       "a little ice"
+    {
+      "id": "23",
+      "text": "Ah, receipt!",
+      "speaker": "顾客",
+      "ipa": "/ɑ rɪˈsit/",
+      "image": "rednote/live-lep099/23.webp",
+      "sourcePanels": [
+        27
       ],
-      "antonyms": [
-       "no ice",
-       "extra ice"
-      ],
-      "examples": [
-       "If you want a little bit, say \"light ice.\"",
-       "Light ice, please — I want more coffee, less water."
-      ],
-      "historicalEvolution": "From 'light' as 'not heavy/much' (the weight sense): the ice is measured by imagined weight, a whole family of 'light' portions (light dressing, light on the mayo)."
-     },
-     {
-      "term": "a little bit",
-      "chinese": "一点点",
-      "ipa": "/ə ˈlɪtəl bɪt/",
-      "originalMeaning": "A small amount; softens quantities and requests.",
-      "synonyms": [
-       "a bit",
-       "a touch"
-      ],
-      "antonyms": [
-       "a lot",
-       "loads"
-      ],
-      "examples": [
-       "I just want a little bit.",
-       "A little bit of sugar, please."
-      ],
-      "historicalEvolution": "A double diminisher ('little' + 'bit', a small piece): English stacks smallness when it wants to ask modestly."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɪf ju dʒʌst wɑnt ə ˈlɪtəl bɪt seɪ laɪt aɪs/",
-     "fastIpa": "/ɪf ju dʒəs wɑnt ə ˈlɪɾəl bɪt seɪ laɪt aɪs/",
-     "carefulSpeakerGuide": "If you just want a LITtle BIT, / say \"LIGHT ICE.\"",
-     "fastSpeechFeatures": [
-      "Fluent speech flaps 'little' to /ˈlɪɾəl/ — the classic American t-flap inside a common word."
-     ],
-     "intonationAndChunking": "If you just want a little bit, / say \"light ice\" ↘ — the middle setting, named.",
-     "keyDifference": "The fluent version's flapped 'little' is the sound of real counters; the careful version sounds like a language lab."
-    },
-    "naturalSpeechIpa": "/ɪf ju dʒəs wɑnt ə ˈlɪɾəl bɪt seɪ laɪt aɪs/",
-    "grammar": {
-     "structure": "A conditional instruction: 'If you just want a little bit' + imperative 'say \"light ice\"'.",
-     "points": [
-      {
-       "label": "Condition-to-formula",
-       "excerpt": "If you just want a little bit, say",
-       "explanation": "The if-clause diagnoses the desire and the imperative prescribes the phrase — the complete teaching pattern of this series in one sentence."
+      "focus": "receipt",
+      "analysis": {
+        "translation": "啊，小票！",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"Ah, receipt!\" is natural as a sudden-recognition exclamation; dropping the article is fine in this kind of one-word \"that's the word!\" reaction.",
+          "evidence": [
+            "\"Ah\" signals recognition or relief.",
+            "The bare noun without \"a\" or \"the\" works only as an exclamation repeating the word just learned; in a full sentence it needs an article (\"Yes, the receipt\")."
+          ]
+        },
+        "terms": [
+          {
+            "term": "receipt",
+            "chinese": "收据；小票",
+            "ipa": "/rɪˈsit/",
+            "originalMeaning": "A record of a purchase showing items and payment; here the customer recognizes it as the word she was looking for. The \"p\" is silent.",
+            "synonyms": [
+              "proof of purchase",
+              "sales slip",
+              "bill"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I need the receipt to file my expense report.",
+              "The store emailed me a receipt instead of printing one."
+            ],
+            "historicalEvolution": "From Anglo-French receite, from Latin recepta \"received\"; the silent \"p\" was restored in spelling in the 1500s to echo the Latin."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɑ, rɪˈsit/",
+          "fastIpa": "/ɑ rɪˈsit/",
+          "carefulSpeakerGuide": "AH / re-CEIPT!",
+          "fastSpeechFeatures": [
+            "\"receipt\": no /p/ sound; the final /t/ is often unreleased, /rɪˈsit̚/."
+          ],
+          "intonationAndChunking": "AH ↘ / reCEIPT! ↘ — two groups; a falling \"ah\" of recognition, then a firm fall on \"-ceipt,\" the focus.",
+          "keyDifference": "Careful speech releases the final /t/; fluent speech often holds it unreleased."
+        },
+        "grammar": {
+          "structure": "Interjection \"Ah\" + bare noun \"receipt\" as an exclamation.",
+          "points": [
+            {
+              "label": "Bare noun as exclamation",
+              "excerpt": "Ah, receipt!",
+              "explanation": "The noun is repeated as a word, not used as a countable thing in a sentence, so it needs no article; this is typical when someone recognizes a word they were looking for."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph, medium close-up at a fast-food counter: a customer's face lights up with recognition, pointing at the paper receipt the cashier is holding, the cashier smiling, bright natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɑ rɪˈsit/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a fast-food counter: a smiling blond cashier in an apron and baseball cap behind the register, facing a young woman customer with long gray-purple hair in a black-and-white racing jacket, menu boards above, bright interior, medium shot, no readable text or logos."
-   }
-  },
-  {
-   "id": "21",
-   "text": "Can I get a receipt, please?",
-   "speaker": "顾客",
-   "ipa": "/kən aɪ ɡɛɾ ə rɪˈsit pliz/",
-   "image": "rednote/live-lep099/21.webp",
-   "sourcePanels": [
-    25,
-    28
-   ],
-   "focus": "a receipt",
-   "analysis": {
-    "translation": "能给我一张小票吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Can I get a receipt, please?' is the corrected request, using the everyday 'Can I get...' frame. Her burned-in attempt invented 'money paper' — a word-for-word build from Chinese that no American would decode on the first try.",
-     "evidence": [
-      "'Receipt' is one of English's spelling traps: the 'p' is silent.",
-      "'Can I get' is the default customer frame for counter requests of things."
-     ]
-    },
-    "terms": [
-     {
-      "term": "receipt",
-      "chinese": "小票；收据",
-      "ipa": "/rɪˈsit/",
-      "originalMeaning": "The printed or digital proof of purchase; at counters, the paper slip itself.",
-      "synonyms": [
-       "check (restaurant bill)",
-       "invoice (business)"
+    {
+      "id": "24",
+      "text": "You got it!",
+      "speaker": "店员",
+      "ipa": "/jə ˈɡɑɾɪʔ/",
+      "image": "rednote/live-lep099/24.webp",
+      "sourcePanels": [
+        29
       ],
-      "antonyms": [
-       "menu",
-       "ticket"
-      ],
-      "examples": [
-       "Can I get a receipt, please?",
-       "The receipt is in the bag."
-      ],
-      "historicalEvolution": "From Latin 'recepta', 'things received', via French — the 'p' was reinserted by scholars to honor the Latin and has never been pronounced in English."
-     },
-     {
-      "term": "money paper",
-      "chinese": "付钱的纸（自造词）",
-      "ipa": "/ˈmʌni ˈpeɪpɚ/",
-      "originalMeaning": "A learner coinage for 'receipt', translating the Chinese description piece by piece; not an English word.",
-      "synonyms": [
-       "(no English use)"
-      ],
-      "antonyms": [
-       "receipt",
-       "check"
-      ],
-      "examples": [
-       "The... money paper? — the cashier has to guess.",
-       "He waved the money paper — in a learner's story, not at a real counter."
-      ],
-      "historicalEvolution": "Included as the episode's emblem: compounding two known words feels like a solution, but fixed vocabulary ('receipt') cannot be improvised."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/kæn aɪ ɡɛt ə rɪˈsit pliz/",
-     "fastIpa": "/kən aɪ ɡɛɾ ə rɪˈsit pliz/",
-     "carefulSpeakerGuide": "Can I GET a reCEIPT, please?",
-     "fastSpeechFeatures": [
-      "Fluent speech weakens 'can' and flaps 'get' (/ɡɛɾ ə/); 'receipt' is stressed on the second syllable with a silent 'p'."
-     ],
-     "intonationAndChunking": "Can I get a receipt, please? ↗ — the word, found and used.",
-     "keyDifference": "The careful version might tempt a learner to pronounce the 'p'; the fluent version shows there is nothing to pronounce."
-    },
-    "naturalSpeechIpa": "/kən aɪ ɡɛɾ ə rɪˈsit pliz/",
-    "grammar": {
-     "structure": "A corrected request: 'Can I get a receipt, please?' — the learner's own re-say of her failed attempt, with the real word installed.",
-     "points": [
-      {
-       "label": "Request frame",
-       "excerpt": "Can I get a receipt",
-       "explanation": "'Can I get + noun' is the workhorse frame; the only new content is 'receipt' itself — vocabulary, not grammar, was the whole failure."
+      "focus": "You got it",
+      "analysis": {
+        "translation": "好嘞！",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — \"You got it!\" is a characteristically American, upbeat way for a server or cashier to say \"Sure, I'll do that right away.\"",
+          "evidence": [
+            "\"You got it\" means \"Consider it done\" in service talk, distinctly American in flavor.",
+            "\"Got\" instead of \"have got\" or \"have\" is typical American informal usage.",
+            "In another context it can also mean \"You understand correctly,\" but here it agrees to the request."
+          ]
+        },
+        "terms": [
+          {
+            "term": "You got it",
+            "chinese": "好嘞；马上来",
+            "ipa": "/ju ˈɡɑt ɪt/",
+            "originalMeaning": "An informal, cheerful way to agree to a request, meaning \"I'll do that for you right away\"; it can also mean \"That's right, you understand.\" Here the cashier agrees to give the receipt.",
+            "synonyms": [
+              "sure thing",
+              "coming right up",
+              "absolutely"
+            ],
+            "antonyms": [
+              "no can do",
+              "sorry, I can't"
+            ],
+            "examples": [
+              "\"Can I get extra pickles?\" \"You got it!\"",
+              "\"Meet you at six?\" \"You got it.\""
+            ],
+            "historicalEvolution": "An American colloquial use of \"got\" (\"you have it\"), common in service speech from the mid-20th century; exact origin uncertain."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ju ˈɡɑt ɪt/",
+          "fastIpa": "/jə ˈɡɑɾɪʔ/",
+          "carefulSpeakerGuide": "you GOT it!",
+          "fastSpeechFeatures": [
+            "\"got it\": the /t/ of \"got\" flaps before the vowel, /ˈɡɑɾɪt/.",
+            "\"it\": the final /t/ becomes a glottal stop /ʔ/.",
+            "\"You\": reduced to /jə/."
+          ],
+          "intonationAndChunking": "you GOT it! ↘ — one group with stress and a bright fall on \"got,\" the focus.",
+          "keyDifference": "Careful speech releases both /t/ sounds; fluent American speech says \"yuh GAH-dih'\" with a flap and a glottal stop."
+        },
+        "grammar": {
+          "structure": "Fixed expression: subject \"You\" + past-form verb \"got\" + object \"it.\"",
+          "points": [
+            {
+              "label": "Fixed expression",
+              "excerpt": "You got it!",
+              "explanation": "A frozen phrase whose meaning (\"I'll do it\") is not literal; \"got\" here is informal American for \"have got,\" and the phrase should not be altered to \"You get it\" or \"You have it.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph, medium shot at a fast-food counter: an upbeat cashier gives a quick thumbs-up while reaching toward the receipt printer, the customer smiling in return, bright natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jə ˈɡɑɾɪʔ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo at a fast-food counter: a smiling blond cashier in an apron and baseball cap behind the register, facing a young woman customer with long gray-purple hair in a black-and-white racing jacket, menu boards above, bright interior, medium shot, no readable text or logos."
-   },
-   "sourceText": "And... Can you give me the... money paper?"
-  },
-  {
-   "id": "22",
-   "text": "You mean the receipt?",
-   "speaker": "店员",
-   "ipa": "/ju min ðə rɪˈsit/",
-   "image": "rednote/live-lep099/22.webp",
-   "sourcePanels": [
-    26
-   ],
-   "focus": "You mean",
-   "analysis": {
-    "translation": "你是指小票吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'You mean the receipt?' is the cashier's decoding guess: she supplies the word the customer is circling, as a question, so the customer can just confirm.",
-     "evidence": [
-      "'You mean X?' is the universal repair offer in conversation.",
-      "The guess is confident because 'money paper' has exactly one plausible referent at a register."
-     ]
-    },
-    "terms": [
-     {
-      "term": "you mean",
-      "chinese": "你是说……吗；你是指……吗",
-      "ipa": "/ju min/",
-      "originalMeaning": "A guess-confirmation formula: 'is X what you are referring to?'",
-      "synonyms": [
-       "you're asking for",
-       "in other words"
+    {
+      "id": "25",
+      "text": "Here is your receipt, and your order number is at the top.",
+      "speaker": "店员",
+      "ipa": "/hɪrz jɚ rɪˈsit n̩ jɚ ˈɔrɾɚ ˌnʌmbɚ z‿ət ðə ˈtɑp/",
+      "image": "rednote/live-lep099/25.webp",
+      "sourcePanels": [
+        30,
+        31
       ],
-      "antonyms": [
-       "you said",
-       "never mind"
-      ],
-      "examples": [
-       "You mean the receipt?",
-       "You mean the one on the corner?"
-      ],
-      "historicalEvolution": "From 'mean' as 'intend, refer to' (Old English 'mænan'): the formula asks after the intention behind the words."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ju min ðə rɪˈsit/",
-     "fastIpa": "/ju min ðə rɪˈsit/",
-     "carefulSpeakerGuide": "You MEAN the reCEIPT?",
-     "fastSpeechFeatures": [
-      "A rising, helpful contour — a word being handed over."
-     ],
-     "intonationAndChunking": "You mean the receipt? ↗ — decoded and offered.",
-     "keyDifference": "Little reduction; guesses are kept clear to be confirmed or rejected."
-    },
-    "naturalSpeechIpa": "/ju min ðə rɪˈsit/",
-    "grammar": {
-     "structure": "A repair question: 'You mean the receipt?' — intention verb + the decoded item.",
-     "points": [
-      {
-       "label": "Repair by nomination",
-       "excerpt": "You mean the receipt?",
-       "explanation": "She does not ask her to repeat; she nominates the word — the fastest repair, and the one that teaches."
+      "focus": "order number",
+      "analysis": {
+        "translation": "这是您的小票，您的取餐号在最上面。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"Here is your receipt, and your order number is at the top\" is natural counter talk; in speech most Americans would contract it to \"Here's your receipt.\"",
+          "evidence": [
+            "\"Here is your ...\" accompanies handing something over; \"Here's\" is the usual spoken form.",
+            "\"Order number\" is the standard term for the number called when the food is ready.",
+            "\"At the top\" refers to the top of the receipt."
+          ]
+        },
+        "terms": [
+          {
+            "term": "order number",
+            "chinese": "取餐号；订单号",
+            "ipa": "/ˈɔrdɚ ˌnʌmbɚ/",
+            "originalMeaning": "A number assigned to a customer's order, used to call or track it; here it is printed on the receipt so the customer can collect her food.",
+            "synonyms": [
+              "ticket number",
+              "pickup number",
+              "order ID"
+            ],
+            "antonyms": [],
+            "examples": [
+              "They'll call your order number when your food is ready.",
+              "Please include your order number when you email customer service."
+            ],
+            "historicalEvolution": "A transparent compound of \"order\" (a request for goods) and \"number\"; standard retail and food-service usage."
+          },
+          {
+            "term": "at the top",
+            "chinese": "在最上面",
+            "ipa": "/æt ðə ˈtɑp/",
+            "originalMeaning": "In the highest part of a page, list, or object; here, printed at the top of the receipt.",
+            "synonyms": [
+              "up top",
+              "at the head",
+              "on the first line"
+            ],
+            "antonyms": [
+              "at the bottom"
+            ],
+            "examples": [
+              "Write your name at the top of the form.",
+              "The most important email is pinned at the top of my inbox."
+            ],
+            "historicalEvolution": "\"Top\" is Old English topp; \"at the top\" is a long-established locative phrase."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈhɪr ɪz jʊr rɪˈsit, ænd jʊr ˈɔrdɚ ˌnʌmbɚ ɪz æt ðə ˈtɑp/",
+          "fastIpa": "/hɪrz jɚ rɪˈsit n̩ jɚ ˈɔrɾɚ ˌnʌmbɚ z‿ət ðə ˈtɑp/",
+          "carefulSpeakerGuide": "HERE is your re-CEIPT / and your OR-der num-ber / is at the TOP",
+          "fastSpeechFeatures": [
+            "\"Here is\": contracted to /hɪrz/.",
+            "\"your\": both instances weaken to /jɚ/.",
+            "\"and\": reduced to syllabic /n̩/.",
+            "\"order\": the /d/ after /r/ is often flapped, /ˈɔrɾɚ/.",
+            "\"number is at\": \"is\" shrinks to /z/ and links into a weak /ət/."
+          ],
+          "intonationAndChunking": "Here's your reCEIPT ↗ / and your ORder number / is at the TOP ↘ — three groups; the first rises to continue, the last falls on \"top,\" the new information.",
+          "keyDifference": "Careful speech says \"Here is\" and \"is at\" in full; fluent speech contracts to \"Here's\" and \"number's at,\" with weak \"your\" and \"and.\""
+        },
+        "grammar": {
+          "structure": "Two main clauses joined by \"and\": (1) \"Here is your receipt\" (fronted adverb \"Here\" + verb \"is\" + subject \"your receipt\"); (2) \"your order number is at the top\" (subject + \"is\" + prepositional phrase of place).",
+          "points": [
+            {
+              "label": "Inversion after \"Here\"",
+              "excerpt": "Here is your receipt",
+              "explanation": "With a noun subject, \"here\" fronting triggers verb-subject inversion (\"Here is your receipt\"); with a pronoun there is no inversion (\"Here it is\")."
+            },
+            {
+              "label": "Coordination of two clauses",
+              "excerpt": "and your order number is at the top",
+              "explanation": "\"And\" adds a second, related piece of information so the handover and the instruction come as one smooth turn."
+            },
+            {
+              "label": "Noun used as modifier",
+              "excerpt": "order number",
+              "explanation": "\"Order\" acts like an adjective describing which number; English prefers this compound over \"the number of your order.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph, close shot at a fast-food counter: the cashier hands a printed paper receipt to a customer, pointing with one finger at the top edge of the slip, both smiling, bright natural light, the rest of the counter softly blurred. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hɪrz jɚ rɪˈsit n̩ jɚ ˈɔrɾɚ ˌnʌmbɚ z‿ət ðə ˈtɑp/"
       }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo at a fast-food counter: a smiling blond cashier in an apron and baseball cap behind the register, facing a young woman customer with long gray-purple hair in a black-and-white racing jacket, menu boards above, bright interior, medium shot, no readable text or logos."
-   }
-  },
-  {
-   "id": "23",
-   "text": "Ah, receipt!",
-   "speaker": "顾客",
-   "ipa": "/ɑ rɪˈsit/",
-   "image": "rednote/live-lep099/23.webp",
-   "sourcePanels": [
-    27
-   ],
-   "focus": "receipt",
-   "analysis": {
-    "translation": "啊，小票（receipt）！",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Ah, receipt!' is the word landing: the learner repeats the new vocabulary item aloud, which is how this series marks a word as learned.",
-     "evidence": [
-      "The 'ah' of recognition plus the bare word is a complete turn.",
-      "Saying the word once, immediately, is genuine acquisition behavior — teachers call it uptake."
-     ]
-    },
-    "terms": [
-     {
-      "term": "ah",
-      "chinese": "啊（恍然大悟）",
-      "ipa": "/ɑ/",
-      "originalMeaning": "An interjection of recognition or realization.",
-      "synonyms": [
-       "oh",
-       "aha"
-      ],
-      "antonyms": [
-       "huh",
-       "what"
-      ],
-      "examples": [
-       "Ah, receipt!",
-       "Ah, now I get it."
-      ],
-      "historicalEvolution": "One of the oldest interjections in the language family — a bare open vowel for the moment the mind opens."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɑ rɪˈsit/",
-     "fastIpa": "/ɑ rɪˈsit/",
-     "carefulSpeakerGuide": "AH, / reCEIPT!",
-     "fastSpeechFeatures": [
-      "Bright and quick — the lightbulb, audible."
-     ],
-     "intonationAndChunking": "Ah, receipt! ↗ — got it.",
-     "keyDifference": "No register contrast; recognition sounds the same at any speed."
-    },
-    "naturalSpeechIpa": "/ɑ rɪˈsit/",
-    "grammar": {
-     "structure": "A recognition exclamation: interjection 'Ah' + the newly learned noun alone.",
-     "points": [
-      {
-       "label": "Bare noun as turn",
-       "excerpt": "receipt!",
-       "explanation": "A single noun can be a full conversational move when it names the thing just decoded — the word itself is the news."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo at a fast-food counter: a smiling blond cashier in an apron and baseball cap behind the register, facing a young woman customer with long gray-purple hair in a black-and-white racing jacket, menu boards above, bright interior, medium shot, no readable text or logos."
-   }
-  },
-  {
-   "id": "24",
-   "text": "You got it!",
-   "speaker": "店员",
-   "ipa": "/ju ɡɑɾ ɪt/",
-   "image": "rednote/live-lep099/24.webp",
-   "sourcePanels": [
-    29
-   ],
-   "focus": "You got it",
-   "analysis": {
-    "translation": "没问题！（这就给你）",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'You got it!' is the hearty American yes to a request: consider it done. It also, accidentally, describes the learning — she got it.",
-     "evidence": [
-      "As an acceptance it promises immediate compliance.",
-      "The same phrase praises understanding ('You got it!') — both senses are live here."
-     ]
-    },
-    "terms": [
-     {
-      "term": "you got it",
-      "chinese": "没问题；你说对了",
-      "ipa": "/ju ɡɑt ɪt/",
-      "originalMeaning": "(1) A willing acceptance: 'consider it done'. (2) Praise: 'you understood correctly'.",
-      "synonyms": [
-       "consider it done",
-       "exactly"
-      ],
-      "antonyms": [
-       "nope",
-       "not quite"
-      ],
-      "examples": [
-       "Can I get a receipt? — You got it!",
-       "You got it — that's the right word."
-      ],
-      "historicalEvolution": "From 'get' as obtain/grasp: the request is 'got' (received and understood) the moment it is accepted."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ju ɡɑt ɪt/",
-     "fastIpa": "/ju ɡɑɾ ɪt/",
-     "carefulSpeakerGuide": "You GOT it!",
-     "fastSpeechFeatures": [
-      "Fluent speech flaps 'got it' into /ɡɑɾ ɪt/ — the phrase is one beat."
-     ],
-     "intonationAndChunking": "You got it! ↘ — done and done.",
-     "keyDifference": "The fluent version's flap is the counter's real sound; the careful version sounds like a spelling lesson."
-    },
-    "naturalSpeechIpa": "/ju ɡɑɾ ɪt/",
-    "grammar": {
-     "structure": "A two-sense acceptance formula: 'You got it!' — past-tense form doing present-tense promising.",
-     "points": [
-      {
-       "label": "Instant-past of compliance",
-       "excerpt": "You got it",
-       "explanation": "The past tense presents the task as already accomplished — the grammar of a server who has never once been slow."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo at a fast-food counter: a smiling blond cashier in an apron and baseball cap behind the register, facing a young woman customer with long gray-purple hair in a black-and-white racing jacket, menu boards above, bright interior, medium shot, no readable text or logos."
-   }
-  },
-  {
-   "id": "25",
-   "text": "Here is your receipt, and your order number is at the top.",
-   "speaker": "店员",
-   "ipa": "/hɪr ɪz jɚ rɪˈsit ənd jɚ ˈɔrdɚ ˈnʌmbɚ ɪz ət ðə tɑp/",
-   "image": "rednote/live-lep099/25.webp",
-   "sourcePanels": [
-    30,
-    31
-   ],
-   "focus": "order number",
-   "analysis": {
-    "translation": "这是你的小票，你的取餐号在最上面。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the closing handover pairs the item with the one instruction the customer needs next: where the order number is. Service English ends by pointing at the next step.",
-     "evidence": [
-      "'Here is your receipt' is the formal twin of 'Here you go' — item named, not just handed.",
-      "'At the top' orients her on the slip — order numbers live where eyes land first."
-     ]
-    },
-    "terms": [
-     {
-      "term": "order number",
-      "chinese": "取餐号；订单号",
-      "ipa": "/ˈɔrdɚ ˈnʌmbɚ/",
-      "originalMeaning": "The number identifying an order, called out when the food is ready.",
-      "synonyms": [
-       "ticket number",
-       "confirmation number"
-      ],
-      "antonyms": [
-       "table number",
-       "phone number"
-      ],
-      "examples": [
-       "Your order number is at the top.",
-       "They called order number 42."
-      ],
-      "historicalEvolution": "From 'order' as a commercial request (Latin 'ordo', a row or rank): the number is your rank in the kitchen's row."
-     },
-     {
-      "term": "at the top",
-      "chinese": "在最上面",
-      "ipa": "/æt ðə tɑp/",
-      "originalMeaning": "At the uppermost part of a page, screen, or object.",
-      "synonyms": [
-       "at the very top",
-       "on top"
-      ],
-      "antonyms": [
-       "at the bottom",
-       "in the middle"
-      ],
-      "examples": [
-       "Your order number is at the top.",
-       "Sign at the top of the form."
-      ],
-      "historicalEvolution": "A spatial basic: receipts, forms, and pages are all read from 'the top' — the phrase orients a stranger in one second."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/hɪr ɪz jʊr rɪˈsit ənd jʊr ˈɔrdɚ ˈnʌmbɚ ɪz æt ðə tɑp/",
-     "fastIpa": "/hɪr ɪz jɚ rɪˈsit ənd jɚ ˈɔrdɚ ˈnʌmbɚ ɪz ət ðə tɑp/",
-     "carefulSpeakerGuide": "HERE is your reCEIPT, / and your ORder NUMber / is at the TOP.",
-     "fastSpeechFeatures": [
-      "Fluent speech weakens both 'your's to /jɚ/ and 'at' to /ət/; the landmarks (receipt, order number, top) stay stressed."
-     ],
-     "intonationAndChunking": "Here is your receipt, / and your order number is at the top ↘ — handed over, with directions.",
-     "keyDifference": "The careful version sounds like reading the slip aloud; the fluent version is the cashier's practiced send-off."
-    },
-    "naturalSpeechIpa": "/hɪr ɪz jɚ rɪˈsit ənd jɚ ˈɔrdɚ ˈnʌmbɚ ɪz ət ðə tɑp/",
-    "grammar": {
-     "structure": "A closing compound statement: handover 'Here is your receipt' + orientation 'your order number is at the top', joined by 'and'.",
-     "points": [
-      {
-       "label": "Handover + orientation pairing",
-       "excerpt": "Here is your receipt, and your order number is at the top",
-       "explanation": "The second clause is not small talk — it pre-answers the next question ('which number is mine?'), the signature of complete service."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo at a fast-food counter: a smiling blond cashier in an apron and baseball cap behind the register, facing a young woman customer with long gray-purple hair in a black-and-white racing jacket, menu boards above, bright interior, medium shot, no readable text or logos."
-   }
-  }
- ]
+    }
+  ]
 }

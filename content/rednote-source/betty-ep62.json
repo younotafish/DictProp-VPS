@@ -14,161 +14,163 @@
       "text": "Did I just forget the lid?",
       "sourceText": "did I just for forget the lid",
       "speaker": "Betty",
-      "ipa": "/dɪɾ aɪ dʒəs fərˈɡɛt ðə lɪd/",
+      "ipa": "/dɪdaɪ ˈdʒʌs fɚˈɡɛt̚ ðə ˈlɪd/",
       "image": "rednote/betty-ep62/01.webp",
       "sourcePanels": [
         2
       ],
       "focus": "forget the lid",
       "analysis": {
-        "translation": "我是不是刚把盖子给忘了？",
+        "translation": "我刚才是不是忘了盖盖子？",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — the corrected sentence is natural American English: “Did I just…?” is the standard self-directed question of disbelief, and “forget the lid” is the ordinary way to say the lid never went on. The burned-in caption contains an error: it reads “did I just for forget the lid,” with a stray extra “for” that no native speaker would say — the text here removes it.",
+          "explanation": "Yes — natural, and \"Did I just...?\" with the simple past for something that happened seconds ago is the characteristically American pattern (British speakers often say \"Have I just...?\").",
           "evidence": [
-            "The caption’s extra “for” (“just for forget”) is a caption-generation error; the corrected line drops it.",
-            "“Did I just…?” is the fixed American frame for checking your own just-completed blunder."
+            "\"Did I just ...?\" is the everyday American way to react in disbelief to your own mistake.",
+            "\"forget the lid\" is natural shorthand for \"forget to put the lid on.\"",
+            "\"the lid\" assumes the listener knows which lid — the blender's — from the situation."
           ]
         },
         "terms": [
           {
-            "term": "lid",
-            "chinese": "盖子",
-            "ipa": "/lɪd/",
-            "originalMeaning": "A cover for a container — here the blender lid whose absence turned the smoothie into a fountain. The same word covers jar lids, pot lids, and eyelids.",
+            "term": "Did I just...?",
+            "chinese": "我刚才是不是……？",
+            "ipa": "/dɪd aɪ ˈdʒʌst/",
+            "originalMeaning": "A disbelieving question about something you seem to have done a moment ago, usually a mistake; here she realizes she ran the blender without its lid.",
             "synonyms": [
-              "cover",
-              "top"
+              "Did I really just...?",
+              "Tell me I didn't just..."
             ],
-            "antonyms": [
-              "base",
-              "bottom"
-            ],
+            "antonyms": [],
             "examples": [
-              "Put the lid back on the blender before you start it.",
-              "The lid of the pot rattled as the water boiled."
+              "Did I just lock my keys in the car?",
+              "Wait, did I just send that text to my boss?"
             ],
-            "historicalEvolution": "Old English hlid “a covering, a door”; the kitchen sense has been stable for a thousand years."
+            "historicalEvolution": "Built from ordinary words; the simple past with \"just\" for very recent events is a well-established American usage, recorded since at least the 19th century."
           },
           {
-            "term": "forget",
-            "chinese": "忘记（做某事）",
-            "ipa": "/fərˈɡɛt/",
-            "originalMeaning": "To fail to remember or to leave undone. “Forget the lid” means the step was skipped entirely, not that she misplaced the lid — forget + noun here means a missed action.",
+            "term": "forget the lid",
+            "chinese": "忘了盖盖子",
+            "ipa": "/fɚˈɡɛt ðə ˈlɪd/",
+            "originalMeaning": "Shorthand for forgetting to put a lid on a container; \"forget + noun\" often means forgetting to bring or use that thing.",
             "synonyms": [
-              "leave off",
-              "neglect to do"
+              "leave the lid off",
+              "forget to cover it"
             ],
             "antonyms": [
-              "remember"
+              "put the lid on",
+              "cover"
             ],
             "examples": [
-              "Don’t forget the lid this time.",
-              "I forgot the meeting completely."
+              "I forgot the lid, and my coffee spilled all over the car.",
+              "Don't forget the lid when you put the leftovers in the fridge."
             ],
-            "historicalEvolution": "Old English forgetan — for- (away, amiss) + get — literally “to lose one’s grip on” a memory."
+            "historicalEvolution": "\"Lid\" is Old English \"hlid\" (covering, door); \"forget\" is Old English \"forgietan.\" The phrase is a modern everyday combination."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/dɪd aɪ dʒʌst fərˈɡɛt ðə lɪd/",
-          "fastIpa": "/dɪɾ aɪ dʒəs fərˈɡɛt ðə lɪd/",
-          "carefulSpeakerGuide": "did I JUST / for-GET the LID",
+          "slowIpa": "/dɪd aɪ ˈdʒʌst fɚˈɡɛt ðə ˈlɪd/",
+          "fastIpa": "/dɪdaɪ ˈdʒʌs fɚˈɡɛt̚ ðə ˈlɪd/",
+          "carefulSpeakerGuide": "did i JUST for-GET the LID?",
           "fastSpeechFeatures": [
-            "“Did I” fuses with a flap in fluent speech: /dɪɾ aɪ/.",
-            "“Just” clips to /dʒəs/ before the /f/ of “forget.”"
+            "\"Did I\": /d/ links into the vowel, \"di-dai.\"",
+            "\"just forget\": the /t/ of \"just\" drops before /f/, \"jus for-get.\"",
+            "\"forget the\": /t/ is unreleased before /ð/.",
+            "\"forget\": first syllable reduced to /fɚ/."
           ],
-          "intonationAndChunking": "did I JUST for-GET the LID ↗↘ — rises in disbelief and drops on “lid,” the object of the disaster.",
-          "keyDifference": "Careful delivery separates “did I just forget” word by word; fluent delivery flaps “did I” together and clips “just,” so the question comes out as one stunned burst."
+          "intonationAndChunking": "Did I just forGET the LID? ↗ — one group; rising yes/no intonation, with the main stress on \"lid,\" the information focus.",
+          "keyDifference": "Careful speech separates \"Did I just\"; fluently it becomes \"di-dai-jus,\" the /t/ sounds vanish, and the rise lands on \"LID.\""
         },
-        "naturalSpeechIpa": "/dɪɾ aɪ dʒəs fərˈɡɛt ðə lɪd/",
         "grammar": {
-          "structure": "A yes/no question with subject–auxiliary inversion: Did (auxiliary) + I (subject) + just (adverb) + forget the lid (verb phrase).",
+          "structure": "Main clause: yes/no question with auxiliary do (Did) + subject (I) + adverb (just) + base verb (forget) + object (the lid).",
           "points": [
             {
-              "label": "Self-directed Did I just…?",
-              "excerpt": "Did I just forget the lid",
-              "explanation": "Asking yourself a question you already know the answer to is the standard disbelief move — the question is really an accusation aimed at the speaker herself."
-            },
-            {
-              "label": "Caption error: stray “for”",
-              "excerpt": "forget the lid",
-              "explanation": "The burned-in caption inserts an extra “for” before “forget” (“just for forget”), which is ungrammatical; the corrected text removes it. English “forget” takes its object directly here."
+              "label": "Simple past question with \"just\"",
+              "excerpt": "Did I just forget",
+              "explanation": "American English uses the simple past with \"just\" for something that happened moments ago; \"Have I just forgotten\" is grammatical but sounds British or stiff."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright indoor daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman with red smoothie splattered across her face stares at an open blender, one hand hovering where the lid should be, red spray across the kitchen wall behind her."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot in a small apartment kitchen, a woman in a white shirt frozen in shock beside a running blender with no lid, pink strawberry smoothie spraying across the counter and wall, the lid lying beside it, bright natural morning light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dɪdaɪ ˈdʒʌs fɚˈɡɛt̚ ðə ˈlɪd/"
       }
     },
     {
       "id": "02",
       "text": "Tell me I didn't.",
       "speaker": "Betty",
-      "ipa": "/ˈtɛlmi aɪ ˈdɪdənt/",
+      "ipa": "/ˈtɛl mi aɪ ˈdɪʔn̩t/",
       "image": "rednote/betty-ep62/02.webp",
       "sourcePanels": [
         3
       ],
       "focus": "Tell me I didn't",
       "analysis": {
-        "translation": "告诉我我没干这事。",
+        "translation": "告诉我我没这么干。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — “Tell me I didn’t” is a fixed American formula of denial: the speaker orders the listener (or herself) to deny the obvious. The sentence is deliberately incomplete — “didn’t” carries an understood verb (“didn’t do that / didn’t just do that”) that nobody needs to spell out.",
+          "status": "shared",
+          "explanation": "Yes — natural in American and other English; \"Tell me I didn't\" is an elliptical plea that the obvious bad thing hasn't really happened.",
           "evidence": [
-            "“Tell me I didn’t (just do that)” is a stock line in American speech and sitcoms for a fresh blunder.",
-            "The stranded auxiliary “didn’t” with the main verb omitted is normal English ellipsis."
+            "\"Tell me I didn't\" is a set pattern of disbelief, like \"Please tell me you're joking.\"",
+            "The verb phrase after \"didn't\" is left out because it repeats the previous line (forget the lid).",
+            "It is said to oneself or the room, not as a real request."
           ]
         },
         "terms": [
           {
-            "term": "tell me I didn't",
-            "chinese": "告诉我我没有（干出这事）",
-            "ipa": "/tɛl mi aɪ ˈdɪdənt/",
-            "originalMeaning": "A plea for denial: “say it isn’t true.” The missing main verb is the blunder itself, too painful to name. It is not a real request for information — the speaker can see the smoothie on the walls.",
+            "term": "Tell me I didn't",
+            "chinese": "告诉我我没有（这么做）",
+            "ipa": "/ˈtɛl mi aɪ ˈdɪdn̩t/",
+            "originalMeaning": "A formula for begging that something bad isn't true, when you already know it is; here she hopes she didn't really forget the lid.",
             "synonyms": [
-              "say it isn’t so",
-              "tell me this isn’t happening"
+              "Please tell me I didn't",
+              "No way did I",
+              "Don't tell me I did"
             ],
-            "antonyms": [
-              "admit it",
-              "own up to it"
-            ],
+            "antonyms": [],
             "examples": [
-              "Tell me I didn’t just send that email to everyone.",
-              "I locked my keys in the car — tell me I didn’t."
+              "I left the stove on? Tell me I didn't.",
+              "Please tell me you didn't eat my leftover pizza."
             ],
-            "historicalEvolution": "The formula rides on the old imperative “tell me” plus modern auxiliary ellipsis; it became a stock comic line in 20th-century American film and TV."
+            "historicalEvolution": "Built from ordinary words; \"(Please) tell me...\" as a plea for reassurance is a common modern spoken pattern with no specific origin."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/tɛl mi aɪ ˈdɪdənt/",
-          "fastIpa": "/ˈtɛlmi aɪ ˈdɪdənt/",
-          "carefulSpeakerGuide": "TELL me / I DID-n't",
+          "slowIpa": "/ˈtɛl mi aɪ ˈdɪdənt/",
+          "fastIpa": "/ˈtɛl mi aɪ ˈdɪʔn̩t/",
+          "carefulSpeakerGuide": "TELL me i DID-n't",
           "fastSpeechFeatures": [
-            "“Tell me” compresses to /ˈtɛlmi/ in fluent speech — the plea is rushed."
+            "\"didn't\": the medial /d/ becomes a glottal stop before syllabic /n̩/, \"di'nt.\"",
+            "\"didn't\": final /t/ often unreleased or dropped.",
+            "\"me I\": the vowels glide together, \"mee-yai.\""
           ],
-          "intonationAndChunking": "TELL me I DID-n't ↘ — the fall lands on “didn’t,” the word she wants contradicted.",
-          "keyDifference": "Careful delivery keeps “tell me” as two clear words; fluent delivery glues them and leans everything on “didn’t.”"
+          "intonationAndChunking": "Tell me I DIDn't ↘ — one group; strong stress on \"didn't,\" the focus, often with a pleading, drawn-out fall.",
+          "keyDifference": "Carefully \"didn't\" has two clear syllables with /d/; fluently it becomes \"di'n(t)\" with a glottal catch, and the plea rests on that word."
         },
-        "naturalSpeechIpa": "/ˈtɛlmi aɪ ˈdɪdənt/",
         "grammar": {
-          "structure": "An imperative (Tell me) embedding a clause with auxiliary ellipsis: I didn’t [do that]. The omitted verb phrase is recovered from the situation.",
+          "structure": "Imperative main clause (Tell me) + object clause with zero \"that\" (I didn't), whose verb phrase is ellipted.",
           "points": [
             {
-              "label": "Auxiliary ellipsis",
+              "label": "Verb phrase ellipsis",
               "excerpt": "I didn't",
-              "explanation": "English can strand an auxiliary and drop the main verb when the action is obvious from context: “I didn’t” = “I didn’t do that.” The negative auxiliary carries the whole denial."
+              "explanation": "The auxiliary \"didn't\" stands in for \"didn't forget the lid\"; English drops the repeated verb phrase after an auxiliary instead of saying it again."
+            },
+            {
+              "label": "Imperative with zero-that clause",
+              "excerpt": "Tell me I didn't",
+              "explanation": "\"Tell me\" takes a clause as its object, and the linking \"that\" is normally omitted in speech."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright indoor daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman covered in red smoothie splatter covers her mouth with one hand, eyes wide, begging the camera to tell her this did not just happen."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a woman with her hands pressed to her cheeks in dread, staring at a lidless blender and pink smoothie splattered across a kitchen counter, soft natural window light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtɛl mi aɪ ˈdɪʔn̩t/"
       }
     },
     {
       "id": "03",
       "text": "My white shirt!",
       "speaker": "Betty",
-      "ipa": "/maɪ waɪt ʃɜrt/",
+      "ipa": "/maɪ ˈwaɪt̚ ˈʃɝt/",
       "image": "rednote/betty-ep62/03.webp",
       "sourcePanels": [
         4
@@ -178,60 +180,61 @@
         "translation": "我的白衬衫！",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — an exclamatory fragment, and a completely natural one: in a disaster, people name the casualty (“My white shirt!”) instead of building a sentence (“My white shirt is ruined”). The caption has no verb and needs none; the full shot of her looking down at the splattered white pajamas supplies the rest.",
+          "explanation": "Yes — a natural verbless exclamation anywhere in English; naming the damaged thing is how people react in the moment.",
           "evidence": [
-            "Exclamatory noun-phrase fragments are the normal spoken reaction to sudden damage.",
-            "The unspoken predicate (“is covered in smoothie”) is supplied by the visible scene."
+            "A bare noun phrase as an exclamation (\"My phone!\", \"My shirt!\") is standard spoken English.",
+            "\"white shirt\" stresses why the damage is so bad: pink smoothie on white."
           ]
         },
         "terms": [
           {
-            "term": "white shirt",
-            "chinese": "白衬衫",
-            "ipa": "/waɪt ʃɜrt/",
-            "originalMeaning": "Here her white sleep shirt, now wearing most of the smoothie. The phrase matters because white is the worst possible color for a spray accident — the exclamation is really about the color, not the garment.",
+            "term": "My + noun! (exclamation)",
+            "chinese": "我的……！",
+            "ipa": "/maɪ/",
+            "originalMeaning": "Naming a possession as an exclamation of dismay when it is damaged or lost; here she discovers smoothie all over her white shirt.",
             "synonyms": [
-              "white top"
+              "Oh no, my...",
+              "Not my..."
             ],
-            "antonyms": [
-              "dark shirt (the lucky alternative)"
-            ],
+            "antonyms": [],
             "examples": [
-              "Never cook tomato sauce in a white shirt.",
-              "He got ink on his white shirt five minutes before the interview."
+              "My phone! It just fell in the pool.",
+              "My cake! The dog got to it."
             ],
-            "historicalEvolution": "“Shirt” is Old English scyrte, a short garment; “white shirt” as the symbol of clean formal wear is a modern dress-code shorthand."
+            "historicalEvolution": "A general spoken pattern; exclamatory noun phrases are as old as recorded English dialogue."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/maɪ waɪt ʃɜrt/",
-          "fastIpa": "/maɪ waɪt ʃɜrt/",
-          "carefulSpeakerGuide": "my WHITE SHIRT",
+          "slowIpa": "/maɪ ˈwaɪt ˈʃɝt/",
+          "fastIpa": "/maɪ ˈwaɪt̚ ˈʃɝt/",
+          "carefulSpeakerGuide": "my WHITE SHIRT!",
           "fastSpeechFeatures": [
-            "The exclamation is delivered as one rising-falling cry; nothing reduces in a phrase this short."
+            "\"white shirt\": the /t/ of \"white\" is unreleased before /ʃ/.",
+            "\"shirt\": rhotic /ɝ/, \"shurt.\"",
+            "\"white\": most Americans say /waɪt/, with no /h/."
           ],
-          "intonationAndChunking": "my WHITE SHIRT ↗↘ — a wail: up on “white,” down on “shirt.”",
-          "keyDifference": "Careful and fluent delivery coincide — the fragment is already minimal, and the emotion is carried by pitch, not reduction."
+          "intonationAndChunking": "My WHITE SHIRT! ↘ — one exclamatory group; stress on both \"white\" and \"shirt,\" with \"white\" as the contrastive focus.",
+          "keyDifference": "Carefully \"white\" ends in a clear /t/; in a fluent cry it is held, and the pitch jumps high on \"WHITE\" before falling on \"shirt.\""
         },
-        "naturalSpeechIpa": "/maɪ waɪt ʃɜrt/",
         "grammar": {
-          "structure": "A verbless exclamatory noun phrase: possessive determiner (my) + adjective (white) + noun (shirt). The predicate is elliptical and supplied by the scene.",
+          "structure": "Verbless exclamation: possessive determiner (My) + adjective (white) + noun (shirt).",
           "points": [
             {
-              "label": "Exclamatory fragment",
-              "excerpt": "My white shirt",
-              "explanation": "In sudden-damage moments English drops the whole clause and names the victim object. The missing part (“is ruined / is covered in it”) is the most predictable part, so it is the part that goes."
+              "label": "Exclamatory noun phrase",
+              "excerpt": "My white shirt!",
+              "explanation": "A noun phrase alone can work as an exclamation; no verb is needed because the situation shows what happened to it."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright indoor daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman looks down in horror at her white pajama shirt splattered with red smoothie, red spray covering the kitchen wall behind her."
+        "imagePrompt": "Photorealistic 16:9 photo, medium close-up of a horrified woman pulling the front of her white button-up shirt away from her body to look at bright pink smoothie splatters, a lidless blender on the counter behind her, natural kitchen daylight; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/maɪ ˈwaɪt̚ ˈʃɝt/"
       }
     },
     {
       "id": "04",
       "text": "Oh my God, my deposit's gone.",
       "speaker": "Betty",
-      "ipa": "/oʊ maɪ ɡɑd maɪ dɪˈpɑzɪts ɡɔn/",
+      "ipa": "/oʊ maɪ ˈɡɑd maɪ dəˈpɑzɪts ˈɡɔn/",
       "image": "rednote/betty-ep62/04.webp",
       "sourcePanels": [
         5
@@ -241,80 +244,89 @@
         "translation": "天哪，我的押金没了。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — the panic pivot of the video: from the mess to the money. “My deposit’s gone” is exactly how an American renter talks about a security deposit that will not come back because of damage — here, smoothie-stained rental walls. “Oh my God” is the all-purpose American exclamation of shock.",
+          "explanation": "Yes — natural, and the reference is characteristically American: \"my deposit\" means the security deposit a renter loses for damage to an apartment.",
           "evidence": [
-            "“Deposit” unmodified in a housing context defaults to the (security) deposit a tenant pays a landlord.",
-            "“’s gone” (is gone) is the standard way to declare something lost beyond recovery."
+            "\"deposit\" alone, from a renter, means the security deposit; British renters often say \"bond\" or \"deposit\" too, but the casual \"there goes my deposit\" joke is a staple of American apartment life.",
+            "\"deposit's gone\" contracts \"deposit is,\" typical of fast speech.",
+            "\"Oh my God\" is the usual American exclamation of shock."
           ]
         },
         "terms": [
           {
             "term": "deposit",
-            "chinese": "押金（租房押金）",
+            "chinese": "押金",
             "ipa": "/dɪˈpɑzɪt/",
-            "originalMeaning": "Money held as security — for a renter, the security deposit the landlord keeps if the home is damaged. Her leap from “walls” to “deposit” is the renter’s reflex: stains are not a cleaning problem, they are a money problem.",
+            "originalMeaning": "Money paid up front as security, returned if nothing is damaged; for renters it means the security deposit, which she expects to lose because of the stained walls.",
             "synonyms": [
-              "security deposit"
+              "security deposit",
+              "down payment"
             ],
             "antonyms": [
-              "refund (what she will not get)"
+              "refund"
             ],
             "examples": [
-              "The landlord kept half our deposit for carpet stains.",
-              "You need first month’s rent plus a deposit to sign the lease."
+              "We got our whole deposit back when we moved out.",
+              "The landlord kept part of the deposit for the carpet stains."
             ],
-            "historicalEvolution": "From Latin depositum, “something entrusted” — money placed in someone’s keeping, which is exactly why losing it hurts."
+            "historicalEvolution": "From Latin \"depositum\" (something laid down); \"deposit\" as money given as security is recorded from the 17th century."
           },
           {
             "term": "gone",
-            "chinese": "没了；不复存在了",
-            "ipa": "/ɡɔn/",
-            "originalMeaning": "In “my deposit’s gone,” gone means vanished for good — not physically departed but effectively lost. The contraction “’s” is “is”: the deposit now counts as lost money.",
+            "chinese": "没了；完了",
+            "ipa": "/ˈɡɔn/",
+            "originalMeaning": "Used as an adjective meaning lost, used up, or no longer existing; here it means the deposit is as good as lost.",
             "synonyms": [
               "lost",
-              "vanished",
-              "out the window (informal)"
+              "down the drain",
+              "history"
             ],
             "antonyms": [
               "safe",
-              "refundable"
+              "intact"
             ],
             "examples": [
-              "My phone’s gone — I left it on the train.",
-              "The money’s gone and the car still doesn’t run."
+              "By the time I got there, all the pizza was gone.",
+              "My phone battery is gone already."
             ],
-            "historicalEvolution": "The past participle of “go,” extended from “departed” to “used up, lost” by the 16th century — money “goes” the way people do."
+            "historicalEvolution": "Past participle of \"go\" (Old English \"gān\"); its adjective use meaning \"departed, lost\" dates from Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊ maɪ ɡɑd maɪ dɪˈpɑzɪts ɡɔn/",
-          "fastIpa": "/oʊ maɪ ɡɑd maɪ dɪˈpɑzɪts ɡɔn/",
-          "carefulSpeakerGuide": "OH my GOD / my de-POS-it's GONE",
+          "slowIpa": "/oʊ maɪ ˈɡɑd maɪ dɪˈpɑzɪts ˈɡɔn/",
+          "fastIpa": "/oʊ maɪ ˈɡɑd maɪ dəˈpɑzɪts ˈɡɔn/",
+          "carefulSpeakerGuide": "oh my GOD / my de-POS-it's GONE",
           "fastSpeechFeatures": [
-            "“Deposit’s” carries a triple consonant cluster /ts ɡ/ into “gone” — fluent speakers keep it crisp because the money word is the point."
+            "\"deposit's\": first syllable reduced to /də/; \"-it's\" is /ɪts/.",
+            "\"God\": General American /ɑ/, \"gahd.\"",
+            "\"gone\": many Americans merge it to /ɡɑn/; others keep /ɡɔn/."
           ],
-          "intonationAndChunking": "OH my GOD ↗ / my de-POS-it's GONE ↘ — shock first, then the financial verdict falls on “gone.”",
-          "keyDifference": "Careful delivery separates the exclamation from the statement; fluent delivery runs them together so the whole line is one arc from shock to loss."
+          "intonationAndChunking": "Oh my GOD ↘ / my dePOSit's GONE ↘ — two groups, each with a fall; the focus of the second is \"gone.\"",
+          "keyDifference": "Carefully \"deposit is\" might be said in full; fluently it contracts to \"deposit's\" and the weak first syllable makes it \"duh-PAH-zits.\""
         },
-        "naturalSpeechIpa": "/oʊ maɪ ɡɑd maɪ dɪˈpɑzɪts ɡɔn/",
         "grammar": {
-          "structure": "An exclamation (Oh my God) followed by a declarative clause: subject (my deposit) + contracted copula (’s = is) + adjective/participle complement (gone).",
+          "structure": "Interjection (Oh my God) + main clause: subject (my deposit) + contracted copula ('s) + predicative adjective (gone).",
           "points": [
             {
-              "label": "’s = is, not has",
-              "excerpt": "my deposit's gone",
-              "explanation": "The contraction “’s” here is “is” (the deposit is gone), not “has.” With “gone,” English uses be, because gone is treated as a resulting state — compare “the money has gone” (also possible) with the stative “the money is gone” she uses."
+              "label": "Contraction onto a noun",
+              "excerpt": "deposit's",
+              "explanation": "In speech \"is\" contracts onto a noun subject, not only onto pronouns; \"deposit's gone\" = \"deposit is gone.\""
+            },
+            {
+              "label": "Participle as adjective",
+              "excerpt": "gone",
+              "explanation": "\"Gone\" here describes a state (lost) after \"is\"; it is not a passive or perfect form."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright indoor daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman gestures helplessly at a kitchen wall splattered with red smoothie, realizing her rental deposit is lost, blender in the foreground."
+        "imagePrompt": "Photorealistic 16:9 photo, wide shot of a rented apartment kitchen with pink smoothie splattered across white walls and cabinets, a dismayed woman in a stained white shirt holding her head in her hands, natural daylight; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊ maɪ ˈɡɑd maɪ dəˈpɑzɪts ˈɡɔn/"
       }
     },
     {
       "id": "05",
       "text": "The walls are ruined.",
       "speaker": "Betty",
-      "ipa": "/ðə wɔlz ər ˈruɪnd/",
+      "ipa": "/ðə ˈwɑlzɚ ˈruɪnd/",
       "image": "rednote/betty-ep62/05.webp",
       "sourcePanels": [
         6,
@@ -325,141 +337,149 @@
         "translation": "墙全毁了。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — “ruined” is the natural American word for something damaged past easy repair: ruined walls, a ruined shirt, a ruined evening. The caption state runs across two shots (wide, then close-up of her wiping smoothie off her cheek) — same sentence, one card, first shot as the image.",
+          "explanation": "Yes — natural everywhere; \"ruined\" is the everyday word for damage you think can't be fixed, often used with some exaggeration.",
           "evidence": [
-            "“Ruined” is the default verdict adjective for damage in American homes (“the carpet is ruined”).",
-            "The plural “walls” matches the spray pattern — the smoothie hit more than one wall."
+            "\"are ruined\" is the standard way to say something is damaged beyond repair, used hyperbolically for stains.",
+            "\"The walls\" with \"the\" points to the walls of this kitchen."
           ]
         },
         "terms": [
           {
             "term": "ruined",
-            "chinese": "毁了；糟蹋了",
+            "chinese": "毁了；彻底完了",
             "ipa": "/ˈruɪnd/",
-            "originalMeaning": "Damaged so badly that the thing is effectively destroyed or will cost real money to fix. Stronger than “dirty” and more final than “stained” — she is not saying the walls need a wipe, she is saying they are done for.",
+            "originalMeaning": "Damaged so badly that it is spoiled or useless; often exaggerated for stains and messes, as here with smoothie-splattered walls.",
             "synonyms": [
               "destroyed",
               "wrecked",
-              "done for"
+              "trashed"
             ],
             "antonyms": [
-              "fine",
-              "good as new"
+              "spotless",
+              "intact",
+              "pristine"
             ],
             "examples": [
-              "Red wine on a white couch — the couch is ruined.",
-              "The rain ruined our picnic."
+              "The rain ruined my new suede shoes.",
+              "One bad review shouldn't ruin your whole week."
             ],
-            "historicalEvolution": "From Latin ruina, a collapse or downfall — the same root as the noun “ruin,” so the adjective still carries a hint of a building falling down."
+            "historicalEvolution": "From Latin \"ruina\" (a collapse) via Old French; the verb \"ruin\" is recorded from the late 16th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðə wɔlz ɑr ˈruɪnd/",
-          "fastIpa": "/ðə wɔlz ər ˈruɪnd/",
-          "carefulSpeakerGuide": "the WALLS / are RU-ined",
+          "slowIpa": "/ðə ˈwɔlz ɑr ˈruɪnd/",
+          "fastIpa": "/ðə ˈwɑlzɚ ˈruɪnd/",
+          "carefulSpeakerGuide": "the WALLS are RU-ined",
           "fastSpeechFeatures": [
-            "“Are” weakens to /ər/ in the fluent run, leaving “walls” and “ruined” as the two pillars."
+            "\"walls are\": \"are\" weakens to /ɚ/ and links, \"wall-zer.\"",
+            "\"walls\": many Americans have /ɑ/ here (cot–caught merger).",
+            "\"ruined\": two syllables, /ˈruɪnd/, sometimes nearly one [ˈrund] in fast speech."
           ],
-          "intonationAndChunking": "the WALLS are RU-ined ↘ — a flat verdict fall; the information focus is “ruined.”",
-          "keyDifference": "Careful delivery gives “are” a full vowel; fluent delivery reduces it to a schwa and the sentence becomes a two-word verdict: walls — ruined."
+          "intonationAndChunking": "The WALLS are RUined ↘ — one group; fall on \"ruined,\" the focus.",
+          "keyDifference": "Carefully \"are\" is a separate /ɑr/; fluently it reduces to /ɚ/ glued to \"walls.\""
         },
-        "naturalSpeechIpa": "/ðə wɔlz ər ˈruɪnd/",
         "grammar": {
-          "structure": "A declarative clause in the passive-like stative pattern: subject (the walls) + be (are) + past participle adjective (ruined).",
+          "structure": "Main clause: subject (The walls) + copula (are) + participial adjective (ruined).",
           "points": [
             {
-              "label": "Stative passive",
+              "label": "Participial adjective after be",
               "excerpt": "are ruined",
-              "explanation": "“Are ruined” describes a state, not an event in progress — nobody is ruining the walls now; the damage is done. English uses be + past participle for both true passives and result states like this."
+              "explanation": "\"Ruined\" describes the walls' current state; no agent is implied, so it reads as a state rather than a passive action."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright indoor daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: wide shot of a white rental kitchen wall and cabinets splattered with red smoothie spray, a woman standing in front of it in despair."
+        "imagePrompt": "Photorealistic 16:9 photo, wide shot of a white kitchen wall covered in pink smoothie splatter and drips, a woman in a stained white shirt standing back from it with a defeated expression, a lidless blender on the counter, natural daylight; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈwɑlzɚ ˈruɪnd/"
       }
     },
     {
       "id": "06",
       "text": "Ugh, this is so gross.",
       "speaker": "Betty",
-      "ipa": "/ʌx ðɪs ɪz soʊ ɡroʊs/",
+      "ipa": "/ʌɡ ˈðɪsɪz ˈsoʊ ˈɡroʊs/",
       "image": "rednote/betty-ep62/06.webp",
       "sourcePanels": [
         8
       ],
       "focus": "gross",
       "analysis": {
-        "translation": "呃，这也太恶心了。",
+        "translation": "呃，太恶心了。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — “gross” is the everyday American word for disgusting, especially about food, messes, and bodily things; “so gross” is the standard intensified form. “Ugh” is the written form of the disgust noise itself. A more formal speaker might say “disgusting,” but in a kitchen covered in smoothie, “gross” is what Americans actually say.",
+          "explanation": "Yes — natural, and \"gross\" for \"disgusting\" is characteristically American slang, now understood everywhere; \"Ugh\" is the standard spoken sound of disgust.",
           "evidence": [
-            "“Gross” is the default American disgust adjective for messes and food gone wrong.",
-            "“Ugh” is the conventional spelling of the grunt of disgust in American writing and captions."
+            "\"gross\" meaning disgusting spread from American teen slang and remains strongly associated with American speech.",
+            "\"so gross\" is the usual intensified form.",
+            "\"Ugh\" marks disgust or annoyance in speech and texting."
           ]
         },
         "terms": [
           {
             "term": "gross",
-            "chinese": "恶心的；令人作呕的",
-            "ipa": "/ɡroʊs/",
-            "originalMeaning": "Disgusting — used for smells, messes, spoiled food, and behavior that crosses a line (“that’s gross”). The older meaning “coarse, large” survives in “gross income” and “gross weight,” but in daily speech the disgust sense rules.",
+            "chinese": "恶心",
+            "ipa": "/ˈɡroʊs/",
+            "originalMeaning": "Informal adjective meaning disgusting or revolting; here it describes the sticky smoothie everywhere.",
             "synonyms": [
               "disgusting",
               "nasty",
               "revolting"
             ],
             "antonyms": [
-              "delicious",
-              "appetizing",
-              "clean"
+              "clean",
+              "nice",
+              "appealing"
             ],
             "examples": [
-              "The milk smells gross — throw it out.",
-              "Picking your nose in public is gross."
+              "There's mold in the coffee maker — that's so gross.",
+              "Ew, gross, don't chew with your mouth open."
             ],
-            "historicalEvolution": "From Latin grossus “thick, coarse”; the “disgusting” sense grew in American slang in the 20th century, probably via “coarse” behavior and sights."
+            "historicalEvolution": "From Old French \"gros\" (big, thick); the slang sense \"disgusting\" arose in American youth speech around the late 1950s–1960s."
           },
           {
             "term": "ugh",
-            "chinese": "呃（嫌恶的语气词）",
-            "ipa": "/ʌx/",
-            "originalMeaning": "The vocal sound of disgust or exasperation, written as an interjection. It is not a word with a definition so much as a noise with a spelling — captions and comics use it to put the speaker’s face into the text.",
+            "chinese": "呃（表示厌恶、烦躁）",
+            "ipa": "/ʌɡ/",
+            "originalMeaning": "Interjection expressing disgust, frustration, or annoyance; here it is her groan at the sticky mess.",
             "synonyms": [
               "ew",
-              "yuck"
+              "yuck",
+              "eww"
             ],
             "antonyms": [
-              "yum (the opposite reaction)"
+              "yay",
+              "mmm"
             ],
             "examples": [
-              "Ugh, the trash has been sitting there all week.",
-              "Ugh, I have to clean the bathroom again."
+              "Ugh, it's Monday again.",
+              "Ugh, I stepped in gum."
             ],
-            "historicalEvolution": "An imitative spelling of a grunt, in print since the 18th century; modern American captions made it the default written form of the sound."
+            "historicalEvolution": "Imitative of a grunt of disgust; recorded in writing from the 18th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ʌx ðɪs ɪz soʊ ɡroʊs/",
-          "fastIpa": "/ʌx ðɪs ɪz soʊ ɡroʊs/",
+          "slowIpa": "/ʌɡ ðɪs ɪz ˈsoʊ ˈɡroʊs/",
+          "fastIpa": "/ʌɡ ˈðɪsɪz ˈsoʊ ˈɡroʊs/",
           "carefulSpeakerGuide": "UGH / this is SO GROSS",
           "fastSpeechFeatures": [
-            "The sentence is delivered with a wrinkled-nose quality throughout — the disgust is in the voice, not in any reduction."
+            "\"Ugh\": often a guttural groan, the /ɡ/ barely released.",
+            "\"this is\": /s/ links to the vowel, \"thi-siz.\"",
+            "\"so\": stretched for emphasis, \"sooo.\""
           ],
-          "intonationAndChunking": "UGH ↘ / this is SO GROSS ↘ — the interjection falls first, then the verdict, with “so” stretched for emphasis.",
-          "keyDifference": "Careful and fluent delivery are nearly identical; the only fluent trait is the stretched “so,” which does the intensifying."
+          "intonationAndChunking": "UGH ↘ / this is SO GROSS ↘ — two groups; \"so\" lengthened and high, the fall on \"gross.\"",
+          "keyDifference": "Careful speech keeps \"this is\" apart; fluently it links into \"thisiz,\" and the emotion is carried by a stretched \"sooo\" before the falling \"GROSS.\""
         },
-        "naturalSpeechIpa": "/ʌx ðɪs ɪz soʊ ɡroʊs/",
         "grammar": {
-          "structure": "Interjection (Ugh) + declarative clause: demonstrative subject (this) + copula (is) + intensifier (so) + adjective (gross).",
+          "structure": "Interjection (Ugh) + main clause: subject (this) + copula (is) + intensifier (so) + predicative adjective (gross).",
           "points": [
             {
-              "label": "So as intensifier",
+              "label": "Intensifier \"so\"",
               "excerpt": "so gross",
-              "explanation": "Before an adjective, “so” means “to such a degree” and invites the listener to share the reaction. It is stronger and more emotional than “very” in spoken American English."
+              "explanation": "\"So\" before an adjective intensifies it in emotional speech; \"very gross\" would sound flatter and less natural."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright indoor daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman wipes red smoothie off her cheek with two fingers, nose wrinkled in disgust, splattered kitchen wall behind her."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a woman grimacing in disgust as she holds up fingers dripping with pink smoothie, splattered countertop and blender behind her, natural kitchen light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʌɡ ˈðɪsɪz ˈsoʊ ˈɡroʊs/"
       }
     },
     {
@@ -467,7 +487,7 @@
       "text": "I'm never making smoothies again.",
       "sourceText": "I'm never making smoothies again well",
       "speaker": "Betty",
-      "ipa": "/aɪm ˈnɛvər ˈmeɪkɪŋ ˈsmuðiz əˈɡɛn/",
+      "ipa": "/aɪm ˈnɛvɚ ˈmeɪkɪn ˈsmuðiz əˈɡɛn/",
       "image": "rednote/betty-ep62/07.webp",
       "sourcePanels": [
         9
@@ -476,223 +496,231 @@
       "analysis": {
         "translation": "我再也不做奶昔了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the vow formula “I’m never …-ing again” is how Americans swear off an activity after a disaster (“I’m never drinking again,” “I’m never cooking Thanksgiving again”). Two caption notes: the burned-in caption trails a stray “well” (the next discourse word pulled into this caption state — it is not part of the sentence), and the video’s Chinese gloss wrongly inserts 好好 (“properly”); the sentence says she will never make smoothies again, period.",
+          "status": "shared",
+          "explanation": "Yes — natural in American and other English; \"I'm never ...ing again\" is the standard way to swear off something after a bad experience.",
           "evidence": [
-            "“Never … again” wrapped around a present-progressive verb is the standard American renunciation formula.",
-            "The trailing “well” in the caption belongs to no clause — a caption-state artifact, dropped from the sentence."
+            "\"I'm never making ... again\" uses the present progressive for a firm decision about the future.",
+            "\"make smoothies\" is the normal collocation.",
+            "The vow is exaggerated, as such vows usually are."
           ]
         },
         "terms": [
           {
-            "term": "smoothie",
-            "chinese": "（水果）奶昔；思慕雪",
-            "ipa": "/ˈsmuði/",
-            "originalMeaning": "A thick blended drink of fruit, yogurt, or milk — the thing the lidless blender redecorated the kitchen with. The word sells the texture: smooth, with no chunks.",
+            "term": "I'm never ...ing again",
+            "chinese": "我再也不……了",
+            "ipa": "/aɪm ˈnɛvɚ ... əˈɡɛn/",
+            "originalMeaning": "A pattern for swearing off something after a bad experience; here she vows to give up making smoothies.",
             "synonyms": [
-              "blended drink",
-              "shake (milkshake, thicker and dairy-based)"
+              "I'm done with",
+              "never again",
+              "I swear off"
             ],
-            "antonyms": [
-              "juice (thin, no pulp body)"
-            ],
+            "antonyms": [],
             "examples": [
-              "I make a green smoothie every morning.",
-              "The smoothie splashed all over the counter."
+              "I'm never eating gas station sushi again.",
+              "After that flight, I'm never flying budget again."
             ],
-            "historicalEvolution": "Coined in the 1960s California health-food scene from “smooth” — a drink defined by having nothing to chew."
+            "historicalEvolution": "Built from ordinary words; the present progressive for planned or decided future actions is long established in English."
           },
           {
-            "term": "never ... again",
-            "chinese": "再也不……了",
-            "ipa": "/ˈnɛvər əˈɡɛn/",
-            "originalMeaning": "A vow frame: never + verb + again = a permanent ban on a repeated activity, usually declared in the heat of a bad experience and not always kept. The progressive verb (“making”) presents the activity as an ongoing habit being cancelled.",
+            "term": "smoothie",
+            "chinese": "奶昔；果昔",
+            "ipa": "/ˈsmuði/",
+            "originalMeaning": "A thick blended drink of fruit, often with yogurt, milk, or ice; here, the strawberry smoothie that exploded.",
             "synonyms": [
-              "never ever again",
-              "not ... ever again"
+              "shake",
+              "blended drink"
             ],
-            "antonyms": [
-              "again and again (the opposite)"
-            ],
+            "antonyms": [],
             "examples": [
-              "I’m never lending him money again.",
-              "She swore she was never flying that airline again."
+              "I have a banana smoothie for breakfast most days.",
+              "This place makes smoothies with fresh mango."
             ],
-            "historicalEvolution": "Both words are Old English (næfre “not ever,” ongēan “again”); the vow construction pairing them around a verb is a long-standing English pattern."
+            "historicalEvolution": "From \"smooth\" + \"-ie\"; earlier meant a smooth-talking person, and the drink sense became common in the US from the 1970s–80s with health-food culture."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm ˈnɛvər ˈmeɪkɪŋ ˈsmuðiz əˈɡɛn/",
-          "fastIpa": "/aɪm ˈnɛvər ˈmeɪkɪŋ ˈsmuðiz əˈɡɛn/",
-          "carefulSpeakerGuide": "I'M NEV-er / MAK-ing SMOOTH-ies a-GAIN",
+          "slowIpa": "/aɪm ˈnɛvɚ ˈmeɪkɪŋ ˈsmuðiz əˈɡɛn/",
+          "fastIpa": "/aɪm ˈnɛvɚ ˈmeɪkɪn ˈsmuðiz əˈɡɛn/",
+          "carefulSpeakerGuide": "i'm NEV-er MAK-ing SMOOTH-ies a-GAIN",
           "fastSpeechFeatures": [
-            "The vow is delivered evenly and firmly — fluent speakers resist reducing “never” and “again,” because the vow is the point."
+            "\"making\": -ing becomes [ɪn] in casual speech, \"makin'.\"",
+            "\"smoothies again\": /z/ links into the schwa, \"smoothie-za-gain.\"",
+            "\"never\": rhotic final /ɚ/."
           ],
-          "intonationAndChunking": "I'M NEV-er MAK-ing SMOOTH-ies a-GAIN ↘ — a firm, final fall on “again.”",
-          "keyDifference": "Careful and fluent delivery match closely; the sentence’s power is in its even, sworn-oath rhythm rather than in reductions."
+          "intonationAndChunking": "I'm NEVer making SMOOTHies aGAIN ↘ — one group; strong stress on \"never\" (the focus), secondary on \"smoothies,\" falling on \"again.\"",
+          "keyDifference": "Careful speech says \"making\" with /ŋ/ and separates words; fluent speech says \"makin',\" links \"smoothies again,\" and pushes all the emphasis onto \"NEVer.\""
         },
-        "naturalSpeechIpa": "/aɪm ˈnɛvər ˈmeɪkɪŋ ˈsmuðiz əˈɡɛn/",
         "grammar": {
-          "structure": "A declarative clause with the present progressive used for a cancelled habit: I’m (subject + auxiliary) + never (adverb) + making smoothies (verb phrase) + again (adverb).",
+          "structure": "Main clause: subject + contracted auxiliary (I'm) + negative adverb (never) + present participle (making) + object (smoothies) + adverb (again).",
           "points": [
             {
-              "label": "Never between auxiliary and main verb",
-              "excerpt": "never making",
-              "explanation": "Frequency and negation adverbs sit between the auxiliary and the main verb in English: “I’m never making,” “she’s always complaining.” Placing “never” before “I’m” would change the structure entirely."
+              "label": "Present progressive for a future decision",
+              "excerpt": "I'm never making",
+              "explanation": "The present progressive here expresses a firm decision about the future; it sounds more emphatic and personal than \"I will never make.\""
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright indoor daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman holds a blender jar of red smoothie at arm’s length, glaring at it, vowing never to make one again, splattered kitchen behind her."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a woman in a smoothie-stained white shirt shoving a blender away from her across a messy pink-splattered counter, arms raised in surrender, natural kitchen daylight; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪm ˈnɛvɚ ˈmeɪkɪn ˈsmuðiz əˈɡɛn/"
       }
     },
     {
       "id": "08",
       "text": "I guess the kitchen belongs to the strawberries now.",
       "speaker": "Betty",
-      "ipa": "/aɪ ɡɛs ðə ˈkɪtʃən bɪˈlɔŋz tə ðə ˈstrɔˌbɛriz naʊ/",
+      "ipa": "/aɪ ˈɡɛs ðə ˈkɪtʃɪn bəˈlɔŋz tə ðə ˈstrɑˌbɛriz ˈnaʊ/",
       "image": "rednote/betty-ep62/08.webp",
       "sourcePanels": [
         10
       ],
       "focus": "belongs to",
       "analysis": {
-        "translation": "我看，这厨房现在归草莓了。",
+        "translation": "看来这厨房现在归草莓了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a resigned joke in perfect American form: “I guess” softens the surrender, and “belongs to” hands ownership of the room to the strawberries whose smoothie covers it. Personifying the mess as the new owner is a standard American humor move for accepting defeat.",
+          "status": "shared",
+          "explanation": "Yes — natural and playful in any variety; \"I guess\" is a very American-sounding hedge, but the whole line is not uniquely American.",
           "evidence": [
-            "“I guess” is the American softener for a conclusion the speaker accepts reluctantly (British English leans to “I suppose”).",
-            "“Belong to” is the ordinary ownership verb; giving the kitchen to the strawberries is personification for comic effect."
+            "\"I guess\" introduces a resigned conclusion, extremely common in American speech.",
+            "\"belongs to\" is the normal verb for ownership; using it for strawberries is humorous personification.",
+            "\"now\" at the end signals the change of ownership."
           ]
         },
         "terms": [
           {
-            "term": "belong to",
-            "chinese": "属于",
-            "ipa": "/bɪˈlɔŋ tu/",
-            "originalMeaning": "To be the property of, or to be a rightful part of a place or group. Here it is a joke transfer of ownership: the strawberries have taken over the kitchen so completely that it is theirs now.",
-            "synonyms": [
-              "be owned by",
-              "be the property of"
-            ],
-            "antonyms": [
-              "be free of",
-              "be rid of"
-            ],
-            "examples": [
-              "This umbrella belongs to the office, not to me.",
-              "The stray cat decided the porch belongs to her now."
-            ],
-            "historicalEvolution": "From Old English gelang “at hand, together with” — belonging started as “going along with” before it meant ownership."
-          },
-          {
             "term": "I guess",
-            "chinese": "我看；我估计（认命式）",
-            "ipa": "/aɪ ɡɛs/",
-            "originalMeaning": "A hedge that presents a conclusion the speaker has been pushed into: not a calculation (“I estimate”) but an acceptance (“looks like it”). In American English it is the default resignation marker.",
+            "chinese": "看来；我想",
+            "ipa": "/aɪ ˈɡɛs/",
+            "originalMeaning": "A hedge that introduces a tentative or resigned conclusion; here she resigns herself to the absurd situation.",
             "synonyms": [
               "I suppose",
-              "looks like"
+              "looks like",
+              "apparently"
             ],
             "antonyms": [
-              "I know for sure",
-              "I guarantee"
+              "I'm sure",
+              "definitely"
             ],
             "examples": [
-              "I guess we’re walking home, then.",
-              "I guess the meeting is cancelled."
+              "I guess we'll have to take the bus.",
+              "It's raining, so I guess the picnic is off."
             ],
-            "historicalEvolution": "“Guess” comes from Old Norse geta, “to get, to conjecture”; the American hedging use of “I guess” was noted as a national mannerism as early as the 19th century."
+            "historicalEvolution": "\"Guess\" comes from Middle English, probably of Scandinavian origin; \"I guess\" meaning \"I suppose\" was once regional British and became a stereotypically American usage by the 19th century."
+          },
+          {
+            "term": "belong to",
+            "chinese": "属于；归……所有",
+            "ipa": "/bɪˈlɔŋ tu/",
+            "originalMeaning": "To be the property of someone; here it jokingly treats the strawberries as having taken over the kitchen.",
+            "synonyms": [
+              "be owned by",
+              "be taken over by"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Does this jacket belong to you?",
+              "The house used to belong to my grandparents."
+            ],
+            "historicalEvolution": "Middle English \"belongen,\" from an intensifying \"be-\" and \"longen\" (to pertain); the ownership sense is recorded from the 14th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ ɡɛs ðə ˈkɪtʃən bɪˈlɔŋz tu ðə ˈstrɔˌbɛriz naʊ/",
-          "fastIpa": "/aɪ ɡɛs ðə ˈkɪtʃən bɪˈlɔŋz tə ðə ˈstrɔˌbɛriz naʊ/",
-          "carefulSpeakerGuide": "I GUESS / the KITCH-en be-LONGS to the STRAW-ber-ries NOW",
+          "slowIpa": "/aɪ ˈɡɛs ðə ˈkɪtʃən bɪˈlɔŋz tu ðə ˈstrɔˌbɛriz ˈnaʊ/",
+          "fastIpa": "/aɪ ˈɡɛs ðə ˈkɪtʃɪn bəˈlɔŋz tə ðə ˈstrɑˌbɛriz ˈnaʊ/",
+          "carefulSpeakerGuide": "i GUESS / the KITCH-en be-LONGS to the STRAW-ber-ries / NOW",
           "fastSpeechFeatures": [
-            "“To” reduces to /tə/ in the fluent run; the joke’s timing depends on the pause before “now.”"
+            "\"to the\": \"to\" weakens to /tə/.",
+            "\"belongs\": first syllable reduces to /bə/.",
+            "\"guess the\": /s/ runs straight into /ð/ with no pause.",
+            "\"strawberries\": many Americans say /ˈstrɑˌbɛriz/ with the cot–caught merger."
           ],
-          "intonationAndChunking": "I GUESS the KITCH-en be-LONGS to the STRAW-ber-ries NOW ↘ — a slow, wry fall, with “now” as the surrender flag.",
-          "keyDifference": "Careful delivery pronounces “belongs to” fully; fluent delivery shrinks “to” and lets the absurd new owners, “the strawberries,” carry the stress."
+          "intonationAndChunking": "I GUESS ↘ / the kitchen belongs to the STRAWberries NOW ↘ — two groups; resigned fall on \"guess,\" focus on \"strawberries,\" final drop on \"now.\"",
+          "keyDifference": "Carefully \"to\" and \"belongs\" keep full vowels; fluently they shrink to /tə/ and /bə/, and \"strawberries\" carries the punch."
         },
-        "naturalSpeechIpa": "/aɪ ɡɛs ðə ˈkɪtʃən bɪˈlɔŋz tə ðə ˈstrɔˌbɛriz naʊ/",
         "grammar": {
-          "structure": "A declarative clause with a hedging parenthetical opener: I guess + clause (the kitchen belongs to the strawberries now).",
+          "structure": "Hedging main clause (I guess) + object clause with zero \"that\": subject (the kitchen) + verb (belongs) + prepositional phrase (to the strawberries) + adverb (now).",
           "points": [
             {
-              "label": "Belong to + new owner",
-              "excerpt": "belongs to the strawberries",
-              "explanation": "“Belong” takes no progressive form in this sense (it is a stative verb: not “is belonging”), and the of-transfer is completed by “to” plus the new owner — here a joke owner, which the grammar treats exactly like a real one."
+              "label": "Hedge with zero-that clause",
+              "excerpt": "I guess the kitchen",
+              "explanation": "\"I guess\" takes a clause without \"that\"; it softens the statement into a resigned conclusion."
+            },
+            {
+              "label": "Simple present for a state",
+              "excerpt": "belongs to",
+              "explanation": "\"Belong\" is a stative verb, so it uses the simple present, not \"is belonging.\""
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright indoor daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman with a clean face surveys her kitchen, every surface speckled with red strawberry smoothie, and shrugs in wry surrender."
+        "imagePrompt": "Photorealistic 16:9 photo, wide shot of a small kitchen splattered pink from ceiling to floor with strawberry smoothie, a few whole strawberries on the counter, a resigned woman in a stained white shirt leaning in the doorway, natural daylight; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈɡɛs ðə ˈkɪtʃɪn bəˈlɔŋz tə ðə ˈstrɑˌbɛriz ˈnaʊ/"
       }
     },
     {
       "id": "09",
       "text": "I'm out.",
       "speaker": "Betty",
-      "ipa": "/aɪm aʊt/",
+      "ipa": "/aɪˈmaʊt̚/",
       "image": "rednote/betty-ep62/09.webp",
       "sourcePanels": [
         11
       ],
       "focus": "I'm out",
       "analysis": {
-        "translation": "我不管了，我撤了。",
+        "translation": "我撤了。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — “I’m out” is American slang for quitting the situation: I withdraw, I’m done, count me out. The video’s Chinese gloss 我出局了 misreads it as being eliminated from a game; here it is a voluntary exit — she gives up on the kitchen and walks away. The same line closed EP.59 with the same gloss problem.",
+          "explanation": "Yes — \"I'm out\" is natural casual American slang for \"I'm leaving\" or \"I quit this,\" used when walking away from a situation.",
           "evidence": [
-            "“I’m out” as voluntary withdrawal is standard American slang (“This deal is a mess — I’m out”).",
-            "Elimination would need a different frame (“I’m out of the game” in a contest context, or “you’re out” from a referee)."
+            "\"I'm out\" meaning \"I'm leaving / I'm done\" is strongly associated with American casual speech.",
+            "It can also mean \"I'm not participating,\" as in poker or a group plan."
           ]
         },
         "terms": [
           {
             "term": "I'm out",
-            "chinese": "我不管了；我撤了；算我退出",
-            "ipa": "/aɪm aʊt/",
-            "originalMeaning": "A declaration of withdrawal: the speaker removes herself from the situation, the task, or the argument. It says nothing about being eliminated — the leaving is her own decision, which is what makes it a good exit line.",
+            "chinese": "我撤了；我不干了",
+            "ipa": "/aɪm ˈaʊt/",
+            "originalMeaning": "Slang for \"I'm leaving\" or \"I'm done with this\"; here she gives up on the mess and walks out.",
             "synonyms": [
-              "I’m done",
-              "count me out",
-              "I quit (stronger)"
+              "I'm done",
+              "I'm outta here",
+              "I quit"
             ],
             "antonyms": [
-              "I’m in",
+              "I'm in",
               "count me in"
             ],
             "examples": [
-              "Two hours of this meeting and no decision — I’m out.",
-              "You want to clean the garage in this heat? I’m out."
+              "It's midnight and I have work tomorrow, so I'm out.",
+              "If we're paying fifty bucks for parking, I'm out."
             ],
-            "historicalEvolution": "Built on the sports sense of “out” (retired from play) but flipped: in the slang use, the speaker calls her own exit, a shift popularized in late 20th-century American speech and TV."
+            "historicalEvolution": "Extends \"out\" meaning not participating, as in games and poker; the casual \"I'm out\" for leaving became widespread in American speech in the late 20th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm aʊt/",
-          "fastIpa": "/aɪm aʊt/",
-          "carefulSpeakerGuide": "I'M OUT",
+          "slowIpa": "/aɪm ˈaʊt/",
+          "fastIpa": "/aɪˈmaʊt̚/",
+          "carefulSpeakerGuide": "i'm OUT",
           "fastSpeechFeatures": [
-            "Two beats, no reduction — the brevity is the statement."
+            "\"I'm out\": /m/ links to the vowel, \"ai-mout.\"",
+            "\"out\": final /t/ unreleased."
           ],
-          "intonationAndChunking": "I'M OUT ↘ — a single flat fall, then she turns and leaves; the period is in the tone.",
-          "keyDifference": "Careful and fluent delivery are identical; exit lines work by being short, not by being reduced."
+          "intonationAndChunking": "I'm OUT ↘ — one group; a decisive fall on \"out.\"",
+          "keyDifference": "Carefully the words are separate; fluently /m/ carries into \"out,\" which ends in a held /t/, making it short and final."
         },
-        "naturalSpeechIpa": "/aɪm aʊt/",
         "grammar": {
-          "structure": "A minimal declarative clause: subject (I) + contracted copula (’m) + particle complement (out). The situation supplies everything else.",
+          "structure": "Main clause: subject + contracted copula (I'm) + adverb used as predicate (out).",
           "points": [
             {
-              "label": "Out as complement",
+              "label": "Adverb as predicate",
               "excerpt": "I'm out",
-              "explanation": "“Out” here is not a preposition but a predicative particle meaning “no longer participating.” The same frame gives “I’m in” (participating) and “we’re out of time” (a different, possessive pattern)."
+              "explanation": "\"Out\" after \"be\" works like an adjective meaning \"leaving\" or \"no longer taking part\"; context decides which."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, bright indoor daylight, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a woman turns her back on a smoothie-splattered kitchen and walks out of frame, hands raised in surrender."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a woman in a smoothie-splattered white shirt walking out of a pink-splattered kitchen, tossing a dish towel over her shoulder without looking back, natural daylight; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪˈmaʊt̚/"
       }
     }
   ]

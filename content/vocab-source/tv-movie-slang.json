@@ -12,11 +12,11 @@
       "id": "01",
       "word": "spoiler",
       "chinese": "剧透",
-      "ipa": "ˈspɔɪlər",
+      "ipa": "/ˈspɔɪlɚ/",
       "image": "vocab/tv-movie-slang/01.webp",
       "analysis": {
-        "sense": "影视、书籍语境：提前泄露关键剧情或结局的信息；也可指泄露的人",
-        "definition": "Information about a plot twist or the ending of a story that is revealed before someone has seen or read the work, ruining the surprise; also, the person who reveals it.",
+        "sense": "noun: information that reveals a story's plot twist or ending in advance",
+        "definition": "A piece of information that gives away an important plot development or the ending of a show, movie, book or game before someone has seen it.",
         "forms": [
           "spoilers"
         ],
@@ -24,555 +24,471 @@
           {
             "word": "spoil",
             "pos": "verb",
-            "chinese": "毁掉；使变质"
+            "chinese": "剧透；破坏"
           },
           {
-            "word": "spoiled",
+            "word": "spoiler alert",
+            "pos": "phrase",
+            "chinese": "剧透预警"
+          },
+          {
+            "word": "spoiler-free",
             "pos": "adjective",
-            "chinese": "被宠坏的；变质的"
-          },
-          {
-            "word": "spoils",
-            "pos": "noun",
-            "chinese": "战利品；赃物"
+            "chinese": "无剧透的"
           }
         ],
-        "synonyms": [
-          "giveaway"
-        ],
-        "antonyms": [
-          "teaser"
-        ],
+        "synonyms": [],
+        "antonyms": [],
         "confusables": [
-          "spoiled（食物变质／孩子被宠坏）",
-          "spoiler（汽车尾翼，同形异义）"
+          "teaser — a short preview meant to build interest, not reveal the ending",
+          "trailer — an official preview of a movie, which may hint at but shouldn't spoil the plot",
+          "spoiler (politics or cars) — a candidate who splits the vote, or a wing on the back of a car"
         ],
         "examples": [
-          "Do not tell me who dies in the finale — I hate spoilers.",
-          "That review is full of spoilers, so read it after you finish the season."
+          "No spoilers, please — I'm only on episode three!",
+          "Someone posted a huge spoiler in the group chat and now I know who dies."
         ],
-        "history": "spoiler 由 spoil（毁坏、使变质，源自古法语 espoillier、拉丁语 spoliare『剥夺、抢掠』）加 -er 构成；『提前泄露剧情、毁掉惊喜』这一义项在 20 世纪后期的美国影迷文化中定型，互联网时代又催生了固定警告语 spoiler alert。",
+        "history": "From the verb spoil, 'to ruin,' which goes back through Old French to Latin spoliare, 'to strip, plunder.' A 1971 National Lampoon piece titled 'Spoilers,' which gave away famous endings, is often cited as an early use, and online fan forums in the 1980s and 90s made 'spoiler warning' and later 'spoiler alert' standard.",
         "register": {
           "level": "日常口语",
-          "explanation": "影迷吐槽和社交媒体的高频词，评论区随处可见；正式影评里也会用，但通常先打一句 spoiler alert 提醒读者。"
+          "explanation": "Extremely common in conversation and online, used by everyone who watches shows or movies."
         },
         "americanEnglish": {
-          "status": "american",
-          "explanation": "spoiler 的『剧透』义和 spoiler alert 的用法由美国影视评论与网络文化推广，如今全球通用；它同时也是美式汽车用语里的『尾翼』。",
+          "status": "shared",
+          "explanation": "Yes — Americans say spoiler, and the verb 'spoil' is just as common: 'Don't spoil it for me.'",
           "evidence": [
-            "“Spoiler alert!” 是美式播客和评论里提醒剧透的标准开场白",
-            "美式英语里 spoiler 还有汽车『尾翼』义，与剧透义靠语境区分"
+            "'Spoiler alert' is so common it's used jokingly about real life: 'Spoiler alert: I didn't get the job.'",
+            "Reddit and review sites mark 'spoilers' and offer 'spoiler-free' reviews.",
+            "Using 'spoiler' for the person who reveals the plot is uncommon; Americans say 'Don't spoil it' or call the person a 'spoiler' only jokingly."
           ]
         },
-        "mnemonic": "spoil 就是『弄坏』：剧透 = 把结局提前弄坏，惊喜被 spoil 掉了。",
+        "mnemonic": "A spoiler spoils the story, like milk that spoils: once the ending is out, the fresh surprise has gone bad.",
         "pronunciation": {
-          "slowIpa": "s p ɔɪ l ər",
-          "fastIpa": "ˈspɔɪlər",
-          "notes": "重音在第一音节；ɔɪ 是双元音，要滑过去，不要读成单音节的『斯波勒』。"
+          "slowIpa": "/ˈspɔɪ.lɚ/",
+          "fastIpa": "/ˈspɔɪlɚ/",
+          "notes": "Stress the first syllable: SPOY-ler. The 'oi' is a glide from 'aw' to 'ee,' as in 'boy.' The p after s isn't puffed. End with an American r-colored 'er.'"
         },
-        "usageNotes": "常用搭配：spoiler alert（剧透警告）、spoiler-free（无剧透的）、full of spoilers。动词说法是 spoil the ending 或 give away the ending。它既可指剧透信息本身，也可指剧透的那个人。",
-        "imagePrompt": "A smug man grinning while holding up an open book showing its final page, two horrified friends covering their ears beside him, cozy living room, warm cinematic light, photorealistic, no readable text"
+        "usageNotes": "Countable: 'a spoiler,' 'major spoilers.' Common phrases: no spoilers, spoiler alert, spoiler warning, spoiler-free review, spoil the ending (for someone), avoid spoilers.",
+        "imagePrompt": "Photorealistic photo of a young woman on a couch covering her ears and squeezing her eyes shut while a friend beside her excitedly talks and points at a TV screen, cozy living room at night"
       }
     },
     {
       "id": "02",
       "word": "Easter egg",
       "chinese": "彩蛋",
-      "ipa": "ˈistər ˌɛɡ",
+      "ipa": "/ˈistɚ ˌɛɡ/",
       "image": "vocab/tv-movie-slang/02.webp",
       "analysis": {
-        "sense": "影视、游戏、软件中被创作者藏起来、等观众自己发现的隐藏内容或致敬细节",
-        "definition": "A hidden message, joke, reference or feature deliberately planted inside a film, game or program for the audience to discover.",
+        "sense": "noun: a hidden joke, reference or feature planted in a movie, show, game or software",
+        "definition": "A hidden joke, message, reference or feature deliberately placed in a movie, show, video game or piece of software for fans to discover.",
         "forms": [
-          "Easter eggs",
-          "Easter egg hunt"
+          "Easter eggs"
         ],
-        "wordFamily": [
-          {
-            "word": "Easter",
-            "pos": "noun",
-            "chinese": "复活节"
-          },
-          {
-            "word": "egg hunt",
-            "pos": "noun",
-            "chinese": "（复活节）寻蛋游戏"
-          }
-        ],
+        "wordFamily": [],
         "synonyms": [
-          "hidden feature",
-          "in-joke"
+          "hidden reference",
+          "nod"
         ],
         "antonyms": [],
         "confusables": [
-          "post-credits scene（片尾彩蛋，专指片尾片段）",
-          "cameo（名人客串，常被误称为彩蛋）"
+          "post-credits scene — an extra scene after the credits; Chinese calls it by the same word as Easter egg, but in English it's a separate term",
+          "callback — a deliberate reference to an earlier moment in the same work, often not hidden",
+          "cameo — a brief appearance by a famous person, which can be an Easter egg but usually isn't hidden"
         ],
         "examples": [
-          "The movie hides an Easter egg for comic book fans in the background of the café scene.",
-          "Fans spent weeks hunting for Easter eggs in the new game."
+          "There's an Easter egg in the background of that scene that ties back to the first movie.",
+          "Fans spent weeks finding all the Easter eggs Taylor Swift hid in the music video."
         ],
-        "history": "该词在媒体语境中的用法约在 1980 年由 Atari 软件开发主管 Steve Wright 提出：程序员 Warren Robinett 因公司不给署名，在游戏《Adventure》里偷偷藏了一间写着自己名字的密室；Wright 把这种等人来发现的隐藏惊喜比作复活节寻蛋游戏，Easter egg 由此得名。",
+        "history": "Named after the children's Easter egg hunt, where decorated eggs are hidden for kids to find. The modern sense comes from the Atari game Adventure (1980), where designer Warren Robinett secretly hid his name; Atari called such hidden surprises Easter eggs. The term spread from games to software, movies and TV.",
         "register": {
           "level": "日常口语",
-          "explanation": "影迷、游戏玩家和科技圈的日常词，科技媒体标题里也高频出现，不算俚语，但离不开粉丝文化语境。"
+          "explanation": "Very common among fans, reviewers and gamers; widely understood by general audiences too."
         },
         "americanEnglish": {
           "status": "american",
-          "explanation": "词源就是 1980 年美国 Atari 公司的典故，由美国游戏文化输出到全世界，英美用法一致但源头在美国。",
+          "explanation": "Yes — Americans use Easter egg for hidden references, but note: the scene after the credits is a 'post-credits scene' or 'end-credits scene,' not an Easter egg.",
           "evidence": [
-            "词源即美国 Atari 公司 1980 年 Warren Robinett 藏署名密室的事件",
-            "美式科技媒体把软件里的隐藏功能统称 Easter eggs"
+            "Entertainment sites run '15 Easter Eggs You Missed' articles after every Marvel or Pixar release.",
+            "Google famously hides Easter eggs in its search results and games.",
+            "The Chinese word for Easter egg also covers post-credits scenes, but American English calls those 'post-credits' or 'stinger' scenes."
           ]
         },
-        "mnemonic": "复活节大人把彩蛋藏起来让孩子找——片方把细节藏进画面，等你来找。",
+        "mnemonic": "Picture an Easter egg hunt: the creators hide eggs in their work, and fans hunt for them.",
         "pronunciation": {
-          "slowIpa": "iː s t ər ɛ ɡ",
-          "fastIpa": "ˈistər ˌɛɡ",
-          "notes": "Easter 的 ea 读长音 iː；egg 的 e 是短音 ɛ，不要读成『艾格』。"
+          "slowIpa": "/ˈis.tɚ ˈɛɡ/",
+          "fastIpa": "/ˈistɚ ˌɛɡ/",
+          "notes": "Stress 'Easter' more: EE-ster egg. 'Easter' has a long 'ee' and an American r-colored ending. 'Egg' has the short 'e' of 'bed,' and the final g is voiced, not 'k.' Capitalize Easter."
         },
-        "usageNotes": "中文『彩蛋』常特指片尾片段，英语里那个概念更准确的说法是 post-credits scene 或 stinger；Easter egg 的范围更广，指一切藏起来的细节、致敬和隐藏功能。",
-        "imagePrompt": "A giant glowing film reel in a dark cinema with tiny hidden spaceships and props tucked around it waiting to be spotted, playful cinematic lighting, photorealistic, no readable text"
+        "usageNotes": "Countable: 'an Easter egg,' 'tons of Easter eggs.' Common phrases: hide an Easter egg, spot/find an Easter egg, packed with Easter eggs, an Easter egg for fans.",
+        "imagePrompt": "Photorealistic photo of a group of friends gathered close around a laptop on a coffee table, one pointing excitedly at a paused movie scene, surprised delighted faces, warm evening lamp light"
       }
     },
     {
       "id": "03",
       "word": "spin-off",
-      "chinese": "番外篇",
-      "ipa": "ˈspɪn ˌɔf",
+      "chinese": "衍生剧；衍生作品",
+      "ipa": "/ˈspɪnˌɔf/",
       "image": "vocab/tv-movie-slang/03.webp",
       "analysis": {
-        "sense": "以原作中的角色或世界为基础衍生出的独立作品",
-        "definition": "A new book, TV show or product developed from an existing one, usually built around a character or element taken from the original.",
+        "sense": "noun: a new show, film or work built from a character or element of an existing one",
+        "definition": "A new TV show, movie, book or game developed from an existing one, usually focusing on a supporting character or part of its world.",
         "forms": [
           "spin-offs",
-          "spin off (verb)"
+          "spinoff"
         ],
         "wordFamily": [
           {
-            "word": "spin",
+            "word": "spin off",
             "pos": "verb",
-            "chinese": "旋转；纺（纱）"
+            "chinese": "衍生出；派生出"
           }
         ],
         "synonyms": [
-          "offshoot"
+          "spinoff"
         ],
-        "antonyms": [
-          "original series"
-        ],
+        "antonyms": [],
         "confusables": [
-          "sequel（续集：同一故事往下讲）",
-          "prequel（前传：同一故事往前讲）",
-          "reboot（重启：推翻重来）"
+          "sequel — continues the original story; a spin-off follows a different focus",
+          "reboot — retells the same story from the start, often with a new cast",
+          "side story — a smaller extra tale told inside the same series, not a separate show"
         ],
         "examples": [
-          "Better Call Saul started as a spin-off of Breaking Bad and became a classic in its own right.",
-          "The network has ordered a spin-off set in the same universe, following a younger version of the detective."
+          "Better Call Saul is honestly one of the best spin-offs ever made.",
+          "They're making a spin-off about the villain, which nobody really asked for."
         ],
-        "history": "spin off 本是『旋转甩出』的短语动词，20 世纪中叶先在美国商业语境里指公司把一个部门拆分出去独立运营（corporate spin-off），1970 年代起被借用到电视行业，指从热播剧里『拆』出一个角色另开一部剧。",
+        "history": "From the phrasal verb spin off, 'to throw off by spinning.' By the mid-20th century it meant a by-product or a company split off from a larger one, and it was then applied to TV shows built from other shows.",
         "register": {
           "level": "中性",
-          "explanation": "娱乐行业报道和日常聊天都通用，新闻标题里高频出现，不带口语随意感。"
+          "explanation": "Standard in everyday talk, entertainment news and business; not slang."
         },
         "americanEnglish": {
           "status": "shared",
-          "explanation": "源自美国商业与电视行业用语，如今英美通用、无拼写差异；作名词和定语时通常带连字符。",
+          "explanation": "Yes — Americans say spin-off, often spelled 'spinoff' in US news writing.",
           "evidence": [
-            "美式商业新闻里的 corporate spin-off 与影视 spin-off 同源",
-            "英式英语同样写作 spin-off，无地区变体"
+            "US entertainment news says things like 'a Game of Thrones spinoff.'",
+            "Frasier, a spin-off of Cheers, and Better Call Saul from Breaking Bad are classic American examples.",
+            "'Spin off' is also used in business: 'The company spun off its cloud division.'"
           ]
         },
-        "mnemonic": "spin 是转：像陀螺转着甩出一颗小陀螺——从本篇里甩出一个角色，单开一部。",
+        "mnemonic": "Picture a spinning top throwing off a smaller top: a spin-off is a new show that spins off from the original.",
         "pronunciation": {
-          "slowIpa": "s p ɪ n ɔ f",
-          "fastIpa": "ˈspɪn ˌɔf",
-          "notes": "重音在 spin 上；off 弱读，不要读成两个重音的『斯品-奥夫』。"
+          "slowIpa": "/ˈspɪn.ˌɔf/",
+          "fastIpa": "/ˈspɪnˌɔf/",
+          "notes": "Stress the first part: SPIN-off. The i is short, as in 'sit.' 'Off' is 'awf' (many Americans say 'ahf'). Link the n smoothly into 'off.'"
         },
-        "usageNotes": "与 sequel 的分工：spin-off 是横向展开（换主角、换视角、同一世界），sequel 是纵向继续（同一故事接着讲）。名词、定语都带连字符：a spin-off series。",
-        "imagePrompt": "Three sharply dressed detectives standing on a rainy city street in front of an old office building, one of them stepping away toward his own story, cinematic television still, photorealistic, no readable text"
+        "usageNotes": "Countable: 'a spin-off,' 'a spin-off series.' Common phrases: a spin-off of/from, a spin-off series, get a spin-off, prequel spin-off. As a verb it's two words: 'The show was spun off from Cheers.'",
+        "imagePrompt": "Photorealistic photo of a streaming service home screen on a living room TV showing a row of series thumbnails, a person holding a remote on a couch in the foreground, evening ambient light"
       }
     },
     {
       "id": "04",
       "word": "prequel",
       "chinese": "前传",
-      "ipa": "ˈprikwəl",
+      "ipa": "/ˈprikwəl/",
       "image": "vocab/tv-movie-slang/04.webp",
       "analysis": {
-        "sense": "推出时间在原作之后、但故事时间在原作之前的作品",
-        "definition": "A film, book or show that is made after an earlier work but tells the story of what happened before it.",
+        "sense": "noun: a work made later that tells events before the original story",
+        "definition": "A movie, book or show made after an existing work but set earlier, telling what happened before the original story.",
         "forms": [
-          "prequels",
-          "prequel trilogy"
+          "prequels"
         ],
-        "wordFamily": [
-          {
-            "word": "sequel",
-            "pos": "noun",
-            "chinese": "续集"
-          },
-          {
-            "word": "trilogy",
-            "pos": "noun",
-            "chinese": "三部曲"
-          },
-          {
-            "word": "origin story",
-            "pos": "noun",
-            "chinese": "起源故事"
-          }
-        ],
-        "synonyms": [
-          "origin story"
-        ],
+        "wordFamily": [],
+        "synonyms": [],
         "antonyms": [
           "sequel"
         ],
         "confusables": [
-          "sequel（续集）",
-          "spin-off（番外篇）",
-          "prologue（序章：同一部作品内部的开场部分）"
+          "sequel — continues the story after the original",
+          "origin story — tells how a hero or villain began; often, but not always, a prequel",
+          "flashback — a scene inside a work that jumps back in time, not a separate work"
         ],
         "examples": [
-          "The studio announced a prequel about the villain's younger years.",
-          "Fans still argue about whether the prequel trilogy lived up to the original films."
+          "The prequel finally explains how the villain lost his hand.",
+          "I liked the prequel, but it kind of ruined the mystery of the original."
         ],
-        "history": "prequel 是 20 世纪的英语新造词，由前缀 pre-（在前，源自拉丁语 prae）加 sequel 拼合而成。牛津词典记录的最早用例是 1922 年《出版人周刊》；1958 年科幻编辑 Anthony Boucher 用它讨论一部补叙前事的小说后逐渐流行，1970 年代进入大众语汇。",
+        "history": "A blend of pre- ('before') and sequel, first recorded in the late 1950s. It became widely familiar with the Star Wars prequel trilogy (1999–2005), and is now standard in film and TV talk.",
         "register": {
           "level": "中性",
-          "explanation": "影视报道和粉丝讨论的标准词，正式与口语场合都自然。"
+          "explanation": "Standard in everyday speech and entertainment journalism."
         },
         "americanEnglish": {
           "status": "shared",
-          "explanation": "英美通用，构词和拼写完全一致，好莱坞与英国媒体都用它指『后出而事前』的作品。",
+          "explanation": "Yes — Americans say prequel, and Hollywood uses it constantly in marketing and press.",
           "evidence": [
-            "英美报道都说 the Star Wars prequel trilogy",
-            "pre- + sequel 的构词在英美无任何变体"
+            "The 'Star Wars prequels' is the usual American name for Episodes I–III.",
+            "US entertainment headlines like 'House of the Dragon, the Game of Thrones prequel' use it routinely.",
+            "It's in all major American dictionaries as a standard word."
           ]
         },
-        "mnemonic": "把 sequel 的头换成 pre-（之前）：sequel 往后讲，prequel 往前讲。",
+        "mnemonic": "Built from its parts: pre- ('before') + sequel. A sequel comes after; a prequel comes before.",
         "pronunciation": {
-          "slowIpa": "p r iː k w ə l",
-          "fastIpa": "ˈprikwəl",
-          "notes": "读作 PREE-kwəl，只有两个音节；qu 读 kw，不要按拼写拖成三个音节。"
+          "slowIpa": "/ˈpri.kwəl/",
+          "fastIpa": "/ˈprikwəl/",
+          "notes": "Stress the first syllable: PREE-kwul. 'Qu' is 'kw.' The second syllable is a weak 'kwul' with a dark l; don't say 'kwell.'"
         },
-        "usageNotes": "prequel 的关键是『后出而事前』：发布在原作之后、故事发生在原作之前。同一部作品内部的前置章节叫 prologue，不要和 prequel 混用。",
-        "imagePrompt": "A young man in a vintage 1920s suit standing thoughtfully in old Paris with the Eiffel Tower behind him, golden nostalgic light, cinematic film still, photorealistic, no readable text"
+        "usageNotes": "Countable: 'a prequel to the original.' Common phrases: a prequel to, prequel series, prequel trilogy, set as a prequel.",
+        "imagePrompt": "Photorealistic photo of a movie theater lobby with large posters on the wall, two friends holding popcorn looking up at the posters, evening, warm cinema lighting"
       }
     },
     {
       "id": "05",
       "word": "sequel",
-      "chinese": "续集",
-      "ipa": "ˈsikwəl",
+      "chinese": "续集；续篇",
+      "ipa": "/ˈsikwəl/",
       "image": "vocab/tv-movie-slang/05.webp",
       "analysis": {
-        "sense": "紧接原作故事、继续往下讲的后续作品",
-        "definition": "A film, book or show that continues the story of an earlier one.",
+        "sense": "noun: a later work that continues an earlier story",
+        "definition": "A movie, book, show or game that continues the story of an earlier one, usually with the same characters.",
         "forms": [
-          "sequels",
-          "a sequel to ..."
+          "sequels"
         ],
         "wordFamily": [
           {
             "word": "sequence",
             "pos": "noun",
-            "chinese": "顺序；连续镜头"
-          },
-          {
-            "word": "prequel",
-            "pos": "noun",
-            "chinese": "前传"
-          },
-          {
-            "word": "series",
-            "pos": "noun",
-            "chinese": "系列；剧集"
+            "chinese": "顺序；序列"
           }
         ],
         "synonyms": [
-          "follow-up",
-          "continuation"
+          "follow-up"
         ],
         "antonyms": [
-          "prequel",
-          "the original"
+          "prequel"
         ],
         "confusables": [
-          "prequel（前传）",
-          "episode（单集，不是续集）",
-          "season（季）"
+          "prequel — set before the original, not after",
+          "spin-off — builds a new story around a different character or part of the world",
+          "season — the next set of episodes of the same TV series, not called a sequel"
         ],
         "examples": [
-          "The sequel picks up ten years after the first film ended.",
-          "Everyone is waiting for the sequel to find out how that cliffhanger gets resolved."
+          "The sequel was so much better than the first movie, which almost never happens.",
+          "They left it on a cliffhanger, so there's definitely a sequel coming."
         ],
-        "history": "sequel 源自拉丁语 sequela（『随之而来的东西』，动词 sequi 意为『跟随』），中古英语时期进入英语，先指『结果、后续之事』，19 至 20 世纪起专指承接前作故事的续篇；后来的 prequel 等词都是照着它的模子造出来的。",
+        "history": "From Latin sequela, 'that which follows,' from sequi, 'to follow' — the root of 'sequence' and 'consequence.' In English it first meant a consequence or result, and from the 18th century a book continuing an earlier one.",
         "register": {
           "level": "中性",
-          "explanation": "行业标准词，新闻、评论、日常聊天都通用。"
+          "explanation": "Standard everyday word; also used figuratively for any follow-up event."
         },
         "americanEnglish": {
           "status": "shared",
-          "explanation": "英美完全通用，无拼写或用法差异，是好莱坞和英国影视报道共同的标准词。",
+          "explanation": "Yes — Americans say sequel for a movie or book that continues the story; for TV they say the next 'season' instead.",
           "evidence": [
-            "英美报道都用 the long-awaited sequel 这类搭配",
-            "无地区变体拼写"
+            "Hollywood numbers sequels: Toy Story 2, Toy Story 3.",
+            "US film press talks about 'sequel fatigue' and 'the sequel is never as good.'",
+            "It's used figuratively: 'a sequel to last year's protests.'"
           ]
         },
-        "mnemonic": "sequel 里藏着 sequence（顺序）：顺着原作的顺序往下接，就是续集。",
+        "mnemonic": "Sequel shares its root with 'sequence': Latin sequi, 'to follow.' A sequel is what follows next in the sequence.",
         "pronunciation": {
-          "slowIpa": "s iː k w ə l",
-          "fastIpa": "ˈsikwəl",
-          "notes": "和 prequel 只差第一个音节：SEE-kwəl 对 PREE-kwəl，别读混。"
+          "slowIpa": "/ˈsi.kwəl/",
+          "fastIpa": "/ˈsikwəl/",
+          "notes": "Stress the first syllable: SEE-kwul. Long 'ee,' then 'kw.' The ending is a weak 'kwul' with a dark l. Don't confuse with SQL, which some say 'sequel' too."
         },
-        "usageNotes": "常见搭配：a sequel to the hit film、the long-awaited sequel（期待已久的续集）。注意 sequel 指作品本身；电视剧的『下一集』是 episode，不叫 sequel。",
-        "imagePrompt": "Two versions of the same action hero standing back to back in a futuristic city, a sense of the story continuing, blockbuster movie atmosphere, photorealistic, no readable text"
+        "usageNotes": "Countable: 'a sequel to the first film.' Common phrases: a sequel to, the long-awaited sequel, sequels are never as good, set up a sequel, direct-to-video sequel.",
+        "imagePrompt": "Photorealistic photo of a stack of DVDs and Blu-ray cases of a numbered movie series on a shelf at home, a hand pulling out the second one, cozy living room with soft lamplight"
       }
     },
     {
       "id": "06",
       "word": "cliffhanger",
-      "chinese": "悬念结尾",
-      "ipa": "ˈklɪfˌhæŋər",
+      "chinese": "悬念结尾；吊胃口的结局",
+      "ipa": "/ˈklɪfˌhæŋɚ/",
       "image": "vocab/tv-movie-slang/06.webp",
       "analysis": {
-        "sense": "在最紧张处戛然而止、把结局悬置到下一集的结尾方式",
-        "definition": "An ending that leaves the audience in suspense at a moment of danger or a shocking revelation, so they have to wait for the next part to find out what happens.",
+        "sense": "noun: an episode or story ending at a moment of high suspense",
+        "definition": "An ending that stops at a moment of suspense or danger, leaving the outcome unresolved so the audience has to wait for the next part.",
         "forms": [
-          "cliffhangers",
-          "cliffhanger ending",
-          "end on a cliffhanger"
+          "cliffhangers"
         ],
         "wordFamily": [
           {
-            "word": "cliff",
-            "pos": "noun",
-            "chinese": "悬崖"
-          },
-          {
-            "word": "hang",
-            "pos": "verb",
-            "chinese": "悬挂；吊着"
-          },
-          {
-            "word": "suspense",
-            "pos": "noun",
-            "chinese": "悬念"
+            "word": "cliffhanging",
+            "pos": "adjective",
+            "chinese": "扣人心弦的；悬念迭起的"
           }
         ],
-        "synonyms": [
-          "suspenseful ending",
-          "nail-biter"
-        ],
-        "antonyms": [
-          "closure",
-          "resolution"
-        ],
+        "synonyms": [],
+        "antonyms": [],
         "confusables": [
-          "plot twist（剧情反转：是内容突变，不是结尾悬置）",
-          "suspense（悬念：泛指紧张感，不特指结尾）"
+          "plot twist — a surprising turn anywhere in a story; a cliffhanger is about leaving it unresolved at the end",
+          "open ending — leaves things unresolved for good, with no next part promised",
+          "nail-biter — a very tense close game or contest, often used for sports and elections"
         ],
         "examples": [
           "The season ended on a huge cliffhanger, and now we have to wait a whole year.",
-          "Every episode finishes with a cliffhanger, so you just keep binge-watching."
+          "The election was a real cliffhanger — they didn't call it until two in the morning."
         ],
-        "history": "cliffhanger 是 1930 年代的美国词（词典记录首见于 1936 年），来自早期电影连载片动不动让主角命悬一线的套路；它最著名的文学原型是哈代 1872–1873 年连载的小说《一双蓝眼睛》：男主角 Henry Knight 真被挂在悬崖边上，一章就此结束，读者苦等了一个月。",
+        "history": "From the 1930s, applied to film serials whose episodes ended with a character in peril, sometimes literally hanging from a cliff, to bring audiences back the next week. It later spread to TV season finales and to any tense situation with an uncertain outcome.",
         "register": {
           "level": "日常口语",
-          "explanation": "剧迷聊天的核心词，正式剧评里也常见，但仍带明显的口语和粉丝文化色彩。"
+          "explanation": "Common in everyday talk and media about shows, books, games and close contests."
         },
         "americanEnglish": {
-          "status": "american",
-          "explanation": "词本身就是美国连载电影文化造出来的，Dictionary.com 标注其为 Americanism；如今全球通用，但源头和最高频的使用都在美式剧评里。",
+          "status": "shared",
+          "explanation": "Yes — Americans say cliffhanger for suspenseful endings, and also for close games or elections.",
           "evidence": [
-            "Dictionary.com 将 cliffhanger 标为 Americanism，1930 年代源于美国电影连载片",
-            "美式剧评高频句式：The episode ends on a cliffhanger"
+            "US TV press writes about 'season finale cliffhangers,' like Dallas's 'Who shot J.R.?' in 1980.",
+            "Sports and election coverage call close contests 'cliffhangers.'",
+            "'End on a cliffhanger' is a standard phrase in book and TV reviews."
           ]
         },
-        "mnemonic": "字面就是『挂在悬崖上的人』：主角吊在崖边生死未卜，故事就停在这儿。",
+        "mnemonic": "Picture the hero literally hanging from a cliff as the episode cuts to black: you have to come back to see if they fall.",
         "pronunciation": {
-          "slowIpa": "k l ɪ f h æ ŋ ər",
-          "fastIpa": "ˈklɪfˌhæŋər",
-          "notes": "重音在第一音节 cliff；hanger 的 h 要发出来，ŋ 是后鼻音，不要读成 n。"
+          "slowIpa": "/ˈklɪf.ˌhæŋ.ɚ/",
+          "fastIpa": "/ˈklɪfˌhæŋɚ/",
+          "notes": "Stress the first part: CLIFF-hang-er. No vowel between k and l. 'Hang' has the 'a' of 'cat' plus 'ng' — no hard g sound after it. End with an American 'er.'"
         },
-        "usageNotes": "最常见的搭配是 end on / end with a cliffhanger。还可以引申形容结果悬而未决的比赛或选举：The election turned into a real cliffhanger.",
-        "imagePrompt": "A man dangling from the edge of a steep cliff gripping the rock with one hand above a deep valley, dramatic suspenseful light, cinematic, photorealistic, no readable text"
+        "usageNotes": "Countable: 'a cliffhanger.' Common phrases: end on a cliffhanger, leave someone on a cliffhanger, a cliffhanger ending, a season-finale cliffhanger, a real cliffhanger (close contest).",
+        "imagePrompt": "Photorealistic photo of a couple on a couch at night reacting in shock to a TV screen that has just gone dark, one with hands on head, the other with mouth open, dim living room lit by the TV"
       }
     },
     {
       "id": "07",
       "word": "jump the shark",
-      "chinese": "烂尾",
-      "ipa": "ˌdʒʌmp ðə ˈʃɑrk",
+      "chinese": "（剧集）开始走下坡路；剧情开始离谱",
+      "ipa": "/ˌdʒʌmp ðə ˈʃɑrk/",
       "image": "vocab/tv-movie-slang/07.webp",
       "analysis": {
-        "sense": "（剧集等）越拍越离谱、质量断崖式下滑的转折点；引申为任何事物由盛转衰的瞬间",
-        "definition": "The moment when a TV show — or anything once good — starts going downhill, usually because it introduces a desperate, absurd storyline to hold the audience's attention.",
+        "sense": "idiom: (of a TV show or anything popular) to pass its peak by resorting to an absurd gimmick",
+        "definition": "Of a TV series or anything once popular, to start declining in quality, usually marked by an absurd, desperate attempt to keep attention.",
         "forms": [
+          "jumps the shark",
           "jumped the shark",
-          "jumping the shark",
-          "a jump-the-shark moment"
+          "jumping the shark"
         ],
         "wordFamily": [
           {
-            "word": "shark",
+            "word": "shark-jumping",
             "pos": "noun",
-            "chinese": "鲨鱼"
-          },
-          {
-            "word": "gimmick",
-            "pos": "noun",
-            "chinese": "噱头；花招"
-          },
-          {
-            "word": "decline",
-            "pos": "noun",
-            "chinese": "下滑；衰落"
+            "chinese": "（剧集）走下坡路的转折点"
           }
         ],
         "synonyms": [
           "go downhill",
-          "run out of steam"
+          "lose the plot",
+          "go off the rails"
         ],
-        "antonyms": [
-          "hit its stride"
-        ],
+        "antonyms": [],
         "confusables": [
-          "jump ship（弃船；跳槽走人）",
-          "start strong, finish weak（高开低走：说整体走势，不指具体桥段）"
+          "ending — a show can jump the shark seasons before its ending; 'a bad ending' is a different complaint",
+          "nuke the fridge — a later movie version of the same idea, from an Indiana Jones scene; much less common",
+          "flop — a failure from the start, while jumping the shark means falling after success"
         ],
         "examples": [
-          "For me, the show jumped the shark when they brought a dead character back to life.",
-          "Once the sitcom added a talking baby, it had clearly jumped the shark."
+          "Honestly, the show jumped the shark when they brought the dead guy back as his own twin.",
+          "I think the franchise jumped the shark around movie five — it's all explosions now."
         ],
-        "history": "出自 1977 年 9 月 20 日播出的美剧《欢乐时光》（Happy Days）第五季：主角 Fonzie 穿着皮夹克滑水、跳过一头被圈住的鲨鱼，桥段离谱到成了该剧由盛转衰的象征。1985 年，电台人 Jon Hein 和室友 Sean Connolly 把这一幕造进了英语：jump the shark，专指作品开始走下坡路的那个瞬间。",
+        "history": "From a 1977 episode of the American sitcom Happy Days in which the character Fonzie water-skis over a shark — a stunt seen as a sign the show had run out of ideas. Jon Hein coined the phrase in the 1980s and popularized it with his website jumptheshark.com in 1997.",
         "register": {
           "level": "日常口语",
-          "explanation": "影迷吐槽和网络评论里的习语，带调侃味；主流媒体偶尔也用，但仍属俚语色彩，不进正式写作。"
+          "explanation": "Well known informal pop-culture idiom, now slightly dated but still used, especially by people over thirty."
         },
         "americanEnglish": {
           "status": "american",
-          "explanation": "典故出自美国情景喜剧，是地道的美式流行文化习语，Merriam-Webster 专门收录并注明其美国电视来源。",
+          "explanation": "Yes — it's an American idiom from American TV; it means 'started going downhill,' which is not the same as a show having a bad ending.",
           "evidence": [
-            "典故出自美国 ABC 情景喜剧 Happy Days（1977）",
-            "Merriam-Webster 收录 jump the shark 并注明源自该剧桥段"
+            "It comes from Happy Days, an American sitcom, and is widely recognized in the US.",
+            "Critics apply it beyond TV, to brands, bands and politicians: 'Has the iPhone jumped the shark?'",
+            "Younger Americans may say a show 'fell off' instead; 'jump the shark' can sound a little dated."
           ]
         },
-        "mnemonic": "想象 Fonzie 穿着皮衣滑水跳鲨鱼——剧情已经没招了，才需要这种噱头。",
+        "mnemonic": "Picture Fonzie in his leather jacket on water skis, flying over a shark: the moment a show tries a stunt that crazy, it's past its best.",
         "pronunciation": {
-          "slowIpa": "dʒ ʌ m p ð ə ʃ ɑ r k",
-          "fastIpa": "ˌdʒʌmp ðə ˈʃɑrk",
-          "notes": "三个词连读，the 弱读成 ðə；shark 的 ar 读 ɑr，美式发音里 r 不要吞掉。"
+          "slowIpa": "/ˈdʒʌmp ðə ˈʃɑrk/",
+          "fastIpa": "/ˌdʒʌmp ðə ˈʃɑrk/",
+          "notes": "Strongest stress on 'shark.' 'The' is weak, with a voiced 'th' (tongue between the teeth, not d or z). 'Shark' has the open 'ah' plus an American r. 'Jump' has the 'uh' of 'cup' with a light p."
         },
-        "usageNotes": "叙述已发生的衰落用过去式 jumped the shark。可以泛指任何事物由盛转衰——品牌、球队、节目都行；但它是吐槽用语，正式评论里慎用。",
-        "imagePrompt": "A variety-show performer in a shark costume leaping over a small pool on a stage while an audience watches in disbelief, retro television studio, photorealistic, no readable text"
+        "usageNotes": "Usually past tense: 'The show jumped the shark in season four.' Also as a noun: 'That was the shark-jumping moment.' Used for TV, film franchises, bands, brands and trends. Don't use it for a show that was bad from the start.",
+        "imagePrompt": "Photorealistic photo of a water-skier in a leather jacket mid-air over a ramp on a sunny lake, a shark fin visible in the water below, retro 1970s look, dramatic spray, bright daylight"
       }
     },
     {
       "id": "08",
       "word": "start strong, finish weak",
-      "chinese": "高开低走",
-      "ipa": "stɑrt strɔŋ ˈfɪnɪʃ wik",
+      "chinese": "高开低走；虎头蛇尾",
+      "ipa": "/ˌstɑrt ˈstrɔŋ ˌfɪnɪʃ ˈwik/",
       "image": "vocab/tv-movie-slang/08.webp",
       "analysis": {
-        "sense": "开局出色、越往后越乏力、最终令人失望的整体走势（短语）",
-        "definition": "A pattern in which a show, season or performance opens impressively but steadily loses quality and energy toward the end.",
+        "sense": "phrase: to begin impressively and fade by the end",
+        "definition": "Of a show, season, movie or effort: to begin impressively but lose quality or energy and end disappointingly.",
         "forms": [
-          "started strong and finished weak",
-          "a strong start and a weak finish"
+          "started strong, finished weak",
+          "starts strong, finishes weak"
         ],
-        "wordFamily": [
-          {
-            "word": "strong start",
-            "pos": "noun",
-            "chinese": "强势开局"
-          },
-          {
-            "word": "weak ending",
-            "pos": "noun",
-            "chinese": "乏力的结尾"
-          },
-          {
-            "word": "fizzle out",
-            "pos": "phrasal verb",
-            "chinese": "渐渐熄火；不了了之"
-          }
-        ],
+        "wordFamily": [],
         "synonyms": [
           "fizzle out",
+          "run out of steam",
+          "fall off",
           "lose steam"
         ],
         "antonyms": [
-          "finish strong",
-          "end on a high note"
+          "start slow, finish strong",
+          "save the best for last"
         ],
         "confusables": [
-          "jump the shark（烂尾：强调引爆下滑的某个离谱桥段）",
-          "虎头蛇尾（中文近义成语）"
+          "jump the shark — names the moment of decline and the absurd stunt behind it",
+          "cliffhanger — an ending that leaves you in suspense, not a weak ending",
+          "anticlimax — a disappointing payoff after a big buildup; the closest single noun"
         ],
         "examples": [
-          "The season started strong and finished weak — the last three episodes felt completely rushed.",
-          "It is a classic case of starting strong and finishing weak: great premiere, forgettable finale."
+          "That show started strong but finished weak — the last season felt totally rushed.",
+          "My essay started strong, but honestly the conclusion was weak because I ran out of time."
         ],
-        "history": "这不是古典习语，而是现代英语评论里的直白对仗句式：用 start strong / finish weak 概括『开局惊艳、收尾乏力』。有意思的是，中文『高开低走』本是股市术语（开盘价高、其后一路跌到低位），被观众借来形容剧集走势后，两种语言在同一个画面上撞了车。",
+        "history": "A plain descriptive phrase, not a fixed idiom, so it has no special origin; learners often use it to translate a Chinese stock-market expression about opening high and closing low. Native speakers more often build it into a sentence: 'It started strong but…'",
         "register": {
-          "level": "日常口语",
-          "explanation": "影迷和自媒体评论里概括走势的口头句式，不进正式文书，但谁都能一听就懂。"
+          "level": "中性",
+          "explanation": "Understood by everyone, but it sounds like a description rather than a set expression; it's common in sports and reviews."
         },
         "americanEnglish": {
           "status": "shared",
-          "explanation": "英美评论区都用这种 strong/weak 对仗来概括走势，没有地区变体，靠的是句式本身而不是俚语典故。",
+          "explanation": "Americans understand it, but it isn't a set phrase; they usually say a show 'started strong but fizzled out,' 'ran out of steam' or 'fell off.'",
           "evidence": [
-            "英美剧评都常见 The show started strong but finished weak 的句式",
-            "无拼写或用词上的英美差异"
+            "Reviewers write 'started strong but lost steam' or 'the back half was weak' about TV seasons.",
+            "Sports commentators say a team 'started strong but faded' late in the game.",
+            "The reverse phrase 'finish strong' is a common American coaching and business saying."
           ]
         },
-        "mnemonic": "strong 在头、weak 在尾：记住『前 strong、后 weak』，就是一整条下滑曲线。",
+        "mnemonic": "The phrase follows its own shape: two strong opening words ('start strong'), then two that trail off ('finish weak').",
         "pronunciation": {
-          "slowIpa": "s t ɑ r t s t r ɔ ŋ f ɪ n ɪ ʃ w i k",
-          "fastIpa": "stɑrt strɔŋ ˈfɪnɪʃ wik",
-          "notes": "strong 的 str- 三个辅音要读全；finish 和 weak 之间不要粘连，weak 的 w 要清楚。"
+          "slowIpa": "/ˈstɑrt ˈstrɔŋ ˈfɪ.nɪʃ ˈwik/",
+          "fastIpa": "/ˌstɑrt ˈstrɔŋ ˌfɪnɪʃ ˈwik/",
+          "notes": "Stress the contrast words: start STRONG, finish WEAK. Don't insert vowels in 'st' and 'str.' 'Strong' ends in 'ng' with no g sound. 'Weak' has a long 'ee.' Pause slightly at the comma."
         },
-        "usageNotes": "叙述过去的事要变时态：The show started strong and finished weak. 与 jump the shark 的分工：这个短语说的是整体走势，那个习语指的是引爆下滑的那个具体桥段。",
-        "imagePrompt": "A hand-drawn style chart on a wall showing a line rocketing steeply upward and then crashing down toward a wilting flower, office whiteboard scene, photorealistic, no readable text"
+        "usageNotes": "Most natural with 'but': 'It started strong but finished weak.' Often reworded as 'started strong and then fizzled out.' Used for shows, seasons, games, speeches, projects and careers.",
+        "imagePrompt": "Photorealistic photo of a marathon runner at the finish line visibly exhausted and slowing, while earlier in the background crowds cheer at the start banner, outdoor race, bright midday light"
       }
     },
     {
       "id": "09",
       "word": "box office bomb",
-      "chinese": "票房炸弹",
-      "ipa": "ˈbɑks ˌɔfəs ˈbɑm",
+      "chinese": "票房惨败的电影；票房毒药",
+      "ipa": "/ˈbɑks ˌɔfɪs ˌbɑm/",
       "image": "vocab/tv-movie-slang/09.webp",
       "analysis": {
-        "sense": "票房惨败、让片方巨额亏损的电影",
-        "definition": "A movie that fails badly at the box office, earning far less money than it cost to make and promote.",
+        "sense": "noun: a movie that loses a lot of money in theaters",
+        "definition": "A movie that earns far less in theaters than it cost to make and market, losing its studio a lot of money.",
         "forms": [
           "box office bombs",
-          "bomb at the box office"
+          "box-office bomb"
         ],
         "wordFamily": [
+          {
+            "word": "bomb",
+            "pos": "verb",
+            "chinese": "（演出、电影）惨败"
+          },
           {
             "word": "box office",
             "pos": "noun",
             "chinese": "票房；售票处"
-          },
-          {
-            "word": "flop",
-            "pos": "noun",
-            "chinese": "惨败之作"
-          },
-          {
-            "word": "blockbuster",
-            "pos": "noun",
-            "chinese": "卖座大片"
           }
         ],
         "synonyms": [
           "flop",
           "box office flop",
-          "commercial disaster"
+          "dud",
+          "turkey"
         ],
         "antonyms": [
           "blockbuster",
@@ -580,243 +496,217 @@
           "smash hit"
         ],
         "confusables": [
-          "bomb（动词：搞砸、考砸）",
-          "go down a bomb（英式俚语：反而表示大受欢迎）"
+          "blockbuster — a huge hit, the opposite of a bomb",
+          "go down a bomb (British) — means a big success in Britain, the reverse of the American 'bomb'",
+          "sleeper hit — a movie that starts quietly but becomes successful"
         ],
         "examples": [
-          "The superhero movie became one of the year's biggest box office bombs.",
-          "Despite the all-star cast, the film bombed at the box office and lost the studio a fortune."
+          "It cost two hundred million dollars and turned out to be a total box office bomb.",
+          "I actually liked that movie, even though it was a box office bomb."
         ],
-        "history": "box office 原指剧院的售票处，19 世纪起转指票房收入；bomb 在美式俚语里于 20 世纪中叶有了『彻底失败』的义项——恰好与英式俚语 go down a bomb『大获成功』相反。box office bomb 合起来就是『票房上的灾难性失败』，是好莱坞贸易媒体的固定说法。",
+        "history": "Bomb meaning 'a failure' grew out of American theater slang in the mid-20th century ('the show bombed'). 'Box office' itself first meant the theater's ticket booth and came to mean ticket sales. In British English 'go down a bomb' means the opposite: a great success.",
         "register": {
-          "level": "中性",
-          "explanation": "娱乐行业媒体的标准说法，日常聊天里用也自然，不带脏话或过强的俚语味。"
+          "level": "日常口语",
+          "explanation": "Common in entertainment news and casual talk; 'flop' is even more everyday."
         },
         "americanEnglish": {
           "status": "american",
-          "explanation": "关键在 bomb：『失败』是它的美式俚语义，英国人说 go down a bomb 反而是夸成功。box office bomb 整体是美国行业媒体的固定搭配。",
+          "explanation": "Yes — it's American usage; Americans also say 'flop' even more often. Don't read 'bomb' as a sensation: in American English a box office bomb is always a failure.",
           "evidence": [
-            "bomb = 失败是美式俚语义；英式 go down a bomb 表示大受欢迎，方向正好相反",
-            "box office bomb 是 Variety、Hollywood Reporter 等美国行业媒体的常用说法"
+            "US trade press like Variety and The Hollywood Reporter describe failures as 'bombs' and 'flops.'",
+            "The verb is common too: 'The movie bombed at the box office.'",
+            "In British English 'it went down a bomb' means it was very popular, so the two dialects are opposite."
           ]
         },
-        "mnemonic": "票房（box office）被炸弹（bomb）炸了——投资的钱全打了水漂。",
+        "mnemonic": "Picture a bomb going off at the box office and blowing up the studio's money: a bomb destroys, it doesn't make a hit.",
         "pronunciation": {
-          "slowIpa": "b ɑ k s ɔ f ə s b ɑ m",
-          "fastIpa": "ˈbɑks ˌɔfəs ˈbɑm",
-          "notes": "bomb 末尾的 b 不发音，读 bɑm；box office 连读，主重音落在 box 上。"
+          "slowIpa": "/ˈbɑks ˈɔ.fɪs ˈbɑm/",
+          "fastIpa": "/ˈbɑks ˌɔfɪs ˌbɑm/",
+          "notes": "Main stress on 'box': BOX-office bomb. 'Box' and 'bomb' both have the open 'ah' of 'father.' The b at the end of 'bomb' is silent: say 'bahm.' 'Office' is 'AW-fis' (or 'AH-fis')."
         },
-        "usageNotes": "bomb 作动词也是美式说法：The movie bombed. 和英国人聊电影时要小心：美式 bomb 几乎总是『失败』，别按英式理解成成功。",
-        "imagePrompt": "A sad cartoon-style bomb sitting in an empty popcorn bucket in a deserted cinema with rows of vacant seats, moody blue light, photorealistic render, no readable text"
+        "usageNotes": "Countable: 'a box office bomb.' Common phrases: a total/massive box office bomb, bomb at the box office, flop at the box office, be a box office disappointment (softer).",
+        "imagePrompt": "Photorealistic photo of a nearly empty movie theater on opening night, rows of red seats with only two people watching, screen glow lighting the dim auditorium"
       }
     },
     {
       "id": "10",
       "word": "plot twist",
-      "chinese": "剧情大反转",
-      "ipa": "ˈplɑt ˌtwɪst",
+      "chinese": "剧情反转",
+      "ipa": "/ˈplɑt ˌtwɪst/",
       "image": "vocab/tv-movie-slang/10.webp",
       "analysis": {
-        "sense": "出乎意料、颠覆观众此前预期的情节突转",
-        "definition": "A sudden, unexpected change in the direction of a story that overturns what the audience thought was happening.",
+        "sense": "noun: a sudden, surprising change in the direction of a story",
+        "definition": "An unexpected development in a story that changes what the audience thought was happening, often revealing a hidden truth.",
         "forms": [
-          "plot twists",
-          "twist ending"
+          "plot twists"
         ],
         "wordFamily": [
           {
-            "word": "plot",
+            "word": "twist ending",
             "pos": "noun",
-            "chinese": "情节；主线"
+            "chinese": "反转结局"
           },
           {
-            "word": "twist",
-            "pos": "noun",
-            "chinese": "扭转；意想不到的转折"
-          },
-          {
-            "word": "unpredictable",
+            "word": "twisty",
             "pos": "adjective",
-            "chinese": "难以预料的"
+            "chinese": "曲折离奇的"
           }
         ],
         "synonyms": [
           "twist",
-          "unexpected turn",
-          "shocking reveal"
+          "twist ending",
+          "reveal"
         ],
-        "antonyms": [
-          "predictable plot"
-        ],
+        "antonyms": [],
         "confusables": [
-          "plot hole（剧情漏洞：逻辑错误，不是反转）",
-          "cliffhanger（悬念结尾：停在紧张处，不交代结果）"
+          "plot hole — a logical gap in a story, not a surprise",
+          "cliffhanger — a suspenseful ending that leaves the outcome open",
+          "red herring — a false clue that misleads the audience, often setting up a twist"
         ],
         "examples": [
-          "Nobody saw that plot twist coming — the detective turned out to be the killer all along.",
-          "The film's final plot twist changes everything you thought you knew about the hero."
+          "I did not see that plot twist coming — I literally screamed at the TV.",
+          "Plot twist: the restaurant we drove an hour to was closed."
         ],
-        "history": "plot 本义是『一小块地』（古英语 plot），后来引申为故事的『布局、脉络』；twist 表示『意料之外的转弯』在 19 世纪已见于叙事评论，plot twist 作为固定说法随 20 世纪电影评论普及，如今是影迷评价反转的标准词。",
+        "history": "A plain compound of plot, 'the storyline,' and twist, 'an unexpected turn,' used for surprise developments in fiction. Online, people also use 'Plot twist:' jokingly to introduce a surprising event in real life.",
         "register": {
           "level": "日常口语",
-          "explanation": "影迷语言的核心词，社交媒体和评论区高频；正式影评也用，但口语色彩更浓。"
+          "explanation": "Very common in casual talk, reviews and social media."
         },
         "americanEnglish": {
           "status": "shared",
-          "explanation": "英美影评与社交媒体完全通用，没有地区差异；常和 spoiler 连用提醒剧透。",
+          "explanation": "Yes — Americans say plot twist, or just 'twist,' as in 'the twist at the end.'",
           "evidence": [
-            "英美评论都说 a plot twist nobody saw coming",
-            "常与 spoiler 搭配：a spoiler-heavy plot twist"
+            "Movies like The Sixth Sense and Gone Girl are famous in the US for their plot twists.",
+            "'Plot twist:' is a common joke opener on American social media for real-life surprises.",
+            "Reviewers say 'I won't spoil the twist' rather than repeating the full phrase."
           ]
         },
-        "mnemonic": "plot 是故事的路线，twist 是急转弯：剧情突然拐了个谁都没料到的大弯。",
+        "mnemonic": "The plot is a road, and a twist is a sudden sharp turn you didn't see coming.",
         "pronunciation": {
-          "slowIpa": "p l ɑ t t w ɪ s t",
-          "fastIpa": "ˈplɑt ˌtwɪst",
-          "notes": "plot 的 o 读 ɑ，不要读成 oʊ；twist 结尾的 -st 辅音簇要读全，不要吞掉 t。"
+          "slowIpa": "/ˈplɑt ˈtwɪst/",
+          "fastIpa": "/ˈplɑt ˌtwɪst/",
+          "notes": "Stress 'plot' slightly more. 'Plot' has the open 'ah'; its t is often unreleased before 'twist.' 'Twist' has rounded lips for w and ends in 'st' — don't add a vowel after it."
         },
-        "usageNotes": "最地道的句式是 a plot twist nobody saw coming。twist ending 专指反转结局。plot twist 本身中性偏褒义（反转精彩）；反转写得烂时，观众会另加 badly written 之类的限定。",
-        "imagePrompt": "A stunned viewer on a couch staring at a television while a shadowy villain silhouette looms behind him unnoticed, dramatic living-room lighting, photorealistic, no readable text"
+        "usageNotes": "Countable: 'a plot twist,' 'a lot of plot twists.' Common phrases: a major/huge plot twist, didn't see the plot twist coming, a twist ending, 'Plot twist:' (joking opener).",
+        "imagePrompt": "Photorealistic photo of a woman on a couch at night with both hands over her mouth in shock, staring at a glowing TV screen off-camera, popcorn bowl spilled on her lap, dim living room"
       }
     },
     {
       "id": "11",
       "word": "plot hole",
-      "chinese": "剧情漏洞",
-      "ipa": "ˈplɑt ˌhoʊl",
+      "chinese": "剧情漏洞；逻辑漏洞",
+      "ipa": "/ˈplɑt ˌhoʊl/",
       "image": "vocab/tv-movie-slang/11.webp",
       "analysis": {
-        "sense": "情节中前后矛盾、逻辑说不通的缺口",
-        "definition": "A gap or inconsistency in a storyline that contradicts the story's own logic or facts it established earlier.",
+        "sense": "noun: a gap or contradiction in a story's logic",
+        "definition": "A gap or inconsistency in a story that contradicts its own logic or earlier facts, making events impossible or unexplained.",
         "forms": [
-          "plot holes",
-          "full of plot holes"
+          "plot holes"
         ],
-        "wordFamily": [
-          {
-            "word": "plot",
-            "pos": "noun",
-            "chinese": "情节；主线"
-          },
-          {
-            "word": "hole",
-            "pos": "noun",
-            "chinese": "洞；漏洞"
-          },
-          {
-            "word": "inconsistency",
-            "pos": "noun",
-            "chinese": "前后不一致"
-          }
-        ],
+        "wordFamily": [],
         "synonyms": [
-          "inconsistency",
-          "logic gap",
-          "continuity error"
+          "continuity error",
+          "inconsistency"
         ],
-        "antonyms": [
-          "airtight plot"
-        ],
+        "antonyms": [],
         "confusables": [
-          "plot twist（剧情反转：有意的情节突转，不是错误）",
-          "continuity error（连戏错误：道具服装穿帮，范围更窄）"
+          "plot twist — a deliberate surprise, not a mistake",
+          "continuity error — a production slip, like a cup that moves between shots; a plot hole is a story-logic problem",
+          "loophole — a gap in rules or a law that someone can exploit"
         ],
         "examples": [
-          "Fans online listed dozens of plot holes in the final season within hours of its release.",
-          "It is a fun movie — if you do not think too hard about the plot holes."
+          "Why didn't they just fly the eagles to Mordor? That's a classic plot hole.",
+          "The movie was fun, but the plot holes got harder to ignore the more I thought about it."
         ],
-        "history": "hole 自古就有『缺口、破绽』的比喻用法；plot hole 作为固定说法是互联网时代的影迷文化带火的——论坛和视频解析里逐帧找逻辑漏洞成了观众的集体游戏，这个词也随之从粉丝圈进入了日常评论。",
+        "history": "A plain compound of plot and hole, a 'gap' in the storyline. It has become standard in film criticism and especially in online fan discussions, where viewers debate whether something is truly a plot hole or is explained.",
         "register": {
           "level": "日常口语",
-          "explanation": "粉丝吐槽和解析视频的高频词，带挑刺的语气；正式评论里出现时通常也带着批评意味。"
+          "explanation": "Common in casual conversation, reviews and online discussions about movies and shows."
         },
         "americanEnglish": {
           "status": "shared",
-          "explanation": "英美粉丝论坛、YouTube 解析视频里完全通用，没有地区变体。",
+          "explanation": "Yes — Americans say plot hole, especially when picking apart a movie with friends or online.",
           "evidence": [
-            "英美粉丝社区都用 plot hole 逐条列举逻辑问题",
-            "常与 nitpick（挑刺）连用：nitpicking every plot hole"
+            "YouTube channels and Reddit threads about 'plot holes' in famous films are hugely popular in the US.",
+            "Reviewers write 'riddled with plot holes' or 'plot holes you could drive a truck through.'",
+            "It's used for stories only; for a law or rule, Americans say 'loophole.'"
           ]
         },
-        "mnemonic": "把情节想成一张网，plot hole 就是网上破的那个洞——逻辑从洞里漏出去了。",
+        "mnemonic": "The plot is a story fabric, and a plot hole is a hole in it: once you see it, everything leaks through.",
         "pronunciation": {
-          "slowIpa": "p l ɑ t h oʊ l",
-          "fastIpa": "ˈplɑt ˌhoʊl",
-          "notes": "hole 的 h 要发音；oʊ 是双元音，从 o 滑向 ʊ，不要读成单音的『霍』。"
+          "slowIpa": "/ˈplɑt ˈhoʊl/",
+          "fastIpa": "/ˈplɑt ˌhoʊl/",
+          "notes": "Stress 'plot' slightly more. The t of 'plot' is often unreleased before h. 'Hole' has the 'oh' diphthong and a dark l at the end — don't drop the l or say 'ho.'"
         },
-        "usageNotes": "常见搭配：full of plot holes、a glaring plot hole（明显的漏洞）。分工要分清：plot hole 指逻辑层面的矛盾；拍摄穿帮（比如杯子位置变了）叫 continuity error。",
-        "imagePrompt": "A medieval knight visible through a crumbling hole in a brick office wall, a puzzled office worker staring at the impossible scene, photorealistic, no readable text"
+        "usageNotes": "Countable: 'a plot hole,' 'full of plot holes.' Common phrases: a huge/glaring plot hole, riddled with plot holes, fix a plot hole, plot holes you could drive a truck through.",
+        "imagePrompt": "Photorealistic photo of two friends at a diner table arguing playfully about a movie, one counting points on fingers, a phone showing a movie poster between them, warm casual lighting"
       }
     },
     {
       "id": "12",
       "word": "cameo",
       "chinese": "客串演出",
-      "ipa": "ˈkæmiˌoʊ",
+      "ipa": "/ˈkæmioʊ/",
       "image": "vocab/tv-movie-slang/12.webp",
       "analysis": {
-        "sense": "名人或知名角色在一部作品中短暂露脸的小角色",
-        "definition": "A brief appearance by a famous person or a well-known character in a film, TV show or other work, usually in a very small role.",
+        "sense": "noun: a brief appearance by a well-known person or character",
+        "definition": "A brief appearance by a famous person or familiar character in a movie, show or other work, usually in a very small role.",
         "forms": [
           "cameos",
-          "cameo appearance",
-          "cameo role",
-          "make a cameo"
+          "cameoed",
+          "cameoing"
         ],
         "wordFamily": [
           {
-            "word": "guest appearance",
+            "word": "cameo role",
             "pos": "noun",
-            "chinese": "客串出演"
+            "chinese": "客串角色"
           },
           {
-            "word": "appearance",
+            "word": "cameo appearance",
             "pos": "noun",
-            "chinese": "露面；出场"
-          },
-          {
-            "word": "star-studded",
-            "pos": "adjective",
-            "chinese": "明星云集的"
+            "chinese": "客串露面"
           }
         ],
         "synonyms": [
-          "guest appearance",
-          "brief appearance"
+          "cameo appearance",
+          "walk-on"
         ],
         "antonyms": [
+          "starring role",
           "lead role"
         ],
         "confusables": [
-          "Easter egg（彩蛋：藏起来的细节，不一定是人出场）",
-          "extra（群众演员：无名无姓）",
-          "supporting role（配角：有完整戏份）"
+          "guest star — a significant role in one episode of a TV show, bigger than a cameo",
+          "extra — an unnamed background actor, usually not famous",
+          "cameo (jewelry) — a carved brooch with a raised profile, the word's original meaning"
         ],
         "examples": [
-          "The star of the original film makes a cameo in the remake as a nod to longtime fans.",
-          "Keep an eye out for the director's cameo in the café scene — he plays the waiter."
+          "Did you catch Stan Lee's cameo? He's in literally every Marvel movie.",
+          "My favorite part was the surprise cameo from the original cast at the end."
         ],
-        "history": "cameo 本义是『浮雕宝石』：中古英语 camew 经古法语 camaieu 而来，指在玛瑙等宝石上刻出凸起人像的胸针。20 世纪 20 年代，英语把这个词借来形容『小而抢眼的角色』——像浮雕一样篇幅不大却格外醒目，后来专指名人客串的小角色。",
+        "history": "From Italian cammeo, a carved gem or brooch with a small raised profile, a word of uncertain origin. By the late 19th century 'cameo' also meant a short, vivid piece of writing or acting, and in film it came to mean a brief appearance by a star. Directors like Alfred Hitchcock made cameos famous.",
         "register": {
           "level": "中性",
-          "explanation": "娱乐报道的标准词，正式新闻和日常聊天都自然，没有俚语味。"
+          "explanation": "Standard and widely used in conversation and entertainment news."
         },
         "americanEnglish": {
           "status": "shared",
-          "explanation": "英美娱乐报道完全通用；漫威电影把 Stan Lee 的每次露脸都叫 cameo，这个用法已随好莱坞输出全球。",
+          "explanation": "Yes — Americans say cameo for a famous person's brief appearance; for a bigger single-episode role they say 'guest star.'",
           "evidence": [
-            "英美报道都说 a Hitchcock cameo（希区柯克的客串）",
-            "Stan Lee 的客串在英美媒体统一称作 cameo appearances"
+            "Stan Lee's Marvel cameos and Hitchcock's walk-ons are famous examples in the US.",
+            "Headlines often say 'makes a surprise cameo' about celebrities.",
+            "It's also used as a verb in entertainment news: 'He cameoed in the finale.'"
           ]
         },
-        "mnemonic": "浮雕宝石小小一颗却最抢眼——大明星只露脸十秒，全场就记住了他。",
+        "mnemonic": "A cameo brooch shows a tiny portrait of a face — a cameo role is a tiny glimpse of a famous face.",
         "pronunciation": {
-          "slowIpa": "k æ m i oʊ",
-          "fastIpa": "ˈkæmiˌoʊ",
-          "notes": "三个音节 KÆ-mee-oh，重音在第一音节；结尾 oʊ 是双元音，不要读成单音『欧』。"
+          "slowIpa": "/ˈkæ.mi.oʊ/",
+          "fastIpa": "/ˈkæmioʊ/",
+          "notes": "Stress the first syllable: KAM-ee-oh. The first vowel is the 'a' of 'cat,' not 'came.' Three syllables, ending in the 'oh' diphthong."
         },
-        "usageNotes": "常见搭配：make a cameo、a cameo appearance、a surprise cameo。cameo 的关键是『有名 + 短暂』：无名小角色是 extra，有完整戏份的是 supporting role，都不能叫 cameo。",
-        "imagePrompt": "A famous-looking silver-haired man in a suit sitting at a café table in the background of a film scene, glancing at the camera while the main characters talk in front, photorealistic, no readable text"
+        "usageNotes": "Countable: 'a cameo.' Common phrases: make a cameo, a surprise cameo, a cameo appearance, a cameo role, a cameo in/on (a show). Also a verb: 'She cameoed in the movie.'",
+        "imagePrompt": "Photorealistic photo of a movie set with a famous-looking older actor in sunglasses briefly walking through a street scene past main actors, film crew and camera visible, daylight"
       }
     }
   ]

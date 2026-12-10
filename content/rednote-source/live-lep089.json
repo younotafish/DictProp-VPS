@@ -1,1316 +1,1728 @@
 {
- "id": "live-lep089",
- "source": "live",
- "title": "电视节目面试：张诗雯自我介绍（机翻字幕·仅听力参考）",
- "eyebrow": "Live English 身临其境学英语",
- "description": "⚠️ 警告：本集原视频的英文字幕是搬运号「刷刷英语」的机器翻译，错误百出（保研译成 Baoyan、中传译成 middle transmission、滩羊译成 beach sheep、编导译成 choreographers），**原字幕不可学、仅供听力参考**。本节所有卡片已按中文原意订正为正确英语，机翻原字幕保留在每张卡的 sourceText 中供对照——请学订正后的句子，不要模仿原字幕。",
- "level": "B1–B2",
- "accent": "sky",
- "sourceUrl": "https://www.rednote.com/discovery/item/695a4dbe000000001f006a6f?type=video&xsec_token=ABO88dzK7U-3b1OcsD3uZdiJ3Ad57ePk-H7gEfEqEMz1c=&xsec_source=pc_share",
- "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
- "sentences": [
-  {
-   "id": "01",
-   "text": "Hello, teachers.",
-   "speaker": "张诗雯",
-   "ipa": "/həˈloʊ ˈtitʃərz/",
-   "image": "rednote/live-lep089/01.webp",
-   "sourcePanels": [
-    1
-   ],
-   "focus": "teachers",
-   "analysis": {
-    "translation": "各位老师好。",
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "Yes — the corrected greeting is natural: in Chinese TV interview and campus settings, addressing a panel of senior interviewers as 'teachers' is respectful and normal. The burned-in subtitle 'Hello teachers' (the machine translation stored in sourceText) drops the vocative comma but is understandable; the card restores standard punctuation.",
-     "evidence": [
-      "Vocative address takes a comma in written English: 'Hello, teachers.'",
-      "Addressing interviewers as 'teachers' is a respectful campus convention that translates acceptably in this setting."
-     ]
-    },
-    "terms": [
-     {
-      "term": "teachers (form of address)",
-      "chinese": "老师（称呼语）",
-      "ipa": "/ˈtitʃərz/",
-      "originalMeaning": "Used as a respectful collective address to a panel of educators or senior interviewers in a campus/TV setting.",
-      "synonyms": [
-       "distinguished teachers",
-       "members of the panel"
+  "id": "live-lep089",
+  "source": "live",
+  "title": "电视节目面试：张诗雯自我介绍（机翻字幕·仅听力参考）",
+  "eyebrow": "Live English 身临其境学英语",
+  "description": "⚠️ 警告：本集原视频的英文字幕是搬运号「刷刷英语」的机器翻译，错误百出（保研译成 Baoyan、中传译成 middle transmission、滩羊译成 beach sheep、编导译成 choreographers），**原字幕不可学、仅供听力参考**。本节所有卡片已按中文原意订正为正确英语，机翻原字幕保留在每张卡的 sourceText 中供对照——请学订正后的句子，不要模仿原字幕。",
+  "level": "B1–B2",
+  "accent": "sky",
+  "sourceUrl": "https://www.rednote.com/discovery/item/695a4dbe000000001f006a6f?type=video&xsec_token=ABO88dzK7U-3b1OcsD3uZdiJ3Ad57ePk-H7gEfEqEMz1c=&xsec_source=pc_share",
+  "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
+  "sentences": [
+    {
+      "id": "01",
+      "text": "Hello, teachers.",
+      "speaker": "张诗雯",
+      "ipa": "/həˈloʊ ˈtitʃɚz/",
+      "image": "rednote/live-lep089/01.webp",
+      "sourcePanels": [
+        1
       ],
-      "antonyms": [],
-      "examples": [
-       "Hello, teachers. My name is Zhang Shiwen.",
-       "Good morning, teachers and classmates."
-      ],
-      "historicalEvolution": "Teacher is from Old English tǣcan, 'to show, point out' — one who shows the way; the vocative plural as a respectful address is standard in educational settings."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/həˈloʊ ˈtitʃərz/",
-     "fastIpa": "/həˈloʊ ˈtitʃərz/",
-     "carefulSpeakerGuide": "Hel-LO, TEACH-ers",
-     "fastSpeechFeatures": [
-      "The address rises slightly on 'teachers' — she is greeting a panel, not one person."
-     ],
-     "intonationAndChunking": "Hello, teachers ↘ — a respectful, open fall.",
-     "keyDifference": "Careful and fluent delivery coincide for a greeting."
+      "focus": "teachers",
+      "analysis": {
+        "translation": "各位老师好。",
+        "americanEnglish": {
+          "status": "not_american",
+          "explanation": "No — addressing an interview panel as “teachers” carries over the Chinese habit of calling judges laoshi (“teacher”); American English never uses “teachers” as a term of address for interviewers. Say “Hello, everyone,” “Good morning,” or “Hi, thank you for having me.”",
+          "evidence": [
+            "“teachers” as a vocative is a calque of the Chinese laoshimen; Americans address a teacher by name (“Ms. Lopez”), not as “Teacher.”",
+            "To a panel of judges or interviewers, the natural openers are “Hello, everyone” or “Good morning, everyone.”",
+            "“Hello” itself is fine and a little more formal than “Hi,” which suits an audition."
+          ]
+        },
+        "terms": [
+          {
+            "term": "teacher",
+            "chinese": "老师",
+            "ipa": "/ˈtitʃɚ/",
+            "originalMeaning": "A person whose job is teaching, especially in a school; here it is used, Chinese-style, as a polite way to address the interview panel, a use English does not have.",
+            "synonyms": [
+              "instructor",
+              "educator"
+            ],
+            "antonyms": [
+              "student",
+              "pupil"
+            ],
+            "examples": [
+              "My son's third-grade teacher sends a newsletter home every Friday.",
+              "She taught high school chemistry for ten years before going into sales."
+            ],
+            "historicalEvolution": "From Old English tǣcan “to show, instruct”; the noun teacher is recorded from the 1300s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/həˈloʊ | ˈtitʃɚz/",
+          "fastIpa": "/həˈloʊ ˈtitʃɚz/",
+          "carefulSpeakerGuide": "hel-LO, / TEACH-ers.",
+          "fastSpeechFeatures": [
+            "“Hello”: the first syllable reduces to [hə], with stress on [ˈloʊ].",
+            "“teachers”: the ending is r-colored [ɚ] followed by voiced [z]."
+          ],
+          "intonationAndChunking": "Hel-LO, ↗ / TEACHers. ↘ — the information focus is “teachers.”",
+          "keyDifference": "Careful delivery pauses after “Hello” with a small rise; fluent delivery runs the two words together under one falling contour."
+        },
+        "grammar": {
+          "structure": "A greeting interjection (“Hello”) followed by a vocative noun phrase (“teachers”) set off by a comma.",
+          "points": [
+            {
+              "label": "Vocative (direct address)",
+              "excerpt": "teachers",
+              "explanation": "A noun naming the people spoken to, separated by a comma and not part of any clause. English vocatives are usually names or general words like “everyone”; job titles such as “teachers” work only in a few fixed cases (“Doctor,” “Officer”)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium-wide shot in a bright television studio: a poised young Chinese woman in a simple dark blazer stands on a marked spot, smiling and bowing slightly toward a panel of four seated judges behind a long desk; soft even studio lighting, camera behind and beside the judges. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/həˈloʊ ˈtitʃɚz/"
+      },
+      "sourceText": "Hello teachers"
     },
-    "naturalSpeechIpa": "/həˈloʊ ˈtitʃərz/",
-    "grammar": {
-     "structure": "Greeting formula: salutation 'Hello' + vocative 'teachers'.",
-     "points": [
-      {
-       "label": "Vocative comma",
-       "excerpt": "Hello, teachers",
-       "explanation": "A comma separates the greeting from the people addressed; the machine caption's missing comma is a punctuation fault the card corrects."
+    {
+      "id": "02",
+      "text": "My name is Zhang Shiwen.",
+      "speaker": "张诗雯",
+      "ipa": "/maɪ ˈneɪmɪz ˈdʒɑŋ ʃɪˈwɛn/",
+      "image": "rednote/live-lep089/02.webp",
+      "sourcePanels": [
+        2
+      ],
+      "focus": "My name is",
+      "analysis": {
+        "translation": "我叫张诗雯。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — the standard self-introduction everywhere English is spoken; in a relaxed setting Americans just as often say “I'm Zhang Shiwen.”",
+          "evidence": [
+            "“My name is” is the complete, slightly formal form, appropriate in front of a panel.",
+            "“I'm …” is the everyday, more casual equivalent.",
+            "Giving the Chinese name surname-first (Zhang Shiwen) is normal; some Chinese speakers in the US reverse it to Shiwen Zhang."
+          ]
+        },
+        "terms": [
+          {
+            "term": "my name is",
+            "chinese": "我叫……",
+            "ipa": "/maɪ ˈneɪm ɪz/",
+            "originalMeaning": "The standard formula for stating your name, a little more formal than “I'm”; here it opens her self-introduction.",
+            "synonyms": [
+              "I'm",
+              "call me"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Hi, my name is Dana, and I'll be taking care of you tonight.",
+              "My name is Marcus Lee, and I'm calling about the apartment listing."
+            ],
+            "historicalEvolution": "Name goes back to Old English nama; the formula “my name is” has been standard since Middle English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/maɪ ˈneɪm ɪz | ˈdʒɑŋ ʃɪˈwɛn/",
+          "fastIpa": "/maɪ ˈneɪmɪz ˈdʒɑŋ ʃɪˈwɛn/",
+          "carefulSpeakerGuide": "my NAME is / ZHANG shi-WEN.",
+          "fastSpeechFeatures": [
+            "“name is”: the /m/ links straight into the vowel, [ˈneɪmɪz].",
+            "“is”: unstressed, with a short [ɪ] and voiced [z]."
+          ],
+          "intonationAndChunking": "My name is / ZHANG Shi-WEN. ↘ — the name itself is the new information.",
+          "keyDifference": "Careful speech pauses before the name so the panel catches it; fluent speech links “name is” into one unit and keeps stress for the name."
+        },
+        "grammar": {
+          "structure": "One main clause: subject “My name” + linking verb “is” + complement “Zhang Shiwen.”",
+          "points": [
+            {
+              "label": "Linking verb + subject complement",
+              "excerpt": "is Zhang Shiwen",
+              "explanation": "“is” links the subject to the name that identifies it; the formula uses be, not a verb like “call,” which the Chinese verb jiao might suggest (“I call Zhang Shiwen” is wrong)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium close-up in a television audition studio: a confident young Chinese woman in a dark blazer speaks toward an unseen panel with an open, friendly expression, one hand lightly on her chest; soft key light, blurred studio cameras in the background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/maɪ ˈneɪmɪz ˈdʒɑŋ ʃɪˈwɛn/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph on a television studio set, a young Chinese woman in a blazer introducing herself to a panel of interviewers, bright studio lighting, cameras at the edge of frame, no text, no captions, no logos, no watermarks."
-   },
-   "sourceText": "Hello teachers"
-  },
-  {
-   "id": "02",
-   "text": "My name is Zhang Shiwen.",
-   "speaker": "张诗雯",
-   "ipa": "/maɪ neɪm ɪz dʒɑŋ ʃiˈwɛn/",
-   "image": "rednote/live-lep089/02.webp",
-   "sourcePanels": [
-    2
-   ],
-   "focus": "My name is",
-   "analysis": {
-    "translation": "我叫张诗雯。",
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "Yes — 'My name is...' is the formal self-introduction formula, appropriate for a televised interview panel; the machine caption matches it apart from the missing final period.",
-     "evidence": [
-      "The full 'My name is' (rather than the casual 'I'm') suits a formal first introduction.",
-      "Chinese names in English keep family name first or given name first by the speaker's choice; she presents hers as Zhang Shiwen."
-     ]
-    },
-    "terms": [
-     {
-      "term": "My name is...",
-      "chinese": "我叫……（正式自我介绍）",
-      "ipa": "/maɪ neɪm ɪz/",
-      "originalMeaning": "The formal self-introduction formula used in interviews, ceremonies, and first meetings with senior people.",
-      "synonyms": [
-       "I'm...",
-       "This is..."
+    {
+      "id": "03",
+      "text": "I completed both my undergraduate and master's studies at Communication University of China.",
+      "speaker": "张诗雯",
+      "ipa": "/aɪ kəmˈpliɾɪd ˈboʊθ mə ˌʌndɚˈɡrædʒuət ən ˈmæstɚz ˈstʌdiz ət kəˌmjunəˈkeɪʃən ˌjunəˈvɝsəɾi ə ˈtʃaɪnə/",
+      "image": "rednote/live-lep089/03.webp",
+      "sourcePanels": [
+        3
       ],
-      "antonyms": [],
-      "examples": [
-       "My name is Zhang Shiwen.",
-       "My name is David Chen, from Shanghai."
-      ],
-      "historicalEvolution": "Name is Old English nama; the formula 'my name is' has been the ceremonial English self-introduction for centuries, outranking the contracted 'I'm' in formality."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/maɪ neɪm ɪz dʒɑŋ ʃiˈwɛn/",
-     "fastIpa": "/maɪ neɪm ɪz dʒɑŋ ʃiˈwɛn/",
-     "carefulSpeakerGuide": "My NAME is Zhang Shi-WEN",
-     "fastSpeechFeatures": [
-      "The name carries the stress; the frame stays light."
-     ],
-     "intonationAndChunking": "My name is Zhang Shiwen ↘ — a clear, formal fall.",
-     "keyDifference": "Names are never reduced; careful and fluent delivery match."
+      "focus": "master's studies",
+      "analysis": {
+        "translation": "我的本科和硕士都是在中国传媒大学读的。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — correct and natural in a formal interview; in conversation Americans would more often say “I did both my bachelor's and my master's at…”. Many speakers would also put “the” before the university's name.",
+          "evidence": [
+            "“completed … studies” is résumé register; “did” or “got” is the conversational verb.",
+            "“both my undergraduate and master's studies” lets one “my” and one “studies” cover both degrees.",
+            "“master's” keeps its possessive apostrophe, short for “master's degree.”",
+            "“Communication University of China” is the school's official English name; “the Communication University of China” is also common in speech."
+          ]
+        },
+        "terms": [
+          {
+            "term": "master's studies",
+            "chinese": "硕士阶段的学习",
+            "ipa": "/ˈmæstɚz ˈstʌdiz/",
+            "originalMeaning": "Graduate coursework leading to a master's degree; “master's” alone is the everyday short form for the degree. Here it pairs with undergraduate studies to cover all her university years.",
+            "synonyms": [
+              "graduate studies",
+              "master's program",
+              "grad school"
+            ],
+            "antonyms": [
+              "undergraduate studies"
+            ],
+            "examples": [
+              "She went back for her master's after five years of teaching.",
+              "He's finishing his master's in public health this spring."
+            ],
+            "historicalEvolution": "Master in the academic sense comes from Latin magister through medieval universities; “master's” as shorthand for the degree is a 20th-century usage."
+          },
+          {
+            "term": "undergraduate",
+            "chinese": "本科（生）",
+            "ipa": "/ˌʌndɚˈɡrædʒuət/",
+            "originalMeaning": "Relating to a student working toward a first college degree (a bachelor's); here an adjective modifying “studies.”",
+            "synonyms": [
+              "bachelor's-level",
+              "college"
+            ],
+            "antonyms": [
+              "graduate",
+              "postgraduate"
+            ],
+            "examples": [
+              "Most undergraduate classes here have fewer than thirty students.",
+              "The lab hires a few undergraduates every summer."
+            ],
+            "historicalEvolution": "Formed from under- + graduate; recorded from the 1600s for a university student who has not yet taken a degree."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪ kəmˈplitɪd ˈboʊθ maɪ ˌʌndɚˈɡrædʒuət ænd ˈmæstɚz ˈstʌdiz | æt kəˌmjunəˈkeɪʃən ˌjunəˈvɝsəti əv ˈtʃaɪnə/",
+          "fastIpa": "/aɪ kəmˈpliɾɪd ˈboʊθ mə ˌʌndɚˈɡrædʒuət ən ˈmæstɚz ˈstʌdiz ət kəˌmjunəˈkeɪʃən ˌjunəˈvɝsəɾi ə ˈtʃaɪnə/",
+          "carefulSpeakerGuide": "i com-PLE-ted BOTH my un-der-GRAD-u-ate and MAS-ter's STUD-ies / at com-mu-ni-CA-tion u-ni-VER-si-ty of CHI-na.",
+          "fastSpeechFeatures": [
+            "“completed”: the /t/ flaps between vowels, [kəmˈpliɾɪd].",
+            "“my”: weakens to [mə] before the stressed adjective.",
+            "“and”: weak form [ən].",
+            "“University of”: flapped [ˈvɝsəɾi], and “of” drops its /v/ before a consonant, [ə]."
+          ],
+          "intonationAndChunking": "I completed BOTH my undergraduate and MASTER'S studies ↗ / at Communication University of CHINA. ↘ — focus on “both” (the point that all her degrees are from one school) and the school's name.",
+          "keyDifference": "Careful delivery gives every syllable of “Communication University” full value and pauses before “at”; fluent delivery flaps “completed” and “University,” weakens “my,” “and,” “of,” and runs the place phrase on without a break."
+        },
+        "grammar": {
+          "structure": "One main clause: subject “I” + past-tense verb “completed” + object “both my undergraduate and master's studies” + place adverbial “at Communication University of China.”",
+          "points": [
+            {
+              "label": "Correlative conjunction (both … and)",
+              "excerpt": "both my undergraduate and master's studies",
+              "explanation": "“both … and” joins the two modifiers “undergraduate” and “master's,” which share one determiner “my” and one head noun “studies”; it stresses that the two stages happened at the same school, more strongly than plain “and.”"
+            },
+            {
+              "label": "Possessive noun as modifier",
+              "excerpt": "master's studies",
+              "explanation": "“master's” is a genitive used like an adjective (compare “a master's degree”); the apostrophe is required, unlike the plain adjective “undergraduate.”"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young Chinese woman in a dark blazer standing in a TV audition studio, speaking with quiet pride while gesturing with one open hand; behind her a soft-focus monitor shows only an abstract campus aerial with tree-lined academic buildings; balanced studio lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ kəmˈpliɾɪd ˈboʊθ mə ˌʌndɚˈɡrædʒuət ən ˈmæstɚz ˈstʌdiz ət kəˌmjunəˈkeɪʃən ˌjunəˈvɝsəɾi ə ˈtʃaɪnə/"
+      },
+      "sourceText": "Both undergraduate and master's degrees are at Communication University of China"
     },
-    "naturalSpeechIpa": "/maɪ neɪm ɪz dʒɑŋ ʃiˈwɛn/",
-    "grammar": {
-     "structure": "Introduction clause: possessive subject 'My name' + copula + the name as complement.",
-     "points": [
-      {
-       "label": "Name complement",
-       "excerpt": "is Zhang Shiwen",
-       "explanation": "The copula equates the label 'my name' with the name itself — the ceremonial frame for presenting one's identity."
+    {
+      "id": "04",
+      "text": "I majored in broadcasting and hosting as an undergraduate, with a minor in journalism.",
+      "speaker": "张诗雯",
+      "ipa": "/aɪ ˈmeɪdʒɚdɪn ˈbrɔdˌkæstɪŋ ən ˈhoʊstɪŋ | əz ən ˌʌndɚˈɡrædʒuət | wɪð ə ˈmaɪnɚɪn ˈdʒɝnəˌlɪzm̩/",
+      "image": "rednote/live-lep089/04.webp",
+      "sourcePanels": [
+        4,
+        5
+      ],
+      "focus": "with a minor in journalism",
+      "analysis": {
+        "translation": "我本科学的是播音与主持专业，辅修新闻学。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — “majored in” and “with a minor in” are standard American college vocabulary. Only “broadcasting and hosting” is a literal rendering of the Chinese program name (bōyīn yǔ zhǔchí); a US school would call the field something like “broadcast journalism” or “broadcast media.”",
+          "evidence": [
+            "“majored in … with a minor in …” is the characteristically American way to describe a degree; British speakers more often say “I did a degree in…” or “I read…”.",
+            "“as an undergraduate” is the natural way to place the major in time.",
+            "“broadcasting and hosting” is understandable, but “hosting” is not a US academic field name; “on-air presenting” or “broadcast journalism” would sound native."
+          ]
+        },
+        "terms": [
+          {
+            "term": "major in",
+            "chinese": "主修；专业是",
+            "ipa": "/ˈmeɪdʒɚ ɪn/",
+            "originalMeaning": "To study a subject as your main field for a college degree; here it names her undergraduate program.",
+            "synonyms": [
+              "specialize in",
+              "study"
+            ],
+            "antonyms": [
+              "minor in"
+            ],
+            "examples": [
+              "I majored in economics but ended up working in design.",
+              "What are you planning to major in?"
+            ],
+            "historicalEvolution": "American college usage: major as a noun for a main subject is recorded from the 1890s, and the verb “major in” from the early 1900s."
+          },
+          {
+            "term": "minor in",
+            "chinese": "辅修",
+            "ipa": "/ˈmaɪnɚ ɪn/",
+            "originalMeaning": "To take a smaller, secondary program of courses alongside your major; here “with a minor in journalism” adds her secondary field.",
+            "synonyms": [
+              "take a minor in",
+              "study on the side"
+            ],
+            "antonyms": [
+              "major in"
+            ],
+            "examples": [
+              "She's a biology major with a minor in Spanish.",
+              "He minored in music just because he loved it."
+            ],
+            "historicalEvolution": "Formed in American college usage in the early 20th century as the counterpart of “major.”"
+          },
+          {
+            "term": "broadcasting",
+            "chinese": "播音；广播电视",
+            "ipa": "/ˈbrɔdˌkæstɪŋ/",
+            "originalMeaning": "Transmitting programs by radio or television, or the profession of presenting them; here it is the field she studied.",
+            "synonyms": [
+              "broadcast media",
+              "on-air work"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He got his start in broadcasting as a college radio DJ.",
+              "Sports broadcasting is a tough field to break into."
+            ],
+            "historicalEvolution": "Broadcast first meant scattering seed by hand (1700s); it was applied to radio transmission in the early 1920s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪ ˈmeɪdʒɚd ɪn ˈbrɔdˌkæstɪŋ ænd ˈhoʊstɪŋ | æz ən ˌʌndɚˈɡrædʒuət | wɪð ə ˈmaɪnɚ ɪn ˈdʒɝnəˌlɪzəm/",
+          "fastIpa": "/aɪ ˈmeɪdʒɚdɪn ˈbrɔdˌkæstɪŋ ən ˈhoʊstɪŋ | əz ən ˌʌndɚˈɡrædʒuət | wɪð ə ˈmaɪnɚɪn ˈdʒɝnəˌlɪzm̩/",
+          "carefulSpeakerGuide": "i MA-jored in BROAD-cast-ing and HOST-ing / as an un-der-GRAD-u-ate, / with a MI-nor in JOUR-nal-ism.",
+          "fastSpeechFeatures": [
+            "“majored in”: the /d/ links into “in,” [ˈmeɪdʒɚdɪn].",
+            "“and”: weak form [ən].",
+            "“as an”: weak [əz ən], linked.",
+            "“journalism”: the last syllable is a syllabic /m/, [ˈdʒɝnəˌlɪzm̩]."
+          ],
+          "intonationAndChunking": "I majored in BROADcasting and HOSTing ↗ / as an underGRADuate, ↗ / with a minor in JOURnalism. ↘ — the focus falls on the two fields, with the final fall on “journalism.”",
+          "keyDifference": "Careful delivery separates three thought groups with clear pauses; fluent delivery links “majored in” and “minor in,” weakens “and” and “as an,” and lets the middle phrase pass quickly at a lower pitch."
+        },
+        "grammar": {
+          "structure": "Main clause “I majored in broadcasting and hosting,” followed by the role phrase “as an undergraduate” and the add-on phrase “with a minor in journalism.”",
+          "points": [
+            {
+              "label": "Prepositional verb",
+              "excerpt": "majored in",
+              "explanation": "“major” takes the preposition “in” before the subject studied; dropping it (“I majored broadcasting”) is a common learner error."
+            },
+            {
+              "label": "as + role phrase",
+              "excerpt": "as an undergraduate",
+              "explanation": "“as” here means “in the role or stage of,” locating the major in her undergraduate years without a separate time clause like “when I was an undergraduate.”"
+            },
+            {
+              "label": "Prepositional phrase adding information (with)",
+              "excerpt": "with a minor in journalism",
+              "explanation": "A with-phrase tacks on a second, related fact without starting a new clause; it is lighter than “and I minored in journalism.”"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot inside a university broadcasting studio: a young Chinese woman sits at an anchor desk with a microphone, rehearsing a newscast while a classmate operates a camera in the foreground, a stack of journalism textbooks beside her; cool studio lighting with warm practical lamps. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈmeɪdʒɚdɪn ˈbrɔdˌkæstɪŋ ən ˈhoʊstɪŋ | əz ən ˌʌndɚˈɡrædʒuət | wɪð ə ˈmaɪnɚɪn ˈdʒɝnəˌlɪzm̩/"
+      },
+      "sourceText": "Undergraduate majoring in broadcasting and hosting art Minor in journalism"
+    },
+    {
+      "id": "05",
+      "text": "I ranked second in my class by GPA.",
+      "speaker": "张诗雯",
+      "ipa": "/aɪ ˈræŋk ˈsɛkənɪn mə ˈklæs baɪ ˌdʒi pi ˈeɪ/",
+      "image": "rednote/live-lep089/05.webp",
+      "sourcePanels": [
+        6
+      ],
+      "focus": "ranked second",
+      "analysis": {
+        "translation": "按绩点算，我在班上排第二。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural American academic phrasing: GPA is the standard US measure of grades, and “ranked second in my class” is exactly how Americans state class rank.",
+          "evidence": [
+            "“ranked second in my class” uses rank as an intransitive verb with an ordinal, the usual résumé and interview wording.",
+            "“by GPA” names the yardstick; GPA (grade point average) is a characteristically American term.",
+            "In casual speech many would shorten it to “I was second in my class.”"
+          ]
+        },
+        "terms": [
+          {
+            "term": "rank second",
+            "chinese": "排名第二",
+            "ipa": "/ˈræŋk ˈsɛkənd/",
+            "originalMeaning": "To hold the second position in an ordered list; here her position among classmates by grades.",
+            "synonyms": [
+              "come in second",
+              "place second",
+              "be number two"
+            ],
+            "antonyms": [
+              "rank last",
+              "rank first"
+            ],
+            "examples": [
+              "The city ranked second in the country for park access.",
+              "Our team ranked second out of forty in the hackathon."
+            ],
+            "historicalEvolution": "Rank comes from Old French ranc “row, line”; the verb sense “to hold a place in a ranking” dates from the 1600s."
+          },
+          {
+            "term": "GPA",
+            "chinese": "平均绩点",
+            "ipa": "/ˌdʒi pi ˈeɪ/",
+            "originalMeaning": "Grade point average, a number (usually on a 4.0 scale in the US) summarizing a student's grades; here the basis for her class rank.",
+            "synonyms": [
+              "grade point average",
+              "grades"
+            ],
+            "antonyms": [],
+            "examples": [
+              "You need at least a 3.0 GPA to keep the scholarship.",
+              "My GPA dropped a little the semester I worked two jobs."
+            ],
+            "historicalEvolution": "The grade point system developed in US colleges in the late 1800s and early 1900s; the abbreviation GPA became common in the mid-20th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪ ˈræŋkt ˈsɛkənd ɪn maɪ ˈklæs | baɪ ˌdʒi pi ˈeɪ/",
+          "fastIpa": "/aɪ ˈræŋk ˈsɛkənɪn mə ˈklæs baɪ ˌdʒi pi ˈeɪ/",
+          "carefulSpeakerGuide": "i RANKED SEC-ond in my CLASS / by g-p-A.",
+          "fastSpeechFeatures": [
+            "“ranked second”: the past-tense /t/ merges into the following /s/ and is barely heard, [ˈræŋk ˈsɛkənd].",
+            "“second in”: the final /d/ drops and /n/ links to “in,” [ˈsɛkənɪn].",
+            "“my”: weak [mə]."
+          ],
+          "intonationAndChunking": "I ranked SECond in my CLASS ↗ / by G-P-A. ↘ — focus on “second”; the initialism carries the final fall on its last letter.",
+          "keyDifference": "Careful delivery keeps the /t/ of “ranked” and the /d/ of “second”; fluent delivery lets both consonants fade into a cluster and links “second in my” into one stretch."
+        },
+        "grammar": {
+          "structure": "One main clause: subject “I” + intransitive verb “ranked” + ordinal complement “second” + place phrase “in my class” + criterion phrase “by GPA.”",
+          "points": [
+            {
+              "label": "Verb + ordinal complement",
+              "excerpt": "ranked second",
+              "explanation": "“rank” is used intransitively and the ordinal “second” follows directly, with no “the” or “place”; “ranked the second” would be wrong."
+            },
+            {
+              "label": "by + criterion",
+              "excerpt": "by GPA",
+              "explanation": "“by” introduces the measure used for the ranking (compare “by revenue,” “by population”)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a university academic transcript and a printed class ranking sheet on a wooden desk, a young woman's hand resting beside them holding a highlighter, soft daylight from a window; the paper content is blurred and unreadable. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈræŋk ˈsɛkənɪn mə ˈklæs baɪ ˌdʒi pi ˈeɪ/"
+      },
+      "sourceText": "Second place in grades"
+    },
+    {
+      "id": "06",
+      "text": "I was admitted to Communication University of China through the recommended-admission track and continued into its master's program in broadcasting.",
+      "speaker": "张诗雯",
+      "ipa": "/aɪ wəz ədˈmɪɾɪd tə kəˌmjunəˈkeɪʃən ˌjunəˈvɝsəɾi ə ˈtʃaɪnə | θru ðə ˌrɛkəˈmɛndɪd ədˈmɪʃən ˌtræk | ən kənˈtɪnjud ˌɪntu ɪts ˈmæstɚz ˈproʊɡræm ɪn ˈbrɔdˌkæstɪŋ/",
+      "image": "rednote/live-lep089/06.webp",
+      "sourcePanels": [
+        7,
+        8
+      ],
+      "focus": "recommended-admission track",
+      "analysis": {
+        "translation": "我通过推免保研留在了中国传媒大学，继续读播音方向的硕士。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes, with one caveat — the sentence is grammatical and clear, but “recommended-admission track” is a coined label for China's baoyan system, which has no US counterpart. An American listener needs it spelled out, for example: “I was admitted to the master's program without taking the entrance exam, based on my undergraduate record.”",
+          "evidence": [
+            "“was admitted to” is the standard formal passive for being accepted by a school.",
+            "“continued into its master's program” is natural; “its” refers back to the university.",
+            "“recommended-admission track” is not an established English term, so it reads as a translation.",
+            "“program in broadcasting” follows the usual pattern “a master's program in + field.”"
+          ]
+        },
+        "terms": [
+          {
+            "term": "be admitted to",
+            "chinese": "被……录取",
+            "ipa": "/bi ədˈmɪtɪd tu/",
+            "originalMeaning": "To be officially accepted into a school, program, or institution; here her acceptance into graduate study.",
+            "synonyms": [
+              "be accepted into",
+              "get into"
+            ],
+            "antonyms": [
+              "be rejected by",
+              "be turned down by"
+            ],
+            "examples": [
+              "She was admitted to three law schools and picked the one closest to home.",
+              "Only about ten percent of applicants are admitted to the program."
+            ],
+            "historicalEvolution": "Admit comes from Latin admittere “to let in”; the sense of accepting someone into a school or society dates from Middle English."
+          },
+          {
+            "term": "recommended-admission track",
+            "chinese": "推荐免试（保研）",
+            "ipa": "/ˌrɛkəˈmɛndɪd ədˈmɪʃən ˌtræk/",
+            "originalMeaning": "A descriptive English label for China's system in which top undergraduates are recommended for graduate school without the national entrance exam; here the route by which she got into her master's program.",
+            "synonyms": [
+              "exam-exempt admission",
+              "direct admission"
+            ],
+            "antonyms": [
+              "entrance-exam route"
+            ],
+            "examples": [
+              "Students on the recommended-admission track still have to pass an interview.",
+              "She skipped the entrance exam because she qualified for the recommended-admission track."
+            ],
+            "historicalEvolution": "A recent descriptive coinage for the Chinese term tuijian mianshi; “track” in the sense of a path through an education system is 20th-century American usage."
+          },
+          {
+            "term": "continue into",
+            "chinese": "继续进入（下一阶段）",
+            "ipa": "/kənˈtɪnju ˌɪntu/",
+            "originalMeaning": "To move on without a break into the next stage of something; here going straight from undergraduate to graduate study.",
+            "synonyms": [
+              "go on to",
+              "move on to"
+            ],
+            "antonyms": [
+              "drop out of",
+              "stop at"
+            ],
+            "examples": [
+              "Most of the interns continue into full-time roles.",
+              "The rain is expected to continue into the weekend."
+            ],
+            "historicalEvolution": "Continue is from Latin continuare “to join together, make continuous,” in English since the 1300s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪ wəz ədˈmɪtɪd tu kəˌmjunəˈkeɪʃən ˌjunəˈvɝsəti əv ˈtʃaɪnə | θru ðə ˌrɛkəˈmɛndɪd ədˈmɪʃən ˌtræk | ænd kənˈtɪnjud ˌɪntu ɪts ˈmæstɚz ˈproʊɡræm ɪn ˈbrɔdˌkæstɪŋ/",
+          "fastIpa": "/aɪ wəz ədˈmɪɾɪd tə kəˌmjunəˈkeɪʃən ˌjunəˈvɝsəɾi ə ˈtʃaɪnə | θru ðə ˌrɛkəˈmɛndɪd ədˈmɪʃən ˌtræk | ən kənˈtɪnjud ˌɪntu ɪts ˈmæstɚz ˈproʊɡræm ɪn ˈbrɔdˌkæstɪŋ/",
+          "carefulSpeakerGuide": "i was ad-MIT-ted to com-mu-ni-CA-tion u-ni-VER-si-ty of CHI-na / through the rec-om-MEND-ed ad-MIS-sion TRACK / and con-TIN-ued in-to its MAS-ter's PRO-gram in BROAD-cast-ing.",
+          "fastSpeechFeatures": [
+            "“admitted to”: flapped /t/, [ədˈmɪɾɪd], and “to” weakens to [tə].",
+            "“was”: weak [wəz].",
+            "“University of”: flap in [ˈvɝsəɾi]; “of” reduces to [ə] before “China.”",
+            "“and”: weak form [ən]."
+          ],
+          "intonationAndChunking": "I was admitted to Communication University of CHINA ↗ / through the recommended-adMISSion track ↗ / and continued into its MASter's program in BROADcasting. ↘ — focus on the admission route and on “master's.”",
+          "keyDifference": "Careful delivery pauses between the three chunks and keeps “of” and “and” full; fluent delivery flaps “admitted” and “University,” weakens the function words, and runs each chunk as one breath."
+        },
+        "grammar": {
+          "structure": "Main clause in the passive, “I was admitted to Communication University of China,” + means phrase “through the recommended-admission track,” + coordinated verb phrase sharing the subject, “and continued into its master's program in broadcasting.”",
+          "points": [
+            {
+              "label": "Passive voice",
+              "excerpt": "was admitted to",
+              "explanation": "The school does the admitting, so the passive keeps the speaker as subject; it is the normal form for acceptance (“I was accepted,” “I got in” informally)."
+            },
+            {
+              "label": "through + means",
+              "excerpt": "through the recommended-admission track",
+              "explanation": "“through” names the channel or procedure that made the admission possible, like “through a scholarship.”"
+            },
+            {
+              "label": "Coordinated verb phrases sharing one subject",
+              "excerpt": "and continued into its master's program in broadcasting",
+              "explanation": "The second verb is active while the first is passive, yet both share “I”; this is grammatical because only the subject, not the auxiliary “was,” is shared."
+            },
+            {
+              "label": "Possessive determiner reference",
+              "excerpt": "its",
+              "explanation": "“its” refers back to the university, making clear the master's program belongs to the same school."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young Chinese woman in a graduation gown on a university campus, holding an admission letter in an envelope and smiling as she walks toward a modern media-school building with broadcast antennas on its roof; soft late-afternoon sunlight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ wəz ədˈmɪɾɪd tə kəˌmjunəˈkeɪʃən ˌjunəˈvɝsəɾi ə ˈtʃaɪnə | θru ðə ˌrɛkəˈmɛndɪd ədˈmɪʃən ˌtræk | ən kənˈtɪnjud ˌɪntu ɪts ˈmæstɚz ˈproʊɡræm ɪn ˈbrɔdˌkæstɪŋ/"
+      },
+      "sourceText": "Baoyan arrived at the middle transmission Continue to study at Boshuo"
+    },
+    {
+      "id": "07",
+      "text": "Actually, I came here with a question in mind.",
+      "speaker": "张诗雯",
+      "ipa": "/ˈæktʃəli | aɪ ˈkeɪm ˈhɪr wɪð ə ˈkwɛstʃənɪn ˈmaɪnd/",
+      "image": "rednote/live-lep089/07.webp",
+      "sourcePanels": [
+        9
+      ],
+      "focus": "with a question in mind",
+      "analysis": {
+        "translation": "其实，我是带着一个问题来的。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, idiomatic English everywhere, a good way to pivot from credentials to the real point of a self-introduction.",
+          "evidence": [
+            "“Actually,” at the start signals a shift to something more important or surprising.",
+            "“with a question in mind” is the idiomatic way to say she arrived with a question she wants to answer.",
+            "“came here” is the plain, natural verb for showing up at an audition or event."
+          ]
+        },
+        "terms": [
+          {
+            "term": "actually",
+            "chinese": "其实",
+            "ipa": "/ˈæktʃuəli/",
+            "originalMeaning": "A discourse marker that introduces a correction, a shift, or something the listener may not expect; here it turns from her résumé to her real motive.",
+            "synonyms": [
+              "in fact",
+              "as it happens",
+              "to be honest"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Actually, I think I left my wallet in the car.",
+              "I don't mind the rain, actually."
+            ],
+            "historicalEvolution": "From actual (Latin actualis “active, practical”); the sense “in fact” dates from the 1500s, and its use as a conversational softener grew in the 20th century."
+          },
+          {
+            "term": "have something in mind",
+            "chinese": "心里想着……；带着……的想法",
+            "ipa": "/ˈhæv ˈsʌmθɪŋ ɪn ˈmaɪnd/",
+            "originalMeaning": "To be thinking of a particular thing, plan, or purpose; here “with a question in mind” means she arrived carrying a specific question.",
+            "synonyms": [
+              "be thinking of",
+              "have in view"
+            ],
+            "antonyms": [
+              "have no idea"
+            ],
+            "examples": [
+              "Did you have a particular restaurant in mind?",
+              "They designed the park with kids in mind."
+            ],
+            "historicalEvolution": "Mind is Old English gemynd “memory, thought”; “have in mind” in the sense of intending or thinking of is recorded from the 1500s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈæktʃuəli | aɪ ˈkeɪm ˈhɪr wɪð ə ˈkwɛstʃən ɪn ˈmaɪnd/",
+          "fastIpa": "/ˈæktʃəli | aɪ ˈkeɪm ˈhɪr wɪð ə ˈkwɛstʃənɪn ˈmaɪnd/",
+          "carefulSpeakerGuide": "AC-tu-al-ly, / i CAME HERE with a QUES-tion in MIND.",
+          "fastSpeechFeatures": [
+            "“Actually”: often three syllables, [ˈæktʃəli].",
+            "“question in”: final /n/ links into “in,” [ˈkwɛstʃənɪn].",
+            "“with a”: linked and unstressed, [wɪðə]."
+          ],
+          "intonationAndChunking": "ACtually, ↗ / I came here with a QUESTion in mind. ↘ — focus on “question”; “in mind” trails off after it.",
+          "keyDifference": "Careful delivery says all four syllables of “Actually” and pauses after it; fluent delivery shortens it to three and links “question in mind” smoothly."
+        },
+        "grammar": {
+          "structure": "Sentence adverb “Actually,” + main clause “I came here” + with-phrase “with a question in mind.”",
+          "points": [
+            {
+              "label": "Sentence adverb (discourse marker)",
+              "excerpt": "Actually,",
+              "explanation": "Set off by a comma, it comments on the whole sentence rather than modifying the verb, signaling a turn in what she is saying."
+            },
+            {
+              "label": "with + object + prepositional phrase",
+              "excerpt": "with a question in mind",
+              "explanation": "A with-construction describing her state as she came: the object “a question” plus “in mind” works like a small clause (“a question was in my mind”)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium close-up in a TV audition studio: a young Chinese woman in a dark blazer leans slightly forward toward the judges with a thoughtful, earnest expression, one finger raised as if posing a question; soft key light and dim background. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈæktʃəli | aɪ ˈkeɪm ˈhɪr wɪð ə ˈkwɛstʃənɪn ˈmaɪnd/"
+      },
+      "sourceText": "In fact, I came here for a question"
+    },
+    {
+      "id": "08",
+      "text": "It's a question I've been thinking about for five years.",
+      "speaker": "张诗雯",
+      "ipa": "/ɪts ə ˈkwɛstʃən aɪv bɪn ˈθɪŋkɪŋ əˈbaʊ fɚ ˈfaɪv ˈjɪrz/",
+      "image": "rednote/live-lep089/08.webp",
+      "sourcePanels": [
+        10
+      ],
+      "focus": "been thinking about",
+      "analysis": {
+        "translation": "这个问题我已经想了五年了。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural English everywhere; the present perfect progressive with “for five years” is exactly how a native speaker says a question has occupied her up to now.",
+          "evidence": [
+            "“I've been thinking about” stresses an ongoing process continuing to the present.",
+            "“a question I've been thinking about” drops the optional relative pronoun “that,” as speech usually does.",
+            "“It's” points back to the question just mentioned."
+          ]
+        },
+        "terms": [
+          {
+            "term": "think about",
+            "chinese": "思考；琢磨",
+            "ipa": "/ˈθɪŋk əˌbaʊt/",
+            "originalMeaning": "To turn something over in your mind, consider it; here a question she has kept considering for years.",
+            "synonyms": [
+              "mull over",
+              "ponder",
+              "reflect on"
+            ],
+            "antonyms": [
+              "ignore",
+              "forget about"
+            ],
+            "examples": [
+              "I've been thinking about going back to school.",
+              "Take a few days and think about the offer."
+            ],
+            "historicalEvolution": "Think is Old English þencan; the combination with “about” for considering a topic is attested from Middle English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪts ə ˈkwɛstʃən aɪv bɪn ˈθɪŋkɪŋ əˈbaʊt | fɚ ˈfaɪv ˈjɪrz/",
+          "fastIpa": "/ɪts ə ˈkwɛstʃən aɪv bɪn ˈθɪŋkɪŋ əˈbaʊ fɚ ˈfaɪv ˈjɪrz/",
+          "carefulSpeakerGuide": "it's a QUES-tion i've been THINK-ing a-BOUT / for FIVE YEARS.",
+          "fastSpeechFeatures": [
+            "“been”: weak [bɪn].",
+            "“about for”: the /t/ is unreleased or dropped before /f/, [əˈbaʊ fɚ].",
+            "“for”: weak [fɚ]."
+          ],
+          "intonationAndChunking": "It's a QUESTion I've been thinking about ↗ / for FIVE years. ↘ — focus on “five years,” the length of time.",
+          "keyDifference": "Careful delivery releases the /t/ in “about” and pauses before “for”; fluent delivery swallows the /t/ and runs straight through to “five years.”"
+        },
+        "grammar": {
+          "structure": "Main clause “It's a question” + contact relative clause “I've been thinking about” modifying “question” + duration phrase “for five years.”",
+          "points": [
+            {
+              "label": "Present perfect progressive",
+              "excerpt": "I've been thinking about",
+              "explanation": "have + been + -ing marks an activity that started in the past and is still going on; simple past “I thought about it” would suggest it is over."
+            },
+            {
+              "label": "Contact relative clause (relative pronoun omitted)",
+              "excerpt": "a question I've been thinking about",
+              "explanation": "“that” is left out because it is the object of “about”; the preposition stays at the end, which is normal in speech."
+            },
+            {
+              "label": "Duration with for",
+              "excerpt": "for five years",
+              "explanation": "“for” plus a length of time goes with the perfect to measure time up to now; “since” would need a starting point instead."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young Chinese woman at a desk late at night in a small dorm room, chin resting on her hand, gazing at a wall covered with photos of herself on news shoots and a few handwritten notes, lost in thought; warm desk-lamp light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪts ə ˈkwɛstʃən aɪv bɪn ˈθɪŋkɪŋ əˈbaʊ fɚ ˈfaɪv ˈjɪrz/"
+      },
+      "sourceText": "This is also a question I have been thinking about for 5 years"
+    },
+    {
+      "id": "09",
+      "text": "If I'm going to express myself as a host, what gives me confidence?",
+      "speaker": "张诗雯",
+      "ipa": "/ɪf əm ˈɡʌnə ɪkˈsprɛs məˈsɛlf əz ə ˈhoʊst | ˈwʌt ˈɡɪvz mi ˈkɑnfədəns/",
+      "image": "rednote/live-lep089/09.webp",
+      "sourcePanels": [
+        11,
+        12
+      ],
+      "focus": "what gives me confidence",
+      "analysis": {
+        "translation": "如果我要以主持人的身份表达自己，我的底气从哪儿来？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — grammatical and understandable; the conditional with “be going to” and the direct question are natural. “Express myself as a host” is a little abstract, so many Americans would phrase the idea as “What gives me the confidence to speak as a host?”",
+          "evidence": [
+            "“If I'm going to” is idiomatic for a condition that is a plan or goal.",
+            "“what gives me confidence” is natural, though “the confidence” is more common when the purpose is implied.",
+            "“express myself as a host” is clear but abstract; “speak on air” or “be a host” would be more concrete."
+          ]
+        },
+        "terms": [
+          {
+            "term": "express yourself",
+            "chinese": "表达自己",
+            "ipa": "/ɪkˈsprɛs jɚˈsɛlf/",
+            "originalMeaning": "To communicate your thoughts, feelings, or personality in words or actions; here speaking in her own voice as a host.",
+            "synonyms": [
+              "speak your mind",
+              "communicate"
+            ],
+            "antonyms": [
+              "hold back",
+              "keep quiet"
+            ],
+            "examples": [
+              "Some kids express themselves better through drawing than talking.",
+              "He's never been good at expressing himself in meetings."
+            ],
+            "historicalEvolution": "Express is from Latin exprimere “to press out”; the reflexive “express oneself” has been used since the 1600s."
+          },
+          {
+            "term": "give someone confidence",
+            "chinese": "给某人底气",
+            "ipa": "/ˈɡɪv ˈsʌmˌwʌn ˈkɑnfədəns/",
+            "originalMeaning": "To make someone feel sure of their abilities; here asking what her self-assurance as a host rests on.",
+            "synonyms": [
+              "reassure",
+              "embolden",
+              "give someone a boost"
+            ],
+            "antonyms": [
+              "undermine someone's confidence",
+              "shake someone"
+            ],
+            "examples": [
+              "Practicing in front of friends gave me the confidence to speak at the wedding.",
+              "Good reviews from early users gave the team confidence."
+            ],
+            "historicalEvolution": "Confidence comes from Latin confidentia “firm trust,” in English since the 1400s; the sense of self-assurance followed shortly after."
+          },
+          {
+            "term": "host",
+            "chinese": "主持人",
+            "ipa": "/ˈhoʊst/",
+            "originalMeaning": "A person who presents a television or radio program; originally someone who receives guests.",
+            "synonyms": [
+              "presenter",
+              "anchor",
+              "emcee"
+            ],
+            "antonyms": [
+              "guest"
+            ],
+            "examples": [
+              "The talk show host kept the interview light and funny.",
+              "She hosts a weekly podcast about personal finance."
+            ],
+            "historicalEvolution": "From Old French hoste, Latin hospes “guest, host”; the broadcasting sense dates from early American radio in the 1920s–30s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪf aɪm ˈɡoʊɪŋ tu ɪkˈsprɛs maɪˈsɛlf æz ə ˈhoʊst | ˈwʌt ˈɡɪvz mi ˈkɑnfədəns/",
+          "fastIpa": "/ɪf əm ˈɡʌnə ɪkˈsprɛs məˈsɛlf əz ə ˈhoʊst | ˈwʌt ˈɡɪvz mi ˈkɑnfədəns/",
+          "carefulSpeakerGuide": "if i'm GO-ing to ex-PRESS my-SELF as a HOST, / WHAT GIVES me CON-fi-dence?",
+          "fastSpeechFeatures": [
+            "“I'm going to”: reduces to [əm ˈɡʌnə] in fluent speech.",
+            "“myself”: weak first syllable, [məˈsɛlf].",
+            "“as a”: weak [əz ə].",
+            "“what gives”: the /t/ is unreleased before /ɡ/, [ˈwʌt̚ ˈɡɪvz]."
+          ],
+          "intonationAndChunking": "If I'm going to express myself as a HOST, ↗ / what gives me CONfidence? ↘ — a wh-question normally falls; focus on “host” and “confidence.”",
+          "keyDifference": "Careful delivery says “going to” in full and pauses at the comma; fluent delivery reduces it to “gonna,” weakens “myself” and “as a,” and drives toward “confidence.”"
+        },
+        "grammar": {
+          "structure": "Conditional clause “If I'm going to express myself as a host” + main wh-question “what gives me confidence?”",
+          "points": [
+            {
+              "label": "Conditional with be going to",
+              "excerpt": "If I'm going to express myself",
+              "explanation": "“be going to” in an if-clause states an intention (“if this is what I plan to do”), not a prediction; plain “If I express myself” would sound like an ordinary occasion."
+            },
+            {
+              "label": "Reflexive pronoun",
+              "excerpt": "myself",
+              "explanation": "“express” needs an object here, and when the object is the subject it must be reflexive; “express me” is ungrammatical."
+            },
+            {
+              "label": "Subject wh-question (no do-support)",
+              "excerpt": "what gives me confidence",
+              "explanation": "“what” is the subject, so there is no “does” and no inversion: “What gives me…,” not “What does give me…”."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young Chinese woman standing alone in an empty TV studio before the cameras roll, holding a microphone at her side and looking into the lens with a searching, determined expression; dramatic but natural spotlight from above, dim surroundings. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪf əm ˈɡʌnə ɪkˈsprɛs məˈsɛlf əz ə ˈhoʊst | ˈwʌt ˈɡɪvz mi ˈkɑnfədəns/"
+      },
+      "sourceText": "If you want to express it as a host What is my confidence?"
+    },
+    {
+      "id": "10",
+      "text": "To find the answer to that question, I put myself through the wringer for five years.",
+      "speaker": "张诗雯",
+      "ipa": "/tə ˈfaɪnd ði ˈænsɚ tə ðæt̚ ˈkwɛstʃən | aɪ ˈpʊt̚ məˈsɛlf θru ðə ˈrɪŋɚ fɚ ˈfaɪv ˈjɪrz/",
+      "image": "rednote/live-lep089/10.webp",
+      "sourcePanels": [
+        13,
+        14
+      ],
+      "focus": "put myself through the wringer",
+      "analysis": {
+        "translation": "为了找到这个问题的答案，我把自己折腾了整整五年。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — “put … through the wringer” is a common informal idiom in American (and British) English. Using it reflexively is less usual than “went through the wringer” or putting someone else through it, but it is clear and vivid for saying she pushed herself through hard experiences.",
+          "evidence": [
+            "“To find the answer to that question” correctly uses “answer to,” not “answer of.”",
+            "“put myself through the wringer” is idiomatic; “I went through the wringer” is the more frequent form.",
+            "Simple past with “for five years” fits because she presents the five years as a finished stretch."
+          ]
+        },
+        "terms": [
+          {
+            "term": "put someone through the wringer",
+            "chinese": "让某人吃尽苦头；狠狠折腾某人",
+            "ipa": "/ˈpʊt ˈsʌmˌwʌn θru ðə ˈrɪŋɚ/",
+            "originalMeaning": "To subject someone to a very demanding or stressful experience; literally, to squeeze them like wet laundry through a wringer's rollers. Here she put herself through tough assignments.",
+            "synonyms": [
+              "put someone through hell",
+              "push someone to the limit",
+              "run someone ragged"
+            ],
+            "antonyms": [
+              "go easy on",
+              "take it easy"
+            ],
+            "examples": [
+              "That divorce really put him through the wringer.",
+              "The final round of interviews put every candidate through the wringer."
+            ],
+            "historicalEvolution": "A wringer was a household device with two rollers for squeezing water out of washed clothes, common from the 19th century; the figurative “through the wringer” is recorded from the early 20th century."
+          },
+          {
+            "term": "the answer to",
+            "chinese": "……的答案",
+            "ipa": "/ði ˈænsɚ tu/",
+            "originalMeaning": "The reply or solution to a question or problem; English uses “to,” not “of,” after answer.",
+            "synonyms": [
+              "the solution to",
+              "the key to"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Nobody knew the answer to the last trivia question.",
+              "More money isn't always the answer to a staffing problem."
+            ],
+            "historicalEvolution": "Answer is Old English andswaru, originally a sworn reply; “answer to” has been the standard pattern since Middle English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/tu ˈfaɪnd ði ˈænsɚ tu ðæt ˈkwɛstʃən | aɪ ˈpʊt maɪˈsɛlf θru ðə ˈrɪŋɚ fɔr ˈfaɪv ˈjɪrz/",
+          "fastIpa": "/tə ˈfaɪnd ði ˈænsɚ tə ðæt̚ ˈkwɛstʃən | aɪ ˈpʊt̚ məˈsɛlf θru ðə ˈrɪŋɚ fɚ ˈfaɪv ˈjɪrz/",
+          "carefulSpeakerGuide": "to FIND the AN-swer to THAT QUES-tion, / i PUT my-SELF through the WRING-er for FIVE YEARS.",
+          "fastSpeechFeatures": [
+            "“To” and “to that”: weak [tə].",
+            "“that question”: /t/ unreleased before /k/, [ðæt̚ ˈkwɛstʃən].",
+            "“put myself”: /t/ unreleased before /m/, [ˈpʊt̚ məˈsɛlf].",
+            "“wringer”: no /g/ sound, [ˈrɪŋɚ]."
+          ],
+          "intonationAndChunking": "To find the ANswer to that question, ↗ / I put myself through the WRINGer ↘ / for FIVE years. ↘ — focus on “wringer,” with a second accent on “five years.”",
+          "keyDifference": "Careful delivery releases every /t/ and pauses at the comma; fluent delivery weakens both “to”s, swallows the /t/s in “that” and “put,” and lands hard on “wringer.”"
+        },
+        "grammar": {
+          "structure": "Fronted infinitive of purpose “To find the answer to that question,” + main clause “I put myself through the wringer” + duration “for five years.”",
+          "points": [
+            {
+              "label": "Infinitive of purpose (fronted)",
+              "excerpt": "To find the answer to that question",
+              "explanation": "A to-infinitive at the start states the goal before the action; it means “in order to” and puts the motive first for emphasis."
+            },
+            {
+              "label": "Idiom with reflexive object",
+              "excerpt": "put myself through the wringer",
+              "explanation": "The idiom normally takes another person as object; “myself” makes her both the one causing and the one suffering the hardship."
+            },
+            {
+              "label": "Simple past with a for-duration",
+              "excerpt": "put myself through the wringer for five years",
+              "explanation": "“put” is past here (same form as present); with “for five years,” simple past frames the period as completed, whereas “I've put myself…” would link it to now."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of an exhausted but determined young Chinese woman reporter in a soaked rain jacket, holding a camera rig on a windswept outdoor location, mud on her boots, wiping rain from her face; overcast natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/tə ˈfaɪnd ði ˈænsɚ tə ðæt̚ ˈkwɛstʃən | aɪ ˈpʊt̚ məˈsɛlf θru ðə ˈrɪŋɚ fɚ ˈfaɪv ˈjɪrz/"
+      },
+      "sourceText": "In order to find the answer to this question I tossed myself for 5 years"
+    },
+    {
+      "id": "11",
+      "text": "Over the past five years, I've interned at all three major central media outlets.",
+      "speaker": "张诗雯",
+      "ipa": "/ˈoʊvɚ ðə ˈpæs ˈfaɪv ˈjɪrz | aɪv ˈɪnˌtɝndət ˈɔl ˈθri ˈmeɪdʒɚ ˈsɛntrəl ˈmidiə ˈaʊtˌlɛts/",
+      "image": "rednote/live-lep089/11.webp",
+      "sourcePanels": [
+        15
+      ],
+      "focus": "interned at",
+      "analysis": {
+        "translation": "过去五年里，我在三大央媒都实习过。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — “I've interned at” uses intern as a verb, which is characteristically American, and the present perfect with “over the past five years” is natural. Only “central media outlets” is a Chinese-specific label (yangmei); for Americans, “China's three major state media outlets” is clearer.",
+          "evidence": [
+            "“intern” as a verb (“I interned at”) is typical American usage; British English prefers “did an internship at.”",
+            "“Over the past five years, I've…” correctly pairs a period up to now with the present perfect.",
+            "“all three major” follows the required order: all + number + adjective + noun.",
+            "“central media outlets” is a literal rendering of the Chinese yangmei; “state media” or “national state broadcasters” is the usual English description."
+          ]
+        },
+        "terms": [
+          {
+            "term": "intern at",
+            "chinese": "在……实习",
+            "ipa": "/ˈɪnˌtɝn æt/",
+            "originalMeaning": "To work for a short period, often for training and little or no pay, at an organization; here her internships at the national media.",
+            "synonyms": [
+              "do an internship at",
+              "train at"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She interned at a law firm the summer before her senior year.",
+              "He's interning at a startup in Austin."
+            ],
+            "historicalEvolution": "Intern, from French interne, was first used in the US for junior doctors (late 1800s); the verb for working as a trainee spread in the 20th century."
+          },
+          {
+            "term": "media outlet",
+            "chinese": "媒体机构",
+            "ipa": "/ˈmidiə ˌaʊtˌlɛt/",
+            "originalMeaning": "An organization that publishes or broadcasts news, such as a newspaper, TV network, or news site; here China's national state media.",
+            "synonyms": [
+              "news organization",
+              "news outlet",
+              "broadcaster"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Several media outlets reported the story before the company confirmed it.",
+              "Local media outlets are struggling to keep reporters on staff."
+            ],
+            "historicalEvolution": "Outlet (an exit or vent) took on the sense of a channel for selling or distributing goods in the 1800s; “media outlet” became common in the late 20th century."
+          },
+          {
+            "term": "over the past five years",
+            "chinese": "在过去五年里",
+            "ipa": "/ˈoʊvɚ ðə ˈpæst ˈfaɪv ˈjɪrz/",
+            "originalMeaning": "Throughout the period ending now; it signals the present perfect and frames achievements as a running total.",
+            "synonyms": [
+              "in the last five years",
+              "during the past five years"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Rents have gone up a lot over the past few years.",
+              "Over the past decade, the town has doubled in size."
+            ],
+            "historicalEvolution": "“over” in the sense of throughout a period has been used since Middle English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈoʊvɚ ðə ˈpæst ˈfaɪv ˈjɪrz | aɪv ˈɪnˌtɝnd æt ˈɔl ˈθri ˈmeɪdʒɚ ˈsɛntrəl ˈmidiə ˈaʊtˌlɛts/",
+          "fastIpa": "/ˈoʊvɚ ðə ˈpæs ˈfaɪv ˈjɪrz | aɪv ˈɪnˌtɝndət ˈɔl ˈθri ˈmeɪdʒɚ ˈsɛntrəl ˈmidiə ˈaʊtˌlɛts/",
+          "carefulSpeakerGuide": "O-ver the PAST FIVE YEARS, / i've IN-terned at ALL THREE MA-jor CEN-tral ME-di-a OUT-lets.",
+          "fastSpeechFeatures": [
+            "“past five”: the /t/ drops between /s/ and /f/, [ˈpæs ˈfaɪv].",
+            "“interned at”: /d/ links into a weak “at,” [ˈɪnˌtɝndət].",
+            "“I've”: the contraction keeps a clear [v] before the vowel."
+          ],
+          "intonationAndChunking": "Over the past FIVE years, ↗ / I've interned at ALL THREE major central media outlets. ↘ — focus on “all three.”",
+          "keyDifference": "Careful delivery keeps the /t/ in “past” and gives “at” full value; fluent delivery drops the /t/, links “interned at,” and stresses “all three” over the rest of the noun phrase."
+        },
+        "grammar": {
+          "structure": "Fronted time phrase “Over the past five years,” + main clause “I've interned at all three major central media outlets.”",
+          "points": [
+            {
+              "label": "Present perfect with an up-to-now period",
+              "excerpt": "Over the past five years, I've interned",
+              "explanation": "A period ending now calls for the present perfect; simple past “I interned” would sound wrong with “over the past five years.”"
+            },
+            {
+              "label": "Order of quantifier, numeral, and adjectives",
+              "excerpt": "all three major central media outlets",
+              "explanation": "“all” precedes the numeral, which precedes descriptive adjectives and the noun modifier “media”; “three all major…” is impossible."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 wide shot of a busy national television newsroom: a young Chinese woman intern with a lanyard badge carries a stack of tapes and a laptop between rows of editors' desks with glowing monitors; cool fluorescent light mixed with daylight from tall windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈoʊvɚ ðə ˈpæs ˈfaɪv ˈjɪrz | aɪv ˈɪnˌtɝndət ˈɔl ˈθri ˈmeɪdʒɚ ˈsɛntrəl ˈmidiə ˈaʊtˌlɛts/"
+      },
+      "sourceText": "In the past 5 years, I have interned in the three major central media"
+    },
+    {
+      "id": "12",
+      "text": "What have I done?",
+      "speaker": "张诗雯",
+      "ipa": "/ˈwʌɾəv aɪ ˈdʌn/",
+      "image": "rednote/live-lep089/12.webp",
+      "sourcePanels": [
+        16
+      ],
+      "focus": "have I done",
+      "analysis": {
+        "translation": "我都做过些什么呢？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural as a rhetorical question that she then answers herself. Out of context, though, “What have I done?” usually expresses regret, so speakers often add a cue such as “So what have I actually done?” to signal a list is coming.",
+          "evidence": [
+            "Present perfect “have I done” fits accomplishments over a period that runs up to now.",
+            "Asking and answering your own question is a common presentation device in English.",
+            "Said with falling, dismayed intonation the same words mean “What a mistake I've made!”"
+          ]
+        },
+        "terms": [
+          {
+            "term": "What have I done?",
+            "chinese": "我做过什么？（也可表示“我干了什么好事！”）",
+            "ipa": "/ˈwʌt həv aɪ ˈdʌn/",
+            "originalMeaning": "A question asking what one has achieved; very often used instead as an exclamation of regret over a mistake. Here it is a rhetorical setup for listing her experiences.",
+            "synonyms": [
+              "What have I accomplished?",
+              "What have I been up to?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I looked at the burned cake and thought, what have I done?",
+              "So what have we done since the last meeting? Let me walk you through it."
+            ],
+            "historicalEvolution": "A plain present perfect question; its common regretful use is long established in English literature and speech."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈwʌt hæv aɪ ˈdʌn/",
+          "fastIpa": "/ˈwʌɾəv aɪ ˈdʌn/",
+          "carefulSpeakerGuide": "WHAT have i DONE?",
+          "fastSpeechFeatures": [
+            "“What have”: /h/ drops and the /t/ flaps, [ˈwʌɾəv].",
+            "“have”: weak form [əv]."
+          ],
+          "intonationAndChunking": "What have I DONE? ↘ — one thought group; focus on “done,” with a lively rather than dismayed tone to show it is rhetorical.",
+          "keyDifference": "Careful delivery pronounces “have” with a full /h/; fluent delivery fuses “What have” into “wudda-v.”"
+        },
+        "grammar": {
+          "structure": "One wh-question: object “What” + auxiliary “have” + subject “I” + past participle “done.”",
+          "points": [
+            {
+              "label": "Present perfect question (subject–auxiliary inversion)",
+              "excerpt": "have I done",
+              "explanation": "The auxiliary “have” moves before the subject because “What” is the object; the present perfect sums up experience up to now."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a TV audition studio: a young Chinese woman in a dark blazer smiles and spreads her hands outward in a rhetorical gesture, about to list her experiences, while two judges in the foreground look on with interest; soft studio lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwʌɾəv aɪ ˈdʌn/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph on a television studio set, a young Chinese woman in a blazer introducing herself to a panel of interviewers, bright studio lighting, cameras at the edge of frame, no text, no captions, no logos, no watermarks."
-   }
-  },
-  {
-   "id": "03",
-   "text": "I completed both my undergraduate and master's studies at Communication University of China.",
-   "speaker": "张诗雯",
-   "ipa": "/aɪ kəmˈplitəd boʊθ maɪ ˌʌndərˈɡrædʒuət ən ˈmæstərz ˈstʌdiz ət kəˌmjunəˈkeɪʃən ˌjunəˈvʌrsəti əv ˈtʃaɪnə/",
-   "image": "rednote/live-lep089/03.webp",
-   "sourcePanels": [
-    3
-   ],
-   "focus": "master's studies",
-   "analysis": {
-    "translation": "我的本科和硕士都是在中国传媒大学读的。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the corrected sentence is natural, precise American English. The machine caption in sourceText ('Both undergraduate and master's degrees are at...') is a word-for-word calque of the Chinese: degrees cannot be 'at' a university in English; a person studies or earns degrees at one. The card says what she means.",
-     "evidence": [
-      "English attaches study to the person ('I completed my studies at...'), not the degrees to the place.",
-      "'Both... and...' correctly pairs the two degree levels she completed at the same university."
-     ]
+    {
+      "id": "13",
+      "text": "At the Zhuhai Airshow, I filmed the J-20 in a downpour.",
+      "speaker": "张诗雯",
+      "ipa": "/ət ðə ˈdʒuˈhaɪ ˈɛrˌʃoʊ | aɪ ˈfɪlmd ðə ˈdʒeɪ ˈtwɛni ɪn ə ˈdaʊnˌpɔr/",
+      "image": "rednote/live-lep089/13.webp",
+      "sourcePanels": [
+        17
+      ],
+      "focus": "in a downpour",
+      "analysis": {
+        "translation": "在珠海航展上，我冒着倾盆大雨拍歼-20。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, vivid English everywhere; “in a downpour” is the idiomatic way to say heavy rain.",
+          "evidence": [
+            "“At the Zhuhai Airshow,” fronts the setting, typical of storytelling.",
+            "“filmed the J-20” uses film as a verb for shooting video, standard in American usage.",
+            "“in a downpour” is the natural collocation; “under heavy rain” would be a Chinese-style calque."
+          ]
+        },
+        "terms": [
+          {
+            "term": "in a downpour",
+            "chinese": "在倾盆大雨中",
+            "ipa": "/ɪn ə ˈdaʊnˌpɔr/",
+            "originalMeaning": "During a sudden, very heavy fall of rain; here the conditions she worked in.",
+            "synonyms": [
+              "in pouring rain",
+              "in a cloudburst",
+              "in a deluge"
+            ],
+            "antonyms": [
+              "in a drizzle",
+              "in clear weather"
+            ],
+            "examples": [
+              "We got caught in a downpour on the walk home.",
+              "The game went on even in a downpour."
+            ],
+            "historicalEvolution": "Formed from down + pour; downpour is recorded from the early 1800s."
+          },
+          {
+            "term": "airshow",
+            "chinese": "航展；飞行表演",
+            "ipa": "/ˈɛrˌʃoʊ/",
+            "originalMeaning": "A public event where aircraft are displayed and perform flying demonstrations.",
+            "synonyms": [
+              "air show",
+              "aviation show",
+              "flying display"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The kids loved the jets at the airshow last summer.",
+              "Traffic near the base is terrible during airshow weekend."
+            ],
+            "historicalEvolution": "Air shows date from the early 1900s, soon after powered flight; the compound is spelled both open and closed."
+          },
+          {
+            "term": "film",
+            "chinese": "拍摄",
+            "ipa": "/ˈfɪlm/",
+            "originalMeaning": "To record something with a video or movie camera; here shooting footage of the fighter jet.",
+            "synonyms": [
+              "shoot",
+              "record",
+              "videotape"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We filmed the whole ceremony on my phone.",
+              "They're filming a commercial on our street today."
+            ],
+            "historicalEvolution": "Film meant a thin layer or membrane in Old English; the cinema sense and the verb “to film” date from the late 1800s and early 1900s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/æt ðə ˈdʒuˈhaɪ ˈɛrˌʃoʊ | aɪ ˈfɪlmd ðə ˈdʒeɪ ˈtwɛnti ɪn ə ˈdaʊnˌpɔr/",
+          "fastIpa": "/ət ðə ˈdʒuˈhaɪ ˈɛrˌʃoʊ | aɪ ˈfɪlmd ðə ˈdʒeɪ ˈtwɛni ɪn ə ˈdaʊnˌpɔr/",
+          "carefulSpeakerGuide": "at the ZHU-HAI AIR-show, / i FILMED the J-TWEN-ty in a DOWN-pour.",
+          "fastSpeechFeatures": [
+            "“At the”: weak [ət ðə].",
+            "“twenty”: the /t/ after /n/ drops, [ˈtwɛni].",
+            "“filmed the”: /d/ is barely released before /ð/."
+          ],
+          "intonationAndChunking": "At the Zhuhai AIRshow, ↗ / I filmed the J-20 in a DOWNpour. ↘ — focus on “downpour.”",
+          "keyDifference": "Careful delivery says “twenty” with its /t/ and pauses after the setting; fluent delivery says “twenny” and runs to the stressed “downpour.”"
+        },
+        "grammar": {
+          "structure": "Fronted place phrase “At the Zhuhai Airshow,” + main clause “I filmed the J-20” + circumstance phrase “in a downpour.”",
+          "points": [
+            {
+              "label": "Fronted place adverbial",
+              "excerpt": "At the Zhuhai Airshow,",
+              "explanation": "Moving the setting to the front, with a comma, sets the scene before the action, a common pattern in lists of experiences."
+            },
+            {
+              "label": "in + weather noun",
+              "excerpt": "in a downpour",
+              "explanation": "English uses “in” for being exposed to weather (“in the rain,” “in a storm”), not “under.”"
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 wide shot at an outdoor airshow in heavy rain: a young Chinese woman camera operator in a soaked poncho tracks a stealth fighter jet roaring low overhead with a shoulder-mounted video camera, raindrops streaking across the frame; gray stormy daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ət ðə ˈdʒuˈhaɪ ˈɛrˌʃoʊ | aɪ ˈfɪlmd ðə ˈdʒeɪ ˈtwɛni ɪn ə ˈdaʊnˌpɔr/"
+      },
+      "sourceText": "At the Zhuhai Air Show, heavy rain chased the J-20"
     },
-    "terms": [
-     {
-      "term": "undergraduate",
-      "chinese": "本科的；本科生",
-      "ipa": "/ˌʌndərˈɡrædʒuət/",
-      "originalMeaning": "Relating to the first university degree (bachelor's level), or a student pursuing it; 'under-' marks it as below the graduate level.",
-      "synonyms": [
-       "bachelor's-level",
-       "college-level"
+    {
+      "id": "14",
+      "text": "I chased Ningxia Tan sheep around their pen at minus nineteen degrees.",
+      "speaker": "张诗雯",
+      "ipa": "/aɪ ˈtʃeɪs ˈnɪŋˈʃjɑ ˈtɑn ˈʃip əˈraʊn ðɚ ˈpɛn | ət ˈmaɪnəs ˌnaɪnˈtin dəˈɡriz/",
+      "image": "rednote/live-lep089/14.webp",
+      "sourcePanels": [
+        18,
+        19
       ],
-      "antonyms": [
-       "graduate",
-       "postgraduate"
-      ],
-      "examples": [
-       "Her undergraduate studies were in broadcasting.",
-       "Undergraduate students share the main library."
-      ],
-      "historicalEvolution": "Graduate is from Latin gradus, 'a step' — the undergraduate stands on the steps below the degree; the word encodes the ladder of degrees."
-     },
-     {
-      "term": "master's studies",
-      "chinese": "硕士阶段的学习",
-      "ipa": "/ˈmæstərz ˈstʌdiz/",
-      "originalMeaning": "Study at the master's-degree level; the possessive 'master's' belongs to the degree name (master's degree).",
-      "synonyms": [
-       "graduate studies",
-       "master's program"
-      ],
-      "antonyms": [
-       "doctoral studies"
-      ],
-      "examples": [
-       "She finished her master's studies last spring.",
-       "His master's studies focused on media."
-      ],
-      "historicalEvolution": "Master here is Latin magister, 'chief, teacher' — the master's degree historically licensed its holder to teach; the apostrophe-s is part of the degree's fixed name."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪ kəmˈplitəd boʊθ maɪ ˌʌndərˈɡrædʒuət ənd ˈmæstərz ˈstʌdiz æt kəˌmjunəˈkeɪʃən ˌjunəˈvʌrsəti ʌv ˈtʃaɪnə/",
-     "fastIpa": "/aɪ kəmˈplitəd boʊθ maɪ ˌʌndərˈɡrædʒuət ən ˈmæstərz ˈstʌdiz ət kəˌmjunəˈkeɪʃən ˌjunəˈvʌrsəti əv ˈtʃaɪnə/",
-     "carefulSpeakerGuide": "I com-PLET-ed BOTH / my un-der-GRAD-u-ate and MAS-ter's STUD-ies / at Com-mu-ni-CA-tion U-ni-VER-si-ty of CHI-na",
-     "fastSpeechFeatures": [
-      "'And' and 'at' reduce to /ən/ and /ət/ in fluent speech.",
-      "The university's full name forms one long closing group — institutional names are never compressed."
-     ],
-     "intonationAndChunking": "I completed both my undergraduate and master's studies ↘ / at Communication University of China ↘ — credentials first, institution as the anchor.",
-     "keyDifference": "Fluent delivery shrinks the connectives; careful delivery articulates the full institutional name word by word, as an introduction demands."
+      "focus": "Tan sheep",
+      "analysis": {
+        "translation": "零下十九度，我在羊圈里追着宁夏滩羊跑。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — clear, grammatical English everywhere. Two details need care with Americans: “minus nineteen degrees” will be heard as Fahrenheit unless she adds “Celsius,” and “Tan sheep” is a Chinese breed name most listeners won't know.",
+          "evidence": [
+            "“chased … around their pen” is the natural phrasing for running after animals inside an enclosure.",
+            "“sheep” is correctly used as a zero plural.",
+            "“at minus nineteen degrees” is fine, but Americans default to Fahrenheit; “at nineteen below (Celsius)” would be clearer."
+          ]
+        },
+        "terms": [
+          {
+            "term": "Tan sheep",
+            "chinese": "滩羊",
+            "ipa": "/ˈtɑn ˈʃip/",
+            "originalMeaning": "A sheep breed from Ningxia in northwest China, known for its curly lambskin and its mutton; here the animals she was filming.",
+            "synonyms": [
+              "Ningxia Tan sheep"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Tan sheep are raised mostly in Ningxia's dry grasslands.",
+              "The restaurant claims its lamb comes from Tan sheep."
+            ],
+            "historicalEvolution": "Tan is the pinyin of the breed's Chinese name tān (“flats, shoals”); the English name is a direct transliteration."
+          },
+          {
+            "term": "chase around",
+            "chinese": "追着……到处跑",
+            "ipa": "/ˈtʃeɪs əˈraʊnd/",
+            "originalMeaning": "To run after someone or something in many directions within an area; here running after the sheep inside their pen.",
+            "synonyms": [
+              "run after",
+              "go after"
+            ],
+            "antonyms": [
+              "run away from"
+            ],
+            "examples": [
+              "The kids chased the dog around the backyard.",
+              "I spent the morning chasing a toddler around the house."
+            ],
+            "historicalEvolution": "Chase is from Old French chacier “to hunt,” in English since the 1300s."
+          },
+          {
+            "term": "pen",
+            "chinese": "（牲畜的）围栏；圈",
+            "ipa": "/ˈpɛn/",
+            "originalMeaning": "A small fenced area for keeping animals; here the sheepfold.",
+            "synonyms": [
+              "enclosure",
+              "fold",
+              "corral"
+            ],
+            "antonyms": [
+              "open range",
+              "pasture"
+            ],
+            "examples": [
+              "The goats got out of their pen again last night.",
+              "Visitors can feed the piglets through the pen fence."
+            ],
+            "historicalEvolution": "Old English penn “enclosure for animals,” unrelated to the writing pen, which comes from Latin penna “feather.”"
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪ ˈtʃeɪst ˈnɪŋˈʃjɑ ˈtɑn ˈʃip əˈraʊnd ðɛr ˈpɛn | æt ˈmaɪnəs ˌnaɪnˈtin dɪˈɡriz/",
+          "fastIpa": "/aɪ ˈtʃeɪs ˈnɪŋˈʃjɑ ˈtɑn ˈʃip əˈraʊn ðɚ ˈpɛn | ət ˈmaɪnəs ˌnaɪnˈtin dəˈɡriz/",
+          "carefulSpeakerGuide": "i CHASED NING-XIA TAN SHEEP a-ROUND their PEN / at MI-nus nine-TEEN de-GREES.",
+          "fastSpeechFeatures": [
+            "“chased Ningxia”: the past-tense /t/ is lost in the cluster, [ˈtʃeɪs ˈnɪŋ…].",
+            "“around their”: /d/ drops before /ð/, [əˈraʊn ðɚ].",
+            "“their”: weak [ðɚ].",
+            "“at”: weak [ət]; “degrees” reduces to [dəˈɡriz]."
+          ],
+          "intonationAndChunking": "I chased Ningxia TAN sheep around their PEN ↗ / at minus nineTEEN degrees. ↘ — focus on the temperature, the hardship detail.",
+          "keyDifference": "Careful delivery keeps the /t/ in “chased” and the /d/ in “around”; fluent delivery drops both and weakens “their” and “at.”"
+        },
+        "grammar": {
+          "structure": "Main clause “I chased Ningxia Tan sheep” + place phrase “around their pen” + condition phrase “at minus nineteen degrees.”",
+          "points": [
+            {
+              "label": "Zero plural noun",
+              "excerpt": "sheep",
+              "explanation": "“sheep” has the same form in singular and plural; “their” shows it is plural here."
+            },
+            {
+              "label": "at + temperature",
+              "excerpt": "at minus nineteen degrees",
+              "explanation": "“at” gives a point on a scale; “minus” (or informal “below”) marks below zero."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 wide shot of a frozen sheep pen on the northwest China steppe in winter: a bundled-up young Chinese woman reporter with a handheld camera runs after a flock of white curly-fleeced sheep, breath visible in the icy air, frost on the wooden fence; low pale winter sun. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈtʃeɪs ˈnɪŋˈʃjɑ ˈtɑn ˈʃip əˈraʊn ðɚ ˈpɛn | ət ˈmaɪnəs ˌnaɪnˈtin dəˈɡriz/"
+      },
+      "sourceText": "In the sheepfold of Ningxia beach sheep at minus 19 degrees Chase Tanyang"
     },
-    "naturalSpeechIpa": "/aɪ kəmˈplitəd boʊθ maɪ ˌʌndərˈɡrædʒuət ən ˈmæstərz ˈstʌdiz ət kəˌmjunəˈkeɪʃən ˌjunəˈvʌrsəti əv ˈtʃaɪnə/",
-    "grammar": {
-     "structure": "Complex declarative clause: subject 'I' + 'completed' + coordinated object 'both my undergraduate and master's studies' + place phrase naming the university.",
-     "points": [
-      {
-       "label": "Correlative 'both... and...'",
-       "excerpt": "both my undergraduate and master's studies",
-       "explanation": "'Both' announces a pair and 'and' delivers its second member — the frame that keeps two degree levels inside one claim about one university."
-      }
-     ]
+    {
+      "id": "15",
+      "text": "In Hangzhou, I jumped into wastewater at a disaster-prevention base, and it didn't reach my chest.",
+      "speaker": "张诗雯",
+      "ipa": "/ɪn ˈhɑŋˈdʒoʊ | aɪ ˈdʒʌmp ˌɪntə ˈweɪstˌwɔɾɚ ət ə dɪˈzæstɚ prɪˈvɛnʃən ˈbeɪs | ən ɪt ˈdɪdn̩ ˈritʃ mə ˈtʃɛst/",
+      "image": "rednote/live-lep089/15.webp",
+      "sourcePanels": [
+        20,
+        21
+      ],
+      "focus": "jumped into",
+      "analysis": {
+        "translation": "在杭州，我在一个防灾基地跳进污水里，水还不到我胸口。",
+        "americanEnglish": {
+          "status": "not_american",
+          "explanation": "No — every word is grammatical, but the closing clause works against the sentence: “and it didn't reach my chest” makes the water sound shallow, which undercuts a list of tough assignments. If the point (as in the Chinese original) is that the water came over her chest, Americans would say “In Hangzhou, I jumped into chest-deep wastewater at a disaster-response training base.”",
+          "evidence": [
+            "“it didn't reach my chest” states that the water stayed below chest level, an odd detail to boast about.",
+            "“chest-deep” or “up to my chest” is the idiomatic way to give water depth.",
+            "“disaster-prevention base” is understandable, but Americans would more likely say “disaster-response training center” or “emergency training facility.”",
+            "“jumped into wastewater” is clear; “sewage” is the blunter everyday word if that is what it was."
+          ]
+        },
+        "terms": [
+          {
+            "term": "jump into",
+            "chinese": "跳进",
+            "ipa": "/ˈdʒʌmp ˌɪntu/",
+            "originalMeaning": "To leap so as to land inside something, such as water; figuratively, to start something eagerly. Here it is literal.",
+            "synonyms": [
+              "leap into",
+              "plunge into",
+              "dive into"
+            ],
+            "antonyms": [
+              "climb out of",
+              "get out of"
+            ],
+            "examples": [
+              "The kids jumped into the lake the minute we arrived.",
+              "She jumped into the new job without much training."
+            ],
+            "historicalEvolution": "Jump appears in English in the early 1500s, of uncertain origin; “into” adds the sense of entering."
+          },
+          {
+            "term": "wastewater",
+            "chinese": "污水；废水",
+            "ipa": "/ˈweɪstˌwɔɾɚ/",
+            "originalMeaning": "Water that has been used and contaminated, such as by households or industry, before treatment.",
+            "synonyms": [
+              "sewage",
+              "dirty water",
+              "effluent"
+            ],
+            "antonyms": [
+              "clean water",
+              "fresh water"
+            ],
+            "examples": [
+              "The plant treats the city's wastewater before releasing it into the river.",
+              "Never let kids play near wastewater drains."
+            ],
+            "historicalEvolution": "A compound of waste + water, used in technical English since the 19th century and common in environmental writing from the late 20th."
+          },
+          {
+            "term": "disaster prevention",
+            "chinese": "防灾",
+            "ipa": "/dɪˈzæstɚ prɪˈvɛnʃən/",
+            "originalMeaning": "Measures taken to stop disasters from happening or to reduce their damage; here used as a modifier for a training base.",
+            "synonyms": [
+              "disaster preparedness",
+              "disaster mitigation"
+            ],
+            "antonyms": [
+              "disaster response"
+            ],
+            "examples": [
+              "The city added flood barriers as part of its disaster prevention plan.",
+              "Schools run disaster prevention drills twice a year."
+            ],
+            "historicalEvolution": "A modern compound; “disaster preparedness” is the more common term in American public agencies."
+          },
+          {
+            "term": "reach",
+            "chinese": "达到（某高度）",
+            "ipa": "/ˈritʃ/",
+            "originalMeaning": "To extend as far as a certain point or level; here how high the water came on her body.",
+            "synonyms": [
+              "come up to",
+              "get to",
+              "rise to"
+            ],
+            "antonyms": [
+              "fall short of"
+            ],
+            "examples": [
+              "The snow reached our knees by morning.",
+              "Her hair reaches all the way down her back."
+            ],
+            "historicalEvolution": "Old English rǣcan “to stretch out, extend”; the sense of extending to a level is early."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪn ˈhɑŋˈdʒoʊ | aɪ ˈdʒʌmpt ˌɪntu ˈweɪstˌwɔtɚ æt ə dɪˈzæstɚ prɪˈvɛnʃən ˈbeɪs | ænd ɪt ˈdɪdənt ˈritʃ maɪ ˈtʃɛst/",
+          "fastIpa": "/ɪn ˈhɑŋˈdʒoʊ | aɪ ˈdʒʌmp ˌɪntə ˈweɪstˌwɔɾɚ ət ə dɪˈzæstɚ prɪˈvɛnʃən ˈbeɪs | ən ɪt ˈdɪdn̩ ˈritʃ mə ˈtʃɛst/",
+          "carefulSpeakerGuide": "in HANG-ZHOU, / i JUMPED in-to WASTE-wa-ter at a di-SAS-ter pre-VEN-tion BASE, / and it DIDN'T REACH my CHEST.",
+          "fastSpeechFeatures": [
+            "“jumped into”: the past-tense /t/ is lost between /p/ and the vowel cluster, [ˈdʒʌmp ˌɪntə].",
+            "“wastewater”: flapped /t/ in “water,” [ˈwɔɾɚ].",
+            "“didn't”: syllabic /n/ with the final /t/ unreleased, [ˈdɪdn̩].",
+            "“and” and “my”: weak [ən], [mə]."
+          ],
+          "intonationAndChunking": "In HANGzhou, ↗ / I jumped into WASTEwater at a disaster-prevention BASE, ↗ / and it DIDN'T reach my chest. ↘ — focus on “wastewater” and on “didn't.”",
+          "keyDifference": "Careful delivery separates three chunks and releases the /t/s; fluent delivery flaps “water,” turns “didn't” into “didn,” and weakens “and,” “at,” and “my.”"
+        },
+        "grammar": {
+          "structure": "Fronted place phrase “In Hangzhou,” + first main clause “I jumped into wastewater at a disaster-prevention base” + coordinated clause “and it didn't reach my chest.”",
+          "points": [
+            {
+              "label": "into for movement",
+              "excerpt": "jumped into",
+              "explanation": "“into” marks movement from outside to inside; “jumped in wastewater” would suggest jumping up and down while already in it."
+            },
+            {
+              "label": "Compound noun as modifier",
+              "excerpt": "disaster-prevention base",
+              "explanation": "The hyphen joins “disaster prevention” into one modifier before “base,” the normal style for a compound placed before a noun."
+            },
+            {
+              "label": "Coordinated clause with pronoun reference",
+              "excerpt": "and it didn't reach my chest",
+              "explanation": "“it” refers back to “wastewater”; the past negative states how high the water came, which, as written, means it stayed below her chest."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium-wide shot at a disaster-response training ground: a young Chinese woman reporter in a life vest and waders stands in murky brown floodwater beside rescue boats and orange-clad trainees, holding a microphone above the water; overcast natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪn ˈhɑŋˈdʒoʊ | aɪ ˈdʒʌmp ˌɪntə ˈweɪstˌwɔɾɚ ət ə dɪˈzæstɚ prɪˈvɛnʃən ˈbeɪs | ən ɪt ˈdɪdn̩ ˈritʃ mə ˈtʃɛst/"
+      },
+      "sourceText": "In Hangzhou, he jumped into the water with a plop It did not reach the sewage of the disaster prevention and mitigation base on the chest"
     },
-    "imagePrompt": "Photorealistic 16:9 photograph on a television studio set, a young Chinese woman in a blazer introducing herself to a panel of interviewers, bright studio lighting, cameras at the edge of frame, no text, no captions, no logos, no watermarks."
-   },
-   "sourceText": "Both undergraduate and master's degrees are at Communication University of China"
-  },
-  {
-   "id": "04",
-   "text": "I majored in broadcasting and hosting as an undergraduate, with a minor in journalism.",
-   "speaker": "张诗雯",
-   "ipa": "/aɪ ˈmeɪdʒərd ɪn ˈbrɔdˌkæstɪŋ ən ˈhoʊstɪŋ æz ən ˌʌndərˈɡrædʒuət wɪð ə ˈmaɪnər ɪn ˈdʒʌrnəˌlɪzəm/",
-   "image": "rednote/live-lep089/04.webp",
-   "sourcePanels": [
-    4,
-    5
-   ],
-   "focus": "with a minor in journalism",
-   "analysis": {
-    "translation": "我本科主修播音与主持艺术，辅修新闻学。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the corrected sentence uses the real American university vocabulary: 'majored in' for the main field and 'a minor in' for the secondary one. The machine caption ('Undergraduate majoring in broadcasting and hosting art') is a verbless fragment — a Chinese-style topic string, not an English sentence; the card rebuilds it.",
-     "evidence": [
-      "US transcripts say 'major in X' and 'minor in Y' — the card uses both correctly.",
-      "'Broadcasting and hosting' names her actual field （播音与主持艺术） without the calque 'hosting art'."
-     ]
+    {
+      "id": "16",
+      "text": "I also flew a fighter jet at Beihang University, although it was only a flight simulation.",
+      "speaker": "张诗雯",
+      "ipa": "/aɪ ˈɔlsoʊ ˈflu ə ˈfaɪɾɚ ˈdʒɛt̚ ət ˈbeɪˈhɑŋ ˌjunəˈvɝsəɾi | ɔlˈðoʊ ɪt wəz ˈoʊnli ə ˈflaɪt̚ ˌsɪmjəˈleɪʃən/",
+      "image": "rednote/live-lep089/16.webp",
+      "sourcePanels": [
+        22,
+        23
+      ],
+      "focus": "flight simulation",
+      "analysis": {
+        "translation": "我还在北航开过战斗机，虽然只是飞行模拟。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, with a self-deprecating afterthought. Americans would more often say “although it was only in a flight simulator” (or “okay, it was just a simulator”), since you fly a simulator rather than “a simulation.”",
+          "evidence": [
+            "“I also flew a fighter jet” sets up a surprise, and the although-clause deflates it with humor.",
+            "“although it was only a flight simulation” is understandable; “in a flight simulator” is the more common collocation.",
+            "“at Beihang University” uses “at” for an institution as a location."
+          ]
+        },
+        "terms": [
+          {
+            "term": "fighter jet",
+            "chinese": "战斗机",
+            "ipa": "/ˈfaɪɾɚ ˌdʒɛt/",
+            "originalMeaning": "A fast military jet aircraft designed for air-to-air combat.",
+            "synonyms": [
+              "fighter",
+              "fighter plane",
+              "warplane"
+            ],
+            "antonyms": [
+              "airliner",
+              "cargo plane"
+            ],
+            "examples": [
+              "Two fighter jets flew over the stadium during the anthem.",
+              "He always wanted to be a fighter jet pilot."
+            ],
+            "historicalEvolution": "Fighter for a combat aircraft dates from World War I; jet fighters appeared at the end of World War II."
+          },
+          {
+            "term": "flight simulation",
+            "chinese": "飞行模拟",
+            "ipa": "/ˈflaɪt ˌsɪmjəˈleɪʃən/",
+            "originalMeaning": "Recreating the experience of flying an aircraft with a machine or software, used for training; the machine is a flight simulator.",
+            "synonyms": [
+              "flight simulator session",
+              "simulated flight"
+            ],
+            "antonyms": [
+              "real flight",
+              "actual flight"
+            ],
+            "examples": [
+              "Pilots spend hours in flight simulation before flying a new aircraft.",
+              "The museum lets visitors try a flight simulator for ten dollars."
+            ],
+            "historicalEvolution": "Mechanical flight trainers date from the 1920s–30s (the Link Trainer); “flight simulator” became the standard term after World War II."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪ ˈɔlsoʊ ˈflu ə ˈfaɪtɚ ˈdʒɛt æt ˈbeɪˈhɑŋ ˌjunəˈvɝsəti | ɔlˈðoʊ ɪt wəz ˈoʊnli ə ˈflaɪt ˌsɪmjəˈleɪʃən/",
+          "fastIpa": "/aɪ ˈɔlsoʊ ˈflu ə ˈfaɪɾɚ ˈdʒɛt̚ ət ˈbeɪˈhɑŋ ˌjunəˈvɝsəɾi | ɔlˈðoʊ ɪt wəz ˈoʊnli ə ˈflaɪt̚ ˌsɪmjəˈleɪʃən/",
+          "carefulSpeakerGuide": "i AL-so FLEW a FIGHT-er JET at BEI-HANG u-ni-VER-si-ty, / al-THOUGH it was ON-ly a FLIGHT sim-u-LA-tion.",
+          "fastSpeechFeatures": [
+            "“fighter”: flapped /t/, [ˈfaɪɾɚ].",
+            "“jet at”: the /t/ is unreleased before a weak “at,” [ˈdʒɛt̚ ət].",
+            "“University”: flap in [ˈvɝsəɾi].",
+            "“flight simulation”: unreleased /t/ before /s/."
+          ],
+          "intonationAndChunking": "I also flew a FIGHTer jet at Beihang University, ↗ / although it was ONLY a flight simulation. ↘ — focus on “fighter jet,” then on “only,” which delivers the comic deflation.",
+          "keyDifference": "Careful delivery releases each /t/ and pauses before “although”; fluent delivery flaps “fighter” and “University” and lowers pitch on the afterthought."
+        },
+        "grammar": {
+          "structure": "Main clause “I also flew a fighter jet at Beihang University,” + concessive clause “although it was only a flight simulation.”",
+          "points": [
+            {
+              "label": "Concessive clause as afterthought",
+              "excerpt": "although it was only a flight simulation",
+              "explanation": "Placed after the main clause, “although” adds a qualification that limits the claim; Chinese suiran … danshi pairs two words, but English uses only “although,” never “although … but.”"
+            },
+            {
+              "label": "Focusing adverb",
+              "excerpt": "only a flight simulation",
+              "explanation": "“only” directly before the noun phrase limits it, meaning “nothing more than”; it is what makes the clause self-deprecating."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot inside a university flight-simulator cockpit: a delighted young Chinese woman in a headset grips the control stick, her face lit by the glowing wraparound simulator screens showing a sky view, an instructor watching over her shoulder; cool blue light from the displays. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈɔlsoʊ ˈflu ə ˈfaɪɾɚ ˈdʒɛt̚ ət ˈbeɪˈhɑŋ ˌjunəˈvɝsəɾi | ɔlˈðoʊ ɪt wəz ˈoʊnli ə ˈflaɪt̚ ˌsɪmjəˈleɪʃən/"
+      },
+      "sourceText": "There is also a fighter jet in Beihang Although it is a flight simulation"
     },
-    "terms": [
-     {
-      "term": "major in",
-      "chinese": "主修",
-      "ipa": "/ˈmeɪdʒər ɪn/",
-      "originalMeaning": "To make a subject one's main field of university study; takes 'in' before the field.",
-      "synonyms": [
-       "specialize in",
-       "concentrate in"
+    {
+      "id": "17",
+      "text": "Every director I've worked with says the same thing: when there's an on-location shoot, they take Zhang Shiwen along because she looks like a soldier just standing there.",
+      "speaker": "张诗雯",
+      "ipa": "/ˈɛvri dɚˈɛktɚ aɪv ˈwɝk wɪð ˈsɛz ðə ˈseɪm ˈθɪŋ | wɛn ðɚz ən ˌɑn loʊˈkeɪʃən ˈʃut | ðeɪ ˈteɪk ˈdʒɑŋ ʃɪˈwɛn əˈlɔŋ | kəz ʃi ˈlʊks laɪk ə ˈsoʊldʒɚ ˈdʒʌs ˈstændɪn ˈðɛr/",
+      "image": "rednote/live-lep089/17.webp",
+      "sourcePanels": [
+        24,
+        25
       ],
-      "antonyms": [
-       "minor in"
-      ],
-      "examples": [
-       "I majored in broadcasting as an undergraduate.",
-       "She majored in economics."
-      ],
-      "historicalEvolution": "Major is Latin maior, 'greater' — the greater part of one's studies; the American verb 'to major in' grew from the noun in US universities."
-     },
-     {
-      "term": "minor in",
-      "chinese": "辅修",
-      "ipa": "/ˈmaɪnər ɪn/",
-      "originalMeaning": "To take a secondary field of study alongside one's major; the smaller companion credential.",
-      "synonyms": [
-       "have a minor in"
-      ],
-      "antonyms": [
-       "major in"
-      ],
-      "examples": [
-       "He minored in journalism.",
-       "She has a minor in statistics."
-      ],
-      "historicalEvolution": "Minor is Latin minor, 'lesser' — the lesser part of the degree, paired against the 'greater' major in the American system."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪ ˈmeɪdʒərd ɪn ˈbrɔdˌkæstɪŋ ənd ˈhoʊstɪŋ æz ən ˌʌndərˈɡrædʒuət wɪð ə ˈmaɪnər ɪn ˈdʒʌrnəˌlɪzəm/",
-     "fastIpa": "/aɪ ˈmeɪdʒərd ɪn ˈbrɔdˌkæstɪŋ ən ˈhoʊstɪŋ æz ən ˌʌndərˈɡrædʒuət wɪð ə ˈmaɪnər ɪn ˈdʒʌrnəˌlɪzəm/",
-     "carefulSpeakerGuide": "I MA-jored in BROAD-cast-ing and HOST-ing / as an un-der-GRAD-u-ate, / with a MI-nor in JOUR-nal-ism",
-     "fastSpeechFeatures": [
-      "'And' reduces to /ən/ in fluent speech.",
-      "The minor phrase forms the closing group — the secondary credential lands last and lightest."
-     ],
-     "intonationAndChunking": "I majored in broadcasting and hosting ↘ / with a minor in journalism ↘ — main field first, the minor as the tail.",
-     "keyDifference": "Fluent delivery compresses the level phrase; careful delivery gives 'as an undergraduate' full weight."
-    },
-    "naturalSpeechIpa": "/aɪ ˈmeɪdʒərd ɪn ˈbrɔdˌkæstɪŋ ən ˈhoʊstɪŋ æz ən ˌʌndərˈɡrædʒuət wɪð ə ˈmaɪnər ɪn ˈdʒʌrnəˌlɪzəm/",
-    "grammar": {
-     "structure": "Declarative clause: 'I majored in broadcasting and hosting' + level phrase 'as an undergraduate' + appended 'with a minor in journalism'.",
-     "points": [
-      {
-       "label": "Major/minor pairing",
-       "excerpt": "majored in broadcasting and hosting as an undergraduate, with a minor in journalism",
-       "explanation": "English ranks the two fields grammatically: the major gets the main verb, the minor rides in a 'with' phrase — the sentence's structure mirrors the transcript's hierarchy."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic 16:9 photograph on a television studio set, a young Chinese woman in a blazer introducing herself to a panel of interviewers, bright studio lighting, cameras at the edge of frame, no text, no captions, no logos, no watermarks."
-   },
-   "sourceText": "Undergraduate majoring in broadcasting and hosting art Minor in journalism"
-  },
-  {
-   "id": "05",
-   "text": "I ranked second in my class by GPA.",
-   "speaker": "张诗雯",
-   "ipa": "/aɪ ræŋkt ˈsɛkənd ɪn maɪ klæs baɪ ˌdʒi pi ˈeɪ/",
-   "image": "rednote/live-lep089/05.webp",
-   "sourcePanels": [
-    6
-   ],
-   "focus": "ranked second",
-   "analysis": {
-    "translation": "我的绩点排名全班第二。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the corrected sentence states an academic ranking the American way: 'ranked second in my class' plus the metric 'by GPA'. The machine caption ('Second place in grades') is a fragment with no subject or verb; the card supplies the full claim.",
-     "evidence": [
-      "'Rank + ordinal + in my class' is the standard ranking frame.",
-      "'By GPA' names the metric — American universities rank by grade point average."
-     ]
-    },
-    "terms": [
-     {
-      "term": "rank second",
-      "chinese": "排名第二",
-      "ipa": "/ræŋk ˈsɛkənd/",
-      "originalMeaning": "To hold the second position in an ordered list of achievement; 'rank' as a verb takes the ordinal directly.",
-      "synonyms": [
-       "place second",
-       "come second"
-      ],
-      "antonyms": [
-       "rank last"
-      ],
-      "examples": [
-       "She ranked second in her class.",
-       "He ranked first in the entrance exam."
-      ],
-      "historicalEvolution": "Rank is from French ranc, 'a row, line' — to rank is to take one's place in the row; the verb use for holding a position followed the noun."
-     },
-     {
-      "term": "GPA",
-      "chinese": "平均绩点",
-      "ipa": "/ˌdʒi pi ˈeɪ/",
-      "originalMeaning": "Grade Point Average: the numerical average of course grades, the standard US academic metric, on a 4.0 scale.",
-      "synonyms": [
-       "grade point average"
-      ],
-      "antonyms": [],
-      "examples": [
-       "Her GPA ranked second in the class.",
-       "He graduated with a 3.9 GPA."
-      ],
-      "historicalEvolution": "An initialism of the American grading system, built from 'grade point' — the points each letter grade contributes — averaged across courses."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪ ræŋkt ˈsɛkənd ɪn maɪ klæs baɪ ˌdʒi pi ˈeɪ/",
-     "fastIpa": "/aɪ ræŋkt ˈsɛkənd ɪn maɪ klæs baɪ ˌdʒi pi ˈeɪ/",
-     "carefulSpeakerGuide": "I RANKED SE-cond / in my CLASS / by G-P-A",
-     "fastSpeechFeatures": [
-      "The letter-name 'GPA' is spelled out with three beats — initialisms are never reduced.",
-      "'Ranked second' carries the main stress."
-     ],
-     "intonationAndChunking": "I ranked second in my class by GPA ↘ — a factual, unadorned fall.",
-     "keyDifference": "Careful and fluent delivery nearly coincide; rankings are delivered as facts."
-    },
-    "naturalSpeechIpa": "/aɪ ræŋkt ˈsɛkənd ɪn maɪ klæs baɪ ˌdʒi pi ˈeɪ/",
-    "grammar": {
-     "structure": "Declarative clause: 'I ranked second' + scope phrase 'in my class' + metric phrase 'by GPA'.",
-     "points": [
-      {
-       "label": "Ranking frame",
-       "excerpt": "ranked second in my class by GPA",
-       "explanation": "Three slots make a ranking claim precise: the position (second), the pool (my class), and the metric (GPA) — the machine caption had only a blurred version of the first."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic 16:9 photograph on a television studio set, a young Chinese woman in a blazer introducing herself to a panel of interviewers, bright studio lighting, cameras at the edge of frame, no text, no captions, no logos, no watermarks."
-   },
-   "sourceText": "Second place in grades"
-  },
-  {
-   "id": "06",
-   "text": "I was admitted to Communication University of China through the recommended-admission track and continued into its master's program in broadcasting.",
-   "speaker": "张诗雯",
-   "ipa": "/aɪ wəz ædˈmɪtəd tə kəˌmjunəˈkeɪʃən ˌjunəˈvʌrsəti əv ˈtʃaɪnə θru ðə ˌrɛkəˈmɛndəd ædˈmɪʃən træk ən kənˈtɪnjud ˈɪntu ɪts ˈmæstərz ˈproʊˌɡræm ɪn ˈbrɔdˌkæstɪŋ/",
-   "image": "rednote/live-lep089/06.webp",
-   "sourcePanels": [
-    7,
-    8
-   ],
-   "focus": "recommended-admission track",
-   "analysis": {
-    "translation": "我通过推免（保研）进入中国传媒大学，继续攻读播音主持方向的硕士项目。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the corrected sentence explains the Chinese system in real English. The machine caption is the episode's worst failure: 'Baoyan' is raw pinyin for 保研， 'middle transmission' is a character-by-character mistranslation of 中传 (the university's short name), and 'Boshuo' is pinyin for 播硕. None of it is English a learner may copy; the card gives the explanation an American audience would understand.",
-     "evidence": [
-      "Recommended admission （推免/保研） = admission to a graduate program without the entrance exam, on the strength of undergraduate performance — the card names it descriptively because English has no one-word equivalent.",
-      "University short names （中传） must be expanded to the full institution name in English."
-     ]
-    },
-    "terms": [
-     {
-      "term": "recommended admission",
-      "chinese": "推免；保研",
-      "ipa": "/ˌrɛkəˈmɛndəd ædˈmɪʃən/",
-      "originalMeaning": "Admission to a graduate program granted on recommendation and record, without the standard entrance examination; the Chinese 保研/推免 system explained in English.",
-      "synonyms": [
-       "direct admission",
-       "exam-exempt admission"
-      ],
-      "antonyms": [
-       "admission by entrance exam"
-      ],
-      "examples": [
-       "She entered graduate school through recommended admission.",
-       "Recommended admission rewards four years of top grades."
-      ],
-      "historicalEvolution": "Recommend is Latin re- + commendare, 'to entrust to someone's praise'; the admission is 'entrusted' by the faculty's recommendation rather than won in an examination hall."
-     },
-     {
-      "term": "master's program in broadcasting",
-      "chinese": "播音主持方向硕士项目",
-      "ipa": "/ˈmæstərz ˈproʊˌɡræm ɪn ˈbrɔdˌkæstɪŋ/",
-      "originalMeaning": "A graduate program at master's level in broadcasting and hosting — the English expansion of the Chinese shorthand 播硕.",
-      "synonyms": [
-       "graduate program in broadcasting"
-      ],
-      "antonyms": [
-       "undergraduate program"
-      ],
-      "examples": [
-       "He joined a master's program in broadcasting.",
-       "The master's program in broadcasting takes two years."
-      ],
-      "historicalEvolution": "Program in the academic sense is from Greek programma, 'a public notice' — the published plan of study; the Chinese two-character shorthand 播硕 compresses what English must spell out."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪ wʌz ædˈmɪtəd tə kəˌmjunəˈkeɪʃən ˌjunəˈvʌrsəti ʌv ˈtʃaɪnə θru ðə ˌrɛkəˈmɛndəd ædˈmɪʃən træk ənd kənˈtɪnjud ˈɪntu ɪts ˈmæstərz ˈproʊˌɡræm ɪn ˈbrɔdˌkæstɪŋ/",
-     "fastIpa": "/aɪ wəz ædˈmɪtəd tə kəˌmjunəˈkeɪʃən ˌjunəˈvʌrsəti əv ˈtʃaɪnə θru ðə ˌrɛkəˈmɛndəd ædˈmɪʃən træk ən kənˈtɪnjud ˈɪntu ɪts ˈmæstərz ˈproʊˌɡræm ɪn ˈbrɔdˌkæstɪŋ/",
-     "carefulSpeakerGuide": "I was ad-MIT-ted / through the re-com-MEND-ed ad-MIS-sion track / and con-TIN-ued in-to its MAS-ter's PRO-gram in BROAD-cast-ing",
-     "fastSpeechFeatures": [
-      "'Was' and 'and' reduce to /wəz/ and /ən/ in fluent speech.",
-      "The sentence has three falling groups — admission, channel, continuation."
-     ],
-     "intonationAndChunking": "I was admitted through the recommended-admission track ↘ / and continued into its master's program in broadcasting ↘ — the pathway is the story.",
-     "keyDifference": "Fluent delivery compresses the connectives; careful delivery articulates the long institutional pathway step by step."
-    },
-    "naturalSpeechIpa": "/aɪ wəz ædˈmɪtəd tə kəˌmjunəˈkeɪʃən ˌjunəˈvʌrsəti əv ˈtʃaɪnə θru ðə ˌrɛkəˈmɛndəd ædˈmɪʃən træk ən kənˈtɪnjud ˈɪntu ɪts ˈmæstərz ˈproʊˌɡræm ɪn ˈbrɔdˌkæstɪŋ/",
-    "grammar": {
-     "structure": "Complex declarative: passive admission clause 'I was admitted to...' + the channel phrase 'through the recommended-admission track' + coordinated continuation 'and continued into its master's program in broadcasting'.",
-     "points": [
-      {
-       "label": "Passive of institutional admission",
-       "excerpt": "was admitted to",
-       "explanation": "Universities admit; the student is admitted — the passive correctly makes the institution the hidden agent and the credential the news."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic 16:9 photograph on a television studio set, a young Chinese woman in a blazer introducing herself to a panel of interviewers, bright studio lighting, cameras at the edge of frame, no text, no captions, no logos, no watermarks."
-   },
-   "sourceText": "Baoyan arrived at the middle transmission Continue to study at Boshuo"
-  },
-  {
-   "id": "07",
-   "text": "Actually, I came here with a question in mind.",
-   "speaker": "张诗雯",
-   "ipa": "/ˈæktʃəli aɪ keɪm hɪr wɪð ə ˈkwɛstʃən ɪn maɪnd/",
-   "image": "rednote/live-lep089/07.webp",
-   "sourcePanels": [
-    9
-   ],
-   "focus": "with a question in mind",
-   "analysis": {
-    "translation": "其实，我今天来到这里，心里带着一个问题。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the corrected sentence is natural spoken American English. The machine caption ('I came here for a question') is a calque: English speakers come 'with a question' or 'to ask a question', not 'for a question'. The card uses the idiom that carries her meaning.",
-     "evidence": [
-      "'With a question in mind' is the standard frame for arriving somewhere carrying an unanswered question.",
-      "Sentence-opening 'Actually' softens the turn from credentials to purpose — a natural discourse move."
-     ]
-    },
-    "terms": [
-     {
-      "term": "with a question in mind",
-      "chinese": "心里带着一个问题",
-      "ipa": "/wɪð ə ˈkwɛstʃən ɪn maɪnd/",
-      "originalMeaning": "Carrying an unanswered question as one's reason for being somewhere; the question is the agenda.",
-      "synonyms": [
-       "with a question to ask",
-       "hoping to answer a question"
-      ],
-      "antonyms": [],
-      "examples": [
-       "I came here with a question in mind.",
-       "She arrived with a question in mind for the panel."
-      ],
-      "historicalEvolution": "Mind is Old English gemynd, 'memory, thought'; 'in mind' locates the question inside one's thinking — the question travels with the thinker."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈæktʃuəli aɪ keɪm hɪr wɪð ə ˈkwɛstʃən ɪn maɪnd/",
-     "fastIpa": "/ˈæktʃəli aɪ keɪm hɪr wɪð ə ˈkwɛstʃən ɪn maɪnd/",
-     "carefulSpeakerGuide": "AC-tu-al-ly, / I came here / with a QUES-tion in MIND",
-     "fastSpeechFeatures": [
-      "'Actually' compresses to /ˈæktʃəli/ in fluent speech.",
-      "The stress lands on 'question' and 'mind' — the cargo and its container."
-     ],
-     "intonationAndChunking": "Actually ↘ / I came here with a question in mind ↘ — the pivot from résumé to purpose.",
-     "keyDifference": "Fluent delivery compresses the opener; careful delivery gives 'actually' four syllables and a pause."
-    },
-    "naturalSpeechIpa": "/ˈæktʃəli aɪ keɪm hɪr wɪð ə ˈkwɛstʃən ɪn maɪnd/",
-    "grammar": {
-     "structure": "Declarative clause: discourse opener 'Actually' + 'I came here' + accompaniment phrase 'with a question in mind'.",
-     "points": [
-      {
-       "label": "Purpose by accompaniment",
-       "excerpt": "with a question in mind",
-       "explanation": "Instead of a purpose infinitive, the sentence states what she carried in — the question as luggage; the 'with' phrase is what makes the idiom."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic 16:9 photograph on a television studio set, a young Chinese woman in a blazer introducing herself to a panel of interviewers, bright studio lighting, cameras at the edge of frame, no text, no captions, no logos, no watermarks."
-   },
-   "sourceText": "In fact, I came here for a question"
-  },
-  {
-   "id": "08",
-   "text": "It's a question I've been thinking about for five years.",
-   "speaker": "张诗雯",
-   "ipa": "/ɪts ə ˈkwɛstʃən aɪv bɪn ˈθɪŋkɪŋ əˈbaʊt fər faɪv jɪrz/",
-   "image": "rednote/live-lep089/08.webp",
-   "sourcePanels": [
-    10
-   ],
-   "focus": "been thinking about",
-   "analysis": {
-    "translation": "这也是我这五年一直在想的一个问题。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the corrected sentence is the natural American formulation, with the present perfect continuous doing the duration work. The machine caption is understandable but stiff ('This is also a question I have been thinking about for 5 years'), and it writes the numeral where formal English writes the word; the card tightens both.",
-     "evidence": [
-      "'For five years' with the perfect continuous is the standard duration construction.",
-      "Spelled-out small numbers are the convention in formal spoken presentation."
-     ]
-    },
-    "terms": [
-     {
-      "term": "I've been thinking about",
-      "chinese": "我一直在想……",
-      "ipa": "/aɪv bɪn ˈθɪŋkɪŋ əˈbaʊt/",
-      "originalMeaning": "The present perfect continuous frame for an idea that has occupied one's mind over a period up to now.",
-      "synonyms": [
-       "I've been wondering about",
-       "I've been turning over"
-      ],
-      "antonyms": [
-       "I just thought of"
-      ],
-      "examples": [
-       "I've been thinking about this question for years.",
-       "She's been thinking about a career change."
-      ],
-      "historicalEvolution": "Think is Old English þencan; the perfect-continuous frame stretches the thinking from a past starting point to the present moment — duration is built into the grammar."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɪts ə ˈkwɛstʃən aɪv bɪn ˈθɪŋkɪŋ əˈbaʊt fɔr faɪv jɪrz/",
-     "fastIpa": "/ɪts ə ˈkwɛstʃən aɪv bɪn ˈθɪŋkɪŋ əˈbaʊt fər faɪv jɪrz/",
-     "carefulSpeakerGuide": "It's a QUES-tion / I've been THINK-ing a-BOUT / for FIVE YEARS",
-     "fastSpeechFeatures": [
-      "'For' weakens to /fər/ in fluent speech.",
-      "The duration phrase takes the closing stress — five years is the weight of the question."
-     ],
-     "intonationAndChunking": "It's a question I've been thinking about / for five years ↘ — the long duration lands last.",
-     "keyDifference": "Fluent delivery shrinks 'for'; careful delivery articulates the whole relative clause evenly."
-    },
-    "naturalSpeechIpa": "/ɪts ə ˈkwɛstʃən aɪv bɪn ˈθɪŋkɪŋ əˈbaʊt fər faɪv jɪrz/",
-    "grammar": {
-     "structure": "Declarative clause: 'It's a question' + relative clause 'I've been thinking about for five years' with the preposition stranded at the clause's middle.",
-     "points": [
-      {
-       "label": "Stranded preposition in a relative clause",
-       "excerpt": "a question I've been thinking about",
-       "explanation": "The relative pronoun is dropped and 'about' is stranded after the verb — the normal spoken pattern; the formal alternative ('about which I have been thinking') would sound stiff on television."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic 16:9 photograph on a television studio set, a young Chinese woman in a blazer introducing herself to a panel of interviewers, bright studio lighting, cameras at the edge of frame, no text, no captions, no logos, no watermarks."
-   },
-   "sourceText": "This is also a question I have been thinking about for 5 years"
-  },
-  {
-   "id": "09",
-   "text": "If I'm going to express myself as a host, what gives me confidence?",
-   "speaker": "张诗雯",
-   "ipa": "/ɪf aɪm ˈɡoʊɪŋ tə ɪkˈsprɛs maɪˈsɛlf əz ə hoʊst wʌt ɡɪvz mi ˈkɑnfədəns/",
-   "image": "rednote/live-lep089/09.webp",
-   "sourcePanels": [
-    11,
-    12
-   ],
-   "focus": "what gives me confidence",
-   "analysis": {
-    "translation": "如果我要以一名主持人的身份去表达，我的底气到底来自哪里？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the corrected question is natural and precise. The machine caption asks 'What is my confidence?' — a calque of 底气 that treats confidence as an object she owns; English asks what *gives* or *grounds* confidence. The card uses 'what gives me confidence', the idiom that matches 底气.",
-     "evidence": [
-      "底气 is the ground under one's confidence — English expresses it with 'what gives me confidence' or 'where my confidence comes from'.",
-      "The 'if' clause frames the professional condition (speaking as a host) before the core question."
-     ]
-    },
-    "terms": [
-     {
-      "term": "what gives me confidence",
-      "chinese": "我的底气来自哪里",
-      "ipa": "/wʌt ɡɪvz mi ˈkɑnfədəns/",
-      "originalMeaning": "The source or ground of one's confidence; the natural English rendering of 底气 in this reflective sense.",
-      "synonyms": [
-       "where my confidence comes from",
-       "what I stand on"
-      ],
-      "antonyms": [],
-      "examples": [
-       "What gives me confidence as a host?",
-       "Years of field work are what give her confidence."
-      ],
-      "historicalEvolution": "Confidence is Latin confidentia, 'firm trust' (con- + fidere, 'to trust'); English asks what supplies that trust — the 'give' frame treats confidence as something grounded by evidence."
-     },
-     {
-      "term": "express myself as a host",
-      "chinese": "以主持人的身份表达自己",
-      "ipa": "/ɪkˈsprɛs maɪˈsɛlf æz ə hoʊst/",
-      "originalMeaning": "To communicate in one's professional capacity as a host or presenter; 'as' marks the role in which one speaks.",
-      "synonyms": [
-       "speak as a host",
-       "present"
-      ],
-      "antonyms": [],
-      "examples": [
-       "If I'm going to express myself as a host, I need a ground to stand on.",
-       "She expresses herself as a host with unusual calm."
-      ],
-      "historicalEvolution": "Express is Latin exprimere, 'to press out' — expression presses inner content outward; the 'as + role' phrase names the capacity in which the pressing-out happens."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɪf aɪm ˈɡoʊɪŋ tə ɪkˈsprɛs maɪˈsɛlf æz ə hoʊst wʌt ɡɪvz mi ˈkɑnfədəns/",
-     "fastIpa": "/ɪf aɪm ˈɡoʊɪŋ tə ɪkˈsprɛs maɪˈsɛlf əz ə hoʊst wʌt ɡɪvz mi ˈkɑnfədəns/",
-     "carefulSpeakerGuide": "If I'm GO-ing to ex-PRESS my-self as a HOST, / WHAT gives me CON-fi-dence?",
-     "fastSpeechFeatures": [
-      "'As' reduces to /əz/ in fluent speech.",
-      "The interrogative 'what' and 'confidence' carry the peaks; the question rises then settles."
-     ],
-     "intonationAndChunking": "If I'm going to express myself as a host ↘ / what gives me confidence ↗ — the real question rises at the end, left open on purpose.",
-     "keyDifference": "Fluent delivery compresses the condition; careful delivery separates the role phrase word by word."
-    },
-    "naturalSpeechIpa": "/ɪf aɪm ˈɡoʊɪŋ tə ɪkˈsprɛs maɪˈsɛlf əz ə hoʊst wʌt ɡɪvz mi ˈkɑnfədəns/",
-    "grammar": {
-     "structure": "Complex question: conditional clause 'If I'm going to express myself as a host' + main question 'what gives me confidence?'.",
-     "points": [
-      {
-       "label": "Fronted condition",
-       "excerpt": "If I'm going to express myself as a host",
-       "explanation": "The condition is stated first so the question that follows is heard inside it: not 'what is confidence?' in general, but 'what grounds mine, when I speak as a host?'"
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic 16:9 photograph on a television studio set, a young Chinese woman in a blazer introducing herself to a panel of interviewers, bright studio lighting, cameras at the edge of frame, no text, no captions, no logos, no watermarks."
-   },
-   "sourceText": "If you want to express it as a host What is my confidence?"
-  },
-  {
-   "id": "10",
-   "text": "To find the answer to that question, I put myself through the wringer for five years.",
-   "speaker": "张诗雯",
-   "ipa": "/tə faɪnd ðə ˈænsər tə ðæt ˈkwɛstʃən aɪ pʊt maɪˈsɛlf θru ðə ˈrɪŋər fər faɪv jɪrz/",
-   "image": "rednote/live-lep089/10.webp",
-   "sourcePanels": [
-    13,
-    14
-   ],
-   "focus": "put myself through the wringer",
-   "analysis": {
-    "translation": "为了找到这个问题的答案，我这五年把自己狠狠折腾了一番。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the corrected sentence renders 折腾自己 with a real American idiom: 'put myself through the wringer' (to subject oneself to a grueling process). The machine caption 'I tossed myself for 5 years' is a dictionary-word calque — 'toss' cannot mean 折腾 oneself — and it is not English anyone says; the card replaces it.",
-     "evidence": [
-      "'Put oneself through the wringer' is the established idiom for self-imposed grueling experience.",
-      "The purpose infinitive 'To find the answer...' fronts the goal before the cost — her sentence's rhetoric."
-     ]
-    },
-    "terms": [
-     {
-      "term": "put myself through the wringer",
-      "chinese": "把自己狠狠折腾了一番；让自己吃尽苦头",
-      "ipa": "/pʊt maɪˈsɛlf θru ðə ˈrɪŋər/",
-      "originalMeaning": "To subject oneself to a long, grueling process of effort and hardship, deliberately, in pursuit of a goal.",
-      "synonyms": [
-       "put myself through it",
-       "work myself to the bone"
-      ],
-      "antonyms": [
-       "take it easy"
-      ],
-      "examples": [
-       "To find the answer, I put myself through the wringer for five years.",
-       "He put himself through the wringer training for the team."
-      ],
-      "historicalEvolution": "A wringer was the roller press that squeezed water from laundry; to go through it was to be crushed and squeezed dry — the idiom transfers that squeezing to any grueling ordeal."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/tə faɪnd ðə ˈænsər tə ðæt ˈkwɛstʃən aɪ pʊt maɪˈsɛlf θru ðə ˈrɪŋər fɔr faɪv jɪrz/",
-     "fastIpa": "/tə faɪnd ðə ˈænsər tə ðæt ˈkwɛstʃən aɪ pʊt maɪˈsɛlf θru ðə ˈrɪŋər fər faɪv jɪrz/",
-     "carefulSpeakerGuide": "To FIND the AN-swer to that QUES-tion, / I put my-self THROUGH the WRING-er / for FIVE YEARS",
-     "fastSpeechFeatures": [
-      "'For' weakens to /fər/ in fluent speech.",
-      "The idiom forms one heavy unit; the duration phrase closes the sentence like a receipt."
-     ],
-     "intonationAndChunking": "To find the answer to that question ↘ / I put myself through the wringer for five years ↘ — goal first, then the five-year cost.",
-     "keyDifference": "Fluent delivery compresses the purpose phrase; careful delivery gives the infinitive clause full, deliberate weight."
-    },
-    "naturalSpeechIpa": "/tə faɪnd ðə ˈænsər tə ðæt ˈkwɛstʃən aɪ pʊt maɪˈsɛlf θru ðə ˈrɪŋər fər faɪv jɪrz/",
-    "grammar": {
-     "structure": "Complex declarative: fronted purpose infinitive 'To find the answer to that question' + main clause 'I put myself through the wringer for five years'.",
-     "points": [
-      {
-       "label": "Fronted purpose infinitive",
-       "excerpt": "To find the answer to that question",
-       "explanation": "Placing the goal before the main clause makes the hardship read as chosen: everything after the comma is the price of the clause before it."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic 16:9 photograph on a television studio set, a young Chinese woman in a blazer introducing herself to a panel of interviewers, bright studio lighting, cameras at the edge of frame, no text, no captions, no logos, no watermarks."
-   },
-   "sourceText": "In order to find the answer to this question I tossed myself for 5 years"
-  },
-  {
-   "id": "11",
-   "text": "Over the past five years, I've interned at all three major central media outlets.",
-   "speaker": "张诗雯",
-   "ipa": "/ˈoʊvər ðə pæst faɪv jɪrz aɪv ɪnˈtʌrnd ət ɔl θri ˈmeɪdʒər ˈsɛntrəl ˈmidiə ˈaʊtləts/",
-   "image": "rednote/live-lep089/11.webp",
-   "sourcePanels": [
-    15
-   ],
-   "focus": "interned at",
-   "analysis": {
-    "translation": "过去五年，我在三大央媒都实习过。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the corrected sentence uses the standard American internship verb frame: 'intern at + organization'. The machine caption ('I have interned in the three major central media') uses the wrong preposition and leaves 'media' without its countable noun; the card fixes both ('at... outlets').",
-     "evidence": [
-      "Internships are held 'at' an organization, not 'in' it.",
-      "'Media outlets' is the countable English noun for 央媒-type organizations; bare 'media' cannot take 'the three'."
-     ]
-    },
-    "terms": [
-     {
-      "term": "intern at",
-      "chinese": "在……实习",
-      "ipa": "/ɪnˈtʌrn ət/",
-      "originalMeaning": "To work as an intern at an organization; 'at' is the required preposition for the host institution.",
-      "synonyms": [
-       "do an internship at",
-       "train at"
-      ],
-      "antonyms": [],
-      "examples": [
-       "I've interned at all three major outlets.",
-       "She interned at a TV station in college."
-      ],
-      "historicalEvolution": "Intern in the trainee sense is from French interne (a resident student/worker) — one who lives and works inside the institution; the American corporate sense generalized it to any supervised trainee."
-     },
-     {
-      "term": "media outlets",
-      "chinese": "媒体机构；媒体 outlets",
-      "ipa": "/ˈmidiə ˈaʊtləts/",
-      "originalMeaning": "Organizations that publish or broadcast news and content; the countable noun that 'media' alone cannot replace in careful English.",
-      "synonyms": [
-       "news outlets",
-       "media organizations"
-      ],
-      "antonyms": [
-       "social media accounts"
-      ],
-      "examples": [
-       "All three major central media outlets hired interns.",
-       "The story ran in several media outlets."
-      ],
-      "historicalEvolution": "Outlet is out + let — a way out for something to flow; a media outlet is a channel through which content flows to the public."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈoʊvər ðə pæst faɪv jɪrz aɪv ɪnˈtʌrnd æt ɔl θri ˈmeɪdʒər ˈsɛntrəl ˈmidiə ˈaʊtˌlɛts/",
-     "fastIpa": "/ˈoʊvər ðə pæst faɪv jɪrz aɪv ɪnˈtʌrnd ət ɔl θri ˈmeɪdʒər ˈsɛntrəl ˈmidiə ˈaʊtləts/",
-     "carefulSpeakerGuide": "O-ver the past FIVE YEARS, / I've in-TERNED at all THREE / MA-jor CEN-tral ME-di-a OUT-lets",
-     "fastSpeechFeatures": [
-      "'At' reduces to /ət/ and 'outlets' compresses in fluent speech.",
-      "The quantifier 'all three' carries a stress — completeness is her claim."
-     ],
-     "intonationAndChunking": "Over the past five years ↘ / I've interned at all three major central media outlets ↘ — the window, then the full sweep of experience.",
-     "keyDifference": "Fluent delivery shrinks the preposition; careful delivery articulates the institutional phrase in full."
-    },
-    "naturalSpeechIpa": "/ˈoʊvər ðə pæst faɪv jɪrz aɪv ɪnˈtʌrnd ət ɔl θri ˈmeɪdʒər ˈsɛntrəl ˈmidiə ˈaʊtləts/",
-    "grammar": {
-     "structure": "Present-perfect clause with fronted time frame: 'Over the past five years' + 'I've interned at all three major central media outlets'.",
-     "points": [
-      {
-       "label": "Experience perfect with 'over the past...'",
-       "excerpt": "Over the past five years, I've interned",
-       "explanation": "The frame sets the window first, then the perfect reports accumulated experience inside it — the résumé sentence's standard architecture."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic 16:9 photograph on a television studio set, a young Chinese woman in a blazer introducing herself to a panel of interviewers, bright studio lighting, cameras at the edge of frame, no text, no captions, no logos, no watermarks."
-   },
-   "sourceText": "In the past 5 years, I have interned in the three major central media"
-  },
-  {
-   "id": "12",
-   "text": "What have I done?",
-   "speaker": "张诗雯",
-   "ipa": "/wʌt həv aɪ dʌn/",
-   "image": "rednote/live-lep089/12.webp",
-   "sourcePanels": [
-    16
-   ],
-   "focus": "have I done",
-   "analysis": {
-    "translation": "我都做了些什么呢？",
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "Yes — the short rhetorical question is natural in both the machine caption and the corrected card; it pivots the speech from résumé summary to the evidence list that follows.",
-     "evidence": [
-      "The present perfect asks about accumulated deeds up to now — the right tense for introducing a record.",
-      "As a rhetorical question it needs no answer from the panel; she answers it herself."
-     ]
-    },
-    "terms": [
-     {
-      "term": "What have I done?",
-      "chinese": "我都做了些什么？（自问式引出下文）",
-      "ipa": "/wʌt həv aɪ dʌn/",
-      "originalMeaning": "The rhetorical self-question that introduces a list of one's deeds or experiences; a speech-pivot formula.",
-      "synonyms": [
-       "What did I do?",
-       "What have I been up to?"
-      ],
-      "antonyms": [],
-      "examples": [
-       "What have I done in five years? Let me tell you.",
-       "She paused: 'What have I done?' — then listed the assignments."
-      ],
-      "historicalEvolution": "The present perfect of do (Old English dōn) surveys a life-period as a completed-but-relevant whole — the tense of résumés and reckonings."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/wʌt hæv aɪ dʌn/",
-     "fastIpa": "/wʌt həv aɪ dʌn/",
-     "carefulSpeakerGuide": "WHAT have I DONE?",
-     "fastSpeechFeatures": [
-      "'Have' weakens to /həv/ in fluent speech.",
-      "The stress falls on 'done' — the deeds are the coming content."
-     ],
-     "intonationAndChunking": "What have I done ↗ — a rhetorical rise that promises its own answer.",
-     "keyDifference": "Fluent delivery shrinks the auxiliary; the rhetorical shape is unchanged."
-    },
-    "naturalSpeechIpa": "/wʌt həv aɪ dʌn/",
-    "grammar": {
-     "structure": "Rhetorical wh-question: 'What' + inverted perfect auxiliary 'have' + 'I done'.",
-     "points": [
-      {
-       "label": "Perfect of accumulated experience",
-       "excerpt": "have I done",
-       "explanation": "The perfect frames the five years as one surveyable whole — the question that a list of assignments can answer."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic 16:9 photograph on a television studio set, a young Chinese woman in a blazer introducing herself to a panel of interviewers, bright studio lighting, cameras at the edge of frame, no text, no captions, no logos, no watermarks."
-   }
-  },
-  {
-   "id": "13",
-   "text": "At the Zhuhai Airshow, I filmed the J-20 in a downpour.",
-   "speaker": "张诗雯",
-   "ipa": "/ət ðə ˈdʒuˈhaɪ ˈɛrˌʃoʊ aɪ fɪlmd ðə dʒeɪ ˈtwɛnti ɪn ə ˈdaʊnˌpɔr/",
-   "image": "rednote/live-lep089/13.webp",
-   "sourcePanels": [
-    17
-   ],
-   "focus": "in a downpour",
-   "analysis": {
-    "translation": "在珠海航展，我淋着大暴雨追拍歼-20。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the corrected sentence restores the real event: *she* filmed the jet in the rain. The machine caption ('heavy rain chased the J-20') scrambles the subject — it makes the rain chase the aircraft — because it translated the Chinese words without the scene. The card puts the human back as the subject.",
-     "evidence": [
-      "Chinese topic chains let the human subject stay implicit; English must state it — 'I filmed'.",
-      "'In a downpour' is the standard phrase for working through heavy rain."
-     ]
-    },
-    "terms": [
-     {
-      "term": "downpour",
-      "chinese": "倾盆大雨",
-      "ipa": "/ˈdaʊnˌpɔr/",
-      "originalMeaning": "A sudden, heavy fall of rain; the word for rain as a working condition, not just weather.",
-      "synonyms": [
-       "deluge",
-       "heavy rain"
-      ],
-      "antonyms": [
-       "drizzle",
-       "sprinkle"
-      ],
-      "examples": [
-       "I filmed the jet in a downpour.",
-       "The match continued through a downpour."
-      ],
-      "historicalEvolution": "Downpour compounds down + pour — rain that pours downward in a stream; the noun dates from the era of industrial weather reporting."
-     },
-     {
-      "term": "film (verb)",
-      "chinese": "拍摄（视频）",
-      "ipa": "/fɪlm/",
-      "originalMeaning": "To record moving images of something; the field reporter's verb for shooting footage.",
-      "synonyms": [
-       "shoot",
-       "record",
-       "capture"
-      ],
-      "antonyms": [],
-      "examples": [
-       "She filmed the J-20 through the rain.",
-       "He filmed the rescue from the bridge."
-      ],
-      "historicalEvolution": "Film is Old English filmen, 'a membrane, skin' — the recording medium was a skin of emulsion; the verb outlived the medium and now covers digital shooting."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/æt ðə ˈdʒuˈhaɪ ˈɛrˌʃoʊ aɪ fɪlmd ðə dʒeɪ ˈtwɛnti ɪn ə ˈdaʊnˌpɔr/",
-     "fastIpa": "/ət ðə ˈdʒuˈhaɪ ˈɛrˌʃoʊ aɪ fɪlmd ðə dʒeɪ ˈtwɛnti ɪn ə ˈdaʊnˌpɔr/",
-     "carefulSpeakerGuide": "At the Zhu-HAI AIR-show, / I FILMED the J-20 / in a DOWN-pour",
-     "fastSpeechFeatures": [
-      "'At' reduces to /ət/ in fluent speech.",
-      "The weather phrase closes the sentence — the hardship is the credential."
-     ],
-     "intonationAndChunking": "At the Zhuhai Airshow ↘ / I filmed the J-20 in a downpour ↘ — place, deed, conditions.",
-     "keyDifference": "Fluent delivery compresses the frame; careful delivery gives the airshow name full weight."
-    },
-    "naturalSpeechIpa": "/ət ðə ˈdʒuˈhaɪ ˈɛrˌʃoʊ aɪ fɪlmd ðə dʒeɪ ˈtwɛnti ɪn ə ˈdaʊnˌpɔr/",
-    "grammar": {
-     "structure": "Declarative clause with fronted place frame: 'At the Zhuhai Airshow' + 'I filmed the J-20 in a downpour'.",
-     "points": [
-      {
-       "label": "Restored human subject",
-       "excerpt": "I filmed the J-20",
-       "explanation": "The correction's core: English requires the agent. Her Chinese could leave 'I' unsaid across the topic chain; the English sentence must name who held the camera."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic 16:9 photograph on a television studio set, a young Chinese woman in a blazer introducing herself to a panel of interviewers, bright studio lighting, cameras at the edge of frame, no text, no captions, no logos, no watermarks."
-   },
-   "sourceText": "At the Zhuhai Air Show, heavy rain chased the J-20"
-  },
-  {
-   "id": "14",
-   "text": "I chased Ningxia Tan sheep around their pen at minus nineteen degrees.",
-   "speaker": "张诗雯",
-   "ipa": "/aɪ tʃeɪst ˈnɪŋʃɑ ˈtæn ʃip əˈraʊnd ðɛr pɛn ət ˈmaɪnəs ˈnaɪnˈtin dɪˈɡriz/",
-   "image": "rednote/live-lep089/14.webp",
-   "sourcePanels": [
-    18,
-    19
-   ],
-   "focus": "Tan sheep",
-   "analysis": {
-    "translation": "我在零下十九度的宁夏滩羊羊圈里追赶滩羊（拍摄）。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the corrected sentence names the animal properly: the Ningxia 'Tan sheep' is a breed （滩羊）, not 'beach sheep'. The machine caption translated 滩 by its other meaning ('beach') and then gave up and printed pinyin ('Chase Tanyang'); breed names must be translated as names, which the card does.",
-     "evidence": [
-      "滩羊 is a proper breed name — 'Tan sheep' — the way 'Texel sheep' or 'Merino sheep' are names, not descriptions.",
-      "Temperatures below zero are read 'minus nineteen degrees' in English."
-     ]
-    },
-    "terms": [
-     {
-      "term": "Tan sheep",
-      "chinese": "滩羊（宁夏品种名）",
-      "ipa": "/ˈtæn ʃip/",
-      "originalMeaning": "A prized Ningxia sheep breed known for its wavy lamb pelts; a proper breed name, transliterated — not 'beach sheep'.",
-      "synonyms": [
-       "Ningxia Tan sheep"
-      ],
-      "antonyms": [],
-      "examples": [
-       "I chased Ningxia Tan sheep around their pen.",
-       "Tan sheep pelts are a protected regional product."
-      ],
-      "historicalEvolution": "The breed takes its name from the滩地 (river-flat grazing land) of Ningxia; in English the name is transliterated as a proper noun, as with other regional breeds."
-     },
-     {
-      "term": "pen (animal enclosure)",
-      "chinese": "（牲畜）圈",
-      "ipa": "/pɛn/",
-      "originalMeaning": "A small fenced enclosure for farm animals; the sheepfold of the original caption.",
-      "synonyms": [
-       "enclosure",
-       "fold",
-       "corral"
-      ],
-      "antonyms": [],
-      "examples": [
-       "The sheep stayed in their pen overnight.",
-       "He opened the pen and let the goats out."
-      ],
-      "historicalEvolution": "Pen is Old English penn, an enclosure — unrelated to the writing pen (Latin penna, 'feather'); the two words are homonyms from different roots."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪ tʃeɪst ˈnɪŋʃɑ ˈtæn ʃip əˈraʊnd ðɛr pɛn æt ˈmaɪnəs ˈnaɪnˈtin dɪˈɡriz/",
-     "fastIpa": "/aɪ tʃeɪst ˈnɪŋʃɑ ˈtæn ʃip əˈraʊnd ðɛr pɛn ət ˈmaɪnəs ˈnaɪnˈtin dɪˈɡriz/",
-     "carefulSpeakerGuide": "I CHASED / Ning-xia TAN SHEEP / a-ROUND their PEN / at MI-nus nine-TEEN de-GREES",
-     "fastSpeechFeatures": [
-      "'At' reduces to /ət/ in fluent speech.",
-      "The temperature phrase takes the closing stress — the extreme cold is the credential."
-     ],
-     "intonationAndChunking": "I chased Ningxia Tan sheep around their pen ↘ / at minus nineteen degrees ↘ — the ordeal lands last.",
-     "keyDifference": "Fluent delivery compresses the frame words; careful delivery spells out the breed name and the temperature."
-    },
-    "naturalSpeechIpa": "/aɪ tʃeɪst ˈnɪŋʃɑ ˈtæn ʃip əˈraʊnd ðɛr pɛn ət ˈmaɪnəs ˈnaɪnˈtin dɪˈɡriz/",
-    "grammar": {
-     "structure": "Declarative clause: 'I chased' + object 'Ningxia Tan sheep' + path phrase 'around their pen' + temperature phrase 'at minus nineteen degrees'.",
-     "points": [
-      {
-       "label": "Temperature phrase 'at minus...'",
-       "excerpt": "at minus nineteen degrees",
-       "explanation": "English reports ambient temperature with 'at' plus 'minus' for below-zero readings — the frame weather reports and field stories share."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic 16:9 photograph on a television studio set, a young Chinese woman in a blazer introducing herself to a panel of interviewers, bright studio lighting, cameras at the edge of frame, no text, no captions, no logos, no watermarks."
-   },
-   "sourceText": "In the sheepfold of Ningxia beach sheep at minus 19 degrees Chase Tanyang"
-  },
-  {
-   "id": "15",
-   "text": "In Hangzhou, I jumped into wastewater at a disaster-prevention base, and it didn't reach my chest.",
-   "speaker": "张诗雯",
-   "ipa": "/ɪn ˈhɑŋˈdʒoʊ aɪ dʒʌmpt ˈɪntu ˈweɪstˌwɔtər ət ə dɪˈzæstər prɪˈvɛnʃən beɪs ən ɪt ˈdɪdənt ritʃ maɪ tʃɛst/",
-   "image": "rednote/live-lep089/15.webp",
-   "sourcePanels": [
-    20,
-    21
-   ],
-   "focus": "jumped into",
-   "analysis": {
-    "translation": "在杭州，我跳进防灾减灾基地的污水里，水深还没到我的胸口。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the corrected sentence rebuilds a scene the machine caption destroys twice: it changes her pronoun to 'he', and it dissolves the second half into word salad ('It did not reach the sewage of the disaster prevention and mitigation base on the chest'). The card restores her as the subject and the water depth as a plain measurement against her chest.",
-     "evidence": [
-      "English field stories measure floodwater against the body: 'waist-deep', 'up to my chest'.",
-      "The two facts — the jump, and the depth — take two coordinated clauses in English, as the card gives them."
-     ]
-    },
-    "terms": [
-     {
-      "term": "wastewater",
-      "chinese": "污水",
-      "ipa": "/ˈweɪstˌwɔtər/",
-      "originalMeaning": "Used or contaminated water — sewage and flood runoff; the precise word for the water she jumped into at the base.",
-      "synonyms": [
-       "sewage",
-       "floodwater"
-      ],
-      "antonyms": [
-       "drinking water",
-       "fresh water"
-      ],
-      "examples": [
-       "She jumped into wastewater at the base.",
-       "Wastewater covered the yard after the storm."
-      ],
-      "historicalEvolution": "Wastewater is a modern compound (waste + water) from sanitation engineering; it replaced the blunter 'sewage' in professional and news English."
-     },
-     {
-      "term": "reach my chest",
-      "chinese": "（水深）到我胸口",
-      "ipa": "/ritʃ maɪ tʃɛst/",
-      "originalMeaning": "For water or a rising level to come up to a point on the body; the body-as-ruler measurement of flood reporting.",
-      "synonyms": [
-       "come up to my waist",
-       "reach my knees"
-      ],
-      "antonyms": [],
-      "examples": [
-       "The water didn't reach my chest.",
-       "The flood reached his chest in an hour."
-      ],
-      "historicalEvolution": "Reach is Old English rǣcan, 'to stretch out toward' — the water 'stretches' up the body; body-landmark depth measurement is as old as flood stories themselves."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɪn ˈhɑŋˈdʒoʊ aɪ dʒʌmpt ˈɪntu ˈweɪstˌwɔtər æt ə dɪˈzæstər prɪˈvɛnʃən beɪs ənd ɪt ˈdɪdənt ritʃ maɪ tʃɛst/",
-     "fastIpa": "/ɪn ˈhɑŋˈdʒoʊ aɪ dʒʌmpt ˈɪntu ˈweɪstˌwɔtər ət ə dɪˈzæstər prɪˈvɛnʃən beɪs ən ɪt ˈdɪdənt ritʃ maɪ tʃɛst/",
-     "carefulSpeakerGuide": "In Hang-ZHOU, / I JUMPED in-to WASTE-wa-ter / at a di-SAS-ter-pre-VEN-tion base, / and it DID-n't reach my CHEST",
-     "fastSpeechFeatures": [
-      "'At' and 'and' reduce to /ət/ and /ən/ in fluent speech.",
-      "The depth phrase takes the final stress — how deep she went is the point."
-     ],
-     "intonationAndChunking": "In Hangzhou ↘ / I jumped into wastewater ↘ / and it didn't reach my chest ↘ — place, plunge, measurement.",
-     "keyDifference": "Fluent delivery compresses the institutional phrase; careful delivery articulates 'disaster-prevention base' in full."
-    },
-    "naturalSpeechIpa": "/ɪn ˈhɑŋˈdʒoʊ aɪ dʒʌmpt ˈɪntu ˈweɪstˌwɔtər ət ə dɪˈzæstər prɪˈvɛnʃən beɪs ən ɪt ˈdɪdənt ritʃ maɪ tʃɛst/",
-    "grammar": {
-     "structure": "Two coordinated past clauses with fronted place frame: 'In Hangzhou, I jumped into wastewater at a disaster-prevention base' + 'and it didn't reach my chest'.",
-     "points": [
-      {
-       "label": "Coordinated scene clauses",
-       "excerpt": "I jumped into wastewater at a disaster-prevention base",
-       "explanation": "English splits the Chinese topic chain into two finite clauses with explicit subjects ('I', 'it') — the repair the machine caption most needed."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic 16:9 photograph on a television studio set, a young Chinese woman in a blazer introducing herself to a panel of interviewers, bright studio lighting, cameras at the edge of frame, no text, no captions, no logos, no watermarks."
-   },
-   "sourceText": "In Hangzhou, he jumped into the water with a plop It did not reach the sewage of the disaster prevention and mitigation base on the chest"
-  },
-  {
-   "id": "16",
-   "text": "I also flew a fighter jet at Beihang University, although it was only a flight simulation.",
-   "speaker": "张诗雯",
-   "ipa": "/aɪ ˈɔlsoʊ flu ə ˈfaɪtər dʒɛt ət ˈbeɪˈhɑŋ ˌjunəˈvʌrsəti ˌɔlˈðoʊ ɪt wəz ˈoʊnli ə flaɪt ˌsɪmjəˈleɪʃən/",
-   "image": "rednote/live-lep089/16.webp",
-   "sourcePanels": [
-    22,
-    23
-   ],
-   "focus": "flight simulation",
-   "analysis": {
-    "translation": "我还在北航把战斗机「开上了天」——虽然那只是模拟飞行。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the corrected sentence keeps her joke intact: the bold claim first ('I flew a fighter jet'), then the honest concession ('although it was only a flight simulation'). The machine caption ('There is also a fighter jet in Beihang') loses the entire event — it reports that a jet exists somewhere — because it could not carry the 把-construction's action across.",
-     "evidence": [
-      "The claim-then-concession order is the humor: English preserves it with 'although' in second place.",
-      "'Flight simulation' is the standard term; the simulator experience is conventionally reported with 'flew' plus the concession."
-     ]
-    },
-    "terms": [
-     {
-      "term": "flight simulation",
-      "chinese": "模拟飞行",
-      "ipa": "/flaɪt ˌsɪmjəˈleɪʃən/",
-      "originalMeaning": "A ground-based imitation of flying an aircraft, in a simulator cockpit; the honest qualifier for a non-pilot's 'flight'.",
-      "synonyms": [
-       "flight simulator experience",
-       "simulated flight"
-      ],
-      "antonyms": [
-       "a real flight"
-      ],
-      "examples": [
-       "It was only a flight simulation, but it felt real.",
-       "The cadets trained in flight simulation."
-      ],
-      "historicalEvolution": "Simulation is Latin simulatio, 'a copying, feigning' (similis, 'like') — a simulation is a likeness of the thing, which is exactly the concession the sentence makes."
-     },
-     {
-      "term": "fighter jet",
-      "chinese": "战斗机",
-      "ipa": "/ˈfaɪtər dʒɛt/",
-      "originalMeaning": "A fast military aircraft designed for air combat; the object of her boldest claim.",
-      "synonyms": [
-       "fighter aircraft",
-       "combat jet"
-      ],
-      "antonyms": [
-       "airliner",
-       "transport plane"
-      ],
-      "examples": [
-       "I flew a fighter jet — in a simulator.",
-       "The fighter jet broke the sound barrier."
-      ],
-      "historicalEvolution": "Jet here is the propulsion name (French jeter, 'to throw' — the engine throws air backward); 'fighter jet' became the standard compound in the jet age."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪ ˈɔlsoʊ flu ə ˈfaɪtər dʒɛt æt ˈbeɪˈhɑŋ ˌjunəˈvʌrsəti ˌɔlˈðoʊ ɪt wʌz ˈoʊnli ə flaɪt ˌsɪmjəˈleɪʃən/",
-     "fastIpa": "/aɪ ˈɔlsoʊ flu ə ˈfaɪtər dʒɛt ət ˈbeɪˈhɑŋ ˌjunəˈvʌrsəti ˌɔlˈðoʊ ɪt wəz ˈoʊnli ə flaɪt ˌsɪmjəˈleɪʃən/",
-     "carefulSpeakerGuide": "I AL-so FLEW a FIGHT-er JET / at Bei-HANG U-ni-VER-si-ty, / al-though it was ON-ly a FLIGHT sim-u-LA-tion",
-     "fastSpeechFeatures": [
-      "'At' and 'was' reduce to /ət/ and /wəz/ in fluent speech.",
-      "The concession clause falls quietly — the joke is in its understatement."
-     ],
-     "intonationAndChunking": "I also flew a fighter jet ↘ / although it was only a flight simulation ↘ — claim, then the smiling correction.",
-     "keyDifference": "Fluent delivery compresses the concession's frame; careful delivery gives 'although' its own deliberate beat."
-    },
-    "naturalSpeechIpa": "/aɪ ˈɔlsoʊ flu ə ˈfaɪtər dʒɛt ət ˈbeɪˈhɑŋ ˌjunəˈvʌrsəti ˌɔlˈðoʊ ɪt wəz ˈoʊnli ə flaɪt ˌsɪmjəˈleɪʃən/",
-    "grammar": {
-     "structure": "Complex declarative: main clause 'I also flew a fighter jet at Beihang University' + concessive clause 'although it was only a flight simulation'.",
-     "points": [
-      {
-       "label": "Trailing concession 'although'",
-       "excerpt": "although it was only a flight simulation",
-       "explanation": "Placing the concession after the claim lets the bold statement land first and the honesty second — the comic timing of the original Chinese, preserved by clause order."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic 16:9 photograph on a television studio set, a young Chinese woman in a blazer introducing herself to a panel of interviewers, bright studio lighting, cameras at the edge of frame, no text, no captions, no logos, no watermarks."
-   },
-   "sourceText": "There is also a fighter jet in Beihang Although it is a flight simulation"
-  },
-  {
-   "id": "17",
-   "text": "Every director I've worked with says the same thing: when there's an on-location shoot, they take Zhang Shiwen along because she looks like a soldier just standing there.",
-   "speaker": "张诗雯",
-   "ipa": "/ˈɛvri dəˈrɛktər aɪv wʌrkt wɪð sɛz ðə seɪm θɪŋ wɛn ðərz ən ɑn loʊˈkeɪʃən ʃut ðeɪ teɪk dʒɑŋ ʃiˈwɛn əˈlɔŋ bɪˈkɔz ʃi lʊks laɪk ə ˈsoʊldʒər dʒʌst ˈstændɪŋ ðɛr/",
-   "image": "rednote/live-lep089/17.webp",
-   "sourcePanels": [
-    24,
-    25
-   ],
-   "focus": "on-location shoot",
-   "analysis": {
-    "translation": "跟我合作过的所有编导都说同一句话：一有外景拍摄就带上张诗雯，她往那儿一站就像个兵。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the corrected closing line is natural, vivid American English. The machine caption fails on every content word: 编导 becomes 'choreographers' (dance instructors — the correct word is 'directors'), 外景 becomes 'the exterior', and 兵 is misspelled 'solider'. The card restores the compliment the directors actually pay her: she reads as a soldier on camera.",
-     "evidence": [
-      "In Chinese TV production, 编导 is the director/producer role — never 'choreographer', which means dance designer.",
-      "'On-location shoot' is the fixed industry phrase for filming outside the studio — the 外景 of the original.",
-      "'Soldier' is spelled with an -ie-; the caption's 'solider' is a different (comparative-looking) string and a plain misspelling."
-     ]
-    },
-    "terms": [
-     {
-      "term": "director",
-      "chinese": "编导；导演",
-      "ipa": "/dəˈrɛktər/",
-      "originalMeaning": "In TV production, the person who plans and directs a segment — the role Chinese calls 编导； not a choreographer, who designs dances.",
-      "synonyms": [
-       "producer-director",
-       "segment director"
-      ],
-      "antonyms": [
-       "choreographer （编舞）"
-      ],
-      "examples": [
-       "Every director I've worked with says the same thing.",
-       "The director sent her on every field shoot."
-      ],
-      "historicalEvolution": "Director is Latin dirigere, 'to set straight, guide' — the one who guides the work; choreographer is Greek khoreia 'dance' + -graph 'writer' — a dance-writer, a different job entirely."
-     },
-     {
-      "term": "on-location shoot",
-      "chinese": "外景拍摄",
-      "ipa": "/ɑn loʊˈkeɪʃən ʃut/",
-      "originalMeaning": "A filming session conducted at a real place outside the studio; the industry term for 外景拍摄.",
-      "synonyms": [
-       "location shoot",
-       "field shoot"
-      ],
-      "antonyms": [
-       "studio shoot"
-      ],
-      "examples": [
-       "When there's an on-location shoot, they take her along.",
-       "The on-location shoot lasted three days."
-      ],
-      "historicalEvolution": "Location is Latin locatio, 'a placing'; the film industry fixed 'on location' in the studio era to contrast real places with built sets."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈɛvri dəˈrɛktər aɪv wʌrkt wɪð sɛz ðə seɪm θɪŋ wɛn ðɛrz ən ɑn loʊˈkeɪʃən ʃut ðeɪ teɪk dʒɑŋ ʃiˈwɛn əˈlɔŋ bɪˈkɔz ʃi lʊks laɪk ə ˈsoʊldʒər dʒʌst ˈstændɪŋ ðɛr/",
-     "fastIpa": "/ˈɛvri dəˈrɛktər aɪv wʌrkt wɪð sɛz ðə seɪm θɪŋ wɛn ðərz ən ɑn loʊˈkeɪʃən ʃut ðeɪ teɪk dʒɑŋ ʃiˈwɛn əˈlɔŋ bɪˈkɔz ʃi lʊks laɪk ə ˈsoʊldʒər dʒʌst ˈstændɪŋ ðɛr/",
-     "carefulSpeakerGuide": "EV-ery di-REC-tor I've WORKED with / says the SAME THING: / when there's an on-lo-CA-tion SHOOT, / they take Zhang Shi-WEN a-LONG / be-cause she looks like a SOL-dier / just STAND-ing there",
-     "fastSpeechFeatures": [
-      "'There's' tightens to /ðərz/ in fluent speech.",
-      "The name and 'soldier' carry the closing peaks — the compliment is the sentence's destination."
-     ],
-     "intonationAndChunking": "Every director I've worked with says the same thing ↘ / when there's an on-location shoot, they take Zhang Shiwen along ↘ / because she looks like a soldier just standing there ↘ — the build lands on the image of her standing like a soldier.",
-     "keyDifference": "Fluent delivery compresses the framing clauses; careful delivery gives the directors' rule deliberate, quotable spacing."
-    },
-    "naturalSpeechIpa": "/ˈɛvri dəˈrɛktər aɪv wʌrkt wɪð sɛz ðə seɪm θɪŋ wɛn ðərz ən ɑn loʊˈkeɪʃən ʃut ðeɪ teɪk dʒɑŋ ʃiˈwɛn əˈlɔŋ bɪˈkɔz ʃi lʊks laɪk ə ˈsoʊldʒər dʒʌst ˈstændɪŋ ðɛr/",
-    "grammar": {
-     "structure": "Complex closing sentence: main clause 'Every director I've worked with says the same thing' (with a reduced relative clause) + colon + the quoted content as a temporal-conditional clause pair: 'when there's an on-location shoot, they take Zhang Shiwen along' + reason clause 'because she looks like a soldier just standing there'.",
-     "points": [
-      {
-       "label": "Colon-introduced reported content",
-       "excerpt": "says the same thing: when there's an on-location shoot",
-       "explanation": "The colon promises the saying itself; what follows is the directors' standing rule, stated in their habitual present — the quote is a policy, not a one-time remark."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic 16:9 photograph on a television studio set, a young Chinese woman in a blazer introducing herself to a panel of interviewers, bright studio lighting, cameras at the edge of frame, no text, no captions, no logos, no watermarks."
-   },
-   "sourceText": "All the choreographers I have worked with say this Speaking of the exterior, take Zhang Shiwen there and stop there is solider"
-  }
- ]
+      "focus": "on-location shoot",
+      "analysis": {
+        "translation": "跟我合作过的编导都这么说：一有外景拍摄，就带上张诗雯，因为她往那儿一站就像个兵。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural spoken English; “on-location shoot” is standard media vocabulary, and relaying the directors' words with her name in the third person is a normal way to quote what others say about you.",
+          "evidence": [
+            "“Every director I've worked with says” correctly takes a singular verb after “every.”",
+            "The colon introduces the content of what they say, a common pattern in speech and writing.",
+            "“on-location shoot” is the usual industry term for filming outside the studio.",
+            "“just standing there” means “even without doing anything,” a natural spoken intensifier."
+          ]
+        },
+        "terms": [
+          {
+            "term": "on-location shoot",
+            "chinese": "外景拍摄",
+            "ipa": "/ˌɑn loʊˈkeɪʃən ˈʃut/",
+            "originalMeaning": "Filming done at a real place outside the studio; here the field assignments directors take her on.",
+            "synonyms": [
+              "location shoot",
+              "field shoot",
+              "shoot on location"
+            ],
+            "antonyms": [
+              "studio shoot"
+            ],
+            "examples": [
+              "The crew flew to Iceland for a two-week on-location shoot.",
+              "On-location shoots cost more but look much more real."
+            ],
+            "historicalEvolution": "“On location” in filmmaking dates from the early Hollywood era of the 1910s–20s; shoot as a noun for a filming session dates from the mid-20th century."
+          },
+          {
+            "term": "take someone along",
+            "chinese": "带上某人",
+            "ipa": "/ˈteɪk ˈsʌmˌwʌn əˈlɔŋ/",
+            "originalMeaning": "To bring someone with you when you go somewhere; here directors choosing her for field shoots.",
+            "synonyms": [
+              "bring along",
+              "bring with",
+              "include"
+            ],
+            "antonyms": [
+              "leave behind"
+            ],
+            "examples": [
+              "Mind if I take my sister along to the party?",
+              "We always take a spare battery along on long hikes."
+            ],
+            "historicalEvolution": "Along as an adverb meaning “with someone” has been used since Middle English; “take along” is a long-standing phrasal verb."
+          },
+          {
+            "term": "say the same thing",
+            "chinese": "都这么说；说法一致",
+            "ipa": "/ˈseɪ ðə ˈseɪm ˈθɪŋ/",
+            "originalMeaning": "To give the same opinion or report as others; here all the directors agree about her.",
+            "synonyms": [
+              "agree",
+              "all say",
+              "echo"
+            ],
+            "antonyms": [
+              "disagree",
+              "contradict each other"
+            ],
+            "examples": [
+              "I asked three doctors, and they all said the same thing.",
+              "Every review says the same thing: great food, slow service."
+            ],
+            "historicalEvolution": "A plain combination of ordinary words, long used in English."
+          },
+          {
+            "term": "just standing there",
+            "chinese": "光是往那儿一站",
+            "ipa": "/ˈdʒʌst ˈstændɪŋ ˈðɛr/",
+            "originalMeaning": "Doing nothing but standing; used to say something is evident even without effort. Here her posture alone looks military.",
+            "synonyms": [
+              "without doing anything",
+              "just by standing there"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He looks intimidating just standing there.",
+              "Don't just stand there, help me carry these!"
+            ],
+            "historicalEvolution": "“just” in the sense of “merely” dates from the 1600s; the phrase is everyday spoken English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɛvri dɚˈɛktɚ aɪv ˈwɝkt wɪð ˈsɛz ðə ˈseɪm ˈθɪŋ | wɛn ðɛrz ən ˌɑn loʊˈkeɪʃən ˈʃut | ðeɪ ˈteɪk ˈdʒɑŋ ʃɪˈwɛn əˈlɔŋ | bɪˈkɔz ʃi ˈlʊks laɪk ə ˈsoʊldʒɚ ˈdʒʌst ˈstændɪŋ ˈðɛr/",
+          "fastIpa": "/ˈɛvri dɚˈɛktɚ aɪv ˈwɝk wɪð ˈsɛz ðə ˈseɪm ˈθɪŋ | wɛn ðɚz ən ˌɑn loʊˈkeɪʃən ˈʃut | ðeɪ ˈteɪk ˈdʒɑŋ ʃɪˈwɛn əˈlɔŋ | kəz ʃi ˈlʊks laɪk ə ˈsoʊldʒɚ ˈdʒʌs ˈstændɪn ˈðɛr/",
+          "carefulSpeakerGuide": "EV-ery di-REC-tor i've WORKED with SAYS the SAME THING: / when there's an on-lo-CA-tion SHOOT, / they TAKE ZHANG shi-WEN a-LONG / be-CAUSE she LOOKS like a SOL-dier JUST STAND-ing THERE.",
+          "fastSpeechFeatures": [
+            "“worked with”: the /t/ of -ed merges into “with,” [ˈwɝk wɪð].",
+            "“there's an”: weak [ðɚz ən].",
+            "“because”: reduces to [kəz].",
+            "“just standing”: the /t/ drops before /s/, and -ing is often [ɪn]."
+          ],
+          "intonationAndChunking": "Every director I've worked with says the SAME thing: ↘ / when there's an on-location SHOOT, ↗ / they take Zhang Shiwen aLONG ↗ / because she looks like a SOLdier just standing there. ↘ — focus on “same thing” and, at the end, “soldier.”",
+          "keyDifference": "Careful delivery pauses at the colon and every comma and says “because” in full; fluent delivery compresses “worked with,” “there's an,” and “cuz,” and saves stress for “same,” “shoot,” and “soldier.”"
+        },
+        "grammar": {
+          "structure": "Main clause “Every director … says the same thing” (with the relative clause “I've worked with”), then after the colon a when-clause “when there's an on-location shoot” + main clause “they take Zhang Shiwen along” + reason clause “because she looks like a soldier” + participle phrase “just standing there.”",
+          "points": [
+            {
+              "label": "every + singular agreement",
+              "excerpt": "Every director I've worked with says",
+              "explanation": "“every” takes a singular noun and a singular verb (“says”), even though the meaning covers all directors; “Every directors say” is wrong."
+            },
+            {
+              "label": "Contact relative clause with stranded preposition",
+              "excerpt": "director I've worked with",
+              "explanation": "The relative pronoun is omitted and “with” stays at the end, the natural spoken alternative to “with whom I've worked.”"
+            },
+            {
+              "label": "Colon introducing reported content",
+              "excerpt": "says the same thing:",
+              "explanation": "The colon promises that what follows spells out “the same thing,” so the quoted opinion can follow without “that.”"
+            },
+            {
+              "label": "Existential there in a when-clause",
+              "excerpt": "when there's an on-location shoot",
+              "explanation": "“there's” introduces the event as new information; present tense with “when” describes a repeated, habitual situation."
+            },
+            {
+              "label": "Participle phrase of manner",
+              "excerpt": "just standing there",
+              "explanation": "The -ing phrase describes her at the moment of looking like a soldier, meaning “even when merely standing”; “just” limits it to doing nothing else."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 wide shot on an outdoor news shoot in rugged terrain: a young Chinese woman reporter stands perfectly upright with shoulders back and chin level in a field jacket, holding a microphone, while a director and camera crew set up around her; crisp natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɛvri dɚˈɛktɚ aɪv ˈwɝk wɪð ˈsɛz ðə ˈseɪm ˈθɪŋ | wɛn ðɚz ən ˌɑn loʊˈkeɪʃən ˈʃut | ðeɪ ˈteɪk ˈdʒɑŋ ʃɪˈwɛn əˈlɔŋ | kəz ʃi ˈlʊks laɪk ə ˈsoʊldʒɚ ˈdʒʌs ˈstændɪn ˈðɛr/"
+      },
+      "sourceText": "All the choreographers I have worked with say this Speaking of the exterior, take Zhang Shiwen there and stop there is solider"
+    }
+  ]
 }

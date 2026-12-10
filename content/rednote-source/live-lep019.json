@@ -1,1866 +1,1968 @@
 {
- "id": "live-lep019",
- "source": "live",
- "title": "牛排五分熟，别说50%cooked！",
- "eyebrow": "Live English 身临其境学英语",
- "description": "猫餐厅点牛排：五组「错误示范 → 正确说法」一次讲清——要桌子别说 can I have a table、五分熟是 medium 不是 50% cooked、别让服务员 pack me up。红字错误版全部留档在原字幕行，正确版才是正文。",
- "level": "B1–B2",
- "accent": "sky",
- "sourceUrl": "https://www.rednote.com/discovery/item/6b07ff2a000000002b037883?type=video&xsec_token=AB3n6kQpIT4imIIz_ubbEipfuj5S3syifS4Jhm2yZd35g=&xsec_source=pc_share",
- "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
- "sentences": [
-  {
-   "id": "01",
-   "text": "Do you have a table for two?",
-   "speaker": "黑白猫",
-   "ipa": "/du ju hæv ə ˈteɪbəl fɚ tu/",
-   "image": "rednote/live-lep019/01.webp",
-   "sourcePanels": [
-    2,
-    7
-   ],
-   "focus": "a table for two",
-   "analysis": {
-    "translation": "你们有两人桌吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Do you have a table for two?' is the correct way to ask a restaurant for seating. The video's red-caption version, 'Hi, can I have a table?', is the error being taught: a table is not something a restaurant 'gives' you like an object — you ask whether one is available for your party size.",
-     "evidence": [
-      "The availability frame 'Do you have...?' matches how hosts actually check the floor.",
-      "Party size ('for two') is essential information the wrong version omits."
-     ]
+  "id": "live-lep019",
+  "source": "live",
+  "title": "牛排五分熟，别说50%cooked！",
+  "eyebrow": "Live English 身临其境学英语",
+  "description": "猫餐厅点牛排：五组「错误示范 → 正确说法」一次讲清——要桌子别说 can I have a table、五分熟是 medium 不是 50% cooked、别让服务员 pack me up。红字错误版全部留档在原字幕行，正确版才是正文。",
+  "level": "B1–B2",
+  "accent": "sky",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6b07ff2a000000002b037883?type=video&xsec_token=AB3n6kQpIT4imIIz_ubbEipfuj5S3syifS4Jhm2yZd35g=&xsec_source=pc_share",
+  "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
+  "sentences": [
+    {
+      "id": "01",
+      "text": "Do you have a table for two?",
+      "speaker": "黑白猫",
+      "ipa": "/dʒə ˈhæv ə ˈteɪbl̩ fɚ ˈtu/",
+      "image": "rednote/live-lep019/01.webp",
+      "sourcePanels": [
+        2,
+        7
+      ],
+      "focus": "a table for two",
+      "analysis": {
+        "translation": "请问有两个人的位子吗？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, polite wording for walking into a restaurant anywhere in the English-speaking world; Americans also shorten it to \"Table for two?\" or say \"Can we get a table for two?\"",
+          "evidence": [
+            "\"a table for two\" is the fixed restaurant phrase; the number of diners goes after \"for,\" not before \"table.\"",
+            "\"Do you have...?\" asks about availability, which is more natural than \"Can I have a table?\" from someone who has just walked in.",
+            "Nothing in the wording is regionally marked; British and American diners phrase it the same way."
+          ]
+        },
+        "terms": [
+          {
+            "term": "a table for two",
+            "chinese": "两人桌；两位的位子",
+            "ipa": "/ə ˈteɪbəl fɚ ˈtu/",
+            "originalMeaning": "The standard way to ask a restaurant for seating by party size: \"a table for\" plus the number of people. Here it tells the host that two diners need seats.",
+            "synonyms": [
+              "a two-top",
+              "seating for two"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Hi, could we get a table for four by the window?",
+              "They booked a table for two at that new Thai place for Friday night."
+            ],
+            "historicalEvolution": "A plain combination of \"table\" (from Latin tabula, 'board') and \"for\" + number; it became the set restaurant formula as public dining rooms spread in the 19th century."
+          },
+          {
+            "term": "do you have...? (availability)",
+            "chinese": "请问有……吗",
+            "ipa": "/du ju ˈhæv/",
+            "originalMeaning": "A polite question asking whether a business can provide something right now, such as a room, a size, or a seat. Here it checks whether a table is free without assuming one is.",
+            "synonyms": [
+              "is there",
+              "have you got"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Do you have this jacket in a medium?",
+              "Do you have any rooms available for tonight?"
+            ],
+            "historicalEvolution": "Do-support in questions with \"have\" became standard in American English during the 19th and 20th centuries; British English long preferred \"Have you...?\" or \"Have you got...?\""
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/du ju ˈhæv ə ˈteɪbəl fɔr ˈtu/",
+          "fastIpa": "/dʒə ˈhæv ə ˈteɪbl̩ fɚ ˈtu/",
+          "carefulSpeakerGuide": "do you HAVE a TA-ble / for TWO",
+          "fastSpeechFeatures": [
+            "\"Do you\": the /d/ and /j/ merge and both vowels reduce, giving [dʒə].",
+            "\"have a\": the /v/ links straight into the weak article, [ˈhævə].",
+            "\"table\": the final syllable is a syllabic /l/, [ˈteɪbl̩].",
+            "\"for\": weak form [fɚ]."
+          ],
+          "intonationAndChunking": "Do you have a TAble / for TWO ↗ — a yes/no rise at the end, with the information focus on TWO, the party size.",
+          "keyDifference": "Careful speech says \"do you\" as two clear words and a full \"for\"; fluent speech fuses them into [dʒə] and weakens \"for\" to [fɚ], leaving \"have,\" \"table\" and \"two\" stressed."
+        },
+        "grammar": {
+          "structure": "Yes/no question: auxiliary \"Do\" + subject \"you\" + verb \"have\" + object noun phrase \"a table for two\" (noun \"table\" postmodified by the prepositional phrase \"for two\").",
+          "points": [
+            {
+              "label": "Yes/no question with do-support",
+              "excerpt": "Do you have",
+              "explanation": "Lexical \"have\" needs the auxiliary \"do\" to form a question in American English; \"Have you a table?\" sounds old-fashioned."
+            },
+            {
+              "label": "Prepositional phrase as postmodifier",
+              "excerpt": "a table for two",
+              "explanation": "\"For two\" follows the noun and tells who the table is for; English does not say \"a two-person table\" in this request, though \"a two-top\" exists as server jargon."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young couple standing at a host stand just inside the entrance of a warm, casual American restaurant at lunchtime, one of them holding up two fingers while a smiling host checks a seating chart; diners at tables blurred in the background, soft daylight from front windows, eye-level camera. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dʒə ˈhæv ə ˈteɪbl̩ fɚ ˈtu/"
+      },
+      "sourceText": "Hi, can I have a table?"
     },
-    "terms": [
-     {
-      "term": "a table for two",
-      "chinese": "两人桌",
-      "ipa": "/ə ˈteɪbəl fɚ tu/",
-      "originalMeaning": "A restaurant table that seats two people; the standard way to state party size.",
-      "synonyms": [
-       "a table for 2",
-       "seating for two"
+    {
+      "id": "02",
+      "text": "Do you have a reservation?",
+      "speaker": "服务员",
+      "ipa": "/dʒə ˈhæv ə ˌrɛzɚˈveɪʃn̩/",
+      "image": "rednote/live-lep019/02.webp",
+      "sourcePanels": [
+        4
       ],
-      "antonyms": [
-       "a table for six",
-       "a booth"
-      ],
-      "examples": [
-       "Do you have a table for two?",
-       "We'd like a table for two, near the window."
-      ],
-      "historicalEvolution": "The 'for + number' pattern counts diners, not tables — a fixed restaurant formula."
-     },
-     {
-      "term": "can I have",
-      "chinese": "我可以要……吗",
-      "ipa": "/kæn aɪ hæv/",
-      "originalMeaning": "Works for ordering food and objects ('Can I have the check?'), but not for restaurant seating, where availability is the question.",
-      "synonyms": [
-       "can I get",
-       "could I have"
-      ],
-      "antonyms": [
-       "do you have (for seating)",
-       "is there (for seating)"
-      ],
-      "examples": [
-       "Can I have a table? — understandable, but hosts phrase it as 'Do you have a table?'",
-       "Can I have the steak, please? — perfect for ordering."
-      ],
-      "historicalEvolution": "A learner overextension of a useful frame; the fix is choosing the availability frame for seating."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/du ju hæv ə ˈteɪbəl fɔr tu/",
-     "fastIpa": "/du ju hæv ə ˈteɪbəl fɚ tu/",
-     "carefulSpeakerGuide": "Do you HAVE a TAble for TWO?",
-     "fastSpeechFeatures": [
-      "'for' weakens to /fɚ/ in fluent speech."
-     ],
-     "intonationAndChunking": "Do you have / a table for two? ↗ — party size included.",
-     "keyDifference": "Fluent delivery lightens 'for'; careful delivery keeps the question crisp."
-    },
-    "naturalSpeechIpa": "/du ju hæv ə ˈteɪbəl fɚ tu/",
-    "grammar": {
-     "structure": "A yes/no question: 'Do you have a table for two?' — the corrected version of the red-caption 'Hi, can I have a table?'",
-     "points": [
-      {
-       "label": "Availability frame",
-       "excerpt": "Do you have a table for two",
-       "explanation": "The wrong version asks to 'have' a table as if it were a menu item; the correction asks whether a table for the party exists. The error is taught in red captions and fixed by the black-and-white cat — keep the contrast, it is the lesson."
+      "focus": "a reservation",
+      "analysis": {
+        "translation": "请问您有预订吗？",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — the standard American host's question; \"reservation\" is the everyday American word, where British speakers would just as often say \"booking.\"",
+          "evidence": [
+            "\"reservation\" is the default American term for holding a table; \"Have you booked?\" or \"Do you have a booking?\" is more typical in Britain.",
+            "\"Do you have\" with do-support is the American question form for possession.",
+            "The line is short and neutral in tone, exactly what a host says at the door."
+          ]
+        },
+        "terms": [
+          {
+            "term": "have a reservation",
+            "chinese": "有预订；订了位",
+            "ipa": "/ˈhæv ə ˌrɛzɚˈveɪʃən/",
+            "originalMeaning": "To have arranged in advance for a table, room, seat, or rental to be held for you. Here the host checks whether the guests booked ahead.",
+            "synonyms": [
+              "have a booking",
+              "have booked"
+            ],
+            "antonyms": [
+              "walk in"
+            ],
+            "examples": [
+              "We have a reservation at seven under the name Chen.",
+              "You'll need to have a reservation if you want to eat there on a Saturday."
+            ],
+            "historicalEvolution": "\"Reservation\" comes via Old French from Latin reservare, 'to keep back'; the sense 'an arrangement to hold a seat or room' appears in American English around the turn of the 20th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/du ju ˈhæv ə ˌrɛzɚˈveɪʃən/",
+          "fastIpa": "/dʒə ˈhæv ə ˌrɛzɚˈveɪʃn̩/",
+          "carefulSpeakerGuide": "do you HAVE a res-er-VA-tion",
+          "fastSpeechFeatures": [
+            "\"Do you\": reduces and merges to [dʒə].",
+            "\"have a\": links as [ˈhævə].",
+            "\"reservation\": the last syllable becomes a syllabic /n/, [ˈveɪʃn̩], and the second syllable keeps r-coloring, [ˌrɛzɚ]."
+          ],
+          "intonationAndChunking": "Do you have a reserVAtion ↗ — one thought group with a rise at the end; the information focus is reserVAtion.",
+          "keyDifference": "Careful speech separates \"do you have\"; fluent speech compresses it to [dʒə ˈhæv] so the stress lands almost entirely on \"-VA-\" in reservation."
+        },
+        "grammar": {
+          "structure": "Yes/no question: auxiliary \"Do\" + subject \"you\" + verb \"have\" + object \"a reservation\".",
+          "points": [
+            {
+              "label": "Yes/no question with do-support",
+              "excerpt": "Do you have",
+              "explanation": "The auxiliary \"do\" carries the question with lexical \"have\"; this is the normal American form, where British English can also use \"Have you got a booking?\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a restaurant host in a black shirt behind a wooden host stand, looking up from a tablet with a polite questioning expression at two guests who have just walked in; busy dining room softly blurred behind, warm midday light, camera at eye level over the guests' shoulders. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dʒə ˈhæv ə ˌrɛzɚˈveɪʃn̩/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo inside a cozy American steakhouse, a server cat in an apron standing by a table where two cat diners are eating steak, warm restaurant lighting, medium shot, no text or logos."
-   },
-   "sourceText": "Hi, can I have a table?"
-  },
-  {
-   "id": "02",
-   "text": "Do you have a reservation?",
-   "speaker": "服务员",
-   "ipa": "/du ju hæv ə ˌrɛzɚˈveɪʃən/",
-   "image": "rednote/live-lep019/02.webp",
-   "sourcePanels": [
-    4
-   ],
-   "focus": "a reservation",
-   "analysis": {
-    "translation": "您有预订吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the host's first question at any US restaurant; 'reservation' is the standard word for a booked table.",
-     "evidence": [
-      "Hosts ask this before party size when no booking is mentioned.",
-      "'Do you have' (not 'did you make') is the usual check-in phrasing."
-     ]
-    },
-    "terms": [
-     {
-      "term": "reservation",
-      "chinese": "预订；预约",
-      "ipa": "/ˌrɛzɚˈveɪʃən/",
-      "originalMeaning": "An arrangement to have a table held for you at a set time.",
-      "synonyms": [
-       "booking",
-       "a table booked"
+    {
+      "id": "03",
+      "text": "No, we don't.",
+      "speaker": "灰猫",
+      "ipa": "/ˈnoʊ wi ˈdoʊnʔ/",
+      "image": "rednote/live-lep019/03.webp",
+      "sourcePanels": [
+        5
       ],
-      "antonyms": [
-       "walk-in",
-       "no booking"
-      ],
-      "examples": [
-       "Do you have a reservation?",
-       "I have a reservation under Kim."
-      ],
-      "historicalEvolution": "Latin 'reservare', 'to keep back'; the restaurant sense is 19th-century."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/du ju hæv ə ˌrɛzɚˈveɪʃən/",
-     "fastIpa": "/du ju hæv ə ˌrɛzɚˈveɪʃən/",
-     "carefulSpeakerGuide": "Do you HAVE a reserVAtion?",
-     "fastSpeechFeatures": [
-      "The long noun carries the stress at '-va-'."
-     ],
-     "intonationAndChunking": "Do you have a reservation? ↗ — the host's opener.",
-     "keyDifference": "Little reduction; the key noun stays full."
-    },
-    "naturalSpeechIpa": "/du ju hæv ə ˌrɛzɚˈveɪʃən/",
-    "grammar": {
-     "structure": "A yes/no question with 'Do you have...?' checking a booking.",
-     "points": [
-      {
-       "label": "Have for possession of a booking",
-       "excerpt": "Do you have a reservation",
-       "explanation": "A reservation is treated as something the guest 'has' — the host checks for it like a ticket."
+      "focus": "No, we don't",
+      "analysis": {
+        "translation": "没有，没订。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural short answer used the same way everywhere; it echoes the auxiliary \"do\" from the question.",
+          "evidence": [
+            "\"we don't\" repeats the auxiliary of \"Do you have...?\" instead of the verb, the normal English short answer.",
+            "\"we\" answers for the whole party, which matches the host's plural \"you.\"",
+            "In casual American speech \"No, we don't\" and plain \"Nope\" or \"No, we don't, sorry\" are all common."
+          ]
+        },
+        "terms": [
+          {
+            "term": "No, we don't (short answer)",
+            "chinese": "没有",
+            "ipa": "/ˈnoʊ wi ˈdoʊnt/",
+            "originalMeaning": "A short answer that repeats only the subject and the auxiliary from a do-question, replacing the whole verb phrase. Here it means \"No, we don't have a reservation.\"",
+            "synonyms": [
+              "No, we haven't booked",
+              "Nope"
+            ],
+            "antonyms": [
+              "Yes, we do"
+            ],
+            "examples": [
+              "\"Do you two have kids?\" \"No, we don't, not yet.\"",
+              "\"Do you need a bag?\" \"No, I don't, thanks.\""
+            ],
+            "historicalEvolution": "Short answers with an echoed auxiliary are a long-standing feature of English; the contraction \"don't\" is recorded from the 17th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈnoʊ wi ˈdoʊnt/",
+          "fastIpa": "/ˈnoʊ wi ˈdoʊnʔ/",
+          "carefulSpeakerGuide": "NO / we DON'T",
+          "fastSpeechFeatures": [
+            "\"don't\": the final /t/ is unreleased or replaced by a glottal stop, [ˈdoʊnʔ].",
+            "\"we\": unstressed and short, [wi]."
+          ],
+          "intonationAndChunking": "NO ↘ / we DON'T ↘ — two short falls; the information focus is on NO and the negative DON'T.",
+          "keyDifference": "Careful speech releases the /t/ of \"don't\"; fluent speech ends on a glottal stop and runs the two chunks together with almost no pause."
+        },
+        "grammar": {
+          "structure": "Interjection \"No\" + elliptical clause \"we don't\" (subject + negated auxiliary, verb phrase \"have a reservation\" omitted).",
+          "points": [
+            {
+              "label": "Short answer with auxiliary (ellipsis)",
+              "excerpt": "we don't",
+              "explanation": "The auxiliary \"do\" from the question stands in for the omitted \"have a reservation\"; repeating the whole verb phrase would sound stiff."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of two friends at a restaurant host stand, one shaking her head slightly with an apologetic smile as she answers the host, who is looking at a tablet of bookings; casual lunchtime dining room behind them, natural window light, eye-level framing. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈnoʊ wi ˈdoʊnʔ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo inside a cozy American steakhouse, a server cat in an apron standing by a table where two cat diners are eating steak, warm restaurant lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "03",
-   "text": "No, we don't.",
-   "speaker": "灰猫",
-   "ipa": "/noʊ wi doʊnt/",
-   "image": "rednote/live-lep019/03.webp",
-   "sourcePanels": [
-    5
-   ],
-   "focus": "No, we don't",
-   "analysis": {
-    "translation": "没有，我们没订。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the short answer 'No, we don't' is the natural reply; English repeats the auxiliary instead of the whole verb phrase.",
-     "evidence": [
-      "Short answers with 'do/don't' are a core English pattern Chinese learners often skip.",
-      "'We' covers the party, not just the speaker."
-     ]
-    },
-    "terms": [
-     {
-      "term": "no, we don't",
-      "chinese": "不，我们没有",
-      "ipa": "/noʊ wi doʊnt/",
-      "originalMeaning": "A complete short answer denying the thing just asked about.",
-      "synonyms": [
-       "no, we didn't",
-       "no, we haven't"
+    {
+      "id": "04",
+      "text": "We were hoping to grab some lunch.",
+      "speaker": "黑白猫",
+      "ipa": "/wi wɚ ˈhoʊpɪn tə ˈɡræb səm ˈlʌntʃ/",
+      "image": "rednote/live-lep019/04.webp",
+      "sourcePanels": [
+        6
       ],
-      "antonyms": [
-       "yes, we do",
-       "we do"
-      ],
-      "examples": [
-       "Do you have a reservation? — No, we don't.",
-       "No, we don't — we're walk-ins."
-      ],
-      "historicalEvolution": "Short answers recycle the question's auxiliary, a Germanic inheritance kept fully alive in modern English."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/noʊ wi doʊnt/",
-     "fastIpa": "/noʊ wi doʊnt/",
-     "carefulSpeakerGuide": "NO, we DON'T",
-     "fastSpeechFeatures": [
-      "A clear fall on 'don't' closes the question."
-     ],
-     "intonationAndChunking": "No, we don't ↘ — walk-ins declared.",
-     "keyDifference": "No reduction; the auxiliary carries the answer."
-    },
-    "naturalSpeechIpa": "/noʊ wi doʊnt/",
-    "grammar": {
-     "structure": "A short answer: 'No' + subject + auxiliary 'don't', standing for 'we don't have a reservation'.",
-     "points": [
-      {
-       "label": "Short answer with auxiliary",
-       "excerpt": "we don't",
-       "explanation": "English answers echo the auxiliary ('do') rather than repeating 'have a reservation' — the pattern behind 'Yes, I do / No, we don't'."
+      "focus": "grab some lunch",
+      "analysis": {
+        "translation": "我们想来吃个午饭。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — very natural, polite, casual American English; \"grab some lunch\" is a typically American way to say have a quick, informal meal.",
+          "evidence": [
+            "\"grab some lunch\" uses \"grab\" for getting food quickly and casually, a characteristically American colloquialism.",
+            "\"We were hoping to\" uses the past progressive to soften a request, sounding more polite than \"We want to.\"",
+            "The line works as an indirect request for a table without a reservation."
+          ]
+        },
+        "terms": [
+          {
+            "term": "grab some lunch",
+            "chinese": "（随便）吃个午饭",
+            "ipa": "/ˈɡræb səm ˈlʌntʃ/",
+            "originalMeaning": "To have a quick, casual lunch, often out at a restaurant or café. Here it signals a simple, unhurried visit rather than a planned meal. Literally, \"grab\" means to seize with the hand.",
+            "synonyms": [
+              "get some lunch",
+              "have a bite",
+              "get a bite to eat"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Do you want to grab some lunch after the meeting?",
+              "I'm going to grab some lunch before my flight."
+            ],
+            "historicalEvolution": "\"Grab\" is from Middle Dutch or Middle Low German grabben, 'to seize'; its casual 'get or eat quickly' sense spread in 20th-century American speech."
+          },
+          {
+            "term": "we were hoping to",
+            "chinese": "我们想……；我们本来希望……",
+            "ipa": "/wi wɚ ˈhoʊpɪŋ tu/",
+            "originalMeaning": "A softened, polite way to state a wish or make a request, using the past progressive so it sounds tentative. Here it politely asks for a table without demanding one.",
+            "synonyms": [
+              "we'd like to",
+              "we were wondering if we could"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We were hoping to get your feedback on the draft by Friday.",
+              "I was hoping to move my appointment to next week, if that's possible."
+            ],
+            "historicalEvolution": "The use of past and progressive forms to make requests more tentative is long established in English; this \"was hoping\" pattern is well documented in 20th-century usage."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/wi wɚ ˈhoʊpɪŋ tu ˈɡræb sʌm ˈlʌntʃ/",
+          "fastIpa": "/wi wɚ ˈhoʊpɪn tə ˈɡræb səm ˈlʌntʃ/",
+          "carefulSpeakerGuide": "we were HOP-ing to / GRAB some LUNCH",
+          "fastSpeechFeatures": [
+            "\"were\": weak form [wɚ], almost blending into \"we.\"",
+            "\"hoping\": the ending can soften to [ɪn] in casual speech.",
+            "\"to\": weak form [tə].",
+            "\"some\": weak form [səm]."
+          ],
+          "intonationAndChunking": "We were HOPing to ↗ / grab some LUNCH ↘ — a light rise on HOPing, then a fall; the information focus is LUNCH.",
+          "keyDifference": "Careful speech gives \"were,\" \"to\" and \"some\" full vowels; fluent speech reduces all three so only HOP-, GRAB and LUNCH stand out."
+        },
+        "grammar": {
+          "structure": "Main clause: subject \"We\" + past progressive \"were hoping\" + to-infinitive complement \"to grab some lunch\".",
+          "points": [
+            {
+              "label": "Past progressive for politeness",
+              "excerpt": "We were hoping",
+              "explanation": "The past progressive here refers to a present wish; it distances the request and sounds less direct than \"We hope\" or \"We want.\""
+            },
+            {
+              "label": "Verb + to-infinitive",
+              "excerpt": "hoping to grab some lunch",
+              "explanation": "\"Hope\" takes a to-infinitive, not a gerund: \"hoping to grab,\" never \"hoping grabbing.\""
+            },
+            {
+              "label": "Zero article with meal nouns",
+              "excerpt": "some lunch",
+              "explanation": "Meal names usually take no article (\"have lunch\"); \"some\" adds a casual, unspecified-amount feel without making it \"a lunch.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of two casually dressed friends at the entrance of a sunny neighborhood bistro, one speaking with a hopeful smile to the host while gesturing toward the dining room; open tables visible behind, bright midday daylight, eye-level camera. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wi wɚ ˈhoʊpɪn tə ˈɡræb səm ˈlʌntʃ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo inside a cozy American steakhouse, a server cat in an apron standing by a table where two cat diners are eating steak, warm restaurant lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "04",
-   "text": "We were hoping to grab some lunch.",
-   "speaker": "黑白猫",
-   "ipa": "/wi wɚ ˈhoʊpɪŋ tə ɡræb sʌm lʌntʃ/",
-   "image": "rednote/live-lep019/04.webp",
-   "sourcePanels": [
-    6
-   ],
-   "focus": "grab some lunch",
-   "analysis": {
-    "translation": "我们本来想随便吃个午饭。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'we were hoping to...' is the soft American way to state what you want, and 'grab lunch' is the standard casual phrase for a quick meal.",
-     "evidence": [
-      "'Were hoping' softens a request by putting it in a tentative past.",
-      "'Grab' for quick food is universal American casual usage."
-     ]
-    },
-    "terms": [
-     {
-      "term": "grab some lunch",
-      "chinese": "随便吃个午饭",
-      "ipa": "/ɡræb sʌm lʌntʃ/",
-      "originalMeaning": "To get a quick, informal lunch.",
-      "synonyms": [
-       "grab a bite",
-       "get some lunch"
+    {
+      "id": "05",
+      "text": "Absolutely.",
+      "speaker": "服务员",
+      "ipa": "/ˌæbsəˈluʔli/",
+      "image": "rednote/live-lep019/05.webp",
+      "sourcePanels": [
+        9
       ],
-      "antonyms": [
-       "have a formal lunch",
-       "cook lunch"
-      ],
-      "examples": [
-       "We were hoping to grab some lunch.",
-       "Let's grab some lunch before the movie."
-      ],
-      "historicalEvolution": "From Dutch/German 'grabben', to seize; the quick-meal sense is 20th-century American."
-     },
-     {
-      "term": "were hoping to",
-      "chinese": "本来想；希望能",
-      "ipa": "/wɚ ˈhoʊpɪŋ tə/",
-      "originalMeaning": "A tentative way to introduce a wish or request.",
-      "synonyms": [
-       "were wondering if",
-       "were looking to"
-      ],
-      "antonyms": [
-       "demand to",
-       "insist on"
-      ],
-      "examples": [
-       "We were hoping to grab some lunch.",
-       "We were hoping to sit by the window."
-      ],
-      "historicalEvolution": "The tentative past for politeness — the same device as 'I wanted to ask'."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/wi wɚ ˈhoʊpɪŋ tə ɡræb sʌm lʌntʃ/",
-     "fastIpa": "/wi wɚ ˈhoʊpɪŋ tə ɡræb sʌm lʌntʃ/",
-     "carefulSpeakerGuide": "We were HOping / to GRAB some LUNCH",
-     "fastSpeechFeatures": [
-      "'to' reduces to /tə/ before 'grab'."
-     ],
-     "intonationAndChunking": "We were hoping / to grab some lunch ↘ — a wish, softly put.",
-     "keyDifference": "Fluent delivery lightens 'to'; the hope stays in the tone."
-    },
-    "naturalSpeechIpa": "/wi wɚ ˈhoʊpɪŋ tə ɡræb sʌm lʌntʃ/",
-    "grammar": {
-     "structure": "A past-continuous statement of intention: 'We were hoping to grab some lunch'.",
-     "points": [
-      {
-       "label": "Tentative past",
-       "excerpt": "were hoping to",
-       "explanation": "The past continuous makes the wish sound modest and defeasible — if no table exists, no one loses face."
+      "focus": "Absolutely",
+      "analysis": {
+        "translation": "没问题。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural American service English; a one-word \"Absolutely\" as an enthusiastic yes is especially common from American servers and staff.",
+          "evidence": [
+            "\"Absolutely\" used alone means a warm, emphatic \"yes, of course,\" a hallmark of American customer-service speech.",
+            "It answers the implied request in \"We were hoping to grab some lunch,\" not a literal question.",
+            "British staff would more often say \"Of course\" or \"Certainly\" here."
+          ]
+        },
+        "terms": [
+          {
+            "term": "absolutely (as a reply)",
+            "chinese": "当然；没问题",
+            "ipa": "/ˌæbsəˈlutli/",
+            "originalMeaning": "Used on its own as an emphatic, friendly \"yes\" to a request or statement. Here the server happily agrees to seat them. Its literal sense is \"completely, totally.\"",
+            "synonyms": [
+              "of course",
+              "certainly",
+              "sure thing"
+            ],
+            "antonyms": [
+              "absolutely not",
+              "I'm afraid not"
+            ],
+            "examples": [
+              "\"Can I get a refill?\" \"Absolutely, I'll be right back.\"",
+              "\"Would you mind sending me the slides?\" \"Absolutely.\""
+            ],
+            "historicalEvolution": "From Latin absolutus, 'unrestricted, complete'; the standalone reply meaning 'yes, definitely' is attested from the late 19th century and became very common in 20th-century American speech."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˌæbsəˈlutli/",
+          "fastIpa": "/ˌæbsəˈluʔli/",
+          "carefulSpeakerGuide": "ab-so-LUTE-ly",
+          "fastSpeechFeatures": [
+            "\"absolutely\": the /t/ before /l/ becomes a glottal stop, [ˈluʔli].",
+            "\"ab-\": the /b/ is often devoiced before /s/, [æps]."
+          ],
+          "intonationAndChunking": "abso LUTEly ↘ — one chunk with a high, bright fall on LUTE, the focus and the source of the warmth.",
+          "keyDifference": "Careful speech releases a /t/ in \"-lute-\"; fluent speech replaces it with a glottal stop, [ˌæbsəˈluʔli]."
+        },
+        "grammar": {
+          "structure": "One-word reply: the adverb \"Absolutely\" standing in for a full affirmative clause.",
+          "points": [
+            {
+              "label": "Adverb as a reply",
+              "excerpt": "Absolutely",
+              "explanation": "The intensifying adverb replaces \"Yes, we can absolutely seat you\"; it is warmer and more emphatic than a plain \"Yes.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a cheerful restaurant host nodding with a broad smile and picking up two menus from the host stand for a pair of guests; warm, airy dining room softly blurred behind, natural daylight, eye-level camera. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌæbsəˈluʔli/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo inside a cozy American steakhouse, a server cat in an apron standing by a table where two cat diners are eating steak, warm restaurant lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "05",
-   "text": "Absolutely.",
-   "speaker": "服务员",
-   "ipa": "/ˌæbsəˈlutli/",
-   "image": "rednote/live-lep019/05.webp",
-   "sourcePanels": [
-    9
-   ],
-   "focus": "Absolutely",
-   "analysis": {
-    "translation": "当然可以。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Absolutely' is the enthusiastic American yes, stronger and warmer than 'yes' or 'sure' in service settings.",
-     "evidence": [
-      "Hosts use it to make a simple yes feel welcoming.",
-      "It answers the whole request, not one word of it."
-     ]
-    },
-    "terms": [
-     {
-      "term": "absolutely",
-      "chinese": "当然；绝对",
-      "ipa": "/ˌæbsəˈlutli/",
-      "originalMeaning": "Alone, an emphatic 'yes, of course'.",
-      "synonyms": [
-       "definitely",
-       "of course"
+    {
+      "id": "06",
+      "text": "Right this way.",
+      "speaker": "服务员",
+      "ipa": "/raɪʔ ðɪs ˈweɪ/",
+      "image": "rednote/live-lep019/06.webp",
+      "sourcePanels": [
+        10
       ],
-      "antonyms": [
-       "not at all",
-       "never"
-      ],
-      "examples": [
-       "Do you have a table? — Absolutely.",
-       "Absolutely, right this way."
-      ],
-      "historicalEvolution": "Latin 'absolutus', 'set free, complete'; the emphatic-yes use is modern conversational."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˌæbsəˈlutli/",
-     "fastIpa": "/ˌæbsəˈlutli/",
-     "carefulSpeakerGuide": "AbsoLUTEly.",
-     "fastSpeechFeatures": [
-      "Stress peaks on '-lute-' with a warm fall."
-     ],
-     "intonationAndChunking": "Absolutely ↘ — the warmest yes on the menu.",
-     "keyDifference": "No reduction; enthusiasm is carried by pitch."
-    },
-    "naturalSpeechIpa": "/ˌæbsəˈlutli/",
-    "grammar": {
-     "structure": "A one-word emphatic answer standing for a full clause.",
-     "points": [
-      {
-       "label": "Emphatic fragment",
-       "excerpt": "Absolutely",
-       "explanation": "The adverb alone performs total agreement; the missing clause ('we do have one') is recovered from the question."
+      "focus": "Right this way",
+      "analysis": {
+        "translation": "这边请。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — the standard polite phrase a host uses to lead guests to a table, used across English-speaking countries.",
+          "evidence": [
+            "\"Right this way\" is a fixed formula for guiding someone; \"right\" intensifies and makes it sound immediate and welcoming.",
+            "The subject and verb (\"Come\") are left out, as is normal in this formula.",
+            "Equally common in American and British hospitality settings."
+          ]
+        },
+        "terms": [
+          {
+            "term": "right this way",
+            "chinese": "这边请",
+            "ipa": "/ˌraɪt ðɪs ˈweɪ/",
+            "originalMeaning": "A polite fixed phrase used by hosts and staff to invite someone to follow them. Here the host leads the guests to their table.",
+            "synonyms": [
+              "follow me",
+              "this way, please"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Your room is ready, ma'am. Right this way.",
+              "The doctor will see you now. Right this way."
+            ],
+            "historicalEvolution": "Built from \"this way\" ('in this direction') with intensifying \"right\" ('directly'); the combination is a long-standing service formula."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈraɪt ˈðɪs ˈweɪ/",
+          "fastIpa": "/raɪʔ ðɪs ˈweɪ/",
+          "carefulSpeakerGuide": "RIGHT this WAY",
+          "fastSpeechFeatures": [
+            "\"Right this\": the /t/ before /ð/ becomes a glottal stop, [raɪʔ ðɪs].",
+            "\"this\": unstressed and short."
+          ],
+          "intonationAndChunking": "Right this WAY ↘ — one chunk, a friendly fall on WAY, the focus.",
+          "keyDifference": "Careful speech releases the /t/ in \"right\" and stresses all three words; fluent speech glottalizes the /t/ and keeps the main stress on WAY."
+        },
+        "grammar": {
+          "structure": "Elliptical imperative: omitted \"Come\" + adverb \"Right\" + noun phrase \"this way\" used adverbially.",
+          "points": [
+            {
+              "label": "Ellipsis of the verb",
+              "excerpt": "Right this way",
+              "explanation": "The imperative \"Come\" or \"Follow me\" is understood; the fragment sounds softer and more hospitable than a full command."
+            },
+            {
+              "label": "Intensifying adverb",
+              "excerpt": "Right",
+              "explanation": "\"Right\" here means 'directly,' not 'correct'; it adds immediacy, as in \"right here\" or \"right now.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium-wide shot of a restaurant host holding two menus and gesturing with an open hand toward the dining room as two guests follow; wooden tables and pendant lights, bright lunchtime window light, camera slightly behind the guests. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/raɪʔ ðɪs ˈweɪ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo inside a cozy American steakhouse, a server cat in an apron standing by a table where two cat diners are eating steak, warm restaurant lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "06",
-   "text": "Right this way.",
-   "speaker": "服务员",
-   "ipa": "/raɪt ðɪs weɪ/",
-   "image": "rednote/live-lep019/06.webp",
-   "sourcePanels": [
-    10
-   ],
-   "focus": "Right this way",
-   "analysis": {
-    "translation": "这边请。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Right this way' is the fixed American host phrase for leading guests to a table.",
-     "evidence": [
-      "'Right' here means 'directly/exactly', adding precision and polish.",
-      "It accompanies a gesture; the words alone would be incomplete without the walk."
-     ]
-    },
-    "terms": [
-     {
-      "term": "right this way",
-      "chinese": "这边请",
-      "ipa": "/raɪt ðɪs weɪ/",
-      "originalMeaning": "A formula for guiding someone in the indicated direction.",
-      "synonyms": [
-       "this way, please",
-       "follow me"
+    {
+      "id": "07",
+      "text": "I want this steak and potatoes.",
+      "speaker": "灰猫",
+      "ipa": "/aɪ ˈwɑn ðɪs ˈsteɪk ən pəˈteɪɾoʊz/",
+      "image": "rednote/live-lep019/07.webp",
+      "sourcePanels": [
+        11
       ],
-      "antonyms": [
-       "that way",
-       "over there"
-      ],
-      "examples": [
-       "Right this way — your table is by the window.",
-       "Your room is ready. Right this way."
-      ],
-      "historicalEvolution": "A hospitality formula built on 'right' in its old sense of 'straight, directly'."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/raɪt ðɪs weɪ/",
-     "fastIpa": "/raɪt ðɪs weɪ/",
-     "carefulSpeakerGuide": "RIGHT this WAY",
-     "fastSpeechFeatures": [
-      "A guiding, upward-then-down gesture in the voice."
-     ],
-     "intonationAndChunking": "Right this way ↘ — follow me.",
-     "keyDifference": "No reduction; the formula is fixed."
-    },
-    "naturalSpeechIpa": "/raɪt ðɪs weɪ/",
-    "grammar": {
-     "structure": "A verbless direction formula: 'Right this way' — the verb ('come/follow') is understood.",
-     "points": [
-      {
-       "label": "Direction formula",
-       "excerpt": "Right this way",
-       "explanation": "The phrase points rather than describes; 'right' tightens 'this way' into an invitation to follow now."
+      "focus": "I want this steak",
+      "analysis": {
+        "translation": "我要这个牛排配土豆。",
+        "americanEnglish": {
+          "status": "not_american",
+          "explanation": "No — grammatical, but \"I want\" sounds blunt, even childish, when ordering from a server; Americans say \"I'll have the steak and potatoes\" or \"Can I get the steak and potatoes?\"",
+          "evidence": [
+            "\"I want\" states a demand; adult American diners order with \"I'll have,\" \"Can I get,\" or \"I'd like.\"",
+            "\"this steak\" points at the menu; the menu item is normally named with \"the\": \"the steak and potatoes.\"",
+            "\"steak and potatoes\" itself is a natural, very American pairing."
+          ]
+        },
+        "terms": [
+          {
+            "term": "steak and potatoes",
+            "chinese": "牛排配土豆",
+            "ipa": "/ˈsteɪk ən pəˈteɪtoʊz/",
+            "originalMeaning": "A classic plate of steak served with potatoes, treated as one dish. Here it names the menu item the speaker wants. The related \"meat-and-potatoes\" figuratively means basic or no-frills.",
+            "synonyms": [
+              "steak dinner",
+              "steak with potatoes"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My dad is a steak-and-potatoes kind of guy; he won't touch sushi.",
+              "The diner's Friday special is steak and potatoes for fifteen bucks."
+            ],
+            "historicalEvolution": "A straightforward coordination of two foods; it became an emblem of hearty American home cooking in the 20th century."
+          },
+          {
+            "term": "I want (when ordering)",
+            "chinese": "我要",
+            "ipa": "/aɪ ˈwɑnt/",
+            "originalMeaning": "A direct statement of desire; when ordering food it sounds demanding, so adults normally use \"I'll have\" or \"I'd like.\" Here it shows the speaker ordering too bluntly.",
+            "synonyms": [
+              "I'll have",
+              "I'd like",
+              "can I get"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Instead of \"I want a latte,\" try \"Can I get a latte, please?\"",
+              "My four-year-old still says \"I want juice\" until I remind her to ask nicely."
+            ],
+            "historicalEvolution": "\"Want\" comes from Old Norse vanta, 'to lack'; the sense 'desire' became dominant in early modern English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪ ˈwɑnt ðɪs ˈsteɪk ænd pəˈteɪtoʊz/",
+          "fastIpa": "/aɪ ˈwɑn ðɪs ˈsteɪk ən pəˈteɪɾoʊz/",
+          "carefulSpeakerGuide": "i WANT this STEAK / and po-TA-toes",
+          "fastSpeechFeatures": [
+            "\"want this\": the /t/ drops between /n/ and /ð/, [ˈwɑn ðɪs].",
+            "\"and\": weak form [ən].",
+            "\"potatoes\": the second /t/ is flapped and the first vowel reduces, [pəˈteɪɾoʊz]."
+          ],
+          "intonationAndChunking": "I want this STEAK / and poTAtoes ↘ — the focus is STEAK, with a final fall on poTAtoes.",
+          "keyDifference": "Careful speech keeps the /t/ of \"want\" and both /t/s of \"potatoes\"; fluent speech drops the first, flaps the second, and reduces \"and\" to [ən]."
+        },
+        "grammar": {
+          "structure": "Main clause: subject \"I\" + simple present verb \"want\" + object noun phrase \"this steak and potatoes\" (one determiner over two coordinated nouns).",
+          "points": [
+            {
+              "label": "Simple present of a stative verb",
+              "excerpt": "I want",
+              "explanation": "\"Want\" is stative, so the simple present is correct, but as an order it is direct; \"I'll have\" (future) or \"I'd like\" (conditional) softens it."
+            },
+            {
+              "label": "Coordinated noun phrase",
+              "excerpt": "steak and potatoes",
+              "explanation": "The two nouns form one dish name, so a single determiner \"this\" covers both rather than \"this steak and these potatoes.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a man at a restaurant table jabbing his finger at a menu while looking up at a waiter holding a notepad, the waiter's expression politely patient; casual steakhouse interior, warm midday light, camera at table height. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈwɑn ðɪs ˈsteɪk ən pəˈteɪɾoʊz/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo inside a cozy American steakhouse, a server cat in an apron standing by a table where two cat diners are eating steak, warm restaurant lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "07",
-   "text": "I want this steak and potatoes.",
-   "speaker": "灰猫",
-   "ipa": "/aɪ wɑnt ðɪs steɪk ən pəˈteɪɾoʊz/",
-   "image": "rednote/live-lep019/07.webp",
-   "sourcePanels": [
-    11
-   ],
-   "focus": "I want this steak",
-   "analysis": {
-    "translation": "我要这个牛排和土豆。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the sentence is grammatical, and the video notably does NOT correct it; but learners should know 'I want...' sounds blunt when ordering. The polite American default is 'I'd like...' or 'I'll have...'. The creator leaves it in black captions as ordinary dialogue, so it is kept as-is here with the register note.",
-     "evidence": [
-      "No red caption or correction is given for this line in the video — it is plain dialogue, unlike the five taught errors.",
-      "'I'll have the steak' is what fluent diners actually say."
-     ]
-    },
-    "terms": [
-     {
-      "term": "I want",
-      "chinese": "我要",
-      "ipa": "/aɪ wɑnt/",
-      "originalMeaning": "States a desire directly; fine among friends, blunt with staff — 'I'd like' is the service-safe upgrade.",
-      "synonyms": [
-       "I'd like",
-       "I'll have"
+    {
+      "id": "08",
+      "text": "How would you like your steak cooked?",
+      "speaker": "服务员",
+      "ipa": "/ˈhaʊ wʊdʒə ˈlaɪk jɚ ˈsteɪk ˈkʊkt/",
+      "image": "rednote/live-lep019/08.webp",
+      "sourcePanels": [
+        12
       ],
-      "antonyms": [
-       "I don't want",
-       "no thanks"
-      ],
-      "examples": [
-       "I want this steak and potatoes.",
-       "At a counter, 'I'll have the steak' sounds smoother than 'I want the steak'."
-      ],
-      "historicalEvolution": "Old Norse 'vanta', 'to be lacking'; the blunt-demand feel comes from stating a lack as an order."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪ wɑnt ðɪs steɪk ənd pəˈteɪtoʊz/",
-     "fastIpa": "/aɪ wɑnt ðɪs steɪk ən pəˈteɪɾoʊz/",
-     "carefulSpeakerGuide": "I WANT this STEAK and poTAtoes",
-     "fastSpeechFeatures": [
-      "'potatoes' flaps to /pəˈteɪɾoʊz/ in fluent speech."
-     ],
-     "intonationAndChunking": "I want this steak / and potatoes ↘ — a plain order.",
-     "keyDifference": "Fluent delivery flaps 'potatoes'; careful delivery keeps the /t/."
-    },
-    "naturalSpeechIpa": "/aɪ wɑnt ðɪs steɪk ən pəˈteɪɾoʊz/",
-    "grammar": {
-     "structure": "A simple declarative: subject + 'want' + compound object 'this steak and potatoes'.",
-     "points": [
-      {
-       "label": "Register of 'want'",
-       "excerpt": "I want this steak",
-       "explanation": "Nothing is grammatically wrong; the point is social. 'Want' reports a desire, while ordering formulas ('I'll have', 'I'd like') perform the order politely."
+      "focus": "your steak cooked",
+      "analysis": {
+        "translation": "您的牛排要几分熟？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — the standard server question about steak doneness, natural throughout the English-speaking world; a quicker American version is \"How would you like that cooked?\"",
+          "evidence": [
+            "\"How would you like...\" is the polite fixed opener for asking a customer's preference.",
+            "\"your steak cooked\" uses \"like + object + past participle\" to ask about the result, the doneness.",
+            "Nothing here is regionally marked."
+          ]
+        },
+        "terms": [
+          {
+            "term": "how would you like (something done)?",
+            "chinese": "您想要……怎么做",
+            "ipa": "/ˈhaʊ wʊd ju ˈlaɪk/",
+            "originalMeaning": "A polite question asking how a customer wants something prepared or handled. Here it asks how well-done the steak should be.",
+            "synonyms": [
+              "how do you want",
+              "what would you prefer"
+            ],
+            "antonyms": [],
+            "examples": [
+              "How would you like your eggs, scrambled or over easy?",
+              "How would you like to pay, card or cash?"
+            ],
+            "historicalEvolution": "\"Would like\" as a polite form of \"want\" became standard in the 19th century; this question frame is now routine in service English."
+          },
+          {
+            "term": "cooked (doneness)",
+            "chinese": "做到几分熟",
+            "ipa": "/ˈkʊkt/",
+            "originalMeaning": "Prepared by heat to a particular degree; with steak it asks for a doneness level such as rare, medium, or well-done. Here it asks the customer's preferred level.",
+            "synonyms": [
+              "done",
+              "prepared"
+            ],
+            "antonyms": [
+              "raw"
+            ],
+            "examples": [
+              "Make sure the chicken is cooked all the way through.",
+              "I like my salmon cooked just until it flakes."
+            ],
+            "historicalEvolution": "\"Cook\" comes from Old English cōc, from Latin coquus, 'a cook'; the verb use developed in late Middle English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈhaʊ wʊd ju ˈlaɪk jʊr ˈsteɪk ˈkʊkt/",
+          "fastIpa": "/ˈhaʊ wʊdʒə ˈlaɪk jɚ ˈsteɪk ˈkʊkt/",
+          "carefulSpeakerGuide": "HOW would you LIKE / your STEAK COOKED",
+          "fastSpeechFeatures": [
+            "\"would you\": /d/ + /j/ merge into [dʒ] and \"you\" reduces, [wʊdʒə].",
+            "\"your\": weak form [jɚ].",
+            "\"steak cooked\": the /k/ of \"steak\" is unreleased before the /k/ of \"cooked.\""
+          ],
+          "intonationAndChunking": "How would you LIKE / your steak COOKED ↘ — a wh-question with a fall; the focus is COOKED.",
+          "keyDifference": "Careful speech separates \"would you\" and gives \"your\" a full vowel; fluent speech says [wʊdʒə] and [jɚ], and the two /k/ sounds join."
+        },
+        "grammar": {
+          "structure": "Wh-question: \"How\" + modal \"would\" + subject \"you\" + verb \"like\" + object \"your steak\" + past-participle complement \"cooked\".",
+          "points": [
+            {
+              "label": "Would like (polite preference)",
+              "excerpt": "would you like",
+              "explanation": "The modal \"would\" makes the question more polite than \"How do you want...?\", the expected register for a server."
+            },
+            {
+              "label": "Object + past participle complement",
+              "excerpt": "your steak cooked",
+              "explanation": "\"Like + object + past participle\" describes the desired result; \"cooked\" is passive in meaning (the steak gets cooked)."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a friendly waiter holding a notepad and pen, leaning slightly toward two diners at a booth in a steakhouse as he asks a question; menus on the table, warm afternoon light, camera at table height from the diners' side. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈhaʊ wʊdʒə ˈlaɪk jɚ ˈsteɪk ˈkʊkt/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo inside a cozy American steakhouse, a server cat in an apron standing by a table where two cat diners are eating steak, warm restaurant lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "08",
-   "text": "How would you like your steak cooked?",
-   "speaker": "服务员",
-   "ipa": "/haʊ wʊdʒə laɪk jɚ steɪk kʊkt/",
-   "image": "rednote/live-lep019/08.webp",
-   "sourcePanels": [
-    12
-   ],
-   "focus": "your steak cooked",
-   "analysis": {
-    "translation": "您的牛排要几分熟？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — this is the exact question American servers ask about steak; the answer is a doneness word (rare, medium, well done), never a percentage.",
-     "evidence": [
-      "The question presupposes the doneness scale every US steakhouse uses.",
-      "'Cooked' covers the whole preparation, not just temperature."
-     ]
+    {
+      "id": "09",
+      "text": "He'd like it medium, please.",
+      "speaker": "黑白猫",
+      "ipa": "/hid ˈlaɪkɪʔ ˈmidiəm ˈpliz/",
+      "image": "rednote/live-lep019/09.webp",
+      "sourcePanels": [
+        13,
+        14
+      ],
+      "focus": "medium",
+      "analysis": {
+        "translation": "他要五分熟的，谢谢。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural and polite; \"medium\" is the standard doneness term, while a calque like \"fifty percent cooked\" would not be understood as a steak order.",
+          "evidence": [
+            "\"medium\" is the fixed doneness word (rare, medium-rare, medium, medium-well, well-done); percentages are never used.",
+            "\"He'd like\" politely orders on someone else's behalf.",
+            "\"like it medium\" places the doneness adjective right after the object, the normal pattern."
+          ]
+        },
+        "terms": [
+          {
+            "term": "medium (doneness)",
+            "chinese": "五分熟",
+            "ipa": "/ˈmidiəm/",
+            "originalMeaning": "Of steak or other meat: cooked so the center is warm and pink, between rare and well-done. Here it states the doneness for the steak. Its general meaning is \"middle in size or degree.\"",
+            "synonyms": [
+              "cooked to medium"
+            ],
+            "antonyms": [
+              "rare",
+              "well-done"
+            ],
+            "examples": [
+              "I'll take the burger medium, with no onions.",
+              "Most chefs say this cut tastes best at medium-rare, not medium."
+            ],
+            "historicalEvolution": "\"Medium\" is from Latin medium, 'middle'; its use as a cooking-doneness grade is recorded from the early 20th century."
+          },
+          {
+            "term": "he'd like (ordering for someone)",
+            "chinese": "他要……",
+            "ipa": "/hid ˈlaɪk/",
+            "originalMeaning": "A polite way to state what someone else wants, using \"would like.\" Here it orders for the other diner.",
+            "synonyms": [
+              "he'll have",
+              "he wants"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She'd like a glass of water with no ice, please.",
+              "My son would like the kids' pancakes."
+            ],
+            "historicalEvolution": "The contraction \"he'd\" for \"he would\" is long established in speech; \"would like\" as a polite \"want\" became standard in the 19th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/hid ˈlaɪk ɪt ˈmidiəm ˈpliz/",
+          "fastIpa": "/hid ˈlaɪkɪʔ ˈmidiəm ˈpliz/",
+          "carefulSpeakerGuide": "he'd LIKE it ME-di-um / PLEASE",
+          "fastSpeechFeatures": [
+            "\"like it\": the /k/ links into \"it,\" [ˈlaɪkɪt].",
+            "\"it medium\": the /t/ before /m/ becomes a glottal stop, [ɪʔ ˈmidiəm].",
+            "\"He'd\": the /d/ is barely released before /l/."
+          ],
+          "intonationAndChunking": "He'd like it MEdium / please ↘ — the information focus is MEdium; \"please\" trails on a low fall.",
+          "keyDifference": "Careful speech releases the /t/ in \"it\"; fluent speech links \"like it\" and ends it in a glottal stop before \"medium.\""
+        },
+        "grammar": {
+          "structure": "Main clause: subject + contracted modal \"He'd\" + verb \"like\" + object \"it\" + adjective complement \"medium\"; politeness marker \"please\" added after a comma.",
+          "points": [
+            {
+              "label": "Contraction of would",
+              "excerpt": "He'd",
+              "explanation": "\"He'd\" here is \"he would\" (not \"he had\"), signaled by the bare verb \"like\" that follows."
+            },
+            {
+              "label": "Object + adjective complement",
+              "excerpt": "like it medium",
+              "explanation": "The adjective \"medium\" describes the desired state of \"it\" (the steak); no \"to be\" or \"cooked\" is needed."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a diner at a steakhouse table turning to a waiter and gesturing toward his friend while ordering, the waiter writing on a notepad; a sliced medium steak with a pink center on a neighboring table in soft focus, warm natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hid ˈlaɪkɪʔ ˈmidiəm ˈpliz/"
+      },
+      "sourceText": "Fifty percent cooked."
     },
-    "terms": [
-     {
-      "term": "how would you like",
-      "chinese": "您想要怎样的",
-      "ipa": "/haʊ wʊd ju laɪk/",
-      "originalMeaning": "The polite frame for asking someone's preference about preparation.",
-      "synonyms": [
-       "how do you want",
-       "what would you like"
+    {
+      "id": "10",
+      "text": "And what would you like for your sides?",
+      "speaker": "服务员",
+      "ipa": "/ən ˈwʌʔ wʊdʒə ˈlaɪk fɚ jɚ ˈsaɪdz/",
+      "image": "rednote/live-lep019/10.webp",
+      "sourcePanels": [
+        16
       ],
-      "antonyms": [
-       "cook it fully",
-       "any way"
-      ],
-      "examples": [
-       "How would you like your steak cooked?",
-       "How would you like your eggs?"
-      ],
-      "historicalEvolution": "The 'would like' preference frame is the polite core of American ordering."
-     },
-     {
-      "term": "cooked",
-      "chinese": "做熟的；煎烤的",
-      "ipa": "/kʊkt/",
-      "originalMeaning": "Prepared by heating; with steak, it points to the doneness level.",
-      "synonyms": [
-       "done",
-       "prepared"
-      ],
-      "antonyms": [
-       "raw",
-       "uncooked"
-      ],
-      "examples": [
-       "How would you like your steak cooked? — Medium.",
-       "Eggs cooked any style."
-      ],
-      "historicalEvolution": "Old English 'coc' from Latin 'coquus'; the doneness use is restaurant English."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/haʊ wʊd ju laɪk jɔr steɪk kʊkt/",
-     "fastIpa": "/haʊ wʊdʒə laɪk jɚ steɪk kʊkt/",
-     "carefulSpeakerGuide": "HOW would you LIKE / your STEAK COOKED?",
-     "fastSpeechFeatures": [
-      "'would you' blends toward /wʊdʒə/."
-     ],
-     "intonationAndChunking": "How would you like / your steak cooked? ↗ — doneness, please.",
-     "keyDifference": "Fluent delivery blends 'would you'; careful delivery separates the words."
-    },
-    "naturalSpeechIpa": "/haʊ wʊdʒə laɪk jɚ steɪk kʊkt/",
-    "grammar": {
-     "structure": "A preference question: 'How would you like your steak cooked?' with the object + participle pattern.",
-     "points": [
-      {
-       "label": "Object + participle",
-       "excerpt": "your steak cooked",
-       "explanation": "'Like your steak cooked' = 'want your steak (to be) cooked (in some way)'; the participle carries the preparation state the question asks about."
+      "focus": "sides",
+      "analysis": {
+        "translation": "那配菜您要什么？",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural American server English; \"sides\" for side dishes and choosing them with an entrée is a typically American restaurant routine.",
+          "evidence": [
+            "\"sides\" is the everyday American clipping of \"side dishes,\" and asking diners to pick sides with an entrée is a standard American restaurant routine.",
+            "\"what would you like for...\" is the polite fixed frame for taking an order.",
+            "Opening \"And\" continues the order-taking sequence naturally."
+          ]
+        },
+        "terms": [
+          {
+            "term": "sides",
+            "chinese": "配菜",
+            "ipa": "/ˈsaɪdz/",
+            "originalMeaning": "Side dishes served alongside a main course, such as fries, salad, or vegetables. Here the server asks which ones come with the steak.",
+            "synonyms": [
+              "side dishes",
+              "accompaniments"
+            ],
+            "antonyms": [
+              "main course",
+              "entrée"
+            ],
+            "examples": [
+              "The burger comes with two sides; I'll take coleslaw and fries.",
+              "We brought a few sides to the barbecue: potato salad and corn."
+            ],
+            "historicalEvolution": "\"Side dish\" dates from the 18th century; the clipped plural \"sides\" became standard on American menus in the 20th century."
+          },
+          {
+            "term": "what would you like for...?",
+            "chinese": "……您想要什么",
+            "ipa": "/ˈwʌt wʊd ju ˈlaɪk fɔr/",
+            "originalMeaning": "A polite question asking someone to choose something for a particular slot or purpose. Here it asks for the choice of side dishes.",
+            "synonyms": [
+              "what do you want for",
+              "what can I get you for"
+            ],
+            "antonyms": [],
+            "examples": [
+              "What would you like for dessert tonight?",
+              "What would you like for your birthday this year?"
+            ],
+            "historicalEvolution": "A combination of polite \"would like\" with \"for\" marking purpose; standard in modern service English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ænd ˈwʌt wʊd ju ˈlaɪk fɔr jʊr ˈsaɪdz/",
+          "fastIpa": "/ən ˈwʌʔ wʊdʒə ˈlaɪk fɚ jɚ ˈsaɪdz/",
+          "carefulSpeakerGuide": "and WHAT would you LIKE / for your SIDES",
+          "fastSpeechFeatures": [
+            "\"And\": weak form [ən].",
+            "\"what would\": the /t/ becomes a glottal stop before /w/, [ˈwʌʔ].",
+            "\"would you\": merges to [wʊdʒə].",
+            "\"for your\": both weak, [fɚ jɚ]."
+          ],
+          "intonationAndChunking": "And what would you LIKE / for your SIDES ↘ — a wh-question fall; the focus is SIDES.",
+          "keyDifference": "Careful speech pronounces \"and,\" \"for\" and \"your\" fully; fluent speech reduces them to [ən], [fɚ], [jɚ] and fuses \"would you\" into [wʊdʒə]."
+        },
+        "grammar": {
+          "structure": "Discourse connector \"And\" + wh-question: object \"what\" + modal \"would\" + subject \"you\" + verb \"like\" + prepositional phrase \"for your sides\".",
+          "points": [
+            {
+              "label": "Sentence-initial And",
+              "excerpt": "And",
+              "explanation": "Opening with \"And\" marks the next item in a sequence of questions, natural in speech and keeping the order flowing."
+            },
+            {
+              "label": "Wh-question with would like",
+              "excerpt": "what would you like",
+              "explanation": "\"What\" is the fronted object of \"like\"; \"would\" keeps the server's polite register."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a waiter at a booth jotting on a notepad while two diners study a menu listing side dishes; a steaming plate of fries and vegetables passing in the blurred background, warm restaurant lighting, eye-level framing. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ən ˈwʌʔ wʊdʒə ˈlaɪk fɚ jɚ ˈsaɪdz/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo inside a cozy American steakhouse, a server cat in an apron standing by a table where two cat diners are eating steak, warm restaurant lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "09",
-   "text": "He'd like it medium, please.",
-   "speaker": "黑白猫",
-   "ipa": "/hid laɪk ɪt ˈmidiəm pliz/",
-   "image": "rednote/live-lep019/09.webp",
-   "sourcePanels": [
-    13,
-    14
-   ],
-   "focus": "medium",
-   "analysis": {
-    "translation": "他要五分熟，谢谢。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'medium' is the correct American doneness word. The video's red-caption error, 'Fifty percent cooked', is a word-for-word translation of the Chinese 五分熟 idea — English never expresses doneness as a percentage. Say rare / medium rare / medium / medium well / well done.",
-     "evidence": [
-      "Doneness is a named scale in English, not a number.",
-      "'He'd like' (he would like) is the polite way to order for someone else."
-     ]
-    },
-    "terms": [
-     {
-      "term": "medium",
-      "chinese": "五分熟",
-      "ipa": "/ˈmidiəm/",
-      "originalMeaning": "For steak: cooked to a warm red center, the middle of the doneness scale.",
-      "synonyms": [
-       "medium rare (三分熟)",
-       "medium well (七分熟)"
+    {
+      "id": "11",
+      "text": "Mashed potatoes and steamed broccoli, please.",
+      "speaker": "黑白猫",
+      "ipa": "/ˈmæʃ pəˈteɪɾoʊz ən ˈstimd ˈbrɑkli ˈpliz/",
+      "image": "rednote/live-lep019/11.webp",
+      "sourcePanels": [
+        17,
+        18
       ],
-      "antonyms": [
-       "rare (一分熟)",
-       "well done (全熟)"
-      ],
-      "examples": [
-       "He'd like it medium, please.",
-       "Medium, with a warm red center."
-      ],
-      "historicalEvolution": "Latin 'medius', 'middle'; the steak sense is 20th-century restaurant English. Never a percentage — that is the episode's title lesson."
-     },
-     {
-      "term": "percent cooked",
-      "chinese": "百分之多少熟（错误说法）",
-      "ipa": "/pɚˈsɛnt kʊkt/",
-      "originalMeaning": "The red-caption error: translating 五分熟 as 'fifty percent cooked'. English has no such scale.",
-      "synonyms": [
-       "doneness level",
-       "how it's cooked"
-      ],
-      "antonyms": [
-       "medium",
-       "rare"
-      ],
-      "examples": [
-       "Never say 'fifty percent cooked' — say 'medium'.",
-       "Ask 'how would you like it cooked?', not 'what percent?'."
-      ],
-      "historicalEvolution": "A translation artifact: Chinese 分 in 五分熟 is a scale point, not a percent sign."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/hid laɪk ɪt ˈmidiəm pliz/",
-     "fastIpa": "/hid laɪk ɪt ˈmidiəm pliz/",
-     "carefulSpeakerGuide": "He'd LIKE it MEdium, PLEASE",
-     "fastSpeechFeatures": [
-      "Even, polite delivery; 'medium' is the payload."
-     ],
-     "intonationAndChunking": "He'd like it medium, / please ↘ — order placed correctly.",
-     "keyDifference": "No strong reduction; the correction word stays crystal clear."
-    },
-    "naturalSpeechIpa": "/hid laɪk ɪt ˈmidiəm pliz/",
-    "grammar": {
-     "structure": "A polite third-person order: 'He'd like it medium' — the corrected answer to the doneness question, replacing the red-caption 'Fifty percent cooked'.",
-     "points": [
-      {
-       "label": "Doneness as adjective",
-       "excerpt": "it medium",
-       "explanation": "'Medium' works as a complement naming the state he wants the steak in; no percentage or 'cooked' is needed after 'like it'. The wrong version treats doneness as a measurable percent — English treats it as named levels."
+      "focus": "Mashed potatoes",
+      "analysis": {
+        "translation": "土豆泥和蒸西兰花，谢谢。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — a natural way to order sides; \"mashed potatoes\" is the American name, where British speakers often say \"mash.\"",
+          "evidence": [
+            "\"Mashed potatoes\" is standard American; \"mash\" is common in Britain.",
+            "Answering with just the noun phrases plus \"please\" is normal when the server's question supplies the rest.",
+            "\"steamed broccoli\" is a typical American side-dish name."
+          ]
+        },
+        "terms": [
+          {
+            "term": "mashed potatoes",
+            "chinese": "土豆泥",
+            "ipa": "/ˌmæʃt pəˈteɪtoʊz/",
+            "originalMeaning": "Potatoes boiled and then crushed into a soft, smooth mass, usually with butter and milk. Here it is one of the chosen sides.",
+            "synonyms": [
+              "mashed spuds"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Grandma's mashed potatoes are the best part of Thanksgiving.",
+              "Can I get gravy on the mashed potatoes?"
+            ],
+            "historicalEvolution": "\"Mash\" goes back to Old English māx-, 'soft mixture'; \"mashed potatoes\" is recorded from the 18th century."
+          },
+          {
+            "term": "steamed",
+            "chinese": "清蒸的；蒸的",
+            "ipa": "/ˈstimd/",
+            "originalMeaning": "Cooked in steam rather than in water or oil, a lighter preparation. Here it describes the broccoli.",
+            "synonyms": [
+              "steam-cooked"
+            ],
+            "antonyms": [
+              "fried",
+              "roasted"
+            ],
+            "examples": [
+              "I'm trying to eat healthier, so I'll get the steamed vegetables.",
+              "The steamed dumplings came out piping hot."
+            ],
+            "historicalEvolution": "\"Steam\" is from Old English stēam, 'vapor'; the cooking sense of the verb developed in early modern English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈmæʃt pəˈteɪtoʊz ænd ˈstimd ˈbrɑkəli ˈpliz/",
+          "fastIpa": "/ˈmæʃ pəˈteɪɾoʊz ən ˈstimd ˈbrɑkli ˈpliz/",
+          "carefulSpeakerGuide": "MASHED po-TA-toes / and STEAMED BROC-co-li / PLEASE",
+          "fastSpeechFeatures": [
+            "\"mashed potatoes\": the /t/ of \"mashed\" drops before /p/, [ˈmæʃ pə].",
+            "\"potatoes\": the second /t/ is flapped, [pəˈteɪɾoʊz].",
+            "\"and\": weak form [ən].",
+            "\"broccoli\": often two syllables in fluent speech, [ˈbrɑkli]."
+          ],
+          "intonationAndChunking": "MASHED poTAtoes ↗ / and steamed BROCcoli ↘ / please — a list rise on the first item, a fall on the last; the foci are the two dishes.",
+          "keyDifference": "Careful speech keeps the /t/ of \"mashed\" and three syllables in \"broccoli\"; fluent speech drops that /t/, flaps \"potatoes,\" and shortens \"broccoli.\""
+        },
+        "grammar": {
+          "structure": "Verbless answer: coordinated noun phrases \"Mashed potatoes and steamed broccoli\" + politeness marker \"please\" (\"I'd like\" understood).",
+          "points": [
+            {
+              "label": "Ellipsis in answers",
+              "excerpt": "Mashed potatoes and steamed broccoli",
+              "explanation": "The server's question supplies \"I'd like... for my sides,\" so the answer gives only the new information."
+            },
+            {
+              "label": "Past participle as adjective",
+              "excerpt": "steamed broccoli",
+              "explanation": "The participle \"steamed\" describes how the food is cooked, like \"mashed\" before \"potatoes.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a dinner plate on a restaurant table with a scoop of creamy mashed potatoes and bright green steamed broccoli beside a steak, a diner's hand resting near the plate; warm, soft window light, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmæʃ pəˈteɪɾoʊz ən ˈstimd ˈbrɑkli ˈpliz/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo inside a cozy American steakhouse, a server cat in an apron standing by a table where two cat diners are eating steak, warm restaurant lighting, medium shot, no text or logos."
-   },
-   "sourceText": "Fifty percent cooked."
-  },
-  {
-   "id": "10",
-   "text": "And what would you like for your sides?",
-   "speaker": "服务员",
-   "ipa": "/ən wʌt wʊdʒə laɪk fɚ jɚ saɪdz/",
-   "image": "rednote/live-lep019/10.webp",
-   "sourcePanels": [
-    16
-   ],
-   "focus": "sides",
-   "analysis": {
-    "translation": "那您想要什么配菜呢？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'sides' is the universal American menu word for side dishes; the question follows the steak order naturally.",
-     "evidence": [
-      "Menus list 'Sides' as a section; everyone knows the word.",
-      "'For your sides' treats the choice as a category to fill."
-     ]
-    },
-    "terms": [
-     {
-      "term": "sides",
-      "chinese": "配菜",
-      "ipa": "/saɪdz/",
-      "originalMeaning": "Side dishes served with a main course.",
-      "synonyms": [
-       "side dishes",
-       "accompaniments"
+    {
+      "id": "12",
+      "text": "No broccoli.",
+      "speaker": "灰猫",
+      "ipa": "/noʊ ˈbrɑkli/",
+      "image": "rednote/live-lep019/12.webp",
+      "sourcePanels": [
+        19
       ],
-      "antonyms": [
-       "mains",
-       "entrees"
-      ],
-      "examples": [
-       "What would you like for your sides?",
-       "The steak comes with two sides."
-      ],
-      "historicalEvolution": "Short for 'side dishes'; the menu sense is 20th-century American."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ənd wʌt wʊd ju laɪk fɔr jɔr saɪdz/",
-     "fastIpa": "/ən wʌt wʊdʒə laɪk fɚ jɚ saɪdz/",
-     "carefulSpeakerGuide": "And WHAT would you LIKE / for your SIDES?",
-     "fastSpeechFeatures": [
-      "'would you' blends; 'for your' weakens."
-     ],
-     "intonationAndChunking": "And what would you like / for your sides? ↗ — next decision.",
-     "keyDifference": "Fluent delivery compresses the frame; 'sides' stays stressed."
-    },
-    "naturalSpeechIpa": "/ən wʌt wʊdʒə laɪk fɚ jɚ saɪdz/",
-    "grammar": {
-     "structure": "A follow-up preference question linked by 'And' to the previous order.",
-     "points": [
-      {
-       "label": "Chained ordering question",
-       "excerpt": "And what would you like for your sides",
-       "explanation": "The initial 'And' is conversational glue: the server moves the order forward step by step — steak, doneness, sides."
+      "focus": "No broccoli",
+      "analysis": {
+        "translation": "不要西兰花。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural, curt way to refuse an item; with a server, Americans would usually soften it to \"No broccoli for me, please.\"",
+          "evidence": [
+            "\"No + noun\" is the standard short way to exclude something from an order.",
+            "Without \"please\" or \"for me\" it sounds abrupt, which fits an interruption but not polite ordering.",
+            "Not regionally marked."
+          ]
+        },
+        "terms": [
+          {
+            "term": "no + noun (exclusion)",
+            "chinese": "不要……",
+            "ipa": "/ˈnoʊ/",
+            "originalMeaning": "\"No\" used as a determiner before a noun to refuse or exclude something, especially when ordering. Here it cancels the broccoli.",
+            "synonyms": [
+              "hold the",
+              "without"
+            ],
+            "antonyms": [
+              "extra"
+            ],
+            "examples": [
+              "Iced tea, no sugar, please.",
+              "I'll take the burrito, no sour cream."
+            ],
+            "historicalEvolution": "Determiner \"no\" comes from Old English nān, 'not one'; its use in clipped order instructions is modern colloquial usage."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈnoʊ ˈbrɑkəli/",
+          "fastIpa": "/noʊ ˈbrɑkli/",
+          "carefulSpeakerGuide": "NO BROC-co-li",
+          "fastSpeechFeatures": [
+            "\"broccoli\": the middle vowel drops, [ˈbrɑkli]."
+          ],
+          "intonationAndChunking": "NO BROCcoli ↘ — one chunk; contrastive stress on NO, falling on BROCcoli.",
+          "keyDifference": "Careful speech gives \"broccoli\" three syllables; fluent speech often reduces it to two."
+        },
+        "grammar": {
+          "structure": "Verbless noun phrase: determiner \"No\" + noun \"broccoli\" (\"I don't want any\" understood).",
+          "points": [
+            {
+              "label": "Negative determiner",
+              "excerpt": "No broccoli",
+              "explanation": "\"No\" works as a determiner meaning 'not any'; the fragment replaces \"I don't want broccoli\" and is the usual clipped form for orders."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a man at a restaurant table raising a hand to stop his friend mid-order, grimacing slightly, while a waiter pauses with a notepad; casual dining room, soft daylight, eye-level camera. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/noʊ ˈbrɑkli/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo inside a cozy American steakhouse, a server cat in an apron standing by a table where two cat diners are eating steak, warm restaurant lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "11",
-   "text": "Mashed potatoes and steamed broccoli, please.",
-   "speaker": "黑白猫",
-   "ipa": "/mæʃt pəˈteɪɾoʊz ən stimd ˈbrɑkəli pliz/",
-   "image": "rednote/live-lep019/11.webp",
-   "sourcePanels": [
-    17,
-    18
-   ],
-   "focus": "Mashed potatoes",
-   "analysis": {
-    "translation": "土豆泥和蒸西兰花，谢谢。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — answering with the item names plus 'please' is complete and polite; 'mashed potatoes' and 'steamed broccoli' are standard side names.",
-     "evidence": [
-      "List answers are the norm once the question names the category.",
-      "The final 'please' (shown alone in the last caption state) belongs to this same sentence."
-     ]
-    },
-    "terms": [
-     {
-      "term": "mashed potatoes",
-      "chinese": "土豆泥",
-      "ipa": "/mæʃt pəˈteɪtoʊz/",
-      "originalMeaning": "Potatoes boiled and crushed with butter and milk.",
-      "synonyms": [
-       "mashed potato",
-       "whipped potatoes"
+    {
+      "id": "13",
+      "text": "Make it fries.",
+      "speaker": "灰猫",
+      "ipa": "/ˈmeɪkɪʔ ˈfraɪz/",
+      "image": "rednote/live-lep019/13.webp",
+      "sourcePanels": [
+        20
       ],
-      "antonyms": [
-       "baked potato",
-       "fries"
-      ],
-      "examples": [
-       "Mashed potatoes and steamed broccoli, please.",
-       "Garlic mashed potatoes are a steakhouse staple."
-      ],
-      "historicalEvolution": "From 'mash' (Old English 'masc', a soft mixture) + 'potato' (from Taíno via Spanish)."
-     },
-     {
-      "term": "steamed broccoli",
-      "chinese": "蒸西兰花",
-      "ipa": "/stimd ˈbrɑkəli/",
-      "originalMeaning": "Broccoli cooked with steam, a classic light side.",
-      "synonyms": [
-       "steamed vegetables",
-       "broccoli florets"
-      ],
-      "antonyms": [
-       "fried broccoli",
-       "raw broccoli"
-      ],
-      "examples": [
-       "Steamed broccoli with a little butter.",
-       "She ordered steamed broccoli instead of fries."
-      ],
-      "historicalEvolution": "Italian 'broccoli', 'little sprouts', borrowed in the 17th century."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/mæʃt pəˈteɪtoʊz ənd stimd ˈbrɑkəli pliz/",
-     "fastIpa": "/mæʃt pəˈteɪɾoʊz ən stimd ˈbrɑkəli pliz/",
-     "carefulSpeakerGuide": "MASHED poTAtoes / and STEAMED BROCCo-li, PLEASE",
-     "fastSpeechFeatures": [
-      "'potatoes' flaps in fluent speech."
-     ],
-     "intonationAndChunking": "Mashed potatoes / and steamed broccoli, please ↘ — sides chosen.",
-     "keyDifference": "Fluent delivery lightens 'and'; careful delivery names each dish separately."
-    },
-    "naturalSpeechIpa": "/mæʃt pəˈteɪɾoʊz ən stimd ˈbrɑkəli pliz/",
-    "grammar": {
-     "structure": "A list answer: two noun phrases coordinated by 'and', closed by 'please' — the verb ('I'd like') is understood from the server's question.",
-     "points": [
-      {
-       "label": "Elliptical list answer",
-       "excerpt": "Mashed potatoes and steamed broccoli, please",
-       "explanation": "Only the variable part is spoken; the frame ('I would like...') comes from the question. The split captions (full list, then 'please' alone) are one sentence."
+      "focus": "Make it",
+      "analysis": {
+        "translation": "换成薯条。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural, casual American ordering; \"Make it...\" is the standard way to swap an item, and \"fries\" is the American word (British: \"chips\").",
+          "evidence": [
+            "\"Make it + noun\" changes or substitutes an order item, a common diner and bar formula.",
+            "\"fries\" is American; British English says \"chips.\"",
+            "Without \"please\" it is a bit brusque, but typical in quick ordering."
+          ]
+        },
+        "terms": [
+          {
+            "term": "make it (something)",
+            "chinese": "换成……；改成……",
+            "ipa": "/ˈmeɪk ɪt/",
+            "originalMeaning": "Used to choose or change an item in an order, or to adjust a plan. Here it replaces the broccoli with fries.",
+            "synonyms": [
+              "switch it to",
+              "change it to",
+              "swap it for"
+            ],
+            "antonyms": [],
+            "examples": [
+              "A coffee, please. Actually, make it a large.",
+              "Let's meet at six. No, make it seven; I'm running late."
+            ],
+            "historicalEvolution": "An extension of \"make\" meaning 'cause to be'; the ordering and plan-changing use is well established in 20th-century colloquial English."
+          },
+          {
+            "term": "fries",
+            "chinese": "薯条",
+            "ipa": "/ˈfraɪz/",
+            "originalMeaning": "Thin strips of potato deep-fried until crisp. Here they are the requested substitute side.",
+            "synonyms": [
+              "French fries"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Do you want fries or a salad with that?",
+              "We split a basket of fries while we waited."
+            ],
+            "historicalEvolution": "Short for \"French fries\" (\"French fried potatoes\" in late-19th-century America); the clipping \"fries\" became common in the mid 20th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈmeɪk ɪt ˈfraɪz/",
+          "fastIpa": "/ˈmeɪkɪʔ ˈfraɪz/",
+          "carefulSpeakerGuide": "MAKE it FRIES",
+          "fastSpeechFeatures": [
+            "\"Make it\": the /k/ links into \"it,\" [ˈmeɪkɪt].",
+            "\"it fries\": the /t/ becomes a glottal stop before /f/, [ɪʔ ˈfraɪz]."
+          ],
+          "intonationAndChunking": "Make it FRIES ↘ — one chunk; the focus and fall are on FRIES, the new choice.",
+          "keyDifference": "Careful speech releases the /t/ of \"it\"; fluent speech links \"make it\" and glottalizes the /t/."
+        },
+        "grammar": {
+          "structure": "Imperative: verb \"Make\" + object \"it\" + noun complement \"fries\".",
+          "points": [
+            {
+              "label": "Imperative",
+              "excerpt": "Make it",
+              "explanation": "The bare verb gives an instruction; in ordering this is normal and not rude, though \"please\" softens it."
+            },
+            {
+              "label": "Object + noun complement",
+              "excerpt": "it fries",
+              "explanation": "\"It\" refers to the side order and \"fries\" says what it should become, like \"make it a large.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a man at a casual American restaurant pointing at a basket of golden fries on a neighboring table while talking to a waiter who is crossing something out on a notepad; warm afternoon light, eye-level camera. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈmeɪkɪʔ ˈfraɪz/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo inside a cozy American steakhouse, a server cat in an apron standing by a table where two cat diners are eating steak, warm restaurant lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "12",
-   "text": "No broccoli.",
-   "speaker": "灰猫",
-   "ipa": "/noʊ ˈbrɑkəli/",
-   "image": "rednote/live-lep019/12.webp",
-   "sourcePanels": [
-    19
-   ],
-   "focus": "No broccoli",
-   "analysis": {
-    "translation": "不要西兰花。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — a blunt fragment from the gray cat, kept as plain dialogue; a polite diner would soften it ('No broccoli for me, thanks'). The video does not mark it red, so it is recorded as spoken.",
-     "evidence": [
-      "Bare 'No + food' is understandable but abrupt with staff.",
-      "Fragments like this work inside an ongoing order."
-     ]
-    },
-    "terms": [
-     {
-      "term": "no broccoli",
-      "chinese": "不要西兰花",
-      "ipa": "/noʊ ˈbrɑkəli/",
-      "originalMeaning": "A refusal fragment naming the rejected item.",
-      "synonyms": [
-       "hold the broccoli",
-       "no broccoli for me"
+    {
+      "id": "14",
+      "text": "May I take this?",
+      "speaker": "服务员",
+      "ipa": "/meɪjaɪ ˈteɪk ðɪs/",
+      "image": "rednote/live-lep019/14.webp",
+      "sourcePanels": [
+        21
       ],
-      "antonyms": [
-       "extra broccoli",
-       "broccoli, please"
-      ],
-      "examples": [
-       "No broccoli. Make it fries.",
-       "No onions on mine, please."
-      ],
-      "historicalEvolution": "A subtraction formula: 'no + item' tells the kitchen what to leave off."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/noʊ ˈbrɑkəli/",
-     "fastIpa": "/noʊ ˈbrɑkəli/",
-     "carefulSpeakerGuide": "NO BROCCo-li",
-     "fastSpeechFeatures": [
-      "A flat, decisive fall — the gray cat's style."
-     ],
-     "intonationAndChunking": "No broccoli ↘ — one item vetoed.",
-     "keyDifference": "No reduction; bluntness is in the brevity."
-    },
-    "naturalSpeechIpa": "/noʊ ˈbrɑkəli/",
-    "grammar": {
-     "structure": "A fragment: 'No broccoli' — the verb ('I don't want') is dropped.",
-     "points": [
-      {
-       "label": "Refusal fragment",
-       "excerpt": "No broccoli",
-       "explanation": "The fragment rejects one item inside the order already being built; the fuller polite form adds 'for me' or a thanks."
+      "focus": "May I take this",
+      "analysis": {
+        "translation": "这个我可以收走吗？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — polite and natural; American servers more often say \"Can I take this for you?\" or \"Are you done with this?\", but \"May I\" is fine and formal-polite.",
+          "evidence": [
+            "\"May I\" asks permission formally; American service speech usually uses \"Can I.\"",
+            "\"take\" here means 'clear away,' understood from the restaurant context.",
+            "Adding \"for you\" or asking \"Are you finished with this?\" is a common American alternative."
+          ]
+        },
+        "terms": [
+          {
+            "term": "may I...?",
+            "chinese": "我可以……吗",
+            "ipa": "/ˈmeɪ aɪ/",
+            "originalMeaning": "A formal, polite way to ask permission. Here the server asks permission to clear the plate.",
+            "synonyms": [
+              "can I",
+              "would you mind if I"
+            ],
+            "antonyms": [],
+            "examples": [
+              "May I ask who's calling?",
+              "May I sit here, or is this seat taken?"
+            ],
+            "historicalEvolution": "\"May\" comes from Old English magan, 'to be able'; its permission sense became central in early modern English, while \"can\" for permission grew common later."
+          },
+          {
+            "term": "take (clear away)",
+            "chinese": "收走；撤走",
+            "ipa": "/ˈteɪk/",
+            "originalMeaning": "To remove something, such as a used plate, from where it is. Here it means clearing the dish from the table.",
+            "synonyms": [
+              "clear",
+              "take away"
+            ],
+            "antonyms": [
+              "leave",
+              "bring"
+            ],
+            "examples": [
+              "Could you take these empty glasses when you get a chance?",
+              "The flight attendant came by to take our trays."
+            ],
+            "historicalEvolution": "\"Take\" is from late Old English tacan, from Old Norse taka, 'to grasp'; the sense 'remove' is old and widespread."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈmeɪ aɪ ˈteɪk ˈðɪs/",
+          "fastIpa": "/meɪjaɪ ˈteɪk ðɪs/",
+          "carefulSpeakerGuide": "may I TAKE THIS",
+          "fastSpeechFeatures": [
+            "\"May I\": a /j/ glide links the two vowels, [meɪjaɪ].",
+            "\"take this\": the /k/ is lightly released before /ð/."
+          ],
+          "intonationAndChunking": "May I TAKE this ↗ — one chunk with a yes/no rise; the focus is TAKE.",
+          "keyDifference": "Careful speech separates \"may\" and \"I\" and stresses \"this\"; fluent speech glides them together and leaves \"this\" unstressed."
+        },
+        "grammar": {
+          "structure": "Yes/no question: modal \"May\" + subject \"I\" + verb \"take\" + object \"this\".",
+          "points": [
+            {
+              "label": "Modal of permission (inversion)",
+              "excerpt": "May I",
+              "explanation": "The modal moves before the subject to form a question; \"may\" signals formal politeness, where \"can\" would sound more casual."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a waiter reaching toward a half-eaten plate of steak on a restaurant table with a polite questioning look, the diner pausing with fork in hand; warm daylight, eye-level camera from across the table. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/meɪjaɪ ˈteɪk ðɪs/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo inside a cozy American steakhouse, a server cat in an apron standing by a table where two cat diners are eating steak, warm restaurant lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "13",
-   "text": "Make it fries.",
-   "speaker": "灰猫",
-   "ipa": "/meɪk ɪt fraɪz/",
-   "image": "rednote/live-lep019/13.webp",
-   "sourcePanels": [
-    20
-   ],
-   "focus": "Make it",
-   "analysis": {
-    "translation": "换成薯条。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Make it fries' is the standard American substitution formula: swap the planned item for this one.",
-     "evidence": [
-      "'Make it X' finalizes a choice across American ordering — drinks, sides, sizes.",
-      "It follows his veto of the broccoli without restarting the order."
-     ]
+    {
+      "id": "15",
+      "text": "Not yet, thank you.",
+      "speaker": "黑白猫",
+      "ipa": "/nɑʔ ˈjɛʔ ˈθæŋkjə/",
+      "image": "rednote/live-lep019/15.webp",
+      "sourcePanels": [
+        22,
+        24
+      ],
+      "focus": "Not yet",
+      "analysis": {
+        "translation": "还没吃完呢，谢谢。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — the natural polite way to decline when a server asks to clear a plate; far smoother than a literal \"No, I'm eating.\"",
+          "evidence": [
+            "\"Not yet\" implies \"you can take it later,\" which is gentler than a flat \"No.\"",
+            "\"thank you\" softens the refusal, standard politeness with servers.",
+            "Used the same way in all varieties of English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "not yet",
+            "chinese": "还没",
+            "ipa": "/ˌnɑt ˈjɛt/",
+            "originalMeaning": "Not up to now, but expected later. Here it declines having the plate taken while implying it can be cleared soon.",
+            "synonyms": [
+              "not quite",
+              "still going"
+            ],
+            "antonyms": [
+              "already"
+            ],
+            "examples": [
+              "\"Are we there yet?\" \"Not yet, maybe twenty more minutes.\"",
+              "I haven't seen the new season yet, so no spoilers."
+            ],
+            "historicalEvolution": "\"Yet\" comes from Old English gīet, 'still, until now'; \"not yet\" has been used in this sense since Old English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈnɑt ˈjɛt ˈθæŋk ju/",
+          "fastIpa": "/nɑʔ ˈjɛʔ ˈθæŋkjə/",
+          "carefulSpeakerGuide": "NOT YET / THANK you",
+          "fastSpeechFeatures": [
+            "\"Not yet\": the /t/ of \"not\" becomes a glottal stop before /j/, [nɑʔ].",
+            "\"yet\": final /t/ glottalized, [ˈjɛʔ].",
+            "\"thank you\": \"you\" reduces, [ˈθæŋkjə]."
+          ],
+          "intonationAndChunking": "Not YET ↘ / THANK you ↘ — two short falls; the focus is YET.",
+          "keyDifference": "Careful speech releases both /t/s; fluent speech glottalizes them and reduces \"you\" to [jə]."
+        },
+        "grammar": {
+          "structure": "Elliptical reply \"Not yet\" (= \"You can't take it yet\") + politeness formula \"thank you\".",
+          "points": [
+            {
+              "label": "Ellipsis",
+              "excerpt": "Not yet",
+              "explanation": "The negator and time adverb stand in for a full clause; \"yet\" makes the refusal temporary rather than final."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a diner at a restaurant table raising a hand politely with a small smile as a waiter reaches for a half-finished plate; the friend opposite still holding a fork, warm daylight, eye-level camera. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/nɑʔ ˈjɛʔ ˈθæŋkjə/"
+      },
+      "sourceText": "No, I'm eating."
     },
-    "terms": [
-     {
-      "term": "make it",
-      "chinese": "就换成；就要",
-      "ipa": "/meɪk ɪt/",
-      "originalMeaning": "Decide or change an order to the named item.",
-      "synonyms": [
-       "make it a double",
-       "I'll switch to"
+    {
+      "id": "16",
+      "text": "He's still working on it.",
+      "speaker": "黑白猫",
+      "ipa": "/hiz ˈstɪl ˈwɝkɪŋ ɑnɪʔ/",
+      "image": "rednote/live-lep019/16.webp",
+      "sourcePanels": [
+        25
       ],
-      "antonyms": [
-       "keep it as",
-       "leave it"
-      ],
-      "examples": [
-       "No broccoli. Make it fries.",
-       "Make it a large, please."
-      ],
-      "historicalEvolution": "A restaurant-era use of 'make' = 'cause to be'; the order-finalizing sense is 20th-century American."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/meɪk ɪt fraɪz/",
-     "fastIpa": "/meɪk ɪt fraɪz/",
-     "carefulSpeakerGuide": "MAKE it FRIES",
-     "fastSpeechFeatures": [
-      "Quick, decisive stress on 'fries'."
-     ],
-     "intonationAndChunking": "Make it fries ↘ — substitution done.",
-     "keyDifference": "No reduction; the swap is the news."
-    },
-    "naturalSpeechIpa": "/meɪk ɪt fraɪz/",
-    "grammar": {
-     "structure": "An imperative: 'Make it fries' — 'it' is the side dish being decided.",
-     "points": [
-      {
-       "label": "Substitution imperative",
-       "excerpt": "Make it fries",
-       "explanation": "'It' refers to the side slot in his order; the imperative tells the server to fill it with fries instead."
+      "focus": "still working on it",
+      "analysis": {
+        "translation": "他还在吃呢。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — idiomatic American restaurant English; \"still working on it\" is the standard way to say someone hasn't finished their food.",
+          "evidence": [
+            "\"working on it\" for eating a plate of food is a very common American restaurant idiom, used by diners and servers (\"Are you still working on that?\").",
+            "\"still\" stresses that the eating is ongoing.",
+            "It sounds lighter and more natural than \"He is still eating.\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "be still working on (food)",
+            "chinese": "还在吃",
+            "ipa": "/bi ˈstɪl ˈwɝkɪŋ ɑn/",
+            "originalMeaning": "To still be in the process of eating a dish or drink; more generally, to still be busy with a task. Here it tells the server the plate isn't finished.",
+            "synonyms": [
+              "still eating",
+              "not done yet"
+            ],
+            "antonyms": [
+              "be finished",
+              "be done"
+            ],
+            "examples": [
+              "\"Can I take your plate?\" \"Oh, I'm still working on it.\"",
+              "She's still working on her coffee, so give us a minute."
+            ],
+            "historicalEvolution": "\"Work on\" meaning 'be busy with' is long established; its application to eating a meal is a 20th-century American restaurant usage."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/hiz ˈstɪl ˈwɝkɪŋ ɑn ɪt/",
+          "fastIpa": "/hiz ˈstɪl ˈwɝkɪŋ ɑnɪʔ/",
+          "carefulSpeakerGuide": "he's STILL WORK-ing on it",
+          "fastSpeechFeatures": [
+            "\"on it\": the /n/ links into the vowel, [ɑnɪt].",
+            "\"it\": final /t/ becomes a glottal stop, [ɪʔ].",
+            "\"working\": r-colored stressed vowel, [ˈwɝkɪŋ]."
+          ],
+          "intonationAndChunking": "He's STILL working on it ↘ — one chunk; the focus is STILL, with a fall through the end.",
+          "keyDifference": "Careful speech separates \"on\" and \"it\" and releases the /t/; fluent speech links them into [ɑnɪʔ]."
+        },
+        "grammar": {
+          "structure": "Main clause: subject + contracted \"is\" (\"He's\") + adverb \"still\" + present participle \"working\" + prepositional phrase \"on it\".",
+          "points": [
+            {
+              "label": "Present progressive",
+              "excerpt": "He's still working",
+              "explanation": "The progressive shows an activity in progress now; \"still\" adds that it has continued longer than the server assumed."
+            },
+            {
+              "label": "Verb + preposition",
+              "excerpt": "working on it",
+              "explanation": "\"Work on\" takes an object (\"it\" = the food); the preposition is required, not \"working it.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a woman at a restaurant table gesturing toward her friend, who is mid-bite of steak, while explaining to a waiter who pulls his hand back from the plate; warm natural light, eye-level camera. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hiz ˈstɪl ˈwɝkɪŋ ɑnɪʔ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo inside a cozy American steakhouse, a server cat in an apron standing by a table where two cat diners are eating steak, warm restaurant lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "14",
-   "text": "May I take this?",
-   "speaker": "服务员",
-   "ipa": "/meɪ ɪt teɪk ðɪs/",
-   "image": "rednote/live-lep019/14.webp",
-   "sourcePanels": [
-    21
-   ],
-   "focus": "May I take this",
-   "analysis": {
-    "translation": "我可以把这个收走吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'May I take this?' is the polite server's formula before clearing a plate; 'may' makes it a permission request, not a grab.",
-     "evidence": [
-      "Servers ask because diners may still be eating — the whole next scene proves why.",
-      "'This' points at the plate in front of the guest."
-     ]
-    },
-    "terms": [
-     {
-      "term": "may I take this",
-      "chinese": "我可以收走这个吗",
-      "ipa": "/meɪ ɪt teɪk ðɪs/",
-      "originalMeaning": "A server's polite request to clear a dish.",
-      "synonyms": [
-       "may I clear this",
-       "are you finished with this"
-      ],
-      "antonyms": [
-       "take it (bare)",
-       "leave it"
-      ],
-      "examples": [
-       "May I take this?",
-       "May I take this, or are you still working on it?"
-      ],
-      "historicalEvolution": "The service use of 'may I' descends from formal permission grammar, kept alive in hospitality."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/meɪ ɪt teɪk ðɪs/",
-     "fastIpa": "/meɪ ɪt teɪk ðɪs/",
-     "carefulSpeakerGuide": "MAY I TAKE THIS?",
-     "fastSpeechFeatures": [
-      "A gentle rise — a real question, awaiting an answer."
-     ],
-     "intonationAndChunking": "May I take this? ↗ — permission requested.",
-     "keyDifference": "No reduction; politeness is in the full form."
-    },
-    "naturalSpeechIpa": "/meɪ ɪt teɪk ðɪs/",
-    "grammar": {
-     "structure": "A permission question: 'May I take this?' with modal fronting.",
-     "points": [
-      {
-       "label": "Permission 'may'",
-       "excerpt": "May I take this",
-       "explanation": "'May I' asks the diner's permission — the server will not touch the plate without a yes. Compare the bare 'Now take' error later: direction and politeness both reverse."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo inside a cozy American steakhouse, a server cat in an apron standing by a table where two cat diners are eating steak, warm restaurant lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "15",
-   "text": "Not yet, thank you.",
-   "speaker": "黑白猫",
-   "ipa": "/nɑt jɛt θæŋk ju/",
-   "image": "rednote/live-lep019/15.webp",
-   "sourcePanels": [
-    22,
-    24
-   ],
-   "focus": "Not yet",
-   "analysis": {
-    "translation": "还没呢，谢谢。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Not yet, thank you' is the polite way to stop a server from clearing your plate. The red-caption version, 'No, I'm eating', is the taught error: factually true but socially blunt — a flat 'no' plus an obvious statement. The correction declines with 'not yet' (temporary, not final) and adds thanks.",
-     "evidence": [
-      "'Not yet' promises the plate will be ready later — it keeps the server's routine intact.",
-      "Adding 'thank you' converts a refusal into appreciation."
-     ]
-    },
-    "terms": [
-     {
-      "term": "not yet",
-      "chinese": "还没；尚未",
-      "ipa": "/nɑt jɛt/",
-      "originalMeaning": "Says something has not happened so far but may later.",
-      "synonyms": [
-       "not yet, thanks",
-       "still working on it"
-      ],
-      "antonyms": [
-       "already",
-       "done"
-      ],
-      "examples": [
-       "Not yet, thank you.",
-       "Are you finished? — Not yet."
-      ],
-      "historicalEvolution": "Old English 'git' (yet) with negation; the polite-refusal use is a fixed modern formula."
-     },
-     {
-      "term": "I'm eating",
-      "chinese": "我在吃（生硬拒绝）",
-      "ipa": "/aɪm ˈitɪŋ/",
-      "originalMeaning": "The red-caption error: a bare statement of the obvious used as a refusal.",
-      "synonyms": [
-       "I'm still eating",
-       "not yet"
-      ],
-      "antonyms": [
-       "yes, please",
-       "all done"
-      ],
-      "examples": [
-       "'No, I'm eating' sounds like scolding the server.",
-       "Try: 'Not yet, thank you — I'm still eating.'"
-      ],
-      "historicalEvolution": "A pragmatics error, not a grammar error: the words are fine, the move is wrong."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/nɑt jɛt θæŋk ju/",
-     "fastIpa": "/nɑt jɛt θæŋk ju/",
-     "carefulSpeakerGuide": "NOT YET, / THANK you",
-     "fastSpeechFeatures": [
-      "A small pause separates refusal from thanks."
-     ],
-     "intonationAndChunking": "Not yet, thank you ↘ — declined, kindly.",
-     "keyDifference": "No reduction; the two-part shape is the politeness."
-    },
-    "naturalSpeechIpa": "/nɑt jɛt θæŋk ju/",
-    "grammar": {
-     "structure": "A polite refusal fragment answering 'May I take this?': 'Not yet, thank you' — the correction of the red-caption 'No, I'm eating'.",
-     "points": [
-      {
-       "label": "Temporary refusal",
-       "excerpt": "Not yet",
-       "explanation": "'Not yet' answers the timing, not the server: the plate stays because the meal is unfinished, and the refusal expires when he finishes. That framing is what makes it polite."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo inside a cozy American steakhouse, a server cat in an apron standing by a table where two cat diners are eating steak, warm restaurant lighting, medium shot, no text or logos."
-   },
-   "sourceText": "No, I'm eating."
-  },
-  {
-   "id": "16",
-   "text": "He's still working on it.",
-   "speaker": "黑白猫",
-   "ipa": "/hiz stɪl ˈwɚkɪŋ ɑn ɪt/",
-   "image": "rednote/live-lep019/16.webp",
-   "sourcePanels": [
-    25
-   ],
-   "focus": "still working on it",
-   "analysis": {
-    "translation": "他还在吃呢。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'still working on it' is THE idiomatic American way to say someone hasn't finished eating; restaurants use it daily.",
-     "evidence": [
-      "'Work on' food treats the meal as a task in progress — playful and standard.",
-      "It explains the 'not yet' with a reason the server accepts instantly."
-     ]
-    },
-    "terms": [
-     {
-      "term": "still working on it",
-      "chinese": "还在吃；还在弄",
-      "ipa": "/stɪl ˈwɚkɪŋ ɑn ɪt/",
-      "originalMeaning": "Not finished yet — used for meals, tasks, and projects alike.",
-      "synonyms": [
-       "still eating it",
-       "not done yet"
-      ],
-      "antonyms": [
-       "finished",
-       "all done"
-      ],
-      "examples": [
-       "He's still working on it.",
-       "I'm still working on the report."
-      ],
-      "historicalEvolution": "The food sense extends the general 'work on a task' — a meal as a job to complete."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/hiz stɪl ˈwɚkɪŋ ɑn ɪt/",
-     "fastIpa": "/hiz stɪl ˈwɚkɪŋ ɑn ɪt/",
-     "carefulSpeakerGuide": "He's STILL WORKing on it",
-     "fastSpeechFeatures": [
-      "Stress on 'still' and 'working' — the meal is mid-flight."
-     ],
-     "intonationAndChunking": "He's still working on it ↘ — plate protected.",
-     "keyDifference": "No strong reduction; the idiom is the payload."
-    },
-    "naturalSpeechIpa": "/hiz stɪl ˈwɚkɪŋ ɑn ɪt/",
-    "grammar": {
-     "structure": "A present-continuous statement: 'He's still working on it'.",
-     "points": [
-      {
-       "label": "Continuous for ongoing meal",
-       "excerpt": "still working on it",
-       "explanation": "The continuous aspect plus 'still' stretches the eating over the present moment — exactly why the plate cannot go yet."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo inside a cozy American steakhouse, a server cat in an apron standing by a table where two cat diners are eating steak, warm restaurant lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "17",
-   "text": "Oh, sorry.",
-   "speaker": "服务员",
-   "ipa": "/oʊ ˈsɑri/",
-   "image": "rednote/live-lep019/17.webp",
-   "sourcePanels": [
-    23
-   ],
-   "focus": "sorry",
-   "analysis": {
-    "translation": "哦，不好意思。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the server's quick apology after the blunt refusal; 'Oh, sorry' acknowledges the near-mistake of clearing too early.",
-     "evidence": [
-      "Servers apologize reflexively in US service culture.",
-      "The 'Oh' registers surprise before the apology lands."
-     ]
-    },
-    "terms": [
-     {
-      "term": "oh, sorry",
-      "chinese": "哦，抱歉",
+    {
+      "id": "17",
+      "text": "Oh, sorry.",
+      "speaker": "服务员",
       "ipa": "/oʊ ˈsɑri/",
-      "originalMeaning": "A light, immediate apology for a small social misstep.",
-      "synonyms": [
-       "sorry about that",
-       "my apologies"
+      "image": "rednote/live-lep019/17.webp",
+      "sourcePanels": [
+        23
       ],
-      "antonyms": [
-       "whatever",
-       "no problem"
-      ],
-      "examples": [
-       "Oh, sorry — take your time.",
-       "Oh, sorry, I thought you were done."
-      ],
-      "historicalEvolution": "From Old English 'sarig', 'sore, grieved'; the light service apology is modern."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/oʊ ˈsɑri/",
-     "fastIpa": "/oʊ ˈsɑri/",
-     "carefulSpeakerGuide": "OH, SORry",
-     "fastSpeechFeatures": [
-      "A quick rise-fall — surprise, then apology."
-     ],
-     "intonationAndChunking": "Oh, sorry ↘ — misstep owned.",
-     "keyDifference": "No reduction; the turn is already minimal."
-    },
-    "naturalSpeechIpa": "/oʊ ˈsɑri/",
-    "grammar": {
-     "structure": "An apology fragment: interjection 'Oh' + 'sorry', standing as a complete turn.",
-     "points": [
-      {
-       "label": "Apology fragment",
-       "excerpt": "Oh, sorry",
-       "explanation": "The fragment concedes the error without a speech — appropriate for a two-second service moment."
+      "focus": "sorry",
+      "analysis": {
+        "translation": "哦，不好意思。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural, light apology used everywhere for a small mistake.",
+          "evidence": [
+            "\"Sorry\" alone is the casual form of \"I'm sorry,\" fitting a minor slip.",
+            "\"Oh\" marks sudden realization before the apology."
+          ]
+        },
+        "terms": [
+          {
+            "term": "oh, sorry",
+            "chinese": "哦，不好意思",
+            "ipa": "/ˌoʊ ˈsɑri/",
+            "originalMeaning": "A quick, casual apology for a small mistake or interruption, with \"oh\" showing sudden realization. Here the server apologizes for reaching for the plate too soon.",
+            "synonyms": [
+              "my bad",
+              "oops, my mistake",
+              "excuse me"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Oh, sorry, I didn't see you there.",
+              "Oh, sorry, I thought this seat was free."
+            ],
+            "historicalEvolution": "\"Sorry\" is from Old English sārig, 'distressed, grieved'; its use alone as a brief apology is recorded from the 19th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈoʊ ˈsɑri/",
+          "fastIpa": "/oʊ ˈsɑri/",
+          "carefulSpeakerGuide": "OH / SOR-ry",
+          "fastSpeechFeatures": [
+            "\"Oh\": unstressed and shortened before the apology.",
+            "\"sorry\": General American [ˈsɑri] with an unrounded [ɑ], not British [ˈsɒri]."
+          ],
+          "intonationAndChunking": "Oh ↗ / SORry ↘ — a small rise on Oh, then a fall; the focus is SORry.",
+          "keyDifference": "Careful speech stresses both words with a pause; fluent speech runs them together with the weight on SOR-."
+        },
+        "grammar": {
+          "structure": "Interjection \"Oh\" + elliptical apology \"sorry\" (= \"I'm sorry\").",
+          "points": [
+            {
+              "label": "Ellipsis of the subject and verb",
+              "excerpt": "sorry",
+              "explanation": "\"I'm\" is dropped, leaving the adjective alone; this is the normal casual apology for minor slips."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a waiter stepping back from a restaurant table with an apologetic smile and raised palm, a diner continuing to eat in the foreground soft focus; warm daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊ ˈsɑri/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo inside a cozy American steakhouse, a server cat in an apron standing by a table where two cat diners are eating steak, warm restaurant lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "18",
-   "text": "You can take it, thank you.",
-   "speaker": "黑白猫",
-   "ipa": "/ju kən teɪk ɪt θæŋk ju/",
-   "image": "rednote/live-lep019/18.webp",
-   "sourcePanels": [
-    27,
-    29
-   ],
-   "focus": "You can take it",
-   "analysis": {
-    "translation": "你可以拿走了，谢谢。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'You can take it, thank you' politely hands the plate over. The red-caption version, 'Now take', is the taught error: a bare command barked at staff, with the direction reversed — diners grant permission, they don't issue orders.",
-     "evidence": [
-      "'You can take it' gives permission; 'Now take' gives an order.",
-      "The trailing 'thank you' completes the courtesy."
-     ]
+    {
+      "id": "18",
+      "text": "You can take it, thank you.",
+      "speaker": "黑白猫",
+      "ipa": "/jə kən ˈteɪkɪʔ ˈθæŋkjə/",
+      "image": "rednote/live-lep019/18.webp",
+      "sourcePanels": [
+        27,
+        29
+      ],
+      "focus": "You can take it",
+      "analysis": {
+        "translation": "可以收走了，谢谢。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural and polite for letting a server clear a plate; Americans also say \"You can take this, thanks\" or \"We're all done here.\"",
+          "evidence": [
+            "\"You can take it\" grants permission with \"can,\" the usual casual form.",
+            "\"thank you\" makes it courteous, unlike the bare command \"Now take.\"",
+            "Not regionally marked."
+          ]
+        },
+        "terms": [
+          {
+            "term": "you can take it",
+            "chinese": "可以收走了",
+            "ipa": "/ju kən ˈteɪk ɪt/",
+            "originalMeaning": "A polite way to give someone permission to remove or take something. Here it tells the server the plate can be cleared.",
+            "synonyms": [
+              "go ahead and take it",
+              "it's all yours"
+            ],
+            "antonyms": [
+              "leave it"
+            ],
+            "examples": [
+              "I'm done with the stapler; you can take it.",
+              "You can take the chair; nobody's sitting there."
+            ],
+            "historicalEvolution": "\"Can\" for permission grew common in the 19th century, eventually outpacing \"may\" in everyday American speech."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ju ˈkæn ˈteɪk ɪt ˈθæŋk ju/",
+          "fastIpa": "/jə kən ˈteɪkɪʔ ˈθæŋkjə/",
+          "carefulSpeakerGuide": "you can TAKE it / THANK you",
+          "fastSpeechFeatures": [
+            "\"You can\": both weak, [jə kən].",
+            "\"take it\": the /k/ links into \"it,\" and the /t/ becomes a glottal stop, [ˈteɪkɪʔ].",
+            "\"thank you\": reduced to [ˈθæŋkjə]."
+          ],
+          "intonationAndChunking": "You can TAKE it ↘ / THANK you ↘ — two falls; the focus is TAKE.",
+          "keyDifference": "Careful speech gives \"can\" a full [æ] and releases the /t/; fluent speech reduces \"can\" to [kən] and glottalizes the end of \"it.\""
+        },
+        "grammar": {
+          "structure": "Main clause: subject \"You\" + modal \"can\" + verb \"take\" + object \"it\"; politeness formula \"thank you\" added after a comma.",
+          "points": [
+            {
+              "label": "Modal of permission",
+              "excerpt": "You can take it",
+              "explanation": "\"Can\" grants permission here, not ability; it is softer than the imperative \"Take it.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a diner sliding an empty plate toward the table edge and smiling at a waiter, who reaches for it; restaurant table with crumpled napkin, warm afternoon light, eye-level camera. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jə kən ˈteɪkɪʔ ˈθæŋkjə/"
+      },
+      "sourceText": "Now take."
     },
-    "terms": [
-     {
-      "term": "you can take it",
-      "chinese": "你可以拿走了",
-      "ipa": "/ju kən teɪk ɪt/",
-      "originalMeaning": "Granting the server permission to clear the plate.",
-      "synonyms": [
-       "you can clear it",
-       "go ahead and take it"
-      ],
-      "antonyms": [
-       "now take (error)",
-       "leave it"
-      ],
-      "examples": [
-       "You can take it, thank you.",
-       "I'm finished — you can take it."
-      ],
-      "historicalEvolution": "The permission formula mirrors the server's own 'May I take this?' — the exchange is symmetrical."
-     },
-     {
-      "term": "now take",
-      "chinese": "现在拿走（错误示范）",
-      "ipa": "/naʊ teɪk/",
-      "originalMeaning": "The red-caption error: an imperative addressed to the server, treating staff like a machine.",
-      "synonyms": [
-       "take it now",
-       "go"
-      ],
-      "antonyms": [
-       "you can take it",
-       "he's finished"
-      ],
-      "examples": [
-       "Never order staff with 'Now take'.",
-       "Say 'You can take it, thank you' instead."
-      ],
-      "historicalEvolution": "A pragmatics error: imperatives to service staff are rude in American dining culture."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ju kən teɪk ɪt θæŋk ju/",
-     "fastIpa": "/ju kən teɪk ɪt θæŋk ju/",
-     "carefulSpeakerGuide": "You can TAKE it, / THANK you",
-     "fastSpeechFeatures": [
-      "'can' is light /kən/; the grant is in 'take'."
-     ],
-     "intonationAndChunking": "You can take it, thank you ↘ — plate released, politely.",
-     "keyDifference": "Fluent delivery lightens 'can'; careful delivery stresses the permission."
-    },
-    "naturalSpeechIpa": "/ju kən teɪk ɪt θæŋk ju/",
-    "grammar": {
-     "structure": "A permission statement plus thanks, replacing the red-caption imperative 'Now take'.",
-     "points": [
-      {
-       "label": "Permission vs command",
-       "excerpt": "You can take it",
-       "explanation": "'You can...' grants the server leave to act — the diner's correct role in the exchange. The wrong version seizes the server's role and commands, which is why the video flags it."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo inside a cozy American steakhouse, a server cat in an apron standing by a table where two cat diners are eating steak, warm restaurant lighting, medium shot, no text or logos."
-   },
-   "sourceText": "Now take."
-  },
-  {
-   "id": "19",
-   "text": "He's finished.",
-   "speaker": "黑白猫",
-   "ipa": "/hiz ˈfɪnɪʃt/",
-   "image": "rednote/live-lep019/19.webp",
-   "sourcePanels": [
-    28
-   ],
-   "focus": "He's finished",
-   "analysis": {
-    "translation": "他吃完了。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'He's finished' is the clean way to announce a diner is done; paired with the permission line, it completes the polite clearing sequence.",
-     "evidence": [
-      "'Finished' needs no object — the meal is understood.",
-      "It contrasts with 'still working on it' earlier: the two states of a plate."
-     ]
-    },
-    "terms": [
-     {
-      "term": "he's finished",
-      "chinese": "他吃完了",
+    {
+      "id": "19",
+      "text": "He's finished.",
+      "speaker": "黑白猫",
       "ipa": "/hiz ˈfɪnɪʃt/",
-      "originalMeaning": "He has completed his meal.",
-      "synonyms": [
-       "he's done",
-       "he's all finished"
+      "image": "rednote/live-lep019/19.webp",
+      "sourcePanels": [
+        28
       ],
-      "antonyms": [
-       "he's still working on it",
-       "not yet"
-      ],
-      "examples": [
-       "He's finished. You can take it.",
-       "Tell the server he's finished."
-      ],
-      "historicalEvolution": "From Latin 'finire', 'to end'; the meal sense is everyday modern."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/hiz ˈfɪnɪʃt/",
-     "fastIpa": "/hiz ˈfɪnɪʃt/",
-     "carefulSpeakerGuide": "He's FINished",
-     "fastSpeechFeatures": [
-      "A settled fall — the meal is over."
-     ],
-     "intonationAndChunking": "He's finished ↘ — state changed.",
-     "keyDifference": "No reduction beyond the contraction."
-    },
-    "naturalSpeechIpa": "/hiz ˈfɪnɪʃt/",
-    "grammar": {
-     "structure": "A present-perfect statement: 'He's finished' (= he has finished).",
-     "points": [
-      {
-       "label": "Perfect of completion",
-       "excerpt": "He's finished",
-       "explanation": "The present perfect reports a just-completed state with present relevance: because he has finished, the plate may go."
+      "focus": "He's finished",
+      "analysis": {
+        "translation": "他吃完了。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; in casual American speech \"He's done\" is at least as common.",
+          "evidence": [
+            "\"finished\" works as an adjective meaning 'done eating' in context.",
+            "\"He's\" here is \"he is,\" describing a state, not the present perfect.",
+            "\"He's done\" is a common American alternative."
+          ]
+        },
+        "terms": [
+          {
+            "term": "be finished",
+            "chinese": "吃完了；做完了",
+            "ipa": "/bi ˈfɪnɪʃt/",
+            "originalMeaning": "To have completed an activity, such as eating or working. Here it tells the server the plate can go.",
+            "synonyms": [
+              "be done",
+              "be through"
+            ],
+            "antonyms": [
+              "be still working on it"
+            ],
+            "examples": [
+              "Are you finished with the laptop? I need to check my email.",
+              "Let me know when you're finished and we'll head out."
+            ],
+            "historicalEvolution": "\"Finish\" is from Old French finir, from Latin finire, 'to end'; the adjectival \"be finished\" is long established in English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈhiz ˈfɪnɪʃt/",
+          "fastIpa": "/hiz ˈfɪnɪʃt/",
+          "carefulSpeakerGuide": "he's FIN-ished",
+          "fastSpeechFeatures": [
+            "\"He's\": unstressed, the /z/ links into \"finished.\"",
+            "\"finished\": the final /t/ is short and often unreleased."
+          ],
+          "intonationAndChunking": "He's FINished ↘ — one chunk with a fall on FINished, the focus.",
+          "keyDifference": "Careful speech gives \"he's\" some stress; fluent speech leaves it unstressed so only FIN- carries weight."
+        },
+        "grammar": {
+          "structure": "Main clause: subject + contracted \"is\" (\"He's\") + adjective \"finished\".",
+          "points": [
+            {
+              "label": "Be + participial adjective",
+              "excerpt": "He's finished",
+              "explanation": "\"Finished\" describes a state ('done'); \"He has finished\" would stress the completed action, while \"He's finished\" here is normally heard as \"he is.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a woman at a restaurant table gesturing toward her friend's cleaned plate as a waiter approaches, the friend leaning back contentedly; warm natural light, eye-level camera. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hiz ˈfɪnɪʃt/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo inside a cozy American steakhouse, a server cat in an apron standing by a table where two cat diners are eating steak, warm restaurant lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "20",
-   "text": "Ok, thank you.",
-   "speaker": "服务员",
-   "ipa": "/oʊˈkeɪ θæŋk ju/",
-   "image": "rednote/live-lep019/20.webp",
-   "sourcePanels": [
-    30
-   ],
-   "focus": "Ok, thank you",
-   "analysis": {
-    "translation": "好的，谢谢你。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the server's receipt of the permission, closing the clearing exchange.",
-     "evidence": [
-      "'Ok' acknowledges; 'thank you' returns the courtesy.",
-      "Short mirrored courtesies keep service exchanges smooth."
-     ]
-    },
-    "terms": [
-     {
-      "term": "ok, thank you",
-      "chinese": "好的，谢谢",
-      "ipa": "/oʊˈkeɪ θæŋk ju/",
-      "originalMeaning": "An acknowledgment plus thanks, used to close a small exchange.",
-      "synonyms": [
-       "got it, thanks",
-       "perfect, thank you"
+    {
+      "id": "20",
+      "text": "Ok, thank you.",
+      "speaker": "服务员",
+      "ipa": "/oʊˈkeɪ ˈθæŋkjə/",
+      "image": "rednote/live-lep019/20.webp",
+      "sourcePanels": [
+        30
       ],
-      "antonyms": [
-       "no",
-       "whatever"
-      ],
-      "examples": [
-       "Ok, thank you — I'll be right back.",
-       "Ok, thank you. Enjoy your meal."
-      ],
-      "historicalEvolution": "'OK' is a famous 19th-century American coinage ('oll korrect'); its pairing with thanks is service routine."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/oʊˈkeɪ θæŋk ju/",
-     "fastIpa": "/oʊˈkeɪ θæŋk ju/",
-     "carefulSpeakerGuide": "o-KAY, THANK you",
-     "fastSpeechFeatures": [
-      "Light and quick — a receipt, not a speech."
-     ],
-     "intonationAndChunking": "Ok, thank you ↘ — exchange closed.",
-     "keyDifference": "No reduction; the formula is fixed."
-    },
-    "naturalSpeechIpa": "/oʊˈkeɪ θæŋk ju/",
-    "grammar": {
-     "structure": "An acknowledgment fragment pairing 'Ok' with a thank-you clause.",
-     "points": [
-      {
-       "label": "Mirrored courtesy",
-       "excerpt": "Ok, thank you",
-       "explanation": "The server echoes the diner's 'thank you' — reciprocal politeness is the lubricant of the whole scene."
+      "focus": "Ok, thank you",
+      "analysis": {
+        "translation": "好的，谢谢。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural acknowledgment used everywhere; \"OK\" originated in American English but is now universal.",
+          "evidence": [
+            "\"Ok\" acknowledges the information before acting on it.",
+            "\"thank you\" is the routine courtesy from a server.",
+            "The usual spelling is \"OK\" or \"okay,\" though \"Ok\" is common in casual writing."
+          ]
+        },
+        "terms": [
+          {
+            "term": "OK (acknowledgment)",
+            "chinese": "好的",
+            "ipa": "/ˌoʊˈkeɪ/",
+            "originalMeaning": "A word showing agreement or that you have understood. Here the server accepts the instruction to clear the plate.",
+            "synonyms": [
+              "all right",
+              "sure",
+              "got it"
+            ],
+            "antonyms": [],
+            "examples": [
+              "OK, I'll call you when I land.",
+              "\"The meeting moved to three.\" \"OK, thanks for letting me know.\""
+            ],
+            "historicalEvolution": "First recorded in Boston newspapers in 1839 as a jokey abbreviation of \"oll korrect\"; popularized in the 1840 U.S. election and later worldwide."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˌoʊˈkeɪ ˈθæŋk ju/",
+          "fastIpa": "/oʊˈkeɪ ˈθæŋkjə/",
+          "carefulSpeakerGuide": "o-KAY / THANK you",
+          "fastSpeechFeatures": [
+            "\"Ok\": the first syllable is light, sometimes nearly dropped, [oʊˈkeɪ].",
+            "\"thank you\": reduced to [ˈθæŋkjə]."
+          ],
+          "intonationAndChunking": "oKAY ↘ / THANK you ↘ — two quick falls; the focus is THANK.",
+          "keyDifference": "Careful speech gives \"you\" a full [u]; fluent speech reduces it to [jə] and runs both chunks together."
+        },
+        "grammar": {
+          "structure": "Discourse marker \"Ok\" + politeness formula \"thank you\".",
+          "points": [
+            {
+              "label": "Discourse marker",
+              "excerpt": "Ok",
+              "explanation": "\"Ok\" signals acceptance and closes the exchange; it stands alone without a verb."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a waiter nodding and picking up an empty plate from a restaurant table while two diners smile up at him; warm afternoon light, eye-level camera. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊˈkeɪ ˈθæŋkjə/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo inside a cozy American steakhouse, a server cat in an apron standing by a table where two cat diners are eating steak, warm restaurant lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "21",
-   "text": "Could we get a to-go box, please?",
-   "speaker": "黑白猫",
-   "ipa": "/kʊd wi ɡɛt ə tə ɡoʊ bɑks pliz/",
-   "image": "rednote/live-lep019/21.webp",
-   "sourcePanels": [
-    31,
-    35
-   ],
-   "focus": "to-go box",
-   "analysis": {
-    "translation": "能给我们一个打包盒吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Could we get a to-go box, please?' is the correct American way to ask for leftovers to be packed. The red-caption error, 'Can you pack me up?', packs the PERSON — 'pack up' applies to the food, never to the diner. That mix-up is the episode's closing joke.",
-     "evidence": [
-      "'To-go box' is the standard container name (also 'doggy bag', older).",
-      "'Could we get...' is the polite request frame for items."
-     ]
+    {
+      "id": "21",
+      "text": "Could we get a to-go box, please?",
+      "speaker": "黑白猫",
+      "ipa": "/kəd wi ˈɡɛɾ ə təˈɡoʊ ˈbɑks ˈpliz/",
+      "image": "rednote/live-lep019/21.webp",
+      "sourcePanels": [
+        31,
+        35
+      ],
+      "focus": "to-go box",
+      "analysis": {
+        "translation": "能给我们一个打包盒吗？",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural, polite American English; \"to-go box\" is the everyday American term, where British speakers might say \"takeaway box\" or \"doggy bag.\"",
+          "evidence": [
+            "\"to-go box\" uses the American \"to go\" ('takeout'); British English says \"takeaway.\"",
+            "\"Could we get...\" is the standard polite American request form in restaurants.",
+            "Unlike \"Can you pack me up?\", it names the thing wanted, not the speaker."
+          ]
+        },
+        "terms": [
+          {
+            "term": "to-go box",
+            "chinese": "打包盒",
+            "ipa": "/təˈɡoʊ ˌbɑks/",
+            "originalMeaning": "A container for taking leftover or takeout food home from a restaurant. Here they ask for one for their leftovers.",
+            "synonyms": [
+              "takeout container",
+              "doggy bag",
+              "box"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The portions were huge, so we asked for a to-go box.",
+              "Can I get a to-go box and the check, please?"
+            ],
+            "historicalEvolution": "From the American phrase \"to go,\" meaning food to be taken away, recorded from the early 20th century; \"to-go box\" is a later compound."
+          },
+          {
+            "term": "could we get...?",
+            "chinese": "能给我们……吗",
+            "ipa": "/kʊd wi ˈɡɛt/",
+            "originalMeaning": "A polite request for something, especially in a shop or restaurant. Here it asks the server for a box.",
+            "synonyms": [
+              "could we have",
+              "can we get"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Could we get some more napkins over here?",
+              "Could we get the check when you have a second?"
+            ],
+            "historicalEvolution": "\"Get\" meaning 'obtain' is from Old Norse geta; using \"Can/Could I get...?\" to order became widespread in late 20th-century American English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/kʊd wi ˈɡɛt ə təˈɡoʊ ˈbɑks ˈpliz/",
+          "fastIpa": "/kəd wi ˈɡɛɾ ə təˈɡoʊ ˈbɑks ˈpliz/",
+          "carefulSpeakerGuide": "could we GET a to-GO BOX / PLEASE",
+          "fastSpeechFeatures": [
+            "\"Could\": weak form [kəd].",
+            "\"get a\": the /t/ is flapped between vowels, [ˈɡɛɾə].",
+            "\"to-go\": \"to\" reduces to [tə]."
+          ],
+          "intonationAndChunking": "Could we get a to-GO box ↗ / please — a rise for the polite question; the focus is to-GO box.",
+          "keyDifference": "Careful speech says \"could\" with [ʊ] and a clear /t/ in \"get\"; fluent speech reduces \"could\" to [kəd] and flaps \"get a.\""
+        },
+        "grammar": {
+          "structure": "Yes/no question used as a request: modal \"Could\" + subject \"we\" + verb \"get\" + object \"a to-go box\" + politeness marker \"please\".",
+          "points": [
+            {
+              "label": "Modal for polite requests",
+              "excerpt": "Could we get",
+              "explanation": "\"Could\" is more tentative and polite than \"can\"; \"get\" means 'be given,' the usual verb for requesting service items."
+            },
+            {
+              "label": "Hyphenated compound modifier",
+              "excerpt": "to-go box",
+              "explanation": "The phrase \"to go\" is hyphenated to work as a single adjective before \"box.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a diner at a restaurant table looking up at a waiter and gesturing at a half-full plate of steak and fries, the waiter holding an empty folded cardboard takeout box; warm afternoon light, eye-level camera. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kəd wi ˈɡɛɾ ə təˈɡoʊ ˈbɑks ˈpliz/"
+      },
+      "sourceText": "Can you pack me up?"
     },
-    "terms": [
-     {
-      "term": "to-go box",
-      "chinese": "打包盒",
-      "ipa": "/tə ɡoʊ bɑks/",
-      "originalMeaning": "A container for taking leftover food home.",
-      "synonyms": [
-       "doggy bag",
-       "leftover box"
+    {
+      "id": "22",
+      "text": "You?",
+      "speaker": "服务员",
+      "ipa": "/ˈju/",
+      "image": "rednote/live-lep019/22.webp",
+      "sourcePanels": [
+        33
       ],
-      "antonyms": [
-       "dine-in tray",
-       "plate"
-      ],
-      "examples": [
-       "Could we get a to-go box, please?",
-       "She put half the steak in a to-go box."
-      ],
-      "historicalEvolution": "From 'to go' = takeaway; the box name is fast-food-era American."
-     },
-     {
-      "term": "pack me up",
-      "chinese": "把我打包（错误示范）",
-      "ipa": "/pæk mi ʌp/",
-      "originalMeaning": "The red-caption error: asking the server to pack the diner himself — the object of 'pack up' must be the food.",
-      "synonyms": [
-       "pack up the leftovers",
-       "box it up"
-      ],
-      "antonyms": [
-       "pack me up (error)",
-       "take me (wrong sense)"
-      ],
-      "examples": [
-       "'Can you pack me up?' would box the customer.",
-       "Say: 'Could we get a to-go box?'"
-      ],
-      "historicalEvolution": "A classic object error: the phrasal verb is right, its object is wrong."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/kʊd wi ɡɛt ə tə ɡoʊ bɑks pliz/",
-     "fastIpa": "/kʊd wi ɡɛt ə tə ɡoʊ bɑks pliz/",
-     "carefulSpeakerGuide": "Could we GET a to-GO BOX, PLEASE?",
-     "fastSpeechFeatures": [
-      "Even, courteous stress; the box is the request."
-     ],
-     "intonationAndChunking": "Could we get a to-go box, / please? ↗ — leftovers saved.",
-     "keyDifference": "No strong reduction; politeness lives in the frame."
-    },
-    "naturalSpeechIpa": "/kʊd wi ɡɛt ə tə ɡoʊ bɑks pliz/",
-    "grammar": {
-     "structure": "A polite request question: 'Could we get a to-go box, please?' — the correction of 'Can you pack me up?'",
-     "points": [
-      {
-       "label": "Correct object of packing",
-       "excerpt": "a to-go box",
-       "explanation": "The fix changes what gets packed: not 'me' but the food, via a box the diners request for themselves. 'Could we get' also shifts the frame from ordering the server to requesting an item."
+      "focus": "You",
+      "analysis": {
+        "translation": "你？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural echo question for confirming a surprising word, used the same way everywhere.",
+          "evidence": [
+            "Repeating a single word with rising intonation (\"You?\") asks the speaker to confirm or clarify.",
+            "It signals surprise or confusion without a full question like \"Did you say you?\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "echo question",
+            "chinese": "（疑惑地）重复对方的话",
+            "ipa": "/ˈɛkoʊ ˌkwɛstʃən/",
+            "originalMeaning": "A question that repeats part of what someone just said, with rising intonation, to show surprise or ask for confirmation. Here the server repeats \"you\" in confusion.",
+            "synonyms": [
+              "clarifying question",
+              "repeat question"
+            ],
+            "antonyms": [],
+            "examples": [
+              "\"I'm moving to Alaska.\" \"Alaska?\"",
+              "\"She paid how much?\""
+            ],
+            "historicalEvolution": "\"Echo question\" is a 20th-century grammatical term for this long-standing conversational move."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈju/",
+          "fastIpa": "/ˈju/",
+          "carefulSpeakerGuide": "YOU",
+          "fastSpeechFeatures": [
+            "\"You\": kept in its full form [ju] because it is stressed and questioned."
+          ],
+          "intonationAndChunking": "YOU ↗ — a single high rise showing disbelief; the whole word is the focus.",
+          "keyDifference": "Careful and fluent delivery are the same here: a stressed word cannot reduce; the meaning lives in the steep rising pitch."
+        },
+        "grammar": {
+          "structure": "One-word echo question: pronoun \"You\" with rising intonation.",
+          "points": [
+            {
+              "label": "Echo question",
+              "excerpt": "You?",
+              "explanation": "Intonation alone makes this a question; it repeats a word to challenge or confirm it instead of using word order or \"do.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a waiter at a restaurant table raising his eyebrows and pointing uncertainly at a seated diner, looking confused; warm restaurant lighting, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈju/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo inside a cozy American steakhouse, a server cat in an apron standing by a table where two cat diners are eating steak, warm restaurant lighting, medium shot, no text or logos."
-   },
-   "sourceText": "Can you pack me up?"
-  },
-  {
-   "id": "22",
-   "text": "You?",
-   "speaker": "服务员",
-   "ipa": "/ju/",
-   "image": "rednote/live-lep019/22.webp",
-   "sourcePanels": [
-    33
-   ],
-   "focus": "You",
-   "analysis": {
-    "translation": "你？（指打包你吗？）",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the server's one-word echo of disbelief: 'You?' repeats the wrong object from 'pack me up?' to expose the joke.",
-     "evidence": [
-      "Echo questions repeat the surprising word with rising intonation.",
-      "It invites the correction that comes next ('The food.')."
-     ]
-    },
-    "terms": [
-     {
-      "term": "you?",
-      "chinese": "你？",
-      "ipa": "/ju/",
-      "originalMeaning": "An echo question expressing surprise at the word 'you' in the previous sentence.",
-      "synonyms": [
-       "me?",
-       "him?"
+    {
+      "id": "23",
+      "text": "The food.",
+      "speaker": "黑白猫",
+      "ipa": "/ðə ˈfuːd/",
+      "image": "rednote/live-lep019/23.webp",
+      "sourcePanels": [
+        34
       ],
-      "antonyms": [
-       "yes",
-       "ok"
-      ],
-      "examples": [
-       "Can you pack me up? — You?",
-       "You want me to pack... you?"
-      ],
-      "historicalEvolution": "Echo questions are an ancient conversational device, alive in every language's comedy."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ju/",
-     "fastIpa": "/ju/",
-     "carefulSpeakerGuide": "YOU?",
-     "fastSpeechFeatures": [
-      "A steep rise — disbelief in one syllable."
-     ],
-     "intonationAndChunking": "You? ↗ — the joke exposed.",
-     "keyDifference": "Pitch alone carries it."
-    },
-    "naturalSpeechIpa": "/ju/",
-    "grammar": {
-     "structure": "An echo fragment: the single pronoun 'You?' questions the object of the previous sentence.",
-     "points": [
-      {
-       "label": "Echo question",
-       "excerpt": "You",
-       "explanation": "Repeating just the problematic word isolates the error — the smallest possible correction prompt."
+      "focus": "The food",
+      "analysis": {
+        "translation": "是饭菜。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a natural one-phrase clarification; \"The food\" names what is meant without repeating the whole request.",
+          "evidence": [
+            "A bare noun phrase is the normal short answer to an echo question.",
+            "\"The\" points to the food already on the table."
+          ]
+        },
+        "terms": [
+          {
+            "term": "the food (clarifying)",
+            "chinese": "是饭菜",
+            "ipa": "/ðə ˈfud/",
+            "originalMeaning": "A short noun phrase used to correct a misunderstanding by naming the intended thing. Here it clarifies that the box is for the leftovers, not a person.",
+            "synonyms": [
+              "I mean the food",
+              "the leftovers"
+            ],
+            "antonyms": [],
+            "examples": [
+              "\"You want me to wash it?\" \"The car, not the dog.\"",
+              "\"Which one?\" \"The blue one, on the left.\""
+            ],
+            "historicalEvolution": "\"Food\" is from Old English fōda; the clarifying fragment is ordinary conversational ellipsis."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ðə ˈfud/",
+          "fastIpa": "/ðə ˈfuːd/",
+          "carefulSpeakerGuide": "the FOOD",
+          "fastSpeechFeatures": [
+            "\"The\": weak form [ðə] before a consonant.",
+            "\"food\": lengthened slightly for emphasis, [ˈfuːd]."
+          ],
+          "intonationAndChunking": "the FOOD ↘ — a firm fall on FOOD, the corrective focus.",
+          "keyDifference": "There is little reduction; in fluent delivery \"food\" is drawn out for contrastive emphasis."
+        },
+        "grammar": {
+          "structure": "Elliptical noun phrase: determiner \"The\" + noun \"food\" (= \"I mean the food\").",
+          "points": [
+            {
+              "label": "Definite article for shared reference",
+              "excerpt": "The food",
+              "explanation": "\"The\" picks out the specific food both people can see; \"food\" alone would sound generic."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a diner pointing emphatically at the leftover steak on his plate while a confused waiter looks on; restaurant table with napkins and glasses, warm afternoon light, eye-level camera. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈfuːd/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo inside a cozy American steakhouse, a server cat in an apron standing by a table where two cat diners are eating steak, warm restaurant lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "23",
-   "text": "The food.",
-   "speaker": "黑白猫",
-   "ipa": "/ðə fud/",
-   "image": "rednote/live-lep019/23.webp",
-   "sourcePanels": [
-    34
-   ],
-   "focus": "The food",
-   "analysis": {
-    "translation": "是食物（要打包的是食物）。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the deadpan correction: two words replace the wrong object with the right one.",
-     "evidence": [
-      "Fragments can correct by substitution — no full sentence needed.",
-      "The flat delivery is the comedy."
-     ]
-    },
-    "terms": [
-     {
-      "term": "the food",
-      "chinese": "食物（才是要打包的）",
-      "ipa": "/ðə fud/",
-      "originalMeaning": "The correct object of the packing request, stated alone.",
-      "synonyms": [
-       "the leftovers",
-       "the steak"
+    {
+      "id": "24",
+      "text": "Shawn, I'm still working on that.",
+      "speaker": "黑白猫",
+      "ipa": "/ˈʃɑn əm ˈstɪl ˈwɝkɪn ɑn ˈðæʔ/",
+      "image": "rednote/live-lep019/24.webp",
+      "sourcePanels": [
+        37
       ],
-      "antonyms": [
-       "me",
-       "us"
-      ],
-      "examples": [
-       "Can you pack me up? — The food.",
-       "Not me — the food goes in the box."
-      ],
-      "historicalEvolution": "A substitution fragment: the noun phrase swaps into the broken sentence."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ðə fud/",
-     "fastIpa": "/ðə fud/",
-     "carefulSpeakerGuide": "The FOOD",
-     "fastSpeechFeatures": [
-      "Flat, corrective stress."
-     ],
-     "intonationAndChunking": "The food ↘ — object corrected.",
-     "keyDifference": "No reduction; deadpan is the point."
-    },
-    "naturalSpeechIpa": "/ðə fud/",
-    "grammar": {
-     "structure": "A noun-phrase fragment substituting the correct object into the broken request.",
-     "points": [
-      {
-       "label": "Substitution fragment",
-       "excerpt": "The food",
-       "explanation": "The fragment repairs 'pack me up' by replacing 'me' with 'the food' — grammar as a one-word patch."
+      "focus": "still working on that",
+      "analysis": {
+        "translation": "肖恩，我还没吃完呢。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — idiomatic American English; \"still working on that\" is the usual way to say you haven't finished your food.",
+          "evidence": [
+            "\"still working on that\" applies \"work on\" to eating, a distinctly American restaurant idiom.",
+            "\"that\" points to the plate, slightly more emphatic than \"it.\"",
+            "Addressing someone by name first (\"Shawn,\") adds a mild note of protest."
+          ]
+        },
+        "terms": [
+          {
+            "term": "be still working on (food)",
+            "chinese": "还在吃",
+            "ipa": "/bi ˈstɪl ˈwɝkɪŋ ɑn/",
+            "originalMeaning": "To be still eating a dish or drink; generally, to still be busy with something. Here the speaker protests that the food isn't finished.",
+            "synonyms": [
+              "still eating",
+              "not done yet"
+            ],
+            "antonyms": [
+              "be finished",
+              "be done"
+            ],
+            "examples": [
+              "Hold on, I'm still working on my fries.",
+              "\"Are you still working on that?\" the waitress asked, pointing at my salad."
+            ],
+            "historicalEvolution": "\"Work on\" meaning 'be busy with' is long established; its use for eating is a 20th-century American restaurant usage."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈʃɑn aɪm ˈstɪl ˈwɝkɪŋ ɑn ˈðæt/",
+          "fastIpa": "/ˈʃɑn əm ˈstɪl ˈwɝkɪn ɑn ˈðæʔ/",
+          "carefulSpeakerGuide": "SHAWN / i'm STILL WORK-ing on THAT",
+          "fastSpeechFeatures": [
+            "\"I'm\": reduces to [əm] after the pause.",
+            "\"working\": the ending softens to [ɪn].",
+            "\"that\": final /t/ becomes a glottal stop, [ˈðæʔ]."
+          ],
+          "intonationAndChunking": "SHAWN ↗ / I'm STILL working on THAT ↘ — a vocative rise, then a fall; the focus is STILL.",
+          "keyDifference": "Careful speech says \"I'm\" as [aɪm] and releases the final /t/; fluent speech reduces it to [əm] and glottalizes \"that.\""
+        },
+        "grammar": {
+          "structure": "Vocative \"Shawn,\" + main clause: subject + contracted \"am\" (\"I'm\") + adverb \"still\" + present participle \"working\" + prepositional phrase \"on that\".",
+          "points": [
+            {
+              "label": "Vocative",
+              "excerpt": "Shawn,",
+              "explanation": "The name, set off by a comma, addresses the friend directly and signals a protest."
+            },
+            {
+              "label": "Present progressive",
+              "excerpt": "I'm still working on that",
+              "explanation": "The progressive describes ongoing eating; \"that\" rather than \"it\" points emphatically at the plate."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a man at a restaurant table pulling his plate of steak closer and frowning at his friend across the table, a waiter holding a takeout box beside them; warm afternoon light, eye-level camera. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈʃɑn əm ˈstɪl ˈwɝkɪn ɑn ˈðæʔ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo inside a cozy American steakhouse, a server cat in an apron standing by a table where two cat diners are eating steak, warm restaurant lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "24",
-   "text": "Shawn, I'm still working on that.",
-   "speaker": "黑白猫",
-   "ipa": "/ʃɔn aɪm stɪl ˈwɚkɪŋ ɑn ðæt/",
-   "image": "rednote/live-lep019/24.webp",
-   "sourcePanels": [
-    37
-   ],
-   "focus": "still working on that",
-   "analysis": {
-    "translation": "Shawn，我那个还没吃完呢。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the first-person version of the episode's key phrase, used as a protest: the gray cat (Shawn) is packing up the black-and-white cat's steak while he is still eating it.",
-     "evidence": [
-      "'That' (not 'it') points at the specific steak being stolen.",
-      "The vocative 'Shawn' names the culprit before the complaint."
-     ]
-    },
-    "terms": [
-     {
-      "term": "still working on that",
-      "chinese": "那个我还没吃完",
-      "ipa": "/stɪl ˈwɚkɪŋ ɑn ðæt/",
-      "originalMeaning": "The first-person form of the episode's phrase, for your own plate.",
-      "synonyms": [
-       "still eating that",
-       "not done with that"
-      ],
-      "antonyms": [
-       "finished with that",
-       "done"
-      ],
-      "examples": [
-       "Shawn, I'm still working on that.",
-       "Don't clear that — I'm still working on it."
-      ],
-      "historicalEvolution": "Same meal-as-task metaphor as 'working on it'; 'that' aims it at a specific dish."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ʃɔn aɪm stɪl ˈwɚkɪŋ ɑn ðæt/",
-     "fastIpa": "/ʃɔn aɪm stɪl ˈwɚkɪŋ ɑn ðæt/",
-     "carefulSpeakerGuide": "SHAWN, / I'm STILL WORKing on THAT",
-     "fastSpeechFeatures": [
-      "Stress lands on the name and on 'that'."
-     ],
-     "intonationAndChunking": "Shawn, / I'm still working on that ↘ — hands off my steak.",
-     "keyDifference": "No reduction; outrage keeps every word clear."
-    },
-    "naturalSpeechIpa": "/ʃɔn aɪm stɪl ˈwɚkɪŋ ɑn ðæt/",
-    "grammar": {
-     "structure": "A protest statement with a vocative: 'Shawn, I'm still working on that'.",
-     "points": [
-      {
-       "label": "Vocative + complaint",
-       "excerpt": "Shawn, I'm still working on that",
-       "explanation": "Naming the person first ('Shawn,') turns information into accusation; the phrase then reuses the episode's polite formula as a shield for his own steak."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo inside a cozy American steakhouse, a server cat in an apron standing by a table where two cat diners are eating steak, warm restaurant lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "25",
-   "text": "He's finished.",
-   "speaker": "灰猫",
-   "ipa": "/hiz ˈfɪnɪʃt/",
-   "image": "rednote/live-lep019/25.webp",
-   "sourcePanels": [
-    38
-   ],
-   "focus": "He's finished",
-   "analysis": {
-    "translation": "他吃完了。（坏笑着替对方宣布）",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the callback joke: Shawn steals the black-and-white cat's line and applies it to him, falsely declaring him finished so the steak can be taken.",
-     "evidence": [
-      "Repeating the taught phrase in a wrong situation is the episode's closing gag.",
-      "The words are correct; the claim is not — he is still eating."
-     ]
-    },
-    "terms": [
-     {
-      "term": "he's finished",
-      "chinese": "他吃完了",
+    {
+      "id": "25",
+      "text": "He's finished.",
+      "speaker": "灰猫",
       "ipa": "/hiz ˈfɪnɪʃt/",
-      "originalMeaning": "He has completed his meal — here, said mischievously about someone who has not.",
-      "synonyms": [
-       "he's done",
-       "he's all finished"
+      "image": "rednote/live-lep019/25.webp",
+      "sourcePanels": [
+        38
       ],
-      "antonyms": [
-       "he's still working on it",
-       "not yet"
-      ],
-      "examples": [
-       "He's finished. (He is not — that's the joke.)",
-       "Shawn announces 'He's finished' while boxing the steak."
-      ],
-      "historicalEvolution": "Same phrase as the polite sequence, recycled for comedy."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/hiz ˈfɪnɪʃt/",
-     "fastIpa": "/hiz ˈfɪnɪʃt/",
-     "carefulSpeakerGuide": "He's FINished",
-     "fastSpeechFeatures": [
-      "A sly, too-quick delivery sells the lie."
-     ],
-     "intonationAndChunking": "He's finished ↘ — declared, not true.",
-     "keyDifference": "No reduction; the smirk is in the timing."
-    },
-    "naturalSpeechIpa": "/hiz ˈfɪnɪʃt/",
-    "grammar": {
-     "structure": "The same present-perfect statement, recycled as a callback.",
-     "points": [
-      {
-       "label": "Callback use",
-       "excerpt": "He's finished",
-       "explanation": "The humor is pragmatic: a true-form sentence used falsely. It also proves the learner has the phrase — Shawn deploys it fluently, just dishonestly."
+      "focus": "He's finished",
+      "analysis": {
+        "translation": "他吃完了。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; casual American speech uses \"He's done\" just as often.",
+          "evidence": [
+            "\"finished\" as an adjective means 'done eating' here.",
+            "\"He's\" is \"he is,\" a state, not \"he has.\"",
+            "\"He's done\" is the common American alternative."
+          ]
+        },
+        "terms": [
+          {
+            "term": "be finished",
+            "chinese": "吃完了；结束了",
+            "ipa": "/bi ˈfɪnɪʃt/",
+            "originalMeaning": "To have completed an activity, such as eating. Here the friend overrides the other diner, declaring the meal over.",
+            "synonyms": [
+              "be done",
+              "be through"
+            ],
+            "antonyms": [
+              "be still working on it"
+            ],
+            "examples": [
+              "I'm finished with this book; you can borrow it.",
+              "Is everyone finished? Let's clear the table."
+            ],
+            "historicalEvolution": "\"Finish\" comes from Old French finir, from Latin finire, 'to end'; adjectival \"be finished\" is long established."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈhiz ˈfɪnɪʃt/",
+          "fastIpa": "/hiz ˈfɪnɪʃt/",
+          "carefulSpeakerGuide": "he's FIN-ished",
+          "fastSpeechFeatures": [
+            "\"He's finished\": the /z/ links directly into /f/ with no pause.",
+            "\"finished\": final /t/ short and unreleased."
+          ],
+          "intonationAndChunking": "He's FINished ↘ — a firm fall on FINished, the focus.",
+          "keyDifference": "Careful speech stresses \"he's\"; fluent speech leaves it light so FIN- carries the weight."
+        },
+        "grammar": {
+          "structure": "Main clause: subject + contracted \"is\" (\"He's\") + adjective \"finished\".",
+          "points": [
+            {
+              "label": "Be + participial adjective",
+              "excerpt": "He's finished",
+              "explanation": "\"Finished\" describes a state; \"He has finished\" would focus on the completed action, while here \"he's\" means \"he is.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a smiling man at a restaurant table pointing at his friend's plate while telling a waiter something, the friend protesting with a fork raised; warm natural light, eye-level camera. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hiz ˈfɪnɪʃt/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo inside a cozy American steakhouse, a server cat in an apron standing by a table where two cat diners are eating steak, warm restaurant lighting, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "26",
-   "text": "You can take it, thank you.",
-   "speaker": "灰猫",
-   "ipa": "/ju kən teɪk ɪt θæŋk ju/",
-   "image": "rednote/live-lep019/26.webp",
-   "sourcePanels": [
-    39
-   ],
-   "focus": "You can take it",
-   "analysis": {
-    "translation": "你可以拿走了，谢谢。（替对方做主）",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — Shawn completes the theft by granting 'permission' over someone else's plate, parodying the polite sequence word for word.",
-     "evidence": [
-      "The formula is correct; the authority to use it is not his.",
-      "Callback repetition is how the episode drills the phrase."
-     ]
-    },
-    "terms": [
-     {
-      "term": "you can take it",
-      "chinese": "你可以拿走了",
-      "ipa": "/ju kən teɪk ɪt/",
-      "originalMeaning": "Granting permission to clear a plate — valid only from the plate's owner.",
-      "synonyms": [
-       "you can clear it",
-       "go ahead"
+    {
+      "id": "26",
+      "text": "You can take it, thank you.",
+      "speaker": "灰猫",
+      "ipa": "/jə kən ˈteɪkɪʔ ˈθæŋkjə/",
+      "image": "rednote/live-lep019/26.webp",
+      "sourcePanels": [
+        39
       ],
-      "antonyms": [
-       "leave it",
-       "not yet"
-      ],
-      "examples": [
-       "You can take it, thank you. (Only from the diner himself.)",
-       "She waved at her own plate: 'You can take it.'"
-      ],
-      "historicalEvolution": "The permission formula's force depends on who says it — the joke's whole point."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ju kən teɪk ɪt θæŋk ju/",
-     "fastIpa": "/ju kən teɪk ɪt θæŋk ju/",
-     "carefulSpeakerGuide": "You can TAKE it, / THANK you",
-     "fastSpeechFeatures": [
-      "A cheerful, thieving lilt."
-     ],
-     "intonationAndChunking": "You can take it, thank you ↘ — the heist completes.",
-     "keyDifference": "Fluent delivery lightens 'can', as in the genuine use."
-    },
-    "naturalSpeechIpa": "/ju kən teɪk ɪt θæŋk ju/",
-    "grammar": {
-     "structure": "The permission formula repeated as the closing callback.",
-     "points": [
-      {
-       "label": "Formula in the wrong mouth",
-       "excerpt": "You can take it, thank you",
-       "explanation": "Grammatically identical to the correct use; the episode ends by showing that politeness formulas belong to the person whose food it is."
+      "focus": "You can take it",
+      "analysis": {
+        "translation": "可以收走了，谢谢。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural and polite for telling a server to clear a plate; \"You can take this, thanks\" is an equally common American variant.",
+          "evidence": [
+            "\"can\" grants permission, the usual casual form.",
+            "\"thank you\" keeps it courteous.",
+            "Not regionally marked."
+          ]
+        },
+        "terms": [
+          {
+            "term": "you can take it",
+            "chinese": "可以拿走了",
+            "ipa": "/ju kən ˈteɪk ɪt/",
+            "originalMeaning": "A polite way to give someone permission to remove something. Here the friend tells the server to clear the plate.",
+            "synonyms": [
+              "go ahead and take it",
+              "it's all yours"
+            ],
+            "antonyms": [
+              "leave it"
+            ],
+            "examples": [
+              "I'm all done with the newspaper; you can take it.",
+              "If you need the extra chair, you can take it."
+            ],
+            "historicalEvolution": "\"Can\" for permission spread in the 19th century and now outnumbers \"may\" in everyday American speech."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ju ˈkæn ˈteɪk ɪt ˈθæŋk ju/",
+          "fastIpa": "/jə kən ˈteɪkɪʔ ˈθæŋkjə/",
+          "carefulSpeakerGuide": "you can TAKE it / THANK you",
+          "fastSpeechFeatures": [
+            "\"You can\": weak forms [jə kən].",
+            "\"take it\": linked, with a glottal stop for the final /t/, [ˈteɪkɪʔ].",
+            "\"thank you\": reduced to [ˈθæŋkjə]."
+          ],
+          "intonationAndChunking": "You can TAKE it ↘ / THANK you ↘ — two falls; the focus is TAKE.",
+          "keyDifference": "Careful speech uses full \"can\" [kæn] and a released /t/; fluent speech reduces \"can\" to [kən] and glottalizes the end of \"it.\""
+        },
+        "grammar": {
+          "structure": "Main clause: subject \"You\" + modal \"can\" + verb \"take\" + object \"it\"; politeness formula \"thank you\" after a comma.",
+          "points": [
+            {
+              "label": "Modal of permission",
+              "excerpt": "You can take it",
+              "explanation": "\"Can\" grants permission rather than stating ability; it is gentler than the bare imperative \"Take it.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a grinning man at a restaurant table waving a waiter toward his friend's plate while the friend reaches to stop him; warm afternoon light, eye-level camera. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jə kən ˈteɪkɪʔ ˈθæŋkjə/"
       }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo inside a cozy American steakhouse, a server cat in an apron standing by a table where two cat diners are eating steak, warm restaurant lighting, medium shot, no text or logos."
-   }
-  }
- ]
+    }
+  ]
 }

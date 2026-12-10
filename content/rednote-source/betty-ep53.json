@@ -13,7 +13,7 @@
       "id": "01",
       "text": "First I soaked the clothes in water, rubbed soap to make foam, washed each part carefully, rinsed away the bubbles, squeezed out the water, and hung them up to dry.",
       "speaker": "旁白",
-      "ipa": "/fɜrst aɪ soʊkt ðə kloʊz ɪn ˈwɔɾər rʌbd soʊp tə meɪk foʊm wɑʃt itʃ pɑrt ˈkɛrfəli rɪnst əˈweɪ ðə ˈbʌbəlz skwizd aʊt ðə ˈwɔɾər ən hʌŋ əm ʌp tə draɪ/",
+      "ipa": "/ˈfɝs taɪ ˈsoʊk ðə ˈkloʊz ɪn ˈwɔɾɚ | ˈrʌb ˈsoʊp tə ˈmeɪk ˈfoʊm | ˈwɑʃ ˈitʃ ˈpɑrt ˈkɛrfli | ˈrɪnstəˈweɪ ðə ˈbʌbl̩z | ˈskwizˈdaʊt ðə ˈwɔɾɚ | ən ˈhʌŋ əˈmʌp tə ˈdraɪ/",
       "image": "rednote/betty-ep53/01.webp",
       "sourcePanels": [
         1,
@@ -25,59 +25,83 @@
       ],
       "focus": "hung them up to dry",
       "analysis": {
-        "translation": "首先，我把衣服泡在水里，擦上肥皂搓出泡沫，仔细洗好每一处，冲掉泡沫，挤干水分，最后把它们挂起来晾干。",
+        "translation": "我先把衣服泡在水里，抹上肥皂搓出泡沫，每个地方都仔细洗了一遍，把泡沫冲干净，拧干水，然后挂起来晾干。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is the classic American how-to narration shape: one subject stated once, then a chain of parallel past-tense verbs carrying the process in order, with First opening the sequence and and closing it. Every household verb — soak, rub, rinse, squeeze out, hang up — is the exact word a native speaker uses for hand-washing clothes.",
+          "status": "not_american",
+          "explanation": "No — clear and mostly natural, but \"rubbed soap to make foam\" is a word-for-word calque; an American would say \"rubbed in some soap and worked up a lather,\" and laundry is usually \"rinsed out\" and \"wrung out.\" A natural version: \"First I soaked the clothes in water, rubbed in some soap and worked up a lather, washed each part carefully, rinsed out the suds, wrung them out, and hung them up to dry.\"",
           "evidence": [
-            "Parallel past-tense verb phrases under one shared subject are the standard recipe-and-process narration pattern.",
-            "The verbs are the fixed laundry set: you soak clothes, rinse out soap, squeeze or wring out water, and hang things up to dry."
+            "\"rubbed soap\" lacks an object or particle; Americans rub soap \"into\" fabric or \"rub in some soap.\"",
+            "\"to make foam\" sounds translated; with soap and washing, the idiom is \"work up a lather\" (or \"get it sudsy\").",
+            "\"rinsed away the bubbles\" is understandable, but for laundry \"rinsed out the soap\" or \"rinsed out the suds\" is the usual collocation.",
+            "\"squeezed out the water\" is acceptable; for cloth, \"wrung out\" is the specific verb.",
+            "\"soaked the clothes in water\" and \"hung them up to dry\" are fully natural.",
+            "A long series of past-tense verbs joined by commas and a final \"and\" is a natural narrative pattern."
           ]
         },
         "terms": [
           {
-            "term": "soak",
-            "chinese": "浸泡",
-            "ipa": "/soʊk/",
-            "originalMeaning": "To leave something sitting in liquid so the liquid can work on it — here, loosening dirt before scrubbing. The core sense is complete immersion over time, not a quick dip.",
+            "term": "hang something up to dry",
+            "chinese": "把……挂起来晾干",
+            "ipa": "/ˈhæŋ ˈsʌmθɪŋ ˈʌp tu ˈdraɪ/",
+            "originalMeaning": "To hang wet items, especially clothes or towels, on a line, rack or hanger so the air dries them; here, the last step of washing by hand.",
             "synonyms": [
-              "immerse",
-              "steep (for food and tea)"
+              "air-dry",
+              "hang out to dry",
+              "line-dry"
             ],
             "antonyms": [
-              "dry out",
-              "drain"
+              "put in the dryer",
+              "tumble-dry"
             ],
             "examples": [
-              "Soak the beans overnight before cooking.",
-              "He soaked his sore feet in warm water."
+              "Hang your swimsuit up to dry so it doesn't get musty.",
+              "I always hang my sweaters up to dry because the dryer shrinks them."
             ],
-            "historicalEvolution": "Old English socian, 'to soak, steep'; the word has kept its immersion sense for over a thousand years."
+            "historicalEvolution": "\"hang\" is Old English; \"hang up\" with an object is long-standing, and the past form for objects is \"hung\" (\"hanged\" is kept for executions)."
           },
           {
-            "term": "rinse",
-            "chinese": "冲洗；漂洗",
-            "ipa": "/rɪns/",
-            "originalMeaning": "To wash with clean water only, in order to remove soap or residue; rinse away adds the particle of removal — the bubbles are carried off, not just wetted.",
+            "term": "soak something in water",
+            "chinese": "把……泡在水里",
+            "ipa": "/ˈsoʊk ˈsʌmθɪŋ ɪn ˈwɔtər/",
+            "originalMeaning": "To leave something in liquid for a while so it gets thoroughly wet or loosens dirt; here, the first step of hand-washing.",
             "synonyms": [
-              "wash off",
-              "flush clean"
+              "steep",
+              "submerge",
+              "let it sit in water"
             ],
             "antonyms": [
-              "soap up",
-              "lather"
+              "dry out"
             ],
             "examples": [
-              "Rinse the shampoo out of your hair.",
-              "She rinsed the cup under the tap."
+              "Soak the beans in water overnight before you cook them.",
+              "She soaked the stained shirt in cold water for an hour."
             ],
-            "historicalEvolution": "From Old French rincier, from a Latin word for washing; rinse entered English as the final clean-water stage of washing and never left that job."
+            "historicalEvolution": "\"soak\" comes from Old English socian, related to \"suck\"; the sense of steeping something in liquid is long-established."
+          },
+          {
+            "term": "rinse away",
+            "chinese": "冲掉",
+            "ipa": "/ˈrɪns əˈweɪ/",
+            "originalMeaning": "To remove something, such as soap or dirt, by washing it off with clean water; here, getting rid of the soap bubbles. For laundry, \"rinse out\" is the more common particle.",
+            "synonyms": [
+              "rinse out",
+              "wash off",
+              "flush out"
+            ],
+            "antonyms": [
+              "lather up"
+            ],
+            "examples": [
+              "Rinse away the shampoo completely before you add conditioner.",
+              "The rain rinsed away the chalk drawings on the sidewalk."
+            ],
+            "historicalEvolution": "\"rinse\" comes from Old French rincer, of uncertain earlier origin; it is recorded in English from the 14th century."
           },
           {
             "term": "squeeze out",
-            "chinese": "挤出；拧出（水）",
-            "ipa": "/skwiz aʊt/",
-            "originalMeaning": "To press something so liquid comes out of it; with laundry it overlaps wring out, pressing and twisting water from fabric by hand.",
+            "chinese": "挤出；拧干",
+            "ipa": "/ˈskwiz ˈaʊt/",
+            "originalMeaning": "To force liquid out of something by pressing it hard; here, pressing water out of the wet clothes. For cloth, \"wring out\" is the more specific verb.",
             "synonyms": [
               "wring out",
               "press out"
@@ -88,68 +112,63 @@
             ],
             "examples": [
               "Squeeze out the sponge before you wipe the counter.",
-              "He squeezed the water out of his wet socks."
+              "She squeezed out the last bit of toothpaste from the tube."
             ],
-            "historicalEvolution": "Squeeze is an expressive variant of squise/press words from the 16th century; the out particle adds the 'extract completely' sense typical of phrasal verbs."
-          },
-          {
-            "term": "hang up",
-            "chinese": "挂起来",
-            "ipa": "/hæŋ ʌp/",
-            "originalMeaning": "To suspend something from a hook, line, or rack so it hangs freely; with laundry, hang up to dry is the fixed closing step. (The same phrasal verb also means ending a phone call — context decides.)",
-            "synonyms": [
-              "hang out (laundry, regionally)",
-              "put up to dry"
-            ],
-            "antonyms": [
-              "take down"
-            ],
-            "examples": [
-              "Hang the towels up so they don't sour.",
-              "She hung the shirts up on the balcony rail."
-            ],
-            "historicalEvolution": "Hang is Old English hangian; hung is the everyday past for objects, while hanged survives only for executions — a distinction this sentence quietly obeys."
+            "historicalEvolution": "\"squeeze\" appears in the 16th century, probably an altered form of earlier \"squise\"; its precise origin is uncertain."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/fɜrst aɪ soʊkt ðə kloʊðz ɪn ˈwɔtər rʌbd soʊp tə meɪk foʊm wɑʃt itʃ pɑrt ˈkɛrfəli rɪnst əˈweɪ ðə ˈbʌbəlz skwizd aʊt ðə ˈwɔtər ənd hʌŋ ðɛm ʌp tə draɪ/",
-          "fastIpa": "/fɜrst aɪ soʊkt ðə kloʊz ɪn ˈwɔɾər rʌbd soʊp tə meɪk foʊm wɑʃt itʃ pɑrt ˈkɛrfəli rɪnst əˈweɪ ðə ˈbʌbəlz skwizd aʊt ðə ˈwɔɾər ən hʌŋ əm ʌp tə draɪ/",
-          "carefulSpeakerGuide": "FIRST I SOAKED the CLOTHES in WA-ter / RUBBED SOAP to make FOAM / WASHED each part CARE-ful-ly / RINSED a-WAY the BUB-bles / SQUEEZED OUT the WA-ter / and HUNG them UP to DRY",
+          "slowIpa": "/ˈfɝst aɪ ˈsoʊkt ðə ˈkloʊðz ɪn ˈwɔtər | ˈrʌbd ˈsoʊp tu ˈmeɪk ˈfoʊm | ˈwɑʃt ˈitʃ ˈpɑrt ˈkɛrfəli | ˈrɪnst əˈweɪ ðə ˈbʌbəlz | ˈskwizd ˈaʊt ðə ˈwɔtər | ænd ˈhʌŋ ðɛm ˈʌp tu ˈdraɪ/",
+          "fastIpa": "/ˈfɝs taɪ ˈsoʊk ðə ˈkloʊz ɪn ˈwɔɾɚ | ˈrʌb ˈsoʊp tə ˈmeɪk ˈfoʊm | ˈwɑʃ ˈitʃ ˈpɑrt ˈkɛrfli | ˈrɪnstəˈweɪ ðə ˈbʌbl̩z | ˈskwizˈdaʊt ðə ˈwɔɾɚ | ən ˈhʌŋ əˈmʌp tə ˈdraɪ/",
+          "carefulSpeakerGuide": "FIRST I SOAKED the CLOTHES in WA-ter / RUBBED SOAP to make FOAM / WASHED EACH PART CARE-ful-ly / RINSED a-WAY the BUB-bles / SQUEEZED OUT the WA-ter / and HUNG them UP to DRY",
           "fastSpeechFeatures": [
-            "Water takes the American flap: /ˈwɔɾər/ in both its appearances in the fluent run.",
-            "Clothes compresses to /kloʊz/ and them to /əm/ — the small words give way so the six action verbs can carry the rhythm.",
-            "And before the last verb reduces to /ən/, the standard signal that the list is closing."
+            "\"First I\": the /t/ moves onto the next word, /ˈfɝs taɪ/.",
+            "\"soaked the\", \"rubbed soap\", \"washed each\": the past-tense /t/ or /d/ is barely released or lost before the next consonant.",
+            "\"clothes\": usually /kloʊz/, with the /ð/ dropped.",
+            "\"water\": the /t/ flaps and the ending is r-colored, /ˈwɔɾɚ/.",
+            "\"squeezed out\": the /d/ links to the vowel, /ˈskwizˈdaʊt/.",
+            "\"hung them up\": \"them\" weakens to /əm/ and links, /ˈhʌŋ əˈmʌp/."
           ],
-          "intonationAndChunking": "FIRST I SOAKED the clothes in water / RUBBED soap to make foam / WASHED each part carefully / RINSED away the bubbles / SQUEEZED out the water / and HUNG them up to DRY ↘ — six even groups, one per stage, the final fall on dry.",
-          "keyDifference": "Careful speech articulates every link in the chain; fluent speech keeps the six verbs crisp and lets the connectors — the, and, them — melt between them."
+          "intonationAndChunking": "FIRST ↗ / I soaked the CLOTHES in WATER ↗ / rubbed SOAP to make FOAM ↗ / washed each part CAREfully ↗ / rinsed away the BUBBLES ↗ / squeezed out the WATER ↗ / and HUNG them up to DRY ↘ — each step rises to show the list continues; the final fall on \"dry\" closes it.",
+          "keyDifference": "Carefully, every past-tense ending is audible and each step is its own chunk; fluently the endings blur (\"soak' the,\" \"rub' soap\"), \"clothes\" becomes \"close,\" and \"hung them up\" becomes \"hung-uh-mup.\""
         },
-        "naturalSpeechIpa": "/fɜrst aɪ soʊkt ðə kloʊz ɪn ˈwɔɾər rʌbd soʊp tə meɪk foʊm wɑʃt itʃ pɑrt ˈkɛrfəli rɪnst əˈweɪ ðə ˈbʌbəlz skwizd aʊt ðə ˈwɔɾər ən hʌŋ əm ʌp tə draɪ/",
         "grammar": {
-          "structure": "One independent clause: sequence marker First + subject I (stated once) + six coordinated past-tense verb phrases sharing that subject — soaked, rubbed, washed, rinsed, squeezed, hung — joined by commas with and before the last, two of them carrying infinitive purpose phrases (to make foam, to dry).",
+          "structure": "Sequence adverb (First) + one main clause with subject (I) and six coordinated past-tense predicates: soaked the clothes in water / rubbed soap to make foam / washed each part carefully / rinsed away the bubbles / squeezed out the water / and hung them up to dry.",
           "points": [
             {
-              "label": "Shared subject across coordinated verb phrases",
-              "excerpt": "soaked the clothes in water, rubbed soap to make foam",
-              "explanation": "The subject I is spoken once and governs all six verbs; English coordination lets the later verb phrases inherit it. The commas are not sentence boundaries — the whole chain is a single clause narrating a single job."
+              "label": "Coordinated verb phrases sharing one subject",
+              "excerpt": "and hung them up to dry",
+              "explanation": "\"I\" is stated once and shared by all six verbs; commas separate the steps and \"and\" comes only before the last, which marks the end of the list."
+            },
+            {
+              "label": "Sequence adverb",
+              "excerpt": "First",
+              "explanation": "Places the whole list as an ordered procedure; the simple past verbs then follow in chronological order without needing \"then\" each time."
             },
             {
               "label": "Infinitive of purpose",
               "excerpt": "to make foam",
-              "explanation": "To make foam states why the soap is rubbed on: an infinitive purpose phrase attached to its verb. The closing to dry does the same job for hung them up — purpose phrases bookend the process."
+              "explanation": "The \"to\" infinitive gives the reason for rubbing the soap; \"in order to\" is implied."
             },
             {
-              "label": "Separable phrasal verb with pronoun object",
-              "excerpt": "squeezed out the water",
-              "explanation": "Squeeze out is a separable phrasal verb: the particle out can sit after the object (squeeze the water out). With the pronoun in the last phrase the split is compulsory — hung them up, never hung up them."
+              "label": "Phrasal verb + object",
+              "excerpt": "rinsed away the bubbles",
+              "explanation": "With a noun object, the particle can come before it (\"rinsed away the bubbles\") or after it (\"rinsed the bubbles away\")."
             },
             {
-              "label": "Irregular past in a parallel chain",
-              "excerpt": "and hung them up to dry",
-              "explanation": "Hung is the irregular past of hang used for objects; the final and + verb phrase is the conventional closer of an English list, and to dry states the purpose of the hanging."
+              "label": "Pronoun object between verb and particle",
+              "excerpt": "hung them up",
+              "explanation": "With a pronoun object, the particle must follow it: \"hung them up,\" never \"hung up them.\""
+            },
+            {
+              "label": "Infinitive of result",
+              "excerpt": "to dry",
+              "explanation": "Describes what happens after hanging (so that they can dry); it is a fixed pattern with \"hang ... up to dry.\""
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph shot from above a laundry basin, freshly hand-washed clothes being hung on a wooden drying rack beside a bright window, wet fabric dripping, a basin of soapy water nearby, soft daylight, no text, no captions, no logos, no watermarks, not an illustration, not a 3D render."
+        "imagePrompt": "Photorealistic 16:9 photo, medium shot of a young woman in a sunny laundry room wringing water out of a wet shirt over a basin of soapy water, a bar of soap and foam on the sink edge, a clothesline with freshly hung clothes behind her, soft natural window light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈfɝs taɪ ˈsoʊk ðə ˈkloʊz ɪn ˈwɔɾɚ | ˈrʌb ˈsoʊp tə ˈmeɪk ˈfoʊm | ˈwɑʃ ˈitʃ ˈpɑrt ˈkɛrfli | ˈrɪnstəˈweɪ ðə ˈbʌbl̩z | ˈskwizˈdaʊt ðə ˈwɔɾɚ | ən ˈhʌŋ əˈmʌp tə ˈdraɪ/"
       }
     }
   ]

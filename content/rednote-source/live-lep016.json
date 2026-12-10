@@ -13,73 +13,77 @@
       "id": "01",
       "text": "What's the purpose of your visit?",
       "speaker": "官员",
-      "ipa": "/wʌts ðə ˈpɚpəs əv jɚ ˈvɪzɪt/",
+      "ipa": "/wʌts ðə ˈpɝpəsəv jɚ ˈvɪzɪt/",
       "image": "rednote/live-lep016/01.webp",
       "sourcePanels": [
         2
       ],
       "focus": "purpose of your visit",
       "analysis": {
-        "translation": "你这次来（美国）的目的是什么？",
+        "translation": "您此行的目的是什么？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is the standard opening question of US Customs and Border Protection officers, word for word; every visitor to the United States should expect it.",
+          "status": "shared",
+          "explanation": "Yes — this is the standard, slightly formal question U.S. border officers actually ask, and it is used the same way at borders throughout the English-speaking world.",
           "evidence": [
-            "The question asks for a category: tourism, business, study, transit.",
-            "Its formal phrasing is official, not conversational — the officer is working from a script."
+            "\"the purpose of your visit\" is the fixed officialese collocation; in casual conversation an American would ask \"What brings you here?\" or \"Are you here for work or fun?\"",
+            "The contraction \"What's\" keeps the formal noun phrase from sounding stiff, which is typical of spoken officialese."
           ]
         },
         "terms": [
           {
-            "term": "purpose of your visit",
-            "chinese": "来访目的",
-            "ipa": "/ˈpɚpəs əv jɔr ˈvɪzɪt/",
-            "originalMeaning": "The official reason for a trip. At the border it must match a visa category — hers is tourism.",
+            "term": "purpose of one's visit",
+            "chinese": "来访目的；此行目的",
+            "ipa": "/ˈpɝpəs əv wʌnz ˈvɪzɪt/",
+            "originalMeaning": "The reason someone has come to a place, phrased in the formal register of immigration, security desks and visitor forms; here it opens the standard entry interview.",
             "synonyms": [
               "reason for your trip",
-              "purpose of your trip"
+              "reason for coming",
+              "what brings you here"
             ],
-            "antonyms": [
-              "no purpose",
-              "just wandering"
-            ],
+            "antonyms": [],
             "examples": [
-              "What's the purpose of your visit? — Business.",
-              "State the purpose of your visit on the form."
+              "The front desk asked me to write the purpose of my visit on the sign-in sheet.",
+              "On the visa form, she listed the purpose of her visit as a medical conference."
             ],
-            "historicalEvolution": "'Purpose' comes from Latin proponere via French, 'to put forward'; the border formula is a 20th-century administrative standard."
+            "historicalEvolution": "Purpose comes through Anglo-French from Old French porpos, \"aim, intention\"; visit is from Latin visitare, \"to go to see.\" The combined phrase became a standard formula of passport and visa procedures in the twentieth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wʌts ðə ˈpɚpəs əv jɔr ˈvɪzɪt/",
-          "fastIpa": "/wʌts ðə ˈpɚpəs əv jɚ ˈvɪzɪt/",
-          "carefulSpeakerGuide": "WHAT'S the PUR-pose of your VIS-it?",
+          "slowIpa": "/wʌts ðə ˈpɝpəs əv jʊr ˈvɪzɪt/",
+          "fastIpa": "/wʌts ðə ˈpɝpəsəv jɚ ˈvɪzɪt/",
+          "carefulSpeakerGuide": "WHAT'S the PUR-pose / of your VIS-it?",
           "fastSpeechFeatures": [
-            "'your' weakens to /jɚ/.",
-            "An even, official rise on 'visit' — a question that expects a short answer."
+            "\"purpose of\": the final [s] links straight into the weak form of \"of,\" giving [ˈpɝpəsəv].",
+            "\"your\" weakens to [jɚ] because it is unstressed.",
+            "\"purpose\" has a reduced second syllable, [pəs], never a full \"pose.\""
           ],
-          "intonationAndChunking": "What's the purpose / of your VISIT? ↗ — the border interview opens.",
-          "keyDifference": "Fluent delivery weakens 'your'; careful delivery restores it, but the official evenness stays."
+          "intonationAndChunking": "What's the PURpose of your VISit? ↘ — one thought group with a falling wh-question tune; the focus lands on \"visit.\"",
+          "keyDifference": "Careful speech separates \"purpose / of / your\"; at the booth it runs together as \"PUR-puh-suh-vyer VIZ-it.\""
         },
-        "naturalSpeechIpa": "/wʌts ðə ˈpɚpəs əv jɚ ˈvɪzɪt/",
         "grammar": {
-          "structure": "A wh-question: contracted 'What's' (= What is) + subject 'the purpose of your visit'.",
+          "structure": "Wh-question: wh-word \"What\" + contracted \"is\" + subject noun phrase \"the purpose of your visit.\"",
           "points": [
             {
-              "label": "Official question frame",
-              "excerpt": "What's the purpose of your visit",
-              "explanation": "The formula asks for the trip's category, not a story; the correct response is a category word, which is exactly what she gives next."
+              "label": "Wh-question with contracted be",
+              "excerpt": "What's",
+              "explanation": "\"What's\" = \"What is\"; \"what\" asks for the complement, and the contraction is normal even in official speech."
+            },
+            {
+              "label": "Of-phrase postmodifier",
+              "excerpt": "the purpose of your visit",
+              "explanation": "\"of your visit\" tells whose purpose; English uses \"the purpose of X\" rather than \"your visit's purpose\" for an abstract noun like this."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a US customs officer behind a glass booth at an airport holding a traveler's passport and asking the first entry question, daylight through terminal windows, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot at a JFK airport immigration booth: a uniformed U.S. customs officer behind the glass looks up from a passport and asks a question of a young Asian woman traveler with a rolling suitcase standing at the counter; cool fluorescent hall lighting, eye-level camera from slightly behind her shoulder. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wʌts ðə ˈpɝpəsəv jɚ ˈvɪzɪt/"
       }
     },
     {
       "id": "02",
       "text": "Vacation.",
       "speaker": "旅客",
-      "ipa": "/veɪˈkeɪʃən/",
+      "ipa": "/vəˈkeɪʃn̩/",
       "image": "rednote/live-lep016/02.webp",
       "sourcePanels": [
         3
@@ -89,405 +93,458 @@
         "translation": "度假。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — the one-word category answer is exactly what a US officer wants, and 'vacation' (not British 'holiday') is the American category word.",
+          "explanation": "Yes — a natural one-word answer, and \"vacation\" for a leisure trip is the characteristically American word.",
           "evidence": [
-            "Short answers keep the interview moving and match the form's checkboxes.",
-            "US officers hear 'Vacation' thousands of times a day."
+            "Americans say \"vacation\" where British and Australian speakers usually say \"holiday.\"",
+            "A bare noun is the normal clipped reply at a border; the full form would be \"I'm here on vacation.\""
           ]
         },
         "terms": [
           {
             "term": "vacation",
-            "chinese": "度假；假期",
+            "chinese": "度假；休假",
             "ipa": "/veɪˈkeɪʃən/",
-            "originalMeaning": "A trip taken for pleasure, and the category name for it at the border. She declares tourism in one word.",
+            "originalMeaning": "Time off from work or school spent resting or traveling for pleasure; here it states that the trip is tourism, not business.",
             "synonyms": [
-              "holiday (British)",
-              "a pleasure trip",
-              "time off"
+              "holiday",
+              "trip",
+              "getaway"
             ],
             "antonyms": [
-              "business",
-              "work trip"
+              "business trip",
+              "work"
             ],
             "examples": [
-              "We're on vacation this week.",
-              "Vacation, not business."
+              "We're taking a week of vacation in August to drive up the coast.",
+              "He hasn't had a real vacation in three years."
             ],
-            "historicalEvolution": "From Latin vacatio, 'freedom from work'; the American preference for 'vacation' over 'holiday' for leisure travel is a 19th-century divergence."
+            "historicalEvolution": "From Latin vacatio, \"freedom, exemption,\" via Old French; in English it first meant release from duties, and the sense of a leisure trip became the usual American meaning by the nineteenth century."
           }
         ],
         "pronunciation": {
           "slowIpa": "/veɪˈkeɪʃən/",
-          "fastIpa": "/veɪˈkeɪʃən/",
-          "carefulSpeakerGuide": "va-CA-tion",
+          "fastIpa": "/vəˈkeɪʃn̩/",
+          "carefulSpeakerGuide": "vay-CAY-shun.",
           "fastSpeechFeatures": [
-            "Stress on the middle syllable '-ca-'.",
-            "A clean, confident fall — no hedging."
+            "The unstressed first syllable often weakens from [veɪ] to [və].",
+            "\"-tion\" ends in a syllabic [n̩], with no clear vowel: [ʃn̩]."
           ],
-          "intonationAndChunking": "Va-CA-tion ↘ — the category, stated and done.",
-          "keyDifference": "Careful and fluent forms are identical; confidence is the delivery."
+          "intonationAndChunking": "vaCAtion. ↘ — a single falling word; the answer itself is the focus.",
+          "keyDifference": "Carefully it is \"vay-CAY-shun\"; in a quick reply it sounds like \"vuh-CAY-shn.\""
         },
-        "naturalSpeechIpa": "/veɪˈkeɪʃən/",
         "grammar": {
-          "structure": "A one-word elliptical answer: the noun 'Vacation' stands in for '(I'm here on) vacation'.",
+          "structure": "Verbless fragment answer standing for \"I'm here on vacation.\"",
           "points": [
             {
-              "label": "Category answer",
+              "label": "Ellipsis (fragment answer)",
               "excerpt": "Vacation",
-              "explanation": "The officer asked for a purpose category; a bare category noun is a complete answer because the question supplies the whole frame."
+              "explanation": "Only the new information is said; the subject, verb and preposition (\"I'm here on\") are recoverable from the officer's question, so repeating them would sound stiff."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a traveler at an airport customs booth answering the officer's first question with a relaxed smile, passport in hand, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 close medium shot at an airport immigration counter: a relaxed young woman in casual travel clothes, a sun hat clipped to her backpack, answers a customs officer with a brief smile while holding her passport; officer's shoulder in soft focus in the foreground, bright even terminal light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/vəˈkeɪʃn̩/"
       }
     },
     {
       "id": "03",
       "text": "I'm here for a week.",
       "speaker": "旅客",
-      "ipa": "/aɪm hɪr fɚ ə wik/",
+      "ipa": "/aɪm ˈhɪr fɚrə ˈwik/",
       "image": "rednote/live-lep016/03.webp",
       "sourcePanels": [
         4
       ],
       "focus": "for a week",
       "analysis": {
-        "translation": "我（在这儿）待一周。",
+        "translation": "我待一个星期。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — the standard short statement of stay length, giving the officer the second fact he needs: duration.",
+          "explanation": "Yes — the most natural way anywhere in English to give the length of a stay at a border.",
           "evidence": [
-            "'I'm here for...' is the traveler's all-purpose frame for purpose and length.",
-            "A week is concrete and matches her bookings."
+            "\"I'm here for\" + a length of time is the standard way to state a stay; \"I will stay one week\" would sound translated.",
+            "\"a week\" with the article is the idiomatic choice over \"one week\" unless the number is being stressed."
           ]
         },
         "terms": [
           {
-            "term": "for a week",
-            "chinese": "（待）一周",
-            "ipa": "/fɔr ə wik/",
-            "originalMeaning": "For a duration of one week. 'For + time period' after a stay verb measures how long the stay lasts.",
+            "term": "be here for (a length of time)",
+            "chinese": "在这里待（多久）",
+            "ipa": "/bi ˈhɪr fɔr/",
+            "originalMeaning": "To be visiting a place for a stated period; here it tells the officer how long the trip will last.",
             "synonyms": [
-              "for seven days",
-              "a week long"
+              "stay for",
+              "be in town for",
+              "be visiting for"
             ],
-            "antonyms": [],
+            "antonyms": [
+              "live here",
+              "be here for good"
+            ],
             "examples": [
-              "I'm here for a week.",
-              "She's staying for a month."
+              "My parents are here for ten days, so I took some time off.",
+              "Are you here for the whole summer or just a few weeks?"
             ],
-            "historicalEvolution": "'For' measuring duration is an Old English pattern; pairing it with 'week' is the default stay-length report."
+            "historicalEvolution": "An ordinary combination of be, here and durational for, all native English words in use since Old and Middle English; it is not a fixed idiom with a separate history."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm hɪr fɔr ə wik/",
-          "fastIpa": "/aɪm hɪr fɚ ə wik/",
-          "carefulSpeakerGuide": "I'm HERE for a WEEK",
+          "slowIpa": "/aɪm ˈhɪr fɔr ə ˈwik/",
+          "fastIpa": "/aɪm ˈhɪr fɚrə ˈwik/",
+          "carefulSpeakerGuide": "I'm HERE / for a WEEK.",
           "fastSpeechFeatures": [
-            "'for' weakens to /fɚ/.",
-            "Stress lands on 'here' and 'week', the place and the length."
+            "\"for a\": \"for\" weakens to [fɚ] and its r links into \"a,\" giving [fɚrə].",
+            "\"I'm\" stays contracted [aɪm]; the full \"I am\" would sound emphatic."
           ],
-          "intonationAndChunking": "I'm here / for a WEEK ↘ — duration delivered as a plain fact.",
-          "keyDifference": "Fluent delivery weakens 'for'; careful delivery restores it."
+          "intonationAndChunking": "I'm here for a WEEK. ↘ — one thought group; the information focus is \"week.\"",
+          "keyDifference": "Careful speech gives \"for\" a full vowel; fluent speech blends \"for a\" into \"fer-uh.\""
         },
-        "naturalSpeechIpa": "/aɪm hɪr fɚ ə wik/",
         "grammar": {
-          "structure": "One clause: subject 'I' + ''m' + place adverb 'here' + duration phrase 'for a week'.",
+          "structure": "Main clause: subject \"I\" + \"'m\" + locative \"here\" + duration phrase \"for a week.\"",
           "points": [
             {
-              "label": "Duration 'for'",
+              "label": "For + duration",
               "excerpt": "for a week",
-              "explanation": "'For + period' measures the stay's length; contrast 'since a week ago' (a starting point) — learners often confuse the two."
+              "explanation": "\"for\" marks how long a state lasts; the present \"I'm here\" covers the whole planned stay, so no future \"will\" is needed."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a traveler at a customs booth holding up the fingers of one hand to show a one-week stay, officer listening, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman at a JFK immigration counter holding up one hand while answering a seated customs officer, her carry-on suitcase beside her; queue of travelers blurred behind, neutral fluorescent light, eye-level camera. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪm ˈhɪr fɚrə ˈwik/"
       }
     },
     {
       "id": "04",
       "text": "Where are you staying?",
       "speaker": "官员",
-      "ipa": "/wɛr ɚ jə ˈsteɪɪŋ/",
+      "ipa": "/ˈwɛrɚ jə ˈsteɪɪŋ/",
       "image": "rednote/live-lep016/04.webp",
       "sourcePanels": [
         7
       ],
       "focus": "staying",
       "analysis": {
-        "translation": "你住在哪里？",
+        "translation": "你住在哪儿？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the officer's second standard question. Note 'staying', not 'living': entry interviews ask about temporary lodging, and the distinction matters.",
+          "status": "shared",
+          "explanation": "Yes — the standard question for where a visitor is lodging, natural in every variety of English.",
           "evidence": [
-            "The question expects a hotel or a host's address.",
-            "It is the question that sets up the scene's complication."
+            "The progressive \"are you staying\" asks about temporary lodging; \"Where do you live?\" would ask about a permanent home.",
+            "\"stay\" is the everyday verb for sleeping somewhere as a guest or hotel customer."
           ]
         },
         "terms": [
           {
-            "term": "stay",
-            "chinese": "住；停留（临时）",
+            "term": "stay (somewhere)",
+            "chinese": "暂住；下榻",
             "ipa": "/steɪ/",
-            "originalMeaning": "To lodge temporarily. Travelers 'stay' at hotels and friends' homes; residents 'live' somewhere. The officer asks about the temporary arrangement.",
+            "originalMeaning": "To live somewhere temporarily as a visitor or guest; here it asks where the traveler will sleep during her trip.",
             "synonyms": [
-              "be staying",
-              "be lodged",
-              "put up (informal)"
+              "lodge",
+              "be put up",
+              "be based"
             ],
             "antonyms": [
-              "live",
-              "reside (permanent)"
+              "live (permanently)",
+              "reside"
             ],
             "examples": [
-              "Where are you staying in Tokyo?",
-              "I'm staying at a hotel."
+              "We stayed at a little inn near the lake.",
+              "Where are your cousins staying while they're in town?"
             ],
-            "historicalEvolution": "From Latin stare, 'to stand'; the temporary-lodging sense is the travel industry's standard use."
+            "historicalEvolution": "From Anglo-French estaier, ultimately from Latin stare, \"to stand\"; the sense of lodging temporarily somewhere developed in early modern English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wɛr ɑr jə ˈsteɪɪŋ/",
-          "fastIpa": "/wɛr ɚ jə ˈsteɪɪŋ/",
-          "carefulSpeakerGuide": "WHERE are you STAY-ing?",
+          "slowIpa": "/ˈwɛr ɑr ju ˈsteɪɪŋ/",
+          "fastIpa": "/ˈwɛrɚ jə ˈsteɪɪŋ/",
+          "carefulSpeakerGuide": "WHERE are you / STAY-ing?",
           "fastSpeechFeatures": [
-            "'are' reduces to /ɚ/.",
-            "The question rises evenly on 'staying'."
+            "\"Where are\": \"are\" reduces to [ɚ] and links to \"where,\" giving [ˈwɛrɚ].",
+            "\"you\" weakens to [jə]."
           ],
-          "intonationAndChunking": "Where are you STAYING? ↗ — the second checkpoint question.",
-          "keyDifference": "Fluent delivery weakens 'are'; careful delivery restores it."
+          "intonationAndChunking": "Where are you STAYing? ↘ — falling wh-question; the focus is \"staying.\"",
+          "keyDifference": "Careful: \"WHERE ARE YOU STAY-ing\"; fluent: \"WHERE-er-yuh STAY-ing.\""
         },
-        "naturalSpeechIpa": "/wɛr ɚ jə ˈsteɪɪŋ/",
         "grammar": {
-          "structure": "A wh-question in the present continuous: 'Where' + 'are you' + 'staying'.",
+          "structure": "Wh-question: \"Where\" + auxiliary \"are\" + subject \"you\" + present participle \"staying.\"",
           "points": [
             {
-              "label": "Continuous for temporary lodging",
+              "label": "Present progressive for a temporary situation",
               "excerpt": "are you staying",
-              "explanation": "The present continuous marks the lodging as a temporary arrangement for this trip — the grammar itself separates 'staying' from 'living'."
+              "explanation": "The progressive frames the lodging as temporary and already arranged; the simple present \"Where do you stay?\" would sound like a habit."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a customs officer looking up from a passport to ask a traveler where she will be staying, airport booth, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 over-the-shoulder shot from behind a U.S. customs officer in his booth, looking at a young woman traveler across the counter as he asks her a follow-up question, her passport open on the counter; airport arrivals hall, cool overhead lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwɛrɚ jə ˈsteɪɪŋ/"
       }
     },
     {
       "id": "05",
       "text": "At a hotel in Manhattan.",
       "speaker": "旅客",
-      "ipa": "/ətə hoʊˈtɛl ɪn mænˈhætən/",
+      "ipa": "/æɾə hoʊˈtɛl ɪn mænˈhæʔn̩/",
       "image": "rednote/live-lep016/05.webp",
       "sourcePanels": [
         9
       ],
       "focus": "At a hotel",
       "analysis": {
-        "translation": "住在曼哈顿的一家酒店。",
+        "translation": "住曼哈顿的一家酒店。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a place-phrase answer is all the question needs, and 'at a hotel' is the standard lodging formula; Manhattan is the default visitor answer in New York.",
+          "status": "shared",
+          "explanation": "Yes — a natural clipped answer; the wording is neutral English and only the place name is American.",
           "evidence": [
-            "The fragment mirrors the question's frame exactly.",
-            "Naming the borough gives the officer a checkable location."
+            "\"At a hotel\" uses \"at\" for an establishment where you lodge, the normal choice after \"staying.\"",
+            "\"in Manhattan\" uses \"in\" for a district; the fragment answers only the \"where.\""
           ]
         },
         "terms": [
           {
-            "term": "at a hotel",
+            "term": "stay at a hotel",
             "chinese": "住酒店",
-            "ipa": "/ət ə hoʊˈtɛl/",
-            "originalMeaning": "The lodging formula: 'at + establishment' for where one is staying. She names the type and the district in five words.",
+            "ipa": "/ˈsteɪ æt ə hoʊˈtɛl/",
+            "originalMeaning": "To lodge in a hotel as a paying guest; here the fragment \"At a hotel\" answers \"Where are you staying?\"",
             "synonyms": [
-              "in a hotel (also used)",
-              "at a place in Manhattan"
+              "put up at a hotel",
+              "book into a hotel",
+              "check into a hotel"
             ],
             "antonyms": [
-              "with a friend",
-              "at an Airbnb"
+              "stay with friends",
+              "stay at home"
             ],
             "examples": [
-              "We're staying at a hotel near the park.",
-              "He's at a hotel in Queens."
+              "We're staying at a hotel near the convention center.",
+              "If the guest room isn't ready, I can stay at a hotel for a night."
             ],
-            "historicalEvolution": "'At' for the establishment where one lodges is a long-standing locative pattern; 'hotel' comes from French hôtel."
+            "historicalEvolution": "Hotel was borrowed from French hôtel in the eighteenth century; \"stay at\" for lodging is ordinary modern English with no special origin."
+          },
+          {
+            "term": "Manhattan",
+            "chinese": "曼哈顿",
+            "ipa": "/mænˈhætən/",
+            "originalMeaning": "The central borough of New York City, home to Midtown and most major hotels; here it locates the hotel.",
+            "synonyms": [
+              "the city",
+              "Midtown"
+            ],
+            "antonyms": [
+              "the outer boroughs"
+            ],
+            "examples": [
+              "Rent in Manhattan is way higher than in Brooklyn.",
+              "She commutes into Manhattan by train every morning."
+            ],
+            "historicalEvolution": "From a Lenape (Munsee) place name recorded by Dutch colonists in the early 1600s; its original meaning is uncertain."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ət ə hoʊˈtɛl ɪn mænˈhætən/",
-          "fastIpa": "/ətə hoʊˈtɛl ɪn mænˈhætən/",
-          "carefulSpeakerGuide": "at a ho-TEL in Man-HAT-tan",
+          "slowIpa": "/æt ə hoʊˈtɛl ɪn mænˈhætən/",
+          "fastIpa": "/æɾə hoʊˈtɛl ɪn mænˈhæʔn̩/",
+          "carefulSpeakerGuide": "at a ho-TEL / in man-HAT-tan.",
           "fastSpeechFeatures": [
-            "'at a' runs together as /ətə/.",
-            "Stress lands on 'hotel' and 'Manhattan', the two facts."
+            "\"at a\": the t between vowels flaps, giving [æɾə].",
+            "\"Manhattan\": the second t before syllabic n is a glottal stop, [mænˈhæʔn̩].",
+            "\"hotel\" keeps stress on the second syllable, [hoʊˈtɛl]."
           ],
-          "intonationAndChunking": "At a hotel / in ManHATTAN ↘ — lodging and district, delivered flat.",
-          "keyDifference": "Fluent delivery links 'at a'; careful delivery separates them."
+          "intonationAndChunking": "at a hoTEL / in manHATtan. ↘ — two short chunks; the focus is \"Manhattan.\"",
+          "keyDifference": "Careful speech says \"man-HAT-tan\" with a real t; fluent American speech says \"man-HAT-n\" with a glottal catch."
         },
-        "naturalSpeechIpa": "/ətə hoʊˈtɛl ɪn mænˈhætən/",
         "grammar": {
-          "structure": "An elliptical answer: a place phrase 'At a hotel in Manhattan' standing in for '(I'm staying) at a hotel in Manhattan'.",
+          "structure": "Verbless fragment: prepositional phrase \"At a hotel\" + modifying prepositional phrase \"in Manhattan\"; the subject and verb \"I'm staying\" are understood.",
           "points": [
             {
-              "label": "Place-phrase answer",
+              "label": "Ellipsis (fragment answer)",
               "excerpt": "At a hotel in Manhattan",
-              "explanation": "Where-questions are answered by the place phrase alone; the verb phrase is carried over from the question."
+              "explanation": "The reply keeps only the answer to \"where\"; \"I'm staying\" is carried over from the question."
+            },
+            {
+              "label": "At vs. in",
+              "excerpt": "At a hotel",
+              "explanation": "\"at\" treats the hotel as a point or establishment; \"in\" is used for the larger area, \"in Manhattan.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a traveler at a customs booth naming her Manhattan hotel while the officer listens, her booking papers ready in her hand, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman at an airport immigration booth showing a hotel confirmation on her phone to a customs officer; through the arrivals hall window a hint of the New York skyline; even daylight mixed with fluorescent light, eye-level camera. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/æɾə hoʊˈtɛl ɪn mænˈhæʔn̩/"
       }
     },
     {
       "id": "06",
       "text": "Here's my reservation.",
       "speaker": "旅客",
-      "ipa": "/hɪrz maɪ ˌrɛzɚˈveɪʃən/",
+      "ipa": "/hɪrz mə ˌrɛzɚˈveɪʃn̩/",
       "image": "rednote/live-lep016/06.webp",
       "sourcePanels": [
         10
       ],
       "focus": "reservation",
       "analysis": {
-        "translation": "这是我的（酒店）预订（信息）。",
+        "translation": "这是我的预订单。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — 'Here's my...' is the universal handing-over formula, and offering the booking unprompted is exactly what prepared travelers do at US entry.",
+          "explanation": "Yes — natural when handing over a document, and \"reservation\" for a hotel booking is the typical American word.",
           "evidence": [
-            "'reservation' is the American word for a hotel booking (also 'booking').",
-            "Paper or phone, the confirmation is the proof officers accept."
+            "Americans say \"hotel reservation\"; British speakers more often say \"booking.\"",
+            "\"Here's\" + noun is the everyday formula for handing something over."
           ]
         },
         "terms": [
           {
             "term": "reservation",
-            "chinese": "预订",
+            "chinese": "预订；预订单",
             "ipa": "/ˌrɛzɚˈveɪʃən/",
-            "originalMeaning": "A booking held in one's name — here, the hotel reservation she presents as evidence of her lodging.",
+            "originalMeaning": "An arrangement to have a room, table or seat kept for you, or the confirmation proving it; here it is the hotel confirmation she shows.",
             "synonyms": [
               "booking",
-              "confirmation"
+              "confirmation",
+              "hold"
             ],
             "antonyms": [
-              "cancellation",
-              "walk-in (no booking)"
+              "walk-in",
+              "cancellation"
             ],
             "examples": [
-              "Here's my reservation.",
-              "I have a reservation under Chen."
+              "I made a dinner reservation for seven-thirty.",
+              "The front desk couldn't find my reservation, so I showed them the email."
             ],
-            "historicalEvolution": "From Latin reservare, 'to keep back'; the travel-booking sense is a 19th-century industry term."
+            "historicalEvolution": "From Latin reservare, \"to keep back\"; the sense of a seat or room held for a customer is attested from the early twentieth century, especially in American usage."
+          },
+          {
+            "term": "here's",
+            "chinese": "给你；这是",
+            "ipa": "/hɪrz/",
+            "originalMeaning": "A presentative formula used when handing or showing something to someone; here it accompanies passing over the document.",
+            "synonyms": [
+              "here you go",
+              "this is",
+              "take a look"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Here's your receipt — have a good day.",
+              "Here's the link I was telling you about."
+            ],
+            "historicalEvolution": "Contraction of \"here is,\" common in speech since early modern English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/hɪrz maɪ ˌrɛzɚˈveɪʃən/",
-          "fastIpa": "/hɪrz maɪ ˌrɛzɚˈveɪʃən/",
-          "carefulSpeakerGuide": "HERE'S my re-ser-VA-tion",
+          "slowIpa": "/ˈhɪrz maɪ ˌrɛzɚˈveɪʃən/",
+          "fastIpa": "/hɪrz mə ˌrɛzɚˈveɪʃn̩/",
+          "carefulSpeakerGuide": "HERE'S my / res-er-VA-tion.",
           "fastSpeechFeatures": [
-            "'Here's' is one syllable /hɪrz/.",
-            "Stress lands on '-va-', the word's heavy syllable."
+            "\"my\" can weaken to [mə] when unstressed.",
+            "\"reservation\": the second syllable is an r-colored schwa [zɚ], and \"-tion\" ends in syllabic [n̩]."
           ],
-          "intonationAndChunking": "Here's my reserVATION ↘ — the proof, presented.",
-          "keyDifference": "Little reduction occurs; documents are presented clearly."
+          "intonationAndChunking": "Here's my reserVAtion. ↘ — one falling group; the focus is \"reservation.\"",
+          "keyDifference": "Careful speech says \"my\" fully; fluent speech gives \"here's-muh REZ-er-VAY-shn.\""
         },
-        "naturalSpeechIpa": "/hɪrz maɪ ˌrɛzɚˈveɪʃən/",
         "grammar": {
-          "structure": "A presentative sentence: 'Here's' (= Here is) + noun phrase 'my reservation'.",
+          "structure": "Presentative clause: \"Here\" + contracted \"is\" + subject \"my reservation\" (subject after the verb).",
           "points": [
             {
-              "label": "Handing-over formula",
+              "label": "Presentative inversion",
               "excerpt": "Here's my reservation",
-              "explanation": "'Here's + thing' presents an object for inspection; the formula covers documents, keys, and cards alike."
+              "explanation": "After fronted \"Here,\" a noun subject follows the verb; it signals handing something over. With a pronoun the order is \"Here it is.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a traveler sliding a printed hotel reservation across a customs counter next to her passport, the officer's hand reaching for it, daylight, medium close-up, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 close-up at an immigration counter: a woman's hand slides a printed hotel confirmation page across to a customs officer's hand, passport underneath; shallow depth of field, cool terminal lighting, camera at counter height. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hɪrz mə ˌrɛzɚˈveɪʃn̩/"
       }
     },
     {
       "id": "07",
       "text": "This starts tomorrow.",
       "speaker": "官员",
-      "ipa": "/ðɪs stɑrts təˈmɑroʊ/",
+      "ipa": "/ðɪˈstɑrts təˈmɑroʊ/",
       "image": "rednote/live-lep016/07.webp",
       "sourcePanels": [
         12
       ],
       "focus": "starts tomorrow",
       "analysis": {
-        "translation": "这份（预订）是从明天开始的。",
+        "translation": "这个预订是明天才开始的。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the officer reads the booking dates the way officers do, and the present simple 'starts' states the scheduled fact that creates tonight's problem.",
+          "status": "shared",
+          "explanation": "Yes — natural and clear in context; to flag the problem more pointedly an American officer might say \"This doesn't start until tomorrow.\"",
           "evidence": [
-            "Bookings 'start' and 'end' on dates in everyday American usage.",
-            "The flat delivery lets the implication land by itself."
+            "\"This\" pointing to the document in hand is normal spoken reference.",
+            "The simple present \"starts\" for a date on a schedule is standard English."
           ]
         },
         "terms": [
           {
-            "term": "start",
-            "chinese": "从……开始（生效）",
+            "term": "start (of a booking or schedule)",
+            "chinese": "开始生效；从……起算",
             "ipa": "/stɑrt/",
-            "originalMeaning": "To begin at a stated time. Her hotel booking begins tomorrow, leaving tonight unaccounted for.",
+            "originalMeaning": "Of a reservation, contract or schedule: to begin on a given date; here it notes the hotel booking only covers tomorrow onward.",
             "synonyms": [
               "begin",
-              "kick in (informal)"
+              "kick in",
+              "take effect"
             ],
             "antonyms": [
               "end",
               "expire"
             ],
             "examples": [
-              "The rental starts tomorrow.",
-              "My pass starts Monday."
+              "My new lease starts on the first of the month.",
+              "The insurance doesn't start until you sign the paperwork."
             ],
-            "historicalEvolution": "Old English styrtan meant 'to leap up'; the 'begin' sense has been standard since Middle English."
+            "historicalEvolution": "Old English styrtan meant \"to leap up\"; the sense \"to begin\" developed in later English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðɪs stɑrts təˈmɑroʊ/",
-          "fastIpa": "/ðɪs stɑrts təˈmɑroʊ/",
-          "carefulSpeakerGuide": "this STARTS to-MOR-row",
+          "slowIpa": "/ˈðɪs ˈstɑrts təˈmɑroʊ/",
+          "fastIpa": "/ðɪˈstɑrts təˈmɑroʊ/",
+          "carefulSpeakerGuide": "THIS / STARTS to-MOR-row.",
           "fastSpeechFeatures": [
-            "Stress lands on 'starts' and 'tomorrow', the mismatch itself.",
-            "A level tone — an observation, not an accusation."
+            "\"This starts\": the two s sounds merge into one long [s], so it sounds like \"thi-STARTS.\"",
+            "\"tomorrow\": the first syllable weakens to [tə]; American speech uses [ɑ] in the stressed syllable."
           ],
-          "intonationAndChunking": "This starts toMORROW ↘ — the gap night, noticed.",
-          "keyDifference": "Careful and fluent forms coincide; the dates carry the meaning."
+          "intonationAndChunking": "This starts toMORrow. ↘ — one group, falling; the focus is \"tomorrow,\" which signals the mismatch.",
+          "keyDifference": "Careful speech separates \"this / starts\"; fluent speech merges the s sounds into one."
         },
-        "naturalSpeechIpa": "/ðɪs stɑrts təˈmɑroʊ/",
         "grammar": {
-          "structure": "One clause: subject 'This' + present-simple verb 'starts' + time adverb 'tomorrow'.",
+          "structure": "Simple clause: demonstrative subject \"This\" + verb \"starts\" + time adverb \"tomorrow.\"",
           "points": [
             {
-              "label": "Present simple for schedules",
+              "label": "Simple present for a scheduled future",
               "excerpt": "starts tomorrow",
-              "explanation": "Timetabled facts take the simple present even when future: bookings, flights, and contracts 'start' on their dates."
+              "explanation": "For fixed dates on timetables and bookings, English uses the simple present, not \"will start.\""
+            },
+            {
+              "label": "Demonstrative pronoun",
+              "excerpt": "This",
+              "explanation": "\"This\" refers to the reservation the officer is holding; pointing at the paper makes a full noun unnecessary."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a customs officer studying a hotel reservation printout and noticing its start date, a fingertip resting on the date line, daylight, medium close-up, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a U.S. customs officer in his booth tapping a date on a printed hotel confirmation with one finger, eyebrows slightly raised, while the woman traveler across the counter leans in to look; cool fluorescent light, eye-level camera. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðɪˈstɑrts təˈmɑroʊ/"
       }
     },
     {
       "id": "08",
       "text": "Where are you staying tonight?",
       "speaker": "官员",
-      "ipa": "/wɛr ɚ jə ˈsteɪɪŋ təˈnaɪt/",
+      "ipa": "/ˈwɛrɚ jə ˈsteɪɪŋ təˈnaɪt/",
       "image": "rednote/live-lep016/08.webp",
       "sourcePanels": [
         13
       ],
       "focus": "tonight",
       "analysis": {
-        "translation": "那你今晚住在哪里？",
+        "translation": "那你今晚住哪儿？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the officer repeats his lodging question with 'tonight' added: the standard follow-up when a booking leaves a gap. Precision, not suspicion, drives it.",
+          "status": "shared",
+          "explanation": "Yes — a natural, direct follow-up question in any variety of English.",
           "evidence": [
-            "The added time word narrows the same question to the uncovered night.",
-            "Travelers should always be able to account for the first night."
+            "Adding \"tonight\" to the earlier question narrows it to the gap night, and the stress on \"tonight\" makes the contrast.",
+            "Present progressive \"are you staying\" is the usual form for already-arranged plans."
           ]
         },
         "terms": [
@@ -495,45 +552,45 @@
             "term": "tonight",
             "chinese": "今晚",
             "ipa": "/təˈnaɪt/",
-            "originalMeaning": "This coming night. The whole complication of the interview lives in this one word.",
+            "originalMeaning": "This evening or the coming night; here it singles out the night before the hotel booking begins.",
             "synonyms": [
-              "this evening (its earlier part)",
+              "this evening",
               "this night"
             ],
             "antonyms": [
-              "tomorrow night",
-              "last night"
+              "last night",
+              "tomorrow night"
             ],
             "examples": [
-              "Where are you staying tonight?",
-              "Tonight we're with friends."
+              "Are you free tonight, or should we do dinner another time?",
+              "It's supposed to snow tonight, so drive carefully."
             ],
-            "historicalEvolution": "Old English toniht, 'in the coming night', a fused form of 'to' + 'night'."
+            "historicalEvolution": "From Old English tō niht, \"on this night\"; it was written as two words or hyphenated until the twentieth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wɛr ɑr jə ˈsteɪɪŋ təˈnaɪt/",
-          "fastIpa": "/wɛr ɚ jə ˈsteɪɪŋ təˈnaɪt/",
-          "carefulSpeakerGuide": "WHERE are you STAY-ing to-NIGHT?",
+          "slowIpa": "/ˈwɛr ɑr ju ˈsteɪɪŋ təˈnaɪt/",
+          "fastIpa": "/ˈwɛrɚ jə ˈsteɪɪŋ təˈnaɪt/",
+          "carefulSpeakerGuide": "WHERE are you STAY-ing / to-NIGHT?",
           "fastSpeechFeatures": [
-            "'are' reduces to /ɚ/.",
-            "The rise now lands on 'tonight', the new focus."
+            "\"Where are\" blends to [ˈwɛrɚ].",
+            "\"tonight\": the final t is usually unreleased, [təˈnaɪt̚]."
           ],
-          "intonationAndChunking": "Where are you staying / toNIGHT? ↗ — same question, one night narrower.",
-          "keyDifference": "Fluent delivery weakens 'are'; careful delivery restores it."
+          "intonationAndChunking": "Where are you staying toNIGHT? ↘ — the nuclear stress moves to \"tonight\" because \"staying\" is now given information.",
+          "keyDifference": "Unlike the earlier question, the main stress falls on \"tonight\"; careful speech pronounces every word fully, fluent speech blends \"where-er-yuh.\""
         },
-        "naturalSpeechIpa": "/wɛr ɚ jə ˈsteɪɪŋ təˈnaɪt/",
         "grammar": {
-          "structure": "A wh-question: 'Where' + 'are you staying' + time adverb 'tonight'.",
+          "structure": "Wh-question: \"Where\" + \"are\" + \"you\" + \"staying\" + time adverb \"tonight.\"",
           "points": [
             {
-              "label": "Focus-shifting repetition",
-              "excerpt": "staying tonight",
-              "explanation": "Repeating a question with one added time word is how officials narrow an answer: the frame is identical, the scope is tonight only."
+              "label": "Contrastive focus on a time adverb",
+              "excerpt": "tonight",
+              "explanation": "The question repeats line 4 word for word except for \"tonight,\" which carries the stress and asks only about the uncovered night."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a customs officer leaning slightly forward to ask a follow-up question about tonight's lodging, traveler caught by surprise, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a customs officer at a JFK booth holding a hotel printout and looking up expectantly at a young woman traveler, who pauses with a slightly caught-out expression; dusk visible through terminal windows, mixed fluorescent and evening light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwɛrɚ jə ˈsteɪɪŋ təˈnaɪt/"
       }
     },
     {
@@ -550,81 +607,99 @@
         "translation": "哦，不好意思。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'Oh, sorry' is the universal light apology for an oversight; at the border it buys a beat to correct the omission, which she does immediately.",
+          "explanation": "Yes — the natural quick response when you realize you forgot something, used everywhere in English.",
           "evidence": [
-            "The 'Oh' marks the realization arriving.",
-            "A quick apology plus a quick fix is the right recovery."
+            "\"Oh\" marks sudden realization before the apology.",
+            "Bare \"sorry\" is the light, everyday apology for a small oversight; \"I apologize\" would be too formal here."
           ]
         },
         "terms": [
           {
-            "term": "sorry",
-            "chinese": "不好意思",
-            "ipa": "/ˈsɑri/",
-            "originalMeaning": "The light apology word. She apologizes for the incomplete answer, not for a crime — the tone matters.",
+            "term": "oh (realization)",
+            "chinese": "哦（恍然）",
+            "ipa": "/oʊ/",
+            "originalMeaning": "A discourse marker showing the speaker has just noticed or remembered something; here she realizes she skipped tonight's lodging.",
             "synonyms": [
-              "my apologies",
-              "pardon me"
+              "ah",
+              "oops",
+              "right"
             ],
             "antonyms": [],
             "examples": [
-              "Oh, sorry, I forgot to mention that.",
-              "Sorry, let me explain."
+              "Oh, I forgot to tell you — the meeting moved to three.",
+              "Oh, that's why the door was unlocked."
             ],
-            "historicalEvolution": "Old English sarig, 'sore, grieved'; the everyday apology formula has been standard for centuries."
+            "historicalEvolution": "A natural exclamation found in English since Middle English, influenced in spelling by Latin O."
+          },
+          {
+            "term": "sorry",
+            "chinese": "抱歉；不好意思",
+            "ipa": "/ˈsɑri/",
+            "originalMeaning": "A short apology for a minor mistake or inconvenience; here it apologizes for the incomplete answer.",
+            "synonyms": [
+              "my bad",
+              "my mistake",
+              "excuse me"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Sorry, I didn't mean to cut you off.",
+              "Sorry I'm late — traffic was terrible."
+            ],
+            "historicalEvolution": "From Old English sārig, \"distressed, sad\" (related to sore, not to sorrow); its use as a brief apology developed in later English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊ ˈsɑri/",
+          "slowIpa": "/ˈoʊ | ˈsɑri/",
           "fastIpa": "/oʊ ˈsɑri/",
-          "carefulSpeakerGuide": "OH, SOR-ry",
+          "carefulSpeakerGuide": "OH, / SOR-ry.",
           "fastSpeechFeatures": [
-            "'Oh' rises with surprise; 'sorry' falls with apology.",
-            "The two beats together perform the recovery."
+            "\"sorry\" has the American vowel [ɑ], [ˈsɑri], not British [ɒ].",
+            "\"Oh\" is a short glide [oʊ] that runs straight into \"sorry\" in quick speech."
           ],
-          "intonationAndChunking": "Oh, / SORRY ↘ — realization, then apology.",
-          "keyDifference": "Careful and fluent forms are identical."
+          "intonationAndChunking": "OH, ↗ / SORry. ↘ — a quick rise of realization, then a falling apology; the focus is \"sorry.\"",
+          "keyDifference": "Careful speech pauses after \"Oh\"; fluent speech joins them into one quick \"oh-SAH-ree.\""
         },
-        "naturalSpeechIpa": "/oʊ ˈsɑri/",
         "grammar": {
-          "structure": "An apology formula: surprise marker 'Oh' + 'sorry', prefacing the correction that follows.",
+          "structure": "Interjection \"Oh\" + elliptical apology \"sorry\" (from \"I'm sorry\").",
           "points": [
             {
-              "label": "Apology preface",
-              "excerpt": "Oh, sorry",
-              "explanation": "The pair does social repair before content repair: it acknowledges the gap in her answer so the next sentence can fill it."
+              "label": "Ellipsis of the subject and verb",
+              "excerpt": "sorry",
+              "explanation": "\"Sorry\" alone stands for \"I'm sorry\"; the short form keeps the apology light."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a surprised traveler at a customs booth with a hand raised in a small apologetic gesture, daylight, medium close-up, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 close medium shot of a young woman at an airport immigration counter touching her forehead with an apologetic half-smile as she realizes she forgot something, a customs officer's arm and passport in the foreground; cool terminal lighting, eye-level camera. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊ ˈsɑri/"
       }
     },
     {
       "id": "10",
       "text": "I left that out.",
       "speaker": "旅客",
-      "ipa": "/aɪ lɛft ðæt aʊt/",
+      "ipa": "/aɪ ˈlɛf ðæˈɾaʊt/",
       "image": "rednote/live-lep016/10.webp",
       "sourcePanels": [
         16
       ],
       "focus": "left that out",
       "analysis": {
-        "translation": "我（刚才）漏说了。",
+        "translation": "我刚才漏说了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'I left that out' is the plain American admission of an omission; owning it directly is the right move with an officer.",
+          "status": "shared",
+          "explanation": "Yes — natural, idiomatic English for admitting you omitted a detail.",
           "evidence": [
-            "'leave out' is the everyday phrasal verb for omitting.",
-            "The past tense closes the omission as a past slip, now being fixed."
+            "\"leave out\" is the everyday phrasal verb for omitting something; \"omit\" would sound formal.",
+            "\"that\" refers back to the unmentioned first night, which is normal spoken reference."
           ]
         },
         "terms": [
           {
             "term": "leave out",
             "chinese": "漏掉；遗漏",
-            "ipa": "/liv aʊt/",
-            "originalMeaning": "To omit something from an account. She failed to mention the friend's house for tonight; now she names the omission.",
+            "ipa": "/ˌliv ˈaʊt/",
+            "originalMeaning": "To fail to include or mention something, by accident or on purpose; here she admits she didn't mention where she sleeps tonight.",
             "synonyms": [
               "omit",
               "skip",
@@ -633,45 +708,50 @@
             "antonyms": [
               "include",
               "mention",
-              "add"
+              "put in"
             ],
             "examples": [
-              "I left that out of the report.",
-              "Don't leave out the address."
+              "You left out the most important part of the story.",
+              "Don't leave anyone out when you send the invitations."
             ],
-            "historicalEvolution": "A path phrasal verb: what is left out stays outside the account; the omission sense has been standard since the 17th century."
+            "historicalEvolution": "A combination of leave and the adverb out; \"leave out\" meaning \"omit\" is recorded from late Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ lɛft ðæt aʊt/",
-          "fastIpa": "/aɪ lɛft ðæt aʊt/",
-          "carefulSpeakerGuide": "I LEFT that OUT",
+          "slowIpa": "/aɪ ˈlɛft ˈðæt ˈaʊt/",
+          "fastIpa": "/aɪ ˈlɛf ðæˈɾaʊt/",
+          "carefulSpeakerGuide": "I LEFT that OUT.",
           "fastSpeechFeatures": [
-            "Stress lands on 'left' and 'out', the omission itself.",
-            "A candid, even delivery."
+            "\"left that\": the t drops between [f] and [ð], giving [lɛf ðæt].",
+            "\"that out\": the t between vowels flaps, [ðæɾaʊt]."
           ],
-          "intonationAndChunking": "I left that OUT ↘ — the omission owned in one beat.",
-          "keyDifference": "Little reduction occurs; admissions are delivered plainly."
+          "intonationAndChunking": "I left that OUT. ↘ — one group; the stress on \"out\" completes the phrasal verb.",
+          "keyDifference": "Careful speech says \"left / that / out\" with two clear t's; fluent speech gives \"I lef-tha-DOUT.\""
         },
-        "naturalSpeechIpa": "/aɪ lɛft ðæt aʊt/",
         "grammar": {
-          "structure": "One clause in the simple past: subject 'I' + phrasal verb 'left ... out' with object 'that' between verb and particle.",
+          "structure": "Main clause: subject \"I\" + past phrasal verb \"left ... out\" with the pronoun object \"that\" between its parts.",
           "points": [
             {
-              "label": "Split phrasal verb",
+              "label": "Separable phrasal verb with a pronoun object",
               "excerpt": "left that out",
-              "explanation": "With a pronoun-like object, 'leave out' must split: 'left that out', never 'left out that' in this sense."
+              "explanation": "A pronoun object must go between the verb and the particle: \"left that out,\" not \"left out that.\""
+            },
+            {
+              "label": "Simple past",
+              "excerpt": "left",
+              "explanation": "The past tense refers to her earlier answer, a finished act; \"I've left that out\" would be less natural for a moment ago."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a traveler at a customs booth candidly admitting she forgot to mention a detail, officer listening patiently, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman at a JFK immigration booth gesturing with an open palm as she explains herself to a customs officer, an embarrassed but friendly expression; officer listening with the passport in hand, cool overhead lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈlɛf ðæˈɾaʊt/"
       }
     },
     {
       "id": "11",
       "text": "I'm staying with a friend tonight, then checking into the hotel tomorrow.",
       "speaker": "旅客",
-      "ipa": "/aɪm ˈsteɪɪŋ wɪðə frɛnd təˈnaɪt ðɛn ˈtʃɛkɪŋ ˈɪntə ðə hoʊˈtɛl təˈmɑroʊ/",
+      "ipa": "/aɪm ˈsteɪɪŋ wɪðə ˈfrɛn təˈnaɪt | ðɛn ˈtʃɛkɪŋ ˈɪntə ðə hoʊˈtɛl təˈmɑroʊ/",
       "image": "rednote/live-lep016/11.webp",
       "sourcePanels": [
         17,
@@ -679,157 +759,164 @@
       ],
       "focus": "checking into",
       "analysis": {
-        "translation": "我今晚住朋友家，然后明天去酒店办理入住。",
+        "translation": "我今晚先住朋友家，明天再入住酒店。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the fix is stated in one clean sentence: friend tonight, hotel tomorrow. 'Check into' is the standard American hotel verb, and the two-part plan resolves the officer's concern completely.",
+          "status": "shared",
+          "explanation": "Yes — a natural, fluent sentence; the wording is standard everywhere in English.",
           "evidence": [
-            "Splitting the stay between a host and a hotel is common for US visitors.",
-            "'then' sequences the two nights clearly."
+            "\"staying with a friend\" is the natural way to say you sleep at a friend's home.",
+            "\"checking into the hotel\" is the standard collocation for registering on arrival.",
+            "Dropping \"I'm\" before \"checking\" after \"then\" is normal relaxed speech."
           ]
         },
         "terms": [
           {
-            "term": "check into",
-            "chinese": "办理入住",
-            "ipa": "/tʃɛk ˈɪntu/",
-            "originalMeaning": "To register one's arrival at a hotel. She will check into the Manhattan hotel tomorrow when the reservation starts.",
+            "term": "stay with (someone)",
+            "chinese": "住在（某人）家",
+            "ipa": "/ˈsteɪ wɪð/",
+            "originalMeaning": "To sleep at someone's home as their guest for a while; here it covers the night before the hotel booking.",
             "synonyms": [
-              "check in at",
-              "register at"
+              "crash at someone's place",
+              "be put up by",
+              "stay at someone's place"
             ],
             "antonyms": [
-              "check out",
-              "leave"
+              "stay at a hotel"
             ],
             "examples": [
-              "We checked into the hotel at noon.",
-              "You can check into the flight online."
+              "I'm staying with my sister while my apartment gets painted.",
+              "You can stay with us whenever you're in Chicago."
             ],
-            "historicalEvolution": "From 'check' in its 'verify and record' sense (from the chess term via French); the hotel use is a 20th-century travel standard."
+            "historicalEvolution": "Ordinary combination of stay and with; the guest sense of stay dates from early modern English."
           },
           {
-            "term": "stay with a friend",
-            "chinese": "住在朋友家",
-            "ipa": "/steɪ wɪð ə frɛnd/",
-            "originalMeaning": "To lodge at a friend's home. 'Stay with + person' names the host rather than the building.",
+            "term": "check into",
+            "chinese": "入住；办理入住",
+            "ipa": "/ˈtʃɛk ˌɪntu/",
+            "originalMeaning": "To arrive at a hotel and register as a guest; here it states that she moves to the hotel tomorrow.",
             "synonyms": [
-              "stay at a friend's",
-              "crash at a friend's (very informal)"
+              "check in at",
+              "register at",
+              "book into"
             ],
             "antonyms": [
-              "stay at a hotel",
-              "book a room"
+              "check out of"
             ],
             "examples": [
-              "I'm staying with a friend in Chicago.",
-              "Can I stay with you for two nights?"
+              "We can't check into the room until 3 p.m.",
+              "He checked into a motel off the highway around midnight."
             ],
-            "historicalEvolution": "The pattern pairs the temporary-lodging verb 'stay' with the host after 'with', standard for centuries."
+            "historicalEvolution": "From check in, an American usage that spread in the early twentieth century from registering at hotels; \"check into\" adds the place."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm ˈsteɪɪŋ wɪð ə frɛnd təˈnaɪt ðɛn ˈtʃɛkɪŋ ˈɪntə ðə hoʊˈtɛl təˈmɑroʊ/",
-          "fastIpa": "/aɪm ˈsteɪɪŋ wɪðə frɛnd təˈnaɪt ðɛn ˈtʃɛkɪŋ ˈɪntə ðə hoʊˈtɛl təˈmɑroʊ/",
-          "carefulSpeakerGuide": "I'm STAY-ing with a FRIEND to-NIGHT, then CHECK-ing IN-to the ho-TEL to-MOR-row",
+          "slowIpa": "/aɪm ˈsteɪɪŋ wɪð ə ˈfrɛnd təˈnaɪt | ðɛn ˈtʃɛkɪŋ ˈɪntu ðə hoʊˈtɛl təˈmɑroʊ/",
+          "fastIpa": "/aɪm ˈsteɪɪŋ wɪðə ˈfrɛn təˈnaɪt | ðɛn ˈtʃɛkɪŋ ˈɪntə ðə hoʊˈtɛl təˈmɑroʊ/",
+          "carefulSpeakerGuide": "I'm STAY-ing with a FRIEND to-NIGHT, / then CHECK-ing in-to the ho-TEL to-MOR-row.",
           "fastSpeechFeatures": [
-            "'with a' links as /wɪðə/.",
-            "'into' weakens to /ɪntə/.",
-            "Parallel stress on 'tonight' and 'tomorrow' maps the two nights."
+            "\"with a\": linked into [wɪðə].",
+            "\"friend tonight\": the d drops before t, [frɛn təˈnaɪt].",
+            "\"into\" weakens to [ˈɪntə] before \"the.\""
           ],
-          "intonationAndChunking": "I'm staying with a friend tonight, / then checking into the hotel tomorrow ↘ — gap filled, plan complete.",
-          "keyDifference": "Fluent delivery links 'with a' and weakens 'into'; careful delivery restores both."
+          "intonationAndChunking": "I'm staying with a FRIEND toNIGHT, ↗ / then CHECKing into the hotel toMORrow. ↘ — a rise at the end of the first chunk shows more is coming; the contrast is \"tonight\" vs. \"tomorrow.\"",
+          "keyDifference": "Careful speech separates every word and pronounces the d in \"friend\"; fluent speech links \"with-a FREN tonight\" and reduces \"into\" to \"in-tuh.\""
         },
-        "naturalSpeechIpa": "/aɪm ˈsteɪɪŋ wɪðə frɛnd təˈnaɪt ðɛn ˈtʃɛkɪŋ ˈɪntə ðə hoʊˈtɛl təˈmɑroʊ/",
         "grammar": {
-          "structure": "One clause with a shared subject: 'I'm' + two coordinated continuous verb phrases, 'staying with a friend tonight' and '(then) checking into the hotel tomorrow'.",
+          "structure": "Main clause \"I'm staying with a friend tonight\" + comma + \"then\" + second verb phrase \"checking into the hotel tomorrow,\" whose subject and auxiliary \"I'm\" are omitted.",
           "points": [
             {
-              "label": "Shared-subject coordination",
-              "excerpt": "staying with a friend tonight, then checking into",
-              "explanation": "The second verb phrase borrows 'I'm' from the first; 'then' orders the two stays in time, giving the officer a complete two-night account."
+              "label": "Present progressive for a future arrangement",
+              "excerpt": "I'm staying",
+              "explanation": "The progressive presents plans already fixed; \"I will stay\" would sound like a decision made on the spot."
             },
             {
-              "label": "Lodging verbs contrasted",
+              "label": "Ellipsis after then",
+              "excerpt": "then checking into the hotel tomorrow",
+              "explanation": "\"I'm\" is shared from the first clause, so \"then checking\" means \"then I'm checking\"; in writing, \"and then\" is more usual."
+            },
+            {
+              "label": "Phrasal-prepositional verb",
               "excerpt": "checking into the hotel",
-              "explanation": "'Stay with a friend' for the host night and 'check into the hotel' for the commercial night — each lodging type takes its own verb."
+              "explanation": "\"check into\" takes the place as its object; without the place, English says \"check in.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a traveler explaining her two-part lodging plan at a customs booth, counting tonight and tomorrow on her fingers, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman at a JFK immigration counter explaining her plans to a customs officer while holding up her phone showing a friend's contact and a hotel printout in her other hand; officer listening, cool terminal lighting, eye-level camera. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪm ˈsteɪɪŋ wɪðə ˈfrɛn təˈnaɪt | ðɛn ˈtʃɛkɪŋ ˈɪntə ðə hoʊˈtɛl təˈmɑroʊ/"
       }
     },
     {
       "id": "12",
       "text": "Where does your friend live?",
       "speaker": "官员",
-      "ipa": "/wɛr dəz jɚ frɛnd lɪv/",
+      "ipa": "/ˈwɛr dəʒɚ ˈfrɛn ˈlɪv/",
       "image": "rednote/live-lep016/12.webp",
       "sourcePanels": [
         19
       ],
       "focus": "live",
       "analysis": {
-        "translation": "你朋友住在哪里？",
+        "translation": "你朋友住在哪儿？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the officer now asks where the friend 'lives': residents live somewhere, visitors stay. The verb switch is deliberate and standard.",
+          "status": "shared",
+          "explanation": "Yes — a plain, natural question in any variety of English.",
           "evidence": [
-            "The question moves from her lodging to the host's residence.",
-            "It sets up the address request that follows."
+            "\"live\" in the simple present asks about the friend's permanent home, in contrast to the traveler's temporary \"staying.\"",
+            "Do-support \"does your friend live\" is the required question form for a simple-present verb."
           ]
         },
         "terms": [
           {
-            "term": "live",
-            "chinese": "居住",
+            "term": "live (reside)",
+            "chinese": "居住；住",
             "ipa": "/lɪv/",
-            "originalMeaning": "To have one's home somewhere. The friend lives in New York permanently, unlike the traveler, who is only staying.",
+            "originalMeaning": "To have one's permanent home somewhere; here it asks for the friend's home address area.",
             "synonyms": [
               "reside",
-              "be based"
+              "be based",
+              "make one's home"
             ],
             "antonyms": [
-              "stay (temporary)",
+              "stay (temporarily)",
               "visit"
             ],
             "examples": [
-              "Where does your friend live?",
-              "She lives in Queens."
+              "We've lived in this neighborhood for almost ten years.",
+              "Does your brother still live in Denver?"
             ],
-            "historicalEvolution": "Old English libban, 'to live'; the residence sense is the word's core meaning."
+            "historicalEvolution": "From Old English libban and lifian, \"to be alive; to dwell\"; the dwelling sense is as old as the word."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wɛr dəz jɔr frɛnd lɪv/",
-          "fastIpa": "/wɛr dəz jɚ frɛnd lɪv/",
+          "slowIpa": "/ˈwɛr dʌz jʊr ˈfrɛnd ˈlɪv/",
+          "fastIpa": "/ˈwɛr dəʒɚ ˈfrɛn ˈlɪv/",
           "carefulSpeakerGuide": "WHERE does your FRIEND LIVE?",
           "fastSpeechFeatures": [
-            "'your' weakens to /jɚ/.",
-            "The question rises evenly on 'live'."
+            "\"does your\": [z] + [j] merge into [ʒ], giving [dəʒɚ].",
+            "\"friend live\": the d is often dropped before [l], [frɛn lɪv]."
           ],
-          "intonationAndChunking": "Where does your friend LIVE? ↗ — the residence question.",
-          "keyDifference": "Fluent delivery weakens 'your'; careful delivery restores it."
+          "intonationAndChunking": "Where does your friend LIVE? ↘ — one falling group; the focus is \"live.\"",
+          "keyDifference": "Careful: \"does / your\" separated; fluent: \"WHERE-duh-zher FREN LIV.\""
         },
-        "naturalSpeechIpa": "/wɛr dəz jɚ frɛnd lɪv/",
         "grammar": {
-          "structure": "A wh-question: 'Where' + auxiliary 'does' + subject 'your friend' + verb 'live'.",
+          "structure": "Wh-question: \"Where\" + auxiliary \"does\" + subject \"your friend\" + base verb \"live.\"",
           "points": [
             {
-              "label": "'live' versus 'stay'",
+              "label": "Do-support in a wh-question",
               "excerpt": "does your friend live",
-              "explanation": "Third-person questions need 'does' plus the base verb; choosing 'live' (not 'staying') marks the friend as a resident — the exact contrast the interview has been building."
+              "explanation": "With a simple-present lexical verb, the question needs \"does\" before the subject and the bare verb \"live\" after it: not \"Where your friend lives?\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a customs officer asking about the traveler's host while glancing at his computer screen, airport booth, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a U.S. customs officer leaning slightly toward the glass of his booth, pen in hand, asking a follow-up question of a young woman traveler; arrivals hall behind her slightly blurred, cool fluorescent light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwɛr dəʒɚ ˈfrɛn ˈlɪv/"
       }
     },
     {
       "id": "13",
       "text": "In Queens.",
       "speaker": "旅客",
-      "ipa": "/ɪn kwinz/",
+      "ipa": "/ɪŋ ˈkwinz/",
       "image": "rednote/live-lep016/13.webp",
       "sourcePanels": [
         21
@@ -838,127 +925,132 @@
       "analysis": {
         "translation": "在皇后区。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the borough answer is what a New York officer expects; Queens is also, fittingly, the borough the airport itself sits in.",
+          "status": "shared",
+          "explanation": "Yes — a natural fragment answer; New Yorkers say \"in Queens\" with no article.",
           "evidence": [
-            "New Yorkers locate people by borough as a matter of course.",
-            "The short answer will not be enough — he will ask for the full address."
+            "Borough names take no article: \"in Queens,\" \"in Brooklyn,\" but \"in the Bronx.\"",
+            "\"in\" is used for a district or area."
           ]
         },
         "terms": [
           {
             "term": "Queens",
-            "chinese": "皇后区（纽约市行政区）",
+            "chinese": "皇后区",
             "ipa": "/kwinz/",
-            "originalMeaning": "The largest of New York City's five boroughs, home to JFK and LaGuardia airports. Her friend lives there.",
+            "originalMeaning": "The largest of New York City's five boroughs, east of Manhattan and home to JFK Airport; here it locates the friend's home.",
             "synonyms": [
               "the borough of Queens"
             ],
             "antonyms": [],
             "examples": [
-              "She lives in Queens.",
-              "JFK is in Queens."
+              "My aunt has lived in Queens since the eighties.",
+              "The best dumplings I've had were at a tiny place in Queens."
             ],
-            "historicalEvolution": "Named for Catherine of Braganza, queen consort of Charles II, when the county was organized in 1683."
+            "historicalEvolution": "Queens County was created in 1683 and is traditionally said to be named for Catherine of Braganza, queen of Charles II of England."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪn kwinz/",
-          "fastIpa": "/ɪn kwinz/",
-          "carefulSpeakerGuide": "in QUEENS",
+          "slowIpa": "/ɪn ˈkwinz/",
+          "fastIpa": "/ɪŋ ˈkwinz/",
+          "carefulSpeakerGuide": "in QUEENS.",
           "fastSpeechFeatures": [
-            "Two even beats; stress on 'Queens'.",
-            "A plain falling answer."
+            "\"in Queens\": the n of \"in\" assimilates to [ŋ] before the [k] of \"Queens.\""
           ],
-          "intonationAndChunking": "In QUEENS ↘ — the borough, named.",
-          "keyDifference": "Careful and fluent forms are identical."
+          "intonationAndChunking": "in QUEENS. ↘ — one short falling chunk; the focus is the place name.",
+          "keyDifference": "Careful speech has a clear [n] in \"in\"; fluent speech makes it [ŋ] before [k]."
         },
-        "naturalSpeechIpa": "/ɪn kwinz/",
         "grammar": {
-          "structure": "An elliptical answer: the place phrase 'In Queens' standing in for '(She lives) in Queens'.",
+          "structure": "Verbless fragment: prepositional phrase \"In Queens\"; \"She lives\" is understood.",
           "points": [
             {
-              "label": "'in' for areas",
+              "label": "Ellipsis (fragment answer)",
               "excerpt": "In Queens",
-              "explanation": "Cities, boroughs, and neighborhoods take 'in'; the fragment works because his question supplies 'lives'."
+              "explanation": "Only the answer to \"where\" is given; \"She lives\" is recoverable from the question."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a traveler answering 'Queens' at a customs booth while the officer nods and turns to his computer, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman at an airport immigration counter answering a customs officer while scrolling to a contact address on her phone; officer writing a note, cool terminal light, eye-level camera. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪŋ ˈkwinz/"
       }
     },
     {
       "id": "14",
       "text": "Do you have her full address?",
       "speaker": "官员",
-      "ipa": "/dəjə hæv ɚ fʊl əˈdrɛs/",
+      "ipa": "/dəjə ˈhævɚ ˈfʊl ˈædrɛs/",
       "image": "rednote/live-lep016/14.webp",
       "sourcePanels": [
         23
       ],
       "focus": "full address",
       "analysis": {
-        "translation": "你有她的完整地址吗？",
+        "translation": "你有她的详细地址吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — officers need a specific, complete address for the record, and 'full address' is the administrative phrase for it: street, number, apartment, city, ZIP.",
+          "status": "shared",
+          "explanation": "Yes — natural and standard; \"Do you have\" is the American default, now common elsewhere too.",
           "evidence": [
-            "A borough name alone does not satisfy the form.",
-            "Prepared travelers keep the host's address on paper or phone."
+            "\"Do you have\" is the usual American question form; British speakers may also say \"Have you got.\"",
+            "\"full address\" is the normal collocation for an address with street, number and unit."
           ]
         },
         "terms": [
           {
             "term": "full address",
-            "chinese": "完整地址",
-            "ipa": "/fʊl əˈdrɛs/",
-            "originalMeaning": "The complete address with every element, including the apartment number. The officer asks whether she can produce it.",
+            "chinese": "详细地址；完整地址",
+            "ipa": "/ˈfʊl ˈædrɛs/",
+            "originalMeaning": "A complete address with house number, street, unit, city and ZIP code; here the officer wants more than just \"Queens.\"",
             "synonyms": [
               "complete address",
-              "the exact address"
+              "exact address",
+              "street address"
             ],
             "antonyms": [
-              "just the neighborhood",
-              "a partial address"
+              "partial address",
+              "general area"
             ],
             "examples": [
-              "Do you have her full address?",
-              "Write your full address here."
+              "Please write your full address so the package doesn't get lost.",
+              "I only know the neighborhood, not her full address."
             ],
-            "historicalEvolution": "'Address' came through French adresser, 'to direct'; the 'full address' requirement is modern administrative practice."
+            "historicalEvolution": "Address as \"place where someone lives\" developed in the early nineteenth century from the sense of directing a letter; \"full address\" is an ordinary modern collocation."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/də jə hæv hɚ fʊl əˈdrɛs/",
-          "fastIpa": "/dəjə hæv ɚ fʊl əˈdrɛs/",
-          "carefulSpeakerGuide": "do you HAVE her FULL ad-DRESS?",
+          "slowIpa": "/du ju ˈhæv hɚ ˈfʊl ˈædrɛs/",
+          "fastIpa": "/dəjə ˈhævɚ ˈfʊl ˈædrɛs/",
+          "carefulSpeakerGuide": "Do you HAVE her / FULL AD-dress?",
           "fastSpeechFeatures": [
-            "'Do you' reduces to /dəjə/.",
-            "'her' weakens to /ɚ/.",
-            "The question rises on 'address'."
+            "\"Do you\": both words weaken, giving [dəjə].",
+            "\"have her\": the h of \"her\" drops and links, [ˈhævɚ].",
+            "\"address\" as a noun is commonly stressed on the first syllable in American English, [ˈædrɛs]."
           ],
-          "intonationAndChunking": "Do you have / her full adDRESS? ↗ — the record needs the details.",
-          "keyDifference": "Fluent delivery shrinks 'do you' and 'her'; careful delivery restores them."
+          "intonationAndChunking": "Do you have her FULL ADdress? ↗ — a yes/no question with a rise at the end; the focus is \"full.\"",
+          "keyDifference": "Careful speech pronounces the h in \"her\"; fluent speech says \"duh-yuh HAV-er FULL AD-dress.\""
         },
-        "naturalSpeechIpa": "/dəjə hæv ɚ fʊl əˈdrɛs/",
         "grammar": {
-          "structure": "A yes/no question: 'Do you have' + object 'her full address'.",
+          "structure": "Yes/no question: auxiliary \"Do\" + subject \"you\" + verb \"have\" + object \"her full address.\"",
           "points": [
             {
-              "label": "Possession question",
-              "excerpt": "Do you have her full address",
-              "explanation": "'Have' here means 'can you produce it', not ownership — the address is information she carries, like the reservation."
+              "label": "Yes/no question with do-support",
+              "excerpt": "Do you have",
+              "explanation": "American English forms questions with lexical \"have\" using \"do\"; \"Have you her address?\" is archaic."
+            },
+            {
+              "label": "Possessive pronoun reference",
+              "excerpt": "her full address",
+              "explanation": "\"her\" refers back to \"your friend,\" whose gender the officer has inferred or assumed."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a customs officer asking a traveler for her host's complete address, pen ready over a form, airport booth, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a customs officer at a JFK booth holding a pen over a form and looking up at a young woman traveler who is already opening a note on her phone; cool fluorescent light, eye-level camera from the side. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dəjə ˈhævɚ ˈfʊl ˈædrɛs/"
       }
     },
     {
       "id": "15",
       "text": "Yes, right here, including the apartment number.",
       "speaker": "旅客",
-      "ipa": "/jɛs raɪt hɪr ɪnˈkludɪŋ ði əˈpɑrtmənt ˈnʌmbɚ/",
+      "ipa": "/jɛs ˈraɪt̚ ˈhɪr | ɪŋˈkludɪŋ ði əˈpɑrʔmən ˈnʌmbɚ/",
       "image": "rednote/live-lep016/15.webp",
       "sourcePanels": [
         24,
@@ -966,85 +1058,112 @@
       ],
       "focus": "apartment number",
       "analysis": {
-        "translation": "有，就在这里，（上面）连公寓房号都写了。",
+        "translation": "有，就在这儿，连房间号都写了。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — 'right here' plus the paper in hand is the prepared traveler's answer, and a complete US address does include the apartment number; officers and forms alike require it.",
+          "explanation": "Yes — natural, and \"apartment number\" is the American term; British English would say \"flat number.\"",
           "evidence": [
-            "US addresses are incomplete without a unit number in multi-unit buildings.",
-            "The 'including...' add-on pre-empts his next question."
+            "\"apartment number\" is the standard American label for the unit in a building.",
+            "\"right here\" with intensifying \"right\" is the natural way to say something is immediately at hand.",
+            "\"including\" adds the extra detail compactly without a new clause."
           ]
         },
         "terms": [
           {
-            "term": "apartment number",
-            "chinese": "公寓房号",
-            "ipa": "/əˈpɑrtmənt ˈnʌmbɚ/",
-            "originalMeaning": "The unit number within an apartment building, the final element of a full US address. Hers is written on the paper she holds.",
+            "term": "right here",
+            "chinese": "就在这儿",
+            "ipa": "/ˌraɪt ˈhɪr/",
+            "originalMeaning": "Exactly in this place, ready to show; here she indicates the address on her phone or paper.",
             "synonyms": [
-              "unit number",
-              "apt. number"
+              "just here",
+              "here you go",
+              "right in front of you"
             ],
             "antonyms": [
-              "street number (the building)",
-              "ZIP code"
+              "over there"
             ],
             "examples": [
-              "Don't forget the apartment number.",
-              "Her apartment number is 4B."
+              "Your keys are right here on the counter.",
+              "Sign right here, and you're all set."
             ],
-            "historicalEvolution": "A compound of 'apartment' (from Italian appartamento via French) + 'number'; unit numbering is a fixture of American multi-family housing."
+            "historicalEvolution": "\"right\" as an intensifier meaning \"exactly\" goes back to Middle English; it is especially common in American speech today."
           },
           {
-            "term": "right here",
-            "chinese": "就在这里",
-            "ipa": "/raɪt hɪr/",
-            "originalMeaning": "In this very place, within reach. She indicates the paper she is holding as she says it.",
+            "term": "apartment number",
+            "chinese": "公寓房号",
+            "ipa": "/əˈpɑrtmənt ˌnʌmbɚ/",
+            "originalMeaning": "The number identifying one unit in a multi-unit building, part of an American mailing address; here it shows her address is complete.",
             "synonyms": [
-              "right in front of me",
-              "here it is"
+              "unit number",
+              "apartment #",
+              "flat number"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The delivery failed because I forgot to add my apartment number.",
+              "What's your apartment number? I'll buzz you when I get there."
+            ],
+            "historicalEvolution": "Apartment, from French appartement, meant a suite of rooms from the seventeenth century; its use for a self-contained dwelling unit became standard in American English in the late nineteenth century."
+          },
+          {
+            "term": "including",
+            "chinese": "包括；连……在内",
+            "ipa": "/ɪnˈkludɪŋ/",
+            "originalMeaning": "A preposition introducing an item that is part of the whole being described; here it stresses the address is complete down to the unit.",
+            "synonyms": [
+              "with",
+              "down to",
+              "as well as"
             ],
             "antonyms": [
-              "somewhere else",
-              "back at the hotel"
+              "excluding",
+              "except",
+              "without"
             ],
             "examples": [
-              "The address is right here.",
-              "Your keys are right here."
+              "The trip costs $900, including flights.",
+              "Everyone came, including my grandparents."
             ],
-            "historicalEvolution": "'Right' as an exactness intensifier ('right here', 'right now') is an old pattern meaning 'precisely'."
+            "historicalEvolution": "The present participle of include, from Latin includere, \"to shut in\"; its use as a preposition is established in modern English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/jɛs raɪt hɪr ɪnˈkludɪŋ ði əˈpɑrtmənt ˈnʌmbɚ/",
-          "fastIpa": "/jɛs raɪt hɪr ɪnˈkludɪŋ ði əˈpɑrtmənt ˈnʌmbɚ/",
-          "carefulSpeakerGuide": "YES, right HERE, in-CLU-ding the a-PART-ment NUM-ber",
+          "slowIpa": "/ˈjɛs | ˈraɪt ˈhɪr | ɪnˈkludɪŋ ði əˈpɑrtmənt ˈnʌmbɚ/",
+          "fastIpa": "/jɛs ˈraɪt̚ ˈhɪr | ɪŋˈkludɪŋ ði əˈpɑrʔmən ˈnʌmbɚ/",
+          "carefulSpeakerGuide": "YES, / RIGHT HERE, / in-CLUD-ing the a-PART-ment NUM-ber.",
           "fastSpeechFeatures": [
-            "Stress builds through 'here' to 'number', the completeness proof.",
-            "An assured, prepared delivery."
+            "\"right here\": the t is unreleased before h, [raɪt̚ hɪr].",
+            "\"including\": the n becomes [ŋ] before k, [ɪŋˈkludɪŋ].",
+            "\"apartment number\": the first t becomes a glottal stop before m, and the final t drops before n, [əˈpɑrʔmən ˈnʌmbɚ].",
+            "\"the\" becomes [ði] before the vowel of \"apartment.\""
           ],
-          "intonationAndChunking": "Yes, right here, / including the apartment NUMBER ↘ — every element present.",
-          "keyDifference": "Little reduction occurs; the answer is a small presentation."
+          "intonationAndChunking": "YES, ↘ / right HERE, ↘ / including the aPARTment NUMber. ↘ — three chunks, each falling; the focus is \"apartment number.\"",
+          "keyDifference": "Careful speech pronounces both t's in \"apartment\"; fluent American speech says \"uh-PAR-mun NUM-ber\" with a glottal catch."
         },
-        "naturalSpeechIpa": "/jɛs raɪt hɪr ɪnˈkludɪŋ ði əˈpɑrtmənt ˈnʌmbɚ/",
         "grammar": {
-          "structure": "An elliptical answer: 'Yes' + place phrase 'right here' + participial add-on 'including the apartment number'.",
+          "structure": "Elliptical answer \"Yes\" + verbless locative \"right here\" + prepositional phrase \"including the apartment number.\"",
           "points": [
             {
-              "label": "Participial add-on",
+              "label": "Intensifying adverb",
+              "excerpt": "right here",
+              "explanation": "\"right\" means \"exactly\" and sharpens \"here\"; it signals she can produce the address immediately."
+            },
+            {
+              "label": "Prepositional phrase with including",
               "excerpt": "including the apartment number",
-              "explanation": "The 'including' phrase appends the decisive detail without a new clause — the same efficient pattern as service talk, here used as evidence."
+              "explanation": "\"including\" works as a preposition adding a notable part of the whole; it avoids a separate clause like \"and it has the apartment number.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a traveler handing over a paper with a Queens address written on it, apartment number visible in her pointing finger's path, customs booth, daylight, medium close-up, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 close medium shot of a young woman at an immigration counter holding her phone up to the glass to show a customs officer a saved address, pointing with her finger at the screen; screen content not legible, cool terminal lighting, eye-level camera. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jɛs ˈraɪt̚ ˈhɪr | ɪŋˈkludɪŋ ði əˈpɑrʔmən ˈnʌmbɚ/"
       }
     },
     {
       "id": "16",
       "text": "Are you spending the entire week in New York, or traveling elsewhere?",
       "speaker": "官员",
-      "ipa": "/ɑr jə ˈspɛndɪŋ ði ɪnˈtaɪɚ wik ɪn nu jɔrk ɔr ˈtrævəlɪŋ ˈɛlswɛr/",
+      "ipa": "/ɚ jə ˈspɛndɪŋ ði ɪnˈtaɪɚ ˈwik ɪn nu ˈjɔrk | ɚ ˈtrævlɪŋ ˈɛlsˌwɛr/",
       "image": "rednote/live-lep016/16.webp",
       "sourcePanels": [
         28,
@@ -1052,289 +1171,318 @@
       ],
       "focus": "elsewhere",
       "analysis": {
-        "translation": "这一整周你都待在纽约，还是还要去别的地方？",
+        "translation": "你这一整周都待在纽约，还是还要去别的地方？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the officer checks the trip's full scope with a two-option question; 'spending the week' and 'elsewhere' are both standard travel-interview vocabulary.",
+          "status": "shared",
+          "explanation": "Yes — natural, efficient officialese; the wording works throughout English, with only the spelling \"traveling\" marking it as American.",
           "evidence": [
-            "The question offers exactly two branches: stay, or travel on.",
-            "Her answer will close the itinerary check."
+            "\"spending the entire week in New York\" uses \"spend\" with a time period and place, the standard collocation.",
+            "\"or traveling elsewhere\" drops \"are you\" in the second alternative, normal in spoken questions.",
+            "\"traveling\" with one l is the American spelling; British is \"travelling.\""
           ]
         },
         "terms": [
           {
-            "term": "entire",
-            "chinese": "整个的；全部的",
-            "ipa": "/ɪnˈtaɪɚ/",
-            "originalMeaning": "Whole, complete. He asks whether New York covers the entire week or only part of it.",
+            "term": "spend (time) in (a place)",
+            "chinese": "在（某地）度过（时间）",
+            "ipa": "/ˈspɛnd ɪn/",
+            "originalMeaning": "To pass a period of time in a particular place; here it asks whether her whole week is in New York.",
             "synonyms": [
-              "whole",
-              "full",
-              "complete"
+              "stay in",
+              "be in",
+              "pass time in"
             ],
-            "antonyms": [
-              "part of",
-              "half"
-            ],
+            "antonyms": [],
             "examples": [
-              "We spent the entire day at the beach.",
-              "The entire week was rainy."
+              "We spent three days in Boston before driving to Maine.",
+              "I'd love to spend a whole summer in Italy."
             ],
-            "historicalEvolution": "From Latin integer, 'untouched, whole', via French entier."
+            "historicalEvolution": "Spend comes from Old English -spendan (from Latin expendere, \"to pay out\"); the extension from money to time is attested from Middle English."
           },
           {
             "term": "elsewhere",
-            "chinese": "其他地方",
+            "chinese": "别处；其他地方",
             "ipa": "/ˈɛlsˌwɛr/",
-            "originalMeaning": "In or to another place. The alternative branch of his question: will she travel beyond New York?",
+            "originalMeaning": "In or to another place; here it covers any other destination in the U.S.",
             "synonyms": [
               "somewhere else",
-              "to other places"
+              "to other places",
+              "anywhere else"
             ],
             "antonyms": [
               "here",
               "in the same place"
             ],
             "examples": [
-              "Are you traveling elsewhere this trip?",
-              "The keys must be elsewhere."
+              "If this store doesn't have it, we'll look elsewhere.",
+              "Most of the team works remotely, but a few are based elsewhere."
             ],
-            "historicalEvolution": "A compound of Old English elles, 'other', + hwær, 'where'; standard since Middle English."
+            "historicalEvolution": "From Old English elles hwǣr, \"in another place\"; it has been a single word since Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɑr jə ˈspɛndɪŋ ði ɪnˈtaɪɚ wik ɪn nu jɔrk ɔr ˈtrævəlɪŋ ˈɛlsˌwɛr/",
-          "fastIpa": "/ɑr jə ˈspɛndɪŋ ði ɪnˈtaɪɚ wik ɪn nu jɔrk ɔr ˈtrævəlɪŋ ˈɛlswɛr/",
-          "carefulSpeakerGuide": "are you SPEND-ing the en-TIRE WEEK in New YORK, or TRA-vel-ing ELSE-where?",
+          "slowIpa": "/ɑr ju ˈspɛndɪŋ ði ɛnˈtaɪɚ ˈwik ɪn nu ˈjɔrk | ɔr ˈtrævəlɪŋ ˈɛlsˌwɛr/",
+          "fastIpa": "/ɚ jə ˈspɛndɪŋ ði ɪnˈtaɪɚ ˈwik ɪn nu ˈjɔrk | ɚ ˈtrævlɪŋ ˈɛlsˌwɛr/",
+          "carefulSpeakerGuide": "Are you SPEND-ing the en-TIRE WEEK in new YORK, / or TRAV-el-ing ELSE-where?",
           "fastSpeechFeatures": [
-            "'elsewhere' compresses to /ˈɛlswɛr/ in fluent speech.",
-            "The alternative question falls on the second branch, 'elsewhere'."
+            "\"Are you\": weakens to [ɚ jə].",
+            "\"or\": weakens to [ɚ] at the start of the second chunk.",
+            "\"traveling\": the middle vowel is often lost, giving two syllables, [ˈtrævlɪŋ].",
+            "\"New York\": American speech has [nu], without a [j]."
           ],
-          "intonationAndChunking": "Are you spending the entire week in New York, / or traveling ELSEWHERE? ↘ — stay, or move on: choose.",
-          "keyDifference": "Fluent delivery compresses 'elsewhere'; careful delivery gives it three syllables."
+          "intonationAndChunking": "Are you spending the entire WEEK in New YORK, ↗ / or traveling ELSEwhere? ↘ — an alternative question: rise on the first option, fall on the last; the focus is \"New York\" vs. \"elsewhere.\"",
+          "keyDifference": "Careful speech says three syllables in \"traveling\" and full \"are you\" and \"or\"; fluent speech gives \"er-yuh SPEND-ing ... er TRAV-ling ELSE-where.\""
         },
-        "naturalSpeechIpa": "/ɑr jə ˈspɛndɪŋ ði ɪnˈtaɪɚ wik ɪn nu jɔrk ɔr ˈtrævəlɪŋ ˈɛlswɛr/",
         "grammar": {
-          "structure": "An alternative question with two coordinated continuous verb phrases: 'Are you spending the entire week in New York' + 'or (are you) traveling elsewhere'.",
+          "structure": "Alternative question: first option \"Are you spending the entire week in New York\" + comma + \"or\" + second option \"traveling elsewhere\" with \"are you\" omitted.",
           "points": [
             {
-              "label": "Alternative question structure",
-              "excerpt": "in New York, or traveling elsewhere",
-              "explanation": "The second branch drops the repeated 'are you'; alternative questions end with a fall because the answer is a choice between the branches, not yes or no."
+              "label": "Alternative question",
+              "excerpt": "or traveling elsewhere",
+              "explanation": "\"or\" offers two options; with a fall at the end it asks the listener to choose, not to say yes or no."
             },
             {
-              "label": "'spend' + time",
-              "excerpt": "spending the entire week",
-              "explanation": "'Spend' measures time as it measures money: the week is the budget being allocated."
+              "label": "Ellipsis of auxiliary and subject",
+              "excerpt": "traveling elsewhere",
+              "explanation": "\"are you\" is understood from the first half, so \"traveling\" pairs with \"spending.\""
+            },
+            {
+              "label": "Present progressive for future plans",
+              "excerpt": "Are you spending",
+              "explanation": "The progressive asks about arranged plans for the coming week, not current activity."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a customs officer asking a traveler whether her trip stays in New York or continues elsewhere, passport and itinerary on the counter, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a U.S. customs officer at a JFK booth with a hand gesture suggesting \"here or elsewhere,\" questioning a young woman traveler who listens attentively, suitcase handle in hand; cool fluorescent arrivals-hall light, eye-level camera. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɚ jə ˈspɛndɪŋ ði ɪnˈtaɪɚ ˈwik ɪn nu ˈjɔrk | ɚ ˈtrævlɪŋ ˈɛlsˌwɛr/"
       }
     },
     {
       "id": "17",
       "text": "Just New York.",
       "speaker": "旅客",
-      "ipa": "/dʒʌst nu jɔrk/",
+      "ipa": "/dʒəs nu ˈjɔrk/",
       "image": "rednote/live-lep016/17.webp",
       "sourcePanels": [
         31
       ],
       "focus": "Just",
       "analysis": {
-        "translation": "只在纽约。",
+        "translation": "就在纽约。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — the limiting fragment answers the alternative question by choosing the first branch and excluding the second in two words.",
+          "explanation": "Yes — a natural short answer choosing the first option.",
           "evidence": [
-            "'Just' does the excluding; the place name does the choosing.",
-            "Short answers remain the interview's rhythm."
+            "\"Just\" meaning \"only\" is the normal spoken choice; \"Only New York\" would sound more formal.",
+            "The bare place name answers the alternative question without repeating the verb."
           ]
         },
         "terms": [
           {
-            "term": "just",
-            "chinese": "只；仅仅",
+            "term": "just (only)",
+            "chinese": "只；就",
             "ipa": "/dʒʌst/",
-            "originalMeaning": "In its limiting sense: only this and nothing else. Her whole trip is New York — no side trips.",
+            "originalMeaning": "Only, and nothing more; here it says New York is her only destination.",
             "synonyms": [
               "only",
-              "nothing but"
+              "simply",
+              "merely"
             ],
             "antonyms": [
-              "all over",
-              "several cities"
+              "also",
+              "as well as"
             ],
             "examples": [
-              "Just New York this trip.",
-              "Just the one bag."
+              "I'll just have a coffee, thanks.",
+              "It's just us tonight — the kids are at Grandma's."
             ],
-            "historicalEvolution": "From Latin justus, 'lawful, right'; the limiting adverb sense 'merely' has been standard for centuries."
+            "historicalEvolution": "From Latin iustus, \"righteous, exact,\" via Old French; the adverb sense \"exactly\" developed into \"only\" by the seventeenth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/dʒʌst nu jɔrk/",
-          "fastIpa": "/dʒʌst nu jɔrk/",
-          "carefulSpeakerGuide": "JUST New YORK",
+          "slowIpa": "/ˈdʒʌst nu ˈjɔrk/",
+          "fastIpa": "/dʒəs nu ˈjɔrk/",
+          "carefulSpeakerGuide": "JUST new YORK.",
           "fastSpeechFeatures": [
-            "Stress on both content words; the limit and the place.",
-            "A clean, final fall."
+            "\"Just New\": the t drops between [s] and [n], [dʒʌs nu].",
+            "\"just\" can weaken to [dʒəs] when the place name carries the stress."
           ],
-          "intonationAndChunking": "Just New YORK ↘ — scope closed in two words.",
-          "keyDifference": "Careful and fluent forms are identical."
+          "intonationAndChunking": "just New YORK. ↘ — one falling chunk; the focus is \"New York.\"",
+          "keyDifference": "Careful speech keeps the t in \"just\"; fluent speech says \"jus' new YORK.\""
         },
-        "naturalSpeechIpa": "/dʒʌst nu jɔrk/",
         "grammar": {
-          "structure": "An elliptical answer: '(I'm staying in) just New York', with the verb phrase carried over from his question.",
+          "structure": "Verbless fragment: focusing adverb \"Just\" + proper noun \"New York.\"",
           "points": [
             {
-              "label": "Limiting answer",
+              "label": "Focusing adverb",
               "excerpt": "Just New York",
-              "explanation": "'Just' before the chosen branch simultaneously rejects the unchosen one — the alternative question is answered without naming 'elsewhere' at all."
+              "explanation": "\"Just\" restricts the answer to New York and excludes \"elsewhere\"; the rest of the clause (\"I'm spending the week in\") is understood."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a traveler shaking her head slightly to show her trip stays in New York only, customs booth, daylight, medium close-up, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 close medium shot of a young woman at an airport immigration counter giving a short confident answer with a small shake of the head, customs officer's shoulder and booth glass in the foreground; cool even terminal lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/dʒəs nu ˈjɔrk/"
       }
     },
     {
       "id": "18",
       "text": "One night with my friend and six at the hotel.",
       "speaker": "旅客",
-      "ipa": "/wʌn naɪt wɪð maɪ frɛnd ən sɪks ətðə hoʊˈtɛl/",
+      "ipa": "/ˈwʌn ˈnaɪt̚ wɪð mə ˈfrɛnən ˈsɪks ət ðə hoʊˈtɛl/",
       "image": "rednote/live-lep016/18.webp",
       "sourcePanels": [
         32
       ],
       "focus": "at the hotel",
       "analysis": {
-        "translation": "朋友家住一晚，酒店住六晚。",
+        "translation": "在朋友家住一晚，酒店住六晚。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — breaking a stay into nights is exactly how American travelers and officers verify itineraries; her numbers add up to the week she declared, which is the point.",
+          "status": "shared",
+          "explanation": "Yes — a natural, compact breakdown of a stay, used in every variety of English.",
           "evidence": [
-            "One plus six equals seven nights — the arithmetic is the credibility.",
-            "Parallel fragments keep the accounting crisp."
+            "Counting lodging in \"nights\" (\"one night,\" \"six\") is how hotels and travelers state stays.",
+            "Leaving out the repeated noun in \"six\" (for \"six nights\") is normal."
           ]
         },
         "terms": [
           {
-            "term": "night",
-            "chinese": "（住宿计量的）晚",
-            "ipa": "/naɪt/",
-            "originalMeaning": "As a counting unit for stays: hotels, officers, and travelers all count trips in nights. Her week is seven nights, split one and six.",
+            "term": "(a number of) nights",
+            "chinese": "（住）……晚",
+            "ipa": "/naɪts/",
+            "originalMeaning": "Night as the counting unit for a stay at a hotel or someone's home; here it splits her week between two places.",
             "synonyms": [
-              "a night's stay",
-              "an overnight"
+              "overnights",
+              "evenings"
             ],
             "antonyms": [
-              "a day (sightseeing unit)"
+              "days"
             ],
             "examples": [
-              "Two nights in Boston, one in New York.",
-              "We booked six nights."
+              "The package deal includes three nights at a beach resort.",
+              "We booked two nights in Austin and one in San Antonio."
             ],
-            "historicalEvolution": "Old English niht; counting lodging by nights is the hospitality industry's universal standard."
+            "historicalEvolution": "From Old English niht; reckoning stays by nights is an old practice in Germanic languages."
+          },
+          {
+            "term": "at the hotel",
+            "chinese": "在酒店",
+            "ipa": "/æt ðə hoʊˈtɛl/",
+            "originalMeaning": "At the specific hotel already mentioned; here \"the\" points back to her Manhattan booking.",
+            "synonyms": [
+              "at my hotel",
+              "at the Manhattan hotel"
+            ],
+            "antonyms": [
+              "with my friend"
+            ],
+            "examples": [
+              "Let's meet at the hotel lobby at eight.",
+              "Breakfast at the hotel is included."
+            ],
+            "historicalEvolution": "An ordinary prepositional phrase; hotel was borrowed from French in the eighteenth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wʌn naɪt wɪð maɪ frɛnd ənd sɪks ət ðə hoʊˈtɛl/",
-          "fastIpa": "/wʌn naɪt wɪð maɪ frɛnd ən sɪks ətðə hoʊˈtɛl/",
-          "carefulSpeakerGuide": "ONE NIGHT with my FRIEND and SIX at the ho-TEL",
+          "slowIpa": "/ˈwʌn ˈnaɪt wɪð maɪ ˈfrɛnd | ænd ˈsɪks æt ðə hoʊˈtɛl/",
+          "fastIpa": "/ˈwʌn ˈnaɪt̚ wɪð mə ˈfrɛnən ˈsɪks ət ðə hoʊˈtɛl/",
+          "carefulSpeakerGuide": "ONE NIGHT with my FRIEND / and SIX at the ho-TEL.",
           "fastSpeechFeatures": [
-            "'and' shrinks to /ən/ between the two parts.",
-            "'at the' links as /ətðə/.",
-            "Parallel stress on 'one' and 'six', the two figures."
+            "\"night with\": the t is unreleased before w, [naɪt̚ wɪð].",
+            "\"friend and\": the d of \"friend\" drops and \"and\" weakens to [ən], giving [ˈfrɛnən].",
+            "\"at the\": \"at\" weakens to [ət] with an unreleased t."
           ],
-          "intonationAndChunking": "One night with my friend / and six at the hoTEL ↘ — the week, fully accounted.",
-          "keyDifference": "Fluent delivery shrinks 'and' and links 'at the'; careful delivery restores them."
+          "intonationAndChunking": "ONE night with my FRIEND ↗ / and SIX at the hoTEL. ↘ — two parallel chunks; contrastive stress on \"one\" and \"six.\"",
+          "keyDifference": "Careful speech pronounces \"friend / and\" separately; fluent speech merges them into \"FREN-un.\""
         },
-        "naturalSpeechIpa": "/wʌn naɪt wɪð maɪ frɛnd ən sɪks ətðə hoʊˈtɛl/",
         "grammar": {
-          "structure": "Two parallel elliptical phrases: 'One night with my friend' + 'and six (nights) at the hotel', both objects of the unspoken 'I'm spending'.",
+          "structure": "Verbless coordinated fragment: \"One night with my friend\" + \"and\" + \"six at the hotel\"; \"nights\" and the verb \"I'm staying\" are understood.",
           "points": [
             {
-              "label": "Parallel ellipsis",
+              "label": "Noun ellipsis after a numeral",
+              "excerpt": "six at the hotel",
+              "explanation": "\"six\" stands for \"six nights\"; the noun is dropped because it was just said, avoiding repetition."
+            },
+            {
+              "label": "Parallel coordination",
               "excerpt": "One night with my friend and six at the hotel",
-              "explanation": "The second phrase drops the repeated noun 'nights'; the parallel structure (number + night(s) + place) lets the officer sum the stay at a glance."
+              "explanation": "Both halves have the same pattern, number + place phrase, so the contrast is easy to hear."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a traveler counting her nights on her fingers at a customs booth — one with her friend, six at the hotel — officer following the math, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman at a JFK immigration counter counting on her fingers as she explains her stay to a customs officer, hotel printout on the counter; cool fluorescent light, eye-level camera. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwʌn ˈnaɪt̚ wɪð mə ˈfrɛnən ˈsɪks ət ðə hoʊˈtɛl/"
       }
     },
     {
       "id": "19",
       "text": "When's your flight home?",
       "speaker": "官员",
-      "ipa": "/wɛnz jɚ flaɪt hoʊm/",
+      "ipa": "/ˈwɛnʒɚ ˈflaɪt̚ ˈhoʊm/",
       "image": "rednote/live-lep016/19.webp",
       "sourcePanels": [
         34
       ],
       "focus": "flight home",
       "analysis": {
-        "translation": "你回程的航班是什么时候？",
+        "translation": "你哪天的航班回去？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the departure question completes the officer's check; 'flight home' is the everyday phrase, and the contracted 'When's' keeps it conversational.",
+          "status": "shared",
+          "explanation": "Yes — natural and conversational; \"flight home\" is the everyday way to say a return flight.",
           "evidence": [
-            "A return date proves the visit is temporary.",
-            "The question expects a day or date, which she has ready."
+            "\"flight home\" uses the adverb \"home\" after the noun, idiomatic in all varieties.",
+            "\"When's\" is the normal spoken contraction of \"When is.\""
           ]
         },
         "terms": [
           {
             "term": "flight home",
-            "chinese": "回程航班",
-            "ipa": "/flaɪt hoʊm/",
-            "originalMeaning": "The flight that takes one back home. For a visitor, its date is the anchor of the whole itinerary.",
+            "chinese": "回程航班；回家的航班",
+            "ipa": "/ˈflaɪt ˈhoʊm/",
+            "originalMeaning": "The flight that takes someone back to where they live; here the officer wants to confirm she will leave.",
             "synonyms": [
               "return flight",
               "flight back"
             ],
             "antonyms": [
-              "outbound flight",
-              "flight here"
+              "outbound flight"
             ],
             "examples": [
-              "When's your flight home?",
-              "My flight home is Tuesday."
+              "My flight home got delayed, so I had an extra night in Denver.",
+              "What time is your flight home on Sunday?"
             ],
-            "historicalEvolution": "'Home' as a destination adverb is Old English ham; pairing it with travel verbs and nouns is a long-standing pattern."
+            "historicalEvolution": "Flight in the aviation sense dates from the early twentieth century; \"home\" as an adverb of direction (\"go home\") is Old English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wɛnz jɔr flaɪt hoʊm/",
-          "fastIpa": "/wɛnz jɚ flaɪt hoʊm/",
+          "slowIpa": "/ˈwɛnz jʊr ˈflaɪt ˈhoʊm/",
+          "fastIpa": "/ˈwɛnʒɚ ˈflaɪt̚ ˈhoʊm/",
           "carefulSpeakerGuide": "WHEN'S your FLIGHT HOME?",
           "fastSpeechFeatures": [
-            "'your' weakens to /jɚ/.",
-            "The question rises evenly on 'home'."
+            "\"When's your\": [z] + [j] merge into [ʒ], giving [ˈwɛnʒɚ].",
+            "\"flight home\": the t is unreleased before h."
           ],
-          "intonationAndChunking": "When's your flight HOME? ↗ — the last itinerary fact.",
-          "keyDifference": "Fluent delivery weakens 'your'; careful delivery restores it."
+          "intonationAndChunking": "When's your flight HOME? ↘ — a falling wh-question; the focus is \"home.\"",
+          "keyDifference": "Careful: \"WHEN'S / YOUR\"; fluent: \"WHEN-zher FLIGHT HOME.\""
         },
-        "naturalSpeechIpa": "/wɛnz jɚ flaɪt hoʊm/",
         "grammar": {
-          "structure": "A wh-question: contracted 'When's' (= When is) + subject 'your flight home'.",
+          "structure": "Wh-question: \"When\" + contracted \"is\" + subject \"your flight home.\"",
           "points": [
             {
-              "label": "Contracted question word",
-              "excerpt": "When's your flight home",
-              "explanation": "'When's' fuses the question word and the copula — the standard spoken form; the uncontracted 'When is' would sound formal and slow."
+              "label": "Adverb as a postmodifier",
+              "excerpt": "flight home",
+              "explanation": "\"home\" is an adverb of direction placed after the noun, meaning \"flight to your home\"; English doesn't say \"flight to home.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a customs officer asking about a traveler's return flight, her printed itinerary ready on the counter, airport booth, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a customs officer at an airport booth holding a passport and asking a question, looking at a young woman traveler who reaches into her bag for a document; cool fluorescent light, eye-level camera. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwɛnʒɚ ˈflaɪt̚ ˈhoʊm/"
       }
     },
     {
       "id": "20",
       "text": "Next Tuesday.",
       "speaker": "旅客",
-      "ipa": "/nɛkst ˈtuzdeɪ/",
+      "ipa": "/nɛks ˈtuzdeɪ/",
       "image": "rednote/live-lep016/20.webp",
       "sourcePanels": [
         36
@@ -1343,64 +1491,63 @@
       "analysis": {
         "translation": "下周二。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a day-name answer is all the question needs. Note for travelers: in American usage 'next Tuesday' can occasionally be ambiguous between this coming Tuesday and the one after; here her printed itinerary removes any doubt.",
+          "status": "shared",
+          "explanation": "Yes — natural; note that \"next Tuesday\" can be ambiguous, so Americans sometimes say \"Tuesday next week\" or give the date to be clear.",
           "evidence": [
-            "The answer matches the itinerary she is about to hand over.",
-            "Day answers keep the interview's brisk rhythm."
+            "\"next\" + weekday takes no preposition; \"on next Tuesday\" is wrong.",
+            "Speakers disagree on whether \"next Tuesday\" means the coming Tuesday or the one after; context here, a week-long trip, settles it."
           ]
         },
         "terms": [
           {
             "term": "next Tuesday",
             "chinese": "下周二",
-            "ipa": "/nɛkst ˈtuzdeɪ/",
-            "originalMeaning": "The Tuesday of the coming week — her departure day, seven nights after arrival.",
+            "ipa": "/ˌnɛkst ˈtuzdeɪ/",
+            "originalMeaning": "The Tuesday of the following week, or for some speakers the next Tuesday to come; here it is the date of her return flight.",
             "synonyms": [
-              "Tuesday of next week",
-              "a week from Tuesday (explicit form)"
+              "Tuesday next week",
+              "a week from Tuesday"
             ],
             "antonyms": [
-              "last Tuesday",
-              "this Tuesday (the nearer one, in some uses)"
+              "last Tuesday"
             ],
             "examples": [
-              "My flight is next Tuesday.",
-              "See you next Tuesday."
+              "The report is due next Tuesday, not this one.",
+              "Can we push the call to next Tuesday?"
             ],
-            "historicalEvolution": "Tuesday is Old English Tiwesdæg, the day of the god Tiw; 'next' is the superlative of 'nigh', nearest in time."
+            "historicalEvolution": "Tuesday comes from Old English Tīwesdæg, the day of the god Tiw; \"next\" + a weekday has always been somewhat ambiguous."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/nɛkst ˈtuzdeɪ/",
-          "fastIpa": "/nɛkst ˈtuzdeɪ/",
-          "carefulSpeakerGuide": "NEXT TUES-day",
+          "slowIpa": "/ˈnɛkst ˈtuzdeɪ/",
+          "fastIpa": "/nɛks ˈtuzdeɪ/",
+          "carefulSpeakerGuide": "NEXT TUES-day.",
           "fastSpeechFeatures": [
-            "Two calm beats; stress on both words.",
-            "A factual fall, backed by the paper."
+            "\"Next Tuesday\": the t of \"next\" drops before the t of \"Tuesday,\" [nɛks ˈtuzdeɪ].",
+            "\"Tuesday\": American speech uses [tu], without a [j]; the last syllable may weaken to [di]."
           ],
-          "intonationAndChunking": "Next TUESDAY ↘ — the departure, named.",
-          "keyDifference": "Careful and fluent forms are identical."
+          "intonationAndChunking": "next TUESday. ↘ — one falling chunk; the focus is \"Tuesday.\"",
+          "keyDifference": "Careful speech pronounces both t's; fluent speech says \"nex TOOZ-day.\""
         },
-        "naturalSpeechIpa": "/nɛkst ˈtuzdeɪ/",
         "grammar": {
-          "structure": "An elliptical answer: the time phrase 'Next Tuesday' standing in for '(My flight home is) next Tuesday'.",
+          "structure": "Verbless fragment: noun phrase \"Next Tuesday\" used as a time adverbial; \"It's\" is understood.",
           "points": [
             {
-              "label": "Time-phrase answer",
+              "label": "Time noun phrase without a preposition",
               "excerpt": "Next Tuesday",
-              "explanation": "When-questions about schedules are answered by the time expression alone; the flight itself is carried over from his question."
+              "explanation": "With \"next,\" \"last\" or \"this,\" a weekday works as an adverbial without \"on.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a traveler naming her departure day at a customs booth, tapping her return itinerary on the counter, daylight, medium close-up, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 close medium shot of a young woman at a JFK immigration counter answering calmly while holding a printed flight itinerary folded in her hand; customs officer in soft focus, cool terminal light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/nɛks ˈtuzdeɪ/"
       }
     },
     {
       "id": "21",
       "text": "Seven nights overall.",
       "speaker": "旅客",
-      "ipa": "/ˈsɛvən naɪts ˌoʊvɚˈɔl/",
+      "ipa": "/ˈsɛvn̩ ˈnaɪtsoʊvɚˈɔl/",
       "image": "rednote/live-lep016/21.webp",
       "sourcePanels": [
         37
@@ -1409,11 +1556,11 @@
       "analysis": {
         "translation": "总共七晚。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the summary fragment totals her split stay, and 'overall' as a summarizing tail is natural American itinerary talk.",
+          "status": "shared",
+          "explanation": "Yes — understandable and acceptable, though in casual American speech \"Seven nights total\" or \"seven nights in all\" is the more usual way to sum a count.",
           "evidence": [
-            "The total confirms the one-week declaration she opened with.",
-            "Officers listen for exactly this consistency."
+            "\"overall\" at the end works, but Americans tend to use it for overall impressions or results rather than adding up a count.",
+            "The common conversational American choice is \"total\" after the noun: \"Seven nights total.\""
           ]
         },
         "terms": [
@@ -1421,53 +1568,54 @@
             "term": "overall",
             "chinese": "总共；总体上",
             "ipa": "/ˌoʊvɚˈɔl/",
-            "originalMeaning": "Counting everything together. One night plus six nights makes seven nights overall — her full stay in one figure.",
+            "originalMeaning": "Taking everything into account, in total; here it sums the one plus six nights.",
             "synonyms": [
               "in total",
-              "altogether",
+              "total",
               "in all"
             ],
             "antonyms": [
-              "per night",
-              "separately"
+              "separately",
+              "individually"
             ],
             "examples": [
-              "Seven nights overall.",
-              "The trip costs two thousand overall."
+              "Overall, the move went better than we expected.",
+              "The project took about three months overall."
             ],
-            "historicalEvolution": "From the phrase 'over all', above everything counted together; the summarizing adverb has been standard since the 19th century."
+            "historicalEvolution": "A compound of over and all; the adverb sense \"taken as a whole\" became common in the twentieth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈsɛvən naɪts ˌoʊvɚˈɔl/",
-          "fastIpa": "/ˈsɛvən naɪts ˌoʊvɚˈɔl/",
-          "carefulSpeakerGuide": "SEV-en NIGHTS O-ver-ALL",
+          "slowIpa": "/ˈsɛvən ˈnaɪts ˌoʊvɚˈɔl/",
+          "fastIpa": "/ˈsɛvn̩ ˈnaɪtsoʊvɚˈɔl/",
+          "carefulSpeakerGuide": "SEV-en NIGHTS / o-ver-ALL.",
           "fastSpeechFeatures": [
-            "Stress lands on 'seven' and the final '-all'.",
-            "A summing-up fall closes the account."
+            "\"Seven\": the second syllable becomes syllabic [n̩], [ˈsɛvn̩].",
+            "\"nights overall\": the final [s] links to the vowel of \"overall.\"",
+            "\"overall\" as an adverb takes primary stress on \"all,\" [ˌoʊvɚˈɔl]."
           ],
-          "intonationAndChunking": "Seven nights o-ver-ALL ↘ — the books balance.",
-          "keyDifference": "Little reduction occurs; totals are stated clearly."
+          "intonationAndChunking": "SEVen nights overALL. ↘ — one falling group; the focus is \"seven.\"",
+          "keyDifference": "Careful speech separates \"nights / overall\"; fluent speech links them into \"NIGHT-soh-ver-ALL.\""
         },
-        "naturalSpeechIpa": "/ˈsɛvən naɪts ˌoʊvɚˈɔl/",
         "grammar": {
-          "structure": "A summary fragment: quantity phrase 'Seven nights' + summarizing adverb 'overall'.",
+          "structure": "Verbless fragment: noun phrase \"Seven nights\" + sentence-final adverb \"overall\"; \"It's\" is understood.",
           "points": [
             {
-              "label": "Summing fragment",
-              "excerpt": "Seven nights overall",
-              "explanation": "The fragment performs arithmetic in public: it adds the two stays and presents the total for verification, with 'overall' marking the figure as the grand total."
+              "label": "Adverb in final position",
+              "excerpt": "overall",
+              "explanation": "Placed after the noun phrase, \"overall\" means \"in total\"; at the start (\"Overall, ...\") it would mean \"generally speaking.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a traveler summarizing her seven-night stay at a customs booth while the officer checks the figures against her papers, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman at an immigration counter summing up her trip to a customs officer, her hands resting on a printed itinerary on the counter; officer nodding, cool fluorescent light, eye-level camera. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈsɛvn̩ ˈnaɪtsoʊvɚˈɔl/"
       }
     },
     {
       "id": "22",
       "text": "Here's my return itinerary.",
       "speaker": "旅客",
-      "ipa": "/hɪrz maɪ rɪˈtɚn aɪˈtɪnəˌrɛri/",
+      "ipa": "/hɪrz mə rɪˈtɝnaɪˈtɪnəˌrɛri/",
       "image": "rednote/live-lep016/22.webp",
       "sourcePanels": [
         38
@@ -1476,74 +1624,57 @@
       "analysis": {
         "translation": "这是我的返程行程单。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — presenting a return itinerary is the strongest documentary proof of a temporary visit, and 'Here's my...' is again the handing-over formula.",
+          "status": "shared",
+          "explanation": "Yes — natural travel vocabulary; Americans also commonly say \"Here's my return flight\" or \"my flight info.\"",
           "evidence": [
-            "'itinerary' is the standard word for a trip's schedule document.",
-            "'return' marks the homeward half of the trip."
+            "\"itinerary\" is the standard word for a flight confirmation listing dates and flights.",
+            "\"return\" before a noun (\"return flight\") is normal in American English; only \"return ticket\" is British, where Americans say \"round-trip ticket.\""
           ]
         },
         "terms": [
           {
-            "term": "itinerary",
-            "chinese": "行程单",
-            "ipa": "/aɪˈtɪnəˌrɛri/",
-            "originalMeaning": "A document listing a trip's flights, dates, and stays. Her return itinerary proves the flight home exists and is booked.",
+            "term": "return itinerary",
+            "chinese": "返程行程单",
+            "ipa": "/rɪˈtɝn aɪˈtɪnəˌrɛri/",
+            "originalMeaning": "A document listing the flight back home with dates and flight numbers; here it proves she will leave the country.",
             "synonyms": [
-              "schedule",
-              "travel plan",
-              "booking record"
-            ],
-            "antonyms": [],
-            "examples": [
-              "Send me your itinerary.",
-              "The itinerary shows a Tuesday return."
-            ],
-            "historicalEvolution": "From Latin itinerarius, 'of a journey', from iter, 'a road or journey'; the document sense is a modern travel standard."
-          },
-          {
-            "term": "return",
-            "chinese": "返程的",
-            "ipa": "/rɪˈtɚn/",
-            "originalMeaning": "As an adjective, homeward-bound: a return flight or itinerary goes back to where the trip began.",
-            "synonyms": [
-              "homeward",
-              "round-trip (the pair)"
+              "return flight details",
+              "flight confirmation",
+              "e-ticket"
             ],
             "antonyms": [
-              "outbound",
-              "one-way"
+              "outbound itinerary"
             ],
             "examples": [
-              "A return ticket costs less.",
-              "Book the return for Tuesday."
+              "The airline emailed my return itinerary after I changed the date.",
+              "Keep a printed copy of your return itinerary in case your phone dies."
             ],
-            "historicalEvolution": "From Old French retourner, 'to turn back'; the travel sense of a homeward leg is standard since the railway era."
+            "historicalEvolution": "Itinerary comes from Late Latin itinerarium, \"account of a journey,\" from iter, \"journey\"; its use for a flight schedule document is modern."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/hɪrz maɪ rɪˈtɚn aɪˈtɪnəˌrɛri/",
-          "fastIpa": "/hɪrz maɪ rɪˈtɚn aɪˈtɪnəˌrɛri/",
-          "carefulSpeakerGuide": "HERE'S my re-TURN i-TIN-er-ar-y",
+          "slowIpa": "/ˈhɪrz maɪ rɪˈtɝn aɪˈtɪnəˌrɛri/",
+          "fastIpa": "/hɪrz mə rɪˈtɝnaɪˈtɪnəˌrɛri/",
+          "carefulSpeakerGuide": "HERE'S my re-TURN / i-TIN-er-air-y.",
           "fastSpeechFeatures": [
-            "'itinerary' compresses toward four syllables in fluent speech.",
-            "Stress lands on '-tin-', the word's anchor."
+            "\"return itinerary\": the n links to the vowel of \"itinerary.\"",
+            "\"itinerary\": American speech keeps a secondary stress on [ˌrɛr], unlike British [-rəri]."
           ],
-          "intonationAndChunking": "Here's my return iTINerary ↘ — the final proof, presented.",
-          "keyDifference": "Fluent delivery compresses 'itinerary'; careful delivery gives it five syllables."
+          "intonationAndChunking": "Here's my return iTINerary. ↘ — one falling group; the focus is \"itinerary.\"",
+          "keyDifference": "Careful speech gives \"itinerary\" five syllables, \"eye-TIN-er-air-ee\"; fluent speech keeps them but blends \"re-TUR-nye-TIN.\""
         },
-        "naturalSpeechIpa": "/hɪrz maɪ rɪˈtɚn aɪˈtɪnəˌrɛri/",
         "grammar": {
-          "structure": "A presentative sentence: 'Here's' + noun phrase 'my return itinerary'.",
+          "structure": "Presentative clause: \"Here\" + contracted \"is\" + subject \"my return itinerary.\"",
           "points": [
             {
-              "label": "Handing-over formula",
-              "excerpt": "Here's my return itinerary",
-              "explanation": "As with the reservation, 'Here's + document' presents evidence for inspection; producing it unprompted ends the line of questioning."
+              "label": "Noun used as a modifier",
+              "excerpt": "return itinerary",
+              "explanation": "\"return\" is a noun modifying \"itinerary,\" meaning \"for the return trip\"; English often stacks nouns this way."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a traveler handing a printed return itinerary across a customs counter, flight date visible in her gesture toward the page, daylight, medium close-up, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 close-up at an immigration counter: a young woman's hand passes a printed flight itinerary through the booth window to a customs officer's waiting hand, her passport tucked under it; shallow depth of field, cool terminal light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hɪrz mə rɪˈtɝnaɪˈtɪnəˌrɛri/"
       }
     },
     {
@@ -1559,129 +1690,128 @@
       "analysis": {
         "translation": "好的。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the officer's flat 'Okay.' is the neutral receipt signal: the documents check out and the interview is effectively over.",
+          "status": "shared",
+          "explanation": "Yes — the universal acknowledgment; American in origin but now used everywhere English is spoken.",
           "evidence": [
-            "Its even tone gives nothing away, as official acknowledgment should.",
-            "What follows is the closing courtesy, not another question."
+            "\"Okay\" here signals the officer is satisfied and closing the interview.",
+            "The word originated in American English but is no longer regionally marked."
           ]
         },
         "terms": [
           {
             "term": "okay",
-            "chinese": "好的（收到）",
+            "chinese": "好的；行",
             "ipa": "/oʊˈkeɪ/",
-            "originalMeaning": "The all-purpose acknowledgment, here in its official key: information received and accepted.",
+            "originalMeaning": "An expression of agreement, acceptance or acknowledgment; here it signals the officer accepts her answers.",
             "synonyms": [
-              "alright",
-              "understood",
-              "very well"
+              "all right",
+              "fine",
+              "got it"
             ],
             "antonyms": [
-              "wait",
-              "one more thing"
+              "no way",
+              "hold on"
             ],
             "examples": [
-              "Okay, you're set.",
-              "Okay. Enjoy your stay."
+              "Okay, let's get started.",
+              "Is it okay if I leave a little early today?"
             ],
-            "historicalEvolution": "First printed in 1839 in Boston as a joking abbreviation of 'oll korrect'; its official use shows how completely it has been absorbed into American speech."
+            "historicalEvolution": "Most scholars trace it to \"O.K.,\" a jokey abbreviation of \"oll korrect\" in Boston newspapers in 1839, popularized by the 1840 presidential campaign."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/oʊˈkeɪ/",
+          "slowIpa": "/ˌoʊˈkeɪ/",
           "fastIpa": "/oʊˈkeɪ/",
-          "carefulSpeakerGuide": "o-KAY",
+          "carefulSpeakerGuide": "o-KAY.",
           "fastSpeechFeatures": [
-            "A level, professional fall.",
-            "No warmth added, none needed."
+            "\"Okay\": the first syllable is short and may weaken to [ə] or [m̩], giving [əˈkeɪ] in quick speech."
           ],
-          "intonationAndChunking": "O-KAY ↘ — the file closes.",
-          "keyDifference": "Careful and fluent forms are identical."
+          "intonationAndChunking": "oKAY. ↘ — a single falling word showing closure.",
+          "keyDifference": "Carefully both syllables are full; in quick acknowledgment it can shrink toward \"uh-KAY.\""
         },
-        "naturalSpeechIpa": "/oʊˈkeɪ/",
         "grammar": {
-          "structure": "A standalone discourse token functioning as a complete response.",
+          "structure": "Single-word discourse marker used as a complete turn.",
           "points": [
             {
-              "label": "Receipt token",
+              "label": "Discourse marker",
               "excerpt": "Okay",
-              "explanation": "The token acknowledges the whole file of answers at once; the accepted content is the entire itinerary she has presented."
+              "explanation": "Works on its own as an acknowledgment and a signal that the exchange is moving to a close."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a customs officer giving a small neutral nod over a traveler's documents, passport stamp within reach, daylight, medium close-up, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a U.S. customs officer at a JFK booth handing a passport back to a young woman traveler with a brief nod, her itinerary on the counter; cool fluorescent light, eye-level camera. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/oʊˈkeɪ/"
       }
     },
     {
       "id": "24",
       "text": "Enjoy your stay.",
       "speaker": "官员",
-      "ipa": "/ɪnˈdʒɔɪ jɚ steɪ/",
+      "ipa": "/ɪnˈdʒɔɪjɚ ˈsteɪ/",
       "image": "rednote/live-lep016/24.webp",
       "sourcePanels": [
         42
       ],
       "focus": "Enjoy your stay",
       "analysis": {
-        "translation": "祝你旅途愉快。",
+        "translation": "祝您在这儿玩得愉快。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'Enjoy your stay' is the standard American closing courtesy from officers and hotel staff alike; from an officer, it is also the signal that she is cleared.",
+          "status": "shared",
+          "explanation": "Yes — the standard friendly closing that border officers and hotel staff use everywhere in English.",
           "evidence": [
-            "The wish replaces the interview's questions — the encounter's power balance relaxes.",
-            "Travelers hear it at booths and front desks across the US."
+            "\"Enjoy your stay\" is a fixed courtesy formula, so it sounds routine rather than personal.",
+            "\"stay\" as a noun means the whole period of the visit."
           ]
         },
         "terms": [
           {
-            "term": "enjoy your stay",
-            "chinese": "祝你停留愉快",
-            "ipa": "/ɪnˈdʒɔɪ jɔr steɪ/",
-            "originalMeaning": "The set parting wish for a visitor: may your time here be pleasant. From the officer, it doubles as clearance.",
+            "term": "Enjoy your stay",
+            "chinese": "祝您逗留愉快",
+            "ipa": "/ɛnˈdʒɔɪ jʊr ˈsteɪ/",
+            "originalMeaning": "A polite formula wishing a visitor a pleasant time during their visit; here it signals she has been admitted.",
             "synonyms": [
-              "have a good trip",
-              "welcome to New York",
-              "have a nice stay"
+              "Have a great trip",
+              "Have a nice visit",
+              "Welcome to the U.S."
             ],
             "antonyms": [],
             "examples": [
-              "Enjoy your stay in Chicago.",
-              "Thanks — enjoy your stay!"
+              "Here's your key card — enjoy your stay!",
+              "Thanks for choosing us, and enjoy your stay in Miami."
             ],
-            "historicalEvolution": "'Enjoy' comes from Old French enjoir, 'to give joy'; the formula is the hospitality and border-crossing standard."
+            "historicalEvolution": "\"stay\" as a noun for a period of residence dates from the sixteenth century; the hospitality formula is twentieth-century service language."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ɪnˈdʒɔɪ jɔr steɪ/",
-          "fastIpa": "/ɪnˈdʒɔɪ jɚ steɪ/",
-          "carefulSpeakerGuide": "en-JOY your STAY",
+          "slowIpa": "/ɛnˈdʒɔɪ jʊr ˈsteɪ/",
+          "fastIpa": "/ɪnˈdʒɔɪjɚ ˈsteɪ/",
+          "carefulSpeakerGuide": "en-JOY your STAY.",
           "fastSpeechFeatures": [
-            "'your' weakens to /jɚ/.",
-            "A warm falling close — the interview's friendliest sentence."
+            "\"Enjoy your\": the glide of \"enjoy\" runs into \"your,\" which weakens to [jɚ].",
+            "\"Enjoy\": the first syllable often weakens to [ɪn]."
           ],
-          "intonationAndChunking": "Enjoy your STAY ↘ — clearance, wrapped in a wish.",
-          "keyDifference": "Fluent delivery weakens 'your'; careful delivery restores it."
+          "intonationAndChunking": "enJOY your STAY. ↘ — one falling group; the focus is \"stay.\"",
+          "keyDifference": "Careful speech separates \"enjoy / your\"; fluent speech says \"in-JOY-yer STAY.\""
         },
-        "naturalSpeechIpa": "/ɪnˈdʒɔɪ jɚ steɪ/",
         "grammar": {
-          "structure": "An imperative wish formula: verb 'Enjoy' + object 'your stay', with the subject 'you' understood.",
+          "structure": "Imperative clause: verb \"Enjoy\" + object \"your stay.\"",
           "points": [
             {
-              "label": "Closing imperative",
+              "label": "Imperative as a well-wish",
               "excerpt": "Enjoy your stay",
-              "explanation": "The imperative here is a wish, not a command — the same grammar as 'Have fun' or 'Sleep well', used to close encounters kindly."
+              "explanation": "The imperative here expresses a polite wish, not an order, as in \"Have a nice day.\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a customs officer handing a passport back with a courteous smile and a parting wish, traveler relaxing, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a smiling U.S. customs officer at a JFK booth handing back a stamped passport to a young woman traveler, who takes it with relief and grabs her suitcase handle; cool fluorescent light with a warm glow from the exit beyond, eye-level camera. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪnˈdʒɔɪjɚ ˈsteɪ/"
       }
     },
     {
       "id": "25",
       "text": "Thank you.",
       "speaker": "旅客",
-      "ipa": "/θæŋk jə/",
+      "ipa": "/ˈθæŋkjə/",
       "image": "rednote/live-lep016/25.webp",
       "sourcePanels": [
         44
@@ -1691,53 +1821,52 @@
         "translation": "谢谢。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — the plain, complete 'Thank you' is the right register at the end of an official encounter: courteous, brief, and final.",
+          "explanation": "Yes — the standard polite thanks, natural everywhere.",
           "evidence": [
-            "The full form, not the casual 'thanks', matches the formality of the booth.",
-            "It closes the interview on good terms."
+            "\"Thank you\" is slightly more polite than \"Thanks,\" which suits speaking to an official."
           ]
         },
         "terms": [
           {
             "term": "thank you",
             "chinese": "谢谢",
-            "ipa": "/θæŋk ju/",
-            "originalMeaning": "The complete gratitude formula. She thanks the officer as she takes her passport back and leaves the booth.",
+            "ipa": "/ˈθæŋk ju/",
+            "originalMeaning": "A polite expression of gratitude; here it closes the exchange as she is admitted.",
             "synonyms": [
               "thanks",
-              "thank you very much"
+              "much appreciated",
+              "thanks so much"
             ],
             "antonyms": [],
             "examples": [
-              "Thank you, officer.",
-              "Thank you for your help."
+              "Thank you for waiting — the doctor will see you now.",
+              "Thank you so much for the ride."
             ],
-            "historicalEvolution": "Short for 'I thank you'; 'thank' is Old English þanc, originally 'thought, gratitude'."
+            "historicalEvolution": "Short for \"I thank you\"; thank comes from Old English þancian, and the subjectless form is recorded from late Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/θæŋk ju/",
-          "fastIpa": "/θæŋk jə/",
-          "carefulSpeakerGuide": "THANK you",
+          "slowIpa": "/ˈθæŋk ju/",
+          "fastIpa": "/ˈθæŋkjə/",
+          "carefulSpeakerGuide": "THANK you.",
           "fastSpeechFeatures": [
-            "'you' may weaken to /jə/ even in a formal close.",
-            "A courteous fall ends the encounter."
+            "\"Thank you\": the k links into [j], and \"you\" may weaken to [jə]."
           ],
-          "intonationAndChunking": "THANK you ↘ — gratitude, and goodbye.",
-          "keyDifference": "Fluent delivery may soften 'you'; careful delivery keeps it full for formality."
+          "intonationAndChunking": "THANK you. ↘ — one falling group; the stress is on \"thank.\"",
+          "keyDifference": "Careful speech gives \"you\" a full [u]; fluent speech says \"THANK-yuh.\""
         },
-        "naturalSpeechIpa": "/θæŋk jə/",
         "grammar": {
-          "structure": "A gratitude formula: '(I) thank you', with the subject conventionally dropped.",
+          "structure": "Fixed expression: verb \"Thank\" + object \"you,\" with the subject \"I\" omitted.",
           "points": [
             {
-              "label": "Closing formula",
+              "label": "Fixed expression (subject omitted)",
               "excerpt": "Thank you",
-              "explanation": "The formula completes the encounter's ritual arc — questions, proof, clearance, thanks — in the two words every traveler should have ready."
+              "explanation": "Historically \"I thank you\"; the subject is always dropped in this formula."
             }
           ]
         },
-        "imagePrompt": "Photorealistic photo of a traveler accepting her stamped passport back at a customs booth with a grateful nod, turning toward the exit, daylight, medium shot, no text or logos."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman walking away from a JFK immigration booth with her suitcase, turning back with a grateful smile and a small wave to the customs officer; bright arrivals hall, natural daylight through tall windows. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈθæŋkjə/"
       }
     }
   ]

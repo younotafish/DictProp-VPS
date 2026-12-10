@@ -1,773 +1,913 @@
 {
- "id": "betty-ep43",
- "source": "betty",
- "title": "瑞士：一张又冷又贵的明信片",
- "eyebrow": "Betty场景英语练口语",
- "description": "明信片般的风景，连空气都要收费——结果一杯咖啡 12 法郎，还被三秒喝完。一集学会 that's X for you、charge for、in 3 seconds 等说法。",
- "level": "B1–B2",
- "accent": "rose",
- "sourceUrl": "https://www.rednote.com/discovery/item/6abcbbac000000001303e0fb?type=video&xsec_token=ABQL_FnboaISjZjaBRq_ZUcQhr2WzBECYQagnAfDZizPY=&xsec_source=pc_share",
- "sourceNote": "原视频 © Betty场景英语练口语 · 小红书",
- "sentences": [
-  {
-   "id": "01",
-   "text": "Henry, look at those mountains.",
-   "speaker": "Betty",
-   "ipa": "/ˈhɛnri lʊk æt ðoʊz ˈmaʊntənz/",
-   "image": "rednote/betty-ep43/01.webp",
-   "sourcePanels": [
-    1
-   ],
-   "focus": "look at",
-   "analysis": {
-    "translation": "亨利，看那些山。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Look at those mountains' is the natural traveler's imperative; 'those' (not 'these') correctly marks the mountains as distant, and the vocative name-first call is standard.",
-     "evidence": [
-      "'Look at' is the default verb for directing someone's gaze at scenery.",
-      "Distant plural demonstrative 'those' is the right choice for a mountain range."
-     ]
-    },
-    "terms": [
-     {
-      "term": "look at",
-      "chinese": "看；瞧（把视线投向）",
-      "ipa": "/lʊk æt/",
-      "originalMeaning": "To direct your eyes toward something, often with attention or admiration. With scenery it is an invitation to share the view, not just a command.",
-      "synonyms": [
-       "check out",
-       "take a look at"
+  "id": "betty-ep43",
+  "source": "betty",
+  "title": "瑞士：一张又冷又贵的明信片",
+  "eyebrow": "Betty场景英语练口语",
+  "description": "明信片般的风景，连空气都要收费——结果一杯咖啡 12 法郎，还被三秒喝完。一集学会 that's X for you、charge for、in 3 seconds 等说法。",
+  "level": "B1–B2",
+  "accent": "rose",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6abcbbac000000001303e0fb?type=video&xsec_token=ABQL_FnboaISjZjaBRq_ZUcQhr2WzBECYQagnAfDZizPY=&xsec_source=pc_share",
+  "sourceNote": "原视频 © Betty场景英语练口语 · 小红书",
+  "sentences": [
+    {
+      "id": "01",
+      "text": "Henry, look at those mountains.",
+      "speaker": "Betty",
+      "ipa": "/ˈhɛnri ˈlʊkət ðoʊz ˈmaʊʔn̩z/",
+      "image": "rednote/betty-ep43/01.webp",
+      "sourcePanels": [
+        1
       ],
-      "antonyms": [
-       "look away from"
-      ],
-      "examples": [
-       "Look at those clouds — a storm is coming.",
-       "Look at this view!"
-      ],
-      "historicalEvolution": "'Look' comes from Old English locian; 'look at' for directing attention has been the standard pattern for centuries."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈhɛnri lʊk æt ðoʊz ˈmaʊntənz/",
-     "fastIpa": "/ˈhɛnri lʊk æt ðoʊz ˈmaʊntənz/",
-     "carefulSpeakerGuide": "HEN-ry, LOOK at those MOUN-tains",
-     "fastSpeechFeatures": [
-      "'mountains' in General American is two syllables with a glottalized middle: /ˈmaʊnʔənz/ in casual speech.",
-      "The name and the command form two quick beats."
-     ],
-     "intonationAndChunking": "Henry ↘ / look at those MOUN-tains ↓ — focus on 'those mountains', the spectacle being shared.",
-     "keyDifference": "Careful delivery enunciates 'mountains' fully; fluent delivery compresses its middle, as most Americans do."
-    },
-    "naturalSpeechIpa": "/ˈhɛnri lʊk æt ðoʊz ˈmaʊntənz/",
-    "grammar": {
-     "structure": "Vocative 'Henry' + imperative: verb 'look' + preposition 'at' + demonstrative noun phrase 'those mountains'.",
-     "points": [
-      {
-       "label": "Imperative with a vocative",
-       "excerpt": "Henry, look at those mountains",
-       "explanation": "The name comes first as an attention call (the caption drops the comma); the imperative itself has no subject — 'you' is understood."
+      "focus": "look at",
+      "analysis": {
+        "translation": "Henry，你看那些山。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a vocative plus an imperative is how any English speaker points out a view; nothing here is regional.",
+          "evidence": [
+            "\"look at those mountains\" is the default way to direct someone's attention to something visible.",
+            "\"those\" (not \"these\") fits mountains in the distance, as a native speaker would choose.",
+            "Putting the name first, \"Henry,\", is a natural attention-getter in casual speech."
+          ]
+        },
+        "terms": [
+          {
+            "term": "look at",
+            "chinese": "看；瞧",
+            "ipa": "/ˈlʊk æt/",
+            "originalMeaning": "To turn your eyes toward something on purpose and pay attention to it; here an imperative inviting Henry to admire the view.",
+            "synonyms": [
+              "check out",
+              "take a look at",
+              "get a load of"
+            ],
+            "antonyms": [
+              "look away from",
+              "ignore"
+            ],
+            "examples": [
+              "Look at the line outside that bakery — it's wrapped around the block.",
+              "Can you look at my résumé before I send it out?"
+            ],
+            "historicalEvolution": "\"Look\" goes back to Old English lōcian; \"look at\" with a following object has been standard since Middle English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈhɛnri | ˈlʊk æt ðoʊz ˈmaʊntənz/",
+          "fastIpa": "/ˈhɛnri ˈlʊkət ðoʊz ˈmaʊʔn̩z/",
+          "carefulSpeakerGuide": "HEN-ree / LOOK at those MOUN-tains",
+          "fastSpeechFeatures": [
+            "\"look at\": the /k/ links straight into the vowel and \"at\" weakens to /ət/, giving /ˈlʊkət/.",
+            "\"mountains\": the /t/ after /n/ becomes a glottal stop and the last syllable is a syllabic n, /ˈmaʊʔn̩z/.",
+            "\"at those\": the /t/ of \"at\" is unreleased before /ð/."
+          ],
+          "intonationAndChunking": "HENry ↗ / look at those MOUNtains ↘ — focus on \"mountains\", the thing being pointed out.",
+          "keyDifference": "Careful speech pauses after the name and gives \"at\" a full /æ/; fluent speech runs \"look at\" together as /ˈlʊkət/ and glottalizes the t in \"mountains\"."
+        },
+        "grammar": {
+          "structure": "Vocative (Henry) + imperative clause (look at those mountains) with an implied subject \"you\".",
+          "points": [
+            {
+              "label": "Vocative",
+              "excerpt": "Henry,",
+              "explanation": "The name addresses the listener and is set off by a comma; it is not the subject of the verb."
+            },
+            {
+              "label": "Imperative",
+              "excerpt": "look at those mountains",
+              "explanation": "The bare verb with no subject gives a friendly directive; \"those\" marks the mountains as distant from the speakers."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph: a young Asian woman in a puffy winter jacket on a Swiss train platform points excitedly toward snow-capped Alpine peaks while turning to the man beside her; medium-wide shot from behind at shoulder height, mountains filling the background, crisp natural morning light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈhɛnri ˈlʊkət ðoʊz ˈmaʊʔn̩z/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of a woman in a camel coat on a Swiss chalet balcony pointing toward towering snow-capped mountains, a man with a camera turning to look, bright alpine light, no text, no logos, no watermarks."
-   }
-  },
-  {
-   "id": "02",
-   "text": "I feel like I'm inside a postcard.",
-   "speaker": "Betty",
-   "ipa": "/aɪ fil laɪk aɪm ɪnˈsaɪd ə ˈpoʊsˌkɑrd/",
-   "image": "rednote/betty-ep43/02.webp",
-   "sourcePanels": [
-    2
-   ],
-   "focus": "inside a postcard",
-   "analysis": {
-    "translation": "我感觉自己像在一张明信片里一样。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'I feel like I'm inside a postcard' is a natural American traveler's simile for scenery so perfect it looks printed; 'feel like' + clause is the standard frame for such impressions.",
-     "evidence": [
-      "'Feel like' + clause is the everyday way to report an impression or sensation.",
-      "The postcard comparison is a stock image for impossibly pretty scenery."
-     ]
-    },
-    "terms": [
-     {
-      "term": "feel like",
-      "chinese": "感觉自己像……；觉得仿佛",
-      "ipa": "/fil laɪk/",
-      "originalMeaning": "Introduces a subjective impression: not a fact about the world but how it strikes you. Followed by a clause, it paints the sensation ('I'm inside a postcard'); followed by a noun or -ing, it means 'want' ('I feel like coffee').",
-      "synonyms": [
-       "feel as if",
-       "feel as though"
+    {
+      "id": "02",
+      "text": "I feel like I'm inside a postcard.",
+      "speaker": "Betty",
+      "ipa": "/aɪ ˈfilaɪk əm ɪnˈsaɪɾə ˈpoʊskɑrd/",
+      "image": "rednote/betty-ep43/02.webp",
+      "sourcePanels": [
+        2
       ],
-      "antonyms": [
-       "actually be"
-      ],
-      "examples": [
-       "I feel like we're in a movie.",
-       "It feels like winter already."
-      ],
-      "historicalEvolution": "'Feel' (Old English felan) extended from touch to inner sensation early; the 'feel like' impression frame is a modern conversational staple."
-     },
-     {
-      "term": "postcard",
-      "chinese": "明信片",
-      "ipa": "/ˈpoʊstˌkɑrd/",
-      "originalMeaning": "A card sent by mail with a picture on one side. In travel talk, 'like a postcard' means the view matches the idealized printed version — too perfect to feel real.",
-      "synonyms": [
-       "picture-perfect scene"
-      ],
-      "antonyms": [
-       "eyesore"
-      ],
-      "examples": [
-       "The village looks like a postcard.",
-       "Every corner of that town is a postcard."
-      ],
-      "historicalEvolution": "Picture postcards boomed in the 1890s–1900s; within a generation 'postcard' had become the benchmark for scenic perfection."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪ fil laɪk aɪm ɪnˈsaɪd ə ˈpoʊstˌkɑrd/",
-     "fastIpa": "/aɪ fil laɪk aɪm ɪnˈsaɪd ə ˈpoʊsˌkɑrd/",
-     "carefulSpeakerGuide": "I FEEL like I'm in-SIDE a POST-card",
-     "fastSpeechFeatures": [
-      "The /t/ of 'postcard' drops in fluent speech: /ˈpoʊsˌkɑrd/.",
-      "'I'm' is a single light beat between the two stresses."
-     ],
-     "intonationAndChunking": "I feel like / I'm inside a POST-card ↓ — one dreamy beat; focus on the postcard comparison.",
-     "keyDifference": "Careful delivery articulates 'postcard' fully; fluent delivery trims its /t/ and lets the simile float."
-    },
-    "naturalSpeechIpa": "/aɪ fil laɪk aɪm ɪnˈsaɪd ə ˈpoʊsˌkɑrd/",
-    "grammar": {
-     "structure": "Declarative clause: subject 'I' + 'feel like' + subordinate clause 'I'm inside a postcard' (subject + copula + prepositional phrase).",
-     "points": [
-      {
-       "label": "'Feel like' + clause for an impression",
-       "excerpt": "feel like I'm inside a postcard",
-       "explanation": "The clause after 'like' is a full sentence, not a noun phrase; 'like' here behaves like a conjunction ('as if'), the standard spoken pattern."
+      "focus": "inside a postcard",
+      "analysis": {
+        "translation": "我感觉自己像在明信片里一样。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"I feel like I'm…\" is the everyday way to describe an impression, and a postcard is the stock image for a picture-perfect view.",
+          "evidence": [
+            "\"I feel like\" + a full clause is standard conversational English for describing a sensation or impression.",
+            "\"inside a postcard\" is a natural, vivid image; \"in a postcard\" is equally common.",
+            "The contraction \"I'm\" keeps the register casual."
+          ]
+        },
+        "terms": [
+          {
+            "term": "feel like (+ clause)",
+            "chinese": "感觉好像……",
+            "ipa": "/ˈfil laɪk/",
+            "originalMeaning": "To have the impression or sensation that something is the case; here it frames Betty's sense of being inside a picture.",
+            "synonyms": [
+              "feel as if",
+              "feel as though",
+              "seem like"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I feel like I've met her somewhere before.",
+              "It feels like summer just started and it's already over."
+            ],
+            "historicalEvolution": "\"Like\" as a conjunction introducing a clause spread in the 19th–20th centuries; it is now the normal spoken choice over \"as if\"."
+          },
+          {
+            "term": "inside a postcard",
+            "chinese": "像在明信片里",
+            "ipa": "/ɪnˈsaɪd ə ˈpoʊstkɑrd/",
+            "originalMeaning": "A figurative way of saying a place looks as perfect as a picture postcard; literally, being within the printed scene of a card.",
+            "synonyms": [
+              "picture-perfect",
+              "like a painting",
+              "postcard-pretty"
+            ],
+            "antonyms": [
+              "drab",
+              "unremarkable"
+            ],
+            "examples": [
+              "Walking through that little harbor town felt like being inside a postcard.",
+              "With the snow on the rooftops, the whole street looked like a postcard."
+            ],
+            "historicalEvolution": "Picture postcards became popular around 1900; \"postcard\" as shorthand for an idealized view (as in \"postcard-perfect\") followed in the 20th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪ ˈfil laɪk | aɪm ɪnˈsaɪd ə ˈpoʊstkɑrd/",
+          "fastIpa": "/aɪ ˈfilaɪk əm ɪnˈsaɪɾə ˈpoʊskɑrd/",
+          "carefulSpeakerGuide": "i FEEL like / i'm in-SIDE a POST-card",
+          "fastSpeechFeatures": [
+            "\"feel like\": the two /l/ sounds merge into one dark-to-clear /l/, /ˈfilaɪk/.",
+            "\"inside a\": the /d/ between vowels flaps to /ɾ/, /ɪnˈsaɪɾə/.",
+            "\"postcard\": the /t/ between /s/ and /k/ drops, /ˈpoʊskɑrd/.",
+            "\"I'm\" reduces to /əm/ in quick speech."
+          ],
+          "intonationAndChunking": "I feel like / I'm inside a POSTcard ↘ — focus on \"postcard\".",
+          "keyDifference": "Careful delivery keeps both l's and the t of \"postcard\"; fluent delivery merges \"feel like\", flaps \"inside a\", and drops the t in \"postcard\"."
+        },
+        "grammar": {
+          "structure": "Main clause (I feel) + \"like\" introducing a content clause (I'm inside a postcard).",
+          "points": [
+            {
+              "label": "\"Like\" as a conjunction",
+              "excerpt": "feel like I'm inside a postcard",
+              "explanation": "\"Like\" introduces a full clause here, the conversational equivalent of \"feel as if\"; it describes an impression, not a literal fact."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman standing on a wooden viewing deck spreads her arms wide in awe before a perfect Swiss valley with a turquoise lake, chalets and snowy peaks; wide shot from slightly behind, postcard-perfect composition, clear blue sky, soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈfilaɪk əm ɪnˈsaɪɾə ˈpoʊskɑrd/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of a woman in a camel coat standing on a wooden balcony gazing at a Swiss mountain lake scene so perfect it resembles a printed postcard, crisp alpine light, no text, no logos, no watermarks."
-   }
-  },
-  {
-   "id": "03",
-   "text": "A very cold, very expensive postcard.",
-   "speaker": "Henry",
-   "ipa": "/ə ˈvɛri koʊld ˈvɛri ɪkˈspɛnsɪv ˈpoʊsˌkɑrd/",
-   "image": "rednote/betty-ep43/03.webp",
-   "sourcePanels": [
-    3
-   ],
-   "focus": "very expensive",
-   "analysis": {
-    "translation": "一张又冷又贵的明信片。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — Henry's amendment is natural American deadpan: he keeps her noun and just swaps in two deflating adjectives, the repeated 'very' giving it a flat, itemized rhythm.",
-     "evidence": [
-      "Repeating 'very' before each adjective is a standard listing rhythm in dry humor.",
-      "Amending someone's phrase by keeping the noun and changing the modifiers is a stock comic move."
-     ]
-    },
-    "terms": [
-     {
-      "term": "expensive",
-      "chinese": "贵的；昂贵的",
-      "ipa": "/ɪkˈspɛnsɪv/",
-      "originalMeaning": "Costing a lot of money. Switzerland's prices are legendary, so the adjective does double duty: it describes the postcard country and complains about it.",
-      "synonyms": [
-       "pricey",
-       "costly"
+    {
+      "id": "03",
+      "text": "A very cold, very expensive postcard.",
+      "speaker": "Henry",
+      "ipa": "/ə ˈvɛri ˈkoʊl ˈvɛri ɪkˈspɛnsɪv ˈpoʊskɑrd/",
+      "image": "rednote/betty-ep43/03.webp",
+      "sourcePanels": [
+        3
       ],
-      "antonyms": [
-       "cheap",
-       "affordable"
-      ],
-      "examples": [
-       "Zurich is beautiful and very expensive.",
-       "That's an expensive habit."
-      ],
-      "historicalEvolution": "Expensive comes from Latin expendere, 'to weigh out (money)'; the adjective has meant 'costly' since the 17th century."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ə ˈvɛri koʊld ˈvɛri ɪkˈspɛnsɪv ˈpoʊstˌkɑrd/",
-     "fastIpa": "/ə ˈvɛri koʊld ˈvɛri ɪkˈspɛnsɪv ˈpoʊsˌkɑrd/",
-     "carefulSpeakerGuide": "a VER-y COLD, VER-y ex-PEN-sive POST-card",
-     "fastSpeechFeatures": [
-      "The two 'very's beat in identical rhythm — the list effect is the joke.",
-      "'postcard' sheds its /t/ again in fluent delivery."
-     ],
-     "intonationAndChunking": "A very COLD ↘ / very ex-PEN-sive POST-card ↓ — itemized falls; focus on the two complaints, cold and expensive.",
-     "keyDifference": "Careful delivery lists the adjectives evenly; fluent delivery keeps the same rhythm — the deadpan depends on not hurrying."
-    },
-    "naturalSpeechIpa": "/ə ˈvɛri koʊld ˈvɛri ɪkˈspɛnsɪv ˈpoʊsˌkɑrd/",
-    "grammar": {
-     "structure": "Elliptical noun phrase: article 'a' + intensified adjectives 'very cold, very expensive' + noun 'postcard', amending the previous sentence's metaphor.",
-     "points": [
-      {
-       "label": "Adjective stacking in an amendment fragment",
-       "excerpt": "very cold, very expensive postcard",
-       "explanation": "The fragment borrows the previous sentence's whole frame ('I'm inside a...') and only replaces the modifiers — coordination of the two adjectives with a comma lets each complaint land separately."
+      "focus": "very expensive",
+      "analysis": {
+        "translation": "一张又冷又贵的明信片。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a noun-phrase fragment that picks up the previous speaker's word and adds a twist is ordinary conversational English.",
+          "evidence": [
+            "Repeating \"very\" before each adjective (\"very cold, very expensive\") is a common rhythm for emphasis in speech.",
+            "Answering with a fragment that echoes \"postcard\" is a natural way to qualify what someone just said.",
+            "No regional vocabulary is involved."
+          ]
+        },
+        "terms": [
+          {
+            "term": "very cold, very expensive",
+            "chinese": "又冷又贵",
+            "ipa": "/ˈvɛri ˈkoʊld | ˈvɛri ɪkˈspɛnsɪv/",
+            "originalMeaning": "Two adjectives each intensified by a repeated \"very\"; the repetition adds a wry emphasis, turning the compliment into a complaint.",
+            "synonyms": [
+              "freezing and pricey",
+              "bitterly cold and overpriced"
+            ],
+            "antonyms": [
+              "warm and cheap",
+              "mild and affordable"
+            ],
+            "examples": [
+              "It was a very long, very boring meeting.",
+              "She gave me a very polite, very firm no."
+            ],
+            "historicalEvolution": "\"Very\" came from Old French verai \"true\"; it was used as an intensifying adverb by the 15th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ə ˈvɛri ˈkoʊld | ˈvɛri ɪkˈspɛnsɪv ˈpoʊstkɑrd/",
+          "fastIpa": "/ə ˈvɛri ˈkoʊl ˈvɛri ɪkˈspɛnsɪv ˈpoʊskɑrd/",
+          "carefulSpeakerGuide": "a VER-y COLD / VER-y ex-PEN-sive POST-card",
+          "fastSpeechFeatures": [
+            "\"cold, very\": the final /d/ is barely released before /v/, often sounding like /koʊl/.",
+            "\"postcard\": the /t/ drops between /s/ and /k/, /ˈpoʊskɑrd/.",
+            "\"expensive\": the first syllable is a weak /ɪk/, not /ɛk/."
+          ],
+          "intonationAndChunking": "a very COLD ↗ / very exPENsive POSTcard ↘ — focus on \"expensive\", the new complaint.",
+          "keyDifference": "Careful speech pauses at the comma and releases the d of \"cold\"; fluent speech runs the two halves together and drops the t in \"postcard\"."
+        },
+        "grammar": {
+          "structure": "Verbless noun phrase: article + two coordinated adjective phrases (asyndetic) + head noun \"postcard\".",
+          "points": [
+            {
+              "label": "Sentence fragment (noun phrase)",
+              "excerpt": "A very cold, very expensive postcard.",
+              "explanation": "The reply drops \"It's\" and keeps only the noun phrase, a common way to correct or add to the previous speaker's description."
+            },
+            {
+              "label": "Coordinate adjectives with a comma",
+              "excerpt": "very cold, very expensive",
+              "explanation": "The comma replaces \"and\"; both adjectives modify \"postcard\" equally, and leaving out \"and\" makes the list punchier."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph: a man in a thick scarf, shoulders hunched against the cold, stands in front of a stunning snowy Alpine panorama while frowning at a receipt in his gloved hand; medium shot, mountains softly out of focus behind him, bright cold winter daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ə ˈvɛri ˈkoʊl ˈvɛri ɪkˈspɛnsɪv ˈpoʊskɑrd/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of a man in a navy coat rubbing his arms against the alpine cold on a Swiss balcony, pricey café terrace below, mountains behind, crisp light, no text, no logos, no watermarks."
-   }
-  },
-  {
-   "id": "04",
-   "text": "That's Switzerland for you.",
-   "speaker": "Betty",
-   "ipa": "/ðæts ˈswɪtsərlənd fər ju/",
-   "image": "rednote/betty-ep43/04.webp",
-   "sourcePanels": [
-    4
-   ],
-   "focus": "That's Switzerland for you",
-   "analysis": {
-    "translation": "这就是瑞士的风格（贵得理直气壮）。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'That's X for you' is a classic American formula for 'that's typical of X, for better or worse'; it delivers a whole national stereotype — beautiful, cold, pricey — in five words.",
-     "evidence": [
-      "The 'That's ... for you' frame is a fixed typicality formula, often wry.",
-      "It needs no verb beyond the copula; the judgment is in the frame itself."
-     ]
-    },
-    "terms": [
-     {
-      "term": "that's ... for you",
-      "chinese": "这就是……的作风；……就这样（带点无奈）",
-      "ipa": "/ðæts fər ju/",
-      "originalMeaning": "A formula meaning 'that is how X characteristically is', usually with resignation or irony. It can praise ('That's Mom for you — always early') or complain; here it sums up Switzerland: gorgeous and expensive, take it or leave it.",
-      "synonyms": [
-       "typical Switzerland",
-       "that's Switzerland all over"
+    {
+      "id": "04",
+      "text": "That's Switzerland for you.",
+      "speaker": "Betty",
+      "ipa": "/ðæts ˈswɪtsərlən fər jə/",
+      "image": "rednote/betty-ep43/04.webp",
+      "sourcePanels": [
+        4
       ],
-      "antonyms": [
-       "unlike Switzerland"
-      ],
-      "examples": [
-       "Two hundred dollars for a train ride — that's Switzerland for you.",
-       "Sunshine in February? That's California for you."
-      ],
-      "historicalEvolution": "The 'for you' in this formula is an old dative of reference — 'as it presents itself to you'; the pattern has been a wry English idiom since the 19th century."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ðæts ˈswɪtsərlənd fər ju/",
-     "fastIpa": "/ðæts ˈswɪtsərlənd fər ju/",
-     "carefulSpeakerGuide": "that's SWITZ-er-land for you",
-     "fastSpeechFeatures": [
-      "'for' weakens to /fər/, leaving 'Switzerland' as the only heavy word.",
-      "A shrug in the voice: level pitch, slight fall at the end."
-     ],
-     "intonationAndChunking": "That's SWITZERLAND for you ↓ — focus on the country name; the formula does the judging.",
-     "keyDifference": "Careful and fluent delivery match: the phrase is a formula, delivered as one shrug."
-    },
-    "naturalSpeechIpa": "/ðæts ˈswɪtsərlənd fər ju/",
-    "grammar": {
-     "structure": "Declarative formula: demonstrative subject 'That' + copula + proper noun 'Switzerland' + dative phrase 'for you'.",
-     "points": [
-      {
-       "label": "The 'for you' dative of experience",
-       "excerpt": "for you",
-       "explanation": "This 'for you' does not mean 'for your benefit'; it means 'as you will find it' — the country presents itself to any visitor this way. Deleting it would leave a plain (and odd) identity statement."
+      "focus": "That's Switzerland for you",
+      "analysis": {
+        "translation": "瑞士就是这样嘛。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"That's X for you\" is a natural fixed expression in American and British English for saying something is typical of X.",
+          "evidence": [
+            "\"That's ___ for you\" is an established formula meaning \"that is typical of ___\", often with mild resignation or irony.",
+            "It works with places, people and institutions (\"That's New York for you\", \"That's Mike for you\").",
+            "Nothing in the wording is regional."
+          ]
+        },
+        "terms": [
+          {
+            "term": "that's (someone/something) for you",
+            "chinese": "……就是这样；……一贯如此",
+            "ipa": "/ðæts … fɔr ju/",
+            "originalMeaning": "Said when something is typical of a person, place or thing, usually with resigned acceptance; here it treats being beautiful but cold and expensive as typically Swiss.",
+            "synonyms": [
+              "that's typical of",
+              "that's so",
+              "what do you expect from"
+            ],
+            "antonyms": [
+              "that's unlike"
+            ],
+            "examples": [
+              "The flight's delayed again — that's holiday travel for you.",
+              "He forgot my birthday but showed up with tacos. That's Danny for you."
+            ],
+            "historicalEvolution": "The pattern has been in English since at least the 19th century; its exact origin is uncertain."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ðæts ˈswɪtsərlənd fɔr ju/",
+          "fastIpa": "/ðæts ˈswɪtsərlən fər jə/",
+          "carefulSpeakerGuide": "that's SWIT-zer-land for you",
+          "fastSpeechFeatures": [
+            "\"for you\": both words weaken, /fər jə/.",
+            "\"Switzerland for\": the /d/ is dropped before /f/, /ˈswɪtsərlən fər/.",
+            "\"Switzerland\": the middle syllable is a reduced rhotic /sər/."
+          ],
+          "intonationAndChunking": "that's SWITzerland for you ↘ — focus on \"Switzerland\"; \"for you\" trails off unstressed.",
+          "keyDifference": "Careful speech gives \"for you\" full vowels; fluent speech reduces it to /fər jə/ and drops the d in \"Switzerland\"."
+        },
+        "grammar": {
+          "structure": "Single clause: demonstrative subject \"That\" + contracted \"is\" + complement \"Switzerland\" + fixed tag \"for you\".",
+          "points": [
+            {
+              "label": "Fixed expression",
+              "excerpt": "That's Switzerland for you",
+              "explanation": "\"That\" refers back to what Henry just described; \"for you\" adds no literal meaning but marks the whole as the idiom \"that is typical of X\"."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman shrugs and smiles knowingly at her companion on a snowy Swiss village street lined with neat chalets and an expensive-looking café; medium two-shot at eye level, mountains in the background, clear crisp daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðæts ˈswɪtsərlən fər jə/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of a couple on a Swiss chalet balcony, the woman spreading her hands in a 'what can you do' gesture toward the spectacular expensive-looking alpine view, bright light, no text, no logos, no watermarks."
-   }
-  },
-  {
-   "id": "05",
-   "text": "Beautiful, peaceful, and it charges you for the air.",
-   "speaker": "Henry",
-   "ipa": "/ˈbjuɾɪfəl ˈpisfəl ən ɪt ˈtʃɑrdʒəz jə fər ði ɛr/",
-   "image": "rednote/betty-ep43/05.webp",
-   "sourcePanels": [
-    5
-   ],
-   "focus": "charges you for the air",
-   "analysis": {
-    "translation": "风景优美，宁静祥和，连呼吸的空气都要收费。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — this is natural American comic exaggeration: two sincere adjectives set up a third clause that pretends even the air is metered. 'Charges you for' is the exact commercial verb pattern.",
-     "evidence": [
-      "'Charge someone for something' is the standard billing pattern.",
-      "Escalating a list from sincere praise to an absurd charge is a stock humor structure."
-     ]
-    },
-    "terms": [
-     {
-      "term": "charge for",
-      "chinese": "对……收费",
-      "ipa": "/tʃɑrdʒ fər/",
-      "originalMeaning": "To demand payment for a service or item. 'Charge you for the air' pretends breathing itself is a billable service — the ultimate Swiss-prices joke.",
-      "synonyms": [
-       "bill for",
-       "make you pay for"
+    {
+      "id": "05",
+      "text": "Beautiful, peaceful, and it charges you for the air.",
+      "speaker": "Henry",
+      "ipa": "/ˈbjuɾəfəl ˈpisfəl ən ɪt ˈtʃɑrdʒɪz jə fər ði ˈɛr/",
+      "image": "rednote/betty-ep43/05.webp",
+      "sourcePanels": [
+        5
       ],
-      "antonyms": [
-       "give free",
-       "include at no charge"
-      ],
-      "examples": [
-       "They charge five dollars for water.",
-       "This hotel charges you for parking, Wi-Fi, everything."
-      ],
-      "historicalEvolution": "Charge comes from Latin carricare, 'to load a wagon'; the money sense grew from loading someone with a burden or obligation."
-     },
-     {
-      "term": "peaceful",
-      "chinese": "宁静的；祥和的",
-      "ipa": "/ˈpisfəl/",
-      "originalMeaning": "Calm and undisturbed. Paired with 'beautiful', it completes the postcard praise before the punchline undercuts it.",
-      "synonyms": [
-       "serene",
-       "tranquil"
-      ],
-      "antonyms": [
-       "chaotic",
-       "noisy"
-      ],
-      "examples": [
-       "The lake is peaceful at dawn.",
-       "It's a peaceful little village."
-      ],
-      "historicalEvolution": "Peaceful joins 'peace' (Latin pax) with the suffix -ful; it has described calm places since the 14th century."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈbjutɪfəl ˈpisfəl ənd ɪt ˈtʃɑrdʒəz ju fər ði ɛr/",
-     "fastIpa": "/ˈbjuɾɪfəl ˈpisfəl ən ɪt ˈtʃɑrdʒəz jə fər ði ɛr/",
-     "carefulSpeakerGuide": "BEAU-ti-ful, PEACE-ful / and it CHARG-es you for the AIR",
-     "fastSpeechFeatures": [
-      "The /t/ in 'beautiful' flaps in American speech: /ˈbjuɾɪfəl/.",
-      "'and' and 'you' weaken to /ən/ and /jə/ so the punchline 'air' stands alone."
-     ],
-     "intonationAndChunking": "Beautiful ↗ / peaceful ↗ / and it charges you for the AIR ↓ — a rising list, then the absurd item lands; focus on 'air'.",
-     "keyDifference": "Careful delivery keeps the list tidy; fluent delivery hurries the praise and deadpans the charge, which is where the laugh is."
-    },
-    "naturalSpeechIpa": "/ˈbjuɾɪfəl ˈpisfəl ən ɪt ˈtʃɑrdʒəz jə fər ði ɛr/",
-    "grammar": {
-     "structure": "Compound structure: two elliptical adjective phrases ('Beautiful, peaceful' — describing Switzerland) coordinated with a full clause 'it charges you for the air'. The caption drops the comma between 'beautiful' and 'peaceful'; natural punctuation is restored here.",
-     "points": [
-      {
-       "label": "Elliptical adjectives resolved by a full clause",
-       "excerpt": "Beautiful, peaceful, and it charges",
-       "explanation": "The first two adjectives borrow their subject and verb from context ('Switzerland is...'); the third item expands into a full clause, and that expansion itself signals the joke."
-      },
-      {
-       "label": "Verb pattern 'charge someone for something'",
-       "excerpt": "charges you for the air",
-       "explanation": "'Charge' takes the person charged as its object and the item in a 'for' phrase — the pattern that makes the absurd object ('the air') grammatically billable."
+      "focus": "charges you for the air",
+      "analysis": {
+        "translation": "又美又安静，连空气都要收你钱。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a list of two adjectives capped by a clause is a normal spoken pattern, and \"charges you for\" is the standard verb for billing someone.",
+          "evidence": [
+            "\"charge (someone) for (something)\" is the standard collocation for making someone pay.",
+            "\"charges you for the air\" uses generic \"you\" and hyperbole, both ordinary in casual complaint.",
+            "Switching from adjectives to a clause after \"and\" is loose but normal in speech, though it would be tightened in writing."
+          ]
+        },
+        "terms": [
+          {
+            "term": "charge (someone) for (something)",
+            "chinese": "向（某人）收……的钱",
+            "ipa": "/ˈtʃɑrdʒ … fɔr/",
+            "originalMeaning": "To ask someone to pay a price for something; here an exaggeration that Switzerland makes you pay even for air.",
+            "synonyms": [
+              "bill for",
+              "make you pay for"
+            ],
+            "antonyms": [
+              "give away free",
+              "comp"
+            ],
+            "examples": [
+              "The hotel charged us for bottled water we never opened.",
+              "Do they charge you for a second checked bag?"
+            ],
+            "historicalEvolution": "\"Charge\" comes via Old French chargier \"to load\"; the sense \"to ask as a price\" developed in English by the 15th–16th centuries."
+          },
+          {
+            "term": "peaceful",
+            "chinese": "宁静的",
+            "ipa": "/ˈpisfəl/",
+            "originalMeaning": "Calm, quiet and free from disturbance; here describing the tranquil Swiss scenery.",
+            "synonyms": [
+              "tranquil",
+              "serene",
+              "calm"
+            ],
+            "antonyms": [
+              "noisy",
+              "hectic",
+              "chaotic"
+            ],
+            "examples": [
+              "The lake is really peaceful early in the morning.",
+              "We moved out of the city because we wanted a more peaceful neighborhood."
+            ],
+            "historicalEvolution": "Formed from \"peace\" (from Old French pais, Latin pax) plus \"-ful\"; recorded since Middle English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈbjutəfəl | ˈpisfəl | ænd ɪt ˈtʃɑrdʒəz ju fɔr ði ˈɛr/",
+          "fastIpa": "/ˈbjuɾəfəl ˈpisfəl ən ɪt ˈtʃɑrdʒɪz jə fər ði ˈɛr/",
+          "carefulSpeakerGuide": "BEAU-ti-ful / PEACE-ful / and it CHAR-ges you for the AIR",
+          "fastSpeechFeatures": [
+            "\"beautiful\": the /t/ between vowels flaps, /ˈbjuɾəfəl/.",
+            "\"and it\": \"and\" reduces to /ən/ and links into \"it\".",
+            "\"you for\": both weaken, /jə fər/.",
+            "\"the air\": \"the\" before a vowel is /ði/, linking into /ɛr/."
+          ],
+          "intonationAndChunking": "BEAUtiful ↗ / PEACEful ↗ / and it charges you for the AIR ↘ — list rises, then the final fall lands on \"air\", the exaggeration.",
+          "keyDifference": "Careful speech separates the three items with pauses; fluent speech flaps \"beautiful\", reduces \"and\" and \"for you\", and saves full stress for \"air\"."
+        },
+        "grammar": {
+          "structure": "Two predicative adjectives (Beautiful, peaceful) with \"it's\" understood + \"and\" + full clause (it charges you for the air).",
+          "points": [
+            {
+              "label": "Ellipsis of subject and verb",
+              "excerpt": "Beautiful, peaceful",
+              "explanation": "\"It's\" is left out before the adjectives, which pick up \"Switzerland\" from the previous line; the full clause only appears after \"and\"."
+            },
+            {
+              "label": "Verb + object + prepositional phrase",
+              "excerpt": "charges you for the air",
+              "explanation": "\"Charge\" takes the person as object and the thing paid for after \"for\"; \"you\" is generic, meaning anyone who visits."
+            },
+            {
+              "label": "Present simple for a general truth",
+              "excerpt": "it charges",
+              "explanation": "The simple present presents the (exaggerated) charging as a permanent characteristic of the country, not a single event."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph: a man on a sunny Alpine terrace takes a deep breath of mountain air with eyes closed while holding his wallet open in one hand, a serene snowy valley spread behind him; medium shot at eye level, bright natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbjuɾəfəl ˈpisfəl ən ɪt ˈtʃɑrdʒɪz jə fər ði ˈɛr/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of a man in a navy coat taking an exaggerated deep breath of alpine air with a pained expression at the prices, Swiss peaks and a red train behind him, bright light, no text, no logos, no watermarks."
-   }
-  },
-  {
-   "id": "06",
-   "text": "Don't be dramatic.",
-   "speaker": "Betty",
-   "ipa": "/doʊn bi drəˈmætɪk/",
-   "image": "rednote/betty-ep43/06.webp",
-   "sourcePanels": [
-    6
-   ],
-   "focus": "dramatic",
-   "analysis": {
-    "translation": "别这么夸张。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Don't be dramatic' is the standard American call-out for exaggeration; it deflates the other person's complaint without engaging with it.",
-     "evidence": [
-      "'Be dramatic' treats overreacting as a role someone is playing — hence 'don't be'.",
-      "The negative imperative with 'be' + adjective is the routine personality-correction frame."
-     ]
-    },
-    "terms": [
-     {
-      "term": "dramatic",
-      "chinese": "夸张的；戏多的",
-      "ipa": "/drəˈmætɪk/",
-      "originalMeaning": "Overly emotional or exaggerated in reaction. Calling someone dramatic accuses them of performing their feelings like theater — the perfect reply to the air-charge joke.",
-      "synonyms": [
-       "over the top",
-       "melodramatic"
+    {
+      "id": "06",
+      "text": "Don't be dramatic.",
+      "speaker": "Betty",
+      "ipa": "/ˈdoʊm bi drəˈmæɾɪk/",
+      "image": "rednote/betty-ep43/06.webp",
+      "sourcePanels": [
+        6
       ],
-      "antonyms": [
-       "low-key",
-       "matter-of-fact"
-      ],
-      "examples": [
-       "Don't be dramatic — it's just a spider.",
-       "She gave a dramatic sigh and left."
-      ],
-      "historicalEvolution": "Dramatic comes from Greek drama, 'action, play'; the 'exaggerated behavior' sense is a metaphor from the stage."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/doʊnt bi drəˈmætɪk/",
-     "fastIpa": "/doʊn bi drəˈmætɪk/",
-     "carefulSpeakerGuide": "DON'T be dra-MAT-ic",
-     "fastSpeechFeatures": [
-      "The /t/ of 'don't' drops before 'be': /doʊn bi/.",
-      "A firm stress on 'dramatic' delivers the diagnosis."
-     ],
-     "intonationAndChunking": "Don't be dra-MAT-ic ↓ — one dismissive fall; focus on 'dramatic'.",
-     "keyDifference": "Careful delivery articulates 'don't' fully; fluent delivery drops the /t/ and fires the verdict out flat."
-    },
-    "naturalSpeechIpa": "/doʊn bi drəˈmætɪk/",
-    "grammar": {
-     "structure": "Negative imperative: 'Don't' + copula 'be' + adjective 'dramatic'.",
-     "points": [
-      {
-       "label": "Imperative with 'be' for behavior correction",
-       "excerpt": "Don't be dramatic",
-       "explanation": "Commands with 'be' target temporary behavior, not permanent traits: she is telling him to stop performing, which is why 'be' (not a state verb) is the right choice."
+      "focus": "dramatic",
+      "analysis": {
+        "translation": "别那么夸张。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a standard casual rebuke for exaggeration; Americans often add \"so\" (\"Don't be so dramatic\").",
+          "evidence": [
+            "\"Don't be + adjective\" is the normal negative imperative for telling someone to stop behaving a certain way.",
+            "\"dramatic\" in the sense of overreacting or exaggerating is everyday modern English.",
+            "\"Don't be so dramatic\" is an equally common variant."
+          ]
+        },
+        "terms": [
+          {
+            "term": "dramatic",
+            "chinese": "夸张的；小题大做的",
+            "ipa": "/drəˈmætɪk/",
+            "originalMeaning": "Of a person: reacting in an exaggerated, theatrical way; here Betty says Henry is overstating how expensive the country is. Literally it relates to drama or theater.",
+            "synonyms": [
+              "over the top",
+              "melodramatic",
+              "extra"
+            ],
+            "antonyms": [
+              "low-key",
+              "reasonable",
+              "understated"
+            ],
+            "examples": [
+              "You're not dying, you just have a cold — stop being so dramatic.",
+              "My sister gets dramatic whenever the Wi-Fi goes down."
+            ],
+            "historicalEvolution": "From Late Latin dramaticus, from Greek drama \"action, play\"; the sense \"exaggerated, theatrical\" for behavior developed by the 19th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈdoʊnt bi drəˈmætɪk/",
+          "fastIpa": "/ˈdoʊm bi drəˈmæɾɪk/",
+          "carefulSpeakerGuide": "DON'T be dra-MAT-ic",
+          "fastSpeechFeatures": [
+            "\"don't be\": the /t/ drops and /n/ assimilates to /m/ before /b/, /ˈdoʊm bi/.",
+            "\"dramatic\": the /t/ between vowels flaps, /drəˈmæɾɪk/."
+          ],
+          "intonationAndChunking": "don't be draMAtic ↘ — focus on \"dramatic\".",
+          "keyDifference": "Careful speech says \"don't\" with its t and a clear /t/ in \"dramatic\"; fluent speech says /ˈdoʊm bi/ and flaps the t."
+        },
+        "grammar": {
+          "structure": "Negative imperative: Don't + be + adjective complement.",
+          "points": [
+            {
+              "label": "Negative imperative with \"be\"",
+              "excerpt": "Don't be dramatic",
+              "explanation": "\"Don't be\" + adjective tells someone to stop acting a certain way; \"be\" here describes behavior, not a permanent trait."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman rolls her eyes and playfully pats the arm of a man clutching his chest in mock shock outside a Swiss mountain café; medium two-shot at eye level, snowy peaks behind, natural afternoon light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdoʊm bi drəˈmæɾɪk/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of a woman in a camel coat waving off a man's theatrical complaint with an eye-roll on a Swiss balcony, mountains behind, bright light, no text, no logos, no watermarks."
-   }
-  },
-  {
-   "id": "07",
-   "text": "It's not that expensive.",
-   "speaker": "Betty",
-   "ipa": "/ɪts nɑt ðæɾ ɪkˈspɛnsɪv/",
-   "image": "rednote/betty-ep43/07.webp",
-   "sourcePanels": [
-    6
-   ],
-   "focus": "not that expensive",
-   "analysis": {
-    "translation": "也没那么贵。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'not that expensive' is the natural softener: 'that' works as a degree word ('to that extent'), so the sentence concedes the price while denying the drama about it.",
-     "evidence": [
-      "'Not that + adjective' is the standard American downplaying pattern.",
-      "It answers an implied exaggeration rather than stating a price."
-     ]
-    },
-    "terms": [
-     {
-      "term": "not that",
-      "chinese": "没那么……（程度没到那个地步）",
-      "ipa": "/nɑt ðæt/",
-      "originalMeaning": "In this pattern 'that' is a degree adverb meaning 'to such an extent'. 'It's not that expensive' = the price is real but not at the level he claims.",
-      "synonyms": [
-       "not so",
-       "not really that"
+    {
+      "id": "07",
+      "text": "It's not that expensive.",
+      "speaker": "Betty",
+      "ipa": "/ɪts ˈnɑʔ ˈðæɾ ɪkˈspɛnsɪv/",
+      "image": "rednote/betty-ep43/07.webp",
+      "sourcePanels": [
+        6
       ],
-      "antonyms": [
-       "that ... (emphatic agreement)"
-      ],
-      "examples": [
-       "It's not that far — we can walk.",
-       "The test wasn't that hard."
-      ],
-      "historicalEvolution": "Degree 'that' comes from the demonstrative pointing at a measurable point: 'that far, that much' — as if indicating a level on a scale."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɪts nɑt ðæt ɪkˈspɛnsɪv/",
-     "fastIpa": "/ɪts nɑt ðæɾ ɪkˈspɛnsɪv/",
-     "carefulSpeakerGuide": "it's NOT THAT ex-PEN-sive",
-     "fastSpeechFeatures": [
-      "The /t/ of 'that' flaps into 'expensive': /ðæɾ ɪkˈspɛnsɪv/.",
-      "Stress on 'not' and 'that' marks the disputed degree."
-     ],
-     "intonationAndChunking": "It's not THAT expensive ↓ — focus on 'that', the degree being denied.",
-     "keyDifference": "Careful delivery keeps 'that expensive' separate; fluent delivery flaps through them, sounding breezily dismissive."
-    },
-    "naturalSpeechIpa": "/ɪts nɑt ðæɾ ɪkˈspɛnsɪv/",
-    "grammar": {
-     "structure": "Negative declarative: subject + contracted copula 'It's' + negator 'not' + degree adverb 'that' + adjective 'expensive'.",
-     "points": [
-      {
-       "label": "Degree 'that' under negation",
-       "excerpt": "not that expensive",
-       "explanation": "Negating a degree ('not that expensive') is weaker than negating the quality itself ('not expensive'): she admits it costs something, just not the fortune he describes."
+      "focus": "not that expensive",
+      "analysis": {
+        "translation": "也没那么贵啦。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"not that + adjective\" is the normal spoken way to play down a claim.",
+          "evidence": [
+            "\"that\" as an adverb meaning \"so, to that degree\" (\"not that expensive\") is standard in informal English.",
+            "The contraction \"It's\" keeps it conversational.",
+            "Used everywhere English is spoken, not distinctively American."
+          ]
+        },
+        "terms": [
+          {
+            "term": "not that (+ adjective)",
+            "chinese": "没那么……",
+            "ipa": "/ˈnɑt ˈðæt/",
+            "originalMeaning": "Not as much as suggested or feared; here it plays down Henry's complaint about prices.",
+            "synonyms": [
+              "not so",
+              "not all that",
+              "not very"
+            ],
+            "antonyms": [
+              "really",
+              "extremely"
+            ],
+            "examples": [
+              "The hike isn't that hard if you start early.",
+              "Relax, it's not that big a deal."
+            ],
+            "historicalEvolution": "Adverbial \"that\" meaning \"to such a degree\" dates to late Middle English; \"not that\" + adjective is long established in speech."
+          },
+          {
+            "term": "expensive",
+            "chinese": "贵的",
+            "ipa": "/ɪkˈspɛnsɪv/",
+            "originalMeaning": "Costing a lot of money; here the quality Betty is denying.",
+            "synonyms": [
+              "pricey",
+              "costly",
+              "steep"
+            ],
+            "antonyms": [
+              "cheap",
+              "affordable",
+              "inexpensive"
+            ],
+            "examples": [
+              "Eating out in this neighborhood gets expensive fast.",
+              "It's an expensive phone, but it'll last for years."
+            ],
+            "historicalEvolution": "From \"expense\" (Latin expensa) plus \"-ive\"; in use since the 17th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ɪts ˈnɑt ˈðæt ɪkˈspɛnsɪv/",
+          "fastIpa": "/ɪts ˈnɑʔ ˈðæɾ ɪkˈspɛnsɪv/",
+          "carefulSpeakerGuide": "it's NOT THAT ex-PEN-sive",
+          "fastSpeechFeatures": [
+            "\"not that\": the /t/ of \"not\" becomes a glottal stop before /ð/, /ˈnɑʔ ðæt/.",
+            "\"that expensive\": the /t/ flaps before the vowel, /ðæɾ ɪk-/."
+          ],
+          "intonationAndChunking": "it's NOT THAT exPENsive ↘ — focus on \"that\", the degree being denied.",
+          "keyDifference": "Careful speech releases both t's; fluent speech glottalizes the t of \"not\" and flaps the t of \"that\" into \"expensive\"."
+        },
+        "grammar": {
+          "structure": "Single clause: It + contracted \"is\" + negation + degree adverb \"that\" + adjective.",
+          "points": [
+            {
+              "label": "Degree adverb \"that\"",
+              "excerpt": "not that expensive",
+              "explanation": "\"That\" means \"so, to the degree you said\" and points back to Henry's claim; \"not very expensive\" would lose the sense of answering him."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman waves her hand dismissively and smiles as she talks to a skeptical man at an outdoor table of a Swiss café, two small coffee cups between them; medium two-shot at eye level, mountains softly blurred behind, natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ɪts ˈnɑʔ ˈðæɾ ɪkˈspɛnsɪv/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of a woman shrugging casually at a Swiss café menu while a man stares at the prices, alpine terrace setting, bright light, no readable menu text, no logos, no watermarks."
-   }
-  },
-  {
-   "id": "08",
-   "text": "Wait, how much was that coffee?",
-   "speaker": "Betty",
-   "ipa": "/weɪt haʊ mʌtʃ wəz ðæt ˈkɔfi/",
-   "image": "rednote/betty-ep43/08.webp",
-   "sourcePanels": [
-    7
-   ],
-   "focus": "how much was that coffee",
-   "analysis": {
-    "translation": "等等，那杯咖啡多少钱？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Wait, how much was that coffee?' is the natural setup line for a price shock; asking 'how much was X' about something already bought is the standard retrospective price check.",
-     "evidence": [
-      "'How much was...' is the everyday past-price question for a completed purchase.",
-      "The 'Wait,' opener signals she is about to undermine her own 'not that expensive' claim."
-     ]
-    },
-    "terms": [
-     {
-      "term": "how much",
-      "chinese": "多少钱（问价格）",
-      "ipa": "/haʊ mʌtʃ/",
-      "originalMeaning": "The price question word. With the past tense it audits a purchase already made — the question that ruins her previous sentence.",
-      "synonyms": [
-       "what did it cost",
-       "how much did that run"
+    {
+      "id": "08",
+      "text": "Wait, how much was that coffee?",
+      "speaker": "Betty",
+      "ipa": "/ˈweɪʔ ˈhaʊ ˈmʌtʃ wəz ðæʔ ˈkɔfi/",
+      "image": "rednote/betty-ep43/08.webp",
+      "sourcePanels": [
+        7
       ],
-      "antonyms": [
-       "how many (countable)"
-      ],
-      "examples": [
-       "How much was that coffee? Twelve francs?!",
-       "How much was the ticket?"
-      ],
-      "historicalEvolution": "'How much' pairs the manner word 'how' with the quantity word 'much' (Old English mycel, great); it has asked prices for centuries."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/weɪt haʊ mʌtʃ wʌz ðæt ˈkɔfi/",
-     "fastIpa": "/weɪt haʊ mʌtʃ wəz ðæt ˈkɔfi/",
-     "carefulSpeakerGuide": "WAIT / HOW MUCH was that COF-fee?",
-     "fastSpeechFeatures": [
-      "'was' weakens to /wəz/, keeping the question quick.",
-      "A pause after 'wait' lets her own doubt form before the question."
-     ],
-     "intonationAndChunking": "Wait ↘ / how much was that COFFEE ↑ — rising audit question; focus on 'how much' and the suspect coffee.",
-     "keyDifference": "Careful delivery pronounces 'was' in full; fluent delivery weakens it so the price question pops out faster."
-    },
-    "naturalSpeechIpa": "/weɪt haʊ mʌtʃ wəz ðæt ˈkɔfi/",
-    "grammar": {
-     "structure": "Wh-question: discourse marker 'Wait' + 'how much' + inverted past copula 'was' + subject 'that coffee'.",
-     "points": [
-      {
-       "label": "Inversion in a price question",
-       "excerpt": "how much was that coffee",
-       "explanation": "The copula 'was' moves ahead of the subject after the question phrase — the standard inversion that turns 'that coffee was X' into a question."
+      "focus": "how much was that coffee",
+      "analysis": {
+        "translation": "等等，那杯咖啡多少钱来着？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"Wait,\" plus a past-tense price question is exactly how people check a cost they have just paid.",
+          "evidence": [
+            "\"Wait,\" is a common discourse marker that signals a sudden second thought.",
+            "\"how much was that coffee\" uses past tense because the coffee has already been bought.",
+            "\"that coffee\" for one cup is normal count usage of \"coffee\"."
+          ]
+        },
+        "terms": [
+          {
+            "term": "wait",
+            "chinese": "等等",
+            "ipa": "/weɪt/",
+            "originalMeaning": "As a discourse marker, signals that the speaker has just thought of something that challenges what was said; here Betty starts to doubt her own claim.",
+            "synonyms": [
+              "hold on",
+              "hang on",
+              "wait a minute"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Wait, didn't you say the meeting was Thursday?",
+              "Wait — is that my sweater you're wearing?"
+            ],
+            "historicalEvolution": "\"Wait\" comes from Old North French waitier \"to watch\"; its use as an interjection to interrupt oneself is modern and conversational."
+          },
+          {
+            "term": "how much was (something)",
+            "chinese": "……多少钱",
+            "ipa": "/ˈhaʊ ˈmʌtʃ wʌz/",
+            "originalMeaning": "The standard question for asking the price of something already bought; here Betty asks what the coffee cost.",
+            "synonyms": [
+              "what did … cost",
+              "how much did … cost"
+            ],
+            "antonyms": [],
+            "examples": [
+              "How much was your flight to Denver?",
+              "These boots look great — how much were they?"
+            ],
+            "historicalEvolution": "\"How much\" as a price question is recorded since Middle English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈweɪt | ˈhaʊ ˈmʌtʃ wʌz ðæt ˈkɔfi/",
+          "fastIpa": "/ˈweɪʔ ˈhaʊ ˈmʌtʃ wəz ðæʔ ˈkɔfi/",
+          "carefulSpeakerGuide": "WAIT / how MUCH was that COF-fee",
+          "fastSpeechFeatures": [
+            "\"Wait\": the final /t/ is a glottal stop before the pause, /weɪʔ/.",
+            "\"was\" weakens to /wəz/.",
+            "\"that coffee\": the /t/ is glottalized before /k/, /ðæʔ ˈkɔfi/."
+          ],
+          "intonationAndChunking": "WAIT ↗ / how MUCH was that coffee ↘ — focus on \"much\", the price in question.",
+          "keyDifference": "Careful speech gives \"was\" a full vowel and releases the t's; fluent speech says /wəz/ and glottalizes both t's."
+        },
+        "grammar": {
+          "structure": "Interjection (Wait) + wh-question (how much was that coffee) with subject–verb inversion.",
+          "points": [
+            {
+              "label": "Wh-question with inversion",
+              "excerpt": "how much was that coffee",
+              "explanation": "\"How much\" comes first, then \"was\" before the subject \"that coffee\"; past tense because the purchase is finished."
+            },
+            {
+              "label": "Discourse marker",
+              "excerpt": "Wait,",
+              "explanation": "Not a request to wait; it signals a sudden doubt and introduces the question."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman stops mid-step on a cobbled Swiss street and turns with a suspicious expression to the man beside her, who holds an empty paper coffee cup; medium two-shot at eye level, shop fronts and mountains in the background, soft overcast daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈweɪʔ ˈhaʊ ˈmʌtʃ wəz ðæʔ ˈkɔfi/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of a woman in a camel coat leaning forward with a suspicious expression, pointing at a small coffee cup on a Swiss café table, mountains behind the terrace, no readable text, no logos, no watermarks."
-   }
-  },
-  {
-   "id": "09",
-   "text": "12 francs.",
-   "speaker": "Henry",
-   "ipa": "/twɛlv fræŋks/",
-   "image": "rednote/betty-ep43/09.webp",
-   "sourcePanels": [
-    8
-   ],
-   "focus": "francs",
-   "analysis": {
-    "translation": "12 法郎。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — answering a price question with the bare amount is natural in any variety of English; in Switzerland the currency is the franc, and the flat delivery of the number is the whole joke.",
-     "evidence": [
-      "A bare numeral + currency is the standard elliptical answer to 'how much'.",
-      "'Francs' is the correct English plural for Swiss currency."
-     ]
-    },
-    "terms": [
-     {
-      "term": "franc",
-      "chinese": "法郎（瑞士货币单位）",
-      "ipa": "/fræŋk/",
-      "originalMeaning": "The currency of Switzerland (and formerly of France and Belgium). Twelve francs for one coffee — roughly thirteen US dollars — is the price that collapses Betty's 'not that expensive'.",
-      "synonyms": [
-       "Swiss francs (CHF)"
+    {
+      "id": "09",
+      "text": "12 francs.",
+      "speaker": "Henry",
+      "ipa": "/ˈtwɛlv ˈfræŋks/",
+      "image": "rednote/betty-ep43/09.webp",
+      "sourcePanels": [
+        8
       ],
-      "antonyms": [
-       "euros",
-       "dollars"
-      ],
-      "examples": [
-       "The ticket costs twenty francs.",
-       "Twelve francs for a coffee is steep."
-      ],
-      "historicalEvolution": "Franc comes from the Latin inscription on early French coins, Francorum rex, 'king of the Franks'; Switzerland kept the name when it unified its currency in 1850."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/twɛlv fræŋks/",
-     "fastIpa": "/twɛlv fræŋks/",
-     "carefulSpeakerGuide": "TWELVE FRANCS.",
-     "fastSpeechFeatures": [
-      "No reduction: the two words are delivered dead flat.",
-      "The falling tone is a verdict, not information."
-     ],
-     "intonationAndChunking": "TWELVE FRANCS ↓ — a deadpan fall; the number itself is the focus.",
-     "keyDifference": "Careful and fluent delivery match: the comedy is in the flatness."
-    },
-    "naturalSpeechIpa": "/twɛlv fræŋks/",
-    "grammar": {
-     "structure": "Elliptical answer: numeral '12' + currency noun 'francs', standing for 'It was 12 francs.' The burned-in caption writes the digits '12', kept here.",
-     "points": [
-      {
-       "label": "Elliptical price answer",
-       "excerpt": "12 francs",
-       "explanation": "Answers inherit the question's grammar: 'How much was that coffee?' licenses the fragment '12 francs' as a complete reply."
+      "focus": "francs",
+      "analysis": {
+        "translation": "12瑞郎。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — a bare number plus currency is the natural short answer to a price question.",
+          "evidence": [
+            "Answering \"how much\" with only the amount is normal ellipsis.",
+            "\"francs\" is the standard English name for the Swiss currency."
+          ]
+        },
+        "terms": [
+          {
+            "term": "franc",
+            "chinese": "法郎（此处指瑞士法郎）",
+            "ipa": "/fræŋk/",
+            "originalMeaning": "The basic unit of currency in Switzerland (and formerly France and Belgium); here the price of the coffee.",
+            "synonyms": [
+              "Swiss franc",
+              "CHF"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The train ticket to Lucerne was about forty francs.",
+              "I still have a few francs left over from our trip to Geneva."
+            ],
+            "historicalEvolution": "From Latin Francorum rex \"king of the Franks\", inscribed on early French coins; the Swiss franc dates from 1850."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈtwɛlv ˈfræŋks/",
+          "fastIpa": "/ˈtwɛlv ˈfræŋks/",
+          "carefulSpeakerGuide": "TWELVE FRANCS",
+          "fastSpeechFeatures": [
+            "\"twelve francs\": /v/ and /f/ meet; the /v/ is partly devoiced before /f/.",
+            "\"francs\": /ŋks/ cluster, with the /k/ short but present."
+          ],
+          "intonationAndChunking": "TWELVE francs ↘ — focus on \"twelve\", the amount.",
+          "keyDifference": "Little changes: fluent speech partly devoices the v of \"twelve\" before f; careful speech keeps it voiced."
+        },
+        "grammar": {
+          "structure": "Noun phrase answer: numeral + plural noun, with \"It was\" understood.",
+          "points": [
+            {
+              "label": "Ellipsis in answers",
+              "excerpt": "12 francs.",
+              "explanation": "The reply keeps only the new information; \"It was\" is understood from the question."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph: close-up of a man's hand holding a small paper espresso cup beside a few Swiss franc coins and a banknote on a café counter, his rueful face partly visible above; shallow depth of field, warm indoor window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈtwɛlv ˈfræŋks/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of a small cup of coffee on a Swiss café table with a man's hand placing coins beside it, alpine terrace behind, no readable text, no logos, no watermarks."
-   }
-  },
-  {
-   "id": "10",
-   "text": "And you drank it in 3 seconds!",
-   "speaker": "Betty",
-   "ipa": "/ən jə dræŋk ɪt ɪn θri ˈsɛkəndz/",
-   "image": "rednote/betty-ep43/10.webp",
-   "sourcePanels": [
-    8
-   ],
-   "focus": "drank it in 3 seconds",
-   "analysis": {
-    "translation": "而你三秒钟就把它喝完了！",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'you drank it in 3 seconds' is natural American mock-outrage: the pattern 'verb + it in + time' measures how fast something was finished, and the absurdly short time is the accusation.",
-     "evidence": [
-      "'In + time span' after a completed act measures speed ('read it in a day', 'drank it in 3 seconds').",
-      "Leading with 'And' piles the second charge onto the price charge."
-     ]
-    },
-    "terms": [
-     {
-      "term": "in 3 seconds",
-      "chinese": "在三秒内（之快）",
-      "ipa": "/ɪn θri ˈsɛkəndz/",
-      "originalMeaning": "After a past-tense verb, 'in' + a time span says how long the whole act took from start to finish — different from 'for 3 seconds', which would say how long it lasted as an activity.",
-      "synonyms": [
-       "in three seconds flat",
-       "within seconds"
+    {
+      "id": "10",
+      "text": "And you drank it in 3 seconds!",
+      "speaker": "Betty",
+      "ipa": "/ən jə ˈdræŋkɪɾɪn ˈθri ˈsɛkənz/",
+      "image": "rednote/betty-ep43/10.webp",
+      "sourcePanels": [
+        8
       ],
-      "antonyms": [
-       "for three seconds (duration)"
-      ],
-      "examples": [
-       "He finished the report in two hours.",
-       "She drank the whole smoothie in a minute."
-      ],
-      "historicalEvolution": "The completive 'in' use comes from viewing the time span as a container the finished act fits inside."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ənd ju dræŋk ɪt ɪn θri ˈsɛkəndz/",
-     "fastIpa": "/ən jə dræŋk ɪt ɪn θri ˈsɛkəndz/",
-     "carefulSpeakerGuide": "and you DRANK it in THREE SE-conds!",
-     "fastSpeechFeatures": [
-      "'and' and 'you' weaken to /ən/ and /jə/.",
-      "Stress lands on 'drank' and the stopwatch phrase '3 seconds'."
-     ],
-     "intonationAndChunking": "And you DRANK it / in 3 SECONDS! ↓ — focus on the speed, the real outrage.",
-     "keyDifference": "Careful delivery pronounces 'and you' in full; fluent delivery trims them so the accusation — price plus speed — lands as one-two punches."
-    },
-    "naturalSpeechIpa": "/ən jə dræŋk ɪt ɪn θri ˈsɛkəndz/",
-    "grammar": {
-     "structure": "Declarative clause: conjunction 'And' + subject 'you' + past verb 'drank' + object 'it' + completive time phrase 'in 3 seconds'. The caption writes the digit '3', kept here as spoken.",
-     "points": [
-      {
-       "label": "Completive 'in' + time span",
-       "excerpt": "drank it in 3 seconds",
-       "explanation": "'In 3 seconds' measures the time to completion; swapping in 'for' would change the meaning to sipping duration — the exact distinction this joke depends on."
+      "focus": "drank it in 3 seconds",
+      "analysis": {
+        "translation": "结果你三秒就喝完了！",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"in + time\" for how long something took to finish is standard, and \"in three seconds\" is a natural exaggeration.",
+          "evidence": [
+            "\"in 3 seconds\" uses \"in\" for the time needed to complete an action, the standard choice over \"for\" or \"within\".",
+            "Starting with \"And\" to add an incredulous point is normal in speech.",
+            "\"drank it\" is the correct simple past of \"drink\"."
+          ]
+        },
+        "terms": [
+          {
+            "term": "in (amount of time)",
+            "chinese": "在……之内（完成）",
+            "ipa": "/ɪn/",
+            "originalMeaning": "Used to say how long it takes to complete something; here an exaggeration of how fast Henry finished the coffee.",
+            "synonyms": [
+              "within",
+              "in the space of"
+            ],
+            "antonyms": [
+              "over",
+              "for ages"
+            ],
+            "examples": [
+              "She finished the whole puzzle in twenty minutes.",
+              "The tickets sold out in under an hour."
+            ],
+            "historicalEvolution": "\"In\" marking the duration needed to complete an action is long established in English."
+          },
+          {
+            "term": "drink (something) in seconds",
+            "chinese": "几秒就喝光",
+            "ipa": "/drɪŋk … ɪn ˈsɛkəndz/",
+            "originalMeaning": "To finish a drink almost instantly; used as hyperbole for gulping something down.",
+            "synonyms": [
+              "down",
+              "chug",
+              "knock back"
+            ],
+            "antonyms": [
+              "sip",
+              "savor",
+              "nurse"
+            ],
+            "examples": [
+              "After the run, he downed a whole bottle of water in seconds.",
+              "I nursed one beer all night while my friends chugged theirs."
+            ],
+            "historicalEvolution": "\"In seconds\" as hyperbole for great speed is a modern colloquial use; no specific origin is recorded."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ænd ju ˈdræŋk ɪt ɪn ˈθri ˈsɛkəndz/",
+          "fastIpa": "/ən jə ˈdræŋkɪɾɪn ˈθri ˈsɛkənz/",
+          "carefulSpeakerGuide": "and you DRANK it in THREE SEC-onds",
+          "fastSpeechFeatures": [
+            "\"drank it in\": linked into one stretch, with the /t/ of \"it\" flapped before \"in\", /ˈdræŋkɪɾɪn/.",
+            "\"And you\": \"and\" reduces to /ən/ and \"you\" to /jə/.",
+            "\"seconds\": the /d/ often drops, /ˈsɛkənz/."
+          ],
+          "intonationAndChunking": "and you DRANK it / in THREE SECONDS ↘ — focus on \"three seconds\", delivered with incredulous emphasis.",
+          "keyDifference": "Careful speech separates \"drank it in\" into three words; fluent speech links them as /ˈdræŋkɪɾɪn/ and reduces \"and you\"."
+        },
+        "grammar": {
+          "structure": "Coordinator \"And\" + clause: subject + simple past verb + object + prepositional phrase of time.",
+          "points": [
+            {
+              "label": "Simple past",
+              "excerpt": "you drank it",
+              "explanation": "Completed action in the past; \"drink, drank, drunk\" — \"drank\" is the past tense, not the participle."
+            },
+            {
+              "label": "Prepositional phrase of time (\"in\" + duration)",
+              "excerpt": "in 3 seconds",
+              "explanation": "\"In\" gives the time taken to finish; \"for 3 seconds\" would only mean he drank for that long."
+            },
+            {
+              "label": "Sentence-initial \"And\"",
+              "excerpt": "And you",
+              "explanation": "Adds a further, more outrageous point to the price, giving an incredulous tone."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph: a man tilts back a tiny espresso cup in one gulp at a Swiss café table while the woman across from him stares in disbelief with her hand raised; medium two-shot, snowy mountains through the window, natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ən jə ˈdræŋkɪɾɪn ˈθri ˈsɛkənz/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic 16:9 photograph of an empty coffee cup on a Swiss café table with a woman staring at it in disbelief while a man shrugs, alpine terrace behind, no readable text, no logos, no watermarks."
-   }
-  },
-  {
-   "id": "11",
-   "text": "Come on, let's find the train.",
-   "speaker": "Betty",
-   "ipa": "/kʌm ɑn lɛts faɪnd ðə treɪn/",
-   "image": "rednote/betty-ep43/11.webp",
-   "sourcePanels": [
-    9
-   ],
-   "focus": "find the train",
-   "analysis": {
-    "translation": "走吧，我们去找火车吧。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Come on, let's find the train' is the natural scene-closing formula: a rallying 'come on' plus an inclusive 'let's' plan. In Switzerland, of course, the plan is a famous red mountain train.",
-     "evidence": [
-      "'Let's' + verb is the standard joint-plan formula.",
-      "'Find the train' (locate the right departure) is the traveler's everyday phrasing."
-     ]
-    },
-    "terms": [
-     {
-      "term": "find",
-      "chinese": "找到；找到（去处/班次）",
-      "ipa": "/faɪnd/",
-      "originalMeaning": "Here 'find' means locate in the real world — get to the right platform and departure — not discover something new. It is the verb of travel logistics.",
-      "synonyms": [
-       "locate",
-       "get to"
+    {
+      "id": "11",
+      "text": "Come on, let's find the train.",
+      "speaker": "Betty",
+      "ipa": "/kəˈmɑn lɛs ˈfaɪn ðə ˈtʃreɪn/",
+      "image": "rednote/betty-ep43/11.webp",
+      "sourcePanels": [
+        9
       ],
-      "antonyms": [
-       "miss",
-       "lose"
-      ],
-      "examples": [
-       "Let's find the train before it leaves.",
-       "We need to find the ticket office."
-      ],
-      "historicalEvolution": "Find comes from Old English findan; its 'come upon after searching' core covers both lost keys and train platforms."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/kʌm ɑn lɛts faɪnd ðə treɪn/",
-     "fastIpa": "/kʌm ɑn lɛts faɪnd ðə treɪn/",
-     "carefulSpeakerGuide": "COME ON / let's FIND the TRAIN",
-     "fastSpeechFeatures": [
-      "No major reduction; the rallying tone carries the line.",
-      "Twin stresses on 'find' and 'train' set the next scene in motion."
-     ],
-     "intonationAndChunking": "Come ON ↗ / let's find the TRAIN ↓ — a rallying rise, then a decisive fall; focus on the mission, 'the train'.",
-     "keyDifference": "Careful and fluent delivery are the same: the formula is a call to move, delivered whole."
-    },
-    "naturalSpeechIpa": "/kʌm ɑn lɛts faɪnd ðə treɪn/",
-    "grammar": {
-     "structure": "Interjection 'Come on' + inclusive imperative 'let's find the train' (let's + verb + object).",
-     "points": [
-      {
-       "label": "Inclusive imperative to close a scene",
-       "excerpt": "let's find the train",
-       "explanation": "'Let's' enrolls both speakers in the next action; after the coffee verdict, it converts the argument into a shared plan."
+      "focus": "find the train",
+      "analysis": {
+        "translation": "好啦，走吧，我们去找火车。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"Come on, let's…\" is the everyday way to move a group along; Americans might also say \"let's go find our train\".",
+          "evidence": [
+            "\"Come on\" as an urging discourse marker is common in all varieties.",
+            "\"let's find the train\" is natural when looking for the right platform; \"let's go find our train\" or \"let's go catch our train\" is slightly more typical.",
+            "The comma splice between two short imperatives is normal in transcribed speech."
+          ]
+        },
+        "terms": [
+          {
+            "term": "come on",
+            "chinese": "走吧；好啦",
+            "ipa": "/kʌm ˈɑn/",
+            "originalMeaning": "A phrase used to urge someone to hurry or to move on from a topic; here Betty ends the argument and gets them moving.",
+            "synonyms": [
+              "let's go",
+              "hurry up",
+              "chop-chop"
+            ],
+            "antonyms": [
+              "take your time",
+              "hang on"
+            ],
+            "examples": [
+              "Come on, we're going to miss the bus.",
+              "Oh, come on, you know I didn't mean it."
+            ],
+            "historicalEvolution": "From the literal \"come\" + \"on\" (move forward); used as an urging interjection since at least the 19th century."
+          },
+          {
+            "term": "let's (+ verb)",
+            "chinese": "我们……吧",
+            "ipa": "/lɛts/",
+            "originalMeaning": "Used to suggest that the speaker and listener do something together; here proposing they go look for the train.",
+            "synonyms": [
+              "we should",
+              "why don't we"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Let's grab lunch before the meeting.",
+              "Let's not tell Mom about the scratch on the car."
+            ],
+            "historicalEvolution": "A contraction of \"let us\", used for first-person plural suggestions since Early Modern English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/kʌm ˈɑn | lɛts ˈfaɪnd ðə ˈtreɪn/",
+          "fastIpa": "/kəˈmɑn lɛs ˈfaɪn ðə ˈtʃreɪn/",
+          "carefulSpeakerGuide": "come ON / let's FIND the TRAIN",
+          "fastSpeechFeatures": [
+            "\"come on\": linked into /kəˈmɑn/, with \"come\" reduced.",
+            "\"let's\": the /t/ often drops, /lɛs/.",
+            "\"find the\": the /d/ drops before /ð/, /faɪn ðə/.",
+            "\"train\": /tr/ is affricated toward /tʃr/."
+          ],
+          "intonationAndChunking": "come ON ↘ / let's find the TRAIN ↘ — focus on \"train\".",
+          "keyDifference": "Careful speech separates \"come\" and \"on\" and keeps the d in \"find\"; fluent speech links /kəˈmɑn/ and drops the t of \"let's\" and the d of \"find\"."
+        },
+        "grammar": {
+          "structure": "Discourse marker (Come on) + first-person plural imperative (let's find the train).",
+          "points": [
+            {
+              "label": "\"Let's\" + bare infinitive",
+              "excerpt": "let's find the train",
+              "explanation": "\"Let's\" makes a suggestion that includes the speaker; it is followed by the base verb \"find\"."
+            },
+            {
+              "label": "Discourse marker",
+              "excerpt": "Come on",
+              "explanation": "No literal \"coming\": it urges Henry to drop the complaint and move."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph: a young woman tugs a laughing man by the sleeve toward a red Swiss train waiting at a mountain station platform; medium-wide shot from the side, snowy peaks behind, crisp natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kəˈmɑn lɛs ˈfaɪn ðə ˈtʃreɪn/"
       }
-     ]
-    },
-    "imagePrompt": "Photorealistic 16:9 photograph from behind of a couple walking toward a small red Swiss mountain train at a scenic alpine station, peaks all around, bright light, no text, no logos, no watermarks."
-   }
-  }
- ]
+    }
+  ]
 }

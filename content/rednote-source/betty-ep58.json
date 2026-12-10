@@ -13,7 +13,7 @@
       "id": "01",
       "text": "The chips are completely soggy.",
       "speaker": "Betty",
-      "ipa": "/ðə tʃɪps ər kəmˈplitli ˈsɑɡi/",
+      "ipa": "/ðə ˈtʃɪpsər kəmˈplitli ˈsɑɡi/",
       "image": "rednote/betty-ep58/01.webp",
       "sourcePanels": [
         3,
@@ -23,84 +23,89 @@
       ],
       "focus": "completely soggy",
       "analysis": {
-        "translation": "薯片完全受潮变软了。",
+        "translation": "这薯片全软了。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — chips is the American word for thin fried potato slices (British crisps), and soggy is the everyday adjective for food ruined by moisture. The caption was split across panels (The chips are / completely soggy) and is merged here into the one sentence she actually says.",
+          "explanation": "Yes — natural American English, and \"chips\" for thin fried potato slices is characteristically American (British English says \"crisps\").",
           "evidence": [
-            "In American English chips are the bag snack; fries are the hot potato sticks — the reverse of British usage.",
-            "Completely + adjective of ruin (completely soggy, completely dead, completely soaked) is a standard American intensifier pattern."
+            "\"chips\" means potato chips in American English; in British English \"chips\" are French fries.",
+            "\"soggy\" is the everyday word for food that should be crisp but has gone soft and damp.",
+            "\"completely\" is a natural intensifier with an absolute adjective like soggy; \"totally soggy\" is equally common."
           ]
         },
         "terms": [
           {
             "term": "soggy",
-            "chinese": "受潮变软的；湿塌塌的",
+            "chinese": "受潮发软的；湿软的",
             "ipa": "/ˈsɑɡi/",
-            "originalMeaning": "Soft and limp from absorbed moisture, having lost all crispness — the exact disaster state of chips left in an open bag overnight.",
+            "originalMeaning": "Unpleasantly soft and damp, used for food that should be crisp or firm; here the chips have absorbed moisture and lost their crunch.",
             "synonyms": [
+              "soft",
               "limp",
-              "stale and soft",
               "mushy"
             ],
             "antonyms": [
-              "crisp",
+              "crispy",
               "crunchy"
             ],
             "examples": [
-              "The cereal went soggy in the milk.",
-              "Rain left the cardboard box soggy."
+              "Don't put the dressing on yet or the salad will get soggy.",
+              "The fries got soggy on the drive home."
             ],
-            "historicalEvolution": "Soggy derives from sog, a dialect word for a swamp or soaking (18th century); the food sense — bread, chips, fries gone soft — is its modern home."
+            "historicalEvolution": "From the noun sog \"a swamp, boggy place\", probably of dialect origin; soggy meaning \"soaked\" appears in the 1700s, and its use for limp food is modern."
           },
           {
-            "term": "chips",
+            "term": "chips (potato chips)",
             "chinese": "薯片",
             "ipa": "/tʃɪps/",
-            "originalMeaning": "In American English, thin crisp fried potato slices sold in bags; the same word in Britain means hot fried potato sticks, which Americans call fries.",
+            "originalMeaning": "In American English, thin, crisp slices of fried or baked potato sold in bags; British English calls them crisps.",
             "synonyms": [
               "potato chips",
               "crisps (British)"
             ],
-            "antonyms": [
-              "fries (American hot sticks)"
-            ],
+            "antonyms": [],
             "examples": [
-              "She opened a bag of chips.",
-              "Chips and dip are on the table."
+              "Grab a bag of chips and some salsa for the party.",
+              "I always eat too many chips when I watch a movie."
             ],
-            "historicalEvolution": "Chip is Old English cipp, a small piece cut off; potato chips were popularized in 19th-century America and took the plain word chips with them."
+            "historicalEvolution": "Chip meant a small piece cut off from the Middle English period; \"potato chips\" became the American name for the snack in the late 1800s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðə tʃɪps ɑːr kəmˈpliːtli ˈsɑːɡi/",
-          "fastIpa": "/ðə tʃɪps ər kəmˈplitli ˈsɑɡi/",
-          "carefulSpeakerGuide": "The CHIPS are com-PLETE-ly SOG-gy",
+          "slowIpa": "/ðə ˈtʃɪps ɑr kəmˈplitli ˈsɑɡi/",
+          "fastIpa": "/ðə ˈtʃɪpsər kəmˈplitli ˈsɑɡi/",
+          "carefulSpeakerGuide": "the CHIPS / are com-PLETE-ly SOG-gy.",
           "fastSpeechFeatures": [
-            "Are reduces to /ər/; the sentence's weight collects on completely soggy."
+            "\"chips are\": \"are\" weakens to [ər] and links to the /s/, giving [ˈtʃɪpsər].",
+            "\"completely\": the /t/ before /l/ is often glottalized or unreleased, [kəmˈpliʔli]."
           ],
-          "intonationAndChunking": "The CHIPS are completely SOGgy ↘ — disgust falls on soggy, the verdict word.",
-          "keyDifference": "Careful speech gives are its full vowel; fluent speech reduces it and lets the completely soggy ending carry the complaint."
+          "intonationAndChunking": "The CHIPS ↗ / are completely SOGgy. ↘ — focus on SOGgy, with extra length on com-PLETE-ly for complaint.",
+          "keyDifference": "Careful speech says \"are\" fully and releases the t in \"completely\"; fluent speech says \"CHIPS-er com-PLEET-ly SOGgy\" with a clipped t."
         },
-        "naturalSpeechIpa": "/ðə tʃɪps ər kəmˈplitli ˈsɑɡi/",
         "grammar": {
-          "structure": "One declarative clause: subject The chips + copula are + degree adverb completely + adjective soggy.",
+          "structure": "Single main clause: subject \"The chips\" + linking verb \"are\" + adverb \"completely\" + predicate adjective \"soggy\".",
           "points": [
             {
-              "label": "Degree adverb before adjective",
-              "excerpt": "completely soggy",
-              "explanation": "Completely is a maximizer: it claims the soggy state is total, not partial — not a little soft but ruined through and through. A little soggy would invite rescue; completely soggy forecloses it, which sets up the episode's joke solution."
+              "label": "Linking verb + intensified predicate adjective",
+              "excerpt": "are completely soggy",
+              "explanation": "\"Are\" links the chips to their state. \"Completely\" works with an adjective describing a full state; \"very soggy\" is possible but less emphatic."
+            },
+            {
+              "label": "Definite article for a known referent",
+              "excerpt": "The chips",
+              "explanation": "\"The\" points to the specific bag she is holding; \"chips are soggy\" without \"the\" would sound like a general statement."
             }
           ]
         },
-        "imagePrompt": "A young woman in a gray hoodie holding a single limp, drooping potato chip between two fingers above an open snack bag, staring at it in dismay. Photorealistic 16:9 photograph, natural indoor light, no text, no captions, no logos, no watermarks, not an illustration, not animation, not a 3D render."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young Asian woman at a kitchen counter holding up a limp potato chip that droops between her fingers, an open snack bag beside her, her face disappointed; soft natural daylight from a nearby window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈtʃɪpsər kəmˈplitli ˈsɑɡi/"
       }
     },
     {
       "id": "02",
       "text": "I can't even hear a crunch.",
       "speaker": "Betty",
-      "ipa": "/aɪ kæn ˈivən hɪr ə krʌntʃ/",
+      "ipa": "/aɪ ˈkæn ˈivən ˈhɪrə ˈkrʌntʃ/",
       "image": "rednote/betty-ep58/02.webp",
       "sourcePanels": [
         7,
@@ -108,84 +113,88 @@
       ],
       "focus": "hear a crunch",
       "analysis": {
-        "translation": "我连一点脆响都听不到。",
+        "translation": "连咔嚓声都听不到了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — can't even is the standard American exasperation frame ('not even the minimum is possible'), and hear a crunch states the chip test in its simplest form: a good chip announces itself by sound.",
+          "status": "shared",
+          "explanation": "Yes — natural in American English and elsewhere. A slightly more common way to say it is \"They don't even crunch anymore,\" but this wording is fine.",
           "evidence": [
-            "Can't even + verb is the everyday frame for a failed minimum expectation.",
-            "Crunch as a countable noun (a crunch) names the single crisp biting sound."
+            "\"even\" adds the sense \"not even the minimum\", stressing how bad it is.",
+            "\"a crunch\" as a countable noun for the sound of biting something crisp is standard.",
+            "\"can't hear\" with \"even\" is a common complaint pattern: \"I can't even...\""
           ]
         },
         "terms": [
           {
             "term": "crunch",
-            "chinese": "脆响；咔嚓声",
+            "chinese": "咔嚓声；脆响",
             "ipa": "/krʌntʃ/",
-            "originalMeaning": "The crisp cracking sound of biting something hard and brittle; for chips it is the proof of freshness — no crunch, no chip worth eating.",
+            "originalMeaning": "The loud crushing sound made by biting or stepping on something crisp; here the chips no longer make that sound.",
             "synonyms": [
               "crackle",
-              "crisp snap"
+              "snap",
+              "crispness"
             ],
             "antonyms": [
-              "silence",
-              "a soggy chew"
+              "squish"
             ],
             "examples": [
-              "You could hear the crunch across the room.",
-              "Fresh chips give a real crunch."
+              "I love the crunch of fresh snow under my boots.",
+              "These apples have a great crunch."
             ],
-            "historicalEvolution": "Crunch is imitative in origin (18th century, from earlier craunch) — the word is built to sound like the bite it names."
+            "historicalEvolution": "An imitative word, probably a variant of the earlier craunch, recorded from the early 1800s."
           },
           {
-            "term": "can't even",
-            "chinese": "连……都不能（气得）",
-            "ipa": "/kænt ˈivən/",
-            "originalMeaning": "A frame of exasperated minimums: even the smallest expected thing fails. Here, even hearing one crunch — the lowest bar for a chip — is impossible.",
+            "term": "not even",
+            "chinese": "连……都不",
+            "ipa": "/nɑt ˈivən/",
+            "originalMeaning": "Used to stress that even the smallest or most expected thing is missing; here not even the basic crunching sound remains.",
             "synonyms": [
-              "can't so much as",
-              "not even"
+              "not so much as",
+              "not a single"
             ],
-            "antonyms": [
-              "can easily",
-              "can at least"
-            ],
+            "antonyms": [],
             "examples": [
-              "I can't even open this jar.",
-              "She can't even look at the photo without crying."
+              "He didn't even say thank you.",
+              "I can't even remember the last time I took a vacation."
             ],
-            "historicalEvolution": "Even is Old English efen, 'level, equal'; the scalar use — marking the least likely item on a scale — developed in Middle English and powers this frame."
+            "historicalEvolution": "Even comes from Old English efne \"equally, exactly\"; its emphatic use for an extreme case developed in Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ kænt ˈiːvən hɪr ə krʌntʃ/",
-          "fastIpa": "/aɪ kæn ˈivən hɪr ə krʌntʃ/",
-          "carefulSpeakerGuide": "I CAN'T E-ven HEAR a CRUNCH",
+          "slowIpa": "/aɪ ˈkænt ˈivən hɪr ə ˈkrʌntʃ/",
+          "fastIpa": "/aɪ ˈkæn ˈivən ˈhɪrə ˈkrʌntʃ/",
+          "carefulSpeakerGuide": "i CAN'T E-ven / hear a CRUNCH.",
           "fastSpeechFeatures": [
-            "Can't loses its final /t/ before even in the fluent run, surfacing as /kæn/."
+            "\"can't even\": the /t/ of \"can't\" is usually dropped or glottalized, [ˈkæn(ʔ) ˈivən]; the vowel and stress keep it negative.",
+            "\"hear a\": the /r/ links into the article, [ˈhɪrə]."
           ],
-          "intonationAndChunking": "I can't even HEAR a CRUNCH ↘ — the fall lands on crunch, the sound that never comes.",
-          "keyDifference": "Careful speech articulates can't with its /t/; fluent speech drops it and stresses the absent crunch."
+          "intonationAndChunking": "I CAN'T EVen / hear a CRUNCH. ↘ — stress on CAN'T and EVen, with the final fall on CRUNCH.",
+          "keyDifference": "Careful speech releases the t in \"can't\"; fluent American speech drops it, so the strong [æ] vowel and stress carry the negation."
         },
-        "naturalSpeechIpa": "/aɪ kæn ˈivən hɪr ə krʌntʃ/",
         "grammar": {
-          "structure": "One negative clause: subject I + modal can't + scalar even + verb hear + object a crunch.",
+          "structure": "Single main clause: subject \"I\" + modal \"can't\" + focus adverb \"even\" + verb \"hear\" + object \"a crunch\".",
           "points": [
             {
-              "label": "Scalar even with negation",
+              "label": "Focus adverb even",
               "excerpt": "can't even hear",
-              "explanation": "Even marks hearing a crunch as the lowest item on the scale of chip experiences — below tasting, below enjoying. Negating the lowest item negates everything above it: if she can't even hear a crunch, the chips fail every test at once."
+              "explanation": "\"Even\" sits between the modal and the verb and stresses an extreme case: she cannot get the most basic thing chips should give."
+            },
+            {
+              "label": "Modal can't for inability",
+              "excerpt": "can't",
+              "explanation": "\"Can't\" says the sound is impossible to hear. \"Don't hear\" would just report a fact, without the complaint."
             }
           ]
         },
-        "imagePrompt": "A young woman in a gray hoodie biting a soft chip beside an open bag, wincing at the total absence of any crisp sound, chip bending instead of snapping. Photorealistic 16:9 photograph, natural indoor light, no text, no captions, no logos, no watermarks, not an illustration, not animation, not a 3D render."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young Asian woman biting a potato chip with her head tilted and one hand cupped behind her ear, eyebrows drawn together in disappointment, an open chip bag on the counter; soft natural daylight in a home kitchen. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈkæn ˈivən ˈhɪrə ˈkrʌntʃ/"
       }
     },
     {
       "id": "03",
       "text": "They're all crushed into pieces.",
       "speaker": "Betty",
-      "ipa": "/ðɛr ɔl krʌʃt ˈɪntə ˈpisɪz/",
+      "ipa": "/ðər ˈɔl ˈkrʌʃt ɪntə ˈpisɪz/",
       "image": "rednote/betty-ep58/03.webp",
       "sourcePanels": [
         11,
@@ -193,84 +202,96 @@
       ],
       "focus": "crushed into pieces",
       "analysis": {
-        "translation": "它们全都碎成渣了。",
+        "translation": "全都碎成渣了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — crushed into pieces is plain, natural American description of something broken down to fragments; the passive they're crushed reports the state she finds, not an action she watched.",
+          "status": "shared",
+          "explanation": "Yes — understandable and acceptable, though \"crushed into pieces\" is a bit flat; Americans more often say \"They're all crushed,\" \"crushed to bits,\" or \"It's all crumbs.\"",
           "evidence": [
-            "Crush into pieces / crush to pieces is the standard result pattern for brittle food and objects.",
-            "They're all — with all after the subject — is the everyday way to claim totality in American speech."
+            "\"crushed to bits\" or \"smashed to pieces\" are the more idiomatic fixed phrases; \"into pieces\" is fine but less vivid.",
+            "\"all\" placed after \"They're\" means every chip, not \"completely\".",
+            "\"crumbs\" is the natural word for the tiny fragments left at the bottom of a chip bag."
           ]
         },
         "terms": [
           {
-            "term": "crushed into pieces",
-            "chinese": "被压碎成碎块",
-            "ipa": "/krʌʃt ˈɪntə ˈpisɪz/",
-            "originalMeaning": "Broken by pressure into small fragments; into pieces names the end state — whole chips have become mere pieces, on their way to crumbs.",
+            "term": "crushed to bits",
+            "chinese": "碎成渣；压得粉碎",
+            "ipa": "/ˈkrʌʃt tə ˈbɪts/",
+            "originalMeaning": "Broken into many small fragments by pressure; the more idiomatic form of what this line expresses with \"crushed into pieces\".",
             "synonyms": [
-              "smashed to bits",
-              "broken into pieces"
+              "smashed to pieces",
+              "broken into crumbs",
+              "pulverized"
             ],
             "antonyms": [
-              "whole",
-              "intact"
+              "intact",
+              "whole"
             ],
             "examples": [
-              "The cookies arrived crushed into pieces.",
-              "He crushed the can into pieces before recycling it."
+              "The cookies got crushed to bits in my backpack.",
+              "By the time the box arrived, the crackers were crushed to bits."
             ],
-            "historicalEvolution": "Crush came through Old French cruissir, probably imitative of grinding; the resultative into pieces pattern is the standard English way to state an end state."
+            "historicalEvolution": "Crush comes from Old French cruissir; \"to bits\" and \"to pieces\" as result phrases for destruction have been used since at least the 1600s."
           },
           {
-            "term": "they're all",
-            "chinese": "它们全都",
-            "ipa": "/ðɛr ɔl/",
-            "originalMeaning": "They are, with all floated after the verb to claim every single one — no surviving whole chip is left uncounted.",
+            "term": "crumbs",
+            "chinese": "碎屑；渣",
+            "ipa": "/krʌmz/",
+            "originalMeaning": "Very small pieces that break off from bread, crackers, or chips; what the chips have turned into here.",
             "synonyms": [
-              "every one of them",
-              "all of them"
+              "bits",
+              "fragments",
+              "scraps"
             ],
-            "antonyms": [
-              "some of them",
-              "a few"
-            ],
+            "antonyms": [],
             "examples": [
-              "They're all gone.",
-              "The plates are all chipped."
+              "There are crumbs all over the couch again.",
+              "She shook the last crumbs out of the bag into her mouth."
             ],
-            "historicalEvolution": "The floated quantifier all (all after be) is an old English pattern; in speech it is the natural way to make a total claim about a group just mentioned."
+            "historicalEvolution": "From Old English cruma; the silent b was added in the 1500s by analogy with words like dumb."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðɛr ɔːl krʌʃt ˈɪntuː ˈpiːsɪz/",
-          "fastIpa": "/ðɛr ɔl krʌʃt ˈɪntə ˈpisɪz/",
-          "carefulSpeakerGuide": "They're ALL CRUSHED in-to PIE-ces",
+          "slowIpa": "/ðɛr ˈɔl ˈkrʌʃt ˈɪntu ˈpisɪz/",
+          "fastIpa": "/ðər ˈɔl ˈkrʌʃt ɪntə ˈpisɪz/",
+          "carefulSpeakerGuide": "they're ALL CRUSHED / in-to PIE-ces.",
           "fastSpeechFeatures": [
-            "Into reduces to /ɪntə/; crushed into runs as one chunk."
+            "\"They're\": weak form [ðər], sounding like \"there\".",
+            "\"crushed into\": the /t/ of the -ed ending links to \"into\", [ˈkrʌʃtɪntə].",
+            "\"into\": weak form [ɪntə]."
           ],
-          "intonationAndChunking": "They're ALL crushed into PIEces ↘ — totality first, then the fragments.",
-          "keyDifference": "Careful speech gives into its full form; fluent speech reduces it and lets pieces take the final weight."
+          "intonationAndChunking": "They're ALL CRUSHED ↘ / into PIEces. ↘ — strong stress on ALL; the final fall on PIEces.",
+          "keyDifference": "Careful speech gives \"into\" two full vowels; fluent speech links \"crushed-into\" and reduces it to \"CRUSHT-in-tuh\"."
         },
-        "naturalSpeechIpa": "/ðɛr ɔl krʌʃt ˈɪntə ˈpisɪz/",
         "grammar": {
-          "structure": "One passive clause: subject They + 're (are) + quantifier all + past participle crushed + result phrase into pieces.",
+          "structure": "Single main clause: subject \"They\" + \"'re\" + floating quantifier \"all\" + past participle \"crushed\" + result phrase \"into pieces\".",
           "points": [
             {
-              "label": "Passive resultative",
-              "excerpt": "crushed into pieces",
-              "explanation": "The passive they're crushed presents the fragments as a found state — the crusher (the bag, the night, handling) is irrelevant. Into pieces is a resultative phrase: it does not say where the chips went, it says what they became."
+              "label": "Passive-like be + past participle (resulting state)",
+              "excerpt": "They're all crushed",
+              "explanation": "Be + past participle describes the state the chips are in, not who crushed them. It focuses on the result."
+            },
+            {
+              "label": "Floating quantifier",
+              "excerpt": "They're all",
+              "explanation": "\"All\" after the verb be refers back to the subject: every one of the chips. Compare \"All of them are crushed.\""
+            },
+            {
+              "label": "Prepositional phrase of result",
+              "excerpt": "into pieces",
+              "explanation": "\"Into\" marks the result of the change. The fixed versions \"to pieces\" or \"to bits\" are more idiomatic."
             }
           ]
         },
-        "imagePrompt": "A close-up of a hand holding a palmful of broken chip fragments above an open bag, not one whole chip among them. Photorealistic 16:9 photograph, natural indoor light, no text, no captions, no logos, no watermarks, not an illustration, not animation, not a 3D render."
+        "imagePrompt": "Photorealistic 16:9 overhead close-up of an open potato chip bag held over a kitchen counter, its contents nothing but small broken fragments and crumbs, a young woman's hand tipping it to show the mess; soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðər ˈɔl ˈkrʌʃt ɪntə ˈpisɪz/"
       }
     },
     {
       "id": "04",
       "text": "And they taste so stale.",
       "speaker": "Betty",
-      "ipa": "/ən ðeɪ teɪst soʊ steɪl/",
+      "ipa": "/ən ðeɪ ˈteɪs soʊ ˈsteɪl/",
       "image": "rednote/betty-ep58/04.webp",
       "sourcePanels": [
         14,
@@ -278,75 +299,83 @@
       ],
       "focus": "taste so stale",
       "analysis": {
-        "translation": "而且吃起来特别不新鲜。",
+        "translation": "而且吃起来一股不新鲜的味儿。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — taste plus an adjective is the standard American linking pattern for flavor judgments (tastes stale, tastes off, tastes great), and sentence-opening And chains this complaint onto the previous ones, as spoken lists do.",
+          "status": "shared",
+          "explanation": "Yes — natural English; \"stale\" is exactly what Americans call chips or crackers that have lost their freshness.",
           "evidence": [
-            "Taste as a linking verb takes an adjective, not an adverb: tastes stale, never *tastes staleness.",
-            "And opening a sentence is normal in spoken American narration — it is a list link, not a grammar error."
+            "\"taste\" + adjective (\"taste stale\") is the normal linking-verb pattern for flavor.",
+            "\"stale\" is the standard word for bread, chips, and crackers that are old and no longer fresh.",
+            "Starting with \"And\" to add one more complaint is ordinary spoken style."
           ]
         },
         "terms": [
           {
             "term": "stale",
-            "chinese": "不新鲜的；变味走气的",
+            "chinese": "不新鲜的；放久了的",
             "ipa": "/steɪl/",
-            "originalMeaning": "No longer fresh: food that has lost its texture and flavor to air and time — bread hardens, chips go soft and flat-tasting. The chips here fail by exactly this route.",
+            "originalMeaning": "No longer fresh, especially of bread, snacks, or air, usually from being left out too long; here the chips taste old and flat.",
             "synonyms": [
+              "not fresh",
               "old",
-              "flat",
-              "past its prime"
+              "flat"
             ],
             "antonyms": [
               "fresh",
-              "just opened"
+              "crisp"
             ],
             "examples": [
-              "The bread went stale overnight.",
-              "Stale popcorn is the worst."
+              "The bread went stale because I forgot to close the bag.",
+              "These crackers taste a little stale."
             ],
-            "historicalEvolution": "Stale is from Old French estalé, 'standing, settled' — first said of beer left to stand clear, then of anything left standing too long."
+            "historicalEvolution": "Middle English stale first described beer or wine that had stood long enough to clear; the sense \"no longer fresh\" developed by the 1500s, and the ultimate origin is uncertain."
           },
           {
-            "term": "taste",
-            "chinese": "吃起来（味道是）",
+            "term": "taste + adjective",
+            "chinese": "吃起来……",
             "ipa": "/teɪst/",
-            "originalMeaning": "As a linking verb, to have a particular flavor when eaten; the subject is the food and the adjective after it is the verdict.",
+            "originalMeaning": "A linking use of taste that describes the flavor of food with an adjective; here it reports how the chips taste.",
             "synonyms": [
-              "flavor-wise be",
-              "come across as (for impressions)"
+              "seem",
+              "come across as"
             ],
             "antonyms": [],
             "examples": [
-              "This soup tastes salty.",
-              "The milk tastes off."
+              "This coffee tastes burnt.",
+              "The soup tastes better the next day."
             ],
-            "historicalEvolution": "Taste entered English from Old French taster, 'to touch, try' — flavor began as a kind of testing by contact."
+            "historicalEvolution": "Taste came from Old French taster \"to touch, try\"; the linking use with an adjective is recorded from the late Middle English period."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ænd ðeɪ teɪst soʊ steɪl/",
-          "fastIpa": "/ən ðeɪ teɪst soʊ steɪl/",
-          "carefulSpeakerGuide": "And they TASTE so STALE",
+          "slowIpa": "/ænd ðeɪ ˈteɪst soʊ ˈsteɪl/",
+          "fastIpa": "/ən ðeɪ ˈteɪs soʊ ˈsteɪl/",
+          "carefulSpeakerGuide": "and they TASTE / SO STALE.",
           "fastSpeechFeatures": [
-            "And reduces to /ən/ at the head of the fluent sentence."
+            "\"And\": weak form [ən], with the /d/ dropped.",
+            "\"taste so\": the /t/ of \"taste\" drops between /s/ sounds, giving [ˈteɪs soʊ].",
+            "\"stale\": dark /l/ at the end, [steɪɫ]."
           ],
-          "intonationAndChunking": "And they TASTE so STALE ↘ — one more item added to the charge sheet, falling on stale.",
-          "keyDifference": "Careful speech pronounces and in full; fluent speech reduces it to a link and spends the stress on stale."
+          "intonationAndChunking": "And they TASTE / SO STALE. ↘ — emphasis on SO and a long, falling STALE.",
+          "keyDifference": "Careful speech releases the t in \"taste\"; fluent speech merges \"taste so\" into \"TAY-so\" and reduces \"And\" to \"n\"."
         },
-        "naturalSpeechIpa": "/ən ðeɪ teɪst soʊ steɪl/",
         "grammar": {
-          "structure": "One declarative clause: conjunction And + subject they + linking verb taste + intensifier so + adjective stale.",
+          "structure": "Coordinator \"And\" + main clause: subject \"they\" + linking verb \"taste\" + degree adverb \"so\" + adjective \"stale\".",
           "points": [
             {
-              "label": "Linking taste + adjective",
+              "label": "Sensory linking verb + adjective",
               "excerpt": "taste so stale",
-              "explanation": "Taste here is a linking verb like look or smell, so it takes the adjective stale, not an adverb. So intensifies the adjective conversationally (so stale, so good) — informal American emphasis that fits her running complaint list."
+              "explanation": "\"Taste\" works like be here and takes an adjective, not an adverb: \"taste stale\", never \"taste stalely\"."
+            },
+            {
+              "label": "Sentence-initial And",
+              "excerpt": "And",
+              "explanation": "Starting with \"And\" adds another complaint to the list. It is normal in speech and links the line to the previous ones."
             }
           ]
         },
-        "imagePrompt": "A young woman in a gray hoodie chewing a chip with a grimace of disappointment, open bag in her other hand, clearly tasting how flat and old it is. Photorealistic 16:9 photograph, natural indoor light, no text, no captions, no logos, no watermarks, not an illustration, not animation, not a 3D render."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young Asian woman chewing a potato chip with a grimace, nose wrinkled, holding an open snack bag at a kitchen counter; soft natural afternoon window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ən ðeɪ ˈteɪs soʊ ˈsteɪl/"
       }
     },
     {
@@ -354,7 +383,7 @@
       "text": "Wait, I didn't seal the bag last night.",
       "sourceText": "Wait I didn't seal the tie last night",
       "speaker": "Betty",
-      "ipa": "/weɪt aɪ ˈdɪdənt sil ðə bæɡ læst naɪt/",
+      "ipa": "/ˈweɪʔ aɪ ˈdɪdn̩ ˈsil ðə ˈbæɡ læs ˈnaɪt/",
       "image": "rednote/betty-ep58/05.webp",
       "sourcePanels": [
         17,
@@ -363,84 +392,91 @@
       ],
       "focus": "seal the bag",
       "analysis": {
-        "translation": "等等，我昨晚没把袋子封好。",
+        "translation": "等等，我昨晚没把袋子封上。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — in this corrected form the sentence is natural American English. The original subtitle reads seal the tie, which is an error: a tie (a twist tie) is a thing you twist or tie, not something you seal. The natural wording is seal the bag — seal the container itself — or close the bag / seal it shut. The text here uses the corrected seal the bag; the subtitle's wording is kept as sourceText.",
+          "status": "shared",
+          "explanation": "Yes — natural in American English and elsewhere; \"seal the bag\" is the usual way to say close a snack bag tightly. Americans might also say \"close the bag\" or \"clip the bag\".",
           "evidence": [
-            "Seal the bag / seal it shut is the standard collocation for closing packaging airtight.",
-            "Wait as a self-interruption ('hold on') is the everyday American marker of a realization arriving mid-sentence."
+            "\"Wait,\" at the start is a natural discourse marker for a sudden realization.",
+            "\"seal the bag\" is the common collocation for closing a bag airtight.",
+            "The simple past \"didn't seal\" with \"last night\" fits a finished action at a stated past time."
           ]
         },
         "terms": [
           {
             "term": "seal the bag",
             "chinese": "把袋子封好",
-            "ipa": "/sil ðə bæɡ/",
-            "originalMeaning": "To close a bag airtight so air cannot get in; seal names the airtight closure itself, which is exactly what chips need to stay crisp.",
+            "ipa": "/ˈsil ðə ˈbæɡ/",
+            "originalMeaning": "To close a bag so that air cannot get in, for example with a zip, clip, or twist tie; here she forgot to close the chip bag.",
             "synonyms": [
               "close the bag",
-              "seal it shut"
+              "clip the bag",
+              "zip the bag"
             ],
             "antonyms": [
               "leave the bag open",
-              "tear the bag open"
+              "open the bag"
             ],
             "examples": [
-              "Seal the bag or the crackers go stale.",
-              "She sealed the bag and put it back."
+              "Make sure you seal the bag before you put it in the freezer.",
+              "I always seal the bag with a clip so the coffee stays fresh."
             ],
-            "historicalEvolution": "Seal is from Latin sigillum, a stamp pressed into wax; the word moved from wax seals on letters to any airtight closure, including a chip bag."
+            "historicalEvolution": "Seal comes from Old French seel, from Latin sigillum \"small sign\"; the sense \"close securely\" developed from fixing a seal on a letter or container."
           },
           {
-            "term": "last night",
-            "chinese": "昨晚",
-            "ipa": "/læst naɪt/",
-            "originalMeaning": "The night of yesterday; placed at the end of the sentence it timestamps the mistake — the unsealed bag sat open for hours.",
+            "term": "wait (discourse marker)",
+            "chinese": "等等",
+            "ipa": "/weɪt/",
+            "originalMeaning": "An interjection that marks a sudden realization or interrupts one's own train of thought; here she has just realized why the chips are ruined.",
             "synonyms": [
-              "yesterday evening",
-              "the night before"
+              "hold on",
+              "hang on",
+              "oh"
             ],
-            "antonyms": [
-              "tonight",
-              "this morning"
-            ],
+            "antonyms": [],
             "examples": [
-              "I left the window open last night.",
-              "We got home late last night."
+              "Wait, did I lock the front door?",
+              "Wait, isn't the meeting tomorrow?"
             ],
-            "historicalEvolution": "Last as 'most recent past' is Old English latost in its time sense; last night is the fixed everyday timestamp for the previous evening."
+            "historicalEvolution": "From Old North French waitier \"to watch\"; the interjection meaning \"stop, I've realized something\" is a feature of modern spoken English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/weɪt aɪ ˈdɪdənt siːl ðə bæːɡ læst naɪt/",
-          "fastIpa": "/weɪt aɪ ˈdɪdənt sil ðə bæɡ læst naɪt/",
-          "carefulSpeakerGuide": "WAIT / I DID-n't SEAL the BAG / LAST NIGHT",
+          "slowIpa": "/ˈweɪt | aɪ ˈdɪdənt ˈsil ðə ˈbæɡ læst ˈnaɪt/",
+          "fastIpa": "/ˈweɪʔ aɪ ˈdɪdn̩ ˈsil ðə ˈbæɡ læs ˈnaɪt/",
+          "carefulSpeakerGuide": "WAIT, / i DID-n't SEAL the BAG / last NIGHT.",
           "fastSpeechFeatures": [
-            "Didn't keeps its clipped /ˈdɪdənt/ shape; the realization word wait stands alone as its own beat."
+            "\"Wait\": the final /t/ is glottalized, [weɪʔ].",
+            "\"didn't\": the second syllable becomes a syllabic /n̩/ and the final /t/ drops, [ˈdɪdn̩].",
+            "\"last night\": the /t/ of \"last\" drops before /n/, [læs ˈnaɪt]."
           ],
-          "intonationAndChunking": "WAIT / I didn't SEAL the BAG last NIGHT ↘ — a rising realization, then the confession falls.",
-          "keyDifference": "Careful speech spaces the three beats; fluent speech runs the confession as one chain after the pause at wait."
+          "intonationAndChunking": "WAIT, ↗ / I DIDn't seal the BAG ↘ / last NIGHT. ↘ — a rising \"Wait\" for the realization; main focus on BAG.",
+          "keyDifference": "Careful speech says \"didn't\" and \"last night\" with clear t's; fluent speech reduces them to \"DIDn\" and \"lass NIGHT\"."
         },
-        "naturalSpeechIpa": "/weɪt aɪ ˈdɪdənt sil ðə bæɡ læst naɪt/",
         "grammar": {
-          "structure": "A discourse marker Wait + one negative past clause: subject I + didn't + verb seal + object the bag + time phrase last night.",
+          "structure": "Interjection \"Wait,\" + main clause: subject \"I\" + negative past \"didn't seal\" + object \"the bag\" + time adverbial \"last night\".",
           "points": [
             {
-              "label": "The subtitle error: seal the tie",
-              "excerpt": "seal the bag",
-              "explanation": "The original subtitle's seal the tie misassigns the verb: you tie or twist a tie, but you seal a container. Seal selects the thing made airtight — the bag — so the corrected object is the bag. The rest of the sentence (didn't + past time last night) is already correct and is unchanged."
+              "label": "Simple past negative with did",
+              "excerpt": "didn't seal the bag",
+              "explanation": "The negative past uses \"didn't\" + base verb. It refers to a finished action at a definite time, so the present perfect \"haven't sealed\" would not fit with \"last night\"."
+            },
+            {
+              "label": "Definite time adverbial",
+              "excerpt": "last night",
+              "explanation": "\"Last night\" takes no preposition, so \"in last night\" or \"at last night\" are wrong. It pins the action to a specific past time."
             }
           ]
         },
-        "imagePrompt": "A young woman in a gray hoodie freezing mid-thought with a dawning look of realization, staring at the open top of a chip bag on the counter. Photorealistic 16:9 photograph, natural indoor light, no text, no captions, no logos, no watermarks, not an illustration, not animation, not a 3D render."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young Asian woman holding an open, unclipped chip bag in one hand and a plastic bag clip in the other, eyes wide with sudden realization, at a kitchen counter; soft morning daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈweɪʔ aɪ ˈdɪdn̩ ˈsil ðə ˈbæɡ læs ˈnaɪt/"
       }
     },
     {
       "id": "06",
       "text": "I completely ruined them.",
       "speaker": "Betty",
-      "ipa": "/aɪ kəmˈplitli ˈruɪnd əm/",
+      "ipa": "/aɪ kəmˈpliʔli ˈruɪnd əm/",
       "image": "rednote/betty-ep58/06.webp",
       "sourcePanels": [
         21,
@@ -448,13 +484,13 @@
       ],
       "focus": "ruined them",
       "analysis": {
-        "translation": "我把它们彻底毁了。",
+        "translation": "我彻底把它们毁了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — ruin is the natural American verb for destroying something's usefulness through carelessness, and completely ruined is its standard intensified form. The confession is total: not the chips' fault, hers.",
+          "status": "shared",
+          "explanation": "Yes — natural English everywhere; \"ruin\" is the standard verb for spoiling food or plans beyond repair.",
           "evidence": [
-            "Ruin + food/object is the everyday verb for spoiling something beyond use (ruin the cake, ruin your shoes).",
-            "Them refers back to the chips without repeating the noun — the standard anaphoric shortcut of conversation."
+            "\"ruined them\" is natural for food that has been spoiled; Americans also say \"I totally ruined them.\"",
+            "\"completely\" before the verb intensifies the whole action, a common spoken placement."
           ]
         },
         "terms": [
@@ -462,53 +498,58 @@
             "term": "ruin",
             "chinese": "毁掉；糟蹋",
             "ipa": "/ˈruɪn/",
-            "originalMeaning": "To destroy something's value or usability, usually through one careless act; here a single unsealed night ruins the whole bag.",
+            "originalMeaning": "To damage something so badly that it can no longer be used or enjoyed; here she has spoiled the chips by leaving the bag open.",
             "synonyms": [
-              "destroy",
               "spoil",
-              "wreck"
+              "wreck",
+              "mess up"
             ],
             "antonyms": [
               "save",
-              "rescue",
-              "fix"
+              "preserve"
             ],
             "examples": [
-              "Rain ruined our picnic.",
-              "Don't ruin the surprise."
+              "The rain ruined our picnic.",
+              "I ruined my white shirt with coffee this morning."
             ],
-            "historicalEvolution": "Ruin is from Latin ruina, a collapse or downfall — the noun came first, and the verb (to bring to ruin) followed in the 16th century."
+            "historicalEvolution": "From Old French ruine, from Latin ruina \"a collapse\"; the verb sense \"spoil, destroy\" developed in English by the 1600s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ kəmˈpliːtli ˈruːɪnd ðɛm/",
-          "fastIpa": "/aɪ kəmˈplitli ˈruɪnd əm/",
-          "carefulSpeakerGuide": "I com-PLETE-ly RU-ined THEM",
+          "slowIpa": "/aɪ kəmˈplitli ˈruɪnd ðɛm/",
+          "fastIpa": "/aɪ kəmˈpliʔli ˈruɪnd əm/",
+          "carefulSpeakerGuide": "i com-PLETE-ly RU-ined them.",
           "fastSpeechFeatures": [
-            "Them reduces to /əm/ in the fluent run; the weight sits on completely ruined."
+            "\"completely\": the /t/ before /l/ is glottalized, [kəmˈpliʔli].",
+            "\"ruined them\": \"them\" reduces to [əm] and links to the /d/, [ˈruɪndəm]."
           ],
-          "intonationAndChunking": "I completely RUined them ↘ — a flat, guilty fall.",
-          "keyDifference": "Careful speech gives them its full vowel; fluent speech reduces it to /əm/ and lets ruined carry the confession."
+          "intonationAndChunking": "I comPLETEly RUined them. ↘ — main stress on RUined, with a strong secondary stress on PLETE.",
+          "keyDifference": "Careful speech says \"them\" with [ð]; fluent speech reduces it to \"'em\", giving \"RU-in-dem\"."
         },
-        "naturalSpeechIpa": "/aɪ kəmˈplitli ˈruɪnd əm/",
         "grammar": {
-          "structure": "One past-tense clause: subject I + degree adverb completely + verb ruined + object pronoun them.",
+          "structure": "Single main clause: subject \"I\" + degree adverb \"completely\" + simple past \"ruined\" + object pronoun \"them\".",
           "points": [
             {
-              "label": "Intensified transitive ruin",
-              "excerpt": "completely ruined them",
-              "explanation": "Completely sits between subject and verb, the natural slot for a degree adverb in a short clause, and it makes the damage total — matching the completely soggy of the first line, so the episode's two completelys bookend cause and confession."
+              "label": "Adverb before the main verb",
+              "excerpt": "completely ruined",
+              "explanation": "\"Completely\" before the verb modifies the whole action. \"I ruined them completely\" is also correct but less emphatic in speech."
+            },
+            {
+              "label": "Simple past for a completed action",
+              "excerpt": "ruined them",
+              "explanation": "The simple past treats the ruining as finished. \"Them\" refers back to the chips."
             }
           ]
         },
-        "imagePrompt": "A young woman in a gray hoodie looking down at a bag of ruined chips with a guilty, deflated expression, shoulders slumped. Photorealistic 16:9 photograph, natural indoor light, no text, no captions, no logos, no watermarks, not an illustration, not animation, not a 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a young Asian woman slumped against a kitchen counter, forehead resting on one hand, staring at an open bag of broken, limp potato chips; soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ kəmˈpliʔli ˈruɪnd əm/"
       }
     },
     {
       "id": "07",
       "text": "Problem solved.",
       "speaker": "Betty",
-      "ipa": "/ˈprɑbləm sɑlvd/",
+      "ipa": "/ˈprɑbləm ˈsɑlvd/",
       "image": "rednote/betty-ep58/07.webp",
       "sourcePanels": [
         25,
@@ -516,59 +557,57 @@
       ],
       "focus": "Problem solved",
       "analysis": {
-        "translation": "问题解决了。",
+        "translation": "搞定。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — Problem solved is a fixed American announcement formula, the verbal equivalent of dusting off your hands: the difficulty is declared closed, usually with some pride. Here the pride is comic — the 'solution' is rebranding crumbs.",
+          "status": "shared",
+          "explanation": "Yes — a natural fixed expression in American English and elsewhere, said when a quick fix has dealt with an issue.",
           "evidence": [
-            "Problem solved is the set phrase; variants like *problem is solved now or *the problem was solved by me lose the formula's snap.",
-            "It conventionally follows the reveal of the fix — she lifts the spoonful as she says it."
+            "\"Problem solved\" is a verbless set phrase, short for \"The problem is solved.\"",
+            "It often sounds pleased with itself, which suits announcing a clever workaround."
           ]
         },
         "terms": [
           {
-            "term": "Problem solved",
-            "chinese": "问题解决了",
-            "ipa": "/ˈprɑbləm sɑlvd/",
-            "originalMeaning": "A declaration that a difficulty has been dealt with, delivered as a verdict; the missing subject and verb are the point — nothing remains but the result.",
+            "term": "problem solved",
+            "chinese": "搞定；问题解决",
+            "ipa": "/ˈprɑbləm ˈsɑlvd/",
+            "originalMeaning": "A set phrase announcing that a difficulty has been dealt with, often by a quick or clever fix; here she has found a way to use the broken chips.",
             "synonyms": [
-              "done and done",
-              "all fixed",
-              "taken care of"
+              "done",
+              "sorted",
+              "fixed"
             ],
-            "antonyms": [
-              "problem unsolved",
-              "still stuck"
-            ],
+            "antonyms": [],
             "examples": [
-              "Flat tire? Spare's on — problem solved.",
-              "Just restart it. Problem solved."
+              "Forgot your charger? Use mine. Problem solved.",
+              "We'll just order pizza. Problem solved."
             ],
-            "historicalEvolution": "The clipped formula rose with 20th-century workplace and military brevity; solved is from Latin solvere, 'to loosen' — a problem is a knot undone."
+            "historicalEvolution": "An elliptical form of \"the problem is solved\"; problem is from Greek problema \"something put forward\", and solve from Latin solvere \"to loosen\"."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈprɑːbləm sɑːlvd/",
-          "fastIpa": "/ˈprɑbləm sɑlvd/",
-          "carefulSpeakerGuide": "PROB-lem SOLVED",
+          "slowIpa": "/ˈprɑbləm ˈsɑlvd/",
+          "fastIpa": "/ˈprɑbləm ˈsɑlvd/",
+          "carefulSpeakerGuide": "PROB-lem SOLVED.",
           "fastSpeechFeatures": [
-            "Two heavy beats and nothing else; solved ends in a firm /vd/ cluster."
+            "\"problem\": the second syllable reduces to [ləm].",
+            "\"solved\": the cluster /lvd/ is kept; the /l/ is dark, [sɑɫvd]."
           ],
-          "intonationAndChunking": "PROBlem SOLVED ↘ — brisk, pleased, case closed.",
-          "keyDifference": "Careful and fluent delivery coincide; the formula is already compressed to its minimum."
+          "intonationAndChunking": "PROBlem ↗ / SOLVED. ↘ — a small rise, then a decisive fall on SOLVED.",
+          "keyDifference": "There is little reduction here; fluent speech just shortens \"problem\" and lands hard on SOLVED."
         },
-        "naturalSpeechIpa": "/ˈprɑbləm sɑlvd/",
         "grammar": {
-          "structure": "A verbless verdict: noun Problem + past participle solved, with the frame (the / it is) ellipted.",
+          "structure": "Verbless clause: noun \"Problem\" + past participle \"solved\" (short for \"The problem is solved\").",
           "points": [
             {
-              "label": "Ellipted participial verdict",
+              "label": "Ellipsis of the article and be (fixed expression)",
               "excerpt": "Problem solved",
-              "explanation": "The full form is The problem is solved. Dropping the frame leaves the verdict itself — the same compression as Sold out or Case closed. The participle solved carries a completed passive: something has been solved, and the solver is showing you the spoon."
+              "explanation": "\"The\" and \"is\" are dropped, as in headline style. The short form sounds snappy and confident."
             }
           ]
         },
-        "imagePrompt": "A young woman in a kitchen triumphantly holding up a spoon heaped with crushed chip crumbs, grinning like she has won something. Photorealistic 16:9 photograph, natural indoor light, no text, no captions, no logos, no watermarks, not an illustration, not animation, not a 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a young Asian woman at a kitchen counter snapping her fingers with a bright, satisfied grin, an open bag of crushed chips and an empty bowl in front of her; soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈprɑbləm ˈsɑlvd/"
       }
     },
     {
@@ -576,7 +615,7 @@
       "text": "I'm calling this savory mashed potato.",
       "sourceText": "I colling this",
       "speaker": "Betty",
-      "ipa": "/aɪm ˈkɔlɪŋ ðɪs ˈseɪvəri mæʃt pəˈteɪtoʊ/",
+      "ipa": "/aɪm ˈkɑlɪn ðɪs ˈseɪvri ˌmæʃ pəˈteɪɾoʊ/",
       "image": "rednote/betty-ep58/08.webp",
       "sourcePanels": [
         28,
@@ -586,153 +625,163 @@
       "analysis": {
         "translation": "我管这叫咸味土豆泥。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — call this X is the natural American naming formula ('I'm calling this...'), and the corrected line is exactly what a home cook says when rebranding a failure. One caution from the original: the video's rough caption layer misspells the line as I colling this — colling is not a word; the clean caption on screen right after gives the correct I'm calling this, which is the text used here.",
+          "status": "not_american",
+          "explanation": "No — the structure is natural, but Americans say \"mashed potatoes\", plural; singular \"mashed potato\" leans British. Natural American: \"I'm calling this savory mashed potatoes.\"",
           "evidence": [
-            "Call + object + name (call this dinner, call it a day) is the standard American naming construction.",
-            "The rough caption's colling is a spelling error, not a pronunciation or dialect form — the corrected caption in the same shot proves it."
+            "In American English the dish is almost always \"mashed potatoes\"; \"mashed potato\" is the usual British form.",
+            "\"I'm calling this X\" is a natural, playful way to give something a new name.",
+            "\"savory\" is the American spelling (British \"savoury\") and means salty rather than sweet."
           ]
         },
         "terms": [
           {
-            "term": "savory",
-            "chinese": "咸味的；咸香的",
-            "ipa": "/ˈseɪvəri/",
-            "originalMeaning": "Flavored with salt and spices rather than sweet; in American food talk savory is the standard opposite of sweet on menus and in cooking shows.",
+            "term": "call something X",
+            "chinese": "把……叫做",
+            "ipa": "/ˈkɔl ˈsʌmθɪŋ/",
+            "originalMeaning": "To give something a name or label; with \"I'm calling this\", the speaker announces a name on the spot. Here she renames crushed chips as a new dish.",
             "synonyms": [
-              "salty and rich",
-              "well-seasoned"
-            ],
-            "antonyms": [
-              "sweet",
-              "bland"
-            ],
-            "examples": [
-              "The stew is rich and savory.",
-              "She prefers savory snacks to candy."
-            ],
-            "historicalEvolution": "Savory is from Old French savoré, 'flavored', from Latin sapor, taste; the herb savory shares the same root of pleasant flavor."
-          },
-          {
-            "term": "mashed potato",
-            "chinese": "土豆泥",
-            "ipa": "/mæʃt pəˈteɪtoʊ/",
-            "originalMeaning": "Potatoes boiled and crushed smooth with butter or milk; usually singular in American usage for the dish (mashed potatoes is also common). The joke works because crushed chips genuinely resemble it.",
-            "synonyms": [
-              "mashed potatoes",
-              "potato puree"
-            ],
-            "antonyms": [
-              "whole potatoes",
-              "french fries"
-            ],
-            "examples": [
-              "The steak came with mashed potato.",
-              "She mashes the potato with butter."
-            ],
-            "historicalEvolution": "Potato entered English from Spanish patata (from Taíno batata) in the 16th century; mash is Old English masc, a soft mixture — the dish name is descriptive, not fancy."
-          },
-          {
-            "term": "call this",
-            "chinese": "把这叫做……",
-            "ipa": "/kɔl ðɪs/",
-            "originalMeaning": "To give something a name by declaration; the speaker's authority is the joke — renaming soggy crumbs mashed potato makes them, officially, a dish.",
-            "synonyms": [
-              "name this",
-              "dub this"
+              "name",
+              "label",
+              "dub"
             ],
             "antonyms": [],
             "examples": [
-              "I'm calling this my famous soup.",
-              "Let's call this version two."
+              "I'm calling this one \"Sunday Mess\" because it's everything left in the fridge.",
+              "We called the dog Biscuit."
             ],
-            "historicalEvolution": "Call is Old English ceallian, from Old Norse kalla, 'to cry out'; the naming sense — to declare what a thing shall be — is among its oldest jobs."
+            "historicalEvolution": "Call comes from Old Norse kalla \"to cry out\"; the naming sense, call + object + name, dates from Middle English."
+          },
+          {
+            "term": "savory",
+            "chinese": "咸香的；咸味的",
+            "ipa": "/ˈseɪvəri/",
+            "originalMeaning": "Salty or spicy rather than sweet; here it describes the flavor of the chip crumbs.",
+            "synonyms": [
+              "salty",
+              "flavorful"
+            ],
+            "antonyms": [
+              "sweet"
+            ],
+            "examples": [
+              "I prefer savory breakfasts, like eggs and toast.",
+              "These muffins are savory, with cheese and herbs."
+            ],
+            "historicalEvolution": "From Old French savouré \"tasty\", from Latin sapor \"taste\"; the contrast with sweet became the main sense in modern English."
+          },
+          {
+            "term": "mashed potatoes",
+            "chinese": "土豆泥",
+            "ipa": "/ˌmæʃt pəˈteɪɾoʊz/",
+            "originalMeaning": "Boiled potatoes crushed until smooth, usually with butter and milk; American English uses the plural.",
+            "synonyms": [
+              "mash (British)",
+              "whipped potatoes"
+            ],
+            "antonyms": [],
+            "examples": [
+              "We always have mashed potatoes and gravy at Thanksgiving.",
+              "Can you make the mashed potatoes a little creamier?"
+            ],
+            "historicalEvolution": "Mash is from Old English māsc; mashed potatoes appears as a dish name in the 1700s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm ˈkɔːlɪŋ ðɪs ˈseɪvəri mæʃt pəˈteɪtoʊ/",
-          "fastIpa": "/aɪm ˈkɔlɪŋ ðɪs ˈseɪvəri mæʃt pəˈteɪtoʊ/",
-          "carefulSpeakerGuide": "I'm CALL-ing this / SA-vor-y MASHED po-TA-to",
+          "slowIpa": "/aɪm ˈkɔlɪŋ ðɪs ˈseɪvəri ˌmæʃt pəˈteɪtoʊ/",
+          "fastIpa": "/aɪm ˈkɑlɪn ðɪs ˈseɪvri ˌmæʃ pəˈteɪɾoʊ/",
+          "carefulSpeakerGuide": "i'm CALL-ing THIS / SA-vor-y mashed po-TA-to.",
           "fastSpeechFeatures": [
-            "The phrase runs in two chunks: the naming frame, then the grand name itself, with potato taking final stress."
+            "\"calling\": -ing reduces to [ɪn]; many Americans say [ˈkɑlɪn].",
+            "\"savory\": the middle vowel drops, [ˈseɪvri].",
+            "\"mashed potato\": the /t/ of -ed drops before /p/, and the /t/ in \"potato\" flaps, [ˌmæʃ pəˈteɪɾoʊ]."
           ],
-          "intonationAndChunking": "I'm CALLing this / SAVory mashed poTAto ↘ — a mock-formal christening, falling on the dish's new name.",
-          "keyDifference": "Careful speech spaces the two chunks; fluent speech keeps the same ceremony — the comedy is in the pause before the name."
+          "intonationAndChunking": "I'm calling THIS ↗ / SAVory mashed poTAto. ↘ — the new name is the focus, with a fall on TA.",
+          "keyDifference": "Careful speech says \"mashed\" with a t and \"potato\" with two clear t's; fluent speech says \"mash puh-TAY-doh\"."
         },
-        "naturalSpeechIpa": "/aɪm ˈkɔlɪŋ ðɪs ˈseɪvəri mæʃt pəˈteɪtoʊ/",
         "grammar": {
-          "structure": "One progressive clause: subject I + 'm calling + object this + object complement savory mashed potato.",
+          "structure": "Single main clause: subject \"I\" + present progressive \"'m calling\" + object \"this\" + object complement \"savory mashed potato\".",
           "points": [
             {
-              "label": "Call + object + complement naming",
+              "label": "Verb + object + object complement",
               "excerpt": "calling this savory mashed potato",
-              "explanation": "Call takes two complements here: the object this (the spoonful of crumbs) and the name savory mashed potato, with no as needed — compare call him a genius. The misspelled rough caption I colling this garbles the verb; the construction itself, once spelled calling, is the standard naming frame."
+              "explanation": "\"Call\" takes an object (\"this\") and a noun phrase naming it. No \"as\" is used: \"call this as X\" is wrong."
+            },
+            {
+              "label": "Present progressive for a decision being announced",
+              "excerpt": "I'm calling",
+              "explanation": "The progressive presents the naming as a decision made right now. \"I call this\" would sound like an established habit."
             }
           ]
         },
-        "imagePrompt": "A young woman in a kitchen presenting a spoonful of crushed chips with mock-chef ceremony, chin raised, as if unveiling a signature dish. Photorealistic 16:9 photograph, natural indoor light, no text, no captions, no logos, no watermarks, not an illustration, not animation, not a 3D render."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young Asian woman pouring crushed potato chip crumbs from a bag into a ceramic bowl with a playful, proud smile, a spoon ready beside the bowl on a kitchen counter; soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪm ˈkɑlɪn ðɪs ˈseɪvri ˌmæʃ pəˈteɪɾoʊ/"
       }
     },
     {
       "id": "09",
       "text": "Spoon time.",
       "speaker": "Betty",
-      "ipa": "/spun taɪm/",
+      "ipa": "/ˈspun ˈtaɪm/",
       "image": "rednote/betty-ep58/09.webp",
       "sourcePanels": [
         33
       ],
       "focus": "Spoon time",
       "analysis": {
-        "translation": "勺子时间到！",
+        "translation": "开吃，用勺子！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — as a playful coinage it is instantly understood by Americans, because X + time is a productive naming pattern (showtime, snack time, nap time). Spoon time is the creator's invention — there is no such fixed phrase — and that invention is the joke: the crumbs now get their own scheduled event, eaten by spoon.",
+          "status": "shared",
+          "explanation": "Yes — natural, playful casual English; \"X time\" is a common way to announce that it is time for an activity.",
           "evidence": [
-            "X time coinages are understood on the spot in American English because the pattern is productive (crunch time, Miller time).",
-            "The phrase is a coinage, not a dictionary idiom — learners should enjoy it and imitate the pattern, not cite it as standard vocabulary."
+            "\"Spoon time\" follows the casual pattern noun + \"time\" (\"snack time\", \"bath time\"), meaning \"time to use the spoon\".",
+            "The verbless form sounds cheerful and childlike, a deliberate joke."
           ]
         },
         "terms": [
           {
-            "term": "spoon time",
-            "chinese": "勺子时间（博主生造的俏皮说法）",
-            "ipa": "/spun taɪm/",
-            "originalMeaning": "The creator's invented label for the moment of eating the crushed chips with a spoon; built on the X time pattern, it turns a salvage operation into a scheduled treat.",
+            "term": "X time",
+            "chinese": "……时间到",
+            "ipa": "/taɪm/",
+            "originalMeaning": "A casual pattern announcing that it is the moment for an activity, as in snack time or game time; here it means it is time to eat the crumbs with a spoon.",
             "synonyms": [
-              "snack time",
-              "showtime (the pattern it imitates)"
+              "time for X",
+              "time to X"
             ],
             "antonyms": [],
             "examples": [
-              "The soup's ready — spoon time.",
-              "Popcorn's done. Spoon time, everyone."
+              "Okay, kids, bath time!",
+              "The pizza's here. Movie time."
             ],
-            "historicalEvolution": "Time-compounds for appointed moments are old (bedtime, mealtime); the playful productive use — coining a new X time for any ritual — is a modern, especially American, habit."
+            "historicalEvolution": "Noun + time compounds like dinnertime and bedtime are old; the playful, productive use with almost any noun is a modern spoken habit."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/spuːn taɪm/",
-          "fastIpa": "/spun taɪm/",
-          "carefulSpeakerGuide": "SPOON TIME",
+          "slowIpa": "/ˈspun ˈtaɪm/",
+          "fastIpa": "/ˈspun ˈtaɪm/",
+          "carefulSpeakerGuide": "SPOON TIME!",
           "fastSpeechFeatures": [
-            "Two heavy beats, no reduction; the phrase is a title, and titles are delivered whole."
+            "\"Spoon time\": the /n/ runs straight into the aspirated /tʰ/ with no pause, [ˈspunˈtʰaɪm]."
           ],
-          "intonationAndChunking": "SPOON TIME ↗ — announced like a show starting, rising with delight.",
-          "keyDifference": "Careful and fluent delivery coincide; the coinage lands as a two-beat banner."
+          "intonationAndChunking": "SPOON ↗ TIME! ↘ — two strong beats in a sing-song rise-fall, focus on SPOON.",
+          "keyDifference": "Little reduction occurs; fluent speech just links the words and gives a bouncy, playful melody."
         },
-        "naturalSpeechIpa": "/spun taɪm/",
         "grammar": {
-          "structure": "A verbless naming utterance: noun spoon + noun time, functioning as the title of the activity that follows.",
+          "structure": "Verbless noun phrase: noun modifier \"Spoon\" + head noun \"time\", short for \"It's spoon time.\"",
           "points": [
             {
-              "label": "Productive X-time coinage",
+              "label": "Noun + noun compound",
               "excerpt": "Spoon time",
-              "explanation": "English builds activity names as noun + time (dinnertime, story time). Spoon time slots the utensil into that frame: the time defined by the spoon. No verb is needed because the phrase names an event rather than describing one — the same grammar as the video's own Problem solved verdicts."
+              "explanation": "The first noun says what the time is for. It works like \"snack time\", so no \"for\" or \"to\" is needed."
+            },
+            {
+              "label": "Ellipsis of the subject and verb",
+              "excerpt": "Spoon time",
+              "explanation": "\"It's\" is dropped, as in announcements, making the line sound quick and cheerful."
             }
           ]
         },
-        "imagePrompt": "A young woman grinning proudly and raising a spoon of crushed chips toward the camera like a toast, kitchen light bright behind her. Photorealistic 16:9 photograph, natural indoor light, no text, no captions, no logos, no watermarks, not an illustration, not animation, not a 3D render."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young Asian woman happily scooping crushed potato chip crumbs from a bowl with a large spoon and lifting it toward her mouth, eyes bright, at a kitchen counter; soft natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈspun ˈtaɪm/"
       }
     }
   ]

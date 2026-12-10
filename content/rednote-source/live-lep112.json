@@ -13,7 +13,7 @@
       "id": "01",
       "text": "This role involves travel.",
       "speaker": "面试官",
-      "ipa": "/ðɪs roʊl ɪnˈvɑlvz ˈtrævəl/",
+      "ipa": "/ðɪs ˈroʊl ɪnˈvɑlvz ˈtrævl̩/",
       "image": "rednote/live-lep112/01.webp",
       "sourcePanels": [
         2
@@ -22,64 +22,89 @@
       "analysis": {
         "translation": "这个岗位需要出差。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'This role involves travel' is the standard American job-interview framing: 'role' is the corporate word for the position, and 'involves' states a requirement without drama. It is the legitimate opening the candidate later uses as her anchor.",
+          "status": "shared",
+          "explanation": "Yes — \"This role involves travel\" is the standard way a hiring manager or job posting states a travel requirement in American English, and it is just as natural elsewhere.",
           "evidence": [
-            "'Involves' lists a duty neutrally — it is information, not yet a question.",
-            "The sentence is the baseline of job-related talk against which the personal questions stand out."
+            "\"involves travel\" is the fixed job-description collocation; \"requires travel\" is the firmer variant.",
+            "\"role\" for a job opening is everyday corporate and recruiting usage.",
+            "\"travel\" is uncountable here (no \"a travel\" or \"travels\"), which is the correct form for work trips in general."
           ]
         },
         "terms": [
           {
-            "term": "involves",
-            "chinese": "包含、需要",
-            "ipa": "/ɪnˈvɑlvz/",
-            "originalMeaning": "Includes as a necessary part. For a job, it names a built-in requirement: travel is not an occasional extra but part of what the role is.",
+            "term": "involve travel",
+            "chinese": "需要出差",
+            "ipa": "/ɪnˈvɑlv ˈtrævəl/",
+            "originalMeaning": "Of a job, include going on trips as a regular part of the work; here the interviewer states it as a condition of the job.",
             "synonyms": [
-              "includes",
-              "requires",
-              "entails"
+              "require travel",
+              "include travel",
+              "entail travel"
             ],
             "antonyms": [
-              "excludes",
-              "never requires"
+              "be office-based",
+              "be fully remote"
             ],
             "examples": [
-              "This role involves travel.",
-              "The job involves a lot of weekend work."
+              "The consulting job pays well, but it involves a lot of travel.",
+              "I'd rather not take a position that involves travel while my kids are little."
             ],
-            "historicalEvolution": "From Latin involvere, 'to roll into' — a duty rolled into the job itself; the requirement sense is the word's modern professional home."
+            "historicalEvolution": "Involve comes from Latin involvere \"roll into, wrap up\"; the sense \"include as a necessary part\" developed in English by the 1700s."
+          },
+          {
+            "term": "role",
+            "chinese": "岗位；职位",
+            "ipa": "/ˈroʊl/",
+            "originalMeaning": "A job or position within an organization, with its duties; here the specific opening being interviewed for.",
+            "synonyms": [
+              "position",
+              "job",
+              "post"
+            ],
+            "antonyms": [],
+            "examples": [
+              "She just started a new role in product marketing.",
+              "We're hiring for two senior roles on the data team."
+            ],
+            "historicalEvolution": "From French rôle, the paper roll an actor's part was written on; the theatrical \"part\" sense came first, and the workplace sense of \"position\" spread in the late twentieth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðɪs roʊl ɪnˈvɑlvz ˈtrævəl/",
-          "fastIpa": "/ðɪs roʊl ɪnˈvɑlvz ˈtrævəl/",
-          "carefulSpeakerGuide": "This ROLE inVOLVES TRAVel.",
+          "slowIpa": "/ðɪs ˈroʊl ɪnˈvɑlvz ˈtrævəl/",
+          "fastIpa": "/ðɪs ˈroʊl ɪnˈvɑlvz ˈtrævl̩/",
+          "carefulSpeakerGuide": "This ROLE in-VOLVES TRAV-el.",
           "fastSpeechFeatures": [
-            "The two beats — involves, travel — state the requirement and its content."
+            "\"role\": dark /l/ at the end, [roʊɫ], linking smoothly into \"involves.\"",
+            "\"travel\": the second syllable becomes a syllabic /l/, [ˈtrævl̩].",
+            "\"involves travel\": the /z/ devoices toward [s] before the voiceless /t/."
           ],
-          "intonationAndChunking": "This role involves TRAVel ↘ — a fact laid on the table.",
-          "keyDifference": "Little reduces; openings are delivered at briefing clarity."
+          "intonationAndChunking": "This role / involves TRAVel. ↘ — one falling statement; the information focus is \"travel.\"",
+          "keyDifference": "Careful speech gives \"travel\" two full syllables; fluent speech says \"trav-l\" and runs the whole line as one breath group."
         },
-        "naturalSpeechIpa": "/ðɪs roʊl ɪnˈvɑlvz ˈtrævəl/",
         "grammar": {
-          "structure": "A present-tense statement: subject 'This role' + verb 'involves' + object 'travel' (uncountable, no article).",
+          "structure": "Single main clause: subject \"This role\" + verb \"involves\" + object \"travel.\"",
           "points": [
             {
-              "label": "Uncountable 'travel' as an activity",
-              "excerpt": "involves travel",
-              "explanation": "'Travel' here is the activity in general, so it takes no article and no plural — contrast 'a trip' for a single journey. Job descriptions standardly use the uncountable form."
+              "label": "Simple present for a standing fact",
+              "excerpt": "involves",
+              "explanation": "The simple present states a permanent feature of the job, not something happening now; \"is involving\" would be wrong here."
+            },
+            {
+              "label": "Uncountable noun",
+              "excerpt": "travel",
+              "explanation": "\"Travel\" as the activity in general takes no article and no plural; for individual trips English uses \"trips\" instead."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a job interviewer in a navy suit explaining a position's requirements across a desk to a candidate in a beige suit, office setting, medium shot, soft indoor light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a bright corporate meeting room: a middle-aged hiring manager across a table from a young candidate in business attire, gesturing toward a rolling carry-on suitcase standing by the window; daylight through glass walls, shallow depth of field. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðɪs ˈroʊl ɪnˈvɑlvz ˈtrævl̩/"
       }
     },
     {
       "id": "02",
       "text": "Are you married?",
       "speaker": "面试官",
-      "ipa": "/ɑr jə ˈmɛrid/",
+      "ipa": "/ər jə ˈmɛrid/",
       "image": "rednote/live-lep112/02.webp",
       "sourcePanels": [
         4
@@ -88,11 +113,11 @@
       "analysis": {
         "translation": "你结婚了吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the sentence itself is ordinary American English, which is precisely the point: grammatically blameless, professionally out of bounds. In US hiring, marital status is a protected topic, and the scene teaches the candidate's way of handling it rather than the question itself.",
+          "status": "shared",
+          "explanation": "Yes — the wording is the plain, natural way to ask about marital status everywhere, though in an American job interview the question itself is widely considered off-limits.",
           "evidence": [
-            "US employment guidance treats marital-status questions as improper and potentially discriminatory.",
-            "Its plainness is the trap — it sounds like small talk while probing a protected area."
+            "\"Are you married?\" uses \"married\" as an adjective after \"be,\" the normal form of the question.",
+            "There is nothing regional in the wording; the issue is propriety, not English: US employers are advised not to ask it."
           ]
         },
         "terms": [
@@ -100,183 +125,222 @@
             "term": "married",
             "chinese": "已婚的",
             "ipa": "/ˈmɛrid/",
-            "originalMeaning": "Having a spouse; in the legal state of marriage. As an interview topic it belongs to a class of personal questions — marital and family status — that US employers are advised never to ask.",
+            "originalMeaning": "Having a husband or wife; here the interviewer asks about the candidate's marital status.",
             "synonyms": [
-              "married (status)",
-              "wed"
+              "wed",
+              "hitched"
             ],
             "antonyms": [
               "single",
-              "unmarried",
-              "divorced"
+              "unmarried"
             ],
             "examples": [
-              "Are you married?",
-              "She's married with two kids — but an interviewer may not ask."
+              "They've been married for almost twenty years.",
+              "Is your brother still single, or did he get married?"
             ],
-            "historicalEvolution": "From Latin marītāre, 'to wed'; the adjective has described the married state since Middle English — its interview impropriety is a 20th-century legal development, not a linguistic one."
+            "historicalEvolution": "Past participle of marry, from Old French marier and Latin maritare; used as an adjective in English since the Middle Ages."
           }
         ],
         "pronunciation": {
           "slowIpa": "/ɑr ju ˈmɛrid/",
-          "fastIpa": "/ɑr jə ˈmɛrid/",
-          "carefulSpeakerGuide": "Are you MARried?",
+          "fastIpa": "/ər jə ˈmɛrid/",
+          "carefulSpeakerGuide": "Are you MAR-ried?",
           "fastSpeechFeatures": [
-            "'You' weakens to /jə/; the personal word carries the whole question."
+            "\"Are you\": both words weaken, [ər jə].",
+            "\"married\": General American merges it with \"merry,\" [ˈmɛrid], not British [ˈmærɪd]."
           ],
-          "intonationAndChunking": "Are you MARried ↗? — a casual rise that disguises an improper probe.",
-          "keyDifference": "Fluent delivery makes it sound like chat; that casualness is the lesson's warning."
+          "intonationAndChunking": "Are you MARried? ↗ — a yes-no question with a rise on \"married,\" the focus.",
+          "keyDifference": "Careful speech keeps \"are you\" full; fluent speech compresses it to \"er-yuh\" so only \"married\" stands out."
         },
-        "naturalSpeechIpa": "/ɑr jə ˈmɛrid/",
         "grammar": {
-          "structure": "A yes/no question: inverted 'Are' + subject 'you' + adjective complement 'married'.",
+          "structure": "Yes-no question: inverted \"Are\" + subject \"you\" + adjective complement \"married.\"",
           "points": [
             {
-              "label": "Adjective complement in a status question",
+              "label": "Yes-no question with be",
               "excerpt": "Are you married",
-              "explanation": "The question asks about a legal-social state, not an action; in an interview frame, that state is protected information — the grammar is simple, the pragmatics are the content."
+              "explanation": "With \"be\" as the main verb, the verb itself moves before the subject; no \"do\" is needed."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of an interviewer leaning forward with a too-personal question while a candidate pauses, office desk between them, medium shot, soft indoor light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 close two-shot across an interview desk: an interviewer leaning forward with a pen hovering over a résumé while a female candidate stiffens slightly, glancing at her bare ring finger; neutral office, soft window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ər jə ˈmɛrid/"
       }
     },
     {
       "id": "03",
       "text": "Do you plan to have children?",
       "speaker": "面试官",
-      "ipa": "/du jə plæn tə hæv ˈtʃɪldrən/",
+      "ipa": "/də jə ˈplæn tə hæv ˈtʃɪldrən/",
       "image": "rednote/live-lep112/03.webp",
       "sourcePanels": [
         5
       ],
       "focus": "plan to have children",
       "analysis": {
-        "translation": "你有生孩子的打算吗？",
+        "translation": "你打算要孩子吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — again, flawless American grammar wrapped around an improper question: family planning is among the most clearly off-limits topics in US hiring. The candidate's later answers are the model to learn; this question is the model of what not to ask — and what to deflect.",
+          "status": "shared",
+          "explanation": "Yes — \"Do you plan to have children?\" is natural, neutral English everywhere; in conversation Americans often soften it to \"Are you planning to have kids?\"",
           "evidence": [
-            "Questions about childbearing plans are a textbook example of potential pregnancy discrimination in US employment law guidance.",
-            "'Plan to' makes it a question about the future, which is how the interviewer hopes to predict her availability — the motive the candidate later addresses head-on."
+            "\"plan to have children\" is the standard collocation for family planning.",
+            "\"children\" is slightly formal; casual American speech prefers \"kids.\"",
+            "The simple present \"Do you plan\" asks about a general intention; \"Are you planning\" sounds more immediate and conversational."
           ]
         },
         "terms": [
           {
-            "term": "plan to",
-            "chinese": "打算、计划",
-            "ipa": "/plæn tu/",
-            "originalMeaning": "To intend or arrange in advance. In the interviewer's mouth it fishes for future availability through private life; in neutral contexts it is the ordinary way to ask about intentions.",
+            "term": "plan to have children",
+            "chinese": "打算要孩子",
+            "ipa": "/ˈplæn tə ˈhæv ˈtʃɪldrən/",
+            "originalMeaning": "Intend to start or grow a family; here an intrusive question about the candidate's private future.",
             "synonyms": [
-              "intend to",
-              "are you thinking of"
+              "want kids",
+              "intend to start a family",
+              "be planning a family"
             ],
             "antonyms": [
-              "have already",
-              "rule out"
+              "be child-free",
+              "not want kids"
             ],
             "examples": [
-              "Do you plan to have children?",
-              "We plan to move next year."
+              "We're not planning to have children for a few more years.",
+              "They bought a bigger house because they plan to have kids soon."
             ],
-            "historicalEvolution": "'Plan' is from French plan, 'a ground plan, map' (Latin plānum, a flat surface); the verb — to map out a future course — is a 19th-century development."
+            "historicalEvolution": "Plan comes from French plan \"ground plan\"; its verb sense \"intend\" developed in English in the 1700s, and \"have children\" for giving birth or raising a family is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/du ju plæn tu hæv ˈtʃɪldrən/",
-          "fastIpa": "/du jə plæn tə hæv ˈtʃɪldrən/",
-          "carefulSpeakerGuide": "Do you PLAN to have CHILdren?",
+          "slowIpa": "/du ju ˈplæn tu ˈhæv ˈtʃɪldrən/",
+          "fastIpa": "/də jə ˈplæn tə hæv ˈtʃɪldrən/",
+          "carefulSpeakerGuide": "Do you PLAN to have CHIL-dren?",
           "fastSpeechFeatures": [
-            "'You' and 'to' weaken; 'plan' and 'children' — intention and topic — carry the probe."
+            "\"Do you\": reduces to [də jə], often close to \"d'ya.\"",
+            "\"plan to\": \"to\" weakens to [tə].",
+            "\"children\": the /dr/ cluster affricates toward [dʒr]."
           ],
-          "intonationAndChunking": "Do you plan to have CHILdren ↗? — the rise sounds friendly; the content is not.",
-          "keyDifference": "Fluent delivery keeps the question breezy, which is exactly how such questions slip into interviews unchallenged."
+          "intonationAndChunking": "Do you PLAN / to have CHILdren? ↗ — rising yes-no question; focus on \"children.\"",
+          "keyDifference": "Careful speech keeps \"do you\" and \"to\" full; fluent speech blurs them to \"d'ya plan-tuh.\""
         },
-        "naturalSpeechIpa": "/du jə plæn tə hæv ˈtʃɪldrən/",
         "grammar": {
-          "structure": "A yes/no question with do-support: 'Do you plan to have children', embedding the infinitive phrase 'to have children' after 'plan'.",
+          "structure": "Yes-no question with do-support: \"Do you plan\" + infinitive complement \"to have children.\"",
           "points": [
             {
-              "label": "'Plan to + infinitive'",
+              "label": "Verb + to-infinitive",
               "excerpt": "plan to have children",
-              "explanation": "The catenative pattern 'plan to do' reports intention; in this context it converts a private future into interview data — the conversion the candidate refuses."
+              "explanation": "\"Plan\" takes a to-infinitive for an intended action; \"plan having\" is not used."
+            },
+            {
+              "label": "Do-support in questions",
+              "excerpt": "Do you plan",
+              "explanation": "A lexical verb like \"plan\" needs auxiliary \"do\" to form a question in the simple present."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of an interviewer asking an intrusive question with a pleasant smile while a candidate keeps her composure across an office desk, medium shot, soft indoor light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a job interview in a glass-walled office: the interviewer smiling casually while the candidate sits back with an uncomfortable, guarded expression, hands folded on a portfolio; cool daylight, shallow focus. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/də jə ˈplæn tə hæv ˈtʃɪldrən/"
       }
     },
     {
       "id": "04",
       "text": "Could you clarify how often I'd need to travel?",
       "speaker": "候选人",
-      "ipa": "/kʊdʒə ˈklɛrəˌfaɪ haʊ ˈɔfən aɪd nid tə ˈtrævəl/",
+      "ipa": "/kʊdʒə ˈklɛrəˌfaɪ haʊ ˈɔfən aɪd ˈnid tə ˈtrævl̩/",
       "image": "rednote/live-lep112/04.webp",
       "sourcePanels": [
         7
       ],
       "focus": "clarify",
       "analysis": {
-        "translation": "您能具体说明一下，我需要多频繁地出差吗？",
+        "translation": "能具体说说我大概需要多久出一次差吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is the model deflection, in polished American professional English: instead of answering the personal question, she asks for the job's actual parameter — travel frequency. 'Could you clarify...' is the standard courteous request for specifics.",
+          "status": "shared",
+          "explanation": "Yes — a polite, professional request that sounds natural in an American interview and elsewhere; it also steers the conversation back to the job.",
           "evidence": [
-            "The pivot works because it is genuinely useful information, not an obvious dodge.",
-            "Asking 'how often' converts the interviewer's vague 'involves travel' into a measurable term she can accept or decline."
+            "\"Could you clarify\" is the standard polite opener for asking for specifics at work.",
+            "\"how often\" asks about frequency, the exact information a candidate needs.",
+            "\"I'd need to travel\" uses conditional \"would,\" which keeps the question hypothetical and tactful."
           ]
         },
         "terms": [
           {
             "term": "clarify",
-            "chinese": "说明清楚、澄清",
+            "chinese": "说明；澄清",
             "ipa": "/ˈklɛrəˌfaɪ/",
-            "originalMeaning": "To make something clearer or more specific. In professional speech, 'Could you clarify...' is the polite instrument for pinning down vague statements — here, it redirects the interview to the role itself.",
+            "originalMeaning": "Make something clearer by giving more detail or explanation; here the candidate asks for specifics about the travel requirement.",
             "synonyms": [
-              "specify",
-              "explain in detail",
-              "pin down"
+              "spell out",
+              "explain",
+              "be more specific about"
             ],
             "antonyms": [
-              "leave vague",
-              "gloss over"
+              "obscure",
+              "muddy"
             ],
             "examples": [
-              "Could you clarify how often I'd need to travel?",
-              "Please clarify the deadline in writing."
+              "Can you clarify what you mean by \"flexible hours\"?",
+              "The manager sent an email to clarify the new return-to-office policy."
             ],
-            "historicalEvolution": "From Latin clārificāre, 'to make clear' (clārus, clear); the meeting-room sense — requesting precision — is its modern professional home."
+            "historicalEvolution": "From Old French clarifier and Latin clarificare \"make clear\"; the sense \"make understandable\" is recorded from the early 1800s."
+          },
+          {
+            "term": "how often",
+            "chinese": "多久一次；多频繁",
+            "ipa": "/haʊ ˈɔfən/",
+            "originalMeaning": "Asks about frequency, how many times something happens in a period; here how frequently the job requires travel.",
+            "synonyms": [
+              "how frequently",
+              "how many times"
+            ],
+            "antonyms": [],
+            "examples": [
+              "How often do you go to the gym?",
+              "How often does this train run on weekends?"
+            ],
+            "historicalEvolution": "Often is a Middle English extension of oft, from Old English oft \"frequently\"; \"how often\" has been the standard frequency question for centuries."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/kʊd ju ˈklɛrəˌfaɪ haʊ ˈɔfən aɪd nid tu ˈtrævəl/",
-          "fastIpa": "/kʊdʒə ˈklɛrəˌfaɪ haʊ ˈɔfən aɪd nid tə ˈtrævəl/",
-          "carefulSpeakerGuide": "Could you CLARify / how OFten I'd need to TRAVel?",
+          "slowIpa": "/kʊd ju ˈklɛrəˌfaɪ ˈhaʊ ˈɔfən aɪd ˈnid tu ˈtrævəl/",
+          "fastIpa": "/kʊdʒə ˈklɛrəˌfaɪ haʊ ˈɔfən aɪd ˈnid tə ˈtrævl̩/",
+          "carefulSpeakerGuide": "Could you CLAR-i-fy / how OF-ten I'd NEED to TRAV-el?",
           "fastSpeechFeatures": [
-            "'Could you' fuses to /kʊdʒə/; 'clarify' and 'how often' carry the pivot."
+            "\"Could you\": /d/ + /j/ merge into [dʒ], \"could-juh.\"",
+            "\"often\": usually [ˈɔfən] with silent /t/; many Americans also say [ˈɑfən].",
+            "\"need to\": the /d/ is unreleased before /t/, and \"to\" weakens to [tə].",
+            "\"travel\": syllabic /l/, [ˈtrævl̩]."
           ],
-          "intonationAndChunking": "Could you clarify how OFten I'd need to travel ↗? — a courteous rise that steers the room.",
-          "keyDifference": "Fluent delivery welds the request frame so the substantive question — how often — arrives as the sentence's payload."
+          "intonationAndChunking": "Could you CLARify / how OFten I'd need to TRAVel? ↘ — a wh-embedded request usually falls; focus on \"how often.\"",
+          "keyDifference": "Careful speech keeps \"could you\" as two words; fluent speech fuses it to \"could-juh\" and weakens \"to.\""
         },
-        "naturalSpeechIpa": "/kʊdʒə ˈklɛrəˌfaɪ haʊ ˈɔfən aɪd nid tə ˈtrævəl/",
         "grammar": {
-          "structure": "A polite-request question: 'Could you clarify' + embedded interrogative clause 'how often I'd need to travel' as its object.",
+          "structure": "Polite request \"Could you clarify\" + embedded wh-clause object \"how often I'd need to travel.\"",
           "points": [
             {
-              "label": "Embedded question after 'clarify'",
-              "excerpt": "clarify how often I'd need to travel",
-              "explanation": "The embedded clause keeps statement order ('I'd need', not 'would I need') and uses the conditional 'would' because her employment is hypothetical — she is pricing a job she does not yet have."
+              "label": "Embedded question word order",
+              "excerpt": "how often I'd need to travel",
+              "explanation": "Inside another clause, the question keeps statement order (subject \"I\" before \"would\"), not \"how often would I need.\""
+            },
+            {
+              "label": "Modal could for polite requests",
+              "excerpt": "Could you clarify",
+              "explanation": "\"Could\" is softer than \"Can\" and is the default in professional requests."
+            },
+            {
+              "label": "Conditional would",
+              "excerpt": "I'd need",
+              "explanation": "\"Would\" frames the travel as hypothetical, since the candidate doesn't have the job yet; \"I need\" would sound presumptuous."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a composed candidate in a beige suit redirecting an interview with a polite clarifying question, interviewer listening across the desk, medium shot, soft indoor light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 over-the-shoulder shot in an interview room: a composed candidate in a blazer leans slightly forward with an open notebook, calmly asking a question, while the interviewer pauses to answer; soft natural light, neutral tones. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kʊdʒə ˈklɛrəˌfaɪ haʊ ˈɔfən aɪd ˈnid tə ˈtrævl̩/"
       }
     },
     {
       "id": "05",
       "text": "Usually two overnight trips a month, with occasional weekend events.",
       "speaker": "面试官",
-      "ipa": "/ˈjuʒuəli tu ˈoʊvɚˌnaɪt trɪps ə mʌnθ, wɪð əˈkeɪʒənəl ˈwikˌɛnd ɪˈvɛnts/",
+      "ipa": "/ˈjuʒəli ˈtu ˌoʊvərˈnaɪt ˈtrɪps ə ˈmʌnθ | wɪð əˈkeɪʒənl̩ ˈwikɛnd ɪˈvɛnts/",
       "image": "rednote/live-lep112/05.webp",
       "sourcePanels": [
         9,
@@ -284,151 +348,170 @@
       ],
       "focus": "overnight trips",
       "analysis": {
-        "translation": "通常每个月有两次需要在外过夜的出差，偶尔周末也有活动。",
+        "translation": "一般一个月出两趟要过夜的差，偶尔周末有活动。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the interviewer's answer is a noun-phrase fragment, the normal spoken way to supply a quantity: the full clause ('There are usually...') is understood. 'Overnight trips' and 'occasional' are the standard vocabulary of business-travel expectations.",
+          "status": "shared",
+          "explanation": "Yes — a natural spoken answer that drops the subject and verb (\"It's usually...\"), exactly as Americans do when answering a question about frequency.",
           "evidence": [
-            "Answering in fragments is conversational, not careless — the question supplies the grammar.",
-            "'Occasional' is doing quiet work: it makes weekend work sound rare before it is defined."
+            "\"overnight trips\" is the normal term for trips that require staying at least one night.",
+            "\"two ... a month\" uses \"a\" to mean \"per,\" the everyday way to state frequency.",
+            "\"occasional weekend events\" is idiomatic business wording for sometimes working on weekends."
           ]
         },
         "terms": [
           {
-            "term": "overnight trips",
-            "chinese": "需要在外过夜的出差",
-            "ipa": "/ˈoʊvɚˌnaɪt trɪps/",
-            "originalMeaning": "Business trips that include at least one night away from home. The word 'overnight' converts travel from hours into nights — the unit that actually affects a person's private life.",
+            "term": "overnight trip",
+            "chinese": "需要过夜的出差",
+            "ipa": "/ˌoʊvərˈnaɪt ˈtrɪp/",
+            "originalMeaning": "A trip that involves staying away from home for at least one night; here the standard unit for describing the job's travel.",
             "synonyms": [
-              "trips with overnight stays",
-              "overnighters"
+              "overnight stay",
+              "trip away"
             ],
             "antonyms": [
-              "day trips",
-              "local visits"
+              "day trip"
             ],
             "examples": [
-              "Usually two overnight trips a month, with occasional weekend events.",
-              "The role averages three overnight trips a month."
+              "Most of my client visits are day trips, but some are overnight trips.",
+              "Pack a small bag; it's just an overnight trip."
             ],
-            "historicalEvolution": "'Overnight' is Old English ofer niht, 'through the night'; as a travel adjective it became standard with rail and air business travel."
+            "historicalEvolution": "Overnight was first an adverb (\"during the night\") in Middle English; its adjective use, as in \"overnight bag,\" became common in the 1800s and 1900s."
           },
           {
             "term": "occasional",
             "chinese": "偶尔的",
             "ipa": "/əˈkeɪʒənəl/",
-            "originalMeaning": "Happening sometimes but not regularly. In job talk it is a softener — frequent enough to matter, vague enough to sound light; the candidate's job is to price it honestly.",
+            "originalMeaning": "Happening sometimes but not regularly or often; here it signals the weekend events are not the norm.",
             "synonyms": [
-              "occasional",
               "infrequent",
-              "now and then"
+              "sporadic",
+              "now-and-then"
             ],
             "antonyms": [
-              "weekly",
-              "constant",
-              "every"
+              "regular",
+              "frequent",
+              "constant"
             ],
             "examples": [
-              "...with occasional weekend events.",
-              "We have occasional evening calls with the Tokyo team."
+              "I have the occasional glass of wine, but I rarely drink.",
+              "Expect occasional delays while the bridge is under repair."
             ],
-            "historicalEvolution": "From Latin occāsiō, 'opportunity, occasion'; the adjective for 'happening on occasion' — the word's vagueness about frequency is its function."
+            "historicalEvolution": "From occasion, via Medieval Latin occasionalis; the sense \"happening now and then\" developed in English in the 1600s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈjuʒuəli tu ˈoʊvɚˌnaɪt trɪps ə mʌnθ, wɪð əˈkeɪʒənəl ˈwikˌɛnd ɪˈvɛnts/",
-          "fastIpa": "/ˈjuʒuəli tu ˈoʊvɚˌnaɪt trɪps ə mʌnθ, wɪð əˈkeɪʒənəl ˈwikˌɛnd ɪˈvɛnts/",
-          "carefulSpeakerGuide": "USUally TWO overNIGHT TRIPS a MONTH, / with ocCAsional WEEKend eVENTS.",
+          "slowIpa": "/ˈjuʒuəli ˈtu ˌoʊvərˈnaɪt ˈtrɪps ə ˈmʌnθ | wɪð əˈkeɪʒənəl ˈwikɛnd ɪˈvɛnts/",
+          "fastIpa": "/ˈjuʒəli ˈtu ˌoʊvərˈnaɪt ˈtrɪps ə ˈmʌnθ | wɪð əˈkeɪʒənl̩ ˈwikɛnd ɪˈvɛnts/",
+          "carefulSpeakerGuide": "U-su-al-ly TWO o-ver-NIGHT TRIPS a MONTH, / with oc-CA-sion-al WEEK-end e-VENTS.",
           "fastSpeechFeatures": [
-            "The answer is delivered in two measure phrases — the monthly count, then the weekend add-on."
+            "\"Usually\": three syllables, [ˈjuʒəli], instead of four.",
+            "\"overnight trips\": the /t/ of \"overnight\" is unreleased before /tr/.",
+            "\"occasional\": final syllable reduces to syllabic [n̩l̩] or [nəl].",
+            "\"weekend\": usually stressed on the first syllable in American English, [ˈwikɛnd]."
           ],
-          "intonationAndChunking": "Usually two overnight trips a MONTH ↗, / with occasional weekend eVENTS ↘ — the number first, the fine print after.",
-          "keyDifference": "Little reduces; quantities are quoted at full value because the candidate is pricing them."
+          "intonationAndChunking": "USually TWO overnight trips a MONTH, ↗ / with ocCAsional WEEKend events. ↘ — a slight rise on the first chunk, a fall at the end; focus on \"two\" and \"weekend.\"",
+          "keyDifference": "Careful speech gives \"usually\" and \"occasional\" every syllable; fluent speech compresses them to \"yoozh-lee\" and \"uh-kayzh-nl.\""
         },
-        "naturalSpeechIpa": "/ˈjuʒuəli tu ˈoʊvɚˌnaɪt trɪps ə mʌnθ, wɪð əˈkeɪʒənəl ˈwikˌɛnd ɪˈvɛnts/",
         "grammar": {
-          "structure": "An elliptical answer: a noun phrase 'two overnight trips a month' with frequency adverb 'usually', plus an accompaniment phrase 'with occasional weekend events'; the verb ('there are' / 'you'd take') is ellipsed.",
+          "structure": "Elliptical answer (implied \"It's\") with noun phrase \"two overnight trips a month\" + prepositional phrase \"with occasional weekend events.\"",
           "points": [
             {
-              "label": "Elliptical quantity answer",
+              "label": "Ellipsis of subject and verb",
               "excerpt": "Usually two overnight trips a month",
-              "explanation": "Answers inherit their grammar from the question: 'How often would I travel?' licenses a bare quantity phrase. The ellipsis is not informality — it is how spoken English avoids re-asking the question inside the answer."
+              "explanation": "In answers, speakers drop \"It's\" and give only the new information; a full sentence would sound stiff."
+            },
+            {
+              "label": "Distributive a (per)",
+              "excerpt": "a month",
+              "explanation": "\"A\" after a quantity means \"per\": \"two trips a month\" = two trips per month."
+            },
+            {
+              "label": "With-phrase adding a detail",
+              "excerpt": "with occasional weekend events",
+              "explanation": "\"With\" attaches an extra condition to the main answer, more compactly than \"and there are also...\""
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of an interviewer holding up two fingers as he specifies a monthly travel schedule to a candidate taking notes, office desk, medium shot, soft indoor light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a modern office: an interviewer holding up two fingers while explaining, a printed calendar on the desk between him and an attentive candidate; late-morning daylight, clean composition. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈjuʒəli ˈtu ˌoʊvərˈnaɪt ˈtrɪps ə ˈmʌnθ | wɪð əˈkeɪʒənl̩ ˈwikɛnd ɪˈvɛnts/"
       }
     },
     {
       "id": "06",
       "text": "How much notice would I normally get?",
       "speaker": "候选人",
-      "ipa": "/haʊ mʌtʃ ˈnoʊtɪs wʊd aɪ ˈnɔrməli ɡɛt/",
+      "ipa": "/haʊ ˈmʌtʃ ˈnoʊɾɪs wʊdaɪ ˈnɔrməli ˈɡɛt/",
       "image": "rednote/live-lep112/06.webp",
       "sourcePanels": [
         13
       ],
       "focus": "How much notice",
       "analysis": {
-        "translation": "一般会提前多久通知我呢？",
+        "translation": "一般会提前多久通知我？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'notice' in this sense is the standard American term for advance warning time, and asking 'how much notice' is the professional follow-up that turns a schedule into terms she can plan around.",
+          "status": "shared",
+          "explanation": "Yes — natural, professional wording for asking how far in advance you'll be told; used the same way across English-speaking workplaces.",
           "evidence": [
-            "The question continues her strategy: only job parameters, precisely specified.",
-            "'Normally' leaves room for the exceptions he is about to name."
+            "\"notice\" in the sense of advance warning is the standard workplace noun (\"two weeks' notice\").",
+            "\"How much notice\" treats notice as an uncountable amount of time, the idiomatic form.",
+            "\"would I normally get\" keeps the question hypothetical and asks about the usual case."
           ]
         },
         "terms": [
           {
-            "term": "notice",
-            "chinese": "提前通知（的时间）",
-            "ipa": "/ˈnoʊtɪs/",
-            "originalMeaning": "Advance warning of something scheduled. Measured in time — two weeks' notice, one day's notice — it is the currency of planning in jobs, leases, and resignations.",
+            "term": "how much notice",
+            "chinese": "提前多久通知",
+            "ipa": "/haʊ ˈmʌtʃ ˈnoʊtɪs/",
+            "originalMeaning": "Asks how far in advance someone will be warned or informed about something; here how early the candidate will hear about a trip.",
             "synonyms": [
-              "advance notice",
-              "warning time"
+              "how far in advance",
+              "how much lead time",
+              "how much warning"
             ],
-            "antonyms": [
-              "a surprise",
-              "no warning"
-            ],
+            "antonyms": [],
             "examples": [
-              "How much notice would I normally get?",
-              "They gave us a month's notice."
+              "How much notice do you need before I take a vacation day?",
+              "They gave us almost no notice before the office move."
             ],
-            "historicalEvolution": "From Latin nōtitia, 'knowledge, fame' through French; the 'warning given in advance' sense grew in legal and employment use — knowledge delivered before the fact."
+            "historicalEvolution": "Notice comes from Latin notitia \"knowledge\"; the sense \"advance warning\" has been in English since the 1500s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/haʊ mʌtʃ ˈnoʊtɪs wʊd aɪ ˈnɔrməli ɡɛt/",
-          "fastIpa": "/haʊ mʌtʃ ˈnoʊtɪs wʊd aɪ ˈnɔrməli ɡɛt/",
-          "carefulSpeakerGuide": "How much NOtice / would I NORmally GET?",
+          "slowIpa": "/haʊ ˈmʌtʃ ˈnoʊtɪs wʊd aɪ ˈnɔrməli ˈɡɛt/",
+          "fastIpa": "/haʊ ˈmʌtʃ ˈnoʊɾɪs wʊdaɪ ˈnɔrməli ˈɡɛt/",
+          "carefulSpeakerGuide": "How MUCH NO-tice / would I NOR-mal-ly GET?",
           "fastSpeechFeatures": [
-            "The question's beats are 'how much notice' and 'get' — amount and receipt."
+            "\"notice\": the /t/ flaps, [ˈnoʊɾɪs].",
+            "\"would I\": links as [wʊdaɪ], with the /d/ often flapped.",
+            "\"get\": the final /t/ is usually unreleased, [ɡɛt̚]."
           ],
-          "intonationAndChunking": "How much NOtice would I normally get ↗? — the practical question, plainly asked.",
-          "keyDifference": "Little reduces; terms are being negotiated, so the words stay exact."
+          "intonationAndChunking": "How MUCH NOtice / would I NORmally get? ↘ — wh-question with a fall; focus on \"how much notice.\"",
+          "keyDifference": "Careful speech keeps a true /t/ in \"notice\"; fluent speech flaps it to \"no-dis\" and links \"would-I.\""
         },
-        "naturalSpeechIpa": "/haʊ mʌtʃ ˈnoʊtɪs wʊd aɪ ˈnɔrməli ɡɛt/",
         "grammar": {
-          "structure": "A wh-question: 'How much notice' as object, modal 'would', subject 'I', frequency adverb 'normally', verb 'get'.",
+          "structure": "Wh-question: \"How much notice\" (fronted object) + inverted \"would I\" + \"normally get.\"",
           "points": [
             {
-              "label": "'How much + uncountable noun'",
+              "label": "How much + uncountable noun",
               "excerpt": "How much notice",
-              "explanation": "'Notice' as warning-time is uncountable, so the question takes 'how much', not 'how many' — learners must store 'notice' in this sense as a mass noun measured in weeks and days."
+              "explanation": "\"Notice\" is uncountable, so it takes \"how much,\" not \"how many.\""
+            },
+            {
+              "label": "Hypothetical would",
+              "excerpt": "would I normally get",
+              "explanation": "\"Would\" frames the question as about the job if hired; \"normally\" asks for the usual case, not exceptions."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a candidate asking a precise scheduling question with pen poised over a notebook in a job interview, medium shot, soft indoor light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium close shot of a candidate in an interview, pen poised over a notebook with a small desk calendar beside it, asking a thoughtful question to an interviewer seen from behind; soft daylight, muted office colors. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/haʊ ˈmʌtʃ ˈnoʊɾɪs wʊdaɪ ˈnɔrməli ˈɡɛt/"
       }
     },
     {
       "id": "07",
       "text": "About two weeks, except for urgent client visits.",
       "speaker": "面试官",
-      "ipa": "/əˈbaʊt tu wiks, ɪkˈsɛpt fɚ ˈɜrdʒənt ˈklaɪənt ˈvɪzɪts/",
+      "ipa": "/əˈbaʊ ˈtu ˈwiks | ɪkˈsɛp fər ˈɜrdʒənt ˈklaɪənt ˈvɪzɪts/",
       "image": "rednote/live-lep112/07.webp",
       "sourcePanels": [
         14,
@@ -438,85 +521,88 @@
       "analysis": {
         "translation": "大概提前两周，紧急拜访客户的情况除外。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — another elliptical answer, and the exception is the payload: 'except for urgent client visits' carves out the cases where the two weeks shrink. 'Urgent' is the standard business word for cannot-wait.",
+          "status": "shared",
+          "explanation": "Yes — a natural elliptical answer; \"except for urgent client visits\" is idiomatic in American and other varieties of English.",
           "evidence": [
-            "The exception arrives casually, as exceptions in interviews do — the candidate must notice it is unbounded.",
-            "'Client visits' names the exception's content: other people's emergencies become hers."
+            "\"About two weeks\" answers \"How much notice\" without repeating the question, normal in speech.",
+            "\"except for\" + noun phrase is the standard way to state an exception.",
+            "\"client visits\" is common business wording for trips to see customers."
           ]
         },
         "terms": [
           {
             "term": "except for",
-            "chinese": "除……之外",
+            "chinese": "除了……之外",
             "ipa": "/ɪkˈsɛpt fɔr/",
-            "originalMeaning": "Excluding; with the stated case left out. In negotiated terms, whatever follows 'except for' is where the rule stops protecting you — the clause a careful listener prices first.",
+            "originalMeaning": "Not including; used to name the one case a general statement doesn't cover; here urgent visits are the exception to two weeks' notice.",
             "synonyms": [
               "apart from",
               "other than",
-              "excluding"
+              "aside from"
             ],
             "antonyms": [
-              "including",
-              "even"
+              "including"
             ],
             "examples": [
-              "About two weeks, except for urgent client visits.",
-              "The office is closed on Fridays, except for the first Friday of the month."
+              "The store is open every day except for Thanksgiving.",
+              "Everyone made it to the party except for Jake."
             ],
-            "historicalEvolution": "From Latin exceptus, 'taken out'; the preposition has carved exceptions out of rules since Middle English."
+            "historicalEvolution": "Except comes from Latin exceptus, past participle of excipere \"take out\"; \"except for\" as a compound preposition is recorded from the 1600s."
           },
           {
-            "term": "urgent",
-            "chinese": "紧急的",
-            "ipa": "/ˈɜrdʒənt/",
-            "originalMeaning": "Requiring immediate action. In business speech it is the standard label that justifies short notice — and, used loosely, can expand to cover any inconvenience, which is why candidates ask how often 'urgent' happens.",
+            "term": "client visit",
+            "chinese": "拜访客户",
+            "ipa": "/ˈklaɪənt ˈvɪzɪt/",
+            "originalMeaning": "A trip to meet a customer in person, usually at their office; here the reason a trip might come up urgently.",
             "synonyms": [
-              "pressing",
-              "time-sensitive",
-              "emergency"
+              "customer visit",
+              "client meeting",
+              "site visit"
             ],
-            "antonyms": [
-              "routine",
-              "whenever",
-              "low-priority"
-            ],
+            "antonyms": [],
             "examples": [
-              "...except for urgent client visits.",
-              "Urgent trips come up about once a quarter."
+              "I have a client visit in Denver on Thursday.",
+              "Our sales reps do most of their client visits in the first week of the quarter."
             ],
-            "historicalEvolution": "From Latin urgēre, 'to press, drive'; the word has always carried pressure — an urgent matter presses on you."
+            "historicalEvolution": "Client comes from Latin cliens \"follower, dependent\"; its business sense \"customer\" developed from the earlier sense of someone who hires a lawyer."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/əˈbaʊt tu wiks, ɪkˈsɛpt fɔr ˈɜrdʒənt ˈklaɪənt ˈvɪzɪts/",
-          "fastIpa": "/əˈbaʊt tu wiks, ɪkˈsɛpt fɚ ˈɜrdʒənt ˈklaɪənt ˈvɪzɪts/",
-          "carefulSpeakerGuide": "A-BOUT two WEEKS, / exCEPT for URGENT CLIent VISits.",
+          "slowIpa": "/əˈbaʊt ˈtu ˈwiks | ɪkˈsɛpt fɔr ˈɜrdʒənt ˈklaɪənt ˈvɪzɪts/",
+          "fastIpa": "/əˈbaʊ ˈtu ˈwiks | ɪkˈsɛp fər ˈɜrdʒənt ˈklaɪənt ˈvɪzɪts/",
+          "carefulSpeakerGuide": "a-BOUT TWO WEEKS, / ex-CEPT for UR-gent CLI-ent VIS-its.",
           "fastSpeechFeatures": [
-            "'For' weakens to /fɚ/; the exception phrase is spoken as one block."
+            "\"About two\": the /t/ of \"about\" is unreleased or dropped before /t/, [əˈbaʊ ˈtu].",
+            "\"except for\": the /t/ drops between /p/ and /f/, and \"for\" weakens to [fər].",
+            "\"urgent client\": the /t/ of \"urgent\" is unreleased before /k/."
           ],
-          "intonationAndChunking": "About two WEEKS ↗, / except for urgent client VISits ↘ — the rule, then the hole in it.",
-          "keyDifference": "Fluent delivery tucks the exception into the tail of the sentence, where casual listeners miss it — the scene is training her not to."
+          "intonationAndChunking": "About TWO WEEKS, ↗ / except for URgent CLIent visits. ↘ — focus on \"two weeks,\" then on the exception \"urgent.\"",
+          "keyDifference": "Careful speech pronounces every /t/; fluent speech drops the /t/ in \"except for\" and holds the one in \"about.\""
         },
-        "naturalSpeechIpa": "/əˈbaʊt tu wiks, ɪkˈsɛpt fɚ ˈɜrdʒənt ˈklaɪənt ˈvɪzɪts/",
         "grammar": {
-          "structure": "An elliptical answer: quantity phrase 'About two weeks' plus an exception phrase 'except for urgent client visits'.",
+          "structure": "Elliptical answer \"About two weeks\" + prepositional phrase of exception \"except for urgent client visits.\"",
           "points": [
             {
-              "label": "Exception phrase as a sentence fragment",
+              "label": "Ellipsis in answers",
+              "excerpt": "About two weeks",
+              "explanation": "Only the requested information is given; \"You'd normally get about two weeks' notice\" is understood."
+            },
+            {
+              "label": "Prepositional phrase of exception",
               "excerpt": "except for urgent client visits",
-              "explanation": "The exception attaches to the ellipsed main claim — '(You'd get) about two weeks, except for...' — and its fragment form is exactly how conditions get smuggled into spoken agreements."
+              "explanation": "\"Except for\" introduces a noun phrase that is excluded from the general statement."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of an interviewer qualifying his answer with a raised finger about exceptions, candidate noting it down, office desk, medium shot, soft indoor light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot in an office: an interviewer gesturing toward a wall calendar with a couple of dates circled, the candidate nodding as she listens; bright, even daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/əˈbaʊ ˈtu ˈwiks | ɪkˈsɛp fər ˈɜrdʒənt ˈklaɪənt ˈvɪzɪts/"
       }
     },
     {
       "id": "08",
       "text": "I can manage that schedule, including occasional weekends.",
       "speaker": "候选人",
-      "ipa": "/aɪ kən ˈmænɪdʒ ðæt ˈskɛdʒul, ɪnˈkludɪŋ əˈkeɪʒənəl ˈwikˌɛndz/",
+      "ipa": "/aɪ kən ˈmænɪdʒ ðæt ˈskɛdʒəl | ɪnˈkluɾɪŋ əˈkeɪʒənl̩ ˈwikɛnz/",
       "image": "rednote/live-lep112/08.webp",
       "sourcePanels": [
         16,
@@ -524,66 +610,94 @@
       ],
       "focus": "manage that schedule",
       "analysis": {
-        "translation": "这样的安排我可以接受，包括偶尔周末出差。",
+        "translation": "这样的安排我没问题，偶尔周末也可以。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'I can manage that schedule' is the professional acceptance formula: 'manage' means cope with successfully, and she even folds the exception — occasional weekends — into her acceptance, showing she listened to the fine print.",
+          "status": "shared",
+          "explanation": "Yes — clear, professional, and natural; in casual American speech \"I can handle that schedule\" or \"That schedule works for me\" is a little more common.",
           "evidence": [
-            "Accepting explicitly, item by item, builds the record of what was agreed.",
-            "'Including' names the weekend clause so it cannot later expand silently."
+            "\"manage that schedule\" means cope with it successfully, a natural professional collocation.",
+            "\"including occasional weekends\" adds the condition the interviewer mentioned, showing the candidate listened.",
+            "Alternatives Americans use: \"That schedule works for me\" or \"I can handle that.\""
           ]
         },
         "terms": [
           {
             "term": "manage",
-            "chinese": "应付得来、安排得过来",
+            "chinese": "应付得了；安排得过来",
             "ipa": "/ˈmænɪdʒ/",
-            "originalMeaning": "To succeed in handling something demanding. For schedules, it means the person's life can absorb the requirement — the exact assurance an employer wants, stated without overpromising.",
+            "originalMeaning": "Succeed in dealing with something demanding; here the candidate says the travel schedule is workable for her.",
             "synonyms": [
               "handle",
               "cope with",
-              "work with"
+              "deal with"
             ],
             "antonyms": [
-              "can't do",
-              "rule out"
+              "struggle with",
+              "be overwhelmed by"
             ],
             "examples": [
-              "I can manage that schedule, including occasional weekends.",
-              "Can you manage a rotating shift?"
+              "It's a heavy workload, but I think I can manage it.",
+              "How do you manage two kids and a full-time job?"
             ],
-            "historicalEvolution": "From Italian maneggiare, 'to handle, train horses' (Latin manus, hand); the word moved from handling horses to handling affairs to handling time."
+            "historicalEvolution": "From Italian maneggiare \"handle, train a horse,\" ultimately from Latin manus \"hand\"; the sense \"cope, succeed\" developed in English by the 1700s."
+          },
+          {
+            "term": "including",
+            "chinese": "包括",
+            "ipa": "/ɪnˈkludɪŋ/",
+            "originalMeaning": "Used to add something that is part of the whole being discussed; here it makes clear the weekends are accepted too.",
+            "synonyms": [
+              "as well as",
+              "plus"
+            ],
+            "antonyms": [
+              "excluding",
+              "except for"
+            ],
+            "examples": [
+              "The rent is $1,800 a month, including utilities.",
+              "Everyone came, including my grandmother."
+            ],
+            "historicalEvolution": "Present participle of include, from Latin includere \"shut in\"; its use as a preposition dates from the 1600s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ kən ˈmænɪdʒ ðæt ˈskɛdʒul, ɪnˈkludɪŋ əˈkeɪʒənəl ˈwikˌɛndz/",
-          "fastIpa": "/aɪ kən ˈmænɪdʒ ðæt ˈskɛdʒul, ɪnˈkludɪŋ əˈkeɪʒənəl ˈwikˌɛndz/",
-          "carefulSpeakerGuide": "I can MANage that SCHEDule, / inCLUDing ocCAsional WEEKends.",
+          "slowIpa": "/aɪ kæn ˈmænɪdʒ ˈðæt ˈskɛdʒul | ɪnˈkludɪŋ əˈkeɪʒənəl ˈwikɛndz/",
+          "fastIpa": "/aɪ kən ˈmænɪdʒ ðæt ˈskɛdʒəl | ɪnˈkluɾɪŋ əˈkeɪʒənl̩ ˈwikɛnz/",
+          "carefulSpeakerGuide": "I can MAN-age that SCHED-ule, / in-CLUD-ing oc-CA-sion-al WEEK-ends.",
           "fastSpeechFeatures": [
-            "'Can' is weak /kən/; the acceptance beats are 'manage' and 'including'."
+            "\"can\": weak form [kən] because it is not the focus.",
+            "\"schedule\": American [ˈskɛdʒul], not British [ˈʃɛdjuːl].",
+            "\"including\": the /d/ flaps, [ɪnˈkluɾɪŋ].",
+            "\"weekends\": the /d/ often drops in the cluster, [ˈwikɛnz]."
           ],
-          "intonationAndChunking": "I can manage that SCHEDule ↗, / including occasional WEEKends ↘ — the whole package accepted, weekends itemized.",
-          "keyDifference": "Little reduces; acceptances are recorded at full clarity by both sides."
+          "intonationAndChunking": "I can MANage that SCHEDule, ↗ / including ocCAsional WEEKends. ↘ — focus on \"manage\" (the commitment) and \"weekends.\"",
+          "keyDifference": "Careful speech says a full \"can\" and pronounces the /d/ in \"including\" and \"weekends\"; fluent speech weakens \"can\" to \"kn\" and smooths the clusters."
         },
-        "naturalSpeechIpa": "/aɪ kən ˈmænɪdʒ ðæt ˈskɛdʒul, ɪnˈkludɪŋ əˈkeɪʒənəl ˈwikˌɛndz/",
         "grammar": {
-          "structure": "A statement 'I can manage that schedule' plus a participial supplement 'including occasional weekends' that adds a covered item.",
+          "structure": "Main clause \"I can manage that schedule\" + participial prepositional phrase \"including occasional weekends.\"",
           "points": [
             {
-              "label": "'Including' supplement",
+              "label": "Modal can for ability",
+              "excerpt": "I can manage",
+              "explanation": "\"Can\" states the candidate is able and willing; it is unstressed because the commitment is carried by \"manage.\""
+            },
+            {
+              "label": "Participle used as a preposition",
               "excerpt": "including occasional weekends",
-              "explanation": "The '-ing' phrase appends an item to the acceptance's scope — grammatically optional, contractually crucial. It echoes his own word 'occasional' back, locking the exception to the frequency he described."
+              "explanation": "\"Including\" attaches an item that falls within \"that schedule,\" preempting any doubt."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a candidate nodding acceptance of a travel schedule in a job interview, notebook open, interviewer satisfied, office desk, medium shot, soft indoor light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a confident candidate in a navy blazer nodding with a relaxed smile across an interview table, the interviewer looking satisfied; a laptop and a planner on the table, soft window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ kən ˈmænɪdʒ ðæt ˈskɛdʒəl | ɪnˈkluɾɪŋ əˈkeɪʒənl̩ ˈwikɛnz/"
       }
     },
     {
       "id": "09",
       "text": "But could having children affect your availability later?",
       "speaker": "面试官",
-      "ipa": "/bət kʊd ˈhævɪŋ ˈtʃɪldrən əˈfɛkt jɚ əˌveɪləˈbɪləti ˈleɪɾɚ/",
+      "ipa": "/bət kəd ˈhævɪn ˈtʃɪldrən əˈfɛk jər əˌveɪləˈbɪləɾi ˈleɪɾər/",
       "image": "rednote/live-lep112/09.webp",
       "sourcePanels": [
         18,
@@ -591,279 +705,385 @@
       ],
       "focus": "availability",
       "analysis": {
-        "translation": "但如果你以后有了孩子，会不会影响你出差的时间安排？",
+        "translation": "可是以后有了孩子，会不会影响你的时间安排？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the grammar is standard American, and the question is the interviewer's most direct attempt yet: it asks her to forecast her own future availability through her family plans. It is the question the whole scene teaches candidates to deflect, because family status is protected ground in US hiring.",
+          "status": "shared",
+          "explanation": "Yes — the wording is natural English; \"availability\" is the usual HR word, though in an American interview the question is improper because it probes family plans.",
           "evidence": [
-            "The 'But' opening shows he knows he is crossing back over the line she drew.",
-            "'Availability' is the business euphemism that lets a personal question wear a scheduling costume."
+            "\"having children\" as a gerund subject is idiomatic and natural.",
+            "\"affect your availability\" is common workplace phrasing for being free to work or travel.",
+            "\"later\" at the end places the concern in the future without a full time clause."
           ]
         },
         "terms": [
           {
             "term": "availability",
-            "chinese": "（时间上的）可用性、能否抽身",
+            "chinese": "可用时间；能否到岗",
             "ipa": "/əˌveɪləˈbɪləti/",
-            "originalMeaning": "The state of being free and able to be scheduled. In HR language it sounds neutral and operational; aimed at a candidate's future children, it becomes the respectable mask of a discriminatory question.",
+            "originalMeaning": "Being free to work, meet, or take on something at a given time; here whether the candidate can travel when needed.",
             "synonyms": [
-              "your schedule flexibility",
-              "whether you're available"
+              "schedule",
+              "flexibility",
+              "free time"
             ],
             "antonyms": [
-              "your family plans (the real subject)",
-              "your private life"
+              "unavailability"
             ],
             "examples": [
-              "But could having children affect your availability later?",
-              "Please confirm your availability for next week."
+              "Send me your availability for next week and I'll set up the call.",
+              "Our part-time staff list their availability every Sunday."
             ],
-            "historicalEvolution": "From 'available' (Latin valēre, 'to be strong, worth' through French) plus '-ity'; the scheduling sense — a person's free capacity — is a 20th-century business development."
+            "historicalEvolution": "From available, from avail \"be of use\" (Old French valoir, Latin valere \"be strong\"); the workplace sense \"being free at a time\" became common in the twentieth century."
+          },
+          {
+            "term": "affect",
+            "chinese": "影响",
+            "ipa": "/əˈfɛkt/",
+            "originalMeaning": "Have an influence on or cause a change in something, often a negative one; here the interviewer suggests children might limit the candidate's travel.",
+            "synonyms": [
+              "impact",
+              "influence",
+              "limit"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The storm affected flights all across the Midwest.",
+              "Lack of sleep really affects my concentration."
+            ],
+            "historicalEvolution": "From Latin affectare, frequentative of afficere \"act on\"; the sense \"influence\" has been used in English since the 1600s. Not to be confused with the noun effect."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/bət kʊd ˈhævɪŋ ˈtʃɪldrən əˈfɛkt jɔr əˌveɪləˈbɪləti ˈleɪtɚ/",
-          "fastIpa": "/bət kʊd ˈhævɪŋ ˈtʃɪldrən əˈfɛkt jɚ əˌveɪləˈbɪləti ˈleɪɾɚ/",
-          "carefulSpeakerGuide": "But could HAVing CHILdren / afFECT your availaBILity LAter?",
+          "slowIpa": "/bʌt kʊd ˈhævɪŋ ˈtʃɪldrən əˈfɛkt jʊr əˌveɪləˈbɪləti ˈleɪtər/",
+          "fastIpa": "/bət kəd ˈhævɪn ˈtʃɪldrən əˈfɛk jər əˌveɪləˈbɪləɾi ˈleɪɾər/",
+          "carefulSpeakerGuide": "But could HAV-ing CHIL-dren af-FECT your a-vail-a-BIL-i-ty LAT-er?",
           "fastSpeechFeatures": [
-            "'Later' flaps to /ˈleɪɾɚ/; the long word 'availability' is spoken in full, as euphemisms are."
+            "\"But could\": both reduce, [bət kəd].",
+            "\"affect your\": the /t/ is dropped or unreleased before /j/, [əˈfɛk jər].",
+            "\"availability\": the second /t/ flaps, [-bɪləɾi].",
+            "\"later\": flap /t/, [ˈleɪɾər]."
           ],
-          "intonationAndChunking": "But could having children affect your availability LAter ↗? — the probe returns, dressed as logistics.",
-          "keyDifference": "Fluent delivery wraps the personal subject ('having children') inside business vocabulary ('affect your availability'), which is the maneuver itself."
+          "intonationAndChunking": "But could HAVing CHILdren / afFECT your availaBILity LATer? ↗ — rising yes-no question; focus on \"having children\" and \"availability.\"",
+          "keyDifference": "Careful speech gives \"could\" and \"your\" full vowels and keeps every /t/; fluent speech reduces them and flaps \"availability\" and \"later.\""
         },
-        "naturalSpeechIpa": "/bət kʊd ˈhævɪŋ ˈtʃɪldrən əˈfɛkt jɚ əˌveɪləˈbɪləti ˈleɪɾɚ/",
         "grammar": {
-          "structure": "A yes/no question with a gerund-phrase subject inside the modal frame: 'could [having children] affect your availability later', 'could' softening the probe as hypothetical.",
+          "structure": "Yes-no question: \"But\" + inverted modal \"could\" + gerund subject \"having children\" + verb \"affect\" + object \"your availability\" + adverb \"later.\"",
           "points": [
             {
               "label": "Gerund phrase as subject",
+              "excerpt": "having children",
+              "explanation": "An -ing phrase acts as the subject noun phrase; \"to have children\" would be stiffer here."
+            },
+            {
+              "label": "Modal could for possibility",
               "excerpt": "could having children affect",
-              "explanation": "The subject is not 'you' but the event 'having children' — the grammar itself performs the euphemism, making a life event, not the woman, the thing under examination."
+              "explanation": "\"Could\" asks whether something is possible, a softer way to raise a concern than \"Will.\""
+            },
+            {
+              "label": "Contrastive but at the start",
+              "excerpt": "But",
+              "explanation": "Starting with \"But\" pushes back on the candidate's previous answer, reopening the topic."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of an interviewer leaning in with a probing question while a candidate listens with a neutral, guarded expression, office desk, medium shot, soft indoor light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot in an interview office: a skeptical interviewer with arms crossed, leaning back, while the candidate's polite smile tightens; a framed family photo is turned away on a shelf behind them; cool overcast window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/bət kəd ˈhævɪn ˈtʃɪldrən əˈfɛk jər əˌveɪləˈbɪləɾi ˈleɪɾər/"
       }
     },
     {
       "id": "10",
       "text": "I'd prefer to keep my family plans private.",
       "speaker": "候选人",
-      "ipa": "/aɪd prɪˈfɜr tə kip maɪ ˈfæməli plænz ˈpraɪvɪt/",
+      "ipa": "/aɪd prəˈfɜr tə ˈkip maɪ ˈfæmli ˈplænz ˈpraɪvət/",
       "image": "rednote/live-lep112/10.webp",
       "sourcePanels": [
         20
       ],
       "focus": "keep my family plans private",
       "analysis": {
-        "translation": "我希望我的家庭计划能保留一些隐私。",
+        "translation": "我的家庭计划，我想还是保密吧。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — this is the textbook American boundary sentence: 'I'd prefer to keep my family plans private' declines without accusing, apologizing, or explaining. 'I'd prefer' is the courteous refusal frame, and 'private' names the category the plans belong to.",
+          "status": "shared",
+          "explanation": "Yes — a polite, firm, natural way to decline a personal question in American English and elsewhere; the conditional \"I'd prefer\" sets a boundary without confrontation.",
           "evidence": [
-            "It answers the form of his question (a yes/no probe) with a statement about the topic itself — off-limits.",
-            "No reason is offered, because reasons invite negotiation; the boundary is the whole message."
+            "\"I'd prefer to\" is the standard tactful formula for declining.",
+            "\"keep ... private\" is the natural collocation for not sharing personal matters.",
+            "\"family plans\" is a common, neutral way to refer to plans for marriage or children."
           ]
         },
         "terms": [
           {
-            "term": "keep private",
-            "chinese": "保密、不对外公开",
-            "ipa": "/kip ˈpraɪvɪt/",
-            "originalMeaning": "To hold something out of discussion. 'Keep my family plans private' asserts ownership of the information: the plans exist, they are hers, and they are not interview material.",
+            "term": "keep something private",
+            "chinese": "不公开；保密",
+            "ipa": "/ˈkip ˈsʌmθɪŋ ˈpraɪvət/",
+            "originalMeaning": "Not share personal information with others; here the candidate declines to discuss marriage or children.",
             "synonyms": [
-              "keep that to myself",
-              "not discuss my personal life"
+              "keep to yourself",
+              "keep under wraps",
+              "not disclose"
             ],
             "antonyms": [
-              "share my plans",
-              "answer the question"
+              "make public",
+              "share",
+              "disclose"
             ],
             "examples": [
-              "I'd prefer to keep my family plans private.",
-              "We keep salaries private at this company."
+              "She keeps her dating life private, even from coworkers.",
+              "I'd rather keep my salary private, if you don't mind."
             ],
-            "historicalEvolution": "'Private' is from Latin prīvātus, 'set apart, one's own'; the modern privacy sense — a zone of life closed to inquiry — is the ground this sentence stands on."
+            "historicalEvolution": "Private comes from Latin privatus \"set apart, belonging to oneself\"; \"keep (something) private\" is a long-standing English pattern of keep + adjective."
           },
           {
-            "term": "prefer",
-            "chinese": "更愿意、宁愿",
-            "ipa": "/prɪˈfɜr/",
-            "originalMeaning": "To choose one course over another. In 'I'd prefer', it frames a refusal as a preference — softer than 'I won't', firmer than silence, and very hard to argue with.",
+            "term": "I'd prefer to",
+            "chinese": "我更希望……；我还是……吧",
+            "ipa": "/aɪd prɪˈfɜr tu/",
+            "originalMeaning": "A polite way to state what you want, often to decline something gently; here it softens a refusal to answer.",
             "synonyms": [
-              "would rather",
-              "choose to"
+              "I'd rather",
+              "I'd like to"
             ],
-            "antonyms": [
-              "am forced to",
-              "don't mind"
-            ],
+            "antonyms": [],
             "examples": [
-              "I'd prefer to keep my family plans private.",
-              "I'd prefer to discuss the role itself."
+              "I'd prefer to talk about this in person.",
+              "I'd prefer not to answer that question."
             ],
-            "historicalEvolution": "From Latin praeferre, 'to carry before, set above'; the polite-refusal career of 'I'd prefer' is a modern conversational specialization."
+            "historicalEvolution": "Prefer comes from Latin praeferre \"carry before, put first\"; the polite conditional \"would prefer\" is standard in modern English."
+          },
+          {
+            "term": "family plans",
+            "chinese": "家庭计划",
+            "ipa": "/ˈfæməli ˈplænz/",
+            "originalMeaning": "Someone's intentions about marriage and having children; here the private topic the candidate won't discuss.",
+            "synonyms": [
+              "plans for a family",
+              "plans to have kids"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Employers shouldn't ask about your family plans in an interview.",
+              "We haven't really talked about family plans yet."
+            ],
+            "historicalEvolution": "A transparent modern compound of family and plans; related to \"family planning,\" which became common in the twentieth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪd prɪˈfɜr tu kip maɪ ˈfæməli plænz ˈpraɪvɪt/",
-          "fastIpa": "/aɪd prɪˈfɜr tə kip maɪ ˈfæməli plænz ˈpraɪvɪt/",
-          "carefulSpeakerGuide": "I'd preFER / to keep my FAMily plans PRIVate.",
+          "slowIpa": "/aɪd prɪˈfɜr tu ˈkip maɪ ˈfæməli ˈplænz ˈpraɪvət/",
+          "fastIpa": "/aɪd prəˈfɜr tə ˈkip maɪ ˈfæmli ˈplænz ˈpraɪvət/",
+          "carefulSpeakerGuide": "I'd pre-FER to KEEP my FAM-i-ly PLANS PRI-vate.",
           "fastSpeechFeatures": [
-            "'To' weakens to /tə/; 'prefer' and 'private' — choice and category — take the beats."
+            "\"I'd prefer\": the /d/ is often barely released before /p/.",
+            "\"prefer to\": \"to\" weakens to [tə].",
+            "\"family\": often two syllables, [ˈfæmli].",
+            "\"private\": final /t/ unreleased, [ˈpraɪvət̚]."
           ],
-          "intonationAndChunking": "I'd prefer to keep my family plans PRIVate ↘ — courteous, complete, closed.",
-          "keyDifference": "Fluent delivery keeps the sentence measured; boundaries are drawn at dictation pace."
+          "intonationAndChunking": "I'd preFER / to keep my FAMily plans PRIvate. ↘ — calm, falling statement; focus on \"private.\"",
+          "keyDifference": "Careful speech says \"fam-i-ly\" and a full \"to\"; fluent speech says \"fam-lee\" and \"tuh,\" keeping a steady, even tone."
         },
-        "naturalSpeechIpa": "/aɪd prɪˈfɜr tə kip maɪ ˈfæməli plænz ˈpraɪvɪt/",
         "grammar": {
-          "structure": "A statement with the polite volitional frame: 'I'd prefer' + infinitive clause 'to keep my family plans private', with 'keep + object + adjective' pattern.",
+          "structure": "Main clause \"I'd prefer\" + to-infinitive object \"to keep my family plans private,\" where \"private\" is an object complement.",
           "points": [
             {
-              "label": "'Keep + object + adjective'",
+              "label": "Would prefer + to-infinitive",
+              "excerpt": "I'd prefer to keep",
+              "explanation": "The conditional softens the preference, making it a polite refusal rather than a blunt \"I won't tell you.\""
+            },
+            {
+              "label": "Object + adjective complement",
               "excerpt": "keep my family plans private",
-              "explanation": "The pattern maintains a state: the plans are to remain private. Like 'leave the window open', it governs a condition over time — here, the permanent condition of the topic being closed."
+              "explanation": "\"Keep\" + object + adjective means maintain the object in that state; \"private\" describes the plans, not the speaker."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a candidate delivering a calm, courteous boundary with a slight smile, hands folded, interviewer taken aback, office desk, medium shot, soft indoor light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium close shot of a composed female candidate in an interview, one hand raised slightly in a gentle stop gesture, polite but firm expression, the interviewer's blurred shoulder in the foreground; soft natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪd prəˈfɜr tə ˈkip maɪ ˈfæmli ˈplænz ˈpraɪvət/"
       }
     },
     {
       "id": "11",
       "text": "I just need to know you'll stay committed.",
       "speaker": "面试官",
-      "ipa": "/aɪ dʒʌs nid tə noʊ jul steɪ kəˈmɪtɪd/",
+      "ipa": "/aɪ ˈdʒʌs ˈnid tə ˈnoʊ jəl ˈsteɪ kəˈmɪɾɪd/",
       "image": "rednote/live-lep112/11.webp",
       "sourcePanels": [
         21
       ],
       "focus": "stay committed",
       "analysis": {
-        "translation": "我只是想确认，你以后还能不能全心投入工作。",
+        "translation": "我只是想确认你能一直全身心投入。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the interviewer reframes his probe as a legitimate interest: commitment. 'Stay committed' is standard business English for remaining fully dedicated, and the sentence is his attempt to make the personal question sound like a performance question.",
+          "status": "shared",
+          "explanation": "Yes — natural, everyday wording; \"I just need to know\" plus \"stay committed\" is how an American manager would phrase this concern.",
           "evidence": [
-            "'I just need to know' minimizes the ask — 'just' shrinks it to a small informational need.",
-            "The scene's tension: commitment is a fair topic; the route through family plans is not."
+            "\"just\" softens the demand, typical in American workplace talk.",
+            "\"need to know\" frames the question as a requirement rather than curiosity.",
+            "\"stay committed\" is a common collocation for remaining dedicated over time."
           ]
         },
         "terms": [
           {
             "term": "stay committed",
-            "chinese": "保持全心投入",
-            "ipa": "/steɪ kəˈmɪtɪd/",
-            "originalMeaning": "To remain dedicated to the work over time. Employers legitimately want it; the dispute is over what evidence they may demand for it — past performance, or private life plans.",
+            "chinese": "保持投入；坚持到底",
+            "ipa": "/ˈsteɪ kəˈmɪtɪd/",
+            "originalMeaning": "Remain dedicated to a job, goal, or relationship over time; here the interviewer wants assurance the candidate won't lose focus on the job.",
             "synonyms": [
               "stay dedicated",
-              "remain fully engaged"
+              "stick with it",
+              "remain loyal"
             ],
             "antonyms": [
+              "lose interest",
               "check out",
-              "leave within a year"
+              "give up"
             ],
             "examples": [
-              "I just need to know you'll stay committed.",
-              "She stayed committed through the whole project."
+              "It's hard to stay committed to a diet over the holidays.",
+              "The team stayed committed even after the funding was cut."
             ],
-            "historicalEvolution": "'Commit' is from Latin committere, 'to join, entrust'; 'committed' as whole-hearted dedication is a 20th-century motivational development of the word."
+            "historicalEvolution": "Commit comes from Latin committere \"join, entrust\"; the sense \"dedicated\" for committed developed in the twentieth century."
+          },
+          {
+            "term": "I just need to know",
+            "chinese": "我只是需要确认",
+            "ipa": "/aɪ ˈdʒʌst ˈnid tə ˈnoʊ/",
+            "originalMeaning": "A softened demand for information or reassurance, using \"just\" to make it sound reasonable; here it justifies the intrusive question.",
+            "synonyms": [
+              "I only want to be sure",
+              "I just want to make sure"
+            ],
+            "antonyms": [],
+            "examples": [
+              "I just need to know if you're coming tonight.",
+              "I just need to know the deadline so I can plan."
+            ],
+            "historicalEvolution": "\"Just\" as a softener (\"only, simply\") developed from its earlier sense \"exactly\"; this downtoning use is very common in modern speech."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ dʒʌst nid tu noʊ jul steɪ kəˈmɪtɪd/",
-          "fastIpa": "/aɪ dʒʌs nid tə noʊ jul steɪ kəˈmɪtɪd/",
-          "carefulSpeakerGuide": "I JUST need to KNOW / you'll stay comMITted.",
+          "slowIpa": "/aɪ ˈdʒʌst ˈnid tu ˈnoʊ jul ˈsteɪ kəˈmɪtɪd/",
+          "fastIpa": "/aɪ ˈdʒʌs ˈnid tə ˈnoʊ jəl ˈsteɪ kəˈmɪɾɪd/",
+          "carefulSpeakerGuide": "I JUST NEED to KNOW / you'll STAY com-MIT-ted.",
           "fastSpeechFeatures": [
-            "'Just' clips to /dʒʌs/ and 'to' to /tə/, keeping 'know' and 'committed' as the asks."
+            "\"just need\": the /t/ drops in the /stn/ cluster, [ˈdʒʌs ˈnid].",
+            "\"need to\": unreleased /d/, weak [tə].",
+            "\"you'll\": reduces to [jəl].",
+            "\"committed\": flap /t/, [kəˈmɪɾɪd]."
           ],
-          "intonationAndChunking": "I just need to know you'll stay comMITted ↘ — the demand softened into a need-to-know.",
-          "keyDifference": "Fluent delivery shrinks the frame so the requirement — stay committed — stands as the sentence's payload."
+          "intonationAndChunking": "I just NEED to KNOW / you'll STAY comMITted. ↘ — falling statement; focus on \"stay committed.\"",
+          "keyDifference": "Careful speech keeps the /t/ in \"just\" and \"committed\"; fluent speech drops one and flaps the other."
         },
-        "naturalSpeechIpa": "/aɪ dʒʌs nid tə noʊ jul steɪ kəˈmɪtɪd/",
         "grammar": {
-          "structure": "A statement 'I just need to know' with a future content clause 'you'll stay committed'.",
+          "structure": "Main clause \"I just need to know\" + content clause object (with \"that\" omitted) \"you'll stay committed.\"",
           "points": [
             {
-              "label": "'Need to know' frame",
-              "excerpt": "I just need to know you'll stay committed",
-              "explanation": "The frame borrows the authority of information requirements ('need to know' is even a security term) to dignify a personal demand; the candidate's next move separates the legitimate content from the illegitimate route."
+              "label": "Omitted that in a content clause",
+              "excerpt": "know you'll stay committed",
+              "explanation": "\"That\" after \"know\" is usually dropped in speech; the clause is the object of \"know.\""
+            },
+            {
+              "label": "Linking verb + adjective",
+              "excerpt": "stay committed",
+              "explanation": "\"Stay\" works like \"be\" with duration; \"committed\" is an adjective describing the person."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of an interviewer earnestly pressing a point about commitment across an office desk, candidate listening with polite reserve, medium shot, soft indoor light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot of an interviewer leaning forward with hands clasped on the table, earnest and slightly pressing, facing a candidate seen from behind; glass-walled meeting room, soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈdʒʌs ˈnid tə ˈnoʊ jəl ˈsteɪ kəˈmɪɾɪd/"
       }
     },
     {
       "id": "12",
       "text": "I'm happy to discuss availability.",
       "speaker": "候选人",
-      "ipa": "/aɪm ˈhæpi tə dɪˈskʌs əˌveɪləˈbɪləti/",
+      "ipa": "/aɪm ˈhæpi tə dɪˈskʌs əˌveɪləˈbɪləɾi/",
       "image": "rednote/live-lep112/12.webp",
       "sourcePanels": [
         23
       ],
       "focus": "discuss availability",
       "analysis": {
-        "translation": "我很愿意讨论我的工作时间安排。",
+        "translation": "关于能投入的时间，我很乐意聊。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the surgeon's cut: she accepts the legitimate half of his demand — availability — and silently drops the illegitimate half. 'I'm happy to discuss...' is the standard American formula for willing cooperation on your own terms.",
+          "status": "shared",
+          "explanation": "Yes — a polished, natural redirect; \"I'm happy to discuss\" is the standard professional way to offer an acceptable alternative topic.",
           "evidence": [
-            "It gives him a yes he can use (her availability is discussable) while the family plans stay closed.",
-            "The sentence works because it is genuinely cooperative, not a stonewall."
+            "\"I'm happy to\" signals willingness in professional English, implying a contrast with the topic declined.",
+            "\"discuss availability\" uses the interviewer's own HR term, keeping the focus on work schedules rather than family."
           ]
         },
         "terms": [
           {
-            "term": "discuss",
-            "chinese": "讨论、商谈",
-            "ipa": "/dɪˈskʌs/",
-            "originalMeaning": "To talk something over in detail. Choosing 'discuss' over 'answer questions about' frames a two-way professional conversation about schedules — the ground she is willing to stand on.",
+            "term": "be happy to",
+            "chinese": "乐意；很愿意",
+            "ipa": "/bi ˈhæpi tu/",
+            "originalMeaning": "Be willing or glad to do something, a polite way to offer or agree; here the candidate offers to talk about work-related scheduling instead.",
             "synonyms": [
-              "talk through",
-              "go over"
+              "be glad to",
+              "be willing to",
+              "be more than happy to"
             ],
             "antonyms": [
-              "be interrogated about",
-              "disclose"
+              "be reluctant to",
+              "be unwilling to"
             ],
             "examples": [
-              "I'm happy to discuss availability.",
-              "Let's discuss the travel schedule in detail."
+              "I'm happy to help if you need an extra pair of hands.",
+              "We're happy to answer any questions after the presentation."
             ],
-            "historicalEvolution": "From Latin discutere, 'to shake apart, examine' — discussion as taking a topic apart together; the business sense of a calm working conversation is its modern form."
+            "historicalEvolution": "Happy comes from Middle English hap \"luck\"; its sense \"willing, glad to do\" developed by the 1500s."
+          },
+          {
+            "term": "discuss availability",
+            "chinese": "谈时间安排",
+            "ipa": "/dɪˈskʌs əˌveɪləˈbɪləti/",
+            "originalMeaning": "Talk about when someone is free to work or travel; here it marks the boundary between job-relevant and private questions.",
+            "synonyms": [
+              "talk about my schedule",
+              "go over my availability"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Let's discuss availability before we set the shift calendar.",
+              "The recruiter wants to discuss availability for a second interview."
+            ],
+            "historicalEvolution": "Discuss comes from Latin discutere \"strike apart\"; its sense \"talk over\" developed in late Middle English."
           }
         ],
         "pronunciation": {
           "slowIpa": "/aɪm ˈhæpi tu dɪˈskʌs əˌveɪləˈbɪləti/",
-          "fastIpa": "/aɪm ˈhæpi tə dɪˈskʌs əˌveɪləˈbɪləti/",
-          "carefulSpeakerGuide": "I'm HAPpy to disCUSS / availaBILity.",
+          "fastIpa": "/aɪm ˈhæpi tə dɪˈskʌs əˌveɪləˈbɪləɾi/",
+          "carefulSpeakerGuide": "I'm HAP-py to dis-CUSS a-vail-a-BIL-i-ty.",
           "fastSpeechFeatures": [
-            "The long noun 'availability' is given in full — the offered topic, pronounced like a document title."
+            "\"happy to\": \"to\" weakens to [tə].",
+            "\"discuss availability\": the /s/ links straight into the vowel, [dɪˈskʌsəveɪ-].",
+            "\"availability\": flap /t/, [-bɪləɾi]."
           ],
-          "intonationAndChunking": "I'm happy to discuss availaBILity ↘ — cooperation, precisely scoped.",
-          "keyDifference": "Fluent delivery keeps the offer warm and the scope exact; nothing extra is conceded by speed."
+          "intonationAndChunking": "I'm HAPpy / to disCUSS availaBILity. ↘ — friendly, falling; focus on \"availability\" as the acceptable topic.",
+          "keyDifference": "Careful speech pauses between \"discuss\" and \"availability\"; fluent speech links them and flaps the /t/."
         },
-        "naturalSpeechIpa": "/aɪm ˈhæpi tə dɪˈskʌs əˌveɪləˈbɪləti/",
         "grammar": {
-          "structure": "A statement with an adjective-plus-infinitive frame: 'I'm happy to discuss availability', the infinitive clause naming the welcomed activity.",
+          "structure": "Main clause \"I'm happy\" + to-infinitive complement \"to discuss availability.\"",
           "points": [
             {
-              "label": "'Happy to + verb' willingness formula",
-              "excerpt": "I'm happy to discuss",
-              "explanation": "The adjective 'happy' plus infinitive is the conventional way to accept a topic or task graciously; here it also performs selection — she is happy to discuss this, with the unchosen topic audible by its absence."
+              "label": "Adjective + to-infinitive",
+              "excerpt": "happy to discuss",
+              "explanation": "The infinitive completes \"happy,\" expressing willingness rather than emotion."
+            },
+            {
+              "label": "Zero article with an abstract noun",
+              "excerpt": "discuss availability",
+              "explanation": "\"Availability\" in general takes no article; \"my availability\" would also work but sounds more personal."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a candidate smiling cooperatively as she offers to discuss scheduling, gesturing openly, interviewer recalibrating, office desk, medium shot, soft indoor light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a candidate in a light gray suit smiling politely and opening her palms toward a planner on the table, redirecting the conversation; the interviewer listens; warm daylight in a modern office. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪm ˈhæpi tə dɪˈskʌs əˌveɪləˈbɪləɾi/"
       }
     },
     {
       "id": "13",
       "text": "Could we keep the questions focused on the role?",
       "speaker": "候选人",
-      "ipa": "/kʊd wi kip ðə ˈkwɛstʃənz ˈfoʊkəst ɑn ðə roʊl/",
+      "ipa": "/kəd wi ˈkip ðə ˈkwɛstʃənz ˈfoʊkəst ɑn ðə ˈroʊl/",
       "image": "rednote/live-lep112/13.webp",
       "sourcePanels": [
         24,
@@ -871,84 +1091,92 @@
       ],
       "focus": "focused on the role",
       "analysis": {
-        "translation": "我们能不能把问题集中在岗位要求上？",
+        "translation": "我们能不能把问题集中在岗位本身？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the redirect completed: 'Could we keep the questions focused on the role?' proposes the interview's proper subject in the politest possible form — a 'could we' suggestion rather than a complaint. It is the line communication coaches teach for exactly this moment.",
+          "status": "shared",
+          "explanation": "Yes — natural and diplomatic; framing the boundary as a question with \"Could we\" and \"we\" makes it cooperative rather than accusatory.",
           "evidence": [
-            "The question includes him ('we') in the correction, sparing his face while changing the agenda.",
-            "'The role' — the word he opened with — is handed back as the agreed topic."
+            "\"Could we keep ... focused on\" is a common polite formula for steering a discussion.",
+            "\"we\" invites shared responsibility instead of telling the interviewer off.",
+            "\"the role\" reuses the interviewer's term for the job."
           ]
         },
         "terms": [
           {
-            "term": "focused on",
-            "chinese": "集中在……上",
-            "ipa": "/ˈfoʊkəst ɑn/",
-            "originalMeaning": "Concentrated on a single subject. Keeping questions 'focused on the role' means every question must trace back to the job's requirements — the standard she has been enforcing all along.",
+            "term": "keep something focused on",
+            "chinese": "把……集中在",
+            "ipa": "/ˈkip ˈsʌmθɪŋ ˈfoʊkəst ɑn/",
+            "originalMeaning": "Make sure a discussion or effort stays on one topic; here the candidate asks the interviewer to stop drifting into personal questions.",
             "synonyms": [
-              "centered on",
-              "about the job itself"
+              "keep to",
+              "stick to",
+              "keep centered on"
             ],
             "antonyms": [
-              "all over the place",
-              "personal"
+              "get sidetracked",
+              "stray from",
+              "drift off topic"
             ],
             "examples": [
-              "Could we keep the questions focused on the role?",
-              "Let's keep the meeting focused on the budget."
+              "Let's keep this meeting focused on the budget.",
+              "Try to keep your essay focused on one main argument."
             ],
-            "historicalEvolution": "'Focus' is Latin for 'fireplace, hearth' — the center of the house; its optical and then attentional senses made it the modern word for deliberate concentration."
+            "historicalEvolution": "Focus is Latin for \"hearth\"; Kepler used it in optics in the 1600s, and its figurative sense \"center of attention\" followed."
           },
           {
-            "term": "role",
-            "chinese": "岗位、职责",
-            "ipa": "/roʊl/",
-            "originalMeaning": "The position and its duties — corporate English's standard word. Invoking 'the role' appeals to the professional frame both parties are supposed to share.",
+            "term": "Could we",
+            "chinese": "我们能不能……",
+            "ipa": "/kʊd wi/",
+            "originalMeaning": "A polite way to suggest a course of action that includes both speakers; here it softens a request to change direction.",
             "synonyms": [
-              "the position",
-              "the job"
+              "Can we",
+              "Why don't we",
+              "Let's"
             ],
-            "antonyms": [
-              "my personal life",
-              "my family"
-            ],
+            "antonyms": [],
             "examples": [
-              "Could we keep the questions focused on the role?",
-              "The role reports to the sales director."
+              "Could we push the meeting to three?",
+              "Could we take a short break?"
             ],
-            "historicalEvolution": "From French rôle, the roll of paper an actor's part was written on; the word moved from theater parts to social and professional functions in the 20th century."
+            "historicalEvolution": "Could was the past tense of can (Old English cūðe); its use for polite present requests developed in later English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/kʊd wi kip ðə ˈkwɛstʃənz ˈfoʊkəst ɑn ðə roʊl/",
-          "fastIpa": "/kʊd wi kip ðə ˈkwɛstʃənz ˈfoʊkəst ɑn ðə roʊl/",
-          "carefulSpeakerGuide": "Could we KEEP the QUEStions / FOCUSED on the ROLE?",
+          "slowIpa": "/kʊd wi ˈkip ðə ˈkwɛstʃənz ˈfoʊkəst ɑn ðə ˈroʊl/",
+          "fastIpa": "/kəd wi ˈkip ðə ˈkwɛstʃənz ˈfoʊkəst ɑn ðə ˈroʊl/",
+          "carefulSpeakerGuide": "Could we KEEP the QUES-tions FO-cused / on the ROLE?",
           "fastSpeechFeatures": [
-            "The two content beats — questions, role — frame the request: subject matter in, subject matter out."
+            "\"Could we\": \"could\" weakens to [kəd].",
+            "\"questions\": [ˈkwɛstʃənz], with the /st/ + /j/ realized as [stʃ].",
+            "\"focused on\": the /t/ links into \"on,\" [ˈfoʊkəstɑn]."
           ],
-          "intonationAndChunking": "Could we keep the questions focused on the ROLE ↗? — the rise proposes rather than accuses.",
-          "keyDifference": "Little reduces; redirects are delivered at full diplomatic clarity."
+          "intonationAndChunking": "Could we KEEP the QUEStions FOcused / on the ROLE? ↗ — polite rising question; focus on \"the role.\"",
+          "keyDifference": "Careful speech separates \"focused\" and \"on\"; fluent speech links them as \"fo-kus-tahn\" and weakens \"could.\""
         },
-        "naturalSpeechIpa": "/kʊd wi kip ðə ˈkwɛstʃənz ˈfoʊkəst ɑn ðə roʊl/",
         "grammar": {
-          "structure": "A suggestion question: 'Could we keep' + object 'the questions' + object complement 'focused on the role' in the 'keep + object + adjective/participle' pattern.",
+          "structure": "Yes-no question as a request: \"Could we keep\" + object \"the questions\" + adjective complement \"focused on the role.\"",
           "points": [
             {
-              "label": "'Keep + object + complement' for agenda control",
+              "label": "Keep + object + past participle",
               "excerpt": "keep the questions focused on the role",
-              "explanation": "The same 'keep' pattern as 'keep my family plans private' now governs the conversation itself: the questions are to remain in a state — focused. She uses one grammar for both her boundary and her redirect."
+              "explanation": "\"Keep\" + object + participle means make something remain in that state; \"focused on the role\" describes the questions."
+            },
+            {
+              "label": "Question as an indirect request",
+              "excerpt": "Could we",
+              "explanation": "A question with \"could\" functions as a polite suggestion; a statement like \"Keep the questions on the role\" would sound like an order."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a candidate politely steering an interview back to the job description document on the desk between her and the interviewer, medium shot, soft indoor light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a calm candidate gently tapping a printed job description on the interview table while making steady eye contact with the interviewer; neutral modern office, soft natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kəd wi ˈkip ðə ˈkwɛstʃənz ˈfoʊkəst ɑn ðə ˈroʊl/"
       }
     },
     {
       "id": "14",
       "text": "Can you travel with one day's notice?",
       "speaker": "面试官",
-      "ipa": "/kən jə ˈtrævəl wɪð wʌn deɪz ˈnoʊtɪs/",
+      "ipa": "/kən jə ˈtrævl̩ wɪθ ˈwʌn ˈdeɪz ˈnoʊɾɪs/",
       "image": "rednote/live-lep112/14.webp",
       "sourcePanels": [
         26
@@ -957,63 +1185,71 @@
       "analysis": {
         "translation": "如果只提前一天通知，你能出差吗？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the interviewer accepts her frame and asks the sharpest legitimate version of the availability question: 'one day's notice' is the standard unit phrase for minimal warning, and the question is purely about the job's terms.",
+          "status": "shared",
+          "explanation": "Yes — natural; Americans say \"with one day's notice,\" \"on one day's notice,\" or simply \"on a day's notice,\" all common.",
           "evidence": [
-            "This is the question he should have asked all along — it tests the same concern lawfully.",
-            "The possessive form 'one day's notice' (not 'one days notice') is the fixed written standard."
+            "\"one day's notice\" uses the possessive of time, the idiomatic form (like \"two weeks' notice\").",
+            "\"with\" and \"on\" both work before \"notice\"; \"on short notice\" is the American fixed phrase for the general idea."
           ]
         },
         "terms": [
           {
             "term": "one day's notice",
             "chinese": "提前一天通知",
-            "ipa": "/wʌn deɪz ˈnoʊtɪs/",
-            "originalMeaning": "Warning given only one day ahead. The possessive 'day's' measures the notice by its length — the same pattern as 'two weeks' notice' — and one day is the extreme end of the scale.",
+            "ipa": "/ˈwʌn ˈdeɪz ˈnoʊtɪs/",
+            "originalMeaning": "A warning given only one day before something happens; here the minimum lead time the interviewer is testing.",
             "synonyms": [
+              "a day's notice",
               "24 hours' notice",
-              "a day's warning"
+              "short notice"
             ],
             "antonyms": [
-              "two weeks' notice",
-              "plenty of notice"
+              "plenty of notice",
+              "advance notice"
             ],
             "examples": [
-              "Can you travel with one day's notice?",
-              "They fired him with one day's notice."
+              "They canceled the event with only one day's notice.",
+              "I can usually cover a shift on a day's notice."
             ],
-            "historicalEvolution": "The possessive measure construction — 'a day's work', 'two weeks' notice' — is an old English pattern where the time unit owns the amount; apostrophe placement (day's vs days') marks singular against plural."
+            "historicalEvolution": "The possessive of time (\"a week's pay,\" \"two weeks' notice\") is an old English pattern; \"notice\" for advance warning dates from the 1500s."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/kən ju ˈtrævəl wɪð wʌn deɪz ˈnoʊtɪs/",
-          "fastIpa": "/kən jə ˈtrævəl wɪð wʌn deɪz ˈnoʊtɪs/",
-          "carefulSpeakerGuide": "Can you TRAVel / with one DAY'S NOtice?",
+          "slowIpa": "/kæn ju ˈtrævəl wɪð ˈwʌn ˈdeɪz ˈnoʊtɪs/",
+          "fastIpa": "/kən jə ˈtrævl̩ wɪθ ˈwʌn ˈdeɪz ˈnoʊɾɪs/",
+          "carefulSpeakerGuide": "Can you TRAV-el / with ONE DAY'S NO-tice?",
           "fastSpeechFeatures": [
-            "'You' weakens to /jə/; the measure phrase 'one day's notice' is spoken as one unit."
+            "\"Can you\": [kən jə].",
+            "\"with one\": \"with\" often devoices to [wɪθ] before /w/.",
+            "\"notice\": flap /t/, [ˈnoʊɾɪs]."
           ],
-          "intonationAndChunking": "Can you travel with one day's NOtice ↗? — a real question at last, and it rises like one.",
-          "keyDifference": "Fluent delivery keeps the terms exact — this is now a negotiation about numbers, which is the ground she wanted."
+          "intonationAndChunking": "Can you TRAVel / with ONE DAY'S notice? ↗ — rising yes-no question; focus on \"one day's.\"",
+          "keyDifference": "Careful speech says \"can you\" fully and a true /t/ in \"notice\"; fluent speech says \"kin-yuh\" and \"no-dis.\""
         },
-        "naturalSpeechIpa": "/kən jə ˈtrævəl wɪð wʌn deɪz ˈnoʊtɪs/",
         "grammar": {
-          "structure": "A yes/no question: 'Can you travel' + circumstance phrase 'with one day's notice'.",
+          "structure": "Yes-no question: \"Can you travel\" + prepositional phrase \"with one day's notice.\"",
           "points": [
             {
-              "label": "Possessive time measure",
+              "label": "Possessive of time",
               "excerpt": "one day's notice",
-              "explanation": "The genitive measures duration: the notice is 'of one day' in length. The pattern scales — an hour's notice, a month's notice — and the apostrophe follows the number: one day's, two days'."
+              "explanation": "The possessive 's marks a length of time measuring the noun; plural uses s' (\"two weeks' notice\")."
+            },
+            {
+              "label": "Modal can for ability",
+              "excerpt": "Can you travel",
+              "explanation": "\"Can\" asks whether the candidate is able to do it, a direct test rather than a polite request."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of an interviewer asking a crisp, job-focused question about short-notice travel, candidate considering it, office desk, medium shot, soft indoor light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot of an interviewer raising one finger while asking a pointed question, the candidate pausing thoughtfully; a packed carry-on suitcase is visible by the office door; bright daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kən jə ˈtrævl̩ wɪθ ˈwʌn ˈdeɪz ˈnoʊɾɪs/"
       }
     },
     {
       "id": "15",
       "text": "I can consider urgent trips, but I'd need to confirm my availability.",
       "speaker": "候选人",
-      "ipa": "/aɪ kən kənˈsɪdɚ ˈɜrdʒənt trɪps, bət aɪd nid tə kənˈfɜrm maɪ əˌveɪləˈbɪləti/",
+      "ipa": "/aɪ kən kənˈsɪdər ˈɜrdʒən ˈtrɪps | bəɾ aɪd ˈnid tə kənˈfɜrm mə əˌveɪləˈbɪləɾi/",
       "image": "rednote/live-lep112/15.webp",
       "sourcePanels": [
         27,
@@ -1021,84 +1257,91 @@
       ],
       "focus": "confirm my availability",
       "analysis": {
-        "translation": "紧急出差我可以考虑，但需要先确认自己能否安排出时间。",
+        "translation": "紧急出差我可以考虑，但需要先确认自己有没有时间。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a measured, professional answer: 'I can consider' accepts the category without promising each instance, and 'I'd need to confirm my availability' reserves the per-case check. It gives the employer a workable yes with honest limits — the mature form of the availability discussion.",
+          "status": "shared",
+          "explanation": "Yes — natural and appropriately hedged, though \"I can consider urgent trips\" is slightly stiff; Americans often say \"I'm open to urgent trips\" or \"I can do urgent trips.\"",
           "evidence": [
-            "'Consider' is deliberately weaker than 'accept' — she prices urgency case by case.",
-            "Using his own word 'availability' keeps the whole exchange inside the legitimate frame she built."
+            "\"consider\" with a noun object (\"consider urgent trips\") is grammatical but formal; \"I'm open to\" is more conversational.",
+            "\"I'd need to confirm my availability\" is natural professional hedging that avoids a blanket yes.",
+            "\"but\" balances a willingness with a condition, which suits the negotiation."
           ]
         },
         "terms": [
           {
             "term": "confirm my availability",
-            "chinese": "确认我（届时）是否有空",
+            "chinese": "确认我有没有时间",
             "ipa": "/kənˈfɜrm maɪ əˌveɪləˈbɪləti/",
-            "originalMeaning": "To check and verify that one is actually free. The phrase reserves judgment until the specific date is known — the professional difference between a blanket promise and a reliable one.",
+            "originalMeaning": "Check and then state for certain that you are free at a given time; here the candidate reserves the right to check before committing.",
             "synonyms": [
               "check my schedule",
               "make sure I'm free"
             ],
-            "antonyms": [
-              "promise blindly",
-              "guarantee it now"
-            ],
+            "antonyms": [],
             "examples": [
-              "I can consider urgent trips, but I'd need to confirm my availability.",
-              "Please confirm your availability by Friday."
+              "I'll confirm my availability by Friday.",
+              "Please confirm your availability for the training session."
             ],
-            "historicalEvolution": "'Confirm' is from Latin confirmāre, 'to make firm'; in scheduling it means converting a maybe into a firm yes — exactly the conversion she is declining to do in advance."
+            "historicalEvolution": "Confirm comes from Latin confirmare \"make firm\"; its sense \"verify\" has been in English since Middle English."
           },
           {
             "term": "consider",
-            "chinese": "考虑、斟酌",
-            "ipa": "/kənˈsɪdɚ/",
-            "originalMeaning": "To think over before deciding. As a commitment word it is carefully graded: stronger than 'maybe', weaker than 'accept' — the calibrated middle an experienced professional offers for exceptional demands.",
+            "chinese": "考虑",
+            "ipa": "/kənˈsɪdər/",
+            "originalMeaning": "Think about something as a possibility before deciding; here the candidate leaves the door open to urgent trips.",
             "synonyms": [
+              "be open to",
               "think about",
-              "be open to"
+              "entertain"
             ],
             "antonyms": [
-              "commit to",
-              "refuse outright"
+              "rule out",
+              "reject"
             ],
             "examples": [
-              "I can consider urgent trips.",
-              "We'll consider your proposal."
+              "We're considering a move to Austin next year.",
+              "Would you consider a part-time position?"
             ],
-            "historicalEvolution": "From Latin consīderāre, 'to examine closely' — originally, legend says, 'with the stars' (sīdus); the word has meant deliberate examination ever since."
+            "historicalEvolution": "From Latin considerare, possibly \"observe the stars\" (sidus \"star\"), though that origin is uncertain."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ kən kənˈsɪdɚ ˈɜrdʒənt trɪps, bət aɪd nid tu kənˈfɜrm maɪ əˌveɪləˈbɪləti/",
-          "fastIpa": "/aɪ kən kənˈsɪdɚ ˈɜrdʒənt trɪps, bət aɪd nid tə kənˈfɜrm maɪ əˌveɪləˈbɪləti/",
-          "carefulSpeakerGuide": "I can conSIDer URGENT TRIPS, / but I'd NEED to conFIRM my availaBILity.",
+          "slowIpa": "/aɪ kæn kənˈsɪdər ˈɜrdʒənt ˈtrɪps | bʌt aɪd ˈnid tu kənˈfɜrm maɪ əˌveɪləˈbɪləti/",
+          "fastIpa": "/aɪ kən kənˈsɪdər ˈɜrdʒən ˈtrɪps | bəɾ aɪd ˈnid tə kənˈfɜrm mə əˌveɪləˈbɪləɾi/",
+          "carefulSpeakerGuide": "I can con-SID-er UR-gent TRIPS, / but I'd NEED to con-FIRM my a-vail-a-BIL-i-ty.",
           "fastSpeechFeatures": [
-            "'To' weakens to /tə/; the two graded verbs — consider, confirm — carry the calibration."
+            "\"urgent trips\": the /t/ of \"urgent\" is lost before /tr/, [ˈɜrdʒən ˈtrɪps].",
+            "\"but I'd\": the /t/ flaps before the vowel, [bəɾ aɪd].",
+            "\"need to\": unreleased /d/ and weak [tə].",
+            "\"my\": often [mə] in fast speech."
           ],
-          "intonationAndChunking": "I can consider urgent TRIPS ↗, / but I'd need to confirm my availability ↘ — openness first, condition attached.",
-          "keyDifference": "Fluent delivery keeps both verbs at full value; in negotiation, the verbs are the terms."
+          "intonationAndChunking": "I can conSIDer URgent TRIPS, ↗ / but I'd NEED to conFIRM my availaBILity. ↘ — focus moves from \"urgent trips\" to \"confirm.\"",
+          "keyDifference": "Careful speech keeps \"but\" and \"urgent\" crisp; fluent speech flaps \"but I'd\" into \"buh-dide\" and drops the /t/ in \"urgent.\""
         },
-        "naturalSpeechIpa": "/aɪ kən kənˈsɪdɚ ˈɜrdʒənt trɪps, bət aɪd nid tə kənˈfɜrm maɪ əˌveɪləˈbɪləti/",
         "grammar": {
-          "structure": "Two coordinated clauses: 'I can consider urgent trips' and 'I'd need to confirm my availability', the second with the conditional 'would' of a hypothetical case.",
+          "structure": "Two main clauses joined by \"but\": \"I can consider urgent trips\" + \"I'd need to confirm my availability.\"",
           "points": [
             {
-              "label": "Graded commitment verbs",
-              "excerpt": "can consider urgent trips, but I'd need to confirm",
-              "explanation": "The sentence runs on calibrated modals: 'can consider' (openness) against 'would need to confirm' (condition). English negotiates through exactly these gradations, and the scene's candidate wields them precisely."
+              "label": "Coordination with but",
+              "excerpt": "but I'd need to confirm",
+              "explanation": "\"But\" adds a condition that limits the first clause, signaling partial agreement."
+            },
+            {
+              "label": "Conditional would + need to",
+              "excerpt": "I'd need to",
+              "explanation": "\"Would\" refers to any future case; \"I need to\" would sound like a present requirement."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of a candidate giving a thoughtful, conditional answer in a job interview, one hand raised slightly as she qualifies her yes, office desk, medium shot, soft indoor light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a candidate glancing at a phone calendar on the table while speaking with a measured, open expression; the interviewer listens with a pen in hand; soft office daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ kən kənˈsɪdər ˈɜrdʒən ˈtrɪps | bəɾ aɪd ˈnid tə kənˈfɜrm mə əˌveɪləˈbɪləɾi/"
       }
     },
     {
       "id": "16",
       "text": "Understood.",
       "speaker": "面试官",
-      "ipa": "/ˌʌndɚˈstʊd/",
+      "ipa": "/ˌʌnərˈstʊd/",
       "image": "rednote/live-lep112/16.webp",
       "sourcePanels": [
         30
@@ -1108,121 +1351,140 @@
         "translation": "明白了。",
         "americanEnglish": {
           "status": "shared",
-          "explanation": "Yes — 'Understood' as a standalone turn is the formal acknowledgment: message received, terms registered. From the interviewer it signals he accepts her framing — the boundary and the conditions both stand.",
+          "explanation": "Yes — \"Understood.\" is a common, slightly formal one-word acknowledgment in American workplaces and elsewhere.",
           "evidence": [
-            "It is cooler and more formal than 'Got it' — the register of a man conceding a negotiation point.",
-            "Its brevity closes the availability chapter of the interview."
+            "A single past participle stands in for \"That's understood\" or \"I understand.\"",
+            "It sounds businesslike; \"Got it\" or \"Okay, fair enough\" would be more casual."
           ]
         },
         "terms": [
           {
             "term": "Understood",
-            "chinese": "明白了、收到",
-            "ipa": "/ˌʌndɚˈstʊd/",
-            "originalMeaning": "The acknowledgment that something has been comprehended and accepted as stated. As a complete turn it registers her conditions without endorsing or disputing them — a professional receipt.",
+            "chinese": "明白了",
+            "ipa": "/ˌʌndərˈstʊd/",
+            "originalMeaning": "A brief, slightly formal acknowledgment that you have heard and accepted what was said; here the interviewer concedes the point.",
             "synonyms": [
               "Got it",
               "Noted",
-              "I understand"
+              "Fair enough"
             ],
-            "antonyms": [
-              "What do you mean?",
-              "Not acceptable"
-            ],
+            "antonyms": [],
             "examples": [
-              "'I'd need to confirm my availability.' 'Understood.'",
-              "Understood — let's move on."
+              "\"Please have it done by noon.\" \"Understood.\"",
+              "Understood — I'll let the team know."
             ],
-            "historicalEvolution": "The past participle of 'understand' (Old English understandan, 'to stand among, comprehend') used elliptically: '(It is) understood (by me)' — the clipped form is military and corporate in flavor."
+            "historicalEvolution": "Past participle of understand, from Old English understandan; its use alone as an acknowledgment is a modern clipped form, common in work and military speech."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˌʌndɚˈstʊd/",
-          "fastIpa": "/ˌʌndɚˈstʊd/",
-          "carefulSpeakerGuide": "UnderSTOOD.",
+          "slowIpa": "/ˌʌndərˈstʊd/",
+          "fastIpa": "/ˌʌnərˈstʊd/",
+          "carefulSpeakerGuide": "un-der-STOOD.",
           "fastSpeechFeatures": [
-            "Two syllables with the stress late; a clipped, formal fall."
+            "\"Understood\": the /d/ after /n/ is often lost, [ˌʌnərˈstʊd].",
+            "Final /d/ is unreleased, [stʊd̚]."
           ],
-          "intonationAndChunking": "UnderSTOOD ↘ — registered, closed.",
-          "keyDifference": "Careful and fluent forms are identical; formality is in the choice of the word itself."
+          "intonationAndChunking": "UnderSTOOD. ↘ — one short falling word; the focus is the whole acknowledgment.",
+          "keyDifference": "Careful speech says \"un-der-stood\"; fluent speech blurs the first /d/ into \"un-er-stood.\""
         },
-        "naturalSpeechIpa": "/ˌʌndɚˈstʊd/",
         "grammar": {
-          "structure": "An elliptical statement: '(It is) understood', the passive participle standing as the whole turn.",
+          "structure": "A one-word reply: past participle \"Understood\" standing for an elliptical clause.",
           "points": [
             {
-              "label": "Elliptical passive acknowledgment",
+              "label": "Ellipsis",
               "excerpt": "Understood",
-              "explanation": "The full form 'It is understood' hides the acknowledger in a passive — which is the point: the terms are registered as facts of the meeting, not as his personal concession."
+              "explanation": "The subject and verb (\"That's\") are dropped, leaving only the participle as a crisp acknowledgment."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of an interviewer giving a short formal nod of acknowledgment, making a note on his pad, office desk, medium shot, soft indoor light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot of an interviewer giving a small, conceding nod and setting down his pen, while the candidate sits upright and calm; modern office, even daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌʌnərˈstʊd/"
       }
     },
     {
       "id": "17",
       "text": "Let's discuss your sales experience.",
       "speaker": "面试官",
-      "ipa": "/lɛts dɪˈskʌs jɚ seɪlz ɪkˈspɪriəns/",
+      "ipa": "/ˈlɛts dəˈskʌʃ jər ˈseɪlz ɪkˈspɪriəns/",
       "image": "rednote/live-lep112/17.webp",
       "sourcePanels": [
         32
       ],
       "focus": "sales experience",
       "analysis": {
-        "translation": "那我们来聊聊你的销售工作经历。",
+        "translation": "我们来聊聊你的销售经验吧。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the interview returns to legitimate ground: 'Let's discuss your sales experience' is the standard American transition to a candidate's qualifications. The scene ends where it should have stayed — on the work itself.",
+          "status": "shared",
+          "explanation": "Yes — \"Let's discuss your sales experience\" is natural, standard interview wording; \"Let's talk about\" would be slightly more casual.",
           "evidence": [
-            "'Let's discuss' is the collaborative agenda-setter both parties can accept.",
-            "The topic — her experience — is the evidence of commitment he actually needed."
+            "\"Let's discuss\" is a common professional transition to a new topic.",
+            "\"sales experience\" is the standard noun-noun compound for experience working in sales."
           ]
         },
         "terms": [
           {
             "term": "sales experience",
-            "chinese": "销售工作经历",
-            "ipa": "/seɪlz ɪkˈspɪriəns/",
-            "originalMeaning": "A candidate's track record in selling roles. As an interview topic it is the lawful heart of hiring: what you have done is the evidence for what you will do — including staying committed.",
+            "chinese": "销售经验",
+            "ipa": "/ˈseɪlz ɪkˈspɪriəns/",
+            "originalMeaning": "Practical background working in selling; here the job-relevant topic the interview returns to.",
             "synonyms": [
-              "work experience",
-              "track record"
+              "sales background",
+              "sales track record"
             ],
-            "antonyms": [
-              "family plans",
-              "personal life"
-            ],
+            "antonyms": [],
             "examples": [
-              "Let's discuss your sales experience.",
-              "She has ten years of sales experience."
+              "The job requires at least three years of sales experience.",
+              "Her sales experience made her a natural at fundraising."
             ],
-            "historicalEvolution": "A noun-noun compound of the resume dialect: field ('sales') plus credential ('experience', from Latin experīrī, 'to try, test' — experience is what trials have taught)."
+            "historicalEvolution": "Experience comes from Latin experientia \"trial, proof\"; the sense \"knowledge gained by doing a job\" is long established."
+          },
+          {
+            "term": "Let's discuss",
+            "chinese": "我们来谈谈",
+            "ipa": "/ˈlɛts dɪˈskʌs/",
+            "originalMeaning": "A polite way to propose a topic for both speakers; here it moves the interview to a new subject.",
+            "synonyms": [
+              "Let's talk about",
+              "Let's go over",
+              "Let's move on to"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Let's discuss this after lunch.",
+              "Let's discuss the timeline before we set a budget."
+            ],
+            "historicalEvolution": "\"Let's\" is a contraction of \"let us,\" used for suggestions since early modern English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/lɛts dɪˈskʌs jɔr seɪlz ɪkˈspɪriəns/",
-          "fastIpa": "/lɛts dɪˈskʌs jɚ seɪlz ɪkˈspɪriəns/",
-          "carefulSpeakerGuide": "Let's disCUSS / your SALES exPERience.",
+          "slowIpa": "/ˈlɛts dɪˈskʌs jʊr ˈseɪlz ɪkˈspɪriəns/",
+          "fastIpa": "/ˈlɛts dəˈskʌʃ jər ˈseɪlz ɪkˈspɪriəns/",
+          "carefulSpeakerGuide": "Let's dis-CUSS your SALES ex-PER-i-ence.",
           "fastSpeechFeatures": [
-            "'Your' weakens to /jɚ/; the topic phrase lands in full."
+            "\"discuss your\": /s/ + /j/ assimilate to [ʃ], \"dis-cush-yer.\"",
+            "\"your\": weak [jər].",
+            "\"experience\": American [ɪkˈspɪriəns] with a clear /r/."
           ],
-          "intonationAndChunking": "Let's discuss your sales exPERience ↘ — the interview back on the rails.",
-          "keyDifference": "Fluent delivery keeps the transition brisk; the relief is in moving on."
+          "intonationAndChunking": "Let's disCUSS / your SALES experience. ↘ — falling statement; focus on \"sales.\"",
+          "keyDifference": "Careful speech keeps \"discuss your\" separate; fluent speech merges it into \"discush-er.\""
         },
-        "naturalSpeechIpa": "/lɛts dɪˈskʌs jɚ seɪlz ɪkˈspɪriəns/",
         "grammar": {
-          "structure": "A suggestion imperative: 'Let's discuss' + object 'your sales experience'.",
+          "structure": "Let's-imperative: \"Let's discuss\" + object \"your sales experience.\"",
           "points": [
             {
-              "label": "'Let's' as an agenda reset",
-              "excerpt": "Let's discuss your sales experience",
-              "explanation": "The inclusive imperative proposes the next topic as a joint move — after the boundary dispute, it lets both parties step onto safe ground without either apologizing for the detour."
+              "label": "Let's imperative",
+              "excerpt": "Let's discuss",
+              "explanation": "\"Let's\" + bare verb makes an inclusive suggestion, softer than a direct command."
+            },
+            {
+              "label": "Transitive discuss",
+              "excerpt": "discuss your sales experience",
+              "explanation": "\"Discuss\" takes a direct object; \"discuss about\" is a common learner error."
             }
           ]
         },
-        "imagePrompt": "Photorealistic 16:9 photograph of an interviewer turning a page of a resume and opening a new topic while the candidate sits ready to describe her experience, office desk, medium shot, soft indoor light, no visible text, no logos, no watermark."
+        "imagePrompt": "Photorealistic 16:9 medium shot of an interviewer opening a résumé folder and smiling, gesturing invitingly toward the candidate, who relaxes and leans in; modern office, warm daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈlɛts dəˈskʌʃ jər ˈseɪlz ɪkˈspɪriəns/"
       }
     }
   ]

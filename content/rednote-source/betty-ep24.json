@@ -13,7 +13,7 @@
       "id": "01",
       "text": "Three, two, one.",
       "speaker": "Betty",
-      "ipa": "/θri tu wʌn/",
+      "ipa": "/ˈθri ˈtu ˈwʌn/",
       "image": "rednote/betty-ep24/01.webp",
       "sourcePanels": [
         1
@@ -22,207 +22,194 @@
       "analysis": {
         "translation": "三、二、一。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the descending countdown “three, two, one” is the universal American launch formula, here aimed at the second a flash sale opens. The caption packs the countdown, the clicking command, and her reaction into one caption state; they are three separate utterances and are split into three cards.",
+          "status": "shared",
+          "explanation": "Yes — a plain spoken countdown, natural in every variety of English for timing a launch, a sale or a race start.",
           "evidence": [
-            "Descending counts in American English conventionally run three-two-one before a start signal (launches, races, sales).",
-            "Each number is delivered as its own beat — the rhythm is the meaning."
+            "Counting down from \"Three\" to \"one\" is the universal English convention for a timed start.",
+            "The numbers alone, with no \"go\" or \"now\", are enough when the action that follows is obvious."
           ]
         },
         "terms": [
           {
             "term": "three, two, one",
-            "chinese": "三、二、一（倒计时）",
-            "ipa": "/θri tu wʌn/",
-            "originalMeaning": "A descending countdown formula that synchronizes an action to a deadline; the final one is the trigger moment — here, the instant the half-price sale opens.",
+            "chinese": "倒数三、二、一",
+            "ipa": "/ˈθri ˈtu ˈwʌn/",
+            "originalMeaning": "A countdown used to mark the exact moment something starts, often followed by \"go\"; here it times the second a flash sale opens.",
             "synonyms": [
               "countdown",
-              "ready, set, go (the race variant)"
+              "on three",
+              "ready, set, go"
             ],
-            "antonyms": [
-              "counting up",
-              "one, two, three"
-            ],
+            "antonyms": [],
             "examples": [
-              "The host counted three, two, one, and the doors opened.",
-              "Tickets drop at midnight — three, two, one, refresh!"
+              "Okay, everybody say cheese on the count of three, two, one.",
+              "Three, two, one, happy New Year!"
             ],
-            "historicalEvolution": "Countdown as a practice was popularized by rocket launches in the 1950s–60s (itself borrowed from a 1929 German film); three-two-one is now the default short form for any timed start."
+            "historicalEvolution": "Spoken countdowns became widespread in the 20th century, popularized by rocket launches and New Year's Eve broadcasts."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/θriː tuː wʌn/",
-          "fastIpa": "/θri tu wʌn/",
+          "slowIpa": "/ˈθri | ˈtu | ˈwʌn/",
+          "fastIpa": "/ˈθri ˈtu ˈwʌn/",
           "carefulSpeakerGuide": "THREE / TWO / ONE",
           "fastSpeechFeatures": [
-            "Each number shortens slightly in the fluent run, but the even beat between them is preserved — timing is the content."
+            "\"Three\": the cluster /θr/ is kept; the tongue moves from the teeth straight into an American /r/ with no vowel between.",
+            "\"two, one\": each number keeps full stress, so no vowel is reduced even at speed."
           ],
-          "intonationAndChunking": "THREE ↘ TWO ↘ ONE ↘ — three equal falling beats, the last one the trigger.",
-          "keyDifference": "Careful delivery spaces the numbers evenly; fluent delivery keeps the same metronome feel, just faster."
+          "intonationAndChunking": "THREE → / TWO → / ONE ↘ — each number is its own beat, with level pitch building tension until the final fall on \"one\".",
+          "keyDifference": "Careful delivery leaves a full pause between numbers; in the excited version the pauses shrink and pitch rises slightly, but every number stays fully stressed."
         },
-        "naturalSpeechIpa": "/θri tu wʌn/",
         "grammar": {
-          "structure": "A verbless countdown formula: three cardinal numbers in descending sequence functioning as a complete utterance.",
+          "structure": "A verbless countdown: three numerals in an asyndetic list, with no clause.",
           "points": [
             {
-              "label": "Countdown formula",
+              "label": "Asyndetic list",
               "excerpt": "Three, two, one",
-              "explanation": "The numbers are not counting objects — they are a timing signal. Descending order builds anticipation toward a zero point, and the utterance is complete without any verb because the shared convention supplies the meaning."
+              "explanation": "The numerals are joined by commas alone, without \"and\", because a countdown is a fixed sequence; adding \"and\" would break the rhythm and sound like a math list."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, dim late-night indoor light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a young woman with dark under-eye circles sitting up in bed at night, staring at her phone with both thumbs poised, counting down to a sale."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up over the shoulder of a young Chinese woman in pajamas sitting up in bed at night, phone held in both hands, thumb hovering over the screen, face tense and lit by the phone's glow, dark bedroom behind her, shallow depth of field; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/ˈθri ˈtu ˈwʌn/"
       }
     },
     {
       "id": "02",
       "text": "Hit pay! Hit pay!",
       "speaker": "Betty",
-      "ipa": "/hɪt peɪ hɪt peɪ/",
+      "ipa": "/ˈhɪʔ ˈpeɪ ˈhɪʔ ˈpeɪ/",
       "image": "rednote/betty-ep24/02.webp",
       "sourcePanels": [
         1
       ],
       "focus": "Hit pay",
       "analysis": {
-        "translation": "点支付！点支付！",
+        "translation": "快点支付！快点支付！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — hit for tapping or clicking a button is standard American tech speech (hit send, hit refresh), and hit pay is the natural self-command at a checkout screen. The caption's periods become exclamation points here because the delivery is shouted urgency, not narration.",
+          "status": "shared",
+          "explanation": "Yes — natural casual English; \"hit\" for pressing a button or key is everyday usage, especially in American tech talk (\"hit send\", \"hit enter\").",
           "evidence": [
-            "“Hit + button name” is the everyday American instruction for pressing on-screen controls.",
-            "Repeating the imperative doubles the urgency — the same repetition device as wait, wait earlier in this series."
+            "\"Hit\" in the sense of press or tap a button is the normal informal verb, more natural here than \"press\" or \"click\".",
+            "\"pay\" names the on-screen button, the way speakers say \"hit send\" or \"hit play\".",
+            "Repeating the imperative is a normal way to sound urgent in speech."
           ]
         },
         "terms": [
           {
-            "term": "hit",
-            "chinese": "点；按（按钮）",
-            "ipa": "/hɪt/",
-            "originalMeaning": "In interface language, hit means to tap, click, or press a control; the violence of the original verb survives only as speed and decisiveness.",
+            "term": "hit (a button)",
+            "chinese": "按；点",
+            "ipa": "/ˈhɪt ə ˈbʌtn̩/",
+            "originalMeaning": "To press or tap a button, key or on-screen control, usually quickly; here she urges herself to tap the Pay button the instant the sale opens. Literally, to strike.",
             "synonyms": [
-              "tap",
               "press",
+              "tap",
               "click"
             ],
             "antonyms": [
-              "miss",
-              "skip"
+              "let go of",
+              "release"
             ],
             "examples": [
-              "Hit send before the deadline.",
-              "Just hit refresh if the page freezes."
+              "Don't forget to hit save before you close the document.",
+              "I accidentally hit reply all on that email."
             ],
-            "historicalEvolution": "Old English hittan meant 'to come upon, strike'; the computing sense (hit enter, hit a website) spread from 1980s user manuals into universal speech."
-          },
-          {
-            "term": "pay",
-            "chinese": "支付（按钮）",
-            "ipa": "/peɪ/",
-            "originalMeaning": "As a button label, Pay is the verb in its bare form naming the checkout action; hit pay = tap the Pay button to complete the purchase.",
-            "synonyms": [
-              "check out",
-              "buy now"
-            ],
-            "antonyms": [],
-            "examples": [
-              "The app froze right when I hit pay.",
-              "Double-check the total before you hit pay."
-            ],
-            "historicalEvolution": "Pay is from Latin pacare, 'to pacify' a creditor; its button-label use is 21st-century interface English."
+            "historicalEvolution": "\"Hit\" (strike) dates to late Old English; the extension to pressing keys and buttons spread with typewriters, jukeboxes and later computers in the 20th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/hɪt peɪ hɪt peɪ/",
-          "fastIpa": "/hɪt peɪ hɪt peɪ/",
-          "carefulSpeakerGuide": "HIT PAY / HIT PAY",
+          "slowIpa": "/ˈhɪt ˈpeɪ | ˈhɪt ˈpeɪ/",
+          "fastIpa": "/ˈhɪʔ ˈpeɪ ˈhɪʔ ˈpeɪ/",
+          "carefulSpeakerGuide": "HIT PAY! / HIT PAY!",
           "fastSpeechFeatures": [
-            "No reduction: two identical two-beat bursts, each ending in the diphthong of pay."
+            "\"Hit pay\": the /t/ before /p/ becomes a glottal stop [ʔ], so it sounds like \"hi' pay\".",
+            "\"pay\": the /p/ is strongly aspirated [pʰ] because it starts a stressed syllable."
           ],
-          "intonationAndChunking": "HIT PAY ↗ HIT PAY ↗ — rising, frantic repetition; she is urging her own thumbs.",
-          "keyDifference": "Careful and fluent delivery coincide — the utterance is already nothing but stressed syllables."
+          "intonationAndChunking": "HIT PAY ↘ / HIT PAY ↘ — two identical urgent commands, each with a sharp fall; the focus is on \"pay\", the button.",
+          "keyDifference": "Carefully, the /t/ in \"hit\" may be released; in urgent fluent speech it becomes a glottal stop and the two commands run together almost without a pause."
         },
-        "naturalSpeechIpa": "/hɪt peɪ hɪt peɪ/",
         "grammar": {
-          "structure": "A repeated bare imperative: verb hit + object pay (the button), with the subject (you = herself) unexpressed, uttered twice.",
+          "structure": "Two identical imperative clauses: verb \"Hit\" + object \"pay\" (the button's label), repeated for urgency.",
           "points": [
             {
-              "label": "Repeated self-directed imperative",
-              "excerpt": "Hit pay! Hit pay!",
-              "explanation": "Imperatives addressed to oneself are how speakers drive their own actions under time pressure. The repetition is not new information — it is a second attempt and a rhythm for the thumbs, which is why it stands as its own sentence."
+              "label": "Imperative",
+              "excerpt": "Hit pay!",
+              "explanation": "The bare verb with no subject gives a command; she is talking to herself, which is common in moments of stress. \"Pay\" works as a noun naming the button, not as a verb."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, dim late-night indoor light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a close-up of a young woman's thumbs jabbing frantically at a smartphone checkout screen in a dark bedroom, her exhausted face lit by the screen."
+        "imagePrompt": "Photorealistic 16:9 photo, tight close-up of a young woman's thumb jabbing a smartphone screen in a dark bedroom at night, her anxious face blurred behind the phone, cool blue screen light on her fingers; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/ˈhɪʔ ˈpeɪ ˈhɪʔ ˈpeɪ/"
       }
     },
     {
       "id": "03",
       "text": "What?",
       "speaker": "Betty",
-      "ipa": "/wʌt/",
+      "ipa": "/ˈwʌʔ/",
       "image": "rednote/betty-ep24/03.webp",
       "sourcePanels": [
         1
       ],
       "focus": "What",
       "analysis": {
-        "translation": "什么？！",
+        "translation": "啥？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a lone, sharp “What?” is the standard American reaction to an unbelievable screen event; it asks for no answer and expects none.",
+          "status": "shared",
+          "explanation": "Yes — a bare \"What?\" is the natural reaction of shock or disbelief in all varieties of English.",
           "evidence": [
-            "Standalone What? as a disbelief interjection is universal in American speech.",
-            "Its placement — immediately after the confident countdown and clicking — is the classic setup-punchline rhythm of these episodes."
+            "\"What?\" alone, with rising-falling pitch, signals surprise rather than a request to repeat.",
+            "No fuller question is needed because the shocking event is right in front of the speaker."
           ]
         },
         "terms": [
           {
-            "term": "what",
-            "chinese": "什么？！（不敢相信）",
-            "ipa": "/wʌt/",
-            "originalMeaning": "As a one-word utterance, what? expresses shocked disbelief rather than requesting information; the rising-falling intonation does the work the words don't.",
+            "term": "What?",
+            "chinese": "什么？！啥？",
+            "ipa": "/ˈwʌt/",
+            "originalMeaning": "An exclamation of surprise, disbelief or alarm at something unexpected, not a real question; here it is her reaction to the screen suddenly failing.",
             "synonyms": [
-              "excuse me?",
-              "come again?"
+              "Huh?",
+              "Wait, what?",
+              "Seriously?"
             ],
             "antonyms": [],
             "examples": [
-              "The total doubled at checkout — what?",
-              "What? The flight's cancelled?"
+              "What? The concert got canceled?",
+              "Wait, what? You already moved out?"
             ],
-            "historicalEvolution": "Old English hwæt was both the question word and an attention-getting interjection ('lo!'); the disbelief use is the interjection's modern heir."
+            "historicalEvolution": "\"What\" goes back to Old English hwæt, which was itself used as an attention-getting exclamation; the modern surprised \"What?\" is a long-standing spoken use."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wʌt/",
-          "fastIpa": "/wʌt/",
-          "carefulSpeakerGuide": "WHAT",
+          "slowIpa": "/ˈwʌt/",
+          "fastIpa": "/ˈwʌʔ/",
+          "carefulSpeakerGuide": "WHAT?",
           "fastSpeechFeatures": [
-            "A single syllable with a glottal catch; there is nothing to reduce."
+            "\"What\": the final /t/ is usually unreleased or a glottal stop [ʔ] at the end of the exclamation.",
+            "\"What\": most Americans pronounce the start as plain /w/, not /hw/."
           ],
-          "intonationAndChunking": "WHAT ↗↘ — a sharp rise-fall: the sound of a plan collapsing.",
-          "keyDifference": "One word, one delivery: careful and fluent forms are identical."
+          "intonationAndChunking": "WHAT ↗↘ — a single word with a rise-fall or sharp rise showing shock; the whole word is the focus.",
+          "keyDifference": "Carefully, the final /t/ is released; in a startled reaction it is cut off with a glottal stop and the vowel is often stretched."
         },
-        "naturalSpeechIpa": "/wʌt/",
         "grammar": {
-          "structure": "A one-word interrogative utterance with the entire clause ellipted — the full form would be What happened? or What is this?, supplied by the screen in front of her.",
+          "structure": "A one-word exclamatory question: the interrogative pronoun \"What\" standing alone.",
           "points": [
             {
-              "label": "Elliptical interrogative",
+              "label": "Elliptical question",
               "excerpt": "What?",
-              "explanation": "Question words can stand alone when the situation supplies the missing clause. The punctuation and intonation, not any verb, mark it as a complete speech act."
+              "explanation": "A full question such as \"What just happened?\" is reduced to its question word; with this intonation it expresses disbelief rather than asking for information."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, dim late-night indoor light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a young woman in a dark bedroom staring at her phone in open-mouthed disbelief, a tear of exhaustion on her cheek."
+        "imagePrompt": "Photorealistic 16:9 photo, medium close-up of a young woman in pajamas sitting in bed at night, staring at her phone in shock with her mouth open and eyebrows raised, phone light on her face, dim bedroom; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/ˈwʌʔ/"
       }
     },
     {
       "id": "04",
       "text": "Network error.",
       "speaker": "Betty",
-      "ipa": "/ˈnɛtwɜrk ˈɛrər/",
+      "ipa": "/ˈnɛʔwɝk ˈɛrɚ/",
       "image": "rednote/betty-ep24/04.webp",
       "sourcePanels": [
         2
@@ -231,144 +218,155 @@
       "analysis": {
         "translation": "网络错误。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — network error is the standard label American apps show when a connection fails, and reading the error message aloud in despair is a natural reaction beat.",
+          "status": "shared",
+          "explanation": "Yes — she reads out a standard error message; \"network error\" is the normal wording on apps and websites everywhere.",
           "evidence": [
-            "Network error is the generic, platform-neutral wording (apps also use 'connection error' and 'no internet connection').",
-            "As an utterance it is a quoted label, not a constructed sentence — she is reading the screen."
+            "\"Network error\" is the stock label software uses, so reading it aloud is natural.",
+            "A bare noun phrase is how people quote a message on a screen."
           ]
         },
         "terms": [
           {
             "term": "network error",
             "chinese": "网络错误",
-            "ipa": "/ˈnɛtwɜrk ˈɛrər/",
-            "originalMeaning": "A failure of the data connection between a device and a service; the phrase names the category of problem without assigning blame to the phone, the router, or the server.",
+            "ipa": "/ˈnɛtˌwɝk ˌɛrɚ/",
+            "originalMeaning": "A failure in the connection between a device and a server, shown as a message when a request can't go through; here it is the message that blocks her payment.",
             "synonyms": [
               "connection error",
-              "no internet connection"
+              "connection failed",
+              "no connection"
             ],
             "antonyms": [
               "connected",
-              "back online"
+              "success"
             ],
             "examples": [
-              "The app just says network error.",
-              "A network error ate my whole form submission."
+              "I kept getting a network error, so I restarted the router.",
+              "The app showed a network error right as I tried to check in for my flight."
             ],
-            "historicalEvolution": "Network is a 16th-century word for net-like structures, adopted for broadcasting and then computing; error messages standardized phrases like this one in the software era."
+            "historicalEvolution": "\"Network\" in the computing sense dates from the mid-20th century; \"network error\" became a common message with home internet and mobile apps."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈnɛtwɜrk ˈɛrər/",
-          "fastIpa": "/ˈnɛtwɜrk ˈɛrər/",
+          "slowIpa": "/ˈnɛtˌwɝk ˈɛrɚ/",
+          "fastIpa": "/ˈnɛʔwɝk ˈɛrɚ/",
           "carefulSpeakerGuide": "NET-work ER-ror",
           "fastSpeechFeatures": [
-            "Both words keep their dictionary stresses; the fluent version is simply faster and more despairing."
+            "\"Network\": the /t/ before /w/ becomes a glottal stop [ʔ], giving \"ne'work\".",
+            "\"error\": two r-colored sounds, /ˈɛrɚ/, with no vowel like British \"err-uh\"."
           ],
-          "intonationAndChunking": "NETwork ERror ↘ — read off the screen with a falling, hopeless tone.",
-          "keyDifference": "Careful and fluent delivery differ only in speed; the phrase is a label, and labels are pronounced as units."
+          "intonationAndChunking": "NETwork ERror ↘ — one chunk, read flatly with a fall; the focus is on \"error\".",
+          "keyDifference": "Careful reading releases the /t/ in \"network\"; fluent speech glottalizes it and links straight into \"error\"."
         },
-        "naturalSpeechIpa": "/ˈnɛtwɜrk ˈɛrər/",
         "grammar": {
-          "structure": "A noun-phrase label standing as an utterance: modifier network + head noun error, quoted from the phone's screen.",
+          "structure": "A noun phrase used as a whole utterance: the noun modifier \"Network\" + head noun \"error\".",
           "points": [
             {
-              "label": "Quoted label as utterance",
+              "label": "Noun + noun compound",
               "excerpt": "Network error",
-              "explanation": "Error messages function in speech as quotations: the speaker reproduces the label verbatim, and the situation supplies the clause (the screen says…). No verb is needed because the phrase's job is identification, not narration."
+              "explanation": "The first noun classifies the second (an error of the network); English uses this instead of \"error of the network\", and stresses the first noun."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, dim late-night indoor light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a young woman in a dark bedroom screaming in frustration at a smartphone held in both hands, on the verge of tears."
+        "imagePrompt": "Photorealistic 16:9 photo, over-the-shoulder shot of a young woman in a dark bedroom holding a phone whose screen shows a blank gray warning box with a spinning wheel, her shoulders slumped in frustration, soft screen glow; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/ˈnɛʔwɝk ˈɛrɚ/"
       }
     },
     {
       "id": "05",
       "text": "Don't do this to me right now.",
       "speaker": "Betty",
-      "ipa": "/doʊnt du ðɪs tə mi raɪt naʊ/",
+      "ipa": "/ˈdoʊn ˈdu ðɪs tə mi ˌraɪʔ ˈnaʊ/",
       "image": "rednote/betty-ep24/05.webp",
       "sourcePanels": [
         3
       ],
       "focus": "Don't do this to me",
       "analysis": {
-        "translation": "别在这种时候这样对我。",
+        "translation": "别在这个节骨眼上给我掉链子啊。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — pleading with a misbehaving device as if it were a person is a universal American habit, and “Don't do this to me” is its standard wording; right now sharpens the timing complaint.",
+          "status": "shared",
+          "explanation": "Yes — natural, emotional casual English; speaking to a failing device or situation with \"Don't do this to me\" is very common in American speech.",
           "evidence": [
-            "Personifying technology in a crisis (“don't do this to me”, “come on, work with me”) is routine American speech.",
-            "Right now at the end protests the timing, not the event — the pattern Americans use when the worst moment is chosen."
+            "\"Don't do this to me\" is a set plea addressed to a person, a machine or fate when things are going wrong.",
+            "\"right now\" adds the sense of \"at this worst possible moment\"."
           ]
         },
         "terms": [
           {
             "term": "don't do this to me",
-            "chinese": "别这样对我",
-            "ipa": "/doʊnt du ðɪs tə mi/",
-            "originalMeaning": "A plea formula addressed to people, luck, or machines: it treats the failure as a personal betrayal happening at the worst possible time.",
+            "chinese": "别这样对我；别坑我",
+            "ipa": "/ˈdoʊnt ˈdu ðɪs tə mi/",
+            "originalMeaning": "An exasperated plea that something not let you down or make things worse, often said to an object, a machine or bad luck; here she begs the app not to fail.",
             "synonyms": [
-              "don't do me like this",
-              "why are you doing this to me"
+              "come on",
+              "please don't fail me now",
+              "not now"
             ],
             "antonyms": [],
             "examples": [
-              "Car, don't do this to me — not on the highway.",
-              "Don't do this to me, printer, the deadline is in ten minutes."
+              "Come on, car, don't do this to me, not in the middle of the highway.",
+              "Don't do this to me, printer, the presentation is in ten minutes."
             ],
-            "historicalEvolution": "The formula's modern popularity owes much to film and TV melodrama, where it is the betrayed character's signature line; everyday use borrows that drama for comic effect."
+            "historicalEvolution": "A natural extension of \"do something to someone\" (harm them); its use as a plea to machines and fate is a modern colloquial habit of uncertain first date."
           },
           {
             "term": "right now",
-            "chinese": "偏偏现在；就在这节骨眼上",
-            "ipa": "/raɪt naʊ/",
-            "originalMeaning": "Immediately, at this very moment; in complaints it protests timing — of all moments, this one. Right intensifies now from 'soon' to 'this second'.",
+            "chinese": "此刻；偏偏现在",
+            "ipa": "/ˌraɪt ˈnaʊ/",
+            "originalMeaning": "At this exact moment; here it stresses that the failure comes at the worst possible time.",
             "synonyms": [
-              "at this moment",
-              "of all times"
+              "at the moment",
+              "now of all times",
+              "this second"
             ],
             "antonyms": [
               "later",
-              "eventually"
+              "some other time"
             ],
             "examples": [
-              "I can't deal with this right now.",
-              "Why is it updating right now?"
+              "I can't talk right now, I'm driving.",
+              "Please don't start that argument right now."
             ],
-            "historicalEvolution": "Right as an intensifier of time words (right now, right then) is Middle English; the exasperated timing use is its standard modern discourse job."
+            "historicalEvolution": "\"Right\" as an intensifier meaning \"exactly\" is old (\"right here\"); \"right now\" became common in American English from the 19th century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/doʊnt duː ðɪs tuː miː raɪt naʊ/",
-          "fastIpa": "/doʊnt du ðɪs tə mi raɪt naʊ/",
-          "carefulSpeakerGuide": "DON'T DO this to me / RIGHT NOW",
+          "slowIpa": "/ˈdoʊnt ˈdu ˈðɪs tu ˈmi | ˈraɪt ˈnaʊ/",
+          "fastIpa": "/ˈdoʊn ˈdu ðɪs tə mi ˌraɪʔ ˈnaʊ/",
+          "carefulSpeakerGuide": "DON'T DO THIS to me / RIGHT NOW",
           "fastSpeechFeatures": [
-            "To reduces to /tə/ before me in the fluent run; don't and right now keep full weight."
+            "\"Don't do\": the /t/ of \"don't\" drops between /n/ and /d/, so it sounds like \"don' do\".",
+            "\"to me\": \"to\" weakens to /tə/.",
+            "\"right now\": the /t/ before /n/ becomes a glottal stop [ʔ]."
           ],
-          "intonationAndChunking": "DON'T do this to ME / right NOW ↘ — a plea that falls on now: the timing is the betrayal.",
-          "keyDifference": "Careful speech gives to me both full vowels; fluent speech compresses them into /tə mi/ and spends everything on the final right now."
+          "intonationAndChunking": "DON'T DO THIS to me ↘ / right NOW ↘ — two chunks; strong stress on \"don't\" and \"this\", then a second fall on \"now\".",
+          "keyDifference": "Carefully, every /t/ is pronounced and \"to\" is full; fluently, \"don't\" loses its /t/, \"to\" becomes /tə/, and \"right\" ends in a glottal stop."
         },
-        "naturalSpeechIpa": "/doʊnt du ðɪs tə mi raɪt naʊ/",
         "grammar": {
-          "structure": "One negative imperative clause: Don't + verb do + object this + prepositional phrase to me + time phrase right now, addressed to the phone/network as if it were an agent.",
+          "structure": "A negative imperative: \"Don't\" + verb \"do\" + object \"this\" + prepositional phrase \"to me\", followed by the time adverbial \"right now\".",
           "points": [
             {
-              "label": "Negative imperative with to-phrase",
+              "label": "Negative imperative",
               "excerpt": "Don't do this to me",
-              "explanation": "Do this to someone frames an event as something inflicted on a victim — compare do this for me (a favor). The to is what makes it a plea rather than a neutral report: the network error is being done to her."
+              "explanation": "\"Don't\" + bare verb forbids an action; addressing an app this way treats it as if it had intentions, a common emotional figure of speech."
+            },
+            {
+              "label": "Do something to someone",
+              "excerpt": "do this to me",
+              "explanation": "\"Do X to someone\" means affect them, usually badly; \"to\" marks the person harmed, unlike \"do this for me\", which would mean a favor."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, dim late-night indoor light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a close-up of a smartphone showing a no-connection screen, held in trembling hands in a dark bedroom, the glow lighting a despairing face behind it."
+        "imagePrompt": "Photorealistic 16:9 photo, close-up of a young woman in a dark bedroom clutching her phone with both hands and pleading at it, eyes squeezed half shut, desperate expression, cool phone light on her face; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/ˈdoʊn ˈdu ðɪs tə mi ˌraɪʔ ˈnaʊ/"
       }
     },
     {
       "id": "06",
       "text": "Sold out.",
       "speaker": "Betty",
-      "ipa": "/soʊld aʊt/",
+      "ipa": "/ˌsoʊl ˈdaʊʔ/",
       "image": "rednote/betty-ep24/06.webp",
       "sourcePanels": [
         5
@@ -377,63 +375,65 @@
       "analysis": {
         "translation": "卖光了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — sold out is the standard American stock-out label, and as a one-beat utterance it carries the whole defeat. The caption joins it to the next sentence in one state; the two are separate sentences and are split here.",
+          "status": "shared",
+          "explanation": "Yes — \"Sold out\" is the standard wording in all varieties of English for something with no stock left.",
           "evidence": [
-            "Sold out is the fixed retail formula in the US, for products, tickets, and events alike.",
-            "Read aloud flatly, it functions as a verdict on the whole night's effort."
+            "\"Sold out\" is the normal label on shops, ticket sites and apps.",
+            "Dropping \"It's\" is natural when reading a status from a screen."
           ]
         },
         "terms": [
           {
             "term": "sold out",
             "chinese": "售罄；卖光了",
-            "ipa": "/soʊld aʊt/",
-            "originalMeaning": "Completely sold, with none left to buy; out marks the stock as exhausted. It applies to single items, whole stores, and entire concert tours.",
+            "ipa": "/ˌsoʊld ˈaʊt/",
+            "originalMeaning": "Having no more items or tickets left to sell; here the sale item is gone before her payment went through.",
             "synonyms": [
               "out of stock",
-              "gone"
+              "all gone",
+              "unavailable"
             ],
             "antonyms": [
               "in stock",
               "available"
             ],
             "examples": [
-              "The concert sold out in four minutes.",
-              "Sorry, that size is sold out."
+              "The concert sold out in under ten minutes.",
+              "Sorry, the blueberry muffins are sold out for today."
             ],
-            "historicalEvolution": "Out as an exhaustion particle (run out, sold out, out of milk) is a Germanic pattern; sold out as a retail sign is attested from the 19th century."
+            "historicalEvolution": "\"Sell out\" meaning to sell the whole stock is recorded from the 18th century; the adjectival \"sold out\" is a standard retail and ticketing label."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/soʊld aʊt/",
-          "fastIpa": "/soʊld aʊt/",
+          "slowIpa": "/ˈsoʊld ˈaʊt/",
+          "fastIpa": "/ˌsoʊl ˈdaʊʔ/",
           "carefulSpeakerGuide": "SOLD OUT",
           "fastSpeechFeatures": [
-            "Two heavy syllables with no reduction; the /d/ of sold links into out."
+            "\"Sold out\": the /d/ links onto the vowel of \"out\", sounding like \"sohl-dout\".",
+            "\"out\": the final /t/ is usually a glottal stop or unreleased."
           ],
-          "intonationAndChunking": "SOLD OUT ↘ — a flat, crushed fall.",
-          "keyDifference": "Careful and fluent delivery coincide; the phrase is already a two-beat unit."
+          "intonationAndChunking": "sold OUT ↘ — one chunk with the main stress and fall on \"out\".",
+          "keyDifference": "Carefully, \"sold\" and \"out\" are separate; fluently, the /d/ slides into \"out\" and the final /t/ is cut off."
         },
-        "naturalSpeechIpa": "/soʊld aʊt/",
         "grammar": {
-          "structure": "A participial phrase standing as an utterance: past participle sold + particle out, with the subject and copula (it is) ellipted — the phone screen itself supplies them.",
+          "structure": "A verbless clause: the participial adjective \"Sold out\", with the subject and verb (\"It's\") left out.",
           "points": [
             {
-              "label": "Ellipted participial verdict",
+              "label": "Ellipsis of subject and verb",
               "excerpt": "Sold out",
-              "explanation": "The full form is It is sold out or They sold out. As with Problem solved in the bag episode, dropping the frame leaves the verdict itself — the conventional shape of stock labels and of despairing read-outs."
+              "explanation": "The full sentence would be \"It's sold out\"; like a label or headline, the predicate stands alone because the subject is obvious."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, dim late-night indoor light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a young woman in a dark bedroom staring tearfully at her phone, shoulders slumped, the sale already gone."
+        "imagePrompt": "Photorealistic 16:9 photo, a young woman in pajamas sitting on her bed at night, phone lowered into her lap, staring blankly into space with a defeated expression, dim lamp light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/ˌsoʊl ˈdaʊʔ/"
       }
     },
     {
       "id": "07",
       "text": "I stayed up for nothing.",
       "speaker": "Betty",
-      "ipa": "/aɪ steɪd ʌp fər ˈnʌθɪŋ/",
+      "ipa": "/aɪ ˈsteɪ ˈdʌp fɚ ˈnʌθɪn/",
       "image": "rednote/betty-ep24/07.webp",
       "sourcePanels": [
         5
@@ -442,82 +442,92 @@
       "analysis": {
         "translation": "我白熬夜了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — “stayed up for nothing” is the natural American summary of a wasted all-nighter; stay up is the set phrasal verb for not going to bed, and for nothing is the standard 'all in vain' closer.",
+          "status": "shared",
+          "explanation": "Yes — idiomatic everyday English; \"stay up\" plus \"for nothing\" is exactly how a native speaker would say it.",
           "evidence": [
-            "Stay up (not *sit up late or *stay awake late) is the phrasal verb Americans use for deliberately not sleeping.",
-            "For nothing meaning 'with nothing to show for it' is an everyday idiom, distinct from the literal free-of-charge sense."
+            "\"stayed up\" is the natural phrasal verb for not going to bed, better than \"didn't sleep\" here.",
+            "\"for nothing\" means \"in vain\" in casual speech; \"in vain\" would sound formal."
           ]
         },
         "terms": [
           {
             "term": "stay up",
-            "chinese": "熬夜（不睡）",
-            "ipa": "/steɪ ʌp/",
-            "originalMeaning": "To remain out of bed past your usual sleep time, usually for a purpose; up pictures the body still upright instead of lying down.",
+            "chinese": "熬夜；不睡觉",
+            "ipa": "/ˌsteɪ ˈʌp/",
+            "originalMeaning": "To remain awake past one's usual bedtime; here she stayed awake to catch the sale at midnight.",
             "synonyms": [
+              "pull an all-nighter",
               "stay awake",
-              "be up all night"
+              "burn the midnight oil"
             ],
             "antonyms": [
+              "go to bed",
               "turn in",
-              "go to bed"
+              "go to sleep"
             ],
             "examples": [
-              "We stayed up to watch the meteor shower.",
-              "Don't stay up too late before the exam."
+              "We stayed up until three talking about our college days.",
+              "You can stay up late tonight since there's no school tomorrow."
             ],
-            "historicalEvolution": "The up of posture (up and awake versus down in bed) is an old English spatial metaphor; stay up late is its fully fixed modern form."
+            "historicalEvolution": "\"Stay up\" in the sense of not going to bed is recorded from the 18th–19th century, from \"up\" meaning out of bed."
           },
           {
             "term": "for nothing",
-            "chinese": "白白地；徒劳地",
-            "ipa": "/fər ˈnʌθɪŋ/",
-            "originalMeaning": "With no result to show for the effort — the wasted-effort sense. (The same phrase can mean 'free of charge', as in got it for nothing; context decides.)",
+            "chinese": "白白地；徒劳",
+            "ipa": "/fɚ ˈnʌθɪŋ/",
+            "originalMeaning": "Without any result or reward, in vain; it can also mean \"free of charge\", but here it means her effort was wasted.",
             "synonyms": [
               "in vain",
-              "for no reason"
+              "for no reason",
+              "pointlessly"
             ],
             "antonyms": [
-              "for a good reason",
-              "well worth it"
+              "worth it",
+              "paid off"
             ],
             "examples": [
-              "I waited an hour for nothing.",
-              "All that studying, and the test was postponed — for nothing."
+              "I cleaned the whole apartment for nothing, they canceled.",
+              "All that studying wasn't for nothing, I passed."
             ],
-            "historicalEvolution": "Nothing is Old English na thing, 'no thing'; for nothing in the 'in vain' sense is recorded from the 17th century, alongside the 'gratis' sense."
+            "historicalEvolution": "\"For nothing\" in the sense of \"to no purpose\" has been used since Middle English, alongside its \"without payment\" sense."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ steɪd ʌp fɔr ˈnʌθɪŋ/",
-          "fastIpa": "/aɪ steɪd ʌp fər ˈnʌθɪŋ/",
-          "carefulSpeakerGuide": "I STAYED UP / for NO-thing",
+          "slowIpa": "/aɪ ˈsteɪd ˈʌp fɔr ˈnʌθɪŋ/",
+          "fastIpa": "/aɪ ˈsteɪ ˈdʌp fɚ ˈnʌθɪn/",
+          "carefulSpeakerGuide": "i STAYED UP / for NOTH-ing",
           "fastSpeechFeatures": [
-            "For reduces to /fər/; stayed up links as one chunk."
+            "\"stayed up\": the /d/ links onto \"up\", sounding like \"stay-dup\".",
+            "\"for\": weakens to /fɚ/.",
+            "\"nothing\": the ending often relaxes to /ɪn/ in casual speech."
           ],
-          "intonationAndChunking": "I stayed UP for NOthing ↘ — the wasted night falls on nothing.",
-          "keyDifference": "Careful speech gives for its full vowel; fluent speech reduces it and lets nothing take the whole final weight."
+          "intonationAndChunking": "i stayed UP / for NOTHing ↘ — the strongest stress and fall land on \"nothing\", the point of the complaint.",
+          "keyDifference": "Carefully, \"for\" is full and \"nothing\" ends in /ŋ/; fluently, \"for\" becomes /fɚ/, \"stayed up\" links, and \"nothing\" may end in /n/."
         },
-        "naturalSpeechIpa": "/aɪ steɪd ʌp fər ˈnʌθɪŋ/",
         "grammar": {
-          "structure": "One independent clause in the simple past: subject I + phrasal verb stayed up + evaluative phrase for nothing.",
+          "structure": "A simple clause: subject \"I\" + intransitive phrasal verb \"stayed up\" + prepositional phrase \"for nothing\".",
           "points": [
             {
-              "label": "Phrasal verb + evaluative for-phrase",
-              "excerpt": "stayed up for nothing",
-              "explanation": "Stay up is intransitive — no object follows it — so for nothing attaches as a free evaluative phrase judging the whole event. Its sentence-final position gives the judgment the last word, the standard slot for a punchline."
+              "label": "Simple past",
+              "excerpt": "stayed up",
+              "explanation": "The past tense presents the night as a finished event now judged as wasted; the present perfect \"I've stayed up\" would sound less natural for a single completed night."
+            },
+            {
+              "label": "Intransitive phrasal verb",
+              "excerpt": "stayed up",
+              "explanation": "\"Stay up\" takes no object; the particle \"up\" (out of bed, awake) carries the meaning, so \"stayed\" alone would not mean the same."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, dim late-night indoor light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a young woman with tear-reddened eyes sitting on her bed in the dark, phone loose in her hand, staring at nothing after the failed sale."
+        "imagePrompt": "Photorealistic 16:9 photo, a tired young woman with dark circles under her eyes slumped against her headboard in the early morning, phone face down on the blanket, gray dawn light through the curtains; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈsteɪ ˈdʌp fɚ ˈnʌθɪn/"
       }
     },
     {
       "id": "08",
       "text": "Forget it.",
       "speaker": "Betty",
-      "ipa": "/fərˈɡɛt ɪt/",
+      "ipa": "/fɚˈɡɛɾɪʔ/",
       "image": "rednote/betty-ep24/08.webp",
       "sourcePanels": [
         7
@@ -526,187 +536,190 @@
       "analysis": {
         "translation": "算了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the caption runs “forget it I'm going to sleep” as one breath; split at the sentence boundary, “Forget it” is the surrender beat that ends the shopping war before she announces sleep.",
+          "status": "shared",
+          "explanation": "Yes — \"Forget it\" is the standard casual way to give up on something in all varieties of English.",
           "evidence": [
-            "Standalone Forget it abandons the effort — here, the entire midnight sale campaign.",
-            "Separating it from the sleep announcement matches the spoken delivery: surrender, then the new plan."
+            "\"Forget it\" here means \"never mind, I give up\", not literally \"stop remembering it\".",
+            "It is short and informal, matching a moment of resignation."
           ]
         },
         "terms": [
           {
             "term": "forget it",
-            "chinese": "算了；拉倒",
-            "ipa": "/fərˈɡɛt ɪt/",
-            "originalMeaning": "A fixed imperative idiom meaning 'drop the whole thing'; here it formally closes the sale attempt and everything it cost her.",
+            "chinese": "算了",
+            "ipa": "/fɚˈɡɛt ɪt/",
+            "originalMeaning": "A phrase used to drop a matter or give up on something, or to dismiss thanks or an apology; here she gives up on the sale.",
             "synonyms": [
               "never mind",
-              "drop it",
-              "let it go"
+              "whatever",
+              "screw it"
             ],
-            "antonyms": [
-              "keep at it",
-              "don't give up"
-            ],
+            "antonyms": [],
             "examples": [
-              "The sale's over — forget it, go to bed.",
-              "Forget it, the tickets will be cheaper next week."
+              "Forget it, I'll just cook at home tonight.",
+              "Oh, forget it, it's not worth arguing about."
             ],
-            "historicalEvolution": "Forget is Old English forgietan, 'to lose hold of in the mind'; the dismissive imperative idiom is first recorded in American English in the early 20th century."
+            "historicalEvolution": "The dismissive imperative use of \"forget it\" became common in 20th-century colloquial English; \"forget\" itself is from Old English forgietan."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/fɔrˈɡɛt ɪt/",
-          "fastIpa": "/fərˈɡɛt ɪt/",
+          "slowIpa": "/fɚˈɡɛt ɪt/",
+          "fastIpa": "/fɚˈɡɛɾɪʔ/",
           "carefulSpeakerGuide": "for-GET it",
           "fastSpeechFeatures": [
-            "The first syllable reduces to /fər/ in fluent speech, leaving the stress on -get."
+            "\"Forget it\": the /t/ of \"forget\" between vowels becomes a flap [ɾ], sounding like \"for-geh-dit\".",
+            "\"it\": the final /t/ is a glottal stop or unreleased."
           ],
-          "intonationAndChunking": "ForGET it ↘ — one falling beat of total surrender.",
-          "keyDifference": "Careful speech pronounces for- in full; fluent speech reduces it to /fər/ and compresses the phrase."
+          "intonationAndChunking": "forGET it ↘ — one chunk with stress and a resigned fall on \"get\".",
+          "keyDifference": "Carefully, both /t/ sounds are clear; fluently, the first is flapped and the second cut off, so it sounds like \"fer-GEH-di'\"."
         },
-        "naturalSpeechIpa": "/fərˈɡɛt ɪt/",
         "grammar": {
-          "structure": "A single imperative idiom functioning as a complete utterance, prefaced to the sleep decision in the next sentence.",
+          "structure": "An imperative clause: verb \"Forget\" + object pronoun \"it\".",
           "points": [
             {
-              "label": "Imperative idiom as a sentence",
+              "label": "Fixed expression",
               "excerpt": "Forget it",
-              "explanation": "Forget it is a frozen formula whose it refers to the whole enterprise — the countdown, the sale, the night. It is learned and punctuated as its own sentence because the speaker lands it as a complete beat."
+              "explanation": "Formally an imperative, but used as a set formula for giving up; \"it\" refers vaguely to the whole situation rather than a specific thing."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, dim late-night indoor light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a young woman tossing her phone onto the nightstand in a dark bedroom, turning away from it in disgust."
+        "imagePrompt": "Photorealistic 16:9 photo, a young woman in a dark bedroom tossing her phone onto the duvet with a resigned sigh, head tipping back, warm bedside lamp light; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/fɚˈɡɛɾɪʔ/"
       }
     },
     {
       "id": "09",
       "text": "I'm going to sleep.",
       "speaker": "Betty",
-      "ipa": "/aɪm ˈɡoʊɪŋ tə slip/",
+      "ipa": "/aɪm ˈɡoʊɪn tə ˈslip/",
       "image": "rednote/betty-ep24/09.webp",
       "sourcePanels": [
         7
       ],
       "focus": "going to sleep",
       "analysis": {
-        "translation": "我要去睡觉了。",
+        "translation": "我睡觉去了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — “I'm going to sleep” is the natural announcement of immediate bedtime; Americans say go to sleep or go to bed for the act, reserving sleep alone for the state.",
+          "status": "shared",
+          "explanation": "Yes — natural everyday English for announcing that you are heading to bed now.",
           "evidence": [
-            "Going to sleep as a declared next action is the everyday formula after a long night.",
-            "The progressive presents the plan as already in motion — she is putting the phone down as she says it."
+            "\"go to sleep\" is the natural phrase for falling asleep or heading off to sleep.",
+            "The present progressive \"I'm going\" announces an action that is starting now."
           ]
         },
         "terms": [
           {
             "term": "go to sleep",
-            "chinese": "去睡觉；入睡",
-            "ipa": "/ɡoʊ tə slip/",
-            "originalMeaning": "To get into bed and fall asleep; the phrase covers both the trip to bed and the falling asleep, which is why it announces the whole wind-down.",
+            "chinese": "去睡觉",
+            "ipa": "/ˌɡoʊ tə ˈslip/",
+            "originalMeaning": "To start sleeping or settle down to sleep; here she announces she is giving up and going to bed.",
             "synonyms": [
               "go to bed",
-              "turn in"
+              "turn in",
+              "hit the sack"
             ],
             "antonyms": [
+              "wake up",
               "stay up",
               "get up"
             ],
             "examples": [
-              "It's 2 a.m. — I'm going to sleep.",
-              "The baby finally went to sleep."
+              "The baby finally went to sleep around nine.",
+              "Put your phone away and go to sleep."
             ],
-            "historicalEvolution": "Sleep is Old English slæp; go to sleep as a fixed announcement is the modern conversational form of older 'go to one's sleep'."
+            "historicalEvolution": "\"Go to sleep\" has been standard English for centuries, with \"go to\" marking the start of a state, as in \"go to bed\"."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪm ˈɡoʊɪŋ tu slip/",
-          "fastIpa": "/aɪm ˈɡoʊɪŋ tə slip/",
-          "carefulSpeakerGuide": "I'm GO-ing to SLEEP",
+          "slowIpa": "/aɪm ˈɡoʊɪŋ tu ˈslip/",
+          "fastIpa": "/aɪm ˈɡoʊɪn tə ˈslip/",
+          "carefulSpeakerGuide": "i'm GO-ing to SLEEP",
           "fastSpeechFeatures": [
-            "To reduces to /tə/ in the fluent going-to chunk."
+            "\"to\": weakens to /tə/.",
+            "\"going\": the ending relaxes toward /ɪn/; because \"to\" belongs to \"go to sleep\" here, it is not usually reduced to \"gonna\"."
           ],
-          "intonationAndChunking": "I'm going to SLEEP ↘ — a tired, final fall on sleep.",
-          "keyDifference": "Careful speech articulates going to in full; fluent speech compresses it toward the familiar gonna rhythm without spelling it that way."
+          "intonationAndChunking": "i'm going to SLEEP ↘ — one chunk, with the main stress and fall on \"sleep\".",
+          "keyDifference": "Carefully, \"to\" keeps /u/ and \"going\" ends in /ŋ/; fluently, \"to\" becomes /tə/ and \"going\" softens to /ˈɡoʊɪn/."
         },
-        "naturalSpeechIpa": "/aɪm ˈɡoʊɪŋ tə slip/",
         "grammar": {
-          "structure": "One independent clause: subject I + progressive 'm going + infinitive phrase to sleep, announcing the imminent action.",
+          "structure": "A simple clause: subject \"I\" + present progressive \"'m going\" + prepositional phrase \"to sleep\".",
           "points": [
             {
-              "label": "Progressive + infinitive of immediate intention",
+              "label": "Present progressive for an action starting now",
               "excerpt": "I'm going to sleep",
-              "explanation": "Here going keeps a trace of its motion meaning — she is heading for sleep — which the plain future I'll sleep lacks. The progressive makes the announcement a report of motion already begun: phone down, lights out."
+              "explanation": "Here \"to sleep\" belongs to \"go to sleep\", so this means \"I am heading off to sleep\", not the future \"be going to + verb\"; context decides between the two readings."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, dim late-night indoor light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a young woman pulling the covers up in a dark bedroom, phone set aside on the nightstand, finally giving in to sleep."
+        "imagePrompt": "Photorealistic 16:9 photo, a young woman pulling the duvet over herself and reaching to switch off her bedside lamp, phone set aside on the nightstand, room going dark; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/aɪm ˈɡoʊɪn tə ˈslip/"
       }
     },
     {
       "id": "10",
       "text": "I have work tomorrow.",
       "speaker": "Betty",
-      "ipa": "/aɪ hæv wɜrk təˈmɑroʊ/",
+      "ipa": "/aɪ hæv ˈwɝk təˈmɑroʊ/",
       "image": "rednote/betty-ep24/10.webp",
       "sourcePanels": [
         8
       ],
       "focus": "work tomorrow",
       "analysis": {
-        "translation": "我明天还得上班。",
+        "translation": "明天还要上班呢。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — “I have work tomorrow” is the natural American way to cite tomorrow's job as the reason tonight must end; have work means a work obligation, not owning a job.",
+          "status": "shared",
+          "explanation": "Yes — natural everyday English; \"I have work tomorrow\" is the usual American way to say you must go to work, and British speakers often say \"I've got work tomorrow\".",
           "evidence": [
-            "Have + work/school/class + time is the standard American obligation frame (I have class at nine, I have work early).",
-            "The sentence's flatness is the joke — after the drama, the mundane reason wins."
+            "\"have work\" means \"have to go to work\", a common short form in casual speech.",
+            "American speakers favor \"I have\" here, while \"I've got\" is more typical of British speech."
           ]
         },
         "terms": [
           {
             "term": "have work",
-            "chinese": "有工作要做；得上班",
-            "ipa": "/hæv wɜrk/",
-            "originalMeaning": "To have a work obligation scheduled; work is uncountable here, and the frame measures your freedom — having work tomorrow means tonight is over.",
+            "chinese": "要上班",
+            "ipa": "/ˌhæv ˈwɝk/",
+            "originalMeaning": "To be scheduled to go to one's job at a given time; here it is her reason for going to bed.",
             "synonyms": [
               "have to work",
-              "be working"
+              "be working",
+              "have a shift"
             ],
             "antonyms": [
-              "be off",
-              "have the day off"
+              "have the day off",
+              "be off"
             ],
             "examples": [
-              "I'd stay out, but I have work tomorrow.",
-              "Do you have work this weekend?"
+              "I can't stay out late, I have work at seven.",
+              "Do you have work this Saturday?"
             ],
-            "historicalEvolution": "The have + uncountable obligation pattern (have school, have practice) is a Germanic inheritance fully standard in American scheduling talk."
+            "historicalEvolution": "A natural combination of \"have\" and \"work\" (one's job); its use as \"be due at work\" is everyday modern English with no special history."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ hæv wɜrk təˈmɑroʊ/",
-          "fastIpa": "/aɪ hæv wɜrk təˈmɑroʊ/",
-          "carefulSpeakerGuide": "I have WORK to-MOR-row",
+          "slowIpa": "/aɪ ˈhæv ˈwɝk təˈmɑroʊ/",
+          "fastIpa": "/aɪ hæv ˈwɝk təˈmɑroʊ/",
+          "carefulSpeakerGuide": "i HAVE WORK / to-MOR-row",
           "fastSpeechFeatures": [
-            "Little reduces: have keeps its full vowel because it carries the obligation; tomorrow takes the final stress."
+            "\"tomorrow\": the first syllable is reduced to /tə/, and the stressed vowel is /ɑ/ in General American.",
+            "\"work\": the r-colored vowel /ɝ/ is kept, not \"wuk\"."
           ],
-          "intonationAndChunking": "I have WORK toMORrow ↘ — the last, flattest fall of the episode.",
-          "keyDifference": "Careful and fluent versions are near-identical; fluent speech just delivers it more tiredly, at lower volume."
+          "intonationAndChunking": "i have WORK / toMORrow ↘ — the focus is on \"work\", the reason, with a final fall on \"tomorrow\".",
+          "keyDifference": "Carefully, \"have\" may get its own stress; fluently, \"have\" is lighter and the stress falls on \"work\" and the middle of \"tomorrow\"."
         },
-        "naturalSpeechIpa": "/aɪ hæv wɜrk təˈmɑroʊ/",
         "grammar": {
-          "structure": "One independent clause in the simple present: subject I + verb have + uncountable object work + time adverb tomorrow.",
+          "structure": "A simple clause: subject \"I\" + verb \"have\" + object \"work\" + time adverb \"tomorrow\".",
           "points": [
             {
-              "label": "Present tense for a scheduled obligation",
+              "label": "Simple present for a scheduled event",
               "excerpt": "I have work tomorrow",
-              "explanation": "The simple present states the obligation as a fixed fact of the schedule — the same present used for timetables (the train leaves at six). Tomorrow anchors it, and the factual tone is what makes it the episode's deflating final line."
+              "explanation": "The simple present with a future time word presents tomorrow's work as a fixed schedule; \"I will have work\" would sound unnatural here."
             }
           ]
         },
-        "imagePrompt": "A photorealistic 16:9 photograph, dim late-night indoor light, no text, no captions, no logos, no watermarks, not an illustration or 3D render: a young woman already under the covers in a dark bedroom, only the top of her head visible, an alarm clock on the nightstand showing morning approaching."
+        "imagePrompt": "Photorealistic 16:9 photo, a young woman lying in bed in a dark room, eyes closed, alarm clock and phone on the nightstand beside her, faint streetlight through the curtains; no illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks or visible text.",
+        "naturalSpeechIpa": "/aɪ hæv ˈwɝk təˈmɑroʊ/"
       }
     }
   ]

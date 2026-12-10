@@ -13,393 +13,390 @@
       "id": "01",
       "text": "Brooke, why are my clothes on the floor?",
       "speaker": "Eva",
-      "ipa": "/brʊk waɪ ɚ maɪ kloʊðz ɑn ðə flɔr/",
+      "ipa": "/ˈbruk waɪ ɚ maɪ ˈkloʊz ɑn ðə ˈflɔr/",
       "image": "rednote/live-lep027/01.webp",
       "sourcePanels": [
         1
       ],
       "focus": "on the floor",
       "analysis": {
-        "translation": "Brooke，我的衣服为什么在地上？",
+        "translation": "Brooke，我的衣服怎么在地上？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a natural confrontation opener. The vocative name plus a 'why' question about a visible fact is how Americans start a household complaint: she is not really asking for information, she is demanding an explanation for something that should not have happened.",
+          "status": "shared",
+          "explanation": "Yes — a completely natural confrontational question in any variety of English; nothing in it is distinctively American.",
           "evidence": [
-            "Leading with the person's name before a complaint question is standard spoken practice.",
-            "'On the floor' for laundry that belongs in a basket or machine reads instantly as wrong."
+            "\"why are my clothes on the floor?\" is the ordinary way to demand an explanation for a situation you just found; it sounds accusatory without any extra words.",
+            "Opening with the name (\"Brooke,\") is the normal way to address someone directly before a complaint.",
+            "\"on the floor\" uses the standard preposition for a surface; \"in the floor\" or \"at the floor\" would be wrong."
           ]
         },
         "terms": [
           {
             "term": "on the floor",
-            "chinese": "在地上（本不该在的地方）",
-            "ipa": "/ɑn ðə flɔr/",
-            "originalMeaning": "On the ground surface of the room; for clean laundry it signals the clothes were dumped or dropped, not placed.",
+            "chinese": "在地上",
+            "ipa": "/ɑn ðə ˈflɔr/",
+            "originalMeaning": "Lying on the surface of the floor rather than in a proper place; here, it signals that someone took the clothes out and left them there.",
             "synonyms": [
               "on the ground",
-              "all over the floor"
+              "lying around"
             ],
             "antonyms": [
-              "in the basket",
-              "in the washer",
-              "folded on the bed"
+              "put away",
+              "in the hamper"
             ],
             "examples": [
-              "Why are your shoes on the floor by the door?",
-              "He found his papers scattered on the floor."
+              "Who left a wet towel on the floor of the bathroom?",
+              "The kids' toys were all over the floor when I got home."
             ],
-            "historicalEvolution": "'Floor' is Old English flōr; the phrase gains its accusatory force from contrast with where the thing belongs."
+            "historicalEvolution": "A literal prepositional phrase; floor comes from Old English flōr, and on has marked contact with a surface since Old English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/brʊk waɪ ɑr maɪ kloʊðz ɑn ðə flɔr/",
-          "fastIpa": "/brʊk waɪ ɚ maɪ kloʊðz ɑn ðə flɔr/",
-          "carefulSpeakerGuide": "BROOKE, / WHY are my CLOTHES / on the FLOOR?",
+          "slowIpa": "/ˈbruk | waɪ ɑr maɪ ˈkloʊðz ɑn ðə ˈflɔr/",
+          "fastIpa": "/ˈbruk waɪ ɚ maɪ ˈkloʊz ɑn ðə ˈflɔr/",
+          "carefulSpeakerGuide": "BROOKE / why are my CLOTHES / on the FLOOR?",
           "fastSpeechFeatures": [
-            "'Are' weakens to /ɚ/ in fluent speech; 'clothes' is one syllable /kloʊðz/."
+            "\"clothes\": the /ð/ is usually dropped in fluent speech, giving [kloʊz], identical to \"close\".",
+            "\"are\": weak form [ɚ] between \"why\" and \"my\".",
+            "\"on the\": the /n/ runs straight into /ð/, [ɑnðə], with no break."
           ],
-          "intonationAndChunking": "BROOKE ↗ / why are my clothes on the FLOOR ↗ — the name calls, then the question rises with focus on 'floor', the wrong place.",
-          "keyDifference": "Careful delivery articulates 'are my clothes'; fluent delivery weakens 'are' and keeps the stress on the offending location."
+          "intonationAndChunking": "BROOKE ↗ / why are my CLOTHES / on the FLOOR? ↘ — a wh-question with a falling end; focus on FLOOR, the shocking location.",
+          "keyDifference": "Careful speech pauses after the name and keeps [kloʊðz]; fluent speech runs the name into the question, says [kloʊz] and weakens \"are\" to [ɚ]."
         },
-        "naturalSpeechIpa": "/brʊk waɪ ɚ maɪ kloʊðz ɑn ðə flɔr/",
         "grammar": {
-          "structure": "Interrogative clause: vocative 'Brooke' + 'why' + inverted 'are my clothes' + locative phrase 'on the floor'.",
+          "structure": "Vocative \"Brooke,\" + wh-question: wh-word \"why\" + inverted auxiliary \"are\" + subject \"my clothes\" + locative complement \"on the floor\".",
           "points": [
             {
-              "label": "Complaint 'why' question",
-              "excerpt": "why are my clothes on the floor",
-              "explanation": "Formally it asks for a reason, but its real function is accusation: the state of affairs is treated as already wrong, and Brooke is invited to justify it. Much household conflict in English opens with exactly this rhetorical shape."
+              "label": "Wh-question with subject–verb inversion",
+              "excerpt": "why are my clothes",
+              "explanation": "In a wh-question, the verb be moves in front of the subject: \"why are my clothes\", not \"why my clothes are\". Asking why rather than stating the fact turns it into a complaint that demands an answer."
             },
             {
-              "label": "Vocative first",
-              "excerpt": "Brooke, why",
-              "explanation": "The name comes before the question to fix the addressee and the target of the complaint; the pause after it gives the accusation its own beat."
+              "label": "Vocative",
+              "excerpt": "Brooke,",
+              "explanation": "The name, set off by a comma, picks out who the question is aimed at; it is not part of the clause."
             }
           ]
         },
-        "imagePrompt": "A young woman with long dark hair confronting her roommate in a laundry room, pointing at a pile of clothes on the floor beside a washing machine, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot in a shared apartment laundry corner: a young woman points in disbelief at a pile of damp clothes on the tiled floor beside an open front-loading washer, looking toward her roommate standing in the doorway; soft overhead daylight from a small window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbruk waɪ ɚ maɪ ˈkloʊz ɑn ðə ˈflɔr/"
       }
     },
     {
       "id": "02",
       "text": "You left them in the washer for 2 hours.",
       "speaker": "Brooke",
-      "ipa": "/ju lɛft ðəm ɪn ðə ˈwɑʃɚ fɚ tu ˈaʊɚz/",
+      "ipa": "/jə ˈlɛf əm ɪn ðə ˈwɑʃɚ fɚ ˈtu ˈaʊɚz/",
       "image": "rednote/live-lep027/02.webp",
       "sourcePanels": [
         2
       ],
       "focus": "left them in the washer",
       "analysis": {
-        "translation": "是你把它们在洗衣机里放了 2 个小时。",
+        "translation": "你的衣服在洗衣机里放了两个小时。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — a natural counter-explanation: Brooke answers the accusation by naming Eva's own offense first. 'Left them in the washer' is the standard way to describe laundry forgotten in the machine, and the specific '2 hours' does the arguing — the number is the justification. The caption writes the numeral '2'; in formal writing 'two hours' would be spelled out, but the spoken sentence is the same.",
+          "explanation": "Yes — natural, everyday American English; \"washer\" for the washing machine is the characteristically American word.",
           "evidence": [
-            "'Leave something in the washer' is the universal phrase for forgotten laundry.",
-            "Giving the exact duration ('for 2 hours') is how speakers justify a reaction in a dispute."
+            "\"the washer\" is the usual American short name for a washing machine (as in \"washer and dryer\"); British speakers more often say \"the washing machine\".",
+            "\"left them in ... for 2 hours\" is the standard way to blame someone for not removing something in time.",
+            "Simple past \"left\" frames it as a finished lapse, which is exactly how the excuse is built."
           ]
         },
         "terms": [
           {
             "term": "leave something in the washer",
-            "chinese": "把东西落在洗衣机里（洗完不管）",
-            "ipa": "/liv ˈsʌmθɪŋ ɪn ðə ˈwɑʃɚ/",
-            "originalMeaning": "To finish a wash cycle and then not remove the clothes, blocking the machine and letting them sit damp.",
+            "chinese": "把东西落在洗衣机里不拿出来",
+            "ipa": "/ˈliv ˈsʌmθɪŋ ɪn ðə ˈwɑʃɚ/",
+            "originalMeaning": "To fail to take your laundry out of the washing machine after the cycle ends; here, Brooke's justification for removing Eva's clothes.",
             "synonyms": [
-              "forget one's laundry in the machine",
-              "let it sit in the washer"
+              "forget something in the washer",
+              "not take something out"
             ],
             "antonyms": [
-              "take it out right away",
-              "switch it to the dryer"
+              "take something out",
+              "move something to the dryer"
             ],
             "examples": [
-              "Someone left their clothes in the washer all day.",
-              "Don't leave towels in the washer — they'll smell."
+              "I left my towels in the washer overnight, and now they smell musty.",
+              "Please don't leave your stuff in the washer when other people are waiting."
             ],
-            "historicalEvolution": "'Washer' is the American shortening of 'washing machine', formed with the agent suffix -er: the machine that washes."
+            "historicalEvolution": "Leave in the sense of 'allow to remain' dates to Old English lǣfan; washer for a washing machine is twentieth-century, chiefly American."
           },
           {
-            "term": "for 2 hours",
-            "chinese": "（持续）两个小时之久",
-            "ipa": "/fɔr tu ˈaʊɚz/",
-            "originalMeaning": "A duration phrase measuring how long the state lasted; in a complaint it emphasizes excess — two hours is far beyond a normal delay.",
+            "term": "washer",
+            "chinese": "洗衣机",
+            "ipa": "/ˈwɑʃɚ/",
+            "originalMeaning": "In American English, a washing machine for clothes; here, the shared machine both roommates need.",
             "synonyms": [
-              "for two hours straight",
-              "for hours"
+              "washing machine"
             ],
             "antonyms": [
-              "for a few minutes",
-              "for a second"
+              "dryer"
             ],
             "examples": [
-              "The clothes sat in the washer for 2 hours.",
-              "We waited for 2 hours in the rain."
+              "Our apartment has a washer and dryer in the unit.",
+              "The washer started making a loud banging noise halfway through the spin cycle."
             ],
-            "historicalEvolution": "'Hour' comes through French from Latin hora and Greek hōra, 'season, time'; the silent h is a French inheritance."
+            "historicalEvolution": "Formed from wash + -er; it meant a person who washes before it came, in the twentieth century, to mean a washing machine, a sense most common in North America."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ju lɛft ðɛm ɪn ðə ˈwɑʃɚ fɔr tu ˈaʊɚz/",
-          "fastIpa": "/ju lɛft ðəm ɪn ðə ˈwɑʃɚ fɚ tu ˈaʊɚz/",
+          "slowIpa": "/ju ˈlɛft ðɛm ɪn ðə ˈwɑʃɚ fɔr ˈtu ˈaʊɚz/",
+          "fastIpa": "/jə ˈlɛf əm ɪn ðə ˈwɑʃɚ fɚ ˈtu ˈaʊɚz/",
           "carefulSpeakerGuide": "you LEFT them / in the WASH-er / for TWO HOURS",
           "fastSpeechFeatures": [
-            "'Them' weakens to /ðəm/ and 'for' to /fɚ/ in fluent speech; the numeral keeps full stress as the evidence."
+            "\"left them\": the /t/ drops between /f/ and the weak pronoun, and \"them\" reduces to [əm], giving [ˈlɛfəm].",
+            "\"for\": weak form [fɚ].",
+            "\"you\": often reduced to [jə] at the start of a quick rebuttal."
           ],
-          "intonationAndChunking": "you LEFT them in the WASH-er / for 2 HOURS ↘ — focus builds to the duration, the number that makes her case.",
-          "keyDifference": "Careful delivery pronounces 'them' and 'for' fully; fluent delivery weakens both and lets '2 hours' carry the sentence."
+          "intonationAndChunking": "You LEFT them in the WASHer / for TWO HOURS. ↘ — a falling statement; focus on TWO HOURS, the length of time that justifies her.",
+          "keyDifference": "Careful speech says \"left them\" fully as [lɛft ðɛm]; fluent speech compresses it to [lɛfəm] and weakens \"for\" to [fɚ]."
         },
-        "naturalSpeechIpa": "/ju lɛft ðəm ɪn ðə ˈwɑʃɚ fɚ tu ˈaʊɚz/",
         "grammar": {
-          "structure": "Declarative clause: subject 'you' + past verb 'left' + object 'them' + place phrase 'in the washer' + duration phrase 'for 2 hours'.",
+          "structure": "Single main clause: subject \"You\" + past verb \"left\" + object \"them\" + locative \"in the washer\" + duration adverbial \"for 2 hours\".",
           "points": [
             {
-              "label": "'Leave' of neglect",
+              "label": "Verb + object + locative complement",
               "excerpt": "left them in the washer",
-              "explanation": "This 'leave' is not departure; it means allowing something to remain in a state — here, neglect. The same verb covers 'left the stove on' and 'left the door open': a state the person was responsible for ending."
+              "explanation": "\"Leave\" needs both an object and a place: you leave something somewhere. Without \"in the washer\" the sentence would mean she went away from them."
             },
             {
-              "label": "Duration as argument",
+              "label": "Duration with for",
               "excerpt": "for 2 hours",
-              "explanation": "The 'for' phrase does not merely locate the event in time; it quantifies the offense. Two hours versus ten minutes decides who is at fault, so the phrase carries the sentence's persuasive weight."
+              "explanation": "\"For\" + a length of time measures how long the state lasted; it stresses the length of the delay, which is the point of the complaint."
             }
           ]
         },
-        "imagePrompt": "A blonde roommate in a laundry room defending herself, gesturing at a washing machine, with a pile of clothes on the floor nearby, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 close-up of a front-loading washing machine in an apartment laundry nook with its door open and a tangle of finished wet clothes inside, a young woman beside it holding her own full laundry basket and checking the time on her phone with an impatient look; cool natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/jə ˈlɛf əm ɪn ðə ˈwɑʃɚ fɚ ˈtu ˈaʊɚz/"
       }
     },
     {
       "id": "03",
       "text": "I needed it.",
       "speaker": "Brooke",
-      "ipa": "/aɪ ˈnidɪdɪt/",
+      "ipa": "/aɪ ˈniɾɪɾɪt/",
       "image": "rednote/live-lep027/03.webp",
       "sourcePanels": [
         3
       ],
       "focus": "needed it",
       "analysis": {
-        "translation": "我需要用洗衣机。",
+        "translation": "我要用啊。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a minimal, natural defense. The pronoun 'it' refers to the washer, and the past tense 'needed' frames her use as a necessity that has already passed. Short answers like this are how real roommate arguments sound: claim, counterclaim, justification, each in a few words.",
+          "status": "shared",
+          "explanation": "Yes — a natural, curt self-justification in any variety of English.",
           "evidence": [
-            "Standalone 'I needed it' is a complete justification move in spoken disputes.",
-            "The past tense quietly closes the matter: the need existed, she acted, done."
+            "\"I needed it.\" is the ordinary terse excuse; the bareness itself sounds defensive.",
+            "\"it\" refers back to \"the washer\" in the previous line, which is normal pronoun reference across speakers' turns."
           ]
         },
         "terms": [
           {
-            "term": "need it",
-            "chinese": "需要用它（指洗衣机）",
-            "ipa": "/nid ɪt/",
-            "originalMeaning": "To require the use of the thing in question; here the washer, whose identity both speakers already know.",
+            "term": "need something",
+            "chinese": "需要用某物",
+            "ipa": "/ˈnid ˈsʌmθɪŋ/",
+            "originalMeaning": "To require something in order to do what you have to do; here, Brooke claims she had to use the washer, as a justification.",
             "synonyms": [
-              "have to use it",
-              "need the machine"
+              "have to use",
+              "require"
             ],
             "antonyms": [
-              "not need it",
-              "can do without it"
+              "can do without",
+              "not need"
             ],
             "examples": [
-              "Take the car — I don't need it today.",
-              "She took the desk because she needed it for work."
+              "Can I borrow your charger? I really need it.",
+              "Sorry I took the last parking spot. I needed it for a delivery."
             ],
-            "historicalEvolution": "'Need' is Old English nēod, 'necessity, compulsion'; the word has always carried obligation, not mere wanting."
+            "historicalEvolution": "From Old English nēodian, 'to be necessary, to compel'; the transitive sense 'require' became usual in Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ ˈnidɪd ɪt/",
-          "fastIpa": "/aɪ ˈnidɪdɪt/",
-          "carefulSpeakerGuide": "I NEED-ed it",
+          "slowIpa": "/aɪ ˈnidəd ɪt/",
+          "fastIpa": "/aɪ ˈniɾɪɾɪt/",
+          "carefulSpeakerGuide": "i NEED-ed it",
           "fastSpeechFeatures": [
-            "'Needed it' links into /ˈnidɪdɪt/ with a flapped /d/ in fluent speech."
+            "\"needed\": the /d/ between vowels is flapped, [ˈniɾɪd].",
+            "\"needed it\": the final /d/ links into \"it\" and is flapped too, [ˈniɾɪɾɪt]; the last /t/ is often unreleased."
           ],
-          "intonationAndChunking": "I NEED-ed it ↘ — a flat, closed fall: justification delivered, nothing more offered.",
-          "keyDifference": "Careful delivery separates 'needed' and 'it'; fluent delivery flaps and links them into one tight unit."
+          "intonationAndChunking": "I NEEDed it. ↘ — one falling group; focus on NEEDED, insisting on necessity.",
+          "keyDifference": "Careful speech has two clear /d/ sounds; fluent speech flaps both into a quick [ˈniɾɪɾɪt]."
         },
-        "naturalSpeechIpa": "/aɪ ˈnidɪdɪt/",
         "grammar": {
-          "structure": "Complete declarative clause: subject 'I' + past verb 'needed' + object 'it', with 'it' anaphoric to the washer.",
+          "structure": "Single main clause: subject \"I\" + past verb \"needed\" + object pronoun \"it\".",
           "points": [
             {
-              "label": "Anaphoric 'it' for the contested object",
-              "excerpt": "needed it",
-              "explanation": "The whole fight is about one machine, so a bare pronoun suffices; naming 'the washer' again would sound legalistic. Shared context licenses the shortest possible form."
-            },
-            {
-              "label": "Past tense as closure",
+              "label": "Simple past",
               "excerpt": "needed",
-              "explanation": "The need is presented as completed history, not a current claim — she is not asking for the machine now, she is explaining a finished act, which is harder to argue with."
+              "explanation": "The past tense refers to the moment she wanted the machine; it explains the past action of removing the clothes."
             }
           ]
         },
-        "imagePrompt": "A blonde roommate in a laundry room giving a short, matter-of-fact answer during an argument, medium close shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman in a dorm laundry room standing defensively with her arms crossed beside a running washing machine, shrugging at someone just off frame; flat fluorescent lighting mixed with daylight from a high window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈniɾɪɾɪt/"
       }
     },
     {
       "id": "04",
       "text": "So you dumped them?",
       "speaker": "Eva",
-      "ipa": "/soʊ ju dʌmpt ðəm/",
+      "ipa": "/soʊ jə ˈdʌmp(t) əm/",
       "image": "rednote/live-lep027/04.webp",
       "sourcePanels": [
         4
       ],
       "focus": "dumped them",
       "analysis": {
-        "translation": "所以你就把它们倒在地上了？",
+        "translation": "所以你就把我衣服扔地上了？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a natural incredulous echo. 'So you…' repeats the implied action back as a question to expose how it sounds, and 'dumped' is the loaded verb: not 'moved' or 'took out', but threw down carelessly. The rising tone carries the disbelief.",
+          "status": "shared",
+          "explanation": "Yes — a natural, indignant echo question; \"dump\" is informal and common in all varieties.",
           "evidence": [
-            "'So you + verb?' is a standard spoken device for challenging someone's implied action.",
-            "'Dump' for careless discarding is everyday American vocabulary."
+            "\"So ...?\" with statement word order and rising intonation is the usual way to restate someone's logic incredulously.",
+            "\"dumped them\" means dropped them carelessly in a heap, which is more pointed than neutral \"took them out\"."
           ]
         },
         "terms": [
           {
             "term": "dump",
-            "chinese": "（粗鲁地）倒掉；扔下；倾倒",
+            "chinese": "随手乱扔",
             "ipa": "/dʌmp/",
-            "originalMeaning": "To drop or unload something carelessly and without ceremony; for laundry it implies the clothes were treated like trash.",
+            "originalMeaning": "To drop or put something down carelessly, often in a heap; here, Eva's accusing word for how her clothes ended up on the floor.",
             "synonyms": [
+              "toss",
               "throw down",
-              "toss out",
-              "drop in a heap"
+              "chuck"
             ],
             "antonyms": [
-              "set down gently",
-              "fold carefully",
-              "place in a basket"
+              "set down carefully",
+              "fold"
             ],
             "examples": [
-              "He dumped the wet clothes on the floor.",
-              "Don't just dump your bag by the door."
+              "He dumped his backpack by the door and went straight to the fridge.",
+              "Don't just dump the groceries on the counter; put them away."
             ],
-            "historicalEvolution": "Probably from a Scandinavian word for falling with a thud; the verb has always carried the sense of careless, heavy dropping."
+            "historicalEvolution": "Recorded from Middle English in the sense 'fall suddenly'; possibly of Scandinavian origin, but the source is uncertain. The 'unload carelessly' sense became common from the eighteenth century."
+          },
+          {
+            "term": "So",
+            "chinese": "所以……？（质问）",
+            "ipa": "/soʊ/",
+            "originalMeaning": "A discourse marker that introduces a conclusion drawn from what someone said, often to challenge it; here, it frames Brooke's action as an outrageous consequence of her excuse.",
+            "synonyms": [
+              "so you're saying",
+              "and so"
+            ],
+            "antonyms": [
+              "even so",
+              "nevertheless"
+            ],
+            "examples": [
+              "So you just didn't show up?",
+              "So we're paying extra for nothing?"
+            ],
+            "historicalEvolution": "So comes from Old English swā; its use to open a question that draws an inference is long established in conversation."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/soʊ ju dʌmpt ðɛm/",
-          "fastIpa": "/soʊ ju dʌmpt ðəm/",
+          "slowIpa": "/soʊ ju ˈdʌmpt ðɛm/",
+          "fastIpa": "/soʊ jə ˈdʌmp(t) əm/",
           "carefulSpeakerGuide": "so you DUMPED them?",
           "fastSpeechFeatures": [
-            "'Them' weakens to /ðəm/; 'dumped them' links as /dʌmptðəm/."
+            "\"dumped them\": the /t/ of the past ending is barely released or dropped before \"them\", and \"them\" becomes [əm].",
+            "\"you\": weak [jə] after \"so\"."
           ],
-          "intonationAndChunking": "so you DUMPED them ↗ — a rising, incredulous contour; focus on 'dumped', the word being challenged.",
-          "keyDifference": "Careful delivery separates 'dumped them'; fluent delivery weakens 'them' and lets the rise on 'dumped' do the accusing."
+          "intonationAndChunking": "So you DUMPED them? ↗ — a yes/no echo question in statement order, rising sharply on DUMPED to show outrage.",
+          "keyDifference": "Careful speech separates [dʌmpt ðɛm]; fluent speech blends it into [ˈdʌmpəm] with a strong rise."
         },
-        "naturalSpeechIpa": "/soʊ ju dʌmpt ðəm/",
         "grammar": {
-          "structure": "Interrogative clause with declarative word order: 'so' + subject 'you' + past verb 'dumped' + object 'them', questioned by intonation alone.",
+          "structure": "Discourse marker \"So\" + declarative clause \"you dumped them\" used as a question by intonation.",
           "points": [
             {
-              "label": "Intonation question",
-              "excerpt": "So you dumped them?",
-              "explanation": "No inversion, no auxiliary — the sentence keeps statement order and asks by rising pitch. This form does not seek information; it demands confirmation of something the speaker finds outrageous."
-            },
-            {
-              "label": "Inferential 'so'",
-              "excerpt": "So you dumped them",
-              "explanation": "Initial 'so' draws the conclusion out of Brooke's own defense: 'I needed it' plus the clothes on the floor yields 'dumped'. Eva is cross-examining, not narrating."
+              "label": "Declarative question",
+              "excerpt": "you dumped them?",
+              "explanation": "The statement word order is kept and only the rising pitch makes it a question. It checks an inference with disbelief; \"Did you dump them?\" would sound like a neutral request for information."
             }
           ]
         },
-        "imagePrompt": "A young woman with long dark hair in a laundry room asking her roommate a shocked question, eyebrows raised, medium close shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium two-shot in a small apartment laundry area: one young woman holds up a dripping sweater from a heap of clothes on the floor while glaring at her roommate, who stands by the washer looking uncomfortable; natural daylight from a nearby window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/soʊ jə ˈdʌmp(t) əm/"
       }
     },
     {
       "id": "05",
       "text": "My white sweater is soaked.",
       "speaker": "Eva",
-      "ipa": "/maɪ waɪt ˈswɛtɚ ɪz soʊkt/",
+      "ipa": "/maɪ ˈwaɪt̚ ˈswɛɾɚ z ˈsoʊkt/",
       "image": "rednote/live-lep027/05.webp",
       "sourcePanels": [
         5
       ],
       "focus": "soaked",
       "analysis": {
-        "translation": "我的白毛衣都湿透了。",
+        "translation": "我那件白毛衣全湿透了。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — natural damage reporting. 'Soaked' is the strong, standard word for completely wet through, and choosing the white sweater is rhetorically exact: white shows dirt from the floor, so this one item proves the harm better than the whole pile.",
+          "explanation": "Yes — natural everyday American English; \"sweater\" is the American word (British English often says \"jumper\").",
           "evidence": [
-            "'Soaked' is the default word for thoroughly wet clothing.",
-            "Naming the most vulnerable item is how speakers make damage concrete."
+            "\"sweater\" is the standard American term for a knitted top; \"jumper\" would mark British usage.",
+            "\"is soaked\" is the common informal way to say completely wet, stronger than \"wet\"."
           ]
         },
         "terms": [
           {
             "term": "soaked",
-            "chinese": "湿透的；浸透的",
+            "chinese": "湿透的",
             "ipa": "/soʊkt/",
-            "originalMeaning": "Completely saturated with liquid, wet through every layer; stronger than 'wet' or 'damp'.",
+            "originalMeaning": "Completely wet all the way through; here, the sweater absorbed water from the wet floor or the spilled laundry.",
             "synonyms": [
               "drenched",
-              "sopping wet",
-              "saturated"
+              "soaking wet",
+              "sopping wet"
             ],
             "antonyms": [
               "dry",
-              "slightly damp"
+              "bone-dry"
             ],
             "examples": [
-              "We got soaked in the downpour.",
-              "The towels were soaked after sitting in the washer."
+              "We got caught in the rain and were soaked by the time we got to the car.",
+              "My shoes were soaked after walking through the wet grass."
             ],
-            "historicalEvolution": "From Old English socian, 'to soak, steep'; the word has always meant thorough wetting, not surface dampness."
-          },
-          {
-            "term": "white sweater",
-            "chinese": "白毛衣（最怕脏的那件）",
-            "ipa": "/waɪt ˈswɛtɚ/",
-            "originalMeaning": "A knitted top in white — the garment most easily ruined by a dirty floor, which is why it headlines the complaint.",
-            "synonyms": [
-              "light-colored knit"
-            ],
-            "antonyms": [
-              "dark jeans",
-              "old T-shirt"
-            ],
-            "examples": [
-              "Never put a white sweater on a laundry-room floor.",
-              "Her white sweater picked up every bit of lint."
-            ],
-            "historicalEvolution": "'Sweater' is named for absorbing sweat during exercise (19th-century sporting wear); it became the general word for a knitted pullover."
+            "historicalEvolution": "Past participle of soak, from Old English socian, 'to steep in liquid'; used as an adjective for 'thoroughly wet' since at least the seventeenth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/maɪ waɪt ˈswɛtɚ ɪz soʊkt/",
-          "fastIpa": "/maɪ waɪt ˈswɛtɚ ɪz soʊkt/",
+          "slowIpa": "/maɪ ˈwaɪt ˈswɛtɚ ɪz ˈsoʊkt/",
+          "fastIpa": "/maɪ ˈwaɪt̚ ˈswɛɾɚ z ˈsoʊkt/",
           "carefulSpeakerGuide": "my WHITE SWEAT-er / is SOAKED",
           "fastSpeechFeatures": [
-            "'Is' stays uncontracted in the caption but in fluent speech 'sweater's soaked' is equally natural; here the full form adds weight."
+            "\"sweater\": the /t/ is flapped, [ˈswɛɾɚ].",
+            "\"white sweater\": the /t/ of \"white\" is unreleased before /s/, [waɪt̚].",
+            "\"sweater is\": \"is\" reduces to [z] attached to the preceding vowel."
           ],
-          "intonationAndChunking": "my white SWEAT-er is SOAKED ↘ — focus on 'soaked', the damage itself.",
-          "keyDifference": "Careful delivery separates 'sweater is'; fluent delivery may contract it, keeping 'soaked' as the stressed endpoint either way."
+          "intonationAndChunking": "My WHITE SWEATer / is SOAKED. ↘ — focus on SOAKED, with a secondary accent on WHITE, since white makes the damage worse.",
+          "keyDifference": "Careful speech says [ˈswɛtɚ ɪz]; fluent speech flaps it to [ˈswɛɾɚz] and links straight into \"soaked\"."
         },
-        "naturalSpeechIpa": "/maɪ waɪt ˈswɛtɚ ɪz soʊkt/",
         "grammar": {
-          "structure": "Declarative clause: subject 'My white sweater' + copula 'is' + adjective 'soaked' expressing the resulting state.",
+          "structure": "Single main clause: subject noun phrase \"My white sweater\" + linking verb \"is\" + predicate adjective \"soaked\".",
           "points": [
             {
-              "label": "Result-state adjective",
+              "label": "Linking verb + participial adjective",
               "excerpt": "is soaked",
-              "explanation": "Like 'is swollen' in the clinic episode, the sentence reports the state that resulted from the act, not the act itself. The state is the evidence; the listener must supply who caused it — which is the accusation."
+              "explanation": "\"Soaked\" is a past participle used as an adjective describing the sweater's present state; it is not a passive action here, so no agent is implied."
             }
           ]
         },
-        "imagePrompt": "A young woman holding up a wet white sweater in a laundry room, looking upset, medium close shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young woman's hands holding up a soggy white knit sweater, water dripping from the sleeves onto a laundry room floor; her upset face slightly out of focus behind it; soft natural light from a side window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/maɪ ˈwaɪt̚ ˈswɛɾɚ z ˈsoʊkt/"
       }
     },
     {
       "id": "06",
       "text": "I used your basket, but it tipped over.",
       "speaker": "Brooke",
-      "ipa": "/aɪ juzd jɚ ˈbæskɪt bət ɪt tɪpt ˈoʊvɚ/",
+      "ipa": "/aɪ ˈjuzʤɚ ˈbæskət bəɾɪt ˈtɪpt ˈoʊvɚ/",
       "image": "rednote/live-lep027/06.webp",
       "sourcePanels": [
         6,
@@ -407,446 +404,454 @@
       ],
       "focus": "tipped over",
       "analysis": {
-        "translation": "我用了你的篮子，可是它翻倒了。",
+        "translation": "我是用了你的篮子装的，但它翻了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a natural partial defense. Brooke concedes she handled the clothes but shifts the last step to accident: she used the basket (a reasonable act), and the basket 'tipped over' (nobody's act). The grammar mirrors the argument — her clause has an agent, the accident clause has none.",
+          "status": "shared",
+          "explanation": "Yes — natural in American English and elsewhere; \"tipped over\" is the everyday phrasal verb for something falling onto its side.",
           "evidence": [
-            "'Tip over' is the standard phrasal verb for a container falling onto its side.",
-            "Concession with 'but' ('I did X, but Y happened') is the classic shape of a partial defense."
+            "\"tipped over\" is the standard informal phrasal verb for an object losing balance and falling on its side; \"fell down\" would be less precise.",
+            "\"your basket\" naturally means the laundry basket in context; Americans also say \"laundry basket\" or \"hamper\".",
+            "\"I used ..., but ...\" is a typical defensive concession that admits a good intention, then the accident."
           ]
         },
         "terms": [
           {
             "term": "tip over",
-            "chinese": "翻倒；倾覆",
-            "ipa": "/tɪp ˈoʊvɚ/",
-            "originalMeaning": "To fall or be knocked onto one's side, spilling the contents; used for baskets, cups, chairs, and anything that loses its balance.",
+            "chinese": "翻倒",
+            "ipa": "/ˈtɪp ˈoʊvɚ/",
+            "originalMeaning": "To fall or be knocked onto its side; here, the basket holding Eva's wet clothes fell over and spilled them.",
             "synonyms": [
-              "knock over",
               "fall over",
-              "overturn"
+              "topple over",
+              "keel over"
             ],
             "antonyms": [
               "stay upright",
-              "stand steady"
+              "stand up"
             ],
             "examples": [
-              "The laundry basket tipped over and the clothes spilled out.",
-              "Careful — that mug will tip over."
+              "The wind tipped over our trash cans last night.",
+              "Careful, that glass is about to tip over."
             ],
-            "historicalEvolution": "'Tip' in the sense 'tilt' is Middle English; with 'over' it describes completing the fall past the balance point."
+            "historicalEvolution": "Tip in the sense 'overturn, tilt' appears in late Middle English, possibly of Scandinavian origin; tip over as a phrasal verb is well established by the nineteenth century."
           },
           {
             "term": "basket",
-            "chinese": "（洗衣）篮子；筐",
-            "ipa": "/ˈbæskɪt/",
-            "originalMeaning": "Here a laundry basket: the open container for carrying clothes to and from the machines.",
+            "chinese": "洗衣篮",
+            "ipa": "/ˈbæskət/",
+            "originalMeaning": "A container woven or molded to carry things; here, the laundry basket in which Brooke put Eva's wet clothes.",
             "synonyms": [
               "laundry basket",
               "hamper"
             ],
-            "antonyms": [
-              "dryer",
-              "washer"
-            ],
+            "antonyms": [],
             "examples": [
-              "Put the clean clothes in the basket.",
-              "She carried the basket down to the laundry room."
+              "I carried a full basket of towels down to the basement.",
+              "She keeps a basket by the door for shoes."
             ],
-            "historicalEvolution": "An old word of uncertain origin, possibly Celtic; the laundry sense is a straightforward specialization of the container."
+            "historicalEvolution": "From Middle English basket, borrowed from Anglo-French; its earlier origin is uncertain."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ juzd jɔr ˈbæskɪt bʌt ɪt tɪpt ˈoʊvɚ/",
-          "fastIpa": "/aɪ juzd jɚ ˈbæskɪt bət ɪt tɪpt ˈoʊvɚ/",
-          "carefulSpeakerGuide": "I USED your BAS-ket, / but it TIPPED O-ver",
+          "slowIpa": "/aɪ ˈjuzd jɔr ˈbæskət | bʌt ɪt ˈtɪpt ˈoʊvɚ/",
+          "fastIpa": "/aɪ ˈjuzʤɚ ˈbæskət bəɾɪt ˈtɪpt ˈoʊvɚ/",
+          "carefulSpeakerGuide": "i USED your BAS-ket / but it TIPPED O-ver",
           "fastSpeechFeatures": [
-            "'Your' weakens to /jɚ/ and 'but' to /bət/ in fluent speech.",
-            "'Tipped over' links as /tɪptˈoʊvɚ/."
+            "\"used your\": /d/ + /j/ coalesce to [ʤ] and \"your\" weakens, giving [ˈjuzʤɚ].",
+            "\"but it\": the /t/ of \"but\" is flapped before the vowel, [bəɾɪt].",
+            "\"tipped over\": the /t/ links straight into \"over\", [ˈtɪptoʊvɚ]."
           ],
-          "intonationAndChunking": "I USED your basket ↘ / but it tipped O-ver ↘ — her action first, then the accident; focus on 'tipped over', the excuse.",
-          "keyDifference": "Careful delivery gives 'your' and 'but' full forms; fluent delivery weakens both and runs the defense as one breath."
+          "intonationAndChunking": "I USED your BASket, ↗ / but it TIPPED Over. ↘ — rise on the concession, fall on the excuse; focus on TIPPED OVER.",
+          "keyDifference": "Careful speech separates \"used your\" and \"but it\"; fluent speech merges them into [ˈjuzʤɚ] and [bəɾɪt]."
         },
-        "naturalSpeechIpa": "/aɪ juzd jɚ ˈbæskɪt bət ɪt tɪpt ˈoʊvɚ/",
         "grammar": {
-          "structure": "Two coordinated past-tense clauses joined by 'but': 'I used your basket' + 'it tipped over', with 'it' referring to the basket.",
+          "structure": "Two main clauses joined by \"but\": \"I used your basket\" + \"it tipped over\".",
           "points": [
             {
-              "label": "Agentless accident clause",
-              "excerpt": "it tipped over",
-              "explanation": "The second clause has no human agent — baskets tip over by themselves. Choosing the intransitive form removes Brooke from the spilling, which is precisely her defense: the plan was reasonable, the physics betrayed her."
+              "label": "Contrastive coordination with but",
+              "excerpt": "but it tipped over",
+              "explanation": "\"But\" sets the bad outcome against her reasonable action, presenting the spill as an accident rather than carelessness."
             },
             {
-              "label": "Possessive assigning ownership",
-              "excerpt": "your basket",
-              "explanation": "'Your' quietly notes the basket was Eva's own property, used for Eva's own clothes — a small fairness point embedded in a possessive."
+              "label": "Intransitive phrasal verb",
+              "excerpt": "tipped over",
+              "explanation": "Used intransitively, the basket is the thing that falls, so nobody is named as causing it. \"I tipped it over\" would admit fault."
             }
           ]
         },
-        "imagePrompt": "A blonde roommate in a laundry room explaining herself beside an overturned laundry basket with clothes spilled on the floor, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a plastic laundry basket lying on its side on a laundry room floor with wet clothes spilling out, a young woman crouching beside it reaching to pick them up, a washing machine behind her; soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈjuzʤɚ ˈbæskət bəɾɪt ˈtɪpt ˈoʊvɚ/"
       }
     },
     {
       "id": "07",
       "text": "You could have texted me before touching my stuff.",
       "speaker": "Eva",
-      "ipa": "/ju kʊd əv ˈtɛkstɪd mi bɪˈfɔr ˈtʌtʃɪŋ maɪ stʌf/",
+      "ipa": "/ju ˈkʊɾə ˈtɛkstɪd mi bəˈfɔr ˈtʌtʃɪŋ mə ˈstʌf/",
       "image": "rednote/live-lep027/07.webp",
       "sourcePanels": [
         9
       ],
       "focus": "could have texted me",
       "analysis": {
-        "translation": "你碰我东西之前本来可以先给我发个消息的。",
+        "translation": "你动我东西之前完全可以先给我发个消息啊。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'You could have…' is the standard American reproach for a skipped courtesy: it names the easy action that was available and not taken. 'Texted me' is the modern default for that quick warning, and 'before touching my stuff' sets the sequence she wanted: message first, hands second.",
+          "status": "shared",
+          "explanation": "Yes — natural, idiomatic reproach in present-day English; \"text\" as a verb and \"my stuff\" are everyday informal usage.",
           "evidence": [
-            "'Could have + participle' is the stock counterfactual reproach in American English.",
-            "'Text someone' as a verb is fully standard; 'my stuff' is the everyday word for one's belongings."
+            "\"could have texted me\" is the standard way to criticize someone for not doing something possible in the past.",
+            "\"text\" used as a verb is universal in modern English.",
+            "\"my stuff\" is the normal casual word for one's belongings; \"my things\" is slightly more neutral.",
+            "\"before touching\" with an -ing form after the preposition is the usual pattern."
           ]
         },
         "terms": [
           {
-            "term": "could have texted me",
-            "chinese": "本来可以给我发消息的（却没发）",
-            "ipa": "/kʊd həv ˈtɛkstɪd mi/",
-            "originalMeaning": "A reproach: messaging was possible and easy, and the failure to do it is the real complaint — not the moving itself.",
+            "term": "could have done",
+            "chinese": "本可以……（却没有）",
+            "ipa": "/ˈkʊd əv/",
+            "originalMeaning": "Says that something was possible in the past but did not happen, often as a reproach; here, Eva criticizes Brooke for not messaging her.",
             "synonyms": [
-              "should have messaged me",
-              "could have given me a heads-up"
+              "might have done",
+              "should have done"
             ],
             "antonyms": [
-              "had no way to reach me",
-              "couldn't have known"
+              "couldn't have done"
             ],
             "examples": [
-              "You could have texted me before inviting everyone.",
-              "He could have called me instead of just showing up."
+              "You could have told me the meeting was canceled.",
+              "We could have taken the train and saved an hour."
             ],
-            "historicalEvolution": "'Text' as a verb grew directly from the noun when SMS arrived in the 1990s–2000s; the counterfactual frame it sits in is centuries older."
+            "historicalEvolution": "Could, the past of can, combined with the perfect infinitive to express unrealized past possibility; well established since Early Modern English."
+          },
+          {
+            "term": "text someone",
+            "chinese": "给某人发短信",
+            "ipa": "/ˈtɛkst ˈsʌmˌwʌn/",
+            "originalMeaning": "To send someone a message from a phone; here, a quick heads-up Eva wanted before her clothes were moved.",
+            "synonyms": [
+              "message someone",
+              "shoot someone a text"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Text me when you get home so I know you're safe.",
+              "She texted her boss that she was running late."
+            ],
+            "historicalEvolution": "The verb sense developed from the noun text message around the early 2000s as mobile phone messaging spread."
           },
           {
             "term": "stuff",
-            "chinese": "东西；物品（口语总称）",
+            "chinese": "东西",
             "ipa": "/stʌf/",
-            "originalMeaning": "One's belongings in general, without naming them; in a dispute it draws a boundary — these things are mine, whatever they are.",
+            "originalMeaning": "Informal word for someone's belongings or things in general; here, Eva's laundry.",
             "synonyms": [
               "things",
-              "belongings",
-              "clothes"
+              "belongings"
             ],
-            "antonyms": [
-              "your own things",
-              "shared supplies"
-            ],
+            "antonyms": [],
             "examples": [
-              "Don't touch my stuff without asking.",
-              "She keeps her stuff on her side of the room."
+              "Can you move your stuff off the couch?",
+              "I packed all my stuff into two suitcases."
             ],
-            "historicalEvolution": "From Old French estoffe, 'material, equipment'; the word slid from 'material' to 'things in general', keeping a slightly dismissive tone."
+            "historicalEvolution": "From Old French estoffe, 'material, provisions'; it meant cloth or material in Middle English before broadening to 'things' in general."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ju kʊd həv ˈtɛkstɪd mi bɪˈfɔr ˈtʌtʃɪŋ maɪ stʌf/",
-          "fastIpa": "/ju kʊd əv ˈtɛkstɪd mi bɪˈfɔr ˈtʌtʃɪŋ maɪ stʌf/",
+          "slowIpa": "/ju ˈkʊd hæv ˈtɛkstəd mi bɪˈfɔr ˈtʌtʃɪŋ maɪ ˈstʌf/",
+          "fastIpa": "/ju ˈkʊɾə ˈtɛkstɪd mi bəˈfɔr ˈtʌtʃɪŋ mə ˈstʌf/",
           "carefulSpeakerGuide": "you COULD have TEXT-ed me / be-FORE TOUCH-ing my STUFF",
           "fastSpeechFeatures": [
-            "'Could have' compresses to /kʊdəv/ in fluent speech — the famous 'could've'.",
-            "The sequence word 'before' takes a secondary stress to mark the order she wanted."
+            "\"could have\": reduces to [ˈkʊɾə], with the /d/ flapped and \"have\" reduced to [ə].",
+            "\"before\": the first vowel weakens to [bə].",
+            "\"my\": may weaken to [mə] before the stressed noun."
           ],
-          "intonationAndChunking": "you COULD have texted me / before TOUCH-ing my STUFF ↘ — focus on 'could have texted', the road not taken.",
-          "keyDifference": "Careful delivery keeps 'could have' expanded; fluent delivery contracts it to 'could've' and links the whole reproach into one flowing clause."
+          "intonationAndChunking": "You COULD have TEXTed me / before TOUCHing my STUFF. ↘ — focus on COULD and TEXTED, the missed option; final fall on STUFF.",
+          "keyDifference": "Careful speech says \"could have\" as [kʊd hæv]; fluent speech crushes it to [ˈkʊɾə], the sound people sometimes misspell \"coulda\"."
         },
-        "naturalSpeechIpa": "/ju kʊd əv ˈtɛkstɪd mi bɪˈfɔr ˈtʌtʃɪŋ maɪ stʌf/",
         "grammar": {
-          "structure": "Declarative clause: subject 'you' + modal perfect 'could have texted' + object 'me' + temporal gerund clause 'before touching my stuff'.",
+          "structure": "Main clause \"You could have texted me\" + time adverbial prepositional phrase \"before touching my stuff\" containing a gerund phrase.",
           "points": [
             {
-              "label": "Modal perfect of reproach",
+              "label": "Modal perfect (could have + past participle)",
               "excerpt": "could have texted",
-              "explanation": "'Could have' plus the participle describes a past possibility that stayed unreal. The reproach works because the action was cheap and available; the grammar itself implies 'and you chose not to'."
+              "explanation": "Refers to a past possibility that was not taken, which implies criticism. \"You could text me\" would be a present or future suggestion instead."
             },
             {
-              "label": "'Before' + gerund",
+              "label": "Preposition + gerund",
               "excerpt": "before touching my stuff",
-              "explanation": "The temporal clause uses the gerund because its subject is the same 'you'; it pins the required order — the texting had to precede any touching — without repeating the subject."
+              "explanation": "After the preposition \"before\" the verb takes the -ing form; the subject is understood to be \"you\". \"Before you touched my stuff\" says the same with a full clause."
             }
           ]
         },
-        "imagePrompt": "A young woman with long dark hair telling her roommate she should have sent a text first, holding up her phone in a laundry room, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium two-shot of two young women facing each other in an apartment laundry room, one holding up her phone screen-out toward the other with a frustrated expression, the other looking down guiltily beside a basket of damp clothes; soft natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ju ˈkʊɾə ˈtɛkstɪd mi bəˈfɔr ˈtʌtʃɪŋ mə ˈstʌf/"
       }
     },
     {
       "id": "08",
       "text": "What happened here?",
       "speaker": "调解人",
-      "ipa": "/wʌt ˈhæpənd hɪr/",
+      "ipa": "/ˈwʌt̚ ˈhæpm̩ ˈhɪr/",
       "image": "rednote/live-lep027/08.webp",
       "sourcePanels": [
         10
       ],
       "focus": "happened here",
       "analysis": {
-        "translation": "这是怎么回事？",
+        "translation": "这是怎么了？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the standard American entry line for anyone walking into a disturbance. It is deliberately neutral: it asks for the story without accusing either side, which is why a mediator, a parent, or an RA all open with exactly this question.",
+          "status": "shared",
+          "explanation": "Yes — the standard question someone arriving at a conflict asks, natural everywhere.",
           "evidence": [
-            "'What happened here?' is the stock neutral opener for mediators and authorities.",
-            "The deictic 'here' covers the whole scene — the clothes, the shouting, the room."
+            "\"What happened here?\" is the routine opener for someone stepping into a dispute, asking for the story behind the scene.",
+            "Americans might also say \"What's going on here?\", which focuses on the ongoing argument rather than its cause."
           ]
         },
         "terms": [
           {
-            "term": "happen",
-            "chinese": "发生；出事",
-            "ipa": "/ˈhæpən/",
-            "originalMeaning": "To take place, especially unexpectedly; in this question it asks for the event that produced the current scene.",
+            "term": "What happened here?",
+            "chinese": "这里出什么事了？",
+            "ipa": "/ˈwʌt ˈhæpənd ˈhɪr/",
+            "originalMeaning": "A fixed question asking for an explanation of a scene or situation you have just come upon; here, the mediator asks to hear both sides.",
             "synonyms": [
-              "go on",
-              "take place",
-              "go down"
+              "What's going on here?",
+              "What's the problem?"
             ],
-            "antonyms": [
-              "(nothing)"
-            ],
+            "antonyms": [],
             "examples": [
-              "What happened here while I was out?",
-              "Tell me what happened at the meeting."
+              "There's glass all over the kitchen. What happened here?",
+              "The teacher walked in, saw the mess, and asked what happened here."
             ],
-            "historicalEvolution": "From 'hap', chance or luck (Old Norse happ); 'happen' still carries the sense of events befalling people by chance."
+            "historicalEvolution": "Happen comes from Middle English happenen, from hap, 'chance, luck', of Old Norse origin."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/wʌt ˈhæpənd hɪr/",
-          "fastIpa": "/wʌt ˈhæpənd hɪr/",
+          "slowIpa": "/ˈwʌt ˈhæpənd ˈhɪr/",
+          "fastIpa": "/ˈwʌt̚ ˈhæpm̩ ˈhɪr/",
           "carefulSpeakerGuide": "WHAT HAP-pened HERE?",
           "fastSpeechFeatures": [
-            "'Happened' is two syllables with the /d/ linked into 'here'."
+            "\"What\": the final /t/ is unreleased before /h/, [wʌt̚].",
+            "\"happened\": the unstressed syllable reduces to a syllabic nasal and the final /d/ is often dropped before /h/, [ˈhæpm̩]."
           ],
-          "intonationAndChunking": "WHAT happened HERE ↗ — an open rise inviting the story; focus shared between 'what' and 'here'.",
-          "keyDifference": "Careful and fluent delivery are the same; the question's neutrality is carried by its even, unhurried tone."
+          "intonationAndChunking": "What HAPPened HERE? ↘ — a wh-question with a fall; focus on HAPPENED.",
+          "keyDifference": "Careful speech gives \"happened\" two full syllables and a final /d/; fluent speech shrinks it to [ˈhæpm̩] and runs into \"here\"."
         },
-        "naturalSpeechIpa": "/wʌt ˈhæpənd hɪr/",
         "grammar": {
-          "structure": "Wh-question in the simple past: 'what' as subject + verb 'happened' + locative 'here', with no auxiliary because 'what' is the subject.",
+          "structure": "Wh-question with \"What\" as subject + past verb \"happened\" + place adverb \"here\".",
           "points": [
             {
-              "label": "'What' as subject",
-              "excerpt": "What happened here?",
-              "explanation": "Because 'what' is itself the subject, the question needs no 'did': compare 'What did you do?' where 'you' is the subject. This subject-question form keeps the focus on events rather than on any person's action — the mediator's neutrality is built into the grammar."
+              "label": "Subject wh-question (no do-support)",
+              "excerpt": "What happened",
+              "explanation": "Because \"what\" is the subject, the verb follows directly with no \"did\": \"What happened?\", not \"What did happen?\"."
             }
           ]
         },
-        "imagePrompt": "A young woman mediator stepping into a laundry room doorway, looking at two arguing roommates and a pile of clothes on the floor, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 wide shot of a residence-hall staff member stepping into a laundry room doorway with a concerned expression, two young women mid-argument beside a washer with clothes on the floor between them; overhead fluorescent light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwʌt̚ ˈhæpm̩ ˈhɪr/"
       }
     },
     {
       "id": "09",
       "text": "I heard shouting from the hallway.",
       "speaker": "调解人",
-      "ipa": "/aɪ hɝd ˈʃaʊtɪŋ frəm ðə ˈhɔlˌweɪ/",
+      "ipa": "/aɪ ˈhɝd ˈʃaʊɾɪŋ frəm ðə ˈhɔlweɪ/",
       "image": "rednote/live-lep027/09.webp",
       "sourcePanels": [
         11
       ],
       "focus": "from the hallway",
       "analysis": {
-        "translation": "我在走廊里就听见吵架声了。",
+        "translation": "我在走廊上就听到吵起来了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural and carefully chosen. The mediator justifies entering with evidence anyone can verify: the argument was audible from outside the room. 'Shouting' names what she heard without yet deciding who was right.",
+          "status": "shared",
+          "explanation": "Yes — natural in American English and elsewhere; \"hallway\" is the usual American word for a building's corridor.",
           "evidence": [
-            "'I heard…' plus a sound noun is the standard way to report being drawn to a disturbance.",
-            "Locating the listener ('from the hallway') establishes she was not part of the fight."
+            "\"hallway\" is the everyday American term for the passage outside rooms in a dorm or apartment building; \"corridor\" is more common in British institutional settings.",
+            "\"heard shouting\" uses a gerund as the object of a perception verb, the normal way to report a noise without naming the people.",
+            "\"from the hallway\" gives where the listener was; it is natural, though \"out in the hallway\" or \"all the way down the hall\" are also common."
           ]
         },
         "terms": [
           {
-            "term": "shouting",
-            "chinese": "喊叫声；吵架声",
-            "ipa": "/ˈʃaʊtɪŋ/",
-            "originalMeaning": "Loud voices raised in anger or excitement, heard as a noise event; as a gerund-noun it names the sound itself rather than any one shouter.",
+            "term": "hallway",
+            "chinese": "走廊",
+            "ipa": "/ˈhɔlˌweɪ/",
+            "originalMeaning": "A passage inside a building that connects rooms; here, the corridor outside the laundry room where the mediator was.",
             "synonyms": [
-              "yelling",
-              "raised voices",
-              "an argument (heard)"
+              "hall",
+              "corridor"
             ],
-            "antonyms": [
-              "whispering",
-              "silence",
-              "calm voices"
-            ],
+            "antonyms": [],
             "examples": [
-              "I heard shouting from the hallway.",
-              "The shouting woke the whole floor."
+              "Our neighbors leave their shoes out in the hallway.",
+              "I could smell popcorn all the way down the hallway."
             ],
-            "historicalEvolution": "'Shout' is Middle English, possibly imitative; the -ing form turns the act into a hearable event, which is what a witness reports."
+            "historicalEvolution": "A compound of hall + way, recorded in American English from the late nineteenth century."
           },
           {
-            "term": "hallway",
-            "chinese": "走廊；过道",
-            "ipa": "/ˈhɔlˌweɪ/",
-            "originalMeaning": "The corridor outside the rooms of an apartment or dorm; the neutral territory the mediator stood in.",
+            "term": "hear shouting",
+            "chinese": "听到吵闹声",
+            "ipa": "/ˈhɪr ˈʃaʊtɪŋ/",
+            "originalMeaning": "To hear people yelling, often as a sign of an argument; here, the reason the mediator came in.",
             "synonyms": [
-              "corridor",
-              "hall"
+              "hear yelling",
+              "hear raised voices"
             ],
-            "antonyms": [
-              "inside the room",
-              "the laundry room itself"
-            ],
+            "antonyms": [],
             "examples": [
-              "Voices carry down the hallway at night.",
-              "She waited in the hallway outside the office."
+              "We heard shouting next door and wondered if we should check on them.",
+              "I heard shouting outside, but it was just kids playing."
             ],
-            "historicalEvolution": "A compound of 'hall' (Old English heall, a large room) and 'way'; in American homes it narrowed to the connecting corridor."
+            "historicalEvolution": "Shout is of uncertain origin, recorded from Middle English; hear is from Old English hīeran."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ hɝd ˈʃaʊtɪŋ frʌm ðə ˈhɔlˌweɪ/",
-          "fastIpa": "/aɪ hɝd ˈʃaʊtɪŋ frəm ðə ˈhɔlˌweɪ/",
-          "carefulSpeakerGuide": "I HEARD SHOUT-ing / from the HALL-way",
+          "slowIpa": "/aɪ ˈhɝd ˈʃaʊtɪŋ frəm ðə ˈhɔlˌweɪ/",
+          "fastIpa": "/aɪ ˈhɝd ˈʃaʊɾɪŋ frəm ðə ˈhɔlweɪ/",
+          "carefulSpeakerGuide": "i HEARD SHOUT-ing / from the HALL-way",
           "fastSpeechFeatures": [
-            "'From' weakens to /frəm/ in fluent speech.",
-            "'Heard' is /hɝd/ with the r-colored vowel."
+            "\"shouting\": the /t/ between vowels is flapped, [ˈʃaʊɾɪŋ].",
+            "\"from\": weak form [frəm].",
+            "\"heard shouting\": the /d/ is lightly released or unreleased before /ʃ/."
           ],
-          "intonationAndChunking": "I heard SHOUT-ing from the HALL-way ↘ — focus on 'shouting', her reason for entering.",
-          "keyDifference": "Careful delivery gives 'from' a full vowel; fluent delivery weakens it and links the place phrase to the sound."
+          "intonationAndChunking": "I heard SHOUTing / from the HALLway. ↘ — focus on SHOUTING; a second, falling accent on HALLWAY.",
+          "keyDifference": "Careful speech gives [ˈʃaʊtɪŋ] a clear /t/ and full \"from\"; fluent speech flaps it to [ˈʃaʊɾɪŋ] and weakens \"from\" to [frəm]."
         },
-        "naturalSpeechIpa": "/aɪ hɝd ˈʃaʊtɪŋ frəm ðə ˈhɔlˌweɪ/",
         "grammar": {
-          "structure": "Declarative clause: subject 'I' + past verb 'heard' + object 'shouting' + source phrase 'from the hallway'.",
+          "structure": "Single main clause: subject \"I\" + past perception verb \"heard\" + gerund object \"shouting\" + source adverbial \"from the hallway\".",
           "points": [
             {
-              "label": "Perception verb with event object",
+              "label": "Perception verb + -ing form",
               "excerpt": "heard shouting",
-              "explanation": "'Heard' takes the event itself as its object — not a person, not a sentence. Reporting the sound rather than words she could not make out keeps her testimony exact: volume reached the hallway; content is still to be established."
+              "explanation": "The -ing form names an ongoing noise heard in progress; \"heard a shout\" would be a single cry."
+            },
+            {
+              "label": "Prepositional phrase of source",
+              "excerpt": "from the hallway",
+              "explanation": "Here the phrase describes where the speaker was when hearing it, explaining why she came in. Context, not grammar, makes this clear."
             }
           ]
         },
-        "imagePrompt": "A young woman standing in an apartment hallway outside a laundry room, explaining that she heard the argument from out there, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a resident adviser in a dormitory hallway pausing mid-step and turning toward a half-open laundry room door, head tilted as if listening to raised voices; warm hallway lighting. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈhɝd ˈʃaʊɾɪŋ frəm ðə ˈhɔlweɪ/"
       }
     },
     {
       "id": "10",
       "text": "She threw my laundry down and ruined my sweater!",
       "speaker": "Eva",
-      "ipa": "/ʃi θru maɪ ˈlɔndri daʊn ən ˈruɪnd maɪ ˈswɛtɚ/",
+      "ipa": "/ʃi ˈθru mə ˈlɔndri ˈdaʊn ən ˈruɪnd mə ˈswɛɾɚ/",
       "image": "rednote/live-lep027/10.webp",
       "sourcePanels": [
         13
       ],
       "focus": "ruined my sweater",
       "analysis": {
-        "translation": "她把我的衣服扔在地上，还把我的毛衣弄坏了！",
+        "translation": "她把我的衣服扔地上，还把我毛衣毁了！",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — natural accusation language for the mediator's retelling. 'Threw down' and 'ruined' are the escalated verbs of a complaint: where the first telling said 'dumped', the formal complaint upgrades to deliberate throwing and total damage — retellings to a third party routinely sharpen the verbs.",
+          "status": "shared",
+          "explanation": "Yes — a natural, heated complaint; \"ruined my sweater\" is very idiomatic, while \"threw my laundry down\" is acceptable though Americans often say \"threw my laundry on the floor\".",
           "evidence": [
-            "'Ruined' is the standard complaint verb for a garment damaged beyond use.",
-            "Complaints to a mediator conventionally restate the case in its strongest form."
+            "\"ruined my sweater\" is the everyday way to say clothing was damaged beyond use, with a deliberate note of exaggeration.",
+            "\"laundry\" means clothes being washed, natural in American English.",
+            "\"threw ... down\" works in speech, but \"threw my laundry on the floor\" or \"dumped my laundry on the floor\" names the destination more clearly."
           ]
         },
         "terms": [
           {
-            "term": "throw down",
-            "chinese": "（用力）扔下；摔在地上",
-            "ipa": "/θroʊ daʊn/",
-            "originalMeaning": "To cast something downward with force or contempt; in the accusation it claims the clothes were not placed but flung.",
-            "synonyms": [
-              "toss down",
-              "fling down"
-            ],
-            "antonyms": [
-              "set down",
-              "lay out",
-              "put in a basket"
-            ],
-            "examples": [
-              "She threw my laundry down like it was trash.",
-              "He threw down his bag and stormed out."
-            ],
-            "historicalEvolution": "'Throw' is Old English þrāwan, originally 'to twist, turn'; the modern casting sense won out, and 'down' fixes the direction of contempt."
-          },
-          {
             "term": "ruin",
-            "chinese": "毁掉；弄坏（到不能用的程度）",
+            "chinese": "毁掉",
             "ipa": "/ˈruɪn/",
-            "originalMeaning": "To damage something so badly it loses its use or value; for clothing it implies stains, stretching, or dirt that will not come out.",
+            "originalMeaning": "To damage something so badly that it is spoiled or useless; here, the white sweater is stained or soaked beyond saving, in Eva's view.",
             "synonyms": [
-              "destroy",
               "wreck",
+              "destroy",
               "spoil"
             ],
             "antonyms": [
-              "clean",
               "save",
-              "fix"
+              "fix",
+              "restore"
             ],
             "examples": [
-              "The mud ruined my white sweater.",
-              "One wash in hot water ruined the silk blouse."
+              "I spilled coffee on my laptop and ruined the keyboard.",
+              "The rain completely ruined our picnic."
             ],
-            "historicalEvolution": "From Latin ruina, 'a collapse, a falling down'; a ruined sweater has metaphorically collapsed as a wearable thing."
+            "historicalEvolution": "From Old French ruine, from Latin ruina, 'a collapse', related to ruere, 'to fall'; the verb dates to the sixteenth century."
+          },
+          {
+            "term": "throw something down",
+            "chinese": "把某物扔到地上",
+            "ipa": "/ˈθroʊ ˈsʌmθɪŋ ˈdaʊn/",
+            "originalMeaning": "To throw something onto the ground or floor, often roughly; here, Eva's exaggerated description of how her clothes were moved.",
+            "synonyms": [
+              "fling down",
+              "toss on the floor"
+            ],
+            "antonyms": [
+              "pick up",
+              "lay down gently"
+            ],
+            "examples": [
+              "He threw his keys down on the table and sighed.",
+              "She threw her bag down and collapsed on the couch."
+            ],
+            "historicalEvolution": "Throw is from Old English thrāwan, 'to twist, turn'; the sense 'hurl' arose in Middle English."
           },
           {
             "term": "laundry",
-            "chinese": "要洗（或刚洗好）的衣物",
+            "chinese": "要洗或刚洗的衣物",
             "ipa": "/ˈlɔndri/",
-            "originalMeaning": "Clothes and linens that need washing or have just been washed; the collective noun for the whole load.",
+            "originalMeaning": "Clothes and linens that need washing or have just been washed; here, Eva's load from the washer.",
             "synonyms": [
-              "the wash",
-              "clothes (to wash)"
+              "washing",
+              "clothes"
             ],
-            "antonyms": [
-              "groceries",
-              "dishes"
-            ],
+            "antonyms": [],
             "examples": [
-              "She carried the laundry downstairs.",
-              "The laundry came back smelling of mildew."
+              "I have a mountain of laundry to fold.",
+              "Can you throw my laundry in the dryer?"
             ],
-            "historicalEvolution": "From Old French lavanderie, from Latin lavare, 'to wash'; the word names both the clothes and, in other uses, the room or business."
+            "historicalEvolution": "From Middle English lavendrie, from Old French, ultimately from Latin lavare, 'to wash'; the sense 'clothes to be washed' is later."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ʃi θru maɪ ˈlɔndri daʊn ænd ˈruɪnd maɪ ˈswɛtɚ/",
-          "fastIpa": "/ʃi θru maɪ ˈlɔndri daʊn ən ˈruɪnd maɪ ˈswɛtɚ/",
-          "carefulSpeakerGuide": "she THREW my LAUN-dry DOWN / and RU-ined my SWEAT-er!",
+          "slowIpa": "/ʃi ˈθru maɪ ˈlɔndri ˈdaʊn | ənd ˈruɪnd maɪ ˈswɛtɚ/",
+          "fastIpa": "/ʃi ˈθru mə ˈlɔndri ˈdaʊn ən ˈruɪnd mə ˈswɛɾɚ/",
+          "carefulSpeakerGuide": "she THREW my LAUN-dry DOWN / and RU-ined my SWEAT-er",
           "fastSpeechFeatures": [
-            "'And' reduces to /ən/; 'ruined' is two syllables /ˈruɪnd/.",
-            "The exclamation keeps both verbs at full stress."
+            "\"and\": reduces to [ən] between the two clauses.",
+            "\"sweater\": flapped /t/, [ˈswɛɾɚ].",
+            "\"my\": weakens to [mə] in both phrases before the stressed noun."
           ],
-          "intonationAndChunking": "she THREW my laundry DOWN / and RU-ined my SWEAT-er ↘! — two charges in one fall; focus on 'threw down' and 'ruined'.",
-          "keyDifference": "Careful delivery separates the two charges; fluent delivery links them with a reduced 'and', sharpening the one-two rhythm of the complaint."
+          "intonationAndChunking": "She THREW my LAUNdry DOWN / and RUINED my SWEATer! ↘ — two groups, rising energy; strongest focus on RUINED.",
+          "keyDifference": "Careful speech keeps full \"and\" and \"my\"; fluent speech reduces them to [ən] and [mə], letting the stressed verbs carry the anger."
         },
-        "naturalSpeechIpa": "/ʃi θru maɪ ˈlɔndri daʊn ən ˈruɪnd maɪ ˈswɛtɚ/",
         "grammar": {
-          "structure": "Declarative exclamation with compound predicate: 'threw my laundry down' + 'ruined my sweater', sharing the subject 'she'.",
+          "structure": "Subject \"She\" + two coordinated past-tense predicates: \"threw my laundry down\" and \"ruined my sweater\".",
           "points": [
             {
-              "label": "Compound predicate as charge sheet",
-              "excerpt": "threw my laundry down and ruined my sweater",
-              "explanation": "Two verbs list two offenses — the act and the damage — in the order a complaint needs: what she did, then what it cost. The parallelism of 'my laundry / my sweater' keeps the victim's property at the center of both."
+              "label": "Separable phrasal verb with object in the middle",
+              "excerpt": "threw my laundry down",
+              "explanation": "The particle \"down\" can follow the object; \"threw down my laundry\" is also grammatical, but putting the object first is more common in speech."
             },
             {
-              "label": "Verb escalation in retelling",
-              "excerpt": "threw my laundry down and ruined my sweater",
-              "explanation": "Compare Eva's first version ('dumped'): before the mediator, the verbs harden. Recognizing this pattern matters for learners — the same event gains stronger verbs each time it is retold as a grievance."
+              "label": "Coordinated predicates sharing a subject",
+              "excerpt": "and ruined my sweater",
+              "explanation": "\"She\" is not repeated; the two verbs present the actions as a sequence of cause and result."
             }
           ]
         },
-        "imagePrompt": "A young woman with long dark hair making an emotional complaint to a mediator in a laundry room, gesturing at clothes on the floor and her wet sweater, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of an upset young woman holding a damp, crumpled white sweater toward a calm adult mediator in a dorm laundry room, pointing with her other hand at her roommate standing by the washer; natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ʃi ˈθru mə ˈlɔndri ˈdaʊn ən ˈruɪnd mə ˈswɛɾɚ/"
       }
     },
     {
       "id": "11",
       "text": "I didn't mean to.",
       "speaker": "Brooke",
-      "ipa": "/aɪ ˈdɪdənt min tə/",
+      "ipa": "/aɪ ˈdɪdn̩ ˈmin tə/",
       "image": "rednote/live-lep027/11.webp",
       "sourcePanels": [
         15
@@ -855,205 +860,194 @@
       "analysis": {
         "translation": "我不是故意的。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the classic American short apology-defense. 'I didn't mean to' denies intention while leaving the act itself admitted; the missing infinitive ('do it', 'ruin it') is supplied by the accusation it answers. It is the natural counterpart to Eva's earlier 'I wasn't trying to be rude'.",
+          "status": "shared",
+          "explanation": "Yes — the standard apology-excuse in all varieties of English.",
           "evidence": [
-            "'I didn't mean to' is a stock phrase; native speakers rarely complete it when the act is obvious.",
-            "Denying intent is the standard first move in American apologies for accidents."
+            "\"I didn't mean to\" is a fixed way to say an action or result was unintentional.",
+            "The bare \"to\" stands for the whole verb phrase (\"ruin your sweater\"), which is ordinary ellipsis in speech."
           ]
         },
         "terms": [
           {
-            "term": "mean to",
-            "chinese": "本意是；故意要（做某事）",
-            "ipa": "/min tə/",
-            "originalMeaning": "To intend; 'didn't mean to' separates what happened from what was wanted, claiming the harm was accidental.",
+            "term": "didn't mean to",
+            "chinese": "不是故意的",
+            "ipa": "/ˈdɪdənt ˈmin tu/",
+            "originalMeaning": "Says that you did something by accident, not on purpose; here, Brooke denies intending to damage the sweater.",
             "synonyms": [
-              "intend to",
-              "plan to",
-              "do on purpose (opposite)"
+              "it was an accident",
+              "didn't do it on purpose"
             ],
             "antonyms": [
-              "do it on purpose",
-              "mean it"
+              "did it on purpose",
+              "meant to"
             ],
             "examples": [
-              "I didn't mean to step on your foot.",
-              "She didn't mean to leave the clothes there."
+              "Sorry I stepped on your foot. I didn't mean to.",
+              "I didn't mean to hurt your feelings."
             ],
-            "historicalEvolution": "'Mean' in the intention sense is Old English mǣnan, 'to signify, intend'; the apology formula is its most common modern home."
+            "historicalEvolution": "Mean in the sense 'intend' comes from Old English mǣnan; mean to + verb for intention is long established."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ ˈdɪdənt min tu/",
-          "fastIpa": "/aɪ ˈdɪdənt min tə/",
-          "carefulSpeakerGuide": "I DID-n't MEAN to",
+          "slowIpa": "/aɪ ˈdɪdənt ˈmin tu/",
+          "fastIpa": "/aɪ ˈdɪdn̩ ˈmin tə/",
+          "carefulSpeakerGuide": "i DID-n't MEAN to",
           "fastSpeechFeatures": [
-            "'Didn't' is /ˈdɪdənt/; final 'to' weakens to /tə/ in fluent speech.",
-            "The phrase trails with the stress on 'mean', the intention being denied."
+            "\"didn't\": the /t/ is dropped before /m/ and the vowel becomes a syllabic /n̩/, [ˈdɪdn̩].",
+            "\"to\": a stranded \"to\" at the end often keeps a fuller vowel, but in quick speech it can be [tə]."
           ],
-          "intonationAndChunking": "I DID-n't MEAN to ↘ — a short falling defense; the unfinished infinitive hangs, understood by everyone.",
-          "keyDifference": "Careful delivery pronounces 'to' fully; fluent delivery weakens it, and the whole phrase compresses into a single apologetic unit."
+          "intonationAndChunking": "I DIDn't MEAN to. ↘ — focus on MEAN, with a falling, slightly pleading tone.",
+          "keyDifference": "Careful speech pronounces the /t/ in \"didn't\"; fluent speech gives [ˈdɪdn̩] and blends straight into \"mean\"."
         },
-        "naturalSpeechIpa": "/aɪ ˈdɪdənt min tə/",
         "grammar": {
-          "structure": "Negative declarative clause with ellipsis: subject 'I' + 'didn't mean' + infinitive marker 'to', its verb phrase ('do it') omitted as recoverable.",
+          "structure": "Main clause \"I didn't mean\" + infinitive marker \"to\" with the verb phrase left out.",
           "points": [
             {
-              "label": "Stranded 'to' ellipsis",
-              "excerpt": "didn't mean to",
-              "explanation": "English allows the infinitive's verb to be dropped when context supplies it, leaving 'to' stranded at the end. The omission is not laziness: repeating 'ruin your sweater' would re-accuse herself; the silence lets the denial stand alone."
-            },
-            {
-              "label": "Intent vs. outcome split",
-              "excerpt": "didn't mean",
-              "explanation": "The sentence concedes the outcome (the sweater is wet) while contesting only the intention. American dispute talk treats this split as meaningful: accidents call for repair, not punishment — which is where the mediator takes it next."
+              "label": "Verb phrase ellipsis after to",
+              "excerpt": "mean to",
+              "explanation": "\"To\" stands in for the omitted action (\"to ruin it\"), which is clear from the previous line. Repeating the verb would sound stiff."
             }
           ]
         },
-        "imagePrompt": "A blonde roommate in a laundry room looking regretful, hands raised slightly in a 'not on purpose' gesture, medium close shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 close-up of a young woman in a laundry room with an apologetic face, palms raised, speaking to someone off frame, a washing machine softly blurred behind her; soft natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈdɪdn̩ ˈmin tə/"
       }
     },
     {
       "id": "12",
       "text": "I just needed the washer.",
       "speaker": "Brooke",
-      "ipa": "/aɪ dʒʌst ˈnidɪd ðə ˈwɑʃɚ/",
+      "ipa": "/aɪ ʤəs ˈniɾɪd ðə ˈwɑʃɚ/",
       "image": "rednote/live-lep027/12.webp",
       "sourcePanels": [
         16
       ],
       "focus": "needed the washer",
       "analysis": {
-        "translation": "我只是需要用一下洗衣机而已。",
+        "translation": "我就是要用一下洗衣机而已。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — Brooke restates her defense in its smallest form. 'Just' shrinks her motive to a single ordinary need, and repeating 'needed the washer' (the fuller version of her earlier 'I needed it') closes her side of the story: necessity, not malice.",
+          "explanation": "Yes — natural American English; \"the washer\" is the typically American name for the washing machine.",
           "evidence": [
-            "'Just' as a minimizer is the standard way to plead an ordinary motive.",
-            "Restating the core claim in fuller form is a natural closing move in an argument."
+            "\"the washer\" is everyday American usage; British speakers would more often say \"the washing machine\".",
+            "\"just\" softens the excuse, presenting her need as simple and reasonable."
           ]
         },
         "terms": [
           {
-            "term": "just needed",
-            "chinese": "只是需要……而已（没有别的意思）",
-            "ipa": "/dʒʌst ˈnidɪd/",
-            "originalMeaning": "'Just' minimizes: the need was simple, single, and reasonable — nothing personal against Eva.",
+            "term": "just",
+            "chinese": "只是",
+            "ipa": "/ʤʌst/",
+            "originalMeaning": "Used to minimize what follows, meaning only or simply; here, Brooke downplays her motive to sound reasonable.",
             "synonyms": [
-              "only needed",
-              "simply needed"
+              "only",
+              "simply",
+              "merely"
             ],
-            "antonyms": [
-              "deliberately targeted",
-              "went out of my way"
-            ],
+            "antonyms": [],
             "examples": [
-              "I just needed the washer for one load.",
-              "He just needed a quiet room to study."
+              "I was just asking a question.",
+              "We just want to get home before dark."
             ],
-            "historicalEvolution": "The minimizing 'just' descends from the sense 'exactly, no more than this' — the speaker draws a small circle around her motive."
+            "historicalEvolution": "From Latin iustus, 'righteous, exact', via Old French; the adverb 'exactly' sense led to 'only, simply' by the seventeenth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ dʒʌst ˈnidɪd ðə ˈwɑʃɚ/",
-          "fastIpa": "/aɪ dʒʌst ˈnidɪd ðə ˈwɑʃɚ/",
-          "carefulSpeakerGuide": "I JUST NEED-ed / the WASH-er",
+          "slowIpa": "/aɪ ˈʤʌst ˈnidəd ðə ˈwɑʃɚ/",
+          "fastIpa": "/aɪ ʤəs ˈniɾɪd ðə ˈwɑʃɚ/",
+          "carefulSpeakerGuide": "i JUST NEED-ed the WASH-er",
           "fastSpeechFeatures": [
-            "'Just' may lighten to /dʒəst/; 'needed the' links as /ˈnidɪdðə/."
+            "\"just needed\": the /t/ of \"just\" is dropped before /n/, [ʤəs].",
+            "\"needed\": the middle /d/ is flapped, [ˈniɾɪd].",
+            "\"needed the\": the final /d/ is barely released before /ð/."
           ],
-          "intonationAndChunking": "I just NEED-ed the WASH-er ↘ — focus on 'just' and 'washer': the smallness and the object of the need.",
-          "keyDifference": "Careful delivery separates each word; fluent delivery links 'needed‿the' and lets 'just' shrink, matching the smallness it claims."
+          "intonationAndChunking": "I just NEEDed the WASHer. ↘ — focus on NEEDED; the fall on WASHER sounds defensive.",
+          "keyDifference": "Careful speech keeps \"just\" with its /t/; fluent speech reduces it to [ʤəs] and flaps \"needed\"."
         },
-        "naturalSpeechIpa": "/aɪ dʒʌst ˈnidɪd ðə ˈwɑʃɚ/",
         "grammar": {
-          "structure": "Complete declarative clause: subject 'I' + minimizer 'just' + past verb 'needed' + object 'the washer'.",
+          "structure": "Single main clause: subject \"I\" + focusing adverb \"just\" + past verb \"needed\" + object \"the washer\".",
           "points": [
             {
-              "label": "Full noun replacing pronoun",
-              "excerpt": "needed the washer",
-              "explanation": "Earlier she said 'I needed it'; now, before the mediator, the pronoun expands to the full noun 'the washer'. Formal retellings for a third party replace pronouns with names — the grammar upgrades with the audience."
-            },
-            {
-              "label": "Mid-position minimizer",
+              "label": "Focusing adverb before the verb",
               "excerpt": "just needed",
-              "explanation": "'Just' sits before the verb it shrinks; moving it changes the claim — 'I needed just the washer' would mean the washer and nothing else, while here it shrinks her whole motive."
+              "explanation": "\"Just\" sits before the main verb and limits the claim: her only purpose was using the machine, nothing hostile."
             }
           ]
         },
-        "imagePrompt": "A blonde roommate calmly restating her side to a mediator in a laundry room, gesturing at the washing machine, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman holding an overflowing laundry basket and gesturing toward a washing machine as she explains herself to an adult mediator, in a bright apartment-building laundry room; natural daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ʤəs ˈniɾɪd ðə ˈwɑʃɚ/"
       }
     },
     {
       "id": "13",
       "text": "Let's take a step back.",
       "speaker": "调解人",
-      "ipa": "/lɛts teɪk ə stɛp bæk/",
+      "ipa": "/lɛts ˈteɪk ə ˈstɛp̚ ˈbæk/",
       "image": "rednote/live-lep027/13.webp",
       "sourcePanels": [
         17
       ],
       "focus": "take a step back",
       "analysis": {
-        "translation": "我们先冷静一下，退一步看。",
+        "translation": "咱们先冷静一下。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the mediator's signature move, in the standard American formula. 'Take a step back' is the idiom for pausing a heated exchange to regain perspective, and the 'let's' form includes the mediator in the reset instead of ordering the two women to calm down.",
+          "status": "shared",
+          "explanation": "Yes — a very common idiom in American English, typical of mediators, managers and counselors calming a dispute.",
           "evidence": [
-            "'Let's take a step back' is a stock de-escalation phrase in American workplaces and mediations.",
-            "The physical image (stepping back from something too close) is universally understood."
+            "\"take a step back\" is a fixed figurative phrase for pausing to calm down and look at the situation more objectively.",
+            "\"Let's\" proposes it as a joint action, which sounds cooperative rather than bossy."
           ]
         },
         "terms": [
           {
             "term": "take a step back",
-            "chinese": "退一步；先停下来冷静看全局",
-            "ipa": "/teɪk ə stɛp bæk/",
-            "originalMeaning": "To pause and distance oneself from a heated or tangled situation in order to see it clearly and calmly.",
+            "chinese": "冷静下来，退一步看",
+            "ipa": "/ˈteɪk ə ˈstɛp ˈbæk/",
+            "originalMeaning": "To pause and calm down so you can think about a situation more clearly or objectively; literally, to move one step backward. Here, the mediator stops the argument.",
             "synonyms": [
-              "pause and regroup",
-              "step back and breathe",
-              "cool down"
+              "calm down",
+              "cool off",
+              "take a breather"
             ],
             "antonyms": [
               "escalate",
-              "charge ahead",
               "dig in"
             ],
             "examples": [
-              "Let's take a step back and look at the whole schedule.",
-              "When the meeting got heated, she suggested everyone take a step back."
+              "Before you send that angry email, take a step back and reread it tomorrow.",
+              "We need to take a step back and figure out what the client actually wants."
             ],
-            "historicalEvolution": "A modern idiom built on the literal act: a painter steps back from the canvas to see the whole picture, and the metaphor transferred to arguments."
+            "historicalEvolution": "The literal phrase is old; the figurative sense of stepping away to gain perspective became common in the late twentieth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/lɛts teɪk ə stɛp bæk/",
-          "fastIpa": "/lɛts teɪk ə stɛp bæk/",
-          "carefulSpeakerGuide": "let's TAKE / a STEP BACK",
+          "slowIpa": "/ˈlɛts ˈteɪk ə ˈstɛp ˈbæk/",
+          "fastIpa": "/lɛts ˈteɪk ə ˈstɛp̚ ˈbæk/",
+          "carefulSpeakerGuide": "let's TAKE a STEP BACK",
           "fastSpeechFeatures": [
-            "'Let's' is one syllable; the phrase keeps an even, calming rhythm with stress on 'step back'."
+            "\"take a\": /k/ links into the weak article, [ˈteɪkə].",
+            "\"step back\": the /p/ is unreleased before /b/, [stɛp̚ bæk]."
           ],
-          "intonationAndChunking": "let's take a STEP BACK ↘ — a slow, level fall designed to lower the room's temperature.",
-          "keyDifference": "Careful and fluent delivery are identical; mediators deliver this line deliberately unreduced, as a pacing device."
+          "intonationAndChunking": "Let's take a STEP BACK. ↘ — one calm, falling group; focus on STEP BACK.",
+          "keyDifference": "Careful speech releases the /p/ in \"step\"; fluent speech holds it unreleased and moves straight to \"back\"."
         },
-        "naturalSpeechIpa": "/lɛts teɪk ə stɛp bæk/",
         "grammar": {
-          "structure": "Inclusive imperative: 'let's' (let + us) + verb phrase 'take a step back'.",
+          "structure": "First-person plural imperative with \"Let's\" + verb phrase \"take a step back\".",
           "points": [
             {
-              "label": "Inclusive 'let's'",
-              "excerpt": "Let's take a step back",
-              "explanation": "'Let's' grammatically includes the speaker, so the instruction lands as a joint move rather than a command to the two disputants. Mediators choose this form precisely because an order ('Calm down') usually escalates, while a shared step back does not."
+              "label": "Let's + bare infinitive",
+              "excerpt": "Let's take",
+              "explanation": "\"Let's\" (let us) makes a suggestion that includes the speaker; the verb that follows has no \"to\"."
             },
             {
-              "label": "Idiom with literal anchor",
-              "excerpt": "a step back",
-              "explanation": "The phrase keeps its countable noun: one step, a small, doable distance. The modesty of 'a step' is part of the persuasion — nobody is asked to abandon their position, only to view it from one step away."
+              "label": "Fixed expression",
+              "excerpt": "take a step back",
+              "explanation": "Used figuratively as a whole; nobody is meant to physically move."
             }
           ]
         },
-        "imagePrompt": "A young woman mediator holding up both palms gently between two roommates in a laundry room, asking everyone to pause, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium wide shot of a calm adult mediator standing between two upset young women in a laundry room, both hands raised gently in a calming gesture; soft natural light from a window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/lɛts ˈteɪk ə ˈstɛp̚ ˈbæk/"
       }
     },
     {
@@ -1061,633 +1055,634 @@
       "text": "Brooke, rewash the sweater.",
       "sourceText": "Brooke rewash the sweater,",
       "speaker": "调解人",
-      "ipa": "/brʊk riˈwɑʃ ðə ˈswɛtɚ/",
+      "ipa": "/ˈbruk riˈwɑʃ ðə ˈswɛɾɚ/",
       "image": "rednote/live-lep027/14.webp",
       "sourcePanels": [
         18
       ],
       "focus": "rewash the sweater",
       "analysis": {
-        "translation": "Brooke，把这件毛衣重新洗一遍。",
+        "translation": "Brooke，你把毛衣重新洗一遍。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a natural mediator's assignment, built on the productive prefix 're-': to wash again. Note the burned-in caption omits the comma after the name ('Brooke rewash the sweater'), which in print could momentarily read as if Brooke were the subject of a statement; standard writing sets a vocative off with a comma, as this card does. The spoken instruction is identical either way.",
+          "status": "shared",
+          "explanation": "Yes — grammatical and understandable, but as a bare imperative it sounds like an order; an American mediator would more often soften it: \"Brooke, why don't you rewash the sweater?\" or \"Brooke, you'll rewash the sweater.\"",
           "evidence": [
-            "'Rewash' follows the regular re- pattern ('redo', 'rewrite', 'reheat') and is instantly understood.",
-            "Written standard: a name used in direct address is set off by a comma — the caption's missing comma is a punctuation slip, noted here rather than copied."
+            "\"rewash\" is a real, ordinary verb (re- + wash), common in talk about laundry.",
+            "The bare imperative after a name is natural from a parent or boss; from a neutral mediator it reads as more direct than usual.",
+            "\"the sweater\" uses the definite article because everyone knows which sweater is meant."
           ]
         },
         "terms": [
           {
             "term": "rewash",
-            "chinese": "重新洗一遍；再洗一次",
+            "chinese": "重新洗",
             "ipa": "/riˈwɑʃ/",
-            "originalMeaning": "To wash something again, because the first wash was interrupted, incomplete, or — here — because the item got dirty after washing.",
+            "originalMeaning": "To wash something again; here, the remedy Brooke must provide for the dirtied sweater.",
             "synonyms": [
               "wash again",
-              "run it through again"
+              "run through again"
             ],
-            "antonyms": [
-              "throw away",
-              "leave it dirty"
-            ],
+            "antonyms": [],
             "examples": [
-              "Please rewash the sweater to get the floor dirt out.",
-              "The towels smelled musty, so she rewashed them."
+              "The towels still smelled, so I had to rewash them.",
+              "Rewash any dishes that come out of the dishwasher with spots."
             ],
-            "historicalEvolution": "The prefix 're-' (Latin, 'again, back') attaches freely to English verbs; 'rewash' is a transparent modern formation on that ancient pattern."
+            "historicalEvolution": "Formed from the prefix re-, 'again', and wash; recorded from the nineteenth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/brʊk riˈwɑʃ ðə ˈswɛtɚ/",
-          "fastIpa": "/brʊk riˈwɑʃ ðə ˈswɛtɚ/",
-          "carefulSpeakerGuide": "BROOKE, / re-WASH the SWEAT-er",
+          "slowIpa": "/ˈbruk | riˈwɑʃ ðə ˈswɛtɚ/",
+          "fastIpa": "/ˈbruk riˈwɑʃ ðə ˈswɛɾɚ/",
+          "carefulSpeakerGuide": "BROOKE / re-WASH the SWEAT-er",
           "fastSpeechFeatures": [
-            "'Rewash' stresses its second syllable; the prefix is a full /ri/ in careful delivery, weakening slightly in fast speech."
+            "\"sweater\": flapped /t/, [ˈswɛɾɚ].",
+            "\"rewash the\": /ʃ/ runs straight into /ð/ with no gap."
           ],
-          "intonationAndChunking": "BROOKE ↗ / re-WASH the SWEAT-er ↘ — the name assigns, then the task falls; focus on 'rewash', the remedy.",
-          "keyDifference": "Careful delivery pauses after the name; fluent delivery links straight into the task while keeping the vocative pause audible."
+          "intonationAndChunking": "BROOKE, ↗ / reWASH the SWEATer. ↘ — the name rises to get attention; focus on reWASH, falling to the end.",
+          "keyDifference": "Careful speech pauses after the name and gives a clear /t/ in \"sweater\"; fluent speech runs on and flaps it."
         },
-        "naturalSpeechIpa": "/brʊk riˈwɑʃ ðə ˈswɛtɚ/",
         "grammar": {
-          "structure": "Imperative clause with leading vocative: 'Brooke' + verb 'rewash' + object 'the sweater', the subject 'you' understood.",
+          "structure": "Vocative \"Brooke,\" + imperative clause \"rewash the sweater\".",
           "points": [
             {
-              "label": "Vocative punctuation",
-              "excerpt": "Brooke, rewash",
-              "explanation": "The comma after 'Brooke' marks her as the person addressed, leaving the imperative's hidden 'you' to do the commanding. Without it, print readers can stumble — one reason captions are transcribed here with standard punctuation restored."
+              "label": "Imperative",
+              "excerpt": "rewash the sweater",
+              "explanation": "The base verb with no subject gives a direct instruction; the name before it tells who must do it."
             },
             {
-              "label": "Productive 're-'",
+              "label": "Prefix re- (again)",
               "excerpt": "rewash",
-              "explanation": "The prefix converts any completed action into its remedy: the sweater was washed, the wash was undone by the floor, so the solution is the same verb with 're-'. Mediators love such verbs because the fix mirrors the harm."
+              "explanation": "\"Re-\" adds the meaning 'again'; it is written solid, with no hyphen, in American usage."
             }
           ]
         },
-        "imagePrompt": "A young woman mediator turning to a blonde roommate and assigning her a task, holding up the wet white sweater in a laundry room, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of an adult mediator in a laundry room gesturing toward a washing machine while looking at a young woman who reluctantly holds a damp white sweater; a second young woman watches with folded arms; soft daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈbruk riˈwɑʃ ðə ˈswɛɾɚ/"
       }
     },
     {
       "id": "15",
       "text": "Eva, set a timer next time.",
       "speaker": "调解人",
-      "ipa": "/ˈivə sɛt ə ˈtaɪmɚ nɛkst taɪm/",
+      "ipa": "/ˈivə ˈsɛɾə ˈtaɪmɚ ˈnɛks ˈtaɪm/",
       "image": "rednote/live-lep027/15.webp",
       "sourcePanels": [
         19
       ],
       "focus": "set a timer",
       "analysis": {
-        "translation": "Eva，下次记得定个闹钟（提醒自己收衣服）。",
+        "translation": "Eva，下次你定个闹钟。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the balanced second half of the settlement: Brooke repairs the damage, Eva prevents the cause. 'Set a timer' is the everyday American fix for laundry forgetfulness, and 'next time' turns the instruction forward instead of relitigating the past. The name in the burned-in caption is 'Eva'; a separate auto-transcript elsewhere renders it 'Ava', which is wrong — the caption on screen is authoritative.",
+          "status": "shared",
+          "explanation": "Yes — natural, everyday instruction in American English and elsewhere.",
           "evidence": [
-            "'Set a timer' is the standard reminder strategy for shared laundry rooms.",
-            "Balanced settlements assign one action to each side; the parallel structure ('Brooke, … / Eva, …') enacts the fairness."
+            "\"set a timer\" is the standard collocation; \"put a timer\" or \"make a timer\" would be wrong.",
+            "\"next time\" at the end, without \"the\", is the normal way to give advice for the future."
           ]
         },
         "terms": [
           {
             "term": "set a timer",
-            "chinese": "定一个计时器（闹钟提醒）",
-            "ipa": "/sɛt ə ˈtaɪmɚ/",
-            "originalMeaning": "To start a countdown that will alert you when time is up; for laundry, the timer rings when the wash cycle ends.",
+            "chinese": "定个计时器",
+            "ipa": "/ˈsɛt ə ˈtaɪmɚ/",
+            "originalMeaning": "To program a clock or phone to signal when a period of time has passed; here, so Eva remembers to collect her laundry.",
             "synonyms": [
-              "start a timer",
-              "set an alarm"
+              "set an alarm",
+              "set a reminder"
             ],
-            "antonyms": [
-              "forget about it",
-              "guess the time"
-            ],
+            "antonyms": [],
             "examples": [
-              "Set a timer for 40 minutes when you start the wash.",
-              "I always set a timer so my clothes never sit."
+              "Set a timer for twelve minutes so the cookies don't burn.",
+              "I set a timer on my phone to remind me to take a break."
             ],
-            "historicalEvolution": "'Timer' is the agent noun from 'time' (Old English tīma); phone-era English made 'set a timer' a daily phrase."
+            "historicalEvolution": "Set in the sense 'adjust a device' dates from the nineteenth century; timer for a device that measures time is nineteenth- to twentieth-century."
           },
           {
             "term": "next time",
-            "chinese": "下次（将来再遇到这种情况时）",
-            "ipa": "/nɛkst taɪm/",
-            "originalMeaning": "On the future occasion like this one; the phrase that converts a dispute's lesson into a rule.",
+            "chinese": "下次",
+            "ipa": "/ˈnɛks(t) ˈtaɪm/",
+            "originalMeaning": "On the next occasion; often used to give advice so a mistake isn't repeated, as here.",
             "synonyms": [
-              "from now on",
-              "in the future"
+              "in the future",
+              "from now on"
             ],
             "antonyms": [
-              "last time",
-              "this time (the disputed one)"
+              "last time"
             ],
             "examples": [
-              "Next time, set a timer and take them out right away.",
-              "Next time we'll book the tickets earlier."
+              "Next time, call ahead and they'll have it ready.",
+              "Bring a jacket next time; it gets cold at night."
             ],
-            "historicalEvolution": "'Next' (Old English nīehst, 'nearest') applied to occasions: the nearest future repetition of the situation."
+            "historicalEvolution": "A plain combination of next (Old English nēahst, 'nearest') and time."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ˈivə sɛt ə ˈtaɪmɚ nɛkst taɪm/",
-          "fastIpa": "/ˈivə sɛt ə ˈtaɪmɚ nɛkst taɪm/",
-          "carefulSpeakerGuide": "E-va, / SET a TI-mer / NEXT TIME",
+          "slowIpa": "/ˈivə | ˈsɛt ə ˈtaɪmɚ ˈnɛkst ˈtaɪm/",
+          "fastIpa": "/ˈivə ˈsɛɾə ˈtaɪmɚ ˈnɛks ˈtaɪm/",
+          "carefulSpeakerGuide": "E-va / SET a TI-mer / NEXT TIME",
           "fastSpeechFeatures": [
-            "'Eva' is /ˈivə/; the instruction keeps a brisk, even pace with stress on 'set' and 'timer'."
+            "\"set a\": the /t/ is flapped before the vowel, [ˈsɛɾə].",
+            "\"next time\": the /t/ of \"next\" is dropped before another /t/, [nɛks taɪm]."
           ],
-          "intonationAndChunking": "E-va ↗ / SET a timer NEXT time ↘ — assignment rises on the name, task falls; focus on 'timer', the new habit.",
-          "keyDifference": "Careful and fluent delivery match; the parallel with the previous instruction is kept audible by the identical rhythm."
+          "intonationAndChunking": "EVA, ↗ / set a TIMer / NEXT time. ↘ — focus on TIMER; a final fall on NEXT TIME.",
+          "keyDifference": "Careful speech says [sɛt ə] and [nɛkst taɪm]; fluent speech flaps to [sɛɾə] and drops the extra /t/ in \"next time\"."
         },
-        "naturalSpeechIpa": "/ˈivə sɛt ə ˈtaɪmɚ nɛkst taɪm/",
         "grammar": {
-          "structure": "Imperative clause with leading vocative: 'Eva' + verb phrase 'set a timer' + temporal adjunct 'next time'.",
+          "structure": "Vocative \"Eva,\" + imperative \"set a timer\" + time adverbial \"next time\".",
           "points": [
             {
-              "label": "Parallel assignments",
-              "excerpt": "Eva, set a timer next time",
-              "explanation": "The sentence mirrors the previous one exactly — name, comma, imperative — but its content is prevention rather than repair. The matched grammar is the fairness: each woman leaves with one task, and the tasks are equal in weight."
+              "label": "Imperative",
+              "excerpt": "set a timer",
+              "explanation": "The bare verb gives advice or an instruction; the name before it shows the advice is now for the other roommate."
             },
             {
-              "label": "Forward-looking adjunct",
+              "label": "Bare noun phrase as time adverbial",
               "excerpt": "next time",
-              "explanation": "Placing 'next time' at the end aims the whole settlement at the future; nothing in the sentence re-opens who was right about today."
+              "explanation": "\"Next time\" works as an adverb with no preposition (not \"in next time\"), like \"last week\" or \"this morning\"."
             }
           ]
         },
-        "imagePrompt": "A young woman mediator turning to the other roommate to give her a matching instruction in a laundry room, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a young woman in a laundry room setting a countdown timer on her phone while loading clothes into a washer, an adult mediator nodding approvingly behind her; soft natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈivə ˈsɛɾə ˈtaɪmɚ ˈnɛks ˈtaɪm/"
       }
     },
     {
       "id": "16",
       "text": "Fine, but don't move my clothes again without asking.",
       "speaker": "Eva",
-      "ipa": "/faɪn bət doʊnt muv maɪ kloʊðz əˈɡɛn wɪˈðaʊt ˈæskɪŋ/",
+      "ipa": "/ˈfaɪn bə ˈdoʊn ˈmuv mə ˈkloʊz əˈɡɛn wɪˈθaʊɾ ˈæskɪŋ/",
       "image": "rednote/live-lep027/16.webp",
       "sourcePanels": [
         20
       ],
       "focus": "without asking",
       "analysis": {
-        "translation": "行吧，但下次别再不问我就动我的衣服。",
+        "translation": "行吧，但你以后别再不打招呼就动我的衣服。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a natural grudging acceptance with a condition attached. 'Fine, but…' concedes the settlement while the negative imperative restates her one non-negotiable rule — the same 'without asking' the earlier episodes of this scene circled around: permission before touching.",
+          "status": "shared",
+          "explanation": "Yes — natural, idiomatic American English; a grudging acceptance followed by a condition.",
           "evidence": [
-            "'Fine, but…' is the standard reluctant-agreement pattern in American speech.",
-            "'Don't… again' is the ordinary way to convert a complaint into a standing rule."
+            "\"Fine,\" at the start signals reluctant agreement, very common in American conversation.",
+            "\"without asking\" is the usual way to say without getting permission first.",
+            "\"don't ... again\" is the standard negative imperative for forbidding a repeat."
           ]
         },
         "terms": [
           {
-            "term": "without asking",
-            "chinese": "不问一声；没征得同意",
-            "ipa": "/wɪˈðaʊt ˈæskɪŋ/",
-            "originalMeaning": "Without requesting permission first; the exact omission Eva objected to from the start, now stated as a condition of peace.",
+            "term": "Fine,",
+            "chinese": "行吧",
+            "ipa": "/faɪn/",
+            "originalMeaning": "Used to accept something reluctantly or grudgingly; here, Eva agrees to set a timer but signals she is not fully happy.",
             "synonyms": [
-              "without permission",
-              "without checking with me"
+              "OK, fine",
+              "all right",
+              "whatever"
             ],
             "antonyms": [
-              "after asking",
-              "with a quick text first"
+              "no way",
+              "absolutely not"
             ],
             "examples": [
-              "Don't move my clothes again without asking.",
-              "He borrowed the car without asking."
+              "Fine, you can pick the restaurant this time.",
+              "Fine, I'll do the dishes, but you're taking out the trash."
             ],
-            "historicalEvolution": "'Without' (Old English wiþūtan, 'outside of') plus the gerund names the missing accompaniment to the act."
+            "historicalEvolution": "Fine, from Old French fin, originally 'finished, perfected'; the reluctant-agreement use is modern and conversational."
           },
           {
-            "term": "move my clothes",
-            "chinese": "动我的衣服；挪我的衣服",
-            "ipa": "/muv maɪ kloʊðz/",
-            "originalMeaning": "To relocate someone's laundry — out of a machine, into a basket, anywhere; the neutral verb whose lawfulness depends entirely on permission.",
+            "term": "without asking",
+            "chinese": "不打招呼，不经允许",
+            "ipa": "/wɪˈθaʊt ˈæskɪŋ/",
+            "originalMeaning": "Without first getting someone's permission; here, the specific behavior Eva wants to stop.",
             "synonyms": [
-              "touch my laundry",
-              "handle my things"
+              "without permission",
+              "without checking first"
             ],
             "antonyms": [
-              "leave my clothes alone",
-              "let my clothes be"
+              "with permission",
+              "after asking"
             ],
             "examples": [
-              "Please don't move my clothes; I'll get them myself.",
-              "Someone moved my clothes to the counter."
+              "My little brother keeps borrowing my car without asking.",
+              "Please don't post photos of the kids without asking."
             ],
-            "historicalEvolution": "'Move' (Latin movēre through French) is the mildest handling verb — Eva's condition targets the missing asking, not the moving itself."
+            "historicalEvolution": "A regular combination of without + gerund; ask comes from Old English āscian."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/faɪn bʌt doʊnt muv maɪ kloʊðz əˈɡɛn wɪˈðaʊt ˈæskɪŋ/",
-          "fastIpa": "/faɪn bət doʊnt muv maɪ kloʊðz əˈɡɛn wɪˈðaʊt ˈæskɪŋ/",
-          "carefulSpeakerGuide": "FINE, / but DON'T MOVE my CLOTHES / a-GAIN / with-out ASK-ing",
+          "slowIpa": "/ˈfaɪn | bʌt ˈdoʊnt ˈmuv maɪ ˈkloʊðz əˈɡɛn wɪˈθaʊt ˈæskɪŋ/",
+          "fastIpa": "/ˈfaɪn bə ˈdoʊn ˈmuv mə ˈkloʊz əˈɡɛn wɪˈθaʊɾ ˈæskɪŋ/",
+          "carefulSpeakerGuide": "FINE / but DON'T MOVE my CLOTHES a-GAIN / with-OUT ASK-ing",
           "fastSpeechFeatures": [
-            "'But' reduces to /bət/; 'don't' keeps its full form as the prohibition's core.",
-            "'Again' and 'asking' take the closing stresses."
+            "\"don't move\": the /t/ drops before /m/, [doʊn muv].",
+            "\"without asking\": the /t/ is flapped before the vowel of \"asking\", [wɪˈθaʊɾæskɪŋ].",
+            "\"clothes\": usually [kloʊz] in fluent speech."
           ],
-          "intonationAndChunking": "FINE ↘ / but don't move my clothes a-GAIN / without ASK-ing ↘ — concession dips, then the condition falls firmly; focus on 'again' and 'asking'.",
-          "keyDifference": "Careful delivery separates the concession from the condition; fluent delivery links them, and the firmness rides on 'don't' and the final gerund."
+          "intonationAndChunking": "FINE, ↘ / but DON'T move my CLOTHES aGAIN / without ASKing. ↘ — a resigned fall on FINE; strongest focus on DON'T, then ASKING.",
+          "keyDifference": "Careful speech pronounces every /t/ and /ð/; fluent speech drops the /t/ in \"don't\", flaps \"without\", and says [kloʊz]."
         },
-        "naturalSpeechIpa": "/faɪn bət doʊnt muv maɪ kloʊðz əˈɡɛn wɪˈðaʊt ˈæskɪŋ/",
         "grammar": {
-          "structure": "Two-part utterance: concessive discourse marker 'Fine' + negative imperative clause 'don't move my clothes again without asking' with gerund adjunct.",
+          "structure": "Interjection \"Fine,\" + \"but\" + negative imperative \"don't move my clothes again\" + adverbial \"without asking\".",
           "points": [
             {
-              "label": "Negative imperative as standing rule",
+              "label": "Negative imperative",
               "excerpt": "don't move my clothes again",
-              "explanation": "'Again' stretches the prohibition beyond today: this is no longer about one sweater but a permanent condition. Negative imperatives with 'again' are how roommates legislate."
+              "explanation": "\"Don't\" + base verb forbids an action; \"again\" limits the ban to a repeat of what just happened."
             },
             {
-              "label": "Echo of the core phrase",
+              "label": "Preposition + gerund",
               "excerpt": "without asking",
-              "explanation": "The phrase returns from Eva's first framing of the problem ('before touching my stuff'). Ending the dispute on the same words closes the circle: the rule she wanted at the start is the rule she states at the end."
+              "explanation": "\"Without\" is followed by the -ing form; the asker is understood to be Brooke, the subject of the imperative."
             }
           ]
         },
-        "imagePrompt": "A young woman with long dark hair accepting a settlement with a firm condition, arms crossed in a laundry room, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium two-shot of two young women in a laundry room, one pointing firmly at a basket of her own folded clothes while speaking, the other nodding with a contrite expression; an adult mediator softly blurred in the background; natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈfaɪn bə ˈdoʊn ˈmuv mə ˈkloʊz əˈɡɛn wɪˈθaʊɾ ˈæskɪŋ/"
       }
     },
     {
       "id": "17",
       "text": "That's fair.",
       "speaker": "调解人",
-      "ipa": "/ðæts fɛr/",
+      "ipa": "/ðæts ˈfɛr/",
       "image": "rednote/live-lep027/17.webp",
       "sourcePanels": [
         21
       ],
       "focus": "That's fair",
       "analysis": {
-        "translation": "这很公平。",
+        "translation": "这很合理。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the mediator's ratification formula. 'That's fair' judges the condition Eva just added and finds it reasonable, which converts her demand into an agreed term. Two words do the whole work of approval.",
+          "status": "shared",
+          "explanation": "Yes — a very common reply in American English and elsewhere, accepting someone's request as reasonable.",
           "evidence": [
-            "'That's fair' is the standard acceptance of a condition or split in American negotiation talk.",
-            "Mediators ratify each accepted term aloud so both sides hear it become binding."
+            "\"That's fair\" is a fixed response meaning the point or request is reasonable; it is frequent in American conversation and workplace talk.",
+            "\"fair\" here means reasonable or just, not light-colored or beautiful."
           ]
         },
         "terms": [
           {
-            "term": "fair",
-            "chinese": "公平的；合理的",
-            "ipa": "/fɛr/",
-            "originalMeaning": "Treating both sides equally and reasonably; here it certifies that Eva's condition asks no more than Brooke's task does.",
+            "term": "That's fair.",
+            "chinese": "这很合理",
+            "ipa": "/ˈðæts ˈfɛr/",
+            "originalMeaning": "A set reply that accepts what someone said as reasonable or justified; here, the mediator endorses Eva's condition.",
             "synonyms": [
-              "reasonable",
-              "even-handed",
-              "just"
+              "Fair enough.",
+              "That's reasonable.",
+              "Makes sense."
             ],
             "antonyms": [
-              "one-sided",
-              "unfair",
-              "too much"
+              "That's not fair.",
+              "That's unreasonable."
             ],
             "examples": [
-              "You rewash it, she sets a timer — that's fair.",
-              "Splitting the cost is fair."
+              "\"I'll cook if you clean up.\" \"That's fair.\"",
+              "That's fair, but we still need a backup plan."
             ],
-            "historicalEvolution": "Old English fæger meant 'pleasing, beautiful'; the justice sense grew from 'pleasing to all sides' — an outcome everyone can look at without complaint."
+            "historicalEvolution": "Fair comes from Old English fæger, 'beautiful, pleasant'; the sense 'just, equitable' developed in Middle English."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðæts fɛr/",
-          "fastIpa": "/ðæts fɛr/",
-          "carefulSpeakerGuide": "that's FAIR",
+          "slowIpa": "/ˈðæts ˈfɛr/",
+          "fastIpa": "/ðæts ˈfɛr/",
+          "carefulSpeakerGuide": "THAT'S FAIR",
           "fastSpeechFeatures": [
-            "'That's' contracts to one syllable; the whole judgment is two beats."
+            "\"That's fair\": the /s/ runs directly into /f/, and the main stress shifts onto FAIR."
           ],
-          "intonationAndChunking": "that's FAIR ↘ — a single settled fall; ratification needs no flourish.",
-          "keyDifference": "Careful and fluent delivery are identical; brevity is the authority here."
+          "intonationAndChunking": "That's FAIR. ↘ — one short falling group; focus on FAIR.",
+          "keyDifference": "Careful speech may stress both words; fluent speech says it as one unit with stress only on FAIR."
         },
-        "naturalSpeechIpa": "/ðæts fɛr/",
         "grammar": {
-          "structure": "Complete declarative clause: subject 'that' + contracted copula 'is' + adjective 'fair', with 'that' referring to the condition just proposed.",
+          "structure": "Single clause: demonstrative subject \"That\" + contracted \"is\" + predicate adjective \"fair\".",
           "points": [
             {
-              "label": "Demonstrative verdict",
-              "excerpt": "That's fair",
-              "explanation": "'That' points at Eva's whole proposal as a single object to be judged. The mediator does not re-argue its content; the demonstrative plus the adjective 'fair' performs the judgment and moves the settlement forward."
+              "label": "Demonstrative pronoun referring back",
+              "excerpt": "That's",
+              "explanation": "\"That\" points back to Eva's whole condition in the previous line rather than to any object."
             }
           ]
         },
-        "imagePrompt": "A young woman mediator nodding approval between two roommates in a laundry room, medium close shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium close-up of an adult mediator in a laundry room nodding with an open-palm gesture of approval toward a young woman off frame; soft natural light, washing machines softly blurred behind. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðæts ˈfɛr/"
       }
     },
     {
       "id": "18",
       "text": "How can we fix this?",
       "speaker": "调解人",
-      "ipa": "/haʊ kən wi fɪks ðɪs/",
+      "ipa": "/ˈhaʊ kən wi ˈfɪks ðɪs/",
       "image": "rednote/live-lep027/18.webp",
       "sourcePanels": [
         22
       ],
       "focus": "fix this",
       "analysis": {
-        "translation": "我们怎么把这件事解决好？",
+        "translation": "那我们怎么解决这个问题呢？",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a natural forward pivot. After ratifying the condition, the mediator opens the final question: not 'who was wrong' but 'how do we repair it'. 'Fix this' with the situation as its object is everyday American problem-solving language.",
+          "status": "shared",
+          "explanation": "Yes — the ordinary problem-solving question in present-day English; \"fix\" for a situation is informal and very common in American speech.",
           "evidence": [
-            "'How can we fix this?' is a stock collaborative problem-solving question.",
-            "The inclusive 'we' distributes the repair across everyone in the room."
+            "\"fix this\" uses fix in its broad informal sense of solving a problem, not just repairing a thing.",
+            "\"How can we ...?\" with inclusive \"we\" is typical mediator language, inviting both sides to help."
           ]
         },
         "terms": [
           {
-            "term": "fix this",
-            "chinese": "把这件事解决好；弥补这个问题",
-            "ipa": "/fɪks ðɪs/",
-            "originalMeaning": "To repair the situation — here both the wet sweater and the broken laundry-room peace; 'this' covers the whole mess at once.",
+            "term": "fix",
+            "chinese": "解决",
+            "ipa": "/fɪks/",
+            "originalMeaning": "To repair something broken, and by extension to solve a problem or set a bad situation right; here, to settle the roommates' dispute.",
             "synonyms": [
-              "make this right",
-              "sort this out",
-              "resolve this"
+              "solve",
+              "sort out",
+              "resolve"
             ],
             "antonyms": [
-              "let it fester",
-              "make it worse"
+              "make worse",
+              "aggravate"
             ],
             "examples": [
-              "Okay — how can we fix this before Friday?",
-              "He apologized and asked how he could fix this."
+              "We need to fix this before the boss finds out.",
+              "Talking it through won't fix everything, but it's a start."
             ],
-            "historicalEvolution": "'Fix' is from Latin fixus, 'fastened'; the repair sense ('make fast again') is a later American-led extension that now dominates."
+            "historicalEvolution": "From Latin fixus, 'fastened'; 'repair' is an American sense from the eighteenth century, later widened to 'solve'."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/haʊ kæn wi fɪks ðɪs/",
-          "fastIpa": "/haʊ kən wi fɪks ðɪs/",
+          "slowIpa": "/ˈhaʊ kæn wi ˈfɪks ðɪs/",
+          "fastIpa": "/ˈhaʊ kən wi ˈfɪks ðɪs/",
           "carefulSpeakerGuide": "HOW can we FIX this?",
           "fastSpeechFeatures": [
-            "'Can' weakens to /kən/ in fluent speech, keeping 'how' and 'fix' as the peaks."
+            "\"can\": weak form [kən] before the subject.",
+            "\"fix this\": /s/ runs into /ð/, which may be weakened, [ˈfɪksðɪs]."
           ],
-          "intonationAndChunking": "HOW can we FIX this ↗ — an open rising question; focus on 'fix', the turn from blame to repair.",
-          "keyDifference": "Careful delivery keeps 'can we' separate; fluent delivery weakens 'can' and runs the question as one collaborative gesture."
+          "intonationAndChunking": "How can we FIX this? ↘ — a wh-question falling at the end; focus on FIX.",
+          "keyDifference": "Careful speech gives \"can\" a full [kæn]; fluent speech reduces it to [kən], and stress lands on FIX."
         },
-        "naturalSpeechIpa": "/haʊ kən wi fɪks ðɪs/",
         "grammar": {
-          "structure": "Interrogative clause: 'how' + modal 'can' + inclusive subject 'we' + verb phrase 'fix this'.",
+          "structure": "Wh-question: \"How\" + inverted modal \"can\" + subject \"we\" + verb phrase \"fix this\".",
           "points": [
             {
-              "label": "Modal of joint ability",
-              "excerpt": "can we fix",
-              "explanation": "'Can' asks about capability, but with 'we' it functions as an invitation: the question presumes a fix exists and recruits both women to find it. A mediator asks 'how can we' rather than 'how will you two' to keep ownership shared."
-            },
-            {
-              "label": "Situation object 'this'",
-              "excerpt": "fix this",
-              "explanation": "The object is not the sweater but 'this' — the entire situation including feelings and future laundry. The vague object is strategic: it lets each woman contribute her own definition of the repair."
+              "label": "Wh-question with modal inversion",
+              "excerpt": "How can we",
+              "explanation": "The modal moves before the subject; \"can\" asks about possible ways rather than the one correct way."
             }
           ]
         },
-        "imagePrompt": "A young woman mediator opening her hands to both roommates in a laundry room, inviting ideas for a solution, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium wide shot of an adult mediator sitting on a folding table in a shared laundry room, palms open, facing two young roommates who stand calmer now, ready to talk; soft afternoon window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈhaʊ kən wi ˈfɪks ðɪs/"
       }
     },
     {
       "id": "19",
       "text": "Let's agree on a thirty-minute grace period.",
       "speaker": "调解人",
-      "ipa": "/lɛts əˈɡri ɑn ə ˈθɝti ˈmɪnɪt ɡreɪs ˈpɪriəd/",
+      "ipa": "/lɛts əˈɡri ɑn ə ˈθɝɾi ˈmɪnɪt̚ ˈɡreɪs ˌpɪriəd/",
       "image": "rednote/live-lep027/19.webp",
       "sourcePanels": [
         23
       ],
       "focus": "grace period",
       "analysis": {
-        "translation": "我们定一个三十分钟的宽限期吧。",
+        "translation": "我们就约定一个三十分钟的宽限时间吧。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a natural, practical proposal. 'Grace period' is the standard term for an allowed delay before a penalty applies — borrowed from bills and deadlines into household rules: clothes may sit thirty minutes after the cycle ends before anyone may move them.",
+          "status": "shared",
+          "explanation": "Yes — natural, clear English; \"grace period\" is a standard term from finance and rules, used playfully here for household etiquette.",
           "evidence": [
-            "'Grace period' is the everyday term for a penalty-free delay window in American life (rent, bills, library books).",
-            "'Let's agree on…' is the standard formula for proposing a shared rule."
+            "\"grace period\" is the fixed term for extra time allowed before a penalty applies (bills, rent, library books).",
+            "\"agree on\" is the correct preposition for settling a decision together; \"agree to\" would follow with a proposal or verb.",
+            "\"thirty-minute\" is hyphenated and singular because it modifies a noun."
           ]
         },
         "terms": [
           {
             "term": "grace period",
-            "chinese": "宽限期；宽限时间",
-            "ipa": "/ɡreɪs ˈpɪriəd/",
-            "originalMeaning": "A set amount of extra time during which a delay carries no penalty; here, thirty minutes after the wash ends before a roommate may move the clothes.",
+            "chinese": "宽限期",
+            "ipa": "/ˈɡreɪs ˌpɪriəd/",
+            "originalMeaning": "A set length of extra time allowed before a deadline or penalty takes effect; here, how long someone's laundry may sit before others can move it.",
             "synonyms": [
-              "buffer time",
-              "leeway window"
+              "window",
+              "buffer",
+              "extension"
             ],
             "antonyms": [
-              "zero tolerance",
-              "instant penalty"
+              "hard deadline"
             ],
             "examples": [
-              "The rent has a five-day grace period.",
-              "Let's set a thirty-minute grace period for the washer."
+              "The credit card has a 21-day grace period before interest kicks in.",
+              "There's a ten-minute grace period if you're late for your appointment."
             ],
-            "historicalEvolution": "'Grace' (Latin gratia, 'favor') in this phrase is an unmerited favor of extra time — a banking and insurance term that spread into everyday rules."
+            "historicalEvolution": "From grace in the sense 'favor, indulgence', as in older 'days of grace' for payments; grace period is recorded from the early twentieth century."
           },
           {
             "term": "agree on",
-            "chinese": "就……达成一致；商定",
+            "chinese": "就……达成一致",
             "ipa": "/əˈɡri ɑn/",
-            "originalMeaning": "To reach a shared decision about a specific thing; 'on' introduces the term being settled.",
+            "originalMeaning": "To reach a shared decision about something; here, settling a rule both roommates accept.",
             "synonyms": [
               "settle on",
               "decide on",
-              "come to terms on"
+              "agree to"
             ],
             "antonyms": [
-              "disagree on",
+              "disagree about",
               "argue over"
             ],
             "examples": [
-              "Let's agree on a time to meet.",
-              "They agreed on the house rules."
+              "We finally agreed on a date for the wedding.",
+              "Let's agree on a budget before we start shopping."
             ],
-            "historicalEvolution": "'Agree' comes through French from Latin ad + gratum, 'to (someone's) pleasure'; 'agree on' fixes the topic, 'agree with' the person, 'agree to' the action."
+            "historicalEvolution": "Agree comes from Old French agreer, 'to receive kindly'; agree on for a joint decision is recorded from the eighteenth century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/lɛts əˈɡri ɑn ə ˈθɝti ˈmɪnɪt ɡreɪs ˈpɪriəd/",
-          "fastIpa": "/lɛts əˈɡri ɑn ə ˈθɝti ˈmɪnɪt ɡreɪs ˈpɪriəd/",
-          "carefulSpeakerGuide": "let's a-GREE / on a THIR-ty-MIN-ute / GRACE PE-ri-od",
+          "slowIpa": "/ˈlɛts əˈɡri ɑn ə ˈθɝdi ˈmɪnət ˈɡreɪs ˌpɪriəd/",
+          "fastIpa": "/lɛts əˈɡri ɑn ə ˈθɝɾi ˈmɪnɪt̚ ˈɡreɪs ˌpɪriəd/",
+          "carefulSpeakerGuide": "let's a-GREE on / a THIR-ty MIN-ute GRACE pe-ri-od",
           "fastSpeechFeatures": [
-            "The compound 'thirty-minute' is pronounced as one adjective block before 'grace period'.",
-            "'Let's agree' links smoothly; the proposal's weight sits in the time figure."
+            "\"thirty\": the /t/ after /r/ is flapped, [ˈθɝɾi].",
+            "\"minute grace\": the final /t/ is unreleased before /ɡ/, [ˈmɪnɪt̚].",
+            "\"agree on a\": smooth linking from vowel to vowel with a slight [j]-glide, [əˈɡriʲɑnə]."
           ],
-          "intonationAndChunking": "let's a-GREE on a thirty-minute GRACE period ↘ — focus on the number and the term: the rule itself.",
-          "keyDifference": "Careful delivery separates 'thirty-minute' into its parts; fluent delivery compresses it into a single prenominal block, as compounds normally are."
+          "intonationAndChunking": "Let's aGREE on / a THIRty-minute GRACE period. ↘ — focus on GRACE PERIOD, with THIRTY as a secondary accent.",
+          "keyDifference": "Careful speech says [ˈθɝdi ˈmɪnət] with clear consonants; fluent speech flaps \"thirty\" and holds the /t/ of \"minute\"."
         },
-        "naturalSpeechIpa": "/lɛts əˈɡri ɑn ə ˈθɝti ˈmɪnɪt ɡreɪs ˈpɪriəd/",
         "grammar": {
-          "structure": "Inclusive imperative: 'let's' + verb 'agree' + preposition 'on' + noun phrase 'a thirty-minute grace period'.",
+          "structure": "Let's-imperative + prepositional verb \"agree on\" + object noun phrase \"a thirty-minute grace period\".",
           "points": [
             {
-              "label": "Compound adjective",
-              "excerpt": "thirty-minute grace period",
-              "explanation": "'Thirty-minute' acts as one adjective, so 'minute' stays singular inside the compound — the same rule as 'a five-day grace period'. The number is inside the rule's name, making the agreement precise and repeatable."
+              "label": "Compound adjective with singular noun",
+              "excerpt": "thirty-minute",
+              "explanation": "A number + unit used before a noun is hyphenated and stays singular: \"a thirty-minute grace period\", not \"thirty-minutes\"."
             },
             {
-              "label": "'Agree on' + noun",
-              "excerpt": "agree on a thirty-minute grace period",
-              "explanation": "The preposition selects the object of consensus: not a person ('agree with Brooke') and not an action ('agree to rewash') but the rule itself, which will outlive today's dispute."
+              "label": "Prepositional verb",
+              "excerpt": "agree on",
+              "explanation": "\"Agree on\" takes a noun for the thing jointly decided; \"agree with\" would mean share someone's opinion."
             }
           ]
         },
-        "imagePrompt": "A young woman mediator proposing a rule to two roommates in a laundry room, holding up fingers to count the minutes, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of two young roommates and an adult mediator in a laundry room, one roommate pointing at a phone timer showing a countdown while the others nod in agreement; warm natural light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/lɛts əˈɡri ɑn ə ˈθɝɾi ˈmɪnɪt̚ ˈɡreɪs ˌpɪriəd/"
       }
     },
     {
       "id": "20",
       "text": "Deal.",
       "speaker": "Brooke",
-      "ipa": "/dil/",
+      "ipa": "/ˈdiəɫ/",
       "image": "rednote/live-lep027/20.webp",
       "sourcePanels": [
         24
       ],
       "focus": "Deal",
       "analysis": {
-        "translation": "成交，就这么定了。",
+        "translation": "成交。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — the one-word acceptance of a proposed bargain. 'Deal.' closes negotiations in American speech from flea markets to boardrooms; here it seals the grace-period rule from the side who had the most to concede.",
+          "status": "shared",
+          "explanation": "Yes — a natural one-word acceptance of a proposal, very common in casual American speech and used across English.",
           "evidence": [
-            "Standalone 'Deal.' is the standard verbal handshake in American English.",
-            "Its brevity signals ungrudging acceptance — contrast Eva's conditional 'Fine, but…'."
+            "\"Deal.\" alone is a short form of \"It's a deal\", meaning I accept those terms.",
+            "It is informal and friendly; in a formal setting \"Agreed.\" would be more usual."
           ]
         },
         "terms": [
           {
-            "term": "deal",
-            "chinese": "成交；说定了",
+            "term": "Deal.",
+            "chinese": "成交，就这么定了",
             "ipa": "/dil/",
-            "originalMeaning": "As a standalone reply: I accept the terms. The word treats the agreement as a small bargain struck between equals.",
+            "originalMeaning": "Short for \"It's a deal\": an informal way to accept an offer or arrangement; here, Brooke accepts the grace-period rule.",
             "synonyms": [
-              "agreed",
-              "done",
-              "you've got a deal"
+              "It's a deal.",
+              "Agreed.",
+              "You're on."
             ],
             "antonyms": [
-              "no deal",
-              "not a chance"
+              "No deal.",
+              "Forget it."
             ],
             "examples": [
-              "Thirty minutes, then I can move them. — Deal.",
-              "I'll wash, you fold. Deal?"
+              "\"I'll drive if you pay for gas.\" \"Deal.\"",
+              "\"Pizza tonight, tacos tomorrow?\" \"Deal.\""
             ],
-            "historicalEvolution": "From Old English dǣl, 'a part or share'; a deal was originally the sharing-out itself, then the bargain that produced it."
+            "historicalEvolution": "Deal is from Old English dǣl, 'part, share'; the noun sense 'bargain' developed later, and the one-word 'Deal!' as an acceptance is twentieth-century."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/dil/",
-          "fastIpa": "/dil/",
+          "slowIpa": "/ˈdil/",
+          "fastIpa": "/ˈdiəɫ/",
           "carefulSpeakerGuide": "DEAL",
           "fastSpeechFeatures": [
-            "One syllable, one beat; nothing to reduce."
+            "\"Deal\": the vowel glides into a dark /l/, giving a near two-beat [ˈdiəɫ] in American speech."
           ],
-          "intonationAndChunking": "DEAL ↘ — a single falling stamp of acceptance.",
-          "keyDifference": "Careful and fluent delivery are identical; the word is a complete speech act."
+          "intonationAndChunking": "DEAL. ↘ — a single decisive fall.",
+          "keyDifference": "There is little reduction; fluent speech just makes the dark /l/ and the falling pitch more pronounced."
         },
-        "naturalSpeechIpa": "/dil/",
         "grammar": {
-          "structure": "A single-word utterance performing acceptance; the full clause ('I accept the deal') is unnecessary because the proposal is on the table.",
+          "structure": "One-word utterance: noun \"Deal\" standing for the elliptical sentence \"It's a deal.\"",
           "points": [
             {
-              "label": "Performative one-word utterance",
+              "label": "Ellipsis",
               "excerpt": "Deal.",
-              "explanation": "Like 'Okay.' earlier in this batch, the word does not describe agreement — it enacts it. Once Brooke says it, the grace-period rule exists; the sentence is the signature."
+              "explanation": "The subject, verb and article (\"It's a\") are left out; the bare noun functions as a complete reply, as with \"Agreed.\" or \"Done.\"."
             }
           ]
         },
-        "imagePrompt": "A blonde roommate smiling and extending a hand to seal an agreement in a laundry room, medium close shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 close-up of two young women shaking hands over a laundry basket in a laundry room, both with small relieved smiles; soft natural window light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈdiəɫ/"
       }
     },
     {
       "id": "21",
       "text": "I'll rewash it now and text before moving anything.",
       "speaker": "Brooke",
-      "ipa": "/aɪl riˈwɑʃ ɪt naʊ ən tɛkst bɪˈfɔr ˈmuvɪŋ ˈɛniˌθɪŋ/",
+      "ipa": "/al riˈwɑʃɪt ˈnaʊ ən ˈtɛks bəˈfɔr ˈmuvɪŋ ˈɛniθɪŋ/",
       "image": "rednote/live-lep027/21.webp",
       "sourcePanels": [
         24
       ],
       "focus": "text before moving anything",
       "analysis": {
-        "translation": "我现在就去重洗，而且以后动任何东西之前都会先发消息。",
+        "translation": "我现在就重新洗，以后动东西前先发消息。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — a complete closing commitment that mirrors the settlement's two halves: immediate repair ('rewash it now') plus the future rule ('text before moving anything'). Note the burned-in caption reads 'and text'; an auto-transcript elsewhere inserts 'in' ('and in text'), which is wrong — the spoken and captioned sentence is the one on this card.",
+          "status": "shared",
+          "explanation": "Yes — natural spoken English; most Americans would add the object, \"text you before moving anything\" or \"text you first\", but leaving it out is acceptable in quick speech.",
           "evidence": [
-            "Commitments that pair an immediate act with a future rule are the standard close of a mediated agreement.",
-            "'Before moving anything' generalizes Eva's condition from clothes to all belongings."
+            "\"I'll rewash it now\" uses will for an on-the-spot promise, exactly as Americans do.",
+            "\"text before moving anything\" omits who gets the text; \"text you\" is more common but the meaning is clear.",
+            "\"anything\" after a negative-feeling condition (before ... anything) is the natural choice over \"something\"."
           ]
         },
         "terms": [
           {
-            "term": "text before moving anything",
-            "chinese": "动任何东西之前先发消息（的承诺）",
-            "ipa": "/tɛkst bɪˈfɔr ˈmuvɪŋ ˈɛniˌθɪŋ/",
-            "originalMeaning": "The promised habit: send a message before touching any of the other person's things, no exceptions — 'anything' closes every loophole.",
+            "term": "rewash",
+            "chinese": "重新洗",
+            "ipa": "/riˈwɑʃ/",
+            "originalMeaning": "To wash something again; here, Brooke volunteers to wash the damaged sweater a second time to make up for it.",
             "synonyms": [
-              "message before touching stuff",
-              "give a heads-up first"
+              "wash again",
+              "run through again"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The stain didn't come out, so I'll rewash the shirt with some stain remover.",
+              "If the sheets still feel gritty, just rewash them on a hot cycle."
+            ],
+            "historicalEvolution": "Formed from the prefix re-, 'again', and wash; recorded from the nineteenth century."
+          },
+          {
+            "term": "text before doing something",
+            "chinese": "做某事前先发消息说一声",
+            "ipa": "/ˈtɛkst bɪˈfɔr/",
+            "originalMeaning": "To send a quick message to warn or ask before acting; here, Brooke's promise to check with Eva before moving her things.",
+            "synonyms": [
+              "give someone a heads-up",
+              "check with someone first"
             ],
             "antonyms": [
-              "just move things silently",
               "act without asking"
             ],
             "examples": [
-              "I'll text before moving anything from now on.",
-              "Rule of the house: text before moving anything that isn't yours."
+              "Text before you come over so I can tidy up.",
+              "She always texts before stopping by."
             ],
-            "historicalEvolution": "The construction chains two modern habits — texting as the default warning channel, and the gerund phrase 'before moving' as the sequence marker Eva demanded."
-          },
-          {
-            "term": "rewash it now",
-            "chinese": "现在就把它重洗一遍",
-            "ipa": "/riˈwɑʃ ɪt naʊ/",
-            "originalMeaning": "The immediate half of the promise: the sweater goes back into the machine at once, not later today.",
-            "synonyms": [
-              "wash it again right away"
-            ],
-            "antonyms": [
-              "put it off",
-              "leave it for tomorrow"
-            ],
-            "examples": [
-              "I'll rewash it now so it's ready by morning.",
-              "She rewashed it now, while everyone was still there."
-            ],
-            "historicalEvolution": "'Now' does the committing: remedies promised without a time word have a way of never happening."
+            "historicalEvolution": "Text as a verb dates from around the early 2000s; before + gerund is a standard construction."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪl riˈwɑʃ ɪt naʊ ænd tɛkst bɪˈfɔr ˈmuvɪŋ ˈɛniˌθɪŋ/",
-          "fastIpa": "/aɪl riˈwɑʃ ɪt naʊ ən tɛkst bɪˈfɔr ˈmuvɪŋ ˈɛniˌθɪŋ/",
-          "carefulSpeakerGuide": "I'll re-WASH it NOW / and TEXT / be-FORE MOV-ing AN-y-thing",
+          "slowIpa": "/aɪl riˈwɑʃ ɪt ˈnaʊ | ənd ˈtɛkst bɪˈfɔr ˈmuvɪŋ ˈɛniˌθɪŋ/",
+          "fastIpa": "/al riˈwɑʃɪt ˈnaʊ ən ˈtɛks bəˈfɔr ˈmuvɪŋ ˈɛniθɪŋ/",
+          "carefulSpeakerGuide": "i'll re-WASH it NOW / and TEXT be-FORE MOV-ing AN-y-thing",
           "fastSpeechFeatures": [
-            "'I'll' is one syllable; 'and' reduces to /ən/ in fluent speech.",
-            "'Anything' compresses to /ˈɛniˌθɪŋ/ with stress on the first syllable."
+            "\"I'll\": often [al] in quick speech.",
+            "\"rewash it\": /ʃ/ links into \"it\", [riˈwɑʃɪt].",
+            "\"text before\": the final /t/ of \"text\" drops before /b/, [tɛks bə-].",
+            "\"and\": reduces to [ən]."
           ],
-          "intonationAndChunking": "I'll rewash it NOW / and text before moving AN-ything ↘ — two promises, one breath; focus on 'now' and 'anything', the time and the scope.",
-          "keyDifference": "Careful delivery separates the two promises at 'and'; fluent delivery links them into a single commitment, reducing only the connector."
+          "intonationAndChunking": "I'll reWASH it NOW / and TEXT before MOVing ANything. ↘ — two groups; focus on NOW and then TEXT.",
+          "keyDifference": "Careful speech keeps the /t/ in \"text\" and a full \"and\"; fluent speech says [tɛks] and [ən] and links \"wash it\"."
         },
-        "naturalSpeechIpa": "/aɪl riˈwɑʃ ɪt naʊ ən tɛkst bɪˈfɔr ˈmuvɪŋ ˈɛniˌθɪŋ/",
         "grammar": {
-          "structure": "Declarative clause with compound predicate under 'I'll': 'rewash it now' + 'text before moving anything', the second verb in base form after the shared modal.",
+          "structure": "Subject \"I\" + modal \"'ll\" + two coordinated verb phrases: \"rewash it now\" and \"text before moving anything\".",
           "points": [
             {
-              "label": "Shared modal, two verbs",
-              "excerpt": "I'll rewash it now and text",
-              "explanation": "One 'I'll' governs both verbs — the repair and the rule are a single commitment, not two separate offers. Dropping the second 'I'll' binds the future habit to the immediate act."
+              "label": "Will for a spontaneous promise",
+              "excerpt": "I'll rewash it now",
+              "explanation": "The contracted \"will\" offers an immediate commitment; \"I'm going to\" would sound more like a plan made earlier."
             },
             {
-              "label": "Universal scope 'anything'",
-              "excerpt": "before moving anything",
-              "explanation": "Eva's rule named 'my clothes'; Brooke's promise widens it to 'anything'. The indefinite pronoun makes the promise stronger than required — the classic closing gesture of someone who wants the matter truly finished."
+              "label": "Coordinated verb phrases sharing a modal",
+              "excerpt": "and text before moving anything",
+              "explanation": "\"'ll\" applies to both verbs, so \"text\" is a base form, not a past or noun."
+            },
+            {
+              "label": "Intransitive use of text",
+              "excerpt": "text before moving anything",
+              "explanation": "The recipient is left out because it is obvious; \"text you\" would be more explicit."
             }
           ]
         },
-        "imagePrompt": "A blonde roommate picking up the wet white sweater and heading to the washing machine while holding her phone, in a laundry room, medium shot. Photorealistic 16:9 photograph, natural lighting, no text, no captions, no logos, no watermarks, not an illustration or 3D render."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman loading a white sweater back into a front-loading washer while holding her phone in the other hand, her roommate standing nearby with a softened, satisfied expression; warm daylight through a laundry room window. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/al riˈwɑʃɪt ˈnaʊ ən ˈtɛks bəˈfɔr ˈmuvɪŋ ˈɛniθɪŋ/"
       }
     }
   ]

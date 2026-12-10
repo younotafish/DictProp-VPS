@@ -1,2078 +1,2351 @@
 {
- "id": "live-lep024",
- "source": "live",
- "title": "室友看电影选漫威",
- "eyebrow": "Live English 身临其境学英语",
- "description": "四位室友选电影夜：钢铁侠、美国队长、蜘蛛侠、奇异博士各有一名拥趸，吵到最后发现大家都爱漫威——《无限战争》四个角色全都有，一锤定音。本集没有标题卡；平台字幕轨是另一套辩论版台词，不采用。",
- "level": "A2–B1",
- "accent": "sky",
- "sourceUrl": "https://www.rednote.com/discovery/item/6afd4ee3000000002501390c?type=video&xsec_token=ABiQfrSal661uEOVDz4zQ8v5CtO7ITSP7EBH1ks29kXXM=&xsec_source=pc_share",
- "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
- "sentences": [
-  {
-   "id": "01",
-   "text": "Okay, Iron Man tonight.",
-   "speaker": "红衣女",
-   "ipa": "/oʊˈkeɪ ˈaɪɚn mæn təˈnaɪt/",
-   "image": "rednote/live-lep024/01.webp",
-   "sourcePanels": [
-    2
-   ],
-   "focus": "Iron Man",
-   "analysis": {
-    "translation": "好，今晚就看《钢铁侠》。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — an elliptical proposal: '(Let's watch) Iron Man tonight'. Naming the movie plus 'tonight' is how American movie nights open.",
-     "evidence": [
-      "Proposals in casual speech drop the verb when holding the remote.",
-      "Movie titles are used in English even by learners — Iron Man, Captain America."
-     ]
-    },
-    "terms": [
-     {
-      "term": "tonight",
-      "chinese": "今晚",
-      "ipa": "/təˈnaɪt/",
-      "originalMeaning": "This evening or night.",
-      "synonyms": [
-       "this evening",
-       "later"
+  "id": "live-lep024",
+  "source": "live",
+  "title": "室友看电影选漫威",
+  "eyebrow": "Live English 身临其境学英语",
+  "description": "四位室友选电影夜：钢铁侠、美国队长、蜘蛛侠、奇异博士各有一名拥趸，吵到最后发现大家都爱漫威——《无限战争》四个角色全都有，一锤定音。本集没有标题卡；平台字幕轨是另一套辩论版台词，不采用。",
+  "level": "A2–B1",
+  "accent": "sky",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6afd4ee3000000002501390c?type=video&xsec_token=ABiQfrSal661uEOVDz4zQ8v5CtO7ITSP7EBH1ks29kXXM=&xsec_source=pc_share",
+  "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
+  "sentences": [
+    {
+      "id": "01",
+      "text": "Okay, Iron Man tonight.",
+      "speaker": "红衣女",
+      "ipa": "/ˌoʊˈkeɪ ˈaɪɚn mæn təˈnaɪt/",
+      "image": "rednote/live-lep024/01.webp",
+      "sourcePanels": [
+        2
       ],
-      "antonyms": [
-       "tomorrow night",
-       "last night"
-      ],
-      "examples": [
-       "Okay, Iron Man tonight.",
-       "Pizza tonight?"
-      ],
-      "historicalEvolution": "Old English 'to niht' — 'on this night'."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/oʊˈkeɪ ˈaɪɚn mæn təˈnaɪt/",
-     "fastIpa": "/oʊˈkeɪ ˈaɪɚn mæn təˈnaɪt/",
-     "carefulSpeakerGuide": "oKAY, / IRON MAN toNIGHT",
-     "fastSpeechFeatures": [
-      "'iron' is two syllables: /aɪɚn/, not 'eye-ron'."
-     ],
-     "intonationAndChunking": "Okay, Iron Man tonight ↘ — first bid placed.",
-     "keyDifference": "No reduction; the title is the bid."
-    },
-    "naturalSpeechIpa": "/oʊˈkeɪ ˈaɪɚn mæn təˈnaɪt/",
-    "grammar": {
-     "structure": "An elliptical proposal: 'Iron Man tonight' with the watching verb understood.",
-     "points": [
-      {
-       "label": "Proposal ellipsis",
-       "excerpt": "Iron Man tonight",
-       "explanation": "The missing 'let's watch' is supplied by the remote in her hand; proposals at home run on fragments."
+      "focus": "Iron Man",
+      "analysis": {
+        "translation": "好，今晚看《钢铁侠》。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural casual speech everywhere; dropping the verb (\"Okay, [let's watch] Iron Man tonight\") is how people announce a plan among friends.",
+          "evidence": [
+            "\"Okay,\" as an opener signals a decision is being made, a common American and general English discourse marker.",
+            "The verbless fragment \"Iron Man tonight\" is ordinary in planning talk; the missing \"let's watch\" or \"we're watching\" is recoverable from the setting.",
+            "A fuller American alternative with the same force: \"Okay, we're doing Iron Man tonight.\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "Iron Man",
+            "chinese": "钢铁侠",
+            "ipa": "/ˈaɪɚn ˌmæn/",
+            "originalMeaning": "The Marvel superhero Tony Stark, an inventor who fights in a powered armor suit, and the title of the 2008 film about him; here, the movie she proposes for movie night.",
+            "synonyms": [
+              "Tony Stark"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My nephew wore an Iron Man mask to every birthday party this year.",
+              "We started the Marvel marathon with the first Iron Man and ended around three a.m."
+            ],
+            "historicalEvolution": "Created for Marvel Comics by Stan Lee, Larry Lieber, Don Heck and Jack Kirby in 1963; the 2008 film launched the Marvel Cinematic Universe. Outside comics, \"iron man\" has long meant a person of great stamina."
+          },
+          {
+            "term": "okay",
+            "chinese": "好了；那就这样",
+            "ipa": "/oʊˈkeɪ/",
+            "originalMeaning": "As a discourse marker, a word that opens a new move in conversation, such as a decision, a change of topic or a summary; here, it announces that she has settled on a movie.",
+            "synonyms": [
+              "all right",
+              "so",
+              "right"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Okay, who wants the last slice before I wrap it up?",
+              "Okay, let's go over the plan one more time."
+            ],
+            "historicalEvolution": "First recorded in Boston newspapers in 1839 as \"O.K.,\" a jokey abbreviation of \"oll korrect\"; popularized by the 1840 presidential campaign and now used worldwide."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/oʊˈkeɪ | ˈaɪɚn ˌmæn təˈnaɪt/",
+          "fastIpa": "/ˌoʊˈkeɪ ˈaɪɚn mæn təˈnaɪt/",
+          "carefulSpeakerGuide": "o-KAY / I-ron man to-NIGHT",
+          "fastSpeechFeatures": [
+            "\"Iron\": two syllables, [ˈaɪɚn], with an r-colored schwa; not \"eye-ron\" with a full vowel.",
+            "\"tonight\": the first syllable reduces to [tə].",
+            "\"tonight\": the final /t/ is often unreleased [t̚] at the end of the phrase."
+          ],
+          "intonationAndChunking": "OKAY ↘ / Iron Man toNIGHT ↘ — a decisive fall on \"okay,\" then the main focus on \"Iron Man\" with a final fall on \"tonight.\"",
+          "keyDifference": "Careful delivery pauses after \"Okay\" and gives \"tonight\" a full first vowel; fluent delivery runs the two chunks together and reduces \"to-\" to [tə]."
+        },
+        "grammar": {
+          "structure": "Discourse marker \"Okay,\" + verbless fragment: noun phrase \"Iron Man\" + time adverb \"tonight\" (understood: let's watch / we're watching).",
+          "points": [
+            {
+              "label": "Ellipsis of the verb",
+              "excerpt": "Iron Man tonight",
+              "explanation": "The verb (\"let's watch\" or \"we're watching\") is left out because the situation makes it obvious; this clipped noun + time-adverb pattern is typical of casual planning (\"Pizza tonight?\")."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman in a red sweater sitting on a living-room couch, holding a TV remote toward the screen with a decisive smile while three roommates settle in beside her; warm evening lamp light, a bowl of popcorn on the coffee table, the TV screen seen from the side and unreadable. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌoʊˈkeɪ ˈaɪɚn mæn təˈnaɪt/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of four roommates on a living-room couch with a bowl of popcorn, arguing cheerfully over which superhero movie to watch on the TV, warm evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "02",
-   "text": "I've already found it.",
-   "speaker": "红衣女",
-   "ipa": "/aɪv ɔlˈrɛdi faʊnd ɪt/",
-   "image": "rednote/live-lep024/02.webp",
-   "sourcePanels": [
-    3
-   ],
-   "focus": "already",
-   "analysis": {
-    "translation": "我已经（在电视上）找好了。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'already' with the present perfect is the standard way to report a just-completed search; streaming-era small talk.",
-     "evidence": [
-      "'Found it' refers to locating the movie in the app.",
-      "The perfect aspect makes her bid feel half-decided — which is why the others object."
-     ]
-    },
-    "terms": [
-     {
-      "term": "already",
-      "chinese": "已经",
-      "ipa": "/ɔlˈrɛdi/",
-      "originalMeaning": "Before now; sooner than expected.",
-      "synonyms": [
-       "by now",
-       "just"
+    {
+      "id": "02",
+      "text": "I've already found it.",
+      "speaker": "红衣女",
+      "ipa": "/aɪv ɔlˈrɛɾi ˈfaʊndɪt/",
+      "image": "rednote/live-lep024/02.webp",
+      "sourcePanels": [
+        3
       ],
-      "antonyms": [
-       "not yet",
-       "still"
-      ],
-      "examples": [
-       "I've already found it.",
-       "Already downloaded it."
-      ],
-      "historicalEvolution": "From 'all ready' — fully prepared — worn into an adverb by Middle English."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪv ɔlˈrɛdi faʊnd ɪt/",
-     "fastIpa": "/aɪv ɔlˈrɛdi faʊnd ɪt/",
-     "carefulSpeakerGuide": "I've alREAdy FOUND it",
-     "fastSpeechFeatures": [
-      "Stress on 'already' and 'found' — fait accompli."
-     ],
-     "intonationAndChunking": "I've already found it ↘ — bid strengthened.",
-     "keyDifference": "No reduction beyond the contraction."
-    },
-    "naturalSpeechIpa": "/aɪv ɔlˈrɛdi faʊnd ɪt/",
-    "grammar": {
-     "structure": "A present-perfect statement: 'I've already found it'.",
-     "points": [
-      {
-       "label": "Perfect with 'already'",
-       "excerpt": "I've already found it",
-       "explanation": "'Already' inside the perfect reports completion ahead of the discussion — she has pre-decided, and the room knows it."
+      "focus": "already",
+      "analysis": {
+        "translation": "我都已经找好了。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural in American English, though many Americans would just as often say \"I already found it\" with the simple past.",
+          "evidence": [
+            "Present perfect + \"already\" (\"I've already found\") is standard in all varieties.",
+            "American speech freely uses the simple past with \"already\" (\"I already found it\"), which British usage traditionally avoids, so the present perfect here is neutral rather than distinctively American.",
+            "\"Found it\" for locating a movie on a streaming app is everyday usage."
+          ]
+        },
+        "terms": [
+          {
+            "term": "already",
+            "chinese": "已经",
+            "ipa": "/ɔlˈrɛdi/",
+            "originalMeaning": "By now or before the expected time; here, it stresses that she has the movie ready, so the choice should be settled.",
+            "synonyms": [
+              "by now",
+              "before now"
+            ],
+            "antonyms": [
+              "not yet",
+              "still"
+            ],
+            "examples": [
+              "Don't bother calling him; I already texted him the address.",
+              "It's only October and the stores have already put up Christmas lights."
+            ],
+            "historicalEvolution": "From Middle English \"al redy,\" meaning fully prepared; by the 1300s it had fused into one word meaning by this time."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪv ɔlˈrɛdi ˈfaʊnd ɪt/",
+          "fastIpa": "/aɪv ɔlˈrɛɾi ˈfaʊndɪt/",
+          "carefulSpeakerGuide": "I've al-READ-y FOUND it",
+          "fastSpeechFeatures": [
+            "\"already\": the /d/ between vowels is often flapped, [ɔlˈrɛɾi].",
+            "\"found it\": the /d/ links into \"it,\" [ˈfaʊndɪt].",
+            "\"it\": final /t/ unreleased [ɪt̚] at the end of the sentence."
+          ],
+          "intonationAndChunking": "I've alREADy FOUND it ↘ — one chunk; focus on \"already,\" with a falling finish that sounds settled.",
+          "keyDifference": "Careful speech separates \"found\" and \"it\"; fluent speech links them into \"FOWN-dit\" and lightly flaps the middle of \"already.\""
+        },
+        "grammar": {
+          "structure": "Single main clause: subject \"I\" + present perfect \"'ve found\" with the adverb \"already\" inside the verb phrase + object \"it.\"",
+          "points": [
+            {
+              "label": "Present perfect with already",
+              "excerpt": "I've already found",
+              "explanation": "The present perfect presents a completed action with a present result (the movie is cued up now); \"already\" sits between the auxiliary and the participle, its normal mid position."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-medium shot of a young woman in a red sweater on a couch, holding up a remote and pointing at a TV that glows off-frame, looking pleased with herself as a curly-haired roommate turns toward her; cozy apartment living room, warm evening lamp light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪv ɔlˈrɛɾi ˈfaʊndɪt/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of four roommates on a living-room couch with a bowl of popcorn, arguing cheerfully over which superhero movie to watch on the TV, warm evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "03",
-   "text": "Wait, you picked last time.",
-   "speaker": "卷发男",
-   "ipa": "/weɪt ju pɪkt læst taɪm/",
-   "image": "rednote/live-lep024/03.webp",
-   "sourcePanels": [
-    4
-   ],
-   "focus": "picked last time",
-   "analysis": {
-    "translation": "等等，上次就是你选的。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'you picked last time' invokes the universal fairness rule of shared remote control: turns rotate.",
-     "evidence": [
-      "'Wait' as an objection opener is standard conversational American.",
-      "'Pick' is the verb for choosing movies, songs, and restaurants."
-     ]
-    },
-    "terms": [
-     {
-      "term": "pick",
-      "chinese": "挑选；选",
-      "ipa": "/pɪk/",
-      "originalMeaning": "To choose from options.",
-      "synonyms": [
-       "choose",
-       "select"
+    {
+      "id": "03",
+      "text": "Wait, you picked last time.",
+      "speaker": "卷发男",
+      "ipa": "/weɪt̚ jə ˈpɪkt læs ˈtaɪm/",
+      "image": "rednote/live-lep024/03.webp",
+      "sourcePanels": [
+        4
       ],
-      "antonyms": [
-       "skip",
-       "reject"
-      ],
-      "examples": [
-       "You picked last time.",
-       "Pick a movie, any movie."
-      ],
-      "historicalEvolution": "Old English 'pician', to prick or pierce; the choosing sense grew from pointing."
-     },
-     {
-      "term": "last time",
-      "chinese": "上次",
-      "ipa": "/læst taɪm/",
-      "originalMeaning": "On the previous occasion.",
-      "synonyms": [
-       "the last time",
-       "before"
-      ],
-      "antonyms": [
-       "next time",
-       "this time"
-      ],
-      "examples": [
-       "You picked last time.",
-       "Last time we watched your pick."
-      ],
-      "historicalEvolution": "A fairness-accounting phrase in every shared household."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/weɪt ju pɪkt læst taɪm/",
-     "fastIpa": "/weɪt ju pɪkt læst taɪm/",
-     "carefulSpeakerGuide": "WAIT, / you PICKED LAST TIME",
-     "fastSpeechFeatures": [
-      "Stress on 'picked' and 'last time' — the record is cited."
-     ],
-     "intonationAndChunking": "Wait, you picked last time ↘ — objection logged.",
-     "keyDifference": "No reduction; protests are articulated."
-    },
-    "naturalSpeechIpa": "/weɪt ju pɪkt læst taɪm/",
-    "grammar": {
-     "structure": "An objection: discourse marker 'Wait' + past-tense accusation 'you picked last time'.",
-     "points": [
-      {
-       "label": "Fairness appeal",
-       "excerpt": "you picked last time",
-       "explanation": "The simple past states the record; the unwritten rule (so it's someone else's turn) is the argument."
+      "focus": "picked last time",
+      "analysis": {
+        "translation": "等等，上次就是你选的。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, idiomatic objection in American English and elsewhere; exactly what someone says to claim it's their turn.",
+          "evidence": [
+            "\"Wait,\" is a very common spoken interrupter that flags an objection.",
+            "\"pick\" is the everyday word for choosing a movie, restaurant or song; \"choose\" would sound more formal.",
+            "\"last time\" with no preposition is the normal adverbial; \"in the last time\" would be wrong."
+          ]
+        },
+        "terms": [
+          {
+            "term": "pick",
+            "chinese": "选；挑",
+            "ipa": "/pɪk/",
+            "originalMeaning": "To choose, especially casually among a few options or by taking turns; here, to be the one who chose the movie.",
+            "synonyms": [
+              "choose",
+              "decide on",
+              "select"
+            ],
+            "antonyms": [
+              "pass",
+              "reject"
+            ],
+            "examples": [
+              "You pick the restaurant tonight, and I'll pick next week.",
+              "She picked the slowest checkout line again."
+            ],
+            "historicalEvolution": "From Middle English \"picken,\" to pierce or pluck with a pointed tool; the sense of choosing grew from plucking out the best item and was established by the 1500s."
+          },
+          {
+            "term": "last time",
+            "chinese": "上次",
+            "ipa": "/ˌlæst ˈtaɪm/",
+            "originalMeaning": "On the most recent previous occasion; here, the previous movie night.",
+            "synonyms": [
+              "the time before",
+              "previously"
+            ],
+            "antonyms": [
+              "next time"
+            ],
+            "examples": [
+              "Last time we went camping, it rained the whole weekend.",
+              "Bring a jacket; you were freezing last time."
+            ],
+            "historicalEvolution": "A transparent combination of \"last\" (most recent) and \"time\" (occasion), used adverbially without a preposition since Middle English."
+          },
+          {
+            "term": "wait",
+            "chinese": "等等",
+            "ipa": "/weɪt/",
+            "originalMeaning": "As a spoken interjection, a signal that the speaker wants to stop the conversation to object, correct or reconsider; here, it halts her plan.",
+            "synonyms": [
+              "hold on",
+              "hang on",
+              "wait a minute"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Wait, didn't you say the meeting was Tuesday?",
+              "Wait, where did I put my keys?"
+            ],
+            "historicalEvolution": "The verb comes from Old North French \"waitier,\" to watch; the bare interjection use (\"Wait, ...\") grew from the imperative \"wait a minute.\""
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/weɪt | ju ˈpɪkt ˈlæst ˈtaɪm/",
+          "fastIpa": "/weɪt̚ jə ˈpɪkt læs ˈtaɪm/",
+          "carefulSpeakerGuide": "WAIT / you PICKED last TIME",
+          "fastSpeechFeatures": [
+            "\"Wait\": final /t/ unreleased [t̚] before the pause.",
+            "\"you\": weak form [jə].",
+            "\"picked\": the -ed is [t], giving the cluster [kt].",
+            "\"last time\": the /t/ of \"last\" merges into the /t/ of \"time,\" [læs ˈtaɪm]."
+          ],
+          "intonationAndChunking": "WAIT ↗ / you PICKED last TIME ↘ — a rise on \"Wait\" to stop the room, then contrastive stress on \"you\" or \"picked\" and a fall on \"time.\"",
+          "keyDifference": "Careful speech says both /t/ sounds in \"last time\"; fluent speech joins them into one and weakens \"you\" to [jə]."
+        },
+        "grammar": {
+          "structure": "Interjection \"Wait,\" + main clause: subject \"you\" + simple past \"picked\" + time adverbial \"last time.\"",
+          "points": [
+            {
+              "label": "Simple past with a finished-time adverbial",
+              "excerpt": "picked last time",
+              "explanation": "\"Last time\" names a finished occasion, so the simple past is required; the present perfect (\"you've picked last time\") is ungrammatical with it."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot in a cozy living room: a young curly-haired man raises his hand in protest toward a woman in a red sweater who holds the TV remote, other roommates watching from the couch; warm evening lamp light, popcorn on the table. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/weɪt̚ jə ˈpɪkt læs ˈtaɪm/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of four roommates on a living-room couch with a bowl of popcorn, arguing cheerfully over which superhero movie to watch on the TV, warm evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "04",
-   "text": "Let's watch Captain America.",
-   "speaker": "卷发男",
-   "ipa": "/lɛts wɑtʃ ˈkæptən əˈmɛrɪkə/",
-   "image": "rednote/live-lep024/04.webp",
-   "sourcePanels": [
-    5
-   ],
-   "focus": "Let's watch",
-   "analysis": {
-    "translation": "看《美国队长》吧。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Let's watch...' is the standard group proposal; his counter-bid follows the fairness objection.",
-     "evidence": [
-      "'Let's' includes the whole couch in the decision.",
-      "Counter-proposals mirror the opener's form."
-     ]
-    },
-    "terms": [
-     {
-      "term": "let's watch",
-      "chinese": "我们看……吧",
-      "ipa": "/lɛts wɑtʃ/",
-      "originalMeaning": "A proposal formula for shared viewing.",
-      "synonyms": [
-       "let's put on",
-       "how about"
+    {
+      "id": "04",
+      "text": "Let's watch Captain America.",
+      "speaker": "卷发男",
+      "ipa": "/lɛts ˈwɑtʃ ˌkæpʔn̩ əˈmɛrəkə/",
+      "image": "rednote/live-lep024/04.webp",
+      "sourcePanels": [
+        5
       ],
-      "antonyms": [
-       "let's skip",
-       "watch alone"
-      ],
-      "examples": [
-       "Let's watch Captain America.",
-       "Let's watch something funny."
-      ],
-      "historicalEvolution": "'Let's' (let us) has been the proposal opener since Middle English."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/lɛts wɑtʃ ˈkæptən əˈmɛrɪkə/",
-     "fastIpa": "/lɛts wɑtʃ ˈkæptən əˈmɛrɪkə/",
-     "carefulSpeakerGuide": "Let's WATCH / CAPtain aMERica",
-     "fastSpeechFeatures": [
-      "The title gets name stress."
-     ],
-     "intonationAndChunking": "Let's watch Captain America ↘ — counter-bid placed.",
-     "keyDifference": "No reduction; bids are stated clearly."
-    },
-    "naturalSpeechIpa": "/lɛts wɑtʃ ˈkæptən əˈmɛrɪkə/",
-    "grammar": {
-     "structure": "A proposal with 'Let's' + verb: 'Let's watch Captain America'.",
-     "points": [
-      {
-       "label": "Proposal 'let's'",
-       "excerpt": "Let's watch",
-       "explanation": "'Let's' proposes joint action; unlike her fragment, his bid uses the full formula because he is challenging, not assuming."
+      "focus": "Let's watch",
+      "analysis": {
+        "translation": "我们看《美国队长》吧。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — the standard way to suggest a movie in any variety of English.",
+          "evidence": [
+            "\"Let's\" + bare verb is the default friendly suggestion form.",
+            "\"watch\" is the right verb for a movie at home (\"see\" is more typical for a theater)."
+          ]
+        },
+        "terms": [
+          {
+            "term": "let's",
+            "chinese": "我们……吧",
+            "ipa": "/lɛts/",
+            "originalMeaning": "A contraction of \"let us\" used before a bare verb to suggest that the speaker and listeners do something together; here, it proposes a different movie.",
+            "synonyms": [
+              "how about we",
+              "why don't we",
+              "we should"
+            ],
+            "antonyms": [
+              "let's not"
+            ],
+            "examples": [
+              "Let's grab tacos after the game.",
+              "Let's leave early so we beat the traffic."
+            ],
+            "historicalEvolution": "From \"let us,\" with \"let\" in its old sense of allow; the contracted suggestion form is recorded from the 1500s and is now felt as a single word."
+          },
+          {
+            "term": "Captain America",
+            "chinese": "美国队长",
+            "ipa": "/ˌkæptən əˈmɛrɪkə/",
+            "originalMeaning": "The Marvel superhero Steve Rogers, a World War II soldier made into a super-soldier, and the films about him; here, the movie he proposes instead.",
+            "synonyms": [
+              "Steve Rogers",
+              "Cap"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He dressed as Captain America for Halloween, shield and all.",
+              "The second Captain America movie is still my favorite of the whole series."
+            ],
+            "historicalEvolution": "Created by Joe Simon and Jack Kirby for Timely Comics (later Marvel) in 1941 as a patriotic wartime hero; revived in the 1960s and brought to film in 2011."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/lɛts ˈwɑtʃ ˌkæptən əˈmɛrɪkə/",
+          "fastIpa": "/lɛts ˈwɑtʃ ˌkæpʔn̩ əˈmɛrəkə/",
+          "carefulSpeakerGuide": "let's WATCH / cap-tain a-MER-i-ca",
+          "fastSpeechFeatures": [
+            "\"Captain\": the /t/ before the syllabic n is often a glottal stop, [ˈkæpʔn̩].",
+            "\"America\": the unstressed vowels reduce, [əˈmɛrəkə].",
+            "\"watch\": GA vowel [ɑ], not British [ɒ]."
+          ],
+          "intonationAndChunking": "let's WATCH / captain aMERica ↘ — the main focus falls on \"America,\" the new information, with a final fall.",
+          "keyDifference": "Careful speech says \"Cap-tin\" with a clear /t/; fluent American speech often uses a glottal stop, \"Cap-'n.\""
+        },
+        "grammar": {
+          "structure": "Single first-person imperative: \"Let's\" + bare infinitive \"watch\" + object noun phrase \"Captain America.\"",
+          "points": [
+            {
+              "label": "Let's + bare infinitive",
+              "excerpt": "Let's watch",
+              "explanation": "\"Let's\" makes an inclusive suggestion and takes the bare verb (no \"to\"); it is softer than an imperative (\"Watch Captain America\") and less tentative than \"Why don't we watch...?\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a curly-haired young man on a couch leaning forward and gesturing toward the TV as he makes a suggestion, roommates turning to look at him; warm living-room lamp light, popcorn bowl in the foreground. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/lɛts ˈwɑtʃ ˌkæpʔn̩ əˈmɛrəkə/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of four roommates on a living-room couch with a bowl of popcorn, arguing cheerfully over which superhero movie to watch on the TV, warm evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "05",
-   "text": "But Tony is so clever.",
-   "speaker": "红衣女",
-   "ipa": "/bʌt ˈtoʊni ɪz soʊ ˈklɛvɚ/",
-   "image": "rednote/live-lep024/05.webp",
-   "sourcePanels": [
-    6
-   ],
-   "focus": "clever",
-   "analysis": {
-    "translation": "可是 Tony 特别聪明。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — defending a pick by praising the character; 'so clever' is natural American intensification.",
-     "evidence": [
-      "First-name reference (Tony, Steve) is how fans talk about these characters.",
-      "'But' opens a rebuttal without hostility."
-     ]
-    },
-    "terms": [
-     {
-      "term": "clever",
-      "chinese": "聪明的；机灵的",
-      "ipa": "/ˈklɛvɚ/",
-      "originalMeaning": "Smart in a quick, inventive way.",
-      "synonyms": [
-       "smart",
-       "brilliant"
+    {
+      "id": "05",
+      "text": "But Tony is so clever.",
+      "speaker": "红衣女",
+      "ipa": "/bət ˈtoʊniz soʊ ˈklɛvɚ/",
+      "image": "rednote/live-lep024/05.webp",
+      "sourcePanels": [
+        6
       ],
-      "antonyms": [
-       "dumb",
-       "slow"
-      ],
-      "examples": [
-       "Tony is so clever.",
-       "A clever solution to the problem."
-      ],
-      "historicalEvolution": "Middle English 'cliver', originally 'skillful with the hands' — fitting for a builder hero."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/bʌt ˈtoʊni ɪz soʊ ˈklɛvɚ/",
-     "fastIpa": "/bʌt ˈtoʊni ɪz soʊ ˈklɛvɚ/",
-     "carefulSpeakerGuide": "But TOny / is so CLEVer",
-     "fastSpeechFeatures": [
-      "Stress on 'so clever' — the selling point."
-     ],
-     "intonationAndChunking": "But Tony is so clever ↘ — case for Iron Man.",
-     "keyDifference": "No reduction; advocacy is enunciated."
-    },
-    "naturalSpeechIpa": "/bʌt ˈtoʊni ɪz soʊ ˈklɛvɚ/",
-    "grammar": {
-     "structure": "A rebuttal fragment of praise: 'But Tony is so clever'.",
-     "points": [
-      {
-       "label": "Intensifier 'so'",
-       "excerpt": "so clever",
-       "explanation": "'So + adjective' in speech means 'very' with feeling; the praise is her argument for Iron Man."
+      "focus": "clever",
+      "analysis": {
+        "translation": "可托尼多聪明啊。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural and understood, but \"clever\" leans British for raw intelligence; an American would more often say \"But Tony's so smart\" or \"Tony's a genius.\"",
+          "evidence": [
+            "In American usage \"clever\" tends to mean inventive or witty about a specific thing (\"a clever idea,\" \"a clever trick\"); for overall brainpower Americans default to \"smart.\"",
+            "\"so\" + adjective as an emotional intensifier is natural casual speech.",
+            "Starting with \"But\" to push back on the previous suggestion is ordinary conversational English."
+          ]
+        },
+        "terms": [
+          {
+            "term": "clever",
+            "chinese": "聪明；机灵",
+            "ipa": "/ˈklɛvɚ/",
+            "originalMeaning": "Quick to understand, invent or find solutions; in American English often with a sense of ingenuity rather than general intelligence; here, praising Tony Stark's inventiveness.",
+            "synonyms": [
+              "smart",
+              "brilliant",
+              "ingenious"
+            ],
+            "antonyms": [
+              "dim",
+              "slow"
+            ],
+            "examples": [
+              "That's a clever way to keep the cables from tangling.",
+              "She came up with a clever excuse to leave the meeting early."
+            ],
+            "historicalEvolution": "Of uncertain origin; it appears in Middle English as \"cliver,\" meaning nimble with the hands, and broadened to mean mentally quick by the 1700s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/bʌt ˈtoʊni ɪz ˈsoʊ ˈklɛvɚ/",
+          "fastIpa": "/bət ˈtoʊniz soʊ ˈklɛvɚ/",
+          "carefulSpeakerGuide": "but TO-ny is SO CLEV-er",
+          "fastSpeechFeatures": [
+            "\"But\": weak form [bət].",
+            "\"Tony is\": \"is\" contracts onto the name, [ˈtoʊniz].",
+            "\"clever\": rhotic ending [ɚ], not British [ə]."
+          ],
+          "intonationAndChunking": "but TOny is SO ↗ CLEVer ↘ — emphatic stress on \"so,\" with the final fall on \"clever\"; \"Tony\" carries contrast with Captain America.",
+          "keyDifference": "Careful speech keeps \"Tony is\" as two words; fluent speech fuses them to \"TOH-neez\" and weakens \"but.\""
+        },
+        "grammar": {
+          "structure": "Coordinating conjunction \"But\" + main clause: subject \"Tony\" + linking verb \"is\" + adjective phrase \"so clever.\"",
+          "points": [
+            {
+              "label": "Intensifier so + adjective",
+              "excerpt": "so clever",
+              "explanation": "\"So\" without a following that-clause works as an emotional intensifier in speech; it sounds more personal than \"very clever.\""
+            },
+            {
+              "label": "Sentence-initial but",
+              "excerpt": "But",
+              "explanation": "\"But\" links back to the previous speaker's line, marking this as a counterargument; starting a spoken sentence with it is completely normal."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman in a red sweater on a living-room couch, hands raised in an earnest arguing gesture toward a curly-haired roommate, who looks unconvinced; warm evening lamp light, popcorn on the coffee table. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/bət ˈtoʊniz soʊ ˈklɛvɚ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of four roommates on a living-room couch with a bowl of popcorn, arguing cheerfully over which superhero movie to watch on the TV, warm evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "06",
-   "text": "He builds amazing things.",
-   "speaker": "红衣女",
-   "ipa": "/hi bɪldz əˈmeɪzɪŋ θɪŋz/",
-   "image": "rednote/live-lep024/06.webp",
-   "sourcePanels": [
-    7
-   ],
-   "focus": "builds amazing things",
-   "analysis": {
-    "translation": "他能造出好多厉害的东西。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'builds amazing things' sums up an inventor hero in plain words; simple sentences carry fan arguments.",
-     "evidence": [
-      "Present simple for a character's defining trait.",
-      "'Amazing things' is deliberately general — suits, robots, towers."
-     ]
-    },
-    "terms": [
-     {
-      "term": "build",
-      "chinese": "建造；造出",
-      "ipa": "/bɪld/",
-      "originalMeaning": "To construct or invent physical things.",
-      "synonyms": [
-       "make",
-       "create"
+    {
+      "id": "06",
+      "text": "He builds amazing things.",
+      "speaker": "红衣女",
+      "ipa": "/hi ˈbɪldz əˈmeɪzɪŋ θɪŋz/",
+      "image": "rednote/live-lep024/06.webp",
+      "sourcePanels": [
+        7
       ],
-      "antonyms": [
-       "break",
-       "destroy"
-      ],
-      "examples": [
-       "He builds amazing things.",
-       "She builds apps for a living."
-      ],
-      "historicalEvolution": "Old English 'byldan', from 'bold', a dwelling."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/hi bɪldz əˈmeɪzɪŋ θɪŋz/",
-     "fastIpa": "/hi bɪldz əˈmeɪzɪŋ θɪŋz/",
-     "carefulSpeakerGuide": "He BUILDS / aMAZing THINGS",
-     "fastSpeechFeatures": [
-      "Stress on 'builds' and 'amazing' — the trait."
-     ],
-     "intonationAndChunking": "He builds amazing things ↘ — evidence offered.",
-     "keyDifference": "No reduction; the claim is plain."
-    },
-    "naturalSpeechIpa": "/hi bɪldz əˈmeɪzɪŋ θɪŋz/",
-    "grammar": {
-     "structure": "A simple present statement of a defining trait: 'He builds amazing things'.",
-     "points": [
-      {
-       "label": "Habitual present",
-       "excerpt": "builds amazing things",
-       "explanation": "The simple present states what Tony characteristically does — trait grammar, the backbone of fan debates."
+      "focus": "builds amazing things",
+      "analysis": {
+        "translation": "他能造出超厉害的东西。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; \"amazing\" is a very common, slightly gushing American intensifier, but the sentence itself isn't regional.",
+          "evidence": [
+            "\"builds\" is the right verb for engineering physical devices (suits, robots), better than \"makes\" for complex machines.",
+            "\"amazing things\" is a frequent casual collocation; Americans use \"amazing\" heavily for enthusiasm.",
+            "Simple present \"builds\" describes his characteristic activity."
+          ]
+        },
+        "terms": [
+          {
+            "term": "build",
+            "chinese": "造；打造",
+            "ipa": "/bɪld/",
+            "originalMeaning": "To make something by putting parts together, especially a structure or machine; here, Tony Stark designing and constructing his inventions.",
+            "synonyms": [
+              "construct",
+              "engineer",
+              "put together"
+            ],
+            "antonyms": [
+              "take apart",
+              "dismantle"
+            ],
+            "examples": [
+              "My brother built a gaming PC from parts he ordered online.",
+              "They're building a new library across from the park."
+            ],
+            "historicalEvolution": "From Old English \"byldan,\" to construct a house, related to \"bold,\" a dwelling; it widened to machines and abstract things (build a career) over later centuries."
+          },
+          {
+            "term": "amazing",
+            "chinese": "惊人的；超棒的",
+            "ipa": "/əˈmeɪzɪŋ/",
+            "originalMeaning": "Causing great surprise or wonder; in casual speech, simply very impressive or very good; here, describing his inventions.",
+            "synonyms": [
+              "incredible",
+              "astonishing",
+              "awesome"
+            ],
+            "antonyms": [
+              "ordinary",
+              "unremarkable"
+            ],
+            "examples": [
+              "The view from the top of the trail is amazing.",
+              "You did an amazing job on the presentation."
+            ],
+            "historicalEvolution": "From the verb \"amaze,\" originally meaning to stun or bewilder in Old English; the positive, wonder-struck sense dominated by the 1700s, and the casual \"very good\" sense is modern."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/hi ˈbɪldz əˈmeɪzɪŋ ˈθɪŋz/",
+          "fastIpa": "/hi ˈbɪldz əˈmeɪzɪŋ θɪŋz/",
+          "carefulSpeakerGuide": "he BUILDS a-MAZ-ing THINGS",
+          "fastSpeechFeatures": [
+            "\"builds amazing\": the final /z/ of \"builds\" links into the schwa, [ˈbɪldzəˈmeɪzɪŋ].",
+            "\"amazing\": ends in [ɪŋ], with no hard g.",
+            "\"builds\": the /ldz/ cluster stays complete in normal speech."
+          ],
+          "intonationAndChunking": "he BUILDS aMAZing things ↘ — focus on \"amazing,\" falling through \"things.\"",
+          "keyDifference": "Careful speech gives each word its own beat; fluent speech links \"builds-amazing\" and keeps \"things\" low and quick."
+        },
+        "grammar": {
+          "structure": "Single main clause: subject \"He\" + simple present \"builds\" + object noun phrase \"amazing things.\"",
+          "points": [
+            {
+              "label": "Simple present for a characteristic activity",
+              "excerpt": "He builds",
+              "explanation": "The simple present describes what he habitually does, part of who he is; \"He is building\" would describe one project in progress."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman in a red sweater on a couch, eyes bright, mimicking a robotic armor gauntlet with her hand as she explains her hero to roommates; cozy living room at night, warm lamp light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hi ˈbɪldz əˈmeɪzɪŋ θɪŋz/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of four roommates on a living-room couch with a bowl of popcorn, arguing cheerfully over which superhero movie to watch on the TV, warm evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "07",
-   "text": "I'd love to make something like his suit.",
-   "speaker": "红衣女",
-   "ipa": "/aɪd lʌv tə meɪk ˈsʌmθɪŋ laɪk hɪz sut/",
-   "image": "rednote/live-lep024/07.webp",
-   "sourcePanels": [
-    8
-   ],
-   "focus": "I'd love to",
-   "analysis": {
-    "translation": "我也好想做出像他那套战甲一样的东西。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'I'd love to...' is the standard enthusiastic wish formula; 'something like his suit' admires without claiming she could match it.",
-     "evidence": [
-      "'I'd love to' upgrades 'I want to' with delight.",
-      "'Something like X' is the modesty hedge of fans and makers."
-     ]
-    },
-    "terms": [
-     {
-      "term": "I'd love to",
-      "chinese": "我很想；我太愿意了",
-      "ipa": "/aɪd lʌv tə/",
-      "originalMeaning": "An enthusiastic wish or acceptance formula.",
-      "synonyms": [
-       "I'd like to",
-       "I wish I could"
+    {
+      "id": "07",
+      "text": "I'd love to make something like his suit.",
+      "speaker": "红衣女",
+      "ipa": "/aɪd ˈlʌv tə ˈmeɪk ˈsʌmθɪŋ laɪk ɪz ˈsut/",
+      "image": "rednote/live-lep024/07.webp",
+      "sourcePanels": [
+        8
       ],
-      "antonyms": [
-       "I'd hate to",
-       "no way"
-      ],
-      "examples": [
-       "I'd love to make something like his suit.",
-       "I'd love to visit Japan someday."
-      ],
-      "historicalEvolution": "Built on 'would love', the polite-intense form of desire."
-     },
-     {
-      "term": "suit",
-      "chinese": "战甲；套装",
-      "ipa": "/sut/",
-      "originalMeaning": "Here, Iron Man's powered armor; generally, a matched set of clothes or armor.",
-      "synonyms": [
-       "armor",
-       "outfit"
-      ],
-      "antonyms": [
-       "helmet (part)",
-       "weapon"
-      ],
-      "examples": [
-       "Something like his suit.",
-       "A red-and-gold suit of armor."
-      ],
-      "historicalEvolution": "From Latin 'sequi', 'to follow' via French 'suite' — a set that follows together."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪd lʌv tə meɪk ˈsʌmθɪŋ laɪk hɪz sut/",
-     "fastIpa": "/aɪd lʌv tə meɪk ˈsʌmθɪŋ laɪk hɪz sut/",
-     "carefulSpeakerGuide": "I'd LOVE to MAKE / SOMEthing like his SUIT",
-     "fastSpeechFeatures": [
-      "Stress on 'love' and the admired object."
-     ],
-     "intonationAndChunking": "I'd love to make something like his suit ↘ — a fan's dream.",
-     "keyDifference": "'to' lightens to /tə/; the wish stays full."
-    },
-    "naturalSpeechIpa": "/aɪd lʌv tə meɪk ˈsʌmθɪŋ laɪk hɪz sut/",
-    "grammar": {
-     "structure": "A wish statement: 'I'd love to make something like his suit'.",
-     "points": [
-      {
-       "label": "Comparison hedge",
-       "excerpt": "something like his suit",
-       "explanation": "'Something like' names a resemblance, not a copy — the grammar of aspiration at a safe distance."
+      "focus": "I'd love to",
+      "analysis": {
+        "translation": "我真想做个像他那套战衣一样的东西。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural and idiomatic everywhere; \"I'd love to\" is the everyday way to voice a wish.",
+          "evidence": [
+            "\"I'd love to\" + verb is the standard warm way to express a strong wish, softer than \"I want to.\"",
+            "\"something like his suit\" is natural; \"build\" would fit an armor suit slightly better than \"make,\" but \"make\" is fine in casual speech.",
+            "\"suit\" for Iron Man's armor matches how American fans talk about it."
+          ]
+        },
+        "terms": [
+          {
+            "term": "I'd love to",
+            "chinese": "我很想；我真想",
+            "ipa": "/aɪd ˈlʌv tu/",
+            "originalMeaning": "A polite or enthusiastic way to say you would very much like to do something; here, voicing her dream of building a suit.",
+            "synonyms": [
+              "I'd really like to",
+              "I wish I could"
+            ],
+            "antonyms": [
+              "I'd hate to",
+              "I'd rather not"
+            ],
+            "examples": [
+              "I'd love to visit Japan in the spring someday.",
+              "I'd love to help, but I'm slammed this week."
+            ],
+            "historicalEvolution": "\"Would\" + \"love to\" as a polite expression of desire dates from the 1700s; the contracted \"I'd\" is ordinary in speech."
+          },
+          {
+            "term": "something like",
+            "chinese": "类似……的东西",
+            "ipa": "/ˈsʌmθɪŋ ˌlaɪk/",
+            "originalMeaning": "An object or thing similar to the one named, without being exactly it; here, a suit similar to Iron Man's.",
+            "synonyms": [
+              "something similar to",
+              "a version of"
+            ],
+            "antonyms": [
+              "nothing like"
+            ],
+            "examples": [
+              "I'm looking for something like this lamp, but cheaper.",
+              "We should plan something like last year's trip."
+            ],
+            "historicalEvolution": "A transparent combination of \"something\" and the preposition \"like\" (similar to), in use since Middle English."
+          },
+          {
+            "term": "suit",
+            "chinese": "战衣；装甲服",
+            "ipa": "/sut/",
+            "originalMeaning": "A set of clothing or protective gear worn as one outfit (a business suit, a space suit, a diving suit); here, Iron Man's powered armor.",
+            "synonyms": [
+              "armor",
+              "outfit",
+              "gear"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The astronaut checked her suit for leaks before the spacewalk.",
+              "He wore his only suit to the job interview."
+            ],
+            "historicalEvolution": "From Anglo-French \"siwte,\" a following or set; it came to mean a matching set of clothes by the 1400s and later any outfit for a purpose."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪd ˈlʌv tu ˈmeɪk ˈsʌmθɪŋ laɪk hɪz ˈsut/",
+          "fastIpa": "/aɪd ˈlʌv tə ˈmeɪk ˈsʌmθɪŋ laɪk ɪz ˈsut/",
+          "carefulSpeakerGuide": "I'd LOVE to MAKE / SOME-thing like his SUIT",
+          "fastSpeechFeatures": [
+            "\"to\": weak form [tə] before a consonant.",
+            "\"his\": /h/ dropped in fluent speech, [ɪz].",
+            "\"suit\": [sut] with no /j/ (not British [sjuːt]); final /t/ often unreleased."
+          ],
+          "intonationAndChunking": "I'd LOVE to MAKE ↗ / something like his SUIT ↘ — a slight rise at the end of the first chunk, then the main focus and fall on \"suit.\"",
+          "keyDifference": "Careful speech says \"to\" and \"his\" fully; fluent speech reduces them to [tə] and [ɪz], so \"like his suit\" sounds like \"LIKE-iz SOOT.\""
+        },
+        "grammar": {
+          "structure": "Main clause: subject \"I\" + modal \"'d\" (would) + \"love\" + to-infinitive clause \"to make something like his suit,\" in which \"like his suit\" postmodifies \"something.\"",
+          "points": [
+            {
+              "label": "Would like / would love + to-infinitive",
+              "excerpt": "I'd love to make",
+              "explanation": "\"Would\" makes the wish hypothetical and polite; \"love\" after \"would\" takes a to-infinitive. \"I love making\" would describe a real habit instead."
+            },
+            {
+              "label": "Prepositional phrase postmodifying an indefinite pronoun",
+              "excerpt": "something like his suit",
+              "explanation": "\"Like his suit\" follows and describes \"something\"; modifiers of indefinite pronouns come after them, not before."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a young woman in a red sweater on a couch, gazing upward with a dreamy smile while holding her forearm up as if wearing an armored gauntlet; roommates in soft focus behind her, warm lamp-lit living room at night. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪd ˈlʌv tə ˈmeɪk ˈsʌmθɪŋ laɪk ɪz ˈsut/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of four roommates on a living-room couch with a bowl of popcorn, arguing cheerfully over which superhero movie to watch on the TV, warm evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "08",
-   "text": "I like Steve because he's brave.",
-   "speaker": "卷发男",
-   "ipa": "/aɪ laɪk stiv bɪˈkɔz hiz breɪv/",
-   "image": "rednote/live-lep024/08.webp",
-   "sourcePanels": [
-    9
-   ],
-   "focus": "brave",
-   "analysis": {
-    "translation": "我喜欢 Steve，因为他很勇敢。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'I like X because...' is the elementary debate frame every learner should own; the episode builds each case on it.",
-     "evidence": [
-      "Giving a reason with 'because' is the core of the scene's arguments.",
-      "First-name fandom continues: Steve for Captain America."
-     ]
-    },
-    "terms": [
-     {
-      "term": "brave",
-      "chinese": "勇敢的",
-      "ipa": "/breɪv/",
-      "originalMeaning": "Willing to face danger or difficulty without fear.",
-      "synonyms": [
-       "courageous",
-       "bold"
+    {
+      "id": "08",
+      "text": "I like Steve because he's brave.",
+      "speaker": "卷发男",
+      "ipa": "/aɪ ˈlaɪk ˈstiv bɪkəz iz ˈbreɪv/",
+      "image": "rednote/live-lep024/08.webp",
+      "sourcePanels": [
+        9
       ],
-      "antonyms": [
-       "cowardly",
-       "afraid"
-      ],
-      "examples": [
-       "I like Steve because he's brave.",
-       "Be brave and speak up."
-      ],
-      "historicalEvolution": "From Italian/Spanish 'bravo', 'bold, wild'; the virtue sense settled in the 15th century."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪ laɪk stiv bɪˈkɔz hiz breɪv/",
-     "fastIpa": "/aɪ laɪk stiv bɪˈkɔz hiz breɪv/",
-     "carefulSpeakerGuide": "I like STEVE / beCAUSE he's BRAVE",
-     "fastSpeechFeatures": [
-      "Stress lands on the reason — the point of the sentence."
-     ],
-     "intonationAndChunking": "I like Steve because he's brave ↘ — case for Captain America.",
-     "keyDifference": "No reduction; reasons are delivered clearly."
-    },
-    "naturalSpeechIpa": "/aɪ laɪk stiv bɪˈkɔz hiz breɪv/",
-    "grammar": {
-     "structure": "A reason statement: main clause + 'because' clause.",
-     "points": [
-      {
-       "label": "Because-clause",
-       "excerpt": "because he's brave",
-       "explanation": "'Because' attaches the justification directly to the preference — the argument pattern the whole debate repeats."
+      "focus": "brave",
+      "analysis": {
+        "translation": "我喜欢史蒂夫，因为他很勇敢。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — simple, natural English in every variety.",
+          "evidence": [
+            "\"I like X because...\" is the standard way to give a reason for a preference.",
+            "\"brave\" is the everyday word; \"courageous\" would sound more formal."
+          ]
+        },
+        "terms": [
+          {
+            "term": "brave",
+            "chinese": "勇敢的",
+            "ipa": "/breɪv/",
+            "originalMeaning": "Willing to face danger, pain or difficulty without giving in to fear; here, the quality he admires in Steve Rogers.",
+            "synonyms": [
+              "courageous",
+              "fearless",
+              "bold"
+            ],
+            "antonyms": [
+              "cowardly",
+              "timid"
+            ],
+            "examples": [
+              "It was brave of her to speak up in front of the whole board.",
+              "The kids were brave about getting their flu shots."
+            ],
+            "historicalEvolution": "From French \"brave,\" from Italian \"bravo,\" bold or wild; it entered English in the late 1400s, partly meaning showy or fine before settling on courageous."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪ ˈlaɪk ˈstiv bɪˈkʌz hiz ˈbreɪv/",
+          "fastIpa": "/aɪ ˈlaɪk ˈstiv bɪkəz iz ˈbreɪv/",
+          "carefulSpeakerGuide": "I LIKE STEVE / be-CAUSE he's BRAVE",
+          "fastSpeechFeatures": [
+            "\"because\": weak form [bɪkəz] (often even [kəz]).",
+            "\"he's\": /h/ may drop after \"because,\" [iz].",
+            "\"Steve\": final /v/ is voiced and lightly released, not [f]."
+          ],
+          "intonationAndChunking": "I like STEVE ↗ / because he's BRAVE ↘ — the first focus on \"Steve\" (contrasting with Tony), the final fall on \"brave.\"",
+          "keyDifference": "Careful speech stresses \"be-CAUSE\"; fluent speech flattens it to [bɪkəz] and runs \"because he's\" together."
+        },
+        "grammar": {
+          "structure": "Main clause \"I like Steve\" + adverbial clause of reason \"because he's brave\" (subject \"he\" + contracted \"is\" + adjective).",
+          "points": [
+            {
+              "label": "Adverbial clause of reason",
+              "excerpt": "because he's brave",
+              "explanation": "\"Because\" introduces the reason after the main clause, the most natural order in speech; it is a full clause with its own subject and verb, not a phrase."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a curly-haired young man on a couch, hand on his chest as he earnestly defends his favorite hero to the roommates beside him; warm evening lamp light, popcorn on the coffee table. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈlaɪk ˈstiv bɪkəz iz ˈbreɪv/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of four roommates on a living-room couch with a bowl of popcorn, arguing cheerfully over which superhero movie to watch on the TV, warm evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "09",
-   "text": "He always helps his team.",
-   "speaker": "卷发男",
-   "ipa": "/hi ˈɔlˌweɪz hɛlps hɪz tim/",
-   "image": "rednote/live-lep024/09.webp",
-   "sourcePanels": [
-    10
-   ],
-   "focus": "helps his team",
-   "analysis": {
-    "translation": "他总是帮助自己的队友。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — a second trait claim supporting the Steve case; 'always' states it as a law of the character.",
-     "evidence": [
-      "Trait arguments stack: brave, then team-minded.",
-      "'His team' is how Americans talk about any group someone belongs to."
-     ]
-    },
-    "terms": [
-     {
-      "term": "always",
-      "chinese": "总是",
-      "ipa": "/ˈɔlˌweɪz/",
-      "originalMeaning": "On every occasion; without exception.",
-      "synonyms": [
-       "every time",
-       "constantly"
+    {
+      "id": "09",
+      "text": "He always helps his team.",
+      "speaker": "卷发男",
+      "ipa": "/hi ˈɔlweɪz ˈhɛlps ɪz ˈtim/",
+      "image": "rednote/live-lep024/09.webp",
+      "sourcePanels": [
+        10
       ],
-      "antonyms": [
-       "never",
-       "rarely"
-      ],
-      "examples": [
-       "He always helps his team.",
-       "She always calls back."
-      ],
-      "historicalEvolution": "Old English 'ealne weg', 'all the way' — worn into one word."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/hi ˈɔlˌweɪz hɛlps hɪz tim/",
-     "fastIpa": "/hi ˈɔlˌweɪz hɛlps hɪz tim/",
-     "carefulSpeakerGuide": "He ALways HELPS his TEAM",
-     "fastSpeechFeatures": [
-      "Stress on 'always' — no exceptions claimed."
-     ],
-     "intonationAndChunking": "He always helps his team ↘ — trait number two.",
-     "keyDifference": "No reduction; the law is stated flatly."
-    },
-    "naturalSpeechIpa": "/hi ˈɔlˌweɪz hɛlps hɪz tim/",
-    "grammar": {
-     "structure": "A simple present statement with frequency adverb 'always' before the verb.",
-     "points": [
-      {
-       "label": "Frequency position",
-       "excerpt": "always helps",
-       "explanation": "'Always' sits before the main verb — the standard mid-position for frequency adverbs, making the trait sound exceptionless."
+      "focus": "helps his team",
+      "analysis": {
+        "translation": "他总是帮着自己的队友。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — grammatical and natural, if a little plain; a fan would just as likely say \"He always has his team's back.\"",
+          "evidence": [
+            "\"always\" + simple present for a character trait is standard.",
+            "\"helps his team\" is correct but generic; the American idiom \"has his team's back\" (always supports and protects them) captures the loyalty more vividly.",
+            "\"team\" for the Avengers is how fans refer to them."
+          ]
+        },
+        "terms": [
+          {
+            "term": "help one's team",
+            "chinese": "帮助队友",
+            "ipa": "/ˈhɛlp wʌnz ˈtim/",
+            "originalMeaning": "To support and assist the group you work or play with; here, Steve's loyalty to the Avengers.",
+            "synonyms": [
+              "have one's team's back",
+              "support one's team",
+              "back up one's teammates"
+            ],
+            "antonyms": [
+              "let one's team down",
+              "abandon one's team"
+            ],
+            "examples": [
+              "She stayed late to help her team hit the deadline.",
+              "A good point guard helps his team even when he isn't scoring."
+            ],
+            "historicalEvolution": "A transparent collocation; \"team\" comes from Old English \"tēam,\" a set of draft animals harnessed together, and was applied to groups of players by the 1500s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/hi ˈɔlweɪz ˈhɛlps hɪz ˈtim/",
+          "fastIpa": "/hi ˈɔlweɪz ˈhɛlps ɪz ˈtim/",
+          "carefulSpeakerGuide": "he AL-ways HELPS his TEAM",
+          "fastSpeechFeatures": [
+            "\"his\": /h/ dropped after \"helps,\" [ɪz].",
+            "\"helps his\": the /s/ links straight into [ɪz], [ˈhɛlpsɪz].",
+            "\"always\": second syllable often reduced to [wiz] or [wəz] in quick speech."
+          ],
+          "intonationAndChunking": "he ALways helps his TEAM ↘ — stress on \"always\" (the habit) and the final fall on \"team.\"",
+          "keyDifference": "Careful speech says \"his\" with /h/; fluent speech drops it, so \"helps his\" becomes one sound group, \"HELP-siz.\""
+        },
+        "grammar": {
+          "structure": "Single main clause: subject \"He\" + frequency adverb \"always\" + simple present \"helps\" + object noun phrase \"his team.\"",
+          "points": [
+            {
+              "label": "Frequency adverb before the main verb",
+              "excerpt": "always helps",
+              "explanation": "Frequency adverbs like \"always\" go before a main verb (but after \"be\"); with the simple present they describe a fixed trait."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a curly-haired young man on a living-room couch, hand raised as he makes his case with conviction, a roommate nodding slightly beside him; warm lamp light, cozy apartment at night. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hi ˈɔlweɪz ˈhɛlps ɪz ˈtim/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of four roommates on a living-room couch with a bowl of popcorn, arguing cheerfully over which superhero movie to watch on the TV, warm evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "10",
-   "text": "I'd rather watch Spider-Man.",
-   "speaker": "金发女",
-   "ipa": "/aɪd ˈræðɚ wɑtʃ ˈspaɪdɚ mæn/",
-   "image": "rednote/live-lep024/10.webp",
-   "sourcePanels": [
-    11
-   ],
-   "focus": "I'd rather",
-   "analysis": {
-    "translation": "我更想看《蜘蛛侠》。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'I'd rather...' is the standard preference formula, stronger and more personal than 'I want...'; the recap card lists this sentence as a key pattern.",
-     "evidence": [
-      "'Rather' compares against the options already on the table.",
-      "It enters a third bid without attacking the first two."
-     ]
-    },
-    "terms": [
-     {
-      "term": "I'd rather",
-      "chinese": "我宁愿；我更想",
-      "ipa": "/aɪd ˈræðɚ/",
-      "originalMeaning": "I would prefer — the standard formula for stating a preference among options.",
-      "synonyms": [
-       "I'd prefer to",
-       "I'd sooner"
+    {
+      "id": "10",
+      "text": "I'd rather watch Spider-Man.",
+      "speaker": "金发女",
+      "ipa": "/aɪd ˈræðɚ wɑtʃ ˈspaɪdɚmæn/",
+      "image": "rednote/live-lep024/10.webp",
+      "sourcePanels": [
+        11
       ],
-      "antonyms": [
-       "I refuse to",
-       "I don't care"
-      ],
-      "examples": [
-       "I'd rather watch Spider-Man.",
-       "I'd rather stay in tonight."
-      ],
-      "historicalEvolution": "From Old English 'hrathor', 'more quickly, sooner'; the preference sense is medieval."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪd ˈræðɚ wɑtʃ ˈspaɪdɚ mæn/",
-     "fastIpa": "/aɪd ˈræðɚ wɑtʃ ˈspaɪdɚ mæn/",
-     "carefulSpeakerGuide": "I'd RAther watch SPIder-Man",
-     "fastSpeechFeatures": [
-      "Stress on 'rather' — the comparison is the point."
-     ],
-     "intonationAndChunking": "I'd rather watch Spider-Man ↘ — third bid placed.",
-     "keyDifference": "No reduction beyond the contraction; preference is enunciated."
-    },
-    "naturalSpeechIpa": "/aɪd ˈræðɚ wɑtʃ ˈspaɪdɚ mæn/",
-    "grammar": {
-     "structure": "A preference statement: 'I'd rather watch Spider-Man' — 'would rather' + bare infinitive.",
-     "points": [
-      {
-       "label": "Would rather + bare verb",
-       "excerpt": "I'd rather watch",
-       "explanation": "After 'would rather', the verb is bare ('watch', not 'to watch') — a pattern learners must store whole."
+      "focus": "I'd rather",
+      "analysis": {
+        "translation": "我更想看《蜘蛛侠》。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; \"I'd rather\" is the everyday way to state a preference against what has been proposed.",
+          "evidence": [
+            "\"I'd rather\" + bare verb is standard and conversational.",
+            "With no \"than\" clause, the comparison with the other suggestions is understood from context."
+          ]
+        },
+        "terms": [
+          {
+            "term": "I'd rather",
+            "chinese": "我宁愿；我更想",
+            "ipa": "/aɪd ˈræðɚ/",
+            "originalMeaning": "A way of saying you prefer one option over another (I would rather + bare verb); here, she prefers Spider-Man to the others' picks.",
+            "synonyms": [
+              "I'd prefer to",
+              "I'd sooner"
+            ],
+            "antonyms": [
+              "I'd hate to"
+            ],
+            "examples": [
+              "I'd rather walk than wait forty minutes for the bus.",
+              "I'd rather not talk about work tonight."
+            ],
+            "historicalEvolution": "\"Rather\" was originally the comparative of Old English \"hrathe,\" quickly, so \"I would rather\" meant I would sooner; the preference sense was established by the 1500s."
+          },
+          {
+            "term": "Spider-Man",
+            "chinese": "蜘蛛侠",
+            "ipa": "/ˈspaɪdɚ ˌmæn/",
+            "originalMeaning": "The Marvel superhero Peter Parker, a teenager with spider-like powers, and the films about him; here, the movie she wants.",
+            "synonyms": [
+              "Peter Parker"
+            ],
+            "antonyms": [],
+            "examples": [
+              "My little brother has Spider-Man sheets on his bed.",
+              "Every Spider-Man movie seems to start over with a new actor."
+            ],
+            "historicalEvolution": "Created by Stan Lee and Steve Ditko in 1962, in Amazing Fantasy #15; one of the first superheroes who was himself a teenager."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪd ˈræðɚ ˈwɑtʃ ˈspaɪdɚ ˌmæn/",
+          "fastIpa": "/aɪd ˈræðɚ wɑtʃ ˈspaɪdɚmæn/",
+          "carefulSpeakerGuide": "I'd RATH-er watch / SPI-der-man",
+          "fastSpeechFeatures": [
+            "\"I'd\": the /d/ is short and may be barely audible before \"rather.\"",
+            "\"rather\": GA [ˈræðɚ] with the /æ/ of \"cat,\" not British [ˈrɑːðə].",
+            "\"Spider-Man\": the stress is on SPI-; \"man\" is reduced, [mæn] or [mən]."
+          ],
+          "intonationAndChunking": "I'd RATHer watch ↗ / SPIder-man ↘ — contrastive stress on \"rather\" and the main focus on \"Spider-Man.\"",
+          "keyDifference": "Careful speech separates \"I'd\" and \"rather\" and stresses \"watch\"; fluent speech nearly swallows the /d/ and keeps \"watch\" light."
+        },
+        "grammar": {
+          "structure": "Single main clause: subject \"I\" + \"'d rather\" (would rather) + bare infinitive \"watch\" + object \"Spider-Man\"; the \"than\" comparison is left implicit.",
+          "points": [
+            {
+              "label": "Would rather + bare infinitive",
+              "excerpt": "I'd rather watch",
+              "explanation": "\"Would rather\" takes the bare verb with no \"to\"; \"I'd rather to watch\" is a common learner error. Here \"'d\" stands for \"would,\" not \"had.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a blonde young woman on a couch raising her hand with a playful grin to make her own suggestion, two roommates turning toward her in surprise; warm living-room lamp light, popcorn bowl on the coffee table. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪd ˈræðɚ wɑtʃ ˈspaɪdɚmæn/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of four roommates on a living-room couch with a bowl of popcorn, arguing cheerfully over which superhero movie to watch on the TV, warm evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "11",
-   "text": "Why him?",
-   "speaker": "红衣女",
-   "ipa": "/waɪ hɪm/",
-   "image": "rednote/live-lep024/11.webp",
-   "sourcePanels": [
-    12
-   ],
-   "focus": "Why him",
-   "analysis": {
-    "translation": "为什么选他？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the two-word challenge 'Why him?' demands the case for a pick; echo-style fragments drive the debate.",
-     "evidence": [
-      "Object pronoun 'him' (not 'he') is correct after the implied verb.",
-      "Short challenges keep debates lively."
-     ]
-    },
-    "terms": [
-     {
-      "term": "why him",
-      "chinese": "为什么是他",
-      "ipa": "/waɪ hɪm/",
-      "originalMeaning": "A fragment question asking for the reason behind choosing that person or character.",
-      "synonyms": [
-       "why her",
-       "why that one"
+    {
+      "id": "11",
+      "text": "Why him?",
+      "speaker": "红衣女",
+      "ipa": "/ˈwaɪ ˈhɪm/",
+      "image": "rednote/live-lep024/11.webp",
+      "sourcePanels": [
+        12
       ],
-      "antonyms": [
-       "sure",
-       "ok"
-      ],
-      "examples": [
-       "I'd rather watch Spider-Man. — Why him?",
-       "Why him and not Tony?"
-      ],
-      "historicalEvolution": "A debate fragment built on the object case — the verb is everyone's context."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/waɪ hɪm/",
-     "fastIpa": "/waɪ hɪm/",
-     "carefulSpeakerGuide": "Why HIM?",
-     "fastSpeechFeatures": [
-      "A steep rise on 'him' — justify that pick."
-     ],
-     "intonationAndChunking": "Why him? ↗ — case demanded.",
-     "keyDifference": "Pitch alone carries the challenge."
-    },
-    "naturalSpeechIpa": "/waɪ hɪm/",
-    "grammar": {
-     "structure": "A fragment question: 'Why him?' for 'Why (do you pick) him?'",
-     "points": [
-      {
-       "label": "Object pronoun in fragments",
-       "excerpt": "Why him",
-       "explanation": "Fragments use the object form ('him', 'me') because the pronoun is not a subject — 'Why he?' would be wrong even in shorthand."
+      "focus": "Why him",
+      "analysis": {
+        "translation": "为啥是他？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, compact everyday question in all varieties.",
+          "evidence": [
+            "\"Why\" + object pronoun (\"Why him?\") is the normal elliptical question; \"Why he?\" would be wrong.",
+            "The clipped form sounds casual and slightly skeptical, fitting a friendly debate."
+          ]
+        },
+        "terms": [
+          {
+            "term": "Why him?",
+            "chinese": "为什么是他？",
+            "ipa": "/ˈwaɪ ˈhɪm/",
+            "originalMeaning": "A short question asking why a particular person was chosen or preferred, often with mild skepticism; here, questioning her choice of Spider-Man.",
+            "synonyms": [
+              "What's so great about him?",
+              "Why pick him?"
+            ],
+            "antonyms": [],
+            "examples": [
+              "They gave the promotion to Kevin? Why him?",
+              "Of all the dogs at the shelter, why her?"
+            ],
+            "historicalEvolution": "Elliptical \"why\" + noun phrase questions (\"Why me?\") are long established in spoken English; the object pronoun is used because no verb follows."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈwaɪ ˈhɪm/",
+          "fastIpa": "/ˈwaɪ ˈhɪm/",
+          "carefulSpeakerGuide": "WHY HIM?",
+          "fastSpeechFeatures": [
+            "\"Why\": most Americans say [waɪ] without an /h/-like breath (the wine–whine merger).",
+            "\"him\": stays strong [hɪm] with its /h/ because it carries the focus."
+          ],
+          "intonationAndChunking": "why HIM? ↘ — a wh-question normally falls; the focus lands on \"him.\"",
+          "keyDifference": "Unlike most pronouns, \"him\" here keeps its full form because it is the point of the question; careful and fluent delivery differ only in speed."
+        },
+        "grammar": {
+          "structure": "Elliptical wh-question: \"Why\" + object pronoun \"him\" (understood: Why do you want him?).",
+          "points": [
+            {
+              "label": "Elliptical wh-question",
+              "excerpt": "Why him?",
+              "explanation": "The verb and subject are dropped; with no verb to be the subject of, English uses the object form \"him.\" Fuller: \"Why do you want him?\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a young woman in a red sweater on a couch, eyebrows raised and palms up in a skeptical questioning gesture toward a blonde roommate; warm evening lamp light in a cozy living room. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwaɪ ˈhɪm/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of four roommates on a living-room couch with a bowl of popcorn, arguing cheerfully over which superhero movie to watch on the TV, warm evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "12",
-   "text": "Because he's young?",
-   "speaker": "红衣女",
-   "ipa": "/bɪˈkɔz hiz jʌŋ/",
-   "image": "rednote/live-lep024/12.webp",
-   "sourcePanels": [
-    13
-   ],
-   "focus": "he's young",
-   "analysis": {
-    "translation": "因为他年轻吗？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — guessing the other's reason with a rising 'Because...?' is a standard debate move: offer a reason, invite correction.",
-     "evidence": [
-      "The guess is wrong, which lets the Spider-Man fan give the real reasons.",
-      "Question fragments with 'because' are conversational, not school-grammar errors."
-     ]
-    },
-    "terms": [
-     {
-      "term": "because",
-      "chinese": "因为",
-      "ipa": "/bɪˈkɔz/",
-      "originalMeaning": "Introduces a reason; alone with rising intonation, it proposes a guessed reason.",
-      "synonyms": [
-       "since",
-       "as"
+    {
+      "id": "12",
+      "text": "Because he's young?",
+      "speaker": "红衣女",
+      "ipa": "/bɪkəz iz ˈjʌŋ/",
+      "image": "rednote/live-lep024/12.webp",
+      "sourcePanels": [
+        13
       ],
-      "antonyms": [
-       "why",
-       "so"
-      ],
-      "examples": [
-       "Because he's young?",
-       "Because I said so."
-      ],
-      "historicalEvolution": "A worn-down form of 'by cause' — fully standard in speech."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/bɪˈkɔz hiz jʌŋ/",
-     "fastIpa": "/bɪˈkɔz hiz jʌŋ/",
-     "carefulSpeakerGuide": "beCAUSE he's YOUNG?",
-     "fastSpeechFeatures": [
-      "Rise at the end — a guess, not a claim."
-     ],
-     "intonationAndChunking": "Because he's young? ↗ — guess offered.",
-     "keyDifference": "No reduction; the guess is pronounced for judgment."
-    },
-    "naturalSpeechIpa": "/bɪˈkɔz hiz jʌŋ/",
-    "grammar": {
-     "structure": "A guessed-reason fragment posed as a question: 'Because he's young?'",
-     "points": [
-      {
-       "label": "Reason fragment as question",
-       "excerpt": "Because he's young",
-       "explanation": "The fragment offers a candidate explanation; the rising tone hands it over for confirmation or correction."
+      "focus": "he's young",
+      "analysis": {
+        "translation": "因为他年轻？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural; offering a guess as a \"Because...?\" fragment with rising intonation is ordinary conversational English.",
+          "evidence": [
+            "A bare \"Because\" clause can stand alone in speech as an answer or a guessed answer.",
+            "The rising question mark turns a statement into a guess the other person can confirm or reject."
+          ]
+        },
+        "terms": [
+          {
+            "term": "because (as a stand-alone guess)",
+            "chinese": "是因为……吗",
+            "ipa": "/bɪˈkʌz/",
+            "originalMeaning": "Used to open a reason clause that stands alone as an answer to a why-question; with rising intonation it offers a guess; here, she guesses why her friend likes Spider-Man.",
+            "synonyms": [
+              "Is it because",
+              "Is that because"
+            ],
+            "antonyms": [],
+            "examples": [
+              "\"Why are you so tired?\" \"Because I was up until two.\"",
+              "You're smiling. Because you got the job?"
+            ],
+            "historicalEvolution": "From Middle English \"bi cause,\" by cause; it became a conjunction in the 1300s, and stand-alone answer use is long established in speech."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/bɪˈkʌz hiz ˈjʌŋ/",
+          "fastIpa": "/bɪkəz iz ˈjʌŋ/",
+          "carefulSpeakerGuide": "be-CAUSE he's YOUNG?",
+          "fastSpeechFeatures": [
+            "\"Because\": weak [bɪkəz] or [kəz].",
+            "\"he's\": /h/ often drops after \"because,\" [iz].",
+            "\"young\": ends in [ŋ] with no /g/ release."
+          ],
+          "intonationAndChunking": "because he's YOUNG? ↗ — a single chunk rising on \"young,\" which signals a guess.",
+          "keyDifference": "Careful speech stresses the second syllable of \"because\" and says \"he's\" fully; fluent speech compresses it to \"kuz-eez YOUNG?\""
+        },
+        "grammar": {
+          "structure": "Free-standing adverbial clause of reason: \"Because\" + subject \"he\" + contracted \"is\" + adjective \"young\"; it answers the implied question from the previous line.",
+          "points": [
+            {
+              "label": "Stand-alone subordinate clause",
+              "excerpt": "Because he's young?",
+              "explanation": "In writing a \"because\" clause needs a main clause, but in conversation it can answer a why-question on its own; the question mark and rising pitch make it a tentative guess."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman in a red sweater tilting her head with a teasing, curious expression toward a blonde roommate on a couch; warm living-room lamp light at night, popcorn in the foreground. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/bɪkəz iz ˈjʌŋ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of four roommates on a living-room couch with a bowl of popcorn, arguing cheerfully over which superhero movie to watch on the TV, warm evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "13",
-   "text": "He's funny, and he makes mistakes like us.",
-   "speaker": "金发女",
-   "ipa": "/hiz ˈfʌni ən hi meɪks mɪˈsteɪks laɪk ʌs/",
-   "image": "rednote/live-lep024/13.webp",
-   "sourcePanels": [
-    14,
-    15
-   ],
-   "focus": "makes mistakes",
-   "analysis": {
-    "translation": "因为他很有趣，而且也会像我们一样犯错。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the real case for Spider-Man: relatable imperfection. 'Makes mistakes like us' is the natural phrasing — 'make', not 'do', with mistakes.",
-     "evidence": [
-      "'Make a mistake' is the fixed collocation; 'do a mistake' is a classic learner error.",
-      "'Like us' is the relatability argument in two words."
-     ]
-    },
-    "terms": [
-     {
-      "term": "make mistakes",
-      "chinese": "犯错",
-      "ipa": "/meɪk mɪˈsteɪks/",
-      "originalMeaning": "To do things wrongly; the verb is always 'make' with mistakes.",
-      "synonyms": [
-       "mess up",
-       "get it wrong"
+    {
+      "id": "13",
+      "text": "He's funny, and he makes mistakes like us.",
+      "speaker": "金发女",
+      "ipa": "/hiz ˈfʌni ən i ˈmeɪks məˈsteɪks ˈlaɪkəs/",
+      "image": "rednote/live-lep024/13.webp",
+      "sourcePanels": [
+        14,
+        15
       ],
-      "antonyms": [
-       "be perfect",
-       "nail it"
-      ],
-      "examples": [
-       "He makes mistakes like us.",
-       "Everyone makes mistakes at a new job."
-      ],
-      "historicalEvolution": "The 'make' collocation descends from Latin 'facere' patterns in Middle English — store it whole."
-     },
-     {
-      "term": "like us",
-      "chinese": "像我们一样",
-      "ipa": "/laɪk ʌs/",
-      "originalMeaning": "Similar to us; in the same way as us.",
-      "synonyms": [
-       "like me",
-       "just like us"
-      ],
-      "antonyms": [
-       "unlike us",
-       "above us"
-      ],
-      "examples": [
-       "He makes mistakes like us.",
-       "She worries like us."
-      ],
-      "historicalEvolution": "The comparison use of 'like' before pronouns is everyday standard."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/hiz ˈfʌni ənd hi meɪks mɪˈsteɪks laɪk ʌs/",
-     "fastIpa": "/hiz ˈfʌni ən hi meɪks mɪˈsteɪks laɪk ʌs/",
-     "carefulSpeakerGuide": "He's FUNny, / and he MAKES misTAKES like US",
-     "fastSpeechFeatures": [
-      "'and' reduces to /ən/ in fluent speech."
-     ],
-     "intonationAndChunking": "He's funny, / and he makes mistakes like us ↘ — relatable wins points.",
-     "keyDifference": "Fluent delivery lightens 'and'; the collocation stays intact."
-    },
-    "naturalSpeechIpa": "/hiz ˈfʌni ən hi meɪks mɪˈsteɪks laɪk ʌs/",
-    "grammar": {
-     "structure": "Two coordinated trait clauses across split captions: 'He's funny, and he makes mistakes like us'.",
-     "points": [
-      {
-       "label": "Collocation 'make mistakes'",
-       "excerpt": "makes mistakes like us",
-       "explanation": "The second clause carries the argument: the hero errs 'like us'. The comparison phrase at the end does the persuading — perfection is not the appeal."
+      "focus": "makes mistakes",
+      "analysis": {
+        "translation": "他很搞笑，而且跟我们一样也会犯错。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural everyday English; \"like us\" (rather than the more formal \"as we do\") is normal in American speech.",
+          "evidence": [
+            "\"makes mistakes\" is the correct collocation; \"does mistakes\" is a common learner error.",
+            "\"like us\" as a comparison is standard informal usage; \"just like us\" would be equally natural.",
+            "\"funny\" here means amusing, its most common American sense."
+          ]
+        },
+        "terms": [
+          {
+            "term": "make mistakes",
+            "chinese": "犯错",
+            "ipa": "/ˈmeɪk mɪˈsteɪks/",
+            "originalMeaning": "To do things wrong or get things wrong; here, part of why Spider-Man feels relatable.",
+            "synonyms": [
+              "mess up",
+              "slip up",
+              "get things wrong"
+            ],
+            "antonyms": [
+              "get it right"
+            ],
+            "examples": [
+              "Everyone makes mistakes when they start a new job.",
+              "I made a mistake on my tax form and had to file it again."
+            ],
+            "historicalEvolution": "\"Mistake\" comes from Old Norse \"mistaka,\" to take in error; the noun dates from the 1600s, and \"make a mistake\" became the fixed collocation."
+          },
+          {
+            "term": "like us",
+            "chinese": "跟我们一样",
+            "ipa": "/ˈlaɪk ˌʌs/",
+            "originalMeaning": "In the same way as us, or similar to ordinary people like us; here, it makes Spider-Man relatable.",
+            "synonyms": [
+              "just like us",
+              "the way we do"
+            ],
+            "antonyms": [
+              "unlike us"
+            ],
+            "examples": [
+              "Celebrities get nervous before big events, just like us.",
+              "Our neighbors moved here from Ohio, like us."
+            ],
+            "historicalEvolution": "\"Like\" as a preposition meaning similar to dates from Old English; using it in place of \"as we do\" is informal and widely accepted in speech."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/hiz ˈfʌni | ænd hi ˈmeɪks mɪˈsteɪks ˈlaɪk ʌs/",
+          "fastIpa": "/hiz ˈfʌni ən i ˈmeɪks məˈsteɪks ˈlaɪkəs/",
+          "carefulSpeakerGuide": "he's FUN-ny / and he MAKES mis-TAKES like US",
+          "fastSpeechFeatures": [
+            "\"and he\": \"and\" reduces to [ən], and the /h/ of \"he\" drops, [ən i].",
+            "\"mistakes\": unstressed first syllable [mə].",
+            "\"like us\": the /k/ links into \"us,\" [ˈlaɪkəs]."
+          ],
+          "intonationAndChunking": "he's FUNny ↗ / and he makes misTAKES like US ↘ — two chunks; the second carries the main point, with focus on \"mistakes\" and a fall on \"us.\"",
+          "keyDifference": "Careful speech says \"and he\" as two clear words; fluent speech blends them into \"uh-nee\" and links \"like-us.\""
+        },
+        "grammar": {
+          "structure": "Two main clauses joined by \"and\": \"He's funny\" (subject + linking verb + adjective) and \"he makes mistakes like us\" (subject + verb + object + prepositional phrase of comparison).",
+          "points": [
+            {
+              "label": "Compound sentence with and",
+              "excerpt": "He's funny, and he makes",
+              "explanation": "Two independent clauses are linked by \"and\" with a comma; repeating \"he\" keeps the second reason distinct and emphatic."
+            },
+            {
+              "label": "Like as a preposition of comparison",
+              "excerpt": "like us",
+              "explanation": "\"Like\" takes the object pronoun \"us\"; formal written English might use \"as we do,\" but \"like us\" is standard in speech."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a blonde young woman on a couch, smiling warmly and gesturing to herself and her roommates as she explains why her hero is relatable; cozy apartment living room, warm lamp light, popcorn on the table. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hiz ˈfʌni ən i ˈmeɪks məˈsteɪks ˈlaɪkəs/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of four roommates on a living-room couch with a bowl of popcorn, arguing cheerfully over which superhero movie to watch on the TV, warm evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "14",
-   "text": "He still has school and problems with his friends.",
-   "speaker": "金发女",
-   "ipa": "/hi stɪl hæz skul ən ˈprɑbləmz wɪð hɪz frɛndz/",
-   "image": "rednote/live-lep024/14.webp",
-   "sourcePanels": [
-    16
-   ],
-   "focus": "problems with his friends",
-   "analysis": {
-    "translation": "他还得上学，也会遇到和朋友之间的问题。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'still has school' compresses a whole ordinary life into the argument: the hero's problems are homework-sized, like theirs.",
-     "evidence": [
-      "'Still' marks the ordinary life continuing under the heroics.",
-      "'Problems with friends' is the natural phrase for social friction."
-     ]
-    },
-    "terms": [
-     {
-      "term": "still",
-      "chinese": "仍然；还",
-      "ipa": "/stɪl/",
-      "originalMeaning": "Continuing to be in a state, often despite bigger things happening.",
-      "synonyms": [
-       "yet",
-       "even now"
+    {
+      "id": "14",
+      "text": "He still has school and problems with his friends.",
+      "speaker": "金发女",
+      "ipa": "/hi ˈstɪl hæz ˈskul ən ˈprɑbləmz wɪð ɪz ˈfrɛnz/",
+      "image": "rednote/live-lep024/14.webp",
+      "sourcePanels": [
+        16
       ],
-      "antonyms": [
-       "no longer",
-       "already done"
-      ],
-      "examples": [
-       "He still has school.",
-       "She still lives with her parents."
-      ],
-      "historicalEvolution": "Old English 'stille'; the continuation sense is the same root."
-     },
-     {
-      "term": "problems with",
-      "chinese": "和……之间的问题",
-      "ipa": "/ˈprɑbləmz wɪð/",
-      "originalMeaning": "Difficulties in a relationship or situation involving someone.",
-      "synonyms": [
-       "issues with",
-       "trouble with"
-      ],
-      "antonyms": [
-       "fun with",
-       "plans with"
-      ],
-      "examples": [
-       "Problems with his friends.",
-       "Problems with the Wi-Fi again."
-      ],
-      "historicalEvolution": "The 'with' construction locates the difficulty inside the relationship."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/hi stɪl hæz skul ənd ˈprɑbləmz wɪð hɪz frɛndz/",
-     "fastIpa": "/hi stɪl hæz skul ən ˈprɑbləmz wɪð hɪz frɛndz/",
-     "carefulSpeakerGuide": "He STILL has SCHOOL / and PROblems with his FRIENDS",
-     "fastSpeechFeatures": [
-      "'and' reduces to /ən/; stress lists the burdens."
-     ],
-     "intonationAndChunking": "He still has school / and problems with his friends ↘ — hero, but also a kid.",
-     "keyDifference": "Fluent delivery lightens 'and'; the burdens stay heavy."
-    },
-    "naturalSpeechIpa": "/hi stɪl hæz skul ən ˈprɑbləmz wɪð hɪz frɛndz/",
-    "grammar": {
-     "structure": "A statement listing a hero's ordinary burdens: 'still has school and problems with his friends'.",
-     "points": [
-      {
-       "label": "Compound object of 'has'",
-       "excerpt": "has school and problems with his friends",
-       "explanation": "One verb 'has' carries both burdens — school (obligation) and problems (friction) — the grammar of an ordinary teenager's life."
+      "focus": "problems with his friends",
+      "analysis": {
+        "translation": "他还得上学，跟朋友之间也有各种问题。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — understandable and grammatical, though a bit flat; an American would more likely say \"He still has to deal with school and drama with his friends.\"",
+          "evidence": [
+            "\"has school\" (has classes to attend) is natural American usage, as in \"I have school tomorrow.\"",
+            "Joining \"school\" and \"problems with his friends\" under one \"has\" stretches the verb over two different senses, which sounds slightly textbook.",
+            "\"problems with his friends\" is correct; casual American speech often says \"friend drama.\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "have school",
+            "chinese": "要上学；有课",
+            "ipa": "/ˈhæv ˈskul/",
+            "originalMeaning": "To have classes or schoolwork to attend to; here, Peter Parker still has an ordinary student's life.",
+            "synonyms": [
+              "have class",
+              "have to go to school"
+            ],
+            "antonyms": [
+              "have the day off"
+            ],
+            "examples": [
+              "I can't stay up late; I have school tomorrow.",
+              "Do the kids have school on Veterans Day?"
+            ],
+            "historicalEvolution": "\"School\" without an article for the activity of attending classes is long established; \"have school\" in this sense is especially common in American English."
+          },
+          {
+            "term": "problems with someone",
+            "chinese": "跟某人之间的矛盾",
+            "ipa": "/ˈprɑbləmz wɪð ˈsʌmˌwʌn/",
+            "originalMeaning": "Conflicts, tension or difficulties in a relationship with a person; here, Peter's friendship troubles.",
+            "synonyms": [
+              "drama with someone",
+              "issues with someone",
+              "trouble with someone"
+            ],
+            "antonyms": [
+              "getting along with someone"
+            ],
+            "examples": [
+              "She's been having problems with her roommate since she moved in.",
+              "If you have problems with your manager, talk to HR."
+            ],
+            "historicalEvolution": "\"Problem\" comes via Latin from Greek \"problēma,\" something put forward; the sense of a personal difficulty developed in modern English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/hi ˈstɪl hæz ˈskul ænd ˈprɑbləmz wɪð hɪz ˈfrɛndz/",
+          "fastIpa": "/hi ˈstɪl hæz ˈskul ən ˈprɑbləmz wɪð ɪz ˈfrɛnz/",
+          "carefulSpeakerGuide": "he STILL has SCHOOL / and PROB-lems with his FRIENDS",
+          "fastSpeechFeatures": [
+            "\"and\": weak form [ən].",
+            "\"his\": /h/ dropped after \"with,\" [wɪð ɪz].",
+            "\"friends\": the /d/ in /ndz/ is often dropped, [frɛnz].",
+            "\"problems\": GA [ɑ] in the first syllable, not British [ɒ]."
+          ],
+          "intonationAndChunking": "he STILL has SCHOOL ↗ / and PROBlems with his FRIENDS ↘ — a list of two items: rise on \"school,\" fall on \"friends\"; \"still\" carries extra stress.",
+          "keyDifference": "Careful speech keeps \"and,\" \"his\" and the /d/ in \"friends\"; fluent speech reduces all three, giving \"un PROB-lumz with-iz FRENZ.\""
+        },
+        "grammar": {
+          "structure": "Single main clause: subject \"He\" + adverb \"still\" + verb \"has\" + coordinated objects \"school\" and \"problems with his friends.\"",
+          "points": [
+            {
+              "label": "Adverb still for continuation",
+              "excerpt": "still has",
+              "explanation": "\"Still\" signals that something continues despite expectations: even as a superhero, he keeps a normal teen's burdens. It goes before the main verb."
+            },
+            {
+              "label": "Coordinated objects",
+              "excerpt": "school and problems with his friends",
+              "explanation": "One verb \"has\" governs two objects; \"with his friends\" modifies only \"problems.\" Because \"have school\" and \"have problems\" use \"have\" differently, the pairing sounds a little forced."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a blonde young woman on a couch counting points on her fingers as she explains, roommates listening with mixed expressions; warm living-room lamp light at night, popcorn on the coffee table. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hi ˈstɪl hæz ˈskul ən ˈprɑbləmz wɪð ɪz ˈfrɛnz/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of four roommates on a living-room couch with a bowl of popcorn, arguing cheerfully over which superhero movie to watch on the TV, warm evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "15",
-   "text": "Well, I want Doctor Strange.",
-   "speaker": "亚裔男",
-   "ipa": "/wɛl aɪ wɑnt ˈdɑktɚ streɪndʒ/",
-   "image": "rednote/live-lep024/15.webp",
-   "sourcePanels": [
-    17
-   ],
-   "focus": "Doctor Strange",
-   "analysis": {
-    "translation": "嗯，我想看《奇异博士》。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'Well, I want...' enters a late bid with a discourse marker; plain 'want' is fine among friends (unlike with staff).",
-     "evidence": [
-      "'Well' signals a new turn and a new position.",
-      "Among roommates, directness is normal — register follows relationship."
-     ]
-    },
-    "terms": [
-     {
-      "term": "well",
-      "chinese": "嗯；那么（话头）",
-      "ipa": "/wɛl/",
-      "originalMeaning": "A discourse marker opening a turn, often introducing a differing view.",
-      "synonyms": [
-       "so",
-       "okay"
+    {
+      "id": "15",
+      "text": "Well, I want Doctor Strange.",
+      "speaker": "亚裔男",
+      "ipa": "/wɛl aɪ ˈwɑn ˌdɑktɚ ˈstreɪndʒ/",
+      "image": "rednote/live-lep024/15.webp",
+      "sourcePanels": [
+        17
       ],
-      "antonyms": [
-       "but (stronger)",
-       "no"
-      ],
-      "examples": [
-       "Well, I want Doctor Strange.",
-       "Well, what about Friday?"
-      ],
-      "historicalEvolution": "Old English 'wel', 'ably'; the turn-opening use is a modern conversational development."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/wɛl aɪ wɑnt ˈdɑktɚ streɪndʒ/",
-     "fastIpa": "/wɛl aɪ wɑnt ˈdɑktɚ streɪndʒ/",
-     "carefulSpeakerGuide": "WELL, / I want DOCtor STRANGE",
-     "fastSpeechFeatures": [
-      "A thoughtful pause after 'well' — the fourth bid gathers."
-     ],
-     "intonationAndChunking": "Well, I want Doctor Strange ↘ — fourth bid placed.",
-     "keyDifference": "No reduction; the new position is announced clearly."
-    },
-    "naturalSpeechIpa": "/wɛl aɪ wɑnt ˈdɑktɚ streɪndʒ/",
-    "grammar": {
-     "structure": "A turn-opening bid: discourse marker 'Well' + plain want statement.",
-     "points": [
-      {
-       "label": "Register of 'want' at home",
-       "excerpt": "I want Doctor Strange",
-       "explanation": "With friends, 'I want' is honest, not rude — contrast the restaurant episode, where 'I want' to staff needed softening. Context licenses the form."
+      "focus": "Doctor Strange",
+      "analysis": {
+        "translation": "嗯，我想看《奇异博士》。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural casual speech; \"I want X\" for a movie pick is fine among friends, though \"I vote for Doctor Strange\" or \"I'm going with Doctor Strange\" sounds more idiomatic in a group decision.",
+          "evidence": [
+            "\"Well,\" signals a new contribution that shifts the discussion.",
+            "\"I want Doctor Strange\" is direct and slightly blunt but normal among friends; the verb \"watch\" is understood.",
+            "\"I vote for...\" is the typical American phrasing when a group is choosing."
+          ]
+        },
+        "terms": [
+          {
+            "term": "well",
+            "chinese": "嗯；那个",
+            "ipa": "/wɛl/",
+            "originalMeaning": "As a discourse marker, a word that introduces a response, a mild objection or a new point; here, it launches his own choice.",
+            "synonyms": [
+              "so",
+              "okay"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Well, I think we should leave before it gets dark.",
+              "Well, that didn't go the way I planned."
+            ],
+            "historicalEvolution": "The adverb \"well\" (Old English \"wel\") has been used to open a remark since Old English; the hesitation and turn-taking uses grew in modern speech."
+          },
+          {
+            "term": "Doctor Strange",
+            "chinese": "奇异博士",
+            "ipa": "/ˌdɑktɚ ˈstreɪndʒ/",
+            "originalMeaning": "The Marvel superhero Stephen Strange, a surgeon who becomes a sorcerer, and the films about him; here, his pick for movie night.",
+            "synonyms": [
+              "Stephen Strange"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The mirror-dimension scenes in Doctor Strange are wild on a big screen.",
+              "She dressed as Doctor Strange, complete with a red cape."
+            ],
+            "historicalEvolution": "Created by Steve Ditko and Stan Lee in 1963 for Strange Tales; brought to film in 2016."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/wɛl | aɪ ˈwɑnt ˌdɑktɚ ˈstreɪndʒ/",
+          "fastIpa": "/wɛl aɪ ˈwɑn ˌdɑktɚ ˈstreɪndʒ/",
+          "carefulSpeakerGuide": "WELL / I WANT doc-tor STRANGE",
+          "fastSpeechFeatures": [
+            "\"want\": the /t/ often drops before the /d/ of \"Doctor,\" [wɑn].",
+            "\"Well\": a dark [ɫ] at the end.",
+            "\"Doctor\": GA [ˈdɑktɚ] with a rhotic ending."
+          ],
+          "intonationAndChunking": "WELL ↗ / I want doctor STRANGE ↘ — a short rise on \"Well,\" then the main focus and fall on \"Strange.\"",
+          "keyDifference": "Careful speech says \"want\" with a clear /t/; fluent speech drops it, so \"want Doctor\" sounds like \"wan-DOC-ter.\""
+        },
+        "grammar": {
+          "structure": "Discourse marker \"Well,\" + main clause: subject \"I\" + verb \"want\" + object noun phrase \"Doctor Strange\" (understood: to watch).",
+          "points": [
+            {
+              "label": "Discourse marker well",
+              "excerpt": "Well,",
+              "explanation": "\"Well\" introduces a new, slightly contrasting contribution after others have spoken; it softens what follows."
+            },
+            {
+              "label": "Want + noun for a choice",
+              "excerpt": "I want Doctor Strange",
+              "explanation": "\"Want\" + noun phrase leaves the action (watching) implicit, as with ordering food (\"I want the burger\"); it is direct, so \"I'd like\" or \"I vote for\" sounds softer."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young Asian man on a couch raising one finger to speak up as roommates turn to him, a playful conspiratorial grin on his face; warm living-room lamp light at night, popcorn on the coffee table. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wɛl aɪ ˈwɑn ˌdɑktɚ ˈstreɪndʒ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of four roommates on a living-room couch with a bowl of popcorn, arguing cheerfully over which superhero movie to watch on the TV, warm evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "16",
-   "text": "Do you like his story or his special powers?",
-   "speaker": "金发女",
-   "ipa": "/du ju laɪk hɪz ˈstɔri ɔr hɪz ˈspɛʃəl ˈpaʊɚz/",
-   "image": "rednote/live-lep024/16.webp",
-   "sourcePanels": [
-    18
-   ],
-   "focus": "special powers",
-   "analysis": {
-    "translation": "你喜欢的是他的故事，还是他的超能力？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — an either/or question that splits fandom into its two classic motives: story versus powers.",
-     "evidence": [
-      "'Or' questions ask the listener to pick a side.",
-      "'Special powers' is the standard term for superhero abilities."
-     ]
-    },
-    "terms": [
-     {
-      "term": "special powers",
-      "chinese": "超能力",
-      "ipa": "/ˈspɛʃəl ˈpaʊɚz/",
-      "originalMeaning": "Superhuman abilities possessed by a hero or character.",
-      "synonyms": [
-       "superpowers",
-       "abilities"
+    {
+      "id": "16",
+      "text": "Do you like his story or his special powers?",
+      "speaker": "金发女",
+      "ipa": "/də jə ˈlaɪk ɪz ˈstɔri ɚ ɪz ˈspɛʃəl ˈpaʊɚz/",
+      "image": "rednote/live-lep024/16.webp",
+      "sourcePanels": [
+        18
       ],
-      "antonyms": [
-       "weaknesses",
-       "costumes"
-      ],
-      "examples": [
-       "Do you like his story or his special powers?",
-       "Her special power is invisibility."
-      ],
-      "historicalEvolution": "The compound 'superpower' is now more common; 'special powers' remains the plain form."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/du ju laɪk hɪz ˈstɔri ɔr hɪz ˈspɛʃəl ˈpaʊɚz/",
-     "fastIpa": "/du ju laɪk hɪz ˈstɔri ɔr hɪz ˈspɛʃəl ˈpaʊɚz/",
-     "carefulSpeakerGuide": "Do you like his STOry / or his SPEcial POWers?",
-     "fastSpeechFeatures": [
-      "Rise on 'story', fall on 'powers' — a closed choice."
-     ],
-     "intonationAndChunking": "Do you like his story / or his special powers? — pick your reason.",
-     "keyDifference": "No reduction; the fork is pronounced evenly."
-    },
-    "naturalSpeechIpa": "/du ju laɪk hɪz ˈstɔri ɔr hɪz ˈspɛʃəl ˈpaʊɚz/",
-    "grammar": {
-     "structure": "An alternative question: 'Do you like his story or his special powers?'",
-     "points": [
-      {
-       "label": "Alternative question",
-       "excerpt": "his story or his special powers",
-       "explanation": "The 'or' offers exactly two attractions; his answer ('The magic!') picks the second and renames it."
+      "focus": "special powers",
+      "analysis": {
+        "translation": "你是喜欢他的故事，还是喜欢他的超能力？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural and clear; \"special powers\" is fine, though American fans more often just say \"his powers\" or \"his superpowers.\"",
+          "evidence": [
+            "\"Do you like X or Y?\" with a fall on the second option is the standard alternative question.",
+            "\"his story\" here means his backstory or plot, a normal usage.",
+            "\"special powers\" is understood everywhere; \"powers\" alone is the usual fan word."
+          ]
+        },
+        "terms": [
+          {
+            "term": "special powers",
+            "chinese": "特殊能力；超能力",
+            "ipa": "/ˈspɛʃəl ˈpaʊɚz/",
+            "originalMeaning": "Unusual or supernatural abilities that ordinary people don't have; here, Doctor Strange's magic.",
+            "synonyms": [
+              "superpowers",
+              "powers",
+              "abilities"
+            ],
+            "antonyms": [],
+            "examples": [
+              "If you could have any special power, what would it be?",
+              "In the show, each sibling discovers a different special power."
+            ],
+            "historicalEvolution": "\"Power\" comes via Old French \"poeir,\" to be able; \"powers\" for supernatural abilities is old, and \"superpowers\" in the comic-book sense spread in the 20th century."
+          },
+          {
+            "term": "story",
+            "chinese": "故事；经历",
+            "ipa": "/ˈstɔri/",
+            "originalMeaning": "The plot of a film or book, or a character's background and experiences; here, Doctor Strange's arc from surgeon to sorcerer.",
+            "synonyms": [
+              "backstory",
+              "plot",
+              "storyline"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The effects were great, but the story didn't hold together.",
+              "What's her story? She seems to know everyone here."
+            ],
+            "historicalEvolution": "From Anglo-French \"estorie,\" from Latin \"historia\"; in English \"story\" and \"history\" split, with \"story\" taking the narrative sense."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/du ju ˈlaɪk hɪz ˈstɔri ɔr hɪz ˈspɛʃəl ˈpaʊɚz/",
+          "fastIpa": "/də jə ˈlaɪk ɪz ˈstɔri ɚ ɪz ˈspɛʃəl ˈpaʊɚz/",
+          "carefulSpeakerGuide": "do you LIKE his STO-ry / or his SPE-cial POW-ers?",
+          "fastSpeechFeatures": [
+            "\"Do you\": reduces to [də jə], often close to \"d'ya.\"",
+            "\"his\": /h/ dropped both times, [ɪz].",
+            "\"or\": weak form [ɚ].",
+            "\"powers\": two syllables, [ˈpaʊɚz]."
+          ],
+          "intonationAndChunking": "do you like his STOry ↗ / or his special POWers ↘ — the alternative question rises on the first option and falls on the second.",
+          "keyDifference": "Careful speech says \"do you\" and \"or\" fully; fluent speech gives \"d'ya LIKE-iz STORY er-iz SPECIAL POWERS.\""
+        },
+        "grammar": {
+          "structure": "Yes/no-form alternative question: auxiliary \"Do\" + subject \"you\" + verb \"like\" + two objects joined by \"or\": \"his story\" / \"his special powers.\"",
+          "points": [
+            {
+              "label": "Alternative question",
+              "excerpt": "his story or his special powers",
+              "explanation": "\"Or\" offers two choices, and the falling pitch on the second tells the listener to pick one rather than answer yes or no."
+            },
+            {
+              "label": "Do-support in questions",
+              "excerpt": "Do you like",
+              "explanation": "Simple-present questions with a main verb need \"do\" before the subject; the main verb stays in base form."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a blonde young woman on a couch turning with genuine curiosity toward a young Asian roommate, one hand open as she asks; warm evening lamp light, cozy living room, popcorn on the coffee table. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/də jə ˈlaɪk ɪz ˈstɔri ɚ ɪz ˈspɛʃəl ˈpaʊɚz/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of four roommates on a living-room couch with a bowl of popcorn, arguing cheerfully over which superhero movie to watch on the TV, warm evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "17",
-   "text": "The magic!",
-   "speaker": "亚裔男",
-   "ipa": "/ðə ˈmædʒɪk/",
-   "image": "rednote/live-lep024/17.webp",
-   "sourcePanels": [
-    19
-   ],
-   "focus": "magic",
-   "analysis": {
-    "translation": "当然是魔法啦！",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the one-phrase answer picks 'powers' and upgrades them to 'magic'; exclamatory fragments are the energy of fan talk.",
-     "evidence": [
-      "Answering with a noun phrase is complete in context.",
-      "The exclamation marks zero hesitation."
-     ]
-    },
-    "terms": [
-     {
-      "term": "magic",
-      "chinese": "魔法",
-      "ipa": "/ˈmædʒɪk/",
-      "originalMeaning": "Supernatural power to change reality, Doctor Strange's specialty.",
-      "synonyms": [
-       "sorcery",
-       "spells"
+    {
+      "id": "17",
+      "text": "The magic!",
+      "speaker": "亚裔男",
+      "ipa": "/ðə ˈmædʒɪk/",
+      "image": "rednote/live-lep024/17.webp",
+      "sourcePanels": [
+        19
       ],
-      "antonyms": [
-       "technology",
-       "science"
-      ],
-      "examples": [
-       "The magic!",
-       "Magic is why Strange feels different."
-      ],
-      "historicalEvolution": "From Greek 'magike' (the art of the Magi) via Latin and French."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ðə ˈmædʒɪk/",
-     "fastIpa": "/ðə ˈmædʒɪk/",
-     "carefulSpeakerGuide": "The MAGic!",
-     "fastSpeechFeatures": [
-      "A bright, instant exclamation."
-     ],
-     "intonationAndChunking": "The magic! — no contest.",
-     "keyDifference": "Energy replaces grammar here, correctly."
-    },
-    "naturalSpeechIpa": "/ðə ˈmædʒɪk/",
-    "grammar": {
-     "structure": "An exclamatory fragment answering the either/or question.",
-     "points": [
-      {
-       "label": "Fragment as verdict",
-       "excerpt": "The magic",
-       "explanation": "The definite article treats 'the magic' as the known attraction — the answer needs no verb because the question built the frame."
+      "focus": "magic",
+      "analysis": {
+        "translation": "当然是魔法啦！",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural one-phrase answer to an either-or question in any variety.",
+          "evidence": [
+            "Answering with just the noun phrase (\"The magic!\") is normal in conversation.",
+            "\"The\" points to the specific magic in Doctor Strange's world, not magic in general."
+          ]
+        },
+        "terms": [
+          {
+            "term": "magic",
+            "chinese": "魔法",
+            "ipa": "/ˈmædʒɪk/",
+            "originalMeaning": "The supposed power to control events or nature by supernatural means, or in fiction a system of spells; here, Doctor Strange's sorcery.",
+            "synonyms": [
+              "sorcery",
+              "spells",
+              "wizardry"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The kids watched the magician's tricks like it was real magic.",
+              "There's no magic fix for a bad credit score."
+            ],
+            "historicalEvolution": "From Old French \"magique,\" via Latin from Greek \"magikē,\" the art of the magi, Persian priests; in English since the 1300s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ðə ˈmædʒɪk/",
+          "fastIpa": "/ðə ˈmædʒɪk/",
+          "carefulSpeakerGuide": "the MAG-ic!",
+          "fastSpeechFeatures": [
+            "\"the\": weak form [ðə] before a consonant.",
+            "\"magic\": GA [æ] in the first syllable, a fully tense, raised vowel for many speakers."
+          ],
+          "intonationAndChunking": "the MAgic! ↘ — one chunk with an enthusiastic, high fall on \"MA-.\"",
+          "keyDifference": "Careful and fluent delivery are nearly the same; the fluent version is quicker, with \"the\" barely audible."
+        },
+        "grammar": {
+          "structure": "Elliptical answer: noun phrase \"The magic\" (understood: I like the magic).",
+          "points": [
+            {
+              "label": "Elliptical answer",
+              "excerpt": "The magic!",
+              "explanation": "The answer repeats only the chosen element; the rest (\"I like ...\") is understood from the question. \"The\" refers to the magic of that specific world."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young Asian man on a couch, eyes lit up, sweeping his hands in a circular spell-casting gesture as roommates laugh; warm living-room lamp light at night. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈmædʒɪk/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of four roommates on a living-room couch with a bowl of popcorn, arguing cheerfully over which superhero movie to watch on the TV, warm evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "18",
-   "text": "His world is so different from ours.",
-   "speaker": "亚裔男",
-   "ipa": "/hɪz wɚld ɪz soʊ ˈdɪfrənt frʌm ˈaʊɚz/",
-   "image": "rednote/live-lep024/18.webp",
-   "sourcePanels": [
-    20
-   ],
-   "focus": "different from ours",
-   "analysis": {
-    "translation": "他的世界跟我们的太不一样了。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'different from ours' is the correct comparison form (American English strongly prefers 'different from' over 'different than' here), and 'ours' avoids repeating 'our world'.",
-     "evidence": [
-      "'Different from' is the safe American default.",
-      "Possessive pronoun 'ours' is the compact comparison tool."
-     ]
-    },
-    "terms": [
-     {
-      "term": "different from",
-      "chinese": "与……不同",
-      "ipa": "/ˈdɪfərənt frʌm/",
-      "originalMeaning": "Not the same as something else.",
-      "synonyms": [
-       "unlike",
-       "distinct from"
+    {
+      "id": "18",
+      "text": "His world is so different from ours.",
+      "speaker": "亚裔男",
+      "ipa": "/hɪz ˈwɝldz soʊ ˈdɪfrənt frəm ˈaʊɚz/",
+      "image": "rednote/live-lep024/18.webp",
+      "sourcePanels": [
+        20
       ],
-      "antonyms": [
-       "the same as",
-       "similar to"
-      ],
-      "examples": [
-       "His world is so different from ours.",
-       "My schedule is different from yours."
-      ],
-      "historicalEvolution": "Latin 'differre', 'to carry apart'; the 'from' construction is the conservative standard."
-     },
-     {
-      "term": "ours",
-      "chinese": "我们的（世界）",
-      "ipa": "/ˈaʊɚz/",
-      "originalMeaning": "The possessive pronoun standing for 'our world/things'.",
-      "synonyms": [
-       "yours",
-       "theirs"
-      ],
-      "antonyms": [
-       "our (before nouns)",
-       "us (object)"
-      ],
-      "examples": [
-       "Different from ours.",
-       "This house is ours."
-      ],
-      "historicalEvolution": "Old English 'ure' with the possessive -s added by analogy in Middle English."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/hɪz wɚld ɪz soʊ ˈdɪfərənt frʌm ˈaʊɚz/",
-     "fastIpa": "/hɪz wɚld ɪz soʊ ˈdɪfrənt frʌm ˈaʊɚz/",
-     "carefulSpeakerGuide": "His WORLD / is so DIFFerent from OURS",
-     "fastSpeechFeatures": [
-      "'different' compresses in fluent speech."
-     ],
-     "intonationAndChunking": "His world is so different from ours ↘ — wonder as an argument.",
-     "keyDifference": "Fluent delivery syncopates 'different'; careful delivery gives it three syllables."
-    },
-    "naturalSpeechIpa": "/hɪz wɚld ɪz soʊ ˈdɪfrənt frʌm ˈaʊɚz/",
-    "grammar": {
-     "structure": "A comparison statement: 'His world is so different from ours'.",
-     "points": [
-      {
-       "label": "Possessive pronoun comparison",
-       "excerpt": "different from ours",
-       "explanation": "'Ours' replaces 'our world', letting the sentence compare worlds without repeating the noun — the compact move fluent speakers make automatically."
+      "focus": "different from ours",
+      "analysis": {
+        "translation": "他的世界跟我们的完全不一样。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural in all varieties; \"different from\" is the standard form on both sides of the Atlantic.",
+          "evidence": [
+            "\"different from\" is the most widely accepted form; \"different than\" is a common American alternative and \"different to\" is British, so this wording is neutral.",
+            "\"ours\" replaces \"our world\" to avoid repetition, which is idiomatic.",
+            "\"so different\" uses \"so\" as an emotional intensifier."
+          ]
+        },
+        "terms": [
+          {
+            "term": "different from",
+            "chinese": "与……不同",
+            "ipa": "/ˈdɪfrənt frʌm/",
+            "originalMeaning": "Not the same as something else; here, Strange's magical world compared with ordinary life.",
+            "synonyms": [
+              "unlike",
+              "distinct from"
+            ],
+            "antonyms": [
+              "the same as",
+              "similar to"
+            ],
+            "examples": [
+              "Living in New York is really different from living in a small town.",
+              "My new phone is pretty different from the old one."
+            ],
+            "historicalEvolution": "\"Different\" comes via French from Latin \"differre,\" to carry apart; \"different from\" has been the dominant pattern since the 1600s, alongside \"than\" and \"to.\""
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/hɪz ˈwɝld ɪz ˈsoʊ ˈdɪfrənt frʌm ˈaʊɚz/",
+          "fastIpa": "/hɪz ˈwɝldz soʊ ˈdɪfrənt frəm ˈaʊɚz/",
+          "carefulSpeakerGuide": "his WORLD is SO DIF-frent / from OURS",
+          "fastSpeechFeatures": [
+            "\"world is\": \"is\" contracts onto \"world,\" [ˈwɝldz].",
+            "\"different\": two syllables, [ˈdɪfrənt], not three.",
+            "\"from\": weak form [frəm].",
+            "\"ours\": [ˈaʊɚz] or [ɑrz]; both are common American forms."
+          ],
+          "intonationAndChunking": "his WORLD is SO different ↗ / from OURS ↘ — strong stress on \"so,\" with contrastive focus on \"ours\" against \"his.\"",
+          "keyDifference": "Careful speech keeps \"world is\" separate and \"from\" full; fluent speech makes \"WORLD-zo DIF-frent frum OURS.\""
+        },
+        "grammar": {
+          "structure": "Single main clause: subject \"His world\" + linking verb \"is\" + adjective phrase \"so different from ours.\"",
+          "points": [
+            {
+              "label": "Adjective + preposition",
+              "excerpt": "different from ours",
+              "explanation": "\"Different\" takes \"from\" before what it is compared with; \"ours\" is a possessive pronoun standing for \"our world.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young Asian man on a couch spreading his arms wide in awe as he describes a fantastical world, roommates listening; cozy living room at night with warm lamp light and a popcorn bowl in the foreground. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/hɪz ˈwɝldz soʊ ˈdɪfrənt frəm ˈaʊɚz/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of four roommates on a living-room couch with a bowl of popcorn, arguing cheerfully over which superhero movie to watch on the TV, warm evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "19",
-   "text": "We all like Marvel.",
-   "speaker": "卷发男",
-   "ipa": "/wi ɔl laɪk ˈmɑrvəl/",
-   "image": "rednote/live-lep024/19.webp",
-   "sourcePanels": [
-    21
-   ],
-   "focus": "all like Marvel",
-   "analysis": {
-    "translation": "我们明明都喜欢漫威。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the realization that breaks the deadlock: the disagreement is inside one shared fandom.",
-     "evidence": [
-      "'All' before the verb emphasizes the whole group.",
-      "Naming the shared ground is the classic negotiation reset."
-     ]
-    },
-    "terms": [
-     {
-      "term": "we all",
-      "chinese": "我们都",
-      "ipa": "/wi ɔl/",
-      "originalMeaning": "The whole group, without exception.",
-      "synonyms": [
-       "all of us",
-       "everyone"
+    {
+      "id": "19",
+      "text": "We all like Marvel.",
+      "speaker": "卷发男",
+      "ipa": "/wi ˈɔl laɪk ˈmɑrvəl/",
+      "image": "rednote/live-lep024/19.webp",
+      "sourcePanels": [
+        21
       ],
-      "antonyms": [
-       "some of us",
-       "none of us"
-      ],
-      "examples": [
-       "We all like Marvel.",
-       "We all agree on pizza."
-      ],
-      "historicalEvolution": "The floated 'all' (from subject to pre-verbal position) is an old English pattern."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/wi ɔl laɪk ˈmɑrvəl/",
-     "fastIpa": "/wi ɔl laɪk ˈmɑrvəl/",
-     "carefulSpeakerGuide": "We ALL like MARvel",
-     "fastSpeechFeatures": [
-      "Stress on 'all' — unanimity discovered."
-     ],
-     "intonationAndChunking": "We all like Marvel ↘ — common ground found.",
-     "keyDifference": "No reduction; the realization is stated plainly."
-    },
-    "naturalSpeechIpa": "/wi ɔl laɪk ˈmɑrvəl/",
-    "grammar": {
-     "structure": "A group statement with floated quantifier: 'We all like Marvel'.",
-     "points": [
-      {
-       "label": "Floated 'all'",
-       "excerpt": "We all like",
-       "explanation": "'All' drifts from 'all of us' to sit before the verb, stressing unanimity — the fact the argument had forgotten."
+      "focus": "all like Marvel",
+      "analysis": {
+        "translation": "我们其实都喜欢漫威嘛。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, simple English in all varieties.",
+          "evidence": [
+            "\"We all\" with \"all\" after the subject is the normal placement.",
+            "\"like Marvel\" uses the brand name for the whole film franchise, as fans do."
+          ]
+        },
+        "terms": [
+          {
+            "term": "Marvel",
+            "chinese": "漫威",
+            "ipa": "/ˈmɑrvəl/",
+            "originalMeaning": "The comics publisher and film studio behind Iron Man, Spider-Man and the Avengers, often used for its whole film universe; here, the franchise all four roommates love.",
+            "synonyms": [
+              "the MCU",
+              "Marvel movies"
+            ],
+            "antonyms": [],
+            "examples": [
+              "He's seen every Marvel movie in release order twice.",
+              "Are you more of a Marvel person or a DC person?"
+            ],
+            "historicalEvolution": "The company began as Timely Comics in 1939 and took the Marvel name in the early 1960s; the common noun \"marvel\" comes via French from Latin \"mirabilia,\" wonderful things."
+          },
+          {
+            "term": "we all",
+            "chinese": "我们都",
+            "ipa": "/wi ˈɔl/",
+            "originalMeaning": "Every one of us, as a group; here, the realization that everyone shares the same taste.",
+            "synonyms": [
+              "all of us",
+              "every one of us"
+            ],
+            "antonyms": [
+              "none of us"
+            ],
+            "examples": [
+              "We all need a break after this week.",
+              "We all chipped in for her birthday gift."
+            ],
+            "historicalEvolution": "A pronoun followed by \"all\" has been used in English since Old English; \"y'all\" is a related Southern U.S. form."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/wi ˈɔl ˈlaɪk ˈmɑrvəl/",
+          "fastIpa": "/wi ˈɔl laɪk ˈmɑrvəl/",
+          "carefulSpeakerGuide": "we ALL like MAR-vel",
+          "fastSpeechFeatures": [
+            "\"all like\": the two /l/ sounds merge into one long [l], [ˈɔlaɪk].",
+            "\"Marvel\": rhotic [ɑr] and a final dark syllabic l, [ˈmɑrvl̩]."
+          ],
+          "intonationAndChunking": "we ALL like MARvel ↘ — stress on \"all\" (the realization) and the fall on \"Marvel.\"",
+          "keyDifference": "Careful speech separates \"all\" and \"like\"; fluent speech runs the l-sounds together into \"ALL-ike.\""
+        },
+        "grammar": {
+          "structure": "Single main clause: subject \"We\" + floating quantifier \"all\" + verb \"like\" + object \"Marvel.\"",
+          "points": [
+            {
+              "label": "Floating quantifier",
+              "excerpt": "We all like",
+              "explanation": "\"All\" can float after a pronoun subject and before the main verb; \"All we like Marvel\" is wrong, while \"All of us like Marvel\" is a correct alternative."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 wide shot of four roommates on a living-room couch pausing their argument and looking at each other with dawning realization, one curly-haired man gesturing to the group; warm evening lamp light, popcorn on the coffee table. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/wi ˈɔl laɪk ˈmɑrvəl/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of four roommates on a living-room couch with a bowl of popcorn, arguing cheerfully over which superhero movie to watch on the TV, warm evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "20",
-   "text": "Why is this so hard?",
-   "speaker": "卷发男",
-   "ipa": "/waɪ ɪz ðɪs soʊ hɑrd/",
-   "image": "rednote/live-lep024/20.webp",
-   "sourcePanels": [
-    22
-   ],
-   "focus": "so hard",
-   "analysis": {
-    "translation": "怎么选一部电影这么难？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the comic lament of group decisions; 'this' points at the whole choosing process.",
-     "evidence": [
-      "Rhetorical questions voice shared frustration.",
-      "The line laughs at the group, not at any member."
-     ]
-    },
-    "terms": [
-     {
-      "term": "so hard",
-      "chinese": "这么难",
-      "ipa": "/soʊ hɑrd/",
-      "originalMeaning": "Difficult to a surprising degree.",
-      "synonyms": [
-       "so difficult",
-       "such a pain"
+    {
+      "id": "20",
+      "text": "Why is this so hard?",
+      "speaker": "卷发男",
+      "ipa": "/ˈwaɪz ðɪs soʊ ˈhɑrd/",
+      "image": "rednote/live-lep024/20.webp",
+      "sourcePanels": [
+        22
       ],
-      "antonyms": [
-       "so easy",
-       "simple"
-      ],
-      "examples": [
-       "Why is this so hard?",
-       "Deciding is so hard tonight."
-      ],
-      "historicalEvolution": "The intensifier 'so' with adjectives is the everyday American degree marker."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/waɪ ɪz ðɪs soʊ hɑrd/",
-     "fastIpa": "/waɪ ɪz ðɪs soʊ hɑrd/",
-     "carefulSpeakerGuide": "WHY is this so HARD?",
-     "fastSpeechFeatures": [
-      "A comic rise-fall — exasperation performed."
-     ],
-     "intonationAndChunking": "Why is this so hard? — the paradox of plenty.",
-     "keyDifference": "No reduction; the lament is delivered whole."
-    },
-    "naturalSpeechIpa": "/waɪ ɪz ðɪs soʊ hɑrd/",
-    "grammar": {
-     "structure": "A rhetorical wh-question: 'Why is this so hard?'",
-     "points": [
-      {
-       "label": "Rhetorical question",
-       "excerpt": "Why is this so hard",
-       "explanation": "No answer is expected — 'this' (choosing a movie) is absurdly small next to the effort, and the question performs the group's self-mockery."
+      "focus": "so hard",
+      "analysis": {
+        "translation": "这怎么就这么难啊？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, common exasperated question in every variety.",
+          "evidence": [
+            "\"Why is this so hard?\" is a stock expression of frustration with a task that should be easy.",
+            "\"hard\" (difficult) is more conversational than \"difficult.\"",
+            "\"this\" refers to the whole situation, choosing a movie."
+          ]
+        },
+        "terms": [
+          {
+            "term": "so hard",
+            "chinese": "这么难",
+            "ipa": "/ˈsoʊ ˈhɑrd/",
+            "originalMeaning": "Very difficult, often said with frustration; here, choosing one movie has become absurdly difficult.",
+            "synonyms": [
+              "so difficult",
+              "such a struggle"
+            ],
+            "antonyms": [
+              "so easy"
+            ],
+            "examples": [
+              "Why is it so hard to find a parking spot downtown?",
+              "Saying goodbye was so hard."
+            ],
+            "historicalEvolution": "\"Hard\" in Old English (\"heard\") meant firm or solid; the sense of difficult developed early, by the 1200s."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈwaɪ ɪz ˈðɪs ˈsoʊ ˈhɑrd/",
+          "fastIpa": "/ˈwaɪz ðɪs soʊ ˈhɑrd/",
+          "carefulSpeakerGuide": "WHY is THIS so HARD?",
+          "fastSpeechFeatures": [
+            "\"Why is\": \"is\" contracts onto \"why,\" [ˈwaɪz].",
+            "\"this so\": the two /s/ sounds merge into one longer [s].",
+            "\"hard\": rhotic [ɑr]; final /d/ often unreleased."
+          ],
+          "intonationAndChunking": "WHY is this so HARD? ↘ — a wh-question with a fall; extra exasperated stress on \"hard\" (or \"why\").",
+          "keyDifference": "Careful speech keeps \"why\" and \"is\" apart; fluent speech fuses them into \"whyz\" and joins \"this-so\" on one /s/."
+        },
+        "grammar": {
+          "structure": "Wh-question: \"Why\" + inverted \"is\" + subject \"this\" + adjective phrase \"so hard.\"",
+          "points": [
+            {
+              "label": "Wh-question with be-inversion",
+              "excerpt": "Why is this",
+              "explanation": "With \"be\" as the main verb, it moves before the subject; no \"do\" is needed (not \"Why does this be...\")."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a curly-haired young man on a couch throwing his head back and covering his face with both hands in comic frustration while roommates look on; warm living-room lamp light at night. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈwaɪz ðɪs soʊ ˈhɑrd/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of four roommates on a living-room couch with a bowl of popcorn, arguing cheerfully over which superhero movie to watch on the TV, warm evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "21",
-   "text": "Because we like different things.",
-   "speaker": "金发女",
-   "ipa": "/bɪˈkɔz wi laɪk ˈdɪfrənt θɪŋz/",
-   "image": "rednote/live-lep024/21.webp",
-   "sourcePanels": [
-    23
-   ],
-   "focus": "different things",
-   "analysis": {
-    "translation": "因为我们喜欢的东西不一样啊。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — she answers the rhetorical question literally and correctly: the tastes differ, not the fandom.",
-     "evidence": [
-      "A 'because' fragment as a full answer is natural conversation.",
-      "'Different things' is the plain summary of four bids."
-     ]
-    },
-    "terms": [
-     {
-      "term": "different things",
-      "chinese": "不同的东西；各有所好",
-      "ipa": "/ˈdɪfərənt θɪŋz/",
-      "originalMeaning": "Different preferences or items, person by person.",
-      "synonyms": [
-       "different tastes",
-       "our own things"
+    {
+      "id": "21",
+      "text": "Because we like different things.",
+      "speaker": "金发女",
+      "ipa": "/bɪkəz wi laɪk ˈdɪfrən ˈθɪŋz/",
+      "image": "rednote/live-lep024/21.webp",
+      "sourcePanels": [
+        23
       ],
-      "antonyms": [
-       "the same thing",
-       "one thing"
-      ],
-      "examples": [
-       "Because we like different things.",
-       "Everyone ordered different things."
-      ],
-      "historicalEvolution": "Plain words doing summary work — the diagnosis in five syllables."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/bɪˈkɔz wi laɪk ˈdɪfərənt θɪŋz/",
-     "fastIpa": "/bɪˈkɔz wi laɪk ˈdɪfrənt θɪŋz/",
-     "carefulSpeakerGuide": "beCAUSE / we like DIFFerent THINGS",
-     "fastSpeechFeatures": [
-      "'different' compresses in fluent speech."
-     ],
-     "intonationAndChunking": "Because we like different things ↘ — diagnosis delivered.",
-     "keyDifference": "Fluent delivery syncopates 'different'; the logic stays clear."
-    },
-    "naturalSpeechIpa": "/bɪˈkɔz wi laɪk ˈdɪfrənt θɪŋz/",
-    "grammar": {
-     "structure": "A because-fragment answering the previous question.",
-     "points": [
-      {
-       "label": "Answer fragment",
-       "excerpt": "Because we like different things",
-       "explanation": "The fragment completes the rhetorical question with a literal cause — the debate's problem stated in one clause."
+      "focus": "different things",
+      "analysis": {
+        "translation": "因为我们喜欢的不一样啊。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural answer in all varieties.",
+          "evidence": [
+            "A bare \"Because\" clause answering the previous why-question is normal in conversation.",
+            "\"like different things\" is the everyday way to say we have different tastes."
+          ]
+        },
+        "terms": [
+          {
+            "term": "like different things",
+            "chinese": "喜好不同",
+            "ipa": "/ˈlaɪk ˈdɪfrənt ˈθɪŋz/",
+            "originalMeaning": "To have different tastes or preferences; here, why the group can't agree.",
+            "synonyms": [
+              "have different tastes",
+              "be into different things"
+            ],
+            "antonyms": [
+              "have the same taste",
+              "like the same things"
+            ],
+            "examples": [
+              "My sister and I like different things, so we never agree on a vacation.",
+              "It's fine to like different things; that's what makes us interesting."
+            ],
+            "historicalEvolution": "A transparent everyday collocation of \"like,\" \"different\" and \"things.\""
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/bɪˈkʌz wi ˈlaɪk ˈdɪfrənt ˈθɪŋz/",
+          "fastIpa": "/bɪkəz wi laɪk ˈdɪfrən ˈθɪŋz/",
+          "carefulSpeakerGuide": "be-CAUSE we like DIF-frent THINGS",
+          "fastSpeechFeatures": [
+            "\"Because\": weak form [bɪkəz].",
+            "\"different things\": the final /t/ of \"different\" often drops before /θ/, [ˈdɪfrən ˈθɪŋz].",
+            "\"things\": begins with [θ], not [s] or [t]."
+          ],
+          "intonationAndChunking": "because we like DIFferent things ↘ — one chunk; the focus is on \"different,\" with \"things\" low.",
+          "keyDifference": "Careful speech says \"different\" with its final /t/; fluent speech drops it, giving \"DIF-ren THINGS.\""
+        },
+        "grammar": {
+          "structure": "Free-standing adverbial clause of reason: \"Because\" + subject \"we\" + verb \"like\" + object \"different things\"; it answers the previous question.",
+          "points": [
+            {
+              "label": "Stand-alone because clause as an answer",
+              "excerpt": "Because we like",
+              "explanation": "The clause answers the previous \"Why...?\" directly, so the main clause (\"It's so hard\") is left unsaid, which is normal in dialogue."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a blonde young woman on a couch shrugging with an amused, matter-of-fact smile at her frustrated roommates; warm evening lamp light in a cozy living room, popcorn on the coffee table. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/bɪkəz wi laɪk ˈdɪfrən ˈθɪŋz/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of four roommates on a living-room couch with a bowl of popcorn, arguing cheerfully over which superhero movie to watch on the TV, warm evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "22",
-   "text": "Can we decide before the popcorn's gone?",
-   "speaker": "金发女",
-   "ipa": "/kən wi dɪˈsaɪd bɪˈfɔr ðə ˈpɑpˌkɔrnz ɡɔn/",
-   "image": "rednote/live-lep024/22.webp",
-   "sourcePanels": [
-    24
-   ],
-   "focus": "the popcorn's gone",
-   "analysis": {
-    "translation": "能不能在爆米花吃完之前定下来？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the deadline joke is perfectly built: the snack is the timer. 'The popcorn's gone' (= has gone) is the natural way to say it will be finished.",
-     "evidence": [
-      "Snacks as deadlines is universal roommate humor.",
-      "'Decide' finally names the group's task."
-     ]
-    },
-    "terms": [
-     {
-      "term": "gone",
-      "chinese": "没有了；吃完了",
-      "ipa": "/ɡɔn/",
-      "originalMeaning": "Used up, finished, or no longer present.",
-      "synonyms": [
-       "finished",
-       "all eaten"
+    {
+      "id": "22",
+      "text": "Can we decide before the popcorn's gone?",
+      "speaker": "金发女",
+      "ipa": "/kən wi dəˈsaɪd bəˈfɔr ðə ˈpɑpkɔrnz ˈɡɔn/",
+      "image": "rednote/live-lep024/22.webp",
+      "sourcePanels": [
+        24
       ],
-      "antonyms": [
-       "still there",
-       "full"
-      ],
-      "examples": [
-       "Before the popcorn's gone.",
-       "The popcorn is gone already."
-      ],
-      "historicalEvolution": "Past participle of 'go' doing adjective duty — the standard 'all gone' pattern."
-     },
-     {
-      "term": "decide",
-      "chinese": "决定；定下来",
-      "ipa": "/dɪˈsaɪd/",
-      "originalMeaning": "To make a choice after consideration.",
-      "synonyms": [
-       "choose",
-       "settle on"
-      ],
-      "antonyms": [
-       "argue",
-       "delay"
-      ],
-      "examples": [
-       "Can we decide before the popcorn's gone?",
-       "Decide now, eat later."
-      ],
-      "historicalEvolution": "Latin 'decidere', 'to cut off' — a decision cuts off the alternatives."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/kən wi dɪˈsaɪd bɪˈfɔr ðə ˈpɑpˌkɔrnz ɡɔn/",
-     "fastIpa": "/kən wi dɪˈsaɪd bɪˈfɔr ðə ˈpɑpˌkɔrnz ɡɔn/",
-     "carefulSpeakerGuide": "Can we deCIDE / beFORE the POPcorn's GONE?",
-     "fastSpeechFeatures": [
-      "Even, urgent-comic stress on the deadline."
-     ],
-     "intonationAndChunking": "Can we decide / before the popcorn's gone? ↗ — the clock is edible.",
-     "keyDifference": "Little reduction; the deadline must be heard."
-    },
-    "naturalSpeechIpa": "/kən wi dɪˈsaɪd bɪˈfɔr ðə ˈpɑpˌkɔrnz ɡɔn/",
-    "grammar": {
-     "structure": "A deadline question: 'Can we decide before the popcorn's gone?'",
-     "points": [
-      {
-       "label": "Contracted perfect in time clause",
-       "excerpt": "the popcorn's gone",
-       "explanation": "'Popcorn's' = 'popcorn has'; the present perfect in the before-clause marks the snack's finished state as the deadline."
+      "focus": "the popcorn's gone",
+      "analysis": {
+        "translation": "能不能在爆米花吃完之前定下来？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, lightly sarcastic request in any variety; \"the popcorn's gone\" is everyday speech.",
+          "evidence": [
+            "\"Can we...?\" is a casual way to propose or plead for a group action.",
+            "\"gone\" meaning used up or eaten is very common with food (\"The cookies are gone\").",
+            "The present tense in the time clause (\"before the popcorn's gone\") refers to the future, as English requires."
+          ]
+        },
+        "terms": [
+          {
+            "term": "be gone",
+            "chinese": "没了；吃完了",
+            "ipa": "/bi ˈɡɔn/",
+            "originalMeaning": "To be used up, finished or no longer there; here, the popcorn being eaten before they pick a movie.",
+            "synonyms": [
+              "be used up",
+              "run out",
+              "be finished"
+            ],
+            "antonyms": [
+              "be left",
+              "remain"
+            ],
+            "examples": [
+              "By the time I got to the party, all the pizza was gone.",
+              "Get the tickets now; they'll be gone by Friday."
+            ],
+            "historicalEvolution": "\"Gone\" is the past participle of \"go\"; its use as an adjective meaning departed or used up dates from Middle English."
+          },
+          {
+            "term": "decide",
+            "chinese": "做决定；拿主意",
+            "ipa": "/dɪˈsaɪd/",
+            "originalMeaning": "To make a choice after thinking about the options; here, to settle on a movie.",
+            "synonyms": [
+              "make up one's mind",
+              "settle on something",
+              "choose"
+            ],
+            "antonyms": [
+              "waver",
+              "dither"
+            ],
+            "examples": [
+              "We still haven't decided where to go for spring break.",
+              "Take your time; you don't have to decide tonight."
+            ],
+            "historicalEvolution": "From Latin \"decidere,\" to cut off; it entered English in the 1300s for settling a dispute, then broadened to making any choice."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/kæn wi dɪˈsaɪd bɪˈfɔr ðə ˈpɑpkɔrnz ˈɡɔn/",
+          "fastIpa": "/kən wi dəˈsaɪd bəˈfɔr ðə ˈpɑpkɔrnz ˈɡɔn/",
+          "carefulSpeakerGuide": "can we de-CIDE / be-FORE the POP-corn's GONE?",
+          "fastSpeechFeatures": [
+            "\"Can\": weak form [kən] at the start of the question.",
+            "\"decide\" and \"before\": unstressed first syllables reduce toward [də] and [bə].",
+            "\"popcorn's\": the contracted \"is\" is just [z], [ˈpɑpkɔrnz].",
+            "\"gone\": GA [ɡɔn] or [ɡɑn], depending on the speaker."
+          ],
+          "intonationAndChunking": "can we deCIDE ↗ / before the popcorn's GONE? ↘ — the first chunk rises, and the sarcastic focus lands on \"gone.\"",
+          "keyDifference": "Careful speech says \"can\" fully and \"popcorn is\"; fluent speech uses [kən] and \"POP-cornz GONE.\""
+        },
+        "grammar": {
+          "structure": "Yes/no question: modal \"Can\" + subject \"we\" + verb \"decide\" + adverbial time clause \"before the popcorn's gone\" (subject \"the popcorn\" + contracted \"is\" + adjective \"gone\").",
+          "points": [
+            {
+              "label": "Present tense in a future time clause",
+              "excerpt": "before the popcorn's gone",
+              "explanation": "After time conjunctions like \"before,\" \"when\" and \"until,\" English uses the present for future events; \"before the popcorn will be gone\" is wrong."
+            },
+            {
+              "label": "Can for a request or suggestion",
+              "excerpt": "Can we decide",
+              "explanation": "\"Can we...?\" asks the group to do something, with a tone of mild impatience; \"Could we...?\" would be more polite."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a blonde young woman on a couch holding up a nearly empty popcorn bowl with a wry, impatient smile while roommates argue beside her; warm evening lamp light, cozy living room. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kən wi dəˈsaɪd bəˈfɔr ðə ˈpɑpkɔrnz ˈɡɔn/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of four roommates on a living-room couch with a bowl of popcorn, arguing cheerfully over which superhero movie to watch on the TV, warm evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "23",
-   "text": "How about Infinity War?",
-   "speaker": "亚裔男",
-   "ipa": "/haʊ əˈbaʊt ˌɪnˈfɪnəti wɔr/",
-   "image": "rednote/live-lep024/23.webp",
-   "sourcePanels": [
-    25
-   ],
-   "focus": "How about",
-   "analysis": {
-    "translation": "《复仇者联盟3：无限战争》怎么样？",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'How about X?' is the standard suggestion formula, and the suggestion solves the debate: the ensemble film contains all four favorites.",
-     "evidence": [
-      "'How about' reopens a stuck choice with a new option.",
-      "Ensemble answers are how groups escape either/or traps."
-     ]
-    },
-    "terms": [
-     {
-      "term": "how about",
-      "chinese": "……怎么样",
-      "ipa": "/haʊ əˈbaʊt/",
-      "originalMeaning": "Introduces a suggestion for consideration.",
-      "synonyms": [
-       "what about",
-       "how's"
+    {
+      "id": "23",
+      "text": "How about Infinity War?",
+      "speaker": "亚裔男",
+      "ipa": "/ˈhaʊ əˌbaʊɾ ɪnˈfɪnəɾi ˈwɔr/",
+      "image": "rednote/live-lep024/23.webp",
+      "sourcePanels": [
+        25
       ],
-      "antonyms": [
-       "no way",
-       "forget"
-      ],
-      "examples": [
-       "How about Infinity War?",
-       "How about Friday instead?"
-      ],
-      "historicalEvolution": "A fixed suggestion frame since the 19th century."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/haʊ əˈbaʊt ˌɪnˈfɪnəti wɔr/",
-     "fastIpa": "/haʊ əˈbaʊt ˌɪnˈfɪnəti wɔr/",
-     "carefulSpeakerGuide": "How aBOUT / inFINity WAR?",
-     "fastSpeechFeatures": [
-      "A hopeful rise — the compromise appears."
-     ],
-     "intonationAndChunking": "How about Infinity War? ↗ — everyone wins.",
-     "keyDifference": "No reduction; the title is the solution."
-    },
-    "naturalSpeechIpa": "/haʊ əˈbaʊt ˌɪnˈfɪnəti wɔr/",
-    "grammar": {
-     "structure": "A suggestion fragment: 'How about Infinity War?'",
-     "points": [
-      {
-       "label": "Suggestion frame",
-       "excerpt": "How about Infinity War",
-       "explanation": "'How about + noun' proposes without a verb; the group's context supplies 'watching' — the same ellipsis as the opening bid, now used to unite."
+      "focus": "How about",
+      "analysis": {
+        "translation": "那看《无限战争》怎么样？",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — \"How about X?\" is the everyday way to make a suggestion in any variety.",
+          "evidence": [
+            "\"How about\" + noun phrase is a standard informal suggestion; \"What about\" would work equally well.",
+            "The verb (\"watching\") is left implicit, which is normal."
+          ]
+        },
+        "terms": [
+          {
+            "term": "how about",
+            "chinese": "……怎么样",
+            "ipa": "/ˈhaʊ əˌbaʊt/",
+            "originalMeaning": "Used to make a suggestion or offer, followed by a noun or -ing form; here, proposing a movie that might satisfy everyone.",
+            "synonyms": [
+              "what about",
+              "why don't we try"
+            ],
+            "antonyms": [],
+            "examples": [
+              "How about Thai food tonight?",
+              "How about leaving a little earlier tomorrow?"
+            ],
+            "historicalEvolution": "An elliptical form of questions like \"How do you feel about...?\"; the suggestion use is recorded from the 1800s."
+          },
+          {
+            "term": "Infinity War",
+            "chinese": "《复仇者联盟3：无限战争》",
+            "ipa": "/ɪnˈfɪnəɾi ˌwɔr/",
+            "originalMeaning": "Avengers: Infinity War (2018), the Marvel film that brings most of its heroes together against Thanos; here, the compromise pick.",
+            "synonyms": [
+              "Avengers: Infinity War"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Infinity War ends on such a cliffhanger that we watched Endgame the next night.",
+              "She still hasn't forgiven Infinity War for that ending."
+            ],
+            "historicalEvolution": "The title borrows from the 1991 comic event The Infinity Gauntlet and the 1992 series The Infinity War; the film was released in 2018."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈhaʊ əˈbaʊt ɪnˈfɪnəti ˈwɔr/",
+          "fastIpa": "/ˈhaʊ əˌbaʊɾ ɪnˈfɪnəɾi ˈwɔr/",
+          "carefulSpeakerGuide": "how a-BOUT / in-FIN-i-ty WAR?",
+          "fastSpeechFeatures": [
+            "\"about Infinity\": the final /t/ of \"about\" flaps before the vowel, [əˌbaʊɾɪn-].",
+            "\"Infinity\": the /t/ between vowels flaps, [ɪnˈfɪnəɾi].",
+            "\"war\": rhotic [wɔr]."
+          ],
+          "intonationAndChunking": "how about inFINity WAR? ↗ — a suggestion question often rises at the end; the focus is on the title.",
+          "keyDifference": "Careful speech gives clear /t/ sounds in \"about\" and \"Infinity\"; fluent American speech flaps both, giving \"how-a-BOW-din-FIN-ih-dee WAR.\""
+        },
+        "grammar": {
+          "structure": "Suggestion formula \"How about\" + noun phrase \"Infinity War\" (understood: watching).",
+          "points": [
+            {
+              "label": "How about + noun phrase",
+              "excerpt": "How about Infinity War?",
+              "explanation": "\"How about\" is followed by a noun or an -ing form, never a bare verb (\"How about watch...\" is wrong); it offers an idea for the group to consider."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young Asian man on a couch raising one finger with a triumphant 'I've got it' expression as roommates turn to him; warm living-room lamp light at night, popcorn on the coffee table. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈhaʊ əˌbaʊɾ ɪnˈfɪnəɾi ˈwɔr/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of four roommates on a living-room couch with a bowl of popcorn, arguing cheerfully over which superhero movie to watch on the TV, warm evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "24",
-   "text": "All four are in it.",
-   "speaker": "亚裔男",
-   "ipa": "/ɔl fɔr ɑr ɪn ɪt/",
-   "image": "rednote/live-lep024/24.webp",
-   "sourcePanels": [
-    26
-   ],
-   "focus": "are in it",
-   "analysis": {
-    "translation": "这四个角色里面都有。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'are in it' is the standard way to say characters appear in a film; the sentence gives the compromise its proof.",
-     "evidence": [
-      "'In it' for appearing in a movie is universal usage.",
-      "'All four' counts the heroes, closing the argument arithmetically."
-     ]
-    },
-    "terms": [
-     {
-      "term": "in it",
-      "chinese": "（出演）在里面",
-      "ipa": "/ɪn ɪt/",
-      "originalMeaning": "Appearing in a film, show, or book.",
-      "synonyms": [
-       "in the movie",
-       "featured"
+    {
+      "id": "24",
+      "text": "All four are in it.",
+      "speaker": "亚裔男",
+      "ipa": "/ˈɔl ˈfɔr ɚ ˈɪnɪt/",
+      "image": "rednote/live-lep024/24.webp",
+      "sourcePanels": [
+        26
       ],
-      "antonyms": [
-       "not in it",
-       "cut from"
-      ],
-      "examples": [
-       "All four are in it.",
-       "Is she in it? — Yes, briefly."
-      ],
-      "historicalEvolution": "The containment metaphor for casts is standard screen talk."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ɔl fɔr ɑr ɪn ɪt/",
-     "fastIpa": "/ɔl fɔr ɑr ɪn ɪt/",
-     "carefulSpeakerGuide": "ALL FOUR / are IN it",
-     "fastSpeechFeatures": [
-      "Stress on 'all four' — completeness is the proof."
-     ],
-     "intonationAndChunking": "All four are in it ↘ — objection answered.",
-     "keyDifference": "No reduction; arithmetic is delivered exactly."
-    },
-    "naturalSpeechIpa": "/ɔl fɔr ɑr ɪn ɪt/",
-    "grammar": {
-     "structure": "A proof statement: 'All four are in it'.",
-     "points": [
-      {
-       "label": "Counted subject",
-       "excerpt": "All four are in it",
-       "explanation": "'All four' names the complete set of favorites; the plural 'are' and the little phrase 'in it' finish the compromise's logic."
+      "focus": "are in it",
+      "analysis": {
+        "translation": "四个人都在里面。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, compact everyday wording in all varieties.",
+          "evidence": [
+            "\"be in\" a movie (appear in it) is the standard verb for a character or actor.",
+            "\"All four\" without \"of them\" is natural when the four are obvious from context."
+          ]
+        },
+        "terms": [
+          {
+            "term": "be in (a movie)",
+            "chinese": "出现在（电影）里",
+            "ipa": "/bi ˈɪn/",
+            "originalMeaning": "To appear in a film, show or story, as an actor or a character; here, all four heroes appear in Infinity War.",
+            "synonyms": [
+              "appear in",
+              "feature in",
+              "show up in"
+            ],
+            "antonyms": [
+              "be left out of"
+            ],
+            "examples": [
+              "Wasn't she in that show about the lawyers?",
+              "My cousin was in a commercial when he was six."
+            ],
+            "historicalEvolution": "An extension of the basic locative \"in\"; its use for appearing in a play dates from the stage era and carried over to film."
+          },
+          {
+            "term": "all four",
+            "chinese": "四个都",
+            "ipa": "/ˌɔl ˈfɔr/",
+            "originalMeaning": "Every one of four people or things; here, the four heroes the roommates want.",
+            "synonyms": [
+              "all four of them",
+              "every one of them"
+            ],
+            "antonyms": [
+              "none of them"
+            ],
+            "examples": [
+              "All four tires were flat when we got back.",
+              "I've read all four books in the series."
+            ],
+            "historicalEvolution": "\"All\" + number is a long-standing English pattern (all three, all five)."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈɔl ˈfɔr ɑr ˈɪn ɪt/",
+          "fastIpa": "/ˈɔl ˈfɔr ɚ ˈɪnɪt/",
+          "carefulSpeakerGuide": "ALL FOUR / are IN it",
+          "fastSpeechFeatures": [
+            "\"are\": weak form [ɚ] after \"four.\"",
+            "\"in it\": links into [ˈɪnɪt].",
+            "\"it\": final /t/ unreleased or glottalized at the end."
+          ],
+          "intonationAndChunking": "ALL FOUR ↗ / are IN it ↘ — stress on \"all four\" (the selling point), then a fall on \"in.\"",
+          "keyDifference": "Careful speech says \"are\" fully; fluent speech blends \"four are\" into \"FOR-er\" and links \"IN-it.\""
+        },
+        "grammar": {
+          "structure": "Single main clause: subject \"All four\" (quantifier + numeral, head noun omitted) + verb \"are\" + prepositional phrase \"in it\" (it = Infinity War).",
+          "points": [
+            {
+              "label": "Quantifier + numeral as a noun phrase",
+              "excerpt": "All four",
+              "explanation": "The head noun (\"heroes\") is omitted because it is clear from context; the phrase takes a plural verb, \"are.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young Asian man on a couch holding up four fingers with a confident grin while his roommates' faces brighten; warm evening lamp light in a cozy living room, popcorn on the coffee table. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈɔl ˈfɔr ɚ ˈɪnɪt/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of four roommates on a living-room couch with a bowl of popcorn, arguing cheerfully over which superhero movie to watch on the TV, warm evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "25",
-   "text": "That works for me.",
-   "speaker": "红衣女",
-   "ipa": "/ðæt wɚks fɚ mi/",
-   "image": "rednote/live-lep024/25.webp",
-   "sourcePanels": [
-    27
-   ],
-   "focus": "works for me",
-   "analysis": {
-    "translation": "我觉得可以。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — 'That works for me' is the standard American acceptance of a proposal — the recap card lists it as a key sentence.",
-     "evidence": [
-      "It accepts without surrendering enthusiasm.",
-      "'Works' means 'is acceptable', not 'functions' — though the double sense is tidy here."
-     ]
-    },
-    "terms": [
-     {
-      "term": "that works for me",
-      "chinese": "我觉得可以；对我行得通",
-      "ipa": "/ðæt wɚks fɚ mi/",
-      "originalMeaning": "An acceptance formula for a suggestion or arrangement.",
-      "synonyms": [
-       "works for me",
-       "I'm fine with that"
+    {
+      "id": "25",
+      "text": "That works for me.",
+      "speaker": "红衣女",
+      "ipa": "/ðæt ˈwɝks fɚ ˈmi/",
+      "image": "rednote/live-lep024/25.webp",
+      "sourcePanels": [
+        27
       ],
-      "antonyms": [
-       "doesn't work for me",
-       "no good"
-      ],
-      "examples": [
-       "Infinity War? That works for me.",
-       "Thursday works for me."
-      ],
-      "historicalEvolution": "From scheduling talk ('that time works for me') generalized to all proposals."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ðæt wɚks fɔr mi/",
-     "fastIpa": "/ðæt wɚks fɚ mi/",
-     "carefulSpeakerGuide": "That WORKS for ME",
-     "fastSpeechFeatures": [
-      "'for' weakens to /fɚ/; stress on 'works' and 'me'."
-     ],
-     "intonationAndChunking": "That works for me ↘ — first yes secured.",
-     "keyDifference": "Fluent delivery lightens 'for'; careful delivery stresses the acceptance."
-    },
-    "naturalSpeechIpa": "/ðæt wɚks fɚ mi/",
-    "grammar": {
-     "structure": "An acceptance statement: 'That works for me' — 'that' is the proposal.",
-     "points": [
-      {
-       "label": "Acceptance formula",
-       "excerpt": "works for me",
-       "explanation": "'Works' judges the proposal by its fit for the speaker; the formula accepts on personal grounds without re-arguing the merits."
+      "focus": "works for me",
+      "analysis": {
+        "translation": "我没问题。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — very natural; \"That works for me\" is a characteristically American way to agree to a plan, now common elsewhere too.",
+          "evidence": [
+            "\"work for someone\" meaning to be acceptable or convenient is an informal American usage that spread internationally.",
+            "It is the standard casual American reply to a proposed time, place or plan.",
+            "Alternatives with the same meaning: \"Sounds good to me\" and \"I'm good with that.\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "work for someone",
+            "chinese": "对某人来说可以；某人没问题",
+            "ipa": "/ˈwɝk fɚ ˌsʌmwʌn/",
+            "originalMeaning": "To be acceptable, suitable or convenient for someone; here, she agrees to the compromise movie.",
+            "synonyms": [
+              "suit someone",
+              "be fine with someone",
+              "sound good to someone"
+            ],
+            "antonyms": [
+              "not work for someone",
+              "be a problem for someone"
+            ],
+            "examples": [
+              "Does Thursday at ten work for you?",
+              "The new schedule doesn't really work for parents with young kids."
+            ],
+            "historicalEvolution": "An extension of \"work\" meaning to function or succeed; the informal \"be acceptable to someone\" sense is American and became widespread in the late 20th century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈðæt ˈwɝks fɔr ˈmi/",
+          "fastIpa": "/ðæt ˈwɝks fɚ ˈmi/",
+          "carefulSpeakerGuide": "THAT WORKS for ME",
+          "fastSpeechFeatures": [
+            "\"That\": final /t/ unreleased or glottalized before /w/, [ðæʔ].",
+            "\"for\": weak form [fɚ].",
+            "\"works\": rhotic stressed vowel [ɝ]."
+          ],
+          "intonationAndChunking": "that WORKS for me ↘ — one chunk; the main stress is on \"works,\" with a relaxed fall.",
+          "keyDifference": "Careful speech says \"for\" as [fɔr]; fluent speech reduces it to [fɚ] and catches the /t/ of \"that\" in a glottal stop."
+        },
+        "grammar": {
+          "structure": "Single main clause: subject \"That\" (the suggestion) + simple present \"works\" + prepositional phrase \"for me.\"",
+          "points": [
+            {
+              "label": "Fixed expression",
+              "excerpt": "works for me",
+              "explanation": "\"Work\" here is intransitive and means \"be acceptable\"; the person it suits follows \"for.\" The simple present gives a settled answer."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman in a red sweater on a couch giving a relaxed thumbs-up and nodding to a roommate's suggestion; warm evening lamp light in a cozy living room, popcorn on the coffee table. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðæt ˈwɝks fɚ ˈmi/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of four roommates on a living-room couch with a bowl of popcorn, arguing cheerfully over which superhero movie to watch on the TV, warm evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "26",
-   "text": "Me too.",
-   "speaker": "卷发男",
-   "ipa": "/mi tu/",
-   "image": "rednote/live-lep024/26.webp",
-   "sourcePanels": [
-    28
-   ],
-   "focus": "Me too",
-   "analysis": {
-    "translation": "我也是（我也可以）。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the second acceptance arrives as the shortest possible agreement; momentum builds by brevity.",
-     "evidence": [
-      "'Me too' agrees with a feeling or position just stated.",
-      "Object form 'me' is correct in this fragment — 'I too' would be stiff and wrong here."
-     ]
-    },
-    "terms": [
-     {
-      "term": "me too",
-      "chinese": "我也是",
-      "ipa": "/mi tu/",
-      "originalMeaning": "Agreement with what the previous speaker said about themselves.",
-      "synonyms": [
-       "same here",
-       "count me in"
+    {
+      "id": "26",
+      "text": "Me too.",
+      "speaker": "卷发男",
+      "ipa": "/ˌmi ˈtu/",
+      "image": "rednote/live-lep024/26.webp",
+      "sourcePanels": [
+        28
       ],
-      "antonyms": [
-       "not me",
-       "I'm out"
-      ],
-      "examples": [
-       "That works for me. — Me too.",
-       "Me too — Infinity War it is."
-      ],
-      "historicalEvolution": "The object-case fragment is the universal modern form."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/mi tu/",
-     "fastIpa": "/mi tu/",
-     "carefulSpeakerGuide": "ME TOO",
-     "fastSpeechFeatures": [
-      "A quick, joining stress."
-     ],
-     "intonationAndChunking": "Me too ↘ — second yes.",
-     "keyDifference": "No reduction; joining is instant."
-    },
-    "naturalSpeechIpa": "/mi tu/",
-    "grammar": {
-     "structure": "An agreement fragment echoing the previous acceptance.",
-     "points": [
-      {
-       "label": "Fragment agreement",
-       "excerpt": "Me too",
-       "explanation": "'Me' (not 'I') is the fragment form — English uses the object case when no verb is present, the same rule as 'Why him?' earlier."
+      "focus": "Me too",
+      "analysis": {
+        "translation": "我也是。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — the standard casual way to agree in every variety.",
+          "evidence": [
+            "\"Me too\" with the object pronoun is normal in speech; \"I too\" sounds stiff and formal.",
+            "After an affirmative statement, \"me too\" agrees; after a negative one, Americans say \"me neither.\""
+          ]
+        },
+        "terms": [
+          {
+            "term": "me too",
+            "chinese": "我也是",
+            "ipa": "/ˌmi ˈtu/",
+            "originalMeaning": "A short reply meaning the same is true of the speaker; here, he also agrees to the movie.",
+            "synonyms": [
+              "same here",
+              "same",
+              "so do I"
+            ],
+            "antonyms": [
+              "not me"
+            ],
+            "examples": [
+              "\"I'm starving.\" \"Me too, let's eat.\"",
+              "\"I'm heading out at five.\" \"Me too.\""
+            ],
+            "historicalEvolution": "An elliptical reply using the object pronoun \"me\" with \"too,\" long standard in informal speech."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈmi ˈtu/",
+          "fastIpa": "/ˌmi ˈtu/",
+          "carefulSpeakerGuide": "ME TOO",
+          "fastSpeechFeatures": [
+            "\"too\": aspirated /t/ [tʰu] because it starts a stressed syllable."
+          ],
+          "intonationAndChunking": "me TOO ↘ — one chunk with a fall on \"too.\"",
+          "keyDifference": "Careful speech stresses both words evenly; fluent speech lightens \"me\" and puts the beat on \"too.\""
+        },
+        "grammar": {
+          "structure": "Elliptical reply: object pronoun \"Me\" + additive adverb \"too\" (understood: That works for me too).",
+          "points": [
+            {
+              "label": "Ellipsis with object pronoun",
+              "excerpt": "Me too.",
+              "explanation": "With no verb, informal English uses \"me,\" not \"I\"; the full sense is \"It works for me too.\""
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a curly-haired young man on a couch nodding in agreement with a relieved smile, raising a hand slightly; roommates beside him, warm evening lamp light, popcorn on the coffee table. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˌmi ˈtu/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of four roommates on a living-room couch with a bowl of popcorn, arguing cheerfully over which superhero movie to watch on the TV, warm evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "27",
-   "text": "Finally!",
-   "speaker": "亚裔男",
-   "ipa": "/ˈfaɪnəli/",
-   "image": "rednote/live-lep024/27.webp",
-   "sourcePanels": [
-    29
-   ],
-   "focus": "Finally",
-   "analysis": {
-    "translation": "终于（定下来）了！",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the same relief cry as the hotspot episode: the debate, not a download, is what finally ended.",
-     "evidence": [
-      "One-word relief marks the end of any group ordeal.",
-      "The exclamation releases the room's tension."
-     ]
-    },
-    "terms": [
-     {
-      "term": "finally",
-      "chinese": "终于",
-      "ipa": "/ˈfaɪnəli/",
-      "originalMeaning": "At last, after a long process.",
-      "synonyms": [
-       "at last",
-       "in the end"
+    {
+      "id": "27",
+      "text": "Finally!",
+      "speaker": "亚裔男",
+      "ipa": "/ˈfaɪnli/",
+      "image": "rednote/live-lep024/27.webp",
+      "sourcePanels": [
+        29
       ],
-      "antonyms": [
-       "already",
-       "suddenly"
-      ],
-      "examples": [
-       "Finally! Now we can watch.",
-       "Finally — a decision."
-      ],
-      "historicalEvolution": "Latin 'finalis'; the exclamation use is modern conversational."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ˈfaɪnəli/",
-     "fastIpa": "/ˈfaɪnəli/",
-     "carefulSpeakerGuide": "FI-nally!",
-     "fastSpeechFeatures": [
-      "A high, released pitch — relief shared by the room."
-     ],
-     "intonationAndChunking": "FINALLY! — the debate ends.",
-     "keyDifference": "Tone does everything; no reduction applies."
-    },
-    "naturalSpeechIpa": "/ˈfaɪnəli/",
-    "grammar": {
-     "structure": "A bare adverb exclaiming over the completed decision.",
-     "points": [
-      {
-       "label": "Adverb as exclamation",
-       "excerpt": "Finally",
-       "explanation": "'Finally' evaluates the whole debate's length; the decision on screen supplies the rest."
+      "focus": "Finally",
+      "analysis": {
+        "translation": "总算定了！",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural one-word exclamation of relief in all varieties.",
+          "evidence": [
+            "\"Finally!\" alone expresses relief that a long wait or struggle is over.",
+            "Its tone is often comically exasperated, which fits a drawn-out group decision."
+          ]
+        },
+        "terms": [
+          {
+            "term": "finally",
+            "chinese": "终于",
+            "ipa": "/ˈfaɪnəli/",
+            "originalMeaning": "At last, after a long time or a lot of difficulty; as an exclamation, it voices relief; here, the group has at last agreed.",
+            "synonyms": [
+              "at last",
+              "about time"
+            ],
+            "antonyms": [],
+            "examples": [
+              "The package finally showed up after two weeks.",
+              "Finally! I thought this meeting would never end."
+            ],
+            "historicalEvolution": "From \"final,\" via French from Latin \"finalis,\" related to \"finis,\" end; the adverb dates from late Middle English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈfaɪnəli/",
+          "fastIpa": "/ˈfaɪnli/",
+          "carefulSpeakerGuide": "FI-nal-ly!",
+          "fastSpeechFeatures": [
+            "\"Finally\": the middle schwa often drops, giving two syllables, [ˈfaɪnli]."
+          ],
+          "intonationAndChunking": "FInally! ↘ — a high start and a long, exaggerated fall to show relief.",
+          "keyDifference": "Careful speech has three syllables (FI-na-ly); fluent speech often has two (FINE-ly), with the emphasis carried by pitch and length."
+        },
+        "grammar": {
+          "structure": "One-word exclamation: the adverb \"Finally\" standing alone (understood: We've finally decided).",
+          "points": [
+            {
+              "label": "Adverb as an exclamation",
+              "excerpt": "Finally!",
+              "explanation": "The adverb stands for a whole clause (\"We've finally agreed!\"); context supplies the rest."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young Asian man on a couch throwing both arms up in relieved celebration as his three roommates laugh and settle in; warm evening lamp light in a cozy living room, popcorn on the coffee table. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ˈfaɪnli/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of four roommates on a living-room couch with a bowl of popcorn, arguing cheerfully over which superhero movie to watch on the TV, warm evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "28",
-   "text": "Now we can all watch our favorites.",
-   "speaker": "亚裔男",
-   "ipa": "/naʊ wi kən ɔl wɑtʃ ˈaʊɚ ˈfeɪvɚts/",
-   "image": "rednote/live-lep024/28.webp",
-   "sourcePanels": [
-    30
-   ],
-   "focus": "our favorites",
-   "analysis": {
-    "translation": "这下我们都能看到自己喜欢的角色了。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the victory summary: 'our favorites' lets each person keep their own hero inside the shared choice.",
-     "evidence": [
-      "Plural 'favorites' respects the four different picks.",
-      "'Now' marks the debate-to-movie transition."
-     ]
-    },
-    "terms": [
-     {
-      "term": "favorites",
-      "chinese": "最喜欢的（人/物）",
-      "ipa": "/ˈfeɪvərəts/",
-      "originalMeaning": "The things or characters each person likes best.",
-      "synonyms": [
-       "top picks",
-       "best-loved"
+    {
+      "id": "28",
+      "text": "Now we can all watch our favorites.",
+      "speaker": "亚裔男",
+      "ipa": "/naʊ wi kən ˈɔl wɑtʃ ɑr ˈfeɪvrɪts/",
+      "image": "rednote/live-lep024/28.webp",
+      "sourcePanels": [
+        30
       ],
-      "antonyms": [
-       "least favorites",
-       "skips"
-      ],
-      "examples": [
-       "Now we can all watch our favorites.",
-       "Everyone got their favorite in the lineup."
-      ],
-      "historicalEvolution": "From Italian 'favorito' via French; the entertainment sense is modern."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/naʊ wi kən ɔl wɑtʃ ˈaʊɚ ˈfeɪvərəts/",
-     "fastIpa": "/naʊ wi kən ɔl wɑtʃ ˈaʊɚ ˈfeɪvɚts/",
-     "carefulSpeakerGuide": "NOW we can ALL watch / our FAvorites",
-     "fastSpeechFeatures": [
-      "'favorites' compresses in fluent speech."
-     ],
-     "intonationAndChunking": "Now we can all watch our favorites ↘ — harmony restored.",
-     "keyDifference": "Fluent delivery syncopates 'favorites'; careful delivery gives it three syllables."
-    },
-    "naturalSpeechIpa": "/naʊ wi kən ɔl wɑtʃ ˈaʊɚ ˈfeɪvɚts/",
-    "grammar": {
-     "structure": "A summary statement: 'Now we can all watch our favorites'.",
-     "points": [
-      {
-       "label": "Distributed possessive",
-       "excerpt": "our favorites",
-       "explanation": "Each roommate has a different favorite, yet 'our favorites' covers all four — the plural possessive performs the compromise grammatically."
+      "focus": "our favorites",
+      "analysis": {
+        "translation": "这下我们都能看到自己喜欢的角色了。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural, though \"our favorites\" is a little loose: it means favorite characters, not favorite movies; \"Now we all get to see our favorites\" would sound even more idiomatic.",
+          "evidence": [
+            "\"our favorites\" (noun use of \"favorite\") is common in casual speech; the -or spelling is American.",
+            "\"get to see\" would add the American sense of a welcome opportunity; \"can watch\" is plain but correct.",
+            "\"Now\" here means as a result of this decision, not at this moment."
+          ]
+        },
+        "terms": [
+          {
+            "term": "favorites",
+            "chinese": "最喜欢的（人或东西）",
+            "ipa": "/ˈfeɪvərɪts/",
+            "originalMeaning": "As a noun, the people or things someone likes most; here, each roommate's favorite hero.",
+            "synonyms": [
+              "faves",
+              "top picks",
+              "personal favorites"
+            ],
+            "antonyms": [
+              "least favorites"
+            ],
+            "examples": [
+              "The bakery always sells out of my favorites by noon.",
+              "That song is one of my all-time favorites."
+            ],
+            "historicalEvolution": "From Italian \"favorito,\" favored; it came into English via French in the 1500s, first for a person in a ruler's favor; \"favorite\" is the American spelling, \"favourite\" the British."
+          },
+          {
+            "term": "now",
+            "chinese": "这下；这样一来",
+            "ipa": "/naʊ/",
+            "originalMeaning": "Besides meaning at present, \"now\" can mean as a result of what has just happened; here, thanks to the compromise.",
+            "synonyms": [
+              "this way",
+              "so"
+            ],
+            "antonyms": [],
+            "examples": [
+              "Now that the kids are asleep, we can actually talk.",
+              "You fixed the Wi-Fi? Now I can finally send this file."
+            ],
+            "historicalEvolution": "From Old English \"nū\"; its use to mark a consequence of something just done is long established in English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈnaʊ wi kæn ˈɔl ˈwɑtʃ aʊɚ ˈfeɪvərɪts/",
+          "fastIpa": "/naʊ wi kən ˈɔl wɑtʃ ɑr ˈfeɪvrɪts/",
+          "carefulSpeakerGuide": "NOW / we can ALL watch our FA-vor-ites",
+          "fastSpeechFeatures": [
+            "\"can\": weak form [kən].",
+            "\"our\": often reduced to [ɑr] in fluent American speech.",
+            "\"favorites\": the middle vowel drops, giving two syllables, [ˈfeɪvrɪts]."
+          ],
+          "intonationAndChunking": "NOW ↗ / we can ALL watch our FAVorites ↘ — a rise on \"now,\" stress on \"all,\" and a fall on \"favorites.\"",
+          "keyDifference": "Careful speech says \"can\" and \"our\" fully and gives \"favorites\" three syllables; fluent speech reduces to \"kin ALL watch ar FAVE-rits.\""
+        },
+        "grammar": {
+          "structure": "Single main clause: adverb \"Now\" + subject \"we\" + modal \"can\" + floating quantifier \"all\" + verb \"watch\" + object \"our favorites.\"",
+          "points": [
+            {
+              "label": "Floating quantifier after a modal",
+              "excerpt": "can all watch",
+              "explanation": "With an auxiliary or modal, \"all\" goes after it and before the main verb; \"we all can watch\" is possible but less natural."
+            },
+            {
+              "label": "Can for possibility",
+              "excerpt": "we can",
+              "explanation": "\"Can\" expresses that something is now possible because of the decision; \"get to\" would add a sense of privilege or treat."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 wide shot of four roommates happily squeezed together on a living-room couch, sharing a popcorn bowl and smiling at a glowing TV seen from behind and unreadable; warm evening lamp light, cozy apartment. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/naʊ wi kən ˈɔl wɑtʃ ɑr ˈfeɪvrɪts/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of four roommates on a living-room couch with a bowl of popcorn, arguing cheerfully over which superhero movie to watch on the TV, warm evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "29",
-   "text": "Press play.",
-   "speaker": "金发女",
-   "ipa": "/prɛs pleɪ/",
-   "image": "rednote/live-lep024/29.webp",
-   "sourcePanels": [
-    31
-   ],
-   "focus": "Press play",
-   "analysis": {
-    "translation": "快按播放吧。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the two-word command that ends every movie-night negotiation; 'press play' is the fixed phrase for starting a stream.",
-     "evidence": [
-      "Imperatives among friends need no softening.",
-      "It converts decision into action before the popcorn situation worsens."
-     ]
-    },
-    "terms": [
-     {
-      "term": "press play",
-      "chinese": "按播放（键）",
-      "ipa": "/prɛs pleɪ/",
-      "originalMeaning": "To start playback by pressing the play button.",
-      "synonyms": [
-       "hit play",
-       "start it"
+    {
+      "id": "29",
+      "text": "Press play.",
+      "speaker": "金发女",
+      "ipa": "/prɛs ˈpleɪ/",
+      "image": "rednote/live-lep024/29.webp",
+      "sourcePanels": [
+        31
       ],
-      "antonyms": [
-       "pause",
-       "stop"
-      ],
-      "examples": [
-       "Press play.",
-       "Press play before the popcorn's gone."
-      ],
-      "historicalEvolution": "Button-era phrasing from tape decks, carried into streaming."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/prɛs pleɪ/",
-     "fastIpa": "/prɛs pleɪ/",
-     "carefulSpeakerGuide": "PRESS PLAY",
-     "fastSpeechFeatures": [
-      "Two punched stresses — action now."
-     ],
-     "intonationAndChunking": "Press play ↘ — showtime.",
-     "keyDifference": "No reduction; the command is minimal already."
-    },
-    "naturalSpeechIpa": "/prɛs pleɪ/",
-    "grammar": {
-     "structure": "A bare imperative: 'Press play'.",
-     "points": [
-      {
-       "label": "Imperative of action",
-       "excerpt": "Press play",
-       "explanation": "The command's urgency comes from context (the emptying bowl), not from any please — among friends, directness is affection."
+      "focus": "Press play",
+      "analysis": {
+        "translation": "点播放吧。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural everywhere; Americans also very often say \"Hit play.\"",
+          "evidence": [
+            "\"Press play\" uses \"play\" as the name of the button, with no article, which is idiomatic.",
+            "\"Hit play\" is the more casual American variant with the same meaning."
+          ]
+        },
+        "terms": [
+          {
+            "term": "press play",
+            "chinese": "按播放；开始放",
+            "ipa": "/ˈprɛs ˈpleɪ/",
+            "originalMeaning": "To push or tap the play button to start a video or audio; here, a cue to start the movie.",
+            "synonyms": [
+              "hit play",
+              "start it",
+              "put it on"
+            ],
+            "antonyms": [
+              "pause it",
+              "hit stop"
+            ],
+            "examples": [
+              "Grab your drink and press play whenever you're ready.",
+              "I pressed play and the Wi-Fi died immediately."
+            ],
+            "historicalEvolution": "From the labeled \"play\" button on tape and video players, spread in the late 20th century and carried over to streaming apps."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈprɛs ˈpleɪ/",
+          "fastIpa": "/prɛs ˈpleɪ/",
+          "carefulSpeakerGuide": "PRESS PLAY",
+          "fastSpeechFeatures": [
+            "\"play\": the /p/ is aspirated and the /l/ partly devoiced after it, [pʰl̥eɪ]."
+          ],
+          "intonationAndChunking": "press PLAY ↘ — one chunk, with a cheerful fall on \"play.\"",
+          "keyDifference": "Careful speech stresses both words; fluent speech keeps \"press\" quick and puts the beat on \"play.\""
+        },
+        "grammar": {
+          "structure": "Imperative: bare verb \"Press\" + object \"play\" (the play button, with no article).",
+          "points": [
+            {
+              "label": "Imperative",
+              "excerpt": "Press play.",
+              "explanation": "The bare verb gives a direct, friendly instruction to whoever holds the remote; \"play\" is used without an article because it names the button's label."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 close-up of a hand pressing a button on a TV remote, aimed at a glowing screen out of focus, with four roommates on a couch in the soft-focus background and a popcorn bowl nearby; warm evening lamp light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/prɛs ˈpleɪ/"
       }
-     ]
     },
-    "imagePrompt": "Photorealistic photo of four roommates on a living-room couch with a bowl of popcorn, arguing cheerfully over which superhero movie to watch on the TV, warm evening light, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "30",
-   "text": "I've almost finished the popcorn.",
-   "speaker": "金发女",
-   "ipa": "/aɪv ˈɔlˌmoʊst ˈfɪnɪʃt ðə ˈpɑpˌkɔrn/",
-   "image": "rednote/live-lep024/30.webp",
-   "sourcePanels": [
-    32
-   ],
-   "focus": "almost finished",
-   "analysis": {
-    "translation": "爆米花都快被我吃完了。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes — the closing confession lands the running joke: the debate lasted exactly one bowl of popcorn.",
-     "evidence": [
-      "Present perfect for a just-about-completed action with present evidence (the empty bowl).",
-      "Self-deprecating snack confessions are standard roommate humor."
-     ]
-    },
-    "terms": [
-     {
-      "term": "almost finished",
-      "chinese": "快做完了；快吃完了",
-      "ipa": "/ˈɔlˌmoʊst ˈfɪnɪʃt/",
-      "originalMeaning": "Nearly done with something.",
-      "synonyms": [
-       "nearly done",
-       "almost through"
+    {
+      "id": "30",
+      "text": "I've almost finished the popcorn.",
+      "speaker": "金发女",
+      "ipa": "/aɪv ˈɔlmoʊs ˈfɪnɪʃ ðə ˈpɑpkɔrn/",
+      "image": "rednote/live-lep024/30.webp",
+      "sourcePanels": [
+        32
       ],
-      "antonyms": [
-       "just started",
-       "halfway"
-      ],
-      "examples": [
-       "I've almost finished the popcorn.",
-       "She's almost finished with her homework."
-      ],
-      "historicalEvolution": "Built on 'almost' (Old English 'eall mæst', 'mostly all') + the completion verb."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/aɪv ˈɔlˌmoʊst ˈfɪnɪʃt ðə ˈpɑpˌkɔrn/",
-     "fastIpa": "/aɪv ˈɔlˌmoʊst ˈfɪnɪʃt ðə ˈpɑpˌkɔrn/",
-     "carefulSpeakerGuide": "I've ALmost FINished / the POPcorn",
-     "fastSpeechFeatures": [
-      "A sheepish fall — confession delivered."
-     ],
-     "intonationAndChunking": "I've almost finished the popcorn ↘ — the timer ran out.",
-     "keyDifference": "No strong reduction; the joke needs the whole sentence."
-    },
-    "naturalSpeechIpa": "/aɪv ˈɔlˌmoʊst ˈfɪnɪʃt ðə ˈpɑpˌkɔrn/",
-    "grammar": {
-     "structure": "A present-perfect confession: 'I've almost finished the popcorn'.",
-     "points": [
-      {
-       "label": "Perfect with 'almost'",
-       "excerpt": "I've almost finished",
-       "explanation": "'Almost' hedges the perfect: the action is not complete, but its evidence (the near-empty bowl) is present — the exact nuance the perfect aspect carries."
+      "focus": "almost finished",
+      "analysis": {
+        "translation": "我爆米花都快吃完了。",
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "Yes — natural and correct, but slightly British-leaning in rhythm; an American would more often say \"I'm almost done with the popcorn\" or \"I already ate most of the popcorn.\"",
+          "evidence": [
+            "Present perfect + \"almost\" (\"I've almost finished\") is correct and heard in the U.S., but \"be almost done with\" is the more common casual American frame.",
+            "\"finished the popcorn\" means ate it all; \"finish\" + food is a natural collocation.",
+            "The simple past (\"I almost finished the popcorn\") would suggest she nearly did but stopped, so it is not a clean substitute."
+          ]
+        },
+        "terms": [
+          {
+            "term": "almost finish",
+            "chinese": "快要……完了",
+            "ipa": "/ˈɔlmoʊst ˈfɪnɪʃ/",
+            "originalMeaning": "To be very close to completing something, here eating; \"finish\" + food means eat or drink all of it; here, the popcorn is nearly gone before the movie starts.",
+            "synonyms": [
+              "be almost done with",
+              "nearly finish",
+              "be close to finishing"
+            ],
+            "antonyms": [
+              "barely start",
+              "hardly touch"
+            ],
+            "examples": [
+              "I've almost finished the book; I just have one chapter left.",
+              "He almost finished the marathon before his knee gave out."
+            ],
+            "historicalEvolution": "\"Almost\" comes from Old English \"eallmǣst,\" nearly all; \"finish\" comes via French from Latin \"finire,\" to end."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪv ˈɔlmoʊst ˈfɪnɪʃt ðə ˈpɑpkɔrn/",
+          "fastIpa": "/aɪv ˈɔlmoʊs ˈfɪnɪʃ ðə ˈpɑpkɔrn/",
+          "carefulSpeakerGuide": "I've AL-most FIN-ished / the POP-corn",
+          "fastSpeechFeatures": [
+            "\"almost finished\": the final /t/ of \"almost\" drops before /f/, [ˈɔlmoʊs ˈfɪnɪʃ].",
+            "\"finished the\": the -ed /t/ is often swallowed before /ð/, [ˈfɪnɪʃ ðə].",
+            "\"popcorn\": GA [ˈpɑpkɔrn], with an unreleased first /p/."
+          ],
+          "intonationAndChunking": "I've ALmost FINished ↗ / the POPcorn ↘ — stress on \"almost,\" with the fall on \"popcorn\" for the comic reveal.",
+          "keyDifference": "Careful speech keeps both /t/ sounds in \"almost finished\"; fluent speech drops them, giving \"AL-mo FIN-ish the POP-corn.\""
+        },
+        "grammar": {
+          "structure": "Single main clause: subject \"I\" + present perfect \"'ve finished\" with the degree adverb \"almost\" inside the verb phrase + object \"the popcorn.\"",
+          "points": [
+            {
+              "label": "Present perfect with almost",
+              "excerpt": "I've almost finished",
+              "explanation": "The present perfect presents the near-completion as a current state; \"almost\" goes between the auxiliary and the participle. \"I'm almost done with\" says the same thing more casually."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 medium close-up of a blonde young woman on a couch sheepishly holding up a nearly empty popcorn bowl with a few kernels left, roommates beside her staring at the TV glow; warm evening lamp light, cozy living room. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪv ˈɔlmoʊs ˈfɪnɪʃ ðə ˈpɑpkɔrn/"
       }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo of four roommates on a living-room couch with a bowl of popcorn, arguing cheerfully over which superhero movie to watch on the TV, warm evening light, medium shot, no text or logos."
-   }
-  }
- ]
+    }
+  ]
 }

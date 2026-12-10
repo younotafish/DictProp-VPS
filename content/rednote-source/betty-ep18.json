@@ -13,7 +13,7 @@
       "id": "01",
       "text": "The printer's jammed.",
       "speaker": "Betty",
-      "ipa": "/ðə ˈprɪntɚz dʒæmd/",
+      "ipa": "/ðə ˈprɪnɚz ˈdʒæmd/",
       "image": "rednote/betty-ep18/01.webp",
       "sourcePanels": [
         2
@@ -22,58 +22,57 @@
       "analysis": {
         "translation": "打印机卡纸了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'jammed' is the standard American word for a printer (or door, zipper, or traffic) stuck fast. 'Paper jam' is the noun for this exact failure, and the contracted 'printer's' (= printer is) is the natural spoken form.",
+          "status": "shared",
+          "explanation": "Yes — the standard way to report a paper jam in American English and elsewhere.",
           "evidence": [
-            "Printers, copiers, and their error messages in the US all use 'jam': 'paper jam'.",
-            "'Jammed' extends naturally to doors, zippers, and guns in American usage.",
-            "The lowercase caption start is a typing shortcut; the spoken sentence is complete."
+            "\"jammed\" is the usual adjective for a printer or copier blocked by paper; \"There's a paper jam\" is the common alternative.",
+            "The contraction \"printer's\" is typical of speech."
           ]
         },
         "terms": [
           {
             "term": "jammed",
-            "chinese": "卡住的",
+            "chinese": "卡住了；卡纸",
             "ipa": "/dʒæmd/",
-            "originalMeaning": "Stuck fast and unable to move or operate. Paper wedges inside a printer (a paper jam), a door wedges in its frame, a zipper catches — all are 'jammed'. The noun 'jam' also names the event itself.",
+            "originalMeaning": "Stuck and unable to move or work because something is caught inside; here paper is stuck in the printer.",
             "synonyms": [
               "stuck",
-              "wedged"
+              "blocked"
             ],
             "antonyms": [
-              "clear",
-              "free-running"
+              "working",
+              "unjammed"
             ],
             "examples": [
-              "The copier is jammed again on the third floor.",
-              "My key got jammed in the lock."
+              "The copier on the third floor is jammed again.",
+              "My zipper got jammed halfway up."
             ],
-            "historicalEvolution": "'Jam' in the sense 'press tightly, wedge' is an 18th-century imitative formation; 'paper jam' and 'traffic jam' are its industrial-age descendants, the traffic sense becoming universal in the 20th century."
+            "historicalEvolution": "\"Jam\" (to press tightly, wedge) is recorded from the early 18th century, of uncertain, possibly imitative origin; its use for machines that stick followed."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðə ˈprɪntərz dʒæmd/",
-          "fastIpa": "/ðə ˈprɪntɚz dʒæmd/",
+          "slowIpa": "/ðə ˈprɪntɚz ˈdʒæmd/",
+          "fastIpa": "/ðə ˈprɪnɚz ˈdʒæmd/",
           "carefulSpeakerGuide": "the PRINT-er's JAMMED",
           "fastSpeechFeatures": [
-            "The contracted ''s' of 'printer's' voices to [z] and links the two words into one run.",
-            "The final [md] cluster of 'jammed' is compact and final-sounding."
+            "\"printer's\": the /t/ after /n/ drops in casual American speech, /ˈprɪnɚz/.",
+            "\"jammed\": one syllable ending in /md/."
           ],
-          "intonationAndChunking": "The printer's jammed ↘. One falling chunk; focus on 'jammed', the whole problem in one word.",
-          "keyDifference": "Careful speech separates 'printer is'; fluent speech contracts it to [ˈprɪntɚz] and lands hard on 'jammed'."
+          "intonationAndChunking": "The printer's JAMMED ↘ — one group; focus on \"jammed\".",
+          "keyDifference": "Carefully, \"printer\" has a clear /t/; fluently many Americans drop it after /n/, so \"printer\" sounds like \"prinner\"."
         },
         "grammar": {
-          "structure": "A copular clause with contraction: subject 'The printer', contracted copula ''s' (is), and the participial adjective 'jammed'.",
+          "structure": "Main clause: subject \"The printer\" + contracted verb \"'s\" + participle \"jammed\".",
           "points": [
             {
-              "label": "Contracted copula with a state adjective",
+              "label": "Contracted is or has",
               "excerpt": "printer's jammed",
-              "explanation": "'Printer's' here is 'printer is', not a possessive — the apostrophe-s marks the contraction. 'Jammed' describes the machine's state, exactly parallel to 'The door's stuck'."
+              "explanation": "\"'s\" can be read as \"is\" (\"is jammed\", a state) or \"has\" (\"has jammed\", the event just happened); both fit, and the stative reading is more usual."
             }
           ]
         },
-        "naturalSpeechIpa": "/ðə ˈprɪntɚz dʒæmd/",
-        "imagePrompt": "Photorealistic 16:9 photograph, a crumpled sheet of paper stuck halfway out of an office printer, a woman holding up another mangled page in frustration, office background, natural light, no readable text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman in office clothes bending over an open office printer, pulling at a crumpled sheet of paper stuck inside, a blinking warning light on the machine, fluorescent office light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈprɪnɚz ˈdʒæmd/"
       }
     },
     {
@@ -81,294 +80,283 @@
       "text": "The meeting starts in 5 minutes.",
       "sourceText": "meeting starts in 5 minutes",
       "speaker": "Betty",
-      "ipa": "/ðə ˈmitɪŋ stɑrts ɪn faɪv ˈmɪnɪts/",
+      "ipa": "/ðə ˈmiɾɪŋ ˈstɑrts ɪn ˈfaɪv ˈmɪnɪʔs/",
       "image": "rednote/betty-ep18/02.webp",
       "sourcePanels": [
         3
       ],
       "focus": "in 5 minutes",
       "analysis": {
-        "translation": "会议 5 分钟后开始。",
+        "translation": "会议五分钟后就开始了。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'in 5 minutes' is the American way to locate a future event five minutes from now, and the simple present 'starts' is the correct tense for a scheduled event. The original caption drops the opening 'The' and starts lowercase; the full sentence restores it.",
+          "status": "shared",
+          "explanation": "Yes — natural and standard in every variety.",
           "evidence": [
-            "'In + time span' means 'after that span from now' in American English ('The train leaves in ten minutes').",
-            "Scheduled events take the simple present: 'The meeting starts at nine', not 'will start'.",
-            "The deadline announcement style — fact, then time — is typical workplace speech."
+            "The simple present \"starts\" is the normal tense for a scheduled event in the near future.",
+            "\"in 5 minutes\" correctly means \"five minutes from now\"; \"after 5 minutes\" would be wrong here."
           ]
         },
         "terms": [
           {
-            "term": "in 5 minutes",
-            "chinese": "5 分钟后",
-            "ipa": "/ɪn faɪv ˈmɪnɪts/",
-            "originalMeaning": "'In' plus a time span measures the gap from now until the event: 'in 5 minutes' = five minutes from now. It must not be confused with 'for 5 minutes' (duration) or '5 minutes later' (after some other reference point).",
+            "term": "in (a period of time)",
+            "chinese": "（从现在起）……之后",
+            "ipa": "/ɪn/",
+            "originalMeaning": "Used before a length of time to mean \"that much time from now\"; here the meeting begins five minutes from the moment of speaking.",
             "synonyms": [
-              "in five minutes from now",
-              "in 5 min"
+              "from now",
+              "within"
             ],
             "antonyms": [
-              "5 minutes ago"
+              "ago"
             ],
             "examples": [
-              "The call starts in 5 minutes — get your notes.",
-              "I'll be ready in 5 minutes."
+              "The pizza will be here in twenty minutes.",
+              "I'll call you back in an hour."
             ],
-            "historicalEvolution": "'In' for a future interval developed from its Old English spatial sense (within a bounded space) extended to time; the pattern 'in + span' for deadlines is fully modern and standard."
+            "historicalEvolution": "\"In\" for a time span ahead is long-standing English usage; Chinese speakers often confuse it with \"after\", which needs a past or reference point."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/ðə ˈmitɪŋ stɑrts ɪn faɪv ˈmɪnɪts/",
-          "fastIpa": "/ðə ˈmitɪŋ stɑrts ɪn faɪv ˈmɪnɪts/",
+          "slowIpa": "/ðə ˈmitɪŋ ˈstɑrts ɪn ˈfaɪv ˈmɪnəts/",
+          "fastIpa": "/ðə ˈmiɾɪŋ ˈstɑrts ɪn ˈfaɪv ˈmɪnɪʔs/",
           "carefulSpeakerGuide": "the MEET-ing STARTS in FIVE MIN-utes",
           "fastSpeechFeatures": [
-            "The t in 'meeting' flaps in American speech: [ˈmitɪŋ] sounds like 'MEE-ding'.",
-            "'Starts in' links the [ts] cluster into the vowel without a pause.",
-            "Stress concentrates on 'five minutes', the deadline."
+            "\"meeting\": the /t/ flaps, /ˈmiɾɪŋ/.",
+            "\"starts in\": the /s/ links straight into \"in\".",
+            "\"minutes\": the /t/ before /s/ is often a glottal stop, /ˈmɪnɪʔs/."
           ],
-          "intonationAndChunking": "The meeting starts / in 5 minutes ↘. Focus falls on '5 minutes', the ticking clock behind the whole scene.",
-          "keyDifference": "Careful speech keeps a crisp [t] in 'meeting'; fluent speech flaps it and runs 'starts in' together."
+          "intonationAndChunking": "The meeting starts in FIVE minutes ↘ — one group; focus on \"five\", the urgent detail.",
+          "keyDifference": "Carefully, \"meeting\" and \"minutes\" have clear /t/ sounds; fluently the first flaps and the second becomes a glottal stop."
         },
         "grammar": {
-          "structure": "A simple-present clause: subject 'The meeting', verb 'starts', and the time phrase 'in 5 minutes' as an adjunct.",
+          "structure": "Main clause: subject \"The meeting\" + simple present \"starts\" + time phrase \"in 5 minutes\".",
           "points": [
             {
-              "label": "Simple present for scheduled future",
-              "excerpt": "The meeting starts",
-              "explanation": "Timetabled events use the simple present even though they lie in the future ('The flight leaves at six'). The schedule, not the speaker's prediction, is being reported."
-            },
-            {
-              "label": "'In' plus span for future distance",
+              "label": "Simple present for a scheduled future",
               "excerpt": "starts in 5 minutes",
-              "explanation": "'In 5 minutes' answers 'how soon?' — the event sits five minutes ahead of now. Using 'after 5 minutes' or 'for 5 minutes' here would be a learner error with different meanings."
+              "explanation": "The simple present describes a fixed timetable event in the future; \"will start\" is possible but sounds less like a set schedule."
             }
           ]
         },
-        "naturalSpeechIpa": "/ðə ˈmitɪŋ stɑrts ɪn faɪv ˈmɪnɪts/",
-        "imagePrompt": "Photorealistic 16:9 photograph, a woman glancing anxiously at a wall clock while standing at a jammed office printer, five minutes before a meeting, colleagues gathering in a glass meeting room behind her, natural light, no readable text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman standing by an office printer, anxiously checking her wristwatch while holding a folder, a conference room visible through glass behind her, bright office light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/ðə ˈmiɾɪŋ ˈstɑrts ɪn ˈfaɪv ˈmɪnɪʔs/"
       }
     },
     {
       "id": "03",
       "text": "Come on, just work with me.",
       "speaker": "Betty",
-      "ipa": "/kəˈmɑn, dʒʌst wɚk wɪð mi/",
+      "ipa": "/kəˈmɑn dʒəs ˈwɝk wɪð mi/",
       "image": "rednote/betty-ep18/03.webp",
       "sourcePanels": [
         4
       ],
       "focus": "work with me",
       "analysis": {
-        "translation": "拜托，配合我一下吧。",
+        "translation": "拜托，你就配合我一下吧。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — 'work with me' here does not mean 'work together with me' (the video's Chinese caption mistranslates it literally as 和我一起工作）. Addressed to a machine — or a stubborn person — it is a plea: 'cooperate, don't fight me'. 'Come on' adds the begging tone Americans use with jammed printers, cars, and computers.",
+          "explanation": "Yes — natural, and \"work with me\" pleading with a machine or person to cooperate is especially characteristic of casual American speech.",
           "evidence": [
-            "'Work with me' as a plea for cooperation is a fixed American usage, common with machines and difficult people alike.",
-            "'Come on' is the universal American urging/pleading marker, from sports to tech support.",
-            "Personifying the printer ('work with me') is normal American tech-frustration humor."
+            "\"Come on\" here is an impatient plea, not an invitation.",
+            "\"work with me\" means \"cooperate with me\" and is a common American colloquial appeal, even to objects.",
+            "\"just\" softens the request and adds desperation."
           ]
         },
         "terms": [
           {
-            "term": "work with me",
-            "chinese": "配合我一下、别跟我作对",
-            "ipa": "/wɜrk wɪð mi/",
-            "originalMeaning": "Literally 'operate alongside me', but in this pleading use it means 'cooperate, do what I need'. It is said to people who are resisting and, jokingly, to machines that refuse to function.",
-            "synonyms": [
-              "cooperate with me",
-              "give me a break"
-            ],
-            "antonyms": [
-              "fight me",
-              "act up"
-            ],
-            "examples": [
-              "Work with me here — I need the report by noon.",
-              "Come on, car, work with me — just start."
-            ],
-            "historicalEvolution": "The cooperative sense of 'work with' is old; its crystallized plea form ('Work with me') spread through 20th-century American workplace and screen dialogue, then extended humorously to machines."
-          },
-          {
-            "term": "come on",
-            "chinese": "拜托、来吧（催促/求饶）",
+            "term": "Come on",
+            "chinese": "拜托；快点嘛",
             "ipa": "/kəˈmɑn/",
-            "originalMeaning": "A multi-purpose urging phrase: it can encourage ('Come on, you can do it'), plead ('Come on, just this once'), or protest ('Come on, that's not fair'). Tone decides which; here it is pleading with a machine.",
+            "originalMeaning": "An exclamation urging someone or something to hurry, cooperate or stop being difficult; here Betty pleads with the printer.",
             "synonyms": [
               "please",
-              "give me a break"
+              "seriously",
+              "let's go"
             ],
             "antonyms": [],
             "examples": [
-              "Come on, the light is green — go!",
-              "Come on, don't be mad at me."
+              "Come on, the bus is leaving!",
+              "Come on, you know I didn't mean it."
             ],
-            "historicalEvolution": "'Come on' as an exhortation is attested from the 16th century (urging movement forward); its pleading and protesting tones are later colloquial developments, now dominant in American speech."
+            "historicalEvolution": "Originally a literal imperative (\"come on\" = advance); its use as an urging or exasperated exclamation is long established."
+          },
+          {
+            "term": "work with me",
+            "chinese": "配合我一下",
+            "ipa": "/ˈwɝk wɪð ˌmi/",
+            "originalMeaning": "A colloquial plea to cooperate; here addressed to a malfunctioning printer.",
+            "synonyms": [
+              "cooperate",
+              "help me out",
+              "give me a break"
+            ],
+            "antonyms": [
+              "work against me",
+              "fight me"
+            ],
+            "examples": [
+              "I'm trying to fix your hair, so work with me and hold still.",
+              "Come on, laptop, work with me — I need this file to open."
+            ],
+            "historicalEvolution": "From the literal sense of working alongside someone; the pleading \"Work with me here\" is a modern colloquial use, especially American."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/kʌm ɑn, dʒʌst wɜrk wɪð mi/",
-          "fastIpa": "/kəˈmɑn, dʒʌst wɚk wɪð mi/",
-          "carefulSpeakerGuide": "come ON / just WORK with me",
+          "slowIpa": "/ˈkʌm ˈɑn | ˈdʒʌst ˈwɝk wɪð ˈmi/",
+          "fastIpa": "/kəˈmɑn dʒəs ˈwɝk wɪð mi/",
+          "carefulSpeakerGuide": "come ON / JUST WORK with ME",
           "fastSpeechFeatures": [
-            "'Come on' compresses to two quick syllables [kəˈmɑn] with stress on 'on'.",
-            "'Work with' links through the voiced [ð] without a break.",
-            "'Just' keeps an unreleased t before 'work'."
+            "\"Come on\": \"come\" reduces to /kə/ and the /m/ links to \"on\", /kəˈmɑn/.",
+            "\"just work\": the /t/ of \"just\" drops before /w/, /dʒəs/.",
+            "\"with me\": unstressed and quick."
           ],
-          "intonationAndChunking": "Come on ↗ / just work with me ↘. The rise pleads; the fall makes the request. Focus is 'work with me'.",
-          "keyDifference": "Careful speech gives 'come' a full vowel; fluent speech reduces it to [kə] and leans on 'on' and 'work'."
+          "intonationAndChunking": "come ON ↘ / just WORK with me ↘ — two groups; focus on \"on\" and \"work\", sounding exasperated.",
+          "keyDifference": "Carefully, \"Come on\" is two stressed words; fluently it becomes one unit, /kəˈmɑn/, stressed on \"on\"."
         },
         "grammar": {
-          "structure": "An imperative sequence: the discourse formula 'Come on' plus the imperative 'work with me' softened by 'just', addressed to the printer as if it were a person.",
+          "structure": "Exclamation \"Come on\" + imperative clause \"just work with me\" (adverb \"just\" + verb \"work\" + prepositional phrase \"with me\").",
           "points": [
             {
-              "label": "Imperative addressed to a machine",
+              "label": "Imperative softened by just",
               "excerpt": "just work with me",
-              "explanation": "The imperative has an understood subject 'you' — here, the printer. Personifying machines with imperatives and pleas is a normal spoken strategy in English, not a grammar error."
-            },
-            {
-              "label": "Softening 'just' in imperatives",
-              "excerpt": "just work",
-              "explanation": "'Just' before an imperative shrinks the request ('it's a small thing I'm asking'), which is what turns the command into a plea."
+              "explanation": "\"Just\" before an imperative makes it sound like a small, reasonable request (\"only do this one thing\"), here with frustrated pleading."
             }
           ]
         },
-        "naturalSpeechIpa": "/kəˈmɑn, dʒʌst wɚk wɪð mi/",
-        "imagePrompt": "Photorealistic 16:9 photograph, a woman leaning over an office printer with her palms pressed together in a pleading gesture, begging the machine to work, natural light, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman with both palms pressed together in a pleading gesture facing an office printer with a blinking error light, a stack of papers under her arm, fluorescent office light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/kəˈmɑn dʒəs ˈwɝk wɪð mi/"
       }
     },
     {
       "id": "04",
       "text": "You've got to be kidding me.",
       "speaker": "Betty",
-      "ipa": "/juv ˈɡɑtə bi ˈkɪdɪŋ mi/",
+      "ipa": "/juv ˈɡɑɾə bi ˈkɪɾɪŋ mi/",
       "image": "rednote/betty-ep18/04.webp",
       "sourcePanels": [
         6
       ],
       "focus": "You've got to be kidding me",
       "analysis": {
-        "translation": "你一定是在逗我吧。",
+        "translation": "你不是在跟我开玩笑吧。",
         "americanEnglish": {
           "status": "american",
-          "explanation": "Yes — 'You've got to be kidding me' is the stock American outburst of disbelief, interchangeable with 'You must be joking'. It is aimed at the printer here, which is exactly how Americans talk to misbehaving machines.",
+          "explanation": "Yes — a very common, characteristically American exclamation of disbelief and exasperation.",
           "evidence": [
-            "The formula 'You've got to be kidding me' is fixed in American speech; variants include 'You have got to be kidding' and 'Are you kidding me?'.",
-            "'Kid' as a verb meaning 'joke, tease' is standard informal American English.",
-            "The 'have got to' construction (= must) is everyday American, especially in speech."
+            "\"You've got to be kidding me\" is a stock American reaction when something goes wrong at the worst time.",
+            "\"kidding\" for joking is especially frequent in American speech; British speakers also say \"You're having me on\".",
+            "\"have got to\" here expresses a forceful conclusion, not obligation."
           ]
         },
         "terms": [
           {
             "term": "You've got to be kidding me",
-            "chinese": "你开玩笑的吧、你一定是在逗我",
-            "ipa": "/juv ˈɡɑt tu bi ˈkɪdɪŋ mi/",
-            "originalMeaning": "A fixed exclamation of incredulity: the situation is so absurd that the only acceptable explanation is a joke. 'Kid' as a verb means to tease or joke; 'have got to be' supplies the 'must be' logic.",
+            "chinese": "开什么玩笑；不会吧",
+            "ipa": "/juv ˈɡɑt tə bi ˈkɪdɪŋ mi/",
+            "originalMeaning": "An exclamation of disbelief or annoyance at something absurd or badly timed; here the printer failing right before the meeting.",
             "synonyms": [
-              "You must be joking",
-              "Are you serious right now"
+              "you're kidding",
+              "are you serious",
+              "seriously"
             ],
             "antonyms": [],
             "examples": [
-              "Another update? You've got to be kidding me.",
-              "The flight got canceled again — you've got to be kidding me."
+              "They canceled the flight again? You've got to be kidding me.",
+              "You've got to be kidding me — the elevator's out and I'm on the 20th floor."
             ],
-            "historicalEvolution": "'Kid' meaning to deceive playfully is 19th-century slang (from 'kid', a young goat, via the sense of making a fool of someone); the full disbelief formula with 'have got to be' is a 20th-century American crystallization."
+            "historicalEvolution": "\"Kid\" meaning to tease is recorded from the early 19th century; the full exclamation \"You've got to be kidding\" became common in 20th-century American speech."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/juv ɡɑt tu bi ˈkɪdɪŋ mi/",
-          "fastIpa": "/juv ˈɡɑtə bi ˈkɪdɪŋ mi/",
+          "slowIpa": "/juv ˈɡɑt tə bi ˈkɪdɪŋ mi/",
+          "fastIpa": "/juv ˈɡɑɾə bi ˈkɪɾɪŋ mi/",
           "carefulSpeakerGuide": "you've GOT to be KID-ding me",
           "fastSpeechFeatures": [
-            "'Got to' reduces to [ˈɡɑtə] — the famous 'gotta' — in fluent speech.",
-            "The d in 'kidding' flaps: [ˈkɪɾɪŋ].",
-            "Stress pounds 'got' and 'kidding', the disbelief carriers."
+            "\"got to\": merges into \"gotta\" with a flap, /ˈɡɑɾə/.",
+            "\"kidding\": the /d/ flaps, /ˈkɪɾɪŋ/.",
+            "\"You've\": often nearly inaudible, so it can sound like \"You gotta be kidding me\"."
           ],
-          "intonationAndChunking": "You've got to be kidding me ↘. One falling chunk of disbelief; the fall is final, not questioning.",
-          "keyDifference": "Careful speech articulates 'got to' in full; fluent speech compresses it to 'gotta' and flaps the d in 'kidding'."
+          "intonationAndChunking": "You've GOT to be KIDding me ↘ — one group; focus on \"kidding\", with strong stress on \"got\" and a falling, exasperated end.",
+          "keyDifference": "Carefully, \"got to\" is two words with a /t/; fluently it becomes \"gotta\" and \"you've\" nearly vanishes."
         },
         "grammar": {
-          "structure": "A declarative clause: subject 'You', perfect-form modal 'have got to be', and the progressive 'kidding me' — functioning as an exclamation rather than a literal deduction.",
+          "structure": "Main clause: subject \"You\" + semi-modal \"'ve got to\" + infinitive \"be kidding\" (progressive) + object \"me\".",
           "points": [
             {
-              "label": "'Have got to' for logical necessity",
-              "excerpt": "You've got to be kidding",
-              "explanation": "'Have got to' equals 'must': she deduces the only possible explanation. The progressive 'be kidding' presents the joking as an ongoing act by the (personified) printer."
+              "label": "Have got to (logical necessity)",
+              "excerpt": "You've got to be",
+              "explanation": "\"Have got to\" here means \"you must be\" as a conclusion (\"this can't be real\"), not obligation; the progressive \"be kidding\" refers to what is happening right now."
             }
           ]
         },
-        "naturalSpeechIpa": "/juv ˈɡɑtə bi ˈkɪdɪŋ mi/",
-        "imagePrompt": "Photorealistic 16:9 photograph, a woman staring in disbelief at a printer that has spat out another crumpled page, mouth open mid-outburst, office background, natural light, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman throwing her hands up in exasperation in front of an office printer with a sheet of crumpled paper hanging from it, her mouth open in disbelief, fluorescent light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/juv ˈɡɑɾə bi ˈkɪɾɪŋ mi/"
       }
     },
     {
       "id": "05",
       "text": "I don't have time for this.",
       "speaker": "Betty",
-      "ipa": "/aɪ doʊnt hæv taɪm fɚ ðɪs/",
+      "ipa": "/aɪ ˈdoʊn hæv ˈtaɪm fɚ ˈðɪs/",
       "image": "rednote/betty-ep18/05.webp",
       "sourcePanels": [
         7
       ],
       "focus": "have time for this",
       "analysis": {
-        "translation": "我没时间耗在这上面。",
+        "translation": "我哪有时间跟它耗。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — 'I don't have time for this' is the standard American cut-off line for an unwanted hassle. The vague 'this' covers the whole jammed-printer situation, and the phrase signals a decision to stop engaging, not just a scheduling fact.",
+          "status": "shared",
+          "explanation": "Yes — a standard, natural expression of impatience in every variety.",
           "evidence": [
-            "'Have time for something' is the fixed American frame for tolerating or dealing with something.",
-            "The demonstrative 'this' for a whole situation is standard spoken usage ('I can't deal with this').",
-            "The line is a stock workplace frustration formula in American English."
+            "\"I don't have time for this\" is the fixed phrase for dismissing an annoying obstacle.",
+            "\"for this\" refers to the whole situation, not a specific object."
           ]
         },
         "terms": [
           {
-            "term": "have time for this",
-            "chinese": "有时间/工夫耗在这上面",
-            "ipa": "/hæv taɪm fɔr ðɪs/",
-            "originalMeaning": "To have the time — and, by extension, the patience — to deal with something. In the negative it is a dismissal: the thing is not worth the speaker's limited time. 'This' gestures at the entire mess.",
+            "term": "not have time for (something)",
+            "chinese": "没工夫搭理……",
+            "ipa": "/ˈnɑt hæv ˈtaɪm fɔr/",
+            "originalMeaning": "To be too busy for something, or to be unwilling to deal with it; here the printer's failure is an unwelcome delay.",
             "synonyms": [
-              "have the patience for this",
-              "deal with this"
+              "can't deal with this",
+              "no time for this"
             ],
             "antonyms": [
-              "have all day",
-              "be happy to help"
+              "make time for"
             ],
             "examples": [
-              "The form crashed again, and I don't have time for this.",
-              "She has no time for office drama."
+              "I don't have time for drama right now.",
+              "Sorry, I don't have time for lunch today."
             ],
-            "historicalEvolution": "'Time for' as an allocation phrase is old English; the dismissive extension to patience ('no time for nonsense') is a modern colloquial development, now the dominant flavor of the negative form."
+            "historicalEvolution": "A plain combination of \"have time for\"; the dismissive, impatient sense is common in modern speech."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/aɪ doʊnt hæv taɪm fɔr ðɪs/",
-          "fastIpa": "/aɪ doʊnt hæv taɪm fɚ ðɪs/",
-          "carefulSpeakerGuide": "I DON'T have TIME for THIS",
+          "slowIpa": "/aɪ ˈdoʊnt hæv ˈtaɪm fɔr ˈðɪs/",
+          "fastIpa": "/aɪ ˈdoʊn hæv ˈtaɪm fɚ ˈðɪs/",
+          "carefulSpeakerGuide": "i DON'T have TIME for THIS",
           "fastSpeechFeatures": [
-            "'For' reduces to [fɚ] before 'this'.",
-            "'Don't have' links as one unit, the [t] of 'don't' barely released.",
-            "Double focus on 'time' and 'this' gives the line its fed-up rhythm."
+            "\"don't have\": the /t/ drops before /h/, /ˈdoʊn hæv/.",
+            "\"for\": weak form /fɚ/."
           ],
-          "intonationAndChunking": "I don't have time / for this ↘. Focus lands on 'this', the whole intolerable situation.",
-          "keyDifference": "Careful speech gives 'for' a full vowel; fluent speech reduces it and throws the weight onto 'time' and 'this'."
+          "intonationAndChunking": "I don't have TIME for THIS ↘ — one group; focus on \"time\" with a firm stress on \"this\".",
+          "keyDifference": "Carefully, \"don't\" has a released /t/ and \"for\" is full; fluently the /t/ drops and \"for\" becomes /fɚ/."
         },
         "grammar": {
-          "structure": "A negative present-tense clause: subject 'I', negated verb 'don't have', object 'time', and the prepositional phrase 'for this'.",
+          "structure": "Main clause: subject \"I\" + negative auxiliary \"don't\" + verb \"have\" + object \"time\" + prepositional phrase \"for this\".",
           "points": [
             {
-              "label": "'Time' as an uncountable resource noun",
-              "excerpt": "don't have time for this",
-              "explanation": "'Time' is uncountable here (no article, no plural): 'have time for X' treats time as a spendable resource. 'For this' names what the resource would be spent on."
+              "label": "Do-support in a negative",
+              "excerpt": "don't have time",
+              "explanation": "American English forms the negative of \"have\" with \"don't\"; \"I haven't time\" is old-fashioned British usage."
             }
           ]
         },
-        "naturalSpeechIpa": "/aɪ doʊnt hæv taɪm fɚ ðɪs/",
-        "imagePrompt": "Photorealistic 16:9 photograph, a woman gathering up crumpled printouts with an exasperated expression, glancing toward a meeting room door, office background, natural light, no text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman walking away from a broken office printer, rubbing her forehead with one hand and clutching a laptop with the other, colleagues gathering in a meeting room in the background, bright office light. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/aɪ ˈdoʊn hæv ˈtaɪm fɚ ˈðɪs/"
       }
     },
     {
@@ -376,7 +364,7 @@
       "text": "No more printing — we're going paperless.",
       "sourceText": "no more printing we're going blind",
       "speaker": "Betty",
-      "ipa": "/noʊ mɔr ˈprɪntɪŋ — wɪr ˈɡoʊɪŋ ˈpeɪpɚləs/",
+      "ipa": "/noʊ ˈmɔr ˈprɪnɪŋ wɚ ˈɡoʊɪŋ ˈpeɪpɚləs/",
       "image": "rednote/betty-ep18/06.webp",
       "sourcePanels": [
         9,
@@ -384,85 +372,83 @@
       ],
       "focus": "going paperless",
       "analysis": {
-        "translation": "不再打印了——我们改无纸化。",
+        "translation": "不打印了——我们改无纸化办公。",
         "americanEnglish": {
-          "status": "american",
-          "explanation": "Yes — after a major correction. The burned-in caption says 'we're going blind', but 'blind' （瞎） is a wrong word: the intended and correct phrase is 'go paperless', the standard American term for an office dropping paper (the video's Chinese caption even mistranslated the error literally). 'No more printing' is a natural vow formula, and 'go paperless' parallels 'go digital' and 'go green'.",
+          "status": "shared",
+          "explanation": "Yes — natural; \"going paperless\" is the standard office term, and \"No more printing\" is a clipped, emphatic announcement.",
           "evidence": [
-            "'Go paperless' is the fixed American office term, used by banks and companies ('Go paperless with e-statements').",
-            "'Going blind' can only mean losing one's sight — it cannot express a paper policy, which proves the caption wrong.",
-            "'No more + gerund' is the standard vow pattern ('No more excuses', 'No more waiting')."
+            "\"go paperless\" is the established collocation for switching to digital documents.",
+            "\"we're going\" (present progressive) announces a decision as already under way.",
+            "\"No more printing\" is a common verbless way to declare that something stops now."
           ]
         },
         "terms": [
           {
             "term": "go paperless",
-            "chinese": "实行无纸化",
-            "ipa": "/ɡoʊ ˈpeɪpərləs/",
-            "originalMeaning": "To stop using paper for documents and work digitally instead. 'Paperless' is 'paper' + '-less' (without); the 'go + adjective' pattern marks adopting a new state, as in 'go digital' or 'go green'. The caption's 'going blind' is a word error, not a variant.",
+            "chinese": "改用无纸化；不再用纸",
+            "ipa": "/ˈɡoʊ ˈpeɪpɚləs/",
+            "originalMeaning": "To switch from paper documents to digital ones; here she abandons printing for the meeting.",
             "synonyms": [
-              "go digital",
-              "ditch paper"
+              "go digital"
             ],
             "antonyms": [
-              "print everything",
-              "go back to paper"
+              "print everything"
             ],
             "examples": [
-              "Our office went paperless last year.",
-              "The bank keeps asking me to go paperless with my statements."
+              "Our bank keeps asking me to go paperless with my statements.",
+              "The school went paperless, so all homework is online now."
             ],
-            "historicalEvolution": "'Paperless office' was coined in the 1970s as a prediction about computing; 'go paperless' became a standard consumer and office phrase in the 2000s as scanners, PDFs, and e-signatures spread."
+            "historicalEvolution": "\"Paperless\" appeared in the 1970s with ideas of the \"paperless office\"; \"go paperless\" became common with online billing in the 2000s."
           },
           {
-            "term": "no more",
-            "chinese": "再也不……了",
-            "ipa": "/noʊ mɔr/",
-            "originalMeaning": "Not any longer; never again. Before a gerund ('no more printing') it is a vow to stop an activity entirely — the决绝 counterpart of a New Year's resolution.",
+            "term": "no more (something)",
+            "chinese": "不再……",
+            "ipa": "/ˈnoʊ ˈmɔr/",
+            "originalMeaning": "Used to announce that something will stop or be allowed no longer; here printing is over.",
             "synonyms": [
-              "no longer",
-              "never again"
+              "enough of",
+              "no longer"
             ],
             "antonyms": [
-              "keep on",
-              "more"
+              "more",
+              "keep"
             ],
             "examples": [
-              "No more snoozing the alarm.",
-              "After today, no more meetings without an agenda."
+              "No more late-night snacks — I'm serious this time.",
+              "No more excuses; we start Monday."
             ],
-            "historicalEvolution": "'No more' descends from Old English negation patterns with 'mare' (more); its vow-like standalone use ('No more!') is a long-standing elliptical shortening of 'there will be no more'."
+            "historicalEvolution": "\"No more\" is long-standing English; its use as a verbless announcement (\"No more X!\") is common in modern speech."
           }
         ],
         "pronunciation": {
-          "slowIpa": "/noʊ mɔr ˈprɪntɪŋ, wɪr ˈɡoʊɪŋ ˈpeɪpərləs/",
-          "fastIpa": "/noʊ mɔr ˈprɪntɪŋ — wɪr ˈɡoʊɪŋ ˈpeɪpɚləs/",
-          "carefulSpeakerGuide": "NO MORE PRINT-ing / we're GO-ing PA-per-less",
+          "slowIpa": "/noʊ ˈmɔr ˈprɪntɪŋ | wɪr ˈɡoʊɪŋ ˈpeɪpɚləs/",
+          "fastIpa": "/noʊ ˈmɔr ˈprɪnɪŋ wɚ ˈɡoʊɪŋ ˈpeɪpɚləs/",
+          "carefulSpeakerGuide": "no MORE PRINT-ing / we're GO-ing PA-per-less",
           "fastSpeechFeatures": [
-            "The t in 'printing' flaps in fluent speech: [ˈprɪntɪŋ] → near 'PRIN-ing'.",
-            "'We're' contracts to a single syllable [wɪr].",
-            "The final '-less' of 'paperless' stays unstressed and light, with stress on 'pa-'."
+            "\"printing\": the /t/ after /n/ drops in casual American speech, /ˈprɪnɪŋ/.",
+            "\"we're\": weakened to /wɚ/.",
+            "\"paperless\": the medial /p/ is clear, the last syllable reduced to /ləs/."
           ],
-          "intonationAndChunking": "No more printing ↘ / we're going paperless ↘. Two falling chunks: the vow, then the new policy. Focus is 'paperless', the punchline.",
-          "keyDifference": "Careful speech keeps the [t] in 'printing' and 'we are' separate; fluent speech flaps the t and contracts 'we're'."
+          "intonationAndChunking": "no MORE PRINTing ↘ / we're going PAperless ↘ — two groups; focus on \"printing\" and then \"paperless\", announced with finality.",
+          "keyDifference": "Carefully, \"printing\" keeps its /t/ and \"we're\" is /wɪr/; fluently the /t/ drops and \"we're\" becomes /wɚ/."
         },
         "grammar": {
-          "structure": "A vow fragment ('No more printing') followed by a progressive clause ('we're going paperless') in which 'go' plus the adjective 'paperless' announces an adopted change of state.",
+          "structure": "Verbless clause \"No more printing\" + dash + main clause: subject \"we\" + present progressive \"'re going\" + adjective \"paperless\".",
           "points": [
             {
-              "label": "'No more' plus gerund",
+              "label": "Verbless announcement",
               "excerpt": "No more printing",
-              "explanation": "The pattern 'No more + -ing' bans an activity from now on. The gerund 'printing' names the activity as a practice, not a single act — she is abolishing printing itself."
+              "explanation": "\"No more\" + gerund works like a ban or decision without a verb, short for \"There will be no more printing\"."
             },
             {
-              "label": "'Go' plus adjective for adopted change",
+              "label": "Go + adjective (change of state) in the present progressive",
               "excerpt": "we're going paperless",
-              "explanation": "As in 'go moldy', 'go' plus an adjective marks a change of state, but here the progressive and the institutional subject 'we' make it a deliberate policy rather than decay: the office is switching, starting now."
+              "explanation": "\"Go\" + adjective describes a change of state; the progressive frames it as a decision taking effect now. Note \"going\" is not the \"going to\" future here."
             }
           ]
         },
-        "naturalSpeechIpa": "/noʊ mɔr ˈprɪntɪŋ — wɪr ˈɡoʊɪŋ ˈpeɪpɚləs/",
-        "imagePrompt": "Photorealistic 16:9 photograph, a woman triumphantly tossing crumpled paper into a recycling bin and holding up a tablet instead, jammed printer abandoned behind her, office background, natural light, no readable text, no captions, no logos, no watermarks."
+        "imagePrompt": "Photorealistic 16:9 medium shot of a young woman confidently walking into a conference room holding up a tablet instead of papers, leaving an open, jammed printer behind her, colleagues seated at the table, bright office daylight. No illustration, animation, 3D render, collage, split screen, typography, captions, logos, watermarks, or visible text.",
+        "naturalSpeechIpa": "/noʊ ˈmɔr ˈprɪnɪŋ wɚ ˈɡoʊɪŋ ˈpeɪpɚləs/"
       }
     }
   ]

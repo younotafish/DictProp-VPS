@@ -1,4 +1,4 @@
-import type { StoredItem } from '../types';
+import type { SentenceData, StoredItem } from '../types';
 import { SRSAlgorithm } from './srsAlgorithm';
 import type { RedNoteSentence } from './rednoteCatalog';
 import { catalogProgressItemId } from './catalogProgressIdentity';
@@ -28,6 +28,7 @@ export function createRedNoteProgressItem(
       catalogCollectionId: sentence.collectionId,
       catalogTitle: sentence.collectionTitle,
       analysis: sentence.analysis,
+      ...(sentence.analysisRev ? { catalogAnalysisRev: sentence.analysisRev } : {}),
       imageUrl: `/${sentence.image}`,
       ...(sentence.audio ? { audioUrl: `/${sentence.audio}` } : {}),
     },
@@ -47,4 +48,23 @@ export function buildRedNoteStudyItems(
   savedAt: number = Date.now(),
 ): StoredItem[] {
   return catalogStudyItems(sentences, index, sentence => createRedNoteProgressItem(sentence, savedAt));
+}
+
+/**
+ * The copy of a RedNote record or favorite with its line's current catalog analysis, or null when it already has it
+ * (or isn't one, or its line is gone or deleted). Records and favorites carry a copy of the analysis they were born
+ * with; the catalog stamps each analysis with a version (RedNoteSentence.analysisRev), so a rewritten analysis
+ * reaches the learner's copies too. The record's schedule and everything else stay as they are.
+ */
+export function withCurrentRedNoteAnalysis(
+  item: StoredItem,
+  sentencesById: ReadonlyMap<string, RedNoteSentence>,
+): StoredItem | null {
+  if (item.type !== 'sentence' || item.isDeleted) return null;
+  const data = item.data as SentenceData;
+  if (data.catalogDeleted) return null;
+  const lineId = data.catalogKind === 'rednote' ? data.catalogSentenceId : data.rednoteFavoriteOf;
+  const sentence = lineId ? sentencesById.get(lineId) : undefined;
+  if (!sentence?.analysisRev || data.catalogAnalysisRev === sentence.analysisRev) return null;
+  return { ...item, data: { ...data, analysis: sentence.analysis, catalogAnalysisRev: sentence.analysisRev } };
 }
